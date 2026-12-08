@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4kZR8vL5oVX.md) - [plain]
 
 > Les femmes montent le son\.  Retrouvez notre sélection des meilleurs titres EQUAL de l'année 2026\. Photo : Adèle Castillon
 
-[Spotify](https://open.spotify.com/user/spotify) - 197,795 likes - 40 songs - 2 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 197,488 likes - 40 songs - 2 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

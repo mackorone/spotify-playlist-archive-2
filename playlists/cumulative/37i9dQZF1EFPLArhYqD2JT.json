@@ -6493,6 +6493,24 @@
     },
     {
       "album": {
+        "name": "Gaslight Melodies",
+        "url": "https://open.spotify.com/album/5M5vPGn6RfYbua0fdE6VMM"
+      },
+      "artists": [
+        {
+          "name": "Charlie O'Reilly and the Firemen",
+          "url": "https://open.spotify.com/artist/4sCEEBQjbUzkp7h78aIiq1"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 114380,
+      "name": "Marie From Sunny Italy",
+      "url": "https://open.spotify.com/track/7gVBDRYwUhte5DXPwAJG5D"
+    },
+    {
+      "album": {
         "name": "Timeless Songbooks: Irving Berlin Vol. 1",
         "url": "https://open.spotify.com/album/2dpz3jrqOcv5M7JEmH7pYM"
       },
@@ -6860,7 +6878,7 @@
       ],
       "date_added": "2024-07-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 158080,
       "name": "Mr. Jazz Himself",
       "url": "https://open.spotify.com/track/1YAXKxFmhMOvdywBe5dYn7"
@@ -9920,7 +9938,7 @@
       ],
       "date_added": "2025-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 113306,
       "name": "The Ragtime Jockey Man",
       "url": "https://open.spotify.com/track/4rj8N6n02jJBHi951A5Yv8"
@@ -10828,7 +10846,7 @@
       ],
       "date_added": "2024-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 141826,
       "name": "Und f\u00fchr' ich ein M\u00e4dchen zum Traualtar",
       "url": "https://open.spotify.com/track/2R8u5mzg1JVvOlpO5RM41w"

@@ -2875,6 +2875,32 @@
     },
     {
       "album": {
+        "name": "Adikkum Minnale (From \"Many Many Happy Returns\") (Tamil)",
+        "url": "https://open.spotify.com/album/455daFoPDbvUT1Sh2Q7Kl1"
+      },
+      "artists": [
+        {
+          "name": "Govind Vasantha",
+          "url": "https://open.spotify.com/artist/5AWtJTaoFmLLrPwDR5dLPB"
+        },
+        {
+          "name": "Aswin Vijayan",
+          "url": "https://open.spotify.com/artist/28GxfEqJSbq0Q2ckxxSxos"
+        },
+        {
+          "name": "Anila Rajeev",
+          "url": "https://open.spotify.com/artist/7mi6f1vSUFgxYOQVcsWWx6"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189817,
+      "name": "Adikkum Minnale (From \"Many Many Happy Returns\") (Tamil)",
+      "url": "https://open.spotify.com/track/3MXQoO59xyUPPr4tpJ64p5"
+    },
+    {
+      "album": {
         "name": "Adiyaathi (From \"Paramporul\")",
         "url": "https://open.spotify.com/album/0X9tPPMqS5IsOnunYzcMPY"
       },
@@ -5312,7 +5338,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 238395,
       "name": "Annakiliye",
       "url": "https://open.spotify.com/track/6z5rgilnfViBiGBqHAPxN9"
@@ -8626,7 +8652,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 254304,
       "name": "Bindaas",
       "url": "https://open.spotify.com/track/42XT1ZPONGnwbQsc4EPnoY"
@@ -8948,7 +8974,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 230571,
       "name": "Bottle Gang (From \"Delivery Boy\")",
       "url": "https://open.spotify.com/track/70Kx6xhDbNs2a7eOSiq48a"
@@ -10598,6 +10624,36 @@
       "duration_ms": 269109,
       "name": "Chinna Chinna Kangal (From \"The Greatest Of All Time\")",
       "url": "https://open.spotify.com/track/45INGwihwyL537U2JdGuzW"
+    },
+    {
+      "album": {
+        "name": "Chinna Chinnatha (From \"Aagayam\")",
+        "url": "https://open.spotify.com/album/2CBfYOvknWzq2VX5moXtKl"
+      },
+      "artists": [
+        {
+          "name": "N.R. Raghunanthan",
+          "url": "https://open.spotify.com/artist/6jRzzp1nD0wZFy6Uap8Aeh"
+        },
+        {
+          "name": "Haricharan",
+          "url": "https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4"
+        },
+        {
+          "name": "Egnath Raj",
+          "url": "https://open.spotify.com/artist/6ijzguU0FmCLDbcQv3NkLS"
+        },
+        {
+          "name": "Raghunanthan NR",
+          "url": "https://open.spotify.com/artist/4JeLGnEJVsMWVbGgGJyvlE"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285319,
+      "name": "Chinna Chinnatha - From \"Aagayam\"",
+      "url": "https://open.spotify.com/track/6rhYF61EPsvuAt4wvwaaTs"
     },
     {
       "album": {
@@ -21670,7 +21726,7 @@
       ],
       "date_added": "2026-01-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-10",
+      "date_removed": null,
       "duration_ms": 243786,
       "name": "Jiger",
       "url": "https://open.spotify.com/track/2CFIGNlakp3fPoeKY8Hnp7"
@@ -22376,7 +22432,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 196363,
       "name": "Kaadhal Kasakuthu - From \"Jolliya Iruntha Oruthan\"",
       "url": "https://open.spotify.com/track/3vwdGzxlLDG3dKDN9wFoVm"
@@ -24608,7 +24664,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 199736,
       "name": "Kalaivaniye",
       "url": "https://open.spotify.com/track/23S8ESf7OTlif7HD2Gq67S"
@@ -28718,10 +28774,40 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 170362,
       "name": "Kolaar Max",
       "url": "https://open.spotify.com/track/3SxDLSday8vhnVH9HcNGTQ"
+    },
+    {
+      "album": {
+        "name": "Kolar (From \"Mr. Bhaarath\")",
+        "url": "https://open.spotify.com/album/5XO1l5MwPBF5aUuwDBdYYh"
+      },
+      "artists": [
+        {
+          "name": "Pranav Muniraj",
+          "url": "https://open.spotify.com/artist/4Y4vxCuihUYyfcZlYuTmXp"
+        },
+        {
+          "name": "Anirudh Ravichander",
+          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+        },
+        {
+          "name": "Pravekha",
+          "url": "https://open.spotify.com/artist/26s50DKJKi3Sg5zhw0jwv9"
+        },
+        {
+          "name": "Arunraja Kamaraj",
+          "url": "https://open.spotify.com/artist/3jw6WnDlhrKkNjgcp8JGQe"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182015,
+      "name": "Kolar - From \"Mr. Bhaarath\"",
+      "url": "https://open.spotify.com/track/5PHDCMqDF5m9jOcDH8YNMG"
     },
     {
       "album": {
@@ -30858,7 +30944,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 141856,
       "name": "Lojak Mojak",
       "url": "https://open.spotify.com/track/7xiHPrEOorkfpNUdCNyxqg"
@@ -33907,6 +33993,32 @@
     },
     {
       "album": {
+        "name": "Arivu (Orignal Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3wRdWEGBIRlZ6MGfKMWscW"
+      },
+      "artists": [
+        {
+          "name": "Sathyan Mahalingam",
+          "url": "https://open.spotify.com/artist/0VXtbLfOdJp6egQJhjEqn2"
+        },
+        {
+          "name": "D. Imman",
+          "url": "https://open.spotify.com/artist/1QcBqYUeQ4Ux3itkdDaFi0"
+        },
+        {
+          "name": "Pa.Vel",
+          "url": "https://open.spotify.com/artist/181lPCacE2oUWkV6ljTkrO"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250052,
+      "name": "Manjaadi",
+      "url": "https://open.spotify.com/track/3Q1R8SnudqJYDaZcjBI0d3"
+    },
+    {
+      "album": {
         "name": "Ram and Leela (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/0kQDYdpFKhdw1tdMOgaxsj"
       },
@@ -35010,7 +35122,7 @@
       ],
       "date_added": "2026-01-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-03-27",
+      "date_removed": null,
       "duration_ms": 272577,
       "name": "Mayile",
       "url": "https://open.spotify.com/track/3rtVFjEyPt2Gd2ImIO2zAd"
@@ -38040,6 +38152,32 @@
       "duration_ms": 203900,
       "name": "Naadodi Mannan",
       "url": "https://open.spotify.com/track/2Vf4t6mDApwQuWk9MAcZYM"
+    },
+    {
+      "album": {
+        "name": "Arivu (Orignal Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3wRdWEGBIRlZ6MGfKMWscW"
+      },
+      "artists": [
+        {
+          "name": "Sooraj Santhosh",
+          "url": "https://open.spotify.com/artist/66PGnr0hE7ZIcWir6IwitB"
+        },
+        {
+          "name": "D. Imman",
+          "url": "https://open.spotify.com/artist/1QcBqYUeQ4Ux3itkdDaFi0"
+        },
+        {
+          "name": "Karthik Netha",
+          "url": "https://open.spotify.com/artist/3o7GGc9KjbLzTCwOq9WL55"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272638,
+      "name": "Naalai Namathaagumey",
+      "url": "https://open.spotify.com/track/5emoW3MJrboxEv4kyx35N6"
     },
     {
       "album": {
@@ -41866,7 +42004,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 226800,
       "name": "Niraive - From \"Hello Kadhal\"",
       "url": "https://open.spotify.com/track/2MCZkbdJZtVzn0rU8ATA3Y"
@@ -53443,6 +53581,28 @@
     },
     {
       "album": {
+        "name": "Scene (Bonus Track Version) [Original Motion Picture Soundtrack]",
+        "url": "https://open.spotify.com/album/58ZKfu2pFHHypvCyDoOcot"
+      },
+      "artists": [
+        {
+          "name": "Sushin Shyam",
+          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
+        },
+        {
+          "name": "Vaasi",
+          "url": "https://open.spotify.com/artist/5vlliAPuYaEl9AC4AzO8eJ"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 80117,
+      "name": "Scene Sambavam",
+      "url": "https://open.spotify.com/track/1ssb1ZArl4TDk2LYZTxkXF"
+    },
+    {
+      "album": {
         "name": "Scenuke Scene (From \"Scene\")",
         "url": "https://open.spotify.com/album/1Tq4bECjlYSZPEjsjU07eS"
       },
@@ -54206,7 +54366,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 175397,
       "name": "Shaitaan",
       "url": "https://open.spotify.com/track/1icb3o8bB9vCrTIOdLIlHv"
@@ -56259,6 +56419,28 @@
     },
     {
       "album": {
+        "name": "Moonwalk (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7omX16YyXSriNwsHkE2OFh"
+      },
+      "artists": [
+        {
+          "name": "Arivu",
+          "url": "https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71"
+        },
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110288,
+      "name": "Storm - The Moonwalk Anthem",
+      "url": "https://open.spotify.com/track/62t8oiIoFuwiOVMezknW9M"
+    },
+    {
+      "album": {
         "name": "Storm - The Moonwalk Theme (From \"Moon Walk\")",
         "url": "https://open.spotify.com/album/5RLt44pzES4i1cJfFW3czp"
       },
@@ -57970,7 +58152,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 195797,
       "name": "Thala Suthudhey (From \"Drones\")",
       "url": "https://open.spotify.com/track/1SkS7E4FOxLucwGYWqYhLe"
@@ -63854,6 +64036,32 @@
       "duration_ms": 301153,
       "name": "Unnai Nambi (From \" Lenin Pandiyan\")",
       "url": "https://open.spotify.com/track/22yXIEWNlUGcuNTqT0BYdo"
+    },
+    {
+      "album": {
+        "name": "Hello Kadhal (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1aqFGAutzCL8szSou2oV6u"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Adithya RK",
+          "url": "https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm"
+        },
+        {
+          "name": "Karthik Netha",
+          "url": "https://open.spotify.com/artist/3o7GGc9KjbLzTCwOq9WL55"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192765,
+      "name": "Unnai Neenginaal",
+      "url": "https://open.spotify.com/track/5oWYOHzG86vITdOVXCBJnN"
     },
     {
       "album": {
@@ -70776,7 +70984,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 328036,
       "name": "Yedhayya Saami",
       "url": "https://open.spotify.com/track/19wVdiE7ukNcEuRUHIwboZ"
@@ -71628,7 +71836,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-01",
+      "date_removed": null,
       "duration_ms": 211232,
       "name": "Yethu",
       "url": "https://open.spotify.com/track/73lSsxl53DdmlOYOUCuGRS"

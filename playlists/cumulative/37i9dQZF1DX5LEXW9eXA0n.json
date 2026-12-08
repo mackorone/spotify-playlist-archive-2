@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "New & hot K-Pop ballads. (Cover: Shin Yong Jae (\uc2e0\uc6a9\uc7ac)) (\uac00\uc7a5 \ud56b\ud55c \ucd5c\uc2e0 \uad6d\ub0b4 \ubc1c\ub77c\ub4dc\ub97c \ub9cc\ub098\ubcf4\uc138\uc694!)",
+  "description": "New & hot K-Pop ballads. (Cover: Jo Hyun Ah (\uc870\ud604\uc544)) (\uac00\uc7a5 \ud56b\ud55c \ucd5c\uc2e0 \uad6d\ub0b4 \ubc1c\ub77c\ub4dc\ub97c \ub9cc\ub098\ubcf4\uc138\uc694!)",
   "name": "\ubc1c\ub77c\ub4dc, \ub824\uc694 (K-Pop Ballad Hits)",
   "tracks": [
     {
@@ -10002,7 +10002,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 187000,
       "name": "Her",
       "url": "https://open.spotify.com/track/1ZAmtSyw4xcqnyhXgDWu0u"
@@ -16354,6 +16354,24 @@
       "duration_ms": 313000,
       "name": "Love Again (Prod. Yoon Jong Shin)",
       "url": "https://open.spotify.com/track/4wUJxbgJVzZbiqDBRan0Gg"
+    },
+    {
+      "album": {
+        "name": "Love Alone",
+        "url": "https://open.spotify.com/album/6e3MEKEwMezAWQ10i7BSx6"
+      },
+      "artists": [
+        {
+          "name": "Jo Hyun Ah",
+          "url": "https://open.spotify.com/artist/7aVeZFWXIC3g4b0Tn68ZtI"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257133,
+      "name": "Love Alone",
+      "url": "https://open.spotify.com/track/2WfJc7ZgkTHuXp57KQr14X"
     },
     {
       "album": {
@@ -33202,7 +33220,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 247000,
       "name": "\uc11c\uc57d",
       "url": "https://open.spotify.com/track/5RjcLRYWQsKi7KMTw4eGhp"
@@ -33260,6 +33278,24 @@
       "duration_ms": 234037,
       "name": "\uc2ac\ud508 \uc0ac\ub791\uc740 \uadf8\ub9ac\uc6c0\uc73c\ub85c \uc0bc\ud0a4\ub2e4",
       "url": "https://open.spotify.com/track/3mXGAVd0raJbNEcEILMbJ7"
+    },
+    {
+      "album": {
+        "name": "\uc2dc\uc57c(\u6642\u591c)",
+        "url": "https://open.spotify.com/album/3nQBpVUxwQI35YLNwIRNhG"
+      },
+      "artists": [
+        {
+          "name": "Park Sihwan",
+          "url": "https://open.spotify.com/artist/14ot47MBCCS8qspS70YsGP"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206093,
+      "name": "\uc2dc\uac04\uc744 \uac77\ub294\ub2e4",
+      "url": "https://open.spotify.com/track/5lBDYIUTmybGZ6U6Phz7uG"
     },
     {
       "album": {

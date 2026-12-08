@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSRdro1ZJ0nG.md) - [plain]
 
 > DJ Kerry and DJ Tom  are joined in The Chamber with the winner of Vice City’s Biggest Metal Fan contest, Big Fan Brian\. Crushing metal is finally on the map and you hear it on The Chamber 106.6\. The station plays classic metal from the 80s \(+ a handful 90s/00s\), including the Big 4 \(Metallica, Megadeth, Anthrax, Slayer\).
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,520 likes - 22 songs - 1 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 22,424 likes - 22 songs - 1 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

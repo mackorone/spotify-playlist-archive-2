@@ -113,6 +113,24 @@
     },
     {
       "album": {
+        "name": "0, 5's and 25's / Redirected",
+        "url": "https://open.spotify.com/album/4Bg7oqorqlnbE7nHojYqTp"
+      },
+      "artists": [
+        {
+          "name": "Already Dead",
+          "url": "https://open.spotify.com/artist/09mXjzzZrvR07jX6txS6Jc"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150778,
+      "name": "0, 5's and 25's",
+      "url": "https://open.spotify.com/track/2oSJD0zIv0ew6AfghGz0Cs"
+    },
+    {
+      "album": {
         "name": "1 Star (Deluxe)",
         "url": "https://open.spotify.com/album/78TIJrrIDq5gXrYT5L1sp1"
       },
@@ -886,7 +904,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 242993,
-      "name": "Absence Of Ligth",
+      "name": "Absence Of Light",
       "url": "https://open.spotify.com/track/59y49qm2IHGDhTYyQrOrLq"
     },
     {
@@ -3579,6 +3597,24 @@
     },
     {
       "album": {
+        "name": "Banquet of Emptiness",
+        "url": "https://open.spotify.com/album/4wJxdGREsDAmsp1e4mY6ue"
+      },
+      "artists": [
+        {
+          "name": "Mortes",
+          "url": "https://open.spotify.com/artist/1EQMdsavfwdRftdb7T5Xd6"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171789,
+      "name": "Banquet of Emptiness",
+      "url": "https://open.spotify.com/track/4OIdWhSzH2EjpQ8vmxXDKW"
+    },
+    {
+      "album": {
         "name": "My Body Is Mine to Decide",
         "url": "https://open.spotify.com/album/4DsY2SV64X2m23bmZk63YA"
       },
@@ -5080,7 +5116,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 195730,
       "name": "Bleed",
       "url": "https://open.spotify.com/track/1ShZgGVZ73aVUThcApLQPF"
@@ -6613,6 +6649,24 @@
     },
     {
       "album": {
+        "name": "Broken Bones",
+        "url": "https://open.spotify.com/album/03qvxTGbObMDDNgRiexmFl"
+      },
+      "artists": [
+        {
+          "name": "The Yeah Dawgs",
+          "url": "https://open.spotify.com/artist/4q3FHASQpY3sb6dwt01uNF"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164870,
+      "name": "Broken Bones",
+      "url": "https://open.spotify.com/track/1DX1NEATMUoxJebEItjkXn"
+    },
+    {
+      "album": {
         "name": "This Cadaver is a Keepsake",
         "url": "https://open.spotify.com/album/2cBCTfycYQwmkE5jQVvXGy"
       },
@@ -7860,7 +7914,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 203068,
       "name": "Catch a Break",
       "url": "https://open.spotify.com/track/6yuLzzE208O5HQLlO6BcBS"
@@ -13637,6 +13691,24 @@
     },
     {
       "album": {
+        "name": "DYSPHORIA",
+        "url": "https://open.spotify.com/album/0iroYf79ywIYki4dRSyRIG"
+      },
+      "artists": [
+        {
+          "name": "ERKMEN",
+          "url": "https://open.spotify.com/artist/51cyuTG4w2AyTqipZ26Prs"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236448,
+      "name": "DYSPHORIA",
+      "url": "https://open.spotify.com/track/1qbps0oiPg2EkQ88YAGnoZ"
+    },
+    {
+      "album": {
         "name": "D\u00e9sol\u00e9e",
         "url": "https://open.spotify.com/album/6BByIBTAXuP8YDpJoGmScj"
       },
@@ -16140,6 +16212,24 @@
       "duration_ms": 205051,
       "name": "Fight",
       "url": "https://open.spotify.com/track/17XBnERLVrARfWUSLlfs8Q"
+    },
+    {
+      "album": {
+        "name": "Fight for It",
+        "url": "https://open.spotify.com/album/1x6bGzbo47iPZFxnFclXJa"
+      },
+      "artists": [
+        {
+          "name": "RYL",
+          "url": "https://open.spotify.com/artist/5cSCYILIJfoLkjKsKY3Pxu"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164571,
+      "name": "Fight for It",
+      "url": "https://open.spotify.com/track/7hUEtm90e8IQ1lZUv5gQwT"
     },
     {
       "album": {
@@ -18972,7 +19062,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 171409,
       "name": "Good God",
       "url": "https://open.spotify.com/track/63MuA5CzLy9f1OUkJxRtfl"
@@ -19852,6 +19942,24 @@
       "duration_ms": 97124,
       "name": "Hands of Fate",
       "url": "https://open.spotify.com/track/4Ab9M2SpJFKMRtivZ9xcnd"
+    },
+    {
+      "album": {
+        "name": "F.O.M.O.",
+        "url": "https://open.spotify.com/album/67P02xbo4XBuGGwu7725BB"
+      },
+      "artists": [
+        {
+          "name": "Wronkids",
+          "url": "https://open.spotify.com/artist/3UChrTZM5r1IQr3SAem8XM"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174960,
+      "name": "Hangover Baby",
+      "url": "https://open.spotify.com/track/7MwmKMvoEshROqHy9RKN5I"
     },
     {
       "album": {
@@ -31103,6 +31211,24 @@
     },
     {
       "album": {
+        "name": "Neon Mixtape",
+        "url": "https://open.spotify.com/album/4T1f2PBPbjGnWGvaX987st"
+      },
+      "artists": [
+        {
+          "name": "Bon Garage",
+          "url": "https://open.spotify.com/artist/6zOOYNIKqLD7SYDIVoUoIW"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196382,
+      "name": "Neon Mixtape",
+      "url": "https://open.spotify.com/track/3KXONT6dgVUR62ExEnOMKe"
+    },
+    {
+      "album": {
         "name": "Blacked Out",
         "url": "https://open.spotify.com/album/0jGW29L6oF2qFPIBAuSvql"
       },
@@ -31921,6 +32047,24 @@
     },
     {
       "album": {
+        "name": "Non Sequitur",
+        "url": "https://open.spotify.com/album/7drEnx5U82tX4TM4sFjUeZ"
+      },
+      "artists": [
+        {
+          "name": "Tired of Dreaming",
+          "url": "https://open.spotify.com/artist/3Z1d6AVvkwpFRrz43D4JFk"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226007,
+      "name": "No One Left",
+      "url": "https://open.spotify.com/track/3hEOfaN9kTCFbOV4JvM352"
+    },
+    {
+      "album": {
         "name": "No Permission",
         "url": "https://open.spotify.com/album/2U47nQSLuxZI4B5MmoISrs"
       },
@@ -32354,6 +32498,24 @@
       "duration_ms": 182805,
       "name": "Not Another Chicken Place",
       "url": "https://open.spotify.com/track/2JcbJSeByCx55aILkGo5dX"
+    },
+    {
+      "album": {
+        "name": "Not Enough",
+        "url": "https://open.spotify.com/album/5VJHtBujBqSuuVTmjMD8QE"
+      },
+      "artists": [
+        {
+          "name": "Somehow Sentient",
+          "url": "https://open.spotify.com/artist/6Xk0U1O5ccVDR1CwZsVwgc"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200738,
+      "name": "Not Enough",
+      "url": "https://open.spotify.com/track/6H4xd8LNCGFiifr84PzYGH"
     },
     {
       "album": {
@@ -37276,7 +37438,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 198920,
       "name": "Recompense",
       "url": "https://open.spotify.com/track/7mwZtZDsNDtOVqasr0xMsQ"
@@ -43669,6 +43831,24 @@
     },
     {
       "album": {
+        "name": "Stuck in Time",
+        "url": "https://open.spotify.com/album/36yxrXZYBvp0H3cfGNSq0E"
+      },
+      "artists": [
+        {
+          "name": "OCEAN RADIO FIRE",
+          "url": "https://open.spotify.com/artist/2rw35A3BQ4HrAlAjbjb5Lt"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211858,
+      "name": "Stuck in Time",
+      "url": "https://open.spotify.com/track/6x5wfiLXbZoUNomxIAS5qH"
+    },
+    {
+      "album": {
         "name": "Subliminal",
         "url": "https://open.spotify.com/album/3E8gWxBzNfkudtZHBYdHZF"
       },
@@ -44444,7 +44624,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 233787,
       "name": "Sweet Tooth",
       "url": "https://open.spotify.com/track/4Xg1L0uJ681WPzOCkKzDB9"
@@ -51110,6 +51290,24 @@
       "duration_ms": 136544,
       "name": "Watch Your Mouth",
       "url": "https://open.spotify.com/track/7iJjMFwGWY5Ju0i8nMg4mk"
+    },
+    {
+      "album": {
+        "name": "Watching Everything Go Cold",
+        "url": "https://open.spotify.com/album/6UUlXTKW9gKXvSbwtdqvfQ"
+      },
+      "artists": [
+        {
+          "name": "Featherweight",
+          "url": "https://open.spotify.com/artist/4icU3D6Sj59DOhaaXejv2S"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220250,
+      "name": "Watching Everything Go Cold",
+      "url": "https://open.spotify.com/track/5LSwxddujwmWnCrpWgE1ED"
     },
     {
       "album": {

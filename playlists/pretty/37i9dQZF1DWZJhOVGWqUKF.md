@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZJhOVGWqUKF.md) - [plain]
 
 > Sechs Saiten für ein Halleluja\. Cover: The Intersphere
 
-[Spotify](https://open.spotify.com/user/spotify) - 336,325 likes - 75 songs - 4 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 336,155 likes - 75 songs - 4 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,8 +44,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZJhOVGWqUKF.md) - [plain]
 | 34 | [Sleepwalker](https://open.spotify.com/track/0qFmjpNGhjaxp789YQ7zMb) | [PRESIDENT](https://open.spotify.com/artist/40nPYop0FOD9Syyu5y4dAU) | [Blood Of Your Empire](https://open.spotify.com/album/4RZYD8Q0pCPCs2cuW4CK4k) | 3:48 |
 | 35 | [Arsenal](https://open.spotify.com/track/3QEglzrnBHZg2yVGlo3G5j) | [Slipknot](https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8) | [Arsenal](https://open.spotify.com/album/7rbRBzaKbxyp4HnJOSgBvP) | 3:41 |
 | 36 | [Heya](https://open.spotify.com/track/1phV9t2iyMfjXxGygcQ75k) | [Greta Van Fleet](https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl) | [Palace for the People](https://open.spotify.com/album/1qog58rW47hLVPpG63TLyS) | 4:39 |
-| 37 | [Social Apocalypse](https://open.spotify.com/track/7LYrWNctGC55Ch60eU8AxK) | [Bullet For My Valentine](https://open.spotify.com/artist/7iWiAD5LLKyiox2grgfmUT) | [Social Apocalypse](https://open.spotify.com/album/6TBRv74cGwsNjrRWKx1pWk) | 3:59 |
-| 38 | [The Laugh Track](https://open.spotify.com/track/2B2r9ZYdlvntDcwmYydnsx) | [Ice Nine Kills](https://open.spotify.com/artist/52qKfVcIV4GS8A8Vay2xtt) | [The Laugh Track](https://open.spotify.com/album/6uo9LWc5MS8CZ2QWFMEyrz) | 3:15 |
+| 37 | [The Laugh Track](https://open.spotify.com/track/2B2r9ZYdlvntDcwmYydnsx) | [Ice Nine Kills](https://open.spotify.com/artist/52qKfVcIV4GS8A8Vay2xtt) | [The Laugh Track](https://open.spotify.com/album/6uo9LWc5MS8CZ2QWFMEyrz) | 3:15 |
+| 38 | [Social Apocalypse](https://open.spotify.com/track/7LYrWNctGC55Ch60eU8AxK) | [Bullet For My Valentine](https://open.spotify.com/artist/7iWiAD5LLKyiox2grgfmUT) | [Social Apocalypse](https://open.spotify.com/album/6TBRv74cGwsNjrRWKx1pWk) | 3:59 |
 | 39 | [In the Name of the Father](https://open.spotify.com/track/3xQSG1eYo06kXI3JkPKllf) | [PRESIDENT](https://open.spotify.com/artist/40nPYop0FOD9Syyu5y4dAU) | [In the Name of the Father](https://open.spotify.com/album/7ln0zD3JhrEECP9um8u1ui) | 3:47 |
 | 40 | [Emergence](https://open.spotify.com/track/5NRpxJxtR6JkUhQS4F0um6) | [Sleep Token](https://open.spotify.com/artist/2n2RSaZqBuUUukhbLlpnE6) | [Emergence](https://open.spotify.com/album/7y5CGrH0FgyOVKFtqhCzPH) | 6:26 |
 | 41 | [Crash First \(with mgk\)](https://open.spotify.com/track/5KoNZJsXDXoQrgCMoHY6FO) | [honestav](https://open.spotify.com/artist/5LvRazQ7EDZLfQU4HYc6XF), [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [Crash First](https://open.spotify.com/album/4KDBHNs6XR1OqZETv8QXPi) | 3:43 |
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZJhOVGWqUKF.md) - [plain]
 | 44 | [Mr Charm](https://open.spotify.com/track/7FNkY47xx3oKTjr5tk5m8k) | [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe) | [Foreign Tongues](https://open.spotify.com/album/6jfU2DEetUUo8nmxrzwkhc) | 4:34 |
 | 45 | [Mother Never Told You](https://open.spotify.com/track/30LAPViPx3cUA8KUGNk4rP) | [Royal Blood](https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15) | [Dead Company](https://open.spotify.com/album/4dICy1P1QDSEY83qSZEsjh) | 2:59 |
 | 46 | [Even If It Kills Me](https://open.spotify.com/track/06dBzUBULISVMFBeNKbbRA) | [Papa Roach](https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X) | [Even If It Kills Me](https://open.spotify.com/album/5xkM5c1gLbEp8UgIx4WV0x) | 3:32 |
-| 47 | [Rattle The Cage](https://open.spotify.com/track/3btjsK6AnfPZjAYnqy54gB) | [Nickelback](https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF), [John 5](https://open.spotify.com/artist/7mAqCk75DUBWgcC0sqhzwX) | [Rattle The Cage](https://open.spotify.com/album/5hbtrsOIA000ijlL7vzGdU) | 3:54 |
-| 48 | [Wonderwall \- Spotify Singles](https://open.spotify.com/track/68o1mDkJzpvTshz9xrfduC) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF) | [Spotify Singles](https://open.spotify.com/album/6NTARpim6395oKlxlLDW7c) | 4:00 |
-| 49 | [Reward the Scars](https://open.spotify.com/track/4oZFqhv200v5rOCPHfwIec) | [Korn](https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD) | [Reward the Scars](https://open.spotify.com/album/3BXffIPyB5ihJw0Zu7uWYl) | 3:35 |
+| 47 | [Wonderwall \- Spotify Singles](https://open.spotify.com/track/68o1mDkJzpvTshz9xrfduC) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF) | [Spotify Singles](https://open.spotify.com/album/6NTARpim6395oKlxlLDW7c) | 4:00 |
+| 48 | [Reward the Scars](https://open.spotify.com/track/4oZFqhv200v5rOCPHfwIec) | [Korn](https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD) | [Reward the Scars](https://open.spotify.com/album/3BXffIPyB5ihJw0Zu7uWYl) | 3:35 |
+| 49 | [Rattle The Cage](https://open.spotify.com/track/3btjsK6AnfPZjAYnqy54gB) | [Nickelback](https://open.spotify.com/artist/6deZN1bslXzeGvOLaLMOIF), [John 5](https://open.spotify.com/artist/7mAqCk75DUBWgcC0sqhzwX) | [Rattle The Cage](https://open.spotify.com/album/5hbtrsOIA000ijlL7vzGdU) | 3:54 |
 | 50 | [\#5](https://open.spotify.com/track/4RPgsLbTlrpoLwXqEpkhQD) | [Nothing But Thieves](https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp) | [Stray Dogs](https://open.spotify.com/album/4N31AIbwVZbbfDe48xbGnY) | 4:06 |
 | 51 | [Static](https://open.spotify.com/track/3Ai8swkl3r7q5TzaOFcpXu) | [Sleep Theory](https://open.spotify.com/artist/26eBHxdouBH2KB7P6Oi9HN) | [Static](https://open.spotify.com/album/0vYjqR60YBxBFtRia6ezF5) | 3:29 |
 | 52 | [Lost In Translation](https://open.spotify.com/track/0HZK8CFbJECGqCXhCMlrQJ) | [Palaye Royale](https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI) | [Lost In Translation](https://open.spotify.com/album/4Bb2zE4hUL1g0Bc2aSfX55) | 3:15 |
@@ -73,15 +73,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZJhOVGWqUKF.md) - [plain]
 | 63 | [Ashes To Glory](https://open.spotify.com/track/4WOmxyahBOUDplxBAvdvVL) | [Against The Current](https://open.spotify.com/artist/6yhD1KjhLxIETFF7vIRf8B) | [Till Death & Back](https://open.spotify.com/album/29TMANIfiWJdR3qzjjdP9h) | 3:10 |
 | 64 | [Drive Myself Home](https://open.spotify.com/track/5qy96tWV5WWgJLiXuinD7e) | [South Arcade](https://open.spotify.com/artist/3vEL65ycUboLH76pgdtqlF) | [Drive Myself Home](https://open.spotify.com/album/4EHBw2Nv87XerwlcvJxiXx) | 3:39 |
 | 65 | [Saw You Stand](https://open.spotify.com/track/5bfBYLi32nYvrKbtPi78ek) | [Greta Van Fleet](https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl) | [Saw You Stand](https://open.spotify.com/album/0nJNVpLzyGyYcS7Qz0qkQT) | 4:49 |
-| 66 | [Heaven](https://open.spotify.com/track/59ou5ZzaV1YypU9f2gTIr0) | [Holding Absence](https://open.spotify.com/artist/2tl280wIokrLjabzrSKTgU) | [Modern Life Is Lonely](https://open.spotify.com/album/12qyF8VYd8ceuwyHpGGgw2) | 3:44 |
-| 67 | [Ghosts](https://open.spotify.com/track/6FVK5UcCwZ3k34vT2wenhd) | [YUNGBLUD](https://open.spotify.com/artist/6Ad91Jof8Niiw0lGLLi3NW) | [Idols](https://open.spotify.com/album/19PD2IPfceDn9fLAa05TFE) | 6:26 |
+| 66 | [Ghosts](https://open.spotify.com/track/6FVK5UcCwZ3k34vT2wenhd) | [YUNGBLUD](https://open.spotify.com/artist/6Ad91Jof8Niiw0lGLLi3NW) | [Idols](https://open.spotify.com/album/19PD2IPfceDn9fLAa05TFE) | 6:26 |
+| 67 | [Heaven](https://open.spotify.com/track/59ou5ZzaV1YypU9f2gTIr0) | [Holding Absence](https://open.spotify.com/artist/2tl280wIokrLjabzrSKTgU) | [Modern Life Is Lonely](https://open.spotify.com/album/12qyF8VYd8ceuwyHpGGgw2) | 3:44 |
 | 68 | [I Want To Believe \(feat\. Dayseeker\)](https://open.spotify.com/track/0sM2Wl82HBAM0QsNyA0H8s) | [In This Moment](https://open.spotify.com/artist/6tbLPxj1uQ6vsRQZI2YFCT), [Dayseeker](https://open.spotify.com/artist/5FjQVp1Lb0kltmwIuu5kfj) | [Witch](https://open.spotify.com/album/5DsiCJMmtjzRsMWYQxmgCO) | 4:41 |
 | 69 | [Wake Up Calling](https://open.spotify.com/track/1rkpbebpB9LyLbR0lvOjtW) | [Papa Roach](https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X) | [Wake Up Calling](https://open.spotify.com/album/27yrc4BPvHGTLxlmfSAh6L) | 3:49 |
 | 70 | [HELEN KELLER](https://open.spotify.com/track/2Ava4a7PWhrhAPFFnzN8Bb) | [Placebo](https://open.spotify.com/artist/6RZUqkomCmb8zCRqc9eznB) | [HELEN KELLER](https://open.spotify.com/album/3PhznlJ1F4bGmsuSuUkBwB) | 4:43 |
 | 71 | [Through Fire & Ashes](https://open.spotify.com/track/6zXOb0twqoNTKfhckpzvjj) | [Within Temptation](https://open.spotify.com/artist/3hE8S8ohRErocpkY7uJW4a), [S10](https://open.spotify.com/artist/1zT9SWCzN45r7oVhy0VYLK) | [Through Fire & Ashes](https://open.spotify.com/album/7f1msXBK4lKC77wXUaLdg0) | 4:28 |
 | 72 | [Where The Goth Girls At?](https://open.spotify.com/track/5kPfThD8sI2AvIhTkf0nbs) | [Queens of the Stone Age](https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn) | [Where The Goth Girls At?](https://open.spotify.com/album/6hfZz7yAgyqjqb1bSBgsoP) | 3:28 |
 | 73 | [Shed Your Skin](https://open.spotify.com/track/6qPZi0an9of1lO3O0Y5VJn) | [Imminence](https://open.spotify.com/artist/7rqJQQxuUOCk052MK5kLsH) | [Axis Mundi](https://open.spotify.com/album/2lMWLzBdhNZ6asnZRLsitT) | 4:53 |
-| 74 | [Twist My Neck](https://open.spotify.com/track/2VNPke6MRmTIYhW2mXwVlt) | [loveshy](https://open.spotify.com/artist/2xZvyZ5a4pTOvLexCZ91lv), [ThxSoMch](https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF) | [Twist My Neck](https://open.spotify.com/album/3kvGj3H9be5wFZAQ0ITwNQ) | 2:38 |
-| 75 | [To Space](https://open.spotify.com/track/356x2OD1llA9NfOMXVmGSk) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [EP \#2](https://open.spotify.com/album/4LZ7eLsW6zSsLjBFxhbBg8) | 3:53 |
+| 74 | [To Space](https://open.spotify.com/track/356x2OD1llA9NfOMXVmGSk) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [EP \#2](https://open.spotify.com/album/4LZ7eLsW6zSsLjBFxhbBg8) | 3:53 |
+| 75 | [Twist My Neck](https://open.spotify.com/track/2VNPke6MRmTIYhW2mXwVlt) | [loveshy](https://open.spotify.com/artist/2xZvyZ5a4pTOvLexCZ91lv), [ThxSoMch](https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF) | [Twist My Neck](https://open.spotify.com/album/3kvGj3H9be5wFZAQ0ITwNQ) | 2:38 |
 
 Snapshot ID: `AAAAABVWV28U5xVjcUZdekJ8aNKicul9`

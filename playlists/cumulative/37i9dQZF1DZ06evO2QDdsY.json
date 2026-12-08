@@ -580,7 +580,7 @@
       ],
       "date_added": "2022-09-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 111853,
       "name": "Happy Or Lonesome",
       "url": "https://open.spotify.com/track/4vzU9v60ThI1hzgGJZphI9"
@@ -1606,6 +1606,28 @@
       "duration_ms": 229746,
       "name": "The Hour",
       "url": "https://open.spotify.com/track/5m2kIH8AkRcWafNJejjUDn"
+    },
+    {
+      "album": {
+        "name": "The Life I Used to Live",
+        "url": "https://open.spotify.com/album/4e9cLk2Dg2dta0Iu8Qpgwc"
+      },
+      "artists": [
+        {
+          "name": "Rosita K\u00e8ss",
+          "url": "https://open.spotify.com/artist/1ZBb9zcGwVNZQUme5mjNnw"
+        },
+        {
+          "name": "Valerie June",
+          "url": "https://open.spotify.com/artist/4QZdOCb3UacKbQ1ybDFAKM"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238320,
+      "name": "The Life I Used to Live",
+      "url": "https://open.spotify.com/track/1hfJAVxjxeeIIvjsqv96oB"
     },
     {
       "album": {

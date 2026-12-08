@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,341 likes - 112 songs - 6 hr 46 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,344 likes - 116 songs - 7 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -120,5 +120,9 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 110 | [Baatein](https://open.spotify.com/track/4lPXRVrMl3FwyDwWGEGAS5) | [RAIVR](https://open.spotify.com/artist/0NYXqJSRJXudVThwDtdLgv), [Rajveer Sukul](https://open.spotify.com/artist/7rTSWQAAHTMQDJNPJjS4CA) | [Baatein](https://open.spotify.com/album/0xCeTYZ53zXCtJZ8LqksHC) | 2:29 |
 | 111 | [Boron](https://open.spotify.com/track/3WaUShJeiYQN30H0tgTUqm) | [Behruz Majidov](https://open.spotify.com/artist/1iOyFLwsYhq8Tnk6fVFgd4) | [Boron](https://open.spotify.com/album/2t38b5ULDCBXmCNI0gUOcx) | 3:45 |
 | 112 | [Green Lizard](https://open.spotify.com/track/4O6QxUZLRkAeR00fJrV9eS) | [The Falls](https://open.spotify.com/artist/64VoUwM0Ui5gXHMrzOPOgA) | [Green Lizard](https://open.spotify.com/album/0SLMXFoKnuBVG47xaPNMw7) | 4:43 |
+| 113 | [a little more](https://open.spotify.com/track/7cSNZ4e5tuHxm4cn3aUjDp) | [Sebastian Haysman](https://open.spotify.com/artist/7qE1Xp2nWGWvYF9GyRhqJM) | [a little more](https://open.spotify.com/album/5ulNg4wEuYYe0tnAUjOWqf) | 4:02 |
+| 114 | [For Borrowing](https://open.spotify.com/track/2xDTglGim3PnkqVBhrDmhh) | [Hazel Krumm](https://open.spotify.com/artist/5tTvN9gbOAUy35BLFcxgWu) | [Projections](https://open.spotify.com/album/4pby3yQciEDuUCSN2on3xr) | 4:29 |
+| 115 | [Storm A\-Coming](https://open.spotify.com/track/5gaE6nrtbsFFo7OB44RttA) | [Philip Morgan Lewis](https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5), [Annick](https://open.spotify.com/artist/4M2hszPRx347H39MtVkJGK) | [Storm A\-Coming](https://open.spotify.com/album/5Ei4ymHixvezrAsUJovTr4) | 2:33 |
+| 116 | [Fighter Jet Blues](https://open.spotify.com/track/5F9ySmo3jCvELrYYY1cCgl) | [Benny Bianco](https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna) | [Fighter Jet Blues](https://open.spotify.com/album/2oyNlfTBcJ934M9tpUs766) | 3:40 |
 
-Snapshot ID: `AAAaTSmIycDVDilzd+X9qCWVZw12m6TH`
+Snapshot ID: `AAAaUdasL7g97OiRdCQBpGYgGfLF4FIm`

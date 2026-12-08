@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1341,
+  "num_followers": 1344,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAaTSmIycDVDilzd+X9qCWVZw12m6TH",
+  "snapshot_id": "AAAaUdasL7g97OiRdCQBpGYgGfLF4FIm",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -1863,6 +1863,74 @@
       "duration_ms": 283676,
       "name": "Green Lizard",
       "url": "https://open.spotify.com/track/4O6QxUZLRkAeR00fJrV9eS"
+    },
+    {
+      "added_at": "2026-12-07 12:47:55",
+      "album": {
+        "name": "a little more",
+        "url": "https://open.spotify.com/album/5ulNg4wEuYYe0tnAUjOWqf"
+      },
+      "artists": [
+        {
+          "name": "Sebastian Haysman",
+          "url": "https://open.spotify.com/artist/7qE1Xp2nWGWvYF9GyRhqJM"
+        }
+      ],
+      "duration_ms": 242371,
+      "name": "a little more",
+      "url": "https://open.spotify.com/track/7cSNZ4e5tuHxm4cn3aUjDp"
+    },
+    {
+      "added_at": "2026-12-07 12:47:56",
+      "album": {
+        "name": "Projections",
+        "url": "https://open.spotify.com/album/4pby3yQciEDuUCSN2on3xr"
+      },
+      "artists": [
+        {
+          "name": "Hazel Krumm",
+          "url": "https://open.spotify.com/artist/5tTvN9gbOAUy35BLFcxgWu"
+        }
+      ],
+      "duration_ms": 269373,
+      "name": "For Borrowing",
+      "url": "https://open.spotify.com/track/2xDTglGim3PnkqVBhrDmhh"
+    },
+    {
+      "added_at": "2026-12-07 12:48:06",
+      "album": {
+        "name": "Storm A-Coming",
+        "url": "https://open.spotify.com/album/5Ei4ymHixvezrAsUJovTr4"
+      },
+      "artists": [
+        {
+          "name": "Philip Morgan Lewis",
+          "url": "https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5"
+        },
+        {
+          "name": "Annick",
+          "url": "https://open.spotify.com/artist/4M2hszPRx347H39MtVkJGK"
+        }
+      ],
+      "duration_ms": 153900,
+      "name": "Storm A-Coming",
+      "url": "https://open.spotify.com/track/5gaE6nrtbsFFo7OB44RttA"
+    },
+    {
+      "added_at": "2026-12-07 12:48:10",
+      "album": {
+        "name": "Fighter Jet Blues",
+        "url": "https://open.spotify.com/album/2oyNlfTBcJ934M9tpUs766"
+      },
+      "artists": [
+        {
+          "name": "Benny Bianco",
+          "url": "https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna"
+        }
+      ],
+      "duration_ms": 220538,
+      "name": "Fighter Jet Blues",
+      "url": "https://open.spotify.com/track/5F9ySmo3jCvELrYYY1cCgl"
     }
   ],
   "unique_name": "New Indie Music",

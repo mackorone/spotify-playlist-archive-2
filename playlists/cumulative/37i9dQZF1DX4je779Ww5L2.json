@@ -648,7 +648,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 217949,
       "name": "EMBERS",
       "url": "https://open.spotify.com/track/5F1sWEiHVBYUbVQ178MZ5d"
@@ -1124,6 +1124,24 @@
       "duration_ms": 200806,
       "name": "i'm not afraid of dying",
       "url": "https://open.spotify.com/track/5b82NDDYznzAYwu3iT6tky"
+    },
+    {
+      "album": {
+        "name": "In December",
+        "url": "https://open.spotify.com/album/4U5G547sLcysFpFMgusG6e"
+      },
+      "artists": [
+        {
+          "name": "Iskander Moon",
+          "url": "https://open.spotify.com/artist/4DHxzuCSdrTZgeNMEYg7u0"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 384466,
+      "name": "In December",
+      "url": "https://open.spotify.com/track/6O8FiKwduEruTfs2kZouze"
     },
     {
       "album": {
@@ -1950,7 +1968,7 @@
       ],
       "date_added": "2026-03-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 216690,
       "name": "Queen-Size Life",
       "url": "https://open.spotify.com/track/3Ci3PhwCqFUTNlfQ59Nj3z"
@@ -2398,7 +2416,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 184715,
       "name": "The Distance",
       "url": "https://open.spotify.com/track/0DQgWaerMRpgyB0VEZsFO2"

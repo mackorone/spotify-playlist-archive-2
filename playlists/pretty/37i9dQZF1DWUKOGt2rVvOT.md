@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUKOGt2rVvOT.md) - [plain]
 
 > 新歌不只用聽的，還要用看的！最新華語 MV 一次收好，現在就看起來！Cover: 頑童Mj116
 
-[Spotify](https://open.spotify.com/user/spotify) - 140,850 likes - 75 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 140,838 likes - 75 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUKOGt2rVvOT.md) - [plain]
 | 66 | [半糖去冰](https://open.spotify.com/track/5j0f4iKWdpPoqVwDROJgan) | [Tr33](https://open.spotify.com/artist/5CkI8NcGv6BgLBOaKtgZws), [Edan 呂爵安](https://open.spotify.com/artist/5jewGMrZtMNJk5OsZ61Cpo) | [半糖去冰](https://open.spotify.com/album/6twrevNOErBXmx0inLEoNG) | 3:52 |
 | 67 | [Self!shhh](https://open.spotify.com/track/5e2NQdZtAr1DFtcyWXBsre) | [Ozone](https://open.spotify.com/artist/1Lu3G3NqWACIUAcq9r30t1) | [Self!shhh](https://open.spotify.com/album/2tjulzVZJKodcNsgdr3GPw) | 3:14 |
 | 68 | [天使？惡魔？](https://open.spotify.com/track/1ualRJBdnFsVzoYR2VkUGJ) | [iF](https://open.spotify.com/artist/2w9ROTfdD98w2BRnNASzWK) | [天使？惡魔？](https://open.spotify.com/album/35FKTlZ8ohTIDyULyHLiQJ) | 3:12 |
-| 69 | [光透進來的地方](https://open.spotify.com/track/30a9qP26vFkdbkpAdmV6ux) | [Yoyo Sham](https://open.spotify.com/artist/2OrCYFzQYE1TmevdYARnU1) | [光透進來的地方](https://open.spotify.com/album/5I5qcyvJcbvb605e20zfjD) | 4:20 |
+| 69 | [光透進來的地方](https://open.spotify.com/track/30a9qP26vFkdbkpAdmV6ux) | [Yoyo Sham](https://open.spotify.com/artist/2OrCYFzQYE1TmevdYARnU1) | [光透進來的地方](https://open.spotify.com/album/5I5qcyvJcbvb605e20zfjD) | 4:22 |
 | 70 | [微醺的愛 \- 影集《微醺大飯店1980s》插曲](https://open.spotify.com/track/6QoPFe7jvqMF2tTHBFNPsH) | [Joanna Wang](https://open.spotify.com/artist/1km0aro5NJuoX5dE0Mub5C) | [微醺的愛 \(影集《微醺大飯店1980s》插曲\)](https://open.spotify.com/album/56xhRnJNjl16fCxkCuSERi) | 3:04 |
 | 71 | [不過期的愛](https://open.spotify.com/track/1GT9TvsX8DGaPLMAhJ32LN) | [周祖安Zu An](https://open.spotify.com/artist/1x50iht7O1AAi9671KbiA6) | [不過期的愛](https://open.spotify.com/album/15uQppnr8m9C7hTdW2hOn1) | 3:08 |
 | 72 | [聰明](https://open.spotify.com/track/02fAnBiiFKhBjpPVswbdQv) | [莉莉周她說 Lily Chou\-Chou Lied](https://open.spotify.com/artist/5UfZ1oU7ItOTwb2AUqOfDK) | [聰明](https://open.spotify.com/album/521QBZCuYA2qXLdtutrS6l) | 4:21 |

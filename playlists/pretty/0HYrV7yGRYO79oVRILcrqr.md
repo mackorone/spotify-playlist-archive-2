@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,056 likes - 114 songs - 7 hr 15 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,061 likes - 125 songs - 8 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -122,5 +122,16 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 112 | [Panika](https://open.spotify.com/track/4unJXLelytmJhZNLrqKHfT) | [ScRapMan](https://open.spotify.com/artist/3La6vxZM6rVWndbrfWP5rb) | [Panika](https://open.spotify.com/album/6ciHfrC6onOD6NUjtvyw64) | 3:38 |
 | 113 | [Yaşam Perdesi](https://open.spotify.com/track/2EJRxrjnKcZdsLZAOhLJjl) | [Ezgi Beyaz](https://open.spotify.com/artist/30u3kgfKIsog5Yeddrz8DB) | [Yaşam Perdesi](https://open.spotify.com/album/3jysc58Ynzd9kqBzc69DER) | 3:02 |
 | 114 | [クロスドライブ](https://open.spotify.com/track/6y5wWoR1Mip8sYYHafd1B5) | [Mothership](https://open.spotify.com/artist/5gUFa7DzvlfNwLHO3eFqtr) | [クロスドライブ](https://open.spotify.com/album/3UKTOGvCLLvUmSKPRjL6aa) | 3:52 |
+| 115 | [Don't Stay Silent! You'll Be Next in Line! One Heart!](https://open.spotify.com/track/5gIdrJEwsD8VDr4IhEhVnY) | [Ali OKUR Medya Konya PR Music](https://open.spotify.com/artist/0zz0zZnITfySoK8rbYIJIo) | [Don't Stay Silent! You'll Be Next in Line! Protest Music Album, Vol\. 02](https://open.spotify.com/album/6cYdoraasrvgzXg8McpnMF) | 5:16 |
+| 116 | [Midnight Creepin'](https://open.spotify.com/track/3Auw5Tylmr6Q0RjbrZoe8P) | [Someday Tomorrow](https://open.spotify.com/artist/5pWfVo3yuP77XpaBiHTDfc) | [MIDNIGHT CREEPIN'](https://open.spotify.com/album/4zqomE4lSXxklz2xCcG6Gc) | 4:12 |
+| 117 | [Tus caderas](https://open.spotify.com/track/22u4QvLhZBU4tXv5M0Frx1) | [Alcoholicos no Anónimos](https://open.spotify.com/artist/3p1dlkeMR0KmUKLnpQ1QgO) | [Tus caderas](https://open.spotify.com/album/6bP7LC3JCZ9Ndm4W14LRqP) | 3:30 |
+| 118 | [Acelem Var](https://open.spotify.com/track/16OZv0IlDqBmnoQkiOX4u5) | [Duygu Teker](https://open.spotify.com/artist/0wmdJHxnoAfP796heG1bQR) | [Acelem Var](https://open.spotify.com/album/7vp2tC97GqhjGh6f1epTVN) | 3:57 |
+| 119 | [Yarın Yok Ki](https://open.spotify.com/track/2YAcr84XxpdhY9YyqUCLLR) | [Duygu Teker](https://open.spotify.com/artist/0wmdJHxnoAfP796heG1bQR) | [Yarın Yok Ki](https://open.spotify.com/album/2xWD2cYCEuXAsqmWtPgefm) | 4:08 |
+| 120 | [Sebebi Yok](https://open.spotify.com/track/1yuP19SmK3oA97mx1rdi3E) | [Duygu Teker](https://open.spotify.com/artist/0wmdJHxnoAfP796heG1bQR) | [Sebebi Yok](https://open.spotify.com/album/3fTrfnJFjfHJ0PpdHhdxK7) | 3:22 |
+| 121 | [children of fire](https://open.spotify.com/track/1HnALDQX52FkoP0g1nfMpO) | [Neonblaze](https://open.spotify.com/artist/70iNFfcV3UwEAU0u1YFbgR) | [children of fire](https://open.spotify.com/album/4OZOVr4MGfBhIFlROBVJNA) | 4:54 |
+| 122 | [Storm A\-Coming](https://open.spotify.com/track/5gaE6nrtbsFFo7OB44RttA) | [Philip Morgan Lewis](https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5), [Annick](https://open.spotify.com/artist/4M2hszPRx347H39MtVkJGK) | [Storm A\-Coming](https://open.spotify.com/album/5Ei4ymHixvezrAsUJovTr4) | 2:33 |
+| 123 | [VEGA Street Fighter 2 \- Vocal Version](https://open.spotify.com/track/5vkZn3nJ0kb2ewiMC0dXNF) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [VEGA Street Fighter 2 \(Vocal Version\)](https://open.spotify.com/album/3Speod4Nj9pObgyxt2fIyz) | 4:22 |
+| 124 | [Nothing New](https://open.spotify.com/track/7vHyCQx7v6KRlzzrUyHh1x) | [EYEBAGS](https://open.spotify.com/artist/5PvElPhj4M7NVwluExYWG8) | [Nothing New](https://open.spotify.com/album/4evDYGoof2jzHlqt3pXlES) | 6:57 |
+| 125 | [Whatever Is Has Already Been](https://open.spotify.com/track/6cWeXN39jNVDqRk7hn5W0U) | [HELIOSYNTH](https://open.spotify.com/artist/4lgSjXq41NLvsZvcDuVlXw) | [Tedious](https://open.spotify.com/album/6sGsjQLly8sQ2GfXqn8fCE) | 7:46 |
 
-Snapshot ID: `AAANkxOjW8VF1ERF71WIwNAOBIDb4jhC`
+Snapshot ID: `AAANnkc5CQ6TPEJtT5ZqnWCXrsbby+yj`

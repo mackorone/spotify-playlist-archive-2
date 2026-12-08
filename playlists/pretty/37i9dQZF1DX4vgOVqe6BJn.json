@@ -1,6 +1,6 @@
 {
   "description": "The official soundtrack for EA SPORTS FC 27.",
-  "num_followers": 437597,
+  "num_followers": 437571,
   "original_name": "EA SPORTS FC 27 Official Soundtrack",
   "owner": {
     "name": "Spotify",
@@ -219,6 +219,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "Orla",
+        "url": "https://open.spotify.com/album/7wdlY46kyc6xqANNpog05O"
+      },
+      "artists": [
+        {
+          "name": "nimino",
+          "url": "https://open.spotify.com/artist/5x0R3zoC09GMiRJomoexLV"
+        }
+      ],
+      "duration_ms": 205190,
+      "name": "Orla",
+      "url": "https://open.spotify.com/track/0VFmkwR6SCmT7TIJThlCn9"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "Black Boy (Alternative)",
         "url": "https://open.spotify.com/album/6DMwCmRxKHQtbCtGcFqljG"
       },
@@ -239,22 +255,6 @@
       "duration_ms": 167666,
       "name": "How To Pray",
       "url": "https://open.spotify.com/track/5M8eNQ6wLYPT9D60hbcxVU"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "Orla",
-        "url": "https://open.spotify.com/album/7wdlY46kyc6xqANNpog05O"
-      },
-      "artists": [
-        {
-          "name": "nimino",
-          "url": "https://open.spotify.com/artist/5x0R3zoC09GMiRJomoexLV"
-        }
-      ],
-      "duration_ms": 205190,
-      "name": "Orla",
-      "url": "https://open.spotify.com/track/0VFmkwR6SCmT7TIJThlCn9"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -417,22 +417,6 @@
       "url": "https://open.spotify.com/track/3IPLwU2d6nETANRwM5OoLb"
     },
     {
-      "added_at": "2026-10-07 04:00:11",
-      "album": {
-        "name": "Dead Company",
-        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
-      },
-      "artists": [
-        {
-          "name": "Royal Blood",
-          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
-        }
-      ],
-      "duration_ms": 199555,
-      "name": "Dead Company",
-      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
-    },
-    {
       "added_at": "2026-09-25 16:48:56",
       "album": {
         "name": "idk idk",
@@ -447,6 +431,22 @@
       "duration_ms": 146526,
       "name": "idk idk",
       "url": "https://open.spotify.com/track/3CZ0ba4RIVdv40FbjHpOEA"
+    },
+    {
+      "added_at": "2026-10-07 04:00:11",
+      "album": {
+        "name": "Dead Company",
+        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
+      },
+      "artists": [
+        {
+          "name": "Royal Blood",
+          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
+        }
+      ],
+      "duration_ms": 199555,
+      "name": "Dead Company",
+      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -787,6 +787,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "Girlfriend",
+        "url": "https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4"
+      },
+      "artists": [
+        {
+          "name": "Grace Ives",
+          "url": "https://open.spotify.com/artist/4TZieE5978SbTInJswaay2"
+        }
+      ],
+      "duration_ms": 192546,
+      "name": "Avalanche",
+      "url": "https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "JOGA BONITO",
         "url": "https://open.spotify.com/album/3MxiIcnkAdx7gJg6zvhkId"
       },
@@ -807,22 +823,6 @@
       "duration_ms": 168000,
       "name": "Garage",
       "url": "https://open.spotify.com/track/1UiTxC6y88t1Li8yrIga8F"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "Girlfriend",
-        "url": "https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4"
-      },
-      "artists": [
-        {
-          "name": "Grace Ives",
-          "url": "https://open.spotify.com/artist/4TZieE5978SbTInJswaay2"
-        }
-      ],
-      "duration_ms": 192546,
-      "name": "Avalanche",
-      "url": "https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -983,22 +983,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Cancel Me (I'm Tired)",
-        "url": "https://open.spotify.com/album/3zy6TbZpMq8qDwEtJfVTvi"
-      },
-      "artists": [
-        {
-          "name": "Fat Dog",
-          "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
-        }
-      ],
-      "duration_ms": 222596,
-      "name": "Cancel Me (I\u2019m Tired)",
-      "url": "https://open.spotify.com/track/5cYKa4Cowu3Xl6qD2Mh2e6"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Vertical",
         "url": "https://open.spotify.com/album/5yE2axVMkK3AwGrAT7W1L3"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 156041,
       "name": "Vertical",
       "url": "https://open.spotify.com/track/0ecQazzKkndVD8Ry9Orp9Q"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Cancel Me (I'm Tired)",
+        "url": "https://open.spotify.com/album/3zy6TbZpMq8qDwEtJfVTvi"
+      },
+      "artists": [
+        {
+          "name": "Fat Dog",
+          "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
+        }
+      ],
+      "duration_ms": 222596,
+      "name": "Cancel Me (I\u2019m Tired)",
+      "url": "https://open.spotify.com/track/5cYKa4Cowu3Xl6qD2Mh2e6"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1239,22 +1239,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Chirotear",
-        "url": "https://open.spotify.com/album/1VBlETVglxgCmCd9QsMBYL"
-      },
-      "artists": [
-        {
-          "name": "Joaqu\u00edn Coronel",
-          "url": "https://open.spotify.com/artist/5NoHhsqkBw0TMQFfig7eLT"
-        }
-      ],
-      "duration_ms": 157555,
-      "name": "Chirotear",
-      "url": "https://open.spotify.com/track/4TQ4Q6zYB3bNvujQUApEYd"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Motivation",
         "url": "https://open.spotify.com/album/2yrs2NkdZBt3vxu2S5AZ7s"
       },
@@ -1267,6 +1251,22 @@
       "duration_ms": 162923,
       "name": "Motivation",
       "url": "https://open.spotify.com/track/0LpEb3Nz2TM0v6QCA2oMfu"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Chirotear",
+        "url": "https://open.spotify.com/album/1VBlETVglxgCmCd9QsMBYL"
+      },
+      "artists": [
+        {
+          "name": "Joaqu\u00edn Coronel",
+          "url": "https://open.spotify.com/artist/5NoHhsqkBw0TMQFfig7eLT"
+        }
+      ],
+      "duration_ms": 157555,
+      "name": "Chirotear",
+      "url": "https://open.spotify.com/track/4TQ4Q6zYB3bNvujQUApEYd"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1419,22 +1419,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Le Summerlove",
-        "url": "https://open.spotify.com/album/42J5qshFUBSi2mXh1fzEjY"
-      },
-      "artists": [
-        {
-          "name": "Miel De Montagne",
-          "url": "https://open.spotify.com/artist/2iGwIqfIXRskkGakunO9sf"
-        }
-      ],
-      "duration_ms": 218306,
-      "name": "Le Summerlove",
-      "url": "https://open.spotify.com/track/5XwFXBpMTtxzAy9KniGwm6"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Venus & Blue - RMX",
         "url": "https://open.spotify.com/album/12C8BSEBff8Ksh0GNlyrL6"
       },
@@ -1451,6 +1435,22 @@
       "duration_ms": 233639,
       "name": "Calla - Montoya Remix",
       "url": "https://open.spotify.com/track/1juH9h43VicSB5pDv6NNMV"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Le Summerlove",
+        "url": "https://open.spotify.com/album/42J5qshFUBSi2mXh1fzEjY"
+      },
+      "artists": [
+        {
+          "name": "Miel De Montagne",
+          "url": "https://open.spotify.com/artist/2iGwIqfIXRskkGakunO9sf"
+        }
+      ],
+      "duration_ms": 218306,
+      "name": "Le Summerlove",
+      "url": "https://open.spotify.com/track/5XwFXBpMTtxzAy9KniGwm6"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Chien M\u00e9chant",
-        "url": "https://open.spotify.com/album/1Qw8GNSNWGMFT6TMJH7SWb"
-      },
-      "artists": [
-        {
-          "name": "Chien M\u00e9chant",
-          "url": "https://open.spotify.com/artist/3tGEmt91uOUsBANyfWmABd"
-        }
-      ],
-      "duration_ms": 209813,
-      "name": "\u00c9toile Filante",
-      "url": "https://open.spotify.com/track/6EuvKVXsQrJa7nePwN7ve7"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Her Eyes",
         "url": "https://open.spotify.com/album/1NGSNi1qumOz2ioRd4pvni"
       },
@@ -1651,6 +1635,22 @@
       "duration_ms": 185266,
       "name": "Her Eyes",
       "url": "https://open.spotify.com/track/2GVil5jFuIJAIrGgVXJnN7"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Chien M\u00e9chant",
+        "url": "https://open.spotify.com/album/1Qw8GNSNWGMFT6TMJH7SWb"
+      },
+      "artists": [
+        {
+          "name": "Chien M\u00e9chant",
+          "url": "https://open.spotify.com/artist/3tGEmt91uOUsBANyfWmABd"
+        }
+      ],
+      "duration_ms": 209813,
+      "name": "\u00c9toile Filante",
+      "url": "https://open.spotify.com/track/6EuvKVXsQrJa7nePwN7ve7"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1707,6 +1707,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "Hardcore",
+        "url": "https://open.spotify.com/album/4p1MdMsRrpIh7AgYiSIPpV"
+      },
+      "artists": [
+        {
+          "name": "Max Baby",
+          "url": "https://open.spotify.com/artist/0ofOICmdTikzuZtaYALygA"
+        }
+      ],
+      "duration_ms": 235239,
+      "name": "Hardcore",
+      "url": "https://open.spotify.com/track/5oTBD08V9CpqXK1e1T7WRd"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "Un peu plus souvent (Yuksek remix)",
         "url": "https://open.spotify.com/album/3WdCI0B0T0b2myEJUWmS3j"
       },
@@ -1723,22 +1739,6 @@
       "duration_ms": 213200,
       "name": "Un peu plus souvent - Yuksek remix",
       "url": "https://open.spotify.com/track/120kY8jKTboT6gcQPlU7Ij"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "Hardcore",
-        "url": "https://open.spotify.com/album/4p1MdMsRrpIh7AgYiSIPpV"
-      },
-      "artists": [
-        {
-          "name": "Max Baby",
-          "url": "https://open.spotify.com/artist/0ofOICmdTikzuZtaYALygA"
-        }
-      ],
-      "duration_ms": 235239,
-      "name": "Hardcore",
-      "url": "https://open.spotify.com/track/5oTBD08V9CpqXK1e1T7WRd"
     },
     {
       "added_at": "2026-09-25 16:48:56",

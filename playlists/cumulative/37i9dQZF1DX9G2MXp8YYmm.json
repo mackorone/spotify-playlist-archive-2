@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Popun sevilen isimleri. Kapak: \u00c7a\u011fan \u015eeng\u00fcl",
+  "description": "Popun sevilen isimleri. Kapak: Irmak Ar\u0131c\u0131",
   "name": "Pop Radyo",
   "tracks": [
     {
@@ -1560,7 +1560,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 146707,
       "name": "A\u015fk\u0131n Etkisi",
       "url": "https://open.spotify.com/track/7A4BCGpidarDaz3MNLVcsZ"
@@ -3552,6 +3552,24 @@
       "duration_ms": 208013,
       "name": "Bu Gece",
       "url": "https://open.spotify.com/track/1U80UkkZBzIhUHPeK9IkAL"
+    },
+    {
+      "album": {
+        "name": "Bu kaderi yanl\u0131\u015f yazm\u0131\u015flar",
+        "url": "https://open.spotify.com/album/4k8YtPgjLYrk25jw9XgLXk"
+      },
+      "artists": [
+        {
+          "name": "Berkay Altunyay",
+          "url": "https://open.spotify.com/artist/7DDrfx7EEOeHSZUkpTIn59"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Bu kaderi yanl\u0131\u015f yazm\u0131\u015flar",
+      "url": "https://open.spotify.com/track/4s9nQ6Fj9gIf4UIgubovmz"
     },
     {
       "album": {
@@ -5937,6 +5955,24 @@
     },
     {
       "album": {
+        "name": "G\u00f6nl\u00fcmde Kalmad\u0131n",
+        "url": "https://open.spotify.com/album/7o6Z0JYxkhepMw12UQ44GQ"
+      },
+      "artists": [
+        {
+          "name": "Sena \u015eener",
+          "url": "https://open.spotify.com/artist/7CW2eGwAuElNq09rVtZYsM"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197333,
+      "name": "G\u00f6nl\u00fcmde Kalmad\u0131n",
+      "url": "https://open.spotify.com/track/6AVCG1DvJEGusUZUjq54dF"
+    },
+    {
+      "album": {
         "name": "G\u00f6nl\u00fcn Arkada Kald\u0131",
         "url": "https://open.spotify.com/album/4tennWdRd4Z34dvVfhYnSA"
       },
@@ -6174,6 +6210,28 @@
       "duration_ms": 169480,
       "name": "G\u00f6\u00e7ebe",
       "url": "https://open.spotify.com/track/0wvcfZY5c8B2j0rsqMzWdy"
+    },
+    {
+      "album": {
+        "name": "G\u00fcc\u00fcm Kalmad\u0131",
+        "url": "https://open.spotify.com/album/07wcOo5vYWuyfkBIhLKGka"
+      },
+      "artists": [
+        {
+          "name": "Burak Bulut",
+          "url": "https://open.spotify.com/artist/2a2YSCx78HHWVOsCuMpeXz"
+        },
+        {
+          "name": "Merve \u00d6zbey",
+          "url": "https://open.spotify.com/artist/74IYRdqa9EFKMMXUIjGyxM"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145036,
+      "name": "G\u00fcc\u00fcm Kalmad\u0131",
+      "url": "https://open.spotify.com/track/0faZKkVpFEWL6L9xlpcN6C"
     },
     {
       "album": {
@@ -6842,7 +6900,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 201865,
       "name": "HER \u015eEYE VARIM",
       "url": "https://open.spotify.com/track/5aCmzjZF850mTuTsiFokfB"
@@ -7228,7 +7286,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 178055,
       "name": "\u0130ki Yaka",
       "url": "https://open.spotify.com/track/5fBu0qebD0Mrg85A6WYZgG"
@@ -9397,6 +9455,28 @@
     },
     {
       "album": {
+        "name": "Medcezir",
+        "url": "https://open.spotify.com/album/0LweKHF8oQbOcirInWdoLf"
+      },
+      "artists": [
+        {
+          "name": "BEGE",
+          "url": "https://open.spotify.com/artist/6q1sTU51oryTTcWTPTd0VC"
+        },
+        {
+          "name": "Aleina",
+          "url": "https://open.spotify.com/artist/6P39eRuR054c5g7Ziavmb8"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171510,
+      "name": "Medcezir",
+      "url": "https://open.spotify.com/track/7KPN3Z7QBRHuWPukEr9EsA"
+    },
+    {
+      "album": {
         "name": "Mele\u011fim",
         "url": "https://open.spotify.com/album/444lQ55RAdFaSf4CQLb0i7"
       },
@@ -9798,6 +9878,24 @@
       "duration_ms": 224824,
       "name": "Nank\u00f6rd\u00fck",
       "url": "https://open.spotify.com/track/1J2FKNY2ZXUqirIr1LG2OD"
+    },
+    {
+      "album": {
+        "name": "NASIL",
+        "url": "https://open.spotify.com/album/0HssSwNf0buEYrO7vTCQkG"
+      },
+      "artists": [
+        {
+          "name": "Ceren Sagu",
+          "url": "https://open.spotify.com/artist/4F85cxjAmlT0r7DZKu3ABX"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145961,
+      "name": "NASIL",
+      "url": "https://open.spotify.com/track/5gV9lyOS8p2QWwOtGoygZR"
     },
     {
       "album": {
@@ -13366,7 +13464,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 162500,
       "name": "Vursan \u00d6lmem",
       "url": "https://open.spotify.com/track/3LqJnm32VHNSsOxkQHXbJw"
@@ -13858,7 +13956,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 179000,
       "name": "Yapt\u0131\u011f\u0131na De\u011fer Mi",
       "url": "https://open.spotify.com/track/4tItPczfGxpv2lcMt69xs9"
@@ -14901,6 +14999,24 @@
     },
     {
       "album": {
+        "name": "Zalim",
+        "url": "https://open.spotify.com/album/5tfe2XTKPKDzfZKDCTBGDD"
+      },
+      "artists": [
+        {
+          "name": "Irmak Ar\u0131c\u0131",
+          "url": "https://open.spotify.com/artist/3WKZeiNOV5dnANlQnjL95B"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126484,
+      "name": "Zalim",
+      "url": "https://open.spotify.com/track/5AyPmgcCiNt9ZTcMDPqtLi"
+    },
+    {
+      "album": {
         "name": "zalim",
         "url": "https://open.spotify.com/album/678tSoWkxSECUbSI23Ocxv"
       },
@@ -15108,7 +15224,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 151666,
       "name": "Zor Bir Yol",
       "url": "https://open.spotify.com/track/4viI7FCoytY5MFQjdxKWcP"
@@ -15348,7 +15464,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 169796,
       "name": "\u00c7\u0131kt\u0131 Yang\u0131nlar",
       "url": "https://open.spotify.com/track/4kjQ47cziTQ17YIA62KcgX"
@@ -15670,6 +15786,24 @@
       "duration_ms": 195750,
       "name": "\u00dczg\u00fcn\u00fcm A\u015fk\u0131m",
       "url": "https://open.spotify.com/track/27JIwRoqmSZ85M20Im6yGR"
+    },
+    {
+      "album": {
+        "name": "\u00dcz\u00fcle \u00dcz\u00fcle",
+        "url": "https://open.spotify.com/album/66UBruxwRDzhZqFq7mbH4v"
+      },
+      "artists": [
+        {
+          "name": "\u00d6zg\u00fcn",
+          "url": "https://open.spotify.com/artist/2DJNQjrMqbyGFax9mgHm3f"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190972,
+      "name": "\u00dcz\u00fcle \u00dcz\u00fcle",
+      "url": "https://open.spotify.com/track/5piwIDCOrNhoqt3CBGRvqG"
     },
     {
       "album": {

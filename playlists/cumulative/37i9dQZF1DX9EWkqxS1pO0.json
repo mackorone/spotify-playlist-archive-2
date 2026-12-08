@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Yeni favori sanat\u00e7\u0131n\u0131 ke\u015ffet \u26a1 Kapak: ARDA",
+  "description": "Yeni favori sanat\u00e7\u0131n\u0131 ke\u015ffet \u26a1 Kapak: \u00d6yk\u00fc",
   "name": "Ke\u015fif",
   "tracks": [
     {
@@ -38,6 +38,28 @@
       "duration_ms": 207048,
       "name": "8.10 Vapuru",
       "url": "https://open.spotify.com/track/76VAkfk8ECw0FrBSZ714ns"
+    },
+    {
+      "album": {
+        "name": "Ab-\u0131 Hayat",
+        "url": "https://open.spotify.com/album/5ZagR4T00wTmgKofAiOcVI"
+      },
+      "artists": [
+        {
+          "name": "Y\u0131ld\u0131z Batum",
+          "url": "https://open.spotify.com/artist/7ClcInZmA1L46PaB1fD11y"
+        },
+        {
+          "name": "Sinan T\u00f6kmeci",
+          "url": "https://open.spotify.com/artist/61kP58Jp5ifF9Bk4wa2hRC"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226500,
+      "name": "Ab-\u0131 Hayat",
+      "url": "https://open.spotify.com/track/0v0xYbtvfV2IRSqoPaN7H2"
     },
     {
       "album": {
@@ -232,7 +254,7 @@
       ],
       "date_added": "2026-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 175182,
       "name": "Akl\u0131nda Kim Var?",
       "url": "https://open.spotify.com/track/5rTEZu5um5xHiRzHz5UbSQ"
@@ -1270,7 +1292,7 @@
       ],
       "date_added": "2025-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 170204,
       "name": "Benden \u00d6te",
       "url": "https://open.spotify.com/track/6JfgPAQw0QReNRefKBu13n"
@@ -1742,6 +1764,24 @@
       "duration_ms": 196762,
       "name": "Bi\u00e7are",
       "url": "https://open.spotify.com/track/6f4Qvq0AoInO0Fd82Hs6Rl"
+    },
+    {
+      "album": {
+        "name": "B\u0130LMEM NEDEN",
+        "url": "https://open.spotify.com/album/4y8I0p20oYrDUtRHWQjkYd"
+      },
+      "artists": [
+        {
+          "name": "\u00d6yk\u00fc",
+          "url": "https://open.spotify.com/artist/4RhGRpWkUswnIi6vHMa0Jr"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126612,
+      "name": "B\u0130LMEM NEDEN",
+      "url": "https://open.spotify.com/track/2M1qpfu6wBX1EJ8nqXBREw"
     },
     {
       "album": {
@@ -2498,7 +2538,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 141170,
       "name": "Dilemma",
       "url": "https://open.spotify.com/track/13FS4vkbfSGZOBcXkGBdVx"
@@ -4100,7 +4140,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 187436,
       "name": "I Know That Look",
       "url": "https://open.spotify.com/track/2d3aHyiTobCRHHKL6M0dgP"
@@ -4377,6 +4417,24 @@
     },
     {
       "album": {
+        "name": "\u0130z B\u0131rak At",
+        "url": "https://open.spotify.com/album/71hIfkJBZivc7fS0aq3HqU"
+      },
+      "artists": [
+        {
+          "name": "Flow Line",
+          "url": "https://open.spotify.com/artist/5S5FOH9RRSlJZAMf7K1QYM"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205612,
+      "name": "\u0130z B\u0131rak At",
+      "url": "https://open.spotify.com/track/28DmAUAl3wDgULi60lmrAT"
+    },
+    {
+      "album": {
         "name": "\u0130zlerim",
         "url": "https://open.spotify.com/album/0Ytzk1Gaw628FXQR4tJOn1"
       },
@@ -4608,6 +4666,24 @@
       "duration_ms": 136296,
       "name": "kalp birdir hep",
       "url": "https://open.spotify.com/track/3t60hrWDDxnpXF7krbWfgD"
+    },
+    {
+      "album": {
+        "name": "Kalsan",
+        "url": "https://open.spotify.com/album/7KUmuZfuvY5TlwB6mjqQQD"
+      },
+      "artists": [
+        {
+          "name": "Gece \u00dc\u00e7 Gibi",
+          "url": "https://open.spotify.com/artist/2jO4VEwrbReJEEmQ7gViGP"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160410,
+      "name": "Kalsan",
+      "url": "https://open.spotify.com/track/37FJ7bwDtpftSvFQWWNtAF"
     },
     {
       "album": {
@@ -5174,7 +5250,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 161543,
       "name": "K\u0131rm\u0131z\u0131",
       "url": "https://open.spotify.com/track/2H1EYEz3tfEg7i5L3EY7Cg"
@@ -5214,7 +5290,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 395649,
       "name": "Lap Time",
       "url": "https://open.spotify.com/track/0ghlIyanEFKBmvAVREOuM2"
@@ -5448,7 +5524,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 158053,
       "name": "ne zor",
       "url": "https://open.spotify.com/track/2L4lmddZiZETz1sqnY9NDv"
@@ -7007,6 +7083,28 @@
     },
     {
       "album": {
+        "name": "su\u00e7 mu?",
+        "url": "https://open.spotify.com/album/3jx5I2nD8fPOiJC2OhVUwq"
+      },
+      "artists": [
+        {
+          "name": "UMAY",
+          "url": "https://open.spotify.com/artist/5FPrgudgRMLUTsb7va9niV"
+        },
+        {
+          "name": "yokolus",
+          "url": "https://open.spotify.com/artist/2ykQz9vrdaTaSY9cmAjqz3"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164776,
+      "name": "su\u00e7 mu?",
+      "url": "https://open.spotify.com/track/6hGvnlJQtVmXkHmd36Piyt"
+    },
+    {
+      "album": {
         "name": "s\u00f6yle",
         "url": "https://open.spotify.com/album/2FYQF7rXRJr2Fs6XH3UZUM"
       },
@@ -7516,6 +7614,24 @@
       "duration_ms": 196826,
       "name": "Var Olamaz Bu His",
       "url": "https://open.spotify.com/track/1ryRd66Ao9D5Cv9hzm8xgr"
+    },
+    {
+      "album": {
+        "name": "Vazge\u00e7tim",
+        "url": "https://open.spotify.com/album/3DQYlyub0IE9yVStz2ilLl"
+      },
+      "artists": [
+        {
+          "name": "Sita G\u00fcl Rose",
+          "url": "https://open.spotify.com/artist/6goYoaVGLVT5fabfeczPda"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154509,
+      "name": "Vazge\u00e7tim",
+      "url": "https://open.spotify.com/track/0AcedNocuajx7qPsN8YYC5"
     },
     {
       "album": {
@@ -8859,6 +8975,24 @@
     },
     {
       "album": {
+        "name": "Zaman\u0131 Geldi",
+        "url": "https://open.spotify.com/album/3OiePlmQa2V2RoXcobbRmx"
+      },
+      "artists": [
+        {
+          "name": "Kist",
+          "url": "https://open.spotify.com/artist/5bgbFOkPCLOAelQdiQiPcR"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228464,
+      "name": "Zaman\u0131 Geldi",
+      "url": "https://open.spotify.com/track/3UGL8Tj8oVAUlCU9rPVu6P"
+    },
+    {
+      "album": {
         "name": "ZARARDAN K\u00c2R",
         "url": "https://open.spotify.com/album/097XeUzCIX5f1a4xPvSV6N"
       },
@@ -9180,7 +9314,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 204049,
       "name": "\u00dczg\u00fcn\u00fcm Bu \u00c7a\u011fda",
       "url": "https://open.spotify.com/track/7I8JpTah8dlnEFEuGNChsV"

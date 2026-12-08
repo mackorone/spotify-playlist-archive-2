@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1uu0bFedEiZmJYPoqdB6uH">Shane MacGowan</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-101 songs - 5 hr 32 min
+104 songs - 5 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,7 +31,10 @@
 | [Fiesta](https://open.spotify.com/track/2UVuIquASNE8Sm2TSAW716) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [If I Should Fall from Grace with God \(Expanded Edition\)](https://open.spotify.com/album/4V92Puney9WxGPecKtLG4L) | 4:12 | 2026-11-12 |  |
 | [Five Green Queens and Jean](https://open.spotify.com/track/4KnUYJtlKDhU7PvBbVA7AI) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Hell's Ditch \(Expanded Edition\)](https://open.spotify.com/album/6vWXyEHqnvo4C5xniFTmR8) | 2:35 | 2026-11-12 |  |
 | [For the Dancing and the Dreaming](https://open.spotify.com/track/6tQa9SU9Bzs5y5zfctqOki) | [John Powell](https://open.spotify.com/artist/3EAHF3jdnHHdko5DBrhRUP), [Jon Thor Birgisson](https://open.spotify.com/artist/22ayr50bQdbc22zdAQnzLp), [Gerard Butler](https://open.spotify.com/artist/7H25O93TTUoaZ0ZaFk318U), [Craig Ferguson](https://open.spotify.com/artist/2PR2ENQmCqZieMHOA0XwCE), [Mary Jane Wells](https://open.spotify.com/artist/6ROxoxnCSQMA6WBNLtaGB1) | [How to Train Your Dragon 2 \(Music from the Motion Picture\)](https://open.spotify.com/album/1VYM3uIZXGJGa7T8jGHG5z) | 3:06 | 2026-11-12 |  |
+| [Fuss & Bother](https://open.spotify.com/track/3llFEZqk871ZWAjxnxAraG) | [The Nipple Erectors](https://open.spotify.com/artist/3nLjTbjn3m5epbqkS7iOox) | [Bops, Babes, Booze & Bovver](https://open.spotify.com/album/6OPMxKtXaSaaMzrQNvEOjx) | 1:51 | 2026-12-07 |  |
+| [Gabrielle](https://open.spotify.com/track/2pICpX4OCcgM9uLEiIA876) | [The Nips](https://open.spotify.com/artist/5t1CduS4KGAxtd99Ij4ebp) | [Bops, Babes, Booze & Bovver](https://open.spotify.com/album/6OPMxKtXaSaaMzrQNvEOjx) | 3:35 | 2026-12-07 |  |
 | [Greenland Whale Fisheries](https://open.spotify.com/track/7kAp9xBHBUni9n7O58c5Qx) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Red Roses for Me \(Expanded Edition\)](https://open.spotify.com/album/34iDTYlDC64HeosvJQ3VhK) | 2:35 | 2026-11-12 |  |
+| [Happy Song](https://open.spotify.com/track/6pRuewxMPMy5v3PsXi9bgN) | [The Nips](https://open.spotify.com/artist/5t1CduS4KGAxtd99Ij4ebp) | [1981: All Out Attack!](https://open.spotify.com/album/0pXt45xHyrXysYLXPOgffs) | 3:31 | 2026-12-07 |  |
 | [Haunted](https://open.spotify.com/track/4zr5Huevk5ji2MCRnxp7vu) | [Shane MacGowan](https://open.spotify.com/artist/68lZHeroea1NAuEDsfBUjv), [Sinéad O'Connor](https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1) | [Haunted](https://open.spotify.com/album/4T9R0uORv15JXYVI0sLG4c) | 4:12 | 2026-11-12 |  |
 | [Hell's Ditch](https://open.spotify.com/track/36u6quFQSCP359NyidRSXA) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Hell's Ditch \(Expanded Edition\)](https://open.spotify.com/album/6vWXyEHqnvo4C5xniFTmR8) | 3:04 | 2026-11-12 |  |
 | [House of the Gods](https://open.spotify.com/track/30nbWfJjuuZ9cCIcXAVGn8) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH) | [Hell's Ditch \(Expanded Edition\)](https://open.spotify.com/album/6vWXyEHqnvo4C5xniFTmR8) | 3:47 | 2026-11-12 |  |

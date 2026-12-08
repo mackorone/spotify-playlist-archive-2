@@ -4,7 +4,7 @@
 
 > Christian & Gospel songs for the whole family.
 
-158 songs - 8 hr 26 min
+159 songs - 8 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [Be Completely Changed](https://open.spotify.com/track/0C9hrk2mw80CQoUg3zVaPi) | [KidSpring](https://open.spotify.com/artist/1Aq18oenssiyNyaK5erdoc) | [You Amaze Me](https://open.spotify.com/album/6DiGaD1TK60EsCQjgGVHCY) | 2:32 | 2024-11-29 |  |
 | [Be Still \(Psalm 46:10\)](https://open.spotify.com/track/0Ie6BTfYSyMcvl845hGr94) | [Seeds Lullabies](https://open.spotify.com/artist/7wcNLUZ3LAHgSP4eIIX1oM) | [When You Lie Down: Lullabies & Scripture Songs, Vol\. 10](https://open.spotify.com/album/1nmoMC8L1uRXQIlD3k5q4k) | 4:02 | 2022-04-12 |  |
 | [Be Still \(Psalm 46:10\)](https://open.spotify.com/track/3DyECaH0ay8Eaq07c84Nno) | [Seeds Lullabies](https://open.spotify.com/artist/7wcNLUZ3LAHgSP4eIIX1oM) | [When You Lie Down: Lullabies & Scripture Songs](https://open.spotify.com/album/0P2udQEVujGJ5k3rZRuytt) | 4:02 | 2023-02-10 | 2024-04-19 |
+| [Be With You All \(2 Corinthians 13:14 ESV\)](https://open.spotify.com/track/3QKpxDAQwgF8z7IBGaRvKS) | [Seeds Kids Worship](https://open.spotify.com/artist/5kV2pC0biCYFh3y9HxgNkS) | [Be With You All \(2 Corinthians 13:14 ESV\)](https://open.spotify.com/album/5vxzamjeJ92drQMaEC9ZLo) | 2:27 | 2026-12-07 |  |
 | [Best Day of My Life](https://open.spotify.com/track/1A6or9Pbj0RDBKHyiujChc) | [JJ Heller](https://open.spotify.com/artist/7dq8KEwf0kQXJhM79iwcPh) | [Best Day of My Life](https://open.spotify.com/album/7dBJvgDpKP4aF9DzkRdz7u) | 3:16 | 2025-09-14 |  |
 | [Bible Verses](https://open.spotify.com/track/4vGcw8KkaT7Kku6XiQkJPG) | [Jesus Loves Me This I Know](https://open.spotify.com/artist/1UZbrri7CXJ15wMZbLczgU), [Cedarmont Kids](https://open.spotify.com/artist/0MCU2OpgnSB7rm5UPUMHgt) | [Bible Verses](https://open.spotify.com/album/5MaTb83UTPVSSD1KYqBVIL) | 2:11 | 2024-11-29 | 2026-10-20 |
 | [Blessed Be Your Name](https://open.spotify.com/track/1QctzVu5HOS1wJounaXEmb) | [Maranatha! Kids](https://open.spotify.com/artist/40JuNvEnk3vufsyLg9WX5n) | [Top 25 Kids' Praise Songs 2012](https://open.spotify.com/album/4LQGT35YB9CxVcSSp5NnbJ) | 3:40 | 2022-04-12 |  |
@@ -34,7 +35,7 @@
 | [Count It All Joy \(James 1:2\-4 ESV\)](https://open.spotify.com/track/0h3yPkO8gQSL9e6OpJxPOL) | [Seeds Kids Worship](https://open.spotify.com/artist/5kV2pC0biCYFh3y9HxgNkS) | [Count It All Joy \(James 1:2\-4 ESV\)](https://open.spotify.com/album/6JEWNXZqxJpo8mjAZtsvnl) | 2:29 | 2026-08-01 |  |
 | [Deep Cries Out](https://open.spotify.com/track/6vGaIY7HYRoYvl30oMg3G2) | [Bethel Music Kids](https://open.spotify.com/artist/5uIFbhzzOBLAauSYTVwnp1) | [Come Alive](https://open.spotify.com/album/0E5j1NrkMsc3SN85dzlRg8) | 5:05 | 2024-03-13 | 2024-04-19 |
 | [Deep Cries Out](https://open.spotify.com/track/6PCTbGecSbQlHp7CD4taCd) | [Bethel Music Kids](https://open.spotify.com/artist/5uIFbhzzOBLAauSYTVwnp1) | [Come Alive](https://open.spotify.com/album/4gddrbOk9PpDAsZeJ2jSxg) | 5:05 | 2024-03-13 |  |
-| [Do Not Fear \(Isaiah 41:10\) \- Kids Worship Edition](https://open.spotify.com/track/6cYB5DbQPghcNKYVKU8asy) | [Seeds Kids Worship](https://open.spotify.com/artist/5kV2pC0biCYFh3y9HxgNkS) | [Do Not Fear \(Isaiah 41:10\) \[Kids Worship Edition\]](https://open.spotify.com/album/4a20tlmhtbo5U4MTzxyd4n) | 2:38 | 2024-07-17 |  |
+| [Do Not Fear \(Isaiah 41:10\) \- Kids Worship Edition](https://open.spotify.com/track/6cYB5DbQPghcNKYVKU8asy) | [Seeds Kids Worship](https://open.spotify.com/artist/5kV2pC0biCYFh3y9HxgNkS) | [Do Not Fear \(Isaiah 41:10\) \[Kids Worship Edition\]](https://open.spotify.com/album/4a20tlmhtbo5U4MTzxyd4n) | 2:38 | 2024-07-17 | 2026-12-08 |
 | [Don't Forget \(Psalm 103\) \- Live](https://open.spotify.com/track/0vby1DkoToYD05zGRLeoWA) | [Shane & Shane](https://open.spotify.com/artist/2LFbgsbEhfilNpQYW7mied), [Kingdom Kids](https://open.spotify.com/artist/5ZEFkYy6VPMg1C4QssVKCZ) | [Worship in the Word, Vol\. 3 \(Live\)](https://open.spotify.com/album/2xj1Lu3FycIfZQNkZhmS9n) | 4:23 | 2024-03-13 |  |
 | [Even When](https://open.spotify.com/track/3UbecA1E2TzGHRGsEoK89U) | [Yancy](https://open.spotify.com/artist/3hm9cA8c92CwJnCIaGqaEu), [Little Praise Party](https://open.spotify.com/artist/58LoGVb6PvorhE0XwZwtYK) | [Even When](https://open.spotify.com/album/3EdWMarhtXqqaoZSso2TTn) | 3:27 | 2022-04-12 | 2024-07-18 |
 | [Every Move I Make](https://open.spotify.com/track/4WG8pqpoKbhT3av6DFEhWK) | [I Could Sing Kids Performers](https://open.spotify.com/artist/13sPKIaXpiW7mFr3cgCb02) | [I Could Sing Of Your Love Forever Kids](https://open.spotify.com/album/6M5aMxSlZFxbJtIz2wqzxj) | 3:05 | 2022-04-12 | 2024-03-14 |

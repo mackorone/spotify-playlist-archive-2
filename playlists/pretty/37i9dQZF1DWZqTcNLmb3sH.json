@@ -1,12 +1,12 @@
 {
   "description": "Check out the latest hits from Sandalwood!\nCover : Anna from Mexico",
-  "num_followers": 77335,
+  "num_followers": 77351,
   "original_name": "Latest Kannada",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANPIXOWxoU6WhYiIVVe0JX75Ydwz",
+  "snapshot_id": "AAAAACjkXOej7AiTfyaVbXrMVwve+tml",
   "tracks": [
     {
       "added_at": "2026-12-04 10:50:32",
@@ -123,6 +123,46 @@
       "duration_ms": 219847,
       "name": "Pabbar Theme Song (From \"Pabbar\")",
       "url": "https://open.spotify.com/track/2eqO58VGUXhNnC20r1M3B6"
+    },
+    {
+      "added_at": "2026-12-08 06:50:36",
+      "album": {
+        "name": "Suryodaya (From \"My BABY\")",
+        "url": "https://open.spotify.com/album/7sZ3NWOITwLtUrFp37vwbi"
+      },
+      "artists": [
+        {
+          "name": "Nakul Abhyankar",
+          "url": "https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD"
+        },
+        {
+          "name": "Nagarjun Sharma",
+          "url": "https://open.spotify.com/artist/0uXY8mYhnn5FqdsmxYbKbk"
+        },
+        {
+          "name": "Vasuki Vaibhav",
+          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
+        }
+      ],
+      "duration_ms": 218601,
+      "name": "Suryodaya (From \"My BABY\")",
+      "url": "https://open.spotify.com/track/25BqVrtqI2yJuKVI4qDQdU"
+    },
+    {
+      "added_at": "2026-12-08 06:52:01",
+      "album": {
+        "name": "BEDA BEDA",
+        "url": "https://open.spotify.com/album/7pDUIf8NfVK9Dlp0w8YdDp"
+      },
+      "artists": [
+        {
+          "name": "DEETOCX",
+          "url": "https://open.spotify.com/artist/47NZwnzAbq5fRaObML4tn3"
+        }
+      ],
+      "duration_ms": 139523,
+      "name": "BEDA BEDA",
+      "url": "https://open.spotify.com/track/47u1YEGlxCpibXzNi50xl7"
     },
     {
       "added_at": "2026-12-03 08:47:26",
@@ -1493,34 +1533,6 @@
       "url": "https://open.spotify.com/track/3XfaAITE5zBX7ytv2l9lUa"
     },
     {
-      "added_at": "2026-09-23 07:54:47",
-      "album": {
-        "name": "Enayya Saami (From \"Ranabaali\")",
-        "url": "https://open.spotify.com/album/3HXY8qDVkyZdL8jon0pHb6"
-      },
-      "artists": [
-        {
-          "name": "Ajay-Atul",
-          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
-        },
-        {
-          "name": "Karthik",
-          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
-        },
-        {
-          "name": "Shweta Mohan",
-          "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
-        },
-        {
-          "name": "Varadaraj Chikkaballapura",
-          "url": "https://open.spotify.com/artist/26UIfqGxK7O4AV0cDkN5uo"
-        }
-      ],
-      "duration_ms": 328029,
-      "name": "Enayya Saami (From \"Ranabaali\")",
-      "url": "https://open.spotify.com/track/5B053qNhyYgurI2PGEvdi8"
-    },
-    {
       "added_at": "2026-10-22 05:48:36",
       "album": {
         "name": "Sobage",
@@ -2183,34 +2195,6 @@
       "duration_ms": 213142,
       "name": "Kanne Oh Kanne",
       "url": "https://open.spotify.com/track/3LKwPvqLgMvg4mG5AZnbS7"
-    },
-    {
-      "added_at": "2026-09-21 06:31:22",
-      "album": {
-        "name": "Hulimari Hulimari (From \"Toss\")",
-        "url": "https://open.spotify.com/album/1NJfvX4BVqCKudQbDUkJuO"
-      },
-      "artists": [
-        {
-          "name": "Kadri Manikanth",
-          "url": "https://open.spotify.com/artist/0CTZkrzz9PYo5m9MvTymA0"
-        },
-        {
-          "name": "V Nagendra Prasad",
-          "url": "https://open.spotify.com/artist/0BLgMgfFCQWmye32Yrt6UU"
-        },
-        {
-          "name": "Divya Kumar",
-          "url": "https://open.spotify.com/artist/0NErdIJtuKBjtxKmlqaWdj"
-        },
-        {
-          "name": "Aishwarya Rangarajan",
-          "url": "https://open.spotify.com/artist/3qVTevOjwQnsH1AcCsp0jO"
-        }
-      ],
-      "duration_ms": 222242,
-      "name": "Hulimari Hulimari (From \"Toss\")",
-      "url": "https://open.spotify.com/track/4CZc7VSMPyivMFHee6h8yy"
     },
     {
       "added_at": "2026-09-23 07:54:47",

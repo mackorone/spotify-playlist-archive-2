@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 
 > Nousussa olevat hitit\. 🌪️
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,166 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,122 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,10 +40,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdJFpsr4Sn91.md) - [plain]
 | 30 | [BRATZIT](https://open.spotify.com/track/5vDouridCzcpAacDJWOabI) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [S4RA](https://open.spotify.com/artist/6UM1oztn0RG4yv1RBO2tJB) | [BRATZIT](https://open.spotify.com/album/2S610BWMRzl23pejgTQoXC) | 2:21 |
 | 31 | [Herkkisten liiga](https://open.spotify.com/track/7vVfrEznUhDS3o4CND3QNb) | [VIIVI](https://open.spotify.com/artist/3OrwN1mr1zEbdm0OqnPphh) | [Herkkisten liiga](https://open.spotify.com/album/5xKaloO6TrGWYP4x8fPeE8) | 3:05 |
 | 32 | [en tunne](https://open.spotify.com/track/6d3Wi6MvD5bxaPJajXBiZt) | [Ella Herold](https://open.spotify.com/artist/7sokmrbjchlLzeqcOrX9aM) | [en tunne](https://open.spotify.com/album/6cDfwvDCGoGFCPRb5A4FHb) | 3:01 |
-| 33 | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN) | [Diogi](https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM), [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z) | 3:02 |
+| 33 | [Edestakaisin](https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5) | [Edestakaisin](https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK) | 2:33 |
 | 34 | [Isosisko](https://open.spotify.com/track/1vRDoHBJzlpd9Vxviyb1Le) | [F](https://open.spotify.com/artist/38wI9qgPMb7FoMu2IrzXht) | [Isosisko](https://open.spotify.com/album/3zl7QoxDNRm3BAnqrWwhyO) | 2:44 |
 | 35 | [Miss Helsinki \(with meik & AB\)](https://open.spotify.com/track/4zHJILWfqn5mukqZUUa4bi) | [Victor Nordis](https://open.spotify.com/artist/1DAgitxRlJMroOghdSraJp), [meik](https://open.spotify.com/artist/3lWLx3XSIXTsTcWH30Xs95), [AB](https://open.spotify.com/artist/76sQrG5TTCfEKDqFhc2zWm) | [Miss Helsinki \(with meik & AB\)](https://open.spotify.com/album/10DCv3bWx2eYHuV8c5feC6) | 2:54 |
-| 36 | [Edestakaisin](https://open.spotify.com/track/6fONXxK5VYRSv4cFETHyBy) | [Diya](https://open.spotify.com/artist/7aVx10WNIKLScTvZm7oNk5) | [Edestakaisin](https://open.spotify.com/album/2DVilstn40JgfJzJmHgXpK) | 2:33 |
+| 36 | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN) | [Diogi](https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM), [Trebla](https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE) | [HULIGAANI \(feat\. Trebla\)](https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z) | 3:02 |
 | 37 | [Mielikuvitusta](https://open.spotify.com/track/5FhFbwrMFYU7WkWdkenPvR) | [Aali](https://open.spotify.com/artist/64o4iINH5TMOoQEsZsMSLf) | [Mielikuvitusta](https://open.spotify.com/album/0VMhBfd8rNpddav5BRBY4F) | 3:56 |
 | 38 | [Joki](https://open.spotify.com/track/1UIQksFc0StKMDjaTiuNOi) | [Coevisto](https://open.spotify.com/artist/6ntNjeOd8U1y1cFSdp6isr), [Ella Salo](https://open.spotify.com/artist/2vUt7sDnHhUm8TMouc3o0I) | [Joki](https://open.spotify.com/album/5RhuVQHcGxvdBpsmeYwdtB) | 3:18 |
 | 39 | [Monumentti](https://open.spotify.com/track/0WCLWNGw1uABf2TbHbMjWF) | [Lyyti](https://open.spotify.com/artist/1thzcI6KSWuEdFD35WJTtE) | [Monumentti](https://open.spotify.com/album/3FGHPCX492BVAK7SKN2LSF) | 3:57 |

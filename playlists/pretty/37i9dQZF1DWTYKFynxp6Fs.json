@@ -1,12 +1,12 @@
 {
   "description": "Every song that's Trending NOW from Malayalam! \nCover: ARJN, KDS, FIFTY4, Shreya Ghoshal",
-  "num_followers": 756113,
+  "num_followers": 756338,
   "original_name": "Trending Now Malayalam",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEgj79Pjq34PLPvhcEKKpUhkzT4A",
+  "snapshot_id": "AAAAAAnp5aXtSi6TEVfwWPoXFIkmkkmc",
   "tracks": [
     {
       "added_at": "2026-11-26 07:58:05",
@@ -225,6 +225,34 @@
       "url": "https://open.spotify.com/track/12wlJpuAbgMv0OaYmY3r5x"
     },
     {
+      "added_at": "2026-12-07 06:50:02",
+      "album": {
+        "name": "Hail Mary (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3MbnJnKOBqeWlsGWYDj15C"
+      },
+      "artists": [
+        {
+          "name": "Jakes Bejoy",
+          "url": "https://open.spotify.com/artist/3Q80PCEUBCiRhLSWdQApNt"
+        },
+        {
+          "name": "Mangli",
+          "url": "https://open.spotify.com/artist/1pDF5UltcypyatITA3Pduo"
+        },
+        {
+          "name": "Gowry Lekshmi",
+          "url": "https://open.spotify.com/artist/4Te1MOr4Y7E4lMvaeuyEjR"
+        },
+        {
+          "name": "B.K. Harinarayanan",
+          "url": "https://open.spotify.com/artist/2NwWBme8V5okH9vQWrNxAV"
+        }
+      ],
+      "duration_ms": 215142,
+      "name": "Viral Choondunne (From \"Hail Mary\")",
+      "url": "https://open.spotify.com/track/1hDXU8dxIZ3p9NkVtf6Gtg"
+    },
+    {
       "added_at": "2026-11-26 07:58:05",
       "album": {
         "name": "Punchiri",
@@ -249,24 +277,20 @@
       "url": "https://open.spotify.com/track/1CJOj6Bs5OIasNTROmfWFJ"
     },
     {
-      "added_at": "2026-11-26 07:58:05",
+      "added_at": "2026-12-07 06:50:02",
       "album": {
-        "name": "Engotta (From \"Balan - The Boy\")",
-        "url": "https://open.spotify.com/album/6ssQ39B1AZhU71M6hfQhCi"
+        "name": "Sankarabharanam",
+        "url": "https://open.spotify.com/album/7ceexhZPIgcEIFXAV1Icv3"
       },
       "artists": [
         {
-          "name": "Sushin Shyam",
-          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
-        },
-        {
-          "name": "Anwar Ali",
-          "url": "https://open.spotify.com/artist/6ccDjsU6h03TcrKOvBeiu2"
+          "name": "S. P. Balasubrahmanyam",
+          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
         }
       ],
-      "duration_ms": 203743,
-      "name": "Engotta - From \"Balan - The Boy\"",
-      "url": "https://open.spotify.com/track/2HGBTVv2WPLXuTbF2FoHyw"
+      "duration_ms": 240665,
+      "name": "Sankaraa Naadasareeraparaa",
+      "url": "https://open.spotify.com/track/40eaEmJNnUYXQoR94vyJkT"
     },
     {
       "added_at": "2026-11-26 07:58:05",
@@ -403,34 +427,6 @@
       "duration_ms": 252251,
       "name": "Mathara",
       "url": "https://open.spotify.com/track/3zH9aistSo96IOTfjl35tw"
-    },
-    {
-      "added_at": "2026-11-26 07:58:05",
-      "album": {
-        "name": "CHILLARA FLEX",
-        "url": "https://open.spotify.com/album/5DwJYu4wEeiZ4GJX1wkBbV"
-      },
-      "artists": [
-        {
-          "name": "ARJN",
-          "url": "https://open.spotify.com/artist/5j2JTk8JqepIgv1zxYOuIi"
-        },
-        {
-          "name": "KDS",
-          "url": "https://open.spotify.com/artist/41opZo9bHh8CZoIdR3IgP7"
-        },
-        {
-          "name": "FIFTY4",
-          "url": "https://open.spotify.com/artist/1NApv6DzDP19uLuxJ0CuuP"
-        },
-        {
-          "name": "RONN",
-          "url": "https://open.spotify.com/artist/6jw1jO7iGLcrQyXL1Ia0IW"
-        }
-      ],
-      "duration_ms": 142184,
-      "name": "CHILLARA FLEX",
-      "url": "https://open.spotify.com/track/1aAkDOxVXY9I0VyEuOgRY5"
     },
     {
       "added_at": "2026-11-26 07:58:05",

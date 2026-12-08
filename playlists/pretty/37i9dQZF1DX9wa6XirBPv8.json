@@ -1,6 +1,6 @@
 {
   "description": "feel it all. Cover: My Chemical Romance",
-  "num_followers": 1936296,
+  "num_followers": 1936177,
   "original_name": "Emo Forever",
   "owner": {
     "name": "Spotify",
@@ -879,22 +879,6 @@
     {
       "added_at": "2026-11-04 21:33:49",
       "album": {
-        "name": "Don't You Fake It",
-        "url": "https://open.spotify.com/album/6TyPSzd5rA2rQ9yLJJ1Gg2"
-      },
-      "artists": [
-        {
-          "name": "The Red Jumpsuit Apparatus",
-          "url": "https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo"
-        }
-      ],
-      "duration_ms": 149640,
-      "name": "False Pretense",
-      "url": "https://open.spotify.com/track/2ZICF8SFI5tHttaLJKMY1X"
-    },
-    {
-      "added_at": "2026-11-04 21:33:49",
-      "album": {
         "name": "All's Well That Ends Well",
         "url": "https://open.spotify.com/album/0OEsBt4DiKAGACbzmhwbaS"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 280866,
       "name": "Baby, You Wouldn't Last A Minute On The Creek",
       "url": "https://open.spotify.com/track/6p4jnIWFWyLz0zUo2RD9iu"
+    },
+    {
+      "added_at": "2026-11-04 21:33:49",
+      "album": {
+        "name": "Don't You Fake It",
+        "url": "https://open.spotify.com/album/6TyPSzd5rA2rQ9yLJJ1Gg2"
+      },
+      "artists": [
+        {
+          "name": "The Red Jumpsuit Apparatus",
+          "url": "https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo"
+        }
+      ],
+      "duration_ms": 149640,
+      "name": "False Pretense",
+      "url": "https://open.spotify.com/track/2ZICF8SFI5tHttaLJKMY1X"
     },
     {
       "added_at": "2026-11-04 21:33:49",
@@ -1599,22 +1599,6 @@
     {
       "added_at": "2026-11-04 21:33:49",
       "album": {
-        "name": "Clarity (Expanded Edition)",
-        "url": "https://open.spotify.com/album/0JfCEzWgcuUxrAUZw5eUT4"
-      },
-      "artists": [
-        {
-          "name": "Jimmy Eat World",
-          "url": "https://open.spotify.com/artist/3Ayl7mCk0nScecqOzvNp6s"
-        }
-      ],
-      "duration_ms": 229706,
-      "name": "Lucky Denver Mint",
-      "url": "https://open.spotify.com/track/2GtMBnQshzpr6kIInqTJVd"
-    },
-    {
-      "added_at": "2026-11-04 21:33:49",
-      "album": {
         "name": "One Fell Swoop",
         "url": "https://open.spotify.com/album/0zpPut1LDImgvq2ihslxOL"
       },
@@ -1627,6 +1611,22 @@
       "duration_ms": 183960,
       "name": "Polygraph, Right Now!",
       "url": "https://open.spotify.com/track/0eF0hwXeVzUimc5YA5IT6J"
+    },
+    {
+      "added_at": "2026-11-04 21:33:49",
+      "album": {
+        "name": "Clarity (Expanded Edition)",
+        "url": "https://open.spotify.com/album/0JfCEzWgcuUxrAUZw5eUT4"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Eat World",
+          "url": "https://open.spotify.com/artist/3Ayl7mCk0nScecqOzvNp6s"
+        }
+      ],
+      "duration_ms": 229706,
+      "name": "Lucky Denver Mint",
+      "url": "https://open.spotify.com/track/2GtMBnQshzpr6kIInqTJVd"
     },
     {
       "added_at": "2026-11-04 21:33:49",
@@ -1807,22 +1807,6 @@
     {
       "added_at": "2026-11-04 21:33:49",
       "album": {
-        "name": "For All Of This",
-        "url": "https://open.spotify.com/album/1XHeuN3lfBcSdW0u766VUk"
-      },
-      "artists": [
-        {
-          "name": "The Early November",
-          "url": "https://open.spotify.com/artist/2rxtSTPBJawYhQAXIpgEAi"
-        }
-      ],
-      "duration_ms": 210053,
-      "name": "I Want To Hear You Sad",
-      "url": "https://open.spotify.com/track/1pheXhVRP3TVjjf9PeYuOU"
-    },
-    {
-      "added_at": "2026-11-04 21:33:49",
-      "album": {
         "name": "Mean Everything To Nothing",
         "url": "https://open.spotify.com/album/5piFSrg34mjWz2mprT1a4s"
       },
@@ -1835,6 +1819,22 @@
       "duration_ms": 311440,
       "name": "Shake It Out",
       "url": "https://open.spotify.com/track/4oS1UEAjl1Fs2nCpOAbp9Q"
+    },
+    {
+      "added_at": "2026-11-04 21:33:49",
+      "album": {
+        "name": "For All Of This",
+        "url": "https://open.spotify.com/album/1XHeuN3lfBcSdW0u766VUk"
+      },
+      "artists": [
+        {
+          "name": "The Early November",
+          "url": "https://open.spotify.com/artist/2rxtSTPBJawYhQAXIpgEAi"
+        }
+      ],
+      "duration_ms": 210053,
+      "name": "I Want To Hear You Sad",
+      "url": "https://open.spotify.com/track/1pheXhVRP3TVjjf9PeYuOU"
     },
     {
       "added_at": "2026-11-04 21:33:49",
@@ -1967,22 +1967,6 @@
     {
       "added_at": "2026-11-04 21:33:49",
       "album": {
-        "name": "Maybe This Place Is The Same And We're Just Changing",
-        "url": "https://open.spotify.com/album/15hosvWOCdHKAhXNomH9Ln"
-      },
-      "artists": [
-        {
-          "name": "Real Friends",
-          "url": "https://open.spotify.com/artist/6dEtLwgmSI0hmfwTSjy8cw"
-        }
-      ],
-      "duration_ms": 201577,
-      "name": "Summer",
-      "url": "https://open.spotify.com/track/6IJPRTfpS3CkUy67iNCnIg"
-    },
-    {
-      "added_at": "2026-11-04 21:33:49",
-      "album": {
         "name": "Keep Doing What You're Doing",
         "url": "https://open.spotify.com/album/6CIF1X6UWZeUzsOEv1GzpH"
       },
@@ -1995,6 +1979,22 @@
       "duration_ms": 159931,
       "name": "Match & Tinder",
       "url": "https://open.spotify.com/track/1M5F0iablulCzXqiFSyRHI"
+    },
+    {
+      "added_at": "2026-11-04 21:33:49",
+      "album": {
+        "name": "Maybe This Place Is The Same And We're Just Changing",
+        "url": "https://open.spotify.com/album/15hosvWOCdHKAhXNomH9Ln"
+      },
+      "artists": [
+        {
+          "name": "Real Friends",
+          "url": "https://open.spotify.com/artist/6dEtLwgmSI0hmfwTSjy8cw"
+        }
+      ],
+      "duration_ms": 201577,
+      "name": "Summer",
+      "url": "https://open.spotify.com/track/6IJPRTfpS3CkUy67iNCnIg"
     },
     {
       "added_at": "2026-11-04 21:33:49",

@@ -4,7 +4,7 @@
 
 > These are some independent rock bands you need to hear.
 
-735 songs - 1 day 21 hr 6 min
+739 songs - 1 day 21 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [BAD GAME](https://open.spotify.com/track/7KwBjKoOlcjY1gl2rEVfpA) | [Condition Baker](https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu) | [BENNINGTON STREET](https://open.spotify.com/album/5Ggf3woWQiwf74Ls5vjnw6) | 4:14 | 2026-06-02 | 2026-08-08 |
 | [bad lover](https://open.spotify.com/track/4x6kXW5VVDFON1BaVI9OtG) | [Brake Loose](https://open.spotify.com/artist/0sklfNVhTLHQtAbLU1cqVA) | [bad lover](https://open.spotify.com/album/0M4u625Q69qPri1148zoe3) | 4:57 | 2026-03-27 | 2026-04-20 |
 | [Bad Medicine](https://open.spotify.com/track/5Cpj9SqRd6tON7qOQIYQhy) | [The Fuzes](https://open.spotify.com/artist/2FTrpNcKeBFvF9iKZa5kEA) | [Bad Medicine](https://open.spotify.com/album/418PEdXOglBn0sDniDXMdf) | 2:16 | 2026-09-17 | 2026-10-17 |
+| [Bad Omens](https://open.spotify.com/track/6avpcNvUmrYvdX0egVyjeU) | [The UNSOLVED](https://open.spotify.com/artist/2o8svnvt9r8DbgH2DHvtCO) | [Bad Omens](https://open.spotify.com/album/0uIbKWU808kXMrY9KJLRSD) | 3:53 | 2026-12-08 |  |
 | [BAIT](https://open.spotify.com/track/2uVSAVSODR0UyYzIZG9AY7) | [KXENIA](https://open.spotify.com/artist/4xGnce5EXkdJNeOxaZeYTL) | [BAIT](https://open.spotify.com/album/0HkWj6I4OOaAfAHuIciqBS) | 3:49 | 2026-08-26 |  |
 | [Balla da solo](https://open.spotify.com/track/5i2OJvqlBWWuBNC3FTqOPM) | [Gin Ozz](https://open.spotify.com/artist/6Mt0M4SfhEqzg7Jkxoee54) | [Balla da solo](https://open.spotify.com/album/6goetFqE7uwg4jYxk0THyA) | 3:20 | 2026-07-23 | 2026-08-25 |
 | [Baron Samedi](https://open.spotify.com/track/1TqhI39fe1XbZBkwRMmlrZ) | [Phantom Heart](https://open.spotify.com/artist/5BRfIfZqBuKXYbG3b9Errd) | [Phantom Heart](https://open.spotify.com/album/4DarEB0vxOHFVTDUnKWXi8) | 4:33 | 2026-01-28 | 2026-02-18 |
@@ -226,6 +227,7 @@
 | [Fantasia](https://open.spotify.com/track/3HQyqgoK7z6VY9bE8GlAli) | [Astratto](https://open.spotify.com/artist/1kQT4JN2XDrVdT4vubHCjw) | [Fantasia](https://open.spotify.com/album/4Qp6S6ln5GwDmTih32uJVf) | 6:10 | 2026-04-22 | 2026-06-13 |
 | [Fantasma](https://open.spotify.com/track/4wvVNCXf1kguUIw3HhJmxb) | [McNum](https://open.spotify.com/artist/6Audgp3gNSGtd1mcdKtfC3) | [Fantasma](https://open.spotify.com/album/5LJqq53VTPgWQmPA2X1osP) | 4:03 | 2026-11-06 |  |
 | [Farewell](https://open.spotify.com/track/27tcaTzyrakD3Upv0kNKhU) | [Barmy Rote](https://open.spotify.com/artist/0gsHnK7UzxQeEF0egFiX9W) | [Injustice For All](https://open.spotify.com/album/6X7jSbLl6gIQHXqn0772yt) | 6:05 | 2026-04-06 | 2026-05-08 |
+| [Father Time](https://open.spotify.com/track/6yG2tmhMQ1bUyPV55urRoq) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Father Time](https://open.spotify.com/album/1Pjg1qTNDTwtDUuSNNfraK) | 7:42 | 2026-12-08 |  |
 | [Favourite Saprophyte](https://open.spotify.com/track/2niIeFW2oI4tAX3Q5EagTO) | [One Dimensional Creatures](https://open.spotify.com/artist/7o6WniivmQftDih58zgQ8o) | [Tolerance Paradox](https://open.spotify.com/album/2Muk0rClwsvYyVGFBIGzJO) | 2:23 | 2025-12-13 | 2026-01-05 |
 | [Fentanyl Apocalypse](https://open.spotify.com/track/5SzfE5AOykHvXDnX2vt1o4) | [Magic Dragon](https://open.spotify.com/artist/0trHAWuVufxQLIZyPujytr) | [Metropolitan Degradation](https://open.spotify.com/album/1NyV58vxmbIYmhTGrIqmTg) | 3:18 | 2026-05-23 | 2026-08-08 |
 | [Festivus Rocks!](https://open.spotify.com/track/4PW4OeLpaAVituvNzEH6J5) | [The Lollygags](https://open.spotify.com/artist/2i8RjASHxZLub8hlOOHl6t) | [Festivus Rocks!](https://open.spotify.com/album/5elQ75PyN8McdSGT9WdtcK) | 2:17 | 2025-12-13 | 2026-01-05 |
@@ -446,6 +448,7 @@
 | [Of a Beautiful Dream](https://open.spotify.com/track/48T7NGSrmgHx40d3H3Iwl6) | [Static Switch](https://open.spotify.com/artist/6X1nrWVRY4Lz46bdn1h00M) | [Of a Beautiful Dream](https://open.spotify.com/album/7q1s3GZxJQ6CMES2udqaue) | 2:52 | 2026-04-06 | 2026-05-08 |
 | [Oh Lord \- DEMO](https://open.spotify.com/track/5B7Z958xoP5tSH4PAP0zwF) | [Lucy Benedetti](https://open.spotify.com/artist/1WKuen7Let4lgNPiKDVfl7) | [Oh Lord \(DEMO\)](https://open.spotify.com/album/3MNsjdaUPWdVKKMPXgj70g) | 3:36 | 2025-12-28 | 2026-01-21 |
 | [Old Enough](https://open.spotify.com/track/72Fx8gY38Wr9XxETrPEvKd) | [Harold Payne](https://open.spotify.com/artist/1BfgVctke9PP5LJDIWrUxC) | [Old Enough](https://open.spotify.com/album/7b6P1hUrUxbPTOXU4E7EkI) | 3:26 | 2026-08-19 | 2026-10-11 |
+| [Omitted from the Obituary](https://open.spotify.com/track/4xE4bKu27HwdG9Mk0Qfhi7) | [Richard Daub](https://open.spotify.com/artist/3blFR20whkRSrgXce4kemu) | [Richard Daub II](https://open.spotify.com/album/316gJgjIasKjY3HjGDgZ8I) | 5:27 | 2026-12-08 |  |
 | [On the Loose](https://open.spotify.com/track/7d1lvt879yCYPAGbpacM04) | [Middle Ages](https://open.spotify.com/artist/0NyhABi9Cb2nGLMMoG6KQF) | [On the Loose](https://open.spotify.com/album/7MWN8qgtZP8KKe5yS0SfmH) | 3:35 | 2025-11-26 | 2026-01-05 |
 | [Once More Again \(Alternative Version\)](https://open.spotify.com/track/0t7ydqOC1zuSjvidhHWWqB) | [Karyttah](https://open.spotify.com/artist/17QfBgyjtw9q54wXpTkXKu) | [Once More Again](https://open.spotify.com/album/2iK2jSzblXqV1SSozzXQU8) | 4:53 | 2026-08-17 | 2026-10-11 |
 | [One Life in a Second](https://open.spotify.com/track/3ejiegnz0P0wCBmDiVt6DS) | [Beyond the touch](https://open.spotify.com/artist/7lhZrZDGFVZFlw86EmXo93) | [One Life in a Second](https://open.spotify.com/album/31tJrwZLvVxTmiDHo7I5es) | 4:41 | 2026-07-13 | 2026-08-08 |
@@ -716,6 +719,7 @@
 | [White Devil](https://open.spotify.com/track/2FOLmxfAX5oQiOYanJccZ0) | [Until They Burn Me](https://open.spotify.com/artist/3Zis2Av9VCMKGso58CsrgH) | [A Carnival of Reveries](https://open.spotify.com/album/3PEtGxaEPDtWziE2OUrd6G) | 4:42 | 2025-11-29 | 2025-12-28 |
 | [White Line Fever](https://open.spotify.com/track/1kG0A9VkVKX5riGW3zauDV) | [Brian Lawless](https://open.spotify.com/artist/0j6sH1kk0VgjHu6xrCn674) | [Moonshine](https://open.spotify.com/album/5cMWXD5EcUKgQPyuzecdnA) | 3:38 | 2026-09-08 | 2026-10-11 |
 | [Why](https://open.spotify.com/track/5FFX1vAs5yODkw76iHDB6U) | [Hazy Lane](https://open.spotify.com/artist/5NmnqhUJhyRm9Cp2zvhIu0) | [Why](https://open.spotify.com/album/1rVmJDMzgfXv1enZfIWeUZ) | 3:33 | 2026-10-10 | 2026-11-23 |
+| [Wildfire](https://open.spotify.com/track/6b6zHUqfljsAoNdSwr4sIe) | [finding light](https://open.spotify.com/artist/6KC3fFczcODdiMKk0RzsFX) | [Wildfire](https://open.spotify.com/album/6Phdnlfh3jH3okO1HFRxdT) | 2:52 | 2026-12-08 |  |
 | [Wilhelm Scream](https://open.spotify.com/track/6utT15xnEIQAvvhtB4UTRv) | [The Galacticas](https://open.spotify.com/artist/3OqM9wx94VLVevksMclrGI) | [Pixels and Poetry](https://open.spotify.com/album/4uAPVQZQXh00bC51MVWLgq) | 3:26 | 2026-04-15 | 2026-06-13 |
 | [Wings to go back](https://open.spotify.com/track/6Xn61zWFMyCP6U8977UTXM) | [SOAVE](https://open.spotify.com/artist/67OEL9vCpXIheb7L9WpPCG) | [Wings to go back](https://open.spotify.com/album/59zHfQ01fPeXk15jkFSG4G) | 3:53 | 2026-04-02 | 2026-04-20 |
 | [Wish Me Luck](https://open.spotify.com/track/1H1y2fumUdS2YiKPxHJ4jl) | [Carl Schonbeck](https://open.spotify.com/artist/64G455sXZCInt8gPhAe7mF) | [Twenty\-Four Seven](https://open.spotify.com/album/6kGDbKew5FJ0AUErB6gyty) | 3:06 | 2026-01-17 | 2026-02-18 |

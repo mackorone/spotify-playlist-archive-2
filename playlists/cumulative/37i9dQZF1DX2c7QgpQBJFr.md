@@ -4,7 +4,7 @@
 
 > la nuova scena pop 🇮🇹 Will in cover
 
-1,702 songs - 3 day 9 hr 34 min
+1,703 songs - 3 day 9 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -616,7 +616,7 @@
 | [GUARDO AVANTI](https://open.spotify.com/track/7wnjMZAqhqlUBHoi1JtztI) | [Markiese](https://open.spotify.com/artist/3raaszvUEmOauJOMrrhg4I), [Effebre](https://open.spotify.com/artist/3gR1Jz8vQDTXCdWApUGEzo) | [GUARDO AVANTI](https://open.spotify.com/album/2NYsMcagPoWR6OiN4N5KZW) | 2:14 | 2026-05-07 | 2026-05-29 |
 | [guerrilla](https://open.spotify.com/track/6u27XZezH7efSRvQkQYH1K) | [SANTI FRANCESI](https://open.spotify.com/artist/3VsF47TUmv6WPsWjICe8VR) | [guerrilla](https://open.spotify.com/album/0hqO1ZuUvtDl7AycMEyC8p) | 2:09 | 2026-05-28 | 2026-09-11 |
 | [Guilty Pleasure](https://open.spotify.com/track/4PfEKbg8CrOOBimaK6OElN) | [Alo](https://open.spotify.com/artist/1hPkkQRvcVFnvB3Zo29UyF) | [OMO](https://open.spotify.com/album/4EyclYuGLRysghH6JVQ8D9) | 2:19 | 2025-07-17 | 2025-09-19 |
-| [HAI SCELTO](https://open.spotify.com/track/1EKqBf7vzQvN7UqPL7Dd6d) | [VOLPI](https://open.spotify.com/artist/5wmojKMSezsXJ9pRUaVUJ7) | [HAI SCELTO](https://open.spotify.com/album/49HGZ2XwL03hnbkH2T5oUa) | 2:58 | 2026-11-12 |  |
+| [HAI SCELTO](https://open.spotify.com/track/1EKqBf7vzQvN7UqPL7Dd6d) | [VOLPI](https://open.spotify.com/artist/5wmojKMSezsXJ9pRUaVUJ7) | [HAI SCELTO](https://open.spotify.com/album/49HGZ2XwL03hnbkH2T5oUa) | 2:58 | 2026-11-12 | 2026-12-08 |
 | [Hai Sonno Per Niente](https://open.spotify.com/track/4qxK8wAsQQy5NBsUCydHte) | [Arden](https://open.spotify.com/artist/38PbHju77F8TBo3ByW4HiI) | [Hai Sonno Per Niente](https://open.spotify.com/album/2PJKW48pmQB4du0JlNLhRL) | 2:51 | 2026-06-04 | 2026-06-26 |
 | [Hala](https://open.spotify.com/track/4jmiQoFHUzC3B6qqR53Aib) | [TÄRA](https://open.spotify.com/artist/0ez4Y0vHwlRCrqGIkChC3Q) | [Zefiro](https://open.spotify.com/album/3VOsi9RXEkF1MLLmTXKyUw) | 1:59 | 2026-05-14 | 2026-06-05 |
 | [Halo](https://open.spotify.com/track/6zjlQ39iHKMaPcY9Fz4d9e) | [Samurai Jay](https://open.spotify.com/artist/2n0Ki4A5tKTEloq3WCt1IH), [Vito Salamanca](https://open.spotify.com/artist/2QJ1AReDewmz4fcRhGxW6Y) | [Halo](https://open.spotify.com/album/4t5euIQosseN76E6f3b8NF) | 2:17 | 2025-06-12 | 2026-06-19 |
@@ -1587,6 +1587,7 @@
 | [tutta aggrovigliata](https://open.spotify.com/track/6RRIGE36lI16mKi56epMBo) | [Cecile](https://open.spotify.com/artist/2V71DNcQsRW0Vp8vCOy9Vw), [Marco Kotov](https://open.spotify.com/artist/3Jki1jwC8xuHNdT6rpbokG) | [ypsilon](https://open.spotify.com/album/34ccA3nkdc9F1OBWXWYyE1) | 4:29 | 2026-06-04 | 2026-06-26 |
 | [Tutta La Notte](https://open.spotify.com/track/1UR2aaZOrbtIo9p5neDFPV) | [Ophelia Lia](https://open.spotify.com/artist/3VBPvCalDAaE5MJHkMAuDk) | [Tutta La Notte](https://open.spotify.com/album/4b9cgMhiyPQ52e7TVXriKg) | 3:12 | 2024-09-12 | 2024-11-08 |
 | [tutta vera](https://open.spotify.com/track/06I7vpjdfG0D7c9eOvC2CU) | [SANTI FRANCESI](https://open.spotify.com/artist/3VsF47TUmv6WPsWjICe8VR) | [tutta vera](https://open.spotify.com/album/7AqEBqBlUnAxfQ3cELhFD5) | 3:19 | 2024-06-27 | 2024-09-06 |
+| [tuttaunavitachetiaspetto](https://open.spotify.com/track/41i0LYQzsDywjXsPaLdKcE) | [sarazais](https://open.spotify.com/artist/0xpVrKxcREM1P9xe583gtt) | [tuttaunavitachetiaspetto](https://open.spotify.com/album/0XAfvd9TiW6TBVB36Lplyz) | 2:54 | 2026-12-08 |  |
 | [TUTTE LE COSE CHE HO AMATO](https://open.spotify.com/track/5q5wZrlkbRRbgztuHpwH2M) | [Iperiixo](https://open.spotify.com/artist/0WKv1YjYjSTv95Yoz4B7Qv) | [TUTTE LE COSE CHE HO AMATO](https://open.spotify.com/album/67ZYVH3kZzqyCkG5WFRZ8j) | 2:52 | 2026-11-05 | 2026-11-27 |
 | [Tutte Le Volte](https://open.spotify.com/track/1yYvcF24kA14z1j5DMooNL) | [Sidy](https://open.spotify.com/artist/2IOEe6ANL1phlCwnIhf0wT) | [Tutte Le Volte](https://open.spotify.com/album/70SXgzbQ4tSpTlCg39wpaQ) | 3:00 | 2024-11-14 | 2025-01-17 |
 | [tuttelesere](https://open.spotify.com/track/1MNQgtd0KLCF9sLTjqLC7C) | [Martina Grillo](https://open.spotify.com/artist/3eATOhqJn8TM3qCyIrG35Q) | [tuttelesere](https://open.spotify.com/album/0bz0eLzTkp97q54r8t58tw) | 2:33 | 2025-12-04 | 2026-01-23 |

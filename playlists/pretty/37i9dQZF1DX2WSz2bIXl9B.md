@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2WSz2bIXl9B.md) - [plain]
 
 > Pódcasts que necesitas mantener en tu RADAR: Terapia de Parejas, Ahora me entero, Querido Pícaro, Chronically Online y Pareja in Crime.<br/><br/>En portada, Pareja in Crime
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,446 likes - 20 songs - 21 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,445 likes - 20 songs - 21 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

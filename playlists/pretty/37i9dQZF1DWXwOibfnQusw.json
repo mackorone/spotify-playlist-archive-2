@@ -1,15 +1,31 @@
 {
   "description": "Music Cristiana para toda la familia!",
-  "num_followers": 2439,
+  "num_followers": 2446,
   "original_name": "Ni\u00f1os Cristianos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAxNqojcPrSYYeH5NM75yOGEY9s2",
+  "snapshot_id": "AAAAAA71wV5M9NPjIUYHEI4AHmMP7EOV",
   "tracks": [
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Grande Es el Se\u00f1or",
+        "url": "https://open.spotify.com/album/127zvUZME3NL01sSaC9wIq"
+      },
+      "artists": [
+        {
+          "name": "Coro Alegria",
+          "url": "https://open.spotify.com/artist/56TFN5FLx50mR6SzLZ5aCJ"
+        }
+      ],
+      "duration_ms": 136280,
+      "name": "Yo Te Alabo de Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/46EFrvB241699KfRrG7GEe"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Agradecido",
         "url": "https://open.spotify.com/album/7B1bhXT3PyV2LP6zO1yHUN"
@@ -25,7 +41,23 @@
       "url": "https://open.spotify.com/track/4gGm3mnfUJvo3nj4wi2nVc"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Dios Tiene El Mundo Entero En Sus Manos",
+        "url": "https://open.spotify.com/album/0bSg1r7uY4rMsvVpRBrIuJ"
+      },
+      "artists": [
+        {
+          "name": "Heaven Kids",
+          "url": "https://open.spotify.com/artist/0WwWByYGi6y9Nvd7sse9D2"
+        }
+      ],
+      "duration_ms": 132244,
+      "name": "Dios Tiene El Mundo Entero En Sus Manos",
+      "url": "https://open.spotify.com/track/6BAGxFPUn9UuRXsxWGen5Y"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Canciones Cristianas para Ni\u00f1os",
         "url": "https://open.spotify.com/album/5pLXgf6RTuAECVBholK2ly"
@@ -41,26 +73,26 @@
       "url": "https://open.spotify.com/track/3fL7nixcmR0Oza3J8tIxfr"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "\u00a1Viva la Fe, Viva la Esperanza!",
-        "url": "https://open.spotify.com/album/5shPSlRdDiaiXRiFJz1V1R"
+        "name": "Dios Es Bueno Y Fiel",
+        "url": "https://open.spotify.com/album/0zHTHjMKiyBpHhtcULYai3"
       },
       "artists": [
         {
-          "name": "Ni\u00f1os Cantores Verbo Divino",
-          "url": "https://open.spotify.com/artist/3GEUOBCtlusAQO3rKsUYhU"
+          "name": "Heaven Kids",
+          "url": "https://open.spotify.com/artist/0WwWByYGi6y9Nvd7sse9D2"
         }
       ],
-      "duration_ms": 147013,
-      "name": "Dios Es Amor",
-      "url": "https://open.spotify.com/track/17MQ9P5y3CNy75tBJYsIEa"
+      "duration_ms": 126222,
+      "name": "Dios Es Bueno Y Fiel",
+      "url": "https://open.spotify.com/track/4wSUJhBTCpbKVJdthAaXrg"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "No par\u00f3 de llover",
-        "url": "https://open.spotify.com/album/7I6Rq4NsgLRv4f4GRVbDFI"
+        "name": "\u00a1Cu\u00e1n Grande es \u00c9l!",
+        "url": "https://open.spotify.com/album/3Ll8lkp4S31cIJ0NWLxTlb"
       },
       "artists": [
         {
@@ -68,28 +100,32 @@
           "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
         }
       ],
-      "duration_ms": 143274,
-      "name": "No par\u00f3 de llover",
-      "url": "https://open.spotify.com/track/5kTS85ShJ4j120EFbkBBzh"
+      "duration_ms": 152825,
+      "name": "\u00a1Cu\u00e1n Grande es \u00c9l!",
+      "url": "https://open.spotify.com/track/1KSD3oX8qmFwYZyw8WGmlp"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "Los Talentos",
-        "url": "https://open.spotify.com/album/2WdTBVLZeEFkhpRZAM1nXp"
+        "name": "El Arca De No\u00e9",
+        "url": "https://open.spotify.com/album/74HykVpLyvZVIGKc2PuHJX"
       },
       "artists": [
         {
-          "name": "In Christ Kids",
-          "url": "https://open.spotify.com/artist/2gb7Y0cqEcAofKviKJWHtp"
+          "name": "Celeste",
+          "url": "https://open.spotify.com/artist/1X2tZlyH0TiT4meZhMQWfp"
+        },
+        {
+          "name": "Canticuentos",
+          "url": "https://open.spotify.com/artist/4R4q5rN3KAEFfLvpC94T2j"
         }
       ],
-      "duration_ms": 222299,
-      "name": "Los Talentos",
-      "url": "https://open.spotify.com/track/0lRgkxtBOsFs8O5xo1AAK3"
+      "duration_ms": 193584,
+      "name": "El Arca De No\u00e9",
+      "url": "https://open.spotify.com/track/50eXwQfF7bQcWzCelIG1h1"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Agradecido",
         "url": "https://open.spotify.com/album/7B1bhXT3PyV2LP6zO1yHUN"
@@ -105,7 +141,7 @@
       "url": "https://open.spotify.com/track/1BYjwl50ZTPXJfLLf4tO6l"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Canciones Cristianas para Ni\u00f1os",
         "url": "https://open.spotify.com/album/5pLXgf6RTuAECVBholK2ly"
@@ -121,7 +157,55 @@
       "url": "https://open.spotify.com/track/7mhTn1WILa52WAk329YBQC"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "\u00a1Viva la Fe, Viva la Esperanza!",
+        "url": "https://open.spotify.com/album/5shPSlRdDiaiXRiFJz1V1R"
+      },
+      "artists": [
+        {
+          "name": "Ni\u00f1os Cantores Verbo Divino",
+          "url": "https://open.spotify.com/artist/3GEUOBCtlusAQO3rKsUYhU"
+        }
+      ],
+      "duration_ms": 147013,
+      "name": "Dios Es Amor",
+      "url": "https://open.spotify.com/track/17MQ9P5y3CNy75tBJYsIEa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Jes\u00fas Mi Capit\u00e1n",
+        "url": "https://open.spotify.com/album/3KccNlVBTeL8wzHDpSza7k"
+      },
+      "artists": [
+        {
+          "name": "Peque\u00f1os H\u00e9roes",
+          "url": "https://open.spotify.com/artist/3tSxZVvYNRN21aZRRj0Ixg"
+        }
+      ],
+      "duration_ms": 165302,
+      "name": "Jes\u00fas Mi Capit\u00e1n",
+      "url": "https://open.spotify.com/track/5ZhEWpTyy6EA7tIXQdiKuI"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "No par\u00f3 de llover",
+        "url": "https://open.spotify.com/album/7I6Rq4NsgLRv4f4GRVbDFI"
+      },
+      "artists": [
+        {
+          "name": "Biper Y Sus Amigos",
+          "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
+        }
+      ],
+      "duration_ms": 143274,
+      "name": "No par\u00f3 de llover",
+      "url": "https://open.spotify.com/track/5kTS85ShJ4j120EFbkBBzh"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "A Danzar",
         "url": "https://open.spotify.com/album/5j00peGbFZlbph2dlQsZD1"
@@ -141,39 +225,7 @@
       "url": "https://open.spotify.com/track/5JJMWmzo2cWqHewyS8mnyp"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Cuando yo escucho el \u00a1miau, miau, miau!",
-        "url": "https://open.spotify.com/album/2Dx8LkBcbxmBgKAXgOzmj8"
-      },
-      "artists": [
-        {
-          "name": "Biper Y Sus Amigos",
-          "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
-        }
-      ],
-      "duration_ms": 140662,
-      "name": "Cuando yo escucho el \u00a1miau, miau, miau!",
-      "url": "https://open.spotify.com/track/3XnQMj2uZMzUaPrNfbn8rT"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Dios es",
-        "url": "https://open.spotify.com/album/03YCMCCrDXvU38o2E5vMm9"
-      },
-      "artists": [
-        {
-          "name": "Lifetree Kids",
-          "url": "https://open.spotify.com/artist/0WlbBY0t3hNDiAubKTSHAW"
-        }
-      ],
-      "duration_ms": 138020,
-      "name": "Dios es",
-      "url": "https://open.spotify.com/track/6stYPaNZhAYBbzQkVVKlCF"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Canta Y Rie",
         "url": "https://open.spotify.com/album/6DVmSe200tVimu1cLGwUkG"
@@ -189,7 +241,7 @@
       "url": "https://open.spotify.com/track/3wHJTYvg75zrP0iXYcxrVQ"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "No Hay Lugar M\u00e1s Alto",
         "url": "https://open.spotify.com/album/26iKn1gikP7rCaL7yVsLpU"
@@ -209,7 +261,7 @@
       "url": "https://open.spotify.com/track/7GprxftlfJVlGnkVfxhegJ"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Grandes Promesas",
         "url": "https://open.spotify.com/album/4amlLsph2ZhuQvSwRtBcdQ"
@@ -225,7 +277,7 @@
       "url": "https://open.spotify.com/track/1KMOWC6BE1OeE5uim8VT2g"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "La Vaca Tita",
         "url": "https://open.spotify.com/album/2g9IxC1lhO9sKoxP7TSksR"
@@ -241,23 +293,7 @@
       "url": "https://open.spotify.com/track/2yovTUgzyJ6naFFq0wjdBc"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Fuerza y Movimiento",
-        "url": "https://open.spotify.com/album/5KzC1eJSOrCtlPQ2SvlbBM"
-      },
-      "artists": [
-        {
-          "name": "Biper Y Sus Amigos",
-          "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
-        }
-      ],
-      "duration_ms": 124410,
-      "name": "Fuerza y Movimiento",
-      "url": "https://open.spotify.com/track/70Y52BJMJP4avDjtdlEUjZ"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Quiero Conocer A Jes\u00fas",
         "url": "https://open.spotify.com/album/0AexjlzRjmXT5ix9GNKHOK"
@@ -277,7 +313,23 @@
       "url": "https://open.spotify.com/track/3as9Rl3GJ1pP03e4Wxn8c5"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "\u00a1Viva la Fe, Viva la Esperanza!",
+        "url": "https://open.spotify.com/album/5shPSlRdDiaiXRiFJz1V1R"
+      },
+      "artists": [
+        {
+          "name": "Ni\u00f1os Cantores Verbo Divino",
+          "url": "https://open.spotify.com/artist/3GEUOBCtlusAQO3rKsUYhU"
+        }
+      ],
+      "duration_ms": 149760,
+      "name": "Cuidado Mis Ojitos al Mirar",
+      "url": "https://open.spotify.com/track/30IXNi5WlQcTfAHRGzXc53"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Que Se Llene Tu Casa",
         "url": "https://open.spotify.com/album/7dMAKj2uWzdtjrEVE4ZEAm"
@@ -297,23 +349,7 @@
       "url": "https://open.spotify.com/track/3QtTQ2uFHqHqMj3IWYpjQb"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "\u00a1Viva la Fe, Viva la Esperanza!",
-        "url": "https://open.spotify.com/album/5shPSlRdDiaiXRiFJz1V1R"
-      },
-      "artists": [
-        {
-          "name": "Ni\u00f1os Cantores Verbo Divino",
-          "url": "https://open.spotify.com/artist/3GEUOBCtlusAQO3rKsUYhU"
-        }
-      ],
-      "duration_ms": 149760,
-      "name": "Cuidado Mis Ojitos al Mirar",
-      "url": "https://open.spotify.com/track/30IXNi5WlQcTfAHRGzXc53"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "10 Veces M\u00e1s",
         "url": "https://open.spotify.com/album/1gcnkGsPkendVYFt9ASKD6"
@@ -329,23 +365,39 @@
       "url": "https://open.spotify.com/track/5gbSJRXXRngWqmfZbaRqxN"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "Jes\u00fas Mi Capit\u00e1n",
-        "url": "https://open.spotify.com/album/3KccNlVBTeL8wzHDpSza7k"
+        "name": "Cuando yo escucho el \u00a1miau, miau, miau!",
+        "url": "https://open.spotify.com/album/2Dx8LkBcbxmBgKAXgOzmj8"
       },
       "artists": [
         {
-          "name": "Peque\u00f1os H\u00e9roes",
-          "url": "https://open.spotify.com/artist/3tSxZVvYNRN21aZRRj0Ixg"
+          "name": "Biper Y Sus Amigos",
+          "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
         }
       ],
-      "duration_ms": 165302,
-      "name": "Jes\u00fas Mi Capit\u00e1n",
-      "url": "https://open.spotify.com/track/5ZhEWpTyy6EA7tIXQdiKuI"
+      "duration_ms": 140662,
+      "name": "Cuando yo escucho el \u00a1miau, miau, miau!",
+      "url": "https://open.spotify.com/track/3XnQMj2uZMzUaPrNfbn8rT"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "El Patito Juan Cumbia FAST",
+        "url": "https://open.spotify.com/album/09BYIj6kWtpYI6J4HywSyU"
+      },
+      "artists": [
+        {
+          "name": "Heaven Kids",
+          "url": "https://open.spotify.com/artist/0WwWByYGi6y9Nvd7sse9D2"
+        }
+      ],
+      "duration_ms": 191709,
+      "name": "El Patito Juan Cumbia FAST",
+      "url": "https://open.spotify.com/track/1mwl4AsKqoebaBoqdqBz6c"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Verano Con Jes\u00fas",
         "url": "https://open.spotify.com/album/4XRuN8MX1YcoWisEwV2ljn"
@@ -361,7 +413,23 @@
       "url": "https://open.spotify.com/track/4cQfWBzuw1CawGIxjADbfa"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Los Talentos",
+        "url": "https://open.spotify.com/album/2WdTBVLZeEFkhpRZAM1nXp"
+      },
+      "artists": [
+        {
+          "name": "In Christ Kids",
+          "url": "https://open.spotify.com/artist/2gb7Y0cqEcAofKviKJWHtp"
+        }
+      ],
+      "duration_ms": 222299,
+      "name": "Los Talentos",
+      "url": "https://open.spotify.com/track/0lRgkxtBOsFs8O5xo1AAK3"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "El Guerrero David",
         "url": "https://open.spotify.com/album/0slP2biIxokHqSumBe0Mvt"
@@ -381,7 +449,23 @@
       "url": "https://open.spotify.com/track/7DvTLiPIjB04LonPbAp73A"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Fuerza y Movimiento",
+        "url": "https://open.spotify.com/album/5KzC1eJSOrCtlPQ2SvlbBM"
+      },
+      "artists": [
+        {
+          "name": "Biper Y Sus Amigos",
+          "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
+        }
+      ],
+      "duration_ms": 124410,
+      "name": "Fuerza y Movimiento",
+      "url": "https://open.spotify.com/track/70Y52BJMJP4avDjtdlEUjZ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Rompecabezas",
         "url": "https://open.spotify.com/album/4B9XjpBnhILvNXCFGPBGd5"
@@ -397,39 +481,7 @@
       "url": "https://open.spotify.com/track/0BNEWo5YxjTfd9cZYhD15I"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Hey hacia el Arca",
-        "url": "https://open.spotify.com/album/3h1okivxEWBxeqA1QzKBNn"
-      },
-      "artists": [
-        {
-          "name": "Papel Mach\u00e9 Kids",
-          "url": "https://open.spotify.com/artist/3mzFjP2aZNl0FXP4TswE83"
-        }
-      ],
-      "duration_ms": 194531,
-      "name": "Hey hacia el Arca",
-      "url": "https://open.spotify.com/track/3Zk6VgYEVsEelFFrSLJqLm"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Grande Es el Se\u00f1or",
-        "url": "https://open.spotify.com/album/127zvUZME3NL01sSaC9wIq"
-      },
-      "artists": [
-        {
-          "name": "Coro Alegria",
-          "url": "https://open.spotify.com/artist/56TFN5FLx50mR6SzLZ5aCJ"
-        }
-      ],
-      "duration_ms": 136280,
-      "name": "Yo Te Alabo de Coraz\u00f3n",
-      "url": "https://open.spotify.com/track/46EFrvB241699KfRrG7GEe"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Se Fuerte y Fiel (Ester)",
         "url": "https://open.spotify.com/album/1w6wXQQFMDXgjpZ6HWkBIq"
@@ -445,7 +497,7 @@
       "url": "https://open.spotify.com/track/6wOMhNcTwPedGs5wANNQSE"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "10 Veces M\u00e1s",
         "url": "https://open.spotify.com/album/1gcnkGsPkendVYFt9ASKD6"
@@ -461,7 +513,23 @@
       "url": "https://open.spotify.com/track/2hnAkfaKzF6aODzvixKtnh"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Dios es",
+        "url": "https://open.spotify.com/album/03YCMCCrDXvU38o2E5vMm9"
+      },
+      "artists": [
+        {
+          "name": "Lifetree Kids",
+          "url": "https://open.spotify.com/artist/0WlbBY0t3hNDiAubKTSHAW"
+        }
+      ],
+      "duration_ms": 138020,
+      "name": "Dios es",
+      "url": "https://open.spotify.com/track/6stYPaNZhAYBbzQkVVKlCF"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Tus Cuerdas De Amor",
         "url": "https://open.spotify.com/album/79nTtbZUKxTAPEENJFbUG9"
@@ -481,7 +549,23 @@
       "url": "https://open.spotify.com/track/7yMlFK4sLlG4ywbHV9vk5L"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Hey hacia el Arca",
+        "url": "https://open.spotify.com/album/3h1okivxEWBxeqA1QzKBNn"
+      },
+      "artists": [
+        {
+          "name": "Papel Mach\u00e9 Kids",
+          "url": "https://open.spotify.com/artist/3mzFjP2aZNl0FXP4TswE83"
+        }
+      ],
+      "duration_ms": 194531,
+      "name": "Hey hacia el Arca",
+      "url": "https://open.spotify.com/track/3Zk6VgYEVsEelFFrSLJqLm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "El Nombre de los Animales",
         "url": "https://open.spotify.com/album/397XoelPqOEKZNooMCp1X5"
@@ -497,7 +581,7 @@
       "url": "https://open.spotify.com/track/5cNIKowOY2ziEXhDY30oKT"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Cristo Vive en Mi",
         "url": "https://open.spotify.com/album/1Z7Xv9XmVtB9ceLrQgjwmA"
@@ -513,23 +597,7 @@
       "url": "https://open.spotify.com/track/6nTdPun60vE4jthdBgxcIf"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Tu Mi Luz / My Lighthouse",
-        "url": "https://open.spotify.com/album/0btwtH1HbnwnqiCvBeM5p5"
-      },
-      "artists": [
-        {
-          "name": "Shout Praises Kids",
-          "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
-        }
-      ],
-      "duration_ms": 220777,
-      "name": "Tu Mi Luz / My Lighthouse",
-      "url": "https://open.spotify.com/track/5zhfBTPQuGsh6KG8empl2m"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Jes\u00fas Te Llama",
         "url": "https://open.spotify.com/album/4CduqUvu9W2nnH7FAE170N"
@@ -545,58 +613,10 @@
       "url": "https://open.spotify.com/track/2C2wrIvH68aKP64Cboc9DS"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "Jes\u00fas Es Super Fuerte",
-        "url": "https://open.spotify.com/album/01lgZAoD5nMvIbPE3iIecP"
-      },
-      "artists": [
-        {
-          "name": "Xtreme Kids",
-          "url": "https://open.spotify.com/artist/6cf6SfcHT6kRhSFghWqEId"
-        }
-      ],
-      "duration_ms": 193533,
-      "name": "Tanto, Tanto",
-      "url": "https://open.spotify.com/track/5BCH1ZplYx6KHsXN59Mn9e"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Peque\u00f1os Heroes",
-        "url": "https://open.spotify.com/album/3DinijBFSo5AdvS3V6AsEl"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12 Kids",
-          "url": "https://open.spotify.com/artist/7jfaTHsGjDNbLdpdJI29TK"
-        }
-      ],
-      "duration_ms": 179301,
-      "name": "El So\u00f1ador Jos\u00e9",
-      "url": "https://open.spotify.com/track/1Iq30Zq9k9qFjGIxRLzeLG"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Rey de Reyes Kids",
-        "url": "https://open.spotify.com/album/70B2c1nBy7n7wUFUrECN0b"
-      },
-      "artists": [
-        {
-          "name": "Rey de Reyes Kids",
-          "url": "https://open.spotify.com/artist/2HFZghIkDskGVAHLRVDUao"
-        }
-      ],
-      "duration_ms": 148369,
-      "name": "Jehov\u00e1 Es Mi Pastor",
-      "url": "https://open.spotify.com/track/6F9qH4lm0t3fHy4Hu5yVM0"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "El Gran Nombre De Dios",
-        "url": "https://open.spotify.com/album/2HfBNHLiPsyhdtPZQBbIby"
+        "name": "Tu Mi Luz / My Lighthouse",
+        "url": "https://open.spotify.com/album/0btwtH1HbnwnqiCvBeM5p5"
       },
       "artists": [
         {
@@ -604,12 +624,60 @@
           "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
         }
       ],
-      "duration_ms": 245683,
-      "name": "El Gran Nombre De Dios",
-      "url": "https://open.spotify.com/track/4lfIRMzRuLzjCwQ4BM3O92"
+      "duration_ms": 220777,
+      "name": "Tu Mi Luz / My Lighthouse",
+      "url": "https://open.spotify.com/track/5zhfBTPQuGsh6KG8empl2m"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Esto Es Una Fiesta",
+        "url": "https://open.spotify.com/album/41Rkyd0ito3g2Qa6SU6EVN"
+      },
+      "artists": [
+        {
+          "name": "Coro Renacer",
+          "url": "https://open.spotify.com/artist/49mv8PdWS6nUjC7BZlRPSP"
+        }
+      ],
+      "duration_ms": 135245,
+      "name": "Esto Es Una Fiesta",
+      "url": "https://open.spotify.com/track/55POA0ZDGCRcTI4QJsVT3H"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "El Ejemplo de la Hormiga",
+        "url": "https://open.spotify.com/album/1H1bBIGBxTRi5cd8Qw1JpO"
+      },
+      "artists": [
+        {
+          "name": "In Christ Kids",
+          "url": "https://open.spotify.com/artist/2gb7Y0cqEcAofKviKJWHtp"
+        }
+      ],
+      "duration_ms": 107724,
+      "name": "El Ejemplo de la Hormiga",
+      "url": "https://open.spotify.com/track/4GIx3NYKq6tcsefXWk2Ync"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Caballitos A Contar 1 2 3",
+        "url": "https://open.spotify.com/album/1EPgUWkInnuKpZjftODcTt"
+      },
+      "artists": [
+        {
+          "name": "Heaven Kids",
+          "url": "https://open.spotify.com/artist/0WwWByYGi6y9Nvd7sse9D2"
+        }
+      ],
+      "duration_ms": 184703,
+      "name": "Caballitos A Contar 1 2 3",
+      "url": "https://open.spotify.com/track/1CB56tbhUf0z2noUdeuuHp"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Tu Gozo",
         "url": "https://open.spotify.com/album/6uEcWET6bOZB3ulU57hA1R"
@@ -625,7 +693,71 @@
       "url": "https://open.spotify.com/track/5RJPlCkGknJW8E7GXTvUax"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "El Gran Nombre De Dios",
+        "url": "https://open.spotify.com/album/2HfBNHLiPsyhdtPZQBbIby"
+      },
+      "artists": [
+        {
+          "name": "Shout Praises Kids",
+          "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
+        }
+      ],
+      "duration_ms": 245683,
+      "name": "El Gran Nombre De Dios",
+      "url": "https://open.spotify.com/track/4lfIRMzRuLzjCwQ4BM3O92"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Jes\u00fas Es Super Fuerte",
+        "url": "https://open.spotify.com/album/01lgZAoD5nMvIbPE3iIecP"
+      },
+      "artists": [
+        {
+          "name": "Xtreme Kids",
+          "url": "https://open.spotify.com/artist/6cf6SfcHT6kRhSFghWqEId"
+        }
+      ],
+      "duration_ms": 193533,
+      "name": "Tanto, Tanto",
+      "url": "https://open.spotify.com/track/5BCH1ZplYx6KHsXN59Mn9e"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Rey de Reyes Kids",
+        "url": "https://open.spotify.com/album/70B2c1nBy7n7wUFUrECN0b"
+      },
+      "artists": [
+        {
+          "name": "Rey de Reyes Kids",
+          "url": "https://open.spotify.com/artist/2HFZghIkDskGVAHLRVDUao"
+        }
+      ],
+      "duration_ms": 148369,
+      "name": "Jehov\u00e1 Es Mi Pastor",
+      "url": "https://open.spotify.com/track/6F9qH4lm0t3fHy4Hu5yVM0"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
+      "album": {
+        "name": "Peque\u00f1os Heroes",
+        "url": "https://open.spotify.com/album/3DinijBFSo5AdvS3V6AsEl"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12 Kids",
+          "url": "https://open.spotify.com/artist/7jfaTHsGjDNbLdpdJI29TK"
+        }
+      ],
+      "duration_ms": 179301,
+      "name": "El So\u00f1ador Jos\u00e9",
+      "url": "https://open.spotify.com/track/1Iq30Zq9k9qFjGIxRLzeLG"
+    },
+    {
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Pegao (Kids)",
         "url": "https://open.spotify.com/album/2xpbPqzlMUcNKQ4KTiCsuI"
@@ -645,23 +777,23 @@
       "url": "https://open.spotify.com/track/6FpZ4f3xXCbArrZHkvv0av"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "La Creaci\u00f3n",
-        "url": "https://open.spotify.com/album/07VDOOTqOTnSRKkcQUAtlC"
+        "name": "Buen Dios",
+        "url": "https://open.spotify.com/album/0FQXX9CsG8UQzBirc7jLIy"
       },
       "artists": [
         {
-          "name": "Generaci\u00f3n 12 Kids",
-          "url": "https://open.spotify.com/artist/7jfaTHsGjDNbLdpdJI29TK"
+          "name": "Shout Praises Kids",
+          "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
         }
       ],
-      "duration_ms": 260805,
-      "name": "Jes\u00fas, Mi Salvador",
-      "url": "https://open.spotify.com/track/3ryVGls7EECMk2qlXySJDm"
+      "duration_ms": 221757,
+      "name": "Creemos Que Lo Har\u00e1s",
+      "url": "https://open.spotify.com/track/73T8cyCY1iKEYBBC4eC15p"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Mi Amigo Jes\u00fas",
         "url": "https://open.spotify.com/album/5aACZqsXDA7iOFX1rE0Vgj"
@@ -681,23 +813,7 @@
       "url": "https://open.spotify.com/track/0EnosQiDCS467jQAvdEudf"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Buen Dios",
-        "url": "https://open.spotify.com/album/0FQXX9CsG8UQzBirc7jLIy"
-      },
-      "artists": [
-        {
-          "name": "Shout Praises Kids",
-          "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
-        }
-      ],
-      "duration_ms": 221757,
-      "name": "Creemos Que Lo Har\u00e1s",
-      "url": "https://open.spotify.com/track/73T8cyCY1iKEYBBC4eC15p"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
         "name": "Musica Cristiana Para Ni\u00f1os Vol. 2",
         "url": "https://open.spotify.com/album/5DYOxnikvoQMkOW0jWqLME"
@@ -713,26 +829,10 @@
       "url": "https://open.spotify.com/track/6LY9UlVswxc4R3RtzSxouF"
     },
     {
-      "added_at": "2026-08-01 02:41:17",
+      "added_at": "2026-12-07 12:00:21",
       "album": {
-        "name": "Ni\u00f1os Adorando Vol2",
-        "url": "https://open.spotify.com/album/1sLgQdb9ZXuT8fXFClixPU"
-      },
-      "artists": [
-        {
-          "name": "Ni\u00f1os Adorando",
-          "url": "https://open.spotify.com/artist/1PYUF0VPXFO1yLg3heK1Nb"
-        }
-      ],
-      "duration_ms": 283715,
-      "name": "Abre mis ojos Se\u00f1or",
-      "url": "https://open.spotify.com/track/5JtKa9IFa64S930qzTX26R"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Peque\u00f1os Heroes",
-        "url": "https://open.spotify.com/album/3DinijBFSo5AdvS3V6AsEl"
+        "name": "La Creaci\u00f3n",
+        "url": "https://open.spotify.com/album/07VDOOTqOTnSRKkcQUAtlC"
       },
       "artists": [
         {
@@ -740,105 +840,9 @@
           "url": "https://open.spotify.com/artist/7jfaTHsGjDNbLdpdJI29TK"
         }
       ],
-      "duration_ms": 219609,
-      "name": "Esta Es Mi Canci\u00f3n",
-      "url": "https://open.spotify.com/track/1bEan8FYcB8lRqygZP3DDC"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Peque\u00f1os Heroes",
-        "url": "https://open.spotify.com/album/3DinijBFSo5AdvS3V6AsEl"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12 Kids",
-          "url": "https://open.spotify.com/artist/7jfaTHsGjDNbLdpdJI29TK"
-        }
-      ],
-      "duration_ms": 212307,
-      "name": "El Guerrero David",
-      "url": "https://open.spotify.com/track/2aOEEgJcCikD2dqJLvpqfV"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Creo en Ti",
-        "url": "https://open.spotify.com/album/3BPOlDBdVoKcKSIkyjzk1V"
-      },
-      "artists": [
-        {
-          "name": "Shout Praises Kids",
-          "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
-        }
-      ],
-      "duration_ms": 202193,
-      "name": "Creo en Ti",
-      "url": "https://open.spotify.com/track/1RQnDgL3pRJzMUhog19Rol"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "El Guerrero David",
-        "url": "https://open.spotify.com/album/6s6B6C8rvHS6pzDvJefB18"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12 Kids",
-          "url": "https://open.spotify.com/artist/7jfaTHsGjDNbLdpdJI29TK"
-        }
-      ],
-      "duration_ms": 116558,
-      "name": "El Padre Abraham",
-      "url": "https://open.spotify.com/track/4hFTrfayKWmdQWCiSbiq9T"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Siempre Que Me Muevo",
-        "url": "https://open.spotify.com/album/3OpO3LBKii51mIGwH8uxBz"
-      },
-      "artists": [
-        {
-          "name": "Shout Praises Kids",
-          "url": "https://open.spotify.com/artist/0SKVoWXola9WXgw3PwMYpE"
-        }
-      ],
-      "duration_ms": 186475,
-      "name": "Siempre Que Me Muevo",
-      "url": "https://open.spotify.com/track/4ffiY4HwsRdFFmomDpthhS"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "La Colecci\u00f3n",
-        "url": "https://open.spotify.com/album/7IGAlGGKOpouXhOr9QY4oZ"
-      },
-      "artists": [
-        {
-          "name": "Biper Y Sus Amigos",
-          "url": "https://open.spotify.com/artist/54ZO5aJHvR8nRTRnwNP1ok"
-        }
-      ],
-      "duration_ms": 182021,
-      "name": "El Amor de Dios",
-      "url": "https://open.spotify.com/track/6i1GoQfwJdUvfibndDr5wE"
-    },
-    {
-      "added_at": "2026-08-01 02:41:17",
-      "album": {
-        "name": "Con Amor A Los Ni\u00f1os 2",
-        "url": "https://open.spotify.com/album/1bGAL0orPv8S5ZM11wbRV3"
-      },
-      "artists": [
-        {
-          "name": "Francisco Orantes",
-          "url": "https://open.spotify.com/artist/7glAmfFJ7UecnLwNApqKGE"
-        }
-      ],
-      "duration_ms": 196826,
-      "name": "Todo Lo Hizo Jesus",
-      "url": "https://open.spotify.com/track/39XKrFt3TEHoh4CBm52ZcG"
+      "duration_ms": 260805,
+      "name": "Jes\u00fas, Mi Salvador",
+      "url": "https://open.spotify.com/track/3ryVGls7EECMk2qlXySJDm"
     }
   ],
   "unique_name": "Ni\u00f1os Cristianos",

@@ -9721,6 +9721,24 @@
     },
     {
       "album": {
+        "name": "Hyldon ao Vivo no Teatro Jo\u00e3o Caetano Rj",
+        "url": "https://open.spotify.com/album/6Gx0SHA4ZykHez220dA0WP"
+      },
+      "artists": [
+        {
+          "name": "Hyldon",
+          "url": "https://open.spotify.com/artist/0ejC7uoHm9rW22mjbLpDgY"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235080,
+      "name": "Foi no Baile Black - Ao Vivo",
+      "url": "https://open.spotify.com/track/22fbPuGcVGENyN2p4ul4MO"
+    },
+    {
+      "album": {
         "name": "FOI NO S\u00c3O JO\u00c3O",
         "url": "https://open.spotify.com/album/6Ql0MXVyqO4ph6bz8HQ2pD"
       },
@@ -19302,7 +19320,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 213157,
       "name": "Previs\u00e3o do Tempo",
       "url": "https://open.spotify.com/track/6WhTPX1PJdBWE2deYUnEpc"

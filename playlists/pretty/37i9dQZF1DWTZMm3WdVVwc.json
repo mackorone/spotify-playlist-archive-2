@@ -1,6 +1,6 @@
 {
   "description": "\u5bd2\u3044\u51ac\u306f\u5fc3\u3092\u6696\u3081\u308b\u30cf\u30fc\u30c8\u30d5\u30eb\u306a\u697d\u66f2\u3092\u304a\u4f9b\u306b\u3002\u3042\u306a\u305f\u306e\u65e5\u3005\u306b\u97f3\u697d\u3092\u3002",
-  "num_followers": 27528,
+  "num_followers": 27545,
   "original_name": "\u51ac\u306e\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
   "owner": {
     "name": "Spotify",
@@ -525,22 +525,6 @@
       "url": "https://open.spotify.com/track/5osxC77ZVAIXIE5Q3DMUuu"
     },
     {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
-        "name": "orion",
-        "url": "https://open.spotify.com/album/1Vbibus80oIZ7GWnsYLNtp"
-      },
-      "artists": [
-        {
-          "name": "Kenshi Yonezu",
-          "url": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
-        }
-      ],
-      "duration_ms": 283333,
-      "name": "orion",
-      "url": "https://open.spotify.com/track/6FHEL65apB44ucTqTfbhtG"
-    },
-    {
       "added_at": "2025-12-24 00:34:11",
       "album": {
         "name": "\u30ac\u30a4\u30a2",
@@ -555,6 +539,22 @@
       "duration_ms": 367306,
       "name": "\u9732",
       "url": "https://open.spotify.com/track/24dFX0UYYObDzUrY9Mdnqm"
+    },
+    {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "orion",
+        "url": "https://open.spotify.com/album/1Vbibus80oIZ7GWnsYLNtp"
+      },
+      "artists": [
+        {
+          "name": "Kenshi Yonezu",
+          "url": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+        }
+      ],
+      "duration_ms": 283333,
+      "name": "orion",
+      "url": "https://open.spotify.com/track/6FHEL65apB44ucTqTfbhtG"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -841,22 +841,6 @@
       "url": "https://open.spotify.com/track/3ntXrq0GLtqddVD6Mais9H"
     },
     {
-      "added_at": "2026-11-10 09:14:46",
-      "album": {
-        "name": "\u30ab\u30e1\u30ea\u30a2",
-        "url": "https://open.spotify.com/album/3knlvLel788M075uZCKu08"
-      },
-      "artists": [
-        {
-          "name": "THE JET BOY BANGERZ from EXILE TRIBE",
-          "url": "https://open.spotify.com/artist/3fjFsQiDcaCYsbcnFz3Rhi"
-        }
-      ],
-      "duration_ms": 243586,
-      "name": "\u30ab\u30e1\u30ea\u30a2",
-      "url": "https://open.spotify.com/track/1MRMWm30v4Iht0PyNFZoFo"
-    },
-    {
       "added_at": "2025-03-11 22:40:18",
       "album": {
         "name": "\u305d\u3046\u304b\u306a",
@@ -871,6 +855,22 @@
       "duration_ms": 263866,
       "name": "\u307e\u3063\u767d",
       "url": "https://open.spotify.com/track/1Wy03yAj72MppXCDNYWNYv"
+    },
+    {
+      "added_at": "2026-11-10 09:14:46",
+      "album": {
+        "name": "\u30ab\u30e1\u30ea\u30a2",
+        "url": "https://open.spotify.com/album/3knlvLel788M075uZCKu08"
+      },
+      "artists": [
+        {
+          "name": "THE JET BOY BANGERZ from EXILE TRIBE",
+          "url": "https://open.spotify.com/artist/3fjFsQiDcaCYsbcnFz3Rhi"
+        }
+      ],
+      "duration_ms": 243586,
+      "name": "\u30ab\u30e1\u30ea\u30a2",
+      "url": "https://open.spotify.com/track/1MRMWm30v4Iht0PyNFZoFo"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -889,22 +889,6 @@
       "url": "https://open.spotify.com/track/10HHmKRsZmQLXQ3kiAEef1"
     },
     {
-      "added_at": "2026-11-10 09:14:46",
-      "album": {
-        "name": "Dear Winter",
-        "url": "https://open.spotify.com/album/3Dwexyvt9gJ5DWLbq6xyhW"
-      },
-      "artists": [
-        {
-          "name": "\u3082\u3055\u3092\u3002",
-          "url": "https://open.spotify.com/artist/71KI7v1YqVU8cIFzBl47dh"
-        }
-      ],
-      "duration_ms": 226297,
-      "name": "\u51ac\u304c\u597d\u304d\u3060",
-      "url": "https://open.spotify.com/track/49tbCLJbJfSLAOMwnroLKD"
-    },
-    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "Happy X-mas (War Is Over)",
@@ -919,6 +903,22 @@
       "duration_ms": 268000,
       "name": "Happy X-mas (War Is Over)",
       "url": "https://open.spotify.com/track/4JQS958NdP0PqfcoYFxrhV"
+    },
+    {
+      "added_at": "2026-11-10 09:14:46",
+      "album": {
+        "name": "Dear Winter",
+        "url": "https://open.spotify.com/album/3Dwexyvt9gJ5DWLbq6xyhW"
+      },
+      "artists": [
+        {
+          "name": "\u3082\u3055\u3092\u3002",
+          "url": "https://open.spotify.com/artist/71KI7v1YqVU8cIFzBl47dh"
+        }
+      ],
+      "duration_ms": 226297,
+      "name": "\u51ac\u304c\u597d\u304d\u3060",
+      "url": "https://open.spotify.com/track/49tbCLJbJfSLAOMwnroLKD"
     },
     {
       "added_at": "2025-03-11 22:40:18",
@@ -985,22 +985,6 @@
       "url": "https://open.spotify.com/track/3tFY3KX0w4DwynMKepKkUU"
     },
     {
-      "added_at": "2026-11-10 09:14:46",
-      "album": {
-        "name": "M25",
-        "url": "https://open.spotify.com/album/523noajUhbyPeCzT9u1yVK"
-      },
-      "artists": [
-        {
-          "name": "Mika Nakashima",
-          "url": "https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F"
-        }
-      ],
-      "duration_ms": 360146,
-      "name": "\u96ea\u306e\u83ef\uff082026 Rerecorded\uff09",
-      "url": "https://open.spotify.com/track/0BeXv4ZE6h6duxdKCblrat"
-    },
-    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "OH MY LITTLE GIRL",
@@ -1015,6 +999,22 @@
       "duration_ms": 276333,
       "name": "OH MY LITTLE GIRL",
       "url": "https://open.spotify.com/track/7gRwEA36B5Oq7oUlCcWLKb"
+    },
+    {
+      "added_at": "2026-11-10 09:14:46",
+      "album": {
+        "name": "M25",
+        "url": "https://open.spotify.com/album/523noajUhbyPeCzT9u1yVK"
+      },
+      "artists": [
+        {
+          "name": "Mika Nakashima",
+          "url": "https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F"
+        }
+      ],
+      "duration_ms": 360146,
+      "name": "\u96ea\u306e\u83ef\uff082026 Rerecorded\uff09",
+      "url": "https://open.spotify.com/track/0BeXv4ZE6h6duxdKCblrat"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -1081,22 +1081,6 @@
       "url": "https://open.spotify.com/track/3RN23f4eu6flCYbmqam9Xl"
     },
     {
-      "added_at": "2026-11-10 09:14:46",
-      "album": {
-        "name": "Holiday",
-        "url": "https://open.spotify.com/album/1uY8kQbbAyU5mIlBFF6Cdt"
-      },
-      "artists": [
-        {
-          "name": "FIVE NEW OLD",
-          "url": "https://open.spotify.com/artist/71wVBrMErg4ng9lxc1ajZo"
-        }
-      ],
-      "duration_ms": 190821,
-      "name": "Holiday",
-      "url": "https://open.spotify.com/track/1motHZAL15sqtVQAei0PGR"
-    },
-    {
       "added_at": "2025-10-23 13:55:51",
       "album": {
         "name": "\u30cf\u30d4\u30cd\u30b9EP",
@@ -1111,6 +1095,22 @@
       "duration_ms": 257746,
       "name": "\u30cf\u30d4\u30cd\u30b9",
       "url": "https://open.spotify.com/track/13ndjn8Ro8ytUJQJfNVYz4"
+    },
+    {
+      "added_at": "2026-11-10 09:14:46",
+      "album": {
+        "name": "Holiday",
+        "url": "https://open.spotify.com/album/1uY8kQbbAyU5mIlBFF6Cdt"
+      },
+      "artists": [
+        {
+          "name": "FIVE NEW OLD",
+          "url": "https://open.spotify.com/artist/71wVBrMErg4ng9lxc1ajZo"
+        }
+      ],
+      "duration_ms": 190821,
+      "name": "Holiday",
+      "url": "https://open.spotify.com/track/1motHZAL15sqtVQAei0PGR"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1145,22 +1145,6 @@
       "url": "https://open.spotify.com/track/4PO3o4sBZx3BIqQ0v014Vv"
     },
     {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "Ken Hirai 10th Anniversary Complete Single Collection '95-'05 \u6b4c\u30d0\u30ab",
-        "url": "https://open.spotify.com/album/6XLXlr6vKDBxkpgkBKF502"
-      },
-      "artists": [
-        {
-          "name": "Ken Hirai",
-          "url": "https://open.spotify.com/artist/6jIhEiXcCAyBsuEI7qZ9vc"
-        }
-      ],
-      "duration_ms": 339773,
-      "name": "even if",
-      "url": "https://open.spotify.com/track/6rKel5kmQN62IKewLUPBze"
-    },
-    {
       "added_at": "2025-12-05 00:27:18",
       "album": {
         "name": "shiro",
@@ -1175,6 +1159,22 @@
       "duration_ms": 221900,
       "name": "shiro",
       "url": "https://open.spotify.com/track/13B7xIMV9eLj9xWO4EJF6r"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "Ken Hirai 10th Anniversary Complete Single Collection '95-'05 \u6b4c\u30d0\u30ab",
+        "url": "https://open.spotify.com/album/6XLXlr6vKDBxkpgkBKF502"
+      },
+      "artists": [
+        {
+          "name": "Ken Hirai",
+          "url": "https://open.spotify.com/artist/6jIhEiXcCAyBsuEI7qZ9vc"
+        }
+      ],
+      "duration_ms": 339773,
+      "name": "even if",
+      "url": "https://open.spotify.com/track/6rKel5kmQN62IKewLUPBze"
     },
     {
       "added_at": "2025-12-05 00:27:18",
@@ -1289,22 +1289,6 @@
       "url": "https://open.spotify.com/track/3POXPYAY4VVZPwoYknIM7N"
     },
     {
-      "added_at": "2025-03-11 22:40:18",
-      "album": {
-        "name": "\u3007",
-        "url": "https://open.spotify.com/album/0SUDbLjaTOjHJFgzovopXr"
-      },
-      "artists": [
-        {
-          "name": "Ikimonogakari",
-          "url": "https://open.spotify.com/artist/5YneEA2nLtAhkD5t2769lZ"
-        }
-      ],
-      "duration_ms": 314933,
-      "name": "\u3007",
-      "url": "https://open.spotify.com/track/2wcIrfQFcXHZ7GIKfP4rD9"
-    },
-    {
       "added_at": "2025-12-19 02:48:54",
       "album": {
         "name": "\u30ad\u30f3\u30e2\u30af\u30bb\u30a4",
@@ -1335,6 +1319,22 @@
       "duration_ms": 191747,
       "name": "\u8857\u306f\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3",
       "url": "https://open.spotify.com/track/1EZKPMqumpM3Jud6AQAlBZ"
+    },
+    {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "\u3007",
+        "url": "https://open.spotify.com/album/0SUDbLjaTOjHJFgzovopXr"
+      },
+      "artists": [
+        {
+          "name": "Ikimonogakari",
+          "url": "https://open.spotify.com/artist/5YneEA2nLtAhkD5t2769lZ"
+        }
+      ],
+      "duration_ms": 314933,
+      "name": "\u3007",
+      "url": "https://open.spotify.com/track/2wcIrfQFcXHZ7GIKfP4rD9"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1401,22 +1401,6 @@
       "url": "https://open.spotify.com/track/3iceeQ5PJPmkL6X8qwX28v"
     },
     {
-      "added_at": "2025-12-11 02:28:39",
-      "album": {
-        "name": "\u767d\u3044\u5618",
-        "url": "https://open.spotify.com/album/4h6mUBDl7HST1Dxzjs8Hny"
-      },
-      "artists": [
-        {
-          "name": "\u30b3\u30b3\u30e9\u30b7\u30ab",
-          "url": "https://open.spotify.com/artist/2pXFmrSGSwumopP3FIlj1c"
-        }
-      ],
-      "duration_ms": 246063,
-      "name": "\u767d\u3044\u5618",
-      "url": "https://open.spotify.com/track/3qjn3ApkFORYOy9Oj0uhzn"
-    },
-    {
       "added_at": "2025-12-19 02:48:54",
       "album": {
         "name": "Burning Lungs",
@@ -1431,6 +1415,22 @@
       "duration_ms": 221925,
       "name": "Burning Lungs",
       "url": "https://open.spotify.com/track/0g2Br2HHxujkkCibRqzapP"
+    },
+    {
+      "added_at": "2025-12-11 02:28:39",
+      "album": {
+        "name": "\u767d\u3044\u5618",
+        "url": "https://open.spotify.com/album/4h6mUBDl7HST1Dxzjs8Hny"
+      },
+      "artists": [
+        {
+          "name": "\u30b3\u30b3\u30e9\u30b7\u30ab",
+          "url": "https://open.spotify.com/artist/2pXFmrSGSwumopP3FIlj1c"
+        }
+      ],
+      "duration_ms": 246063,
+      "name": "\u767d\u3044\u5618",
+      "url": "https://open.spotify.com/track/3qjn3ApkFORYOy9Oj0uhzn"
     },
     {
       "added_at": "2025-12-11 02:28:39",
@@ -1483,22 +1483,6 @@
     {
       "added_at": "2025-03-11 22:40:18",
       "album": {
-        "name": "Usurai no Hana",
-        "url": "https://open.spotify.com/album/2KgtuE6ltHiqqAlNYUi2sl"
-      },
-      "artists": [
-        {
-          "name": "Yuki Koyanagi",
-          "url": "https://open.spotify.com/artist/4DevUOKYHHOfBdxfSDz74z"
-        }
-      ],
-      "duration_ms": 264233,
-      "name": "Usurai no Hana",
-      "url": "https://open.spotify.com/track/0zlDUXBWRFIFwmRZguJ3TV"
-    },
-    {
-      "added_at": "2025-03-11 22:40:18",
-      "album": {
         "name": "How are you feeling?",
         "url": "https://open.spotify.com/album/7MbKGeppCOJglzz8ONn90T"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 150483,
       "name": "How are you feeling?",
       "url": "https://open.spotify.com/track/2uPfOgWxzj99atXxkb0mXv"
+    },
+    {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "Usurai no Hana",
+        "url": "https://open.spotify.com/album/2KgtuE6ltHiqqAlNYUi2sl"
+      },
+      "artists": [
+        {
+          "name": "Yuki Koyanagi",
+          "url": "https://open.spotify.com/artist/4DevUOKYHHOfBdxfSDz74z"
+        }
+      ],
+      "duration_ms": 264233,
+      "name": "Usurai no Hana",
+      "url": "https://open.spotify.com/track/0zlDUXBWRFIFwmRZguJ3TV"
     },
     {
       "added_at": "2025-12-11 02:28:39",
@@ -1529,22 +1529,6 @@
       "url": "https://open.spotify.com/track/0Ty4jUtoQ8eOK3xoKdB5FS"
     },
     {
-      "added_at": "2025-03-11 22:40:18",
-      "album": {
-        "name": "Pure White City",
-        "url": "https://open.spotify.com/album/5BAEBUKJGzspzuF6onBNMD"
-      },
-      "artists": [
-        {
-          "name": "Ryota Fujimaki",
-          "url": "https://open.spotify.com/artist/7r3FkquAY1tv1roZs3unJ1"
-        }
-      ],
-      "duration_ms": 261532,
-      "name": "Pure White City",
-      "url": "https://open.spotify.com/track/1hNOdpJRssGxEhRtBUr0Kn"
-    },
-    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "TEAM ROCK",
@@ -1559,6 +1543,22 @@
       "duration_ms": 301106,
       "name": "\u3070\u3089\u306e\u82b1",
       "url": "https://open.spotify.com/track/6iyKwsCmtdXvs19uKyBFfS"
+    },
+    {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "Pure White City",
+        "url": "https://open.spotify.com/album/5BAEBUKJGzspzuF6onBNMD"
+      },
+      "artists": [
+        {
+          "name": "Ryota Fujimaki",
+          "url": "https://open.spotify.com/artist/7r3FkquAY1tv1roZs3unJ1"
+        }
+      ],
+      "duration_ms": 261532,
+      "name": "Pure White City",
+      "url": "https://open.spotify.com/track/1hNOdpJRssGxEhRtBUr0Kn"
     },
     {
       "added_at": "2025-10-24 07:45:46",

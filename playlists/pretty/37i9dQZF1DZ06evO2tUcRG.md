@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,031 likes - 50 songs - 5 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,018 likes - 50 songs - 5 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,11 +33,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 23 | [Tua Glória Me Abraça \- Ao Vivo](https://open.spotify.com/track/3GisPyEirIgTI6mEeJ7SHL) | [Bruna Karla](https://open.spotify.com/artist/0YdeGzSneJdP1NEKY3EFlR), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Tua Glória Me Abraça \(Ao Vivo\)](https://open.spotify.com/album/1GXc9lZVWfB4msh6AnaRSa) | 5:27 |
 | 24 | [Ele Vem \- Ao Vivo](https://open.spotify.com/track/5nfi54wlLTj2ZtiKV3VOSk) | [Gabriel Guedes de Almeida](https://open.spotify.com/artist/5ETTRSAa5g5uIMNOgqnJPB), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Eterno Presente \(Ao Vivo\)](https://open.spotify.com/album/5lkd5cPsavejvHS1MsvMxK) | 8:38 |
 | 25 | [Palavras](https://open.spotify.com/track/79go0SZiPfEcMUIx1qJDK7) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Ecoar 3](https://open.spotify.com/album/4qINaNhLhhkXFrMrk0qFDH) | 5:17 |
-| 26 | [Meu Respirar](https://open.spotify.com/track/2lBlUAnI5RnLkHx7JRL98s) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 4:06 |
+| 26 | [Bondade de Deus](https://open.spotify.com/track/1D446XqMZdTDW2EcGUj9zb) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 4:42 |
 | 27 | [Me Leva \- Ao Vivo](https://open.spotify.com/track/5A3YNSpdZdPjPjVYFZjOyl) | [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Fernandinho Em Casa \(ao Vivo\)](https://open.spotify.com/album/06UxOw6wy2Mq3EgdpZZ6r8) | 6:07 |
 | 28 | [Sião / Derrama \- Ao Vivo](https://open.spotify.com/track/2dWV0f7708Jy9f61VxjH6j) | [Lukas Agustinho](https://open.spotify.com/artist/14IQ7niDNXIIrOSjr32E7O), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [YAHWEH](https://open.spotify.com/album/3PkDUefjL36K6qtlMvtm0h) | 8:28 |
 | 29 | [És o Amor \- Ao Vivo](https://open.spotify.com/track/3bGhsWt7zdmKHgbVZAXCRT) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Ao Vivo\)](https://open.spotify.com/album/1gJRrBTFtZn4gSbFzyOezh) | 6:43 |
-| 30 | [Bondade de Deus](https://open.spotify.com/track/1D446XqMZdTDW2EcGUj9zb) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 4:42 |
+| 30 | [Meu Respirar](https://open.spotify.com/track/2lBlUAnI5RnLkHx7JRL98s) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Pequenos Levitas](https://open.spotify.com/album/7l3EdlQWWtsVMq8Et1hLU5) | 4:06 |
 | 31 | [Meu Respirar / Meu Prazer \- Ao Vivo](https://open.spotify.com/track/4GlVQIqZ6BxyH5Pv2xbIyb) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [A Presença \(Deluxe\) \[Ao Vivo\]](https://open.spotify.com/album/73iHnZY4sO09O4hbQ3F1DY) | 5:23 |
 | 32 | [A Ele a Glória / Porque Ele vive \- Live 2020](https://open.spotify.com/track/42hGFJMwrPOYiQMvvDYcR7) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Juntos Em Adoração \(Live 2020\)](https://open.spotify.com/album/6vYQjK501SKN1eBix64ZmR) | 6:24 |
 | 33 | [Vou Seguir](https://open.spotify.com/track/7zcBin5wuNJUuWnfRS9cOa) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Ecoar 3](https://open.spotify.com/album/4qINaNhLhhkXFrMrk0qFDH) | 4:48 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2tUcRG.md) - [plain]
 | 49 | [Tu És Real \(feat\. Fernandinho & Gabriela Rocha\)](https://open.spotify.com/track/4DGIx4poXzDrzh0U1qguyT) | [DJ PV](https://open.spotify.com/artist/6jdJKaM0mCqZzbUgeO5e0j), [Fernandinho](https://open.spotify.com/artist/6iAY2AyUZLSX3PWLIAfFZY), [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Som da Liberdade 2.0](https://open.spotify.com/album/2bRpKofUSDkDG6Dlwem8Nr) | 4:24 |
 | 50 | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/track/6PGTtlFYNqK8nyYpuMj4wi) | [Gabriela Rocha](https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto) | [Senhor Formoso És / Ele é Exaltado](https://open.spotify.com/album/17bkTKEjHWr60N9bMUrGo6) | 5:09 |
 
-Snapshot ID: `axNUAAAAAADJ4EeP9JQrLxRxKx6QGoaG`
+Snapshot ID: `axSlgAAAAAAmo/P0qGjGY4ug5BKSbE1a`

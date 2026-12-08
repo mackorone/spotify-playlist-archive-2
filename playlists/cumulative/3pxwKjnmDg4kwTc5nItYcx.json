@@ -4083,6 +4083,24 @@
     },
     {
       "album": {
+        "name": "Dream On",
+        "url": "https://open.spotify.com/album/102EWdeGLGmqUWYg9UmLz6"
+      },
+      "artists": [
+        {
+          "name": "Meg Washington",
+          "url": "https://open.spotify.com/artist/5AHMfr68CzfjKxMU7MQAeZ"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250603,
+      "name": "Dream On",
+      "url": "https://open.spotify.com/track/6GhnwTzG1lgbqi69AmBRKf"
+    },
+    {
+      "album": {
         "name": "Dreams",
         "url": "https://open.spotify.com/album/6wAglOLfrqaHTBY8LmUcUF"
       },
@@ -16276,6 +16294,24 @@
       "duration_ms": 163265,
       "name": "waltz",
       "url": "https://open.spotify.com/track/0WxQXx1MwC6LpIzEGZiQSE"
+    },
+    {
+      "album": {
+        "name": "Wanna Be",
+        "url": "https://open.spotify.com/album/6KETPhgINM2c4mItQnl9Do"
+      },
+      "artists": [
+        {
+          "name": "Kita Alexander",
+          "url": "https://open.spotify.com/artist/3CGuwWgoCYSO5Z72H5G2Ec"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199851,
+      "name": "Wanna Be",
+      "url": "https://open.spotify.com/track/0QXW5R5o9IVsR91HvJVYHu"
     },
     {
       "album": {

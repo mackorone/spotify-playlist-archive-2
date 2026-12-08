@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 52091,
+  "num_followers": 52098,
   "original_name": "This Is Generaci\u00f3n 12",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAABEWirG9yqEubxMTQMCTb/K",
+  "snapshot_id": "axSlgAAAAABnHxncUmquWbPpAN50X7bA",
   "tracks": [
     {
       "added_at": null,
@@ -503,22 +503,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Esto Es Un Avivamiento",
-        "url": "https://open.spotify.com/album/5PEWSHeJJcpVJ62xlnhpVL"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        }
-      ],
-      "duration_ms": 345960,
-      "name": "Nada M\u00e1s",
-      "url": "https://open.spotify.com/track/3Df2s0wuEI8nu1NGTEIKuh"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mientras Viva (En Vivo Desde Sudam\u00e9rica)",
         "url": "https://open.spotify.com/album/509ue0LQK7UVQieiDCFky2"
       },
@@ -539,6 +523,22 @@
       "duration_ms": 280893,
       "name": "Eres Todo Para Mi (feat. Alex Campos)",
       "url": "https://open.spotify.com/track/5Tzpfe2cW7FTrPZBCV0gIj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Esto Es Un Avivamiento",
+        "url": "https://open.spotify.com/album/5PEWSHeJJcpVJ62xlnhpVL"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "duration_ms": 345960,
+      "name": "Nada M\u00e1s",
+      "url": "https://open.spotify.com/track/3Df2s0wuEI8nu1NGTEIKuh"
     },
     {
       "added_at": null,
@@ -571,26 +571,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Remix 1.2",
-        "url": "https://open.spotify.com/album/5JLK5HU0Hg1DlhgssLwC11"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        },
-        {
-          "name": "Marco Barrientos",
-          "url": "https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ"
-        }
-      ],
-      "duration_ms": 221906,
-      "name": "Dios Incomparable 1.2 (feat. Marco Barrientos)",
-      "url": "https://open.spotify.com/track/4j1U05Xiu0gq8IRHH9c0Fa"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Todo Lo Haces Nuevo",
         "url": "https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn"
       },
@@ -607,6 +587,26 @@
       "duration_ms": 612133,
       "name": "Todo Lo Haces Nuevo",
       "url": "https://open.spotify.com/track/5IYKwuRkJ0xiorPxu0PBqV"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Remix 1.2",
+        "url": "https://open.spotify.com/album/5JLK5HU0Hg1DlhgssLwC11"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        },
+        {
+          "name": "Marco Barrientos",
+          "url": "https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ"
+        }
+      ],
+      "duration_ms": 221906,
+      "name": "Dios Incomparable 1.2 (feat. Marco Barrientos)",
+      "url": "https://open.spotify.com/track/4j1U05Xiu0gq8IRHH9c0Fa"
     },
     {
       "added_at": null,
@@ -655,6 +655,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Todo Lo Haces Nuevo",
+        "url": "https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "duration_ms": 250973,
+      "name": "Nunca Me Avergonzar\u00e9",
+      "url": "https://open.spotify.com/track/786Dkp6Y8JgvBv4Qu7BUTu"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Seamos Luz",
         "url": "https://open.spotify.com/album/2vx7at7h5SV4Oqz8cLNQUm"
       },
@@ -675,22 +691,6 @@
       "duration_ms": 433080,
       "name": "Baut\u00edzame (feat. Fernandinho)",
       "url": "https://open.spotify.com/track/2XvUUgMxDna4uC9tRko6Eu"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Todo Lo Haces Nuevo",
-        "url": "https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        }
-      ],
-      "duration_ms": 250973,
-      "name": "Nunca Me Avergonzar\u00e9",
-      "url": "https://open.spotify.com/track/786Dkp6Y8JgvBv4Qu7BUTu"
     },
     {
       "added_at": null,
@@ -743,6 +743,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Todo Lo Haces Nuevo",
+        "url": "https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "duration_ms": 376840,
+      "name": "Cuanto M\u00e1s Me Rindo",
+      "url": "https://open.spotify.com/track/1QudHdvPhIUELASMoP79FC"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Todo Se Trata De Ti",
         "url": "https://open.spotify.com/album/5ZwTG4Kuk81hbXwq4HsVLs"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 331405,
       "name": "Todo Se Trata De Ti",
       "url": "https://open.spotify.com/track/1yPLYlcYxgo5C4gMBPC1sK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Todo Lo Haces Nuevo",
-        "url": "https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        }
-      ],
-      "duration_ms": 376840,
-      "name": "Cuanto M\u00e1s Me Rindo",
-      "url": "https://open.spotify.com/track/1QudHdvPhIUELASMoP79FC"
     },
     {
       "added_at": null,
@@ -803,26 +803,6 @@
       "duration_ms": 450168,
       "name": "Pr\u00f3digo - En Vivo",
       "url": "https://open.spotify.com/track/7siyw6C0snit7oxmoDWcok"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Todo a Cristo",
-        "url": "https://open.spotify.com/album/5PEasngggn8KoYgMkHAb6K"
-      },
-      "artists": [
-        {
-          "name": "MISSION MUSICA",
-          "url": "https://open.spotify.com/artist/16xtOvCPk7NaeGsdrLehgw"
-        },
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        }
-      ],
-      "duration_ms": 350110,
-      "name": "Todo a Cristo",
-      "url": "https://open.spotify.com/track/2RDwakLoQx2uzPgBoKRkOi"
     },
     {
       "added_at": null,
@@ -875,6 +855,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Todo a Cristo",
+        "url": "https://open.spotify.com/album/5PEasngggn8KoYgMkHAb6K"
+      },
+      "artists": [
+        {
+          "name": "MISSION MUSICA",
+          "url": "https://open.spotify.com/artist/16xtOvCPk7NaeGsdrLehgw"
+        },
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "duration_ms": 350110,
+      "name": "Todo a Cristo",
+      "url": "https://open.spotify.com/track/2RDwakLoQx2uzPgBoKRkOi"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Obra de Tu Amor",
         "url": "https://open.spotify.com/album/6XYbEcqn7QcbLlJbfwdbS2"
       },
@@ -919,22 +919,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Seamos Luz",
-        "url": "https://open.spotify.com/album/2vx7at7h5SV4Oqz8cLNQUm"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        }
-      ],
-      "duration_ms": 388853,
-      "name": "Milagros",
-      "url": "https://open.spotify.com/track/6np3uZnAFzDKTLmenvVCgh"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Todo Lo Haces Nuevo",
         "url": "https://open.spotify.com/album/3ByUMtraiSJ9t2xD2pcRpn"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 359827,
       "name": "Cristo Te Amo",
       "url": "https://open.spotify.com/track/1zKH07T3xtfjGtTmhBrHhs"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seamos Luz",
+        "url": "https://open.spotify.com/album/2vx7at7h5SV4Oqz8cLNQUm"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "duration_ms": 388853,
+      "name": "Milagros",
+      "url": "https://open.spotify.com/track/6np3uZnAFzDKTLmenvVCgh"
     },
     {
       "added_at": null,
@@ -987,6 +987,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Mientras Viva (En Vivo Desde Sudam\u00e9rica)",
+        "url": "https://open.spotify.com/album/509ue0LQK7UVQieiDCFky2"
+      },
+      "artists": [
+        {
+          "name": "Generaci\u00f3n 12",
+          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
+        }
+      ],
+      "duration_ms": 342227,
+      "name": "Hacedor De Milagros",
+      "url": "https://open.spotify.com/track/0k1AFOLkRs0x5agrSPbCY0"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Seamos Luz",
         "url": "https://open.spotify.com/album/2vx7at7h5SV4Oqz8cLNQUm"
       },
@@ -1007,22 +1023,6 @@
       "duration_ms": 389946,
       "name": "La Nube De Tu Gloria (feat. Grupo Barak)",
       "url": "https://open.spotify.com/track/1NseCbBak84iCLgbcqEPWS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Mientras Viva (En Vivo Desde Sudam\u00e9rica)",
-        "url": "https://open.spotify.com/album/509ue0LQK7UVQieiDCFky2"
-      },
-      "artists": [
-        {
-          "name": "Generaci\u00f3n 12",
-          "url": "https://open.spotify.com/artist/1w76rpst0I6hGUgCR2B33C"
-        }
-      ],
-      "duration_ms": 342227,
-      "name": "Hacedor De Milagros",
-      "url": "https://open.spotify.com/track/0k1AFOLkRs0x5agrSPbCY0"
     },
     {
       "added_at": null,

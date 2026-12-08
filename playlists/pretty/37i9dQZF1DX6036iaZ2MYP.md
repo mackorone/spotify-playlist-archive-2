@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 
 > Tracks popping off in the Afro scene\. Cover: Lil Kesh
 
-[Spotify](https://open.spotify.com/user/spotify) - 201,562 likes - 49 songs - 2 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 201,637 likes - 49 songs - 2 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 | 8 | [Best](https://open.spotify.com/track/2oVib8c5Z46aiAwNj8Vcbq) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh), [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [WpointM](https://open.spotify.com/album/3DQjIYAljCg3htgIMPjLf8) | 3:42 |
 | 9 | [African Love Story \(From Children of Blood and Bone\)](https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn) | [Tems](https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq), [Children of Blood and Bone \(Original Motion Picture Soundtrack\)](https://open.spotify.com/artist/3MZ6lG1KXPRbhjCuAxGr0x) | [African Love Story \(From Children of Blood and Bone\)](https://open.spotify.com/album/3gatJjBKQfFZlRKLW0TUX6) | 3:02 |
 | 10 | [Charmante](https://open.spotify.com/track/4A4V4SF48Op7EuHChOTO0I) | [Varaine Ben](https://open.spotify.com/artist/6dP1hrA6zbtVabsfbjiTL8) | [Charmante](https://open.spotify.com/album/12ZpWYDS037ylSIdm5g402) | 3:44 |
-| 11 | [Fast Fast \(feat\. Adekunle Gold\)](https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW) | [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Euphoria](https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW) | 2:26 |
+| 11 | [Fast Fast](https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW) | [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Euphoria](https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW) | 2:26 |
 | 12 | [Whiskey](https://open.spotify.com/track/02738G92Zhe8W7iCVxyVgY) | [Darkoo](https://open.spotify.com/artist/4QSTyDpxsKmv3UfavVUImR), [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [Whiskey](https://open.spotify.com/album/2BnIG9ZtR8aB4kbPZAITOk) | 2:53 |
 | 13 | [Oh My](https://open.spotify.com/track/4rF6m94AncOXU0XzEcRtvB) | [Kidd Carder](https://open.spotify.com/artist/3XpBO9TZxfQtfKXg8guWYI), [BNXN](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x) | [Oh My](https://open.spotify.com/album/2t6vgL0DsIHXTpgQGiCPlT) | 2:29 |
 | 14 | [Biberon](https://open.spotify.com/track/5R8Aq8FMvOpwYfJM7m2QJ2) | [Chily](https://open.spotify.com/artist/0mnNM5o7vtxo3ivC7Tmoah), [Mauvais djo](https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9) | [Biberon](https://open.spotify.com/album/3sCaCqHePrFjGv0thq30MX) | 3:07 |

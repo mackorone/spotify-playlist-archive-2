@@ -1,28 +1,28 @@
 {
-  "description": "New & hot K-Pop ballads. (Cover: Shin Yong Jae (\uc2e0\uc6a9\uc7ac)) (\uac00\uc7a5 \ud56b\ud55c \ucd5c\uc2e0 \uad6d\ub0b4 \ubc1c\ub77c\ub4dc\ub97c \ub9cc\ub098\ubcf4\uc138\uc694!)",
-  "num_followers": 414345,
+  "description": "New & hot K-Pop ballads. (Cover: Jo Hyun Ah (\uc870\ud604\uc544)) (\uac00\uc7a5 \ud56b\ud55c \ucd5c\uc2e0 \uad6d\ub0b4 \ubc1c\ub77c\ub4dc\ub97c \ub9cc\ub098\ubcf4\uc138\uc694!)",
+  "num_followers": 414203,
   "original_name": "\ubc1c\ub77c\ub4dc, \ub824\uc694 (K-Pop Ballad Hits)",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHyi5NQ2Ug813oL7akPVtU8bTVsz",
+  "snapshot_id": "AAAAAEEeyRTuCzOxtklfb+spJKV/4JM+",
   "tracks": [
     {
-      "added_at": "2026-12-03 09:10:10",
+      "added_at": "2026-12-08 09:50:14",
       "album": {
-        "name": "GRAVITY",
-        "url": "https://open.spotify.com/album/0kIGPIcpKpK1eeLTpgnA5d"
+        "name": "Love Alone",
+        "url": "https://open.spotify.com/album/6e3MEKEwMezAWQ10i7BSx6"
       },
       "artists": [
         {
-          "name": "SHIN YONGJAE",
-          "url": "https://open.spotify.com/artist/2frFGmni9tkRgXYdXmzQvR"
+          "name": "Jo Hyun Ah",
+          "url": "https://open.spotify.com/artist/7aVeZFWXIC3g4b0Tn68ZtI"
         }
       ],
-      "duration_ms": 237000,
-      "name": "The Goodbye of Hello",
-      "url": "https://open.spotify.com/track/0kM8x344e5UVMwuLjpIPQM"
+      "duration_ms": 257133,
+      "name": "Love Alone",
+      "url": "https://open.spotify.com/track/2WfJc7ZgkTHuXp57KQr14X"
     },
     {
       "added_at": "2026-12-03 09:10:10",
@@ -39,6 +39,38 @@
       "duration_ms": 258000,
       "name": "What I Want to Say Is",
       "url": "https://open.spotify.com/track/4WYImSwTDEcSTOtPseIWR9"
+    },
+    {
+      "added_at": "2026-12-08 09:50:14",
+      "album": {
+        "name": "\uc2dc\uc57c(\u6642\u591c)",
+        "url": "https://open.spotify.com/album/3nQBpVUxwQI35YLNwIRNhG"
+      },
+      "artists": [
+        {
+          "name": "Park Sihwan",
+          "url": "https://open.spotify.com/artist/14ot47MBCCS8qspS70YsGP"
+        }
+      ],
+      "duration_ms": 206093,
+      "name": "\uc2dc\uac04\uc744 \uac77\ub294\ub2e4",
+      "url": "https://open.spotify.com/track/5lBDYIUTmybGZ6U6Phz7uG"
+    },
+    {
+      "added_at": "2026-12-03 09:10:10",
+      "album": {
+        "name": "GRAVITY",
+        "url": "https://open.spotify.com/album/0kIGPIcpKpK1eeLTpgnA5d"
+      },
+      "artists": [
+        {
+          "name": "SHIN YONGJAE",
+          "url": "https://open.spotify.com/artist/2frFGmni9tkRgXYdXmzQvR"
+        }
+      ],
+      "duration_ms": 237000,
+      "name": "The Goodbye of Hello",
+      "url": "https://open.spotify.com/track/0kM8x344e5UVMwuLjpIPQM"
     },
     {
       "added_at": "2026-12-03 09:10:10",
@@ -1607,38 +1639,6 @@
       "duration_ms": 263786,
       "name": "He Broke Up",
       "url": "https://open.spotify.com/track/5TT2xjJZ9BtmnTvJEgI9uu"
-    },
-    {
-      "added_at": "2026-12-03 09:10:10",
-      "album": {
-        "name": "Her",
-        "url": "https://open.spotify.com/album/2SfEXtWabqXTW352s1xZ05"
-      },
-      "artists": [
-        {
-          "name": "Yang Da Il",
-          "url": "https://open.spotify.com/artist/5DnjOSzLCfn4hDbLECq8pt"
-        }
-      ],
-      "duration_ms": 187000,
-      "name": "Her",
-      "url": "https://open.spotify.com/track/1ZAmtSyw4xcqnyhXgDWu0u"
-    },
-    {
-      "added_at": "2026-12-03 09:10:10",
-      "album": {
-        "name": "\uc11c\uc57d",
-        "url": "https://open.spotify.com/album/5f9DeqwWq7K8RgwMt0yKXO"
-      },
-      "artists": [
-        {
-          "name": "KIM KI TAE",
-          "url": "https://open.spotify.com/artist/1neQgeyH87u1WiArgIv0nI"
-        }
-      ],
-      "duration_ms": 247000,
-      "name": "\uc11c\uc57d",
-      "url": "https://open.spotify.com/track/5RjcLRYWQsKi7KMTw4eGhp"
     }
   ],
   "unique_name": "\ubc1c\ub77c\ub4dc, \ub824\uc694 (K-Pop Ballad Hits)",

@@ -2119,6 +2119,24 @@
     },
     {
       "album": {
+        "name": "Bleak",
+        "url": "https://open.spotify.com/album/7EvnQ1VZvELcRg2SRlAxiS"
+      },
+      "artists": [
+        {
+          "name": "Esmeralda Road",
+          "url": "https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267127,
+      "name": "Bleak",
+      "url": "https://open.spotify.com/track/3gaCqvDRnyYEMyUaifxLrf"
+    },
+    {
+      "album": {
         "name": "Blight",
         "url": "https://open.spotify.com/album/3Arvlvf9vzWbE66l5Q7n4j"
       },
@@ -2676,6 +2694,24 @@
       "duration_ms": 231240,
       "name": "BusyBusyBusy",
       "url": "https://open.spotify.com/track/2QwF6aewyuhAQ1nlkyQeYW"
+    },
+    {
+      "album": {
+        "name": "Portal (The Otherside)",
+        "url": "https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc"
+      },
+      "artists": [
+        {
+          "name": "Balu Brigada",
+          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128000,
+      "name": "But I Do",
+      "url": "https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N"
     },
     {
       "album": {
@@ -4388,7 +4424,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 195532,
       "name": "Do No Harm (feat. Baby Rose)",
       "url": "https://open.spotify.com/track/7tRNSE3ymVdtpiw3j38j1v"
@@ -4702,7 +4738,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 305706,
       "name": "Drifting In The Summer Rain",
       "url": "https://open.spotify.com/track/3a8uAqfonQGbSqtjpN7lk6"
@@ -5200,7 +5236,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 164077,
       "name": "Evenings Are For Falling In Love - Pt. 1",
       "url": "https://open.spotify.com/track/20vOdYnvHhinDP2zP6YkFr"
@@ -5824,6 +5860,24 @@
       "duration_ms": 215514,
       "name": "For A Minute",
       "url": "https://open.spotify.com/track/55qf0ylgBDcQaKj0eWYpJb"
+    },
+    {
+      "album": {
+        "name": "Foreign",
+        "url": "https://open.spotify.com/album/7e4v9cAR9t3z08T0K9KJKK"
+      },
+      "artists": [
+        {
+          "name": "Honey I'm Home",
+          "url": "https://open.spotify.com/artist/4nOBSMvnstrNNr5Bl7z2OA"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259702,
+      "name": "Foreign",
+      "url": "https://open.spotify.com/track/4fBiffV6JjxGHUT9HFq2hx"
     },
     {
       "album": {
@@ -7653,6 +7707,24 @@
     },
     {
       "album": {
+        "name": "Human Life",
+        "url": "https://open.spotify.com/album/5bDW6NCVwVLFtdRb2MQAQS"
+      },
+      "artists": [
+        {
+          "name": "Dressed Like Boys",
+          "url": "https://open.spotify.com/artist/5qQLp6Xal6S6KXEHgvxmvp"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201743,
+      "name": "Human Life",
+      "url": "https://open.spotify.com/track/0nhAh4Fw6PtR4YzOi2MrNO"
+    },
+    {
+      "album": {
         "name": "Hurricane Girl",
         "url": "https://open.spotify.com/album/1JL6hmxh9C3gLDHyLS1HPN"
       },
@@ -8118,7 +8190,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 224383,
       "name": "I Wish I Never Met You",
       "url": "https://open.spotify.com/track/0DZrttPj3g3XEyiTTRnLZd"
@@ -8266,7 +8338,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 161816,
       "name": "If I Had The Hand Of God",
       "url": "https://open.spotify.com/track/0XWmRFOE1No3BrWa4f5EgO"
@@ -8440,6 +8512,24 @@
       "duration_ms": 206083,
       "name": "In Between Station",
       "url": "https://open.spotify.com/track/5jY7TEqaFOOBvbEyFAECzQ"
+    },
+    {
+      "album": {
+        "name": "In December",
+        "url": "https://open.spotify.com/album/4U5G547sLcysFpFMgusG6e"
+      },
+      "artists": [
+        {
+          "name": "Iskander Moon",
+          "url": "https://open.spotify.com/artist/4DHxzuCSdrTZgeNMEYg7u0"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 384466,
+      "name": "In December",
+      "url": "https://open.spotify.com/track/6O8FiKwduEruTfs2kZouze"
     },
     {
       "album": {
@@ -8840,6 +8930,28 @@
       "duration_ms": 170009,
       "name": "It's A New Day",
       "url": "https://open.spotify.com/track/1sQzpB8StECTvUbAKWF8eK"
+    },
+    {
+      "album": {
+        "name": "belongs",
+        "url": "https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx"
+      },
+      "artists": [
+        {
+          "name": "soccer Committee",
+          "url": "https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX"
+        },
+        {
+          "name": "Fergus Jones",
+          "url": "https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254005,
+      "name": "It's An Easy Way To Find",
+      "url": "https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx"
     },
     {
       "album": {
@@ -11707,6 +11819,24 @@
     },
     {
       "album": {
+        "name": "New Sun",
+        "url": "https://open.spotify.com/album/5b5psfdDRF2imAAwhAygDk"
+      },
+      "artists": [
+        {
+          "name": "Sam Nera",
+          "url": "https://open.spotify.com/artist/7BDMybq2ZrTJ9HH7vUMpRh"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 105859,
+      "name": "New Sun",
+      "url": "https://open.spotify.com/track/7aCrSswqhwhKblAJ49LYmJ"
+    },
+    {
+      "album": {
         "name": "new year's eve",
         "url": "https://open.spotify.com/album/0Z2heez0LaB9Pn8uuV70cc"
       },
@@ -12292,7 +12422,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 211774,
       "name": "On Video",
       "url": "https://open.spotify.com/track/1QA6xgUEZ1BqOj2xuroM3N"
@@ -12690,6 +12820,24 @@
       "duration_ms": 194056,
       "name": "Parachute (NL)",
       "url": "https://open.spotify.com/track/6tKcykpeT9WVkaXzjDBsnK"
+    },
+    {
+      "album": {
+        "name": "scarlet",
+        "url": "https://open.spotify.com/album/68XQx6YtfjOIJ0WAxxuEQV"
+      },
+      "artists": [
+        {
+          "name": "isobel",
+          "url": "https://open.spotify.com/artist/2qWWux0rPt1TL9UsygIpCA"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209799,
+      "name": "paracord",
+      "url": "https://open.spotify.com/track/2tJnp77fxt4garKA5XT1R6"
     },
     {
       "album": {
@@ -13408,6 +13556,24 @@
       "duration_ms": 229386,
       "name": "Private",
       "url": "https://open.spotify.com/track/1735xgk2J8CHCGY2LS1HM6"
+    },
+    {
+      "album": {
+        "name": "Punish II",
+        "url": "https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es"
+      },
+      "artists": [
+        {
+          "name": "Ethel Cain",
+          "url": "https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 515368,
+      "name": "Punish II",
+      "url": "https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42"
     },
     {
       "album": {
@@ -15098,7 +15264,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 169981,
       "name": "SMALL TOWN",
       "url": "https://open.spotify.com/track/3i1eMUF4POV3G1xkQIisoN"
@@ -15484,6 +15650,28 @@
       "duration_ms": 171479,
       "name": "Sounds Like You",
       "url": "https://open.spotify.com/track/7JFsiIjRm0jwq90I6GW7dF"
+    },
+    {
+      "album": {
+        "name": "South On 35",
+        "url": "https://open.spotify.com/album/2wjzxKuov0Pp86kcaka23l"
+      },
+      "artists": [
+        {
+          "name": "Waxahatchee",
+          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+        },
+        {
+          "name": "Kevin Morby",
+          "url": "https://open.spotify.com/artist/6fxk3UXHTFYET8qCT9WlBF"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219123,
+      "name": "South On 35",
+      "url": "https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE"
     },
     {
       "album": {
@@ -17887,6 +18075,24 @@
     },
     {
       "album": {
+        "name": "Tomorrow was nice",
+        "url": "https://open.spotify.com/album/2nj52gz406Xg1XEGc1DFfQ"
+      },
+      "artists": [
+        {
+          "name": "Syot",
+          "url": "https://open.spotify.com/artist/6V6o5XTZuofACOywfTHsim"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192739,
+      "name": "Tomorrow was nice",
+      "url": "https://open.spotify.com/track/4dXI5R9kWAd0LRjJbjr6NT"
+    },
+    {
+      "album": {
         "name": "Too Good To Go",
         "url": "https://open.spotify.com/album/2jmehVwp4WWmsV3l2um1tp"
       },
@@ -18175,6 +18381,24 @@
     },
     {
       "album": {
+        "name": "Under The Stars",
+        "url": "https://open.spotify.com/album/45qOszWoyXp2uB4eYAkf3h"
+      },
+      "artists": [
+        {
+          "name": "Lum\u00ef",
+          "url": "https://open.spotify.com/artist/4YVmec1RYeLcalC4yvHv2T"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240500,
+      "name": "Under The Stars",
+      "url": "https://open.spotify.com/track/27nWNqsvnbItv2jvlfCFDz"
+    },
+    {
+      "album": {
         "name": "Underground",
         "url": "https://open.spotify.com/album/36e8yWH5tlOEZ1FP5n6KMI"
       },
@@ -18280,6 +18504,24 @@
       "duration_ms": 172040,
       "name": "Up All Night",
       "url": "https://open.spotify.com/track/7hctqxN6tOrpgcUjZ0Xdep"
+    },
+    {
+      "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "ur over reactin",
+      "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
     },
     {
       "album": {
@@ -19726,7 +19968,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 189346,
       "name": "Zelda",
       "url": "https://open.spotify.com/track/2Kb7V7B1jH5T8uMQmZ8c4z"

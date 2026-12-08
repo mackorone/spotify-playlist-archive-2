@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-216 songs - 9 hr 22 min
+217 songs - 9 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -60,6 +60,7 @@
 | [Daytripper](https://open.spotify.com/track/5sCLrLK23NaohKCvKVzBf0) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T), [Brian Bennett](https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp) | [Synthesizer and Percussion](https://open.spotify.com/album/72CdZr0aEQ4sfkc4HPM310) | 2:23 | 2022-11-12 | 2023-12-22 |
 | [Deadline](https://open.spotify.com/track/4YVIDt9lhVeZJ9e4E45VCS) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T), [Brian Bennett](https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp) | [Kpm 1000 Series: Synthesis](https://open.spotify.com/album/6H9lWC3gxOefkRfDrxmlaB) | 4:07 | 2022-07-18 | 2026-10-20 |
 | [Debsviile](https://open.spotify.com/track/5eKZqskNVrntusJ6uR34lf) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Kpm 1000 Series: The Big Beat](https://open.spotify.com/album/4KEAda0cN0G2cBoXHfd3uD) | 1:26 | 2022-08-30 | 2026-08-21 |
+| [Delivery Date](https://open.spotify.com/track/4L52veCQjEWqchlfnxl9tA) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [KPM Legends: Alan Hawkshaw](https://open.spotify.com/album/7wBsRrLDHm5KEWpSNJsNoX) | 2:35 | 2026-12-08 |  |
 | [Delivery Date](https://open.spotify.com/track/1EPiKxltYOTINNNqmvNOw0) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Kpm 1000 Series: The Big Beat](https://open.spotify.com/album/4KEAda0cN0G2cBoXHfd3uD) | 2:38 | 2022-06-02 | 2026-12-03 |
 | [Do I Look Good in This?](https://open.spotify.com/track/4G4a0BzzNUoaZRMaxCXwG9) | [Alan Parker](https://open.spotify.com/artist/0ZpOIHGVsM7vMZqPt4i214), [Bill Baylis](https://open.spotify.com/artist/5YXdwE7D35qR3DybaW7BqB), [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [The Vinyl Remixes](https://open.spotify.com/album/11ULxAltLPaLtFrDm2P2qe) | 3:34 | 2023-01-17 | 2023-01-23 |
 | [Dossier](https://open.spotify.com/track/56dgpEZPKvNet9934593ub) | [Brian Bennett](https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp), [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Kpm 1000 Series: Hot Wax](https://open.spotify.com/album/3PAWWGdigwDsVcfsMUu7mr) | 2:41 | 2022-05-29 |  |
@@ -168,7 +169,7 @@
 | [Scooter Girl](https://open.spotify.com/track/4bH1kAgbHVCtxhRFl98Q9L) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Kpm 1000 Series: Friendly Faces](https://open.spotify.com/album/224JifnNZ8kVboTgLkh1JW) | 2:41 | 2022-10-12 | 2026-11-24 |
 | [Senior Thump](https://open.spotify.com/track/2lfvTbFslHGTub4hEGYq2N) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [KPM Legends: Alan Hawkshaw](https://open.spotify.com/album/7wBsRrLDHm5KEWpSNJsNoX) | 2:46 | 2026-08-16 |  |
 | [Senior Thump](https://open.spotify.com/track/4vUTy6NLKpoBah5dpNQ1ZD) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Kpm 1000 Series: The Big Beat](https://open.spotify.com/album/4KEAda0cN0G2cBoXHfd3uD) | 2:52 | 2022-05-29 | 2026-08-16 |
-| [Serengeti](https://open.spotify.com/track/06K7wmMQ4rBkOv3LRTuqiR) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T), [Brian Bennett](https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp) | [Full Circle](https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ) | 4:02 | 2022-05-29 |  |
+| [Serengeti](https://open.spotify.com/track/06K7wmMQ4rBkOv3LRTuqiR) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T), [Brian Bennett](https://open.spotify.com/artist/0WP1sO0RYZHeJyd8PLSRBp) | [Full Circle](https://open.spotify.com/album/21WmhUFUBlQ9txD3irSlAJ) | 4:02 | 2022-05-29 | 2026-12-08 |
 | [Sheer Elegance](https://open.spotify.com/track/1grBclN9HxtPvCsPsQ69Dj) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Kpm 1000 Series: The Road Forward](https://open.spotify.com/album/6xdnLajMDIof5HwgTokRLp) | 3:37 | 2022-05-30 | 2023-07-07 |
 | [Ski Bird \(B\)](https://open.spotify.com/track/2UOzXaRrDnrfSeHSGaPQTq) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [New Blood](https://open.spotify.com/album/2BmJtmwBwF6VMFqYq0A7vn) | 1:43 | 2025-05-07 | 2025-05-17 |
 | [Sky](https://open.spotify.com/track/7Jr8CUKxhACgEPSWJJmdJm) | [Alan Hawkshaw](https://open.spotify.com/artist/4xJbCqwNfYlbl8v026L24T) | [Bruton BRI6: Frontiers of Science](https://open.spotify.com/album/69yhwzUOl8NMtkS4GatWat) | 3:09 | 2025-01-04 |  |

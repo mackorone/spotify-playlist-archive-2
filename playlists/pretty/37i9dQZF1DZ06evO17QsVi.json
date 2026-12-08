@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1242149,
+  "num_followers": 1242120,
   "original_name": "This Is 2Pac",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAADzcXnp8MwfdUNfbxJjmnJN",
+  "snapshot_id": "axSlgAAAAACymH1dxzkZXFhrFlX5Gj9D",
   "tracks": [
     {
       "added_at": null,
@@ -443,6 +443,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Greatest Hits",
+        "url": "https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP"
+      },
+      "artists": [
+        {
+          "name": "2Pac",
+          "url": "https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh"
+        }
+      ],
+      "duration_ms": 277266,
+      "name": "Troublesome '96",
+      "url": "https://open.spotify.com/track/54hFBqrtiWfrh5WQJZwguj"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Pac's Life",
         "url": "https://open.spotify.com/album/5eVcXpQNaB4ILrocqaUdmT"
       },
@@ -459,22 +475,6 @@
       "duration_ms": 220266,
       "name": "Soon As I Get Home",
       "url": "https://open.spotify.com/track/3Vt89nokRNoQyafkZ4kJF0"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Greatest Hits",
-        "url": "https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP"
-      },
-      "artists": [
-        {
-          "name": "2Pac",
-          "url": "https://open.spotify.com/artist/1ZwdS5xdxEREPySFridCfh"
-        }
-      ],
-      "duration_ms": 277266,
-      "name": "Troublesome '96",
-      "url": "https://open.spotify.com/track/54hFBqrtiWfrh5WQJZwguj"
     },
     {
       "added_at": null,

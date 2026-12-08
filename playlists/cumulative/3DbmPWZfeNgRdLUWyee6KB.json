@@ -761,6 +761,24 @@
     },
     {
       "album": {
+        "name": "a little more",
+        "url": "https://open.spotify.com/album/5ulNg4wEuYYe0tnAUjOWqf"
+      },
+      "artists": [
+        {
+          "name": "Sebastian Haysman",
+          "url": "https://open.spotify.com/artist/7qE1Xp2nWGWvYF9GyRhqJM"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242371,
+      "name": "a little more",
+      "url": "https://open.spotify.com/track/7cSNZ4e5tuHxm4cn3aUjDp"
+    },
+    {
+      "album": {
         "name": "A Single Multitude - The Jazz Side",
         "url": "https://open.spotify.com/album/54BWMqqoETDvufz2VkbSTQ"
       },
@@ -9319,6 +9337,24 @@
     },
     {
       "album": {
+        "name": "Fighter Jet Blues",
+        "url": "https://open.spotify.com/album/2oyNlfTBcJ934M9tpUs766"
+      },
+      "artists": [
+        {
+          "name": "Benny Bianco",
+          "url": "https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220538,
+      "name": "Fighter Jet Blues",
+      "url": "https://open.spotify.com/track/5F9ySmo3jCvELrYYY1cCgl"
+    },
+    {
+      "album": {
         "name": "The Thrift Store Spaceship",
         "url": "https://open.spotify.com/album/1eCF2hRdwdRx5uLyzNcO0g"
       },
@@ -9678,6 +9714,24 @@
       "duration_ms": 239880,
       "name": "Footsteps in Moon Sand",
       "url": "https://open.spotify.com/track/5xc9tORGvv0p32ePbB6DtT"
+    },
+    {
+      "album": {
+        "name": "Projections",
+        "url": "https://open.spotify.com/album/4pby3yQciEDuUCSN2on3xr"
+      },
+      "artists": [
+        {
+          "name": "Hazel Krumm",
+          "url": "https://open.spotify.com/artist/5tTvN9gbOAUy35BLFcxgWu"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269373,
+      "name": "For Borrowing",
+      "url": "https://open.spotify.com/track/2xDTglGim3PnkqVBhrDmhh"
     },
     {
       "album": {
@@ -26328,6 +26382,28 @@
       "duration_ms": 367346,
       "name": "Stories",
       "url": "https://open.spotify.com/track/4cNWqguYmDvLD0kqHbg5ew"
+    },
+    {
+      "album": {
+        "name": "Storm A-Coming",
+        "url": "https://open.spotify.com/album/5Ei4ymHixvezrAsUJovTr4"
+      },
+      "artists": [
+        {
+          "name": "Philip Morgan Lewis",
+          "url": "https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5"
+        },
+        {
+          "name": "Annick",
+          "url": "https://open.spotify.com/artist/4M2hszPRx347H39MtVkJGK"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153900,
+      "name": "Storm A-Coming",
+      "url": "https://open.spotify.com/track/5gaE6nrtbsFFo7OB44RttA"
     },
     {
       "album": {

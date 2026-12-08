@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2438,
+  "num_followers": 2439,
   "original_name": "This Is Gustavo Dudamel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAABn4C/dHhZbG57QYu/ZamUf",
+  "snapshot_id": "axSlgAAAAACgpApmoBQV9y6UKG7kaYpI",
   "tracks": [
     {
       "added_at": null,
@@ -659,6 +659,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
+        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
+      },
+      "artists": [
+        {
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        },
+        {
+          "name": "Wiener Philharmoniker",
+          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
+        }
+      ],
+      "duration_ms": 162253,
+      "name": "Tik-Tak Polka, Polka schnell, Op. 365",
+      "url": "https://open.spotify.com/track/5VfUlaZXibyCocOEJsSnl4"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Homage to Heifetz",
         "url": "https://open.spotify.com/album/2G6BxZBQ8C3QA0PqgPdS09"
       },
@@ -683,30 +707,6 @@
       "duration_ms": 394160,
       "name": "Symphonie espagnole, Op. 21: IV. Andante",
       "url": "https://open.spotify.com/track/2xHvsR402Hr8Cb6oSA6D4R"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
-        "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
-      },
-      "artists": [
-        {
-          "name": "Johann Strauss II",
-          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
-        },
-        {
-          "name": "Gustavo Dudamel",
-          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
-        },
-        {
-          "name": "Wiener Philharmoniker",
-          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
-        }
-      ],
-      "duration_ms": 162253,
-      "name": "Tik-Tak Polka, Polka schnell, Op. 365",
-      "url": "https://open.spotify.com/track/5VfUlaZXibyCocOEJsSnl4"
     },
     {
       "added_at": null,
@@ -763,30 +763,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\"",
-        "url": "https://open.spotify.com/album/6bxVKiT5GkchJ8sb3xzRE6"
-      },
-      "artists": [
-        {
-          "name": "Johann Strauss II",
-          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
-        },
-        {
-          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
-          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
-        },
-        {
-          "name": "Gustavo Dudamel",
-          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
-        }
-      ],
-      "duration_ms": 274148,
-      "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\" - Arr. by Paul Desenne",
-      "url": "https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "New Year's Concert 2017 / Neujahrskonzert 2017",
         "url": "https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ"
       },
@@ -807,6 +783,30 @@
       "duration_ms": 214946,
       "name": "Radetzky-Marsch, Op. 228",
       "url": "https://open.spotify.com/track/0AuMBvPEM7o3U3xvfErFt7"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\"",
+        "url": "https://open.spotify.com/album/6bxVKiT5GkchJ8sb3xzRE6"
+      },
+      "artists": [
+        {
+          "name": "Johann Strauss II",
+          "url": "https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM"
+        },
+        {
+          "name": "Sim\u00f3n Bol\u00edvar Symphony Orchestra of Venezuela",
+          "url": "https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu"
+        },
+        {
+          "name": "Gustavo Dudamel",
+          "url": "https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY"
+        }
+      ],
+      "duration_ms": 274148,
+      "name": "Tritsch-Tratsch-Polka, Op. 214 \"Triqui Traqui\" - Arr. by Paul Desenne",
+      "url": "https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G"
     },
     {
       "added_at": null,

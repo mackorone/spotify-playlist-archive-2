@@ -4718,7 +4718,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 160000,
       "name": "Kothagaundhi",
       "url": "https://open.spotify.com/track/4j6PBcLi6LDwnp5mbEhiVZ"
@@ -12030,6 +12030,28 @@
       "duration_ms": 174339,
       "name": "TSUNAMI",
       "url": "https://open.spotify.com/track/6BoAJg1rH7KqCg2Cz4dcGp"
+    },
+    {
+      "album": {
+        "name": "Tum aur Nenu",
+        "url": "https://open.spotify.com/album/70T5NlXCKbv6ZcCFnmV1JS"
+      },
+      "artists": [
+        {
+          "name": "Durba Banerjee",
+          "url": "https://open.spotify.com/artist/5etPzPq4uUNG77culH8wc8"
+        },
+        {
+          "name": "Madduri Hemant",
+          "url": "https://open.spotify.com/artist/1C3UfslxonJjT3Y5VFlN3L"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274110,
+      "name": "Tum aur Nenu",
+      "url": "https://open.spotify.com/track/2wVbNKxcM3Axpaue8QPIix"
     },
     {
       "album": {

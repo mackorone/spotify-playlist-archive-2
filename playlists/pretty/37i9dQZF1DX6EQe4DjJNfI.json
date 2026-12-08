@@ -1,6 +1,6 @@
 {
   "description": "O R&B com tempero e gostinho brasileiro para voc\u00ea ouvir. Foto: Maui",
-  "num_followers": 192393,
+  "num_followers": 192389,
   "original_name": "R&B Brasil",
   "owner": {
     "name": "Spotify",
@@ -75,6 +75,22 @@
     {
       "added_at": "2026-11-27 03:01:47",
       "album": {
+        "name": "Tudo Que Eu Sinto Faz Barulho",
+        "url": "https://open.spotify.com/album/2aoEcifZSeLqfyFP9hrjl5"
+      },
+      "artists": [
+        {
+          "name": "Bela Maria",
+          "url": "https://open.spotify.com/artist/3PiRpeHMxOFToEs65CZQCv"
+        }
+      ],
+      "duration_ms": 205952,
+      "name": "Doce, Dengosa, Polida",
+      "url": "https://open.spotify.com/track/00pQrAbEfRDCFbkCe9NsGM"
+    },
+    {
+      "added_at": "2026-11-27 03:01:47",
+      "album": {
         "name": "P\u00farpura",
         "url": "https://open.spotify.com/album/2SXORkzxQrYi0ueO5v6wCC"
       },
@@ -95,22 +111,6 @@
       "duration_ms": 190769,
       "name": "P\u00farpura",
       "url": "https://open.spotify.com/track/4elZOvjR7KDUEw8rMz2tAT"
-    },
-    {
-      "added_at": "2026-11-27 03:01:47",
-      "album": {
-        "name": "Tudo Que Eu Sinto Faz Barulho",
-        "url": "https://open.spotify.com/album/2aoEcifZSeLqfyFP9hrjl5"
-      },
-      "artists": [
-        {
-          "name": "Bela Maria",
-          "url": "https://open.spotify.com/artist/3PiRpeHMxOFToEs65CZQCv"
-        }
-      ],
-      "duration_ms": 205952,
-      "name": "Doce, Dengosa, Polida",
-      "url": "https://open.spotify.com/track/00pQrAbEfRDCFbkCe9NsGM"
     },
     {
       "added_at": "2026-11-27 03:01:47",
@@ -631,8 +631,8 @@
     {
       "added_at": "2026-11-27 03:01:47",
       "album": {
-        "name": "Sem Ponto e Sem V\u00edrgula",
-        "url": "https://open.spotify.com/album/0KZyWSZV39Lv7VMcopSyuU"
+        "name": "Toda Minha Vida Dedico A Te Amar",
+        "url": "https://open.spotify.com/album/3J4fJ7Z7H4bHFQPTzAICwT"
       },
       "artists": [
         {
@@ -642,11 +642,15 @@
         {
           "name": "JOK3R",
           "url": "https://open.spotify.com/artist/2YvHMMn0rYDvE3rs6dqzhq"
+        },
+        {
+          "name": "franBia",
+          "url": "https://open.spotify.com/artist/3gun6uoPx3EgFzbF5r94yw"
         }
       ],
-      "duration_ms": 201532,
-      "name": "Sem Ponto e Sem V\u00edrgula",
-      "url": "https://open.spotify.com/track/6meqR7kOgsmVnkTXkfcl63"
+      "duration_ms": 170000,
+      "name": "Onde Mora O Teu Desejo",
+      "url": "https://open.spotify.com/track/7eNj4C8zycfCk4Uj0n1KX6"
     },
     {
       "added_at": "2026-11-27 03:01:47",
@@ -731,8 +735,8 @@
     {
       "added_at": "2026-11-27 03:01:47",
       "album": {
-        "name": "Toda Minha Vida Dedico A Te Amar",
-        "url": "https://open.spotify.com/album/3J4fJ7Z7H4bHFQPTzAICwT"
+        "name": "Sem Ponto e Sem V\u00edrgula",
+        "url": "https://open.spotify.com/album/0KZyWSZV39Lv7VMcopSyuU"
       },
       "artists": [
         {
@@ -742,15 +746,11 @@
         {
           "name": "JOK3R",
           "url": "https://open.spotify.com/artist/2YvHMMn0rYDvE3rs6dqzhq"
-        },
-        {
-          "name": "franBia",
-          "url": "https://open.spotify.com/artist/3gun6uoPx3EgFzbF5r94yw"
         }
       ],
-      "duration_ms": 170000,
-      "name": "Onde Mora O Teu Desejo",
-      "url": "https://open.spotify.com/track/7eNj4C8zycfCk4Uj0n1KX6"
+      "duration_ms": 201532,
+      "name": "Sem Ponto e Sem V\u00edrgula",
+      "url": "https://open.spotify.com/track/6meqR7kOgsmVnkTXkfcl63"
     },
     {
       "added_at": "2026-11-27 03:01:47",
@@ -1163,6 +1163,22 @@
     {
       "added_at": "2026-11-27 03:01:47",
       "album": {
+        "name": "FORA DA LEI",
+        "url": "https://open.spotify.com/album/2cV1oGBot85ZGwuTqOVz2E"
+      },
+      "artists": [
+        {
+          "name": "BIAB",
+          "url": "https://open.spotify.com/artist/3bPBp07Uj7QylER7i6VOuF"
+        }
+      ],
+      "duration_ms": 186396,
+      "name": "FORA DA LEI",
+      "url": "https://open.spotify.com/track/5icVJ94721IikUq0hEDvnv"
+    },
+    {
+      "added_at": "2026-11-27 03:01:47",
+      "album": {
         "name": "Te Faria",
         "url": "https://open.spotify.com/album/7fj562PkAXglCzk3v3B2vW"
       },
@@ -1179,22 +1195,6 @@
       "duration_ms": 184059,
       "name": "Te Faria",
       "url": "https://open.spotify.com/track/2fp1et9og5rgwuT7osCkxo"
-    },
-    {
-      "added_at": "2026-11-27 03:01:47",
-      "album": {
-        "name": "FORA DA LEI",
-        "url": "https://open.spotify.com/album/2cV1oGBot85ZGwuTqOVz2E"
-      },
-      "artists": [
-        {
-          "name": "BIAB",
-          "url": "https://open.spotify.com/artist/3bPBp07Uj7QylER7i6VOuF"
-        }
-      ],
-      "duration_ms": 186396,
-      "name": "FORA DA LEI",
-      "url": "https://open.spotify.com/track/5icVJ94721IikUq0hEDvnv"
     },
     {
       "added_at": "2026-11-27 03:01:47",
@@ -1359,26 +1359,6 @@
     {
       "added_at": "2026-11-27 03:01:47",
       "album": {
-        "name": "Deixa eu Te Amar",
-        "url": "https://open.spotify.com/album/1vE08xjDnTZhGxNC5hBBm8"
-      },
-      "artists": [
-        {
-          "name": "Drana",
-          "url": "https://open.spotify.com/artist/7Iq6BvLAp3ew8oGoB1dNPu"
-        },
-        {
-          "name": "iamlope$$",
-          "url": "https://open.spotify.com/artist/2wT7Qe4IArSitWcIKqa7CZ"
-        }
-      ],
-      "duration_ms": 240326,
-      "name": "Deixa Eu Te Amar",
-      "url": "https://open.spotify.com/track/6lDXIuB0vevm5u5V4WGhvC"
-    },
-    {
-      "added_at": "2026-11-27 03:01:47",
-      "album": {
         "name": "SKY",
         "url": "https://open.spotify.com/album/2gD3cGl1czBkNgJsxZTBRl"
       },
@@ -1399,6 +1379,26 @@
       "duration_ms": 245952,
       "name": "COMO ELA FAZ",
       "url": "https://open.spotify.com/track/3iB07baQMJKsQDyZTck8g9"
+    },
+    {
+      "added_at": "2026-11-27 03:01:47",
+      "album": {
+        "name": "Deixa eu Te Amar",
+        "url": "https://open.spotify.com/album/1vE08xjDnTZhGxNC5hBBm8"
+      },
+      "artists": [
+        {
+          "name": "Drana",
+          "url": "https://open.spotify.com/artist/7Iq6BvLAp3ew8oGoB1dNPu"
+        },
+        {
+          "name": "iamlope$$",
+          "url": "https://open.spotify.com/artist/2wT7Qe4IArSitWcIKqa7CZ"
+        }
+      ],
+      "duration_ms": 240326,
+      "name": "Deixa Eu Te Amar",
+      "url": "https://open.spotify.com/track/6lDXIuB0vevm5u5V4WGhvC"
     },
     {
       "added_at": "2026-11-27 03:01:47",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3joPD88EypN.md) - [plain]
 
 > The sound of Jazz from the nordics\. Cover: Jan Garbarek
 
-[Spotify](https://open.spotify.com/user/spotify) - 103,609 likes - 100 songs - 8 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 103,637 likes - 100 songs - 8 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -55,10 +55,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3joPD88EypN.md) - [plain]
 | 45 | [Rossetti](https://open.spotify.com/track/4ilwrLj110VpFtHbv3SrIP) | [Arild Andersen](https://open.spotify.com/artist/1XNQGT010JcXsJIbUE6j4m), [Tommy Smith](https://open.spotify.com/artist/2LbRiVusjtrdBlE4lkXxfO), [Paolo Vinaccia](https://open.spotify.com/artist/6KRqpgcx3IlzqHGiyrBHbJ) | [Mira](https://open.spotify.com/album/7tjHDePOLgWEjAMzUZKMAM) | 5:35 |
 | 46 | [Adam](https://open.spotify.com/track/0Z1HYUBv1DXB2lnT2M1yFU) | [Helge Lien Trio](https://open.spotify.com/artist/4kWBvU5JdoohnGYl7SMlfY), [Tore Brunborg](https://open.spotify.com/artist/5TqxBHPsl5JnkRqPiZALxh) | [Adam](https://open.spotify.com/album/3JdlwqWaOER9SFebfkfPEw) | 8:18 |
 | 47 | [Pearl Hunter](https://open.spotify.com/track/4dURy4ZLToGF8bQq49JPAz) | [Eivind Aarset](https://open.spotify.com/artist/0VqQFqLcy0bBMPDnKB25vC) | [Phantasmagoria or a Different Kind of Journey](https://open.spotify.com/album/0KfEiUR0B5oTTOO4kX9y18) | 6:57 |
-| 48 | [As If The Ghost … Was Me!?](https://open.spotify.com/track/3Nshgt5vLmFUa9csMU1qYw) | [Terje Rypdal](https://open.spotify.com/artist/3EFzYPEP2mCQoqcLjoWwK1) | [As If The Ghost … Was Me!?](https://open.spotify.com/album/3GSjLfaQEcqMrLF5X10hsg) | 5:43 |
-| 49 | [tide](https://open.spotify.com/track/3oL0879uE3RmjqrUNJzae8) | [Bugge Wesseltoft](https://open.spotify.com/artist/4p35pLn1lRgqoVVsnqNZEK) | [tide](https://open.spotify.com/album/2PI9rOUfbuuN7FoQWlAuzG) | 4:02 |
-| 50 | [Eliasong](https://open.spotify.com/track/3zsRUTrHvbJB8kU5KUBYgV) | [Christian Wallumrød Ensemble](https://open.spotify.com/artist/3pTucW7td8pXstYpKDlmjd) | [A Year From Easter](https://open.spotify.com/album/1OPLZN3JTriIxlGnPDGNX0) | 3:24 |
-| 51 | [Långsamt](https://open.spotify.com/track/4o0d3Ljhgg6v1t6D3M1DtY) | [Max Agnas](https://open.spotify.com/artist/3NptYnPBFtCemjoPPqkGwA) | [Komposition VII](https://open.spotify.com/album/5TkbzkhD1kl7ehDrNz6aPM) | 7:53 |
+| 48 | [Långsamt](https://open.spotify.com/track/4o0d3Ljhgg6v1t6D3M1DtY) | [Max Agnas](https://open.spotify.com/artist/3NptYnPBFtCemjoPPqkGwA) | [Komposition VII](https://open.spotify.com/album/5TkbzkhD1kl7ehDrNz6aPM) | 7:53 |
+| 49 | [As If The Ghost … Was Me!?](https://open.spotify.com/track/3Nshgt5vLmFUa9csMU1qYw) | [Terje Rypdal](https://open.spotify.com/artist/3EFzYPEP2mCQoqcLjoWwK1) | [As If The Ghost … Was Me!?](https://open.spotify.com/album/3GSjLfaQEcqMrLF5X10hsg) | 5:43 |
+| 50 | [tide](https://open.spotify.com/track/3oL0879uE3RmjqrUNJzae8) | [Bugge Wesseltoft](https://open.spotify.com/artist/4p35pLn1lRgqoVVsnqNZEK) | [tide](https://open.spotify.com/album/2PI9rOUfbuuN7FoQWlAuzG) | 4:02 |
+| 51 | [Eliasong](https://open.spotify.com/track/3zsRUTrHvbJB8kU5KUBYgV) | [Christian Wallumrød Ensemble](https://open.spotify.com/artist/3pTucW7td8pXstYpKDlmjd) | [A Year From Easter](https://open.spotify.com/album/1OPLZN3JTriIxlGnPDGNX0) | 3:24 |
 | 52 | [Eclipse Cycles](https://open.spotify.com/track/190Twu1cnxdSZfn4xtvDYY) | [Daniel Herskedal](https://open.spotify.com/artist/3zz8PxJE0tBfUqcZbf3SZS) | [Eclipse Cycles](https://open.spotify.com/album/5vNfaZuBWbxsEOcX07Ugsf) | 5:02 |
 | 53 | [Mógrá](https://open.spotify.com/track/3EjBZOjGpr8YKicl6E5TI8) | [Magnús Jóhann](https://open.spotify.com/artist/3mwA449O96oqSJzR7F2JW5), [Skúli Sverrisson](https://open.spotify.com/artist/78kBVKyMQy7r9mEul6sXoh) | [Án tillits](https://open.spotify.com/album/75UE0siCksMmA2Hcl1tIVi) | 2:32 |
 | 54 | [Remembrance VI](https://open.spotify.com/track/2SM3oWZWcqeokeblS158k5) | [Ketil Bjørnstad](https://open.spotify.com/artist/3OjcHir4Q8ERzefXtMU1ph), [Tore Brunborg](https://open.spotify.com/artist/5TqxBHPsl5JnkRqPiZALxh), [Jon Christensen](https://open.spotify.com/artist/5Li0fvh4kEJOWbLYWfNrPr) | [Remembrance](https://open.spotify.com/album/6wDMKhu1pCrJSUSYfwqQcC) | 6:07 |

@@ -1,6 +1,6 @@
 {
   "description": "Long-shadow roots rock, folk, and Americana. Grit-worn, brooding, and  dark.",
-  "num_followers": 825605,
+  "num_followers": 825393,
   "original_name": "Southern Gothic",
   "owner": {
     "name": "Spotify",
@@ -599,22 +599,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Spaces",
-        "url": "https://open.spotify.com/album/5EfF28rTF2MACFCf9yVZ1j"
-      },
-      "artists": [
-        {
-          "name": "The American Spirit",
-          "url": "https://open.spotify.com/artist/3x6If6dI3TOVEN4aUukab3"
-        }
-      ],
-      "duration_ms": 242266,
-      "name": "Sons & Daughters",
-      "url": "https://open.spotify.com/track/42r1v4tT0xfteQq0pNMaf9"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Holy Line",
         "url": "https://open.spotify.com/album/00zs78kdZrIo3qGLITPC2a"
       },
@@ -627,6 +611,22 @@
       "duration_ms": 207718,
       "name": "Holy Line",
       "url": "https://open.spotify.com/track/5JZD5yys1uzvrE0nCFJDJ0"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Spaces",
+        "url": "https://open.spotify.com/album/5EfF28rTF2MACFCf9yVZ1j"
+      },
+      "artists": [
+        {
+          "name": "The American Spirit",
+          "url": "https://open.spotify.com/artist/3x6If6dI3TOVEN4aUukab3"
+        }
+      ],
+      "duration_ms": 242266,
+      "name": "Sons & Daughters",
+      "url": "https://open.spotify.com/track/42r1v4tT0xfteQq0pNMaf9"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -807,6 +807,22 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
+        "name": "When the River Took Flight",
+        "url": "https://open.spotify.com/album/7fqJfRir9VjcMbwEwt32vB"
+      },
+      "artists": [
+        {
+          "name": "Paper Bird",
+          "url": "https://open.spotify.com/artist/3KPP9ZbN4Yu5mEQj2UWRqn"
+        }
+      ],
+      "duration_ms": 186213,
+      "name": "Lost Boys",
+      "url": "https://open.spotify.com/track/1fhcTpn9fvemLo60JesY2W"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
         "name": "Salt For Salt",
         "url": "https://open.spotify.com/album/0SVsGgGApRYVXP466ywwsC"
       },
@@ -819,6 +835,22 @@
       "duration_ms": 198132,
       "name": "Chairkickers",
       "url": "https://open.spotify.com/track/0O0T1NHzuTa12tNZ1hZ7db"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Sling and Stone",
+        "url": "https://open.spotify.com/album/3LbKa4s282oUZg7TgZW0xk"
+      },
+      "artists": [
+        {
+          "name": "Jess Woodland",
+          "url": "https://open.spotify.com/artist/20IXA7HkfD8CccYusWwEsq"
+        }
+      ],
+      "duration_ms": 194982,
+      "name": "Sling and Stone",
+      "url": "https://open.spotify.com/track/0iDxbQIExTjJqXBLzXP8ow"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -839,38 +871,6 @@
       "duration_ms": 247666,
       "name": "Rambling Man",
       "url": "https://open.spotify.com/track/4pAk9Oq0IRkPVbtXyi8HmJ"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
-        "name": "When the River Took Flight",
-        "url": "https://open.spotify.com/album/7fqJfRir9VjcMbwEwt32vB"
-      },
-      "artists": [
-        {
-          "name": "Paper Bird",
-          "url": "https://open.spotify.com/artist/3KPP9ZbN4Yu5mEQj2UWRqn"
-        }
-      ],
-      "duration_ms": 186213,
-      "name": "Lost Boys",
-      "url": "https://open.spotify.com/track/1fhcTpn9fvemLo60JesY2W"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
-        "name": "Sling and Stone",
-        "url": "https://open.spotify.com/album/3LbKa4s282oUZg7TgZW0xk"
-      },
-      "artists": [
-        {
-          "name": "Jess Woodland",
-          "url": "https://open.spotify.com/artist/20IXA7HkfD8CccYusWwEsq"
-        }
-      ],
-      "duration_ms": 194982,
-      "name": "Sling and Stone",
-      "url": "https://open.spotify.com/track/0iDxbQIExTjJqXBLzXP8ow"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1071,22 +1071,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Heavy Tobacco",
-        "url": "https://open.spotify.com/album/2KioF1Tv9MnBm2R7W5Pvaj"
-      },
-      "artists": [
-        {
-          "name": "Angela Autumn",
-          "url": "https://open.spotify.com/artist/2gyodrfLfK8xF0sSaxBZXQ"
-        }
-      ],
-      "duration_ms": 189609,
-      "name": "Heavy Tobacco",
-      "url": "https://open.spotify.com/track/5iMZMwl1m9H62jCNkNS5at"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Look Homeward",
         "url": "https://open.spotify.com/album/563YScqSxw5TPbx5pYZbXt"
       },
@@ -1099,6 +1083,22 @@
       "duration_ms": 173346,
       "name": "Sister Death",
       "url": "https://open.spotify.com/track/5ZIlSYLOLplrFVRdtSXAxH"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Heavy Tobacco",
+        "url": "https://open.spotify.com/album/2KioF1Tv9MnBm2R7W5Pvaj"
+      },
+      "artists": [
+        {
+          "name": "Angela Autumn",
+          "url": "https://open.spotify.com/artist/2gyodrfLfK8xF0sSaxBZXQ"
+        }
+      ],
+      "duration_ms": 189609,
+      "name": "Heavy Tobacco",
+      "url": "https://open.spotify.com/track/5iMZMwl1m9H62jCNkNS5at"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Country Is Dead",
-        "url": "https://open.spotify.com/album/6t4rT7Qbt37ywsB3BUXHsN"
-      },
-      "artists": [
-        {
-          "name": "Benjamin Tod",
-          "url": "https://open.spotify.com/artist/30hVqCpEQ8gBRdNvgWMr20"
-        }
-      ],
-      "duration_ms": 222680,
-      "name": "Alone And Forsaken",
-      "url": "https://open.spotify.com/track/4Vj4lQaRXrSzyLvXTl0vV8"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "I Hear Him Howling",
         "url": "https://open.spotify.com/album/2ry8j1UboPzBLjaDKpgTMo"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 224520,
       "name": "I Hear Him Howling",
       "url": "https://open.spotify.com/track/4o5MExPgOJGdp4XLOD46Px"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Country Is Dead",
+        "url": "https://open.spotify.com/album/6t4rT7Qbt37ywsB3BUXHsN"
+      },
+      "artists": [
+        {
+          "name": "Benjamin Tod",
+          "url": "https://open.spotify.com/artist/30hVqCpEQ8gBRdNvgWMr20"
+        }
+      ],
+      "duration_ms": 222680,
+      "name": "Alone And Forsaken",
+      "url": "https://open.spotify.com/track/4Vj4lQaRXrSzyLvXTl0vV8"
     },
     {
       "added_at": "2026-11-13 00:01:01",

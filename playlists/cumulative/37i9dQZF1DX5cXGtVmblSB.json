@@ -1085,6 +1085,24 @@
     },
     {
       "album": {
+        "name": "Bedside",
+        "url": "https://open.spotify.com/album/518kyreB1pKhjVJ4Fd17pq"
+      },
+      "artists": [
+        {
+          "name": "Vilaro",
+          "url": "https://open.spotify.com/artist/3hAGnjWJaKk7JK5SQ376xE"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167100,
+      "name": "Bedside",
+      "url": "https://open.spotify.com/track/0dSpjxAJVsQCLQhjDuOE0F"
+    },
+    {
+      "album": {
         "name": "Before The Light",
         "url": "https://open.spotify.com/album/7q5gDMj0OQslEKM9tNVQwP"
       },
@@ -1641,6 +1659,24 @@
     },
     {
       "album": {
+        "name": "Cloud Drifting",
+        "url": "https://open.spotify.com/album/36XEP7x6kpl7wC3bNd0DC7"
+      },
+      "artists": [
+        {
+          "name": "Gl\u00f8wlight",
+          "url": "https://open.spotify.com/artist/2yDoxETP17TJozaloeq5kW"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Cloud Drifting",
+      "url": "https://open.spotify.com/track/3itrAS8LgQ3dU5X2O5vjs8"
+    },
+    {
+      "album": {
         "name": "Cloud Jumping",
         "url": "https://open.spotify.com/album/3uNISiwQRief8WXrJt4qXd"
       },
@@ -2102,7 +2138,7 @@
       ],
       "date_added": "2025-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 143200,
       "name": "Echoes in the Still",
       "url": "https://open.spotify.com/track/5o3tMhWtKjuF3SwZMpKVwO"
@@ -2160,6 +2196,24 @@
       "duration_ms": 175624,
       "name": "Echoing Cedar",
       "url": "https://open.spotify.com/track/1tBlvbsaRtuKfrA0HTP7VE"
+    },
+    {
+      "album": {
+        "name": "Effortless",
+        "url": "https://open.spotify.com/album/1hVhVSmx0oQcAZ6iUJAlQS"
+      },
+      "artists": [
+        {
+          "name": "J\u00f3n Andrisson",
+          "url": "https://open.spotify.com/artist/2INFUFmTfDlGW021heaq4k"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185858,
+      "name": "Effortless",
+      "url": "https://open.spotify.com/track/4iJY5ko4tRIyvGoObX6yd3"
     },
     {
       "album": {
@@ -2534,7 +2588,7 @@
       ],
       "date_added": "2023-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 192000,
       "name": "Floghera Whispers",
       "url": "https://open.spotify.com/track/2Iv9S3vvqjmMx9hoMg8YKE"
@@ -4565,6 +4619,24 @@
     },
     {
       "album": {
+        "name": "Night River",
+        "url": "https://open.spotify.com/album/1iaa2wLBW2b5v7rwIncg1F"
+      },
+      "artists": [
+        {
+          "name": "Serene & Pax",
+          "url": "https://open.spotify.com/artist/2oUi0GgBsOQRYea2aOa52L"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Night River",
+      "url": "https://open.spotify.com/track/3sLdfbxuPBQ97TNxLD11R7"
+    },
+    {
+      "album": {
         "name": "Nightfall",
         "url": "https://open.spotify.com/album/6xLcEAqQ0l0SxrUB6ZT7Rx"
       },
@@ -5826,7 +5898,7 @@
       ],
       "date_added": "2025-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 187605,
       "name": "Sentio te Respirare",
       "url": "https://open.spotify.com/track/0w3OazzjFhYaQKa4YPatHo"
@@ -6568,7 +6640,7 @@
       ],
       "date_added": "2023-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 136000,
       "name": "Stella",
       "url": "https://open.spotify.com/track/7FL7qe9NM0pbyGcHDmk6gl"

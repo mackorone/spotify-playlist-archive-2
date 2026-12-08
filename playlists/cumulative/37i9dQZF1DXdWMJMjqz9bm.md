@@ -4,7 +4,7 @@
 
 > a little rap, a little pop, a little country..\. sometimes\. BLACKBEAR on the cover.
 
-899 songs - 1 day 16 hr 58 min
+900 songs - 1 day 17 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -524,7 +524,7 @@
 | [More Than Friends](https://open.spotify.com/track/7f6CYOMT6sXv35ZTJRtXtA) | [24kGoldn](https://open.spotify.com/artist/6fWVd57NKTalqvmjRd2t8Z) | [More Than Friends](https://open.spotify.com/album/0r9uTlzVUjnRvBTGjTLC54) | 2:54 | 2021-12-17 | 2022-03-05 |
 | [morning](https://open.spotify.com/track/0MWeEap0R36Qauy3G7vd7y) | [Aizayah Hills](https://open.spotify.com/artist/5BLTxShcXYTib23V0lRdDt) | [morning](https://open.spotify.com/album/4pJTYvnrV8guZmGlioUtgd) | 2:42 | 2022-06-10 | 2022-07-23 |
 | [MOTTO](https://open.spotify.com/track/3q9PVufz68TRvOao25IMNk) | [NF](https://open.spotify.com/artist/6fOMl44jA4Sp5b9PpYCkzz) | [MOTTO](https://open.spotify.com/album/1zt9jr9SYbHe90e2Q6DPLE) | 3:37 | 2023-03-09 | 2023-04-05 |
-| [Movie](https://open.spotify.com/track/2TWnN3ZViAv7uRFjFlMDl6) | [twentythree](https://open.spotify.com/artist/1GQzpnt34BgH3ojK5zYI11) | [6ix Pop](https://open.spotify.com/album/3dxAEUAdjVXfmhDXAPQbqC) | 1:56 | 2026-06-26 |  |
+| [Movie](https://open.spotify.com/track/2TWnN3ZViAv7uRFjFlMDl6) | [twentythree](https://open.spotify.com/artist/1GQzpnt34BgH3ojK5zYI11) | [6ix Pop](https://open.spotify.com/album/3dxAEUAdjVXfmhDXAPQbqC) | 1:56 | 2026-06-26 | 2026-12-08 |
 | [Movin'](https://open.spotify.com/track/6LY60TJtxLNbsBtwUKRaxo) | [KYLE](https://open.spotify.com/artist/4qBgvVog0wzW75IQ48mU7v) | [Movin'](https://open.spotify.com/album/2rHcTFQ8r6dpPwPE0UTRVD) | 2:10 | 2023-03-17 | 2023-04-18 |
 | [moving on](https://open.spotify.com/track/56kplWYajG9mIypjY8cVn4) | [anees](https://open.spotify.com/artist/2HPqVfdPh9JkBSlFG5hK6h) | [moving on](https://open.spotify.com/album/6JK3X7apZZoLbQ2KI0rX62) | 3:00 | 2026-02-27 | 2026-10-30 |
 | [moving on \(feat\. Khary\)](https://open.spotify.com/track/3YNUrsQihHuKSE1xQs6MdG) | [SEB](https://open.spotify.com/artist/7oPxPZSk7y5q0fhzpmX5Gi), [Khary](https://open.spotify.com/artist/4489Zgs4RNq2ZtSh3UnOxZ) | [moving on / sugarhoneyiceicetea](https://open.spotify.com/album/6bKEgno07WC8rhuhSwMb8n) | 2:59 | 2023-04-28 | 2024-06-01 |
@@ -719,6 +719,7 @@
 | [Sober](https://open.spotify.com/track/6YuFv5d7iGeNnFMu6xphZl) | [Childish Gambino](https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL) | [Kauai](https://open.spotify.com/album/3EyDuWSBOZGl5CAlBkSrOE) | 4:12 | 2022-09-09 | 2022-11-30 |
 | [Sober](https://open.spotify.com/track/2btSEZQYeD2NSiK6JXvFEr) | [Childish Gambino](https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL) | [Kauai](https://open.spotify.com/album/6pARE4D96LSb7HbXp2xjfY) | 4:12 | 2022-09-09 | 2022-11-13 |
 | [Sober](https://open.spotify.com/track/5NhlpQ6BOIz3S5welptk1W) | [Childish Gambino](https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL) | [Kauai](https://open.spotify.com/album/1gN7MUuz99VAKnB58U1aZy) | 4:12 | 2022-04-11 | 2022-10-14 |
+| [Softrock](https://open.spotify.com/track/1g5XEzTDRCL1SbdD4dgpiC) | [JEYEM](https://open.spotify.com/artist/2C3MxF3vNtT46bWQlFtjhd) | [Softrock](https://open.spotify.com/album/6dk4PTCd5tEYGhqXXqEkgO) | 3:40 | 2026-12-07 |  |
 | [Solo](https://open.spotify.com/track/4iR9GcxaVVTHuZgb3KiNDY) | [A\-Wall](https://open.spotify.com/artist/56OjNTX2bkrdGcB0staUOV) | [Solo](https://open.spotify.com/album/2W3oBE7aeeUYGvzwKKKaLL) | 2:37 | 2022-08-26 | 2022-10-15 |
 | [Somebody Else](https://open.spotify.com/track/03gx1ylVNRQQtpv1VRIsHL) | [Boon](https://open.spotify.com/artist/4XbfLvylNCfSXNvV2O8aP7) | [Somebody Else](https://open.spotify.com/album/1p4YRsrgs9cUDNbtXN25AP) | 2:03 | 2021-11-16 | 2022-02-19 |
 | [Somebody New](https://open.spotify.com/track/6Se74aLQWLjOsVvg5GRQY7) | [charlieonnafriday](https://open.spotify.com/artist/1hmTCch4tWOJmdqkf8nSRA) | [Somebody New](https://open.spotify.com/album/59PAAx06alV3da3WBAO1NK) | 2:23 | 2024-02-02 | 2024-06-01 |

@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAAAFoM++/w6KajlKbYuiGQHF",
+  "snapshot_id": "axSlgAAAAABQC6vVITPwY2J0DVEQrlv8",
   "tracks": [
     {
       "added_at": null,
@@ -727,22 +727,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "O Maior Trof\u00e9u (Ao Vivo)",
-        "url": "https://open.spotify.com/album/01ZUb4FtrUZH390oHfyORi"
-      },
-      "artists": [
-        {
-          "name": "Damares",
-          "url": "https://open.spotify.com/artist/1jJo9A3hVYQztRTHaIFJka"
-        }
-      ],
-      "duration_ms": 396173,
-      "name": "Maranata - (Abertura) [Ao Vivo]",
-      "url": "https://open.spotify.com/track/7E0RMYUpQp0gJfUUmS2EQC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "P\u00e1gina Virada (Ao Vivo)",
         "url": "https://open.spotify.com/album/1cbheUr3xNDKRmSiFV5CzD"
       },
@@ -755,6 +739,22 @@
       "duration_ms": 423916,
       "name": "P\u00e1gina Virada - Ao Vivo",
       "url": "https://open.spotify.com/track/4XPbG1ZX2j45hGVDO3QCUD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "O Maior Trof\u00e9u (Ao Vivo)",
+        "url": "https://open.spotify.com/album/01ZUb4FtrUZH390oHfyORi"
+      },
+      "artists": [
+        {
+          "name": "Damares",
+          "url": "https://open.spotify.com/artist/1jJo9A3hVYQztRTHaIFJka"
+        }
+      ],
+      "duration_ms": 396173,
+      "name": "Maranata - (Abertura) [Ao Vivo]",
+      "url": "https://open.spotify.com/track/7E0RMYUpQp0gJfUUmS2EQC"
     },
     {
       "added_at": null,
@@ -807,6 +807,22 @@
       "duration_ms": 358640,
       "name": "Yeshua (Ao Vivo)",
       "url": "https://open.spotify.com/track/2b9sOPTgLige26J50aINp9"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Terceiro C\u00e9u",
+        "url": "https://open.spotify.com/album/1JigGg92iRz3mBFXe3Weyb"
+      },
+      "artists": [
+        {
+          "name": "Damares",
+          "url": "https://open.spotify.com/artist/1jJo9A3hVYQztRTHaIFJka"
+        }
+      ],
+      "duration_ms": 299342,
+      "name": "Deus de Detalhes",
+      "url": "https://open.spotify.com/track/273KP9RaTIWzMAMbw6e8b6"
     }
   ],
   "unique_name": "This Is Damares",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 158019,
+  "num_followers": 158040,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAAAFtOr6FWpiK7vkgay66S3G",
+  "snapshot_id": "axSlgAAAAADF5qNEDA5HmOrF1CxfkI41",
   "tracks": [
     {
       "added_at": null,
@@ -263,22 +263,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Oral",
-        "url": "https://open.spotify.com/album/5il7Pa6zWJ8hfrem9lfajr"
+        "name": "Homogenic",
+        "url": "https://open.spotify.com/album/0h19Ty9F2Ma8pKkRdx17UT"
       },
       "artists": [
         {
           "name": "Bj\u00f6rk",
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        },
-        {
-          "name": "ROSAL\u00cdA",
-          "url": "https://open.spotify.com/artist/7ltDVBr6mKbRvohxheJ9h1"
         }
       ],
-      "duration_ms": 222737,
-      "name": "Oral",
-      "url": "https://open.spotify.com/track/2zBiGZhXWueCpKqIeKAssH"
+      "duration_ms": 255266,
+      "name": "Hunter",
+      "url": "https://open.spotify.com/track/2nKm2PzPQ3PLOCSEHetFxz"
     },
     {
       "added_at": null,
@@ -331,18 +327,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Homogenic",
-        "url": "https://open.spotify.com/album/0h19Ty9F2Ma8pKkRdx17UT"
+        "name": "Oral",
+        "url": "https://open.spotify.com/album/5il7Pa6zWJ8hfrem9lfajr"
       },
       "artists": [
         {
           "name": "Bj\u00f6rk",
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "ROSAL\u00cdA",
+          "url": "https://open.spotify.com/artist/7ltDVBr6mKbRvohxheJ9h1"
         }
       ],
-      "duration_ms": 255266,
-      "name": "Hunter",
-      "url": "https://open.spotify.com/track/2nKm2PzPQ3PLOCSEHetFxz"
+      "duration_ms": 222737,
+      "name": "Oral",
+      "url": "https://open.spotify.com/track/2zBiGZhXWueCpKqIeKAssH"
     },
     {
       "added_at": null,
@@ -475,22 +475,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Vulnicura",
-        "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 409328,
-      "name": "Stonemilker",
-      "url": "https://open.spotify.com/track/17DNqXJCKp5ku17UUvzFj9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 147169,
       "name": "Sonnets Unrealities XI - Live at Harpa Hall, Reykjav\u00edk",
       "url": "https://open.spotify.com/track/0puyr1QOK8r4pwIKVnKLmM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Vulnicura",
+        "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 409328,
+      "name": "Stonemilker",
+      "url": "https://open.spotify.com/track/17DNqXJCKp5ku17UUvzFj9"
     },
     {
       "added_at": null,
@@ -543,26 +543,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Surrender",
-        "url": "https://open.spotify.com/album/6hzx9KNhXkTTcJxnSTeqtY"
-      },
-      "artists": [
-        {
-          "name": "\u00d3l\u00f6f Arnalds",
-          "url": "https://open.spotify.com/artist/4S3XJRZ2bToEYIH1slOdl5"
-        },
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 321440,
-      "name": "Surrender",
-      "url": "https://open.spotify.com/track/6HvnX712Cvf3UMGgbQx5D4"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -579,6 +559,26 @@
       "duration_ms": 234876,
       "name": "Pleasure Is All Mine - Live at Harpa Hall, Reykjav\u00edk",
       "url": "https://open.spotify.com/track/6clKjChhj6ig6Anq2rFXff"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Surrender",
+        "url": "https://open.spotify.com/album/6hzx9KNhXkTTcJxnSTeqtY"
+      },
+      "artists": [
+        {
+          "name": "\u00d3l\u00f6f Arnalds",
+          "url": "https://open.spotify.com/artist/4S3XJRZ2bToEYIH1slOdl5"
+        },
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 321440,
+      "name": "Surrender",
+      "url": "https://open.spotify.com/track/6HvnX712Cvf3UMGgbQx5D4"
     },
     {
       "added_at": null,
@@ -615,22 +615,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Bachelorette",
-        "url": "https://open.spotify.com/album/39Fb88UfdYfcWayWsMgfmb"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 157426,
-      "name": "Scary",
-      "url": "https://open.spotify.com/track/2O5D1JQwfukgpqTmDmROER"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 218129,
       "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
       "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Bachelorette",
+        "url": "https://open.spotify.com/album/39Fb88UfdYfcWayWsMgfmb"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 157426,
+      "name": "Scary",
+      "url": "https://open.spotify.com/track/2O5D1JQwfukgpqTmDmROER"
     },
     {
       "added_at": null,
@@ -683,6 +683,42 @@
     {
       "added_at": null,
       "album": {
+        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
+        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        },
+        {
+          "name": "The Hamrahl\u00ed\u00f0 Choir",
+          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
+        }
+      ],
+      "duration_ms": 291798,
+      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Med\u00falla",
+        "url": "https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 204853,
+      "name": "Oceania",
+      "url": "https://open.spotify.com/track/7rE0T7wX1omYDAj2LU7f1z"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Biophilia (Deluxe Edition)",
         "url": "https://open.spotify.com/album/062TYNQMITUlaz9CiTfLxn"
       },
@@ -695,6 +731,22 @@
       "duration_ms": 308053,
       "name": "Crystalline",
       "url": "https://open.spotify.com/track/3PfdVg6wGFvUYdGrrUJNQ0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pagan Poetry",
+        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 146200,
+      "name": "Batabid",
+      "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
     },
     {
       "added_at": null,
@@ -719,38 +771,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Med\u00falla",
-        "url": "https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 204853,
-      "name": "Oceania",
-      "url": "https://open.spotify.com/track/7rE0T7wX1omYDAj2LU7f1z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Pagan Poetry",
-        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 146200,
-      "name": "Batabid",
-      "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Vulnicura",
         "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
       },
@@ -763,26 +783,6 @@
       "duration_ms": 368688,
       "name": "Lionsong",
       "url": "https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
-        "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        },
-        {
-          "name": "The Hamrahl\u00ed\u00f0 Choir",
-          "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
-        }
-      ],
-      "duration_ms": 291798,
-      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
     },
     {
       "added_at": null,
@@ -823,22 +823,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Med\u00falla",
-        "url": "https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN"
-      },
-      "artists": [
-        {
-          "name": "Bj\u00f6rk",
-          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
-        }
-      ],
-      "duration_ms": 244213,
-      "name": "Triumph Of A Heart",
-      "url": "https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bj\u00f6rk Orkestral with the Hamrahl\u00ed\u00f0 Choir (Live at Harpa Hall, Reykjav\u00edk)",
         "url": "https://open.spotify.com/album/5jR3XT5MxW4sXxZsXdTq1g"
       },
@@ -855,6 +839,22 @@
       "duration_ms": 205510,
       "name": "Mouth's Cradle - Live at Harpa Hall, Reykjav\u00edk",
       "url": "https://open.spotify.com/track/0OR4cBZjLHZnBWg0S9NKZf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Med\u00falla",
+        "url": "https://open.spotify.com/album/1OBctVHKbHrQ2t5oCeHNtN"
+      },
+      "artists": [
+        {
+          "name": "Bj\u00f6rk",
+          "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+        }
+      ],
+      "duration_ms": 244213,
+      "name": "Triumph Of A Heart",
+      "url": "https://open.spotify.com/track/2xMjSaJTUcwlv6lKQGTb5g"
     },
     {
       "added_at": null,

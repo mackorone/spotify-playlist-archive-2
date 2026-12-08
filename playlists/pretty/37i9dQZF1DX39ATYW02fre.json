@@ -1,6 +1,6 @@
 {
   "description": "Beautiful electronic music for melancholy moments.",
-  "num_followers": 278820,
+  "num_followers": 278849,
   "original_name": "Melantronic",
   "owner": {
     "name": "Spotify",
@@ -883,18 +883,22 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
-        "name": "Tiger J",
-        "url": "https://open.spotify.com/album/75kClBh4BxMYW2vDLRQZPv"
+        "name": "Turtle Jazz",
+        "url": "https://open.spotify.com/album/73C1QVOlWsW6qhhknFI6Ws"
       },
       "artists": [
         {
-          "name": "Frameworks",
-          "url": "https://open.spotify.com/artist/2N5BJEXSPup1i4j2xiGZFP"
+          "name": "dublon",
+          "url": "https://open.spotify.com/artist/5Nzul0jB2OCPX7vmCFoJXD"
+        },
+        {
+          "name": "sunflwr",
+          "url": "https://open.spotify.com/artist/1vXY7FiXJPu6j456ZcrtIF"
         }
       ],
-      "duration_ms": 142374,
-      "name": "Tiger J",
-      "url": "https://open.spotify.com/track/6flDEslugdakU3TXKKFfaP"
+      "duration_ms": 193613,
+      "name": "Turtle Jazz",
+      "url": "https://open.spotify.com/track/6Vx2Z3efuMINFSDOX1PoAu"
     }
   ],
   "unique_name": "Melantronic",

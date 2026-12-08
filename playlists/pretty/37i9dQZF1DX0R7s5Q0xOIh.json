@@ -1,6 +1,6 @@
 {
   "description": "A playlist oficial do Carona Podpah, Original Spotify com o <a href=\"spotify:show:1GLSDdk9CDEwziGNIlnb8a\">Podpah</a>",
-  "num_followers": 8249,
+  "num_followers": 8253,
   "original_name": "Carona Podpah com m\u00fasica",
   "owner": {
     "name": "Spotify",
@@ -1263,21 +1263,17 @@
     {
       "added_at": "2023-11-24 17:30:34",
       "album": {
-        "name": "No Piseiro 2K21",
+        "name": "",
         "url": "https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN"
       },
       "artists": [
         {
-          "name": "Banda Djav\u00fa",
-          "url": "https://open.spotify.com/artist/4adpoL1QBRZW6jWjRVMB04"
-        },
-        {
-          "name": "Geandson Rios",
-          "url": "https://open.spotify.com/artist/482Qx0ZT7wB1xHDnpwsRgW"
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
         }
       ],
-      "duration_ms": 205597,
-      "name": "Telefone",
+      "duration_ms": 0,
+      "name": "",
       "url": "https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1"
     },
     {

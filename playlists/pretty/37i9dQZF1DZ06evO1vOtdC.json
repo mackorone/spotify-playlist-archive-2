@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 461671,
+  "num_followers": 461387,
   "original_name": "This Is Jennifer Lopez",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAAAOAni/8n2SsP3cKzKakHog",
+  "snapshot_id": "axSlgAAAAACOKI5FDXxsR3M/1OUDgGdJ",
   "tracks": [
     {
       "added_at": null,
@@ -1039,22 +1039,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "La \u00daltima Misi\u00f3n",
-        "url": "https://open.spotify.com/album/08QB1puuJGgRx8N7Yn1twL"
+        "name": "Marry Me (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6seUERIBHA7qbR5ReDm66x"
       },
       "artists": [
-        {
-          "name": "Wisin & Yandel",
-          "url": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
-        },
         {
           "name": "Jennifer Lopez",
           "url": "https://open.spotify.com/artist/2DlGxzQSjYe5N6G9nkYghR"
         }
       ],
-      "duration_ms": 174708,
-      "name": "Miami",
-      "url": "https://open.spotify.com/track/2wRlMMLTfPao0vHpAJPtlY"
+      "duration_ms": 165050,
+      "name": "After Love (Part 1)",
+      "url": "https://open.spotify.com/track/68ZolUi1wARFSDGQCeybgy"
     }
   ],
   "unique_name": "This Is Jennifer Lopez",

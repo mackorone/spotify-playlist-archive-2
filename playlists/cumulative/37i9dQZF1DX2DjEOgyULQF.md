@@ -4,7 +4,7 @@
 
 > Ambient with the soothing sounds of water, rain and birds.
 
-556 songs - 1 day 2 hr 14 min
+557 songs - 1 day 2 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -141,6 +141,7 @@
 | [Embrace \(Meditation\)](https://open.spotify.com/track/3gDPLvYEi8QZjqa6HNhvuC) | [Orbit Of Zen](https://open.spotify.com/artist/75twMG8C6XM6AK3Q13MAFs) | [Embrace \(Meditation\)](https://open.spotify.com/album/6fN3OMXZR4lrccamcDWc0D) | 2:59 | 2026-08-19 |  |
 | [Endless](https://open.spotify.com/track/5nlH08eWMJlaBhBOXbQ1N2) | [Tranquil Oasis](https://open.spotify.com/artist/31pLNmCY9ScYFahS0Qa448) | [Endless](https://open.spotify.com/album/4TEricrJS8TPbcQPiVdWHg) | 2:42 | 2026-08-19 |  |
 | [Endless Clouds](https://open.spotify.com/track/2GTfmAPDOT2JpcExWit355) | [Shanglari](https://open.spotify.com/artist/1cK5ptD5pydqAD3wiayjGL) | [Endless Clouds](https://open.spotify.com/album/0Ql7z2eNgrPJMKOKPW3P9d) | 2:41 | 2026-07-03 |  |
+| [Endless Flow](https://open.spotify.com/track/1RKEGV1AWHHz1Fou8sCUzc) | [Moonshoot](https://open.spotify.com/artist/6FDDnM4ghJPg32y9BKo1WO) | [Endless Flow](https://open.spotify.com/album/7uOS9ywLx44tiSIBGnMnf6) | 3:10 | 2026-12-07 |  |
 | [Endless Harmony](https://open.spotify.com/track/0T6gjrthrJXYAulfjRC4CN) | [Crystal Sanctum](https://open.spotify.com/artist/1rMP91v0Ik2TFooc83xyzg) | [Endless Harmony](https://open.spotify.com/album/3g4ntCpCrJdbwUBVjgmchI) | 2:52 | 2026-11-03 |  |
 | [Endless Nature](https://open.spotify.com/track/05DNdMmrmzuJdQPXya716E) | [Sacred Dreams](https://open.spotify.com/artist/1fe7qfllL2e55Iyv4Ur5tc) | [Endless Nature](https://open.spotify.com/album/7forSW6p7jot8KoBZDoQHO) | 2:24 | 2026-09-21 |  |
 | [Endless Nights](https://open.spotify.com/track/1dh5L7YteK5UzPCrjU9Mnz) | [Devansh Tushar](https://open.spotify.com/artist/6A6XOlnYgaiM9qfRvSIHQL) | [Endless Nights](https://open.spotify.com/album/74Idklak1pC21HpDPPcDBC) | 3:09 | 2023-04-28 | 2025-05-22 |
@@ -435,7 +436,7 @@
 | [Slowly Stream](https://open.spotify.com/track/3K5TE2OlvFLnXbRLarLlBd) | [Mystisse](https://open.spotify.com/artist/6IpbJpzWfnVDsdJG9fJHWp) | [Slowly](https://open.spotify.com/album/2zKxxUDZeLSpm6whXgcnGo) | 3:11 | 2023-11-24 | 2026-08-20 |
 | [Slumber](https://open.spotify.com/track/4zE3EZNDuoLabKLlvWcuBw) | [Nebuu](https://open.spotify.com/artist/4OHXOR1h0JhQBarufXpOtP) | [Slumber](https://open.spotify.com/album/6HwXGFUGqfDeaisYykNZGw) | 2:17 | 2024-08-23 | 2026-07-05 |
 | [Soft and Secluded](https://open.spotify.com/track/3pm88ndOSvKfDbC28FGb7E) | [Forest Gold](https://open.spotify.com/artist/12Lj4bvVL57SoslmmpalNU) | [Soft and Secluded](https://open.spotify.com/album/4EqmSSOmcAXzvtT18N3mUZ) | 3:00 | 2026-04-03 |  |
-| [Soft Embrace](https://open.spotify.com/track/7fdbp2sO9tishNMGSLn8aj) | [Luna's Garden](https://open.spotify.com/artist/3zrgUBWKbLbpOkrFqGZMqt) | [Soft Embrace](https://open.spotify.com/album/68JgLqQGjzoTN4CUmULF60) | 2:35 | 2026-11-12 |  |
+| [Soft Embrace](https://open.spotify.com/track/7fdbp2sO9tishNMGSLn8aj) | [Luna's Garden](https://open.spotify.com/artist/3zrgUBWKbLbpOkrFqGZMqt) | [Soft Embrace](https://open.spotify.com/album/68JgLqQGjzoTN4CUmULF60) | 2:35 | 2026-11-12 | 2026-12-08 |
 | [Soft Lights](https://open.spotify.com/track/5wCsBYlomdTdpCMYoguRCg) | [Astral Ocean](https://open.spotify.com/artist/3bV8AeagkRMuP7GwSrK4J6) | [Soft Lights](https://open.spotify.com/album/2Xj4CDF8lq5dYHZEPCsrUd) | 3:02 | 2025-06-12 | 2026-06-13 |
 | [Soft Terrain](https://open.spotify.com/track/1c3y19gfwFbpP4AeEanJTA) | [Terra Silva](https://open.spotify.com/artist/3QcRF5A3knoVN56ZQgcvWV) | [Soft Terrain](https://open.spotify.com/album/71QvOPd5Trz79tbK1JyXuQ) | 3:13 | 2026-11-03 |  |
 | [Solemn Echo](https://open.spotify.com/track/5NtSWnA98CIXpE6HloLurX) | [Stormfields](https://open.spotify.com/artist/1PlgaV9zKrbKabenfaMf0C) | [Solemn Echo](https://open.spotify.com/album/4b8EHzObZBqI6KXyU3DE2g) | 2:12 | 2023-04-28 | 2025-04-21 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Negros Tou Moria, SIDARTA
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,732 likes - 60 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,721 likes - 60 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 18 | [18+](https://open.spotify.com/track/6xdct8dTuxtQK6ECs5KOrZ) | [Hoodie No](https://open.spotify.com/artist/6tJ6x7j0z8rpLA4PXTTPeY), [Merko](https://open.spotify.com/artist/3NBuryo6MsorZpU4VRpHOJ), [Spize](https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm) | [18+](https://open.spotify.com/album/6cUCJihtroY57Ut5S1UAtj) | 2:15 |
 | 19 | [Cucaracha](https://open.spotify.com/track/4Zi63Pv68gTxju8RaphVVt) | [ATC Coco](https://open.spotify.com/artist/4t0acKz54CB6uUA1PeB5wq), [ATC Nico](https://open.spotify.com/artist/1uENJBsvFjDUv7OrH3DaKR), [Seaside](https://open.spotify.com/artist/37j45bXWiOUD9Z1LpNvGe5) | [Cucaracha](https://open.spotify.com/album/64TDirhi18pBuPYHeCmeDA) | 2:47 |
 | 20 | [PAPAGALOS](https://open.spotify.com/track/1q6B7Yav5vwU1X76FYXfgW) | [Alecc](https://open.spotify.com/artist/0vpzE9GXq41Yg1ixJUrwOG), [Gosei](https://open.spotify.com/artist/59HgkH4dmqGMfeU3gjchR2) | [PAPAGALOS](https://open.spotify.com/album/1GPHGCaLQNQhgwRxFSc4pb) | 2:16 |
-| 21 | [Geitonas](https://open.spotify.com/track/4Ee2v1YTC8CIkZ243j9b2f) | [Ndryshe](https://open.spotify.com/artist/3IhXm91mCcvaTdb1avMfbC), [DAIMA](https://open.spotify.com/artist/0q10pgUUyvV5ZygZm92USA), [Arab](https://open.spotify.com/artist/69ZjKSFVJg6UBBLMz0jWsW), [Skive](https://open.spotify.com/artist/3RX4nQqNG0ASic9EgL3ksV) | [Se 5 Eimai Ekei](https://open.spotify.com/album/65gKTBK4p8S9qCVrXzAcUC) | 2:13 |
+| 21 | [Geitonas](https://open.spotify.com/track/4Ee2v1YTC8CIkZ243j9b2f) | [DAIMA](https://open.spotify.com/artist/0q10pgUUyvV5ZygZm92USA), [Arab](https://open.spotify.com/artist/69ZjKSFVJg6UBBLMz0jWsW), [Skive](https://open.spotify.com/artist/3RX4nQqNG0ASic9EgL3ksV) | [Se 5 Eimai Ekei](https://open.spotify.com/album/65gKTBK4p8S9qCVrXzAcUC) | 2:13 |
 | 22 | [FTES](https://open.spotify.com/track/4kl42uzJjryHvWuVyptDTW) | [SNIK](https://open.spotify.com/artist/6wN4QyhoM6fN49kEB25rnl), [FEVERTOOHIGH](https://open.spotify.com/artist/14jDG1IsRNgbwp44uyJV81) | [FTES](https://open.spotify.com/album/1rGwjmU0OfJUdcxKti1Iy5) | 3:15 |
 | 23 | [FIME](https://open.spotify.com/track/2WHBuHRJwtUCmk5YJ7EG4x) | [LEX](https://open.spotify.com/artist/3ObDUGvTK5W2QJqBQyIkm1), [Dof Twogee](https://open.spotify.com/artist/1OJxI4NQfY6osMvhfRMMEX) | [MPASTARD0S](https://open.spotify.com/album/7azjzKMvWGkorvqryUcr2h) | 3:00 |
 | 24 | [Alcatraz](https://open.spotify.com/track/72Feo6b5kS1ib0ipLi1dQJ) | [Moose](https://open.spotify.com/artist/3LcKlNE5nPPFpDtmc2wtdC), [DIFF](https://open.spotify.com/artist/4rtNK25TiSGNcibilGWcQK), [Zuu](https://open.spotify.com/artist/6IQOwsBonClq95IVXeqX4l) | [AFTER](https://open.spotify.com/album/55C53jGT80VsrBaidLAiqt) | 3:00 |

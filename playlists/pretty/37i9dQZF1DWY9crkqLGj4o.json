@@ -1,6 +1,6 @@
 {
   "description": "Lavando e louvando a Deus com grandes hinos.",
-  "num_followers": 453164,
+  "num_followers": 453180,
   "original_name": "Louvando e Lou\u00e7a",
   "owner": {
     "name": "Spotify",
@@ -851,6 +851,22 @@
     {
       "added_at": "2026-11-20 13:10:38",
       "album": {
+        "name": "Deus Na Minha Hist\u00f3ria (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2ln5PbRPWYVc3Cq43uVCIQ"
+      },
+      "artists": [
+        {
+          "name": "Sarah Beatriz",
+          "url": "https://open.spotify.com/artist/5eo3eRvCHJhgMDL6K1cbMT"
+        }
+      ],
+      "duration_ms": 207428,
+      "name": "Deus Na Minha Hist\u00f3ria - Ao Vivo",
+      "url": "https://open.spotify.com/track/2nlHtfRwbpVcpxOoF2k6c0"
+    },
+    {
+      "added_at": "2026-11-20 13:10:38",
+      "album": {
         "name": "Enche-me (Ao Vivo)",
         "url": "https://open.spotify.com/album/74y0JyRZhViylaRsmrx8mk"
       },
@@ -867,22 +883,6 @@
       "duration_ms": 450560,
       "name": "Enche-me - Ao Vivo",
       "url": "https://open.spotify.com/track/7AHSqYhBEL41VTISN6wPR1"
-    },
-    {
-      "added_at": "2026-11-20 13:10:38",
-      "album": {
-        "name": "Deus Na Minha Hist\u00f3ria (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2ln5PbRPWYVc3Cq43uVCIQ"
-      },
-      "artists": [
-        {
-          "name": "Sarah Beatriz",
-          "url": "https://open.spotify.com/artist/5eo3eRvCHJhgMDL6K1cbMT"
-        }
-      ],
-      "duration_ms": 207428,
-      "name": "Deus Na Minha Hist\u00f3ria - Ao Vivo",
-      "url": "https://open.spotify.com/track/2nlHtfRwbpVcpxOoF2k6c0"
     },
     {
       "added_at": "2026-11-20 13:10:38",

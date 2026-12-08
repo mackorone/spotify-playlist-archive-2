@@ -6431,6 +6431,24 @@
     },
     {
       "album": {
+        "name": "BEDA BEDA",
+        "url": "https://open.spotify.com/album/7pDUIf8NfVK9Dlp0w8YdDp"
+      },
+      "artists": [
+        {
+          "name": "DEETOCX",
+          "url": "https://open.spotify.com/artist/47NZwnzAbq5fRaObML4tn3"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139523,
+      "name": "BEDA BEDA",
+      "url": "https://open.spotify.com/track/47u1YEGlxCpibXzNi50xl7"
+    },
+    {
+      "album": {
         "name": "Sukhibhavaa",
         "url": "https://open.spotify.com/album/74JFWSJsVAiw7mcodYdq4R"
       },
@@ -13378,7 +13396,7 @@
       ],
       "date_added": "2026-09-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 328029,
       "name": "Enayya Saami (From \"Ranabaali\")",
       "url": "https://open.spotify.com/track/5B053qNhyYgurI2PGEvdi8"
@@ -19476,7 +19494,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 222242,
       "name": "Hulimari Hulimari (From \"Toss\")",
       "url": "https://open.spotify.com/track/4CZc7VSMPyivMFHee6h8yy"
@@ -48724,6 +48742,32 @@
       "duration_ms": 197534,
       "name": "Suryakanthi (From \"Tagaru Palya\")",
       "url": "https://open.spotify.com/track/0KEYk3iSxqfk1qhcF3UF0N"
+    },
+    {
+      "album": {
+        "name": "Suryodaya (From \"My BABY\")",
+        "url": "https://open.spotify.com/album/7sZ3NWOITwLtUrFp37vwbi"
+      },
+      "artists": [
+        {
+          "name": "Nakul Abhyankar",
+          "url": "https://open.spotify.com/artist/45dUPHFa2AoC4lqFTcPmiD"
+        },
+        {
+          "name": "Nagarjun Sharma",
+          "url": "https://open.spotify.com/artist/0uXY8mYhnn5FqdsmxYbKbk"
+        },
+        {
+          "name": "Vasuki Vaibhav",
+          "url": "https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218601,
+      "name": "Suryodaya (From \"My BABY\")",
+      "url": "https://open.spotify.com/track/25BqVrtqI2yJuKVI4qDQdU"
     },
     {
       "album": {

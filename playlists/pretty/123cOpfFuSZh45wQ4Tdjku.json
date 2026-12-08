@@ -1,12 +1,12 @@
 {
   "description": "mostly furry",
-  "num_followers": 1351,
+  "num_followers": 1352,
   "original_name": "My favourite furry songs",
   "owner": {
     "name": "Arcana",
     "url": "https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4"
   },
-  "snapshot_id": "AAACLzBwPYwrFsnWxdVtzfRotnUZ2pmV",
+  "snapshot_id": "AAACMqpY1Dzd0mzb8dqOghURnFvp3tlQ",
   "tracks": [
     {
       "added_at": "2026-10-12 04:18:08",
@@ -10511,6 +10511,62 @@
       "duration_ms": 112000,
       "name": "Rainy Day",
       "url": "https://open.spotify.com/track/6XW0U5F6NUa8a5DJTYKUDU"
+    },
+    {
+      "added_at": "2026-12-07 07:24:53",
+      "album": {
+        "name": "Furry Yuri Pirates From Outer Space",
+        "url": "https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd"
+      },
+      "artists": [
+        {
+          "name": "ivycomb",
+          "url": "https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo"
+        },
+        {
+          "name": "Stephanafro",
+          "url": "https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf"
+        },
+        {
+          "name": "OodleZz",
+          "url": "https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98"
+        }
+      ],
+      "duration_ms": 213694,
+      "name": "Furry Yuri Pirates From Outer Space",
+      "url": "https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm"
+    },
+    {
+      "added_at": "2026-12-07 07:25:00",
+      "album": {
+        "name": "Furry Yuri Pirates From Outer Space",
+        "url": "https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd"
+      },
+      "artists": [
+        {
+          "name": "ivycomb",
+          "url": "https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo"
+        }
+      ],
+      "duration_ms": 210207,
+      "name": "Furry Yuri Pirates From Outer Space - Instrumental",
+      "url": "https://open.spotify.com/track/1O8y8KoZqBD6voeAIu8TS6"
+    },
+    {
+      "added_at": "2026-12-07 07:25:14",
+      "album": {
+        "name": "THE WALL",
+        "url": "https://open.spotify.com/album/3QvaN0PKOoqYCKyOKZmiVU"
+      },
+      "artists": [
+        {
+          "name": "femtanyl",
+          "url": "https://open.spotify.com/artist/53e9n1LucuH3guikmtv180"
+        }
+      ],
+      "duration_ms": 121777,
+      "name": "THE WALL",
+      "url": "https://open.spotify.com/track/5Eyp8W2XCZqqjmnY039oD1"
     }
   ],
   "unique_name": "My favourite furry songs",

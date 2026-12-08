@@ -4,7 +4,7 @@
 
 > 
 
-313 songs - 16 hr 24 min
+315 songs - 16 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -114,6 +114,7 @@
 | [FOR YOUR LOVE](https://open.spotify.com/track/0DoHCd7lsNT4FTLjLmCPO4) | [Hotbwoy](https://open.spotify.com/artist/7GMz9gIuDQVXrUFPbC3W8P) | [FOR YOUR LOVE](https://open.spotify.com/album/1OWuoDnuHL57O621vP9GHb) | 3:25 | 2026-12-06 |  |
 | [FRESA](https://open.spotify.com/track/6MW4bg0ThytV9jELeTYkI2) | [Jack SS](https://open.spotify.com/artist/2oQMY35cF4L9Xvaksl8ifB) | [FRESA](https://open.spotify.com/album/4uqqB0p3BjugeFdIVzvdD1) | 1:54 | 2026-06-30 |  |
 | [Genuine](https://open.spotify.com/track/51mLBSASbfih09HkTViS8M) | [Pixiewolf](https://open.spotify.com/artist/2MjyIcU2BRGLYXtpW9aVa7) | [Genuine](https://open.spotify.com/album/1yhCbT665XRK4sbp19WRCQ) | 2:43 | 2025-04-07 |  |
+| [Get Back Up](https://open.spotify.com/track/0GFDkQVmvmgFQnTAooIOLP) | [LeRoy Stoltzfus](https://open.spotify.com/artist/5Q7K5GJiNLRz7L056UpwYf) | [Get Back Up](https://open.spotify.com/album/1aR00e35yfsIZ3DIQDIWbv) | 2:33 | 2026-12-07 |  |
 | [Ghosts](https://open.spotify.com/track/3GS6UX0jdS8CvfI8lJ1Puq) | [This Broken Beat](https://open.spotify.com/artist/7z9BL0k0dDNBP86OLwXVUr) | [Ghosts](https://open.spotify.com/album/7DPBuhmGxIiKsMzuwAIxiS) | 4:32 | 2026-12-03 |  |
 | [Gimme Someone I Can Hold on to \(Instrumental\)](https://open.spotify.com/track/5LcrOJjKRQ8opafD72lCm6) | [David Bluefield](https://open.spotify.com/artist/0irPPvv6YVj3bqFuQ4Yix0) | [Gimme Someone I Can Hold on to \(Instrumental\)](https://open.spotify.com/album/4WIZ3Cf2dJTEKeGLdhKLmZ) | 3:26 | 2025-03-12 |  |
 | [Gimmick](https://open.spotify.com/track/4uFT0D47ztptmYn4lfybCb) | [Pigeon Pye](https://open.spotify.com/artist/72kLEU6mRB5iLrmABFhjlz) | [Story](https://open.spotify.com/album/1SEFpmr6CmYvQWXHDTMFa6) | 2:50 | 2026-06-19 |  |
@@ -272,6 +273,7 @@
 | [System Shock](https://open.spotify.com/track/30i9LhCnrEH1RUWs5b9exA) | [Complex C](https://open.spotify.com/artist/1kLsASVDGo2Qt8oQcQcQY8) | [System Shock](https://open.spotify.com/album/5fvf3AMyY6MLrNp3qq7hIM) | 2:54 | 2025-12-21 |  |
 | [talk](https://open.spotify.com/track/1d9xyrASfsD0edthqvHbpL) | [scrutch](https://open.spotify.com/artist/5ZgbUIDHqbDpf149oTHsaC) | [talk](https://open.spotify.com/album/6gVHNh3J56BQdaqO5cSCKF) | 3:36 | 2026-04-02 |  |
 | [Te Vas Conmigo](https://open.spotify.com/track/6mJleCesjUDGipyrveyvGJ) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [Tente](https://open.spotify.com/artist/1LAGbvUX2QG5pAtnVhwl2M) | [Te Vas Conmigo](https://open.spotify.com/album/1BibFYsBgKyqnodYUQtCys) | 2:55 | 2026-08-05 |  |
+| [Tell me](https://open.spotify.com/track/3jlRzfkupKX4lW7TlPGqAX) | [Barry Postlethwaite](https://open.spotify.com/artist/1xGEOSqUsYYL3SZCASwPEo) | [The Circle and the Stone](https://open.spotify.com/album/3R1XzgDWQ4Geeyl3YQeQTQ) | 4:15 | 2026-12-07 |  |
 | [Tell the Dark](https://open.spotify.com/track/6RnmaArOafxo6YfbKHtyIs) | [Zenpo Geri](https://open.spotify.com/artist/4F8DKNyaw1TfGLPA5CcQeo), [Ariana Celaeno](https://open.spotify.com/artist/3Igpr26HgdrjS1nf4ePyPX) | [Tell the Dark](https://open.spotify.com/album/5NRjQ5jjyOvF0tcnThR257) | 3:17 | 2026-06-22 |  |
 | [That One Girl](https://open.spotify.com/track/77uc3YwRFqWcTJX9GquTMw) | [Pablo Santana](https://open.spotify.com/artist/40g1dctGAaTqem3oED2j8l) | [That One Girl](https://open.spotify.com/album/0p9Ckyg7TybvPbE5vgvAux) | 2:13 | 2025-03-12 |  |
 | [The Art of Sinking](https://open.spotify.com/track/550DPoFnDQOEBkqDVShJ25) | [Brasco](https://open.spotify.com/artist/0fhsezU1oGycfZ8hZnqf06) | [The Art of Sinking](https://open.spotify.com/album/0es5Ek0jXawyp6AHXRPDeF) | 3:22 | 2026-08-05 |  |

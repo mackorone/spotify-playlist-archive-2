@@ -4,7 +4,7 @@
 
 > Riffing around the Christmas tree with Fall Out Boy.
 
-239 songs - 13 hr 4 min
+240 songs - 13 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -24,11 +24,12 @@
 | [Are You Coming Home \(Silent Night\)](https://open.spotify.com/track/0jFJHWEK9NZKle3QxhYzYE) | [All Good Things](https://open.spotify.com/artist/2uMWUtg8XLpJxNSqbGOkl1) | [Are You Coming Home \(Silent Night\)](https://open.spotify.com/album/0zaIPo5BcTV5V8rqFdXTgk) | 4:26 | 2021-11-26 | 2022-11-09 |
 | [Back Door Santa](https://open.spotify.com/track/2WhXgMG0rkNekIB98RHfEM) | [The Black Crowes](https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC) | [Back Door Santa](https://open.spotify.com/album/0ZBgME8B93wdLfeR9mVInX) | 2:26 | 2021-11-26 |  |
 | [Bells Will Be Ringing \(Please Come Home For Christmas\)](https://open.spotify.com/track/5i6xGtlDQu0QJ2zk5nIplx) | [The Offspring](https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ) | [Bells Will Be Ringing \(Please Come Home For Christmas\)](https://open.spotify.com/album/1stSQNVamMpXqqy8ihJvhw) | 4:00 | 2022-11-11 |  |
+| [Best Christmas Yet](https://open.spotify.com/track/1sBS7JUGDFVbrakx0GT8Jn) | [Bayside](https://open.spotify.com/artist/51J0q8S7W3kIEYHQi3EPqk) | [Best Christmas Yet & Jingle Bells](https://open.spotify.com/album/0xOCyN92f8loJj9sboZNTD) | 3:15 | 2026-12-07 |  |
 | [Blue Christmas](https://open.spotify.com/track/2IHqPevgWedxpKHPVMHX5g) | [Misfits](https://open.spotify.com/artist/1cXi8ALPQCBHZbf0EgP4Ey) | [Horror Xmas](https://open.spotify.com/album/51xCpAiS0IrrmV2t7evgiR) | 1:42 | 2022-11-09 | 2024-04-19 |
 | [Blue Christmas](https://open.spotify.com/track/3DL2Zth3HnbmMKgUy3RSiG) | [Misfits](https://open.spotify.com/artist/1cXi8ALPQCBHZbf0EgP4Ey) | [Horror Xmas](https://open.spotify.com/album/2To5Y08bzMfSKgssrxaGqp) | 1:42 | 2023-11-30 | 2026-10-24 |
 | [Break Up Holiday](https://open.spotify.com/track/1TQaN6gd939bAW7MmZJ6mA) | [Dude York](https://open.spotify.com/artist/5AV475oA3v91U6e9tOGRm9) | [Break Up Holiday](https://open.spotify.com/album/4qSSCXto6q2kKSp94BkP2b) | 3:30 | 2021-11-26 | 2022-07-29 |
 | [Break Up Holiday](https://open.spotify.com/track/4OXCHNJJdr4rO4uZyk0a2J) | [Dude York](https://open.spotify.com/artist/5AV475oA3v91U6e9tOGRm9) | [Halftime for the Holidays](https://open.spotify.com/album/78Cb0tfQg3CNI55yCKGePH) | 3:30 | 2021-11-26 | 2023-11-25 |
-| [Cheer](https://open.spotify.com/track/4pK7lH8K4GrsRIWcJ9DTFk) | [Bishop Briggs](https://open.spotify.com/artist/0yb46jwm7gqbZXVXZQ8Z1e) | [Cheer](https://open.spotify.com/album/21Txm9MFkx4lEuO4h7CAFY) | 2:57 | 2022-11-09 |  |
+| [Cheer](https://open.spotify.com/track/4pK7lH8K4GrsRIWcJ9DTFk) | [Bishop Briggs](https://open.spotify.com/artist/0yb46jwm7gqbZXVXZQ8Z1e) | [Cheer](https://open.spotify.com/album/21Txm9MFkx4lEuO4h7CAFY) | 2:57 | 2022-11-09 | 2026-12-08 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/3FaUJo1nrRUm51tc4nldkg) | [The Offspring](https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ) | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/album/2rFjx4qhTiyQwCAnNSnJQs) | 3:07 | 2021-11-26 | 2022-11-12 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/2wIOEh6QNccqsHYEPZTrRP) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [I Believe In Father Christmas EP](https://open.spotify.com/album/6RvE3NTJQI7P732gb8o4zD) | 2:19 | 2021-11-26 | 2024-04-19 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/6CT7ZQKVafBZjCOCafy5Ad) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [A Very Special Christmas](https://open.spotify.com/album/06H9y3oBVGgYQ0McDsCYX4) | 2:19 | 2021-11-26 | 2023-09-03 |

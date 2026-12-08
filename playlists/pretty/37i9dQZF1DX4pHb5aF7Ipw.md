@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 
 > Fresh Punjabi Hip\-Hop Tracks by SMG, BAD Junkie, Romey Maan and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,928 likes - 75 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,947 likes - 75 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 | 17 | [Own Lane](https://open.spotify.com/track/3803yCDYnCDuNwccfHqbS5) | [Arman Cloty](https://open.spotify.com/artist/5TjbWSBFdqv1qOgDSrNdUG), [Trxppy](https://open.spotify.com/artist/69klT1vBrFrVOy4zPBYjwJ) | [Own Lane](https://open.spotify.com/album/5WHXs1Xtyq3wNphJCiJnLw) | 2:25 |
 | 18 | [Wwyd](https://open.spotify.com/track/1AIhTk3KiyEC0yrAgNews2) | [Royal Anee](https://open.spotify.com/artist/6M9zbfGI7A2JLqoyFJBnF7) | [Wwyd](https://open.spotify.com/album/2wEvYDqVdnsYUIApgICayA) | 2:09 |
 | 19 | [Maan](https://open.spotify.com/track/1ddKPlb6NOHpEj9tIXCBZH) | [Jind Dhillon](https://open.spotify.com/artist/4VQsUvJlPaQfvRzVWangsv), [Avy](https://open.spotify.com/artist/60LOC5YjxUz2giCuSG8vgY), [Sam Malhi](https://open.spotify.com/artist/325CacP4L0R2VaghEMgsOg), [G Cheena](https://open.spotify.com/artist/61Hfu6Mh5mOGEyNojAg0Mt) | [Maan](https://open.spotify.com/album/1mSstTWWUscNOKbsTOBrKt) | 3:18 |
-| 20 | [Revolt](https://open.spotify.com/track/2heuiB9u8EgZCxWjzAnW7s) | [Raman Lakhesar](https://open.spotify.com/artist/13D2fLGET14YoWFecILMTh) | [Revolt](https://open.spotify.com/album/6dqcPB5E7foeqg7cjXb3m7) | 2:48 |
+| 20 | [Revolt](https://open.spotify.com/track/2heuiB9u8EgZCxWjzAnW7s) | [Raman Lakhesar](https://open.spotify.com/artist/13D2fLGET14YoWFecILMTh), [Vipan](https://open.spotify.com/artist/2Lm5HR0n5LHuG7H0uzD18z) | [Revolt](https://open.spotify.com/album/6dqcPB5E7foeqg7cjXb3m7) | 2:48 |
 | 21 | [Veham](https://open.spotify.com/track/0d9XK9eF8x86PkWUq0HMoV) | [Jp Hunjan](https://open.spotify.com/artist/7yvfDUNwiiNoQDSs4beKQ3) | [Veham](https://open.spotify.com/album/7GhDV00nCaFIgaCnvLomWb) | 2:44 |
 | 22 | [Jganne](https://open.spotify.com/track/5qy88FO4dgzovwyRlHZZTq) | [Krn Bains](https://open.spotify.com/artist/0Jrgdht7H7BF1sgLmqg9oj), [Honey Raj](https://open.spotify.com/artist/5JxI873LZxe8BSDJc7aHIj) | [Get Me If You Can](https://open.spotify.com/album/28RMRzrjaBhaQGJcomPYIw) | 2:44 |
 | 23 | [SECRETS](https://open.spotify.com/track/3box7bLjIxcHQMn8SqRuK0) | [Raj Nagra](https://open.spotify.com/artist/59FS25rUoLxDqUVelPjXfM), [Harj Nagra](https://open.spotify.com/artist/65lBxlU1YDNhTQzhU6RqG5) | [4REAL](https://open.spotify.com/album/79QKpcIK46lJohwHXTwZ0Q) | 2:07 |

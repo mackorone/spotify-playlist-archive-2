@@ -1,6 +1,6 @@
 {
   "description": "Whale song from the deep underwater world of the oceans",
-  "num_followers": 278913,
+  "num_followers": 278975,
   "original_name": "Whale Sounds",
   "owner": {
     "name": "Spotify",
@@ -219,22 +219,6 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Whales",
-        "url": "https://open.spotify.com/album/2luUyfHV0c8pMcLxS1zGUV"
-      },
-      "artists": [
-        {
-          "name": "Weather Garden",
-          "url": "https://open.spotify.com/artist/1lJiaPKFdf4hlJezMwIIBX"
-        }
-      ],
-      "duration_ms": 122679,
-      "name": "Beautiful Whales",
-      "url": "https://open.spotify.com/track/4LNs3G6PdQNFoFbYxo5VAb"
-    },
-    {
-      "added_at": "2026-04-02 13:31:38",
-      "album": {
         "name": "Whales in the Deep Sea 2",
         "url": "https://open.spotify.com/album/2rDqBJ5WkcS2jw5jrJW1Hs"
       },
@@ -251,18 +235,34 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Whales in the Ocean",
-        "url": "https://open.spotify.com/album/7IhzIRkmOuoBUKBt9X4JMl"
+        "name": "Whales",
+        "url": "https://open.spotify.com/album/2luUyfHV0c8pMcLxS1zGUV"
       },
       "artists": [
         {
-          "name": "Sounds of Beauty",
-          "url": "https://open.spotify.com/artist/0HVe7pR5Jimsjvw7NTNala"
+          "name": "Weather Garden",
+          "url": "https://open.spotify.com/artist/1lJiaPKFdf4hlJezMwIIBX"
         }
       ],
-      "duration_ms": 142000,
-      "name": "Whales in the Ocean",
-      "url": "https://open.spotify.com/track/35VScNeDyBKicOyPXaN0k5"
+      "duration_ms": 122679,
+      "name": "Beautiful Whales",
+      "url": "https://open.spotify.com/track/4LNs3G6PdQNFoFbYxo5VAb"
+    },
+    {
+      "added_at": "2026-04-02 13:31:38",
+      "album": {
+        "name": "The Songs of Whales",
+        "url": "https://open.spotify.com/album/47kOSBiCJ5GvfoxoG6spP3"
+      },
+      "artists": [
+        {
+          "name": "Wavofota",
+          "url": "https://open.spotify.com/artist/0HnNp4qEj5NucLcMsJiEU3"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "The Songs of Whales",
+      "url": "https://open.spotify.com/track/3jiBweaVQTNPllkquruQPP"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -283,18 +283,18 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "The Songs of Whales",
-        "url": "https://open.spotify.com/album/47kOSBiCJ5GvfoxoG6spP3"
+        "name": "Whales in the Ocean",
+        "url": "https://open.spotify.com/album/7IhzIRkmOuoBUKBt9X4JMl"
       },
       "artists": [
         {
-          "name": "Wavofota",
-          "url": "https://open.spotify.com/artist/0HnNp4qEj5NucLcMsJiEU3"
+          "name": "Sounds of Beauty",
+          "url": "https://open.spotify.com/artist/0HVe7pR5Jimsjvw7NTNala"
         }
       ],
-      "duration_ms": 156000,
-      "name": "The Songs of Whales",
-      "url": "https://open.spotify.com/track/3jiBweaVQTNPllkquruQPP"
+      "duration_ms": 142000,
+      "name": "Whales in the Ocean",
+      "url": "https://open.spotify.com/track/35VScNeDyBKicOyPXaN0k5"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -331,22 +331,6 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Songs Of The Sea",
-        "url": "https://open.spotify.com/album/5dGS7JyLoGnTlLs5f19oaM"
-      },
-      "artists": [
-        {
-          "name": "ORCA",
-          "url": "https://open.spotify.com/artist/59GmYZwizY9Xmk1CUsHpSq"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Megaptera Novaeangliae",
-      "url": "https://open.spotify.com/track/1PmDangSs9cmS08IAWGNEg"
-    },
-    {
-      "added_at": "2026-04-02 13:31:38",
-      "album": {
         "name": "Whale Healing",
         "url": "https://open.spotify.com/album/7JuJVKdm8eDXTchOi3V0v8"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 165027,
       "name": "Come and Play",
       "url": "https://open.spotify.com/track/3F2d3Z7spaefmIzRfkzfuH"
+    },
+    {
+      "added_at": "2026-04-02 13:31:38",
+      "album": {
+        "name": "Songs Of The Sea",
+        "url": "https://open.spotify.com/album/5dGS7JyLoGnTlLs5f19oaM"
+      },
+      "artists": [
+        {
+          "name": "ORCA",
+          "url": "https://open.spotify.com/artist/59GmYZwizY9Xmk1CUsHpSq"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "Megaptera Novaeangliae",
+      "url": "https://open.spotify.com/track/1PmDangSs9cmS08IAWGNEg"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -395,6 +395,22 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
+        "name": "Soothing Whale Sounds",
+        "url": "https://open.spotify.com/album/16rK0nHNF76JjYhM56g5gD"
+      },
+      "artists": [
+        {
+          "name": "Nature Calm",
+          "url": "https://open.spotify.com/artist/7q3i8BbWfYPSZmTMJtge2P"
+        }
+      ],
+      "duration_ms": 213500,
+      "name": "Soothing Whale Sounds",
+      "url": "https://open.spotify.com/track/4pBrFEAMxNJcvdtYjrNfAw"
+    },
+    {
+      "added_at": "2026-04-02 13:31:38",
+      "album": {
         "name": "Whales in the Deep",
         "url": "https://open.spotify.com/album/5wprN3cK2FQ9JP9XzKVlPj"
       },
@@ -423,22 +439,6 @@
       "duration_ms": 180000,
       "name": "Balaenoptera Musculus",
       "url": "https://open.spotify.com/track/2AxtKjQpaxjSpNDP8cvTAZ"
-    },
-    {
-      "added_at": "2026-04-02 13:31:38",
-      "album": {
-        "name": "Soothing Whale Sounds",
-        "url": "https://open.spotify.com/album/16rK0nHNF76JjYhM56g5gD"
-      },
-      "artists": [
-        {
-          "name": "Nature Calm",
-          "url": "https://open.spotify.com/artist/7q3i8BbWfYPSZmTMJtge2P"
-        }
-      ],
-      "duration_ms": 213500,
-      "name": "Soothing Whale Sounds",
-      "url": "https://open.spotify.com/track/4pBrFEAMxNJcvdtYjrNfAw"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -475,22 +475,6 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Deep Waters",
-        "url": "https://open.spotify.com/album/6WzDyDhqfNchKJ0Y1nqSGl"
-      },
-      "artists": [
-        {
-          "name": "Blue Velvet",
-          "url": "https://open.spotify.com/artist/7KxHrDLunTQ1OWe4qsF3MU"
-        }
-      ],
-      "duration_ms": 156521,
-      "name": "Deep Ocean Sleep",
-      "url": "https://open.spotify.com/track/2nQ4V8lzAc85CNrRZqjfD8"
-    },
-    {
-      "added_at": "2026-04-02 13:31:38",
-      "album": {
         "name": "Dream Whales",
         "url": "https://open.spotify.com/album/2zmm83nqWpkkrFa7C8GkIh"
       },
@@ -507,18 +491,18 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Silent Depths of Whales",
-        "url": "https://open.spotify.com/album/4veIKY0a2odUVrldEiJsTm"
+        "name": "Deep Waters",
+        "url": "https://open.spotify.com/album/6WzDyDhqfNchKJ0Y1nqSGl"
       },
       "artists": [
         {
-          "name": "Biolume",
-          "url": "https://open.spotify.com/artist/398RKZCqh8iuD1nKlZWTZl"
+          "name": "Blue Velvet",
+          "url": "https://open.spotify.com/artist/7KxHrDLunTQ1OWe4qsF3MU"
         }
       ],
-      "duration_ms": 136000,
-      "name": "Silent Depths of Whales",
-      "url": "https://open.spotify.com/track/0nWovK3nl9wGdPJCy07hbo"
+      "duration_ms": 156521,
+      "name": "Deep Ocean Sleep",
+      "url": "https://open.spotify.com/track/2nQ4V8lzAc85CNrRZqjfD8"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -535,6 +519,22 @@
       "duration_ms": 189599,
       "name": "Deep Underwater Whales",
       "url": "https://open.spotify.com/track/6Yz8N3m0XdpAjPySeEU2Nm"
+    },
+    {
+      "added_at": "2026-04-02 13:31:38",
+      "album": {
+        "name": "Silent Depths of Whales",
+        "url": "https://open.spotify.com/album/4veIKY0a2odUVrldEiJsTm"
+      },
+      "artists": [
+        {
+          "name": "Biolume",
+          "url": "https://open.spotify.com/artist/398RKZCqh8iuD1nKlZWTZl"
+        }
+      ],
+      "duration_ms": 136000,
+      "name": "Silent Depths of Whales",
+      "url": "https://open.spotify.com/track/0nWovK3nl9wGdPJCy07hbo"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Ambient Whale Sounds",
-        "url": "https://open.spotify.com/album/2pWbLGvbfu7tSMdSb4ACq7"
-      },
-      "artists": [
-        {
-          "name": "Humpback Sounds",
-          "url": "https://open.spotify.com/artist/5DCq6izASQ7Gzatgynkz5k"
-        }
-      ],
-      "duration_ms": 133843,
-      "name": "Distant Underwater Whales Sounds",
-      "url": "https://open.spotify.com/track/6JB3nlgWptOPom3PhaTxvj"
-    },
-    {
-      "added_at": "2026-04-02 13:31:38",
-      "album": {
         "name": "Binaural Whales Sound",
         "url": "https://open.spotify.com/album/3xenWQBXBV8ONUKEW0ww0b"
       },
@@ -727,6 +711,22 @@
       "duration_ms": 205784,
       "name": "Binaural Whales Sound 2",
       "url": "https://open.spotify.com/track/0QQL2dGifMFHOpHRTjPuHB"
+    },
+    {
+      "added_at": "2026-04-02 13:31:38",
+      "album": {
+        "name": "Ambient Whale Sounds",
+        "url": "https://open.spotify.com/album/2pWbLGvbfu7tSMdSb4ACq7"
+      },
+      "artists": [
+        {
+          "name": "Humpback Sounds",
+          "url": "https://open.spotify.com/artist/5DCq6izASQ7Gzatgynkz5k"
+        }
+      ],
+      "duration_ms": 133843,
+      "name": "Distant Underwater Whales Sounds",
+      "url": "https://open.spotify.com/track/6JB3nlgWptOPom3PhaTxvj"
     },
     {
       "added_at": "2026-04-02 13:31:38",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-04-02 13:31:38",
       "album": {
-        "name": "Ocean Whales",
-        "url": "https://open.spotify.com/album/0OedfiztU6KGbCOHdQNBhW"
-      },
-      "artists": [
-        {
-          "name": "Wonderful Escape",
-          "url": "https://open.spotify.com/artist/0PJ6I5TXDRK4pmLuSfh33T"
-        }
-      ],
-      "duration_ms": 193211,
-      "name": "Whales in the Wild",
-      "url": "https://open.spotify.com/track/16smWn9MSpDnsxIzq6KuDK"
-    },
-    {
-      "added_at": "2026-04-02 13:31:38",
-      "album": {
         "name": "Whale Sphere",
         "url": "https://open.spotify.com/album/42oHqXDgCOIQzCNyx2EzYa"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 150000,
       "name": "Whale Sphere",
       "url": "https://open.spotify.com/track/67SL1isR1tpsy0RK5dpeXl"
+    },
+    {
+      "added_at": "2026-04-02 13:31:38",
+      "album": {
+        "name": "Ocean Whales",
+        "url": "https://open.spotify.com/album/0OedfiztU6KGbCOHdQNBhW"
+      },
+      "artists": [
+        {
+          "name": "Wonderful Escape",
+          "url": "https://open.spotify.com/artist/0PJ6I5TXDRK4pmLuSfh33T"
+        }
+      ],
+      "duration_ms": 193211,
+      "name": "Whales in the Wild",
+      "url": "https://open.spotify.com/track/16smWn9MSpDnsxIzq6KuDK"
     },
     {
       "added_at": "2026-04-02 13:31:38",

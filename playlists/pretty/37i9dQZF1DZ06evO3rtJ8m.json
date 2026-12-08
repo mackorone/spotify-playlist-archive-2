@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 49047,
+  "num_followers": 49061,
   "original_name": "This Is Big Thief",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAAB3mERRE1d45Q8Cy09QjcSj",
+  "snapshot_id": "axSlgAAAAAAxjR8F7RyPdycQo2VJKt12",
   "tracks": [
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 334802,
-      "name": "Spud Infinity",
-      "url": "https://open.spotify.com/track/3Q6VfeIZ1bTjWiNe2Or4LQ"
+      "duration_ms": 96553,
+      "name": "Heavy Bend",
+      "url": "https://open.spotify.com/track/6qopJBPesEVIrIT0qMtbNs"
     },
     {
       "added_at": null,
@@ -372,9 +372,9 @@
           "url": "https://open.spotify.com/artist/5QdyldG4Fl4TPiOIeMNpBZ"
         }
       ],
-      "duration_ms": 96553,
-      "name": "Heavy Bend",
-      "url": "https://open.spotify.com/track/6qopJBPesEVIrIT0qMtbNs"
+      "duration_ms": 334802,
+      "name": "Spud Infinity",
+      "url": "https://open.spotify.com/track/3Q6VfeIZ1bTjWiNe2Or4LQ"
     },
     {
       "added_at": null,

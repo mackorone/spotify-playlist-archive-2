@@ -1,6 +1,6 @@
 {
   "description": "Sophisticated palates only. Curated by: <a href=\"https://www.instagram.com/karencivil/?hl=en\">Karen Civil</a>",
-  "num_followers": 39775,
+  "num_followers": 39782,
   "original_name": "Karen Civil's Taste",
   "owner": {
     "name": "Spotify",
@@ -535,6 +535,22 @@
     {
       "added_at": "2022-10-01 16:00:00",
       "album": {
+        "name": "I'm Leaving",
+        "url": "https://open.spotify.com/album/2RcdiXMKkoOsUrzOZUwUsZ"
+      },
+      "artists": [
+        {
+          "name": "Rileyy Lanez",
+          "url": "https://open.spotify.com/artist/1PmrYsZvpVB9ilWx0eZHdr"
+        }
+      ],
+      "duration_ms": 151800,
+      "name": "I'm Leaving",
+      "url": "https://open.spotify.com/track/2mWfFx6HEDYVgFxaisWqP3"
+    },
+    {
+      "added_at": "2022-10-01 16:00:00",
+      "album": {
         "name": "Detroit 2",
         "url": "https://open.spotify.com/album/6slkiHeFK3wW2D1mao0TX3"
       },
@@ -551,22 +567,6 @@
       "duration_ms": 231351,
       "name": "Deep Reverence (feat. Nipsey Hussle)",
       "url": "https://open.spotify.com/track/2CDcXWYWilHTXrsOXJza8n"
-    },
-    {
-      "added_at": "2022-10-01 16:00:00",
-      "album": {
-        "name": "I'm Leaving",
-        "url": "https://open.spotify.com/album/2RcdiXMKkoOsUrzOZUwUsZ"
-      },
-      "artists": [
-        {
-          "name": "Rileyy Lanez",
-          "url": "https://open.spotify.com/artist/1PmrYsZvpVB9ilWx0eZHdr"
-        }
-      ],
-      "duration_ms": 151800,
-      "name": "I'm Leaving",
-      "url": "https://open.spotify.com/track/2mWfFx6HEDYVgFxaisWqP3"
     },
     {
       "added_at": "2022-10-01 16:00:00",

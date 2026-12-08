@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb7WmotStdsj.md) - [plain]
 
 > أفضل أغاني الراي
 
-[Spotify](https://open.spotify.com/user/spotify) - 300,069 likes - 60 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 300,156 likes - 60 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [راكي غالطة نتي لي راكي حاقدا عليا](https://open.spotify.com/track/08uhwM6SSjj601irZNUQyz) | [Cheb Momo](https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM) | [راكي غالطة نتي لي راكي حاقدا عليا](https://open.spotify.com/album/72N4QqZjdcT45Iwet7Ujba) | 5:08 |
-| 2 | [الكاس اللول جاني مهول](https://open.spotify.com/track/0KP2EoPkKxWMACUl2yE7up) | [cheb hichem tgv](https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs) | [الكاس اللول جاني مهول](https://open.spotify.com/album/1glCArTQoWwpGn77drc52C) | 6:37 |
+| 1 | [الكاس اللول جاني مهول](https://open.spotify.com/track/0KP2EoPkKxWMACUl2yE7up) | [cheb hichem tgv](https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs) | [الكاس اللول جاني مهول](https://open.spotify.com/album/1glCArTQoWwpGn77drc52C) | 6:37 |
+| 2 | [راكي غالطة نتي لي راكي حاقدا عليا](https://open.spotify.com/track/08uhwM6SSjj601irZNUQyz) | [Cheb Momo](https://open.spotify.com/artist/2WGoTbMj2VO7bv45UG1WfM) | [راكي غالطة نتي لي راكي حاقدا عليا](https://open.spotify.com/album/72N4QqZjdcT45Iwet7Ujba) | 5:08 |
 | 3 | [Twehachtek Grave](https://open.spotify.com/track/3omnAT9Aee3I2szep6R894) | [Cheba Souad](https://open.spotify.com/artist/2mtGLDeonPnIV8HDyrxCfl), [Hichem Smati](https://open.spotify.com/artist/4NqyeNqz4XfIeEWrXPknYJ) | [Twehachtek Grave](https://open.spotify.com/album/5QnK7ki9llQLXpHFofM4Ns) | 3:26 |
 | 4 | [Nmout w Naarf Ki Rak Nawini](https://open.spotify.com/track/1Ow2vMG9QM0hybymrRJkuH) | [Cheba Warda](https://open.spotify.com/artist/0c3dDCJfxcT4lYNugbKvJt) | [Nmout w Naarf Ki Rak Nawini](https://open.spotify.com/album/2uiJd0EbfzH2hMUB97BSVL) | 5:09 |
 | 5 | [Malki Haka Weliti](https://open.spotify.com/track/6N5RrMxyTvBZ3Pj2D9WtxB) | [Cheb Zaki](https://open.spotify.com/artist/4cDLgPzIec1iULfQjFBBcV) | [Malki Haka Weliti](https://open.spotify.com/album/4Mak8DmcUbJcWp8iSjRK7K) | 4:33 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb7WmotStdsj.md) - [plain]
 | 59 | [Chakam Ya Taalam](https://open.spotify.com/track/5RQk0l6vi4W6pxWVmOavS2) | [Cheba Warda](https://open.spotify.com/artist/0c3dDCJfxcT4lYNugbKvJt), [Dj Badro](https://open.spotify.com/artist/6zLeYvpaV3RNnhg9nEbwky) | [Chakam Ya Taalam](https://open.spotify.com/album/4yJLC3h0yIUnf3f2hF0Ovh) | 1:47 |
 | 60 | [Yakarhoni Gololi Limada](https://open.spotify.com/track/1IJKFOm451pPfkBKputTyo) | [Salim Louza](https://open.spotify.com/artist/5eUkzLuoz3r8bzu7Cg44Jj) | [Yakarhoni Gololi Limada](https://open.spotify.com/album/1tcn7HWpvgNAzL9iPLn0hD) | 6:24 |
 
-Snapshot ID: `AAAAAPWTfILolgu/I1n18jNey0IDbghi`
+Snapshot ID: `AAAAACtivGhIYKxmk4PamHxHWkEztXuV`

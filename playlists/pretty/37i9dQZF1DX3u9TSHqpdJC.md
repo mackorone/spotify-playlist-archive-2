@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3u9TSHqpdJC.md) - [plain]
 
 > The best 75 tracks from Fresh Finds Pop in 2026 chosen by pop editors\. Cover: Julia Campbell\. Artwork by Paola Saliby
 
-[Spotify](https://open.spotify.com/user/spotify) - 247,069 likes - 75 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 247,057 likes - 75 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

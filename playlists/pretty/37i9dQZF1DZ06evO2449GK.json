@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 66106,
+  "num_followers": 66110,
   "original_name": "This Is Alcolirykoz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAABS8eHjlsc0Ynx9Ojq9QgkE",
+  "snapshot_id": "axSlgAAAAADTrSgSbu4oP7bfDbTSkjmg",
   "tracks": [
     {
       "added_at": null,
@@ -367,8 +367,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "En Letras May\u00fasculas (Reedici\u00f3n 2018)",
-        "url": "https://open.spotify.com/album/4pnGRjkikanhqwLk0F98iW"
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
       },
       "artists": [
         {
@@ -376,9 +376,9 @@
           "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
         }
       ],
-      "duration_ms": 218040,
-      "name": "Fruko y Sus Presos (2.018)",
-      "url": "https://open.spotify.com/track/3wLZplvZc5OOSpKRxr9Uky"
+      "duration_ms": 180674,
+      "name": "Exilio",
+      "url": "https://open.spotify.com/track/6xcQyYIR9yLfr5Co0MKU1X"
     },
     {
       "added_at": null,
@@ -455,8 +455,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Efectos Secundarios",
-        "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
+        "name": "En Letras May\u00fasculas (Reedici\u00f3n 2018)",
+        "url": "https://open.spotify.com/album/4pnGRjkikanhqwLk0F98iW"
       },
       "artists": [
         {
@@ -464,9 +464,9 @@
           "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
         }
       ],
-      "duration_ms": 365706,
-      "name": "Otra Canci\u00f3n Larga",
-      "url": "https://open.spotify.com/track/2PfziMSEW5WDvoxSWCxRfT"
+      "duration_ms": 218040,
+      "name": "Fruko y Sus Presos (2.018)",
+      "url": "https://open.spotify.com/track/3wLZplvZc5OOSpKRxr9Uky"
     },
     {
       "added_at": null,
@@ -483,6 +483,42 @@
       "duration_ms": 240608,
       "name": "No Est\u00e1 en Venta",
       "url": "https://open.spotify.com/track/70kqnlIktu6mBuweHwUXGz"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Efectos Secundarios",
+        "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 365706,
+      "name": "Otra Canci\u00f3n Larga",
+      "url": "https://open.spotify.com/track/2PfziMSEW5WDvoxSWCxRfT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        },
+        {
+          "name": "Tito Agudelo",
+          "url": "https://open.spotify.com/artist/4E20VVE4wb20LhvtMqfZ49"
+        }
+      ],
+      "duration_ms": 196853,
+      "name": "Re-Sentido (feat. Tito Agudelo)",
+      "url": "https://open.spotify.com/track/2OucI7xJfZzzvbJAFvEv6N"
     },
     {
       "added_at": null,
@@ -507,22 +543,6 @@
       "duration_ms": 265488,
       "name": "Quien Va",
       "url": "https://open.spotify.com/track/21WsQHnPcE2nGM7RUyuEay"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 180674,
-      "name": "Exilio",
-      "url": "https://open.spotify.com/track/6xcQyYIR9yLfr5Co0MKU1X"
     },
     {
       "added_at": null,
@@ -567,6 +587,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        },
+        {
+          "name": "Debi Nova",
+          "url": "https://open.spotify.com/artist/5zaG384VZzAb6AMfEnSy2r"
+        }
+      ],
+      "duration_ms": 216136,
+      "name": "Lapo de Enero (feat. Debi Nova)",
+      "url": "https://open.spotify.com/track/2uAqoxEqhipk1eSlI6ESA1"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "El Despilfarro",
         "url": "https://open.spotify.com/album/7vB3v0khrKFPp700YjLNgc"
       },
@@ -579,26 +619,6 @@
       "duration_ms": 178106,
       "name": "El Despilfarro",
       "url": "https://open.spotify.com/track/0cKpLltsjba1REqMwFzvK1"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        },
-        {
-          "name": "Tito Agudelo",
-          "url": "https://open.spotify.com/artist/4E20VVE4wb20LhvtMqfZ49"
-        }
-      ],
-      "duration_ms": 196853,
-      "name": "Re-Sentido (feat. Tito Agudelo)",
-      "url": "https://open.spotify.com/track/2OucI7xJfZzzvbJAFvEv6N"
     },
     {
       "added_at": null,
@@ -635,6 +655,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 131707,
+      "name": "Eleg\u00eda",
+      "url": "https://open.spotify.com/track/6UgrEMxR5jnjGt62FzjMxB"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Horizonte",
         "url": "https://open.spotify.com/album/5JZJDct3WLX67mhEfJOJiZ"
       },
@@ -651,26 +687,6 @@
       "duration_ms": 316002,
       "name": "La Esquina del Mariachi",
       "url": "https://open.spotify.com/track/5Ulvsqb4ekKiSuiEWFAAro"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        },
-        {
-          "name": "Debi Nova",
-          "url": "https://open.spotify.com/artist/5zaG384VZzAb6AMfEnSy2r"
-        }
-      ],
-      "duration_ms": 216136,
-      "name": "Lapo de Enero (feat. Debi Nova)",
-      "url": "https://open.spotify.com/track/2uAqoxEqhipk1eSlI6ESA1"
     },
     {
       "added_at": null,
@@ -723,22 +739,6 @@
       "duration_ms": 238813,
       "name": "Una Resaca Mas",
       "url": "https://open.spotify.com/track/60LFqvmgxoncGyBFCLmw9u"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 131707,
-      "name": "Eleg\u00eda",
-      "url": "https://open.spotify.com/track/6UgrEMxR5jnjGt62FzjMxB"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@
 
 > Your daily update of the most played tracks right now \- Turkey.
 
-1,719 songs - 3 day 14 hr 23 min
+1,720 songs - 3 day 14 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -446,7 +446,7 @@
 | [Dawn FM](https://open.spotify.com/track/3jQvH2VoTRe5CEnIS0MnCE) | [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ) | [Dawn FM](https://open.spotify.com/album/1bupWi00723vxZoS7MX9NU) | 1:36 | 2022-01-08 | 2022-01-10 |
 | [Dayanamam](https://open.spotify.com/track/4V7xs605t9EWS81GSbP1il) | [Emir Can İğrek](https://open.spotify.com/artist/4XP7cGw4t8BqZ8Du5q3bHg) | [Dayanamam](https://open.spotify.com/album/3tV1CUeVadMIGv7idVrBtv) | 2:37 | 2022-12-10 | 2022-12-20 |
 | [Dayanamıyorum](https://open.spotify.com/track/1iv9A5Rvjff0T5I9pcJJpL) | [Kerim Araz](https://open.spotify.com/artist/2xNgzwX6A9orF0QEJph5Eb), [Sevgim Yılmaz](https://open.spotify.com/artist/1oh1jFXcJYVg7g1E2Yb3PO) | [Dayanamıyorum](https://open.spotify.com/album/4h7y7eDbVmD5wLoy7hCNeh) | 2:54 | 2023-03-20 | 2023-03-25 |
-| [Dağlar](https://open.spotify.com/track/2cFuJ5YRtCKWldHc3h2gVf) | [İbrahim Tatlıses](https://open.spotify.com/artist/0gPgE6wLLiPnrakh9WcsdQ) | [Yetmez Mi?](https://open.spotify.com/album/2QrB1VRiarQJoM6Q2XnUAY) | 3:42 | 2026-10-24 | 2026-12-03 |
+| [Dağlar](https://open.spotify.com/track/2cFuJ5YRtCKWldHc3h2gVf) | [İbrahim Tatlıses](https://open.spotify.com/artist/0gPgE6wLLiPnrakh9WcsdQ) | [Yetmez Mi?](https://open.spotify.com/album/2QrB1VRiarQJoM6Q2XnUAY) | 3:42 | 2026-10-24 |  |
 | [Dağıldım Sonunda](https://open.spotify.com/track/6WgtaLyJKnnNtfbATAt4q3) | [Mert Demir](https://open.spotify.com/artist/1Zj4GtouAnxHq4qw7ooLfm) | [Dağıldım Sonunda](https://open.spotify.com/album/7KmXxrr26HVzrHRw7SOhUv) | 3:45 | 2025-02-10 | 2025-02-12 |
 | [DEFOL](https://open.spotify.com/track/6bZXS4iBLq09KhK6Mr569I) | [Lil Zey](https://open.spotify.com/artist/7Gx2wDVHyW5HJh7dc2t5h7) | [DEFOL](https://open.spotify.com/album/0qclcDdgeV7AM80qcBnWtm) | 2:53 | 2023-05-06 | 2023-09-11 |
 | [Delorean](https://open.spotify.com/track/0a5GDqwUiL7AHvWhKXxrMm) | [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [Kan II](https://open.spotify.com/album/1kdUoniEe1g2Fwgyt614Hn) | 2:16 | 2026-07-11 | 2026-07-13 |
@@ -798,7 +798,7 @@
 | [Huzurum Kalmadı](https://open.spotify.com/track/4L43P5wEYzkIkrCEI37wFe) | [Ferdi Tayfur](https://open.spotify.com/artist/6WLkcqDXHgfe80TNMH1C5z) | [Huzurum Kalmadı](https://open.spotify.com/album/3y3CvI6s105ep26Vs11JwF) | 3:53 | 2025-01-04 | 2025-01-08 |
 | [Hüznü Hecem](https://open.spotify.com/track/3OKCljxHDet7MaQ83o6l6s) | [Yener Çevik](https://open.spotify.com/artist/5rBUMBV7L6zPsEKnlgiOm9) | [Sokak Dili ve Edebiyatı](https://open.spotify.com/album/5bumMSoADtx3ifkdPiGhAe) | 2:38 | 2024-08-17 | 2025-03-25 |
 | [Hüznü Hecem](https://open.spotify.com/track/6pZ31N4gd3Yk9277ptUHjb) | [Yener Çevik](https://open.spotify.com/artist/5rBUMBV7L6zPsEKnlgiOm9) | [Sokak Dili ve Edebiyatı](https://open.spotify.com/album/148veG8wJsbaT3RrrQljiG) | 2:38 | 2024-04-15 | 2024-08-18 |
-| [Hırsız](https://open.spotify.com/track/0ad9Ly0vVZlxMDFWdNYKAg) | [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [Hırsız](https://open.spotify.com/album/5pGbOcSpmWvlEcrIpTHsUZ) | 2:39 | 2026-11-21 |  |
+| [Hırsız](https://open.spotify.com/track/0ad9Ly0vVZlxMDFWdNYKAg) | [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [Hırsız](https://open.spotify.com/album/5pGbOcSpmWvlEcrIpTHsUZ) | 2:39 | 2026-11-21 | 2026-12-08 |
 | [Hızlı Sokaklar](https://open.spotify.com/track/1QwAS9Ag5yCMduNhev5XFr) | [GNG](https://open.spotify.com/artist/323ysKBS0xK1kqrXXK3JJS), [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [Output Nr.1](https://open.spotify.com/album/2dcyBRt4q4QJBaujkdIb2X) | 2:57 | 2025-11-28 | 2025-11-30 |
 | [i like the way you kiss me](https://open.spotify.com/track/2GxrNKugF82CnoRFbQfzPf) | [Artemas](https://open.spotify.com/artist/0PCCGZ0wGLizHt2KZ7hhA2) | [i like the way you kiss me](https://open.spotify.com/album/5HIWDdg3g9CTOtnevKDl1z) | 2:22 | 2024-04-01 | 2024-05-19 |
 | [I WANNA BE YOUR SLAVE](https://open.spotify.com/track/4pt5fDVTg5GhEvEtlz9dKk) | [Måneskin](https://open.spotify.com/artist/0lAWpj5szCSwM4rUMHYmrr) | [Teatro d'ira \- Vol\. I](https://open.spotify.com/album/7KF1Ain9mYYlg5M46g0i4A) | 2:53 | 2021-06-03 | 2021-09-24 |
@@ -1393,7 +1393,7 @@
 | [SEVGİ](https://open.spotify.com/track/71WZZITUdeaSrO64IEvTpB) | [Murda](https://open.spotify.com/artist/09WqkYnqWKUQAYSlEvaf6s), [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [SEVGİ](https://open.spotify.com/album/6V4Lw81mboujvK3S7hJvou) | 2:10 | 2024-07-27 | 2024-07-29 |
 | [Sevmedim Deme](https://open.spotify.com/track/4Ou1xyvjbsmXUZ0UpC59OM) | [Kurtuluş Kuş](https://open.spotify.com/artist/4jF4tHJlYKS5Z9xdEatCfq), [Burak Bulut](https://open.spotify.com/artist/2a2YSCx78HHWVOsCuMpeXz) | [Sevmedim Deme](https://open.spotify.com/album/3CneQ8xSGqLpHJjrjESQO8) | 2:31 | 2021-06-12 | 2021-09-11 |
 | [Sevmek Yüzünden](https://open.spotify.com/track/4X25FY9QkLBlHAxKYjTY3U) | [Simge](https://open.spotify.com/artist/4StjyzjcmZ7a9QncHVf0pu) | [Sevmek Yüzünden](https://open.spotify.com/album/4GiU27H1hR7f9ZW8KlAHq6) | 3:39 | 2021-04-14 | 2021-05-03 |
-| [SEVMEYİ DENEMEDİN](https://open.spotify.com/track/3ff93VTp2DBbNnDEsAW8Cm) | [BLOK3](https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6) | [OBSESIF](https://open.spotify.com/album/6YCjQU0ElZ6YbC2HaBuLic) | 2:52 | 2024-09-14 |  |
+| [SEVMEYİ DENEMEDİN](https://open.spotify.com/track/3ff93VTp2DBbNnDEsAW8Cm) | [BLOK3](https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6) | [OBSESIF](https://open.spotify.com/album/6YCjQU0ElZ6YbC2HaBuLic) | 2:52 | 2024-09-14 | 2026-12-08 |
 | [Sevmiyo](https://open.spotify.com/track/5NVXoNPyW9K1NQmxlDfBoU) | [Hadise](https://open.spotify.com/artist/0wCKNMsqYasJBFVagjay49) | [Sevmiyo](https://open.spotify.com/album/6bXBbK0TKPG6L9aCmcf6Fv) | 2:30 | 2023-09-30 | 2023-10-03 |
 | [Sevmiş Gibi](https://open.spotify.com/track/4NeOAItkkLHPOw35eDdGQo) | [Eftalya Yağcı](https://open.spotify.com/artist/27JkefjyyNpoRTWGDIt6Tc), [Lvbel C5](https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r) | [Sevmiş Gibi](https://open.spotify.com/album/4NCr871WaDS8dLFk6wBMA8) | 2:30 | 2022-08-13 | 2023-01-29 |
 | [Sezen Aksu](https://open.spotify.com/track/0GuWyPyj4MVvT4qYsl6BOS) | [Lvbel C5](https://open.spotify.com/artist/0V2oXYR7DtrZAEFeILRW2r) | [\#1](https://open.spotify.com/album/2P4oefrZZ6uOFsrykOusie) | 2:03 | 2024-04-13 | 2024-10-09 |
@@ -1610,6 +1610,7 @@
 | [Yaşıyoken Anla](https://open.spotify.com/track/0e86zY8kamEt5Jz5pAWpc9) | [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [Yaşıyoken Anla](https://open.spotify.com/album/5mWXaZ7MlKvbdnLPZ1UlOs) | 3:17 | 2026-02-28 | 2026-03-22 |
 | [Yediverenim](https://open.spotify.com/track/4oNFpReTeO8DlVcdJINHsX) | [Funda Arar](https://open.spotify.com/artist/6g7GF7BLC41JTHJwgB4wQW) | [Hoşgeldin](https://open.spotify.com/album/7qJXluMkVb8aBsC8OMPlQK) | 3:25 | 2025-01-16 | 2025-01-19 |
 | [Yengen Kızar](https://open.spotify.com/track/6CwQscf339HEHADnbFSbTJ) | [Tuhan](https://open.spotify.com/artist/6jGOSwp1HD2Q4Z9mO8P20h), [UZI](https://open.spotify.com/artist/51DevdOxIJin6DB1FXJpD1) | [Motorola](https://open.spotify.com/album/4I4r101V0UNVKvsN5HLv2I) | 2:08 | 2021-07-11 | 2021-08-14 |
+| [Yeniden](https://open.spotify.com/track/0NI41eXQT38CjXsbTvlB6z) | [BEGE](https://open.spotify.com/artist/6q1sTU51oryTTcWTPTd0VC), [Nova Norda](https://open.spotify.com/artist/0A5AyLcMXZRmLE7i2maS0R) | [Yeniden](https://open.spotify.com/album/0QxVIG23WJV0Hb9YfNKCLt) | 2:39 | 2026-12-07 |  |
 | [Yeniden](https://open.spotify.com/track/5yoW8adECpBjG1em4xsaUX) | [Ragga Oktay](https://open.spotify.com/artist/1dp13r1d5Mp119KCR4BQvw) | [Yeniden](https://open.spotify.com/album/4QmxpKc5PxcnseYtWbzAsV) | 3:40 | 2025-12-08 | 2026-01-15 |
 | [yenildiğim tek savaştın](https://open.spotify.com/track/0nLCr2HyRIAMyDbFnYQjnG) | [ASLAR](https://open.spotify.com/artist/2sQAXdjNpwvs57LUxYzFdA), [Lessio](https://open.spotify.com/artist/7sD4ByMNKsrb4dDBmZxam1), [Astral](https://open.spotify.com/artist/7g6rPQyaKLwHpM6JB4lByD) | [yenildiğim tek savaştın](https://open.spotify.com/album/7IGZT2iYwqszAQ5CTJKB30) | 1:49 | 2026-03-07 | 2026-07-03 |
 | [Yeraltı](https://open.spotify.com/track/2Y61A6novk13FZr0dRMLOg) | [Eypio](https://open.spotify.com/artist/6h5P3J0j1x2lhiDk9w4deZ) | [Yeraltı](https://open.spotify.com/album/7enP6Rz2LzW9et03U8W1aD) | 2:49 | 2026-02-03 | 2026-05-27 |

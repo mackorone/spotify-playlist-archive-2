@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb1RLKxkHZ77.md) - [plain]
 
 > Lagu\-lagu yang wajib ada dalam playlist\. Cover: Faizal Tahir
 
-[Spotify](https://open.spotify.com/user/spotify) - 343,525 likes - 50 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 343,416 likes - 50 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb1RLKxkHZ77.md) - [plain]
 | 43 | [Perasaanku Terhadapmu](https://open.spotify.com/track/6ykFk1LUvb11lb643cOOSS) | [Wany Hasrita](https://open.spotify.com/artist/0PBXOGA0xgHq709dXGvbP1) | [Perasaanku Terhadapmu](https://open.spotify.com/album/0rvMNUealJ8eMrZtl3t5P3) | 3:34 |
 | 44 | [Cinta Ini Sadis](https://open.spotify.com/track/2iBb04x1ARDuD6kIZW6NmH) | [Ammar Haikal](https://open.spotify.com/artist/6vBShxc5LR2M7DS6YYk9Yh), [XO House](https://open.spotify.com/artist/7aNSTG2QwlcLeZvjlEFa23) | [Cinta Ini Sadis](https://open.spotify.com/album/7u1DruzXclN8HeDQwN68Ow) | 3:25 |
 | 45 | [Terbang Tinggi \- From "School Of Stars \- S.O.S."](https://open.spotify.com/track/6kriYWmp6j0nlbEcTjv8Cq) | [DNA](https://open.spotify.com/artist/3h3EebJ34jc735Jl9xEf2C) | [Terbang Tinggi \(From "School Of Stars \- S.O.S."\)](https://open.spotify.com/album/39If2YIcVOV9aRQTaNpTmB) | 2:56 |
-| 46 | [Cinta Terlarang](https://open.spotify.com/track/0lo2FgZ3tcb68oDTDJ8Ify) | [Khai Bahar](https://open.spotify.com/artist/3jNp263VZXVLzuznuLgghq) | [Cinta Terlarang](https://open.spotify.com/album/5IfvijJQnl9ps80JAKAq3r) | 4:14 |
+| 46 | [Cinta Terlarang \- From " Wali Dalam Tangisan"](https://open.spotify.com/track/0lo2FgZ3tcb68oDTDJ8Ify) | [Khai Bahar](https://open.spotify.com/artist/3jNp263VZXVLzuznuLgghq) | [Cinta Terlarang \(From " Wali Dalam Tangisan"\)](https://open.spotify.com/album/5IfvijJQnl9ps80JAKAq3r) | 4:14 |
 | 47 | [Bersama Aku Setia Selamanya](https://open.spotify.com/track/0P4ChQm9K0J4e3wwOYAidG) | [Bella Astillah](https://open.spotify.com/artist/3MPMcG7cDVBwFnEEzAQcKk) | [Bersama Aku Setia Selamanya](https://open.spotify.com/album/0pV9BvBbid7EwUT5TQbYPr) | 4:26 |
 | 48 | [Adek Saye Abe Sore](https://open.spotify.com/track/1EC11OC8V8duKLN71sOklm) | [Eda Ezrin](https://open.spotify.com/artist/1v964dN0qqTk4ljQZv723W), [Den Manjo](https://open.spotify.com/artist/1ctGQ3bkMQWyiblbdj1qg9) | [Adek Saye Abe Sore](https://open.spotify.com/album/0JI4Ff6aGDjNxn6n22jGkf) | 4:13 |
 | 49 | [Jiwa Yang Mengalah](https://open.spotify.com/track/5pqh7t3u55buLeYgE9eXgz) | [Bellestrelle](https://open.spotify.com/artist/0PI1yTew40WSJ35CpEDGxY), [Harry Azrul](https://open.spotify.com/artist/2N3qDpPJ5gdm2eC731yCk5) | [Jiwa Yang Mengalah](https://open.spotify.com/album/1qqs1JVX9tUPRN1Qrnklt5) | 2:14 |

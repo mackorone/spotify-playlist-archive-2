@@ -4,7 +4,7 @@
 
 > La playlist qui sent le sapin pis la joie!
 
-406 songs - 22 hr 3 min
+407 songs - 22 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -179,7 +179,7 @@
 | [Le dernier Noël](https://open.spotify.com/track/3ylTmnpOvYUMONU4ONVtgR) | [Le Couleur](https://open.spotify.com/artist/0ChUTSO3tfQSVKMOpWkCJy) | [Le dernier Noël](https://open.spotify.com/album/2PDh8wrtm333alzglnIWN0) | 3:12 | 2021-12-17 | 2022-07-10 |
 | [Le joyeux Noël](https://open.spotify.com/track/17ZmGZ49xOGKwsgkSKq5R8) | [Julie Bélanger](https://open.spotify.com/artist/08KVXjIu7LyS2rK7lXFzYD) | [Chansons de Noël pour la Fondation Jasmin Roy](https://open.spotify.com/album/2N6KwkKULuUM5xZFuQ4v00) | 4:07 | 2021-12-17 | 2022-07-28 |
 | [Le Noël d'Armand](https://open.spotify.com/track/2Apn1JSzVhYDU34KgUxFd0) | [Los Pedros Chimicos](https://open.spotify.com/artist/2Fh9kKNJimsyZYBnFFJ07l), [Dominic Dagenais](https://open.spotify.com/artist/3doFg7i7GvoPTh6jrzA7RO), [Martin Valois](https://open.spotify.com/artist/740KXW4NGJNkDnaLxGLXYv) | [Le Noël d'Armand](https://open.spotify.com/album/7JvwvaEoBiPT5S89dLs3oI) | 3:24 | 2021-12-17 | 2022-07-29 |
-| [Le Noël des petits santons](https://open.spotify.com/track/41fTjoBWFYikCoNm9chdVJ) | [Tino Rossi](https://open.spotify.com/artist/6DOmlxxscipUKFC3MwHsC7) | [Deluxe: Petit Papa Noël et les plus belles chansons de Noël](https://open.spotify.com/album/0j4GUlSnBkKxVMrIVEx4Vb) | 3:14 | 2021-12-17 |  |
+| [Le Noël des petits santons](https://open.spotify.com/track/41fTjoBWFYikCoNm9chdVJ) | [Tino Rossi](https://open.spotify.com/artist/6DOmlxxscipUKFC3MwHsC7) | [Deluxe: Petit Papa Noël et les plus belles chansons de Noël](https://open.spotify.com/album/0j4GUlSnBkKxVMrIVEx4Vb) | 3:14 | 2021-12-17 | 2026-12-08 |
 | [Le petit renne au nez rouge](https://open.spotify.com/track/2Cb63POXAdqsUQX5SBHIZf) | [Renée Martel](https://open.spotify.com/artist/1vgsGsdx1AT6W2j5Y6GIis) | [Chantons Noël!](https://open.spotify.com/album/2Vx0bvyrpOixovVt0Jiyds) | 2:51 | 2021-12-17 |  |
 | [Le plus beau des Noëls](https://open.spotify.com/track/1xiBNG6RydwSRUiqcNiGqN) | [Léa Morgane](https://open.spotify.com/artist/29BTstuJjWabMU9PBJCBNl) | [Le plus beau des Noëls](https://open.spotify.com/album/1jwvGoiwNWBWD596NBOosZ) | 3:00 | 2026-11-13 |  |
 | [Le plus beau Noël de tous les temps](https://open.spotify.com/track/08GHQrPE44Cm3F7Qk8zClO) | [Marc Dupré](https://open.spotify.com/artist/6JhWoD4lxBqIkSYfhrWMDx), [Stella Dupré](https://open.spotify.com/artist/7eck2uAw1Wva9s5d9FTvMQ) | [Le plus beau Noël de tous les temps](https://open.spotify.com/album/0hubtWoDUJtnJgiNOy2JKT) | 3:25 | 2026-11-27 |  |
@@ -261,6 +261,7 @@
 | [Noël chez moi, Noël chez toi](https://open.spotify.com/track/0ViEmfufEQpRsEp16sxNi1) | [Audrey Gagnon](https://open.spotify.com/artist/21OH021jKuYx1XfJifUr90), [Mike Lee](https://open.spotify.com/artist/5CjdSBpMfGX9uPCdCMkhBW) | [Noël chez moi, Noël chez toi](https://open.spotify.com/album/5ihxdtZZlzPAbSOgAoPZUW) | 3:08 | 2021-12-17 |  |
 | [Noël comme je le vois](https://open.spotify.com/track/0cawP4aHLUMpLcOAv9g8Vg) | [Charles Robert](https://open.spotify.com/artist/1R7v1ckHaqIzDpi1exOK9h) | [Noël comme je le vois](https://open.spotify.com/album/6xahhquJaK3otMyxSivIyH) | 3:30 | 2021-12-17 | 2022-07-29 |
 | [Noël c’est toi](https://open.spotify.com/track/2WduIbvqidNmIi2zqMLMFk) | [Florence K](https://open.spotify.com/artist/3jzd2uHziBQ9u48OSMf7hs) | [A New Christmas](https://open.spotify.com/album/4H4idRfwMJKkoFmOnltbqk) | 3:26 | 2021-12-17 | 2025-12-13 |
+| [Noël dans l'pickup](https://open.spotify.com/track/3DoyS4KuQeqpKnJHZm1WRw) | [Jace](https://open.spotify.com/artist/7KCD5IGwoH8rY19DZnOHpO) | [Noël dans l'pickup](https://open.spotify.com/album/3odZ9FVJAzvXhGZdUIRZOw) | 2:37 | 2026-12-04 |  |
 | [Noël dans la tête](https://open.spotify.com/track/0b7SiLDZJ66bMu6xdEUoNf) | [Melissa Ouimet](https://open.spotify.com/artist/2VcWCneechtPXpyO6l7eth) | [Noël dans la tête](https://open.spotify.com/album/29vexLuZGEVEQD5xh3440z) | 3:22 | 2021-12-17 | 2022-09-30 |
 | [Noël dans la tête](https://open.spotify.com/track/3pZ0WKdvxfX05EWjJnZJue) | [Melissa Ouimet](https://open.spotify.com/artist/2VcWCneechtPXpyO6l7eth) | [Noël dans la tête](https://open.spotify.com/album/39x0MnNzvuYlreAkIKaseT) | 3:22 | 2021-12-17 | 2022-07-28 |
 | [Noël dans la tête \- Version intime](https://open.spotify.com/track/5Xb8MXHwaZWSyV8IwBAfhC) | [Melissa Ouimet](https://open.spotify.com/artist/2VcWCneechtPXpyO6l7eth) | [Noël dans la tête \(Version intime\)](https://open.spotify.com/album/0oqPZvKGuoRexLBZPe8Qzb) | 3:37 | 2021-12-17 | 2022-07-26 |

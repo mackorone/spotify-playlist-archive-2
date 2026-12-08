@@ -269,8 +269,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzEidMCVFNST.md) - [plain]
 | 259 | [Bumbum Terremoto](https://open.spotify.com/track/5EH7d2Z1FumF5XhflCZwrG) | [Wallas Arrais](https://open.spotify.com/artist/33GsYMJgWMgIt4vbhUwTEe) | [Vibrations](https://open.spotify.com/album/73q2GIJ0bC6zb3AjobpNUX) | 2:12 |
 | 260 | [Melhor Rolê do Mundo](https://open.spotify.com/track/0B9VPrWWiwhKUSEN0yIpO2) | [Beto & Breno](https://open.spotify.com/artist/7iFKA14MpJ9bhPhZIUqDOS) | [Rolê dos Meninos](https://open.spotify.com/album/1JPcP5OHhKaej7WDpgMTp4) | 2:42 |
 | 261 | [Todo Mundo Menos Eu](https://open.spotify.com/track/17LerpHwW0neGAJtrnnYDK) | [Cris Santos](https://open.spotify.com/artist/6MqwXyyC7csKctXpXuNlQO) | [Todo Mundo Menos Eu](https://open.spotify.com/album/2rF19PsAhFyv0GfnlF5ahG) | 2:31 |
-| 262 | [Substituído \- Ao Vivo](https://open.spotify.com/track/6wtsyaDZOnOwhaWH8knXtZ) | [Thaeme & Thiago](https://open.spotify.com/artist/7ABjmCErFBTzoGMVoQc2Sh) | [Química \(Ao Vivo\)](https://open.spotify.com/album/7w8qd0nWH8tixJScorxcHq) | 2:48 |
-| 263 | [Pra Ser Feliz](https://open.spotify.com/track/14KCFn9ofLiEqfDvuUwYVL) | [PEL Diferentão](https://open.spotify.com/artist/2T1MA1Z6AdqBBnnud019tR) | [Pra Ser Feliz](https://open.spotify.com/album/5ZMfQ5KRHtgL5oV6ObEB7o) | 2:52 |
+| 262 | [Pra Ser Feliz](https://open.spotify.com/track/14KCFn9ofLiEqfDvuUwYVL) | [PEL Diferentão](https://open.spotify.com/artist/2T1MA1Z6AdqBBnnud019tR) | [Pra Ser Feliz](https://open.spotify.com/album/5ZMfQ5KRHtgL5oV6ObEB7o) | 2:52 |
+| 263 | [Substituído \- Ao Vivo](https://open.spotify.com/track/6wtsyaDZOnOwhaWH8knXtZ) | [Thaeme & Thiago](https://open.spotify.com/artist/7ABjmCErFBTzoGMVoQc2Sh) | [Química \(Ao Vivo\)](https://open.spotify.com/album/7w8qd0nWH8tixJScorxcHq) | 2:48 |
 | 264 | [Bodas de Ouro](https://open.spotify.com/track/4lpCWAv2m0C3XiUGyzf6h4) | [Breno e Lucas](https://open.spotify.com/artist/1M5FiauK8vF0SdHJ7eL5bC), [Sebastian Duran](https://open.spotify.com/artist/6cDnDCawix12Hi3fK6zPWP) | [Bodas de Ouro](https://open.spotify.com/album/6oudO8NLacnCp6vC2G8OLa) | 3:08 |
 | 265 | [Assunto Resolvido](https://open.spotify.com/track/2TQbVYjR8UeM85Hcyrzo1L) | [Lucas Akira e Fábio](https://open.spotify.com/artist/2EaDSEBebaEs4A24AJJepr) | [Assunto Resolvido](https://open.spotify.com/album/0bytYR6WJFxx8foqtikvKR) | 3:12 |
 | 266 | [A Química](https://open.spotify.com/track/4l7OjdyU6LR2AFJPShRzV5) | [Helena e Rodrigo](https://open.spotify.com/artist/5jtAN0UDDubVHtF8Epxyk4) | [A Química](https://open.spotify.com/album/4Q1szNu63lHF7Tz1emgLDb) | 2:30 |
@@ -319,4 +319,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzEidMCVFNST.md) - [plain]
 | 309 | [Me Bloqueia Aí](https://open.spotify.com/track/0utltvJp9b2ZpIZjQTL2NV) | [Pablo Dez](https://open.spotify.com/artist/544PiyzO4Bvgl8podt4AhS) | [No Balanço do P10](https://open.spotify.com/album/0NWRfejnCJmKYWlxPa5sCS) | 2:44 |
 | 310 | [Usa Eu](https://open.spotify.com/track/3S5n25SLrJq2IhfOBMDnql) | [Tanury](https://open.spotify.com/artist/2nKnF9sJfToqlsxQpXGlW7) | [Tanury 2023](https://open.spotify.com/album/7pjafNe8mHr0Enwqgj8wAV) | 2:24 |
 
-Snapshot ID: `AcjnqAAAAABQA8J/0S9e6kbTtyIprN/a`
+Snapshot ID: `AcjuOAAAAAAh7SQneMcvWwj12GuSBTyC`

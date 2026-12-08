@@ -6,8 +6,112 @@
     "name": "KARENT official",
     "url": "https://open.spotify.com/user/9inet8qxlhk6sqmpad4tg3gjd"
   },
-  "snapshot_id": "AAAIRddb4Yb10PncvvgR6cvLf73zt0wO",
+  "snapshot_id": "AAAIVHKpnld974wEVg0zOPT5Y0zoC4/l",
   "tracks": [
+    {
+      "added_at": "2026-12-08 07:39:24",
+      "album": {
+        "name": "\u30a8\u30f4\u30a3\u30d0\u30c7\u30a3\u30bb\u30a3\u30a2\u30a4\u30c9\u30f3\u30ce\u30a5",
+        "url": "https://open.spotify.com/album/7KQ03kC62eNvwAJRMcXVvO"
+      },
+      "artists": [
+        {
+          "name": "\u6d77\u98a8\u592a\u967d",
+          "url": "https://open.spotify.com/artist/3C6YK9PmwFy9SGXTW3uC2i"
+        },
+        {
+          "name": "Kagamine Rin",
+          "url": "https://open.spotify.com/artist/7wZ6E8iVwjGYRGwSfkIAjP"
+        }
+      ],
+      "duration_ms": 137073,
+      "name": "\u30a8\u30f4\u30a3\u30d0\u30c7\u30a3\u30bb\u30a3\u30a2\u30a4\u30c9\u30f3\u30ce\u30a5 (feat. \u93e1\u97f3\u30ea\u30f3)",
+      "url": "https://open.spotify.com/track/2gLmce0Yrcyks0nxTZ4D3I"
+    },
+    {
+      "added_at": "2026-12-08 07:39:36",
+      "album": {
+        "name": "\u30a2\u30d5\u30bf\u30fc\u30b0\u30ed\u30a6",
+        "url": "https://open.spotify.com/album/76BuyjMWUGAkRFOKiMoQ8K"
+      },
+      "artists": [
+        {
+          "name": "\u3046\u3069\u3093\u30bf\u30a4\u30de\u30fcP",
+          "url": "https://open.spotify.com/artist/4ta5vqvsNmN0wFUultQHdJ"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 277431,
+      "name": "\u30a2\u30d5\u30bf\u30fc\u30b0\u30ed\u30a6 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/6nj5A0PAxSlaZbj1HRzJ7s"
+    },
+    {
+      "added_at": "2026-12-08 07:39:50",
+      "album": {
+        "name": "\u4e8c\u91cd\u3089\u305b\u3093",
+        "url": "https://open.spotify.com/album/6SvkbnbGwxJeS9VGVRYJtK"
+      },
+      "artists": [
+        {
+          "name": "Hikarisyuyo",
+          "url": "https://open.spotify.com/artist/10CcaFt45OqB7FyU0VrUCT"
+        },
+        {
+          "name": "Kagamine Rin",
+          "url": "https://open.spotify.com/artist/7wZ6E8iVwjGYRGwSfkIAjP"
+        }
+      ],
+      "duration_ms": 191250,
+      "name": "\u4e8c\u91cd\u3089\u305b\u3093 (feat. \u93e1\u97f3\u30ea\u30f3)",
+      "url": "https://open.spotify.com/track/3AyC86PBRZiX0B2MlgYFC9"
+    },
+    {
+      "added_at": "2026-12-08 07:40:02",
+      "album": {
+        "name": "\u30ab\u30d7\u30bb\u30eb",
+        "url": "https://open.spotify.com/album/7f8o8feldgyehEHva0bKNz"
+      },
+      "artists": [
+        {
+          "name": "\u3057\u3044\u304b",
+          "url": "https://open.spotify.com/artist/6fUQHzr8CMhyBI7fzCNd9q"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 139514,
+      "name": "\u30ab\u30d7\u30bb\u30eb (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/0NVEe38UxIEZgMG52AMAl3"
+    },
+    {
+      "added_at": "2026-12-08 07:40:15",
+      "album": {
+        "name": "\u306d\u3047\u3001\u30c1\u30e3\u30c3\u30d4\u30fc\u3002",
+        "url": "https://open.spotify.com/album/270WyaNvuUqLxjT5fJVQmz"
+      },
+      "artists": [
+        {
+          "name": "Adeliae",
+          "url": "https://open.spotify.com/artist/1WMnnczuFZmRuvrprv9fjA"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        },
+        {
+          "name": "\u91cd\u97f3\u30c6\u30c8",
+          "url": "https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o"
+        }
+      ],
+      "duration_ms": 185250,
+      "name": "\u306d\u3047\u3001\u30c1\u30e3\u30c3\u30d4\u30fc\u3002 (feat. \u521d\u97f3\u30df\u30af & \u91cd\u97f3\u30c6\u30c8)",
+      "url": "https://open.spotify.com/track/4uSjAQhim2EiXxCEq3yH6H"
+    },
     {
       "added_at": "2026-12-01 07:33:46",
       "album": {
@@ -739,110 +843,6 @@
       "duration_ms": 136814,
       "name": "\u6b7b\u3093\u3060\u3042\u3068\u306e\u8a71\u3092\u3057\u3088\u3046\u3088 (feat. \u6b4c\u611b\u30e6\u30ad)",
       "url": "https://open.spotify.com/track/0OtwB8Cgwtc0zq5BQlDoD0"
-    },
-    {
-      "added_at": "2026-09-15 07:37:49",
-      "album": {
-        "name": "\u5b58\u5728\u306e\u5b9f\u50cf",
-        "url": "https://open.spotify.com/album/0zfgIcjGo4Bg7ZcUmkq4eI"
-      },
-      "artists": [
-        {
-          "name": "\u30b7\u30a2\u30f3\u30fb\u30ad\u30ce",
-          "url": "https://open.spotify.com/artist/6rLC4Qo8xgDTC759EkUqMv"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 234224,
-      "name": "\u5b58\u5728\u306e\u5b9f\u50cf (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/3wClW6bJVsAYxx0QrRtbGb"
-    },
-    {
-      "added_at": "2026-09-15 07:38:02",
-      "album": {
-        "name": "\u6c7a\u3081\u3089\u308c\u305f\u30eb\u30fc\u30eb\u306e\u4e2d\u3067\u751f\u304d\u308b\u306e\u306b\u75b2\u308c\u3066\u304d\u305f\u306e\u3067\u5c11\u3057\u3060\u3051\u30ba\u30eb\u3057\u3066\u307f\u307e\u3057\u305f",
-        "url": "https://open.spotify.com/album/6kMbWEMi9o72FFfxnhzrbc"
-      },
-      "artists": [
-        {
-          "name": "\u96f2\u4e39",
-          "url": "https://open.spotify.com/artist/2n6XWhZaj4eIij2sH19zV9"
-        },
-        {
-          "name": "Kagamine Rin",
-          "url": "https://open.spotify.com/artist/7wZ6E8iVwjGYRGwSfkIAjP"
-        },
-        {
-          "name": "Kagamine Len",
-          "url": "https://open.spotify.com/artist/2GXfF7OsKmE87OBfZ69cFY"
-        }
-      ],
-      "duration_ms": 202622,
-      "name": "\u6c7a\u3081\u3089\u308c\u305f\u30eb\u30fc\u30eb\u306e\u4e2d\u3067\u751f\u304d\u308b\u306e\u306b\u75b2\u308c\u3066\u304d\u305f\u306e\u3067\u5c11\u3057\u3060\u3051\u30ba\u30eb\u3057\u3066\u307f\u307e\u3057\u305f (feat. \u93e1\u97f3\u30ea\u30f3&\u93e1\u97f3\u30ec\u30f3)",
-      "url": "https://open.spotify.com/track/3CjBhwEN6NmK97r3odfLhU"
-    },
-    {
-      "added_at": "2026-09-15 07:38:13",
-      "album": {
-        "name": "\u7f70\u70b9_da",
-        "url": "https://open.spotify.com/album/0rhXm7wdyGLBKoeZ0W7Swc"
-      },
-      "artists": [
-        {
-          "name": "OtuQ",
-          "url": "https://open.spotify.com/artist/4aR1U3I9Fa7m6XmkDBcT3s"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 222352,
-      "name": "\u7f70\u70b9_da (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/7c1LrGTSSozAyOdZ5qUUGv"
-    },
-    {
-      "added_at": "2026-09-15 07:38:24",
-      "album": {
-        "name": "Walking alone",
-        "url": "https://open.spotify.com/album/3PWEqImZNNbFnUynEz0HWc"
-      },
-      "artists": [
-        {
-          "name": "okameP",
-          "url": "https://open.spotify.com/artist/1KC8BTeLDKxPr4Z19HJ6mp"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 201904,
-      "name": "Stare into the grey (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/4AHfs27iYTWmLNxShMR6xn"
-    },
-    {
-      "added_at": "2026-09-15 07:38:34",
-      "album": {
-        "name": "HARMONIE",
-        "url": "https://open.spotify.com/album/33fYfXzFpzb5c1PrsIFrML"
-      },
-      "artists": [
-        {
-          "name": "Jamie Paige",
-          "url": "https://open.spotify.com/artist/790JtoMXsEVQqzkerV3xuf"
-        },
-        {
-          "name": "\u91cd\u97f3\u30c6\u30c8",
-          "url": "https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o"
-        }
-      ],
-      "duration_ms": 234600,
-      "name": "Nothing Ever (feat. \u91cd\u97f3\u30c6\u30c8)",
-      "url": "https://open.spotify.com/track/6uIKwXgBnnj5j5NGTcuGki"
     }
   ],
   "unique_name": "KARENT\u30bb\u30ec\u30af\u30b7\u30e7\u30f3 \u30d1\u30ef\u30d5\u30eb\u30dd\u30c3\u30d7\u30b9",

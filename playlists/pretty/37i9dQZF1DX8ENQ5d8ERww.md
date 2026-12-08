@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 
 > Die Klassiker des Schweizer Hip\-Hop.
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,840 likes - 50 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,839 likes - 50 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,8 +26,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 | 16 | [\[Ä\]](https://open.spotify.com/track/6lQPodqFBJRQqvuHPwY7ag) | [C.mEE](https://open.spotify.com/artist/5SDHtF6OPiBSXYZLRF6MFr) | [\[Ã\]](https://open.spotify.com/album/5Hu42gMxa1sqnZXIAb3edZ) | 2:57 |
 | 17 | [Mais oú? \- Single Version](https://open.spotify.com/track/5LZuIfdjO7zJmauOltiKtl) | [Stress](https://open.spotify.com/artist/2piHSX9fKmsCD8tbfX1cJg) | [Golden Greats](https://open.spotify.com/album/0WCTR1QeaNv6i3wqG5zLKw) | 4:14 |
 | 18 | [Hip Hop Kultur \(feat\. Black Tiger & Skelt!\)](https://open.spotify.com/track/1FuozMI3cN9K7eZUoaYl5a) | [AOH Family](https://open.spotify.com/artist/6J8clSIX1gKyknptGxlAct), [Black Tiger](https://open.spotify.com/artist/4okygcKGLIMASoQNIldJWZ), [Skelt!](https://open.spotify.com/artist/72mwhpTF4TBBZo0erVXELM) | [Chill](https://open.spotify.com/album/2f5D1RmL2eg6iWFZPjPBxF) | 4:08 |
-| 19 | [Läbenslauf](https://open.spotify.com/track/3DdMYzqyIg7mXI47UTcNmN) | [Wrecked Mob](https://open.spotify.com/artist/0QIYFbo3qmvlapTnwPM6i3), [Dj Thomilla](https://open.spotify.com/artist/2WLE4ikok9I4HuBm9637rx) | [Läbenslauf](https://open.spotify.com/album/3hGDhRc16xd2dhfjLQsHZh) | 4:02 |
-| 20 | [So simer](https://open.spotify.com/track/5O9S52yM9oARUeeHZgLgPb) | [DJ Mo\-B](https://open.spotify.com/artist/4bBA2tEasJAVSYL4PkjZuD), [Baze](https://open.spotify.com/artist/0EWsAmk51sjDlGl7PsvqcH), [Phantwo](https://open.spotify.com/artist/31HgGjib7grAQAexsT5eFp) | [The Show Must Go On](https://open.spotify.com/album/5cLUhcAm3X2MR9P9yiCn0H) | 3:55 |
+| 19 | [So simer](https://open.spotify.com/track/5O9S52yM9oARUeeHZgLgPb) | [DJ Mo\-B](https://open.spotify.com/artist/4bBA2tEasJAVSYL4PkjZuD), [Baze](https://open.spotify.com/artist/0EWsAmk51sjDlGl7PsvqcH), [Phantwo](https://open.spotify.com/artist/31HgGjib7grAQAexsT5eFp) | [The Show Must Go On](https://open.spotify.com/album/5cLUhcAm3X2MR9P9yiCn0H) | 3:55 |
+| 20 | [Läbenslauf](https://open.spotify.com/track/3DdMYzqyIg7mXI47UTcNmN) | [Wrecked Mob](https://open.spotify.com/artist/0QIYFbo3qmvlapTnwPM6i3), [Dj Thomilla](https://open.spotify.com/artist/2WLE4ikok9I4HuBm9637rx) | [Läbenslauf](https://open.spotify.com/album/3hGDhRc16xd2dhfjLQsHZh) | 4:02 |
 | 21 | [Alte Sagg Style Feat\. Zitral, Poet & Gimma](https://open.spotify.com/track/52FSWnsdjdIpnCV9SU44nO) | [Shape](https://open.spotify.com/artist/3Bl22TVSVYUKkjFt1MJnYB), [TReBeats](https://open.spotify.com/artist/7182LQiVNLr3PrgTVU6lvy), [Zitral](https://open.spotify.com/artist/7hdrnTY2ervuIYRk0yYNzZ), [Poet](https://open.spotify.com/artist/3XR20EsspSRXrVW1AZm9jD), [Gimma](https://open.spotify.com/artist/3lShmS9FBjiOfFURcLkihv) | [Zwei Für Eine](https://open.spotify.com/album/0HMygdLJEwpl0atJOshRwN) | 4:22 |
 | 22 | [Du & Ich \- Radio Edit](https://open.spotify.com/track/5Ej5atpjCZcFmu1OTXeFHx) | [Bligg'N'Lexx](https://open.spotify.com/artist/2YTqyRWexXW6jaGClLdCiK), [Pete Penicka](https://open.spotify.com/artist/2isO7oz1eaYNOlFJCUbWSN) | [Du & Ich](https://open.spotify.com/album/76WhAV5kBQARS2T6Dk39RU) | 3:58 |
 | 23 | [Mini Homeboys](https://open.spotify.com/track/2YoBQUtCsAtvPiG7XrY3S5) | [Tinguely dä Chnächt](https://open.spotify.com/artist/30pdt4YkBYxYPIr0RVdxRj) | [Bar](https://open.spotify.com/album/6qpKhE3dGE8rFVAssczdHG) | 4:12 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 | 49 | [Die Grundregeln](https://open.spotify.com/track/45mo0hGu4G9aN0P9uTHpui) | [Beat Dictator Crew](https://open.spotify.com/artist/5bj84ajO1AAm0eoF77GMQo), [Bdc](https://open.spotify.com/artist/79hvWSUEeiNSrwukWPbf1V) | [Mitgehen oder Aussteigen](https://open.spotify.com/album/3fVEtUSIcU4h73mh4diMAH) | 3:40 |
 | 50 | [Extra](https://open.spotify.com/track/3JEV20qAKdhQ9opRo2eP1m) | [Manillio](https://open.spotify.com/artist/7uxtLjuqkJ3cnjQQuW6Cul), [Nativ](https://open.spotify.com/artist/3D9JUF3jSyhMh88bYb4wJX) | [Link Up \(Remix\) / Extra](https://open.spotify.com/album/4azTTTDQOh91aouGjgbRnm) | 3:13 |
 
-Snapshot ID: `AAAAANAy6WuU3imGIGRDasJ6nd4Yw0By`
+Snapshot ID: `AAAAAEbSSUJsY247AosLpmYqeslZve1j`

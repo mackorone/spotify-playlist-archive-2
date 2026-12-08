@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa71eg5j9dKZ.md) - [plain]
 
 > The home for alternative electronic music\. Cover: ATRIP
 
-[Spotify](https://open.spotify.com/user/spotify) - 547,054 likes - 100 songs - 6 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 547,038 likes - 100 songs - 6 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [blue eyes](https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz) | [ATRIP](https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI), [Jessica Winter](https://open.spotify.com/artist/0gCYUYF1zfqZk5pG0e2ojy) | [PLASTERBOY](https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk) | 4:52 |
 | 2 | [5432! \(feat\. Erick the Architect\)](https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx) | [Barry Can't Swim](https://open.spotify.com/artist/0vTVU0KH0CVzijsoKGsTPl), [Erick the Architect](https://open.spotify.com/artist/2mQLwfvZtvtTbipKn3xHmK) | [5432! \(feat\. Erick the Architect\)](https://open.spotify.com/album/2kAo2wQPd2ACQiOf9XSQts) | 3:23 |
 | 3 | [volc5](https://open.spotify.com/track/1DfZAGuuHvsBTSQ85jKRiE) | [George Daniel](https://open.spotify.com/artist/52pQ22DziZVOOeL1mCmccT), [Oscar Farrell](https://open.spotify.com/artist/1bbz0UKJHqHXnZEqZi5uMX) | [volc5](https://open.spotify.com/album/2yqPRWnIDJJnOyhmDaEvTx) | 4:10 |
-| 4 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [KTmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
+| 4 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
 | 5 | [Waste Another Day \(feat\. Miso Extra\)](https://open.spotify.com/track/1L4ulSYMsK7fNEVL5lpYB3) | [DJ BORING](https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p), [Miso Extra](https://open.spotify.com/artist/0Vv0Cc8LAnIhUsYI4d5wBg) | [Waste Another Day \(feat\. Miso Extra\)](https://open.spotify.com/album/4kfBOOTbq3RTgetCueNmQi) | 3:40 |
 | 6 | [Clean Slate](https://open.spotify.com/track/0qNaUIRzOcpqlrVQEkVB7m) | [Frameworks](https://open.spotify.com/artist/2N5BJEXSPup1i4j2xiGZFP) | [Clean Slate](https://open.spotify.com/album/50DYR6qDfzvwL1zqcUFPrW) | 3:23 |
 | 7 | [WANT](https://open.spotify.com/track/2tUG60GZjYMbZTYFBBSvw7) | [Another Country $$$$](https://open.spotify.com/artist/3At9kBvFhiXo8y64fyHdwo) | [WANT](https://open.spotify.com/album/6ImD6RfkmxfKRetuhfqjyI) | 4:32 |
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa71eg5j9dKZ.md) - [plain]
 | 29 | [Snake Charmer](https://open.spotify.com/track/6amcEluOuv6ZccUYfxM4AU) | [Yung Singh](https://open.spotify.com/artist/47lrOrvCYsOUCEQQsj119K), [Wilfy D](https://open.spotify.com/artist/42RD2DVYDZPVEVPYsGpsMR) | [Snake Charmer](https://open.spotify.com/album/6empZRahK2kPmXgPC8t9EA) | 2:49 |
 | 30 | [If You Wait](https://open.spotify.com/track/7h3EvRbj33NM41bSvQtm4B) | [George FitzGerald](https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t), [Lil Silva](https://open.spotify.com/artist/2Kv0ApBohrL213X9avMrEn) | [If You Wait](https://open.spotify.com/album/579DycpcdiWLPAPJp6HaTo) | 3:31 |
 | 31 | [Dream Until](https://open.spotify.com/track/6LpjlqXTXDFJIzLI8sksCz) | [Jasper Tygner](https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh) | [Dream Until](https://open.spotify.com/album/69ApP9eSmTsgQCKruZmTkN) | 3:51 |
-| 32 | [i really liike u](https://open.spotify.com/track/7KOccEv2Scm9W5WaPXPzbC) | [KTmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [i really liike u](https://open.spotify.com/album/3rrkwIwuhIlUBaoPo8viGD) | 2:04 |
+| 32 | [i really liike u](https://open.spotify.com/track/7KOccEv2Scm9W5WaPXPzbC) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [i really liike u](https://open.spotify.com/album/3rrkwIwuhIlUBaoPo8viGD) | 2:04 |
 | 33 | [Someone Like You](https://open.spotify.com/track/34kzZyRcTKCDql0or0qKLS) | [Skin On Skin](https://open.spotify.com/artist/5mnxMXIM6BNhVVTXnBatKa) | [Someone Like You](https://open.spotify.com/album/6Vj4KgGZt2w18VE5AXKwb4) | 5:27 |
 | 34 | [3AM+](https://open.spotify.com/track/5o57aD4b54U1LwOzNN38yW) | [Discrete](https://open.spotify.com/artist/7arwEayqcKWkzDmGEB7xov), [JD Cliffe](https://open.spotify.com/artist/0GFUO56kQQG2kF4jQqw5De) | [3AM+](https://open.spotify.com/album/6GQwxHlfagukI1JCejREfE) | 2:36 |
 | 35 | [Think of You](https://open.spotify.com/track/0sPP9TW0xSgke7EKBW6Gui) | [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4), [Prospa](https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb), [Rohan Pinnock\-Hamilton](https://open.spotify.com/artist/1erUn87vf8MpTEPymnxVSY) | [Think of You](https://open.spotify.com/album/4hcegnEOFKkp8qKlgDzirk) | 3:24 |

@@ -4,7 +4,7 @@
 
 > Check out the emerging independent tracks from these Telugu Artists!<br/>Cover : Krishna Tejasvi
 
-615 songs - 1 day 12 hr 28 min
+616 songs - 1 day 12 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -227,7 +227,7 @@
 | [Khadhhar](https://open.spotify.com/track/6BlFOA7vsaG83IMAbEgkEY) | [MC Hari](https://open.spotify.com/artist/5fAyRRV9ivuTIRFVpwzxF8) | [Khadhhar](https://open.spotify.com/album/74QC2sAPIRHcHwr6zg8b3z) | 2:43 | 2022-08-10 | 2023-08-06 |
 | [Kilikki \- Tribute to Team Baahubali](https://open.spotify.com/track/6HtynLgYJ1rqwJrWnq8uvu) | [Smita](https://open.spotify.com/artist/4qCRlu0jozfPsnmnxuWPve), [Noel Sean](https://open.spotify.com/artist/3J6H27J9iKe2rCvX6YoKSQ) | [Kilikki \(Tribute to Team Baahubali\)](https://open.spotify.com/album/40dSsLJICupldtKyJMMLP5) | 3:20 | 2022-07-18 | 2023-05-23 |
 | [Komali Vasudev](https://open.spotify.com/track/50jK4YEhyOGoDHwYeqZWHC) | [Ishaq vali](https://open.spotify.com/artist/7oATc2KjTVSvRVZ8YKvOGT), [Teju R](https://open.spotify.com/artist/67CmWTS4uKxctqM84CubZV) | [Komali Vasudev](https://open.spotify.com/album/3YamZq9BPe4rwfek4oG7It) | 4:52 | 2023-07-15 | 2023-10-10 |
-| [Kothagaundhi](https://open.spotify.com/track/4j6PBcLi6LDwnp5mbEhiVZ) | [RKmadeIT](https://open.spotify.com/artist/4K88AH4eczEQ0kUbkgmqIh), [Deepanjali Halaharivi](https://open.spotify.com/artist/3qgSrqizX2ZZCT5LHSC892), [Kavya Kodungallur](https://open.spotify.com/artist/4uaQTcOl773QuTKeZwR3RI) | [Kothagaundhi](https://open.spotify.com/album/1hckIhhyjfJGW3icU0L9kg) | 2:40 | 2026-04-24 |  |
+| [Kothagaundhi](https://open.spotify.com/track/4j6PBcLi6LDwnp5mbEhiVZ) | [RKmadeIT](https://open.spotify.com/artist/4K88AH4eczEQ0kUbkgmqIh), [Deepanjali Halaharivi](https://open.spotify.com/artist/3qgSrqizX2ZZCT5LHSC892), [Kavya Kodungallur](https://open.spotify.com/artist/4uaQTcOl773QuTKeZwR3RI) | [Kothagaundhi](https://open.spotify.com/album/1hckIhhyjfJGW3icU0L9kg) | 2:40 | 2026-04-24 | 2026-12-08 |
 | [Kothi Kommacchi](https://open.spotify.com/track/05MOOmXIm0kqL3mxzoEKNY) | [Pranav Chaganty](https://open.spotify.com/artist/3qMXirOtsqGAITRcMp8Dpo) | [Kothi Kommacchi](https://open.spotify.com/album/11BUIP1ybDtQkBwbzyh6Uv) | 3:24 | 2024-03-01 | 2024-04-26 |
 | [Koyila](https://open.spotify.com/track/7qi2RGLDPwx2aXfknysYLw) | [Vijai Bulganin](https://open.spotify.com/artist/6umn0ODoYa5UsGpswA99gx) | [Koyila](https://open.spotify.com/album/1H0CDlteGaiXgj4ReSka7Z) | 3:52 | 2025-07-01 | 2026-02-25 |
 | [Kshaminchu](https://open.spotify.com/track/5G89DVcOn5QTEVpMkGYy9r) | [Törk](https://open.spotify.com/artist/7xGyFtxJOldAjiu2bvDAsy), [AKSH](https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137) | [Kshaminchu](https://open.spotify.com/album/2nJw0xoADsiArs35oUZSiz) | 2:19 | 2023-06-19 | 2024-10-24 |
@@ -572,6 +572,7 @@
 | [Time Pass](https://open.spotify.com/track/63YIpXTYeO1lRjWq0qgrZY) | [CNU beats](https://open.spotify.com/artist/5yV7QlgvvrXkNL1HBYcqZb) | [Time Pass](https://open.spotify.com/album/30esheOCFO7ouhiPHGT6lf) | 2:56 | 2025-01-10 | 2025-04-24 |
 | [Trust The Process](https://open.spotify.com/track/10SUNdWmkEZOS7Vqpmk9bo) | [Lady Skavya](https://open.spotify.com/artist/5QeNGb11QgU6msarwbkI2I) | [Trust The Process](https://open.spotify.com/album/1OdBp20iJFBRnG5N8TuxcY) | 3:21 | 2026-09-07 |  |
 | [TSUNAMI](https://open.spotify.com/track/6BoAJg1rH7KqCg2Cz4dcGp) | [Pranav Chaganty](https://open.spotify.com/artist/3qMXirOtsqGAITRcMp8Dpo) | [TSUNAMI](https://open.spotify.com/album/4ySQiIqxkmw0VOIbKL0rhS) | 2:54 | 2025-01-20 | 2025-04-18 |
+| [Tum aur Nenu](https://open.spotify.com/track/2wVbNKxcM3Axpaue8QPIix) | [Durba Banerjee](https://open.spotify.com/artist/5etPzPq4uUNG77culH8wc8), [Madduri Hemant](https://open.spotify.com/artist/1C3UfslxonJjT3Y5VFlN3L) | [Tum aur Nenu](https://open.spotify.com/album/70T5NlXCKbv6ZcCFnmV1JS) | 4:34 | 2026-12-08 |  |
 | [Tuneega Tuneega](https://open.spotify.com/track/46dcXainXvcAaiC2FZdrOD) | [Vijai Bulganin](https://open.spotify.com/artist/6umn0ODoYa5UsGpswA99gx), [Gowtham Bharadwaj](https://open.spotify.com/artist/4iPWkK6w5BekqTgXcg8f7L), [Sanare](https://open.spotify.com/artist/5OBBWXv2u5ZODe8odcEHbl) | [Tuneega Tuneega](https://open.spotify.com/album/525yLGp80QvTZGjydWCBvD) | 4:38 | 2026-01-23 | 2026-07-25 |
 | [Uhhh!](https://open.spotify.com/track/12RU8E5yuDnIAqwiOufys7) | [Trigger C](https://open.spotify.com/artist/14xZTIq3USFNORRd16e1ES), [Samcastic](https://open.spotify.com/artist/1pfg0dLTYEyWnp9pGZhU7q) | [Uhhh!](https://open.spotify.com/album/4r4nAQW3qAVveUv1KwmJAN) | 3:03 | 2023-04-10 | 2024-02-03 |
 | [Uhhh!](https://open.spotify.com/track/5s3oxeEBwvqCDA2VPtYzCd) | [Trigger C](https://open.spotify.com/artist/14xZTIq3USFNORRd16e1ES), [Samcastic](https://open.spotify.com/artist/1pfg0dLTYEyWnp9pGZhU7q) | [Uhhh!](https://open.spotify.com/album/4uiolE3bJdazHYy3iN413H) | 3:03 | 2023-04-10 | 2024-01-03 |

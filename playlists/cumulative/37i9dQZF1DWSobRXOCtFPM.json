@@ -1137,6 +1137,24 @@
     },
     {
       "album": {
+        "name": "Breathe",
+        "url": "https://open.spotify.com/album/1G4sB05QiBzRj9W8vKBFFq"
+      },
+      "artists": [
+        {
+          "name": "DJ Jock",
+          "url": "https://open.spotify.com/artist/59GJRTFK8O0XHSMjx2R2CL"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 343883,
+      "name": "Breathe",
+      "url": "https://open.spotify.com/track/44Z5qsEb88R3ATJIaYrzwl"
+    },
+    {
+      "album": {
         "name": "Party Started EP",
         "url": "https://open.spotify.com/album/1qv2QeH9DOUCbGv8dwwlb1"
       },
@@ -7726,6 +7744,24 @@
       "duration_ms": 358077,
       "name": "Silverfisken",
       "url": "https://open.spotify.com/track/6xxkx6lbMujoHAgJdSiB26"
+    },
+    {
+      "album": {
+        "name": "Live From Sisyphos",
+        "url": "https://open.spotify.com/album/6ROa3rEcjAxuP2rZzKQopb"
+      },
+      "artists": [
+        {
+          "name": "Saytek",
+          "url": "https://open.spotify.com/artist/51c1s2fN5DVKxQJ0mMhSHD"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 408370,
+      "name": "Sisy Love - Live",
+      "url": "https://open.spotify.com/track/6rG6pSSV2BgS5NCBw6TUmP"
     },
     {
       "album": {

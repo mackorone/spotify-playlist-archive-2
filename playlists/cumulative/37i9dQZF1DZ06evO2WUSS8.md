@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-185 songs - 11 hr 52 min
+186 songs - 11 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -34,7 +34,8 @@
 | [Bahia](https://open.spotify.com/track/0FBELKNPRyQZ5XDG2V5vgI) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M) | [Black Ivory Soul](https://open.spotify.com/album/0emSHfQ64wlmh1ziOAw11K) | 3:32 | 2021-12-28 |  |
 | [Bala Bala](https://open.spotify.com/track/4fY90F0MrBT2EPXqYgfAMv) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M) | [Oyaya !](https://open.spotify.com/album/5RnEFNyd3XdDRWTJE2qiW8) | 3:42 | 2021-12-28 | 2024-11-03 |
 | [Bando \(feat\. Pharrell Williams & Quavo\)](https://open.spotify.com/track/2QfnsYXUpkiCNG56W2aW7I) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [HOPE!!](https://open.spotify.com/album/3x1Avu2Fct0HPWBpl0ob4b) | 3:17 | 2026-04-26 | 2026-08-30 |
-| [Bando \(feat\. Pharrell Williams & Quavo\) \- Orchestral](https://open.spotify.com/track/0lBoWB1rFFeN4NFnkR94sI) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [HOPE!!](https://open.spotify.com/album/17Grm8FoBWNyw4f9u2Ykec) | 3:19 | 2026-08-31 |  |
+| [Bando \(feat\. Pharrell Williams & Quavo\) \- Orchestral](https://open.spotify.com/track/0Guj5wggPGHersFOmbWPYH) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [HOPE!!](https://open.spotify.com/album/1ANlmz2IgU9ZlPbCy3tjze) | 3:19 | 2026-12-08 |  |
+| [Bando \(feat\. Pharrell Williams & Quavo\) \- Orchestral](https://open.spotify.com/track/0lBoWB1rFFeN4NFnkR94sI) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [HOPE!!](https://open.spotify.com/album/17Grm8FoBWNyw4f9u2Ykec) | 3:19 | 2026-08-31 | 2026-12-08 |
 | [Batonga](https://open.spotify.com/track/2U4kiDoSsCKBXHIWTZ8ugu) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M) | [Logozo](https://open.spotify.com/album/1zQ3u7t7FV8nQDg0LMN5pw) | 4:36 | 2021-12-28 |  |
 | [Batonga](https://open.spotify.com/track/6KhYXzR7FRt3UoVjC54fzh) | [Cumbiafrica](https://open.spotify.com/artist/72zmP13MQQhZHt4Kl0FOTs), [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M), [Alé Kumá](https://open.spotify.com/artist/5GcgHApquo93JDlpKJ5lu0) | [Batonga](https://open.spotify.com/album/0iXDBvcWsZaRPYHsFrlAfC) | 2:49 | 2026-06-14 | 2026-10-24 |
 | [Battu](https://open.spotify.com/track/7rCfUR12fVhth4IyT04Wuv) | [Angelique Kidjo](https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M) | [Care For Haiti](https://open.spotify.com/album/5o4KCZHnzOSH9CiNg4GUku) | 2:49 | 2021-12-28 | 2022-11-27 |

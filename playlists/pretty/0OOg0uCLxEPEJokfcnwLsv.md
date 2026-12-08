@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,520 likes - 84 songs - 4 hr 58 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,532 likes - 88 songs - 5 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -92,5 +92,9 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 82 | [Numb](https://open.spotify.com/track/7HqIvd6PvGOw7pl5JQzu6w) | [Lone Tree](https://open.spotify.com/artist/0VAj0iiD96mFA60tqZrtUU) | [Numb](https://open.spotify.com/album/3EsDA8iLpBu1NIUAYCGTRR) | 4:26 |
 | 83 | [Social Sedative](https://open.spotify.com/track/1PvqB5uLTFw9H9HQOdVuGZ) | [One Dimensional Creatures](https://open.spotify.com/artist/7o6WniivmQftDih58zgQ8o) | [Social Sedative](https://open.spotify.com/album/6MVZOefj4NB2t6sPjxvIl2) | 2:04 |
 | 84 | [Be Right Here](https://open.spotify.com/track/5bb4mLHW4JaJjLB7z9Pu38) | [Dave Christen](https://open.spotify.com/artist/3pLpSZzfhqSloT7Cidly8l) | [Be Right Here](https://open.spotify.com/album/5jjjFyrWKTaATTx3P4UtHs) | 4:09 |
+| 85 | [Father Time](https://open.spotify.com/track/6yG2tmhMQ1bUyPV55urRoq) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Father Time](https://open.spotify.com/album/1Pjg1qTNDTwtDUuSNNfraK) | 7:42 |
+| 86 | [Bad Omens](https://open.spotify.com/track/6avpcNvUmrYvdX0egVyjeU) | [The UNSOLVED](https://open.spotify.com/artist/2o8svnvt9r8DbgH2DHvtCO) | [Bad Omens](https://open.spotify.com/album/0uIbKWU808kXMrY9KJLRSD) | 3:53 |
+| 87 | [Wildfire](https://open.spotify.com/track/6b6zHUqfljsAoNdSwr4sIe) | [finding light](https://open.spotify.com/artist/6KC3fFczcODdiMKk0RzsFX) | [Wildfire](https://open.spotify.com/album/6Phdnlfh3jH3okO1HFRxdT) | 2:52 |
+| 88 | [Omitted from the Obituary](https://open.spotify.com/track/4xE4bKu27HwdG9Mk0Qfhi7) | [Richard Daub](https://open.spotify.com/artist/3blFR20whkRSrgXce4kemu) | [Richard Daub II](https://open.spotify.com/album/316gJgjIasKjY3HjGDgZ8I) | 5:27 |
 
-Snapshot ID: `AAAHd0z83ock0VL9hVtv9x1ZaHVJA2CH`
+Snapshot ID: `AAAHe+Sc78QzqIjhVe1QGH3Wpt4iP6vf`

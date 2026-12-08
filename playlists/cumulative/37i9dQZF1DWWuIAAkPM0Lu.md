@@ -2,7 +2,7 @@
 
 ### [New Music Friday Denmark](https://open.spotify.com/playlist/37i9dQZF1DWWuIAAkPM0Lu)
 
-> Endelig fredag, og endelig ny musik bl.a\. med Emil Kruse, ICEKIID & Cizzo og mange flere!!!
+> Endelig fredag, og endelig ny musik bl.a\. med Blaue Blume, ICEKIID & Cizzo og mange flere!!!
 
 13,232 songs - 28 day 17 hr 34 min
 
@@ -4374,7 +4374,7 @@
 | [GIMME MORE](https://open.spotify.com/track/3H5zeP0WbEuk77bUwcOqcZ) | [CA7RIEL & Paco Amoroso](https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX) | [GIMME MORE](https://open.spotify.com/album/79TfVmx8S2A6aDGRUYDjRk) | 3:04 | 2025-11-20 | 2025-11-28 |
 | [Gimme The Love](https://open.spotify.com/track/46IsWuEwNXTxa3zwRVbU9E) | [Armin van Buuren](https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5), [Seth Hills](https://open.spotify.com/artist/5nFt7a5Du2MkdAr1KniXh7), [Alessia Labate](https://open.spotify.com/artist/3znJOYi3CDM5ZQkbo6kmjd) | [Gimme The Love](https://open.spotify.com/album/7HZcbRZVXZQnatYKsbUN9L) | 3:02 | 2025-06-19 | 2025-06-27 |
 | [Gimmie A Light](https://open.spotify.com/track/0n4nfjCluBECewuD3Z4Agq) | [Ice Spice](https://open.spotify.com/artist/3LZZPxNDGDFVSIPqf4JuEf) | [Gimmie A Light](https://open.spotify.com/album/6mlqVMvvdPMNr0Ec6CJAV8) | 2:06 | 2024-05-09 | 2024-05-17 |
-| [Ginger](https://open.spotify.com/track/3Zcf08xO4duBIPUGygaw0S) | [Emil Kruse](https://open.spotify.com/artist/4WnhWF0prnUJ7sHHi5Aoun), [OK OK](https://open.spotify.com/artist/0h4efFgEzH6VH5DP5Yqtqt) | [Ginger](https://open.spotify.com/album/4FNCOZvUoeKeZdTPHdPXVa) | 2:22 | 2026-12-03 |  |
+| [Ginger](https://open.spotify.com/track/3Zcf08xO4duBIPUGygaw0S) | [Emil Kruse](https://open.spotify.com/artist/4WnhWF0prnUJ7sHHi5Aoun), [OK OK](https://open.spotify.com/artist/0h4efFgEzH6VH5DP5Yqtqt) | [Ginger](https://open.spotify.com/album/4FNCOZvUoeKeZdTPHdPXVa) | 2:22 | 2026-12-03 | 2026-12-08 |
 | [Ginger](https://open.spotify.com/track/4j7m2rt1NTlZGpdgzm7kCu) | [Sean Paul](https://open.spotify.com/artist/3Isy6kedDrgPYoTS1dazA9) | [Ginger](https://open.spotify.com/album/5KCMGGVIX1Vn8iuGaLd3Af) | 2:33 | 2025-07-03 | 2025-07-11 |
 | [Ginger \(Feel Good\)](https://open.spotify.com/track/0lDb4lRcpgiH698Y1tavNi) | [ATRIP](https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI) | [Ginger \(Feel Good\)](https://open.spotify.com/album/6qmw05iQrBvOnMMcWIDyjK) | 2:46 | 2024-06-20 | 2024-06-28 |
 | [Ginger Tea](https://open.spotify.com/track/4jBCtBR2iSffMZPh3Bdk2L) | [Emei](https://open.spotify.com/artist/7E2aQQjErJocovYFjYLzWU) | [Ginger Tea](https://open.spotify.com/album/3HD6dMq4zT1yMugmUNNZdN) | 2:37 | 2025-12-11 | 2025-12-19 |

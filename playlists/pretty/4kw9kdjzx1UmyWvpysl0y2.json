@@ -1,13 +1,29 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121855,
+  "num_followers": 121811,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV90Ir9LFux/44lpDI/zJ6U2nCXStV",
+  "snapshot_id": "AAAV+JpxPhQwGOXkjei4LtPPFg+tOeiy",
   "tracks": [
+    {
+      "added_at": "2026-12-07 14:53:49",
+      "album": {
+        "name": "The Launch",
+        "url": "https://open.spotify.com/album/568J5BZGZNjvNhTafqmrcf"
+      },
+      "artists": [
+        {
+          "name": "ASTRODA",
+          "url": "https://open.spotify.com/artist/1cbkcS6w0Gl9VwmZL0MqbM"
+        }
+      ],
+      "duration_ms": 157714,
+      "name": "The Launch",
+      "url": "https://open.spotify.com/track/4ik5fSSQonP552huf54kLC"
+    },
     {
       "added_at": "2026-12-05 00:09:37",
       "album": {

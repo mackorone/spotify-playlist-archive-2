@@ -1,13 +1,73 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1291,
+  "num_followers": 1290,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGWKT4ZkQqSnqJANhcTwa7Bp9IIuGc",
+  "snapshot_id": "AAAGWzpMPDwtdC5k9j9NTy5MCni1Di6J",
   "tracks": [
+    {
+      "added_at": "2026-12-07 12:15:28",
+      "album": {
+        "name": "Signals",
+        "url": "https://open.spotify.com/album/4ZvOHUK6wHjlkKcSRnTKS0"
+      },
+      "artists": [
+        {
+          "name": "Keep it Together",
+          "url": "https://open.spotify.com/artist/3ofzJ1WKyqzCkAQLC9SIA8"
+        }
+      ],
+      "duration_ms": 316000,
+      "name": "Outside in",
+      "url": "https://open.spotify.com/track/7DqOPF90kzKS5P2sxeOhQg"
+    },
+    {
+      "added_at": "2026-11-26 01:33:44",
+      "album": {
+        "name": "SCHOOLYARD UNDERDOG",
+        "url": "https://open.spotify.com/album/2mkocqj5zNy1BWQ2hm0JPA"
+      },
+      "artists": [
+        {
+          "name": "Fur:Trash",
+          "url": "https://open.spotify.com/artist/1jp7cmyHDn5nuP3MMSwm1m"
+        },
+        {
+          "name": "RavePuppy",
+          "url": "https://open.spotify.com/artist/6cPAGYmKP81QfU9CLPRHWJ"
+        }
+      ],
+      "duration_ms": 245629,
+      "name": "AWOO",
+      "url": "https://open.spotify.com/track/13iiAgKF6nW3IGH0HlhCE2"
+    },
+    {
+      "added_at": "2026-12-07 08:42:32",
+      "album": {
+        "name": "Furry Yuri Pirates From Outer Space",
+        "url": "https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd"
+      },
+      "artists": [
+        {
+          "name": "ivycomb",
+          "url": "https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo"
+        },
+        {
+          "name": "Stephanafro",
+          "url": "https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf"
+        },
+        {
+          "name": "OodleZz",
+          "url": "https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98"
+        }
+      ],
+      "duration_ms": 213694,
+      "name": "Furry Yuri Pirates From Outer Space",
+      "url": "https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm"
+    },
     {
       "added_at": "2026-03-05 04:42:47",
       "album": {
@@ -75,26 +135,6 @@
       "duration_ms": 126973,
       "name": "Play",
       "url": "https://open.spotify.com/track/55TXO58el98epYoNBXcydl"
-    },
-    {
-      "added_at": "2026-11-26 01:33:44",
-      "album": {
-        "name": "SCHOOLYARD UNDERDOG",
-        "url": "https://open.spotify.com/album/2mkocqj5zNy1BWQ2hm0JPA"
-      },
-      "artists": [
-        {
-          "name": "Fur:Trash",
-          "url": "https://open.spotify.com/artist/1jp7cmyHDn5nuP3MMSwm1m"
-        },
-        {
-          "name": "RavePuppy",
-          "url": "https://open.spotify.com/artist/6cPAGYmKP81QfU9CLPRHWJ"
-        }
-      ],
-      "duration_ms": 245629,
-      "name": "AWOO",
-      "url": "https://open.spotify.com/track/13iiAgKF6nW3IGH0HlhCE2"
     },
     {
       "added_at": "2026-11-25 06:21:44",

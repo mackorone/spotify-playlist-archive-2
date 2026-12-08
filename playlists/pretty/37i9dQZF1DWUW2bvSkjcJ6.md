@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Helene Fischer, Paula Hartmann, Sosa La M, Tokio Hotel, LACAZETTE, Luciano & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,449 likes - 72 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 939,994 likes - 72 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

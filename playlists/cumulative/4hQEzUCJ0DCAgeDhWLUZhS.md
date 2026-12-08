@@ -4,7 +4,7 @@
 
 > GUITARS\. BASS\. DRUMS\. That's all you need really\. Plugged In featured the latest and greatest rock, alternative, and metal coming out of Australia and around the world\. Cover: Green Day
 
-571 songs - 1 day 9 hr 19 min
+572 songs - 1 day 9 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -122,6 +122,7 @@
 | [Dinosaur](https://open.spotify.com/track/5oGACsJ9GXJlWVdyC7vvI0) | [Merpire](https://open.spotify.com/artist/4oTaPrNvNtZW1MwNmmhxuY) | [Dinosaur](https://open.spotify.com/album/6GbEynYvLcantK7mmVAynD) | 3:38 | 2021-03-16 | 2022-03-18 |
 | [Dissipate](https://open.spotify.com/track/6lGiMmgJjLXJumyEgzYl7r) | [Polaris](https://open.spotify.com/artist/0v2e0oznnTaIXKLGKHphfX) | [Fatalism](https://open.spotify.com/album/3fPv17mfPlCY901H71DGIW) | 4:23 | 2026-09-07 |  |
 | [Do U Connect?](https://open.spotify.com/track/74gGE4jJOIBdTZTDdn57KN) | [These New South Whales](https://open.spotify.com/artist/0srVTNI2U8J7vytCTprEk4) | [I Just Do What God Tells Me To Do](https://open.spotify.com/album/0op8vjTkaatdmpqIjm46Ix) | 2:27 | 2020-10-10\* | 2021-05-13 |
+| [Don't Change](https://open.spotify.com/track/2HFUwriy1D3DCU71uQFJVu) | [The Goo Goo Dolls](https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA) | [Borrowed](https://open.spotify.com/album/2KJIF2dSR2WmoNRQfkjLJI) | 3:38 | 2026-12-08 |  |
 | [Don't Get Me Wrong](https://open.spotify.com/track/386DEQx94L5LVXKw4HtSdN) | [Matchbox Twenty](https://open.spotify.com/artist/3Ngh2zDBRPEriyxQDAMKd1) | [Don't Get Me Wrong](https://open.spotify.com/album/4uPRhzjEpqcKAHCFMW3YSm) | 2:53 | 2023-05-05 | 2025-06-04 |
 | [Don't Let the Devil Take Another Day](https://open.spotify.com/track/50mvz2sHxx13JZ2qwy8W71) | [Stereophonics](https://open.spotify.com/artist/21UJ7PRWb3Etgsu99f8yo8) | [Kind \(Deluxe\)](https://open.spotify.com/album/5eKfSbsVTRHvUI7r7DdyYR) | 3:04 | 2020-10-10\* | 2021-02-25 |
 | [Don't Let The Light Go Out](https://open.spotify.com/track/2Tg7Tc4H50u11aDpmSRQTB) | [Panic! At The Disco](https://open.spotify.com/artist/20JZFwl6HVl6yg8a4H3ZqK) | [Viva Las Vengeance](https://open.spotify.com/album/25DhBz5cckEAFcivcSzSTo) | 3:49 | 2022-08-19 | 2025-06-04 |

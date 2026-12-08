@@ -1,6 +1,6 @@
 {
   "description": "Os hits e novidades de artistas LGBTQIAPN+ est\u00e3o aqui. Foto: Katy da Voz e As Abusadas",
-  "num_followers": 247211,
+  "num_followers": 247182,
   "original_name": "GLOW Brasil",
   "owner": {
     "name": "Spotify",
@@ -427,6 +427,34 @@
     {
       "added_at": "2026-12-04 03:00:26",
       "album": {
+        "name": "FRITA",
+        "url": "https://open.spotify.com/album/475viyFTeBgpITohrRcMh8"
+      },
+      "artists": [
+        {
+          "name": "Lexa",
+          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
+        },
+        {
+          "name": "Erika Hilton",
+          "url": "https://open.spotify.com/artist/7FkyoGkcQriZBnMezsT2W0"
+        },
+        {
+          "name": "Puterrier",
+          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
+        },
+        {
+          "name": "Katy da Voz e as abusadas",
+          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
+        }
+      ],
+      "duration_ms": 130000,
+      "name": "FRITA",
+      "url": "https://open.spotify.com/track/6Wo9UWpmJXwH1MjVAjIE7J"
+    },
+    {
+      "added_at": "2026-12-04 03:00:26",
+      "album": {
         "name": "BASEADO EM FATOS REAIS (deluxe)",
         "url": "https://open.spotify.com/album/1VNgTtRJ1zbNbBCc9mmTr1"
       },
@@ -463,34 +491,6 @@
       "duration_ms": 161072,
       "name": "O MUNDO \u00c9 DETALHE PRA N\u00d3S",
       "url": "https://open.spotify.com/track/0BUdmQFbk14Cvuduk29UGS"
-    },
-    {
-      "added_at": "2026-12-04 03:00:26",
-      "album": {
-        "name": "FRITA",
-        "url": "https://open.spotify.com/album/475viyFTeBgpITohrRcMh8"
-      },
-      "artists": [
-        {
-          "name": "Lexa",
-          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
-        },
-        {
-          "name": "Erika Hilton",
-          "url": "https://open.spotify.com/artist/7FkyoGkcQriZBnMezsT2W0"
-        },
-        {
-          "name": "Puterrier",
-          "url": "https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB"
-        },
-        {
-          "name": "Katy da Voz e as abusadas",
-          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
-        }
-      ],
-      "duration_ms": 130000,
-      "name": "FRITA",
-      "url": "https://open.spotify.com/track/6Wo9UWpmJXwH1MjVAjIE7J"
     },
     {
       "added_at": "2026-12-04 03:00:26",
@@ -923,26 +923,6 @@
     {
       "added_at": "2026-12-04 03:00:26",
       "album": {
-        "name": "Tamborim",
-        "url": "https://open.spotify.com/album/2FNuxRIspVSmquBNFR1x51"
-      },
-      "artists": [
-        {
-          "name": "Aretuza Lovi",
-          "url": "https://open.spotify.com/artist/3cKD8x85OnB9pu8T8k5GYe"
-        },
-        {
-          "name": "Lexa",
-          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
-        }
-      ],
-      "duration_ms": 165568,
-      "name": "Tamborim",
-      "url": "https://open.spotify.com/track/0331uqlvE3OmOHsSGkrGbB"
-    },
-    {
-      "added_at": "2026-12-04 03:00:26",
-      "album": {
         "name": "Deusimar",
         "url": "https://open.spotify.com/album/1uI5zgguHsXVl74QBuIrfp"
       },
@@ -959,6 +939,26 @@
       "duration_ms": 171685,
       "name": "piseiro dos abandonados",
       "url": "https://open.spotify.com/track/4PT3pmcVqgQvKZBUABV4d3"
+    },
+    {
+      "added_at": "2026-12-04 03:00:26",
+      "album": {
+        "name": "Tamborim",
+        "url": "https://open.spotify.com/album/2FNuxRIspVSmquBNFR1x51"
+      },
+      "artists": [
+        {
+          "name": "Aretuza Lovi",
+          "url": "https://open.spotify.com/artist/3cKD8x85OnB9pu8T8k5GYe"
+        },
+        {
+          "name": "Lexa",
+          "url": "https://open.spotify.com/artist/0jTDeBJQr3unrK29LklnAv"
+        }
+      ],
+      "duration_ms": 165568,
+      "name": "Tamborim",
+      "url": "https://open.spotify.com/track/0331uqlvE3OmOHsSGkrGbB"
     },
     {
       "added_at": "2026-12-04 03:00:26",
@@ -1071,26 +1071,6 @@
     {
       "added_at": "2026-12-04 03:00:26",
       "album": {
-        "name": "Tar\u00f4",
-        "url": "https://open.spotify.com/album/1CTPrzBcyeuiZjzvG6NCBD"
-      },
-      "artists": [
-        {
-          "name": "Aretuza Lovi",
-          "url": "https://open.spotify.com/artist/3cKD8x85OnB9pu8T8k5GYe"
-        },
-        {
-          "name": "Linn da Quebrada",
-          "url": "https://open.spotify.com/artist/5gGBopc7iw8yLqwxfPIv3t"
-        }
-      ],
-      "duration_ms": 200345,
-      "name": "Tar\u00f4",
-      "url": "https://open.spotify.com/track/5YRD5hiYRWt95shTotBH3d"
-    },
-    {
-      "added_at": "2026-12-04 03:00:26",
-      "album": {
         "name": "NUVEM NEGRA",
         "url": "https://open.spotify.com/album/3YDo7S41KnAWlYShIx45ed"
       },
@@ -1107,6 +1087,26 @@
       "duration_ms": 294570,
       "name": "NUVEM NEGRA",
       "url": "https://open.spotify.com/track/22fY4kcRsCWHEpSwVTeQm1"
+    },
+    {
+      "added_at": "2026-12-04 03:00:26",
+      "album": {
+        "name": "Tar\u00f4",
+        "url": "https://open.spotify.com/album/1CTPrzBcyeuiZjzvG6NCBD"
+      },
+      "artists": [
+        {
+          "name": "Aretuza Lovi",
+          "url": "https://open.spotify.com/artist/3cKD8x85OnB9pu8T8k5GYe"
+        },
+        {
+          "name": "Linn da Quebrada",
+          "url": "https://open.spotify.com/artist/5gGBopc7iw8yLqwxfPIv3t"
+        }
+      ],
+      "duration_ms": 200345,
+      "name": "Tar\u00f4",
+      "url": "https://open.spotify.com/track/5YRD5hiYRWt95shTotBH3d"
     },
     {
       "added_at": "2026-12-04 03:00:26",

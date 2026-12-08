@@ -3319,6 +3319,28 @@
     },
     {
       "album": {
+        "name": "Janavi",
+        "url": "https://open.spotify.com/album/1Yzjdyv8WQKvyYptco1YtV"
+      },
+      "artists": [
+        {
+          "name": "ofRO",
+          "url": "https://open.spotify.com/artist/3sZ8UlybnehTap4i1B3Wts"
+        },
+        {
+          "name": "Aydin Flow",
+          "url": "https://open.spotify.com/artist/2a2EXoN5C1rWSlJuC8hKm2"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "Janavi",
+      "url": "https://open.spotify.com/track/5lQC8MaGziroS8T3CK2zHg"
+    },
+    {
+      "album": {
         "name": "Jilla (Original Music Picture Soundtrack)",
         "url": "https://open.spotify.com/album/3D6qVncbJK9etDCBZs1lx6"
       },
@@ -9620,6 +9642,28 @@
       "duration_ms": 202034,
       "name": "Viral Virumaandi - From \"Thee Kural - Episode 2\"",
       "url": "https://open.spotify.com/track/1hmL2YrLUmgzRXmU6UO2Gu"
+    },
+    {
+      "album": {
+        "name": "Virundhu",
+        "url": "https://open.spotify.com/album/72kO0kmkM4GlYQ0n52QbnA"
+      },
+      "artists": [
+        {
+          "name": "Sunil Jacksz",
+          "url": "https://open.spotify.com/artist/5nx79ILI7Kv5NnqXUvuKM5"
+        },
+        {
+          "name": "Silvan",
+          "url": "https://open.spotify.com/artist/7uSsNLC3lGZtL4mhFEPUgw"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198545,
+      "name": "Virundhu",
+      "url": "https://open.spotify.com/track/1bsHeEKcHTptPpjIspIFZr"
     },
     {
       "album": {

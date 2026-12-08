@@ -4,7 +4,7 @@
 
 > Best of Tamil Hip\-Hop!<br/>Cover : Hiphop Tamizha
 
-422 songs - 21 hr 45 min
+424 songs - 21 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -149,6 +149,7 @@
 | [Iyayo](https://open.spotify.com/track/1xErJrl1bRvsm4E8TZCL7b) | [Pitako](https://open.spotify.com/artist/2882PEr9t0Cy1ae3L0RdwI), [Aydin Flow](https://open.spotify.com/artist/2a2EXoN5C1rWSlJuC8hKm2) | [Iyayo](https://open.spotify.com/album/6o6KM3MqkhEUyHipha6x90) | 2:29 | 2025-12-12 | 2026-09-03 |
 | [JALSA](https://open.spotify.com/track/6U9u32BeswErszKG7mBOAj) | [Yung Raja](https://open.spotify.com/artist/2HXfSr5CfTPZbcqS2gyGYm), [Killa K](https://open.spotify.com/artist/5azgDfqhzt3EezfJ36gDIf) | [JALSA](https://open.spotify.com/album/4dKVRp7yPmLsbQQwT1upW7) | 2:17 | 2026-09-15 |  |
 | [Janaki](https://open.spotify.com/track/3w4JA1boYvTbVwuR4Te65o) | [Dosa Kallu](https://open.spotify.com/artist/0UV8GmHrMz7yAWyjsgYMBo), [Kharesma Ravichandran](https://open.spotify.com/artist/6XaNXEfQxuGqvzcHEwX6Qw), [Sathyaprakash](https://open.spotify.com/artist/4sdcjfLzvLC1IUYFwCAWHn) | [I\-popstar Tamil \| Ep 10](https://open.spotify.com/album/7lLPmCYhvJymJ0t01Xm3J0) | 3:23 | 2026-08-17 |  |
+| [Janavi](https://open.spotify.com/track/5lQC8MaGziroS8T3CK2zHg) | [ofRO](https://open.spotify.com/artist/3sZ8UlybnehTap4i1B3Wts), [Aydin Flow](https://open.spotify.com/artist/2a2EXoN5C1rWSlJuC8hKm2) | [Janavi](https://open.spotify.com/album/1Yzjdyv8WQKvyYptco1YtV) | 2:24 | 2026-12-08 |  |
 | [Jilla Theme](https://open.spotify.com/track/2ev3UOM2TLhquAupkuTd6v) | [Santhosh Hariharan](https://open.spotify.com/artist/4nWXekqN93Tx8hJUJwR66n), [Deepak Blue](https://open.spotify.com/artist/5iFKS1bnBNFWBAmd7mi0vf), [Anand](https://open.spotify.com/artist/53kVUvxYgxcYwhbUjqm9X6), [Shenbagaraj](https://open.spotify.com/artist/4sOq2wyRjNnnYNhpM24NdI) | [Jilla \(Original Music Picture Soundtrack\)](https://open.spotify.com/album/3D6qVncbJK9etDCBZs1lx6) | 3:04 | 2022-02-08 | 2023-05-13 |
 | [JOKER](https://open.spotify.com/track/61KZDKA4pZrfndd7yCp9jA) | [Supreme VSR](https://open.spotify.com/artist/34gstkU3R8HTWFuorrQaE0), [Prasanth R Fast](https://open.spotify.com/artist/6T2wTCoZoggxwKmKT4Nban) | [JOKER](https://open.spotify.com/album/0YnBFeDPH8XUvlYAgrnah6) | 2:27 | 2026-01-16 | 2026-05-06 |
 | [JOLLY](https://open.spotify.com/track/1mFyUXPVmSjw8ZoD8C67ht) | [Killa K](https://open.spotify.com/artist/5azgDfqhzt3EezfJ36gDIf), [Parimal Shais](https://open.spotify.com/artist/2epRpDIZDqjmxSyysULdTQ) | [JOLLY](https://open.spotify.com/album/1kTUJ1pfc7XFa5zsEqk056) | 2:15 | 2024-12-29 | 2025-12-13 |
@@ -415,6 +416,7 @@
 | [Vibe](https://open.spotify.com/track/6XTGnaDPuWsHeQ2vVe69vk) | [Paal Dabba](https://open.spotify.com/artist/0cQJg3qKYiogK9Qj1H0Qpx), [Sickflip](https://open.spotify.com/artist/4a5cFa2gISG9QtjELLgYcZ) | [Vibe](https://open.spotify.com/album/4LajkVNcLNkyN4BfAsQNyE) | 1:59 | 2025-03-17 | 2026-03-20 |
 | [Vinayagane](https://open.spotify.com/track/6wmdzlkYB7gJHTI2GGvYBj) | [Iykki Berry](https://open.spotify.com/artist/0I0EZKnUpimGfzPY17L1yD), [Dev Major](https://open.spotify.com/artist/4Iwi2N3FmmKmxAuGlD3AQv), [Sirkazhi Govindarajan](https://open.spotify.com/artist/0POTtVVziAK15RvxYMP3H1) | [Vinayagane](https://open.spotify.com/album/0t5Kd5beolLS0GtKHLcIu7) | 1:15 | 2024-12-29 | 2025-01-28 |
 | [Viral Virumaandi \- From "Thee Kural \- Episode 2"](https://open.spotify.com/track/1hmL2YrLUmgzRXmU6UO2Gu) | [Laxxi](https://open.spotify.com/artist/4kCsvYAKq9XmAMvYR3WtUL), [Aj Vozy](https://open.spotify.com/artist/0xrfm1dvYqNva7MliM4EW1) | [Thee Kural \- Episode 2](https://open.spotify.com/album/6H3jy13KwOHLvc6Lf6DRJk) | 3:22 | 2026-11-19 |  |
+| [Virundhu](https://open.spotify.com/track/1bsHeEKcHTptPpjIspIFZr) | [Sunil Jacksz](https://open.spotify.com/artist/5nx79ILI7Kv5NnqXUvuKM5), [Silvan](https://open.spotify.com/artist/7uSsNLC3lGZtL4mhFEPUgw) | [Virundhu](https://open.spotify.com/album/72kO0kmkM4GlYQ0n52QbnA) | 3:18 | 2026-12-08 |  |
 | [Viyugam](https://open.spotify.com/track/2Ps6Zt8739dZimrJvzbxZt) | [Govind Vasantha](https://open.spotify.com/artist/5AWtJTaoFmLLrPwDR5dLPB), [Asal Kolaar](https://open.spotify.com/artist/4b1WCDqAVVgxK7KozLkOqc) | [Fight Club \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4lBvBSjtIVeGFkRqDdhTTV) | 2:52 | 2023-12-13 | 2024-09-24 |
 | [Volume Vachi Kelu](https://open.spotify.com/track/5sjawV7i11W86TgV6kbQvq) | [Zy Scenez](https://open.spotify.com/artist/6Dv2e5rJCOuKLZ606S24ik) | [Volume Vachi Kelu](https://open.spotify.com/album/07hP2XYvgsqzFGm5Mczwqc) | 3:57 | 2025-01-06 | 2025-06-05 |
 | [Wait Panren](https://open.spotify.com/track/4Jb0xRyH0mZnJ4KN8f4vUe) | [Toxix](https://open.spotify.com/artist/48eQxSyasoz7mCdKE1POkp), [Musician Thiru](https://open.spotify.com/artist/5g3SPYvwCmJjPyl99fdRcH) | [Wait Panren](https://open.spotify.com/album/6T9NMk3TnH5imwwVvlqOzj) | 2:53 | 2026-03-19 | 2026-04-11 |

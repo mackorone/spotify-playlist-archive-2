@@ -1,6 +1,6 @@
 {
   "description": "Turn up the volume for some filthy bassline! ",
-  "num_followers": 289038,
+  "num_followers": 289064,
   "original_name": "Bassline Bangers",
   "owner": {
     "name": "Spotify",
@@ -607,26 +607,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "Combat (feat. Gardna)",
-        "url": "https://open.spotify.com/album/1JhrnCt2mtkLDx6V7RU2tG"
-      },
-      "artists": [
-        {
-          "name": "Declan Knapp",
-          "url": "https://open.spotify.com/artist/1dvBU2hQV77ywL1HTIA0O4"
-        },
-        {
-          "name": "Gardna",
-          "url": "https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U"
-        }
-      ],
-      "duration_ms": 147000,
-      "name": "Combat (feat. Gardna)",
-      "url": "https://open.spotify.com/track/6skKv1NTay0aBQhfLX5dP1"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "If You Let Me (Denon Reed Remix)",
         "url": "https://open.spotify.com/album/1Ngm0SCK04iTjyHSRnKF00"
       },
@@ -647,6 +627,26 @@
       "duration_ms": 160116,
       "name": "If You Let Me - Denon Reed Remix",
       "url": "https://open.spotify.com/track/5rkAi06XtpP0hCvWjhHiSU"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "Combat (feat. Gardna)",
+        "url": "https://open.spotify.com/album/1JhrnCt2mtkLDx6V7RU2tG"
+      },
+      "artists": [
+        {
+          "name": "Declan Knapp",
+          "url": "https://open.spotify.com/artist/1dvBU2hQV77ywL1HTIA0O4"
+        },
+        {
+          "name": "Gardna",
+          "url": "https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U"
+        }
+      ],
+      "duration_ms": 147000,
+      "name": "Combat (feat. Gardna)",
+      "url": "https://open.spotify.com/track/6skKv1NTay0aBQhfLX5dP1"
     },
     {
       "added_at": "2026-11-05 13:22:27",
@@ -911,26 +911,6 @@
     {
       "added_at": "2026-11-05 13:22:27",
       "album": {
-        "name": "the_1",
-        "url": "https://open.spotify.com/album/2dBiSTOvZ6Q0r3owadT63F"
-      },
-      "artists": [
-        {
-          "name": "Nori",
-          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
-        },
-        {
-          "name": "TS7",
-          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
-        }
-      ],
-      "duration_ms": 141437,
-      "name": "the_1",
-      "url": "https://open.spotify.com/track/2kdUxRznNPG1G0PdyvA8aE"
-    },
-    {
-      "added_at": "2026-11-05 13:22:27",
-      "album": {
         "name": "Lovesick",
         "url": "https://open.spotify.com/album/6714860pGAmNimPSUT0GWN"
       },
@@ -947,6 +927,26 @@
       "duration_ms": 275962,
       "name": "Lovesick",
       "url": "https://open.spotify.com/track/2f0bZbD4u8HX3Kn7PjKi6C"
+    },
+    {
+      "added_at": "2026-11-05 13:22:27",
+      "album": {
+        "name": "the_1",
+        "url": "https://open.spotify.com/album/2dBiSTOvZ6Q0r3owadT63F"
+      },
+      "artists": [
+        {
+          "name": "Nori",
+          "url": "https://open.spotify.com/artist/7slFzVc5aRrBk0U69aQiXJ"
+        },
+        {
+          "name": "TS7",
+          "url": "https://open.spotify.com/artist/4EV6hgVc6KD0SFOIJJLFki"
+        }
+      ],
+      "duration_ms": 141437,
+      "name": "the_1",
+      "url": "https://open.spotify.com/track/2kdUxRznNPG1G0PdyvA8aE"
     },
     {
       "added_at": "2026-11-05 13:22:27",

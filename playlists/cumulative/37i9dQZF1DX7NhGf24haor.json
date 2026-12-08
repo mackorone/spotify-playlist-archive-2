@@ -3031,6 +3031,24 @@
     },
     {
       "album": {
+        "name": "Back To The Moment",
+        "url": "https://open.spotify.com/album/7qVTqVdpQsIFLTzd9Farbv"
+      },
+      "artists": [
+        {
+          "name": "Sub Zero Project",
+          "url": "https://open.spotify.com/artist/4f0OXMMSxr0r8Ztx6CdpAl"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189594,
+      "name": "Back To The Moment",
+      "url": "https://open.spotify.com/track/2kJeS5wSdrpKNcv7WdWJ2G"
+    },
+    {
+      "album": {
         "name": "BACK2BACK2BASICS",
         "url": "https://open.spotify.com/album/79mElnaA0UEMaWQaFSB1Z7"
       },
@@ -3244,7 +3262,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 171000,
       "name": "Bankje In Hel",
       "url": "https://open.spotify.com/track/72EI351AqTCy1t0ax9HT1g"
@@ -13662,7 +13680,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 165000,
       "name": "FCK CRITICS",
       "url": "https://open.spotify.com/track/3PR6RhAYORq1c7GdQVRgq5"
@@ -14982,6 +15000,32 @@
       "duration_ms": 171000,
       "name": "Follow The Smoke",
       "url": "https://open.spotify.com/track/0BPsZWMQOaZq5gjnxSYy8E"
+    },
+    {
+      "album": {
+        "name": "Follow Your Heart",
+        "url": "https://open.spotify.com/album/4j3vimxJRSEHnsL2ceData"
+      },
+      "artists": [
+        {
+          "name": "JNW",
+          "url": "https://open.spotify.com/artist/1bwj23CDkqTJNSOhiOG5sz"
+        },
+        {
+          "name": "ThealeMW",
+          "url": "https://open.spotify.com/artist/5PiJKIlMDP8BT3KfUAFIal"
+        },
+        {
+          "name": "Dirty Workz",
+          "url": "https://open.spotify.com/artist/02oW60rlHXuLMBiODd6nob"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177000,
+      "name": "Follow Your Heart",
+      "url": "https://open.spotify.com/track/3BR5LJ628zU0iCY2SwBGQ6"
     },
     {
       "album": {
@@ -16336,7 +16380,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 183000,
       "name": "GIVE IT TO ME",
       "url": "https://open.spotify.com/track/6u6Ec5hxUrUSjMpLxDcZs7"
@@ -16655,6 +16699,24 @@
     },
     {
       "album": {
+        "name": "Gold",
+        "url": "https://open.spotify.com/album/3ssVPKWZf5JgDaX9ldw9AC"
+      },
+      "artists": [
+        {
+          "name": "Heezixs",
+          "url": "https://open.spotify.com/artist/21rf345nqP9KVDWanOLVN8"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178503,
+      "name": "Gold",
+      "url": "https://open.spotify.com/track/7jpnGi3i7bPpx55Uy3vk3V"
+    },
+    {
+      "album": {
         "name": "Golden Age",
         "url": "https://open.spotify.com/album/3TFcZ8byfi8TgQKUM1Zx5z"
       },
@@ -16874,6 +16936,24 @@
       "duration_ms": 150375,
       "name": "Gravity",
       "url": "https://open.spotify.com/track/3MIcVhuzsL3jIuHbxDZFiv"
+    },
+    {
+      "album": {
+        "name": "Colourless Oppression",
+        "url": "https://open.spotify.com/album/7ymgj6ARXTOHZsUTg5PYGx"
+      },
+      "artists": [
+        {
+          "name": "Exoform",
+          "url": "https://open.spotify.com/artist/3sU17CPlVZZ4ImHsRAq7gM"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176226,
+      "name": "Gravity",
+      "url": "https://open.spotify.com/track/1Gq4QcoBUt3Fmsr4jbgRkC"
     },
     {
       "album": {
@@ -17960,6 +18040,28 @@
       "duration_ms": 164129,
       "name": "Hellfire",
       "url": "https://open.spotify.com/track/6AYH1SJfRCKCj0zEXuHwzZ"
+    },
+    {
+      "album": {
+        "name": "HELLO",
+        "url": "https://open.spotify.com/album/4Uw86snOY90iSksj0DUY9u"
+      },
+      "artists": [
+        {
+          "name": "Rooler",
+          "url": "https://open.spotify.com/artist/2lpFs8QJyIeVDb2Sq4vZYi"
+        },
+        {
+          "name": "Levenkhan",
+          "url": "https://open.spotify.com/artist/0ceEjm8IKMdK5BjMmnGMrd"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154373,
+      "name": "HELLO",
+      "url": "https://open.spotify.com/track/7fYfriKsXgdMfJSdw4mp1L"
     },
     {
       "album": {
@@ -20521,6 +20623,24 @@
     },
     {
       "album": {
+        "name": "In The Deep",
+        "url": "https://open.spotify.com/album/6SA0kRSNruIXZwtzKONqiz"
+      },
+      "artists": [
+        {
+          "name": "KELTEK",
+          "url": "https://open.spotify.com/artist/1Od0hPnXSqA9pipLqNXJ7e"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201677,
+      "name": "In The Deep",
+      "url": "https://open.spotify.com/track/1dIQvWUX9IoVLsozn0h3uV"
+    },
+    {
+      "album": {
         "name": "In The End",
         "url": "https://open.spotify.com/album/2vpEuEIiFwLLsU4lhg7l7q"
       },
@@ -21688,7 +21808,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 112875,
       "name": "Just The Way You Are",
       "url": "https://open.spotify.com/track/6Q40wOVD1CN9th89QbXGOJ"
@@ -22210,7 +22330,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 140078,
       "name": "Kick Obsession",
       "url": "https://open.spotify.com/track/1bxa5lPwLwrzuI6h5StLuC"
@@ -23038,6 +23158,28 @@
       "duration_ms": 188885,
       "name": "LASER",
       "url": "https://open.spotify.com/track/6DjCL0BcCrOWGh2538hhVg"
+    },
+    {
+      "album": {
+        "name": "Last December",
+        "url": "https://open.spotify.com/album/6Fon58sCLAbpaOk8TELlUr"
+      },
+      "artists": [
+        {
+          "name": "Phuture Noize",
+          "url": "https://open.spotify.com/artist/7AGSJihqYPhYy5QzMcwcQT"
+        },
+        {
+          "name": "B-Front",
+          "url": "https://open.spotify.com/artist/6Xhhpra0X0hpvC3yZaQ0Du"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169953,
+      "name": "Last December",
+      "url": "https://open.spotify.com/track/51U8UZx9Ccr8449uS2dc1t"
     },
     {
       "album": {
@@ -24951,6 +25093,46 @@
     },
     {
       "album": {
+        "name": "Losing Gravity",
+        "url": "https://open.spotify.com/album/0XwdpyzbH6gNP68FbT4Pc7"
+      },
+      "artists": [
+        {
+          "name": "Da Tweekaz",
+          "url": "https://open.spotify.com/artist/6UOk7DmvqlzWmo6gjhZvn6"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168162,
+      "name": "Losing Gravity",
+      "url": "https://open.spotify.com/track/4jvZE2dwWEfkDxvxsYSIdH"
+    },
+    {
+      "album": {
+        "name": "Losing Myself",
+        "url": "https://open.spotify.com/album/4bWbgIweO2buadbIjE1mnJ"
+      },
+      "artists": [
+        {
+          "name": "Showtek",
+          "url": "https://open.spotify.com/artist/3gk0OYeLFWYupGFRHqLSR7"
+        },
+        {
+          "name": "Darren Styles",
+          "url": "https://open.spotify.com/artist/2gZzTzeACSwFqkMroVxmnm"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146909,
+      "name": "Losing Myself",
+      "url": "https://open.spotify.com/track/0KyGCFStLzQhYd6TBLKt0e"
+    },
+    {
+      "album": {
         "name": "Lost",
         "url": "https://open.spotify.com/album/0OrKldkjBOT6peYLXOZ6LM"
       },
@@ -26624,6 +26806,28 @@
       "duration_ms": 186000,
       "name": "Midnight Sky",
       "url": "https://open.spotify.com/track/5U6kvusHy09r39OR3DIaoF"
+    },
+    {
+      "album": {
+        "name": "Milano",
+        "url": "https://open.spotify.com/album/5QOZniDI91kfekZUZDxbAi"
+      },
+      "artists": [
+        {
+          "name": "Devin Wild",
+          "url": "https://open.spotify.com/artist/4ksdbwHbqSmv7sWP3W6L21"
+        },
+        {
+          "name": "The Purge",
+          "url": "https://open.spotify.com/artist/4CyjDlfEi7Sb4NLgWP0x3w"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222937,
+      "name": "Milano",
+      "url": "https://open.spotify.com/track/5zXJ0W534E969nKPaiKOhW"
     },
     {
       "album": {
@@ -29518,7 +29722,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 182709,
       "name": "Now Or Never",
       "url": "https://open.spotify.com/track/2aWpKdgj9Tx7kC8A9NaBR1"
@@ -31562,7 +31766,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 146400,
       "name": "Parallel Dreams",
       "url": "https://open.spotify.com/track/1082Sz2CeT9OcDwToEUUpx"
@@ -31606,7 +31810,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 150193,
       "name": "Paralyzed",
       "url": "https://open.spotify.com/track/12RzhjUW9hTXGhsIFzbjYY"
@@ -36220,7 +36424,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 163354,
       "name": "Running Running Running",
       "url": "https://open.spotify.com/track/7yY07b4PasU4BCYCRTdk0f"
@@ -37330,7 +37534,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 134277,
       "name": "Showdown",
       "url": "https://open.spotify.com/track/6Vi8Yf3VvyWzN2BqQItKkD"
@@ -40294,7 +40498,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 134000,
       "name": "Tainted Love",
       "url": "https://open.spotify.com/track/4Tz0wC60raMVAbRpXVByvA"
@@ -40514,7 +40718,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 191250,
       "name": "Take My Hand (We're Gonna Fly)",
       "url": "https://open.spotify.com/track/25NhDNCSHMdyPltJfXSFq5"
@@ -45005,6 +45209,28 @@
     },
     {
       "album": {
+        "name": "Twisted Dreams",
+        "url": "https://open.spotify.com/album/0QadKCQwDN8pSptGL75eLd"
+      },
+      "artists": [
+        {
+          "name": "E-Force",
+          "url": "https://open.spotify.com/artist/77faXTf6wXs3L2CVol0c8C"
+        },
+        {
+          "name": "Fatal",
+          "url": "https://open.spotify.com/artist/72O0p01zj5PHBGJjDnb1Bi"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223503,
+      "name": "Twisted Dreams",
+      "url": "https://open.spotify.com/track/3frY3NTvSp805CmD6r5wXz"
+    },
+    {
+      "album": {
         "name": "Two of Us",
         "url": "https://open.spotify.com/album/0QQSbg8tyNaIAPkJ61qbf1"
       },
@@ -46560,6 +46786,28 @@
       "duration_ms": 171937,
       "name": "Wanna Feel It",
       "url": "https://open.spotify.com/track/1tPy2Z0JiFATISXjU5xK8T"
+    },
+    {
+      "album": {
+        "name": "THE LAST LIVE EP",
+        "url": "https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m"
+      },
+      "artists": [
+        {
+          "name": "Revelation",
+          "url": "https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw"
+        },
+        {
+          "name": "Invector",
+          "url": "https://open.spotify.com/artist/6dzkjHwlCSs5uy93DoiZ1s"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 85527,
+      "name": "WANNA KNOW 3.0",
+      "url": "https://open.spotify.com/track/7dwMfjbj0fFSRkk7W0syYG"
     },
     {
       "album": {

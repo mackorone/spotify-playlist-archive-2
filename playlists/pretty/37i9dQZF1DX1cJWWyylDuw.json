@@ -1,6 +1,6 @@
 {
   "description": "A mix of the best modern Deathcore tracks. Cover: Rev3rent",
-  "num_followers": 318618,
+  "num_followers": 318783,
   "original_name": "Deathcore",
   "owner": {
     "name": "Spotify",
@@ -503,6 +503,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "Hell Is Right In Front of Us",
+        "url": "https://open.spotify.com/album/724LcAbzW1bzqns2jCa3oF"
+      },
+      "artists": [
+        {
+          "name": "Immortal Disfigurement",
+          "url": "https://open.spotify.com/artist/7qkUuynmt0X6RkPgvF5ttK"
+        }
+      ],
+      "duration_ms": 345653,
+      "name": "Hellhole",
+      "url": "https://open.spotify.com/track/2dmULWjQIYucUxoRaILKQE"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Talk",
         "url": "https://open.spotify.com/album/5qmU7eJyoveXFgvE4xyy27"
       },
@@ -519,22 +535,6 @@
       "duration_ms": 184477,
       "name": "Talk",
       "url": "https://open.spotify.com/track/41Xb3pnU2AiIcWKwdsDOIt"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Hell Is Right In Front of Us",
-        "url": "https://open.spotify.com/album/724LcAbzW1bzqns2jCa3oF"
-      },
-      "artists": [
-        {
-          "name": "Immortal Disfigurement",
-          "url": "https://open.spotify.com/artist/7qkUuynmt0X6RkPgvF5ttK"
-        }
-      ],
-      "duration_ms": 345653,
-      "name": "Hellhole",
-      "url": "https://open.spotify.com/track/2dmULWjQIYucUxoRaILKQE"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -655,6 +655,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "Purge",
+        "url": "https://open.spotify.com/album/7o1VvlYeqiBiSQUZNXQHbF"
+      },
+      "artists": [
+        {
+          "name": "Brand of Sacrifice",
+          "url": "https://open.spotify.com/artist/4d6Rawrese4OLF1zZCztod"
+        }
+      ],
+      "duration_ms": 282909,
+      "name": "Purge",
+      "url": "https://open.spotify.com/track/4O0qk2XaOAKVjLnKnEQ0RW"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "The Shallow Gaze",
         "url": "https://open.spotify.com/album/2wDbfirdkiRo83p1MOyAeR"
       },
@@ -671,22 +687,6 @@
       "duration_ms": 195592,
       "name": "The Shallow Gaze (feat. Darius Tehrani)",
       "url": "https://open.spotify.com/track/4hg9tM0rSY7GROwukZdLgG"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Purge",
-        "url": "https://open.spotify.com/album/7o1VvlYeqiBiSQUZNXQHbF"
-      },
-      "artists": [
-        {
-          "name": "Brand of Sacrifice",
-          "url": "https://open.spotify.com/artist/4d6Rawrese4OLF1zZCztod"
-        }
-      ],
-      "duration_ms": 282909,
-      "name": "Purge",
-      "url": "https://open.spotify.com/track/4O0qk2XaOAKVjLnKnEQ0RW"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Hades",
-        "url": "https://open.spotify.com/album/7C5RDFQ6hRYl9hhoNJ5A7a"
-      },
-      "artists": [
-        {
-          "name": "Sun Eater",
-          "url": "https://open.spotify.com/artist/4gTpdTrY1wigOF2NvK409M"
-        }
-      ],
-      "duration_ms": 213000,
-      "name": "Hades",
-      "url": "https://open.spotify.com/track/72tsE9vOqdHaFnJRL17k2u"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "I'll Find the Dark",
         "url": "https://open.spotify.com/album/5cqd8D9vfcWnfJ1RQJBMMn"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 232468,
       "name": "I'll Find the Dark",
       "url": "https://open.spotify.com/track/5xNSX36L3tlJsL92bjx8gw"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Hades",
+        "url": "https://open.spotify.com/album/7C5RDFQ6hRYl9hhoNJ5A7a"
+      },
+      "artists": [
+        {
+          "name": "Sun Eater",
+          "url": "https://open.spotify.com/artist/4gTpdTrY1wigOF2NvK409M"
+        }
+      ],
+      "duration_ms": 213000,
+      "name": "Hades",
+      "url": "https://open.spotify.com/track/72tsE9vOqdHaFnJRL17k2u"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "EYESTALK ABLATIONS",
-        "url": "https://open.spotify.com/album/48jUKiaEuju9RBAbz2MPJr"
-      },
-      "artists": [
-        {
-          "name": "To The Grave",
-          "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ"
-        }
-      ],
-      "duration_ms": 211210,
-      "name": "EYESTALK ABLATIONS",
-      "url": "https://open.spotify.com/track/3ZUiQE3GYtxzGq7YsXqk3M"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "FUHAI",
         "url": "https://open.spotify.com/album/1UQu0DlDXdyD5odtAQPx3g"
       },
@@ -1115,6 +1099,22 @@
       "duration_ms": 193553,
       "name": "FUHAI",
       "url": "https://open.spotify.com/track/2i3N4t7Ke0ZGfckg5EieqL"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "EYESTALK ABLATIONS",
+        "url": "https://open.spotify.com/album/48jUKiaEuju9RBAbz2MPJr"
+      },
+      "artists": [
+        {
+          "name": "To The Grave",
+          "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ"
+        }
+      ],
+      "duration_ms": 211210,
+      "name": "EYESTALK ABLATIONS",
+      "url": "https://open.spotify.com/track/3ZUiQE3GYtxzGq7YsXqk3M"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1867,22 +1867,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "No Name Graves",
-        "url": "https://open.spotify.com/album/5e4EUEcJ1CBfNGmPY9EGf7"
-      },
-      "artists": [
-        {
-          "name": "The Last Ten Seconds of Life",
-          "url": "https://open.spotify.com/artist/3AESf0xMv9HSc3svVqypnY"
-        }
-      ],
-      "duration_ms": 170956,
-      "name": "Feel My Fangs in You",
-      "url": "https://open.spotify.com/track/4rgsjGJjQmPNQKrJcU0h46"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Dawn Of The Iconoclast",
         "url": "https://open.spotify.com/album/08iPL2nhkuigxxDw6DZtIW"
       },
@@ -1895,6 +1879,22 @@
       "duration_ms": 284466,
       "name": "Feast",
       "url": "https://open.spotify.com/track/4I3w9Jvab9DomBSuHZrGx3"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "No Name Graves",
+        "url": "https://open.spotify.com/album/5e4EUEcJ1CBfNGmPY9EGf7"
+      },
+      "artists": [
+        {
+          "name": "The Last Ten Seconds of Life",
+          "url": "https://open.spotify.com/artist/3AESf0xMv9HSc3svVqypnY"
+        }
+      ],
+      "duration_ms": 170956,
+      "name": "Feel My Fangs in You",
+      "url": "https://open.spotify.com/track/4rgsjGJjQmPNQKrJcU0h46"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -1947,22 +1947,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "EVERMORE",
-        "url": "https://open.spotify.com/album/69fT5NXfGfl67tJPKv89x3"
-      },
-      "artists": [
-        {
-          "name": "Aviana",
-          "url": "https://open.spotify.com/artist/1AvLltBsz1HdAtZeucm9zy"
-        }
-      ],
-      "duration_ms": 221250,
-      "name": "EVERMORE",
-      "url": "https://open.spotify.com/track/6kaCDMySbzL7bPa3DRDPcV"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "The Anguished Throne",
         "url": "https://open.spotify.com/album/066lbqrEiKN7xEf3bSidD8"
       },
@@ -1975,6 +1959,22 @@
       "duration_ms": 340373,
       "name": "The Anguished Throne",
       "url": "https://open.spotify.com/track/2pQmZWhfn6aeHzE8OaJCJl"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "EVERMORE",
+        "url": "https://open.spotify.com/album/69fT5NXfGfl67tJPKv89x3"
+      },
+      "artists": [
+        {
+          "name": "Aviana",
+          "url": "https://open.spotify.com/artist/1AvLltBsz1HdAtZeucm9zy"
+        }
+      ],
+      "duration_ms": 221250,
+      "name": "EVERMORE",
+      "url": "https://open.spotify.com/track/6kaCDMySbzL7bPa3DRDPcV"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2263,22 +2263,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "Show Them The Bodies",
-        "url": "https://open.spotify.com/album/2Ci41x5ZbF170RSoxniHKt"
-      },
-      "artists": [
-        {
-          "name": "To The Grave",
-          "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ"
-        }
-      ],
-      "duration_ms": 93234,
-      "name": "Show Them The Bodies",
-      "url": "https://open.spotify.com/track/3hk8azksSaF5V3quxqNicN"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Dreadful Existence",
         "url": "https://open.spotify.com/album/5UfoMkAxOX5vpCp4LxlmRj"
       },
@@ -2291,6 +2275,22 @@
       "duration_ms": 158527,
       "name": "Dreadful Existence",
       "url": "https://open.spotify.com/track/5hWnLWS0la6UxNn5EnJ1wr"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "Show Them The Bodies",
+        "url": "https://open.spotify.com/album/2Ci41x5ZbF170RSoxniHKt"
+      },
+      "artists": [
+        {
+          "name": "To The Grave",
+          "url": "https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ"
+        }
+      ],
+      "duration_ms": 93234,
+      "name": "Show Them The Bodies",
+      "url": "https://open.spotify.com/track/3hk8azksSaF5V3quxqNicN"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2327,6 +2327,22 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
+        "name": "Starfire",
+        "url": "https://open.spotify.com/album/3IXsOde67YmhbBbt4Vknv0"
+      },
+      "artists": [
+        {
+          "name": "Darko US",
+          "url": "https://open.spotify.com/artist/7C6FTHcdowgX4dzKUd678K"
+        }
+      ],
+      "duration_ms": 244088,
+      "name": "Chrome Moon",
+      "url": "https://open.spotify.com/track/0yi9eWYklFlWDySJuHCl6I"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
         "name": "Shard Throat",
         "url": "https://open.spotify.com/album/6YDZrM7UvIVHtgo8P08XrD"
       },
@@ -2355,22 +2371,6 @@
       "duration_ms": 181052,
       "name": "Invertebrate",
       "url": "https://open.spotify.com/track/1NmmtuPkji5oAaIEt11KGo"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
-        "name": "Starfire",
-        "url": "https://open.spotify.com/album/3IXsOde67YmhbBbt4Vknv0"
-      },
-      "artists": [
-        {
-          "name": "Darko US",
-          "url": "https://open.spotify.com/artist/7C6FTHcdowgX4dzKUd678K"
-        }
-      ],
-      "duration_ms": 244088,
-      "name": "Chrome Moon",
-      "url": "https://open.spotify.com/track/0yi9eWYklFlWDySJuHCl6I"
     },
     {
       "added_at": "2026-11-20 05:02:07",
@@ -2523,22 +2523,6 @@
     {
       "added_at": "2026-11-20 05:02:07",
       "album": {
-        "name": "death//rebirth.",
-        "url": "https://open.spotify.com/album/6SzLntIEIxuUU8EqnWylKF"
-      },
-      "artists": [
-        {
-          "name": "THROATCUT.",
-          "url": "https://open.spotify.com/artist/47gBz1Pk9infYqGMRxj6f5"
-        }
-      ],
-      "duration_ms": 166813,
-      "name": "death//rebirth.",
-      "url": "https://open.spotify.com/track/3jlAKXnB5hOe69VQYsEMAW"
-    },
-    {
-      "added_at": "2026-11-20 05:02:07",
-      "album": {
         "name": "Spawn of Decay",
         "url": "https://open.spotify.com/album/6LsqLflc8xUk2YvyYHOvUa"
       },
@@ -2551,6 +2535,22 @@
       "duration_ms": 199923,
       "name": "Spawn of Decay",
       "url": "https://open.spotify.com/track/1tqJHuTMqMV1IDaOcTjtEM"
+    },
+    {
+      "added_at": "2026-11-20 05:02:07",
+      "album": {
+        "name": "death//rebirth.",
+        "url": "https://open.spotify.com/album/6SzLntIEIxuUU8EqnWylKF"
+      },
+      "artists": [
+        {
+          "name": "THROATCUT.",
+          "url": "https://open.spotify.com/artist/47gBz1Pk9infYqGMRxj6f5"
+        }
+      ],
+      "duration_ms": 166813,
+      "name": "death//rebirth.",
+      "url": "https://open.spotify.com/track/3jlAKXnB5hOe69VQYsEMAW"
     },
     {
       "added_at": "2026-11-20 05:02:07",

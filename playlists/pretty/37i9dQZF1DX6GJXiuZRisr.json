@@ -1,6 +1,6 @@
 {
   "description": "Progressive <a href=\"spotify:genre:edm_dance\">house</a> music for the late night highway.",
-  "num_followers": 1619842,
+  "num_followers": 1619475,
   "original_name": "Night Rider",
   "owner": {
     "name": "Spotify",
@@ -1235,26 +1235,6 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
-        "name": "The Last Time",
-        "url": "https://open.spotify.com/album/64hTWY5vA3Z79w0EuDSBIQ"
-      },
-      "artists": [
-        {
-          "name": "Sick Individuals",
-          "url": "https://open.spotify.com/artist/0XqFDQJjqW5PfhfBCb53LR"
-        },
-        {
-          "name": "AFROJACK",
-          "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
-        }
-      ],
-      "duration_ms": 211115,
-      "name": "The Last Time",
-      "url": "https://open.spotify.com/track/0zfYsG5xe0dMyQWrV68giY"
-    },
-    {
-      "added_at": "2026-12-04 05:00:51",
-      "album": {
         "name": "Cheating Heart",
         "url": "https://open.spotify.com/album/271Fs3TKtlAL9d7H5OMrtn"
       },
@@ -1279,22 +1259,38 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
-        "name": "Deep Dive",
-        "url": "https://open.spotify.com/album/3Ul4H9dSedDtMdT5YMRYTE"
+        "name": "The Last Time",
+        "url": "https://open.spotify.com/album/64hTWY5vA3Z79w0EuDSBIQ"
       },
       "artists": [
         {
-          "name": "YOTTO",
-          "url": "https://open.spotify.com/artist/5Dyfxq0ZrFjjeFBdSNxDbo"
+          "name": "Sick Individuals",
+          "url": "https://open.spotify.com/artist/0XqFDQJjqW5PfhfBCb53LR"
         },
         {
-          "name": "Dakota",
-          "url": "https://open.spotify.com/artist/2zzpznMuhKlKlqh1ma7Sms"
+          "name": "AFROJACK",
+          "url": "https://open.spotify.com/artist/4D75GcNG95ebPtNvoNVXhz"
         }
       ],
-      "duration_ms": 220262,
-      "name": "Deep Dive",
-      "url": "https://open.spotify.com/track/5I8YZqgeADPkF3rUyAhpuz"
+      "duration_ms": 211115,
+      "name": "The Last Time",
+      "url": "https://open.spotify.com/track/0zfYsG5xe0dMyQWrV68giY"
+    },
+    {
+      "added_at": "2026-12-04 05:00:51",
+      "album": {
+        "name": "Beside You",
+        "url": "https://open.spotify.com/album/5DsgwQLhj3D4vGCPAjkbSS"
+      },
+      "artists": [
+        {
+          "name": "Christian L\u00f6ffler",
+          "url": "https://open.spotify.com/artist/3tSvlEzeDnVbQJBTkIA6nO"
+        }
+      ],
+      "duration_ms": 281826,
+      "name": "Beside You",
+      "url": "https://open.spotify.com/track/2WfIJfd9wigShyjbYUtdVD"
     },
     {
       "added_at": "2026-12-04 05:00:51",
@@ -1315,18 +1311,22 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
-        "name": "Beside You",
-        "url": "https://open.spotify.com/album/5DsgwQLhj3D4vGCPAjkbSS"
+        "name": "Deep Dive",
+        "url": "https://open.spotify.com/album/3Ul4H9dSedDtMdT5YMRYTE"
       },
       "artists": [
         {
-          "name": "Christian L\u00f6ffler",
-          "url": "https://open.spotify.com/artist/3tSvlEzeDnVbQJBTkIA6nO"
+          "name": "YOTTO",
+          "url": "https://open.spotify.com/artist/5Dyfxq0ZrFjjeFBdSNxDbo"
+        },
+        {
+          "name": "Dakota",
+          "url": "https://open.spotify.com/artist/2zzpznMuhKlKlqh1ma7Sms"
         }
       ],
-      "duration_ms": 281826,
-      "name": "Beside You",
-      "url": "https://open.spotify.com/track/2WfIJfd9wigShyjbYUtdVD"
+      "duration_ms": 220262,
+      "name": "Deep Dive",
+      "url": "https://open.spotify.com/track/5I8YZqgeADPkF3rUyAhpuz"
     },
     {
       "added_at": "2026-12-04 05:00:51",
@@ -1359,6 +1359,26 @@
       "duration_ms": 212000,
       "name": "obvious",
       "url": "https://open.spotify.com/track/0RXP5hsxxUyWMeKDd0Zxb1"
+    },
+    {
+      "added_at": "2026-12-04 05:00:51",
+      "album": {
+        "name": "Paradise",
+        "url": "https://open.spotify.com/album/6hEJwapKpXxyaWT3shyD9I"
+      },
+      "artists": [
+        {
+          "name": "Korolova",
+          "url": "https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx"
+        },
+        {
+          "name": "Cl\u00e9r Letiv",
+          "url": "https://open.spotify.com/artist/4aj7gkYulpQEUezufupMbc"
+        }
+      ],
+      "duration_ms": 226560,
+      "name": "Paradise",
+      "url": "https://open.spotify.com/track/1r70tHFEc7QcOzScQSAUcV"
     },
     {
       "added_at": "2026-12-04 05:00:51",
@@ -1399,26 +1419,6 @@
       "duration_ms": 184477,
       "name": "girl$ - Layton Giordani Remix",
       "url": "https://open.spotify.com/track/3ZzafniLjEBqRM7GeyRcvz"
-    },
-    {
-      "added_at": "2026-12-04 05:00:51",
-      "album": {
-        "name": "Paradise",
-        "url": "https://open.spotify.com/album/6hEJwapKpXxyaWT3shyD9I"
-      },
-      "artists": [
-        {
-          "name": "Korolova",
-          "url": "https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx"
-        },
-        {
-          "name": "Cl\u00e9r Letiv",
-          "url": "https://open.spotify.com/artist/4aj7gkYulpQEUezufupMbc"
-        }
-      ],
-      "duration_ms": 226560,
-      "name": "Paradise",
-      "url": "https://open.spotify.com/track/1r70tHFEc7QcOzScQSAUcV"
     },
     {
       "added_at": "2026-12-04 05:00:51",
@@ -1623,6 +1623,22 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
+        "name": "Sirius",
+        "url": "https://open.spotify.com/album/6dh02SO7yELqYLHwQgVRqo"
+      },
+      "artists": [
+        {
+          "name": "Hjafri",
+          "url": "https://open.spotify.com/artist/3HGsS0k94Mw1SOLqQYhPki"
+        }
+      ],
+      "duration_ms": 168904,
+      "name": "Sirius",
+      "url": "https://open.spotify.com/track/2qlq7ctYJBmLzfd6H0JznK"
+    },
+    {
+      "added_at": "2026-12-04 05:00:51",
+      "album": {
         "name": "Beg You",
         "url": "https://open.spotify.com/album/0BkeXVpMRmEu0V1mbmlh6I"
       },
@@ -1647,18 +1663,18 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
-        "name": "Sirius",
-        "url": "https://open.spotify.com/album/6dh02SO7yELqYLHwQgVRqo"
+        "name": "Feel Feels",
+        "url": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL"
       },
       "artists": [
         {
-          "name": "Hjafri",
-          "url": "https://open.spotify.com/artist/3HGsS0k94Mw1SOLqQYhPki"
+          "name": "Mathame",
+          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
         }
       ],
-      "duration_ms": 168904,
-      "name": "Sirius",
-      "url": "https://open.spotify.com/track/2qlq7ctYJBmLzfd6H0JznK"
+      "duration_ms": 178181,
+      "name": "Feel Feels",
+      "url": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
     },
     {
       "added_at": "2026-12-04 05:00:51",
@@ -1783,22 +1799,6 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
-        "name": "Feel Feels",
-        "url": "https://open.spotify.com/album/7vymujrhOuTsnRE7N3aMuL"
-      },
-      "artists": [
-        {
-          "name": "Mathame",
-          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
-        }
-      ],
-      "duration_ms": 178181,
-      "name": "Feel Feels",
-      "url": "https://open.spotify.com/track/70HxjZ8NLsx6vOmd450Nhe"
-    },
-    {
-      "added_at": "2026-12-04 05:00:51",
-      "album": {
         "name": "Too High",
         "url": "https://open.spotify.com/album/6YM7T0RhXNIUaZoF2ebETy"
       },
@@ -1907,6 +1907,26 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
+        "name": "City Reverie",
+        "url": "https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4"
+      },
+      "artists": [
+        {
+          "name": "Deeparture",
+          "url": "https://open.spotify.com/artist/77jpUdhY3sur4mrNURonho"
+        },
+        {
+          "name": "Lazarusman",
+          "url": "https://open.spotify.com/artist/4Sh3sUk5Pq69gqPHT89aCc"
+        }
+      ],
+      "duration_ms": 212883,
+      "name": "Forgive Them",
+      "url": "https://open.spotify.com/track/243FH8uZwrSMpQqEuoPjJ2"
+    },
+    {
+      "added_at": "2026-12-04 05:00:51",
+      "album": {
         "name": "High On A Feeling",
         "url": "https://open.spotify.com/album/477yy8ei0onc2exI3LQ2CR"
       },
@@ -1931,22 +1951,26 @@
     {
       "added_at": "2026-12-04 05:00:51",
       "album": {
-        "name": "City Reverie",
-        "url": "https://open.spotify.com/album/0yCosyR8w4qAwmCpbYMYh4"
+        "name": "Now We Are Free (B Jones Remix)",
+        "url": "https://open.spotify.com/album/57f75W90HKQrPNKXLkU4kf"
       },
       "artists": [
         {
-          "name": "Deeparture",
-          "url": "https://open.spotify.com/artist/77jpUdhY3sur4mrNURonho"
+          "name": "Elysian",
+          "url": "https://open.spotify.com/artist/6IPtgWMGTP1ZVcfMeo0XlO"
         },
         {
-          "name": "Lazarusman",
-          "url": "https://open.spotify.com/artist/4Sh3sUk5Pq69gqPHT89aCc"
+          "name": "Kryder",
+          "url": "https://open.spotify.com/artist/1xfLBmx0n8DQri9HxJsq9O"
+        },
+        {
+          "name": "B Jones",
+          "url": "https://open.spotify.com/artist/5Z59lu7ApgQvSdntngRDkq"
         }
       ],
-      "duration_ms": 212883,
-      "name": "Forgive Them",
-      "url": "https://open.spotify.com/track/243FH8uZwrSMpQqEuoPjJ2"
+      "duration_ms": 210490,
+      "name": "Now We Are Free - B Jones Remix",
+      "url": "https://open.spotify.com/track/1J8k92DuKPAmJEOfKmCTYQ"
     },
     {
       "added_at": "2026-12-04 05:00:51",
@@ -1971,30 +1995,6 @@
       "duration_ms": 214946,
       "name": "Fine Day",
       "url": "https://open.spotify.com/track/1uW6xjcbHIqhQvVniFRRzH"
-    },
-    {
-      "added_at": "2026-12-04 05:00:51",
-      "album": {
-        "name": "Now We Are Free (B Jones Remix)",
-        "url": "https://open.spotify.com/album/57f75W90HKQrPNKXLkU4kf"
-      },
-      "artists": [
-        {
-          "name": "Elysian",
-          "url": "https://open.spotify.com/artist/6IPtgWMGTP1ZVcfMeo0XlO"
-        },
-        {
-          "name": "Kryder",
-          "url": "https://open.spotify.com/artist/1xfLBmx0n8DQri9HxJsq9O"
-        },
-        {
-          "name": "B Jones",
-          "url": "https://open.spotify.com/artist/5Z59lu7ApgQvSdntngRDkq"
-        }
-      ],
-      "duration_ms": 210490,
-      "name": "Now We Are Free - B Jones Remix",
-      "url": "https://open.spotify.com/track/1J8k92DuKPAmJEOfKmCTYQ"
     },
     {
       "added_at": "2026-12-04 05:00:51",

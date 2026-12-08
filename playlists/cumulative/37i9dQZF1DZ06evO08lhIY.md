@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-91 songs - 5 hr 3 min
+92 songs - 5 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -91,7 +91,8 @@
 | [This Kind Love](https://open.spotify.com/track/0FZKJ0tLHM3OvxdqRjuZBq) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Marizu](https://open.spotify.com/artist/4rwolwLHj97rPwbhyNSeU9), [Oba Reengy](https://open.spotify.com/artist/2p8Rrwmp4CLigLFsClVDVC) | [Father's Love](https://open.spotify.com/album/3vS3r8d3EWBo9AD9qqMlm0) | 2:45 | 2026-09-28 | 2026-10-18 |
 | [This Kind Love](https://open.spotify.com/track/6UapcI8lcu4dINFvlhjzEq) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Marizu](https://open.spotify.com/artist/4rwolwLHj97rPwbhyNSeU9), [Oba Reengy](https://open.spotify.com/artist/2p8Rrwmp4CLigLFsClVDVC) | [This Kind Love](https://open.spotify.com/album/0prCNqfLXKPZO8tlpuSXxc) | 2:45 | 2026-10-18 |  |
 | [Through It All](https://open.spotify.com/track/7HJ8vm2bMY49p8B9fOJbPU) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Joe L Barnes](https://open.spotify.com/artist/5nO7Yt0Jon48sqKR6VME4T), [Moses Akoh](https://open.spotify.com/artist/6mUEeS22r3xn9ksKKgENrT) | [Through It All](https://open.spotify.com/album/05sDA2q36D4gvHLC2B23X6) | 8:23 | 2025-11-30 | 2026-05-24 |
-| [Tinbake](https://open.spotify.com/track/0wzAX5LWL1qKj8wFJPTwHs) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Solid Ground](https://open.spotify.com/album/48o7epnOBiRJrjRAi290qr) | 2:59 | 2026-03-30 |  |
+| [Tinbake](https://open.spotify.com/track/0wzAX5LWL1qKj8wFJPTwHs) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Solid Ground](https://open.spotify.com/album/48o7epnOBiRJrjRAi290qr) | 2:59 | 2026-03-30 | 2026-12-08 |
+| [Tinbake](https://open.spotify.com/track/6wMKja3xzFuFHgEcAwtZ0h) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Solid Ground](https://open.spotify.com/album/7IYSbq4IQpGt13hXEXFAqF) | 2:59 | 2026-12-08 |  |
 | [Todo El Mundo](https://open.spotify.com/track/5qRaGwbMTlYbtvFE69k9F5) | [Danny Gokey](https://open.spotify.com/artist/5Yu3b48Y29bZlI1cLPOZJz), [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Niko Eme](https://open.spotify.com/artist/4jLWtcGrESS5YvRip2ATmL) | [Sound Of Heaven](https://open.spotify.com/album/71jLkGv1qbvhauU8KDfZc9) | 3:02 | 2025-09-26 | 2025-09-28 |
 | [Victory](https://open.spotify.com/track/2vsID3pEfy6oB0V9f4iCxn) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Princeton South](https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn) | [Young & Chosen](https://open.spotify.com/album/6brEcgs4ErYAGL7PxpxBF7) | 2:22 | 2025-08-07 |  |
 | [WAY](https://open.spotify.com/track/0lRn3p4Vo8j6tzJ6m49sRA) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [Jackie Hill Perry](https://open.spotify.com/artist/0Lf9qKpKwy6fJtfM7UWLV0), [Princeton South](https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn) | [WAY](https://open.spotify.com/album/7iniNexQoq6rV7VSnWyACK) | 3:12 | 2026-02-22 | 2026-06-19 |

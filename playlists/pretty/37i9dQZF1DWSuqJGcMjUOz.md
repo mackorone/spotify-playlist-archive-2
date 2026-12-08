@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSuqJGcMjUOz.md) - [plain]
 
 > Découvrez les artistes à l'affiche de l’édition 2026 des Francos de Montréal.
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,573 likes - 111 songs - 5 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,574 likes - 111 songs - 5 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSuqJGcMjUOz.md) - [plain]
 | 28 | [LANMOU TOXIC](https://open.spotify.com/track/5eK8op8qRBS5unsE5O0IGI) | [Dee End](https://open.spotify.com/artist/1jzX6q77VAGgI7yGkT8p3f), [Cadie Nelva](https://open.spotify.com/artist/5bc40hS4uxthRoyQeyAbqG) | [LANMOU TOXIC](https://open.spotify.com/album/4fwY41o2uN6BKEIFwJe1i7) | 4:10 |
 | 29 | [Les jours où il neige à tous les postes](https://open.spotify.com/track/7tSrqDxNDIjYnWdIDSYHdv) | [Catherine Leduc](https://open.spotify.com/artist/4LxF9fwHDq7kISldOF8aKn) | [Les jours où il neige à tous les postes](https://open.spotify.com/album/6b7Gvih39GaKHDgs2MDXrL) | 3:26 |
 | 30 | [Check\-list \- Live](https://open.spotify.com/track/5guzDcndGbJsYqs5FDPRf0) | [Émile Bilodeau](https://open.spotify.com/artist/0q9gV5iFHokttrI4WBuRQu) | [Bill aux îles \(Live\)](https://open.spotify.com/album/0QL3yfcfLcrQRl4mI4T9Fu) | 3:30 |
-| 31 | [Rouge](https://open.spotify.com/track/0R0yYJwWRBHnaLpddV1m8P) | [Enola Bedard](https://open.spotify.com/artist/4FhVSiLEO4NPE3gZiaMg7Y) | [Rouge](https://open.spotify.com/album/53QjECk7n8NPr9hKBZ9ZQ3) | 2:25 |
+| 31 | [Rouge](https://open.spotify.com/track/0R0yYJwWRBHnaLpddV1m8P) | [ENOLA](https://open.spotify.com/artist/4FhVSiLEO4NPE3gZiaMg7Y) | [Rouge](https://open.spotify.com/album/53QjECk7n8NPr9hKBZ9ZQ3) | 2:25 |
 | 32 | [Les deux printemps](https://open.spotify.com/track/52vBcU6dYSpbra7lar3BYF) | [Emilie\-Claire Barlow](https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg) | [La plus belle saison](https://open.spotify.com/album/7KX6yVZvEDnEJPLrsn2Qgq) | 3:39 |
 | 33 | [À toi](https://open.spotify.com/track/4udfCv8hbw1ok9wa0CDbLD) | [Étienne Coppée](https://open.spotify.com/artist/5q1Yjaan0oCtdJsZ9pTtjp) | [Un album hommage à Joe Dassin](https://open.spotify.com/album/4thtMOMPqsU4eZjgL3UyJl) | 4:24 |
 | 34 | [€L€GANT$](https://open.spotify.com/track/6nSEbCPuqtRyrhYpmUximj) | [Eman](https://open.spotify.com/artist/0577M91sH51YDk2o3cGko9), [LOU FRE$H](https://open.spotify.com/artist/57uDLvB9OultBUM7mkjzyQ) | [£A JU$TIC€ €T £A PAIX DAN$ £€ MOND€ \(Hosted par Papa T\)](https://open.spotify.com/album/3tV0pxZ6Ck4QD7RWzqQO2H) | 3:46 |

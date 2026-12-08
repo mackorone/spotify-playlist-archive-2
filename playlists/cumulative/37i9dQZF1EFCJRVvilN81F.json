@@ -1437,6 +1437,24 @@
     },
     {
       "album": {
+        "name": "Ear Candy (Jersey Club Mix)",
+        "url": "https://open.spotify.com/album/17KIZvQwfbrUDdXQtVrpNm"
+      },
+      "artists": [
+        {
+          "name": "Justine Skye",
+          "url": "https://open.spotify.com/artist/0jUQSUOcM7lxVn5eVGTkzQ"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183177,
+      "name": "Ear Candy",
+      "url": "https://open.spotify.com/track/6JU0LIPfEUQfUb5iVmmBL3"
+    },
+    {
+      "album": {
         "name": "Dear Annie",
         "url": "https://open.spotify.com/album/7eo8Ys3MJt6Vls30h7cS7u"
       },

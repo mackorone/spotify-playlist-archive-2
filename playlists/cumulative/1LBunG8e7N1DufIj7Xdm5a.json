@@ -8057,6 +8057,24 @@
     },
     {
       "album": {
+        "name": "BEGIN",
+        "url": "https://open.spotify.com/album/4Ojimm3vaetG1P4bt8TqPh"
+      },
+      "artists": [
+        {
+          "name": "The Curious",
+          "url": "https://open.spotify.com/artist/5MyslklFLWjL8eumu3VLUx"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185150,
+      "name": "Be Alright",
+      "url": "https://open.spotify.com/track/3uLfyNcVylRz0DcQOF243R"
+    },
+    {
+      "album": {
         "name": "Sunrise EP",
         "url": "https://open.spotify.com/album/7JDicUKhX8bbuQxM0xxW2J"
       },

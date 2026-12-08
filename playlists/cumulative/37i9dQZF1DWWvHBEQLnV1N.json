@@ -59,6 +59,24 @@
     },
     {
       "album": {
+        "name": "2000 Miles - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208880,
+      "name": "2000 Miles - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
+    },
+    {
+      "album": {
         "name": "8 Days Of Christmas",
         "url": "https://open.spotify.com/album/6ordCtjHPF9FLdh3GPZNbX"
       },
@@ -302,6 +320,24 @@
       "duration_ms": 149266,
       "name": "Blue Christmas",
       "url": "https://open.spotify.com/track/0cDcnStZNlQe6FL9TwcUqQ"
+    },
+    {
+      "album": {
+        "name": "Calico Christmas",
+        "url": "https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257896,
+      "name": "Calico Christmas",
+      "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
     },
     {
       "album": {
@@ -586,7 +622,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 204031,
       "name": "Christmas Magic",
       "url": "https://open.spotify.com/track/6jDVcVcgho5fOdA31WF1G7"
@@ -734,7 +770,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 221500,
       "name": "Coal For Christmas",
       "url": "https://open.spotify.com/track/3PUVGjKsbCPbrXJ8K0GAgm"
@@ -1027,6 +1063,24 @@
     },
     {
       "album": {
+        "name": "Driving Home For Christmas",
+        "url": "https://open.spotify.com/album/3BMRLWRZmdaZRRMhTwjX6m"
+      },
+      "artists": [
+        {
+          "name": "James Arthur",
+          "url": "https://open.spotify.com/artist/4IWBUUAFIplrNtaOHcJPRM"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261135,
+      "name": "Driving Home For Christmas",
+      "url": "https://open.spotify.com/track/5YDR4nY3VttZpKSocw7Qqq"
+    },
+    {
+      "album": {
         "name": "Driving Home for Christmas - Spotify Singles Holiday",
         "url": "https://open.spotify.com/album/0gmojjrEnKs0BoN1WnYh8x"
       },
@@ -1074,7 +1128,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 219633,
       "name": "Driving Under Stars - Piano Version",
       "url": "https://open.spotify.com/track/4RqJtCHaQbwjfaGmEuQI9Q"
@@ -1238,7 +1292,7 @@
       ],
       "date_added": "2023-12-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 182066,
       "name": "Feliz Navidad",
       "url": "https://open.spotify.com/track/5rgStA2VSw8K6jragj6yBx"
@@ -1572,6 +1626,28 @@
       "duration_ms": 170964,
       "name": "Have Yourself A Merry Little Christmas",
       "url": "https://open.spotify.com/track/7Hz6LLOVxrojLPIHJJ1S0E"
+    },
+    {
+      "album": {
+        "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+        "url": "https://open.spotify.com/album/76tS12f6S9QDPc9x6OxiWG"
+      },
+      "artists": [
+        {
+          "name": "Laufey",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        },
+        {
+          "name": "Peanuts",
+          "url": "https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY"
+        }
+      ],
+      "date_added": "2026-11-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194733,
+      "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+      "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
     },
     {
       "album": {
@@ -3192,7 +3268,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 174533,
       "name": "Santa, Can I Borrow Your Sleigh?",
       "url": "https://open.spotify.com/track/1arqlWF4hQcH5cV68dVgAP"
@@ -3452,7 +3528,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 182921,
       "name": "The Christmas Song",
       "url": "https://open.spotify.com/track/6QSDeBjCJpbjRdJWJ4E1xK"
@@ -3564,7 +3640,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 205453,
       "name": "This Christmas",
       "url": "https://open.spotify.com/track/3I9AWnNUUvrtdi475VSlfI"
@@ -3676,6 +3752,24 @@
       "duration_ms": 154026,
       "name": "Warm This Winter",
       "url": "https://open.spotify.com/track/3BfYDQC9SKBN1QCWVGb7C4"
+    },
+    {
+      "album": {
+        "name": "We Three Kings",
+        "url": "https://open.spotify.com/album/5DFS7zI66QKzyeVv9TMIcW"
+      },
+      "artists": [
+        {
+          "name": "Ezra Collective",
+          "url": "https://open.spotify.com/artist/5BRAUN0yN8557PLRZIr02W"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 321767,
+      "name": "We Three Kings",
+      "url": "https://open.spotify.com/track/36jJ9jgqLStz1S7nwRbWoV"
     },
     {
       "album": {

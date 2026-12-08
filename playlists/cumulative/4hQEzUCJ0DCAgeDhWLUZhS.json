@@ -2125,6 +2125,24 @@
     },
     {
       "album": {
+        "name": "Borrowed",
+        "url": "https://open.spotify.com/album/2KJIF2dSR2WmoNRQfkjLJI"
+      },
+      "artists": [
+        {
+          "name": "The Goo Goo Dolls",
+          "url": "https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218813,
+      "name": "Don't Change",
+      "url": "https://open.spotify.com/track/2HFUwriy1D3DCU71uQFJVu"
+    },
+    {
+      "album": {
         "name": "Don't Get Me Wrong",
         "url": "https://open.spotify.com/album/4uPRhzjEpqcKAHCFMW3YSm"
       },

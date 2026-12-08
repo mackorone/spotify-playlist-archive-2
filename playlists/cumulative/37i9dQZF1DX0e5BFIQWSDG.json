@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u039f\u03b9 \u03bc\u03b5\u03b3\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b5\u03c2 \u03b5\u03c0\u03b9\u03c4\u03c5\u03c7\u03af\u03b5\u03c2 \u03c4\u03bf\u03c5 \u03c3\u03ae\u03bc\u03b5\u03c1\u03b1 \u03ba\u03b1\u03b9 \u03c4\u03bf\u03c5 \u03b1\u03cd\u03c1\u03b9\u03bf, \u03b5\u03c0\u03b9\u03bb\u03b5\u03b3\u03bc\u03ad\u03bd\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03bf\u03bc\u03ac\u03b4\u03b1 \u03bc\u03b1\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Bres",
+  "description": "\u039f\u03b9 \u03bc\u03b5\u03b3\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b5\u03c2 \u03b5\u03c0\u03b9\u03c4\u03c5\u03c7\u03af\u03b5\u03c2 \u03c4\u03bf\u03c5 \u03c3\u03ae\u03bc\u03b5\u03c1\u03b1 \u03ba\u03b1\u03b9 \u03c4\u03bf\u03c5 \u03b1\u03cd\u03c1\u03b9\u03bf, \u03b5\u03c0\u03b9\u03bb\u03b5\u03b3\u03bc\u03ad\u03bd\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u03bf\u03bc\u03ac\u03b4\u03b1 \u03bc\u03b1\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: TOQUEL, FLY LO",
   "name": "Hot Hits Greece",
   "tracks": [
     {
@@ -714,6 +714,32 @@
       "duration_ms": 163252,
       "name": "Aggelos Sti Gi",
       "url": "https://open.spotify.com/track/1DCCtsrcogyKEW567delN1"
+    },
+    {
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193342,
+      "name": "AI",
+      "url": "https://open.spotify.com/track/4E8v6LbqsNOIZ55KX4elAz"
     },
     {
       "album": {
@@ -2728,7 +2754,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 140869,
       "name": "BOOM",
       "url": "https://open.spotify.com/track/2QooKWaZmi8hgRq4MdLIOz"
@@ -5598,7 +5624,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 169846,
       "name": "GEN Z",
       "url": "https://open.spotify.com/track/4MNXP9RbzehazE3ZwyWrKJ"
@@ -6757,6 +6783,24 @@
     },
     {
       "album": {
+        "name": "Isos",
+        "url": "https://open.spotify.com/album/1XH4ZqZLKLG3BnVTwqLJil"
+      },
+      "artists": [
+        {
+          "name": "Petros Iakovidis",
+          "url": "https://open.spotify.com/artist/3MOXMqbM9HGr0zQgUOoVL5"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192800,
+      "name": "Isos",
+      "url": "https://open.spotify.com/track/3MlP91OfrhwTIvMDAnLFHe"
+    },
+    {
+      "album": {
         "name": "H MASKA",
         "url": "https://open.spotify.com/album/5sJyWYQHi5jamYY4XZY4cY"
       },
@@ -6992,6 +7036,28 @@
       "duration_ms": 186947,
       "name": "KAKO",
       "url": "https://open.spotify.com/track/28kpCoILnxmKUc6AMO6NEu"
+    },
+    {
+      "album": {
+        "name": "KAKO DUO",
+        "url": "https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL"
+      },
+      "artists": [
+        {
+          "name": "Ivan Greko",
+          "url": "https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV"
+        },
+        {
+          "name": "Light",
+          "url": "https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126000,
+      "name": "KAKO DUO",
+      "url": "https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke"
     },
     {
       "album": {
@@ -8674,6 +8740,32 @@
       "duration_ms": 211789,
       "name": "MASERATI",
       "url": "https://open.spotify.com/track/4bnfWdcWyp5CEVnCg4jVxQ"
+    },
+    {
+      "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171764,
+      "name": "MASSARI",
+      "url": "https://open.spotify.com/track/201UQwOad7OehawHN6wRr8"
     },
     {
       "album": {
@@ -10507,6 +10599,32 @@
     },
     {
       "album": {
+        "name": "ILEGAL II",
+        "url": "https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv"
+      },
+      "artists": [
+        {
+          "name": "TOQUEL",
+          "url": "https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG"
+        },
+        {
+          "name": "FLY LO",
+          "url": "https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu"
+        },
+        {
+          "name": "Beyond",
+          "url": "https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169384,
+      "name": "PARALLILOI DROMOI",
+      "url": "https://open.spotify.com/track/662JJnH3YRINCA8X9W7K74"
+    },
+    {
+      "album": {
         "name": "PARANOMO",
         "url": "https://open.spotify.com/album/0Rz6blnYamKkaeiAb7npGt"
       },
@@ -11306,7 +11424,7 @@
       ],
       "date_added": "2026-03-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 175714,
       "name": "POIOS NA SOU TO PEI",
       "url": "https://open.spotify.com/track/1fVMxUXpzDQCBxmdn0GClq"
@@ -14966,7 +15084,7 @@
       ],
       "date_added": "2026-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 157166,
       "name": "XIMEROMA",
       "url": "https://open.spotify.com/track/3VafqbZuWdp6W7UribBHyb"
@@ -15302,7 +15420,7 @@
       ],
       "date_added": "2026-04-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 174153,
       "name": "\u20ac\u20ac\u20ac",
       "url": "https://open.spotify.com/track/70sZnMz3WKjRW1KiiLElqG"

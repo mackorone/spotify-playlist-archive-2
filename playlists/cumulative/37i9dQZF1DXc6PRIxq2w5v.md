@@ -4,7 +4,7 @@
 
 > Entre os versos e beats, a palavra do Senhor\. Foto: Nesk Only
 
-531 songs - 1 day 3 hr 33 min
+532 songs - 1 day 3 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -212,7 +212,7 @@
 | [Fui Liberto](https://open.spotify.com/track/3rsC6Zxyo2tmsn9LCfsp2t) | [Nicole Gomes](https://open.spotify.com/artist/7jB4K4d4UhifvVAH566guA), [Gospel Beat Brasil](https://open.spotify.com/artist/3YqEjhglsMTsj8bIh6L0vU) | [Fui Liberto](https://open.spotify.com/album/7lCvaQSTaQluCslUV5UKL3) | 2:33 | 2024-07-12 | 2024-08-23 |
 | [Fundo do Poço](https://open.spotify.com/track/0zIjarjBYBhNTABF3WnsF5) | [Bepê](https://open.spotify.com/artist/7pzwAbIUsONhvIMtwz9o66), [Todah Urban](https://open.spotify.com/artist/7kFkmcV4pLFF10rnaLoLWu) | [Fundo do Poço](https://open.spotify.com/album/3GygxRCHmOrUPMk7cyc5ET) | 2:52 | 2023-10-06 | 2023-12-23 |
 | [FÉ & TRABALHO \(feat\. 808 Blood\)](https://open.spotify.com/track/2QiJnzjqM3OnF0OrFKRXoy) | [BIG THE KIID](https://open.spotify.com/artist/69XcYfPUsCuJ7RwrVRxty1), [808 Blood](https://open.spotify.com/artist/3N6BWRJF8GXRZJU37FV1WU) | [FÉ & TRABALHO \(feat\. 808 Blood\)](https://open.spotify.com/album/4QMeIRlAFAqiaCkT0DLTqO) | 2:26 | 2022-06-10 | 2022-06-18 |
-| [Fé e Gratidão](https://open.spotify.com/track/13DENnPlKzXJDhN8ryRH4K) | [VICTIN](https://open.spotify.com/artist/3brCnZDTt5fHf0BBXvPa6p), [Mc Davi](https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo) | [Fé e Gratidão](https://open.spotify.com/album/145sZxUBJPJPlRJxIrsZj6) | 3:29 | 2026-02-06 |  |
+| [Fé e Gratidão](https://open.spotify.com/track/13DENnPlKzXJDhN8ryRH4K) | [VICTIN](https://open.spotify.com/artist/3brCnZDTt5fHf0BBXvPa6p), [Mc Davi](https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo) | [Fé e Gratidão](https://open.spotify.com/album/145sZxUBJPJPlRJxIrsZj6) | 3:29 | 2026-02-06 | 2026-12-08 |
 | [Garota Linda](https://open.spotify.com/track/1EcQz2oimWOQYQwIvkzbWq) | [Educky](https://open.spotify.com/artist/6M6Z0nqgNjESVSgs07odZy), [Nesk Only](https://open.spotify.com/artist/4cR4F4mNehTHO2ut89kN00) | [Garota Linda](https://open.spotify.com/album/2Hs0pkhzLKQ1jLDnnDEz6u) | 3:43 | 2024-06-07 | 2024-07-31 |
 | [God](https://open.spotify.com/track/7JvCGKW36E0XyLpF8Lvd8f) | [CAIQ](https://open.spotify.com/artist/1KWpZUdDFZt8GXdU5Uza3z) | [God](https://open.spotify.com/album/1Rn9jkyCxZZmG2w2Nn3PjV) | 2:44 | 2024-08-16 | 2025-07-20 |
 | [God Vem](https://open.spotify.com/track/5fnIy8tlUEBJR7uyCOROY4) | [Doze Project](https://open.spotify.com/artist/5SeJmolJVjYD3OvwBjU5ez), [Jessé Alcantara](https://open.spotify.com/artist/5T7DnnHhIPE3aaftSLRJ0X), [Brunno Ramos](https://open.spotify.com/artist/2BUPdjSDiE8znjJPfIjPTb), [P\. Oliveira](https://open.spotify.com/artist/7fqc3O97h2bySMwdI2g9Zd), [SALMAZO](https://open.spotify.com/artist/21Owhj5Hh83pspM8KQAUtB), [SevenRxni](https://open.spotify.com/artist/62CjcyuCDE2VvpKPS0z9ps) | [God Vem](https://open.spotify.com/album/14rj4ezy5VAkPG1FD4WzGX) | 3:04 | 2022-09-02 | 2023-02-04 |
@@ -393,6 +393,7 @@
 | [Prioridade](https://open.spotify.com/track/1RmOFNrRwuYH0IhRCm3Xwp) | [Luna Garcez](https://open.spotify.com/artist/7EL0yj5j2H7vN6Xu1fKB5p), [Trindade Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9) | [Prioridade](https://open.spotify.com/album/3SSpd8yC1ueWdG5ojJlgId) | 3:24 | 2024-08-30 | 2024-10-08 |
 | [Problemão](https://open.spotify.com/track/5imfWcXwnRpbaWTZJJGgjG) | [WC12](https://open.spotify.com/artist/6dQkBBfff6UrkiFWmiPZhe) | [Problemão](https://open.spotify.com/album/699L4DVaaNNso1lpspNbCg) | 3:16 | 2023-10-20 | 2023-12-09 |
 | [Procurado](https://open.spotify.com/track/1jzVlewAE5vmxe0bimYaWP) | [PARMA](https://open.spotify.com/artist/0EGqPGabGdJhyGFSRMvlAz), [dotghostit](https://open.spotify.com/artist/0i2fdHaEbGtoKejQ3FFr5t) | [Procurado](https://open.spotify.com/album/50pAoiOssYAgexHUdlBu1e) | 2:11 | 2025-05-16 | 2026-05-08 |
+| [Proezas](https://open.spotify.com/track/6VR97GUJcbmnB4PRWsaIU3) | [Silas Magalhães](https://open.spotify.com/artist/4XEgyepPNaJ86gsPESPAg5) | [Não é só um Vislumbre \- PT\. 2](https://open.spotify.com/album/04s3cwSRMAd5EOUZRFQHzC) | 2:37 | 2026-12-07 |  |
 | [Profeta](https://open.spotify.com/track/5nYKIgbNukm47srcFcbceE) | [Levi](https://open.spotify.com/artist/0dazB8YxD1WqflS4ipqG8v), [TRDD Records](https://open.spotify.com/artist/4QLjATAO4xBWYJBSYxzwc9) | [Profeta](https://open.spotify.com/album/0SqrwFHqjYuYJy0EzSpiYY) | 2:11 | 2025-02-28 |  |
 | [Prosseguir](https://open.spotify.com/track/5YgA2Dmg3RVyss3Z47zljv) | [Jhonysul](https://open.spotify.com/artist/4EQD7XR4PvPsdCyQuJViP8) | [Prosseguir](https://open.spotify.com/album/1zcpxR84B9nUyuFmrC1qdv) | 2:35 | 2023-10-20 |  |
 | [Proteção](https://open.spotify.com/track/4uZv0PC3yNTMaizCB7cewp) | [Cleiton santos oficial](https://open.spotify.com/artist/3LOINHULPooxh22mXKegOR), [Gui Oficial](https://open.spotify.com/artist/7lbntudv3nUsqXU6zWB3df), [Ney Moura](https://open.spotify.com/artist/1Dx5NxeSB0BFeA2cX7i2C4) | [Proteção](https://open.spotify.com/album/5AHJBYDqA6V4xYbaPgALpy) | 4:04 | 2023-09-15 | 2023-10-07 |

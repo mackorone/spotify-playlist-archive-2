@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 
 > mostly furry
 
-[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,351 likes - 600 songs - 1 day 6 hr 21 min
+[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,352 likes - 603 songs - 1 day 6 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -608,5 +608,8 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 | 598 | [You Belong Here](https://open.spotify.com/track/3ZyaP0GyRehoDrhPkuh5Qw) | [JT Music](https://open.spotify.com/artist/5qvrAlKjc0Sqrqz6v2wBGk), [Andrea Storm Kaden](https://open.spotify.com/artist/2suYQj2pv0J5xZdNNqzDaU) | [All Five Nights](https://open.spotify.com/album/0VMe8U5hfSlZUP7Xw9Xwln) | 4:13 |
 | 599 | [Rusty Chevrolet](https://open.spotify.com/track/6OkUgrIkmIruLElP8Lltd1) | [Shanneyganock](https://open.spotify.com/artist/04afWRg7KofT5Ae0W1kjpU) | [Christmas](https://open.spotify.com/album/7pcVnlArnlI9dJM7KUpfe4) | 1:58 |
 | 600 | [Rainy Day](https://open.spotify.com/track/6XW0U5F6NUa8a5DJTYKUDU) | [Tundra Fox](https://open.spotify.com/artist/5YhzBLEPDn6WsOletqmX5M) | [Rainy Day](https://open.spotify.com/album/4Q1XNk7cuCy9ojNXJdMtGh) | 1:52 |
+| 601 | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf), [OodleZz](https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:33 |
+| 602 | [Furry Yuri Pirates From Outer Space \- Instrumental](https://open.spotify.com/track/1O8y8KoZqBD6voeAIu8TS6) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:30 |
+| 603 | [THE WALL](https://open.spotify.com/track/5Eyp8W2XCZqqjmnY039oD1) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [THE WALL](https://open.spotify.com/album/3QvaN0PKOoqYCKyOKZmiVU) | 2:01 |
 
-Snapshot ID: `AAACLzBwPYwrFsnWxdVtzfRotnUZ2pmV`
+Snapshot ID: `AAACMqpY1Dzd0mzb8dqOghURnFvp3tlQ`

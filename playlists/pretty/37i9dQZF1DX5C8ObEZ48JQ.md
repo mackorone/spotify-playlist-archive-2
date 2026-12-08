@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5C8ObEZ48JQ.md) - [plain]
 
 > The 50 songs from new, and independent African artists in 2026, as chosen by our editors\. Featuring Solana, Zaituni, Earldridge, Braye and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 33,351 likes - 50 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,357 likes - 50 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

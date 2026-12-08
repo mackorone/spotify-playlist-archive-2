@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 958,
+  "num_followers": 959,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAENEQXbLMdcNiLvnfGCwx/+f/CLFH2",
+  "snapshot_id": "AAAENl/9RwIcD78ipc7MBQRoYiiywdLh",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -1103,6 +1103,42 @@
       "duration_ms": 220274,
       "name": "Gravity Bong Top",
       "url": "https://open.spotify.com/track/3jVJn58VpAOqVgrJefQtVL"
+    },
+    {
+      "added_at": "2026-12-08 02:11:50",
+      "album": {
+        "name": "If I Leave",
+        "url": "https://open.spotify.com/album/0Zc0PYs6sdtFUL5lSeQw6T"
+      },
+      "artists": [
+        {
+          "name": "Nat Longordo",
+          "url": "https://open.spotify.com/artist/6LsIJrk7MwFz6waLUTV8hg"
+        },
+        {
+          "name": "Nick Barone",
+          "url": "https://open.spotify.com/artist/44ZrVV2xoUesi81G23Th9i"
+        }
+      ],
+      "duration_ms": 214890,
+      "name": "If I Leave",
+      "url": "https://open.spotify.com/track/6AIay8XGCE1EQaAU34Yo0j"
+    },
+    {
+      "added_at": "2026-12-08 02:36:57",
+      "album": {
+        "name": "BENNINGTON STREET",
+        "url": "https://open.spotify.com/album/5Ggf3woWQiwf74Ls5vjnw6"
+      },
+      "artists": [
+        {
+          "name": "Condition Baker",
+          "url": "https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu"
+        }
+      ],
+      "duration_ms": 254966,
+      "name": "BAD GAME",
+      "url": "https://open.spotify.com/track/7KwBjKoOlcjY1gl2rEVfpA"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

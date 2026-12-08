@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 958 likes - 67 songs - 3 hr 46 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 959 likes - 69 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -75,5 +75,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 65 | [Night Souls.](https://open.spotify.com/track/17ZiSP3MD7bGbjigAWDuuR) | [TURN BLUE.](https://open.spotify.com/artist/2UknGqLKQShkLJweCFYzjL) | [Unfinished Dreams.](https://open.spotify.com/album/5QJ89klD5afW3F1u0G5HQt) | 4:31 |
 | 66 | [Isolation](https://open.spotify.com/track/4lVunDYuBoGAfqhaa1IwXg) | [Loui Daniels](https://open.spotify.com/artist/6Uwm4rmMWByLZUTEMDi9Vf) | [Genesis](https://open.spotify.com/album/3xd0zTXVjCZO3HF2MyMSW9) | 4:21 |
 | 67 | [Gravity Bong Top](https://open.spotify.com/track/3jVJn58VpAOqVgrJefQtVL) | [Late Human Art](https://open.spotify.com/artist/79sWXjV67c37nfEmN0SK4X) | [Gravity Bong Top](https://open.spotify.com/album/4q2bVgGyk0azEeDrNoe8CX) | 3:40 |
+| 68 | [If I Leave](https://open.spotify.com/track/6AIay8XGCE1EQaAU34Yo0j) | [Nat Longordo](https://open.spotify.com/artist/6LsIJrk7MwFz6waLUTV8hg), [Nick Barone](https://open.spotify.com/artist/44ZrVV2xoUesi81G23Th9i) | [If I Leave](https://open.spotify.com/album/0Zc0PYs6sdtFUL5lSeQw6T) | 3:34 |
+| 69 | [BAD GAME](https://open.spotify.com/track/7KwBjKoOlcjY1gl2rEVfpA) | [Condition Baker](https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu) | [BENNINGTON STREET](https://open.spotify.com/album/5Ggf3woWQiwf74Ls5vjnw6) | 4:14 |
 
-Snapshot ID: `AAAENEQXbLMdcNiLvnfGCwx/+f/CLFH2`
+Snapshot ID: `AAAENl/9RwIcD78ipc7MBQRoYiiywdLh`

@@ -190,7 +190,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 131226,
       "name": "All Hail King Jesus",
       "url": "https://open.spotify.com/track/0HMdxE1STDGWNpsOmb4L2U"
@@ -422,7 +422,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 94783,
       "name": "At The Table",
       "url": "https://open.spotify.com/track/0bKJZa5lv1KsL6UKiDAdJK"
@@ -625,6 +625,24 @@
     },
     {
       "album": {
+        "name": "The Hymnbook, Vol. 1",
+        "url": "https://open.spotify.com/album/1iPSesJcmwNFWQtM8PTNOE"
+      },
+      "artists": [
+        {
+          "name": "Noah Derksen",
+          "url": "https://open.spotify.com/artist/31wEHfLGUKIlJAayR6K936"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220130,
+      "name": "Be Thou My Vision",
+      "url": "https://open.spotify.com/track/5N0QwpHVdxSPFZUKwgJDDm"
+    },
+    {
+      "album": {
         "name": "Like Flowers In The Sun",
         "url": "https://open.spotify.com/album/4nbH1p3U2Dy1qYITuu3rff"
       },
@@ -636,7 +654,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 238571,
       "name": "Be With You",
       "url": "https://open.spotify.com/track/2GNV0qwulPbZTDZUb1XR2b"
@@ -792,7 +810,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 247645,
       "name": "Blessed Jesus",
       "url": "https://open.spotify.com/track/4qf15MR21XysuAgjIUddLL"
@@ -894,7 +912,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 201830,
       "name": "Breathe On Me, Breath Of God",
       "url": "https://open.spotify.com/track/5obRW0OPQ5SDXWN55mtLLk"
@@ -1348,7 +1366,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 266815,
       "name": "Cutting Through",
       "url": "https://open.spotify.com/track/3VLyEMI7b12KZFbaMa36YK"
@@ -1406,7 +1424,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 204474,
       "name": "Daydreamer",
       "url": "https://open.spotify.com/track/3NO32PfjA7FGJ0CTppnE4F"
@@ -1576,7 +1594,7 @@
       ],
       "date_added": "2026-07-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 227499,
       "name": "Easily",
       "url": "https://open.spotify.com/track/3LVrJBgiKuB7g8g65rg7ny"
@@ -1901,6 +1919,28 @@
     },
     {
       "album": {
+        "name": "Feels Like Falling",
+        "url": "https://open.spotify.com/album/2aHFDjLdxb8SHB9N4XcWe0"
+      },
+      "artists": [
+        {
+          "name": "Pat Barrett",
+          "url": "https://open.spotify.com/artist/0289SkqAn0iOohwm0pIHv3"
+        },
+        {
+          "name": "Abbie Gamboa",
+          "url": "https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260003,
+      "name": "Feels Like Falling",
+      "url": "https://open.spotify.com/track/4PN8GHFYyG34DMl8I60BB4"
+    },
+    {
+      "album": {
         "name": "Final Word",
         "url": "https://open.spotify.com/album/1bLZPTCM0Uj3v4PPBGnZs2"
       },
@@ -2199,6 +2239,28 @@
     },
     {
       "album": {
+        "name": "Guiding Light",
+        "url": "https://open.spotify.com/album/47UGV6Tm1wcYQrTfe7ugtl"
+      },
+      "artists": [
+        {
+          "name": "Taylor Armstrong",
+          "url": "https://open.spotify.com/artist/3CVk2LzA3zH6FBAXuPbnhc"
+        },
+        {
+          "name": "Callan Brown",
+          "url": "https://open.spotify.com/artist/1KQTt65tDsEgrbihGs4ruu"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196159,
+      "name": "Garden",
+      "url": "https://open.spotify.com/track/1L3I1QhP7jcab3CC0HldHG"
+    },
+    {
+      "album": {
         "name": "Give Me Rest",
         "url": "https://open.spotify.com/album/6QOasW9GKveRo6nthEHswG"
       },
@@ -2268,6 +2330,24 @@
       "duration_ms": 179817,
       "name": "God Has Done",
       "url": "https://open.spotify.com/track/3k3Ax0x2M9OJGLOEtix5YB"
+    },
+    {
+      "album": {
+        "name": "God I'm Just Grateful",
+        "url": "https://open.spotify.com/album/3Ku3hlCOpPp4pUzvb7ZKx0"
+      },
+      "artists": [
+        {
+          "name": "Lullapop",
+          "url": "https://open.spotify.com/artist/1sJhbiQRSIKZeTYEZfzBSV"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154213,
+      "name": "God I'm Just Grateful",
+      "url": "https://open.spotify.com/track/4UzaGrTkBWWbcyv41YMeCi"
     },
     {
       "album": {
@@ -2498,7 +2578,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 243822,
       "name": "Goodness of God",
       "url": "https://open.spotify.com/track/2qVj8JCKMT7Wcj7SJ7Oeb7"
@@ -2578,7 +2658,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 318965,
       "name": "Gratitude",
       "url": "https://open.spotify.com/track/3FvpX0zfooH9UbIhwvLNnk"
@@ -2694,6 +2774,28 @@
       "duration_ms": 242802,
       "name": "Grow",
       "url": "https://open.spotify.com/track/3GjoGczThdMtoUxdI3Vci9"
+    },
+    {
+      "album": {
+        "name": "Guiding Light",
+        "url": "https://open.spotify.com/album/5htFpjtcridl2vawGuw1Lh"
+      },
+      "artists": [
+        {
+          "name": "Taylor Armstrong",
+          "url": "https://open.spotify.com/artist/3CVk2LzA3zH6FBAXuPbnhc"
+        },
+        {
+          "name": "Callan Brown",
+          "url": "https://open.spotify.com/artist/1KQTt65tDsEgrbihGs4ruu"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251874,
+      "name": "Guiding Light",
+      "url": "https://open.spotify.com/track/2N0HBfhjCEeT7vIm23cOfc"
     },
     {
       "album": {
@@ -2821,6 +2923,24 @@
     },
     {
       "album": {
+        "name": "Haven't Found It Yet",
+        "url": "https://open.spotify.com/album/7ktteunw3Ufv51YmMDzOVB"
+      },
+      "artists": [
+        {
+          "name": "ELEANOR",
+          "url": "https://open.spotify.com/artist/3UVUrKoUvZqGbIOUj9Lcvi"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220299,
+      "name": "Haven't Found It Yet",
+      "url": "https://open.spotify.com/track/71QuZXl0jPv8Z9r8QOUcmP"
+    },
+    {
+      "album": {
         "name": "Facing A Task Unfinished",
         "url": "https://open.spotify.com/album/4iaznzAVvJg550xaOBDKOz"
       },
@@ -2872,6 +2992,24 @@
       "duration_ms": 458797,
       "name": "Heal My Heart - Live",
       "url": "https://open.spotify.com/track/7EbF54zVBIs1mGRMgbsDPz"
+    },
+    {
+      "album": {
+        "name": "Healing Is Hard",
+        "url": "https://open.spotify.com/album/4N5K7Gp4dbsmTi6rCOBmqy"
+      },
+      "artists": [
+        {
+          "name": "Sarah Juers",
+          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234843,
+      "name": "Healing Is Hard",
+      "url": "https://open.spotify.com/track/1xX2w5fnmIULAAkuzv7eoR"
     },
     {
       "album": {
@@ -3238,7 +3376,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 259320,
       "name": "Holy Spirit",
       "url": "https://open.spotify.com/track/3ieZKzOXRcatnt3cfFucDF"
@@ -3328,7 +3466,7 @@
       ],
       "date_added": "2025-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 126000,
       "name": "How Long?",
       "url": "https://open.spotify.com/track/0q26Gae4J6oq6BswvzIu2l"
@@ -3578,7 +3716,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 245989,
       "name": "I Remind Myself - Live",
       "url": "https://open.spotify.com/track/1u0bArttdfyhYH29gR23Zu"
@@ -3730,7 +3868,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 280000,
       "name": "I Will Praise",
       "url": "https://open.spotify.com/track/2U2YYBAwlnNZiwNeu3Q0m9"
@@ -3838,7 +3976,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 229800,
       "name": "If it wasn't for Jesus",
       "url": "https://open.spotify.com/track/7FVckXqUw0kkUU00TxCvV4"
@@ -4452,7 +4590,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 218490,
       "name": "Lamb of God",
       "url": "https://open.spotify.com/track/1dg1IAHj1NRh453WjXTrTC"
@@ -4686,7 +4824,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 379146,
       "name": "Let There Be Light - in lieu of me",
       "url": "https://open.spotify.com/track/5X3vJE1gKlTDRIcgHkOAGP"
@@ -4780,7 +4918,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 192500,
       "name": "Like Everybody Else",
       "url": "https://open.spotify.com/track/2aOAMQcIW3tiPNomNPsuZy"
@@ -5066,7 +5204,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 227905,
       "name": "Mama's Lullaby",
       "url": "https://open.spotify.com/track/39diXITaT6gpNPXv1cJu5F"
@@ -5942,7 +6080,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 680756,
       "name": "One Desire - Live in the UK",
       "url": "https://open.spotify.com/track/7CGPhZmitIUvbylF9ilOSj"
@@ -6182,7 +6320,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 92759,
       "name": "Peace",
       "url": "https://open.spotify.com/track/5OlA8wCfwEyKh3ZZdCUjxf"
@@ -6542,7 +6680,7 @@
       ],
       "date_added": "2025-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 378181,
       "name": "Precious Wine",
       "url": "https://open.spotify.com/track/0nkjRQ02czr5R11E0EeWCb"
@@ -7049,6 +7187,24 @@
     },
     {
       "album": {
+        "name": "saturday",
+        "url": "https://open.spotify.com/album/0UaGwKMT19eb7ai6Y1KAZs"
+      },
+      "artists": [
+        {
+          "name": "Destiny Barber",
+          "url": "https://open.spotify.com/artist/7FlCSmiwJj4nzXSq4VWdkq"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210684,
+      "name": "saturday",
+      "url": "https://open.spotify.com/track/6lXrSyrS4HVSCafgBLh79j"
+    },
+    {
+      "album": {
         "name": "Savior More Than Life",
         "url": "https://open.spotify.com/album/2cdrRPuiOLwCgIc0kOV2UJ"
       },
@@ -7340,7 +7496,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 208291,
       "name": "Simple Phrase",
       "url": "https://open.spotify.com/track/40qhVgofNyNm86szSXNQBi"
@@ -7432,7 +7588,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 298666,
       "name": "Sleep (Psalm 127)",
       "url": "https://open.spotify.com/track/0Ud2EiR6QtTSAeGKWriTUk"
@@ -7648,7 +7804,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 208000,
       "name": "Sparrows - Acoustic",
       "url": "https://open.spotify.com/track/5GthXBUgkvddK66Z609MoZ"
@@ -8042,7 +8198,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 267401,
       "name": "Thank God I'm Not Alone - From Claire's Phone",
       "url": "https://open.spotify.com/track/6evLRCoKGHIJwz7AaBuzHx"
@@ -8466,7 +8622,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-19",
+      "date_removed": null,
       "duration_ms": 159114,
       "name": "time",
       "url": "https://open.spotify.com/track/1DG2t1GISCkpTrgj0imoYk"
@@ -8528,7 +8684,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 219402,
       "name": "Tomorrow Mind",
       "url": "https://open.spotify.com/track/4uRn1bBTKoYX3VukJW7F0U"
@@ -8598,6 +8754,24 @@
       "duration_ms": 299453,
       "name": "Tremble",
       "url": "https://open.spotify.com/track/0RGIthuwU7fubTalnVc5fl"
+    },
+    {
+      "album": {
+        "name": "Trust In God (Tis So Sweet)",
+        "url": "https://open.spotify.com/album/5qhHKCqgZycfGUT7zN3rMa"
+      },
+      "artists": [
+        {
+          "name": "Michael Bethany",
+          "url": "https://open.spotify.com/artist/6leYBoSGoXZllPhCTjKtQe"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 603806,
+      "name": "Trust In God (Tis So Sweet)",
+      "url": "https://open.spotify.com/track/41DQ16fiWPk9SgoZekdMey"
     },
     {
       "album": {
@@ -8928,7 +9102,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 350000,
       "name": "We Won't Stop - Acoustic",
       "url": "https://open.spotify.com/track/7Bucwnt6BtdBN2Jqow81mS"
@@ -9386,7 +9560,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 274657,
       "name": "Wonderful, Wonderful Lord (Ps 139)",
       "url": "https://open.spotify.com/track/49Hi599ZbDEN4T4KkEqM4E"
@@ -9510,7 +9684,7 @@
       ],
       "date_added": "2025-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 202333,
       "name": "Yesterday, Today, & Tomorrow",
       "url": "https://open.spotify.com/track/1LJsJnjyc4TvEhNNzfS5Vb"

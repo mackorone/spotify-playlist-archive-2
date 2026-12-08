@@ -1,6 +1,6 @@
 {
   "description": "Ryan Fidelis e mais artistas da cultura preta brasileira, puxando o bonde pra geral ganhar o mund\u00e3o.",
-  "num_followers": 441689,
+  "num_followers": 441617,
   "original_name": "AMPLIFIKA",
   "owner": {
     "name": "Spotify",
@@ -347,6 +347,42 @@
     {
       "added_at": "2026-12-04 19:38:53",
       "album": {
+        "name": "Mixtape Supernova Vol.2",
+        "url": "https://open.spotify.com/album/16e1Mdi0PWuKDyZbCwXH22"
+      },
+      "artists": [
+        {
+          "name": "Supernova Ent",
+          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
+        },
+        {
+          "name": "Veigh",
+          "url": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
+        },
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        },
+        {
+          "name": "Ghard",
+          "url": "https://open.spotify.com/artist/32U24zpBrDLj0KMppA1bKf"
+        },
+        {
+          "name": "Niink",
+          "url": "https://open.spotify.com/artist/6MQ7E3HXWR3Djm3miL79mn"
+        },
+        {
+          "name": "G.A",
+          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
+        }
+      ],
+      "duration_ms": 251648,
+      "name": "Tabuleiro",
+      "url": "https://open.spotify.com/track/6iIQGSyDrlT6VIEYQqKmVr"
+    },
+    {
+      "added_at": "2026-12-04 19:38:53",
+      "album": {
         "name": "ZAZA",
         "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
       },
@@ -431,42 +467,6 @@
     {
       "added_at": "2026-12-04 19:38:53",
       "album": {
-        "name": "Mixtape Supernova Vol.2",
-        "url": "https://open.spotify.com/album/16e1Mdi0PWuKDyZbCwXH22"
-      },
-      "artists": [
-        {
-          "name": "Supernova Ent",
-          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
-        },
-        {
-          "name": "Veigh",
-          "url": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
-        },
-        {
-          "name": "NandaTsunami",
-          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
-        },
-        {
-          "name": "Ghard",
-          "url": "https://open.spotify.com/artist/32U24zpBrDLj0KMppA1bKf"
-        },
-        {
-          "name": "Niink",
-          "url": "https://open.spotify.com/artist/6MQ7E3HXWR3Djm3miL79mn"
-        },
-        {
-          "name": "G.A",
-          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
-        }
-      ],
-      "duration_ms": 251648,
-      "name": "Tabuleiro",
-      "url": "https://open.spotify.com/track/6iIQGSyDrlT6VIEYQqKmVr"
-    },
-    {
-      "added_at": "2026-12-04 19:38:53",
-      "album": {
         "name": "SEM ESTRESSE",
         "url": "https://open.spotify.com/album/3C7I3CVyHFbTtpFdIcxMpl"
       },
@@ -483,22 +483,6 @@
       "duration_ms": 130285,
       "name": "JA FAZEM HORAS",
       "url": "https://open.spotify.com/track/3ktjRiYWnKIJv277yiaDGC"
-    },
-    {
-      "added_at": "2026-12-04 19:38:53",
-      "album": {
-        "name": "ZAZA",
-        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
-      },
-      "artists": [
-        {
-          "name": "IZA",
-          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
-        }
-      ],
-      "duration_ms": 198175,
-      "name": "Zaza",
-      "url": "https://open.spotify.com/track/4DsxUkkPv7SPXTxMuVUW1A"
     },
     {
       "added_at": "2026-12-04 19:38:53",
@@ -523,6 +507,22 @@
       "duration_ms": 152158,
       "name": "Number One",
       "url": "https://open.spotify.com/track/72han37EfWVjoOVJbHKdfe"
+    },
+    {
+      "added_at": "2026-12-04 19:38:53",
+      "album": {
+        "name": "ZAZA",
+        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
+      },
+      "artists": [
+        {
+          "name": "IZA",
+          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
+        }
+      ],
+      "duration_ms": 198175,
+      "name": "Zaza",
+      "url": "https://open.spotify.com/track/4DsxUkkPv7SPXTxMuVUW1A"
     },
     {
       "added_at": "2026-12-04 19:38:53",
@@ -579,42 +579,6 @@
     {
       "added_at": "2026-12-04 19:38:53",
       "album": {
-        "name": "Sem Sentimento",
-        "url": "https://open.spotify.com/album/6cKl9wlnEI5KTwdBtW3FwG"
-      },
-      "artists": [
-        {
-          "name": "Vulgo FK",
-          "url": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
-        },
-        {
-          "name": "DU'L",
-          "url": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
-        },
-        {
-          "name": "MC GP",
-          "url": "https://open.spotify.com/artist/5s27i7oqhNWIcE4HeoVdq0"
-        },
-        {
-          "name": "Pedro Lotto",
-          "url": "https://open.spotify.com/artist/23ot0eI6ByBW6LrlBfr2bm"
-        },
-        {
-          "name": "Toledo",
-          "url": "https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30"
-        },
-        {
-          "name": "Galdino",
-          "url": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
-        }
-      ],
-      "duration_ms": 132244,
-      "name": "Sem Sentimento",
-      "url": "https://open.spotify.com/track/37J7T56pGfgnQQMlAqdrGt"
-    },
-    {
-      "added_at": "2026-12-04 19:38:53",
-      "album": {
         "name": "CHTC?",
         "url": "https://open.spotify.com/album/1vEV2f6XN0j4hhDHIXf5I4"
       },
@@ -667,6 +631,42 @@
       "duration_ms": 210461,
       "name": "AL\u00d4 BM",
       "url": "https://open.spotify.com/track/23itiyhnoZyJkqxJiBowMp"
+    },
+    {
+      "added_at": "2026-12-04 19:38:53",
+      "album": {
+        "name": "Sem Sentimento",
+        "url": "https://open.spotify.com/album/6cKl9wlnEI5KTwdBtW3FwG"
+      },
+      "artists": [
+        {
+          "name": "Vulgo FK",
+          "url": "https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0"
+        },
+        {
+          "name": "DU'L",
+          "url": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
+        },
+        {
+          "name": "MC GP",
+          "url": "https://open.spotify.com/artist/5s27i7oqhNWIcE4HeoVdq0"
+        },
+        {
+          "name": "Pedro Lotto",
+          "url": "https://open.spotify.com/artist/23ot0eI6ByBW6LrlBfr2bm"
+        },
+        {
+          "name": "Toledo",
+          "url": "https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30"
+        },
+        {
+          "name": "Galdino",
+          "url": "https://open.spotify.com/artist/0WvTL8PecsD3VxRGuHdSxj"
+        }
+      ],
+      "duration_ms": 132244,
+      "name": "Sem Sentimento",
+      "url": "https://open.spotify.com/track/37J7T56pGfgnQQMlAqdrGt"
     },
     {
       "added_at": "2026-12-04 19:38:53",
@@ -739,6 +739,30 @@
     {
       "added_at": "2026-12-04 19:38:53",
       "album": {
+        "name": "Como Descobrir",
+        "url": "https://open.spotify.com/album/2ovQQ83IF43peVUyEeLjra"
+      },
+      "artists": [
+        {
+          "name": "Pitiko",
+          "url": "https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn"
+        },
+        {
+          "name": "OfcNgtl",
+          "url": "https://open.spotify.com/artist/6rsTqpNzgrRmUI9KMuWKKU"
+        },
+        {
+          "name": "Pedro Apoema",
+          "url": "https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "Como Descobrir",
+      "url": "https://open.spotify.com/track/1epYqXNX0CfLidTDuVFuk8"
+    },
+    {
+      "added_at": "2026-12-04 19:38:53",
+      "album": {
         "name": "Novo Testamento",
         "url": "https://open.spotify.com/album/490tyTcKwuwqzxLu3ij7D5"
       },
@@ -763,30 +787,6 @@
       "duration_ms": 156374,
       "name": "Sob a luz do seu olhar",
       "url": "https://open.spotify.com/track/68SClB1WYtJnapn6I7Spmk"
-    },
-    {
-      "added_at": "2026-12-04 19:38:53",
-      "album": {
-        "name": "Como Descobrir",
-        "url": "https://open.spotify.com/album/2ovQQ83IF43peVUyEeLjra"
-      },
-      "artists": [
-        {
-          "name": "Pitiko",
-          "url": "https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn"
-        },
-        {
-          "name": "OfcNgtl",
-          "url": "https://open.spotify.com/artist/6rsTqpNzgrRmUI9KMuWKKU"
-        },
-        {
-          "name": "Pedro Apoema",
-          "url": "https://open.spotify.com/artist/1eJwhQn6j41JvgXfWeh2g0"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "Como Descobrir",
-      "url": "https://open.spotify.com/track/1epYqXNX0CfLidTDuVFuk8"
     },
     {
       "added_at": "2026-12-04 19:38:53",
@@ -1119,30 +1119,6 @@
     {
       "added_at": "2026-12-04 19:38:53",
       "album": {
-        "name": "EU SEI QUE N\u00c3O \u00c9 VERDADE",
-        "url": "https://open.spotify.com/album/6wp5YPmGAp8kWOTZZZWAMA"
-      },
-      "artists": [
-        {
-          "name": "Dnovaees",
-          "url": "https://open.spotify.com/artist/7DHre7bKPEWr38qMcFiwk3"
-        },
-        {
-          "name": "Yuri Redicopa",
-          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
-        },
-        {
-          "name": "GEXIS",
-          "url": "https://open.spotify.com/artist/0v6hypyGUeuKpNnNeL8APU"
-        }
-      ],
-      "duration_ms": 157612,
-      "name": "EU SEI QUE N\u00c3O \u00c9 VERDADE",
-      "url": "https://open.spotify.com/track/7BFHyreoRx5ZJclWmyYkWW"
-    },
-    {
-      "added_at": "2026-12-04 19:38:53",
-      "album": {
         "name": "A Pagodeira (Ao vivo)",
         "url": "https://open.spotify.com/album/61erIGUIWd2zHF7KTaR9Xx"
       },
@@ -1163,6 +1139,30 @@
       "duration_ms": 215196,
       "name": "A Pagodeira - Ao Vivo",
       "url": "https://open.spotify.com/track/2nNxtJ8Ce702sXXbVBwvW6"
+    },
+    {
+      "added_at": "2026-12-04 19:38:53",
+      "album": {
+        "name": "EU SEI QUE N\u00c3O \u00c9 VERDADE",
+        "url": "https://open.spotify.com/album/6wp5YPmGAp8kWOTZZZWAMA"
+      },
+      "artists": [
+        {
+          "name": "Dnovaees",
+          "url": "https://open.spotify.com/artist/7DHre7bKPEWr38qMcFiwk3"
+        },
+        {
+          "name": "Yuri Redicopa",
+          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
+        },
+        {
+          "name": "GEXIS",
+          "url": "https://open.spotify.com/artist/0v6hypyGUeuKpNnNeL8APU"
+        }
+      ],
+      "duration_ms": 157612,
+      "name": "EU SEI QUE N\u00c3O \u00c9 VERDADE",
+      "url": "https://open.spotify.com/track/7BFHyreoRx5ZJclWmyYkWW"
     }
   ],
   "unique_name": "AMPLIFIKA",

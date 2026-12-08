@@ -4,7 +4,7 @@
 
 > Hypnotic melodic and afro <a href="spotify:genre:house">house</a> to light up the night.
 
-1,223 songs - 4 day 2 hr 8 min
+1,224 songs - 4 day 2 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -825,7 +825,7 @@
 | [Palomita](https://open.spotify.com/track/5xWzVhDpu6hpcoiO2euL8u) | [Nu](https://open.spotify.com/artist/5tY2sa8I11tpMuhU9onQ6e) | [Endup](https://open.spotify.com/album/4pQWoTRfKzUqH1Zw61czo6) | 8:03 | 2022-07-01 | 2023-09-30 |
 | [Pamparis](https://open.spotify.com/track/7irDOF7IcDhfoQ14kFdpOu) | [Sébastien Léger](https://open.spotify.com/artist/17j0kFtqn9Fss3D916jSlp) | [Pampa EP](https://open.spotify.com/album/10LQNgzRkFqvJwFhKOxTjB) | 8:11 | 2022-02-25 | 2022-07-27 |
 | [Pangea \(feat\. Nathan Nicholson\)](https://open.spotify.com/track/1w80DqxaVfyjXaIo4nL3wr) | [Mahmut Orhan](https://open.spotify.com/artist/3t8WiyalpvnB9AObcMufiE), [Nathan Nicholson](https://open.spotify.com/artist/4q8SjmBr5X7DUmVvrnNrsd) | [Pangea](https://open.spotify.com/album/4xc2sZ2CFUKNLdhuivcP0o) | 4:01 | 2024-03-22 | 2024-09-12 |
-| [Pans Of Death](https://open.spotify.com/track/7xcyrOG8Hx9qHbf7JRx31T) | [MAFRO](https://open.spotify.com/artist/2Y9v3pyVuYM0o8bSLAUUZm), [TSHA](https://open.spotify.com/artist/2kLa7JZu4Ijdz1Gle2khZh) | [AD02: Pans Of Death / Rounds](https://open.spotify.com/album/4d74veTXh1r6jtpLaH1fNL) | 5:20 | 2025-08-15 |  |
+| [Pans Of Death](https://open.spotify.com/track/7xcyrOG8Hx9qHbf7JRx31T) | [MAFRO](https://open.spotify.com/artist/2Y9v3pyVuYM0o8bSLAUUZm), [TSHA](https://open.spotify.com/artist/2kLa7JZu4Ijdz1Gle2khZh) | [AD02: Pans Of Death / Rounds](https://open.spotify.com/album/4d74veTXh1r6jtpLaH1fNL) | 5:20 | 2025-08-15 | 2026-12-08 |
 | [Papele](https://open.spotify.com/track/1KgnEtrsijfpDhGO7Sl63M) | [Lanns](https://open.spotify.com/artist/2alKnU6Zf9XMBnqbMRSY10) | [Papele](https://open.spotify.com/album/1svm8nghOHjB2b2sBQTtmA) | 3:31 | 2026-07-10 | 2026-07-19 |
 | [Paradise \- Chambord Remix](https://open.spotify.com/track/5RzQkSgX1TjGUtnzgFOkzY) | [Martin Solveig](https://open.spotify.com/artist/1bj5GrcLom5gZFF5t949Xl), [Chambord](https://open.spotify.com/artist/5S5jGEkiJMWHt6XYasZOLJ) | [Paradise \(Chambord Remix\)](https://open.spotify.com/album/4rHpK2TRa26iJnqVDgc9Q5) | 4:17 | 2024-04-26 | 2024-06-29 |
 | [PARTYGYAL](https://open.spotify.com/track/46Cu4xavDB7pcejde1ldMA) | [MOLIY](https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK), [bees & honey](https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi) | [PARTYGYAL](https://open.spotify.com/album/58KANh9hTj5sxFClFIuTty) | 2:47 | 2026-02-27 |  |
@@ -1145,6 +1145,7 @@
 | [Vele Uyena \(Risk It All\) \(feat\. Elaine, JAZZWRLD, Thukuthela & Solaariss\)](https://open.spotify.com/track/1YwkMl9hCzyinkiioqo6kl) | [Skyla Tylaa](https://open.spotify.com/artist/65nasTOHBmMP0qoo6Xa245), [Elaine](https://open.spotify.com/artist/5ZkuGe2wkDbeL8JmmhvMOx), [JAZZWRLD](https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz), [Thukuthela](https://open.spotify.com/artist/4yNx0crmKm3VRGTjWR1L3n), [Solaariss](https://open.spotify.com/artist/1GskkPL2vDRKoWKD0BwV9y) | [Vele Uyena \(Risk It All\) \(feat\. Elaine, JAZZWRLD, Thukuthela & Solaariss\)](https://open.spotify.com/album/7weLnc8ITNXPCwG2tVxUXs) | 6:14 | 2025-11-14 | 2026-11-14 |
 | [Ventilate \- Monkey Safari Remix](https://open.spotify.com/track/0Z5tX9Zem4HOMnCJGEr4GC) | [Parra for Cuva](https://open.spotify.com/artist/238y1dKPtMeFEpX3Y6H1Vr), [Monkey Safari](https://open.spotify.com/artist/5zovXI5By2gUhdr7EByjLa) | [Ventilate \(Monkey Safari Remix\)](https://open.spotify.com/album/4MsCxCQwdgyNdI7MMnMA9r) | 7:56 | 2024-08-16 | 2024-12-14 |
 | [Venus](https://open.spotify.com/track/7L567iPcbnYYpmfduZsj8n) | [Oliver Koletzki](https://open.spotify.com/artist/1WjBIvYAnZTkTh5UiZNwlR), [Niko Schwind](https://open.spotify.com/artist/4jPpDbD1ERO3zjBon97ECM) | [Celestial Bodies](https://open.spotify.com/album/2kySDejbrQxj5HGuhXUXyT) | 6:23 | 2023-02-17 | 2023-04-21 |
+| [Vermelho e Branco](https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN) | [Ninos Du Brasil](https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa) | [Ordem Micelial](https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1) | 4:26 | 2026-12-04 |  |
 | [Viking](https://open.spotify.com/track/0SD82lVuflMLT8S4BamWtp) | [Adam Husa](https://open.spotify.com/artist/0fLNKqkCYBUhjSHX3yVZ3i), [M O N I T O R S](https://open.spotify.com/artist/6ZxQphvx5MuI3m1xzHSE6C) | [Viking](https://open.spotify.com/album/5J4gonRmEDbWf0bdqBaph7) | 6:58 | 2021-04-21 | 2022-06-30 |
 | [Visions](https://open.spotify.com/track/34Q9Ai7qwAYdFnFegPxeqD) | [Rodriguez Jr.](https://open.spotify.com/artist/6Th7POyVfZgiHJQ64ddV5Y), [Liset Alea](https://open.spotify.com/artist/3a8PdRbZ7j6TigKKUukGqv), [RJLA](https://open.spotify.com/artist/5kNFgh5lrjDoe6HtpTzRHf) | [Visions](https://open.spotify.com/album/0uiBVJj45bQNSh0kYsUnav) | 3:31 | 2023-05-05 | 2023-06-06 |
 | [Voices](https://open.spotify.com/track/453srtIQeJkXx3xbPZC6Pv) | [Jamek Ortega](https://open.spotify.com/artist/0z4954ccQLUdwTHCSMXtem) | [Voices](https://open.spotify.com/album/7CBAW6Fk7QWpu96q4Vxi9b) | 4:58 | 2024-07-12 | 2025-06-04 |

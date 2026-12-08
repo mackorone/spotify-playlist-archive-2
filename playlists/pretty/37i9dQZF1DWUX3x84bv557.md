@@ -4,18 +4,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUX3x84bv557.md) - [plain]
 
 > Frisse Nederlandse pop\. Cover: Zoë Tauran
 
-[Spotify](https://open.spotify.com/user/spotify) - 245,877 likes - 90 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 245,837 likes - 90 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Mama’s Boy](https://open.spotify.com/track/1IvSecMshkWk1khhk0OTiH) | [Zoë Tauran](https://open.spotify.com/artist/5fg02ZNJViLdPyxJnRdcsi) | [Mama’s Boy](https://open.spotify.com/album/7en0My7lsVzWxdbNkfnYoP) | 2:41 |
-| 2 | [Blauwdruk](https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO) | [Pommelien Thijs](https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b) | [Wachten op Gedoe \(DELUXE\)](https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79) | 3:39 |
+| 2 | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE) | [Rene Froger](https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb), [Tino Martin](https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4) | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw) | 3:00 |
 | 3 | [Een plekje voor jou](https://open.spotify.com/track/5XuqYG9dlFW5FibNXXOoLD) | [Paskal Jakobsen](https://open.spotify.com/artist/22shUi37uDfZmZQ8H6YuWr) | [Kleine onmacht](https://open.spotify.com/album/3wpc3KvXGEIr42rhBxMR5j) | 3:40 |
-| 4 | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE) | [Rene Froger](https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb), [Tino Martin](https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4) | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw) | 3:00 |
+| 4 | [Blauwdruk](https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO) | [Pommelien Thijs](https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b) | [Wachten op Gedoe \(DELUXE\)](https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79) | 3:39 |
 | 5 | [Dat Ik Je Zie](https://open.spotify.com/track/64vwRYnUDKYLFMyeioYbgc) | [Mart Hoogkamer](https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa), [Jennifer](https://open.spotify.com/artist/3LdfkUJyJmYBCtY7RQ8lKa) | [Dat Ik Je Zie](https://open.spotify.com/album/7E6x182kA3x2OYMWYQ6KZS) | 2:40 |
 | 6 | [Wie Anders](https://open.spotify.com/track/6Ls19nMcXyvxP3sw4N4mWh) | [Suzan & Freek](https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh) | [Pijnstiller](https://open.spotify.com/album/5QM6B3t3Efdnq2X3vde6ml) | 2:45 |
-| 7 | [Jupiter](https://open.spotify.com/track/1TvmQEiHOdQIhQXpHcXycs) | [Nienke Leone](https://open.spotify.com/artist/1s26JLsXSP2wyCoywwPF46) | [Jupiter](https://open.spotify.com/album/24IAcGCzlZIPiGoKIFv5Ku) | 3:55 |
-| 8 | [Woordenboek](https://open.spotify.com/track/316UlWkv4Fyx393wrNWeQ0) | [Jopke](https://open.spotify.com/artist/2JA0qfHxIxKrjOj1YCuh9D), [Diggy Dex](https://open.spotify.com/artist/4XQhU3S4TyPkiPIsSu2hmA) | [Woordenboek](https://open.spotify.com/album/5erv7KBMG9IYkUft0zqsqY) | 3:21 |
+| 7 | [Woordenboek](https://open.spotify.com/track/316UlWkv4Fyx393wrNWeQ0) | [Jopke](https://open.spotify.com/artist/2JA0qfHxIxKrjOj1YCuh9D), [Diggy Dex](https://open.spotify.com/artist/4XQhU3S4TyPkiPIsSu2hmA) | [Woordenboek](https://open.spotify.com/album/5erv7KBMG9IYkUft0zqsqY) | 3:21 |
+| 8 | [Jupiter](https://open.spotify.com/track/1TvmQEiHOdQIhQXpHcXycs) | [Nienke Leone](https://open.spotify.com/artist/1s26JLsXSP2wyCoywwPF46) | [Jupiter](https://open.spotify.com/album/24IAcGCzlZIPiGoKIFv5Ku) | 3:55 |
 | 9 | [Zolang Als Het Kan](https://open.spotify.com/track/1j8CnoN2fMtPrAbxJEs5iW) | [Zoë Livay](https://open.spotify.com/artist/2avtvk1ZeiEf3wZ8dE8JfE) | [Zolang Als Het Kan](https://open.spotify.com/album/0mhKIkLsJZUJ60YqxHTJ8b) | 3:00 |
 | 10 | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/track/2qoa8BDGy8kiW2GsPiQcLU) | [Kris Kross Amsterdam](https://open.spotify.com/artist/4LcUpNlXFEleaLlelmkv2R), [Carel](https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [Hoe Ik Je Loev \(CRUSH\)](https://open.spotify.com/album/72OEaD0vFVuyOFrEk52kpN) | 2:04 |
 | 11 | [ik zou het doen](https://open.spotify.com/track/2m1EW4cUrOQ6WwVe10j7BC) | [Babet](https://open.spotify.com/artist/2Zx5UnYsOJTrLB7EerhsJh) | [ik zou het doen](https://open.spotify.com/album/5BvvygbagbiSK66SRAiYNx) | 2:59 |
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUX3x84bv557.md) - [plain]
 | 89 | [nari](https://open.spotify.com/track/4t8pC46YO3f9mP8PMhHsJw) | [KATNUF](https://open.spotify.com/artist/4xDh11zptvPADSQxvbiClo) | [49](https://open.spotify.com/album/7k7sdwAHlpqWW9fmxmn6w6) | 2:19 |
 | 90 | [Mijn Altijd](https://open.spotify.com/track/0TWNhgLQP4r62PWXUtKKvS) | [Kiya](https://open.spotify.com/artist/5AmyUXItyIVvSaIMO4seW9) | [Mijn Altijd](https://open.spotify.com/album/7o4l6tH73iPdfqC4Q3IRye) | 4:03 |
 
-Snapshot ID: `AAAAAPO05gy+NKZRueGiMwpVXa7dbruj`
+Snapshot ID: `AAAAAHFc8wRmyzCz7+AV7OaZTn7Z22au`

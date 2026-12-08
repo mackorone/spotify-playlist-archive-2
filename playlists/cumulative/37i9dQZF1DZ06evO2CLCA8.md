@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-141 songs - 8 hr 44 min
+142 songs - 8 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -101,7 +101,8 @@
 | [No Reason to Cry](https://open.spotify.com/track/0lG9clpLuNyQs9XfJd4EFF) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Mojo](https://open.spotify.com/album/1x0nxFkOWytBolK91qkUSJ) | 3:04 | 2022-03-29 | 2022-03-31 |
 | [Nowhere](https://open.spotify.com/track/61chTBkjt6A8GsrXOojdPV) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Damn The Torpedoes \(Deluxe Edition\)](https://open.spotify.com/album/708Whrc4abJEtqBINv9S2b) | 3:38 | 2022-08-15 | 2022-08-26 |
 | [Out In The Cold](https://open.spotify.com/track/3m8w70z3xjmSjpc30Bn2T2) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Into The Great Wide Open](https://open.spotify.com/album/42G5ULkCRRl3crJMlg6eKd) | 3:41 | 2022-01-16 | 2026-08-27 |
-| [Parade Of Loons](https://open.spotify.com/track/4d26ASDWApFAknkgKppZbk) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Parade Of Loons](https://open.spotify.com/album/0KK6yCEZxgq41fQibK2MQH) | 3:03 | 2026-09-20 |  |
+| [Parade Of Loons](https://open.spotify.com/track/4d26ASDWApFAknkgKppZbk) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Parade Of Loons](https://open.spotify.com/album/0KK6yCEZxgq41fQibK2MQH) | 3:03 | 2026-09-20 | 2026-12-08 |
+| [Parade Of Loons](https://open.spotify.com/track/6NJxM5Z57bRpwrfyxRk8EE) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [No Sleep Til L.A.](https://open.spotify.com/album/5y6CE4cFDzGnJ7EaLQXUv9) | 3:03 | 2026-12-08 |  |
 | [Pre\-Show \- Live At The Record Plant, Sausalito, CA / April 23, 1977](https://open.spotify.com/track/1atJvGCbhwNO0uMPPGQsTE) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Origins 1971\-1978](https://open.spotify.com/album/2yADEJKwZP4vta8iEKmG8z) | 0:44 | 2026-11-16 | 2026-12-02 |
 | [Rebels](https://open.spotify.com/track/1QN5cKoYlEkJ4aMBfqDqXe) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Southern Accents](https://open.spotify.com/album/2uslG8GJwri1ewdlK2Uuv4) | 5:21 | 2022-01-11 |  |
 | [Red River](https://open.spotify.com/track/2JnQvMvZyV8c2fiLMKHZ80) | [Tom Petty and the Heartbreakers](https://open.spotify.com/artist/4tX2TplrkIP4v05BNC903e) | [Hypnotic Eye](https://open.spotify.com/album/55dSc0Ry199sq95DwnHFFa) | 3:59 | 2022-01-11 | 2022-01-26 |

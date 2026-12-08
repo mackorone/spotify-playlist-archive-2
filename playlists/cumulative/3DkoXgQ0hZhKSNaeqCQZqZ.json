@@ -4197,6 +4197,32 @@
     },
     {
       "album": {
+        "name": "Furry Yuri Pirates From Outer Space",
+        "url": "https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd"
+      },
+      "artists": [
+        {
+          "name": "ivycomb",
+          "url": "https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo"
+        },
+        {
+          "name": "Stephanafro",
+          "url": "https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf"
+        },
+        {
+          "name": "OodleZz",
+          "url": "https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213694,
+      "name": "Furry Yuri Pirates From Outer Space",
+      "url": "https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm"
+    },
+    {
+      "album": {
         "name": "galaxy",
         "url": "https://open.spotify.com/album/7BBL1R0SvKo026lLHx2Ssl"
       },
@@ -8288,6 +8314,24 @@
       "duration_ms": 116276,
       "name": "Outside",
       "url": "https://open.spotify.com/track/0NZYY7pVDk67cx23sqLgjh"
+    },
+    {
+      "album": {
+        "name": "Signals",
+        "url": "https://open.spotify.com/album/4ZvOHUK6wHjlkKcSRnTKS0"
+      },
+      "artists": [
+        {
+          "name": "Keep it Together",
+          "url": "https://open.spotify.com/artist/3ofzJ1WKyqzCkAQLC9SIA8"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 316000,
+      "name": "Outside in",
+      "url": "https://open.spotify.com/track/7DqOPF90kzKS5P2sxeOhQg"
     },
     {
       "album": {

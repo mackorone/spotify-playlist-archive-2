@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWURyzas9h4zm.md) - [plain]
 
 > DJ JT \(JT\) and DJ Stevie J don’t hold back with modern rap on VCRR\. This needs to be turned all the way up!
 
-[Spotify](https://open.spotify.com/user/spotify) - 50,530 likes - 71 songs - 3 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,143 likes - 71 songs - 3 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

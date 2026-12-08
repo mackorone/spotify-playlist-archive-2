@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,926 songs - 7 day 1 hr 24 min
+2,927 songs - 7 day 1 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -446,6 +446,7 @@
 | [Chispeo ft\. Ovy On The Drums \- Spotify Singles](https://open.spotify.com/track/2xfDE32mrcMyk9MpBVfY0F) | [Loyal Lobos](https://open.spotify.com/artist/26BPVK55HCqiBNb32TXfBf), [Ovy On The Drums](https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA) | [Chispeo ft\. Ovy On The Drums \- Spotify Singles](https://open.spotify.com/album/19bgWVSbdr6hodfxeJd4wU) | 2:10 | 2025-10-19 |  |
 | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/track/0RoCz2k3evjds0GqgMuTEd) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [PROVAI WINTER](https://open.spotify.com/album/13s38xML9DeGXcV6IO6sGm) | 3:31 | 2025-12-19 |  |
 | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/track/2tGj48yEbynyn0L1wa1I78) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/album/4l2lAICEgG8GGUSVzJkBst) | 3:31 | 2025-11-25 |  |
+| [Christmas Together](https://open.spotify.com/track/54rDS7IEwKSIIDZdWK1vzT) | [Shwah](https://open.spotify.com/artist/3tKCUuSFC6w2dMOdxWDOVQ) | [Christmas Together](https://open.spotify.com/album/6fU7UwKdsK3dRV8hPcRU8B) | 2:34 | 2026-12-08 |  |
 | [Chuka Dub](https://open.spotify.com/track/0uDlzJXtsWKLZ1iWQDg3nJ) | [Foshan Roots](https://open.spotify.com/artist/0Erm3ZsKDZVUF4NdUMfYtj) | [Sky Warrior Dub](https://open.spotify.com/album/6mgr4wFK7XSJOdmapRBjun) | 4:05 | 2024-05-01 |  |
 | [Church State System \- Discomix](https://open.spotify.com/track/6PzqnS78TnwS3gHNE0rohw) | [Messian Dread](https://open.spotify.com/artist/04yVvk0AJ4uHQwNoQbXROj) | [Tunes For Thoughts](https://open.spotify.com/album/1N9A7fipWS65oAObMYN37U) | 5:59 | 2024-05-01 |  |
 | [Chuvas de abril](https://open.spotify.com/track/66A8XFJvC4j8OYJ9kkl4be) | [Alcantil](https://open.spotify.com/artist/2g8KRPdxvAcjJ1dd3k0XOY) | [Temporal](https://open.spotify.com/album/4epUfjHRYx9m7Z6l56G7Iq) | 2:07 | 2025-05-29 |  |
@@ -1803,7 +1804,7 @@
 | [Nunca existiu](https://open.spotify.com/track/7K8StUZmGTUCfz5tj5zE7z) | [Folk Soundtrack Band](https://open.spotify.com/artist/7msqMHsbi7Yvpy3gRfp31l), [Beto Carrara](https://open.spotify.com/artist/7A7ioygw9Zh8vJsOpSdlmW) | [Nunca existiu](https://open.spotify.com/album/6210vDcCo0uFR4kxpkQURI) | 2:44 | 2025-11-17 |  |
 | [Nura](https://open.spotify.com/track/1r0tSRtG85WzU8BXY9w3WP) | [Gary Tapiego](https://open.spotify.com/artist/73rYkLqdQlbp7BM6tDuo5v) | [Nura](https://open.spotify.com/album/3Qw5OcvnTYtXjU78OmDDwQ) | 2:00 | 2025-03-18 |  |
 | [Nutbush City Limits](https://open.spotify.com/track/06yREZ9X92R2e9RJpdzZ2O) | [Ike & Tina Turner](https://open.spotify.com/artist/1ZikppG9dPedbIgMfnfx8k) | [Tina!](https://open.spotify.com/album/6FkWiSUX7YAdxOlHPrIzMj) | 3:01 | 2024-03-04 |  |
-| [Näkemiin & Secundaa](https://open.spotify.com/track/3CKUOcYNNA7bwkmGO5Hq1l) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Dörf](https://open.spotify.com/album/7qBnyrXwtdNaGiv3PHh9QO) | 1:59 | 2026-09-23 | 2026-10-07 |
+| [Näkemiin & Secundaa](https://open.spotify.com/track/3CKUOcYNNA7bwkmGO5Hq1l) | [Muupe B\. Horto](https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa) | [Dörf](https://open.spotify.com/album/7qBnyrXwtdNaGiv3PHh9QO) | 1:59 | 2026-09-23 |  |
 | [O Desafio](https://open.spotify.com/track/6Oahw9RuzO5t6FAhBzto16) | [DJ Zonattão](https://open.spotify.com/artist/2cxBEPRf0CjXSaD7DiuLtT) | [Dj Zonattão & Liquid Souza Band](https://open.spotify.com/album/7E9a09zDefBbgF5WFVnHKq) | 3:20 | 2025-06-16 |  |
 | [O Desafio](https://open.spotify.com/track/6Yhtieupfq7WwgmZPpjyXC) | [DJ Zonattão](https://open.spotify.com/artist/2cxBEPRf0CjXSaD7DiuLtT) | [Dj Zonattão & Liquid Souza Band](https://open.spotify.com/album/5AsykpYGStzUL2uPQwiRtA) | 3:20 | 2026-03-16 |  |
 | [O Meri Jana](https://open.spotify.com/track/6JtzlQ3kRkfelRKK4NzpCk) | [sarkar\_1](https://open.spotify.com/artist/56k4VzCqc8VAxYH8F7Y4l5) | [O Meri Jana](https://open.spotify.com/album/5iknZYO2dtkvJAThkiYmVY) | 3:46 | 2026-05-26 |  |

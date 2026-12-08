@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Martin Garrix & Aitana, Karol G & La Obsesión, Ozuna & De La Rose, Morad y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 420,357 likes - 85 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,319 likes - 85 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

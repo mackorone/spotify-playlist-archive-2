@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFNY5PUODjKDb.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0Qs9QUukNfAmA58YskIxQE">Andrew Lloyd Webber</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 799 likes - 713 songs - 1 day 19 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 799 likes - 712 songs - 1 day 19 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -719,7 +719,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFNY5PUODjKDb.md) - [plain]
 | 709 | [Everything's Alright](https://open.spotify.com/track/2GfiQ5oeDlB9AK421FMD1F) | [Mouth](https://open.spotify.com/artist/2ADHiCFidM5yXZ24RTHKhb) | [Pure](https://open.spotify.com/album/4EjLxd7wFeWfYU4iy7mp0V) | 5:32 |
 | 710 | [25 Variations & Fugue on a Theme by Handel, Op\. 24: Variation 11 \(Live\)](https://open.spotify.com/track/1IsJpeRys71v20A89Td8kj) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Peter Katin](https://open.spotify.com/artist/7jFPEqM05olJW7Qrq2qsX8) | [Brahms: Piano works](https://open.spotify.com/album/77De17ZvWOOMu7ManEwX7E) | 0:52 |
 | 711 | [25 Variations & Fugue on a Theme by Handel, Op\. 24: Variation 19 \(Live\)](https://open.spotify.com/track/64pg1C8PidoMTZN56RSBuM) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Peter Katin](https://open.spotify.com/artist/7jFPEqM05olJW7Qrq2qsX8) | [Brahms: Piano works](https://open.spotify.com/album/77De17ZvWOOMu7ManEwX7E) | 0:56 |
-| 712 | [25 Variations & Fugue on a Theme by Handel, Op\. 24: Variation 20 \(Live\)](https://open.spotify.com/track/5YRuJsO7oLbVHxqrNtfd1n) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Peter Katin](https://open.spotify.com/artist/7jFPEqM05olJW7Qrq2qsX8) | [Brahms: Piano works](https://open.spotify.com/album/77De17ZvWOOMu7ManEwX7E) | 1:13 |
-| 713 | [25 Variations & Fugue on a Theme by Handel, Op\. 24: Variation 22 \(Live\)](https://open.spotify.com/track/58V97hKRlAax7UMPAGGbQl) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Peter Katin](https://open.spotify.com/artist/7jFPEqM05olJW7Qrq2qsX8) | [Brahms: Piano works](https://open.spotify.com/album/77De17ZvWOOMu7ManEwX7E) | 0:52 |
+| 712 | [25 Variations & Fugue on a Theme by Handel, Op\. 24: Variation 22 \(Live\)](https://open.spotify.com/track/58V97hKRlAax7UMPAGGbQl) | [Johannes Brahms](https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq), [Peter Katin](https://open.spotify.com/artist/7jFPEqM05olJW7Qrq2qsX8) | [Brahms: Piano works](https://open.spotify.com/album/77De17ZvWOOMu7ManEwX7E) | 0:52 |
 
-Snapshot ID: `AcjnsgAAAAAZZgJCgJETfyEssIEQA3yH`
+Snapshot ID: `AcjuQgAAAADIep8mJBiRhoXS6MKlBtnt`

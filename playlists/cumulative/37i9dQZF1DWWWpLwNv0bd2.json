@@ -1735,6 +1735,36 @@
     },
     {
       "album": {
+        "name": "Chinna Chinnatha (From \"Aagayam\")",
+        "url": "https://open.spotify.com/album/2CBfYOvknWzq2VX5moXtKl"
+      },
+      "artists": [
+        {
+          "name": "N.R. Raghunanthan",
+          "url": "https://open.spotify.com/artist/6jRzzp1nD0wZFy6Uap8Aeh"
+        },
+        {
+          "name": "Haricharan",
+          "url": "https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4"
+        },
+        {
+          "name": "Egnath Raj",
+          "url": "https://open.spotify.com/artist/6ijzguU0FmCLDbcQv3NkLS"
+        },
+        {
+          "name": "Raghunanthan NR",
+          "url": "https://open.spotify.com/artist/4JeLGnEJVsMWVbGgGJyvlE"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285319,
+      "name": "Chinna Chinnatha - From \"Aagayam\"",
+      "url": "https://open.spotify.com/track/6rhYF61EPsvuAt4wvwaaTs"
+    },
+    {
+      "album": {
         "name": "Crazy Love (from the Netflix Film \"Pyaar Prema Kalyanam\")",
         "url": "https://open.spotify.com/album/7CJ8bmm1QGuqwGbukD6ss3"
       },
@@ -9891,6 +9921,32 @@
     },
     {
       "album": {
+        "name": "Hello Kadhal (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1aqFGAutzCL8szSou2oV6u"
+      },
+      "artists": [
+        {
+          "name": "G. V. Prakash",
+          "url": "https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ"
+        },
+        {
+          "name": "Adithya RK",
+          "url": "https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm"
+        },
+        {
+          "name": "Karthik Netha",
+          "url": "https://open.spotify.com/artist/3o7GGc9KjbLzTCwOq9WL55"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192765,
+      "name": "Unnai Neenginaal",
+      "url": "https://open.spotify.com/track/5oWYOHzG86vITdOVXCBJnN"
+    },
+    {
+      "album": {
         "name": "Unnodu Vaazhum (From \"Rudhran\")",
         "url": "https://open.spotify.com/album/5zOkK7CA7gjQRFxtCM4HVL"
       },
@@ -10422,7 +10478,7 @@
       ],
       "date_added": "2026-08-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 203883,
       "name": "Vaane Vaane (From \"Sri Sri\") (Tamil)",
       "url": "https://open.spotify.com/track/7qWI3Fal0CaD9ZEqCOuVS3"
@@ -10884,7 +10940,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 199132,
       "name": "Yaar Yaarival - From \"Ram and Leela\"",
       "url": "https://open.spotify.com/track/3c2yNVENVB9jgDuFZzxRXs"

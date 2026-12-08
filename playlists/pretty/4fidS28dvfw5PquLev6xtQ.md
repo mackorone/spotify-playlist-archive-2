@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4fidS28dvfw5PquLev6xtQ.md) - [plain]
 
 > keep it on the DL song plist ppl..\. you&\#x27;re the best but this playlist isn&\#x27;t so may transform it soon! 🥰
 
-[jimmyswagz](https://open.spotify.com/user/jimmyswagz) - 55 likes - 99 songs - 12 hr 50 min
+[jimmyswagz](https://open.spotify.com/user/jimmyswagz) - 54 likes - 99 songs - 12 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

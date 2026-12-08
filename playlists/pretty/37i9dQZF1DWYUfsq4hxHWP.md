@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYUfsq4hxHWP.md) - [plain]
 
 > The 75 best country songs from new, independent artists in 2026, as chosen by our editors\. Cover: Abbie Callahan
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,097 likes - 75 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,141 likes - 75 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

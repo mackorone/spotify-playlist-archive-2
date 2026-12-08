@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from CLAUDIA, SIENNA SPIRO, Slayyyter, Sufian Suhaimi, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,491 likes - 93 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,452 likes - 93 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 41 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |
 | 42 | [Sea salt](https://open.spotify.com/track/5y9XZg2stiFDc3RhnESDU4) | [Mila Bea](https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm) | [Sea salt](https://open.spotify.com/album/6CJ5GVkj1pEO2Z972coSMq) | 5:32 |
 | 43 | [SNOWMAN](https://open.spotify.com/track/4mDRHGGRiaXvrSIQccX3D2) | [Terence Lam](https://open.spotify.com/artist/3tvtGR8HzMHDbkLeZrFiBI) | [SNOWMAN](https://open.spotify.com/album/5x2GkHJmEYFvYImZtKwCkU) | 3:01 |
-| 44 | [有一位懂我](https://open.spotify.com/track/2phWHcXoNjCxtlSCAPJs7n) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [E=MCz](https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs) | 3:57 |
+| 44 | [有一位懂我](https://open.spotify.com/track/2phWHcXoNjCxtlSCAPJs7n) | [MC 張天賦](https://open.spotify.com/artist/5tRk0bqMQubKAVowp35XtC) | [E=MCz](https://open.spotify.com/album/619h3B55m4hP5upVIQfVjs) | 3:56 |
 | 45 | [木制沙发](https://open.spotify.com/track/7HeVfB6qhFkqng9VTM67mF) | [Steady Gang](https://open.spotify.com/artist/3CDxpVRKc54eW7fFXMprsm) | [木制沙发](https://open.spotify.com/album/3i0M8f04QZqOz2DASmnu8a) | 4:24 |
 | 46 | [成為一隻貓](https://open.spotify.com/track/7LlVtFiZE75ZG4mNjgSABg) | [Hema 郑诗妮](https://open.spotify.com/artist/7vDkKjLyEjcjlBnAuj3N6s) | [成為一隻貓](https://open.spotify.com/album/3wfBrWkQCQRXiD3bH3Zc3x) | 3:34 |
 | 47 | [\#1 or Don’t](https://open.spotify.com/track/1FueuCNI0eWAyIWhiA4dBW) | [Havva](https://open.spotify.com/artist/7eawPAKLgohJE8qtLGP014) | [ARE WE STILL IN LOVE](https://open.spotify.com/album/53EXvJOyBFL6L0x0aYhirh) | 3:24 |

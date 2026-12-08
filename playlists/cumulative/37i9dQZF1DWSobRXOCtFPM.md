@@ -4,7 +4,7 @@
 
 > Listen to  <a href="spotify:artist:19SmlbABtI4bXz864MLqOS">Carl Cox</a>' favorite tracks\. Updated regularly\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-475 songs - 1 day 21 hr 52 min
+477 songs - 1 day 22 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -66,6 +66,7 @@
 | [Body Sweat](https://open.spotify.com/track/3rYdmZ90weUjvLRapJlaPb) | [Rory Marshall](https://open.spotify.com/artist/6tS7Kh3N3ItYKa4hhy5JSE), [Yani Harris](https://open.spotify.com/artist/2rnFMim0VQS6LCDgbuwbEH) | [Body Sweat](https://open.spotify.com/album/7JDs614E0yuIcfycO16M9S) | 7:06 | 2023-05-05 | 2024-02-28 |
 | [Boogie Down Now](https://open.spotify.com/track/06IwF60L7Z6cCLR60t84dv) | [Anderson Noise](https://open.spotify.com/artist/2me4xwYD90Z6cyk21AZX8i) | [Mamma Noise \- EP](https://open.spotify.com/album/1DE6oRbkbyGJ0wg3hHN12K) | 5:25 | 2024-04-08 | 2025-01-25 |
 | [Box Groove \- Live](https://open.spotify.com/track/2z4fO8KcFzRJfOTd1lB5Ky) | [Saytek](https://open.spotify.com/artist/51c1s2fN5DVKxQJ0mMhSHD) | [Twenty \(Live\)](https://open.spotify.com/album/7lIIQ36oaMlRPMOLStAqRy) | 5:47 | 2023-12-15 | 2024-02-28 |
+| [Breathe](https://open.spotify.com/track/44Z5qsEb88R3ATJIaYrzwl) | [DJ Jock](https://open.spotify.com/artist/59GJRTFK8O0XHSMjx2R2CL) | [Breathe](https://open.spotify.com/album/1G4sB05QiBzRj9W8vKBFFq) | 5:43 | 2026-12-07 |  |
 | [Bring It](https://open.spotify.com/track/5S3v8Zviu1elntqT5zAGHt) | [Avision](https://open.spotify.com/artist/25L7U77b5R5fO5pRjDP1Cj) | [Party Started EP](https://open.spotify.com/album/1qv2QeH9DOUCbGv8dwwlb1) | 4:55 | 2022-08-15 | 2023-02-14 |
 | [Bring It Back](https://open.spotify.com/track/4AbXMTMcXbnJ9YDYHFcDpo) | [Carl Cox](https://open.spotify.com/artist/19SmlbABtI4bXz864MLqOS) | [Electronic Generations](https://open.spotify.com/album/6tvLPBwE0Yd4VLwsTvGL3Z) | 4:05 | 2023-02-13 | 2023-08-04 |
 | [Burn Tonight](https://open.spotify.com/track/7rET0ECdQK6UVbrFMDvHxv) | [Carl Cox](https://open.spotify.com/artist/19SmlbABtI4bXz864MLqOS), [Alan Fitzpatrick](https://open.spotify.com/artist/40JyDxGqtYSowWYT2jaive), [Alex Culross](https://open.spotify.com/artist/10mUhPf4y20AdcI5AwrNdD) | [Burn Tonight](https://open.spotify.com/album/71LmEhiOz3TpmiJ1O34v31) | 3:34 | 2026-05-15 |  |
@@ -386,6 +387,7 @@
 | [Shifu \- Mixed](https://open.spotify.com/track/0tibvirh0Pz5fStH4dfI8S) | [Mat Playford](https://open.spotify.com/artist/5hNs2vvPOq8U24ZsZzS7es) | [ASW is Live Mixed by Carl Cox \(DJ Mix\)](https://open.spotify.com/album/7lMs8PyOHkAMQd7Zzkmtyv) | 3:45 | 2024-04-29 | 2024-12-28 |
 | [Silver Spark](https://open.spotify.com/track/2oMMOQL2NiNC97TEDmyjMk) | [Monika Kruse](https://open.spotify.com/artist/2xeHjPrS4EnEUIXHV9pkeg) | [Silver Spark](https://open.spotify.com/album/0SWoFlfVjModLr3r5qeVNi) | 4:21 | 2024-04-08 | 2024-04-30 |
 | [Silverfisken](https://open.spotify.com/track/6xxkx6lbMujoHAgJdSiB26) | [Charlie Thorstenson](https://open.spotify.com/artist/4z8CviapCGt8PluR1ORwbH) | [Malbiten EP](https://open.spotify.com/album/1D5WxILmPRYQyottQFjbDO) | 5:58 | 2023-04-18 | 2024-02-28 |
+| [Sisy Love \- Live](https://open.spotify.com/track/6rG6pSSV2BgS5NCBw6TUmP) | [Saytek](https://open.spotify.com/artist/51c1s2fN5DVKxQJ0mMhSHD) | [Live From Sisyphos](https://open.spotify.com/album/6ROa3rEcjAxuP2rZzKQopb) | 6:48 | 2026-12-07 |  |
 | [Snow In Ipanema](https://open.spotify.com/track/2MFB9kqjVEZWVzR1kPXEV9) | [Coyu](https://open.spotify.com/artist/5cKSSXjPNJJ6Fkm9sCMplh) | [Snow In Ipanema EP](https://open.spotify.com/album/6XIjSl4S0s8FdkSAcFyZcM) | 6:39 | 2024-06-03 | 2024-11-21 |
 | [Soul & Trip](https://open.spotify.com/track/6dreZH1RrXlMYtSMygMPTL) | [Elio Riso](https://open.spotify.com/artist/7k6w5wp6OqLPchrLXo6RV0), [Vikthor](https://open.spotify.com/artist/0QCUDjsKGe3VqKtxl2rXkO) | [Soul & Trip](https://open.spotify.com/album/5EhrR03Ur1UE7RHLNwGM0F) | 6:26 | 2022-08-15 | 2022-12-01 |
 | [Sound Bath \- Will Clarke Remix](https://open.spotify.com/track/12rvcx8xCEsaVcws4Mjm9h) | [Dubfire](https://open.spotify.com/artist/3bVYqr2NfmwmL4YJisWhJI), [Will Clarke](https://open.spotify.com/artist/1OmOdgwIzub8DYPxQYbbbi) | [Sound Bath \(Will Clarke Remix\)](https://open.spotify.com/album/5SvKehFzcz2E8bIhGq9H1D) | 3:32 | 2022-08-15 | 2023-02-14 |

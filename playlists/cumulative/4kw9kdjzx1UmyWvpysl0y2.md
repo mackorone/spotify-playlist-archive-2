@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,351 songs - 3 day 2 hr 48 min
+1,352 songs - 3 day 2 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1176,6 +1176,7 @@
 | [The High We Seek](https://open.spotify.com/track/4KqsO8DraAibjxNgRqG8Oq) | [Koven](https://open.spotify.com/artist/3UCbp6D1lvILlxRJT9LnFa) | [The High We Seek](https://open.spotify.com/album/0l1tbGmzd9Z8uCv6j4WPew) | 3:50 | 2025-03-21 | 2025-06-13 |
 | [The Intimate Space](https://open.spotify.com/track/1pJW9CkfDyV7wc1YJpK4g9) | [Not Now Please](https://open.spotify.com/artist/3f330dgm1dKMxsVZHy7M84) | [The Intimate Space](https://open.spotify.com/album/5AzkYIG5sDlEChKq7n93Kv) | 5:01 | 2022-04-29 | 2022-07-09 |
 | [The Journey](https://open.spotify.com/track/0WpZ2gPLOUju1uFFlJ2DIZ) | [Terry Da Libra](https://open.spotify.com/artist/1N18Bl1O1zRsE0uRrt3ekB), [Elliot Vast](https://open.spotify.com/artist/2hJtwaX9JEp7l8EjigYkaA) | [The Journey](https://open.spotify.com/album/1HIBewAa9FHq2zZoZmmh3X) | 3:29 | 2023-11-07 | 2024-02-21 |
+| [The Launch](https://open.spotify.com/track/4ik5fSSQonP552huf54kLC) | [ASTRODA](https://open.spotify.com/artist/1cbkcS6w0Gl9VwmZL0MqbM) | [The Launch](https://open.spotify.com/album/568J5BZGZNjvNhTafqmrcf) | 2:37 | 2026-12-07 |  |
 | [The Law](https://open.spotify.com/track/4FgwI0UIW4Vp71oNB2xB7y) | [F.O.O.L](https://open.spotify.com/artist/1ldNdtZX38LAsOk0ciLvb2), [PYLOT](https://open.spotify.com/artist/3ZLe7OttXFn3JOPVZ9Vrr0) | [The Law](https://open.spotify.com/album/5A624L3aNoTqg6jlMw0B9W) | 3:56 | 2023-09-11 | 2024-01-11 |
 | [The Light \- Flexible Fire Remix](https://open.spotify.com/track/4KMniGiobJ09rCP1rJhyB1) | [Vintage & Morelli](https://open.spotify.com/artist/58dfpnXBkKgFNH2JFtEAv0), [Arielle Maren](https://open.spotify.com/artist/7MbnTNfDyXb2vTM1GYXsLV), [Flexible Fire](https://open.spotify.com/artist/76sA8VLsfgOY1qoNgHnf8K) | [The Light \(The Remixes\)](https://open.spotify.com/album/3LJ9fh5loPde5YZJ6J48Sv) | 3:20 | 2022-05-27 | 2022-08-06 |
 | [The Losers Club](https://open.spotify.com/track/0sMRrXb9GyjHtmxVD77mHr) | [Mazare](https://open.spotify.com/artist/4yzZdtb9UicgY2M23eEtL9), [Story Untold](https://open.spotify.com/artist/0BOXARfvlX6FdiyMJUUn1Z) | [The Losers Club](https://open.spotify.com/album/6S1xsAlR55vpgFD21uuPH5) | 3:54 | 2024-07-05 | 2024-09-28 |

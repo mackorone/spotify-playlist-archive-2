@@ -4,7 +4,7 @@
 
 > 
 
-9,017 songs - 22 day 22 hr 39 min
+9,021 songs - 22 day 22 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2805,6 +2805,7 @@
 | [Have Some Love](https://open.spotify.com/track/0LUzqil3Sjdkm0Spxj8hLB) | [Childish Gambino](https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL) | ["Awaken, My Love!"](https://open.spotify.com/album/7caGY3YPOchIO8xLvTKWN4) | 3:44 | 2024-12-14 |  |
 | [have you heard](https://open.spotify.com/track/7MN5LRV9WHIeH0Z026uTpE) | [potsu](https://open.spotify.com/artist/5XE0fiZWGbq9TcSuWwJ1fA) | [ivy league](https://open.spotify.com/album/2xpMqe8hvW0e4iL0dovGYO) | 2:42 | 2026-07-19 |  |
 | [Have Yourself A Merry Little Christmas](https://open.spotify.com/track/4zjrdI0IuLwjvdYM4TUlxe) | [Frank Sinatra](https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0) | [Ultimate Christmas](https://open.spotify.com/album/1gCLWt3kXk5kNTZdsx6P8a) | 3:58 | 2025-01-03 |  |
+| [Have Yourself a Merry Little Christmas \(From "Snoopy Presents: 12 Days of Snoopy"\)](https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459) | [Laufey](https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO), [Peanuts](https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY) | [Have Yourself a Merry Little Christmas \(From "Snoopy Presents: 12 Days of Snoopy"\)](https://open.spotify.com/album/76tS12f6S9QDPc9x6OxiWG) | 3:14 | 2026-12-08 |  |
 | [Hawaii](https://open.spotify.com/track/3uJnPlOypv1S8ySPML4S8H) | [アトラスサウンドチーム](https://open.spotify.com/artist/4hFBhdNVZZuVk5FYThUwaN), [ATLUS GAME MUSIC](https://open.spotify.com/artist/7tUDDR0lAc9PLMPHPfzaqI) | [PERSONA5 ORIGINAL SOUNDTRACK](https://open.spotify.com/album/4pJT0WKggr4xk149X8A6KC) | 0:57 | 2026-07-11 |  |
 | [Hawk Em](https://open.spotify.com/track/2ZRdQMMKtmPLdYp9aP5cK5) | [Pop Smoke](https://open.spotify.com/artist/0eDvMgVFoNV3TpwtrVCoTj) | [Meet The Woo](https://open.spotify.com/album/6d1vGZsr6Uy3h9IigBpPAf) | 1:58 | 2025-01-15 |  |
 | [Hawái \- Remix](https://open.spotify.com/track/0GzuHFG4Ql6DoyxFRnIk3F) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ) | [Hawái \(Remix\)](https://open.spotify.com/album/1Ag9EPbzibwzz0S0WpgX3v) | 3:20 | 2025-01-04 |  |
@@ -4421,6 +4422,7 @@
 | [Mirror](https://open.spotify.com/track/5hUYsaOyMY32yjRXeuQwGj) | [Lil Wayne](https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865), [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [Tha Carter IV \(Complete Edition\)](https://open.spotify.com/album/0pFydyko4Iw450abXlDPpp) | 3:48 | 2025-03-07 |  |
 | [Mirrors](https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV) | [Justin Timberlake](https://open.spotify.com/artist/31TPClRtHm23RisEBtV3X7) | [The 20/20 Experience \(Deluxe Version\)](https://open.spotify.com/album/0O82niJ0NpcptYRxogeEZu) | 8:05 | 2025-08-06 |  |
 | [Mischievous Step](https://open.spotify.com/track/1F6G5t6Ykv6alenpBFI9tW) | [Mitsukiyo](https://open.spotify.com/artist/0cdpFI2dZC34peIkjI1rLs) | [Blue Archive 1st Anniversary \(Original Soundtrack\)](https://open.spotify.com/album/1SSgN0kVcWjFGkqMq8zdvz) | 2:30 | 2025-03-08 |  |
+| [Misery](https://open.spotify.com/track/6KBYk8OFtod7brGuZ3Y67q) | [Maroon 5](https://open.spotify.com/artist/04gDigrS5kc9YWfZHwBETP) | [Hands All Over \(Deluxe\)](https://open.spotify.com/album/2H4DCvJiZknLngsD2Yqf6k) | 3:36 | 2026-12-07 |  |
 | [Miss Independent](https://open.spotify.com/track/34ceTg8ChN5HjrqiIYCn9Q) | [Ne\-Yo](https://open.spotify.com/artist/21E3waRsmPlU7jZsS13rcj) | [Year Of The Gentleman \(Bonus Track Edition\)](https://open.spotify.com/album/6dTn9vJSxVTIGm4Cu5dH4x) | 3:52 | 2025-01-04 |  |
 | [Miss Right](https://open.spotify.com/track/3MpkTjPgEWQ7fHVt6odpBr) | [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Venice](https://open.spotify.com/album/2Wl2eLBIbjAt6AZwd07IxG) | 3:18 | 2024-12-05 |  |
 | [Miss Summer](https://open.spotify.com/track/58VNpcJpI5dEKxYByCkbXc) | [ODIE](https://open.spotify.com/artist/5aMIbwZQvP2MHPMVC5zCGj) | [Miss Summer](https://open.spotify.com/album/1LAFmzdHxA73B7QzzRhMco) | 2:42 | 2025-07-27 |  |
@@ -5167,6 +5169,7 @@
 | [Perfect Circle Instrumentals](https://open.spotify.com/track/2sbaXm76ed7yo51hyGa3ro) | [Nujabes](https://open.spotify.com/artist/3Rq3YOF9YG9YfCWD4D56RZ) | [Luv\(sic\) Hexalogy](https://open.spotify.com/album/4oT4YRVe43ESrT9rx2LKCM) | 4:00 | 2025-01-04 |  |
 | [PERFECT GIRL \(Quiet Version\)](https://open.spotify.com/track/2GLQR1AU1oQWSCRy7JDmSf) | [ゆずソフト](https://open.spotify.com/artist/62ABa7k8N8I44H7pmYNY6W) | [RIDDLE JOKER オリジナルサウンドトラック](https://open.spotify.com/album/261pdUlb3W24dhMk7HgBkV) | 2:16 | 2025-11-29 |  |
 | [Perfect Night](https://open.spotify.com/track/74X2u8JMVooG2QbjRxXwR8) | [LE SSERAFIM](https://open.spotify.com/artist/4SpbR6yFEvexJuaBpgAU5p) | [Perfect Night](https://open.spotify.com/album/6Msc3BwzKZ5f5FXmKuUSu6) | 2:39 | 2025-01-03 |  |
+| [perfect slumbers](https://open.spotify.com/track/1Wvx6tl0nI8GOYAS2tDplu) | [物語シリーズ](https://open.spotify.com/artist/0NT8fqhPoKJrd038u1Qumz) | [Nekomonogatari \(Kuro\) Gekihanongakushu \[Original Soundtrack\]](https://open.spotify.com/album/2HXVrYL6bACjOzVEmoNvMM) | 4:27 | 2026-12-08 |  |
 | [Perhaps Love](https://open.spotify.com/track/73lwJ5P3ehRiqimOgWiwOE) | [HowL](https://open.spotify.com/artist/56bJgGFV3JTVW5hAGEU1ad), [J.ae](https://open.spotify.com/artist/3jzvjysVAbooBjfvIqtqTY) | [Princess Hours \(Original Television Soundtrack\)](https://open.spotify.com/album/0VyUBfpNgMgI3DBQgp4Ogu) | 4:35 | 2025-01-03 |  |
 | [Period](https://open.spotify.com/track/4wru9Edj14iTAh3jLEiHix) | [CHEMISTRY](https://open.spotify.com/artist/257kEbQnBziYfmtmqiNuNE) | [CHEMISTRY 2001\-2011](https://open.spotify.com/album/2l8d2WWpeZ5qwlsrCTeSpR) | 3:35 | 2024-12-14 |  |
 | [Perkys Calling](https://open.spotify.com/track/05nB8pRwwbKA2fsKK1nOyE) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [Purple Reign](https://open.spotify.com/album/76G83osdQ4whezYjnYwwq2) | 4:06 | 2025-01-03 |  |
@@ -8028,6 +8031,7 @@
 | [サイサキ](https://open.spotify.com/track/5yMHjWC8xY3MvHl090qABC) | [Reol](https://open.spotify.com/artist/7rpKUJ0AnklJ8q9nIPVSpZ) | [事実上\(Special edition\)](https://open.spotify.com/album/56wJa8429dW2miEyvDb04e) | 3:37 | 2025-01-15 |  |
 | [サクラミツツキ](https://open.spotify.com/track/0Z51sIImtvHFIVomgeS1R7) | [SPYAIR](https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt) | [轍～Wadachi～](https://open.spotify.com/album/5IgvSUIyXgrR0cvpcOVqho) | 3:37 | 2025-01-15 |  |
 | [サクラミツツキ](https://open.spotify.com/track/4Q8Xekfd9ihkVPCBxGK0ec) | [SPYAIR](https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt) | [MILLION](https://open.spotify.com/album/1gijAmde8RoTtzFIy4pa58) | 3:37 | 2025-01-15 |  |
+| [サマータイムレコード \(feat\. 星乃一歌&天馬咲希&巡音ルカ\)](https://open.spotify.com/track/3HFYC9pVFUjhm5BjXKZ6UF) | [Leo/need](https://open.spotify.com/artist/7CXyP7IN0L3ySUeIQ6Ymu1) | [Leo/need SEKAI ALBUM vol.3](https://open.spotify.com/album/49VUO3B0ihsD2ZvmqnSVKk) | 4:37 | 2026-12-07 |  |
 | [サムライハート\(Some Like It Hot!!\)](https://open.spotify.com/track/2fmIEFJvXbt9YGcosLHBwS) | [SPYAIR](https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt) | [Rockin' The World](https://open.spotify.com/album/2iHGJKggE2kyQ3cmmMIKuT) | 3:07 | 2025-01-15 |  |
 | [サムライハート\(Some Like It Hot!!\)](https://open.spotify.com/track/5G0NPSOTLepHxUhEMlVjWj) | [SPYAIR](https://open.spotify.com/artist/7gRg6C2qgQ1F01k3sgyEVt) | [Rockin' the World](https://open.spotify.com/album/0qjPsfOiRvNZiek2McT7AE) | 3:11 | 2025-01-15 |  |
 | [サヨナラムーンタウン](https://open.spotify.com/track/0WsS3l0QQQ6K7I26IvHKOo) | [Scenarioart](https://open.spotify.com/artist/4yHLkC0Z5EYVyinSP2AHvV) | [サヨナラムーンタウン](https://open.spotify.com/album/7JncoPk0VTGyJ6w8GMUHos) | 3:50 | 2026-02-25 |  |
@@ -8434,7 +8438,7 @@
 | [憂鬱、日々](https://open.spotify.com/track/2bStCRwGmtmwgGVNpjvM5t) | [Mitei no Hanashi](https://open.spotify.com/artist/65Cbu8XK6b6hy6KtuX735e) | [憂鬱、日々](https://open.spotify.com/album/2WPZURR0bSoBf3eCKKkAUf) | 4:48 | 2025-01-04 |  |
 | [憂鬱、日々 ～Re:set～](https://open.spotify.com/track/15wwNskmEKp1MEIdoKOxL6) | [Mitei no Hanashi](https://open.spotify.com/artist/65Cbu8XK6b6hy6KtuX735e) | [CRYSTAL.](https://open.spotify.com/album/4YVShtpzBMkOUUWHbUfNXQ) | 4:50 | 2025-07-07 |  |
 | [憧れのセーシェル諸島](https://open.spotify.com/track/7e3BbVSFHrB6aa96DI51B3) | [Masayoshi Takanaka](https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d) | [SEYCHELLES](https://open.spotify.com/album/7BQPfd39YTObQGamGhDF7g) | 6:08 | 2025-01-04 |  |
-| [我会等](https://open.spotify.com/track/5Rzpn60KTM11EBETHaF9Kt) | [承桓](https://open.spotify.com/artist/3ZYhFl4nztqc9vx35vKdUI) | [我会等](https://open.spotify.com/album/3113SgaBiac1ta3gtRnyYk) | 3:15 | 2025-04-10 |  |
+| [我会等](https://open.spotify.com/track/5Rzpn60KTM11EBETHaF9Kt) | [承桓](https://open.spotify.com/artist/3ZYhFl4nztqc9vx35vKdUI) | [我会等](https://open.spotify.com/album/3113SgaBiac1ta3gtRnyYk) | 3:15 | 2025-04-10 | 2026-12-08 |
 | [打上花火](https://open.spotify.com/track/4IouQaO9GkaHC7AtMErdSa) | [Daoko](https://open.spotify.com/artist/5Qeyh2XKoITt1mlEVtzazC), [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [THANK YOU BLUE](https://open.spotify.com/album/7202ZrUyEoOv4xwbbBEfql) | 4:49 | 2024-12-27 |  |
 | [打上花火](https://open.spotify.com/track/7khrpN8dSwTnyHIN47r0ZF) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [BOOTLEG](https://open.spotify.com/album/5ztm773WXmGJDkzGWH0YXT) | 4:19 | 2025-01-03 |  |
 | [指望遠鏡](https://open.spotify.com/track/61RMNJpb21jbJ2y4fA38DV) | [Nogizaka46](https://open.spotify.com/artist/08lN7bm4Etec8ETFxaTUmq) | [Seifukuno Mannequin](https://open.spotify.com/album/5GIRV3e1ZR9NPTZgZJppO6) | 3:20 | 2025-01-04 |  |

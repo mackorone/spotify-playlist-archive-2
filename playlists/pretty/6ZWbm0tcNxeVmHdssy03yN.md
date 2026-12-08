@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6ZWbm0tcNxeVmHdssy03yN.md) - [plain]
 
 > The best independent music in a post\-genre world
 
-[Ditto Music](https://open.spotify.com/user/dittomusic) - 52,572 likes - 88 songs - 4 hr 20 min
+[Ditto Music](https://open.spotify.com/user/dittomusic) - 52,576 likes - 88 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/6ZWbm0tcNxeVmHdssy03yN.md) - [plain]
 | 20 | [The Moon](https://open.spotify.com/track/6Us7p4jQTB7fdraKXRGK5r) | [Conor Matthews](https://open.spotify.com/artist/5iWU68xnsNiacwbt1fYEcq) | [The Moon](https://open.spotify.com/album/5h8W6kr8xWNW8bPDMLInBG) | 3:12 |
 | 21 | [GIRL IN MY PHONE](https://open.spotify.com/track/2O0iKAZhG8Ou3a8lvzTf3g) | [EARTH TO EMILY](https://open.spotify.com/artist/29becY8WA0wuCwIpFMIyk2) | [AFTER THE AFTERS \(DELUXE\)](https://open.spotify.com/album/08BauJYvtlqR8J3yLK6AkI) | 2:46 |
 | 22 | [I Could](https://open.spotify.com/track/17jqgeNv44t0w6v11a45k3) | [Neema Nekesa](https://open.spotify.com/artist/3hkQvRtfUiRaZRK3gBsIOI) | [For People Like Me](https://open.spotify.com/album/4o8aG4xutqDszU069XUtQv) | 2:09 |
-| 23 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [KTmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
+| 23 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
 | 24 | [I Need Your Connection](https://open.spotify.com/track/59qourBUJmUNiG7n4YLfyG) | [EGOISM](https://open.spotify.com/artist/6bTkIQfvR8nlRCHLAvbfOD) | [I Need Your Connection](https://open.spotify.com/album/6EXUFuDnlopKyDk1vfkvQ5) | 3:57 |
 | 25 | [AINT THAT THE TRUTH](https://open.spotify.com/track/3MyKkUktvkK0hP56ICcQGD) | [Austin Michael](https://open.spotify.com/artist/1zC9zNeGmSoC49nN646SDp) | [AINT THAT THE TRUTH](https://open.spotify.com/album/6DabLKbLOEex8ONfCTDgnx) | 3:03 |
 | 26 | [Clay](https://open.spotify.com/track/2YhkprPJRuHCKUdj2K36a2) | [Taylor Bennett](https://open.spotify.com/artist/6CqjoQyGZlnhnq5gAUz92c) | [Clay](https://open.spotify.com/album/4PFflqDCLWP0CPmXVsXZlk) | 2:00 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "B\u0105d\u017a sob\u0105 \u2728 Pos\u0142uchaj g\u0142osu polskich artyst\u00f3w LGBTQIA+. Cover:  <a href=\"spotify:artist:0gnNmkzfTegBSI0Y3qrTso\">Baby V</a>",
+  "description": "B\u0105d\u017a sob\u0105 \u2728 Pos\u0142uchaj g\u0142osu polskich artyst\u00f3w LGBTQIA+. Cover:  <a href=\"spotify:artist:2uJ59FpkNK76iqMlZSUtkM\">agatheanneg</a>",
   "name": "GLOW Polska",
   "tracks": [
     {
@@ -220,6 +220,24 @@
       "duration_ms": 158644,
       "name": "Aljas Bar",
       "url": "https://open.spotify.com/track/6TDCY47tIdzAWBQ6vA06eY"
+    },
+    {
+      "album": {
+        "name": "All My Fortunes",
+        "url": "https://open.spotify.com/album/3UOWDTcih37aeVQUQoqh7E"
+      },
+      "artists": [
+        {
+          "name": "Atomic Bears",
+          "url": "https://open.spotify.com/artist/4XtnnO3lWaElCweVXeHCU7"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170769,
+      "name": "All My Fortunes",
+      "url": "https://open.spotify.com/track/015cFHl5yFSP1HbdLm5LtF"
     },
     {
       "album": {
@@ -2269,6 +2287,24 @@
     },
     {
       "album": {
+        "name": "faza",
+        "url": "https://open.spotify.com/album/3hToF0L4WoKN8yWx48glsK"
+      },
+      "artists": [
+        {
+          "name": "god.wifi",
+          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 107696,
+      "name": "faza",
+      "url": "https://open.spotify.com/track/2AbSljEkcxjxa0iZ7E58PJ"
+    },
+    {
+      "album": {
         "name": "Feed My Hunger (No Shade)",
         "url": "https://open.spotify.com/album/6IpuoQShDOYowPqkxzG8Ku"
       },
@@ -2853,6 +2889,24 @@
     },
     {
       "album": {
+        "name": "Venus In Gemini",
+        "url": "https://open.spotify.com/album/1iV4rCfgz9li63ERCnFurk"
+      },
+      "artists": [
+        {
+          "name": "Metrosexual",
+          "url": "https://open.spotify.com/artist/1cMwAkW75xurkmm79aLqnb"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198704,
+      "name": "Hold You (Only When I Want To)",
+      "url": "https://open.spotify.com/track/59gQjV5wGuQwIvrm44Iby9"
+    },
+    {
+      "album": {
         "name": "Hot and Heavy",
         "url": "https://open.spotify.com/album/5bot6sVmTvitGKuYJfNX53"
       },
@@ -2936,7 +2990,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 199811,
       "name": "How To Say Goodbye",
       "url": "https://open.spotify.com/track/0dmU9asldBCK3TkTjiTfQO"
@@ -3294,6 +3348,28 @@
       "duration_ms": 136208,
       "name": "je\u015bli p\u0142yn\u0119 pod pr\u0105d",
       "url": "https://open.spotify.com/track/3SwBJrQbfOymrCOS7CCZbB"
+    },
+    {
+      "album": {
+        "name": "Joker i Harley",
+        "url": "https://open.spotify.com/album/5Bgn6ixmINdVDsxyom57Gn"
+      },
+      "artists": [
+        {
+          "name": "agatheanneg",
+          "url": "https://open.spotify.com/artist/2uJ59FpkNK76iqMlZSUtkM"
+        },
+        {
+          "name": "Felivers",
+          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137021,
+      "name": "Joker i Harley",
+      "url": "https://open.spotify.com/track/6aEIXUtZtXB7kEYMvTdMTK"
     },
     {
       "album": {
@@ -3686,7 +3762,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 168661,
       "name": "Kwiaty",
       "url": "https://open.spotify.com/track/17oIHzuMJopfkzLuvSHzSR"
@@ -4530,7 +4606,7 @@
       ],
       "date_added": "2025-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 153226,
       "name": "MVP",
       "url": "https://open.spotify.com/track/48Ar2VGFtVUglcn8UFkVM3"
@@ -4762,7 +4838,7 @@
       ],
       "date_added": "2023-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 250259,
       "name": "Nie chc\u0119 tu wraca\u0107 ju\u017c",
       "url": "https://open.spotify.com/track/4VXuZpGJlLgh9UCqQtBbGU"
@@ -5480,6 +5556,24 @@
       "duration_ms": 249956,
       "name": "Ostatnia piosenka o tobie",
       "url": "https://open.spotify.com/track/4AKCYZw3cILC41qQmm8LiR"
+    },
+    {
+      "album": {
+        "name": "Pada \u015bnieg",
+        "url": "https://open.spotify.com/album/7ETeBaWuidh3vS7SW1Z3B5"
+      },
+      "artists": [
+        {
+          "name": "Kuba Kamik",
+          "url": "https://open.spotify.com/artist/4D2PCg640w5R8SGfAlO2ZR"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176440,
+      "name": "Pada \u015bnieg",
+      "url": "https://open.spotify.com/track/03SK47dPb4qVlmFkxTd1Ya"
     },
     {
       "album": {
@@ -7360,7 +7454,7 @@
       ],
       "date_added": "2024-03-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 131226,
       "name": "sweet",
       "url": "https://open.spotify.com/track/5qhjxWM1KUzliZapFw3JQM"
@@ -7462,7 +7556,7 @@
       ],
       "date_added": "2026-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 252655,
       "name": "S\u0105 domy, do kt\u00f3rych nie da si\u0119 wr\u00f3ci\u0107",
       "url": "https://open.spotify.com/track/3EVixrZa0pAGaADt0NJy5T"
@@ -8174,7 +8268,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 168137,
       "name": "Venus In Gemini",
       "url": "https://open.spotify.com/track/0x4KT2mf9sGzQpcNZuGHYO"
@@ -8579,6 +8673,24 @@
     },
     {
       "album": {
+        "name": "Wonder Woman",
+        "url": "https://open.spotify.com/album/60lguBQdyuyaihyVo35QA8"
+      },
+      "artists": [
+        {
+          "name": "Ganczarska",
+          "url": "https://open.spotify.com/artist/3q26cqbn7bDj4LfrDHg5xo"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210461,
+      "name": "Wonder Woman",
+      "url": "https://open.spotify.com/track/44l77YA7NKg4Xu4JLMXImF"
+    },
+    {
+      "album": {
         "name": "Would You (From the Movie \u201eSummer with Maria\")",
         "url": "https://open.spotify.com/album/57E5ATNsiZ7wQ1bU5xBbVD"
       },
@@ -8648,6 +8760,24 @@
       "duration_ms": 177842,
       "name": "Wsz\u0119dzie \u017boliborze",
       "url": "https://open.spotify.com/track/6r2m3CcgmFrrYk3TvWjumF"
+    },
+    {
+      "album": {
+        "name": "Wykrzycz\u0119",
+        "url": "https://open.spotify.com/album/0ds7DrxR0VOswOsQ6v9o5N"
+      },
+      "artists": [
+        {
+          "name": "Mi\u0142osz Skierski",
+          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150702,
+      "name": "Wykrzycz\u0119",
+      "url": "https://open.spotify.com/track/4JEp8d6WuX6J79ONaOinI3"
     },
     {
       "album": {

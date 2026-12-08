@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Reichi
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,072 likes - 119 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,076 likes - 119 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

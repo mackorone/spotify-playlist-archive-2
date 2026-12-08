@@ -4,7 +4,7 @@
 
 > mostly furry
 
-614 songs - 1 day 6 hr 53 min
+617 songs - 1 day 7 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -183,6 +183,8 @@
 | [FURFAG](https://open.spotify.com/track/7G1vLoPNQrF6aV0pwnhTrF) | [Pent Up Pup](https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy) | [FURFAG](https://open.spotify.com/album/6LyPH9oyTnCrTQHwhedPF0) | 4:44 | 2025-02-24 | 2026-07-27 |
 | [Furries of America](https://open.spotify.com/track/0GhtAOPQynLIVcz9WBdI2Q) | [Cyberhound](https://open.spotify.com/artist/0B15suDyWUUrMTXJNUJ5gH) | [Furries of America](https://open.spotify.com/album/3PbQjmLDMmyOMqdDT2cyvz) | 3:06 | 2024-07-15 |  |
 | [Furry Youtubers](https://open.spotify.com/track/3TYatJKUjXVBcxPZoZTGu5) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Furry Youtubers](https://open.spotify.com/album/5oJOcMbnsMH3BMIalIc8ix) | 3:11 | 2025-04-22 |  |
+| [Furry Yuri Pirates From Outer Space](https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf), [OodleZz](https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:33 | 2026-12-07 |  |
+| [Furry Yuri Pirates From Outer Space \- Instrumental](https://open.spotify.com/track/1O8y8KoZqBD6voeAIu8TS6) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:30 | 2026-12-07 |  |
 | [FurryFoofi](https://open.spotify.com/track/1JXPZp5QIMsXHDTi9MLfh3) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Furry Youtubers](https://open.spotify.com/album/5oJOcMbnsMH3BMIalIc8ix) | 3:12 | 2024-08-17 |  |
 | [Furrýmon: Gotta Smash ’Em All!](https://open.spotify.com/track/2fHZAXOHW6MloDdXRqNhrS) | [The Chalkeaters](https://open.spotify.com/artist/7x7YgBS9WW3rfvfagAlohI), [Black Gryph0n](https://open.spotify.com/artist/4ET82ZtSfAK4utfjDauImD), [PiNKII](https://open.spotify.com/artist/3PG2tJxxB6fh7o7YIGRrnM) | [Furrýmon: Gotta Smash ’Em All!](https://open.spotify.com/album/6rmH0AwGNsUm5juguz28ZQ) | 3:31 | 2024-01-20 |  |
 | [Fursuit Friday](https://open.spotify.com/track/1X1EVr6b5g2YUv0uiOEi71) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Fading Away](https://open.spotify.com/album/4lKIb0JsCUBrpmAkLRPK16) | 1:26 | 2025-04-04 | 2026-11-23 |
@@ -545,6 +547,7 @@
 | [The Shark](https://open.spotify.com/track/1lm54EgMfCwFKATamXEcDh) | [Shizi 噬子](https://open.spotify.com/artist/0rGRA8bnrb5gVFY9XWLlIp) | [Changed Original Soundtrack](https://open.spotify.com/album/1FoC5vc9DKuuz3kfUOQq8R) | 1:36 | 2024-12-24 |  |
 | [The Singing Dog](https://open.spotify.com/track/4RvDAJlSiZFe6OXZaZj8qb) | [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM) | [Unleashed](https://open.spotify.com/album/36ZrBEKFyHtbNumTv7pSuA) | 4:23 | 2023-11-18 |  |
 | [The Squid Dog](https://open.spotify.com/track/5gNnMZJRHIUo0ww4yD6P06) | [Shizi 噬子](https://open.spotify.com/artist/0rGRA8bnrb5gVFY9XWLlIp) | [Changed Original Soundtrack](https://open.spotify.com/album/1FoC5vc9DKuuz3kfUOQq8R) | 1:36 | 2024-12-24 |  |
+| [THE WALL](https://open.spotify.com/track/5Eyp8W2XCZqqjmnY039oD1) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [THE WALL](https://open.spotify.com/album/3QvaN0PKOoqYCKyOKZmiVU) | 2:01 | 2026-12-07 |  |
 | [The Watchmaker](https://open.spotify.com/track/4My9LIm4MXzqwVVvbb5Wzn) | [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM) | [Beast](https://open.spotify.com/album/6Vt9EJc1KG0GXzXOqsOkIx) | 4:41 | 2026-10-20 |  |
 | [The White Knight](https://open.spotify.com/track/0OyTaQP0R5UqZundziYuPg) | [Shizi 噬子](https://open.spotify.com/artist/0rGRA8bnrb5gVFY9XWLlIp) | [Changed Original Soundtrack](https://open.spotify.com/album/1FoC5vc9DKuuz3kfUOQq8R) | 0:19 | 2024-12-24 |  |
 | [The White Tail Chase A](https://open.spotify.com/track/6fUDwkHtunhIY0JYZhawAG) | [Shizi 噬子](https://open.spotify.com/artist/0rGRA8bnrb5gVFY9XWLlIp) | [Changed Original Soundtrack](https://open.spotify.com/album/1FoC5vc9DKuuz3kfUOQq8R) | 0:51 | 2024-12-24 |  |

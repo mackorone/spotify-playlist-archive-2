@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEncNAQJJkE.md) - [plain]
 
 > The best of Canadian  hip\-hop this year, handpicked by Spotify Canada editors\. Cover: Casper TNG
 
-[Spotify](https://open.spotify.com/user/spotify) - 338,256 likes - 75 songs - 3 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 338,246 likes - 75 songs - 3 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEncNAQJJkE.md) - [plain]
 | 37 | [Never Settle](https://open.spotify.com/track/30FlvNiQL7PQ3N7qJWHcbT) | [Bijaan](https://open.spotify.com/artist/3jntXP4RXJ0mHrFW3AC3KY), [Cadence Weapon](https://open.spotify.com/artist/179CHqJZlZwKBQhjcOeAOS) | [Never Settle](https://open.spotify.com/album/3WT4glQHxUJaXpVSDPnM3a) | 3:45 |
 | 38 | [BusyForYa](https://open.spotify.com/track/15kkcyVHuR8AJ9bTFbuN9X) | [Kiefer](https://open.spotify.com/artist/5lDtfHPqWN6MG9tFywnW8J), [Planet Giza](https://open.spotify.com/artist/332mFY6yBda91AsIOSKirG), [Shibo](https://open.spotify.com/artist/73BkLU3tOvi55IkQXWGFFy) | [Memory Bomb](https://open.spotify.com/album/54qA00ClzcJ03ngq8pLnGc) | 3:34 |
 | 39 | [Piece of Mind](https://open.spotify.com/track/4u9cC6bAuMqvyOsLHLJlBy) | [Jboogz](https://open.spotify.com/artist/6qCCbx2dsKhC8ho5M1xcOq), [Kai Banks](https://open.spotify.com/artist/1oshkDo0mvTYNAPKaY9qiP) | [Piece of Mind](https://open.spotify.com/album/1nCfFkzf3lCuIrJV1K6HNR) | 3:07 |
-| 40 | [All Star, Vol\. 2](https://open.spotify.com/track/3Fy0laUbWksgb5jPq25HeB) | [TAKES A VILLAGE](https://open.spotify.com/artist/23nBDuK91u8T5Es8May1Ih), [kaiyel](https://open.spotify.com/artist/03rXop4hKhPSjd6S6oQNUn), [Eric Ryan](https://open.spotify.com/artist/7zFbJFKex3lnJNDj8cWeKp), [Joey Rose](https://open.spotify.com/artist/5q7RXRaFu3MrsFrYR5lci3), [Koladae](https://open.spotify.com/artist/4tVQpJprSrjd2RQQf2XQJM), [Zoe V](https://open.spotify.com/artist/0iPLEQKAyTNqSO0WZGCNqn) | [B\-Room All Stars](https://open.spotify.com/album/6SCzB4F6vtZT2pBoVfEv6k) | 3:46 |
+| 40 | [All Star 3\-Point Contest](https://open.spotify.com/track/3Fy0laUbWksgb5jPq25HeB) | [TAKES A VILLAGE](https://open.spotify.com/artist/23nBDuK91u8T5Es8May1Ih), [kaiyel](https://open.spotify.com/artist/03rXop4hKhPSjd6S6oQNUn), [Eric Ryan](https://open.spotify.com/artist/7zFbJFKex3lnJNDj8cWeKp), [Joey Rose](https://open.spotify.com/artist/5q7RXRaFu3MrsFrYR5lci3), [Koladae](https://open.spotify.com/artist/4tVQpJprSrjd2RQQf2XQJM), [Zoe V](https://open.spotify.com/artist/0iPLEQKAyTNqSO0WZGCNqn) | [B\-Room All Stars](https://open.spotify.com/album/6SCzB4F6vtZT2pBoVfEv6k) | 3:46 |
 | 41 | [STRANGER](https://open.spotify.com/track/0MyWfaQ6f2tlNGlsRVUBTc) | [Night Lovell](https://open.spotify.com/artist/2y246nnP9pQT0E6v3ZMMOO) | [MY BLOOD AS THE INK](https://open.spotify.com/album/0KUnTOGIWsIzoGLu1QDQnN) | 1:50 |
 | 42 | [Prayed 4 This](https://open.spotify.com/track/5MlaYmlfczxv6Pi63Q3FwP) | [Pressa](https://open.spotify.com/artist/5olrQpDroHT7sjmYWMLivy), [Quintana Mills](https://open.spotify.com/artist/0QfS6MisIhAy4LgjlAbWMz) | [Press Machine II](https://open.spotify.com/album/4mj1vxNK3hdh1AnSKZ2GvX) | 2:20 |
 | 43 | [Animé](https://open.spotify.com/track/4MbMTqxXgmjZXhdKU6NReX) | [Obia le Chef](https://open.spotify.com/artist/2gHIHPqWAWEDnmT2qSTEK3), [Shreez](https://open.spotify.com/artist/0qNrNX9FKJM0ZJFbcbMlMp) | [Animé](https://open.spotify.com/album/7svBxfA5JAYFqkQrZCFGMv) | 2:52 |

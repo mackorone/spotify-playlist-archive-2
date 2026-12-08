@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-485 songs - 1 day 4 hr 5 min
+489 songs - 1 day 4 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -154,6 +154,7 @@
 | [Espresso](https://open.spotify.com/track/2qSkIjg1o9h3YT9RAgYN75) | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | [Espresso](https://open.spotify.com/album/5quMTd5zeI9yW5UDua8wS4) | 2:55 | 2025-01-24 | 2026-06-12 |
 | [Everything Is Clicking](https://open.spotify.com/track/2fNwdngc5DlGgXE8ssRJsV) | [A Vibrational Boost](https://open.spotify.com/artist/562rbYfcYKIgltrldsEajA) | [This Kind Of Feeling](https://open.spotify.com/album/41asp5JDOB5g3nKGr85J7L) | 3:18 | 2026-09-15 |  |
 | [Fair Minded Panda](https://open.spotify.com/track/0j301Dv8m7Jt2Ly1HwqwCv) | [Oleh Khavylo](https://open.spotify.com/artist/6kzSisusNuHtubecWQzwwH) | [Fair Minded Panda](https://open.spotify.com/album/6z0fyT1coAmyEStPBJarC3) | 3:13 | 2026-11-27 |  |
+| [Fairy Tale Tonight](https://open.spotify.com/track/74j9yebOTcp6mhPC6eVMPH) | ['rdejax daqwstone](https://open.spotify.com/artist/1m4SnXYo8lV77l2GDY5rUF) | [Fairy Tale Tonight](https://open.spotify.com/album/30wBMiaBJYPlWxElrPSSS8) | 2:33 | 2026-12-07 |  |
 | [Falling](https://open.spotify.com/track/376j4ONLQlcCaxaE6xNqPC) | [Bamtunez](https://open.spotify.com/artist/2zv0BGhqAmQbzYuQoiZdD5) | [Falling](https://open.spotify.com/album/40SBzIQosbru6CKAEbGO4i) | 3:24 | 2026-12-06 |  |
 | [Falling Lights](https://open.spotify.com/track/54AeZKTBxamRvuMydPhEqw) | [D&M](https://open.spotify.com/artist/5DBY6WEuxQbQRZ27OA0d7L) | [Falling Lights](https://open.spotify.com/album/2UtGfEYcUat2mD5As3OAEu) | 4:07 | 2026-11-23 |  |
 | [Fat Juicy & Wet](https://open.spotify.com/track/5M2lX0ZAYSAzCs1xPPi9BX) | [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A), [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [Fat Juicy & Wet](https://open.spotify.com/album/1y2OfMwyaRDmtbQNl0DnQa) | 2:21 | 2025-01-24 | 2026-06-12 |
@@ -202,6 +203,7 @@
 | [How You Love Me](https://open.spotify.com/track/3rjVgNKpf61gk7gB2LIoqH) | [Joel Domino](https://open.spotify.com/artist/55PE41bRuh7ZYBwfH7UsGu) | [How You Love Me](https://open.spotify.com/album/6YBsgOhHE051wGsF0LiNPp) | 2:57 | 2025-02-01 | 2026-06-12 |
 | [HXB](https://open.spotify.com/track/4etNzyvX1Brb1X1CJgOfgL) | [Erick R.G](https://open.spotify.com/artist/7pIMLcXof7LV535RjyQY9T) | [JUNIO N SEGUNDOS](https://open.spotify.com/album/7r5qd0tCZn9ZeF8bbXFxkQ) | 3:17 | 2025-05-28 | 2026-04-06 |
 | [Hybrid](https://open.spotify.com/track/5e9SeIT1HWm9mALIGx0yhs) | [RoberWiz](https://open.spotify.com/artist/4s7i7GgPIAl0IIlXzHJCrJ) | [Hybrid](https://open.spotify.com/album/6yf0tQTE4FfFu2TJ4yKxY4) | 3:17 | 2025-05-05 | 2026-04-06 |
+| [I Believe](https://open.spotify.com/track/3zRBaK1uqkpyFZFRAWJZpW) | [Jay\-Day](https://open.spotify.com/artist/4W8p0jAvJym8UQyRZzUMhR) | [I Believe](https://open.spotify.com/album/3WA2jDbtjoeXXJ6ZyUSAfX) | 3:25 | 2026-12-08 |  |
 | [I Go Crazy](https://open.spotify.com/track/6Sovm3mHODHplcyeIngyJu) | [Fioso](https://open.spotify.com/artist/7CLAE3SzFwug1tClFnCiLC) | [I Go Crazy](https://open.spotify.com/album/2L02hr1qFG9kjHjYYAhzg9) | 3:30 | 2026-12-06 |  |
 | [I Had Some Help \(Feat\. Morgan Wallen\)](https://open.spotify.com/track/7221xIgOnuakPdLqT0F3nP) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Morgan Wallen](https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM) | [I Had Some Help](https://open.spotify.com/album/1woYXxyyxTQJ0E0AhZE6mj) | 2:58 | 2025-01-24 | 2026-06-12 |
 | [I Just Might](https://open.spotify.com/track/12bYYQaLqHliSXvRIYlq8G) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [I Just Might](https://open.spotify.com/album/2YOfpbW6kCd2XHW2Ln2Uih) | 3:32 | 2026-10-07 |  |
@@ -235,6 +237,7 @@
 | [Lady Chill](https://open.spotify.com/track/3R11V9p1gjK4mG9keUUFqi) | [RoberWiz](https://open.spotify.com/artist/4s7i7GgPIAl0IIlXzHJCrJ) | [Lady Chill](https://open.spotify.com/album/5c4kpFSEwrAsG1etkIEL2S) | 3:33 | 2025-09-13 | 2026-04-06 |
 | [Le Bolude Siempre Es Une](https://open.spotify.com/track/1OgDxoOMEShTs9BGqjTlVJ) | [Nevenka Siberia](https://open.spotify.com/artist/0HWsF7Qh4xm5F3xBjnn97P), [Jose Luis Lopepe](https://open.spotify.com/artist/5HN1Ppo22cMHh0KUkUraaF) | [Le Bolude Siempre Es Une](https://open.spotify.com/album/1niM915syrI91hvTQosG1R) | 3:37 | 2025-03-21 | 2026-04-06 |
 | [Le parole](https://open.spotify.com/track/1dEG62OnOGSmyS3uj5tokI) | [Riccardo Ancillotti](https://open.spotify.com/artist/2KRk9u8UtUBe9IHMaAniY3) | [Oldiest](https://open.spotify.com/album/0A88ShJSaa6lpw9rSXExEz) | 3:46 | 2025-01-25 | 2026-06-12 |
+| [Leila Africana](https://open.spotify.com/track/2ISFC8wgnQlBZi7EUtDtkx) | [Alatusk Ionik](https://open.spotify.com/artist/7MVbz2o4fjqMcPD3itGhPv) | [Leila Africana](https://open.spotify.com/album/3JPZD41eB8ZQ45ovFoYFBA) | 2:01 | 2026-12-07 |  |
 | [Lejos De Ti](https://open.spotify.com/track/0TYJqwk9fIxWJgj9H8Cafk) | [Alex Pertout](https://open.spotify.com/artist/71NXFy3G4NMNHZlS97JUyA), [Magdalena Matthey](https://open.spotify.com/artist/0Dz64lyAnwZJDpF98j0ntV), [Mayquel Gonzalez](https://open.spotify.com/artist/6aWmQKw1O2jqkRO9zKab9N), [Luke Howard](https://open.spotify.com/artist/3duTXsC49HoPt4f4EySDKf), [Alan Plachta](https://open.spotify.com/artist/0LIpCAgTqGSTqtSUrcWOny) | [Lejos De Ti](https://open.spotify.com/album/4HjQmnMbnxWD8h5rlbKBi8) | 7:05 | 2025-06-28 | 2026-04-06 |
 | [Let it Go](https://open.spotify.com/track/2UsuK4NFADOX4w6hqnRk9Z) | [Eddy Willemsen](https://open.spotify.com/artist/66l6yInrt4qUcvAICPaR7t) | [Let it Go](https://open.spotify.com/album/64NLU3E6KCMGfVDQ6H7XYz) | 4:16 | 2025-01-26 | 2026-06-12 |
 | [Light at the End](https://open.spotify.com/track/5jl01NwoU1XStoXdrSn5Gk) | [Tomigotti](https://open.spotify.com/artist/3YFm69NGpg7uQg3nmLYLy9) | [Light at the End](https://open.spotify.com/album/1iY037hKzdGG5lsEsoSe6H) | 2:44 | 2025-01-25 | 2026-06-12 |
@@ -429,6 +432,7 @@
 | [This Year](https://open.spotify.com/track/2LMu07B1arHDz7BnE7KxPb) | [G henry](https://open.spotify.com/artist/5FSjZP6yEswWjw6HNqOxPy) | [This Year](https://open.spotify.com/album/6XAeNOtNzZjGfz73R6bAGR) | 2:48 | 2026-11-25 |  |
 | [Time Away](https://open.spotify.com/track/4xMXO0JY8qmv54Irn16VEF) | [Disco Dreams](https://open.spotify.com/artist/5KRlBkGzQFsekajKbhN7WX) | [Mystic Daze](https://open.spotify.com/album/2PdHmqqIYXFH8tOJdGSJLF) | 4:09 | 2025-02-01 | 2026-06-12 |
 | [TODAVIA CREO EN EL AMOR](https://open.spotify.com/track/2ieoYpTIQTG45FIANsmHu1) | [Norbiwyso](https://open.spotify.com/artist/3n92Nht0BNvgrdonVb1lF4) | [TODAVIA CREO EN EL AMOR](https://open.spotify.com/album/5fOn4GW1qIVB1OHxSDRhDs) | 4:44 | 2026-08-31 |  |
+| [Tongue Tied](https://open.spotify.com/track/7hTRYTXdR4twrGXkw1nyQV) | [Sydney Millevoi](https://open.spotify.com/artist/7i1n4od9gfL75dN0Qvrlbq) | [Eyes on Me](https://open.spotify.com/album/315ESeMykvtrd9Et0WzxLx) | 3:52 | 2026-12-07 |  |
 | [Too Sweet](https://open.spotify.com/track/19XpFsce28aByvCC4g89tJ) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS) | [Unreal Unearth: Unaired](https://open.spotify.com/album/48qd9sU3xqYJbKaxHCciJL) | 4:11 | 2025-01-24 | 2026-06-12 |
 | [Torn Between Head and Heart](https://open.spotify.com/track/1Z3uDLN5F4y44nZtRhjj7v) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [Torn Between Head and Heart](https://open.spotify.com/album/6L5yQsi7FTytXQmwd2TMPe) | 4:12 | 2026-09-04 |  |
 | [Tot pel Futbol](https://open.spotify.com/track/4JH3jAg74uvJGUpGyywgL2) | [IrenA](https://open.spotify.com/artist/1taYiurk4eCkkKvrAI6uYx) | [Tot pel Futbol](https://open.spotify.com/album/3nxZhBc9aMUkbXafvHfs1h) | 3:23 | 2025-08-14 | 2026-04-06 |

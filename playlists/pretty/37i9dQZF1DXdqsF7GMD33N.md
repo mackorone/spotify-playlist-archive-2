@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdqsF7GMD33N.md) - [plain]
 
 > Belt it out\. Cover: Audra McDonald in "Gypsy"
 
-[Spotify](https://open.spotify.com/user/spotify) - 135,245 likes - 75 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 135,242 likes - 75 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,7 +72,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdqsF7GMD33N.md) - [plain]
 | 62 | [They Just Keep Moving The Line \(SMASH Cast Version\) \(feat\. Megan Hilty\)](https://open.spotify.com/track/5KPEvZ5K7EfRxDOh1NFiVT) | [SMASH Cast](https://open.spotify.com/artist/05tTO01wV9Y7U4U1B4xCBK), [Megan Hilty](https://open.spotify.com/artist/7ks2IcGrojAKIxnUdkHBGk) | [BOMBSHELL](https://open.spotify.com/album/1UQvgTFkxFQUnkZddIg7fR) | 2:56 |
 | 63 | [I Can Do Better Than That](https://open.spotify.com/track/2envD4rHy66e0f0tiboVqA) | [Jason Robert Brown](https://open.spotify.com/artist/5ol7Hq695R9m2bT9T3FiQx) | [The Last Five Years](https://open.spotify.com/album/6xRraUlXlqv1bsWioqYEyQ) | 5:11 |
 | 64 | [The I Love You Song](https://open.spotify.com/track/59KuNsg8HOBWDlco0wnJFp) | [Original Broadway Cast Recording](https://open.spotify.com/artist/43qpnCSCXefs3GzxOrWzdz) | [25th Annual Putnam County Spelling Bee](https://open.spotify.com/album/1FMzRoNVVB7dMSgF1OmB5Y) | 5:56 |
-| 65 | [I'm Not Afraid of Anything](https://open.spotify.com/track/6oUPL56txENpmNqMaPzgqt) | [Andrea Burns](https://open.spotify.com/artist/23OBpHr3yXnMMCu13Fg1Oa) | [Songs for a New World \(Original Off\-Broadway Cast Recording\)](https://open.spotify.com/album/3Kp3aGIQI0MCpep5lhXViz) | 4:37 |
+| 65 | [I'm Not Afraid of Anything](https://open.spotify.com/track/6oUPL56txENpmNqMaPzgqt) | [Andrea Burns](https://open.spotify.com/artist/23OBpHr3yXnMMCu13Fg1Oa), [Randy Landau](https://open.spotify.com/artist/1uUqrnLYR8nvnhVrQbHkx6), [Tom Partington](https://open.spotify.com/artist/3sLdKkwMwAmqI5sxL3qCen), [Joe Reina](https://open.spotify.com/artist/43jyeILgnUzAM5EQqqPgrD), [Rob McEwan](https://open.spotify.com/artist/5HEJRyEFAgt8XT0YpWT9ke), [Warren Smith](https://open.spotify.com/artist/3EPmCVUm7QNc1fSrLsXGq5) | [Songs for a New World \(Original Off\-Broadway Cast Recording\)](https://open.spotify.com/album/3Kp3aGIQI0MCpep5lhXViz) | 4:37 |
 | 66 | [My Man](https://open.spotify.com/track/101tKsNj1azODLsJbZZNiM) | [Barbra Streisand](https://open.spotify.com/artist/7jmTilWYlKOuavFfmQAcu6) | [Funny Girl \- Original Soundtrack Recording](https://open.spotify.com/album/0G8qWYPobQUV9wDm2XABPp) | 2:11 |
 | 67 | [Breathe](https://open.spotify.com/track/1kjLLAje0HLxfsDC5dK9Pb) | [In The Heights \(Original Cast Recording\)](https://open.spotify.com/artist/6BrRyZRuy3RTzJjAXTc7Ts) | [In The Heights](https://open.spotify.com/album/3hRjhpRG5xGYEprgQZjZBQ) | 4:01 |
 | 68 | [Dogfight](https://open.spotify.com/track/7MJKFRt6G1mrttF2d2JUxb) | [Dogfight \(Original Cast\)](https://open.spotify.com/artist/6aCkGlyWkbULN0C7voly6K) | [Dogfight \(Original Cast Recording\)](https://open.spotify.com/album/4EeKc9r6CncXFkl1QPtRnK) | 3:03 |

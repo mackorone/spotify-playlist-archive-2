@@ -2369,6 +2369,48 @@
     },
     {
       "album": {
+        "name": "At The Table Again",
+        "url": "https://open.spotify.com/album/2SL4MlMkQWoBM4TEkUnteh"
+      },
+      "artists": [
+        {
+          "name": "Pivot Gang",
+          "url": "https://open.spotify.com/artist/0kDgxQlVYVecF6MCNWJTYE"
+        },
+        {
+          "name": "Mick Jenkins",
+          "url": "https://open.spotify.com/artist/1FvjvACFvko2Z91IvDljrx"
+        },
+        {
+          "name": "Saba",
+          "url": "https://open.spotify.com/artist/7Hjbimq43OgxaBRpFXic4x"
+        },
+        {
+          "name": "MFnMelo",
+          "url": "https://open.spotify.com/artist/7auVoAwdrloWdyKULVOauu"
+        },
+        {
+          "name": "Joseph Chilliams",
+          "url": "https://open.spotify.com/artist/6lirZ0ouvh4l3fz3HSnIwi"
+        },
+        {
+          "name": "Frsh Waters",
+          "url": "https://open.spotify.com/artist/14hFXWA8giW96HpYkTxywX"
+        },
+        {
+          "name": "daedaePIVOT",
+          "url": "https://open.spotify.com/artist/1H78Q8wCK3PAvs1G3ocexx"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275446,
+      "name": "Abella",
+      "url": "https://open.spotify.com/track/1737FLNqwrGUqj04PWfboP"
+    },
+    {
+      "album": {
         "name": "Abhorrent",
         "url": "https://open.spotify.com/album/6cxzyGqzc5qmZG1O63MtuZ"
       },
@@ -2526,6 +2568,24 @@
       "duration_ms": 144000,
       "name": "Acai",
       "url": "https://open.spotify.com/track/37VifS8bLmSeAnONodA065"
+    },
+    {
+      "album": {
+        "name": "ACES",
+        "url": "https://open.spotify.com/album/6T9ZMACdVbFDmk22nZLpzH"
+      },
+      "artists": [
+        {
+          "name": "Fall Out Boy",
+          "url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211844,
+      "name": "ACES",
+      "url": "https://open.spotify.com/track/2sCwIkIPsvrZXbHNQWkvo8"
     },
     {
       "album": {
@@ -19830,6 +19890,28 @@
       "duration_ms": 274160,
       "name": "Doom And Gloom - Live",
       "url": "https://open.spotify.com/track/3ZMPZ6A5boeoB7pvFCo4kq"
+    },
+    {
+      "album": {
+        "name": "Doomsday Generation (Slacker For The Ages)",
+        "url": "https://open.spotify.com/album/32mFfN6xpbIBnwXl4m48fj"
+      },
+      "artists": [
+        {
+          "name": "Fall Out Boy",
+          "url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX"
+        },
+        {
+          "name": "Walter Schreifels",
+          "url": "https://open.spotify.com/artist/1RuSQyNZvgiJ6qHsBlxeuR"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223045,
+      "name": "Doomsday Generation (Slacker For The Ages) [feat. Walter Schreifels]",
+      "url": "https://open.spotify.com/track/5342n3vYxQg9xjdnbx3Ery"
     },
     {
       "album": {
@@ -37658,7 +37740,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 149360,
       "name": "inshallah",
       "url": "https://open.spotify.com/track/0TunvMyFJM6EzZvUR9Znch"
@@ -69908,7 +69990,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 156000,
       "name": "Stoop So Low",
       "url": "https://open.spotify.com/track/5FraLyUHBydXSxDb8uYnm9"
@@ -84638,7 +84720,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 218873,
       "name": "Where Yo Drive At",
       "url": "https://open.spotify.com/track/1V9SOA1wGtab8nHlyH0Z7w"

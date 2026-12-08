@@ -4873,6 +4873,24 @@
     },
     {
       "album": {
+        "name": "Hotel Paper",
+        "url": "https://open.spotify.com/album/5cMMHA3CyA21eRXP1pnm0Z"
+      },
+      "artists": [
+        {
+          "name": "Michelle Branch",
+          "url": "https://open.spotify.com/artist/5rScKX1Sh1U67meeUyTGwk"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230760,
+      "name": "Are You Happy Now?",
+      "url": "https://open.spotify.com/track/5B7XIcS5T76NJZFOHX30Io"
+    },
+    {
+      "album": {
         "name": "ARE YOU LETTING GO? (feat. BENEE)",
         "url": "https://open.spotify.com/album/4XbYHifFUBdVizgBN4wSmI"
       },
@@ -35160,6 +35178,24 @@
       "duration_ms": 204521,
       "name": "Is It Worth It Now?",
       "url": "https://open.spotify.com/track/0sgPeetOYG1tFDZKTys2lN"
+    },
+    {
+      "album": {
+        "name": "Is This Real?",
+        "url": "https://open.spotify.com/album/3euX7CDNamv6pwz6fY1jCd"
+      },
+      "artists": [
+        {
+          "name": "lisahall",
+          "url": "https://open.spotify.com/artist/1aei8PxijKaruwMWAI114u"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 293853,
+      "name": "Is This Real?",
+      "url": "https://open.spotify.com/track/3y5iS5K4WmAxyef2bcCSAM"
     },
     {
       "album": {

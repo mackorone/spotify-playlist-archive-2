@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Nieuwe alternative & rock releases. Cover: Warhaus",
+  "description": "Nieuwe alternative & rock releases. Cover: Honey I'm Home",
   "name": "New Alternative",
   "tracks": [
     {
@@ -2099,6 +2099,24 @@
     },
     {
       "album": {
+        "name": "Bleak",
+        "url": "https://open.spotify.com/album/7EvnQ1VZvELcRg2SRlAxiS"
+      },
+      "artists": [
+        {
+          "name": "Esmeralda Road",
+          "url": "https://open.spotify.com/artist/6S9cVNSaKsE2rdeVqban5w"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267127,
+      "name": "Bleak",
+      "url": "https://open.spotify.com/track/3gaCqvDRnyYEMyUaifxLrf"
+    },
+    {
+      "album": {
         "name": "Blindsided",
         "url": "https://open.spotify.com/album/0k2s4ZKENAGuGzNfA3YLIX"
       },
@@ -2338,6 +2356,28 @@
       "duration_ms": 203508,
       "name": "Borderline",
       "url": "https://open.spotify.com/track/6fIuBlJqwNxc5Mtm0L1Av3"
+    },
+    {
+      "album": {
+        "name": "Bounce",
+        "url": "https://open.spotify.com/album/6jBwRTwCnTOYZwae4a5Mi4"
+      },
+      "artists": [
+        {
+          "name": "Ando San",
+          "url": "https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH"
+        },
+        {
+          "name": "Fred Durst",
+          "url": "https://open.spotify.com/artist/6xs3t4VrfszbO3YJg2wLPa"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228000,
+      "name": "Bounce",
+      "url": "https://open.spotify.com/track/3CB7llj7xCZVsYugsBNrba"
     },
     {
       "album": {
@@ -4776,7 +4816,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 194823,
       "name": "DUTCH HOUSE PARTIES",
       "url": "https://open.spotify.com/track/5G0r1pZOcqGcXKVfsG1a99"
@@ -5742,6 +5782,24 @@
       "duration_ms": 205155,
       "name": "For the Better",
       "url": "https://open.spotify.com/track/6JzfYu6EOgqmGRFF64undK"
+    },
+    {
+      "album": {
+        "name": "Foreign",
+        "url": "https://open.spotify.com/album/7e4v9cAR9t3z08T0K9KJKK"
+      },
+      "artists": [
+        {
+          "name": "Honey I'm Home",
+          "url": "https://open.spotify.com/artist/4nOBSMvnstrNNr5Bl7z2OA"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259702,
+      "name": "Foreign",
+      "url": "https://open.spotify.com/track/4fBiffV6JjxGHUT9HFq2hx"
     },
     {
       "album": {
@@ -6806,6 +6864,24 @@
       "duration_ms": 246288,
       "name": "Happy Birthday",
       "url": "https://open.spotify.com/track/7tS0q3y7tASvpTX2rTK1mG"
+    },
+    {
+      "album": {
+        "name": "Harboring Vengeance",
+        "url": "https://open.spotify.com/album/7GlnfYWSpEizJm6UJTXsGG"
+      },
+      "artists": [
+        {
+          "name": "The Interrupters",
+          "url": "https://open.spotify.com/artist/25Maank76ry2Tmbi2Ql1SF"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172278,
+      "name": "Harboring Vengeance",
+      "url": "https://open.spotify.com/track/7hOkpQNEFHG1TgYbpVvJss"
     },
     {
       "album": {
@@ -11728,7 +11804,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 153083,
       "name": "No Trouble",
       "url": "https://open.spotify.com/track/7r8om0E8jH8sxyZ0pLzG38"
@@ -13202,7 +13278,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 208011,
       "name": "Pure Honesty",
       "url": "https://open.spotify.com/track/18bVmSSmQjy2h7DuW9pJ2W"
@@ -13498,7 +13574,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 208937,
       "name": "Red Car",
       "url": "https://open.spotify.com/track/1iZsQ8JtDEjZojlFOBrDRi"
@@ -13984,7 +14060,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 232655,
       "name": "Run Down Small Town",
       "url": "https://open.spotify.com/track/0VA0elhJ245MWVGB5HKfSN"
@@ -14720,6 +14796,24 @@
       "duration_ms": 160000,
       "name": "SHOUT SONG",
       "url": "https://open.spotify.com/track/56OY5TF9DL7XikLhfoyNFk"
+    },
+    {
+      "album": {
+        "name": "Show Me The Way",
+        "url": "https://open.spotify.com/album/1TpkbnwdMQaaXXYCeyBUSx"
+      },
+      "artists": [
+        {
+          "name": "Fat Dog",
+          "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 107907,
+      "name": "Show Me The Way",
+      "url": "https://open.spotify.com/track/22pF4rSu9WLR0yZu6QAFde"
     },
     {
       "album": {
@@ -16851,6 +16945,24 @@
     },
     {
       "album": {
+        "name": "The Gatekeeper",
+        "url": "https://open.spotify.com/album/67Lx1bKUZqmKKUa7Wo9TGM"
+      },
+      "artists": [
+        {
+          "name": "Bongloard",
+          "url": "https://open.spotify.com/artist/14irVozeTn0DEdXOdaWxow"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161373,
+      "name": "The Gatekeeper",
+      "url": "https://open.spotify.com/track/5H1l8zNsPQTa8FJbcOavTU"
+    },
+    {
+      "album": {
         "name": "The Guest House",
         "url": "https://open.spotify.com/album/1C4TfSSV9ixLL3N47ulQeP"
       },
@@ -17956,7 +18068,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 204850,
       "name": "Torpedo",
       "url": "https://open.spotify.com/track/3yYVNKMn10LaHHOFoC0u1h"
@@ -18795,6 +18907,24 @@
     },
     {
       "album": {
+        "name": "Wasted Life",
+        "url": "https://open.spotify.com/album/4AnXVDkB1rUAut9MLz1rih"
+      },
+      "artists": [
+        {
+          "name": "The Slow Show",
+          "url": "https://open.spotify.com/artist/696uMzB97pg2uqfzmK3MvO"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285349,
+      "name": "Wasted Life",
+      "url": "https://open.spotify.com/track/6g79Ax8HSEk21LH5ex4qgT"
+    },
+    {
+      "album": {
         "name": "viagr aboys",
         "url": "https://open.spotify.com/album/0ibbISvq4loJXVtZquKrQB"
       },
@@ -19264,7 +19394,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 217787,
       "name": "Wicked",
       "url": "https://open.spotify.com/track/1jDQwIqvtipS0wllReT1wN"

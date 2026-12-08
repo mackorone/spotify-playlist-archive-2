@@ -1,6 +1,6 @@
 {
   "description": "\u6df1\u591c\u306e\u8aad\u66f8\u3001\u304a\u9152\u3092\u98f2\u307f\u306a\u304c\u3089\u30cd\u30c3\u30c8\u30b5\u30fc\u30d5\u30a3\u30f3 ....\u305d\u3093\u306a\u30ea\u30e9\u30c3\u30af\u30b9\u30bf\u30a4\u30e0\u306e\u304a\u4f9b\u306b\u3002",
-  "num_followers": 126963,
+  "num_followers": 126969,
   "original_name": "Midnight Chill",
   "owner": {
     "name": "Spotify",
@@ -429,22 +429,6 @@
       "url": "https://open.spotify.com/track/4Og22Djtd18AVqNgijpLsX"
     },
     {
-      "added_at": "2026-11-06 09:54:19",
-      "album": {
-        "name": "Separate",
-        "url": "https://open.spotify.com/album/6RYcA4c1IsOaG1xsbFU5fv"
-      },
-      "artists": [
-        {
-          "name": "Joesef",
-          "url": "https://open.spotify.com/artist/28EyduqESEOVMO6vglvaUZ"
-        }
-      ],
-      "duration_ms": 256852,
-      "name": "Separate",
-      "url": "https://open.spotify.com/track/7m5NOHzHETT7OoIImxwxYh"
-    },
-    {
       "added_at": "2026-06-12 13:48:34",
       "album": {
         "name": "Where I Go (feat. H.E.R.)",
@@ -471,6 +455,22 @@
       "duration_ms": 201026,
       "name": "Where I Go (feat. H.E.R.)",
       "url": "https://open.spotify.com/track/3MlQPB0wJuopo3NTZGlMpI"
+    },
+    {
+      "added_at": "2026-11-06 09:54:19",
+      "album": {
+        "name": "Separate",
+        "url": "https://open.spotify.com/album/6RYcA4c1IsOaG1xsbFU5fv"
+      },
+      "artists": [
+        {
+          "name": "Joesef",
+          "url": "https://open.spotify.com/artist/28EyduqESEOVMO6vglvaUZ"
+        }
+      ],
+      "duration_ms": 256852,
+      "name": "Separate",
+      "url": "https://open.spotify.com/track/7m5NOHzHETT7OoIImxwxYh"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Looking Back",
-        "url": "https://open.spotify.com/album/5phyDbVHyJHbh8X5iRtL6h"
-      },
-      "artists": [
-        {
-          "name": "Lord Huron",
-          "url": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
-        }
-      ],
-      "duration_ms": 235015,
-      "name": "Looking Back",
-      "url": "https://open.spotify.com/track/2mn34vDv40WpobWZzajy5q"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "A Dawning",
         "url": "https://open.spotify.com/album/0RcCTsEXvwS2u788FqfpIs"
       },
@@ -683,6 +667,22 @@
       "duration_ms": 240197,
       "name": "A Dawning",
       "url": "https://open.spotify.com/track/373lcOHga6YNmZRbqycxFe"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Looking Back",
+        "url": "https://open.spotify.com/album/5phyDbVHyJHbh8X5iRtL6h"
+      },
+      "artists": [
+        {
+          "name": "Lord Huron",
+          "url": "https://open.spotify.com/artist/6ltzsmQQbmdoHHbLZ4ZN25"
+        }
+      ],
+      "duration_ms": 235015,
+      "name": "Looking Back",
+      "url": "https://open.spotify.com/track/2mn34vDv40WpobWZzajy5q"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Red Room",
-        "url": "https://open.spotify.com/album/6nMLINUfKd2p6mZ3El99Yj"
-      },
-      "artists": [
-        {
-          "name": "Hiatus Kaiyote",
-          "url": "https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y"
-        }
-      ],
-      "duration_ms": 232053,
-      "name": "Red Room",
-      "url": "https://open.spotify.com/track/0aefDhwto2nL2kTHIiil0J"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "Watermelon Sugar (Spotify Singles)",
         "url": "https://open.spotify.com/album/0kKBZgTc90Mdudfsu3bDl3"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 129656,
       "name": "Watermelon Sugar - Spotify Singles",
       "url": "https://open.spotify.com/track/0kIsnEg0TzJTsb6wTVHSeG"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Red Room",
+        "url": "https://open.spotify.com/album/6nMLINUfKd2p6mZ3El99Yj"
+      },
+      "artists": [
+        {
+          "name": "Hiatus Kaiyote",
+          "url": "https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y"
+        }
+      ],
+      "duration_ms": 232053,
+      "name": "Red Room",
+      "url": "https://open.spotify.com/track/0aefDhwto2nL2kTHIiil0J"
     },
     {
       "added_at": "2026-11-06 09:54:19",
@@ -831,22 +831,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Tides",
-        "url": "https://open.spotify.com/album/4Qf13iLtFmcyjNZt9fChJV"
-      },
-      "artists": [
-        {
-          "name": "Catching Flies",
-          "url": "https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ"
-        }
-      ],
-      "duration_ms": 216751,
-      "name": "Tides",
-      "url": "https://open.spotify.com/track/2Q8JhBUBD748dc1yUZCtuM"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "Chala (My Soul Is On A Loop)",
         "url": "https://open.spotify.com/album/5jKKCOqvjQl0bdJhN2gEh2"
       },
@@ -865,20 +849,20 @@
       "url": "https://open.spotify.com/track/2TidiXg42kktDIl8WhNPWk"
     },
     {
-      "added_at": "2026-11-06 09:54:19",
+      "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "LongTime",
-        "url": "https://open.spotify.com/album/2KQRuR4jBZvb5h5dNunyMO"
+        "name": "Tides",
+        "url": "https://open.spotify.com/album/4Qf13iLtFmcyjNZt9fChJV"
       },
       "artists": [
         {
-          "name": "Mascolo",
-          "url": "https://open.spotify.com/artist/1hssO6mIBREUt4w6riUeBp"
+          "name": "Catching Flies",
+          "url": "https://open.spotify.com/artist/4zAOqBfNLyWFvj1e3yvypJ"
         }
       ],
-      "duration_ms": 211714,
-      "name": "LongTime",
-      "url": "https://open.spotify.com/track/4npxGodAWNwUlfGhHFt617"
+      "duration_ms": 216751,
+      "name": "Tides",
+      "url": "https://open.spotify.com/track/2Q8JhBUBD748dc1yUZCtuM"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -895,6 +879,22 @@
       "duration_ms": 243263,
       "name": "Loved",
       "url": "https://open.spotify.com/track/6fUo4GlD0FbvXNTylA4o68"
+    },
+    {
+      "added_at": "2026-11-06 09:54:19",
+      "album": {
+        "name": "LongTime",
+        "url": "https://open.spotify.com/album/2KQRuR4jBZvb5h5dNunyMO"
+      },
+      "artists": [
+        {
+          "name": "Mascolo",
+          "url": "https://open.spotify.com/artist/1hssO6mIBREUt4w6riUeBp"
+        }
+      ],
+      "duration_ms": 211714,
+      "name": "LongTime",
+      "url": "https://open.spotify.com/track/4npxGodAWNwUlfGhHFt617"
     },
     {
       "added_at": "2026-11-06 09:54:19",
@@ -965,6 +965,22 @@
       "url": "https://open.spotify.com/track/0XOlRD5Q2foFN2hCOOyZc1"
     },
     {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "POP OUT!",
+        "url": "https://open.spotify.com/album/1VfpN0zgdLujwepllGpJVo"
+      },
+      "artists": [
+        {
+          "name": "First Love is Never Returned",
+          "url": "https://open.spotify.com/artist/5TSbFJ8iUw0NTXGU9cmasG"
+        }
+      ],
+      "duration_ms": 235142,
+      "name": "\u6ce1\u3068\u6587\u5b78",
+      "url": "https://open.spotify.com/track/5bnFfYJoLdQjS44T1UVOK6"
+    },
+    {
       "added_at": "2026-11-06 09:54:19",
       "album": {
         "name": "Floette ft. John Glacier",
@@ -983,22 +999,6 @@
       "duration_ms": 192212,
       "name": "Floette ft. John Glacier",
       "url": "https://open.spotify.com/track/2f5pyfkPX3cOeSdXBS07J9"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
-        "name": "POP OUT!",
-        "url": "https://open.spotify.com/album/1VfpN0zgdLujwepllGpJVo"
-      },
-      "artists": [
-        {
-          "name": "First Love is Never Returned",
-          "url": "https://open.spotify.com/artist/5TSbFJ8iUw0NTXGU9cmasG"
-        }
-      ],
-      "duration_ms": 235142,
-      "name": "\u6ce1\u3068\u6587\u5b78",
-      "url": "https://open.spotify.com/track/5bnFfYJoLdQjS44T1UVOK6"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -1091,22 +1091,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Green Light",
-        "url": "https://open.spotify.com/album/1C58yPdGxhkoCiXL0yuDXF"
-      },
-      "artists": [
-        {
-          "name": "Furui Riho",
-          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
-        }
-      ],
-      "duration_ms": 270484,
-      "name": "\u3067\u3053\u307c\u3053",
-      "url": "https://open.spotify.com/track/1Z9aXBfOBXrHOCRx5ZfdqH"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "Mental Acupuncture",
         "url": "https://open.spotify.com/album/2dtSQyB2dVecMmnDlU9qYn"
       },
@@ -1119,6 +1103,22 @@
       "duration_ms": 152000,
       "name": "Mental Acupuncture",
       "url": "https://open.spotify.com/track/34KMYyUvfpXboR9wLwrocX"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Green Light",
+        "url": "https://open.spotify.com/album/1C58yPdGxhkoCiXL0yuDXF"
+      },
+      "artists": [
+        {
+          "name": "Furui Riho",
+          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
+        }
+      ],
+      "duration_ms": 270484,
+      "name": "\u3067\u3053\u307c\u3053",
+      "url": "https://open.spotify.com/track/1Z9aXBfOBXrHOCRx5ZfdqH"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -1185,22 +1185,6 @@
       "url": "https://open.spotify.com/track/2gTOLXAJl7RqVJwFvlQWQU"
     },
     {
-      "added_at": "2026-11-06 09:54:19",
-      "album": {
-        "name": "Speck of Dust",
-        "url": "https://open.spotify.com/album/2McWTAYPXg9FJkYJrIBO4h"
-      },
-      "artists": [
-        {
-          "name": "Foon",
-          "url": "https://open.spotify.com/artist/5EIOF2u4SZ1l51AOpm2rhg"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Speck of Dust",
-      "url": "https://open.spotify.com/track/0k4lLCCM9eIM6hAtCWL2kk"
-    },
-    {
       "added_at": "2026-06-12 13:48:34",
       "album": {
         "name": "Scoop",
@@ -1215,6 +1199,22 @@
       "duration_ms": 173000,
       "name": "Sign",
       "url": "https://open.spotify.com/track/3ogrHvAf1mgN2obYQ32mdO"
+    },
+    {
+      "added_at": "2026-11-06 09:54:19",
+      "album": {
+        "name": "Speck of Dust",
+        "url": "https://open.spotify.com/album/2McWTAYPXg9FJkYJrIBO4h"
+      },
+      "artists": [
+        {
+          "name": "Foon",
+          "url": "https://open.spotify.com/artist/5EIOF2u4SZ1l51AOpm2rhg"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Speck of Dust",
+      "url": "https://open.spotify.com/track/0k4lLCCM9eIM6hAtCWL2kk"
     },
     {
       "added_at": "2026-11-06 09:54:19",
@@ -1327,18 +1327,18 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Quicksand",
-        "url": "https://open.spotify.com/album/7dyuNqSWAptyjwzRVzCiOI"
+        "name": "Out The Blue",
+        "url": "https://open.spotify.com/album/32SZQwbKHdXkMB7dGJxYFg"
       },
       "artists": [
         {
-          "name": "Bialystocks",
-          "url": "https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe"
+          "name": "Emotional Oranges",
+          "url": "https://open.spotify.com/artist/12trz2INGglrKMzLmg0y2C"
         }
       ],
-      "duration_ms": 225720,
-      "name": "\u306f\u3060\u304b\u306e\u3086\u3081",
-      "url": "https://open.spotify.com/track/2NTZPgc5SLsKQX8VzypAh6"
+      "duration_ms": 177933,
+      "name": "Out The Blue",
+      "url": "https://open.spotify.com/track/6shs8JgU7UnKHYCohd8iUo"
     }
   ],
   "unique_name": "Midnight Chill",

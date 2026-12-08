@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,777 songs - 15 day 19 hr 18 min
+6,778 songs - 15 day 19 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -833,6 +833,7 @@
 | [Brown Eyes](https://open.spotify.com/track/63lqxpjdTL6O0h7DYTsXvh) | [Ki\-Jung](https://open.spotify.com/artist/5pqRt6SskbJusa0LavnBm8) | [Brown Eyes](https://open.spotify.com/album/0m3y27FWd2BFNSKmoHtFa6) | 3:49 | 2020-01-13 | 2020-02-08 |
 | [Brown Sugar](https://open.spotify.com/track/0VebfBIv7sGSJdpK87mhmJ) | [Fran Vlaes](https://open.spotify.com/artist/3x0jTZbEx82xnXqHtcA43A) | [Tastes Good EP](https://open.spotify.com/album/7mrxnB3QPp1LtXeYHaTWxx) | 3:06 | 2024-06-14 | 2024-06-26 |
 | [Bruddafly](https://open.spotify.com/track/1aVYm0bGUXLhidPCnnXztD) | [Jude Leslie](https://open.spotify.com/artist/1hFymPEPxoQI6sELGlXa5a) | [Bruddafly](https://open.spotify.com/album/4mYM1Rjo3HVjP4C1fY9dDp) | 4:14 | 2025-07-10 | 2025-07-29 |
+| [Bruising](https://open.spotify.com/track/1KaRohRc7420p7i8qDEIYU) | [Lila Holler](https://open.spotify.com/artist/5zQQbAJKIj7byYLnHBqJJO) | [Born to Bite](https://open.spotify.com/album/00nBg0fHrspfd2JyeeC4N2) | 3:35 | 2026-12-07 |  |
 | [Bubble Up](https://open.spotify.com/track/2zTwq1HgpjwbIZdzkhPVhQ) | [VARLEY](https://open.spotify.com/artist/72bbAAM5Iz6gsbihCr1Gvc) | [Bubble Up](https://open.spotify.com/album/2fiEAd5HA6xyALRFEhg2ua) | 4:12 | 2021-11-03 | 2021-11-19 |
 | [Bucket of Beers](https://open.spotify.com/track/17OhcEoYvayBkGIFLPlfdt) | [Lucie Tiger](https://open.spotify.com/artist/7kpz1LLc30Bw6zId3wst3e) | [Bucket of Beers](https://open.spotify.com/album/2HrhC24gJXQhJdxuzSaUmT) | 3:09 | 2026-06-18 | 2026-07-02 |
 | [Buena Suerte](https://open.spotify.com/track/64eUx73GfpA6aZGxpDBBla) | [Ivan Rodriguez](https://open.spotify.com/artist/2RgmzoJSsiqaLDnDCkVUE2) | [Buena Suerte](https://open.spotify.com/album/6HXZaopzaTGwExpl5tiSv5) | 2:28 | 2023-07-08 | 2023-07-29 |
@@ -949,7 +950,7 @@
 | [Can't Keep Running](https://open.spotify.com/track/3lbAKgx5UR6JP0fvJhBNS8) | [D Mills](https://open.spotify.com/artist/4j15TlEXsoU1f2RHaejASa) | [Back To Our Regularly Scheduled Programming](https://open.spotify.com/album/65D5qDMxfTJVFBcUqxRiPg) | 3:41 | 2026-10-25 | 2026-11-26 |
 | [CAN'T LIE](https://open.spotify.com/track/16GiU2KkjtQKr5Z66llpPW) | [bren](https://open.spotify.com/artist/1sKIAoDcaTxADichsVA10z), [Eric Minz](https://open.spotify.com/artist/6981nmtM6lqzMOVvtwk2Wo) | [CAN'T LIE](https://open.spotify.com/album/1HHlINKSLnAAJErrytOd8S) | 2:24 | 2025-07-01 | 2025-07-14 |
 | [Can't Love](https://open.spotify.com/track/3kIPQeBuU1Tie6SddVzyFi) | [Bea Maher](https://open.spotify.com/artist/4Hln8VI3ChXqUHyHGrLgkf) | [Can't Love](https://open.spotify.com/album/20zbJ6AZx33mF7Hox03DfR) | 3:39 | 2024-05-29 | 2024-06-10 |
-| [Can't Outrun the Radio](https://open.spotify.com/track/1KMb6W8f5fVWX8lEJzht2Q) | [Trey Gonzalez](https://open.spotify.com/artist/0WiEyzCMXJJhI4ereD3urR) | [Can't Outrun the Radio](https://open.spotify.com/album/4iwM4nQc0hbaKtdrfuvNve) | 3:28 | 2026-11-06 |  |
+| [Can't Outrun the Radio](https://open.spotify.com/track/1KMb6W8f5fVWX8lEJzht2Q) | [Trey Gonzalez](https://open.spotify.com/artist/0WiEyzCMXJJhI4ereD3urR) | [Can't Outrun the Radio](https://open.spotify.com/album/4iwM4nQc0hbaKtdrfuvNve) | 3:28 | 2026-11-06 | 2026-12-08 |
 | [Can't Phase Me](https://open.spotify.com/track/6CD8YpwCjh8Ma2L3rjAjEh) | [Noxz](https://open.spotify.com/artist/4gQHI7uYzGmbD7BRBtFLO2), [Shae Universe](https://open.spotify.com/artist/5gaElx30yTGGiOCVnml29N) | [Can't Phase Me](https://open.spotify.com/album/2lG12pEYFZ1GqDEJhCoQxv) | 2:47 | 2026-05-25 | 2026-06-24 |
 | [Can't Stay](https://open.spotify.com/track/3QvmByGpYpnQ0DPbroFPN2) | [Peter Scavello](https://open.spotify.com/artist/45bSi60uYRWkxm1cAA9inR) | [Can't Stay](https://open.spotify.com/album/1QeckViACaI8hpdEtyyPbO) | 4:13 | 2025-02-05 | 2025-02-17 |
 | [Can't Stay Away](https://open.spotify.com/track/0kYESBjHlA8bEnCsv1807r) | [Rizzlove](https://open.spotify.com/artist/5angRdn3GcGDWDXvmQaFJM) | [Can't Stay Away](https://open.spotify.com/album/31gttnOTgX4XAjZ79UVXjw) | 2:16 | 2020-04-12 | 2020-04-22 |
@@ -1024,7 +1025,7 @@
 | [Champagne Cry](https://open.spotify.com/track/69DoAXNOhV2QyiTN88aSEV) | [TMG FRE$H](https://open.spotify.com/artist/5fzIcsEcoQWuHF1Sg5NCaP), [Tee Grizzley](https://open.spotify.com/artist/6AUl0ykLLpvTktob97x9hO) | [Champagne Cry](https://open.spotify.com/album/2vd7JfS5DJqF5wDd7paRRA) | 2:43 | 2020-07-18 | 2020-08-02 |
 | [Champagne Pink Convertible](https://open.spotify.com/track/1jtMie6Lh5Je7uWTazXJmi) | [The Alex Opal Outfit](https://open.spotify.com/artist/612YJjBnm5H6J9djarFtiq) | [Champagne Pink Convertible](https://open.spotify.com/album/5R3ed7kpdEqaWOGhRAWS52) | 3:32 | 2024-11-27 | 2024-12-09 |
 | [Champagne!](https://open.spotify.com/track/3S6RHHGyuD5WyusvFu6GGZ) | [Cillë](https://open.spotify.com/artist/2JvvTHZGW7UtOjyeu7cn6t) | [Champagne!](https://open.spotify.com/album/50txUGfs3mSajBQPn7ksX4) | 2:38 | 2023-06-30 | 2023-07-22 |
-| [Chance Me](https://open.spotify.com/track/6a0TtmV9xLXmmBP8MmPTBM) | [Sheezzy Raww](https://open.spotify.com/artist/2mCZPLVUOVhfwMMquWJ3VK) | [Lothario](https://open.spotify.com/album/4SZLprY6m0S8Jxz9TvyRNo) | 3:09 | 2026-11-07 |  |
+| [Chance Me](https://open.spotify.com/track/6a0TtmV9xLXmmBP8MmPTBM) | [Sheezzy Raww](https://open.spotify.com/artist/2mCZPLVUOVhfwMMquWJ3VK) | [Lothario](https://open.spotify.com/album/4SZLprY6m0S8Jxz9TvyRNo) | 3:09 | 2026-11-07 | 2026-12-08 |
 | [Chance Thing](https://open.spotify.com/track/5HIfLo3RuGLOInEQY472Yf) | [Meryn](https://open.spotify.com/artist/2dBrtYc8IGsaLK0kgzhvKz) | [Chance Thing](https://open.spotify.com/album/3QoMIroBQZiiAR9SKmyyF7) | 3:19 | 2024-02-17 | 2024-02-28 |
 | [Chances](https://open.spotify.com/track/4FXRVxvHtiF3DwsqE1jIGP) | [F1 of FMG](https://open.spotify.com/artist/2KzsvQpIXnQCEyvSS53h5W) | [Chances](https://open.spotify.com/album/5xrKsmZbP2sYWH5Xug8WfM) | 2:59 | 2022-02-13 | 2022-03-01 |
 | [CHANEL](https://open.spotify.com/track/4VxTzYm00mg82MuoT35Ja7) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [CHANEL](https://open.spotify.com/album/4u9fJJ2AxC2VzyyeJVyS59) | 3:08 | 2026-01-31 | 2026-07-31 |
@@ -3392,7 +3393,7 @@
 | [Like You](https://open.spotify.com/track/11duClBBY8VRSVdKRJurAn) | [Sayat Nokerban](https://open.spotify.com/artist/1H0RdxNCiUN1sx9DK9Jsez) | [Can't Get Over You](https://open.spotify.com/album/0pKgL30XtMo76hBNL02U0E) | 2:56 | 2024-08-17 | 2024-08-28 |
 | [Like You Did Before](https://open.spotify.com/track/0rJOQ6d4AXM3AwLVu71nx0) | [Bluhm](https://open.spotify.com/artist/22aAOr0FxuHU9XaDdUbdle) | [Like You Did Before](https://open.spotify.com/album/12TfsdMiVEjMIQob6fPldj) | 5:38 | 2022-08-26 | 2022-09-12 |
 | [Lil Bae](https://open.spotify.com/track/5ClxC5uKIVpVm5K1UV1AKo) | [TDSG](https://open.spotify.com/artist/0V0Irs6CvlBZyjykmu2ioz), [Sean Carson](https://open.spotify.com/artist/3QhMfvQ8EiTrdwbmZ72boL), [Ramel Shakur](https://open.spotify.com/artist/3eou0iB9CMdgZ8NQB515Wq) | [Lil Bae](https://open.spotify.com/album/3F3lFT9ZlSEx2s1C582XW8) | 2:50 | 2024-07-16 | 2024-07-27 |
-| [Lil bit of me](https://open.spotify.com/track/0Fb5FzCzmyKfMU5faN1tHk) | [Timothy James](https://open.spotify.com/artist/6YnUDR9o9w6zj104IQECfg) | [Lil bit of me](https://open.spotify.com/album/1vWSxom5o4zlxDN9XioDab) | 3:30 | 2026-11-05 |  |
+| [Lil bit of me](https://open.spotify.com/track/0Fb5FzCzmyKfMU5faN1tHk) | [Timothy James](https://open.spotify.com/artist/6YnUDR9o9w6zj104IQECfg) | [Lil bit of me](https://open.spotify.com/album/1vWSxom5o4zlxDN9XioDab) | 3:30 | 2026-11-05 | 2026-12-08 |
 | [Lil Boo Thang](https://open.spotify.com/track/0cVyQfDyRnMJ0V3rjjdlU3) | [Paul Russell](https://open.spotify.com/artist/4zoRNhOhsGX3w8yBAnFSQ8) | [Lil Boo Thang](https://open.spotify.com/album/1j5AROUr8rq5xb2CXDIH1c) | 1:54 | 2024-08-12 |  |
 | [Lil'Freak](https://open.spotify.com/track/6MoTAmWeTVzhOzqnbLrgL6) | [Hpnotiqdarapper](https://open.spotify.com/artist/6UukXKqEQzCTQDRR9CskaN) | [Lil'Freak](https://open.spotify.com/album/1dZ45jEJqrnfacrmJhLjbs) | 2:43 | 2026-04-09 | 2026-04-23 |
 | [Limelight Parade](https://open.spotify.com/track/75Tp4cKadVbrhVQOAdXYj4) | [ØZWALD](https://open.spotify.com/artist/7pwk3M6iETEiAFLwqkgLrk) | [Future Wars](https://open.spotify.com/album/1HKVUp4PyLJVpCvVdhEQI1) | 2:57 | 2022-04-30 | 2022-05-30 |

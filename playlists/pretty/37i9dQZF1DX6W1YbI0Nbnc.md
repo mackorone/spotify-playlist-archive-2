@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6W1YbI0Nbnc.md) - [plain]
 
 > Listen to women at full volume! 香港EQUAL女聲力量！\(cover: KALAI 家麗\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,808 likes - 50 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,805 likes - 50 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6W1YbI0Nbnc.md) - [plain]
 | 24 | [Hey Feanna](https://open.spotify.com/track/4Z0cV42uSN3gHkE1qthfuk) | [Feanna Wong](https://open.spotify.com/artist/1Ky2RP3PsLKQZ1rWp31DKW) | [Hey Feanna](https://open.spotify.com/album/1UwOFzgOaimKzW3FRhABFK) | 4:02 |
 | 25 | [半夜跳進你限動](https://open.spotify.com/track/2z7eAgdTMaU5Xqt4iSIFu6) | [CARINA 李晞彤](https://open.spotify.com/artist/3HJEgjRhGdaXwQ8DWZLLBS) | [半夜跳進你限動](https://open.spotify.com/album/6GfrwfIZHrVHObWjligHmj) | 2:21 |
 | 26 | [有些人](https://open.spotify.com/track/0MfNQ4bCDCRlYUeJhPVazB) | [Gigi Cheung](https://open.spotify.com/artist/56KP7DzAzkI8AlAKbt4N6t) | [有些人](https://open.spotify.com/album/3TEPI9ZzXeQlzTHuYqURh4) | 4:03 |
-| 27 | [光透進來的地方](https://open.spotify.com/track/30a9qP26vFkdbkpAdmV6ux) | [Yoyo Sham](https://open.spotify.com/artist/2OrCYFzQYE1TmevdYARnU1) | [光透進來的地方](https://open.spotify.com/album/5I5qcyvJcbvb605e20zfjD) | 4:20 |
+| 27 | [光透進來的地方](https://open.spotify.com/track/30a9qP26vFkdbkpAdmV6ux) | [Yoyo Sham](https://open.spotify.com/artist/2OrCYFzQYE1TmevdYARnU1) | [光透進來的地方](https://open.spotify.com/album/5I5qcyvJcbvb605e20zfjD) | 4:22 |
 | 28 | [陪多我半日好嗎](https://open.spotify.com/track/3WZRCoS7hDTGI2sRxaPzfp) | [麗英](https://open.spotify.com/artist/0Ikg5QGqfXvrtaSosMFruS) | [陪多我半日好嗎](https://open.spotify.com/album/5oDoKCc6VI0r31StLbsFJz) | 4:27 |
 | 29 | [我的所有](https://open.spotify.com/track/46dnscinpajydDg3Tvu6h6) | [Kaelyn](https://open.spotify.com/artist/4cYAwDK42gnycP8fEyLisS) | [我的所有](https://open.spotify.com/album/4TR5Ni7Y2pSvFd6f3QX7HT) | 4:09 |
 | 30 | [Up & Down](https://open.spotify.com/track/3hk9XddatbB1rLaDcrdqTH) | [Kaelyn](https://open.spotify.com/artist/4cYAwDK42gnycP8fEyLisS) | [Up & Down](https://open.spotify.com/album/5YFs92Ln7YX3aFoKOJFqZJ) | 3:36 |

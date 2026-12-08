@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 555 likes - 169 songs - 9 hr 30 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 557 likes - 173 songs - 9 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -177,5 +177,9 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 167 | [GHYAM](https://open.spotify.com/track/5hs8FzHQoTO2SbiCX8FNyf) | [HISHAM](https://open.spotify.com/artist/1WFsbHRlOw3UkSMU1OqvRz) | [R3HAB](https://open.spotify.com/album/4vbCNKCAVtyY5Vfwk9NFo2) | 3:45 |
 | 168 | [Mon Bébé \- Radio Edit](https://open.spotify.com/track/45EShUfwDxufoBnXW3xFRb) | [Young Bliss](https://open.spotify.com/artist/0U5WtHXvtoBsuRLRNoq79a) | [Mon Bébé \(Radio Edit\)](https://open.spotify.com/album/1fLwauHm2qjHnaippcjeXb) | 2:47 |
 | 169 | [Fuck Your Love](https://open.spotify.com/track/2NXOaxLcpHKn6WWPv0PUW7) | [John J](https://open.spotify.com/artist/2xk0HMSIRmLN1K6qddinjd) | [Fuck Your Love](https://open.spotify.com/album/6K4c9MiGqYsvzckVHE46Rp) | 3:57 |
+| 170 | [Leila Africana](https://open.spotify.com/track/2ISFC8wgnQlBZi7EUtDtkx) | [Alatusk Ionik](https://open.spotify.com/artist/7MVbz2o4fjqMcPD3itGhPv) | [Leila Africana](https://open.spotify.com/album/3JPZD41eB8ZQ45ovFoYFBA) | 2:01 |
+| 171 | [Fairy Tale Tonight](https://open.spotify.com/track/74j9yebOTcp6mhPC6eVMPH) | ['rdejax daqwstone](https://open.spotify.com/artist/1m4SnXYo8lV77l2GDY5rUF) | [Fairy Tale Tonight](https://open.spotify.com/album/30wBMiaBJYPlWxElrPSSS8) | 2:33 |
+| 172 | [Tongue Tied](https://open.spotify.com/track/7hTRYTXdR4twrGXkw1nyQV) | [Sydney Millevoi](https://open.spotify.com/artist/7i1n4od9gfL75dN0Qvrlbq) | [Eyes on Me](https://open.spotify.com/album/315ESeMykvtrd9Et0WzxLx) | 3:52 |
+| 173 | [I Believe](https://open.spotify.com/track/3zRBaK1uqkpyFZFRAWJZpW) | [Jay\-Day](https://open.spotify.com/artist/4W8p0jAvJym8UQyRZzUMhR) | [I Believe](https://open.spotify.com/album/3WA2jDbtjoeXXJ6ZyUSAfX) | 3:25 |
 
-Snapshot ID: `AAADDmI/U3CFAcDNkt33ktsdyUQVxJK7`
+Snapshot ID: `AAADEqpqSaig3m9BwRF1CxIJeZwZOhVA`

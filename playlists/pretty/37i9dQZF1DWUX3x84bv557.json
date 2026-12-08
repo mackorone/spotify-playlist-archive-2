@@ -1,12 +1,12 @@
 {
   "description": "Frisse Nederlandse pop. Cover: Zo\u00eb Tauran",
-  "num_followers": 245877,
+  "num_followers": 245837,
   "original_name": "Je Moerstaal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPO05gy+NKZRueGiMwpVXa7dbruj",
+  "snapshot_id": "AAAAAHFc8wRmyzCz7+AV7OaZTn7Z22au",
   "tracks": [
     {
       "added_at": "2026-12-04 11:00:00",
@@ -27,18 +27,22 @@
     {
       "added_at": "2026-12-04 11:00:00",
       "album": {
-        "name": "Wachten op Gedoe (DELUXE)",
-        "url": "https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79"
+        "name": "We Gaan Nog Lang Niet Omhoog",
+        "url": "https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw"
       },
       "artists": [
         {
-          "name": "Pommelien Thijs",
-          "url": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
+          "name": "Rene Froger",
+          "url": "https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb"
+        },
+        {
+          "name": "Tino Martin",
+          "url": "https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4"
         }
       ],
-      "duration_ms": 219480,
-      "name": "Blauwdruk",
-      "url": "https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO"
+      "duration_ms": 180144,
+      "name": "We Gaan Nog Lang Niet Omhoog",
+      "url": "https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE"
     },
     {
       "added_at": "2026-12-04 11:00:00",
@@ -59,22 +63,18 @@
     {
       "added_at": "2026-12-04 11:00:00",
       "album": {
-        "name": "We Gaan Nog Lang Niet Omhoog",
-        "url": "https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw"
+        "name": "Wachten op Gedoe (DELUXE)",
+        "url": "https://open.spotify.com/album/4HKYb5q687dzsPVXmPZR79"
       },
       "artists": [
         {
-          "name": "Rene Froger",
-          "url": "https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb"
-        },
-        {
-          "name": "Tino Martin",
-          "url": "https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4"
+          "name": "Pommelien Thijs",
+          "url": "https://open.spotify.com/artist/3zGV7t4BDmYZBLVA24487b"
         }
       ],
-      "duration_ms": 180144,
-      "name": "We Gaan Nog Lang Niet Omhoog",
-      "url": "https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE"
+      "duration_ms": 219480,
+      "name": "Blauwdruk",
+      "url": "https://open.spotify.com/track/1rsoDbDMs5xmTYEPSSj8lO"
     },
     {
       "added_at": "2026-12-04 11:00:00",
@@ -115,22 +115,6 @@
     {
       "added_at": "2026-12-04 11:00:00",
       "album": {
-        "name": "Jupiter",
-        "url": "https://open.spotify.com/album/24IAcGCzlZIPiGoKIFv5Ku"
-      },
-      "artists": [
-        {
-          "name": "Nienke Leone",
-          "url": "https://open.spotify.com/artist/1s26JLsXSP2wyCoywwPF46"
-        }
-      ],
-      "duration_ms": 235920,
-      "name": "Jupiter",
-      "url": "https://open.spotify.com/track/1TvmQEiHOdQIhQXpHcXycs"
-    },
-    {
-      "added_at": "2026-12-04 11:00:00",
-      "album": {
         "name": "Woordenboek",
         "url": "https://open.spotify.com/album/5erv7KBMG9IYkUft0zqsqY"
       },
@@ -147,6 +131,22 @@
       "duration_ms": 201530,
       "name": "Woordenboek",
       "url": "https://open.spotify.com/track/316UlWkv4Fyx393wrNWeQ0"
+    },
+    {
+      "added_at": "2026-12-04 11:00:00",
+      "album": {
+        "name": "Jupiter",
+        "url": "https://open.spotify.com/album/24IAcGCzlZIPiGoKIFv5Ku"
+      },
+      "artists": [
+        {
+          "name": "Nienke Leone",
+          "url": "https://open.spotify.com/artist/1s26JLsXSP2wyCoywwPF46"
+        }
+      ],
+      "duration_ms": 235920,
+      "name": "Jupiter",
+      "url": "https://open.spotify.com/track/1TvmQEiHOdQIhQXpHcXycs"
     },
     {
       "added_at": "2026-12-04 11:00:00",

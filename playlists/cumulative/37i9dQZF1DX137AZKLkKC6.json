@@ -3523,6 +3523,24 @@
     },
     {
       "album": {
+        "name": "Las 8 am",
+        "url": "https://open.spotify.com/album/6KcNFxRwX6JtrVvxNlus6J"
+      },
+      "artists": [
+        {
+          "name": "Andres Franco",
+          "url": "https://open.spotify.com/artist/5Tw2nWnTuaIEoItqYrH1dJ"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210826,
+      "name": "Las 8 am",
+      "url": "https://open.spotify.com/track/4W0v7w7afRDhk2Kx663as0"
+    },
+    {
+      "album": {
         "name": "Las Morras",
         "url": "https://open.spotify.com/album/4UzpURCRisCfPfYZ96rsLE"
       },
@@ -6040,7 +6058,7 @@
       ],
       "date_added": "2022-08-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 185461,
       "name": "Se Te Nota",
       "url": "https://open.spotify.com/track/74jl7R6kG4lfiHY85ay9O1"
@@ -6322,7 +6340,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 128083,
       "name": "Suerte con eso",
       "url": "https://open.spotify.com/track/2abdz8JCMpJXLaMsboScVv"
@@ -6584,7 +6602,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 140671,
       "name": "Todo Lo Que Est\u00e1 Bien",
       "url": "https://open.spotify.com/track/1QeQTKLHLcn5ttGtuxWUdi"
@@ -7346,7 +7364,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 224405,
       "name": "\u00bfQuieres Ser Mi Amante?",
       "url": "https://open.spotify.com/track/3uBv7yJ0Ha4u2rTZqttCP1"

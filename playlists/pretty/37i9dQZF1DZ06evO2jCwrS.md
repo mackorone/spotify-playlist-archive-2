@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2jCwrS.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 264,073 likes - 50 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 264,092 likes - 50 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2jCwrS.md) - [plain]
 | 49 | [Closer \(feat\. H.E.R.\)](https://open.spotify.com/track/1dKe9VEGUSNfzn5MDvm6SJ) | [Saweetie](https://open.spotify.com/artist/6cK3NBO6uP7hh0oyuVELFl), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [Closer \(feat\. H.E.R.\)](https://open.spotify.com/album/5IZ3qMtXKXAleWBxB7vWen) | 2:48 |
 | 50 | [Thursday \(feat\. H.E.R.\)](https://open.spotify.com/track/1ymEwygMMg5JwVAnh3C7yY) | [Jess Glynne](https://open.spotify.com/artist/4ScCswdRlyA23odg9thgIO), [H.E.R.](https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os) | [Thursday \(feat\. H.E.R.\)](https://open.spotify.com/album/7mMYaKtE7tAZ1XXTkQGoZk) | 3:36 |
 
-Snapshot ID: `axNUAAAAAABCEAKSr8lwQcc5ab3X0gny`
+Snapshot ID: `axSlgAAAAAAzMSfZRmE7Y7dLm9iE57mi`

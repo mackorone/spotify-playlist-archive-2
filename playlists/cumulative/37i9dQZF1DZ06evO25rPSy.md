@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-73 songs - 5 hr 0 min
+74 songs - 5 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,7 +31,8 @@
 | [El Triunfo Tan Soñado](https://open.spotify.com/track/1v59pqs9mVGBH6eW4yFP70) | [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [Talk Show](https://open.spotify.com/album/01nnzNP8wRSGdwmXne0a8N) | 4:22 | 2023-08-25 | 2025-11-26 |
 | [Ella y él](https://open.spotify.com/track/4mpLVOQTCxJDfRj0I1XESA) | [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [Amazonas](https://open.spotify.com/album/5Wb51Re0iEMPBKCT1uFDRa) | 3:57 | 2023-08-25 |  |
 | [Esa Sí Es una Mujer](https://open.spotify.com/track/0XXbz44sfkVbDgs2c7sKOS) | [Christian Meier](https://open.spotify.com/artist/3OgfCHk8YwaZ7NjQHbL4f3), [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [No Me Acuerdo Quién Fui](https://open.spotify.com/album/6T0Ekn1CIDccf5CbDRfHkF) | 3:51 | 2023-08-25 | 2026-01-21 |
-| [esa sí es una mujer \- desde casa \- 2020](https://open.spotify.com/track/3qnTXEhd3ydO2wLDQzCypi) | [Christian Meier](https://open.spotify.com/artist/3OgfCHk8YwaZ7NjQHbL4f3), [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [No me acuerdo quien fui \(30 Aniversario Deluxe\)](https://open.spotify.com/album/62RAcXPpz40GPYLcXxBbIq) | 3:49 | 2026-12-04 |  |
+| [esa sí es una mujer \- desde casa \- 2020](https://open.spotify.com/track/3qnTXEhd3ydO2wLDQzCypi) | [Christian Meier](https://open.spotify.com/artist/3OgfCHk8YwaZ7NjQHbL4f3), [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [No me acuerdo quien fui \(30 Aniversario Deluxe\)](https://open.spotify.com/album/62RAcXPpz40GPYLcXxBbIq) | 3:49 | 2026-12-04 | 2026-12-08 |
+| [esa sí es una mujer \- remasterizado 2026](https://open.spotify.com/track/6CvplfTstuQl3oSNWEB8yj) | [Christian Meier](https://open.spotify.com/artist/3OgfCHk8YwaZ7NjQHbL4f3), [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [No me acuerdo quien fui \(30 Aniversario Deluxe\)](https://open.spotify.com/album/62RAcXPpz40GPYLcXxBbIq) | 3:51 | 2026-12-08 |  |
 | [Estoy cansado de llorar](https://open.spotify.com/track/0F56YBp7upYaoHaN4VfzMn) | [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [Amazonas](https://open.spotify.com/album/5Wb51Re0iEMPBKCT1uFDRa) | 3:35 | 2023-08-25 | 2025-11-26 |
 | [Globo de Gas](https://open.spotify.com/track/50Fne0saOe26pnm0waxN4r) | [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [\(No Existen\) Técnicas para Olvidar](https://open.spotify.com/album/0R0UUOJ6km3KSucmDUPlyS) | 3:08 | 2023-08-25 |  |
 | [Hay un Modo](https://open.spotify.com/track/2txYL7Jy24r4COOii8IyZn) | [Pedro Suárez\-Vértiz](https://open.spotify.com/artist/3Azj8v21CQ76AVvjuNv5Vg) | [30 Grandes Canciones](https://open.spotify.com/album/5K9kijwfrDJGHFjjiHbl3I) | 3:35 | 2026-11-02 | 2026-11-25 |

@@ -1,6 +1,6 @@
 {
   "description": "Disfruta con los dulces y tradicionales sonidos de la marimba.",
-  "num_followers": 38628,
+  "num_followers": 38627,
   "original_name": "Marimba",
   "owner": {
     "name": "Spotify",
@@ -347,6 +347,22 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
+        "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
+        "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
+      },
+      "artists": [
+        {
+          "name": "Princesita",
+          "url": "https://open.spotify.com/artist/3qNWiBNtwg7cYcyAwCMWc3"
+        }
+      ],
+      "duration_ms": 251826,
+      "name": "Luna de Xelaju",
+      "url": "https://open.spotify.com/track/33HqAGxpwHLACFeSBVXWb0"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
         "name": "Boleros en Marimba",
         "url": "https://open.spotify.com/album/5XNrHU5DQgAk8c0zsb7TA4"
       },
@@ -375,22 +391,6 @@
       "duration_ms": 170000,
       "name": "Mis Blancas Mariposas",
       "url": "https://open.spotify.com/track/4KDmH7zn9unOHOxB9wZtrY"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
-        "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
-        "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
-      },
-      "artists": [
-        {
-          "name": "Princesita",
-          "url": "https://open.spotify.com/artist/3qNWiBNtwg7cYcyAwCMWc3"
-        }
-      ],
-      "duration_ms": 251826,
-      "name": "Luna de Xelaju",
-      "url": "https://open.spotify.com/track/33HqAGxpwHLACFeSBVXWb0"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -587,22 +587,6 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "Exitos al Estilo de Internacionales Conejos. M\u00fasica de Guatemala para los Latinos",
-        "url": "https://open.spotify.com/album/4h4EpwFkvtoAulP8h4fzvD"
-      },
-      "artists": [
-        {
-          "name": "Internacionales Conejos",
-          "url": "https://open.spotify.com/artist/60rvB6FcgAca5rMqSWDfSf"
-        }
-      ],
-      "duration_ms": 229586,
-      "name": "El Tikalito",
-      "url": "https://open.spotify.com/track/221FZlg0q4xAeZ0DjY4ELg"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
         "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
         "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
       },
@@ -615,6 +599,22 @@
       "duration_ms": 252266,
       "name": "Migdalia Azucena",
       "url": "https://open.spotify.com/track/2DIs5gbnJdqw7sBqMdRlQr"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
+        "name": "Exitos al Estilo de Internacionales Conejos. M\u00fasica de Guatemala para los Latinos",
+        "url": "https://open.spotify.com/album/4h4EpwFkvtoAulP8h4fzvD"
+      },
+      "artists": [
+        {
+          "name": "Internacionales Conejos",
+          "url": "https://open.spotify.com/artist/60rvB6FcgAca5rMqSWDfSf"
+        }
+      ],
+      "duration_ms": 229586,
+      "name": "El Tikalito",
+      "url": "https://open.spotify.com/track/221FZlg0q4xAeZ0DjY4ELg"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -703,8 +703,8 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "Marimbas Clasicas",
-        "url": "https://open.spotify.com/album/48sRia6rlUi7yI5XGaYjJX"
+        "name": "Marimbas Y Regional Vol. 1",
+        "url": "https://open.spotify.com/album/6hWqfOtbjRUgHNHGi7VqTI"
       },
       "artists": [
         {
@@ -714,11 +714,15 @@
         {
           "name": "Felipe Gutierrez",
           "url": "https://open.spotify.com/artist/5X4o2CQ9BuNOpWss1sYI4c"
+        },
+        {
+          "name": "Jorge Cristian",
+          "url": "https://open.spotify.com/artist/5HlPfVI2yF8MWE8j2gyYaS"
         }
       ],
-      "duration_ms": 145005,
-      "name": "La Bamba Marimba",
-      "url": "https://open.spotify.com/track/4EAZKc4d2wDGJtLZgZ8LBi"
+      "duration_ms": 98871,
+      "name": "Huapango 2",
+      "url": "https://open.spotify.com/track/4Pthpw4nta7U476XtKWWcM"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -787,8 +791,8 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "Marimbas Y Regional Vol. 1",
-        "url": "https://open.spotify.com/album/6hWqfOtbjRUgHNHGi7VqTI"
+        "name": "Marimbas Clasicas",
+        "url": "https://open.spotify.com/album/48sRia6rlUi7yI5XGaYjJX"
       },
       "artists": [
         {
@@ -798,15 +802,11 @@
         {
           "name": "Felipe Gutierrez",
           "url": "https://open.spotify.com/artist/5X4o2CQ9BuNOpWss1sYI4c"
-        },
-        {
-          "name": "Jorge Cristian",
-          "url": "https://open.spotify.com/artist/5HlPfVI2yF8MWE8j2gyYaS"
         }
       ],
-      "duration_ms": 98871,
-      "name": "Huapango 2",
-      "url": "https://open.spotify.com/track/4Pthpw4nta7U476XtKWWcM"
+      "duration_ms": 145005,
+      "name": "La Bamba Marimba",
+      "url": "https://open.spotify.com/track/4EAZKc4d2wDGJtLZgZ8LBi"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -959,22 +959,6 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "World Music Guatemala 2, M\u00fasica Tradicional, Traditional Music",
-        "url": "https://open.spotify.com/album/4J0lRtA02lqPbjfyr5tHXi"
-      },
-      "artists": [
-        {
-          "name": "Maria Concepcion",
-          "url": "https://open.spotify.com/artist/13h5HsotnBVAMnYkJwHlOc"
-        }
-      ],
-      "duration_ms": 188666,
-      "name": "Chichicastenango, Marimba de Guatemala",
-      "url": "https://open.spotify.com/track/3oiHEDRCOrCLU27og8j182"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
         "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
         "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
       },
@@ -987,6 +971,22 @@
       "duration_ms": 222133,
       "name": "El Valle de la Esmeralda",
       "url": "https://open.spotify.com/track/0M39n76ff47qwAfvyyUnrF"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
+        "name": "World Music Guatemala 2, M\u00fasica Tradicional, Traditional Music",
+        "url": "https://open.spotify.com/album/4J0lRtA02lqPbjfyr5tHXi"
+      },
+      "artists": [
+        {
+          "name": "Maria Concepcion",
+          "url": "https://open.spotify.com/artist/13h5HsotnBVAMnYkJwHlOc"
+        }
+      ],
+      "duration_ms": 188666,
+      "name": "Chichicastenango, Marimba de Guatemala",
+      "url": "https://open.spotify.com/track/3oiHEDRCOrCLU27og8j182"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -1039,6 +1039,22 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
+        "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
+        "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
+      },
+      "artists": [
+        {
+          "name": "Flor del Manzano",
+          "url": "https://open.spotify.com/artist/0E3OrgxKZ6i95hfGtEeJYm"
+        }
+      ],
+      "duration_ms": 292653,
+      "name": "Otra Vez Mi Cielo Azul",
+      "url": "https://open.spotify.com/track/3sm9hQxMqrVO7p0I32RVGt"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
         "name": "Recordando a Hugo Reyes, Con Lo Mejor de Irma Ventura",
         "url": "https://open.spotify.com/album/3E5vkzHGNY42XLddOs1vlV"
       },
@@ -1060,13 +1076,13 @@
       },
       "artists": [
         {
-          "name": "Flor del Manzano",
-          "url": "https://open.spotify.com/artist/0E3OrgxKZ6i95hfGtEeJYm"
+          "name": "Mi Bella Sampedrana",
+          "url": "https://open.spotify.com/artist/5pwHyPQjlZg2W9iuGVLEOm"
         }
       ],
-      "duration_ms": 292653,
-      "name": "Otra Vez Mi Cielo Azul",
-      "url": "https://open.spotify.com/track/3sm9hQxMqrVO7p0I32RVGt"
+      "duration_ms": 188773,
+      "name": "Antigua Guatemala",
+      "url": "https://open.spotify.com/track/5pJ6HaGiYrONFRxJS6jgVq"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -1091,22 +1107,6 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
-        "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
-      },
-      "artists": [
-        {
-          "name": "Mi Bella Sampedrana",
-          "url": "https://open.spotify.com/artist/5pwHyPQjlZg2W9iuGVLEOm"
-        }
-      ],
-      "duration_ms": 188773,
-      "name": "Antigua Guatemala",
-      "url": "https://open.spotify.com/track/5pJ6HaGiYrONFRxJS6jgVq"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
         "name": "As\u00ed Suena la Marimba",
         "url": "https://open.spotify.com/album/02OCBXcHA4rkSGmU128kj1"
       },
@@ -1119,22 +1119,6 @@
       "duration_ms": 174840,
       "name": "Amar y Vivir",
       "url": "https://open.spotify.com/track/3BP8NoR5uw7r2zkP7IEUpS"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
-        "name": "Danzones, Mambos y Cha Cha Chas",
-        "url": "https://open.spotify.com/album/4PipSu48FG3zqHb249qzgL"
-      },
-      "artists": [
-        {
-          "name": "Marimba Nandayapa",
-          "url": "https://open.spotify.com/artist/6BNTYyi6vioSRcseOxQcC8"
-        }
-      ],
-      "duration_ms": 193853,
-      "name": "Mambo No. 5",
-      "url": "https://open.spotify.com/track/2SxY5ATUpTUSowmQclPhTm"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -1171,6 +1155,22 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
+        "name": "Danzones, Mambos y Cha Cha Chas",
+        "url": "https://open.spotify.com/album/4PipSu48FG3zqHb249qzgL"
+      },
+      "artists": [
+        {
+          "name": "Marimba Nandayapa",
+          "url": "https://open.spotify.com/artist/6BNTYyi6vioSRcseOxQcC8"
+        }
+      ],
+      "duration_ms": 193853,
+      "name": "Mambo No. 5",
+      "url": "https://open.spotify.com/track/2SxY5ATUpTUSowmQclPhTm"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
         "name": "Muchachita Consentida",
         "url": "https://open.spotify.com/album/5UWTIJ8D5Deqoa2T6BvUx2"
       },
@@ -1203,22 +1203,6 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "De Lo Selecto a Lo Cl\u00e1sico Vol. 2 - Zeferino Nandayapa y Su Marimba Cl\u00e1sica",
-        "url": "https://open.spotify.com/album/17rdCxwUeZAepz8sagX7YN"
-      },
-      "artists": [
-        {
-          "name": "Zeferino Nandayapa Y Su Marimba Cl\u00e1sica",
-          "url": "https://open.spotify.com/artist/63q0X2TZShQKjNlnkgdSWO"
-        }
-      ],
-      "duration_ms": 257519,
-      "name": "Concierto de Aranjuez",
-      "url": "https://open.spotify.com/track/4v5wKjXi2j4HHOp9FAoDJN"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
         "name": "100 Melod\u00edas de Guatemala Con las Mejores Marimbas",
         "url": "https://open.spotify.com/album/3ck8nNpdBf0cbswh7S32fL"
       },
@@ -1231,6 +1215,22 @@
       "duration_ms": 222853,
       "name": "20 de Enero",
       "url": "https://open.spotify.com/track/68dfC4E9fkr5Eh75Ga7rK3"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
+        "name": "De Lo Selecto a Lo Cl\u00e1sico Vol. 2 - Zeferino Nandayapa y Su Marimba Cl\u00e1sica",
+        "url": "https://open.spotify.com/album/17rdCxwUeZAepz8sagX7YN"
+      },
+      "artists": [
+        {
+          "name": "Zeferino Nandayapa Y Su Marimba Cl\u00e1sica",
+          "url": "https://open.spotify.com/artist/63q0X2TZShQKjNlnkgdSWO"
+        }
+      ],
+      "duration_ms": 257519,
+      "name": "Concierto de Aranjuez",
+      "url": "https://open.spotify.com/track/4v5wKjXi2j4HHOp9FAoDJN"
     },
     {
       "added_at": "2025-03-14 06:00:04",
@@ -1267,22 +1267,6 @@
     {
       "added_at": "2025-03-14 06:00:04",
       "album": {
-        "name": "M\u00fasica de Guatemala en Marimba",
-        "url": "https://open.spotify.com/album/4jJIhOVAFGrbpnyb4SYBVC"
-      },
-      "artists": [
-        {
-          "name": "Marimba de Concierto de Chichicastenango",
-          "url": "https://open.spotify.com/artist/4RLtu3vMR2RJi4OGXV7ABV"
-        }
-      ],
-      "duration_ms": 444557,
-      "name": "Obertura indigena (Marimba version)",
-      "url": "https://open.spotify.com/track/2m3b8k1jZSPQgWsXn9ltUw"
-    },
-    {
-      "added_at": "2025-03-14 06:00:04",
-      "album": {
         "name": "World Music Guatemala 2, M\u00fasica Tradicional, Traditional Music",
         "url": "https://open.spotify.com/album/4J0lRtA02lqPbjfyr5tHXi"
       },
@@ -1295,6 +1279,22 @@
       "duration_ms": 204040,
       "name": "Coban, Marimba de Guatemala",
       "url": "https://open.spotify.com/track/1irwiggxN478tv3BLrbaLD"
+    },
+    {
+      "added_at": "2025-03-14 06:00:04",
+      "album": {
+        "name": "M\u00fasica de Guatemala en Marimba",
+        "url": "https://open.spotify.com/album/4jJIhOVAFGrbpnyb4SYBVC"
+      },
+      "artists": [
+        {
+          "name": "Marimba de Concierto de Chichicastenango",
+          "url": "https://open.spotify.com/artist/4RLtu3vMR2RJi4OGXV7ABV"
+        }
+      ],
+      "duration_ms": 444557,
+      "name": "Obertura indigena (Marimba version)",
+      "url": "https://open.spotify.com/track/2m3b8k1jZSPQgWsXn9ltUw"
     },
     {
       "added_at": "2025-03-14 06:00:04",

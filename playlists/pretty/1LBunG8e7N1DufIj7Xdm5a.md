@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,600 songs - 13 day 1 hr 18 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,602 songs - 13 day 1 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5608,5 +5608,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5598 | [Take The Bait](https://open.spotify.com/track/012bCcEi1sEU3jR2angG7f) | [The Spent Priests](https://open.spotify.com/artist/2gl2xRe5bzXRRluzAT1CdV) | [Take The Bait](https://open.spotify.com/album/0IUwXPBH7aNoL9tddWmPad) | 4:24 |
 | 5599 | [Nasıl Olur?](https://open.spotify.com/track/6k8NZfRdpbC2U6hXnYGfiX) | [Furkaniez](https://open.spotify.com/artist/48esBV0bX9qLITLpEg4ikb), [Vahdet](https://open.spotify.com/artist/1JFa8oJV1xrMS60wK57niy) | [Nasıl Olur?](https://open.spotify.com/album/1PFqP6Arwm7nhiYRw3RBDs) | 2:08 |
 | 5600 | [C'è La Fortuna Fra Noi](https://open.spotify.com/track/3XPbXEeBxdzkVivjqkIlfU) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [C'è La Fortuna Fra Noi](https://open.spotify.com/album/2U4w6kIFtEXOVk7CDZREML) | 4:15 |
+| 5601 | [No se si viste](https://open.spotify.com/track/0ozrNexIXvE7Jmxbmbmonz) | [Quiet Horizon Waves](https://open.spotify.com/artist/4FrytmPi4F5nDr9yxn5uPh) | [No se si viste](https://open.spotify.com/album/0SEbSanJakOzEZ0um34Fhq) | 2:45 |
+| 5602 | [Be Alright](https://open.spotify.com/track/3uLfyNcVylRz0DcQOF243R) | [The Curious](https://open.spotify.com/artist/5MyslklFLWjL8eumu3VLUx) | [BEGIN](https://open.spotify.com/album/4Ojimm3vaetG1P4bt8TqPh) | 3:05 |
 
-Snapshot ID: `AAALPiQE/fDYXwh9y3O59qifdjopDtV8`
+Snapshot ID: `AAALQKwXpo1n1Hqj6gBS1rJElY/tbAYv`

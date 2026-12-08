@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 
 > All the new music you need to hear right now\. Cover: F3miii
 
-[Spotify](https://open.spotify.com/user/spotify) - 614,573 likes - 79 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 614,105 likes - 79 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 | 40 | [Footprints In The Sand](https://open.spotify.com/track/6WQdgvBYA6YKDq2cc8YicD) | [Chip](https://open.spotify.com/artist/0tJCNteqwm7LmRZ6KWr8GT), [Parker Ighile](https://open.spotify.com/artist/3cjyqM4lb0grqM0j4opTXM) | [Cannon](https://open.spotify.com/album/5ct8NDWjoHTOWaBsplVmld) | 4:36 |
 | 41 | [Everybody's Leaving](https://open.spotify.com/track/5ijSQwNVtyHAOZmaZuypAI) | [December 10](https://open.spotify.com/artist/3QvfzWcCo67s7bhOYEz5Tr) | [Everybody's Leaving](https://open.spotify.com/album/2V6eJLWNrqr0VVhZeWJSaq) | 3:00 |
 | 42 | [Kiss](https://open.spotify.com/track/5IXDw51dhPNfVxhmysyXXZ) | [James Marriott](https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL) | [Kiss](https://open.spotify.com/album/5BN5T28NkHLfphidpDAs1J) | 2:54 |
-| 43 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [KTmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
+| 43 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
 | 44 | [TRDWFE \(from GTAVI: The Album\)](https://open.spotify.com/track/4EYS7wMKi6m0eqnWsbmJWD) | [Rina Sawayama](https://open.spotify.com/artist/2KEqzdPS7M5YwGmiuPTdr5), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [TRDWFE \(from GTAVI: The Album\)](https://open.spotify.com/album/2zNiwxpt15iD9uXomdz8pv) | 2:36 |
 | 45 | [Rose](https://open.spotify.com/track/0yQKZCTATuLTAeg89LccWn) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [O My Beloved](https://open.spotify.com/album/02K3LVfeVC1rPBD6OsANBy) | 3:25 |
 | 46 | [KILLING GOD WITH COMPUTERS](https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ) | [Grimes](https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab) | [爱](https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj) | 3:17 |

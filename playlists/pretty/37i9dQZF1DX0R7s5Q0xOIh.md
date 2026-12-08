@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0R7s5Q0xOIh.md) - [plain]
 
 > A playlist oficial do Carona Podpah, Original Spotify com o <a href="spotify:show:1GLSDdk9CDEwziGNIlnb8a">Podpah</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 8,249 likes - 357 songs - 1 day 16 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 8,253 likes - 357 songs - 1 day 16 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0R7s5Q0xOIh.md) - [plain]
 | 55 | [A Gente Se Entrega](https://open.spotify.com/track/1GOS5OIo4KywJF7Fw9QR4E) | [NATTAN](https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT) | [Pra Quebrar a Cara](https://open.spotify.com/album/17noeiLlv35PJi4QcKqv7W) | 2:43 |
 | 56 | [Tem Cabare Essa Noite \- Ao Vivo](https://open.spotify.com/track/26wGpqOPBAV2QAXMMYWolQ) | [NATTAN](https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT) | [O Fantástico Mundo De Nattan \(Ao Vivo\)](https://open.spotify.com/album/3MsdSA7cGEb95F2IMQUGGJ) | 3:33 |
 | 57 | [Voando Pro Pará](https://open.spotify.com/track/0rywmdqLgV4ebmnzPvSqmP) | [Joelma](https://open.spotify.com/artist/1zBQcVejUqu9ujTXTgMQyM) | [Joelma](https://open.spotify.com/album/6THS2SxEna3SEPoo0oQXTo) | 2:59 |
-| 58 | [Telefone](https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1) | [Banda Djavú](https://open.spotify.com/artist/4adpoL1QBRZW6jWjRVMB04), [Geandson Rios](https://open.spotify.com/artist/482Qx0ZT7wB1xHDnpwsRgW) | [No Piseiro 2K21](https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN) | 3:25 |
+| 58 | [](https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN) | 0:00 |
 | 59 | [Eu Te Devoro](https://open.spotify.com/track/6wky1KFF0YvgtrFaH4ep9r) | [Djavan](https://open.spotify.com/artist/5rrmaoBXZ7Jcs4Qb77j0YA) | [Bicho Solto \- O XIII](https://open.spotify.com/album/1cB12BBKMd9SzfeUi87HaL) | 4:58 |
 | 60 | [Amor de Rapariga](https://open.spotify.com/track/3FqfOiM2tvrSsFUi5mwFX1) | [Raí Saia Rodada](https://open.spotify.com/artist/0NiaKn55OzJswiYevvlKfz), [Tony Guerra & Forró Sacode](https://open.spotify.com/artist/1usT5Rtr5iz4gWLdkxIUhV) | [Raí Saia Rodada \- As Melhores](https://open.spotify.com/album/5HbQHol43ar7zgPbg4RU20) | 2:48 |
 | 61 | [Até O Fim](https://open.spotify.com/track/2bCp6mhFTizRp9I1SxyAQX) | [Engenheiros Do Hawaii](https://open.spotify.com/artist/0GNq4xh8uFCyihPurnunf7) | [Dançando No Campo Minado](https://open.spotify.com/album/2z17OM6dPj1iltZmLcdb2o) | 3:18 |

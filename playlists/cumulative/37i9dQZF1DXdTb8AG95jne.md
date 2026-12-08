@@ -2,9 +2,9 @@
 
 ### [Indie Korea \(인디 코리아\)](https://open.spotify.com/playlist/37i9dQZF1DXdTb8AG95jne)
 
-> Let's fall into the K\-인디 tracks from Korea's thriving indie scene\. \(Cover: HYUKOH\)  \(최신곡을 포함한 국내 인디곡들을 만나보세요!\)
+> Let's fall into the K\-인디 tracks from Korea's thriving indie scene\. \(Cover: LEE MU JIN\)  \(최신곡을 포함한 국내 인디곡들을 만나보세요!\)
 
-1,425 songs - 3 day 14 hr 24 min
+1,426 songs - 3 day 14 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -508,7 +508,7 @@
 | [hey friend](https://open.spotify.com/track/62SAJVcTawajqiOEyozZXb) | [g0nny](https://open.spotify.com/artist/5GtOjehIkcAjP9ykHB3MMR) | [what am i afraid of when there′s nothing there](https://open.spotify.com/album/7fzhLZwPujCYQuM5oCbFF5) | 3:44 | 2026-08-28 |  |
 | [Hey kid, Close your eyes \(with Lee Sun Hee\)](https://open.spotify.com/track/4Cgct9Vlype9cYZFW2wSnk) | [AKMU](https://open.spotify.com/artist/6OwKE9Ez6ALxpTaKcT5ayv), [Lee Sun Hee](https://open.spotify.com/artist/4ZQVfuvon3XnGYkjTSey1O) | [NEXT EPISODE](https://open.spotify.com/album/0Pt0eGpyNO5dDN8PORypSy) | 3:53 | 2021-12-12 | 2025-07-26 |
 | [HEY NERD!](https://open.spotify.com/track/3xMIKY0B2Xf2oQq6q5Wnmk) | [JUTO](https://open.spotify.com/artist/7HJsFAB2CpPpMxBNntMT5c) | [HEY NERD!](https://open.spotify.com/album/2LCGy5OIlEjAmflbs0vX7X) | 2:49 | 2025-09-01 | 2025-10-10 |
-| [Hey Now](https://open.spotify.com/track/1we3DqWorRkHaav6dDDhjr) | [BULGOGI DISCO](https://open.spotify.com/artist/38IwvgYKTkEVuVg1jaqVQL) | [NOW](https://open.spotify.com/album/24N7mzkaXy64GPi0tEWANC) | 3:16 | 2026-07-16 |  |
+| [Hey Now](https://open.spotify.com/track/1we3DqWorRkHaav6dDDhjr) | [BULGOGI DISCO](https://open.spotify.com/artist/38IwvgYKTkEVuVg1jaqVQL) | [NOW](https://open.spotify.com/album/24N7mzkaXy64GPi0tEWANC) | 3:16 | 2026-07-16 | 2026-12-08 |
 | [Hide and Seek \(feat\. kimminseong\)](https://open.spotify.com/track/7ylQ2APCeCGzmD3H0bgTwP) | [Kim Hyo Rin](https://open.spotify.com/artist/5utWINxnF6V3qB60hLMZTp), [kimminseong](https://open.spotify.com/artist/6kEcqDj4yNNQtE3hNjWjgq) | [Hide and Seek \(feat\. kimminseong\)](https://open.spotify.com/album/18soFYAFOWDmjUpL4R09bG) | 3:44 | 2026-03-06 | 2026-04-14 |
 | [Hide into Night](https://open.spotify.com/track/1RoGU1kkQRvZfOR4ByJ5rT) | [Night Off](https://open.spotify.com/artist/0MrJIVLnVbubveFG4zSy88) | [Hide into Night](https://open.spotify.com/album/2n2pZcNw16mYduK2RlJMBV) | 4:08 | 2023-01-10 | 2023-01-26 |
 | [Hiding](https://open.spotify.com/track/1UFH9pNVxqP1CagvE6WlOZ) | [Kuonechan](https://open.spotify.com/artist/6ClAFFqc8VEOKSGTrvy8V5) | [Hiding](https://open.spotify.com/album/4wrORPrvlyBuk89PzxI4Fe) | 3:03 | 2025-08-26 | 2025-09-25 |
@@ -905,6 +905,7 @@
 | [Pasadena](https://open.spotify.com/track/36P3PbOaXo4uiv0CIDcTg2) | [92914](https://open.spotify.com/artist/0Zoe6ljAJo85rggnN6OaOF) | [Pasadena](https://open.spotify.com/album/2xa1TuBl9eiUkHCIh3C0JG) | 2:43 | 2024-04-23 | 2024-11-07 |
 | [pasta24](https://open.spotify.com/track/58ely9t3v6EMpw1xILJ8C9) | [Kangziwon](https://open.spotify.com/artist/0QppvAbksaKrGlNk0i1zzF) | [AoB Compilation Album Vol.1 : Mutant](https://open.spotify.com/album/6mZZ2aLUeB9zoCWpapzbRb) | 3:57 | 2025-01-30 | 2025-04-11 |
 | [pasta24](https://open.spotify.com/track/76qpPQuiuNFhssb8QgQTEe) | [Kangziwon](https://open.spotify.com/artist/0QppvAbksaKrGlNk0i1zzF) | [Weather](https://open.spotify.com/album/6q6ae8zIemGiAsZw7bYjEG) | 3:57 | 2025-07-23 | 2025-08-02 |
+| [Pastel](https://open.spotify.com/track/7uOimyaL5w8O3BdeqqKmn8) | [LEE MU JIN](https://open.spotify.com/artist/4Xj0peBt3EZHbdF20JmdWC) | [Pastel](https://open.spotify.com/album/0iz0eQ8r1tcfaUddU2uVl9) | 3:19 | 2026-12-08 |  |
 | [PATIO](https://open.spotify.com/track/3pYuavyK9gyWxq1jdAJuKP) | [Izykite](https://open.spotify.com/artist/5U1sDgoWfJGV8dwlvnuxvx) | [sunkissed](https://open.spotify.com/album/3loRoqVh6Xub8tTMsv5zTb) | 2:40 | 2025-09-24 | 2025-11-03 |
 | [Peach](https://open.spotify.com/track/2ercDPV3NHgYJP7ayN0O14) | [gonamjun](https://open.spotify.com/artist/7eIZPLvyKwliDbQUeQjjA8), [Kuki](https://open.spotify.com/artist/5h5Z954kIRQW9GLOzuycrT) | [Peach](https://open.spotify.com/album/1JWMKEY6ZXT7QjRQ3WyNwx) | 2:43 | 2024-12-19 | 2025-03-05 |
 | [Peachy](https://open.spotify.com/track/7m9TTtjVC8QOByp3SKFf6s) | [MRCH](https://open.spotify.com/artist/4S0q5n7ZzNzeiW0dAUnYHl) | [Peachy](https://open.spotify.com/album/5yu53vfvfv6IE6lZ98xViM) | 3:29 | 2025-08-21 | 2025-10-24 |

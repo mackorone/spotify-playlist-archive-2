@@ -4,10 +4,11 @@
 
 > A playlist oficial do Carona Podpah, Original Spotify com o <a href="spotify:show:1GLSDdk9CDEwziGNIlnb8a">Podpah</a>
 
-396 songs - 1 day 18 hr 52 min
+396 songs - 1 day 18 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [](https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN) | 0:00 | 2023-11-24 |  |
 | [01 do R](https://open.spotify.com/track/6WCQ1iqSpINA9z94WcFy69) | [Tz da Coronel](https://open.spotify.com/artist/3lIU3RoZiHen1QXAQ3KQ9e), [Dj Alle da coro](https://open.spotify.com/artist/6fGH2Qk8eKAcvEU1nHOi8x), [Cúpula](https://open.spotify.com/artist/6IlN4Mij49rPYznzeOMD1F) | [01 do R](https://open.spotify.com/album/5Zb0dGzz4RF4jJjYR22RY3) | 2:09 | 2023-12-08 | 2024-03-13 |
 | [01 do R](https://open.spotify.com/track/6he1ImSHv8jQ4NusPBCbR5) | [Tz da Coronel](https://open.spotify.com/artist/3lIU3RoZiHen1QXAQ3KQ9e), [Dj Alle da coro](https://open.spotify.com/artist/6fGH2Qk8eKAcvEU1nHOi8x), [Cúpula](https://open.spotify.com/artist/6IlN4Mij49rPYznzeOMD1F) | [Dacoromode](https://open.spotify.com/album/0TfnU1Dup2Gu3KU1hnkQ3A) | 2:09 | 2023-12-08 | 2024-04-19 |
 | [01 do R](https://open.spotify.com/track/77cFhEWBd4cdszQkRJ54kK) | [Tz da Coronel](https://open.spotify.com/artist/3lIU3RoZiHen1QXAQ3KQ9e), [Dj Alle da coro](https://open.spotify.com/artist/6fGH2Qk8eKAcvEU1nHOi8x), [Cúpula](https://open.spotify.com/artist/6IlN4Mij49rPYznzeOMD1F) | [Dacoromode](https://open.spotify.com/album/4wsh2d30QdwnFQLEpSkXKz) | 2:09 | 2023-12-08 |  |
@@ -343,7 +344,6 @@
 | [TASHA & TRACIE \- Carona Podpah \#2](https://open.spotify.com/episode/6ryrQxnoesDEVPVf9TmILr) | [Podpah](https://open.spotify.com/show/1GLSDdk9CDEwziGNIlnb8a) | [Podpah](https://open.spotify.com/album/1GLSDdk9CDEwziGNIlnb8a) | 44:42 | 2023-06-14 |  |
 | [Te Levar Daqui](https://open.spotify.com/track/5PJeu6pVwPzYynjOeGgxmV) | [Charlie Brown Jr.](https://open.spotify.com/artist/1on7ZQ2pvgeQF4vmIA09x5) | [Transpiração Contínua Prolongada \- Edição Comemorativa](https://open.spotify.com/album/0GBMhUusSjw9soVbVFRERp) | 3:04 | 2023-11-03 | 2024-04-19 |
 | [Te Levar Daqui](https://open.spotify.com/track/0PlE0Lh9wcuh9G9uMmZvZC) | [Charlie Brown Jr.](https://open.spotify.com/artist/1on7ZQ2pvgeQF4vmIA09x5) | [Preço Curto, Prazo Longo](https://open.spotify.com/album/2hLNxoJZ5kZoBEX0XGBRNu) | 3:04 | 2023-11-03 |  |
-| [Telefone](https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1) | [Banda Djavú](https://open.spotify.com/artist/4adpoL1QBRZW6jWjRVMB04), [Geandson Rios](https://open.spotify.com/artist/482Qx0ZT7wB1xHDnpwsRgW) | [No Piseiro 2K21](https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN) | 3:25 | 2023-11-24 |  |
 | [Telefone](https://open.spotify.com/track/3CXPFlvvhG4LAUbbpythUe) | [Tim Maia](https://open.spotify.com/artist/0jOs0wnXCu1bGGP7kh5uIu) | [As Inesquecíveis De Tim Maia](https://open.spotify.com/album/4W5RIZq0lxqtncklhpH2hV) | 4:09 | 2023-08-16 |  |
 | [Tem Cabare Essa Noite \- Ao Vivo](https://open.spotify.com/track/26wGpqOPBAV2QAXMMYWolQ) | [NATTAN](https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT) | [O Fantástico Mundo De Nattan \(Ao Vivo\)](https://open.spotify.com/album/3MsdSA7cGEb95F2IMQUGGJ) | 3:33 | 2023-11-24 |  |
 | [Tempo De Alegria](https://open.spotify.com/track/3bRw8DppeHRTm1AxqEP1Po) | [Ivete Sangalo](https://open.spotify.com/artist/7dzq55YG3wjViqexDwiycQ) | [O Carnaval De Ivete Sangalo \- Sai Do Chão \(Ao Vivo\)](https://open.spotify.com/album/0ggbRn1mM1fojrFOGJl6lR) | 3:42 | 2023-06-28 |  |

@@ -2,9 +2,9 @@
 
 ### [TrenChill K\-R&B](https://open.spotify.com/playlist/37i9dQZF1DXbirtHQBuwCo)
 
-> Trendy & Chill Korean R&B music\. \(Cover: CODE KUNST\)
+> Trendy & Chill Korean R&B music\. \(Cover: Loco\)
 
-956 songs - 2 day 2 hr 19 min
+957 songs - 2 day 2 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -430,6 +430,7 @@
 | [I’ll Listen](https://open.spotify.com/track/5Y7ECBDvXyifeb1pFPXb7v) | [U Sung Eun](https://open.spotify.com/artist/15UyjlO0ZuDaSjXUGytDbI) | [I’ll Listen](https://open.spotify.com/album/1wedJwAqBR7BP03kiRePzL) | 2:39 | 2022-04-19 | 2022-04-21 |
 | [JAMI \(feat\. THAMA\)](https://open.spotify.com/track/1ScFrFA0uUsy9rTuSSsGNr) | [Otis Lim](https://open.spotify.com/artist/5RnIypllxbDHaeYKljksJ3), [THAMA](https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld) | [JAMI \(feat\. THAMA\)](https://open.spotify.com/album/24Mz6ldfMoP8TAnVcJ7D4k) | 3:04 | 2024-04-05 | 2024-04-26 |
 | [Je N′aime Que Toi](https://open.spotify.com/track/5ziZpT9la4h3sjfvitLc1A) | [oftn](https://open.spotify.com/artist/2uVkd9g6fvjvPnCQ6zkrhf) | [Je N′aime Que Toi](https://open.spotify.com/album/7uVRKea8NWn4gkMSEyQjcX) | 3:16 | 2022-10-05 | 2022-10-23 |
+| [Jebal Gaja](https://open.spotify.com/track/6aKlr4kYKs3iNZgnT7EwrX) | [Loco](https://open.spotify.com/artist/2e4G04F77jxVuDYo44TCSm) | [EASY THOUGHTS](https://open.spotify.com/album/0GI4gMoXvyt95oInixZK3d) | 3:24 | 2026-12-08 |  |
 | [jellyfish](https://open.spotify.com/track/0zgiDnbDryMxEurtC0o5Ne) | [HUH YUNJIN](https://open.spotify.com/artist/13yWtUnz63q5VIs5SwoMhy) | [jellyfish](https://open.spotify.com/album/78uS0bGMBDygZbdxE7kwPC) | 2:37 | 2025-01-11 | 2026-10-02 |
 | [Just like that](https://open.spotify.com/track/5J4QuUjueQBXaGZUWahaoi) | [SHIRT](https://open.spotify.com/artist/5LFkuWvCFR1up60k4gU1qi) | [i'm a mess](https://open.spotify.com/album/76hmAjUN9TMXBKC1qccRAs) | 2:55 | 2023-01-18 | 2023-02-04 |
 | [just talking to myself](https://open.spotify.com/track/0VjP1Lm6NkbsF5Icvu5rY5) | [Hwa Sa](https://open.spotify.com/artist/7bmYpVgQub656uNTu6qGNQ) | [\[Hwa Sa Show Vol.1\] just talking to myself](https://open.spotify.com/album/2ewNXQbBgZuETosKZ3RTim) | 2:49 | 2022-12-09 | 2022-12-20 |
@@ -764,7 +765,7 @@
 | [Slow Mo](https://open.spotify.com/track/2stElshTCkdXTnCkD9moQF) | [BamBam](https://open.spotify.com/artist/2p48L95TwEaYkSdn6R7LOr) | [B](https://open.spotify.com/album/1J1S8EQgILHHmy64ouQXh7) | 2:32 | 2022-05-28 | 2023-04-16 |
 | [smallthing](https://open.spotify.com/track/0ABgWfH4ksW7hZ7EQWN8Fh) | [dori](https://open.spotify.com/artist/4Db1gte7TUAeZyRdo4FLE7) | [smallthing](https://open.spotify.com/album/2BxNOiuS3YJVBwERBDpdgQ) | 2:19 | 2023-02-21 | 2023-02-25 |
 | [Smeraldo Garden Marching Band \(feat\. Loco\)](https://open.spotify.com/track/1kPhV0KQui1phEpjnWIqUN) | [Jimin](https://open.spotify.com/artist/1oSPZhvZMIrWW5I41kPkkY), [Loco](https://open.spotify.com/artist/2e4G04F77jxVuDYo44TCSm) | [Smeraldo Garden Marching Band \(feat\. Loco\)](https://open.spotify.com/album/2PcM535knJOZb6MUth8axj) | 3:02 | 2024-06-28 | 2026-03-14 |
-| [SMILE](https://open.spotify.com/track/3tUs3sbYHlXZPxOb9gcQv6) | [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F), [SHIRT](https://open.spotify.com/artist/5LFkuWvCFR1up60k4gU1qi) | [SMILE](https://open.spotify.com/album/7orJJc6X4uyTMIBMY6SUBO) | 2:52 | 2026-12-01 |  |
+| [SMILE](https://open.spotify.com/track/3tUs3sbYHlXZPxOb9gcQv6) | [Chan](https://open.spotify.com/artist/5Jte273iLRGrRRMA5yJy3F), [SHIRT](https://open.spotify.com/artist/5LFkuWvCFR1up60k4gU1qi) | [SMILE](https://open.spotify.com/album/7orJJc6X4uyTMIBMY6SUBO) | 2:52 | 2026-12-01 | 2026-12-08 |
 | [Smoke](https://open.spotify.com/track/5TvEmwYx56gqksISSMqgzk) | [JAEHYUN](https://open.spotify.com/artist/0qQI2kmsvSe2ex9k94T5vu) | [J \- The 1st Album](https://open.spotify.com/album/1kQ1X0S06kqh4k2818bc5J) | 2:49 | 2024-08-28 | 2026-03-30 |
 | [SMOKE](https://open.spotify.com/track/2bztJ2R2GVbmtgK5rDQik8) | [PINWHEEL](https://open.spotify.com/artist/4fJLA7qt0hVPOPwE9FERnA) | [Distrust](https://open.spotify.com/album/5ZX0wNPEvEx6w19pGtbFrU) | 3:19 | 2022-07-04 | 2022-07-08 |
 | [Smoke \(feat\. Def\. & Jomalxne\)](https://open.spotify.com/track/661IUMj6VrkniF60mSbA89) | [ØFFSHORE](https://open.spotify.com/artist/4D1yVc6ltwIZHxxNPBe552), [Def.](https://open.spotify.com/artist/7fgL4SG4e92nmJ3GuTpz58), [Jomalxne](https://open.spotify.com/artist/6Cjo9LtMQwwLxADdvjvGpE) | [Scene \#2](https://open.spotify.com/album/7Hsohl8K1M7Gb8OFCIxB1R) | 3:00 | 2022-04-19 | 2022-04-21 |

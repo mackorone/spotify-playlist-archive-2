@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Your home for the hottest in Arabic pop\nCover: AL SHAMI",
+  "description": "Your home for the hottest in Arabic pop\nCover: Ramy Sabry",
   "name": "Yalla ",
   "tracks": [
     {
@@ -258,7 +258,7 @@
       ],
       "date_added": "2025-05-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 216153,
       "name": "Ahla Rasma",
       "url": "https://open.spotify.com/track/4TOTz0WysSu9eI40QT2vZp"
@@ -298,6 +298,24 @@
       "duration_ms": 177541,
       "name": "Aladdin Lamp",
       "url": "https://open.spotify.com/track/3HKwxtEpjx7dEtQgkt588J"
+    },
+    {
+      "album": {
+        "name": "Albi El Ghali",
+        "url": "https://open.spotify.com/album/0m5mZJLX8YbN0htfkc3F0A"
+      },
+      "artists": [
+        {
+          "name": "Wael Kfoury",
+          "url": "https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209230,
+      "name": "Albi El Ghali",
+      "url": "https://open.spotify.com/track/6xuFjPYSnhRPp7r4lkiSCy"
     },
     {
       "album": {
@@ -1448,7 +1466,7 @@
       ],
       "date_added": "2026-05-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 195773,
       "name": "Chou Nater - \u2018\u2018Bel Haram\u2019\u2019 Series Soundtrack",
       "url": "https://open.spotify.com/track/5edPMA7qQWgeqR5M4KqaUz"
@@ -3233,6 +3251,28 @@
     },
     {
       "album": {
+        "name": "HASESS BIK",
+        "url": "https://open.spotify.com/album/14rd2zLm3Ijw9yEieR8iEc"
+      },
+      "artists": [
+        {
+          "name": "Zaid Khaled",
+          "url": "https://open.spotify.com/artist/5z3HM8XrdwIb4AcyMMHj4r"
+        },
+        {
+          "name": "Nasser",
+          "url": "https://open.spotify.com/artist/2oVmRIBicoQpEtrwww7dJO"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246250,
+      "name": "HASESS BIK",
+      "url": "https://open.spotify.com/track/6KqmdbNxbqcgbBdQJIkD76"
+    },
+    {
+      "album": {
         "name": "Hatgawzek (From Bahbk Movie)",
         "url": "https://open.spotify.com/album/0yHsOQEcAbWvo30uHf0fED"
       },
@@ -4220,7 +4260,7 @@
       ],
       "date_added": "2026-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 138585,
       "name": "Kooty",
       "url": "https://open.spotify.com/track/66FMn9H0USdWuf71ct1N2b"
@@ -4948,7 +4988,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 155000,
       "name": "MASLA7JIYA / \u0645\u0635\u0644\u062d\u062c\u064a\u0629",
       "url": "https://open.spotify.com/track/3Bd0B9sX86rph6EAqZreNw"
@@ -5876,7 +5916,7 @@
       ],
       "date_added": "2025-09-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 204615,
       "name": "Sahak Isho2",
       "url": "https://open.spotify.com/track/3zlKK9XIKHfKgNE1NDTw65"
@@ -5988,7 +6028,7 @@
       ],
       "date_added": "2026-07-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 213553,
       "name": "Sare2li Omri",
       "url": "https://open.spotify.com/track/5y9hhjGuisR7hGeCV66hIW"
@@ -8021,6 +8061,24 @@
     },
     {
       "album": {
+        "name": "\u0639\u0648\u0636\u0646\u064a",
+        "url": "https://open.spotify.com/album/6AYDZH56ciWzWINvjQ0NWL"
+      },
+      "artists": [
+        {
+          "name": "Houda",
+          "url": "https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231428,
+      "name": "\u0628\u062a\u0642\u064a \u0634\u0631\u0643",
+      "url": "https://open.spotify.com/track/5EXYXl0SUjptbGJsmfnsnJ"
+    },
+    {
+      "album": {
         "name": "\u0628\u062a\u0645\u0646\u0649 \u0623\u0646\u0633\u0627\u0643",
         "url": "https://open.spotify.com/album/2qjCon1r5mx9dxpMLwwDuG"
       },
@@ -8354,7 +8412,7 @@
       ],
       "date_added": "2025-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 173333,
       "name": "\u062e\u0637\u064a\u0629 | Khtaya",
       "url": "https://open.spotify.com/track/3zhq4NoxePEjzojkAnVbOy"

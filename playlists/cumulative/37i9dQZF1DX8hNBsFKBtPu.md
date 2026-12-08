@@ -2,7 +2,7 @@
 
 ### [Ny Pop \(3\)](https://open.spotify.com/playlist/37i9dQZF1DX8hNBsFKBtPu)
 
-> We got you! Den bedste nye pop er samlet her\. Blaue Blume på cover ☀️
+> We got you! Den bedste nye pop er samlet her\. Finn Askew på cover ☀️
 
 1,096 songs - 2 day 7 hr 52 min
 
@@ -369,7 +369,7 @@
 | [Ghosted](https://open.spotify.com/track/1jJIJqxbAEAIUa15BuJVxa) | [june](https://open.spotify.com/artist/4HPbe1kKBultculBbxH66X) | [Too Bad We Grow Up](https://open.spotify.com/album/3JEsGLchf4cPvjSud2EefH) | 3:13 | 2025-06-06 | 2025-08-01 |
 | [Gi' Mig](https://open.spotify.com/track/6TuyzcroVkiqQZUXlJE3LC) | [OLIVVER](https://open.spotify.com/artist/7qdfsnEchf1XUtIJBsBTTO) | [FORLADMIGEJ](https://open.spotify.com/album/1YgMrux0tYh6IXpwdHPVio) | 2:28 | 2026-05-28 | 2026-06-12 |
 | [Gi' Mig Lige](https://open.spotify.com/track/6cgvpCN5EDQOGQdYyK8e3a) | [Sira Jovina](https://open.spotify.com/artist/6J9AFauvtJJ8brNaiWwWat) | [Gi' Mig Lige](https://open.spotify.com/album/1RbqPsFleMMtKhkvwufqjA) | 2:41 | 2024-07-11 | 2024-08-09 |
-| [Ginger](https://open.spotify.com/track/3Zcf08xO4duBIPUGygaw0S) | [Emil Kruse](https://open.spotify.com/artist/4WnhWF0prnUJ7sHHi5Aoun), [OK OK](https://open.spotify.com/artist/0h4efFgEzH6VH5DP5Yqtqt) | [Ginger](https://open.spotify.com/album/4FNCOZvUoeKeZdTPHdPXVa) | 2:22 | 2026-12-03 |  |
+| [Ginger](https://open.spotify.com/track/3Zcf08xO4duBIPUGygaw0S) | [Emil Kruse](https://open.spotify.com/artist/4WnhWF0prnUJ7sHHi5Aoun), [OK OK](https://open.spotify.com/artist/0h4efFgEzH6VH5DP5Yqtqt) | [Ginger](https://open.spotify.com/album/4FNCOZvUoeKeZdTPHdPXVa) | 2:22 | 2026-12-03 | 2026-12-08 |
 | [Girl, so confusing featuring lorde](https://open.spotify.com/track/2YFhqZvhTpyK13gKXMKV7R) | [Charli xcx](https://open.spotify.com/artist/25uiPmTg16RbhZWAqwLBy5), [Lorde](https://open.spotify.com/artist/163tK9Wjr9P9DmM0AVK7lm) | [Girl, so confusing featuring lorde](https://open.spotify.com/album/7mwumbLY3qKZOQRCv0OdyX) | 3:25 | 2024-06-27 | 2025-01-17 |
 | [GIRLS](https://open.spotify.com/track/7z3PblAN3dH1JMewiRydkZ) | [The Kid LAROI](https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J) | [GIRLS](https://open.spotify.com/album/17R63Sb8OrPikc2R4mlpdC) | 2:32 | 2024-06-27 | 2025-01-17 |
 | [Girls Aren't Funny](https://open.spotify.com/track/0uKOZVjhq2UrtYNO79eoTL) | [CHILI](https://open.spotify.com/artist/7lgWDqwXIly6P4ms6naBJ0) | [Girls Aren't Funny](https://open.spotify.com/album/3DH9OCleI7eXxiqHP7no9d) | 3:00 | 2025-05-29 | 2025-07-04 |

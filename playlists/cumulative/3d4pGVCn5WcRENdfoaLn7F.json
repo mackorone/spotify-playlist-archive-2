@@ -527,6 +527,24 @@
     },
     {
       "album": {
+        "name": "BENNINGTON STREET",
+        "url": "https://open.spotify.com/album/5Ggf3woWQiwf74Ls5vjnw6"
+      },
+      "artists": [
+        {
+          "name": "Condition Baker",
+          "url": "https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254966,
+      "name": "BAD GAME",
+      "url": "https://open.spotify.com/track/7KwBjKoOlcjY1gl2rEVfpA"
+    },
+    {
+      "album": {
         "name": "bad lover",
         "url": "https://open.spotify.com/album/0M4u625Q69qPri1148zoe3"
       },
@@ -3250,6 +3268,28 @@
       "duration_ms": 292000,
       "name": "I`m Still Looking for a New",
       "url": "https://open.spotify.com/track/7aOGEyJKESkGR8KdplKg6W"
+    },
+    {
+      "album": {
+        "name": "If I Leave",
+        "url": "https://open.spotify.com/album/0Zc0PYs6sdtFUL5lSeQw6T"
+      },
+      "artists": [
+        {
+          "name": "Nat Longordo",
+          "url": "https://open.spotify.com/artist/6LsIJrk7MwFz6waLUTV8hg"
+        },
+        {
+          "name": "Nick Barone",
+          "url": "https://open.spotify.com/artist/44ZrVV2xoUesi81G23Th9i"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214890,
+      "name": "If I Leave",
+      "url": "https://open.spotify.com/track/6AIay8XGCE1EQaAU34Yo0j"
     },
     {
       "album": {

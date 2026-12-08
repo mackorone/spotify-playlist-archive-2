@@ -1,6 +1,6 @@
 {
   "description": "Calm piano music for enhanced concentration.",
-  "num_followers": 1455093,
+  "num_followers": 1454637,
   "original_name": "Perfect Concentration",
   "owner": {
     "name": "Spotify",
@@ -427,22 +427,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Golden Hour",
-        "url": "https://open.spotify.com/album/4qtTth2FVrTn0vOxyMHd64"
-      },
-      "artists": [
-        {
-          "name": "Henry Flower",
-          "url": "https://open.spotify.com/artist/297mB3xOXz7lxYcIY6Ur5E"
-        }
-      ],
-      "duration_ms": 141045,
-      "name": "Golden Hour",
-      "url": "https://open.spotify.com/track/1bVd2VtJpXWVOMDYnathl2"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "Hiraeth",
         "url": "https://open.spotify.com/album/0X7oAZw91zTDeDYBo8csfR"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 147370,
       "name": "Hiraeth",
       "url": "https://open.spotify.com/track/7Bu7bhBR0ZzJYV6rXy2WBE"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Golden Hour",
+        "url": "https://open.spotify.com/album/4qtTth2FVrTn0vOxyMHd64"
+      },
+      "artists": [
+        {
+          "name": "Henry Flower",
+          "url": "https://open.spotify.com/artist/297mB3xOXz7lxYcIY6Ur5E"
+        }
+      ],
+      "duration_ms": 141045,
+      "name": "Golden Hour",
+      "url": "https://open.spotify.com/track/1bVd2VtJpXWVOMDYnathl2"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
+        "name": "Quiet Steps",
+        "url": "https://open.spotify.com/album/5MvMdWhiBnZj815YxnQvqP"
+      },
+      "artists": [
+        {
+          "name": "M\u00edrabilis",
+          "url": "https://open.spotify.com/artist/11nkqtBGx6kKdNeaT2hQYD"
+        }
+      ],
+      "duration_ms": 166535,
+      "name": "Quiet Steps",
+      "url": "https://open.spotify.com/track/7hYeMmEdabacQXrhNvnJJK"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
         "name": "Last Summer",
         "url": "https://open.spotify.com/album/2Ut8GPa6BSH6cDTUnc890v"
       },
@@ -839,22 +855,6 @@
       "duration_ms": 127313,
       "name": "Bird of Passage",
       "url": "https://open.spotify.com/track/79XrQYbxrhehKlaT70VfxN"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
-        "name": "Quiet Steps",
-        "url": "https://open.spotify.com/album/5MvMdWhiBnZj815YxnQvqP"
-      },
-      "artists": [
-        {
-          "name": "M\u00edrabilis",
-          "url": "https://open.spotify.com/artist/11nkqtBGx6kKdNeaT2hQYD"
-        }
-      ],
-      "duration_ms": 166535,
-      "name": "Quiet Steps",
-      "url": "https://open.spotify.com/track/7hYeMmEdabacQXrhNvnJJK"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Flower Wings",
-        "url": "https://open.spotify.com/album/40VuQEGGWo9QHWSHQiUhWv"
-      },
-      "artists": [
-        {
-          "name": "L\u00e9on Mignard",
-          "url": "https://open.spotify.com/artist/1qwQOqXTSElUUKTCdwkfHL"
-        }
-      ],
-      "duration_ms": 138187,
-      "name": "Flower Wings",
-      "url": "https://open.spotify.com/track/0Q9AH52EwC19MjsaJpVf9S"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "Tales of This",
         "url": "https://open.spotify.com/album/3cbLSK4KRqfOYi918vET66"
       },
@@ -1003,18 +987,18 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Letters to the Wind",
-        "url": "https://open.spotify.com/album/2ao7v1AcoOvv8sEJ3vhncp"
+        "name": "Flower Wings",
+        "url": "https://open.spotify.com/album/40VuQEGGWo9QHWSHQiUhWv"
       },
       "artists": [
         {
-          "name": "Joseph Fina",
-          "url": "https://open.spotify.com/artist/5BZjycpMPqgrPbJJq43szv"
+          "name": "L\u00e9on Mignard",
+          "url": "https://open.spotify.com/artist/1qwQOqXTSElUUKTCdwkfHL"
         }
       ],
-      "duration_ms": 164555,
-      "name": "Letters to the Wind",
-      "url": "https://open.spotify.com/track/2xIOGocs3xntXBULxJw5iL"
+      "duration_ms": 138187,
+      "name": "Flower Wings",
+      "url": "https://open.spotify.com/track/0Q9AH52EwC19MjsaJpVf9S"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1031,6 +1015,22 @@
       "duration_ms": 176137,
       "name": "The Only One",
       "url": "https://open.spotify.com/track/6ffWLQVoGsJyXeqkgXSAIg"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Letters to the Wind",
+        "url": "https://open.spotify.com/album/2ao7v1AcoOvv8sEJ3vhncp"
+      },
+      "artists": [
+        {
+          "name": "Joseph Fina",
+          "url": "https://open.spotify.com/artist/5BZjycpMPqgrPbJJq43szv"
+        }
+      ],
+      "duration_ms": 164555,
+      "name": "Letters to the Wind",
+      "url": "https://open.spotify.com/track/2xIOGocs3xntXBULxJw5iL"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1371,18 +1371,18 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Making peace",
-        "url": "https://open.spotify.com/album/2EDyH9iFr81wOcIpj0PJ3Q"
+        "name": "Rest",
+        "url": "https://open.spotify.com/album/5PyoVVil8AmVxpN8Gxzitj"
       },
       "artists": [
         {
-          "name": "Christian Janssen",
-          "url": "https://open.spotify.com/artist/42vzUzUtpdNGFYxqgVcXl1"
+          "name": "Algot Brooke",
+          "url": "https://open.spotify.com/artist/5jusPffeiBz4RWAvgZK3dC"
         }
       ],
-      "duration_ms": 143034,
-      "name": "Making peace",
-      "url": "https://open.spotify.com/track/1F0zXMBvMOK2MgpLWD1knU"
+      "duration_ms": 174426,
+      "name": "Rest",
+      "url": "https://open.spotify.com/track/634pdMJ4hY7Ttaf8B45C0C"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1403,18 +1403,18 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Rest",
-        "url": "https://open.spotify.com/album/5PyoVVil8AmVxpN8Gxzitj"
+        "name": "Making peace",
+        "url": "https://open.spotify.com/album/2EDyH9iFr81wOcIpj0PJ3Q"
       },
       "artists": [
         {
-          "name": "Algot Brooke",
-          "url": "https://open.spotify.com/artist/5jusPffeiBz4RWAvgZK3dC"
+          "name": "Christian Janssen",
+          "url": "https://open.spotify.com/artist/42vzUzUtpdNGFYxqgVcXl1"
         }
       ],
-      "duration_ms": 174426,
-      "name": "Rest",
-      "url": "https://open.spotify.com/track/634pdMJ4hY7Ttaf8B45C0C"
+      "duration_ms": 143034,
+      "name": "Making peace",
+      "url": "https://open.spotify.com/track/1F0zXMBvMOK2MgpLWD1knU"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1707,22 +1707,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Sogni di Positano",
-        "url": "https://open.spotify.com/album/3mdlYi31wx0txhBSKaSP6x"
-      },
-      "artists": [
-        {
-          "name": "Nascondiglio",
-          "url": "https://open.spotify.com/artist/6ySvmMDgTOV3XTT6sgIovK"
-        }
-      ],
-      "duration_ms": 207111,
-      "name": "Sogni di Positano",
-      "url": "https://open.spotify.com/track/3tRkhS5byc7Dt4zjwliaWY"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "Melancholy",
         "url": "https://open.spotify.com/album/7rrwtqNk6EUU4nVsCof0M3"
       },
@@ -1739,18 +1723,18 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Lost to memories",
-        "url": "https://open.spotify.com/album/4GAsrXkkHDnxSEdtzU63Xj"
+        "name": "Sogni di Positano",
+        "url": "https://open.spotify.com/album/3mdlYi31wx0txhBSKaSP6x"
       },
       "artists": [
         {
-          "name": "Aimon Cour",
-          "url": "https://open.spotify.com/artist/3LkHg6D2NUGLLrqpnp1HTt"
+          "name": "Nascondiglio",
+          "url": "https://open.spotify.com/artist/6ySvmMDgTOV3XTT6sgIovK"
         }
       ],
-      "duration_ms": 134056,
-      "name": "Lost to memories",
-      "url": "https://open.spotify.com/track/6ISg0RvvHZ2qq1wE8Mhyyx"
+      "duration_ms": 207111,
+      "name": "Sogni di Positano",
+      "url": "https://open.spotify.com/track/3tRkhS5byc7Dt4zjwliaWY"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1767,6 +1751,22 @@
       "duration_ms": 168675,
       "name": "Simple Beauty",
       "url": "https://open.spotify.com/track/6r5txGtAi1qZDRt93OJrcF"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Lost to memories",
+        "url": "https://open.spotify.com/album/4GAsrXkkHDnxSEdtzU63Xj"
+      },
+      "artists": [
+        {
+          "name": "Aimon Cour",
+          "url": "https://open.spotify.com/artist/3LkHg6D2NUGLLrqpnp1HTt"
+        }
+      ],
+      "duration_ms": 134056,
+      "name": "Lost to memories",
+      "url": "https://open.spotify.com/track/6ISg0RvvHZ2qq1wE8Mhyyx"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1819,22 +1819,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Affection",
-        "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
-      },
-      "artists": [
-        {
-          "name": "Robert Gafforelli",
-          "url": "https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7"
-        }
-      ],
-      "duration_ms": 207219,
-      "name": "Affection",
-      "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "The Magic of a Piano",
         "url": "https://open.spotify.com/album/4DLMZCohmGP5phlxICGyiG"
       },
@@ -1847,6 +1831,22 @@
       "duration_ms": 167844,
       "name": "The Magic of a Piano",
       "url": "https://open.spotify.com/track/4SoEeTO3O27bm7cLctCCvm"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Affection",
+        "url": "https://open.spotify.com/album/13FzOtSVQw5IaMhGabmVhR"
+      },
+      "artists": [
+        {
+          "name": "Robert Gafforelli",
+          "url": "https://open.spotify.com/artist/16yfPw6Pf0UdDBX05HqCa7"
+        }
+      ],
+      "duration_ms": 207219,
+      "name": "Affection",
+      "url": "https://open.spotify.com/track/3C9XQnp8aNwSoyPhf1by3z"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1867,22 +1867,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Villa Cortese",
-        "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
-      },
-      "artists": [
-        {
-          "name": "Livia Marcella",
-          "url": "https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq"
-        }
-      ],
-      "duration_ms": 159466,
-      "name": "Villa Cortese",
-      "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "Desde el alma",
         "url": "https://open.spotify.com/album/5ET1TQqwwpsQhU17Y0QlBU"
       },
@@ -1895,6 +1879,22 @@
       "duration_ms": 129375,
       "name": "Desde el alma",
       "url": "https://open.spotify.com/track/1e1WFPBz50KtAuNyHitfW4"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Villa Cortese",
+        "url": "https://open.spotify.com/album/0Q9SFuITF91V41glxx88Dn"
+      },
+      "artists": [
+        {
+          "name": "Livia Marcella",
+          "url": "https://open.spotify.com/artist/3KwM0iGMCIBr2BJbDB8RQq"
+        }
+      ],
+      "duration_ms": 159466,
+      "name": "Villa Cortese",
+      "url": "https://open.spotify.com/track/0XBYGS44lCaxUKtrjJEWtu"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -1963,22 +1963,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Healing",
-        "url": "https://open.spotify.com/album/2DrvBABoXgq25yR3hNIFBP"
-      },
-      "artists": [
-        {
-          "name": "Mima Renard",
-          "url": "https://open.spotify.com/artist/5hVW03Fp1Lfjuz9VaMmrF4"
-        }
-      ],
-      "duration_ms": 126529,
-      "name": "Healing",
-      "url": "https://open.spotify.com/track/2e68vzuzRv3GFUtYDO7NBE"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "Peaceful Ignorance",
         "url": "https://open.spotify.com/album/6BGZkVmgfvJvsHGlK6Ri16"
       },
@@ -1991,6 +1975,22 @@
       "duration_ms": 158750,
       "name": "Peaceful Ignorance",
       "url": "https://open.spotify.com/track/5bGPLVJlI19XA1Oi4XtdEV"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Healing",
+        "url": "https://open.spotify.com/album/2DrvBABoXgq25yR3hNIFBP"
+      },
+      "artists": [
+        {
+          "name": "Mima Renard",
+          "url": "https://open.spotify.com/artist/5hVW03Fp1Lfjuz9VaMmrF4"
+        }
+      ],
+      "duration_ms": 126529,
+      "name": "Healing",
+      "url": "https://open.spotify.com/track/2e68vzuzRv3GFUtYDO7NBE"
     },
     {
       "added_at": "2026-12-04 04:00:27",
@@ -2155,22 +2155,6 @@
     {
       "added_at": "2026-12-04 04:00:27",
       "album": {
-        "name": "Arriving",
-        "url": "https://open.spotify.com/album/0JObZV0R4Ko376lsiK0JWF"
-      },
-      "artists": [
-        {
-          "name": "Ryley Moss",
-          "url": "https://open.spotify.com/artist/0qWu3rMcE5Hp0gcAUjPPAG"
-        }
-      ],
-      "duration_ms": 168294,
-      "name": "Arriving",
-      "url": "https://open.spotify.com/track/2BWhYS9sosKmgg8BWjoQul"
-    },
-    {
-      "added_at": "2026-12-04 04:00:27",
-      "album": {
         "name": "The Water Carries On",
         "url": "https://open.spotify.com/album/2WHvcDQmIowttex3kAZXLB"
       },
@@ -2183,6 +2167,22 @@
       "duration_ms": 141308,
       "name": "The Water Carries On",
       "url": "https://open.spotify.com/track/0wR7a6tpVxs1w51mBWgaFh"
+    },
+    {
+      "added_at": "2026-12-04 04:00:27",
+      "album": {
+        "name": "Arriving",
+        "url": "https://open.spotify.com/album/0JObZV0R4Ko376lsiK0JWF"
+      },
+      "artists": [
+        {
+          "name": "Ryley Moss",
+          "url": "https://open.spotify.com/artist/0qWu3rMcE5Hp0gcAUjPPAG"
+        }
+      ],
+      "duration_ms": 168294,
+      "name": "Arriving",
+      "url": "https://open.spotify.com/track/2BWhYS9sosKmgg8BWjoQul"
     },
     {
       "added_at": "2026-12-04 04:00:27",

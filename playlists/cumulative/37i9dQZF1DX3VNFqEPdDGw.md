@@ -4,7 +4,7 @@
 
 > Bhangra is our pride, Bhangra is our culture\. Cover: Inderpal Moga, Intense, Jazzy B & Chani Nattan
 
-442 songs - 22 hr 38 min
+443 songs - 22 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -83,6 +83,7 @@
 | [Busy Getting Paid](https://open.spotify.com/track/6JQuDtJCyQcfVdtA0K8ivR) | [Ammy Virk](https://open.spotify.com/artist/2RlWC7XKizSOsZ8F3uGi59), [DIVINE](https://open.spotify.com/artist/4Ai0pGz6GhQavjzaRhPTvz) | [Busy Getting Paid](https://open.spotify.com/album/7cyE3wvdW2DEf6nUBmygBK) | 3:07 | 2023-07-26 | 2024-10-26 |
 | [C Walk](https://open.spotify.com/track/78SUtcXKU42oqnW105CUZS) | [Navaan Sandhu](https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1) | [Way Maker](https://open.spotify.com/album/3LgutfrQ1qA1wt09i9JpB0) | 2:45 | 2022-02-17 | 2025-06-21 |
 | [Camera](https://open.spotify.com/track/7EnLZ9X7ySjZQozi8RiHEb) | [Zafar](https://open.spotify.com/artist/27zc1MNtaVbjkqsk6bSDVP), [Sidhu Jajjal](https://open.spotify.com/artist/0rI2MT63XUDFkBUxuO745Q), [Black Virus](https://open.spotify.com/artist/3baDngVJ6Eof0PzTWf42lU) | [Camera](https://open.spotify.com/album/4tB7ATCLxFAUwS4XqpsefJ) | 3:03 | 2025-12-01 | 2026-01-30 |
+| [Candle Light](https://open.spotify.com/track/1w5Lsoj4LlUivk3993nzJ3) | [G\. Sidhu](https://open.spotify.com/artist/1cqZQSRjE8Bl0PABOkVU9c) | [Candle Light](https://open.spotify.com/album/6HvqpwaASSVKk6Mg4swVbn) | 2:38 | 2026-12-04 |  |
 | [Case](https://open.spotify.com/track/0TdWXMXyfTQ2qp5vvU9LID) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Ghost](https://open.spotify.com/album/1d1FYLFpu2NITI6ilVaHDd) | 2:15 | 2023-11-17 | 2025-02-20 |
 | [Case](https://open.spotify.com/track/2irS0WFQGvi1aoJY9hUd6s) | [R Nait](https://open.spotify.com/artist/4buk1Dwc5ynSnOGVeMJOON), [Deepak Dhillon](https://open.spotify.com/artist/647Ivke8w05hNzKHs68ZSY) | [Case](https://open.spotify.com/album/6hcj3kDj61GfdHUpVqFVrl) | 3:49 | 2026-06-24 | 2026-08-30 |
 | [Cat Eyes](https://open.spotify.com/track/77lFXIyotgp3OC3HZWqDVK) | [Kulwinder Billa](https://open.spotify.com/artist/0CP2yDO5i5Q2G1fRj6C8JV), [Aman Hayer](https://open.spotify.com/artist/2BbbmzjRFPhzLWrLQxvlus), [G Dhaliwal](https://open.spotify.com/artist/3BrDeXeroHgkZRJAP11adZ) | [Cat Eyes](https://open.spotify.com/album/2erEOl2BzcUjdnDcrVdMlb) | 2:58 | 2025-08-02 | 2025-08-14 |
@@ -139,7 +140,7 @@
 | [Ford \(Loud AF\)](https://open.spotify.com/track/3o9Rhu3SXg2eq8Ci1LTupU) | [Karan Aujla](https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ), [Tru\-Skool](https://open.spotify.com/artist/0u7HSxKLO9fsEeD20dW4H2) | [Bacthafu\*up](https://open.spotify.com/album/5EuL5Jp1caNNj9m8bQ1V6u) | 3:28 | 2025-01-08 | 2025-07-08 |
 | [Fun Karde](https://open.spotify.com/track/3KVL639BRr2DLNWZIvdIkx) | [Jazzy B](https://open.spotify.com/artist/25bvyjHJAszeSV3q0TmEhY), [Aman Hayer](https://open.spotify.com/artist/2BbbmzjRFPhzLWrLQxvlus), [K.S Makhan](https://open.spotify.com/artist/0O35NR0LgBXsui6L5VOOq3) | [Fun Karde](https://open.spotify.com/album/56tvvwqHlRb69a7vh6tOoO) | 2:55 | 2026-02-06 | 2026-03-08 |
 | [G.O.A.T.](https://open.spotify.com/track/46QbY78ha62aiu6gBgC7lS) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR) | [G.O.A.T.](https://open.spotify.com/album/0wkGNaTXbbxaD9QjvxlNGE) | 3:43 | 2025-01-08 | 2025-05-03 |
-| [Gadaar](https://open.spotify.com/track/6Br16eWxM0u4VcMVNDdIFe) | [Korala Maan](https://open.spotify.com/artist/6WZ8WCYWROs8IyMJOPeJ4G), [Youngstarr Pop Boy](https://open.spotify.com/artist/3qQfU4XvZCmz8Hwwu5pSr9) | [Munda Maanaa Da](https://open.spotify.com/album/2vwTvTLFhgDEy3reXBEAj8) | 3:13 | 2024-10-07 |  |
+| [Gadaar](https://open.spotify.com/track/6Br16eWxM0u4VcMVNDdIFe) | [Korala Maan](https://open.spotify.com/artist/6WZ8WCYWROs8IyMJOPeJ4G), [Youngstarr Pop Boy](https://open.spotify.com/artist/3qQfU4XvZCmz8Hwwu5pSr9) | [Munda Maanaa Da](https://open.spotify.com/album/2vwTvTLFhgDEy3reXBEAj8) | 3:13 | 2024-10-07 | 2026-12-08 |
 | [Gaddi](https://open.spotify.com/track/408tsYRN9p77OQvpWouhWj) | [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5), [Gurlez Akhtar](https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ), [Kaptaan](https://open.spotify.com/artist/0F4kRjMBP6NrjpEBEoL0Xb) | [Step Up](https://open.spotify.com/album/3r4E0LF4sCrql6Z9TV7nNO) | 3:17 | 2025-01-08 | 2025-02-02 |
 | [Gal Ban Jau](https://open.spotify.com/track/2FXjXUH7kzRTIzQaVHfs3j) | [Gurnam Bhullar](https://open.spotify.com/artist/45LSiycLy1JsWUMObvPvpX) | [Fuffad Ji \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2rUfyKVXe16mH973tWOjkB) | 2:15 | 2021-12-18 | 2022-01-11 |
 | [Gal Naal Laa](https://open.spotify.com/track/3JaNmG23kZiW9MIj4Bpysa) | [Sajjan Adeeb](https://open.spotify.com/artist/10cESI2qXWXWxfkeomFOON) | [Gal Naal Laa](https://open.spotify.com/album/35A1NIK2cwHBS5FMT253MV) | 2:52 | 2025-01-08 | 2026-08-07 |

@@ -383,6 +383,24 @@
     },
     {
       "album": {
+        "name": "Silueta Perfecta",
+        "url": "https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN"
+      },
+      "artists": [
+        {
+          "name": "Engel Montaz",
+          "url": "https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194429,
+      "name": "Cemento y Madrugada",
+      "url": "https://open.spotify.com/track/4q019SxyXdA9s9xl7H6LDt"
+    },
+    {
+      "album": {
         "name": "CHARTiANDO",
         "url": "https://open.spotify.com/album/5oQb5xuVZSmrgRfCR0v1G7"
       },
@@ -486,7 +504,7 @@
       ],
       "date_added": "2026-10-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 183200,
       "name": "Comerte",
       "url": "https://open.spotify.com/track/229mngjjIvLspZBy2faBSW"
@@ -574,6 +592,24 @@
       "duration_ms": 195873,
       "name": "Cuando Barre la Avenida",
       "url": "https://open.spotify.com/track/4pRUhDumDyLyaK62CKYdzA"
+    },
+    {
+      "album": {
+        "name": "Silueta Perfecta",
+        "url": "https://open.spotify.com/album/6nGImpPMDCvpJuopOSYkBN"
+      },
+      "artists": [
+        {
+          "name": "Engel Montaz",
+          "url": "https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195151,
+      "name": "Cuatro Sillas Vac\u00edas",
+      "url": "https://open.spotify.com/track/71cLDONLJ8TlFqtsp3wJzE"
     },
     {
       "album": {
@@ -796,7 +832,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 193763,
       "name": "Despu\u00e9s de la Tormenta",
       "url": "https://open.spotify.com/track/12SQpnN1B37begYT3P3XDk"
@@ -850,7 +886,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 191531,
       "name": "El Hombre del Chaleco Naranja",
       "url": "https://open.spotify.com/track/5XeuI2QcipKXVydXuQxzG2"
@@ -1552,7 +1588,7 @@
       ],
       "date_added": "2026-10-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 217419,
       "name": "Maulla",
       "url": "https://open.spotify.com/track/0fyzSWwt2nZtGUlE1f8sSL"

@@ -1,35 +1,99 @@
 {
-  "description": "B\u0105d\u017a sob\u0105 \u2728 Pos\u0142uchaj g\u0142osu polskich artyst\u00f3w LGBTQIA+. Cover:  <a href=\"spotify:artist:0gnNmkzfTegBSI0Y3qrTso\">Baby V</a>",
-  "num_followers": 42139,
+  "description": "B\u0105d\u017a sob\u0105 \u2728 Pos\u0142uchaj g\u0142osu polskich artyst\u00f3w LGBTQIA+. Cover:  <a href=\"spotify:artist:2uJ59FpkNK76iqMlZSUtkM\">agatheanneg</a>",
+  "num_followers": 42127,
   "original_name": "GLOW Polska",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAE0CmES+n5gjZEKIZvCV600YI5E2",
+  "snapshot_id": "AAAAAHh9IOQNZu1anoB0xyNzgnPo6IaT",
   "tracks": [
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "KR\u0118CI CI\u0118",
-        "url": "https://open.spotify.com/album/7zQQ7eBRHDMWlHqJUTo5Jf"
+        "name": "8 Miles Away",
+        "url": "https://open.spotify.com/album/5tvQRkuHbSbUHEZNcBAngr"
       },
       "artists": [
         {
-          "name": "Baby V",
-          "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
-        },
-        {
-          "name": "Kacpersuperswag",
-          "url": "https://open.spotify.com/artist/2XJdKwVmkAYEeJ6aXtmnB3"
+          "name": "agatheanneg",
+          "url": "https://open.spotify.com/artist/2uJ59FpkNK76iqMlZSUtkM"
         }
       ],
-      "duration_ms": 145101,
-      "name": "KR\u0118CI CI\u0118",
-      "url": "https://open.spotify.com/track/4OdxzBAgiwhydKazqsM4qg"
+      "duration_ms": 165569,
+      "name": "8 Miles Away",
+      "url": "https://open.spotify.com/track/57PKa4ic8MHfEo4Krb6YRk"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "faza",
+        "url": "https://open.spotify.com/album/3hToF0L4WoKN8yWx48glsK"
+      },
+      "artists": [
+        {
+          "name": "god.wifi",
+          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
+        }
+      ],
+      "duration_ms": 107696,
+      "name": "faza",
+      "url": "https://open.spotify.com/track/2AbSljEkcxjxa0iZ7E58PJ"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Wonder Woman",
+        "url": "https://open.spotify.com/album/60lguBQdyuyaihyVo35QA8"
+      },
+      "artists": [
+        {
+          "name": "Ganczarska",
+          "url": "https://open.spotify.com/artist/3q26cqbn7bDj4LfrDHg5xo"
+        }
+      ],
+      "duration_ms": 210461,
+      "name": "Wonder Woman",
+      "url": "https://open.spotify.com/track/44l77YA7NKg4Xu4JLMXImF"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Wykrzycz\u0119",
+        "url": "https://open.spotify.com/album/0ds7DrxR0VOswOsQ6v9o5N"
+      },
+      "artists": [
+        {
+          "name": "Mi\u0142osz Skierski",
+          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
+        }
+      ],
+      "duration_ms": 150702,
+      "name": "Wykrzycz\u0119",
+      "url": "https://open.spotify.com/track/4JEp8d6WuX6J79ONaOinI3"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Joker i Harley",
+        "url": "https://open.spotify.com/album/5Bgn6ixmINdVDsxyom57Gn"
+      },
+      "artists": [
+        {
+          "name": "agatheanneg",
+          "url": "https://open.spotify.com/artist/2uJ59FpkNK76iqMlZSUtkM"
+        },
+        {
+          "name": "Felivers",
+          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
+        }
+      ],
+      "duration_ms": 137021,
+      "name": "Joker i Harley",
+      "url": "https://open.spotify.com/track/6aEIXUtZtXB7kEYMvTdMTK"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "GEJSZA",
         "url": "https://open.spotify.com/album/6KsYGi1glRMS3AsAvSAJNl"
@@ -49,75 +113,7 @@
       "url": "https://open.spotify.com/track/2kmLfIZzgWmizrH7RRpWEG"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Kr\u00f3lowe Nocy",
-        "url": "https://open.spotify.com/album/1RDUVJlRoWICpaOiLOJoM8"
-      },
-      "artists": [
-        {
-          "name": "Sylvia Baudelaire",
-          "url": "https://open.spotify.com/artist/2aAx96PFuLYY2cpRXE5buF"
-        },
-        {
-          "name": "Zgonia",
-          "url": "https://open.spotify.com/artist/5YuN4yVeTlqRa09jX4X81W"
-        }
-      ],
-      "duration_ms": 248276,
-      "name": "Kr\u00f3lowe Nocy (feat. Zgonia)",
-      "url": "https://open.spotify.com/track/3cWeSKNPjCEzU7zV2X6ejW"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Venus In Gemini",
-        "url": "https://open.spotify.com/album/6si1D9oEHorZV6eSdODCij"
-      },
-      "artists": [
-        {
-          "name": "Metrosexual",
-          "url": "https://open.spotify.com/artist/1cMwAkW75xurkmm79aLqnb"
-        }
-      ],
-      "duration_ms": 168137,
-      "name": "Venus In Gemini",
-      "url": "https://open.spotify.com/track/0x4KT2mf9sGzQpcNZuGHYO"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "LATER",
-        "url": "https://open.spotify.com/album/0pcOC86OohtlZAwxF1T3i0"
-      },
-      "artists": [
-        {
-          "name": "Baby V",
-          "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
-        }
-      ],
-      "duration_ms": 151428,
-      "name": "LATER",
-      "url": "https://open.spotify.com/track/6ebW5rjUGQALsgVTJOtQf8"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "8 Miles Away",
-        "url": "https://open.spotify.com/album/5tvQRkuHbSbUHEZNcBAngr"
-      },
-      "artists": [
-        {
-          "name": "agatheanneg",
-          "url": "https://open.spotify.com/artist/2uJ59FpkNK76iqMlZSUtkM"
-        }
-      ],
-      "duration_ms": 165569,
-      "name": "8 Miles Away",
-      "url": "https://open.spotify.com/track/57PKa4ic8MHfEo4Krb6YRk"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Byle Byc Soba",
         "url": "https://open.spotify.com/album/4oovLkp7aFDvOgcwvVp9xR"
@@ -133,7 +129,7 @@
       "url": "https://open.spotify.com/track/1zBK0FGAcAGCxAxO6jC680"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "MASZ MNIE ZA BOGA",
         "url": "https://open.spotify.com/album/7vLiCgonps2lraCtf124HB"
@@ -149,26 +145,10 @@
       "url": "https://open.spotify.com/track/5f3jwVvfeTj0CbZ6iIEEk4"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "GEJSZA",
-        "url": "https://open.spotify.com/album/6KsYGi1glRMS3AsAvSAJNl"
-      },
-      "artists": [
-        {
-          "name": "RUSKIEFAJKI",
-          "url": "https://open.spotify.com/artist/5YRNJ1S5R6pJIeb7PHkyna"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "GEJSZA",
-      "url": "https://open.spotify.com/track/1f5HTAc76fgz4rMcs6dmKv"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "CHECK",
-        "url": "https://open.spotify.com/album/683OmGOwNc1AHtC6eEXFFE"
+        "name": "LATER",
+        "url": "https://open.spotify.com/album/0pcOC86OohtlZAwxF1T3i0"
       },
       "artists": [
         {
@@ -176,64 +156,12 @@
           "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
         }
       ],
-      "duration_ms": 149538,
-      "name": "CHECK",
-      "url": "https://open.spotify.com/track/0Yu6ApyECjr0h0J2MdBKeA"
+      "duration_ms": 151428,
+      "name": "LATER",
+      "url": "https://open.spotify.com/track/6ebW5rjUGQALsgVTJOtQf8"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Czapeczka z We\u0142ny",
-        "url": "https://open.spotify.com/album/6O100qFv17iW9d0mVOmNlu"
-      },
-      "artists": [
-        {
-          "name": "Aljas",
-          "url": "https://open.spotify.com/artist/6Vkhs9MXgzLQ88k1rMay1a"
-        },
-        {
-          "name": "Baby V",
-          "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
-        }
-      ],
-      "duration_ms": 178615,
-      "name": "Czapeczka z We\u0142ny",
-      "url": "https://open.spotify.com/track/4Maxal4QE5G0rfC3567U1p"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Maj",
-        "url": "https://open.spotify.com/album/5t6RWqzhLlxAKSUNxnfDpi"
-      },
-      "artists": [
-        {
-          "name": "Micha\u0142 Szpak",
-          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
-        }
-      ],
-      "duration_ms": 211000,
-      "name": "Maj",
-      "url": "https://open.spotify.com/track/49nxyMFjZAk59XqxFsToG1"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "D\u0141UGIE DNI",
-        "url": "https://open.spotify.com/album/35R529Z8lWdqa7FrHzJQWk"
-      },
-      "artists": [
-        {
-          "name": "27.Fuckdemons",
-          "url": "https://open.spotify.com/artist/2FhI5QfUYl5iIlUog9HHEw"
-        }
-      ],
-      "duration_ms": 168484,
-      "name": "D\u0141UGIE DNI",
-      "url": "https://open.spotify.com/track/5H080nlebE9JWI4Ps2HdTS"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "OBCA",
         "url": "https://open.spotify.com/album/2WUaeqGEUf1WXkFyJtFvnW"
@@ -249,7 +177,55 @@
       "url": "https://open.spotify.com/track/5QE2lhZGKtuFmEgpFZOve7"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "GEJSZA",
+        "url": "https://open.spotify.com/album/6KsYGi1glRMS3AsAvSAJNl"
+      },
+      "artists": [
+        {
+          "name": "RUSKIEFAJKI",
+          "url": "https://open.spotify.com/artist/5YRNJ1S5R6pJIeb7PHkyna"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "GEJSZA",
+      "url": "https://open.spotify.com/track/1f5HTAc76fgz4rMcs6dmKv"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Maj",
+        "url": "https://open.spotify.com/album/5t6RWqzhLlxAKSUNxnfDpi"
+      },
+      "artists": [
+        {
+          "name": "Micha\u0142 Szpak",
+          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
+        }
+      ],
+      "duration_ms": 211000,
+      "name": "Maj",
+      "url": "https://open.spotify.com/track/49nxyMFjZAk59XqxFsToG1"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "D\u0141UGIE DNI",
+        "url": "https://open.spotify.com/album/35R529Z8lWdqa7FrHzJQWk"
+      },
+      "artists": [
+        {
+          "name": "27.Fuckdemons",
+          "url": "https://open.spotify.com/artist/2FhI5QfUYl5iIlUog9HHEw"
+        }
+      ],
+      "duration_ms": 168484,
+      "name": "D\u0141UGIE DNI",
+      "url": "https://open.spotify.com/track/5H080nlebE9JWI4Ps2HdTS"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "disco polo",
         "url": "https://open.spotify.com/album/7GbztmbuYf6NogISYjaD6P"
@@ -265,7 +241,7 @@
       "url": "https://open.spotify.com/track/5NbCT5QeNlMAx8ajdL1ujx"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Sam na sam",
         "url": "https://open.spotify.com/album/67Py7H63MfFwKSOiIQQLFk"
@@ -285,39 +261,7 @@
       "url": "https://open.spotify.com/track/1omqMcss2yO5w6nWBhXbrd"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Fire",
-        "url": "https://open.spotify.com/album/10xU2nl6AkMyJjNa3b2KKF"
-      },
-      "artists": [
-        {
-          "name": "Micha\u0142 Szpak",
-          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
-        }
-      ],
-      "duration_ms": 221842,
-      "name": "Fire",
-      "url": "https://open.spotify.com/track/1QUIYd2UZoORMwvkSWW3XJ"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "MOJA EUFORIA EP",
-        "url": "https://open.spotify.com/album/0ZXYNAqajYjAA72rD7zH0p"
-      },
-      "artists": [
-        {
-          "name": "27.Fuckdemons",
-          "url": "https://open.spotify.com/artist/2FhI5QfUYl5iIlUog9HHEw"
-        }
-      ],
-      "duration_ms": 196859,
-      "name": "\u017ca\u0142uj \u017ce nie mo\u017ce by\u0107 ci\u0119 dzi\u015b tu.",
-      "url": "https://open.spotify.com/track/3rPP9H74E3MI6Qo49lNhwP"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Bowaryzm",
         "url": "https://open.spotify.com/album/2JiH9pvFrloqIyaTWAI6Xw"
@@ -333,7 +277,59 @@
       "url": "https://open.spotify.com/track/5w88cgLAZ4PZYBnkHOTiOa"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Fire",
+        "url": "https://open.spotify.com/album/10xU2nl6AkMyJjNa3b2KKF"
+      },
+      "artists": [
+        {
+          "name": "Micha\u0142 Szpak",
+          "url": "https://open.spotify.com/artist/4YT4KZPvKUyqgSgtXAJeS4"
+        }
+      ],
+      "duration_ms": 221842,
+      "name": "Fire",
+      "url": "https://open.spotify.com/track/1QUIYd2UZoORMwvkSWW3XJ"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "MOJA EUFORIA EP",
+        "url": "https://open.spotify.com/album/0ZXYNAqajYjAA72rD7zH0p"
+      },
+      "artists": [
+        {
+          "name": "27.Fuckdemons",
+          "url": "https://open.spotify.com/artist/2FhI5QfUYl5iIlUog9HHEw"
+        }
+      ],
+      "duration_ms": 196859,
+      "name": "\u017ca\u0142uj \u017ce nie mo\u017ce by\u0107 ci\u0119 dzi\u015b tu.",
+      "url": "https://open.spotify.com/track/3rPP9H74E3MI6Qo49lNhwP"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "KR\u0118CI CI\u0118",
+        "url": "https://open.spotify.com/album/7zQQ7eBRHDMWlHqJUTo5Jf"
+      },
+      "artists": [
+        {
+          "name": "Baby V",
+          "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
+        },
+        {
+          "name": "Kacpersuperswag",
+          "url": "https://open.spotify.com/artist/2XJdKwVmkAYEeJ6aXtmnB3"
+        }
+      ],
+      "duration_ms": 145101,
+      "name": "KR\u0118CI CI\u0118",
+      "url": "https://open.spotify.com/track/4OdxzBAgiwhydKazqsM4qg"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Zapomniana Twarz",
         "url": "https://open.spotify.com/album/1XZIYu5ZTZEeWsjSP2hHC3"
@@ -349,7 +345,23 @@
       "url": "https://open.spotify.com/track/7HznfAgmZ7cHTK5U9DVYts"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "All My Fortunes",
+        "url": "https://open.spotify.com/album/3UOWDTcih37aeVQUQoqh7E"
+      },
+      "artists": [
+        {
+          "name": "Atomic Bears",
+          "url": "https://open.spotify.com/artist/4XtnnO3lWaElCweVXeHCU7"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "All My Fortunes",
+      "url": "https://open.spotify.com/track/015cFHl5yFSP1HbdLm5LtF"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Noc",
         "url": "https://open.spotify.com/album/4VRsOPNYWyOBqaG02BDVEf"
@@ -365,39 +377,7 @@
       "url": "https://open.spotify.com/track/3Rvhei9cM23epgbIi5TScc"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "PRAY",
-        "url": "https://open.spotify.com/album/0i3m0nLfvE8essSOZrlStQ"
-      },
-      "artists": [
-        {
-          "name": "Kuba Szmajkowsky",
-          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
-        }
-      ],
-      "duration_ms": 165517,
-      "name": "PRAY",
-      "url": "https://open.spotify.com/track/47hPDWjpKJBtNTZ5mvpdBt"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Jak si\u0119 masz?",
-        "url": "https://open.spotify.com/album/7tVBD8s3hArTYpLBr5WLlH"
-      },
-      "artists": [
-        {
-          "name": "Marcin Maciejczak",
-          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
-        }
-      ],
-      "duration_ms": 153882,
-      "name": "Jak si\u0119 masz?",
-      "url": "https://open.spotify.com/track/2v47bRt43uKCgSz4S0A6eF"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Cofn\u0105\u0107 czas",
         "url": "https://open.spotify.com/album/0FZR0Sntk6igMVEyFpnGku"
@@ -413,7 +393,23 @@
       "url": "https://open.spotify.com/track/78Dln0Q0hJGbDVJW8QjSli"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "CHECK",
+        "url": "https://open.spotify.com/album/683OmGOwNc1AHtC6eEXFFE"
+      },
+      "artists": [
+        {
+          "name": "Baby V",
+          "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
+        }
+      ],
+      "duration_ms": 149538,
+      "name": "CHECK",
+      "url": "https://open.spotify.com/track/0Yu6ApyECjr0h0J2MdBKeA"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Zadzwo\u0144 do mnie",
         "url": "https://open.spotify.com/album/3jT18pGJZSFp1PWRtl1QgE"
@@ -429,23 +425,23 @@
       "url": "https://open.spotify.com/track/2ZYsPci35E3QVrUJatVKZE"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Better Place",
-        "url": "https://open.spotify.com/album/5Ky0KyEN3TAoM4Ub9u0brG"
+        "name": "PRAY",
+        "url": "https://open.spotify.com/album/0i3m0nLfvE8essSOZrlStQ"
       },
       "artists": [
         {
-          "name": "Ola Poskrop",
-          "url": "https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy"
+          "name": "Kuba Szmajkowsky",
+          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
         }
       ],
-      "duration_ms": 181823,
-      "name": "Better Place",
-      "url": "https://open.spotify.com/track/2MlHGVbFRP1BUf0mP7Gm4p"
+      "duration_ms": 165517,
+      "name": "PRAY",
+      "url": "https://open.spotify.com/track/47hPDWjpKJBtNTZ5mvpdBt"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Peccatum",
         "url": "https://open.spotify.com/album/3sJ5DTKb39DwRXDqYu11EP"
@@ -461,23 +457,71 @@
       "url": "https://open.spotify.com/track/2qA1SscwLeJPC6qz4toLxq"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "DON JULIO",
-        "url": "https://open.spotify.com/album/6xCBm3N0O7SPkHh1gTJqgR"
+        "name": "Jak si\u0119 masz?",
+        "url": "https://open.spotify.com/album/7tVBD8s3hArTYpLBr5WLlH"
       },
       "artists": [
         {
-          "name": "Kuba Szmajkowsky",
-          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
+          "name": "Marcin Maciejczak",
+          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
         }
       ],
-      "duration_ms": 164776,
-      "name": "DON JULIO",
-      "url": "https://open.spotify.com/track/5540G3oL3tJVuL6zF1trC6"
+      "duration_ms": 153882,
+      "name": "Jak si\u0119 masz?",
+      "url": "https://open.spotify.com/track/2v47bRt43uKCgSz4S0A6eF"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Better Place",
+        "url": "https://open.spotify.com/album/5Ky0KyEN3TAoM4Ub9u0brG"
+      },
+      "artists": [
+        {
+          "name": "Ola Poskrop",
+          "url": "https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy"
+        }
+      ],
+      "duration_ms": 181823,
+      "name": "Better Place",
+      "url": "https://open.spotify.com/track/2MlHGVbFRP1BUf0mP7Gm4p"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Ostatni Raz",
+        "url": "https://open.spotify.com/album/1E6gAMILB2zNkRXAbiCykZ"
+      },
+      "artists": [
+        {
+          "name": "maja janowska",
+          "url": "https://open.spotify.com/artist/7qAu2kYGjO28g0CJERiQhM"
+        }
+      ],
+      "duration_ms": 177341,
+      "name": "Ostatni Raz",
+      "url": "https://open.spotify.com/track/4N8DLJ3VXaAARk9NHlCoAV"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Venus In Gemini",
+        "url": "https://open.spotify.com/album/1iV4rCfgz9li63ERCnFurk"
+      },
+      "artists": [
+        {
+          "name": "Metrosexual",
+          "url": "https://open.spotify.com/artist/1cMwAkW75xurkmm79aLqnb"
+        }
+      ],
+      "duration_ms": 198704,
+      "name": "Hold You (Only When I Want To)",
+      "url": "https://open.spotify.com/track/59gQjV5wGuQwIvrm44Iby9"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "BOJ\u0118 SI\u0118",
         "url": "https://open.spotify.com/album/3Buzwi4LOfjQ9ziFS2M5qY"
@@ -497,23 +541,7 @@
       "url": "https://open.spotify.com/track/08aHfnN9msWri9j7H16rYe"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Ostatni Raz",
-        "url": "https://open.spotify.com/album/1E6gAMILB2zNkRXAbiCykZ"
-      },
-      "artists": [
-        {
-          "name": "maja janowska",
-          "url": "https://open.spotify.com/artist/7qAu2kYGjO28g0CJERiQhM"
-        }
-      ],
-      "duration_ms": 177341,
-      "name": "Ostatni Raz",
-      "url": "https://open.spotify.com/track/4N8DLJ3VXaAARk9NHlCoAV"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Inny",
         "url": "https://open.spotify.com/album/4NnGDciJnY0amspOhznLX3"
@@ -533,7 +561,23 @@
       "url": "https://open.spotify.com/track/13Piq3mRqhDFClyldq9WiO"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "DON JULIO",
+        "url": "https://open.spotify.com/album/6xCBm3N0O7SPkHh1gTJqgR"
+      },
+      "artists": [
+        {
+          "name": "Kuba Szmajkowsky",
+          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
+        }
+      ],
+      "duration_ms": 164776,
+      "name": "DON JULIO",
+      "url": "https://open.spotify.com/track/5540G3oL3tJVuL6zF1trC6"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "TRYSK",
         "url": "https://open.spotify.com/album/5A5b9CLivXyFVXaaP4Uv4X"
@@ -549,7 +593,7 @@
       "url": "https://open.spotify.com/track/0DIv99kVsswFdhqaLwBEJL"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Uwaga (Id\u0119 do ciebie)",
         "url": "https://open.spotify.com/album/3Bpru250I9f4Ivaiy7rwkO"
@@ -569,23 +613,7 @@
       "url": "https://open.spotify.com/track/1QGztlW0fCUuYAlt7qixKE"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Back To Your Hands",
-        "url": "https://open.spotify.com/album/4yESGVh0sy7EIIgt5HRBZi"
-      },
-      "artists": [
-        {
-          "name": "Kuba Szmajkowsky",
-          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
-        }
-      ],
-      "duration_ms": 171840,
-      "name": "Back To Your Hands",
-      "url": "https://open.spotify.com/track/1i5LtlPvzpwbYhEEpyVOLT"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Dance With The Devil",
         "url": "https://open.spotify.com/album/0ujpagBaZaBKnAnptcdHed"
@@ -601,7 +629,43 @@
       "url": "https://open.spotify.com/track/495SAEgFBafR5ecXnNGeoV"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Kr\u00f3lowe Nocy",
+        "url": "https://open.spotify.com/album/1RDUVJlRoWICpaOiLOJoM8"
+      },
+      "artists": [
+        {
+          "name": "Sylvia Baudelaire",
+          "url": "https://open.spotify.com/artist/2aAx96PFuLYY2cpRXE5buF"
+        },
+        {
+          "name": "Zgonia",
+          "url": "https://open.spotify.com/artist/5YuN4yVeTlqRa09jX4X81W"
+        }
+      ],
+      "duration_ms": 248276,
+      "name": "Kr\u00f3lowe Nocy (feat. Zgonia)",
+      "url": "https://open.spotify.com/track/3cWeSKNPjCEzU7zV2X6ejW"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Back To Your Hands",
+        "url": "https://open.spotify.com/album/4yESGVh0sy7EIIgt5HRBZi"
+      },
+      "artists": [
+        {
+          "name": "Kuba Szmajkowsky",
+          "url": "https://open.spotify.com/artist/6VMslcLSscfWZSy98JfNiQ"
+        }
+      ],
+      "duration_ms": 171840,
+      "name": "Back To Your Hands",
+      "url": "https://open.spotify.com/track/1i5LtlPvzpwbYhEEpyVOLT"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "KURDE FAJA",
         "url": "https://open.spotify.com/album/0hT4RZElYWWDHriF0LsDip"
@@ -621,23 +685,7 @@
       "url": "https://open.spotify.com/track/76jHUKFrFznUArEAUhvOrX"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Destroy Me, Today",
-        "url": "https://open.spotify.com/album/3QUSazSeQvb4HsjkqIOtQ4"
-      },
-      "artists": [
-        {
-          "name": "Marcin Maciejczak",
-          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
-        }
-      ],
-      "duration_ms": 184966,
-      "name": "Nie ton\u0119",
-      "url": "https://open.spotify.com/track/4mr8qzhUJ7PVPRJdoROaEI"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Mam co\u015b na bani",
         "url": "https://open.spotify.com/album/0eXXm03YXNFZ6qM0DqjXni"
@@ -653,23 +701,23 @@
       "url": "https://open.spotify.com/track/6OQcz9Z5GCBKyqGxKyHGra"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "nie pow\u00f3d do p\u0142aczu",
-        "url": "https://open.spotify.com/album/3JOXWqsgFd02CfFsb1yStE"
+        "name": "Destroy Me, Today",
+        "url": "https://open.spotify.com/album/3QUSazSeQvb4HsjkqIOtQ4"
       },
       "artists": [
         {
-          "name": "color blue",
-          "url": "https://open.spotify.com/artist/4xnkAP7SRXVpNik1sc9Amd"
+          "name": "Marcin Maciejczak",
+          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
         }
       ],
-      "duration_ms": 209706,
-      "name": "dotkliwie",
-      "url": "https://open.spotify.com/track/3i8HGoWPINUw33Ig9Cu8eS"
+      "duration_ms": 184966,
+      "name": "Nie ton\u0119",
+      "url": "https://open.spotify.com/track/4mr8qzhUJ7PVPRJdoROaEI"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Lady Popular",
         "url": "https://open.spotify.com/album/7fcDhdjJKUS25To6O7o871"
@@ -685,7 +733,43 @@
       "url": "https://open.spotify.com/track/2ID6W7vsOptcxlmZLzTsML"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "nie pow\u00f3d do p\u0142aczu",
+        "url": "https://open.spotify.com/album/3JOXWqsgFd02CfFsb1yStE"
+      },
+      "artists": [
+        {
+          "name": "color blue",
+          "url": "https://open.spotify.com/artist/4xnkAP7SRXVpNik1sc9Amd"
+        }
+      ],
+      "duration_ms": 209706,
+      "name": "dotkliwie",
+      "url": "https://open.spotify.com/track/3i8HGoWPINUw33Ig9Cu8eS"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Czapeczka z We\u0142ny",
+        "url": "https://open.spotify.com/album/6O100qFv17iW9d0mVOmNlu"
+      },
+      "artists": [
+        {
+          "name": "Aljas",
+          "url": "https://open.spotify.com/artist/6Vkhs9MXgzLQ88k1rMay1a"
+        },
+        {
+          "name": "Baby V",
+          "url": "https://open.spotify.com/artist/0gnNmkzfTegBSI0Y3qrTso"
+        }
+      ],
+      "duration_ms": 178615,
+      "name": "Czapeczka z We\u0142ny",
+      "url": "https://open.spotify.com/track/4Maxal4QE5G0rfC3567U1p"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Flora",
         "url": "https://open.spotify.com/album/25nHYMN19qwn9Vd6bAcMs0"
@@ -705,7 +789,7 @@
       "url": "https://open.spotify.com/track/4lfKw5cYb0TCBipYFhwLyt"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Finally",
         "url": "https://open.spotify.com/album/3V18o8IniBevJq4qByhi6I"
@@ -725,7 +809,7 @@
       "url": "https://open.spotify.com/track/364f3usZXzhxqoWitTAOAo"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "8 piosenek o mi\u0142o\u015bci",
         "url": "https://open.spotify.com/album/3ahEDNAQfFCsUZqjRYaXcG"
@@ -741,7 +825,7 @@
       "url": "https://open.spotify.com/track/3HlomvmvwMNdo1z7DCuG93"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "ci\u0119\u017cki szmal",
         "url": "https://open.spotify.com/album/5dEbAIybdNTbS0ivPaK7Jp"
@@ -761,39 +845,7 @@
       "url": "https://open.spotify.com/track/1INz9FSfzPbCUiXBt2Qa3l"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "How To Say Goodbye",
-        "url": "https://open.spotify.com/album/3F5BbrMiMrjWONS3Mi42CB"
-      },
-      "artists": [
-        {
-          "name": "Metrosexual",
-          "url": "https://open.spotify.com/artist/1cMwAkW75xurkmm79aLqnb"
-        }
-      ],
-      "duration_ms": 199811,
-      "name": "How To Say Goodbye",
-      "url": "https://open.spotify.com/track/0dmU9asldBCK3TkTjiTfQO"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Miasto wspomnie\u0144",
-        "url": "https://open.spotify.com/album/73OMxD88DJE7maW9WpK6Pk"
-      },
-      "artists": [
-        {
-          "name": "Kuba Grochmalski",
-          "url": "https://open.spotify.com/artist/3fA28l83dDIKSllVELHUpM"
-        }
-      ],
-      "duration_ms": 183111,
-      "name": "Miasto wspomnie\u0144",
-      "url": "https://open.spotify.com/track/63m8HierHWgOsL98aymlgh"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Oprawieni Idole",
         "url": "https://open.spotify.com/album/3tzpTWcA4jLEOqzUNSaZdN"
@@ -809,23 +861,23 @@
       "url": "https://open.spotify.com/track/0g05ozy4yvX3pMLSFMEctT"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Kwiaty",
-        "url": "https://open.spotify.com/album/2pMNIDatMHgxf3T5CdjiTB"
+        "name": "Miasto wspomnie\u0144",
+        "url": "https://open.spotify.com/album/73OMxD88DJE7maW9WpK6Pk"
       },
       "artists": [
         {
-          "name": "Mi\u0142osz Skierski",
-          "url": "https://open.spotify.com/artist/0aEvxy0vmxXQixOiE9qyhJ"
+          "name": "Kuba Grochmalski",
+          "url": "https://open.spotify.com/artist/3fA28l83dDIKSllVELHUpM"
         }
       ],
-      "duration_ms": 168661,
-      "name": "Kwiaty",
-      "url": "https://open.spotify.com/track/17oIHzuMJopfkzLuvSHzSR"
+      "duration_ms": 183111,
+      "name": "Miasto wspomnie\u0144",
+      "url": "https://open.spotify.com/track/63m8HierHWgOsL98aymlgh"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Czer\u0144",
         "url": "https://open.spotify.com/album/09c4Tv3ZmwsUZqPSG2sOFG"
@@ -849,7 +901,23 @@
       "url": "https://open.spotify.com/track/7vTpsYSIVBm4jZfQ1zUylm"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Pada \u015bnieg",
+        "url": "https://open.spotify.com/album/7ETeBaWuidh3vS7SW1Z3B5"
+      },
+      "artists": [
+        {
+          "name": "Kuba Kamik",
+          "url": "https://open.spotify.com/artist/4D2PCg640w5R8SGfAlO2ZR"
+        }
+      ],
+      "duration_ms": 176440,
+      "name": "Pada \u015bnieg",
+      "url": "https://open.spotify.com/track/03SK47dPb4qVlmFkxTd1Ya"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Train of Love",
         "url": "https://open.spotify.com/album/03opZZPaBxVxvipFNjDUUb"
@@ -869,7 +937,7 @@
       "url": "https://open.spotify.com/track/4Ci0gz2Q321BSRoTJDnm1I"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "zosta\u0144/wyjd\u017a",
         "url": "https://open.spotify.com/album/54HXHeIDjOU8wbcbHXudBz"
@@ -885,7 +953,7 @@
       "url": "https://open.spotify.com/track/7kf7gulETpZkOubCt7D7pA"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Chodzili\u015bmy nocami",
         "url": "https://open.spotify.com/album/1TzeQF6yFHilcxCpMiqlRu"
@@ -905,23 +973,7 @@
       "url": "https://open.spotify.com/track/69uRisdCC3xO68sokXIo6U"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "S\u0105 domy, do kt\u00f3rych nie da si\u0119 wr\u00f3ci\u0107",
-        "url": "https://open.spotify.com/album/187Rzrr6xreWkAMRLMZhWK"
-      },
-      "artists": [
-        {
-          "name": "Ganczarska",
-          "url": "https://open.spotify.com/artist/3q26cqbn7bDj4LfrDHg5xo"
-        }
-      ],
-      "duration_ms": 252655,
-      "name": "S\u0105 domy, do kt\u00f3rych nie da si\u0119 wr\u00f3ci\u0107",
-      "url": "https://open.spotify.com/track/3EVixrZa0pAGaADt0NJy5T"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "United Kingdom Of Anxiety",
         "url": "https://open.spotify.com/album/1iuoxBPvyLVjTRBFvc1IID"
@@ -937,23 +989,7 @@
       "url": "https://open.spotify.com/track/3DrzLPfYYs3QGbZ4kYueZP"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Tent (145BPM)",
-        "url": "https://open.spotify.com/album/0ZTYYldfr7bI6F2DgGghlc"
-      },
-      "artists": [
-        {
-          "name": "Stysio",
-          "url": "https://open.spotify.com/artist/4nZ1fSGL8lu414cuxphyhT"
-        }
-      ],
-      "duration_ms": 141677,
-      "name": "Tent - 145BPM",
-      "url": "https://open.spotify.com/track/5os2WyV8sSqTSJiMOM3nGl"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "origami (zagn\u0119)",
         "url": "https://open.spotify.com/album/3YJdN0DEP0XbZPoVPhKOrk"
@@ -973,7 +1009,23 @@
       "url": "https://open.spotify.com/track/3vTEkL1YUUfnSn4iR3Gqe1"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Tent (145BPM)",
+        "url": "https://open.spotify.com/album/0ZTYYldfr7bI6F2DgGghlc"
+      },
+      "artists": [
+        {
+          "name": "Stysio",
+          "url": "https://open.spotify.com/artist/4nZ1fSGL8lu414cuxphyhT"
+        }
+      ],
+      "duration_ms": 141677,
+      "name": "Tent - 145BPM",
+      "url": "https://open.spotify.com/track/5os2WyV8sSqTSJiMOM3nGl"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Dance!",
         "url": "https://open.spotify.com/album/5eRN6g3cg6FJKOHh8Ev6hi"
@@ -993,39 +1045,7 @@
       "url": "https://open.spotify.com/track/0T6N7HbshVqL42SyUydGWW"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Shyness!",
-        "url": "https://open.spotify.com/album/5zghhaw7NmCXcRcynyjkto"
-      },
-      "artists": [
-        {
-          "name": "Shyness!",
-          "url": "https://open.spotify.com/artist/4qAVYs7aD1BMBRPn9dAKym"
-        }
-      ],
-      "duration_ms": 210581,
-      "name": "Stalker",
-      "url": "https://open.spotify.com/track/4WfWLe6Cue04oXW7okQhgw"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Explozja",
-        "url": "https://open.spotify.com/album/54QrKE2qeUoQEpqZVRPzKv"
-      },
-      "artists": [
-        {
-          "name": "IKARVS",
-          "url": "https://open.spotify.com/artist/2nIhOTkDDboRX6RsNMg8wg"
-        }
-      ],
-      "duration_ms": 177777,
-      "name": "Explozja",
-      "url": "https://open.spotify.com/track/19jrg0zOmmSJcLUARHqF6x"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Czerwone ledy",
         "url": "https://open.spotify.com/album/44uLZXwWxJ14wqJe6o8OD7"
@@ -1041,7 +1061,39 @@
       "url": "https://open.spotify.com/track/6aKBfZoYih0qCrcU7xEJ57"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Shyness!",
+        "url": "https://open.spotify.com/album/5zghhaw7NmCXcRcynyjkto"
+      },
+      "artists": [
+        {
+          "name": "Shyness!",
+          "url": "https://open.spotify.com/artist/4qAVYs7aD1BMBRPn9dAKym"
+        }
+      ],
+      "duration_ms": 210581,
+      "name": "Stalker",
+      "url": "https://open.spotify.com/track/4WfWLe6Cue04oXW7okQhgw"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Explozja",
+        "url": "https://open.spotify.com/album/54QrKE2qeUoQEpqZVRPzKv"
+      },
+      "artists": [
+        {
+          "name": "IKARVS",
+          "url": "https://open.spotify.com/artist/2nIhOTkDDboRX6RsNMg8wg"
+        }
+      ],
+      "duration_ms": 177777,
+      "name": "Explozja",
+      "url": "https://open.spotify.com/track/19jrg0zOmmSJcLUARHqF6x"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "DENS MA SENS",
         "url": "https://open.spotify.com/album/4SpP4bS2qd8HnozpPonNGC"
@@ -1057,7 +1109,7 @@
       "url": "https://open.spotify.com/track/1E93HVgzjDuJYuzAMQuUoQ"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "szczerze, mega mocne",
         "url": "https://open.spotify.com/album/1R2RIFqYopV7N0L6QlKARu"
@@ -1077,7 +1129,7 @@
       "url": "https://open.spotify.com/track/11kYDoSAlArh9NwUqYkH2v"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Odyssey",
         "url": "https://open.spotify.com/album/0tGlLrFgTKh7foE3Zp9dVI"
@@ -1097,7 +1149,7 @@
       "url": "https://open.spotify.com/track/25YnWoOmRGDR2ozZtkTjJ2"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "LA LA LAND",
         "url": "https://open.spotify.com/album/5D2XdawNntHAOkK8VFnJfQ"
@@ -1113,7 +1165,7 @@
       "url": "https://open.spotify.com/track/4OX9vHNy02Gl84Z883WdZ7"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "bluszcz",
         "url": "https://open.spotify.com/album/5PZVZel52lYMuQPxqIinSd"
@@ -1129,7 +1181,7 @@
       "url": "https://open.spotify.com/track/2UDTN3M3bqsqSNlxkT0ju5"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "maybe someday",
         "url": "https://open.spotify.com/album/1k4kqCQl0RAM8gMxpRDC7S"
@@ -1145,7 +1197,23 @@
       "url": "https://open.spotify.com/track/54J49JuwN6GkJAm6K18Vjz"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "bulletproof",
+        "url": "https://open.spotify.com/album/5AnzlgR3wzsG7Yn4REMS5m"
+      },
+      "artists": [
+        {
+          "name": "Nosgov",
+          "url": "https://open.spotify.com/artist/6FK0azeTwe5RwhUAkpkhnh"
+        }
+      ],
+      "duration_ms": 146181,
+      "name": "bulletproof",
+      "url": "https://open.spotify.com/track/4DRVf1eh2KhaxdfiQFk5NG"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Take The Night",
         "url": "https://open.spotify.com/album/1ewRl9OLDGpL3aWXb1BpRy"
@@ -1165,39 +1233,7 @@
       "url": "https://open.spotify.com/track/10qSdXFFxy6KPw2YYb3PBJ"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "sweet",
-        "url": "https://open.spotify.com/album/0qa3J0y5uJA60fMpsusIFB"
-      },
-      "artists": [
-        {
-          "name": "god.wifi",
-          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
-        }
-      ],
-      "duration_ms": 131226,
-      "name": "sweet",
-      "url": "https://open.spotify.com/track/5qhjxWM1KUzliZapFw3JQM"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "bulletproof",
-        "url": "https://open.spotify.com/album/5AnzlgR3wzsG7Yn4REMS5m"
-      },
-      "artists": [
-        {
-          "name": "Nosgov",
-          "url": "https://open.spotify.com/artist/6FK0azeTwe5RwhUAkpkhnh"
-        }
-      ],
-      "duration_ms": 146181,
-      "name": "bulletproof",
-      "url": "https://open.spotify.com/track/4DRVf1eh2KhaxdfiQFk5NG"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Vogule Poland",
         "url": "https://open.spotify.com/album/2Usg5a4KfUfcghVFNgtb11"
@@ -1213,7 +1249,7 @@
       "url": "https://open.spotify.com/track/4Bnl28oCgwo9ewBgQeA4Kv"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Tokio",
         "url": "https://open.spotify.com/album/4WptZEWjg7e4fzWXSv2M6g"
@@ -1229,7 +1265,7 @@
       "url": "https://open.spotify.com/track/0ucQtQ5vAKFhYc2jw7Y2dp"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "R\u00f3\u017ca",
         "url": "https://open.spotify.com/album/1DIiPl34Fbae4bvcrQ8RMr"
@@ -1253,7 +1289,7 @@
       "url": "https://open.spotify.com/track/6eMb3cPoLTEfa7u8w4TSrE"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "The Moon",
         "url": "https://open.spotify.com/album/1zagFHQjBkeYbAQBTfcbsU"
@@ -1273,7 +1309,7 @@
       "url": "https://open.spotify.com/track/0OE1ohr4hpGd7icsVJ8W8g"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "obudz\u0119 si\u0119",
         "url": "https://open.spotify.com/album/1uNHGwRDHRgGRRmksWrI0P"
@@ -1289,7 +1325,7 @@
       "url": "https://open.spotify.com/track/4I7UxH2Ad8XIZvbb0NQVKv"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Pani Baudelaire",
         "url": "https://open.spotify.com/album/4DrgyKUeUcho4KbposE5V6"
@@ -1305,7 +1341,7 @@
       "url": "https://open.spotify.com/track/7csGhaDyjxYEnyP2tgRqf8"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "nocami, do \u015bwitu",
         "url": "https://open.spotify.com/album/1xdIsORRS3nfikdVFb42i8"
@@ -1329,7 +1365,7 @@
       "url": "https://open.spotify.com/track/62w0zy7AVdRHvgOZJM0C1K"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Occultica",
         "url": "https://open.spotify.com/album/5OVBDlyWOI2PKFo4baSFbi"
@@ -1349,91 +1385,7 @@
       "url": "https://open.spotify.com/track/3HCSFXzgoXVNqeajP9YJmp"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "warszawa",
-        "url": "https://open.spotify.com/album/6gndWfVMLLYiDhs5ySjHyV"
-      },
-      "artists": [
-        {
-          "name": "god.wifi",
-          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
-        }
-      ],
-      "duration_ms": 152275,
-      "name": "warszawa",
-      "url": "https://open.spotify.com/track/6yau709RM3ze1xkkxi31Or"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Red Flag",
-        "url": "https://open.spotify.com/album/5ogmBRaKh9KkVRZycRnP1u"
-      },
-      "artists": [
-        {
-          "name": "Kamil Kempi\u0144ski",
-          "url": "https://open.spotify.com/artist/4GUR4UKtbNQiAV2h5qV2df"
-        }
-      ],
-      "duration_ms": 168224,
-      "name": "Red Flag",
-      "url": "https://open.spotify.com/track/7CaxmQCb4APvMLQaVJhCTR"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "dlaczego w tym mie\u015bcie NIKT nie umar\u0142 z mi\u0142o\u015bci?",
-        "url": "https://open.spotify.com/album/5UIIUdZhqvd8maBB8zSfF0"
-      },
-      "artists": [
-        {
-          "name": "Kamil Hasselhoff",
-          "url": "https://open.spotify.com/artist/1XHvLGFiaNYB5zU9QSVYm9"
-        }
-      ],
-      "duration_ms": 164404,
-      "name": "dlaczego w tym mie\u015bcie NIKT nie umar\u0142 z mi\u0142o\u015bci?",
-      "url": "https://open.spotify.com/track/7GNHldDKTddtGLNJSyGmu1"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Different",
-        "url": "https://open.spotify.com/album/08UhSt1OaxZEv9V23g5GsD"
-      },
-      "artists": [
-        {
-          "name": "Metrosexual",
-          "url": "https://open.spotify.com/artist/1cMwAkW75xurkmm79aLqnb"
-        }
-      ],
-      "duration_ms": 154253,
-      "name": "Different",
-      "url": "https://open.spotify.com/track/1mIcjUXRuiRQ7zOzVDMmlb"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Aljas Bar",
-        "url": "https://open.spotify.com/album/5kPH43CQ0nWDRyTZnegKHM"
-      },
-      "artists": [
-        {
-          "name": "Aljas",
-          "url": "https://open.spotify.com/artist/6Vkhs9MXgzLQ88k1rMay1a"
-        },
-        {
-          "name": "Groovy Jerry",
-          "url": "https://open.spotify.com/artist/5izZJYxrN38CSxgyYDvcEl"
-        }
-      ],
-      "duration_ms": 158644,
-      "name": "Aljas Bar",
-      "url": "https://open.spotify.com/track/6TDCY47tIdzAWBQ6vA06eY"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "usa",
         "url": "https://open.spotify.com/album/5936AQNkhWX56AIuejoKQp"
@@ -1453,10 +1405,10 @@
       "url": "https://open.spotify.com/track/5funIcHMQlkEU1U0IygYjN"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Sabota\u017cysta",
-        "url": "https://open.spotify.com/album/4VbtUJcMmWyCZgZ9jy9V6G"
+        "name": "Red Flag",
+        "url": "https://open.spotify.com/album/5ogmBRaKh9KkVRZycRnP1u"
       },
       "artists": [
         {
@@ -1464,28 +1416,28 @@
           "url": "https://open.spotify.com/artist/4GUR4UKtbNQiAV2h5qV2df"
         }
       ],
-      "duration_ms": 204000,
-      "name": "Sabota\u017cysta",
-      "url": "https://open.spotify.com/track/7GT16KwtIp4MZiZLCcg7sC"
+      "duration_ms": 168224,
+      "name": "Red Flag",
+      "url": "https://open.spotify.com/track/7CaxmQCb4APvMLQaVJhCTR"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Wracam",
-        "url": "https://open.spotify.com/album/7vBSmec8G7ST9ble2orZEB"
+        "name": "dlaczego w tym mie\u015bcie NIKT nie umar\u0142 z mi\u0142o\u015bci?",
+        "url": "https://open.spotify.com/album/5UIIUdZhqvd8maBB8zSfF0"
       },
       "artists": [
         {
-          "name": "Stysio",
-          "url": "https://open.spotify.com/artist/4nZ1fSGL8lu414cuxphyhT"
+          "name": "Kamil Hasselhoff",
+          "url": "https://open.spotify.com/artist/1XHvLGFiaNYB5zU9QSVYm9"
         }
       ],
-      "duration_ms": 168387,
-      "name": "Wracam",
-      "url": "https://open.spotify.com/track/7rCkGuPH5dbEx2seHeFE2N"
+      "duration_ms": 164404,
+      "name": "dlaczego w tym mie\u015bcie NIKT nie umar\u0142 z mi\u0142o\u015bci?",
+      "url": "https://open.spotify.com/track/7GNHldDKTddtGLNJSyGmu1"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Drawing a line (Kayax Talent Hunt)",
         "url": "https://open.spotify.com/album/3SqStLTIRhlus77GWfGCxd"
@@ -1501,7 +1453,91 @@
       "url": "https://open.spotify.com/track/1U5foAHovYGQqOjiQSrdrQ"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Aljas Bar",
+        "url": "https://open.spotify.com/album/5kPH43CQ0nWDRyTZnegKHM"
+      },
+      "artists": [
+        {
+          "name": "Aljas",
+          "url": "https://open.spotify.com/artist/6Vkhs9MXgzLQ88k1rMay1a"
+        },
+        {
+          "name": "Groovy Jerry",
+          "url": "https://open.spotify.com/artist/5izZJYxrN38CSxgyYDvcEl"
+        }
+      ],
+      "duration_ms": 158644,
+      "name": "Aljas Bar",
+      "url": "https://open.spotify.com/track/6TDCY47tIdzAWBQ6vA06eY"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "warszawa",
+        "url": "https://open.spotify.com/album/6gndWfVMLLYiDhs5ySjHyV"
+      },
+      "artists": [
+        {
+          "name": "god.wifi",
+          "url": "https://open.spotify.com/artist/6iz52ADwFl483ghAI7NuS1"
+        }
+      ],
+      "duration_ms": 152275,
+      "name": "warszawa",
+      "url": "https://open.spotify.com/track/6yau709RM3ze1xkkxi31Or"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Wracam",
+        "url": "https://open.spotify.com/album/7vBSmec8G7ST9ble2orZEB"
+      },
+      "artists": [
+        {
+          "name": "Stysio",
+          "url": "https://open.spotify.com/artist/4nZ1fSGL8lu414cuxphyhT"
+        }
+      ],
+      "duration_ms": 168387,
+      "name": "Wracam",
+      "url": "https://open.spotify.com/track/7rCkGuPH5dbEx2seHeFE2N"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Different",
+        "url": "https://open.spotify.com/album/08UhSt1OaxZEv9V23g5GsD"
+      },
+      "artists": [
+        {
+          "name": "Metrosexual",
+          "url": "https://open.spotify.com/artist/1cMwAkW75xurkmm79aLqnb"
+        }
+      ],
+      "duration_ms": 154253,
+      "name": "Different",
+      "url": "https://open.spotify.com/track/1mIcjUXRuiRQ7zOzVDMmlb"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
+      "album": {
+        "name": "Sabota\u017cysta",
+        "url": "https://open.spotify.com/album/4VbtUJcMmWyCZgZ9jy9V6G"
+      },
+      "artists": [
+        {
+          "name": "Kamil Kempi\u0144ski",
+          "url": "https://open.spotify.com/artist/4GUR4UKtbNQiAV2h5qV2df"
+        }
+      ],
+      "duration_ms": 204000,
+      "name": "Sabota\u017cysta",
+      "url": "https://open.spotify.com/track/7GT16KwtIp4MZiZLCcg7sC"
+    },
+    {
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "DRAG!",
         "url": "https://open.spotify.com/album/51LcBrPFFnEZ3nzZutsko8"
@@ -1521,7 +1557,7 @@
       "url": "https://open.spotify.com/track/3Vy4FBh39ntgHOlpEEmPNE"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Krasnoludki",
         "url": "https://open.spotify.com/album/2vzB4Y4Dopi4gHAbKxSfE3"
@@ -1545,7 +1581,7 @@
       "url": "https://open.spotify.com/track/2zkrbub73Y4oGFwrgrBg6r"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Deadfall",
         "url": "https://open.spotify.com/album/4ZKXU8IhV2iq3qUzmMRALn"
@@ -1561,7 +1597,7 @@
       "url": "https://open.spotify.com/track/3JCRS3QDBI69OXYF5UAL7W"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "I_N_T_E_R_V_A_L_S",
         "url": "https://open.spotify.com/album/1lWe1UoaNbUi3074ATSOOk"
@@ -1581,7 +1617,7 @@
       "url": "https://open.spotify.com/track/699PNgLiQWfmcaFSO3dhFB"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Poczt\u00f3wka z wakacji",
         "url": "https://open.spotify.com/album/1aGcXa2O61ytcoceh7xOu6"
@@ -1597,7 +1633,7 @@
       "url": "https://open.spotify.com/track/6SeSb3T7vLDxCueDJOTHQA"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Rodeo",
         "url": "https://open.spotify.com/album/0e71KflqBG790HkG7j5DgL"
@@ -1613,7 +1649,7 @@
       "url": "https://open.spotify.com/track/7757YVXBXfK8wF82Lkfc92"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "rom-com",
         "url": "https://open.spotify.com/album/5dXJyDYM8eXKRkAZYerKf8"
@@ -1633,7 +1669,7 @@
       "url": "https://open.spotify.com/track/0yRWI0NaGJKuRfFvQPXW1n"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "glorious",
         "url": "https://open.spotify.com/album/0ZpLYh6IYYig3Dc7jKTFv3"
@@ -1649,7 +1685,7 @@
       "url": "https://open.spotify.com/track/4JCdgMHGrBFcEhRm3Knch2"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Nice from Poland (DJ BLIK remix)",
         "url": "https://open.spotify.com/album/0Z2QjI0qvAwHOVbH2W7LIL"
@@ -1669,23 +1705,7 @@
       "url": "https://open.spotify.com/track/49NWBgKq5JxteqNIQ6IVhu"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "IV!II",
-        "url": "https://open.spotify.com/album/7BELcwwQV0zG1PakfT5sA4"
-      },
-      "artists": [
-        {
-          "name": "Baasch",
-          "url": "https://open.spotify.com/artist/063D0MKbIbbBjKgtYRGBga"
-        }
-      ],
-      "duration_ms": 194418,
-      "name": "Mosty",
-      "url": "https://open.spotify.com/track/4JRrVtPC12gjpkj6IirObO"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Greatest Hits: Side A+B",
         "url": "https://open.spotify.com/album/4Ljb1dccvl4r71qM0JzCze"
@@ -1701,7 +1721,7 @@
       "url": "https://open.spotify.com/track/6sBGJxNbGz52xKnLj1uELI"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
         "name": "Redflag",
         "url": "https://open.spotify.com/album/0XflPg1Qa2UR9dWV3wZg2s"
@@ -1717,40 +1737,20 @@
       "url": "https://open.spotify.com/track/6R8q1aKY1brD36ZUiIhraf"
     },
     {
-      "added_at": "2026-11-20 00:00:41",
+      "added_at": "2026-12-07 23:00:32",
       "album": {
-        "name": "Nie chc\u0119 tu wraca\u0107 ju\u017c",
-        "url": "https://open.spotify.com/album/2gUbKgJjAhfDkV5WGNHQCd"
+        "name": "IV!II",
+        "url": "https://open.spotify.com/album/7BELcwwQV0zG1PakfT5sA4"
       },
       "artists": [
         {
-          "name": "MAS",
-          "url": "https://open.spotify.com/artist/7nMyiwlK2JwXR9FXBrOiuH"
-        },
-        {
-          "name": "Bart Ga\u0142\u0105zka",
-          "url": "https://open.spotify.com/artist/1Uem85RHws6LkjjfsX285A"
+          "name": "Baasch",
+          "url": "https://open.spotify.com/artist/063D0MKbIbbBjKgtYRGBga"
         }
       ],
-      "duration_ms": 250259,
-      "name": "Nie chc\u0119 tu wraca\u0107 ju\u017c",
-      "url": "https://open.spotify.com/track/4VXuZpGJlLgh9UCqQtBbGU"
-    },
-    {
-      "added_at": "2026-11-20 00:00:41",
-      "album": {
-        "name": "Born Like That",
-        "url": "https://open.spotify.com/album/722UKDfrfO8MTByuk9I2oE"
-      },
-      "artists": [
-        {
-          "name": "Stysio",
-          "url": "https://open.spotify.com/artist/4nZ1fSGL8lu414cuxphyhT"
-        }
-      ],
-      "duration_ms": 153226,
-      "name": "MVP",
-      "url": "https://open.spotify.com/track/48Ar2VGFtVUglcn8UFkVM3"
+      "duration_ms": 194418,
+      "name": "Mosty",
+      "url": "https://open.spotify.com/track/4JRrVtPC12gjpkj6IirObO"
     }
   ],
   "unique_name": "GLOW Polska",

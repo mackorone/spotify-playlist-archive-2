@@ -4,7 +4,7 @@
 
 > Beautiful instrumental music to keep you in the flow as you code or study\. An ideal playlist for programming during stressful times \-\-\- \| program \| programmer \| software \| software engineer \| computer science \| concentrate \| concentration \| focusing \|
 
-2,059 songs - 1 day 17 hr 27 min
+2,062 songs - 1 day 17 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -298,6 +298,7 @@
 | [Breathing Deeply In The Still Night](https://open.spotify.com/track/5gi0Fb5a0hylUkVgWaLiZR) | [July Sunrise](https://open.spotify.com/artist/2i0yWCXBGhBWuT0qnM3tmE) | [Orange Glow](https://open.spotify.com/album/1UZ3SSDvDCCQQKUxZjIzLk) | 1:01 | 2022-02-24 |  |
 | [Breathing Soft](https://open.spotify.com/track/2AXdJhlY2FwXch7VNTZhSX) | [Eternal Spring](https://open.spotify.com/artist/6yDo1kCCuaAyfUy37qTiih) | [March Melodies](https://open.spotify.com/album/4Y3sVkBaAO4UnND54Ta9R4) | 1:02 | 2022-08-25 | 2024-01-30 |
 | [Breathing Softly](https://open.spotify.com/track/1b1ybBdqhSZINz8ieWFZBg) | [Wandering River](https://open.spotify.com/artist/68MLCS299SINsPPPTnMZRK) | [Modern Piano Lullabies](https://open.spotify.com/album/66iwgells6KAwWRuCmUS1M) | 1:03 | 2022-08-25 | 2024-01-30 |
+| [Breathless](https://open.spotify.com/track/3uWfJh2T4lxcQdSNAO6FKo) | [Sunset Harmony](https://open.spotify.com/artist/6RYTVoYZSRtXlupVCm0uQf) | [Morning Strings](https://open.spotify.com/album/0eOVUZIXsnJhGzBACPzqgl) | 1:00 | 2026-12-08 |  |
 | [Brief Shadows](https://open.spotify.com/track/1dj0xydfQ9N73UVWLypRDk) | [Slow Rising Hope](https://open.spotify.com/artist/6PG2xcOoZhLtbLAINQdys6) | [Distant Lands](https://open.spotify.com/album/0AoKBXSnhjaWSlg07h6RBC) | 1:02 | 2022-08-25 | 2024-01-30 |
 | [Bright Day](https://open.spotify.com/track/1gBgDFqJMhJ0vjkeUqgIFZ) | [Harp Flow](https://open.spotify.com/artist/1dTMXyW6jjoTvvf7ktsuGH) | [Bright Day](https://open.spotify.com/album/5RXR3JLozwBoIIlfuRg98M) | 1:00 | 2025-09-16 |  |
 | [Bright Days Ahead](https://open.spotify.com/track/1cP9izXEJhwRXb9twUkRhm) | [Open Blue Sky](https://open.spotify.com/artist/0G1U8wfQEhTYRtBPel0hlC) | [Cello Reflections, Vol\. 2](https://open.spotify.com/album/48wfrUhD16y2U8Lz6HuKRC) | 2:02 | 2022-01-12 | 2024-01-30 |
@@ -1283,6 +1284,7 @@
 | [Orange Sky](https://open.spotify.com/track/6cFYu8OV5uYxGPXJrQfXSz) | [Harmony Night](https://open.spotify.com/artist/6K8fbHqOwXN8ceY71ipjdY) | [Reflections](https://open.spotify.com/album/5Eh7lUr6T3rJo5C8naqOC2) | 1:29 | 2024-01-29 |  |
 | [Orbit](https://open.spotify.com/track/1AnilCL3bN7JOFIz3MunLO) | [Melody Lake](https://open.spotify.com/artist/1we36odvLMnv4ESemMwWs7) | [Stillness](https://open.spotify.com/album/7eegP3dh7y7zGSuvwCOTFv) | 1:36 | 2024-01-29 |  |
 | [Orbits](https://open.spotify.com/track/4UPSXoWxzNlMTjW0CeuyEO) | [Slow Rising Hope](https://open.spotify.com/artist/6PG2xcOoZhLtbLAINQdys6) | [Ambient Strings](https://open.spotify.com/album/4V4CPYWrLhhCCkAbX6B2sy) | 1:18 | 2024-01-29 |  |
+| [Orchard](https://open.spotify.com/track/5MnThdFOtKGmOyUsmWmYK1) | [Sunset Harmony](https://open.spotify.com/artist/6RYTVoYZSRtXlupVCm0uQf) | [Morning Strings](https://open.spotify.com/album/0eOVUZIXsnJhGzBACPzqgl) | 1:00 | 2026-12-08 |  |
 | [Orchid \- Cello Version](https://open.spotify.com/track/5njFYa2sohSXDuK7dXkPd7) | [Nature Dreams](https://open.spotify.com/artist/0BYEFNk0UBR0cuNK8d9hjo) | [Orchid](https://open.spotify.com/album/7yqO43itCMOdFXvVSylRnK) | 1:00 | 2024-02-09 | 2024-02-13 |
 | [Orchid \- Strings Version](https://open.spotify.com/track/2Pr8fN97qhOzrYNPimKQa9) | [Nature Dreams](https://open.spotify.com/artist/0BYEFNk0UBR0cuNK8d9hjo) | [Orchid \(Strings Version\)](https://open.spotify.com/album/65UEhQsbl7BHqywYNm35XK) | 1:00 | 2024-02-09 | 2024-02-13 |
 | [Orlando's Bloom](https://open.spotify.com/track/2tf0u3pAmrKiJdjiDAtiDm) | [Rich Batsford](https://open.spotify.com/artist/62YkNnSYBl9pu7CWcTsQOC) | [Orlando's Bloom](https://open.spotify.com/album/2j28BID7Ma6pZo5Wpjg5qw) | 2:25 | 2022-01-12 | 2023-04-09 |
@@ -1511,6 +1513,7 @@
 | [Sacred Time](https://open.spotify.com/track/4dhVFXNmyvPXkGhoRDL4Iy) | [July Sunrise](https://open.spotify.com/artist/2i0yWCXBGhBWuT0qnM3tmE) | [Sacred Time](https://open.spotify.com/album/4IKyYvyGAyLYICQbzRaT5Z) | 1:00 | 2024-02-26 |  |
 | [Sadness Appears \- Piano Version](https://open.spotify.com/track/7cMtHtIQpuFRfQUSwWxobH) | [Willow Valley](https://open.spotify.com/artist/28WCFFMetDFIT9o2Xluc31) | [Sadness Appears](https://open.spotify.com/album/35N17nElBBi47YLVmI2cOX) | 1:27 | 2022-01-12 | 2024-01-30 |
 | [Sadness Fades \- Strings Version](https://open.spotify.com/track/6MWSwycr4UsmicwGFRrbxr) | [Harmony Night](https://open.spotify.com/artist/6K8fbHqOwXN8ceY71ipjdY) | [Violin Melancholy Reimagined](https://open.spotify.com/album/3JJWoY7WZ4gw28vsf3ZhHZ) | 1:11 | 2024-02-09 | 2024-02-13 |
+| [Saffron](https://open.spotify.com/track/1zRyYAQ3R4Aqy1Mo2TiUok) | [Sunset Harmony](https://open.spotify.com/artist/6RYTVoYZSRtXlupVCm0uQf) | [Morning Strings](https://open.spotify.com/album/0eOVUZIXsnJhGzBACPzqgl) | 1:00 | 2026-12-08 |  |
 | [Salvador](https://open.spotify.com/track/0k1PA8kqHD51C49Owjcx5S) | [Amity Fall](https://open.spotify.com/artist/6cGxRgjUNOdLJ1dJby1GmS) | [Bagatelles](https://open.spotify.com/album/5NtMEqU7lDZX8d7ODiP4LE) | 2:20 | 2022-01-12 | 2023-09-30 |
 | [Saman](https://open.spotify.com/track/2ljwAMOpgxhX0961LmvIm7) | [Open Blue Sky](https://open.spotify.com/artist/0G1U8wfQEhTYRtBPel0hlC) | [Saman](https://open.spotify.com/album/5TaS5BXeovddAbmeNOcVoG) | 2:15 | 2022-01-12 | 2023-04-09 |
 | [Sand](https://open.spotify.com/track/3PKPZWGXdjCAnzN59OGaNK) | [Eternal Spring](https://open.spotify.com/artist/6yDo1kCCuaAyfUy37qTiih) | [Sand](https://open.spotify.com/album/63xOTmw7JRt6g139rismm1) | 1:01 | 2024-02-09 | 2024-02-13 |

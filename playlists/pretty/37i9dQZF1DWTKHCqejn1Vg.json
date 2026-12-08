@@ -1,6 +1,6 @@
 {
   "description": "\uc0ac\ub791\uc774 \ub354\uc6b1 \ub728\uac81\uac8c \uc11e\uc77c \ub54c.",
-  "num_followers": 34775,
+  "num_followers": 34769,
   "original_name": "\uc139\uc2dc & \ub85c\ub9e8\ud2f1 (K-Sexy & Romantic Songs)",
   "owner": {
     "name": "Spotify",
@@ -267,6 +267,22 @@
     {
       "added_at": "2026-09-03 07:18:48",
       "album": {
+        "name": "Perfume - The 1st Mini Album",
+        "url": "https://open.spotify.com/album/3sVBVr420an61GAwib9AYk"
+      },
+      "artists": [
+        {
+          "name": "NCT DOJAEJUNG",
+          "url": "https://open.spotify.com/artist/0W0w607z3JEA1vXLz9FVGw"
+        }
+      ],
+      "duration_ms": 180933,
+      "name": "Kiss",
+      "url": "https://open.spotify.com/track/6iirdwpyu2Ohg3iVdu4vXl"
+    },
+    {
+      "added_at": "2026-09-03 07:18:48",
+      "album": {
         "name": "METAMORPHOSIS",
         "url": "https://open.spotify.com/album/7L1vFE7gqED2lVNZaCPgW4"
       },
@@ -283,22 +299,6 @@
       "duration_ms": 186000,
       "name": "GIRLFRIEND (feat. CAMO)",
       "url": "https://open.spotify.com/track/1NxxbNWPEONvoKNZAac0DO"
-    },
-    {
-      "added_at": "2026-09-03 07:18:48",
-      "album": {
-        "name": "Perfume - The 1st Mini Album",
-        "url": "https://open.spotify.com/album/3sVBVr420an61GAwib9AYk"
-      },
-      "artists": [
-        {
-          "name": "NCT DOJAEJUNG",
-          "url": "https://open.spotify.com/artist/0W0w607z3JEA1vXLz9FVGw"
-        }
-      ],
-      "duration_ms": 180933,
-      "name": "Kiss",
-      "url": "https://open.spotify.com/track/6iirdwpyu2Ohg3iVdu4vXl"
     },
     {
       "added_at": "2026-09-03 07:18:48",
@@ -783,22 +783,6 @@
     {
       "added_at": "2026-09-03 07:18:48",
       "album": {
-        "name": "DRIVE ME",
-        "url": "https://open.spotify.com/album/4k2mX9YvrPdMy8Cgur16Cl"
-      },
-      "artists": [
-        {
-          "name": "Da Yeon Baek",
-          "url": "https://open.spotify.com/artist/7f6sYlRGB312kc3MLCXm5l"
-        }
-      ],
-      "duration_ms": 238626,
-      "name": "DRIVE ME",
-      "url": "https://open.spotify.com/track/1oTO8USKys3ODc1sCyn0xA"
-    },
-    {
-      "added_at": "2026-09-03 07:18:48",
-      "album": {
         "name": "EVE: ROMANCE",
         "url": "https://open.spotify.com/album/4OrisjS1FiGCNucXdwtd3Y"
       },
@@ -811,6 +795,22 @@
       "duration_ms": 183369,
       "name": "Meat",
       "url": "https://open.spotify.com/track/0Kl6xCOt69FaQfhVYJ9f7A"
+    },
+    {
+      "added_at": "2026-09-03 07:18:48",
+      "album": {
+        "name": "DRIVE ME",
+        "url": "https://open.spotify.com/album/4k2mX9YvrPdMy8Cgur16Cl"
+      },
+      "artists": [
+        {
+          "name": "Da Yeon Baek",
+          "url": "https://open.spotify.com/artist/7f6sYlRGB312kc3MLCXm5l"
+        }
+      ],
+      "duration_ms": 238626,
+      "name": "DRIVE ME",
+      "url": "https://open.spotify.com/track/1oTO8USKys3ODc1sCyn0xA"
     },
     {
       "added_at": "2026-09-03 07:18:48",
@@ -947,22 +947,6 @@
     {
       "added_at": "2026-09-03 07:18:48",
       "album": {
-        "name": "There And Back Again",
-        "url": "https://open.spotify.com/album/643X6WW2ijEwMLaNjp1dk1"
-      },
-      "artists": [
-        {
-          "name": "Eric Nam",
-          "url": "https://open.spotify.com/artist/2FLqlgckDKdmpBrvLAT5BM"
-        }
-      ],
-      "duration_ms": 196986,
-      "name": "Wildfire",
-      "url": "https://open.spotify.com/track/3vsfL1GdEMvoUs59KERxPx"
-    },
-    {
-      "added_at": "2026-09-03 07:18:48",
-      "album": {
         "name": "LOG",
         "url": "https://open.spotify.com/album/43gRZhkhNa92R9NHvTIPgo"
       },
@@ -975,6 +959,22 @@
       "duration_ms": 277928,
       "name": "Love Kills",
       "url": "https://open.spotify.com/track/4kuzXJLEHWn412PoIMeVuP"
+    },
+    {
+      "added_at": "2026-09-03 07:18:48",
+      "album": {
+        "name": "There And Back Again",
+        "url": "https://open.spotify.com/album/643X6WW2ijEwMLaNjp1dk1"
+      },
+      "artists": [
+        {
+          "name": "Eric Nam",
+          "url": "https://open.spotify.com/artist/2FLqlgckDKdmpBrvLAT5BM"
+        }
+      ],
+      "duration_ms": 196986,
+      "name": "Wildfire",
+      "url": "https://open.spotify.com/track/3vsfL1GdEMvoUs59KERxPx"
     },
     {
       "added_at": "2026-09-03 07:18:48",

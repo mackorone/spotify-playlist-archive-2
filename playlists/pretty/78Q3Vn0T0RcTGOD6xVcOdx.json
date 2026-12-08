@@ -1,12 +1,12 @@
 {
   "description": "Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.",
-  "num_followers": 555,
+  "num_followers": 557,
   "original_name": "Top Hits 2026 \ud83d\udd25 Best Songs Right Now, Chart Hits, Pop & R&B Hits",
   "owner": {
     "name": "Nuvora",
     "url": "https://open.spotify.com/user/11141650175"
   },
-  "snapshot_id": "AAADDmI/U3CFAcDNkt33ktsdyUQVxJK7",
+  "snapshot_id": "AAADEqpqSaig3m9BwRF1CxIJeZwZOhVA",
   "tracks": [
     {
       "added_at": "2026-10-07 15:07:55",
@@ -2815,6 +2815,70 @@
       "duration_ms": 237975,
       "name": "Fuck Your Love",
       "url": "https://open.spotify.com/track/2NXOaxLcpHKn6WWPv0PUW7"
+    },
+    {
+      "added_at": "2026-12-07 23:05:19",
+      "album": {
+        "name": "Leila Africana",
+        "url": "https://open.spotify.com/album/3JPZD41eB8ZQ45ovFoYFBA"
+      },
+      "artists": [
+        {
+          "name": "Alatusk Ionik",
+          "url": "https://open.spotify.com/artist/7MVbz2o4fjqMcPD3itGhPv"
+        }
+      ],
+      "duration_ms": 121469,
+      "name": "Leila Africana",
+      "url": "https://open.spotify.com/track/2ISFC8wgnQlBZi7EUtDtkx"
+    },
+    {
+      "added_at": "2026-12-07 23:05:33",
+      "album": {
+        "name": "Fairy Tale Tonight",
+        "url": "https://open.spotify.com/album/30wBMiaBJYPlWxElrPSSS8"
+      },
+      "artists": [
+        {
+          "name": "'rdejax daqwstone",
+          "url": "https://open.spotify.com/artist/1m4SnXYo8lV77l2GDY5rUF"
+        }
+      ],
+      "duration_ms": 153077,
+      "name": "Fairy Tale Tonight",
+      "url": "https://open.spotify.com/track/74j9yebOTcp6mhPC6eVMPH"
+    },
+    {
+      "added_at": "2026-12-07 23:05:46",
+      "album": {
+        "name": "Eyes on Me",
+        "url": "https://open.spotify.com/album/315ESeMykvtrd9Et0WzxLx"
+      },
+      "artists": [
+        {
+          "name": "Sydney Millevoi",
+          "url": "https://open.spotify.com/artist/7i1n4od9gfL75dN0Qvrlbq"
+        }
+      ],
+      "duration_ms": 232569,
+      "name": "Tongue Tied",
+      "url": "https://open.spotify.com/track/7hTRYTXdR4twrGXkw1nyQV"
+    },
+    {
+      "added_at": "2026-12-08 03:03:25",
+      "album": {
+        "name": "I Believe",
+        "url": "https://open.spotify.com/album/3WA2jDbtjoeXXJ6ZyUSAfX"
+      },
+      "artists": [
+        {
+          "name": "Jay-Day",
+          "url": "https://open.spotify.com/artist/4W8p0jAvJym8UQyRZzUMhR"
+        }
+      ],
+      "duration_ms": 205035,
+      "name": "I Believe",
+      "url": "https://open.spotify.com/track/3zRBaK1uqkpyFZFRAWJZpW"
     }
   ],
   "unique_name": "Top Hits 2026 \ud83d\udd25 Best Songs Right Now, Chart Hits, Pop & R&B Hits",

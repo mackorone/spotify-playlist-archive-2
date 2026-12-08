@@ -15727,6 +15727,24 @@
     },
     {
       "album": {
+        "name": "Born to Bite",
+        "url": "https://open.spotify.com/album/00nBg0fHrspfd2JyeeC4N2"
+      },
+      "artists": [
+        {
+          "name": "Lila Holler",
+          "url": "https://open.spotify.com/artist/5zQQbAJKIj7byYLnHBqJJO"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215500,
+      "name": "Bruising",
+      "url": "https://open.spotify.com/track/1KaRohRc7420p7i8qDEIYU"
+    },
+    {
+      "album": {
         "name": "Bubble Up",
         "url": "https://open.spotify.com/album/2fiEAd5HA6xyALRFEhg2ua"
       },
@@ -17934,7 +17952,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 208401,
       "name": "Can't Outrun the Radio",
       "url": "https://open.spotify.com/track/1KMb6W8f5fVWX8lEJzht2Q"
@@ -19344,7 +19362,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 189473,
       "name": "Chance Me",
       "url": "https://open.spotify.com/track/6a0TtmV9xLXmmBP8MmPTBM"
@@ -64340,7 +64358,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 210509,
       "name": "Lil bit of me",
       "url": "https://open.spotify.com/track/0Fb5FzCzmyKfMU5faN1tHk"

@@ -4,7 +4,7 @@
 
 > Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Shreyas B Rao
 
-760 songs - 1 day 18 hr 57 min
+761 songs - 1 day 18 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -93,6 +93,7 @@
 | [Bayaside Ninna](https://open.spotify.com/track/3NmzEX42jupduW7vMPlXVR) | [Ashwamedha Karthik](https://open.spotify.com/artist/1oFZ5cz8fiSp6fFDlRZwE2) | [Bayaside Ninna](https://open.spotify.com/album/1oq31tsHpML3zUgHXxMu3j) | 2:02 | 2024-01-08 | 2024-05-22 |
 | [Beautiful Vibe](https://open.spotify.com/track/37F4JHQqAubJYe33EJ1Snf) | [Abhi Multi](https://open.spotify.com/artist/6oHfz3dNr75Sg9DNVyyHV4), [Pacific](https://open.spotify.com/artist/3pALV1fSZ5E1tFNcTy68nG) | [Beautiful Vibe](https://open.spotify.com/album/3gC3KRMrXytFSlmiPX5hgT) | 3:11 | 2025-01-31 | 2025-06-24 |
 | [Beauty](https://open.spotify.com/track/34TonGz5g4F0ZQ2fWPGNG6) | [Vijay Prakash](https://open.spotify.com/artist/4iA6bUhiZyvRKJf4FNVX39), [Meghana Kulkarni](https://open.spotify.com/artist/7yvdb56qFhuF26Wnkqe6Vs) | [Beauty](https://open.spotify.com/album/6S9gwDfmsjMrZRApoQvwTQ) | 5:02 | 2024-11-25 | 2025-05-21 |
+| [BEDA BEDA](https://open.spotify.com/track/47u1YEGlxCpibXzNi50xl7) | [DEETOCX](https://open.spotify.com/artist/47NZwnzAbq5fRaObML4tn3) | [BEDA BEDA](https://open.spotify.com/album/7pDUIf8NfVK9Dlp0w8YdDp) | 2:19 | 2026-12-08 |  |
 | [Beesuva Gaali \- SKODA Deccan Beats](https://open.spotify.com/track/231S8vl1A717qGgydnSiWR) | [Carlok](https://open.spotify.com/artist/6UofxciyC7eixN2leI5SKs), [Raghu Dixit](https://open.spotify.com/artist/72578usTM6Cj5qWsi471Nc), [Madhura Balaji](https://open.spotify.com/artist/5pDwaaFFLmBgmoz9kSZCWk) | [Beesuva Gaali \(SKODA Deccan Beats\)](https://open.spotify.com/album/5AQS0VpeL4yjO3CvMJmvjf) | 2:28 | 2022-10-14 | 2023-06-21 |
 | [Bellavi Shaale Mugive Ee Kaiya \(From "Bellavi Shaale"\)](https://open.spotify.com/track/4LoiLZFuYbqjrHFHCbULGH) | [Samarth Desai](https://open.spotify.com/artist/0GjFXeu7FwaS5KVldRtKw4), [Nagesh Prasanna Sathanur](https://open.spotify.com/artist/2QFWHnnx9u7BYVJvncCHzp), [Aagama Shastry](https://open.spotify.com/artist/5NGfMIo4Cpv6yl9qNaiEed) | [Bellavi Shaale Mugive Ee Kaiya \(From "Bellavi Shaale"\)](https://open.spotify.com/album/0PU2pfpLeUnCC1vvASclJZ) | 3:52 | 2025-09-06 | 2025-09-09 |
 | [Belongaluru](https://open.spotify.com/track/3Ccj32rFvv6NZa9l6nv7fc) | [Swarathma](https://open.spotify.com/artist/6spTcexl1jDSkDzuewoQbX) | [Belongaluru](https://open.spotify.com/album/4lXfPiqT2mAvbIxVTyhyu5) | 3:55 | 2025-11-10 | 2026-07-18 |
@@ -290,7 +291,7 @@
 | [Iruve Nee Nannalli](https://open.spotify.com/track/2PcqYjhJmC3dmOSPeft1Qp) | [Rahul](https://open.spotify.com/artist/68AV1Z6H9bxNXfdPBV4uHX) | [Iruve Nee Nannalli](https://open.spotify.com/album/60pQj7baI5tPnQF1fb4I8y) | 2:33 | 2026-01-06 | 2026-07-28 |
 | [Itheechege](https://open.spotify.com/track/3XmHmVGw3uW8evP4QmPEil) | [Bharath C J](https://open.spotify.com/artist/2XDtc4QQdS9vPqFOA6qftI), [Mahima Srivatsa](https://open.spotify.com/artist/62IHvdVagmy1uNi8jlQ9JK) | [Itheechege](https://open.spotify.com/album/4ufsZ0mfhuz7E6ZKQYn0nU) | 4:05 | 2025-12-09 | 2026-07-25 |
 | [Jaaji](https://open.spotify.com/track/0ywANaoxCT31NotOj9qcLe) | [Harshith Gowda](https://open.spotify.com/artist/3c4PH5InLyo3RXPMPdLnT4), [Aishwarya Rangarajan](https://open.spotify.com/artist/3qVTevOjwQnsH1AcCsp0jO) | [Jaaji](https://open.spotify.com/album/6CyWmGE4WuB5weG1054cUN) | 3:38 | 2024-04-04 | 2024-11-06 |
-| [Jackie](https://open.spotify.com/track/0lEoPX5L4n7z0uR5hAuQUX) | [Chirayu](https://open.spotify.com/artist/6ATwCoaGJH1ah0xWbhpaBZ) | [Jackie](https://open.spotify.com/album/6twlnoJaSTERleg8VUAzBl) | 2:24 | 2026-05-15 |  |
+| [Jackie](https://open.spotify.com/track/0lEoPX5L4n7z0uR5hAuQUX) | [Chirayu](https://open.spotify.com/artist/6ATwCoaGJH1ah0xWbhpaBZ) | [Jackie](https://open.spotify.com/album/6twlnoJaSTERleg8VUAzBl) | 2:24 | 2026-05-15 | 2026-12-08 |
 | [Jagada Kushi Neene Nanage](https://open.spotify.com/track/6rh9m4IsbZrjehe4CDa6yN) | [Vishalraj Kokila](https://open.spotify.com/artist/1qxZXleX6LX8fPtl4Yy0d9) | [Jagada Kushi Neene Nanage](https://open.spotify.com/album/53bLPL6jMgeQSFhkMK7Ixg) | 4:18 | 2025-04-07 | 2025-11-05 |
 | [Jagatthu](https://open.spotify.com/track/5ubqj7xBDKK8J9uAr9bs30) | [Dheemusix](https://open.spotify.com/artist/3vJ12GL0X2a48lbZYd3cjo), [Karna](https://open.spotify.com/artist/54X5dZUsZQTj6bJxFs4lg1), [GRV](https://open.spotify.com/artist/5WUTaLEqjuwEJvbDxfUrcU) | [Jagatthu](https://open.spotify.com/album/31GY7jUvoTbSneAchHuuMR) | 3:25 | 2023-01-12 | 2023-08-17 |
 | [Jagave Neenu Gelathiye \- From "Love 360"](https://open.spotify.com/track/0qOStIaAwFSH363kmoj5dD) | [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN), [Arjun Janya](https://open.spotify.com/artist/3IX32wm6CoEIYovZ0VcjBJ) | [Jagave Neenu Gelathiye \(From "Love 360"\)](https://open.spotify.com/album/4ymqUEcGQ11j0HrYrizvIs) | 4:10 | 2022-06-13 | 2023-06-10 |

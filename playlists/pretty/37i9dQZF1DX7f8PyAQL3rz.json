@@ -1,6 +1,6 @@
 {
   "description": "deixa elaaa, deixa ela dan\u00e7ar \ud83c\udde7\ud83c\uddf7 \ud83c\uddef\ud83c\uddf2",
-  "num_followers": 1422900,
+  "num_followers": 1422484,
   "original_name": "creme",
   "owner": {
     "name": "Spotify",
@@ -147,34 +147,6 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
-        "name": "FUNK DE CANALHA II",
-        "url": "https://open.spotify.com/album/3TOJ3mtbafW8BOYLz8iklc"
-      },
-      "artists": [
-        {
-          "name": "G.A",
-          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
-        },
-        {
-          "name": "Veigh",
-          "url": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
-        },
-        {
-          "name": "MC Meno K",
-          "url": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
-        },
-        {
-          "name": "Supernova Ent",
-          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
-        }
-      ],
-      "duration_ms": 221538,
-      "name": "s\u00f3 penso em tu garota",
-      "url": "https://open.spotify.com/track/3uLf4claXiAxMOy1w2cgvW"
-    },
-    {
-      "added_at": "2026-12-04 03:01:33",
-      "album": {
         "name": "Para Todas do Job, Vol. 2",
         "url": "https://open.spotify.com/album/37s69bZo0PJKx5nIl1fa7i"
       },
@@ -207,6 +179,34 @@
       "duration_ms": 143283,
       "name": "Makoto",
       "url": "https://open.spotify.com/track/4puZqkTrVMOw0F1e6hEqAB"
+    },
+    {
+      "added_at": "2026-12-04 03:01:33",
+      "album": {
+        "name": "FUNK DE CANALHA II",
+        "url": "https://open.spotify.com/album/3TOJ3mtbafW8BOYLz8iklc"
+      },
+      "artists": [
+        {
+          "name": "G.A",
+          "url": "https://open.spotify.com/artist/4yFJeWVY6IZLc5KcYCvtBE"
+        },
+        {
+          "name": "Veigh",
+          "url": "https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse"
+        },
+        {
+          "name": "MC Meno K",
+          "url": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+        },
+        {
+          "name": "Supernova Ent",
+          "url": "https://open.spotify.com/artist/3prRKGJz16RRMRSIM97nHw"
+        }
+      ],
+      "duration_ms": 221538,
+      "name": "s\u00f3 penso em tu garota",
+      "url": "https://open.spotify.com/track/3uLf4claXiAxMOy1w2cgvW"
     },
     {
       "added_at": "2026-12-04 03:01:33",
@@ -591,34 +591,6 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
-        "name": "ALIBABA",
-        "url": "https://open.spotify.com/album/5ywMgbQT80KisuEC6zJ9GS"
-      },
-      "artists": [
-        {
-          "name": "WES",
-          "url": "https://open.spotify.com/artist/6424uJS5kZLTGL0pAW7e3J"
-        },
-        {
-          "name": "Vita",
-          "url": "https://open.spotify.com/artist/6dfQmJiIvW1OedMalPDMnO"
-        },
-        {
-          "name": "Yure IDD",
-          "url": "https://open.spotify.com/artist/3g1NhInk2OwAa1UNhBgWiS"
-        },
-        {
-          "name": "CARLO",
-          "url": "https://open.spotify.com/artist/0J4DHkFbIhACgOkPFvWl9Y"
-        }
-      ],
-      "duration_ms": 160203,
-      "name": "ALIBABA",
-      "url": "https://open.spotify.com/track/2y2X7bFfybOrYCODFX6Ub6"
-    },
-    {
-      "added_at": "2026-12-04 03:01:33",
-      "album": {
         "name": "MANEIRINHO VIBES 2",
         "url": "https://open.spotify.com/album/6xu0pmocFeuNlsbihrFPpv"
       },
@@ -643,6 +615,34 @@
       "duration_ms": 118153,
       "name": "ENGAJAMENTO",
       "url": "https://open.spotify.com/track/6EsxCrPmQ4VGqoFVOZC2hG"
+    },
+    {
+      "added_at": "2026-12-04 03:01:33",
+      "album": {
+        "name": "ALIBABA",
+        "url": "https://open.spotify.com/album/5ywMgbQT80KisuEC6zJ9GS"
+      },
+      "artists": [
+        {
+          "name": "WES",
+          "url": "https://open.spotify.com/artist/6424uJS5kZLTGL0pAW7e3J"
+        },
+        {
+          "name": "Vita",
+          "url": "https://open.spotify.com/artist/6dfQmJiIvW1OedMalPDMnO"
+        },
+        {
+          "name": "Yure IDD",
+          "url": "https://open.spotify.com/artist/3g1NhInk2OwAa1UNhBgWiS"
+        },
+        {
+          "name": "CARLO",
+          "url": "https://open.spotify.com/artist/0J4DHkFbIhACgOkPFvWl9Y"
+        }
+      ],
+      "duration_ms": 160203,
+      "name": "ALIBABA",
+      "url": "https://open.spotify.com/track/2y2X7bFfybOrYCODFX6Ub6"
     },
     {
       "added_at": "2026-12-04 03:01:33",
@@ -727,6 +727,22 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
+        "name": "Bad Lion",
+        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
+      },
+      "artists": [
+        {
+          "name": "Red Lion",
+          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
+        }
+      ],
+      "duration_ms": 177931,
+      "name": "Rihanna Rio",
+      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
+    },
+    {
+      "added_at": "2026-12-04 03:01:33",
+      "album": {
         "name": "S\u00cdNCOPE",
         "url": "https://open.spotify.com/album/6Gq0emyZbUx9QGJgEokl0d"
       },
@@ -747,22 +763,6 @@
       "duration_ms": 162113,
       "name": "FLOW",
       "url": "https://open.spotify.com/track/2fpZGEohu6WjY23OtvsYue"
-    },
-    {
-      "added_at": "2026-12-04 03:01:33",
-      "album": {
-        "name": "Bad Lion",
-        "url": "https://open.spotify.com/album/2UogjCEGDKX6Hi2ZQezwMk"
-      },
-      "artists": [
-        {
-          "name": "Red Lion",
-          "url": "https://open.spotify.com/artist/1CVi4dMBerAVL39oXop5fS"
-        }
-      ],
-      "duration_ms": 177931,
-      "name": "Rihanna Rio",
-      "url": "https://open.spotify.com/track/3lwzOyVCUBhOB1Y0fIz0i7"
     },
     {
       "added_at": "2026-12-04 03:01:33",
@@ -923,6 +923,26 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
+        "name": "Sons para pared\u00e3o vol. 1",
+        "url": "https://open.spotify.com/album/2gWdldoIU2Zamrnp2E9Kkq"
+      },
+      "artists": [
+        {
+          "name": "Fuub",
+          "url": "https://open.spotify.com/artist/47KYl2Wi5f5jmldU2F13An"
+        },
+        {
+          "name": "Akashi Cruz",
+          "url": "https://open.spotify.com/artist/68wF4X9K8JFav3YlPFtsR2"
+        }
+      ],
+      "duration_ms": 161427,
+      "name": "Welcome to Brazil",
+      "url": "https://open.spotify.com/track/6z12ii98oAEZA0rgvmJTD1"
+    },
+    {
+      "added_at": "2026-12-04 03:01:33",
+      "album": {
         "name": "Cicatrizes, Vol. 1",
         "url": "https://open.spotify.com/album/45zIzL6soJ5yT8jv3CIXpl"
       },
@@ -1027,50 +1047,6 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
-        "name": "Sons para pared\u00e3o vol. 1",
-        "url": "https://open.spotify.com/album/2gWdldoIU2Zamrnp2E9Kkq"
-      },
-      "artists": [
-        {
-          "name": "Fuub",
-          "url": "https://open.spotify.com/artist/47KYl2Wi5f5jmldU2F13An"
-        },
-        {
-          "name": "Akashi Cruz",
-          "url": "https://open.spotify.com/artist/68wF4X9K8JFav3YlPFtsR2"
-        }
-      ],
-      "duration_ms": 161427,
-      "name": "Welcome to Brazil",
-      "url": "https://open.spotify.com/track/6z12ii98oAEZA0rgvmJTD1"
-    },
-    {
-      "added_at": "2026-12-04 03:01:33",
-      "album": {
-        "name": "Set da Zyzy (gosta de brincar cmg)",
-        "url": "https://open.spotify.com/album/3eTJiQw8fJl9HyUlq1XH5r"
-      },
-      "artists": [
-        {
-          "name": "Azzy",
-          "url": "https://open.spotify.com/artist/1uf8uSErmKc3JVtmjVBZ83"
-        },
-        {
-          "name": "DU'L",
-          "url": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
-        },
-        {
-          "name": "Aaron Modesto",
-          "url": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
-        }
-      ],
-      "duration_ms": 234666,
-      "name": "Set da Zyzy (gosta de brincar cmg)",
-      "url": "https://open.spotify.com/track/2hlFT18leCLSIx0GpYKwpk"
-    },
-    {
-      "added_at": "2026-12-04 03:01:33",
-      "album": {
         "name": "Frequ\u00eancia Noturna",
         "url": "https://open.spotify.com/album/1IwdedKR6KUaR2cpIAxoa8"
       },
@@ -1099,26 +1075,26 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
-        "name": "Quebrando as Regras",
-        "url": "https://open.spotify.com/album/7r9F7849Lhb82n8GBQ1iMI"
+        "name": "Set da Zyzy (gosta de brincar cmg)",
+        "url": "https://open.spotify.com/album/3eTJiQw8fJl9HyUlq1XH5r"
       },
       "artists": [
         {
-          "name": "DJ GHP",
-          "url": "https://open.spotify.com/artist/57Sr5qqqbks2nPwsK0ZYA9"
+          "name": "Azzy",
+          "url": "https://open.spotify.com/artist/1uf8uSErmKc3JVtmjVBZ83"
         },
         {
-          "name": "Danzo",
-          "url": "https://open.spotify.com/artist/5ZyT4ZJtpQdihQ7MTMTluE"
+          "name": "DU'L",
+          "url": "https://open.spotify.com/artist/4bJqqUCbQmRxziUoxUz5mS"
         },
         {
-          "name": "Boaventura",
-          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
+          "name": "Aaron Modesto",
+          "url": "https://open.spotify.com/artist/48yaM25WLHmQZXx5NN3DYH"
         }
       ],
-      "duration_ms": 162535,
-      "name": "Quebrando as Regras",
-      "url": "https://open.spotify.com/track/3QFjFQAm6t944ntU7lE2ZW"
+      "duration_ms": 234666,
+      "name": "Set da Zyzy (gosta de brincar cmg)",
+      "url": "https://open.spotify.com/track/2hlFT18leCLSIx0GpYKwpk"
     },
     {
       "added_at": "2026-12-04 03:01:33",
@@ -1143,6 +1119,30 @@
       "duration_ms": 136170,
       "name": "COMO Q OFUSCA O BRILHO?",
       "url": "https://open.spotify.com/track/3rjEHukg1FWFoTVj9PT5pf"
+    },
+    {
+      "added_at": "2026-12-04 03:01:33",
+      "album": {
+        "name": "Quebrando as Regras",
+        "url": "https://open.spotify.com/album/7r9F7849Lhb82n8GBQ1iMI"
+      },
+      "artists": [
+        {
+          "name": "DJ GHP",
+          "url": "https://open.spotify.com/artist/57Sr5qqqbks2nPwsK0ZYA9"
+        },
+        {
+          "name": "Danzo",
+          "url": "https://open.spotify.com/artist/5ZyT4ZJtpQdihQ7MTMTluE"
+        },
+        {
+          "name": "Boaventura",
+          "url": "https://open.spotify.com/artist/0HNv7LfoPFCBtfdeiFIXPe"
+        }
+      ],
+      "duration_ms": 162535,
+      "name": "Quebrando as Regras",
+      "url": "https://open.spotify.com/track/3QFjFQAm6t944ntU7lE2ZW"
     },
     {
       "added_at": "2026-12-04 03:01:33",
@@ -1455,30 +1455,6 @@
     {
       "added_at": "2026-12-04 03:01:33",
       "album": {
-        "name": "67",
-        "url": "https://open.spotify.com/album/6ZXzkt93lMX2biSCFieI7p"
-      },
-      "artists": [
-        {
-          "name": "Cassiano Franco",
-          "url": "https://open.spotify.com/artist/29bHvBNqGzhD2axXzvOQuA"
-        },
-        {
-          "name": "Pluck D",
-          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
-        },
-        {
-          "name": "DetonaCry",
-          "url": "https://open.spotify.com/artist/2GVjz1qVtO74QpJDl6IcNt"
-        }
-      ],
-      "duration_ms": 127438,
-      "name": "67",
-      "url": "https://open.spotify.com/track/7aJIYxk3Fn3Hxx4NYxhekl"
-    },
-    {
-      "added_at": "2026-12-04 03:01:33",
-      "album": {
         "name": "Tons de Marrom - HIDE Remix",
         "url": "https://open.spotify.com/album/1fvKCkKQX6TQ54Wx6sjnjb"
       },
@@ -1499,6 +1475,30 @@
       "duration_ms": 133006,
       "name": "Sintomas De Amor - HIDE Remix",
       "url": "https://open.spotify.com/track/4L3YEroMgnrYL7TwOcUuoT"
+    },
+    {
+      "added_at": "2026-12-04 03:01:33",
+      "album": {
+        "name": "67",
+        "url": "https://open.spotify.com/album/6ZXzkt93lMX2biSCFieI7p"
+      },
+      "artists": [
+        {
+          "name": "Cassiano Franco",
+          "url": "https://open.spotify.com/artist/29bHvBNqGzhD2axXzvOQuA"
+        },
+        {
+          "name": "Pluck D",
+          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
+        },
+        {
+          "name": "DetonaCry",
+          "url": "https://open.spotify.com/artist/2GVjz1qVtO74QpJDl6IcNt"
+        }
+      ],
+      "duration_ms": 127438,
+      "name": "67",
+      "url": "https://open.spotify.com/track/7aJIYxk3Fn3Hxx4NYxhekl"
     },
     {
       "added_at": "2026-12-04 03:01:33",

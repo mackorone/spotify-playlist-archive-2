@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5ENxuuyTX48.md) - [plain]
 
 > After all, we are all siblings\. Cover: Bernadya, Pamungkas
 
-[Spotify](https://open.spotify.com/user/spotify) - 37,495 likes - 100 songs - 6 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,499 likes - 100 songs - 6 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -76,10 +76,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5ENxuuyTX48.md) - [plain]
 | 66 | [Berharap Pada Timur](https://open.spotify.com/track/04Xja5NhxVXzuGGusGyqSN) | [Salma Salsabil](https://open.spotify.com/artist/1y46m0kIaKwnodL0ElvQIs) | [Berharap Pada Timur](https://open.spotify.com/album/3OfAfLzLTLuUtQR2WvssS3) | 3:41 |
 | 67 | [Gurun Hujan](https://open.spotify.com/track/4czYdbSTG4j5mlsgS6VWn7) | [Juicy Luicy](https://open.spotify.com/artist/3tMTXQyRrPmMyHv5SoC0TV) | [Gurun Hujan](https://open.spotify.com/album/6nKmMv7wQ37UCC7NrgnlTR) | 3:10 |
 | 68 | [Menari\-nari](https://open.spotify.com/track/0UZOqGXaMzOSuhgew24neL) | [Raim Laode](https://open.spotify.com/artist/5LcNPa8f8bRmZqELgoRFkN) | [iqro'](https://open.spotify.com/album/3XqIOufqMUKfSTpzuz4ok3) | 4:31 |
-| 69 | [Nafas](https://open.spotify.com/track/0HydcejUZ63IGT7ff4Rurs) | [Dipha Barus](https://open.spotify.com/artist/0UtZ0DRiE8usRg9GyjCPCr), [Hindia](https://open.spotify.com/artist/51kyrUsAVqUBcoDEMFkX12) | [Nafas](https://open.spotify.com/album/1GjbkUaBNpuegmGAr9PpFN) | 3:26 |
-| 70 | [Sayang Orang Sama](https://open.spotify.com/track/1pkemoTIuhFJrX3GLKGf9y) | [Adira Suhaimi](https://open.spotify.com/artist/3BwdkvUUHLP8pZj9hN4FiF) | [Sayang Orang Sama](https://open.spotify.com/album/7ABh3r8ifZJGZLg0NYbTJL) | 3:22 |
-| 71 | [Aku Cuma Punya Hati](https://open.spotify.com/track/18bzIEyGa3iuGvcC6t5WOh) | [Meiska](https://open.spotify.com/artist/1ZT1OfVAO3kpOEHVejBxV8) | [Aku Cuma Punya Hati](https://open.spotify.com/album/7j5pHyKv8Ho1v8OkSzYNfk) | 3:44 |
-| 72 | [Kasih Tercipta](https://open.spotify.com/track/3G2DGwJxuTjujZ9sUhBdxI) | [Faizal Tahir](https://open.spotify.com/artist/0CIHy5rV9yWHNaYa8U3KLk) | [Kasih Tercipta](https://open.spotify.com/album/29tX1ZowYOPoD5cUpfoC45) | 4:11 |
+| 69 | [Sayang Orang Sama](https://open.spotify.com/track/1pkemoTIuhFJrX3GLKGf9y) | [Adira Suhaimi](https://open.spotify.com/artist/3BwdkvUUHLP8pZj9hN4FiF) | [Sayang Orang Sama](https://open.spotify.com/album/7ABh3r8ifZJGZLg0NYbTJL) | 3:22 |
+| 70 | [Nafas](https://open.spotify.com/track/0HydcejUZ63IGT7ff4Rurs) | [Dipha Barus](https://open.spotify.com/artist/0UtZ0DRiE8usRg9GyjCPCr), [Hindia](https://open.spotify.com/artist/51kyrUsAVqUBcoDEMFkX12) | [Nafas](https://open.spotify.com/album/1GjbkUaBNpuegmGAr9PpFN) | 3:26 |
+| 71 | [Kasih Tercipta](https://open.spotify.com/track/3G2DGwJxuTjujZ9sUhBdxI) | [Faizal Tahir](https://open.spotify.com/artist/0CIHy5rV9yWHNaYa8U3KLk) | [Kasih Tercipta](https://open.spotify.com/album/29tX1ZowYOPoD5cUpfoC45) | 4:11 |
+| 72 | [Aku Cuma Punya Hati](https://open.spotify.com/track/18bzIEyGa3iuGvcC6t5WOh) | [Meiska](https://open.spotify.com/artist/1ZT1OfVAO3kpOEHVejBxV8) | [Aku Cuma Punya Hati](https://open.spotify.com/album/7j5pHyKv8Ho1v8OkSzYNfk) | 3:44 |
 | 73 | [Kacamata](https://open.spotify.com/track/3f3eUkY1fLK7hqqtByAhUm) | [Afgan](https://open.spotify.com/artist/4cgBCGxtlfap2g6jveB7du) | [Kacamata](https://open.spotify.com/album/7A28H5rQ3TaREoMvcqJZqP) | 3:16 |
 | 74 | [Tanpa Cinta](https://open.spotify.com/track/3CSFXGhoR8C9kBF90xhIXG) | [Yovie Widianto](https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp), [Tiara Andini](https://open.spotify.com/artist/0kPb52ySN2k9P6wEZPTUzm) | [Tanpa Cinta](https://open.spotify.com/album/5FZVotW2jvhK31tvGSCKHz) | 4:15 |
 | 75 | [Pesona Sederhana](https://open.spotify.com/track/3k78Q9tWIFvJd6PNGtTofC) | [Rony Parulian](https://open.spotify.com/artist/13y29W8mEcA2gKqUr1SPLJ) | [Rahasia Pertama](https://open.spotify.com/album/46Vu60ForvCqH8L7l9X6BP) | 4:15 |
@@ -100,13 +100,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5ENxuuyTX48.md) - [plain]
 | 90 | [Semusim](https://open.spotify.com/track/0F0usCZL8B4ichHqUWAAI2) | [Tohpati](https://open.spotify.com/artist/5XyX171jkcvGEx4jkcZeLN), [Nadhif Basalamah](https://open.spotify.com/artist/6UgERnTHmjk3qXM9x5vzyO) | [Semusim](https://open.spotify.com/album/2SwklQLPnXVIJIS0ZqIlrL) | 4:14 |
 | 91 | [star](https://open.spotify.com/track/5B2mE1GD2u2DotWHJQilzf) | [no na](https://open.spotify.com/artist/25ZVvmN0Tm9Os5K42swK8b) | [island girl](https://open.spotify.com/album/3SqmsePfS5FsfyrqzREGfR) | 2:30 |
 | 92 | [Sang Penikam 2026](https://open.spotify.com/track/6JUiXGuIM4xVf56nivKJ9K) | [Noh Salleh](https://open.spotify.com/artist/4fVYwG8RsbJsREFFniszhf), [Aina Abdul](https://open.spotify.com/artist/48FNCGA8dKjcsfTO3TMcAV) | [Sang Penikam 2026](https://open.spotify.com/album/5UCmJPDYgmKNRnzm7vWAUy) | 5:44 |
-| 93 | [Tulips](https://open.spotify.com/track/358ebpX0j2KttZ9IxzEjKB) | [kasper](https://open.spotify.com/artist/4kwRGpvKw9YsV0DTRZQKyH) | [Tulips](https://open.spotify.com/album/5Dzekft2Oi1AkJKLBhJrcs) | 4:14 |
-| 94 | [Adam](https://open.spotify.com/track/3GDr3vHPxSJT75J3r6JRlY) | [Pamungkas](https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C) | [Adam](https://open.spotify.com/album/4BE9BCipCOJ3URXXyWUTNo) | 4:44 |
-| 95 | [Raga](https://open.spotify.com/track/0P3YLLto0LmRo7z6o0Cyz9) | [Naykilla](https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq) | [centyl](https://open.spotify.com/album/0Pr2kArP3CrD7P32rZ9JMF) | 2:36 |
+| 93 | [Raga](https://open.spotify.com/track/0P3YLLto0LmRo7z6o0Cyz9) | [Naykilla](https://open.spotify.com/artist/79omf4LgzaVAnXIRWPkJUq) | [centyl](https://open.spotify.com/album/0Pr2kArP3CrD7P32rZ9JMF) | 2:36 |
+| 94 | [Tulips](https://open.spotify.com/track/358ebpX0j2KttZ9IxzEjKB) | [kasper](https://open.spotify.com/artist/4kwRGpvKw9YsV0DTRZQKyH) | [Tulips](https://open.spotify.com/album/5Dzekft2Oi1AkJKLBhJrcs) | 4:14 |
+| 95 | [Adam](https://open.spotify.com/track/3GDr3vHPxSJT75J3r6JRlY) | [Pamungkas](https://open.spotify.com/artist/7d86ERlvO5UG44j7Va0Y0C) | [Adam](https://open.spotify.com/album/4BE9BCipCOJ3URXXyWUTNo) | 4:44 |
 | 96 | [work](https://open.spotify.com/track/3ISiRKaCo6JzoKRjNJlvQA) | [no na](https://open.spotify.com/artist/25ZVvmN0Tm9Os5K42swK8b) | [work](https://open.spotify.com/album/0PrpxrMj10YkptkVb1wHza) | 2:25 |
 | 97 | [Menjaga Hati](https://open.spotify.com/track/4OzWgPNMaXEAeUCPy3RTMk) | [Fajar Noor](https://open.spotify.com/artist/3JQketpX6wbJUNAlOIigJc), [Yovie Widianto](https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp) | [Menjaga Hati](https://open.spotify.com/album/5zAZDy6OPD6u04TCIAo0Ou) | 3:53 |
 | 98 | [Telepati](https://open.spotify.com/track/2VM0RoNs889vw5c1sFunfB) | [Aziz Harun](https://open.spotify.com/artist/1dmuM6bG5J8sDFyp26x9Nf) | [Telepati](https://open.spotify.com/album/6L7TQes2IZBlcQzjYpPJEk) | 4:06 |
 | 99 | [Tak Satu Cerita](https://open.spotify.com/track/2Jp7oaFGIyaSV30pFoALV5) | [Rizwan Fadilah](https://open.spotify.com/artist/6usptTdSkyzOX8rWIE4Y12), [Nabila Taqiyyah](https://open.spotify.com/artist/0sLoVTeBT6akDY7ecDxKYe) | [Tak Satu Cerita](https://open.spotify.com/album/3wcIIqXWuSAe0ULRsjpMpv) | 3:46 |
-| 100 | [Sebatas Mimpi](https://open.spotify.com/track/66bAuBggOmZ4YDgqlWk8Fo) | [Angie Carvalho](https://open.spotify.com/artist/6nUQOIpgG7Sf0DqSJODNmK), [Yovie Widianto](https://open.spotify.com/artist/7Ln5yumFjHCkeZ8bAzHUcp) | [Sebatas Mimpi](https://open.spotify.com/album/7i0hFkyqprLGxZu5uVGEnY) | 3:38 |
+| 100 | [Makasih Tuhan](https://open.spotify.com/track/5LaIWHtl9M5clEMDZjvQuT) | [Tenxi](https://open.spotify.com/artist/6vP4azTCk053nGL0xAYnVH), [dia](https://open.spotify.com/artist/6WgjNWwGACXaBy7NZripBu) | [LIGA BESAR](https://open.spotify.com/album/5681nFmaVbRtrj66f7xnbS) | 2:55 |
 
 Snapshot ID: `AAAAADPZTMyzEYGyWBvYaFg5jiAmZ5jG`

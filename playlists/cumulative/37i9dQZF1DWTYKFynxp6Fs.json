@@ -626,7 +626,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 142184,
       "name": "CHILLARA FLEX",
       "url": "https://open.spotify.com/track/1aAkDOxVXY9I0VyEuOgRY5"
@@ -818,7 +818,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 203743,
       "name": "Engotta - From \"Balan - The Boy\"",
       "url": "https://open.spotify.com/track/2HGBTVv2WPLXuTbF2FoHyw"
@@ -3047,6 +3047,24 @@
     },
     {
       "album": {
+        "name": "Sankarabharanam",
+        "url": "https://open.spotify.com/album/7ceexhZPIgcEIFXAV1Icv3"
+      },
+      "artists": [
+        {
+          "name": "S. P. Balasubrahmanyam",
+          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240665,
+      "name": "Sankaraa Naadasareeraparaa",
+      "url": "https://open.spotify.com/track/40eaEmJNnUYXQoR94vyJkT"
+    },
+    {
+      "album": {
         "name": "Johny Walker (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/0vNuoVon5CBMw8yqg0AEo3"
       },
@@ -3742,6 +3760,36 @@
       "duration_ms": 279600,
       "name": "Vellarathaaram (From \"Sarvam Maya\")",
       "url": "https://open.spotify.com/track/2LzLaaGYFBzg7esTGqmpDR"
+    },
+    {
+      "album": {
+        "name": "Hail Mary (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3MbnJnKOBqeWlsGWYDj15C"
+      },
+      "artists": [
+        {
+          "name": "Jakes Bejoy",
+          "url": "https://open.spotify.com/artist/3Q80PCEUBCiRhLSWdQApNt"
+        },
+        {
+          "name": "Mangli",
+          "url": "https://open.spotify.com/artist/1pDF5UltcypyatITA3Pduo"
+        },
+        {
+          "name": "Gowry Lekshmi",
+          "url": "https://open.spotify.com/artist/4Te1MOr4Y7E4lMvaeuyEjR"
+        },
+        {
+          "name": "B.K. Harinarayanan",
+          "url": "https://open.spotify.com/artist/2NwWBme8V5okH9vQWrNxAV"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215142,
+      "name": "Viral Choondunne (From \"Hail Mary\")",
+      "url": "https://open.spotify.com/track/1hDXU8dxIZ3p9NkVtf6Gtg"
     },
     {
       "album": {

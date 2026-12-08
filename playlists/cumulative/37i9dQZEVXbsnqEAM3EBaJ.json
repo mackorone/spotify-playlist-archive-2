@@ -14731,6 +14731,24 @@
     },
     {
       "album": {
+        "name": "Boom Boom The Ultimate Animals",
+        "url": "https://open.spotify.com/album/4yAl4uz6eEVXm0ApV3cjCF"
+      },
+      "artists": [
+        {
+          "name": "The Animals",
+          "url": "https://open.spotify.com/artist/3ICflSq6ZgYAIrm2CTkfVP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 78826,
+      "name": "Clapping",
+      "url": "https://open.spotify.com/track/1xBcovQFi9O70qjadFN4DV"
+    },
+    {
+      "album": {
         "name": "New London boy / All the young dudes (remixes)",
         "url": "https://open.spotify.com/album/43qXJkcDomSdMDiu8Pp2B5"
       },
@@ -38958,7 +38976,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 170373,
       "name": "I\u2019m Gonna Change The World - Joe Loss Pop Show, November 1965",
       "url": "https://open.spotify.com/track/3zEL5elYhTgThSysrmbfUV"
@@ -46602,7 +46620,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 137760,
       "name": "Maldito Sudaca",
       "url": "https://open.spotify.com/track/5Vyv7ku7NJfAmcOTVZd93P"
@@ -49678,6 +49696,24 @@
       "duration_ms": 283480,
       "name": "Mr.Freeze",
       "url": "https://open.spotify.com/track/1A7iM5jn5m7bROmLS6rqZt"
+    },
+    {
+      "album": {
+        "name": "Edici\u00f3n Especial",
+        "url": "https://open.spotify.com/album/5sJujQapFGIpSS3i0MRx2D"
+      },
+      "artists": [
+        {
+          "name": "Los Prisioneros",
+          "url": "https://open.spotify.com/artist/2mSHY8JOR0nRi3mtHqVa04"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 248893,
+      "name": "Muevan Las Industrias",
+      "url": "https://open.spotify.com/track/2VsisBSfFfdNOkDRIQLAXg"
     },
     {
       "album": {
@@ -57312,7 +57348,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 593626,
       "name": "Piano Sonata No. 23 in F Minor, Op. 57 \"Appassionata\": I. Allegro assai",
       "url": "https://open.spotify.com/track/4opxDamnJak1nmiB1YkHdp"
@@ -57338,6 +57374,28 @@
       "duration_ms": 180666,
       "name": "Piano Sonata No. 29 in B-Flat Major, Op. 106 \"Hammerklavier\": II. Scherzo. Assai vivace \u2013 Presto",
       "url": "https://open.spotify.com/track/0tJGdXSvKuAJPsHghzrDqZ"
+    },
+    {
+      "album": {
+        "name": "Wilhelm Kempff: The Art of Piano",
+        "url": "https://open.spotify.com/album/4TJ2g7juLdYGXrw5KMysL2"
+      },
+      "artists": [
+        {
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
+        {
+          "name": "Wilhelm Kempff",
+          "url": "https://open.spotify.com/artist/4F0h097DbL1XBqIbDw2xOj"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 924540,
+      "name": "Piano Sonata No. 32 in C Minor, Op. 111: II. Arietta. Adagio molto semplice e cantabile",
+      "url": "https://open.spotify.com/track/098QYouiDNkW0J2y4FGhcO"
     },
     {
       "album": {
@@ -57400,7 +57458,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 185720,
       "name": "Piano Sonata No. 4 in E-Flat Major, K. 282: III. Allegro",
       "url": "https://open.spotify.com/track/4FZqLzDlLuSRq3GGe46Pqe"

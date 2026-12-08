@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Jan Marczewski, Hugo Tarres",
-  "num_followers": 26860,
+  "num_followers": 26858,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -303,22 +303,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Pokochaj Mnie Ponownie",
-        "url": "https://open.spotify.com/album/2PcBuWrQnZKaDKORHCnhb6"
-      },
-      "artists": [
-        {
-          "name": "Natalia Muianga",
-          "url": "https://open.spotify.com/artist/5ixTh4FeSw3QQb3anXHEV4"
-        }
-      ],
-      "duration_ms": 195573,
-      "name": "Pokochaj Mnie Ponownie",
-      "url": "https://open.spotify.com/track/05s3rbRbHOk4gE3KOBixH5"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Penelope",
         "url": "https://open.spotify.com/album/10X4hOBNy3A7Be9greQvQG"
       },
@@ -331,6 +315,22 @@
       "duration_ms": 177214,
       "name": "Penelope",
       "url": "https://open.spotify.com/track/5dw4iTokDEV51ub7k3FDE3"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Pokochaj Mnie Ponownie",
+        "url": "https://open.spotify.com/album/2PcBuWrQnZKaDKORHCnhb6"
+      },
+      "artists": [
+        {
+          "name": "Natalia Muianga",
+          "url": "https://open.spotify.com/artist/5ixTh4FeSw3QQb3anXHEV4"
+        }
+      ],
+      "duration_ms": 195573,
+      "name": "Pokochaj Mnie Ponownie",
+      "url": "https://open.spotify.com/track/05s3rbRbHOk4gE3KOBixH5"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -419,6 +419,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "LOT",
+        "url": "https://open.spotify.com/album/2MpvuXx9wwXU4g9gL2ahvC"
+      },
+      "artists": [
+        {
+          "name": "Hugo Tarres",
+          "url": "https://open.spotify.com/artist/6VaYrjshHIPyNBnmVdLdgQ"
+        }
+      ],
+      "duration_ms": 169008,
+      "name": "LOT",
+      "url": "https://open.spotify.com/track/7IXd2FFIU23r2VRc71FtJ9"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Moment",
         "url": "https://open.spotify.com/album/1SxgGDpTsjFDMHbmp23CNb"
       },
@@ -447,22 +463,6 @@
       "duration_ms": 172615,
       "name": "Ca\u0142\u0105 noc",
       "url": "https://open.spotify.com/track/3rdOArgTazJOV5JFNFZSTr"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "LOT",
-        "url": "https://open.spotify.com/album/2MpvuXx9wwXU4g9gL2ahvC"
-      },
-      "artists": [
-        {
-          "name": "Hugo Tarres",
-          "url": "https://open.spotify.com/artist/6VaYrjshHIPyNBnmVdLdgQ"
-        }
-      ],
-      "duration_ms": 169008,
-      "name": "LOT",
-      "url": "https://open.spotify.com/track/7IXd2FFIU23r2VRc71FtJ9"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -547,6 +547,26 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "K\u0141Y",
+        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+      },
+      "artists": [
+        {
+          "name": "Szaran",
+          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
+        },
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        }
+      ],
+      "duration_ms": 210333,
+      "name": "JA TE\u017b T\u0118SKNI\u0118",
+      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "chodzi o nas",
         "url": "https://open.spotify.com/album/7LnqXRWxS6hWDUkTOMupx8"
       },
@@ -571,22 +591,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "K\u0141Y",
-        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+        "name": "nie wierz\u0119 w bajki",
+        "url": "https://open.spotify.com/album/39NlvHsshHtXzDw0CO9IQw"
       },
       "artists": [
         {
-          "name": "Szaran",
-          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
-        },
-        {
-          "name": "emi",
-          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+          "name": "Qncicka",
+          "url": "https://open.spotify.com/artist/5xnomfZ4gxl88B5hJixOHZ"
         }
       ],
-      "duration_ms": 210333,
-      "name": "JA TE\u017b T\u0118SKNI\u0118",
-      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+      "duration_ms": 192679,
+      "name": "nie wierz\u0119 w bajki",
+      "url": "https://open.spotify.com/track/70O3LWBo7cvQ0Qx8CcyhrE"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -607,22 +623,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "nie wierz\u0119 w bajki",
-        "url": "https://open.spotify.com/album/39NlvHsshHtXzDw0CO9IQw"
-      },
-      "artists": [
-        {
-          "name": "Qncicka",
-          "url": "https://open.spotify.com/artist/5xnomfZ4gxl88B5hJixOHZ"
-        }
-      ],
-      "duration_ms": 192679,
-      "name": "nie wierz\u0119 w bajki",
-      "url": "https://open.spotify.com/track/70O3LWBo7cvQ0Qx8CcyhrE"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "WRACAM",
         "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
       },
@@ -635,6 +635,22 @@
       "duration_ms": 222959,
       "name": "Ona",
       "url": "https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
+        "url": "https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq"
+      },
+      "artists": [
+        {
+          "name": "metro",
+          "url": "https://open.spotify.com/artist/5TuV5KauTXLFX1ODD7mEb0"
+        }
+      ],
+      "duration_ms": 215000,
+      "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
+      "url": "https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -655,22 +671,6 @@
       "duration_ms": 144000,
       "name": "MAM TO",
       "url": "https://open.spotify.com/track/0QL7cweJhjP0JGNMgKrpwa"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
-        "url": "https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq"
-      },
-      "artists": [
-        {
-          "name": "metro",
-          "url": "https://open.spotify.com/artist/5TuV5KauTXLFX1ODD7mEb0"
-        }
-      ],
-      "duration_ms": 215000,
-      "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
-      "url": "https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -827,6 +827,30 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "cisza",
+        "url": "https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj"
+      },
+      "artists": [
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        },
+        {
+          "name": "obi",
+          "url": "https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk"
+        },
+        {
+          "name": "Urmi",
+          "url": "https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "cisza",
+      "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "sad, alone?",
         "url": "https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q"
       },
@@ -859,30 +883,6 @@
       "duration_ms": 185986,
       "name": "Parasolka",
       "url": "https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "cisza",
-        "url": "https://open.spotify.com/album/7Ftb9pgEDjmwd4fJ1XDlyj"
-      },
-      "artists": [
-        {
-          "name": "emi",
-          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
-        },
-        {
-          "name": "obi",
-          "url": "https://open.spotify.com/artist/6Gh0YoujtVlBjRqHG2i7Pk"
-        },
-        {
-          "name": "Urmi",
-          "url": "https://open.spotify.com/artist/1I0a9OFpfIRCFZwe7yz1TX"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "cisza",
-      "url": "https://open.spotify.com/track/4C0HV53u6x8EeDBvSN1JKt"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1023,6 +1023,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "Moulin Rouge",
+        "url": "https://open.spotify.com/album/519i4BHq8cnRC8Xq78k6zT"
+      },
+      "artists": [
+        {
+          "name": "Hania",
+          "url": "https://open.spotify.com/artist/4orDCRH2msx7nvHsbWP2aa"
+        }
+      ],
+      "duration_ms": 178909,
+      "name": "Moulin Rouge",
+      "url": "https://open.spotify.com/track/2gyPFCycuWJz2VBEhWsiy2"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "W OGIE\u0143",
         "url": "https://open.spotify.com/album/5pJpOqNz1wzHbMeq7DggJd"
       },
@@ -1043,6 +1059,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "pelagia",
+        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
+      },
+      "artists": [
+        {
+          "name": "shama",
+          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "pelagia",
+      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "B\u0142ysk",
         "url": "https://open.spotify.com/album/2mX1zqOMzPsCvaY0n6UoXo"
       },
@@ -1059,38 +1091,6 @@
       "duration_ms": 191718,
       "name": "B\u0142ysk",
       "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "Moulin Rouge",
-        "url": "https://open.spotify.com/album/519i4BHq8cnRC8Xq78k6zT"
-      },
-      "artists": [
-        {
-          "name": "Hania",
-          "url": "https://open.spotify.com/artist/4orDCRH2msx7nvHsbWP2aa"
-        }
-      ],
-      "duration_ms": 178909,
-      "name": "Moulin Rouge",
-      "url": "https://open.spotify.com/track/2gyPFCycuWJz2VBEhWsiy2"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "pelagia",
-        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
-      },
-      "artists": [
-        {
-          "name": "shama",
-          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "pelagia",
-      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1135,22 +1135,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "kim mam by\u0107?",
-        "url": "https://open.spotify.com/album/5lrhYfmlcjk0eGOaw6ItOt"
+        "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
+        "url": "https://open.spotify.com/album/5zooMKDaIjcg8gqsLCMFk8"
       },
       "artists": [
         {
-          "name": "Maja Golec",
-          "url": "https://open.spotify.com/artist/5aoyFu4Ipc5PSsDfqgzS2X"
-        },
-        {
-          "name": "Backstage Brassband",
-          "url": "https://open.spotify.com/artist/5Yrovzk2rDUVXNBD6N71jR"
+          "name": "Marie",
+          "url": "https://open.spotify.com/artist/5o7Atiia4I0WLFuN2qAu6M"
         }
       ],
-      "duration_ms": 203888,
-      "name": "kim mam by\u0107?",
-      "url": "https://open.spotify.com/track/4bN4eZWTCASsnzf8vK27oc"
+      "duration_ms": 136155,
+      "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
+      "url": "https://open.spotify.com/track/6CKUQ4zcPPp63nPYaCfXKu"
     }
   ],
   "unique_name": "up next",

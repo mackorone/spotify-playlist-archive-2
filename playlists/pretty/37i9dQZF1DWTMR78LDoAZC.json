@@ -1,6 +1,6 @@
 {
   "description": "Left of center indie/alternative/rock LGBTQIA+ artists. Cover: serpentwithfeet",
-  "num_followers": 186621,
+  "num_followers": 186596,
   "original_name": "Alternative Pride",
   "owner": {
     "name": "Spotify",
@@ -943,6 +943,22 @@
     {
       "added_at": "2026-12-04 05:02:54",
       "album": {
+        "name": "When it Rains in August",
+        "url": "https://open.spotify.com/album/0dm6oo11MhB2Kqcqma12Ep"
+      },
+      "artists": [
+        {
+          "name": "Ja\u00efr Faria",
+          "url": "https://open.spotify.com/artist/0nzaebKwaLRFXNwKLrXBRe"
+        }
+      ],
+      "duration_ms": 161184,
+      "name": "We\u2019ll Be Okay",
+      "url": "https://open.spotify.com/track/6v3QZxEY4GChw1l892TKRc"
+    },
+    {
+      "added_at": "2026-12-04 05:02:54",
+      "album": {
         "name": "All Born Screaming",
         "url": "https://open.spotify.com/album/3nRlJXz5W39luXRto5hc4f"
       },
@@ -971,22 +987,6 @@
       "duration_ms": 204663,
       "name": "Nothing To Do (nananananana)",
       "url": "https://open.spotify.com/track/1T0vvYFZuDJMlS1twljKq5"
-    },
-    {
-      "added_at": "2026-12-04 05:02:54",
-      "album": {
-        "name": "When it Rains in August",
-        "url": "https://open.spotify.com/album/0dm6oo11MhB2Kqcqma12Ep"
-      },
-      "artists": [
-        {
-          "name": "Ja\u00efr Faria",
-          "url": "https://open.spotify.com/artist/0nzaebKwaLRFXNwKLrXBRe"
-        }
-      ],
-      "duration_ms": 161184,
-      "name": "We\u2019ll Be Okay",
-      "url": "https://open.spotify.com/track/6v3QZxEY4GChw1l892TKRc"
     },
     {
       "added_at": "2026-12-04 05:02:54",

@@ -2032,7 +2032,7 @@
       ],
       "date_added": "2025-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 269393,
       "name": "Conception",
       "url": "https://open.spotify.com/track/3CEk3HUa5Mg8Ryz24qu5LC"
@@ -6710,6 +6710,28 @@
       "duration_ms": 361306,
       "name": "String Quartet No. 1 in C Major, Op. 74 Hob. III:72: IV. Finale. Vivace",
       "url": "https://open.spotify.com/track/7mikp3vWrZemtq9SM2OfCM"
+    },
+    {
+      "album": {
+        "name": "Beethoven: The Complete String Quartets \u2013 Vol. 1",
+        "url": "https://open.spotify.com/album/3fGeVIxMFLSxiLoUHV3TvV"
+      },
+      "artists": [
+        {
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
+        {
+          "name": "Quatuor Modigliani",
+          "url": "https://open.spotify.com/artist/2fbteiPyBVLs1bq9Vw6ucK"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 360040,
+      "name": "String Quartet No. 2 in G Major, Op. 18 No. 2: II. Adagio cantabile - Allegro",
+      "url": "https://open.spotify.com/track/1f3DwpmnqbRFga6RY6b0Ac"
     },
     {
       "album": {

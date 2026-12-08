@@ -203,6 +203,24 @@
     },
     {
       "album": {
+        "name": "Give Me Five!",
+        "url": "https://open.spotify.com/album/0jY5AnyprRBeYUabUXOSUH"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200853,
+      "name": "Ao no Hitokoma",
+      "url": "https://open.spotify.com/track/6tVSs7RA6pcQZmzLKIeTu4"
+    },
+    {
+      "album": {
         "name": "Blue Velvet - From CrosSing",
         "url": "https://open.spotify.com/album/6mjKUEAq098eWWgu5qze1Q"
       },
@@ -1276,7 +1294,7 @@
       ],
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 180480,
       "name": "HYPE ALIVE",
       "url": "https://open.spotify.com/track/1jsVXC1HPMtL6hYvOw96Ej"
@@ -1294,7 +1312,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 180480,
       "name": "HYPE ALIVE",
       "url": "https://open.spotify.com/track/28L7x5dJ7BmMUkieFUdCep"
@@ -1824,10 +1842,28 @@
       ],
       "date_added": "2024-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 216266,
       "name": "Rock the Floor",
       "url": "https://open.spotify.com/track/7dAWXVaKV6rlzHjk5cru7g"
+    },
+    {
+      "album": {
+        "name": "Give Me Five!",
+        "url": "https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216266,
+      "name": "Rock the Floor",
+      "url": "https://open.spotify.com/track/7yw41qtxrLnpgadBA46UYr"
     },
     {
       "album": {
@@ -2604,7 +2640,7 @@
       ],
       "date_added": "2024-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 200853,
       "name": "\u9752\u306e\u4e00\u30b3\u30de",
       "url": "https://open.spotify.com/track/6rTYNf6AmB64jbmSbt6JUw"

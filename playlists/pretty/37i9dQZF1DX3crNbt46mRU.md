@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Jul, Helene Fischer, GIMS, Mike Candys, Dardan, Paula Hartmann & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,591 likes - 91 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,583 likes - 91 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

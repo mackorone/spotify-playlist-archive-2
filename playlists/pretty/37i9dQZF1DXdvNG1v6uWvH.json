@@ -1,6 +1,6 @@
 {
   "description": "Loksins New Music Friday! N\u00fd t\u00f3nlist fr\u00e1 Slayyyter, SIENNA SPIRO og m\u00f6rgum fleirum!",
-  "num_followers": 9747,
+  "num_followers": 9746,
   "original_name": "New Music Friday Iceland",
   "owner": {
     "name": "Spotify",
@@ -307,6 +307,22 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
+        "name": "FRESH (Deluxe)",
+        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
+      },
+      "artists": [
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "duration_ms": 170666,
+      "name": "Mr. Do Something",
+      "url": "https://open.spotify.com/track/2c8pFKqUwECpdUCdiSDOwq"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
         "name": "PLASTERBOY",
         "url": "https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk"
       },
@@ -323,22 +339,6 @@
       "duration_ms": 292173,
       "name": "blue eyes",
       "url": "https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz"
-    },
-    {
-      "added_at": "2026-12-04 00:00:08",
-      "album": {
-        "name": "FRESH (Deluxe)",
-        "url": "https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP"
-      },
-      "artists": [
-        {
-          "name": "Lil Baby",
-          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
-        }
-      ],
-      "duration_ms": 170666,
-      "name": "Mr. Do Something",
-      "url": "https://open.spotify.com/track/2c8pFKqUwECpdUCdiSDOwq"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -391,6 +391,22 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
+        "name": "Life Extension",
+        "url": "https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF"
+      },
+      "artists": [
+        {
+          "name": "Partiboi69",
+          "url": "https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL"
+        }
+      ],
+      "duration_ms": 240001,
+      "name": "Baby",
+      "url": "https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
         "name": "industry plant",
         "url": "https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY"
       },
@@ -407,22 +423,6 @@
       "duration_ms": 120819,
       "name": "tu d\u00e9gages (JTWYA)",
       "url": "https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx"
-    },
-    {
-      "added_at": "2026-12-04 00:00:08",
-      "album": {
-        "name": "Life Extension",
-        "url": "https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF"
-      },
-      "artists": [
-        {
-          "name": "Partiboi69",
-          "url": "https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL"
-        }
-      ],
-      "duration_ms": 240001,
-      "name": "Baby",
-      "url": "https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -515,22 +515,6 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
-        "name": "Portal (The Otherside)",
-        "url": "https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc"
-      },
-      "artists": [
-        {
-          "name": "Balu Brigada",
-          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
-        }
-      ],
-      "duration_ms": 128000,
-      "name": "But I Do",
-      "url": "https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N"
-    },
-    {
-      "added_at": "2026-12-04 00:00:08",
-      "album": {
         "name": "Eurostar",
         "url": "https://open.spotify.com/album/1XlzVJYdIl66wj2AKs8bus"
       },
@@ -543,6 +527,22 @@
       "duration_ms": 169013,
       "name": "Eurostar",
       "url": "https://open.spotify.com/track/0g0rBGeuYQt3UiYRM6VA0N"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
+        "name": "Portal (The Otherside)",
+        "url": "https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc"
+      },
+      "artists": [
+        {
+          "name": "Balu Brigada",
+          "url": "https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2"
+        }
+      ],
+      "duration_ms": 128000,
+      "name": "But I Do",
+      "url": "https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N"
     },
     {
       "added_at": "2026-12-04 00:00:08",

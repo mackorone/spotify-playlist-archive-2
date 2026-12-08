@@ -186,6 +186,24 @@
     {
       "album": {
         "name": "Shingeki no Kiseki",
+        "url": "https://open.spotify.com/album/4YsgCmHIRwFV6n0gT6vhGh"
+      },
+      "artists": [
+        {
+          "name": "Linked Horizon",
+          "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 306480,
+      "name": "Guren no Zahyo",
+      "url": "https://open.spotify.com/track/4uMEel3TRiWwH0h4oKGaGu"
+    },
+    {
+      "album": {
+        "name": "Shingeki no Kiseki",
         "url": "https://open.spotify.com/album/24pr7CLiiJk8rUsXcocSA4"
       },
       "artists": [
@@ -376,7 +394,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 319253,
       "name": "Kanojo wa Tsumetai Hitsugi no Nakade",
       "url": "https://open.spotify.com/track/5HHwOoyT8HPyK0vVJYzpi2"
@@ -790,7 +808,7 @@
       ],
       "date_added": "2022-12-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 687298,
       "name": "\u30eb\u30af\u30bb\u30f3\u30c0\u30eb\u30af\u7d00\u884c",
       "url": "https://open.spotify.com/track/0PbbrQy8ZkdRf5PDyXXcgN"
@@ -1006,7 +1024,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 306480,
       "name": "\u7d05\u84ee\u306e\u5ea7\u6a19",
       "url": "https://open.spotify.com/track/7FiCAJ6ewTg9YWRX92guIc"
@@ -1024,7 +1042,7 @@
       ],
       "date_added": "2022-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 326693,
       "name": "\u7d14\u611b(\u30cf\u30fc\u30c8\u30de\u30fc\u30af) \u5341\u5b57\u7832\u706b - Long Version",
       "url": "https://open.spotify.com/track/46XjX7wpNSn1RTWTVQDitD"

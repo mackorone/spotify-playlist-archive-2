@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0TrWIhtmeqJ.md) - [plain]
 
 > For the new generation of trendsetters coming through, we move\. Cover: deathtoricky
 
-[Spotify](https://open.spotify.com/user/spotify) - 99,687 likes - 60 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 99,689 likes - 60 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [like this like that](https://open.spotify.com/track/6t8V4vcSAkmLpoVlgAfPYp) | [deathtoricky](https://open.spotify.com/artist/2dj6hqelYanB2vqOgf1O4T), [YT](https://open.spotify.com/artist/0YsYhESxyHC1kuMm9Mbm3C) | [lifetoricky](https://open.spotify.com/album/450HUKV27VrW7Ow7BWnykT) | 2:33 |
-| 2 | [i really liike u](https://open.spotify.com/track/7KOccEv2Scm9W5WaPXPzbC) | [KTmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [i really liike u](https://open.spotify.com/album/3rrkwIwuhIlUBaoPo8viGD) | 2:04 |
+| 2 | [i really liike u](https://open.spotify.com/track/7KOccEv2Scm9W5WaPXPzbC) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [i really liike u](https://open.spotify.com/album/3rrkwIwuhIlUBaoPo8viGD) | 2:04 |
 | 3 | [WHAT I DO](https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [WHAT I DO](https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B) | 2:40 |
 | 4 | [What Now ?](https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq) | [fakemink](https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi) | [What Now ?](https://open.spotify.com/album/5LkWlnabGtHMArFuot30wo) | 2:56 |
 | 5 | [Manny Made](https://open.spotify.com/track/5ABg64jiSnFeuzDkKmCZPX) | [Suggz](https://open.spotify.com/artist/02ZY7mXbBycRP7fW3PszQT), [Aitch](https://open.spotify.com/artist/2PJEagPIxaBugeMjIyKVXF) | [Manny Made](https://open.spotify.com/album/2ipfr8s0EsG4ggwR9Ettek) | 2:16 |

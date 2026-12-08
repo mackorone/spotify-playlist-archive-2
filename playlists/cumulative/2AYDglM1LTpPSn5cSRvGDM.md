@@ -4,7 +4,7 @@
 
 > The best Progressive House in the scene\. <a href="https://ffm.link/9o81evb/">Instagram</a>, <a href="https://ffm.link/xjgmb7">Website, </a><a href="https://ffm.link/bknqm1j">Merch</a>
 
-327 songs - 18 hr 56 min
+328 songs - 19 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -242,6 +242,7 @@
 | [Rebellion](https://open.spotify.com/track/4lxMw8U0kAvE1kO7jdGs6V) | [Avenue One](https://open.spotify.com/artist/36aAN3R8JUJBcInylswfxA) | [Colorize Club Curations 02 by Estiva](https://open.spotify.com/album/5oDJBPAbuqMWvgTn08VmLn) | 3:17 | 2026-10-23 |  |
 | [Repeater \- Einmusik Remix](https://open.spotify.com/track/06dth88m6vDY5LFMZ7cobm) | [Estiva](https://open.spotify.com/artist/1ltDgA6tV4utKM6y1BOYIE), [Einmusik](https://open.spotify.com/artist/1LXTXZjheh25pXMEUT9iC1) | [Repeater \(Einmusik Remix\)](https://open.spotify.com/album/0kive9rpF9C8EjnZCBJgwx) | 4:02 | 2026-10-05 |  |
 | [Reverie](https://open.spotify.com/track/6DVcWHFRd14BIgYNU6VK5r) | [Pete K](https://open.spotify.com/artist/2kwivERZbT1vThOGo32Wx6) | [Colorize Club Curations 02 by Estiva](https://open.spotify.com/album/5oDJBPAbuqMWvgTn08VmLn) | 3:32 | 2026-10-23 |  |
+| [Rivers](https://open.spotify.com/track/5VCbj07ZzJ2ncOfXR6qwHf) | [L.GU.](https://open.spotify.com/artist/5HLFjiA44P1kaJHdoOfhHt), [LAR](https://open.spotify.com/artist/2w3NdJswSn39l3TU9vIRq0), [Ben Cina](https://open.spotify.com/artist/5Hza94KbktxYpmHm6T8oj2) | [Mirage Reflections](https://open.spotify.com/album/3wyoaoTL7eg9AlF4FWReYu) | 4:22 | 2026-12-07 |  |
 | [Run](https://open.spotify.com/track/6kH58ciITQKhQ6x5kYQjPD) | [ItsArius](https://open.spotify.com/artist/6ObJnVTLETeHSeKhYreB27), [Dinia](https://open.spotify.com/artist/12oUavIPPItdgJDNyuAlag) | [Run](https://open.spotify.com/album/7BqoBqQfo0DQiYgZ6dNXWv) | 3:30 | 2025-11-14 | 2026-01-15 |
 | [Running](https://open.spotify.com/track/5yjdwwA23Jtbwe8Sfs31gQ) | [Northbound](https://open.spotify.com/artist/6KCuLoN1z3hqwIagUq3FRr), [Carolina Eymann](https://open.spotify.com/artist/1Ag14g2DYmZbOgIK1r5a5g), [Mnexsis](https://open.spotify.com/artist/1rMPHZlV3URryBScHKjHct) | [Running](https://open.spotify.com/album/2imxQAxxG16Xf9Vuk5zE5h) | 3:35 | 2025-07-11 | 2025-11-08 |
 | [RVN \(Raven\)](https://open.spotify.com/track/0SWSe8vswFpBkStUsi8k6L) | [Tiësto](https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z) | [RVN \(Raven\)](https://open.spotify.com/album/16vSagAxXhiKV3F1ONz5yB) | 2:53 | 2025-10-10 | 2026-02-28 |

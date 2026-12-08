@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8C585qnMYHP.md) - [plain]
 
 > The 75 best experimental songs from new, independent artists in 2026, as chosen by our editors\. Cover: KatzPascale
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,601 likes - 75 songs - 5 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,649 likes - 75 songs - 5 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

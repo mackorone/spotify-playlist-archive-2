@@ -2,7 +2,7 @@
 
 ### [Top Brasil](https://open.spotify.com/playlist/37i9dQZF1DX0FOF1IUWK1W)
 
-> MC Jvila, KayBlack, Veigh, Vulgo FK e os maiores hits do país\. O que tá bombando tá aqui.
+> DG e Batidão Stronda, Mc Livinho, MC Jvila, Mc Don Juan, DLIMA7, Davi Motta, Iguzin, Mc Davi, Gaab, MC Dricka, MC Mari, Mc Lele JP e os maiores hits do país\. O que tá bombando tá aqui.
 
 790 songs - 1 day 16 hr 2 min
 

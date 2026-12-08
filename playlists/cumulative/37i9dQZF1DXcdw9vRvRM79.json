@@ -149,6 +149,24 @@
     },
     {
       "album": {
+        "name": "Altitudinous",
+        "url": "https://open.spotify.com/album/27hiqFXnA0xSGXfstLLEdA"
+      },
+      "artists": [
+        {
+          "name": "Elevated States",
+          "url": "https://open.spotify.com/artist/7ylpJybZ4ixg9kzdnWBDQQ"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147750,
+      "name": "Altitudinous",
+      "url": "https://open.spotify.com/track/6TqyjTkDju6VCiPqA8Z9mF"
+    },
+    {
+      "album": {
         "name": "Massima Calma",
         "url": "https://open.spotify.com/album/35Ual1h57LWz1JcJBtwJ27"
       },
@@ -560,7 +578,7 @@
       ],
       "date_added": "2025-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 153228,
       "name": "Blossom Droplets",
       "url": "https://open.spotify.com/track/6uqJSFMO9XDVDSBFCOqxfc"
@@ -830,7 +848,7 @@
       ],
       "date_added": "2024-01-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 129825,
       "name": "Calm Rain",
       "url": "https://open.spotify.com/track/2nTHw14msDQ9sco7fcUidP"
@@ -1035,6 +1053,24 @@
     },
     {
       "album": {
+        "name": "Chispa (Beta 77.5Hz-98.6Hz)",
+        "url": "https://open.spotify.com/album/1CMK3kTPzSZEYHHnnbfq5o"
+      },
+      "artists": [
+        {
+          "name": "Aura Infinita",
+          "url": "https://open.spotify.com/artist/7aFdL0v5llwXKTabQr6nnD"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140936,
+      "name": "Chispa (Beta 77.5Hz-98.6Hz)",
+      "url": "https://open.spotify.com/track/0rYJ47hFDCGXvZrmdTbCof"
+    },
+    {
+      "album": {
         "name": "Returning to the Moment & Circle of Solitude",
         "url": "https://open.spotify.com/album/15OItHbcXHD0A2Rs9leWEh"
       },
@@ -1172,7 +1208,7 @@
       ],
       "date_added": "2024-03-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 186000,
       "name": "Colline",
       "url": "https://open.spotify.com/track/40GXN1slZTEaXCoacjuocx"
@@ -1536,7 +1572,7 @@
       ],
       "date_added": "2023-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 160031,
       "name": "Easean",
       "url": "https://open.spotify.com/track/0lGKFD67rs8ZZq2HsU9EI0"
@@ -1705,6 +1741,24 @@
     },
     {
       "album": {
+        "name": "Equilibrio (432Hz)",
+        "url": "https://open.spotify.com/album/1XAG7w44rS43dIe7eeeBlS"
+      },
+      "artists": [
+        {
+          "name": "Svara Mandala",
+          "url": "https://open.spotify.com/artist/6zmP8t7JV87fKWNXIEpBoI"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161225,
+      "name": "Equilibrio (432Hz)",
+      "url": "https://open.spotify.com/track/4VLXYWueeVWcqFuXnrsOdZ"
+    },
+    {
+      "album": {
         "name": "The Enchanted Forest",
         "url": "https://open.spotify.com/album/4TSyvNaMQSh2DDn1kaSMcU"
       },
@@ -1864,6 +1918,24 @@
       "duration_ms": 168695,
       "name": "Eurage",
       "url": "https://open.spotify.com/track/1IRODNKLjA8sqEAU4ITUlB"
+    },
+    {
+      "album": {
+        "name": "Every Drop",
+        "url": "https://open.spotify.com/album/0LHtgjpBjteR21HQRiPugF"
+      },
+      "artists": [
+        {
+          "name": "Max Moller",
+          "url": "https://open.spotify.com/artist/0gMFBXqBiYu46TA6G2fr1X"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165124,
+      "name": "Every Drop",
+      "url": "https://open.spotify.com/track/2mHXL4Je9l4NFmsLBjJZzp"
     },
     {
       "album": {
@@ -2544,7 +2616,7 @@
       ],
       "date_added": "2024-01-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 188974,
       "name": "Ignis Nox",
       "url": "https://open.spotify.com/track/3Hq4spTNUQztXYvXHcaCOV"
@@ -3289,6 +3361,24 @@
     },
     {
       "album": {
+        "name": "Moss &Stone",
+        "url": "https://open.spotify.com/album/6d84lNi1k9zFMfLRRW7rGa"
+      },
+      "artists": [
+        {
+          "name": "Auriclauss",
+          "url": "https://open.spotify.com/artist/6aJK1cc2mYQhoCIzW6q8uH"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146690,
+      "name": "Moss &Stone",
+      "url": "https://open.spotify.com/track/57P9u6BaspmrwEqlof8kB8"
+    },
+    {
+      "album": {
         "name": "Moss Array",
         "url": "https://open.spotify.com/album/2ge11SsbPCABrJz1H87VdH"
       },
@@ -3556,6 +3646,24 @@
       "duration_ms": 182000,
       "name": "One In All (Rainforest 432 Hz)",
       "url": "https://open.spotify.com/track/1mRrap2H5etyXZaOXRRCRc"
+    },
+    {
+      "album": {
+        "name": "Pale Canopy",
+        "url": "https://open.spotify.com/album/77q7wlnnb4OOyupGWN1qXz"
+      },
+      "artists": [
+        {
+          "name": "NatuREM",
+          "url": "https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186500,
+      "name": "Pale Canopy (in the Rain)",
+      "url": "https://open.spotify.com/track/3uWW9kv2yqopZnuFsmA6lK"
     },
     {
       "album": {
@@ -3898,6 +4006,24 @@
       "duration_ms": 156000,
       "name": "Rain Drones",
       "url": "https://open.spotify.com/track/0rdXmSHQcubaNQJFUnBAwi"
+    },
+    {
+      "album": {
+        "name": "Rain Ferns",
+        "url": "https://open.spotify.com/album/1WSlFpjxPKH8s1RAWXJiHb"
+      },
+      "artists": [
+        {
+          "name": "Rivers Of Time",
+          "url": "https://open.spotify.com/artist/01HPpfT387ULSdN6EztPip"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158000,
+      "name": "Rain Ferns",
+      "url": "https://open.spotify.com/track/4ZIqDLE9tqS9XI0JTlVi7S"
     },
     {
       "album": {
@@ -4510,6 +4636,24 @@
       "duration_ms": 187500,
       "name": "Silent Currents",
       "url": "https://open.spotify.com/track/7H1X28zSz7QeinZLNOzMac"
+    },
+    {
+      "album": {
+        "name": "Silent Movement",
+        "url": "https://open.spotify.com/album/73O3HDXlfXwBpIbr8hVGbj"
+      },
+      "artists": [
+        {
+          "name": "Fravula",
+          "url": "https://open.spotify.com/artist/4sO8xUAbF7Vfzoyiy5tYZj"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149699,
+      "name": "Silent Movement",
+      "url": "https://open.spotify.com/track/03r1o4ApxLiAEbdNcOPidQ"
     },
     {
       "album": {
@@ -5862,6 +6006,24 @@
       "duration_ms": 162000,
       "name": "Winter Rain",
       "url": "https://open.spotify.com/track/58Wm6jxaFMfKAC1uiyC4AO"
+    },
+    {
+      "album": {
+        "name": "Zephyr",
+        "url": "https://open.spotify.com/album/2SKISTx1EAoY3OFHiycc3d"
+      },
+      "artists": [
+        {
+          "name": "Cedric Noir",
+          "url": "https://open.spotify.com/artist/7II9qNGFOXWT94x0igdTr8"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191000,
+      "name": "Zephyr",
+      "url": "https://open.spotify.com/track/7tOKj0Q0iF5N0P86QINQjD"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOiy3rOFsDS.md) - [plain]
 
 > Romance a la antigüita con Valdo Rodríguez y Wuicho Kun en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 532,463 likes - 100 songs - 5 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 531,624 likes - 100 songs - 5 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOiy3rOFsDS.md) - [plain]
 | 96 | [México no es nada sin ti](https://open.spotify.com/track/4cJr9Kk0Sig1ZvPVfewLR6) | [La Bruja de Texcoco](https://open.spotify.com/artist/7gnuQGVeNQv0QTjZ5QLHpu) | [México no es nada sin ti](https://open.spotify.com/album/5QGumVuYhqDMZeXjOMfeEX) | 3:27 |
 | 97 | [Caso Cerrado](https://open.spotify.com/track/5ufFr8RZTUaR6onPwL4vQb) | [Marissa Mur](https://open.spotify.com/artist/5kt4v3JNtP8svtTI8PDFOT), [Jósean Log](https://open.spotify.com/artist/1LMyTeRhjaitILs98h3MaF) | [Caso Cerrado](https://open.spotify.com/album/4QyAhMcjSCY1OjNMfIgSuq) | 3:09 |
 | 98 | [Por Debajo de la Mesa](https://open.spotify.com/track/3DhB2He4Zi1TQe8YqJ3167) | [Carlos Ponce](https://open.spotify.com/artist/4ff5IojFqry4841QjwULTV) | [Boleros](https://open.spotify.com/album/58MCZcbUtpCZO2AxzN6ft2) | 3:17 |
-| 99 | [Cenicero](https://open.spotify.com/track/7zUFhXRcQ9CiswkoiSGnZ9) | [Diana Meril](https://open.spotify.com/artist/2VzNlNyc9lEAKr7wjKnTlo) | [Cenicero](https://open.spotify.com/album/5iT7CyiJDHVZxOyLWlxV07) | 3:12 |
+| 99 | [Arrancando Flores](https://open.spotify.com/track/3mBGB9VB86DA220iGo9uIA) | [Escarlata](https://open.spotify.com/artist/6eDMcSQvrGt2zoVFSIwmgZ) | [Escarlata](https://open.spotify.com/album/6dHtfspjlnEwvbCoKc1NYT) | 2:30 |
 | 100 | [qué triste, qué desastre \(bolero\)](https://open.spotify.com/track/4UVaHNLL9WLObHhYpjvdJY) | [Çantamarta](https://open.spotify.com/artist/5Ayb9yqemFxECJB8LEG8ln), [Jerry Di](https://open.spotify.com/artist/7f02bxFbZIOVdSbYRNYvLT) | [nomeolvides](https://open.spotify.com/album/3RuMWGbodLpBMlUzJ2VchT) | 2:59 |
 
 Snapshot ID: `AAAAAEtl0cIowRgUkzGQXIwl4qU4dJSx`

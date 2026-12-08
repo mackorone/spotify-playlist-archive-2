@@ -827,6 +827,24 @@
     },
     {
       "album": {
+        "name": "Complicated",
+        "url": "https://open.spotify.com/album/7yLR0y5Sdax67iCpweIPBJ"
+      },
+      "artists": [
+        {
+          "name": "frank",
+          "url": "https://open.spotify.com/artist/5qN7BfiG0nAemesXHjJpUb"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185717,
+      "name": "Complicated",
+      "url": "https://open.spotify.com/track/0o8HzZk4k49TgxNUOp1d6r"
+    },
+    {
+      "album": {
         "name": "Devil's Got Your Gold",
         "url": "https://open.spotify.com/album/2aAmkJUKCQdkiEBRUTGErp"
       },
@@ -838,7 +856,7 @@
       ],
       "date_added": "2024-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 232840,
       "name": "Complicated",
       "url": "https://open.spotify.com/track/0q5e7MQkxdsjyXvi0R9r9x"
@@ -4810,7 +4828,7 @@
       ],
       "date_added": "2024-08-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 181341,
       "name": "Tonight (D.I.Y.A)",
       "url": "https://open.spotify.com/track/1FYAysfZgA82W5QA8SwdwI"

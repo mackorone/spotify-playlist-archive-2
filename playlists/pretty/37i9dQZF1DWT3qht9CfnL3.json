@@ -1,6 +1,6 @@
 {
   "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 Nasty Vato ",
-  "num_followers": 313032,
+  "num_followers": 313037,
   "original_name": "El Diablo Viste a La Gama ",
   "owner": {
     "name": "Spotify",
@@ -387,6 +387,34 @@
     {
       "added_at": "2026-12-04 20:06:06",
       "album": {
+        "name": "Mani\u00e1tica",
+        "url": "https://open.spotify.com/album/5x5ftt025tns3yVYImwuwI"
+      },
+      "artists": [
+        {
+          "name": "El Malilla",
+          "url": "https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly"
+        },
+        {
+          "name": "De La Ghetto",
+          "url": "https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb"
+        },
+        {
+          "name": "Jowell",
+          "url": "https://open.spotify.com/artist/6TASDj2ogOKQptnxgEvrcP"
+        },
+        {
+          "name": "Dj Hate",
+          "url": "https://open.spotify.com/artist/0CE9Pp45uCrBkCsL4COjfS"
+        }
+      ],
+      "duration_ms": 200911,
+      "name": "Mani\u00e1tica",
+      "url": "https://open.spotify.com/track/49PGN1jRbJ2Qk2izoGzv5r"
+    },
+    {
+      "added_at": "2026-12-04 20:06:06",
+      "album": {
         "name": "Ronroneame (Remix)",
         "url": "https://open.spotify.com/album/3X1zZAbQqANWThAyGreonG"
       },
@@ -419,34 +447,6 @@
       "duration_ms": 208800,
       "name": "Ronroneame - Remix",
       "url": "https://open.spotify.com/track/2OIAZwUVdcA69G4swtCbSx"
-    },
-    {
-      "added_at": "2026-12-04 20:06:06",
-      "album": {
-        "name": "Mani\u00e1tica",
-        "url": "https://open.spotify.com/album/5x5ftt025tns3yVYImwuwI"
-      },
-      "artists": [
-        {
-          "name": "El Malilla",
-          "url": "https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly"
-        },
-        {
-          "name": "De La Ghetto",
-          "url": "https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb"
-        },
-        {
-          "name": "Jowell",
-          "url": "https://open.spotify.com/artist/6TASDj2ogOKQptnxgEvrcP"
-        },
-        {
-          "name": "Dj Hate",
-          "url": "https://open.spotify.com/artist/0CE9Pp45uCrBkCsL4COjfS"
-        }
-      ],
-      "duration_ms": 200911,
-      "name": "Mani\u00e1tica",
-      "url": "https://open.spotify.com/track/49PGN1jRbJ2Qk2izoGzv5r"
     },
     {
       "added_at": "2026-12-04 20:06:06",
@@ -743,30 +743,6 @@
     {
       "added_at": "2026-12-04 20:06:06",
       "album": {
-        "name": "Los M\u00e1s Sueltos (Remix)",
-        "url": "https://open.spotify.com/album/6nBwbdfslYHIXl4khw2ssR"
-      },
-      "artists": [
-        {
-          "name": "Joss ML",
-          "url": "https://open.spotify.com/artist/1iwzxDCn3LikHvzTC3OFZA"
-        },
-        {
-          "name": "El Malilla",
-          "url": "https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly"
-        },
-        {
-          "name": "Fuentes Prod",
-          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
-        }
-      ],
-      "duration_ms": 179294,
-      "name": "Los M\u00e1s Sueltos - Remix",
-      "url": "https://open.spotify.com/track/07KsWpzh1iP6OiUgcwc5rH"
-    },
-    {
-      "added_at": "2026-12-04 20:06:06",
-      "album": {
         "name": "MODO CHAKALON",
         "url": "https://open.spotify.com/album/5EBFVJPchw9dyLJRrzc3qr"
       },
@@ -787,6 +763,30 @@
       "duration_ms": 159612,
       "name": "MODO CHAKALON",
       "url": "https://open.spotify.com/track/4E8dl7KQEDxLy8sGmiSefU"
+    },
+    {
+      "added_at": "2026-12-04 20:06:06",
+      "album": {
+        "name": "Los M\u00e1s Sueltos (Remix)",
+        "url": "https://open.spotify.com/album/6nBwbdfslYHIXl4khw2ssR"
+      },
+      "artists": [
+        {
+          "name": "Joss ML",
+          "url": "https://open.spotify.com/artist/1iwzxDCn3LikHvzTC3OFZA"
+        },
+        {
+          "name": "El Malilla",
+          "url": "https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly"
+        },
+        {
+          "name": "Fuentes Prod",
+          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
+        }
+      ],
+      "duration_ms": 179294,
+      "name": "Los M\u00e1s Sueltos - Remix",
+      "url": "https://open.spotify.com/track/07KsWpzh1iP6OiUgcwc5rH"
     },
     {
       "added_at": "2026-12-04 20:06:06",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-12-04 20:06:06",
       "album": {
-        "name": "candyOperreo",
-        "url": "https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD"
-      },
-      "artists": [
-        {
-          "name": "Jose Alatorre",
-          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
-        }
-      ],
-      "duration_ms": 120479,
-      "name": "candyOperreo",
-      "url": "https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113"
-    },
-    {
-      "added_at": "2026-12-04 20:06:06",
-      "album": {
         "name": "CACHETONA",
         "url": "https://open.spotify.com/album/5rIoD8uCYOPj27Z13wQhnc"
       },
@@ -879,18 +863,18 @@
     {
       "added_at": "2026-12-04 20:06:06",
       "album": {
-        "name": "Los Extraterrestres - Otra Dimension",
-        "url": "https://open.spotify.com/album/6cM4MzyjtE9hJqOEFOjlTL"
+        "name": "candyOperreo",
+        "url": "https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD"
       },
       "artists": [
         {
-          "name": "Wisin & Yandel",
-          "url": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
+          "name": "Jose Alatorre",
+          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
         }
       ],
-      "duration_ms": 169320,
-      "name": "Aprovechalo",
-      "url": "https://open.spotify.com/track/1Lemz4ontF9cKujEkDWiBO"
+      "duration_ms": 120479,
+      "name": "candyOperreo",
+      "url": "https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113"
     },
     {
       "added_at": "2026-12-04 20:06:06",
@@ -915,6 +899,22 @@
       "duration_ms": 143428,
       "name": "SOPERUTANA",
       "url": "https://open.spotify.com/track/0nSgfgv1r9iABqSf3PSTve"
+    },
+    {
+      "added_at": "2026-12-04 20:06:06",
+      "album": {
+        "name": "Los Extraterrestres - Otra Dimension",
+        "url": "https://open.spotify.com/album/6cM4MzyjtE9hJqOEFOjlTL"
+      },
+      "artists": [
+        {
+          "name": "Wisin & Yandel",
+          "url": "https://open.spotify.com/artist/1wZtkThiXbVNtj6hee6dz9"
+        }
+      ],
+      "duration_ms": 169320,
+      "name": "Aprovechalo",
+      "url": "https://open.spotify.com/track/1Lemz4ontF9cKujEkDWiBO"
     },
     {
       "added_at": "2026-12-04 20:06:06",
@@ -1051,26 +1051,6 @@
     {
       "added_at": "2026-12-04 20:06:06",
       "album": {
-        "name": "Vampira",
-        "url": "https://open.spotify.com/album/5NTud0xsThhQxvuNL8IP30"
-      },
-      "artists": [
-        {
-          "name": "El High",
-          "url": "https://open.spotify.com/artist/1LViN9Xsu9YIMN6IZJk8Bp"
-        },
-        {
-          "name": "Novato El Flow",
-          "url": "https://open.spotify.com/artist/0DZQelzQbikGV45xMMPMjP"
-        }
-      ],
-      "duration_ms": 129717,
-      "name": "Vampira",
-      "url": "https://open.spotify.com/track/6w9mqbeS37d6Z0uKXsbHKT"
-    },
-    {
-      "added_at": "2026-12-04 20:06:06",
-      "album": {
         "name": "Sale Sale Reggaeton Dembow",
         "url": "https://open.spotify.com/album/4UAus8MDHFQcd0jkFouJn7"
       },
@@ -1087,6 +1067,26 @@
       "duration_ms": 130186,
       "name": "Sale Sale Reggaeton Dembow",
       "url": "https://open.spotify.com/track/51UgeSPElclgVI3gosZSNu"
+    },
+    {
+      "added_at": "2026-12-04 20:06:06",
+      "album": {
+        "name": "Vampira",
+        "url": "https://open.spotify.com/album/5NTud0xsThhQxvuNL8IP30"
+      },
+      "artists": [
+        {
+          "name": "El High",
+          "url": "https://open.spotify.com/artist/1LViN9Xsu9YIMN6IZJk8Bp"
+        },
+        {
+          "name": "Novato El Flow",
+          "url": "https://open.spotify.com/artist/0DZQelzQbikGV45xMMPMjP"
+        }
+      ],
+      "duration_ms": 129717,
+      "name": "Vampira",
+      "url": "https://open.spotify.com/track/6w9mqbeS37d6Z0uKXsbHKT"
     }
   ],
   "unique_name": "El Diablo Viste a La Gama ",

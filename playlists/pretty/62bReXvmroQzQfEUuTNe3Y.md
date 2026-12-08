@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/62bReXvmroQzQfEUuTNe3Y.md) - [plain](/playlists/plain/62bReXvmroQzQfEUuTNe3Y) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/62bReXvmroQzQfEUuTNe3Y)
 
-### [Chill House 2026](https://open.spotify.com/playlist/62bReXvmroQzQfEUuTNe3Y)
+### [Chill House 2027](https://open.spotify.com/playlist/62bReXvmroQzQfEUuTNe3Y)
 
-> Chill tracks to vibe or relax to in 2026\. Updated weekly!
+> Chill tracks to vibe or relax to in 2027\. Updated weekly!
 
-[selected.](https://open.spotify.com/user/selectedbase) - 2,069,520 likes - 161 songs - 8 hr 4 min
+[selected.](https://open.spotify.com/user/selectedbase) - 2,069,956 likes - 161 songs - 8 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -170,4 +170,4 @@ pretty - [cumulative](/playlists/cumulative/62bReXvmroQzQfEUuTNe3Y.md) - [plain]
 | 160 | [Caught in a Dream](https://open.spotify.com/track/2aahxM4jGWFWgMzmHpelAR) | [PALASTIC](https://open.spotify.com/artist/6OFZSmtxDquMkX2XZJSN6y), [LissA](https://open.spotify.com/artist/6aAestjbtEbALwyIYPg8Na) | [Caught in a Dream](https://open.spotify.com/album/7mGJVmWc4oVS9LUwGVO20x) | 2:45 |
 | 161 | [Until We Leave the Ground \- Steve James Remix](https://open.spotify.com/track/1qcxoSRrWRDxvOCHVit2of) | [Emmit Fenn](https://open.spotify.com/artist/3VVLqeEqQQqTgT8YhfY9Z6), [Steve James](https://open.spotify.com/artist/7k8z1Z8hQqKnLLMQ5Ihzjk) | [Far from Here \(The Remix Album\)](https://open.spotify.com/album/0wi2YmWEKfm2g0YuvCMcUH) | 3:17 |
 
-Snapshot ID: `AAARk/jEOnCqmID2nMQHItE/+ymKWGS2`
+Snapshot ID: `AAARlddu7TkP6MAH2j8Vr6dTHCBrL9jR`

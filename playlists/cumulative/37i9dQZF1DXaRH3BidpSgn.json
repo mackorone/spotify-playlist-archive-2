@@ -5,6 +5,28 @@
   "tracks": [
     {
       "album": {
+        "name": "Press R For Galaxy Bar",
+        "url": "https://open.spotify.com/album/5G1KuAEpzgHWwyYa6OiBKB"
+      },
+      "artists": [
+        {
+          "name": "Dntel",
+          "url": "https://open.spotify.com/artist/1jf3CssdtSksxNa3uIpPzS"
+        },
+        {
+          "name": "Superpitcher",
+          "url": "https://open.spotify.com/artist/55BdmUTmTmoUNOFQxm54k5"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 427626,
+      "name": "(This Is) The Dream of Evan and Chan - Superpitcher Remix",
+      "url": "https://open.spotify.com/track/3VtfLZIXAl4hjuyR1vaXew"
+    },
+    {
+      "album": {
         "name": "Soul Patch EP",
         "url": "https://open.spotify.com/album/6VzPxMwFueuLpbaln7Bmso"
       },
@@ -16,7 +38,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 424347,
       "name": "A Bastard Work Is Never Done",
       "url": "https://open.spotify.com/track/79Ob4h5MqPCvWFljBSETNX"
@@ -34,7 +56,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 187755,
       "name": "ache",
       "url": "https://open.spotify.com/track/0TO07BSIrCMs9vf3Cm0NaX"
@@ -52,7 +74,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 492881,
       "name": "Adrenalin",
       "url": "https://open.spotify.com/track/3RHtJJIzbFx3uSyIFcnLDY"
@@ -70,7 +92,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 230000,
       "name": "Aestheti-Q",
       "url": "https://open.spotify.com/track/1W4HPbCzcoc4Pz9EOq0kCN"
@@ -154,7 +176,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 287424,
       "name": "Bi-elijah",
       "url": "https://open.spotify.com/track/7ew0KJ2Z6d2wpoYFTriF8C"
@@ -238,7 +260,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 187552,
       "name": "Blueprints of Us - Muddyoush Remix",
       "url": "https://open.spotify.com/track/5NhUWZUhpcSzrKPmsU5NUs"
@@ -260,6 +282,28 @@
       "duration_ms": 311000,
       "name": "Break Cycle",
       "url": "https://open.spotify.com/track/2SQKakluklgLJ70lbzxDep"
+    },
+    {
+      "album": {
+        "name": "jg",
+        "url": "https://open.spotify.com/album/5cxZwJZQ60UloQeadHuFrf"
+      },
+      "artists": [
+        {
+          "name": "Jacques Greene",
+          "url": "https://open.spotify.com/artist/0ygIgsjUzKivFgxgjQ9iV9"
+        },
+        {
+          "name": "crushed",
+          "url": "https://open.spotify.com/artist/5U7wHWp1AmjN0mzvAfA6YM"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247125,
+      "name": "Breathe - ft crushed",
+      "url": "https://open.spotify.com/track/4hJUI0nc1nLpqX1jS0fYJJ"
     },
     {
       "album": {
@@ -292,10 +336,32 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 378666,
       "name": "Cleanse",
       "url": "https://open.spotify.com/track/6AT7rT2IxJl9JC3KxezP3x"
+    },
+    {
+      "album": {
+        "name": "Close 2 Me (salute's infinite passion remix)",
+        "url": "https://open.spotify.com/album/25BoMJUJgmojxOO2clvamC"
+      },
+      "artists": [
+        {
+          "name": "Rochelle Jordan",
+          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
+        },
+        {
+          "name": "salute",
+          "url": "https://open.spotify.com/artist/1np8xozf7ATJZDi9JX8Dx5"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292160,
+      "name": "Close 2 Me - salute's infinite passion remix",
+      "url": "https://open.spotify.com/track/2BSRnmebXig2VIaqjSF2gA"
     },
     {
       "album": {
@@ -336,7 +402,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 774000,
       "name": "Crystal - Digweed & Muir Bedrock Mix",
       "url": "https://open.spotify.com/track/358ieIVIU59VvXe5obotgE"
@@ -644,7 +710,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 170316,
       "name": "i couldn't hold back (feat. George Riley)",
       "url": "https://open.spotify.com/track/3bPsM5sfpa4k4LwfARCrsy"
@@ -670,7 +736,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 235130,
       "name": "III. 2",
       "url": "https://open.spotify.com/track/61nVvGIL2AqrTdY91proVQ"
@@ -695,6 +761,24 @@
     },
     {
       "album": {
+        "name": "Iza",
+        "url": "https://open.spotify.com/album/1h7jsIfo0zY9u45IuwHEO1"
+      },
+      "artists": [
+        {
+          "name": "Map.ache",
+          "url": "https://open.spotify.com/artist/2enNMBArUbDhmTopWMVWHr"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 462773,
+      "name": "IZA",
+      "url": "https://open.spotify.com/track/0Nolr2aXds84IgkuGleFSj"
+    },
+    {
+      "album": {
         "name": "Jersey (feat. Jam City)",
         "url": "https://open.spotify.com/album/22bOXYUzbfAiHKDCJBGR0h"
       },
@@ -710,7 +794,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 210028,
       "name": "Jersey (feat. Jam City)",
       "url": "https://open.spotify.com/track/2edXxLt3xK8NR8uJ5yIxmk"
@@ -746,7 +830,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 128004,
       "name": "Let U Go",
       "url": "https://open.spotify.com/track/40TZnaw4eDPChJNHw2Swf3"
@@ -819,6 +903,24 @@
     },
     {
       "album": {
+        "name": "fabric presents Mount Kimbie (Mixed)",
+        "url": "https://open.spotify.com/album/5UkmiDSHUuzho7wsAKriDZ"
+      },
+      "artists": [
+        {
+          "name": "Mount Kimbie",
+          "url": "https://open.spotify.com/artist/3NUtpWpGDoffm3RCGhSHtl"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281027,
+      "name": "Monroe",
+      "url": "https://open.spotify.com/track/5U2moo730IxRjHSJukZhhF"
+    },
+    {
+      "album": {
         "name": "Move Time",
         "url": "https://open.spotify.com/album/17j3ldBZcSBEUAZbPMPC7z"
       },
@@ -859,6 +961,24 @@
     },
     {
       "album": {
+        "name": "Set Me Free",
+        "url": "https://open.spotify.com/album/6H69i1PwbYdTsX31bGgq7f"
+      },
+      "artists": [
+        {
+          "name": "Adiel",
+          "url": "https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281428,
+      "name": "Nightride",
+      "url": "https://open.spotify.com/track/58BrJRaKfA1JG8LNS7ww4r"
+    },
+    {
+      "album": {
         "name": "HEARTH SONGS",
         "url": "https://open.spotify.com/album/1tRCW1ppv8QYNdjDXUUSQz"
       },
@@ -888,7 +1008,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 145777,
       "name": "Obey",
       "url": "https://open.spotify.com/track/7miQVkdK7YtlxK0BzgYEWf"
@@ -960,7 +1080,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 434400,
       "name": "Placid Shimmers",
       "url": "https://open.spotify.com/track/2NeKt6clNJnKuqG5DpvoeZ"
@@ -1018,6 +1138,24 @@
       "duration_ms": 451127,
       "name": "Pressure",
       "url": "https://open.spotify.com/track/3sl4K2Skt38DSI8dkunjUV"
+    },
+    {
+      "album": {
+        "name": "Drive By Strokes / Primrose Mountain",
+        "url": "https://open.spotify.com/album/4fS08JJoAyyRnhLvEeNzNV"
+      },
+      "artists": [
+        {
+          "name": "Sam Girling",
+          "url": "https://open.spotify.com/artist/3zQO5XxE5WRRWqk58vt0dS"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196071,
+      "name": "Primrose Mountain",
+      "url": "https://open.spotify.com/track/59JupMSr1si0kk2YWx24GQ"
     },
     {
       "album": {
@@ -1120,7 +1258,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 415053,
       "name": "So Will Be Now...",
       "url": "https://open.spotify.com/track/2jpV3AxjRVaV5FMcD1FBmI"
@@ -1142,7 +1280,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 193176,
       "name": "Spirit Animal",
       "url": "https://open.spotify.com/track/7HqtL3uO7q4BaEnRotC2WZ"
@@ -1164,6 +1302,28 @@
       "duration_ms": 234586,
       "name": "Stay",
       "url": "https://open.spotify.com/track/42zNAZKGKyZG8dprZc7JCc"
+    },
+    {
+      "album": {
+        "name": "Summer Card",
+        "url": "https://open.spotify.com/album/3od5UAhncfYXEiHwkYqk0K"
+      },
+      "artists": [
+        {
+          "name": "SDK",
+          "url": "https://open.spotify.com/artist/7hN6wFQYdWHD7KnfV0CVnA"
+        },
+        {
+          "name": "Simone De Kunovich",
+          "url": "https://open.spotify.com/artist/6qEYuBlZWeehY6RxWCpA0r"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 366502,
+      "name": "Summer Card",
+      "url": "https://open.spotify.com/track/3Q0LhQkqusn71J7kkxcIZS"
     },
     {
       "album": {
@@ -1207,6 +1367,24 @@
     },
     {
       "album": {
+        "name": "Charger",
+        "url": "https://open.spotify.com/album/23AIm3BN1msdiVuv6mQURX"
+      },
+      "artists": [
+        {
+          "name": "Kelbin",
+          "url": "https://open.spotify.com/artist/08lwmg7ki4mdO5VN7cKdi6"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 272888,
+      "name": "Today",
+      "url": "https://open.spotify.com/track/2oXHdHXzSHh9VqrfvKgAni"
+    },
+    {
+      "album": {
         "name": "Truth Hz",
         "url": "https://open.spotify.com/album/0LfntsUD7vgn1kO3Way7tQ"
       },
@@ -1222,6 +1400,28 @@
       "duration_ms": 342000,
       "name": "Truth Hz",
       "url": "https://open.spotify.com/track/5V3b2o4AaAIx0lJF2Zbbs2"
+    },
+    {
+      "album": {
+        "name": "Turbo Dreams",
+        "url": "https://open.spotify.com/album/7a7GXx4O6zgLdQv67i4f2z"
+      },
+      "artists": [
+        {
+          "name": "Ellen Allien",
+          "url": "https://open.spotify.com/artist/5lsC3H1vh9YSRQckyGv0Up"
+        },
+        {
+          "name": "Apparat",
+          "url": "https://open.spotify.com/artist/40Ojab0UtVQFjA76qXr8Ot"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 412773,
+      "name": "Turbo Dreams - Long Version",
+      "url": "https://open.spotify.com/track/3l6wnbUK8IWQRaz8boDeS9"
     },
     {
       "album": {
@@ -1258,7 +1458,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 377538,
       "name": "Undo (Your Body)",
       "url": "https://open.spotify.com/track/75hIYCHHwBSkO3rU03zEqt"
@@ -1334,7 +1534,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-04",
+      "date_removed": null,
       "duration_ms": 248406,
       "name": "Way I Did",
       "url": "https://open.spotify.com/track/7qW05qq8FMAl63R6Yzf0sW"
@@ -1352,7 +1552,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 230866,
       "name": "WHEN UR GONE",
       "url": "https://open.spotify.com/track/645evtbeYHnyoRIr7Px7GV"
@@ -1382,7 +1582,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 309000,
       "name": "Wisco",
       "url": "https://open.spotify.com/track/1sSuiIarFUaLo7X3UZkOh3"

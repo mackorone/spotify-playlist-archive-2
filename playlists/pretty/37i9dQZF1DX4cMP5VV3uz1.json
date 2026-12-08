@@ -1,6 +1,6 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167584,
+  "num_followers": 167587,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
@@ -211,26 +211,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Silver Linings",
-        "url": "https://open.spotify.com/album/6GhfHWkYe7cZtSFUjXhVn5"
-      },
-      "artists": [
-        {
-          "name": "T & Sugah",
-          "url": "https://open.spotify.com/artist/6jsS2mOTAxVrlSUWiPLXpH"
-        },
-        {
-          "name": "CMD/CTRL",
-          "url": "https://open.spotify.com/artist/717wokHGfBLVAO7ZItnhox"
-        }
-      ],
-      "duration_ms": 182500,
-      "name": "Silver Linings",
-      "url": "https://open.spotify.com/track/5tVbtsefMvCYlNiZ32LGHb"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Lose It All",
         "url": "https://open.spotify.com/album/5i8IP4wrPsUYEI3bQISNMe"
       },
@@ -247,6 +227,26 @@
       "duration_ms": 204137,
       "name": "Lose It All",
       "url": "https://open.spotify.com/track/0Zq2IfabhVry15laf5Irtk"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Silver Linings",
+        "url": "https://open.spotify.com/album/6GhfHWkYe7cZtSFUjXhVn5"
+      },
+      "artists": [
+        {
+          "name": "T & Sugah",
+          "url": "https://open.spotify.com/artist/6jsS2mOTAxVrlSUWiPLXpH"
+        },
+        {
+          "name": "CMD/CTRL",
+          "url": "https://open.spotify.com/artist/717wokHGfBLVAO7ZItnhox"
+        }
+      ],
+      "duration_ms": 182500,
+      "name": "Silver Linings",
+      "url": "https://open.spotify.com/track/5tVbtsefMvCYlNiZ32LGHb"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -311,26 +311,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Get A Grip",
-        "url": "https://open.spotify.com/album/4JxobKXGhfWKTHatiRpcbr"
-      },
-      "artists": [
-        {
-          "name": "Mozey",
-          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
-        },
-        {
-          "name": "Serum",
-          "url": "https://open.spotify.com/artist/1OeYjH80o59axC1PYRV97m"
-        }
-      ],
-      "duration_ms": 200228,
-      "name": "Get A Grip",
-      "url": "https://open.spotify.com/track/53INI5w9kp0jEe6SXZVPAC"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Dubstep Not 140",
         "url": "https://open.spotify.com/album/4Enti4uaSyS5EGY2BLz6mb"
       },
@@ -347,6 +327,26 @@
       "duration_ms": 197145,
       "name": "Dubstep Not 140",
       "url": "https://open.spotify.com/track/43XF8Nr6me54kQIOy4uwly"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Get A Grip",
+        "url": "https://open.spotify.com/album/4JxobKXGhfWKTHatiRpcbr"
+      },
+      "artists": [
+        {
+          "name": "Mozey",
+          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
+        },
+        {
+          "name": "Serum",
+          "url": "https://open.spotify.com/artist/1OeYjH80o59axC1PYRV97m"
+        }
+      ],
+      "duration_ms": 200228,
+      "name": "Get A Grip",
+      "url": "https://open.spotify.com/track/53INI5w9kp0jEe6SXZVPAC"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -655,22 +655,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Bad Boy Flows",
-        "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
-      },
-      "artists": [
-        {
-          "name": "Gray",
-          "url": "https://open.spotify.com/artist/2Ve4sev1tC5CGEeP5fUb5Y"
-        }
-      ],
-      "duration_ms": 161724,
-      "name": "Bad Boy Flows",
-      "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "IDENTITY",
         "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
       },
@@ -687,6 +671,22 @@
       "duration_ms": 138857,
       "name": "Stepped Out",
       "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Bad Boy Flows",
+        "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
+      },
+      "artists": [
+        {
+          "name": "Gray",
+          "url": "https://open.spotify.com/artist/2Ve4sev1tC5CGEeP5fUb5Y"
+        }
+      ],
+      "duration_ms": 161724,
+      "name": "Bad Boy Flows",
+      "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -863,46 +863,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Top Of My Game",
-        "url": "https://open.spotify.com/album/7kC0H6RKxFX9VaDlIOrgKX"
-      },
-      "artists": [
-        {
-          "name": "Control Alt Delete",
-          "url": "https://open.spotify.com/artist/67vd9gNF4DOLk91mqL6Jkd"
-        }
-      ],
-      "duration_ms": 192514,
-      "name": "Top Of My Game",
-      "url": "https://open.spotify.com/track/5b5D3Bjd9eyx4rLH39WyHT"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Gameshow",
-        "url": "https://open.spotify.com/album/0nvhh2fwBf8eKBUqtFZ9Gy"
-      },
-      "artists": [
-        {
-          "name": "Skream & Benga",
-          "url": "https://open.spotify.com/artist/6TaOlqfpegMP5IpO3fZo38"
-        },
-        {
-          "name": "Skream",
-          "url": "https://open.spotify.com/artist/2jbP92oFLWqPqogflK1wlW"
-        },
-        {
-          "name": "Benga",
-          "url": "https://open.spotify.com/artist/6lyYDuLxgcxPLH5RjUPH5p"
-        }
-      ],
-      "duration_ms": 181714,
-      "name": "Gameshow",
-      "url": "https://open.spotify.com/track/42YJvxWu8ABMMesKInBw80"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Nakal (ft. Eka)",
         "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
       },
@@ -943,6 +903,46 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Top Of My Game",
+        "url": "https://open.spotify.com/album/7kC0H6RKxFX9VaDlIOrgKX"
+      },
+      "artists": [
+        {
+          "name": "Control Alt Delete",
+          "url": "https://open.spotify.com/artist/67vd9gNF4DOLk91mqL6Jkd"
+        }
+      ],
+      "duration_ms": 192514,
+      "name": "Top Of My Game",
+      "url": "https://open.spotify.com/track/5b5D3Bjd9eyx4rLH39WyHT"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Gameshow",
+        "url": "https://open.spotify.com/album/0nvhh2fwBf8eKBUqtFZ9Gy"
+      },
+      "artists": [
+        {
+          "name": "Skream & Benga",
+          "url": "https://open.spotify.com/artist/6TaOlqfpegMP5IpO3fZo38"
+        },
+        {
+          "name": "Skream",
+          "url": "https://open.spotify.com/artist/2jbP92oFLWqPqogflK1wlW"
+        },
+        {
+          "name": "Benga",
+          "url": "https://open.spotify.com/artist/6lyYDuLxgcxPLH5RjUPH5p"
+        }
+      ],
+      "duration_ms": 181714,
+      "name": "Gameshow",
+      "url": "https://open.spotify.com/track/42YJvxWu8ABMMesKInBw80"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Winner",
         "url": "https://open.spotify.com/album/6zyPEuxwgovdnQQAAhv5SQ"
       },
@@ -963,6 +963,26 @@
       "duration_ms": 209655,
       "name": "Winner",
       "url": "https://open.spotify.com/track/3kB3o4vzt1NxMbKKv5VHaJ"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
+      },
+      "artists": [
+        {
+          "name": "Mefjus",
+          "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
+        },
+        {
+          "name": "Kate McGill",
+          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
+        }
+      ],
+      "duration_ms": 251162,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1007,22 +1027,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "CLOSE2U",
-        "url": "https://open.spotify.com/album/1XcKPc1MCgLcJ1pyQSMbbN"
-      },
-      "artists": [
-        {
-          "name": "Tsuki",
-          "url": "https://open.spotify.com/artist/2yJbiseBZFvrCK5GueLnk7"
-        }
-      ],
-      "duration_ms": 224657,
-      "name": "CLOSE2U",
-      "url": "https://open.spotify.com/track/1aspoLyL8dJ3VqLom5aHmv"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "International Roaming",
         "url": "https://open.spotify.com/album/2qs7oFexoM4mxHjuBY3kYG"
       },
@@ -1047,22 +1051,18 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Weightless",
-        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
+        "name": "CLOSE2U",
+        "url": "https://open.spotify.com/album/1XcKPc1MCgLcJ1pyQSMbbN"
       },
       "artists": [
         {
-          "name": "Mefjus",
-          "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
-        },
-        {
-          "name": "Kate McGill",
-          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
+          "name": "Tsuki",
+          "url": "https://open.spotify.com/artist/2yJbiseBZFvrCK5GueLnk7"
         }
       ],
-      "duration_ms": 251162,
-      "name": "Weightless",
-      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
+      "duration_ms": 224657,
+      "name": "CLOSE2U",
+      "url": "https://open.spotify.com/track/1aspoLyL8dJ3VqLom5aHmv"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1127,22 +1127,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Haikyo",
-        "url": "https://open.spotify.com/album/5OyANYoISRsIV9AV7NfokZ"
-      },
-      "artists": [
-        {
-          "name": "Nectax",
-          "url": "https://open.spotify.com/artist/1UV1OG68pz1eNhIS2J0UOf"
-        }
-      ],
-      "duration_ms": 243000,
-      "name": "Haikyo",
-      "url": "https://open.spotify.com/track/6qSFTOezPOJPIAxupNqNqr"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Medication",
         "url": "https://open.spotify.com/album/0yqXYikDslo1kMqOHcQJ9h"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 176914,
       "name": "Medication",
       "url": "https://open.spotify.com/track/2xryqZ3f5NMyWVheVwBUj3"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Haikyo",
+        "url": "https://open.spotify.com/album/5OyANYoISRsIV9AV7NfokZ"
+      },
+      "artists": [
+        {
+          "name": "Nectax",
+          "url": "https://open.spotify.com/artist/1UV1OG68pz1eNhIS2J0UOf"
+        }
+      ],
+      "duration_ms": 243000,
+      "name": "Haikyo",
+      "url": "https://open.spotify.com/track/6qSFTOezPOJPIAxupNqNqr"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1223,6 +1223,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Sensation",
+        "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
+      },
+      "artists": [
+        {
+          "name": "T-Lex",
+          "url": "https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL"
+        }
+      ],
+      "duration_ms": 224914,
+      "name": "Sensation",
+      "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Stop & Search (Break Remix)",
         "url": "https://open.spotify.com/album/6P0300o8G5NJ3jeCvnjzuB"
       },
@@ -1255,22 +1271,6 @@
       "duration_ms": 249951,
       "name": "Stop & Search - Break Remix",
       "url": "https://open.spotify.com/track/4YWUvv870M07dtEZMZ3DMT"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Sensation",
-        "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
-      },
-      "artists": [
-        {
-          "name": "T-Lex",
-          "url": "https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL"
-        }
-      ],
-      "duration_ms": 224914,
-      "name": "Sensation",
-      "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Tha Beat",
-        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
-      },
-      "artists": [
-        {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
-        }
-      ],
-      "duration_ms": 198260,
-      "name": "Tha Beat",
-      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Hitman",
         "url": "https://open.spotify.com/album/1ArZBdgPscE9w45S9hN7U6"
       },
@@ -1347,6 +1331,22 @@
       "duration_ms": 200228,
       "name": "Hitman",
       "url": "https://open.spotify.com/track/7kHq3IH6Tgb63WrEDEuVSz"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Tha Beat",
+        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+      },
+      "artists": [
+        {
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+        }
+      ],
+      "duration_ms": 198260,
+      "name": "Tha Beat",
+      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1431,6 +1431,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Explorer",
+        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
+      },
+      "artists": [
+        {
+          "name": "TJB",
+          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
+        },
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        }
+      ],
+      "duration_ms": 248060,
+      "name": "Explorer",
+      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Send Dem Out (feat. Capo Lee)",
         "url": "https://open.spotify.com/album/0zXNPqzgO9ZLI6R2n89XO5"
       },
@@ -1471,26 +1491,6 @@
       "duration_ms": 195899,
       "name": "SKULL",
       "url": "https://open.spotify.com/track/7sfD7PUvDp0TmvJTTz7KTi"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Explorer",
-        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
-      },
-      "artists": [
-        {
-          "name": "TJB",
-          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
-        },
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        }
-      ],
-      "duration_ms": 248060,
-      "name": "Explorer",
-      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1659,6 +1659,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Junt / This Or That",
+        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
+      },
+      "artists": [
+        {
+          "name": "skantia",
+          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
+        }
+      ],
+      "duration_ms": 204943,
+      "name": "Junt",
+      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Swarm",
         "url": "https://open.spotify.com/album/3s4LfkMZqMoZp8x2T5miSD"
       },
@@ -1731,22 +1747,6 @@
       "duration_ms": 139142,
       "name": "Hot - Niall T Remix",
       "url": "https://open.spotify.com/track/7A1Ordhe6P9MARHxG5S8Cb"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Junt / This Or That",
-        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
-      },
-      "artists": [
-        {
-          "name": "skantia",
-          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
-        }
-      ],
-      "duration_ms": 204943,
-      "name": "Junt",
-      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
     },
     {
       "added_at": "2026-12-04 00:00:23",

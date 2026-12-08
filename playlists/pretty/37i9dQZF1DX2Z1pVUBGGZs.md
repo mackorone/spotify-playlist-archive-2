@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Z1pVUBGGZs.md) - [plain]
 
 > a playlist without boundaries 🚀 cover: Soraya Cinema
 
-[Spotify](https://open.spotify.com/user/spotify) - 293,868 likes - 60 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 293,837 likes - 60 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Z1pVUBGGZs.md) - [plain]
 | 9 | [3am](https://open.spotify.com/track/0s9frKa4hX1ac1SsEYxWt1) | [cikho](https://open.spotify.com/artist/3K5lshiZhzx2bvme3n4hTz) | [3am](https://open.spotify.com/album/4UWWL88ZTXtRYUXedWWwd5) | 2:49 |
 | 10 | [Signals](https://open.spotify.com/track/3Cg9yd54r3P2pCu8X8WyEu) | [rainbow frog biscuits](https://open.spotify.com/artist/6tyZ35su1t0W5Hx0rWhhvT) | [Signals](https://open.spotify.com/album/73vVoVQQzSmq35cni1FISr) | 2:56 |
 | 11 | [Gabriel](https://open.spotify.com/track/3clpq7tgqi0jcvg16K3c0V) | [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [Gabriel](https://open.spotify.com/album/2trgK2jomllLUNEY3bnaYt) | 2:57 |
-| 12 | [i really liike u](https://open.spotify.com/track/7KOccEv2Scm9W5WaPXPzbC) | [KTmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [i really liike u](https://open.spotify.com/album/3rrkwIwuhIlUBaoPo8viGD) | 2:04 |
+| 12 | [i really liike u](https://open.spotify.com/track/7KOccEv2Scm9W5WaPXPzbC) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [i really liike u](https://open.spotify.com/album/3rrkwIwuhIlUBaoPo8viGD) | 2:04 |
 | 13 | [Money Sexy](https://open.spotify.com/track/6cKUjwFe38Sg8vMbxLCeLd) | [BINA.](https://open.spotify.com/artist/2cOj9uwYqm3PHx1i5n7BkC) | [SOFT RAGE](https://open.spotify.com/album/3X9AcAij9uIa7nu0lZfhWc) | 3:49 |
 | 14 | [family function](https://open.spotify.com/track/2eaZGOOSupGSmYfLQhdQsa) | [@WAR](https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU) | [family function](https://open.spotify.com/album/3wuf1Srs3cTH27r0VTOVM2) | 1:19 |
 | 15 | [Only Want You](https://open.spotify.com/track/4ICTiNMlVnqu60ZqZZcLio) | [Nectar Woode](https://open.spotify.com/artist/6XwbawUNwNcZ7OXtvMVyKK) | [Only Want You](https://open.spotify.com/album/7jbRB0YJd5U2U03l86Wr6A) | 2:53 |

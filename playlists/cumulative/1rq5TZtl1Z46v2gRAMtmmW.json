@@ -7879,6 +7879,24 @@
     },
     {
       "album": {
+        "name": "NeverChanges",
+        "url": "https://open.spotify.com/album/2Sr3RNcxKSg4ORZfI0XP5r"
+      },
+      "artists": [
+        {
+          "name": "Mascolo",
+          "url": "https://open.spotify.com/artist/1hssO6mIBREUt4w6riUeBp"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205897,
+      "name": "NeverChanges",
+      "url": "https://open.spotify.com/track/7Hmnf4LqUh3AO76t7ofE80"
+    },
+    {
+      "album": {
         "name": "Nice Town",
         "url": "https://open.spotify.com/album/7mdqLOgyacLqWWjP0oFP6e"
       },

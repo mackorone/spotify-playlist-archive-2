@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: kira
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,738 likes - 101 songs - 6 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,727 likes - 101 songs - 6 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

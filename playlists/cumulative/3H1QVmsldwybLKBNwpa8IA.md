@@ -4,7 +4,7 @@
 
 > All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here\.  <a href="https://shop.sonymusic.ca/collections/holiday">Shop Here!</a>
 
-181 songs - 9 hr 43 min
+183 songs - 9 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Christmas \(Baby Please Come Home\) \(feat\. Bryan Adams\)](https://open.spotify.com/track/5MrUeMnwotFhQCLlb2qEZK) | [Robbie Williams](https://open.spotify.com/artist/2HcwFjNelS49kFbfvMxQYw), [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [The Christmas Present \(Deluxe\)](https://open.spotify.com/album/1JDeu83sZU5nmRu2OTSk4F) | 2:43 | 2023-12-08 |  |
 | [Christmas Ain't Christmas](https://open.spotify.com/track/5Gjvb3iVQhkMBKjMEWYszI) | [Grace Enger](https://open.spotify.com/artist/49EzPBcvDdWe93QJcA7UPf) | [Christmas Ain't Christmas](https://open.spotify.com/album/2LvZYFeikO05rQ8xBHHl9k) | 3:08 | 2025-11-21 |  |
 | [Christmas All Over Again](https://open.spotify.com/track/6zYDdWwGjEI6w8pRvQnkdn) | [Tyler Shaw](https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31) | [Christmas All Over Again](https://open.spotify.com/album/7B3eH4HDNsYRZh8wzx6XMJ) | 2:43 | 2023-12-08 |  |
+| [Christmas Eve](https://open.spotify.com/track/4u3p9G8NEyF37rfQ0OHS4T) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK) | [These are Special Times](https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN) | 4:16 | 2026-12-07 |  |
 | [Christmas In Hollis](https://open.spotify.com/track/5aX8rRlTgvSJiKdQnKSJQX) | [Run–D.M.C.](https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA) | [The Essential Run\-DMC](https://open.spotify.com/album/6Ev6hiPcjGeezgO0gBwkf2) | 2:58 | 2023-12-08 |  |
 | [Christmas in Your Eyes \(feat\. Everly Shaw\)](https://open.spotify.com/track/7mjrzLFZg2RKUuxOIq1O49) | [Tyler Shaw](https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31), [Everly Shaw](https://open.spotify.com/artist/0wmPK8Bsy69g1tUk94RXBk) | [A Tyler Shaw Christmas](https://open.spotify.com/album/3ehYajj7zAyk3YdAWoL7CW) | 3:17 | 2023-12-08 |  |
 | [Christmas Is Finally Here](https://open.spotify.com/track/1Dyo8ss9BDUQ4uw0pSvu66) | [Milow](https://open.spotify.com/artist/6mo0UbyIvIePdXNyLwQlk5) | [Christmas Is Finally Here](https://open.spotify.com/album/35HPoye21K3LOobOCd0Sd8) | 2:41 | 2023-12-08 |  |
@@ -168,6 +169,7 @@
 | [The Prayer](https://open.spotify.com/track/6zlY4xmlgqvn4LxjzoS2mz) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK), [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo) | [These are Special Times](https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN) | 4:28 | 2026-11-27 |  |
 | [The Rebel Jesus](https://open.spotify.com/track/1fEyQ3bU4ubd2HtAxinjg6) | [Tim Baker](https://open.spotify.com/artist/2peeSULgQ6AFn3kHzvWQTq) | [Full Rainbow of Light \(Deluxe Edition\)](https://open.spotify.com/album/3PTp8AB3JTppmkaUBBR3GY) | 4:09 | 2025-12-05 |  |
 | [There Is No Christmas Like a Home Christmas \- 1950 Version](https://open.spotify.com/track/0bXoxsKw6751ZT1BLKcgve) | [Perry Como](https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu) | [A Perry Como Christmas](https://open.spotify.com/album/6kwOEj6diw9tUSbhgIVeBP) | 3:18 | 2023-12-08 |  |
+| [These Are the Special Times](https://open.spotify.com/track/6HGf1xWwfRXPrjsRRygAPX) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK) | [These are Special Times](https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN) | 4:07 | 2026-12-07 |  |
 | [This Christmas](https://open.spotify.com/track/32h59T8q2SonUPJ006lyXt) | [Christina Aguilera](https://open.spotify.com/artist/1l7ZsJRRS8wlW3WfJfPfNS) | [My Kind Of Christmas](https://open.spotify.com/album/0EmIJRj74RImuDbGJh4iOu) | 4:01 | 2023-12-08 |  |
 | [This Christmas](https://open.spotify.com/track/1kn9LSiWLTLJubW0pBXEaS) | [Tyler Shaw](https://open.spotify.com/artist/3jERgGiTwNAPxNmDasAb31) | [A Tyler Shaw Christmas](https://open.spotify.com/album/3apNqYlcREcs4GOS1k5sDL) | 2:27 | 2023-12-08 |  |
 | [This Christmas I'm Coming Home](https://open.spotify.com/track/7JZAQlrUT16F5dHeGeeB3Y) | [Leon Bridges](https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x), [Norah Jones](https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N) | [This Christmas I'm Coming Home](https://open.spotify.com/album/1cN6RQKe5daBWQj795grM2) | 3:00 | 2025-11-07 |  |

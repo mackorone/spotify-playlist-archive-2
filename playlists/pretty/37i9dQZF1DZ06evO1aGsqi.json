@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 16795,
+  "num_followers": 16802,
   "original_name": "This Is Ludwig G\u00f6ransson",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axNUAAAAAACdJLsQzIGXkfXHGoDk9Zr3",
+  "snapshot_id": "axSlgAAAAABb3l1qHgiCgp10f8hRyVMh",
   "tracks": [
     {
       "added_at": null,
@@ -619,22 +619,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Black Panther: Wakanda Forever (Original Score)",
-        "url": "https://open.spotify.com/album/2lPz7qiqG7TfvKr3S1Lv6p"
+        "name": "The Book of Boba Fett: Vol. 2 (Chapters 5-7) [Original Soundtrack]",
+        "url": "https://open.spotify.com/album/1qC4chTx1ZdqWZHJHS48yC"
       },
       "artists": [
         {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+          "name": "Joseph Shirley",
+          "url": "https://open.spotify.com/artist/6QeQA8W6WZNwHfDU1mOA2e"
         },
         {
-          "name": "Busiswa",
-          "url": "https://open.spotify.com/artist/3RThWxnHbyN5Hvkr66eYj7"
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 155480,
-      "name": "We Know What You Whisper",
-      "url": "https://open.spotify.com/track/55SCtqrks5WVsUHC2TxnLC"
+      "duration_ms": 170598,
+      "name": "Two Paths Diverged",
+      "url": "https://open.spotify.com/track/60lUxQu8QRSfeU458DG2rw"
     },
     {
       "added_at": null,
@@ -651,6 +651,26 @@
       "duration_ms": 480945,
       "name": "RAINY NIGHT IN TALLINN",
       "url": "https://open.spotify.com/track/5r6l0sPvfeAPjQ67fCgOwG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Black Panther: Wakanda Forever (Original Score)",
+        "url": "https://open.spotify.com/album/2lPz7qiqG7TfvKr3S1Lv6p"
+      },
+      "artists": [
+        {
+          "name": "Ludwig G\u00f6ransson",
+          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
+        },
+        {
+          "name": "Busiswa",
+          "url": "https://open.spotify.com/artist/3RThWxnHbyN5Hvkr66eYj7"
+        }
+      ],
+      "duration_ms": 155480,
+      "name": "We Know What You Whisper",
+      "url": "https://open.spotify.com/track/55SCtqrks5WVsUHC2TxnLC"
     },
     {
       "added_at": null,

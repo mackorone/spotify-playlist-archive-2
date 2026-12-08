@@ -4,7 +4,7 @@
 
 > Get ready for a full\-body workout
 
-162 songs - 8 hr 9 min
+163 songs - 8 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [506](https://open.spotify.com/track/7fjyz7AHmoyps6GH5Wmc5w) | [Kotti](https://open.spotify.com/artist/6zEVcCS0Y87Yrv2Pxjzcps), [Deepak Dhillon](https://open.spotify.com/artist/647Ivke8w05hNzKHs68ZSY), [AFSRMUSIC](https://open.spotify.com/artist/4782y51fIf7e1EGSxnfy35) | [506](https://open.spotify.com/album/7eDWLDuUcanG37D8UnlBmv) | 2:17 | 2025-04-30 | 2025-06-21 |
 | [9 Gant](https://open.spotify.com/track/0RtpA2DyBIsCX07aoJLuRO) | [Tiger](https://open.spotify.com/artist/1Bvb9LcDqKiwwbUAVZMDtm), [Jang Dhillon](https://open.spotify.com/artist/04h37X9hVdRuKEbl2y9naq), [Beatcop](https://open.spotify.com/artist/2sGUVwZqJzeySVgEw7KTaV) | [Tiger 2025, Vol\. 1](https://open.spotify.com/album/7hN1njY6QpQSnkMWBYJfQ7) | 3:00 | 2025-07-21 | 2025-11-29 |
 | [9:45](https://open.spotify.com/track/6c4Po8zyQjB4cR5XgLhcGb) | [Prabh Singh](https://open.spotify.com/artist/0VAIiNSKG4DWkSaIy5qWz1), [Jay Trak](https://open.spotify.com/artist/47SaOSOqcrxSJNZUuqpLuu), [Rooh Sandhu](https://open.spotify.com/artist/54E3dYx7RpaGZaDVXJTWjr) | [9:45](https://open.spotify.com/album/5ITQeRYoVu4qRdo9TUTuuR) | 1:57 | 2025-01-08 |  |
+| [Aa Khada Jatt](https://open.spotify.com/track/5aOVIUm8dAaOBO1rfk6sWP) | [Gippy Grewal](https://open.spotify.com/artist/5kvGYraWFlXs2Jbt1Kphn8) | [Aa Khada Jatt](https://open.spotify.com/album/1zoXXHM4yR2EzmZ2nmjY8f) | 3:36 | 2026-12-04 |  |
 | [Agg](https://open.spotify.com/track/5q6w7VtiWgn2QM7hqbPKTN) | [Pardeep Sran](https://open.spotify.com/artist/4LUGmBDuNtbBZp5naOMEnC) | [Agg](https://open.spotify.com/album/0Okv1CfnPJKMSlM9tey6IC) | 3:02 | 2026-01-28 | 2026-03-10 |
 | [Aitvaar](https://open.spotify.com/track/1oTyX0QcxOmnJlilzhfak1) | [Jaz Dhami](https://open.spotify.com/artist/5IfJHO9jIE1GVuC517P3nr) | [Pieces of Me](https://open.spotify.com/album/0raSkW1e3ld2c63hzvpchY) | 2:52 | 2023-06-22 | 2025-01-09 |
 | [All Night](https://open.spotify.com/track/7aHK3g7UZfK1t1C6AMKEFF) | [AK](https://open.spotify.com/artist/0TjvVjDesZyTCmI7qR1sbn), [Dippa Dosanjh](https://open.spotify.com/artist/5TeJYUhoB43aWSlR4PvHUm) | [All Night](https://open.spotify.com/album/164EYHu8ot4gol1jgCovSC) | 2:44 | 2025-03-28 | 2025-05-01 |
@@ -100,7 +101,7 @@
 | [Light Weight](https://open.spotify.com/track/7FeLqPl1Ds0QR8UOxyKLhp) | [Kulwinder Billa](https://open.spotify.com/artist/0CP2yDO5i5Q2G1fRj6C8JV) | [Light Weight \- Single](https://open.spotify.com/album/3XwTloJnC6Feq5pdfmhiQ6) | 3:36 | 2023-06-22 | 2025-01-09 |
 | [Luna](https://open.spotify.com/track/1Hy2ZRkFGC3P47r6lDX2sy) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR) | [MoonChild Era](https://open.spotify.com/album/0zV96rKdfWliVHNBpAsd2b) | 3:06 | 2023-06-22 |  |
 | [Machreya](https://open.spotify.com/track/7o5r7J6W8yZhqNotpggzRb) | [Gulab Sidhu](https://open.spotify.com/artist/0OytfiwNkc1KzXE4ImyjgW), [Diamond](https://open.spotify.com/artist/2FsgnpXcftQH9HppbO1DeC), [Jang Dhillon](https://open.spotify.com/artist/04h37X9hVdRuKEbl2y9naq) | [Machreya](https://open.spotify.com/album/4DieobYkz2J12plnSIOOI9) | 2:21 | 2025-02-19 | 2025-05-01 |
-| [Marji Nal](https://open.spotify.com/track/4OOqDEp5ilJ7eq612SZ7Lk) | [Pardeep Sran](https://open.spotify.com/artist/4LUGmBDuNtbBZp5naOMEnC), [Gaiphy](https://open.spotify.com/artist/0skC3fyzwvZzjtrJ4iUP7B), [Arsh Sidhu](https://open.spotify.com/artist/67DISm7g3qiY70KENtwL6G) | [Hostel](https://open.spotify.com/album/7KSbKQ1gsadsdqEJyzg4S0) | 2:15 | 2026-03-05 |  |
+| [Marji Nal](https://open.spotify.com/track/4OOqDEp5ilJ7eq612SZ7Lk) | [Pardeep Sran](https://open.spotify.com/artist/4LUGmBDuNtbBZp5naOMEnC), [Gaiphy](https://open.spotify.com/artist/0skC3fyzwvZzjtrJ4iUP7B), [Arsh Sidhu](https://open.spotify.com/artist/67DISm7g3qiY70KENtwL6G) | [Hostel](https://open.spotify.com/album/7KSbKQ1gsadsdqEJyzg4S0) | 2:15 | 2026-03-05 | 2026-12-08 |
 | [Maut](https://open.spotify.com/track/6SILyQawBX8rgsjwjwQqrD) | [Maninder Saba](https://open.spotify.com/artist/5ZF39JENYCqvzXiRkr9bxI), [Beats By Sengh](https://open.spotify.com/artist/0c5ZXk3VSo7xRA2QjsCTkG), [King Darrous 29](https://open.spotify.com/artist/4cvyo6h3aR9yXG5tUsjOXT) | [Maut](https://open.spotify.com/album/4sH7Ak3nAbkPLgjnYt5QYO) | 2:43 | 2025-04-30 | 2025-05-16 |
 | [MEDAL](https://open.spotify.com/track/4K5aBuakMjnDhFa56CmlHC) | [Chandra Brar](https://open.spotify.com/artist/5sieaTASHA1VDIsOg04ubm), [MixSingh](https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U) | [MEDAL](https://open.spotify.com/album/1UWSQ9JqRDlPfFMR89J9kf) | 2:13 | 2025-02-07 | 2026-09-13 |
 | [Moorni](https://open.spotify.com/track/0HMqknanFIn0efQ5U4nUHT) | [Panjabi MC](https://open.spotify.com/artist/74D1UgRzMhTSPz698exXmR) | [The Raj](https://open.spotify.com/album/3mrDe7cZuguaXCWDt0Gwtx) | 4:22 | 2023-06-22 | 2024-04-19 |

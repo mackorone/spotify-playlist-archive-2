@@ -4,7 +4,7 @@
 
 > updated with new <a href="https://youtube.com/c/dreamscapeyt">youtube uploads</a>...
 
-1,127 songs - 1 day 15 hr 11 min
+1,130 songs - 1 day 15 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -361,6 +361,7 @@
 | [feels nice, even if it is all a lie](https://open.spotify.com/track/68WMxk9csFqYDjTWvOxxNR) | [Crossing Bridges](https://open.spotify.com/artist/4e5LAbEebwD5TXeSqRV29t) | [WEIRDCORE OST](https://open.spotify.com/album/64UxS81NPl1lToH2bP9Lr0) | 1:35 | 2026-03-07 |  |
 | [felt like home](https://open.spotify.com/track/0UDFzHwJkK1Ps4Jr3GWUns) | [sevenlies](https://open.spotify.com/artist/5Rk8mfDsfEfTWfh3EsY9n7) | [felt like home](https://open.spotify.com/album/3U3qCfNNpNHN6Y7JOi5jQh) | 1:49 | 2025-05-23 |  |
 | [find me when im lost](https://open.spotify.com/track/5yuiHjVwS73hTg5hyPMTuG) | [am i enough?](https://open.spotify.com/artist/3M0I86wB1L5uM8YW2T6gHz), [nohssiwi](https://open.spotify.com/artist/4CVCzMtPgCV07un7s3Ehbt) | [find me when im lost](https://open.spotify.com/album/2hxfqVUPkJ0ir77qdoUHh0) | 2:30 | 2026-11-07 |  |
+| [finding my way](https://open.spotify.com/track/4ZNIyMh7Ouy0Ms1CWeKb0l) | [VoidenVille](https://open.spotify.com/artist/3qS1P39MG8S9761rQukVzd), [Phöenïx](https://open.spotify.com/artist/3WjmRKoTekpLdNTvO8bKQw) | [finding my way](https://open.spotify.com/album/2VPUieYVjxeIwRNEkeuSmd) | 1:20 | 2026-12-07 |  |
 | [firefly](https://open.spotify.com/track/3bEvuwfEGQhfOsOJTUluGc) | [statika](https://open.spotify.com/artist/3KPFNV6o4yLNlhNGPBGz83), [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [firefly](https://open.spotify.com/album/2OFupRG7MXAEMNcnu61GvA) | 1:44 | 2025-06-20 |  |
 | [flawless eyes](https://open.spotify.com/track/13xv2XsJIOLiCLf88zcT7Q) | [jn\_n.mp3](https://open.spotify.com/artist/3cd41L5XzRuJJN2Rzj14tE) | [memory fragments](https://open.spotify.com/album/6tsxgXjlCK2wz6qxqgs2KN) | 2:15 | 2025-11-21 | 2026-01-03 |
 | [floating time](https://open.spotify.com/track/63EQWvrjKwjZvlvz6eWANk) | [Antent](https://open.spotify.com/artist/6ovctVkv7d2fBdilDRYfDW), [Øneheart](https://open.spotify.com/artist/0dgJbQ0bKPyUXco8hEXN7X), [suffershade](https://open.spotify.com/artist/09erAii23JiJfYwr8MhDLB) | [Healing](https://open.spotify.com/album/6lBHEqeOJiUWaI1b86m20h) | 2:21 | 2025-02-21 |  |
@@ -498,6 +499,7 @@
 | [i sleep so that we can meet](https://open.spotify.com/track/3FaJsZ1imi8OuV1NYDuqHe) | [helix fracture](https://open.spotify.com/artist/33FFHowZPPYyzmNhnhCMIM) | [i sleep so that we can meet](https://open.spotify.com/album/7rwRNwmMD7lUUHht2L0Vbk) | 1:41 | 2025-03-14 |  |
 | [i still feel your presence](https://open.spotify.com/track/5Wc3Nsr8N47biY2w6jfSu7) | [Lush Blue Kid](https://open.spotify.com/artist/2Stpt1QF7b7PJZfISxjAmb) | [i still feel your presence](https://open.spotify.com/album/3DPnM7AAhWGVCuDIafYZPP) | 1:15 | 2025-10-24 | 2026-01-03 |
 | [i thought i lost you](https://open.spotify.com/track/2cixsbyWGmXu50MRISxG59) | [inertia.](https://open.spotify.com/artist/3g0TdQT1NW2ZQUiertTxxH) | [i thought i lost you](https://open.spotify.com/album/2g0fGbQM2JtTRnNWzjeacw) | 2:18 | 2025-10-06 |  |
+| [i waited for you](https://open.spotify.com/track/2O71vErKHOeFUpt7aWB5nH) | [fauxe.](https://open.spotify.com/artist/681FiFPQPUSRknJn11zylo) | [i waited for you](https://open.spotify.com/album/0exMKw8lI89Ho1nLs4W7w9) | 1:51 | 2026-12-07 |  |
 | [i want my life back](https://open.spotify.com/track/4pBOr5SouVTv5ENS0Ya05G) | [ohhdeer](https://open.spotify.com/artist/422PA7Nujo7hN8HVbUUl2x), [remind me](https://open.spotify.com/artist/60xAlF5GiiiIY7uvQL9NxI) | [i want my life back](https://open.spotify.com/album/3QrEqMTsXaS9NOF2TIEyNu) | 1:28 | 2025-12-12 |  |
 | [i want to start over](https://open.spotify.com/track/0sMdpDmLy3GqZ8cYPWLdJy) | [mzzz](https://open.spotify.com/artist/6MP8apwI0LmBEG5tmh8hyI) | [i want to start over](https://open.spotify.com/album/4fZ9csJPVNlzMYHsZSyeBi) | 1:45 | 2026-08-08 |  |
 | [i was asleep when you left](https://open.spotify.com/track/4aD6qcPJWNqgsHH86xL6wy) | [Haunted Tape](https://open.spotify.com/artist/2GJqH7qLbE1EFA87bMxRkR) | [i was asleep when you left](https://open.spotify.com/album/4JSm74dMSu4il7Iic5vLW7) | 1:52 | 2025-04-11 |  |
@@ -857,6 +859,7 @@
 | [silent peaks](https://open.spotify.com/track/55eVbKfbXtTapGOyBDnNT4) | [ID10](https://open.spotify.com/artist/6AZ1XtXdaFlXxadYdUijtX) | [silent peaks](https://open.spotify.com/album/6NyyR1gCyvjszx0HPs5ZUx) | 1:43 | 2025-09-12 | 2026-01-03 |
 | [silent scream](https://open.spotify.com/track/0xp7sn4aCaShJ0BesJAipT) | [sombrum](https://open.spotify.com/artist/7wRLYqMe86wYOuLoRwoRlO), [away from](https://open.spotify.com/artist/40dRV2ORNV9fYyPnTkHw0a) | [silent scream](https://open.spotify.com/album/4CbVdnTu3xGz5sFhY5qpzS) | 1:56 | 2025-11-21 | 2026-01-03 |
 | [silent tears](https://open.spotify.com/track/3VC6mympATt28ev3fyhtCp) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf), [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [ambient furniture vol\. 1](https://open.spotify.com/album/67UXMf6wcWrn6t8tkRDukq) | 1:56 | 2026-10-11 |  |
+| [silentium](https://open.spotify.com/track/1iJqpI74QrJH8t8gB31vdc) | [Artef](https://open.spotify.com/artist/6qCmY7e64KCkoxnfIcdi9B) | [silentium](https://open.spotify.com/album/6ETIJNizGzSd2mFF9mzbEr) | 1:57 | 2026-12-07 |  |
 | [silly song](https://open.spotify.com/track/3cd81xagEPh20EFwUBWhrE) | [d2s1](https://open.spotify.com/artist/0l6f9cXGE0K2QbcK1ZBgCY) | [silly song](https://open.spotify.com/album/0gy00hYqrqUcSYZWw9mHO7) | 1:00 | 2026-04-04 |  |
 | [sister](https://open.spotify.com/track/1J4hOAmh1TwsTWeD67zeOj) | [arancina](https://open.spotify.com/artist/5YdVyeU1XSouFk8VBSfLAO) | [sister](https://open.spotify.com/album/1kUHrtbxCPUsDS8cGe3d19) | 1:42 | 2026-05-01 |  |
 | [skin](https://open.spotify.com/track/5sm0CByFcXJgc2g30jKwaD) | [statika](https://open.spotify.com/artist/3KPFNV6o4yLNlhNGPBGz83) | [wallwatching](https://open.spotify.com/album/14w1OvfR3mDpmjUYLqqnUD) | 1:19 | 2026-08-01 |  |

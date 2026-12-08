@@ -1310,7 +1310,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 234600,
       "name": "Nothing Ever (feat. \u91cd\u97f3\u30c6\u30c8)",
       "url": "https://open.spotify.com/track/6uIKwXgBnnj5j5NGTcuGki"
@@ -1816,7 +1816,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 201904,
       "name": "Stare into the grey (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/4AHfs27iYTWmLNxShMR6xn"
@@ -3083,6 +3083,32 @@
     },
     {
       "album": {
+        "name": "\u306d\u3047\u3001\u30c1\u30e3\u30c3\u30d4\u30fc\u3002",
+        "url": "https://open.spotify.com/album/270WyaNvuUqLxjT5fJVQmz"
+      },
+      "artists": [
+        {
+          "name": "Adeliae",
+          "url": "https://open.spotify.com/artist/1WMnnczuFZmRuvrprv9fjA"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        },
+        {
+          "name": "\u91cd\u97f3\u30c6\u30c8",
+          "url": "https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185250,
+      "name": "\u306d\u3047\u3001\u30c1\u30e3\u30c3\u30d4\u30fc\u3002 (feat. \u521d\u97f3\u30df\u30af & \u91cd\u97f3\u30c6\u30c8)",
+      "url": "https://open.spotify.com/track/4uSjAQhim2EiXxCEq3yH6H"
+    },
+    {
+      "album": {
         "name": "\u306d\u306d\u306d\u5bdd",
         "url": "https://open.spotify.com/album/6pqr4NAtXkJNOjeAlPsBEQ"
       },
@@ -3863,6 +3889,28 @@
     },
     {
       "album": {
+        "name": "\u30a2\u30d5\u30bf\u30fc\u30b0\u30ed\u30a6",
+        "url": "https://open.spotify.com/album/76BuyjMWUGAkRFOKiMoQ8K"
+      },
+      "artists": [
+        {
+          "name": "\u3046\u3069\u3093\u30bf\u30a4\u30de\u30fcP",
+          "url": "https://open.spotify.com/artist/4ta5vqvsNmN0wFUultQHdJ"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277431,
+      "name": "\u30a2\u30d5\u30bf\u30fc\u30b0\u30ed\u30a6 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/6nj5A0PAxSlaZbj1HRzJ7s"
+    },
+    {
+      "album": {
         "name": "\u30a2\u30d5\u30bf\u30fc\u30b9\u30c8\u30fc\u30ea\u30fc",
         "url": "https://open.spotify.com/album/5HfmUxudePrKEOZPt2h5xJ"
       },
@@ -4367,6 +4415,28 @@
     },
     {
       "album": {
+        "name": "\u30a8\u30f4\u30a3\u30d0\u30c7\u30a3\u30bb\u30a3\u30a2\u30a4\u30c9\u30f3\u30ce\u30a5",
+        "url": "https://open.spotify.com/album/7KQ03kC62eNvwAJRMcXVvO"
+      },
+      "artists": [
+        {
+          "name": "\u6d77\u98a8\u592a\u967d",
+          "url": "https://open.spotify.com/artist/3C6YK9PmwFy9SGXTW3uC2i"
+        },
+        {
+          "name": "Kagamine Rin",
+          "url": "https://open.spotify.com/artist/7wZ6E8iVwjGYRGwSfkIAjP"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137073,
+      "name": "\u30a8\u30f4\u30a3\u30d0\u30c7\u30a3\u30bb\u30a3\u30a2\u30a4\u30c9\u30f3\u30ce\u30a5 (feat. \u93e1\u97f3\u30ea\u30f3)",
+      "url": "https://open.spotify.com/track/2gLmce0Yrcyks0nxTZ4D3I"
+    },
+    {
+      "album": {
         "name": "\u30aa\u30c9\u30c3\u30c6\u2606\u30e2\u30ed\u30c6",
         "url": "https://open.spotify.com/album/0GG56TcgBOyqgHIj9L3Z8K"
       },
@@ -4518,6 +4588,28 @@
       "duration_ms": 151752,
       "name": "\u30ab\u30a4\u30b3",
       "url": "https://open.spotify.com/track/6Srgvq9ryPxhr2coAYl7RZ"
+    },
+    {
+      "album": {
+        "name": "\u30ab\u30d7\u30bb\u30eb",
+        "url": "https://open.spotify.com/album/7f8o8feldgyehEHva0bKNz"
+      },
+      "artists": [
+        {
+          "name": "\u3057\u3044\u304b",
+          "url": "https://open.spotify.com/artist/6fUQHzr8CMhyBI7fzCNd9q"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139514,
+      "name": "\u30ab\u30d7\u30bb\u30eb (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/0NVEe38UxIEZgMG52AMAl3"
     },
     {
       "album": {
@@ -8122,7 +8214,7 @@
       ],
       "date_added": "2024-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2025-03-19",
+      "date_removed": null,
       "duration_ms": 191250,
       "name": "\u4e8c\u91cd\u3089\u305b\u3093 (feat. \u93e1\u97f3\u30ea\u30f3)",
       "url": "https://open.spotify.com/track/3AyC86PBRZiX0B2MlgYFC9"
@@ -9172,7 +9264,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 234224,
       "name": "\u5b58\u5728\u306e\u5b9f\u50cf (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/3wClW6bJVsAYxx0QrRtbGb"
@@ -10456,7 +10548,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 202622,
       "name": "\u6c7a\u3081\u3089\u308c\u305f\u30eb\u30fc\u30eb\u306e\u4e2d\u3067\u751f\u304d\u308b\u306e\u306b\u75b2\u308c\u3066\u304d\u305f\u306e\u3067\u5c11\u3057\u3060\u3051\u30ba\u30eb\u3057\u3066\u307f\u307e\u3057\u305f (feat. \u93e1\u97f3\u30ea\u30f3&\u93e1\u97f3\u30ec\u30f3)",
       "url": "https://open.spotify.com/track/3CjBhwEN6NmK97r3odfLhU"
@@ -11216,7 +11308,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 222352,
       "name": "\u7f70\u70b9_da (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/7c1LrGTSSozAyOdZ5qUUGv"

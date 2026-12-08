@@ -1,12 +1,12 @@
 {
   "description": "Obama&#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list. (2026, 2024 &amp; 2023 + bonus tracks) Enjoy! ",
-  "num_followers": 142833,
+  "num_followers": 142822,
   "original_name": "Obama\u2019s Summer Playlist 2026",
   "owner": {
     "name": "SoundsDeli",
     "url": "https://open.spotify.com/user/soundsdeli"
   },
-  "snapshot_id": "AABA86VFJ/7fN1UD0SU5e1Zc6TExgtFJ",
+  "snapshot_id": "AABA/n9bV2KuTDSX1ncBZXsSYG18v35f",
   "tracks": [
     {
       "added_at": "2026-07-30 16:30:00",
@@ -93,6 +93,22 @@
       "url": "https://open.spotify.com/track/3iU2qsthCTo5EeTE03l3Si"
     },
     {
+      "added_at": "2026-12-07 16:24:27",
+      "album": {
+        "name": "Born to Bite",
+        "url": "https://open.spotify.com/album/00nBg0fHrspfd2JyeeC4N2"
+      },
+      "artists": [
+        {
+          "name": "Lila Holler",
+          "url": "https://open.spotify.com/artist/5zQQbAJKIj7byYLnHBqJJO"
+        }
+      ],
+      "duration_ms": 215500,
+      "name": "Bruising",
+      "url": "https://open.spotify.com/track/1KaRohRc7420p7i8qDEIYU"
+    },
+    {
       "added_at": "2026-07-30 16:32:39",
       "album": {
         "name": "Gratitude",
@@ -155,6 +171,130 @@
       "duration_ms": 125426,
       "name": "don't you",
       "url": "https://open.spotify.com/track/2oazkde4Z9v5TQCNSq9cZK"
+    },
+    {
+      "added_at": "2026-07-30 16:33:26",
+      "album": {
+        "name": "idea 1",
+        "url": "https://open.spotify.com/album/0d0V3ranIJdJ0RjSo4Q7Qm"
+      },
+      "artists": [
+        {
+          "name": "Kelela",
+          "url": "https://open.spotify.com/artist/1U0sIzpRtDkvu1hXXzxh60"
+        }
+      ],
+      "duration_ms": 205066,
+      "name": "idea 1",
+      "url": "https://open.spotify.com/track/3ZTKg748vW7Zrll3wzwjJy"
+    },
+    {
+      "added_at": "2026-11-18 14:39:43",
+      "album": {
+        "name": "I Don't Mind Going",
+        "url": "https://open.spotify.com/album/5JEVHT2ha9jAibDjIpIFcK"
+      },
+      "artists": [
+        {
+          "name": "ALCHA",
+          "url": "https://open.spotify.com/artist/60H0hwsX0K9Al25k4Imd1A"
+        }
+      ],
+      "duration_ms": 163404,
+      "name": "I Don't Mind Going",
+      "url": "https://open.spotify.com/track/5W5JOumWQSzSjMHKHw48wD"
+    },
+    {
+      "added_at": "2026-11-04 15:30:20",
+      "album": {
+        "name": "Black Boy (Alternative)",
+        "url": "https://open.spotify.com/album/6DMwCmRxKHQtbCtGcFqljG"
+      },
+      "artists": [
+        {
+          "name": "Dahi",
+          "url": "https://open.spotify.com/artist/5BozIJTTNCufaZpjhy2der"
+        },
+        {
+          "name": "Elmiene",
+          "url": "https://open.spotify.com/artist/2CLclpIC43fLzsYq6LQvlL"
+        },
+        {
+          "name": "Ravyn Lenae",
+          "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
+        }
+      ],
+      "duration_ms": 245120,
+      "name": "Drowning",
+      "url": "https://open.spotify.com/track/3PA3lTvvSyEM8jED6QEWqm"
+    },
+    {
+      "added_at": "2026-07-30 16:33:45",
+      "album": {
+        "name": "The Rebirth of Marvin",
+        "url": "https://open.spotify.com/album/2caOGztQeNWV2fJyOiNV8w"
+      },
+      "artists": [
+        {
+          "name": "October London",
+          "url": "https://open.spotify.com/artist/1eNO1DUCOtZgCzlwtjtb1t"
+        }
+      ],
+      "duration_ms": 181253,
+      "name": "Make Me Wanna",
+      "url": "https://open.spotify.com/track/7aTcdBz0stpZqhqbnDCXBI"
+    },
+    {
+      "added_at": "2026-07-30 16:34:02",
+      "album": {
+        "name": "I Feel Good",
+        "url": "https://open.spotify.com/album/7mRVTbrJQC9ai7UYFqUJA8"
+      },
+      "artists": [
+        {
+          "name": "Fred Hammond",
+          "url": "https://open.spotify.com/artist/2ndyVAdV9UqF1XjyTJt484"
+        }
+      ],
+      "duration_ms": 253320,
+      "name": "I Feel Good",
+      "url": "https://open.spotify.com/track/6tkA5rNwmfnqxGKXB3Swl8"
+    },
+    {
+      "added_at": "2026-07-30 16:34:21",
+      "album": {
+        "name": "Clovis",
+        "url": "https://open.spotify.com/album/2iEZyM7gH4R2pBCcY2Tt3Z"
+      },
+      "artists": [
+        {
+          "name": "Charley Crockett",
+          "url": "https://open.spotify.com/artist/3BJX1nYizKvWpZTY5HOAr4"
+        }
+      ],
+      "duration_ms": 280440,
+      "name": "One Eyed Jack",
+      "url": "https://open.spotify.com/track/6nQOI0eKINNjbi76Ymzhfc"
+    },
+    {
+      "added_at": "2026-07-30 16:34:37",
+      "album": {
+        "name": "Ingl\u00e9s En Miami",
+        "url": "https://open.spotify.com/album/54AxuqzahblZRbRhUz5VOB"
+      },
+      "artists": [
+        {
+          "name": "Rawayana",
+          "url": "https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2"
+        },
+        {
+          "name": "Manuel Turizo",
+          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
+        }
+      ],
+      "duration_ms": 202386,
+      "name": "Ingl\u00e9s En Miami",
+      "url": "https://open.spotify.com/track/2mnqIjaciToIErlxJDFNle"
     },
     {
       "added_at": "2026-11-27 15:18:19",
@@ -625,62 +765,6 @@
       "url": "https://open.spotify.com/track/05NuBFNJrVsrxqZiQa5dCa"
     },
     {
-      "added_at": "2026-07-30 16:33:26",
-      "album": {
-        "name": "idea 1",
-        "url": "https://open.spotify.com/album/0d0V3ranIJdJ0RjSo4Q7Qm"
-      },
-      "artists": [
-        {
-          "name": "Kelela",
-          "url": "https://open.spotify.com/artist/1U0sIzpRtDkvu1hXXzxh60"
-        }
-      ],
-      "duration_ms": 205066,
-      "name": "idea 1",
-      "url": "https://open.spotify.com/track/3ZTKg748vW7Zrll3wzwjJy"
-    },
-    {
-      "added_at": "2026-11-18 14:39:43",
-      "album": {
-        "name": "I Don't Mind Going",
-        "url": "https://open.spotify.com/album/5JEVHT2ha9jAibDjIpIFcK"
-      },
-      "artists": [
-        {
-          "name": "ALCHA",
-          "url": "https://open.spotify.com/artist/60H0hwsX0K9Al25k4Imd1A"
-        }
-      ],
-      "duration_ms": 163404,
-      "name": "I Don't Mind Going",
-      "url": "https://open.spotify.com/track/5W5JOumWQSzSjMHKHw48wD"
-    },
-    {
-      "added_at": "2026-11-04 15:30:20",
-      "album": {
-        "name": "Black Boy (Alternative)",
-        "url": "https://open.spotify.com/album/6DMwCmRxKHQtbCtGcFqljG"
-      },
-      "artists": [
-        {
-          "name": "Dahi",
-          "url": "https://open.spotify.com/artist/5BozIJTTNCufaZpjhy2der"
-        },
-        {
-          "name": "Elmiene",
-          "url": "https://open.spotify.com/artist/2CLclpIC43fLzsYq6LQvlL"
-        },
-        {
-          "name": "Ravyn Lenae",
-          "url": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz"
-        }
-      ],
-      "duration_ms": 245120,
-      "name": "Drowning",
-      "url": "https://open.spotify.com/track/3PA3lTvvSyEM8jED6QEWqm"
-    },
-    {
       "added_at": "2026-11-20 14:05:08",
       "album": {
         "name": "And in the End",
@@ -727,22 +811,6 @@
       "duration_ms": 214000,
       "name": "Hey Joy",
       "url": "https://open.spotify.com/track/0ErNbcucmdfAEj7Owvy9vK"
-    },
-    {
-      "added_at": "2026-07-30 16:33:45",
-      "album": {
-        "name": "The Rebirth of Marvin",
-        "url": "https://open.spotify.com/album/2caOGztQeNWV2fJyOiNV8w"
-      },
-      "artists": [
-        {
-          "name": "October London",
-          "url": "https://open.spotify.com/artist/1eNO1DUCOtZgCzlwtjtb1t"
-        }
-      ],
-      "duration_ms": 181253,
-      "name": "Make Me Wanna",
-      "url": "https://open.spotify.com/track/7aTcdBz0stpZqhqbnDCXBI"
     },
     {
       "added_at": "2026-11-16 06:43:44",
@@ -841,38 +909,6 @@
       "url": "https://open.spotify.com/track/6jeVbUprLkB5ZqE5zENnmX"
     },
     {
-      "added_at": "2026-07-30 16:34:02",
-      "album": {
-        "name": "I Feel Good",
-        "url": "https://open.spotify.com/album/7mRVTbrJQC9ai7UYFqUJA8"
-      },
-      "artists": [
-        {
-          "name": "Fred Hammond",
-          "url": "https://open.spotify.com/artist/2ndyVAdV9UqF1XjyTJt484"
-        }
-      ],
-      "duration_ms": 253320,
-      "name": "I Feel Good",
-      "url": "https://open.spotify.com/track/6tkA5rNwmfnqxGKXB3Swl8"
-    },
-    {
-      "added_at": "2026-07-30 16:34:21",
-      "album": {
-        "name": "Clovis",
-        "url": "https://open.spotify.com/album/2iEZyM7gH4R2pBCcY2Tt3Z"
-      },
-      "artists": [
-        {
-          "name": "Charley Crockett",
-          "url": "https://open.spotify.com/artist/3BJX1nYizKvWpZTY5HOAr4"
-        }
-      ],
-      "duration_ms": 280440,
-      "name": "One Eyed Jack",
-      "url": "https://open.spotify.com/track/6nQOI0eKINNjbi76Ymzhfc"
-    },
-    {
       "added_at": "2026-11-12 02:43:00",
       "album": {
         "name": "Dreams & Dryspells",
@@ -905,26 +941,6 @@
       "url": "https://open.spotify.com/track/09Sx8zvif6LpQU43c1NiPf"
     },
     {
-      "added_at": "2026-07-30 16:34:37",
-      "album": {
-        "name": "Ingl\u00e9s En Miami",
-        "url": "https://open.spotify.com/album/54AxuqzahblZRbRhUz5VOB"
-      },
-      "artists": [
-        {
-          "name": "Rawayana",
-          "url": "https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2"
-        },
-        {
-          "name": "Manuel Turizo",
-          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
-        }
-      ],
-      "duration_ms": 202386,
-      "name": "Ingl\u00e9s En Miami",
-      "url": "https://open.spotify.com/track/2mnqIjaciToIErlxJDFNle"
-    },
-    {
       "added_at": "2026-11-14 13:37:25",
       "album": {
         "name": "piel",
@@ -939,6 +955,22 @@
       "duration_ms": 185500,
       "name": "no te duermas",
       "url": "https://open.spotify.com/track/5G4KxVjUVSXXOYCDuBhlXY"
+    },
+    {
+      "added_at": "2026-11-13 20:05:04",
+      "album": {
+        "name": "BROKEN MACHINE",
+        "url": "https://open.spotify.com/album/1Nbc8tveIiMISQsajzeKXn"
+      },
+      "artists": [
+        {
+          "name": "Julia Kate",
+          "url": "https://open.spotify.com/artist/1fIGYGeXGTQXAo1CuW7FaQ"
+        }
+      ],
+      "duration_ms": 216272,
+      "name": "BROKEN MACHINE",
+      "url": "https://open.spotify.com/track/12GGYI3f9xFYDJlxgZFxyN"
     },
     {
       "added_at": "2026-11-13 13:31:48",
@@ -1199,22 +1231,6 @@
       "duration_ms": 290280,
       "name": "Message In A Bottle",
       "url": "https://open.spotify.com/track/1oYYd2gnWZYrt89EBXdFiO"
-    },
-    {
-      "added_at": "2026-11-06 13:24:51",
-      "album": {
-        "name": "Can't Outrun the Radio",
-        "url": "https://open.spotify.com/album/4iwM4nQc0hbaKtdrfuvNve"
-      },
-      "artists": [
-        {
-          "name": "Trey Gonzalez",
-          "url": "https://open.spotify.com/artist/0WiEyzCMXJJhI4ereD3urR"
-        }
-      ],
-      "duration_ms": 208401,
-      "name": "Can't Outrun the Radio",
-      "url": "https://open.spotify.com/track/1KMb6W8f5fVWX8lEJzht2Q"
     },
     {
       "added_at": "2026-11-24 19:07:51",
@@ -1769,22 +1785,6 @@
       "url": "https://open.spotify.com/track/1gT32jweCJvrgK3j5fsn4E"
     },
     {
-      "added_at": "2026-11-05 21:56:51",
-      "album": {
-        "name": "Lil bit of me",
-        "url": "https://open.spotify.com/album/1vWSxom5o4zlxDN9XioDab"
-      },
-      "artists": [
-        {
-          "name": "Timothy James",
-          "url": "https://open.spotify.com/artist/6YnUDR9o9w6zj104IQECfg"
-        }
-      ],
-      "duration_ms": 210509,
-      "name": "Lil bit of me",
-      "url": "https://open.spotify.com/track/0Fb5FzCzmyKfMU5faN1tHk"
-    },
-    {
       "added_at": "2026-11-14 16:08:03",
       "album": {
         "name": "Moving Smutty",
@@ -1823,22 +1823,6 @@
       "duration_ms": 194000,
       "name": "Sue\u00f1os",
       "url": "https://open.spotify.com/track/01nY6VvdQozYklrDeVQ4WX"
-    },
-    {
-      "added_at": "2026-11-13 20:05:04",
-      "album": {
-        "name": "BROKEN MACHINE",
-        "url": "https://open.spotify.com/album/1Nbc8tveIiMISQsajzeKXn"
-      },
-      "artists": [
-        {
-          "name": "Julia Kate",
-          "url": "https://open.spotify.com/artist/1fIGYGeXGTQXAo1CuW7FaQ"
-        }
-      ],
-      "duration_ms": 216272,
-      "name": "BROKEN MACHINE",
-      "url": "https://open.spotify.com/track/12GGYI3f9xFYDJlxgZFxyN"
     },
     {
       "added_at": "2026-11-18 00:17:39",
@@ -1903,22 +1887,6 @@
       "duration_ms": 159919,
       "name": "Dancing with my shadow",
       "url": "https://open.spotify.com/track/6H5dOkRU7f4WXZjDoqjg9K"
-    },
-    {
-      "added_at": "2026-11-07 14:48:04",
-      "album": {
-        "name": "Lothario",
-        "url": "https://open.spotify.com/album/4SZLprY6m0S8Jxz9TvyRNo"
-      },
-      "artists": [
-        {
-          "name": "Sheezzy Raww",
-          "url": "https://open.spotify.com/artist/2mCZPLVUOVhfwMMquWJ3VK"
-        }
-      ],
-      "duration_ms": 189473,
-      "name": "Chance Me",
-      "url": "https://open.spotify.com/track/6a0TtmV9xLXmmBP8MmPTBM"
     },
     {
       "added_at": "2026-11-19 13:37:04",

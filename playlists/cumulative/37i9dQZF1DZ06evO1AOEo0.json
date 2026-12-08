@@ -1151,6 +1151,24 @@
     },
     {
       "album": {
+        "name": "Psalms Live",
+        "url": "https://open.spotify.com/album/5EC3RtiltPuuF8U2tFIXYU"
+      },
+      "artists": [
+        {
+          "name": "Shane & Shane",
+          "url": "https://open.spotify.com/artist/2LFbgsbEhfilNpQYW7mied"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292379,
+      "name": "O Praise the Name - Live",
+      "url": "https://open.spotify.com/track/3FuaTvpEVqwz5moRumdGBR"
+    },
+    {
+      "album": {
         "name": "Sunday Setlist #1",
         "url": "https://open.spotify.com/album/47ZXDoLEV4UZj7uaHu302z"
       },

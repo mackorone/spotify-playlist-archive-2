@@ -1,6 +1,6 @@
 {
   "description": "Aggressive trap and bass for the <a href=\"spotify:genre:edm_dance\">gym</a> ",
-  "num_followers": 2561089,
+  "num_followers": 2559820,
   "original_name": "Hype",
   "owner": {
     "name": "Spotify",
@@ -675,26 +675,6 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "Lock It",
-        "url": "https://open.spotify.com/album/5su5O4VTUXWkRpK56jHg96"
-      },
-      "artists": [
-        {
-          "name": "Flowidus",
-          "url": "https://open.spotify.com/artist/410Yzyq0DmhJImIxqy5wOC"
-        },
-        {
-          "name": "Loboski",
-          "url": "https://open.spotify.com/artist/6GzqzmyvgpTUPzIOpJfVeS"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "Lock It",
-      "url": "https://open.spotify.com/track/3Uzj3nb1oMb7gD7K7MKlQz"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
         "name": "Smoke",
         "url": "https://open.spotify.com/album/5NZawJNAy7ntRWNKlArhOe"
       },
@@ -719,6 +699,26 @@
       "duration_ms": 150653,
       "name": "Smoke",
       "url": "https://open.spotify.com/track/2KFJYXqd3fVEHfWSNhlTEp"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
+        "name": "Lock It",
+        "url": "https://open.spotify.com/album/5su5O4VTUXWkRpK56jHg96"
+      },
+      "artists": [
+        {
+          "name": "Flowidus",
+          "url": "https://open.spotify.com/artist/410Yzyq0DmhJImIxqy5wOC"
+        },
+        {
+          "name": "Loboski",
+          "url": "https://open.spotify.com/artist/6GzqzmyvgpTUPzIOpJfVeS"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "Lock It",
+      "url": "https://open.spotify.com/track/3Uzj3nb1oMb7gD7K7MKlQz"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -775,38 +775,6 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "Burial (feat. Pusha T, Moody Good, TrollPhace)",
-        "url": "https://open.spotify.com/album/3rOzXYxXqBUcw3u131mrjE"
-      },
-      "artists": [
-        {
-          "name": "Yogi",
-          "url": "https://open.spotify.com/artist/0QiCCpzEYPFaWqkWtDQTmH"
-        },
-        {
-          "name": "Skrillex",
-          "url": "https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX"
-        },
-        {
-          "name": "Pusha T",
-          "url": "https://open.spotify.com/artist/0ONHkAv9pCAFxb0zJwDNTy"
-        },
-        {
-          "name": "Moody Good",
-          "url": "https://open.spotify.com/artist/3EN8pUGJtYWutzf2fUxrDH"
-        },
-        {
-          "name": "Trollphace",
-          "url": "https://open.spotify.com/artist/0OJ5ViZQUFL6ileg5HvKKy"
-        }
-      ],
-      "duration_ms": 226849,
-      "name": "Burial (feat. Pusha T, Moody Good, TrollPhace)",
-      "url": "https://open.spotify.com/track/7DHX1Ng0V186U2idfFfjGi"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
         "name": "F*CK U SKRILLEX YOU THINK UR ANDY WARHOL BUT UR NOT!! <3",
         "url": "https://open.spotify.com/album/784znju28Nz5zSuRuthPcO"
       },
@@ -843,6 +811,38 @@
       "duration_ms": 187916,
       "name": "Flip It - Tape B Remix",
       "url": "https://open.spotify.com/track/3xE0aFAEDbS3hjtBB5PKLT"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
+        "name": "Burial (feat. Pusha T, Moody Good, TrollPhace)",
+        "url": "https://open.spotify.com/album/3rOzXYxXqBUcw3u131mrjE"
+      },
+      "artists": [
+        {
+          "name": "Yogi",
+          "url": "https://open.spotify.com/artist/0QiCCpzEYPFaWqkWtDQTmH"
+        },
+        {
+          "name": "Skrillex",
+          "url": "https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX"
+        },
+        {
+          "name": "Pusha T",
+          "url": "https://open.spotify.com/artist/0ONHkAv9pCAFxb0zJwDNTy"
+        },
+        {
+          "name": "Moody Good",
+          "url": "https://open.spotify.com/artist/3EN8pUGJtYWutzf2fUxrDH"
+        },
+        {
+          "name": "Trollphace",
+          "url": "https://open.spotify.com/artist/0OJ5ViZQUFL6ileg5HvKKy"
+        }
+      ],
+      "duration_ms": 226849,
+      "name": "Burial (feat. Pusha T, Moody Good, TrollPhace)",
+      "url": "https://open.spotify.com/track/7DHX1Ng0V186U2idfFfjGi"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -927,6 +927,26 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
+        "name": "Lock In",
+        "url": "https://open.spotify.com/album/3n1XJnPD5bMzskwPLtgAoY"
+      },
+      "artists": [
+        {
+          "name": "Subtronics",
+          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
+        },
+        {
+          "name": "Wooli",
+          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
+        }
+      ],
+      "duration_ms": 215172,
+      "name": "Lock In",
+      "url": "https://open.spotify.com/track/0A6IKTxklEXg3GhSZrudG7"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
         "name": "Pepper",
         "url": "https://open.spotify.com/album/6Rg6yUy37Cb6Y1JeTRQv4Y"
       },
@@ -947,26 +967,6 @@
       "duration_ms": 148965,
       "name": "Pepper",
       "url": "https://open.spotify.com/track/0OCFIEsSrmKueOiPK6S3xq"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
-        "name": "Lock In",
-        "url": "https://open.spotify.com/album/3n1XJnPD5bMzskwPLtgAoY"
-      },
-      "artists": [
-        {
-          "name": "Subtronics",
-          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
-        },
-        {
-          "name": "Wooli",
-          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
-        }
-      ],
-      "duration_ms": 215172,
-      "name": "Lock In",
-      "url": "https://open.spotify.com/track/0A6IKTxklEXg3GhSZrudG7"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1115,22 +1115,6 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "RAWWW",
-        "url": "https://open.spotify.com/album/494q4LouWhxZGIjr3wFkf1"
-      },
-      "artists": [
-        {
-          "name": "TroyBoi",
-          "url": "https://open.spotify.com/artist/0tvpihdAsKiNnP6sWS3jUI"
-        }
-      ],
-      "duration_ms": 160551,
-      "name": "RAWWW",
-      "url": "https://open.spotify.com/track/0LySaNLaiyr0bOEsKGgALN"
-    },
-    {
-      "added_at": "2026-11-27 05:01:44",
-      "album": {
         "name": "Club XL",
         "url": "https://open.spotify.com/album/0EXxFwQwohLNoOjOpqdmYd"
       },
@@ -1147,6 +1131,22 @@
       "duration_ms": 153206,
       "name": "Club XL",
       "url": "https://open.spotify.com/track/7rSzIocuSBn819F5o7BRJ3"
+    },
+    {
+      "added_at": "2026-11-27 05:01:44",
+      "album": {
+        "name": "RAWWW",
+        "url": "https://open.spotify.com/album/494q4LouWhxZGIjr3wFkf1"
+      },
+      "artists": [
+        {
+          "name": "TroyBoi",
+          "url": "https://open.spotify.com/artist/0tvpihdAsKiNnP6sWS3jUI"
+        }
+      ],
+      "duration_ms": 160551,
+      "name": "RAWWW",
+      "url": "https://open.spotify.com/track/0LySaNLaiyr0bOEsKGgALN"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1271,18 +1271,22 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "Build Me Up",
-        "url": "https://open.spotify.com/album/6ydh1dWnNuXWFOclogs2wt"
+        "name": "ACID",
+        "url": "https://open.spotify.com/album/3hObmnjaub2zwiSM73tQu9"
       },
       "artists": [
         {
-          "name": "Zomboy",
-          "url": "https://open.spotify.com/artist/0ycHhPwPvoaO4VGzmMnXGq"
+          "name": "Wooli",
+          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
+        },
+        {
+          "name": "Samplifire",
+          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
         }
       ],
-      "duration_ms": 182068,
-      "name": "Build Me Up",
-      "url": "https://open.spotify.com/track/56YhQOAF0X8Ch4qT3blnZP"
+      "duration_ms": 178285,
+      "name": "ACID",
+      "url": "https://open.spotify.com/track/24KFdeWtel3jLwZ399zwq2"
     },
     {
       "added_at": "2026-11-27 05:01:44",
@@ -1307,22 +1311,18 @@
     {
       "added_at": "2026-11-27 05:01:44",
       "album": {
-        "name": "ACID",
-        "url": "https://open.spotify.com/album/3hObmnjaub2zwiSM73tQu9"
+        "name": "Build Me Up",
+        "url": "https://open.spotify.com/album/6ydh1dWnNuXWFOclogs2wt"
       },
       "artists": [
         {
-          "name": "Wooli",
-          "url": "https://open.spotify.com/artist/1Uyqa2sdHm1bL5JK4IC4zc"
-        },
-        {
-          "name": "Samplifire",
-          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
+          "name": "Zomboy",
+          "url": "https://open.spotify.com/artist/0ycHhPwPvoaO4VGzmMnXGq"
         }
       ],
-      "duration_ms": 178285,
-      "name": "ACID",
-      "url": "https://open.spotify.com/track/24KFdeWtel3jLwZ399zwq2"
+      "duration_ms": 182068,
+      "name": "Build Me Up",
+      "url": "https://open.spotify.com/track/56YhQOAF0X8Ch4qT3blnZP"
     },
     {
       "added_at": "2026-11-27 05:01:44",

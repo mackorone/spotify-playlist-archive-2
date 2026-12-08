@@ -2415,6 +2415,24 @@
     },
     {
       "album": {
+        "name": "Endless Flow",
+        "url": "https://open.spotify.com/album/7uOS9ywLx44tiSIBGnMnf6"
+      },
+      "artists": [
+        {
+          "name": "Moonshoot",
+          "url": "https://open.spotify.com/artist/6FDDnM4ghJPg32y9BKo1WO"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190614,
+      "name": "Endless Flow",
+      "url": "https://open.spotify.com/track/1RKEGV1AWHHz1Fou8sCUzc"
+    },
+    {
+      "album": {
         "name": "Endless Harmony",
         "url": "https://open.spotify.com/album/3g4ntCpCrJdbwUBVjgmchI"
       },
@@ -7726,7 +7744,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 155121,
       "name": "Soft Embrace",
       "url": "https://open.spotify.com/track/7fdbp2sO9tishNMGSLn8aj"

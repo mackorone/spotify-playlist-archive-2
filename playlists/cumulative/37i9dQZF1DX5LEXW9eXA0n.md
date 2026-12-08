@@ -2,9 +2,9 @@
 
 ### [발라드, 려요 \(K\-Pop Ballad Hits\)](https://open.spotify.com/playlist/37i9dQZF1DX5LEXW9eXA0n)
 
-> New & hot K\-Pop ballads\. \(Cover: Shin Yong Jae \(신용재\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
+> New & hot K\-Pop ballads\. \(Cover: Jo Hyun Ah \(조현아\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
 
-1,835 songs - 4 day 23 hr 11 min
+1,837 songs - 4 day 23 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -549,7 +549,7 @@
 | [Hello It′s Me](https://open.spotify.com/track/4lZPSra8rhlTkwJHwsIrBw) | [Onestar](https://open.spotify.com/artist/6EmgTIhhXGtfAmYYTfdtlz) | [Hello It's Me \(Re:WIND 4MEN Vol.05\)](https://open.spotify.com/album/5nff7NmnWT5MRZNSzsKJLP) | 4:18 | 2023-02-08 | 2023-03-28 |
 | [Hello, Goodbye](https://open.spotify.com/track/7KBIse5d8QmMfIfHCd4Fdx) | [Han Dong Geun](https://open.spotify.com/artist/69K447yK7IW0NCZGEh79e1) | [Hello, Goodbye](https://open.spotify.com/album/36o8qVPaNfshxsjRCmOZzP) | 3:45 | 2024-10-30 | 2025-03-13 |
 | [her](https://open.spotify.com/track/3IrVcKEjHyqcqBUPz9ppjy) | [Junggigo](https://open.spotify.com/artist/6zTIxEXFWjoNu2VXauDITb) | [her](https://open.spotify.com/album/1ZRRlAZ0xpQFkifINNzHT1) | 2:35 | 2023-12-06 | 2024-05-18 |
-| [Her](https://open.spotify.com/track/1ZAmtSyw4xcqnyhXgDWu0u) | [Yang Da Il](https://open.spotify.com/artist/5DnjOSzLCfn4hDbLECq8pt) | [Her](https://open.spotify.com/album/2SfEXtWabqXTW352s1xZ05) | 3:07 | 2026-04-30 |  |
+| [Her](https://open.spotify.com/track/1ZAmtSyw4xcqnyhXgDWu0u) | [Yang Da Il](https://open.spotify.com/artist/5DnjOSzLCfn4hDbLECq8pt) | [Her](https://open.spotify.com/album/2SfEXtWabqXTW352s1xZ05) | 3:07 | 2026-04-30 | 2026-12-08 |
 | [Here I Am Again](https://open.spotify.com/track/5CDq3Ekm0E0c23S0mbEELV) | [Yerin Baek](https://open.spotify.com/artist/6dhfy4ByARPJdPtMyrUYJK) | [Crash Landing on You \(Original Television Soundtrack\), Pt\. 4](https://open.spotify.com/album/476k6ufG2tovEGKDHolLSB) | 3:54 | 2021-12-20 | 2022-07-08 |
 | [Here We Are](https://open.spotify.com/track/7MjaIOqmlq83z04h7kdhdq) | [Jooyoung](https://open.spotify.com/artist/1vct46rBqLNRbE9wCibXUH) | [Find Me In Your Memory \(Original Television Soundtrack\) Pt\. 1](https://open.spotify.com/album/3mTdCQaktzKJihC6TeI4fP) | 4:04 | 2021-12-20 | 2022-07-08 |
 | [Hidden Words](https://open.spotify.com/track/2kQJ8c4sIys2FWDgmrfYnL) | [SOLE](https://open.spotify.com/artist/6naXFodImN2DwRmKCQHAUt) | [Still Shining OST Part.3](https://open.spotify.com/album/7farlwaCeA7X7HVdoV3SKu) | 4:19 | 2026-03-13 | 2026-09-09 |
@@ -894,6 +894,7 @@
 | [Love & Hate](https://open.spotify.com/track/3PAJJYMWUVgHWotflVLnSH) | [Kwon Jin Ah](https://open.spotify.com/artist/0kRAVpQhUUArA8UnYwEdeZ) | [Love & Hate](https://open.spotify.com/album/2AI7iOX1zwz9aUaBaPXQ6T) | 3:46 | 2025-04-11 | 2025-09-02 |
 | [Love after](https://open.spotify.com/track/3p5Dsp3xJAOGnBD4r5KfA3) | [Sunjin](https://open.spotify.com/artist/6rI5Eao5yul0nRLKmeOqjt) | [Love after](https://open.spotify.com/album/0vpDYK1CwYdRJRBKj1nSLh) | 4:30 | 2023-08-31 | 2023-11-03 |
 | [Love Again \(Prod\. Yoon Jong Shin\)](https://open.spotify.com/track/4wUJxbgJVzZbiqDBRan0Gg) | [LEECHANGSUB](https://open.spotify.com/artist/1rp5HzWaNwgauM5W5YmZ3U) | [Love Again \(Prod\. Yoon Jong Shin\)](https://open.spotify.com/album/1ScyCcbMGzXlVdFylWSrpw) | 5:13 | 2026-08-28 |  |
+| [Love Alone](https://open.spotify.com/track/2WfJc7ZgkTHuXp57KQr14X) | [Jo Hyun Ah](https://open.spotify.com/artist/7aVeZFWXIC3g4b0Tn68ZtI) | [Love Alone](https://open.spotify.com/album/6e3MEKEwMezAWQ10i7BSx6) | 4:17 | 2026-12-08 |  |
 | [Love Alone](https://open.spotify.com/track/5V0ZavoSTmk0mQlfyHiDFW) | [Onestar](https://open.spotify.com/artist/6EmgTIhhXGtfAmYYTfdtlz) | [Love Alone \(CURTAIN CALL OST Part.6\)](https://open.spotify.com/album/4XgfduD3vOgaJeolOa5Nz4) | 3:27 | 2022-11-22 | 2023-01-21 |
 | [Love Contact](https://open.spotify.com/track/4hEZIBzhFQjJ99Znqwd9y8) | [Park Ki Young](https://open.spotify.com/artist/2wAjuE3pVtauK8ZQ2p4SXN) | [Love Contact](https://open.spotify.com/album/1wtXh0pRrUTdH3hgOCTuvX) | 4:11 | 2022-12-16 | 2023-01-21 |
 | [Love Fool](https://open.spotify.com/track/5gst02IN8JD3CfXM7IfVnc) | [J\-Cera](https://open.spotify.com/artist/3MhLDkENRwJOmFU5MSeLjZ) | [Love Fool](https://open.spotify.com/album/1G8G3j5EIPIsIMtL71hsco) | 3:53 | 2023-09-14 | 2023-11-03 |
@@ -1803,10 +1804,11 @@
 | [사랑합니다...](https://open.spotify.com/track/4t1DWpmfKVCv4ValVniwfc) | [Tim](https://open.spotify.com/artist/1H0rJYjO99jtsKOtaXmYTY) | [영민](https://open.spotify.com/album/3yQ7TxvLguE04t7eTYE7mF) | 3:48 | 2023-05-05 | 2023-05-16 |
 | [사랑했고 사랑했고 사랑했다](https://open.spotify.com/track/3fIjMrLEe4R0CeOGj1BNqJ) | [Hwang Karam](https://open.spotify.com/artist/61jr8e2uLQusD1PLqTKqQc) | [사랑했고 사랑했고 사랑했다](https://open.spotify.com/album/3oZ2xjTHAJ1FWtWKEDw2kb) | 4:12 | 2026-02-25 | 2026-07-28 |
 | [사랑했지만](https://open.spotify.com/track/53pfvWjnZVSLgp97QjsBPm) | [KIM BUMSOO](https://open.spotify.com/artist/20K5puLWHL28ckI4LjieDt) | [7th X 독수리 5형제를 부탁해!](https://open.spotify.com/album/1aURZoBC382M0jpiQQ34KH) | 4:45 | 2025-06-23 | 2025-11-10 |
-| [서약](https://open.spotify.com/track/5RjcLRYWQsKi7KMTw4eGhp) | [KIM KI TAE](https://open.spotify.com/artist/1neQgeyH87u1WiArgIv0nI) | [서약](https://open.spotify.com/album/5f9DeqwWq7K8RgwMt0yKXO) | 4:07 | 2026-04-30 |  |
+| [서약](https://open.spotify.com/track/5RjcLRYWQsKi7KMTw4eGhp) | [KIM KI TAE](https://open.spotify.com/artist/1neQgeyH87u1WiArgIv0nI) | [서약](https://open.spotify.com/album/5f9DeqwWq7K8RgwMt0yKXO) | 4:07 | 2026-04-30 | 2026-12-08 |
 | [소란스런 이별 \(Our Loud Goodbye\)](https://open.spotify.com/track/1kSN5UZ3XToeK6aNORsNMf) | [Bada](https://open.spotify.com/artist/18IwGkcIzn689YpIkzEKZj) | [소란스런 이별 \(Our Loud Goodbye\)](https://open.spotify.com/album/0vbdomxmQWviaqagjZxefv) | 4:11 | 2026-01-13 | 2026-05-06 |
 | [숙녀에게](https://open.spotify.com/track/797bO4AkZBQpjg1Tqm07EJ) | [Choi Yu Ree](https://open.spotify.com/artist/6qvVoPGEqNCyYSjYCgfV1v) | [‘80s MBC Seoul GAYOJE Preliminary Round](https://open.spotify.com/album/6vL2bB2GvbhnzWEszgyi6r) | 3:48 | 2025-09-18 | 2026-01-03 |
 | [슬픈 사랑은 그리움으로 삼키다](https://open.spotify.com/track/3mXGAVd0raJbNEcEILMbJ7) | [J\-Cera](https://open.spotify.com/artist/3MhLDkENRwJOmFU5MSeLjZ) | [슬픈 사랑은 그리움으로 삼키다](https://open.spotify.com/album/1Kh88hUrbmT8wwlmm22mmf) | 3:54 | 2023-12-13 | 2024-03-07 |
+| [시간을 걷는다](https://open.spotify.com/track/5lBDYIUTmybGZ6U6Phz7uG) | [Park Sihwan](https://open.spotify.com/artist/14ot47MBCCS8qspS70YsGP) | [시야\(時夜\)](https://open.spotify.com/album/3nQBpVUxwQI35YLNwIRNhG) | 3:26 | 2026-12-08 |  |
 | [시작의 아이 ハジマリのコ \(Starting With You\)](https://open.spotify.com/track/2GMKQPMXdOGXsQkDYBN6wF) | [MAKTUB](https://open.spotify.com/artist/0frNU3rG4ltOP4GNBA1g4j) | [시작의 아이 ハジマリのコ \(Starting With You\)](https://open.spotify.com/album/7zt4FeVEYc2QuMPI11WIoO) | 4:16 | 2025-01-02 | 2025-04-01 |
 | [아낌없이 주고 싶어](https://open.spotify.com/track/2D3o4ROlfkUE4NOBriN97p) | [Yang Da Il](https://open.spotify.com/artist/5DnjOSzLCfn4hDbLECq8pt) | [Themselves OST Chapter\. 3 \(Soundtrack\)](https://open.spotify.com/album/2E46TGiCyxX5W2xVtcg1LP) | 4:25 | 2022-12-27 | 2023-02-25 |
 | [아마도 이건 나의 사랑의 시작인가봐 \(Maybe this is the beginning of my love\)](https://open.spotify.com/track/0sRTjEwAUWcVqix5ZLmYQu) | [Shin Yong Jae](https://open.spotify.com/artist/2frFGmni9tkRgXYdXmzQvR) | [우리는 매일매일 OST Part.1 \- 아마도 이건 나의 사랑의 시작인가봐 \(Before We Knew OST Part.1 \- Maybe this is the beginning of my love\)](https://open.spotify.com/album/43NAqdxUiPf5sPpIcArWv4) | 3:40 | 2026-03-04 | 2026-09-09 |

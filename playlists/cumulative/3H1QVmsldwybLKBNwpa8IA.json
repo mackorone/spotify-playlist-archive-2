@@ -497,6 +497,24 @@
     },
     {
       "album": {
+        "name": "These are Special Times",
+        "url": "https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9line Dion",
+          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256426,
+      "name": "Christmas Eve",
+      "url": "https://open.spotify.com/track/4u3p9G8NEyF37rfQ0OHS4T"
+    },
+    {
+      "album": {
         "name": "The Essential Run-DMC",
         "url": "https://open.spotify.com/album/6Ev6hiPcjGeezgO0gBwkf2"
       },
@@ -3014,6 +3032,24 @@
       "duration_ms": 198266,
       "name": "There Is No Christmas Like a Home Christmas - 1950 Version",
       "url": "https://open.spotify.com/track/0bXoxsKw6751ZT1BLKcgve"
+    },
+    {
+      "album": {
+        "name": "These are Special Times",
+        "url": "https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN"
+      },
+      "artists": [
+        {
+          "name": "C\u00e9line Dion",
+          "url": "https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247840,
+      "name": "These Are the Special Times",
+      "url": "https://open.spotify.com/track/6HGf1xWwfRXPrjsRRygAPX"
     },
     {
       "album": {

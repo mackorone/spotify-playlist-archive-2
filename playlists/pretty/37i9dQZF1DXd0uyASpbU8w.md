@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Sam Deep, Don Toliver, Lady Du, Thatohatsi & Sjava, Thato Saul and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 201,480 likes - 80 songs - 6 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 201,555 likes - 80 songs - 6 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 10 | [Angikaze Ngihluleke \(feat\. MaWhoo & Bassie\)](https://open.spotify.com/track/7tcqTD86yPePbXmCB4Qyed) | [Tman Xpress](https://open.spotify.com/artist/6Wqpl1YTjgy5TiTluzFzjx), [Maero](https://open.spotify.com/artist/1T4ZmeiZPhtjCJsMs7yUC9), [MaWhoo](https://open.spotify.com/artist/5kwZB1xNLgB3lln1JGS2B9), [Bassie](https://open.spotify.com/artist/1ELUrmWBlXkqVabjVincQ6) | [Angikaze Ngihluleke \(feat\. MaWhoo & Bassie\)](https://open.spotify.com/album/1HxDSnXTqbsqKFEOLGd3Ps) | 7:26 |
 | 11 | [LAYAKA](https://open.spotify.com/track/5ARRXQVqgkau6ZD49tZhbe) | [Ch'cco](https://open.spotify.com/artist/2j4WQI5RTNgyEd7wbDTRe1), [Al Xapo](https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y), [Masterpiece YVK](https://open.spotify.com/artist/5wVRDS1b9ZMXN6VKEl8f9b), [DJ Tshegu](https://open.spotify.com/artist/6ei1fCxL5TGjFKBj1B8KgM), [Xduppy](https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i) | [31314 : THE ALBUM](https://open.spotify.com/album/6GcvXJpF6HvayOf33yvwvA) | 3:41 |
 | 12 | [Bam Bam 22](https://open.spotify.com/track/1MtBgteqvrfbApgU1XydmO) | [Shortgun](https://open.spotify.com/artist/3ZVYRcrKeKfbwcm1FPw4dB), [Sir Trill](https://open.spotify.com/artist/4QkKUb73NVonTlAZaShsuY), [Bukzin Keyz](https://open.spotify.com/artist/21aluU2wHvMtkpIlwNSKrZ) | [Bam Bam 22](https://open.spotify.com/album/2olfjkwR6CROuvJ0QgHBiK) | 5:05 |
-| 13 | [Fast Fast \(feat\. Adekunle Gold\)](https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW) | [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Euphoria](https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW) | 2:26 |
+| 13 | [Fast Fast](https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW) | [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g), [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [Euphoria](https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW) | 2:26 |
 | 14 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 15 | [nekromantik!](https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [WOR$T GIRL IN AMERICA / wor$t man in america](https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA) | 3:12 |
 | 16 | [ABIKU \(with MGK\)](https://open.spotify.com/track/7u1V1IGN4TBG246ivw9y2r) | [ODUMODUBLVCK](https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy), [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [INDUSTRY MACHINE \(RISE OF THE MACHINE\)](https://open.spotify.com/album/2Gu5ShqnvWhdlaGxVzrHa3) | 2:32 |

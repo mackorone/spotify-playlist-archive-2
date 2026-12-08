@@ -4,7 +4,7 @@
 
 > Найліпша музика від українських артистів\-початківців\. Обкладинка: X$AUCE
 
-647 songs - 1 day 8 hr 37 min
+648 songs - 1 day 8 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,7 +25,8 @@
 | [angel](https://open.spotify.com/track/3qwY9DRz60C2t7Br7rMYGF) | [The Multiverse](https://open.spotify.com/artist/7b0VwfMQk9Pv0Q2Hsi2eiE) | [angel](https://open.spotify.com/album/3yWOYC6LsYFol5YUF6x3wW) | 3:14 | 2025-10-07 | 2025-11-12 |
 | [Appetizer](https://open.spotify.com/track/1uaVqtmWEt1bQKyldx5cLb) | [Sonhe](https://open.spotify.com/artist/0Zc4Oitt1HFLiF78sSw9H8) | [Appetizer](https://open.spotify.com/album/1LsIRS4XYZJrt3dbfV2VkG) | 3:45 | 2026-12-01 |  |
 | [Bitch from Beverly Hills](https://open.spotify.com/track/0yxtZTW9myjH6zRIjPcwpI) | [Olyaska](https://open.spotify.com/artist/3CHYK38IU7Igd9yiOO3I9J) | [Bitch from Beverly Hills](https://open.spotify.com/album/6s3mFSgCX76UsCpatKvXXW) | 2:54 | 2026-01-27 | 2026-03-19 |
-| [Blind](https://open.spotify.com/track/4zmITKHkQrph8pKOWn22r7) | [Bah\-Bah Genesis](https://open.spotify.com/artist/4cuCwzJJZTGpvlCb2yZVI9) | [L'eau Nouvelle](https://open.spotify.com/album/0hYdwJHiGqfiIXcTyGAFVI) | 3:50 | 2026-10-14 |  |
+| [Blind](https://open.spotify.com/track/1cSjFai7gh4kiZOEK69ewt) | [Bah\-Bah Genesis](https://open.spotify.com/artist/4cuCwzJJZTGpvlCb2yZVI9) | [L'eau Nouvelle](https://open.spotify.com/album/4d3nRyuMo5UvlhDxuf9mKN) | 3:50 | 2026-12-01 |  |
+| [Blind](https://open.spotify.com/track/4zmITKHkQrph8pKOWn22r7) | [Bah\-Bah Genesis](https://open.spotify.com/artist/4cuCwzJJZTGpvlCb2yZVI9) | [L'eau Nouvelle](https://open.spotify.com/album/0hYdwJHiGqfiIXcTyGAFVI) | 3:50 | 2026-10-14 | 2026-12-08 |
 | [Brat](https://open.spotify.com/track/1ECaPmIcNX1jQCKRSmbIVw) | [OTAKOЇ](https://open.spotify.com/artist/1XFUlGvrUdVEkWkImS2pNk) | [Brat](https://open.spotify.com/album/3GMEbKZ1iHHJW07izUh4Ng) | 2:12 | 2025-10-07 | 2025-10-15 |
 | [Bruht](https://open.spotify.com/track/2pNq96aJScXctzkcbvXw6i) | [Fuji Moodji](https://open.spotify.com/artist/1TG11OIiavZKVfRxVr5Tyo), [eat\_for\_rats](https://open.spotify.com/artist/4HLfXskRFfIwVJt9ui22sM) | [Bruht](https://open.spotify.com/album/22qkJx2f1zCD6f1Ala47qK) | 2:38 | 2026-11-24 |  |
 | [Burning](https://open.spotify.com/track/1iVkZJKQg9fhGVK8IZLcPL) | [ge.ra](https://open.spotify.com/artist/2Tn9tFo0hQsFR6pIr3ilJW) | [My Suffering‘s Thoughts](https://open.spotify.com/album/490MrdEncH0VHLSDiOK4Jt) | 2:35 | 2025-10-14 | 2025-11-20 |

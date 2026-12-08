@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 
 > Loksins New Music Friday! Ný tónlist frá Slayyyter, SIENNA SPIRO og mörgum fleirum!
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,747 likes - 33 songs - 1 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,746 likes - 33 songs - 1 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,20 +25,20 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdvNG1v6uWvH.md) - [plain]
 | 15 | [ur over reactin](https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7) | [Junior Mesa](https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX) | [eye/spy/skinwalker](https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK) | 2:46 |
 | 16 | [fine lil shiii](https://open.spotify.com/track/106q4adDEY7C6uuthKmx1d) | [Jackie Hollander](https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ), [coop](https://open.spotify.com/artist/39Fgy3DGHvOP32RcQ8U4bv) | [fine lil shiii](https://open.spotify.com/album/6iUn6OSpXFFGSQxb1RSdC1) | 2:38 |
 | 17 | [When I'm With You I Fade Away](https://open.spotify.com/track/3zrbSXhP1rMT3Q1VFORBwK) | [Monolink](https://open.spotify.com/artist/2I4hRNCYkPKJQlkoEZKjYx) | [When I'm With You I Fade Away](https://open.spotify.com/album/66jdQEnLY7gMcpgekFGpxZ) | 3:09 |
-| 18 | [blue eyes](https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz) | [ATRIP](https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI), [Jessica Winter](https://open.spotify.com/artist/0gCYUYF1zfqZk5pG0e2ojy) | [PLASTERBOY](https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk) | 4:52 |
-| 19 | [Mr\. Do Something](https://open.spotify.com/track/2c8pFKqUwECpdUCdiSDOwq) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 2:50 |
+| 18 | [Mr\. Do Something](https://open.spotify.com/track/2c8pFKqUwECpdUCdiSDOwq) | [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [FRESH \(Deluxe\)](https://open.spotify.com/album/0rNsOpPFYgrrnsoUwNkmaP) | 2:50 |
+| 19 | [blue eyes](https://open.spotify.com/track/2suFbFtRBTrs8imo7XsEPz) | [ATRIP](https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI), [Jessica Winter](https://open.spotify.com/artist/0gCYUYF1zfqZk5pG0e2ojy) | [PLASTERBOY](https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk) | 4:52 |
 | 20 | [woodstock](https://open.spotify.com/track/5ifA7LTQJ4c8FOqLk1xNYr) | [SOAK](https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv) | [decembers](https://open.spotify.com/album/0MDDTaC2fPo3GLY82z1VV9) | 4:02 |
 | 21 | [paracord](https://open.spotify.com/track/2tJnp77fxt4garKA5XT1R6) | [isobel](https://open.spotify.com/artist/2qWWux0rPt1TL9UsygIpCA) | [scarlet](https://open.spotify.com/album/68XQx6YtfjOIJ0WAxxuEQV) | 3:29 |
 | 22 | [MEANT TO BE](https://open.spotify.com/track/4Hcghz7oM6YMWk81xCTCM8) | [Justin Jesso](https://open.spotify.com/artist/1QDrz3DMMaz3TB1cm0PGDu) | [MEANT TO BE](https://open.spotify.com/album/3UWokzIfRKDzAFf3JtG94f) | 2:32 |
-| 23 | [tu dégages \(JTWYA\)](https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6), [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw) | [industry plant](https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY) | 2:00 |
-| 24 | [Baby](https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL) | [Partiboi69](https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL) | [Life Extension](https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF) | 4:00 |
+| 23 | [Baby](https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL) | [Partiboi69](https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL) | [Life Extension](https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF) | 4:00 |
+| 24 | [tu dégages \(JTWYA\)](https://open.spotify.com/track/0aZo8TuwB16RgW698iyGsx) | [miki](https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6), [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw) | [industry plant](https://open.spotify.com/album/15Qu3q9yaElkp9GkmrdZyY) | 2:00 |
 | 25 | [Quiero \- From the Motion Picture "Campeón Gabacho"](https://open.spotify.com/track/3eSkHlELpNJnehmE8eSv3m) | [Bomba Estéreo](https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2) | [Quiero \(From the Motion Picture "Campeón Gabacho"\)](https://open.spotify.com/album/6zdw0HHj8OJ3PcsDaFYMGt) | 2:12 |
 | 26 | [Don't Change](https://open.spotify.com/track/2HFUwriy1D3DCU71uQFJVu) | [The Goo Goo Dolls](https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA) | [Borrowed](https://open.spotify.com/album/2KJIF2dSR2WmoNRQfkjLJI) | 3:38 |
 | 27 | [Out Of Time \(\#SaveSoil\)](https://open.spotify.com/track/5zu8g394hxQMV61bpbRU7g) | [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN), [Baby Rose](https://open.spotify.com/artist/6Z4JcgqrqgysyHIPRtDIHo), [WondaGurl](https://open.spotify.com/artist/43Pidv3EujM1Q6woVw4Jy0) | [Out Of Time \(\#SaveSoil\)](https://open.spotify.com/album/2GvrD1JJnzWCK62RUiLkbb) | 2:27 |
 | 28 | [EPA Wonderland](https://open.spotify.com/track/1R4VBprQmpDK8JY92YSfru) | [Silje Bakke](https://open.spotify.com/artist/787cDRDrz78jTSHhCAeF8c) | [EPA Wonderland](https://open.spotify.com/album/1ZsoektQA4wqSWUfz4AE4x) | 2:21 |
 | 29 | [Taste In Music](https://open.spotify.com/track/0oSowW30tNC6r8o0ZEFOtm) | [Holly Hebe](https://open.spotify.com/artist/3K511ClkYJM2a9tcaf2R3t) | [Taste In Music](https://open.spotify.com/album/4YUNGENRZvxORi7fjDJyxU) | 3:01 |
-| 30 | [But I Do](https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc) | 2:08 |
-| 31 | [Eurostar](https://open.spotify.com/track/0g0rBGeuYQt3UiYRM6VA0N) | [Winifred](https://open.spotify.com/artist/0nrIAg6pctHbjP3FyKOvgM) | [Eurostar](https://open.spotify.com/album/1XlzVJYdIl66wj2AKs8bus) | 2:49 |
+| 30 | [Eurostar](https://open.spotify.com/track/0g0rBGeuYQt3UiYRM6VA0N) | [Winifred](https://open.spotify.com/artist/0nrIAg6pctHbjP3FyKOvgM) | [Eurostar](https://open.spotify.com/album/1XlzVJYdIl66wj2AKs8bus) | 2:49 |
+| 31 | [But I Do](https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc) | 2:08 |
 | 32 | [This Time \(with GloRilla\)](https://open.spotify.com/track/5dTUMT4fXNTHS8U7Dux7Pw) | [Kirk Franklin](https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu), [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG) | [I Am What I Am \(Expanded Version\)](https://open.spotify.com/album/1ofSfL2Ifob1ykg2H2AuxK) | 2:46 |
 | 33 | [Chi Chi](https://open.spotify.com/track/5EIc1sWvkiVP4IDYuAwh1M) | [Mr\. Silla](https://open.spotify.com/artist/5fDIMFV2dlwWyRdebipqUo), [Sam Potter](https://open.spotify.com/artist/30R5NFHJgbcWLIjKE9olAH) | [Chi Chi](https://open.spotify.com/album/1vgbhFQ6MXRJvFlUKCL0SC) | 5:25 |
 

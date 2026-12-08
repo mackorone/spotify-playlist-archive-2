@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2023-11-24",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1"
+    },
+    {
+      "album": {
         "name": "01 do R",
         "url": "https://open.spotify.com/album/5Zb0dGzz4RF4jJjYR22RY3"
       },
@@ -7256,28 +7274,6 @@
       "duration_ms": 184866,
       "name": "Te Levar Daqui",
       "url": "https://open.spotify.com/track/0PlE0Lh9wcuh9G9uMmZvZC"
-    },
-    {
-      "album": {
-        "name": "No Piseiro 2K21",
-        "url": "https://open.spotify.com/album/5Zsznl9EDHvcIlS4mISPaN"
-      },
-      "artists": [
-        {
-          "name": "Banda Djav\u00fa",
-          "url": "https://open.spotify.com/artist/4adpoL1QBRZW6jWjRVMB04"
-        },
-        {
-          "name": "Geandson Rios",
-          "url": "https://open.spotify.com/artist/482Qx0ZT7wB1xHDnpwsRgW"
-        }
-      ],
-      "date_added": "2023-11-24",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 205597,
-      "name": "Telefone",
-      "url": "https://open.spotify.com/track/004LR2NO7LGsSP7Ne4LpR1"
     },
     {
       "album": {

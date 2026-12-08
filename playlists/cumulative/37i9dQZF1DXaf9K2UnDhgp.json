@@ -305,6 +305,24 @@
     },
     {
       "album": {
+        "name": "Best Christmas Yet & Jingle Bells",
+        "url": "https://open.spotify.com/album/0xOCyN92f8loJj9sboZNTD"
+      },
+      "artists": [
+        {
+          "name": "Bayside",
+          "url": "https://open.spotify.com/artist/51J0q8S7W3kIEYHQi3EPqk"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195725,
+      "name": "Best Christmas Yet",
+      "url": "https://open.spotify.com/track/1sBS7JUGDFVbrakx0GT8Jn"
+    },
+    {
+      "album": {
         "name": "Horror Xmas",
         "url": "https://open.spotify.com/album/51xCpAiS0IrrmV2t7evgiR"
       },
@@ -388,7 +406,7 @@
       ],
       "date_added": "2022-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-08",
       "duration_ms": 177127,
       "name": "Cheer",
       "url": "https://open.spotify.com/track/4pK7lH8K4GrsRIWcJ9DTFk"

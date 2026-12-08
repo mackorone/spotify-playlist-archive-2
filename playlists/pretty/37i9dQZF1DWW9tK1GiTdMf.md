@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW9tK1GiTdMf.md) - [plain]
 
 > musica per un inverno non proprio felice \(lil kaneki in cover\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,167 likes - 108 songs - 5 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,163 likes - 108 songs - 5 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

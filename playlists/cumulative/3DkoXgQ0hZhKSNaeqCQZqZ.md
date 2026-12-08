@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-654 songs - 1 day 10 hr 34 min
+656 songs - 1 day 10 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -220,6 +220,7 @@
 | [Frizk Fundamentals!](https://open.spotify.com/track/5xJg2mHwmCWFwHtuefK4Ro) | [Frizk](https://open.spotify.com/artist/2kytM35nXuQfdxPeoLgE0K) | [Frizk Fundamentals!](https://open.spotify.com/album/7C3W5UlZpLuK1r5dJeEkaR) | 2:00 | 2025-05-10 |  |
 | [FURRIES JUST WANNA HAVE FUN!](https://open.spotify.com/track/4t5vhVmALRs8rkakMGZYjk) | [glitterpop!](https://open.spotify.com/artist/1QA3mUn9XkVeSoNgWdqZ40) | [FURRIES JUST WANNA HAVE FUN!](https://open.spotify.com/album/2d9lTBrplUQSXxKXJGVI6b) | 2:35 | 2024-11-17 | 2025-02-06 |
 | [FURRY MUSIC IS TOO SEXUAL!](https://open.spotify.com/track/2bTA372GW8xHI2O4QY2nQ2) | [snazzyvaka](https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2) | [$USPICIOUSLY WEALTHY FURRIE$](https://open.spotify.com/album/0V5pycvdoKx0sVpPcR9zm7) | 2:17 | 2026-01-06 |  |
+| [Furry Yuri Pirates From Outer Space](https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf), [OodleZz](https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:33 | 2026-12-07 |  |
 | [galaxy](https://open.spotify.com/track/0eCHafxWdcpnivREAbWlbc) | [phimtown](https://open.spotify.com/artist/6vdmfIild6uUDUbmw3y53X) | [galaxy](https://open.spotify.com/album/7BBL1R0SvKo026lLHx2Ssl) | 2:16 | 2025-08-12 |  |
 | [Galaxy](https://open.spotify.com/track/7H1riDF2BhjeUP0Gvfvt1L) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Galaxy](https://open.spotify.com/album/5mOYMAiHKtV9HOP2K9JMv9) | 3:43 | 2023-06-27 |  |
 | [gen3mlp](https://open.spotify.com/track/2pq1qNcFLdWKas7DLNsOMF) | [lulamoon](https://open.spotify.com/artist/0DAelTYQOImud40A6DFnYR), [robin's ghost](https://open.spotify.com/artist/7wluTUzWSlXbe33U5TC94G) | [opal](https://open.spotify.com/album/34Zr3RTwjMsQcTAedwWwpg) | 3:16 | 2025-01-25 |  |
@@ -431,6 +432,7 @@
 | [out of luv](https://open.spotify.com/track/3NP3mCoQWnZGUWtPUfCg6y) | [alexx](https://open.spotify.com/artist/0AmAHEoSgWULygymmiY5AI) | [out of luv](https://open.spotify.com/album/3UfyiOqsYM9jdIq92nTiBE) | 2:27 | 2026-10-27 |  |
 | [out of service](https://open.spotify.com/track/1mbB7e3oG3j5CjQL3HmsP8) | [mochji](https://open.spotify.com/artist/693tqzQdVpEOHELN58WkQz) | [out of service](https://open.spotify.com/album/6JBd5dLCcNRHnM68KLcqeu) | 2:48 | 2024-06-04 |  |
 | [Outside](https://open.spotify.com/track/0NZYY7pVDk67cx23sqLgjh) | [scuttlefuzz](https://open.spotify.com/artist/4ll5RlLT3paku0bQDJCqlu) | [Ghosts](https://open.spotify.com/album/2RpPntOn2UMMuMeJDJESpt) | 1:56 | 2024-10-21 |  |
+| [Outside in](https://open.spotify.com/track/7DqOPF90kzKS5P2sxeOhQg) | [Keep it Together](https://open.spotify.com/artist/3ofzJ1WKyqzCkAQLC9SIA8) | [Signals](https://open.spotify.com/album/4ZvOHUK6wHjlkKcSRnTKS0) | 5:16 | 2026-12-07 |  |
 | [Overrun](https://open.spotify.com/track/5jz7DLjpIj5hiWp95Fevtx) | [Vylet Pony](https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j) | [Homeward](https://open.spotify.com/album/7y0hjifREHYoUMzesV6dMb) | 5:04 | 2024-02-09 | 2026-03-01 |
 | [Paint \- grasstheater Remix](https://open.spotify.com/track/1r5Bd4VPGZV1aW2xcKb9VF) | [grasstheater](https://open.spotify.com/artist/22ViAPF2vTxhC4wqEPQ9Xz), [Charloux](https://open.spotify.com/artist/0Oxzki1eP9iAWyB43BPCgb) | [Paint \(grasstheater Remix\)](https://open.spotify.com/album/0q0QvSaqjFBmWtd8KKYSt9) | 3:55 | 2026-11-22 |  |
 | [Paperback Nation](https://open.spotify.com/track/4wjkkdnvcn4y6xBqafGFRK) | [Floridian Homicide Unit](https://open.spotify.com/artist/7Jgw535Ddgb0P0TriAPdPw) | [I Love It Here, I Have Everything I Need, and All My Friends Love Me](https://open.spotify.com/album/488NhNmfs0EayMuMyw2vFu) | 2:46 | 2024-11-18 |  |
