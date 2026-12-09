@@ -8566,7 +8566,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 188166,
       "name": "Calendario",
       "url": "https://open.spotify.com/track/21nJ85XhAOf40a4I8S2zxa"
@@ -57368,6 +57368,24 @@
       "duration_ms": 161086,
       "name": "VICE",
       "url": "https://open.spotify.com/track/5cEKOjsX3RhJZ5PM6SUSei"
+    },
+    {
+      "album": {
+        "name": "Vice City",
+        "url": "https://open.spotify.com/album/2MkzOKJeb5pv1l3vJhGvgS"
+      },
+      "artists": [
+        {
+          "name": "Hanzel La H",
+          "url": "https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197333,
+      "name": "Vice City",
+      "url": "https://open.spotify.com/track/59PEdnQfzMnoN1AOWfCri9"
     },
     {
       "album": {

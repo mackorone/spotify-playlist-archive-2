@@ -1,13 +1,93 @@
 {
   "description": "You don't want to miss these episodes from creators you want to keep on your RADAR",
-  "num_followers": 3304,
+  "num_followers": 3302,
   "original_name": "RADAR Creators US",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN4D9P9VBvcZUfHYSXpRZn8hKsRf",
+  "snapshot_id": "AAAAAKXbGfgt5/CuFiaJZ5ei8ObBAp5I",
   "tracks": [
+    {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "Nicky at Night",
+        "url": "https://open.spotify.com/album/0WWqkpzdSCY7Sj6XlTROY1"
+      },
+      "artists": [
+        {
+          "name": "Nicky at Night",
+          "url": "https://open.spotify.com/show/0WWqkpzdSCY7Sj6XlTROY1"
+        }
+      ],
+      "duration_ms": 2006185,
+      "name": "The Psychology of Starpower",
+      "url": "https://open.spotify.com/episode/7HIh4gpyFcowbDfd90HSI3"
+    },
+    {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "Upstairs Neighbors",
+        "url": "https://open.spotify.com/album/79DTRMDiDdAfkViCViYcJj"
+      },
+      "artists": [
+        {
+          "name": "Upstairs Neighbors",
+          "url": "https://open.spotify.com/show/79DTRMDiDdAfkViCViYcJj"
+        }
+      ],
+      "duration_ms": 3997845,
+      "name": "Feeling Inflamed & Finding Balance",
+      "url": "https://open.spotify.com/episode/6no6xOKeShY8oazm6NQsbm"
+    },
+    {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "My Favorite Lyrics with Devon Walker",
+        "url": "https://open.spotify.com/album/27nqdtzqOw0WYcFz0bYey3"
+      },
+      "artists": [
+        {
+          "name": "My Favorite Lyrics with Devon Walker",
+          "url": "https://open.spotify.com/show/27nqdtzqOw0WYcFz0bYey3"
+        }
+      ],
+      "duration_ms": 3491840,
+      "name": "I\u2019ma Stick My Love in Your Eye with Michael Che",
+      "url": "https://open.spotify.com/episode/1zpHJ0VxUBKrXIAxhxybcX"
+    },
+    {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "Athletes After Hours with Gracie Kramer",
+        "url": "https://open.spotify.com/album/1tMu2BlIgGVUYLLkES4VDo"
+      },
+      "artists": [
+        {
+          "name": "Athletes After Hours with Gracie Kramer",
+          "url": "https://open.spotify.com/show/1tMu2BlIgGVUYLLkES4VDo"
+        }
+      ],
+      "duration_ms": 4137813,
+      "name": "Gracie & Sammy Sullivan on Olympic Rugby, Losing Yourself, & Finding Your Way Back",
+      "url": "https://open.spotify.com/episode/0DSF6ncY5xTCnPwniSxXK7"
+    },
+    {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "Lemme Say This ",
+        "url": "https://open.spotify.com/album/5ozx5mI0aMTfpRIyngXauK"
+      },
+      "artists": [
+        {
+          "name": "Lemme Say This ",
+          "url": "https://open.spotify.com/show/5ozx5mI0aMTfpRIyngXauK"
+        }
+      ],
+      "duration_ms": 3362432,
+      "name": "Beauty and Trends with Brooke DeVard",
+      "url": "https://open.spotify.com/episode/38wc89oq4MQYLfQ1Qk40ls"
+    },
     {
       "added_at": "2026-10-21 04:00:16",
       "album": {
@@ -20,7 +100,7 @@
           "url": "https://open.spotify.com/show/79DTRMDiDdAfkViCViYcJj"
         }
       ],
-      "duration_ms": 3546048,
+      "duration_ms": 3546069,
       "name": "Micky & Tanner Crashed the Pod",
       "url": "https://open.spotify.com/episode/3s82rS3IDhdKhnrJGkmyyW"
     },
@@ -73,6 +153,22 @@
       "url": "https://open.spotify.com/episode/4vXS7fjpHwW10lV0PIlFi4"
     },
     {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "Athletes After Hours with Gracie Kramer",
+        "url": "https://open.spotify.com/album/1tMu2BlIgGVUYLLkES4VDo"
+      },
+      "artists": [
+        {
+          "name": "Athletes After Hours with Gracie Kramer",
+          "url": "https://open.spotify.com/show/1tMu2BlIgGVUYLLkES4VDo"
+        }
+      ],
+      "duration_ms": 4613120,
+      "name": "Gracie & Kinsey Wolanski on Sports Broadcasting, Internet Fame, & Breaking Barriers",
+      "url": "https://open.spotify.com/episode/6AHagv4D7OJcANse9UE8bC"
+    },
+    {
       "added_at": "2026-10-21 04:00:16",
       "album": {
         "name": "Upstairs Neighbors",
@@ -84,7 +180,7 @@
           "url": "https://open.spotify.com/show/79DTRMDiDdAfkViCViYcJj"
         }
       ],
-      "duration_ms": 4839744,
+      "duration_ms": 4839786,
       "name": "Just Go Be Crazy feat. Reign Judge",
       "url": "https://open.spotify.com/episode/10TIRmo3utt3Bh2WQOSGri"
     },
@@ -135,6 +231,22 @@
       "duration_ms": 3184490,
       "name": "Group Trip Dynamics with D'Arcy Carden",
       "url": "https://open.spotify.com/episode/6fAWGAKq4iNtQ5WTqaRSAk"
+    },
+    {
+      "added_at": "2026-12-08 21:17:50",
+      "album": {
+        "name": "Athletes After Hours with Gracie Kramer",
+        "url": "https://open.spotify.com/album/1tMu2BlIgGVUYLLkES4VDo"
+      },
+      "artists": [
+        {
+          "name": "Athletes After Hours with Gracie Kramer",
+          "url": "https://open.spotify.com/show/1tMu2BlIgGVUYLLkES4VDo"
+        }
+      ],
+      "duration_ms": 5784789,
+      "name": "Gracie & Olivia Vivian on Olympic Dreams, the Dark Side of Gymnastics & Finding Freedom",
+      "url": "https://open.spotify.com/episode/5ohQ2CsIWdCaZQnKlY2jCk"
     }
   ],
   "unique_name": "RADAR Creators US",

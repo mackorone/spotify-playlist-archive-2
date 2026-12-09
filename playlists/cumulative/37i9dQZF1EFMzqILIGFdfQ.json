@@ -851,6 +851,24 @@
     },
     {
       "album": {
+        "name": "First Time",
+        "url": "https://open.spotify.com/album/4dkp08O0hVao7wBdXgOIfK"
+      },
+      "artists": [
+        {
+          "name": "JYT",
+          "url": "https://open.spotify.com/artist/1xL72kHj5mvMJyFKLj0rg4"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193045,
+      "name": "First Time",
+      "url": "https://open.spotify.com/track/2XtOXZI9btHFJMNFi97YZg"
+    },
+    {
+      "album": {
         "name": "High Times",
         "url": "https://open.spotify.com/album/2gopJnmJD2S1yXtAWR9MVP"
       },

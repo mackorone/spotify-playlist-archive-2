@@ -1,6 +1,6 @@
 {
   "description": "Tap it back or go for a spin with these uptempo tracks!",
-  "num_followers": 2579079,
+  "num_followers": 2578712,
   "original_name": "Power Hour",
   "owner": {
     "name": "Spotify",
@@ -967,6 +967,30 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
+        "name": "SOLITAIRE",
+        "url": "https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ"
+      },
+      "artists": [
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Khalid",
+          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
+        },
+        {
+          "name": "ERA",
+          "url": "https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu"
+        }
+      ],
+      "duration_ms": 209514,
+      "name": "SOLITAIRE",
+      "url": "https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel"
+    },
+    {
+      "added_at": "2026-12-04 05:00:39",
+      "album": {
         "name": "Notorious Thugs (Solomun Remix)",
         "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
       },
@@ -1015,30 +1039,6 @@
       "duration_ms": 214696,
       "name": "Live Again",
       "url": "https://open.spotify.com/track/6pnYBrWkRnrlxPw55BDKC1"
-    },
-    {
-      "added_at": "2026-12-04 05:00:39",
-      "album": {
-        "name": "SOLITAIRE",
-        "url": "https://open.spotify.com/album/09yrgJhGBvAVdkblU1GuzJ"
-      },
-      "artists": [
-        {
-          "name": "Alan Walker",
-          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
-        },
-        {
-          "name": "Khalid",
-          "url": "https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny"
-        },
-        {
-          "name": "ERA",
-          "url": "https://open.spotify.com/artist/4D0CepDROoLM09ht1sM5cu"
-        }
-      ],
-      "duration_ms": 209514,
-      "name": "SOLITAIRE",
-      "url": "https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -1391,26 +1391,6 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
-        "name": "Only Love (feat. Caroline Byrne)",
-        "url": "https://open.spotify.com/album/0EfUldJhWzfDbpKIsiRK6l"
-      },
-      "artists": [
-        {
-          "name": "Gorgon City",
-          "url": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx"
-        },
-        {
-          "name": "Caroline Byrne",
-          "url": "https://open.spotify.com/artist/2tVd9Bpt5Li9UsmKwhJ1nG"
-        }
-      ],
-      "duration_ms": 206608,
-      "name": "Only Love (feat. Caroline Byrne)",
-      "url": "https://open.spotify.com/track/2m8zrTkmOLN9kyxH1SD6Yx"
-    },
-    {
-      "added_at": "2026-12-04 05:00:39",
-      "album": {
         "name": "Meet Again",
         "url": "https://open.spotify.com/album/6DOWj1TYplUhV2QDRsVupR"
       },
@@ -1435,6 +1415,26 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
+        "name": "Only Love (feat. Caroline Byrne)",
+        "url": "https://open.spotify.com/album/0EfUldJhWzfDbpKIsiRK6l"
+      },
+      "artists": [
+        {
+          "name": "Gorgon City",
+          "url": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx"
+        },
+        {
+          "name": "Caroline Byrne",
+          "url": "https://open.spotify.com/artist/2tVd9Bpt5Li9UsmKwhJ1nG"
+        }
+      ],
+      "duration_ms": 206608,
+      "name": "Only Love (feat. Caroline Byrne)",
+      "url": "https://open.spotify.com/track/2m8zrTkmOLN9kyxH1SD6Yx"
+    },
+    {
+      "added_at": "2026-12-04 05:00:39",
+      "album": {
         "name": "7 Days",
         "url": "https://open.spotify.com/album/6GmRL1IwZjDeVxZJBwf8Oq"
       },
@@ -1455,18 +1455,18 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
-        "name": "No Way I'm Giving Up",
-        "url": "https://open.spotify.com/album/09cwqDdGJH7Lwe3cfvjHwJ"
+        "name": "Lost (In All The Lights)",
+        "url": "https://open.spotify.com/album/354PlL7RC6QKmolEblejz6"
       },
       "artists": [
         {
-          "name": "Neptunica",
-          "url": "https://open.spotify.com/artist/5dGsIOepO9ufQlXjW8KrPL"
+          "name": "Cassian",
+          "url": "https://open.spotify.com/artist/1ChtRJ3f4rbv4vtz87i6CD"
         }
       ],
-      "duration_ms": 145964,
-      "name": "No Way I'm Giving Up",
-      "url": "https://open.spotify.com/track/35GQvyOFRohoTeb5jmYcZd"
+      "duration_ms": 196615,
+      "name": "Lost (In All The Lights)",
+      "url": "https://open.spotify.com/track/7ePlnZqXWbaryOgABGbhrv"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -1491,6 +1491,22 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
+        "name": "No Way I'm Giving Up",
+        "url": "https://open.spotify.com/album/09cwqDdGJH7Lwe3cfvjHwJ"
+      },
+      "artists": [
+        {
+          "name": "Neptunica",
+          "url": "https://open.spotify.com/artist/5dGsIOepO9ufQlXjW8KrPL"
+        }
+      ],
+      "duration_ms": 145964,
+      "name": "No Way I'm Giving Up",
+      "url": "https://open.spotify.com/track/35GQvyOFRohoTeb5jmYcZd"
+    },
+    {
+      "added_at": "2026-12-04 05:00:39",
+      "album": {
         "name": "When The Light Breaks",
         "url": "https://open.spotify.com/album/1TUAfWl3NJj9yG1Bv9LwvA"
       },
@@ -1511,22 +1527,6 @@
       "duration_ms": 213554,
       "name": "When The Light Breaks",
       "url": "https://open.spotify.com/track/5rPj0HY2HsT8qneZQL0jJk"
-    },
-    {
-      "added_at": "2026-12-04 05:00:39",
-      "album": {
-        "name": "Lost (In All The Lights)",
-        "url": "https://open.spotify.com/album/354PlL7RC6QKmolEblejz6"
-      },
-      "artists": [
-        {
-          "name": "Cassian",
-          "url": "https://open.spotify.com/artist/1ChtRJ3f4rbv4vtz87i6CD"
-        }
-      ],
-      "duration_ms": 196615,
-      "name": "Lost (In All The Lights)",
-      "url": "https://open.spotify.com/track/7ePlnZqXWbaryOgABGbhrv"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -1899,6 +1899,26 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
+        "name": "Enjoy the Silence (Don Diablo Version)",
+        "url": "https://open.spotify.com/album/4QsFjDF4p71D1fkmC1Foh9"
+      },
+      "artists": [
+        {
+          "name": "Don Diablo",
+          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
+        },
+        {
+          "name": "MONO|CHROME",
+          "url": "https://open.spotify.com/artist/2XPEDEcSl9yBGtTnPjg2Ms"
+        }
+      ],
+      "duration_ms": 200000,
+      "name": "Enjoy the Silence - Don Diablo Version",
+      "url": "https://open.spotify.com/track/3ZnFQ1vBuSp9ec7gGAGsEm"
+    },
+    {
+      "added_at": "2026-12-04 05:00:39",
+      "album": {
         "name": "Overclock",
         "url": "https://open.spotify.com/album/6PbmwxTqYLLw8MSWfrXPJR"
       },
@@ -1919,22 +1939,18 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
-        "name": "Enjoy the Silence (Don Diablo Version)",
-        "url": "https://open.spotify.com/album/4QsFjDF4p71D1fkmC1Foh9"
+        "name": "Phantom",
+        "url": "https://open.spotify.com/album/1GhQcP6hjEkHmssm3UuOgu"
       },
       "artists": [
         {
-          "name": "Don Diablo",
-          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
-        },
-        {
-          "name": "MONO|CHROME",
-          "url": "https://open.spotify.com/artist/2XPEDEcSl9yBGtTnPjg2Ms"
+          "name": "Funk Tribu",
+          "url": "https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK"
         }
       ],
-      "duration_ms": 200000,
-      "name": "Enjoy the Silence - Don Diablo Version",
-      "url": "https://open.spotify.com/track/3ZnFQ1vBuSp9ec7gGAGsEm"
+      "duration_ms": 293575,
+      "name": "Phantom",
+      "url": "https://open.spotify.com/track/2RzsQykrw1eZRJz87Zuyki"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -2019,22 +2035,6 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
-        "name": "Phantom",
-        "url": "https://open.spotify.com/album/1GhQcP6hjEkHmssm3UuOgu"
-      },
-      "artists": [
-        {
-          "name": "Funk Tribu",
-          "url": "https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK"
-        }
-      ],
-      "duration_ms": 293575,
-      "name": "Phantom",
-      "url": "https://open.spotify.com/track/2RzsQykrw1eZRJz87Zuyki"
-    },
-    {
-      "added_at": "2026-12-04 05:00:39",
-      "album": {
         "name": "Love To Forget",
         "url": "https://open.spotify.com/album/0Dv5EF9qtyUl8PAEgl7aKW"
       },
@@ -2047,30 +2047,6 @@
       "duration_ms": 181875,
       "name": "Love To Forget",
       "url": "https://open.spotify.com/track/1ReHikh8XCINUyyYZybTYe"
-    },
-    {
-      "added_at": "2026-12-04 05:00:39",
-      "album": {
-        "name": "All My Life (feat. John Martin)",
-        "url": "https://open.spotify.com/album/47tfbM8Z9hEHC3YtMSEcrD"
-      },
-      "artists": [
-        {
-          "name": "Timmy Trumpet",
-          "url": "https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ"
-        },
-        {
-          "name": "Frank Walker",
-          "url": "https://open.spotify.com/artist/6rcE30MaP92XafelMNZ2Sq"
-        },
-        {
-          "name": "John Martin",
-          "url": "https://open.spotify.com/artist/2auikkNYqigWStoHWK1Grq"
-        }
-      ],
-      "duration_ms": 172941,
-      "name": "All My Life (feat. John Martin)",
-      "url": "https://open.spotify.com/track/6ad31Nv4XWsxZqNGWzOcEd"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -2095,6 +2071,30 @@
       "duration_ms": 180849,
       "name": "Gravity (feat. SACHA)",
       "url": "https://open.spotify.com/track/05vUCrcaRvSjLzb0WbmVDk"
+    },
+    {
+      "added_at": "2026-12-04 05:00:39",
+      "album": {
+        "name": "All My Life (feat. John Martin)",
+        "url": "https://open.spotify.com/album/47tfbM8Z9hEHC3YtMSEcrD"
+      },
+      "artists": [
+        {
+          "name": "Timmy Trumpet",
+          "url": "https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ"
+        },
+        {
+          "name": "Frank Walker",
+          "url": "https://open.spotify.com/artist/6rcE30MaP92XafelMNZ2Sq"
+        },
+        {
+          "name": "John Martin",
+          "url": "https://open.spotify.com/artist/2auikkNYqigWStoHWK1Grq"
+        }
+      ],
+      "duration_ms": 172941,
+      "name": "All My Life (feat. John Martin)",
+      "url": "https://open.spotify.com/track/6ad31Nv4XWsxZqNGWzOcEd"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -2451,18 +2451,18 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
-        "name": "Motel",
-        "url": "https://open.spotify.com/album/28YOATj8fmRniN5K6W3pok"
+        "name": "Risk Everything",
+        "url": "https://open.spotify.com/album/5wZzRMlFZIv96G99JHqZw9"
       },
       "artists": [
         {
-          "name": "Lisa Korver",
-          "url": "https://open.spotify.com/artist/3erkoMXFF8JTY5PvwolFUH"
+          "name": "Pretty Pink",
+          "url": "https://open.spotify.com/artist/78GHS9zWXcj8tBke222g5N"
         }
       ],
-      "duration_ms": 225405,
-      "name": "Motel",
-      "url": "https://open.spotify.com/track/2xLA3OXFudJwPgdpdEkIiS"
+      "duration_ms": 153230,
+      "name": "Risk Everything",
+      "url": "https://open.spotify.com/track/6QDIcY4mD3Ziney6N06Z1p"
     },
     {
       "added_at": "2026-12-04 05:00:39",
@@ -2487,18 +2487,18 @@
     {
       "added_at": "2026-12-04 05:00:39",
       "album": {
-        "name": "Risk Everything",
-        "url": "https://open.spotify.com/album/5wZzRMlFZIv96G99JHqZw9"
+        "name": "Motel",
+        "url": "https://open.spotify.com/album/28YOATj8fmRniN5K6W3pok"
       },
       "artists": [
         {
-          "name": "Pretty Pink",
-          "url": "https://open.spotify.com/artist/78GHS9zWXcj8tBke222g5N"
+          "name": "Lisa Korver",
+          "url": "https://open.spotify.com/artist/3erkoMXFF8JTY5PvwolFUH"
         }
       ],
-      "duration_ms": 153230,
-      "name": "Risk Everything",
-      "url": "https://open.spotify.com/track/6QDIcY4mD3Ziney6N06Z1p"
+      "duration_ms": 225405,
+      "name": "Motel",
+      "url": "https://open.spotify.com/track/2xLA3OXFudJwPgdpdEkIiS"
     },
     {
       "added_at": "2026-12-04 05:00:39",

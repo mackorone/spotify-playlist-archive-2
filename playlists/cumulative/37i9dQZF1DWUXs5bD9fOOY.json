@@ -41,6 +41,24 @@
     },
     {
       "album": {
+        "name": "fruitcake",
+        "url": "https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg"
+      },
+      "artists": [
+        {
+          "name": "Sabrina Carpenter",
+          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153099,
+      "name": "A Nonsense Christmas",
+      "url": "https://open.spotify.com/track/73ye7F9Ub51dQ3CrnCHFhr"
+    },
+    {
+      "album": {
         "name": "Merry Christmas",
         "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
       },
@@ -149,6 +167,24 @@
     },
     {
       "album": {
+        "name": "I Barely Know Her",
+        "url": "https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA"
+      },
+      "artists": [
+        {
+          "name": "sombr",
+          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 302408,
+      "name": "canal street",
+      "url": "https://open.spotify.com/track/0KtV18BLmyIOYHCSISmVl9"
+    },
+    {
+      "album": {
         "name": "Cartier",
         "url": "https://open.spotify.com/album/1nu3z7m3Dzc7Obgq9roONF"
       },
@@ -234,6 +270,24 @@
       "duration_ms": 156080,
       "name": "Christmas (Baby Please Come Home) (feat. Scarlett Johansson, Taron Egerton, Reese Witherspoon & Tori Kelly)",
       "url": "https://open.spotify.com/track/6wUYUvIqn9swoQSaeW9ZVp"
+    },
+    {
+      "album": {
+        "name": "Christmas Came Early",
+        "url": "https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ"
+      },
+      "artists": [
+        {
+          "name": "LISA",
+          "url": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175047,
+      "name": "Christmas Came Early",
+      "url": "https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62"
     },
     {
       "album": {
@@ -385,6 +439,24 @@
     },
     {
       "album": {
+        "name": "Christmas Wish",
+        "url": "https://open.spotify.com/album/1HfHKTJRTvwjvSRi865iNv"
+      },
+      "artists": [
+        {
+          "name": "Gregory Porter",
+          "url": "https://open.spotify.com/artist/06nevPmNVfWUXyZkccahL8"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234341,
+      "name": "Christmas Wish",
+      "url": "https://open.spotify.com/track/6WARQvk8lSlBv7HTWpFpFv"
+    },
+    {
+      "album": {
         "name": "Christmas Without You",
         "url": "https://open.spotify.com/album/4vxk8Q78WLINHtJpDSuvq7"
       },
@@ -418,6 +490,24 @@
       "duration_ms": 192180,
       "name": "Closer To Christmas",
       "url": "https://open.spotify.com/track/6VUHVDpHctDMY0nhtSSzIt"
+    },
+    {
+      "album": {
+        "name": "come out and play",
+        "url": "https://open.spotify.com/album/0ifM8RTX9HjtCJtY9452bW"
+      },
+      "artists": [
+        {
+          "name": "Billie Eilish",
+          "url": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210375,
+      "name": "come out and play",
+      "url": "https://open.spotify.com/track/7wC5eZcFS1Q1BsQ35DU6H4"
     },
     {
       "album": {
@@ -592,7 +682,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 214333,
       "name": "Happy Xmas (War Is Over) - Remastered 2010",
       "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b"
@@ -632,6 +722,28 @@
       "duration_ms": 225640,
       "name": "Have Yourself A Merry Little Christmas",
       "url": "https://open.spotify.com/track/1jNPo7xE3lf5kEamRmQemB"
+    },
+    {
+      "album": {
+        "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+        "url": "https://open.spotify.com/album/76tS12f6S9QDPc9x6OxiWG"
+      },
+      "artists": [
+        {
+          "name": "Laufey",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        },
+        {
+          "name": "Peanuts",
+          "url": "https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194733,
+      "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+      "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
     },
     {
       "album": {
@@ -747,6 +859,24 @@
     },
     {
       "album": {
+        "name": "Three Christmas Songs \u2013 An Abbey Road Live To Vinyl Cut",
+        "url": "https://open.spotify.com/album/6fb3shhyfkXN5DlOlXEhcr"
+      },
+      "artists": [
+        {
+          "name": "Jacob Collier",
+          "url": "https://open.spotify.com/artist/0QWrMNukfcVOmgEU0FEDyD"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282536,
+      "name": "I'll Be Home For Christmas",
+      "url": "https://open.spotify.com/track/4BxLl0Pc6wvDX7iHX1xrMV"
+    },
+    {
+      "album": {
         "name": "I've Been Bad, Santa",
         "url": "https://open.spotify.com/album/7vvFBzfng56A0n7LUR7koJ"
       },
@@ -788,6 +918,60 @@
       "duration_ms": 180909,
       "name": "It Was A\u2026 (Masked Christmas) (feat. Ariana Grande & Megan Thee Stallion)",
       "url": "https://open.spotify.com/track/0vGVNj5Fmn4TU4foavNZG1"
+    },
+    {
+      "album": {
+        "name": "It's Beginning To Look A Lot Like Christmas",
+        "url": "https://open.spotify.com/album/4cR5n1PGL2ROVd8l9fDxZY"
+      },
+      "artists": [
+        {
+          "name": "Dan + Shay",
+          "url": "https://open.spotify.com/artist/7z5WFjZAIYejWy0NI5lv4T"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135920,
+      "name": "It's Beginning To Look A Lot Like Christmas",
+      "url": "https://open.spotify.com/track/0U68mMLSwoessj3EGlaEn3"
+    },
+    {
+      "album": {
+        "name": "Spotify Singles - Holiday",
+        "url": "https://open.spotify.com/album/1fvTKUXus2Arl9o7lQDZEU"
+      },
+      "artists": [
+        {
+          "name": "Norah Jones",
+          "url": "https://open.spotify.com/artist/2Kx7MNY7cI1ENniW7vT30N"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192420,
+      "name": "It's Not Christmas 'Til You Come Home - Recorded At Spotify Studios NYC",
+      "url": "https://open.spotify.com/track/0aijIRae74jztKui03amME"
+    },
+    {
+      "album": {
+        "name": "christmas dream",
+        "url": "https://open.spotify.com/album/2JWdOmygDfiRzazzfGGomt"
+      },
+      "artists": [
+        {
+          "name": "aron!",
+          "url": "https://open.spotify.com/artist/5rCTkyHZUIUcPwKwIz8YOg"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182549,
+      "name": "it's the most wonderful time of the year",
+      "url": "https://open.spotify.com/track/6ozYsjpGOTCgsQg77xvHaX"
     },
     {
       "album": {
@@ -842,6 +1026,24 @@
       "duration_ms": 142893,
       "name": "Jingle Bell Rock -Spotify Singles Holiday",
       "url": "https://open.spotify.com/track/7Ao5aouOwI94DuwcXa5X1i"
+    },
+    {
+      "album": {
+        "name": "Christmas With Nat, Dean And Bing",
+        "url": "https://open.spotify.com/album/5nn0oYdYM0JOQjSdGDUh5Z"
+      },
+      "artists": [
+        {
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 85226,
+      "name": "Joy To The World",
+      "url": "https://open.spotify.com/track/5jjsm4Jjq8xjDaue3rW9Go"
     },
     {
       "album": {
@@ -1048,7 +1250,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 211013,
       "name": "Make It To Christmas",
       "url": "https://open.spotify.com/track/6RS6rcjnWrdfVuu2U2W2dj"
@@ -1328,7 +1530,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 182040,
       "name": "Santa Baby",
       "url": "https://open.spotify.com/track/4jHl6jgzZOnS4nGamPZ1Uk"
@@ -1346,7 +1548,7 @@
       ],
       "date_added": "2023-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 189753,
       "name": "santa doesn\u2019t know you like i do",
       "url": "https://open.spotify.com/track/3s5bNa5UJK4zSZwxy6K5qg"
@@ -1400,7 +1602,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 206539,
       "name": "Santa's Coming for Us",
       "url": "https://open.spotify.com/track/1N1ZpYUJc9fwrqk53FGgWv"
@@ -1508,7 +1710,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 198146,
       "name": "Standing Next to You - Holiday Remix",
       "url": "https://open.spotify.com/track/3zx83DU3JpDZCCBokLX5WB"
@@ -1569,6 +1771,24 @@
     },
     {
       "album": {
+        "name": "take me home (4 christmas)",
+        "url": "https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B"
+      },
+      "artists": [
+        {
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177685,
+      "name": "take me home (4 christmas)",
+      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
+    },
+    {
+      "album": {
         "name": "Thank You Note",
         "url": "https://open.spotify.com/album/3rRIBVqBytXrBgtfsNpBe9"
       },
@@ -1620,6 +1840,24 @@
       "duration_ms": 166557,
       "name": "The Christmas Song",
       "url": "https://open.spotify.com/track/333oiwwRSmDGKca100cDyc"
+    },
+    {
+      "album": {
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/1XihsRNijZ4GXrAHmQQv6n"
+      },
+      "artists": [
+        {
+          "name": "Olivia Dean",
+          "url": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175338,
+      "name": "The Christmas Song",
+      "url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC"
     },
     {
       "album": {
@@ -1717,6 +1955,24 @@
     },
     {
       "album": {
+        "name": "This Christmas",
+        "url": "https://open.spotify.com/album/4P8KlejFiY1lFJJXMg5CIf"
+      },
+      "artists": [
+        {
+          "name": "Sekou",
+          "url": "https://open.spotify.com/artist/1mYgKcXdbklH5RwjU6XA8c"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205453,
+      "name": "This Christmas",
+      "url": "https://open.spotify.com/track/3I9AWnNUUvrtdi475VSlfI"
+    },
+    {
+      "album": {
         "name": "Touch (Holiday Version)",
         "url": "https://open.spotify.com/album/0RuVX5vjthUQj0eyaPxFWC"
       },
@@ -1764,7 +2020,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR"
@@ -1869,6 +2125,24 @@
     },
     {
       "album": {
+        "name": "Winter Romance",
+        "url": "https://open.spotify.com/album/1szFel7JNQRqtY3oFeTltQ"
+      },
+      "artists": [
+        {
+          "name": "Stella Cole",
+          "url": "https://open.spotify.com/artist/1JV6ZltofPUo3j5CTALYRR"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150574,
+      "name": "Winter Romance",
+      "url": "https://open.spotify.com/track/2ZZ4sobk5gWWHJgAMIXt7A"
+    },
+    {
+      "album": {
         "name": "WINTER WITHOUT YOU",
         "url": "https://open.spotify.com/album/19mxFJfGlthz0Gmg9AiguM"
       },
@@ -1938,6 +2212,24 @@
       "duration_ms": 203093,
       "name": "wishlist",
       "url": "https://open.spotify.com/track/5A7c78ufMETDVBmFADFMJv"
+    },
+    {
+      "album": {
+        "name": "Christmas on East Houston",
+        "url": "https://open.spotify.com/album/0c1cd77LdvkmWA4bGfNq7J"
+      },
+      "artists": [
+        {
+          "name": "Mark Ambor",
+          "url": "https://open.spotify.com/artist/11p2E654TTU8e0nZWBR4AL"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155371,
+      "name": "Wonderful Christmastime",
+      "url": "https://open.spotify.com/track/5vNZXNUlmXIKsOwxaOTSRQ"
     },
     {
       "album": {

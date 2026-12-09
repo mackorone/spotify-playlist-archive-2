@@ -1,6 +1,6 @@
 {
   "description": "\ud83d\udc39\uae40\ud584\ucc0c\uc640 \ud568\uaed8 \uc774\ubd88 \uc548 \uc18d\ucc98\ub7fc \ud3ec\uadfc\ud558\uace0 \ud3b8\uc548\ud55c \uc74c\uc545\ub4e4\uacfc \ud568\uaed8 \ud3ed\uc2e0\ud55c \uae30\ubd84\uc744 \ub9cc\ub07d\ud558\uc138\uc694. (Enjoy a cozy feeling, like inside a blanket, with music that is cozy and comfortable with Haemjji.)",
-  "num_followers": 26888,
+  "num_followers": 26890,
   "original_name": "\ud3ec\uadfc \ud3b8\uc548 \ud3ed\uc2e0 (Cozy K-Pop)",
   "owner": {
     "name": "Spotify",
@@ -767,6 +767,22 @@
     {
       "added_at": "2026-12-07 08:38:36",
       "album": {
+        "name": "Floating thoughts",
+        "url": "https://open.spotify.com/album/1N0BlNElOVwAeidJN4otFM"
+      },
+      "artists": [
+        {
+          "name": "Arn",
+          "url": "https://open.spotify.com/artist/5rwVUtqdfuo4n6Sfgg0Hgy"
+        }
+      ],
+      "duration_ms": 254307,
+      "name": "Falling for you",
+      "url": "https://open.spotify.com/track/20cR2d52u31dj9HrGXlcui"
+    },
+    {
+      "added_at": "2026-12-07 08:38:36",
+      "album": {
         "name": "Even if I\u2019m dying (feat. Young K (DAY6))",
         "url": "https://open.spotify.com/album/6r81HcByuYKc59QKuukKxX"
       },
@@ -783,22 +799,6 @@
       "duration_ms": 184466,
       "name": "Even if I\u2019m dying (feat. Young K (DAY6))",
       "url": "https://open.spotify.com/track/3nteYfnCaASGDB070QmgmU"
-    },
-    {
-      "added_at": "2026-12-07 08:38:36",
-      "album": {
-        "name": "Floating thoughts",
-        "url": "https://open.spotify.com/album/1N0BlNElOVwAeidJN4otFM"
-      },
-      "artists": [
-        {
-          "name": "Arn",
-          "url": "https://open.spotify.com/artist/5rwVUtqdfuo4n6Sfgg0Hgy"
-        }
-      ],
-      "duration_ms": 254307,
-      "name": "Falling for you",
-      "url": "https://open.spotify.com/track/20cR2d52u31dj9HrGXlcui"
     },
     {
       "added_at": "2026-12-07 08:38:36",

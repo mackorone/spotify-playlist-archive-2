@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u65e5\u672c\u306e\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc\u3092\u7279\u96c6\u3002Featuring Japanese Singer-Songwriters. Cover: Iga Nana",
+  "description": "\u65e5\u672c\u306e\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc\u3092\u7279\u96c6\u3002Featuring Japanese Singer-Songwriters. Cover: \u306b\u3057\u306a",
   "name": "\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc Singer-Songwriter Japan",
   "tracks": [
     {
@@ -8388,7 +8388,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 216888,
       "name": "L\u3068R",
       "url": "https://open.spotify.com/track/6Ln2ObReA3U9sKd3ccikz7"
@@ -17927,6 +17927,24 @@
     },
     {
       "album": {
+        "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
+        "url": "https://open.spotify.com/album/7H7mwQRxcKhpO5SqsiovNF"
+      },
+      "artists": [
+        {
+          "name": "\u306b\u3057\u306a",
+          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 298954,
+      "name": "\u305f\u3060\u3044\u307e\u305d\u304b\u308a",
+      "url": "https://open.spotify.com/track/1CtZI8hbKdouZBYz2R0OUC"
+    },
+    {
+      "album": {
         "name": "\u305f\u3060\u7f8e\u3057\u3044\u546a\u3044",
         "url": "https://open.spotify.com/album/1tGGXTiU9sBCuOSy2Fuvi4"
       },
@@ -26014,6 +26032,24 @@
       "duration_ms": 240007,
       "name": "\u541b\u3092\u8ab0\u3088\u308a\u3082",
       "url": "https://open.spotify.com/track/4UnyffxWl8XjHRegnnESbu"
+    },
+    {
+      "album": {
+        "name": "\u544a\u767d",
+        "url": "https://open.spotify.com/album/6f3INtBrSPvgcrEJ9Y3Zge"
+      },
+      "artists": [
+        {
+          "name": "Ayumu Imazu",
+          "url": "https://open.spotify.com/artist/51fH9mmZDwz1mSgUmgQIjM"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217176,
+      "name": "\u544a\u767d",
+      "url": "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg"
     },
     {
       "album": {

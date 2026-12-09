@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/4nNVfQ9eWidZXkBKZN5li4.md) - [plain]
 
 ### [Bollywood Top 50](https://open.spotify.com/playlist/4nNVfQ9eWidZXkBKZN5li4)
 
-> Groove to Desi chart\-toppers and Bollywood’s top TikTok hits &amp; Reels Anthems —featuring Arijit Singh, Badshah, AP Dhillon, Shreya Ghoshal, Neha Kakkar, Sunidhi Chauhan, A.R\. Rahman, Pritam, and Tanishk Bagchi!
+> Chart\-topping Bollywood anthems in one place! From Gehra Hua and Dilruba Dilnasheen to the latest hits from Arijit Singh, Shreya Ghoshal, Vishal\-Shekhar, Pritam and more\. The freshest Hindi film songs of 2026, blockbuster soundtracks and soulful love songs\. Updated weekly!
 
-[Filtr India](https://open.spotify.com/user/filtrindia) - 224,176 likes - 119 songs - 8 hr 17 min
+[Filtr India](https://open.spotify.com/user/filtrindia) - 224,129 likes - 119 songs - 8 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -128,4 +128,4 @@ pretty - [cumulative](/playlists/cumulative/4nNVfQ9eWidZXkBKZN5li4.md) - [plain]
 | 118 | [La Vida](https://open.spotify.com/track/6oScY8qe1DGd6PlrCJ7e44) | [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe), [Dabzee](https://open.spotify.com/artist/2JJKoRrK7Eec7jlcjFB7sc), [Vedan](https://open.spotify.com/artist/1Clwe5e4xyRasANUVlpcCf) | [KARAM](https://open.spotify.com/album/6lmjyMZTJmkJuQrXo79HM1) | 2:21 |
 | 119 | [Saree Ke Fall Sa](https://open.spotify.com/track/3zRE9GTjbIoGvI2wGmY0mj) | [Pritam](https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU), [Antara Mitra](https://open.spotify.com/artist/2UwDJeoMqYers5Jmm75zm2), [Nakash Aziz](https://open.spotify.com/artist/4kq8z3vydHjPDggxb16ErB), [Mayur Puri](https://open.spotify.com/artist/1XUGerdrjDBJxF9ZfxMqDj) | [R...Rajkumar \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3S9lrCPnWpm3SGYTXLkcv0) | 4:00 |
 
-Snapshot ID: `AAAY61BE7FH0TXO1HGjp8Czo3wTmOT7n`
+Snapshot ID: `AAAY7HFSI4X7r4l2X1P6HXuhnob0E6nP`

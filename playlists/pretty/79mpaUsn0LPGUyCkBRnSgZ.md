@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 818 songs - 2 day 4 hr 59 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 819 songs - 2 day 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -826,5 +826,6 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 816 | [Starblind](https://open.spotify.com/track/62LIwyPj6QglvdWsTfxGSG) | [Zach Phillips](https://open.spotify.com/artist/4IMrFd3S6UGSpX6BJEYgQ3), [Davin Givhan](https://open.spotify.com/artist/5M4uSQjMDa2j96jhgzc5rc) | [Feed a Pigeon, Breed a Rat](https://open.spotify.com/album/1TCCFtSBaFIPX4FIznCZpH) | 2:23 |
 | 817 | [The Moat \(feat\. Shoko Igarashi\)](https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q) | [Perfect Angels](https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4), [Shoko Igarashi](https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK) | [Exit from the Ultra\-World](https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN) | 2:22 |
 | 818 | [More Than Cords](https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR) | [Martyr Group](https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2) | [Non\-Bloody Martyrdom](https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R) | 2:19 |
+| 819 | [苦難精算師](https://open.spotify.com/track/6eGUJXdHOrlprCeqohtlW3) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 4:05 |
 
-Snapshot ID: `AAAKG63G62cW/7Xsb7QVB8PYIYpVA7Xl`
+Snapshot ID: `AAAKHTpI55Y0GW1Caurc8ndu0uuvAPuK`

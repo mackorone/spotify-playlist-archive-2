@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5CrMdCjnCYxAwKyTrmi7pN.md) - [plain]
 
 > Warme songs voor de koude dagen! Met muziek van Sienna Spiro , John Mayer,  MEAU en meer...
 
-[Digster Nederland](https://open.spotify.com/user/digsternl) - 130,352 likes - 107 songs - 6 hr 13 min
+[Digster Nederland](https://open.spotify.com/user/digsternl) - 130,319 likes - 107 songs - 6 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

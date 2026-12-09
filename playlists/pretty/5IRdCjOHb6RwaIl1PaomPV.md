@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5IRdCjOHb6RwaIl1PaomPV.md) - [plain]
 
 > The latest tracks from Mad Decent and friends\. Featuring new cuts from Ecco2k, Effie, Ms\* Gloom,  Deer park &amp; more.
 
-[Mad Decent](https://open.spotify.com/user/maddecent) - 49,990 likes - 124 songs - 6 hr 33 min
+[Mad Decent](https://open.spotify.com/user/maddecent) - 49,987 likes - 124 songs - 6 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
   "description": "afrobeats: best served chill",
-  "num_followers": 51472,
+  "num_followers": 51491,
   "original_name": "Afro Chill",
   "owner": {
     "name": "Spotify",
@@ -483,22 +483,22 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Malaria",
-        "url": "https://open.spotify.com/album/0oEhRoZuwqGnloiOkkTT5R"
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
       },
       "artists": [
         {
-          "name": "Ayo Maff",
-          "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
-        },
-        {
           "name": "Zinoleesky",
           "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        },
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
         }
       ],
-      "duration_ms": 171128,
-      "name": "Malaria",
-      "url": "https://open.spotify.com/track/6JU5A8MFJcky0e0rb5prZh"
+      "duration_ms": 146000,
+      "name": "Fast Fast",
+      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -519,6 +519,26 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
+        "name": "Malaria",
+        "url": "https://open.spotify.com/album/0oEhRoZuwqGnloiOkkTT5R"
+      },
+      "artists": [
+        {
+          "name": "Ayo Maff",
+          "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
+        },
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        }
+      ],
+      "duration_ms": 171128,
+      "name": "Malaria",
+      "url": "https://open.spotify.com/track/6JU5A8MFJcky0e0rb5prZh"
+    },
+    {
+      "added_at": "2026-12-04 00:01:43",
+      "album": {
         "name": "Money In A Wheelbarrow",
         "url": "https://open.spotify.com/album/32m2f3GYYruC2fGBN6su7c"
       },
@@ -535,26 +555,6 @@
       "duration_ms": 151909,
       "name": "Money In A Wheelbarrow",
       "url": "https://open.spotify.com/track/65K31Yui1Sfn4pSub3uKJP"
-    },
-    {
-      "added_at": "2026-12-04 00:01:43",
-      "album": {
-        "name": "Euphoria",
-        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
-      },
-      "artists": [
-        {
-          "name": "Zinoleesky",
-          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
-        },
-        {
-          "name": "Adekunle Gold",
-          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
-        }
-      ],
-      "duration_ms": 146000,
-      "name": "Fast Fast",
-      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Money Lingo",
-        "url": "https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM"
-      },
-      "artists": [
-        {
-          "name": "Lojay",
-          "url": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
-        }
-      ],
-      "duration_ms": 159757,
-      "name": "Money Lingo",
-      "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"
-    },
-    {
-      "added_at": "2026-12-04 00:01:43",
-      "album": {
         "name": "Better Than Ever",
         "url": "https://open.spotify.com/album/0rxApZNEt17klwrRynMhGf"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 142439,
       "name": "Better Than Ever",
       "url": "https://open.spotify.com/track/6Hajw1GZYeKFwGuXU9nSUZ"
+    },
+    {
+      "added_at": "2026-12-04 00:01:43",
+      "album": {
+        "name": "Money Lingo",
+        "url": "https://open.spotify.com/album/32FoDV663F5kdRb1ct0hKM"
+      },
+      "artists": [
+        {
+          "name": "Lojay",
+          "url": "https://open.spotify.com/artist/3ONGmday8YN8AkbsRk01iL"
+        }
+      ],
+      "duration_ms": 159757,
+      "name": "Money Lingo",
+      "url": "https://open.spotify.com/track/6D8hcXxA3Eyu3JWKXwjEbh"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
+        "name": "Bully",
+        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
+      },
+      "artists": [
+        {
+          "name": "Monaky",
+          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
+        }
+      ],
+      "duration_ms": 146386,
+      "name": "Bully",
+      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
+    },
+    {
+      "added_at": "2026-12-04 00:01:43",
+      "album": {
         "name": "Tension",
         "url": "https://open.spotify.com/album/1eX8NF6QsW224pMwphpPiL"
       },
@@ -915,22 +931,6 @@
       "duration_ms": 161454,
       "name": "Mama",
       "url": "https://open.spotify.com/track/1m3SvaljcLh6oqzVYwmcCC"
-    },
-    {
-      "added_at": "2026-12-04 00:01:43",
-      "album": {
-        "name": "Bully",
-        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
-      },
-      "artists": [
-        {
-          "name": "Monaky",
-          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
-        }
-      ],
-      "duration_ms": 146386,
-      "name": "Bully",
-      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1059,6 +1059,22 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
+        "name": "Shy Lover",
+        "url": "https://open.spotify.com/album/0MFGCY6DDl4rA0Y10S8W5I"
+      },
+      "artists": [
+        {
+          "name": "Mavo",
+          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
+        }
+      ],
+      "duration_ms": 163404,
+      "name": "Shy Lover",
+      "url": "https://open.spotify.com/track/7miAnx549SadDs2wFvAzSZ"
+    },
+    {
+      "added_at": "2026-12-04 00:01:43",
+      "album": {
         "name": "Apala Groove",
         "url": "https://open.spotify.com/album/4Fi4ydQzaJ2709uu2yQMNr"
       },
@@ -1075,22 +1091,6 @@
       "duration_ms": 215192,
       "name": "Apala Groove",
       "url": "https://open.spotify.com/track/3DRcePAOqjaqfpjV5nlLy9"
-    },
-    {
-      "added_at": "2026-12-04 00:01:43",
-      "album": {
-        "name": "Shy Lover",
-        "url": "https://open.spotify.com/album/0MFGCY6DDl4rA0Y10S8W5I"
-      },
-      "artists": [
-        {
-          "name": "Mavo",
-          "url": "https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9"
-        }
-      ],
-      "duration_ms": 163404,
-      "name": "Shy Lover",
-      "url": "https://open.spotify.com/track/7miAnx549SadDs2wFvAzSZ"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1131,6 +1131,22 @@
       "duration_ms": 153600,
       "name": "Find Our Way",
       "url": "https://open.spotify.com/track/2TxqCxyA3R7542kTBeD5wh"
+    },
+    {
+      "added_at": "2026-12-04 00:01:43",
+      "album": {
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+      },
+      "artists": [
+        {
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+        }
+      ],
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1179,26 +1195,6 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Ginga Fever II",
-        "url": "https://open.spotify.com/album/2rCHV6u5CmzamcJKfwA755"
-      },
-      "artists": [
-        {
-          "name": "Gingaman",
-          "url": "https://open.spotify.com/artist/5xVp58jgk6nrQvtsdeS9s3"
-        },
-        {
-          "name": "Terry Apala",
-          "url": "https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM"
-        }
-      ],
-      "duration_ms": 147702,
-      "name": "Ginga Fever II",
-      "url": "https://open.spotify.com/track/2ferxsbMbEnPrpQ8EEs5m4"
-    },
-    {
-      "added_at": "2026-12-04 00:01:43",
-      "album": {
         "name": "POSITION",
         "url": "https://open.spotify.com/album/42ikWw4ao2NoG6OdGBF8Vu"
       },
@@ -1223,6 +1219,26 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
+        "name": "Ginga Fever II",
+        "url": "https://open.spotify.com/album/2rCHV6u5CmzamcJKfwA755"
+      },
+      "artists": [
+        {
+          "name": "Gingaman",
+          "url": "https://open.spotify.com/artist/5xVp58jgk6nrQvtsdeS9s3"
+        },
+        {
+          "name": "Terry Apala",
+          "url": "https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM"
+        }
+      ],
+      "duration_ms": 147702,
+      "name": "Ginga Fever II",
+      "url": "https://open.spotify.com/track/2ferxsbMbEnPrpQ8EEs5m4"
+    },
+    {
+      "added_at": "2026-12-04 00:01:43",
+      "album": {
         "name": "US III",
         "url": "https://open.spotify.com/album/2Dh75FbXSEiP3zs58Gf1KO"
       },
@@ -1239,22 +1255,6 @@
       "duration_ms": 156190,
       "name": "US III",
       "url": "https://open.spotify.com/track/1HHNy0QJKUL8uO6G750zp5"
-    },
-    {
-      "added_at": "2026-12-04 00:01:43",
-      "album": {
-        "name": "Girl From The West",
-        "url": "https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2"
-      },
-      "artists": [
-        {
-          "name": "Solana",
-          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
-        }
-      ],
-      "duration_ms": 157419,
-      "name": "Don't Want",
-      "url": "https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1279,18 +1279,18 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Stay (Don't Go Far)",
-        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+        "name": "Girl From The West",
+        "url": "https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2"
       },
       "artists": [
         {
-          "name": "Lekan",
-          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+          "name": "Solana",
+          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
         }
       ],
-      "duration_ms": 189176,
-      "name": "Stay (Don't Go Far)",
-      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+      "duration_ms": 157419,
+      "name": "Don't Want",
+      "url": "https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1343,26 +1343,22 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Perspe",
-        "url": "https://open.spotify.com/album/39q1Diw7kiA322DpcOLOBF"
+        "name": "Comfort Zone Vol 1",
+        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
       },
       "artists": [
         {
-          "name": "Young Legend",
-          "url": "https://open.spotify.com/artist/4xlH0w88CE65Qi7jE0PLYd"
+          "name": "Boj",
+          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
         },
         {
-          "name": "Joeboy",
-          "url": "https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF"
-        },
-        {
-          "name": "Fxrtune",
-          "url": "https://open.spotify.com/artist/5FWZoWPhJAzysoaslzFaZF"
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
         }
       ],
-      "duration_ms": 201000,
-      "name": "Perspe",
-      "url": "https://open.spotify.com/track/5pVFf9ldLYN9cf7v7Swgax"
+      "duration_ms": 161632,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1383,22 +1379,26 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Comfort Zone Vol 1",
-        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
+        "name": "Perspe",
+        "url": "https://open.spotify.com/album/39q1Diw7kiA322DpcOLOBF"
       },
       "artists": [
         {
-          "name": "Boj",
-          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
+          "name": "Young Legend",
+          "url": "https://open.spotify.com/artist/4xlH0w88CE65Qi7jE0PLYd"
         },
         {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+          "name": "Joeboy",
+          "url": "https://open.spotify.com/artist/1XavfPKBpNjkOfxHINlMHF"
+        },
+        {
+          "name": "Fxrtune",
+          "url": "https://open.spotify.com/artist/5FWZoWPhJAzysoaslzFaZF"
         }
       ],
-      "duration_ms": 161632,
-      "name": "Into You",
-      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
+      "duration_ms": 201000,
+      "name": "Perspe",
+      "url": "https://open.spotify.com/track/5pVFf9ldLYN9cf7v7Swgax"
     },
     {
       "added_at": "2026-12-04 00:01:43",
@@ -1531,18 +1531,22 @@
     {
       "added_at": "2026-12-04 00:01:43",
       "album": {
-        "name": "Where Do We Go From Here",
-        "url": "https://open.spotify.com/album/0amZp5xPOzIaq0LqhhP5xD"
+        "name": "PRESSURE",
+        "url": "https://open.spotify.com/album/5rdwzI9gxT5QsDkGHJtwv4"
       },
       "artists": [
         {
-          "name": "KiDi",
-          "url": "https://open.spotify.com/artist/14PimM6ohO2gYftuwTam9V"
+          "name": "K-Trap",
+          "url": "https://open.spotify.com/artist/39XT9gMoNmMCOlvTTR273m"
+        },
+        {
+          "name": "Oxlade",
+          "url": "https://open.spotify.com/artist/3WTrdbZU99dgTtt3ZkyamT"
         }
       ],
-      "duration_ms": 157388,
-      "name": "Lord Knows",
-      "url": "https://open.spotify.com/track/50WatJSHFkVXWYt1yHyJVw"
+      "duration_ms": 136533,
+      "name": "PRESSURE",
+      "url": "https://open.spotify.com/track/6aRUdMoZ5iNZrisubVw0SC"
     }
   ],
   "unique_name": "Afro Chill",

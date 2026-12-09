@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 31753,
+  "num_followers": 31762,
   "original_name": "This Is Sexyy Red",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAACcM55x42s6jifgXfFzIgZb",
+  "snapshot_id": "axX3AAAAAABQElcz7mEmJQQRCE0WbcmN",
   "tracks": [
     {
       "added_at": null,
@@ -895,22 +895,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Yo Favorite Trappa Favorite Rappa (Hosted by DJ Holiday)",
-        "url": "https://open.spotify.com/album/4lnnjuRw10Swa4WrMXRhOk"
-      },
-      "artists": [
-        {
-          "name": "Sexyy Red",
-          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
-        }
-      ],
-      "duration_ms": 117325,
-      "name": "Top Notch",
-      "url": "https://open.spotify.com/track/2IjJlpakhh6HgZ9avNbkl3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Pretty Girlz Run The World",
         "url": "https://open.spotify.com/album/1CE0V7fzLEnlGPcTaj4ruh"
       },
@@ -927,6 +911,22 @@
       "duration_ms": 182278,
       "name": "5 Star Freak (feat. Sexyy Red)",
       "url": "https://open.spotify.com/track/3WK2MpD3d1W7oziyVX4NGk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Yo Favorite Trappa Favorite Rappa (Hosted by DJ Holiday)",
+        "url": "https://open.spotify.com/album/4lnnjuRw10Swa4WrMXRhOk"
+      },
+      "artists": [
+        {
+          "name": "Sexyy Red",
+          "url": "https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A"
+        }
+      ],
+      "duration_ms": 117325,
+      "name": "Top Notch",
+      "url": "https://open.spotify.com/track/2IjJlpakhh6HgZ9avNbkl3"
     },
     {
       "added_at": null,

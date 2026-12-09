@@ -611,6 +611,24 @@
     },
     {
       "album": {
+        "name": "crushed",
+        "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187834,
+      "name": "crushed",
+      "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
+    },
+    {
+      "album": {
         "name": "WILDCHILD",
         "url": "https://open.spotify.com/album/1es3JGBHQfFNXd4xVktkSs"
       },
@@ -1838,6 +1856,24 @@
       "duration_ms": 171069,
       "name": "Last Year",
       "url": "https://open.spotify.com/track/3aJAfi6cfPNBaXZtpRbdKE"
+    },
+    {
+      "album": {
+        "name": "Let It Flood",
+        "url": "https://open.spotify.com/album/12GX41Mln6R7JtT1EnTI03"
+      },
+      "artists": [
+        {
+          "name": "Jonas Conner",
+          "url": "https://open.spotify.com/artist/6C0TXBe9hNjH6NG8RkZMLv"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260554,
+      "name": "Let It Flood",
+      "url": "https://open.spotify.com/track/663zHvk5Dgp3aVE8UILFci"
     },
     {
       "album": {

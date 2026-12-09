@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQKKZPHGppf.md) - [plain]
 
 > Abbiamo qualcosa da dirti <a href="spotify:watch\-feed:story:1kWkunx9oDddy3Zzb1Lenh">sul rap italiano quest'anno, premi qua</a> 👈 Cover: Madame
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,791 likes - 60 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,817 likes - 60 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

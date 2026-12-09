@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82qPOvdCxxq.md) - [plain]
 
 > The 75 best faith\-based songs from new, independent artists in 2026, as chosen by our editors\. Cover: Leslie Perez
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,549 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,596 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

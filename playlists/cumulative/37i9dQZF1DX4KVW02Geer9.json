@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u30af\u30ed\u30b9\u30aa\u30fc\u30d0\u30fc\u30fb\u30b8\u30e3\u30ba\u306e\u5148\u99c6\u8005\u3001\u66f4\u306b\u6b21\u4e16\u4ee3\u306e\u30b7\u30fc\u30f3\u306e\u6700\u5148\u7aef\u306b\u7acb\u3064\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u66f2\u3092\u3001\u307e\u3068\u3081\u3066\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: \u85e4\u539f\u3055\u304f\u3089",
+  "description": "\u30af\u30ed\u30b9\u30aa\u30fc\u30d0\u30fc\u30fb\u30b8\u30e3\u30ba\u306e\u5148\u99c6\u8005\u3001\u66f4\u306b\u6b21\u4e16\u4ee3\u306e\u30b7\u30fc\u30f3\u306e\u6700\u5148\u7aef\u306b\u7acb\u3064\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u66f2\u3092\u3001\u307e\u3068\u3081\u3066\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: SMTK",
   "name": "X-Over \u30b8\u30e3\u30ba!",
   "tracks": [
     {
@@ -579,6 +579,24 @@
     },
     {
       "album": {
+        "name": "AND",
+        "url": "https://open.spotify.com/album/683I5kD4PcxSBdD5cMLivR"
+      },
+      "artists": [
+        {
+          "name": "SMTK",
+          "url": "https://open.spotify.com/artist/3XbRDLuNVAkJA7iKH2Xu1M"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292131,
+      "name": "AND",
+      "url": "https://open.spotify.com/track/2znqVywsd2JeKZUQmJ6r95"
+    },
+    {
+      "album": {
         "name": "The Smooth Sounds of Tres Leches, LHCC Mart Vol. 1",
         "url": "https://open.spotify.com/album/2Dn0m6g80esmI4HJ9URGOR"
       },
@@ -704,7 +722,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 102528,
       "name": "April Chorale",
       "url": "https://open.spotify.com/track/7I8qA3PJ4MefyO3knuEpF4"
@@ -1024,7 +1042,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 625946,
       "name": "Beacon of Hope",
       "url": "https://open.spotify.com/track/6eGDP2ObBt7zbVVUT0tJJQ"
@@ -2090,7 +2108,7 @@
       ],
       "date_added": "2026-07-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 311875,
       "name": "Coconut Groovin'",
       "url": "https://open.spotify.com/track/6rUWK9aZcRp3JP9KZINZZU"
@@ -3446,7 +3464,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 173386,
       "name": "EXiT",
       "url": "https://open.spotify.com/track/4KyoBJTAQY13ZYsm6N7wO0"
@@ -5446,7 +5464,7 @@
       ],
       "date_added": "2026-07-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 339893,
       "name": "images on loan",
       "url": "https://open.spotify.com/track/3cCwrAFdIQz8OcDRzGrHfO"
@@ -6912,7 +6930,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 580153,
       "name": "Love Is Everywhere",
       "url": "https://open.spotify.com/track/10t1ZHi32mB3lpYPH3wBvf"
@@ -7264,7 +7282,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 214283,
       "name": "Memento",
       "url": "https://open.spotify.com/track/6rxvK0hTRVWygeGmqdsvgN"
@@ -7648,7 +7666,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 363791,
       "name": "Monsters",
       "url": "https://open.spotify.com/track/3yDV0PzSV2okw1w9jno0me"
@@ -7758,7 +7776,7 @@
       ],
       "date_added": "2026-04-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 270906,
       "name": "Mount Analogue",
       "url": "https://open.spotify.com/track/0l9x68utG0aj2xZsXMPILT"
@@ -8386,6 +8404,28 @@
       "duration_ms": 208000,
       "name": "Not today",
       "url": "https://open.spotify.com/track/1qc7OiZej7ah818tYefk1R"
+    },
+    {
+      "album": {
+        "name": "Not yet (feat. Warbo)",
+        "url": "https://open.spotify.com/album/54DWCNR7EG6q0ZhpeXPayU"
+      },
+      "artists": [
+        {
+          "name": "906 / Nine-O-Six",
+          "url": "https://open.spotify.com/artist/1Am4iFYCHbHzsstVYToEmK"
+        },
+        {
+          "name": "Warbo",
+          "url": "https://open.spotify.com/artist/6qUWO5oN0ev54RCRiNa6eK"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170675,
+      "name": "Not yet (feat. Warbo)",
+      "url": "https://open.spotify.com/track/5PmKaPWQdsw1xL3m8ItvPL"
     },
     {
       "album": {
@@ -9778,7 +9818,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 259151,
       "name": "Sakura",
       "url": "https://open.spotify.com/track/7djuD2TyLhcKMaH9270auq"
@@ -13345,6 +13385,24 @@
     },
     {
       "album": {
+        "name": "\u30d6\u30e9\u30c3\u30af\u30fb\u30aa\u30fc\u30b7\u30e3\u30f3",
+        "url": "https://open.spotify.com/album/2qYeCCYYs8fPEkZMsTxaJr"
+      },
+      "artists": [
+        {
+          "name": "Mayumi Kojima",
+          "url": "https://open.spotify.com/artist/69KwGDPRjF78N117D0rLSU"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186546,
+      "name": "\u30d6\u30e9\u30c3\u30af\u30fb\u30aa\u30fc\u30b7\u30e3\u30f3",
+      "url": "https://open.spotify.com/track/6Z3VElK2YASCpfNRDVnVig"
+    },
+    {
+      "album": {
         "name": "\u5076\u7136\u306e\u4e00\u81f4",
         "url": "https://open.spotify.com/album/77LZP3ZbG1hbKmSUzzdgkJ"
       },
@@ -13498,7 +13556,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 324479,
       "name": "\u61b6\u3046/Re. (feat. SHIN KOKAWA & dry river string)",
       "url": "https://open.spotify.com/track/0zhR5LrOdfvNiuamWKRaEo"

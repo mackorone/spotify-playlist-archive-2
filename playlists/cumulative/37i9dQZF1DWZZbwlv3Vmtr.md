@@ -4,7 +4,7 @@
 
 > Instrumental beats to lock\-in.
 
-1,245 songs - 1 day 23 hr 49 min
+1,246 songs - 1 day 23 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -576,6 +576,7 @@
 | [lonely nights](https://open.spotify.com/track/02oyJrGlvHQ4sf7obYMJJk) | [butterfli](https://open.spotify.com/artist/6A3Fdu30Vz62jf3XP5pLy5) | [lonely nights](https://open.spotify.com/album/1jZbrN0GqWFnJ8xZXo5IcC) | 2:03 | 2025-08-01 |  |
 | [Long Walks](https://open.spotify.com/track/4CUcBdtk6vfz1AEantq8Yh) | [Joi Casette](https://open.spotify.com/artist/00HEKt0f42LmgnoabKX3Ok) | [Long Walks](https://open.spotify.com/album/3UtFxXCfwdy9ZPzs5fWVzK) | 2:04 | 2022-04-15 | 2022-09-03 |
 | [Look After Yourself](https://open.spotify.com/track/1SL75FDChNKsexXzKgDb5P) | [Bullseye Release](https://open.spotify.com/artist/4GoC6ks1pVomJYIA3JyRCm) | [Look After Yourself](https://open.spotify.com/album/4ZhHQLB6hZCFU3k3qzx6wL) | 3:07 | 2022-04-15 | 2025-07-10 |
+| [Looking Back](https://open.spotify.com/track/3gAPCQ03lus41MaLJ7Y41d) | [Yax Keyon](https://open.spotify.com/artist/04m8qKALJROziTgfvAI2RY) | [Looking Back](https://open.spotify.com/album/2UZ6OZS0Hc0rySWKUYjizM) | 2:14 | 2026-12-04 |  |
 | [losing time](https://open.spotify.com/track/7y5CnlDjKTRq9D4L97Ag6I) | [Yumeoka](https://open.spotify.com/artist/2QO9MfQwz3oGySq5Tiuo4Q) | [losing time](https://open.spotify.com/album/5NM6AhLgmqKoH2RmbVBzmA) | 2:45 | 2025-09-19 |  |
 | [Loungin](https://open.spotify.com/track/7m94AKjo80jkMtu3F27rYq) | [Nishimura Blaze](https://open.spotify.com/artist/0UkVabqymwYoKqA9FtrTYa) | [Loungin](https://open.spotify.com/album/1w1cBVbZMrFhZERmS5aYNB) | 2:18 | 2025-10-16 | 2025-11-29 |
 | [love Downpitch](https://open.spotify.com/track/6QdtafpgMQ52rXcFh6zskk) | [Sto Nii](https://open.spotify.com/artist/2CgiClD4nYWMHiDmwpT8q8) | [love Downpitch](https://open.spotify.com/album/40WNLhEvWDTrMG4HSQvqJY) | 1:54 | 2022-08-05 | 2022-10-29 |
@@ -1224,7 +1225,7 @@
 | [Winding Paths](https://open.spotify.com/track/2Zbx2FhSITYmBSGZ3oMxB1) | [grenedine](https://open.spotify.com/artist/5Zl6z0uleWI3PhrBQFque1) | [Winding Paths](https://open.spotify.com/album/0vhZxa3VnfDDfI6QN5rDh4) | 2:17 | 2025-04-03 | 2025-05-13 |
 | [window seat](https://open.spotify.com/track/4TrxWjFGGjmfqcLxdL8Wbb) | [chill.farm](https://open.spotify.com/artist/4tPOKN9ZM2sn8f6F0cRVmF) | [window seat](https://open.spotify.com/album/0dlRzrxJAu3gzKfg5VgkE5) | 3:07 | 2025-06-13 |  |
 | [Wine To The Plants](https://open.spotify.com/track/6XqLGVVMtx8ZUK8jsZhAWR) | [Green Bicycle](https://open.spotify.com/artist/6pusENjxOSBxgEdWFNCA3j) | [Wine To The Plants](https://open.spotify.com/album/3V0GXWAPQnhMiYuWnr8jzi) | 2:27 | 2022-04-15 | 2022-07-08 |
-| [Winter Postcards](https://open.spotify.com/track/3iQWv46fN8B5R9vwckT6SA) | [minoumi](https://open.spotify.com/artist/4ZgI4V653zyvBVnIv20F0K) | [Winter Postcards](https://open.spotify.com/album/0Xw7bhI8q582y8dgMkZI9p) | 2:10 | 2026-11-20 |  |
+| [Winter Postcards](https://open.spotify.com/track/3iQWv46fN8B5R9vwckT6SA) | [minoumi](https://open.spotify.com/artist/4ZgI4V653zyvBVnIv20F0K) | [Winter Postcards](https://open.spotify.com/album/0Xw7bhI8q582y8dgMkZI9p) | 2:10 | 2026-11-20 | 2026-12-09 |
 | [Winter Wander](https://open.spotify.com/track/3EPBKsUyZH08juX1WfKOXS) | [kosmikk](https://open.spotify.com/artist/7ttBQqZEqRcKAyTstldlyj), [himood](https://open.spotify.com/artist/5aMnmWZJalu86v3QPyITpD) | [Winter Wander](https://open.spotify.com/album/1A5gxXGpnI1l7jGHzDt66n) | 1:46 | 2023-01-06 | 2026-02-07 |
 | [Wishy Washy](https://open.spotify.com/track/6OhsbZaeG6IQX8aysiXTzx) | [soft mode](https://open.spotify.com/artist/4NMeQfwkOFJFGGgV8NQfS2) | [Wishy Washy](https://open.spotify.com/album/2c58MEsuXvM64ELLBlDfBP) | 2:12 | 2025-09-19 |  |
 | [Wisps Of Mist](https://open.spotify.com/track/2kfrKI1L3INqbbTY7zDWZ5) | [Kosibeats](https://open.spotify.com/artist/2Yrmz6F0FhNkIVOt2Lfco3), [Whilst](https://open.spotify.com/artist/1TuQVlt2pf14yyNcXunZYt), [Disruptive LoFi](https://open.spotify.com/artist/7EvLN33JkyPlB7gpnonjHI) | [Wisps Of Mist](https://open.spotify.com/album/3ojY79JiyqFY39CIwmZ5oD) | 2:26 | 2022-04-15 | 2022-12-10 |

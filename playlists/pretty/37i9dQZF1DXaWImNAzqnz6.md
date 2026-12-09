@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaWImNAzqnz6.md) - [plain]
 
 > The home of the vulture is hosted by The Buck \(Lindsey Buckingham\)\. Let him transport you with classic rock hits\. The buck starts here on V\-Rock.
 
-[Spotify](https://open.spotify.com/user/spotify) - 26,450 likes - 65 songs - 4 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 27,844 likes - 65 songs - 4 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

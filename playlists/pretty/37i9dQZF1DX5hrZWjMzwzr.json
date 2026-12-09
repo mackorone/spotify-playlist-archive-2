@@ -1,6 +1,6 @@
 {
   "description": "Nagrody rozdane! Pos\u0142uchaj zwyci\u0119zc\u00f3w i  nominowanych utwor\u00f3w w kategorii singiel roku. ",
-  "num_followers": 11563,
+  "num_followers": 11561,
   "original_name": "Popkillery 2026: Singiel Roku",
   "owner": {
     "name": "Spotify",
@@ -343,6 +343,22 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "Hit 'Em Up",
+        "url": "https://open.spotify.com/album/2suN9YZB6olORWdNYAvCxZ"
+      },
+      "artists": [
+        {
+          "name": "Bedoes 2115",
+          "url": "https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74"
+        }
+      ],
+      "duration_ms": 250785,
+      "name": "Hit 'Em Up",
+      "url": "https://open.spotify.com/track/4nqAUn2LswZDBTq6Eewevy"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "NIENAWIDZ\u0118 BY\u0106 W KLUBIE",
         "url": "https://open.spotify.com/album/2zeFY1lBaN1pm0FIQ5sQEk"
       },
@@ -371,22 +387,6 @@
       "duration_ms": 164000,
       "name": "NIENAWIDZ\u0118 BY\u0106 W KLUBIE",
       "url": "https://open.spotify.com/track/126sCXH3zr18kbHlKit0sX"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "Hit 'Em Up",
-        "url": "https://open.spotify.com/album/2suN9YZB6olORWdNYAvCxZ"
-      },
-      "artists": [
-        {
-          "name": "Bedoes 2115",
-          "url": "https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74"
-        }
-      ],
-      "duration_ms": 250785,
-      "name": "Hit 'Em Up",
-      "url": "https://open.spotify.com/track/4nqAUn2LswZDBTq6Eewevy"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -771,6 +771,34 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "W KONTAKCIE",
+        "url": "https://open.spotify.com/album/1yp7VA7hHf2sOIYeiIkjWI"
+      },
+      "artists": [
+        {
+          "name": "Polska Wersja",
+          "url": "https://open.spotify.com/artist/7jr5OpV6K3nyqwKbbwcYR3"
+        },
+        {
+          "name": "Hinol Polska Wersja",
+          "url": "https://open.spotify.com/artist/7jrtLe4eVfWhYWZn5vsopg"
+        },
+        {
+          "name": "Jano Polska Wersja",
+          "url": "https://open.spotify.com/artist/0BBB9DjvskQV0oReJMxTP1"
+        },
+        {
+          "name": "PSR",
+          "url": "https://open.spotify.com/artist/58HrJf2URKRHTdaB28FcLh"
+        }
+      ],
+      "duration_ms": 203749,
+      "name": "W KONTAKCIE",
+      "url": "https://open.spotify.com/track/4Twi1X2kxlwEYJKNFZVwRs"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "NIE B\u0118D\u0118 ZA NIC PRZEPRASZA\u0106",
         "url": "https://open.spotify.com/album/1BFxG7PJ0ysDn4HAzYwP3f"
       },
@@ -799,34 +827,6 @@
       "duration_ms": 181714,
       "name": "NIE B\u0118D\u0118 ZA NIC PRZEPRASZA\u0106",
       "url": "https://open.spotify.com/track/4HbBiXuK7AMo4M8M9Nnlj1"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "W KONTAKCIE",
-        "url": "https://open.spotify.com/album/1yp7VA7hHf2sOIYeiIkjWI"
-      },
-      "artists": [
-        {
-          "name": "Polska Wersja",
-          "url": "https://open.spotify.com/artist/7jr5OpV6K3nyqwKbbwcYR3"
-        },
-        {
-          "name": "Hinol Polska Wersja",
-          "url": "https://open.spotify.com/artist/7jrtLe4eVfWhYWZn5vsopg"
-        },
-        {
-          "name": "Jano Polska Wersja",
-          "url": "https://open.spotify.com/artist/0BBB9DjvskQV0oReJMxTP1"
-        },
-        {
-          "name": "PSR",
-          "url": "https://open.spotify.com/artist/58HrJf2URKRHTdaB28FcLh"
-        }
-      ],
-      "duration_ms": 203749,
-      "name": "W KONTAKCIE",
-      "url": "https://open.spotify.com/track/4Twi1X2kxlwEYJKNFZVwRs"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1071,26 +1071,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "kiedy by\u0142em ale to house",
-        "url": "https://open.spotify.com/album/2mxKYP9uC0exnzfuozaax1"
-      },
-      "artists": [
-        {
-          "name": "BSK",
-          "url": "https://open.spotify.com/artist/5yx3ksMAPQgeaCbT7pgko2"
-        },
-        {
-          "name": "m\u0142ody klakson",
-          "url": "https://open.spotify.com/artist/5OpbwO25KnXFv2nUYlMwOu"
-        }
-      ],
-      "duration_ms": 169000,
-      "name": "kiedy by\u0142em ale to house",
-      "url": "https://open.spotify.com/track/3fF3RKOiMgMtCpPqdF3xdA"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "POLOT",
         "url": "https://open.spotify.com/album/3kufOEFkqCrE0lMaDTasjR"
       },
@@ -1107,6 +1087,26 @@
       "duration_ms": 165245,
       "name": "AJAJAJ",
       "url": "https://open.spotify.com/track/6jS5RCxEbmaj68sFKBbnN6"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "kiedy by\u0142em ale to house",
+        "url": "https://open.spotify.com/album/2mxKYP9uC0exnzfuozaax1"
+      },
+      "artists": [
+        {
+          "name": "BSK",
+          "url": "https://open.spotify.com/artist/5yx3ksMAPQgeaCbT7pgko2"
+        },
+        {
+          "name": "m\u0142ody klakson",
+          "url": "https://open.spotify.com/artist/5OpbwO25KnXFv2nUYlMwOu"
+        }
+      ],
+      "duration_ms": 169000,
+      "name": "kiedy by\u0142em ale to house",
+      "url": "https://open.spotify.com/track/3fF3RKOiMgMtCpPqdF3xdA"
     },
     {
       "added_at": "2026-04-09 22:12:46",

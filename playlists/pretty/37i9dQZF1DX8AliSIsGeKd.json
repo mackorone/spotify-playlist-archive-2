@@ -1,6 +1,6 @@
 {
   "description": "The best new electronic music. Cover: Dominique Jardin\n",
-  "num_followers": 762122,
+  "num_followers": 762180,
   "original_name": "Electronic Rising",
   "owner": {
     "name": "Spotify",
@@ -92,16 +92,16 @@
       },
       "artists": [
         {
+          "name": "Tair Haim",
+          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
+        },
+        {
           "name": "Adam Ten",
           "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
         },
         {
           "name": "Kino Todo",
           "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
-        },
-        {
-          "name": "Tair Haim",
-          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
         }
       ],
       "duration_ms": 225468,

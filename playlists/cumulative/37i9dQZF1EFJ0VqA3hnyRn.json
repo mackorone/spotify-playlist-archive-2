@@ -3604,10 +3604,28 @@
       ],
       "date_added": "2024-02-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 124001,
       "name": "It Was Fun While It Lasted",
       "url": "https://open.spotify.com/track/3PJHh96odWrdnVLwMiJNDy"
+    },
+    {
+      "album": {
+        "name": "It Was Fun While It Lasted (Deluxe)",
+        "url": "https://open.spotify.com/album/2LTrehfUzphv3iBocifvSY"
+      },
+      "artists": [
+        {
+          "name": "Sueco",
+          "url": "https://open.spotify.com/artist/4iDroUFo89Y7YBsdDTBmTD"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124001,
+      "name": "It Was Fun While It Lasted",
+      "url": "https://open.spotify.com/track/7J8v5xHCUPXI2eIAXcA8fY"
     },
     {
       "album": {

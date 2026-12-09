@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX10JY0qJoWDu.md) - [plain]
 
 > Make the holiday magic with festive Disney classics and pop hits.
 
-[Spotify](https://open.spotify.com/user/spotify) - 210,880 likes - 91 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 211,045 likes - 91 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

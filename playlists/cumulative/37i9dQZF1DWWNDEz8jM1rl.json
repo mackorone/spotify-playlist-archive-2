@@ -3089,6 +3089,36 @@
     },
     {
       "album": {
+        "name": "Carro Roto",
+        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
+      },
+      "artists": [
+        {
+          "name": "David Muguercia",
+          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
+        },
+        {
+          "name": "Frank Miami",
+          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Jay Kalyl",
+          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204261,
+      "name": "Mi Fe",
+      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
+    },
+    {
+      "album": {
         "name": "Mi Fe",
         "url": "https://open.spotify.com/album/0VPJ1W9Et8WNq1rS6WeuUC"
       },
@@ -4796,7 +4826,7 @@
       ],
       "date_added": "2024-07-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 169624,
       "name": "Todo Te Lo Debo a T\u00ed",
       "url": "https://open.spotify.com/track/3efRYKgebXZjbuVGJHuiAa"

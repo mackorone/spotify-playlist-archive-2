@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,494 songs - 5 day 12 hr 10 min
+2,495 songs - 5 day 12 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2357,6 +2357,7 @@
 | [Warriors](https://open.spotify.com/track/3IpjZ7WnAwMp5HLAAGW94d) | [Asketa & Natan Chaim](https://open.spotify.com/artist/7HMpxXbzJOXYZyRiV0hvZn), [Requenze](https://open.spotify.com/artist/7974sO7NSYmKn0dQgJvGfJ), [M.I.M.E](https://open.spotify.com/artist/1RdQK73ZgvXjkaBJkibE6X) | [Warriors](https://open.spotify.com/album/0YusQ3aoSe7qzZd3ThSUFX) | 3:48 | 2026-11-22 |  |
 | [Warzone](https://open.spotify.com/track/64qVXnxLCOTbQoRrDbfv3y) | [Clarx](https://open.spotify.com/artist/0FlpBojQwomu07ckcyz3wr), [Zaug](https://open.spotify.com/artist/2EaTQL9xXLLtRR3ypvRqL1) | [Warzone](https://open.spotify.com/album/4N90VnAOHjdh8ThrBg5JP8) | 2:42 | 2026-11-22 |  |
 | [Warzone](https://open.spotify.com/track/7Co8vfxAG0mHm5s6YG90wc) | [Clarx](https://open.spotify.com/artist/0FlpBojQwomu07ckcyz3wr), [Zaug](https://open.spotify.com/artist/2EaTQL9xXLLtRR3ypvRqL1) | [Warzone](https://open.spotify.com/album/5aRklPNMfncol1femV9Meq) | 2:42 | 2024-07-03 |  |
+| [wasting days](https://open.spotify.com/track/2QCflCjvXLzCFXd2ppv0xv) | [c8o](https://open.spotify.com/artist/7BpMCntV4suo4ycD98VV6V) | [wasting days](https://open.spotify.com/album/5jU9ibyxFQMrZs3AcxG3RC) | 2:38 | 2026-12-08 |  |
 | [Watch The World Burn](https://open.spotify.com/track/4sfbMq2Hz8n3jw1SCEhRu8) | [Paul Flint](https://open.spotify.com/artist/7daAovtbFBvpYCDg18wSU1), [Chris Linton](https://open.spotify.com/artist/5Wpn7BDRJ8oq7CcF1EufWI) | [Watch The World Burn](https://open.spotify.com/album/6Q5xFstIxFEchsEPjelKkI) | 3:55 | 2026-11-22 |  |
 | [Watching You](https://open.spotify.com/track/1wOi7w4KdjJWvsxGDvqnTf) | [Silver Bullet](https://open.spotify.com/artist/0SEngfaDuGowIj9cDEN2yq), [Jess Cullity](https://open.spotify.com/artist/0zndkaVxTZEpHyXH5yk6nJ) | [Watching You](https://open.spotify.com/album/6HJGgHVXXV9B31lWKvoFXA) | 2:31 | 2026-09-03 |  |
 | [Waterfall](https://open.spotify.com/track/5GZJDru1M6q5rVuCcj1ZWd) | [ROY KNOX](https://open.spotify.com/artist/6rADW3yvxPKpxWuNUKEed3), [Ellen Louise](https://open.spotify.com/artist/67yangDHSVlDpDS4U4UWKe) | [Waterfall](https://open.spotify.com/album/4zwJYPZ9QSwdGe0Ex9NYZ4) | 3:37 | 2026-11-22 |  |

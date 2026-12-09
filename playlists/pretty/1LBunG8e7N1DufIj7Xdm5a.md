@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,602 songs - 13 day 1 hr 24 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,606 songs - 13 day 1 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5610,5 +5610,9 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5600 | [C'è La Fortuna Fra Noi](https://open.spotify.com/track/3XPbXEeBxdzkVivjqkIlfU) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [C'è La Fortuna Fra Noi](https://open.spotify.com/album/2U4w6kIFtEXOVk7CDZREML) | 4:15 |
 | 5601 | [No se si viste](https://open.spotify.com/track/0ozrNexIXvE7Jmxbmbmonz) | [Quiet Horizon Waves](https://open.spotify.com/artist/4FrytmPi4F5nDr9yxn5uPh) | [No se si viste](https://open.spotify.com/album/0SEbSanJakOzEZ0um34Fhq) | 2:45 |
 | 5602 | [Be Alright](https://open.spotify.com/track/3uLfyNcVylRz0DcQOF243R) | [The Curious](https://open.spotify.com/artist/5MyslklFLWjL8eumu3VLUx) | [BEGIN](https://open.spotify.com/album/4Ojimm3vaetG1P4bt8TqPh) | 3:05 |
+| 5603 | [Secrets](https://open.spotify.com/track/0vClXtdVzZbiyHkdaCgJqk) | [RiZ 3.o](https://open.spotify.com/artist/7mgJzPSeFpyjeqN9M0TJQa) | [Secrets](https://open.spotify.com/album/1VwX9MQBAZIoOlsBBQFQpg) | 4:07 |
+| 5604 | [Love & Hate](https://open.spotify.com/track/1BWO0H2dWosBTTCmKEQW23) | [Broken Star](https://open.spotify.com/artist/7jixBxoSPjyr8LXJaa8TX6) | [Love & Hate](https://open.spotify.com/album/4gjZ87DTCkoZ7qlkGGoRdv) | 3:07 |
+| 5605 | [Blood Stains](https://open.spotify.com/track/5xU93ihSposNyby4iJDbLf) | [Daysick](https://open.spotify.com/artist/1mnmYPlWBNM4hgWRsgaelX) | [Blood Stains](https://open.spotify.com/album/4vSLfy8wZnhH7srsbO4Xtt) | 4:01 |
+| 5606 | [Kale Kale Naina](https://open.spotify.com/track/7p4EVaiE7yeiWm4dG6IIyq) | [Digital Pandit](https://open.spotify.com/artist/2bvkbJhJKy40qcIipIbPjT) | [Kale Kale Naina](https://open.spotify.com/album/3LSR08d2lBIDmkk9OH6F6a) | 2:09 |
 
-Snapshot ID: `AAALQKwXpo1n1Hqj6gBS1rJElY/tbAYv`
+Snapshot ID: `AAALRMWYEKP9ldG2xFx1KIz+8hqY5koV`

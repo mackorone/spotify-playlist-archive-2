@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,344 likes - 116 songs - 7 hr 0 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,345 likes - 126 songs - 7 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -124,5 +124,15 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 114 | [For Borrowing](https://open.spotify.com/track/2xDTglGim3PnkqVBhrDmhh) | [Hazel Krumm](https://open.spotify.com/artist/5tTvN9gbOAUy35BLFcxgWu) | [Projections](https://open.spotify.com/album/4pby3yQciEDuUCSN2on3xr) | 4:29 |
 | 115 | [Storm A\-Coming](https://open.spotify.com/track/5gaE6nrtbsFFo7OB44RttA) | [Philip Morgan Lewis](https://open.spotify.com/artist/6dttJ9KPpPk9qoo8mEWkR5), [Annick](https://open.spotify.com/artist/4M2hszPRx347H39MtVkJGK) | [Storm A\-Coming](https://open.spotify.com/album/5Ei4ymHixvezrAsUJovTr4) | 2:33 |
 | 116 | [Fighter Jet Blues](https://open.spotify.com/track/5F9ySmo3jCvELrYYY1cCgl) | [Benny Bianco](https://open.spotify.com/artist/0hhm40NV7HM1x69XiMDrna) | [Fighter Jet Blues](https://open.spotify.com/album/2oyNlfTBcJ934M9tpUs766) | 3:40 |
+| 117 | [will\-o'\-whispers](https://open.spotify.com/track/484wdetUhnQIb0ZEuRRaXQ) | [The Paperbags](https://open.spotify.com/artist/0xWOcjzU2TvVdqM6pmsMJk) | [will\-o'\-whispers](https://open.spotify.com/album/6CYlPowd8kJVS5bgoEujCd) | 4:44 |
+| 118 | [Une vie](https://open.spotify.com/track/3wYH9wNlsKRaYvOgYBsDFO) | [VOOVANT](https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW) | [Une vie](https://open.spotify.com/album/1Iy9bUliOeK4blJ2WZgQwR) | 4:42 |
+| 119 | [Waiting in The Snow](https://open.spotify.com/track/6p0ffFaaHVyAKt5Yerstmh) | [Puri](https://open.spotify.com/artist/66Fil4hOah2YFjf7HRBRGz) | [Waiting in The Snow](https://open.spotify.com/album/20pzxvjk4civknERvH3xl8) | 2:35 |
+| 120 | [Shattered Glass](https://open.spotify.com/track/7o94qNwAcIjOh03FdifFfY) | [Duotones](https://open.spotify.com/artist/0p2v8Qv88kVKrJTec4zaO3) | [Shattered Glass](https://open.spotify.com/album/4LspGKn4kQeW5GMwOwZlVU) | 4:02 |
+| 121 | [We Are](https://open.spotify.com/track/1CSHcPmbDxwmiFHblP2gIc) | [Lisabel](https://open.spotify.com/artist/1C0dDmhzM8QZTNw1c05wsx) | [We Are](https://open.spotify.com/album/68Vp8ZIa2u1mm5dC1EFFEc) | 3:31 |
+| 122 | [ANIMAE DEI](https://open.spotify.com/track/0yrbINsodQXuvP7645Cysm) | [Claudio Trezza](https://open.spotify.com/artist/3uDQbHK8PuikLtK9SAahqb) | [ANIMAE DEI](https://open.spotify.com/album/1AsAy6thsNLtz2QKnoj6U1) | 2:55 |
+| 123 | [Lavender Clouds](https://open.spotify.com/track/3dg3Eefuwa8heHChGDI9Iw) | [Sweetshirt](https://open.spotify.com/artist/7uNgpGi95W3yBlDs2kB6cI) | [Lavender Clouds](https://open.spotify.com/album/0OW8kZwFijszzhRW3R8Xin) | 2:48 |
+| 124 | [CHIKI DOS](https://open.spotify.com/track/213VYXBUgUbIVwOF73VscN) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [CHIKI DOS](https://open.spotify.com/album/7dex6SPLx1mZGpzNb9TR0Y) | 5:50 |
+| 125 | [Two Souls](https://open.spotify.com/track/0y0ykZ1dkGc38jen90qV1j) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [Two Souls](https://open.spotify.com/album/3j90ztJwBxuyHuXoibG5Pa) | 4:00 |
+| 126 | [Страшная сила](https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF) | [два человека](https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ) | [Страшная сила](https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo) | 3:41 |
 
-Snapshot ID: `AAAaUdasL7g97OiRdCQBpGYgGfLF4FIm`
+Snapshot ID: `AAAaW2nAzRzPpylaz7aZskfiCDcMf9KI`

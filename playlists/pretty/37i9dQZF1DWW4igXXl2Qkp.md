@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 
 > The 75 best hip\-hop tracks of 2026 from independent artists & labels\. Cover: Belly Gang Kushington
 
-[Spotify](https://open.spotify.com/user/spotify) - 298,534 likes - 75 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 298,584 likes - 75 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 | 74 | [The Spokesman](https://open.spotify.com/track/4gKr3DugzfrLMQRXeVnVRD) | [HeadHuncho Amir](https://open.spotify.com/artist/1DRED2ii095cFu6EY1YkNm) | [The Spokesman](https://open.spotify.com/album/2bHtxcCLXxjc7ChsbWaP7h) | 2:33 |
 | 75 | [Go Get Some Money \( GGSM \)](https://open.spotify.com/track/3Zswafjaed0TW5FZkgQvc8) | [oksurf](https://open.spotify.com/artist/5MwvbPn9LtALRZDrMKxKnM) | [Go Get Some Money \( GGSM \)](https://open.spotify.com/album/4mL2oUsid5qWnsmFYLOWpe) | 1:52 |
 
-Snapshot ID: `AAAAACXAMAsHBoYZKoheCI5CoXxPodIW`
+Snapshot ID: `AAAAAEQV8f1R7LyYoD5CHYL9hS/5o3WA`

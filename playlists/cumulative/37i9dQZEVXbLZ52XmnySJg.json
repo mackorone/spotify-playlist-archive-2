@@ -8764,7 +8764,7 @@
       ],
       "date_added": "2025-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 180000,
       "name": "For A Reason",
       "url": "https://open.spotify.com/track/0cYohCh24y1aMjJmcS9RBl"
@@ -14186,6 +14186,32 @@
       "duration_ms": 223459,
       "name": "Kabira",
       "url": "https://open.spotify.com/track/4bD9z9qa4qg9BhryvYWB7c"
+    },
+    {
+      "album": {
+        "name": "Kabze",
+        "url": "https://open.spotify.com/album/3UEFhvFJApdilUGUJCnWHn"
+      },
+      "artists": [
+        {
+          "name": "Bintu Pabra",
+          "url": "https://open.spotify.com/artist/74L1hcSZY4R6mo3yWNflRe"
+        },
+        {
+          "name": "Shiva Choudhary",
+          "url": "https://open.spotify.com/artist/3KOSRNy74RLnTAFn0u1tmN"
+        },
+        {
+          "name": "Sihag Muzik",
+          "url": "https://open.spotify.com/artist/04XbdTO8fkae4s1ExLeYyC"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221941,
+      "name": "Kabze",
+      "url": "https://open.spotify.com/track/4zJubmn8R2hYZuhR0CGBIr"
     },
     {
       "album": {
@@ -24030,7 +24056,7 @@
       ],
       "date_added": "2025-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 278474,
       "name": "Ranjheya Ve",
       "url": "https://open.spotify.com/track/5J9L7IbadCt0ivs9xmNrr0"
@@ -28488,7 +28514,7 @@
       ],
       "date_added": "2025-02-27",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-12",
+      "date_removed": null,
       "duration_ms": 323520,
       "name": "Teri Deewani",
       "url": "https://open.spotify.com/track/2iNqdCchlUZEgjJbQyZf8T"

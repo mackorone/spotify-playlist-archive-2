@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4e5iLu.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,483,634 likes - 43 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,483,912 likes - 43 songs - 2 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -52,4 +52,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4e5iLu.md) - [plain]
 | 42 | [altafarra\_remix](https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla), [La Obsesion](https://open.spotify.com/artist/16xTQXyj7LORVb9kupiE1y) | [altafarra\_remix](https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX) | 2:38 |
 | 43 | [Alguien que te amaba](https://open.spotify.com/track/1ODtEk90QyddQlslqHkjAJ) | [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | [NO ME ARREPIENTO DE SENTIR TANTO](https://open.spotify.com/album/7a0lnWtCz0eW15WsWu3dHQ) | 3:14 |
 
-Snapshot ID: `axSlgAAAAACdfV7hnHsJ8wzI6bxDeIIG`
+Snapshot ID: `axX3AAAAAADGs/AhvUlJ+NFPc4/TmNhL`

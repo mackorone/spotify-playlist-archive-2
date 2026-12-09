@@ -1,6 +1,6 @@
 {
   "description": "A collection of feel-good songs from your favorite anime. Illustration by <a href=\"https://www.instagram.com/nostalook7090/\">NOSTALOOK</a>",
-  "num_followers": 2520,
+  "num_followers": 2575,
   "original_name": "Anime Booster",
   "owner": {
     "name": "Spotify",
@@ -379,6 +379,22 @@
     {
       "added_at": "2026-11-13 07:38:46",
       "album": {
+        "name": "Milk",
+        "url": "https://open.spotify.com/album/0uF7LYXx0mDrWeMxZ3vRkz"
+      },
+      "artists": [
+        {
+          "name": "Goose house",
+          "url": "https://open.spotify.com/artist/7BzEKSgHp2yrNC6w5NkFhQ"
+        }
+      ],
+      "duration_ms": 252133,
+      "name": "\u5149\u308b\u306a\u3089",
+      "url": "https://open.spotify.com/track/2BlDX1yfT0ea5wo0vjCKKa"
+    },
+    {
+      "added_at": "2026-11-13 07:38:46",
+      "album": {
         "name": "\u7d46\u30ce\u5947\u8de1",
         "url": "https://open.spotify.com/album/1xml9CR90tJdvTESDk4Q4s"
       },
@@ -395,22 +411,6 @@
       "duration_ms": 223320,
       "name": "\u7d46\u30ce\u5947\u8de1",
       "url": "https://open.spotify.com/track/2VBLFxCUyFp5BfmsZpxcis"
-    },
-    {
-      "added_at": "2026-11-13 07:38:46",
-      "album": {
-        "name": "Milk",
-        "url": "https://open.spotify.com/album/0uF7LYXx0mDrWeMxZ3vRkz"
-      },
-      "artists": [
-        {
-          "name": "Goose house",
-          "url": "https://open.spotify.com/artist/7BzEKSgHp2yrNC6w5NkFhQ"
-        }
-      ],
-      "duration_ms": 252133,
-      "name": "\u5149\u308b\u306a\u3089",
-      "url": "https://open.spotify.com/track/2BlDX1yfT0ea5wo0vjCKKa"
     },
     {
       "added_at": "2026-11-13 07:38:46",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-11-13 07:38:46",
       "album": {
-        "name": "\u6ab8\u6aac",
-        "url": "https://open.spotify.com/album/48IbAUpWY9uLHfJNaiXnkP"
-      },
-      "artists": [
-        {
-          "name": "BURNOUT SYNDROMES",
-          "url": "https://open.spotify.com/artist/0Oazwl71qoHvXnbSxv0wOT"
-        }
-      ],
-      "duration_ms": 244493,
-      "name": "FLY HIGH!!",
-      "url": "https://open.spotify.com/track/3YOZLPRiTuYgItSGO41gPT"
-    },
-    {
-      "added_at": "2026-11-13 07:38:46",
-      "album": {
         "name": "\u611b\u2661\u30b9\u30af\u30ea\uff5e\u30e0\uff01",
         "url": "https://open.spotify.com/album/1l4SKYcXWUhCQ1jiasP9XZ"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 262106,
       "name": "\u611b\u2661\u30b9\u30af\u30ea\uff5e\u30e0\uff01",
       "url": "https://open.spotify.com/track/2BBIUV8wIBbqc7HXObzdgH"
+    },
+    {
+      "added_at": "2026-11-13 07:38:46",
+      "album": {
+        "name": "\u6ab8\u6aac",
+        "url": "https://open.spotify.com/album/48IbAUpWY9uLHfJNaiXnkP"
+      },
+      "artists": [
+        {
+          "name": "BURNOUT SYNDROMES",
+          "url": "https://open.spotify.com/artist/0Oazwl71qoHvXnbSxv0wOT"
+        }
+      ],
+      "duration_ms": 244493,
+      "name": "FLY HIGH!!",
+      "url": "https://open.spotify.com/track/3YOZLPRiTuYgItSGO41gPT"
     },
     {
       "added_at": "2026-11-13 07:38:46",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-11-13 07:38:46",
       "album": {
-        "name": "\u30a8\u30f3\u30d0\u30fc\u30c8\u30fc\u30c1",
-        "url": "https://open.spotify.com/album/6gOb9Jv6UpHGBK5rtRRsqY"
-      },
-      "artists": [
-        {
-          "name": "sumika",
-          "url": "https://open.spotify.com/artist/0ySFZq3Wd0SQUyJUzmJAeb"
-        }
-      ],
-      "duration_ms": 210353,
-      "name": "\u30a8\u30f3\u30d0\u30fc\u30c8\u30fc\u30c1",
-      "url": "https://open.spotify.com/track/3DEkdEfqKAaTt9Z5QhjhxC"
-    },
-    {
-      "added_at": "2026-11-13 07:38:46",
-      "album": {
         "name": "JOJO'S BIZARRE ADVENTURE -Diamond is unbreakable O.S.T Vol.1 -Good Morning Morioh Cho- Music by Yugo Kanno",
         "url": "https://open.spotify.com/album/047NzKZzhHtLaaedoKi0Cy"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 247880,
       "name": "Diamond is unbreakable - Main Theme",
       "url": "https://open.spotify.com/track/6GqMQUzxuTG88y5WZ0HYLr"
+    },
+    {
+      "added_at": "2026-11-13 07:38:46",
+      "album": {
+        "name": "\u30a8\u30f3\u30d0\u30fc\u30c8\u30fc\u30c1",
+        "url": "https://open.spotify.com/album/6gOb9Jv6UpHGBK5rtRRsqY"
+      },
+      "artists": [
+        {
+          "name": "sumika",
+          "url": "https://open.spotify.com/artist/0ySFZq3Wd0SQUyJUzmJAeb"
+        }
+      ],
+      "duration_ms": 210353,
+      "name": "\u30a8\u30f3\u30d0\u30fc\u30c8\u30fc\u30c1",
+      "url": "https://open.spotify.com/track/3DEkdEfqKAaTt9Z5QhjhxC"
     },
     {
       "added_at": "2026-11-13 07:38:46",

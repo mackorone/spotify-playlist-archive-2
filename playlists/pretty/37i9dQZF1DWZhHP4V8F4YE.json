@@ -1,12 +1,12 @@
 {
   "description": "All the vibes, enjoyment and future hits right here",
-  "num_followers": 146785,
+  "num_followers": 146895,
   "original_name": "Viral Hits Africa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANm9M5XQ8QSJIrQp/hH5TK69u2ES",
+  "snapshot_id": "AAAAAGhZ/nI7+gTn3WK0mtW9mHTo+Gxk",
   "tracks": [
     {
       "added_at": "2026-12-07 11:40:16",
@@ -867,22 +867,6 @@
     {
       "added_at": "2026-12-07 11:40:16",
       "album": {
-        "name": "Life Is Real",
-        "url": "https://open.spotify.com/album/0ELjkN1EGt27nhcHqJWhPS"
-      },
-      "artists": [
-        {
-          "name": "Dj Johnny By",
-          "url": "https://open.spotify.com/artist/1jMZDK4rsZD6GIf2XNwXo7"
-        }
-      ],
-      "duration_ms": 336398,
-      "name": "Life Is Real",
-      "url": "https://open.spotify.com/track/4yUGbXDkffY8qIcOWpsyJI"
-    },
-    {
-      "added_at": "2026-12-07 11:40:16",
-      "album": {
         "name": "MIDNIGHT IN DIEPKLOOF ZONE 2",
         "url": "https://open.spotify.com/album/3e1A9lW2b20SFZFmYeFuu5"
       },
@@ -1051,6 +1035,26 @@
       "duration_ms": 171130,
       "name": "Jaiye (feat. FOLA)",
       "url": "https://open.spotify.com/track/44ymppaLcjHZmRDqlojZbL"
+    },
+    {
+      "added_at": "2026-12-09 08:49:55",
+      "album": {
+        "name": "Ragebait",
+        "url": "https://open.spotify.com/album/42OSx1mB2YkB4lsGFXwi0n"
+      },
+      "artists": [
+        {
+          "name": "Waziyung",
+          "url": "https://open.spotify.com/artist/1TFvyGQ6uiirZpdjYB1EHC"
+        },
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        }
+      ],
+      "duration_ms": 144360,
+      "name": "Ragebait",
+      "url": "https://open.spotify.com/track/2OtliChr5TnyXdpuPPKlQx"
     },
     {
       "added_at": "2026-12-07 11:40:16",

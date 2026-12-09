@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJyjYpHunCf.md) - [plain]
 
 > The best of folk\-infused pop and singer\-songwriter\. Cover: Buffalo Traffic Jam
 
-[Spotify](https://open.spotify.com/user/spotify) - 954,002 likes - 100 songs - 5 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 953,875 likes - 100 songs - 5 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJyjYpHunCf.md) - [plain]
 | 99 | [Skeleton](https://open.spotify.com/track/2Yn9puKCi8DRD1oYi4kNn8) | [Paige Fish](https://open.spotify.com/artist/10djoaqJLN6H4oORnKJ63P) | [Skeleton](https://open.spotify.com/album/06nY6LXMeaRGEudo7i2IOd) | 2:38 |
 | 100 | [Sweet Tooth](https://open.spotify.com/track/04FZ1kLHEr2YsHDQXWI9Zx) | [The 502s](https://open.spotify.com/artist/4sIuoDOzSlBqeiNJl631zX) | [Easy Street](https://open.spotify.com/album/2bKTADz2Vsmr6jvKzSsEFq) | 3:08 |
 
-Snapshot ID: `AAAAAGpurVZkj4uWq9RFR3v8BUubv53Q`
+Snapshot ID: `AAAAAHOjXuolIqA89QfhELqpNVDAanYE`

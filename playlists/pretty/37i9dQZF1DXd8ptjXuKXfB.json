@@ -1,6 +1,6 @@
 {
   "description": "A legmen\u0151bb \u00e9s legtrendibb dalok egy helyen \ud83d\udd25\ud83d\udd25\ud83d\udd25",
-  "num_followers": 33638,
+  "num_followers": 33642,
   "original_name": "Most Men\u0151",
   "owner": {
     "name": "Spotify",
@@ -271,22 +271,6 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "So Good",
-        "url": "https://open.spotify.com/album/5YLRVHDVRw3QqWbeTGpC5B"
-      },
-      "artists": [
-        {
-          "name": "Zara Larsson",
-          "url": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
-        }
-      ],
-      "duration_ms": 200646,
-      "name": "Lush Life",
-      "url": "https://open.spotify.com/track/1rIKgCH4H52lrvDcz50hS8"
-    },
-    {
-      "added_at": "2026-12-07 16:52:23",
-      "album": {
         "name": "Shotta's.",
         "url": "https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE"
       },
@@ -299,6 +283,22 @@
       "duration_ms": 142613,
       "name": "Shotta's.",
       "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
+    },
+    {
+      "added_at": "2026-12-07 16:52:23",
+      "album": {
+        "name": "So Good",
+        "url": "https://open.spotify.com/album/5YLRVHDVRw3QqWbeTGpC5B"
+      },
+      "artists": [
+        {
+          "name": "Zara Larsson",
+          "url": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
+        }
+      ],
+      "duration_ms": 200646,
+      "name": "Lush Life",
+      "url": "https://open.spotify.com/track/1rIKgCH4H52lrvDcz50hS8"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "Ne M\u00e9regess",
-        "url": "https://open.spotify.com/album/1GXVCSMyyggnSfqVdrB8q6"
-      },
-      "artists": [
-        {
-          "name": "VZS",
-          "url": "https://open.spotify.com/artist/0x57YRyWq4ke3e1Sd9E7SV"
-        }
-      ],
-      "duration_ms": 137686,
-      "name": "Gipsyland",
-      "url": "https://open.spotify.com/track/253XpMLROtasRt7uxDPYft"
-    },
-    {
-      "added_at": "2026-12-07 16:52:23",
-      "album": {
         "name": "SZ\u00c9THULLIKAVIL\u00c1G",
         "url": "https://open.spotify.com/album/61j7GEdlMGrqUluP2G6oi8"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 197538,
       "name": "Estelente",
       "url": "https://open.spotify.com/track/3vATKG0ju6znf3IchoY3aQ"
+    },
+    {
+      "added_at": "2026-12-07 16:52:23",
+      "album": {
+        "name": "Ne M\u00e9regess",
+        "url": "https://open.spotify.com/album/1GXVCSMyyggnSfqVdrB8q6"
+      },
+      "artists": [
+        {
+          "name": "VZS",
+          "url": "https://open.spotify.com/artist/0x57YRyWq4ke3e1Sd9E7SV"
+        }
+      ],
+      "duration_ms": 137686,
+      "name": "Gipsyland",
+      "url": "https://open.spotify.com/track/253XpMLROtasRt7uxDPYft"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -955,22 +955,18 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "TR\u00c9FA",
-        "url": "https://open.spotify.com/album/43D1btG0DbLCDJrgQug8KK"
+        "name": "Bulv\u00e1r",
+        "url": "https://open.spotify.com/album/06MpMOPmdvq4tlu8JzXxkn"
       },
       "artists": [
         {
-          "name": "BELANO",
-          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
-        },
-        {
-          "name": "VINI",
-          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
+          "name": "Nagy Bogi",
+          "url": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
         }
       ],
-      "duration_ms": 154736,
-      "name": "TR\u00c9FA",
-      "url": "https://open.spotify.com/track/3nidcwzm6ik5ZIwzudGXhn"
+      "duration_ms": 128784,
+      "name": "Bulv\u00e1r",
+      "url": "https://open.spotify.com/track/5qUR1466s8i5FvQnVD0oUy"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -995,18 +991,22 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "Bulv\u00e1r",
-        "url": "https://open.spotify.com/album/06MpMOPmdvq4tlu8JzXxkn"
+        "name": "TR\u00c9FA",
+        "url": "https://open.spotify.com/album/43D1btG0DbLCDJrgQug8KK"
       },
       "artists": [
         {
-          "name": "Nagy Bogi",
-          "url": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
+          "name": "BELANO",
+          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
+        },
+        {
+          "name": "VINI",
+          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
         }
       ],
-      "duration_ms": 128784,
-      "name": "Bulv\u00e1r",
-      "url": "https://open.spotify.com/track/5qUR1466s8i5FvQnVD0oUy"
+      "duration_ms": 154736,
+      "name": "TR\u00c9FA",
+      "url": "https://open.spotify.com/track/3nidcwzm6ik5ZIwzudGXhn"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -1331,26 +1331,18 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "Felsz\u00e1ll\u00f3 \u00c1g",
-        "url": "https://open.spotify.com/album/6GxZdN8ocso7KmrDhVsD0c"
+        "name": "HATALMASABB, MINT GONDOLN\u00c1D",
+        "url": "https://open.spotify.com/album/4hV5BVV3paYc0R019cwl3O"
       },
       "artists": [
         {
-          "name": "VALMAR",
-          "url": "https://open.spotify.com/artist/0EQbKeNi7GXjfN2LndmReh"
-        },
-        {
-          "name": "Bruno X Spacc",
-          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
-        },
-        {
-          "name": "KKevin",
-          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
+          "name": "Mirror Glimpse",
+          "url": "https://open.spotify.com/artist/6ugNgaIlOKz7Sy8wlEQDif"
         }
       ],
-      "duration_ms": 163636,
-      "name": "Brazil F\u00e1nk",
-      "url": "https://open.spotify.com/track/5rkw0Vg3RkYsAERJj1ivsr"
+      "duration_ms": 137999,
+      "name": "DADDY",
+      "url": "https://open.spotify.com/track/4MQmgboYHKTI8Nfxd0nDjA"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -1375,18 +1367,26 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "HATALMASABB, MINT GONDOLN\u00c1D",
-        "url": "https://open.spotify.com/album/4hV5BVV3paYc0R019cwl3O"
+        "name": "Felsz\u00e1ll\u00f3 \u00c1g",
+        "url": "https://open.spotify.com/album/6GxZdN8ocso7KmrDhVsD0c"
       },
       "artists": [
         {
-          "name": "Mirror Glimpse",
-          "url": "https://open.spotify.com/artist/6ugNgaIlOKz7Sy8wlEQDif"
+          "name": "VALMAR",
+          "url": "https://open.spotify.com/artist/0EQbKeNi7GXjfN2LndmReh"
+        },
+        {
+          "name": "Bruno X Spacc",
+          "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
+        },
+        {
+          "name": "KKevin",
+          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
         }
       ],
-      "duration_ms": 137999,
-      "name": "DADDY",
-      "url": "https://open.spotify.com/track/4MQmgboYHKTI8Nfxd0nDjA"
+      "duration_ms": 163636,
+      "name": "Brazil F\u00e1nk",
+      "url": "https://open.spotify.com/track/5rkw0Vg3RkYsAERJj1ivsr"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -1503,6 +1503,22 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
+        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
+        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
+      },
+      "artists": [
+        {
+          "name": "gyuris",
+          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
+        }
+      ],
+      "duration_ms": 188571,
+      "name": "cyan",
+      "url": "https://open.spotify.com/track/1vnEkClq7tcVcihxpbDLCe"
+    },
+    {
+      "added_at": "2026-12-07 16:52:23",
+      "album": {
         "name": "SAVAGE",
         "url": "https://open.spotify.com/album/1vKMG0YR60YQc6L3pQ6Gaj"
       },
@@ -1519,22 +1535,6 @@
       "duration_ms": 157586,
       "name": "WAY TOO HIGH",
       "url": "https://open.spotify.com/track/17WIFL0Bicx4Eo3133nu4S"
-    },
-    {
-      "added_at": "2026-12-07 16:52:23",
-      "album": {
-        "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
-        "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
-      },
-      "artists": [
-        {
-          "name": "gyuris",
-          "url": "https://open.spotify.com/artist/19w3KViMCX0eq1UjNic2W9"
-        }
-      ],
-      "duration_ms": 188571,
-      "name": "cyan",
-      "url": "https://open.spotify.com/track/1vnEkClq7tcVcihxpbDLCe"
     }
   ],
   "unique_name": "Most Men\u0151",

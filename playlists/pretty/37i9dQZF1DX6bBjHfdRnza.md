@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6bBjHfdRnza.md) - [plain]
 
 > The 75 best dance songs from new, independent artists in 2026, as chosen by our editors\. Cover: Lisa Korver
 
-[Spotify](https://open.spotify.com/user/spotify) - 221,584 likes - 75 songs - 4 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 221,614 likes - 75 songs - 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

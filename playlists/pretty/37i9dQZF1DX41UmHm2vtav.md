@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX41UmHm2vtav.md) - [plain]
 
 > Entre na onda com hits tropicais e remixes para curtir a praia com amigos.
 
-[Spotify](https://open.spotify.com/user/spotify) - 510,332 likes - 70 songs - 3 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 510,346 likes - 70 songs - 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,8 +36,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX41UmHm2vtav.md) - [plain]
 | 26 | [Free My Mind](https://open.spotify.com/track/0zzvDzEAaIXUYG97UO9iVB) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Rooftime](https://open.spotify.com/artist/4QZjx3AfLqJhGYkmWAEUm7), [Dubdogz](https://open.spotify.com/artist/4cdyqaBREB68H77QKCrKP1) | [Free My Mind](https://open.spotify.com/album/6YoRnsRWfFtEFK2G8s5AaM) | 2:40 |
 | 27 | [In The End \- Remix](https://open.spotify.com/track/0gcNhrXQPf8uwyq7qAauKJ) | [Double MZK](https://open.spotify.com/artist/6xacomOfO7szsy6qZanBtI), [Maffei](https://open.spotify.com/artist/7xVbDhHFS3g0C1XbI5raYF), [Bill Sandre](https://open.spotify.com/artist/5vg347odfyQfzgjctiztlC) | [In The End \(Remix\)](https://open.spotify.com/album/1z6wwp7VQY84KsH60ZeJh3) | 2:44 |
 | 28 | [Amor Pra Recomeçar](https://open.spotify.com/track/6kNZZrEuRbNevp9dW3RPDX) | [Jopin](https://open.spotify.com/artist/5eOyNvHjfi9EcXeJwrCroz), [Saulo](https://open.spotify.com/artist/0l82Lk1LX5X2qqYuPSXTuf) | [Amor Pra Recomeçar](https://open.spotify.com/album/2xR4lb0yAglnIoEgdvb7Ch) | 2:38 |
-| 29 | [Infinito Particular \- Bhaskar Remix](https://open.spotify.com/track/72jW7XpxlhT95QVLPLbsBm) | [Bhaskar](https://open.spotify.com/artist/6kT18gnkVrCz8xJQcrib7L), [Silva](https://open.spotify.com/artist/50sftj2oW2iBviA6RkTzsz) | [Infinito Particular \(Bhaskar Remix\)](https://open.spotify.com/album/1jGbiJKRQjoDfWDaokYutp) | 2:40 |
-| 30 | [Tô de Férias](https://open.spotify.com/track/1xHcw1xHylSNbOZQenjrBn) | [Cat Dealers](https://open.spotify.com/artist/3q2dSq7VZnj8TmoJUyRm40), [Breno Miranda](https://open.spotify.com/artist/1BEwyy7IePkvyJpA1WSw1n) | [Tô de Férias](https://open.spotify.com/album/1QtWRDY6HCYBveBzjAlfec) | 2:48 |
+| 29 | [Tô de Férias](https://open.spotify.com/track/1xHcw1xHylSNbOZQenjrBn) | [Cat Dealers](https://open.spotify.com/artist/3q2dSq7VZnj8TmoJUyRm40), [Breno Miranda](https://open.spotify.com/artist/1BEwyy7IePkvyJpA1WSw1n) | [Tô de Férias](https://open.spotify.com/album/1QtWRDY6HCYBveBzjAlfec) | 2:48 |
+| 30 | [Infinito Particular \- Bhaskar Remix](https://open.spotify.com/track/72jW7XpxlhT95QVLPLbsBm) | [Bhaskar](https://open.spotify.com/artist/6kT18gnkVrCz8xJQcrib7L), [Silva](https://open.spotify.com/artist/50sftj2oW2iBviA6RkTzsz) | [Infinito Particular \(Bhaskar Remix\)](https://open.spotify.com/album/1jGbiJKRQjoDfWDaokYutp) | 2:40 |
 | 31 | [Descobridor dos Sete Mares: Remix](https://open.spotify.com/track/5yMMQqhgH2gYraNSD3sv0A) | [KVSH](https://open.spotify.com/artist/2uGKgNuq7MnKksXiSO6HjB), [JØRD](https://open.spotify.com/artist/2dhLVCzAEMbAu1SSkAoOGV) | [Descobridor dos Sete Mares: Remix](https://open.spotify.com/album/4WgHM4zYuCkQxR9hV1OsDX) | 3:11 |
 | 32 | [Posso Até Não Te Dar Flores \(Levi Remix\)](https://open.spotify.com/track/2fgRiynljGW6RyBCYigCfa) | [Levi](https://open.spotify.com/artist/1M4OBXDWyLtubqa3SBLxwC), [DJ Japa NK](https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6) | [Posso Até Não Te Dar Flores \(Levi Remix\)](https://open.spotify.com/album/0r3IIp6vXM4dUggmCq7Ezh) | 3:02 |
 | 33 | [Me Cura](https://open.spotify.com/track/5a3IAYtuNWDaOYJfI7P6nZ) | [Liu](https://open.spotify.com/artist/3DnNQH13SfSOjZDsVEa0ht), [Clara Valverde](https://open.spotify.com/artist/0Oyxj6T9BLAkfJmxEMbuFn), [Ana Muller](https://open.spotify.com/artist/7L1Xcga52ld20VEmDzE6Hz) | [Me Cura](https://open.spotify.com/album/5U7TJkMbWO6bUejLuC5tV8) | 3:03 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "Solo musica indipendente \ud83c\uddee\ud83c\uddf9, aggiornata il mercoled\u00ec. I <a href=\"spotify:artist:7cVx4fhcL6xSWjE0LkROU6\">bravissimi ragazzi</a> in cover. ",
+  "description": "Solo musica indipendente \ud83c\uddee\ud83c\uddf9, aggiornata il mercoled\u00ec. <a href=\"spotify:artist:048IEBDc0lctSV2QvGoH1G\">Ibisco</a> in cover. ",
   "name": "Fresh Finds Italia",
   "tracks": [
     {
@@ -5549,6 +5549,24 @@
     },
     {
       "album": {
+        "name": "buco nero",
+        "url": "https://open.spotify.com/album/3ivQtLVPTtHpPyV68tacWQ"
+      },
+      "artists": [
+        {
+          "name": "PITONI",
+          "url": "https://open.spotify.com/artist/47FmploiTJhA9BABtpnpAI"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174909,
+      "name": "buco nero",
+      "url": "https://open.spotify.com/track/5WSWy9x1bsqczd2BjpNHSW"
+    },
+    {
+      "album": {
         "name": "Bugatti",
         "url": "https://open.spotify.com/album/2zYSivNQ6vyYMgA8SvZtfo"
       },
@@ -8813,6 +8831,24 @@
     },
     {
       "album": {
+        "name": "comesto:",
+        "url": "https://open.spotify.com/album/62Kq28VDptE4nJiQLhYEim"
+      },
+      "artists": [
+        {
+          "name": "TIMO",
+          "url": "https://open.spotify.com/artist/0BoiRy3aEodXWsrjG6mtWR"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192022,
+      "name": "comesto:",
+      "url": "https://open.spotify.com/track/3v9qJmDRMvSMA9AV2ghSqU"
+    },
+    {
+      "album": {
         "name": "SATELLITE",
         "url": "https://open.spotify.com/album/5NiccQxtcwc5oV0j1qui8k"
       },
@@ -9832,7 +9868,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 200385,
       "name": "dalla testa ai piedi",
       "url": "https://open.spotify.com/track/1nyRq0UoHJCApQQWncXVAy"
@@ -12132,6 +12168,24 @@
       "duration_ms": 124135,
       "name": "Eco",
       "url": "https://open.spotify.com/track/23R4KWD5ZHKY9yBcwEAHHn"
+    },
+    {
+      "album": {
+        "name": "Pau Amma",
+        "url": "https://open.spotify.com/album/6IBxh2AUI7eb30d3t2QqZP"
+      },
+      "artists": [
+        {
+          "name": "Pau Amma",
+          "url": "https://open.spotify.com/artist/43P8w5JaFlfW2uQkkPYL7Q"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300432,
+      "name": "Eco Lontano",
+      "url": "https://open.spotify.com/track/4HQtcXTmceplVXvMaY0bZA"
     },
     {
       "album": {
@@ -18576,7 +18630,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 155511,
       "name": "Invisibile",
       "url": "https://open.spotify.com/track/5G5CZZuZzHTJEYgTwdk63E"
@@ -24808,7 +24862,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 216000,
       "name": "Mothers & brothers",
       "url": "https://open.spotify.com/track/6f2a5vbh3sNHdo0lNDq3gI"
@@ -25435,6 +25489,24 @@
     },
     {
       "album": {
+        "name": "Nel presepe in cui passeggio",
+        "url": "https://open.spotify.com/album/0pIisnqFblRCcB6nbxFApA"
+      },
+      "artists": [
+        {
+          "name": "Glomar\u00ec",
+          "url": "https://open.spotify.com/artist/7LRG0giU7EnricaEi0qEcm"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 288000,
+      "name": "Nel presepe in cui passeggio",
+      "url": "https://open.spotify.com/track/1Hdf8e8YgZY5Gr47cxQx93"
+    },
+    {
+      "album": {
         "name": "Canti, Vol. I",
         "url": "https://open.spotify.com/album/0QLCMuuiun3i2T6hsufBlo"
       },
@@ -25588,6 +25660,24 @@
       "duration_ms": 197438,
       "name": "Nervosa",
       "url": "https://open.spotify.com/track/76YfuESrceGIpXf4jbrsW2"
+    },
+    {
+      "album": {
+        "name": "Nessun volto",
+        "url": "https://open.spotify.com/album/48knLr9VyAggW29GgpzIOe"
+      },
+      "artists": [
+        {
+          "name": "Ai!",
+          "url": "https://open.spotify.com/artist/5BmWr6brwfMjs2J8lFwEEQ"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242708,
+      "name": "Nessun volto",
+      "url": "https://open.spotify.com/track/1DrqJ1cPbydjzMO4iK7044"
     },
     {
       "album": {
@@ -32631,6 +32721,24 @@
     },
     {
       "album": {
+        "name": "Agitazione Sintetica",
+        "url": "https://open.spotify.com/album/52Eg9yWgdk8b2kaUShhBNA"
+      },
+      "artists": [
+        {
+          "name": "pianura",
+          "url": "https://open.spotify.com/artist/0cOIqH4yt6byMJXKlTlTee"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207458,
+      "name": "Radio Emilia Zona Autonoma",
+      "url": "https://open.spotify.com/track/5BeEwu4DlNvF78VZq01Y45"
+    },
+    {
+      "album": {
         "name": "Raffaele",
         "url": "https://open.spotify.com/album/7FXPIWymJ14tdgqAScp0L1"
       },
@@ -37162,7 +37270,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 161521,
       "name": "SOULDATO",
       "url": "https://open.spotify.com/track/5ELyQ5yZr4s5XYk31B2L28"
@@ -38066,7 +38174,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 230341,
       "name": "Stereo End",
       "url": "https://open.spotify.com/track/659sPhczdzYbF4GHqsebNp"
@@ -40833,6 +40941,24 @@
     },
     {
       "album": {
+        "name": "tuttaunavitachetiaspetto",
+        "url": "https://open.spotify.com/album/0XAfvd9TiW6TBVB36Lplyz"
+      },
+      "artists": [
+        {
+          "name": "sarazais",
+          "url": "https://open.spotify.com/artist/0xpVrKxcREM1P9xe583gtt"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174065,
+      "name": "tuttaunavitachetiaspetto",
+      "url": "https://open.spotify.com/track/41i0LYQzsDywjXsPaLdKcE"
+    },
+    {
+      "album": {
         "name": "Tutte crudelt\u00e0",
         "url": "https://open.spotify.com/album/7xIY4sdP0NO5LVF5KrPWgS"
       },
@@ -43186,7 +43312,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 171480,
       "name": "vou",
       "url": "https://open.spotify.com/track/7lyvCKr8ABKYPJ0nwZItD8"
@@ -43530,7 +43656,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 152112,
       "name": "Where Do We Go?",
       "url": "https://open.spotify.com/track/14FYVmr6ktWJJbNJ91Ov94"

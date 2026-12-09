@@ -4,7 +4,7 @@
 
 > The biggest songs of the 1970s\. Remembering Dolly Parton
 
-558 songs - 1 day 13 hr 44 min
+559 songs - 1 day 13 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -148,6 +148,7 @@
 | [Easy Livin'](https://open.spotify.com/track/6qn5Ysxo9H4z4QgEvwg1SK) | [Uriah Heep](https://open.spotify.com/artist/45O9BwPMyywM755SYUK0sP) | [Demons and Wizards \(Deluxe Edition\)](https://open.spotify.com/album/0kOW78XBGL598LEvB2JjAz) | 2:36 | 2019-06-25 | 2019-08-08 |
 | [Escape \(The Pina Colada Song\)](https://open.spotify.com/track/5IMtdHjJ1OtkxbGe4zfUxQ) | [Rupert Holmes](https://open.spotify.com/artist/0TqIPD4IS1w4e30R38B3vj) | [Partners In Crime](https://open.spotify.com/album/163iYwl7Kdm9ayTnD4VyfN) | 4:36 | 2020-06-12 |  |
 | [Evergreen \(Love Theme from, "A Star Is Born"\)](https://open.spotify.com/track/2IcqY68BxP1ONPi3ME6aje) | [Barbra Streisand](https://open.spotify.com/artist/7jmTilWYlKOuavFfmQAcu6) | [A Star Is Born](https://open.spotify.com/album/435mubtZvkoTYIPXWy3seP) | 3:04 | 2019-11-30 | 2022-01-10 |
+| [Every 1's a Winner \- Single Version](https://open.spotify.com/track/5MXXbGYNmRHR7ULMvZYo5R) | [Hot Chocolate](https://open.spotify.com/artist/72VzFto8DYvKHocaHYNWSi) | [Every 1's a Winner](https://open.spotify.com/album/2MdCe2CS9EcdJ9V20TKzxo) | 4:49 | 2026-04-29 |  |
 | [Everything I Own](https://open.spotify.com/track/52VIdyKqp1pJRSyUQaxKUA) | [Bread](https://open.spotify.com/artist/70ZTdbPEcEugBNay4MvxfL) | [Baby I'm\-a Want You](https://open.spotify.com/album/5OlNb8PMZXFkhhtSrhLuO5) | 3:07 | 2019-05-26\* |  |
 | [Fame \- 2016 Remaster](https://open.spotify.com/track/1PehfITh0TTRx3LkDdV4h3) | [David Bowie](https://open.spotify.com/artist/0oSGxfWSnnOXhD2fKuz2Gy) | [Young Americans \(2016 Remaster\)](https://open.spotify.com/album/0lITGovWgaQGi42EfqcE5P) | 4:21 | 2022-06-03 | 2022-06-05 |
 | [Family Affair \- Single Version](https://open.spotify.com/track/2GVEs1sn5Q1jB1976vQoAX) | [Sly & The Family Stone](https://open.spotify.com/artist/5m8H6zSadhu1j9Yi04VLqD) | [There's A Riot Goin' On \(Expanded Edition\)](https://open.spotify.com/album/0ihYToxMgYcuHuxOKjGQKO) | 3:05 | 2019-06-22 | 2021-10-11 |
@@ -209,7 +210,7 @@
 | [I Can See Clearly Now](https://open.spotify.com/track/0oCT5rVvMdPPUm0bxG7yzT) | [Johnny Nash](https://open.spotify.com/artist/0nAVvgfE9yI4DwvMiYwk8a) | [Radio Hits Of the '70s](https://open.spotify.com/album/2JcwQwy2KY3CEIzHUC30wG) | 2:42 | 2019-05-26\* | 2022-07-29 |
 | [I Can See Clearly Now](https://open.spotify.com/track/30SCXVFyQGOFMdKnbgJS18) | [Johnny Nash](https://open.spotify.com/artist/0nAVvgfE9yI4DwvMiYwk8a) | [The Best Of](https://open.spotify.com/album/0aBgqFsQmUQGw8emDAjNt4) | 2:46 | 2020-08-20 | 2020-12-23 |
 | [I Don't Like Mondays](https://open.spotify.com/track/7JFoeg0arawADjGcz9gBnq) | [The Boomtown Rats](https://open.spotify.com/artist/40oYPr305MsT2lsiXr9fX9) | [The Fine Art Of Surfacing](https://open.spotify.com/album/5XRmSuESYUZSa7HauZ71ts) | 4:19 | 2021-01-15 | 2022-07-29 |
-| [I Don't Want to Talk About It \- 2008 Remaster](https://open.spotify.com/track/2JWKzkQbYsNzx019WyGzaH) | [Rod Stewart](https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT) | [Atlantic Crossing](https://open.spotify.com/album/7vV3q5jE7DSuKsnHr7OmmN) | 4:48 | 2020-08-20 |  |
+| [I Don't Want to Talk About It \- 2008 Remaster](https://open.spotify.com/track/2JWKzkQbYsNzx019WyGzaH) | [Rod Stewart](https://open.spotify.com/artist/2y8Jo9CKhJvtfeKOsYzRdT) | [Atlantic Crossing](https://open.spotify.com/album/7vV3q5jE7DSuKsnHr7OmmN) | 4:48 | 2020-08-20 | 2026-12-09 |
 | [I Feel Love \- Edit](https://open.spotify.com/track/4lvNaO9CiRQN5AgGvBmuKx) | [Donna Summer](https://open.spotify.com/artist/2eogQKWWoohI3BSnoG7E2U) | [Summer: The Original Hits](https://open.spotify.com/album/2TNGyJVlzMUsD5mry6qsw2) | 3:46 | 2019-06-22 | 2021-07-27 |
 | [I Got Lucky](https://open.spotify.com/track/0j5u1HPcFQxKDJQ89zwOFn) | [Elvis Presley](https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE) | [I Got Lucky](https://open.spotify.com/album/7qg0rZIEQEN926D0VB8XJW) | 1:55 | 2020-02-22 | 2021-10-13 |
 | [I Just Want To Be Your Everything](https://open.spotify.com/track/4uDJdDSIARqTRf6qZhwYR6) | [Andy Gibb](https://open.spotify.com/artist/4YPqbAiLzBg5DIfsgQZ8QK) | [Flowing Rivers](https://open.spotify.com/album/65bUF3YLGrSqGfkquOCDHg) | 3:45 | 2020-12-23 | 2021-05-19 |

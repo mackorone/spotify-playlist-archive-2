@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1017687,
+  "num_followers": 1017475,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -419,22 +419,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Mill\u00e9nium",
-        "url": "https://open.spotify.com/album/2ouSVI0YALXE1GjD1pHoot"
-      },
-      "artists": [
-        {
-          "name": "Suzane",
-          "url": "https://open.spotify.com/artist/00CTomLgA78xvwEwL0woWx"
-        }
-      ],
-      "duration_ms": 189798,
-      "name": "Champagne",
-      "url": "https://open.spotify.com/track/4sQRdcGkzlTL6zHGZH1RZt"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "new avatar",
         "url": "https://open.spotify.com/album/0t1I0Ic8IzTND3sesj9tDE"
       },
@@ -447,6 +431,22 @@
       "duration_ms": 115160,
       "name": "linknb",
       "url": "https://open.spotify.com/track/1J3tjMAfIQFrSBHApTA3R4"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Mill\u00e9nium",
+        "url": "https://open.spotify.com/album/2ouSVI0YALXE1GjD1pHoot"
+      },
+      "artists": [
+        {
+          "name": "Suzane",
+          "url": "https://open.spotify.com/artist/00CTomLgA78xvwEwL0woWx"
+        }
+      ],
+      "duration_ms": 189798,
+      "name": "Champagne",
+      "url": "https://open.spotify.com/track/4sQRdcGkzlTL6zHGZH1RZt"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -567,22 +567,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Sleeping Lion",
-        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
-      },
-      "artists": [
-        {
-          "name": "Lennon Stella",
-          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
-        }
-      ],
-      "duration_ms": 202086,
-      "name": "Smartest Person in the Room",
-      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "Morenito",
         "url": "https://open.spotify.com/album/4qMgq0Xnm9zk1uKr6YMyRF"
       },
@@ -595,6 +579,22 @@
       "duration_ms": 135694,
       "name": "Morenito",
       "url": "https://open.spotify.com/track/2UgaIRtWxiEmRcv6MXhFVb"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Sleeping Lion",
+        "url": "https://open.spotify.com/album/1uDux5bGlSh9JUxMkQ05dE"
+      },
+      "artists": [
+        {
+          "name": "Lennon Stella",
+          "url": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
+        }
+      ],
+      "duration_ms": 202086,
+      "name": "Smartest Person in the Room",
+      "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -747,30 +747,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "17",
-        "url": "https://open.spotify.com/album/1NwCnD52aKO3isV3Zgqnqn"
-      },
-      "artists": [
-        {
-          "name": "Miss Monique",
-          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
-        },
-        {
-          "name": "Henri Bergmann",
-          "url": "https://open.spotify.com/artist/1FiAkaEAyepvi57FmYvJqo"
-        },
-        {
-          "name": "Mario Eighta",
-          "url": "https://open.spotify.com/artist/02Tau9NwwC9Ipv4ckCdS3m"
-        }
-      ],
-      "duration_ms": 165692,
-      "name": "17",
-      "url": "https://open.spotify.com/track/1H3ognNITW8bmuYl2BEdf1"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "PORNOGRAFIA AUDITIVA",
         "url": "https://open.spotify.com/album/0nRwEFPONzItt3VjqLzq2Q"
       },
@@ -791,6 +767,30 @@
       "duration_ms": 210000,
       "name": "Putinho piru rodado",
       "url": "https://open.spotify.com/track/1jBBiD8yyKuWggjR4H2t2z"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "17",
+        "url": "https://open.spotify.com/album/1NwCnD52aKO3isV3Zgqnqn"
+      },
+      "artists": [
+        {
+          "name": "Miss Monique",
+          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
+        },
+        {
+          "name": "Henri Bergmann",
+          "url": "https://open.spotify.com/artist/1FiAkaEAyepvi57FmYvJqo"
+        },
+        {
+          "name": "Mario Eighta",
+          "url": "https://open.spotify.com/artist/02Tau9NwwC9Ipv4ckCdS3m"
+        }
+      ],
+      "duration_ms": 165692,
+      "name": "17",
+      "url": "https://open.spotify.com/track/1H3ognNITW8bmuYl2BEdf1"
     },
     {
       "added_at": "2026-12-02 12:15:35",

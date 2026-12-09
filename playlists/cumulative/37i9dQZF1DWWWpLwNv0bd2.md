@@ -4,7 +4,7 @@
 
 > Check out the Latest Romance Tracks.<br/>Cover : Meesaya Murukku 2
 
-446 songs - 1 day 4 hr 38 min
+447 songs - 1 day 4 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -134,6 +134,7 @@
 | [Imaikkariye \(From "Selfie"\)](https://open.spotify.com/track/2IFfZMYB9QxEgPOkYE429O) | [G\. V\. Prakash](https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ), [Manasvini Gopal](https://open.spotify.com/artist/1BrCEQF7TR8lWb933yxYTO) | [Imaikkariye \(From "Selfie"\)](https://open.spotify.com/album/73jBNscobCp7Yh36kHAKt7) | 3:29 | 2022-03-08 | 2022-11-15 |
 | [INDRA \- From "Once More"](https://open.spotify.com/track/1C2WwxYjx6kEXzebEDHQFd) | [Hesham Abdul Wahab](https://open.spotify.com/artist/50iBEPSw6kQ8GQkumXz7XZ), [Hanan Shaah](https://open.spotify.com/artist/5WGX9SJLY7TCqRUJcfcaYi), [Vignesh Srikanth](https://open.spotify.com/artist/4tJEEeKyEuYWQLzBz0a8p1), [Arun Alat](https://open.spotify.com/artist/5OlyzvlgJPRnzj4nZSgSwW) | [INDRA \(From "Once More"\)](https://open.spotify.com/album/1QZjISTToAH8wUvnCNBGNj) | 3:24 | 2026-04-06 | 2026-10-02 |
 | [Ira Iragaaga \- From "Makkal Kaavalan"](https://open.spotify.com/track/1apFKzBSzXSsmKeiMHiJPs) | [Nivas K Prasanna](https://open.spotify.com/artist/3RN1T82XXhayseL1rCdJnp), [Jothi Kanna](https://open.spotify.com/artist/1An7pBLjbIdLPtck0dxSbv) | [Ira Iragaaga \(From "Makkal Kaavalan"\)](https://open.spotify.com/album/0PsGQeK3JEE0nYtFTJgirf) | 4:28 | 2026-12-02 |  |
+| [Iruvar](https://open.spotify.com/track/3IfmsH0pAUMY7osVhuppph) | [Nivas K Prasanna](https://open.spotify.com/artist/3RN1T82XXhayseL1rCdJnp), [Sooraj Santhosh](https://open.spotify.com/artist/66PGnr0hE7ZIcWir6IwitB), [Aditi Shankar](https://open.spotify.com/artist/5xLJfbHjlXr4OYawjoGhE8), [Vijay Sethupathi](https://open.spotify.com/artist/31lzE0FfEcg2oIMD8FlICU) | [Iruvar](https://open.spotify.com/album/6F9aPNgLPSbg9S6iKIDdAc) | 4:05 | 2026-12-09 |  |
 | [Jessica](https://open.spotify.com/track/1BQGKaUYFQzD0Dsy0FfoeD) | [Thaman S](https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN) | [Prince \(Tamil\)](https://open.spotify.com/album/2h2DzwCFBXkd121doiTZEp) | 4:19 | 2022-09-24 | 2024-01-05 |
 | [Jigidi Killaadi \(From "Pattas"\)](https://open.spotify.com/track/0OgazYID6CUlSeiAoeuf5B) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Vivek \- Mervin](https://open.spotify.com/artist/4hBCDHUWTljP6BDl5AekgW) | [Jigidi Killaadi \(From "Pattas"\)](https://open.spotify.com/album/5hoVfWGxDJhhqJHdooUJkh) | 3:38 | 2021-11-29 | 2022-07-15 |
 | [Jillelama \(From "Kiss"\)](https://open.spotify.com/track/3RlgP4udYY9ytZmvlaKdXI) | [Jen Martin](https://open.spotify.com/artist/1jnYex347Mx1pD9r6JtNhO), [Adithya RK](https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm), [Priya Mali](https://open.spotify.com/artist/5PMrnGmlpH0l7Uc9DnnatM), [Vishnu Edavan](https://open.spotify.com/artist/0EESJaBQY5fiBeQOGvDi3T) | [Jillelama \(From "Kiss"\)](https://open.spotify.com/album/0xrDjGy9Y52pAhD6jFeW2G) | 3:32 | 2025-06-11 | 2026-03-04 |

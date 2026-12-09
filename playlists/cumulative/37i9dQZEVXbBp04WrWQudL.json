@@ -144,7 +144,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 184960,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/2N9Ph3q44rrDoGzG0fWVxL"
@@ -440,7 +440,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 155326,
       "name": "Aproveita Que Eu T\u00f4 Brigado - Ao Vivo",
       "url": "https://open.spotify.com/track/2gL72mqdPomBDn2t5ojn47"
@@ -792,7 +792,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 293876,
       "name": "Beauty And A Beat",
       "url": "https://open.spotify.com/track/3UaxFZPbvtVPWt9HvVemtl"
@@ -1364,7 +1364,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 253219,
       "name": "Circles - F-1Trillion Album Livestream",
       "url": "https://open.spotify.com/track/03PSDRVwlj5GK5VvWOeQR2"
@@ -1624,7 +1624,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 219200,
       "name": "Cuando El Agua Hirviendo - En Vivo desde Colombia",
       "url": "https://open.spotify.com/track/7vqgovQZfgD6po0vU2uwCv"
@@ -2068,7 +2068,7 @@
       ],
       "date_added": "2026-09-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 220485,
       "name": "El Hombre Que Yo Amo | Noches de Latinaje",
       "url": "https://open.spotify.com/track/6cBR9nuVWBMVqRsZOpmu5R"
@@ -2920,7 +2920,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 272042,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/0fhdfe0xWlLe8z3eHtA8se"
@@ -3566,7 +3566,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 199540,
       "name": "ICONIC BY MISTAKE",
       "url": "https://open.spotify.com/track/74N8QkVmJgLKXMqHS27I3T"
@@ -3816,7 +3816,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 125166,
       "name": "Jingle Bells",
       "url": "https://open.spotify.com/track/5hntWYz2N1PBDjO9mdKvyS"
@@ -4012,7 +4012,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 250917,
       "name": "LA CANCI\u00d3N",
       "url": "https://open.spotify.com/track/4Wzigfp5nbzUHSnSZm5nS8"
@@ -4297,6 +4297,28 @@
     },
     {
       "album": {
+        "name": "Love is Blind (Feat. Jung Kook of BTS)",
+        "url": "https://open.spotify.com/album/3vgW7fdENC0Xz58j4GBBQ6"
+      },
+      "artists": [
+        {
+          "name": "CODE KUNST",
+          "url": "https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ"
+        },
+        {
+          "name": "Jung Kook",
+          "url": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213076,
+      "name": "Love is Blind (Feat. Jung Kook of BTS)",
+      "url": "https://open.spotify.com/track/3jBmeAZawZikGiVVLgexLx"
+    },
+    {
+      "album": {
         "name": "Love Me Not",
         "url": "https://open.spotify.com/album/0boGFBgwtDpr1Tj64TyDlj"
       },
@@ -4494,7 +4516,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 201850,
       "name": "Man I Need",
       "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
@@ -4584,7 +4606,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 212309,
       "name": "Me Reh\u00faso",
       "url": "https://open.spotify.com/track/3ixd3roAc4Zlxejevskffz"
@@ -4646,7 +4668,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 210751,
       "name": "Merry Christmas",
       "url": "https://open.spotify.com/track/5bJ51ARfjbSp8AI7RcDdHZ"
@@ -4664,7 +4686,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 277290,
       "name": "Merry Christmas Everyone (Snow is Falling)",
       "url": "https://open.spotify.com/track/3ktEWtza0c3phCO0hGZ9j1"
@@ -4966,7 +4988,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 222485,
       "name": "NEON",
       "url": "https://open.spotify.com/track/7jxvTuayRsXvlmh2U0L7yf"
@@ -5122,7 +5144,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 201950,
       "name": "NORMAL",
       "url": "https://open.spotify.com/track/11RWNnTwBIdmqaJsKzFUqJ"
@@ -5140,7 +5162,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 191305,
       "name": "NORMAL (Live at Pier 17) | Presented by Spotify",
       "url": "https://open.spotify.com/track/15rwL0jnoGk8n2kmYY8DP0"
@@ -5184,6 +5206,24 @@
       "duration_ms": 224260,
       "name": "NUEVAYoL",
       "url": "https://open.spotify.com/track/7Mb5XensmTLF74M08covkU"
+    },
+    {
+      "album": {
+        "name": "O Que Eu Fa\u00e7o Amanh\u00e3 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1rD0Zcu5AVgMDDtuhl8Kjv"
+      },
+      "artists": [
+        {
+          "name": "Ferrugem",
+          "url": "https://open.spotify.com/artist/5ZfBThYiIIhL7jHMG8gDB2"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 307754,
+      "name": "O Que Eu Fa\u00e7o Amanh\u00e3 - Ao Vivo",
+      "url": "https://open.spotify.com/track/5f6EQ27pQYShhTOEG8xQk8"
     },
     {
       "album": {
@@ -5698,7 +5738,7 @@
       ],
       "date_added": "2026-09-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 149418,
       "name": "Postinho de Gasolina",
       "url": "https://open.spotify.com/track/6UZq14fcGEzuMvnryb02He"
@@ -6722,7 +6762,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 296608,
       "name": "Step Into Christmas",
       "url": "https://open.spotify.com/track/1l6QXpzHbu7UOtUJM6R3RQ"
@@ -6820,7 +6860,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 220228,
       "name": "stupid song - acoustic",
       "url": "https://open.spotify.com/track/6Frk5ICLnAsTMhQIGS3rJZ"
@@ -7470,7 +7510,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 195520,
       "name": "TU SANCHO",
       "url": "https://open.spotify.com/track/2ODIsJE5Brg2BN3kMH7GQh"
@@ -7826,7 +7866,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 203425,
       "name": "White Christmas",
       "url": "https://open.spotify.com/track/4jSfDkPa0XS9aOyfJRWYYE"

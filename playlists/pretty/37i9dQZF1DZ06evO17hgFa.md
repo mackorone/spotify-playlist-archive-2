@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17hgFa.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 151,684 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 151,702 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17hgFa.md) - [plain]
 | 49 | [There Is No Greater Love](https://open.spotify.com/track/2fSlY7Sv6ZKcTOkp1ki9xL) | [Billie Holiday](https://open.spotify.com/artist/1YzCsTRb22dQkh9lghPIrp) | [Lover Man](https://open.spotify.com/album/7tsBTgXE5wZggdmh5qBhZH) | 2:59 |
 | 50 | [Speak Low \- Bent Remix](https://open.spotify.com/track/7ujUko3QK8m1UFnexVmRbc) | [Ogden Nash](https://open.spotify.com/artist/3PqJgc8sLclLqk5vdanQKM), [Kurt Weill](https://open.spotify.com/artist/69a1b61a56mJlx8iAUMBsY), [Billie Holiday](https://open.spotify.com/artist/1YzCsTRb22dQkh9lghPIrp), [Bent](https://open.spotify.com/artist/59xljcfdN2Z9VX2U5RFKEa), [Simon Mills](https://open.spotify.com/artist/5XRbLABLIWCBjIw8B7Ia7p) | [Verve Remixed 3](https://open.spotify.com/album/36OJA0CFoB1DTYYojj3EEi) | 4:21 |
 
-Snapshot ID: `axSlgAAAAAAkWpoVcWBbZE4n5CIfOlH+`
+Snapshot ID: `axX3AAAAAAAbfi+wIuV3saKG/3e4Zg7E`

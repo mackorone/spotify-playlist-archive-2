@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-07-23",
-  "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: \u82b1\u51b7\u3048\u3002",
+  "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: Paledusk",
   "name": "Loud Rock Japan",
   "tracks": [
     {
@@ -5390,7 +5390,7 @@
       ],
       "date_added": "2024-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 221333,
       "name": "PALEHELL",
       "url": "https://open.spotify.com/track/2uiYaLjZv8nRFzL0utxSBd"
@@ -6280,6 +6280,32 @@
       "duration_ms": 271409,
       "name": "Sapient Creature",
       "url": "https://open.spotify.com/track/0EpvrHIm3434StMFhzrfmh"
+    },
+    {
+      "album": {
+        "name": "SATISFIED?? (feat. Awich & Aske)",
+        "url": "https://open.spotify.com/album/0bMWCdYBWWjjmb8G5sipYU"
+      },
+      "artists": [
+        {
+          "name": "Paledusk",
+          "url": "https://open.spotify.com/artist/2GWuBfYdmPB91krBNQavHa"
+        },
+        {
+          "name": "Awich",
+          "url": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
+        },
+        {
+          "name": "Shimizu Eisuke",
+          "url": "https://open.spotify.com/artist/2E1EqsTx4PIY1eezC953Bd"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235739,
+      "name": "SATISFIED?? - feat. Awich & Aske",
+      "url": "https://open.spotify.com/track/3f8RjT0uYIvpm1QWkIOohi"
     },
     {
       "album": {
@@ -7780,7 +7806,7 @@
       ],
       "date_added": "2023-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 271265,
       "name": "UNDER THE TREE - Full Length Ver.",
       "url": "https://open.spotify.com/track/5YcUxwigZPVTeBAMXWHaYq"
@@ -8436,7 +8462,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 158571,
       "name": "\u3071\u308a\u3089",
       "url": "https://open.spotify.com/track/1Mgt3r8PBvzczrWVMqimVd"
@@ -8933,6 +8959,24 @@
     },
     {
       "album": {
+        "name": "\u30c7\u30a3\u30b9\u30c8\u30e9\u30af\u30b7\u30e7\u30f3",
+        "url": "https://open.spotify.com/album/1nRJrF50ZHhdfVxJ483vIs"
+      },
+      "artists": [
+        {
+          "name": "ROTTENGRAFFTY",
+          "url": "https://open.spotify.com/artist/5VLauD4FsZKQzCZEuJsxSj"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198239,
+      "name": "\u30c7\u30a3\u30b9\u30c8\u30e9\u30af\u30b7\u30e7\u30f3",
+      "url": "https://open.spotify.com/track/6fKXzkrDKkq4svExPnEIHE"
+    },
+    {
+      "album": {
         "name": "HOT TOPIC",
         "url": "https://open.spotify.com/album/0na2ZiUhanhv3TE0JfHInv"
       },
@@ -9198,6 +9242,24 @@
       "duration_ms": 161747,
       "name": "\u30e6\u30ca\u30a4\u30c6\u30c3\u30c9\u30d1\u30f3\u30b1\u30fc\u30ad",
       "url": "https://open.spotify.com/track/35wXqoRa5J448Mi4EcRzWM"
+    },
+    {
+      "album": {
+        "name": "\u9053\u5510\u8349",
+        "url": "https://open.spotify.com/album/73DLXW68e9cK2Pr763bbUJ"
+      },
+      "artists": [
+        {
+          "name": "NEMOPHILA",
+          "url": "https://open.spotify.com/artist/1ijXMkMWUj8mJrW2SnIvpp"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224686,
+      "name": "\u30ea\u30d5\u30ec\u30af\u30b7\u30e7\u30f3",
+      "url": "https://open.spotify.com/track/4FIeJuS1xBf50aeidA1xXh"
     },
     {
       "album": {

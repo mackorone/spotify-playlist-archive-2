@@ -24193,6 +24193,24 @@
     },
     {
       "album": {
+        "name": "\u74e6\u5408",
+        "url": "https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8"
+      },
+      "artists": [
+        {
+          "name": "No Party For Cao Dong",
+          "url": "https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245946,
+      "name": "\u82e6\u96e3\u7cbe\u7b97\u5e2b",
+      "url": "https://open.spotify.com/track/6eGUJXdHOrlprCeqohtlW3"
+    },
+    {
+      "album": {
         "name": "Binding Chimes",
         "url": "https://open.spotify.com/album/3rjIK9QiXzYSGVIn5aNCvj"
       },

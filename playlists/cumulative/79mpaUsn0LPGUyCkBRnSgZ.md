@@ -4,7 +4,7 @@
 
 > albums i plan to listen to eventually
 
-1,296 songs - 3 day 11 hr 42 min
+1,297 songs - 3 day 11 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1302,6 +1302,7 @@
 | [正しい街](https://open.spotify.com/track/6HV4pHx1HpJxV8tYf5Fp4q) | [Sheena Ringo](https://open.spotify.com/artist/2XjqKvB2Xz9IdyjWPIHaXi) | [無罪モラトリアム](https://open.spotify.com/album/2GPMPtwaSjGKvQ5zZui7s2) | 3:52 | 2024-07-02 |  |
 | [睡蓮](https://open.spotify.com/track/6cX1oU47IhYnHhraczdskK) | [Yasuaki Shimizu](https://open.spotify.com/artist/0Q14t6kRnPv4av49Rz5o6e) | [案山子](https://open.spotify.com/album/7LfndVfgDfB9e7BwHPDuOT) | 4:34 | 2026-09-16 |  |
 | [给抱着盒子的姑娘](https://open.spotify.com/track/5kpqZy4npLRTd8AEjkV6YH) | [宋冬野](https://open.spotify.com/artist/5aJFmaCc09jEz9ghzppUxo) | [安和桥北](https://open.spotify.com/album/4MTEs0gR5jeInhPAu5aZkD) | 2:05 | 2025-10-31 |  |
+| [苦難精算師](https://open.spotify.com/track/6eGUJXdHOrlprCeqohtlW3) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 4:05 | 2026-12-08 |  |
 | [비](https://open.spotify.com/track/05i2MmHty5EdrZUwylGvw4) | [Herhums](https://open.spotify.com/artist/429xoA1jiH70HKoNMvi2iv) | [Binding Chimes](https://open.spotify.com/album/3rjIK9QiXzYSGVIn5aNCvj) | 2:43 | 2026-01-14 | 2026-09-11 |
 | [산 san](https://open.spotify.com/track/2EzCnAwsNSDRg0pbxth8Ve) | [khc](https://open.spotify.com/artist/6va4OhhPs4U1cXkqfZ44LR) | [아침놀 achimnol](https://open.spotify.com/album/5NBRIEH2i8U6IQx0KiTyVF) | 2:07 | 2026-01-14 |  |
 

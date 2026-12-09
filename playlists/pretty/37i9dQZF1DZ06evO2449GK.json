@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAADTrSgSbu4oP7bfDbTSkjmg",
+  "snapshot_id": "axX3AAAAAAAmZeLMZa7QHoECNGDFGxwL",
   "tracks": [
     {
       "added_at": null,
@@ -655,22 +655,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 131707,
-      "name": "Eleg\u00eda",
-      "url": "https://open.spotify.com/track/6UgrEMxR5jnjGt62FzjMxB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Horizonte",
         "url": "https://open.spotify.com/album/5JZJDct3WLX67mhEfJOJiZ"
       },
@@ -723,6 +707,22 @@
       "duration_ms": 231505,
       "name": "Mi Religi\u00f3n",
       "url": "https://open.spotify.com/track/3idFvZM9VyiIkjSOjfuGkJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 131707,
+      "name": "Eleg\u00eda",
+      "url": "https://open.spotify.com/track/6UgrEMxR5jnjGt62FzjMxB"
     },
     {
       "added_at": null,

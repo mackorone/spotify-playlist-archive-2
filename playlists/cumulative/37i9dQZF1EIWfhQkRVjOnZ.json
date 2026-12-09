@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-04-23",
-  "description": "<a href=spotify:playlist:37i9dQZF1EIY9lpvgbLYDO>Inhale Exhale</a>, <a href=spotify:playlist:37i9dQZF1EIXgervdrMvYK>Oh, Sleeper</a> and <a href=spotify:playlist:37i9dQZF1EIVcLurUJRrPU>This Or The Apocalypse</a>",
+  "description": "<a href=spotify:playlist:37i9dQZF1EIY9lpvgbLYDO>Inhale Exhale</a>, <a href=spotify:playlist:37i9dQZF1EIXgervdrMvYK>Oh, Sleeper</a> and <a href=spotify:playlist:37i9dQZF1EIUIEDIU11pe6>Forevermore</a>",
   "name": "Destroy The Runner Mix",
   "tracks": [
     {
@@ -322,7 +322,7 @@
       ],
       "date_added": "2024-05-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 210893,
       "name": "A Threnody For Modern Romance",
       "url": "https://open.spotify.com/track/40hir97i5PBSkB3rURdnLl"
@@ -394,7 +394,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 202570,
       "name": "All My Friends Are Wild",
       "url": "https://open.spotify.com/track/4mjlddgdXsCpZLZQH6p9Wb"
@@ -1046,7 +1046,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 232040,
       "name": "Charmer",
       "url": "https://open.spotify.com/track/1KpMxnMMaWkyFnx0V5PoTA"
@@ -1208,7 +1208,7 @@
       ],
       "date_added": "2025-02-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 217000,
       "name": "Compromised",
       "url": "https://open.spotify.com/track/62bn0wrhmzWQzsBLQNGlwp"
@@ -1262,7 +1262,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 253920,
       "name": "Connected",
       "url": "https://open.spotify.com/track/3vkkXFwSQjjVoHeBTcX4ba"
@@ -2684,7 +2684,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 265053,
       "name": "I'm Only Laughing On The Outside",
       "url": "https://open.spotify.com/track/7mNsu6R8pbqN3izTMRrXKR"
@@ -2760,6 +2760,24 @@
       "duration_ms": 222346,
       "name": "Indictment",
       "url": "https://open.spotify.com/track/3KBYHSo6IPP3WNMadvouX7"
+    },
+    {
+      "album": {
+        "name": "Sojourner",
+        "url": "https://open.spotify.com/album/2pxdgQ4ir7OTeawJIbxmcu"
+      },
+      "artists": [
+        {
+          "name": "Forevermore",
+          "url": "https://open.spotify.com/artist/1VIF9LpXxJCjFUVoc9LMPB"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276568,
+      "name": "Inquisitor",
+      "url": "https://open.spotify.com/track/6iuTr12spPOuBTJlKKZMoh"
     },
     {
       "album": {
@@ -2846,7 +2864,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 199200,
       "name": "It's Always Darkest Before The Dawn",
       "url": "https://open.spotify.com/track/73zneYI9DlEbvcHvHbct4p"
@@ -2954,7 +2972,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-20",
+      "date_removed": null,
       "duration_ms": 268106,
       "name": "Lamnidae",
       "url": "https://open.spotify.com/track/29eeXRFIJ9xPtFTGvVkU97"
@@ -3116,7 +3134,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 273813,
       "name": "Making Waves",
       "url": "https://open.spotify.com/track/5wVnuvqO9WnyssSsGUcLSx"
@@ -3422,7 +3440,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 238626,
       "name": "My Forfeit",
       "url": "https://open.spotify.com/track/4YVf1b8oAJEd632OzUvSZc"
@@ -3552,7 +3570,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 318760,
       "name": "Not Fallen",
       "url": "https://open.spotify.com/track/12DRrEp8ilq6E1MqeteGo7"
@@ -4258,7 +4276,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-27",
+      "date_removed": null,
       "duration_ms": 230800,
       "name": "Revelations",
       "url": "https://open.spotify.com/track/3Oi4BztRkiy6JoERyO4rH3"
@@ -4402,7 +4420,7 @@
       ],
       "date_added": "2026-10-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 260063,
       "name": "Salty Grave",
       "url": "https://open.spotify.com/track/4Lq9mauZAuMsdN29Mp7k39"
@@ -4730,7 +4748,7 @@
       ],
       "date_added": "2024-05-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 205426,
       "name": "Son Of The Morning",
       "url": "https://open.spotify.com/track/5ZsMbyYP6xOX3tmG10GlT7"
@@ -5036,7 +5054,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 258438,
       "name": "Terra Firma",
       "url": "https://open.spotify.com/track/1SJrdMKXJRox857FLrJbnf"
@@ -5090,7 +5108,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 262001,
       "name": "The Awakening",
       "url": "https://open.spotify.com/track/5u8kYO44UpooGgnraWOSBq"
@@ -5288,7 +5306,7 @@
       ],
       "date_added": "2024-05-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 185200,
       "name": "The Finisher",
       "url": "https://open.spotify.com/track/2IrBOsPFanKlio8U55XUxc"
@@ -5306,7 +5324,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 244493,
       "name": "The First Words",
       "url": "https://open.spotify.com/track/6V8wuGpVJmzzyxHveZcvM0"
@@ -5576,7 +5594,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 183120,
       "name": "The Path to Certainty",
       "url": "https://open.spotify.com/track/2ukDcnjwNr2ssWoSiztowg"
@@ -6588,7 +6606,7 @@
       ],
       "date_added": "2025-02-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-21",
+      "date_removed": null,
       "duration_ms": 234637,
       "name": "With The Wind At Your Back",
       "url": "https://open.spotify.com/track/3lYS0wEWiL3eEDKJP4yArr"
@@ -6880,6 +6898,24 @@
       "duration_ms": 184640,
       "name": "Young And Aspiring",
       "url": "https://open.spotify.com/track/5AcWLXw3J6XVC9Ba6SNB0u"
+    },
+    {
+      "album": {
+        "name": "Your World On Fire",
+        "url": "https://open.spotify.com/album/2OBKVPnGRmfflZvCpApyLV"
+      },
+      "artists": [
+        {
+          "name": "In Fear And Faith",
+          "url": "https://open.spotify.com/artist/19HgKsSbdKYlYmitK3Y8uP"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223626,
+      "name": "Your World On Fire",
+      "url": "https://open.spotify.com/track/6DngxnFKLLXMJ7EhnGPxmO"
     },
     {
       "album": {

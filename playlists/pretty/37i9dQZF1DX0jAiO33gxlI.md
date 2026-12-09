@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jAiO33gxlI.md) - [plain]
 
 > Os lançamentos e melhores sons do rap nacional\. Foto: Emicida, Majis, AJULLIACOSTA
 
-[Spotify](https://open.spotify.com/user/spotify) - 225,996 likes - 75 songs - 3 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 225,965 likes - 75 songs - 3 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [A Cor Púrpura](https://open.spotify.com/track/4jJcQY9DI8jACWpYX7048F) | [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K), [Nave](https://open.spotify.com/artist/2Xpiwporhsl8LXdC96Xs8J), [Majis](https://open.spotify.com/artist/3lnLNnaT6xGvLdXcy1QjeX), [AJULLIACOSTA](https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd), [Thiago Jamelão](https://open.spotify.com/artist/7zHj1zkd6BDHQhMwWXLxQj) | [A Cor Púrpura](https://open.spotify.com/album/6IEy6NVwUZWxxL0TYsYdWQ) | 4:36 |
+| 1 | [A cor púrpura](https://open.spotify.com/track/4jJcQY9DI8jACWpYX7048F) | [Emicida](https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K), [Nave](https://open.spotify.com/artist/2Xpiwporhsl8LXdC96Xs8J), [Majis](https://open.spotify.com/artist/3lnLNnaT6xGvLdXcy1QjeX), [AJULLIACOSTA](https://open.spotify.com/artist/0eHkGhhUyp3LZdtZjaA8gd), [Thiago Jamelão](https://open.spotify.com/artist/7zHj1zkd6BDHQhMwWXLxQj) | [A cor púrpura](https://open.spotify.com/album/6IEy6NVwUZWxxL0TYsYdWQ) | 4:36 |
 | 2 | [LOTE 01 \| Mal Educado](https://open.spotify.com/track/0zmqIZCTn6iQ4omaST9Z5q) | [Nego Max](https://open.spotify.com/artist/4vhqJq13FVSNiYEyXqt2g8), [Magrão AllFavela](https://open.spotify.com/artist/1TBurupOpaxZ5iA4uMXEo1), [Tulinho](https://open.spotify.com/artist/4YECqT6rp19cjeH8XNvf4C), [Denielz Beats](https://open.spotify.com/artist/5qZzjADaukO5c8BNR2FzaV) | [LOTE 01 \| Mal Educado](https://open.spotify.com/album/3ZyICHt85JK5bYLAzQTSCy) | 3:33 |
 | 3 | [PENSA EM TUDO](https://open.spotify.com/track/40NEty1lNbPkvFs05FK0Kz) | [Ryuchi](https://open.spotify.com/artist/1hRr8Cy8VOjr7qdw1Z52OU), [Franco, The Sir!](https://open.spotify.com/artist/2dSdEXb846NGEN95MkLTYU), [Jovem Dney](https://open.spotify.com/artist/0K4Txl0UbC4yuGfhtLvbIl), [obelga](https://open.spotify.com/artist/7c2d5QsHx9ewauUwp0nL3P) | [TORII E HUTUKARA](https://open.spotify.com/album/1JuDssMKqT8rmX82ElPFdb) | 2:37 |
 | 4 | [A ONDE O SOL APRENDE A VOLTAR](https://open.spotify.com/track/1kpNsu4jj55diq0WokCjWw) | [Coruja](https://open.spotify.com/artist/6mw0OyFqwxCOmz1v3W3htO), [Jota.pê](https://open.spotify.com/artist/17MzHbvKuzJje12SxWY9wN), [Tropkillaz](https://open.spotify.com/artist/5bzWtCkjIAMgN93gLt56SO) | [O'QUE NÃO DIGO, TAMBÉM É MEU](https://open.spotify.com/album/6PyARVXYyvgnq70GSMihQY) | 4:03 |

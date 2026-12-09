@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-20",
-  "description": "Enjoy the freshest K-Pop new releases (Cover: TAEYEON) (\uad6d\ub0b4 \ucd5c\uc2e0\uace1\uc744 \ud50c\ub808\uc774\ub9ac\uc2a4\ud2b8\ub85c \ub9cc\ub098\ubcf4\uc138\uc694!)",
+  "description": "Enjoy the freshest K-Pop new releases (Cover: JIHYO) (\uad6d\ub0b4 \ucd5c\uc2e0\uace1\uc744 \ud50c\ub808\uc774\ub9ac\uc2a4\ud2b8\ub85c \ub9cc\ub098\ubcf4\uc138\uc694!)",
   "name": "All New K-Pop (\uad6d\ub0b4 \ucd5c\uc2e0 \uac00\uc694)",
   "tracks": [
     {
@@ -29581,6 +29581,32 @@
     },
     {
       "album": {
+        "name": "BEST WORST",
+        "url": "https://open.spotify.com/album/1epdQxlFy5AxWkXfFHa75H"
+      },
+      "artists": [
+        {
+          "name": "Bryan Chase",
+          "url": "https://open.spotify.com/artist/0qOcjTObT75YJLbDBfSgXw"
+        },
+        {
+          "name": "Jay Park",
+          "url": "https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI"
+        },
+        {
+          "name": "DIMO REX",
+          "url": "https://open.spotify.com/artist/0GAYGBzZBTtYKkHIZs9ADH"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187589,
+      "name": "BEST WORST",
+      "url": "https://open.spotify.com/track/0jrB3dZCk39FPskJH2nzmY"
+    },
+    {
+      "album": {
         "name": "Best You Ever Had",
         "url": "https://open.spotify.com/album/6bNk5qf28n52AJTmizxLiZ"
       },
@@ -30422,6 +30448,24 @@
       "duration_ms": 275026,
       "name": "Between the Two of Us",
       "url": "https://open.spotify.com/track/4cKv1LA9YtToDAwK4IERqM"
+    },
+    {
+      "album": {
+        "name": "between us",
+        "url": "https://open.spotify.com/album/5rKkzxYhuHuzpBz6uv81ol"
+      },
+      "artists": [
+        {
+          "name": "BYUL",
+          "url": "https://open.spotify.com/artist/2uoSZGvqrwdjVgn9fOUjQp"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251000,
+      "name": "between us",
+      "url": "https://open.spotify.com/track/2W8Z1WeDkN8lJF9kE4Z7ZC"
     },
     {
       "album": {
@@ -47500,6 +47544,24 @@
       "duration_ms": 240711,
       "name": "Childhood",
       "url": "https://open.spotify.com/track/22i2Fcx5T3IKFVhdeoRfo8"
+    },
+    {
+      "album": {
+        "name": "Childhood",
+        "url": "https://open.spotify.com/album/3zvTgbQ1gQkaKSvTEYvzmB"
+      },
+      "artists": [
+        {
+          "name": "Kim Yeonji",
+          "url": "https://open.spotify.com/artist/220c8fiYAk89nqAgw4x4z4"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249693,
+      "name": "Childhood",
+      "url": "https://open.spotify.com/track/75fTpExEx9ZZqhetHGhbLx"
     },
     {
       "album": {
@@ -134235,6 +134297,24 @@
     },
     {
       "album": {
+        "name": "Uncharted",
+        "url": "https://open.spotify.com/album/2bqkmUVG5bRm6DTejnVhAs"
+      },
+      "artists": [
+        {
+          "name": "1VERSE",
+          "url": "https://open.spotify.com/artist/4F9V7425qp8GwTYw3Nq1xS"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173694,
+      "name": "IN N OUT",
+      "url": "https://open.spotify.com/track/6quclpykA566NPEToivc9A"
+    },
+    {
+      "album": {
         "name": "In other season",
         "url": "https://open.spotify.com/album/6RbTynTTbEM5XBO0AKrFl8"
       },
@@ -192859,6 +192939,24 @@
     },
     {
       "album": {
+        "name": "Not fine",
+        "url": "https://open.spotify.com/album/2HyxJFRR174aBhLkgl7MZo"
+      },
+      "artists": [
+        {
+          "name": "Meenoi",
+          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "Not fine",
+      "url": "https://open.spotify.com/track/3EPlLdJPG9NzLGitbFMfz8"
+    },
+    {
+      "album": {
         "name": "Not Goodbye",
         "url": "https://open.spotify.com/album/316of9jvp3q90Fn1t7whAU"
       },
@@ -225824,6 +225922,24 @@
       "duration_ms": 243746,
       "name": "RUN (Up to you)",
       "url": "https://open.spotify.com/track/5gh8vWP0URSCDvwLtTcoAr"
+    },
+    {
+      "album": {
+        "name": "Run Again",
+        "url": "https://open.spotify.com/album/4yFhiE20mU4jjiW9ZsV3KC"
+      },
+      "artists": [
+        {
+          "name": "Ailee Band",
+          "url": "https://open.spotify.com/artist/6ttxeUABX4MKjkuFEKF8vg"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215000,
+      "name": "Run Again",
+      "url": "https://open.spotify.com/track/1CwXg0PPBUM9yoRu2kyQIy"
     },
     {
       "album": {

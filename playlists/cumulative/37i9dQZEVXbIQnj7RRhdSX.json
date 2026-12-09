@@ -16754,7 +16754,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 68760,
       "name": "Deck The Hall - Remastered 1999",
       "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf"
@@ -26346,7 +26346,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 268956,
       "name": "Hallelujah",
       "url": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx"
@@ -26496,7 +26496,7 @@
       ],
       "date_added": "2021-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 214333,
       "name": "Happy Xmas (War Is Over) - Remastered 2010",
       "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b"
@@ -32956,7 +32956,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 257713,
       "name": "LA GRACIOSA",
       "url": "https://open.spotify.com/track/0TJYJrUDKQ1btt4g0Xwklw"
@@ -38590,6 +38590,24 @@
       "duration_ms": 148831,
       "name": "Me & My B",
       "url": "https://open.spotify.com/track/68vom3bFBcSzohVB8AjexB"
+    },
+    {
+      "album": {
+        "name": "ME LO MERITO",
+        "url": "https://open.spotify.com/album/2Y1WeU37VLuOKwKnaMAKAA"
+      },
+      "artists": [
+        {
+          "name": "Don Pero",
+          "url": "https://open.spotify.com/artist/2KLafS2cc489GVGuYm5aE2"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150784,
+      "name": "ME LO MERITO",
+      "url": "https://open.spotify.com/track/4p8U0Nls3dmfb25GuXKuTB"
     },
     {
       "album": {
@@ -45818,7 +45836,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 193660,
       "name": "Ogni volta che sei qui",
       "url": "https://open.spotify.com/track/3QbXXz5oHwE8MYPhAQ2uy9"

@@ -2,7 +2,7 @@
 
 ### [K\-Pop ON! \(온\)](https://open.spotify.com/playlist/37i9dQZF1DX9tPFwDMOaN1)
 
-> The new & hottest K\-Pop is here! \(Cover: TAEYEON\)
+> The new & hottest K\-Pop is here! \(Cover: CODE KUNST\)
 
 971 songs - 2 day 1 hr 57 min
 

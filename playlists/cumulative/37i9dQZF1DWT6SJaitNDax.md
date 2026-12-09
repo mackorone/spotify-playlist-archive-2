@@ -4,7 +4,7 @@
 
 > Afro sounds crossing borders\. Cover: Rema
 
-1,073 songs - 2 day 6 hr 52 min
+1,074 songs - 2 day 6 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -281,6 +281,7 @@
 | [Dull](https://open.spotify.com/track/46gfN72BxmLvACx6Pve4XU) | [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [Mr\. Money With The Vibe](https://open.spotify.com/album/0lzPMIAYhhUSD2BPT0VQWI) | 1:40 | 2023-01-26 | 2024-01-26 |
 | [Dumebi \(Matoma Remix\)](https://open.spotify.com/track/1iz8whv91h636omc6PbcWc) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS), [Matoma](https://open.spotify.com/artist/4YXycRbyyAE0wozTk7QMEq) | [Dumebi \(Matoma Remix\)](https://open.spotify.com/album/1fogI9ONj5GPpLd0UBvqBK) | 3:26 | 2021-09-10 | 2022-07-09 |
 | [Dumebi \(Remix\)](https://open.spotify.com/track/1GxRU2jUq6Xt5vwi1vrDyK) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS), [Becky G](https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3) | [Dumebi \(Remix\)](https://open.spotify.com/album/45diWaSnnKol5bg1iQruOc) | 3:07 | 2021-09-10 | 2022-04-21 |
+| [Dusk](https://open.spotify.com/track/1S4UHK0PYeBLG700VgN38E) | [Twelve XII](https://open.spotify.com/artist/5Xy5YahwMWeQneQEjYnzHi) | [Dusk](https://open.spotify.com/album/5sJdCHsUaYTzORP0rvvDex) | 2:53 | 2026-12-08 |  |
 | [DYNAMITE](https://open.spotify.com/track/1myE3bHoWoSO5hyr3MxdHJ) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [DYNAMITE](https://open.spotify.com/album/0mk0S1Ytt2fDJYvc4AdzAQ) | 2:57 | 2025-07-25 | 2025-12-06 |
 | [E Be Mad](https://open.spotify.com/track/2aochHcSqGYOJrHOQXVAYY) | [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [Something Else](https://open.spotify.com/album/45GIEj8DhZu8zUPTWokULu) | 2:54 | 2021-09-10 | 2022-07-29 |
 | [E CLEAR](https://open.spotify.com/track/23RZmdpN4Dp37ugeD3VIDb) | [CKay](https://open.spotify.com/artist/048LktY5zMnakWq7PTtFrz) | [BANGER BOY](https://open.spotify.com/album/6HgyYGUF6mv2UaEZWQb0VN) | 2:44 | 2026-07-17 | 2026-11-24 |

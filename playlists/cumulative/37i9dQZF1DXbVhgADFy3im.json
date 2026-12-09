@@ -165,6 +165,24 @@
     },
     {
       "album": {
+        "name": "Aeroplane (From \"Think Indie\")",
+        "url": "https://open.spotify.com/album/18ARlG5AApp10w0wKUgps5"
+      },
+      "artists": [
+        {
+          "name": "Paal Dabba",
+          "url": "https://open.spotify.com/artist/0cQJg3qKYiogK9Qj1H0Qpx"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168188,
+      "name": "Aeroplane - From \"Think Indie\"",
+      "url": "https://open.spotify.com/track/2iM6Pzrx6xBVZxz14zwXpZ"
+    },
+    {
+      "album": {
         "name": "Akhiyaan Gulaab (From \"Teri Baaton Mein Aisa Uljha Jiya\")",
         "url": "https://open.spotify.com/album/1VZDqgb1ALde0CFMIvEGNr"
       },
@@ -1786,7 +1804,7 @@
       ],
       "date_added": "2025-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 228982,
       "name": "Ilahi",
       "url": "https://open.spotify.com/track/5cgKosPPj5Cs9a2JQufUc1"
@@ -2869,6 +2887,28 @@
     },
     {
       "album": {
+        "name": "Nazar Lagi",
+        "url": "https://open.spotify.com/album/2iWpte3fx59HAv0YqTNV4q"
+      },
+      "artists": [
+        {
+          "name": "Goldie Sohel",
+          "url": "https://open.spotify.com/artist/5Y9YGMxRoQYfJFj4kJ9TVv"
+        },
+        {
+          "name": "Asees Kaur",
+          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207428,
+      "name": "Nazar Lagi",
+      "url": "https://open.spotify.com/track/3MC7xAf4DcyWYnYfU933rj"
+    },
+    {
+      "album": {
         "name": "Pathu Thala (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6y3yImd357ZGmMfb0mb1ts"
       },
@@ -3640,7 +3680,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 220733,
       "name": "Rasputin - Single Version",
       "url": "https://open.spotify.com/track/67hbP9PFQZrb4XZc3TzB0s"

@@ -4,7 +4,7 @@
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-489 songs - 1 day 4 hr 17 min
+490 songs - 1 day 4 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -468,6 +468,7 @@
 | [Voices](https://open.spotify.com/track/0rVgFvhC6Bn1BDFX6BjseZ) | [Disco Dreams](https://open.spotify.com/artist/5KRlBkGzQFsekajKbhN7WX) | [Mystic Daze](https://open.spotify.com/album/2PdHmqqIYXFH8tOJdGSJLF) | 3:45 | 2025-02-01 | 2026-06-12 |
 | [Voltage \- Remix](https://open.spotify.com/track/6tXWPOGIQpvNLaWDmBq6uf) | [BLOODSYNC](https://open.spotify.com/artist/1JWs4C5mewNsMPQEKpacJx), [Mutant Rebels](https://open.spotify.com/artist/66gPvtIROnMPimZ44r3uRZ) | [Voltage](https://open.spotify.com/album/7fK79PgDGNr0PW30unzEWc) | 3:28 | 2026-06-13 | 2026-10-08 |
 | [Vutomi Byitika](https://open.spotify.com/track/3jtxm1yrfr0emQRhX3Syxo) | [Ganda Ganda SA](https://open.spotify.com/artist/6vPwAxAmdz0kkaf5vcTEx0) | [Vutomi Byitika](https://open.spotify.com/album/48EMRkhdd6Fr5Y45CJUPgO) | 3:30 | 2026-12-06 |  |
+| [Waistline](https://open.spotify.com/track/4YNzQk4WE8oTBlTVRyJMvM) | [Maintain](https://open.spotify.com/artist/0wBijEyFM6irQkDCsO6WPi) | [Waistline](https://open.spotify.com/album/3S5uVGnVF4KaFfNJvmW1Xr) | 2:31 | 2026-12-08 |  |
 | [Wake Up](https://open.spotify.com/track/3Fssjt2iU3o9es02hHG7zU) | [Tim West](https://open.spotify.com/artist/3sFIhAnBDrkqKhA3gpzaiN) | [Wake Up](https://open.spotify.com/album/4zB2XulbZ8AF79LrbbUQ03) | 3:25 | 2025-01-26 | 2026-06-12 |
 | [WAKE UP, WAKE UP THIS IS REAL](https://open.spotify.com/track/5wpNGT7mQ1mSSs2HJdfbg5) | [PM not AM](https://open.spotify.com/artist/59FYG63fAJ258g4kNk3Ast) | [WAKE UP, WAKE UP THIS IS REAL](https://open.spotify.com/album/7FxLh6BDWM8sunWkhjE9H4) | 3:44 | 2026-08-29 |  |
 | [Waste My Time](https://open.spotify.com/track/0sSSch8UYVzAcbtwOELzAl) | [YogieYo](https://open.spotify.com/artist/0TRG00teI853lKg1tolH8R) | [Waste My Time](https://open.spotify.com/album/04cB9DqVEsWRiFwZDKDxzn) | 1:42 | 2025-01-26 | 2026-06-12 |

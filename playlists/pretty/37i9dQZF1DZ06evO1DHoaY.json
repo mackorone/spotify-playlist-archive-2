@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2072905,
+  "num_followers": 2072860,
   "original_name": "This Is Bob Marley & The Wailers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAADgSc1wbi0r0cGYARCco/jS",
+  "snapshot_id": "axX3AAAAAACssMpXOHxoeSewwRLKmbZz",
   "tracks": [
     {
       "added_at": null,
@@ -171,8 +171,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "One Love (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2VbmXDBkPj34TiyMNYaboj"
+        "name": "Live!",
+        "url": "https://open.spotify.com/album/5mvQHYARofQRsOE2cqBzik"
       },
       "artists": [
         {
@@ -180,9 +180,9 @@
           "url": "https://open.spotify.com/artist/2QsynagSdAqZj3U9HgDzjD"
         }
       ],
-      "duration_ms": 217106,
-      "name": "Roots, Rock, Reggae",
-      "url": "https://open.spotify.com/track/1j3ANZgokEc0jKztEDV34l"
+      "duration_ms": 427800,
+      "name": "No Woman, No Cry - Live At The Lyceum, London/1975",
+      "url": "https://open.spotify.com/track/423hwXFgoN8RYmqLoLuVvY"
     },
     {
       "added_at": null,
@@ -235,8 +235,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live!",
-        "url": "https://open.spotify.com/album/5mvQHYARofQRsOE2cqBzik"
+        "name": "One Love (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2VbmXDBkPj34TiyMNYaboj"
       },
       "artists": [
         {
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/2QsynagSdAqZj3U9HgDzjD"
         }
       ],
-      "duration_ms": 427800,
-      "name": "No Woman, No Cry - Live At The Lyceum, London/1975",
-      "url": "https://open.spotify.com/track/423hwXFgoN8RYmqLoLuVvY"
+      "duration_ms": 217106,
+      "name": "Roots, Rock, Reggae",
+      "url": "https://open.spotify.com/track/1j3ANZgokEc0jKztEDV34l"
     },
     {
       "added_at": null,

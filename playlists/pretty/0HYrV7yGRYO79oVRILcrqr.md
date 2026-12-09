@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,061 likes - 125 songs - 8 hr 6 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,069 likes - 134 songs - 8 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -133,5 +133,14 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 123 | [VEGA Street Fighter 2 \- Vocal Version](https://open.spotify.com/track/5vkZn3nJ0kb2ewiMC0dXNF) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [VEGA Street Fighter 2 \(Vocal Version\)](https://open.spotify.com/album/3Speod4Nj9pObgyxt2fIyz) | 4:22 |
 | 124 | [Nothing New](https://open.spotify.com/track/7vHyCQx7v6KRlzzrUyHh1x) | [EYEBAGS](https://open.spotify.com/artist/5PvElPhj4M7NVwluExYWG8) | [Nothing New](https://open.spotify.com/album/4evDYGoof2jzHlqt3pXlES) | 6:57 |
 | 125 | [Whatever Is Has Already Been](https://open.spotify.com/track/6cWeXN39jNVDqRk7hn5W0U) | [HELIOSYNTH](https://open.spotify.com/artist/4lgSjXq41NLvsZvcDuVlXw) | [Tedious](https://open.spotify.com/album/6sGsjQLly8sQ2GfXqn8fCE) | 7:46 |
+| 126 | [Mercy, Woman](https://open.spotify.com/track/4WnkaDtKl6NwtoXDgSEtFA) | [Neil Levin](https://open.spotify.com/artist/0eWaSqQSt5kMRaqNp7Joa1) | [Mercy, Woman](https://open.spotify.com/album/5s1UtGraFkJ3o0Y00UoLLt) | 3:20 |
+| 127 | [Wingbeat](https://open.spotify.com/track/43mV8MzWjTEBcThJEnGdnZ) | [23 And Beyond The Infinite](https://open.spotify.com/artist/2nFL6h2Km7gLJumEEOaDLW) | [Transmission From The Aureal Age](https://open.spotify.com/album/0JmFo1NzRPaA8idiyO7t1z) | 2:52 |
+| 128 | [Forget\-Me\-Not](https://open.spotify.com/track/0oGA4vdW816Yx0hRbKOsB1) | [Beach Of Diamonds](https://open.spotify.com/artist/79oochOGUxGcTYLQtJh7Pc) | [Forget\-Me\-Not](https://open.spotify.com/album/3hTIA1NpCyxxro5aT8TTxo) | 2:59 |
+| 129 | [Supersonic Empty](https://open.spotify.com/track/0BoP7iBiUPvQHPspCPIYlf) | [Say Hello To Heaven](https://open.spotify.com/artist/3wfXmx5jMmw2PRFLrxNMRF) | [Supersonic Empty](https://open.spotify.com/album/35eJRtaK1LGUCuliYf5PTf) | 4:07 |
+| 130 | [Paradox der Einsamkeit](https://open.spotify.com/track/6zDIn75YNHgXKJAfBFn0SK) | [Istzustand](https://open.spotify.com/artist/7vHnL18a481MXoA4SYdqrR), [Morino MC](https://open.spotify.com/artist/5JzviloFfhnJNwyDXT17hO) | [Paradox der Einsamkeit](https://open.spotify.com/album/7FniViQw6zWRBD2QntU9Sg) | 2:47 |
+| 131 | [The Mountain's Euphoria](https://open.spotify.com/track/4O7MvPq4SsRDVzk8kjefmu) | [Ecosfera](https://open.spotify.com/artist/4rn24veaI5lFObRPm6fNdi) | [The Mountain's Euphoria](https://open.spotify.com/album/7hBqBzfcFXdOoKCsvNGhyQ) | 3:47 |
+| 132 | [Scratched from Existence](https://open.spotify.com/track/2AW5AuBb9OgatQbJ5dzJqI) | [Peace After Pain](https://open.spotify.com/artist/3QqmHJ9pTpYSPLzJ4aJgT7) | [Scratched From Existence](https://open.spotify.com/album/05eok6tNZibd8hueb3cD43) | 3:35 |
+| 133 | [Sullen & Grey](https://open.spotify.com/track/16i6odnp5Js6pzQJrHSbGD) | [Massey's Cross](https://open.spotify.com/artist/44srOgIHTKwyOBmWW1tqkQ) | [Unbroken After the Storm](https://open.spotify.com/album/7wsDt2Eqn8EXfE6W22o1Lo) | 4:34 |
+| 134 | [Jim](https://open.spotify.com/track/5adq0eY0H1RGu2O8czY5eC) | [Fuzz Ritual](https://open.spotify.com/artist/3RJsFvH7ObflzxKcOrGM82) | [Jim](https://open.spotify.com/album/1nIkyHVQ3PptQVMaBc8bzO) | 4:42 |
 
-Snapshot ID: `AAANnkc5CQ6TPEJtT5ZqnWCXrsbby+yj`
+Snapshot ID: `AAANp8jqOJiKfCPpbyXz0aMREkmzng+z`

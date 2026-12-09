@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe7OsxgbX67u.md) - [plain]
 
 > Listen to the music from Invincible, streaming only on Prime Video.
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,510 likes - 88 songs - 5 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,491 likes - 88 songs - 5 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe7OsxgbX67u.md) - [plain]
 | 70 | [Knock Me Off My Feet](https://open.spotify.com/track/3adNtom9Dn2NXmgHf0OwZR) | [SOAK](https://open.spotify.com/artist/4PLsMEk2DCRVlVL2a9aZAv) | [Grim Town](https://open.spotify.com/album/2bvDcwRZacKz02UUAmF6Ns) | 3:07 |
 | 71 | [Fall in Love \(feat\. Ciscero\)](https://open.spotify.com/track/2RISD4aJrioDB54exm5WWM) | [GoldLink](https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ), [Ciscero](https://open.spotify.com/artist/5oSCIcpPdrO3UhTMATxkYL) | [Fall in Love \(feat\. Ciscero\)](https://open.spotify.com/album/5ryBqWw69xLn1nLaPCGOev) | 3:04 |
 | 72 | [Don't Get Captured](https://open.spotify.com/track/3PxxBt3BnzhtyPSqDcgQQ9) | [Run The Jewels](https://open.spotify.com/artist/4RnBFZRiMLRyZy0AzzTg2C) | [Run the Jewels 3](https://open.spotify.com/album/3v2GjFB9V5kHgrOCXn3sI9) | 3:12 |
-| 73 | [Avalanche](https://open.spotify.com/track/3PH1n0JC1icuzNQTD4Rsv0) | [Nick Cave & The Bad Seeds](https://open.spotify.com/artist/4UXJsSlnKd7ltsrHebV79Q) | [From Her to Eternity \(2009 \- Remaster\)](https://open.spotify.com/album/5XWZDaQXTMUnXAzyBbpR7P) | 5:09 |
+| 73 | [Avalanche \- 2009 Remaster](https://open.spotify.com/track/3PH1n0JC1icuzNQTD4Rsv0) | [Nick Cave & The Bad Seeds](https://open.spotify.com/artist/4UXJsSlnKd7ltsrHebV79Q) | [From Her to Eternity \(2009 Remaster\)](https://open.spotify.com/album/5XWZDaQXTMUnXAzyBbpR7P) | 5:09 |
 | 74 | [Hard to Kill](https://open.spotify.com/track/2W830GhisPFzMAZOlKNBcY) | [Bleached](https://open.spotify.com/artist/2kS9MrOD16tiQOIyJTzFxK) | [Don’t You Think You’ve Had Enough?](https://open.spotify.com/album/1wAaE8ae7uJ0F8ZDxXYcCW) | 3:26 |
 | 75 | [Rubble Kings Theme \(Dynamite\)](https://open.spotify.com/track/5jM0aU1gAjbK26fLQUTBJw) | [Run The Jewels](https://open.spotify.com/artist/4RnBFZRiMLRyZy0AzzTg2C) | [Rubble Kings: The Album \(Original Music Inspired By The Documentary\)](https://open.spotify.com/album/74O6J1xtV7RHLzymBv2U9y) | 3:42 |
 | 76 | [I Am Yesterday](https://open.spotify.com/track/31gOEdNLFZEgIkF5hVrx0f) | [Zoe Boekbinder](https://open.spotify.com/artist/5WDhdWVcgfQkhgxka9j119), [Gracie and Rachel](https://open.spotify.com/artist/4jKFMEVOa9uon9utRFsLLX) | [I Am Yesterday](https://open.spotify.com/album/0xZsPtfxzBTBzEvbb9lx90) | 3:37 |

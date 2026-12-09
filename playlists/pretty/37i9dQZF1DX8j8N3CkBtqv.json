@@ -1,6 +1,6 @@
 {
   "description": "Naye Indie gaano ka khazana, featuring Viepsa Arora, Keshav Tyohar, Kushal Choksi and other exciting artists.\n",
-  "num_followers": 120672,
+  "num_followers": 120665,
   "original_name": "Naya Indiestan",
   "owner": {
     "name": "Spotify",
@@ -100,12 +100,12 @@
           "url": "https://open.spotify.com/artist/5CZ3t3rNQcDxr2fFOZ3keO"
         },
         {
-          "name": "Rohit Prasanna",
-          "url": "https://open.spotify.com/artist/4LvqIA3jeFVnYpA0tmrpcr"
-        },
-        {
           "name": "Rohan Prasanna",
           "url": "https://open.spotify.com/artist/7l4MibDurgFUAa0b2D8c4X"
+        },
+        {
+          "name": "Rohit Prasanna",
+          "url": "https://open.spotify.com/artist/4LvqIA3jeFVnYpA0tmrpcr"
         }
       ],
       "duration_ms": 466000,
@@ -375,6 +375,22 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
+        "name": "Ishaare",
+        "url": "https://open.spotify.com/album/2nCSlWTrkHdYaHn2D0xOi9"
+      },
+      "artists": [
+        {
+          "name": "Anubha Bajaj",
+          "url": "https://open.spotify.com/artist/1jR0u53xF6iccwKAu9SD3H"
+        }
+      ],
+      "duration_ms": 142173,
+      "name": "Ishaare",
+      "url": "https://open.spotify.com/track/0cd2z6Lkm6Syj01l9bdEzq"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
         "name": "Ek Raat",
         "url": "https://open.spotify.com/album/3RgJqadOR0by6TFp7lTrHe"
       },
@@ -387,6 +403,22 @@
       "duration_ms": 181161,
       "name": "Ek Raat",
       "url": "https://open.spotify.com/track/6mK67owD4ucavQWowZSXGC"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
+        "name": "Kare Toh Kare Kya",
+        "url": "https://open.spotify.com/album/6sq6GjBWpJVl8aLFMbCNNE"
+      },
+      "artists": [
+        {
+          "name": "Vismay Patel",
+          "url": "https://open.spotify.com/artist/43jHbOAD9UtOEO1la8CVHs"
+        }
+      ],
+      "duration_ms": 168024,
+      "name": "Kare Toh Kare Kya",
+      "url": "https://open.spotify.com/track/4h6BREdyX8w87XG3agyiyb"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -415,18 +447,22 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
-        "name": "Ishaare",
-        "url": "https://open.spotify.com/album/2nCSlWTrkHdYaHn2D0xOi9"
+        "name": "gunaah",
+        "url": "https://open.spotify.com/album/1zwp5SAVhtuJS1OGNSqd0a"
       },
       "artists": [
         {
-          "name": "Anubha Bajaj",
-          "url": "https://open.spotify.com/artist/1jR0u53xF6iccwKAu9SD3H"
+          "name": "Sagar Verma",
+          "url": "https://open.spotify.com/artist/18lQZ09TgoILbt94KdrBpO"
+        },
+        {
+          "name": "Dwai",
+          "url": "https://open.spotify.com/artist/6dWYZ1RLHdVgLjvcKOG9aK"
         }
       ],
-      "duration_ms": 142173,
-      "name": "Ishaare",
-      "url": "https://open.spotify.com/track/0cd2z6Lkm6Syj01l9bdEzq"
+      "duration_ms": 190298,
+      "name": "gunaah",
+      "url": "https://open.spotify.com/track/1zHmIcC6PtvZaHiCVcdSa1"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -447,22 +483,6 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
-        "name": "Kare Toh Kare Kya",
-        "url": "https://open.spotify.com/album/6sq6GjBWpJVl8aLFMbCNNE"
-      },
-      "artists": [
-        {
-          "name": "Vismay Patel",
-          "url": "https://open.spotify.com/artist/43jHbOAD9UtOEO1la8CVHs"
-        }
-      ],
-      "duration_ms": 168024,
-      "name": "Kare Toh Kare Kya",
-      "url": "https://open.spotify.com/track/4h6BREdyX8w87XG3agyiyb"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
         "name": "Don't Wanna Know",
         "url": "https://open.spotify.com/album/2ZtS6jrq87jwWcqu07971k"
       },
@@ -475,26 +495,6 @@
       "duration_ms": 135750,
       "name": "Don't Wanna Know",
       "url": "https://open.spotify.com/track/4xphD56uE6hbDlrIWW9gHd"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
-        "name": "gunaah",
-        "url": "https://open.spotify.com/album/1zwp5SAVhtuJS1OGNSqd0a"
-      },
-      "artists": [
-        {
-          "name": "Sagar Verma",
-          "url": "https://open.spotify.com/artist/18lQZ09TgoILbt94KdrBpO"
-        },
-        {
-          "name": "Dwai",
-          "url": "https://open.spotify.com/artist/6dWYZ1RLHdVgLjvcKOG9aK"
-        }
-      ],
-      "duration_ms": 190298,
-      "name": "gunaah",
-      "url": "https://open.spotify.com/track/1zHmIcC6PtvZaHiCVcdSa1"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -551,22 +551,6 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
-        "name": "Call Me?",
-        "url": "https://open.spotify.com/album/4FEoJQOeZDEPAC2DmcnXZS"
-      },
-      "artists": [
-        {
-          "name": "Mary Ann Alexander",
-          "url": "https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd"
-        }
-      ],
-      "duration_ms": 131600,
-      "name": "Call Me?",
-      "url": "https://open.spotify.com/track/7o0R2P8p3zr8GC97UqR77d"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
         "name": "Noor",
         "url": "https://open.spotify.com/album/6g8r0ytWUhav2ndFhCBjza"
       },
@@ -579,6 +563,22 @@
       "duration_ms": 162683,
       "name": "Noor",
       "url": "https://open.spotify.com/track/2z1yyLSJKCGVYhT64rzNIk"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
+        "name": "Call Me?",
+        "url": "https://open.spotify.com/album/4FEoJQOeZDEPAC2DmcnXZS"
+      },
+      "artists": [
+        {
+          "name": "Mary Ann Alexander",
+          "url": "https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd"
+        }
+      ],
+      "duration_ms": 131600,
+      "name": "Call Me?",
+      "url": "https://open.spotify.com/track/7o0R2P8p3zr8GC97UqR77d"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -839,6 +839,26 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
+        "name": "Gumsum",
+        "url": "https://open.spotify.com/album/29vtSVqCu8iJRhaZJeXewz"
+      },
+      "artists": [
+        {
+          "name": "Aasa Singh",
+          "url": "https://open.spotify.com/artist/1oJYWBIasyrnLv3jZYkIRF"
+        },
+        {
+          "name": "Aanchal Tyagi",
+          "url": "https://open.spotify.com/artist/2Zk1S1jMx7YNHnGQi07off"
+        }
+      ],
+      "duration_ms": 229124,
+      "name": "Gumsum",
+      "url": "https://open.spotify.com/track/7eALzkcbdM7JeiIzfEWH1e"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
         "name": "Hold",
         "url": "https://open.spotify.com/album/2s3o6dj34n6LVQjhrRzMvI"
       },
@@ -859,22 +879,34 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
-        "name": "Gumsum",
-        "url": "https://open.spotify.com/album/29vtSVqCu8iJRhaZJeXewz"
+        "name": "Jaane Do",
+        "url": "https://open.spotify.com/album/4z7AxUbqrElx1HsVTFGm6z"
       },
       "artists": [
         {
-          "name": "Aasa Singh",
-          "url": "https://open.spotify.com/artist/1oJYWBIasyrnLv3jZYkIRF"
-        },
-        {
-          "name": "Aanchal Tyagi",
-          "url": "https://open.spotify.com/artist/2Zk1S1jMx7YNHnGQi07off"
+          "name": "Fiddlecraft",
+          "url": "https://open.spotify.com/artist/0xhbB0DrR0MnaU1ynq4itU"
         }
       ],
-      "duration_ms": 229124,
-      "name": "Gumsum",
-      "url": "https://open.spotify.com/track/7eALzkcbdM7JeiIzfEWH1e"
+      "duration_ms": 289000,
+      "name": "Jaane Do",
+      "url": "https://open.spotify.com/track/2HiXOHE3bXvon1olnpqiAz"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
+        "name": "Beautiful",
+        "url": "https://open.spotify.com/album/6KxgI0RIWtMyaHkEzNOJQw"
+      },
+      "artists": [
+        {
+          "name": "KL Pamei",
+          "url": "https://open.spotify.com/artist/10JY3GePCb2FoUtokVcMCT"
+        }
+      ],
+      "duration_ms": 194659,
+      "name": "Beautiful",
+      "url": "https://open.spotify.com/track/0iAQjqbH3I2NgtdbBP7O70"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -899,38 +931,6 @@
       "duration_ms": 204112,
       "name": "Megha",
       "url": "https://open.spotify.com/track/2s9RRsZrdaZ3wtOiGYhjvJ"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
-        "name": "Beautiful",
-        "url": "https://open.spotify.com/album/6KxgI0RIWtMyaHkEzNOJQw"
-      },
-      "artists": [
-        {
-          "name": "KL Pamei",
-          "url": "https://open.spotify.com/artist/10JY3GePCb2FoUtokVcMCT"
-        }
-      ],
-      "duration_ms": 194659,
-      "name": "Beautiful",
-      "url": "https://open.spotify.com/track/0iAQjqbH3I2NgtdbBP7O70"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
-        "name": "Jaane Do",
-        "url": "https://open.spotify.com/album/4z7AxUbqrElx1HsVTFGm6z"
-      },
-      "artists": [
-        {
-          "name": "Fiddlecraft",
-          "url": "https://open.spotify.com/artist/0xhbB0DrR0MnaU1ynq4itU"
-        }
-      ],
-      "duration_ms": 289000,
-      "name": "Jaane Do",
-      "url": "https://open.spotify.com/track/2HiXOHE3bXvon1olnpqiAz"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -1071,6 +1071,22 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
+        "name": "Parwah",
+        "url": "https://open.spotify.com/album/7sBMBdQ9cCzO12xu5XdgQ0"
+      },
+      "artists": [
+        {
+          "name": "Arijit Anand",
+          "url": "https://open.spotify.com/artist/4SCDbi4KztQTP0HoOuCNjK"
+        }
+      ],
+      "duration_ms": 163677,
+      "name": "Parwah",
+      "url": "https://open.spotify.com/track/20Af8uVq7590WffZqcVaia"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
         "name": "Unke Dil Ke",
         "url": "https://open.spotify.com/album/7jjhPx2wtozD8rDtB0fwtT"
       },
@@ -1091,22 +1107,6 @@
       "duration_ms": 320962,
       "name": "Unke Dil Ke",
       "url": "https://open.spotify.com/track/4wCx07hTmFlWMFkbf4U8Y3"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
-        "name": "Parwah",
-        "url": "https://open.spotify.com/album/7sBMBdQ9cCzO12xu5XdgQ0"
-      },
-      "artists": [
-        {
-          "name": "Arijit Anand",
-          "url": "https://open.spotify.com/artist/4SCDbi4KztQTP0HoOuCNjK"
-        }
-      ],
-      "duration_ms": 163677,
-      "name": "Parwah",
-      "url": "https://open.spotify.com/track/20Af8uVq7590WffZqcVaia"
     },
     {
       "added_at": "2026-12-04 06:23:09",
@@ -1183,6 +1183,30 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
+        "name": "Jaane De",
+        "url": "https://open.spotify.com/album/63glWXnpIfzBSj6xHmeLR3"
+      },
+      "artists": [
+        {
+          "name": "Sabar",
+          "url": "https://open.spotify.com/artist/32SYu3il2aqKjNyIN195lw"
+        },
+        {
+          "name": "Azadd",
+          "url": "https://open.spotify.com/artist/03iLvvBbav8KGD0s6j8bPA"
+        },
+        {
+          "name": "THOUGHT",
+          "url": "https://open.spotify.com/artist/5GZklBtmZD8WZsLGVbHQqC"
+        }
+      ],
+      "duration_ms": 252073,
+      "name": "Jaane De",
+      "url": "https://open.spotify.com/track/2ni3PfgXjCtmBsZpYavMdn"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
         "name": "usey pata bhi nahi",
         "url": "https://open.spotify.com/album/4n9MFNbR6xr6JTbsHxNBu7"
       },
@@ -1251,30 +1275,6 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
-        "name": "Jaane De",
-        "url": "https://open.spotify.com/album/63glWXnpIfzBSj6xHmeLR3"
-      },
-      "artists": [
-        {
-          "name": "Sabar",
-          "url": "https://open.spotify.com/artist/32SYu3il2aqKjNyIN195lw"
-        },
-        {
-          "name": "Azadd",
-          "url": "https://open.spotify.com/artist/03iLvvBbav8KGD0s6j8bPA"
-        },
-        {
-          "name": "THOUGHT",
-          "url": "https://open.spotify.com/artist/5GZklBtmZD8WZsLGVbHQqC"
-        }
-      ],
-      "duration_ms": 252073,
-      "name": "Jaane De",
-      "url": "https://open.spotify.com/track/2ni3PfgXjCtmBsZpYavMdn"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
         "name": "Dil",
         "url": "https://open.spotify.com/album/0VphBo6bHUDcXIe7lvs8rp"
       },
@@ -1303,22 +1303,6 @@
     {
       "added_at": "2026-12-04 06:23:09",
       "album": {
-        "name": "Ribcage",
-        "url": "https://open.spotify.com/album/34dtTMu26fdXVONfe6ZeL4"
-      },
-      "artists": [
-        {
-          "name": "Tejas",
-          "url": "https://open.spotify.com/artist/4CK1oDthUad8mQBb8GAcfl"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "Ribcage",
-      "url": "https://open.spotify.com/track/5sDAKW3OQc84UMnrhuFVyO"
-    },
-    {
-      "added_at": "2026-12-04 06:23:09",
-      "album": {
         "name": "wastetime",
         "url": "https://open.spotify.com/album/7zcNPV4Sq068SnUMQlTH9l"
       },
@@ -1335,6 +1319,22 @@
       "duration_ms": 216250,
       "name": "wastetime",
       "url": "https://open.spotify.com/track/5MMdi15nRIRUvI8PvTP9Pr"
+    },
+    {
+      "added_at": "2026-12-04 06:23:09",
+      "album": {
+        "name": "Ribcage",
+        "url": "https://open.spotify.com/album/34dtTMu26fdXVONfe6ZeL4"
+      },
+      "artists": [
+        {
+          "name": "Tejas",
+          "url": "https://open.spotify.com/artist/4CK1oDthUad8mQBb8GAcfl"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "Ribcage",
+      "url": "https://open.spotify.com/track/5sDAKW3OQc84UMnrhuFVyO"
     },
     {
       "added_at": "2026-12-04 06:23:09",

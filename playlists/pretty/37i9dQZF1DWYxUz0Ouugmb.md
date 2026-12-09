@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYxUz0Ouugmb.md) - [plain]
 
 > Lagu\-lagu terbaik dari para artist RADAR Indonesia 2026\.  Cover: Betrand Putra Onsu
 
-[Spotify](https://open.spotify.com/user/spotify) - 43,933 likes - 35 songs - 1 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 43,931 likes - 35 songs - 1 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

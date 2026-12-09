@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-01-01",
-  "description": "\u65e5\u672c\u72ec\u81ea\u306e\u30dd\u30c3\u30d7\u30ab\u30eb\u30c1\u30e3\u30fc=\u30a2\u30a4\u30c9\u30eb\u3002\"\u697d\u66f2\u63a8\u3057\"\u3067\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: CUTIE STREET",
+  "description": "\u65e5\u672c\u72ec\u81ea\u306e\u30dd\u30c3\u30d7\u30ab\u30eb\u30c1\u30e3\u30fc=\u30a2\u30a4\u30c9\u30eb\u3002\"\u697d\u66f2\u63a8\u3057\"\u3067\u304a\u5c4a\u3051\u3057\u307e\u3059\u3002Cover: CANDY TUNE",
   "name": "\u30a2\u30a4\u30c9\u30eb\u30dd\u30c3\u30d7\uff01",
   "tracks": [
     {
@@ -1044,7 +1044,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 172968,
       "name": "BLACK KITTY",
       "url": "https://open.spotify.com/track/0eARKVksR1LMAAED8hYxi5"
@@ -1655,6 +1655,24 @@
     },
     {
       "album": {
+        "name": "Closer",
+        "url": "https://open.spotify.com/album/1644YOoZb09kdvgJScWV9d"
+      },
+      "artists": [
+        {
+          "name": "SixTONES",
+          "url": "https://open.spotify.com/artist/7dhueqtbx2NVq1leXyqaNl"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233467,
+      "name": "Closer",
+      "url": "https://open.spotify.com/track/2Y0PeypB8lMAZo4cbpqUpZ"
+    },
+    {
+      "album": {
         "name": "COCONUT",
         "url": "https://open.spotify.com/album/0sblwcwBQKLdyqAvzpLmuA"
       },
@@ -1911,6 +1929,24 @@
     },
     {
       "album": {
+        "name": "DA! DA! DAME!!",
+        "url": "https://open.spotify.com/album/6iN2H1Jt8dnHLWpzYqLJ0q"
+      },
+      "artists": [
+        {
+          "name": "A.B.C-Z",
+          "url": "https://open.spotify.com/artist/4HXPfWNUCAFpjMoWyTWz5i"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 283263,
+      "name": "DA! DA! DAME!!",
+      "url": "https://open.spotify.com/track/4P81VIK0sa9gXIWdrHzglh"
+    },
+    {
+      "album": {
         "name": "DAMN",
         "url": "https://open.spotify.com/album/4QbDRD5uF1VpLPLu7slykq"
       },
@@ -1958,7 +1994,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 236360,
       "name": "Dance Forever",
       "url": "https://open.spotify.com/track/0dZZbt79ij4qm2VbDxTBrD"
@@ -5019,6 +5055,24 @@
     },
     {
       "album": {
+        "name": "Take A Guess",
+        "url": "https://open.spotify.com/album/0VZCvKSO5Lf0GHKDyS100Q"
+      },
+      "artists": [
+        {
+          "name": "TAGRIGHT",
+          "url": "https://open.spotify.com/artist/1M0EAsHkHrYJXRQM4KwxlR"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179640,
+      "name": "OFF-ROAD",
+      "url": "https://open.spotify.com/track/1CjW0JGkIrbIjBtA4WQz48"
+    },
+    {
+      "album": {
         "name": "Oh!\u900f\u660e\u5927\u4f5c\u6226",
         "url": "https://open.spotify.com/album/2dyvIVamIPNOT3OlGqlIiU"
       },
@@ -5142,6 +5196,24 @@
       "duration_ms": 246766,
       "name": "OUR SAILS",
       "url": "https://open.spotify.com/track/79GO5tPIAUPOsQiS454EGZ"
+    },
+    {
+      "album": {
+        "name": "OUT RUSH",
+        "url": "https://open.spotify.com/album/3kkr7xmuNs1eQZKSs0Wbti"
+      },
+      "artists": [
+        {
+          "name": "EBiDAN NEXT",
+          "url": "https://open.spotify.com/artist/6FxT07sVudEka39P1Z1vQo"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200240,
+      "name": "OUT RUSH",
+      "url": "https://open.spotify.com/track/6JcFNNfo3PRYUNya5Ke7sa"
     },
     {
       "album": {
@@ -6534,6 +6606,24 @@
       "duration_ms": 271555,
       "name": "SSR\u306e\u3042\u305f\u3057\u306b\u306a\u30fc\u308c\u3063",
       "url": "https://open.spotify.com/track/1P7feanGxt20cxL54ygvF1"
+    },
+    {
+      "album": {
+        "name": "STAR",
+        "url": "https://open.spotify.com/album/1Iz4H5VYh8NdxVdOVHnkHX"
+      },
+      "artists": [
+        {
+          "name": "SUPER\u2605DRAGON",
+          "url": "https://open.spotify.com/artist/2O86rYMEuvyrkOhyooK87W"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214945,
+      "name": "STAR",
+      "url": "https://open.spotify.com/track/5hu8J8JfwVp91hMrUCSYbv"
     },
     {
       "album": {
@@ -8824,7 +8914,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 216189,
       "name": "\u304a\u306d\u304c\u3044\u30c6\u30ec\u30d1\u30b7\u30fc",
       "url": "https://open.spotify.com/track/1Fy6rKHflo53bzo3DUetpJ"
@@ -9613,6 +9703,24 @@
     },
     {
       "album": {
+        "name": "\u3059\u304d\u3060\u304b\u3089",
+        "url": "https://open.spotify.com/album/4ly6kt6dmD1pmGGKgcLCoH"
+      },
+      "artists": [
+        {
+          "name": "\u9f8d\u5bae\u57ce",
+          "url": "https://open.spotify.com/artist/0xOawbTJb7VLKsaJGjpeCK"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172560,
+      "name": "\u3059\u304d\u3060\u304b\u3089",
+      "url": "https://open.spotify.com/track/16duOPqZOM2TBEAXx8MLtU"
+    },
+    {
+      "album": {
         "name": "\u3068\u304d\u304a\u3068\u3081",
         "url": "https://open.spotify.com/album/1onOzXKWBlk41V3BCTPyVZ"
       },
@@ -9948,7 +10056,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 218666,
       "name": "\u305f\u3081\u606f\u672a\u6765",
       "url": "https://open.spotify.com/track/0eXm6pEGTetFVSyok04J30"
@@ -12056,7 +12164,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 260266,
       "name": "\u30a2\u30d9\u30bb\u30f3",
       "url": "https://open.spotify.com/track/6ffavDC3UFUKlj2QthIC9s"
@@ -13890,7 +13998,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 191586,
       "name": "\u30b9\u30a4\u30fc\u30c8\u30d4\u30fc",
       "url": "https://open.spotify.com/track/1zkbBdissNduDMERKZbbta"
@@ -17396,7 +17504,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 279080,
       "name": "\u4eba\u751f\u3000\u5473\u5909\u3084\uff01",
       "url": "https://open.spotify.com/track/32Z9wGPn5K21gwTjrthDlU"
@@ -22794,6 +22902,24 @@
       "duration_ms": 210666,
       "name": "\u88f8\u306e\u30de\u30fc\u30e1\u30fc\u30c9",
       "url": "https://open.spotify.com/track/60BXKITIiAlwrMwdAMRW4p"
+    },
+    {
+      "album": {
+        "name": "\u898b\u3064\u3051\u3066\uff01",
+        "url": "https://open.spotify.com/album/2cbFzEQqMC37FMEQRZR6pp"
+      },
+      "artists": [
+        {
+          "name": "CANDY TUNE",
+          "url": "https://open.spotify.com/artist/4Yq4M6kdQTjkPBOp7aPJrA"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218180,
+      "name": "\u898b\u3064\u3051\u3066\uff01",
+      "url": "https://open.spotify.com/track/4QtmT778beqk5fF5vVZxwN"
     },
     {
       "album": {

@@ -2,9 +2,9 @@
 
 ### [Rock Strike Japan](https://open.spotify.com/playlist/37i9dQZF1DXbR32Ldau7WM)
 
-> J\-Rock acts who have broken the border and are making global impact\.   Cover: MAN WITH A MISSION
+> J\-Rock acts who have broken the border and are making global impact\.   Cover: ASIAN KUNG\-FU GENERATION
 
-1,770 songs - 4 day 19 hr 9 min
+1,773 songs - 4 day 19 hr 21 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -387,6 +387,7 @@
 | [HEY！ジョニー！](https://open.spotify.com/track/3i6hWcfTeybZoqtQokEMrY) | [JUNKY58%](https://open.spotify.com/artist/70KfXyXsFwEmCA1i6kMn2m) | [HEARTBREAKER](https://open.spotify.com/album/541DXBPNQ7JVLVQNivHnVm) | 1:12 | 2026-07-21 | 2026-07-29 |
 | [hi\-liter](https://open.spotify.com/track/5aUsHc4eKXwtzd2xSx2t5m) | [Suchmos](https://open.spotify.com/artist/0O0hxUrO2PKxZknken3R24) | [hi\-liter](https://open.spotify.com/album/3AqgIAjEf3cY61hL3WAOSt) | 4:29 | 2026-11-24 | 2026-12-02 |
 | [High fever](https://open.spotify.com/track/0GcyQTl3qWcTPnz4MFDqBC) | [paranoid void](https://open.spotify.com/artist/3tIzE1MQigIhocuWtGBNrx) | [High fever](https://open.spotify.com/album/5w340BXaQVYRDTVG0mKKk1) | 3:54 | 2025-09-30 | 2025-10-09 |
+| [Highlights](https://open.spotify.com/track/5Ar4h6lquRhOV1CafiRkzi) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [Highlights](https://open.spotify.com/album/5ewi1lbabsDWBHT8BuLYQn) | 4:43 | 2026-12-08 |  |
 | [Highway Star](https://open.spotify.com/track/0e3o4DWPmvMwcxVNRiqhqh) | [HOTEI](https://open.spotify.com/artist/4cShXyYZpvnVZYeE3Oukns) | [Highway Star](https://open.spotify.com/album/3Gvk9jB4rHT53YWr7as6bx) | 5:49 | 2023-08-22 | 2023-09-06 |
 | [Hikarakka](https://open.spotify.com/track/52lnMD0YQQteVqgWKtFA3m) | [Cocco](https://open.spotify.com/artist/3SBG08XwrIxXSPTxsbM0b6) | [Hikarakka](https://open.spotify.com/album/5nAEZ6iFcUxS7yFvXfn0Tj) | 3:20 | 2024-01-09 | 2024-01-17 |
 | [hikari](https://open.spotify.com/track/1UmEFz347F6ZM2eluys3vK) | [kurayamisaka](https://open.spotify.com/artist/5kJvtFkFAXSgbz05ZZ4mVL) | [hikari](https://open.spotify.com/album/4z2rZEuLUJpHKPMDjNJas4) | 4:25 | 2026-07-08 | 2026-09-16 |
@@ -927,6 +928,7 @@
 | [TAIDADA](https://open.spotify.com/track/4cPwi7lcWxRQNEb4xC77fC) | [ZUTOMAYO](https://open.spotify.com/artist/38WbKH6oKAZskBhqDFA8Uj) | [TAIDADA](https://open.spotify.com/album/5z6M8BvLoHYhVbZZOdLbn6) | 3:46 | 2024-10-08 | 2026-05-23 |
 | [Taiyo to Ikaros](https://open.spotify.com/track/3xLIAnOBUvz3tcMIn6zh7L) | [BUCK\-TICK](https://open.spotify.com/artist/2DiecQcRbDuSJuSPKtirrX) | [Taiyo to Ikaros](https://open.spotify.com/album/2ZC6smjFEaTONbYg0vnaBx) | 4:30 | 2023-03-07 | 2023-03-22 |
 | [TAKE OFF～赤いポルシェ～ \- 2023 Version](https://open.spotify.com/track/59O7pXJ61lzi4J8tJFAE6h) | [The Good\-Bye](https://open.spotify.com/artist/2tZR9hVz2yoMNAAvS1QwZ3) | [Oldies But Good Buy! Vol\. III](https://open.spotify.com/album/0XNtM27DPAOYcuPiReDtER) | 4:51 | 2023-09-05 | 2023-09-13 |
+| [Take The World Back Again](https://open.spotify.com/track/4u2VYGUuWoMoQChja4UvsD) | [ASIAN KUNG\-FU GENERATION](https://open.spotify.com/artist/0MK8l3nURwwQIjafvXoJJt) | [Take The World Back Again](https://open.spotify.com/album/6A4JziPXbeZtRSdhI6TWse) | 3:35 | 2026-12-08 |  |
 | [Take your time](https://open.spotify.com/track/1AM9WKPL9CCq7PQ1rzWGVu) | [WENDY](https://open.spotify.com/artist/2i8mY7fj920uqkcPkoX6QS) | [Take your time](https://open.spotify.com/album/4DBfjcgzotZcMiG7ClPMPy) | 3:29 | 2026-02-17 | 2026-02-25 |
 | [TAKING THEM DOWN](https://open.spotify.com/track/3c1lVormOG2JXVtRXCQBOX) | [HYDE](https://open.spotify.com/artist/0ZXSQd2JNOfwJcLNbX0jpN) | [TAKING THEM DOWN](https://open.spotify.com/album/4SRTjaKlxpG3Y1UKnQaVrU) | 2:52 | 2023-06-15 | 2023-08-02 |
 | [Talk To You \- Prototype PGM Ver](https://open.spotify.com/track/1xDQCYeYMobil20w3vVyPH) | [角松 敏生](https://open.spotify.com/artist/3sQKcUtvMwpzlc7j0wSkxJ) | [MILAD \#2](https://open.spotify.com/album/4n9vbVhcs7u64Hcz10NgRu) | 2:58 | 2022-05-31 | 2022-06-02 |
@@ -1300,7 +1302,7 @@
 | [ジューシーマーマレード](https://open.spotify.com/track/5WDwzXGICt44ZaDEAuODHX) | [THE COLLECTORS](https://open.spotify.com/artist/3OV5dcuHvNPXmgPFwXLf37) | [ジューシーマーマレード](https://open.spotify.com/album/1Ag9kXkDqWOZLNHHWJG7yu) | 4:38 | 2022-11-22 | 2022-11-30 |
 | [スウィート・ソウル・レヴュー \(duet with Rainych, feat\. evening cinema\)](https://open.spotify.com/track/7zc7YIxrfTzXSXTe6oQKwH) | [Maki Nomiya](https://open.spotify.com/artist/0PoKzYeBX3Lgg35BipPlAj), [Rainych](https://open.spotify.com/artist/3dTzeO0QCd86cXSgQ04Y3r), [evening cinema](https://open.spotify.com/artist/6NQ3DibpWMigY2cXJr9KYv) | [スウィート・ソウル・レヴュー \(duet with Rainych, feat\. evening cinema\)](https://open.spotify.com/album/3spkvo7ENdH913rigIMaKI) | 4:34 | 2022-05-10 | 2022-07-27 |
 | [スカイブルー](https://open.spotify.com/track/76JZBSd8oq8USE4gRwdxtz) | [The Birthday](https://open.spotify.com/artist/58zME34zPsQx58YXCyFryH) | [スカイブルー](https://open.spotify.com/album/4kvE2PgtYvZ0LY3rrKOg0S) | 3:16 | 2022-11-22 | 2022-12-21 |
-| [スキンズ \- Skins](https://open.spotify.com/track/2Hbwu2z4ybNTIMVF8v3SxJ) | [ASIAN KUNG\-FU GENERATION](https://open.spotify.com/artist/0MK8l3nURwwQIjafvXoJJt) | [スキンズ \- Skins](https://open.spotify.com/album/763UvrUoMGjPlFkgdpLFIH) | 4:05 | 2026-04-07 |  |
+| [スキンズ \- Skins](https://open.spotify.com/track/2Hbwu2z4ybNTIMVF8v3SxJ) | [ASIAN KUNG\-FU GENERATION](https://open.spotify.com/artist/0MK8l3nURwwQIjafvXoJJt) | [スキンズ \- Skins](https://open.spotify.com/album/763UvrUoMGjPlFkgdpLFIH) | 4:05 | 2026-04-07 | 2026-12-09 |
 | [スターダスト](https://open.spotify.com/track/60Lst9oTXDsAPXvHKUrxpk) | [OFFICIAL HIGE DANDISM](https://open.spotify.com/artist/5Vo1hnCRmCM6M4thZCInCj) | [スターダスト](https://open.spotify.com/album/4wXR68a3kHWi9uusIZDRZ0) | 4:48 | 2026-04-14 |  |
 | [スターフィッシュ](https://open.spotify.com/track/18xszcbgtHszOyovyumBPJ) | [ELLEGARDEN](https://open.spotify.com/artist/3cbd5GWGOknxmFAe77MDbk) | [Pepperoni Quattro](https://open.spotify.com/album/1nbpjfQPtVEeexILtqJxrq) | 3:40 | 2023-08-22 | 2025-04-23 |
 | [スノードーム](https://open.spotify.com/track/0FYYRa6Ib0tVxw04S07dHo) | [MONO NO AWARE](https://open.spotify.com/artist/5vFyh7GL35ShoJWrXL9aUR) | [スノードーム](https://open.spotify.com/album/3ruOCYjSB0nWFcFRvYScyS) | 5:27 | 2025-09-02 | 2025-09-24 |
@@ -1308,6 +1310,7 @@
 | [スローハンドに抱かれて \(Oh Love!!\)](https://open.spotify.com/track/4lXUj3lo0LZtrgLdtCfowj) | [Yuko Hara](https://open.spotify.com/artist/176umXeBGLzt8j80Bh53l0) | [婦人の肖像 \(Portrait of a Lady\)](https://open.spotify.com/album/33OSGknTPhRmt4pDyqDA6O) | 4:11 | 2022-10-18 | 2022-10-20 |
 | [センスレス・ワンダー\[ReREC\]](https://open.spotify.com/track/0vxB49O2ae1Hf3LWw3xoXq) | [Hitorie](https://open.spotify.com/artist/0ouUO7PZ76vjBJytaT2Na0) | [10年後のセンスレス・ワンダー](https://open.spotify.com/album/4DhpPwIwj55p5Wbvi6mb53) | 4:18 | 2024-01-23 | 2024-02-14 |
 | [ソウル・ブレイド](https://open.spotify.com/track/1UkISoJjHBG3IEkTcx9waL) | [Koji Kikkawa](https://open.spotify.com/artist/1S6yZL1OIb51tEtbKg3iZ1) | [ソウル・ブレイド](https://open.spotify.com/album/55rzLkZnf2qAoxyQkrnOzz) | 3:59 | 2022-10-13 | 2022-10-19 |
+| [ゾートロープ・ウィークエンド](https://open.spotify.com/track/785g2GZLA6DQTSJCHbU9yJ) | [Enfants](https://open.spotify.com/artist/03ZFwTgzAUndCMkWtb2PCn) | [ゾートロープ・ウィークエンド](https://open.spotify.com/album/4ksyIa5z7Px0RqPIaWiIm5) | 3:32 | 2026-12-08 |  |
 | [タイトロープ](https://open.spotify.com/track/0CwB5GNF5HihvrxGlYhyvD) | [9mm Parabellum Bullet](https://open.spotify.com/artist/3v0nHmnUcf9GAhjQOTctQu) | [TIGHTROPE](https://open.spotify.com/album/4KpSEm7faORT0XUFZRTAJc) | 4:15 | 2022-08-23 | 2022-10-05 |
 | [タイマン・ファンタジー](https://open.spotify.com/track/1kSoNgf1LSTEQ1NWmqZEwT) | [Kishidan](https://open.spotify.com/artist/58WqD0AmJH03qw4AUN00Yx) | [タイマン・ファンタジー](https://open.spotify.com/album/5hvWTCctUZlwPPEtfFGnuG) | 5:08 | 2022-12-06 | 2022-12-21 |
 | [タタカエブリバディ](https://open.spotify.com/track/6HuaMfd51muvgrwhJs4F9X) | [Ulfuls](https://open.spotify.com/artist/6e9Wgn2800cCQcM0b4cNwt) | [タタカエブリバディ](https://open.spotify.com/album/1F6ZHIzZ37d6AmY6OyOaV0) | 4:20 | 2022-05-10 | 2022-07-24 |
@@ -1413,7 +1416,7 @@
 | [一触即発](https://open.spotify.com/track/5rjg2Ko5FKp9k8i8spC1vQ) | [Magokoro Brothers](https://open.spotify.com/artist/7vDBc24PdLxDQEF6tGHnzM) | [TODAY](https://open.spotify.com/album/0DsM76Alyvsrq649owb7Xf) | 3:08 | 2022-10-29 | 2022-11-23 |
 | [一途](https://open.spotify.com/track/7ncPjJBktLEOpstY5JOUMK) | [King Gnu](https://open.spotify.com/artist/6wxfx1yhyqjCPYwwxJktR2) | [一途](https://open.spotify.com/album/5sCVCfINkiQ40ozBngqGaY) | 3:10 | 2023-07-04 |  |
 | [一進](https://open.spotify.com/track/78W5EXNzK3p9Rv2pesRCiW) | [Haku.](https://open.spotify.com/artist/5qJEtz7aC2nwA9LsjfkGVM) | [一進](https://open.spotify.com/album/67ICiWR8Rr7GwfGzzYwHEK) | 3:21 | 2026-07-08 |  |
-| [一閃](https://open.spotify.com/track/7anr9lo16ufKzekQpsuN7V) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [一閃](https://open.spotify.com/album/449jOzZmpIkpgitTEt26TA) | 4:04 | 2026-11-24 |  |
+| [一閃](https://open.spotify.com/track/7anr9lo16ufKzekQpsuN7V) | [MAN WITH A MISSION](https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ) | [一閃](https://open.spotify.com/album/449jOzZmpIkpgitTEt26TA) | 4:04 | 2026-11-24 | 2026-12-09 |
 | [三叉路のふたり](https://open.spotify.com/track/2dxI9SqqEO00D4RyHeCKEz) | [Moonriders](https://open.spotify.com/artist/01o8KYRik9Eb3RbAm4T2hh) | [It's the moooonriders](https://open.spotify.com/album/0S2eED52dbq75kYgRghQuc) | 2:56 | 2022-05-12 | 2022-05-18 |
 | [三月の歌](https://open.spotify.com/track/4EQQLK6xsQN6eiByBRuko8) | [SaToA](https://open.spotify.com/artist/3G6WF3GvhYoSEowQlsllIr) | [タイムリープ](https://open.spotify.com/album/5F7V2dm5l6wkHwozYRJJWY) | 3:01 | 2025-10-21 | 2025-11-05 |
 | [下を向いて歩こう](https://open.spotify.com/track/1asktHGEURdlQRGFGWLpi9) | [amazarashi](https://open.spotify.com/artist/6T4K8YuFc0JPDrYgABbxao) | [下を向いて歩こう](https://open.spotify.com/album/17UUaCzdhyI4M9lXWP5qUK) | 5:02 | 2023-10-17 | 2023-11-11 |
@@ -1584,7 +1587,7 @@
 | [最後に残るもの](https://open.spotify.com/track/4UI79sU0p8oGRn7dFmJCx5) | [THE BACK HORN](https://open.spotify.com/artist/34d8V2nUwp937CmL9pQ6xV) | [最後に残るもの](https://open.spotify.com/album/3AlcLDqtqCBD3tb6b7vtoU) | 4:00 | 2023-09-19 | 2023-09-21 |
 | [最愛の生業](https://open.spotify.com/track/3xlbszPcHsXytFjtRSealV) | [山内総一郎](https://open.spotify.com/artist/4UskpPBwqxbdjKYOVxSmp3) | [歌者 \-utamono\-](https://open.spotify.com/album/5vZMvqi85kt7qJApwc4saD) | 4:19 | 2022-05-24 | 2022-07-23 |
 | [最近、健康診断行きましたか](https://open.spotify.com/track/50ZudYcBxro9S1ulnMY1gc) | [GOKUMON\(UchikubiGokumonDoukoukai\)](https://open.spotify.com/artist/3EJLTLWBKED6IQdsGgOscG) | [最近、健康診断行きましたか](https://open.spotify.com/album/1TMdyJ4K4TmtOP9C5oR91d) | 3:07 | 2026-12-01 |  |
-| [月の椀](https://open.spotify.com/track/5GVb3tUNjK3xirJfVi8p6v) | [sakanaction](https://open.spotify.com/artist/0hCWVMGGQnRVfDgmhwLIxq) | [アダプト](https://open.spotify.com/album/05jKqltxctVFbdEw4xvFbG) | 4:10 | 2022-05-10 |  |
+| [月の椀](https://open.spotify.com/track/5GVb3tUNjK3xirJfVi8p6v) | [sakanaction](https://open.spotify.com/artist/0hCWVMGGQnRVfDgmhwLIxq) | [アダプト](https://open.spotify.com/album/05jKqltxctVFbdEw4xvFbG) | 4:10 | 2022-05-10 | 2026-12-09 |
 | [月夜の道を俺が行く](https://open.spotify.com/track/2IFPJ7ehMw4hVIVOKxqczk) | [a flood of circle](https://open.spotify.com/artist/1BydOOxI2QltpphEOkKHgl) | [花降る空に不滅の歌を](https://open.spotify.com/album/1bOVFJ5wymIcHswxz8saYM) | 3:17 | 2023-02-14 | 2023-05-10 |
 | [月夜の道を俺が行く](https://open.spotify.com/track/7CzvL2K8cT0Assin7SNXIK) | [a flood of circle](https://open.spotify.com/artist/1BydOOxI2QltpphEOkKHgl) | [月夜の道を俺が行く](https://open.spotify.com/album/23mo1RCmn9x6MuNSNibnxR) | 3:17 | 2023-02-07 | 2023-02-16 |
 | [月見草](https://open.spotify.com/track/2r9pdXhX8ii5tN18RceY2E) | [Fujifabric](https://open.spotify.com/artist/2QgdUzpKFNxey5IuwvsGBL) | [PORTRAIT](https://open.spotify.com/album/7DnC5XdoVUZgrrhOM9Qvrg) | 3:54 | 2024-02-27 | 2024-03-06 |

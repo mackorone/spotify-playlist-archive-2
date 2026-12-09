@@ -1,6 +1,6 @@
 {
   "description": "True blue poetry. Let these Bollywood Ghazals take over your day.",
-  "num_followers": 47817,
+  "num_followers": 47840,
   "original_name": "Filmi Ghazals",
   "owner": {
     "name": "Spotify",
@@ -48,8 +48,16 @@
       },
       "artists": [
         {
+          "name": "Jatin-Lalit",
+          "url": "https://open.spotify.com/artist/4YgUVg4p7xtMOrOS4GjiJZ"
+        },
+        {
           "name": "Jagjit Singh",
           "url": "https://open.spotify.com/artist/2ijWbN5KykTYiBoVmhzCTU"
+        },
+        {
+          "name": "Nida Fazli",
+          "url": "https://open.spotify.com/artist/5xTAPC4InWvIsL762BVxaH"
         }
       ],
       "duration_ms": 307000,

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-11",
-  "description": "J-Rock acts who have broken the border and are making global impact.   Cover: MAN WITH A MISSION",
+  "description": "J-Rock acts who have broken the border and are making global impact.   Cover: ASIAN KUNG-FU GENERATION",
   "name": "Rock Strike Japan",
   "tracks": [
     {
@@ -7056,6 +7056,24 @@
       "duration_ms": 234471,
       "name": "High fever",
       "url": "https://open.spotify.com/track/0GcyQTl3qWcTPnz4MFDqBC"
+    },
+    {
+      "album": {
+        "name": "Highlights",
+        "url": "https://open.spotify.com/album/5ewi1lbabsDWBHT8BuLYQn"
+      },
+      "artists": [
+        {
+          "name": "MAN WITH A MISSION",
+          "url": "https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 283500,
+      "name": "Highlights",
+      "url": "https://open.spotify.com/track/5Ar4h6lquRhOV1CafiRkzi"
     },
     {
       "album": {
@@ -17059,6 +17077,24 @@
     },
     {
       "album": {
+        "name": "Take The World Back Again",
+        "url": "https://open.spotify.com/album/6A4JziPXbeZtRSdhI6TWse"
+      },
+      "artists": [
+        {
+          "name": "ASIAN KUNG-FU GENERATION",
+          "url": "https://open.spotify.com/artist/0MK8l3nURwwQIjafvXoJJt"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215160,
+      "name": "Take The World Back Again",
+      "url": "https://open.spotify.com/track/4u2VYGUuWoMoQChja4UvsD"
+    },
+    {
+      "album": {
         "name": "Take your time",
         "url": "https://open.spotify.com/album/4DBfjcgzotZcMiG7ClPMPy"
       },
@@ -23936,7 +23972,7 @@
       ],
       "date_added": "2026-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 245893,
       "name": "\u30b9\u30ad\u30f3\u30ba - Skins",
       "url": "https://open.spotify.com/track/2Hbwu2z4ybNTIMVF8v3SxJ"
@@ -24066,6 +24102,24 @@
       "duration_ms": 239506,
       "name": "\u30bd\u30a6\u30eb\u30fb\u30d6\u30ec\u30a4\u30c9",
       "url": "https://open.spotify.com/track/1UkISoJjHBG3IEkTcx9waL"
+    },
+    {
+      "album": {
+        "name": "\u30be\u30fc\u30c8\u30ed\u30fc\u30d7\u30fb\u30a6\u30a3\u30fc\u30af\u30a8\u30f3\u30c9",
+        "url": "https://open.spotify.com/album/4ksyIa5z7Px0RqPIaWiIm5"
+      },
+      "artists": [
+        {
+          "name": "Enfants",
+          "url": "https://open.spotify.com/artist/03ZFwTgzAUndCMkWtb2PCn"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212900,
+      "name": "\u30be\u30fc\u30c8\u30ed\u30fc\u30d7\u30fb\u30a6\u30a3\u30fc\u30af\u30a8\u30f3\u30c9",
+      "url": "https://open.spotify.com/track/785g2GZLA6DQTSJCHbU9yJ"
     },
     {
       "album": {
@@ -25990,7 +26044,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 244040,
       "name": "\u4e00\u9583",
       "url": "https://open.spotify.com/track/7anr9lo16ufKzekQpsuN7V"
@@ -29136,7 +29190,7 @@
       ],
       "date_added": "2022-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 250000,
       "name": "\u6708\u306e\u6900",
       "url": "https://open.spotify.com/track/5GVb3tUNjK3xirJfVi8p6v"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFDU180SwHkZi.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2fEpJ8cYYNOZXDpwysSpHg">Natania</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 178 likes - 145 songs - 6 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 179 likes - 145 songs - 6 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,16 +49,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFDU180SwHkZi.md) - [plain]
 | 39 | [Wax On Wax Off \(feat\. R\-指定, NENE, 鎮座DOPENESS & C.O.S.A.\) \[\-Japan Remix\-\]](https://open.spotify.com/track/34JggEOSRwhBnBU0CXCQn3) | [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [RZA](https://open.spotify.com/artist/4iCwCMnqsNZ6atvRiADgtn), [R\-Shitei](https://open.spotify.com/artist/0FZn92qmQ4tpWLbGR26dBb), [NENE](https://open.spotify.com/artist/1uNnKxEFiPfhNAIPCvGRhG), [Chinza Dopeness](https://open.spotify.com/artist/1d7fxClYCMPbVkpvIFI9ho), [C.O.S.A.](https://open.spotify.com/artist/7kj57NIwoqvnBTSpSgrO3p) | [Okinawan Wuman](https://open.spotify.com/album/2uISnRUJM9lnew7KyI3z9z) | 4:14 |
 | 40 | [Hands Off](https://open.spotify.com/track/5zGDlUluNxFDfFlBJBrlIW) | [MOTHICA](https://open.spotify.com/artist/1JhiIIXT9DWqEU3BYFZwGA) | [Blue Hour](https://open.spotify.com/album/5NEUJFulV4aYueCDES6bWl) | 3:08 |
 | 41 | [Hope That I Go First](https://open.spotify.com/track/6ITZgBVNjWEjuS0KxWwE60) | [VOILÀ](https://open.spotify.com/artist/6NnBBumbcMYsaPTHFhPtXD) | [Glass Half Empty \(Part I\)](https://open.spotify.com/album/0DGJyFVAhqx3DsnB0eonvA) | 2:45 |
-| 42 | [random acts of violence](https://open.spotify.com/track/5qst7aVLJlKCVBgK063xXh) | [REI AMI](https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5) | [shhh](https://open.spotify.com/album/2s0DXaftgOjYLlyi4O1rx7) | 2:01 |
-| 43 | [No One Cries Forever](https://open.spotify.com/track/3GUIY6vXdNA0z2tkW8yCjh) | [NERIAH](https://open.spotify.com/artist/1dUrqVHcv2FCXxlIqzIbiG) | [No One Cries Forever](https://open.spotify.com/album/2v6r3pOiKcDQ36A29iKTkF) | 2:45 |
-| 44 | [Slam Dunk](https://open.spotify.com/track/4bNdypV4npDNqEg22vMppK) | [STARGLOW](https://open.spotify.com/artist/1iw2iFU0Tpq7xvkX4VZyfZ) | [Aurora](https://open.spotify.com/album/77i2hnrLLEg4T5GOFCXakR) | 2:46 |
+| 42 | [Slam Dunk](https://open.spotify.com/track/4bNdypV4npDNqEg22vMppK) | [STARGLOW](https://open.spotify.com/artist/1iw2iFU0Tpq7xvkX4VZyfZ) | [Aurora](https://open.spotify.com/album/77i2hnrLLEg4T5GOFCXakR) | 2:46 |
+| 43 | [random acts of violence](https://open.spotify.com/track/5qst7aVLJlKCVBgK063xXh) | [REI AMI](https://open.spotify.com/artist/6U1dV7aL68N7Gb0Naq34V5) | [shhh](https://open.spotify.com/album/2s0DXaftgOjYLlyi4O1rx7) | 2:01 |
+| 44 | [No One Cries Forever](https://open.spotify.com/track/3GUIY6vXdNA0z2tkW8yCjh) | [NERIAH](https://open.spotify.com/artist/1dUrqVHcv2FCXxlIqzIbiG) | [No One Cries Forever](https://open.spotify.com/album/2v6r3pOiKcDQ36A29iKTkF) | 2:45 |
 | 45 | [Wax On Wax Off](https://open.spotify.com/track/6OOVIYZMAaSGan0VblqAaq) | [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [A$AP Ferg](https://open.spotify.com/artist/5dHt1vcEm9qb8fCyLcB3HL), [Lupe Fiasco](https://open.spotify.com/artist/01QTIT5P1pFP3QnnFSdsJf), [RZA](https://open.spotify.com/artist/4iCwCMnqsNZ6atvRiADgtn) | [Wax On Wax Off](https://open.spotify.com/album/7KDGCPHPJBulOmsSAOXVHj) | 2:51 |
 | 46 | [The Long Way](https://open.spotify.com/track/6IqtVAAmmFYYyUJ38KzP2E) | [Avanti Nagral](https://open.spotify.com/artist/2Wwa2Sov84hVY7Hxfqu71Y) | [The Long Way](https://open.spotify.com/album/6SOZRzxy6hlUsV6g7DCcuc) | 4:01 |
 | 47 | [Comfortable](https://open.spotify.com/track/2wpbd3TMjF3zuJhSwln1iX) | [Halle Abadi](https://open.spotify.com/artist/7mA4vx3PZgpnmvmvYblrTW) | [Comfortable](https://open.spotify.com/album/4IyNzsMpD1ztwKGEgQjsxC) | 2:26 |
 | 48 | [Salvador](https://open.spotify.com/track/2dsnEM8ahQjuVmS8miG9jS) | [Halle Abadi](https://open.spotify.com/artist/7mA4vx3PZgpnmvmvYblrTW) | [Salvador](https://open.spotify.com/album/4VhygJCt8Zj9h4RDL3Y47v) | 2:59 |
 | 49 | [Gulzar](https://open.spotify.com/track/0qkXvj4p0hZ3ETGl1r8ULV) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX), [Subhi](https://open.spotify.com/artist/2n4qix48iT07tbyBdxAjM2) | [Gulzar](https://open.spotify.com/album/6hN4c25T3ZWXjpjNjwW5iD) | 3:09 |
-| 50 | [Discovering You](https://open.spotify.com/track/3exJk2UsZJz4SFAIXoDt4i) | [Jesse McCartney](https://open.spotify.com/artist/2Hjj68yyUPiC0HKEOigcEp) | [New Stage](https://open.spotify.com/album/29ZHoZziuOvmkSArdiUXAw) | 2:32 |
-| 51 | [Love Her Next](https://open.spotify.com/track/548N8wTu4WmazCh1tqed4p) | [VOILÀ](https://open.spotify.com/artist/6NnBBumbcMYsaPTHFhPtXD) | [Glass Half Empty \(Part II\)](https://open.spotify.com/album/32YG49zOhGewbdspv1phvG) | 2:45 |
+| 50 | [Love Her Next](https://open.spotify.com/track/548N8wTu4WmazCh1tqed4p) | [VOILÀ](https://open.spotify.com/artist/6NnBBumbcMYsaPTHFhPtXD) | [Glass Half Empty \(Part II\)](https://open.spotify.com/album/32YG49zOhGewbdspv1phvG) | 2:45 |
+| 51 | [Discovering You](https://open.spotify.com/track/3exJk2UsZJz4SFAIXoDt4i) | [Jesse McCartney](https://open.spotify.com/artist/2Hjj68yyUPiC0HKEOigcEp) | [New Stage](https://open.spotify.com/album/29ZHoZziuOvmkSArdiUXAw) | 2:32 |
 | 52 | [Subho Shaam](https://open.spotify.com/track/3wzFBfZDuM0m0Cn1j3b1zF) | [Ali Sethi](https://open.spotify.com/artist/3NegWDGp038A3FIi3gSYzl), [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Love Language](https://open.spotify.com/album/20Ar139mlrKYQWhCJS55iO) | 2:56 |
 | 53 | [Down Easy](https://open.spotify.com/track/4VMtyHM4MTW8DKtxas8K16) | [Brooke Williams](https://open.spotify.com/artist/47eA8knxvpD9CZsqHn4Mxz) | [Down Easy](https://open.spotify.com/album/7eSICnVsgASy2NGJtSxkxj) | 3:42 |
 | 54 | [me\-a\-holic](https://open.spotify.com/track/6IiBIiix2651uaENtpobXj) | [Halle Abadi](https://open.spotify.com/artist/7mA4vx3PZgpnmvmvYblrTW) | [me\-a\-holic](https://open.spotify.com/album/6gSc7eE8OemBQLlS2vJhbB) | 2:08 |
@@ -154,4 +154,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFDU180SwHkZi.md) - [plain]
 | 144 | [Jump To It](https://open.spotify.com/track/1JWOGu5W04ctGD9enbPzjs) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Winning](https://open.spotify.com/album/2UPsKOlorU3IYqvC1E3IjG) | 2:34 |
 | 145 | [Get Dat](https://open.spotify.com/track/1t1eeYi7HjDQxcgjZavRGu) | [Natania](https://open.spotify.com/artist/2cK7VkFt8I3C9hUfexNCIX) | [Winning](https://open.spotify.com/album/2UPsKOlorU3IYqvC1E3IjG) | 2:43 |
 
-Snapshot ID: `AcjuQgAAAADsVzTndK5suuiDDPQk1H6P`
+Snapshot ID: `AcjzugAAAADW778R9OygVw4YPOO3c5rN`

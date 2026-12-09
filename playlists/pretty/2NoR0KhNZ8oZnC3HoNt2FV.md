@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2NoR0KhNZ8oZnC3HoNt2FV.md) - [plain]
 
 > The Don returns with a stacked cast on his new album: FKA Twins, Ye, Tame Impala, Young Boy and more...
 
-[PlayStation®️](https://open.spotify.com/user/playstation_music) - 224,555 likes - 587 songs - 1 day 6 hr 19 min
+[PlayStation®️](https://open.spotify.com/user/playstation_music) - 224,549 likes - 587 songs - 1 day 6 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

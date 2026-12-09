@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5641,
+  "num_followers": 5643,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAAC2+n+4QCeJ41M8/fkLhD4H",
+  "snapshot_id": "axX3AAAAAACos8XV6aPwLdd91jwBgjV9",
   "tracks": [
     {
       "added_at": null,
@@ -143,26 +143,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "January",
-        "url": "https://open.spotify.com/album/7F8W8iX7Vddunbq8P3LwYM"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Kristian Kvalvaag",
-          "url": "https://open.spotify.com/artist/2gWimrrYeCW2NMr5yE8Xvh"
-        }
-      ],
-      "duration_ms": 177466,
-      "name": "January",
-      "url": "https://open.spotify.com/track/4hAPJblcXnHnJgfkxncY9e"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -183,6 +163,26 @@
       "duration_ms": 205346,
       "name": "The Rose",
       "url": "https://open.spotify.com/track/1Asz0xznBL1uDU2eMZP2wR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "January",
+        "url": "https://open.spotify.com/album/7F8W8iX7Vddunbq8P3LwYM"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Kristian Kvalvaag",
+          "url": "https://open.spotify.com/artist/2gWimrrYeCW2NMr5yE8Xvh"
+        }
+      ],
+      "duration_ms": 177466,
+      "name": "January",
+      "url": "https://open.spotify.com/track/4hAPJblcXnHnJgfkxncY9e"
     },
     {
       "added_at": null,
@@ -227,22 +227,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Before Dawn",
-        "url": "https://open.spotify.com/album/2Xt4Nhtd0VA6J1bUanRVj6"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 251560,
-      "name": "Before Dawn",
-      "url": "https://open.spotify.com/track/5YZHOENY8KssNQObXoMPy3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -263,6 +247,22 @@
       "duration_ms": 166000,
       "name": "Dawn",
       "url": "https://open.spotify.com/track/3IkF0kp8biS7hiURt6aqwL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Before Dawn",
+        "url": "https://open.spotify.com/album/2Xt4Nhtd0VA6J1bUanRVj6"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 251560,
+      "name": "Before Dawn",
+      "url": "https://open.spotify.com/track/5YZHOENY8KssNQObXoMPy3"
     },
     {
       "added_at": null,
@@ -315,26 +315,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ola Gjeilo",
-        "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "VOCES8",
-          "url": "https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc"
-        }
-      ],
-      "duration_ms": 322320,
-      "name": "Ubi Caritas",
-      "url": "https://open.spotify.com/track/5fQP3T652SI6zdDaEtgwOd"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Winter Songs",
         "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
       },
@@ -355,6 +335,26 @@
       "duration_ms": 278560,
       "name": "Across The Vast, Eternal Sky",
       "url": "https://open.spotify.com/track/3OUNB3V7H1XmiWqGoRHFwv"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Ola Gjeilo",
+        "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "VOCES8",
+          "url": "https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc"
+        }
+      ],
+      "duration_ms": 322320,
+      "name": "Ubi Caritas",
+      "url": "https://open.spotify.com/track/5fQP3T652SI6zdDaEtgwOd"
     },
     {
       "added_at": null,
@@ -407,6 +407,30 @@
     {
       "added_at": null,
       "album": {
+        "name": "Winter Songs",
+        "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "12 Ensemble",
+          "url": "https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj"
+        },
+        {
+          "name": "Max Ruisi",
+          "url": "https://open.spotify.com/artist/0UqhmCMWvq49fgnXpO4vZQ"
+        }
+      ],
+      "duration_ms": 205973,
+      "name": "The Rose II",
+      "url": "https://open.spotify.com/track/2WZFATvI3w5MAO7bLg5uD4"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ola Gjeilo",
         "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
       },
@@ -443,30 +467,6 @@
       "duration_ms": 378253,
       "name": "The Lake Isle",
       "url": "https://open.spotify.com/track/5QhtE8F6sCVmAj9hLsHfK7"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Winter Songs",
-        "url": "https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "12 Ensemble",
-          "url": "https://open.spotify.com/artist/2em3FOAFG3NssO0tWItWuj"
-        },
-        {
-          "name": "Max Ruisi",
-          "url": "https://open.spotify.com/artist/0UqhmCMWvq49fgnXpO4vZQ"
-        }
-      ],
-      "duration_ms": 205973,
-      "name": "The Rose II",
-      "url": "https://open.spotify.com/track/2WZFATvI3w5MAO7bLg5uD4"
     },
     {
       "added_at": null,
@@ -511,6 +511,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 154040,
+      "name": "Sun Prelude",
+      "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ola Gjeilo",
         "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
       },
@@ -547,22 +563,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 154040,
-      "name": "Sun Prelude",
-      "url": "https://open.spotify.com/track/5VJix7aMu82yXUNNXIu6Ov"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "ordinary moments",
         "url": "https://open.spotify.com/album/7iVZFb0SnxRz70maGd3YmR"
       },
@@ -595,6 +595,34 @@
     {
       "added_at": null,
       "album": {
+        "name": "Northern Lights - Choral Works by Ola Gjeilo",
+        "url": "https://open.spotify.com/album/67ZCybnl9GMahj58zgqftg"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Phoenix Chorale",
+          "url": "https://open.spotify.com/artist/33YCmNkqNaxaGlCMisYKCd"
+        },
+        {
+          "name": "Charles Bruffy",
+          "url": "https://open.spotify.com/artist/2ai9WL8wYLTiYqg1QFHQyT"
+        },
+        {
+          "name": "Ted Belledin",
+          "url": "https://open.spotify.com/artist/2fFcxBnyH1VltckObEyTDy"
+        }
+      ],
+      "duration_ms": 354880,
+      "name": "Evening Prayer",
+      "url": "https://open.spotify.com/track/2d0ris3JbOVszQuAJuGzb0"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ola Gjeilo",
         "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
       },
@@ -620,37 +648,9 @@
           "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
         }
       ],
-      "duration_ms": 113746,
-      "name": "Reflections",
-      "url": "https://open.spotify.com/track/1I8lmInbu9IhrySAwVpdJu"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Northern Lights - Choral Works by Ola Gjeilo",
-        "url": "https://open.spotify.com/album/67ZCybnl9GMahj58zgqftg"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Phoenix Chorale",
-          "url": "https://open.spotify.com/artist/33YCmNkqNaxaGlCMisYKCd"
-        },
-        {
-          "name": "Charles Bruffy",
-          "url": "https://open.spotify.com/artist/2ai9WL8wYLTiYqg1QFHQyT"
-        },
-        {
-          "name": "Ted Belledin",
-          "url": "https://open.spotify.com/artist/2fFcxBnyH1VltckObEyTDy"
-        }
-      ],
-      "duration_ms": 354880,
-      "name": "Evening Prayer",
-      "url": "https://open.spotify.com/track/2d0ris3JbOVszQuAJuGzb0"
+      "duration_ms": 217973,
+      "name": "The Crossing",
+      "url": "https://open.spotify.com/track/4p3ilGFElXPYzCYpvGl5fS"
     },
     {
       "added_at": null,
@@ -707,6 +707,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 168093,
+      "name": "New Moon",
+      "url": "https://open.spotify.com/track/3BUpgbitNaV2liKchkolXi"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ola Gjeilo",
         "url": "https://open.spotify.com/album/4IOXEu8EgItKI8J9JDaEr4"
       },
@@ -732,25 +748,9 @@
           "url": "https://open.spotify.com/artist/0IivBy8bFH9oN4N5wWmGz7"
         }
       ],
-      "duration_ms": 217973,
-      "name": "The Crossing",
-      "url": "https://open.spotify.com/track/4p3ilGFElXPYzCYpvGl5fS"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 168093,
-      "name": "New Moon",
-      "url": "https://open.spotify.com/track/3BUpgbitNaV2liKchkolXi"
+      "duration_ms": 113746,
+      "name": "Reflections",
+      "url": "https://open.spotify.com/track/1I8lmInbu9IhrySAwVpdJu"
     },
     {
       "added_at": null,
@@ -780,9 +780,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 161306,
-      "name": "City Lights",
-      "url": "https://open.spotify.com/track/2MV0DMOCXZYWBVOsFcfPJq"
+      "duration_ms": 176306,
+      "name": "Aeon",
+      "url": "https://open.spotify.com/track/6Uy2fGFLl2Tlj1EuKz0ByP"
     },
     {
       "added_at": null,
@@ -815,8 +815,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Seasons",
-        "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
       "artists": [
         {
@@ -824,9 +824,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 154560,
-      "name": "Autumn",
-      "url": "https://open.spotify.com/track/0ODrG7eX5xM2NuKfihPpmD"
+      "duration_ms": 135106,
+      "name": "Orange Sound",
+      "url": "https://open.spotify.com/track/34R6h5YK15c0VS2eJaq6NC"
     },
     {
       "added_at": null,
@@ -856,9 +856,25 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 176306,
-      "name": "Aeon",
-      "url": "https://open.spotify.com/track/6Uy2fGFLl2Tlj1EuKz0ByP"
+      "duration_ms": 161306,
+      "name": "City Lights",
+      "url": "https://open.spotify.com/track/2MV0DMOCXZYWBVOsFcfPJq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Seasons",
+        "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        }
+      ],
+      "duration_ms": 154560,
+      "name": "Autumn",
+      "url": "https://open.spotify.com/track/0ODrG7eX5xM2NuKfihPpmD"
     },
     {
       "added_at": null,
@@ -872,25 +888,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 135106,
-      "name": "Orange Sound",
-      "url": "https://open.spotify.com/track/34R6h5YK15c0VS2eJaq6NC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Planets",
-        "url": "https://open.spotify.com/album/21fsIOn2K4lv0uQ8bGuAOS"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 108640,
-      "name": "Saturn",
-      "url": "https://open.spotify.com/track/5UBRkVZkM6bTtRPGWB3mEk"
+      "duration_ms": 105066,
+      "name": "Eternity",
+      "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
     },
     {
       "added_at": null,
@@ -927,8 +927,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+        "name": "Planets",
+        "url": "https://open.spotify.com/album/21fsIOn2K4lv0uQ8bGuAOS"
       },
       "artists": [
         {
@@ -936,9 +936,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 105066,
-      "name": "Eternity",
-      "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
+      "duration_ms": 108640,
+      "name": "Saturn",
+      "url": "https://open.spotify.com/track/5UBRkVZkM6bTtRPGWB3mEk"
     },
     {
       "added_at": null,

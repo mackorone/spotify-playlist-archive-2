@@ -1,6 +1,6 @@
 {
   "description": "A m\u00fasica certa para o seu momento de adora\u00e7\u00e3o. Foto: Isadora Pompeo",
-  "num_followers": 1223924,
+  "num_followers": 1223840,
   "original_name": "Louvor & Adora\u00e7\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -847,6 +847,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
+        "name": "Gratid\u00e3o (Gratitude) [Ao Vivo]",
+        "url": "https://open.spotify.com/album/5UKejerSpuxuvnUdHoAdwm"
+      },
+      "artists": [
+        {
+          "name": "Bruna Olly",
+          "url": "https://open.spotify.com/artist/4SqgfSueCwdjxbmRbROHbZ"
+        }
+      ],
+      "duration_ms": 420477,
+      "name": "Gratid\u00e3o (Gratitude) - Ao Vivo",
+      "url": "https://open.spotify.com/track/1q54VNXn2SWxmxyH5HNuea"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
         "name": "\u00c9 Ele",
         "url": "https://open.spotify.com/album/7KlZpsjIMUEPApVyY7RC1h"
       },
@@ -883,22 +899,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Gratid\u00e3o (Gratitude) [Ao Vivo]",
-        "url": "https://open.spotify.com/album/5UKejerSpuxuvnUdHoAdwm"
-      },
-      "artists": [
-        {
-          "name": "Bruna Olly",
-          "url": "https://open.spotify.com/artist/4SqgfSueCwdjxbmRbROHbZ"
-        }
-      ],
-      "duration_ms": 420477,
-      "name": "Gratid\u00e3o (Gratitude) - Ao Vivo",
-      "url": "https://open.spotify.com/track/1q54VNXn2SWxmxyH5HNuea"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Eu Vou Abrir O Mar (Ao Vivo)",
         "url": "https://open.spotify.com/album/58AGyBJwB5sXJogXBgWwFi"
       },
@@ -931,26 +931,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Fogo em Teus Olhos (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5FIGyq3G7Ty4SYXC57YpnQ"
-      },
-      "artists": [
-        {
-          "name": "Anna Clara Rocha",
-          "url": "https://open.spotify.com/artist/1oI7Zkry0NMleoFSQoTVsI"
-        },
-        {
-          "name": "Todah Music",
-          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
-        }
-      ],
-      "duration_ms": 463720,
-      "name": "Fogo em Teus Olhos - Ao Vivo",
-      "url": "https://open.spotify.com/track/12x0NIXpYNjwIZtXd2cuc7"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Estou Te Esperando (Ao Vivo)",
         "url": "https://open.spotify.com/album/2jqC5FdUeldwV44b8RmS0V"
       },
@@ -971,22 +951,22 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Meia Noite (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0jRjSI7vj4r16D1HeePfIa"
+        "name": "Fogo em Teus Olhos (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5FIGyq3G7Ty4SYXC57YpnQ"
       },
       "artists": [
         {
-          "name": "fhop music",
-          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
+          "name": "Anna Clara Rocha",
+          "url": "https://open.spotify.com/artist/1oI7Zkry0NMleoFSQoTVsI"
         },
         {
-          "name": "Caio Freitas",
-          "url": "https://open.spotify.com/artist/7ffCL7plBaDkeHkQyLjz59"
+          "name": "Todah Music",
+          "url": "https://open.spotify.com/artist/1A5kGvmKIVtX7NhcbtTZJY"
         }
       ],
-      "duration_ms": 445560,
-      "name": "Sublime - Ao Vivo",
-      "url": "https://open.spotify.com/track/0PEkKjD8bgssfDbKUzKQ21"
+      "duration_ms": 463720,
+      "name": "Fogo em Teus Olhos - Ao Vivo",
+      "url": "https://open.spotify.com/track/12x0NIXpYNjwIZtXd2cuc7"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1003,6 +983,26 @@
       "duration_ms": 367846,
       "name": "Messias",
       "url": "https://open.spotify.com/track/1Us77TbG0XgbRqwB6TnKdC"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "Meia Noite (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0jRjSI7vj4r16D1HeePfIa"
+      },
+      "artists": [
+        {
+          "name": "fhop music",
+          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
+        },
+        {
+          "name": "Caio Freitas",
+          "url": "https://open.spotify.com/artist/7ffCL7plBaDkeHkQyLjz59"
+        }
+      ],
+      "duration_ms": 445560,
+      "name": "Sublime - Ao Vivo",
+      "url": "https://open.spotify.com/track/0PEkKjD8bgssfDbKUzKQ21"
     },
     {
       "added_at": "2026-11-27 03:01:43",
@@ -1327,22 +1327,6 @@
     {
       "added_at": "2026-11-27 03:01:43",
       "album": {
-        "name": "Toda Terra (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0xU9l010M4DiRiM0E8CWDt"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Rocha",
-          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
-        }
-      ],
-      "duration_ms": 519302,
-      "name": "Toda Terra - Ao Vivo",
-      "url": "https://open.spotify.com/track/409bxok0eao5dfqJfL3Mot"
-    },
-    {
-      "added_at": "2026-11-27 03:01:43",
-      "album": {
         "name": "Peregrino (Ao Vivo)",
         "url": "https://open.spotify.com/album/4hdM0xZw6YCZiUTJHAJfzp"
       },
@@ -1379,6 +1363,22 @@
       "duration_ms": 243368,
       "name": "Eu Te Ouvi - Ao Vivo",
       "url": "https://open.spotify.com/track/6Nd8xm5PxHE3E7cRtDRfP8"
+    },
+    {
+      "added_at": "2026-11-27 03:01:43",
+      "album": {
+        "name": "Toda Terra (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0xU9l010M4DiRiM0E8CWDt"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Rocha",
+          "url": "https://open.spotify.com/artist/4fdCGYM7dtJLa3LvR1ccto"
+        }
+      ],
+      "duration_ms": 519302,
+      "name": "Toda Terra - Ao Vivo",
+      "url": "https://open.spotify.com/track/409bxok0eao5dfqJfL3Mot"
     },
     {
       "added_at": "2026-11-27 03:01:43",

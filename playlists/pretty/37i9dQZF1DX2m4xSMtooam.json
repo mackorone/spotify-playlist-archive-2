@@ -1,6 +1,6 @@
 {
   "description": "Relax to the sweet and soothing sound of bossa nova.",
-  "num_followers": 410435,
+  "num_followers": 410545,
   "original_name": "Bossa Chill",
   "owner": {
     "name": "Spotify",
@@ -727,6 +727,22 @@
     {
       "added_at": "2026-12-04 15:29:00",
       "album": {
+        "name": "The Look Of Love",
+        "url": "https://open.spotify.com/album/3a7bqpNydrqKIXM9ViTxoH"
+      },
+      "artists": [
+        {
+          "name": "Midtown Players",
+          "url": "https://open.spotify.com/artist/1GRABQUFydUxNHGumW35mO"
+        }
+      ],
+      "duration_ms": 133193,
+      "name": "The Look Of Love",
+      "url": "https://open.spotify.com/track/1DGRTR2cE0Sr9eTCeCztZY"
+    },
+    {
+      "added_at": "2026-12-04 15:29:00",
+      "album": {
         "name": "Copacabana",
         "url": "https://open.spotify.com/album/1pYAD1swqhNE2RDLvJgWIE"
       },
@@ -743,18 +759,18 @@
     {
       "added_at": "2026-12-04 15:29:00",
       "album": {
-        "name": "The Look Of Love",
-        "url": "https://open.spotify.com/album/3a7bqpNydrqKIXM9ViTxoH"
+        "name": "A High Romance",
+        "url": "https://open.spotify.com/album/68u4avv9rtgtmSXFCjpQOp"
       },
       "artists": [
         {
-          "name": "Midtown Players",
-          "url": "https://open.spotify.com/artist/1GRABQUFydUxNHGumW35mO"
+          "name": "Tom Rogers Band",
+          "url": "https://open.spotify.com/artist/2T4HDLiHH2f18ieTlW7EPR"
         }
       ],
-      "duration_ms": 133193,
-      "name": "The Look Of Love",
-      "url": "https://open.spotify.com/track/1DGRTR2cE0Sr9eTCeCztZY"
+      "duration_ms": 195778,
+      "name": "A High Romance",
+      "url": "https://open.spotify.com/track/3vmReLMuSqDLBLtMQqIVSh"
     },
     {
       "added_at": "2026-12-04 15:29:00",
@@ -775,22 +791,6 @@
       "duration_ms": 293280,
       "name": "I Wish I Knew How It Would Feel to be Free - Studio Rio Version",
       "url": "https://open.spotify.com/track/3k1t0MMGMXf0C3I5YSyMwu"
-    },
-    {
-      "added_at": "2026-12-04 15:29:00",
-      "album": {
-        "name": "A High Romance",
-        "url": "https://open.spotify.com/album/68u4avv9rtgtmSXFCjpQOp"
-      },
-      "artists": [
-        {
-          "name": "Tom Rogers Band",
-          "url": "https://open.spotify.com/artist/2T4HDLiHH2f18ieTlW7EPR"
-        }
-      ],
-      "duration_ms": 195778,
-      "name": "A High Romance",
-      "url": "https://open.spotify.com/track/3vmReLMuSqDLBLtMQqIVSh"
     },
     {
       "added_at": "2026-12-04 15:29:00",

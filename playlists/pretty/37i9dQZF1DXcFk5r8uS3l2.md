@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcFk5r8uS3l2.md) - [plain]
 
 > You've come to the crossroads of soul, folk, and the blues\. Cover: Valerie June
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,066,638 likes - 100 songs - 6 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,066,534 likes - 100 songs - 6 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -76,16 +76,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcFk5r8uS3l2.md) - [plain]
 | 66 | [Heaven Knows](https://open.spotify.com/track/6IqUGU2UsJc6ys3veZeAbK) | [Mica Millar](https://open.spotify.com/artist/3u7WZTVUhTgjSKrlqzPfs9) | [Heaven Knows](https://open.spotify.com/album/0YpOrdUp8zE96Z9Xm0gjE8) | 5:23 |
 | 67 | [Out for Blood](https://open.spotify.com/track/7739yFrjY8ZOg3619Y07yH) | [The Bones of J.R\. Jones](https://open.spotify.com/artist/7sMcWECQxLm7EoKdRlSCAn) | [Slow Lightning \(Deluxe\)](https://open.spotify.com/album/7Mz65cNLCpxl7qzFIxfCVA) | 3:54 |
 | 68 | [Blues Worse Than I Ever Had](https://open.spotify.com/track/5RXTvloOBm9W714kbJU0gQ) | [Marcus King](https://open.spotify.com/artist/0FeWKiZSwBRdGzqeCdlH1a) | [Blues Worse Than I Ever Had](https://open.spotify.com/album/1nmEVJtFdtgi57jDtmLBUg) | 3:31 |
-| 69 | [What Happens Next](https://open.spotify.com/track/4KAAIE4V89AKmYjf3pSRQm) | [Shinyribs](https://open.spotify.com/artist/3xkZ4A3btzE9F5oVuY25UF) | [What Happens Next](https://open.spotify.com/album/1QPGtduPycBccI5ce1CRlt) | 4:25 |
+| 69 | [Oceans Of Emotions \- The Circle Session, 2023](https://open.spotify.com/track/4LW9XCbPyhnWyshA46rXmF) | [The Teskey Brothers](https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh) | [The Circle Session, 2023](https://open.spotify.com/album/3cOhZf6Vi6zK13jFZrPxrs) | 3:36 |
 | 70 | [Let the Music Get Down in Your Soul](https://open.spotify.com/track/3Kt8zwpgfewy0mespQa7Ew) | [Miko Marks](https://open.spotify.com/artist/2pkqyjrPhrzJcdhwN80kAs) | [Let the Music Get Down in Your Soul](https://open.spotify.com/album/1rozu7rLvTKozl701ahTly) | 3:24 |
-| 71 | [Oceans Of Emotions \- The Circle Session, 2023](https://open.spotify.com/track/4LW9XCbPyhnWyshA46rXmF) | [The Teskey Brothers](https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh) | [The Circle Session, 2023](https://open.spotify.com/album/3cOhZf6Vi6zK13jFZrPxrs) | 3:36 |
+| 71 | [What Happens Next](https://open.spotify.com/track/4KAAIE4V89AKmYjf3pSRQm) | [Shinyribs](https://open.spotify.com/artist/3xkZ4A3btzE9F5oVuY25UF) | [What Happens Next](https://open.spotify.com/album/1QPGtduPycBccI5ce1CRlt) | 4:25 |
 | 72 | [I'm Done Runnin'](https://open.spotify.com/track/19qNi1II1ih7b1Aq236oPh) | [Samantha Fish](https://open.spotify.com/artist/5HsS48kuvghKcNpwOaAvB5) | [I’m Done Runnin'](https://open.spotify.com/album/4If94wqhZcb8clR5HOT9tt) | 3:05 |
 | 73 | [The Mule](https://open.spotify.com/track/0lDB3aqhJRIGQw7iwrqcUl) | [The Mystix](https://open.spotify.com/artist/7wRM1dpmB9KREbK1sVqnVZ), [Larry Campbell](https://open.spotify.com/artist/3H4hGe57907k53oCONU1ZR) | [The Mule](https://open.spotify.com/album/6PiulVln1g9IQC3Kmz4u3m) | 3:00 |
 | 74 | [Love Like Whiskey](https://open.spotify.com/track/6opRiNYlpcAzBN5fYlzWfX) | [The War And Treaty](https://open.spotify.com/artist/6HhV0jtMMK5HYnYgG0xgtz) | [Plus One](https://open.spotify.com/album/5I11qjCOCm0tLcBwX82sMj) | 3:15 |
-| 75 | [Days of Mellow](https://open.spotify.com/track/2gex4j0b22MmEXGqWmt5wx) | [Bad Flamingo](https://open.spotify.com/artist/3Ht7Wd1qVgmFyW63bl5eKE) | [Days of Mellow](https://open.spotify.com/album/60IzFmXwMFetX2JaC9xbeu) | 2:34 |
-| 76 | [Take My Heart](https://open.spotify.com/track/4AEUvrnxGomXqK3guvQkt8) | [The Teskey Brothers](https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh) | [Take My Heart](https://open.spotify.com/album/5Wh8xD9g7Bu3ToOZCRMbwg) | 4:18 |
-| 77 | [Love in the Lead](https://open.spotify.com/track/7cUl5LQ464ZxnZCtTLSqTa) | [Ivan Hartle](https://open.spotify.com/artist/3JVVGMRtCA1lsynAOn8AU6) | [Love in the Lead](https://open.spotify.com/album/3nrir3zbX5CRkjerljLtBN) | 3:15 |
-| 78 | [Crossroads](https://open.spotify.com/track/0kE9yST43pFGqnpvkjxiZq) | [The Imaginaries](https://open.spotify.com/artist/2ND76XrIKlvo3w0cHsy66L), [Joe Bonamassa](https://open.spotify.com/artist/2SNzxY1OsSCHBLVi77mpPQ) | [Crossroads](https://open.spotify.com/album/4Ll4o9sr0YtDyYzJYq4VpN) | 3:47 |
+| 75 | [Take My Heart](https://open.spotify.com/track/4AEUvrnxGomXqK3guvQkt8) | [The Teskey Brothers](https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh) | [Take My Heart](https://open.spotify.com/album/5Wh8xD9g7Bu3ToOZCRMbwg) | 4:18 |
+| 76 | [Days of Mellow](https://open.spotify.com/track/2gex4j0b22MmEXGqWmt5wx) | [Bad Flamingo](https://open.spotify.com/artist/3Ht7Wd1qVgmFyW63bl5eKE) | [Days of Mellow](https://open.spotify.com/album/60IzFmXwMFetX2JaC9xbeu) | 2:34 |
+| 77 | [Crossroads](https://open.spotify.com/track/0kE9yST43pFGqnpvkjxiZq) | [The Imaginaries](https://open.spotify.com/artist/2ND76XrIKlvo3w0cHsy66L), [Joe Bonamassa](https://open.spotify.com/artist/2SNzxY1OsSCHBLVi77mpPQ) | [Crossroads](https://open.spotify.com/album/4Ll4o9sr0YtDyYzJYq4VpN) | 3:47 |
+| 78 | [Love in the Lead](https://open.spotify.com/track/7cUl5LQ464ZxnZCtTLSqTa) | [Ivan Hartle](https://open.spotify.com/artist/3JVVGMRtCA1lsynAOn8AU6) | [Love in the Lead](https://open.spotify.com/album/3nrir3zbX5CRkjerljLtBN) | 3:15 |
 | 79 | [I Could Just Die Right Now](https://open.spotify.com/track/00cOY9F6uYZCjS49sFNVxG) | [Early James](https://open.spotify.com/artist/6fJpluuZmZ2tX2AviJ3bNY) | [Medium Raw](https://open.spotify.com/album/2tSCbF8irTXTQdIMC80THg) | 4:15 |
 | 80 | [Tonight Belongs to You](https://open.spotify.com/track/7DTD0QN3IyX2QCgsM5z8zK) | [Matt Andersen](https://open.spotify.com/artist/2dOaom01dm1MhNLnyHpWD5) | [The Hammer & The Rose](https://open.spotify.com/album/3S0f9Ok4DDuYRtKy0JPZ2v) | 4:07 |
 | 81 | [Back Where I Started](https://open.spotify.com/track/4GmCZ7NU6SHgJO0rL35ri6) | [Warren Haynes](https://open.spotify.com/artist/73iWh9WUMf0xK6cRkNJK4h) | [Million Voices Whisper \(Deluxe Edition\)](https://open.spotify.com/album/7Aqt7Vf9BtFCHEaJLpMA1T) | 4:21 |

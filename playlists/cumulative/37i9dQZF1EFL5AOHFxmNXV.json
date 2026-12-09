@@ -5427,6 +5427,28 @@
     },
     {
       "album": {
+        "name": "A Written Testimony",
+        "url": "https://open.spotify.com/album/0ZJt4dCoI19u71k37E1nQu"
+      },
+      "artists": [
+        {
+          "name": "J A Y E L E C T R O N I C A",
+          "url": "https://open.spotify.com/artist/0TkqXdyWLsssJH7okthMPQ"
+        },
+        {
+          "name": "Travis Scott",
+          "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168379,
+      "name": "The Blinding feat. Travis Scott",
+      "url": "https://open.spotify.com/track/3tnJIJVNuVziKgY38J2HZP"
+    },
+    {
+      "album": {
         "name": "PARTYMOBILE",
         "url": "https://open.spotify.com/album/3QqKeKqpxff3TwfcIPTo5a"
       },

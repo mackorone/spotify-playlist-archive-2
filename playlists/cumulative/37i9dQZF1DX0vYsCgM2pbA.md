@@ -4,7 +4,7 @@
 
 > Electronic music from AUS + NZ
 
-375 songs - 23 hr 2 min
+376 songs - 23 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -212,7 +212,7 @@
 | [MACHINE](https://open.spotify.com/track/0nGqpM1FC31Pnofc8K4b1h) | [Mild Minds](https://open.spotify.com/artist/3Ka3k9K2WStR52UJVtbJZW) | [MACHINE](https://open.spotify.com/album/44T3g6iiEfy2Sre3LPsBbA) | 3:17 | 2022-12-01 | 2025-04-02 |
 | [Make A Move](https://open.spotify.com/track/6GSuP1QSD91zZn7MpsLzOy) | [Winston Surfshirt](https://open.spotify.com/artist/61HS7DjYDQIkKSeGvpqmJh) | [Apple Crumble](https://open.spotify.com/album/2gTTDUCGpyBAnai2lJ1afr) | 3:35 | 2025-02-05 | 2025-10-17 |
 | [make it right](https://open.spotify.com/track/5YU7vzxKLzH2YVcDRNkfkH) | [upsidedownhead](https://open.spotify.com/artist/40ZjHfdes7hiAS1RXSP9EB), [Elmar](https://open.spotify.com/artist/7EHz93VYnMoRUKt46XUnom) | [make it right](https://open.spotify.com/album/7M0WcdxpnFqMU2KNyEp5SB) | 3:47 | 2025-04-08 | 2025-05-07 |
-| [Maroubra Villain \(feat\. Hellcat Speedracer\)](https://open.spotify.com/track/1bDwBMX4ssdrvWOmTi63Xz) | [Kobie Dee](https://open.spotify.com/artist/3hjzcsAgsPSXyF6zuAM4tO), [Hellcat Speedracer](https://open.spotify.com/artist/6lvertBSQwUlKgo9ZGPbZV) | [Maroubra Villain \(feat\. Hellcat Speedracer\)](https://open.spotify.com/album/1LjmAF05GIS7CBzTAsZWs7) | 3:04 | 2025-10-09 |  |
+| [Maroubra Villain \(feat\. Hellcat Speedracer\)](https://open.spotify.com/track/1bDwBMX4ssdrvWOmTi63Xz) | [Kobie Dee](https://open.spotify.com/artist/3hjzcsAgsPSXyF6zuAM4tO), [Hellcat Speedracer](https://open.spotify.com/artist/6lvertBSQwUlKgo9ZGPbZV) | [Maroubra Villain \(feat\. Hellcat Speedracer\)](https://open.spotify.com/album/1LjmAF05GIS7CBzTAsZWs7) | 3:04 | 2025-10-09 | 2026-12-09 |
 | [Mars](https://open.spotify.com/track/6nnrcbU87Zb6z11B5oWWBr) | [RONA.](https://open.spotify.com/artist/5RCdebItgr1WsBoXoGgPb6) | [Mars](https://open.spotify.com/album/3SKK32Dt2q8B4L7CAtViML) | 5:01 | 2025-11-20 | 2025-12-24 |
 | [may i have this dance](https://open.spotify.com/track/5Mrqn04grzdpucJgoYtqfs) | [Midnight Dance Party](https://open.spotify.com/artist/27CcPFsy79qUbXjqWSDkjj) | [may i have this dance](https://open.spotify.com/album/0hItfKP7cGQqLyQgoopNNw) | 3:02 | 2025-05-07 | 2025-07-04 |
 | [MDMA \(Caps Should Be A Human Right\)](https://open.spotify.com/track/6OQdZnSSapbrUhWv7Wg18Y) | [The Meeting Tree](https://open.spotify.com/artist/3wOBAJXJ4EFkcBPbaHnBPM) | [MDMA \(Caps Should Be A Human Right\)](https://open.spotify.com/album/4FnI8i77dSwbkXiDes7rhr) | 4:40 | 2022-12-01 | 2023-01-27 |
@@ -227,6 +227,7 @@
 | [Moth Love](https://open.spotify.com/track/0lP6dtgyfTtVcxJ1GVmIyA) | [1tbsp](https://open.spotify.com/artist/6G01WYFYF91rjG5LtwMhY4) | [Moth Love](https://open.spotify.com/album/3TmRBALTpwplqDDM4ZRPMr) | 3:22 | 2023-10-12 | 2023-11-17 |
 | [Move On](https://open.spotify.com/track/7u7EEK1938YLwisU38x8j8) | [Satin Jackets](https://open.spotify.com/artist/5Gn7NoCZvbVlGgtZMILRcv), [Panama](https://open.spotify.com/artist/3W9UldYu0xJcaOAw2SUTDI) | [Move On](https://open.spotify.com/album/26zYyUQZWrSkWggGmnqZ5f) | 4:26 | 2025-02-05 | 2025-09-10 |
 | [Move Ya Body](https://open.spotify.com/track/2XvL3AOBDXqgQljhj9ksm2) | [Lance Savali](https://open.spotify.com/artist/3BJfXq3PuHFiHrD6PcfpCd) | [Move Ya Body](https://open.spotify.com/album/0OzvqL4iqJa92nxgHs2mkN) | 2:55 | 2025-04-08 | 2025-10-09 |
+| [Muscles](https://open.spotify.com/track/1HQF4o9vjPLDIbe9c6z558) | [Banoffee](https://open.spotify.com/artist/0BZ0jp1b95bdcX23MZRU4A) | [Muscles](https://open.spotify.com/album/1PuNHCKstGVTrdCZe85oo5) | 3:05 | 2026-03-18 |  |
 | [My Vibe](https://open.spotify.com/track/7HFkxGzL9Opf1vMlaokRqC) | [Hutcher](https://open.spotify.com/artist/2nwnPxZXwF9Mfaik9pQNXI), [Alyzée](https://open.spotify.com/artist/7qVwsLEso0qnI6kYDjNWsO) | [My Vibe](https://open.spotify.com/album/4QrIXQCRIPqx2jLqUykSrY) | 2:41 | 2025-02-05 |  |
 | [Need U](https://open.spotify.com/track/6OAlog0TfLYgmT1LVXPOQU) | [Loods](https://open.spotify.com/artist/1uF7AFfGahplhiaHEy9NNl) | [Need U](https://open.spotify.com/album/06RiNKQaHus4Q0GD4aN2xT) | 3:22 | 2023-02-09 | 2023-04-07 |
 | [New Gold \(feat\. Tame Impala and Bootie Brown\) \- Dom Dolla Remix](https://open.spotify.com/track/2c3KCGq6UojB2c8UAFrRON) | [Gorillaz](https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [Dom Dolla](https://open.spotify.com/artist/205i7E8fNVfojowcQSfK9m), [Bootie Brown](https://open.spotify.com/artist/6GI3CJjT2bOnMfprCpjT1d) | [New Gold \(feat\. Tame Impala and Bootie Brown\) \[Dom Dolla Remix\]](https://open.spotify.com/album/7BVQ5jsPNkmQUnlOU0mg6e) | 4:34 | 2022-12-01 | 2025-04-09 |

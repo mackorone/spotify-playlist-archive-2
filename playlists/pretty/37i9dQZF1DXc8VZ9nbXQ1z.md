@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc8VZ9nbXQ1z.md) - [plain]
 
 > <a href="spotify:artist:6wMr4zKPrrR0UVz08WtUWc">Black Coffee</a>'s favorite tracks\. Updated regularly\. Curated by Black Coffee\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 239,296 likes - 30 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 239,356 likes - 30 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc8VZ9nbXQ1z.md) - [plain]
 | 29 | [Blur The Lights](https://open.spotify.com/track/4NLLGrdclcdRjSbb5ovupT) | [Ayden J](https://open.spotify.com/artist/1b9gw1kvcERZyK6reV59f6), [Rory Kite](https://open.spotify.com/artist/0MpirHzAFrvcH1fB1iiVy2) | [Blur The Lights](https://open.spotify.com/album/7rRUvUOcPAMqsGlPx7skif) | 3:53 |
 | 30 | [Obaba](https://open.spotify.com/track/3DeJEEwFGkxxtBBwXc3x0G) | [DJ PHENOM SA](https://open.spotify.com/artist/32pP40qRVZYWNVw401jWpW), [TRYPHONICK](https://open.spotify.com/artist/1atsrs6Zxl9l8D1KGbWoZ2), [6L4CK0 5'9](https://open.spotify.com/artist/5777SqadUctsi3Yac10Ill) | [Obaba](https://open.spotify.com/album/4GphTjK12P1UElFxEmw40s) | 7:03 |
 
-Snapshot ID: `AAAAAEhLW6b/h914l0wI9SH2nK/9i0IL`
+Snapshot ID: `AAAAANkDIScErQlc1UIl73gijm1rTaHe`

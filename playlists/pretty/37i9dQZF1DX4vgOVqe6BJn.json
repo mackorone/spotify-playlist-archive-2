@@ -1,6 +1,6 @@
 {
   "description": "The official soundtrack for EA SPORTS FC 27.",
-  "num_followers": 437571,
+  "num_followers": 437550,
   "original_name": "EA SPORTS FC 27 Official Soundtrack",
   "owner": {
     "name": "Spotify",
@@ -433,22 +433,6 @@
       "url": "https://open.spotify.com/track/3CZ0ba4RIVdv40FbjHpOEA"
     },
     {
-      "added_at": "2026-10-07 04:00:11",
-      "album": {
-        "name": "Dead Company",
-        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
-      },
-      "artists": [
-        {
-          "name": "Royal Blood",
-          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
-        }
-      ],
-      "duration_ms": 199555,
-      "name": "Dead Company",
-      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
-    },
-    {
       "added_at": "2026-09-25 16:48:56",
       "album": {
         "name": "DOLCE",
@@ -463,6 +447,22 @@
       "duration_ms": 201057,
       "name": "DOLCE",
       "url": "https://open.spotify.com/track/4Y8aEVWS9Wtc63EkEACjS4"
+    },
+    {
+      "added_at": "2026-10-07 04:00:11",
+      "album": {
+        "name": "Dead Company",
+        "url": "https://open.spotify.com/album/76Ef0MsA8Z7bhBlCQsowir"
+      },
+      "artists": [
+        {
+          "name": "Royal Blood",
+          "url": "https://open.spotify.com/artist/2S5hlvw4CMtMGswFtfdK15"
+        }
+      ],
+      "duration_ms": 199555,
+      "name": "Dead Company",
+      "url": "https://open.spotify.com/track/01oyX4Sq1w6ZpgeOUHdqsJ"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "El Hombre Planeta",
-        "url": "https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8"
-      },
-      "artists": [
-        {
-          "name": "Alcal\u00e1 Norte",
-          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
-        }
-      ],
-      "duration_ms": 232255,
-      "name": "El Hombre Planeta",
-      "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "FITNESS FIRST",
         "url": "https://open.spotify.com/album/62FuCq483syEgtWTFD03zP"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 165931,
       "name": "FITNESS FIRST",
       "url": "https://open.spotify.com/track/64FZ6XLObgyJwDQWkVU07k"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "El Hombre Planeta",
+        "url": "https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8"
+      },
+      "artists": [
+        {
+          "name": "Alcal\u00e1 Norte",
+          "url": "https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR"
+        }
+      ],
+      "duration_ms": 232255,
+      "name": "El Hombre Planeta",
+      "url": "https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Ready To Go",
-        "url": "https://open.spotify.com/album/5Nu0zhhhjLqMV9roSP6uhj"
-      },
-      "artists": [
-        {
-          "name": "Bradley Simpson",
-          "url": "https://open.spotify.com/artist/3zvWY9gE8cITnJz7vJeDDE"
-        }
-      ],
-      "duration_ms": 198000,
-      "name": "Ready To Go",
-      "url": "https://open.spotify.com/track/6KEIaqDtnIXKcDILpNbo9K"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "This Mirror Weighs a Ton/See Out Loud",
         "url": "https://open.spotify.com/album/53ZH0bU5CZ1QVfz92eImpl"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 296746,
       "name": "See Out Loud",
       "url": "https://open.spotify.com/track/0xPCZvjwl2myKKPhw4Rqhj"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Ready To Go",
+        "url": "https://open.spotify.com/album/5Nu0zhhhjLqMV9roSP6uhj"
+      },
+      "artists": [
+        {
+          "name": "Bradley Simpson",
+          "url": "https://open.spotify.com/artist/3zvWY9gE8cITnJz7vJeDDE"
+        }
+      ],
+      "duration_ms": 198000,
+      "name": "Ready To Go",
+      "url": "https://open.spotify.com/track/6KEIaqDtnIXKcDILpNbo9K"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "FIGURE IT OUT",
-        "url": "https://open.spotify.com/album/4jCKsyJs8tskfcov8TnhPC"
-      },
-      "artists": [
-        {
-          "name": "ZEP",
-          "url": "https://open.spotify.com/artist/72OZwUYL9lvmwBvvsstpIV"
-        }
-      ],
-      "duration_ms": 135000,
-      "name": "FIGURE IT OUT",
-      "url": "https://open.spotify.com/track/0ZNcMmQFfId5YbrwbGEcN1"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Torn",
         "url": "https://open.spotify.com/album/7Cdd128AeI1AD6oqE8uVVp"
       },
@@ -1083,6 +1067,22 @@
       "duration_ms": 162244,
       "name": "Platinum",
       "url": "https://open.spotify.com/track/7ErBuIxiS0pW775JYs8kFA"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "FIGURE IT OUT",
+        "url": "https://open.spotify.com/album/4jCKsyJs8tskfcov8TnhPC"
+      },
+      "artists": [
+        {
+          "name": "ZEP",
+          "url": "https://open.spotify.com/artist/72OZwUYL9lvmwBvvsstpIV"
+        }
+      ],
+      "duration_ms": 135000,
+      "name": "FIGURE IT OUT",
+      "url": "https://open.spotify.com/track/0ZNcMmQFfId5YbrwbGEcN1"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1239,22 +1239,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Motivation",
-        "url": "https://open.spotify.com/album/2yrs2NkdZBt3vxu2S5AZ7s"
-      },
-      "artists": [
-        {
-          "name": "Rylo & Le Prof",
-          "url": "https://open.spotify.com/artist/1BU6jib1ToNI7Lh7qxCRl4"
-        }
-      ],
-      "duration_ms": 162923,
-      "name": "Motivation",
-      "url": "https://open.spotify.com/track/0LpEb3Nz2TM0v6QCA2oMfu"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Chirotear",
         "url": "https://open.spotify.com/album/1VBlETVglxgCmCd9QsMBYL"
       },
@@ -1271,6 +1255,22 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "Motivation",
+        "url": "https://open.spotify.com/album/2yrs2NkdZBt3vxu2S5AZ7s"
+      },
+      "artists": [
+        {
+          "name": "Rylo & Le Prof",
+          "url": "https://open.spotify.com/artist/1BU6jib1ToNI7Lh7qxCRl4"
+        }
+      ],
+      "duration_ms": 162923,
+      "name": "Motivation",
+      "url": "https://open.spotify.com/track/0LpEb3Nz2TM0v6QCA2oMfu"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "You're Gonna Need A Little Music",
         "url": "https://open.spotify.com/album/3OVsFANxuVt1F4Ja2Vg3bO"
       },
@@ -1283,6 +1283,22 @@
       "duration_ms": 172068,
       "name": "Cherophobe Rock",
       "url": "https://open.spotify.com/track/59B6zKfTrcZ5Rj6itkAb1F"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Joga Bonito",
+        "url": "https://open.spotify.com/album/39i5d3bQBuVnOd2kTwflPw"
+      },
+      "artists": [
+        {
+          "name": "Non\u00f4",
+          "url": "https://open.spotify.com/artist/2izgj6WOKJsuCRCQUKOoVO"
+        }
+      ],
+      "duration_ms": 124372,
+      "name": "Joga Bonito",
+      "url": "https://open.spotify.com/track/2UHYoi6pW9N29YGXwWjhCb"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1311,22 +1327,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "Joga Bonito",
-        "url": "https://open.spotify.com/album/39i5d3bQBuVnOd2kTwflPw"
-      },
-      "artists": [
-        {
-          "name": "Non\u00f4",
-          "url": "https://open.spotify.com/artist/2izgj6WOKJsuCRCQUKOoVO"
-        }
-      ],
-      "duration_ms": 124372,
-      "name": "Joga Bonito",
-      "url": "https://open.spotify.com/track/2UHYoi6pW9N29YGXwWjhCb"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "DOPALOVA",
         "url": "https://open.spotify.com/album/1ljWrYpF8cvC6UeWyYszn9"
       },
@@ -1343,6 +1343,22 @@
       "duration_ms": 190036,
       "name": "Chat dans la nuit",
       "url": "https://open.spotify.com/track/4uDKCKUgF4H4yD3qRH8qOy"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "TRINITY",
+        "url": "https://open.spotify.com/album/48GuVeZZVvfy6lpdprJFlv"
+      },
+      "artists": [
+        {
+          "name": "Laylow",
+          "url": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
+        }
+      ],
+      "duration_ms": 176146,
+      "name": "MEGATRON",
+      "url": "https://open.spotify.com/track/1rLgNK4AuVQj5ZimlUkX9l"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1371,22 +1387,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "TRINITY",
-        "url": "https://open.spotify.com/album/48GuVeZZVvfy6lpdprJFlv"
-      },
-      "artists": [
-        {
-          "name": "Laylow",
-          "url": "https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S"
-        }
-      ],
-      "duration_ms": 176146,
-      "name": "MEGATRON",
-      "url": "https://open.spotify.com/track/1rLgNK4AuVQj5ZimlUkX9l"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "Aguar\u00e1chate",
         "url": "https://open.spotify.com/album/4VZJ6snqnaC0Z2eNrcbeSv"
       },
@@ -1399,22 +1399,6 @@
       "duration_ms": 156714,
       "name": "Aguar\u00e1chate",
       "url": "https://open.spotify.com/track/5zxQOlEtF759QnUzq43f7v"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "Adult DVD",
-        "url": "https://open.spotify.com/album/17BEYcycElkLNpRbd85OT7"
-      },
-      "artists": [
-        {
-          "name": "Adult DVD",
-          "url": "https://open.spotify.com/artist/1lT3vDbjqz299SxePec6ZG"
-        }
-      ],
-      "duration_ms": 205099,
-      "name": "Do As I Please",
-      "url": "https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1451,6 +1435,22 @@
       "duration_ms": 218306,
       "name": "Le Summerlove",
       "url": "https://open.spotify.com/track/5XwFXBpMTtxzAy9KniGwm6"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "Adult DVD",
+        "url": "https://open.spotify.com/album/17BEYcycElkLNpRbd85OT7"
+      },
+      "artists": [
+        {
+          "name": "Adult DVD",
+          "url": "https://open.spotify.com/artist/1lT3vDbjqz299SxePec6ZG"
+        }
+      ],
+      "duration_ms": 205099,
+      "name": "Do As I Please",
+      "url": "https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1743,22 +1743,6 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
-        "name": "M\u00e9tamorphose",
-        "url": "https://open.spotify.com/album/1qxF9yvJjQWy5n5q8ogzTf"
-      },
-      "artists": [
-        {
-          "name": "Jeanne Bonjour",
-          "url": "https://open.spotify.com/artist/69RTXNHpm2vfbE6xBVuC4u"
-        }
-      ],
-      "duration_ms": 161040,
-      "name": "M\u00e9tamorphose",
-      "url": "https://open.spotify.com/track/4e944pl9iuhnclBGxn2Fve"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
         "name": "I Want What I Want",
         "url": "https://open.spotify.com/album/4Y39p70moAouyUQ8RXVXZ3"
       },
@@ -1779,6 +1763,22 @@
       "duration_ms": 368256,
       "name": "I Want What I Want",
       "url": "https://open.spotify.com/track/1g7dC3xN9jXMfQpEkcvkqo"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
+        "name": "M\u00e9tamorphose",
+        "url": "https://open.spotify.com/album/1qxF9yvJjQWy5n5q8ogzTf"
+      },
+      "artists": [
+        {
+          "name": "Jeanne Bonjour",
+          "url": "https://open.spotify.com/artist/69RTXNHpm2vfbE6xBVuC4u"
+        }
+      ],
+      "duration_ms": 161040,
+      "name": "M\u00e9tamorphose",
+      "url": "https://open.spotify.com/track/4e944pl9iuhnclBGxn2Fve"
     },
     {
       "added_at": "2026-09-25 16:48:56",
@@ -1823,6 +1823,26 @@
     {
       "added_at": "2026-09-25 16:48:56",
       "album": {
+        "name": "The Runner",
+        "url": "https://open.spotify.com/album/2h7hFPWXL3oVSdo41PgTCh"
+      },
+      "artists": [
+        {
+          "name": "Carli",
+          "url": "https://open.spotify.com/artist/4TK1fbkiTG0inzHy7DlMgT"
+        },
+        {
+          "name": "Seinabo Sey",
+          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
+        }
+      ],
+      "duration_ms": 222960,
+      "name": "The Runner",
+      "url": "https://open.spotify.com/track/2Bn55HuKt3EhQ4AdBGKNAn"
+    },
+    {
+      "added_at": "2026-09-25 16:48:56",
+      "album": {
         "name": "APUESTA AL NEGRO",
         "url": "https://open.spotify.com/album/2Thjjg1KbIfaWJPyQpKnlu"
       },
@@ -1843,26 +1863,6 @@
       "duration_ms": 149677,
       "name": "POR ESTAS CALLES",
       "url": "https://open.spotify.com/track/41mPzEjgJiP3wifIO6H1tL"
-    },
-    {
-      "added_at": "2026-09-25 16:48:56",
-      "album": {
-        "name": "The Runner",
-        "url": "https://open.spotify.com/album/2h7hFPWXL3oVSdo41PgTCh"
-      },
-      "artists": [
-        {
-          "name": "Carli",
-          "url": "https://open.spotify.com/artist/4TK1fbkiTG0inzHy7DlMgT"
-        },
-        {
-          "name": "Seinabo Sey",
-          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
-        }
-      ],
-      "duration_ms": 222960,
-      "name": "The Runner",
-      "url": "https://open.spotify.com/track/2Bn55HuKt3EhQ4AdBGKNAn"
     },
     {
       "added_at": "2026-09-25 16:48:56",

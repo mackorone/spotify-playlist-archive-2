@@ -1,6 +1,6 @@
 {
   "description": "Les nouveaut\u00e9s rap franco sans fronti\u00e8res. Photo: Fl\u00e9au Dicaprio",
-  "num_followers": 25596,
+  "num_followers": 25602,
   "original_name": "Rap francophone",
   "owner": {
     "name": "Spotify",
@@ -907,26 +907,6 @@
     {
       "added_at": "2026-12-04 05:02:41",
       "album": {
-        "name": "BRACELET",
-        "url": "https://open.spotify.com/album/4L898G8nVXcQJ6hkc9NYw6"
-      },
-      "artists": [
-        {
-          "name": "Ninho",
-          "url": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
-        },
-        {
-          "name": "La Rvfleuze",
-          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
-        }
-      ],
-      "duration_ms": 170000,
-      "name": "BRACELET",
-      "url": "https://open.spotify.com/track/6S8erJASTt3KImpljxcQiR"
-    },
-    {
-      "added_at": "2026-12-04 05:02:41",
-      "album": {
         "name": "SPA",
         "url": "https://open.spotify.com/album/7DthnLIimaB9bJH6ABmbvd"
       },
@@ -943,6 +923,26 @@
       "duration_ms": 183307,
       "name": "SPA",
       "url": "https://open.spotify.com/track/5UpupDvr2w93ccnEmmhS5q"
+    },
+    {
+      "added_at": "2026-12-04 05:02:41",
+      "album": {
+        "name": "BRACELET",
+        "url": "https://open.spotify.com/album/4L898G8nVXcQJ6hkc9NYw6"
+      },
+      "artists": [
+        {
+          "name": "Ninho",
+          "url": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
+        },
+        {
+          "name": "La Rvfleuze",
+          "url": "https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN"
+        }
+      ],
+      "duration_ms": 170000,
+      "name": "BRACELET",
+      "url": "https://open.spotify.com/track/6S8erJASTt3KImpljxcQiR"
     },
     {
       "added_at": "2026-12-04 05:02:41",
@@ -1219,6 +1219,26 @@
     {
       "added_at": "2026-12-04 05:02:41",
       "album": {
+        "name": "AVEC MOI",
+        "url": "https://open.spotify.com/album/3mT7JQV1sTV81SKPxkq0OA"
+      },
+      "artists": [
+        {
+          "name": "RnBoi",
+          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
+        },
+        {
+          "name": "Nono La Grinta",
+          "url": "https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN"
+        }
+      ],
+      "duration_ms": 182000,
+      "name": "AVEC MOI",
+      "url": "https://open.spotify.com/track/2ZxulKXVUpatqUe0quNMtP"
+    },
+    {
+      "added_at": "2026-12-04 05:02:41",
+      "album": {
         "name": "Macronie",
         "url": "https://open.spotify.com/album/2wdiFkGKgrvWoPxg2uw9jO"
       },
@@ -1247,26 +1267,6 @@
       "duration_ms": 135793,
       "name": "BBL",
       "url": "https://open.spotify.com/track/3zoUavHhrlojdvFOxZo1Ny"
-    },
-    {
-      "added_at": "2026-12-04 05:02:41",
-      "album": {
-        "name": "AVEC MOI",
-        "url": "https://open.spotify.com/album/3mT7JQV1sTV81SKPxkq0OA"
-      },
-      "artists": [
-        {
-          "name": "RnBoi",
-          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
-        },
-        {
-          "name": "Nono La Grinta",
-          "url": "https://open.spotify.com/artist/4P2HohWBtvSxxwabNDdYXN"
-        }
-      ],
-      "duration_ms": 182000,
-      "name": "AVEC MOI",
-      "url": "https://open.spotify.com/track/2ZxulKXVUpatqUe0quNMtP"
     },
     {
       "added_at": "2026-12-04 05:02:41",
@@ -1519,6 +1519,22 @@
     {
       "added_at": "2026-12-04 05:02:41",
       "album": {
+        "name": "On s'en remettra",
+        "url": "https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx"
+      },
+      "artists": [
+        {
+          "name": "Bigflo & Oli",
+          "url": "https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs"
+        }
+      ],
+      "duration_ms": 184073,
+      "name": "On s'en remettra",
+      "url": "https://open.spotify.com/track/7JvzRToaM519jq828PQtX2"
+    },
+    {
+      "added_at": "2026-12-04 05:02:41",
+      "album": {
         "name": "Ch\u00e9rie coco",
         "url": "https://open.spotify.com/album/2BrEGJdhqggfkJeFe8OMnU"
       },
@@ -1551,34 +1567,18 @@
     {
       "added_at": "2026-12-04 05:02:41",
       "album": {
-        "name": "On s'en remettra",
-        "url": "https://open.spotify.com/album/0qVfilKlmNjBrjeR2jSugx"
+        "name": "PEACE & LOVE",
+        "url": "https://open.spotify.com/album/6worZ4R26M8bcFOM1shkx8"
       },
       "artists": [
         {
-          "name": "Bigflo & Oli",
-          "url": "https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs"
+          "name": "TIF",
+          "url": "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH"
         }
       ],
-      "duration_ms": 184073,
-      "name": "On s'en remettra",
-      "url": "https://open.spotify.com/track/7JvzRToaM519jq828PQtX2"
-    },
-    {
-      "added_at": "2026-12-04 05:02:41",
-      "album": {
-        "name": "XXX",
-        "url": "https://open.spotify.com/album/4u1g17fxbFOwgKPtFkIKrx"
-      },
-      "artists": [
-        {
-          "name": "Orelsan",
-          "url": "https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN"
-        }
-      ],
-      "duration_ms": 130985,
-      "name": "XXX",
-      "url": "https://open.spotify.com/track/5mtzwk6cwqNgxCS6TCtOrv"
+      "duration_ms": 371519,
+      "name": "PEACE & LOVE",
+      "url": "https://open.spotify.com/track/4WSjxXJNib6j3DJt8NWcD6"
     },
     {
       "added_at": "2026-12-04 05:02:41",
@@ -1599,6 +1599,22 @@
     {
       "added_at": "2026-12-04 05:02:41",
       "album": {
+        "name": "XXX",
+        "url": "https://open.spotify.com/album/4u1g17fxbFOwgKPtFkIKrx"
+      },
+      "artists": [
+        {
+          "name": "Orelsan",
+          "url": "https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN"
+        }
+      ],
+      "duration_ms": 130985,
+      "name": "XXX",
+      "url": "https://open.spotify.com/track/5mtzwk6cwqNgxCS6TCtOrv"
+    },
+    {
+      "added_at": "2026-12-04 05:02:41",
+      "album": {
         "name": "Chanel",
         "url": "https://open.spotify.com/album/5STY0vbcKegoAdYnOMuBZe"
       },
@@ -1611,22 +1627,6 @@
       "duration_ms": 148636,
       "name": "Chanel",
       "url": "https://open.spotify.com/track/3TKi9R2cUg56cLTym2SmjS"
-    },
-    {
-      "added_at": "2026-12-04 05:02:41",
-      "album": {
-        "name": "PEACE & LOVE",
-        "url": "https://open.spotify.com/album/6worZ4R26M8bcFOM1shkx8"
-      },
-      "artists": [
-        {
-          "name": "TIF",
-          "url": "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH"
-        }
-      ],
-      "duration_ms": 371519,
-      "name": "PEACE & LOVE",
-      "url": "https://open.spotify.com/track/4WSjxXJNib6j3DJt8NWcD6"
     },
     {
       "added_at": "2026-12-04 05:02:41",
@@ -1711,22 +1711,6 @@
     {
       "added_at": "2026-12-04 05:02:41",
       "album": {
-        "name": "NZELA",
-        "url": "https://open.spotify.com/album/38rowpiWYFIVqvrL6UFK7s"
-      },
-      "artists": [
-        {
-          "name": "SDM",
-          "url": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
-        }
-      ],
-      "duration_ms": 191013,
-      "name": "NZELA",
-      "url": "https://open.spotify.com/track/1xBS5qYuqGDF4nTlgItgcq"
-    },
-    {
-      "added_at": "2026-12-04 05:02:41",
-      "album": {
         "name": "No Bonjour",
         "url": "https://open.spotify.com/album/1fEy51lmY7SXqeY61EfPsV"
       },
@@ -1739,6 +1723,22 @@
       "duration_ms": 135864,
       "name": "No Bonjour",
       "url": "https://open.spotify.com/track/5ujjATR8Sz4wSnibGw67nj"
+    },
+    {
+      "added_at": "2026-12-04 05:02:41",
+      "album": {
+        "name": "NZELA",
+        "url": "https://open.spotify.com/album/38rowpiWYFIVqvrL6UFK7s"
+      },
+      "artists": [
+        {
+          "name": "SDM",
+          "url": "https://open.spotify.com/artist/0LKAV3zJ8a8AIGnyc5OvfB"
+        }
+      ],
+      "duration_ms": 191013,
+      "name": "NZELA",
+      "url": "https://open.spotify.com/track/1xBS5qYuqGDF4nTlgItgcq"
     },
     {
       "added_at": "2026-12-04 05:02:41",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 
 > The new wave of Garage \- an evolution of the classic UK dancefloor sound\. Cover: Interplanetary Criminal
 
-[Spotify](https://open.spotify.com/user/spotify) - 111,860 likes - 70 songs - 3 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 111,879 likes - 70 songs - 3 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,14 +60,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 50 | [peace at last](https://open.spotify.com/track/1SCUmSPjcyCBVgZnk3Eors) | [Jeshi](https://open.spotify.com/artist/0q8eApZJs5WDBxayY9769C), [Ineffekt](https://open.spotify.com/artist/4gjrK1MHgJnPCESuzMtWXg) | [Headrush](https://open.spotify.com/album/64VjvjjkwoSzzUMjL3A2Ur) | 3:00 |
 | 51 | [Prang](https://open.spotify.com/track/6vqSvnpMuFxuXDctv46Ss3) | [DJ Jackum](https://open.spotify.com/artist/0d44JahSUHqjM6UTn1y8IX) | [Prang](https://open.spotify.com/album/58oShmjtbxdrrRiU9T9Gi4) | 4:12 |
 | 52 | [ur world](https://open.spotify.com/track/6sebQAJWYYNyRwHLIeDvko) | [Oppidan](https://open.spotify.com/artist/338p7qzZTDJSHJzSjIZMFK), [Pocket](https://open.spotify.com/artist/2VizsdU66dsMBEg8h4Vkzo) | [ur world](https://open.spotify.com/album/0PYMW2KuyFzeeSThG5wAny) | 3:08 |
-| 53 | [Bludz & Cripz](https://open.spotify.com/track/09N6zRXA3FuLciYUnDCM4q) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf) | [Bludz & Cripz](https://open.spotify.com/album/4gbKRAMWJN9Q73TWbjUnTl) | 2:29 |
-| 54 | [SMOOTH](https://open.spotify.com/track/4OizxOdBbiKXPFAHTVb8vp) | [Ben Gerrans](https://open.spotify.com/artist/6RBIwzXCWcZJwfNTSHPZ5Z) | [SMOOTH](https://open.spotify.com/album/2iaDVU4Xd8caSSlFJVgJbV) | 3:24 |
+| 53 | [SMOOTH](https://open.spotify.com/track/4OizxOdBbiKXPFAHTVb8vp) | [Ben Gerrans](https://open.spotify.com/artist/6RBIwzXCWcZJwfNTSHPZ5Z) | [SMOOTH](https://open.spotify.com/album/2iaDVU4Xd8caSSlFJVgJbV) | 3:24 |
+| 54 | [Bludz & Cripz](https://open.spotify.com/track/09N6zRXA3FuLciYUnDCM4q) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf) | [Bludz & Cripz](https://open.spotify.com/album/4gbKRAMWJN9Q73TWbjUnTl) | 2:29 |
 | 55 | [linea rossa](https://open.spotify.com/track/5Zxs47wrNNldpeXprV1q3K) | [Jeshi](https://open.spotify.com/artist/0q8eApZJs5WDBxayY9769C), [Cameo Blush](https://open.spotify.com/artist/2Lx2CAHHQ2IC1iXjS6Y70v) | [linea rossa](https://open.spotify.com/album/7rzG9m326lh7XqH9n5Yk89) | 3:25 |
 | 56 | [Tek Time](https://open.spotify.com/track/1Y2ozORhzgDsltbTYwuSWm) | [KURUPT FM](https://open.spotify.com/artist/0xGKzZ3narAei6wzYhMp1Q) | [Tek Time](https://open.spotify.com/album/2BiqAVcRcqcD4SjaXtCo4L) | 2:41 |
 | 57 | [GET ON IT](https://open.spotify.com/track/5OQaJTP80UW6G6IpNKueVx) | [IN PARALLEL](https://open.spotify.com/artist/6xaiGRpXAB9JdoSy3gzw4H) | [GET ON IT](https://open.spotify.com/album/4i5aocSQ5i8ME7kFmAYBe0) | 3:07 |
 | 58 | [Come Back To Me](https://open.spotify.com/track/37MdMMy0HtWrPELvMg2lMl) | [Gentlemens Club](https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO) | [Come Back To Me](https://open.spotify.com/album/0EU7Tpq1343mpsaWqNhB4A) | 2:55 |
-| 59 | [Just The Way You Are \- Paige Tomlinson Remix](https://open.spotify.com/track/2tazKVVJBWqFOAAlFzfQe5) | [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw), [Paige Tomlinson](https://open.spotify.com/artist/5ADZw92wug6Jlx6oxL3b66) | [Just The Way You Are \(Remixes Part Two\)](https://open.spotify.com/album/7IuJ75kkCYnCnXg5EBS2Fi) | 2:56 |
-| 60 | [Naughties](https://open.spotify.com/track/7zzQAlN6An9YQfIK7KT8DP) | [KiLLOWEN](https://open.spotify.com/artist/1DjYfGxpROAacO07tajyAO) | [Naughties](https://open.spotify.com/album/3vtgWRCNRarRGSj1nFDofe) | 2:26 |
+| 59 | [Naughties](https://open.spotify.com/track/7zzQAlN6An9YQfIK7KT8DP) | [KiLLOWEN](https://open.spotify.com/artist/1DjYfGxpROAacO07tajyAO) | [Naughties](https://open.spotify.com/album/3vtgWRCNRarRGSj1nFDofe) | 2:26 |
+| 60 | [Just The Way You Are \- Paige Tomlinson Remix](https://open.spotify.com/track/2tazKVVJBWqFOAAlFzfQe5) | [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw), [Paige Tomlinson](https://open.spotify.com/artist/5ADZw92wug6Jlx6oxL3b66) | [Just The Way You Are \(Remixes Part Two\)](https://open.spotify.com/album/7IuJ75kkCYnCnXg5EBS2Fi) | 2:56 |
 | 61 | [Weapon](https://open.spotify.com/track/5YzbbmGGzUbL4Uc0a61uir) | [KURUPT FM](https://open.spotify.com/artist/0xGKzZ3narAei6wzYhMp1Q) | [GDWDMA](https://open.spotify.com/album/3DznN9CYfsUcIDqDJnszUq) | 3:01 |
 | 62 | [Cru](https://open.spotify.com/track/41Oa5fohSoOoJeAGXEFROw) | [TOM LECHEF](https://open.spotify.com/artist/0saQAX63InOdwPBfJhj5wd) | [Cru](https://open.spotify.com/album/5de3SMpwYt1g6z2lam3cCU) | 3:30 |
 | 63 | [Twizted](https://open.spotify.com/track/4hZ17ryjXAq6OjpoH3CSke) | [ATW](https://open.spotify.com/artist/69Nx0ikrUq0IMY7aJMt4V6), [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI), [Main Phase](https://open.spotify.com/artist/0cVit0XTp4KB738vqWkUZ3) | [Twizted](https://open.spotify.com/album/6trB3dbxRummr0pcx1dUpz) | 4:44 |
@@ -77,6 +77,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 67 | [Take Me Up](https://open.spotify.com/track/1f9NLjlCaWJdeGFh4srqX3) | [KING BOOO!](https://open.spotify.com/artist/4Qazcx4lvMEqKhOspj4Mb9) | [Take Me Up](https://open.spotify.com/album/56DdGmW9V0Ei6p3gNjwAlw) | 3:50 |
 | 68 | [Pingers](https://open.spotify.com/track/4NnHBVMaaNLXJ9oZKGK08k) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [CASISDEAD](https://open.spotify.com/artist/0n7CYdHaJm01NFXRhwbbKs) | [Pingers](https://open.spotify.com/album/48Gg8EbVBCsBpQAgfHl7ek) | 3:13 |
 | 69 | [How U Like It](https://open.spotify.com/track/2m5eQrQ360a64jfqE0Jfpk) | [Champion](https://open.spotify.com/artist/3cHya45cxGzLYIPg2LRCCR), [Jolie P](https://open.spotify.com/artist/7LoympcZMyx1ySTpekLmzB) | [How U Like It](https://open.spotify.com/album/1hQgnhgVqmcj0qeRrpjnB6) | 2:36 |
-| 70 | [WARNING](https://open.spotify.com/track/5coJwd09YfDIbyQdr99dyN) | [FUZION](https://open.spotify.com/artist/6Onz7lRkfK9vCyZDEKoFmB), [MAMI](https://open.spotify.com/artist/0HbvIwq1mKjgFSVo6j5HSk) | [WARNING](https://open.spotify.com/album/3EQzXa98IJwsQGTqpZyhnO) | 2:18 |
+| 70 | [Deep In My Soul](https://open.spotify.com/track/5658wvpzVBWvINv0C2qaMd) | [Joe Hunt](https://open.spotify.com/artist/6GZR8ecgFdUz69ADiMz1Yf) | [Deep In My Soul](https://open.spotify.com/album/1uJhG1ElrTyayfdykrRzvW) | 2:55 |
 
 Snapshot ID: `AAAAAMGt53pZG5JqPuktGRfnih5fOhPq`

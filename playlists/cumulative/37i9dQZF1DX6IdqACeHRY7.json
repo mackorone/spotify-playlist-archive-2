@@ -142,7 +142,7 @@
       ],
       "date_added": "2020-10-06",
       "date_added_asterisk": true,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 159680,
       "name": "Alice",
       "url": "https://open.spotify.com/track/2lXNibPcBjxEqtMfV15Mv2"
@@ -7730,6 +7730,24 @@
       "duration_ms": 137400,
       "name": "T\u00c6T P\u00c5 (feat. Delara)",
       "url": "https://open.spotify.com/track/7v30u3hUBxW0NhbYHazNDg"
+    },
+    {
+      "album": {
+        "name": "un hommage",
+        "url": "https://open.spotify.com/album/4Ydw6xK3N8zsLkmNC7Loxz"
+      },
+      "artists": [
+        {
+          "name": "andreas odbjerg",
+          "url": "https://open.spotify.com/artist/6aHaYKL09sA8L260zXNlVR"
+        }
+      ],
+      "date_added": "2026-05-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155290,
+      "name": "ude af mine h\u00e6nder",
+      "url": "https://open.spotify.com/track/44YfYkyZ83Ct1P75g0W84w"
     },
     {
       "album": {

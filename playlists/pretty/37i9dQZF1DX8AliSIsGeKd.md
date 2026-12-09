@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: Dominique Jardin
 
-[Spotify](https://open.spotify.com/user/spotify) - 762,122 likes - 90 songs - 6 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 762,180 likes - 90 songs - 6 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 2 | [Ce Soir](https://open.spotify.com/track/7LQGrmsb9GV0yAcfMbajY5) | [Karla Blum](https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO) | [Ce Soir](https://open.spotify.com/album/1CQjnCZAiekD3CIFjrPra7) | 3:00 |
 | 3 | [Flexion](https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5) | [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8), [Samm](https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0), [AN21](https://open.spotify.com/artist/3wPBMtzFP84b7UN786Sxhn) | [Flexion](https://open.spotify.com/album/4CI9vOqg6i7PXi7XvHdwpi) | 4:43 |
 | 4 | [Til The Sun Comes Up](https://open.spotify.com/track/4DgPInOBtsoPJ9j65Kux4p) | [TH;EN](https://open.spotify.com/artist/6UbcuFp6HP6InTAbPASxff), [Carlo Whale](https://open.spotify.com/artist/42J0pSvJGXvErpfYL1Nodj) | [NEXT](https://open.spotify.com/album/2Un7shCgpuy0G8EUsFCB28) | 3:20 |
-| 5 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol), [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
+| 5 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN), [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
 | 6 | [Eruption](https://open.spotify.com/track/0sXLUA2dwnWJ0GiqT8qASp) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Eruption](https://open.spotify.com/album/1mloUrNLT3A1AoHwSH4viF) | 3:12 |
 | 7 | [Deserve](https://open.spotify.com/track/6qFeaazNLWmQkyxPbawCSU) | [Philipp Lake](https://open.spotify.com/artist/1O6uzBR9eeNjNx7tDDXsZH) | [Deserve](https://open.spotify.com/album/0iVfbIqgcAF2bEakAZT7NF) | 3:07 |
 | 8 | [Flip\-Flop](https://open.spotify.com/track/3oGAI0AXN40PPcPQ69U9bc) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy) | [Christmas Mix 2025](https://open.spotify.com/album/04fU6KFLR3mePJnJuX9oUH) | 7:04 |

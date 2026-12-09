@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 
 > Le meilleur du rap africain francophone\. Photo : TRK.
 
-[Spotify](https://open.spotify.com/user/spotify) - 81,635 likes - 50 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 81,681 likes - 50 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3oRZ26ZzwxF.md) - [plain]
 | 49 | [Blue Sky](https://open.spotify.com/track/0C34YOH9c2jQp2EJXiIW4W) | [Dayo Lamar](https://open.spotify.com/artist/05bfMROifJpylezJUnm10j) | [Creme Star](https://open.spotify.com/album/2qYHjeL3xWVQvBAgx3M7Ho) | 2:10 |
 | 50 | [Tabaski](https://open.spotify.com/track/5h2Aa4FDX93iruIlHnvLHK) | [Kemi2vinci4Real](https://open.spotify.com/artist/3dPlbHnwcIRXl3XJTcwXHx), [LiFkA](https://open.spotify.com/artist/11ASLEHxfoDIC9s2rVDFAf), [Nassir\-Kélian](https://open.spotify.com/artist/6eDlwdr1mDGyPA1SEva6by) | [Davinci code](https://open.spotify.com/album/6IM2bKqqxb2pGakSUcxSI5) | 2:43 |
 
-Snapshot ID: `AAAAAHZYnCQeqQ4hAPtGWxM6/Qk+p7jg`
+Snapshot ID: `AAAAAFdAR7WE+Q0EmToO3gBj6UrWaqLm`

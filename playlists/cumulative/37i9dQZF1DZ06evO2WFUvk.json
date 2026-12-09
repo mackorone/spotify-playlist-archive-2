@@ -615,6 +615,24 @@
     },
     {
       "album": {
+        "name": "Put Your Hands In The Air",
+        "url": "https://open.spotify.com/album/6HEquqLVLvBvRqCKy9YAmV"
+      },
+      "artists": [
+        {
+          "name": "Rodrigo Gonzalez",
+          "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206286,
+      "name": "Put Your Hands In The Air",
+      "url": "https://open.spotify.com/track/3dpMAqAAQJKwf8vGrxHk2f"
+    },
+    {
+      "album": {
         "name": "Hurbanistorias",
         "url": "https://open.spotify.com/album/1o8wNJhnLL493SfrM5McrY"
       },

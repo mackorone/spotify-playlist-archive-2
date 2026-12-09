@@ -2,15 +2,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9tPFwDMOaN1.md) - [plain]
 
 ### [K\-Pop ON! \(온\)](https://open.spotify.com/playlist/37i9dQZF1DX9tPFwDMOaN1)
 
-> The new & hottest K\-Pop is here! \(Cover: TAEYEON\)
+> The new & hottest K\-Pop is here! \(Cover: CODE KUNST\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,121,040 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,120,249 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Unspecial](https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b) | [TAEYEON](https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu) | [Unspecial \- The 4th Album](https://open.spotify.com/album/74DzVwNZTd7U8g15V71tNQ) | 3:18 |
-| 2 | [Lowkey](https://open.spotify.com/track/5P7LMsQ1c3zMO5GhPBKzJn) | [PLAVE](https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG), [RIIZE](https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX) | [Lowkey](https://open.spotify.com/album/14r2h9a9T8Fl2Uvnp6tgIm) | 3:08 |
-| 3 | [Love is Blind \(Feat\. Jung Kook of BTS\)](https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7) | [CODE KUNST](https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ), [Jung Kook](https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc) | [Prankstar](https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah) | 3:18 |
+| 1 | [Love is Blind \(Feat\. Jung Kook of BTS\)](https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7) | [CODE KUNST](https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ), [Jung Kook](https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc) | [Prankstar](https://open.spotify.com/album/2I2DbkSLXDCCo097uevmah) | 3:18 |
+| 2 | [Unspecial](https://open.spotify.com/track/7dvxFnqujilfkzyHkfht5b) | [TAEYEON](https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu) | [Unspecial \- The 4th Album](https://open.spotify.com/album/74DzVwNZTd7U8g15V71tNQ) | 3:18 |
+| 3 | [Lowkey](https://open.spotify.com/track/5P7LMsQ1c3zMO5GhPBKzJn) | [PLAVE](https://open.spotify.com/artist/0k2zyzGq6HX383VlMBOvRG), [RIIZE](https://open.spotify.com/artist/2jOm3cYujQx6o1dxuiuqaX) | [Lowkey](https://open.spotify.com/album/14r2h9a9T8Fl2Uvnp6tgIm) | 3:08 |
 | 4 | [Magic \- From "Hexed"/Korean Single Version](https://open.spotify.com/track/5F4jHplEDoigl1aGuBQMCb) | [RESCENE](https://open.spotify.com/artist/5deOsjuFTKrNMJW3rKuL8S) | [Magic](https://open.spotify.com/album/7epFU2M4r6gD6x0UhmJJMn) | 3:47 |
 | 5 | [Angel Bite](https://open.spotify.com/track/62pmQMfcm1leFyeKRfSaDq) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [PERFECT STORM](https://open.spotify.com/album/0GiFQ9l5vsV257q8URl6XJ) | 2:33 |
 | 6 | [GiiiRIP](https://open.spotify.com/track/4i115Ijs5MbfNBYpNsM0Sq) | [BIGBANG](https://open.spotify.com/artist/4Kxlr1PRlDKEB0ekOCyHgX) | [GiiiRIP](https://open.spotify.com/album/4569jF2yYaWMvXuj3dDvFD) | 2:44 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9tPFwDMOaN1.md) - [plain]
 | 49 | [ANIMAL](https://open.spotify.com/track/3U7iIHygNSOcjcL98KwHQg) | [BOYNEXTDOOR](https://open.spotify.com/artist/4hnHLgMSOiqERWBL4jINP1) | [HOME: DELUXE](https://open.spotify.com/album/7xB5Mzz9ScCgVHzzhx1sGq) | 2:26 |
 | 50 | [Hit 'Em](https://open.spotify.com/track/0oFpuvfX2uwcuIGTMJr2kt) | [MEOVV](https://open.spotify.com/artist/08hHTBHlv0WRXWlyrsb6Kv) | [BITE NOW](https://open.spotify.com/album/32HIl3ek92TZv3GEM0Spqi) | 2:48 |
 
-Snapshot ID: `AAAAAA6wBICDSr9QRV1t5qkm1TMpPQ8J`
+Snapshot ID: `AAAAAEx/Koq4+pn/agDjwA/7MXERPWWH`

@@ -1,6 +1,6 @@
 {
   "description": "La playlist \u00e0 la cool pour accompagner votre d\u00eener !",
-  "num_followers": 189182,
+  "num_followers": 189183,
   "original_name": "D\u00eener entre amis",
   "owner": {
     "name": "Spotify",
@@ -471,22 +471,6 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
-        "name": "WALLFLOWER",
-        "url": "https://open.spotify.com/album/2qTsxiYvMYv1uJIzcj29Ao"
-      },
-      "artists": [
-        {
-          "name": "Dominic Fike",
-          "url": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
-        }
-      ],
-      "duration_ms": 178334,
-      "name": "WALLFLOWER",
-      "url": "https://open.spotify.com/track/0IeBxP5BlIH2BDhQYVsRq3"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
         "name": "In The Dark",
         "url": "https://open.spotify.com/album/6FuHnw9KkeYH6TSJaNOlto"
       },
@@ -499,6 +483,22 @@
       "duration_ms": 204026,
       "name": "54-46 Was My Number",
       "url": "https://open.spotify.com/track/1q8gelFgFYUwoWpQV7WNCe"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "WALLFLOWER",
+        "url": "https://open.spotify.com/album/2qTsxiYvMYv1uJIzcj29Ao"
+      },
+      "artists": [
+        {
+          "name": "Dominic Fike",
+          "url": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
+        }
+      ],
+      "duration_ms": 178334,
+      "name": "WALLFLOWER",
+      "url": "https://open.spotify.com/track/0IeBxP5BlIH2BDhQYVsRq3"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -555,22 +555,6 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
-        "name": "Is It That Deep?",
-        "url": "https://open.spotify.com/album/60Jot68Vp3ZpUhsiaxGrfZ"
-      },
-      "artists": [
-        {
-          "name": "Cat Burns",
-          "url": "https://open.spotify.com/artist/6WFDpw4u23uSpon4BHvFRn"
-        }
-      ],
-      "duration_ms": 171156,
-      "name": "Is It That Deep?",
-      "url": "https://open.spotify.com/track/0IAHJ9bxdoF56QbLIUEv9t"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
         "name": "I Got Dem Ol' Kozmic Blues Again Mama!",
         "url": "https://open.spotify.com/album/5rFRfDq52l2l5RtS5kxA9A"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 221790,
       "name": "Maybe",
       "url": "https://open.spotify.com/track/0xGSeBsG4V8Scc5YqpZQ66"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "Is It That Deep?",
+        "url": "https://open.spotify.com/album/60Jot68Vp3ZpUhsiaxGrfZ"
+      },
+      "artists": [
+        {
+          "name": "Cat Burns",
+          "url": "https://open.spotify.com/artist/6WFDpw4u23uSpon4BHvFRn"
+        }
+      ],
+      "duration_ms": 171156,
+      "name": "Is It That Deep?",
+      "url": "https://open.spotify.com/track/0IAHJ9bxdoF56QbLIUEv9t"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -863,22 +863,6 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
-        "name": "Isteri",
-        "url": "https://open.spotify.com/album/5J3L8ukBVqikwoSN9Mv5sk"
-      },
-      "artists": [
-        {
-          "name": "Ours Samplus",
-          "url": "https://open.spotify.com/artist/0XtVN1QaB7vYRpw4qEIRt0"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "Spell on You",
-      "url": "https://open.spotify.com/track/5w2zI2TnxiP4DMcsA0P30M"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
         "name": "don't wait",
         "url": "https://open.spotify.com/album/0XZ78ADNKmKXWGKBLXDqJq"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 261525,
       "name": "don't wait",
       "url": "https://open.spotify.com/track/7JpTYpqfsBv3EDGsuCzCDk"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "Isteri",
+        "url": "https://open.spotify.com/album/5J3L8ukBVqikwoSN9Mv5sk"
+      },
+      "artists": [
+        {
+          "name": "Ours Samplus",
+          "url": "https://open.spotify.com/artist/0XtVN1QaB7vYRpw4qEIRt0"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "Spell on You",
+      "url": "https://open.spotify.com/track/5w2zI2TnxiP4DMcsA0P30M"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
-        "name": "Exit Wounds",
-        "url": "https://open.spotify.com/album/6PQDSp0rzDXHqHbP9jmwgr"
-      },
-      "artists": [
-        {
-          "name": "Spacey Jane",
-          "url": "https://open.spotify.com/artist/6V70yeZQCoSR2M3fyW8qiA"
-        }
-      ],
-      "duration_ms": 211233,
-      "name": "East Village",
-      "url": "https://open.spotify.com/track/4u7PldCNunQc6vehxJbgVB"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
         "name": "The Banjo Song",
         "url": "https://open.spotify.com/album/1FElMhQ7y5kl7DhW6e1rDn"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 229760,
       "name": "The Banjo Song",
       "url": "https://open.spotify.com/track/2SAbtWqrD3YT4oHq993bq1"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "Exit Wounds",
+        "url": "https://open.spotify.com/album/6PQDSp0rzDXHqHbP9jmwgr"
+      },
+      "artists": [
+        {
+          "name": "Spacey Jane",
+          "url": "https://open.spotify.com/artist/6V70yeZQCoSR2M3fyW8qiA"
+        }
+      ],
+      "duration_ms": 211233,
+      "name": "East Village",
+      "url": "https://open.spotify.com/track/4u7PldCNunQc6vehxJbgVB"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
-        "name": "Sacatela",
-        "url": "https://open.spotify.com/album/06nue4Ry0BmfBW1aX3RWNe"
-      },
-      "artists": [
-        {
-          "name": "La Femme",
-          "url": "https://open.spotify.com/artist/5VTWoYYizcOY3uIKnxeCGI"
-        }
-      ],
-      "duration_ms": 172026,
-      "name": "Sacatela",
-      "url": "https://open.spotify.com/track/7AQSnI0NylqRyXJTvN1Aku"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
         "name": "Angus & Julia Stone",
         "url": "https://open.spotify.com/album/3VT2E4zmRmdn1EZw5U4HK6"
       },
@@ -1219,6 +1203,22 @@
       "duration_ms": 248526,
       "name": "Grizzly Bear",
       "url": "https://open.spotify.com/track/2vnY0rNwecUTknZyEpJbZR"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "Sacatela",
+        "url": "https://open.spotify.com/album/06nue4Ry0BmfBW1aX3RWNe"
+      },
+      "artists": [
+        {
+          "name": "La Femme",
+          "url": "https://open.spotify.com/artist/5VTWoYYizcOY3uIKnxeCGI"
+        }
+      ],
+      "duration_ms": 172026,
+      "name": "Sacatela",
+      "url": "https://open.spotify.com/track/7AQSnI0NylqRyXJTvN1Aku"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -1315,22 +1315,6 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
-        "name": "BATMAN",
-        "url": "https://open.spotify.com/album/6uARLMmJtcFedhaCV500Sj"
-      },
-      "artists": [
-        {
-          "name": "Steve Ibrahim",
-          "url": "https://open.spotify.com/artist/0LO2e5fJCBLFn4Ua1IPszs"
-        }
-      ],
-      "duration_ms": 226749,
-      "name": "BATMAN",
-      "url": "https://open.spotify.com/track/6xbm3SABfyvW2MQD4wj5Bd"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
         "name": "Something Greater",
         "url": "https://open.spotify.com/album/5fDHcialBAmkKlUX5Y0iDs"
       },
@@ -1343,6 +1327,22 @@
       "duration_ms": 185532,
       "name": "Lighter",
       "url": "https://open.spotify.com/track/73G8ZtYtyxqBZe7ygEZNvj"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "BATMAN",
+        "url": "https://open.spotify.com/album/6uARLMmJtcFedhaCV500Sj"
+      },
+      "artists": [
+        {
+          "name": "Steve Ibrahim",
+          "url": "https://open.spotify.com/artist/0LO2e5fJCBLFn4Ua1IPszs"
+        }
+      ],
+      "duration_ms": 226749,
+      "name": "BATMAN",
+      "url": "https://open.spotify.com/track/6xbm3SABfyvW2MQD4wj5Bd"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -1367,6 +1367,26 @@
       "duration_ms": 253466,
       "name": "All My Love",
       "url": "https://open.spotify.com/track/4lgq1xbQyT2vsMQNOreCij"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
+        "name": "Easy",
+        "url": "https://open.spotify.com/album/6mZ3kf7UV8emw4rlhntkLL"
+      },
+      "artists": [
+        {
+          "name": "Isaac Delusion",
+          "url": "https://open.spotify.com/artist/2HGAZDmVV3GAH4XFAZdvSG"
+        },
+        {
+          "name": "Muddy Monk",
+          "url": "https://open.spotify.com/artist/5rv6OYiDFLm0gQ8wbihOib"
+        }
+      ],
+      "duration_ms": 180536,
+      "name": "Easy",
+      "url": "https://open.spotify.com/track/10Pxd7vIJn8SGlkNMsO7gE"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -1399,26 +1419,6 @@
       "duration_ms": 189937,
       "name": "Golden Age",
       "url": "https://open.spotify.com/track/7rRXt8s4ZrG4qRpWcgURzl"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
-        "name": "Easy",
-        "url": "https://open.spotify.com/album/6mZ3kf7UV8emw4rlhntkLL"
-      },
-      "artists": [
-        {
-          "name": "Isaac Delusion",
-          "url": "https://open.spotify.com/artist/2HGAZDmVV3GAH4XFAZdvSG"
-        },
-        {
-          "name": "Muddy Monk",
-          "url": "https://open.spotify.com/artist/5rv6OYiDFLm0gQ8wbihOib"
-        }
-      ],
-      "duration_ms": 180536,
-      "name": "Easy",
-      "url": "https://open.spotify.com/track/10Pxd7vIJn8SGlkNMsO7gE"
     },
     {
       "added_at": "2026-12-04 09:35:32",
@@ -1459,6 +1459,22 @@
     {
       "added_at": "2026-12-04 09:35:32",
       "album": {
+        "name": "Flamingo Serenades / Flamingo Favorites",
+        "url": "https://open.spotify.com/album/2blBb1v0ylNOrzStHBhK48"
+      },
+      "artists": [
+        {
+          "name": "The Flamingos",
+          "url": "https://open.spotify.com/artist/6iygtKnPG7TRvDaTYcLOd6"
+        }
+      ],
+      "duration_ms": 198971,
+      "name": "I Only Have Eyes for You",
+      "url": "https://open.spotify.com/track/2oSMcZnGARuxk10qd6AXrT"
+    },
+    {
+      "added_at": "2026-12-04 09:35:32",
+      "album": {
         "name": "Miracle",
         "url": "https://open.spotify.com/album/2nBJ4KPNSVr6FYLdExRoAA"
       },
@@ -1479,22 +1495,6 @@
       "duration_ms": 195360,
       "name": "Miracle",
       "url": "https://open.spotify.com/track/4MqnoDLDaYFZL9JxtCKiJT"
-    },
-    {
-      "added_at": "2026-12-04 09:35:32",
-      "album": {
-        "name": "Flamingo Serenades / Flamingo Favorites",
-        "url": "https://open.spotify.com/album/2blBb1v0ylNOrzStHBhK48"
-      },
-      "artists": [
-        {
-          "name": "The Flamingos",
-          "url": "https://open.spotify.com/artist/6iygtKnPG7TRvDaTYcLOd6"
-        }
-      ],
-      "duration_ms": 198971,
-      "name": "I Only Have Eyes for You",
-      "url": "https://open.spotify.com/track/2oSMcZnGARuxk10qd6AXrT"
     },
     {
       "added_at": "2026-12-04 09:35:32",

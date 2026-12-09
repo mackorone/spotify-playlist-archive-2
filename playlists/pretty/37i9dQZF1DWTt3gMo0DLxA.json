@@ -1,12 +1,12 @@
 {
   "description": "Trending songs from Tollywood! \nCover: Aaya Sher",
-  "num_followers": 710800,
+  "num_followers": 711106,
   "original_name": "Trending Now Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFpfrlBt5WOltnMwzq8MO5YHWF1p",
+  "snapshot_id": "AAAAAEQFwjSx0rxSyyrcoFGwi2LeweCT",
   "tracks": [
     {
       "added_at": "2026-11-25 11:38:00",
@@ -63,34 +63,6 @@
     {
       "added_at": "2026-11-25 11:38:00",
       "album": {
-        "name": "Chinni Gundelo (From \"Andhra King Taluka\")",
-        "url": "https://open.spotify.com/album/2YsJF3plTQyCecg2NwFlnW"
-      },
-      "artists": [
-        {
-          "name": "Vivek - Mervin",
-          "url": "https://open.spotify.com/artist/4hBCDHUWTljP6BDl5AekgW"
-        },
-        {
-          "name": "Mervin Solomon",
-          "url": "https://open.spotify.com/artist/5UMXQPeU8ojXiH8f7IfpXv"
-        },
-        {
-          "name": "Satya Yamini",
-          "url": "https://open.spotify.com/artist/1GcAgSs5t6sadg2O8efjEu"
-        },
-        {
-          "name": "Krishna Kanth",
-          "url": "https://open.spotify.com/artist/2yvOLf1gt6m9qPgzzqpxQx"
-        }
-      ],
-      "duration_ms": 174146,
-      "name": "Chinni Gundelo (From \"Andhra King Taluka\")",
-      "url": "https://open.spotify.com/track/2W7nhORqSy1QD4fETZmZmb"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
         "name": "Veera Veera (From \"O.M: Operation Mole - Telugu\")",
         "url": "https://open.spotify.com/album/0kI1K8IHdTzxzXgbqAv5Oo"
       },
@@ -141,6 +113,30 @@
       "url": "https://open.spotify.com/track/6O1VWYPfl85dDeKiaCJKza"
     },
     {
+      "added_at": "2026-12-08 05:56:51",
+      "album": {
+        "name": "Chandramukhi",
+        "url": "https://open.spotify.com/album/2ciPMFeLSSUCN46gnnJ5c9"
+      },
+      "artists": [
+        {
+          "name": "Vidyasagar",
+          "url": "https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5"
+        },
+        {
+          "name": "Sujatha",
+          "url": "https://open.spotify.com/artist/2JEjaa7hWhE1BbL3OcoeFR"
+        },
+        {
+          "name": "Yadu Balakrishna",
+          "url": "https://open.spotify.com/artist/5YKdu2dGRvNJUuZLVEx7ai"
+        }
+      ],
+      "duration_ms": 265299,
+      "name": "Konta Kalam",
+      "url": "https://open.spotify.com/track/6yg816BWMOraT5uUnY91un"
+    },
+    {
       "added_at": "2026-11-25 11:38:00",
       "album": {
         "name": "Chamiki (From \"Youth - Telugu\")",
@@ -189,6 +185,30 @@
       "url": "https://open.spotify.com/track/0u8f7CkuVRbGjdFyo7ylUA"
     },
     {
+      "added_at": "2026-12-09 06:37:54",
+      "album": {
+        "name": "Pichhi Premalo (From \"Alias Rukmini\")",
+        "url": "https://open.spotify.com/album/5I8Un81IGZfFlCLBmbO3OI"
+      },
+      "artists": [
+        {
+          "name": "Vijai Bulganin",
+          "url": "https://open.spotify.com/artist/6umn0ODoYa5UsGpswA99gx"
+        },
+        {
+          "name": "Karthik",
+          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
+        },
+        {
+          "name": "Krishna Kanth",
+          "url": "https://open.spotify.com/artist/2yvOLf1gt6m9qPgzzqpxQx"
+        }
+      ],
+      "duration_ms": 226517,
+      "name": "Pichhi Premalo (From \"Alias Rukmini\")",
+      "url": "https://open.spotify.com/track/73AkUdGok62HheWsuood0t"
+    },
+    {
       "added_at": "2026-11-25 11:38:00",
       "album": {
         "name": "Bommarillu",
@@ -211,6 +231,30 @@
       "duration_ms": 243265,
       "name": "Apudo Ipudo",
       "url": "https://open.spotify.com/track/01uUuX3157r7G90Gb7LKQC"
+    },
+    {
+      "added_at": "2026-12-09 06:37:54",
+      "album": {
+        "name": "Dhruva",
+        "url": "https://open.spotify.com/album/62PdjrKXa5qgUsKPXuaP2Q"
+      },
+      "artists": [
+        {
+          "name": "Hiphop Tamizha",
+          "url": "https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q"
+        },
+        {
+          "name": "Padmalatha",
+          "url": "https://open.spotify.com/artist/7xgN0GCVgPxHiU8p8PIYfk"
+        },
+        {
+          "name": "Vishnupriya Ravi",
+          "url": "https://open.spotify.com/artist/0znqmX3tzZ55FFTmlffAlv"
+        }
+      ],
+      "duration_ms": 193179,
+      "name": "Pareshanura",
+      "url": "https://open.spotify.com/track/7e12zIsEJu1gqebs2HEFvL"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -263,30 +307,6 @@
     {
       "added_at": "2026-12-08 05:56:51",
       "album": {
-        "name": "Chandramukhi",
-        "url": "https://open.spotify.com/album/2ciPMFeLSSUCN46gnnJ5c9"
-      },
-      "artists": [
-        {
-          "name": "Vidyasagar",
-          "url": "https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5"
-        },
-        {
-          "name": "Sujatha",
-          "url": "https://open.spotify.com/artist/2JEjaa7hWhE1BbL3OcoeFR"
-        },
-        {
-          "name": "Yadu Balakrishna",
-          "url": "https://open.spotify.com/artist/5YKdu2dGRvNJUuZLVEx7ai"
-        }
-      ],
-      "duration_ms": 265299,
-      "name": "Konta Kalam",
-      "url": "https://open.spotify.com/track/6yg816BWMOraT5uUnY91un"
-    },
-    {
-      "added_at": "2026-12-08 05:56:51",
-      "album": {
         "name": "Ruku Ruku Rukmini (From \"Alias Rukmini\")",
         "url": "https://open.spotify.com/album/11bNVzRRkaes7vnCYqDMLC"
       },
@@ -331,6 +351,30 @@
       "duration_ms": 148714,
       "name": "Aeroplane",
       "url": "https://open.spotify.com/track/1i3vqELuCY58apOi72n4ev"
+    },
+    {
+      "added_at": "2026-12-09 05:47:18",
+      "album": {
+        "name": "Takkari Donga",
+        "url": "https://open.spotify.com/album/4BPJ7RadJr884yZ0pIkbVC"
+      },
+      "artists": [
+        {
+          "name": "Mani Sharma",
+          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
+        },
+        {
+          "name": "S.P. Charan",
+          "url": "https://open.spotify.com/artist/1BIAyVQxDuYrMqZ8H1Faja"
+        },
+        {
+          "name": "Usha Munukutla",
+          "url": "https://open.spotify.com/artist/3ZuUs3HhXssOQ3mt9WpBfw"
+        }
+      ],
+      "duration_ms": 255516,
+      "name": "Bagundammo",
+      "url": "https://open.spotify.com/track/49lbcamJ73zDDGONNcEZgS"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -591,58 +635,6 @@
       "duration_ms": 228048,
       "name": "Hellallallo (From \"Peddi\") [TELUGU]",
       "url": "https://open.spotify.com/track/7yfBat6kf9vOPNSWbYyeHp"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
-        "name": "Sahana Sahana (From \"The Rajasaab\") [TELUGU]",
-        "url": "https://open.spotify.com/album/0o5pHRoYSAuYkonm6sV1Tm"
-      },
-      "artists": [
-        {
-          "name": "Thaman S",
-          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
-        },
-        {
-          "name": "Vishal Mishra",
-          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
-        },
-        {
-          "name": "Sruthi Ranjani",
-          "url": "https://open.spotify.com/artist/2fkz5g1C3WDxs52QxJi4KL"
-        },
-        {
-          "name": "Krishna Kanth",
-          "url": "https://open.spotify.com/artist/2yvOLf1gt6m9qPgzzqpxQx"
-        }
-      ],
-      "duration_ms": 263075,
-      "name": "Sahana Sahana (From \"The Rajasaab\") [TELUGU]",
-      "url": "https://open.spotify.com/track/5xOEnyX9CddnBbUNLmbW7X"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
-        "name": "Chikiri Chikiri (From \"Peddi\") [TELUGU]",
-        "url": "https://open.spotify.com/album/0TPPDwOjtkFRgBiStpUEMO"
-      },
-      "artists": [
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Mohit Chauhan",
-          "url": "https://open.spotify.com/artist/5GnnSrwNCGyfAU4zuIytiS"
-        },
-        {
-          "name": "Balaji",
-          "url": "https://open.spotify.com/artist/2K9nbaz5q8FpSEajKMlVeH"
-        }
-      ],
-      "duration_ms": 273072,
-      "name": "Chikiri Chikiri (From \"Peddi\") [TELUGU]",
-      "url": "https://open.spotify.com/track/41GTIflnHCWqHgYq7israx"
     },
     {
       "added_at": "2026-11-25 11:38:00",

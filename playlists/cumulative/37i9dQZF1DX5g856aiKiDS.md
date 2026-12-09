@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/37i9dQZF1DX5g856aiKiDS.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DX5g856aiKiDS) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX5g856aiKiDS)
 
-### [Dalkom Cafe](https://open.spotify.com/playlist/37i9dQZF1DX5g856aiKiDS)
+### [iced americano](https://open.spotify.com/playlist/37i9dQZF1DX5g856aiKiDS)
 
-> Chill Korean tunes that's perfect with your latte or americano\. \(카페와 어울리는 편안한 음악들을 감상하세요.\)
+> Laid\-back Korean tunes for a quiet afternoon at a cafe\. \(여유로운 오후, 카페에서 듣기 좋은 한국 음악을 감상하세요.\)
 
 453 songs - 1 day 0 hr 55 min
 
@@ -179,7 +179,7 @@
 | [I See You](https://open.spotify.com/track/3ykkBOfFlZrIqgxn6aoLya) | [ODD\-CAT](https://open.spotify.com/artist/61jqDpCSDJeuItEQIgBxBe), [Kim Je Hun](https://open.spotify.com/artist/2yBQzC1P5kNQBFqpgHUIg0) | [I See You](https://open.spotify.com/album/4FwZ6ZCeZVo7wQ3abMjvH4) | 3:12 | 2022-04-21 | 2022-05-03 |
 | [I think I'm not your best](https://open.spotify.com/track/0xax3G23VmUo9VokhJqprZ) | [Kumira](https://open.spotify.com/artist/1Ntydb0DmiKZ4gs185CpoK), [LoomBoy](https://open.spotify.com/artist/7vBeITS8dKfZmMXNx1XyAV) | [I think I'm not your best](https://open.spotify.com/album/4P4ZcuenqNUBhZ3xp0pAdF) | 3:19 | 2022-04-12 | 2022-04-21 |
 | [I wanna go out](https://open.spotify.com/track/75C9zW7Liktu6ULymEuL2y) | [J\_ust](https://open.spotify.com/artist/6Jj218qsLCZlYHwRGbXEGZ) | [D\_iary Page.1](https://open.spotify.com/album/3AoJqQDfmPE3nfOHaKHVZU) | 4:05 | 2022-04-21 | 2022-06-29 |
-| [I'II be your star](https://open.spotify.com/track/0l9LpCsYufB1e5PJSvOXbU) | [So Soo Bin](https://open.spotify.com/artist/5ghNwcHNesKq0Q3zfK39ic) | [A\-TEEN Part\. 2](https://open.spotify.com/album/0vRTiHetZUMy6HGswfv73J) | 3:24 | 2022-04-12 |  |
+| [I'II be your star](https://open.spotify.com/track/0l9LpCsYufB1e5PJSvOXbU) | [So Soo Bin](https://open.spotify.com/artist/5ghNwcHNesKq0Q3zfK39ic) | [A\-TEEN Part\. 2](https://open.spotify.com/album/0vRTiHetZUMy6HGswfv73J) | 3:24 | 2022-04-12 | 2026-12-09 |
 | [I'm Fine](https://open.spotify.com/track/5u6CQi2rgD1EyiztQnrrwY) | [D.O.](https://open.spotify.com/artist/2CQZr2RPZmrcvDnaod1ldC) | [공감 \(Empathy\) \- The 1st Mini Album](https://open.spotify.com/album/4dqWy2Soq1Z1rqgKfXOATk) | 3:09 | 2022-04-21 |  |
 | [I'm In Love](https://open.spotify.com/track/5xv9DhjYckZoZwXifGrkQw) | [Colde](https://open.spotify.com/artist/3VQDqjQ4wJyw8PzpGdlZpB) | [I'm In Love](https://open.spotify.com/album/4BP1h4PNLuOIVaYF2azTgF) | 3:17 | 2022-04-12 | 2023-02-03 |
 | [I\`m In Love](https://open.spotify.com/track/349TY23ZYSFWwVvHJR4HCG) | [Colde](https://open.spotify.com/artist/3VQDqjQ4wJyw8PzpGdlZpB) | [I\`m In Love](https://open.spotify.com/album/1684q63iyY2uGa5Pz201QN) | 3:17 | 2023-02-24 |  |
@@ -218,7 +218,7 @@
 | [Like a Dream \(feat\. Ashley Alisha, kelsey kuan & Nicholas Roberts\)](https://open.spotify.com/track/5DRT1mVlE29XSnAS0bbZHq) | [Dept](https://open.spotify.com/artist/48JtfAggQQpfUXQNxkGm5U), [Ashley Alisha](https://open.spotify.com/artist/63P6hjn73jNbnEFT0gKWKk), [Nicholas Roberts](https://open.spotify.com/artist/5AzZFipQtJEUXeQ3JJzMX4), [Kelsey Kuan](https://open.spotify.com/artist/4aWzckAj2ZOeSBbLyYXtR9) | [About You](https://open.spotify.com/album/0LP2w2lrfCVm4goQqyJBRb) | 3:12 | 2022-08-01 | 2025-03-27 |
 | [Like a fool](https://open.spotify.com/track/7scIHHQy2jHsPgZpOkJ0iz) | [DIVE](https://open.spotify.com/artist/57wwJWPNlKaN300irTjaM9) | [Like a fool](https://open.spotify.com/album/3bTpSiBLxdKPOVL2nLzxTB) | 2:15 | 2022-12-20 | 2022-12-22 |
 | [Like A Fool](https://open.spotify.com/track/1E8Cztx0OIj4zm1IZh2XXj) | [NIve](https://open.spotify.com/artist/1qOPo6b0U3t7BpyO8Ti1MF), [Sam Kim](https://open.spotify.com/artist/1hM9gaPdIoIvYrqS4MbJay) | [Like A Fool](https://open.spotify.com/album/4wJPiw5ZoTJFRUt2r2zvCy) | 3:34 | 2022-04-12 | 2024-10-03 |
-| [Like a Fool](https://open.spotify.com/track/3yjlkUlDhK2XwLlOM6TO5Q) | [NIve](https://open.spotify.com/artist/1qOPo6b0U3t7BpyO8Ti1MF), [SAM KIM](https://open.spotify.com/artist/4BBN286rBKyCWsSPq2cxYO) | [Like a Fool](https://open.spotify.com/album/6qUbqU5WUNc4tQuwdVsFMQ) | 3:34 | 2025-04-11 | 2026-07-10 |
+| [Like a Fool](https://open.spotify.com/track/3yjlkUlDhK2XwLlOM6TO5Q) | [NIve](https://open.spotify.com/artist/1qOPo6b0U3t7BpyO8Ti1MF), [SAM KIM](https://open.spotify.com/artist/4BBN286rBKyCWsSPq2cxYO) | [Like a Fool](https://open.spotify.com/album/6qUbqU5WUNc4tQuwdVsFMQ) | 3:34 | 2025-04-11 |  |
 | [Like a Joke](https://open.spotify.com/track/2VCGMQgReG4YAX7EQhHPIe) | [Seo actor](https://open.spotify.com/artist/0Xdas0Cm8xqrnjUKIb6aLF), [Dept](https://open.spotify.com/artist/48JtfAggQQpfUXQNxkGm5U), [Jae Luna](https://open.spotify.com/artist/0z1uYQ5NabhwzkRMHfUipU), [amin](https://open.spotify.com/artist/05FbaV2QkbVQoHri4l491N) | [Like a Joke](https://open.spotify.com/album/1uBjk0rR79y7hBz2AWDZSq) | 2:37 | 2022-04-21 | 2022-07-26 |
 | [Like an Aurora \(feat\. Deyy\)](https://open.spotify.com/track/4ipy46xLfDylH7tq111EqA) | [Dept](https://open.spotify.com/artist/48JtfAggQQpfUXQNxkGm5U), [entoy](https://open.spotify.com/artist/25OMfKk5AnZxUdzwDy3bOj), [Deyy](https://open.spotify.com/artist/6GX63krfPZbfBjdaJC36Y8) | [Aurora](https://open.spotify.com/album/69qk6zg4bhMd51px13WN80) | 2:53 | 2026-03-30 | 2026-04-06 |
 | [Like The Moon \(Prod\. Jgrow\)](https://open.spotify.com/track/0vTOAtgn7H1XBmLgKfLXr4) | [J.cob](https://open.spotify.com/artist/0ElmlBhw88a1jOhfU2hrd2) | [Like The Moon](https://open.spotify.com/album/1smQCmAsoQRMEDH0zGyeLG) | 3:40 | 2022-04-12 | 2022-04-21 |

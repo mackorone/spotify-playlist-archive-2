@@ -1,6 +1,6 @@
 {
   "description": "Club classics from the homeland of dance music.",
-  "num_followers": 393231,
+  "num_followers": 393302,
   "original_name": "Ibiza Classics",
   "owner": {
     "name": "Spotify",
@@ -1327,6 +1327,22 @@
     {
       "added_at": "2024-03-22 15:59:52",
       "album": {
+        "name": "Night Works",
+        "url": "https://open.spotify.com/album/3P5IxDoyVaExcDP8IcGkK1"
+      },
+      "artists": [
+        {
+          "name": "Layo & Bushwacka!",
+          "url": "https://open.spotify.com/artist/4XO18kRHLT6F5RhomZGrpc"
+        }
+      ],
+      "duration_ms": 312933,
+      "name": "Love Story",
+      "url": "https://open.spotify.com/track/6g99OTGhJ4BnXDHerdufGR"
+    },
+    {
+      "added_at": "2024-03-22 15:59:52",
+      "album": {
         "name": "Carboot Soul",
         "url": "https://open.spotify.com/album/5pwdeiIEpfn2TF7M1J21MR"
       },
@@ -1375,22 +1391,6 @@
       "duration_ms": 546791,
       "name": "Canoa",
       "url": "https://open.spotify.com/track/7yAqzJAp6RaOtiDL4MgKzx"
-    },
-    {
-      "added_at": "2024-03-22 15:59:52",
-      "album": {
-        "name": "Night Works",
-        "url": "https://open.spotify.com/album/3P5IxDoyVaExcDP8IcGkK1"
-      },
-      "artists": [
-        {
-          "name": "Layo & Bushwacka!",
-          "url": "https://open.spotify.com/artist/4XO18kRHLT6F5RhomZGrpc"
-        }
-      ],
-      "duration_ms": 312933,
-      "name": "Love Story",
-      "url": "https://open.spotify.com/track/6g99OTGhJ4BnXDHerdufGR"
     }
   ],
   "unique_name": "Ibiza Classics",

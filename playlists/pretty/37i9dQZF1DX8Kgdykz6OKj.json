@@ -1,6 +1,6 @@
 {
   "description": "Laid back cratedigger hip-hop from around the world.",
-  "num_followers": 1602576,
+  "num_followers": 1602692,
   "original_name": "Jazz Rap",
   "owner": {
     "name": "Spotify",
@@ -879,6 +879,42 @@
     {
       "added_at": "2026-12-04 05:00:21",
       "album": {
+        "name": "Saturday Mornings (feat. Lil Wayne)",
+        "url": "https://open.spotify.com/album/3IySMEnXL20Sm0ZwZXxS66"
+      },
+      "artists": [
+        {
+          "name": "Cordae",
+          "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
+        },
+        {
+          "name": "Lil Wayne",
+          "url": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+        }
+      ],
+      "duration_ms": 262573,
+      "name": "Saturday Mornings (feat. Lil Wayne)",
+      "url": "https://open.spotify.com/track/2dk1fsLg7YEsKJdVm4P5cu"
+    },
+    {
+      "added_at": "2026-12-04 05:00:21",
+      "album": {
+        "name": "GO:OD AM (10th Anniversary)",
+        "url": "https://open.spotify.com/album/39yycJHBG2dIjrRVXqyYFR"
+      },
+      "artists": [
+        {
+          "name": "Mac Miller",
+          "url": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+        }
+      ],
+      "duration_ms": 283226,
+      "name": "Cable Box",
+      "url": "https://open.spotify.com/track/6rzoDBnmTFt035KRtNRKRe"
+    },
+    {
+      "added_at": "2026-12-04 05:00:21",
+      "album": {
         "name": "Black Samson: The Saga Continues",
         "url": "https://open.spotify.com/album/07yS4BsrVFX4fwmH5XeYwp"
       },
@@ -903,42 +939,6 @@
       "duration_ms": 226447,
       "name": "Brolic",
       "url": "https://open.spotify.com/track/6dRYsxmtk5bjOVGBvuzQ8g"
-    },
-    {
-      "added_at": "2026-12-04 05:00:21",
-      "album": {
-        "name": "GO:OD AM (10th Anniversary)",
-        "url": "https://open.spotify.com/album/39yycJHBG2dIjrRVXqyYFR"
-      },
-      "artists": [
-        {
-          "name": "Mac Miller",
-          "url": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
-        }
-      ],
-      "duration_ms": 283226,
-      "name": "Cable Box",
-      "url": "https://open.spotify.com/track/6rzoDBnmTFt035KRtNRKRe"
-    },
-    {
-      "added_at": "2026-12-04 05:00:21",
-      "album": {
-        "name": "Saturday Mornings (feat. Lil Wayne)",
-        "url": "https://open.spotify.com/album/3IySMEnXL20Sm0ZwZXxS66"
-      },
-      "artists": [
-        {
-          "name": "Cordae",
-          "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
-        },
-        {
-          "name": "Lil Wayne",
-          "url": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
-        }
-      ],
-      "duration_ms": 262573,
-      "name": "Saturday Mornings (feat. Lil Wayne)",
-      "url": "https://open.spotify.com/track/2dk1fsLg7YEsKJdVm4P5cu"
     },
     {
       "added_at": "2026-12-04 05:00:21",
@@ -1535,30 +1535,6 @@
     {
       "added_at": "2026-12-04 05:00:21",
       "album": {
-        "name": "It's Nice Outside",
-        "url": "https://open.spotify.com/album/74Ovprbg1YGQ9fzhQT089g"
-      },
-      "artists": [
-        {
-          "name": "Anti Lilly",
-          "url": "https://open.spotify.com/artist/0PbnRQE0uPP2QRqiPac6sn"
-        },
-        {
-          "name": "Phoniks",
-          "url": "https://open.spotify.com/artist/5YrpR5RPxUnjQYdNw3WkkH"
-        },
-        {
-          "name": "Sweet Jazz Trio",
-          "url": "https://open.spotify.com/artist/63s4pUdKWU5oXYxKrM38gG"
-        }
-      ],
-      "duration_ms": 201011,
-      "name": "Nobody's Perfect",
-      "url": "https://open.spotify.com/track/7A4DelrsueDxATfANucgZ9"
-    },
-    {
-      "added_at": "2026-12-04 05:00:21",
-      "album": {
         "name": "One of Those Feelings",
         "url": "https://open.spotify.com/album/0XY4UL9J8m3twHBUCK3vit"
       },
@@ -1603,6 +1579,30 @@
       "duration_ms": 158106,
       "name": "PATCHWORK",
       "url": "https://open.spotify.com/track/38HigDpo88ILLFU2zhzRT6"
+    },
+    {
+      "added_at": "2026-12-04 05:00:21",
+      "album": {
+        "name": "It's Nice Outside",
+        "url": "https://open.spotify.com/album/74Ovprbg1YGQ9fzhQT089g"
+      },
+      "artists": [
+        {
+          "name": "Anti Lilly",
+          "url": "https://open.spotify.com/artist/0PbnRQE0uPP2QRqiPac6sn"
+        },
+        {
+          "name": "Phoniks",
+          "url": "https://open.spotify.com/artist/5YrpR5RPxUnjQYdNw3WkkH"
+        },
+        {
+          "name": "Sweet Jazz Trio",
+          "url": "https://open.spotify.com/artist/63s4pUdKWU5oXYxKrM38gG"
+        }
+      ],
+      "duration_ms": 201011,
+      "name": "Nobody's Perfect",
+      "url": "https://open.spotify.com/track/7A4DelrsueDxATfANucgZ9"
     },
     {
       "added_at": "2026-12-04 05:00:21",
@@ -1707,6 +1707,26 @@
     {
       "added_at": "2026-12-04 05:00:21",
       "album": {
+        "name": "PRiNCE GEORGE",
+        "url": "https://open.spotify.com/album/7KgX5kBpWVvLiYLjSo6po1"
+      },
+      "artists": [
+        {
+          "name": "IDK",
+          "url": "https://open.spotify.com/artist/6aiFCgyKNwF9Rv5TOxnE8E"
+        },
+        {
+          "name": "Cordae",
+          "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
+        }
+      ],
+      "duration_ms": 165853,
+      "name": "PRiNCE GEORGE",
+      "url": "https://open.spotify.com/track/3E25CVg6Am2imRZTBVtfVZ"
+    },
+    {
+      "added_at": "2026-12-04 05:00:21",
+      "album": {
         "name": "AMERICANSLOPFOOD",
         "url": "https://open.spotify.com/album/5LI7CowG0yKShjhfhTBqVu"
       },
@@ -1727,26 +1747,6 @@
       "duration_ms": 193718,
       "name": "AMERICANSLOPFOOD",
       "url": "https://open.spotify.com/track/6TaXtj5gYKjmKxgrLKnD75"
-    },
-    {
-      "added_at": "2026-12-04 05:00:21",
-      "album": {
-        "name": "PRiNCE GEORGE",
-        "url": "https://open.spotify.com/album/7KgX5kBpWVvLiYLjSo6po1"
-      },
-      "artists": [
-        {
-          "name": "IDK",
-          "url": "https://open.spotify.com/artist/6aiFCgyKNwF9Rv5TOxnE8E"
-        },
-        {
-          "name": "Cordae",
-          "url": "https://open.spotify.com/artist/0huGjMyP507tBCARyzSkrv"
-        }
-      ],
-      "duration_ms": 165853,
-      "name": "PRiNCE GEORGE",
-      "url": "https://open.spotify.com/track/3E25CVg6Am2imRZTBVtfVZ"
     },
     {
       "added_at": "2026-12-04 05:00:21",
@@ -1827,6 +1827,22 @@
     {
       "added_at": "2026-12-04 05:00:21",
       "album": {
+        "name": "Dont Wanna C Me Rich",
+        "url": "https://open.spotify.com/album/6kgS333fe7aqrClZAZmCfu"
+      },
+      "artists": [
+        {
+          "name": "Redman",
+          "url": "https://open.spotify.com/artist/7xTKLpo7UCzXSnlH7fOIoM"
+        }
+      ],
+      "duration_ms": 141172,
+      "name": "Dont Wanna C Me Rich",
+      "url": "https://open.spotify.com/track/3D1fiZW2BZf7QpbqhgFtwb"
+    },
+    {
+      "added_at": "2026-12-04 05:00:21",
+      "album": {
         "name": "Crumbs",
         "url": "https://open.spotify.com/album/2MzwwsScAKSXZk1HatdHvv"
       },
@@ -1855,22 +1871,6 @@
       "duration_ms": 219570,
       "name": "Crumbs",
       "url": "https://open.spotify.com/track/7KRGzLQ7KSiLP6Ku2BlVYH"
-    },
-    {
-      "added_at": "2026-12-04 05:00:21",
-      "album": {
-        "name": "Dont Wanna C Me Rich",
-        "url": "https://open.spotify.com/album/6kgS333fe7aqrClZAZmCfu"
-      },
-      "artists": [
-        {
-          "name": "Redman",
-          "url": "https://open.spotify.com/artist/7xTKLpo7UCzXSnlH7fOIoM"
-        }
-      ],
-      "duration_ms": 141172,
-      "name": "Dont Wanna C Me Rich",
-      "url": "https://open.spotify.com/track/3D1fiZW2BZf7QpbqhgFtwb"
     },
     {
       "added_at": "2026-12-04 05:00:21",

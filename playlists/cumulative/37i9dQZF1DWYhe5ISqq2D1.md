@@ -2,9 +2,9 @@
 
 ### [シンガーソングライター Singer\-Songwriter Japan](https://open.spotify.com/playlist/37i9dQZF1DWYhe5ISqq2D1)
 
-> 日本のシンガーソングライターを特集。Featuring Japanese Singer\-Songwriters\. Cover: Iga Nana
+> 日本のシンガーソングライターを特集。Featuring Japanese Singer\-Songwriters\. Cover: にしな
 
-1,854 songs - 4 day 20 hr 0 min
+1,856 songs - 4 day 20 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -466,7 +466,7 @@
 | [lukewarm wind](https://open.spotify.com/track/0Qx0eBmLsBVyRBAyoXyzT1) | [Hiraku Yoshimura](https://open.spotify.com/artist/0jcXXzmFqegqOKlXPpZCTq) | [lukewarm wind](https://open.spotify.com/album/3OhFlMd8ty0PWJmec0LgkO) | 3:39 | 2025-03-18 | 2025-03-26 |
 | [Lull you](https://open.spotify.com/track/3rHvnoOs7UQQKXYNYeKKqi) | [RUNG HYANG](https://open.spotify.com/artist/2g6WKZC8HgvOmNWzP6WflQ) | [Lull you](https://open.spotify.com/album/5bDofz4iKL4mIOp7LsarEH) | 3:34 | 2026-04-28 | 2026-05-06 |
 | [Luxury](https://open.spotify.com/track/7dSVOQ4mgDWuMiye1ylWQV) | [SUKISHA](https://open.spotify.com/artist/2Ea7qJOrKOD6OYkXNEUwrs) | [Luxury](https://open.spotify.com/album/0GQqv2amMY7CVpn4JE0Mot) | 3:09 | 2026-09-01 | 2026-09-09 |
-| [LとR](https://open.spotify.com/track/6Ln2ObReA3U9sKd3ccikz7) | [乃紫](https://open.spotify.com/artist/2rUfBClgdqQ4Svcg0A6gIl) | [LとR](https://open.spotify.com/album/2mvm51e648ncvVB8HVfh3q) | 3:36 | 2026-08-11 |  |
+| [LとR](https://open.spotify.com/track/6Ln2ObReA3U9sKd3ccikz7) | [乃紫](https://open.spotify.com/artist/2rUfBClgdqQ4Svcg0A6gIl) | [LとR](https://open.spotify.com/album/2mvm51e648ncvVB8HVfh3q) | 3:36 | 2026-08-11 | 2026-12-09 |
 | [maboroshi](https://open.spotify.com/track/1uyg1FZ9XY68aVpqr7l77A) | [Tosh Kugai](https://open.spotify.com/artist/126cRjPdUieqrzqLywzzdE) | [maboroshi](https://open.spotify.com/album/3mXqS5s61IDKwpqfDrs3TE) | 4:10 | 2026-11-10 | 2026-11-18 |
 | [Machi....](https://open.spotify.com/track/7ENZ2lMGtjNgyN0cHVEJZz) | [.ENDRECHERI.](https://open.spotify.com/artist/2Xe4i1wmyan14oNqhrTS78) | [Machi....](https://open.spotify.com/album/1xp7bm3K4XSdqWG7ZVHTn7) | 6:25 | 2024-12-10 | 2025-03-26 |
 | [Mad Hope \(feat\. Louis Cole, Sam Gendel, Sam Wilkes\)](https://open.spotify.com/track/1sbgtxMmPxua3m0H2Gc1P1) | [Gen Hoshino](https://open.spotify.com/artist/1S2S00lgLYLGHWA44qGEUs), [Louis Cole](https://open.spotify.com/artist/6uIst176jhzooPMetg2rtH), [Sam Gendel](https://open.spotify.com/artist/3luuQQRuSBuDNnrkYvatnk), [Sam Wilkes](https://open.spotify.com/artist/6Xo1vXFRCEJPgVqCyHlTPW) | [Gen](https://open.spotify.com/album/68o6ZyxXi2hvjV0J3MwfDs) | 3:28 | 2025-05-13 | 2025-07-14 |
@@ -989,6 +989,7 @@
 | [それなのに](https://open.spotify.com/track/1eaNSqJCRAAGPpTiEVKyTI) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [それなのに](https://open.spotify.com/album/6HHNNh9GDwBAGugWY0MfRB) | 3:58 | 2026-10-20 |  |
 | [それはジューシー](https://open.spotify.com/track/2h2piLl2sLgYl7WQtHOlIZ) | [Yuma Abe](https://open.spotify.com/artist/576rDSci8FAVAq5dIKZc7z) | [それはジューシー](https://open.spotify.com/album/79LronoW9pIfeNzRrljxWZ) | 2:51 | 2026-08-25 | 2026-10-28 |
 | [それもいいね](https://open.spotify.com/track/1WFz6fKir02eals80pQnKP) | [Kocchi no Kento](https://open.spotify.com/artist/3qQKrWwcqJlE4OS4e1ox7x) | [それもいいね](https://open.spotify.com/album/2lm3ZvNiyyKfI5Jrt5EIOn) | 3:19 | 2025-05-13 | 2025-07-16 |
+| [ただいまそかり](https://open.spotify.com/track/1CtZI8hbKdouZBYz2R0OUC) | [にしな](https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70) | [ただいまそかり](https://open.spotify.com/album/7H7mwQRxcKhpO5SqsiovNF) | 4:58 | 2026-12-08 |  |
 | [ただ美しい呪い](https://open.spotify.com/track/1U6rQ5PUF7XMtttxXEFIeq) | [Nakamura Hak](https://open.spotify.com/artist/3dyQzEg20lVCIo245spjoT) | [ただ美しい呪い](https://open.spotify.com/album/1tGGXTiU9sBCuOSy2Fuvi4) | 4:37 | 2026-05-05 | 2026-08-26 |
 | [だいすき remix 2026](https://open.spotify.com/track/5Su1enb2RY8u6MXigP5mbQ) | [Yasuyuki Okamura](https://open.spotify.com/artist/6ZaIdsp9xfWC1QJlxR1TBL) | [瞬発的に恋しよう](https://open.spotify.com/album/2EXnrIEvdWP7W6RsFs35Va) | 3:56 | 2026-05-26 | 2026-07-22 |
 | [だぅと](https://open.spotify.com/track/6t8gY5UnbyQ8d8Reh8M8SI) | [Naoto Inti Raymi](https://open.spotify.com/artist/77SZmOd2zA3L3n9x697iWb) | [だぅと](https://open.spotify.com/album/5n1nO5R6Hr3JjfKWVuFsk2) | 2:23 | 2025-07-15 | 2025-09-03 |
@@ -1434,6 +1435,7 @@
 | [君は恋人](https://open.spotify.com/track/2DpxUvpifasKCux95AMW4g) | [Masayoshi Oishi](https://open.spotify.com/artist/2NmgIfLAFl1DD1FZOY4YqC) | [君は恋人](https://open.spotify.com/album/6llaqDfdsFoormsUrhdrbo) | 3:37 | 2026-04-07 | 2026-08-19 |
 | [君らしくね](https://open.spotify.com/track/1u0E7qCy28RMKJ2Ih1tFrn) | [渋谷すばる](https://open.spotify.com/artist/7KVGeQvCQQLOKxSaYi7xva) | [君らしくね](https://open.spotify.com/album/6vspPddDcRijWl90WVTLFG) | 3:29 | 2024-09-17 | 2024-09-25 |
 | [君を誰よりも](https://open.spotify.com/track/4UnyffxWl8XjHRegnnESbu) | [佐久間龍星](https://open.spotify.com/artist/5knUYLel4ycC38VJKvMCSm) | [君を誰よりも](https://open.spotify.com/album/0sXymDyRNBVEswFdBPSxfR) | 4:00 | 2025-10-21 | 2026-01-15 |
+| [告白](https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg) | [Ayumu Imazu](https://open.spotify.com/artist/51fH9mmZDwz1mSgUmgQIjM) | [告白](https://open.spotify.com/album/6f3INtBrSPvgcrEJ9Y3Zge) | 3:37 | 2026-12-08 |  |
 | [呪文：アブワアー\(∩｀\-´\)⊃━☆ﾟ.\*・｡ﾟ考えすぎちゃうあなたへ／](https://open.spotify.com/track/5JzcG4WHJTtTrlsBzy7LP0) | [眉村ちあき](https://open.spotify.com/artist/4DjusI9WuKLk3cmsJGtl8T) | [AMPLAND PLAN](https://open.spotify.com/album/2ziMPNTBoO09lrIyqAesTW) | 2:32 | 2026-04-14 | 2026-04-22 |
 | [命の宿り](https://open.spotify.com/track/1ahGhafDi9PUz1usWEqgiN) | [Koji Tamaki](https://open.spotify.com/artist/5KLvrcsAUwqMOqxErwSJmD), [ASKA](https://open.spotify.com/artist/5YisC3plS6fF010vtGUSdu) | [音銀河](https://open.spotify.com/album/0SffVNIIoXjhHbXDu3OrnK) | 3:16 | 2026-09-15 | 2026-11-11 |
 | [咆哮 \- HOKO](https://open.spotify.com/track/1fPkUiufkRpzdYcBKXUP3s) | [TOMONARI SORA	](https://open.spotify.com/artist/2UMMVk4WPg6pKXQGvufnuG) | [咆哮 \(HOKO\)](https://open.spotify.com/album/10zv8Z1MZv4eL8z914Q3TL) | 3:29 | 2025-10-21 | 2026-02-12 |

@@ -4,7 +4,7 @@
 
 > Beats with a flavour of Jazz.
 
-924 songs - 1 day 14 hr 12 min
+925 songs - 1 day 14 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@
 | [Birds](https://open.spotify.com/track/6o1mhFF1NpGQqR3usVLSLk) | [digitalluc](https://open.spotify.com/artist/4WT5TNNUvgRLjAiWce3K5z) | [Birds](https://open.spotify.com/album/6Y8nFCKVLh1eJATqh2xvgW) | 2:19 | 2024-10-06 | 2026-02-28 |
 | [Bitter Suite](https://open.spotify.com/track/7GXxdVV5Tbel46PBO7YKES) | [Raffy Bushman](https://open.spotify.com/artist/4xX2QeWsypmEv9w4u9P6xC) | [Beginner's Mind](https://open.spotify.com/album/4BzI2Xv2bWiHpgnmefZBMb) | 5:46 | 2023-08-22 | 2025-04-12 |
 | [Black Tea](https://open.spotify.com/track/6UZdMhnCM7ks3aLA5V5FvL) | [RMB Justize](https://open.spotify.com/artist/2xLhxXgR236ZtWjZOfa0Kd), [Noé Mina](https://open.spotify.com/artist/6bhgnwSJ85LTzAeWRFXrzF) | [Black Tea](https://open.spotify.com/album/5okN6CGYZMhXcXXaASN3KL) | 2:48 | 2025-02-14 | 2025-08-30 |
-| [Blades](https://open.spotify.com/track/7Bqkuj2wPcgfdolI8NEUhf) | [Erwin Do](https://open.spotify.com/artist/4EUMzs3VfIVjB5yrHv153S), [Myríad](https://open.spotify.com/artist/5TGFw78FIV0hLV90O8A7an) | [Blades](https://open.spotify.com/album/38vyJimW9lh3634kjGXUDs) | 1:57 | 2025-09-12 |  |
+| [Blades](https://open.spotify.com/track/7Bqkuj2wPcgfdolI8NEUhf) | [Erwin Do](https://open.spotify.com/artist/4EUMzs3VfIVjB5yrHv153S), [Myríad](https://open.spotify.com/artist/5TGFw78FIV0hLV90O8A7an) | [Blades](https://open.spotify.com/album/38vyJimW9lh3634kjGXUDs) | 1:57 | 2025-09-12 | 2026-12-09 |
 | [Bliss](https://open.spotify.com/track/4QCTym40whAtKA9Z9GOCgk) | [Toti Cisneros](https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf) | [Bliss](https://open.spotify.com/album/06jmrlWpFzH67yy8ApWIud) | 2:05 | 2024-09-27 | 2026-04-25 |
 | [Bloom](https://open.spotify.com/track/3R26QqgQTvisGalK4cOCXp) | [Mr\. Käfer](https://open.spotify.com/artist/79U1adgS3jIlP28wwMHqGJ), [Cap Kendricks](https://open.spotify.com/artist/3Nc3vycu3NLmfOLxGKPXLj) | [Bloom](https://open.spotify.com/album/1LUiP7JOZDwLS7AFAvw9ig) | 2:08 | 2026-02-27 |  |
 | [Bloom Again](https://open.spotify.com/track/7CF54i9tVz3DvZ1gmKeJNo) | [Matchbox Youth](https://open.spotify.com/artist/16DVV7qn9iqu3g4QECcyRr) | [Bloom Again](https://open.spotify.com/album/5c4VtosW0uCN9jKvnUN87u) | 2:33 | 2024-10-25 |  |
@@ -900,6 +900,7 @@
 | [Water Reflections](https://open.spotify.com/track/6oJdNQwY3q3rajH52K2aG1) | [Simber](https://open.spotify.com/artist/3x9DqcRsBAPD6oFZCnDxf0), [Lock](https://open.spotify.com/artist/0gpKex5pDrVpQ6YGOrOb6A), [Cali Soul](https://open.spotify.com/artist/05k7SGKHRRfKpBvjcRMxQ6) | [Water Reflections](https://open.spotify.com/album/2DfBvCJZs7lLG5QIIXXNFl) | 1:59 | 2025-10-24 | 2025-12-04 |
 | [Watten Koma](https://open.spotify.com/track/7mBrEy4wcd9qgeRxFbeM0l) | [Koma Saxo](https://open.spotify.com/artist/28Ua0GwMz73dcNeUZIXDq8), [Petter Eldh](https://open.spotify.com/artist/2q0DyP2pqqNHI4OiC50IKx) | [Watten Koma](https://open.spotify.com/album/27iTKwjCTjPHgWEqBUMGxM) | 2:15 | 2023-10-13 | 2024-08-27 |
 | [wellsee](https://open.spotify.com/track/6voTXsVbqTzczo7amKRsFN) | [Flughand](https://open.spotify.com/artist/6x5HLaMcoxaULXpgN0NJbb) | [wellsee](https://open.spotify.com/album/5xaIEnxiUIi4LNO3HS24o4) | 2:08 | 2024-11-15 | 2026-02-28 |
+| [West Lake](https://open.spotify.com/track/36Ej0ZfnAHkkwS9WzM3dsx) | [Erwin Do](https://open.spotify.com/artist/4EUMzs3VfIVjB5yrHv153S), [J Fletch](https://open.spotify.com/artist/3AGMp5Z0f67HeJMI9yl7b8) | [West Lake](https://open.spotify.com/album/084F0Rk5ZqJBfbSzx92nOK) | 1:29 | 2026-12-04 |  |
 | [Wet Laundry](https://open.spotify.com/track/5oBCQYsZuWKEnDtVmPHKCD) | [yosev](https://open.spotify.com/artist/1sBvMbjmvbOs0ckEQpm52v) | [Wet Laundry](https://open.spotify.com/album/3M9yZci72SzxNvPuweTLR4) | 1:51 | 2026-03-06 |  |
 | [What If](https://open.spotify.com/track/4nF4pM4QjUdggBFVf2h67C) | [xander.](https://open.spotify.com/artist/6ysKfYgiKUTMCuq2fSTLK3), [Loyae](https://open.spotify.com/artist/4Euj21Xnjoe3pGCcXPAo4I) | [What If](https://open.spotify.com/album/4aV3NfEVtqfX7FFb03Z4Zl) | 2:20 | 2024-08-23 | 2025-09-13 |
 | [What is the Look of Love](https://open.spotify.com/track/2U00oZM9GYfu8S6Bg9IkMF) | [Zmeyev](https://open.spotify.com/artist/3VXe7BcibISROhxRdPuRNL), [T.Check](https://open.spotify.com/artist/0sqFZZXsMjL8RoxMjhimhc) | [What is the Look of Love](https://open.spotify.com/album/1xLK0uB2xcECmzz3Ee8NMP) | 2:05 | 2026-10-23 |  |

@@ -1,6 +1,6 @@
 {
   "description": "Long-shadow roots rock, folk, and Americana. Grit-worn, brooding, and  dark.",
-  "num_followers": 825393,
+  "num_followers": 825397,
   "original_name": "Southern Gothic",
   "owner": {
     "name": "Spotify",
@@ -43,22 +43,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "A/B",
-        "url": "https://open.spotify.com/album/4he4SQup02hEIQdwhZlZlk"
-      },
-      "artists": [
-        {
-          "name": "KALEO",
-          "url": "https://open.spotify.com/artist/7jdFEYD2LTYjfwxOdlVjmc"
-        }
-      ],
-      "duration_ms": 245960,
-      "name": "Broken Bones",
-      "url": "https://open.spotify.com/track/0lwUIYJfWGB8qUEAJtYfb6"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Preacher\u2019s Daughter",
         "url": "https://open.spotify.com/album/3WmujGwOS0ANHkJRnMH6n8"
       },
@@ -71,6 +55,22 @@
       "duration_ms": 466466,
       "name": "A House In Nebraska",
       "url": "https://open.spotify.com/track/6UxAKocZd98MRn0u5obryV"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "A/B",
+        "url": "https://open.spotify.com/album/4he4SQup02hEIQdwhZlZlk"
+      },
+      "artists": [
+        {
+          "name": "KALEO",
+          "url": "https://open.spotify.com/artist/7jdFEYD2LTYjfwxOdlVjmc"
+        }
+      ],
+      "duration_ms": 245960,
+      "name": "Broken Bones",
+      "url": "https://open.spotify.com/track/0lwUIYJfWGB8qUEAJtYfb6"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -499,18 +499,22 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "I Speak Because I Can",
-        "url": "https://open.spotify.com/album/7x98osNfh0aUookqE7MMQ1"
+        "name": "PHTHALO",
+        "url": "https://open.spotify.com/album/24IlLpP9lmcbGWNVFcAUyg"
       },
       "artists": [
         {
-          "name": "Laura Marling",
-          "url": "https://open.spotify.com/artist/7B2edU3Q7btJoNsoHCNohM"
+          "name": "Rabbitology",
+          "url": "https://open.spotify.com/artist/5FHvHqIRjr9ePQ3B1kwoEO"
+        },
+        {
+          "name": "Marcus Quintana",
+          "url": "https://open.spotify.com/artist/38qdZMLzuzs2mRPzoNGfPW"
         }
       ],
-      "duration_ms": 218188,
-      "name": "Devil's Spoke",
-      "url": "https://open.spotify.com/track/4dqhnjsX69qGQ7DCMSTY7v"
+      "duration_ms": 212500,
+      "name": "The Glowing",
+      "url": "https://open.spotify.com/track/1ZOSoprOOKyOvlSOw1sV5V"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -547,22 +551,18 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "PHTHALO",
-        "url": "https://open.spotify.com/album/24IlLpP9lmcbGWNVFcAUyg"
+        "name": "I Speak Because I Can",
+        "url": "https://open.spotify.com/album/7x98osNfh0aUookqE7MMQ1"
       },
       "artists": [
         {
-          "name": "Rabbitology",
-          "url": "https://open.spotify.com/artist/5FHvHqIRjr9ePQ3B1kwoEO"
-        },
-        {
-          "name": "Marcus Quintana",
-          "url": "https://open.spotify.com/artist/38qdZMLzuzs2mRPzoNGfPW"
+          "name": "Laura Marling",
+          "url": "https://open.spotify.com/artist/7B2edU3Q7btJoNsoHCNohM"
         }
       ],
-      "duration_ms": 212500,
-      "name": "The Glowing",
-      "url": "https://open.spotify.com/track/1ZOSoprOOKyOvlSOw1sV5V"
+      "duration_ms": 218188,
+      "name": "Devil's Spoke",
+      "url": "https://open.spotify.com/track/4dqhnjsX69qGQ7DCMSTY7v"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -599,22 +599,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Holy Line",
-        "url": "https://open.spotify.com/album/00zs78kdZrIo3qGLITPC2a"
-      },
-      "artists": [
-        {
-          "name": "Mynolia",
-          "url": "https://open.spotify.com/artist/1M7odak1xeImHJBDcIMTAg"
-        }
-      ],
-      "duration_ms": 207718,
-      "name": "Holy Line",
-      "url": "https://open.spotify.com/track/5JZD5yys1uzvrE0nCFJDJ0"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Spaces",
         "url": "https://open.spotify.com/album/5EfF28rTF2MACFCf9yVZ1j"
       },
@@ -627,6 +611,22 @@
       "duration_ms": 242266,
       "name": "Sons & Daughters",
       "url": "https://open.spotify.com/track/42r1v4tT0xfteQq0pNMaf9"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Holy Line",
+        "url": "https://open.spotify.com/album/00zs78kdZrIo3qGLITPC2a"
+      },
+      "artists": [
+        {
+          "name": "Mynolia",
+          "url": "https://open.spotify.com/artist/1M7odak1xeImHJBDcIMTAg"
+        }
+      ],
+      "duration_ms": 207718,
+      "name": "Holy Line",
+      "url": "https://open.spotify.com/track/5JZD5yys1uzvrE0nCFJDJ0"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Psycho From Texas",
-        "url": "https://open.spotify.com/album/3iDak2XzfVwRQHT2phsRbz"
-      },
-      "artists": [
-        {
-          "name": "Kitty Coen",
-          "url": "https://open.spotify.com/artist/7MY6uLRlctB9wtKoE6DLef"
-        }
-      ],
-      "duration_ms": 166974,
-      "name": "Psycho From Texas",
-      "url": "https://open.spotify.com/track/1TQqnXqtN4cv8HanpdYoni"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "A Blooming Body",
         "url": "https://open.spotify.com/album/3HrIhOs6N3qLz52crWhspQ"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 223674,
       "name": "Of Nettles and Roses",
       "url": "https://open.spotify.com/track/5PjpDDm31DevJTdSTuRrRS"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Psycho From Texas",
+        "url": "https://open.spotify.com/album/3iDak2XzfVwRQHT2phsRbz"
+      },
+      "artists": [
+        {
+          "name": "Kitty Coen",
+          "url": "https://open.spotify.com/artist/7MY6uLRlctB9wtKoE6DLef"
+        }
+      ],
+      "duration_ms": 166974,
+      "name": "Psycho From Texas",
+      "url": "https://open.spotify.com/track/1TQqnXqtN4cv8HanpdYoni"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -971,22 +971,18 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Six Shades of Grey",
-        "url": "https://open.spotify.com/album/2gZyv5yJdXHkZppvO6k8l9"
+        "name": "Billy Jack",
+        "url": "https://open.spotify.com/album/30WtXdVFAmiTnuVn5WheWf"
       },
       "artists": [
         {
-          "name": "Lindsey Troy",
-          "url": "https://open.spotify.com/artist/14EbKjtHqgxm0Z3XVIev0H"
-        },
-        {
-          "name": "Deap Vally",
-          "url": "https://open.spotify.com/artist/1NsvfeRzexfHjhUGqWrULl"
+          "name": "honeyhoney",
+          "url": "https://open.spotify.com/artist/22tQF7y3PwRuU6ZWAV2oTM"
         }
       ],
-      "duration_ms": 203757,
-      "name": "Six Shades of Grey",
-      "url": "https://open.spotify.com/track/32EA0LfAv3JBxXHGqRiPAy"
+      "duration_ms": 285680,
+      "name": "Thin Line",
+      "url": "https://open.spotify.com/track/1jgr7hrjegI0n8fEcY06vy"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1007,18 +1003,22 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Billy Jack",
-        "url": "https://open.spotify.com/album/30WtXdVFAmiTnuVn5WheWf"
+        "name": "Six Shades of Grey",
+        "url": "https://open.spotify.com/album/2gZyv5yJdXHkZppvO6k8l9"
       },
       "artists": [
         {
-          "name": "honeyhoney",
-          "url": "https://open.spotify.com/artist/22tQF7y3PwRuU6ZWAV2oTM"
+          "name": "Lindsey Troy",
+          "url": "https://open.spotify.com/artist/14EbKjtHqgxm0Z3XVIev0H"
+        },
+        {
+          "name": "Deap Vally",
+          "url": "https://open.spotify.com/artist/1NsvfeRzexfHjhUGqWrULl"
         }
       ],
-      "duration_ms": 285680,
-      "name": "Thin Line",
-      "url": "https://open.spotify.com/track/1jgr7hrjegI0n8fEcY06vy"
+      "duration_ms": 203757,
+      "name": "Six Shades of Grey",
+      "url": "https://open.spotify.com/track/32EA0LfAv3JBxXHGqRiPAy"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Black Dog Sin",
-        "url": "https://open.spotify.com/album/1nRFcm0e5wDmejKX2HgQhB"
-      },
-      "artists": [
-        {
-          "name": "Joshua Burnside",
-          "url": "https://open.spotify.com/artist/244AFgFclA9c1IcjWOAqoV"
-        }
-      ],
-      "duration_ms": 202000,
-      "name": "Black Dog Sin",
-      "url": "https://open.spotify.com/track/7h0TNtloK2rFT1DwErSbYn"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Underneath the Blood Moon",
         "url": "https://open.spotify.com/album/0wSfaQBd6ihGGQjGNCza3B"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 270733,
       "name": "Underneath the Blood Moon",
       "url": "https://open.spotify.com/track/76JVAMWG968qRkbccq6ziq"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Black Dog Sin",
+        "url": "https://open.spotify.com/album/1nRFcm0e5wDmejKX2HgQhB"
+      },
+      "artists": [
+        {
+          "name": "Joshua Burnside",
+          "url": "https://open.spotify.com/artist/244AFgFclA9c1IcjWOAqoV"
+        }
+      ],
+      "duration_ms": 202000,
+      "name": "Black Dog Sin",
+      "url": "https://open.spotify.com/track/7h0TNtloK2rFT1DwErSbYn"
     },
     {
       "added_at": "2026-11-13 00:01:01",
@@ -1475,22 +1475,6 @@
     {
       "added_at": "2026-11-13 00:01:01",
       "album": {
-        "name": "Election Day",
-        "url": "https://open.spotify.com/album/51STi5y5Qt84gjUWIPzpSm"
-      },
-      "artists": [
-        {
-          "name": "Uncle Lucius",
-          "url": "https://open.spotify.com/artist/49zZ2lRNpfwWfUnASUxCYW"
-        }
-      ],
-      "duration_ms": 187606,
-      "name": "Election Day",
-      "url": "https://open.spotify.com/track/6L0ZNarrnxEqXgCrjo7vYW"
-    },
-    {
-      "added_at": "2026-11-13 00:01:01",
-      "album": {
         "name": "Twin",
         "url": "https://open.spotify.com/album/5GhI019oC8mS6czOfouj2J"
       },
@@ -1507,6 +1491,22 @@
       "duration_ms": 196890,
       "name": "Where the Enemy Sleeps",
       "url": "https://open.spotify.com/track/17YEHsH3LwT9yqqQhuid8k"
+    },
+    {
+      "added_at": "2026-11-13 00:01:01",
+      "album": {
+        "name": "Election Day",
+        "url": "https://open.spotify.com/album/51STi5y5Qt84gjUWIPzpSm"
+      },
+      "artists": [
+        {
+          "name": "Uncle Lucius",
+          "url": "https://open.spotify.com/artist/49zZ2lRNpfwWfUnASUxCYW"
+        }
+      ],
+      "duration_ms": 187606,
+      "name": "Election Day",
+      "url": "https://open.spotify.com/track/6L0ZNarrnxEqXgCrjo7vYW"
     },
     {
       "added_at": "2026-11-13 00:01:01",

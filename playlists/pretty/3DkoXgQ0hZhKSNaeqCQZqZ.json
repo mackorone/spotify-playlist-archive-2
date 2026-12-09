@@ -1,13 +1,29 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1290,
+  "num_followers": 1291,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGWzpMPDwtdC5k9j9NTy5MCni1Di6J",
+  "snapshot_id": "AAAGXMJ+dYGDeZ8ykDJwyWJbhdMWGmED",
   "tracks": [
+    {
+      "added_at": "2026-12-08 23:06:32",
+      "album": {
+        "name": "MYSELF",
+        "url": "https://open.spotify.com/album/2UYdZvmofqUNA4dy2BrV85"
+      },
+      "artists": [
+        {
+          "name": "Mawstar",
+          "url": "https://open.spotify.com/artist/2Jz7LoIGV3HsMuKXZ8PI2a"
+        }
+      ],
+      "duration_ms": 85970,
+      "name": "MYSELF",
+      "url": "https://open.spotify.com/track/7FX8bMBVQiVlcmA5cFNm8x"
+    },
     {
       "added_at": "2026-12-07 12:15:28",
       "album": {

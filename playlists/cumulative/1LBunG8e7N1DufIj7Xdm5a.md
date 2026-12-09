@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,557 songs - 12 day 23 hr 1 min
+5,560 songs - 12 day 23 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -517,6 +517,7 @@
 | [Bliżej w stronę słońca](https://open.spotify.com/track/02chDc7iqeOWoDmtn76k1z) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [House nad Wisłą](https://open.spotify.com/album/3TSAV0CDkGyEWmgU9JBLhX) | 5:39 | 2026-09-05 |  |
 | [Blood](https://open.spotify.com/track/60yhxrLlZycz1FpfifAeJI) | [Bad Omens](https://open.spotify.com/artist/3Ri4H12KFyu98LMjSoij5V) | [Finding God Before God Finds Me](https://open.spotify.com/album/4mnWuZnKFFwQoVP3U8RI17) | 3:50 | 2025-04-09 |  |
 | [Blood & Neon](https://open.spotify.com/track/7I6NT8DCdAe5tIPitPkW3L) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Burn th Night, Vol\. 2](https://open.spotify.com/album/732QXoYcUYkM9K7nICidlq) | 3:19 | 2025-09-12 |  |
+| [Blood Stains](https://open.spotify.com/track/5xU93ihSposNyby4iJDbLf) | [Daysick](https://open.spotify.com/artist/1mnmYPlWBNM4hgWRsgaelX) | [Blood Stains](https://open.spotify.com/album/4vSLfy8wZnhH7srsbO4Xtt) | 4:01 | 2026-12-08 |  |
 | [BLOOM \(Butterfly vibes\)](https://open.spotify.com/track/7KeKLiAjEzQkBTOhw9MkCX) | [Ivan PolliX](https://open.spotify.com/artist/59dMTfr8L1qzJaGPpzwzZt), [O'Russ](https://open.spotify.com/artist/4Xv7Fbw3FIVS97LvGmYYB9), [Noel Bibì](https://open.spotify.com/artist/73b5NTnBhKQ1PrZaMzScFA) | [BLOOM \(Butterfly vibes\)](https://open.spotify.com/album/0WnFBuKYV8tK12Bf3YeGVv) | 3:29 | 2026-01-31 |  |
 | [Blow Up My Phone](https://open.spotify.com/track/6pTzuAwAYBu8LsX79g9b9w) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Greatest pop hits](https://open.spotify.com/album/7n78DBhkS59rCEEcfBxF54) | 2:36 | 2025-09-17 |  |
 | [Blow Up My Phone \(another\)](https://open.spotify.com/track/7xqTObpeYqLBiDGI9i4B8K) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Greatest pop hits](https://open.spotify.com/album/7n78DBhkS59rCEEcfBxF54) | 2:04 | 2025-09-17 |  |
@@ -2532,6 +2533,7 @@
 | [Justice for Lucy Letby](https://open.spotify.com/track/7foZi9ro64GDP1dOrAS6x3) | [BRD Investigations](https://open.spotify.com/artist/5iDvgzPhfxEWwXEjesv0Jn) | [Justice for Lucy Letby](https://open.spotify.com/album/6g1xo1RvUj8ptweteqI2Hq) | 3:38 | 2026-03-01 |  |
 | [Jóvenes Para Siempre Version 1](https://open.spotify.com/track/7p7Ak5S2ebOoIAoo6Q4EJ9) | [Potao](https://open.spotify.com/artist/5GD2Wl5un0dmmR10arYp5P) | [Jóvenes Para Siempre Version 1](https://open.spotify.com/album/5S1KESzGJLlu0q8UosidFO) | 2:08 | 2026-07-09 |  |
 | [Kaibigang Demonyo](https://open.spotify.com/track/7o8fbvliCukqkMYn8amRWq) | [Labao St.](https://open.spotify.com/artist/03dSlROdmj0TUop0BOQI3H) | [Kaibigang Demonyo](https://open.spotify.com/album/4JEhkJHekEhNrVsOBHgfuE) | 5:52 | 2025-05-30 |  |
+| [Kale Kale Naina](https://open.spotify.com/track/7p4EVaiE7yeiWm4dG6IIyq) | [Digital Pandit](https://open.spotify.com/artist/2bvkbJhJKy40qcIipIbPjT) | [Kale Kale Naina](https://open.spotify.com/album/3LSR08d2lBIDmkk9OH6F6a) | 2:09 | 2026-12-08 |  |
 | [Kaos](https://open.spotify.com/track/5Gv6JRKCGzdhBXDyMRMXv0) | [Againstide](https://open.spotify.com/artist/7qEOhbkxfx5d24fF5vEjpI) | [Kaos](https://open.spotify.com/album/3Kk9Jiio0xLE4FOuvY0kvx) | 4:37 | 2025-07-26 |  |
 | [Karpa Koi](https://open.spotify.com/track/5wNaTEXJt42mrir0krH5Z6) | [Ksv Sirius](https://open.spotify.com/artist/3mGKLjUOJC93N1lQB0RRJF) | [Karpa Koi](https://open.spotify.com/album/4G1JLl7b1jjnjAlNyu9Tzb) | 1:57 | 2025-12-25 |  |
 | [Karst](https://open.spotify.com/track/2kRsYGQkSzB6xRu6W8DJvb) | [OSSIFER](https://open.spotify.com/artist/7hpGCrRqtmaoDuQ98GKWdx) | [Karst](https://open.spotify.com/album/7doOzUTBMSiODNOZ4sF9wm) | 4:41 | 2025-04-26 |  |
@@ -4068,6 +4070,7 @@
 | [Search For Destiny](https://open.spotify.com/track/1NlLVEZfPr6w6Jdx0n19jK) | [Angus Court](https://open.spotify.com/artist/1umNSu2Mp8j1yiBKzLp8Ia) | [Angus Court](https://open.spotify.com/album/40raKChU36fgkK6iCP4vYs) | 2:49 | 2025-06-02 |  |
 | [Seasons Change](https://open.spotify.com/track/1TteeKzMsDre8jTvYknWCh) | [Giant Panda Guerilla Dub Squad](https://open.spotify.com/artist/0PHXRchyECGj96MB2v1xiP) | [Slow Down](https://open.spotify.com/album/2TIbb2HUr8KMfFpFRcSVE1) | 4:52 | 2026-02-23 |  |
 | [Sebangehlulele](https://open.spotify.com/track/542oOV04ZRlTwFT4YPafQs) | [Ntozakhe](https://open.spotify.com/artist/01hnYOuTJR8AkKUcTTv4A6) | [Yiso lesikhathi](https://open.spotify.com/album/3S82kuoGkC04Y1B7HWDSmb) | 4:44 | 2025-06-04 |  |
+| [Secrets](https://open.spotify.com/track/0vClXtdVzZbiyHkdaCgJqk) | [RiZ 3.o](https://open.spotify.com/artist/7mgJzPSeFpyjeqN9M0TJQa) | [Secrets](https://open.spotify.com/album/1VwX9MQBAZIoOlsBBQFQpg) | 4:07 | 2026-12-08 |  |
 | [SEE](https://open.spotify.com/track/2beynslblMQgVgoyOK2W6i) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [404 Love Not Found](https://open.spotify.com/album/6W1kWmXKLg6sKQPvzfjfLK) | 3:09 | 2025-08-28 |  |
 | [See You Again](https://open.spotify.com/track/2fs0XwlxWXSNGBUfnJ7FJw) | [Jamie Backlight](https://open.spotify.com/artist/3ZNe3QF82sBH9bvMgQl7KO) | [See You Again](https://open.spotify.com/album/1Qmr9ABegxL08234kuJlnu) | 2:42 | 2025-09-06 |  |
 | [Segreti Di Miele](https://open.spotify.com/track/1wrXEn0KXHsxtj6QwOomni) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Segreti Di Miele](https://open.spotify.com/album/59BsBjGnMV5UtOdRQdBcZ8) | 2:04 | 2025-06-08 |  |

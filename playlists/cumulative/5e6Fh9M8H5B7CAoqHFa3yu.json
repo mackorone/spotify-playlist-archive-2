@@ -2597,6 +2597,24 @@
     },
     {
       "album": {
+        "name": "Ame",
+        "url": "https://open.spotify.com/album/0ln4V4fXyqywNv1lz1kICA"
+      },
+      "artists": [
+        {
+          "name": "Akira Tsukikage",
+          "url": "https://open.spotify.com/artist/2U1RzRcvPx9ieudpsCj2v8"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 101052,
+      "name": "Ame",
+      "url": "https://open.spotify.com/track/4i8OXTvBa5uSmWxA6VLwks"
+    },
+    {
+      "album": {
         "name": "Neptune",
         "url": "https://open.spotify.com/album/2cRoPoLL4sSYw9ZxkOUh0L"
       },
@@ -3588,6 +3606,40 @@
       "duration_ms": 172000,
       "name": "Ausente",
       "url": "https://open.spotify.com/track/36PcSX4cg6YHzAIw3pDrgA"
+    },
+    {
+      "album": {
+        "name": "Autoblues",
+        "url": "https://open.spotify.com/album/4r3ntoZPUgxhrUugRkPFsQ"
+      },
+      "artists": [
+        {
+          "name": "David Garrido Guil",
+          "url": "https://open.spotify.com/artist/2Jln0dQ7HTBiWDjaTAORO3"
+        },
+        {
+          "name": "Mar\u00eda Barrio Insausti",
+          "url": "https://open.spotify.com/artist/7iF1mujsOuDUJe0wUoJNU8"
+        },
+        {
+          "name": "Manuel Gal\u00e1n",
+          "url": "https://open.spotify.com/artist/29d8S9wbsggVBbr2YXxjfM"
+        },
+        {
+          "name": "Carlos Beceiro",
+          "url": "https://open.spotify.com/artist/3u32J7uST7l92X909YikOy"
+        },
+        {
+          "name": "Joaqu\u00edn Pardinilla",
+          "url": "https://open.spotify.com/artist/1cWiX6hWca9tLhKQpatHzw"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230423,
+      "name": "Autoblues",
+      "url": "https://open.spotify.com/track/1CgS90uS1wLF5FGUCabgP9"
     },
     {
       "album": {
@@ -21547,6 +21599,24 @@
     },
     {
       "album": {
+        "name": "I Should've Loved You Better",
+        "url": "https://open.spotify.com/album/0X0ENWEp1jC6emRM0rhGhm"
+      },
+      "artists": [
+        {
+          "name": "stillawake",
+          "url": "https://open.spotify.com/artist/2IZKA8s1XTFXHovwJ32M1I"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 102400,
+      "name": "I Should've Loved You Better",
+      "url": "https://open.spotify.com/track/13zHVcq04FtnMMt1NvbdW3"
+    },
+    {
+      "album": {
         "name": "I Still Remember",
         "url": "https://open.spotify.com/album/5yeptka7yzMVVXWVhDBwd9"
       },
@@ -25194,7 +25264,7 @@
       ],
       "date_added": "2026-09-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 122640,
       "name": "Kiitos Ja N\u00e4kemiin",
       "url": "https://open.spotify.com/track/53fQ93YMUdK4uc5TP6CdiX"
@@ -30380,6 +30450,24 @@
       "duration_ms": 175333,
       "name": "Mil historias",
       "url": "https://open.spotify.com/track/4zrvkZ2lWDtkE2eptSMTNa"
+    },
+    {
+      "album": {
+        "name": "Milk, Coffee, and My Chair",
+        "url": "https://open.spotify.com/album/5thv3iezEFyT0C70JyOjpw"
+      },
+      "artists": [
+        {
+          "name": "Stellartree",
+          "url": "https://open.spotify.com/artist/4m8q3QfxJRXSWpm4lDw2TS"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 102182,
+      "name": "Milk, Coffee, and My Chair",
+      "url": "https://open.spotify.com/track/1OIqs0fVHdVSGe6NRwvElD"
     },
     {
       "album": {
@@ -45985,6 +46073,24 @@
     },
     {
       "album": {
+        "name": "Take Me Back",
+        "url": "https://open.spotify.com/album/1Lu5MC0HXfSLesrleKjeJX"
+      },
+      "artists": [
+        {
+          "name": "Bon Echo",
+          "url": "https://open.spotify.com/artist/0cptB7nxVh6aCVkUZcrSLy"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123076,
+      "name": "Take Me Back",
+      "url": "https://open.spotify.com/track/2wZdz8X05lv08AA6jjQVKh"
+    },
+    {
+      "album": {
         "name": "Take Me Up",
         "url": "https://open.spotify.com/album/6GyR4IdJwhvK1ReW1tsF4Z"
       },
@@ -47830,6 +47936,24 @@
       "duration_ms": 188590,
       "name": "The Wall",
       "url": "https://open.spotify.com/track/04H7RLRT5RaOilbjkhqiRs"
+    },
+    {
+      "album": {
+        "name": "the way home",
+        "url": "https://open.spotify.com/album/0KwHOFb8JuhzZYIWDk53WS"
+      },
+      "artists": [
+        {
+          "name": "Cold Water",
+          "url": "https://open.spotify.com/artist/5kazB8wdgdWlnTuByuKYVw"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96000,
+      "name": "the way home",
+      "url": "https://open.spotify.com/track/3aftZwWz5ckAPKGZgmInJZ"
     },
     {
       "album": {
@@ -52806,6 +52930,24 @@
       "duration_ms": 351910,
       "name": "Where Is the Love",
       "url": "https://open.spotify.com/track/0dkn8wqB6SH0m8vE5ldOXQ"
+    },
+    {
+      "album": {
+        "name": "Where The Birds Fly",
+        "url": "https://open.spotify.com/album/0QlrMF8DVbxBI18h3Hl3Fr"
+      },
+      "artists": [
+        {
+          "name": "Igor Lisul",
+          "url": "https://open.spotify.com/artist/3de5NTioEw6SOdFLIQ0HLa"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122000,
+      "name": "Where The Birds Fly",
+      "url": "https://open.spotify.com/track/0qXTGNhN7XyPMR5k3Vd88d"
     },
     {
       "album": {

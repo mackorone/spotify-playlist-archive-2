@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcsfnAtkn9GL.md) - [plain]
 
 > A little southern hospitality from Trick and Trina, blasting regional rap and hip\-hop classics\. From the beach to the block, nobody reps Leonida like Dirty South Classics.
 
-[Spotify](https://open.spotify.com/user/spotify) - 27,247 likes - 39 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,248 likes - 39 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

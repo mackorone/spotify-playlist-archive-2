@@ -1,6 +1,6 @@
 {
   "description": "Fj\u00e4derboa, dansgolv, alls\u00e5ng och tonartsh\u00f6jningar - nu \u00e4r det fest! \ud83e\udea9\u2728\ud83d\udc9c",
-  "num_followers": 29619,
+  "num_followers": 29616,
   "original_name": "Nu k\u00f6r vi!",
   "owner": {
     "name": "Spotify",
@@ -315,22 +315,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "Bra vibrationer",
-        "url": "https://open.spotify.com/album/6pTczERNVTTxtoFjfOIKWU"
-      },
-      "artists": [
-        {
-          "name": "Kikki Danielsson",
-          "url": "https://open.spotify.com/artist/3ktAhWMnoYiz6UpBEKfv5i"
-        }
-      ],
-      "duration_ms": 186453,
-      "name": "Bra vibrationer",
-      "url": "https://open.spotify.com/track/0FSlaiuv4eBrrjz05jpxz6"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "Voices",
         "url": "https://open.spotify.com/album/55w4D3r62g4hmMVvpnVkSV"
       },
@@ -343,6 +327,22 @@
       "duration_ms": 184000,
       "name": "Voices",
       "url": "https://open.spotify.com/track/5zxZ7M4RgWZUHlMEwac8vt"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "Bra vibrationer",
+        "url": "https://open.spotify.com/album/6pTczERNVTTxtoFjfOIKWU"
+      },
+      "artists": [
+        {
+          "name": "Kikki Danielsson",
+          "url": "https://open.spotify.com/artist/3ktAhWMnoYiz6UpBEKfv5i"
+        }
+      ],
+      "duration_ms": 186453,
+      "name": "Bra vibrationer",
+      "url": "https://open.spotify.com/track/0FSlaiuv4eBrrjz05jpxz6"
     },
     {
       "added_at": "2026-02-19 13:19:00",
@@ -443,22 +443,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "Sean den f\u00f6rste Banan",
-        "url": "https://open.spotify.com/album/0rFpCQes32x4acvY6dmVOh"
-      },
-      "artists": [
-        {
-          "name": "Sean Banan",
-          "url": "https://open.spotify.com/artist/4EyhwDFo0iKdv2nMUM4m1Q"
-        }
-      ],
-      "duration_ms": 183373,
-      "name": "Sean den f\u00f6rste Banan",
-      "url": "https://open.spotify.com/track/5J2UfqBylH8jDQZJnxby81"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "Kizunguzungu",
         "url": "https://open.spotify.com/album/5p95oQuomBWw9kZqWFsQXj"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 184506,
       "name": "Kizunguzungu",
       "url": "https://open.spotify.com/track/54xN08hKKJvg6p5vSXM26g"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "Sean den f\u00f6rste Banan",
+        "url": "https://open.spotify.com/album/0rFpCQes32x4acvY6dmVOh"
+      },
+      "artists": [
+        {
+          "name": "Sean Banan",
+          "url": "https://open.spotify.com/artist/4EyhwDFo0iKdv2nMUM4m1Q"
+        }
+      ],
+      "duration_ms": 183373,
+      "name": "Sean den f\u00f6rste Banan",
+      "url": "https://open.spotify.com/track/5J2UfqBylH8jDQZJnxby81"
     },
     {
       "added_at": "2026-02-19 13:19:00",
@@ -523,22 +523,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "En Samling 1981 - 2001",
-        "url": "https://open.spotify.com/album/0TcAev3EcjkrvhP3BoHlj9"
-      },
-      "artists": [
-        {
-          "name": "Tommy Nilsson",
-          "url": "https://open.spotify.com/artist/0PnNyzP7CgoDXZHr6cWOyq"
-        }
-      ],
-      "duration_ms": 198706,
-      "name": "En dag",
-      "url": "https://open.spotify.com/track/4y81ov9ojdBPu5eLhDKxS9"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "Underbart",
         "url": "https://open.spotify.com/album/1RXvOiBHUXPHqMfNZYohGQ"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 188560,
       "name": "Underbart",
       "url": "https://open.spotify.com/track/5Tbc2O2q1NCux8F0lYiEo0"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "En Samling 1981 - 2001",
+        "url": "https://open.spotify.com/album/0TcAev3EcjkrvhP3BoHlj9"
+      },
+      "artists": [
+        {
+          "name": "Tommy Nilsson",
+          "url": "https://open.spotify.com/artist/0PnNyzP7CgoDXZHr6cWOyq"
+        }
+      ],
+      "duration_ms": 198706,
+      "name": "En dag",
+      "url": "https://open.spotify.com/track/4y81ov9ojdBPu5eLhDKxS9"
     },
     {
       "added_at": "2026-02-19 13:19:00",
@@ -647,22 +647,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "Give Me Your Love",
-        "url": "https://open.spotify.com/album/6iG5QUazlcxTw6Inkf6DHR"
-      },
-      "artists": [
-        {
-          "name": "Fame",
-          "url": "https://open.spotify.com/artist/4cFizl8RUZEfXnkzw1Fiz6"
-        }
-      ],
-      "duration_ms": 182320,
-      "name": "Give Me Your Love",
-      "url": "https://open.spotify.com/track/2B60fzEh2F9Ds6xFtV8LWd"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "A State Of Mind",
         "url": "https://open.spotify.com/album/0XvSVC13iyxSoYuyExO3B0"
       },
@@ -675,6 +659,22 @@
       "duration_ms": 174986,
       "name": "Baby Goodbye",
       "url": "https://open.spotify.com/track/4Vg4aicJ6wzbhdpDh1Nq8L"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "Give Me Your Love",
+        "url": "https://open.spotify.com/album/6iG5QUazlcxTw6Inkf6DHR"
+      },
+      "artists": [
+        {
+          "name": "Fame",
+          "url": "https://open.spotify.com/artist/4cFizl8RUZEfXnkzw1Fiz6"
+        }
+      ],
+      "duration_ms": 182320,
+      "name": "Give Me Your Love",
+      "url": "https://open.spotify.com/track/2B60fzEh2F9Ds6xFtV8LWd"
     },
     {
       "added_at": "2026-02-19 13:19:00",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "Lena 20 \u00e5r",
-        "url": "https://open.spotify.com/album/1T8NH2yMjPBlUDwim5Vtdo"
-      },
-      "artists": [
-        {
-          "name": "Lena Philipsson",
-          "url": "https://open.spotify.com/artist/7rZYHhxGKbe1XepzlpDlKm"
-        }
-      ],
-      "duration_ms": 181640,
-      "name": "Det g\u00f6r ont",
-      "url": "https://open.spotify.com/track/2aeVGqdsF7WbKZkwhcCeqm"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "Disco Defenders",
         "url": "https://open.spotify.com/album/6tZv43WmLwofiLbWanh1Ww"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 181680,
       "name": "Blame It On The Disco",
       "url": "https://open.spotify.com/track/4IZy2nI5mAxLtlLPbcErqc"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "Lena 20 \u00e5r",
+        "url": "https://open.spotify.com/album/1T8NH2yMjPBlUDwim5Vtdo"
+      },
+      "artists": [
+        {
+          "name": "Lena Philipsson",
+          "url": "https://open.spotify.com/artist/7rZYHhxGKbe1XepzlpDlKm"
+        }
+      ],
+      "duration_ms": 181640,
+      "name": "Det g\u00f6r ont",
+      "url": "https://open.spotify.com/track/2aeVGqdsF7WbKZkwhcCeqm"
     },
     {
       "added_at": "2026-02-19 13:19:00",

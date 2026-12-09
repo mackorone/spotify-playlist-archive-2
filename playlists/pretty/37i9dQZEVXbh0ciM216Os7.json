@@ -11,22 +11,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Slagt",
-        "url": "https://open.spotify.com/album/1jysIPHiZsj3zL71RCqJRc"
-      },
-      "artists": [
-        {
-          "name": "Heilung",
-          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
-        }
-      ],
-      "duration_ms": 233452,
-      "name": "Slagt",
-      "url": "https://open.spotify.com/track/4BYkjLZwnWsaxAEyrityaw"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "Dogs (Early Version Rough Mix)",
         "url": "https://open.spotify.com/album/0LaYe9UJVyNo8d3TbgObD3"
       },
@@ -39,6 +23,22 @@
       "duration_ms": 1068533,
       "name": "Dogs - Early Version Rough Mix",
       "url": "https://open.spotify.com/track/1O0tkixbLXDgz21QTMVhM9"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "Slagt",
+        "url": "https://open.spotify.com/album/1jysIPHiZsj3zL71RCqJRc"
+      },
+      "artists": [
+        {
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+        }
+      ],
+      "duration_ms": 233452,
+      "name": "Slagt",
+      "url": "https://open.spotify.com/track/4BYkjLZwnWsaxAEyrityaw"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -287,6 +287,22 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
+        "name": "Affects",
+        "url": "https://open.spotify.com/album/7lJw3PhtaCssdtnEBQZJtf"
+      },
+      "artists": [
+        {
+          "name": "aisagasu eye shadow",
+          "url": "https://open.spotify.com/artist/1BseB8FWPg1Zmgxs7HGeon"
+        }
+      ],
+      "duration_ms": 154253,
+      "name": "I hate you",
+      "url": "https://open.spotify.com/track/1MUEHdHhGQCXrIuZonJTYo"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
         "name": "The Vacation Song",
         "url": "https://open.spotify.com/album/5hitACdfYcvfAKu1uZqiCK"
       },
@@ -303,18 +319,26 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Affects",
-        "url": "https://open.spotify.com/album/7lJw3PhtaCssdtnEBQZJtf"
+        "name": "Notorious Thugs (Solomun Remix)",
+        "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
       },
       "artists": [
         {
-          "name": "aisagasu eye shadow",
-          "url": "https://open.spotify.com/artist/1BseB8FWPg1Zmgxs7HGeon"
+          "name": "The Notorious B.I.G.",
+          "url": "https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb"
+        },
+        {
+          "name": "Bone Thugs-N-Harmony",
+          "url": "https://open.spotify.com/artist/5spEJXLwD1sKUdC2bnOHPg"
+        },
+        {
+          "name": "Solomun",
+          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
         }
       ],
-      "duration_ms": 154253,
-      "name": "I hate you",
-      "url": "https://open.spotify.com/track/1MUEHdHhGQCXrIuZonJTYo"
+      "duration_ms": 236271,
+      "name": "Notorious Thugs (Solomun Remix)",
+      "url": "https://open.spotify.com/track/3MbTgMRqMf7vHMvegoyAjy"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -355,30 +379,6 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Notorious Thugs (Solomun Remix)",
-        "url": "https://open.spotify.com/album/278H2vPwRurZocliiFluqy"
-      },
-      "artists": [
-        {
-          "name": "The Notorious B.I.G.",
-          "url": "https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb"
-        },
-        {
-          "name": "Bone Thugs-N-Harmony",
-          "url": "https://open.spotify.com/artist/5spEJXLwD1sKUdC2bnOHPg"
-        },
-        {
-          "name": "Solomun",
-          "url": "https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC"
-        }
-      ],
-      "duration_ms": 236271,
-      "name": "Notorious Thugs (Solomun Remix)",
-      "url": "https://open.spotify.com/track/3MbTgMRqMf7vHMvegoyAjy"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
         "name": "ACES",
         "url": "https://open.spotify.com/album/6T9ZMACdVbFDmk22nZLpzH"
       },
@@ -415,18 +415,18 @@
     {
       "added_at": "2026-12-04 05:00:00",
       "album": {
-        "name": "Every Conservative in America Right Now",
-        "url": "https://open.spotify.com/album/4LD6U50WiBejZUzlMQSFMU"
+        "name": "O My Beloved",
+        "url": "https://open.spotify.com/album/02K3LVfeVC1rPBD6OsANBy"
       },
       "artists": [
         {
-          "name": "2Krispii",
-          "url": "https://open.spotify.com/artist/7nzqkJvUdxAqR4tRP6yLH5"
+          "name": "Kings of Leon",
+          "url": "https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx"
         }
       ],
-      "duration_ms": 105542,
-      "name": "Every Conservative in America Right Now",
-      "url": "https://open.spotify.com/track/3txTp1uY3dH484j0AATj19"
+      "duration_ms": 205741,
+      "name": "Rose",
+      "url": "https://open.spotify.com/track/0yQKZCTATuLTAeg89LccWn"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -443,6 +443,30 @@
       "duration_ms": 248193,
       "name": "Thank God It's Christmas... Again! - Radio Edit",
       "url": "https://open.spotify.com/track/5AFPpQ03x63NKgIcFuE95r"
+    },
+    {
+      "added_at": "2026-12-04 05:00:00",
+      "album": {
+        "name": "Largate (feat. Kali Uchis) [from GTAVI: The Album]",
+        "url": "https://open.spotify.com/album/46LfRDqggSxvpuy7B6zubw"
+      },
+      "artists": [
+        {
+          "name": "Helado Negro",
+          "url": "https://open.spotify.com/artist/69qhRLDvsWJOhWGXXQ0lQQ"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        },
+        {
+          "name": "Kali Uchis",
+          "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+        }
+      ],
+      "duration_ms": 200571,
+      "name": "Largate (feat. Kali Uchis) [from GTAVI: The Album]",
+      "url": "https://open.spotify.com/track/5LdULCCoGY0ltOl8GIGR80"
     },
     {
       "added_at": "2026-12-04 05:00:00",
@@ -487,30 +511,6 @@
       "duration_ms": 235000,
       "name": "Caminhos - Rance 1500 Remix",
       "url": "https://open.spotify.com/track/0uBVaxvl1jyOFRz6wkz7JK"
-    },
-    {
-      "added_at": "2026-12-04 05:00:00",
-      "album": {
-        "name": "Largate (feat. Kali Uchis) [from GTAVI: The Album]",
-        "url": "https://open.spotify.com/album/46LfRDqggSxvpuy7B6zubw"
-      },
-      "artists": [
-        {
-          "name": "Helado Negro",
-          "url": "https://open.spotify.com/artist/69qhRLDvsWJOhWGXXQ0lQQ"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        },
-        {
-          "name": "Kali Uchis",
-          "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
-        }
-      ],
-      "duration_ms": 200571,
-      "name": "Largate (feat. Kali Uchis) [from GTAVI: The Album]",
-      "url": "https://open.spotify.com/track/5LdULCCoGY0ltOl8GIGR80"
     },
     {
       "added_at": "2026-12-04 05:00:00",

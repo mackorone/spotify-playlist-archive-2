@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdXCsPyv961B.md) - [plain]
 
 > <a href="spotify:watch\-feed:story:1JOR7F4n6zIjqZ7gF8dfM8">Ei abbiamo qualcosa da dirti sull'indie di quest'anno, clicca qui dai</a>    🥹 Cover: Angelica Bove
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,865 likes - 65 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,872 likes - 65 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

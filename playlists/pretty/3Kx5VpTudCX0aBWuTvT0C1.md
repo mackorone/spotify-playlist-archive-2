@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3Kx5VpTudCX0aBWuTvT0C1.md) - [plain]
 
 > 🔀 Hit shuffle &amp; meet new artists &amp; pop rock song\. ✚ Each track also joins tailored playlists\.  By @faceless.diversum 📸 Insta\. Follow, save &amp; share ! Submit here :
 
-[DIVERSUM WORLD](https://open.spotify.com/user/1163990293) - 2,317 likes - 121 songs - 7 hr 17 min
+[DIVERSUM WORLD](https://open.spotify.com/user/1163990293) - 2,330 likes - 122 songs - 7 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,5 +129,6 @@ pretty - [cumulative](/playlists/cumulative/3Kx5VpTudCX0aBWuTvT0C1.md) - [plain]
 | 119 | [Starlight](https://open.spotify.com/track/4AjnfGW2R0XBxBdApND6es) | [Jeffro Bean](https://open.spotify.com/artist/3m7gofjm9zfgc8U0dBa1Ok) | [Tales of Twilight](https://open.spotify.com/album/1vbtsXPrtdim5qxMWlk36H) | 3:28 |
 | 120 | [The Turning Point](https://open.spotify.com/track/5kFgMlMk1wvKenZf1nCDSP) | [VREL](https://open.spotify.com/artist/4VYMhPaNqKnplswQ5GI7ha) | [The Turning Point](https://open.spotify.com/album/5rqqkgOdog8f9wjqZ2htIh) | 3:34 |
 | 121 | [Pisces Sun](https://open.spotify.com/track/5RxL4vamaGCrAlEcsoONdV) | [KOYOT](https://open.spotify.com/artist/1LZfkhNuE0wMR3vVaWaXLC) | [Pisces Sun](https://open.spotify.com/album/20PUjvB5B0oJe8cnjvUD3d) | 3:24 |
+| 122 | [No Hard Feelings](https://open.spotify.com/track/7vV9QDHk4grxd2VGG7eq3R) | [Pascal Brochu](https://open.spotify.com/artist/7pO322Zg9e1EZ0RVB64F1o) | [No Hard Feelings](https://open.spotify.com/album/0GF23WOvjJjLqNjtWDnbAW) | 3:18 |
 
-Snapshot ID: `AAAC7R7DdF1XqyR9Dz1X+Y/KkjxuBlSu`
+Snapshot ID: `AAAC7pQrrEn9Dtw28FqQb4ysa2fMIzQi`

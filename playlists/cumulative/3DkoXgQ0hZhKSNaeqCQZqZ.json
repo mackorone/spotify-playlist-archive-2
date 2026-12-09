@@ -7455,6 +7455,24 @@
     },
     {
       "album": {
+        "name": "MYSELF",
+        "url": "https://open.spotify.com/album/2UYdZvmofqUNA4dy2BrV85"
+      },
+      "artists": [
+        {
+          "name": "Mawstar",
+          "url": "https://open.spotify.com/artist/2Jz7LoIGV3HsMuKXZ8PI2a"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 85970,
+      "name": "MYSELF",
+      "url": "https://open.spotify.com/track/7FX8bMBVQiVlcmA5cFNm8x"
+    },
+    {
+      "album": {
         "name": "Who Said That",
         "url": "https://open.spotify.com/album/3SPgSAt8hTqInA7pLKid4h"
       },

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "Explore the current wave of VOCALOID culture. Cover: Tokyo Manaka",
+  "description": "Explore the current wave of VOCALOID culture. Cover: iyowa",
   "name": "VOCALOID now",
   "tracks": [
     {
@@ -2358,6 +2358,28 @@
       "duration_ms": 202493,
       "name": "Lap Tap Love",
       "url": "https://open.spotify.com/track/7weaxG7FEqDVCyZsLsyaKX"
+    },
+    {
+      "album": {
+        "name": "LAST SEEN ONLINE (feat. Kasane Teto)",
+        "url": "https://open.spotify.com/album/4I1Uwc4HJQVlKabcTbyozV"
+      },
+      "artists": [
+        {
+          "name": "WAPLAN",
+          "url": "https://open.spotify.com/artist/7yjR0bv1rFh2ixOkKArIRj"
+        },
+        {
+          "name": "Kasane Teto",
+          "url": "https://open.spotify.com/artist/4JX0GdKx8EduY2Ck7qac4H"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134449,
+      "name": "LAST SEEN ONLINE (feat. Kasane Teto)",
+      "url": "https://open.spotify.com/track/5UhqugAGYNr5nE8vAH26y0"
     },
     {
       "album": {
@@ -8412,7 +8434,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 225151,
       "name": "\u30c8\u30fc\u30ad\u30e7\u30fc\u30da\u30c8\u30ea\u30b3\u30fc\u30eb (feat. \u97f3\u8857\u30a6\u30ca)",
       "url": "https://open.spotify.com/track/15qZJpI2XfMQ4V1xo5ohwG"
@@ -9200,6 +9222,24 @@
       "duration_ms": 222577,
       "name": "\u30d3\u30fc\u30c8\u30b7\u30f3\u30ab\u30fc",
       "url": "https://open.spotify.com/track/1vGOT1kLjpSIpeX1Ttm3P7"
+    },
+    {
+      "album": {
+        "name": "\u30d4\u30fc\u30b9",
+        "url": "https://open.spotify.com/album/3p3NwtDeSotmO6lvkFk00U"
+      },
+      "artists": [
+        {
+          "name": "\u3044\u3088\u308f",
+          "url": "https://open.spotify.com/artist/1fSVE9lefGUq0ZGexaMWMU"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184727,
+      "name": "\u30d4\u30fc\u30b9",
+      "url": "https://open.spotify.com/track/6Y7ILlVU9VYoxFTI1uiH00"
     },
     {
       "album": {
@@ -10818,7 +10858,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 230000,
       "name": "\u30ed\u30a6\u30ef\u30fc",
       "url": "https://open.spotify.com/track/3eIGW5DUVP5zkGFXZSZQ6o"

@@ -2,7 +2,7 @@
 
 ### [Bollywood Top 50](https://open.spotify.com/playlist/4nNVfQ9eWidZXkBKZN5li4)
 
-> Groove to Desi chart\-toppers and Bollywood’s top TikTok hits &amp; Reels Anthems —featuring Arijit Singh, Badshah, AP Dhillon, Shreya Ghoshal, Neha Kakkar, Sunidhi Chauhan, A.R\. Rahman, Pritam, and Tanishk Bagchi!
+> Chart\-topping Bollywood anthems in one place! From Gehra Hua and Dilruba Dilnasheen to the latest hits from Arijit Singh, Shreya Ghoshal, Vishal\-Shekhar, Pritam and more\. The freshest Hindi film songs of 2026, blockbuster soundtracks and soulful love songs\. Updated weekly!
 
 402 songs - 1 day 1 hr 11 min
 

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8d6nUbucouc.md) - [plain]
 
 > De grondleggers van de Nederlandse Hip\-hop game
 
-[Spotify](https://open.spotify.com/user/spotify) - 68,348 likes - 100 songs - 6 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 68,355 likes - 100 songs - 6 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8d6nUbucouc.md) - [plain]
 | 4 | [Wolken](https://open.spotify.com/track/0onMpCJYPxkphLfHjPEaLr) | [Flinke Namen](https://open.spotify.com/artist/1pl6zHy7TssEvPr4d6hMgK) | [Superstuntwerk](https://open.spotify.com/album/0wSDzGeN8VmYNV4zqpVBjE) | 3:47 |
 | 5 | [Replay](https://open.spotify.com/track/51W4oxlhGggEUa2CPDnlix) | [Hef](https://open.spotify.com/artist/7ge3QfYPMTjDbMoVLuuIuJ) | [Papierwerk](https://open.spotify.com/album/4eE6K4BieWnK08jWexTF9q) | 3:12 |
 | 6 | [Slaap](https://open.spotify.com/track/4pdhkd4q0efLlNXGFWHR99) | [The Opposites](https://open.spotify.com/artist/23951Pg9PiLB8Uza3k12g6) | [De Fik Erin](https://open.spotify.com/album/6MAHQABck8mc1vPPwUHf0W) | 3:32 |
-| 7 | [Nieuwe Dag](https://open.spotify.com/track/7gq3uwW3kjZFupbrOtLvxQ) | [Fresku](https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10), [Winne](https://open.spotify.com/artist/5cMMheSnLhCt0YdwFkp3R9) | [Fresku](https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW) | 3:46 |
-| 8 | [Hollereer](https://open.spotify.com/track/4JVFY7J6eiTQK9JyHn5O7z) | [De Jeugd Van Tegenwoordig](https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq) | [De Machine](https://open.spotify.com/album/63WtFhejAbCI1LqPhbwAVZ) | 5:46 |
+| 7 | [Hollereer](https://open.spotify.com/track/4JVFY7J6eiTQK9JyHn5O7z) | [De Jeugd Van Tegenwoordig](https://open.spotify.com/artist/1u7uShzlA1tXJeox3jMFPq) | [De Machine](https://open.spotify.com/album/63WtFhejAbCI1LqPhbwAVZ) | 5:46 |
+| 8 | [Nieuwe Dag](https://open.spotify.com/track/7gq3uwW3kjZFupbrOtLvxQ) | [Fresku](https://open.spotify.com/artist/5m1cLmgZIfEYPLejhLFR10), [Winne](https://open.spotify.com/artist/5cMMheSnLhCt0YdwFkp3R9) | [Fresku](https://open.spotify.com/album/0VPK9rRn6KeNwwFpKY6cnW) | 3:46 |
 | 9 | [Begraaf Me Als Een G](https://open.spotify.com/track/4oW3qbGwpOxDe7wrwblpdQ) | [Crooks](https://open.spotify.com/artist/0UJGBMWuG3d1ACpzVfvD0k), [Hef](https://open.spotify.com/artist/7ge3QfYPMTjDbMoVLuuIuJ) | [Freddy & Bundy](https://open.spotify.com/album/1ngvghSiq9Ze5hMaTLIIO8) | 3:20 |
 | 10 | [Lotgenoot](https://open.spotify.com/track/0vl0Ut93OmtgrXmloooRJo) | [Winne](https://open.spotify.com/artist/5cMMheSnLhCt0YdwFkp3R9) | [Winne Zonder Strijd](https://open.spotify.com/album/669MIsrGaRpMze2ajXgfE4) | 4:27 |
 | 11 | [Mystery Repeats](https://open.spotify.com/track/409C0oCpMq7DNRojawi1cH) | [Pete Philly & Perquisite](https://open.spotify.com/artist/4XOAS1Q62GWP67HMX7ASk3), [Pete Philly](https://open.spotify.com/artist/0DD1CBUI4ypYSqvKUyjNoO), [Perquisite](https://open.spotify.com/artist/1jYPZvaIkl6LoRFFcXeJa2) | [Mystery Repeats](https://open.spotify.com/album/0cYv2ncIFqmNYjOIeWGn3M) | 2:46 |
@@ -92,8 +92,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8d6nUbucouc.md) - [plain]
 | 82 | [Dan Weet Je Het Nu](https://open.spotify.com/track/31OqezHdMpxRs6I6d8XTZR) | [RBDjan](https://open.spotify.com/artist/1W4O1UxWetSz00CiAu01zf) | [De Onderbaas](https://open.spotify.com/album/1NjbJNfN6CoKqJncMSxe5h) | 2:39 |
 | 83 | [Hope](https://open.spotify.com/track/7h48dkSTXujPAVexMuvO6a) | [Pete Philly & Perquisite](https://open.spotify.com/artist/4XOAS1Q62GWP67HMX7ASk3), [Pete Philly](https://open.spotify.com/artist/0DD1CBUI4ypYSqvKUyjNoO), [Perquisite](https://open.spotify.com/artist/1jYPZvaIkl6LoRFFcXeJa2) | [Mindstate](https://open.spotify.com/album/7jlGRCzUvTDKA96ivxTytk) | 4:32 |
 | 84 | [Punt](https://open.spotify.com/track/48CfE8EAxOnx0OlWz51Zv5) | [Kraantje Pappie](https://open.spotify.com/artist/5yDkaiPTFbHGWCMXAEBt5Q), [Jiggy Djé](https://open.spotify.com/artist/2deAwJr19wfxpqJ5duZyk1) | [Boulimia](https://open.spotify.com/album/1aIaaBADEDECJDFlhzyKXV) | 3:40 |
-| 85 | [Soms Gaat Het Mis](https://open.spotify.com/track/788HqVM9tvdzeVeHqp60VW) | [Raymtzer](https://open.spotify.com/artist/3ybiWTDJvKidAlwSqwCU8p) | [Soms Gaat Het Mis](https://open.spotify.com/album/7hreym7UT47rKfIqhfnLMf) | 3:13 |
-| 86 | [Groeispurt](https://open.spotify.com/track/7ybQ4HIwxVc1EH2htkDFUE) | [Sticks](https://open.spotify.com/artist/0DnbOatBnP7UDkeiQACgxd) | [Groeispurt](https://open.spotify.com/album/5h3NZaXuW2Y4yHKE4REwVG) | 3:52 |
+| 85 | [Groeispurt](https://open.spotify.com/track/7ybQ4HIwxVc1EH2htkDFUE) | [Sticks](https://open.spotify.com/artist/0DnbOatBnP7UDkeiQACgxd) | [Groeispurt](https://open.spotify.com/album/5h3NZaXuW2Y4yHKE4REwVG) | 3:52 |
+| 86 | [Soms Gaat Het Mis](https://open.spotify.com/track/788HqVM9tvdzeVeHqp60VW) | [Raymtzer](https://open.spotify.com/artist/3ybiWTDJvKidAlwSqwCU8p) | [Soms Gaat Het Mis](https://open.spotify.com/album/7hreym7UT47rKfIqhfnLMf) | 3:13 |
 | 87 | [Ik Ben De Man](https://open.spotify.com/track/5bLa3DBGxcOIQEQYnt5NFz) | [Spookrijders](https://open.spotify.com/artist/07SOZ79F75jaqJ4MEpjzPA) | [Klokkenluiders Van Amsterdam](https://open.spotify.com/album/7i5hQILZYjem9EZ0IlbZZB) | 4:49 |
 | 88 | [Lazy](https://open.spotify.com/track/2nVGg4MWCfccRusThVe7cR) | [Pete Philly & Perquisite](https://open.spotify.com/artist/4XOAS1Q62GWP67HMX7ASk3), [Pete Philly](https://open.spotify.com/artist/0DD1CBUI4ypYSqvKUyjNoO), [Perquisite](https://open.spotify.com/artist/1jYPZvaIkl6LoRFFcXeJa2) | [Mindstate](https://open.spotify.com/album/7jlGRCzUvTDKA96ivxTytk) | 3:38 |
 | 89 | [Mijn Manier](https://open.spotify.com/track/6YmDH07CvDvrJPQC68OeK2) | [Brainpower](https://open.spotify.com/artist/6LfIVTnSSc9zNqjpfVPs1w) | [Mijn Manier](https://open.spotify.com/album/0hBGB9cgria5UdV15puxAJ) | 4:18 |

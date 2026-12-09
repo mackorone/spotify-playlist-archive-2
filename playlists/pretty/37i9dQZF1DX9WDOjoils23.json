@@ -1,6 +1,6 @@
 {
   "description": "Your favorite Punjabi Ghazals and Qawwalis. Cover: Satinder Sartaaj",
-  "num_followers": 48386,
+  "num_followers": 48431,
   "original_name": "Punjabi Ghazals & Qawwalis",
   "owner": {
     "name": "Spotify",
@@ -211,22 +211,6 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
-        "name": "Kadi Aa Mil Sanwal",
-        "url": "https://open.spotify.com/album/1FCU1d6a7oTjGpT4zytkAH"
-      },
-      "artists": [
-        {
-          "name": "Kamal Khan",
-          "url": "https://open.spotify.com/artist/01DlVvmRpQFutrYzh0HmF8"
-        }
-      ],
-      "duration_ms": 248476,
-      "name": "Kadi Aa Mil Sanwal",
-      "url": "https://open.spotify.com/track/4tGycbAMbMuajOmaSgCkI8"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
         "name": "Mausam",
         "url": "https://open.spotify.com/album/6IXC7pxtf6QKK7BVQUvIxP"
       },
@@ -243,6 +227,22 @@
       "duration_ms": 351108,
       "name": "Ik Tu Hi Tu Hi (Mehfil Mix)",
       "url": "https://open.spotify.com/track/2nOHNCkYKM5964mADMnFp6"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
+        "name": "Kadi Aa Mil Sanwal",
+        "url": "https://open.spotify.com/album/1FCU1d6a7oTjGpT4zytkAH"
+      },
+      "artists": [
+        {
+          "name": "Kamal Khan",
+          "url": "https://open.spotify.com/artist/01DlVvmRpQFutrYzh0HmF8"
+        }
+      ],
+      "duration_ms": 248476,
+      "name": "Kadi Aa Mil Sanwal",
+      "url": "https://open.spotify.com/track/4tGycbAMbMuajOmaSgCkI8"
     },
     {
       "added_at": "2026-10-01 13:03:08",
@@ -427,26 +427,6 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
-        "name": "Ranjha Ranjha",
-        "url": "https://open.spotify.com/album/0jKYWDHtc5LYfy0sCEW2Oq"
-      },
-      "artists": [
-        {
-          "name": "Rashmeet Kaur",
-          "url": "https://open.spotify.com/artist/15UQcr22jcc6DJjy3sLv3J"
-        },
-        {
-          "name": "Noor Mohammad",
-          "url": "https://open.spotify.com/artist/0EyQZ0thLUCL56J6e0DxrG"
-        }
-      ],
-      "duration_ms": 184295,
-      "name": "Ranjha Ranjha",
-      "url": "https://open.spotify.com/track/0OCD0X885wiFzBCf16QzJf"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
         "name": "Flowers Of the Same Tree",
         "url": "https://open.spotify.com/album/4hnhLGtUDSD0Vub1z0XLi6"
       },
@@ -463,6 +443,26 @@
       "duration_ms": 284487,
       "name": "Flowers Of the Same Tree",
       "url": "https://open.spotify.com/track/30wKQxl6Dy9D4WCLPHBk5d"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
+        "name": "Ranjha Ranjha",
+        "url": "https://open.spotify.com/album/0jKYWDHtc5LYfy0sCEW2Oq"
+      },
+      "artists": [
+        {
+          "name": "Rashmeet Kaur",
+          "url": "https://open.spotify.com/artist/15UQcr22jcc6DJjy3sLv3J"
+        },
+        {
+          "name": "Noor Mohammad",
+          "url": "https://open.spotify.com/artist/0EyQZ0thLUCL56J6e0DxrG"
+        }
+      ],
+      "duration_ms": 184295,
+      "name": "Ranjha Ranjha",
+      "url": "https://open.spotify.com/track/0OCD0X885wiFzBCf16QzJf"
     },
     {
       "added_at": "2026-10-01 13:03:08",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
+        "name": "Ichhabal Modern Punjabi Poerty",
+        "url": "https://open.spotify.com/album/4lNGQs8i9dFA2Aso4NZ5cp"
+      },
+      "artists": [
+        {
+          "name": "Jagjit Singh",
+          "url": "https://open.spotify.com/artist/2ijWbN5KykTYiBoVmhzCTU"
+        }
+      ],
+      "duration_ms": 229013,
+      "name": "Ghamaan Di Raat Lammi Ae",
+      "url": "https://open.spotify.com/track/6KhkY86gENhVTXcVfGUxEJ"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
         "name": "Ranjhe",
         "url": "https://open.spotify.com/album/621WK57f3crB5uwts4Xrnt"
       },
@@ -827,22 +843,6 @@
       "duration_ms": 206895,
       "name": "Ranjhe",
       "url": "https://open.spotify.com/track/6PR7WNRadxuysmBNcjxr4d"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
-        "name": "Ichhabal Modern Punjabi Poerty",
-        "url": "https://open.spotify.com/album/4lNGQs8i9dFA2Aso4NZ5cp"
-      },
-      "artists": [
-        {
-          "name": "Jagjit Singh",
-          "url": "https://open.spotify.com/artist/2ijWbN5KykTYiBoVmhzCTU"
-        }
-      ],
-      "duration_ms": 229013,
-      "name": "Ghamaan Di Raat Lammi Ae",
-      "url": "https://open.spotify.com/track/6KhkY86gENhVTXcVfGUxEJ"
     },
     {
       "added_at": "2026-10-01 13:03:08",

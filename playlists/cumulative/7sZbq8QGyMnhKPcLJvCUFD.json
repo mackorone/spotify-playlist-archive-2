@@ -49419,6 +49419,24 @@
     },
     {
       "album": {
+        "name": "wasting days",
+        "url": "https://open.spotify.com/album/5jU9ibyxFQMrZs3AcxG3RC"
+      },
+      "artists": [
+        {
+          "name": "c8o",
+          "url": "https://open.spotify.com/artist/7BpMCntV4suo4ycD98VV6V"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158896,
+      "name": "wasting days",
+      "url": "https://open.spotify.com/track/2QCflCjvXLzCFXd2ppv0xv"
+    },
+    {
+      "album": {
         "name": "Watch The World Burn",
         "url": "https://open.spotify.com/album/6Q5xFstIxFEchsEPjelKkI"
       },

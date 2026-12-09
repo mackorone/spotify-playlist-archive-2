@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzuyoD7YpoFj.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2qLfMSD0xkFKDyH4qn8de8">Cole Porter</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 543 likes - 389 songs - 19 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 544 likes - 389 songs - 19 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -266,8 +266,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzuyoD7YpoFj.md) - [plain]
 | 256 | [I Loved Him \(But He Didn't Love Me\)](https://open.spotify.com/track/7x6bGxxEhint4tatmeMWaO) | [Sarah Vaughan](https://open.spotify.com/artist/1bgyxtWjZwA5PQlDsvs9b8) | [Sassy](https://open.spotify.com/album/0JfHI8kIycRnEN50nerxcL) | 3:24 |
 | 257 | [Sunday Morning Breakfast Time](https://open.spotify.com/track/59v86y4EBb3vlEDkJZBQW9) | [Cole Porter](https://open.spotify.com/artist/6rrwIOOzyvn76SDbkxjIjS) | [Porter, Cole \- Cole Sings Porter \- Recordings Of Cole Porter Singing Music From Can\-can And Jubilee](https://open.spotify.com/album/32QWIcKipvxNykK5bnwcFs) | 2:02 |
 | 258 | [She's Got That Thing Performed By Uncle Willie](https://open.spotify.com/track/1sWUsrYbmriB1CBgIQguJO) | [John Mcmartin](https://open.spotify.com/artist/6lpPLbDpXX20IEZyluDqxY) | [High Society](https://open.spotify.com/album/2nh5ATNbVtwED4BUVUo9L9) | 2:24 |
-| 259 | [I Happen to Be in Love](https://open.spotify.com/track/7sqtZKj0YYvGzpK9JZdxhQ) | [David Garrison](https://open.spotify.com/artist/4HtdJYR72ol9zSQJRLJWO4), [Harry Groener](https://open.spotify.com/artist/6S61JShQr2Td7pyjOKFEpQ) | [Cole Porter's You Never Know \(World Premiere Cast Recording\)](https://open.spotify.com/album/42LGUhB0tCeeBENJYhTqLW) | 2:22 |
-| 260 | [Soft As Spring](https://open.spotify.com/track/4XvZLaEaVoiLXf8Sty1HO2) | [Helen Merrill](https://open.spotify.com/artist/4JHlHSUko0ivu6fXYT8J2q) | [Merrill At Midnight](https://open.spotify.com/album/0mjrxHCEFCY9EbXJNnh6D9) | 3:14 |
+| 259 | [Soft As Spring](https://open.spotify.com/track/4XvZLaEaVoiLXf8Sty1HO2) | [Helen Merrill](https://open.spotify.com/artist/4JHlHSUko0ivu6fXYT8J2q) | [Merrill At Midnight](https://open.spotify.com/album/0mjrxHCEFCY9EbXJNnh6D9) | 3:14 |
+| 260 | [I Happen to Be in Love](https://open.spotify.com/track/7sqtZKj0YYvGzpK9JZdxhQ) | [David Garrison](https://open.spotify.com/artist/4HtdJYR72ol9zSQJRLJWO4), [Harry Groener](https://open.spotify.com/artist/6S61JShQr2Td7pyjOKFEpQ) | [Cole Porter's You Never Know \(World Premiere Cast Recording\)](https://open.spotify.com/album/42LGUhB0tCeeBENJYhTqLW) | 2:22 |
 | 261 | [Montmart'](https://open.spotify.com/track/2jSCogyx3D26wlQX2ORJTE) | [Nelson Riddle](https://open.spotify.com/artist/6PyGlGbMoNqkofF14K4BWb) | [Can Can](https://open.spotify.com/album/5YlJ5Cmw0eqqgESfmgWkxD) | 2:39 |
 | 262 | [Waltz Down The Aisle](https://open.spotify.com/track/7fVGqjsCqFSGsyNrazMSoV) | [Xavier Cugat](https://open.spotify.com/artist/44w5lL6V07MCIaEX3aba8R) | [The Highlights](https://open.spotify.com/album/7lgvgiJzqEgTqMlafeaOkP) | 3:04 |
 | 263 | [Farming](https://open.spotify.com/track/74ilK4AJakxHLq0egoYuPY) | [Danny Kaye](https://open.spotify.com/artist/4r6DXcqtllstKwEx3ndKMj) | [Deluxe: Classics](https://open.spotify.com/album/4D9DFyTWPlJV4RICVb3gLI) | 2:41 |
@@ -357,8 +357,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzuyoD7YpoFj.md) - [plain]
 | 347 | [Samantha](https://open.spotify.com/track/71JltvV8whgQ4TDUd69k25) | [Kenny Ball And His Jazz Band](https://open.spotify.com/artist/0ycMNzbkOtTsNIE8gVNGI0) | [Mega Hits That Rocked the Planet](https://open.spotify.com/album/1eI2NcvtynIkSC87U87RYQ) | 2:22 |
 | 348 | [Fácil de Amar](https://open.spotify.com/track/34exKFkA7VU93MaBMXtDNT) | [Sergio Ortiz](https://open.spotify.com/artist/1utVivrC7PRXJ65TMt0V4x) | [Grandes Exitos](https://open.spotify.com/album/5iV6ZnQTbS8MzrVMiSAhcT) | 2:04 |
 | 349 | [Der er Stille i Nat](https://open.spotify.com/track/3qJGdiAC1Rx05BpwWasOd9) | [Katrine Falkenberg](https://open.spotify.com/artist/12OytbQmTaREPGbzz1g1oh) | [I De Små Timer](https://open.spotify.com/album/7LwQRRNN6QPwFjhe7UIQD8) | 2:56 |
-| 350 | [Wake Up And Dream](https://open.spotify.com/track/62e8szrEtgpWRTTlyd5EZR) | [Cole Porter](https://open.spotify.com/artist/6rrwIOOzyvn76SDbkxjIjS) | [Cole Porter In London, Vol\. 1](https://open.spotify.com/album/0DS8IXLdZ7be3Y6mBCEX2U) | 3:06 |
-| 351 | [Lost Liberty Blues](https://open.spotify.com/track/0qA1taZ05HXvLMMw0pazYy) | [Maude Maggart](https://open.spotify.com/artist/4wTzstrh0MiJCszv5s8nov) | [Look For The Silver Lining](https://open.spotify.com/album/3bkN6mz4OANEzLhLNBjwdB) | 1:14 |
+| 350 | [Lost Liberty Blues](https://open.spotify.com/track/0qA1taZ05HXvLMMw0pazYy) | [Maude Maggart](https://open.spotify.com/artist/4wTzstrh0MiJCszv5s8nov) | [Look For The Silver Lining](https://open.spotify.com/album/3bkN6mz4OANEzLhLNBjwdB) | 1:14 |
+| 351 | [Wake Up And Dream](https://open.spotify.com/track/62e8szrEtgpWRTTlyd5EZR) | [Cole Porter](https://open.spotify.com/artist/6rrwIOOzyvn76SDbkxjIjS) | [Cole Porter In London, Vol\. 1](https://open.spotify.com/album/0DS8IXLdZ7be3Y6mBCEX2U) | 3:06 |
 | 352 | [I Sing of Love](https://open.spotify.com/track/65xnf9jumN7yup30y26CBt) | [Diane Langton](https://open.spotify.com/artist/0Vxavd9Ml7sPbTkhtfsCIv), [Graham Bickley](https://open.spotify.com/artist/71AtBFFAazgxdHLQWl4Jr0) | [Kiss Me Kate \(Original 1996 Studio Cast\. Complete Recording\)](https://open.spotify.com/album/09GsPfP3XglDcjqwwEJryu) | 2:23 |
 | 353 | [Little Skipper \(03\-08\-39\)](https://open.spotify.com/track/77QD6LMbDamxvIMQiCfXBD) | [Tommy Dorsey](https://open.spotify.com/artist/4WoGga7UeRcmjD4ufif4nG) | [Complete Jazz Series 1939 Vol\. 1](https://open.spotify.com/album/62io6zZ11bTScrBmPTrxn7) | 2:38 |
 | 354 | [I Never Realised](https://open.spotify.com/track/0Uim7ryGipYBRDibfYEcqW) | [Cole Porter](https://open.spotify.com/artist/6rrwIOOzyvn76SDbkxjIjS) | [Cole Porter In London, Vol\. 1](https://open.spotify.com/album/0DS8IXLdZ7be3Y6mBCEX2U) | 3:37 |
@@ -398,4 +398,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFzuyoD7YpoFj.md) - [plain]
 | 388 | [It Ain't Etiquette](https://open.spotify.com/track/1GbMATrktLfNh0qpFFckW3) | [Ronny Graham](https://open.spotify.com/artist/1p9N6ZU2PVPiQnqVRYdb96) | [Cole Porter Revisited](https://open.spotify.com/album/6nLxZJkzWzt72wRAj0uyWI) | 2:31 |
 | 389 | [You've Got Something](https://open.spotify.com/track/3mOu0wnhrLDqM2QPIGt3vh) | [Armando Trovajoli e La Sua Orchestra](https://open.spotify.com/artist/5WyhUmiKmVxjyCNgM4GbEw) | [Prigionieri del Cielo](https://open.spotify.com/album/6UIfJA1Rnz3OI5pwp4GUPr) | 3:56 |
 
-Snapshot ID: `AcjuQgAAAAC3V3CCEODE5aYeeV6stjZo`
+Snapshot ID: `AcjzzgAAAAANIESwcdA7Baor/Axs1Fty`

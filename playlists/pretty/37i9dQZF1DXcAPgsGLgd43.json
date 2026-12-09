@@ -1,6 +1,6 @@
 {
   "description": "The pulse of Latin House \ud83c\udf00 featuring Andruss & Juos",
-  "num_followers": 123674,
+  "num_followers": 123677,
   "original_name": "Latin House",
   "owner": {
     "name": "Spotify",
@@ -1867,6 +1867,26 @@
     {
       "added_at": "2026-12-04 05:00:58",
       "album": {
+        "name": "La Gata",
+        "url": "https://open.spotify.com/album/3v9ML87T9upUOXhPNSMEF8"
+      },
+      "artists": [
+        {
+          "name": "Antho Decks",
+          "url": "https://open.spotify.com/artist/1nPH0F1TGQSBWHa76MKBie"
+        },
+        {
+          "name": "PolyRhythm",
+          "url": "https://open.spotify.com/artist/22B7oQnW4uoL75IbCuyoLY"
+        }
+      ],
+      "duration_ms": 144390,
+      "name": "La Gata",
+      "url": "https://open.spotify.com/track/4qZeDhG7rRoNysWzpoglkC"
+    },
+    {
+      "added_at": "2026-12-04 05:00:58",
+      "album": {
         "name": "Mi Suerte",
         "url": "https://open.spotify.com/album/4KDCVmbEfvx0oRq7kyvhjB"
       },
@@ -1891,26 +1911,6 @@
       "duration_ms": 169503,
       "name": "Mi Suerte",
       "url": "https://open.spotify.com/track/1t45VJU0gMfYht74Es3NMP"
-    },
-    {
-      "added_at": "2026-12-04 05:00:58",
-      "album": {
-        "name": "La Gata",
-        "url": "https://open.spotify.com/album/3v9ML87T9upUOXhPNSMEF8"
-      },
-      "artists": [
-        {
-          "name": "Antho Decks",
-          "url": "https://open.spotify.com/artist/1nPH0F1TGQSBWHa76MKBie"
-        },
-        {
-          "name": "PolyRhythm",
-          "url": "https://open.spotify.com/artist/22B7oQnW4uoL75IbCuyoLY"
-        }
-      ],
-      "duration_ms": 144390,
-      "name": "La Gata",
-      "url": "https://open.spotify.com/track/4qZeDhG7rRoNysWzpoglkC"
     },
     {
       "added_at": "2026-12-04 05:00:58",

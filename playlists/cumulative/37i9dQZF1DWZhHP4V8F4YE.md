@@ -4,7 +4,7 @@
 
 > All the vibes, enjoyment and future hits right here
 
-943 songs - 2 day 11 hr 9 min
+944 songs - 2 day 11 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -470,7 +470,7 @@
 | [LET THE WORLD BURN](https://open.spotify.com/track/1De425SCFJULIHbcmeebUw) | [Chris Grey](https://open.spotify.com/artist/0F3maSKfGGVtfATaAyeyPG) | [LET THE WORLD BURN](https://open.spotify.com/album/5QytORVSwlSBhDtikzvcV5) | 2:43 | 2024-04-29 | 2024-05-28 |
 | [Let U Go](https://open.spotify.com/track/29pUhY4WylF02TuUiPUYYV) | [lucidbeatz](https://open.spotify.com/artist/4jEwTCIHu0hdDbamxScpou) | [Let U Go](https://open.spotify.com/album/4WzPhDgw6vO5Jq0m9VmN72) | 2:08 | 2023-02-28 | 2023-03-08 |
 | [Letter To My Guys \- LTMG](https://open.spotify.com/track/6An0TGYYlArC43uqHovXEx) | [Boy Muller](https://open.spotify.com/artist/0B8MhbUZz93I65AJSnVEUZ) | [Letter To My Guys \(LTMG\)](https://open.spotify.com/album/54efy29szB8cdafO7Yi9ce) | 2:51 | 2025-08-18 | 2025-09-23 |
-| [Life Is Real](https://open.spotify.com/track/4yUGbXDkffY8qIcOWpsyJI) | [Dj Johnny By](https://open.spotify.com/artist/1jMZDK4rsZD6GIf2XNwXo7) | [Life Is Real](https://open.spotify.com/album/0ELjkN1EGt27nhcHqJWhPS) | 5:36 | 2026-12-07 |  |
+| [Life Is Real](https://open.spotify.com/track/4yUGbXDkffY8qIcOWpsyJI) | [Dj Johnny By](https://open.spotify.com/artist/1jMZDK4rsZD6GIf2XNwXo7) | [Life Is Real](https://open.spotify.com/album/0ELjkN1EGt27nhcHqJWhPS) | 5:36 | 2026-12-07 | 2026-12-09 |
 | [Lift Me Up \- From Black Panther: Wakanda Forever \- Music From and Inspired By](https://open.spotify.com/track/35ovElsgyAtQwYPYnZJECg) | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | [Lift Me Up \(From Black Panther: Wakanda Forever \- Music From and Inspired By\)](https://open.spotify.com/album/3Zzv75PyROH6AMeXN1Yr1h) | 3:16 | 2022-11-29 | 2022-12-13 |
 | [LIKE ICE SPICE](https://open.spotify.com/track/61iDSv1MgCsdo0zKXGxvCO) | [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [Like Ice Spice / Bezos](https://open.spotify.com/album/6m8f7PHYHp3IlMOxdBNKvA) | 2:03 | 2023-08-28 | 2024-10-02 |
 | [Like That](https://open.spotify.com/track/2tudvzsrR56uom6smgOcSf) | [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i), [Metro Boomin](https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp), [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | [WE DON'T TRUST YOU](https://open.spotify.com/album/4iqbFIdGOTzXeDtt9owjQn) | 4:27 | 2024-04-16 | 2024-06-25 |
@@ -689,6 +689,7 @@
 | [Push Up \- Original Mix](https://open.spotify.com/track/0pfP5XgWsu3uDB6NygGBEq) | [Creeds](https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5) | [Push Up EP](https://open.spotify.com/album/78XpOkI7hXvDvO0prSJJ4b) | 4:00 | 2023-01-23 | 2023-03-21 |
 | [Puuh](https://open.spotify.com/track/4qMofi2HvTzvLEQ6EqywPP) | [Billnass](https://open.spotify.com/artist/2M65k1sV0TdWJxtHBR4YI4), [Jay Melody](https://open.spotify.com/artist/58JfjeSwt2vRDspRRp1b70) | [Puuh](https://open.spotify.com/album/6Y1kRLTcchAfHbb1XYgNWt) | 3:56 | 2023-01-16 | 2023-03-01 |
 | [Quiver](https://open.spotify.com/track/59AhbmCmtzcGVEYuzNXFIx) | [SILK](https://open.spotify.com/artist/01epL9hgF4G7guGkrnzR8a) | [Quiver](https://open.spotify.com/album/2VkVJMy7SwL3j758hgXbvO) | 3:01 | 2023-01-23 | 2023-02-15 |
+| [Ragebait](https://open.spotify.com/track/2OtliChr5TnyXdpuPPKlQx) | [Waziyung](https://open.spotify.com/artist/1TFvyGQ6uiirZpdjYB1EHC), [Zinoleesky](https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g) | [Ragebait](https://open.spotify.com/album/42OSx1mB2YkB4lsGFXwi0n) | 2:24 | 2026-12-09 |  |
 | [Raindance \(feat\. Tems\)](https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz) | [Dave](https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK), [Tems](https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq) | [The Boy Who Played the Harp](https://open.spotify.com/album/24f1GFXCkViGoRpmGqlSSl) | 3:39 | 2025-11-17 | 2026-09-22 |
 | [Ramadan](https://open.spotify.com/track/7dYsCK5dKt2EbNBZhW2p4U) | [Tolibian](https://open.spotify.com/artist/44eqhSM6GJCasxu26ruT3j) | [Ramadan](https://open.spotify.com/album/0G4TiXRosl76yVymeYrBb7) | 2:10 | 2025-03-24 | 2025-04-30 |
 | [Rato Laka](https://open.spotify.com/track/46NRGSM8TnSkJexKnQtoKw) | [Shebeshxt](https://open.spotify.com/artist/4bDFUYafgZILBp9Yv71mCS), [Naqua SA](https://open.spotify.com/artist/4ZBGTuegA9imRSv755wQVe), [Zee Nxumalo](https://open.spotify.com/artist/5m5lgddffBHA2pv0m5E2Ro), [Slidoo Man](https://open.spotify.com/artist/432Q2ltFbOkFFBdAOxEdjD) | [Rato Laka](https://open.spotify.com/album/3mxwqhlLvT40u1dJhTvJmk) | 5:34 | 2025-10-20 | 2025-11-18 |

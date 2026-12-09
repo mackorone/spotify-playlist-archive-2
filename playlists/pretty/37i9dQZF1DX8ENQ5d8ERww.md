@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 
 > Die Klassiker des Schweizer Hip\-Hop.
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,839 likes - 50 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,843 likes - 50 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,8 +31,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8ENQ5d8ERww.md) - [plain]
 | 21 | [Alte Sagg Style Feat\. Zitral, Poet & Gimma](https://open.spotify.com/track/52FSWnsdjdIpnCV9SU44nO) | [Shape](https://open.spotify.com/artist/3Bl22TVSVYUKkjFt1MJnYB), [TReBeats](https://open.spotify.com/artist/7182LQiVNLr3PrgTVU6lvy), [Zitral](https://open.spotify.com/artist/7hdrnTY2ervuIYRk0yYNzZ), [Poet](https://open.spotify.com/artist/3XR20EsspSRXrVW1AZm9jD), [Gimma](https://open.spotify.com/artist/3lShmS9FBjiOfFURcLkihv) | [Zwei Für Eine](https://open.spotify.com/album/0HMygdLJEwpl0atJOshRwN) | 4:22 |
 | 22 | [Du & Ich \- Radio Edit](https://open.spotify.com/track/5Ej5atpjCZcFmu1OTXeFHx) | [Bligg'N'Lexx](https://open.spotify.com/artist/2YTqyRWexXW6jaGClLdCiK), [Pete Penicka](https://open.spotify.com/artist/2isO7oz1eaYNOlFJCUbWSN) | [Du & Ich](https://open.spotify.com/album/76WhAV5kBQARS2T6Dk39RU) | 3:58 |
 | 23 | [Mini Homeboys](https://open.spotify.com/track/2YoBQUtCsAtvPiG7XrY3S5) | [Tinguely dä Chnächt](https://open.spotify.com/artist/30pdt4YkBYxYPIr0RVdxRj) | [Bar](https://open.spotify.com/album/6qpKhE3dGE8rFVAssczdHG) | 4:12 |
-| 24 | [Ein Koenig Regiert](https://open.spotify.com/track/0cqPlbcY2DUsusJyO59zV0) | [EKR](https://open.spotify.com/artist/7zuDLo0n0dSSeGWtT2xPVL) | [Fresh Stuff 3](https://open.spotify.com/album/1tKRkMvEIbImAElUAEVGWF) | 4:59 |
-| 25 | [Luftloch](https://open.spotify.com/track/2DlKLCqqfzbwKKGHOXZF8N) | [Moskito](https://open.spotify.com/artist/7uL3oi3QRjKzhzYM2zI4Va) | [Maxilla](https://open.spotify.com/album/3YE7DohC6p9fImF9AJx9Su) | 4:55 |
+| 24 | [Luftloch](https://open.spotify.com/track/2DlKLCqqfzbwKKGHOXZF8N) | [Moskito](https://open.spotify.com/artist/7uL3oi3QRjKzhzYM2zI4Va) | [Maxilla](https://open.spotify.com/album/3YE7DohC6p9fImF9AJx9Su) | 4:55 |
+| 25 | [Ein Koenig Regiert](https://open.spotify.com/track/0cqPlbcY2DUsusJyO59zV0) | [EKR](https://open.spotify.com/artist/7zuDLo0n0dSSeGWtT2xPVL) | [Fresh Stuff 3](https://open.spotify.com/album/1tKRkMvEIbImAElUAEVGWF) | 4:59 |
 | 26 | [Mond](https://open.spotify.com/track/78AYyOqp7eRKEqG5XDULBD) | [GeilerAsDu](https://open.spotify.com/artist/2sRldY768fLza4lKT5A0U6), [Manillio](https://open.spotify.com/artist/7uxtLjuqkJ3cnjQQuW6Cul) | [Flöchted](https://open.spotify.com/album/7AHBWmJtoKKMBLEwjg6Hek) | 4:01 |
 | 27 | [Vom Feinste](https://open.spotify.com/track/5KwBrbPh4g6JH4OzQ8vb2b) | [Ruff](https://open.spotify.com/artist/6c4A4szzdPRitveDWGOP87), [Arthi](https://open.spotify.com/artist/4jNAeGaooM9Is7PEXBmhP9), [Jears](https://open.spotify.com/artist/0g9eVkK9DaH2pyZmCQK7iP) | [Uhrsprung](https://open.spotify.com/album/6OpzGy7N8uv0BB7BJnDHPb) | 4:13 |
 | 28 | [I dier](https://open.spotify.com/track/6rMrK337tJujRXWYMs2QnF) | [Rotchopf](https://open.spotify.com/artist/2O6CRAwvhDRQEPSBcdIl2z) | [Freshman 2015](https://open.spotify.com/album/2atDkxK4rK89hcOWvoVNr0) | 3:20 |

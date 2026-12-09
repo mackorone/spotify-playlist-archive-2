@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-101 songs - 9 hr 1 min
+102 songs - 9 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -51,6 +51,7 @@
 | [Gett Loww](https://open.spotify.com/track/6xWMBSdce2AZvlB1fRn8WE) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Spectrum](https://open.spotify.com/album/4AlX0Yp66zFqstaHqFfJb5) | 2:06 | 2025-06-28 |  |
 | [Give Thanks](https://open.spotify.com/track/1BIp43EWLRLfxydsnjeMrL) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Dedication EP](https://open.spotify.com/album/0co2Fp51ywLHgX8sEl62qX) | 3:52 | 2025-06-28 |  |
 | [Human Beings \- Atjazz Remix](https://open.spotify.com/track/3QvAiFAzy4TwUGyMtqblIH) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Atjazz](https://open.spotify.com/artist/5E1HWPplEsztsh2zh1c9mH) | [Human Beings \(Remixes\)](https://open.spotify.com/album/0aXYi8WyRApE9RztbNlc1F) | 6:54 | 2025-06-28 |  |
+| [I Am One](https://open.spotify.com/track/4mhwhqAVloqMrg1HiBo1yT) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Iamone](https://open.spotify.com/album/0aT3Nsxp2VzA8vCGaSOhU1) | 3:48 | 2026-12-09 |  |
 | [I Feel For You \- Yoruba Soul Club Mix](https://open.spotify.com/track/5LtfuQrurh67IqeQbuLfYZ) | [Dave Anthony](https://open.spotify.com/artist/4w8KQ1tXeXrOqBfjMCvIhj), [Aleysha Lei](https://open.spotify.com/artist/5HAdMrrO5kd8GWzhaMUfwW), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [I Feel For You \(Yoruba Soul Remixes\)](https://open.spotify.com/album/1cCnQtwVprQDiKoAX9Nwqp) | 6:18 | 2025-06-28 |  |
 | [I Found](https://open.spotify.com/track/2VK2xw8zkrAAsL3awzxDgf) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [INvite ONly](https://open.spotify.com/album/7ILkptkE77YgKwCq7Gkhxa) | 5:01 | 2025-06-28 |  |
 | [Idiosyncracy](https://open.spotify.com/track/0HWkUuF9JkVHykYuVgAawl) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Hôtel Costes 15](https://open.spotify.com/album/7290dUgOnwVYiEeQN73ApC) | 4:08 | 2026-11-08 |  |
@@ -101,7 +102,7 @@
 | [Tom's Bar](https://open.spotify.com/track/6etoe7269ZeOzKzVrVeJkL) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [MOSS](https://open.spotify.com/album/692Z1gSYO1nWLKgSNrw74p) | 4:10 | 2025-06-28 |  |
 | [Unity In Diversity \- Yoruba Soul remix](https://open.spotify.com/track/57P7hxlQURGja8UM0Ev7zh) | [Han Litz Group](https://open.spotify.com/artist/6MSkUkujTUMZW8MhL4kcIX), [Han Litz](https://open.spotify.com/artist/3ZzeSKjRBWSlduzTB3AFOD), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Yoruba Soul](https://open.spotify.com/artist/1KoS8cnCKnhjqR4Smd2ZJC) | [Unity In Diversity \(Yoruba Soul remix\)](https://open.spotify.com/album/0nqcNC7FT5QR7eNXgbu09v) | 5:03 | 2025-07-06 | 2025-10-05 |
 | [Walkin' in Paris](https://open.spotify.com/track/6FT47gn7jWEL31VHB41UZw) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Pyrography](https://open.spotify.com/album/0PHAAYBLx48pTXnYe5EsKH) | 5:04 | 2026-01-15 | 2026-11-08 |
-| [Water Mocassins](https://open.spotify.com/track/7zxMIYo0C7P3W1mST4d6Lz) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Iamone](https://open.spotify.com/album/0aT3Nsxp2VzA8vCGaSOhU1) | 5:39 | 2025-09-13 |  |
+| [Water Mocassins](https://open.spotify.com/track/7zxMIYo0C7P3W1mST4d6Lz) | [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Iamone](https://open.spotify.com/album/0aT3Nsxp2VzA8vCGaSOhU1) | 5:39 | 2025-09-13 | 2026-12-09 |
 | [We Call Love](https://open.spotify.com/track/0orJzfilEns6w4Qo7TMibG) | [Art Department](https://open.spotify.com/artist/7Gsu15RkjjdKhMecdRpk9x), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Soul Clap](https://open.spotify.com/artist/0PEfTatx7R08s3nFrn9teD) | [We Call Love](https://open.spotify.com/album/1FCRVkwVO9nrIzEWrIoYhv) | 6:18 | 2025-09-10 | 2026-08-05 |
 | [We Call Love](https://open.spotify.com/track/5e6hni5EtDjcZcgFYYqPH2) | [Art Department](https://open.spotify.com/artist/7Gsu15RkjjdKhMecdRpk9x), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY), [Soul Clap](https://open.spotify.com/artist/0PEfTatx7R08s3nFrn9teD) | [The Drawing Board](https://open.spotify.com/album/1rhHpHi0n3ZqE9tP28SUVL) | 6:19 | 2025-06-28 |  |
 | [We Can Change This World \- Yoruba Soul Mix](https://open.spotify.com/track/7peX22FQZymDyGq2a7e1ZR) | [Dj Spinna](https://open.spotify.com/artist/44E0JWHttieVoD6vUHWoa2), [Heavy](https://open.spotify.com/artist/4k504xMp2InbnaJP0qyFX0), [Osunlade](https://open.spotify.com/artist/4mHngi71hWNKTRuyl3W9FY) | [Osunlade vs Papa](https://open.spotify.com/album/5JwaDhx5S9k2pATGBgnbFv) | 7:06 | 2025-06-28 | 2025-07-08 |

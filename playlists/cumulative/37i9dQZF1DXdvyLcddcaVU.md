@@ -4,7 +4,7 @@
 
 > \#fyp
 
-1,274 songs - 2 day 17 hr 50 min
+1,275 songs - 2 day 17 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -438,7 +438,7 @@
 | [FREAKED OUT](https://open.spotify.com/track/7pBzCp7qNLlsH6rzEFkSwN) | [Fat Papi](https://open.spotify.com/artist/6bemHySK6oqDAPZZzt61ov), [prodshushy](https://open.spotify.com/artist/6aQnbm7k0VsmUqfU9cfwoA) | [FREAKED OUT](https://open.spotify.com/album/7rlCLUxXi7iAxL1kmiOHxm) | 2:38 | 2026-07-09 | 2026-09-18 |
 | [Freed From Desire](https://open.spotify.com/track/3u5N55tHf7hXATSQrjBh2q) | [Gala](https://open.spotify.com/artist/3OqTvcWgb0xaainosGVvuZ) | [Come Into My Life \(The Album\)](https://open.spotify.com/album/3vcwGUl0WiJVssOR1dXEbe) | 3:33 | 2023-03-24 | 2023-08-26 |
 | [FREESTYLE OG III](https://open.spotify.com/track/4EFWAm3n99yH02D5vtuRcG) | [Lossa Le 6](https://open.spotify.com/artist/7lZhvIDF5lTB18RR4UKIgv) | [FREESTYLE OG III](https://open.spotify.com/album/3rg1q8xFuawjbbGHa4iIJW) | 2:27 | 2025-01-03 | 2025-02-28 |
-| [FRENCH CONNEXION, Pt.3](https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec) | 3:28 | 2026-10-16 |  |
+| [FRENCH CONNEXION, Pt.3](https://open.spotify.com/track/2O4oItDRAYlaJPqCcpN2FP) | [Timar](https://open.spotify.com/artist/4BUeuxQIWI69tEYuvzbv6D) | [FRENCH CONNEXION, Pt.3](https://open.spotify.com/album/2hFWii4JgG7lYZIR309Vec) | 3:28 | 2026-10-16 | 2026-12-09 |
 | [Full](https://open.spotify.com/track/6ZjD4Qv5dPdV3pqouXjr0j) | [Bilouki](https://open.spotify.com/artist/1NB6QyaNXhrDd82y0WyG3I) | [24 KARA](https://open.spotify.com/album/4GZSouPUDOnxWARfOS79hm) | 2:43 | 2026-04-10 | 2026-11-20 |
 | [FUMER LE VERT](https://open.spotify.com/track/4zCM7FOuE2uroOiRifmnQu) | [Jolagreen23](https://open.spotify.com/artist/2jZ78PLlC1PuYKQ2bVwRvz) | [GOTY EDITION](https://open.spotify.com/album/5duCZsXkb1PXNBNqtdeEO4) | 2:27 | 2025-08-07 | 2025-09-27 |
 | [FUNK DO BOUNCE \(Slowed\)](https://open.spotify.com/track/7IBqHkoP94VrgYKVns4eNz) | [Ariis](https://open.spotify.com/artist/09cKncAQn28NqTUORLMwSR) | [FUNK DO BOUNCE \(Slowed\)](https://open.spotify.com/album/6Zd0Hg3HKVH7xhBPgESQy1) | 1:47 | 2024-10-11 | 2025-01-25 |
@@ -987,6 +987,7 @@
 | [Rebanav 126bpm](https://open.spotify.com/track/0zJ73feFCS8807usUclLWo) | [Chily](https://open.spotify.com/artist/0mnNM5o7vtxo3ivC7Tmoah) | [Rebanav 126bpm](https://open.spotify.com/album/1pHOXBLIMAns5o6IZl4t9M) | 2:06 | 2025-11-07 | 2026-02-21 |
 | [Rebenga](https://open.spotify.com/track/0WqcGZ1Qd1r1zIA1Os2l14) | [Bhk220](https://open.spotify.com/artist/5eL7Hq6SnfxhK6CFYBesK1) | [Rebenga](https://open.spotify.com/album/6BZzs3spqdRhtR3EZymbgT) | 2:08 | 2023-03-24 | 2023-08-26 |
 | [Rechazame](https://open.spotify.com/track/07p0kLnvfQQ2bLujHyzSGK) | [Prince Royce](https://open.spotify.com/artist/3MHaV05u0io8fQbZ2XPtlC) | [Prince Royce](https://open.spotify.com/album/5zEFCJy9kAyD8rMbBESdYh) | 3:43 | 2026-11-12 |  |
+| [Regarde\-moi](https://open.spotify.com/track/5d07ePL3KTdUFXGnMk3Wlg) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK) | [D'eux](https://open.spotify.com/album/4BBhjKBUJZxBGsmTCH4BHM) | 3:56 | 2026-12-08 |  |
 | [Relation libre](https://open.spotify.com/track/5fbr2Gzzn2Akuv6ZMxxCdq) | [Bouss](https://open.spotify.com/artist/3hWQDRr1PqwvnHeiZlucBq) | [Depuis le temps](https://open.spotify.com/album/2bha7Ff2j1zCBmECAXaxfu) | 2:06 | 2024-10-11 | 2025-02-01 |
 | [RENÉ CAOVILLA](https://open.spotify.com/track/4oJxjHkaEq07v25iTcDIxT) | [Gambi](https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ) | [RENÉ CAOVILLA](https://open.spotify.com/album/0329NcB6dZrKNnkFIo4HpR) | 2:17 | 2026-04-10 | 2026-11-07 |
 | [Respire fort](https://open.spotify.com/track/14KogTtMWr07LMu5E66IrS) | [Jeanne](https://open.spotify.com/artist/6GxI473jNE1DmkBFA5D4bZ) | [Respire fort](https://open.spotify.com/album/5sQnc8AUDkAWRBjnNSXR3h) | 2:51 | 2025-11-07 | 2025-12-13 |

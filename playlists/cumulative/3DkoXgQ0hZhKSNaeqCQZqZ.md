@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-656 songs - 1 day 10 hr 43 min
+657 songs - 1 day 10 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -387,6 +387,7 @@
 | [My Love is a Quickscope](https://open.spotify.com/track/7hBjYecLIxghERxBAH02Fz) | [Vylet Pony](https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j) | [My Love is a Quickscope](https://open.spotify.com/album/2fm2HpEwNWqdsqLcCE4D0H) | 3:47 | 2025-06-27 |  |
 | [my world](https://open.spotify.com/track/0S0Sc5ynDo0RC2mJRhUOXG) | [Ivory Rasmus](https://open.spotify.com/artist/01mSRpKFT1xUPcIWCMnVwo) | [my world](https://open.spotify.com/album/0BDh7Z4ckWU3FK7q94Ovyk) | 3:41 | 2024-05-28 | 2026-03-01 |
 | [MYANXIETYISDEBILITATING](https://open.spotify.com/track/24d2nJidaomaWyt2SRYuBu) | [Can of Bliss](https://open.spotify.com/artist/7aU24qpooQbJgquWphpTdT) | [CHAMPION](https://open.spotify.com/album/5lufjyPgNitwHis7Ch5n38) | 2:57 | 2025-11-11 |  |
+| [MYSELF](https://open.spotify.com/track/7FX8bMBVQiVlcmA5cFNm8x) | [Mawstar](https://open.spotify.com/artist/2Jz7LoIGV3HsMuKXZ8PI2a) | [MYSELF](https://open.spotify.com/album/2UYdZvmofqUNA4dy2BrV85) | 1:25 | 2026-12-08 |  |
 | [N.B.F.](https://open.spotify.com/track/6l3DJKWBAf4HtKLRuimEm2) | [mammalfriend](https://open.spotify.com/artist/1soXXPru4RPo5CvGbvQeA5) | [Who Said That](https://open.spotify.com/album/3SPgSAt8hTqInA7pLKid4h) | 3:14 | 2025-01-25 |  |
 | [nap by the summit](https://open.spotify.com/track/3PsJTcsUEw1Vi5mVgIKoOw) | [bea4real](https://open.spotify.com/artist/2TLhLQc2Y4cIGC5gg65zSH), [dis](https://open.spotify.com/artist/5q0eSYbfVtgJ5V8YqOHPrD) | [deadWorld\(s\)](https://open.spotify.com/album/2rsHf3qGt1bBI5WXsWbptV) | 1:58 | 2024-08-15 | 2026-11-09 |
 | [Navigator](https://open.spotify.com/track/3amMWuBp10nWzaZiPafrBO) | [Keep it Together](https://open.spotify.com/artist/3ofzJ1WKyqzCkAQLC9SIA8) | [Signals](https://open.spotify.com/album/4ZvOHUK6wHjlkKcSRnTKS0) | 4:23 | 2025-08-01 |  |

@@ -1,12 +1,12 @@
 {
   "description": "The best new indie music, indie folk &amp; rock discoveries. Fresh songs for your daily chill, focus and road trips. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists. Updated daily with new releases \u2014 hit save to stay tuned!",
-  "num_followers": 1344,
+  "num_followers": 1345,
   "original_name": "New Indie Music",
   "owner": {
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAaUdasL7g97OiRdCQBpGYgGfLF4FIm",
+  "snapshot_id": "AAAaW2nAzRzPpylaz7aZskfiCDcMf9KI",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -1931,6 +1931,166 @@
       "duration_ms": 220538,
       "name": "Fighter Jet Blues",
       "url": "https://open.spotify.com/track/5F9ySmo3jCvELrYYY1cCgl"
+    },
+    {
+      "added_at": "2026-12-09 07:36:45",
+      "album": {
+        "name": "will-o'-whispers",
+        "url": "https://open.spotify.com/album/6CYlPowd8kJVS5bgoEujCd"
+      },
+      "artists": [
+        {
+          "name": "The Paperbags",
+          "url": "https://open.spotify.com/artist/0xWOcjzU2TvVdqM6pmsMJk"
+        }
+      ],
+      "duration_ms": 284879,
+      "name": "will-o'-whispers",
+      "url": "https://open.spotify.com/track/484wdetUhnQIb0ZEuRRaXQ"
+    },
+    {
+      "added_at": "2026-12-09 07:36:59",
+      "album": {
+        "name": "Une vie",
+        "url": "https://open.spotify.com/album/1Iy9bUliOeK4blJ2WZgQwR"
+      },
+      "artists": [
+        {
+          "name": "VOOVANT",
+          "url": "https://open.spotify.com/artist/1NssdMrNeczZv8ZhjXlCFW"
+        }
+      ],
+      "duration_ms": 282293,
+      "name": "Une vie",
+      "url": "https://open.spotify.com/track/3wYH9wNlsKRaYvOgYBsDFO"
+    },
+    {
+      "added_at": "2026-12-09 07:37:00",
+      "album": {
+        "name": "Waiting in The Snow",
+        "url": "https://open.spotify.com/album/20pzxvjk4civknERvH3xl8"
+      },
+      "artists": [
+        {
+          "name": "Puri",
+          "url": "https://open.spotify.com/artist/66Fil4hOah2YFjf7HRBRGz"
+        }
+      ],
+      "duration_ms": 155433,
+      "name": "Waiting in The Snow",
+      "url": "https://open.spotify.com/track/6p0ffFaaHVyAKt5Yerstmh"
+    },
+    {
+      "added_at": "2026-12-09 07:37:14",
+      "album": {
+        "name": "Shattered Glass",
+        "url": "https://open.spotify.com/album/4LspGKn4kQeW5GMwOwZlVU"
+      },
+      "artists": [
+        {
+          "name": "Duotones",
+          "url": "https://open.spotify.com/artist/0p2v8Qv88kVKrJTec4zaO3"
+        }
+      ],
+      "duration_ms": 242183,
+      "name": "Shattered Glass",
+      "url": "https://open.spotify.com/track/7o94qNwAcIjOh03FdifFfY"
+    },
+    {
+      "added_at": "2026-12-09 07:37:16",
+      "album": {
+        "name": "We Are",
+        "url": "https://open.spotify.com/album/68Vp8ZIa2u1mm5dC1EFFEc"
+      },
+      "artists": [
+        {
+          "name": "Lisabel",
+          "url": "https://open.spotify.com/artist/1C0dDmhzM8QZTNw1c05wsx"
+        }
+      ],
+      "duration_ms": 211913,
+      "name": "We Are",
+      "url": "https://open.spotify.com/track/1CSHcPmbDxwmiFHblP2gIc"
+    },
+    {
+      "added_at": "2026-12-09 07:37:17",
+      "album": {
+        "name": "ANIMAE DEI",
+        "url": "https://open.spotify.com/album/1AsAy6thsNLtz2QKnoj6U1"
+      },
+      "artists": [
+        {
+          "name": "Claudio Trezza",
+          "url": "https://open.spotify.com/artist/3uDQbHK8PuikLtK9SAahqb"
+        }
+      ],
+      "duration_ms": 175127,
+      "name": "ANIMAE DEI",
+      "url": "https://open.spotify.com/track/0yrbINsodQXuvP7645Cysm"
+    },
+    {
+      "added_at": "2026-12-09 07:37:18",
+      "album": {
+        "name": "Lavender Clouds",
+        "url": "https://open.spotify.com/album/0OW8kZwFijszzhRW3R8Xin"
+      },
+      "artists": [
+        {
+          "name": "Sweetshirt",
+          "url": "https://open.spotify.com/artist/7uNgpGi95W3yBlDs2kB6cI"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Lavender Clouds",
+      "url": "https://open.spotify.com/track/3dg3Eefuwa8heHChGDI9Iw"
+    },
+    {
+      "added_at": "2026-12-09 07:37:19",
+      "album": {
+        "name": "CHIKI DOS",
+        "url": "https://open.spotify.com/album/7dex6SPLx1mZGpzNb9TR0Y"
+      },
+      "artists": [
+        {
+          "name": "DOXAN",
+          "url": "https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ"
+        }
+      ],
+      "duration_ms": 350400,
+      "name": "CHIKI DOS",
+      "url": "https://open.spotify.com/track/213VYXBUgUbIVwOF73VscN"
+    },
+    {
+      "added_at": "2026-12-09 07:37:31",
+      "album": {
+        "name": "Two Souls",
+        "url": "https://open.spotify.com/album/3j90ztJwBxuyHuXoibG5Pa"
+      },
+      "artists": [
+        {
+          "name": "Upwood Avenue",
+          "url": "https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI"
+        }
+      ],
+      "duration_ms": 240000,
+      "name": "Two Souls",
+      "url": "https://open.spotify.com/track/0y0ykZ1dkGc38jen90qV1j"
+    },
+    {
+      "added_at": "2026-12-09 07:37:37",
+      "album": {
+        "name": "\u0421\u0442\u0440\u0430\u0448\u043d\u0430\u044f \u0441\u0438\u043b\u0430",
+        "url": "https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo"
+      },
+      "artists": [
+        {
+          "name": "\u0434\u0432\u0430 \u0447\u0435\u043b\u043e\u0432\u0435\u043a\u0430",
+          "url": "https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ"
+        }
+      ],
+      "duration_ms": 221543,
+      "name": "\u0421\u0442\u0440\u0430\u0448\u043d\u0430\u044f \u0441\u0438\u043b\u0430",
+      "url": "https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF"
     }
   ],
   "unique_name": "New Indie Music",

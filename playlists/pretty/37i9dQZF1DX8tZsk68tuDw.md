@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8tZsk68tuDw.md) - [plain]
 
 > Tomorrow's <a href="spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n">dance hits</a>, featuring Omar+
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,799,245 likes - 75 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,798,747 likes - 75 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8tZsk68tuDw.md) - [plain]
 | 11 | [Feel The Power](https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2) | [IDEMI](https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT) | [Feel The Power](https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU) | 2:50 |
 | 12 | [Last All Night](https://open.spotify.com/track/1iUNHk3lN8EZMIhcB68uAc) | [Juicy Romance](https://open.spotify.com/artist/55RZaB7LJnx3sXeyVJXB2e), [Azzecca](https://open.spotify.com/artist/2k5DY2QDU3kBi5DX7OQlWj) | [Last All Night](https://open.spotify.com/album/7D9gg9eLqCOGCvsyvo4kLA) | 3:29 |
 | 13 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
-| 14 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol), [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
+| 14 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN), [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
 | 15 | [Firecracker](https://open.spotify.com/track/29PW5e6DTW1urv1i9PQItw) | [Mellizos](https://open.spotify.com/artist/58aKkaiVZkoeZNeHTz36Gi) | [Firecracker](https://open.spotify.com/album/5qUVzw6i39iP4n7dyoBd8E) | 2:47 |
 | 16 | [PEOPLE IN THE PLACE](https://open.spotify.com/track/3Mep8LVvhULlNgkn6oTLNu) | [A.B.C.](https://open.spotify.com/artist/4uqq5ILbNFCt9Q8AdaIVlN), [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Rossi.](https://open.spotify.com/artist/7itMGcVGRKS43LcTQvJitf) | [PEOPLE IN THE PLACE](https://open.spotify.com/album/78iUsF9B6QeA6p5nG6GHoQ) | 3:23 |
 | 17 | [Not Over Yet \(Grace, Paul Oakenfold vs\. Julian Fijma\)](https://open.spotify.com/track/5meSmTWTElCM4UpzHsfWXz) | [Grace](https://open.spotify.com/artist/1DlbW0TOOja6uqR4CHAaeg), [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Julian Fijma](https://open.spotify.com/artist/3KEvY1XBn7ZqQcHhUoGeqy) | [Not Over Yet](https://open.spotify.com/album/0tdXWbZJCxW6EF0h3viwQT) | 3:25 |

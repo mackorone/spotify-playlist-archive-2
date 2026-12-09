@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4MB9zAGi61h.md) - [plain]
 
 > Curl up this winter with cozy vibes.
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,005 likes - 103 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,040 likes - 103 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

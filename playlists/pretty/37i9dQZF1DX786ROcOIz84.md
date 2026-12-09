@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX786ROcOIz84.md) - [plain]
 
 > the best beats from new lofi in 2026, picked by our editors\. focus, chill, see you in 2027\. cover: Ptr.
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,169 likes - 100 songs - 3 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,207 likes - 100 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

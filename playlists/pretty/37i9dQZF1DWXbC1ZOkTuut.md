@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXbC1ZOkTuut.md) - [plain]
 
 > Fe con sabor a México\. Foto: Hermanos Espinoza
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,293 likes - 80 songs - 4 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,317 likes - 80 songs - 4 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXbC1ZOkTuut.md) - [plain]
 | 21 | [Dios Está Aquí](https://open.spotify.com/track/6kCUBfwNXBNBJ5XPTzvZNU) | [''El Obama'' Carlos Anderson](https://open.spotify.com/artist/3u2W429W7BHf3rjbdHUir1), [Luis Angel "El Flaco"](https://open.spotify.com/artist/4kJ2OBSNasUA4yOT5NCfCl) | [Dios Está Aquí](https://open.spotify.com/album/4kzZR5pOyMS9uFU0CrQyOm) | 2:45 |
 | 22 | [Sin Ti](https://open.spotify.com/track/1w4xJlYy91E64vp3anuXsR) | [Samuel ASH](https://open.spotify.com/artist/0rEA0gRl4PtPfrb2bdAjtv), [Secretto](https://open.spotify.com/artist/1p2oJls3t03KjBx99Lj2ZQ), [Tommy Royale](https://open.spotify.com/artist/0gqbW7Uf6BAWiAh5C6jlPs) | [Sin Ti](https://open.spotify.com/album/5KVE4Jj6hK3LTKjqohRQFi) | 3:21 |
 | 23 | [Momento](https://open.spotify.com/track/6sOO19XA4Lb9IQbzWRsdkN) | [Jymba](https://open.spotify.com/artist/0FN1WCqzw7rwFm03jLNLzA), [Allan Z](https://open.spotify.com/artist/0YJlLcU13FM3pqXRkIi1WQ) | [Momento](https://open.spotify.com/album/5pA4DcnuaEQ6enPjuGc3vX) | 3:46 |
-| 24 | [De Vuelta Al Redil](https://open.spotify.com/track/42G0FA4ITOeCpjS0ghAiRR) | [Grupo Reinado](https://open.spotify.com/artist/3UBqBFSvUZ5l362usGNk0Q) | [De Vuelta Al Redil](https://open.spotify.com/album/2dExuubVhBWmljztOmUcKl) | 3:22 |
+| 24 | [De Vuelta Al Redil](https://open.spotify.com/track/42G0FA4ITOeCpjS0ghAiRR) | [Grupo Reinado](https://open.spotify.com/artist/3UBqBFSvUZ5l362usGNk0Q), [Con Ritmo Music](https://open.spotify.com/artist/4EVLaDN05KZf6TJXhHoWUi) | [De Vuelta Al Redil](https://open.spotify.com/album/2dExuubVhBWmljztOmUcKl) | 3:22 |
 | 25 | [No hay Dios tan grande como Tú](https://open.spotify.com/track/1G89Xwqsad8dDV2SkKe6D1) | [La Cuarta Tribu](https://open.spotify.com/artist/53PHZJeh2gWISiEJs7wtz7), [Marto](https://open.spotify.com/artist/4LRWJYTQRWcOO913St1duY), [Grupo Respaldo](https://open.spotify.com/artist/4ETVNscBfQBhJaBtnUX93m) | [No hay Dios tan grande como Tú](https://open.spotify.com/album/5JyBtt9uj9vdOiE4YAelhJ) | 3:35 |
 | 26 | [Vengo A Decir](https://open.spotify.com/track/6fNghwZtCQEeL8n4fsbt3K) | [Samuel ASH](https://open.spotify.com/artist/0rEA0gRl4PtPfrb2bdAjtv), [Sam Rivera](https://open.spotify.com/artist/4BuHGiGgKtUUHqthu6Ze5x) | [Vengo A Decir](https://open.spotify.com/album/4lDXUGvykG2h8Vy729SfNF) | 3:05 |
 | 27 | [Primer Amor](https://open.spotify.com/track/6Nkd32xGViN4Q95xHkQ4RT) | [Seeiji](https://open.spotify.com/artist/6kZ59v4EmNg1kBpwNdpxaN), [Eliel B](https://open.spotify.com/artist/4PzhRJwZpGGxbmIiKpBvBm) | [Primer Amor](https://open.spotify.com/album/1zOARc6kUuwfeCRGt6q6IJ) | 2:22 |

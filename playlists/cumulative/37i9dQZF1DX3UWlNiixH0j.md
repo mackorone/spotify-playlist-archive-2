@@ -2,9 +2,9 @@
 
 ### [Indie Japan](https://open.spotify.com/playlist/37i9dQZF1DX3UWlNiixH0j)
 
-> 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: 鈴木実貴子ズ
+> 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: Yogee New Waves
 
-4,168 songs - 11 day 0 hr 17 min
+4,174 songs - 11 day 0 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -184,6 +184,7 @@
 | [Ask Yourself](https://open.spotify.com/track/7bdFlHpoHWAwcNxKx0QTaR) | [SANDEI](https://open.spotify.com/artist/0xVHj8CFik0SddlbIyCS4X), [A.G.O](https://open.spotify.com/artist/5SeNiJVjU56de5iLf0XbwK), [Foon](https://open.spotify.com/artist/5EIOF2u4SZ1l51AOpm2rhg) | [Ask Yourself](https://open.spotify.com/album/4UxvIASKiGniGb2Z4AtDry) | 3:08 | 2026-11-03 | 2026-11-11 |
 | [ASOBO](https://open.spotify.com/track/7IQan4WbmdsftXYOD2W3iT) | [LUCKY TAPES](https://open.spotify.com/artist/7tyrh2CwSnilzMD8olQxcx) | [ASOBO](https://open.spotify.com/album/0v89xmGKz3kGktmRHDPnv5) | 3:28 | 2025-03-18 | 2025-07-09 |
 | [Assaji](https://open.spotify.com/track/7tq3hGN4cKQq9BSRJDtaRc) | [JUMADIBA](https://open.spotify.com/artist/1a6hwHX0XKVKDpicEmwzCj) | [nobori](https://open.spotify.com/album/0CoXvmN1olFtTgZTk1txde) | 2:10 | 2024-01-11 | 2024-01-24 |
+| [assam, you](https://open.spotify.com/track/4aH5Fcwr7G6sW9jfpVwQgb) | [brooks](https://open.spotify.com/artist/5hWZ3CvDbIPVZd3TnnzEL4) | [assam, you](https://open.spotify.com/album/6O0nh1FOv50YRYuzdgke5K) | 2:53 | 2026-12-08 |  |
 | [Astral Echoes](https://open.spotify.com/track/5nhoNdUY4sYcfvopWe1YDU) | [maya ongaku](https://open.spotify.com/artist/2dYBechVJjAf6bTo5se1N5) | [Astral Echoes](https://open.spotify.com/album/4wImhSuCq3gf5OUe8HKYSz) | 5:33 | 2026-06-29 | 2026-07-22 |
 | [Astroswing](https://open.spotify.com/track/6bsDAWeneq2lQUnVyAU0cI) | [Ogawa & Tokoro](https://open.spotify.com/artist/3RCGDZMRQdOn06awgfwNTA) | [Astroswing](https://open.spotify.com/album/7Mcmf6CowVfAh4XnJQbW4H) | 5:43 | 2023-07-25 | 2023-08-16 |
 | [Atlantic Ocean](https://open.spotify.com/track/0NZ1WA4wLJgbdpVrHyZ6cs) | [NTsKi](https://open.spotify.com/artist/3eLVeLajDwJ1eFA1MTuiD9) | [Atlantic Ocean](https://open.spotify.com/album/2OTZ3ap5ScBuOVHz4ksfyE) | 2:39 | 2023-10-05 | 2023-10-11 |
@@ -1571,7 +1572,7 @@
 | [Night Bloom](https://open.spotify.com/track/61e3yAb92msUp08gkryt2D) | [Wendy Wander](https://open.spotify.com/artist/5YVLwkimiEhl8L409NfySF), [Billyrrom](https://open.spotify.com/artist/7our8lu1Vk9CLnFEu3JEbc) | [Night Bloom](https://open.spotify.com/album/4bj5Sz2HFCIgWNwjEWk4I6) | 4:35 | 2026-03-10 | 2026-04-22 |
 | [Night Crawlin'](https://open.spotify.com/track/0IyOcFSic2MLImq9y4n0MO) | [downy](https://open.spotify.com/artist/4Y3ctZWgKkurt1T1D7RYyv) | [第八作品集『無題』](https://open.spotify.com/album/56oudFcHR5axk94kl0A011) | 5:49 | 2025-03-04 | 2025-05-07 |
 | [Night Glow](https://open.spotify.com/track/0We1LcgBi4y1GppfmRLzi5) | [Emerald](https://open.spotify.com/artist/1d7tus0MFvl8SEin6MIRAs) | [Night Glow](https://open.spotify.com/album/4Wbw0mdBY5GECzDG03n4e1) | 4:08 | 2026-05-26 | 2026-06-24 |
-| [Night Picnic](https://open.spotify.com/track/5n06TFzcmgyTZF7Fo6j3PD) | [Yogee New Waves](https://open.spotify.com/artist/7kDTCZA56nH6fCdEY0rBgh) | [Night Picnic](https://open.spotify.com/album/0d2AWcq26EUj3oZJ0her5L) | 4:25 | 2026-11-17 |  |
+| [Night Picnic](https://open.spotify.com/track/5n06TFzcmgyTZF7Fo6j3PD) | [Yogee New Waves](https://open.spotify.com/artist/7kDTCZA56nH6fCdEY0rBgh) | [Night Picnic](https://open.spotify.com/album/0d2AWcq26EUj3oZJ0her5L) | 4:25 | 2026-11-17 | 2026-12-09 |
 | [Night Walk](https://open.spotify.com/track/26l7WFHXltQfKdSLwPz6OB) | [Sic Sic Sic](https://open.spotify.com/artist/1z9YbYG94qg5MtooyQmiqv) | [Night Walk](https://open.spotify.com/album/0SC9O1bWc0XlJQnH9hMPP0) | 2:56 | 2024-02-13 | 2024-02-21 |
 | [night walker](https://open.spotify.com/track/1eNQeVEkeJ1DEioE0p1Rok) | [South Penguin](https://open.spotify.com/artist/2NNLlRoOgdg1EL1jmx2Tjf) | [R](https://open.spotify.com/album/5px0M4ijgpCq9HQFATADol) | 3:20 | 2023-03-28 | 2023-04-05 |
 | [Night Write Girl](https://open.spotify.com/track/24OA48xLYU5SepSiUYOyWM) | [花樣戀華〈Kayo\-renka〉\(LLAF\)](https://open.spotify.com/artist/1cBy21hMmkkTEjpSkrKNO3) | [Night Write Girl](https://open.spotify.com/album/320E71zKCm3tDrOhIL8fDp) | 2:44 | 2025-03-04 | 2025-03-12 |
@@ -2112,6 +2113,7 @@
 | [Sosue](https://open.spotify.com/track/6WlA1bKvy4WFbcaNowEIVG) | [LITE](https://open.spotify.com/artist/0TF6B1cp2QZXLE0NjhTMT9) | [STRATA \(Bonus Ver.\)](https://open.spotify.com/album/5rETW5Yvhihl1GjprrPris) | 3:46 | 2024-04-30 | 2024-05-08 |
 | [Soto wa kirei \(Outside is beautiful\)](https://open.spotify.com/track/26wqfXw1yFRoPfph7vYSiO) | [buoy](https://open.spotify.com/artist/0SoIfZImEkbzedoaM9AsPv) | [watashi](https://open.spotify.com/album/79VmQVWFpmvcTQBjK6HInh) | 3:19 | 2026-05-05 | 2026-07-01 |
 | [Soul](https://open.spotify.com/track/3rVfB9e594HMyM6IRE9oui) | [AVYSS](https://open.spotify.com/artist/1MEnxfHdi3YHVkfOKjEUaC), [Kuyuru](https://open.spotify.com/artist/0r0X62o6j7jbo5ZU4qZf52) | [INNER SYNC](https://open.spotify.com/album/5eTI6gucXOgrnMjbBMgUm2) | 5:17 | 2026-06-30 | 2026-08-12 |
+| [Soul Parade](https://open.spotify.com/track/6aFSRgKVTbHdBdOVHVKhhj) | [Yogee New Waves](https://open.spotify.com/artist/7kDTCZA56nH6fCdEY0rBgh) | [HALLELUJAH](https://open.spotify.com/album/4ofwrRqxYGAOwQ6nebzCzd) | 6:51 | 2026-12-08 |  |
 | [Soulive feat\. 真行寺貴秋](https://open.spotify.com/track/0x0hFrFDgg6PwSwkjMPjQn) | [Deep Sea Diving Club](https://open.spotify.com/artist/06kwmmM4VcnrOdBM25pREY), [真行寺貴秋](https://open.spotify.com/artist/2B5eU0ZSLAUqP3QY1Qc5PB) | [Soulive feat\. 真行寺貴秋](https://open.spotify.com/album/4OkBPXViP1vBzOVNpdvb7a) | 3:49 | 2025-07-08 | 2025-08-14 |
 | [sour](https://open.spotify.com/track/1fsWI2X4HeRb8gBkaIyka2) | [YAJICO GIRL](https://open.spotify.com/artist/0Tf7tr107S3YnHo2BIOPX4) | [sour](https://open.spotify.com/album/4yfBIBfefoPv1IA0MureMq) | 3:16 | 2024-07-26 | 2024-07-31 |
 | [South Pole](https://open.spotify.com/track/6QvzDUN5D97MDCZUqeYKfL) | [Raylowgh Anno](https://open.spotify.com/artist/0VEVLTUP7muta3R8VYNgiM) | [South Pole](https://open.spotify.com/album/00mFl7XAGndBrnXEdEDXhZ) | 3:23 | 2026-10-06 | 2026-11-25 |
@@ -2456,6 +2458,7 @@
 | [Trust Me](https://open.spotify.com/track/6N9yWlPP4Ha96AfkXHgaqk) | [ena mori](https://open.spotify.com/artist/5FW3vzEP2gQB3RQRNmR6ON) | [Trust Me](https://open.spotify.com/album/0cCvsiXoR8TDNDdO38w05C) | 3:49 | 2024-11-13 | 2025-02-19 |
 | [trust none](https://open.spotify.com/track/1OO9p0vTUo9Ecd4aiWTXz6) | [くだらない1日](https://open.spotify.com/artist/0e11UZEaAK9dntRu5NAc6f) | [trust none](https://open.spotify.com/album/2zZeIRHjF2wITdR4lOtVLZ) | 3:45 | 2023-12-07 | 2023-12-13 |
 | [Try it](https://open.spotify.com/track/6uiJDc0yjQ9hBVIpQ0ZZw2) | [Sugar House](https://open.spotify.com/artist/688OLNQQtC0VGgYhVXCYVP) | [Try it](https://open.spotify.com/album/3acGxNAVqRP0UCLT0rQpuR) | 3:41 | 2023-01-12 | 2023-02-15 |
+| [tryna](https://open.spotify.com/track/2NiM0Zoxu0knDbJOARicU1) | [Laura day romance](https://open.spotify.com/artist/19RZk1SGPSL1DChYdDQYl1) | [tryna/地下鉄](https://open.spotify.com/album/63DMOb8phDVPFhuOrScrwT) | 4:24 | 2026-12-08 |  |
 | [Tsumugi](https://open.spotify.com/track/2pKOEVnedEo99t418k9d0H) | [pony sandwich tour](https://open.spotify.com/artist/3CXkek5jZjlEAjM8hCXYkp) | [Tsumugi](https://open.spotify.com/album/0vl4QXa3Bh2J7ewyvLcwJ5) | 3:22 | 2024-04-10 | 2024-04-17 |
 | [TUESDAY](https://open.spotify.com/track/77WjaRwpViA2zQ0LUvglB2) | [Merchant](https://open.spotify.com/artist/6Znnlm7AdtM0ulJk5cuk0W) | [TUESDAY](https://open.spotify.com/album/5EJbLkGKNa0uuG7QGUw2eJ) | 3:44 | 2026-02-24 | 2026-03-04 |
 | [Tuesday Butterfly \- feat\. Misi Ke](https://open.spotify.com/track/0ezYoov46hgipHPUtk7Pm5) | [Fake Creators](https://open.spotify.com/artist/61QSgy6VGii6CLMcAGJ685), [LITE](https://open.spotify.com/artist/0TF6B1cp2QZXLE0NjhTMT9), [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj), [Misi Ke](https://open.spotify.com/artist/4rH8xGMB4dEATlRJVzPCvl) | [Tuesday Butterfly \(feat\. Misi Ke\)](https://open.spotify.com/album/3EmYHtnxH9f46MdkoRcSvQ) | 3:09 | 2023-08-30 | 2023-09-21 |
@@ -3450,6 +3453,7 @@
 | [写真集](https://open.spotify.com/track/0RBiX0u3G1yXOEU4EbVx4T) | [Guiba](https://open.spotify.com/artist/2sQDtRUhEQYV97PR2EWESN) | [こわれもの](https://open.spotify.com/album/3yLBAwSlwwKWXJwXfiv0V1) | 4:39 | 2024-09-17 | 2024-10-26 |
 | [冥冥](https://open.spotify.com/track/39bCGq3Ad9c3IMcYV2ROhe) | [Chevon](https://open.spotify.com/artist/5eOzdoFyAe6ugv5bhf1wQr) | [冥冥](https://open.spotify.com/album/76a759u25fWITdpdjqidXn) | 3:27 | 2024-07-02 | 2024-09-18 |
 | [冥王星](https://open.spotify.com/track/2HnegfhXxIAFr89xWxbwXL) | [Akane Streaking Crowd](https://open.spotify.com/artist/3d7o7f6skpCFwRy67ygxde) | [冥王星](https://open.spotify.com/album/7aGYr0F8WoCWiaTLJ5nitj) | 4:41 | 2026-03-03 | 2026-03-11 |
+| [冬がれ](https://open.spotify.com/track/67pPUg8YlFftM613bEAVFo) | [Yuta Orisaka](https://open.spotify.com/artist/27ZpqmpHDgVgmAcBULfzTH) | [冬玉](https://open.spotify.com/album/3mjIwFazXedQ1CAfnNyMzB) | 3:35 | 2026-12-08 |  |
 | [冬のはじまり](https://open.spotify.com/track/2NA611BGLKXlDKrV7JIJyF) | [HoSoVoSo](https://open.spotify.com/artist/7iIrHfIBAARkPX2T9nQg9g) | [冬のはじまり](https://open.spotify.com/album/1F44S2P7zYc8dElPmjqBd6) | 2:52 | 2025-10-08 | 2025-10-15 |
 | [冬の庭](https://open.spotify.com/track/05uNmjWzsgThabVJMcz9wc) | [Strip Joint](https://open.spotify.com/artist/3SSyE3YH7LiqnaYAouwBzc) | [冬の庭](https://open.spotify.com/album/5DDUIPgKbNPLxApiWtQCe8) | 3:41 | 2026-02-17 | 2026-03-04 |
 | [冬越え](https://open.spotify.com/track/4hf6Vgy3AbYlzZiBHnyA48) | [Yuma Abe](https://open.spotify.com/artist/576rDSci8FAVAq5dIKZc7z), [Haruomi Hosono](https://open.spotify.com/artist/370nbSkMB9kDWyTypwWYak) | [冬越え](https://open.spotify.com/album/47OBebnmm2E2xo6tASrtGT) | 4:04 | 2024-03-12 | 2024-03-14 |
@@ -3498,6 +3502,7 @@
 | [君はきっとずっと知らない](https://open.spotify.com/track/6e2hujM6wRXaFbiP4ymEBZ) | [スカート](https://open.spotify.com/artist/1rOnNKoQhifOY4rIH4wMtk) | [君はきっとずっと知らない](https://open.spotify.com/album/0D4JE4zZolmrUF19ALtgFo) | 3:40 | 2024-04-23 | 2024-05-22 |
 | [君は天然色 \(Mega Shinnosuke cover\)](https://open.spotify.com/track/23Ju8Oqb99CWa2AXC9KHlR) | [大滝詠一](https://open.spotify.com/artist/0cFJWqLH2LZPzuTGS1ljV0), [Mega Shinnosuke](https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN) | [Eiichi Ohtaki’s NIAGARA 50th Odyssey Remix EP](https://open.spotify.com/album/5fOtEsX0zSikm5l4Ll7lA4) | 2:21 | 2025-07-08 | 2025-07-16 |
 | [君よりも君らしい](https://open.spotify.com/track/0DwBDvqgXKhtFs7XpS9eEZ) | [OGRE YOU ASSHOLE](https://open.spotify.com/artist/0X9vdekJ6sIKcUvwIgVsjW) | [君よりも君らしい](https://open.spotify.com/album/6Odhs3MSJpuMuRGPzEs4QQ) | 3:53 | 2024-09-10 | 2024-10-06 |
+| [君を知って僕を知る](https://open.spotify.com/track/0EeY7PPf19kyui744TCYYn) | [辻井 くぬえ](https://open.spotify.com/artist/3TlnzDv4MPoUbyE3X7djbQ) | [君を知って僕を知る](https://open.spotify.com/album/0a2ZJG0WltHDgnXbmBwxYH) | 2:52 | 2026-12-08 |  |
 | [君を誘って郵便局へ行こう](https://open.spotify.com/track/77fIwCECW2C3XVEy3wuL6k) | [高木大丈夫](https://open.spotify.com/artist/4tkM95cPiJfdqAfWfvxU60) | [家](https://open.spotify.com/album/6V0sClyEO1NUcoeqMPWFT1) | 4:47 | 2026-11-03 | 2026-11-11 |
 | [吹くからに](https://open.spotify.com/track/42XfwSC7utfzObv92fhOml) | [まんぷく](https://open.spotify.com/artist/20Wm3Gk1SOfk0QQRRGECNV) | [吹くからに](https://open.spotify.com/album/6GyrLNjbrPp1OQ33GYiAas) | 4:34 | 2023-11-21 | 2023-11-23 |
 | [味](https://open.spotify.com/track/2I9C72UutqvI5ItLCDXTU6) | [SAMOEDO](https://open.spotify.com/artist/7g6Mug4G6xLqi1odQOWdMp) | [味](https://open.spotify.com/album/06Rb7kOZq0BexBsInUnfrX) | 3:37 | 2023-08-08 | 2023-08-16 |
@@ -4162,6 +4167,7 @@
 | [馬鹿ぼんど](https://open.spotify.com/track/2vbwQO1RKweAt3YBgYQUO7) | [ポニーのヒサミツ](https://open.spotify.com/artist/5Jgmn1ZKXTKLR1uxbu0lSg) | [ほうむめいど・かうぼうい](https://open.spotify.com/album/3zxSwsZ82bsuYPSKlLJnDN) | 3:07 | 2023-09-26 | 2023-10-04 |
 | [駄叉](https://open.spotify.com/track/0qYFLPgDBTCF4jCNM5tImu) | [jo0ji](https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk) | [駄叉](https://open.spotify.com/album/5qTt4dRAWF5PZt7jxk79I9) | 4:13 | 2024-07-09 | 2024-09-18 |
 | [駅から駅](https://open.spotify.com/track/4BjTZAzYsYVADc0hTGpY9X) | [HarutoYamamoto](https://open.spotify.com/artist/6S6N7ipaDRslAZLrhj5yqF) | [みつけた気持ち](https://open.spotify.com/album/6msXIpQDiAtj01URQmV31y) | 3:19 | 2026-11-10 | 2026-11-18 |
+| [鬼ヶ島](https://open.spotify.com/track/43EeCJAnw8N3iDOlWdqAa3) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [Savanna](https://open.spotify.com/album/4GUCeqWjy7QLi0H5JmR2MC) | 4:23 | 2026-12-08 |  |
 | [魔法](https://open.spotify.com/track/65MyFesoLI2PBF8QVKMZwZ) | [Meg Bonus](https://open.spotify.com/artist/0BEEpuk86319ft7cb4jxei) | [New,man](https://open.spotify.com/album/01eQ9HFCruI153s1FeukcU) | 4:42 | 2025-04-08 | 2025-04-30 |
 | [魔法使いになりたくて](https://open.spotify.com/track/2BTqQIpVRKFECXLxaLLAab) | [LAYRUS LOOP](https://open.spotify.com/artist/3EO554jUf79NLR9mBuD2vk) | [HAPPY BIRTHDAY](https://open.spotify.com/album/6dJN74FUcvQ6cfsbyTFhEj) | 3:06 | 2024-12-24 | 2025-01-24 |
 | [魔術師たちの夜](https://open.spotify.com/track/79iGgSJZLnkYxXcE84ks6s) | [松木美定](https://open.spotify.com/artist/4VytANV5Kt1OqJpzkkc6wA) | [The Night Atelier](https://open.spotify.com/album/3lmZ0WAazFKirlwEDg7GO6) | 2:49 | 2026-09-22 |  |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-20",
-  "description": "K'ID = Korean ID. Welcome to the K-Rock anthem! (Cover: Wetter) (\ud56b\ud55c \uad6d\ub0b4 \ub85d \uc74c\uc545\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!)",
+  "description": "K'ID = Korean ID. Welcome to the K-Rock anthem! (Cover: Lacuna) (\ud56b\ud55c \uad6d\ub0b4 \ub85d \uc74c\uc545\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!)",
   "name": "Cool K'IDs Rock",
   "tracks": [
     {
@@ -2208,7 +2208,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 281828,
       "name": "Body Talk",
       "url": "https://open.spotify.com/track/1PqeJoNXrVLvKNbOEoIfII"
@@ -4352,7 +4352,7 @@
       ],
       "date_added": "2023-10-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 167800,
       "name": "Discord",
       "url": "https://open.spotify.com/track/2kTKlEtnGx5z8oi4O06yqC"
@@ -8350,7 +8350,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-08-28",
+      "date_removed": null,
       "duration_ms": 206000,
       "name": "Human Extinction",
       "url": "https://open.spotify.com/track/6lsMGAukr1a1MpRObHuzWr"
@@ -12115,6 +12115,24 @@
     },
     {
       "album": {
+        "name": "anemoia",
+        "url": "https://open.spotify.com/album/1IMqghzqEw0dny0mQ1d6iY"
+      },
+      "artists": [
+        {
+          "name": "Lacuna",
+          "url": "https://open.spotify.com/artist/2FDl06nCrSYpA1n9PLZfen"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260013,
+      "name": "Mirai",
+      "url": "https://open.spotify.com/track/4HgOqvQN266HVg43BwPi6C"
+    },
+    {
+      "album": {
         "name": "Mirror",
         "url": "https://open.spotify.com/album/5y2ZMwQ0HLRXW0Rsidiqws"
       },
@@ -12526,7 +12544,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 206500,
       "name": "My Truth, My Youth",
       "url": "https://open.spotify.com/track/4xRjgnN6HhNVydG6SZagxY"
@@ -17404,7 +17422,7 @@
       ],
       "date_added": "2025-03-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-23",
+      "date_removed": null,
       "duration_ms": 224000,
       "name": "space",
       "url": "https://open.spotify.com/track/0DHyNlgEaolgfVxPhyFDTq"
@@ -20306,7 +20324,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 275018,
       "name": "Warm Season Will Come In The End",
       "url": "https://open.spotify.com/track/69XJcVSrjgM1wuM8pRXyyd"
@@ -22154,7 +22172,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 288125,
       "name": "Youth",
       "url": "https://open.spotify.com/track/1U02DMBWpOQ1S9F1ToPJKw"

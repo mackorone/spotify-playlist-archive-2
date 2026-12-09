@@ -1,6 +1,6 @@
 {
   "description": "Songs of faith, hope, and the greatest of these, LOVE.",
-  "num_followers": 210540,
+  "num_followers": 210541,
   "original_name": "Higher Love",
   "owner": {
     "name": "Spotify",
@@ -387,22 +387,6 @@
     {
       "added_at": "2026-12-07 12:00:25",
       "album": {
-        "name": "Rich",
-        "url": "https://open.spotify.com/album/5BcnWrFlAMw6xKQTcZsYLd"
-      },
-      "artists": [
-        {
-          "name": "Henrik",
-          "url": "https://open.spotify.com/artist/7osFcSwjlRPwxZdVALIOuC"
-        }
-      ],
-      "duration_ms": 137530,
-      "name": "Rich",
-      "url": "https://open.spotify.com/track/7AW0IE4g25VZwzi6FbJ93O"
-    },
-    {
-      "added_at": "2026-12-07 12:00:25",
-      "album": {
         "name": "Man I Was Made to Be",
         "url": "https://open.spotify.com/album/32LxXkyg4zBtxvS7KhnwTf"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 223609,
       "name": "Man I Was Made to Be",
       "url": "https://open.spotify.com/track/4fFj0XIZvqJxuE1BsR5Ltd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:25",
+      "album": {
+        "name": "Rich",
+        "url": "https://open.spotify.com/album/5BcnWrFlAMw6xKQTcZsYLd"
+      },
+      "artists": [
+        {
+          "name": "Henrik",
+          "url": "https://open.spotify.com/artist/7osFcSwjlRPwxZdVALIOuC"
+        }
+      ],
+      "duration_ms": 137530,
+      "name": "Rich",
+      "url": "https://open.spotify.com/track/7AW0IE4g25VZwzi6FbJ93O"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -467,22 +467,6 @@
     {
       "added_at": "2026-12-07 12:00:25",
       "album": {
-        "name": "we (us)",
-        "url": "https://open.spotify.com/album/3k9KCj2PXXTQn9UUneQVtI"
-      },
-      "artists": [
-        {
-          "name": "Jimmy Clifton",
-          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
-        }
-      ],
-      "duration_ms": 192236,
-      "name": "we (us)",
-      "url": "https://open.spotify.com/track/5Ttj74UVl75AAbpOczOdce"
-    },
-    {
-      "added_at": "2026-12-07 12:00:25",
-      "album": {
         "name": "Gold",
         "url": "https://open.spotify.com/album/3zZFyagCVA7R3SP7dO8R3W"
       },
@@ -499,6 +483,22 @@
       "duration_ms": 144203,
       "name": "Gold",
       "url": "https://open.spotify.com/track/5TStZ1ZkFp9YWfmpSBXozZ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:25",
+      "album": {
+        "name": "we (us)",
+        "url": "https://open.spotify.com/album/3k9KCj2PXXTQn9UUneQVtI"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Clifton",
+          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
+        }
+      ],
+      "duration_ms": 192236,
+      "name": "we (us)",
+      "url": "https://open.spotify.com/track/5Ttj74UVl75AAbpOczOdce"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -795,26 +795,6 @@
     {
       "added_at": "2026-12-07 12:00:25",
       "album": {
-        "name": "Here In Your Arms",
-        "url": "https://open.spotify.com/album/07pEzm2jpbU2FHE4Q1i3l7"
-      },
-      "artists": [
-        {
-          "name": "Jenn Johnson",
-          "url": "https://open.spotify.com/artist/0cuW2lF0YWb9VUyHOnvnsO"
-        },
-        {
-          "name": "Brian Johnson",
-          "url": "https://open.spotify.com/artist/7qTSoObqlJkIybERfumbQ9"
-        }
-      ],
-      "duration_ms": 172702,
-      "name": "Here In Your Arms",
-      "url": "https://open.spotify.com/track/4e8PDVGtTG1uvLOkKDR0gV"
-    },
-    {
-      "added_at": "2026-12-07 12:00:25",
-      "album": {
         "name": "This Loving",
         "url": "https://open.spotify.com/album/49HeWMNhVUSt8AolqOBBxr"
       },
@@ -831,6 +811,26 @@
       "duration_ms": 156831,
       "name": "This Loving",
       "url": "https://open.spotify.com/track/1Trsjxw3OfwzIVsSuItgIa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:25",
+      "album": {
+        "name": "Here In Your Arms",
+        "url": "https://open.spotify.com/album/07pEzm2jpbU2FHE4Q1i3l7"
+      },
+      "artists": [
+        {
+          "name": "Jenn Johnson",
+          "url": "https://open.spotify.com/artist/0cuW2lF0YWb9VUyHOnvnsO"
+        },
+        {
+          "name": "Brian Johnson",
+          "url": "https://open.spotify.com/artist/7qTSoObqlJkIybERfumbQ9"
+        }
+      ],
+      "duration_ms": 172702,
+      "name": "Here In Your Arms",
+      "url": "https://open.spotify.com/track/4e8PDVGtTG1uvLOkKDR0gV"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -1163,26 +1163,6 @@
     {
       "added_at": "2026-12-07 12:00:25",
       "album": {
-        "name": "Divine Romance (Wedding Version)",
-        "url": "https://open.spotify.com/album/4iu7mcCQ3SehrMlDJlBOML"
-      },
-      "artists": [
-        {
-          "name": "Brian Nhira",
-          "url": "https://open.spotify.com/artist/7D9JzM95gIe11f6L3h1w1L"
-        },
-        {
-          "name": "Gracie Binion",
-          "url": "https://open.spotify.com/artist/0ZDuCmctvivaIwQuHrg48n"
-        }
-      ],
-      "duration_ms": 324782,
-      "name": "Divine Romance - Wedding Version",
-      "url": "https://open.spotify.com/track/4Yt5PN919kn34LcG7G1fLU"
-    },
-    {
-      "added_at": "2026-12-07 12:00:25",
-      "album": {
         "name": "Good Love (feat. Kim Burrell)",
         "url": "https://open.spotify.com/album/4kMIVmOYqpCXgstb0z1ks7"
       },
@@ -1203,18 +1183,22 @@
     {
       "added_at": "2026-12-07 12:00:25",
       "album": {
-        "name": "Cortado",
-        "url": "https://open.spotify.com/album/5cO0gKE8gcyAypB1fH7iaq"
+        "name": "Divine Romance (Wedding Version)",
+        "url": "https://open.spotify.com/album/4iu7mcCQ3SehrMlDJlBOML"
       },
       "artists": [
         {
-          "name": "Dan Bremnes",
-          "url": "https://open.spotify.com/artist/235ZVf4thM2FFfyE4ACwB3"
+          "name": "Brian Nhira",
+          "url": "https://open.spotify.com/artist/7D9JzM95gIe11f6L3h1w1L"
+        },
+        {
+          "name": "Gracie Binion",
+          "url": "https://open.spotify.com/artist/0ZDuCmctvivaIwQuHrg48n"
         }
       ],
-      "duration_ms": 160514,
-      "name": "Cortado",
-      "url": "https://open.spotify.com/track/7CN1TLlARavoQZLUBm42xF"
+      "duration_ms": 324782,
+      "name": "Divine Romance - Wedding Version",
+      "url": "https://open.spotify.com/track/4Yt5PN919kn34LcG7G1fLU"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -1231,6 +1215,22 @@
       "duration_ms": 123386,
       "name": "Forever With You (Freestyle Session)",
       "url": "https://open.spotify.com/track/434WFp5IK0hnp2df22hdOv"
+    },
+    {
+      "added_at": "2026-12-07 12:00:25",
+      "album": {
+        "name": "Cortado",
+        "url": "https://open.spotify.com/album/5cO0gKE8gcyAypB1fH7iaq"
+      },
+      "artists": [
+        {
+          "name": "Dan Bremnes",
+          "url": "https://open.spotify.com/artist/235ZVf4thM2FFfyE4ACwB3"
+        }
+      ],
+      "duration_ms": 160514,
+      "name": "Cortado",
+      "url": "https://open.spotify.com/track/7CN1TLlARavoQZLUBm42xF"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -1495,22 +1495,6 @@
     {
       "added_at": "2026-12-07 12:00:25",
       "album": {
-        "name": "If I Were an R&B Singer",
-        "url": "https://open.spotify.com/album/5Q7MUqwtF2LsoFCU0ZogH2"
-      },
-      "artists": [
-        {
-          "name": "Marvin Sapp",
-          "url": "https://open.spotify.com/artist/5r0KYGxdIZEHZ6z6XbkVbo"
-        }
-      ],
-      "duration_ms": 199125,
-      "name": "Free Fallin",
-      "url": "https://open.spotify.com/track/0EWgI9kJgjGOlmfFkvbR2c"
-    },
-    {
-      "added_at": "2026-12-07 12:00:25",
-      "album": {
         "name": "Ride or Die",
         "url": "https://open.spotify.com/album/2jcpIxfkydmBZ0tdF8F7St"
       },
@@ -1523,6 +1507,22 @@
       "duration_ms": 172730,
       "name": "Ride or Die",
       "url": "https://open.spotify.com/track/1MDYOI1rPyR0BfrS7E8eMv"
+    },
+    {
+      "added_at": "2026-12-07 12:00:25",
+      "album": {
+        "name": "If I Were an R&B Singer",
+        "url": "https://open.spotify.com/album/5Q7MUqwtF2LsoFCU0ZogH2"
+      },
+      "artists": [
+        {
+          "name": "Marvin Sapp",
+          "url": "https://open.spotify.com/artist/5r0KYGxdIZEHZ6z6XbkVbo"
+        }
+      ],
+      "duration_ms": 199125,
+      "name": "Free Fallin",
+      "url": "https://open.spotify.com/track/0EWgI9kJgjGOlmfFkvbR2c"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -1563,22 +1563,6 @@
       "duration_ms": 186468,
       "name": "Breathe Life",
       "url": "https://open.spotify.com/track/6jYStiz3SkwOHSfBApVxTA"
-    },
-    {
-      "added_at": "2026-12-07 12:00:25",
-      "album": {
-        "name": "Let Me Be There",
-        "url": "https://open.spotify.com/album/6YY0XIec51PuwdYo1Gp5tW"
-      },
-      "artists": [
-        {
-          "name": "Gaither Vocal Band",
-          "url": "https://open.spotify.com/artist/0pjLiK5qb4Zr0PWRNkdd2o"
-        }
-      ],
-      "duration_ms": 185095,
-      "name": "Laughter In The Rain",
-      "url": "https://open.spotify.com/track/4iDZKkjeZQEWFigMdMSZMa"
     },
     {
       "added_at": "2026-12-07 12:00:25",
@@ -1627,6 +1611,22 @@
       "duration_ms": 185062,
       "name": "On This Special Day (Wedding Song)",
       "url": "https://open.spotify.com/track/1mwVdUrh672eGb7rxnxgfm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:25",
+      "album": {
+        "name": "Let Me Be There",
+        "url": "https://open.spotify.com/album/6YY0XIec51PuwdYo1Gp5tW"
+      },
+      "artists": [
+        {
+          "name": "Gaither Vocal Band",
+          "url": "https://open.spotify.com/artist/0pjLiK5qb4Zr0PWRNkdd2o"
+        }
+      ],
+      "duration_ms": 185095,
+      "name": "Laughter In The Rain",
+      "url": "https://open.spotify.com/track/4iDZKkjeZQEWFigMdMSZMa"
     },
     {
       "added_at": "2026-12-07 12:00:25",

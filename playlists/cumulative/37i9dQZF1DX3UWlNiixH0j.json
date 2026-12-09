@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-01-14",
-  "description": "\u65e5\u672c\u306e\u30a4\u30f3\u30c7\u30a3\u30fc\u30fb\u30b5\u30a6\u30f3\u30c9\u3092\u7279\u96c6\u3002The freshest indie sounds from Japan. cover: \u9234\u6728\u5b9f\u8cb4\u5b50\u30ba",
+  "description": "\u65e5\u672c\u306e\u30a4\u30f3\u30c7\u30a3\u30fc\u30fb\u30b5\u30a6\u30f3\u30c9\u3092\u7279\u96c6\u3002The freshest indie sounds from Japan. cover: Yogee New Waves",
   "name": "Indie Japan",
   "tracks": [
     {
@@ -3322,6 +3322,24 @@
       "duration_ms": 130220,
       "name": "Assaji",
       "url": "https://open.spotify.com/track/7tq3hGN4cKQq9BSRJDtaRc"
+    },
+    {
+      "album": {
+        "name": "assam, you",
+        "url": "https://open.spotify.com/album/6O0nh1FOv50YRYuzdgke5K"
+      },
+      "artists": [
+        {
+          "name": "brooks",
+          "url": "https://open.spotify.com/artist/5hWZ3CvDbIPVZd3TnnzEL4"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173208,
+      "name": "assam, you",
+      "url": "https://open.spotify.com/track/4aH5Fcwr7G6sW9jfpVwQgb"
     },
     {
       "album": {
@@ -29550,7 +29568,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 265334,
       "name": "Night Picnic",
       "url": "https://open.spotify.com/track/5n06TFzcmgyTZF7Fo6j3PD"
@@ -39677,6 +39695,24 @@
     },
     {
       "album": {
+        "name": "HALLELUJAH",
+        "url": "https://open.spotify.com/album/4ofwrRqxYGAOwQ6nebzCzd"
+      },
+      "artists": [
+        {
+          "name": "Yogee New Waves",
+          "url": "https://open.spotify.com/artist/7kDTCZA56nH6fCdEY0rBgh"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 411734,
+      "name": "Soul Parade",
+      "url": "https://open.spotify.com/track/6aFSRgKVTbHdBdOVHVKhhj"
+    },
+    {
+      "album": {
         "name": "Soulive feat. \u771f\u884c\u5bfa\u8cb4\u79cb",
         "url": "https://open.spotify.com/album/4OkBPXViP1vBzOVNpdvb7a"
       },
@@ -46178,6 +46214,24 @@
       "duration_ms": 221695,
       "name": "Try it",
       "url": "https://open.spotify.com/track/6uiJDc0yjQ9hBVIpQ0ZZw2"
+    },
+    {
+      "album": {
+        "name": "tryna/\u5730\u4e0b\u9244",
+        "url": "https://open.spotify.com/album/63DMOb8phDVPFhuOrScrwT"
+      },
+      "artists": [
+        {
+          "name": "Laura day romance",
+          "url": "https://open.spotify.com/artist/19RZk1SGPSL1DChYdDQYl1"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264000,
+      "name": "tryna",
+      "url": "https://open.spotify.com/track/2NiM0Zoxu0knDbJOARicU1"
     },
     {
       "album": {
@@ -64665,6 +64719,24 @@
     },
     {
       "album": {
+        "name": "\u51ac\u7389",
+        "url": "https://open.spotify.com/album/3mjIwFazXedQ1CAfnNyMzB"
+      },
+      "artists": [
+        {
+          "name": "Yuta Orisaka",
+          "url": "https://open.spotify.com/artist/27ZpqmpHDgVgmAcBULfzTH"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215082,
+      "name": "\u51ac\u304c\u308c",
+      "url": "https://open.spotify.com/track/67pPUg8YlFftM613bEAVFo"
+    },
+    {
+      "album": {
         "name": "\u51ac\u306e\u306f\u3058\u307e\u308a",
         "url": "https://open.spotify.com/album/1F44S2P7zYc8dElPmjqBd6"
       },
@@ -65562,6 +65634,24 @@
       "duration_ms": 233236,
       "name": "\u541b\u3088\u308a\u3082\u541b\u3089\u3057\u3044",
       "url": "https://open.spotify.com/track/0DwBDvqgXKhtFs7XpS9eEZ"
+    },
+    {
+      "album": {
+        "name": "\u541b\u3092\u77e5\u3063\u3066\u50d5\u3092\u77e5\u308b",
+        "url": "https://open.spotify.com/album/0a2ZJG0WltHDgnXbmBwxYH"
+      },
+      "artists": [
+        {
+          "name": "\u8fbb\u4e95 \u304f\u306c\u3048",
+          "url": "https://open.spotify.com/artist/3TlnzDv4MPoUbyE3X7djbQ"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172439,
+      "name": "\u541b\u3092\u77e5\u3063\u3066\u50d5\u3092\u77e5\u308b",
+      "url": "https://open.spotify.com/track/0EeY7PPf19kyui744TCYYn"
     },
     {
       "album": {
@@ -77806,6 +77896,24 @@
       "duration_ms": 199233,
       "name": "\u99c5\u304b\u3089\u99c5",
       "url": "https://open.spotify.com/track/4BjTZAzYsYVADc0hTGpY9X"
+    },
+    {
+      "album": {
+        "name": "Savanna",
+        "url": "https://open.spotify.com/album/4GUCeqWjy7QLi0H5JmR2MC"
+      },
+      "artists": [
+        {
+          "name": "Bialystocks",
+          "url": "https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263440,
+      "name": "\u9b3c\u30f6\u5cf6",
+      "url": "https://open.spotify.com/track/43EeCJAnw8N3iDOlWdqAa3"
     },
     {
       "album": {

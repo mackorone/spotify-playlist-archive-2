@@ -2,9 +2,9 @@
 
 ### [Women's Voice](https://open.spotify.com/playlist/37i9dQZF1DWTD6tHjIApT3)
 
-> 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: スーパー登山部
+> 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: Sagiri Sól
 
-3,957 songs - 10 day 11 hr 37 min
+3,961 songs - 10 day 11 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [23](https://open.spotify.com/track/0unCI18h8mVNqcSUwZSq7b) | [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn) | [23](https://open.spotify.com/album/7BvtGsDH1BrpBtm8kQbQHY) | 3:33 | 2022-05-29 | 2022-07-29 |
 | [24 hours](https://open.spotify.com/track/425WJPWgyYnwvi4VQTq3lQ) | [植城 微香](https://open.spotify.com/artist/0eI7jwIoQ82C2fZcwRpZUs) | [24 hours](https://open.spotify.com/album/24qNK5cc5lKH8e971Y4eyo) | 3:43 | 2022-06-14 | 2022-07-18 |
 | [24\-5](https://open.spotify.com/track/2ijd8TxIejDlpzdJLGWSxt) | [lili maua](https://open.spotify.com/artist/00tPxYrATmLG5rRDRfhDMM) | [24\-5](https://open.spotify.com/album/0FKOHUhilr4YnG0jgPZ8nF) | 3:11 | 2026-02-11 | 2026-05-20 |
+| [24/7](https://open.spotify.com/track/40fy1jNLpRK5cvrlxM4KV2) | [Leina](https://open.spotify.com/artist/0ufoLkr55gheQNunOgkTae) | [24/7](https://open.spotify.com/album/7vo4GuZzwVuUOUF4CINZOE) | 3:36 | 2026-12-08 |  |
 | [25](https://open.spotify.com/track/5oh8O4EMOBQNldYQyL7irn) | [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn) | [25](https://open.spotify.com/album/7D312ufAVxYDBTOgiKQaBS) | 2:56 | 2024-02-27 | 2024-04-10 |
 | [25コ目の染色体](https://open.spotify.com/track/0oWj7v21R5YMIJCHVCADUp) | [Mone Kamishiraishi](https://open.spotify.com/artist/68TWc4rraWK3C522KFdt0b) | [25コ目の染色体](https://open.spotify.com/album/5zfbtBsNrERjobaqJSokUI) | 5:29 | 2025-11-18 | 2026-02-12 |
 | [27歳 \[CD Ver.\] \(phritz Remix\)](https://open.spotify.com/track/7B8WbWWA9cEvWnZgcrjjUG) | [yonige](https://open.spotify.com/artist/6uovEmc6Z1C1aUvvdKACXQ), [phritz](https://open.spotify.com/artist/4pVTHC0fGP57HJ7Wy6cbtt) | [Panikhida \[2015\-2022 Best Song Remixes\]](https://open.spotify.com/album/0C5dNmi2SZVHkevtFF1FXc) | 3:05 | 2023-02-21 | 2023-03-01 |
@@ -792,6 +793,7 @@
 | [heart notes](https://open.spotify.com/track/5hn89LKkZfekgMUA1NPzq0) | [鈴木愛理](https://open.spotify.com/artist/5YnNfqofR6jjU2DDoGfh2h) | [heart notes](https://open.spotify.com/album/1YRSs91sqZnHtRAqongeBJ) | 4:17 | 2023-01-05 | 2023-05-10 |
 | [Heartbeat](https://open.spotify.com/track/6mjEL3AtLHCbvKY42ZPTXR) | [Cat Fighter](https://open.spotify.com/artist/32lLcRGM7UkTWQ3MiCDPcm), [Haruka Kumoi](https://open.spotify.com/artist/3BrU3y9359bcNAzdwVJxN1) | [Heartbeat](https://open.spotify.com/album/5UholXApeuQUaFokbvCKth) | 2:54 | 2023-09-12 | 2023-09-20 |
 | [HEARTBEAT](https://open.spotify.com/track/3mFkhCwVJojj6474I69QoK) | [RiE MORRiS](https://open.spotify.com/artist/6MjrwCzODvPrFK6grutJB0) | [HEARTBEAT](https://open.spotify.com/album/4yz5z5OZ0gProIla3900IH) | 1:58 | 2025-10-08 | 2025-10-15 |
+| [heartbeat](https://open.spotify.com/track/7DVoVPAAnUB5Z9GDyWUlGt) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb) | [heartbeat](https://open.spotify.com/album/17QxduMMw47aqJgWTqnhTf) | 3:38 | 2026-12-08 |  |
 | [Hearth](https://open.spotify.com/track/4g1AhmH1DOkwH4VXzGqBWz) | [Sam is Ohm](https://open.spotify.com/artist/3OFWImEAUL4Mqc0yH2A0Rg), [YonYon](https://open.spotify.com/artist/31cQ1UZ89lT9gFf6bvADZl), [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb) | [Hearth](https://open.spotify.com/album/6cfjtQW2AhPur9ZZAVuTJx) | 3:26 | 2023-05-09 | 2023-05-17 |
 | [Hearts Glow](https://open.spotify.com/track/0Wp9lawwW8ezR1sQhABCSg) | [Hana Hope](https://open.spotify.com/artist/0HRps5F3fAsPL6QmFCdK7a) | [Hearts Glow](https://open.spotify.com/album/6o6MRc2BqslSwFVu3kdewI) | 3:54 | 2026-07-21 |  |
 | [Heat](https://open.spotify.com/track/5AKAwdpUvm2qygr4v4h45v) | [Yuga](https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT) | [Heat](https://open.spotify.com/album/7zrwuPCM6KQaRSySjjOmz7) | 2:09 | 2026-09-22 | 2026-09-30 |
@@ -1360,7 +1362,7 @@
 | [New Walk](https://open.spotify.com/track/4QQZw019EXzf6ZDi4ytD5Z) | [紫 今](https://open.spotify.com/artist/0iWST9kIo1KHBRQ5mYAqmY) | [New Walk](https://open.spotify.com/album/1NlVIqlpnza7IfBNMNMUmC) | 4:00 | 2026-04-07 | 2026-10-11 |
 | [New World feat.ELAIZA](https://open.spotify.com/track/2SH3irAb48lnPA4zzxtTwX) | [Jazztronik](https://open.spotify.com/artist/3TMLgJUsDIxI4CShGh8vYM), [ELAIZA](https://open.spotify.com/artist/45dMXQSIdhCQd5RUqDSpka) | [New World feat.ELAIZA](https://open.spotify.com/album/3bUMoQ0Cceo8MJp04N76wU) | 3:48 | 2024-09-10 | 2024-10-09 |
 | [next to you](https://open.spotify.com/track/6WbvNRYhuoPUhirkOfFs01) | [Taisei Iwasaki](https://open.spotify.com/artist/2eutad3VCXdembmIgWdwjH), [Yuga](https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT) | [映画「ファーストキス 1ST KISS」オリジナル・サウンドトラック](https://open.spotify.com/album/42V77gbzgpOgJtV4PCtpSj) | 3:54 | 2025-02-11 | 2025-02-19 |
-| [next to your love](https://open.spotify.com/track/54sJZZKIRSm2W16Rtz8ClK) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb) | [next to your love](https://open.spotify.com/album/30Js1gDDvy8YvoRDto8Gp4) | 3:56 | 2026-08-04 |  |
+| [next to your love](https://open.spotify.com/track/54sJZZKIRSm2W16Rtz8ClK) | [Sagiri Sól](https://open.spotify.com/artist/7lMbNnC8YEcy8zZDekmhcb) | [next to your love](https://open.spotify.com/album/30Js1gDDvy8YvoRDto8Gp4) | 3:56 | 2026-08-04 | 2026-12-09 |
 | [NIA](https://open.spotify.com/track/20JUEfUxSqB7GIhfF1Qo5P) | [中村佳穂](https://open.spotify.com/artist/0illCOhPkFBykngmCWos6u) | [NIA](https://open.spotify.com/album/25MbiBXGBg5L7TyWJINPU7) | 3:09 | 2022-06-02 | 2022-07-21 |
 | [Nickname](https://open.spotify.com/track/423CyM8I38Xwyr3n44gmgO) | [Yoko Oginome](https://open.spotify.com/artist/6yqXW1ZKNeDm04DguLHoJk) | [Bug in a Dress](https://open.spotify.com/album/3305SxCvy6Ow9vYuM8ExiO) | 2:59 | 2025-09-09 | 2025-09-17 |
 | [Night](https://open.spotify.com/track/6upadXT0y0NZQhk6D0h82Z) | [Sala](https://open.spotify.com/artist/6PCEjMwZEdp6lUJv7z2prW) | [Fragments](https://open.spotify.com/album/3iB9DIav4bcjTOlAmHihSY) | 4:08 | 2022-06-02 | 2022-06-17 |
@@ -1591,7 +1593,7 @@
 | [READY](https://open.spotify.com/track/5oXVRN6QDQCXRnKeR1NAXm) | [MONONKVL](https://open.spotify.com/artist/74wEL751mFGO8riAZadLmM) | [READY](https://open.spotify.com/album/00uQzIjKyIV5GEzBXIb5Os) | 3:47 | 2022-10-06 | 2022-10-19 |
 | [Ready To Say Goodbye \- feat\. Misi Ke](https://open.spotify.com/track/7kx2HMEHrRyi3nhlhnDGot) | [Fake Creators](https://open.spotify.com/artist/61QSgy6VGii6CLMcAGJ685), [LITE](https://open.spotify.com/artist/0TF6B1cp2QZXLE0NjhTMT9), [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj), [Misi Ke](https://open.spotify.com/artist/4rH8xGMB4dEATlRJVzPCvl) | [Ready To Say Goodbye \(feat\. Misi Ke\)](https://open.spotify.com/album/2wSTNJxMq78DSnNemgrk2D) | 3:23 | 2023-04-04 | 2023-04-12 |
 | [Ready Yeah feat\. テークエム](https://open.spotify.com/track/200a9bXTSXdmGsuTVFo3lC) | [CHAMELEON LIME WHOOPIEPIE](https://open.spotify.com/artist/1uP5mPkWII7Tcxp7xtqPmj), [TAKE\-M](https://open.spotify.com/artist/2MyIIGdQqHZBcKt9PoG0QL) | [Whoop It Up](https://open.spotify.com/album/6KPOtMaqhWwI6nSKxeNghZ) | 3:46 | 2025-04-29 | 2025-05-07 |
-| [ReaL](https://open.spotify.com/track/5hvQhc2B5q5OH58Ps2TmWu) | [Soala](https://open.spotify.com/artist/5MBWJMHvKch5TJxUPNOVer) | [ReaL](https://open.spotify.com/album/2PaRNud0EEyGuM6lxGFExI) | 4:37 | 2026-12-01 |  |
+| [ReaL](https://open.spotify.com/track/5hvQhc2B5q5OH58Ps2TmWu) | [Soala](https://open.spotify.com/artist/5MBWJMHvKch5TJxUPNOVer) | [ReaL](https://open.spotify.com/album/2PaRNud0EEyGuM6lxGFExI) | 4:37 | 2026-12-01 | 2026-12-09 |
 | [Real](https://open.spotify.com/track/12PjcI8oFB5aWb2Hi31HlR) | [まおた](https://open.spotify.com/artist/6IhcIUsBfU3iBMB87ShNTT) | [Real](https://open.spotify.com/album/0NQoJ7vkPzXFJMR2m9KwfL) | 3:37 | 2025-03-25 | 2025-04-02 |
 | [Reality](https://open.spotify.com/track/6NmXOBqYN96jb8qGubot2Z) | [Living Rita](https://open.spotify.com/artist/0ekt0GY3EGCsVugNHfBkHJ) | [Reality](https://open.spotify.com/album/4eEfNctnzXQ0lqKNgjnrw0) | 3:45 | 2022-07-14 | 2022-07-20 |
 | [Reaper](https://open.spotify.com/track/2KKa0QOBvPUlLxYh2xSTBZ) | [SennaRin](https://open.spotify.com/artist/05Thl0cxDfoKilfQ5Hwo7D) | [Reaper](https://open.spotify.com/album/6xRgl7P9n5KmNgNV70YaE8) | 3:08 | 2024-03-26 | 2024-05-07 |
@@ -2050,6 +2052,7 @@
 | [TRUMAN](https://open.spotify.com/track/22ddh4soKM3Soz0SMHzlAP) | [礼賛](https://open.spotify.com/artist/6s47v81SP75AAu01joweqx) | [WHOOPEE](https://open.spotify.com/album/1tINlOaFYbmxyk5PhNEUJK) | 3:36 | 2023-01-17 | 2023-08-27 |
 | [TRUST](https://open.spotify.com/track/3IPxps6qDc25aESaZWdPgi) | [Ko Shibasaki](https://open.spotify.com/artist/5YixSA79eNkVmTq8xzRYF7) | [TRUST](https://open.spotify.com/album/1VPZqE5eV1MkGTO7OyayV5) | 4:27 | 2022-12-06 | 2022-12-14 |
 | [Truth in the dark](https://open.spotify.com/track/10sGZWOddZT9TSYM2iz8pq) | [LANA](https://open.spotify.com/artist/4dEHIhldHT2U8CMQ6nNgDT) | [Truth in the dark](https://open.spotify.com/album/4cVVeSZj5DgYvOQiyh34vB) | 3:00 | 2026-08-04 |  |
+| [tryna](https://open.spotify.com/track/2NiM0Zoxu0knDbJOARicU1) | [Laura day romance](https://open.spotify.com/artist/19RZk1SGPSL1DChYdDQYl1) | [tryna/地下鉄](https://open.spotify.com/album/63DMOb8phDVPFhuOrScrwT) | 4:24 | 2026-12-08 |  |
 | [TSUBASA](https://open.spotify.com/track/27Taz9Ae2IUhdvJbkiXnn5) | [Awich](https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5), [Yomi Jah](https://open.spotify.com/artist/2vdDL7Bk14vZT3Gj4DjF6q) | [TSUBASA](https://open.spotify.com/album/6ZRFx0mD4Juzy5QP3Y4o2m) | 3:47 | 2022-05-29 | 2022-11-30 |
 | [TSUBOMI](https://open.spotify.com/track/7JR3SqGY60pqGuJ8ZDzaq5) | [野田愛実](https://open.spotify.com/artist/3B94FuZdngvnr2LrwDxLk7) | [TSUBOMI](https://open.spotify.com/album/1BdWcAZQB0lgW7basZo2Nj) | 3:14 | 2025-03-11 | 2025-03-19 |
 | [Tsuki](https://open.spotify.com/track/5c9mreaoJFf5j3ghpa3dvd) | [MINMI](https://open.spotify.com/artist/151w10AZKmL4a6iPwgxap3), [Mago Nagasaka](https://open.spotify.com/artist/0vpFRHgys26SXgt9NcnZ35) | [Tsuki](https://open.spotify.com/album/0FSUuoGBSVwmq4LYdRsBAM) | 5:51 | 2024-05-28 | 2024-06-05 |
@@ -2464,6 +2467,7 @@
 | [そんなもんね](https://open.spotify.com/track/6K5LFmB0SQr9iT7KBLT5CS) | [asmi](https://open.spotify.com/artist/3UY1KK0iXeC0mpaK0ltFza) | [そんなもんね](https://open.spotify.com/album/7a0MAA6mDpbhkZxhp0QDwm) | 3:00 | 2025-04-15 | 2025-10-01 |
 | [ただ いま](https://open.spotify.com/track/2fpTYjPcYWxelCaiOITCAb) | [HIROBA](https://open.spotify.com/artist/2U0L6kjA28sfPtOpKtuH3Q), [Ai Hashimoto](https://open.spotify.com/artist/2DZVuKlWpZ0dHBLqqCP2gl) | [ただ いま](https://open.spotify.com/album/0R9hccMLPlfMHkESg8HmSB) | 6:29 | 2023-02-14 | 2023-02-16 |
 | [ただ いま](https://open.spotify.com/track/2vfYo7BN2GvsJh83NpprIx) | [HIROBA](https://open.spotify.com/artist/2U0L6kjA28sfPtOpKtuH3Q), [Ai Hashimoto](https://open.spotify.com/artist/2DZVuKlWpZ0dHBLqqCP2gl) | [HIROBA](https://open.spotify.com/album/5s0belplxdkwtyTQkBoR4t) | 6:29 | 2023-02-14 | 2023-02-22 |
+| [ただいまそかり](https://open.spotify.com/track/1CtZI8hbKdouZBYz2R0OUC) | [にしな](https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70) | [ただいまそかり](https://open.spotify.com/album/7H7mwQRxcKhpO5SqsiovNF) | 4:58 | 2026-12-08 |  |
 | [ただララバイ](https://open.spotify.com/track/2Y5AV1RaxjdpA3hK8XQnMf) | [Yuko Ando](https://open.spotify.com/artist/12dhEcVUnJVnIQLt91VdA3) | [脳内魔法](https://open.spotify.com/album/1wedojCzVS3Z9q6OT3vHO2) | 5:17 | 2023-10-10 | 2023-10-18 |
 | [ただ美しい呪い](https://open.spotify.com/track/1U6rQ5PUF7XMtttxXEFIeq) | [Nakamura Hak](https://open.spotify.com/artist/3dyQzEg20lVCIo245spjoT) | [ただ美しい呪い](https://open.spotify.com/album/1tGGXTiU9sBCuOSy2Fuvi4) | 4:37 | 2026-05-05 | 2026-09-30 |
 | [たぶん、きっと、ぜったい](https://open.spotify.com/track/1T241oWXMrqwaa7vVn1VZk) | [竹内アンナ](https://open.spotify.com/artist/7JbJSRUH6Wu2RtDfn8rbzw) | [たぶん、きっと、ぜったい](https://open.spotify.com/album/3CwENF30PIMJt42GnY9sY7) | 3:20 | 2023-08-22 | 2023-08-30 |
@@ -3935,7 +3939,7 @@
 | [風になる](https://open.spotify.com/track/612Ohtq2pdCo4VC57pDqh0) | [salasa](https://open.spotify.com/artist/5WcurhZ9M2BpSQWhUC4oPc) | [Live Bluesy](https://open.spotify.com/album/0lyhY506F1qbNSmkU1GfoP) | 3:13 | 2026-08-04 | 2026-10-12 |
 | [風になれ](https://open.spotify.com/track/0UhsOaWMD73pfGS4BrcUad) | [Toko Miura](https://open.spotify.com/artist/5nyjJRg5OdmKDdG2s9qljE) | [風になれ](https://open.spotify.com/album/3bYOLJiz5t2ZbzOn7HfW42) | 3:18 | 2022-11-01 | 2022-12-07 |
 | [風になれ](https://open.spotify.com/track/6X4v5ATZMXOiGhqXnpck8v) | [YUKI](https://open.spotify.com/artist/380DW51qbu5pSP8crFRIII) | [SLITS](https://open.spotify.com/album/2IPl9sPYjnqOXUsU9QmBvF) | 4:27 | 2024-06-11 | 2024-07-05 |
-| [風に乗る](https://open.spotify.com/track/6cnTc9TUiWPnORVWCRdwXD) | [Ryokuoushoku Shakai](https://open.spotify.com/artist/4SJ7qRgJYNXB9Yttzs4aSa) | [風に乗る](https://open.spotify.com/album/3SAOqFr1FNxtHm3yNoKWKt) | 3:36 | 2026-03-10 |  |
+| [風に乗る](https://open.spotify.com/track/6cnTc9TUiWPnORVWCRdwXD) | [Ryokuoushoku Shakai](https://open.spotify.com/artist/4SJ7qRgJYNXB9Yttzs4aSa) | [風に乗る](https://open.spotify.com/album/3SAOqFr1FNxtHm3yNoKWKt) | 3:36 | 2026-03-10 | 2026-12-09 |
 | [風のゆくえ](https://open.spotify.com/track/2JPT05xVbGuIkAc0LNRo3s) | [Ado](https://open.spotify.com/artist/6mEQK9m2krja6X1cfsAjfl) | [ウタの歌 ONE PIECE FILM RED](https://open.spotify.com/album/5WStsinR0ZOQRoCI6rQPZA) | 4:32 | 2022-08-09 | 2024-12-05 |
 | [風のように](https://open.spotify.com/track/4R6iLmupfyrt4PrvaxMifX) | [武田理沙](https://open.spotify.com/artist/6bxmnPmX3y00HkdYaJA697) | [風のように](https://open.spotify.com/album/4v1rmFqeN2zX6MEB2oJD5F) | 6:23 | 2024-05-21 | 2024-05-29 |
 | [風の冒険者](https://open.spotify.com/track/4BKekZIsF5bCKOpigeGBSJ) | [Sakurako Ohara](https://open.spotify.com/artist/5TS11vZTUaDP4maTjFCcBU) | [Traveling](https://open.spotify.com/album/1EcKcRfmYQNr06Wq19fi4D) | 3:58 | 2025-06-11 | 2025-06-18 |

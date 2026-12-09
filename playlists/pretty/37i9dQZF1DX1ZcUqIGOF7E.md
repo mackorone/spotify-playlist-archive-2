@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ZcUqIGOF7E.md) - [plain]
 
 > Doug Van Dyke \(Doug Stanhope\) reminds us that ballads are the only fix to life’s ups and downs on Emotion 98.3\. Pack your tissues and your microphone.
 
-[Spotify](https://open.spotify.com/user/spotify) - 31,992 likes - 35 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,834 likes - 35 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

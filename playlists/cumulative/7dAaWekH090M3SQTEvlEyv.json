@@ -1430,7 +1430,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 153000,
       "name": "\u30a2\u30d5\u30bf\u30fc\u30fb\u30d5\u30ec\u30fc\u30d0\u30fc (feat. GUMI)",
       "url": "https://open.spotify.com/track/2UQAUG16tHgM07goveHQPD"
@@ -2302,7 +2302,7 @@
       ],
       "date_added": "2025-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 142588,
       "name": "\u30c6\u30c8\u30ea\u30b9",
       "url": "https://open.spotify.com/track/6LIpqsMbsfc8I7F0dsFXsv"
@@ -2392,7 +2392,7 @@
       ],
       "date_added": "2026-03-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-09-30",
+      "date_removed": null,
       "duration_ms": 201265,
       "name": "\u30c7\u30ed\u30b9\u30b5\u30f3\u30c8\u30b9",
       "url": "https://open.spotify.com/track/5W6i71A1a4cZL9bQ6CN4qv"
@@ -3245,6 +3245,24 @@
     },
     {
       "album": {
+        "name": "\u30e1\u30ab\u30cb\u30ab\u30eb\u30c0\u30f3\u30b9",
+        "url": "https://open.spotify.com/album/6F2g2RnU1dm4WBz41hcaPm"
+      },
+      "artists": [
+        {
+          "name": "Chinozo",
+          "url": "https://open.spotify.com/artist/205dGSmCjnFA0Mjptshdsx"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161250,
+      "name": "\u30e1\u30ab\u30cb\u30ab\u30eb\u30c0\u30f3\u30b9",
+      "url": "https://open.spotify.com/track/5pvsr7TJ3QmdimcfbdaAH5"
+    },
+    {
+      "album": {
         "name": "\u30e1\u30ba\u30de\u30e9\u30a4\u30b6\u30fc",
         "url": "https://open.spotify.com/album/3DkZ625ZGRV80f5aFnlPCL"
       },
@@ -3526,7 +3544,7 @@
       ],
       "date_added": "2026-06-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 159000,
       "name": "\u30e9\u30d3\u30c3\u30c8\u30db\u30fc\u30eb (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/6CIQOFf01zQ9qJaqhD6rlH"
@@ -3692,7 +3710,7 @@
       ],
       "date_added": "2026-05-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-30",
+      "date_removed": null,
       "duration_ms": 194000,
       "name": "\u30ed\u30fc\u30ea\u30f3\u30ac\u30fc\u30eb",
       "url": "https://open.spotify.com/track/3CNptmi6HPZj6lgglUafW7"
@@ -3998,7 +4016,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 252467,
       "name": "\u5343\u672c\u685c (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/38mUTswfszVFQ952r89AP8"
@@ -4265,6 +4283,28 @@
     },
     {
       "album": {
+        "name": "\u63a2o-o\u5075",
+        "url": "https://open.spotify.com/album/0BVm1AF1YWUexRrMIDqBrT"
+      },
+      "artists": [
+        {
+          "name": "\u3042\u3070\u3089\u3084",
+          "url": "https://open.spotify.com/artist/62BcD1onjN2mkljVC74jeJ"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218482,
+      "name": "\u63a2o-o\u5075 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/6YsYVXyUJkadTlf9yhvPt2"
+    },
+    {
+      "album": {
         "name": "\u653e\u8ab2\u5f8c\u81ea\u5815\u843d\u5036\u697d\u90e8",
         "url": "https://open.spotify.com/album/7hQwId7VhQ1Cztj9TaYCBF"
       },
@@ -4310,6 +4350,24 @@
       "duration_ms": 181304,
       "name": "\u6563\u6b69\u306e\u90aa\u9b54",
       "url": "https://open.spotify.com/track/03LKxyUbFKaVSfxCbDI0Qf"
+    },
+    {
+      "album": {
+        "name": "\u7b2c\u4e94\u5217",
+        "url": "https://open.spotify.com/album/6W12eQ6qGvmUjZjytGBXAF"
+      },
+      "artists": [
+        {
+          "name": "Sohbana",
+          "url": "https://open.spotify.com/artist/1wdjWyhvXFyP3gBWVGZiS5"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199700,
+      "name": "\u660e\u65e5\u3082\u4eca\u65e5\u306e\u98a8",
+      "url": "https://open.spotify.com/track/1Pb4iwZXqOQG4o5CB6bqj5"
     },
     {
       "album": {
@@ -4418,7 +4476,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 204800,
       "name": "\u6708\u9762\u7ba1\u5236\u5854\u30e9\u30b8\u30aa",
       "url": "https://open.spotify.com/track/0C5N0ExL0rlfXiCFO7yZis"
@@ -4680,7 +4738,7 @@
       ],
       "date_added": "2025-11-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 203760,
       "name": "\u795e\u3063\u307d\u3044\u306a",
       "url": "https://open.spotify.com/track/5ALRT96oaGuX7VHySBLbQu"

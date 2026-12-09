@@ -1121,6 +1121,32 @@
     },
     {
       "album": {
+        "name": "Takkari Donga",
+        "url": "https://open.spotify.com/album/4BPJ7RadJr884yZ0pIkbVC"
+      },
+      "artists": [
+        {
+          "name": "Mani Sharma",
+          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
+        },
+        {
+          "name": "S.P. Charan",
+          "url": "https://open.spotify.com/artist/1BIAyVQxDuYrMqZ8H1Faja"
+        },
+        {
+          "name": "Usha Munukutla",
+          "url": "https://open.spotify.com/artist/3ZuUs3HhXssOQ3mt9WpBfw"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255516,
+      "name": "Bagundammo",
+      "url": "https://open.spotify.com/track/49lbcamJ73zDDGONNcEZgS"
+    },
+    {
+      "album": {
         "name": "Atithi Devobhava (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/4IfrN0wja84AWvgT68KCtX"
       },
@@ -1998,7 +2024,7 @@
       ],
       "date_added": "2025-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 273072,
       "name": "Chikiri Chikiri (From \"Peddi\") [TELUGU]",
       "url": "https://open.spotify.com/track/41GTIflnHCWqHgYq7israx"
@@ -2054,7 +2080,7 @@
       ],
       "date_added": "2025-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 174146,
       "name": "Chinni Gundelo (From \"Andhra King Taluka\")",
       "url": "https://open.spotify.com/track/2W7nhORqSy1QD4fETZmZmb"
@@ -8164,7 +8190,7 @@
       ],
       "date_added": "2026-03-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-04-29",
+      "date_removed": null,
       "duration_ms": 193179,
       "name": "Pareshanura",
       "url": "https://open.spotify.com/track/7e12zIsEJu1gqebs2HEFvL"
@@ -8208,6 +8234,32 @@
       "duration_ms": 327287,
       "name": "Peddi Reddy",
       "url": "https://open.spotify.com/track/3MAiS0Uu8FU2w9nEB3PxgG"
+    },
+    {
+      "album": {
+        "name": "Pichhi Premalo (From \"Alias Rukmini\")",
+        "url": "https://open.spotify.com/album/5I8Un81IGZfFlCLBmbO3OI"
+      },
+      "artists": [
+        {
+          "name": "Vijai Bulganin",
+          "url": "https://open.spotify.com/artist/6umn0ODoYa5UsGpswA99gx"
+        },
+        {
+          "name": "Karthik",
+          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
+        },
+        {
+          "name": "Krishna Kanth",
+          "url": "https://open.spotify.com/artist/2yvOLf1gt6m9qPgzzqpxQx"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226517,
+      "name": "Pichhi Premalo (From \"Alias Rukmini\")",
+      "url": "https://open.spotify.com/track/73AkUdGok62HheWsuood0t"
     },
     {
       "album": {
@@ -9588,7 +9640,7 @@
       ],
       "date_added": "2026-01-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 263075,
       "name": "Sahana Sahana (From \"The Rajasaab\") [TELUGU]",
       "url": "https://open.spotify.com/track/5xOEnyX9CddnBbUNLmbW7X"

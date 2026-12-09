@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Viejitas pero bonitas! Qu\u00e9 suene el acorde\u00f3n y el bajo sexto. Los Cachorros de Juan Villarreal en portada.",
-  "num_followers": 1067870,
+  "num_followers": 1067998,
   "original_name": "Cl\u00e1sicas Norte\u00f1as",
   "owner": {
     "name": "Spotify",
@@ -319,22 +319,6 @@
     {
       "added_at": "2026-03-10 01:04:29",
       "album": {
-        "name": "Todo tuyo",
-        "url": "https://open.spotify.com/album/6EGXXDM0tEb4mTuC4ofMei"
-      },
-      "artists": [
-        {
-          "name": "Pesado",
-          "url": "https://open.spotify.com/artist/4BwiodzEp9Hwes5HeFjMVK"
-        }
-      ],
-      "duration_ms": 235906,
-      "name": "Loco",
-      "url": "https://open.spotify.com/track/0uCuoqJ3uvSTU8I3Vtvnfu"
-    },
-    {
-      "added_at": "2026-03-10 01:04:29",
-      "album": {
         "name": "Tucanes De Oro ... Secuestro De Amor",
         "url": "https://open.spotify.com/album/5XulhFmZovJ84JlWPRVqtZ"
       },
@@ -347,6 +331,22 @@
       "duration_ms": 196866,
       "name": "Secuestro De Amor",
       "url": "https://open.spotify.com/track/6HXuOmqULXyiMeghRjiLsv"
+    },
+    {
+      "added_at": "2026-03-10 01:04:29",
+      "album": {
+        "name": "Todo tuyo",
+        "url": "https://open.spotify.com/album/6EGXXDM0tEb4mTuC4ofMei"
+      },
+      "artists": [
+        {
+          "name": "Pesado",
+          "url": "https://open.spotify.com/artist/4BwiodzEp9Hwes5HeFjMVK"
+        }
+      ],
+      "duration_ms": 235906,
+      "name": "Loco",
+      "url": "https://open.spotify.com/track/0uCuoqJ3uvSTU8I3Vtvnfu"
     },
     {
       "added_at": "2026-03-10 01:04:29",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-03-10 01:04:29",
       "album": {
-        "name": "De Coraz\u00f3n Norte\u00f1o",
-        "url": "https://open.spotify.com/album/2LrllvMkfrhnWqJHXrPsOb"
-      },
-      "artists": [
-        {
-          "name": "Los Rieleros Del Norte",
-          "url": "https://open.spotify.com/artist/59xlizZFIFUvLC0I8iV2Jv"
-        }
-      ],
-      "duration_ms": 203853,
-      "name": "Te Quiero Mucho",
-      "url": "https://open.spotify.com/track/5G5TAfojJWd6sMmHchXdQu"
-    },
-    {
-      "added_at": "2026-03-10 01:04:29",
-      "album": {
         "name": "Eres Todo Todo",
         "url": "https://open.spotify.com/album/6ecfbZHxwKxhOMvFVDxosI"
       },
@@ -943,18 +927,18 @@
     {
       "added_at": "2026-03-10 01:04:29",
       "album": {
-        "name": "Hasta El Final",
-        "url": "https://open.spotify.com/album/3uJX93KsrS6PxobrPQfPc9"
+        "name": "De Coraz\u00f3n Norte\u00f1o",
+        "url": "https://open.spotify.com/album/2LrllvMkfrhnWqJHXrPsOb"
       },
       "artists": [
         {
-          "name": "Los Invasores De Nuevo Le\u00f3n",
-          "url": "https://open.spotify.com/artist/5CGtBYmVPeLhI1kM2Fn9Gv"
+          "name": "Los Rieleros Del Norte",
+          "url": "https://open.spotify.com/artist/59xlizZFIFUvLC0I8iV2Jv"
         }
       ],
-      "duration_ms": 177626,
-      "name": "Moneda Sin Valor",
-      "url": "https://open.spotify.com/track/0s6eS6S8Dsr7VFdYUYo5Lu"
+      "duration_ms": 203853,
+      "name": "Te Quiero Mucho",
+      "url": "https://open.spotify.com/track/5G5TAfojJWd6sMmHchXdQu"
     },
     {
       "added_at": "2026-03-10 01:04:29",
@@ -971,6 +955,22 @@
       "duration_ms": 203053,
       "name": "Dile",
       "url": "https://open.spotify.com/track/3eJTiuNFcvCko20MHxmqaU"
+    },
+    {
+      "added_at": "2026-03-10 01:04:29",
+      "album": {
+        "name": "Hasta El Final",
+        "url": "https://open.spotify.com/album/3uJX93KsrS6PxobrPQfPc9"
+      },
+      "artists": [
+        {
+          "name": "Los Invasores De Nuevo Le\u00f3n",
+          "url": "https://open.spotify.com/artist/5CGtBYmVPeLhI1kM2Fn9Gv"
+        }
+      ],
+      "duration_ms": 177626,
+      "name": "Moneda Sin Valor",
+      "url": "https://open.spotify.com/track/0s6eS6S8Dsr7VFdYUYo5Lu"
     },
     {
       "added_at": "2026-03-10 01:04:29",
@@ -1823,22 +1823,6 @@
     {
       "added_at": "2026-03-10 01:04:29",
       "album": {
-        "name": "Edicion Limitada",
-        "url": "https://open.spotify.com/album/4w9DfRbo3Tuhmqv1g8tSGu"
-      },
-      "artists": [
-        {
-          "name": "Voces Del Rancho",
-          "url": "https://open.spotify.com/artist/1fGlKY2s0o51QUA9gScpWR"
-        }
-      ],
-      "duration_ms": 160386,
-      "name": "Corrido De Los Perez",
-      "url": "https://open.spotify.com/track/7HzWDC8q6QXiLSUMkafMRw"
-    },
-    {
-      "added_at": "2026-03-10 01:04:29",
-      "album": {
         "name": "20 S\u00faper \u00c9xitos, Volumen 1",
         "url": "https://open.spotify.com/album/6Q4i6Sj2iURRD8jiU7n5Ge"
       },
@@ -1851,6 +1835,22 @@
       "duration_ms": 139626,
       "name": "Miel Amarga",
       "url": "https://open.spotify.com/track/5yRE5GSEa7cg1ApudYMXiS"
+    },
+    {
+      "added_at": "2026-03-10 01:04:29",
+      "album": {
+        "name": "Edicion Limitada",
+        "url": "https://open.spotify.com/album/4w9DfRbo3Tuhmqv1g8tSGu"
+      },
+      "artists": [
+        {
+          "name": "Voces Del Rancho",
+          "url": "https://open.spotify.com/artist/1fGlKY2s0o51QUA9gScpWR"
+        }
+      ],
+      "duration_ms": 160386,
+      "name": "Corrido De Los Perez",
+      "url": "https://open.spotify.com/track/7HzWDC8q6QXiLSUMkafMRw"
     },
     {
       "added_at": "2026-03-10 01:04:29",
@@ -3703,8 +3703,8 @@
     {
       "added_at": "2026-03-10 01:04:29",
       "album": {
-        "name": "Pesado: Clasicas para la Bohemia",
-        "url": "https://open.spotify.com/album/3KszSxOjja4JfSv32Xhqwa"
+        "name": "Pesadisimo",
+        "url": "https://open.spotify.com/album/4p1ulvOtbumGFC3UpundHc"
       },
       "artists": [
         {
@@ -3712,9 +3712,9 @@
           "url": "https://open.spotify.com/artist/4BwiodzEp9Hwes5HeFjMVK"
         }
       ],
-      "duration_ms": 193253,
-      "name": "Y",
-      "url": "https://open.spotify.com/track/7xBNHVbYVfi3CqNHDOYWbm"
+      "duration_ms": 171826,
+      "name": "Te lo pido por favor",
+      "url": "https://open.spotify.com/track/34HW1OyllcZeaxCD2MvifV"
     },
     {
       "added_at": "2026-03-10 01:04:29",
@@ -3783,8 +3783,8 @@
     {
       "added_at": "2026-03-10 01:04:29",
       "album": {
-        "name": "Pesadisimo",
-        "url": "https://open.spotify.com/album/4p1ulvOtbumGFC3UpundHc"
+        "name": "Pesado: Clasicas para la Bohemia",
+        "url": "https://open.spotify.com/album/3KszSxOjja4JfSv32Xhqwa"
       },
       "artists": [
         {
@@ -3792,9 +3792,9 @@
           "url": "https://open.spotify.com/artist/4BwiodzEp9Hwes5HeFjMVK"
         }
       ],
-      "duration_ms": 171826,
-      "name": "Te lo pido por favor",
-      "url": "https://open.spotify.com/track/34HW1OyllcZeaxCD2MvifV"
+      "duration_ms": 193253,
+      "name": "Y",
+      "url": "https://open.spotify.com/track/7xBNHVbYVfi3CqNHDOYWbm"
     },
     {
       "added_at": "2026-03-10 01:04:29",

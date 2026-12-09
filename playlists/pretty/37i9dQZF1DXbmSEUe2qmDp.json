@@ -1,6 +1,6 @@
 {
   "description": "Conhe\u00e7a as novas vozes da m\u00fasica sertaneja! Foto: Heitor & Henrique, Israel & Rodolffo",
-  "num_followers": 482837,
+  "num_followers": 482843,
   "original_name": "Gera\u00e7\u00e3o Sertaneja",
   "owner": {
     "name": "Spotify",
@@ -551,26 +551,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Perdid\u00e3o",
-        "url": "https://open.spotify.com/album/4iHT5kTIal0HSj7D00u1nR"
-      },
-      "artists": [
-        {
-          "name": "Guilherme e Alessandro",
-          "url": "https://open.spotify.com/artist/6WiDwiopZPo2Fb5QgZiIC2"
-        },
-        {
-          "name": "Jo\u00e3o Gustavo e Murilo",
-          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
-        }
-      ],
-      "duration_ms": 150396,
-      "name": "Perdid\u00e3o",
-      "url": "https://open.spotify.com/track/5SPXRFQaHlegG0Cqlitxax"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Tatuagem (Ao Vivo em S\u00e3o Paulo)",
         "url": "https://open.spotify.com/album/2lARVUV40jZnnWXWp4I2Fv"
       },
@@ -587,6 +567,26 @@
       "duration_ms": 255875,
       "name": "Tatuagem (Ao Vivo em S\u00e3o Paulo)",
       "url": "https://open.spotify.com/track/4uZRf8dVBGZRGPfN0VRyxI"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Perdid\u00e3o",
+        "url": "https://open.spotify.com/album/4iHT5kTIal0HSj7D00u1nR"
+      },
+      "artists": [
+        {
+          "name": "Guilherme e Alessandro",
+          "url": "https://open.spotify.com/artist/6WiDwiopZPo2Fb5QgZiIC2"
+        },
+        {
+          "name": "Jo\u00e3o Gustavo e Murilo",
+          "url": "https://open.spotify.com/artist/6xerOqBLmelL3xZNZkVbGl"
+        }
+      ],
+      "duration_ms": 150396,
+      "name": "Perdid\u00e3o",
+      "url": "https://open.spotify.com/track/5SPXRFQaHlegG0Cqlitxax"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -631,6 +631,26 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
+        "name": "Lugar Que Interessa",
+        "url": "https://open.spotify.com/album/3wzn8k6wsC6FzqDy03CYKB"
+      },
+      "artists": [
+        {
+          "name": "S\u00f3crates e Matheus",
+          "url": "https://open.spotify.com/artist/457x1clamoAk5eyiAwmd90"
+        },
+        {
+          "name": "Loubet",
+          "url": "https://open.spotify.com/artist/6DtpcJP3QBgHfte3eKzUCI"
+        }
+      ],
+      "duration_ms": 164337,
+      "name": "Lugar Que Interessa",
+      "url": "https://open.spotify.com/track/7A9CAVUuNBsD0I5JaFX4hQ"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
         "name": "Conte\u00fado Abusivo (Ao Vivo)",
         "url": "https://open.spotify.com/album/2U3WV15ARM57gJBQCYL4oG"
       },
@@ -667,26 +687,6 @@
       "duration_ms": 132291,
       "name": "Desce \u00c1lcool",
       "url": "https://open.spotify.com/track/3nTHxfQNhlmCsWoR7TPJ2M"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
-        "name": "Lugar Que Interessa",
-        "url": "https://open.spotify.com/album/3wzn8k6wsC6FzqDy03CYKB"
-      },
-      "artists": [
-        {
-          "name": "S\u00f3crates e Matheus",
-          "url": "https://open.spotify.com/artist/457x1clamoAk5eyiAwmd90"
-        },
-        {
-          "name": "Loubet",
-          "url": "https://open.spotify.com/artist/6DtpcJP3QBgHfte3eKzUCI"
-        }
-      ],
-      "duration_ms": 164337,
-      "name": "Lugar Que Interessa",
-      "url": "https://open.spotify.com/track/7A9CAVUuNBsD0I5JaFX4hQ"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -731,26 +731,6 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Guarda Roupa (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7ISRu7phDPu6rhOvNb3lXX"
-      },
-      "artists": [
-        {
-          "name": "EMY",
-          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
-        },
-        {
-          "name": "Day e Lara",
-          "url": "https://open.spotify.com/artist/0vsVZPe7ziQLQ3eqwUTc4H"
-        }
-      ],
-      "duration_ms": 150655,
-      "name": "Guarda Roupa - Ao Vivo",
-      "url": "https://open.spotify.com/track/4xbIuGkAnhLZ4C6zVh5XpP"
-    },
-    {
-      "added_at": "2026-11-20 03:01:05",
-      "album": {
         "name": "Brincadeira Gostosa (Ao Vivo)",
         "url": "https://open.spotify.com/album/3jnWJyosYXVTCHeX2hGg7j"
       },
@@ -771,22 +751,22 @@
     {
       "added_at": "2026-11-20 03:01:05",
       "album": {
-        "name": "Caramelo",
-        "url": "https://open.spotify.com/album/4QFrBTDyMSPwqMXyikYA9R"
+        "name": "Guarda Roupa (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7ISRu7phDPu6rhOvNb3lXX"
       },
       "artists": [
         {
-          "name": "Bianca e Beatriz",
-          "url": "https://open.spotify.com/artist/4Fc399metKSKr2iypNlcgk"
+          "name": "EMY",
+          "url": "https://open.spotify.com/artist/13fMx723suUQcpO78PPD8W"
         },
         {
-          "name": "Juliana Marques",
-          "url": "https://open.spotify.com/artist/0lQLEejtZqv5SydrKNiEhp"
+          "name": "Day e Lara",
+          "url": "https://open.spotify.com/artist/0vsVZPe7ziQLQ3eqwUTc4H"
         }
       ],
-      "duration_ms": 132269,
-      "name": "Caramelo",
-      "url": "https://open.spotify.com/track/3GvMsahexvoCTVBGXxBxTu"
+      "duration_ms": 150655,
+      "name": "Guarda Roupa - Ao Vivo",
+      "url": "https://open.spotify.com/track/4xbIuGkAnhLZ4C6zVh5XpP"
     },
     {
       "added_at": "2026-11-20 03:01:05",
@@ -807,6 +787,26 @@
       "duration_ms": 149026,
       "name": "Nem Tira A Roupa - Ao Vivo",
       "url": "https://open.spotify.com/track/12l2QeF4w8eNy6rwNvLsjH"
+    },
+    {
+      "added_at": "2026-11-20 03:01:05",
+      "album": {
+        "name": "Caramelo",
+        "url": "https://open.spotify.com/album/4QFrBTDyMSPwqMXyikYA9R"
+      },
+      "artists": [
+        {
+          "name": "Bianca e Beatriz",
+          "url": "https://open.spotify.com/artist/4Fc399metKSKr2iypNlcgk"
+        },
+        {
+          "name": "Juliana Marques",
+          "url": "https://open.spotify.com/artist/0lQLEejtZqv5SydrKNiEhp"
+        }
+      ],
+      "duration_ms": 132269,
+      "name": "Caramelo",
+      "url": "https://open.spotify.com/track/3GvMsahexvoCTVBGXxBxTu"
     },
     {
       "added_at": "2026-11-20 03:01:05",

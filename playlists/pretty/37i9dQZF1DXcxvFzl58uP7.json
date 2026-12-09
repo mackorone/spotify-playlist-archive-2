@@ -1,6 +1,6 @@
 {
   "description": "Dreamy melodies and hushed vocals. Cover: Gabriela Bee",
-  "num_followers": 1155586,
+  "num_followers": 1155827,
   "original_name": "Bedroom Pop",
   "owner": {
     "name": "Spotify",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "magic",
-        "url": "https://open.spotify.com/album/4kplurgz5v2ZqhEPUD4Daw"
-      },
-      "artists": [
-        {
-          "name": "strongboi",
-          "url": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i"
-        }
-      ],
-      "duration_ms": 253312,
-      "name": "magic",
-      "url": "https://open.spotify.com/track/0O4SLaYDqG9rQSJV8P34jS"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "Shy",
         "url": "https://open.spotify.com/album/3GB1leLOnXrqHy7dTFZ9I8"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 201697,
       "name": "Shy",
       "url": "https://open.spotify.com/track/3TFNxpIwIzMi3jsMRy9GVZ"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "magic",
+        "url": "https://open.spotify.com/album/4kplurgz5v2ZqhEPUD4Daw"
+      },
+      "artists": [
+        {
+          "name": "strongboi",
+          "url": "https://open.spotify.com/artist/2ygluM9w0lmulZrMJ1pI0i"
+        }
+      ],
+      "duration_ms": 253312,
+      "name": "magic",
+      "url": "https://open.spotify.com/track/0O4SLaYDqG9rQSJV8P34jS"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Bad Dream (Alternate Version)",
-        "url": "https://open.spotify.com/album/3Xh6tD8rBPCM470xDVZc11"
-      },
-      "artists": [
-        {
-          "name": "Flower Face",
-          "url": "https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz"
-        }
-      ],
-      "duration_ms": 233478,
-      "name": "Bad Dream - Alternate Version",
-      "url": "https://open.spotify.com/track/6NtuOaVGMCYLHWTEOQ92tU"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "Crutch",
         "url": "https://open.spotify.com/album/1jWZ7cC58wnlEfuknDCwoq"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 211537,
       "name": "Crutch",
       "url": "https://open.spotify.com/track/35mvYlF92JzRqB2PYA9DIU"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "Bad Dream (Alternate Version)",
+        "url": "https://open.spotify.com/album/3Xh6tD8rBPCM470xDVZc11"
+      },
+      "artists": [
+        {
+          "name": "Flower Face",
+          "url": "https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz"
+        }
+      ],
+      "duration_ms": 233478,
+      "name": "Bad Dream - Alternate Version",
+      "url": "https://open.spotify.com/track/6NtuOaVGMCYLHWTEOQ92tU"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1291,6 +1291,22 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
+        "name": "soul",
+        "url": "https://open.spotify.com/album/37ehSiY8tQRSKGx7cQyRtg"
+      },
+      "artists": [
+        {
+          "name": "Peach Luffe",
+          "url": "https://open.spotify.com/artist/6KvuacOcxH22xWgQTAwxui"
+        }
+      ],
+      "duration_ms": 115434,
+      "name": "soul",
+      "url": "https://open.spotify.com/track/2up5Y1j5nWCJE73F14LNOS"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
         "name": "Untitled '91",
         "url": "https://open.spotify.com/album/17YZ462PRpLKH87XkxSZGu"
       },
@@ -1335,22 +1351,6 @@
       "duration_ms": 180181,
       "name": "honey",
       "url": "https://open.spotify.com/track/66SJQbiRXe6l8Fj7yi8tMt"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
-        "name": "soul",
-        "url": "https://open.spotify.com/album/37ehSiY8tQRSKGx7cQyRtg"
-      },
-      "artists": [
-        {
-          "name": "Peach Luffe",
-          "url": "https://open.spotify.com/artist/6KvuacOcxH22xWgQTAwxui"
-        }
-      ],
-      "duration_ms": 115434,
-      "name": "soul",
-      "url": "https://open.spotify.com/track/2up5Y1j5nWCJE73F14LNOS"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1403,26 +1403,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "magic 8 ball",
-        "url": "https://open.spotify.com/album/0kJMWGpVMMueV7IBAga0OK"
-      },
-      "artists": [
-        {
-          "name": "Cavetown",
-          "url": "https://open.spotify.com/artist/2hR4h1Cao2ueuI7Cx9c7V8"
-        },
-        {
-          "name": "Frankie Cosmos",
-          "url": "https://open.spotify.com/artist/0x4xCoWaOFd3WsKarzaxnW"
-        }
-      ],
-      "duration_ms": 177539,
-      "name": "magic 8 ball",
-      "url": "https://open.spotify.com/track/0c2p1YJtbjydKF2dbGAuyk"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "make you cry",
         "url": "https://open.spotify.com/album/1GGtED4kpxgLY2BDVlmlX3"
       },
@@ -1455,18 +1435,22 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "daydream",
-        "url": "https://open.spotify.com/album/2gvlIWggmJfiOr6RfwVYFF"
+        "name": "magic 8 ball",
+        "url": "https://open.spotify.com/album/0kJMWGpVMMueV7IBAga0OK"
       },
       "artists": [
         {
-          "name": "Ivytide",
-          "url": "https://open.spotify.com/artist/1FYG11siqeY73Lu2hrFMYp"
+          "name": "Cavetown",
+          "url": "https://open.spotify.com/artist/2hR4h1Cao2ueuI7Cx9c7V8"
+        },
+        {
+          "name": "Frankie Cosmos",
+          "url": "https://open.spotify.com/artist/0x4xCoWaOFd3WsKarzaxnW"
         }
       ],
-      "duration_ms": 185500,
-      "name": "daydream",
-      "url": "https://open.spotify.com/track/1aqGJEUdNQaSrtNXeHFws8"
+      "duration_ms": 177539,
+      "name": "magic 8 ball",
+      "url": "https://open.spotify.com/track/0c2p1YJtbjydKF2dbGAuyk"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1483,6 +1467,22 @@
       "duration_ms": 194388,
       "name": "If Only With You",
       "url": "https://open.spotify.com/track/2PIvjua6UjS2tnPHXLCNn5"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "daydream",
+        "url": "https://open.spotify.com/album/2gvlIWggmJfiOr6RfwVYFF"
+      },
+      "artists": [
+        {
+          "name": "Ivytide",
+          "url": "https://open.spotify.com/artist/1FYG11siqeY73Lu2hrFMYp"
+        }
+      ],
+      "duration_ms": 185500,
+      "name": "daydream",
+      "url": "https://open.spotify.com/track/1aqGJEUdNQaSrtNXeHFws8"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1571,22 +1571,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Good God!",
-        "url": "https://open.spotify.com/album/3fIxJzinc2MADbgfkLrmYY"
-      },
-      "artists": [
-        {
-          "name": "Rio Romeo",
-          "url": "https://open.spotify.com/artist/22y08IZx7u6SWpsfap1Cub"
-        }
-      ],
-      "duration_ms": 211000,
-      "name": "Nothing's New",
-      "url": "https://open.spotify.com/track/0EF1EE8zusg3Y869e56JFd"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "MESS U MADE",
         "url": "https://open.spotify.com/album/4TAKHVBXzplL7jNu7HWkEP"
       },
@@ -1599,6 +1583,22 @@
       "duration_ms": 168542,
       "name": "MESS U MADE",
       "url": "https://open.spotify.com/track/7xW3rU5rzv4ghw0h8APxuH"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "Good God!",
+        "url": "https://open.spotify.com/album/3fIxJzinc2MADbgfkLrmYY"
+      },
+      "artists": [
+        {
+          "name": "Rio Romeo",
+          "url": "https://open.spotify.com/artist/22y08IZx7u6SWpsfap1Cub"
+        }
+      ],
+      "duration_ms": 211000,
+      "name": "Nothing's New",
+      "url": "https://open.spotify.com/track/0EF1EE8zusg3Y869e56JFd"
     },
     {
       "added_at": "2026-12-04 05:02:42",

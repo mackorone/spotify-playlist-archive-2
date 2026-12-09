@@ -8745,6 +8745,24 @@
     },
     {
       "album": {
+        "name": "Waistline",
+        "url": "https://open.spotify.com/album/3S5uVGnVF4KaFfNJvmW1Xr"
+      },
+      "artists": [
+        {
+          "name": "Maintain",
+          "url": "https://open.spotify.com/artist/0wBijEyFM6irQkDCsO6WPi"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151405,
+      "name": "Waistline",
+      "url": "https://open.spotify.com/track/4YNzQk4WE8oTBlTVRyJMvM"
+    },
+    {
+      "album": {
         "name": "Wake Up",
         "url": "https://open.spotify.com/album/4zB2XulbZ8AF79LrbbUQ03"
       },

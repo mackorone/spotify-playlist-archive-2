@@ -1,6 +1,6 @@
 {
   "description": "Come alive with this progressive & melodic house selection.",
-  "num_followers": 266018,
+  "num_followers": 266046,
   "original_name": "Melodic & Euphoric",
   "owner": {
     "name": "Spotify",
@@ -619,6 +619,26 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
+        "name": "Out Of My Body (feat. EJAE)",
+        "url": "https://open.spotify.com/album/2YidFYtb1VSsHdzodpnBIx"
+      },
+      "artists": [
+        {
+          "name": "Anyma",
+          "url": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN"
+        },
+        {
+          "name": "EJAE",
+          "url": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
+        }
+      ],
+      "duration_ms": 159666,
+      "name": "Out Of My Body (feat. EJAE)",
+      "url": "https://open.spotify.com/track/6YYg1yA4raAeDzixJfITnb"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
         "name": "come home",
         "url": "https://open.spotify.com/album/5BePg04gVbSdstdgD4L1ap"
       },
@@ -639,26 +659,6 @@
       "duration_ms": 203437,
       "name": "come home",
       "url": "https://open.spotify.com/track/1MDB9jQulqzJ0EiBzIFLMv"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
-        "name": "Out Of My Body (feat. EJAE)",
-        "url": "https://open.spotify.com/album/2YidFYtb1VSsHdzodpnBIx"
-      },
-      "artists": [
-        {
-          "name": "Anyma",
-          "url": "https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN"
-        },
-        {
-          "name": "EJAE",
-          "url": "https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY"
-        }
-      ],
-      "duration_ms": 159666,
-      "name": "Out Of My Body (feat. EJAE)",
-      "url": "https://open.spotify.com/track/6YYg1yA4raAeDzixJfITnb"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -759,26 +759,6 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "Spacer",
-        "url": "https://open.spotify.com/album/5k88MlyqJhPHGQ5MNFo5xK"
-      },
-      "artists": [
-        {
-          "name": "Cristoph",
-          "url": "https://open.spotify.com/artist/532SqCIYmJyXEdEiCJLgYG"
-        },
-        {
-          "name": "Michael Anthony",
-          "url": "https://open.spotify.com/artist/0r1QQkA6kpxwS05Ayjnfd2"
-        }
-      ],
-      "duration_ms": 184505,
-      "name": "Spacer",
-      "url": "https://open.spotify.com/track/3zssmZedrVOY1eSks22cyV"
-    },
-    {
-      "added_at": "2026-11-06 00:00:40",
-      "album": {
         "name": "Blinded By The Lights",
         "url": "https://open.spotify.com/album/4MyxdMHn11T7yNrUVeEuJq"
       },
@@ -795,6 +775,26 @@
       "duration_ms": 166178,
       "name": "Blinded By The Lights",
       "url": "https://open.spotify.com/track/7hrGjo6HMiPQjD0Ruc5yrl"
+    },
+    {
+      "added_at": "2026-11-06 00:00:40",
+      "album": {
+        "name": "Spacer",
+        "url": "https://open.spotify.com/album/5k88MlyqJhPHGQ5MNFo5xK"
+      },
+      "artists": [
+        {
+          "name": "Cristoph",
+          "url": "https://open.spotify.com/artist/532SqCIYmJyXEdEiCJLgYG"
+        },
+        {
+          "name": "Michael Anthony",
+          "url": "https://open.spotify.com/artist/0r1QQkA6kpxwS05Ayjnfd2"
+        }
+      ],
+      "duration_ms": 184505,
+      "name": "Spacer",
+      "url": "https://open.spotify.com/track/3zssmZedrVOY1eSks22cyV"
     },
     {
       "added_at": "2026-11-06 00:00:40",
@@ -1159,18 +1159,22 @@
     {
       "added_at": "2026-11-06 00:00:40",
       "album": {
-        "name": "I Never Want This To End EP",
-        "url": "https://open.spotify.com/album/1MUzPLuWVEHUBQo9O7i6Nw"
+        "name": "Overcome",
+        "url": "https://open.spotify.com/album/5bLa1bIwvzyfT98jUhElhq"
       },
       "artists": [
         {
-          "name": "Amy Wiles",
-          "url": "https://open.spotify.com/artist/4ztolv1NbTfNxSjS1EgtOX"
+          "name": "ALLKNIGHT",
+          "url": "https://open.spotify.com/artist/28Upea6Tkq0l5oTu0dtX1c"
+        },
+        {
+          "name": "M\u00d8\u00d8NE",
+          "url": "https://open.spotify.com/artist/7kKL0Z6mypwMkgCevMfuQ6"
         }
       ],
-      "duration_ms": 178793,
-      "name": "I Never Want This To End",
-      "url": "https://open.spotify.com/track/6UM6c1Ehi4AWYwJbuynuTe"
+      "duration_ms": 242910,
+      "name": "Overcome",
+      "url": "https://open.spotify.com/track/53rv8ttWYMMP6jRNv7QXmJ"
     }
   ],
   "unique_name": "Melodic & Euphoric",

@@ -4,7 +4,7 @@
 
 > The best new electronic indie music\. Cover: FKJ
 
-569 songs - 1 day 11 hr 41 min
+570 songs - 1 day 11 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -368,6 +368,7 @@
 | [Party Time \(feat\. Aatig\)](https://open.spotify.com/track/5yYY6UIqKUIgv1gFnlIokW) | [Tiga](https://open.spotify.com/artist/5l9wiTZVfqQTfMDOt0HtwC), [Chris Lake](https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE), [Aatig](https://open.spotify.com/artist/21OabQwzpxuFNxp7p781Ao) | [Party Time \(feat\. Aatig\)](https://open.spotify.com/album/49PLdkqAKVdfy608nqQchl) | 3:19 | 2026-07-23 |  |
 | [Passed Me By](https://open.spotify.com/track/0lxipmiNQfnrpxNMprU8vc) | [Submotion Orchestra](https://open.spotify.com/artist/3ceOFG1q86nQVpJliylpgA) | [Passed Me By](https://open.spotify.com/album/4rjD9u6y1TYCIfRXSogE6X) | 4:31 | 2026-05-07 | 2026-05-30 |
 | [Peace Talk](https://open.spotify.com/track/4c1GHCAXEFa08WHckJ6txh) | [Maribou State](https://open.spotify.com/artist/7zrkALJ9ayRjzysp4QYoEg), [Holly Walker](https://open.spotify.com/artist/5vssQp6TyMHsx4mihKVAsC) | [Hallucinating Love](https://open.spotify.com/album/6NyoU5F25y1I7V9fqbKqy9) | 3:30 | 2025-01-31 | 2026-05-08 |
+| [People 2 Dance](https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z) | [FLETCH](https://open.spotify.com/artist/5HkPQOedMse24M2meekew4) | [People 2 Dance](https://open.spotify.com/album/6NDgRLdKfmxdgbvNGNxpPw) | 3:39 | 2026-11-04 |  |
 | [Perception](https://open.spotify.com/track/2igRYKCoC6FWq2JeGEo0WC) | [Because of Art](https://open.spotify.com/artist/4Cmrx83CCgN8X1hkyhkUkq), [Shadow Child](https://open.spotify.com/artist/0tMr0e1EQZ0Vci7EHz2bM9) | [Perception](https://open.spotify.com/album/4RAgkSkg9JplbrF3bGSB4o) | 3:53 | 2026-09-10 | 2026-10-03 |
 | [Perfectly Broken](https://open.spotify.com/track/21RK93h8VJjBKaGgefZ1ro) | [HÆLOS](https://open.spotify.com/artist/132sZpCaM8ie6byAEcOcRs) | [Perfectly Broken](https://open.spotify.com/album/7yEPOcf4i368II6RXOGq5N) | 4:00 | 2021-10-28 | 2024-02-02 |
 | [Petit Boy](https://open.spotify.com/track/0MSN9A0nVONYW8E3Ml7k3E) | [Metronomy](https://open.spotify.com/artist/54QMjE4toDfiCryzYWCpXX), [Porij](https://open.spotify.com/artist/5Ph4BCHTBnS7CJctvtUDkp) | [Petit Boy](https://open.spotify.com/album/4V9Cce5LCcaxbWxzHIyTVg) | 3:09 | 2024-09-19 | 2025-03-21 |
@@ -484,7 +485,7 @@
 | [Talks](https://open.spotify.com/track/1AmZK3O0XYSfY636qTahcW) | [PVA](https://open.spotify.com/artist/2d2ElnqC2cMPp7zcSyv3yG) | [Talks](https://open.spotify.com/album/74CRCBMGYhrTI6ZzX2ARxr) | 4:17 | 2021-10-28 | 2024-03-22 |
 | [TEARS4ALOVER](https://open.spotify.com/track/0pg8bRhiPSK1Dd8zrUdm8y) | [Leon Vynehall](https://open.spotify.com/artist/2o7L9DNcmzocYll1o0GGTU) | [TEARS4ALOVER](https://open.spotify.com/album/0gP6xTqemZ7rnjnsICldU0) | 3:14 | 2025-02-14 | 2025-02-28 |
 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 | 2026-10-02 |  |
-| [Tension](https://open.spotify.com/track/2wHUz9eFoKHvS4Fi4hIb3H) | [DJ BORING](https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p) | [Tension](https://open.spotify.com/album/1HOAbVRHClJtTRIXQcOq2Q) | 4:45 | 2026-11-04 |  |
+| [Tension](https://open.spotify.com/track/2wHUz9eFoKHvS4Fi4hIb3H) | [DJ BORING](https://open.spotify.com/artist/3MkIU5jhXTMK9pYQTRVI6p) | [Tension](https://open.spotify.com/album/1HOAbVRHClJtTRIXQcOq2Q) | 4:45 | 2026-11-04 | 2026-12-09 |
 | [That Place](https://open.spotify.com/track/2EaQfMhOCC7U10ah7dBwE1) | [Revelle27](https://open.spotify.com/artist/3MtB9LTUuqKNrlIx4n7wG5), [Bryn Christopher](https://open.spotify.com/artist/7mWMzxN6IAIQ1tfFFtAiQv) | [That Place](https://open.spotify.com/album/3cX7ST6HnWsJ1YjCqMEN9E) | 2:43 | 2026-09-10 | 2026-11-05 |
 | [That's All I Ask \- HAAi Remix / Edit](https://open.spotify.com/track/40qN3XgBBaq3AtD4a6ArJc) | [Nina Simone](https://open.spotify.com/artist/7G1GBhoKtEPnP86X2PvEYO), [HAAi](https://open.spotify.com/artist/0pkLgeB9j465x1QB2kRoy4) | [That's All I Ask \(HAAi Remix\)](https://open.spotify.com/album/1n539cmpnAuEu6v9WS0gxX) | 4:17 | 2026-06-18 | 2026-08-21 |
 | [The City Never Felt So Good](https://open.spotify.com/track/5EPLkWx3SqtK5fS9hbiHWL) | [1tbsp](https://open.spotify.com/artist/6G01WYFYF91rjG5LtwMhY4) | [The City Never Felt So Good](https://open.spotify.com/album/6vZMJqI9s1DFf6tMCLPvKi) | 2:56 | 2024-06-21 | 2025-02-14 |

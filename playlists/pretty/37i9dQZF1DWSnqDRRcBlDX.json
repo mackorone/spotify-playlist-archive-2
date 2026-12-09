@@ -1,6 +1,6 @@
 {
   "description": "<a href=\"spotify:artist:5Ho1vKl1Uz8bJlk4vbmvmf\">Amelie Lens</a>' favorite tracks. Updated regularly. Curated by Amelie Lens. More track IDs <a href=\"spotify:genre:track_id\">here</a>.",
-  "num_followers": 166349,
+  "num_followers": 166361,
   "original_name": "Amelie Lens' track IDs",
   "owner": {
     "name": "Spotify",
@@ -502,6 +502,10 @@
         {
           "name": "Niotech",
           "url": "https://open.spotify.com/artist/6a3jFv7dkvf9HWPD5wjkof"
+        },
+        {
+          "name": "ELEKTRA MUSIC",
+          "url": "https://open.spotify.com/artist/2PjVpdq7ECxbA2wDW04xmo"
         }
       ],
       "duration_ms": 269419,

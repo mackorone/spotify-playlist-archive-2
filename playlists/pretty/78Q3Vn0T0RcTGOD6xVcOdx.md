@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 
 > Top hits 2026: best songs right now, chart hits, pop and R&amp;B hits.
 
-[Nuvora](https://open.spotify.com/user/11141650175) - 557 likes - 173 songs - 9 hr 42 min
+[Nuvora](https://open.spotify.com/user/11141650175) - 556 likes - 174 songs - 9 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -181,5 +181,6 @@ pretty - [cumulative](/playlists/cumulative/78Q3Vn0T0RcTGOD6xVcOdx.md) - [plain]
 | 171 | [Fairy Tale Tonight](https://open.spotify.com/track/74j9yebOTcp6mhPC6eVMPH) | ['rdejax daqwstone](https://open.spotify.com/artist/1m4SnXYo8lV77l2GDY5rUF) | [Fairy Tale Tonight](https://open.spotify.com/album/30wBMiaBJYPlWxElrPSSS8) | 2:33 |
 | 172 | [Tongue Tied](https://open.spotify.com/track/7hTRYTXdR4twrGXkw1nyQV) | [Sydney Millevoi](https://open.spotify.com/artist/7i1n4od9gfL75dN0Qvrlbq) | [Eyes on Me](https://open.spotify.com/album/315ESeMykvtrd9Et0WzxLx) | 3:52 |
 | 173 | [I Believe](https://open.spotify.com/track/3zRBaK1uqkpyFZFRAWJZpW) | [Jay\-Day](https://open.spotify.com/artist/4W8p0jAvJym8UQyRZzUMhR) | [I Believe](https://open.spotify.com/album/3WA2jDbtjoeXXJ6ZyUSAfX) | 3:25 |
+| 174 | [Waistline](https://open.spotify.com/track/4YNzQk4WE8oTBlTVRyJMvM) | [Maintain](https://open.spotify.com/artist/0wBijEyFM6irQkDCsO6WPi) | [Waistline](https://open.spotify.com/album/3S5uVGnVF4KaFfNJvmW1Xr) | 2:31 |
 
-Snapshot ID: `AAADEqpqSaig3m9BwRF1CxIJeZwZOhVA`
+Snapshot ID: `AAADE3HXB+QZt3cqRipQgxRUMv+xQLCG`

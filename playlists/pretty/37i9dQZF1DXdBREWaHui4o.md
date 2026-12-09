@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdBREWaHui4o.md) - [plain]
 
 > Editors pick the best songs from Anime Now in 2026\.  2026年にプレイリスト「Anime Now」で聴かれた楽曲を総まとめ。cover:  Natori なとり
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,425 likes - 50 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,474 likes - 50 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

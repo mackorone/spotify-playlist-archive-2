@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRTMD2EbNu.md) - [plain]
 
 > Hottest bars coming live from the 233\.  Cover: Medikal
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,161 likes - 71 songs - 3 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,182 likes - 71 songs - 3 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

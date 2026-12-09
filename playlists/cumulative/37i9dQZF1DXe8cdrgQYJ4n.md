@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/37i9dQZF1DXe8cdrgQYJ4n.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DXe8cdrgQYJ4n) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DXe8cdrgQYJ4n)
 
-### [I'M FINE, SOLO\. AND U?](https://open.spotify.com/playlist/37i9dQZF1DXe8cdrgQYJ4n)
+### [self\-love club](https://open.spotify.com/playlist/37i9dQZF1DXe8cdrgQYJ4n)
 
-> 솔로여도 괜찮은 나를 위한 노래들
+> Single and thriving\. Confidence\-boosting K\-pop tracks for loving yourself\. 혼자여도 빛나는 나를 위해, 자신감을 높여주는 음악을 들어보세요.
 
 182 songs - 9 hr 33 min
 

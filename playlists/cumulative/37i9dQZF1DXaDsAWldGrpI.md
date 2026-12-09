@@ -4,13 +4,13 @@
 
 > Your favorite artists, recorded live \- just like you were there! Cover: Treaty Oak Revival
 
-239 songs - 17 hr 0 min
+240 songs - 17 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | ['Til Summer Comes Around \- Live from the HIGH AND ALIVE WORLD TOUR](https://open.spotify.com/track/0kLHY89ffK21WimdpkvDwc) | [Keith Urban](https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf) | ['Til Summer Comes Around \(Live from the HIGH AND ALIVE WORLD TOUR\)](https://open.spotify.com/album/4DmJUI72ELT5onfqL33ACL) | 6:49 | 2025-09-12 | 2026-02-07 |
 | ['Til You Can't \- Live](https://open.spotify.com/track/6aZVQQUl17WqobPx0UZKxo) | [Cody Johnson](https://open.spotify.com/artist/6zLBxLdl60ekBLpawtT63I) | [Cody Johnson & The Rockin’ CJB Live](https://open.spotify.com/album/4VFBMu9CJECPk7fAG2oHkr) | 4:25 | 2022-12-02 |  |
-| [\(If You're Not In It For Love\) I'm Outta Here! \- Live](https://open.spotify.com/track/3awAtCdmdZukTe4S0WGOz4) | [Shania Twain](https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL) | [Still The One: Live From Vegas](https://open.spotify.com/album/7w8yxmTdAltZOJdzMMm3KC) | 4:57 | 2021-07-22 |  |
+| [\(If You're Not In It For Love\) I'm Outta Here! \- Live](https://open.spotify.com/track/3awAtCdmdZukTe4S0WGOz4) | [Shania Twain](https://open.spotify.com/artist/5e4Dhzv426EvQe3aDb64jL) | [Still The One: Live From Vegas](https://open.spotify.com/album/7w8yxmTdAltZOJdzMMm3KC) | 4:57 | 2021-07-22 | 2026-12-09 |
 | [21 Summer \- Live](https://open.spotify.com/track/49dulUPJIGiADT4YFygPKw) | [Brothers Osborne](https://open.spotify.com/artist/39NR3AUhpbbqKM33vWn2fp) | [Live At The Ryman](https://open.spotify.com/album/7fhOQNnwb75FndNQfbC3Mi) | 3:38 | 2021-07-22 |  |
 | [21st Century Honky Tonk American Band \- Live From The Palomino](https://open.spotify.com/track/785wGEGspnkK6hkwwscdOT) | [Midland](https://open.spotify.com/artist/1DTZRmlVZBxx2wRQBtx6yi) | [Live From The Palomino](https://open.spotify.com/album/5Ck7OfACj7bJ99vRf2oY3T) | 4:51 | 2021-07-22 | 2024-05-05 |
 | [29 \- Live From Music City](https://open.spotify.com/track/78ETXDXipfmM7S9uw0CSwC) | [Carly Pearce](https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72) | [29: Written In Stone \(Live From Music City\)](https://open.spotify.com/album/67o5CFSmkDlqmeA2vkvZx8) | 3:43 | 2023-03-24 | 2024-05-15 |
@@ -102,6 +102,7 @@
 | [Heartache Tonight \- 2013 Remaster](https://open.spotify.com/track/2bzgKuK3pVez40qUvo8sYr) | [Eagles](https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL) | [The Long Run \(2013 Remaster\)](https://open.spotify.com/album/1sW1HxI9VppbiXqgFQHVCP) | 4:25 | 2024-05-04 |  |
 | [Heavens To Betsy \- Live at the Ryman](https://open.spotify.com/track/7Barn6lupetMnaVO13eSA1) | [Jackson Dean](https://open.spotify.com/artist/0VkWDV0Bfd0EkXvaKAXUTl) | [Live at the Ryman](https://open.spotify.com/album/2EXHkWVZwZyGJOISXsEnX4) | 3:43 | 2023-04-14 |  |
 | [Hell Of A View \- Live At The Pinnacle, Nashville, TN / May 24, 2025](https://open.spotify.com/track/1lBr5rfrlvS9HN7gI6a5te) | [Eric Church](https://open.spotify.com/artist/2IvkS5MXK0vPGnwyJsrEyV) | [Hell Of A View \(Live At The Pinnacle, Nashville, TN / May 24, 2025\)](https://open.spotify.com/album/3NxwHz1GTGUSzgnuycM9bJ) | 2:51 | 2026-01-09 | 2026-03-29 |
+| [Hell of a Year \- Live on NYE at Dickie’s Arena](https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG) | [Parker McCollum](https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ) | [Hell Of A Year \(Live on NYE at Dickie’s Arena\)](https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3) | 4:53 | 2026-12-04 |  |
 | [Help Me Make It Through the Night \- Live from RCA Studios 1972](https://open.spotify.com/track/2nH5VAI4fSt9WhSS8j3CLg) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Live at RCA Studios 1972](https://open.spotify.com/album/6Umh6OOaKyjqXQ0AH3QZTK) | 2:55 | 2024-05-04 | 2025-03-01 |
 | [Here You Come Again \(Live\)](https://open.spotify.com/track/4oOr8nwiZhNZ3c8pKMyQnN) | [Dolly Parton](https://open.spotify.com/artist/32vWCbZh0xZ4o9gkz4PsEU) | [Dolly: Live From London](https://open.spotify.com/album/2mAGpWPHQofWAvXBzgwDOG) | 2:58 | 2024-05-04 | 2024-12-24 |
 | [High Road \- Live from Dickies Arena, Fort Worth, TX](https://open.spotify.com/track/2U7K2UZcc8WkvsOWfRJYRD) | [Koe Wetzel](https://open.spotify.com/artist/1Tie3AZgLQZqYEp8Fv4zOZ) | [Live from the Damn Near Normal Tour](https://open.spotify.com/album/2oa6sd6X59IMadOEMqQTUp) | 4:32 | 2025-02-28 |  |

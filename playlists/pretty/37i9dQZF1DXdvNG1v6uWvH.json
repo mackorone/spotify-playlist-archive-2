@@ -223,22 +223,6 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
-        "name": "Birky",
-        "url": "https://open.spotify.com/album/4hDWpsdTt2O6axbwSlDbD8"
-      },
-      "artists": [
-        {
-          "name": "Tyga",
-          "url": "https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp"
-        }
-      ],
-      "duration_ms": 151365,
-      "name": "Birky",
-      "url": "https://open.spotify.com/track/6qum4pYp9fUwpZj3YTKTh0"
-    },
-    {
-      "added_at": "2026-12-04 00:00:08",
-      "album": {
         "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
         "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
       },
@@ -251,6 +235,22 @@
       "duration_ms": 156344,
       "name": "I'M ACTUALLY KINDA FAMOUS",
       "url": "https://open.spotify.com/track/2s4Ss342aONXog7SQrcU3l"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
+        "name": "Birky",
+        "url": "https://open.spotify.com/album/4hDWpsdTt2O6axbwSlDbD8"
+      },
+      "artists": [
+        {
+          "name": "Tyga",
+          "url": "https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp"
+        }
+      ],
+      "duration_ms": 151365,
+      "name": "Birky",
+      "url": "https://open.spotify.com/track/6qum4pYp9fUwpZj3YTKTh0"
     },
     {
       "added_at": "2026-12-04 00:00:08",
@@ -459,6 +459,22 @@
     {
       "added_at": "2026-12-04 00:00:08",
       "album": {
+        "name": "EPA Wonderland",
+        "url": "https://open.spotify.com/album/1ZsoektQA4wqSWUfz4AE4x"
+      },
+      "artists": [
+        {
+          "name": "Silje Bakke",
+          "url": "https://open.spotify.com/artist/787cDRDrz78jTSHhCAeF8c"
+        }
+      ],
+      "duration_ms": 141610,
+      "name": "EPA Wonderland",
+      "url": "https://open.spotify.com/track/1R4VBprQmpDK8JY92YSfru"
+    },
+    {
+      "added_at": "2026-12-04 00:00:08",
+      "album": {
         "name": "Out Of Time (#SaveSoil)",
         "url": "https://open.spotify.com/album/2GvrD1JJnzWCK62RUiLkbb"
       },
@@ -479,22 +495,6 @@
       "duration_ms": 147938,
       "name": "Out Of Time (#SaveSoil)",
       "url": "https://open.spotify.com/track/5zu8g394hxQMV61bpbRU7g"
-    },
-    {
-      "added_at": "2026-12-04 00:00:08",
-      "album": {
-        "name": "EPA Wonderland",
-        "url": "https://open.spotify.com/album/1ZsoektQA4wqSWUfz4AE4x"
-      },
-      "artists": [
-        {
-          "name": "Silje Bakke",
-          "url": "https://open.spotify.com/artist/787cDRDrz78jTSHhCAeF8c"
-        }
-      ],
-      "duration_ms": 141610,
-      "name": "EPA Wonderland",
-      "url": "https://open.spotify.com/track/1R4VBprQmpDK8JY92YSfru"
     },
     {
       "added_at": "2026-12-04 00:00:08",

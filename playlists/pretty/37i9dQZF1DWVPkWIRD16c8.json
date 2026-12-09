@@ -1,6 +1,6 @@
 {
   "description": "Let Jesus take the wheel...and the aux cord! ",
-  "num_followers": 282969,
+  "num_followers": 283068,
   "original_name": "Christian Road Trip",
   "owner": {
     "name": "Spotify",
@@ -631,6 +631,22 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
+        "name": "The Hero & The Villain",
+        "url": "https://open.spotify.com/album/4hTbkRnaRb9DDgwRZ4gYHz"
+      },
+      "artists": [
+        {
+          "name": "Dan Bremnes",
+          "url": "https://open.spotify.com/artist/235ZVf4thM2FFfyE4ACwB3"
+        }
+      ],
+      "duration_ms": 199160,
+      "name": "Reaching For The Light",
+      "url": "https://open.spotify.com/track/4WNSoMT4yAw4O6qRFKHU3h"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
         "name": "Hands To The Sky",
         "url": "https://open.spotify.com/album/7GwhxjMIst4GqsunHYgOD3"
       },
@@ -663,22 +679,6 @@
       "duration_ms": 165925,
       "name": "You'll Provide",
       "url": "https://open.spotify.com/track/0YeOZlK1bODwKArCSHyzaK"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
-        "name": "The Hero & The Villain",
-        "url": "https://open.spotify.com/album/4hTbkRnaRb9DDgwRZ4gYHz"
-      },
-      "artists": [
-        {
-          "name": "Dan Bremnes",
-          "url": "https://open.spotify.com/artist/235ZVf4thM2FFfyE4ACwB3"
-        }
-      ],
-      "duration_ms": 199160,
-      "name": "Reaching For The Light",
-      "url": "https://open.spotify.com/track/4WNSoMT4yAw4O6qRFKHU3h"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Twenty Something",
-        "url": "https://open.spotify.com/album/22QHxalHn2nMiSqQXhulPh"
-      },
-      "artists": [
-        {
-          "name": "Claire Leslie",
-          "url": "https://open.spotify.com/artist/5GkuwRdmvp8r48JCPwqM7E"
-        }
-      ],
-      "duration_ms": 158048,
-      "name": "Scared",
-      "url": "https://open.spotify.com/track/10DMeaEjx6QL346F0PYxn6"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "open handed",
         "url": "https://open.spotify.com/album/7KYDaBirndbDqQPTzfxYVF"
       },
@@ -863,6 +847,22 @@
       "duration_ms": 208932,
       "name": "open handed",
       "url": "https://open.spotify.com/track/2IXbgOj8rHiisb2msOzNVx"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "Twenty Something",
+        "url": "https://open.spotify.com/album/22QHxalHn2nMiSqQXhulPh"
+      },
+      "artists": [
+        {
+          "name": "Claire Leslie",
+          "url": "https://open.spotify.com/artist/5GkuwRdmvp8r48JCPwqM7E"
+        }
+      ],
+      "duration_ms": 158048,
+      "name": "Scared",
+      "url": "https://open.spotify.com/track/10DMeaEjx6QL346F0PYxn6"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -967,22 +967,18 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Shackles (Praise You)",
-        "url": "https://open.spotify.com/album/3MV9tnmk8JZGXMhNg5rx7m"
+        "name": "trustfall",
+        "url": "https://open.spotify.com/album/6HGmAgrZHojZ3Urz9OTEyi"
       },
       "artists": [
         {
-          "name": "Coby James",
-          "url": "https://open.spotify.com/artist/3DFvLbBG5R981eicF3i31J"
-        },
-        {
-          "name": "Evvie McKinney",
-          "url": "https://open.spotify.com/artist/0vEQSfGHMSb31RdNjAWa39"
+          "name": "Stephen Stanley",
+          "url": "https://open.spotify.com/artist/5uGLuPqfATGbvk6shtjDoX"
         }
       ],
-      "duration_ms": 158235,
-      "name": "Shackles (Praise You)",
-      "url": "https://open.spotify.com/track/7BS27vWbRTmCkSEpeFZRRy"
+      "duration_ms": 197821,
+      "name": "i still have you",
+      "url": "https://open.spotify.com/track/1WrQq6Pnr7QGmXdd51EYu6"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1003,18 +999,22 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "trustfall",
-        "url": "https://open.spotify.com/album/6HGmAgrZHojZ3Urz9OTEyi"
+        "name": "Shackles (Praise You)",
+        "url": "https://open.spotify.com/album/3MV9tnmk8JZGXMhNg5rx7m"
       },
       "artists": [
         {
-          "name": "Stephen Stanley",
-          "url": "https://open.spotify.com/artist/5uGLuPqfATGbvk6shtjDoX"
+          "name": "Coby James",
+          "url": "https://open.spotify.com/artist/3DFvLbBG5R981eicF3i31J"
+        },
+        {
+          "name": "Evvie McKinney",
+          "url": "https://open.spotify.com/artist/0vEQSfGHMSb31RdNjAWa39"
         }
       ],
-      "duration_ms": 197821,
-      "name": "i still have you",
-      "url": "https://open.spotify.com/track/1WrQq6Pnr7QGmXdd51EYu6"
+      "duration_ms": 158235,
+      "name": "Shackles (Praise You)",
+      "url": "https://open.spotify.com/track/7BS27vWbRTmCkSEpeFZRRy"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1427,22 +1427,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Brighter Days (New Day Edition)",
-        "url": "https://open.spotify.com/album/1PdlFt6ydY874VcFSz3ZlL"
-      },
-      "artists": [
-        {
-          "name": "Blessing Offor",
-          "url": "https://open.spotify.com/artist/55qfDfgj4Qi3JGe6KpqGtC"
-        }
-      ],
-      "duration_ms": 185874,
-      "name": "Brighter Days - New Day Edition",
-      "url": "https://open.spotify.com/track/04Hzyc0EwQxRcDpoYP0yct"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "God's Child",
         "url": "https://open.spotify.com/album/6TlEnEiD85bX9bPyjPX1aR"
       },
@@ -1455,6 +1439,22 @@
       "duration_ms": 196500,
       "name": "God's Child",
       "url": "https://open.spotify.com/track/0dqYf9C9WienGmhkUUmlR7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "Brighter Days (New Day Edition)",
+        "url": "https://open.spotify.com/album/1PdlFt6ydY874VcFSz3ZlL"
+      },
+      "artists": [
+        {
+          "name": "Blessing Offor",
+          "url": "https://open.spotify.com/artist/55qfDfgj4Qi3JGe6KpqGtC"
+        }
+      ],
+      "duration_ms": 185874,
+      "name": "Brighter Days - New Day Edition",
+      "url": "https://open.spotify.com/track/04Hzyc0EwQxRcDpoYP0yct"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "APPETITE",
-        "url": "https://open.spotify.com/album/01eQX7mtZbpWuEjsV9Hizf"
-      },
-      "artists": [
-        {
-          "name": "Mitch Wong",
-          "url": "https://open.spotify.com/artist/0NmuD3IXcEGYAEX5hZxu39"
-        }
-      ],
-      "duration_ms": 209376,
-      "name": "APPETITE",
-      "url": "https://open.spotify.com/track/07IXgUhCqweDxkuhZ5XLqO"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "HOLY!",
         "url": "https://open.spotify.com/album/1oXkc6lq53jVfUi6QMiIIM"
       },
@@ -1607,6 +1591,22 @@
       "duration_ms": 128000,
       "name": "HOLY!",
       "url": "https://open.spotify.com/track/5z76tgBJ6SfnVtjPhZNQ0G"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "APPETITE",
+        "url": "https://open.spotify.com/album/01eQX7mtZbpWuEjsV9Hizf"
+      },
+      "artists": [
+        {
+          "name": "Mitch Wong",
+          "url": "https://open.spotify.com/artist/0NmuD3IXcEGYAEX5hZxu39"
+        }
+      ],
+      "duration_ms": 209376,
+      "name": "APPETITE",
+      "url": "https://open.spotify.com/track/07IXgUhCqweDxkuhZ5XLqO"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1687,22 +1687,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "The Heat",
-        "url": "https://open.spotify.com/album/4AhkCXgAoORJ8k8CrlZ0tt"
-      },
-      "artists": [
-        {
-          "name": "Stephen Stanley",
-          "url": "https://open.spotify.com/artist/5uGLuPqfATGbvk6shtjDoX"
-        }
-      ],
-      "duration_ms": 213717,
-      "name": "The Heat",
-      "url": "https://open.spotify.com/track/0J8E3NeNAQK726HEuet8nM"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "So Divine",
         "url": "https://open.spotify.com/album/6Ne1Fmuoc3iajPROkDGkQU"
       },
@@ -1719,6 +1703,22 @@
       "duration_ms": 155744,
       "name": "So Divine",
       "url": "https://open.spotify.com/track/4c6wcbbG8NrOTNPJewWdUT"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "The Heat",
+        "url": "https://open.spotify.com/album/4AhkCXgAoORJ8k8CrlZ0tt"
+      },
+      "artists": [
+        {
+          "name": "Stephen Stanley",
+          "url": "https://open.spotify.com/artist/5uGLuPqfATGbvk6shtjDoX"
+        }
+      ],
+      "duration_ms": 213717,
+      "name": "The Heat",
+      "url": "https://open.spotify.com/track/0J8E3NeNAQK726HEuet8nM"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1771,22 +1771,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Summer '24",
-        "url": "https://open.spotify.com/album/71BjrIMnTqRayN5pm5b3mt"
-      },
-      "artists": [
-        {
-          "name": "Rock City Worship",
-          "url": "https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB"
-        }
-      ],
-      "duration_ms": 138947,
-      "name": "Move",
-      "url": "https://open.spotify.com/track/2zFuw2F2ryWdseOeVILZlN"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "Steady",
         "url": "https://open.spotify.com/album/02Q11OcOgZz90H5MWrGkoq"
       },
@@ -1799,6 +1783,22 @@
       "duration_ms": 167065,
       "name": "Steady",
       "url": "https://open.spotify.com/track/6Tbgv6lIzTGPsXlTIBvb1E"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "Summer '24",
+        "url": "https://open.spotify.com/album/71BjrIMnTqRayN5pm5b3mt"
+      },
+      "artists": [
+        {
+          "name": "Rock City Worship",
+          "url": "https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB"
+        }
+      ],
+      "duration_ms": 138947,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/2zFuw2F2ryWdseOeVILZlN"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1819,22 +1819,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Every Reason To Believe",
-        "url": "https://open.spotify.com/album/2ZklKbBKZrgTgfgVXBBmzA"
-      },
-      "artists": [
-        {
-          "name": "Jordan St. Cyr",
-          "url": "https://open.spotify.com/artist/4RbkVdTJEHZEfppvxBD6Il"
-        }
-      ],
-      "duration_ms": 198649,
-      "name": "Every Reason To Believe",
-      "url": "https://open.spotify.com/track/79RFG7vkG7oV5Vnakb2wsw"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "wake up",
         "url": "https://open.spotify.com/album/1Pnu2EthKCf1TTFkecWL4c"
       },
@@ -1847,6 +1831,22 @@
       "duration_ms": 186558,
       "name": "wake up",
       "url": "https://open.spotify.com/track/1qzWO4HCAMVwGEHaoqhnLb"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "Every Reason To Believe",
+        "url": "https://open.spotify.com/album/2ZklKbBKZrgTgfgVXBBmzA"
+      },
+      "artists": [
+        {
+          "name": "Jordan St. Cyr",
+          "url": "https://open.spotify.com/artist/4RbkVdTJEHZEfppvxBD6Il"
+        }
+      ],
+      "duration_ms": 198649,
+      "name": "Every Reason To Believe",
+      "url": "https://open.spotify.com/track/79RFG7vkG7oV5Vnakb2wsw"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1867,6 +1867,22 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
+        "name": "give & take",
+        "url": "https://open.spotify.com/album/7ufigBepuzBwx2TDA5lgWC"
+      },
+      "artists": [
+        {
+          "name": "Jervis Campbell",
+          "url": "https://open.spotify.com/artist/31Bh5G3Q9JzwqPpHDLIQtW"
+        }
+      ],
+      "duration_ms": 206719,
+      "name": "give & take",
+      "url": "https://open.spotify.com/track/5zjbwZNZn7vNdb6ep4Xszq"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
         "name": "MAKE YOU PROUD",
         "url": "https://open.spotify.com/album/5fI0ZbOfLLySzFKjk61ixG"
       },
@@ -1883,22 +1899,6 @@
       "duration_ms": 160206,
       "name": "MAKE YOU PROUD",
       "url": "https://open.spotify.com/track/68nkJK0b33tAwGuB6Lmuky"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
-        "name": "give & take",
-        "url": "https://open.spotify.com/album/7ufigBepuzBwx2TDA5lgWC"
-      },
-      "artists": [
-        {
-          "name": "Jervis Campbell",
-          "url": "https://open.spotify.com/artist/31Bh5G3Q9JzwqPpHDLIQtW"
-        }
-      ],
-      "duration_ms": 206719,
-      "name": "give & take",
-      "url": "https://open.spotify.com/track/5zjbwZNZn7vNdb6ep4Xszq"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -1939,22 +1939,6 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Why Do You Love Me?",
-        "url": "https://open.spotify.com/album/3TTlVAQ3LDSvpg3uO6fWkh"
-      },
-      "artists": [
-        {
-          "name": "Gable Price and Friends",
-          "url": "https://open.spotify.com/artist/6d9rhdwIVsqblUFXu7qEBp"
-        }
-      ],
-      "duration_ms": 248820,
-      "name": "Why Do You Love Me?",
-      "url": "https://open.spotify.com/track/5Gmwolvg550hVuwAvSgnPe"
-    },
-    {
-      "added_at": "2026-12-07 12:00:26",
-      "album": {
         "name": "More And More",
         "url": "https://open.spotify.com/album/4DJBMoHwklraaGAu99Memr"
       },
@@ -1967,6 +1951,22 @@
       "duration_ms": 210466,
       "name": "More And More",
       "url": "https://open.spotify.com/track/2nVp6GTqaTxO9GLmcqwEWd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:26",
+      "album": {
+        "name": "Why Do You Love Me?",
+        "url": "https://open.spotify.com/album/3TTlVAQ3LDSvpg3uO6fWkh"
+      },
+      "artists": [
+        {
+          "name": "Gable Price and Friends",
+          "url": "https://open.spotify.com/artist/6d9rhdwIVsqblUFXu7qEBp"
+        }
+      ],
+      "duration_ms": 248820,
+      "name": "Why Do You Love Me?",
+      "url": "https://open.spotify.com/track/5Gmwolvg550hVuwAvSgnPe"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -2279,18 +2279,22 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "WILD!",
-        "url": "https://open.spotify.com/album/50U3RqucJhkAvcvoO4zMfD"
+        "name": "Circles",
+        "url": "https://open.spotify.com/album/0MTTQdryI7nUrBJUklNq2D"
       },
       "artists": [
         {
-          "name": "Chris Ekiss",
-          "url": "https://open.spotify.com/artist/0ogIYYp8HZ4OA6g6L0DSty"
+          "name": "Hunter Plake",
+          "url": "https://open.spotify.com/artist/7dToZgn1tZjiCKeT1y60zw"
+        },
+        {
+          "name": "Ryan Ellis",
+          "url": "https://open.spotify.com/artist/7mkCeiRcySEQSSAMYbud5C"
         }
       ],
-      "duration_ms": 210000,
-      "name": "WILD!",
-      "url": "https://open.spotify.com/track/1D9gi1TwubKCnsd3ppHoah"
+      "duration_ms": 120000,
+      "name": "Circles",
+      "url": "https://open.spotify.com/track/0XZZ9dXJ48ddQfWBaMuool"
     },
     {
       "added_at": "2026-12-07 12:00:26",
@@ -2315,22 +2319,18 @@
     {
       "added_at": "2026-12-07 12:00:26",
       "album": {
-        "name": "Circles",
-        "url": "https://open.spotify.com/album/0MTTQdryI7nUrBJUklNq2D"
+        "name": "WILD!",
+        "url": "https://open.spotify.com/album/50U3RqucJhkAvcvoO4zMfD"
       },
       "artists": [
         {
-          "name": "Hunter Plake",
-          "url": "https://open.spotify.com/artist/7dToZgn1tZjiCKeT1y60zw"
-        },
-        {
-          "name": "Ryan Ellis",
-          "url": "https://open.spotify.com/artist/7mkCeiRcySEQSSAMYbud5C"
+          "name": "Chris Ekiss",
+          "url": "https://open.spotify.com/artist/0ogIYYp8HZ4OA6g6L0DSty"
         }
       ],
-      "duration_ms": 120000,
-      "name": "Circles",
-      "url": "https://open.spotify.com/track/0XZZ9dXJ48ddQfWBaMuool"
+      "duration_ms": 210000,
+      "name": "WILD!",
+      "url": "https://open.spotify.com/track/1D9gi1TwubKCnsd3ppHoah"
     },
     {
       "added_at": "2026-12-07 12:00:26",

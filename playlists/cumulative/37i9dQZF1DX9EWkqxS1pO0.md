@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: Öykü
 
-521 songs - 1 day 2 hr 50 min
+522 songs - 1 day 2 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -223,7 +223,7 @@
 | [Harabeyim](https://open.spotify.com/track/3DilVCaqB9uWCXreTAJvjG) | [Ayberk Serin](https://open.spotify.com/artist/1Q8rbtdvSoGQj33lP2HcJF) | [Harabeyim](https://open.spotify.com/album/3NoyGdQPzxEGF3roKzLosS) | 2:58 | 2024-06-20 | 2026-12-01 |
 | [Harap](https://open.spotify.com/track/1oUVdmg9KHU3RL61GSipXw) | [Aybüke Albere](https://open.spotify.com/artist/5OmWf1TAIgZqyviJCCY2rq) | [Harap](https://open.spotify.com/album/3TlTbhjrgbCqTVQYyZmgRc) | 2:24 | 2025-04-18 | 2025-07-18 |
 | [Hayal Etmek Güzel \- Surf Arabesk 1.3](https://open.spotify.com/track/2ETGa2vlZx4UBySs8S9qum) | [Fırat Ağacık](https://open.spotify.com/artist/0jvlsSg7s79GNOp79a7CUb), [Abkountry](https://open.spotify.com/artist/5aqQNbKTyAIbtWysPRhF2S) | [Hayal Etmek Güzel \(Surf Arabesk 1.3\)](https://open.spotify.com/album/1XxwfbQ5Km783RjWnm72HL) | 4:29 | 2024-06-20 | 2026-01-30 |
-| [hayal meyal](https://open.spotify.com/track/5kmKGhtUcSCdi4FnzcHOvh) | [Lemur](https://open.spotify.com/artist/2RIiU7SGfRiqtv4cW45oma) | [yeniden](https://open.spotify.com/album/2ZiRAcNtdZyJyTv1xXpQer) | 3:43 | 2026-11-03 |  |
+| [hayal meyal](https://open.spotify.com/track/5kmKGhtUcSCdi4FnzcHOvh) | [Lemur](https://open.spotify.com/artist/2RIiU7SGfRiqtv4cW45oma) | [yeniden](https://open.spotify.com/album/2ZiRAcNtdZyJyTv1xXpQer) | 3:43 | 2026-11-03 | 2026-12-09 |
 | [Hayran](https://open.spotify.com/track/7w3J1DNzTMGQLcgps5iDGO) | [Ege Can Sal](https://open.spotify.com/artist/20mkFP4AY47MtOJ39fP0bX) | [Hayran](https://open.spotify.com/album/5E7qFRELNfuGFoVy5ABB75) | 1:56 | 2025-03-06 | 2025-05-02 |
 | [HAYRAN](https://open.spotify.com/track/6D4UduWC97tRdqQlaal2EI) | [Radikal](https://open.spotify.com/artist/16CDaDlBd2bji8I4Ck1iuV) | [HAYRAN](https://open.spotify.com/album/1yGkCrgghH7UJgMalYTSka) | 2:43 | 2026-06-18 | 2026-09-23 |
 | [Hayran](https://open.spotify.com/track/46achL0ohwWzbyC4VvNR01) | [Zeki Arkun](https://open.spotify.com/artist/0o370GMjPTWUz6gv8lasfs) | [Hayran](https://open.spotify.com/album/6oFOEKBQnaHhNcQTKUv7vk) | 2:12 | 2025-01-09 | 2025-07-18 |
@@ -328,6 +328,7 @@
 | [Olurum Beter](https://open.spotify.com/track/48cCrX9cc2Ho6k1p7ER3EO) | [Konuya Fransız](https://open.spotify.com/artist/2qyTHYcgc74oHaow97ZKhx) | [Olurum Beter](https://open.spotify.com/album/2rmS7QauXVwaUbqu2W7pSU) | 2:27 | 2025-02-27 | 2025-03-28 |
 | [Onu da Hiç Silemedim Bir Anısı Var](https://open.spotify.com/track/7F5UtoioUJvUjMUkE6GnPi) | [TurkodiRoma](https://open.spotify.com/artist/5ms13kENAqc7SAFQvPQz7L) | [Onu da Hiç Silemedim Bir Anısı Var](https://open.spotify.com/album/2ptbJBBhBDpgIUhw10x0qg) | 2:36 | 2024-07-12 | 2026-10-01 |
 | [Oyuncak](https://open.spotify.com/track/1e8ftbyvIZMSljc3PDtsVs) | [Yeşim Farah](https://open.spotify.com/artist/1e0Dfiy3bhhrleJTYBvSmV) | [Oyuncak](https://open.spotify.com/album/4dDLUMR80OfiwjBs5QB0kt) | 3:10 | 2025-02-20 | 2025-05-20 |
+| [Parılda](https://open.spotify.com/track/0iuNJoLfZG3jyWYx7tkWFp) | [Shebolyn](https://open.spotify.com/artist/6wSqtKCBB7NMOdz9AbWo55) | [Parılda](https://open.spotify.com/album/09PJahTfjn7FsdeWvtftV2) | 3:30 | 2026-12-08 |  |
 | [Pia, yürüyüş, biraz sessizlik part II](https://open.spotify.com/track/58dwalXFw2zvyztFq7wtYP) | [Hemsaye](https://open.spotify.com/artist/5xrMezXoydBbQjsndjpN0Q) | [Zerdali Ağacı](https://open.spotify.com/album/2nyBaz8xXNmetuOko2KLxj) | 3:42 | 2026-12-01 |  |
 | [Pusula](https://open.spotify.com/track/3yffHRoHiPAzSGqUVvD7E4) | [Cansu](https://open.spotify.com/artist/1cON9rWSKEU0GkgPdnvwvA) | [Pusula](https://open.spotify.com/album/5CJYt9LcW1Gxj14LH1NFGa) | 3:06 | 2026-05-22 | 2026-09-16 |
 | [Reluctant Shadow](https://open.spotify.com/track/3XEBDlmpT2iVtBIdueny0O) | [Ozan Tekin](https://open.spotify.com/artist/2qqYHg0fp5vMzjipmOsnez) | [Parçalar](https://open.spotify.com/album/7jcu35ZOUa1Zl3MPomWTCu) | 3:40 | 2026-11-24 |  |

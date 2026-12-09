@@ -1,12 +1,12 @@
 {
   "description": "Your home for the hottest in Arabic pop\nCover: Ramy Sabry",
-  "num_followers": 604129,
+  "num_followers": 604156,
   "original_name": "Yalla ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOyh0sifY9jhJqwtGs+7y1FrUT5m",
+  "snapshot_id": "AAAAABX2uD5nRm6Bv/xAnOFXNoarVUqz",
   "tracks": [
     {
       "added_at": "2026-12-02 08:04:12",
@@ -365,6 +365,22 @@
       "url": "https://open.spotify.com/track/1GkBG6kv0tDEDALIG7NR2K"
     },
     {
+      "added_at": "2026-11-24 12:11:15",
+      "album": {
+        "name": "Supernova",
+        "url": "https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh"
+      },
+      "artists": [
+        {
+          "name": "Cairokee",
+          "url": "https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK"
+        }
+      ],
+      "duration_ms": 174702,
+      "name": "Tata Tata",
+      "url": "https://open.spotify.com/track/2bkydajJOJ4tEpJPpbfetU"
+    },
+    {
       "added_at": "2026-11-09 06:02:37",
       "album": {
         "name": "\u062e\u064a\u0628\u062a \u062a\u0648\u0642\u0639\u0627\u062a\u0643",
@@ -617,6 +633,38 @@
       "url": "https://open.spotify.com/track/5oPC64i6f85E7NkyImgKP9"
     },
     {
+      "added_at": "2026-12-08 15:22:25",
+      "album": {
+        "name": "\u0623\u062d\u0644\u0627\u0645 \u0645\u0627 \u062a\u062d\u0642\u0642\u062a\u0634",
+        "url": "https://open.spotify.com/album/5ulb57VEcynop87Fgp6l7z"
+      },
+      "artists": [
+        {
+          "name": "Maha Ftouni",
+          "url": "https://open.spotify.com/artist/2alZWWB8btL8F9NCeoR1Xn"
+        }
+      ],
+      "duration_ms": 225000,
+      "name": "\u0623\u062d\u0644\u0627\u0645 \u0645\u0627 \u062a\u062d\u0642\u0642\u062a\u0634",
+      "url": "https://open.spotify.com/track/4eX6jhQeLhbUR2tVu5h7hy"
+    },
+    {
+      "added_at": "2026-12-08 15:22:25",
+      "album": {
+        "name": "Yemken",
+        "url": "https://open.spotify.com/album/0WGk7U2kit87k6NG7RBegy"
+      },
+      "artists": [
+        {
+          "name": "Adam",
+          "url": "https://open.spotify.com/artist/2VXNaPH6tQXdoLbU3PrRVz"
+        }
+      ],
+      "duration_ms": 169969,
+      "name": "Yemken",
+      "url": "https://open.spotify.com/track/0TxHFK6dWMKbGte974Vie8"
+    },
+    {
       "added_at": "2026-11-09 06:02:37",
       "album": {
         "name": "Tayeh Fel Amaken",
@@ -683,22 +731,6 @@
     {
       "added_at": "2026-11-09 06:02:37",
       "album": {
-        "name": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
-        "url": "https://open.spotify.com/album/6yvANh5NaOqE3H6HsTQJD0"
-      },
-      "artists": [
-        {
-          "name": "Lege-Cy",
-          "url": "https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9"
-        }
-      ],
-      "duration_ms": 180618,
-      "name": "3alam Kadaba - From The TV Series Ma Trah Lays Kama Ybdo",
-      "url": "https://open.spotify.com/track/2aLNH70Up5k1lnQXwkqzaW"
-    },
-    {
-      "added_at": "2026-11-09 06:02:37",
-      "album": {
         "name": "Sammaouny",
         "url": "https://open.spotify.com/album/3kdDQxglL8c1lqOKD8JNwT"
       },
@@ -749,20 +781,36 @@
       "url": "https://open.spotify.com/track/58DJLmUMbOlUCwv7XNaIKP"
     },
     {
-      "added_at": "2026-11-24 12:11:15",
+      "added_at": "2026-11-09 06:02:37",
       "album": {
-        "name": "Supernova",
-        "url": "https://open.spotify.com/album/6bMRDWTllCiFBjlbVwiKUh"
+        "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
+        "url": "https://open.spotify.com/album/7IVWERFu8EVQuPMCOXRMBU"
       },
       "artists": [
         {
-          "name": "Cairokee",
-          "url": "https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK"
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
         }
       ],
-      "duration_ms": 174702,
-      "name": "Tata Tata",
-      "url": "https://open.spotify.com/track/2bkydajJOJ4tEpJPpbfetU"
+      "duration_ms": 236000,
+      "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
+      "url": "https://open.spotify.com/track/7wXCvrSJxHVH0uEAzyY1Ct"
+    },
+    {
+      "added_at": "2026-11-09 06:02:37",
+      "album": {
+        "name": "3alam Kadaba (From The TV Series Ma Trah Lays Kama Ybdo)",
+        "url": "https://open.spotify.com/album/6yvANh5NaOqE3H6HsTQJD0"
+      },
+      "artists": [
+        {
+          "name": "Lege-Cy",
+          "url": "https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9"
+        }
+      ],
+      "duration_ms": 180618,
+      "name": "3alam Kadaba - From The TV Series Ma Trah Lays Kama Ybdo",
+      "url": "https://open.spotify.com/track/2aLNH70Up5k1lnQXwkqzaW"
     },
     {
       "added_at": "2026-11-09 06:02:37",
@@ -787,22 +835,6 @@
       "duration_ms": 192972,
       "name": "WALA MEEN",
       "url": "https://open.spotify.com/track/7dlcdKBhZfmK7GrMRIQJid"
-    },
-    {
-      "added_at": "2026-11-09 06:02:37",
-      "album": {
-        "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
-        "url": "https://open.spotify.com/album/7IVWERFu8EVQuPMCOXRMBU"
-      },
-      "artists": [
-        {
-          "name": "Ramy Sabry",
-          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
-        }
-      ],
-      "duration_ms": 236000,
-      "name": "\u0627\u0644\u062d\u0628 \u0639\u064a\u0628\u0646\u0627",
-      "url": "https://open.spotify.com/track/7wXCvrSJxHVH0uEAzyY1Ct"
     },
     {
       "added_at": "2026-12-08 06:00:18",

@@ -2,9 +2,9 @@
 
 ### [Fresh Finds Thailand](https://open.spotify.com/playlist/37i9dQZF1DWSLboKmA6wlS)
 
-> เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: Yellow Butter Cult\. Artwork: Isu Kim
+> เพลงใหม่ที่ดีที่สุดจากศิลปินรุ่นใหม่ คัดสรรโดยบรรณาธิการ Spotify\. ศิลปิน: TUF\. Artwork: Isu Kim
 
-2,718 songs - 7 day 2 hr 32 min
+2,721 songs - 7 day 2 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -206,7 +206,7 @@
 | [Go Out](https://open.spotify.com/track/34k88WHxuyyA4LcUJrrbgA) | [WHALJAY](https://open.spotify.com/artist/00DQn2x4PUykmPHF8EVpYy) | [Go Out](https://open.spotify.com/album/4KxKvBEjpSz3aBf4HQmrFv) | 2:26 | 2025-04-10 | 2025-05-16 |
 | [GONE WRONG](https://open.spotify.com/track/0fMUKWa2f8k08C63fvgTS0) | [PANNAGUS](https://open.spotify.com/artist/3hKi4HjosQk2QDyG3VF5CG) | [GONE WRONG](https://open.spotify.com/album/31ipuIIvVmKmatUi1toIPc) | 3:51 | 2022-09-29 | 2023-03-18 |
 | [Good Time](https://open.spotify.com/track/7vE205Rf0HGJp64nksjjvZ) | [TANGMO](https://open.spotify.com/artist/6Q13eKwpcbmEwhUEGwWapB) | [Good Time](https://open.spotify.com/album/1NhR4vTpstGZOa0WSDAe6F) | 3:23 | 2024-10-18 | 2024-11-02 |
-| [Goodguy](https://open.spotify.com/track/3Eml3iMmwTWQcSrHRAOtui) | [Saturn's Light](https://open.spotify.com/artist/51o9Htq8zltnyHIK6cZ7Fe) | [Goodguy](https://open.spotify.com/album/5t9POAD3W9UglxX550zgsU) | 3:42 | 2026-08-05 |  |
+| [Goodguy](https://open.spotify.com/track/3Eml3iMmwTWQcSrHRAOtui) | [Saturn's Light](https://open.spotify.com/artist/51o9Htq8zltnyHIK6cZ7Fe) | [Goodguy](https://open.spotify.com/album/5t9POAD3W9UglxX550zgsU) | 3:42 | 2026-08-05 | 2026-12-09 |
 | [Greenhill](https://open.spotify.com/track/007LRk3HvJA9k4x3reJdyI) | [Alley1Records](https://open.spotify.com/artist/0Ge7vZsY9sVvVUa11895Yv), [Max Jenmana](https://open.spotify.com/artist/5nkD00FEf53rM9s4v33uFx) | [Greenhill](https://open.spotify.com/album/1cICOWyPSzu3NxyZFfykVw) | 3:20 | 2025-05-22 | 2025-08-08 |
 | [GROW](https://open.spotify.com/track/1IH6q8Uq572OF0hjb5dLDu) | [TARO SHATREE](https://open.spotify.com/artist/7Fp8E0v6sJCSw9V3ziQUOr) | [GROW](https://open.spotify.com/album/4zlUTqgqOXbK4Yx2Ieryyh) | 3:37 | 2023-08-04 | 2023-09-23 |
 | [Grow Up](https://open.spotify.com/track/3ppG8gDrlYoixra8G6xjpj) | [wake by woof](https://open.spotify.com/artist/3RFxP63cZb4a1QvpHWNPGj) | [Grow Up Single](https://open.spotify.com/album/5t0RBam7RXucWVnfKfH1JL) | 4:17 | 2025-09-05 | 2025-09-27 |
@@ -432,6 +432,7 @@
 | [Retweet \(X\)](https://open.spotify.com/track/2FZES0ETTQIlF3MwpxJRsD) | [BEYANO](https://open.spotify.com/artist/0v3iwezJNNuDaZ6AoJvRs5) | [Retweet \(X\)](https://open.spotify.com/album/0CJWjBn4ZhVPyfa1UtpkND) | 3:21 | 2024-11-15 | 2024-11-30 |
 | [RIDE](https://open.spotify.com/track/2oCaQGWZvsUngjxG6AEfkK) | [PART KIERAN](https://open.spotify.com/artist/3e5rFwjur72qL4xpZNJqPX) | [RIDE](https://open.spotify.com/album/3fkaKfoAIhsW63MVdH3JXr) | 2:55 | 2024-11-22 | 2024-12-21 |
 | [RIZZ](https://open.spotify.com/track/5pFQja7JHDBHqjcZHkdxNE) | [THIRD](https://open.spotify.com/artist/2rznKFXxZ6t2xZ9lAJY2xK) | [RIZZ](https://open.spotify.com/album/7lB0sQUVucVGKnOOdUeBPU) | 2:37 | 2025-05-15 | 2025-05-30 |
+| [Roller Coaster](https://open.spotify.com/track/4EpVFpMcWO8t5gdYUPDwyZ) | [LnE](https://open.spotify.com/artist/6AXjaqj60tdcGrrfXODFFO) | [Roller Coaster](https://open.spotify.com/album/0wHnDr1Z3bqtNhLN1q5yF4) | 2:51 | 2026-12-09 |  |
 | [ROLLER COASTER](https://open.spotify.com/track/06kmAHFYhvEBqBH97tBvfO) | [MEEPOOH](https://open.spotify.com/artist/6m6obXYeSAepfEH0nwGhHa), [ALALA](https://open.spotify.com/artist/5GY9bf48Z59vy7dcwbn7yt) | [HOTEL FOX](https://open.spotify.com/album/79MVUDODQLSKrnGEOxqhuu) | 3:17 | 2023-02-02 | 2023-02-25 |
 | [ROULETTE](https://open.spotify.com/track/3q7NEyNVAA7SvgR9glnV3K) | [INC MATAWEE](https://open.spotify.com/artist/2pGlpKAhNMQRDy1pwtNJcg) | [ROULETTE](https://open.spotify.com/album/2bzjk8AxeAeTJm7yWiaPqC) | 2:47 | 2026-02-20 | 2026-03-06 |
 | [SADTURDAY \(วันเสาร์เหงาจัง\)](https://open.spotify.com/track/2JknikoyerhIjc2pbYASMZ) | [Tong Tanaporn](https://open.spotify.com/artist/4XnOjIAOZrXVitynn3sIr3) | [SADTURDAY \(วันเสาร์เหงาจัง\)](https://open.spotify.com/album/1rSDLb7Uedui0LifGuknwP) | 3:39 | 2022-12-16 | 2022-12-24 |
@@ -823,6 +824,7 @@
 | [คำพูดมากมาย ความหมายเท่าเดิม](https://open.spotify.com/track/1nKL72CGKcNEOREqNGpAHO) | [JJPERR](https://open.spotify.com/artist/47FXfjKh07G2XnEqBLh0z1) | [คำพูดมากมาย ความหมายเท่าเดิม](https://open.spotify.com/album/5xfd6ojz763eTtk1IXpfJL) | 4:10 | 2024-03-24 | 2024-03-30 |
 | [คำลงท้าย](https://open.spotify.com/track/0sM8xMbKSG5CJR0MLBAhUw) | [BURN \(วงเบิร์น\)](https://open.spotify.com/artist/507j4bNt4aMydIyFzjBcnn) | [คำลงท้าย](https://open.spotify.com/album/5Ko8csySIZsg79NmhCgJFU) | 3:18 | 2024-04-26 | 2024-05-18 |
 | [คำสุดท้าย \(Last Word\)](https://open.spotify.com/track/04zlNcU2Gf0UsDt68CyfuI) | [Phafun](https://open.spotify.com/artist/6G8fi0nQ1u1PzZrLyjl5n6) | [Memories\(a\)](https://open.spotify.com/album/6jH3Ge0GhtOfNZdoAHvKdN) | 4:39 | 2024-11-22 | 2024-11-30 |
+| [คำอธิษฐาน \(my answer\)](https://open.spotify.com/track/7EjBdNzf3SvDyMOwD1Pghh) | [bibeam](https://open.spotify.com/artist/3UgKFFdyxAIiyv92icRORz) | [คำอธิษฐาน \(my answer\)](https://open.spotify.com/album/4Vh09DqvSu0aVcHAIhY6nu) | 4:04 | 2026-12-09 |  |
 | [คำเสมือน](https://open.spotify.com/track/2tXvDuWVyWiKcEOjOWWMBd) | [Heartbreak Kids](https://open.spotify.com/artist/7xA3ubZpjTWaoslvvtSC4i) | [คำเสมือน](https://open.spotify.com/album/1Of6BwedCjw0oPkzexPsdz) | 4:50 | 2025-04-24 | 2026-01-15 |
 | [คิด\(Kiss\)ถึง](https://open.spotify.com/track/3CCrUxZtsBPBmLUfynYjg3) | [Cosmos Sun](https://open.spotify.com/artist/3PbfbQRl1mNTooWMrNu3TN) | [คิด\(Kiss\)ถึง](https://open.spotify.com/album/720zbBNq6djkBwVdPhjLwI) | 3:45 | 2025-02-27 | 2025-03-21 |
 | [คิดจะไปก็ไป \(It was never me\)](https://open.spotify.com/track/4grltHUxN9I9Av69H9tfJi) | [WINNING](https://open.spotify.com/artist/0O8xugIMlXx64eukbqYVgc) | [คิดจะไปก็ไป \(It was never me\)](https://open.spotify.com/album/2pi4uVwZB3FEgXuIfxLdKQ) | 3:03 | 2026-05-06 |  |
@@ -880,7 +882,7 @@
 | [งานเต้นรำ](https://open.spotify.com/track/2FgaZY25m9KM0VmTtLcaNT) | [FXXNZ](https://open.spotify.com/artist/1IbFdmLWm1oYUDaXoczX1u) | [งานเต้นรำ](https://open.spotify.com/album/2y8b7I8TJZnYWeQJy4Qiig) | 4:07 | 2023-04-21 | 2023-04-29 |
 | [จงกลม \(Jongglom\)](https://open.spotify.com/track/08NR0qlrc2rjGmP60oS4vL) | [TOFFE](https://open.spotify.com/artist/2seAV47mn1Z0NnjI78vLPn) | [จงกลม \(Jongglom\)](https://open.spotify.com/album/5hsy4WQbZTWW0V47kFuXex) | 3:24 | 2023-03-10 | 2023-03-25 |
 | [จดหมายลา](https://open.spotify.com/track/0jhor4mod9sOBKUjSf9UbU) | [Fields](https://open.spotify.com/artist/4GxX7BUiAWCXraFHQ1j5rZ) | [จดหมายลา](https://open.spotify.com/album/1CJFf4x6QaHzwXjYQlxiTz) | 6:41 | 2022-11-11 | 2022-12-24 |
-| [จนกว่า \(until dawn\)](https://open.spotify.com/track/4eP0HWZAqu5ZJJJta6gJHZ) | [ANIMAL WILL MADE](https://open.spotify.com/artist/5PKynxqfDefd9ekUsAWmjp) | [จนกว่า \(until dawn\)](https://open.spotify.com/album/6lxkpjWnJmAOMW7rW4eGyH) | 3:50 | 2026-11-04 |  |
+| [จนกว่า \(until dawn\)](https://open.spotify.com/track/4eP0HWZAqu5ZJJJta6gJHZ) | [ANIMAL WILL MADE](https://open.spotify.com/artist/5PKynxqfDefd9ekUsAWmjp) | [จนกว่า \(until dawn\)](https://open.spotify.com/album/6lxkpjWnJmAOMW7rW4eGyH) | 3:50 | 2026-11-04 | 2026-12-09 |
 | [จนกว่าจะรู้ \(Hurt Me So Good\)](https://open.spotify.com/track/3jYkKZFlAMUJx3HWdY4cT2) | [FRANK.KY](https://open.spotify.com/artist/0sA2rsxgdSRiIemXWaP7SU) | [Hurt Me So Good](https://open.spotify.com/album/4bZwAHQXvDzk7pIBiLcY0F) | 4:03 | 2025-10-17 | 2025-10-25 |
 | [จนกว่าจะเช้า](https://open.spotify.com/track/1bv1VNmlhC3XHAzbow2Pz0) | [Neay Pichayaporn](https://open.spotify.com/artist/1uVen5gcgq7nv3a6ycc3yb) | [จนกว่าจะเช้า](https://open.spotify.com/album/7F5L2tKMIGGG8sqsstcPV5) | 4:25 | 2022-12-23 | 2023-02-25 |
 | [จนลืมไปว่าฉัน..](https://open.spotify.com/track/7hqnbHXT2jgWhEExrYuXAp) | [Goofy Glasses](https://open.spotify.com/artist/4aEnphaAdk7T24VMJm7Ouo) | [จนลืมไปว่าฉัน..](https://open.spotify.com/album/7wUz4TmoPNUbgnwkDiSqld) | 5:05 | 2025-07-17 | 2025-12-05 |
@@ -1744,7 +1746,7 @@
 | [ลืมเพื่อน](https://open.spotify.com/track/5F4yL1WHDhMsQ4tHy0EEmZ) | [Soulnist](https://open.spotify.com/artist/5qKQrWMzUX6uqcD7rAJXrs) | [ลืมเพื่อน](https://open.spotify.com/album/0XxrBqUBJKu8Rc404aCRkz) | 3:52 | 2023-11-17 | 2024-04-12 |
 | [ลืมได้ก็คงดี](https://open.spotify.com/track/2qPfwiwEiSVt0xqvFFIBiJ) | [Weeed Bomb](https://open.spotify.com/artist/71tVOqttMufXBW90RjZNoF) | [ลืมได้ก็คงดี](https://open.spotify.com/album/620KelJBebMn7Cu0DaH3cU) | 4:06 | 2024-12-13 | 2025-01-25 |
 | [ลืมไม่เก่ง \(Noob\)](https://open.spotify.com/track/7ymdYYx8ytYL6kZ1gaeMBr) | [PAiNT G](https://open.spotify.com/artist/5vVTDeMkR1LYU6N7EL8ic7) | [ลืมไม่เก่ง \(Noob\)](https://open.spotify.com/album/4Pd9jpBXZjLVXAsUcifVVw) | 3:44 | 2024-05-17 | 2024-07-02 |
-| [ลืมไม่ได้เลย \(REMAIN\)](https://open.spotify.com/track/6qhrDusoNxk7qiviPPircC) | [KICK](https://open.spotify.com/artist/7IxMZyAkAQGySDiKfWhWBy), [WPPER](https://open.spotify.com/artist/2qJ5MVqne3pml03CvtmDvd) | [ลืมไม่ได้เลย \(REMAIN\)](https://open.spotify.com/album/29nH88eOEVt3BBbjTsfW9X) | 4:30 | 2026-05-06 |  |
+| [ลืมไม่ได้เลย \(REMAIN\)](https://open.spotify.com/track/6qhrDusoNxk7qiviPPircC) | [KICK](https://open.spotify.com/artist/7IxMZyAkAQGySDiKfWhWBy), [WPPER](https://open.spotify.com/artist/2qJ5MVqne3pml03CvtmDvd) | [ลืมไม่ได้เลย \(REMAIN\)](https://open.spotify.com/album/29nH88eOEVt3BBbjTsfW9X) | 4:30 | 2026-05-06 | 2026-12-09 |
 | [ลูกคนรวย \(Spoiled\)](https://open.spotify.com/track/0WiRUKd8c4yaJ77IINiLJK) | [SOUR SAUCE](https://open.spotify.com/artist/4NyGO0K6zb7GFrDlQ16Nbn) | [ลูกคนรวย \(Spoiled\)](https://open.spotify.com/album/1H84FP4QzRqvj1BZYG855v) | 3:26 | 2026-03-20 | 2026-05-07 |
 | [ลูกคุณป้า \(Dear Auntie\)](https://open.spotify.com/track/2OVqm283mBYdUYA2syCnRx) | [ily](https://open.spotify.com/artist/5q4T1AsSVEUkeglFsIAvre) | [ลูกคุณป้า \(Dear Auntie\)](https://open.spotify.com/album/3oHmTwXN2TWviyJY4lr6VH) | 2:30 | 2025-10-10 | 2025-10-18 |
 | [ลูป](https://open.spotify.com/track/3DMHVEmRShb6amm8jNLBKc) | [Paks](https://open.spotify.com/artist/2YV9gw9wdpbCZpBUI7ukDz) | [ลูป](https://open.spotify.com/album/0hWSSRNwUsQGaL10svK6HQ) | 2:59 | 2024-07-01 | 2024-07-20 |
@@ -2351,6 +2353,7 @@
 | [เหงื่อไหล \(SWEAT\)](https://open.spotify.com/track/0S9nuh0rQ9JXbBMiRdKwfK) | [Top Piyawat](https://open.spotify.com/artist/71m4LLBxWq8qffIpb98r4F) | [เหงื่อไหล \(SWEAT\)](https://open.spotify.com/album/1EkO7WHy5l8wbbQieLFRaN) | 3:24 | 2023-02-10 | 2023-02-18 |
 | [เหตุผลข้อเดียว \(I Mean\)](https://open.spotify.com/track/7mhv19fY8rvuuIey7mrwD2) | [NEVONE](https://open.spotify.com/artist/04iMi6PaEHR1pbgh5LK8nZ) | [เหตุผลข้อเดียว \(I Mean\)](https://open.spotify.com/album/3GQ88RTjXv4YvbdzUsX7nl) | 3:18 | 2024-07-12 | 2024-07-27 |
 | [เหตุผลที่ยืนอยู่ตรงนี้](https://open.spotify.com/track/1NgpENFDgv7Lwk4etheNlF) | [ปืน เนติ](https://open.spotify.com/artist/66VJC8N2Un1fvJtd8IyOIk) | [เหตุผลที่ยืนอยู่ตรงนี้](https://open.spotify.com/album/2OlI4ZxHe0YeQXrPiVMJiK) | 4:07 | 2024-09-27 | 2024-10-19 |
+| [เหนื่อย \(T\_T\)](https://open.spotify.com/track/5VBI8YjCmlhVZQlI43Qfmg) | [TUF](https://open.spotify.com/artist/7LnQzpvvWIJGTtuwmyuWiz) | [เหนื่อย \(T\_T\)](https://open.spotify.com/album/6rjZvgxc2tNGvkPMrFVwc6) | 3:54 | 2026-12-09 |  |
 | [เหมียว \(Flying Wallenda\)](https://open.spotify.com/track/290bvJihy6Bt65CnGri2iM) | [ดรุณเกษม \(Happy Children\)](https://open.spotify.com/artist/2ogKF4sS0PP8MvX55zHfzc) | [เหมียว \(Flying Wallenda\)](https://open.spotify.com/album/3dSwXFhb534poyeLWYMvzd) | 3:04 | 2023-05-26 | 2023-06-24 |
 | [เหมือนดอกไม้ \(FLOWERs\)](https://open.spotify.com/track/16uNOkHVhWrjFeq9PbhW6h) | [THE HALF MOONs](https://open.spotify.com/artist/2eR1B1z491xHFXpw5hN4tx) | [เหมือนดอกไม้ \(FLOWERs\)](https://open.spotify.com/album/2YeTElo6yu5x1LWsUpSVfr) | 4:38 | 2023-03-03 | 2023-03-25 |
 | [เหมือนที่เราฝัน \(To my almost\)](https://open.spotify.com/track/48SjBaIrxhRQsNLjJKge4p) | [cheriie](https://open.spotify.com/artist/6Z8FKrzWUtf9Ra8Man46xW) | [เหมือนที่เราฝัน \(To my almost\)](https://open.spotify.com/album/0sQB6ccrrKtr9pYJiQPfhH) | 4:06 | 2024-11-01 | 2024-12-14 |

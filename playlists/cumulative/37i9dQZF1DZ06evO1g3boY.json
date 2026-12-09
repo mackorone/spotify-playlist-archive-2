@@ -133,7 +133,7 @@
     },
     {
       "album": {
-        "name": "A Cor P\u00farpura",
+        "name": "A cor p\u00farpura",
         "url": "https://open.spotify.com/album/6IEy6NVwUZWxxL0TYsYdWQ"
       },
       "artists": [
@@ -162,7 +162,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 276571,
-      "name": "A Cor P\u00farpura",
+      "name": "A cor p\u00farpura",
       "url": "https://open.spotify.com/track/4jJcQY9DI8jACWpYX7048F"
     },
     {
@@ -922,7 +922,7 @@
       ],
       "date_added": "2025-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 162350,
       "name": "Finado Neguim memo?",
       "url": "https://open.spotify.com/track/7JyTfeqT0jXjRMmuPh09vZ"
@@ -1552,7 +1552,7 @@
       ],
       "date_added": "2025-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-21",
+      "date_removed": null,
       "duration_ms": 115200,
       "name": "O que n\u00f3iz faz com essa dor?",
       "url": "https://open.spotify.com/track/0N1jAQTeTbmibSZERYl4ER"

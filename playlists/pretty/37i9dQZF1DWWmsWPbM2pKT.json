@@ -1,6 +1,6 @@
 {
   "description": "Obscure, dreamy and nostalgic synth sounds from all over the world. ",
-  "num_followers": 492408,
+  "num_followers": 492503,
   "original_name": "Darkwave",
   "owner": {
     "name": "Spotify",
@@ -367,22 +367,6 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "Untitled #13",
-        "url": "https://open.spotify.com/album/3449NOB1pcTEYaGwg7E4Dh"
-      },
-      "artists": [
-        {
-          "name": "glwzbll",
-          "url": "https://open.spotify.com/artist/4xNuIo74R6m1eXaz7RlpZ6"
-        }
-      ],
-      "duration_ms": 115054,
-      "name": "Untitled #13",
-      "url": "https://open.spotify.com/track/1YXV3fSpNgxXSfhsEgRmtb"
-    },
-    {
-      "added_at": "2026-12-04 06:00:32",
-      "album": {
         "name": "21 N\u00e4chte wach",
         "url": "https://open.spotify.com/album/6caZhxBvEwyK4Am6qdSZXx"
       },
@@ -395,6 +379,22 @@
       "duration_ms": 162962,
       "name": "21 N\u00e4chte wach",
       "url": "https://open.spotify.com/track/77clSTvlbXYs0ZTvPzmJF3"
+    },
+    {
+      "added_at": "2026-12-04 06:00:32",
+      "album": {
+        "name": "Untitled #13",
+        "url": "https://open.spotify.com/album/3449NOB1pcTEYaGwg7E4Dh"
+      },
+      "artists": [
+        {
+          "name": "glwzbll",
+          "url": "https://open.spotify.com/artist/4xNuIo74R6m1eXaz7RlpZ6"
+        }
+      ],
+      "duration_ms": 115054,
+      "name": "Untitled #13",
+      "url": "https://open.spotify.com/track/1YXV3fSpNgxXSfhsEgRmtb"
     },
     {
       "added_at": "2026-12-04 06:00:32",
@@ -463,22 +463,6 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
-        "name": "Left Aside",
-        "url": "https://open.spotify.com/album/7IulPqCome1TeeGIVachNJ"
-      },
-      "artists": [
-        {
-          "name": "Lllyric?",
-          "url": "https://open.spotify.com/artist/5ONOFdZCotEuYiZskOnEnj"
-        }
-      ],
-      "duration_ms": 143480,
-      "name": "Left Aside",
-      "url": "https://open.spotify.com/track/6705zRtqTtOB1GRlsxaSUy"
-    },
-    {
-      "added_at": "2026-12-04 06:00:32",
-      "album": {
         "name": "Apasionada / Over It",
         "url": "https://open.spotify.com/album/1p6XSjHnvwwbsQNUv2oCvq"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 169750,
       "name": "Over It",
       "url": "https://open.spotify.com/track/3Vkl2lLObnQ9LDohDopxHH"
+    },
+    {
+      "added_at": "2026-12-04 06:00:32",
+      "album": {
+        "name": "Left Aside",
+        "url": "https://open.spotify.com/album/7IulPqCome1TeeGIVachNJ"
+      },
+      "artists": [
+        {
+          "name": "Lllyric?",
+          "url": "https://open.spotify.com/artist/5ONOFdZCotEuYiZskOnEnj"
+        }
+      ],
+      "duration_ms": 143480,
+      "name": "Left Aside",
+      "url": "https://open.spotify.com/track/6705zRtqTtOB1GRlsxaSUy"
     },
     {
       "added_at": "2026-12-04 06:00:32",
@@ -791,6 +791,22 @@
     {
       "added_at": "2026-12-04 06:00:32",
       "album": {
+        "name": "level7 (demo)",
+        "url": "https://open.spotify.com/album/4YNQmLQeAIJT7G2KZ7Pc9Z"
+      },
+      "artists": [
+        {
+          "name": "OSAKA",
+          "url": "https://open.spotify.com/artist/5soAIOjDZMDEn1VxZEbVA4"
+        }
+      ],
+      "duration_ms": 91136,
+      "name": "level7 (demo)",
+      "url": "https://open.spotify.com/track/4MANod8oMUPPAm4wokn5AV"
+    },
+    {
+      "added_at": "2026-12-04 06:00:32",
+      "album": {
         "name": "Faceless",
         "url": "https://open.spotify.com/album/4HJRvSf9ZqpPZ0P1yw3Lcj"
       },
@@ -807,22 +823,6 @@
       "duration_ms": 160000,
       "name": "Faceless",
       "url": "https://open.spotify.com/track/66MOYDHKNj8iu8FafNJIOc"
-    },
-    {
-      "added_at": "2026-12-04 06:00:32",
-      "album": {
-        "name": "level7 (demo)",
-        "url": "https://open.spotify.com/album/4YNQmLQeAIJT7G2KZ7Pc9Z"
-      },
-      "artists": [
-        {
-          "name": "OSAKA",
-          "url": "https://open.spotify.com/artist/5soAIOjDZMDEn1VxZEbVA4"
-        }
-      ],
-      "duration_ms": 91136,
-      "name": "level7 (demo)",
-      "url": "https://open.spotify.com/track/4MANod8oMUPPAm4wokn5AV"
     }
   ],
   "unique_name": "Darkwave",

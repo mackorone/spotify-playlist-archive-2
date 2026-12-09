@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVwRuJjs9A3S.md) - [plain]
 
 > Det senaste och bästa från världen av indie\. Cover: Girl Scout
 
-[Spotify](https://open.spotify.com/user/spotify) - 115,647 likes - 199 songs - 11 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 115,640 likes - 199 songs - 11 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

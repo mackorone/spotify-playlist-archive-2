@@ -1,6 +1,6 @@
 {
   "description": "As belas novidades da MPB. Foto: Anelis Assump\u00e7\u00e3o",
-  "num_followers": 352267,
+  "num_followers": 352213,
   "original_name": "Divina MPB",
   "owner": {
     "name": "Spotify",
@@ -271,22 +271,18 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "S\u00f3 por Isso Eu Vim",
-        "url": "https://open.spotify.com/album/2QR20ZVpnxIT5ZiwS9J4Mx"
+        "name": "vov\u00f3vov\u00f4",
+        "url": "https://open.spotify.com/album/4mnFOdoiEEMMwXXy6QiF8E"
       },
       "artists": [
         {
-          "name": "Ala\u00edde Costa",
-          "url": "https://open.spotify.com/artist/2KkoeJkkFr802J5gPjlRGs"
-        },
-        {
-          "name": "Emicida",
-          "url": "https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K"
+          "name": "Tom Ribeira",
+          "url": "https://open.spotify.com/artist/6hrEl5AsyYkcWBLZKChNHY"
         }
       ],
-      "duration_ms": 199692,
-      "name": "S\u00f3 por Isso Eu Vim",
-      "url": "https://open.spotify.com/track/25HtOBkWsZQq5Vkmawxaea"
+      "duration_ms": 168533,
+      "name": "Cariri",
+      "url": "https://open.spotify.com/track/0XbTlNkVHR9AGSNTIDFuJT"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -307,18 +303,22 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "vov\u00f3vov\u00f4",
-        "url": "https://open.spotify.com/album/4mnFOdoiEEMMwXXy6QiF8E"
+        "name": "S\u00f3 por Isso Eu Vim",
+        "url": "https://open.spotify.com/album/2QR20ZVpnxIT5ZiwS9J4Mx"
       },
       "artists": [
         {
-          "name": "Tom Ribeira",
-          "url": "https://open.spotify.com/artist/6hrEl5AsyYkcWBLZKChNHY"
+          "name": "Ala\u00edde Costa",
+          "url": "https://open.spotify.com/artist/2KkoeJkkFr802J5gPjlRGs"
+        },
+        {
+          "name": "Emicida",
+          "url": "https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K"
         }
       ],
-      "duration_ms": 168533,
-      "name": "Cariri",
-      "url": "https://open.spotify.com/track/0XbTlNkVHR9AGSNTIDFuJT"
+      "duration_ms": 199692,
+      "name": "S\u00f3 por Isso Eu Vim",
+      "url": "https://open.spotify.com/track/25HtOBkWsZQq5Vkmawxaea"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -363,6 +363,22 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
+        "name": "Cada L\u00e1grima",
+        "url": "https://open.spotify.com/album/7rT5RpfcPIKMps7iOOpJX3"
+      },
+      "artists": [
+        {
+          "name": "Tom Ribeira",
+          "url": "https://open.spotify.com/artist/6hrEl5AsyYkcWBLZKChNHY"
+        }
+      ],
+      "duration_ms": 218333,
+      "name": "Cada L\u00e1grima",
+      "url": "https://open.spotify.com/track/0TuWcYJZGXeujugmIJTvEm"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
         "name": "Itapuano",
         "url": "https://open.spotify.com/album/4sbckdbcPaSoyBhSFvJaax"
       },
@@ -399,22 +415,6 @@
       "duration_ms": 297233,
       "name": "O Descobridor dos Sete Mares",
       "url": "https://open.spotify.com/track/4m4wb65Mtpss0tzaLWvG99"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
-        "name": "Cada L\u00e1grima",
-        "url": "https://open.spotify.com/album/7rT5RpfcPIKMps7iOOpJX3"
-      },
-      "artists": [
-        {
-          "name": "Tom Ribeira",
-          "url": "https://open.spotify.com/artist/6hrEl5AsyYkcWBLZKChNHY"
-        }
-      ],
-      "duration_ms": 218333,
-      "name": "Cada L\u00e1grima",
-      "url": "https://open.spotify.com/track/0TuWcYJZGXeujugmIJTvEm"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -591,6 +591,26 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
+        "name": "Sino de Ouro",
+        "url": "https://open.spotify.com/album/2EXGkbdGxjFmI3zYTvzKV0"
+      },
+      "artists": [
+        {
+          "name": "Alceu Valen\u00e7a",
+          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
+        },
+        {
+          "name": "Orquestra Ouro Preto",
+          "url": "https://open.spotify.com/artist/2GXvjD5DHFtLk1vOMZ3JMt"
+        }
+      ],
+      "duration_ms": 204600,
+      "name": "Sino de Ouro",
+      "url": "https://open.spotify.com/track/0Q2Vh0yXy6u2GpbUFOzFGf"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
         "name": "Leo Jaime - As Mais Pedidas",
         "url": "https://open.spotify.com/album/7eGFIc6VQRRpUvZ9Ucnpcy"
       },
@@ -639,6 +659,22 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
+        "name": "Leve Obsess\u00e3o",
+        "url": "https://open.spotify.com/album/6WDeyJZcqO9WfdKzb8e9Bc"
+      },
+      "artists": [
+        {
+          "name": "Bia Marques",
+          "url": "https://open.spotify.com/artist/0fUdNywWe3Nfb8eClIue8R"
+        }
+      ],
+      "duration_ms": 182590,
+      "name": "Leve Obsess\u00e3o",
+      "url": "https://open.spotify.com/track/7LF2xyKg4vHahf6Dup4WVh"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
         "name": "Cinema Brasileiro",
         "url": "https://open.spotify.com/album/5mw3q3GTzGhn2hKXQ8TRYo"
       },
@@ -659,22 +695,6 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "Leve Obsess\u00e3o",
-        "url": "https://open.spotify.com/album/6WDeyJZcqO9WfdKzb8e9Bc"
-      },
-      "artists": [
-        {
-          "name": "Bia Marques",
-          "url": "https://open.spotify.com/artist/0fUdNywWe3Nfb8eClIue8R"
-        }
-      ],
-      "duration_ms": 182590,
-      "name": "Leve Obsess\u00e3o",
-      "url": "https://open.spotify.com/track/7LF2xyKg4vHahf6Dup4WVh"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
         "name": "Os Incont\u00e1veis Desdobramentos de um Efeito Borboleta",
         "url": "https://open.spotify.com/album/5ls38bcgo7nGTJobyRayAO"
       },
@@ -687,26 +707,6 @@
       "duration_ms": 138875,
       "name": "PIOR EM TUDO",
       "url": "https://open.spotify.com/track/6VJSeqMRawJ5OKavnBZCvT"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
-        "name": "Sino de Ouro",
-        "url": "https://open.spotify.com/album/2EXGkbdGxjFmI3zYTvzKV0"
-      },
-      "artists": [
-        {
-          "name": "Alceu Valen\u00e7a",
-          "url": "https://open.spotify.com/artist/559vxOLTzlAv0zB77JMcdG"
-        },
-        {
-          "name": "Orquestra Ouro Preto",
-          "url": "https://open.spotify.com/artist/2GXvjD5DHFtLk1vOMZ3JMt"
-        }
-      ],
-      "duration_ms": 204600,
-      "name": "Sino de Ouro",
-      "url": "https://open.spotify.com/track/0Q2Vh0yXy6u2GpbUFOzFGf"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "Fantasia + Breu",
-        "url": "https://open.spotify.com/album/0CdueUTNeWbN9cKQ780s7v"
-      },
-      "artists": [
-        {
-          "name": "Augusta Barna",
-          "url": "https://open.spotify.com/artist/1nCqVLF06AcC2U5Tq2RkRk"
-        }
-      ],
-      "duration_ms": 173056,
-      "name": "Breu",
-      "url": "https://open.spotify.com/track/112E78h3Bj4s2bW4EqlYSL"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
         "name": "Caf\u00e9",
         "url": "https://open.spotify.com/album/2gjoYpivdKaMgyqfZMrAIg"
       },
@@ -787,6 +771,22 @@
       "duration_ms": 183641,
       "name": "Caf\u00e9",
       "url": "https://open.spotify.com/track/6FF73EidnkO6TvgnUsZNHB"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
+        "name": "Fantasia + Breu",
+        "url": "https://open.spotify.com/album/0CdueUTNeWbN9cKQ780s7v"
+      },
+      "artists": [
+        {
+          "name": "Augusta Barna",
+          "url": "https://open.spotify.com/artist/1nCqVLF06AcC2U5Tq2RkRk"
+        }
+      ],
+      "duration_ms": 173056,
+      "name": "Breu",
+      "url": "https://open.spotify.com/track/112E78h3Bj4s2bW4EqlYSL"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -879,26 +879,6 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "Saara No Rio",
-        "url": "https://open.spotify.com/album/3X8zN1yXYLLJntjAB996UB"
-      },
-      "artists": [
-        {
-          "name": "Jorge Vercillo",
-          "url": "https://open.spotify.com/artist/783AF57UpgTN2fditDRFSs"
-        },
-        {
-          "name": "Rik Oliveira",
-          "url": "https://open.spotify.com/artist/57obwqvQ0XtMlXprugNUGz"
-        }
-      ],
-      "duration_ms": 280306,
-      "name": "Saara No Rio",
-      "url": "https://open.spotify.com/track/3fgYUrgScJ7C1zLR9u0016"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
         "name": "Melodia, Letra E M\u00fasica",
         "url": "https://open.spotify.com/album/5yXsdyCtLz7hrrH89kiAO9"
       },
@@ -915,6 +895,26 @@
       "duration_ms": 234262,
       "name": "Brasil Zerado",
       "url": "https://open.spotify.com/track/5ye9WkEzQ0PdXnLng8BCDS"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
+        "name": "Saara No Rio",
+        "url": "https://open.spotify.com/album/3X8zN1yXYLLJntjAB996UB"
+      },
+      "artists": [
+        {
+          "name": "Jorge Vercillo",
+          "url": "https://open.spotify.com/artist/783AF57UpgTN2fditDRFSs"
+        },
+        {
+          "name": "Rik Oliveira",
+          "url": "https://open.spotify.com/artist/57obwqvQ0XtMlXprugNUGz"
+        }
+      ],
+      "duration_ms": 280306,
+      "name": "Saara No Rio",
+      "url": "https://open.spotify.com/track/3fgYUrgScJ7C1zLR9u0016"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -939,6 +939,22 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
+        "name": "AMARINA Canta Kid Abelha",
+        "url": "https://open.spotify.com/album/4iuSPxyDs724tP27eWWrEP"
+      },
+      "artists": [
+        {
+          "name": "AMARINA",
+          "url": "https://open.spotify.com/artist/51NkA7l8OQvbk3p40xzdYG"
+        }
+      ],
+      "duration_ms": 227410,
+      "name": "L\u00e1grimas e Chuva",
+      "url": "https://open.spotify.com/track/5nZ8tWzucUEgElfP919F3A"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
         "name": "Rua Primeira",
         "url": "https://open.spotify.com/album/6xnOJTqF7yckXR3IT91dOw"
       },
@@ -955,18 +971,30 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "AMARINA Canta Kid Abelha",
-        "url": "https://open.spotify.com/album/4iuSPxyDs724tP27eWWrEP"
+        "name": "Doze",
+        "url": "https://open.spotify.com/album/0hZsbNHAWF1J5OOXZaDFwb"
       },
       "artists": [
         {
-          "name": "AMARINA",
-          "url": "https://open.spotify.com/artist/51NkA7l8OQvbk3p40xzdYG"
+          "name": "Z\u00e9lia Duncan",
+          "url": "https://open.spotify.com/artist/2zDJszdrISx9K4L5hvWT33"
+        },
+        {
+          "name": "Marina Melo",
+          "url": "https://open.spotify.com/artist/3yBeFa7H4pU39Mti6B7oqX"
+        },
+        {
+          "name": "Marcelo Segreto",
+          "url": "https://open.spotify.com/artist/28pxSg0WMlowA3haXnDmli"
+        },
+        {
+          "name": "Luiz Tatit",
+          "url": "https://open.spotify.com/artist/09AMOcvTuiwxkukhE9wMma"
         }
       ],
-      "duration_ms": 227410,
-      "name": "L\u00e1grimas e Chuva",
-      "url": "https://open.spotify.com/track/5nZ8tWzucUEgElfP919F3A"
+      "duration_ms": 147443,
+      "name": "Doze",
+      "url": "https://open.spotify.com/track/46wp1TSaBQrJfqPMyUko2r"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -1007,34 +1035,6 @@
       "duration_ms": 170450,
       "name": "Falta de Ar",
       "url": "https://open.spotify.com/track/58myXg6RN7eUBst4LhmZKj"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
-        "name": "Doze",
-        "url": "https://open.spotify.com/album/0hZsbNHAWF1J5OOXZaDFwb"
-      },
-      "artists": [
-        {
-          "name": "Z\u00e9lia Duncan",
-          "url": "https://open.spotify.com/artist/2zDJszdrISx9K4L5hvWT33"
-        },
-        {
-          "name": "Marina Melo",
-          "url": "https://open.spotify.com/artist/3yBeFa7H4pU39Mti6B7oqX"
-        },
-        {
-          "name": "Marcelo Segreto",
-          "url": "https://open.spotify.com/artist/28pxSg0WMlowA3haXnDmli"
-        },
-        {
-          "name": "Luiz Tatit",
-          "url": "https://open.spotify.com/artist/09AMOcvTuiwxkukhE9wMma"
-        }
-      ],
-      "duration_ms": 147443,
-      "name": "Doze",
-      "url": "https://open.spotify.com/track/46wp1TSaBQrJfqPMyUko2r"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -1091,6 +1091,22 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
+        "name": "MATUMBI (Ao vivo)",
+        "url": "https://open.spotify.com/album/5yIrL1L2legY3ZrqyWjQlg"
+      },
+      "artists": [
+        {
+          "name": "Lazzo Matumbi",
+          "url": "https://open.spotify.com/artist/5dW7bJXFalrMehazA9L2yV"
+        }
+      ],
+      "duration_ms": 183680,
+      "name": "MATUMBI - Ao vivo",
+      "url": "https://open.spotify.com/track/647qGJzdQnsazCgAz95c5Z"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
         "name": "A Paz",
         "url": "https://open.spotify.com/album/7bplnsf0SiATd2ttUgTaxo"
       },
@@ -1111,22 +1127,6 @@
       "duration_ms": 273031,
       "name": "A Paz",
       "url": "https://open.spotify.com/track/3ouuEgaeWNHBQQFDjZcG4l"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
-        "name": "MATUMBI (Ao vivo)",
-        "url": "https://open.spotify.com/album/5yIrL1L2legY3ZrqyWjQlg"
-      },
-      "artists": [
-        {
-          "name": "Lazzo Matumbi",
-          "url": "https://open.spotify.com/artist/5dW7bJXFalrMehazA9L2yV"
-        }
-      ],
-      "duration_ms": 183680,
-      "name": "MATUMBI - Ao vivo",
-      "url": "https://open.spotify.com/track/647qGJzdQnsazCgAz95c5Z"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -1299,22 +1299,6 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "NOVELA",
-        "url": "https://open.spotify.com/album/4jFFc377bqxLx1rrnDfJuh"
-      },
-      "artists": [
-        {
-          "name": "PP",
-          "url": "https://open.spotify.com/artist/69hIKin4Uhp9JkiruaTNeJ"
-        }
-      ],
-      "duration_ms": 150113,
-      "name": "Adeus",
-      "url": "https://open.spotify.com/track/03WHUsleXqD4BPfmMWM7py"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
         "name": "Cabelo Molhado",
         "url": "https://open.spotify.com/album/0WXbfYp2B1teHWuEoEVEDg"
       },
@@ -1351,22 +1335,34 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
-        "name": "Melodia, Letra E M\u00fasica",
-        "url": "https://open.spotify.com/album/5yXsdyCtLz7hrrH89kiAO9"
+        "name": "NOVELA",
+        "url": "https://open.spotify.com/album/4jFFc377bqxLx1rrnDfJuh"
       },
       "artists": [
         {
-          "name": "Julia Mestre",
-          "url": "https://open.spotify.com/artist/1FnGKreDca8xq3juSi5hAE"
-        },
-        {
-          "name": "Luiz Melodia",
-          "url": "https://open.spotify.com/artist/1zZjt7cDeeJSLWZYK34r7W"
+          "name": "PP",
+          "url": "https://open.spotify.com/artist/69hIKin4Uhp9JkiruaTNeJ"
         }
       ],
-      "duration_ms": 181152,
-      "name": "Sol",
-      "url": "https://open.spotify.com/track/00NkWIcqGqBjcOcgl6IhZ4"
+      "duration_ms": 150113,
+      "name": "Adeus",
+      "url": "https://open.spotify.com/track/03WHUsleXqD4BPfmMWM7py"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
+        "name": "Hyldon ao Vivo no Teatro Jo\u00e3o Caetano Rj",
+        "url": "https://open.spotify.com/album/6Gx0SHA4ZykHez220dA0WP"
+      },
+      "artists": [
+        {
+          "name": "Hyldon",
+          "url": "https://open.spotify.com/artist/0ejC7uoHm9rW22mjbLpDgY"
+        }
+      ],
+      "duration_ms": 235080,
+      "name": "Foi no Baile Black - Ao Vivo",
+      "url": "https://open.spotify.com/track/22fbPuGcVGENyN2p4ul4MO"
     },
     {
       "added_at": "2026-12-04 19:09:43",
@@ -1391,6 +1387,26 @@
     {
       "added_at": "2026-12-04 19:09:43",
       "album": {
+        "name": "Melodia, Letra E M\u00fasica",
+        "url": "https://open.spotify.com/album/5yXsdyCtLz7hrrH89kiAO9"
+      },
+      "artists": [
+        {
+          "name": "Julia Mestre",
+          "url": "https://open.spotify.com/artist/1FnGKreDca8xq3juSi5hAE"
+        },
+        {
+          "name": "Luiz Melodia",
+          "url": "https://open.spotify.com/artist/1zZjt7cDeeJSLWZYK34r7W"
+        }
+      ],
+      "duration_ms": 181152,
+      "name": "Sol",
+      "url": "https://open.spotify.com/track/00NkWIcqGqBjcOcgl6IhZ4"
+    },
+    {
+      "added_at": "2026-12-04 19:09:43",
+      "album": {
         "name": "Salvador",
         "url": "https://open.spotify.com/album/5nus9ry9wWPu7I8Kz2mtVr"
       },
@@ -1403,22 +1419,6 @@
       "duration_ms": 151800,
       "name": "Salvador",
       "url": "https://open.spotify.com/track/563tt8KfkDb3FFhPCSl4em"
-    },
-    {
-      "added_at": "2026-12-04 19:09:43",
-      "album": {
-        "name": "Hyldon ao Vivo no Teatro Jo\u00e3o Caetano Rj",
-        "url": "https://open.spotify.com/album/6Gx0SHA4ZykHez220dA0WP"
-      },
-      "artists": [
-        {
-          "name": "Hyldon",
-          "url": "https://open.spotify.com/artist/0ejC7uoHm9rW22mjbLpDgY"
-        }
-      ],
-      "duration_ms": 235080,
-      "name": "Foi no Baile Black - Ao Vivo",
-      "url": "https://open.spotify.com/track/22fbPuGcVGENyN2p4ul4MO"
     }
   ],
   "unique_name": "Divina MPB",

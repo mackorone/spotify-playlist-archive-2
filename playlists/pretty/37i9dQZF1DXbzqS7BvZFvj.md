@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbzqS7BvZFvj.md) - [plain]
 
 > 最前線のヒップホップ・シーンで活躍するアーティストのトラックをピックアップ。Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 80,874 likes - 99 songs - 4 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 80,873 likes - 99 songs - 4 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbzqS7BvZFvj.md) - [plain]
 | 52 | [geek up](https://open.spotify.com/track/2wzhrRpoPNE0AteLwdH0zI) | [Young Eman](https://open.spotify.com/artist/5ChhhneeWudlENWJcstXzL) | [BINE](https://open.spotify.com/album/7hMxjSe8fewMQAABfbYrac) | 2:19 |
 | 53 | [CHOTTO CHIGAU](https://open.spotify.com/track/5Ijs22IUg7caQEKY5WuxVm) | [MIYACHI](https://open.spotify.com/artist/04mGcrL09AEKdlGVrjpf1P), [CHICO CARLITO](https://open.spotify.com/artist/074tUrKhXVuH4s5Mfg0zWz), [Doc Pauly](https://open.spotify.com/artist/0kiYqUpirlc7GR5GfrwVtz) | [CHOTTO CHIGAU](https://open.spotify.com/album/2W758IpEnkBdXPLT4pmNpQ) | 2:48 |
 | 54 | [ITSUMODOURI \(feat\. DADA\)](https://open.spotify.com/track/2Twe7CIFlFSpwdUDz9t7AT) | [X 1ark](https://open.spotify.com/artist/1ffob9pTIlEgfHmllUD6U9), [DADA](https://open.spotify.com/artist/4pniMGXJAyqoOt8TFrkMfN) | [CLASSIC BY SCAR](https://open.spotify.com/album/2BUh9AsGjGT6LNRJ326jR3) | 3:07 |
-| 55 | [Just Might Go \(feat\. Travis Scott\)](https://open.spotify.com/track/4b4XGnysKKSNZk2UqItJX1) | [Yung Miami](https://open.spotify.com/artist/5lbW0rNhFyCiSlClBMYbki), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [Watch Dis!](https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j) | 3:32 |
+| 55 | [Just Might Go \(feat\. Travis Scott\)](https://open.spotify.com/track/4b4XGnysKKSNZk2UqItJX1) | [Yung Miami](https://open.spotify.com/artist/5lbW0rNhFyCiSlClBMYbki), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [Watch Dis!](https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j) | 3:31 |
 | 56 | [Broke Bitch](https://open.spotify.com/track/1R6WpBLGAOccRpJ644OeIm) | [Young Nudy](https://open.spotify.com/artist/5yPzzu25VzEk8qrGTLIrE1) | [Broke Bitch](https://open.spotify.com/album/5XNq8ZNwNor1venx7dRDEM) | 3:00 |
 | 57 | [ここまで来た](https://open.spotify.com/track/1m3LwYtzati5Js9PY5FcKu) | [千葉雄喜](https://open.spotify.com/artist/6Qhgat07PNOdnJSnCXJigu) | [◯](https://open.spotify.com/album/1blLsuMvpgsXDBy3xNOsZq) | 2:40 |
 | 58 | [BA \(feat\. Future\)](https://open.spotify.com/track/4dcIixtgEW2bs2RapmQlQ3) | [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [Future](https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i) | [QRÖMELIFE](https://open.spotify.com/album/1wlMQzvQlRuf4zPpPBYoMT) | 2:29 |

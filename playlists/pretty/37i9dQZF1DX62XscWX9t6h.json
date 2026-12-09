@@ -1,6 +1,6 @@
 {
   "description": "21st Century nomadic expressions interwoven into a very unexpected patchwork.",
-  "num_followers": 230428,
+  "num_followers": 230463,
   "original_name": "Folk Fabrique",
   "owner": {
     "name": "Spotify",
@@ -199,22 +199,6 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "Los Andes",
-        "url": "https://open.spotify.com/album/0tXFnX1VTSiM89BsX7nvMZ"
-      },
-      "artists": [
-        {
-          "name": "Hermanos Guti\u00e9rrez",
-          "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
-        }
-      ],
-      "duration_ms": 211269,
-      "name": "Los Andes",
-      "url": "https://open.spotify.com/track/3HGlaKMMFsTEaat5TZ9vJF"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
         "name": "Puerta de la C\u00e2nne",
         "url": "https://open.spotify.com/album/175V3sGHAJLIB0sDXAQK6C"
       },
@@ -227,6 +211,22 @@
       "duration_ms": 227000,
       "name": "Cr\u00eetto de l\u00e2 Nabah\u00e2",
       "url": "https://open.spotify.com/track/1GU309xFsWsQUM6lf4sJoN"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
+        "name": "Los Andes",
+        "url": "https://open.spotify.com/album/0tXFnX1VTSiM89BsX7nvMZ"
+      },
+      "artists": [
+        {
+          "name": "Hermanos Guti\u00e9rrez",
+          "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
+        }
+      ],
+      "duration_ms": 211269,
+      "name": "Los Andes",
+      "url": "https://open.spotify.com/track/3HGlaKMMFsTEaat5TZ9vJF"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -535,22 +535,6 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "Nomad",
-        "url": "https://open.spotify.com/album/6Zv8PkjigCztS7AON6ZuZe"
-      },
-      "artists": [
-        {
-          "name": "Bombino",
-          "url": "https://open.spotify.com/artist/7s4I6rDvTcdBDKElVbtsAN"
-        }
-      ],
-      "duration_ms": 268640,
-      "name": "Amidinine",
-      "url": "https://open.spotify.com/track/0JRBZ5RZGLhZKUoDIgaxQc"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
         "name": "Yemay\u00e1",
         "url": "https://open.spotify.com/album/2sJglv0TslV4flsyAqQGmz"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 239875,
       "name": "Yemay\u00e1",
       "url": "https://open.spotify.com/track/1LNxaEths4h9zioJN4yjJ4"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
+        "name": "Nomad",
+        "url": "https://open.spotify.com/album/6Zv8PkjigCztS7AON6ZuZe"
+      },
+      "artists": [
+        {
+          "name": "Bombino",
+          "url": "https://open.spotify.com/artist/7s4I6rDvTcdBDKElVbtsAN"
+        }
+      ],
+      "duration_ms": 268640,
+      "name": "Amidinine",
+      "url": "https://open.spotify.com/track/0JRBZ5RZGLhZKUoDIgaxQc"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -743,22 +743,6 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "Afrique Victime",
-        "url": "https://open.spotify.com/album/3ZZMK1Hd8E9Uzj1Tycdlf2"
-      },
-      "artists": [
-        {
-          "name": "Mdou Moctar",
-          "url": "https://open.spotify.com/artist/48dgx7iGqLQ3E5KO3pzd94"
-        }
-      ],
-      "duration_ms": 445816,
-      "name": "Afrique Victime",
-      "url": "https://open.spotify.com/track/1RhL5PGWaiYXwVmqOpj0Nm"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
         "name": "Coconut Rock",
         "url": "https://open.spotify.com/album/7gW7B0IdXwmNaMBAZ0XryK"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 237832,
       "name": "El Diablo Y El \u00d1au \u00d1au (feat. Chico Mann)",
       "url": "https://open.spotify.com/track/6mYsi0PrM4EdDBV5cfsNyp"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
+        "name": "Afrique Victime",
+        "url": "https://open.spotify.com/album/3ZZMK1Hd8E9Uzj1Tycdlf2"
+      },
+      "artists": [
+        {
+          "name": "Mdou Moctar",
+          "url": "https://open.spotify.com/artist/48dgx7iGqLQ3E5KO3pzd94"
+        }
+      ],
+      "duration_ms": 445816,
+      "name": "Afrique Victime",
+      "url": "https://open.spotify.com/track/1RhL5PGWaiYXwVmqOpj0Nm"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "Afrique Victime",
-        "url": "https://open.spotify.com/album/3ZZMK1Hd8E9Uzj1Tycdlf2"
-      },
-      "artists": [
-        {
-          "name": "Mdou Moctar",
-          "url": "https://open.spotify.com/artist/48dgx7iGqLQ3E5KO3pzd94"
-        }
-      ],
-      "duration_ms": 338108,
-      "name": "Tala Tannam",
-      "url": "https://open.spotify.com/track/7FDVKzLOGTeeLEsR91ck9W"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
         "name": "I \u00e8s ?",
         "url": "https://open.spotify.com/album/0e0D3S0kz3y9QWXvu7AR5g"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 136040,
       "name": "Dempu\u00e8i auriac",
       "url": "https://open.spotify.com/track/0qNkaZahHUYumhxlAMgp33"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
+        "name": "Afrique Victime",
+        "url": "https://open.spotify.com/album/3ZZMK1Hd8E9Uzj1Tycdlf2"
+      },
+      "artists": [
+        {
+          "name": "Mdou Moctar",
+          "url": "https://open.spotify.com/artist/48dgx7iGqLQ3E5KO3pzd94"
+        }
+      ],
+      "duration_ms": 338108,
+      "name": "Tala Tannam",
+      "url": "https://open.spotify.com/track/7FDVKzLOGTeeLEsR91ck9W"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -891,6 +891,22 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
+        "name": "No. 1",
+        "url": "https://open.spotify.com/album/4wpPZZoZk7tIm2pdiKEEWC"
+      },
+      "artists": [
+        {
+          "name": "Etran de L'A\u00cfr",
+          "url": "https://open.spotify.com/artist/1Tj92mXFtSUJPPnT5fG4Gg"
+        }
+      ],
+      "duration_ms": 351375,
+      "name": "Agrim Agadez",
+      "url": "https://open.spotify.com/track/784k9MLp8Sce2hcItg5eaL"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
         "name": "Feira De Mangaio",
         "url": "https://open.spotify.com/album/55ubWcyqgWWOAI1GuowYAH"
       },
@@ -907,22 +923,6 @@
       "duration_ms": 156600,
       "name": "Feira De Mangaio",
       "url": "https://open.spotify.com/track/33iTVkckI2X5ip1qX4dFsh"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
-        "name": "No. 1",
-        "url": "https://open.spotify.com/album/4wpPZZoZk7tIm2pdiKEEWC"
-      },
-      "artists": [
-        {
-          "name": "Etran de L'A\u00cfr",
-          "url": "https://open.spotify.com/artist/1Tj92mXFtSUJPPnT5fG4Gg"
-        }
-      ],
-      "duration_ms": 351375,
-      "name": "Agrim Agadez",
-      "url": "https://open.spotify.com/track/784k9MLp8Sce2hcItg5eaL"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -955,6 +955,26 @@
       "duration_ms": 343000,
       "name": "Newcastle",
       "url": "https://open.spotify.com/track/2GiVRxdolsLBU3QZ8U7CNk"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
+        "name": "Black To The Future",
+        "url": "https://open.spotify.com/album/6AfA0FZhzRTpjDDYHkCd5B"
+      },
+      "artists": [
+        {
+          "name": "Sons Of Kemet",
+          "url": "https://open.spotify.com/artist/3pvRbmrqOyFxB2Eext4Dki"
+        },
+        {
+          "name": "Kojey Radical",
+          "url": "https://open.spotify.com/artist/1HMhQzj2QXxR40zGDdaK6y"
+        }
+      ],
+      "duration_ms": 318226,
+      "name": "Hustle",
+      "url": "https://open.spotify.com/track/2pKdE8YhzKRshWuQkolWlV"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -995,26 +1015,6 @@
       "duration_ms": 186173,
       "name": "Worldly World (Ohaa Uha Uha)",
       "url": "https://open.spotify.com/track/51B5lAKM1mZgwPUmRqjSRq"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
-        "name": "Black To The Future",
-        "url": "https://open.spotify.com/album/6AfA0FZhzRTpjDDYHkCd5B"
-      },
-      "artists": [
-        {
-          "name": "Sons Of Kemet",
-          "url": "https://open.spotify.com/artist/3pvRbmrqOyFxB2Eext4Dki"
-        },
-        {
-          "name": "Kojey Radical",
-          "url": "https://open.spotify.com/artist/1HMhQzj2QXxR40zGDdaK6y"
-        }
-      ],
-      "duration_ms": 318226,
-      "name": "Hustle",
-      "url": "https://open.spotify.com/track/2pKdE8YhzKRshWuQkolWlV"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -1219,6 +1219,22 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
+        "name": "Enkaz",
+        "url": "https://open.spotify.com/album/0mIlvpoJmJ29xKtu8uNCpH"
+      },
+      "artists": [
+        {
+          "name": "Kit Sebastian",
+          "url": "https://open.spotify.com/artist/5GSILaXo4yN4umwJK8eBBY"
+        }
+      ],
+      "duration_ms": 200121,
+      "name": "Enkaz",
+      "url": "https://open.spotify.com/track/7KPGicOBoTxRp0OoT3HNC4"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
         "name": "Udhero Na",
         "url": "https://open.spotify.com/album/5KqGG9d6f7cdvmgGEnqNBe"
       },
@@ -1235,22 +1251,6 @@
       "duration_ms": 303361,
       "name": "Udhero Na feat. Anoushka Shankar",
       "url": "https://open.spotify.com/track/2yjJsfgodykCBLRGskqb5m"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
-        "name": "Enkaz",
-        "url": "https://open.spotify.com/album/0mIlvpoJmJ29xKtu8uNCpH"
-      },
-      "artists": [
-        {
-          "name": "Kit Sebastian",
-          "url": "https://open.spotify.com/artist/5GSILaXo4yN4umwJK8eBBY"
-        }
-      ],
-      "duration_ms": 200121,
-      "name": "Enkaz",
-      "url": "https://open.spotify.com/track/7KPGicOBoTxRp0OoT3HNC4"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -1303,6 +1303,22 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
+        "name": "La Bomba",
+        "url": "https://open.spotify.com/album/2KtK583Hq65HDEkgE0c5qn"
+      },
+      "artists": [
+        {
+          "name": "Los Bitchos",
+          "url": "https://open.spotify.com/artist/07b9qW7pabKGO29JPWXn9m"
+        }
+      ],
+      "duration_ms": 134720,
+      "name": "La Bomba",
+      "url": "https://open.spotify.com/track/4DVogoYzvFrFOtUMQIamJf"
+    },
+    {
+      "added_at": "2026-09-25 04:01:46",
+      "album": {
         "name": "Optimisme",
         "url": "https://open.spotify.com/album/6uK3gAaZuQEh5cpB33B5GF"
       },
@@ -1319,18 +1335,18 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "La Bomba",
-        "url": "https://open.spotify.com/album/2KtK583Hq65HDEkgE0c5qn"
+        "name": "Wakangenei",
+        "url": "https://open.spotify.com/album/4bLNEzOnUc5MHalt1RyWO2"
       },
       "artists": [
         {
-          "name": "Los Bitchos",
-          "url": "https://open.spotify.com/artist/07b9qW7pabKGO29JPWXn9m"
+          "name": "Ankobo + Kaboo",
+          "url": "https://open.spotify.com/artist/3YbBjagRnNl4slaLBbhiO6"
         }
       ],
-      "duration_ms": 134720,
-      "name": "La Bomba",
-      "url": "https://open.spotify.com/track/4DVogoYzvFrFOtUMQIamJf"
+      "duration_ms": 232800,
+      "name": "Wakangenei",
+      "url": "https://open.spotify.com/track/5p1U25xU1JZNFcZVHlZVwH"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -1351,22 +1367,6 @@
       "duration_ms": 209304,
       "name": "NO ME DABA CUENTA",
       "url": "https://open.spotify.com/track/6H1w0oGomwaUktifaPRW5Z"
-    },
-    {
-      "added_at": "2026-09-25 04:01:46",
-      "album": {
-        "name": "Wakangenei",
-        "url": "https://open.spotify.com/album/4bLNEzOnUc5MHalt1RyWO2"
-      },
-      "artists": [
-        {
-          "name": "Ankobo + Kaboo",
-          "url": "https://open.spotify.com/artist/3YbBjagRnNl4slaLBbhiO6"
-        }
-      ],
-      "duration_ms": 232800,
-      "name": "Wakangenei",
-      "url": "https://open.spotify.com/track/5p1U25xU1JZNFcZVHlZVwH"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -1571,18 +1571,18 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "Ashes",
-        "url": "https://open.spotify.com/album/2sgrnOpb8LLj9wKfiycqZu"
+        "name": "Binbo\u011fa",
+        "url": "https://open.spotify.com/album/2ZETfZLZlvOUvF2sI4hBZ9"
       },
       "artists": [
         {
-          "name": "BALTHVS",
-          "url": "https://open.spotify.com/artist/2CtiNJi0zB35RHYXViVjKG"
+          "name": "Yalnayak",
+          "url": "https://open.spotify.com/artist/3jEtefzgPeUqmWbhrh27gu"
         }
       ],
-      "duration_ms": 216820,
-      "name": "Ashes",
-      "url": "https://open.spotify.com/track/5yyERzShStDBpcmYMzU5xz"
+      "duration_ms": 242400,
+      "name": "Binbo\u011fa",
+      "url": "https://open.spotify.com/track/0zxL1Bz2ntGvyljo7EVO39"
     },
     {
       "added_at": "2026-09-25 04:01:46",
@@ -1611,18 +1611,18 @@
     {
       "added_at": "2026-09-25 04:01:46",
       "album": {
-        "name": "Binbo\u011fa",
-        "url": "https://open.spotify.com/album/2ZETfZLZlvOUvF2sI4hBZ9"
+        "name": "Ashes",
+        "url": "https://open.spotify.com/album/2sgrnOpb8LLj9wKfiycqZu"
       },
       "artists": [
         {
-          "name": "Yalnayak",
-          "url": "https://open.spotify.com/artist/3jEtefzgPeUqmWbhrh27gu"
+          "name": "BALTHVS",
+          "url": "https://open.spotify.com/artist/2CtiNJi0zB35RHYXViVjKG"
         }
       ],
-      "duration_ms": 242400,
-      "name": "Binbo\u011fa",
-      "url": "https://open.spotify.com/track/0zxL1Bz2ntGvyljo7EVO39"
+      "duration_ms": 216820,
+      "name": "Ashes",
+      "url": "https://open.spotify.com/track/5yyERzShStDBpcmYMzU5xz"
     },
     {
       "added_at": "2026-09-25 04:01:46",

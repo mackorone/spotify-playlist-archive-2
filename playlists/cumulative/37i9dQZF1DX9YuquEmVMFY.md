@@ -4,7 +4,7 @@
 
 > Dec 12th \(Sat\) @  musinsa garage, Seoul
 
-976 songs - 2 day 10 hr 54 min
+977 songs - 2 day 10 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -875,6 +875,7 @@
 | [You Are My Everything](https://open.spotify.com/track/6wWcp5E4t718rKfoVM98H1) | [DAVICHI](https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq) | [MYSTIC BALLAD Pt\. 2](https://open.spotify.com/album/30zb85jMdzzjDfNg1IzORh) | 4:25 | 2025-01-10 | 2025-01-29 |
 | [You Are My Everything](https://open.spotify.com/track/4s80CRYk3rRPZE56NvmFi7) | [Gummy](https://open.spotify.com/artist/0hRHbwZ0xSwfVHl4FTv7jq) | [Descendants Of The Sun Pt.4 \(Original Television Soundtrack\)](https://open.spotify.com/album/2xhG5yxzYITJA30jKf2MkQ) | 4:00 | 2024-12-05 | 2024-12-21 |
 | [You call it romance \(feat.Davichi\)](https://open.spotify.com/track/2lQW8bo5EEqLtwTqsT6Wlm) | [K.Will](https://open.spotify.com/artist/1XNC9ksvgXeD1xRJruSA5t), [DAVICHI](https://open.spotify.com/artist/4z6yrDz5GfKXkeQZjOaZdq) | [You call it romance](https://open.spotify.com/album/5XNaK3YKtUjD53CJfI50pP) | 3:41 | 2025-01-10 | 2025-01-29 |
+| [You Love Me](https://open.spotify.com/track/2gRbGrvAUvTe6kHl2E3Ynr) | [Benny Sings](https://open.spotify.com/artist/4gHcu2JoaXJ0mV4aNPCd7N) | [22 Durnham Dew](https://open.spotify.com/album/2vpI9Lkw6tfkjc5DDQ980n) | 3:49 | 2026-12-08 |  |
 | [You Love Who You Love](https://open.spotify.com/track/3bWHOxTJpHL6fyATpYFQXl) | [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | [VENUS](https://open.spotify.com/album/0qqZ6HD72So93exL9rH7zi) | 3:05 | 2026-09-22 | 2026-09-30 |
 | [you were there for me](https://open.spotify.com/track/2jBt7c8o1dDuyIIgepcNsz) | [Henry Moodie](https://open.spotify.com/artist/7hr9W3IjXcm3UlLY7guLk5) | [in all of my lonely nights](https://open.spotify.com/album/19zU4YKQ8Gdn8QYQvXumhO) | 3:15 | 2025-07-16 | 2025-08-04 |
 | [Young Hearts](https://open.spotify.com/track/6Zq4QjvgGfpqdHfWjs012B) | [Benny Sings](https://open.spotify.com/artist/4gHcu2JoaXJ0mV4aNPCd7N) | [Young Hearts](https://open.spotify.com/album/0NwD5s7zPrcmC16rgACdl2) | 2:41 | 2026-12-04 |  |

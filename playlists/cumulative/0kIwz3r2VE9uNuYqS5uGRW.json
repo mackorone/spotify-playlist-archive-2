@@ -1909,6 +1909,24 @@
     },
     {
       "album": {
+        "name": "Fetiche",
+        "url": "https://open.spotify.com/album/1MdcNfCaSKDAWX67voGvpH"
+      },
+      "artists": [
+        {
+          "name": "Mr Asiel",
+          "url": "https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165381,
+      "name": "Fetiche",
+      "url": "https://open.spotify.com/track/0kRiZvMuqaLQQ0xwziClHi"
+    },
+    {
+      "album": {
         "name": "The Steel II",
         "url": "https://open.spotify.com/album/5CelAdbDkCINozP22sFgEd"
       },

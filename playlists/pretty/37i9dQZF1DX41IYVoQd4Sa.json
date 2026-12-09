@@ -1,6 +1,6 @@
 {
   "description": "\u05de\u05d0\u05d9\u05e0\u05d3\u05d9 \u05d5\u05e2\u05d3 \u05e8\u05d5\u05e7, \u05e7\u05d1\u05dc\u05d5 \u05d0\u05ea \u05d4\u05e9\u05d9\u05e8\u05d9\u05dd \u05d4\u05d9\u05e4\u05d9\u05dd \u05e9\u05dc \u05d4\u05e1\u05e6\u05e0\u05d4 \u05d4\u05d0\u05dc\u05d8\u05e8\u05e0\u05d8\u05d9\u05d1\u05d9\u05ea \u05d1\u05d9\u05e9\u05e8\u05d0\u05dc : \u05d1\u05e8\u05d9 \u05e1\u05d7\u05e8\u05d5\u05e3",
-  "num_followers": 34779,
+  "num_followers": 34783,
   "original_name": "\u05d4\u05d0\u05dc\u05d8\u05e8\u05e0\u05d8\u05d9\u05d1 \u05e9\u05dc \u05d9\u05e9\u05e8\u05d0\u05dc",
   "owner": {
     "name": "Spotify",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-12-03 22:00:11",
       "album": {
-        "name": "\u05db\u05d9\u05e9\u05d5\u05e3 \u05e0\u05d2\u05d3\u05d9",
-        "url": "https://open.spotify.com/album/4pxQv2EYfilzFqDLRpIMMu"
-      },
-      "artists": [
-        {
-          "name": "Monica Sex",
-          "url": "https://open.spotify.com/artist/0xd6DVkSrfCs0C01t85gbj"
-        }
-      ],
-      "duration_ms": 248000,
-      "name": "\u05db\u05d9\u05e9\u05d5\u05e3 \u05e0\u05d2\u05d3\u05d9",
-      "url": "https://open.spotify.com/track/6rr6Cdu2KyP3ZbXz6Vpvim"
-    },
-    {
-      "added_at": "2026-12-03 22:00:11",
-      "album": {
         "name": "Lost Ballads Part I",
         "url": "https://open.spotify.com/album/02L25wVcc0RYtzaAb9JbMM"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 277632,
       "name": "Prelude to Diaspora",
       "url": "https://open.spotify.com/track/4Zc6RXXV8tL2amj6BMJt6D"
+    },
+    {
+      "added_at": "2026-12-03 22:00:11",
+      "album": {
+        "name": "\u05db\u05d9\u05e9\u05d5\u05e3 \u05e0\u05d2\u05d3\u05d9",
+        "url": "https://open.spotify.com/album/4pxQv2EYfilzFqDLRpIMMu"
+      },
+      "artists": [
+        {
+          "name": "Monica Sex",
+          "url": "https://open.spotify.com/artist/0xd6DVkSrfCs0C01t85gbj"
+        }
+      ],
+      "duration_ms": 248000,
+      "name": "\u05db\u05d9\u05e9\u05d5\u05e3 \u05e0\u05d2\u05d3\u05d9",
+      "url": "https://open.spotify.com/track/6rr6Cdu2KyP3ZbXz6Vpvim"
     },
     {
       "added_at": "2026-12-03 22:00:11",
@@ -815,6 +815,22 @@
     {
       "added_at": "2026-12-03 22:00:11",
       "album": {
+        "name": "\u05d9\u05d5\u05ea\u05e8 \u05de\u05d3\u05d9 \u05d1\u05d1\u05ea \u05d0\u05d7\u05ea",
+        "url": "https://open.spotify.com/album/4NCqWhw52XSrUFUJRA02uo"
+      },
+      "artists": [
+        {
+          "name": "Rotem Shafran",
+          "url": "https://open.spotify.com/artist/20NIZyW3khoiUoTuBtK8Hi"
+        }
+      ],
+      "duration_ms": 191474,
+      "name": "\u05d9\u05d5\u05ea\u05e8 \u05de\u05d3\u05d9 \u05d1\u05d1\u05ea \u05d0\u05d7\u05ea",
+      "url": "https://open.spotify.com/track/3t2GoEUZyLUeXogiQqzg5o"
+    },
+    {
+      "added_at": "2026-12-03 22:00:11",
+      "album": {
         "name": "Sun & Lemonade",
         "url": "https://open.spotify.com/album/3qdLPrnhEL1OfwTSpkd6EZ"
       },
@@ -831,22 +847,6 @@
       "duration_ms": 179000,
       "name": "Sun & Lemonade",
       "url": "https://open.spotify.com/track/1RzAEB9ax0DDEMCxcCP2p1"
-    },
-    {
-      "added_at": "2026-12-03 22:00:11",
-      "album": {
-        "name": "\u05d9\u05d5\u05ea\u05e8 \u05de\u05d3\u05d9 \u05d1\u05d1\u05ea \u05d0\u05d7\u05ea",
-        "url": "https://open.spotify.com/album/4NCqWhw52XSrUFUJRA02uo"
-      },
-      "artists": [
-        {
-          "name": "Rotem Shafran",
-          "url": "https://open.spotify.com/artist/20NIZyW3khoiUoTuBtK8Hi"
-        }
-      ],
-      "duration_ms": 191474,
-      "name": "\u05d9\u05d5\u05ea\u05e8 \u05de\u05d3\u05d9 \u05d1\u05d1\u05ea \u05d0\u05d7\u05ea",
-      "url": "https://open.spotify.com/track/3t2GoEUZyLUeXogiQqzg5o"
     },
     {
       "added_at": "2026-12-03 22:00:11",

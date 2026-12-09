@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "1.55 am",
+        "url": "https://open.spotify.com/album/7tsgXspfPgFrhrVePMXIi5"
+      },
+      "artists": [
+        {
+          "name": "rain on 95",
+          "url": "https://open.spotify.com/artist/62EMoi3nEzgdJ5Bd5LdN8S"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145352,
+      "name": "1.55 am",
+      "url": "https://open.spotify.com/track/4IgmyP7ShQXsv22yR5nXKC"
+    },
+    {
+      "album": {
         "name": "12:09pm (Alaskan Tapes Remix)",
         "url": "https://open.spotify.com/album/6TM2FoZNDHYZcJELlAPrJF"
       },
@@ -521,6 +539,24 @@
     },
     {
       "album": {
+        "name": "blacklight veil",
+        "url": "https://open.spotify.com/album/51LnBZyadT9cBbpkunfFBk"
+      },
+      "artists": [
+        {
+          "name": "Fred Russ",
+          "url": "https://open.spotify.com/artist/6pUnNnSTbIgI6sUe9QhF7K"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152000,
+      "name": "blacklight veil",
+      "url": "https://open.spotify.com/track/087XshtlPX9iwgmM5naPuo"
+    },
+    {
+      "album": {
         "name": "blinking sky",
         "url": "https://open.spotify.com/album/4vW8Hs6MEYXqBL92Shq2TG"
       },
@@ -864,6 +900,28 @@
       "duration_ms": 196874,
       "name": "Cloudless Calm",
       "url": "https://open.spotify.com/track/0CbW07FpkNX94FWXVTnNOj"
+    },
+    {
+      "album": {
+        "name": "cold again",
+        "url": "https://open.spotify.com/album/5DEleSMN1jUxPwsM5XEIhT"
+      },
+      "artists": [
+        {
+          "name": "coldlakes",
+          "url": "https://open.spotify.com/artist/3jxJQ1JkYdqHNGnvIoW0nI"
+        },
+        {
+          "name": "idontno",
+          "url": "https://open.spotify.com/artist/0jT6Qw9cnSguIbWlbJRo49"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134736,
+      "name": "cold again",
+      "url": "https://open.spotify.com/track/72FKoN8wKB4dK9n88fTm7s"
     },
     {
       "album": {
@@ -1357,6 +1415,24 @@
     },
     {
       "album": {
+        "name": "dreamers",
+        "url": "https://open.spotify.com/album/2tW8JLJi92s52kTWA6lznK"
+      },
+      "artists": [
+        {
+          "name": "little light",
+          "url": "https://open.spotify.com/artist/34uo8c1DmxlQfF9OsylE1r"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125538,
+      "name": "dreamers",
+      "url": "https://open.spotify.com/track/3Eka5SBwkUIl32RYbyUIYO"
+    },
+    {
+      "album": {
         "name": "Drifting Away",
         "url": "https://open.spotify.com/album/1ylUoet7xjKr1JRGYih4Fs"
       },
@@ -1444,6 +1520,54 @@
       "duration_ms": 157611,
       "name": "Eloen",
       "url": "https://open.spotify.com/track/2zoYB8RHR6efKp2dGwGUNJ"
+    },
+    {
+      "album": {
+        "name": "empty hands",
+        "url": "https://open.spotify.com/album/1vhPlgJuLmFXtMY7FI8fAp"
+      },
+      "artists": [
+        {
+          "name": "Blocktane",
+          "url": "https://open.spotify.com/artist/2DL1LxN8dHBG1tI3Q3TlK7"
+        },
+        {
+          "name": "lowlt.",
+          "url": "https://open.spotify.com/artist/6BsSkDokSzQ7dE5fjjzA1C"
+        },
+        {
+          "name": "inertia.",
+          "url": "https://open.spotify.com/artist/3g0TdQT1NW2ZQUiertTxxH"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168083,
+      "name": "empty hands",
+      "url": "https://open.spotify.com/track/3yLbCltnd4paQ6WxdXdHsk"
+    },
+    {
+      "album": {
+        "name": "empty room",
+        "url": "https://open.spotify.com/album/7d6rRFlcAa9M8ZiFxCo2zw"
+      },
+      "artists": [
+        {
+          "name": "davide boga",
+          "url": "https://open.spotify.com/artist/1p34BRYzbkLpSlYVGMv6QX"
+        },
+        {
+          "name": "Catalyz",
+          "url": "https://open.spotify.com/artist/6a8Wjp4joccS1NSPWFHAGV"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135235,
+      "name": "empty room",
+      "url": "https://open.spotify.com/track/7ljmt8W4jyfYlQTbKizZIt"
     },
     {
       "album": {
@@ -1888,6 +2012,24 @@
       "duration_ms": 128000,
       "name": "Floating over Europa",
       "url": "https://open.spotify.com/track/7tdi2PBoYYXoOUDPwHpsdG"
+    },
+    {
+      "album": {
+        "name": "Flor",
+        "url": "https://open.spotify.com/album/2fjBUUqacvBRBRCQqMwGYn"
+      },
+      "artists": [
+        {
+          "name": "valle cielo",
+          "url": "https://open.spotify.com/artist/1ChmzMdQaPcPp8x1e2L1ur"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124878,
+      "name": "Flor",
+      "url": "https://open.spotify.com/track/5tvZ0sRTMZfrI1smWB8IFr"
     },
     {
       "album": {
@@ -2987,6 +3129,24 @@
     },
     {
       "album": {
+        "name": "into the past",
+        "url": "https://open.spotify.com/album/6ZXqFeN6frNayDAy4DZeJT"
+      },
+      "artists": [
+        {
+          "name": "away from",
+          "url": "https://open.spotify.com/artist/40dRV2ORNV9fYyPnTkHw0a"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "mirror",
+      "url": "https://open.spotify.com/track/4FNobN34opXpbuuJ6mT2Mg"
+    },
+    {
+      "album": {
         "name": "Moonfall",
         "url": "https://open.spotify.com/album/1ozbaQHPdEJbUOZAOmgmRl"
       },
@@ -3239,6 +3399,24 @@
     },
     {
       "album": {
+        "name": "now departing my heart",
+        "url": "https://open.spotify.com/album/4MWvoJW6Xln5wZCx3DtA5G"
+      },
+      "artists": [
+        {
+          "name": "emptyshape",
+          "url": "https://open.spotify.com/artist/5uhXTVZhYVCspG4dSLRI9t"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133847,
+      "name": "now departing my heart",
+      "url": "https://open.spotify.com/track/5uLbkQiVdVv5BZDNOwsygh"
+    },
+    {
+      "album": {
         "name": "Nuvia",
         "url": "https://open.spotify.com/album/7DdJQI6TZDY9kTwsE7k9Ur"
       },
@@ -3290,6 +3468,24 @@
       "duration_ms": 167434,
       "name": "ojai",
       "url": "https://open.spotify.com/track/612WAv3F6LaaxllaXnd3y9"
+    },
+    {
+      "album": {
+        "name": "one last time (Slowed)",
+        "url": "https://open.spotify.com/album/3Y8oRxWkvNbeZ0gr6GF7XB"
+      },
+      "artists": [
+        {
+          "name": "\u00d8dyzon",
+          "url": "https://open.spotify.com/artist/0okIfQPBF07agcxdQM7WG9"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128526,
+      "name": "one last time (Slowed)",
+      "url": "https://open.spotify.com/track/4XxhE8Kussr7BzOsJ5LYoE"
     },
     {
       "album": {

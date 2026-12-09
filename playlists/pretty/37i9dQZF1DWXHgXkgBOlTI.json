@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANOXBqj+23OAhFANUN8aTOA3B1P9",
+  "snapshot_id": "AAAAAB5FT59/RkgNVWnj+qnlbxlXM0bT",
   "tracks": [
     {
       "added_at": "2026-12-01 15:00:18",
@@ -583,18 +583,22 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "Seeds",
-        "url": "https://open.spotify.com/album/45KqNCl8TiC2VukD2AufOz"
+        "name": "SNEAKPEAK feat. Shing02",
+        "url": "https://open.spotify.com/album/4T8yFAKBzi7HfUCpaph1sC"
       },
       "artists": [
         {
           "name": "jizue",
           "url": "https://open.spotify.com/artist/6RuS4udHwx3C9ysk4KXtNw"
+        },
+        {
+          "name": "Shing02",
+          "url": "https://open.spotify.com/artist/0FB6beTn4vescDdnHeCUm9"
         }
       ],
-      "duration_ms": 267720,
-      "name": "marten",
-      "url": "https://open.spotify.com/track/5qqzkyf0OCSvqoSEAhNyPe"
+      "duration_ms": 219076,
+      "name": "SNEAKPEAK feat. Shing02",
+      "url": "https://open.spotify.com/track/38T3zfs1KtdNCbRPCRjC9H"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -663,22 +667,18 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "SNEAKPEAK feat. Shing02",
-        "url": "https://open.spotify.com/album/4T8yFAKBzi7HfUCpaph1sC"
+        "name": "Seeds",
+        "url": "https://open.spotify.com/album/45KqNCl8TiC2VukD2AufOz"
       },
       "artists": [
         {
           "name": "jizue",
           "url": "https://open.spotify.com/artist/6RuS4udHwx3C9ysk4KXtNw"
-        },
-        {
-          "name": "Shing02",
-          "url": "https://open.spotify.com/artist/0FB6beTn4vescDdnHeCUm9"
         }
       ],
-      "duration_ms": 219076,
-      "name": "SNEAKPEAK feat. Shing02",
-      "url": "https://open.spotify.com/track/38T3zfs1KtdNCbRPCRjC9H"
+      "duration_ms": 267720,
+      "name": "marten",
+      "url": "https://open.spotify.com/track/5qqzkyf0OCSvqoSEAhNyPe"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "Cross View (from \"UNTITLED\" 2026 Take)",
-        "url": "https://open.spotify.com/album/5IMFC9Jhz7q5hzq5wpct0U"
-      },
-      "artists": [
-        {
-          "name": "fox capture plan",
-          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
-        }
-      ],
-      "duration_ms": 286501,
-      "name": "Cross View - from \"UNTITLED\" 2026 Take",
-      "url": "https://open.spotify.com/track/4V8gkmFZCgI0T3Vz0u40Vd"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "ZIPANG \u5f10nd",
         "url": "https://open.spotify.com/album/39c02j5uv4sOAD1sx1yV8q"
       },
@@ -779,6 +763,22 @@
       "duration_ms": 265000,
       "name": "\u4eac\u90fd",
       "url": "https://open.spotify.com/track/6xePBiTAAtrAtH2a37fwGS"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "Cross View (from \"UNTITLED\" 2026 Take)",
+        "url": "https://open.spotify.com/album/5IMFC9Jhz7q5hzq5wpct0U"
+      },
+      "artists": [
+        {
+          "name": "fox capture plan",
+          "url": "https://open.spotify.com/artist/7sEmXHrnEnX7PScoJAvSvo"
+        }
+      ],
+      "duration_ms": 286501,
+      "name": "Cross View - from \"UNTITLED\" 2026 Take",
+      "url": "https://open.spotify.com/track/4V8gkmFZCgI0T3Vz0u40Vd"
     },
     {
       "added_at": "2026-09-15 15:00:16",
@@ -815,22 +815,6 @@
     {
       "added_at": "2026-09-15 15:00:16",
       "album": {
-        "name": "PYRAMID4",
-        "url": "https://open.spotify.com/album/5219vHKf8elS7hRI11Ig9X"
-      },
-      "artists": [
-        {
-          "name": "PYRAMID",
-          "url": "https://open.spotify.com/artist/3U0QIklMYTwPDN4NE56Wpy"
-        }
-      ],
-      "duration_ms": 305372,
-      "name": "Love Lights",
-      "url": "https://open.spotify.com/track/1Uh6c02Wxkq30F6aXPPWul"
-    },
-    {
-      "added_at": "2026-09-15 15:00:16",
-      "album": {
         "name": "seed",
         "url": "https://open.spotify.com/album/22fSotV1aM3FopU7cUnnmg"
       },
@@ -843,6 +827,22 @@
       "duration_ms": 207000,
       "name": "\u30cf\u30eb\u30ab\u30bc",
       "url": "https://open.spotify.com/track/7tlp9XRwOIjpYNUa82GAyz"
+    },
+    {
+      "added_at": "2026-09-15 15:00:16",
+      "album": {
+        "name": "PYRAMID4",
+        "url": "https://open.spotify.com/album/5219vHKf8elS7hRI11Ig9X"
+      },
+      "artists": [
+        {
+          "name": "PYRAMID",
+          "url": "https://open.spotify.com/artist/3U0QIklMYTwPDN4NE56Wpy"
+        }
+      ],
+      "duration_ms": 305372,
+      "name": "Love Lights",
+      "url": "https://open.spotify.com/track/1Uh6c02Wxkq30F6aXPPWul"
     }
   ],
   "unique_name": "Jazz Fusion Japan",

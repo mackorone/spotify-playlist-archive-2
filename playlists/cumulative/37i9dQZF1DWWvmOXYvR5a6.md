@@ -2,9 +2,9 @@
 
 ### [TrenChill K\-Hip Hop](https://open.spotify.com/playlist/37i9dQZF1DWWvmOXYvR5a6)
 
-> Trendy x Chill K\-Hip Hop\.  \(Cover: Kanto\) \(트렌디 x 칠! 세련되고 듣기 편한 힙합음악들을 즐겨보세요.\)
+> Trendy x Chill K\-Hip Hop\.  \(Cover: RAKUNELAMA\) \(트렌디 x 칠! 세련되고 듣기 편한 힙합음악들을 즐겨보세요.\)
 
-871 songs - 1 day 22 hr 15 min
+873 songs - 1 day 22 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -174,7 +174,7 @@
 | [Day & Night \(feat\. Jay Park\)](https://open.spotify.com/track/7IuuFQShxmy7zMZ3vZvMFj) | [Lee Young Ji](https://open.spotify.com/artist/0Y2AcMPMpeuPXtPQGVvRBq), [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI) | [Day & Night \(feat\. Jay Park\)](https://open.spotify.com/album/0pIB5R9hfgTH25CPrQWsyU) | 3:35 | 2022-04-01 | 2026-10-06 |
 | [DAY OFF](https://open.spotify.com/track/0dbwg8PpOML96BwB7VjM7W) | [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn), [HAON](https://open.spotify.com/artist/2krUNMgFZYm5s4Nn0g91W9) | [DAY OFF](https://open.spotify.com/album/7tu4q0JJgKWOjjlFeT28Xd) | 3:03 | 2023-09-20 | 2023-11-22 |
 | [Day or Night](https://open.spotify.com/track/1xp8Dh7UcXKJqUEoumnIB4) | [Way Ched](https://open.spotify.com/artist/75OcDAFGCzj0qehe1mADeM), [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn) | [COMFY](https://open.spotify.com/album/0W4CJSly8XGaY4Bqlzudcf) | 3:34 | 2022-04-01 | 2022-07-02 |
-| [Day, One day](https://open.spotify.com/track/3r5ClfPZ6L70aI3l4HLCZr) | [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH), [The Quiett](https://open.spotify.com/artist/2qI1pO64eYqGUiv1XTw4cy) | [Day, One day](https://open.spotify.com/album/7Ju0QIKUdgrWIcZsgqdSej) | 2:57 | 2026-11-03 |  |
+| [Day, One day](https://open.spotify.com/track/3r5ClfPZ6L70aI3l4HLCZr) | [Meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH), [The Quiett](https://open.spotify.com/artist/2qI1pO64eYqGUiv1XTw4cy) | [Day, One day](https://open.spotify.com/album/7Ju0QIKUdgrWIcZsgqdSej) | 2:57 | 2026-11-03 | 2026-12-09 |
 | [DayDream](https://open.spotify.com/track/11lHFLhHJfEAJbUvPH6URk) | [HYUN SEO](https://open.spotify.com/artist/5Thqo7OXD8aLIGAn9KLCsl) | [DayDream](https://open.spotify.com/album/68ST80GRugLTAd73obnILf) | 3:01 | 2025-02-20 | 2025-03-20 |
 | [Daydream \(feat\. LeeHi\)](https://open.spotify.com/track/3dpXHWngKfsQ7YbyiC3VpH) | [B.I](https://open.spotify.com/artist/0UntV1Bw2hk3fbRrm9eMP6), [LeeHi](https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu) | [WATERFALL](https://open.spotify.com/album/4ZK9zZuiaZsryNQC8NLlQu) | 3:14 | 2022-07-24 | 2024-04-19 |
 | [Daydream \(feat\. LeeHi\)](https://open.spotify.com/track/5bS39ndbAoNiX8dGELCHg5) | [B.I](https://open.spotify.com/artist/0UntV1Bw2hk3fbRrm9eMP6), [LEEHI](https://open.spotify.com/artist/7cVZApDoQZpS447nHTsNqu) | [WATERFALL](https://open.spotify.com/album/7opzE9aGkgt8V4fnz6yX5t) | 3:14 | 2022-04-01 | 2026-05-08 |
@@ -228,7 +228,7 @@
 | [Error \(Feat\. Loopy\)](https://open.spotify.com/track/7IRknQOMvsycACYS1fVGex) | [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE), [Loopy](https://open.spotify.com/artist/3l9s67pOK4Stw9yW1wr0Bg) | [ISLAND](https://open.spotify.com/album/5FyZZQnOzCUzAMWmeWbQhO) | 3:27 | 2022-04-01 |  |
 | [Eternal Sunshine \(Feat\. meenoi\)](https://open.spotify.com/track/3jkz4gz5WTPuPKTkygwk7P) | [GRAY](https://open.spotify.com/artist/3kPEBSt7qgVoRZSbIXMr7W), [meenoi](https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH) | [grayground.](https://open.spotify.com/album/0mKZ3E9OFlnbMboE22h0VK) | 4:13 | 2022-04-01 | 2022-07-29 |
 | [Ethics](https://open.spotify.com/track/1LUrUB4aM5sMOulZDvQxZb) | [Woolenciah](https://open.spotify.com/artist/75q8VXGfnNUXiNjKRAQF1Q) | [Ethics](https://open.spotify.com/album/5lU9SBNK4RXTVjKCxytQSP) | 2:54 | 2023-03-22 | 2023-04-07 |
-| [EU rodeo](https://open.spotify.com/track/6zoRkJ8XBXykxZdVyLtutg) | [THUGBOYY](https://open.spotify.com/artist/7FuTAPO4AnPd3cvD648Dxs) | [EU rodeo](https://open.spotify.com/album/31aVv9Q9u7Lp6e7AcS6Ba9) | 1:57 | 2026-12-03 |  |
+| [EU rodeo](https://open.spotify.com/track/6zoRkJ8XBXykxZdVyLtutg) | [THUGBOYY](https://open.spotify.com/artist/7FuTAPO4AnPd3cvD648Dxs) | [EU rodeo](https://open.spotify.com/album/31aVv9Q9u7Lp6e7AcS6Ba9) | 1:57 | 2026-12-03 | 2026-12-09 |
 | [Eureka !](https://open.spotify.com/track/4tJQbunNIaeLIIvi3MRtzW) | [Kidd King](https://open.spotify.com/artist/5bOD7SS2RP7gzcNstJeCuF) | [Eureka !](https://open.spotify.com/album/3a8eYzJzhimT8riE5962WJ) | 2:55 | 2022-04-01 | 2022-05-05 |
 | [Even for now](https://open.spotify.com/track/7GTs32zH47ux1XUPb6lOAy) | [YUNNUGU](https://open.spotify.com/artist/202toms3QJeNCFXO0BFNY4) | [Even for now](https://open.spotify.com/album/7uuAnHZW6HSP2MWPHKQKAi) | 2:41 | 2022-07-04 | 2022-07-15 |
 | [Every Day By Your Side](https://open.spotify.com/track/4ryQrzwKUStXUqKpF47fR0) | [Xbf](https://open.spotify.com/artist/61qs4x1f4a7FfV3Yqr7LW0), [Jung In](https://open.spotify.com/artist/0CO7rEbHBtpqgY9QPYJgPM), [GARY](https://open.spotify.com/artist/5myBH2YqzOgyWoTKCsydAi) | [Every Day By Your Side](https://open.spotify.com/album/2g07vkQC3BsbCmmELGG5DJ) | 3:14 | 2022-04-21 | 2022-07-27 |
@@ -481,6 +481,7 @@
 | [MEVIUS \(Feat\. Von Air\)](https://open.spotify.com/track/44GtWk95ctG99mgbjLUGkA) | [J;KEY](https://open.spotify.com/artist/4I42k3aXHgTQ7hUMx259WK), [Von Air](https://open.spotify.com/artist/2d5pN8dJvMwQllTEbKs9m7) | [MEVIUS](https://open.spotify.com/album/76tNouAAoq5UcyhYZ5zEUz) | 2:54 | 2023-01-25 | 2023-02-16 |
 | [Michael Jackson](https://open.spotify.com/track/6LpYzeBUSoAYK8TCmVHqsf) | [YUMDDA](https://open.spotify.com/artist/0su5mZ6qhvOUhz7ckEx8rR) | [Michael Jackson](https://open.spotify.com/album/2zWwMLxqC7diidxik32GKM) | 2:59 | 2022-05-05 | 2022-06-24 |
 | [Midnight \(feat\. Skinny Brown & CRUCiAL STAR\)](https://open.spotify.com/track/08yOY5X65ls1qYYYvaDWnV) | [Smob](https://open.spotify.com/artist/1wzwGnNhhqlXcz2XCmxGnx), [Skinny Brown](https://open.spotify.com/artist/0E0fq98DMHhkAgiXWpCViX), [CRUCiAL STAR](https://open.spotify.com/artist/4vdAgNz4vrUZVvS0CaVvGJ) | [Summer on the beach](https://open.spotify.com/album/6UxYkK78EQeYqCVziFsCB5) | 2:34 | 2022-06-20 | 2022-07-05 |
+| [MIDNIGHT.](https://open.spotify.com/track/6XDM6xcBgT7s6RycbicEnz) | [LEON](https://open.spotify.com/artist/5uq0Z8ElRQOlg2Yavs3lVd) | [MIDNIGHT.](https://open.spotify.com/album/036YgeVBe1iTkV3ERGm7y6) | 2:43 | 2026-12-08 |  |
 | [Mint Condition](https://open.spotify.com/track/3kcQHARwuV6u46zZ9gbgFs) | [Haru Kid](https://open.spotify.com/artist/79Hx3llVFe5RtRJAosF3MW) | [Mint Condition](https://open.spotify.com/album/7gMpIdUlwWtAGf1I8fO9ZF) | 3:16 | 2022-04-01 | 2022-07-29 |
 | [Minus X](https://open.spotify.com/track/1BdGIsP0rHlOdqXPK4TPku) | [104](https://open.spotify.com/artist/70lxm9Zz1sKBCez2iEHnu8) | [Minus X](https://open.spotify.com/album/61lk5MIwo71Vn02gX2sLrI) | 2:50 | 2022-07-24 | 2022-07-28 |
 | [Miracle](https://open.spotify.com/track/5putPsdtDI6wRldJDHRoJd) | [Kim Addict](https://open.spotify.com/artist/2egBIYU5zJpYuuLkTllux7) | [S2](https://open.spotify.com/album/7ANsUaVEoUtT5FrHEwIcrU) | 3:42 | 2023-01-10 | 2023-01-26 |
@@ -549,6 +550,7 @@
 | [oh yeah](https://open.spotify.com/track/6HcYZ1SlmnmiPJ5oXwoT9y) | [0WAVE](https://open.spotify.com/artist/1nxCRfWuzM4GSCVfrqtlxz) | [insatiable <3](https://open.spotify.com/album/1Nsu0LDVxxAEeGnJQs4pZA) | 2:43 | 2023-04-21 | 2023-07-28 |
 | [OK](https://open.spotify.com/track/36ivhvZz9YVL0AjELWlWGP) | [sokodomo](https://open.spotify.com/artist/23LskvW8ErKu8v1teU7xFZ) | [OK](https://open.spotify.com/album/2aVzG0xQisfr60C4zSD4Um) | 4:02 | 2024-04-22 | 2024-05-25 |
 | [OKAY \(Feat\. Swings\)](https://open.spotify.com/track/4azqExDJLlQBhiSTuGi4yC) | [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE), [Swings](https://open.spotify.com/artist/6F5tPDq3TIduDv2ki6O1Oq) | [ISLAND](https://open.spotify.com/album/5FyZZQnOzCUzAMWmeWbQhO) | 2:40 | 2022-04-21 | 2022-07-15 |
+| [ON THE ROAD](https://open.spotify.com/track/3RjtG4KHUiR3h4OzqVOuGd) | [RAKUNELAMA](https://open.spotify.com/artist/3Ocq06HEYTmXdyFFrn7vfQ) | [R vs L Vol\. 1](https://open.spotify.com/album/1df3m15ISBUSn0RZGVjZf5) | 2:33 | 2026-12-08 |  |
 | [On The Rocks \(Feat\. h3hyeon, BE′O\)](https://open.spotify.com/track/0jIU2p3kJTeLa2figH0KBj) | [TOIL](https://open.spotify.com/artist/698zn8fEOIr1OrfqG4283S), [h3hyeon](https://open.spotify.com/artist/2VjfPlcTFJhQSe8ALJJ1dz), [BE'O](https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7) | [TOTO](https://open.spotify.com/album/6uSzRAcTm7VIF9kXmEW1YK) | 2:33 | 2024-04-05 | 2024-06-17 |
 | [On the street \(Feat\. ASH ISLAND\)](https://open.spotify.com/track/0b0E2uQdDqRljyLY89SE7O) | [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0), [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE) | [On the street](https://open.spotify.com/album/6ItJ5CozK65pukSempmAcU) | 3:29 | 2023-08-16 |  |
 | [On the Weekend](https://open.spotify.com/track/7vSnswbt8JRufDevmFgm0n) | [Raf Sandou](https://open.spotify.com/artist/4FBKTurCVdtC6Fq8mSQgj8) | [SOUL BABY](https://open.spotify.com/album/5sXJul476tGRt2eHMstVDr) | 2:31 | 2026-08-07 | 2026-11-12 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5675,
+  "num_followers": 5678,
   "original_name": "This Is Micah Tyler",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAACgpWK+CxYkOPFlvEbnM0DC",
+  "snapshot_id": "axX3AAAAAADMk1J/lGKJvFWbXTTCDdme",
   "tracks": [
     {
       "added_at": null,
@@ -267,6 +267,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Story I Tell",
+        "url": "https://open.spotify.com/album/1sEhas5NNPMi3FM7vRicOC"
+      },
+      "artists": [
+        {
+          "name": "Micah Tyler",
+          "url": "https://open.spotify.com/artist/04XtgzagYQRpeZt1sJThKi"
+        }
+      ],
+      "duration_ms": 242508,
+      "name": "Mighty to Love",
+      "url": "https://open.spotify.com/track/3ZvaDtWralCVTrI3SP2K8H"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Lord You Are My Song",
         "url": "https://open.spotify.com/album/7uvmYf2SgOokDnGyxF6moX"
       },
@@ -287,22 +303,6 @@
       "duration_ms": 223565,
       "name": "My God Fights for Me (feat. Micah Tyler & Kaden Slay)",
       "url": "https://open.spotify.com/track/5jZpp4a0E77ESDHtriYvlb"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Story I Tell",
-        "url": "https://open.spotify.com/album/1sEhas5NNPMi3FM7vRicOC"
-      },
-      "artists": [
-        {
-          "name": "Micah Tyler",
-          "url": "https://open.spotify.com/artist/04XtgzagYQRpeZt1sJThKi"
-        }
-      ],
-      "duration_ms": 242508,
-      "name": "Mighty to Love",
-      "url": "https://open.spotify.com/track/3ZvaDtWralCVTrI3SP2K8H"
     },
     {
       "added_at": null,
@@ -500,9 +500,9 @@
           "url": "https://open.spotify.com/artist/04XtgzagYQRpeZt1sJThKi"
         }
       ],
-      "duration_ms": 223883,
-      "name": "You Make Sense",
-      "url": "https://open.spotify.com/track/68r5EFb5qV9oWkhaOY6jdr"
+      "duration_ms": 232869,
+      "name": "What Are You Waiting For",
+      "url": "https://open.spotify.com/track/6XdxpgFTSv93A0cyHVV19T"
     },
     {
       "added_at": null,
@@ -548,9 +548,9 @@
           "url": "https://open.spotify.com/artist/04XtgzagYQRpeZt1sJThKi"
         }
       ],
-      "duration_ms": 232869,
-      "name": "What Are You Waiting For",
-      "url": "https://open.spotify.com/track/6XdxpgFTSv93A0cyHVV19T"
+      "duration_ms": 223883,
+      "name": "You Make Sense",
+      "url": "https://open.spotify.com/track/68r5EFb5qV9oWkhaOY6jdr"
     },
     {
       "added_at": null,

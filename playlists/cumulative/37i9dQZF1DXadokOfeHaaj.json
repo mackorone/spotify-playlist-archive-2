@@ -7197,6 +7197,24 @@
     },
     {
       "album": {
+        "name": "People 2 Dance",
+        "url": "https://open.spotify.com/album/6NDgRLdKfmxdgbvNGNxpPw"
+      },
+      "artists": [
+        {
+          "name": "FLETCH",
+          "url": "https://open.spotify.com/artist/5HkPQOedMse24M2meekew4"
+        }
+      ],
+      "date_added": "2026-11-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219732,
+      "name": "People 2 Dance",
+      "url": "https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z"
+    },
+    {
+      "album": {
         "name": "Perception",
         "url": "https://open.spotify.com/album/4RAgkSkg9JplbrF3bGSB4o"
       },
@@ -9616,7 +9634,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 285882,
       "name": "Tension",
       "url": "https://open.spotify.com/track/2wHUz9eFoKHvS4Fi4hIb3H"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6f8N8qe1L2qiB0f5U0sCp7">George Gershwin</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 678 likes - 218 songs - 15 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 677 likes - 218 songs - 15 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -121,8 +121,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 111 | [Shall We Dance](https://open.spotify.com/track/2BoqVh44HRvLWKPdFCzjcs) | [Tony Bennett](https://open.spotify.com/artist/2lolQgalUvZDfp5vvVtTYV) | [Steppin' Out](https://open.spotify.com/album/0DItsczVSy5rOaJOOIZ49F) | 1:33 |
 | 112 | [Sutton Place](https://open.spotify.com/track/5dZzGFR6iAepOQhaEImAVe) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Jean\-Yves Thibaudet](https://open.spotify.com/artist/1Dot4uMsJMx8n1Xi7gAdV6) | [Gershwin Rhapsody](https://open.spotify.com/album/4H3sICPKEhVcepYaIdb4LD) | 1:25 |
 | 113 | [Gershwin: Porgy and Bess, Act 2, Scene 1: "Oh, I can't sit down" \(Maria, Bess, Porgy, Chorus\)](https://open.spotify.com/track/3eKr9Obwor6V1qv1rPno1U) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Sir Simon Rattle](https://open.spotify.com/artist/4GQwgdcDQwqtcHICjUNndp), [Cynthia Haymon](https://open.spotify.com/artist/6AtgdNp2Q7d9IpBTILhoHC), [Glyndebourne Chorus](https://open.spotify.com/artist/5KDy5zRtt4BRjwDqq2yAe5), [Marietta Simpson](https://open.spotify.com/artist/0PT7kJyKkN793JgwIXjLTC), [Willard White](https://open.spotify.com/artist/4vteTJJmyFSu91w1rxv1Xv), [London Philharmonic Orchestra](https://open.spotify.com/artist/3PfJE6ebCbCHeuqO4BfNeA) | [Gershwin: Porgy and Bess \(Highlights\)](https://open.spotify.com/album/6RI28XfqxgmSnAAacTHenE) | 4:19 |
-| 114 | [Catfish Row: I\. Catfish Row](https://open.spotify.com/track/5RHqxeZFNC3Kj98vRAJXyi) | [Anima Eterna](https://open.spotify.com/artist/3VF1DLDlcg5otAs8S85Rm4), [Jos Van Immerseel](https://open.spotify.com/artist/1FWDcayB8TeqDhiuP9A2o5) | [Gershwin](https://open.spotify.com/album/6YRLBilGhBPLhUnRXtvw7O) | 6:50 |
-| 115 | [Prelude \(Unnumbered\)](https://open.spotify.com/track/42Pm8Ni10oown5iz84diPm) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Maurizio Zaccaria](https://open.spotify.com/artist/4fXE8DJVfCK0NjmUIGYVtQ) | [Gershwin: Complete Piano Works](https://open.spotify.com/album/1gJzN8zJ3Lw1pvifbSSaAL) | 0:53 |
+| 114 | [Prelude \(Unnumbered\)](https://open.spotify.com/track/42Pm8Ni10oown5iz84diPm) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Maurizio Zaccaria](https://open.spotify.com/artist/4fXE8DJVfCK0NjmUIGYVtQ) | [Gershwin: Complete Piano Works](https://open.spotify.com/album/1gJzN8zJ3Lw1pvifbSSaAL) | 0:53 |
+| 115 | [Catfish Row: I\. Catfish Row](https://open.spotify.com/track/5RHqxeZFNC3Kj98vRAJXyi) | [Anima Eterna](https://open.spotify.com/artist/3VF1DLDlcg5otAs8S85Rm4), [Jos Van Immerseel](https://open.spotify.com/artist/1FWDcayB8TeqDhiuP9A2o5) | [Gershwin](https://open.spotify.com/album/6YRLBilGhBPLhUnRXtvw7O) | 6:50 |
 | 116 | [Prelude](https://open.spotify.com/track/7GzKLmkKBoMgPdr7B9UNRy) | [Larry Goldings](https://open.spotify.com/artist/6wTD4jLsPadWutQ9nJvzT6), [Peter Bernstein](https://open.spotify.com/artist/5vCIoZWrnWUkjCKmtaADQc), [Bill Stewart](https://open.spotify.com/artist/6g23EYtQQXDz44soLZMS39) | [Perpetual Pendulum](https://open.spotify.com/album/6t3zbrEc2zc8cSAs9YF9Vf) | 5:28 |
 | 117 | [Tempo Di Blues](https://open.spotify.com/track/3S6hxatWPPKkOpR0vFHlww) | [George Gershwin](https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4), [Bryan Hieronymus](https://open.spotify.com/artist/3SZ5Ax4ZCsAGIFacxsZU0T) | [American Pieces](https://open.spotify.com/album/7FPIvlCwpBvej3vU9pXa27) | 2:52 |
 | 118 | [Clara](https://open.spotify.com/track/7e7E6tEXLApttuUuUH71md) | [Duke Pearson](https://open.spotify.com/artist/2SZ1e7QHN5jon9tpSpQl44) | [How Insensitive](https://open.spotify.com/album/47cRRSDqWc6uOmYnKfmUia) | 2:45 |
@@ -227,4 +227,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ7aAZ6BFHpN.md) - [plain]
 | 217 | [Oh Heav'nly Father \(Made Popular By "Porgy And Bess"\) \[Karaoke Version\]](https://open.spotify.com/track/3K3YY1Nv14j7rmOyLGyeoG) | [Party Tyme Karaoke](https://open.spotify.com/artist/3JoDcjZtpq0ccldFgYmeAB) | [Party Tyme Karaoke \- Show Tunes 9](https://open.spotify.com/album/4bq7fw1nhLQwJpvZzo0ayY) | 1:47 |
 | 218 | [Porgy and Bess Pt\. 1: Mornin', Lawyer, Looking for Somebody?...](https://open.spotify.com/track/7wF4JJbUQpMiWcoZBp8hGM) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Milestones of Jazz Legends \- Duke Ellington and the His Vocalists, Vol\. 5](https://open.spotify.com/album/1602dgfqYNYgL15Sd2cd2h) | 4:23 |
 
-Snapshot ID: `AcjuVgAAAADeb4TtLyy1AqMmySPgvqqF`
+Snapshot ID: `AcjzzgAAAABTiCsB6HLqvdWwzs5Vp1F3`

@@ -4,7 +4,7 @@
 
 > we can finally listen to “river of dust” on repeat!!! and this phoebe cover…
 
-985 songs - 2 day 11 hr 42 min
+986 songs - 2 day 11 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -351,6 +351,7 @@
 | [handgun](https://open.spotify.com/track/5ScV9dmyjpNeQp7UwIKwTM) | [jake minch](https://open.spotify.com/artist/7Lfq2a2cpwQBdDzo7SW1HC) | [handgun](https://open.spotify.com/album/2ybvSMYSgIh1fKcFGD2XTL) | 2:53 | 2023-10-06 | 2024-03-13 |
 | [Handprint](https://open.spotify.com/track/3xcmVSBrFsPK9tmDoDMkdp) | [Cayden Wemple](https://open.spotify.com/artist/0hzr8TCwUaFkbq03iJ7W0q) | [Handprint](https://open.spotify.com/album/1bKKGJavRxrzam4EdjHIbf) | 3:21 | 2025-10-31 | 2026-03-07 |
 | [Handsome](https://open.spotify.com/track/2GIddrm2ihwIyNIXTbGL3B) | [August Ponthier](https://open.spotify.com/artist/37zdNthUsPowEeNJDeCCYx) | [Handsome](https://open.spotify.com/album/75L3Tq36JRPGF4z86UhVUw) | 3:45 | 2025-09-05 | 2026-02-21 |
+| [Hang in there, baby!](https://open.spotify.com/track/11obReeKUngbfGckgWPrH1) | [Evelyn Gray](https://open.spotify.com/artist/3ROjDWkV3PwlHpHKrSv1T8) | [Hang in there, baby!](https://open.spotify.com/album/30CXytWttA1q8s9rauSufY) | 4:22 | 2026-12-08 |  |
 | [hang on the wall what you kill](https://open.spotify.com/track/3ThXubZEb1x9U8AgfYCq8c) | [emory](https://open.spotify.com/artist/7HKjjFcvOZyupxbOMdmSwE) | [hang on the wall what you kill](https://open.spotify.com/album/6wTZVm4bY9bTV57xS4G4b2) | 2:27 | 2025-09-26 | 2026-06-13 |
 | [happiness \- live](https://open.spotify.com/track/43zJRyV2RM1Zk9FIw9xx74) | [Adrianne Lenker](https://open.spotify.com/artist/4aKWmkWAKviFlyvHYPTNQY) | [happiness \(live\)](https://open.spotify.com/album/5ZBOV5VfT8r4TU17gKOYX0) | 3:28 | 2025-04-18 | 2025-04-26 |
 | [Happy Birthday](https://open.spotify.com/track/5iBUS6fqRWhwqRXXfKu3tV) | [Matt Maltese](https://open.spotify.com/artist/12j6dJrPXanCBwY599pZxf) | [Hers](https://open.spotify.com/album/0XPxK2qGH4BelboUUiVRvE) | 3:36 | 2025-05-16 | 2026-01-15 |

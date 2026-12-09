@@ -2,9 +2,9 @@
 
 ### [VOCALOID now](https://open.spotify.com/playlist/37i9dQZF1DX4OQqDGyEiDU)
 
-> Explore the current wave of VOCALOID culture\. Cover: Tokyo Manaka
+> Explore the current wave of VOCALOID culture\. Cover: iyowa
 
-764 songs - 1 day 18 hr 20 min
+766 songs - 1 day 18 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -128,6 +128,7 @@
 | [Kyuujitsuno arekore](https://open.spotify.com/track/6RnQW0CkiybPk8LqibYP9t) | [IA](https://open.spotify.com/artist/1oz1HYOyJhjshPi5Nvs3MX) | [Rebreath](https://open.spotify.com/album/1f4JpaeEu3eO9fEiaKCqwI) | 3:38 | 2026-10-01 | 2026-11-25 |
 | [L.U.C.K.Y.G.I.R.L](https://open.spotify.com/track/4MbrJOif1xDWeJl3kci3LL) | [暴力的にカワイイ](https://open.spotify.com/artist/1tApjjdygqS5dG3cAKO5v2), [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj) | [BOURYOKUTEKINIKAWAII 2nd Compilation Album \(DISC.2\)](https://open.spotify.com/album/5npQcb8MKWIJ2f2N7QnyUJ) | 3:08 | 2026-10-01 | 2026-10-14 |
 | [Lap Tap Love](https://open.spotify.com/track/7weaxG7FEqDVCyZsLsyaKX) | [koyori](https://open.spotify.com/artist/6gZ9klmJVVAgpXEdL6sZQE), [向日葵](https://open.spotify.com/artist/5fY5L5NPHQRgEhdjgTvoCZ) | [Resonance](https://open.spotify.com/album/4r5hRygA5bz0oDlJoRC7Yy) | 3:22 | 2022-06-09 | 2022-06-11 |
+| [LAST SEEN ONLINE \(feat\. Kasane Teto\)](https://open.spotify.com/track/5UhqugAGYNr5nE8vAH26y0) | [WAPLAN](https://open.spotify.com/artist/7yjR0bv1rFh2ixOkKArIRj), [Kasane Teto](https://open.spotify.com/artist/4JX0GdKx8EduY2Ck7qac4H) | [LAST SEEN ONLINE \(feat\. Kasane Teto\)](https://open.spotify.com/album/4I1Uwc4HJQVlKabcTbyozV) | 2:14 | 2026-12-08 |  |
 | [LEGENDS \(feat\. 初音ミク\)](https://open.spotify.com/track/3ixQbQNE2wNRlIUa2WktOj) | [ryo \(supercell\)](https://open.spotify.com/artist/5Ud2lekREUXjinNlIGjJIX), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [LEGENDS](https://open.spotify.com/album/2bi53lg1VS3SfIcWQ5zxGC) | 3:35 | 2026-11-24 |  |
 | [Liar Dancer](https://open.spotify.com/track/1YXuCccqCx4AM1PVekISj8) | [マサラダ](https://open.spotify.com/artist/7samVyTa42GWxA0DedqZL2) | [Liar Dancer](https://open.spotify.com/album/4P5WTqxveCHwel30kXJvoo) | 4:02 | 2023-07-20 | 2024-02-16 |
 | [Little Missing Stars](https://open.spotify.com/track/6kabY8TRpc1B7NA8bSqY0J) | [sasanomaly](https://open.spotify.com/artist/09KNMqVn02ntZA70RA1xyZ), [ねこぼーろ](https://open.spotify.com/artist/4Mr4f8YE9e2ERokwhi4D96), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [Little Missing Stars](https://open.spotify.com/album/5FnbGWTBIkt2AYmLByUcb2) | 4:16 | 2023-08-31 | 2023-09-06 |
@@ -438,7 +439,7 @@
 | [トキヲ・ファンカ](https://open.spotify.com/track/1zzdir27Qnk0hS0JMhChnt) | [takamatt](https://open.spotify.com/artist/2R42xVG4zUh3UdPegxw2dE) | [イーストエンド・パンデモニウム](https://open.spotify.com/album/7meiSQd7gVv7X2Qy8vUiwS) | 5:40 | 2022-06-14 | 2022-07-16 |
 | [トリックハート \(feat\. 重音テト\)](https://open.spotify.com/track/6GCa6EDgz6InGi3EcHIH70) | [MIMI](https://open.spotify.com/artist/0nwGsQzwVqdlBAg0eSNxmd), [Teto Kasane](https://open.spotify.com/artist/1whAPNHAalmyNIsfapcIcR) | [トリックハート \(feat\. 重音テト\)](https://open.spotify.com/album/12NxuOI6ozeXa5PYhpSVJh) | 2:37 | 2026-01-20 | 2026-03-04 |
 | [トンデモワンダーズ](https://open.spotify.com/track/3jmQnsr4YxDIrCJ7GbE7vM) | [sasakure.UK](https://open.spotify.com/artist/6nqR1MdjPNXu5KSdeqJBI1) | [トンデモワンダーズ](https://open.spotify.com/album/533pE7WjeCHpdfs3jiSXbL) | 3:15 | 2022-06-09 | 2025-01-24 |
-| [トーキョーペトリコール \(feat\. 音街ウナ\)](https://open.spotify.com/track/15qZJpI2XfMQ4V1xo5ohwG) | [雨良 Amala](https://open.spotify.com/artist/0KV9aMuLw3TDXZXBR1Fibl), [Una Otomachi](https://open.spotify.com/artist/3hv0cVJtEVUppVUb9Gp5xp) | [トーキョーペトリコール \(feat\. 音街ウナ\)](https://open.spotify.com/album/0mFi98zkalwpfJk9gGagQ4) | 3:45 | 2026-11-17 |  |
+| [トーキョーペトリコール \(feat\. 音街ウナ\)](https://open.spotify.com/track/15qZJpI2XfMQ4V1xo5ohwG) | [雨良 Amala](https://open.spotify.com/artist/0KV9aMuLw3TDXZXBR1Fibl), [Una Otomachi](https://open.spotify.com/artist/3hv0cVJtEVUppVUb9Gp5xp) | [トーキョーペトリコール \(feat\. 音街ウナ\)](https://open.spotify.com/album/0mFi98zkalwpfJk9gGagQ4) | 3:45 | 2026-11-17 | 2026-12-09 |
 | [ドリーマーズビート](https://open.spotify.com/track/374paD6wZxAXIhCXkjbiQt) | [40mP](https://open.spotify.com/artist/69jNq4RZ3PvQJvMeqtdz7O) | [ドリーマーズビート](https://open.spotify.com/album/2UM50hTobeyTNCgROLjBhY) | 3:53 | 2026-06-09 | 2026-06-24 |
 | [ドーナツホール](https://open.spotify.com/track/6kwLcF9pDovUbmGOtHo4Ml) | [hachi](https://open.spotify.com/artist/6ptdMFoqgQZRoccAYK9Opd) | [ドーナツホール](https://open.spotify.com/album/4jNxD5LWmUuwF72qG8Ekfx) | 3:25 | 2022-06-23 |  |
 | [ド屑](https://open.spotify.com/track/3DxfcE53Wf89XSftbAffFx) | [NAKISO](https://open.spotify.com/artist/0DzlKiHRe0HVfOiVlv23Rj) | [ド屑](https://open.spotify.com/album/70Qo9q6AieJMYxxAkTmBD3) | 2:00 | 2022-06-09 | 2026-06-10 |
@@ -481,6 +482,7 @@
 | [ビターチョコデコレーション](https://open.spotify.com/track/6JFD96zWsIdGPqLOTVE1uU) | [syudou](https://open.spotify.com/artist/43XkWaoCS0wKjuMJrWFgoa) | [最悪](https://open.spotify.com/album/0FxgZJNSWavuZIPVL90DEW) | 3:17 | 2022-06-14 |  |
 | [ビバハピ](https://open.spotify.com/track/4QaDgEbUd91TklG65p65JK) | [Mitchie M](https://open.spotify.com/artist/2MRx5cgvkudCT0FHafXcPx), [Miku Hatsune](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [The Greatest Idol](https://open.spotify.com/album/6vcfg5AQ5Yu31SnUHWVkLV) | 3:35 | 2022-07-10 | 2022-07-13 |
 | [ビートシンカー](https://open.spotify.com/track/1vGOT1kLjpSIpeX1Ttm3P7) | [DIVELA](https://open.spotify.com/artist/3uoFD08dOvDpdyl1IGH4dt) | [ミライコレクション](https://open.spotify.com/album/2DzfW4dqIF1J7KCM0y2i2d) | 3:42 | 2022-06-23 | 2022-07-19 |
+| [ピース](https://open.spotify.com/track/6Y7ILlVU9VYoxFTI1uiH00) | [いよわ](https://open.spotify.com/artist/1fSVE9lefGUq0ZGexaMWMU) | [ピース](https://open.spotify.com/album/3p3NwtDeSotmO6lvkFk00U) | 3:04 | 2026-12-08 |  |
 | [ファシネイター \(feat\. 初音ミク\)](https://open.spotify.com/track/2iG8onYxllEzC7sBg2ruF4) | [Maretu](https://open.spotify.com/artist/7p1fL0cAuCPDMG6oBswFhM), [Hatsune Miku](https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl) | [ファシネイター \(feat\. 初音ミク\)](https://open.spotify.com/album/5AE7hv1Q9nv7Xeqb6wJN6a) | 3:18 | 2026-01-20 | 2026-02-18 |
 | [フィクサー](https://open.spotify.com/track/2DYupgAcdomatly7Lhw8zv) | [ぬゆり](https://open.spotify.com/artist/3ZIOAB6YRggYj0LIG6JLXx) | [plotoplan](https://open.spotify.com/album/5GhRicRw19hWj6PeZJQfW9) | 4:07 | 2022-06-09 | 2026-04-10 |
 | [フォニイ](https://open.spotify.com/track/5pBIavXhjzTi0u7pkOK71N) | [ツミキ](https://open.spotify.com/artist/7ctyyNnO9O2dDD8bHjkCAh), [可不](https://open.spotify.com/artist/3VxmIoSoAMfL0xAAQ7jHqE) | [KAF+YOU KAFU COMPILATION ALBUM シンメトリー](https://open.spotify.com/album/7lskLrUOlkfbFpQBzQDPkv) | 3:09 | 2022-06-09 | 2025-02-28 |
@@ -565,7 +567,7 @@
 | [レゾンデイトル・カレイドスコウプ](https://open.spotify.com/track/226B5sRuQFqS3Fgx9L5PsO) | [ツミキ](https://open.spotify.com/artist/7ctyyNnO9O2dDD8bHjkCAh) | [SAKKAC CRAFT](https://open.spotify.com/album/55Rv0QRBYFu3X1rlrxwExc) | 3:56 | 2022-06-14 | 2022-07-27 |
 | [レム](https://open.spotify.com/track/7jknqnVScv1P6ed2b7YCh1) | [balloon](https://open.spotify.com/artist/49sPDY14qlYMAdi6WDsvva) | [レム](https://open.spotify.com/album/5jtubOW83MlnkqTLKoVN03) | 2:38 | 2026-07-31 | 2026-09-16 |
 | [レントリリー](https://open.spotify.com/track/3ieO5zauYv5iGY3KQDpE2o) | [ジグ](https://open.spotify.com/artist/6e869zTslT6ZAJowpXGAMM) | [Heart Loom](https://open.spotify.com/album/3b5VjVk7maVSpwMc0tq66m) | 3:27 | 2022-07-19 | 2022-07-29 |
-| [ロウワー](https://open.spotify.com/track/3eIGW5DUVP5zkGFXZSZQ6o) | [ぬゆり](https://open.spotify.com/artist/3ZIOAB6YRggYj0LIG6JLXx) | [ロウワー](https://open.spotify.com/album/47wjnpsptGxku8RY0i8Gup) | 3:50 | 2022-06-09 |  |
+| [ロウワー](https://open.spotify.com/track/3eIGW5DUVP5zkGFXZSZQ6o) | [ぬゆり](https://open.spotify.com/artist/3ZIOAB6YRggYj0LIG6JLXx) | [ロウワー](https://open.spotify.com/album/47wjnpsptGxku8RY0i8Gup) | 3:50 | 2022-06-09 | 2026-12-09 |
 | [ロキ](https://open.spotify.com/track/5WCK18MbTKuOcmLsOXMaHd) | [Mikito P](https://open.spotify.com/artist/0iu8aSfeRUY5aUTLpEDo52) | [DAISAN WAVE](https://open.spotify.com/album/1s65jj1INBw5EMo5pimB6i) | 3:50 | 2022-06-09 |  |
 | [ロスタルジー](https://open.spotify.com/track/5gdHlmhCImtXf6toLw54se) | [youまん](https://open.spotify.com/artist/0kftAOhVPnuakOMGVaMTqA) | [ロスタルジー](https://open.spotify.com/album/1D4Khjhuiqo0ksud8ktgRD) | 4:43 | 2022-06-09 | 2022-07-13 |
 | [ロストワンの号哭](https://open.spotify.com/track/7bjO3BMl5ps63mpPMfhPDC) | [Neru](https://open.spotify.com/artist/0rhcL1Mw7J9YJRDpD6mhXr) | [Kagaminext feat\. 鏡音リン、鏡音レン ―10th ANNIVERSARY BEST―](https://open.spotify.com/album/2HbzIEq99Mqb0VgGN1g3if) | 3:34 | 2022-07-26 | 2023-01-13 |

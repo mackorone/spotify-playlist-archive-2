@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Morocco.",
-  "num_followers": 103095,
+  "num_followers": 103132,
   "original_name": "Top 50 - Morocco",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MqqIQAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MqvSuAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "CARAPACE",
         "url": "https://open.spotify.com/album/3jPN88bqcOFS8Mx7OzgxVX"
@@ -25,7 +25,7 @@
       "url": "https://open.spotify.com/track/5Xy0qqP85xyAD7epPutFDo"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "PILLAVE",
         "url": "https://open.spotify.com/album/0MXsE7FbxHDgzAeqfglpe6"
@@ -41,7 +41,7 @@
       "url": "https://open.spotify.com/track/6oAXsyL0b1vm5G43jcfNa6"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "DESPERADO",
         "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
@@ -57,7 +57,7 @@
       "url": "https://open.spotify.com/track/5m5HDOt6RIKVsBGAm2uyN0"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "FALLEN ANGEL",
         "url": "https://open.spotify.com/album/6YMzwkmTlrYa6nNBhJQ8b4"
@@ -77,7 +77,7 @@
       "url": "https://open.spotify.com/track/7JKvIKNiyaBlG1pLTuVZPd"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "DESPERADO",
         "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
@@ -97,7 +97,7 @@
       "url": "https://open.spotify.com/track/2CxG2gBTQog41ZLJuFj5jo"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "PARANO\u00cfAQUE",
         "url": "https://open.spotify.com/album/3xfSHo9LFtLKJDqT2XWDtq"
@@ -117,7 +117,7 @@
       "url": "https://open.spotify.com/track/1UIxNpRP57J00xb8IQ6RyY"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "ICEBERG",
         "url": "https://open.spotify.com/album/3zKwuAbA8kBGjwgGhebvI5"
@@ -133,7 +133,7 @@
       "url": "https://open.spotify.com/track/4FK1eYp1arE2jiuAgluOtt"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "DESPERADO",
         "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
@@ -153,7 +153,43 @@
       "url": "https://open.spotify.com/track/088zj85nwV8AC7sDpPDhu9"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "DESPERADO",
+        "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
+      },
+      "artists": [
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        },
+        {
+          "name": "MC PH",
+          "url": "https://open.spotify.com/artist/4PLdCloYxu2bMKfuuB9lI5"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "ROUTINE",
+      "url": "https://open.spotify.com/track/2GhQn93HtnDhHnQOkH2rhG"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "DESPERADO",
+        "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
+      },
+      "artists": [
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        }
+      ],
+      "duration_ms": 193103,
+      "name": "OTAGE",
+      "url": "https://open.spotify.com/track/09CMjY5ObC4G9NNyGH7Upc"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "DESPERADO",
         "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
@@ -169,7 +205,7 @@
       "url": "https://open.spotify.com/track/3zosYc9OVj4kZWrbdarnTL"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "NGHAMER",
         "url": "https://open.spotify.com/album/1YB96TRIXzeKObuCicLpsX"
@@ -193,99 +229,7 @@
       "url": "https://open.spotify.com/track/0hPCO6nihXwnUyn14kzqQd"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "DESPERADO",
-        "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
-      },
-      "artists": [
-        {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
-        },
-        {
-          "name": "MC PH",
-          "url": "https://open.spotify.com/artist/4PLdCloYxu2bMKfuuB9lI5"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "ROUTINE",
-      "url": "https://open.spotify.com/track/2GhQn93HtnDhHnQOkH2rhG"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "BL\u00c9DARD (Deluxe)",
-        "url": "https://open.spotify.com/album/1t0XKmyNXVbWkg0gNptaHd"
-      },
-      "artists": [
-        {
-          "name": "Shaw",
-          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
-        }
-      ],
-      "duration_ms": 152951,
-      "name": "WALLAHI",
-      "url": "https://open.spotify.com/track/6qUFq3ngBLDBb2fTFug7bb"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "7OLM KBIR",
-        "url": "https://open.spotify.com/album/4F5dSFiJDgTcsLXxQbHulF"
-      },
-      "artists": [
-        {
-          "name": "MA3IZ",
-          "url": "https://open.spotify.com/artist/6T4HJ0ayzxLWDbktdiBe3l"
-        }
-      ],
-      "duration_ms": 217500,
-      "name": "7OLM KBIR",
-      "url": "https://open.spotify.com/track/68mqCeVZzPbaKn1g27MNTw"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "TAF TAF",
-        "url": "https://open.spotify.com/album/5Qw3MvNZK4lOrEHYxl8nYE"
-      },
-      "artists": [
-        {
-          "name": "OldyGotTheSound",
-          "url": "https://open.spotify.com/artist/5J1oH9bIdN8XDWOQuTZEIn"
-        },
-        {
-          "name": "Anys",
-          "url": "https://open.spotify.com/artist/1YjFEw5PirL57vHDoCMkhw"
-        },
-        {
-          "name": "Shaw",
-          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
-        }
-      ],
-      "duration_ms": 138461,
-      "name": "TAF TAF",
-      "url": "https://open.spotify.com/track/6dTXGkUrNYmR8kSfr5MxmW"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "DESPERADO",
-        "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
-      },
-      "artists": [
-        {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
-        }
-      ],
-      "duration_ms": 193103,
-      "name": "OTAGE",
-      "url": "https://open.spotify.com/track/09CMjY5ObC4G9NNyGH7Upc"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "DESPERADO",
         "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
@@ -301,23 +245,7 @@
       "url": "https://open.spotify.com/track/6KNxyHgZmJ1NYgjlde7RqL"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "Salon Oscar",
-        "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
-      },
-      "artists": [
-        {
-          "name": "ONZY",
-          "url": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD"
-        }
-      ],
-      "duration_ms": 202666,
-      "name": "Gen Z Girl",
-      "url": "https://open.spotify.com/track/0aGuH31bEWVbkx2YpkQyS7"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "POLARIS",
         "url": "https://open.spotify.com/album/62y4sgKzQK4sNGAkRMpHBT"
@@ -341,47 +269,111 @@
       "url": "https://open.spotify.com/track/6g2jU67glYfRMmuaXafiPI"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "KATANA",
-        "url": "https://open.spotify.com/album/0TjRQnHWYyfsxfuvonGklu"
+        "name": "Salon Oscar",
+        "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
       },
       "artists": [
         {
-          "name": "Manal",
-          "url": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F"
-        },
-        {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+          "name": "ONZY",
+          "url": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD"
         }
       ],
-      "duration_ms": 157985,
-      "name": "KATANA",
-      "url": "https://open.spotify.com/track/7bSkLKBf3pLkZrRG9FMSoQ"
+      "duration_ms": 202666,
+      "name": "Gen Z Girl",
+      "url": "https://open.spotify.com/track/0aGuH31bEWVbkx2YpkQyS7"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "UFUL",
-        "url": "https://open.spotify.com/album/5awnUcwNt3LJln1uyKyxy3"
+        "name": "BL\u00c9DARD (Deluxe)",
+        "url": "https://open.spotify.com/album/1t0XKmyNXVbWkg0gNptaHd"
       },
       "artists": [
         {
-          "name": "Draganov",
-          "url": "https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ"
-        },
-        {
-          "name": "TIF",
-          "url": "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH"
+          "name": "Shaw",
+          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
         }
       ],
-      "duration_ms": 185663,
-      "name": "Couci Couca",
-      "url": "https://open.spotify.com/track/0xzlFAGrJHRYDrpk7x8dWe"
+      "duration_ms": 152951,
+      "name": "WALLAHI",
+      "url": "https://open.spotify.com/track/6qUFq3ngBLDBb2fTFug7bb"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "\u0627\u0644\u0643\u0627\u0633 \u0627\u0644\u0644\u0648\u0644 \u062c\u0627\u0646\u064a \u0645\u0647\u0648\u0644",
+        "url": "https://open.spotify.com/album/1glCArTQoWwpGn77drc52C"
+      },
+      "artists": [
+        {
+          "name": "cheb hichem tgv",
+          "url": "https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs"
+        }
+      ],
+      "duration_ms": 397218,
+      "name": "\u0627\u0644\u0643\u0627\u0633 \u0627\u0644\u0644\u0648\u0644 \u062c\u0627\u0646\u064a \u0645\u0647\u0648\u0644",
+      "url": "https://open.spotify.com/track/0KP2EoPkKxWMACUl2yE7up"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "7OLM KBIR",
+        "url": "https://open.spotify.com/album/4F5dSFiJDgTcsLXxQbHulF"
+      },
+      "artists": [
+        {
+          "name": "MA3IZ",
+          "url": "https://open.spotify.com/artist/6T4HJ0ayzxLWDbktdiBe3l"
+        }
+      ],
+      "duration_ms": 217500,
+      "name": "7OLM KBIR",
+      "url": "https://open.spotify.com/track/68mqCeVZzPbaKn1g27MNTw"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "J'en ai marre",
+        "url": "https://open.spotify.com/album/6g5QAGRcNpbBohDuirDkIx"
+      },
+      "artists": [
+        {
+          "name": "Dada",
+          "url": "https://open.spotify.com/artist/7prKK2GchmQEkgUsAFXEz0"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "J'en ai marre",
+      "url": "https://open.spotify.com/track/2RL4lGgnvpJzZg4lfTvrPo"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "TAF TAF",
+        "url": "https://open.spotify.com/album/5Qw3MvNZK4lOrEHYxl8nYE"
+      },
+      "artists": [
+        {
+          "name": "OldyGotTheSound",
+          "url": "https://open.spotify.com/artist/5J1oH9bIdN8XDWOQuTZEIn"
+        },
+        {
+          "name": "Anys",
+          "url": "https://open.spotify.com/artist/1YjFEw5PirL57vHDoCMkhw"
+        },
+        {
+          "name": "Shaw",
+          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
+        }
+      ],
+      "duration_ms": 138461,
+      "name": "TAF TAF",
+      "url": "https://open.spotify.com/track/6dTXGkUrNYmR8kSfr5MxmW"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "Bali maak",
         "url": "https://open.spotify.com/album/6WtZt1QKkW712bnLox831o"
@@ -401,7 +393,7 @@
       "url": "https://open.spotify.com/track/1T1K8RD3cHOJF95MjJdW6E"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "SUPERHERO (VOL.1)",
         "url": "https://open.spotify.com/album/1OcGLnyK8LOTNew1O27WC0"
@@ -417,75 +409,27 @@
       "url": "https://open.spotify.com/track/2uB5WYlz5GaG7reXCvoRcP"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "\u0627\u0644\u0643\u0627\u0633 \u0627\u0644\u0644\u0648\u0644 \u062c\u0627\u0646\u064a \u0645\u0647\u0648\u0644",
-        "url": "https://open.spotify.com/album/1glCArTQoWwpGn77drc52C"
+        "name": "UFUL",
+        "url": "https://open.spotify.com/album/5awnUcwNt3LJln1uyKyxy3"
       },
       "artists": [
         {
-          "name": "cheb hichem tgv",
-          "url": "https://open.spotify.com/artist/51x7CCiIgcn2FriqN2KzYs"
-        }
-      ],
-      "duration_ms": 397218,
-      "name": "\u0627\u0644\u0643\u0627\u0633 \u0627\u0644\u0644\u0648\u0644 \u062c\u0627\u0646\u064a \u0645\u0647\u0648\u0644",
-      "url": "https://open.spotify.com/track/0KP2EoPkKxWMACUl2yE7up"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "J'en ai marre",
-        "url": "https://open.spotify.com/album/6g5QAGRcNpbBohDuirDkIx"
-      },
-      "artists": [
-        {
-          "name": "Dada",
-          "url": "https://open.spotify.com/artist/7prKK2GchmQEkgUsAFXEz0"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "J'en ai marre",
-      "url": "https://open.spotify.com/track/2RL4lGgnvpJzZg4lfTvrPo"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "BL\u00c9DARD",
-        "url": "https://open.spotify.com/album/2OBXa64D1E29baFKKwJGOq"
-      },
-      "artists": [
-        {
-          "name": "Shaw",
-          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
-        }
-      ],
-      "duration_ms": 183673,
-      "name": "AKHI",
-      "url": "https://open.spotify.com/track/6Ylgcr82E1I8Ypn6yMfN16"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "Si tu savais",
-        "url": "https://open.spotify.com/album/4eJ1pf1NnVRxCUu2sgasiC"
-      },
-      "artists": [
-        {
-          "name": "Anys",
-          "url": "https://open.spotify.com/artist/1YjFEw5PirL57vHDoCMkhw"
+          "name": "Draganov",
+          "url": "https://open.spotify.com/artist/2g8Pu5gVtDpkYGsP3RLepJ"
         },
         {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+          "name": "TIF",
+          "url": "https://open.spotify.com/artist/2NgTPluNpfsoYZnoeU2VsH"
         }
       ],
-      "duration_ms": 192340,
-      "name": "Si tu savais",
-      "url": "https://open.spotify.com/track/2XoeD3lix5eVNEa40ZFtHW"
+      "duration_ms": 185663,
+      "name": "Couci Couca",
+      "url": "https://open.spotify.com/track/0xzlFAGrJHRYDrpk7x8dWe"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "A MAN WITH A GUN",
         "url": "https://open.spotify.com/album/1fPQXsgkWCQIvcLMgOeztV"
@@ -505,7 +449,63 @@
       "url": "https://open.spotify.com/track/04oqFPC9D6wBX00Mm2ozR4"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "KATANA",
+        "url": "https://open.spotify.com/album/0TjRQnHWYyfsxfuvonGklu"
+      },
+      "artists": [
+        {
+          "name": "Manal",
+          "url": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F"
+        },
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        }
+      ],
+      "duration_ms": 157985,
+      "name": "KATANA",
+      "url": "https://open.spotify.com/track/7bSkLKBf3pLkZrRG9FMSoQ"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "BL\u00c9DARD",
+        "url": "https://open.spotify.com/album/2OBXa64D1E29baFKKwJGOq"
+      },
+      "artists": [
+        {
+          "name": "Shaw",
+          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
+        }
+      ],
+      "duration_ms": 183673,
+      "name": "AKHI",
+      "url": "https://open.spotify.com/track/6Ylgcr82E1I8Ypn6yMfN16"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "Si tu savais",
+        "url": "https://open.spotify.com/album/4eJ1pf1NnVRxCUu2sgasiC"
+      },
+      "artists": [
+        {
+          "name": "Anys",
+          "url": "https://open.spotify.com/artist/1YjFEw5PirL57vHDoCMkhw"
+        },
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        }
+      ],
+      "duration_ms": 192340,
+      "name": "Si tu savais",
+      "url": "https://open.spotify.com/track/2XoeD3lix5eVNEa40ZFtHW"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "AFLAM",
         "url": "https://open.spotify.com/album/1vItvhhDGdNB7pydJRG2pz"
@@ -525,7 +525,7 @@
       "url": "https://open.spotify.com/track/2evEgI8mF6pghXh7Vh7lhj"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "RIRI&ROCKY",
         "url": "https://open.spotify.com/album/7rQH9PLeHgWFIKfFC1WpWh"
@@ -545,39 +545,7 @@
       "url": "https://open.spotify.com/track/19LbDmKNHzrs3oPfpEiE5J"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "Salon Oscar",
-        "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
-      },
-      "artists": [
-        {
-          "name": "ONZY",
-          "url": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD"
-        }
-      ],
-      "duration_ms": 178934,
-      "name": "Vie d\u2019Artiste",
-      "url": "https://open.spotify.com/track/6RW2p423yO2dtqreIFB4VA"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "Salon Oscar",
-        "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
-      },
-      "artists": [
-        {
-          "name": "ONZY",
-          "url": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD"
-        }
-      ],
-      "duration_ms": 308839,
-      "name": "Dame de Paris",
-      "url": "https://open.spotify.com/track/2ttGHHODXSAPMbP9ZJaRCZ"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "3DABI",
         "url": "https://open.spotify.com/album/7vNeALOBMp5Ls66hsev84r"
@@ -593,55 +561,39 @@
       "url": "https://open.spotify.com/track/4knNlB73rkLODZU03Xjx7x"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "ZOMBIE",
-        "url": "https://open.spotify.com/album/2M5qbTJoasDJgZpOW7fvXa"
+        "name": "Salon Oscar",
+        "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
       },
       "artists": [
         {
-          "name": "LAZARO",
-          "url": "https://open.spotify.com/artist/471CLfthkGwHrnegKOcTbx"
+          "name": "ONZY",
+          "url": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD"
         }
       ],
-      "duration_ms": 178800,
-      "name": "ZOMBIE",
-      "url": "https://open.spotify.com/track/4YpKnKyw5tg3t2lezIEp3P"
+      "duration_ms": 308839,
+      "name": "Dame de Paris",
+      "url": "https://open.spotify.com/track/2ttGHHODXSAPMbP9ZJaRCZ"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "ICEBERG",
-        "url": "https://open.spotify.com/album/3zKwuAbA8kBGjwgGhebvI5"
+        "name": "Salon Oscar",
+        "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
       },
       "artists": [
         {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+          "name": "ONZY",
+          "url": "https://open.spotify.com/artist/5e5ng4yqjWiz08kIGBQqGD"
         }
       ],
-      "duration_ms": 205000,
-      "name": "RBI M3ANA",
-      "url": "https://open.spotify.com/track/0TeZxZZUZUoNXRcSglL7h4"
+      "duration_ms": 178934,
+      "name": "Vie d\u2019Artiste",
+      "url": "https://open.spotify.com/track/6RW2p423yO2dtqreIFB4VA"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "ICEBERG",
-        "url": "https://open.spotify.com/album/3zKwuAbA8kBGjwgGhebvI5"
-      },
-      "artists": [
-        {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
-        }
-      ],
-      "duration_ms": 236000,
-      "name": "SO HIGH",
-      "url": "https://open.spotify.com/track/4nQfvKT9yLvccSIpQgJ8ME"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "MOVETA",
         "url": "https://open.spotify.com/album/54FuCTBUqMQT85fIfux49Q"
@@ -657,7 +609,23 @@
       "url": "https://open.spotify.com/track/3YKkUtdGQq1VXWiHEuQp4X"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "ICEBERG",
+        "url": "https://open.spotify.com/album/3zKwuAbA8kBGjwgGhebvI5"
+      },
+      "artists": [
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        }
+      ],
+      "duration_ms": 205000,
+      "name": "RBI M3ANA",
+      "url": "https://open.spotify.com/track/0TeZxZZUZUoNXRcSglL7h4"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "Zone De Confort",
         "url": "https://open.spotify.com/album/0g9VI7L7jbsDc80OG822us"
@@ -673,7 +641,75 @@
       "url": "https://open.spotify.com/track/37yXgJjCGtxlgdUUja8oZH"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "A MAN WITH A GUN",
+        "url": "https://open.spotify.com/album/1fPQXsgkWCQIvcLMgOeztV"
+      },
+      "artists": [
+        {
+          "name": "Tchubi",
+          "url": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1"
+        },
+        {
+          "name": "Saintemin",
+          "url": "https://open.spotify.com/artist/6yeHGVO3MrzOipOFQ2mvAL"
+        }
+      ],
+      "duration_ms": 188500,
+      "name": "ANA BGHITEK",
+      "url": "https://open.spotify.com/track/6yD7n9UHwbmIJPPOswHn1h"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "DESPERADO",
+        "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
+      },
+      "artists": [
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        }
+      ],
+      "duration_ms": 150857,
+      "name": "CANDYSHOP",
+      "url": "https://open.spotify.com/track/6USOPDKalJAI5Zcu0T1RNt"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "ZOMBIE",
+        "url": "https://open.spotify.com/album/2M5qbTJoasDJgZpOW7fvXa"
+      },
+      "artists": [
+        {
+          "name": "LAZARO",
+          "url": "https://open.spotify.com/artist/471CLfthkGwHrnegKOcTbx"
+        }
+      ],
+      "duration_ms": 178800,
+      "name": "ZOMBIE",
+      "url": "https://open.spotify.com/track/4YpKnKyw5tg3t2lezIEp3P"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "ICEBERG",
+        "url": "https://open.spotify.com/album/3zKwuAbA8kBGjwgGhebvI5"
+      },
+      "artists": [
+        {
+          "name": "Stormy",
+          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+        }
+      ],
+      "duration_ms": 236000,
+      "name": "SO HIGH",
+      "url": "https://open.spotify.com/track/4nQfvKT9yLvccSIpQgJ8ME"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "BL\u00c9DARD (Deluxe)",
         "url": "https://open.spotify.com/album/1t0XKmyNXVbWkg0gNptaHd"
@@ -697,7 +733,7 @@
       "url": "https://open.spotify.com/track/72h1HdEtR4XzLPvOigW8u8"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "27",
         "url": "https://open.spotify.com/album/7reIwvnsIotYtgBcyud7SC"
@@ -713,23 +749,7 @@
       "url": "https://open.spotify.com/track/0YZ2ANy2Hhf21koqFpph5F"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "BL\u00c9DARD",
-        "url": "https://open.spotify.com/album/2OBXa64D1E29baFKKwJGOq"
-      },
-      "artists": [
-        {
-          "name": "Shaw",
-          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
-        }
-      ],
-      "duration_ms": 154285,
-      "name": "DAZOU LYAM",
-      "url": "https://open.spotify.com/track/5ibGXVIgn6Z82imF6z3OuV"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "Dorororo",
         "url": "https://open.spotify.com/album/4Bk1C7LOBtWUTXnnwFx3Br"
@@ -745,55 +765,39 @@
       "url": "https://open.spotify.com/track/526tgI4eIwuJWoZj5GrD0e"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "SALGOAT (Vol. 1)",
-        "url": "https://open.spotify.com/album/6iAVrBmZ9ZNcdwclpryp89"
+        "name": "BL\u00c9DARD",
+        "url": "https://open.spotify.com/album/2OBXa64D1E29baFKKwJGOq"
       },
       "artists": [
         {
-          "name": "ElGrandeToto",
-          "url": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx"
+          "name": "Shaw",
+          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
         }
       ],
-      "duration_ms": 224706,
-      "name": "STALINE",
-      "url": "https://open.spotify.com/track/3tPQhYGRaNjCk1QI1vee8e"
+      "duration_ms": 154285,
+      "name": "DAZOU LYAM",
+      "url": "https://open.spotify.com/track/5ibGXVIgn6Z82imF6z3OuV"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "SUPERHERO (VOL.1)",
-        "url": "https://open.spotify.com/album/1OcGLnyK8LOTNew1O27WC0"
+        "name": "KALIMAT",
+        "url": "https://open.spotify.com/album/4m1HeXVka3qZXRiEz792br"
       },
       "artists": [
         {
-          "name": "7ari",
-          "url": "https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6"
+          "name": "Manal",
+          "url": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F"
         }
       ],
-      "duration_ms": 189651,
-      "name": "Khlini Nassi",
-      "url": "https://open.spotify.com/track/6BhRKRijPZc6U45GEH5XNY"
+      "duration_ms": 192415,
+      "name": "KALIMAT",
+      "url": "https://open.spotify.com/track/1JxvJa1Eu2NUM8DChk79lp"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "L'undertaker, Pt.2",
-        "url": "https://open.spotify.com/album/2nagKdXmlO5QLpvjA27dxQ"
-      },
-      "artists": [
-        {
-          "name": "Mauvais djo",
-          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
-        }
-      ],
-      "duration_ms": 168716,
-      "name": "12",
-      "url": "https://open.spotify.com/track/7C6qjGYDI7h28Nh4lQWYDo"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "Salon Oscar",
         "url": "https://open.spotify.com/album/6IEu9Dws6OI8HseNtQezQI"
@@ -813,7 +817,23 @@
       "url": "https://open.spotify.com/track/3MOt43yACL2Xq9cHfRQn0v"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "SALGOAT (Vol. 1)",
+        "url": "https://open.spotify.com/album/6iAVrBmZ9ZNcdwclpryp89"
+      },
+      "artists": [
+        {
+          "name": "ElGrandeToto",
+          "url": "https://open.spotify.com/artist/4BFLElxtBEdsdwGA1kHTsx"
+        }
+      ],
+      "duration_ms": 224706,
+      "name": "STALINE",
+      "url": "https://open.spotify.com/track/3tPQhYGRaNjCk1QI1vee8e"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "SALGOAT (Vol. 1)",
         "url": "https://open.spotify.com/album/6iAVrBmZ9ZNcdwclpryp89"
@@ -829,23 +849,39 @@
       "url": "https://open.spotify.com/track/17AuJgvjtgyQ7QogOS9zMY"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
       "album": {
-        "name": "DESPERADO",
-        "url": "https://open.spotify.com/album/3Fhd5mu9DDnph1m4j9Hioo"
+        "name": "SUPERHERO (VOL.1)",
+        "url": "https://open.spotify.com/album/1OcGLnyK8LOTNew1O27WC0"
       },
       "artists": [
         {
-          "name": "Stormy",
-          "url": "https://open.spotify.com/artist/5Do9u0GoN4gFn6Nk8NGDhh"
+          "name": "7ari",
+          "url": "https://open.spotify.com/artist/292jMVlKq180yzi8WRaVU6"
         }
       ],
-      "duration_ms": 150857,
-      "name": "CANDYSHOP",
-      "url": "https://open.spotify.com/track/6USOPDKalJAI5Zcu0T1RNt"
+      "duration_ms": 189651,
+      "name": "Khlini Nassi",
+      "url": "https://open.spotify.com/track/6BhRKRijPZc6U45GEH5XNY"
     },
     {
-      "added_at": "2026-12-07 14:27:42",
+      "added_at": "2026-12-08 20:11:20",
+      "album": {
+        "name": "L'undertaker, Pt.2",
+        "url": "https://open.spotify.com/album/2nagKdXmlO5QLpvjA27dxQ"
+      },
+      "artists": [
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        }
+      ],
+      "duration_ms": 168716,
+      "name": "12",
+      "url": "https://open.spotify.com/track/7C6qjGYDI7h28Nh4lQWYDo"
+    },
+    {
+      "added_at": "2026-12-08 20:11:20",
       "album": {
         "name": "WA3RA",
         "url": "https://open.spotify.com/album/19yoWQ361CpjXcqwJCdFC8"
@@ -859,38 +895,6 @@
       "duration_ms": 141543,
       "name": "WA3RA",
       "url": "https://open.spotify.com/track/11MYMwWGKHlq1SSnKB6mQY"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "KALIMAT",
-        "url": "https://open.spotify.com/album/4m1HeXVka3qZXRiEz792br"
-      },
-      "artists": [
-        {
-          "name": "Manal",
-          "url": "https://open.spotify.com/artist/7yK3vix9XmeNwPDmjGs78F"
-        }
-      ],
-      "duration_ms": 192415,
-      "name": "KALIMAT",
-      "url": "https://open.spotify.com/track/1JxvJa1Eu2NUM8DChk79lp"
-    },
-    {
-      "added_at": "2026-12-07 14:27:42",
-      "album": {
-        "name": "C'est Pas Facile",
-        "url": "https://open.spotify.com/album/1NOlrWyYjYNKK2H42R8DsW"
-      },
-      "artists": [
-        {
-          "name": "Mehdi Mozayine",
-          "url": "https://open.spotify.com/artist/6oq0gQN2p7AYmdP1Rc1lDk"
-        }
-      ],
-      "duration_ms": 207000,
-      "name": "C'est Pas Facile",
-      "url": "https://open.spotify.com/track/5UtkkA4Rw0CWHeyqFn0Bzq"
     }
   ],
   "unique_name": "Top 50 - Morocco",

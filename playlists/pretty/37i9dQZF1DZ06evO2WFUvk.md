@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2WFUvk.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,358 likes - 28 songs - 1 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,359 likes - 29 songs - 1 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,5 +36,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO2WFUvk.md) - [plain]
 | 26 | [Плохие танцоры](https://open.spotify.com/track/1BL9LAr8nGZqXX3pYzEbMr) | [Tarakany!](https://open.spotify.com/artist/3OZMcYBFNSr0ztFd82aJK9), [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Лучшие из лучших](https://open.spotify.com/album/1hLwpeMefyrzXqv9ZXzx8u) | 3:36 |
 | 27 | [Till The Morning Comes](https://open.spotify.com/track/1BSipA4lrQIgMoHxKHngH3) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Till The Morning Comes](https://open.spotify.com/album/0xd0xjiGdOcNtKs9cklvsJ) | 3:13 |
 | 28 | [Golden Hours](https://open.spotify.com/track/2eTqW4HE1zcVuOSk6QFPTH) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Golden Hours](https://open.spotify.com/album/11cARF6VJFiRL3GNzCeCdb) | 3:14 |
+| 29 | [Put Your Hands In The Air](https://open.spotify.com/track/3dpMAqAAQJKwf8vGrxHk2f) | [Rodrigo Gonzalez](https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM) | [Put Your Hands In The Air](https://open.spotify.com/album/6HEquqLVLvBvRqCKy9YAmV) | 3:26 |
 
-Snapshot ID: `axSlgAAAAAB3G/2rALQ6n0T2sFVzQ/q0`
+Snapshot ID: `axX3AAAAAAAe03vm6TXHXO/eppDh0pMV`

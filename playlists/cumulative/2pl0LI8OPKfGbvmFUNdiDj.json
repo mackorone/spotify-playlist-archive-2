@@ -9413,6 +9413,24 @@
     },
     {
       "album": {
+        "name": "Suona",
+        "url": "https://open.spotify.com/album/4zafOs6GpDjdFT82psIV16"
+      },
+      "artists": [
+        {
+          "name": "Johnny Freak",
+          "url": "https://open.spotify.com/artist/7H0nJ5zwaSVs6GJ1bivNKZ"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269855,
+      "name": "Suona",
+      "url": "https://open.spotify.com/track/6dgDvISIgviDZUTsj1GKEP"
+    },
+    {
+      "album": {
         "name": "Super Nova",
         "url": "https://open.spotify.com/album/6sK6GnKodPG8Xanv3feAJq"
       },

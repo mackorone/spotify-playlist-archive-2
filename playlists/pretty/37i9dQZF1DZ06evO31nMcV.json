@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 28218,
+  "num_followers": 28222,
   "original_name": "This Is Alexis Ffrench",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAACee2cusD3nLSP3q37OTf3J",
+  "snapshot_id": "axX3AAAAAAAnw3WUsHoTEaLszHv2oV+2",
   "tracks": [
     {
       "added_at": null,
@@ -648,9 +648,25 @@
           "url": "https://open.spotify.com/artist/7n5uB06jHkH78qN62XAbMB"
         }
       ],
-      "duration_ms": 149586,
-      "name": "Lifted",
-      "url": "https://open.spotify.com/track/0FtGrAo6ae0IFCRyHTAkPN"
+      "duration_ms": 161146,
+      "name": "Daydreamer",
+      "url": "https://open.spotify.com/track/7oh1gEYjytnN9waEbWPssI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Paper Hearts",
+        "url": "https://open.spotify.com/album/4Qqrbs0aM85WekFlyqnCHR"
+      },
+      "artists": [
+        {
+          "name": "Alexis Ffrench",
+          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
+        }
+      ],
+      "duration_ms": 166810,
+      "name": "Last Trip Around the Sun",
+      "url": "https://open.spotify.com/track/52olPHqdeVypEojzLu24Oj"
     },
     {
       "added_at": null,
@@ -671,22 +687,6 @@
       "duration_ms": 134040,
       "name": "The Journey",
       "url": "https://open.spotify.com/track/0GErrpZaCNudZ4tzImWndx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Paper Hearts",
-        "url": "https://open.spotify.com/album/4Qqrbs0aM85WekFlyqnCHR"
-      },
-      "artists": [
-        {
-          "name": "Alexis Ffrench",
-          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
-        }
-      ],
-      "duration_ms": 166810,
-      "name": "Last Trip Around the Sun",
-      "url": "https://open.spotify.com/track/52olPHqdeVypEojzLu24Oj"
     },
     {
       "added_at": null,
@@ -724,9 +724,9 @@
           "url": "https://open.spotify.com/artist/7n5uB06jHkH78qN62XAbMB"
         }
       ],
-      "duration_ms": 161146,
-      "name": "Daydreamer",
-      "url": "https://open.spotify.com/track/7oh1gEYjytnN9waEbWPssI"
+      "duration_ms": 149586,
+      "name": "Lifted",
+      "url": "https://open.spotify.com/track/0FtGrAo6ae0IFCRyHTAkPN"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@
 
 > Come alive with this progressive & melodic house selection.
 
-422 songs - 1 day 3 hr 57 min
+423 songs - 1 day 4 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -183,7 +183,7 @@
 | [I Found You](https://open.spotify.com/track/0Lvtc0zkVw2Drd9mFAe6LO) | [ALLKNIGHT](https://open.spotify.com/artist/28Upea6Tkq0l5oTu0dtX1c), [L.GU.](https://open.spotify.com/artist/5HLFjiA44P1kaJHdoOfhHt) | [I Found You](https://open.spotify.com/album/4W6VRhTPEy1DbKEiWqCm2e) | 3:41 | 2026-08-20 | 2026-09-11 |
 | [I Keep Going](https://open.spotify.com/track/2VOUhhbIQ6P9DgUYZ93VmL) | [Helsloot](https://open.spotify.com/artist/6dC41opH96WjFwWhhAxBsS), [Chris Howard](https://open.spotify.com/artist/2TuEDoyqgGdr6B5DPqFqX9) | [I Keep Going](https://open.spotify.com/album/0fVL8fcjubrLUKItPMmCzk) | 4:14 | 2026-09-10 | 2026-10-24 |
 | [I Know You](https://open.spotify.com/track/5f7gdXvYTZqCRl4ieL4xvl) | [Franky Wah](https://open.spotify.com/artist/3IG3Ub4ra8AuSxCFDVkVco) | [I Know You](https://open.spotify.com/album/2CXL7xliVASXyKWYoJfu3Q) | 3:52 | 2022-11-25 | 2024-04-05 |
-| [I Never Want This To End](https://open.spotify.com/track/6UM6c1Ehi4AWYwJbuynuTe) | [Amy Wiles](https://open.spotify.com/artist/4ztolv1NbTfNxSjS1EgtOX) | [I Never Want This To End EP](https://open.spotify.com/album/1MUzPLuWVEHUBQo9O7i6Nw) | 2:58 | 2026-04-23 |  |
+| [I Never Want This To End](https://open.spotify.com/track/6UM6c1Ehi4AWYwJbuynuTe) | [Amy Wiles](https://open.spotify.com/artist/4ztolv1NbTfNxSjS1EgtOX) | [I Never Want This To End EP](https://open.spotify.com/album/1MUzPLuWVEHUBQo9O7i6Nw) | 2:58 | 2026-04-23 | 2026-12-09 |
 | [I Saw Good](https://open.spotify.com/track/58R30o2zynpgdvG5Nxfur8) | [Above & Beyond](https://open.spotify.com/artist/10gzBoINW3cLJfZUka8Zoe) | [I Saw Good](https://open.spotify.com/album/6LTbiiZ7tfWtDTVxsDzWKU) | 3:07 | 2022-01-14 | 2024-02-04 |
 | [I Started A Fire](https://open.spotify.com/track/2uJHnCeUc7aqiGwjHel34e) | [Tinlicker](https://open.spotify.com/artist/5EmEZjq8eHEC6qFnT63Lza), [Hero Baldwin](https://open.spotify.com/artist/3F5e8tUWnf1MKKwW89rSg6) | [I Started A Fire](https://open.spotify.com/album/2ATyX4rOvSRp5dZk6PlsUH) | 4:35 | 2025-04-03 | 2025-05-17 |
 | [i'm broken](https://open.spotify.com/track/00W5ReluVmupt8D4mMon1n) | [Le Youth](https://open.spotify.com/artist/1Zz6NBe8UIZjm88TvehFtx) | [i'm broken](https://open.spotify.com/album/5CCfmj9GG4mAdqf8Zdd0il) | 4:25 | 2026-06-25 | 2026-07-18 |
@@ -294,6 +294,7 @@
 | [OnlyL ft\. TSHA & NIMMO](https://open.spotify.com/track/6IgYMKfaqv8VIYYIbsmlpo) | [Mind Against](https://open.spotify.com/artist/48LWLoeY0dhwaiX1FRsn72), [TSHA](https://open.spotify.com/artist/2kLa7JZu4Ijdz1Gle2khZh), [NIMMO](https://open.spotify.com/artist/76MojWoWNPzzKdrEspy5sl) | [OnlyL](https://open.spotify.com/album/4hSZwUM3VO8bNwb1ufMra5) | 6:07 | 2024-02-23 | 2024-07-05 |
 | [Osama](https://open.spotify.com/track/1YPkBfrRCpvBrwJU66LQWq) | [Zakes Bantwini](https://open.spotify.com/artist/5mZLaYqN0ZkjxfeUUmiuqL), [Kasango](https://open.spotify.com/artist/3jteNJj8zf2v4qYMGDXa8r) | [Osama](https://open.spotify.com/album/08FzfT91jguU5Odn4bHc7T) | 6:49 | 2022-01-14 | 2024-03-29 |
 | [Out Of My Body \(feat\. EJAE\)](https://open.spotify.com/track/6YYg1yA4raAeDzixJfITnb) | [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN), [EJAE](https://open.spotify.com/artist/0RMJOzHDhAKY1o2j0W0vxY) | [Out Of My Body \(feat\. EJAE\)](https://open.spotify.com/album/2YidFYtb1VSsHdzodpnBIx) | 2:39 | 2025-12-19 |  |
+| [Overcome](https://open.spotify.com/track/53rv8ttWYMMP6jRNv7QXmJ) | [ALLKNIGHT](https://open.spotify.com/artist/28Upea6Tkq0l5oTu0dtX1c), [MØØNE](https://open.spotify.com/artist/7kKL0Z6mypwMkgCevMfuQ6) | [Overcome](https://open.spotify.com/album/5bLa1bIwvzyfT98jUhElhq) | 4:02 | 2026-11-06 |  |
 | [Overgrown](https://open.spotify.com/track/5jSeRMnM20bsVnqI86NsYa) | [Kidnap](https://open.spotify.com/artist/3PvqCbhNlq96JXxPszCMZT), [Leo Stannard](https://open.spotify.com/artist/37fzXndf2fxVrk7qarhyo0) | [Overgrown](https://open.spotify.com/album/3E7HLysdFPM1yBwEXY6Qwc) | 4:28 | 2024-04-12 | 2024-05-11 |
 | [Paint My Tomorrow](https://open.spotify.com/track/7FI9lWbsdyv5BGnO8eBBgw) | [Midnight Pass](https://open.spotify.com/artist/2F8qRDc5o9tYPuRiT4cvN6), [GAM8Y](https://open.spotify.com/artist/5ch71xT3tifThqNN03BCy6), [Sam Welch](https://open.spotify.com/artist/3JmD9HEyTy3vtITvwUFK9K) | [Paint My Tomorrow](https://open.spotify.com/album/5A6O6zDkdKNo94ZGErrQlK) | 2:30 | 2024-03-15 | 2024-07-22 |
 | [Paradise \(Feat\. Jem Cooke\)](https://open.spotify.com/track/6IB7ACtFpfxFbUR06pA7Xc) | [Cristoph](https://open.spotify.com/artist/532SqCIYmJyXEdEiCJLgYG), [Jem Cooke](https://open.spotify.com/artist/0AkL5tzM3UsDlWak9E0OwH) | [Life Through A Different Lens](https://open.spotify.com/album/4qkVLM1dHnydhcWUOg6U4A) | 3:36 | 2025-05-29 | 2025-10-04 |

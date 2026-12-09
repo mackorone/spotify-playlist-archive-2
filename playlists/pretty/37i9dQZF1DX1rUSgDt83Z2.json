@@ -1,6 +1,6 @@
 {
   "description": "Fijn voor thuis of op werk. Helemaal van eigen bodem \ud83c\uddf3\ud83c\uddf1",
-  "num_followers": 82261,
+  "num_followers": 82263,
   "original_name": "Helemaal NL",
   "owner": {
     "name": "Spotify",
@@ -647,6 +647,22 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
+        "name": "Weleens Aan Mij",
+        "url": "https://open.spotify.com/album/563EsY2m0i1OQsAsUiop1M"
+      },
+      "artists": [
+        {
+          "name": "Tessa June",
+          "url": "https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk"
+        }
+      ],
+      "duration_ms": 177850,
+      "name": "Weleens Aan Mij",
+      "url": "https://open.spotify.com/track/6BgepU5sWVW9cIDWACjt5O"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
         "name": "We Leven Nu",
         "url": "https://open.spotify.com/album/5C3EV0dEs7nycg5r0zTxhS"
       },
@@ -675,22 +691,6 @@
       "duration_ms": 182312,
       "name": "Vergeef Me",
       "url": "https://open.spotify.com/track/3uWDhz3cIoWzN1944cUmq6"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "Weleens Aan Mij",
-        "url": "https://open.spotify.com/album/563EsY2m0i1OQsAsUiop1M"
-      },
-      "artists": [
-        {
-          "name": "Tessa June",
-          "url": "https://open.spotify.com/artist/67UrL3cZJQ2WhwqdikarKk"
-        }
-      ],
-      "duration_ms": 177850,
-      "name": "Weleens Aan Mij",
-      "url": "https://open.spotify.com/track/6BgepU5sWVW9cIDWACjt5O"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -727,38 +727,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Alles Wat Ik Zoek (Radio Edit)",
-        "url": "https://open.spotify.com/album/5UUFAAiSKelbyEjBLzepjt"
-      },
-      "artists": [
-        {
-          "name": "Hiigo",
-          "url": "https://open.spotify.com/artist/49wmW9ZxLK5Fg0grFZl0iX"
-        }
-      ],
-      "duration_ms": 168871,
-      "name": "Alles Wat Ik Zoek - Radio Edit",
-      "url": "https://open.spotify.com/track/1XdUtqaf0KdDxgnO8wY1y3"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "Niets Doen",
-        "url": "https://open.spotify.com/album/2k2s5a6JlV2olXRitmux9S"
-      },
-      "artists": [
-        {
-          "name": "Acda en de Munnik",
-          "url": "https://open.spotify.com/artist/040Fqhc0l7a4MPeDx6cneh"
-        }
-      ],
-      "duration_ms": 183041,
-      "name": "File Lied",
-      "url": "https://open.spotify.com/track/1Pzpr4nl7apUt2pXMSQr3E"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Achterbank",
         "url": "https://open.spotify.com/album/0dUbHeTKK4QUnzuwShg4y0"
       },
@@ -771,6 +739,22 @@
       "duration_ms": 168260,
       "name": "Achterbank",
       "url": "https://open.spotify.com/track/3BCCcJO19QKG54M2EAgGMT"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Alles Wat Ik Zoek (Radio Edit)",
+        "url": "https://open.spotify.com/album/5UUFAAiSKelbyEjBLzepjt"
+      },
+      "artists": [
+        {
+          "name": "Hiigo",
+          "url": "https://open.spotify.com/artist/49wmW9ZxLK5Fg0grFZl0iX"
+        }
+      ],
+      "duration_ms": 168871,
+      "name": "Alles Wat Ik Zoek - Radio Edit",
+      "url": "https://open.spotify.com/track/1XdUtqaf0KdDxgnO8wY1y3"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -791,6 +775,22 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
+        "name": "Niets Doen",
+        "url": "https://open.spotify.com/album/2k2s5a6JlV2olXRitmux9S"
+      },
+      "artists": [
+        {
+          "name": "Acda en de Munnik",
+          "url": "https://open.spotify.com/artist/040Fqhc0l7a4MPeDx6cneh"
+        }
+      ],
+      "duration_ms": 183041,
+      "name": "File Lied",
+      "url": "https://open.spotify.com/track/1Pzpr4nl7apUt2pXMSQr3E"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
         "name": "Als je eerlijk bent, Ben",
         "url": "https://open.spotify.com/album/2eWTXaYSJQy8j36o5OJHj2"
       },
@@ -803,38 +803,6 @@
       "duration_ms": 156585,
       "name": "Als je eerlijk bent, Ben",
       "url": "https://open.spotify.com/track/6ToR2lNMZho12BD8BvWBK5"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "Je weet dat ik zo ben",
-        "url": "https://open.spotify.com/album/5ig2lcjH8ttYtY89MFpxJr"
-      },
-      "artists": [
-        {
-          "name": "LOE.",
-          "url": "https://open.spotify.com/artist/1eDoSNvWLwNIhkw3oIml2R"
-        }
-      ],
-      "duration_ms": 182710,
-      "name": "Je weet dat ik zo ben",
-      "url": "https://open.spotify.com/track/5mxKs4CgMOMTgt91hzIs8a"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "Ik Zeg Niets",
-        "url": "https://open.spotify.com/album/7drCcFtZkN6zxdXmehJHSM"
-      },
-      "artists": [
-        {
-          "name": "Acda en de Munnik",
-          "url": "https://open.spotify.com/artist/040Fqhc0l7a4MPeDx6cneh"
-        }
-      ],
-      "duration_ms": 187800,
-      "name": "Ik Zeg Niets",
-      "url": "https://open.spotify.com/track/2gmXfe301S1Hpla35JYzBw"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -855,6 +823,22 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
+        "name": "Je weet dat ik zo ben",
+        "url": "https://open.spotify.com/album/5ig2lcjH8ttYtY89MFpxJr"
+      },
+      "artists": [
+        {
+          "name": "LOE.",
+          "url": "https://open.spotify.com/artist/1eDoSNvWLwNIhkw3oIml2R"
+        }
+      ],
+      "duration_ms": 182710,
+      "name": "Je weet dat ik zo ben",
+      "url": "https://open.spotify.com/track/5mxKs4CgMOMTgt91hzIs8a"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
         "name": "Thuis",
         "url": "https://open.spotify.com/album/0OwbIiWJUWWC79GAZk5f1m"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 224221,
       "name": "Thuis",
       "url": "https://open.spotify.com/track/1d2ldCVZCydwJJcuYKIHET"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Ik Zeg Niets",
+        "url": "https://open.spotify.com/album/7drCcFtZkN6zxdXmehJHSM"
+      },
+      "artists": [
+        {
+          "name": "Acda en de Munnik",
+          "url": "https://open.spotify.com/artist/040Fqhc0l7a4MPeDx6cneh"
+        }
+      ],
+      "duration_ms": 187800,
+      "name": "Ik Zeg Niets",
+      "url": "https://open.spotify.com/track/2gmXfe301S1Hpla35JYzBw"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -1023,22 +1023,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Ruimte",
-        "url": "https://open.spotify.com/album/0ReBNgHoYi3Mh0lUzDJ5p8"
-      },
-      "artists": [
-        {
-          "name": "Simon Keizer",
-          "url": "https://open.spotify.com/artist/2dUSZq5IktJI18xdpIEjs2"
-        }
-      ],
-      "duration_ms": 164813,
-      "name": "Je bent de lente",
-      "url": "https://open.spotify.com/track/7iFnSru1Fn45zNVQnWcLCL"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Een Andere Jij - Akoestisch",
         "url": "https://open.spotify.com/album/0ApIodL4hUXlRbh1A7H2nf"
       },
@@ -1051,6 +1035,22 @@
       "duration_ms": 165608,
       "name": "Een Andere Jij - Akoestisch",
       "url": "https://open.spotify.com/track/0VJp4AxKemC3pmhbERavxn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Ruimte",
+        "url": "https://open.spotify.com/album/0ReBNgHoYi3Mh0lUzDJ5p8"
+      },
+      "artists": [
+        {
+          "name": "Simon Keizer",
+          "url": "https://open.spotify.com/artist/2dUSZq5IktJI18xdpIEjs2"
+        }
+      ],
+      "duration_ms": 164813,
+      "name": "Je bent de lente",
+      "url": "https://open.spotify.com/track/7iFnSru1Fn45zNVQnWcLCL"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -1171,22 +1171,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Meisje",
-        "url": "https://open.spotify.com/album/3uYtgXu8U7HUxhXzrgnvZi"
-      },
-      "artists": [
-        {
-          "name": "Trijntje Oosterhuis",
-          "url": "https://open.spotify.com/artist/7nJtdgCxkhZFvFMPTsHavb"
-        }
-      ],
-      "duration_ms": 203559,
-      "name": "Meisje",
-      "url": "https://open.spotify.com/track/5CqUZRlI77svQlTHewLwQP"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Ga Maar Gauw",
         "url": "https://open.spotify.com/album/2eOt2P8J0vvlS7tR1Mw7CH"
       },
@@ -1199,6 +1183,22 @@
       "duration_ms": 187586,
       "name": "Ga Maar Gauw",
       "url": "https://open.spotify.com/track/7BqgNKFlthSF7kF0bjqg3N"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Meisje",
+        "url": "https://open.spotify.com/album/3uYtgXu8U7HUxhXzrgnvZi"
+      },
+      "artists": [
+        {
+          "name": "Trijntje Oosterhuis",
+          "url": "https://open.spotify.com/artist/7nJtdgCxkhZFvFMPTsHavb"
+        }
+      ],
+      "duration_ms": 203559,
+      "name": "Meisje",
+      "url": "https://open.spotify.com/track/5CqUZRlI77svQlTHewLwQP"
     },
     {
       "added_at": "2026-11-26 23:01:49",

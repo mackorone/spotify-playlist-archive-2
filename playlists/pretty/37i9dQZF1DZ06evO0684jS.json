@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 884926,
+  "num_followers": 884907,
   "original_name": "This Is Nicki Minaj",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAAAOGVUY08nPL8mvZFB2wf+N",
+  "snapshot_id": "axX3AAAAAABuuqQqQgcr/RFlM0sk4Arv",
   "tracks": [
     {
       "added_at": null,
@@ -523,6 +523,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Hit The Lights",
+        "url": "https://open.spotify.com/album/4rAmFTa2vRhYVgTGcAjPH2"
+      },
+      "artists": [
+        {
+          "name": "Jay Sean",
+          "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
+        },
+        {
+          "name": "Nicki Minaj",
+          "url": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+        }
+      ],
+      "duration_ms": 222066,
+      "name": "2012 (It Ain't The End)",
+      "url": "https://open.spotify.com/track/7AAFNlD64OPLn8dfGtYfv4"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "DUMMY BOY (Revised)",
         "url": "https://open.spotify.com/album/0iPy3R6fqEtiu8AFE6Azqr"
       },
@@ -543,26 +563,6 @@
       "duration_ms": 179404,
       "name": "FEFE (feat. Nicki Minaj & Murda Beatz)",
       "url": "https://open.spotify.com/track/43VXG87ajppI8mO1Mxo8vu"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Hit The Lights",
-        "url": "https://open.spotify.com/album/4rAmFTa2vRhYVgTGcAjPH2"
-      },
-      "artists": [
-        {
-          "name": "Jay Sean",
-          "url": "https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H"
-        },
-        {
-          "name": "Nicki Minaj",
-          "url": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
-        }
-      ],
-      "duration_ms": 222066,
-      "name": "2012 (It Ain't The End)",
-      "url": "https://open.spotify.com/track/7AAFNlD64OPLn8dfGtYfv4"
     },
     {
       "added_at": null,

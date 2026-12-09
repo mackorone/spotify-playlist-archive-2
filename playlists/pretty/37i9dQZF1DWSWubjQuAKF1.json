@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Jan Marczewski, Hugo Tarres",
-  "num_followers": 26858,
+  "num_followers": 26855,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -531,22 +531,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "PRZEZ PRZYPADEK",
-        "url": "https://open.spotify.com/album/0p6HbDKQrGV3MpypC2sm4a"
-      },
-      "artists": [
-        {
-          "name": "HELA",
-          "url": "https://open.spotify.com/artist/0kDheRc8ZXm7cEBSIcb3dj"
-        }
-      ],
-      "duration_ms": 183829,
-      "name": "PRZEZ PRZYPADEK",
-      "url": "https://open.spotify.com/track/23BvVrhz0PtNYyIx1dd5MD"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "K\u0141Y",
         "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
       },
@@ -563,6 +547,22 @@
       "duration_ms": 210333,
       "name": "JA TE\u017b T\u0118SKNI\u0118",
       "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "PRZEZ PRZYPADEK",
+        "url": "https://open.spotify.com/album/0p6HbDKQrGV3MpypC2sm4a"
+      },
+      "artists": [
+        {
+          "name": "HELA",
+          "url": "https://open.spotify.com/artist/0kDheRc8ZXm7cEBSIcb3dj"
+        }
+      ],
+      "duration_ms": 183829,
+      "name": "PRZEZ PRZYPADEK",
+      "url": "https://open.spotify.com/track/23BvVrhz0PtNYyIx1dd5MD"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
-        "url": "https://open.spotify.com/album/79Ei0b2LJYNQ1py2VxFqSk"
-      },
-      "artists": [
-        {
-          "name": "dezydery",
-          "url": "https://open.spotify.com/artist/0fdWtNx0iazarVEaQ30VEE"
-        }
-      ],
-      "duration_ms": 173926,
-      "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
-      "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "To zabola\u0142o",
         "url": "https://open.spotify.com/album/3QqOU9qWuNfSgj5D8LN3mf"
       },
@@ -763,22 +747,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "na ca\u0142y g\u0142os",
-        "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
-      },
-      "artists": [
-        {
-          "name": "Manya",
-          "url": "https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL"
-        }
-      ],
-      "duration_ms": 125916,
-      "name": "na ca\u0142y g\u0142os",
-      "url": "https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Mo\u017cemy to przespa\u0107",
         "url": "https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2"
       },
@@ -791,6 +759,38 @@
       "duration_ms": 152210,
       "name": "Mo\u017cemy to przespa\u0107",
       "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
+        "url": "https://open.spotify.com/album/79Ei0b2LJYNQ1py2VxFqSk"
+      },
+      "artists": [
+        {
+          "name": "dezydery",
+          "url": "https://open.spotify.com/artist/0fdWtNx0iazarVEaQ30VEE"
+        }
+      ],
+      "duration_ms": 173926,
+      "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
+      "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "na ca\u0142y g\u0142os",
+        "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
+      },
+      "artists": [
+        {
+          "name": "Manya",
+          "url": "https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL"
+        }
+      ],
+      "duration_ms": 125916,
+      "name": "na ca\u0142y g\u0142os",
+      "url": "https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -871,6 +871,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "A co je\u015bli",
+        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
+      },
+      "artists": [
+        {
+          "name": "Natalia Zast\u0119pa",
+          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
+        }
+      ],
+      "duration_ms": 218096,
+      "name": "A co je\u015bli",
+      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Parasolka",
         "url": "https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C"
       },
@@ -903,18 +919,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "A co je\u015bli",
-        "url": "https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD"
+        "name": "brzydkie rzeczy ona robi tak \u0142adnie",
+        "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
       },
       "artists": [
         {
-          "name": "Natalia Zast\u0119pa",
-          "url": "https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno"
+          "name": "wi\u015bniosz",
+          "url": "https://open.spotify.com/artist/4UcIjZwZDS7epHIoNUtwzu"
+        },
+        {
+          "name": "Felivers",
+          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
         }
       ],
-      "duration_ms": 218096,
-      "name": "A co je\u015bli",
-      "url": "https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm"
+      "duration_ms": 183972,
+      "name": "brzydkie rzeczy ona robi tak \u0142adnie",
+      "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -935,22 +955,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "brzydkie rzeczy ona robi tak \u0142adnie",
-        "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
+        "name": "Jestem Dla Ciebie",
+        "url": "https://open.spotify.com/album/73N7avhK4kNLUbSUH1uKQp"
       },
       "artists": [
         {
-          "name": "wi\u015bniosz",
-          "url": "https://open.spotify.com/artist/4UcIjZwZDS7epHIoNUtwzu"
+          "name": "Anastazja",
+          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
         },
         {
-          "name": "Felivers",
-          "url": "https://open.spotify.com/artist/0jEJGHxA3gkLdjviT1H0wk"
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
         }
       ],
-      "duration_ms": 183972,
-      "name": "brzydkie rzeczy ona robi tak \u0142adnie",
-      "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+      "duration_ms": 150000,
+      "name": "Jestem Dla Ciebie",
+      "url": "https://open.spotify.com/track/2EPTAU9o1H0YCWSzTGXUPw"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -975,26 +995,6 @@
       "duration_ms": 176500,
       "name": "Presja",
       "url": "https://open.spotify.com/track/2pmb9sfLcHPC0Eouk5zb6y"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "Jestem Dla Ciebie",
-        "url": "https://open.spotify.com/album/73N7avhK4kNLUbSUH1uKQp"
-      },
-      "artists": [
-        {
-          "name": "Anastazja",
-          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
-        },
-        {
-          "name": "Dizzma",
-          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
-        }
-      ],
-      "duration_ms": 150000,
-      "name": "Jestem Dla Ciebie",
-      "url": "https://open.spotify.com/track/2EPTAU9o1H0YCWSzTGXUPw"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1039,6 +1039,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "pelagia",
+        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
+      },
+      "artists": [
+        {
+          "name": "shama",
+          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
+        }
+      ],
+      "duration_ms": 190000,
+      "name": "pelagia",
+      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "W OGIE\u0143",
         "url": "https://open.spotify.com/album/5pJpOqNz1wzHbMeq7DggJd"
       },
@@ -1059,18 +1075,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "pelagia",
-        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
+        "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
+        "url": "https://open.spotify.com/album/5zooMKDaIjcg8gqsLCMFk8"
       },
       "artists": [
         {
-          "name": "shama",
-          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
+          "name": "Marie",
+          "url": "https://open.spotify.com/artist/5o7Atiia4I0WLFuN2qAu6M"
         }
       ],
-      "duration_ms": 190000,
-      "name": "pelagia",
-      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
+      "duration_ms": 136155,
+      "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
+      "url": "https://open.spotify.com/track/6CKUQ4zcPPp63nPYaCfXKu"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1131,22 +1147,6 @@
       "duration_ms": 159529,
       "name": "mo\u017cemorze",
       "url": "https://open.spotify.com/track/0IE7cjqYVMWRliklJuU0nn"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
-        "url": "https://open.spotify.com/album/5zooMKDaIjcg8gqsLCMFk8"
-      },
-      "artists": [
-        {
-          "name": "Marie",
-          "url": "https://open.spotify.com/artist/5o7Atiia4I0WLFuN2qAu6M"
-        }
-      ],
-      "duration_ms": 136155,
-      "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
-      "url": "https://open.spotify.com/track/6CKUQ4zcPPp63nPYaCfXKu"
     }
   ],
   "unique_name": "up next",

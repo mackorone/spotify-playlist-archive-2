@@ -2,7 +2,7 @@
 
 ### [Indie Christmas](https://open.spotify.com/playlist/37i9dQZF1DWSt7oHsDTXzj)
 
-> The ultimate seasonal \(indie\) playlist, ft Phoebe Bridgers
+> The ultimate seasonal \(indie\) playlist, ft Lana Del Rey
 
 301 songs - 16 hr 41 min
 

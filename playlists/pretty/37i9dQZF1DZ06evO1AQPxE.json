@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 195449,
+  "num_followers": 195456,
   "original_name": "This Is Jack Harlow",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAABvfmLrsovT+VlIy3Sm9/cw",
+  "snapshot_id": "axX3AAAAAABsiHx9DAN2lEUUAEj7amX6",
   "tracks": [
     {
       "added_at": null,
@@ -160,9 +160,9 @@
           "url": "https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ"
         }
       ],
-      "duration_ms": 132479,
-      "name": "PRESSURE",
-      "url": "https://open.spotify.com/track/2sxlC4kweR93mns2qvJxZo"
+      "duration_ms": 95055,
+      "name": "610 MAGNOLIA",
+      "url": "https://open.spotify.com/track/6j7hJSFi9JZ8NvzmkzkgdE"
     },
     {
       "added_at": null,
@@ -224,9 +224,9 @@
           "url": "https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ"
         }
       ],
-      "duration_ms": 95055,
-      "name": "610 MAGNOLIA",
-      "url": "https://open.spotify.com/track/6j7hJSFi9JZ8NvzmkzkgdE"
+      "duration_ms": 132479,
+      "name": "PRESSURE",
+      "url": "https://open.spotify.com/track/2sxlC4kweR93mns2qvJxZo"
     },
     {
       "added_at": null,

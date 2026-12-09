@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSnqDRRcBlDX.md) - [plain]
 
 > <a href="spotify:artist:5Ho1vKl1Uz8bJlk4vbmvmf">Amelie Lens</a>' favorite tracks\. Updated regularly\. Curated by Amelie Lens\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 166,349 likes - 50 songs - 3 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 166,361 likes - 50 songs - 3 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSnqDRRcBlDX.md) - [plain]
 | 25 | [Grave Diggers](https://open.spotify.com/track/6rmQkZIZdWWYTEHOFA6kIf) | [Frankyeffe](https://open.spotify.com/artist/1YeRLPqVEJIpa6jstdiD0O), [DJ ARNE L II](https://open.spotify.com/artist/0R8R6kw1LetFJx6iMe6Dss) | [Grave Diggers](https://open.spotify.com/album/0bEMf5f6jfPZWFlSQOSoh2) | 2:33 |
 | 26 | [New World](https://open.spotify.com/track/60iUgKWbDNvk2H28hbqpri) | [Mr.Machine](https://open.spotify.com/artist/35KXyRbCBiVpqQzhrzk1Uk) | [New World](https://open.spotify.com/album/38wijjoltjOQ3SW5jx6Afl) | 5:03 |
 | 27 | [Revival](https://open.spotify.com/track/1ZLhoi9rTkj4pWcjSShktx) | [AIROD](https://open.spotify.com/artist/3oPI0nOC7MHooFy5qDsFrv) | [Amnesia](https://open.spotify.com/album/4UtKKYAgvPERIyryj5xfSz) | 4:04 |
-| 28 | [Love Dance Acid](https://open.spotify.com/track/1kfwJaZ8bi8z6aH8YUHkaw) | [Niotech](https://open.spotify.com/artist/6a3jFv7dkvf9HWPD5wjkof) | [Love Dance Acid](https://open.spotify.com/album/5dFer2MFWKPSPmrcr4OJTM) | 4:29 |
+| 28 | [Love Dance Acid](https://open.spotify.com/track/1kfwJaZ8bi8z6aH8YUHkaw) | [Niotech](https://open.spotify.com/artist/6a3jFv7dkvf9HWPD5wjkof), [ELEKTRA MUSIC](https://open.spotify.com/artist/2PjVpdq7ECxbA2wDW04xmo) | [Love Dance Acid](https://open.spotify.com/album/5dFer2MFWKPSPmrcr4OJTM) | 4:29 |
 | 29 | [How to Undress](https://open.spotify.com/track/7yOxBq8z6hRrnhRtuQMPr6) | [Auriga \(SP\)](https://open.spotify.com/artist/3hlavhoVIwYOHnyQmNVXki) | [How to Undress](https://open.spotify.com/album/7czpIAlEqDLbcomptZumKc) | 4:32 |
 | 30 | [Transgender](https://open.spotify.com/track/2pgfgEF6CWsrPFF8HB6Xra) | [POLTERGST](https://open.spotify.com/artist/0QlnfOIWscqfuWTcci7IwM), [Police In Paris](https://open.spotify.com/artist/2NQvfk2OahqD2YybayOHC2), [Staarz](https://open.spotify.com/artist/0bb1EZkY7SlcGKU9e5T9DL) | [Transgender](https://open.spotify.com/album/46muHUrkAVYiExmNO11XhI) | 2:56 |
 | 31 | [On the Run](https://open.spotify.com/track/4GLH7QixXubrLoM399vqOI) | [Sera J](https://open.spotify.com/artist/5jcERq66fAe2jraFESRyBE) | [Symbiosis III](https://open.spotify.com/album/08BMofEoyizd04X7K2jyNm) | 4:31 |

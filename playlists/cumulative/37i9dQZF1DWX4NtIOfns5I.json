@@ -6307,6 +6307,24 @@
     },
     {
       "album": {
+        "name": "Hang in there, baby!",
+        "url": "https://open.spotify.com/album/30CXytWttA1q8s9rauSufY"
+      },
+      "artists": [
+        {
+          "name": "Evelyn Gray",
+          "url": "https://open.spotify.com/artist/3ROjDWkV3PwlHpHKrSv1T8"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262146,
+      "name": "Hang in there, baby!",
+      "url": "https://open.spotify.com/track/11obReeKUngbfGckgWPrH1"
+    },
+    {
+      "album": {
         "name": "hang on the wall what you kill",
         "url": "https://open.spotify.com/album/6wTZVm4bY9bTV57xS4G4b2"
       },

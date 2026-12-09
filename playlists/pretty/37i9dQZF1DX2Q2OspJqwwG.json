@@ -1,12 +1,12 @@
 {
   "description": "Un playlist (foarte) divers, cu tot ce e viral \u0219i trending \u00een Rom\u00e2nia.",
-  "num_followers": 39340,
+  "num_followers": 39341,
   "original_name": "Viral \u00een Rom\u00e2nia",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPur4Fp9TdnJHealarS5qQD8ZFCg",
+  "snapshot_id": "AAAAAMUYJQrmbfeBLtQsR7IzTU0X7sJM",
   "tracks": [
     {
       "added_at": "2026-11-30 13:39:53",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-30 13:39:53",
       "album": {
-        "name": "The Very Best of Bonnie Tyler",
-        "url": "https://open.spotify.com/album/0VJI3wpebzRyVHq0eZQidb"
-      },
-      "artists": [
-        {
-          "name": "Bonnie Tyler",
-          "url": "https://open.spotify.com/artist/0SD4eZCN4Kr0wQk56hCdh2"
-        }
-      ],
-      "duration_ms": 267360,
-      "name": "Total Eclipse of the Heart",
-      "url": "https://open.spotify.com/track/7wuJGgpTNzbUyn26IOY6rj"
-    },
-    {
-      "added_at": "2026-11-30 13:39:53",
-      "album": {
         "name": "Ordinary",
         "url": "https://open.spotify.com/album/6xomx5ekO7qHDvDh57rZ5S"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 186964,
       "name": "Ordinary",
       "url": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe"
+    },
+    {
+      "added_at": "2026-11-30 13:39:53",
+      "album": {
+        "name": "The Very Best of Bonnie Tyler",
+        "url": "https://open.spotify.com/album/0VJI3wpebzRyVHq0eZQidb"
+      },
+      "artists": [
+        {
+          "name": "Bonnie Tyler",
+          "url": "https://open.spotify.com/artist/0SD4eZCN4Kr0wQk56hCdh2"
+        }
+      ],
+      "duration_ms": 267360,
+      "name": "Total Eclipse of the Heart",
+      "url": "https://open.spotify.com/track/7wuJGgpTNzbUyn26IOY6rj"
     },
     {
       "added_at": "2026-11-30 13:39:53",
@@ -1443,22 +1443,6 @@
     {
       "added_at": "2026-11-30 13:39:53",
       "album": {
-        "name": "Life Is Real",
-        "url": "https://open.spotify.com/album/6nCS6TYUDZs3TIWSYhsWiE"
-      },
-      "artists": [
-        {
-          "name": "Dj Johnny By",
-          "url": "https://open.spotify.com/artist/1jMZDK4rsZD6GIf2XNwXo7"
-        }
-      ],
-      "duration_ms": 336398,
-      "name": "Life Is Real",
-      "url": "https://open.spotify.com/track/70Ou8rph9E3tqebWIhn8T9"
-    },
-    {
-      "added_at": "2026-11-30 13:39:53",
-      "album": {
         "name": "NON MI INNAMORER\u00d3",
         "url": "https://open.spotify.com/album/3iG82eJmnlpJgHVIAjTawy"
       },
@@ -1843,6 +1827,22 @@
       "duration_ms": 184601,
       "name": "Polaroid Love",
       "url": "https://open.spotify.com/track/5elW2CKSoqjYoJ32AGDxf1"
+    },
+    {
+      "added_at": "2026-11-30 13:39:53",
+      "album": {
+        "name": "VASHA",
+        "url": "https://open.spotify.com/album/3ey3m8Nh0etir8m6h1l6Qr"
+      },
+      "artists": [
+        {
+          "name": "Enca",
+          "url": "https://open.spotify.com/artist/6wBMW3WjTK0tQETJviyov9"
+        }
+      ],
+      "duration_ms": 159081,
+      "name": "VASHA",
+      "url": "https://open.spotify.com/track/2lnSDftBnfiPRmnEjmVumR"
     }
   ],
   "unique_name": "Viral \u00een Rom\u00e2nia",

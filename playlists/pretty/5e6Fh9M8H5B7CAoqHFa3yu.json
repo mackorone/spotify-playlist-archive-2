@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMep1ggDaHUcCIwDWhdT4558dUKYqZ",
+  "snapshot_id": "AAAMg+PxNZqJGze52FCSS0RjgZdWZVx+",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -44561,22 +44561,6 @@
       "url": "https://open.spotify.com/track/1TTAOvapubQP7UrD5aoFtd"
     },
     {
-      "added_at": "2026-09-20 16:49:40",
-      "album": {
-        "name": "Lappeenrannassa",
-        "url": "https://open.spotify.com/album/2FLEpk7AtlJcAcPBBrM6Ow"
-      },
-      "artists": [
-        {
-          "name": "Muupe B. Horto",
-          "url": "https://open.spotify.com/artist/6Dq8fIdjjfW20AXixOxyKa"
-        }
-      ],
-      "duration_ms": 122640,
-      "name": "Kiitos Ja N\u00e4kemiin",
-      "url": "https://open.spotify.com/track/53fQ93YMUdK4uc5TP6CdiX"
-    },
-    {
       "added_at": "2026-09-21 08:17:59",
       "album": {
         "name": "The Venosa Session",
@@ -50963,6 +50947,134 @@
       "duration_ms": 119880,
       "name": "N\u00e4kemiin & Secundaa",
       "url": "https://open.spotify.com/track/3CKUOcYNNA7bwkmGO5Hq1l"
+    },
+    {
+      "added_at": "2026-12-08 14:36:34",
+      "album": {
+        "name": "the way home",
+        "url": "https://open.spotify.com/album/0KwHOFb8JuhzZYIWDk53WS"
+      },
+      "artists": [
+        {
+          "name": "Cold Water",
+          "url": "https://open.spotify.com/artist/5kazB8wdgdWlnTuByuKYVw"
+        }
+      ],
+      "duration_ms": 96000,
+      "name": "the way home",
+      "url": "https://open.spotify.com/track/3aftZwWz5ckAPKGZgmInJZ"
+    },
+    {
+      "added_at": "2026-12-08 12:51:24",
+      "album": {
+        "name": "Autoblues",
+        "url": "https://open.spotify.com/album/4r3ntoZPUgxhrUugRkPFsQ"
+      },
+      "artists": [
+        {
+          "name": "David Garrido Guil",
+          "url": "https://open.spotify.com/artist/2Jln0dQ7HTBiWDjaTAORO3"
+        },
+        {
+          "name": "Mar\u00eda Barrio Insausti",
+          "url": "https://open.spotify.com/artist/7iF1mujsOuDUJe0wUoJNU8"
+        },
+        {
+          "name": "Manuel Gal\u00e1n",
+          "url": "https://open.spotify.com/artist/29d8S9wbsggVBbr2YXxjfM"
+        },
+        {
+          "name": "Carlos Beceiro",
+          "url": "https://open.spotify.com/artist/3u32J7uST7l92X909YikOy"
+        },
+        {
+          "name": "Joaqu\u00edn Pardinilla",
+          "url": "https://open.spotify.com/artist/1cWiX6hWca9tLhKQpatHzw"
+        }
+      ],
+      "duration_ms": 230423,
+      "name": "Autoblues",
+      "url": "https://open.spotify.com/track/1CgS90uS1wLF5FGUCabgP9"
+    },
+    {
+      "added_at": "2026-12-08 14:36:47",
+      "album": {
+        "name": "Take Me Back",
+        "url": "https://open.spotify.com/album/1Lu5MC0HXfSLesrleKjeJX"
+      },
+      "artists": [
+        {
+          "name": "Bon Echo",
+          "url": "https://open.spotify.com/artist/0cptB7nxVh6aCVkUZcrSLy"
+        }
+      ],
+      "duration_ms": 123076,
+      "name": "Take Me Back",
+      "url": "https://open.spotify.com/track/2wZdz8X05lv08AA6jjQVKh"
+    },
+    {
+      "added_at": "2026-12-08 14:37:01",
+      "album": {
+        "name": "I Should've Loved You Better",
+        "url": "https://open.spotify.com/album/0X0ENWEp1jC6emRM0rhGhm"
+      },
+      "artists": [
+        {
+          "name": "stillawake",
+          "url": "https://open.spotify.com/artist/2IZKA8s1XTFXHovwJ32M1I"
+        }
+      ],
+      "duration_ms": 102400,
+      "name": "I Should've Loved You Better",
+      "url": "https://open.spotify.com/track/13zHVcq04FtnMMt1NvbdW3"
+    },
+    {
+      "added_at": "2026-12-08 18:06:33",
+      "album": {
+        "name": "Milk, Coffee, and My Chair",
+        "url": "https://open.spotify.com/album/5thv3iezEFyT0C70JyOjpw"
+      },
+      "artists": [
+        {
+          "name": "Stellartree",
+          "url": "https://open.spotify.com/artist/4m8q3QfxJRXSWpm4lDw2TS"
+        }
+      ],
+      "duration_ms": 102182,
+      "name": "Milk, Coffee, and My Chair",
+      "url": "https://open.spotify.com/track/1OIqs0fVHdVSGe6NRwvElD"
+    },
+    {
+      "added_at": "2026-12-08 18:06:35",
+      "album": {
+        "name": "Ame",
+        "url": "https://open.spotify.com/album/0ln4V4fXyqywNv1lz1kICA"
+      },
+      "artists": [
+        {
+          "name": "Akira Tsukikage",
+          "url": "https://open.spotify.com/artist/2U1RzRcvPx9ieudpsCj2v8"
+        }
+      ],
+      "duration_ms": 101052,
+      "name": "Ame",
+      "url": "https://open.spotify.com/track/4i8OXTvBa5uSmWxA6VLwks"
+    },
+    {
+      "added_at": "2026-12-08 18:06:35",
+      "album": {
+        "name": "Where The Birds Fly",
+        "url": "https://open.spotify.com/album/0QlrMF8DVbxBI18h3Hl3Fr"
+      },
+      "artists": [
+        {
+          "name": "Igor Lisul",
+          "url": "https://open.spotify.com/artist/3de5NTioEw6SOdFLIQ0HLa"
+        }
+      ],
+      "duration_ms": 122000,
+      "name": "Where The Birds Fly",
+      "url": "https://open.spotify.com/track/0qXTGNhN7XyPMR5k3Vd88d"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

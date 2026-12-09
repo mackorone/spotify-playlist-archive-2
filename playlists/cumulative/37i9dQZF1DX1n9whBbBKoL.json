@@ -293,6 +293,24 @@
     },
     {
       "album": {
+        "name": "A Wider World",
+        "url": "https://open.spotify.com/album/3v69Fh1Wo8p6xA54k1ikiS"
+      },
+      "artists": [
+        {
+          "name": "Solantra",
+          "url": "https://open.spotify.com/artist/1t0Z6C1qyOn2mcAEBbwVn0"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147777,
+      "name": "A Wider World",
+      "url": "https://open.spotify.com/track/7yOMtZrkCHhU1aTCwMxbQs"
+    },
+    {
+      "album": {
         "name": "Ability",
         "url": "https://open.spotify.com/album/1rdtDpNPifzFMCGt3Z2sjM"
       },
@@ -2241,6 +2259,24 @@
     },
     {
       "album": {
+        "name": "Celestial fade",
+        "url": "https://open.spotify.com/album/1JH6FTGdZVa759vqgzn6WS"
+      },
+      "artists": [
+        {
+          "name": "Artforms",
+          "url": "https://open.spotify.com/artist/16Ev5y1RzTr6tneuozoCmA"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180952,
+      "name": "Celestial fade",
+      "url": "https://open.spotify.com/track/0wRp0owRnAwC5CT2Cwm7NM"
+    },
+    {
+      "album": {
         "name": "Celestial Silence",
         "url": "https://open.spotify.com/album/0IWhVnatzsGbfvDrGklbwi"
       },
@@ -3969,6 +4005,24 @@
     },
     {
       "album": {
+        "name": "Elysian Plains",
+        "url": "https://open.spotify.com/album/2jzz83r2IaApPaR2ai3tBM"
+      },
+      "artists": [
+        {
+          "name": "Bruma",
+          "url": "https://open.spotify.com/artist/1Lr3lxX5QJaepUpt6Flmhv"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171482,
+      "name": "Elysian Plains",
+      "url": "https://open.spotify.com/track/5cTBQNK4UN0dotzRylCp3z"
+    },
+    {
+      "album": {
         "name": "Emerald Isles",
         "url": "https://open.spotify.com/album/1KjGAHeyl9kHti8Z6ZT1pd"
       },
@@ -4578,6 +4632,24 @@
       "duration_ms": 204000,
       "name": "Everly",
       "url": "https://open.spotify.com/track/0h464mCodnUjfv7oLGWeEm"
+    },
+    {
+      "album": {
+        "name": "Every Path Is Home",
+        "url": "https://open.spotify.com/album/6l1N3Gnhzk0aWVyUiKLm6X"
+      },
+      "artists": [
+        {
+          "name": "Lush Aura",
+          "url": "https://open.spotify.com/artist/0rO9DA4in8mFpPhCTluEMW"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150510,
+      "name": "Every Path Is Home",
+      "url": "https://open.spotify.com/track/7KV7cPUOH9tNXYDO4BaDNF"
     },
     {
       "album": {
@@ -6633,6 +6705,24 @@
     },
     {
       "album": {
+        "name": "Juniper",
+        "url": "https://open.spotify.com/album/34vNKVMlBVYlGWDuVGuA7P"
+      },
+      "artists": [
+        {
+          "name": "Elaifas",
+          "url": "https://open.spotify.com/artist/4y8E0sPmztHzvNUnVIQVot"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159507,
+      "name": "Juniper",
+      "url": "https://open.spotify.com/track/6H1XaU5ApwC6lnsdf3loOi"
+    },
+    {
+      "album": {
         "name": "Junova",
         "url": "https://open.spotify.com/album/0xZRCaGVXsfqFNMPsy2Cxh"
       },
@@ -6900,6 +6990,24 @@
       "duration_ms": 143884,
       "name": "Light Travel",
       "url": "https://open.spotify.com/track/3da5Oha6YuQ5bzCcmM0ryg"
+    },
+    {
+      "album": {
+        "name": "Light Years",
+        "url": "https://open.spotify.com/album/0l2A5JQZR2SY7mwH6cpViU"
+      },
+      "artists": [
+        {
+          "name": "Lumenie",
+          "url": "https://open.spotify.com/artist/7jvw0eofbJ7EN1x8z4ZUpF"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129729,
+      "name": "Light Years",
+      "url": "https://open.spotify.com/track/1DROtx3K3urtc2VCftaLyv"
     },
     {
       "album": {
@@ -7926,6 +8034,24 @@
       "duration_ms": 199923,
       "name": "My Halo Orbit",
       "url": "https://open.spotify.com/track/2p2mFunyYlzwWAOomLVEKt"
+    },
+    {
+      "album": {
+        "name": "Mystalia",
+        "url": "https://open.spotify.com/album/3Y2Kl4pDv6H3zrvOjDVQGZ"
+      },
+      "artists": [
+        {
+          "name": "Crystal Sanctum",
+          "url": "https://open.spotify.com/artist/1rMP91v0Ik2TFooc83xyzg"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142000,
+      "name": "Mystalia",
+      "url": "https://open.spotify.com/track/2pLX8dY08ZmwyXYjVfLsNG"
     },
     {
       "album": {
@@ -9503,6 +9629,24 @@
     },
     {
       "album": {
+        "name": "Quietude",
+        "url": "https://open.spotify.com/album/4aI54yR85RKk7z43v9Ocnq"
+      },
+      "artists": [
+        {
+          "name": "Chasing Storms",
+          "url": "https://open.spotify.com/artist/12Gz0AKNrCzOwYPuURs7ux"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194347,
+      "name": "Quietude",
+      "url": "https://open.spotify.com/track/0kAyfJHZf1MN0soTKpAMiU"
+    },
+    {
+      "album": {
         "name": "Quintessence",
         "url": "https://open.spotify.com/album/5PH13nzrRBq9xYIN89kESf"
       },
@@ -10364,6 +10508,24 @@
       "duration_ms": 180874,
       "name": "Seraphim",
       "url": "https://open.spotify.com/track/5I5ORjjFYe7jiBL0EqEkZe"
+    },
+    {
+      "album": {
+        "name": "Seraphinite",
+        "url": "https://open.spotify.com/album/1LrAaVMGAHX18mbcqEkuNM"
+      },
+      "artists": [
+        {
+          "name": "Wander Paths",
+          "url": "https://open.spotify.com/artist/6oEgaynTwC94F7WVj1EOux"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "Seraphinite",
+      "url": "https://open.spotify.com/track/4IHCbwkE9rKxXu6EYzVDJJ"
     },
     {
       "album": {
@@ -12470,6 +12632,24 @@
       "duration_ms": 160433,
       "name": "Unified",
       "url": "https://open.spotify.com/track/4hWR306ytZ2nAQp70GNvhU"
+    },
+    {
+      "album": {
+        "name": "United",
+        "url": "https://open.spotify.com/album/3do4YMDYsW9AMMrmTnsbks"
+      },
+      "artists": [
+        {
+          "name": "Dawkings GB",
+          "url": "https://open.spotify.com/artist/4FTbjM9MOdYZfI9StmpFC0"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134000,
+      "name": "United",
+      "url": "https://open.spotify.com/track/33tmEOi12iKzso6u7LcNYG"
     },
     {
       "album": {

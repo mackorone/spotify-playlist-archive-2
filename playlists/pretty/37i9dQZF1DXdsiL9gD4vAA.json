@@ -1,6 +1,6 @@
 {
   "description": "Ghazals for the rapture and passion of intense love and longing. Cover - Jagjit Singh",
-  "num_followers": 146225,
+  "num_followers": 146251,
   "original_name": "Golden Ghazals",
   "owner": {
     "name": "Spotify",
@@ -247,6 +247,26 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
+        "name": "Ghazal Lounge",
+        "url": "https://open.spotify.com/album/0650SIztpEIyUkoQUIFflW"
+      },
+      "artists": [
+        {
+          "name": "Roop Kumar Rathod",
+          "url": "https://open.spotify.com/artist/03SZmfKAgYRQKUwy0EoJUa"
+        },
+        {
+          "name": "Abhijit Pohankar",
+          "url": "https://open.spotify.com/artist/04FGMCgYEvpf6my4V7ltxY"
+        }
+      ],
+      "duration_ms": 400720,
+      "name": "Aaj Jaane Ki Zid Na Karo",
+      "url": "https://open.spotify.com/track/2KYqJSqEcFKtFmcSf5574E"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
         "name": "Vo Ansunii Koii Daastaan",
         "url": "https://open.spotify.com/album/3LhDnemttxML3z5zW1tyJE"
       },
@@ -267,26 +287,6 @@
       "duration_ms": 291956,
       "name": "Vo Ansunii Koii Daastaan",
       "url": "https://open.spotify.com/track/7fGmyzNNGJvQsXFWgdr5rp"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Ghazal Lounge",
-        "url": "https://open.spotify.com/album/0650SIztpEIyUkoQUIFflW"
-      },
-      "artists": [
-        {
-          "name": "Roop Kumar Rathod",
-          "url": "https://open.spotify.com/artist/03SZmfKAgYRQKUwy0EoJUa"
-        },
-        {
-          "name": "Abhijit Pohankar",
-          "url": "https://open.spotify.com/artist/04FGMCgYEvpf6my4V7ltxY"
-        }
-      ],
-      "duration_ms": 400720,
-      "name": "Aaj Jaane Ki Zid Na Karo",
-      "url": "https://open.spotify.com/track/2KYqJSqEcFKtFmcSf5574E"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -371,18 +371,18 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Ghar",
-        "url": "https://open.spotify.com/album/3oh78sSYIUUeRvMMZAbgPe"
+        "name": "Intezaar",
+        "url": "https://open.spotify.com/album/5dz42ayxujCHStVTj10rzW"
       },
       "artists": [
         {
-          "name": "Dushyant Bhatt",
-          "url": "https://open.spotify.com/artist/5Lh55pfwm77zTtZTeCtjyK"
+          "name": "Navjot Ahuja",
+          "url": "https://open.spotify.com/artist/7pVf872VEuJQBwiuRFSg4w"
         }
       ],
-      "duration_ms": 182161,
-      "name": "Ghar",
-      "url": "https://open.spotify.com/track/14ED7vlhejBpPwvIwPIIaD"
+      "duration_ms": 228240,
+      "name": "Intezaar",
+      "url": "https://open.spotify.com/track/565ILtHtx2CG2RTM2m5kvF"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -403,18 +403,18 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Intezaar",
-        "url": "https://open.spotify.com/album/5dz42ayxujCHStVTj10rzW"
+        "name": "Ghar",
+        "url": "https://open.spotify.com/album/3oh78sSYIUUeRvMMZAbgPe"
       },
       "artists": [
         {
-          "name": "Navjot Ahuja",
-          "url": "https://open.spotify.com/artist/7pVf872VEuJQBwiuRFSg4w"
+          "name": "Dushyant Bhatt",
+          "url": "https://open.spotify.com/artist/5Lh55pfwm77zTtZTeCtjyK"
         }
       ],
-      "duration_ms": 228240,
-      "name": "Intezaar",
-      "url": "https://open.spotify.com/track/565ILtHtx2CG2RTM2m5kvF"
+      "duration_ms": 182161,
+      "name": "Ghar",
+      "url": "https://open.spotify.com/track/14ED7vlhejBpPwvIwPIIaD"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1031,6 +1031,22 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
+        "name": "Shaam Se Aaj",
+        "url": "https://open.spotify.com/album/4SuzrXLwbsRxRSZvp2Dr5g"
+      },
+      "artists": [
+        {
+          "name": "Muheet Bharti",
+          "url": "https://open.spotify.com/artist/0HXiaOEvokxAkvyMIq88jJ"
+        }
+      ],
+      "duration_ms": 278000,
+      "name": "Shaam Se Aaj",
+      "url": "https://open.spotify.com/track/1GVWzHZ0AVJUZuNFuNZvIm"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
         "name": "Ranjish Hi Sahi",
         "url": "https://open.spotify.com/album/7uwf4PieYvZPO7ng4KbPk1"
       },
@@ -1047,22 +1063,6 @@
       "duration_ms": 396000,
       "name": "Ranjish Hi Sahi",
       "url": "https://open.spotify.com/track/4n9A2E7RxxhRGq5GgHBSKy"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Shaam Se Aaj",
-        "url": "https://open.spotify.com/album/4SuzrXLwbsRxRSZvp2Dr5g"
-      },
-      "artists": [
-        {
-          "name": "Muheet Bharti",
-          "url": "https://open.spotify.com/artist/0HXiaOEvokxAkvyMIq88jJ"
-        }
-      ],
-      "duration_ms": 278000,
-      "name": "Shaam Se Aaj",
-      "url": "https://open.spotify.com/track/1GVWzHZ0AVJUZuNFuNZvIm"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1099,30 +1099,6 @@
       "duration_ms": 450373,
       "name": "Nazar Mujhse",
       "url": "https://open.spotify.com/track/2qAHkVmvyhcxgJqKXxnLIz"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Gham Ka Khazana - Magic Moments Music Studio Season 1",
-        "url": "https://open.spotify.com/album/4onM7jTtsueZcSn5zD768G"
-      },
-      "artists": [
-        {
-          "name": "Nishtha Sharma",
-          "url": "https://open.spotify.com/artist/6iWZHbyB2I9zNxfCJuSn10"
-        },
-        {
-          "name": "Avinash Gupta",
-          "url": "https://open.spotify.com/artist/3uhuJ2D7s3DFpvhmNSo8G7"
-        },
-        {
-          "name": "Abhijit Vaghani",
-          "url": "https://open.spotify.com/artist/70voqWnL1gpuxodufMgBt4"
-        }
-      ],
-      "duration_ms": 228885,
-      "name": "Gham Ka Khazana - Magic Moments Music Studio Season 1",
-      "url": "https://open.spotify.com/track/36BebCxEorH48pRfeaDbbJ"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1175,6 +1151,30 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
+        "name": "Gham Ka Khazana - Magic Moments Music Studio Season 1",
+        "url": "https://open.spotify.com/album/4onM7jTtsueZcSn5zD768G"
+      },
+      "artists": [
+        {
+          "name": "Nishtha Sharma",
+          "url": "https://open.spotify.com/artist/6iWZHbyB2I9zNxfCJuSn10"
+        },
+        {
+          "name": "Avinash Gupta",
+          "url": "https://open.spotify.com/artist/3uhuJ2D7s3DFpvhmNSo8G7"
+        },
+        {
+          "name": "Abhijit Vaghani",
+          "url": "https://open.spotify.com/artist/70voqWnL1gpuxodufMgBt4"
+        }
+      ],
+      "duration_ms": 228885,
+      "name": "Gham Ka Khazana - Magic Moments Music Studio Season 1",
+      "url": "https://open.spotify.com/track/36BebCxEorH48pRfeaDbbJ"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
         "name": "Meri Dastaan",
         "url": "https://open.spotify.com/album/0XkIRXfPgrWqtEQ3qH0owk"
       },
@@ -1187,6 +1187,26 @@
       "duration_ms": 387905,
       "name": "Meri Dastaan",
       "url": "https://open.spotify.com/track/7EBH6ViwQInK1dZDoLZnAA"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Ghazal Ho Gayi",
+        "url": "https://open.spotify.com/album/6XAgeFUrZViCXtVKfw4o2i"
+      },
+      "artists": [
+        {
+          "name": "Shaan",
+          "url": "https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m"
+        },
+        {
+          "name": "Haider Amaan Haider",
+          "url": "https://open.spotify.com/artist/2gtLKmLMW4N7cZXk6FM70e"
+        }
+      ],
+      "duration_ms": 213807,
+      "name": "Ghazal Ho Gayi",
+      "url": "https://open.spotify.com/track/4ArK0hdp9WvgCzy2lYrAet"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1215,26 +1235,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Ghazal Ho Gayi",
-        "url": "https://open.spotify.com/album/6XAgeFUrZViCXtVKfw4o2i"
-      },
-      "artists": [
-        {
-          "name": "Shaan",
-          "url": "https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m"
-        },
-        {
-          "name": "Haider Amaan Haider",
-          "url": "https://open.spotify.com/artist/2gtLKmLMW4N7cZXk6FM70e"
-        }
-      ],
-      "duration_ms": 213807,
-      "name": "Ghazal Ho Gayi",
-      "url": "https://open.spotify.com/track/4ArK0hdp9WvgCzy2lYrAet"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Achanak Safar Mein",
         "url": "https://open.spotify.com/album/6dkt2eYxjXK0z7EnEFcNDw"
       },
@@ -1247,30 +1247,6 @@
       "duration_ms": 391601,
       "name": "Achanak Safar Mein",
       "url": "https://open.spotify.com/track/3x8uf74HEWtW3AZ7uCvTWI"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Bekhudi Ishq Ki",
-        "url": "https://open.spotify.com/album/4G1jCHowIxMGm1Qeg3wRex"
-      },
-      "artists": [
-        {
-          "name": "Jazim Sharma",
-          "url": "https://open.spotify.com/artist/5tUNLzDOTfdJ3WNBhNAJMB"
-        },
-        {
-          "name": "Mahendra Dhirajlal Kamdar",
-          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
-        },
-        {
-          "name": "Sagnik Kolay",
-          "url": "https://open.spotify.com/artist/0bMaAXWJgqoOyETAQp4MIc"
-        }
-      ],
-      "duration_ms": 291956,
-      "name": "Bekhudi Ishq Ki",
-      "url": "https://open.spotify.com/track/24BHj41vxRhHfxo5Zfa7Rq"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1295,26 +1271,26 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Mil Ke Bhi Na Mili Khushi",
-        "url": "https://open.spotify.com/album/47elzd0gUBpWKopixNHzMy"
+        "name": "Bekhudi Ishq Ki",
+        "url": "https://open.spotify.com/album/4G1jCHowIxMGm1Qeg3wRex"
       },
       "artists": [
         {
-          "name": "Mohammed Irfan",
-          "url": "https://open.spotify.com/artist/6QtJ6BVdj43aDpgjnVp2tY"
+          "name": "Jazim Sharma",
+          "url": "https://open.spotify.com/artist/5tUNLzDOTfdJ3WNBhNAJMB"
         },
         {
           "name": "Mahendra Dhirajlal Kamdar",
           "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
         },
         {
-          "name": "Nayeem - Shabir",
-          "url": "https://open.spotify.com/artist/6RWQUPcHK4DiRidMeOoW3A"
+          "name": "Sagnik Kolay",
+          "url": "https://open.spotify.com/artist/0bMaAXWJgqoOyETAQp4MIc"
         }
       ],
-      "duration_ms": 298676,
-      "name": "Mil Ke Bhi Na Mili Khushi",
-      "url": "https://open.spotify.com/track/6wRThmYPMYMtmuCyncsRUJ"
+      "duration_ms": 291956,
+      "name": "Bekhudi Ishq Ki",
+      "url": "https://open.spotify.com/track/24BHj41vxRhHfxo5Zfa7Rq"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1355,18 +1331,26 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Ghazals",
-        "url": "https://open.spotify.com/album/7uqpHCXyHSUqiWEtWQ4t5x"
+        "name": "Mil Ke Bhi Na Mili Khushi",
+        "url": "https://open.spotify.com/album/47elzd0gUBpWKopixNHzMy"
       },
       "artists": [
         {
-          "name": "Hariharan",
-          "url": "https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu"
+          "name": "Mohammed Irfan",
+          "url": "https://open.spotify.com/artist/6QtJ6BVdj43aDpgjnVp2tY"
+        },
+        {
+          "name": "Mahendra Dhirajlal Kamdar",
+          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
+        },
+        {
+          "name": "Nayeem - Shabir",
+          "url": "https://open.spotify.com/artist/6RWQUPcHK4DiRidMeOoW3A"
         }
       ],
-      "duration_ms": 370426,
-      "name": "Main Khayal Hoo",
-      "url": "https://open.spotify.com/track/24Vy5CToYsC5yvxhk6vNnx"
+      "duration_ms": 298676,
+      "name": "Mil Ke Bhi Na Mili Khushi",
+      "url": "https://open.spotify.com/track/6wRThmYPMYMtmuCyncsRUJ"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1383,6 +1367,22 @@
       "duration_ms": 276136,
       "name": "Ikhtiyar",
       "url": "https://open.spotify.com/track/5HxrUkU47ymZMMQBHVNZr4"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Ghazals",
+        "url": "https://open.spotify.com/album/7uqpHCXyHSUqiWEtWQ4t5x"
+      },
+      "artists": [
+        {
+          "name": "Hariharan",
+          "url": "https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu"
+        }
+      ],
+      "duration_ms": 370426,
+      "name": "Main Khayal Hoo",
+      "url": "https://open.spotify.com/track/24Vy5CToYsC5yvxhk6vNnx"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1423,46 +1423,22 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Wo Baat Kahan",
-        "url": "https://open.spotify.com/album/2slESqhptAlh3jIB9KtExS"
+        "name": "Ab Ke Tajdeed",
+        "url": "https://open.spotify.com/album/5Uquc5yiGw4Tgp1bRcilG3"
       },
       "artists": [
         {
-          "name": "Arhaan Hussain",
-          "url": "https://open.spotify.com/artist/4pxfXcQuZLeqfukbO0oUXa"
+          "name": "Akshay Dabhadkar",
+          "url": "https://open.spotify.com/artist/2Upf6WojA7HrgTi2PACRaN"
         },
         {
-          "name": "Mahendra Dhirajlal Kamdar",
-          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
+          "name": "Divyam Sodhi",
+          "url": "https://open.spotify.com/artist/2oMbrqAZWD6lTVRPppXlr5"
         }
       ],
-      "duration_ms": 297000,
-      "name": "Wo Baat Kahan",
-      "url": "https://open.spotify.com/track/4P2ye5Ocy41bUThs9r96Kz"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Ab Vo Baat Kahaan",
-        "url": "https://open.spotify.com/album/49yKZEosul3zDLtslFSSSK"
-      },
-      "artists": [
-        {
-          "name": "Abhay Jodhpurkar",
-          "url": "https://open.spotify.com/artist/27rK4pP0VMqWiRe7pamKe5"
-        },
-        {
-          "name": "Sagar Dhote",
-          "url": "https://open.spotify.com/artist/63NTePIe7eeyeT1Sv8TP7a"
-        },
-        {
-          "name": "Mahendra Dhirajlal Kamdar",
-          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
-        }
-      ],
-      "duration_ms": 333000,
-      "name": "Ab Vo Baat Kahaan",
-      "url": "https://open.spotify.com/track/3Vd68JM1sY9tFzHkMmKzDg"
+      "duration_ms": 288157,
+      "name": "Ab Ke Tajdeed",
+      "url": "https://open.spotify.com/track/0PCZxQpYkk493Apz9oBOXG"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1479,6 +1455,26 @@
       "duration_ms": 382828,
       "name": "Bahut Sonchta Hoon",
       "url": "https://open.spotify.com/track/5MSsS7cqt5WzwOfwoSl4GV"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Wo Baat Kahan",
+        "url": "https://open.spotify.com/album/2slESqhptAlh3jIB9KtExS"
+      },
+      "artists": [
+        {
+          "name": "Arhaan Hussain",
+          "url": "https://open.spotify.com/artist/4pxfXcQuZLeqfukbO0oUXa"
+        },
+        {
+          "name": "Mahendra Dhirajlal Kamdar",
+          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
+        }
+      ],
+      "duration_ms": 297000,
+      "name": "Wo Baat Kahan",
+      "url": "https://open.spotify.com/track/4P2ye5Ocy41bUThs9r96Kz"
     },
     {
       "added_at": "2026-11-16 04:19:03",

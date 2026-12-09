@@ -1,6 +1,6 @@
 {
   "description": "New and recent favorites of Progressive Metal. Cover: Enslaved",
-  "num_followers": 572619,
+  "num_followers": 572617,
   "original_name": "Progressive Metal",
   "owner": {
     "name": "Spotify",
@@ -695,22 +695,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "The Burial",
-        "url": "https://open.spotify.com/album/4o2IZfSZRelycjwiog3MQ7"
-      },
-      "artists": [
-        {
-          "name": "Freeze the Fall",
-          "url": "https://open.spotify.com/artist/20OWAFiCJOvXwWlCBU5xHc"
-        }
-      ],
-      "duration_ms": 202484,
-      "name": "The Burial",
-      "url": "https://open.spotify.com/track/6dxuWgHFHlg3FkQMckQw41"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "I Am",
         "url": "https://open.spotify.com/album/7sJ0AkZceIdAKYiYYjKlwp"
       },
@@ -759,6 +743,22 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
+        "name": "The Burial",
+        "url": "https://open.spotify.com/album/4o2IZfSZRelycjwiog3MQ7"
+      },
+      "artists": [
+        {
+          "name": "Freeze the Fall",
+          "url": "https://open.spotify.com/artist/20OWAFiCJOvXwWlCBU5xHc"
+        }
+      ],
+      "duration_ms": 202484,
+      "name": "The Burial",
+      "url": "https://open.spotify.com/track/6dxuWgHFHlg3FkQMckQw41"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
         "name": "Legacy",
         "url": "https://open.spotify.com/album/5NUdlbnnInX0rQMZ55s4cp"
       },
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "A View From The Top Of The World",
-        "url": "https://open.spotify.com/album/5eukDoHISjksEavVxVKcXn"
-      },
-      "artists": [
-        {
-          "name": "Dream Theater",
-          "url": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep"
-        }
-      ],
-      "duration_ms": 390760,
-      "name": "Invisible Monster",
-      "url": "https://open.spotify.com/track/62oMXLTGaewaJ93gQVyZ4Y"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Moon Healer",
         "url": "https://open.spotify.com/album/2nYVbfF20AiedBTYcswFAW"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 250400,
       "name": "Beyond the Chemical Doorway",
       "url": "https://open.spotify.com/track/2Z3680jUCiKF96sbrPWc63"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "A View From The Top Of The World",
+        "url": "https://open.spotify.com/album/5eukDoHISjksEavVxVKcXn"
+      },
+      "artists": [
+        {
+          "name": "Dream Theater",
+          "url": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep"
+        }
+      ],
+      "duration_ms": 390760,
+      "name": "Invisible Monster",
+      "url": "https://open.spotify.com/track/62oMXLTGaewaJ93gQVyZ4Y"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -839,22 +839,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Annihilist",
-        "url": "https://open.spotify.com/album/52PAn8vUovx1ZLdfPymklZ"
-      },
-      "artists": [
-        {
-          "name": "Hippotraktor",
-          "url": "https://open.spotify.com/artist/2gK9GyHbKYyvigK6wOb7pv"
-        }
-      ],
-      "duration_ms": 341000,
-      "name": "Builder of Eden",
-      "url": "https://open.spotify.com/track/2i511UKbqR4TBpYjxdhblz"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Cannibal (feat. Anders Frid\u00e9n)",
         "url": "https://open.spotify.com/album/4KcqdaoWTikvUlU7vEVrhP"
       },
@@ -875,6 +859,22 @@
       "duration_ms": 302866,
       "name": "Cannibal (feat. Anders Frid\u00e9n)",
       "url": "https://open.spotify.com/track/0k1MG0ldL8k580UVAcM7l1"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Annihilist",
+        "url": "https://open.spotify.com/album/52PAn8vUovx1ZLdfPymklZ"
+      },
+      "artists": [
+        {
+          "name": "Hippotraktor",
+          "url": "https://open.spotify.com/artist/2gK9GyHbKYyvigK6wOb7pv"
+        }
+      ],
+      "duration_ms": 341000,
+      "name": "Builder of Eden",
+      "url": "https://open.spotify.com/track/2i511UKbqR4TBpYjxdhblz"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -943,18 +943,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Innerdeeps",
-        "url": "https://open.spotify.com/album/4xwYM5jKD90isd07LLUCGD"
+        "name": "Voidkind",
+        "url": "https://open.spotify.com/album/7vJHAW9nY0d3yBCOmExeKT"
       },
       "artists": [
         {
-          "name": "Royal Sorrow",
-          "url": "https://open.spotify.com/artist/0HadlhyA8MupHSseNEvpLK"
+          "name": "Dvne",
+          "url": "https://open.spotify.com/artist/1isrot4GGRmnqFT2vMAa5q"
         }
       ],
-      "duration_ms": 338813,
-      "name": "Innerdeeps",
-      "url": "https://open.spotify.com/track/5vFwvq8OvcZEtbdYRZe4jf"
+      "duration_ms": 448853,
+      "name": "Abode of the Perfect Soul",
+      "url": "https://open.spotify.com/track/6RrUexWtOLbuU8K3YxF7oh"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -975,18 +975,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Voidkind",
-        "url": "https://open.spotify.com/album/7vJHAW9nY0d3yBCOmExeKT"
+        "name": "Innerdeeps",
+        "url": "https://open.spotify.com/album/4xwYM5jKD90isd07LLUCGD"
       },
       "artists": [
         {
-          "name": "Dvne",
-          "url": "https://open.spotify.com/artist/1isrot4GGRmnqFT2vMAa5q"
+          "name": "Royal Sorrow",
+          "url": "https://open.spotify.com/artist/0HadlhyA8MupHSseNEvpLK"
         }
       ],
-      "duration_ms": 448853,
-      "name": "Abode of the Perfect Soul",
-      "url": "https://open.spotify.com/track/6RrUexWtOLbuU8K3YxF7oh"
+      "duration_ms": 338813,
+      "name": "Innerdeeps",
+      "url": "https://open.spotify.com/track/5vFwvq8OvcZEtbdYRZe4jf"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1251,22 +1251,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Stories to Forget",
-        "url": "https://open.spotify.com/album/7dx2PWJ9lSRMPflWwiTjYY"
-      },
-      "artists": [
-        {
-          "name": "Words Of Farewell",
-          "url": "https://open.spotify.com/artist/1tcrgTKBUpGVRGnPz4breO"
-        }
-      ],
-      "duration_ms": 281187,
-      "name": "A Lesser King",
-      "url": "https://open.spotify.com/track/47QynH6AAUDiwxzQ8tnHcP"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "A Dark Poem, Part II: Sanguis",
         "url": "https://open.spotify.com/album/2GOYCUoz868WL0S3MR3iKZ"
       },
@@ -1279,6 +1263,22 @@
       "duration_ms": 545000,
       "name": "Sanguis",
       "url": "https://open.spotify.com/track/5ouq744En8GwES4t5FPBx6"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Stories to Forget",
+        "url": "https://open.spotify.com/album/7dx2PWJ9lSRMPflWwiTjYY"
+      },
+      "artists": [
+        {
+          "name": "Words Of Farewell",
+          "url": "https://open.spotify.com/artist/1tcrgTKBUpGVRGnPz4breO"
+        }
+      ],
+      "duration_ms": 281187,
+      "name": "A Lesser King",
+      "url": "https://open.spotify.com/track/47QynH6AAUDiwxzQ8tnHcP"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Cinemetal",
-        "url": "https://open.spotify.com/album/51GYAV50CwKzPmKEXtu3ap"
-      },
-      "artists": [
-        {
-          "name": "Galactic Empire",
-          "url": "https://open.spotify.com/artist/07uYEzcM2ZbY0XacOINjUY"
-        }
-      ],
-      "duration_ms": 260204,
-      "name": "Godzilla",
-      "url": "https://open.spotify.com/track/1TaT6WIQxVVrg6YLvDGkY3"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Ether Metal",
         "url": "https://open.spotify.com/album/1aCMDGPNGjPR1LkxYu7wSO"
       },
@@ -1391,6 +1375,22 @@
       "duration_ms": 247705,
       "name": "Heathen",
       "url": "https://open.spotify.com/track/2CLuyyy4gpFNqgonHsDg8C"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Cinemetal",
+        "url": "https://open.spotify.com/album/51GYAV50CwKzPmKEXtu3ap"
+      },
+      "artists": [
+        {
+          "name": "Galactic Empire",
+          "url": "https://open.spotify.com/artist/07uYEzcM2ZbY0XacOINjUY"
+        }
+      ],
+      "duration_ms": 260204,
+      "name": "Godzilla",
+      "url": "https://open.spotify.com/track/1TaT6WIQxVVrg6YLvDGkY3"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1459,22 +1459,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Ophelia (feat. SHAOLIN G)",
-        "url": "https://open.spotify.com/album/083FnaHDQgQbQ7VVwnH5nc"
-      },
-      "artists": [
-        {
-          "name": "Tulip",
-          "url": "https://open.spotify.com/artist/520HRtk3c4y8WTKKywE4PY"
-        }
-      ],
-      "duration_ms": 288018,
-      "name": "Ophelia - feat. SHAOLIN G",
-      "url": "https://open.spotify.com/track/2JuOxFCEkOmq4QfzwaUauH"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Falling",
         "url": "https://open.spotify.com/album/1fXw2enARWsT5TnLyEOFn5"
       },
@@ -1487,6 +1471,22 @@
       "duration_ms": 309448,
       "name": "Falling",
       "url": "https://open.spotify.com/track/4WJTFDW2Z1PY3H88uBB540"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Ophelia (feat. SHAOLIN G)",
+        "url": "https://open.spotify.com/album/083FnaHDQgQbQ7VVwnH5nc"
+      },
+      "artists": [
+        {
+          "name": "Tulip",
+          "url": "https://open.spotify.com/artist/520HRtk3c4y8WTKKywE4PY"
+        }
+      ],
+      "duration_ms": 288018,
+      "name": "Ophelia - feat. SHAOLIN G",
+      "url": "https://open.spotify.com/track/2JuOxFCEkOmq4QfzwaUauH"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -1875,22 +1875,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Stargod",
-        "url": "https://open.spotify.com/album/1FImx4muj0n0HZO14X5blQ"
-      },
-      "artists": [
-        {
-          "name": "Astronoid",
-          "url": "https://open.spotify.com/artist/2S13OV7nLeciVigE0Wxo7E"
-        }
-      ],
-      "duration_ms": 354666,
-      "name": "Depressed Mode",
-      "url": "https://open.spotify.com/track/26qP1rNOOIyzykzWJad4gO"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Noir",
         "url": "https://open.spotify.com/album/4OsCLyDn92nl4vJp7FH41u"
       },
@@ -1903,6 +1887,22 @@
       "duration_ms": 292093,
       "name": "Noir",
       "url": "https://open.spotify.com/track/7L3ocnzkhY2BXKKWBd7xOY"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Stargod",
+        "url": "https://open.spotify.com/album/1FImx4muj0n0HZO14X5blQ"
+      },
+      "artists": [
+        {
+          "name": "Astronoid",
+          "url": "https://open.spotify.com/artist/2S13OV7nLeciVigE0Wxo7E"
+        }
+      ],
+      "duration_ms": 354666,
+      "name": "Depressed Mode",
+      "url": "https://open.spotify.com/track/26qP1rNOOIyzykzWJad4gO"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2051,22 +2051,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Beyond Obsidian Euphoria",
-        "url": "https://open.spotify.com/album/2PoczEqH999hvznpNC5TMs"
-      },
-      "artists": [
-        {
-          "name": "T\u00f3mar\u00fam",
-          "url": "https://open.spotify.com/artist/6Xv8h8ntefqlic5d3DqzhZ"
-        }
-      ],
-      "duration_ms": 422773,
-      "name": "Shallow Ecstasy",
-      "url": "https://open.spotify.com/track/1aFu1TSeBdfx4eknxNWTB9"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Advent",
         "url": "https://open.spotify.com/album/2fZv7TL9N67yLmb8lJbj5c"
       },
@@ -2079,6 +2063,22 @@
       "duration_ms": 243762,
       "name": "Advent",
       "url": "https://open.spotify.com/track/2px9mi7GbVZZ6RusPID9a3"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "Beyond Obsidian Euphoria",
+        "url": "https://open.spotify.com/album/2PoczEqH999hvznpNC5TMs"
+      },
+      "artists": [
+        {
+          "name": "T\u00f3mar\u00fam",
+          "url": "https://open.spotify.com/artist/6Xv8h8ntefqlic5d3DqzhZ"
+        }
+      ],
+      "duration_ms": 422773,
+      "name": "Shallow Ecstasy",
+      "url": "https://open.spotify.com/track/1aFu1TSeBdfx4eknxNWTB9"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2115,22 +2115,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "The Great Filters",
-        "url": "https://open.spotify.com/album/6DI4rXauRX4BzzPAnKo8Nu"
-      },
-      "artists": [
-        {
-          "name": "Fractal Universe",
-          "url": "https://open.spotify.com/artist/4xP1ALrFSYLVCUiRA0xzMy"
-        }
-      ],
-      "duration_ms": 215000,
-      "name": "Causality's Grip",
-      "url": "https://open.spotify.com/track/4LAnkpI6JW7bB4hRwMYF3y"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Night Drive",
         "url": "https://open.spotify.com/album/2HJNfZHpYBBwMCNIwYYgZ1"
       },
@@ -2143,6 +2127,22 @@
       "duration_ms": 348280,
       "name": "Night Drive",
       "url": "https://open.spotify.com/track/7E8a8acAtiOb9PrrzAvzwN"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "The Great Filters",
+        "url": "https://open.spotify.com/album/6DI4rXauRX4BzzPAnKo8Nu"
+      },
+      "artists": [
+        {
+          "name": "Fractal Universe",
+          "url": "https://open.spotify.com/artist/4xP1ALrFSYLVCUiRA0xzMy"
+        }
+      ],
+      "duration_ms": 215000,
+      "name": "Causality's Grip",
+      "url": "https://open.spotify.com/track/4LAnkpI6JW7bB4hRwMYF3y"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2163,18 +2163,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "Envy",
-        "url": "https://open.spotify.com/album/2VA3u3c4lz0rZMisWxCIqN"
+        "name": "The Pyre",
+        "url": "https://open.spotify.com/album/5sGI2AS7F4DH5N24RiYr5q"
       },
       "artists": [
         {
-          "name": "Theraphosa",
-          "url": "https://open.spotify.com/artist/6KbRoNB73W0QozKoQ7T2Ge"
+          "name": "A Swarm Of The Sun",
+          "url": "https://open.spotify.com/artist/0WYYIH0BaJCvkYFIO5AVTN"
         }
       ],
-      "duration_ms": 270344,
-      "name": "Envy",
-      "url": "https://open.spotify.com/track/3BoLYG2QSpR1bCOhuTUsYR"
+      "duration_ms": 1096346,
+      "name": "The Pyre",
+      "url": "https://open.spotify.com/track/1QPzDg5WQN90mpE32nIyr5"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2219,18 +2219,18 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "The Pyre",
-        "url": "https://open.spotify.com/album/5sGI2AS7F4DH5N24RiYr5q"
+        "name": "Envy",
+        "url": "https://open.spotify.com/album/2VA3u3c4lz0rZMisWxCIqN"
       },
       "artists": [
         {
-          "name": "A Swarm Of The Sun",
-          "url": "https://open.spotify.com/artist/0WYYIH0BaJCvkYFIO5AVTN"
+          "name": "Theraphosa",
+          "url": "https://open.spotify.com/artist/6KbRoNB73W0QozKoQ7T2Ge"
         }
       ],
-      "duration_ms": 1096346,
-      "name": "The Pyre",
-      "url": "https://open.spotify.com/track/1QPzDg5WQN90mpE32nIyr5"
+      "duration_ms": 270344,
+      "name": "Envy",
+      "url": "https://open.spotify.com/track/3BoLYG2QSpR1bCOhuTUsYR"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2251,22 +2251,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "To You, Author of My Fade",
-        "url": "https://open.spotify.com/album/2apM6rDpbU4nU8nn0338c8"
-      },
-      "artists": [
-        {
-          "name": "Fires in the Distance",
-          "url": "https://open.spotify.com/artist/18uSn0X1chr8YsK4N09OQw"
-        }
-      ],
-      "duration_ms": 543018,
-      "name": "To You, Author of My Fade",
-      "url": "https://open.spotify.com/track/0kML9DjM0co9mchI1d3j9g"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "PANIK",
         "url": "https://open.spotify.com/album/1QQOGKzJOjLtCQGPEhQWH0"
       },
@@ -2283,6 +2267,22 @@
       "duration_ms": 214000,
       "name": "PANIK",
       "url": "https://open.spotify.com/track/3cETXA1GfQYdAajbUDohJZ"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "To You, Author of My Fade",
+        "url": "https://open.spotify.com/album/2apM6rDpbU4nU8nn0338c8"
+      },
+      "artists": [
+        {
+          "name": "Fires in the Distance",
+          "url": "https://open.spotify.com/artist/18uSn0X1chr8YsK4N09OQw"
+        }
+      ],
+      "duration_ms": 543018,
+      "name": "To You, Author of My Fade",
+      "url": "https://open.spotify.com/track/0kML9DjM0co9mchI1d3j9g"
     },
     {
       "added_at": "2026-11-20 05:02:04",
@@ -2399,22 +2399,6 @@
     {
       "added_at": "2026-11-20 05:02:04",
       "album": {
-        "name": "\u8607\u9192 II: Frailty",
-        "url": "https://open.spotify.com/album/3Qqr84sZDMRNuDeIdqIbMH"
-      },
-      "artists": [
-        {
-          "name": "OU",
-          "url": "https://open.spotify.com/artist/3jErOJR4avnhfZuyHogWRb"
-        }
-      ],
-      "duration_ms": 306145,
-      "name": "\u6b6a\u6b6a\u5730\u611b yyds",
-      "url": "https://open.spotify.com/track/4odk2tyUd9ffdGDofPqP93"
-    },
-    {
-      "added_at": "2026-11-20 05:02:04",
-      "album": {
         "name": "Hollow",
         "url": "https://open.spotify.com/album/0qWcqN4UMDFR5sHHmMnFFz"
       },
@@ -2427,6 +2411,22 @@
       "duration_ms": 233000,
       "name": "Hollow",
       "url": "https://open.spotify.com/track/3pjbMtdU3IXHYoWMRX3xfz"
+    },
+    {
+      "added_at": "2026-11-20 05:02:04",
+      "album": {
+        "name": "\u8607\u9192 II: Frailty",
+        "url": "https://open.spotify.com/album/3Qqr84sZDMRNuDeIdqIbMH"
+      },
+      "artists": [
+        {
+          "name": "OU",
+          "url": "https://open.spotify.com/artist/3jErOJR4avnhfZuyHogWRb"
+        }
+      ],
+      "duration_ms": 306145,
+      "name": "\u6b6a\u6b6a\u5730\u611b yyds",
+      "url": "https://open.spotify.com/track/4odk2tyUd9ffdGDofPqP93"
     },
     {
       "added_at": "2026-11-20 05:02:04",

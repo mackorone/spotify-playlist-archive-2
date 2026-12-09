@@ -2,9 +2,9 @@
 
 ### [Boy in the Moon](https://open.spotify.com/playlist/37i9dQZF1DX4eP5ZmHlyY0)
 
-> Boys groups/solo artists shining beyond borders\.  グローバルに活躍するボーイズグループ/ソロアーティストを一つのプレイリストに。Cover: EXO\-KASE
+> Boys groups/solo artists shining beyond borders\.  グローバルに活躍するボーイズグループ/ソロアーティストを一つのプレイリストに。Cover: ATEEZ
 
-1,192 songs - 2 day 16 hr 11 min
+1,193 songs - 2 day 16 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -494,6 +494,7 @@
 | [It’s not a bad life](https://open.spotify.com/track/4nQPJUvKuq8ZbcjCqbMzu0) | [BE:FIRST](https://open.spotify.com/artist/4wCW8kZ8LL7QIdcE8EOKPP) | [It’s not a bad life](https://open.spotify.com/album/3sW7jqivENm0w9uBFP07Ht) | 3:46 | 2026-10-13 | 2026-11-04 |
 | [I’ll See You There Tomorrow](https://open.spotify.com/track/0tLijuYdMi1UwK7CD3B7bH) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [minisode 3: TOMORROW with Remixes](https://open.spotify.com/album/0RFuTYmc3LtPHt0rs0Mqwl) | 3:16 | 2026-02-17 | 2026-04-14 |
 | [J.O.K.E.R.](https://open.spotify.com/track/4daDy382VP0ShemgIM1At2) | [MAZZEL](https://open.spotify.com/artist/5Zy2tdfVQKbDwpqWcjXg42) | [J.O.K.E.R.](https://open.spotify.com/album/7waGeeW8O4N8lpFeQ1Fuj0) | 3:46 | 2025-02-18 | 2025-04-07 |
+| [Jealousy](https://open.spotify.com/track/57DnewEVsfVKTVLIbwj2RD) | [DXTEEN](https://open.spotify.com/artist/5GkZGONRSCs4UEsbt8UVIR) | [相思想愛](https://open.spotify.com/album/34VtWRYFxHmR51adO3COYT) | 3:21 | 2026-12-08 |  |
 | [Jelly Bean](https://open.spotify.com/track/02tzMoMSiIjUeVQSpmKa4O) | [CRAVITY](https://open.spotify.com/artist/6FkhUhUwSPl3mGB6mmE8wn) | [Jelly Bean](https://open.spotify.com/album/4zNrpV0xpqX08mafsQaikF) | 2:54 | 2025-03-06 | 2025-03-26 |
 | [JOin us!!](https://open.spotify.com/track/4ji2ttFn6ADN01SB8vC4dR) | [JO1](https://open.spotify.com/artist/2koP6FEfIEVk4l2Fe6jFhu) | [JOin us!!](https://open.spotify.com/album/7nA03owKxVoB9Aywe8vJHh) | 3:27 | 2024-12-10 | 2025-03-23 |
 | [JUBiiLEE](https://open.spotify.com/track/2v6qeqt2HDCtneIJvdtWiB) | [BUDDiiS](https://open.spotify.com/artist/68hd7ONzgN98uAZDWMlmAQ) | [JUBiiLEE](https://open.spotify.com/album/2bt3XY0QDvEBJDEWrbRgnF) | 3:31 | 2024-03-05 | 2024-03-20 |
@@ -1196,7 +1197,7 @@
 | [青春インクレディブル](https://open.spotify.com/track/2L6ygU5hYwjoFIu8Hi8Vu7) | [aoen](https://open.spotify.com/artist/24TQYvsd9qzVdHU2j1zY5i) | [青春インクレディブル](https://open.spotify.com/album/21dxmeoefdXwNNTJ3Yxwvn) | 2:54 | 2025-10-14 | 2026-02-18 |
 | [飛龍\-FeiLong\-](https://open.spotify.com/track/3sE7WksvGo4r2gycSVQouZ) | [LIL LEAGUE from EXILE TRIBE](https://open.spotify.com/artist/6B51WqiWwRf7LytXwWhmHJ) | [飛龍\-FeiLong\-](https://open.spotify.com/album/4iuekehbseN4nIpu7eRZb3) | 3:03 | 2023-12-19 | 2024-01-03 |
 | [鬼事](https://open.spotify.com/track/4P0BIgJzLRQXooTDJFakwU) | [中島健人](https://open.spotify.com/artist/3KJigfhLjMfuE2HXsgXbln) | [鬼事](https://open.spotify.com/album/7IxbIYQOOQKgoQZzpFTArJ) | 3:00 | 2026-07-21 | 2026-08-22 |
-| [鸢 \(Vision Wings\)](https://open.spotify.com/track/52eusU4cqmyZ54z6AC2zDv) | [WayV](https://open.spotify.com/artist/1qBsABYUrxg9afpMtyoFKz) | [Vision Wings \- The 8th Mini Album](https://open.spotify.com/album/3XrN05Mq3LTXwBMz40TGjQ) | 3:42 | 2026-08-10 |  |
+| [鸢 \(Vision Wings\)](https://open.spotify.com/track/52eusU4cqmyZ54z6AC2zDv) | [WayV](https://open.spotify.com/artist/1qBsABYUrxg9afpMtyoFKz) | [Vision Wings \- The 8th Mini Album](https://open.spotify.com/album/3XrN05Mq3LTXwBMz40TGjQ) | 3:42 | 2026-08-10 | 2026-12-09 |
 | [꿈의 버스 Dream Bus](https://open.spotify.com/track/5cE6bNjhhuJnrrDdkcZmv0) | [DAY6](https://open.spotify.com/artist/5TnQc2N1iKlFjYD7CPGvFc) | [The DECADE](https://open.spotify.com/album/7MGEb2kSPjn7izDAul5bAh) | 2:41 | 2025-09-05 | 2025-12-16 |
 | [눈에 거슬리고 싶어 \(Eye\-Poppin'\)](https://open.spotify.com/track/5H5PDoPXLphAySmzKtpnbC) | [KickFlip](https://open.spotify.com/artist/6F4yXjmhQBqo6HVr6K234k) | [My First Kick](https://open.spotify.com/album/6w4EhlJd0BAXvE24KuaE8j) | 2:42 | 2026-04-06 | 2026-10-07 |
 | [처음 불러보는 노래 \(My First Love Song\)](https://open.spotify.com/track/3wlSKXBySBUG5Wv9FTXxgm) | [KickFlip](https://open.spotify.com/artist/6F4yXjmhQBqo6HVr6K234k) | [My First Flip](https://open.spotify.com/album/04Yv1WojhqaF5sn1iHyj87) | 2:44 | 2025-09-22 | 2026-02-25 |

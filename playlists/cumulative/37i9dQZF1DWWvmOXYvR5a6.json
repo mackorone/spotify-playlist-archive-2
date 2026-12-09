@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-20",
-  "description": "Trendy x Chill K-Hip Hop.  (Cover: Kanto) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
+  "description": "Trendy x Chill K-Hip Hop.  (Cover: RAKUNELAMA) (\ud2b8\ub80c\ub514 x \uce60! \uc138\ub828\ub418\uace0 \ub4e3\uae30 \ud3b8\ud55c \ud799\ud569\uc74c\uc545\ub4e4\uc744 \uc990\uaca8\ubcf4\uc138\uc694.) ",
   "name": "TrenChill K-Hip Hop",
   "tracks": [
     {
@@ -3592,7 +3592,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 177575,
       "name": "Day, One day",
       "url": "https://open.spotify.com/track/3r5ClfPZ6L70aI3l4HLCZr"
@@ -4708,7 +4708,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 117333,
       "name": "EU rodeo",
       "url": "https://open.spotify.com/track/6zoRkJ8XBXykxZdVyLtutg"
@@ -10055,6 +10055,24 @@
     },
     {
       "album": {
+        "name": "MIDNIGHT.",
+        "url": "https://open.spotify.com/album/036YgeVBe1iTkV3ERGm7y6"
+      },
+      "artists": [
+        {
+          "name": "LEON",
+          "url": "https://open.spotify.com/artist/5uq0Z8ElRQOlg2Yavs3lVd"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163000,
+      "name": "MIDNIGHT.",
+      "url": "https://open.spotify.com/track/6XDM6xcBgT7s6RycbicEnz"
+    },
+    {
+      "album": {
         "name": "Mint Condition",
         "url": "https://open.spotify.com/album/7gMpIdUlwWtAGf1I8fO9ZF"
       },
@@ -11540,6 +11558,24 @@
       "duration_ms": 160828,
       "name": "OKAY (Feat. Swings)",
       "url": "https://open.spotify.com/track/4azqExDJLlQBhiSTuGi4yC"
+    },
+    {
+      "album": {
+        "name": "R vs L Vol. 1",
+        "url": "https://open.spotify.com/album/1df3m15ISBUSn0RZGVjZf5"
+      },
+      "artists": [
+        {
+          "name": "RAKUNELAMA",
+          "url": "https://open.spotify.com/artist/3Ocq06HEYTmXdyFFrn7vfQ"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153573,
+      "name": "ON THE ROAD",
+      "url": "https://open.spotify.com/track/3RjtG4KHUiR3h4OzqVOuGd"
     },
     {
       "album": {

@@ -4,7 +4,7 @@
 
 > 
 
-315 songs - 16 hr 31 min
+316 songs - 16 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -106,6 +106,7 @@
 | [Farbenmeer \(Piano Ballata\)](https://open.spotify.com/track/7zVt93LxewhjclzxUQhB6t) | [Berqfeld](https://open.spotify.com/artist/4RJcbX84C4EGrlQPn43YIr) | [Farbenmeer \(Piano Ballata\)](https://open.spotify.com/album/73QwEqiOAYrtMMtsb7auXy) | 2:55 | 2026-11-24 |  |
 | [Fastlife](https://open.spotify.com/track/37X0LVMpjlxIeiW7mpre4I) | [Ovthex](https://open.spotify.com/artist/5GitDiJdtHyC7aHejcDn7s) | [Fastlife](https://open.spotify.com/album/17qINZKWn4KsLPIpiyZqV8) | 2:58 | 2025-04-06 |  |
 | [Feel Like I'm Brunson](https://open.spotify.com/track/4SQhdRS8ZGqBfrv5sHuAgB) | [LVLuck](https://open.spotify.com/artist/6I1V23yCf9NR48DNdniRd6) | [Feel Like I'm Brunson](https://open.spotify.com/album/4bPXWupAcwdH8olxYJZeWU) | 2:57 | 2026-07-03 |  |
+| [Fetiche](https://open.spotify.com/track/0kRiZvMuqaLQQ0xwziClHi) | [Mr Asiel](https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP) | [Fetiche](https://open.spotify.com/album/1MdcNfCaSKDAWX67voGvpH) | 2:45 | 2026-12-08 |  |
 | [Fire](https://open.spotify.com/track/6s9qYXqxPCV2x2EJglACvd) | [The Steel](https://open.spotify.com/artist/0o8mtfGFaxEYBF5TtoVOGY) | [The Steel II](https://open.spotify.com/album/5CelAdbDkCINozP22sFgEd) | 4:04 | 2026-06-24 |  |
 | [Flüchtlinge \- Radio Edit](https://open.spotify.com/track/1ENK4X6NnxxdR0uIU0XwUI) | [The Parachute Testers](https://open.spotify.com/artist/1PAxZHUziAlRgffxOonf9E) | [Flüchtlinge \(Radio Edit\)](https://open.spotify.com/album/6XEsZm9oyuI3NN01NnFUVD) | 4:40 | 2026-11-24 |  |
 | [Foolish](https://open.spotify.com/track/4Rx9hSHqsf7EnarIK4ogCq) | [Absorbingpersona](https://open.spotify.com/artist/19vhCix1RBZqXR9PqKZXAo) | [Foolish](https://open.spotify.com/album/0qu3zdChmXT5ByD9A9Y0Zw) | 3:22 | 2026-03-15 |  |

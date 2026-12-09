@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 793,
+  "num_followers": 794,
   "original_name": "This Is Jae Stephens",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axSlgAAAAADzWHqJlUvjVZi6XrsJKQw3",
+  "snapshot_id": "axX3AAAAAACGN3D94cRbJu4ky9Yk4k3R",
   "tracks": [
     {
       "added_at": null,
@@ -296,9 +296,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 181133,
-      "name": "10/10",
-      "url": "https://open.spotify.com/track/50AGiP4xa9LhnR0ATcMRPX"
+      "duration_ms": 178573,
+      "name": "Boyfriend Forever",
+      "url": "https://open.spotify.com/track/6o4tdluxrx4gDOyuweL866"
     },
     {
       "added_at": null,
@@ -360,9 +360,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 178573,
-      "name": "Boyfriend Forever",
-      "url": "https://open.spotify.com/track/6o4tdluxrx4gDOyuweL866"
+      "duration_ms": 181133,
+      "name": "10/10",
+      "url": "https://open.spotify.com/track/50AGiP4xa9LhnR0ATcMRPX"
     },
     {
       "added_at": null,
@@ -435,8 +435,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Someone Else",
-        "url": "https://open.spotify.com/album/5l2DbtOZqazxbx3w2p8sBw"
+        "name": "You Love That",
+        "url": "https://open.spotify.com/album/57soAwpSVcFnCaCCNuC6kn"
       },
       "artists": [
         {
@@ -444,9 +444,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 214182,
-      "name": "Someone Else",
-      "url": "https://open.spotify.com/track/6eXwjspkJrSnddEOlSOZj1"
+      "duration_ms": 231793,
+      "name": "You Love That",
+      "url": "https://open.spotify.com/track/1HJeNSQJHw0AS2LCwxezzN"
     },
     {
       "added_at": null,
@@ -467,22 +467,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "You Love That",
-        "url": "https://open.spotify.com/album/57soAwpSVcFnCaCCNuC6kn"
-      },
-      "artists": [
-        {
-          "name": "Jae Stephens",
-          "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
-        }
-      ],
-      "duration_ms": 231793,
-      "name": "You Love That",
-      "url": "https://open.spotify.com/track/1HJeNSQJHw0AS2LCwxezzN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Headlights",
         "url": "https://open.spotify.com/album/68745bIhoFeTtK3L6TYnzI"
       },
@@ -499,8 +483,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Every Time",
-        "url": "https://open.spotify.com/album/0kqpfZCDG8NhePJQMhbiFd"
+        "name": "Someone Else",
+        "url": "https://open.spotify.com/album/5l2DbtOZqazxbx3w2p8sBw"
       },
       "artists": [
         {
@@ -508,9 +492,25 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 216750,
-      "name": "Every Time",
-      "url": "https://open.spotify.com/track/6NbQqHnfEcAHBPur9IckVL"
+      "duration_ms": 214182,
+      "name": "Someone Else",
+      "url": "https://open.spotify.com/track/6eXwjspkJrSnddEOlSOZj1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Long Way to Go",
+        "url": "https://open.spotify.com/album/51X4XGeOfWa4B2oC84tXxw"
+      },
+      "artists": [
+        {
+          "name": "Jae Stephens",
+          "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
+        }
+      ],
+      "duration_ms": 198000,
+      "name": "Long Way to Go",
+      "url": "https://open.spotify.com/track/5QamNCps8nwxRYVM7WMFXz"
     },
     {
       "added_at": null,
@@ -531,8 +531,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Long Way to Go",
-        "url": "https://open.spotify.com/album/51X4XGeOfWa4B2oC84tXxw"
+        "name": "Every Time",
+        "url": "https://open.spotify.com/album/0kqpfZCDG8NhePJQMhbiFd"
       },
       "artists": [
         {
@@ -540,9 +540,9 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 198000,
-      "name": "Long Way to Go",
-      "url": "https://open.spotify.com/track/5QamNCps8nwxRYVM7WMFXz"
+      "duration_ms": 216750,
+      "name": "Every Time",
+      "url": "https://open.spotify.com/track/6NbQqHnfEcAHBPur9IckVL"
     },
     {
       "added_at": null,

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: Ely Oaks x LAVINIA
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,071 likes - 92 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,103 likes - 92 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 77 | [Eat That](https://open.spotify.com/track/7mok00u2gQmLMcYL5HYLgH) | [Hypaton](https://open.spotify.com/artist/5GYaRwCWwhU6SIQrQ5G3b7), [Stefi Novo](https://open.spotify.com/artist/3key79uXViuXxdyOgRfoTo) | [Eat That](https://open.spotify.com/album/3V4lWDjddVwzDmKq2EZMOf) | 2:37 |
 | 78 | [Body Language](https://open.spotify.com/track/7KHvaIDoneJWmKYdrQoYK2) | [Bruno Martini](https://open.spotify.com/artist/5veVxxPm1vzgi6pO2iVA8L), [BARTS](https://open.spotify.com/artist/44qzMC9QX2iSk5ttc4SZfH) | [Body Language](https://open.spotify.com/album/0nZ2u8sbBl9CbIOXg4Xqei) | 3:21 |
 | 79 | [Past Life](https://open.spotify.com/track/6AYLbjlh3OfL6rD34EyjHN) | [Poo Bear](https://open.spotify.com/artist/3JXpwnHbLvXxY99EuXqFPX), [Gianni Blu](https://open.spotify.com/artist/7xpdGx95yjp1d4c6dViRSx), [Gianni Bearsace](https://open.spotify.com/artist/1zI0Y4VLiEVRv4RIknKEE5) | [Past Life](https://open.spotify.com/album/7dB1v6xWFP0iCssNbLGRKo) | 3:10 |
-| 80 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol), [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
+| 80 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN), [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
 | 81 | [Cross Your Mind](https://open.spotify.com/track/0mlBw86KqnS7UDRLxcK41I) | [Luca Schreiner](https://open.spotify.com/artist/5fiYAV2DWASxAUKDq7Gbe9) | [Cross Your Mind](https://open.spotify.com/album/4YQx8yFe4nWL8T25AJsNGr) | 2:35 |
 | 82 | [Silbato](https://open.spotify.com/track/5O1IZYUtfFwnhkPI2CGsrf) | [Deborah de Luca](https://open.spotify.com/artist/144HzhpLjcR9k37w5Ico9B) | [Silbato](https://open.spotify.com/album/1IhEsBO7CpbvxgEwImMpl1) | 4:59 |
 | 83 | [I Take You To The Beat](https://open.spotify.com/track/21gRYdxauvSgVpvY3CuBNp) | [NOTMYTYPE](https://open.spotify.com/artist/7hjdOgAfEdNYBGViGyy28U) | [I Take You To The Beat](https://open.spotify.com/album/5CXclWu3wp6A0rXXg5Y3hF) | 3:06 |

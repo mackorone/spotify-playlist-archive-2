@@ -3173,6 +3173,36 @@
     },
     {
       "album": {
+        "name": "Iruvar",
+        "url": "https://open.spotify.com/album/6F9aPNgLPSbg9S6iKIDdAc"
+      },
+      "artists": [
+        {
+          "name": "Nivas K Prasanna",
+          "url": "https://open.spotify.com/artist/3RN1T82XXhayseL1rCdJnp"
+        },
+        {
+          "name": "Sooraj Santhosh",
+          "url": "https://open.spotify.com/artist/66PGnr0hE7ZIcWir6IwitB"
+        },
+        {
+          "name": "Aditi Shankar",
+          "url": "https://open.spotify.com/artist/5xLJfbHjlXr4OYawjoGhE8"
+        },
+        {
+          "name": "Vijay Sethupathi",
+          "url": "https://open.spotify.com/artist/31lzE0FfEcg2oIMD8FlICU"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245753,
+      "name": "Iruvar",
+      "url": "https://open.spotify.com/track/3IfmsH0pAUMY7osVhuppph"
+    },
+    {
+      "album": {
         "name": "Prince (Tamil)",
         "url": "https://open.spotify.com/album/2h2DzwCFBXkd121doiTZEp"
       },

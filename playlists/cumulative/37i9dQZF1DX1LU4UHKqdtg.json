@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Girls groups/solo artists shining beyond borders. \u30b0\u30ed\u30fc\u30d0\u30eb\u306b\u6d3b\u8e8d\u3059\u308b\u30ac\u30fc\u30eb\u30ba\u30b0\u30eb\u30fc\u30d7/\u30bd\u30ed\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u4e00\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002Cover: TAEYEON",
+  "description": "Girls groups/solo artists shining beyond borders. \u30b0\u30ed\u30fc\u30d0\u30eb\u306b\u6d3b\u8e8d\u3059\u308b\u30ac\u30fc\u30eb\u30ba\u30b0\u30eb\u30fc\u30d7/\u30bd\u30ed\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u4e00\u3064\u306e\u30d7\u30ec\u30a4\u30ea\u30b9\u30c8\u306b\u3002Cover: NMIXX",
   "name": "Stargirl vibes",
   "tracks": [
     {
@@ -3258,10 +3258,28 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 200000,
       "name": "Birthday Wish",
       "url": "https://open.spotify.com/track/6cnhP7JmTV1CHJJEonNC4b"
+    },
+    {
+      "album": {
+        "name": "N=MIXX (Japanese ver.)",
+        "url": "https://open.spotify.com/album/50I1cpBcZhpWm7RsEqlgTS"
+      },
+      "artists": [
+        {
+          "name": "NMIXX",
+          "url": "https://open.spotify.com/artist/28ot3wh4oNmoFOdVajibBl"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203226,
+      "name": "Birthday Wish - Japanese ver.",
+      "url": "https://open.spotify.com/track/2VpCteqIuyiHshWnfwWIva"
     },
     {
       "album": {
@@ -5816,6 +5834,24 @@
       "duration_ms": 178880,
       "name": "CHOOM",
       "url": "https://open.spotify.com/track/6gunPOwkADFspLkQtmVuZT"
+    },
+    {
+      "album": {
+        "name": "Christmas Came Early",
+        "url": "https://open.spotify.com/album/5Cp8pA9m4lapsiK4F06vPZ"
+      },
+      "artists": [
+        {
+          "name": "LISA",
+          "url": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175047,
+      "name": "Christmas Came Early",
+      "url": "https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62"
     },
     {
       "album": {
@@ -15966,7 +16002,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 184788,
       "name": "Leave With Me",
       "url": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G"
@@ -17056,7 +17092,7 @@
       ],
       "date_added": "2026-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 181560,
       "name": "LOVE ATTACK",
       "url": "https://open.spotify.com/track/6uosenLUNFZtOIih5T0qfV"
@@ -23247,6 +23283,32 @@
     },
     {
       "album": {
+        "name": "Renegade",
+        "url": "https://open.spotify.com/album/1jssU2h8z4lqpdaGawlAuN"
+      },
+      "artists": [
+        {
+          "name": "THE SQUAD",
+          "url": "https://open.spotify.com/artist/4fuWutV1lE7lcJwvImXmlo"
+        },
+        {
+          "name": "IVE",
+          "url": "https://open.spotify.com/artist/6RHTUrRF63xao58xh9FXYJ"
+        },
+        {
+          "name": "PUBG",
+          "url": "https://open.spotify.com/artist/5vBr1F72rz450OU2iFazhM"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160855,
+      "name": "Renegade",
+      "url": "https://open.spotify.com/track/27tj91tgGkpZMkLohUvdf8"
+    },
+    {
+      "album": {
         "name": "Reno (feat. Colde)",
         "url": "https://open.spotify.com/album/1o9Yl7CamqXKQpvmdLChQN"
       },
@@ -25267,6 +25329,24 @@
     },
     {
       "album": {
+        "name": "shock",
+        "url": "https://open.spotify.com/album/2eCDHUISHUOPSKoCrbpDsJ"
+      },
+      "artists": [
+        {
+          "name": "eyed",
+          "url": "https://open.spotify.com/artist/4AwqBlNjVpNnDEQnB2nBks"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182866,
+      "name": "shock",
+      "url": "https://open.spotify.com/track/3MMBj4Ya1mMl0rzjE0sGRI"
+    },
+    {
+      "album": {
         "name": "Shock",
         "url": "https://open.spotify.com/album/0W7ItdW3WDC6bFpM1MigWa"
       },
@@ -25644,7 +25724,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-09",
       "duration_ms": 203733,
       "name": "silence",
       "url": "https://open.spotify.com/track/6tuyOJyTQj6OfE3cJCzZZa"

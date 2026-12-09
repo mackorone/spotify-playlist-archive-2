@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVY4eLfA3XFQ.md) - [plain]
 
 > 50% techno, 50% house 💃🏽 Tech house operators, featuring Joseph Capriati + Max Styler
 
-[Spotify](https://open.spotify.com/user/spotify) - 722,334 likes - 100 songs - 5 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 722,386 likes - 100 songs - 5 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVY4eLfA3XFQ.md) - [plain]
 | 12 | [Street Player \(ESSED Remix\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Remix\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |
 | 13 | [Bow 4 Me](https://open.spotify.com/track/1VFca9mkjojPuV5tSol05M) | [Boss Priester](https://open.spotify.com/artist/0aut7mlvs8CZUwZKn5e3ZE) | [Bow 4 Me](https://open.spotify.com/album/6s2iJJPXwkIjqcqC6QDHKJ) | 2:44 |
 | 14 | [No Rush](https://open.spotify.com/track/51X2bZdwxtdf9drFp9xZZ8) | [WELKER](https://open.spotify.com/artist/2cKII1nypeEZZ1JsRSPs3t), [Voltech](https://open.spotify.com/artist/66DRc0RcwzeQcm1wKdDQ4o) | [No Rush](https://open.spotify.com/album/7f5YQZGN3AbMeiY79WQg1G) | 3:22 |
-| 15 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol), [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
+| 15 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN), [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
 | 16 | [Rockin' The Place](https://open.spotify.com/track/3YY7MMGK0hd9dWzIxr8ntX) | [RSquared](https://open.spotify.com/artist/3uuAdAghYzgytUdLDQUHZ2) | [Rockin' The Place](https://open.spotify.com/album/5bnGkLdj2BzBAxWN1TiDZK) | 3:05 |
 | 17 | [Don't Call Me \(feat\. EVALINA\)](https://open.spotify.com/track/2T8WhPKsCxZeylhcxL5z3Y) | [CID](https://open.spotify.com/artist/4FCzCS0KEgb0rgySWINItO), [EVALINA](https://open.spotify.com/artist/2EOdORJgTiT4w2eLQk1IWE) | [Don't Call Me \(feat\. EVALINA\)](https://open.spotify.com/album/3NX89CyKXrb3lhJXnbMbbt) | 2:34 |
 | 18 | [I Wanna Teach You](https://open.spotify.com/track/5EEOnbefJq9BDd4XYLa2Lh) | [RAJE](https://open.spotify.com/artist/2dPCWh9rFrw0MyUSr3sEyQ), [2UP!](https://open.spotify.com/artist/2aU5nfXO2aJpqHtjls9vnz), [GOME](https://open.spotify.com/artist/2kXp8r42AOwb6s5GzdiukU) | [I Wanna Teach You](https://open.spotify.com/album/4ocAu7C37Jl3Tkz8XShWH9) | 3:28 |

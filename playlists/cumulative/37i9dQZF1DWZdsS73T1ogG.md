@@ -4,7 +4,7 @@
 
 > Descubre lo más nuevo del movimiento\. Cover: Ovi, Victor Mendivil & Kris R.
 
-2,691 songs - 5 day 20 hr 17 min
+2,692 songs - 5 day 20 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -391,7 +391,7 @@
 | [Caducaste](https://open.spotify.com/track/3k0au8hNwghIrLsfpP2W4z) | [Zion](https://open.spotify.com/artist/1pgDilWYDWLoOgGjf1iHNu), [Chencho Corleone](https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU) | [Caducaste](https://open.spotify.com/album/5um6GIoA0TejDR97zILaDG) | 3:34 | 2026-04-03 | 2026-07-25 |
 | [Cafe Malibú](https://open.spotify.com/track/5uxIvoAHL2QOnRP2olOxzb) | [Sech](https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht), [Mora](https://open.spotify.com/artist/0Q8NcsJwoCbZOHHW63su5S), [Saiko](https://open.spotify.com/artist/2O8vbr4RYPpk6MRA4fio7u) | [Cafe Malibú](https://open.spotify.com/album/68Qm7k0mDa6ta4mbVD9d2n) | 4:20 | 2023-07-21 | 2023-10-28 |
 | [cafecito](https://open.spotify.com/track/5j45vEiRAUX7yPP8296mXQ) | [VICOGENS](https://open.spotify.com/artist/5PIGPzsB3E12uQzZNhXf2I) | [cafecito](https://open.spotify.com/album/3tL0FlacaW8JIQGvcwfZFT) | 2:16 | 2025-02-24 | 2025-04-26 |
-| [Calendario](https://open.spotify.com/track/21nJ85XhAOf40a4I8S2zxa) | [Dalex](https://open.spotify.com/artist/0KPX4Ucy9dk82uj4GpKesn) | [Calendario](https://open.spotify.com/album/3pVOUcRchfwRRkmgQMoFzX) | 3:08 | 2026-09-11 |  |
+| [Calendario](https://open.spotify.com/track/21nJ85XhAOf40a4I8S2zxa) | [Dalex](https://open.spotify.com/artist/0KPX4Ucy9dk82uj4GpKesn) | [Calendario](https://open.spotify.com/album/3pVOUcRchfwRRkmgQMoFzX) | 3:08 | 2026-09-11 | 2026-12-09 |
 | [Calentura](https://open.spotify.com/track/2hVVBKkvunpUH86JKO70lE) | [Ivy Queen](https://open.spotify.com/artist/6p2442ymrT9lZEuCZJdYcH) | [Calentura](https://open.spotify.com/album/0BWKR99sP38uPNKeiubjMl) | 3:49 | 2022-12-16 | 2023-03-04 |
 | [Cali](https://open.spotify.com/track/31o2zBgMVijZ3dNOPBephl) | [Kanito Escalante](https://open.spotify.com/artist/4Bo2MWN76cTam7PE2GZBj6), [Gabito Ballesteros](https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP), [Calle 24](https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR) | [Cali](https://open.spotify.com/album/6921DJk1AZONak9EoUPAR5) | 3:15 | 2026-08-21 | 2026-10-03 |
 | [Call Me](https://open.spotify.com/track/0VaOGXNtoYUf1vAXM0X9ST) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX) | [1 OF 1](https://open.spotify.com/album/6nrflCSqW4aAy4ZZ1PGp7I) | 2:50 | 2024-06-07 | 2024-08-03 |
@@ -2581,6 +2581,7 @@
 | [Verte Lokita](https://open.spotify.com/track/4p15hlk98ov9B72Cvv5bnB) | [Babyshark](https://open.spotify.com/artist/2jkHEapT5wIRowr6k7AkLw), [Alejandro Armes](https://open.spotify.com/artist/3J9eSTe3nQKjuMyoiO2XSi), [DJ Nelson](https://open.spotify.com/artist/2ydZrTy8U3kOMOzx20s3dg) | [Verte Lokita](https://open.spotify.com/album/12jIWOY5WjoDt9A1Nm5X6D) | 2:24 | 2024-11-15 | 2025-01-25 |
 | [Vetements](https://open.spotify.com/track/7DACCN4AceR9hgiP9s99PC) | [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e), [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [DON KBRN](https://open.spotify.com/album/77WXheyyYBkqqz6Q19l37a) | 3:20 | 2025-04-11 | 2025-06-14 |
 | [VICE](https://open.spotify.com/track/5cEKOjsX3RhJZ5PM6SUSei) | [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX), [Pirlo](https://open.spotify.com/artist/7GQDI5Vmxs92RsIRZzYT11) | [VICE](https://open.spotify.com/album/3KdT1P24jy6A1n8N6juvxy) | 2:41 | 2023-03-03 | 2023-04-15 |
+| [Vice City](https://open.spotify.com/track/59PEdnQfzMnoN1AOWfCri9) | [Hanzel La H](https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o) | [Vice City](https://open.spotify.com/album/2MkzOKJeb5pv1l3vJhGvgS) | 3:17 | 2026-12-08 |  |
 | [Vida Gangster](https://open.spotify.com/track/4I4FFtKZLtyqw4he9pPtL7) | [Lauty Gram](https://open.spotify.com/artist/6WAnQfBWB7ddhujPsFQ0pG) | [Vida Gangster](https://open.spotify.com/album/0cWDantlEEkAwu9Z0gAiMX) | 2:50 | 2023-03-17 | 2023-05-20 |
 | [VIDEITOS](https://open.spotify.com/track/1x4z2luZqpOWwuf0YCgAJx) | [legallyrxx](https://open.spotify.com/artist/4CairTbnNW5l8GxiRIzsZ3) | [VIDEITOS](https://open.spotify.com/album/71ifoxCElILTyRlcjmyatA) | 2:09 | 2025-03-28 | 2025-05-24 |
 | [Vienen Por Mi](https://open.spotify.com/track/2QHnEDQhrCMo7bn6ThtJ9z) | [Ñengo Flow](https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz), [Little Homie](https://open.spotify.com/artist/7HDjs7xzL0m2IbJcg3qnky) | [Vienen Por Mi](https://open.spotify.com/album/13piv6TCxY3l6Me9xptCgs) | 2:42 | 2026-04-03 | 2026-07-25 |

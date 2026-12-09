@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 328 songs - 17 hr 19 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 329 songs - 17 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -336,5 +336,6 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 326 | [Bad Intentions](https://open.spotify.com/track/12e6c3R7iktuwDjbxwQuGQ) | [KELÒ](https://open.spotify.com/artist/0lQMin46bNMqrmwGMvi4r4) | [Bad Intentions](https://open.spotify.com/album/0uELqnzYHqJBaypjELGfWm) | 3:10 |
 | 327 | [Tell me](https://open.spotify.com/track/3jlRzfkupKX4lW7TlPGqAX) | [Barry Postlethwaite](https://open.spotify.com/artist/1xGEOSqUsYYL3SZCASwPEo) | [The Circle and the Stone](https://open.spotify.com/album/3R1XzgDWQ4Geeyl3YQeQTQ) | 4:15 |
 | 328 | [Get Back Up](https://open.spotify.com/track/0GFDkQVmvmgFQnTAooIOLP) | [LeRoy Stoltzfus](https://open.spotify.com/artist/5Q7K5GJiNLRz7L056UpwYf) | [Get Back Up](https://open.spotify.com/album/1aR00e35yfsIZ3DIQDIWbv) | 2:33 |
+| 329 | [Fetiche](https://open.spotify.com/track/0kRiZvMuqaLQQ0xwziClHi) | [Mr Asiel](https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP) | [Fetiche](https://open.spotify.com/album/1MdcNfCaSKDAWX67voGvpH) | 2:45 |
 
-Snapshot ID: `AAAWT5pYpv6DJc6o4GzIMaM76dzAYK6p`
+Snapshot ID: `AAAWUGz5vF8p/350KoJOPr8+hHumDKzy`
