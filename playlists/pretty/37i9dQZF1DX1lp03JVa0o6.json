@@ -1,57 +1,13 @@
 {
-  "description": "Today's biggest dance hits! Cover: PNAU\n",
-  "num_followers": 447773,
+  "description": "Today's biggest dance hits! Cover: CYRIL\n",
+  "num_followers": 447727,
   "original_name": "Dance Generation",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAALF7dljB7EXVPNsR3f7XRUqHWpo",
+  "snapshot_id": "AAAAAJtbOmc2io15Kt/BEhl4K/tliFTe",
   "tracks": [
-    {
-      "added_at": "2026-12-04 05:01:22",
-      "album": {
-        "name": "NITROUS",
-        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Tame Impala",
-          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-        },
-        {
-          "name": "FKA twigs",
-          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
-        }
-      ],
-      "duration_ms": 187906,
-      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
-    },
-    {
-      "added_at": "2026-12-03 13:00:37",
-      "album": {
-        "name": "AHHCade (Deluxe)",
-        "url": "https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9"
-      },
-      "artists": [
-        {
-          "name": "PNAU",
-          "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
-        },
-        {
-          "name": "LATASH\u00c1",
-          "url": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi"
-        }
-      ],
-      "duration_ms": 194168,
-      "name": "So Alive",
-      "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
-    },
     {
       "added_at": "2026-11-26 13:00:36",
       "album": {
@@ -89,6 +45,46 @@
       "url": "https://open.spotify.com/track/3JGVhjbPvMdxKqDE7NDJEK"
     },
     {
+      "added_at": "2026-12-10 13:00:29",
+      "album": {
+        "name": "Heaven Knows",
+        "url": "https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB"
+      },
+      "artists": [
+        {
+          "name": "X CLUB.",
+          "url": "https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ"
+        },
+        {
+          "name": "KETTAMA",
+          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
+        }
+      ],
+      "duration_ms": 238782,
+      "name": "Heaven Knows",
+      "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
+    },
+    {
+      "added_at": "2026-12-03 13:00:37",
+      "album": {
+        "name": "Next To You (Black & Gold)",
+        "url": "https://open.spotify.com/album/2QXERRWfktYwEdEr1h1Nc5"
+      },
+      "artists": [
+        {
+          "name": "Morgan Seatree",
+          "url": "https://open.spotify.com/artist/0GInfEJXl2kGPhSsVqEqXh"
+        },
+        {
+          "name": "Sam Sparro",
+          "url": "https://open.spotify.com/artist/0H0rBbf7vHXO3qh50Wap7y"
+        }
+      ],
+      "duration_ms": 168000,
+      "name": "Next To You (Black & Gold)",
+      "url": "https://open.spotify.com/track/6VoBEyU4MaIt7rCyJ3MHSk"
+    },
+    {
       "added_at": "2026-12-03 13:00:37",
       "album": {
         "name": "Cosmic Stardust Disco",
@@ -121,26 +117,6 @@
       "url": "https://open.spotify.com/track/3wRO9Pt5iPbZTs8YT1x69Q"
     },
     {
-      "added_at": "2026-12-03 13:00:37",
-      "album": {
-        "name": "Next To You (Black & Gold)",
-        "url": "https://open.spotify.com/album/2QXERRWfktYwEdEr1h1Nc5"
-      },
-      "artists": [
-        {
-          "name": "Morgan Seatree",
-          "url": "https://open.spotify.com/artist/0GInfEJXl2kGPhSsVqEqXh"
-        },
-        {
-          "name": "Sam Sparro",
-          "url": "https://open.spotify.com/artist/0H0rBbf7vHXO3qh50Wap7y"
-        }
-      ],
-      "duration_ms": 168000,
-      "name": "Next To You (Black & Gold)",
-      "url": "https://open.spotify.com/track/6VoBEyU4MaIt7rCyJ3MHSk"
-    },
-    {
       "added_at": "2026-11-19 13:00:37",
       "album": {
         "name": "Shine",
@@ -163,6 +139,26 @@
     {
       "added_at": "2026-12-03 13:00:37",
       "album": {
+        "name": "AHHCade (Deluxe)",
+        "url": "https://open.spotify.com/album/4tHqU9WNHwD0eYCupMVbx9"
+      },
+      "artists": [
+        {
+          "name": "PNAU",
+          "url": "https://open.spotify.com/artist/6n28c9qs9hNGriNa72b26u"
+        },
+        {
+          "name": "LATASH\u00c1",
+          "url": "https://open.spotify.com/artist/2lW1SPnxy7JqGV84TcSINi"
+        }
+      ],
+      "duration_ms": 194168,
+      "name": "So Alive",
+      "url": "https://open.spotify.com/track/5YjHN8CF0FFjBTrMJ3okj9"
+    },
+    {
+      "added_at": "2026-12-03 13:00:37",
+      "album": {
         "name": "Midnight Drill",
         "url": "https://open.spotify.com/album/5e4z3RkVZoSYKqglYpEhQD"
       },
@@ -179,6 +175,30 @@
       "duration_ms": 258358,
       "name": "Midnight Drill",
       "url": "https://open.spotify.com/track/0HIEQLL20vklSusGgzw4nL"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
       "added_at": "2026-10-15 13:00:26",
@@ -199,6 +219,22 @@
       "duration_ms": 201255,
       "name": "Staring At The Sun",
       "url": "https://open.spotify.com/track/7J0kkgb99OIb3a7IJb6SDT"
+    },
+    {
+      "added_at": "2026-12-10 13:00:29",
+      "album": {
+        "name": "Lost (In All The Lights)",
+        "url": "https://open.spotify.com/album/354PlL7RC6QKmolEblejz6"
+      },
+      "artists": [
+        {
+          "name": "Cassian",
+          "url": "https://open.spotify.com/artist/1ChtRJ3f4rbv4vtz87i6CD"
+        }
+      ],
+      "duration_ms": 196615,
+      "name": "Lost (In All The Lights)",
+      "url": "https://open.spotify.com/track/7ePlnZqXWbaryOgABGbhrv"
     },
     {
       "added_at": "2026-10-15 13:00:26",
@@ -243,6 +279,26 @@
       "duration_ms": 158798,
       "name": "London (feat. Tinie Tempah)",
       "url": "https://open.spotify.com/track/5PblcXpyjy3NDBYYZ5ynln"
+    },
+    {
+      "added_at": "2026-12-10 13:00:29",
+      "album": {
+        "name": "5432! (feat. Erick the Architect)",
+        "url": "https://open.spotify.com/album/2kAo2wQPd2ACQiOf9XSQts"
+      },
+      "artists": [
+        {
+          "name": "Barry Can't Swim",
+          "url": "https://open.spotify.com/artist/0vTVU0KH0CVzijsoKGsTPl"
+        },
+        {
+          "name": "Erick the Architect",
+          "url": "https://open.spotify.com/artist/2mQLwfvZtvtTbipKn3xHmK"
+        }
+      ],
+      "duration_ms": 203693,
+      "name": "5432! (feat. Erick the Architect)",
+      "url": "https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx"
     },
     {
       "added_at": "2026-12-03 13:00:37",
@@ -1103,30 +1159,6 @@
     {
       "added_at": "2026-10-15 13:00:26",
       "album": {
-        "name": "Think of You",
-        "url": "https://open.spotify.com/album/4hcegnEOFKkp8qKlgDzirk"
-      },
-      "artists": [
-        {
-          "name": "KETTAMA",
-          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
-        },
-        {
-          "name": "Prospa",
-          "url": "https://open.spotify.com/artist/6HabM2PUM519iIxervGWSb"
-        },
-        {
-          "name": "Rohan Pinnock-Hamilton",
-          "url": "https://open.spotify.com/artist/1erUn87vf8MpTEPymnxVSY"
-        }
-      ],
-      "duration_ms": 204884,
-      "name": "Think of You",
-      "url": "https://open.spotify.com/track/0sPP9TW0xSgke7EKBW6Gui"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
         "name": "Are You Still You?",
         "url": "https://open.spotify.com/album/3SBdqRaqdqhTvvewlVoCQN"
       },
@@ -1231,30 +1263,6 @@
     {
       "added_at": "2026-10-15 13:00:26",
       "album": {
-        "name": "Movimiento",
-        "url": "https://open.spotify.com/album/6oIHoEwrm6noktaEdvxod4"
-      },
-      "artists": [
-        {
-          "name": "Cloonee",
-          "url": "https://open.spotify.com/artist/7MdlXmq2HViAJWo9cf30sR"
-        },
-        {
-          "name": "Yandel",
-          "url": "https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD"
-        },
-        {
-          "name": "ATLAC",
-          "url": "https://open.spotify.com/artist/4zjApLlmv1DjwnM2Yrmp98"
-        }
-      ],
-      "duration_ms": 154161,
-      "name": "Movimiento",
-      "url": "https://open.spotify.com/track/5CcmjQ1cZFvA63uoWwLVvt"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
         "name": "Get Shaky",
         "url": "https://open.spotify.com/album/2QBBTLp8egbbcx4ZFn11oJ"
       },
@@ -1351,26 +1359,6 @@
       "duration_ms": 175448,
       "name": "RESCUE U",
       "url": "https://open.spotify.com/track/3jDXVV12qJ0sZB3Ixp3srB"
-    },
-    {
-      "added_at": "2026-10-15 13:00:26",
-      "album": {
-        "name": "Losing Control",
-        "url": "https://open.spotify.com/album/3kAY3LFZDj5VyvtQWBoXpO"
-      },
-      "artists": [
-        {
-          "name": "Partiboi69",
-          "url": "https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL"
-        },
-        {
-          "name": "Habstrakt",
-          "url": "https://open.spotify.com/artist/1YYJxpOXYk1z1WtqdeLMkn"
-        }
-      ],
-      "duration_ms": 217714,
-      "name": "Losing Control",
-      "url": "https://open.spotify.com/track/0T7T8wnGrWKyhTUf8yWHmh"
     },
     {
       "added_at": "2026-10-15 13:00:26",

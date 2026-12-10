@@ -4,7 +4,7 @@
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-642 songs - 1 day 12 hr 29 min
+645 songs - 1 day 12 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -195,6 +195,7 @@
 | [Eternal Rest](https://open.spotify.com/track/0CvstCW3erF8eWPYlNxg2i) | [Saint Petrus](https://open.spotify.com/artist/6JmOrTTiKwoznKQlZ8gNFh) | [Eternal Rest](https://open.spotify.com/album/0GrNoVykYtQeOBFI14FkJa) | 3:10 | 2025-11-10 | 2025-12-01 |
 | [Everyday Grind](https://open.spotify.com/track/5PvQKRMTzW4k0gEBzzuRdH) | [Mr Boswell Thomas](https://open.spotify.com/artist/2SQtBpZsYVYPybYXQQ1xQo), [Declaime](https://open.spotify.com/artist/0IWhrIU65vvKiggTlWKDZw), [Dudley Perkins](https://open.spotify.com/artist/08xLtQbGdIZfVfk6QTgYIW) | [Everyday Grind](https://open.spotify.com/album/4srqXN0EkNZEvnBkIDSlrK) | 2:46 | 2026-08-08 | 2026-10-14 |
 | [Exurbia](https://open.spotify.com/track/709623tJrfsBIS0EYzRf4a) | [Gianna Sanzen](https://open.spotify.com/artist/0dOmfZPNH7WYPXVtUGG58d) | [Exurbia](https://open.spotify.com/album/35nM4mGD7u3f89almFVhxv) | 3:45 | 2025-11-17 | 2026-01-05 |
+| [Faded Frame](https://open.spotify.com/track/7cp30T4Tq9svGTTdC3zpc6) | [Jack Dahlqvist](https://open.spotify.com/artist/3J2oT5Sue8H2uhUVDvw1bI) | [Faded Frame](https://open.spotify.com/album/7oIHG7kk5S9199mAIv5FWF) | 3:31 | 2026-12-09 |  |
 | [Fading Inbetween](https://open.spotify.com/track/2gDwnYkg9beSsnTuLcOALl) | [Velour](https://open.spotify.com/artist/2gnFFtzPgBpwBepDNSPZO7) | [Hidden Fears EP](https://open.spotify.com/album/09ppLzddbk0ZuEB6rfDYsd) | 3:23 | 2025-11-01 | 2025-12-01 |
 | [Fairytale](https://open.spotify.com/track/3Py8FYfHyuzT9awE3LewQh) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Fairytale](https://open.spotify.com/album/0zyc2DisFokldezxabrmhY) | 3:42 | 2026-09-15 | 2026-10-14 |
 | [Faith](https://open.spotify.com/track/5rxxCShjsfENHyTEFxm2LX) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Lifelike Figures](https://open.spotify.com/album/2eRVXNj2T29DPJqFsB7A7H) | 4:57 | 2026-01-24 | 2026-02-21 |
@@ -214,6 +215,7 @@
 | [For A Season](https://open.spotify.com/track/0wpGtY0s0bf7sOGau3zwYx) | [Nicky Jean](https://open.spotify.com/artist/4ecawqe1AHRUfnQeizauYD) | [For A Season](https://open.spotify.com/album/0hsm4XQOLAOPRhKJQRM7tp) | 3:50 | 2025-12-22 | 2026-01-25 |
 | [For Tonight](https://open.spotify.com/track/7vBLb4FAncwkvOegh7Mc4W) | [Vann's Nebula](https://open.spotify.com/artist/3weSFV7MGGpEDX60DTEzlM) | [Brother](https://open.spotify.com/album/5RV6Ggi9hnALeXXchpW37O) | 2:29 | 2025-12-20 | 2026-01-15 |
 | [Forever](https://open.spotify.com/track/1RuckU5sGctczAPxEBiNRl) | [Gran Fenwick](https://open.spotify.com/artist/0VEN5dR1HedhA1jEGYMRcz) | [Forever](https://open.spotify.com/album/0HwDigYQQjh0T0tqsC71dM) | 4:17 | 2026-08-21 | 2026-10-14 |
+| [Forget\-Me\-Not](https://open.spotify.com/track/0oGA4vdW816Yx0hRbKOsB1) | [Beach Of Diamonds](https://open.spotify.com/artist/79oochOGUxGcTYLQtJh7Pc) | [Forget\-Me\-Not](https://open.spotify.com/album/3hTIA1NpCyxxro5aT8TTxo) | 2:59 | 2026-12-09 |  |
 | [Forgot Yourself](https://open.spotify.com/track/4gjVeBKRlrYomqpxVTTsdo) | [Impulse Bangs](https://open.spotify.com/artist/3QbpC7UT2TgsfZ9Qpyvcbp) | [NOISY NOISY NOISY](https://open.spotify.com/album/4oHDtLPLddcvThx2SDwMBm) | 2:52 | 2026-03-30 | 2026-05-26 |
 | [Frases del Ayer](https://open.spotify.com/track/7EwgbuZ57KNgOtgMSdar3R) | [Diego Stegmeier](https://open.spotify.com/artist/5M2u8mwkoZWHPBXINtfV7a) | [Frases del Ayer](https://open.spotify.com/album/3DFXycXInOtOYW4Hmvyy0E) | 4:37 | 2026-02-20 | 2026-05-26 |
 | [Freedom Queen](https://open.spotify.com/track/4pxoCgIkaSSFx8cu31N01R) | [Mink's Miracle Medicine](https://open.spotify.com/artist/1XEYWgovYzwpxtdJba7dO0) | [Freedom Queen](https://open.spotify.com/album/7GPApbSd4SkQrzJeSBMzTt) | 4:15 | 2026-01-04 | 2026-02-21 |
@@ -509,6 +511,7 @@
 | [Stars Align](https://open.spotify.com/track/4FhPpakes0g6M04Vi4O8Kc) | [ToloV](https://open.spotify.com/artist/4t3awapuIDzb4fGOMWR35Q) | [Stars Align](https://open.spotify.com/album/25js2Ko44rO4pOvU5nfr0S) | 3:36 | 2025-11-17 | 2026-01-05 |
 | [Stereo Romance](https://open.spotify.com/track/1V9vDOFT9l98U0hYW0zq2B) | [Penny Deluxe](https://open.spotify.com/artist/4IqTVknJLCF3Z1gjDPKe2t) | [Stereo Romance](https://open.spotify.com/album/4aj1EEu1FouN8DkCQixHLH) | 4:00 | 2025-11-24 | 2026-01-05 |
 | [Storm The Castle](https://open.spotify.com/track/5fgmSdZasnBozSkgcw5yQK) | [Dangerous Times for the Dead](https://open.spotify.com/artist/3oYyw3Wy4IuN27X2eIFVWD) | [Storm The Castle](https://open.spotify.com/album/4hB4aK6vwxjHlWP1umA8ON) | 3:42 | 2026-11-03 |  |
+| [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 | 2026-12-09 |  |
 | [Strikes and Gutters](https://open.spotify.com/track/246n8eYDfouFsf2wlQtmak) | [The Vinyl Grace](https://open.spotify.com/artist/26m7m0souJ0eZNP9LOrSIr) | [Strikes and Gutters](https://open.spotify.com/album/1GKaKdKf6ZPMuHJMXZ933R) | 5:32 | 2025-11-08 | 2025-12-01 |
 | [Stuck](https://open.spotify.com/track/0VW5b6h9FUJSlYAqiPo6iB) | [Moneyville Dot](https://open.spotify.com/artist/6i8H73dU6MOZwkWde7OR09), [Verrion](https://open.spotify.com/artist/5qOOudA17iFKYk1qeLMpih) | [Stuck](https://open.spotify.com/album/4vzdUqBAcCskW3ACr0IKO0) | 2:59 | 2026-05-25 | 2026-10-14 |
 | [Stuck On You](https://open.spotify.com/track/6lrSKUxM1wZaONPYU4qwWf) | [Edwin Watson](https://open.spotify.com/artist/68laXP2B5cpq7uJmP1jBS2) | [Stuck On You](https://open.spotify.com/album/03KUtQ2bJt9DYNbrTmyiDf) | 3:12 | 2025-11-08 | 2025-12-01 |

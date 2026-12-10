@@ -1,12 +1,12 @@
 {
   "description": "Presentando a: Los Tres Reyes Magos y el que se perdi\u00f3 \ud83d\udc51 \ud83d\udc51 \ud83d\udc51 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.",
-  "num_followers": 144421,
+  "num_followers": 144434,
   "original_name": "M\u00fasica Decembrina",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL4KIxh07xHRGMnU7VLbExwq1Ik6",
+  "snapshot_id": "AAAAACrHtRUOouvOKWjWLyrMaqn0g9Zc",
   "tracks": [
     {
       "added_at": "2026-12-04 04:59:17",
@@ -455,6 +455,22 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
+        "name": "Top Latino Navidad (Remix - Audio)",
+        "url": "https://open.spotify.com/album/3bc8ZLlpXr0neQalIgRMnE"
+      },
+      "artists": [
+        {
+          "name": "N\u00e9stor Zavarce",
+          "url": "https://open.spotify.com/artist/40hVyUyiL8MHh9BhvxI6Gr"
+        }
+      ],
+      "duration_ms": 179320,
+      "name": "Cinco Pa' las 12",
+      "url": "https://open.spotify.com/track/5fbPZGNwJ622HDVfJDjn6a"
+    },
+    {
+      "added_at": "2026-12-04 04:59:17",
+      "album": {
         "name": "Milenario, Vol. 3",
         "url": "https://open.spotify.com/album/3OKmxN48BfZ9AaQwQXVlW2"
       },
@@ -471,22 +487,6 @@
       "duration_ms": 265026,
       "name": "La Noche",
       "url": "https://open.spotify.com/track/2uyCcoHiRGttV0uXaNXGB1"
-    },
-    {
-      "added_at": "2026-12-04 04:59:17",
-      "album": {
-        "name": "Top Latino Navidad (Remix - Audio)",
-        "url": "https://open.spotify.com/album/3bc8ZLlpXr0neQalIgRMnE"
-      },
-      "artists": [
-        {
-          "name": "N\u00e9stor Zavarce",
-          "url": "https://open.spotify.com/artist/40hVyUyiL8MHh9BhvxI6Gr"
-        }
-      ],
-      "duration_ms": 179320,
-      "name": "Cinco Pa' las 12",
-      "url": "https://open.spotify.com/track/5fbPZGNwJ622HDVfJDjn6a"
     },
     {
       "added_at": "2026-12-04 04:59:17",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
-        "name": "10 De Colecci\u00f3n",
-        "url": "https://open.spotify.com/album/3SqhRQcCP4j8ge7ApdFcsk"
-      },
-      "artists": [
-        {
-          "name": "Grupo Niche",
-          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
-        }
-      ],
-      "duration_ms": 280266,
-      "name": "La Canoa Ranchaa",
-      "url": "https://open.spotify.com/track/31B9xbxWwOBIV0JWT6nKAN"
-    },
-    {
-      "added_at": "2026-12-04 04:59:17",
-      "album": {
         "name": "Los Relajos del Arriero",
         "url": "https://open.spotify.com/album/5Z8e6tnjGvPulTFqddGxG8"
       },
@@ -591,18 +575,18 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
-        "name": "A Mover el Esqueleto Con 3 Grandes",
-        "url": "https://open.spotify.com/album/0YWIrrISo3DyXAXsjKheUy"
+        "name": "10 De Colecci\u00f3n",
+        "url": "https://open.spotify.com/album/3SqhRQcCP4j8ge7ApdFcsk"
       },
       "artists": [
         {
-          "name": "Los Black Star",
-          "url": "https://open.spotify.com/artist/1Sj1R6x4FGlNFfdGG2fpnL"
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
         }
       ],
-      "duration_ms": 261000,
-      "name": "Quiero Ser Feliz",
-      "url": "https://open.spotify.com/track/2vyiAiog5grnWpiHXfrX5n"
+      "duration_ms": 280266,
+      "name": "La Canoa Ranchaa",
+      "url": "https://open.spotify.com/track/31B9xbxWwOBIV0JWT6nKAN"
     },
     {
       "added_at": "2026-12-04 04:59:17",
@@ -619,6 +603,22 @@
       "duration_ms": 172106,
       "name": "El Cuartetazo",
       "url": "https://open.spotify.com/track/5iMKKoKwGrVCDBQsSr2ffl"
+    },
+    {
+      "added_at": "2026-12-04 04:59:17",
+      "album": {
+        "name": "A Mover el Esqueleto Con 3 Grandes",
+        "url": "https://open.spotify.com/album/0YWIrrISo3DyXAXsjKheUy"
+      },
+      "artists": [
+        {
+          "name": "Los Black Star",
+          "url": "https://open.spotify.com/artist/1Sj1R6x4FGlNFfdGG2fpnL"
+        }
+      ],
+      "duration_ms": 261000,
+      "name": "Quiero Ser Feliz",
+      "url": "https://open.spotify.com/track/2vyiAiog5grnWpiHXfrX5n"
     },
     {
       "added_at": "2026-12-04 04:59:17",
@@ -655,22 +655,6 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
-        "name": "Narcos, Vol. 2 (More Music from the Netflix Original Series)",
-        "url": "https://open.spotify.com/album/0EJRlYjvVcym9K4wrww9vB"
-      },
-      "artists": [
-        {
-          "name": "La Sonora Dinamita",
-          "url": "https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw"
-        }
-      ],
-      "duration_ms": 157866,
-      "name": "Se Me Perdio La Cadenita",
-      "url": "https://open.spotify.com/track/0vtaaIAwWzIQgdSMG59KGx"
-    },
-    {
-      "added_at": "2026-12-04 04:59:17",
-      "album": {
         "name": "Top Latino Navidad (Remix - Audio)",
         "url": "https://open.spotify.com/album/3bc8ZLlpXr0neQalIgRMnE"
       },
@@ -683,6 +667,22 @@
       "duration_ms": 184360,
       "name": "El A\u00f1o Viejo",
       "url": "https://open.spotify.com/track/6lXXaW5RkLN5Ids6lYdrA9"
+    },
+    {
+      "added_at": "2026-12-04 04:59:17",
+      "album": {
+        "name": "Narcos, Vol. 2 (More Music from the Netflix Original Series)",
+        "url": "https://open.spotify.com/album/0EJRlYjvVcym9K4wrww9vB"
+      },
+      "artists": [
+        {
+          "name": "La Sonora Dinamita",
+          "url": "https://open.spotify.com/artist/13or1Wf6ipcvSIiurZATvw"
+        }
+      ],
+      "duration_ms": 157866,
+      "name": "Se Me Perdio La Cadenita",
+      "url": "https://open.spotify.com/track/0vtaaIAwWzIQgdSMG59KGx"
     },
     {
       "added_at": "2026-12-04 04:59:17",
@@ -1363,18 +1363,18 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
-        "name": "\u00c9xitos Gabriel Romero",
-        "url": "https://open.spotify.com/album/5Ex2svgkWOj06qx1mkoLAb"
+        "name": "Pasado y Presente: 14 A\u00f1os de \u00c9xitos",
+        "url": "https://open.spotify.com/album/2sFskvgiMamk6Uhgowq12F"
       },
       "artists": [
         {
-          "name": "Gabriel Romero",
-          "url": "https://open.spotify.com/artist/5X2f5xZkE0nn1b3gjKQH88"
+          "name": "Los 50 De Joselito",
+          "url": "https://open.spotify.com/artist/0FTkvpgQfrCz3ku0oSbrYU"
         }
       ],
-      "duration_ms": 194730,
-      "name": "Av\u00e9 Pa Ve",
-      "url": "https://open.spotify.com/track/1nleosTUpcplhNd730Ckjk"
+      "duration_ms": 162298,
+      "name": "El Ron de Vinola",
+      "url": "https://open.spotify.com/track/0kyzl82KTVUF6WHpCQ0GpI"
     },
     {
       "added_at": "2026-12-04 04:59:17",

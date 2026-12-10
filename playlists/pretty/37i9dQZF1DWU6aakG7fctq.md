@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU6aakG7fctq.md) - [plain]
 
 > Fresh Latin Indie you should know\. Cover: trouve feraud
 
-[Spotify](https://open.spotify.com/user/spotify) - 682,445 likes - 50 songs - 2 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 682,332 likes - 50 songs - 2 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU6aakG7fctq.md) - [plain]
 | 49 | [Cama](https://open.spotify.com/track/0nVYjNsfKAxIrUaHpyzpBR) | [Luna Luna](https://open.spotify.com/artist/5TlEHNqVreukNnk4aj7mVr) | [Cama](https://open.spotify.com/album/4fNiB7iZynQtMVMOh03A16) | 2:53 |
 | 50 | [Libertad](https://open.spotify.com/track/4XDaqSDD7KeDVGYWUoTXzB) | [Chuwi](https://open.spotify.com/artist/6wF1Cz760dpdbX9RJIDpQW) | [Libertad](https://open.spotify.com/album/2wCPL6MDguOP9bQIngrLwg) | 4:34 |
 
-Snapshot ID: `AAAAAPxQ1mjNyqP7r3qMAoWJxz9Bdz/D`
+Snapshot ID: `AAAAAGRwkXP7OlLLPVQofWkso036YldW`

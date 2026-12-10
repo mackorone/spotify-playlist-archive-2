@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med Blaue Blume, ICEKIID & Cizzo og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,830 likes - 61 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,815 likes - 61 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -70,4 +70,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 | 60 | [Sore Eyes](https://open.spotify.com/track/4Xf6ROMykMi0X8MnwXHIs3) | [Hudson Westbrook](https://open.spotify.com/artist/0C4gtx1iHMfuaQ73GKWvtZ) | [Made You Look](https://open.spotify.com/album/3iy9oLOppchWLZ6SqNTqvW) | 3:27 |
 | 61 | [Obsessed](https://open.spotify.com/track/1WRwHAY3cMizqIXdLox058) | [John Dahlbäck](https://open.spotify.com/artist/15xvsJMf8phaNa1LYvL9Qv), [Gino Ingrosso](https://open.spotify.com/artist/4hXieI14EhBCUy3h4y4hNu) | [Obsessed](https://open.spotify.com/album/5R7K9bzRhlcZcQzZ2K4cqP) | 2:27 |
 
-Snapshot ID: `AAAAADDjo5HupsvUWjV8TdKb3VqomCCS`
+Snapshot ID: `AAAAABW8MLnKGJ3/imKEjwm3w+5tzEhP`

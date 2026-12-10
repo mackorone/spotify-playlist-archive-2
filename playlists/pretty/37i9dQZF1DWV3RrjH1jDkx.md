@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Alan Walker, SIENNA SPIRO og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,712 likes - 75 songs - 3 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,699 likes - 75 songs - 3 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 | 74 | [Like A B\*tch](https://open.spotify.com/track/1GoYveYEIrVnXiJtRGqy59) | [NATHALIA](https://open.spotify.com/artist/5NTS78KR2R1X37eRqtuEDE) | [Miss 101](https://open.spotify.com/album/3nIIuDC7Zp6jMKT7Hps04N) | 3:20 |
 | 75 | [Don't Change](https://open.spotify.com/track/2HFUwriy1D3DCU71uQFJVu) | [The Goo Goo Dolls](https://open.spotify.com/artist/2sil8z5kiy4r76CRTXxBCA) | [Borrowed](https://open.spotify.com/album/2KJIF2dSR2WmoNRQfkjLJI) | 3:38 |
 
-Snapshot ID: `AAAAAHMd2QtcsFjPka05Jjg0S5t5UYlN`
+Snapshot ID: `AAAAACb5ClB8EA2JSXWPU3MKGEyUcAp6`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6FnQY7eQxRt.md) - [plain]
 
 > Your favourite Christmas carols, performed and re\-imagined by the world's greatest choirs.
 
-[Spotify](https://open.spotify.com/user/spotify) - 88,672 likes - 127 songs - 7 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 88,816 likes - 127 songs - 7 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -136,4 +136,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6FnQY7eQxRt.md) - [plain]
 | 126 | [The Linden Tree Carol](https://open.spotify.com/track/4obESH2AudyM1TsqpQMG8l) | [Traditional](https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf), [The Elora Singers](https://open.spotify.com/artist/6V3rM6AuJ8NIe35TeOiSR5), [Noel Edison](https://open.spotify.com/artist/3XDSnbQl8YjKtXZjweDQjy) | [The Mystery of Christmas](https://open.spotify.com/album/7f0bnn1vYunXWeA3y3XQpr) | 1:41 |
 | 127 | [King Jesus Hath a Garden](https://open.spotify.com/track/26gykO1LdAsBHUK3dlYoOM) | [The Elora Singers](https://open.spotify.com/artist/6V3rM6AuJ8NIe35TeOiSR5), [Noel Edison](https://open.spotify.com/artist/3XDSnbQl8YjKtXZjweDQjy) | [The Mystery of Christmas](https://open.spotify.com/album/7f0bnn1vYunXWeA3y3XQpr) | 2:29 |
 
-Snapshot ID: `AAAAANqK1/SmeQSgnzHIbAEmXS72+LEN`
+Snapshot ID: `AAAAABx71Ugj5Tkxtu4p90igpz9/KlNZ`

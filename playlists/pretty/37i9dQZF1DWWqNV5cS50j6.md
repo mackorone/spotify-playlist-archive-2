@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 
 > Alternative indie music etc\. Cover: Ethel Cain
 
-[Spotify](https://open.spotify.com/user/spotify) - 733,236 likes - 100 songs - 5 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 733,242 likes - 100 songs - 5 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqNV5cS50j6.md) - [plain]
 | 99 | [playing field](https://open.spotify.com/track/3ZiLgOMfnct7PvKOE8LBbZ) | [Souly Had](https://open.spotify.com/artist/20WmX0l9JgOpehDOAXY6iO) | [playing field](https://open.spotify.com/album/4YRi7JwpwmtRVw0VvgWfUB) | 2:32 |
 | 100 | [Head Up \(feat\. EKKSTACY\)](https://open.spotify.com/track/0olie3vMDEjcdfi5rxxCQ8) | [Passion Mango](https://open.spotify.com/artist/1duhcJbPuZ66kIsntXd9zn), [EKKSTACY](https://open.spotify.com/artist/0ynzbXwyCzxicMKHBoOkSH) | [Head Up \(feat\. EKKSTACY\)](https://open.spotify.com/album/6jRIQx7QxpBm5cvWqfGDlU) | 1:56 |
 
-Snapshot ID: `AAAAAD9MtLioPR/lBEYYVyGwsbT4/VMJ`
+Snapshot ID: `AAAAAKJiE66jDFr0b5S5Gu2t0tTXUX6T`

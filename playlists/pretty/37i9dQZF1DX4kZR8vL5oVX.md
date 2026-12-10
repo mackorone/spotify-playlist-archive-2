@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4kZR8vL5oVX.md) - [plain]
 
 > Les femmes montent le son\.  Retrouvez notre sélection des meilleurs titres EQUAL de l'année 2026\. Photo : Adèle Castillon
 
-[Spotify](https://open.spotify.com/user/spotify) - 197,373 likes - 40 songs - 2 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 197,299 likes - 40 songs - 2 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4kZR8vL5oVX.md) - [plain]
 | 39 | [Respire fort](https://open.spotify.com/track/4TOKIB0zzWND7EioO01Qdv) | [Jeanne](https://open.spotify.com/artist/6GxI473jNE1DmkBFA5D4bZ) | [Naïri](https://open.spotify.com/album/1KjrceHRQfpwzYU0OS3u4z) | 2:51 |
 | 40 | [Les 12 regles](https://open.spotify.com/track/5j0u93UwEuO8Xj6bxYi9Cr) | [Leys](https://open.spotify.com/artist/5QNv7hSi3Ba7DV4li83jFG) | [Les 12 regles](https://open.spotify.com/album/59ipR5nVMQ74Do6TfkyyQi) | 2:16 |
 
-Snapshot ID: `AAAAABOLwm3mX2lyxJk9uMfPr+Suzy1H`
+Snapshot ID: `AAAAADT+SSfnLgpK+ZXwKzrJbRLm9yTt`

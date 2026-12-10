@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 
 > Os lançamentos dessa semana incluem Simaria, Lil Baby, LUDMILLA,  João Gomes, Slayyter, FBC e muito mais!
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,319,576 likes - 98 songs - 5 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,319,323 likes - 98 songs - 5 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 | 34 | [Modo Avião/Neo](https://open.spotify.com/track/3ZoKwBdBq4Ucf4P3OappwW) | [N.A.N.A.](https://open.spotify.com/artist/4W7msxIdip7RH18eBaToND), [Aka Rasta](https://open.spotify.com/artist/1beK7BpUs2hTagfzLUb1HB) | [Modo Avião/Neo](https://open.spotify.com/album/30zLySB61X34N8bwVuXWYQ) | 4:21 |
 | 35 | [Coração Covarde \- Ao Vivo](https://open.spotify.com/track/57yusnO5r4GUpp083Rdj7I) | [Davi Quaresma](https://open.spotify.com/artist/5AmRQtK5l0IdWRCdMPkEqW) | [Davi Quaresma na Rua do Rio \- EP\. 1 \(Ao Vivo\)](https://open.spotify.com/album/49bgDq4RCsfhrm7xWQkye8) | 2:06 |
 | 36 | [Meu Lugar no Mundo](https://open.spotify.com/track/7GsNtAMGVkEODE6iNV2UKQ) | [Rebecca](https://open.spotify.com/artist/5MS6HieNmKxzkAM8amE8sr), [CANETARIA](https://open.spotify.com/artist/6P6uQzjvmHHsygCrGiEmBS), [DZ](https://open.spotify.com/artist/4U7K2RKjFmoPgMTBPOhM2p) | [Perigoza](https://open.spotify.com/album/3GglAf0QQn8cgOzdCh2QJX) | 2:16 |
-| 37 | [CAMARÃO PISTOLA](https://open.spotify.com/track/26eSWQiLWJVXyIb7KTlW10) | [Maya](https://open.spotify.com/artist/0JFNsCvVuipXQ2LMHP7VaO), [Mahal Pita](https://open.spotify.com/artist/13KepZHhR84vbrcLPVtmEF) | [Balangandã](https://open.spotify.com/album/6R1pXWsS7g0vNCJD8emxir) | 2:16 |
+| 37 | [CAMARÃO PISTOLA](https://open.spotify.com/track/26eSWQiLWJVXyIb7KTlW10) | [Maya](https://open.spotify.com/artist/0JFNsCvVuipXQ2LMHP7VaO), [Mahal Pita](https://open.spotify.com/artist/13KepZHhR84vbrcLPVtmEF) | [BALANGANDÃ](https://open.spotify.com/album/6R1pXWsS7g0vNCJD8emxir) | 2:16 |
 | 38 | [PITANGA](https://open.spotify.com/track/3cZAUKh3k56aOy6YduHzej) | [Elana Dara](https://open.spotify.com/artist/4wh03gpwWgB5koOyZr8XxB) | [Pé de Pitanga](https://open.spotify.com/album/4LEmLizYq3J6hlcuhNXe40) | 2:32 |
 | 39 | [Quem Mete Dança É Os Cria \- Ao Vivo](https://open.spotify.com/track/4zagcdsWqd2vJa946WQUu9) | [Malafaia Na Voz](https://open.spotify.com/artist/09IcOLpj439PVDEo7MAVcC), [Igor Kannário](https://open.spotify.com/artist/5f7cQBZuBWNeBmglwIWj6a) | [Quem Mete Dança É Os Cria \(Ao Vivo\)](https://open.spotify.com/album/0IV98qTFKJwxeewHleOJI1) | 2:27 |
 | 40 | [ABIKU \(with MGK\)](https://open.spotify.com/track/7u1V1IGN4TBG246ivw9y2r) | [ODUMODUBLVCK](https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy), [mgk](https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX) | [INDUSTRY MACHINE \(RISE OF THE MACHINE\)](https://open.spotify.com/album/2Gu5ShqnvWhdlaGxVzrHa3) | 2:32 |
@@ -107,4 +107,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX34KNiFQJNVm.md) - [plain]
 | 97 | [Devaneios Do Passado](https://open.spotify.com/track/7CEq1ZDWhS3aYXELm9acJT) | [IGOR](https://open.spotify.com/artist/4zCVTLvRnKYmkVyCxfV2ny) | [Feito À Mão](https://open.spotify.com/album/68zBCgbqiPZWsJrXJeVtmx) | 3:28 |
 | 98 | [ESQUECE EU](https://open.spotify.com/track/6VPvDcK52GKmtih4GpBBAr) | [TITO](https://open.spotify.com/artist/3r5XeMI7LSWwMab40OX54J) | [ESQUECE EU](https://open.spotify.com/album/2WH69W8G2FkLmsyUtDRwxg) | 1:47 |
 
-Snapshot ID: `AAAAAD99omRro5q1crQKt72bLtMspMaZ`
+Snapshot ID: `AAAAAN4na70C9FyQvEfeEG/OaXjbwhqB`

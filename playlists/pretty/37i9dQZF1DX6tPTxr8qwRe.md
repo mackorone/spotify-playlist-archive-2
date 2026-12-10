@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6tPTxr8qwRe.md) - [plain]
 
 > sweet\. sharp\. unbothered \- Ella Boh on the cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 522,463 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 522,449 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6tPTxr8qwRe.md) - [plain]
 | 49 | [Bender](https://open.spotify.com/track/3lc0I6QEKB8BAp8342J8N6) | [UPSAHL](https://open.spotify.com/artist/1294QqYm1VuxxjRiL9M0h9) | [Bender](https://open.spotify.com/album/0s4rVGY7s4aqu4kNLKCAEJ) | 2:10 |
 | 50 | [GIRL IS A GUN](https://open.spotify.com/track/6WyV54hJy2cDTG0TUYzKcL) | [Wafia](https://open.spotify.com/artist/0FL2d6iFFNAV3yBUbXjZ1U) | [GIRL IS A GUN](https://open.spotify.com/album/7DccwurSFYdhiTIJQZgDDT) | 2:54 |
 
-Snapshot ID: `AAAAAHEH0JPJrjT48EYC3tFoW9fHAd12`
+Snapshot ID: `AAAAAAsqQrG6ddxi5MOaRIbaqDv+YjeB`

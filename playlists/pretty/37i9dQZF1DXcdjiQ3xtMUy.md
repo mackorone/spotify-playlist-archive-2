@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 
 > Τα καλύτερα της ελληνικής ποπ σκηνής αυτή τη στιγμή\. Εξώφυλλο: Akylas
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,569 likes - 50 songs - 2 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,563 likes - 50 songs - 2 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcdjiQ3xtMUy.md) - [plain]
 | 49 | [PARAÍSO](https://open.spotify.com/track/3P3FqfZ1bHWfO2cdFpNRXJ) | [Ellize](https://open.spotify.com/artist/16NpduEB1MO70qblBBj3GH), [ARCADE](https://open.spotify.com/artist/565UjtVObRIa1hdNFUJajr) | [PARAÍSO](https://open.spotify.com/album/7AXkEwed8dTCfCiyIRUv5C) | 3:02 |
 | 50 | [Ainte](https://open.spotify.com/track/0edeAiiIQUy1L8jDrJD0hK) | [Fy](https://open.spotify.com/artist/0WxSlQlue0fq99fXfGBmxA), [Ria Ellinidou](https://open.spotify.com/artist/5xs1rri2ZKfDpkKLqreHlc) | [Ainte](https://open.spotify.com/album/5sbfSHKgCv3y2mP4ouU396) | 2:42 |
 
-Snapshot ID: `AAAAADH/gY3ZDw4JI1Yg3NYF9Nq/vN1n`
+Snapshot ID: `AAAAAM4b8YGWClsMbMteRmxKW8+BOora`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX59TepszZ0eE.md) - [plain]
 
 > Proudly South African Christian and Gospel music\. Cover: "<a href=https://open.spotify.com/artist/5kiRFLzxYedX55EwwIDuj3?si=jG5MXQYQSyW7WpBXiv\_qew>Omega Khunou</a>"
 
-[Spotify](https://open.spotify.com/user/spotify) - 128,131 likes - 100 songs - 11 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 128,165 likes - 100 songs - 11 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX59TepszZ0eE.md) - [plain]
 | 99 | [Kuligugu Kimi \- Live](https://open.spotify.com/track/1HUE7OwElBeDZVtkm5MDXX) | [Joyous Celebration](https://open.spotify.com/artist/6jG7VTyXJjdrVP4jNjDX9W) | [Joyous Celebration, Vol\. 18: One Purpose \(Live at CityHill Church, Durban 2014\)](https://open.spotify.com/album/3mHxSlMvvFPNA3DSnuYrvr) | 8:34 |
 | 100 | [The Storm Is Over](https://open.spotify.com/track/0fX3ooA8HISS9PB63t7qcx) | [Hlengiwe Mhlaba](https://open.spotify.com/artist/2TO6SX9weMc5ZT6FdJdpJI) | [The Storm Is Over](https://open.spotify.com/album/207y4dt4cQDSvFa8fC4DNP) | 3:30 |
 
-Snapshot ID: `AAAAANLIsipz75tVQhc0vslUMf51Qn+z`
+Snapshot ID: `AAAAALgVVGKI+Mw5IKPOxzF/yStgnVlK`

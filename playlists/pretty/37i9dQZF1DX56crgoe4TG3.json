@@ -1,12 +1,12 @@
 {
   "description": "A mix of folk and bluegrass covers of pop, rock, hip-hop, folk, and indie songs. Cover: I'm With Her",
-  "num_followers": 287969,
+  "num_followers": 287991,
   "original_name": "Bluegrass Covers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHbbNbaqGlGSMyqWRRuWIZZ6JYYo",
+  "snapshot_id": "AAAAAFafMutYdXmuTudj0CYA3M7gbdUM",
   "tracks": [
     {
       "added_at": "2026-11-29 05:00:01",
@@ -27,18 +27,18 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Wildflowers",
-        "url": "https://open.spotify.com/album/0hJydfH36mKREO2dkuuLGs"
+        "name": "How To Save A Life",
+        "url": "https://open.spotify.com/album/4OAL0ZF8bxJ9wcIys3oEdU"
       },
       "artists": [
         {
-          "name": "Trampled by Turtles",
-          "url": "https://open.spotify.com/artist/3GjVVVcFmUgEJEAAsbGkf4"
+          "name": "Wyatt Flores",
+          "url": "https://open.spotify.com/artist/46lEQmDJLJeyltECJYJv1Y"
         }
       ],
-      "duration_ms": 168849,
-      "name": "Wildflowers",
-      "url": "https://open.spotify.com/track/1VJ4tttfxHq0Eu5x2nTCvx"
+      "duration_ms": 205194,
+      "name": "How To Save A Life",
+      "url": "https://open.spotify.com/track/60Zsmy6gLKf8Esy9GiW0Re"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -59,18 +59,18 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "How To Save A Life",
-        "url": "https://open.spotify.com/album/4OAL0ZF8bxJ9wcIys3oEdU"
+        "name": "Wildflowers",
+        "url": "https://open.spotify.com/album/0hJydfH36mKREO2dkuuLGs"
       },
       "artists": [
         {
-          "name": "Wyatt Flores",
-          "url": "https://open.spotify.com/artist/46lEQmDJLJeyltECJYJv1Y"
+          "name": "Trampled by Turtles",
+          "url": "https://open.spotify.com/artist/3GjVVVcFmUgEJEAAsbGkf4"
         }
       ],
-      "duration_ms": 205194,
-      "name": "How To Save A Life",
-      "url": "https://open.spotify.com/track/60Zsmy6gLKf8Esy9GiW0Re"
+      "duration_ms": 168849,
+      "name": "Wildflowers",
+      "url": "https://open.spotify.com/track/1VJ4tttfxHq0Eu5x2nTCvx"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -831,26 +831,6 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Yellow Ledbetter",
-        "url": "https://open.spotify.com/album/4J7RZl5567plKFg2s3tOzr"
-      },
-      "artists": [
-        {
-          "name": "Pickin' On Series",
-          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
-        },
-        {
-          "name": "Iron Horse",
-          "url": "https://open.spotify.com/artist/1v3CnxHAtLMfZW8v5dGj7t"
-        }
-      ],
-      "duration_ms": 245120,
-      "name": "Yellow Ledbetter",
-      "url": "https://open.spotify.com/track/3tgpZZeRegnNSbBPUEn0kH"
-    },
-    {
-      "added_at": "2026-11-29 05:00:01",
-      "album": {
         "name": "Old Cane Back Rocker",
         "url": "https://open.spotify.com/album/6iUD7V9RCB0End8bgyk4ik"
       },
@@ -867,6 +847,26 @@
       "duration_ms": 267690,
       "name": "It's a Great Day to Be Alive",
       "url": "https://open.spotify.com/track/64lQoUgmhvS8KqstWlg4J9"
+    },
+    {
+      "added_at": "2026-11-29 05:00:01",
+      "album": {
+        "name": "Yellow Ledbetter",
+        "url": "https://open.spotify.com/album/4J7RZl5567plKFg2s3tOzr"
+      },
+      "artists": [
+        {
+          "name": "Pickin' On Series",
+          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
+        },
+        {
+          "name": "Iron Horse",
+          "url": "https://open.spotify.com/artist/1v3CnxHAtLMfZW8v5dGj7t"
+        }
+      ],
+      "duration_ms": 245120,
+      "name": "Yellow Ledbetter",
+      "url": "https://open.spotify.com/track/3tgpZZeRegnNSbBPUEn0kH"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Wagon Wheel",
-        "url": "https://open.spotify.com/album/7cPsrl4X5vxDsoL3gdZK2l"
-      },
-      "artists": [
-        {
-          "name": "Rhonda Vincent",
-          "url": "https://open.spotify.com/artist/6tLMZjo5mp3G1FmrARUaVT"
-        }
-      ],
-      "duration_ms": 433563,
-      "name": "Wagon Wheel",
-      "url": "https://open.spotify.com/track/2c3UKDNpkzj1qmSRWMDpcC"
-    },
-    {
-      "added_at": "2026-11-29 05:00:01",
-      "album": {
         "name": "The New Modern Hymns",
         "url": "https://open.spotify.com/album/1ISROKpFtAn78QEb5WTJvC"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 226901,
       "name": "American Tune",
       "url": "https://open.spotify.com/track/6y7lQfGN3tfNyZT0Yi8V2m"
+    },
+    {
+      "added_at": "2026-11-29 05:00:01",
+      "album": {
+        "name": "Wagon Wheel",
+        "url": "https://open.spotify.com/album/7cPsrl4X5vxDsoL3gdZK2l"
+      },
+      "artists": [
+        {
+          "name": "Rhonda Vincent",
+          "url": "https://open.spotify.com/artist/6tLMZjo5mp3G1FmrARUaVT"
+        }
+      ],
+      "duration_ms": 433563,
+      "name": "Wagon Wheel",
+      "url": "https://open.spotify.com/track/2c3UKDNpkzj1qmSRWMDpcC"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -1183,6 +1183,22 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
+        "name": "The DeLorean Sisters",
+        "url": "https://open.spotify.com/album/58d4qk0mMIiWLlIxFAZK0E"
+      },
+      "artists": [
+        {
+          "name": "The DeLorean Sisters",
+          "url": "https://open.spotify.com/artist/5ZvTKfngMbuI3sFLv9mdfE"
+        }
+      ],
+      "duration_ms": 209895,
+      "name": "Take on Me",
+      "url": "https://open.spotify.com/track/2w0YouPU8m4o847GCgweTK"
+    },
+    {
+      "added_at": "2026-11-29 05:00:01",
+      "album": {
         "name": "Those Were the Days",
         "url": "https://open.spotify.com/album/4afclf1PXcwWZYU1B1wie1"
       },
@@ -1203,22 +1219,6 @@
       "duration_ms": 214453,
       "name": "Both Sides Now",
       "url": "https://open.spotify.com/track/1cjDZNaMWIv7Q1eRqF9Rca"
-    },
-    {
-      "added_at": "2026-11-29 05:00:01",
-      "album": {
-        "name": "The DeLorean Sisters",
-        "url": "https://open.spotify.com/album/58d4qk0mMIiWLlIxFAZK0E"
-      },
-      "artists": [
-        {
-          "name": "The DeLorean Sisters",
-          "url": "https://open.spotify.com/artist/5ZvTKfngMbuI3sFLv9mdfE"
-        }
-      ],
-      "duration_ms": 209895,
-      "name": "Take on Me",
-      "url": "https://open.spotify.com/track/2w0YouPU8m4o847GCgweTK"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -1327,18 +1327,18 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Heart-Shaped Box",
-        "url": "https://open.spotify.com/album/1oCcDnADb3h6NEvVPa2Cps"
+        "name": "Everywhere",
+        "url": "https://open.spotify.com/album/2EF09Y1t1UWXgnH0XFF0QN"
       },
       "artists": [
         {
-          "name": "Holler Choir",
-          "url": "https://open.spotify.com/artist/2OI5njTRiCAdhWF0UDUkAw"
+          "name": "Craig Duncan",
+          "url": "https://open.spotify.com/artist/0zYyfhX87rISSc9dyJQK5t"
         }
       ],
-      "duration_ms": 265066,
-      "name": "Heart-Shaped Box",
-      "url": "https://open.spotify.com/track/5IUxHfkYd9hl4NDE8ayShP"
+      "duration_ms": 223005,
+      "name": "Everywhere",
+      "url": "https://open.spotify.com/track/3Ai4dzcqxJi7tZInKN5SbR"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -1359,18 +1359,18 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Everywhere",
-        "url": "https://open.spotify.com/album/2EF09Y1t1UWXgnH0XFF0QN"
+        "name": "Heart-Shaped Box",
+        "url": "https://open.spotify.com/album/1oCcDnADb3h6NEvVPa2Cps"
       },
       "artists": [
         {
-          "name": "Craig Duncan",
-          "url": "https://open.spotify.com/artist/0zYyfhX87rISSc9dyJQK5t"
+          "name": "Holler Choir",
+          "url": "https://open.spotify.com/artist/2OI5njTRiCAdhWF0UDUkAw"
         }
       ],
-      "duration_ms": 223005,
-      "name": "Everywhere",
-      "url": "https://open.spotify.com/track/3Ai4dzcqxJi7tZInKN5SbR"
+      "duration_ms": 265066,
+      "name": "Heart-Shaped Box",
+      "url": "https://open.spotify.com/track/5IUxHfkYd9hl4NDE8ayShP"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -1651,26 +1651,6 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Break on Through (To the Other Side)",
-        "url": "https://open.spotify.com/album/6hRj4yRNbXucoVjuSQwSFT"
-      },
-      "artists": [
-        {
-          "name": "Pickin' On Series",
-          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
-        },
-        {
-          "name": "Iron Horse",
-          "url": "https://open.spotify.com/artist/1v3CnxHAtLMfZW8v5dGj7t"
-        }
-      ],
-      "duration_ms": 215600,
-      "name": "Break on Through (To the Other Side)",
-      "url": "https://open.spotify.com/track/0hjjRLRLsepUhGLQaLDvGb"
-    },
-    {
-      "added_at": "2026-11-29 05:00:01",
-      "album": {
         "name": "good 4 u / Dooley's Farm (Spotify Singles)",
         "url": "https://open.spotify.com/album/65mrgLaC6S4drN9PoJRxKm"
       },
@@ -1691,18 +1671,22 @@
     {
       "added_at": "2026-11-29 05:00:01",
       "album": {
-        "name": "Million Reasons",
-        "url": "https://open.spotify.com/album/4uMz0fz6MwUrOksLvyKv9w"
+        "name": "Break on Through (To the Other Side)",
+        "url": "https://open.spotify.com/album/6hRj4yRNbXucoVjuSQwSFT"
       },
       "artists": [
         {
-          "name": "Shelby Means",
-          "url": "https://open.spotify.com/artist/6cdqu1uhLRPM1084uaVOoj"
+          "name": "Pickin' On Series",
+          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
+        },
+        {
+          "name": "Iron Horse",
+          "url": "https://open.spotify.com/artist/1v3CnxHAtLMfZW8v5dGj7t"
         }
       ],
-      "duration_ms": 222666,
-      "name": "Million Reasons",
-      "url": "https://open.spotify.com/track/5mxqBbBFgBVaYjnke4IGNw"
+      "duration_ms": 215600,
+      "name": "Break on Through (To the Other Side)",
+      "url": "https://open.spotify.com/track/0hjjRLRLsepUhGLQaLDvGb"
     },
     {
       "added_at": "2026-11-29 05:00:01",
@@ -1719,6 +1703,22 @@
       "duration_ms": 281500,
       "name": "Born to Run",
       "url": "https://open.spotify.com/track/3ZMEwdh8QGsUSOmXGsLcAu"
+    },
+    {
+      "added_at": "2026-11-29 05:00:01",
+      "album": {
+        "name": "Million Reasons",
+        "url": "https://open.spotify.com/album/4uMz0fz6MwUrOksLvyKv9w"
+      },
+      "artists": [
+        {
+          "name": "Shelby Means",
+          "url": "https://open.spotify.com/artist/6cdqu1uhLRPM1084uaVOoj"
+        }
+      ],
+      "duration_ms": 222666,
+      "name": "Million Reasons",
+      "url": "https://open.spotify.com/track/5mxqBbBFgBVaYjnke4IGNw"
     },
     {
       "added_at": "2026-11-29 05:00:01",

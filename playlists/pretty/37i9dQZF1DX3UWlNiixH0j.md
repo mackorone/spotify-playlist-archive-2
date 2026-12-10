@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 
 > 日本のインディー・サウンドを特集。The freshest indie sounds from Japan\. cover: Yogee New Waves
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,428 likes - 105 songs - 6 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,449 likes - 105 songs - 6 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,4 +114,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3UWlNiixH0j.md) - [plain]
 | 104 | [素敵なから騒ぎ](https://open.spotify.com/track/7DKITMrr8ektg7UEx4Xid2) | [GOODWARP](https://open.spotify.com/artist/1DS4YE9GZ1PmhkiOqZJJJ6) | [素敵なから騒ぎ](https://open.spotify.com/album/5mzvLuecHMoZZVq1fIhtNZ) | 3:50 |
 | 105 | [Fake Me Out](https://open.spotify.com/track/0wlkIbRQtJCDgrlya2ZIRT) | [the deep sleep](https://open.spotify.com/artist/2OJUzvcvd627ADRj7wDbEO), [月海まお](https://open.spotify.com/artist/11pHhXoQNzAgIIykXpV86H) | [the infinite farewell](https://open.spotify.com/album/3xEiFFpas0AxyjnV9NCd3U) | 4:02 |
 
-Snapshot ID: `AAAAAF/SV2YwnknsMjMaB6hDgI48BFyr`
+Snapshot ID: `AAAAAJtCTZVcRpivcirVKpEi+A3Etj8L`

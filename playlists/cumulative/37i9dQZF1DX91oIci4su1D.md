@@ -2,7 +2,7 @@
 
 ### [trance mission](https://open.spotify.com/playlist/37i9dQZF1DX91oIci4su1D)
 
-> 🫧 when everything lifts to a higher state 🫧 DJ HEARTSTRING in cover
+> 🫧 when everything lifts to a higher state 🫧 Armin Van Buuren in cover
 
 1,410 songs - 3 day 11 hr 58 min
 
@@ -35,7 +35,7 @@
 | [After All These Years](https://open.spotify.com/track/78xuHTyqhxLww1A8UBw87K) | [Doppenberg](https://open.spotify.com/artist/4wQuZIXFDqWeO8VYJmbajF) | [After All These Years](https://open.spotify.com/album/7p15zKW393QIKqc8R4CWmS) | 2:57 | 2024-01-05 | 2025-05-17 |
 | [After Midnight](https://open.spotify.com/track/6XHNGA0lOQHwmypuK0eXI9) | [BetweenUs](https://open.spotify.com/artist/2kHgZ7ViQ4qpvADuz1TrlK) | [After Midnight](https://open.spotify.com/album/1wFPl9qRRIOsw7ZIADSknE) | 3:40 | 2023-02-24 | 2023-05-20 |
 | [After The Sting](https://open.spotify.com/track/53KVK5J9ty1cqnybyTKI5h) | [BiXX](https://open.spotify.com/artist/4RiwBL7Ca5pV4qR7gRmEOh) | [After The Sting](https://open.spotify.com/album/418TfjAiWtSU6oxKebeI58) | 3:36 | 2022-06-03 | 2023-04-25 |
-| [Afterglow](https://open.spotify.com/track/7qEYzLG4gvSMYY2IKMvePE) | [CH4YN](https://open.spotify.com/artist/3G42n5HyIQhYUmKX67yOaU) | [Afterglow](https://open.spotify.com/album/3vclZcfLG1jm2B4EsDzXNq) | 2:37 | 2026-09-04 |  |
+| [Afterglow](https://open.spotify.com/track/7qEYzLG4gvSMYY2IKMvePE) | [CH4YN](https://open.spotify.com/artist/3G42n5HyIQhYUmKX67yOaU) | [Afterglow](https://open.spotify.com/album/3vclZcfLG1jm2B4EsDzXNq) | 2:37 | 2026-09-04 | 2026-12-10 |
 | [Afterlife](https://open.spotify.com/track/1quV8M8hQ2PEUw3JhO9hKu) | [Ahmed Helmy](https://open.spotify.com/artist/00k5zSa7jWCoEZ0e6tly9m) | [Afterlife](https://open.spotify.com/album/4Ce3MvugKQgiwradW4O5gb) | 2:50 | 2022-06-10 | 2023-06-10 |
 | [Age of Infinity](https://open.spotify.com/track/66qLxvxlzcgQmxSVr32GhG) | [Alex M.O.R.P.H.](https://open.spotify.com/artist/478tAnskSff0wa0XxnpwmW), [Diago](https://open.spotify.com/artist/6VVgFDLnj2ZW04op59d4iC) | [Age of Infinity](https://open.spotify.com/album/2ewaPVNitzKIvkDu5nuyks) | 3:14 | 2022-04-15 | 2022-11-19 |
 | [Air](https://open.spotify.com/track/1w3HIfFh2l7UevaP5uCyIp) | [AA Meeting](https://open.spotify.com/artist/4L8D2cyMeNKWaps3wPBFfD) | [Air](https://open.spotify.com/album/27A0zXIRpLvj0AHfwPIUez) | 4:16 | 2023-04-07 | 2024-02-11 |
@@ -994,7 +994,7 @@
 | [Rest Of Our Lives](https://open.spotify.com/track/1890XyLaHj9kjYEyOstCVp) | [Ben Gold](https://open.spotify.com/artist/4DXcK8M3bJkCFfhHIkudyL) | [Rest Of Our Lives](https://open.spotify.com/album/4azAB79vLbLEJASKKNmP9d) | 4:00 | 2022-05-13 | 2022-11-12 |
 | [Rest Of Our Lives \- Paul Webster Remix](https://open.spotify.com/track/2T1AR6xRYEaHbcTdJBJT4s) | [Ben Gold](https://open.spotify.com/artist/4DXcK8M3bJkCFfhHIkudyL), [Paul Webster](https://open.spotify.com/artist/2xxQ1Dy2fyyhVqJodKB4OC) | [Rest Of Our Lives \(Paul Webster Remix\)](https://open.spotify.com/album/7uLQw2cvkglgIe1PkAUtLs) | 3:25 | 2023-07-21 | 2023-08-19 |
 | [ResuRection](https://open.spotify.com/track/3avXtcd0oJNUVB7prZEDYn) | [Argy](https://open.spotify.com/artist/1NaQOKgddaJipUtmptb7GI), [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Planet Perfecto Knights](https://open.spotify.com/artist/24To1vtxXzfI8ok2WUeRMs) | [ResuRection](https://open.spotify.com/album/1huuNXEaRU60RRZ2T4x5LI) | 2:59 | 2026-07-03 | 2026-08-21 |
-| [ResuRection \(Call Me\)](https://open.spotify.com/track/7w5eVOIt7g0DhUWvoqvhq9) | [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Planet Perfecto Knights](https://open.spotify.com/artist/24To1vtxXzfI8ok2WUeRMs), [BE](https://open.spotify.com/artist/7ltj38mwTL9S8K0mYyXvWV) | [ResuRection \(Call Me\)](https://open.spotify.com/album/6MfwXxqZWKDS1B0nVMYrW6) | 2:44 | 2025-06-27 | 2026-10-18 |
+| [ResuRection \(Call Me\)](https://open.spotify.com/track/7w5eVOIt7g0DhUWvoqvhq9) | [Paul Oakenfold](https://open.spotify.com/artist/5MO2kbaGGA2a8kL4c9qqHq), [Planet Perfecto Knights](https://open.spotify.com/artist/24To1vtxXzfI8ok2WUeRMs), [BE](https://open.spotify.com/artist/7ltj38mwTL9S8K0mYyXvWV) | [ResuRection \(Call Me\)](https://open.spotify.com/album/6MfwXxqZWKDS1B0nVMYrW6) | 2:44 | 2025-06-27 |  |
 | [Retrospection](https://open.spotify.com/track/63Gj7lvC3Lb2mWaMKsTCQz) | [Cosmic Gate](https://open.spotify.com/artist/6ySxYu68zTsO5ghsThpGtS), [Greenhaven DJs](https://open.spotify.com/artist/6ny5YjOSAb1ESDtkQTQ1bo) | [Retrospection](https://open.spotify.com/album/5WivG5aBh4fXUB2ii0Wmfe) | 4:06 | 2022-02-18 | 2022-05-14 |
 | [Return from the Sand Sea](https://open.spotify.com/track/5zVvXq9yXpRFPv1yPvUItO) | [Markus Schulz](https://open.spotify.com/artist/6OO0PboZcIWUWL7j2IyeoL) | [Return from the Sand Sea](https://open.spotify.com/album/2jEuVcehJ4amdBoLa41iWf) | 3:33 | 2021-12-17 | 2023-02-25 |
 | [Reuneyeted](https://open.spotify.com/track/6lw5i7g73wTnmJjcGY2PEA) | [Rank 1](https://open.spotify.com/artist/1eQe86RbDKRIiGZk08r9YJ) | [Reuneyeted](https://open.spotify.com/album/05aRqpyyvq7Vdpht7HnXj4) | 4:05 | 2026-11-12 |  |

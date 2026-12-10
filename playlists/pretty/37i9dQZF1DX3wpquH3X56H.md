@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3wpquH3X56H.md) - [plain]
 
 > Handpicked selections from this year's Ambient  releases\. Cover: Brian Eno & Beatie Wolfe
 
-[Spotify](https://open.spotify.com/user/spotify) - 29,539 likes - 100 songs - 7 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 29,605 likes - 100 songs - 7 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3wpquH3X56H.md) - [plain]
 | 99 | [A Thousand Steps](https://open.spotify.com/track/4SaoHXzh3ldq9mukyXIqW9) | [Elori Saxl](https://open.spotify.com/artist/6ToGjPfiUS10Zds9xirvm0), [Henry Solomon](https://open.spotify.com/artist/65dR9mWSEKojt3aFbevjrR) | [Seeing Is Forgetting](https://open.spotify.com/album/3HKaS5uR80yGC1SW34d4ll) | 4:06 |
 | 100 | [Plateau](https://open.spotify.com/track/21P1mJF6iY4cr6CjvukA6Y) | [Dionisaf](https://open.spotify.com/artist/3zFUEHHP9XQur1SYA65VJW) | [The Stories of Paper Planets](https://open.spotify.com/album/2im6kKqQp1yT8vaa5ZoHjm) | 3:48 |
 
-Snapshot ID: `AAAAAAHewtXN54IqpaGcFnSAQmItPMKs`
+Snapshot ID: `AAAAAJz98mMjUsfDUCP/1P4p80OBmG9E`

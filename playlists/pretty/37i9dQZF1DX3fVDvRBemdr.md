@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 
 > De nieuwste Hollands & Volkspop\. Cover: Rene Froger & Tino Martin
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,587 likes - 100 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,609 likes - 100 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 99 | [Heterdaad](https://open.spotify.com/track/7jSHfljwInBann2ewoJzjm) | [Gino Graus](https://open.spotify.com/artist/4gdJesT5lTB7pRinLDB4iT) | [Heterdaad](https://open.spotify.com/album/4cssac4d77eeLoKkTFo8Ep) | 2:28 |
 | 100 | [De sleutel van mijn hart](https://open.spotify.com/track/04mQTtmpCHsj2obMNH2Znp) | [Jaman](https://open.spotify.com/artist/6VIHmm4hJ3OG1yy9fGbECD), [Elz Bakker](https://open.spotify.com/artist/2cGsxIdaInZnSeazYsVi0s) | [De sleutel van mijn hart](https://open.spotify.com/album/5k0DtLDxlKBOmTuI70eepR) | 3:13 |
 
-Snapshot ID: `AAAAAEqICVTdBOW2cHErDSe+v7fIX/sF`
+Snapshot ID: `AAAAAIXQv4LCYUyK9YVk8VkFyAKg6RL6`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX5C5DqVMcOk.md) - [plain]
 
 > Non\-stop ‘80s continue to rule the Vice City airwaves\. More is more for DJ Al \(“Weird Al” Jankovic\) as he spins all the tracks Madame Brigitte \(Brigitte Nielsen\) demands from VC’s decade of decadence.
 
-[Spotify](https://open.spotify.com/user/spotify) - 46,229 likes - 71 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,273 likes - 71 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,4 +80,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX5C5DqVMcOk.md) - [plain]
 | 70 | [Heartbeat \- Single Version](https://open.spotify.com/track/4N8ceA4xD1j0W9hhQibxW7) | [Red 7](https://open.spotify.com/artist/3AdfDm6jV9mpKs9ZwmSqxu) | [Manhunter: Music From The Motion Picture Soundtrack](https://open.spotify.com/album/7seGAN8pWcwJ1tpuU41IZR) | 3:52 |
 | 71 | [Love Song](https://open.spotify.com/track/7mLatcwUn8BLmVrgfFnzqC) | [Simple Minds](https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj) | [Sons And Fascination/Sister Feelings Call](https://open.spotify.com/album/03EYECAWPAsVJmv5rfT4Dq) | 5:04 |
 
-Snapshot ID: `AAAAAK4Mggsxbt+hg35Bmbbw5dFIQwnp`
+Snapshot ID: `AAAAAGpS2NlXtBpwqEMshzv26GclXLO6`

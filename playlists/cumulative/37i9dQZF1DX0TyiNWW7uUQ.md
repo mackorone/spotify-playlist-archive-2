@@ -4,7 +4,7 @@
 
 > Finest collection of Tamil Music from the past 10 years<br/>Cover : Jailer 2
 
-231 songs - 15 hr 3 min
+232 songs - 15 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -181,6 +181,7 @@
 | [Sandhanam Theme \- Background Score](https://open.spotify.com/track/525NKU3UFgZQtCXWBWE0al) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O) | [Vikram \(Original Background Score\)](https://open.spotify.com/album/6S5qpNyT3ZAg7m0e2XSOqx) | 1:46 | 2022-07-13 | 2022-08-23 |
 | [Sawadeeka \(From "Vidaamuyarchi"\)](https://open.spotify.com/track/0Vh3jGxKhm9KxzQgnfnIV6) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Anthony Daasan](https://open.spotify.com/artist/1lDx24tVvy8JVKOVjnlJfv), [Arivu](https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71) | [Sawadeeka \(From "Vidaamuyarchi"\)](https://open.spotify.com/album/3J9YX3ayznkSAV2XecdDzT) | 3:24 | 2025-01-17 | 2026-09-22 |
 | [Senjitaley](https://open.spotify.com/track/2RB3zzgxWc2RRBaJOkSEka) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Vignesh Shivan](https://open.spotify.com/artist/1yzwPGlvrRLlhYkCRYde5z) | [Remo \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/58colQLIZDAInrHq3eT2PF) | 4:11 | 2022-01-04 | 2026-04-07 |
+| [Senjudare \(From "O.M: Operation Mole"\)](https://open.spotify.com/track/127XG6cMwxSHxRidsNV8i6) | [Sai Abhyankkar](https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc), [Harini](https://open.spotify.com/artist/41BeeC5hYqvtGkM79RYvN4), [Adesh Krishna](https://open.spotify.com/artist/30LwulQlfH8xE5Bf9P7QaK) | [O.M: Operation Mole \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7l3EzPIUl4oaDr77IGQp7T) | 3:01 | 2026-12-09 |  |
 | [Senthoora](https://open.spotify.com/track/6LtQGnMSsQ859t930Anbyk) | [D\. Imman](https://open.spotify.com/artist/1QcBqYUeQ4Ux3itkdDaFi0), [Luksimi Sivaneswaralingam](https://open.spotify.com/artist/1yu8UL7E8i1XSFjHLjbYUb) | [Bogan \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7HELb8dimYZvajrbPJGPXV) | 4:24 | 2023-10-06 |  |
 | [Seramal Ponal](https://open.spotify.com/track/0FTPiuMAGuvXVjeXh7g8ot) | [Vivek \- Mervin](https://open.spotify.com/artist/4hBCDHUWTljP6BDl5AekgW), [Mervin Solomon](https://open.spotify.com/artist/5UMXQPeU8ojXiH8f7IfpXv), [Sameera Bharadwaj](https://open.spotify.com/artist/10CItw8tdXThklMWPI55vu) | [Gulaebaghavali \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/6hIef0WDHP7AuYPVnOslXG) | 5:11 | 2023-10-06 | 2024-09-20 |
 | [Singari](https://open.spotify.com/track/0pxE2MKJnBMR9c0giy7v5J) | [Sai Abhyankkar](https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc), [Pradeep Ranganathan](https://open.spotify.com/artist/5Kx2ruxFSUGdqCG7kJtet1), [Sai Smriti](https://open.spotify.com/artist/139FRgoVcJ82jogPttiWcc), [Semv.iii](https://open.spotify.com/artist/2O4fDX3s0c3JQsnxabRK8o) | [Dude \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7uxUvkZRoulYMf0xZXQoVL) | 3:28 | 2026-01-06 |  |

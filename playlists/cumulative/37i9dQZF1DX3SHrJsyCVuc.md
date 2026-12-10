@@ -2,9 +2,9 @@
 
 ### [Wire](https://open.spotify.com/playlist/37i9dQZF1DX3SHrJsyCVuc)
 
-> A new world of alternative noise\. Cover: Snõõper
+> A new world of alternative noise\. Cover: Marcus Index
 
-323 songs - 17 hr 53 min
+326 songs - 18 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Art School Dropout \(Jaz Origin Story\)](https://open.spotify.com/track/4La2Cbui1hXrPp5wjIspk9) | [RATSALAD.](https://open.spotify.com/artist/3zTboMc9nTwFmqSWI2bkPz) | [Pest From The West](https://open.spotify.com/album/0r5dfBD8oJyPaemJw5sTse) | 2:03 | 2026-05-21 | 2026-09-11 |
 | [ASSIGNMENT](https://open.spotify.com/track/039v69B31n5qbJ0mkCCqZM) | [Power Snatch](https://open.spotify.com/artist/3NEo0bJDvJ9xpRWwBRvLZ6) | [ASSIGNMENT](https://open.spotify.com/album/0HpGVaTMQvOwJk9mjPaQ4c) | 2:23 | 2026-02-05 | 2026-06-26 |
 | [Automate Me](https://open.spotify.com/track/42VOxxXnw23ir7nNRDPL8J) | [Speed Week](https://open.spotify.com/artist/1YqOI80mYoot4jWj39VlMn) | [Automate Me](https://open.spotify.com/album/0TCRkaqYIeodw6bJ7B8OqR) | 3:43 | 2025-10-23 | 2026-02-06 |
+| [Bad Apple](https://open.spotify.com/track/1DzrnUJSdmxi3SlEpcGHQb) | [Sailor Honeymoon](https://open.spotify.com/artist/6qzA8cgwfUtv4M5BHgCK7C) | [The Worst of Sailor Honeymoon](https://open.spotify.com/album/3MOLPIN1MCtv9sjhdRs2JT) | 2:37 | 2026-12-10 |  |
 | [Baddies](https://open.spotify.com/track/3UoZLsDz4FjfciCCJQtjhq) | [Hektor](https://open.spotify.com/artist/6TkIRova0MUAByYUBmbVnd), [Teether](https://open.spotify.com/artist/4rWywJgjoeVMO8LY87xYZo) | [Baddies](https://open.spotify.com/album/41qVMpAF8VKqxemEtDkSnV) | 2:43 | 2026-02-12 | 2026-04-17 |
 | [Bag Of Sand](https://open.spotify.com/track/6xPIof8affSfAo4ADpcEFC) | [Day Dreamers](https://open.spotify.com/artist/1jGia2OegGP0F1ZlEbgcwZ) | [Bag Of Sand](https://open.spotify.com/album/24G3gqxBJkrcv4fRbC1HXQ) | 3:09 | 2026-03-19 | 2026-05-30 |
 | [Bang Bang Bang](https://open.spotify.com/track/6fhNTP2BZzR3wri0qh1iKx) | [Lambrini Girls](https://open.spotify.com/artist/6VR4TJ20WGiho2xZWMuuWb) | [Bang Bang Bang](https://open.spotify.com/album/2OQAMmezHYf03fpDoJngrN) | 2:22 | 2026-09-17 |  |
@@ -110,7 +111,7 @@
 | [Gatekeep](https://open.spotify.com/track/78WLXqaqyu9PeUbMjvF5iQ) | [Big Modern](https://open.spotify.com/artist/6YqLPGpAOXTBVndsTaQXxp) | [Big Modern](https://open.spotify.com/album/07Grit2srI4QYHsXbE0zIX) | 1:06 | 2025-11-20 | 2026-04-17 |
 | [Get Down](https://open.spotify.com/track/1qpquDXIG03HvhHrnBiY1G) | [WARGASM \(UK\)](https://open.spotify.com/artist/1NRudBLaT84LXxfsYdFMhB) | [Get Down](https://open.spotify.com/album/7Jjy5cMMezoI3o6vEKzrTe) | 3:27 | 2026-07-30 |  |
 | [Get Up and Dance](https://open.spotify.com/track/4hGBY8lwQbg6UojWNmeJC1) | [Man/Woman/Chainsaw](https://open.spotify.com/artist/0KheksMhWogVV4frHAihPJ) | [Get Up and Dance](https://open.spotify.com/album/35pudrLjhzoqj08pHMjyZn) | 4:21 | 2026-06-25 | 2026-11-06 |
-| [Gettin’ Down](https://open.spotify.com/track/04BBZ3w0c3DnmX5pnFppOe) | [C.O.F.F.I.N](https://open.spotify.com/artist/0YSaA3PB82JjyHSPq30lO3) | [Gettin' Down](https://open.spotify.com/album/0d8RE5aCnd5BzxkbMYnXc1) | 2:26 | 2026-09-17 |  |
+| [Gettin’ Down](https://open.spotify.com/track/04BBZ3w0c3DnmX5pnFppOe) | [C.O.F.F.I.N](https://open.spotify.com/artist/0YSaA3PB82JjyHSPq30lO3) | [Gettin' Down](https://open.spotify.com/album/0d8RE5aCnd5BzxkbMYnXc1) | 2:26 | 2026-09-17 | 2026-12-10 |
 | [Giraffe](https://open.spotify.com/track/7DQ3JbZ8JmjjxoGmOYkjoR) | [Gilla Band](https://open.spotify.com/artist/7IdPmzvB3PugXieZE9vS4S) | [Giraffe](https://open.spotify.com/album/3uFbktga31i0ft3ZwRhrNp) | 4:28 | 2026-05-29 | 2026-08-21 |
 | [Glassman](https://open.spotify.com/track/1mogapB4xvnlFlZUB3FKII) | [Model/Actriz](https://open.spotify.com/artist/7gdb1IQFHFQqCc5KoLTYNC) | [Swan Songs](https://open.spotify.com/album/2GtYQMZi2e2BLHn8gAYBrc) | 4:28 | 2026-03-26 | 2026-09-04 |
 | [gloss](https://open.spotify.com/track/4954IoAJu2QJAYZBDWTn6F) | [horse](https://open.spotify.com/artist/6V9Tfh0YmcoTEBKd35s9ql) | [gloss](https://open.spotify.com/album/5cB6ytAOOS0PSbkWewmteI) | 2:58 | 2026-06-04 | 2026-09-11 |
@@ -141,7 +142,7 @@
 | [i wanted to be a singer](https://open.spotify.com/track/39yGQhkMG9tQ4kd6wueLQK) | [PISS](https://open.spotify.com/artist/1nGBerMI4y0SI6fZk97uYf) | [you made me / skin on linen](https://open.spotify.com/album/4L3aQdOW11hKFGRbpkw3wN) | 2:40 | 2026-10-29 |  |
 | [i'm still here \(feat\. sweet93\)](https://open.spotify.com/track/4syMA65QPHgPFbAhKF1cy1) | [Sweet Boy](https://open.spotify.com/artist/5KAGcWjCXvGM8lA3TY205r), [sweet93](https://open.spotify.com/artist/1bZAIpozrb4BckaTTRm52y) | [the machinist](https://open.spotify.com/album/57jLijUQHlKtIy06BfuyIa) | 4:02 | 2025-10-23 | 2026-01-15 |
 | [I.D.C.](https://open.spotify.com/track/2nnyvuEKMFWm006YaI5fb1) | [Chalk](https://open.spotify.com/artist/3qa9pv6B0dmiBVETLQOCpi) | [I.D.C.](https://open.spotify.com/album/2JcaLMni0sJcuU2rEGOd9w) | 3:31 | 2026-01-15 | 2026-04-10 |
-| [Ice Pick, Kalamazoo](https://open.spotify.com/track/2Bw4s3uVcJ14vMI60P02Oh) | [Liars](https://open.spotify.com/artist/2z78AlkdwE2Ghj9EB50M6z) | [Ice Pick, Kalamazoo](https://open.spotify.com/album/49ajkuQZSEJgWZjKmpmZ5O) | 2:59 | 2026-09-10 |  |
+| [Ice Pick, Kalamazoo](https://open.spotify.com/track/2Bw4s3uVcJ14vMI60P02Oh) | [Liars](https://open.spotify.com/artist/2z78AlkdwE2Ghj9EB50M6z) | [Ice Pick, Kalamazoo](https://open.spotify.com/album/49ajkuQZSEJgWZjKmpmZ5O) | 2:59 | 2026-09-10 | 2026-12-10 |
 | [illusion hue](https://open.spotify.com/track/0lXIYskzvxLbsYYSvGz5FO) | [They Are Gutting a Body of Water](https://open.spotify.com/artist/2VhTBaV2Io9AJe661MUTEj), [Toner](https://open.spotify.com/artist/3F5d8k90zTpcnmzYnqXMRw) | [illusion hue](https://open.spotify.com/album/0oQfTgsVvu0pc10lQzctv8) | 1:37 | 2026-10-08 |  |
 | [Infected](https://open.spotify.com/track/0GtZ6QVU4xuQXXGlE6ZA3s) | [Ex\-Citizen!](https://open.spotify.com/artist/5Z0VGSaEJNTWoSzpMPSygg) | [Infected](https://open.spotify.com/album/76Z3GpMpeCwXAiIF1RRhCd) | 4:17 | 2026-04-23 | 2026-10-02 |
 | [Interest](https://open.spotify.com/track/7u7hJirSg0XpAB5T6JEEDX) | [Bad Bangs](https://open.spotify.com/artist/4whVE2IHUREg7qw5sYBhHZ) | [Interest](https://open.spotify.com/album/6XUvZWzH9hruaGk6w6wO0w) | 2:55 | 2026-10-08 |  |
@@ -156,6 +157,7 @@
 | [Jets](https://open.spotify.com/track/7KHCTOQdd3fbhE4A4nLMMg) | [Billions](https://open.spotify.com/artist/0d4Vp1bZp6pienWr5UZk4o) | [Jets](https://open.spotify.com/album/4XT8suRAQcriBXpFu1Sepd) | 3:13 | 2026-02-19 | 2026-06-19 |
 | [Joy](https://open.spotify.com/track/69VnWaqockdVbacMEIfvQN) | [Dry Cleaning](https://open.spotify.com/artist/7DlD7rLG9MKuvXtTeACzkO) | [Joy](https://open.spotify.com/album/5HZ2pmg3km9QzTEfF5gI0Q) | 2:53 | 2026-01-15 | 2026-03-13 |
 | [Just a Memory](https://open.spotify.com/track/10ElMw2aUfjQgq0l9ATVXR) | [Buzz Kull](https://open.spotify.com/artist/5RtyPqV9c3KizJ8pqJEcZl) | [Just a Memory](https://open.spotify.com/album/7ChJguOeuMu7fwDhFooODN) | 3:31 | 2025-12-18 | 2026-06-05 |
+| [KARMAHOLE](https://open.spotify.com/track/6yHMArT8ZAkD0NmiSHSCj7) | [Marcus Index](https://open.spotify.com/artist/3isIciQi3mdBpxt9GUiLJo) | [KARMAHOLE](https://open.spotify.com/album/44PcdEw6kzcTHNlkhblXoi) | 3:31 | 2026-12-10 |  |
 | [Keychain](https://open.spotify.com/track/2VOhFvluZlMT2wHIuJWkR1) | [Hot Glue](https://open.spotify.com/artist/6Xz3noOPv6Cpb2ULyIHOiG) | [Again, Again](https://open.spotify.com/album/3sAXgTIcyf8B18AsLj2Mru) | 3:01 | 2026-04-16 | 2026-06-05 |
 | [KhudaHafiz](https://open.spotify.com/track/0haFJadkCGGwSlzqUcEa3s) | [Aurat](https://open.spotify.com/artist/4ZiXmGjXlAVQNvqXq5VXx0) | [Cobra](https://open.spotify.com/album/7tVAme8MhGv7E8aWPnYSWJ) | 1:57 | 2026-10-15 |  |
 | [Kick in the Shins](https://open.spotify.com/track/49HPE6994YbBkPBZ2p88HJ) | [Radio Free Alice](https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj) | [Kick in the Shins](https://open.spotify.com/album/2uKLlmvupV6Kx6BheOIZcA) | 2:59 | 2026-07-23 | 2026-10-23 |
@@ -199,7 +201,7 @@
 | [Nobody's Son](https://open.spotify.com/track/3WqBMrDMPnbBjBZsa6YrIq) | [Amy Taylor](https://open.spotify.com/artist/40PFUFiyNzfhg8U0IhCybp), [Tom Coll](https://open.spotify.com/artist/3LSCSUB1kS40Dd57wmkfyC), [Antony Genn](https://open.spotify.com/artist/0havfeAeChSqpSggNGyysW), [Martin Slattery](https://open.spotify.com/artist/6t3PJIhjCRRJ1SH1O3zbLp), [The Immortal Man](https://open.spotify.com/artist/30m2gfOVcyLAAcSW8JZpFs) | [Peaky Blinders \- The Immortal Man \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/1apuF76Of8Klo1V1E5uZ3X) | 2:15 | 2026-03-05 | 2026-06-26 |
 | [NOT A BIT](https://open.spotify.com/track/5aZczicg1VeRx42pdz6vn5) | [I Hate Myself Because](https://open.spotify.com/artist/5ERw1G2b8kceV2YuK2MPSe) | [NOT A BIT](https://open.spotify.com/album/4nDBVUZ3VqQuudpYy65zoe) | 1:53 | 2026-05-21 | 2026-08-07 |
 | [Not Sorry](https://open.spotify.com/track/1ZtYPLZOSvoE3y3yxdHWLb) | [Softcult](https://open.spotify.com/artist/13pYXGtaLO9d06VrXX4Aw0) | [When A Flower Doesn't Grow](https://open.spotify.com/album/4jk5z7n2d9XJGSeVoo0rpm) | 2:50 | 2026-01-29 | 2026-04-03 |
-| [Nothing Happens Twice](https://open.spotify.com/track/1ONK8nkEK50USiZovuRhEv) | [Gurriers](https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5) | [Nothing Happens Twice](https://open.spotify.com/album/47svbQlZ9nBqbDtpcO4fc9) | 3:42 | 2026-08-13 |  |
+| [Nothing Happens Twice](https://open.spotify.com/track/1ONK8nkEK50USiZovuRhEv) | [Gurriers](https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5) | [Nothing Happens Twice](https://open.spotify.com/album/47svbQlZ9nBqbDtpcO4fc9) | 3:42 | 2026-08-13 | 2026-12-10 |
 | [Nothing Matters](https://open.spotify.com/track/6GzUTy6FxAaSVEvlxJXgFB) | [RIP Swirl](https://open.spotify.com/artist/2qKskILMPYdropXMRJhn0V), [Maresz](https://open.spotify.com/artist/0sVLsjXKoUaUTQFUt2bRaW) | [Nothing Matters](https://open.spotify.com/album/68H5ipiHhUvkNO03s9n0oz) | 3:02 | 2026-04-09 | 2026-07-31 |
 | [nuclear](https://open.spotify.com/track/3sS5EHvZrM7XqTRh3wdxRx) | [Mieke](https://open.spotify.com/artist/4fkw2l0onbOteLSmeSTcW4) | [nuclear](https://open.spotify.com/album/34OS4k4RcL6LjVxWoZ4ick) | 5:45 | 2025-10-23 | 2026-02-13 |
 | [omni shambles](https://open.spotify.com/track/741HkhBFMxxkmq1uU0VJSz) | [bar italia](https://open.spotify.com/artist/6tYmTHApvspl6KAgTfHjAY) | [omni shambles](https://open.spotify.com/album/45dbSWXwlSOxhPLcWs1n9X) | 2:16 | 2025-10-23 | 2026-02-21 |
@@ -278,6 +280,7 @@
 | [Stay Right](https://open.spotify.com/track/4ijtVwvHowS1kJ3v8jQwrR) | [A\. Swayze & The Ghosts](https://open.spotify.com/artist/6rbA09kzdZICoLg7sWbkGd) | [Stay Right](https://open.spotify.com/album/42vDjhnZcnDihTeXfAyj2b) | 3:44 | 2025-12-04 | 2026-06-12 |
 | [Step On It](https://open.spotify.com/track/0DW31s848ybq7FMG8szgCq) | [Sleep D](https://open.spotify.com/artist/7DSX8wua9P7LuGapEmftQc), [Posseshot](https://open.spotify.com/artist/1iMp6xzgbWnO15izaVC7QU) | [Step On It](https://open.spotify.com/album/7uOg6W8mC5lB7LSRaMdEHV) | 4:28 | 2026-02-12 | 2026-06-05 |
 | [Sternum](https://open.spotify.com/track/6fFYWn3ZH9excLrMln4pbP) | [Bennetts Grove](https://open.spotify.com/artist/4LLUP13hqBwDZJqDse7UbA) | [Sternum](https://open.spotify.com/album/2qcZa3ihZt2Ck6nyCBrxBW) | 4:59 | 2026-06-18 | 2026-10-02 |
+| [Still Point in a Turning World](https://open.spotify.com/track/6P87vfyOfdnjm4FXORpJAd) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Still Point in a Turning World](https://open.spotify.com/album/0OeLCBxyePTGG8CvGP7NIo) | 3:57 | 2026-12-10 |  |
 | [Stillness Blues](https://open.spotify.com/track/2gciAqLCO3sPUWF6WDIR2F) | [YHWH Nailgun](https://open.spotify.com/artist/2StXQyMrlYk1wWVX72InuJ) | [Magazine](https://open.spotify.com/album/5nT9mBH0yosh5yRuCqpKW3) | 1:18 | 2026-06-11 | 2026-10-16 |
 | [Streetlights](https://open.spotify.com/track/1IsY2z3JN7QTunKn1pSdZ9) | [lil ket](https://open.spotify.com/artist/4eRIX5JhG8gg3Hk5T9EqJ7), [David Grey](https://open.spotify.com/artist/06W41FIA9jGjGvEXonnrfC) | [Streetlights](https://open.spotify.com/album/3W6IgepbcJE1WdvIFfQyjt) | 2:45 | 2026-08-20 |  |
 | [Sucking on a Surly Pout](https://open.spotify.com/track/6Hs8BuojSpPQkF2wmU6RUh) | [Ringlets](https://open.spotify.com/artist/5CgTsJzu2AaHviFIlpoLwa) | [The Lord Is My German Shepherd \(Time for Walkies\)](https://open.spotify.com/album/4y9KRNv8lpiQHJjUMh8923) | 3:31 | 2025-10-23 | 2025-11-28 |

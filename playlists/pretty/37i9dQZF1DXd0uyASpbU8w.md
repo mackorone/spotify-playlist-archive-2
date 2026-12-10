@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Sam Deep, Don Toliver, Lady Du, Thatohatsi & Sjava, Thato Saul and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 201,610 likes - 80 songs - 6 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 201,671 likes - 80 songs - 6 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 79 | [Next To You \(Black & Gold\)](https://open.spotify.com/track/6VoBEyU4MaIt7rCyJ3MHSk) | [Morgan Seatree](https://open.spotify.com/artist/0GInfEJXl2kGPhSsVqEqXh), [Sam Sparro](https://open.spotify.com/artist/0H0rBbf7vHXO3qh50Wap7y) | [Next To You \(Black & Gold\)](https://open.spotify.com/album/2QXERRWfktYwEdEr1h1Nc5) | 2:48 |
 | 80 | [B U \(feat\. Maddy T\)](https://open.spotify.com/track/1HNM8Ja0CN1s8ORnK0BdS4) | [SpaceSaveLogic](https://open.spotify.com/artist/7FZiXDxXiyNiCIhcjtC3Rm), [Maddy T](https://open.spotify.com/artist/4FoHFkIfLwN1fuH8znYMr4) | [B U \(feat\. Maddy T\)](https://open.spotify.com/album/4HmiRmkj5wIEfTEXh6POoz) | 2:37 |
 
-Snapshot ID: `AAAAADR/7jQ431XacPAb9WagCgvcORg0`
+Snapshot ID: `AAAAAKXk3YrPYiaZ7/cgZ1wKMm7ZzUv/`

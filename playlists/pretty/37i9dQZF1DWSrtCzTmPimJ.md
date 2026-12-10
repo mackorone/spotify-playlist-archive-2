@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSrtCzTmPimJ.md) - [plain]
 
 > Help ease your anxiety levels and enter an Alpha brainwave state with this session of ambient binaural beats.
 
-[Spotify](https://open.spotify.com/user/spotify) - 310,425 likes - 95 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 310,514 likes - 95 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSrtCzTmPimJ.md) - [plain]
 | 94 | [Meditacion Profunda 54 Hz](https://open.spotify.com/track/4eGMzga0671WIOxPr4Vkz6) | [Z Izzard](https://open.spotify.com/artist/4qp4lOUTaF9RMySaLkjcyN) | [Meditacion Profunda 54 Hz](https://open.spotify.com/album/3yj9LuNHBxIcmmOKRMzoxt) | 3:10 |
 | 95 | [Binaural Concentration Alpha 100 Hz \- 108 Hz](https://open.spotify.com/track/5W31qjDdoEKnGT6qmaFL9I) | [Syntropy](https://open.spotify.com/artist/15uMPKXIhc1TJIxf0rdZoU) | [Binaural Concentration Alpha 100 Hz \- 108 Hz](https://open.spotify.com/album/3ow856D7cLAuuKDhipJdn7) | 3:08 |
 
-Snapshot ID: `AAAAAM63OYBfuxZww8ty0kn2/xdfcy+4`
+Snapshot ID: `AAAAACh99MaWNiXVJ+ZSbulguYFkjXB1`

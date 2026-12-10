@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 
 > Eletrônico do momento para curtir onde estiver\. Foto: Mila Journée
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,160,133 likes - 88 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,159,932 likes - 88 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -97,4 +97,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 | 87 | [Bottles](https://open.spotify.com/track/5iX0VDC8l5Vl0Ae4XN6Tiz) | [Gabss](https://open.spotify.com/artist/7KMvse80vFnyE3fsoGWjaq), [Balanka](https://open.spotify.com/artist/4F47V8rO8pOERTLQNXCo3v) | [Bottles](https://open.spotify.com/album/3Qoou2U3OToa0k58xQqZUF) | 3:19 |
 | 88 | [Other Dimension](https://open.spotify.com/track/5IQCfDD1PwrArvdEFDLUZ2) | [Anyma](https://open.spotify.com/artist/4iBwchw0U0GZv5RfVYSMxN), [Volkoder](https://open.spotify.com/artist/5SwGFGfUlV6Dan4ygjF5CU) | [Other Dimension](https://open.spotify.com/album/3jLVDlQGAhXz7OZSyS8C1W) | 3:24 |
 
-Snapshot ID: `AAAAAOF4s9fDEjIVgZ5/Zl+72bFT8JFv`
+Snapshot ID: `AAAAAJZfJhON0iGrKnM+62HvAXQk+6KP`

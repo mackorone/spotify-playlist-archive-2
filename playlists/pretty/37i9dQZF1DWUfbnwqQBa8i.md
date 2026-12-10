@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUfbnwqQBa8i.md) - [plain]
 
 > All the best music from New Classical in 2026\. Cover: Maria Dueñas
 
-[Spotify](https://open.spotify.com/user/spotify) - 31,147 likes - 93 songs - 6 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 31,233 likes - 93 songs - 6 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -102,4 +102,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUfbnwqQBa8i.md) - [plain]
 | 92 | [Symphony No\. 4, H\. 305: I\. Poco moderato](https://open.spotify.com/track/3CR9f4t6UGRnSh7E7eIPCe) | [Bohuslav Martinů](https://open.spotify.com/artist/2cN9SgfyZo6l6TijoewUaZ), [Bamberg Symphony](https://open.spotify.com/artist/7qs9lBPZgZzLAYAWfHLAll), [Jakub Hrůša](https://open.spotify.com/artist/5IZZX6hJg21YUMg1XBXPdr) | [Martinů: Symphony No\. 4, H\. 305: I\. Poco moderato](https://open.spotify.com/album/2LZDuD1TQ58NAPVOeeyqAr) | 6:41 |
 | 93 | [Octet in F Major, D 803: V\. Menuetto\. Allegretto](https://open.spotify.com/track/5UYQIWDGSpIdwwvTmfZ5TO) | [Franz Schubert](https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP), [Scharoun Ensemble Berlin](https://open.spotify.com/artist/69Px5boBZpai1GaLQR1Au6) | [Schubert: Octet D 803](https://open.spotify.com/album/5bj20LNl5YlVRwx9xvdm1f) | 7:23 |
 
-Snapshot ID: `AAAAAI8vff5Rs9zk+IXoqqXsu3kmbLdh`
+Snapshot ID: `AAAAAPkASK0bnI70/88DJudaNqlQDnjm`

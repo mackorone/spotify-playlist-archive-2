@@ -1,12 +1,12 @@
 {
   "description": "Your ultimate gym playlist featuring upbeat Marathi tracks.",
-  "num_followers": 40257,
+  "num_followers": 40274,
   "original_name": "Marathi Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMG5wkiGJGCQ4zLvUYKrZ7n4L2TG",
+  "snapshot_id": "AAAAAFaR6GS6M/lcSE2ABserjjalGoUs",
   "tracks": [
     {
       "added_at": "2026-09-24 07:16:44",
@@ -607,6 +607,22 @@
     {
       "added_at": "2026-09-24 07:16:44",
       "album": {
+        "name": "Luckdown Be Positive",
+        "url": "https://open.spotify.com/album/6c8ho7Qu44e0OUthXsdXiJ"
+      },
+      "artists": [
+        {
+          "name": "Maithili Panse-Joshi",
+          "url": "https://open.spotify.com/artist/2hP1VuPCm078aYFBG0okxf"
+        }
+      ],
+      "duration_ms": 205814,
+      "name": "Attaracha Faya",
+      "url": "https://open.spotify.com/track/7uh4DZJlZBPTYRSP3NXqre"
+    },
+    {
+      "added_at": "2026-09-24 07:16:44",
+      "album": {
         "name": "Govyachya Kinaryav",
         "url": "https://open.spotify.com/album/0U5aoS77dw5YsgwZR6avZv"
       },
@@ -627,22 +643,6 @@
       "duration_ms": 214357,
       "name": "Govyachya Kinaryav",
       "url": "https://open.spotify.com/track/188jpJestqxy1d8FOQcKJh"
-    },
-    {
-      "added_at": "2026-09-24 07:16:44",
-      "album": {
-        "name": "Luckdown Be Positive",
-        "url": "https://open.spotify.com/album/6c8ho7Qu44e0OUthXsdXiJ"
-      },
-      "artists": [
-        {
-          "name": "Maithili Panse-Joshi",
-          "url": "https://open.spotify.com/artist/2hP1VuPCm078aYFBG0okxf"
-        }
-      ],
-      "duration_ms": 205814,
-      "name": "Attaracha Faya",
-      "url": "https://open.spotify.com/track/7uh4DZJlZBPTYRSP3NXqre"
     },
     {
       "added_at": "2026-09-24 07:16:44",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-09-24 07:16:44",
       "album": {
-        "name": "Zenda (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3oCYJ9yh2VfLl5lBVfGeIq"
-      },
-      "artists": [
-        {
-          "name": "Vaishali Samant",
-          "url": "https://open.spotify.com/artist/2zGP2SUtwsDhdyYzf0kKp8"
-        }
-      ],
-      "duration_ms": 237026,
-      "name": "Patil Aala",
-      "url": "https://open.spotify.com/track/6EdZ7a4LCQhKgiFLG0lzMu"
-    },
-    {
-      "added_at": "2026-09-24 07:16:44",
-      "album": {
         "name": "Kajwa",
         "url": "https://open.spotify.com/album/0agxxXxuHkbRoic1f6uYC0"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 249622,
       "name": "Kajwa",
       "url": "https://open.spotify.com/track/7yW1U21NXBawQB8fdlE0vx"
+    },
+    {
+      "added_at": "2026-09-24 07:16:44",
+      "album": {
+        "name": "Zenda (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3oCYJ9yh2VfLl5lBVfGeIq"
+      },
+      "artists": [
+        {
+          "name": "Vaishali Samant",
+          "url": "https://open.spotify.com/artist/2zGP2SUtwsDhdyYzf0kKp8"
+        }
+      ],
+      "duration_ms": 237026,
+      "name": "Patil Aala",
+      "url": "https://open.spotify.com/track/6EdZ7a4LCQhKgiFLG0lzMu"
     },
     {
       "added_at": "2026-09-24 07:16:44",
@@ -843,18 +843,34 @@
     {
       "added_at": "2026-09-24 07:16:44",
       "album": {
-        "name": "Meri Madhubala",
-        "url": "https://open.spotify.com/album/4IOVD2NuekSEuw2iw3IJt9"
+        "name": "Mi Naadkhula",
+        "url": "https://open.spotify.com/album/6m3N9YsnIcuut4zpsxKv2l"
       },
       "artists": [
         {
-          "name": "Avadhoot Gupte",
-          "url": "https://open.spotify.com/artist/6mxY3ekITToaEK2XGtaock"
+          "name": "Prashant Nakti",
+          "url": "https://open.spotify.com/artist/3f2UsSsI3E7VHH2mbBscJc"
+        },
+        {
+          "name": "Adarsh Shinde",
+          "url": "https://open.spotify.com/artist/5rz9Rq9OG7jQiSm2nmTfd3"
+        },
+        {
+          "name": "Sonali Sonawane",
+          "url": "https://open.spotify.com/artist/4SG93C6umdFmpTKj9glUh3"
+        },
+        {
+          "name": "Vishal Phale",
+          "url": "https://open.spotify.com/artist/5WRKRK4jQ2b1fGYLLDOmqo"
+        },
+        {
+          "name": "Pratibha Joshi",
+          "url": "https://open.spotify.com/artist/50Uud5UqMWgsGHqqUoMTcx"
         }
       ],
-      "duration_ms": 238864,
-      "name": "Meri Madhubala",
-      "url": "https://open.spotify.com/track/0G9uQeadXj2cGbnejEMoet"
+      "duration_ms": 259894,
+      "name": "Mi Naadkhula",
+      "url": "https://open.spotify.com/track/2hbmcE3ajWAh66EH9s2P29"
     }
   ],
   "unique_name": "Marathi Workout",

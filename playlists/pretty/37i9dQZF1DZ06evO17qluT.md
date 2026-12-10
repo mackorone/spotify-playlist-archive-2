@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17qluT.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 115,956 likes - 50 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 116,010 likes - 50 songs - 3 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO17qluT.md) - [plain]
 | 49 | [Gigantes](https://open.spotify.com/track/3OrMzKr1E8FCCpRH4xhjwr) | [BK](https://open.spotify.com/artist/1YOVBTvznjiDvtAj4ExHeo), [JXNV$](https://open.spotify.com/artist/2eYGPD8O1chWmQ92TvdtCW), [Juyè](https://open.spotify.com/artist/5QQhNWixMHMDwo3vlOcgxb) | [Gigantes](https://open.spotify.com/album/6kjXPFw0BT3SdpWgHwjr32) | 3:52 |
 | 50 | [C&R Interlúdio I \- DJ TamY Remix](https://open.spotify.com/track/0LCuIMFp4SLyAnwZ45lhjs) | [BK](https://open.spotify.com/artist/1YOVBTvznjiDvtAj4ExHeo), [DJ TamY](https://open.spotify.com/artist/78BI41VSButcqEG7ptvi17) | [Castelos & Ruínas \(Remix 10 Anos\)](https://open.spotify.com/album/21uTK3w6H6sFibWdRrefaY) | 2:52 |
 
-Snapshot ID: `axX3AAAAAAA9SBl0HnxVI9e8KjiIYq9h`
+Snapshot ID: `axX3AAAAAAC5EJOTPSTqJydNyJihlvsq`

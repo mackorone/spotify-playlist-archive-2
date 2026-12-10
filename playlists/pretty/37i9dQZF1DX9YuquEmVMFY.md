@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9YuquEmVMFY.md) - [plain]
 
 > Dec 12th \(Sat\) @  musinsa garage, Seoul
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,766 likes - 21 songs - 1 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,760 likes - 21 songs - 1 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,4 +30,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9YuquEmVMFY.md) - [plain]
 | 20 | [SOFTLY](https://open.spotify.com/track/4BhF5FBT6LPUnDpBlJ7emz) | [Benny Sings](https://open.spotify.com/artist/4gHcu2JoaXJ0mV4aNPCd7N) | [CITY MELODY](https://open.spotify.com/album/121SWa2T05zoKVsPnoVUei) | 3:13 |
 | 21 | [PASSIONFRUIT](https://open.spotify.com/track/5r4RI8iT8YlF7O0GbSbCXR) | [Benny Sings](https://open.spotify.com/artist/4gHcu2JoaXJ0mV4aNPCd7N) | [PASSIONFRUIT](https://open.spotify.com/album/6jqU5HJc7TUdr0mU8j3fd4) | 3:13 |
 
-Snapshot ID: `AAAAAH0I33r9TNsEgN9wK8ebbg6Aeato`
+Snapshot ID: `AAAAANfhpH5Z9U1Z3yX68ji6AG4Yjugs`

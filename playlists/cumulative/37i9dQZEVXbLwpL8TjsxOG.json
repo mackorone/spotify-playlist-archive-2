@@ -4638,7 +4638,7 @@
       ],
       "date_added": "2025-03-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 251667,
       "name": "Die With A Smile",
       "url": "https://open.spotify.com/track/7so0lgd0zP2Sbgs2d7a1SZ"
@@ -10756,7 +10756,7 @@
       ],
       "date_added": "2021-12-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 262960,
       "name": "Last Christmas",
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
@@ -16310,7 +16310,7 @@
       ],
       "date_added": "2023-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 183550,
       "name": "Seven (feat. Latto) (Explicit Ver.)",
       "url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN"
@@ -16888,7 +16888,7 @@
       ],
       "date_added": "2021-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
@@ -16906,7 +16906,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 181000,
       "name": "SNOWMAN",
       "url": "https://open.spotify.com/track/4mDRHGGRiaXvrSIQccX3D2"
@@ -22504,7 +22504,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 224347,
       "name": "\u4e09\u5341\u65e5 (5:34pm on the bus) - Live",
       "url": "https://open.spotify.com/track/22m9ZBjUuTBLczt9zJB7AV"
@@ -22970,7 +22970,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 217533,
       "name": "\u4e5f\u8a31\u6490\u4e0d\u4e0b\u53bb",
       "url": "https://open.spotify.com/track/6Y5qjxhaMKFVfXFVUzaUw4"
@@ -24640,7 +24640,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 240000,
       "name": "\u56db",
       "url": "https://open.spotify.com/track/2yWKNeIjL75U9ZduOCCbE0"
@@ -25184,7 +25184,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 267853,
       "name": "\u5929\u4e0b\u7121\u6575",
       "url": "https://open.spotify.com/track/39yyam54USSgCeXZeYF8Hk"
@@ -25848,7 +25848,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 246933,
       "name": "\u5fc3\u4e82\u5982\u9ebb",
       "url": "https://open.spotify.com/track/6Ntvb49Mctg777yOvGwsNc"
@@ -28799,6 +28799,24 @@
     },
     {
       "album": {
+        "name": "\u6ef4\u6ef4\u91d1",
+        "url": "https://open.spotify.com/album/1o21eUtrWbmmVeXX8VPgf1"
+      },
+      "artists": [
+        {
+          "name": "CY\u9673\u5b97\u6fa4",
+          "url": "https://open.spotify.com/artist/7ATe1e0mmym93rArSt7UMn"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245502,
+      "name": "\u6ef4\u6ef4\u91d1",
+      "url": "https://open.spotify.com/track/6sGSI7NecTlsRfTNiwNdxS"
+    },
+    {
+      "album": {
         "name": "\u6f38\u6f38\u6211\u5011",
         "url": "https://open.spotify.com/album/1urrWCvkMQkFgKCrUFRUx9"
       },
@@ -31115,6 +31133,24 @@
     },
     {
       "album": {
+        "name": "\u85cf\u9f8d\u5341\u4e8c",
+        "url": "https://open.spotify.com/album/6JwE2qHGjNKkRrqDRtwBQH"
+      },
+      "artists": [
+        {
+          "name": "MIRROR",
+          "url": "https://open.spotify.com/artist/6B9YF4eOv99klogeZUzkYM"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240458,
+      "name": "\u85cf\u9f8d\u5341\u4e8c",
+      "url": "https://open.spotify.com/track/1eH3PY8pXs2qZ00K9EHFQj"
+    },
+    {
+      "album": {
         "name": "\u864e\u9053\u9580",
         "url": "https://open.spotify.com/album/35n4Z6jQ7H4cQh56Yeltzp"
       },
@@ -31148,7 +31184,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-03",
+      "date_removed": null,
       "duration_ms": 216373,
       "name": "\u871a\u871a",
       "url": "https://open.spotify.com/track/5LauAY4lEriiCul4br4Hz6"
@@ -31300,7 +31336,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 221281,
       "name": "\u8a18\u5f97\u4e0d\u8a18\u5f97",
       "url": "https://open.spotify.com/track/4T3CyJrncE0w7vIUH7QMct"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5LYxFep0J7E.md) - [plain]
 
 > Our editors' top picks for the best Jazz songs of the year\. Cover: Joel Ross
 
-[Spotify](https://open.spotify.com/user/spotify) - 44,893 likes - 50 songs - 4 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 44,940 likes - 50 songs - 4 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5LYxFep0J7E.md) - [plain]
 | 49 | [Beacon of Hope](https://open.spotify.com/track/6eGDP2ObBt7zbVVUT0tJJQ) | [Patrick Bartley's DREAMWEAVER](https://open.spotify.com/artist/45IuizDJd1YiVjX9xfAnZ2) | [Beacon of Hope](https://open.spotify.com/album/1rqWvNwq3Td19FoYuifs6O) | 10:25 |
 | 50 | [Flame Keeper](https://open.spotify.com/track/1pTfdiopbJrLx8IoyhSLZH) | [Lakecia Benjamin](https://open.spotify.com/artist/6hvjxbUASJd6bHds2Teaul), [Hiromi](https://open.spotify.com/artist/7DeuppKQdCVhuWrzzCBBpc), [Chris Potter](https://open.spotify.com/artist/4hdVPbHhsWAn2XTXVRJoxB) | [We Dream](https://open.spotify.com/album/6ULTWL9XExl7eMKzoWatE7) | 6:25 |
 
-Snapshot ID: `AAAAAMI4DyrkjskpnX3TZPtZ6Lzg+kcv`
+Snapshot ID: `AAAAAJTEa0/YD5a4yTyfeXJ7jZ2GLrCE`

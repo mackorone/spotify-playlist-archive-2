@@ -1,12 +1,12 @@
 {
   "description": "D\u00f2ng ch\u1ea3y rap Vi\u1ec7t lu\u00f4n cu\u1ed3n cu\u1ed9n. \u1ea2nh b\u00eca: RPT MCK\n",
-  "num_followers": 125932,
+  "num_followers": 125960,
   "original_name": "Hip-hop Vi\u1ec7t",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIfh3A18BF661qGcEO3IFP/ZGBH2",
+  "snapshot_id": "AAAAAI7UPqojH4cK2Y/YRlZ5p/8/lBOU",
   "tracks": [
     {
       "added_at": "2026-12-03 17:00:18",
@@ -295,6 +295,22 @@
     {
       "added_at": "2026-12-03 17:00:18",
       "album": {
+        "name": "Cho B\u1ea3o",
+        "url": "https://open.spotify.com/album/7sBxGjqAOvQ6KgFjWadlV9"
+      },
+      "artists": [
+        {
+          "name": "B Ray",
+          "url": "https://open.spotify.com/artist/1WvNgEoB66jmHodcj15Zi9"
+        }
+      ],
+      "duration_ms": 163754,
+      "name": "Feel At Home",
+      "url": "https://open.spotify.com/track/7uulTURh3qtUEUnMNtgcA6"
+    },
+    {
+      "added_at": "2026-12-03 17:00:18",
+      "album": {
         "name": "Don't C\u00f4i",
         "url": "https://open.spotify.com/album/2gaxwzgOYY6DxVicv6EGkC"
       },
@@ -311,22 +327,6 @@
       "duration_ms": 148880,
       "name": "Don't C\u00f4i",
       "url": "https://open.spotify.com/track/3ukrFH17Zl6iEZ2QJ1Zwiy"
-    },
-    {
-      "added_at": "2026-12-03 17:00:18",
-      "album": {
-        "name": "Cho B\u1ea3o",
-        "url": "https://open.spotify.com/album/7sBxGjqAOvQ6KgFjWadlV9"
-      },
-      "artists": [
-        {
-          "name": "B Ray",
-          "url": "https://open.spotify.com/artist/1WvNgEoB66jmHodcj15Zi9"
-        }
-      ],
-      "duration_ms": 163754,
-      "name": "Feel At Home",
-      "url": "https://open.spotify.com/track/7uulTURh3qtUEUnMNtgcA6"
     },
     {
       "added_at": "2026-12-03 17:00:18",
@@ -555,18 +555,22 @@
     {
       "added_at": "2026-12-03 17:00:18",
       "album": {
-        "name": "\u0110\u00d4I CH\u00c2N \u0110I",
-        "url": "https://open.spotify.com/album/5RqSAt1rbN0shxXTcZkWRs"
+        "name": "TO LOVE AND BE LOVED",
+        "url": "https://open.spotify.com/album/195fx2E1Yyz5UEiw7mBNuJ"
       },
       "artists": [
         {
-          "name": "Ricky Star",
-          "url": "https://open.spotify.com/artist/4jQZaxfgwiUJFQagCyZNV4"
+          "name": "Winno",
+          "url": "https://open.spotify.com/artist/23UOCFmQtFKvx2mFufMoJB"
+        },
+        {
+          "name": "SpideyBoy",
+          "url": "https://open.spotify.com/artist/3unhO6qR1h6msBm7QSUdPF"
         }
       ],
-      "duration_ms": 344276,
-      "name": "T\u1ea5m L\u00f2ng C\u1eedu Long",
-      "url": "https://open.spotify.com/track/6roVxIZN2frBQoXFomdWW5"
+      "duration_ms": 224918,
+      "name": "H\u1ed3ng kh\u00f4ng gai",
+      "url": "https://open.spotify.com/track/3PJbFJImi0QMxDCUKFBfbU"
     },
     {
       "added_at": "2026-12-03 17:00:18",
@@ -619,22 +623,18 @@
     {
       "added_at": "2026-12-03 17:00:18",
       "album": {
-        "name": "TO LOVE AND BE LOVED",
-        "url": "https://open.spotify.com/album/195fx2E1Yyz5UEiw7mBNuJ"
+        "name": "\u0110\u00d4I CH\u00c2N \u0110I",
+        "url": "https://open.spotify.com/album/5RqSAt1rbN0shxXTcZkWRs"
       },
       "artists": [
         {
-          "name": "Winno",
-          "url": "https://open.spotify.com/artist/23UOCFmQtFKvx2mFufMoJB"
-        },
-        {
-          "name": "SpideyBoy",
-          "url": "https://open.spotify.com/artist/3unhO6qR1h6msBm7QSUdPF"
+          "name": "Ricky Star",
+          "url": "https://open.spotify.com/artist/4jQZaxfgwiUJFQagCyZNV4"
         }
       ],
-      "duration_ms": 224918,
-      "name": "H\u1ed3ng kh\u00f4ng gai",
-      "url": "https://open.spotify.com/track/3PJbFJImi0QMxDCUKFBfbU"
+      "duration_ms": 344276,
+      "name": "T\u1ea5m L\u00f2ng C\u1eedu Long",
+      "url": "https://open.spotify.com/track/6roVxIZN2frBQoXFomdWW5"
     },
     {
       "added_at": "2026-12-03 17:00:18",
@@ -971,26 +971,6 @@
     {
       "added_at": "2026-12-03 17:00:18",
       "album": {
-        "name": "C\u00f3 L\u1ebd Anh Ch\u01b0a T\u1eebng",
-        "url": "https://open.spotify.com/album/3hgXb4KBABOU4IHPpfODp2"
-      },
-      "artists": [
-        {
-          "name": "Only C",
-          "url": "https://open.spotify.com/artist/5GBXwBVQufRCmwI1bNRIUo"
-        },
-        {
-          "name": "Karik",
-          "url": "https://open.spotify.com/artist/2Bwp23pD4UVsSkchHDZw4F"
-        }
-      ],
-      "duration_ms": 294534,
-      "name": "C\u00f3 L\u1ebd Anh Ch\u01b0a T\u1eebng",
-      "url": "https://open.spotify.com/track/1n5vwy1usk9prr2Yuh9Lt8"
-    },
-    {
-      "added_at": "2026-12-03 17:00:18",
-      "album": {
         "name": "Panorama",
         "url": "https://open.spotify.com/album/3Qsp8mywrgRP9hZ9cHe0xH"
       },
@@ -1007,6 +987,26 @@
       "duration_ms": 205232,
       "name": "Panorama",
       "url": "https://open.spotify.com/track/6gmvd9Lld9MiNR9r6I9eFE"
+    },
+    {
+      "added_at": "2026-12-03 17:00:18",
+      "album": {
+        "name": "C\u00f3 L\u1ebd Anh Ch\u01b0a T\u1eebng",
+        "url": "https://open.spotify.com/album/3hgXb4KBABOU4IHPpfODp2"
+      },
+      "artists": [
+        {
+          "name": "Only C",
+          "url": "https://open.spotify.com/artist/5GBXwBVQufRCmwI1bNRIUo"
+        },
+        {
+          "name": "Karik",
+          "url": "https://open.spotify.com/artist/2Bwp23pD4UVsSkchHDZw4F"
+        }
+      ],
+      "duration_ms": 294534,
+      "name": "C\u00f3 L\u1ebd Anh Ch\u01b0a T\u1eebng",
+      "url": "https://open.spotify.com/track/1n5vwy1usk9prr2Yuh9Lt8"
     },
     {
       "added_at": "2026-12-03 17:00:18",

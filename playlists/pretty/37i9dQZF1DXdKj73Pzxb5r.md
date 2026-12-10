@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 
 > Rilisan mutakhir dari para musisi arus pinggir tanah air\. Cover: Havva
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,738 likes - 101 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,739 likes - 101 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdKj73Pzxb5r.md) - [plain]
 | 100 | [Strangest Thing](https://open.spotify.com/track/2xJirPz5nrfgLM6NTenL0a) | [Elephant Kind](https://open.spotify.com/artist/4xerUCsurnILh4KpC5FVWX) | [Strangest Thing](https://open.spotify.com/album/4KhLjeU0e23xMbcHBmxb4H) | 3:52 |
 | 101 | [Monopolar](https://open.spotify.com/track/7FsylnthYpfFkOnFj8xBT5) | [Strange Fruit](https://open.spotify.com/artist/2rxlzU062cVwq4yA0LFQGy) | [Monopolar](https://open.spotify.com/album/2xIr4lTHFOX24DssyuvO0R) | 5:21 |
 
-Snapshot ID: `AAAAAKsk5C9SKhlHPKkGGTwH78voPkbK`
+Snapshot ID: `AAAAAF9jG9mFTjLR3/9hCHtO+/b9PNcB`

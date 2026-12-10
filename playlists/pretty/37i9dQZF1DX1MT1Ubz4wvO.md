@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 
 > Todas las semanas los nuevos lanzamientos de rock en español 📸 kor!
 
-[Spotify](https://open.spotify.com/user/spotify) - 462,255 likes - 50 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 462,218 likes - 50 songs - 2 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 7 | [inopia](https://open.spotify.com/track/6BQvZ6QrlhGm7Dx90n6Ng0) | [vestigio](https://open.spotify.com/artist/3aYtF0V0wYXBwmZ6aY3YWf) | [inopia](https://open.spotify.com/album/3Khu4L3MUNt8gGEFI40RxS) | 3:44 |
 | 8 | [Dangerous](https://open.spotify.com/track/4yeGDoagDZmIn9sRJtEvXf) | [Valmaiin](https://open.spotify.com/artist/0kIRpcMI9KSmKIXKb4qdYH) | [Dangerous](https://open.spotify.com/album/59D3Ey6K6BLAdtxU2DVe0g) | 3:58 |
 | 9 | [Ocarina](https://open.spotify.com/track/0slydxHid2Gcbx0NuhPOXB) | [Airbag](https://open.spotify.com/artist/1wKDGglKV4FsFS85r2Dmpr) | [El Club de la Pelea II](https://open.spotify.com/album/3JeFRhfOV16FxhPE1qxnhJ) | 3:38 |
-| 10 | [Corazón Atómico](https://open.spotify.com/track/41EOetzK0ssh44TvGGWV21) | [Meme del Real](https://open.spotify.com/artist/0HkMgxowXkwqDN3Z0s7kAB), [Zoé](https://open.spotify.com/artist/6IdtcAwaNVAggwd6sCKgTI) | [Memo Rex Commander y el Corazón Atómico de la Vía Láctea \(Revisitado\)](https://open.spotify.com/album/1xZPF0L6AxIxnsoemmOYTy) | 4:15 |
+| 10 | [Corazón Atómico](https://open.spotify.com/track/41EOetzK0ssh44TvGGWV21) | [Memê](https://open.spotify.com/artist/0HkMgxowXkwqDN3Z0s7kAB), [Zoé](https://open.spotify.com/artist/6IdtcAwaNVAggwd6sCKgTI) | [Memo Rex Commander y el Corazón Atómico de la Vía Láctea \(Revisitado\)](https://open.spotify.com/album/1xZPF0L6AxIxnsoemmOYTy) | 4:15 |
 | 11 | [PROMESA ROTA](https://open.spotify.com/track/6u2ksFNvTztL9d6A1XDNRH) | [La Unión](https://open.spotify.com/artist/2Ax9wZpdlg4r2zkc3pcI8U) | [LA UNION HIP.GNOSIS V.3](https://open.spotify.com/album/4541RiZ5yg9GCYqPf7tpax) | 3:25 |
 | 12 | [Tiempo de Descuento](https://open.spotify.com/track/4RQAQpLaQDjYDG2xXyJU7q) | [Nuevos Vicios](https://open.spotify.com/artist/4DYnKenkvlxMCBrwMjcdst) | [Noche de Pánico](https://open.spotify.com/album/04jTOosKmeeBpvEDtsD4wW) | 5:16 |
 | 13 | [Orquídea](https://open.spotify.com/track/7hVT4HuCXp9Oz2grBWJM44) | [El Ruido Inmersivo de los Sueños](https://open.spotify.com/artist/377Ar7C6GQX6YexaDLUMMV) | [Muerte Al Tallo De Una Flor](https://open.spotify.com/album/1EkXROll80PHxH4XR0hzlg) | 3:48 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1MT1Ubz4wvO.md) - [plain]
 | 49 | [Yo no era nadie](https://open.spotify.com/track/2KdWGLNkbAeNqTfLf45V5V) | [Los Secretos](https://open.spotify.com/artist/2KEDbpUlz9nwtGywHT4gyf) | [Yo no era nadie](https://open.spotify.com/album/6MiHKljPs4S6AJn3Ths9al) | 3:42 |
 | 50 | [ESTÁN LAS TUMBAS LLENAS](https://open.spotify.com/track/706v22CxkbY5ygxHolUN8b) | [Los Punsetes](https://open.spotify.com/artist/1jr0mAgIhKtTeKTZwk0HjF) | [UN RÍO DE ANGUSTIA DESBOCADA](https://open.spotify.com/album/3QZXNy7iiMvbyAEHPbKPpg) | 3:07 |
 
-Snapshot ID: `AAAAAJpCnad1LgcAAsU/0ZfqS1ooU67U`
+Snapshot ID: `AAAAAL+A0Dwm250BHqr2ZteE7JWgCc4E`

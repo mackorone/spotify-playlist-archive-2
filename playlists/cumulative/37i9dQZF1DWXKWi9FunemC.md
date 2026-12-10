@@ -4,7 +4,7 @@
 
 > For those who like a little bit of coffee with their Jesus.
 
-636 songs - 1 day 15 hr 16 min
+637 songs - 1 day 15 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -223,6 +223,7 @@
 | [Headache](https://open.spotify.com/track/0HeNeWagifCnYNaaftS9ze) | [Antoine Bradford](https://open.spotify.com/artist/1FYE37rOHOrxO1lHAQUkCl) | [Headache](https://open.spotify.com/album/4zoyVNqLJop5RNpp2MBc0H) | 3:50 | 2026-12-07 |  |
 | [Healing Is Hard](https://open.spotify.com/track/1xX2w5fnmIULAAkuzv7eoR) | [Sarah Juers](https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG) | [Healing Is Hard](https://open.spotify.com/album/4N5K7Gp4dbsmTi6rCOBmqy) | 3:54 | 2026-12-07 |  |
 | [Heart Like Heaven \- in lieu of me](https://open.spotify.com/track/1VUaj16xDwJ6Jox7SOqJOL) | [Matt Crocker](https://open.spotify.com/artist/6vGCQS2VmikoQOsXgFN3Ec) | [MATT CROCKER \- in lieu of me \(Vol\. 2\)](https://open.spotify.com/album/41ANwyjke7x5MtyyK6ZEm1) | 6:01 | 2026-12-07 |  |
+| [Heaven](https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1) | [Itohan](https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1) | [Heaven](https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P) | 3:00 | 2026-12-07 |  |
 | [Heaven Here I Come](https://open.spotify.com/track/41ZH0iMu6Ix0d5t9bf6Qzm) | [We The Kingdom](https://open.spotify.com/artist/5Ye2QWN2Wl9zTn947eaest) | [Soon The Streets Of Gold](https://open.spotify.com/album/7ufnY8WFPIPW9Jra85UMZa) | 3:19 | 2026-12-07 |  |
 | [heaven knows i tried \- acoustic](https://open.spotify.com/track/1Kcu9DxL9pd8tkoTPtEk71) | [bodie](https://open.spotify.com/artist/692n9oP6XtKux7LbSOnkSC) | [NO SKIPS \(DELUXE\)](https://open.spotify.com/album/6EXlsYJl67Xd08HQg1mBrS) | 3:09 | 2026-03-23 | 2026-07-30 |
 | [Heavenly Father](https://open.spotify.com/track/2uQrdSqWdppHOhcOyQHBTr) | [York Worship](https://open.spotify.com/artist/5cSXNbLLtpYdE4ndlwyjyC) | [Heavenly Father](https://open.spotify.com/album/3pm0gWNx9jOhrcjYmQgw6h) | 6:14 | 2020-08-31 | 2024-06-24 |
@@ -409,7 +410,7 @@
 | [out of breath](https://open.spotify.com/track/54REGEH2eXUz959sUIEmwb) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2) | [Damascus Road](https://open.spotify.com/album/4X7OVZ40bdXlArLiO2PYUY) | 2:44 | 2026-12-07 |  |
 | [Out Of My Hands](https://open.spotify.com/track/1u21AFQtqUHHlqePHk3qUL) | [Jeremy Camp](https://open.spotify.com/artist/5wpEBloInversG3zp3CVAk) | [The Story's Not Over](https://open.spotify.com/album/3gSR4A397QFdzyvO2qihm3) | 3:38 | 2020-08-31 | 2023-07-29 |
 | [Out Of My Head](https://open.spotify.com/track/3eRawQl6CXLQY13nq98Pzb) | [Olivia Stern](https://open.spotify.com/artist/5GeifitYBWf3gKATcWeJlu), [Circuit Rider Music](https://open.spotify.com/artist/3Et8YPXNSHCS54UK1Z0v6D) | [In The Meantime](https://open.spotify.com/album/6LN3NNAUTMT2s0fIzcGuu0) | 4:53 | 2026-03-23 |  |
-| [Paid In Full](https://open.spotify.com/track/7xTXWNqYLMdltritiBjsu1) | [The Corbans](https://open.spotify.com/artist/5klr4uYYSOJrhXi4dMHWTO), [Citizen Way](https://open.spotify.com/artist/7o9BrJpGzDJxWSGpAViJu4) | [Paid In Full](https://open.spotify.com/album/5bLWRryc0BsUHEb5zqdedz) | 2:58 | 2026-12-07 |  |
+| [Paid In Full](https://open.spotify.com/track/7xTXWNqYLMdltritiBjsu1) | [The Corbans](https://open.spotify.com/artist/5klr4uYYSOJrhXi4dMHWTO), [Citizen Way](https://open.spotify.com/artist/7o9BrJpGzDJxWSGpAViJu4) | [Paid In Full](https://open.spotify.com/album/5bLWRryc0BsUHEb5zqdedz) | 2:58 | 2026-12-07 | 2026-12-10 |
 | [Paradise](https://open.spotify.com/track/7C4vjMINogbg9sheE6l9yP) | [Yoni](https://open.spotify.com/artist/3aWA2r7FGNXy0ZIPMxZhtD), [Josh P](https://open.spotify.com/artist/3f03K9zrGM5kfeNwj57OYJ) | [Paradise](https://open.spotify.com/album/6YVXd4xzTlIImOVOmHhciY) | 2:09 | 2026-07-29 |  |
 | [Passerby](https://open.spotify.com/track/6AjXa8mJXiEQBwyueRPmj3) | [Rosado](https://open.spotify.com/artist/09I1DVqDIIWMfy9wGUe6gj) | [Passerby](https://open.spotify.com/album/0GpztcVSA17GR1kwzJHQjA) | 4:13 | 2026-12-07 |  |
 | [Pasture](https://open.spotify.com/track/27fK8cJMLh7FGwgF73VnyP) | [Laolu Adewumi](https://open.spotify.com/artist/4bLvRbw3aelMQlVPBnxFG7), [Emandiong](https://open.spotify.com/artist/5Vvh5iDYvPE6EHhUZbgpBs) | [Pasture](https://open.spotify.com/album/7As93kLMOq0kbyGQGdnc3o) | 2:41 | 2026-12-07 |  |

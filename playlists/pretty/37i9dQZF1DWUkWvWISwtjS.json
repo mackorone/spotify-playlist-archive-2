@@ -1,12 +1,12 @@
 {
   "description": "Coloque a bota e o ch\u00e1peu que hoje o trabalho vai render!",
-  "num_followers": 415136,
+  "num_followers": 415048,
   "original_name": "Sertanejo no Trabalho",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKY/dmEsHfoDFX/AYLsYNWbxmCLz",
+  "snapshot_id": "AAAAAOnxzwSCh3fTVQb6LLgpnr5jmW2F",
   "tracks": [
     {
       "added_at": "2026-01-16 03:03:24",
@@ -63,22 +63,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "O Embaixador (Ao Vivo)",
-        "url": "https://open.spotify.com/album/37nwqMqf3kqIsssO30l8MG"
-      },
-      "artists": [
-        {
-          "name": "Gusttavo Lima",
-          "url": "https://open.spotify.com/artist/7MiDcPa6UiV3In7lIM71IN"
-        }
-      ],
-      "duration_ms": 178208,
-      "name": "Sujeito - Ao Vivo",
-      "url": "https://open.spotify.com/track/1CwyRAon1uO8TarUHrXZyP"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Diego & Victor Hugo Ao Vivo em Bras\u00edlia",
         "url": "https://open.spotify.com/album/6PlcH8kJmbJIagbWVuqHz7"
       },
@@ -91,6 +75,22 @@
       "duration_ms": 190244,
       "name": "\u00c1udio - Ao Vivo em Bras\u00edlia",
       "url": "https://open.spotify.com/track/4v6SAnzwEr7s2m0gFQnJFJ"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "O Embaixador (Ao Vivo)",
+        "url": "https://open.spotify.com/album/37nwqMqf3kqIsssO30l8MG"
+      },
+      "artists": [
+        {
+          "name": "Gusttavo Lima",
+          "url": "https://open.spotify.com/artist/7MiDcPa6UiV3In7lIM71IN"
+        }
+      ],
+      "duration_ms": 178208,
+      "name": "Sujeito - Ao Vivo",
+      "url": "https://open.spotify.com/track/1CwyRAon1uO8TarUHrXZyP"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -587,22 +587,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Saudade N\u00edvel Hard",
-        "url": "https://open.spotify.com/album/3IcSLQztms4Fu55HXI7Tye"
-      },
-      "artists": [
-        {
-          "name": "Yasmin Santos",
-          "url": "https://open.spotify.com/artist/597XBqZtaiZC7laCNx3nVz"
-        }
-      ],
-      "duration_ms": 181846,
-      "name": "Saudade N\u00edvel Hard",
-      "url": "https://open.spotify.com/track/2dmGj5Nf01FcR6N4HPzAbL"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Simone & Simaria (Ao Vivo)",
         "url": "https://open.spotify.com/album/3bPPe3v10wYVuUw10f8uUM"
       },
@@ -619,6 +603,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "Saudade N\u00edvel Hard",
+        "url": "https://open.spotify.com/album/3IcSLQztms4Fu55HXI7Tye"
+      },
+      "artists": [
+        {
+          "name": "Yasmin Santos",
+          "url": "https://open.spotify.com/artist/597XBqZtaiZC7laCNx3nVz"
+        }
+      ],
+      "duration_ms": 181846,
+      "name": "Saudade N\u00edvel Hard",
+      "url": "https://open.spotify.com/track/2dmGj5Nf01FcR6N4HPzAbL"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "Mui\u00e9 Brava",
         "url": "https://open.spotify.com/album/2CxiqbhzoS3ZxqiJapoVA5"
       },
@@ -631,22 +631,6 @@
       "duration_ms": 201560,
       "name": "Mui\u00e9 brava",
       "url": "https://open.spotify.com/track/0ysTJCguBamXVvxwR1BNzE"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "No Pelo Em Campo Grande (ao Vivo)",
-        "url": "https://open.spotify.com/album/2Kk36Wo3Ie2fAHwleHygie"
-      },
-      "artists": [
-        {
-          "name": "Hugo & Guilherme",
-          "url": "https://open.spotify.com/artist/1LIuN7ov1IBQDdLsU83ojl"
-        }
-      ],
-      "duration_ms": 176575,
-      "name": "Namorada Reserva - Ao Vivo",
-      "url": "https://open.spotify.com/track/5GHA824FwkHeBl5u1T6kLj"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -671,6 +655,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "No Pelo Em Campo Grande (ao Vivo)",
+        "url": "https://open.spotify.com/album/2Kk36Wo3Ie2fAHwleHygie"
+      },
+      "artists": [
+        {
+          "name": "Hugo & Guilherme",
+          "url": "https://open.spotify.com/artist/1LIuN7ov1IBQDdLsU83ojl"
+        }
+      ],
+      "duration_ms": 176575,
+      "name": "Namorada Reserva - Ao Vivo",
+      "url": "https://open.spotify.com/track/5GHA824FwkHeBl5u1T6kLj"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "Start In S\u00e3o Paulo (ao Vivo)",
         "url": "https://open.spotify.com/album/33pKsFhYvUCQkZTmUx4h9k"
       },
@@ -683,42 +683,6 @@
       "duration_ms": 136176,
       "name": "Beber Com Emerg\u00eancia - Ao Vivo",
       "url": "https://open.spotify.com/track/1IcbQvHb9B7MikgQjfJtAl"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "Ter Amigos \u00c9 Melhor Que Ter Dinheiro, Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3R8CMeFQ1xbdFDCCIblgqn"
-      },
-      "artists": [
-        {
-          "name": "Z\u00e9 Ricardo & Thiago",
-          "url": "https://open.spotify.com/artist/4ZUahcHoVxr4lsrfdmhjhV"
-        },
-        {
-          "name": "Z\u00e9 Neto & Cristiano",
-          "url": "https://open.spotify.com/artist/6mMiBGWEX1sb0Ei0ofUqeg"
-        }
-      ],
-      "duration_ms": 162464,
-      "name": "Quem \u00c9 Seu Favorito - Ao Vivo",
-      "url": "https://open.spotify.com/track/7h4XA0Kz2YCKAJNYSdJVdd"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "Made in Ro\u00e7a (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3rRfJJYjeoqranLMo1udIU"
-      },
-      "artists": [
-        {
-          "name": "Loubet",
-          "url": "https://open.spotify.com/artist/6DtpcJP3QBgHfte3eKzUCI"
-        }
-      ],
-      "duration_ms": 187595,
-      "name": "Mui\u00e9, Chap\u00e9u e Butina - Ao Vivo",
-      "url": "https://open.spotify.com/track/1ZB3pjR7MdkIBbBzz4Fg9C"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -743,6 +707,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "Made in Ro\u00e7a (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3rRfJJYjeoqranLMo1udIU"
+      },
+      "artists": [
+        {
+          "name": "Loubet",
+          "url": "https://open.spotify.com/artist/6DtpcJP3QBgHfte3eKzUCI"
+        }
+      ],
+      "duration_ms": 187595,
+      "name": "Mui\u00e9, Chap\u00e9u e Butina - Ao Vivo",
+      "url": "https://open.spotify.com/track/1ZB3pjR7MdkIBbBzz4Fg9C"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "10 Anos Na Praia (Ao Vivo / Vol. 1)",
         "url": "https://open.spotify.com/album/6rtq152SsRhAcAvGmzoBWl"
       },
@@ -759,6 +739,26 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "Ter Amigos \u00c9 Melhor Que Ter Dinheiro, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3R8CMeFQ1xbdFDCCIblgqn"
+      },
+      "artists": [
+        {
+          "name": "Z\u00e9 Ricardo & Thiago",
+          "url": "https://open.spotify.com/artist/4ZUahcHoVxr4lsrfdmhjhV"
+        },
+        {
+          "name": "Z\u00e9 Neto & Cristiano",
+          "url": "https://open.spotify.com/artist/6mMiBGWEX1sb0Ei0ofUqeg"
+        }
+      ],
+      "duration_ms": 162464,
+      "name": "Quem \u00c9 Seu Favorito - Ao Vivo",
+      "url": "https://open.spotify.com/track/7h4XA0Kz2YCKAJNYSdJVdd"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "Na Conta da Loucura",
         "url": "https://open.spotify.com/album/1a4IghNswBIY8FlWFu32hF"
       },
@@ -771,6 +771,22 @@
       "duration_ms": 165074,
       "name": "Na Conta da Loucura",
       "url": "https://open.spotify.com/track/4uDtYKBYx6ucXktl0p6vMu"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Buteco Raiz (S\u00f3 As Derramadas) [Ao Vivo]",
+        "url": "https://open.spotify.com/album/2QUwcnKuQauMomrEftu2Ai"
+      },
+      "artists": [
+        {
+          "name": "Bruno & Barretto",
+          "url": "https://open.spotify.com/artist/70x9rYb58QCNNeNxuO3StS"
+        }
+      ],
+      "duration_ms": 163090,
+      "name": "Amor De Cana - Ao Vivo",
+      "url": "https://open.spotify.com/track/0fZfE8LEbsQT8eLMxqJBRF"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -795,38 +811,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Esquenta Do Felipe Ara\u00fajo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2t0KATEqI2hGmuDy6BzU33"
-      },
-      "artists": [
-        {
-          "name": "Felipe Ara\u00fajo",
-          "url": "https://open.spotify.com/artist/47uyFQHOD02S0lj9ptRpoB"
-        }
-      ],
-      "duration_ms": 162391,
-      "name": "Ainda Sou T\u00e3o Seu - Ao Vivo",
-      "url": "https://open.spotify.com/track/07PHNpknqZFw6N3GzNQWB8"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "Buteco Raiz (S\u00f3 As Derramadas) [Ao Vivo]",
-        "url": "https://open.spotify.com/album/2QUwcnKuQauMomrEftu2Ai"
-      },
-      "artists": [
-        {
-          "name": "Bruno & Barretto",
-          "url": "https://open.spotify.com/artist/70x9rYb58QCNNeNxuO3StS"
-        }
-      ],
-      "duration_ms": 163090,
-      "name": "Amor De Cana - Ao Vivo",
-      "url": "https://open.spotify.com/track/0fZfE8LEbsQT8eLMxqJBRF"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Mc Len\u00e7ol e Dj Travesseiro",
         "url": "https://open.spotify.com/album/6eBS5yuROQbX05f81qtbru"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 178700,
       "name": "MC Len\u00e7ol e DJ Travesseiro",
       "url": "https://open.spotify.com/track/2ozsutWRgcaZKJsQ6DvFFv"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Esquenta Do Felipe Ara\u00fajo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2t0KATEqI2hGmuDy6BzU33"
+      },
+      "artists": [
+        {
+          "name": "Felipe Ara\u00fajo",
+          "url": "https://open.spotify.com/artist/47uyFQHOD02S0lj9ptRpoB"
+        }
+      ],
+      "duration_ms": 162391,
+      "name": "Ainda Sou T\u00e3o Seu - Ao Vivo",
+      "url": "https://open.spotify.com/track/07PHNpknqZFw6N3GzNQWB8"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -895,22 +895,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Sigilo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/7GRukQVPHOjQW1l6o3W9aa"
-      },
-      "artists": [
-        {
-          "name": "Guilherme & Benuto",
-          "url": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
-        }
-      ],
-      "duration_ms": 165366,
-      "name": "Sigilo - Ao Vivo",
-      "url": "https://open.spotify.com/track/6vnKRiOjUjYT59xl4awHTx"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "ASSIM NASCE UM B\u00caBADO",
         "url": "https://open.spotify.com/album/4eSeT6FOFd9VmN4tCyyQc3"
       },
@@ -923,6 +907,22 @@
       "duration_ms": 223374,
       "name": "ASSIM NASCE UM B\u00caBADO",
       "url": "https://open.spotify.com/track/3p3iOpzsKOGMeNBaexBXXR"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Sigilo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/7GRukQVPHOjQW1l6o3W9aa"
+      },
+      "artists": [
+        {
+          "name": "Guilherme & Benuto",
+          "url": "https://open.spotify.com/artist/6m6e7D2TnV0aYMllFFwMxu"
+        }
+      ],
+      "duration_ms": 165366,
+      "name": "Sigilo - Ao Vivo",
+      "url": "https://open.spotify.com/track/6vnKRiOjUjYT59xl4awHTx"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -975,26 +975,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "C\u00ea Acredita",
-        "url": "https://open.spotify.com/album/5WePCCEsG1GwFRbnGISXrY"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Neto & Frederico",
-          "url": "https://open.spotify.com/artist/2FrLTuXGuFDzQsjKidB03W"
-        },
-        {
-          "name": "MC Kevinho",
-          "url": "https://open.spotify.com/artist/1mXAhKnZEdF6rotyyd4GBi"
-        }
-      ],
-      "duration_ms": 170517,
-      "name": "C\u00ea Acredita",
-      "url": "https://open.spotify.com/track/4sVkydp30HWLjOvF2ILbGy"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Aqui e Agora, Vol.1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/40T4QuY2o5FmisyJf3AlEf"
       },
@@ -1011,6 +991,26 @@
       "duration_ms": 183695,
       "name": "S\u00f3 de Sacanagem - Ao Vivo",
       "url": "https://open.spotify.com/track/40zJaB3z53PGaxIkYyieBP"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "C\u00ea Acredita",
+        "url": "https://open.spotify.com/album/5WePCCEsG1GwFRbnGISXrY"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Neto & Frederico",
+          "url": "https://open.spotify.com/artist/2FrLTuXGuFDzQsjKidB03W"
+        },
+        {
+          "name": "MC Kevinho",
+          "url": "https://open.spotify.com/artist/1mXAhKnZEdF6rotyyd4GBi"
+        }
+      ],
+      "duration_ms": 170517,
+      "name": "C\u00ea Acredita",
+      "url": "https://open.spotify.com/track/4sVkydp30HWLjOvF2ILbGy"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1435,6 +1435,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "De Copo Em Copo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5L89EcPmG4pLubz7jsmGmi"
+      },
+      "artists": [
+        {
+          "name": "George Henrique & Rodrigo",
+          "url": "https://open.spotify.com/artist/3FlCKtwOEYQQYyGVEbxG2Z"
+        }
+      ],
+      "duration_ms": 153756,
+      "name": "Segue O Plano - Ao Vivo",
+      "url": "https://open.spotify.com/track/4fPT1t2uhxDepW6OFMqvpD"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "Continua, Vol. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/3GhwRv4secHoQSIpzchEwy"
       },
@@ -1451,22 +1467,6 @@
       "duration_ms": 147826,
       "name": "Ponto Final - Ao Vivo",
       "url": "https://open.spotify.com/track/78UZagNegqHZAKv3491xB2"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "De Copo Em Copo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5L89EcPmG4pLubz7jsmGmi"
-      },
-      "artists": [
-        {
-          "name": "George Henrique & Rodrigo",
-          "url": "https://open.spotify.com/artist/3FlCKtwOEYQQYyGVEbxG2Z"
-        }
-      ],
-      "duration_ms": 153756,
-      "name": "Segue O Plano - Ao Vivo",
-      "url": "https://open.spotify.com/track/4fPT1t2uhxDepW6OFMqvpD"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1503,22 +1503,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Te Assumo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6yhEh4AnSgSw1PauUw41Rr"
-      },
-      "artists": [
-        {
-          "name": "Diego & Arnaldo",
-          "url": "https://open.spotify.com/artist/0CrGLmfVKzk9rAyiNb91ft"
-        }
-      ],
-      "duration_ms": 195354,
-      "name": "Te Assumo - Ao Vivo",
-      "url": "https://open.spotify.com/track/7zIghh6yq3ldfdwU0meLbu"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Agora \u00c9 Que S\u00e3o Elas 2 (Ao Vivo | Ac\u00fastico)",
         "url": "https://open.spotify.com/album/2NLcvAUpdh2P3iIZxiEbs4"
       },
@@ -1551,6 +1535,22 @@
       "duration_ms": 170038,
       "name": "Compartilhando M\u00e1goa",
       "url": "https://open.spotify.com/track/3M6QJpWhM9NPcBwxTRKLlH"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Te Assumo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6yhEh4AnSgSw1PauUw41Rr"
+      },
+      "artists": [
+        {
+          "name": "Diego & Arnaldo",
+          "url": "https://open.spotify.com/artist/0CrGLmfVKzk9rAyiNb91ft"
+        }
+      ],
+      "duration_ms": 195354,
+      "name": "Te Assumo - Ao Vivo",
+      "url": "https://open.spotify.com/track/7zIghh6yq3ldfdwU0meLbu"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1615,6 +1615,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "Alguns Defeitos",
+        "url": "https://open.spotify.com/album/55bLrQZIshSyN5C9x1CQsh"
+      },
+      "artists": [
+        {
+          "name": "Juan Marcus & Vin\u00edcius",
+          "url": "https://open.spotify.com/artist/0GVW2S0kS9yOIEo93ZCNLW"
+        }
+      ],
+      "duration_ms": 185659,
+      "name": "Alguns Defeitos",
+      "url": "https://open.spotify.com/track/2Bl3dk6diYybHz4qhJ3w68"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "Se \u00e9 pra Gente Ficar (feat. Wesley Safad\u00e3o)",
         "url": "https://open.spotify.com/album/708cNliAxiocHBCsFZCbIy"
       },
@@ -1631,22 +1647,6 @@
       "duration_ms": 176236,
       "name": "Se \u00e9 pra Gente Ficar (feat. Wesley Safad\u00e3o)",
       "url": "https://open.spotify.com/track/6X5jBkAFu7HE3jigdoVW3r"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "Alguns Defeitos",
-        "url": "https://open.spotify.com/album/55bLrQZIshSyN5C9x1CQsh"
-      },
-      "artists": [
-        {
-          "name": "Juan Marcus & Vin\u00edcius",
-          "url": "https://open.spotify.com/artist/0GVW2S0kS9yOIEo93ZCNLW"
-        }
-      ],
-      "duration_ms": 185659,
-      "name": "Alguns Defeitos",
-      "url": "https://open.spotify.com/track/2Bl3dk6diYybHz4qhJ3w68"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1707,22 +1707,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Guias Dvd 2018",
-        "url": "https://open.spotify.com/album/016TMUgaDtdnnjBBi1HwVz"
-      },
-      "artists": [
-        {
-          "name": "Maiara & Maraisa",
-          "url": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
-        }
-      ],
-      "duration_ms": 163946,
-      "name": "Cora\u00e7\u00e3o Infectado",
-      "url": "https://open.spotify.com/track/3buGB7k4NFkMEz4RA8BMYn"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Cancela o Sentimento (feat. Mar\u00edlia Mendon\u00e7a)",
         "url": "https://open.spotify.com/album/6BUjNYSPOiRcyARuPkcwhn"
       },
@@ -1739,6 +1723,22 @@
       "duration_ms": 191161,
       "name": "Cancela o Sentimento (feat. Mar\u00edlia Mendon\u00e7a)",
       "url": "https://open.spotify.com/track/0PVjuxjgUJldBATilksYW2"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Guias Dvd 2018",
+        "url": "https://open.spotify.com/album/016TMUgaDtdnnjBBi1HwVz"
+      },
+      "artists": [
+        {
+          "name": "Maiara & Maraisa",
+          "url": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
+        }
+      ],
+      "duration_ms": 163946,
+      "name": "Cora\u00e7\u00e3o Infectado",
+      "url": "https://open.spotify.com/track/3buGB7k4NFkMEz4RA8BMYn"
     }
   ],
   "unique_name": "Sertanejo no Trabalho",

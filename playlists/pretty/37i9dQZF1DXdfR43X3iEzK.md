@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfR43X3iEzK.md) - [plain]
 
 > my alt/pop could mean anything ⚔️ cover: Soraya Cinema
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,839 likes - 90 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,845 likes - 90 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdfR43X3iEzK.md) - [plain]
 | 89 | [NIGHT OUT](https://open.spotify.com/track/2I0d5mI7uU4NqJJ9uD9fmK) | [Jea Mira](https://open.spotify.com/artist/251W9nU4osxaBuBkU9HXT3) | [Ironic?](https://open.spotify.com/album/6H1ou0W0EZl6JO6CyjU8Df) | 2:32 |
 | 90 | [Vending Machine](https://open.spotify.com/track/3FampdJjnIzpdxLyTtTCyb) | [Valley](https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc) | [Vending Machine](https://open.spotify.com/album/3JH7oecZaWwIlg4XbvW2IX) | 3:31 |
 
-Snapshot ID: `AAAAAAY87xd9KuX7hHIm7m4063exbcWt`
+Snapshot ID: `AAAAALwZYI01cZOechKXq0tliHsALsxF`

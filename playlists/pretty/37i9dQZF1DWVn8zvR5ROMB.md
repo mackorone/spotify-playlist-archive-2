@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 
 > Country music's latest offerings featuring Hudson Westbrook, The Jack Wharff Band, Priscilla Block and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 413,422 likes - 95 songs - 5 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 413,472 likes - 95 songs - 5 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 | 94 | [Simplest Way](https://open.spotify.com/track/3bskwTN8otD1ghJrChowPI) | [Brendan Walter](https://open.spotify.com/artist/4iaoMQUDk7KmWj6XUFgGat) | [Simplest Way](https://open.spotify.com/album/18UH546GEAJDGBF32YN2Rg) | 3:07 |
 | 95 | [Another Life](https://open.spotify.com/track/4wALPCNaCQZ6v0XRjvcfW3) | [Luke Rob](https://open.spotify.com/artist/6xVnksnC8qln4WUd7Y3muQ) | [Another Life](https://open.spotify.com/album/1eI97OmxVmkJJqqaLc0d4S) | 3:42 |
 
-Snapshot ID: `AAAAAMtvhQLH1HZPRDvjARykz0czsiUU`
+Snapshot ID: `AAAAAH2i41hS3DvbUFT9Jy0oYL4iJTug`

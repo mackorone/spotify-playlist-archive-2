@@ -1,12 +1,12 @@
 {
   "description": "Celebrate the Savior being born by worshipping along with these Christmas songs.",
-  "num_followers": 114584,
+  "num_followers": 114808,
   "original_name": "Christmas Worship",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEm9aC1OehpuUbCurZGvdUgJGCgV",
+  "snapshot_id": "AAAAALI/TsbpXurrxhR3/6pylIetCeau",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:15",
@@ -295,22 +295,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "His Name Shall Be",
-        "url": "https://open.spotify.com/album/1dzy5inEoBqKD9zVQU0iJw"
-      },
-      "artists": [
-        {
-          "name": "Charity Gayle",
-          "url": "https://open.spotify.com/artist/57YsESW6BGZLHQgOg8AiAq"
-        }
-      ],
-      "duration_ms": 281306,
-      "name": "His Name Shall Be (Isaiah 9)",
-      "url": "https://open.spotify.com/track/4d2Q7fiJtzQ8UELx8CYk8t"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "O What A King",
         "url": "https://open.spotify.com/album/46eot52LKOTnBwDwIdOMfu"
       },
@@ -327,34 +311,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Joy To Our World",
-        "url": "https://open.spotify.com/album/6rwwb34IZFoebbkLoMNwn4"
+        "name": "His Name Shall Be",
+        "url": "https://open.spotify.com/album/1dzy5inEoBqKD9zVQU0iJw"
       },
       "artists": [
         {
-          "name": "Jordan Feliz",
-          "url": "https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA"
+          "name": "Charity Gayle",
+          "url": "https://open.spotify.com/artist/57YsESW6BGZLHQgOg8AiAq"
         }
       ],
-      "duration_ms": 247527,
-      "name": "Hallelujah Our King",
-      "url": "https://open.spotify.com/track/0Zy6MFHQQv5saKuM0vxAli"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "O Holy Night",
-        "url": "https://open.spotify.com/album/6xfvuSBrmQB7CPSC8PwFwI"
-      },
-      "artists": [
-        {
-          "name": "Gracie Binion",
-          "url": "https://open.spotify.com/artist/0ZDuCmctvivaIwQuHrg48n"
-        }
-      ],
-      "duration_ms": 310560,
-      "name": "O Holy Night",
-      "url": "https://open.spotify.com/track/04ak5bYPAUuJ7WjEsK3LJP"
+      "duration_ms": 281306,
+      "name": "His Name Shall Be (Isaiah 9)",
+      "url": "https://open.spotify.com/track/4d2Q7fiJtzQ8UELx8CYk8t"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -375,18 +343,34 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Come and Behold",
-        "url": "https://open.spotify.com/album/5XZcyMGTagFjqltXb35s8u"
+        "name": "O Holy Night",
+        "url": "https://open.spotify.com/album/6xfvuSBrmQB7CPSC8PwFwI"
       },
       "artists": [
         {
-          "name": "River Valley Worship",
-          "url": "https://open.spotify.com/artist/1VXCIEol192OgSF9VzowGV"
+          "name": "Gracie Binion",
+          "url": "https://open.spotify.com/artist/0ZDuCmctvivaIwQuHrg48n"
         }
       ],
-      "duration_ms": 310184,
-      "name": "Come and Behold",
-      "url": "https://open.spotify.com/track/2Fvb8BQxNG27NvrMU8tyX6"
+      "duration_ms": 310560,
+      "name": "O Holy Night",
+      "url": "https://open.spotify.com/track/04ak5bYPAUuJ7WjEsK3LJP"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Joy To Our World",
+        "url": "https://open.spotify.com/album/6rwwb34IZFoebbkLoMNwn4"
+      },
+      "artists": [
+        {
+          "name": "Jordan Feliz",
+          "url": "https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA"
+        }
+      ],
+      "duration_ms": 247527,
+      "name": "Hallelujah Our King",
+      "url": "https://open.spotify.com/track/0Zy6MFHQQv5saKuM0vxAli"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -407,6 +391,22 @@
       "duration_ms": 217299,
       "name": "Our King Has Come",
       "url": "https://open.spotify.com/track/55qWotxqUod4d6T4SjatSk"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Come and Behold",
+        "url": "https://open.spotify.com/album/5XZcyMGTagFjqltXb35s8u"
+      },
+      "artists": [
+        {
+          "name": "River Valley Worship",
+          "url": "https://open.spotify.com/artist/1VXCIEol192OgSF9VzowGV"
+        }
+      ],
+      "duration_ms": 310184,
+      "name": "Come and Behold",
+      "url": "https://open.spotify.com/track/2Fvb8BQxNG27NvrMU8tyX6"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -451,22 +451,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Hallelujah Here Below",
-        "url": "https://open.spotify.com/album/3gFcCl38Vch9JlHDP2WktC"
-      },
-      "artists": [
-        {
-          "name": "Elevation Worship",
-          "url": "https://open.spotify.com/artist/3YCKuqpv9nCsIhJ2v8SMix"
-        }
-      ],
-      "duration_ms": 268949,
-      "name": "Here Comes Heaven",
-      "url": "https://open.spotify.com/track/7llyaJ7gnmIB19cp4hWc1g"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Receive Our King",
         "url": "https://open.spotify.com/album/37RG4Ybo9LMPZ8pArKkzYy"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 248268,
       "name": "Come Thou Long Expected Jesus",
       "url": "https://open.spotify.com/track/177jEwUqgmdmw6uccm6SfJ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Hallelujah Here Below",
+        "url": "https://open.spotify.com/album/3gFcCl38Vch9JlHDP2WktC"
+      },
+      "artists": [
+        {
+          "name": "Elevation Worship",
+          "url": "https://open.spotify.com/artist/3YCKuqpv9nCsIhJ2v8SMix"
+        }
+      ],
+      "duration_ms": 268949,
+      "name": "Here Comes Heaven",
+      "url": "https://open.spotify.com/track/7llyaJ7gnmIB19cp4hWc1g"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -531,22 +531,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "O Come All Ye Faithful - Recorded at Sound Stage Studios Nashville",
-        "url": "https://open.spotify.com/album/60RYE09w9rWq0qg6IT9rha"
-      },
-      "artists": [
-        {
-          "name": "Elevation Worship",
-          "url": "https://open.spotify.com/artist/3YCKuqpv9nCsIhJ2v8SMix"
-        }
-      ],
-      "duration_ms": 224527,
-      "name": "O Come All Ye Faithful - Recorded at Sound Stage Studios Nashville",
-      "url": "https://open.spotify.com/track/6Yr2cyWPpdHeWVsOwu9rzg"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Because of Bethlehem",
         "url": "https://open.spotify.com/album/4lyF2RpgKbfEnW72gMQWes"
       },
@@ -559,6 +543,22 @@
       "duration_ms": 263051,
       "name": "Because of Bethlehem",
       "url": "https://open.spotify.com/track/1zTTa7l8ANupUFWjAzlgV3"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "O Come All Ye Faithful - Recorded at Sound Stage Studios Nashville",
+        "url": "https://open.spotify.com/album/60RYE09w9rWq0qg6IT9rha"
+      },
+      "artists": [
+        {
+          "name": "Elevation Worship",
+          "url": "https://open.spotify.com/artist/3YCKuqpv9nCsIhJ2v8SMix"
+        }
+      ],
+      "duration_ms": 224527,
+      "name": "O Come All Ye Faithful - Recorded at Sound Stage Studios Nashville",
+      "url": "https://open.spotify.com/track/6Yr2cyWPpdHeWVsOwu9rzg"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Saviour",
-        "url": "https://open.spotify.com/album/7noLUyCB1UokVaRfd7Zgom"
-      },
-      "artists": [
-        {
-          "name": "We Are Messengers",
-          "url": "https://open.spotify.com/artist/5WcisvYoq6332gCUX039Jd"
-        }
-      ],
-      "duration_ms": 258209,
-      "name": "Saviour",
-      "url": "https://open.spotify.com/track/7g6DscMtOV2ddOUsanh9Eo"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "O Come, All You Unfaithful (Acoustic)",
         "url": "https://open.spotify.com/album/68bA02GfedWYl8tkHwa7yP"
       },
@@ -743,6 +727,22 @@
       "duration_ms": 231851,
       "name": "O Come, All You Unfaithful - Acoustic",
       "url": "https://open.spotify.com/track/0yBld8cFVpzoaZAIApwycM"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Saviour",
+        "url": "https://open.spotify.com/album/7noLUyCB1UokVaRfd7Zgom"
+      },
+      "artists": [
+        {
+          "name": "We Are Messengers",
+          "url": "https://open.spotify.com/artist/5WcisvYoq6332gCUX039Jd"
+        }
+      ],
+      "duration_ms": 258209,
+      "name": "Saviour",
+      "url": "https://open.spotify.com/track/7g6DscMtOV2ddOUsanh9Eo"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -907,26 +907,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Christmas Sanctus",
-        "url": "https://open.spotify.com/album/1oXzpoJQdYpYvbe0N6CbIk"
-      },
-      "artists": [
-        {
-          "name": "Keith & Kristyn Getty",
-          "url": "https://open.spotify.com/artist/0I4Bk2s2BUJyykCwtxx8Xx"
-        },
-        {
-          "name": "The Getty Girls",
-          "url": "https://open.spotify.com/artist/3V65Gy3Luidoo7kBhplU9a"
-        }
-      ],
-      "duration_ms": 260973,
-      "name": "Christmas Sanctus (Holy, Holy, Holy)",
-      "url": "https://open.spotify.com/track/3uSc3dsYu33RmO5feeOynf"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "UNEXPECTED KING",
         "url": "https://open.spotify.com/album/7JiiLLPbmDA6fAyfmz3uME"
       },
@@ -955,6 +935,26 @@
       "duration_ms": 258954,
       "name": "The Wait is Over",
       "url": "https://open.spotify.com/track/45clpYzIdS7Ju6yOSCxkaL"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Christmas Sanctus",
+        "url": "https://open.spotify.com/album/1oXzpoJQdYpYvbe0N6CbIk"
+      },
+      "artists": [
+        {
+          "name": "Keith & Kristyn Getty",
+          "url": "https://open.spotify.com/artist/0I4Bk2s2BUJyykCwtxx8Xx"
+        },
+        {
+          "name": "The Getty Girls",
+          "url": "https://open.spotify.com/artist/3V65Gy3Luidoo7kBhplU9a"
+        }
+      ],
+      "duration_ms": 260973,
+      "name": "Christmas Sanctus (Holy, Holy, Holy)",
+      "url": "https://open.spotify.com/track/3uSc3dsYu33RmO5feeOynf"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Far as the Curse Is Found",
-        "url": "https://open.spotify.com/album/1x3VB1YsczR7XZ3Fi3rq8N"
-      },
-      "artists": [
-        {
-          "name": "Stillcreek",
-          "url": "https://open.spotify.com/artist/11gEoW9B8Wb6GjflubNjOW"
-        }
-      ],
-      "duration_ms": 301007,
-      "name": "Far as the Curse Is Found",
-      "url": "https://open.spotify.com/track/3MUpZdOleMW72N0OrsKdnR"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Glorious Night",
         "url": "https://open.spotify.com/album/04mwGBc455Pej76x319aJF"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 157928,
       "name": "O Holy Night - Piano",
       "url": "https://open.spotify.com/track/6hkArPhWuxjAkLXlQrXbDZ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Far as the Curse Is Found",
+        "url": "https://open.spotify.com/album/1x3VB1YsczR7XZ3Fi3rq8N"
+      },
+      "artists": [
+        {
+          "name": "Stillcreek",
+          "url": "https://open.spotify.com/artist/11gEoW9B8Wb6GjflubNjOW"
+        }
+      ],
+      "duration_ms": 301007,
+      "name": "Far as the Curse Is Found",
+      "url": "https://open.spotify.com/track/3MUpZdOleMW72N0OrsKdnR"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1071,26 +1071,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Christmas Worship",
-        "url": "https://open.spotify.com/album/5KK6QtUfcfXobZdrA2vR8e"
-      },
-      "artists": [
-        {
-          "name": "Gateway Worship",
-          "url": "https://open.spotify.com/artist/2b6REyd5UBBp4ZPDhZ2TNB"
-        },
-        {
-          "name": "Mark Harris",
-          "url": "https://open.spotify.com/artist/0ERAlKS38gJDsFr6ttyuov"
-        }
-      ],
-      "duration_ms": 271878,
-      "name": "O Come All Ye Faithful",
-      "url": "https://open.spotify.com/track/4TQzoDASSz16dWGdUvd1mO"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Worship in the Word, Christmas (Live)",
         "url": "https://open.spotify.com/album/6AMwxLTuB0LqgJdUsrWy4W"
       },
@@ -1111,18 +1091,22 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Someone Like Me",
-        "url": "https://open.spotify.com/album/0T4LAUwTj5aClzpGfJAqNc"
+        "name": "Christmas Worship",
+        "url": "https://open.spotify.com/album/5KK6QtUfcfXobZdrA2vR8e"
       },
       "artists": [
         {
-          "name": "Evan Craft",
-          "url": "https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4"
+          "name": "Gateway Worship",
+          "url": "https://open.spotify.com/artist/2b6REyd5UBBp4ZPDhZ2TNB"
+        },
+        {
+          "name": "Mark Harris",
+          "url": "https://open.spotify.com/artist/0ERAlKS38gJDsFr6ttyuov"
         }
       ],
-      "duration_ms": 218613,
-      "name": "Someone Like Me",
-      "url": "https://open.spotify.com/track/5xp9busHkdxMlmlKObfH12"
+      "duration_ms": 271878,
+      "name": "O Come All Ye Faithful",
+      "url": "https://open.spotify.com/track/4TQzoDASSz16dWGdUvd1mO"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1143,6 +1127,22 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "When Christmas Comes",
+        "url": "https://open.spotify.com/album/3R2VCPanRYetPeXJ5bmDmj"
+      },
+      "artists": [
+        {
+          "name": "Kim Walker-Smith",
+          "url": "https://open.spotify.com/artist/4leTWyczsXYGlzUh8sFGSz"
+        }
+      ],
+      "duration_ms": 227813,
+      "name": "O Come, O Come, Emmanuel",
+      "url": "https://open.spotify.com/track/4wV3z1k4Fhj3oJvlnABJhk"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "Behold",
         "url": "https://open.spotify.com/album/3rqm2bP90S8oJb2XHjogcN"
       },
@@ -1159,18 +1159,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "When Christmas Comes",
-        "url": "https://open.spotify.com/album/3R2VCPanRYetPeXJ5bmDmj"
+        "name": "Someone Like Me",
+        "url": "https://open.spotify.com/album/0T4LAUwTj5aClzpGfJAqNc"
       },
       "artists": [
         {
-          "name": "Kim Walker-Smith",
-          "url": "https://open.spotify.com/artist/4leTWyczsXYGlzUh8sFGSz"
+          "name": "Evan Craft",
+          "url": "https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4"
         }
       ],
-      "duration_ms": 227813,
-      "name": "O Come, O Come, Emmanuel",
-      "url": "https://open.spotify.com/track/4wV3z1k4Fhj3oJvlnABJhk"
+      "duration_ms": 218613,
+      "name": "Someone Like Me",
+      "url": "https://open.spotify.com/track/5xp9busHkdxMlmlKObfH12"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1211,26 +1211,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Mercy In A Manger",
-        "url": "https://open.spotify.com/album/1P8k4am7eNKqNQAA0EBXjD"
-      },
-      "artists": [
-        {
-          "name": "Evan Craft",
-          "url": "https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4"
-        },
-        {
-          "name": "Mitch Wong",
-          "url": "https://open.spotify.com/artist/0NmuD3IXcEGYAEX5hZxu39"
-        }
-      ],
-      "duration_ms": 214192,
-      "name": "Mercy In A Manger",
-      "url": "https://open.spotify.com/track/68PkFLi9OXi6JLF9rID2Wn"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "For The Honor",
         "url": "https://open.spotify.com/album/7AF8bOSZOINrMfLOhZVydc"
       },
@@ -1243,30 +1223,6 @@
       "duration_ms": 220426,
       "name": "Our King Has Come (Live)",
       "url": "https://open.spotify.com/track/2fNd8uZp9GvyxJKHa6bOo0"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Adore Him",
-        "url": "https://open.spotify.com/album/06MeFxZ2kmyEzuwgxJYmi9"
-      },
-      "artists": [
-        {
-          "name": "Citipointe Worship",
-          "url": "https://open.spotify.com/artist/4QU2KMv8a76IHXUYruc3r2"
-        },
-        {
-          "name": "Becky Lucas",
-          "url": "https://open.spotify.com/artist/7HCn9LFCIK5RaGklYwEt8N"
-        },
-        {
-          "name": "Chardon Lewis",
-          "url": "https://open.spotify.com/artist/45LYhTlK3RpgFCIvO8fMcx"
-        }
-      ],
-      "duration_ms": 270163,
-      "name": "Adore Him",
-      "url": "https://open.spotify.com/track/3dp6fAwRQ5MYNmJTWdYVhD"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1291,26 +1247,46 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Welcome The King",
-        "url": "https://open.spotify.com/album/6b0yWqOkzRx98kejhpaKnQ"
+        "name": "Mercy In A Manger",
+        "url": "https://open.spotify.com/album/1P8k4am7eNKqNQAA0EBXjD"
       },
       "artists": [
         {
-          "name": "Chase & Co.",
-          "url": "https://open.spotify.com/artist/51QbzvHA7CzMBA9CwWL46n"
+          "name": "Evan Craft",
+          "url": "https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4"
         },
         {
-          "name": "Elevate Life Music",
-          "url": "https://open.spotify.com/artist/7zmUou9bQc2X6YFKtkFUox"
-        },
-        {
-          "name": "Clay Jones",
-          "url": "https://open.spotify.com/artist/65hUNyTI4D5vzhtmVoKU34"
+          "name": "Mitch Wong",
+          "url": "https://open.spotify.com/artist/0NmuD3IXcEGYAEX5hZxu39"
         }
       ],
-      "duration_ms": 238429,
-      "name": "Welcome The King",
-      "url": "https://open.spotify.com/track/0GLOytQZcVtmHmDbo4cgNs"
+      "duration_ms": 214192,
+      "name": "Mercy In A Manger",
+      "url": "https://open.spotify.com/track/68PkFLi9OXi6JLF9rID2Wn"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Adore Him",
+        "url": "https://open.spotify.com/album/06MeFxZ2kmyEzuwgxJYmi9"
+      },
+      "artists": [
+        {
+          "name": "Citipointe Worship",
+          "url": "https://open.spotify.com/artist/4QU2KMv8a76IHXUYruc3r2"
+        },
+        {
+          "name": "Becky Lucas",
+          "url": "https://open.spotify.com/artist/7HCn9LFCIK5RaGklYwEt8N"
+        },
+        {
+          "name": "Chardon Lewis",
+          "url": "https://open.spotify.com/artist/45LYhTlK3RpgFCIvO8fMcx"
+        }
+      ],
+      "duration_ms": 270163,
+      "name": "Adore Him",
+      "url": "https://open.spotify.com/track/3dp6fAwRQ5MYNmJTWdYVhD"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1351,42 +1327,26 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Wonder",
-        "url": "https://open.spotify.com/album/1LJoOHO2yuFhINaApM2YAu"
+        "name": "Welcome The King",
+        "url": "https://open.spotify.com/album/6b0yWqOkzRx98kejhpaKnQ"
       },
       "artists": [
         {
-          "name": "Church of the City",
-          "url": "https://open.spotify.com/artist/0JEaOx0otT35qgkj1w4oBw"
+          "name": "Chase & Co.",
+          "url": "https://open.spotify.com/artist/51QbzvHA7CzMBA9CwWL46n"
         },
         {
-          "name": "Kyndall Cowart",
-          "url": "https://open.spotify.com/artist/7zUb977dmkv4BOJirMsCwK"
+          "name": "Elevate Life Music",
+          "url": "https://open.spotify.com/artist/7zmUou9bQc2X6YFKtkFUox"
         },
         {
-          "name": "Patrick Mayberry",
-          "url": "https://open.spotify.com/artist/4ry1oelvTLzDwOKVxLpzwo"
+          "name": "Clay Jones",
+          "url": "https://open.spotify.com/artist/65hUNyTI4D5vzhtmVoKU34"
         }
       ],
-      "duration_ms": 286309,
-      "name": "Wonder",
-      "url": "https://open.spotify.com/track/5Onah4km5Ce9evxP0seTBa"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "O Holy Night (Live)",
-        "url": "https://open.spotify.com/album/0BlMOCzMsA4yaZxTh2SKOw"
-      },
-      "artists": [
-        {
-          "name": "Victory House Worship",
-          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
-        }
-      ],
-      "duration_ms": 326813,
-      "name": "O Holy Night - Live",
-      "url": "https://open.spotify.com/track/46ME2mLKnWglNEnYeEeHyU"
+      "duration_ms": 238429,
+      "name": "Welcome The King",
+      "url": "https://open.spotify.com/track/0GLOytQZcVtmHmDbo4cgNs"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1435,22 +1395,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Come and Behold (feat. Seacoast)",
-        "url": "https://open.spotify.com/album/5L5rnCOymoKNVFoFU6vMYA"
+        "name": "O Holy Night (Live)",
+        "url": "https://open.spotify.com/album/0BlMOCzMsA4yaZxTh2SKOw"
       },
       "artists": [
         {
-          "name": "River Valley Worship",
-          "url": "https://open.spotify.com/artist/1VXCIEol192OgSF9VzowGV"
-        },
-        {
-          "name": "Seacoast",
-          "url": "https://open.spotify.com/artist/0x6XZndsBaAe2jNT5j3VHv"
+          "name": "Victory House Worship",
+          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
         }
       ],
-      "duration_ms": 291314,
-      "name": "Come and Behold (feat. Seacoast)",
-      "url": "https://open.spotify.com/track/2MikEKt3soU92xOeUZpW95"
+      "duration_ms": 326813,
+      "name": "O Holy Night - Live",
+      "url": "https://open.spotify.com/track/46ME2mLKnWglNEnYeEeHyU"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1471,18 +1427,46 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Creator Of The Stars Of Night",
-        "url": "https://open.spotify.com/album/10kQzwlnz9Lr13J5il5pJq"
+        "name": "Wonder",
+        "url": "https://open.spotify.com/album/1LJoOHO2yuFhINaApM2YAu"
       },
       "artists": [
         {
-          "name": "Sarah Kroger",
-          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
+          "name": "Church of the City",
+          "url": "https://open.spotify.com/artist/0JEaOx0otT35qgkj1w4oBw"
+        },
+        {
+          "name": "Kyndall Cowart",
+          "url": "https://open.spotify.com/artist/7zUb977dmkv4BOJirMsCwK"
+        },
+        {
+          "name": "Patrick Mayberry",
+          "url": "https://open.spotify.com/artist/4ry1oelvTLzDwOKVxLpzwo"
         }
       ],
-      "duration_ms": 196600,
-      "name": "Creator Of The Stars Of Night",
-      "url": "https://open.spotify.com/track/3bvTzoVbDtac28Sap48qfr"
+      "duration_ms": 286309,
+      "name": "Wonder",
+      "url": "https://open.spotify.com/track/5Onah4km5Ce9evxP0seTBa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Come and Behold (feat. Seacoast)",
+        "url": "https://open.spotify.com/album/5L5rnCOymoKNVFoFU6vMYA"
+      },
+      "artists": [
+        {
+          "name": "River Valley Worship",
+          "url": "https://open.spotify.com/artist/1VXCIEol192OgSF9VzowGV"
+        },
+        {
+          "name": "Seacoast",
+          "url": "https://open.spotify.com/artist/0x6XZndsBaAe2jNT5j3VHv"
+        }
+      ],
+      "duration_ms": 291314,
+      "name": "Come and Behold (feat. Seacoast)",
+      "url": "https://open.spotify.com/track/2MikEKt3soU92xOeUZpW95"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1507,38 +1491,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Come Behold (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/7JcxtFaa7QGYiLAMFEEfIb"
+        "name": "Hymns: Advent",
+        "url": "https://open.spotify.com/album/3roIp9N3qtpl6s82lBtC2d"
       },
       "artists": [
         {
-          "name": "Celtic Worship",
-          "url": "https://open.spotify.com/artist/0h2AQKpVBEEXQQ03KGf7ep"
-        },
-        {
-          "name": "Zerua Music",
-          "url": "https://open.spotify.com/artist/0s7V4D5Pze7tmFl991No8G"
+          "name": "Sarah Kroger",
+          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
         }
       ],
-      "duration_ms": 287806,
-      "name": "Prince of Peace - Gospel Version",
-      "url": "https://open.spotify.com/track/3EsFWsRElXU0ic8NgL4qJG"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "He Is With Us",
-        "url": "https://open.spotify.com/album/3f34eb73ZqW3SWk6Qmhg9O"
-      },
-      "artists": [
-        {
-          "name": "Rock City Worship",
-          "url": "https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB"
-        }
-      ],
-      "duration_ms": 175682,
-      "name": "Angels We Have Heard on High",
-      "url": "https://open.spotify.com/track/0GJN6RhWBKXlmfD8DrVw0M"
+      "duration_ms": 136200,
+      "name": "Ave Maria",
+      "url": "https://open.spotify.com/track/2tJ8Z1uvvrvxUC43OsVC8y"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1559,18 +1523,38 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Hymns: Advent",
-        "url": "https://open.spotify.com/album/3roIp9N3qtpl6s82lBtC2d"
+        "name": "He Is With Us",
+        "url": "https://open.spotify.com/album/3f34eb73ZqW3SWk6Qmhg9O"
       },
       "artists": [
         {
-          "name": "Sarah Kroger",
-          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
+          "name": "Rock City Worship",
+          "url": "https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB"
         }
       ],
-      "duration_ms": 136200,
-      "name": "Ave Maria",
-      "url": "https://open.spotify.com/track/2tJ8Z1uvvrvxUC43OsVC8y"
+      "duration_ms": 175682,
+      "name": "Angels We Have Heard on High",
+      "url": "https://open.spotify.com/track/0GJN6RhWBKXlmfD8DrVw0M"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Come Behold (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/7JcxtFaa7QGYiLAMFEEfIb"
+      },
+      "artists": [
+        {
+          "name": "Celtic Worship",
+          "url": "https://open.spotify.com/artist/0h2AQKpVBEEXQQ03KGf7ep"
+        },
+        {
+          "name": "Zerua Music",
+          "url": "https://open.spotify.com/artist/0s7V4D5Pze7tmFl991No8G"
+        }
+      ],
+      "duration_ms": 287806,
+      "name": "Prince of Peace - Gospel Version",
+      "url": "https://open.spotify.com/track/3EsFWsRElXU0ic8NgL4qJG"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1591,6 +1575,22 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "Creator Of The Stars Of Night",
+        "url": "https://open.spotify.com/album/10kQzwlnz9Lr13J5il5pJq"
+      },
+      "artists": [
+        {
+          "name": "Sarah Kroger",
+          "url": "https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH"
+        }
+      ],
+      "duration_ms": 196600,
+      "name": "Creator Of The Stars Of Night",
+      "url": "https://open.spotify.com/track/3bvTzoVbDtac28Sap48qfr"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "The Gift",
         "url": "https://open.spotify.com/album/2wC0LQeUpBAEUqW4Ca0J41"
       },
@@ -1603,6 +1603,22 @@
       "duration_ms": 247141,
       "name": "Generous God (Gloria)",
       "url": "https://open.spotify.com/track/6WS8XlgxOp6rEqZGAjj0CY"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "The Manger King",
+        "url": "https://open.spotify.com/album/354Du0hoiLQsPEcvIc2D2g"
+      },
+      "artists": [
+        {
+          "name": "Prestonwood Worship",
+          "url": "https://open.spotify.com/artist/0vj1ONO111GpehfAlHuYFs"
+        }
+      ],
+      "duration_ms": 277053,
+      "name": "The Manger King - Acoustic Version",
+      "url": "https://open.spotify.com/track/5aSQ5eoJh4zDsRmgOe0aPW"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1623,18 +1639,30 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "The Manger King",
-        "url": "https://open.spotify.com/album/354Du0hoiLQsPEcvIc2D2g"
+        "name": "Joy to the World (Got My Joy Back)",
+        "url": "https://open.spotify.com/album/4VNKkD80myJbr37Ox1Ln7i"
       },
       "artists": [
         {
-          "name": "Prestonwood Worship",
-          "url": "https://open.spotify.com/artist/0vj1ONO111GpehfAlHuYFs"
+          "name": "North Palm Worship",
+          "url": "https://open.spotify.com/artist/1oSrA2oH5V1Qo4jNPD0BMF"
+        },
+        {
+          "name": "Deborah Hong",
+          "url": "https://open.spotify.com/artist/5m2lVUGIlAlnt0HgxH66UW"
+        },
+        {
+          "name": "Ashleigh Zacarias",
+          "url": "https://open.spotify.com/artist/0BZyMofPPlqrcO5ytwfOkD"
+        },
+        {
+          "name": "Tim Rice",
+          "url": "https://open.spotify.com/artist/6nJa2twTyHMFadCODSWbV3"
         }
       ],
-      "duration_ms": 277053,
-      "name": "The Manger King - Acoustic Version",
-      "url": "https://open.spotify.com/track/5aSQ5eoJh4zDsRmgOe0aPW"
+      "duration_ms": 273200,
+      "name": "Joy to the World (Got My Joy Back)",
+      "url": "https://open.spotify.com/track/5imOYcdSYnjihGOvV80Ihs"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1671,34 +1699,6 @@
       "duration_ms": 264160,
       "name": "Behold",
       "url": "https://open.spotify.com/track/36xYoOtShnAMxoMfdblRIZ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Joy to the World (Got My Joy Back)",
-        "url": "https://open.spotify.com/album/4VNKkD80myJbr37Ox1Ln7i"
-      },
-      "artists": [
-        {
-          "name": "North Palm Worship",
-          "url": "https://open.spotify.com/artist/1oSrA2oH5V1Qo4jNPD0BMF"
-        },
-        {
-          "name": "Deborah Hong",
-          "url": "https://open.spotify.com/artist/5m2lVUGIlAlnt0HgxH66UW"
-        },
-        {
-          "name": "Ashleigh Zacarias",
-          "url": "https://open.spotify.com/artist/0BZyMofPPlqrcO5ytwfOkD"
-        },
-        {
-          "name": "Tim Rice",
-          "url": "https://open.spotify.com/artist/6nJa2twTyHMFadCODSWbV3"
-        }
-      ],
-      "duration_ms": 273200,
-      "name": "Joy to the World (Got My Joy Back)",
-      "url": "https://open.spotify.com/track/5imOYcdSYnjihGOvV80Ihs"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1755,22 +1755,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Christmas at Home",
-        "url": "https://open.spotify.com/album/4KKfJWr1DHk7eM50RzyxQF"
-      },
-      "artists": [
-        {
-          "name": "Michael W. Smith",
-          "url": "https://open.spotify.com/artist/5aBxFPaaGk9204ssHUvXWN"
-        }
-      ],
-      "duration_ms": 181143,
-      "name": "Christmas Is Here - Radio Edit",
-      "url": "https://open.spotify.com/track/0Z6NbNX43bPaHylvR2yvCV"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "What A Beautiful Night",
         "url": "https://open.spotify.com/album/1iW04mNVEJMygZilDU8M3p"
       },
@@ -1787,18 +1771,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Who Would Have Dreamed (Live)",
-        "url": "https://open.spotify.com/album/6QZ3MmOc73k7yTdOJxlIAA"
+        "name": "Christmas at Home",
+        "url": "https://open.spotify.com/album/4KKfJWr1DHk7eM50RzyxQF"
       },
       "artists": [
         {
-          "name": "Sovereign Grace Music",
-          "url": "https://open.spotify.com/artist/6MYKRhEIKscR8qdGlvpk9y"
+          "name": "Michael W. Smith",
+          "url": "https://open.spotify.com/artist/5aBxFPaaGk9204ssHUvXWN"
         }
       ],
-      "duration_ms": 223400,
-      "name": "Who Would Have Dreamed - Live",
-      "url": "https://open.spotify.com/track/64aZcqzNGHVeS9macbohUR"
+      "duration_ms": 181143,
+      "name": "Christmas Is Here - Radio Edit",
+      "url": "https://open.spotify.com/track/0Z6NbNX43bPaHylvR2yvCV"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1823,18 +1807,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "O Come, O Come",
-        "url": "https://open.spotify.com/album/29kxljK5UNcr4AjiiSbHgB"
+        "name": "Who Would Have Dreamed (Live)",
+        "url": "https://open.spotify.com/album/6QZ3MmOc73k7yTdOJxlIAA"
       },
       "artists": [
         {
-          "name": "Rita Springer",
-          "url": "https://open.spotify.com/artist/0XnterAMV09fuPjq4joR0c"
+          "name": "Sovereign Grace Music",
+          "url": "https://open.spotify.com/artist/6MYKRhEIKscR8qdGlvpk9y"
         }
       ],
-      "duration_ms": 263082,
-      "name": "O Come, O Come",
-      "url": "https://open.spotify.com/track/5oXH3wdrjRSkqXgDsgwckh"
+      "duration_ms": 223400,
+      "name": "Who Would Have Dreamed - Live",
+      "url": "https://open.spotify.com/track/64aZcqzNGHVeS9macbohUR"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1855,6 +1839,42 @@
       "duration_ms": 240000,
       "name": "Let Us Adore Him",
       "url": "https://open.spotify.com/track/0sSqT1x72YCtZbKDMmcyAU"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Christ Is The Lord",
+        "url": "https://open.spotify.com/album/2RFLtn5VEkV2CuINF9OCOA"
+      },
+      "artists": [
+        {
+          "name": "UPPERROOM",
+          "url": "https://open.spotify.com/artist/107CG0UhUl9GJnPwF83N63"
+        },
+        {
+          "name": "Sarahbeth Smith",
+          "url": "https://open.spotify.com/artist/31aU0Wqs7rmaYaOOgfKcYi"
+        }
+      ],
+      "duration_ms": 579285,
+      "name": "O Holy Night (Come and Worship)",
+      "url": "https://open.spotify.com/track/50jAViBDU0uTbadBlWOKbU"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "O Come, O Come",
+        "url": "https://open.spotify.com/album/29kxljK5UNcr4AjiiSbHgB"
+      },
+      "artists": [
+        {
+          "name": "Rita Springer",
+          "url": "https://open.spotify.com/artist/0XnterAMV09fuPjq4joR0c"
+        }
+      ],
+      "duration_ms": 263082,
+      "name": "O Come, O Come",
+      "url": "https://open.spotify.com/track/5oXH3wdrjRSkqXgDsgwckh"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1895,6 +1915,26 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "Jesus Here With Us (feat. Michael Gabriel Monroe)",
+        "url": "https://open.spotify.com/album/5wkSxr2uKdH5je0rmGzdVh"
+      },
+      "artists": [
+        {
+          "name": "Canyon Hills Worship",
+          "url": "https://open.spotify.com/artist/3VMNXGDuX4KdTQBEXF6XlK"
+        },
+        {
+          "name": "Michael Gabriel Monroe",
+          "url": "https://open.spotify.com/artist/63ox6qPSxB4PsktUu1Qu75"
+        }
+      ],
+      "duration_ms": 248418,
+      "name": "Jesus Here With Us (feat. Michael Gabriel Monroe)",
+      "url": "https://open.spotify.com/track/0JyRkdJSRQ2Z5XxBEV8KGn"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "Emmanuel",
         "url": "https://open.spotify.com/album/757EzE2IorKWKPDsVSeV08"
       },
@@ -1915,26 +1955,6 @@
       "duration_ms": 278750,
       "name": "Emmanuel",
       "url": "https://open.spotify.com/track/7HPRcjsJfdKQRakJogltG2"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Jesus Here With Us (feat. Michael Gabriel Monroe)",
-        "url": "https://open.spotify.com/album/5wkSxr2uKdH5je0rmGzdVh"
-      },
-      "artists": [
-        {
-          "name": "Canyon Hills Worship",
-          "url": "https://open.spotify.com/artist/3VMNXGDuX4KdTQBEXF6XlK"
-        },
-        {
-          "name": "Michael Gabriel Monroe",
-          "url": "https://open.spotify.com/artist/63ox6qPSxB4PsktUu1Qu75"
-        }
-      ],
-      "duration_ms": 248418,
-      "name": "Jesus Here With Us (feat. Michael Gabriel Monroe)",
-      "url": "https://open.spotify.com/track/0JyRkdJSRQ2Z5XxBEV8KGn"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -1995,26 +2015,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Breath Of Heaven (Mary's Song) [Live]",
-        "url": "https://open.spotify.com/album/5OI4I3km4iXWUU8P7gHhTK"
-      },
-      "artists": [
-        {
-          "name": "Jesus Culture",
-          "url": "https://open.spotify.com/artist/0Onvkz1Nbs4wHXXUwOIGk8"
-        },
-        {
-          "name": "Myriah Grubbs",
-          "url": "https://open.spotify.com/artist/3Ju0v0KcBunpWdovzJAv0v"
-        }
-      ],
-      "duration_ms": 309444,
-      "name": "Breath Of Heaven (Mary's Song) - Live",
-      "url": "https://open.spotify.com/track/2Uw4QDtZjLwHXPHMv76P4v"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Rumors Of A Savior (Emmanuel)",
         "url": "https://open.spotify.com/album/5Da36nhwnnXFK3A3eAJxio"
       },
@@ -2039,38 +2039,38 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Christ Is The Lord",
-        "url": "https://open.spotify.com/album/2RFLtn5VEkV2CuINF9OCOA"
+        "name": "Breath Of Heaven (Mary's Song) [Live]",
+        "url": "https://open.spotify.com/album/5OI4I3km4iXWUU8P7gHhTK"
       },
       "artists": [
         {
-          "name": "UPPERROOM",
-          "url": "https://open.spotify.com/artist/107CG0UhUl9GJnPwF83N63"
+          "name": "Jesus Culture",
+          "url": "https://open.spotify.com/artist/0Onvkz1Nbs4wHXXUwOIGk8"
         },
         {
-          "name": "Sarahbeth Smith",
-          "url": "https://open.spotify.com/artist/31aU0Wqs7rmaYaOOgfKcYi"
+          "name": "Myriah Grubbs",
+          "url": "https://open.spotify.com/artist/3Ju0v0KcBunpWdovzJAv0v"
         }
       ],
-      "duration_ms": 579285,
-      "name": "O Holy Night (Come and Worship)",
-      "url": "https://open.spotify.com/track/50jAViBDU0uTbadBlWOKbU"
+      "duration_ms": 309444,
+      "name": "Breath Of Heaven (Mary's Song) - Live",
+      "url": "https://open.spotify.com/track/2Uw4QDtZjLwHXPHMv76P4v"
     },
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Magnificent (Christmas)",
-        "url": "https://open.spotify.com/album/6gjKr7AkViV9GTTIqxW0H1"
+        "name": "MANGER OF MY HEART",
+        "url": "https://open.spotify.com/album/7FCAJR4cTdqMG7hoTKNbsl"
       },
       "artists": [
         {
-          "name": "Philippa Hanna",
-          "url": "https://open.spotify.com/artist/13Ir7pfxQ5ZkpCHaD2NoX2"
+          "name": "TEMITOPE",
+          "url": "https://open.spotify.com/artist/2YrmP8ksRyeEVkzYp5to25"
         }
       ],
-      "duration_ms": 262325,
-      "name": "Magnificent (Christmas)",
-      "url": "https://open.spotify.com/track/1MKOyv0ryLi6JgRNfW88A1"
+      "duration_ms": 249642,
+      "name": "MANGER OF MY HEART",
+      "url": "https://open.spotify.com/track/0Vga9TGN4Xt6JDWSUNlhM7"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2111,22 +2111,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "MANGER OF MY HEART",
-        "url": "https://open.spotify.com/album/7FCAJR4cTdqMG7hoTKNbsl"
-      },
-      "artists": [
-        {
-          "name": "TEMITOPE",
-          "url": "https://open.spotify.com/artist/2YrmP8ksRyeEVkzYp5to25"
-        }
-      ],
-      "duration_ms": 249642,
-      "name": "MANGER OF MY HEART",
-      "url": "https://open.spotify.com/track/0Vga9TGN4Xt6JDWSUNlhM7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Come One, Come All (O Come All Ye Faithful)",
         "url": "https://open.spotify.com/album/58mXLh3SxhJ7nYvTgUpLfQ"
       },
@@ -2147,22 +2131,18 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Angels We Have Heard On High",
-        "url": "https://open.spotify.com/album/6VJ6sHlXtFu9QcXG7Xo2UD"
+        "name": "Magnificent (Christmas)",
+        "url": "https://open.spotify.com/album/6gjKr7AkViV9GTTIqxW0H1"
       },
       "artists": [
         {
-          "name": "7 Hills Worship",
-          "url": "https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1"
-        },
-        {
-          "name": "Kaelob Mecum",
-          "url": "https://open.spotify.com/artist/0Mz8GEgLhb3heEDpRTtnr4"
+          "name": "Philippa Hanna",
+          "url": "https://open.spotify.com/artist/13Ir7pfxQ5ZkpCHaD2NoX2"
         }
       ],
-      "duration_ms": 205208,
-      "name": "Angels We Have Heard On High",
-      "url": "https://open.spotify.com/track/2JbkIgX2Z4hVKYTYH1eq2w"
+      "duration_ms": 262325,
+      "name": "Magnificent (Christmas)",
+      "url": "https://open.spotify.com/track/1MKOyv0ryLi6JgRNfW88A1"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2223,6 +2203,26 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "Angels We Have Heard On High",
+        "url": "https://open.spotify.com/album/6VJ6sHlXtFu9QcXG7Xo2UD"
+      },
+      "artists": [
+        {
+          "name": "7 Hills Worship",
+          "url": "https://open.spotify.com/artist/0SLXOHoqcGPOsH9RZETtp1"
+        },
+        {
+          "name": "Kaelob Mecum",
+          "url": "https://open.spotify.com/artist/0Mz8GEgLhb3heEDpRTtnr4"
+        }
+      ],
+      "duration_ms": 205208,
+      "name": "Angels We Have Heard On High",
+      "url": "https://open.spotify.com/track/2JbkIgX2Z4hVKYTYH1eq2w"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "Adore Medley",
         "url": "https://open.spotify.com/album/58qH7OKhRrkvgnC8yf5wl8"
       },
@@ -2263,30 +2263,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Christmas - Live at Tyndale University",
-        "url": "https://open.spotify.com/album/2PsUI1qRMs5RZQJx2llhoX"
-      },
-      "artists": [
-        {
-          "name": "The Worship Project",
-          "url": "https://open.spotify.com/artist/1HfLz4ZQ8xPPzPeoS2iKi3"
-        },
-        {
-          "name": "Brooke Nicholls",
-          "url": "https://open.spotify.com/artist/0phq5bIgmJH85OUSjsI8Bg"
-        },
-        {
-          "name": "Darrick Tam",
-          "url": "https://open.spotify.com/artist/7yRmKt0F9roUOE8nLsVvbH"
-        }
-      ],
-      "duration_ms": 248000,
-      "name": "God With Us - Live",
-      "url": "https://open.spotify.com/track/50v2NQts2bIqKF7jfWu7Vw"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Gift of Heaven",
         "url": "https://open.spotify.com/album/2wGxX2bvV5XfMUUYyfFkBu"
       },
@@ -2311,6 +2287,30 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "Christmas - Live at Tyndale University",
+        "url": "https://open.spotify.com/album/2PsUI1qRMs5RZQJx2llhoX"
+      },
+      "artists": [
+        {
+          "name": "The Worship Project",
+          "url": "https://open.spotify.com/artist/1HfLz4ZQ8xPPzPeoS2iKi3"
+        },
+        {
+          "name": "Brooke Nicholls",
+          "url": "https://open.spotify.com/artist/0phq5bIgmJH85OUSjsI8Bg"
+        },
+        {
+          "name": "Darrick Tam",
+          "url": "https://open.spotify.com/artist/7yRmKt0F9roUOE8nLsVvbH"
+        }
+      ],
+      "duration_ms": 248000,
+      "name": "God With Us - Live",
+      "url": "https://open.spotify.com/track/50v2NQts2bIqKF7jfWu7Vw"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "Joy To The World / Christmas Feels Different",
         "url": "https://open.spotify.com/album/7pnK8SiwnrmCbaM10tFlZC"
       },
@@ -2323,42 +2323,6 @@
       "duration_ms": 163784,
       "name": "Joy To The World",
       "url": "https://open.spotify.com/track/38feLkq7LkTyKHskOkBamL"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Heaven's Promise",
-        "url": "https://open.spotify.com/album/3fvVzf8L41NxU7sc1cirY1"
-      },
-      "artists": [
-        {
-          "name": "Victory House Worship",
-          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
-        }
-      ],
-      "duration_ms": 297709,
-      "name": "Heaven's Promise",
-      "url": "https://open.spotify.com/track/2RetvNRmOGrmk75zFXTqOj"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Emmanuel",
-        "url": "https://open.spotify.com/album/1qoDwsC3WJFSR0X4qgUQMR"
-      },
-      "artists": [
-        {
-          "name": "Rebecca Hart",
-          "url": "https://open.spotify.com/artist/3eb9mDPsoRYnafWldTwz96"
-        },
-        {
-          "name": "Gateway Worship",
-          "url": "https://open.spotify.com/artist/2b6REyd5UBBp4ZPDhZ2TNB"
-        }
-      ],
-      "duration_ms": 349187,
-      "name": "Emmanuel (Here With Us)",
-      "url": "https://open.spotify.com/track/6Diw01D88jm1v1VnpQnAW1"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2391,6 +2355,26 @@
       "duration_ms": 434404,
       "name": "Influence Christmas Medley",
       "url": "https://open.spotify.com/track/4pJ1x7IW0ZXTf0pNA4uFL0"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Emmanuel",
+        "url": "https://open.spotify.com/album/1qoDwsC3WJFSR0X4qgUQMR"
+      },
+      "artists": [
+        {
+          "name": "Rebecca Hart",
+          "url": "https://open.spotify.com/artist/3eb9mDPsoRYnafWldTwz96"
+        },
+        {
+          "name": "Gateway Worship",
+          "url": "https://open.spotify.com/artist/2b6REyd5UBBp4ZPDhZ2TNB"
+        }
+      ],
+      "duration_ms": 349187,
+      "name": "Emmanuel (Here With Us)",
+      "url": "https://open.spotify.com/track/6Diw01D88jm1v1VnpQnAW1"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2435,24 +2419,28 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "I Gotta Christmas Song",
-        "url": "https://open.spotify.com/album/3pGLK1bss8wHOhikDo3zgf"
+        "name": "Almighty God",
+        "url": "https://open.spotify.com/album/0LGqkFK6a2xKKq5qlLeVDU"
       },
       "artists": [
         {
-          "name": "Free Worship",
-          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
+          "name": "Dave Bell",
+          "url": "https://open.spotify.com/artist/5Jnvu8ZJPL5ApCi1TssJcC"
+        },
+        {
+          "name": "Victoria Orenze",
+          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
         }
       ],
-      "duration_ms": 301747,
-      "name": "I Gotta Christmas Song",
-      "url": "https://open.spotify.com/track/1mHHFH4OJlpNTu1LhA8ITZ"
+      "duration_ms": 252631,
+      "name": "Almighty God",
+      "url": "https://open.spotify.com/track/3AgQxHKy5x7TL59mxnAbh9"
     },
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "We Receive You",
-        "url": "https://open.spotify.com/album/3egr2L6YMwvbhJqblRVVtd"
+        "name": "Heaven's Promise",
+        "url": "https://open.spotify.com/album/3fvVzf8L41NxU7sc1cirY1"
       },
       "artists": [
         {
@@ -2460,9 +2448,9 @@
           "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
         }
       ],
-      "duration_ms": 381287,
-      "name": "We Receive You",
-      "url": "https://open.spotify.com/track/7MJkXY0C4zD7pWpHZPX1HY"
+      "duration_ms": 297709,
+      "name": "Heaven's Promise",
+      "url": "https://open.spotify.com/track/2RetvNRmOGrmk75zFXTqOj"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2479,6 +2467,22 @@
       "duration_ms": 184549,
       "name": "Hark The Herald Angels Sing - Acoustic",
       "url": "https://open.spotify.com/track/4WEC4pbl4WJFotNhQmvg06"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "I Gotta Christmas Song",
+        "url": "https://open.spotify.com/album/3pGLK1bss8wHOhikDo3zgf"
+      },
+      "artists": [
+        {
+          "name": "Free Worship",
+          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
+        }
+      ],
+      "duration_ms": 301747,
+      "name": "I Gotta Christmas Song",
+      "url": "https://open.spotify.com/track/1mHHFH4OJlpNTu1LhA8ITZ"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2515,6 +2519,22 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "We Receive You",
+        "url": "https://open.spotify.com/album/3egr2L6YMwvbhJqblRVVtd"
+      },
+      "artists": [
+        {
+          "name": "Victory House Worship",
+          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
+        }
+      ],
+      "duration_ms": 381287,
+      "name": "We Receive You",
+      "url": "https://open.spotify.com/track/7MJkXY0C4zD7pWpHZPX1HY"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "Away In A Manger / O How I Love Jesus",
         "url": "https://open.spotify.com/album/0WveUxU6qElrojnWrTDLjG"
       },
@@ -2547,46 +2567,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Almighty God",
-        "url": "https://open.spotify.com/album/0LGqkFK6a2xKKq5qlLeVDU"
-      },
-      "artists": [
-        {
-          "name": "Dave Bell",
-          "url": "https://open.spotify.com/artist/5Jnvu8ZJPL5ApCi1TssJcC"
-        },
-        {
-          "name": "Victoria Orenze",
-          "url": "https://open.spotify.com/artist/4NS4onS3tvVfCJk2sJ7vso"
-        }
-      ],
-      "duration_ms": 252631,
-      "name": "Almighty God",
-      "url": "https://open.spotify.com/track/3AgQxHKy5x7TL59mxnAbh9"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Go Tell",
-        "url": "https://open.spotify.com/album/6p21VNODi0gRsTKw6kE8YL"
-      },
-      "artists": [
-        {
-          "name": "Fresh Life Worship",
-          "url": "https://open.spotify.com/artist/3lspjc5pri1bNeok8vsG5E"
-        },
-        {
-          "name": "Solo Ray",
-          "url": "https://open.spotify.com/artist/1pbOEtWFBO3bPTxUmDgBCd"
-        }
-      ],
-      "duration_ms": 150646,
-      "name": "Go Tell",
-      "url": "https://open.spotify.com/track/4sDRKpcBYlquxgTmVXU0kd"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "The Light Has Come (The Christmas Collection)",
         "url": "https://open.spotify.com/album/5y0QXVvO8hlRHOE7ls4875"
       },
@@ -2607,6 +2587,26 @@
       "duration_ms": 200645,
       "name": "O Come Let Us Adore Him (Every Generation)",
       "url": "https://open.spotify.com/track/3tgHcaH5tpeNUWvVYu5gXH"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Go Tell",
+        "url": "https://open.spotify.com/album/6p21VNODi0gRsTKw6kE8YL"
+      },
+      "artists": [
+        {
+          "name": "Fresh Life Worship",
+          "url": "https://open.spotify.com/artist/3lspjc5pri1bNeok8vsG5E"
+        },
+        {
+          "name": "Solo Ray",
+          "url": "https://open.spotify.com/artist/1pbOEtWFBO3bPTxUmDgBCd"
+        }
+      ],
+      "duration_ms": 150646,
+      "name": "Go Tell",
+      "url": "https://open.spotify.com/track/4sDRKpcBYlquxgTmVXU0kd"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2635,6 +2635,38 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
+        "name": "The First Noel",
+        "url": "https://open.spotify.com/album/0a4mMQCuG7be9wNRgbtuZl"
+      },
+      "artists": [
+        {
+          "name": "Rock City Worship",
+          "url": "https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB"
+        }
+      ],
+      "duration_ms": 210743,
+      "name": "The First Noel",
+      "url": "https://open.spotify.com/track/2MQYkvXbOoqnym1nRSLBRa"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Sing We the Song of Emmanuel (At the Royal Albert Hall)",
+        "url": "https://open.spotify.com/album/5QT9AAfLgMidamYtIn6t73"
+      },
+      "artists": [
+        {
+          "name": "Keith & Kristyn Getty",
+          "url": "https://open.spotify.com/artist/0I4Bk2s2BUJyykCwtxx8Xx"
+        }
+      ],
+      "duration_ms": 352929,
+      "name": "Sing We The Song Of Emmanuel (Gloria) / Hark! The Herald Angels Sing - Medley/At the Royal Albert Hall",
+      "url": "https://open.spotify.com/track/4Ng7Sk9bTJsFWlov7PVzuD"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
         "name": "Advent Song (Christ Has Come)",
         "url": "https://open.spotify.com/album/5BDdcMskJYCIcGto5Brtg4"
       },
@@ -2655,24 +2687,8 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "The First Noel",
-        "url": "https://open.spotify.com/album/0a4mMQCuG7be9wNRgbtuZl"
-      },
-      "artists": [
-        {
-          "name": "Rock City Worship",
-          "url": "https://open.spotify.com/artist/3yAv8udgy9z6yF6rREcgfB"
-        }
-      ],
-      "duration_ms": 210743,
-      "name": "The First Noel",
-      "url": "https://open.spotify.com/track/2MQYkvXbOoqnym1nRSLBRa"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "We Sing to You Jesus: Carols for Worship (Live)",
-        "url": "https://open.spotify.com/album/15D91O1cc3V8oGoOeTSfc8"
+        "name": "O Come All Ye Faithful (Live)",
+        "url": "https://open.spotify.com/album/4XIV8Lc2D3xKO8Vp3JB4i2"
       },
       "artists": [
         {
@@ -2680,17 +2696,13 @@
           "url": "https://open.spotify.com/artist/1bMkQIx4MpNHLxoylvipdQ"
         },
         {
-          "name": "Myshel Wilkins",
-          "url": "https://open.spotify.com/artist/4Q2GtdQpv47IIpxFGiu3uC"
-        },
-        {
           "name": "John Marc Kohl",
           "url": "https://open.spotify.com/artist/1VB1PYfo6aOs53Vs65t4hA"
         }
       ],
-      "duration_ms": 386093,
-      "name": "O Holy Night - Live",
-      "url": "https://open.spotify.com/track/5UfIxD8DonTU1Be7eFNltI"
+      "duration_ms": 258000,
+      "name": "O Come All Ye Faithful - Live",
+      "url": "https://open.spotify.com/track/08r6V6XZhUDOg4uiPXQHVL"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2715,22 +2727,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Born A King",
-        "url": "https://open.spotify.com/album/0qUVehjyGRTPcoOVEarPcT"
-      },
-      "artists": [
-        {
-          "name": "Rolling Hills Worship",
-          "url": "https://open.spotify.com/artist/19dCe1rplp2csOVqXF6J0M"
-        }
-      ],
-      "duration_ms": 316649,
-      "name": "Born A King",
-      "url": "https://open.spotify.com/track/1r3SOcWWm475B6FP3wps38"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Christmas Music",
         "url": "https://open.spotify.com/album/1bBfEbeWu4hYkm0WDHmoD0"
       },
@@ -2743,6 +2739,22 @@
       "duration_ms": 343600,
       "name": "O Holy Night",
       "url": "https://open.spotify.com/track/2TmHy0zXCglnqZiTNpmsQk"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Born A King",
+        "url": "https://open.spotify.com/album/0qUVehjyGRTPcoOVEarPcT"
+      },
+      "artists": [
+        {
+          "name": "Rolling Hills Worship",
+          "url": "https://open.spotify.com/artist/19dCe1rplp2csOVqXF6J0M"
+        }
+      ],
+      "duration_ms": 316649,
+      "name": "Born A King",
+      "url": "https://open.spotify.com/track/1r3SOcWWm475B6FP3wps38"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2763,8 +2775,8 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "O Come All Ye Faithful (Live)",
-        "url": "https://open.spotify.com/album/4XIV8Lc2D3xKO8Vp3JB4i2"
+        "name": "We Sing to You Jesus: Carols for Worship (Live)",
+        "url": "https://open.spotify.com/album/15D91O1cc3V8oGoOeTSfc8"
       },
       "artists": [
         {
@@ -2772,13 +2784,17 @@
           "url": "https://open.spotify.com/artist/1bMkQIx4MpNHLxoylvipdQ"
         },
         {
+          "name": "Myshel Wilkins",
+          "url": "https://open.spotify.com/artist/4Q2GtdQpv47IIpxFGiu3uC"
+        },
+        {
           "name": "John Marc Kohl",
           "url": "https://open.spotify.com/artist/1VB1PYfo6aOs53Vs65t4hA"
         }
       ],
-      "duration_ms": 258000,
-      "name": "O Come All Ye Faithful - Live",
-      "url": "https://open.spotify.com/track/08r6V6XZhUDOg4uiPXQHVL"
+      "duration_ms": 386093,
+      "name": "O Holy Night - Live",
+      "url": "https://open.spotify.com/track/5UfIxD8DonTU1Be7eFNltI"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2855,22 +2871,6 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Sing We the Song of Emmanuel (At the Royal Albert Hall)",
-        "url": "https://open.spotify.com/album/5QT9AAfLgMidamYtIn6t73"
-      },
-      "artists": [
-        {
-          "name": "Keith & Kristyn Getty",
-          "url": "https://open.spotify.com/artist/0I4Bk2s2BUJyykCwtxx8Xx"
-        }
-      ],
-      "duration_ms": 352929,
-      "name": "Sing We The Song Of Emmanuel (Gloria) / Hark! The Herald Angels Sing - Medley/At the Royal Albert Hall",
-      "url": "https://open.spotify.com/track/4Ng7Sk9bTJsFWlov7PVzuD"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
         "name": "Joy to the World (Live)",
         "url": "https://open.spotify.com/album/5Kul9gxN6ZE7QKd0KH3ozm"
       },
@@ -2887,58 +2887,6 @@
       "duration_ms": 215706,
       "name": "Joy to the World - Live",
       "url": "https://open.spotify.com/track/4cg1TCkWsyclRYmzB09mb3"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "O Holy Night",
-        "url": "https://open.spotify.com/album/7KB58hhWLlMbByOpGhrwpP"
-      },
-      "artists": [
-        {
-          "name": "The Rock Music",
-          "url": "https://open.spotify.com/artist/0c8xYlEYETimOaLlGZcMVk"
-        },
-        {
-          "name": "Kim Croswhite",
-          "url": "https://open.spotify.com/artist/1p6SdR6u37worWnuzEmzkd"
-        }
-      ],
-      "duration_ms": 325256,
-      "name": "O Holy Night",
-      "url": "https://open.spotify.com/track/7iLiTH9alCGuJbhC17PsMU"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "We Need A Little Christmas",
-        "url": "https://open.spotify.com/album/2L2eY86d7tkjo8XV5c2SeY"
-      },
-      "artists": [
-        {
-          "name": "The Nelons",
-          "url": "https://open.spotify.com/artist/6qL6hgjCwgoC8VG7MuY7wn"
-        }
-      ],
-      "duration_ms": 328674,
-      "name": "Jesus",
-      "url": "https://open.spotify.com/track/4zQ2O3bAhEO1c0QI5cxJY5"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Christ Is Born",
-        "url": "https://open.spotify.com/album/3oOgSv4nf72OEPyLdehYbB"
-      },
-      "artists": [
-        {
-          "name": "Highlands Worship",
-          "url": "https://open.spotify.com/artist/48ubKBTTmlA82dffZ223In"
-        }
-      ],
-      "duration_ms": 261443,
-      "name": "Christmas Hallelujah",
-      "url": "https://open.spotify.com/track/6uFEobKlJuKOMjPl4m9pWe"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -2971,54 +2919,22 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "Go Tell It On The Mountain (Live)",
-        "url": "https://open.spotify.com/album/35g98G1HBr3Dt5hzzmHBR6"
+        "name": "O Holy Night",
+        "url": "https://open.spotify.com/album/7KB58hhWLlMbByOpGhrwpP"
       },
       "artists": [
         {
-          "name": "The Worship Initiative",
-          "url": "https://open.spotify.com/artist/1bMkQIx4MpNHLxoylvipdQ"
+          "name": "The Rock Music",
+          "url": "https://open.spotify.com/artist/0c8xYlEYETimOaLlGZcMVk"
         },
         {
-          "name": "Davy Flowers",
-          "url": "https://open.spotify.com/artist/36Jk5sBdoGWR9iP4GX49EU"
+          "name": "Kim Croswhite",
+          "url": "https://open.spotify.com/artist/1p6SdR6u37worWnuzEmzkd"
         }
       ],
-      "duration_ms": 202200,
-      "name": "Go Tell It On The Mountain - Live",
-      "url": "https://open.spotify.com/track/5bWg3hp1EpcNvpx2oIYOoZ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Christmas All Over The World",
-        "url": "https://open.spotify.com/album/1HmFcz8yVSkMycRHD47EnC"
-      },
-      "artists": [
-        {
-          "name": "Newsong",
-          "url": "https://open.spotify.com/artist/1Ng8jGC4dL0gkkuh77pbpX"
-        }
-      ],
-      "duration_ms": 214253,
-      "name": "One Holy Night",
-      "url": "https://open.spotify.com/track/05JQUrXeFXSsbayUCyXgPQ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:15",
-      "album": {
-        "name": "Christmas Past",
-        "url": "https://open.spotify.com/album/3btctA0Xw5hPVAsZizRPLo"
-      },
-      "artists": [
-        {
-          "name": "WorshipMob",
-          "url": "https://open.spotify.com/artist/2gVSazqKUYYYS645CEhrcL"
-        }
-      ],
-      "duration_ms": 388475,
+      "duration_ms": 325256,
       "name": "O Holy Night",
-      "url": "https://open.spotify.com/track/6tYMJrhpToYlJdVK0IAOkE"
+      "url": "https://open.spotify.com/track/7iLiTH9alCGuJbhC17PsMU"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -3043,22 +2959,86 @@
     {
       "added_at": "2026-12-07 12:00:15",
       "album": {
-        "name": "O Come Let Us Adore Him/The Blessing",
-        "url": "https://open.spotify.com/album/0wIwPCv83L6SdEvsn3fg0U"
+        "name": "We Need A Little Christmas",
+        "url": "https://open.spotify.com/album/2L2eY86d7tkjo8XV5c2SeY"
       },
       "artists": [
         {
-          "name": "The War Within",
-          "url": "https://open.spotify.com/artist/0OYG29hioeFTMAf8rYSJPh"
-        },
-        {
-          "name": "Madison Nightingale",
-          "url": "https://open.spotify.com/artist/7rtM8hShcn3uvAJrXapFSq"
+          "name": "The Nelons",
+          "url": "https://open.spotify.com/artist/6qL6hgjCwgoC8VG7MuY7wn"
         }
       ],
-      "duration_ms": 154325,
-      "name": "O Come Let Us Adore Him/The Blessing",
-      "url": "https://open.spotify.com/track/7aGxy8qDrcLQoIdLHa6Uq8"
+      "duration_ms": 328674,
+      "name": "Jesus",
+      "url": "https://open.spotify.com/track/4zQ2O3bAhEO1c0QI5cxJY5"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Go Tell It On The Mountain (Live)",
+        "url": "https://open.spotify.com/album/35g98G1HBr3Dt5hzzmHBR6"
+      },
+      "artists": [
+        {
+          "name": "The Worship Initiative",
+          "url": "https://open.spotify.com/artist/1bMkQIx4MpNHLxoylvipdQ"
+        },
+        {
+          "name": "Davy Flowers",
+          "url": "https://open.spotify.com/artist/36Jk5sBdoGWR9iP4GX49EU"
+        }
+      ],
+      "duration_ms": 202200,
+      "name": "Go Tell It On The Mountain - Live",
+      "url": "https://open.spotify.com/track/5bWg3hp1EpcNvpx2oIYOoZ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Christ Is Born",
+        "url": "https://open.spotify.com/album/3oOgSv4nf72OEPyLdehYbB"
+      },
+      "artists": [
+        {
+          "name": "Highlands Worship",
+          "url": "https://open.spotify.com/artist/48ubKBTTmlA82dffZ223In"
+        }
+      ],
+      "duration_ms": 261443,
+      "name": "Christmas Hallelujah",
+      "url": "https://open.spotify.com/track/6uFEobKlJuKOMjPl4m9pWe"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Christmas Past",
+        "url": "https://open.spotify.com/album/3btctA0Xw5hPVAsZizRPLo"
+      },
+      "artists": [
+        {
+          "name": "WorshipMob",
+          "url": "https://open.spotify.com/artist/2gVSazqKUYYYS645CEhrcL"
+        }
+      ],
+      "duration_ms": 388475,
+      "name": "O Holy Night",
+      "url": "https://open.spotify.com/track/6tYMJrhpToYlJdVK0IAOkE"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "Christmas All Over The World",
+        "url": "https://open.spotify.com/album/1HmFcz8yVSkMycRHD47EnC"
+      },
+      "artists": [
+        {
+          "name": "Newsong",
+          "url": "https://open.spotify.com/artist/1Ng8jGC4dL0gkkuh77pbpX"
+        }
+      ],
+      "duration_ms": 214253,
+      "name": "One Holy Night",
+      "url": "https://open.spotify.com/track/05JQUrXeFXSsbayUCyXgPQ"
     },
     {
       "added_at": "2026-12-07 12:00:15",
@@ -3095,6 +3075,26 @@
       "duration_ms": 171250,
       "name": "Joy To The World",
       "url": "https://open.spotify.com/track/1KeopIsGOeIASrZ4UzRceD"
+    },
+    {
+      "added_at": "2026-12-07 12:00:15",
+      "album": {
+        "name": "O Come Let Us Adore Him/The Blessing",
+        "url": "https://open.spotify.com/album/0wIwPCv83L6SdEvsn3fg0U"
+      },
+      "artists": [
+        {
+          "name": "The War Within",
+          "url": "https://open.spotify.com/artist/0OYG29hioeFTMAf8rYSJPh"
+        },
+        {
+          "name": "Madison Nightingale",
+          "url": "https://open.spotify.com/artist/7rtM8hShcn3uvAJrXapFSq"
+        }
+      ],
+      "duration_ms": 154325,
+      "name": "O Come Let Us Adore Him/The Blessing",
+      "url": "https://open.spotify.com/track/7aGxy8qDrcLQoIdLHa6Uq8"
     },
     {
       "added_at": "2026-12-07 12:00:15",

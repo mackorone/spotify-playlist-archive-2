@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 
 > Indie, Pop und Rap mit deutschen Texten\. Cover: Hank
 
-[Spotify](https://open.spotify.com/user/spotify) - 458,944 likes - 75 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 458,907 likes - 75 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSFDWzEZlALC.md) - [plain]
 | 74 | [Interstellar](https://open.spotify.com/track/3KIlA1aIgUsekPYrFf3ZZQ) | [Julie](https://open.spotify.com/artist/5oauHSnziOzOh8jYhHs8Oi), [Pablo Rochat](https://open.spotify.com/artist/1jrRHAXkOac4wogkGnWubr) | [Interstellar](https://open.spotify.com/album/4WUUcr6ql3vSAJVgDHcbO3) | 2:56 |
 | 75 | [U8](https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu) | [Amélia](https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa) | [U8](https://open.spotify.com/album/0I1mf2Q5tgRkdTRTJlxJ8e) | 2:38 |
 
-Snapshot ID: `AAAAAFFlR5XJsEbxFZnM4pAV24d/7fdJ`
+Snapshot ID: `AAAAALP5JvkAqifpwdRkCmaHpuLrPrIY`

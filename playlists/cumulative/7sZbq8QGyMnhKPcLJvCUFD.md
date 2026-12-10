@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,495 songs - 5 day 12 hr 12 min
+2,496 songs - 5 day 12 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -276,6 +276,7 @@
 | [Broken String](https://open.spotify.com/track/3kvhwy0BQt0UPVnYK4FFDl) | [Clarx](https://open.spotify.com/artist/0FlpBojQwomu07ckcyz3wr), [Shiah Maisel](https://open.spotify.com/artist/7wGFrLo9v8FKS2iWyYx75t) | [Broken String](https://open.spotify.com/album/2fxjTWt9yhsVVLaDw5089c) | 2:08 | 2026-11-22 |  |
 | [Bubble](https://open.spotify.com/track/5UrbgoskqGlkEPYldIifI3) | [Raven & Kreyn](https://open.spotify.com/artist/6STjC3QJTieuM5WHHtkGuh) | [Bubble](https://open.spotify.com/album/7rgJmxf1rzNdww8itTy0A0) | 2:54 | 2026-11-22 |  |
 | [Buried Alive](https://open.spotify.com/track/3TsuUbRhAyARSU3YFA5tiE) | [Badlokk](https://open.spotify.com/artist/6rhZ1hW4USY5HGsfjLI922), [REEBZ](https://open.spotify.com/artist/2cUSgme8otbeKGRDl6xm1t) | [Buried Alive](https://open.spotify.com/album/5xzXnoktqyaYyQklrt8hWx) | 5:51 | 2025-02-28 |  |
+| [Burn](https://open.spotify.com/track/6tWyozO0Ht8l6P4VF5Wucs) | [Diamond Eyes](https://open.spotify.com/artist/7u7MDzwo7VtVe7FhS3cq8Y) | [Burn](https://open.spotify.com/album/7Bk2RZrhY32IkWheXWwxsR) | 2:30 | 2026-12-10 |  |
 | [Burn 'Em](https://open.spotify.com/track/500QkcoK5PsNB2K0wGRxwm) | [Mandrazo](https://open.spotify.com/artist/51ZYyNbFsBlD1EHGHaSFz0), [The FifthGuys](https://open.spotify.com/artist/0Jk0TeNXrhhwOMmR2nNyZR), [OTG Stiffy](https://open.spotify.com/artist/01DxU2EiRTJfdFE9cub5hJ) | [Burn 'Em](https://open.spotify.com/album/1ido5O2sm2e594j6Qfx2Rp) | 2:48 | 2026-11-22 |  |
 | [Burn It](https://open.spotify.com/track/3rkN4qJPrXlt57XY9Epe0v) | [Axollo](https://open.spotify.com/artist/08DhNYXQjr5i8ZL041APOI) | [Burn It](https://open.spotify.com/album/0f3PCvLqV5Dy4a0mI9yLOa) | 3:14 | 2026-11-22 |  |
 | [Burn It Down](https://open.spotify.com/track/3UCEYvHCbzu204WW4Tvgxs) | [Robin Hustin](https://open.spotify.com/artist/6FPDULwgllPquFdqdzj5gi), [Jessica Chertock](https://open.spotify.com/artist/0f4HUyvYUk3alfY1ZLKm8h) | [Burn It Down](https://open.spotify.com/album/34sDpMsfMayRW1gMWbsgGl) | 2:47 | 2026-11-22 |  |

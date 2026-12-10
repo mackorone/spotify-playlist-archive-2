@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8peoGqrSg0H.md) - [plain]
 
 > T\-Pop ไม่ไหว ต้องฟัง T\-Pop Now แล้ว\. ศิลปิน: PERSES
 
-[Spotify](https://open.spotify.com/user/spotify) - 198,356 likes - 50 songs - 2 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 198,373 likes - 50 songs - 2 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8peoGqrSg0H.md) - [plain]
 | 49 | [พระเอก \(Prince Charming\)](https://open.spotify.com/track/4LA05aGTan7ABeAYaLIL0l) | [SERIOUS BACON](https://open.spotify.com/artist/32qeMmjXorbPWS9JOi8O2p), [URBOYTJ](https://open.spotify.com/artist/1WLKjYJX9YHSlwufclauhg) | [พระเอก \(Prince Charming\)](https://open.spotify.com/album/5Fvwxjs1m22hV0qkgMmrY9) | 3:49 |
 | 50 | [What's going on](https://open.spotify.com/track/5dIYl0ERKVWLz6cKpfWwKp) | [PP KRIT](https://open.spotify.com/artist/1xrRqVDsJaZPw0sXme5i2T) | [What's going on](https://open.spotify.com/album/1vTJWhwPxSs22314Mp8fYN) | 3:35 |
 
-Snapshot ID: `AAAAAB7y0y+evHbxDaDTs1Thi0IzaGKU`
+Snapshot ID: `AAAAAPClDP/mopv55CJhUYqNICX1tx2+`

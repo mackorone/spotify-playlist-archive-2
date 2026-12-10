@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 
 > Le R&B français, nouvelle ère\. Photo : DAKEEZ
 
-[Spotify](https://open.spotify.com/user/spotify) - 203,864 likes - 40 songs - 1 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 203,862 likes - 40 songs - 1 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2LoIIQLAhdb.md) - [plain]
 | 39 | [Oublie moi](https://open.spotify.com/track/7DyiDYRk0UasuC71ukfUs7) | [Kurtys](https://open.spotify.com/artist/732YXWHf1cGFf2CufOIHsU) | [Oublie moi](https://open.spotify.com/album/3Ca1XR9fSPwJTeXNWGUd5p) | 2:29 |
 | 40 | [S.M.L](https://open.spotify.com/track/0HWA7rwu3ZUZvA85PDkaMu) | [Gol.d](https://open.spotify.com/artist/1iq9ebpFaCHQ4FbAQWnTtV) | [S.M.L](https://open.spotify.com/album/5uuU4OMYKuAwWqMZIK1vgx) | 2:42 |
 
-Snapshot ID: `AAAAAC6Q9VZKN4HpzlLku+nQIuvehV4B`
+Snapshot ID: `AAAAAK1zK6FphgiNfj619ik688aq+RDq`

@@ -5,6 +5,96 @@
   "tracks": [
     {
       "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/5SidTnfDmZlPsjRfWi4ul8"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2025-05-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/02HXbXer3RygM8jy9rMB68"
+    },
+    {
+      "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/2wq8ECH2d938pINlrNdwzd"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2025-05-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/0XLDuwC2BUMr54SU1LCYX8"
+    },
+    {
+      "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/6CK5j6N0671hNoTHVUswwL"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2025-05-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/2UPxDVFQ2RqFEBZFwYXHgB"
+    },
+    {
+      "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/1jq9LOYsNSTQLVXrH8aa4r"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2025-06-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/396Q9Vjx0OUlqf1fU3RLQu"
+    },
+    {
+      "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/5BNgXfgfTnhB9ckG7U4Bhk"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2025-06-01",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/3ZvxODeu0qzkfDK1Pm4KP7"
+    },
+    {
+      "album": {
         "name": "#brrrrrrr",
         "url": "https://open.spotify.com/album/2RDO1yruxNWZxfYwxjqxpr"
       },
@@ -53285,24 +53375,6 @@
     },
     {
       "album": {
-        "name": "Magic Stars",
-        "url": "https://open.spotify.com/album/5SidTnfDmZlPsjRfWi4ul8"
-      },
-      "artists": [
-        {
-          "name": "Loris",
-          "url": "https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB"
-        }
-      ],
-      "date_added": "2025-05-27",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 150280,
-      "name": "Magic Stars",
-      "url": "https://open.spotify.com/track/02HXbXer3RygM8jy9rMB68"
-    },
-    {
-      "album": {
         "name": "MAGNET",
         "url": "https://open.spotify.com/album/12EJ7ILlLpOUTVI04KT70G"
       },
@@ -70977,24 +71049,6 @@
     },
     {
       "album": {
-        "name": "Relax",
-        "url": "https://open.spotify.com/album/2wq8ECH2d938pINlrNdwzd"
-      },
-      "artists": [
-        {
-          "name": "Loris",
-          "url": "https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB"
-        }
-      ],
-      "date_added": "2025-05-27",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 139144,
-      "name": "Relax",
-      "url": "https://open.spotify.com/track/0XLDuwC2BUMr54SU1LCYX8"
-    },
-    {
-      "album": {
         "name": "Remain with Grey",
         "url": "https://open.spotify.com/album/6NvuxISNMzES9LPDmKBWvW"
       },
@@ -79863,24 +79917,6 @@
     },
     {
       "album": {
-        "name": "Song For Everyone",
-        "url": "https://open.spotify.com/album/5BNgXfgfTnhB9ckG7U4Bhk"
-      },
-      "artists": [
-        {
-          "name": "Loris",
-          "url": "https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB"
-        }
-      ],
-      "date_added": "2025-06-01",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 132510,
-      "name": "Song For Everyone",
-      "url": "https://open.spotify.com/track/3ZvxODeu0qzkfDK1Pm4KP7"
-    },
-    {
-      "album": {
         "name": "song for when the bar closes",
         "url": "https://open.spotify.com/album/7G09YgyPIN394QdH5Z3LuZ"
       },
@@ -81877,24 +81913,6 @@
     },
     {
       "album": {
-        "name": "Start The Universe",
-        "url": "https://open.spotify.com/album/1jq9LOYsNSTQLVXrH8aa4r"
-      },
-      "artists": [
-        {
-          "name": "Loris",
-          "url": "https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB"
-        }
-      ],
-      "date_added": "2025-06-05",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 182620,
-      "name": "Start The Universe",
-      "url": "https://open.spotify.com/track/396Q9Vjx0OUlqf1fU3RLQu"
-    },
-    {
-      "album": {
         "name": "Arrivi e partenze (Nuova Versione)",
         "url": "https://open.spotify.com/album/4hv8oKn3zYBcwBhIiaKamk"
       },
@@ -82540,24 +82558,6 @@
       "duration_ms": 148839,
       "name": "Storm in My Head",
       "url": "https://open.spotify.com/track/5I96Ksec6DFpsWNeHLDb2I"
-    },
-    {
-      "album": {
-        "name": "Story Of A Journey",
-        "url": "https://open.spotify.com/album/6CK5j6N0671hNoTHVUswwL"
-      },
-      "artists": [
-        {
-          "name": "Loris",
-          "url": "https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB"
-        }
-      ],
-      "date_added": "2025-05-27",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 168506,
-      "name": "Story Of A Journey",
-      "url": "https://open.spotify.com/track/2UPxDVFQ2RqFEBZFwYXHgB"
     },
     {
       "album": {

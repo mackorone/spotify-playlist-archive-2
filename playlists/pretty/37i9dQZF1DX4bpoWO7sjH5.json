@@ -1,12 +1,12 @@
 {
   "description": "M\u00fasica navide\u00f1a para celebrar el nacimiento de nuestro Salvador. Portada: Israel & New Breed, Unified Sound, Adrienne Bailon-Houghton, Claudette Bailon, Diana Marie, Travy Joe, Aaron Moses, & Nate Diaz",
-  "num_followers": 41106,
+  "num_followers": 41144,
   "original_name": "Navidad Cristiana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKpImeiP+brdDkSceC61NRdUAGAM",
+  "snapshot_id": "AAAAABTEw5RPnx6b3vIyYF0gKD80Eihe",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:17",
@@ -155,22 +155,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Mujer Frente a la Cruz",
-        "url": "https://open.spotify.com/album/5y5z8e3HEagRt9GjkIbs6d"
-      },
-      "artists": [
-        {
-          "name": "Son By Four",
-          "url": "https://open.spotify.com/artist/1qyAl8T6GTcaOViaI7fs1j"
-        }
-      ],
-      "duration_ms": 367773,
-      "name": "Que Baje la Nube",
-      "url": "https://open.spotify.com/track/2GmA6k2d3GtaymGaCt7Pt7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Feliz Navidad",
         "url": "https://open.spotify.com/album/3oJSPmWFXWGbpF36xixwjc"
       },
@@ -183,6 +167,22 @@
       "duration_ms": 201426,
       "name": "El Ni\u00f1o Del Tambor",
       "url": "https://open.spotify.com/track/3MPoy0uesBJJsUjor7UCOF"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Mujer Frente a la Cruz",
+        "url": "https://open.spotify.com/album/5y5z8e3HEagRt9GjkIbs6d"
+      },
+      "artists": [
+        {
+          "name": "Son By Four",
+          "url": "https://open.spotify.com/artist/1qyAl8T6GTcaOViaI7fs1j"
+        }
+      ],
+      "duration_ms": 367773,
+      "name": "Que Baje la Nube",
+      "url": "https://open.spotify.com/track/2GmA6k2d3GtaymGaCt7Pt7"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -491,26 +491,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "El Pr\u00edncipe Lleg\u00f3",
-        "url": "https://open.spotify.com/album/6ZWqNZ775shbmd9SfqLDNV"
-      },
-      "artists": [
-        {
-          "name": "Matthew Hotton",
-          "url": "https://open.spotify.com/artist/62veW3YYWKSHx6sDGnDpNQ"
-        },
-        {
-          "name": "Genesis Music Lab.",
-          "url": "https://open.spotify.com/artist/0YdDAPOT7eMgMBmjd8XHUy"
-        }
-      ],
-      "duration_ms": 164797,
-      "name": "El Pr\u00edncipe Lleg\u00f3",
-      "url": "https://open.spotify.com/track/0nzMoqbQNdhK5S3cpVAF4u"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "\u00c1ngeles Cantando Est\u00e1n / Angels We Have Heard On High",
         "url": "https://open.spotify.com/album/1e3Qo5QSdYWnUkm52Sps7R"
       },
@@ -523,26 +503,6 @@
       "duration_ms": 259023,
       "name": "\u00c1ngeles Cantando Est\u00e1n (Gloria In Excelsis Deo)",
       "url": "https://open.spotify.com/track/5XDxNc51Vrkf4zsm4DhHfa"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "El Burrito Sabanero (Remix 2026)",
-        "url": "https://open.spotify.com/album/4dcUAJ7JNpTmWIpBzXQa4g"
-      },
-      "artists": [
-        {
-          "name": "David Bisbal",
-          "url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB"
-        },
-        {
-          "name": "Luis de Perikin",
-          "url": "https://open.spotify.com/artist/5KICVlxM5ZkWdDduGTsjdH"
-        }
-      ],
-      "duration_ms": 164077,
-      "name": "El Burrito Sabanero - Remix 2026",
-      "url": "https://open.spotify.com/track/7H4S4BB4CBD23Bbl45EJlf"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -571,6 +531,46 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "El Burrito Sabanero (Remix 2026)",
+        "url": "https://open.spotify.com/album/4dcUAJ7JNpTmWIpBzXQa4g"
+      },
+      "artists": [
+        {
+          "name": "David Bisbal",
+          "url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB"
+        },
+        {
+          "name": "Luis de Perikin",
+          "url": "https://open.spotify.com/artist/5KICVlxM5ZkWdDduGTsjdH"
+        }
+      ],
+      "duration_ms": 164077,
+      "name": "El Burrito Sabanero - Remix 2026",
+      "url": "https://open.spotify.com/track/7H4S4BB4CBD23Bbl45EJlf"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "El Pr\u00edncipe Lleg\u00f3",
+        "url": "https://open.spotify.com/album/6ZWqNZ775shbmd9SfqLDNV"
+      },
+      "artists": [
+        {
+          "name": "Matthew Hotton",
+          "url": "https://open.spotify.com/artist/62veW3YYWKSHx6sDGnDpNQ"
+        },
+        {
+          "name": "Genesis Music Lab.",
+          "url": "https://open.spotify.com/artist/0YdDAPOT7eMgMBmjd8XHUy"
+        }
+      ],
+      "duration_ms": 164797,
+      "name": "El Pr\u00edncipe Lleg\u00f3",
+      "url": "https://open.spotify.com/track/0nzMoqbQNdhK5S3cpVAF4u"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Es Navidad",
         "url": "https://open.spotify.com/album/0xxxuIwB62GNz14rzaHbGK"
       },
@@ -583,6 +583,22 @@
       "duration_ms": 167025,
       "name": "V I D A - (Ac\u00fastico)",
       "url": "https://open.spotify.com/track/2woLdfukowEU7QsR9LuVGJ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/3oJSPmWFXWGbpF36xixwjc"
+      },
+      "artists": [
+        {
+          "name": "Blest",
+          "url": "https://open.spotify.com/artist/21EeuGgcwNjoqWpPX7AsAw"
+        }
+      ],
+      "duration_ms": 192386,
+      "name": "El Burrito De Bel\u00e9n",
+      "url": "https://open.spotify.com/track/4kG2fsqmS4AGEkjg5Cb1oj"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -607,22 +623,6 @@
       "duration_ms": 202674,
       "name": "Rey de Gloria",
       "url": "https://open.spotify.com/track/6lb6QojMr4vItM2sUPbpaM"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Feliz Navidad",
-        "url": "https://open.spotify.com/album/3oJSPmWFXWGbpF36xixwjc"
-      },
-      "artists": [
-        {
-          "name": "Blest",
-          "url": "https://open.spotify.com/artist/21EeuGgcwNjoqWpPX7AsAw"
-        }
-      ],
-      "duration_ms": 192386,
-      "name": "El Burrito De Bel\u00e9n",
-      "url": "https://open.spotify.com/track/4kG2fsqmS4AGEkjg5Cb1oj"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -847,22 +847,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "A Merry Little Christmas",
-        "url": "https://open.spotify.com/album/1Bsdx7XEdFolKlHAhzh8GC"
-      },
-      "artists": [
-        {
-          "name": "Seth Condrey",
-          "url": "https://open.spotify.com/artist/4DeiqSO9kyWDr1KuQTYMVg"
-        }
-      ],
-      "duration_ms": 186666,
-      "name": "Feliz Navidad",
-      "url": "https://open.spotify.com/track/2E0balHmjeioKnOWns0TcS"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "El Gran Milagro",
         "url": "https://open.spotify.com/album/14BZUzZIxiQi1swJc4Q5zk"
       },
@@ -895,18 +879,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Navidad",
-        "url": "https://open.spotify.com/album/4M3g8HcYnCJmA99uh2456G"
+        "name": "A Merry Little Christmas",
+        "url": "https://open.spotify.com/album/1Bsdx7XEdFolKlHAhzh8GC"
       },
       "artists": [
         {
-          "name": "Despinal",
-          "url": "https://open.spotify.com/artist/1BUKOKrluYkT5yH2SvdbOe"
+          "name": "Seth Condrey",
+          "url": "https://open.spotify.com/artist/4DeiqSO9kyWDr1KuQTYMVg"
         }
       ],
-      "duration_ms": 187665,
-      "name": "Navidad",
-      "url": "https://open.spotify.com/track/25bGGqQUGbY6odUbPYtoZ7"
+      "duration_ms": 186666,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/2E0balHmjeioKnOWns0TcS"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -923,6 +907,22 @@
       "duration_ms": 187204,
       "name": "Mi Burrito Sabanero",
       "url": "https://open.spotify.com/track/02fQRYfhJpd7yWd4HJgLHd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Navidad",
+        "url": "https://open.spotify.com/album/4M3g8HcYnCJmA99uh2456G"
+      },
+      "artists": [
+        {
+          "name": "Despinal",
+          "url": "https://open.spotify.com/artist/1BUKOKrluYkT5yH2SvdbOe"
+        }
+      ],
+      "duration_ms": 187665,
+      "name": "Navidad",
+      "url": "https://open.spotify.com/track/25bGGqQUGbY6odUbPYtoZ7"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1011,22 +1011,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Canciones Navide\u00f1as",
-        "url": "https://open.spotify.com/album/6ZBOijEfOq6FI5JiQa7af8"
-      },
-      "artists": [
-        {
-          "name": "Free Worship",
-          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
-        }
-      ],
-      "duration_ms": 271477,
-      "name": "Canciones Navide\u00f1as",
-      "url": "https://open.spotify.com/track/47pvvYRxRTkv6GezBRXGGd"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Venid Adoremos",
         "url": "https://open.spotify.com/album/69wGxND0aHSUyxOwNgeoh4"
       },
@@ -1043,6 +1027,22 @@
       "duration_ms": 286058,
       "name": "Venid Adoremos",
       "url": "https://open.spotify.com/track/3RDCKY0YJ9eJCfoup9VgFv"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Canciones Navide\u00f1as",
+        "url": "https://open.spotify.com/album/6ZBOijEfOq6FI5JiQa7af8"
+      },
+      "artists": [
+        {
+          "name": "Free Worship",
+          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
+        }
+      ],
+      "duration_ms": 271477,
+      "name": "Canciones Navide\u00f1as",
+      "url": "https://open.spotify.com/track/47pvvYRxRTkv6GezBRXGGd"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1099,22 +1099,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Siguiendo Su Estrella",
-        "url": "https://open.spotify.com/album/4yu0rgaatpWplLVCcRuv9U"
-      },
-      "artists": [
-        {
-          "name": "Mariannah y Diego",
-          "url": "https://open.spotify.com/artist/2bZwH6BImOFTkOPaSdbtOG"
-        }
-      ],
-      "duration_ms": 253374,
-      "name": "Ni\u00f1o Dios - Peque\u00f1a Luz",
-      "url": "https://open.spotify.com/track/7DAZtQA7lxGiV8njha7vxn"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Ven, Jes\u00fas Muy Esperado",
         "url": "https://open.spotify.com/album/4AFl70RuN7QjRVEmgBSGLg"
       },
@@ -1127,6 +1111,22 @@
       "duration_ms": 223689,
       "name": "Ven, Jes\u00fas Muy Esperado",
       "url": "https://open.spotify.com/track/0tD15WuqFrV0Cjz2Hn3jIz"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Siguiendo Su Estrella",
+        "url": "https://open.spotify.com/album/4yu0rgaatpWplLVCcRuv9U"
+      },
+      "artists": [
+        {
+          "name": "Mariannah y Diego",
+          "url": "https://open.spotify.com/artist/2bZwH6BImOFTkOPaSdbtOG"
+        }
+      ],
+      "duration_ms": 253374,
+      "name": "Ni\u00f1o Dios - Peque\u00f1a Luz",
+      "url": "https://open.spotify.com/track/7DAZtQA7lxGiV8njha7vxn"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1311,26 +1311,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Enciende",
-        "url": "https://open.spotify.com/album/1Qd3RMG8ZtNEXAEA1ZH8UY"
-      },
-      "artists": [
-        {
-          "name": "Estaci\u00f3n Cero",
-          "url": "https://open.spotify.com/artist/0ICDrTxXsdPG2nopFWSRyI"
-        },
-        {
-          "name": "Luciergana",
-          "url": "https://open.spotify.com/artist/75L9tFYTJcUPjndKvbZLyu"
-        }
-      ],
-      "duration_ms": 164624,
-      "name": "Enciende",
-      "url": "https://open.spotify.com/track/7EZFwA0cSbqDmWuKoy0pZo"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "La Raz\u00f3n de la Navidad",
         "url": "https://open.spotify.com/album/2SgY13w2yNZmBxRkQGNauW"
       },
@@ -1347,18 +1327,22 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Lleg\u00f3 La Navidad",
-        "url": "https://open.spotify.com/album/03HjpU6ULasotU6tn5cU9B"
+        "name": "Enciende",
+        "url": "https://open.spotify.com/album/1Qd3RMG8ZtNEXAEA1ZH8UY"
       },
       "artists": [
         {
-          "name": "Keila Marin",
-          "url": "https://open.spotify.com/artist/1QSS1kD3lKJSfT453osaKB"
+          "name": "Estaci\u00f3n Cero",
+          "url": "https://open.spotify.com/artist/0ICDrTxXsdPG2nopFWSRyI"
+        },
+        {
+          "name": "Luciergana",
+          "url": "https://open.spotify.com/artist/75L9tFYTJcUPjndKvbZLyu"
         }
       ],
-      "duration_ms": 205726,
-      "name": "Lleg\u00f3 La Navidad",
-      "url": "https://open.spotify.com/track/4xQ3rZVaiAI9z7f00IXxxR"
+      "duration_ms": 164624,
+      "name": "Enciende",
+      "url": "https://open.spotify.com/track/7EZFwA0cSbqDmWuKoy0pZo"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1383,6 +1367,22 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Navidad en Miami",
+        "url": "https://open.spotify.com/album/3jzhn84tvI6eValgXTsBtK"
+      },
+      "artists": [
+        {
+          "name": "Johnny Rez",
+          "url": "https://open.spotify.com/artist/49JT46VWgu2bzVmcCGPTqk"
+        }
+      ],
+      "duration_ms": 160500,
+      "name": "Navidad en Miami",
+      "url": "https://open.spotify.com/track/1Ba9dnSKcLKyeHrnUIut90"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Camino a Bel\u00e9n",
         "url": "https://open.spotify.com/album/4SbygYpD25r52NhjYjXKax"
       },
@@ -1395,6 +1395,46 @@
       "duration_ms": 198562,
       "name": "Camino a Bel\u00e9n",
       "url": "https://open.spotify.com/track/7vucj0QX5L16VP98S20afD"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Lleg\u00f3 La Navidad",
+        "url": "https://open.spotify.com/album/03HjpU6ULasotU6tn5cU9B"
+      },
+      "artists": [
+        {
+          "name": "Keila Marin",
+          "url": "https://open.spotify.com/artist/1QSS1kD3lKJSfT453osaKB"
+        }
+      ],
+      "duration_ms": 205726,
+      "name": "Lleg\u00f3 La Navidad",
+      "url": "https://open.spotify.com/track/4xQ3rZVaiAI9z7f00IXxxR"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "La Promesa",
+        "url": "https://open.spotify.com/album/7AyGwSDcRKPdiQFMC2Fbbr"
+      },
+      "artists": [
+        {
+          "name": "Juan Aponte",
+          "url": "https://open.spotify.com/artist/0ygYfTO9oILMIWw0vEpCuJ"
+        },
+        {
+          "name": "Mariannah y Diego",
+          "url": "https://open.spotify.com/artist/2bZwH6BImOFTkOPaSdbtOG"
+        },
+        {
+          "name": "Sophiv",
+          "url": "https://open.spotify.com/artist/791UqFkAPOo2MqGZr8rudS"
+        }
+      ],
+      "duration_ms": 214068,
+      "name": "La Promesa",
+      "url": "https://open.spotify.com/track/7HDMZd8wP4rN7ldtoeUAXC"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1423,22 +1463,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Navidad en Miami",
-        "url": "https://open.spotify.com/album/3jzhn84tvI6eValgXTsBtK"
-      },
-      "artists": [
-        {
-          "name": "Johnny Rez",
-          "url": "https://open.spotify.com/artist/49JT46VWgu2bzVmcCGPTqk"
-        }
-      ],
-      "duration_ms": 160500,
-      "name": "Navidad en Miami",
-      "url": "https://open.spotify.com/track/1Ba9dnSKcLKyeHrnUIut90"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Hoy Ha Nacido el Salvador",
         "url": "https://open.spotify.com/album/4Xld2ExYNvHD3Pbft8SUrm"
       },
@@ -1451,30 +1475,6 @@
       "duration_ms": 329640,
       "name": "Hoy Ha Nacido el Salvador",
       "url": "https://open.spotify.com/track/6Q8C5Am5jOxwbQuTzXmljH"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "La Promesa",
-        "url": "https://open.spotify.com/album/7AyGwSDcRKPdiQFMC2Fbbr"
-      },
-      "artists": [
-        {
-          "name": "Juan Aponte",
-          "url": "https://open.spotify.com/artist/0ygYfTO9oILMIWw0vEpCuJ"
-        },
-        {
-          "name": "Mariannah y Diego",
-          "url": "https://open.spotify.com/artist/2bZwH6BImOFTkOPaSdbtOG"
-        },
-        {
-          "name": "Sophiv",
-          "url": "https://open.spotify.com/artist/791UqFkAPOo2MqGZr8rudS"
-        }
-      ],
-      "duration_ms": 214068,
-      "name": "La Promesa",
-      "url": "https://open.spotify.com/track/7HDMZd8wP4rN7ldtoeUAXC"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1579,26 +1579,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Este Amor",
-        "url": "https://open.spotify.com/album/5ZuB3x8p9wZ7wE3brMzPBa"
-      },
-      "artists": [
-        {
-          "name": "Leah Gourlie",
-          "url": "https://open.spotify.com/artist/03YBwHES4V6lFxEhg0u0ZX"
-        },
-        {
-          "name": "Nathan Ironside",
-          "url": "https://open.spotify.com/artist/61tv5wBp8BSzZ1S6mNqvJ8"
-        }
-      ],
-      "duration_ms": 323750,
-      "name": "Este Amor - Ambient Mix",
-      "url": "https://open.spotify.com/track/5cCma1QpQPBQAOclyR93cu"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "El Ni\u00f1o del Tambor",
         "url": "https://open.spotify.com/album/2US8CE8hkbsAFBwdT0aU8b"
       },
@@ -1619,6 +1599,26 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Este Amor",
+        "url": "https://open.spotify.com/album/5ZuB3x8p9wZ7wE3brMzPBa"
+      },
+      "artists": [
+        {
+          "name": "Leah Gourlie",
+          "url": "https://open.spotify.com/artist/03YBwHES4V6lFxEhg0u0ZX"
+        },
+        {
+          "name": "Nathan Ironside",
+          "url": "https://open.spotify.com/artist/61tv5wBp8BSzZ1S6mNqvJ8"
+        }
+      ],
+      "duration_ms": 323750,
+      "name": "Este Amor - Ambient Mix",
+      "url": "https://open.spotify.com/track/5cCma1QpQPBQAOclyR93cu"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "El Tamborilero",
         "url": "https://open.spotify.com/album/5xK0p6wPBaX9XjdqO6xZN1"
       },
@@ -1631,6 +1631,22 @@
       "duration_ms": 193853,
       "name": "El Tamborilero",
       "url": "https://open.spotify.com/track/6F8Opehrs6wsy2A8FADePd"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Noche de Paz",
+        "url": "https://open.spotify.com/album/6lIjL1XdZmY6rKjX2l8Tv0"
+      },
+      "artists": [
+        {
+          "name": "Celeste & Wilber",
+          "url": "https://open.spotify.com/artist/0z8qKQvfadsbeqHhMKIavF"
+        }
+      ],
+      "duration_ms": 277857,
+      "name": "Noche de Paz",
+      "url": "https://open.spotify.com/track/1EbW5NTsbAwkfy1rUaP2yG"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1659,22 +1675,6 @@
       "duration_ms": 272250,
       "name": "Buscando Al Rey",
       "url": "https://open.spotify.com/track/1dmXJtSQFcMt5GycIwhz0K"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Noche de Paz",
-        "url": "https://open.spotify.com/album/6lIjL1XdZmY6rKjX2l8Tv0"
-      },
-      "artists": [
-        {
-          "name": "Celeste & Wilber",
-          "url": "https://open.spotify.com/artist/0z8qKQvfadsbeqHhMKIavF"
-        }
-      ],
-      "duration_ms": 277857,
-      "name": "Noche de Paz",
-      "url": "https://open.spotify.com/track/1EbW5NTsbAwkfy1rUaP2yG"
     },
     {
       "added_at": "2026-12-07 12:00:17",

@@ -3439,6 +3439,24 @@
     },
     {
       "album": {
+        "name": "Lucky Man (Acoustic)",
+        "url": "https://open.spotify.com/album/5CcUKMdPysBRpYRDt2BxBg"
+      },
+      "artists": [
+        {
+          "name": "Kevin Simm",
+          "url": "https://open.spotify.com/artist/1CuoMwkIXKILoyW9dIXziU"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178433,
+      "name": "Lucky Man - Acoustic",
+      "url": "https://open.spotify.com/track/76HIPFQwTAkawBcslgiySV"
+    },
+    {
+      "album": {
         "name": "Mad World (Acoustic)",
         "url": "https://open.spotify.com/album/6Lp5nb13LglZANk9txeQ1i"
       },
@@ -5948,7 +5966,7 @@
       ],
       "date_added": "2025-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 142267,
       "name": "You & Me Song",
       "url": "https://open.spotify.com/track/06ZdO83tsG5PCZVbXRpaI1"

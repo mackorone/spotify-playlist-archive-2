@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: Dominique Jardin
 
-[Spotify](https://open.spotify.com/user/spotify) - 762,180 likes - 90 songs - 6 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 762,245 likes - 90 songs - 6 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 89 | [I Bring It](https://open.spotify.com/track/2Aztzvb4skzCEl6F3LV11p) | [Mitch Dodge](https://open.spotify.com/artist/6b9cP5xLi2wlECfwT38Gx3) | [I Bring It EP](https://open.spotify.com/album/3biJojNVfi9puwMWkI2Ons) | 4:31 |
 | 90 | [On My Mind](https://open.spotify.com/track/6r2zAmVTRCIxjyIw68WKb9) | [Verso \(UK\)](https://open.spotify.com/artist/013YcG7gNtFf7Qou0r6g5U) | [On My Mind](https://open.spotify.com/album/2TZ7wsyVW0lsiTosv1jbFE) | 5:31 |
 
-Snapshot ID: `AAAAAGIKrT7urULz4V0/+mG9vz7CWEHW`
+Snapshot ID: `AAAAAL5n1kzD4cbHoHGCGQsUBHPQ25dw`

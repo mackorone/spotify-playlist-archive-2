@@ -4,10 +4,11 @@
 
 > P fkn R\. The many sounds of the island 🇵🇷<br/>Cover: FANTA ROSARIO
 
-1,014 songs - 2 day 6 hr 32 min
+1,014 songs - 2 day 6 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [](https://open.spotify.com/track/7jqv1X4zsHtXqwFt1igO8c) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/0z6AgzCkvA98oPgdK5sFWl) | 0:00 | 2026-08-14 |  |
 | [$TRIP CLUB](https://open.spotify.com/track/0ozQRe0Z4dcvcXLxE3k3iw) | [Jotaerre](https://open.spotify.com/artist/1pEqLDmVTqmfwfywlwL7wL) | [$TRIP CLUB](https://open.spotify.com/album/5Q5wGjOUfPqZ8nz26WOKdf) | 3:00 | 2026-10-16 |  |
 | [\(des\)enfocá](https://open.spotify.com/track/5RsnZLKt5Y553unWkOAW4F) | [RaiNao](https://open.spotify.com/artist/42LEQxfXLEuzdqorKBbUVN), [Wiso Rivera](https://open.spotify.com/artist/4IHDMpVNlWsPxPtA7BR5Fi) | [CAPICÚ](https://open.spotify.com/album/14nxqQmgXadFt4KHCLxf4s) | 3:03 | 2024-06-07 | 2024-10-19 |
 | [+ Maíz](https://open.spotify.com/track/3Eu4RCKQGlWYBLiCaEwY7k) | [Jowell & Randy](https://open.spotify.com/artist/4IMAo2UQchVFyPH24PAjUs) | [Mazorkeo.com](https://open.spotify.com/album/6mnMcAWoYAIUD856ylBIId) | 2:01 | 2025-01-17 | 2025-04-05 |
@@ -792,7 +793,6 @@
 | [REto](https://open.spotify.com/track/4oPeqgfo3TLMwEbvmKIMKC) | [Remers](https://open.spotify.com/artist/5bVgn8ImAnQDIB1NjxfSvb), [Jovaan](https://open.spotify.com/artist/5y1mXGApE4lshXA10gQ0S3) | [La Ré Baby](https://open.spotify.com/album/6R5MKQczFVsfNTDRY3Ct2i) | 2:41 | 2026-10-16 |  |
 | [RIAA](https://open.spotify.com/track/2Hs9oFO1m6dfQbFfmT2lZV) | [Rubí](https://open.spotify.com/artist/0DA4L4QIuO2hKNrMURuEHJ), [Anubiis](https://open.spotify.com/artist/5X8Uu9qHN3KXLH2Fws87LB) | [RIAA](https://open.spotify.com/album/4ROwrlsVcpWyK93V6QJUSl) | 3:25 | 2025-04-04 | 2025-05-10 |
 | [Rial](https://open.spotify.com/track/2wbYhkwk2cpVRNoH4cxREv) | [Sanchz](https://open.spotify.com/artist/0G35WrrhXWCv2Un6ImamhF) | [Rial](https://open.spotify.com/album/6Vx8Y11fNDGR7XoDJOPGH0) | 2:27 | 2025-05-30 | 2025-08-30 |
-| [Rica](https://open.spotify.com/track/7jqv1X4zsHtXqwFt1igO8c) | [Anubiis](https://open.spotify.com/artist/5X8Uu9qHN3KXLH2Fws87LB) | [Rica](https://open.spotify.com/album/0z6AgzCkvA98oPgdK5sFWl) | 2:23 | 2026-08-14 |  |
 | [Ricky Bobby](https://open.spotify.com/track/24IeBGZDIeRA4H6EpQz8D0) | [Eladio Carrion](https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e) | [CORSA](https://open.spotify.com/album/5JNyi6vWb9zTfxa9zDHrZr) | 2:55 | 2026-05-01 | 2026-07-18 |
 | [Ricota](https://open.spotify.com/track/1OeQLGzSRutlQr2z48hB0d) | [Juhn](https://open.spotify.com/artist/2LmcxBak1alK1bf7d1beTr) | [Ricota](https://open.spotify.com/album/1faVL9go3MsvAVWuLzjVIG) | 2:35 | 2024-11-22 | 2025-01-18 |
 | [RICOTTA](https://open.spotify.com/track/2A6VOLeWK86mlkKTTS2coD) | [Alex Rose](https://open.spotify.com/artist/2DspEsT7UXGKd2VaaedgG4) | [RICOTTA](https://open.spotify.com/album/1mJ71V5EJ8z4IhNqWTjJFE) | 2:36 | 2023-12-08 | 2023-12-13 |

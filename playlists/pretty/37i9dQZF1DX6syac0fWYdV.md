@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6syac0fWYdV.md) - [plain]
 
 > Sultry house beats to accompany your cocktail drinks.
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,240 likes - 250 songs - 10 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,744 likes - 250 songs - 10 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -259,4 +259,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6syac0fWYdV.md) - [plain]
 | 249 | [Doves](https://open.spotify.com/track/7iWBKz3hQgJyo9MGx7YgNX) | [Gnusmas](https://open.spotify.com/artist/0fdLGumMOmAi9CCi737mrq) | [Doves](https://open.spotify.com/album/3pKsxqqE3CDsWMnNsp9wRp) | 3:10 |
 | 250 | [Kinda Blue, Kinda Not](https://open.spotify.com/track/73gFaHGKFCubLxhc8llIwD) | [Florem Ipsum](https://open.spotify.com/artist/594PMnBcYcEU1sTCC75Iir) | [Kinda Blue, Kinda Not](https://open.spotify.com/album/33LYD05OTw3roESDytQApG) | 2:34 |
 
-Snapshot ID: `AAAAAGvbvJjRO5p/gYI5M1rYSXDQLNPK`
+Snapshot ID: `AAAAAJTQEw+eW7ebkfObj1raAhrPwUgy`

@@ -1,12 +1,12 @@
 {
   "description": "Your favorite Punjabi Ghazals and Qawwalis. Cover: Satinder Sartaaj",
-  "num_followers": 48431,
+  "num_followers": 48475,
   "original_name": "Punjabi Ghazals & Qawwalis",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAywLOex4YpXRJIISrdYvrikYiVL",
+  "snapshot_id": "AAAAAAVOhFDLGuCXCbxachAoirNjnu1A",
   "tracks": [
     {
       "added_at": "2026-10-01 13:03:08",
@@ -827,26 +827,6 @@
     {
       "added_at": "2026-10-01 13:03:08",
       "album": {
-        "name": "Ranjhe",
-        "url": "https://open.spotify.com/album/621WK57f3crB5uwts4Xrnt"
-      },
-      "artists": [
-        {
-          "name": "Hassrat",
-          "url": "https://open.spotify.com/artist/2RIF6c1ug6C9JPSzxQxcvQ"
-        },
-        {
-          "name": "HARJINDER JOHAL",
-          "url": "https://open.spotify.com/artist/6rTNFKpNmtlsg5l3k3hopY"
-        }
-      ],
-      "duration_ms": 206895,
-      "name": "Ranjhe",
-      "url": "https://open.spotify.com/track/6PR7WNRadxuysmBNcjxr4d"
-    },
-    {
-      "added_at": "2026-10-01 13:03:08",
-      "album": {
         "name": "Bismillah",
         "url": "https://open.spotify.com/album/7q7dXFQ8ygLIUC0yOdfy3F"
       },
@@ -867,6 +847,26 @@
       "duration_ms": 358536,
       "name": "Bismillah",
       "url": "https://open.spotify.com/track/2MzQaBSb9oj8q3AytmAkjE"
+    },
+    {
+      "added_at": "2026-10-01 13:03:08",
+      "album": {
+        "name": "Ranjhe",
+        "url": "https://open.spotify.com/album/621WK57f3crB5uwts4Xrnt"
+      },
+      "artists": [
+        {
+          "name": "Hassrat",
+          "url": "https://open.spotify.com/artist/2RIF6c1ug6C9JPSzxQxcvQ"
+        },
+        {
+          "name": "HARJINDER JOHAL",
+          "url": "https://open.spotify.com/artist/6rTNFKpNmtlsg5l3k3hopY"
+        }
+      ],
+      "duration_ms": 206895,
+      "name": "Ranjhe",
+      "url": "https://open.spotify.com/track/6PR7WNRadxuysmBNcjxr4d"
     },
     {
       "added_at": "2026-10-01 13:03:08",

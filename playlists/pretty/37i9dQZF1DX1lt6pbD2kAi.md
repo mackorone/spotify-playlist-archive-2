@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lt6pbD2kAi.md) - [plain]
 
 > Henrique & Juliano e os artistas mais ouvidos no Brasil em 2026.
 
-[Spotify](https://open.spotify.com/user/spotify) - 228,572 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 228,676 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lt6pbD2kAi.md) - [plain]
 | 49 | [Terapia](https://open.spotify.com/track/5ROyrHNiEx9DeZ5SONjVbM) | [Mc Kevin](https://open.spotify.com/artist/5pBMkZNIlbGTH3hrsQJqAa) | [Terapia](https://open.spotify.com/album/2ggZO9M8nzvY5si8MyyZUy) | 3:32 |
 | 50 | [Puxa o Lança](https://open.spotify.com/track/5nzn9neUXxZhv0WPYMbBQw) | [MC Jvila](https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO), [KayBlack](https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy), [Veigh](https://open.spotify.com/artist/4YqwRbMLqGHRHLS1w2ZKse), [Vulgo FK](https://open.spotify.com/artist/27azwwkxutWL1BWMkgNIh0), [Honaiser](https://open.spotify.com/artist/0PNcEYeVDBqbywI00Y3ANT), [Nagalli](https://open.spotify.com/artist/6TPJK8tv3AKKSsw0lENTQk), [Stick](https://open.spotify.com/artist/06DkLIR1RQFV7kEom04Frt), [Toledo](https://open.spotify.com/artist/7I4OIWw3Zm4lUmt2QHnz30) | [Já Virei Lenda Aqui](https://open.spotify.com/album/1zBrs91xffe9UfAyMICwt2) | 4:51 |
 
-Snapshot ID: `AAAAANNM8S+uPrdY7ENmXqssRzMRF/3c`
+Snapshot ID: `AAAAAL6frQtA1ju6vAKLMa7eLJqe9M7/`

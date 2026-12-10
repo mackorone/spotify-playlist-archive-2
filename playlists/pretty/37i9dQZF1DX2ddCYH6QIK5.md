@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2ddCYH6QIK5.md) - [plain]
 
 > The best new music by independent artists and labels from GSA, updated every Wednesday\. Cover: Zunday
 
-[Spotify](https://open.spotify.com/user/spotify) - 36,099 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 36,101 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2ddCYH6QIK5.md) - [plain]
 | 49 | [Hide Away](https://open.spotify.com/track/1R6jBoaFX5a0Mw6LgBL2Ud) | [Lone Aires](https://open.spotify.com/artist/2FEOMYlsXOwVMtYfQWsXgM) | [Alone](https://open.spotify.com/album/13XIjeF1fSfjpaORQ0G0KV) | 3:46 |
 | 50 | [Futter](https://open.spotify.com/track/0T1e0OCdFsMpAdDdT4GmKc) | [TILLY PANTHA](https://open.spotify.com/artist/3Nf3qSr0whAxsa3YNYG3P6) | [Futter](https://open.spotify.com/album/0rOioaJkBeyRKAiQC2KCGL) | 2:41 |
 
-Snapshot ID: `AAAAAOfkas66Dp+HCNVTaNVyVTM7q4my`
+Snapshot ID: `AAAAADgm1r+Py7JyVGU4xu7PTFbeebaV`

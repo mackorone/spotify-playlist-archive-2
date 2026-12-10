@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 
 > The best new Irish music in one place\. Cover: SOAK
 
-[Spotify](https://open.spotify.com/user/spotify) - 121,906 likes - 80 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 121,922 likes - 80 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcvmeS1jhCQv.md) - [plain]
 | 79 | [Easier](https://open.spotify.com/track/4AE6SCY54w8TphRcVG8E4Q) | [Jesse June](https://open.spotify.com/artist/1jTbHx4wIRpp5mbVc35lLu) | [Easier](https://open.spotify.com/album/3VdSM6FvZfM8cNTtmQh60w) | 3:04 |
 | 80 | [Poor Advice](https://open.spotify.com/track/2TyulpJQppDMPYgUd9F8PO) | [Basht.](https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE) | [Poor Advice](https://open.spotify.com/album/3ThL2DprG4nlpYk1V10xxB) | 3:34 |
 
-Snapshot ID: `AAAAAAZGElGIqWFqjgiW0mQAb6yh0HUl`
+Snapshot ID: `AAAAAGauVXTZfKXgVbxj1XRNIG7B9yny`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 
 > The newest in Ambient music and the sounds it explores beyond\. <br/>On the cover: Blue Lake
 
-[Spotify](https://open.spotify.com/user/spotify) - 288,080 likes - 100 songs - 7 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 288,102 likes - 100 songs - 7 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9c7yCloFHHL.md) - [plain]
 | 99 | [Sail](https://open.spotify.com/track/1eSyqPUKcmmIoRDRMsbpqh) | [Taylor Deupree](https://open.spotify.com/artist/4X3dUbGsTpVH6EbxtWnj6T) | [Sail](https://open.spotify.com/album/2Iok8w0AsrZUsHPGBZEPJI) | 4:15 |
 | 100 | [Pale Spectral Veil](https://open.spotify.com/track/2HO3PAZ6kkgbgWyPHb2wip) | [soil](https://open.spotify.com/artist/4VrOYH6V1UQ3nPoYogq1WG) | [Pale Spectral Veil](https://open.spotify.com/album/0CIwRrore9S9xLq7QUH0ks) | 3:00 |
 
-Snapshot ID: `AAAAAN0NaSkO285kF/qAzL+A5xbLAiyW`
+Snapshot ID: `AAAAAAFmq3b0VsQspHm/WPPLQ2kpOJ1s`

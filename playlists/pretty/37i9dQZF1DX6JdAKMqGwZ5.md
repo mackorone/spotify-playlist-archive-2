@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Teo Planell, Azuleja.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,785 likes - 120 songs - 6 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,773 likes - 120 songs - 6 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -129,4 +129,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 | 119 | [Don Kijote](https://open.spotify.com/track/6jPbGlEvUvWaknj5RrTp8i) | [Amygdala](https://open.spotify.com/artist/7BGTl5Swxc7pcXnSgqzSSM), [Svnti](https://open.spotify.com/artist/3PA0XuAhD178z4UeCJzZTl) | [303 Airlines](https://open.spotify.com/album/24l4TYeLlrRjqk3SjGM9DS) | 5:17 |
 | 120 | [Son desconocidos todos mis amigos \- Cap\. VI](https://open.spotify.com/track/6VxxkhjO3L0fZqG9nQpfVj) | [Los Estanques](https://open.spotify.com/artist/2viZosiTrNf88YlPRVHkos) | [NO](https://open.spotify.com/album/4EyUHjhur3S5tgVslcAKMj) | 3:56 |
 
-Snapshot ID: `AAAAAFvoEETlJzNW7vw4ItqTD0VBybfk`
+Snapshot ID: `AAAAAAFSI1/0qH3cCE3WzE6gVXbhbaD4`

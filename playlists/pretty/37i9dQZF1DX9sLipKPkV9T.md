@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 
 > כל הפופ היפה והמרגש של ישראל\. קאבר: ליהי טולדנו
 
-[Spotify](https://open.spotify.com/user/spotify) - 61,614 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 61,611 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9sLipKPkV9T.md) - [plain]
 | 49 | [הירח שם בינינו](https://open.spotify.com/track/1UKPvbMTDV6ToDZ4GZ4wyi) | [May Sfadia](https://open.spotify.com/artist/4Bl08QHOgjjt8Hcg53iq0j) | [הירח שם בינינו](https://open.spotify.com/album/0IFjXYvbusLe2c1IIvLQo1) | 2:40 |
 | 50 | [האהבות שלנו \(שיר הנושא מתוך הסרט\)](https://open.spotify.com/track/0N5gavNF8pNkuRRTlvBtxR) | [Nunu](https://open.spotify.com/artist/0wJDdyoTfE5SuqPNFvi2lG) | [האהבות שלנו \(שיר הנושא מתוך הסרט\)](https://open.spotify.com/album/3GsUvTls2yQfeUyxrVia9u) | 3:54 |
 
-Snapshot ID: `AAAAANHmk5zhlBYOrNxy8ic8OXHi3BGW`
+Snapshot ID: `AAAAAH4peNmqbMBRiFXYLdoc6tCvk5DT`

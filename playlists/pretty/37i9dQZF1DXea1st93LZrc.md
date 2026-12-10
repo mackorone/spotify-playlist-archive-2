@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXea1st93LZrc.md) - [plain]
 
 > Οι καλλιτέχνες που ακούστηκαν περισσότερο μέσα στο 2026\. Εξώφυλλο: TOQUEL
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,963 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,970 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXea1st93LZrc.md) - [plain]
 | 49 | [Deutera](https://open.spotify.com/track/3LOXEAe5FMR1PRKiHAp9wt) | [Antonis Remos](https://open.spotify.com/artist/6s26Q38Zqc4hY3xe7jrEBG) | [Deutera](https://open.spotify.com/album/09QOrsNfrqiAkgiiOewiOC) | 4:00 |
 | 50 | [BACK](https://open.spotify.com/track/2Pfy1OZP2yuCTzkKAxSbeS) | [DIFF](https://open.spotify.com/artist/4rtNK25TiSGNcibilGWcQK), [Spize](https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm) | [COUP DE GRACE](https://open.spotify.com/album/6HA9Yo62lAQv2r52IbFzGX) | 2:43 |
 
-Snapshot ID: `AAAAAKbFq14FcQmc8sk4J8BNG7EUFU45`
+Snapshot ID: `AAAAADumo9v8OZ1MqNRQ8mLaLDt1jrdM`

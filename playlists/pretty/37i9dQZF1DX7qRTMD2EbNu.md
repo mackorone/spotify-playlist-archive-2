@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRTMD2EbNu.md) - [plain]
 
 > Hottest bars coming live from the 233\.  Cover: Medikal
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,182 likes - 71 songs - 3 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,214 likes - 71 songs - 3 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -80,4 +80,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7qRTMD2EbNu.md) - [plain]
 | 70 | [Focus](https://open.spotify.com/track/0CheaJxfFhDiCFSDK9VI1E) | [Ko\-Jo Cue](https://open.spotify.com/artist/0LWXvmwdwsL0uPokRmix6M), [Shaker](https://open.spotify.com/artist/5I1G1MSxXh3zrZsVZCPzZj), [AratheJay](https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN), [Broni](https://open.spotify.com/artist/2BjK8ZabmjThEk011WGLAF) | [Focus](https://open.spotify.com/album/2LrIDPNGnXvoD5tiYCDWnZ) | 3:51 |
 | 71 | [Girl Like You](https://open.spotify.com/track/2QGwVdPMzj5NM55QGvws6L) | [Freda Rhymz](https://open.spotify.com/artist/3e8jas2EOwWf2Pp3laUajH), [E.L](https://open.spotify.com/artist/3mUnqlNBdoohi6s287lxel) | [Girl Like You](https://open.spotify.com/album/1ACmdd4PAfCfPjCveyay5K) | 2:47 |
 
-Snapshot ID: `AAAAAOrHlau3QBRFRyvGsaWLQvkohdny`
+Snapshot ID: `AAAAAEqM1GK2VxKllHP+9yqpVtQQN/1C`

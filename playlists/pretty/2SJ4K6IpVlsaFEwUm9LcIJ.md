@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,740 likes - 18 songs - 1 hr 14 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,739 likes - 22 songs - 1 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,5 +26,9 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 16 | [APPLE \(feat\. RINGO SHEENA\)](https://open.spotify.com/track/0gK9jpfAM3ens2WmI7bTX7) | [TOWA TEI](https://open.spotify.com/artist/5FLbE1s9bnHwJhmngtVXpD), [RINGO SHEENA](https://open.spotify.com/artist/7piU2PfySFPCKq2R6bR9SD) | [LUCKY](https://open.spotify.com/album/46BRnqrbQ1KSgk9vLRmDm0) | 3:56 |
 | 17 | [Earthly Love](https://open.spotify.com/track/01CxHg2OVWa7Oxh8qV0E1p) | [@](https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3) | [Autosmile](https://open.spotify.com/album/53a19c7TkUcgvZ1lnPLQCr) | 3:29 |
 | 18 | [Keep On Calling](https://open.spotify.com/track/3jYJms9akNqKtGo8X0ks4d) | [Harmony Index](https://open.spotify.com/artist/2S6dcUaN4P9imxRaiQJ9W9) | [Lights On](https://open.spotify.com/album/2fyy1n1jqzaYwa7qZ11MWB) | 2:39 |
+| 19 | [Thin Ice](https://open.spotify.com/track/5zLvXK7T6R5tWHBAkBSa1i) | [Ms Ray](https://open.spotify.com/artist/1OwAcRe2gUEpDZhLAkiLRp) | [Melt](https://open.spotify.com/album/7cEtUVohvvYSuTsxSoiMQq) | 3:31 |
+| 20 | [Million years](https://open.spotify.com/track/2dt4xkZL0QhYnNAbeF2Yem) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:41 |
+| 21 | [Much to say](https://open.spotify.com/track/29TXdFHh1HoZj9mceEtv5M) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:17 |
+| 22 | [Who Knows Where The Time Goes?](https://open.spotify.com/track/3t5C5qQI3wqJasYIKOJEB7) | [Fairport Convention](https://open.spotify.com/artist/2LIdnZDzySb04oH40be1fR) | [Unhalfbricking \(Bonus Track Edition\)](https://open.spotify.com/album/4iBu85RXwpJbpNLa8SMqrx) | 5:05 |
 
-Snapshot ID: `AAAO35pkAX1RgOvglgzWx8e5Y2wmnxZ4`
+Snapshot ID: `AAAO5ZB3tDpr4OcUMOw+zRROnDEMtoBb`

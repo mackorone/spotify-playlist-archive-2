@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdTb8AG95jne.md) - [plain]
 
 > Let's fall into the K\-인디 tracks from Korea's thriving indie scene\. \(Cover: LEE MU JIN\)  \(최신곡을 포함한 국내 인디곡들을 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 517,656 likes - 50 songs - 3 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 517,632 likes - 50 songs - 3 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdTb8AG95jne.md) - [plain]
 | 49 | [Don’t Say Goodbye](https://open.spotify.com/track/1Uz2O2C9cnCKaqpnV7u55o) | [JUNE](https://open.spotify.com/artist/2Ls9v5vL8yvMh5NaziiluS) | [Don’t Say Goodbye](https://open.spotify.com/album/7HAQV68v9V9RT1XIlu5XIp) | 2:57 |
 | 50 | [Far](https://open.spotify.com/track/7kKFVGCcWLm8iGSywixmeF) | [KYUL](https://open.spotify.com/artist/10LaysU4hUTEGtWwC0Zbrm) | [Far](https://open.spotify.com/album/7bw2NcAcqb4z2yTIRebEJK) | 3:19 |
 
-Snapshot ID: `AAAAADH/Ta6X0gnCut0VZyhJWf+RQUAO`
+Snapshot ID: `AAAAAG9vd+CBm2NsQpLiOxdeezzZOEHU`

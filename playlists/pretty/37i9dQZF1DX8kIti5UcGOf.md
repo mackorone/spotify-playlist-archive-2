@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8kIti5UcGOf.md) - [plain]
 
 > The official soundtrack of I Play Rocky, in theaters now.
 
-[Spotify](https://open.spotify.com/user/spotify) - 605 likes - 32 songs - 1 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 620 likes - 32 songs - 1 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,4 +41,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8kIti5UcGOf.md) - [plain]
 | 31 | [Eye Of The Tiger](https://open.spotify.com/track/65S2uk1hIun6u09QaSckn7) | [Survivor](https://open.spotify.com/artist/26bcq2nyj5GB7uRr558iQg) | [Rocky III \(Original Motion Picture Score\)](https://open.spotify.com/album/1DqgNIlDZPscRHgdCgDhZR) | 3:53 |
 | 32 | [Rocky Medley](https://open.spotify.com/track/4KBbp8XbVJwe4lMZPwqGy0) | [Rocky 50th Orchestra](https://open.spotify.com/artist/7sx1fjS47GRj3SMWFmPkqN) | [Celebrating the 50th Anniversary of Rocky](https://open.spotify.com/album/6r9kjirTmNeHEwI0vRo9Ny) | 3:11 |
 
-Snapshot ID: `AAAAAG3z9qtPKpO8Wnd3J2BKD8l/ZsAr`
+Snapshot ID: `AAAAADQe0/WgROnFA962Bz3w/18Z2PyP`

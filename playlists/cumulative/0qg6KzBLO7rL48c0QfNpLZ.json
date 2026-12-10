@@ -659,6 +659,24 @@
     },
     {
       "album": {
+        "name": "Ain't Exist",
+        "url": "https://open.spotify.com/album/3Vrz1IFvjTgy0CyBON1XZq"
+      },
+      "artists": [
+        {
+          "name": "Plastic Stress",
+          "url": "https://open.spotify.com/artist/0JSqSMyv78E2f5JSTj0ESZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212459,
+      "name": "Ain't Exist",
+      "url": "https://open.spotify.com/track/4k1FXDDENZaT0hJ1d5MRoY"
+    },
+    {
+      "album": {
         "name": "Ain't Got Nobody",
         "url": "https://open.spotify.com/album/2D0JA5o1rkS0qJzog5plSH"
       },
@@ -3266,7 +3284,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 304039,
       "name": "Beautiful Surrender",
       "url": "https://open.spotify.com/track/1oSXeeAD2CDJlsG1foIYYP"
@@ -4220,7 +4238,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 280000,
       "name": "BLUE SNOWFLAKE",
       "url": "https://open.spotify.com/track/3xpQUaS5brtdLQIJLnQRZi"
@@ -4863,6 +4881,24 @@
     },
     {
       "album": {
+        "name": "Burning the House Down to Kill a Rat (Genjer-Genjer)",
+        "url": "https://open.spotify.com/album/7Fo4p9onLfZovSl4RqF4AM"
+      },
+      "artists": [
+        {
+          "name": "Polly Side",
+          "url": "https://open.spotify.com/artist/0oS6TA5NSgpEUSiePNjXyF"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224847,
+      "name": "Burning the House Down to Kill a Rat - Genjer-Genjer",
+      "url": "https://open.spotify.com/track/0Lew9L6Y1HKcUVB9FDkNig"
+    },
+    {
+      "album": {
         "name": "Burning\\Mourning",
         "url": "https://open.spotify.com/album/70uvENhAtKtqAACX3Y0vNt"
       },
@@ -4892,7 +4928,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 113684,
       "name": "Bury Me",
       "url": "https://open.spotify.com/track/4IxuhwOdC8CF4YIqFu8ufW"
@@ -5958,7 +5994,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 148153,
       "name": "Caught On Exes",
       "url": "https://open.spotify.com/track/52HqdL4Dns407j1I1FmYW0"
@@ -6398,7 +6434,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 275625,
       "name": "Christmas in the Quiet",
       "url": "https://open.spotify.com/track/1jjZ4nmbsjlCBA93ssynEd"
@@ -13596,7 +13632,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 211668,
       "name": "Freedom in Your Soul",
       "url": "https://open.spotify.com/track/3fKfSCUDaOdJKIXlslpKFD"
@@ -18161,6 +18197,28 @@
     },
     {
       "album": {
+        "name": "Pixelated Heart",
+        "url": "https://open.spotify.com/album/5pdaddrPUJy4oCM9TPPec2"
+      },
+      "artists": [
+        {
+          "name": "Kris James",
+          "url": "https://open.spotify.com/artist/2CV7lJG6UyNRDuVM8SzNv8"
+        },
+        {
+          "name": "Amber Kuti",
+          "url": "https://open.spotify.com/artist/12J3qkwLDqTiLMWTx8iVA4"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "I Wanna Know",
+      "url": "https://open.spotify.com/track/2LHF7kkdEIeQ7plyzjo1CG"
+    },
+    {
+      "album": {
         "name": "I Want It That Way",
         "url": "https://open.spotify.com/album/3l0GLiC3jNaKW8Uz8H6UcU"
       },
@@ -19216,6 +19274,24 @@
       "duration_ms": 151790,
       "name": "In The Sun",
       "url": "https://open.spotify.com/track/2HH7OfiAfRzYD1EoVDbPCQ"
+    },
+    {
+      "album": {
+        "name": "In This Moment",
+        "url": "https://open.spotify.com/album/0s1YsssrFp5zcwNmtwaoKq"
+      },
+      "artists": [
+        {
+          "name": "Thomas Farnon",
+          "url": "https://open.spotify.com/artist/21toYB9udeC6Zdi9fJL0wu"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215440,
+      "name": "In This Moment",
+      "url": "https://open.spotify.com/track/0CGfuIDb3A4mqbGbfhWuDV"
     },
     {
       "album": {
@@ -21191,6 +21267,24 @@
     },
     {
       "album": {
+        "name": "Lev Shalem (Whole Heart)",
+        "url": "https://open.spotify.com/album/3fNGs9yaaWsXuWZePpyXqn"
+      },
+      "artists": [
+        {
+          "name": "David\u2019s Line",
+          "url": "https://open.spotify.com/artist/50qGLQ7BAiJ8ZqzRQudgin"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232800,
+      "name": "Lev Shalem (Whole Heart)",
+      "url": "https://open.spotify.com/track/3Uxn83se5lLWid39JxKfQ0"
+    },
+    {
+      "album": {
         "name": "Level Up",
         "url": "https://open.spotify.com/album/0UXWjC9RsVw3RlWXqFPQf0"
       },
@@ -22842,7 +22936,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 135897,
       "name": "LOVE",
       "url": "https://open.spotify.com/track/3rx5qm9QkkPDhdQTpHA7eV"
@@ -27648,7 +27742,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 231466,
       "name": "Off to the Luna Park",
       "url": "https://open.spotify.com/track/5JMF6oBAMKYhri9H1iV28u"
@@ -29308,7 +29402,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 242785,
       "name": "Pick me a star",
       "url": "https://open.spotify.com/track/4Xi6KU2ZEQ4JlhALaSldNh"
@@ -33038,7 +33132,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 309160,
       "name": "Siesta Siesta",
       "url": "https://open.spotify.com/track/1UzEDhLBhHxYFQPP3ILhTS"
@@ -34350,7 +34444,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 212731,
       "name": "Star Picker",
       "url": "https://open.spotify.com/track/4rO9hy8tXZFsQWPFF38nJC"

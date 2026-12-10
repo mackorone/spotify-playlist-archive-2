@@ -4,10 +4,12 @@
 
 > 
 
-1,230 songs - 3 day 5 hr 0 min
+1,230 songs - 3 day 4 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [](https://open.spotify.com/track/1nVy9utuNfq77uaQTm4v5t) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 0:00 | 2026-08-06 |  |
+| [](https://open.spotify.com/track/49z0vk7gRVI5N5ENKQ1iys) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 0:00 | 2026-07-03 |  |
 | ['Till the Well Runs Dry](https://open.spotify.com/track/50Uw2TT3DhGIytuFXdowlS) | [Lacey Brooke](https://open.spotify.com/artist/6mKOxpYOvpQkqBD2jl03pY) | ['Till the Well Runs Dry](https://open.spotify.com/album/0UCuvWFklmqyyFn4QByOkG) | 3:27 | 2025-08-03 |  |
 | [0427](https://open.spotify.com/track/40OJZpW2Gm6OuuH4I7b9wW) | [No Friends Left](https://open.spotify.com/artist/4SDEigdJCKwEnByUzQhgNj), [Szökőcs Dani](https://open.spotify.com/artist/0NSrOFFEqt4XWQdOK7sbS9) | [0427](https://open.spotify.com/album/48kbOZxIKTknWmbmBuQ4aM) | 3:10 | 2026-08-21 |  |
 | [100 Hod](https://open.spotify.com/track/0iV71apxpIvDdd4vLdj4wr) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [100 Hod](https://open.spotify.com/album/62pqGsxT3FIQJdCv6unCH9) | 2:31 | 2026-07-03 |  |
@@ -248,7 +250,7 @@
 | [Desert Mist](https://open.spotify.com/track/6TiMQGxnlMq95WPNnPKegu) | [Akiña](https://open.spotify.com/artist/7GaNoYnWPOchcYQKtIfEWv) | [Desert Mist](https://open.spotify.com/album/2QtDqdYaY9QZq3S7jQgCsm) | 5:24 | 2026-04-12 |  |
 | [Desert Roll](https://open.spotify.com/track/1i3jPowCNmyemFeiJtvLSA) | [A VIOLET IN YOUTH](https://open.spotify.com/artist/3Gqlvwb5U3hbST19eSdJqB) | [Desert Roll, Exactly.](https://open.spotify.com/album/5s5LGNDHjvLzEkRDYKBkaE) | 3:21 | 2026-04-26 |  |
 | [Despised As I](https://open.spotify.com/track/2kpUgy1rLcpNVrQZrBrVXO) | [Kavalkade](https://open.spotify.com/artist/6FRJmrxraFZmBhenHt1aEG) | [Despised As I](https://open.spotify.com/album/5PaPNHwWeF8aWSFo5JP194) | 4:26 | 2025-02-05 |  |
-| [Després del Silenci](https://open.spotify.com/track/0Qm2wRADPXsTwfRh4YeFCD) | [Saüc](https://open.spotify.com/artist/4OmgmK0ZHxYO6oHDkeMSVN), [Kristina Vega](https://open.spotify.com/artist/7C4Bake7aAau6Hdo4Qr1Tr) | [Després del Silenci](https://open.spotify.com/album/6sq1R9tVhE82F6Gs14nkFD) | 5:51 | 2025-10-09 |  |
+| [Després del Silenci](https://open.spotify.com/track/0Qm2wRADPXsTwfRh4YeFCD) | [Saüc](https://open.spotify.com/artist/4OmgmK0ZHxYO6oHDkeMSVN), [Kristina Vega](https://open.spotify.com/artist/4FrOof3v14hjWh7laME8hI) | [Després del Silenci](https://open.spotify.com/album/6sq1R9tVhE82F6Gs14nkFD) | 5:51 | 2025-10-09 |  |
 | [Dethroned \- Single Version](https://open.spotify.com/track/4qozyUj1G2qVakk2p7bn2t) | [Condition Baker](https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu) | [Dethroned](https://open.spotify.com/album/2YANVUxhMLXy7CY1SYX8pk) | 2:57 | 2025-10-28 |  |
 | [Devil Lives Next Room](https://open.spotify.com/track/41m98J2ImjCMRP5Bla9eoX) | [Journey to Equilibrium](https://open.spotify.com/artist/7EFpZ2zSH7KTR1PtOIgpjT) | [Devil Lives Next Room](https://open.spotify.com/album/1yntPDNErcly1dKJE0EL5B) | 6:50 | 2025-07-17 |  |
 | [Devil's Tritone](https://open.spotify.com/track/3iPRRYGK6HDcxWNMebuc60) | [Tommy Schenker](https://open.spotify.com/artist/6xKu6qqRUAd7RJHarRoIyC) | [Devil's Tritone](https://open.spotify.com/album/2rd9CGbE1VFveckWCmPptu) | 3:06 | 2026-03-06 |  |
@@ -371,7 +373,6 @@
 | [FROZEN](https://open.spotify.com/track/5UzSYODh9a42aHQ38jGWH7) | [Jo\. Flip](https://open.spotify.com/artist/2Rxtawadh37wL5T3Oq3kMS) | [FROZEN](https://open.spotify.com/album/2ZRZoQXqvurnNjxvDjQy1b) | 1:57 | 2024-12-04 |  |
 | [Frozen Lusters of Shattered Purity](https://open.spotify.com/track/7s4A4kjY9ZEqioiu08jPyU) | [Trails of Anguish](https://open.spotify.com/artist/6LUo6fHv3BDFWskGqljGlP) | [Frozen Lusters of Shattered Purity](https://open.spotify.com/album/7wk0cRINe5xCLEIb3zzb3h) | 4:24 | 2026-03-06 |  |
 | [Fruit Flies](https://open.spotify.com/track/6rY8QNp26wvxJIZcOLpLLp) | [Semachos](https://open.spotify.com/artist/1CG5ZIyrRrIWEBMMu6cvLH) | [Fruit Flies](https://open.spotify.com/album/28WvifoppUEl3lL0iRmxfT) | 2:42 | 2025-10-09 |  |
-| [Fuck It, Let’s Go Bowling](https://open.spotify.com/track/1nVy9utuNfq77uaQTm4v5t) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Too Broke For Money](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 1:35 | 2026-08-06 |  |
 | [Future \#1](https://open.spotify.com/track/2MbuXgY5GbsbeDtTA22v8T) | [Space of a Day](https://open.spotify.com/artist/5nNOI6NL16ypK6js5aiheB) | [Strains](https://open.spotify.com/album/1sSopvKkS0Y38hLgXBGyVx) | 3:23 | 2025-05-15 |  |
 | [Galaxy Of Delights](https://open.spotify.com/track/1sHlpl3JBOzquWXye4KQ7j) | [Shayan Regan](https://open.spotify.com/artist/4MqBmgnfLeYmizJVpJz65k) | [Zero Hour: Genesis](https://open.spotify.com/album/4TRnRuOoJeCcsQNRTuLd2r) | 3:31 | 2026-05-15 |  |
 | [Ganância](https://open.spotify.com/track/52exrDs5KivzWvtg4e7LEc) | [BRAVA HC](https://open.spotify.com/artist/5xCfJYUnnIkUjjuIA0tfUn) | [Ganância](https://open.spotify.com/album/5bvIVnNAxlGJLVcKpm2pWY) | 3:16 | 2025-09-04 |  |
@@ -612,7 +613,6 @@
 | [Metal Gamer](https://open.spotify.com/track/2yNHWHaXQlIk77Z1PMyk0d) | [Digiplayer.13 and Zona](https://open.spotify.com/artist/5yNXuBNfqszU9yoDp4KeWw), [Zona.13](https://open.spotify.com/artist/5bRr4E3eT9fn7FGxK730YU) | [Metal Gamer](https://open.spotify.com/album/0ma7NgftceGWMN4zaKrTtS) | 3:44 | 2025-08-21 |  |
 | [Metal ME 2 \(HD\)](https://open.spotify.com/track/67eUCGlZqeGvk5j8wcb7qJ) | [The Rite Band](https://open.spotify.com/artist/0m4ILdMQu2bAfjnUnw9XIr), [Mr\. ALLEN](https://open.spotify.com/artist/24BbJE4zJyn34Skcv16Q9W) | [Metal ME 2 \(HD\)](https://open.spotify.com/album/02QlFOXir0SEvhhZ2CsbUH) | 2:15 | 2025-11-27 |  |
 | [Miasma](https://open.spotify.com/track/5h6VI7hqGOEHKZ2SB841o1) | [Shivar](https://open.spotify.com/artist/3PxXprTqU2XCcSEWqfHZKA) | [Miasma](https://open.spotify.com/album/6iidZ2ekONN6F6X9Z4msfl) | 4:18 | 2025-04-24 |  |
-| [Middle Finger](https://open.spotify.com/track/49z0vk7gRVI5N5ENKQ1iys) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Too Broke For Money](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 1:57 | 2026-07-03 |  |
 | [Midnight Witch](https://open.spotify.com/track/2GByP9nBSGlq6aw5K7A4Xi) | [Master Dy](https://open.spotify.com/artist/3lfScZWl1nVVmsYciBXKBu) | [Midnight Witch](https://open.spotify.com/album/0svfZnFDfYxdpIC0RM6nn3) | 4:25 | 2025-12-03 |  |
 | [Might As Well Fucking Dance](https://open.spotify.com/track/6mms4ACptIDHuCdmuXWnnj) | [The Deefons](https://open.spotify.com/artist/2F6LMhgMlj8nV04Mk93jvC) | [Sunrise](https://open.spotify.com/album/3SgVgzDJL2bOrJKns7Za6q) | 3:27 | 2026-03-06 |  |
 | [Mike Walton \- Basement Version](https://open.spotify.com/track/5DknIp7S8Pl83piSZCM1a1) | [Adjust the Sails](https://open.spotify.com/artist/4xVPBr0C8OxqJL4796EZzr) | [The Killer in Black 3](https://open.spotify.com/album/2od4TqvSTkgL6nI8e70p83) | 3:19 | 2025-02-07 |  |

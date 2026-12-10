@@ -1,12 +1,12 @@
 {
   "description": "The very best in Scandifolk - from Icelandic blues rock to Norwegicana.",
-  "num_followers": 226327,
+  "num_followers": 226328,
   "original_name": "Nordic Folk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPo3wWpn7s/hWrjkdL7griOVG2e+",
+  "snapshot_id": "AAAAAIysq+QmWJzB4f3ccOj+L9jiKDll",
   "tracks": [
     {
       "added_at": "2026-12-03 23:00:53",
@@ -523,22 +523,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Spotify Sessions",
-        "url": "https://open.spotify.com/album/0YneOS1OMqNFfnOTtccqwv"
-      },
-      "artists": [
-        {
-          "name": "First Aid Kit",
-          "url": "https://open.spotify.com/artist/21egYD1eInY6bGFcniCRT1"
-        }
-      ],
-      "duration_ms": 304226,
-      "name": "Emmylou - Spotify Sessions",
-      "url": "https://open.spotify.com/track/7exdcu9SmgcrZ7hW9ZdcYo"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "To Know A Girl",
         "url": "https://open.spotify.com/album/6KnpVvB8AeJmxnVSscHgOg"
       },
@@ -551,6 +535,22 @@
       "duration_ms": 121744,
       "name": "To Know A Girl",
       "url": "https://open.spotify.com/track/1Wym8u72A2GXzdJnr1LV37"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Spotify Sessions",
+        "url": "https://open.spotify.com/album/0YneOS1OMqNFfnOTtccqwv"
+      },
+      "artists": [
+        {
+          "name": "First Aid Kit",
+          "url": "https://open.spotify.com/artist/21egYD1eInY6bGFcniCRT1"
+        }
+      ],
+      "duration_ms": 304226,
+      "name": "Emmylou - Spotify Sessions",
+      "url": "https://open.spotify.com/track/7exdcu9SmgcrZ7hW9ZdcYo"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Deadline",
-        "url": "https://open.spotify.com/album/4CqcV7Ci1YEKqDppaa2SVO"
-      },
-      "artists": [
-        {
-          "name": "Simen Mitlid",
-          "url": "https://open.spotify.com/artist/3AE2EXc8hnJxb0AoGf3i2A"
-        }
-      ],
-      "duration_ms": 243000,
-      "name": "Deadline",
-      "url": "https://open.spotify.com/track/1SOM6upNBqbWhkJ0mSiDCI"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "UFO",
         "url": "https://open.spotify.com/album/21f17oQynU60lyfT0wjj8U"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 180364,
       "name": "UFO",
       "url": "https://open.spotify.com/track/32scuBdePLY3o4ZwJDWLRR"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Deadline",
+        "url": "https://open.spotify.com/album/4CqcV7Ci1YEKqDppaa2SVO"
+      },
+      "artists": [
+        {
+          "name": "Simen Mitlid",
+          "url": "https://open.spotify.com/artist/3AE2EXc8hnJxb0AoGf3i2A"
+        }
+      ],
+      "duration_ms": 243000,
+      "name": "Deadline",
+      "url": "https://open.spotify.com/track/1SOM6upNBqbWhkJ0mSiDCI"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -771,6 +771,22 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
+        "name": "Beekeeping",
+        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
+      },
+      "artists": [
+        {
+          "name": "Free Carmen",
+          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
+        }
+      ],
+      "duration_ms": 241826,
+      "name": "Sliding Off",
+      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
         "name": "Never Gonna Last",
         "url": "https://open.spotify.com/album/09kV21v80qDfWgNBSp92yL"
       },
@@ -803,18 +819,18 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Beekeeping",
-        "url": "https://open.spotify.com/album/2ieHUPZ6fxs7jJhnw7tQpu"
+        "name": "bl\u00f3mi",
+        "url": "https://open.spotify.com/album/0Cq0t6HFg2UeAEqwED7ezE"
       },
       "artists": [
         {
-          "name": "Free Carmen",
-          "url": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx"
+          "name": "Susanne Sundf\u00f8r",
+          "url": "https://open.spotify.com/artist/54KCNI7URCrG6yjQK3Ukow"
         }
       ],
-      "duration_ms": 241826,
-      "name": "Sliding Off",
-      "url": "https://open.spotify.com/track/1OVV0K78qGXa4jolTrIrRs"
+      "duration_ms": 263880,
+      "name": "fare thee well",
+      "url": "https://open.spotify.com/track/5HOtLyqKZJElSpZQ9WsXax"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -835,22 +851,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "bl\u00f3mi",
-        "url": "https://open.spotify.com/album/0Cq0t6HFg2UeAEqwED7ezE"
-      },
-      "artists": [
-        {
-          "name": "Susanne Sundf\u00f8r",
-          "url": "https://open.spotify.com/artist/54KCNI7URCrG6yjQK3Ukow"
-        }
-      ],
-      "duration_ms": 263880,
-      "name": "fare thee well",
-      "url": "https://open.spotify.com/track/5HOtLyqKZJElSpZQ9WsXax"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "Colors",
         "url": "https://open.spotify.com/album/5gYt9wiCn8FXxQhu58Rrbv"
       },
@@ -867,22 +867,6 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Feels like That",
-        "url": "https://open.spotify.com/album/74iE9zshOGQsSLWsAtmPlq"
-      },
-      "artists": [
-        {
-          "name": "Victor Lundberg",
-          "url": "https://open.spotify.com/artist/3aPt0ITiKD1r1GXV3RvOUh"
-        }
-      ],
-      "duration_ms": 216955,
-      "name": "Feels like That",
-      "url": "https://open.spotify.com/track/6odNsNmG4RJbxIkNBe9otp"
-    },
-    {
-      "added_at": "2026-12-03 23:00:53",
-      "album": {
         "name": "A Chosen Family",
         "url": "https://open.spotify.com/album/5edXe34CzaJQps4q5ADGdr"
       },
@@ -895,6 +879,22 @@
       "duration_ms": 235392,
       "name": "I Let the Good Ones Go",
       "url": "https://open.spotify.com/track/3Q30mwHAXv4cYoIQFiIWt8"
+    },
+    {
+      "added_at": "2026-12-03 23:00:53",
+      "album": {
+        "name": "Feels like That",
+        "url": "https://open.spotify.com/album/74iE9zshOGQsSLWsAtmPlq"
+      },
+      "artists": [
+        {
+          "name": "Victor Lundberg",
+          "url": "https://open.spotify.com/artist/3aPt0ITiKD1r1GXV3RvOUh"
+        }
+      ],
+      "duration_ms": 216955,
+      "name": "Feels like That",
+      "url": "https://open.spotify.com/track/6odNsNmG4RJbxIkNBe9otp"
     },
     {
       "added_at": "2026-12-03 23:00:53",
@@ -983,18 +983,18 @@
     {
       "added_at": "2026-12-03 23:00:53",
       "album": {
-        "name": "Til hverdagen tar oss igjen",
-        "url": "https://open.spotify.com/album/1QfiYSZcs3ezTBfv5KZn5U"
+        "name": "Flocken",
+        "url": "https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK"
       },
       "artists": [
         {
-          "name": "Daniela Reyes",
-          "url": "https://open.spotify.com/artist/68fwnXPTQaiMV7rKvSkTYQ"
+          "name": "Sofia HK",
+          "url": "https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y"
         }
       ],
-      "duration_ms": 222053,
-      "name": "Til hverdagen tar oss igjen",
-      "url": "https://open.spotify.com/track/7sEtrKKZjXd3OgIeMi0e3w"
+      "duration_ms": 246573,
+      "name": "F\u00e5glarna",
+      "url": "https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp"
     }
   ],
   "unique_name": "Nordic Folk",

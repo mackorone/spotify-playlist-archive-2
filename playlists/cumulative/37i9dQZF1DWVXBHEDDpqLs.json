@@ -14519,28 +14519,6 @@
     },
     {
       "album": {
-        "name": "NO SLEEP JUST DRUGS",
-        "url": "https://open.spotify.com/album/28nF64lhimE9JL2R71L3N0"
-      },
-      "artists": [
-        {
-          "name": "deBasement",
-          "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl"
-        },
-        {
-          "name": "u.r.trax",
-          "url": "https://open.spotify.com/artist/5bGQtNvk4LrSUTZGzBiZq5"
-        }
-      ],
-      "date_added": "2026-12-04",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 192727,
-      "name": "NO SLEEP JUST DRUGS",
-      "url": "https://open.spotify.com/track/53jRqSNDaBT1Kp2fkLfyar"
-    },
-    {
-      "album": {
         "name": "No Solutions EP",
         "url": "https://open.spotify.com/album/1GqrS2aNq1HG2Xt1jT4He1"
       },
@@ -14712,6 +14690,28 @@
       "duration_ms": 187445,
       "name": "Nothing Else",
       "url": "https://open.spotify.com/track/4gMyCZA8aerwcDk6g4kpT0"
+    },
+    {
+      "album": {
+        "name": "NSJD",
+        "url": "https://open.spotify.com/album/28nF64lhimE9JL2R71L3N0"
+      },
+      "artists": [
+        {
+          "name": "deBasement",
+          "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl"
+        },
+        {
+          "name": "u.r.trax",
+          "url": "https://open.spotify.com/artist/5bGQtNvk4LrSUTZGzBiZq5"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192727,
+      "name": "NSJD",
+      "url": "https://open.spotify.com/track/53jRqSNDaBT1Kp2fkLfyar"
     },
     {
       "album": {

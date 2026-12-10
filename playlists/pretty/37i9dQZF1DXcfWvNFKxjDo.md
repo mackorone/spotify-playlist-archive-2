@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: Ely Oaks x LAVINIA
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,103 likes - 92 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,116 likes - 92 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -101,4 +101,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 91 | [Higher](https://open.spotify.com/track/7KmGVekzGXUs0oZUNYlE8x) | [Yves V](https://open.spotify.com/artist/47BEc2RoW53owMyxacXWdV), [Blackcode](https://open.spotify.com/artist/2O0GPxVfZuYNQP0V6mJ3FL), [Envyro](https://open.spotify.com/artist/5lxDBvdzaRQ5I3P2fKzxRy), [Barmuda](https://open.spotify.com/artist/5SoTfJZxWxfm9TkVEkvcLM) | [Higher](https://open.spotify.com/album/6skO4HYzuymHC0A96fcDhU) | 3:19 |
 | 92 | [Laut untergehen](https://open.spotify.com/track/3lfBnlSTyxsyGwNKtiJPq0) | [Whoami](https://open.spotify.com/artist/18MlGfuGcuKS8RoUDAHkkM) | [Laut untergehen](https://open.spotify.com/album/6E8BqUo0KS3NEZyvZg9lFw) | 3:37 |
 
-Snapshot ID: `AAAAALQlvaG6MdXDOQ0Vw3DFILlNS5ga`
+Snapshot ID: `AAAAABGPw25O1Y5w4qhJUz1GhkDCwo6x`

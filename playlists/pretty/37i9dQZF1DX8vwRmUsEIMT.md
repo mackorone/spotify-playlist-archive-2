@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 
 > All the new music you need to hear right now\. Cover: F3miii
 
-[Spotify](https://open.spotify.com/user/spotify) - 613,984 likes - 79 songs - 4 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 613,934 likes - 79 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vwRmUsEIMT.md) - [plain]
 | 78 | [River Of Dust](https://open.spotify.com/track/6XkDXZgP5X44aTnlqpZc7h) | [Dermot Henry](https://open.spotify.com/artist/0RhsllRA8vVKWSiBxuF77H) | [Bad Throw, Good Catch](https://open.spotify.com/album/70fJvZsO9wMxqcHzhgzVBX) | 3:35 |
 | 79 | [BBBBBOOTER](https://open.spotify.com/track/0ushExwm6Sw3vISci3U1aK) | [Booter Bee](https://open.spotify.com/artist/4UqCESpZKvidid87gOWQyU) | [BBBBBOOTER](https://open.spotify.com/album/650JRfz7OBSb3vw7mPzdCp) | 1:57 |
 
-Snapshot ID: `AAAAAGrYvxOrE6kHf/D064FjWWuQtLKt`
+Snapshot ID: `AAAAAOViVTBVnf3KaHD0+4OyqPPBZU7/`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW2Nx8OcoYCy.md) - [plain]
 
 > The upcoming artists performing at Jazz Cafe, London\. <a href="https://thejazzcafe.com/whats\-on/?">Discover the lineup.</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,257 likes - 55 songs - 3 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,264 likes - 55 songs - 3 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW2Nx8OcoYCy.md) - [plain]
 | 54 | [Remember / Nefelejcs \(Reprise II.\)](https://open.spotify.com/track/2spoVcHjhvDpUZahbMJmRS) | [Àbáse](https://open.spotify.com/artist/0oXcSv2sZaRTblkhsDHnba) | [Nefelejcs](https://open.spotify.com/album/6EwvNzE1N39yGFD0wSJBCE) | 0:30 |
 | 55 | [I'd Be Lost](https://open.spotify.com/track/1FwwdOrrpVtquS9qe9d7J8) | [Thee Marloes](https://open.spotify.com/artist/0rTTgwJUHLQWqQV9sNvcbE) | [Di Hotel Malibu](https://open.spotify.com/album/6y0nT2F3SwFS2dRnvczAFP) | 2:48 |
 
-Snapshot ID: `AAAAAO0BZtpfzPa4PRd1ANnOssODBu8m`
+Snapshot ID: `AAAAAM78yeK8+HN9JKWKHi+9rdU3LMiX`

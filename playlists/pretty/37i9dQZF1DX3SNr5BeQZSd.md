@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SNr5BeQZSd.md) - [plain]
 
 > the freshest lofi beats, handpicked for chill, focus, or study vibes.
 
-[Spotify](https://open.spotify.com/user/spotify) - 159,465 likes - 100 songs - 3 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 159,486 likes - 100 songs - 3 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SNr5BeQZSd.md) - [plain]
 | 99 | [Meadow](https://open.spotify.com/track/5rr6oYcXV2GnhTa4T8QqtY) | [tatsuo](https://open.spotify.com/artist/0yW4uPjl7S5Rk0sjOzVRTb), [Aisake](https://open.spotify.com/artist/6TFQJV5WynYysXq0LJraYe) | [Meadow](https://open.spotify.com/album/3nPN6xe1XjXpqDUkPIgjRx) | 2:08 |
 | 100 | [walk with you](https://open.spotify.com/track/21aDIXEhWaK4f0gi9BtL6m) | [jaackson](https://open.spotify.com/artist/1Mvzmc04DfxzjMsV6oCohI), [Oiyo](https://open.spotify.com/artist/5HIjruR5eBns42y5P0r2aD) | [walk with you](https://open.spotify.com/album/0ElyzB3OXYIDCrh5iJ9u54) | 2:12 |
 
-Snapshot ID: `AAAAALe1D1wNHlZHbAX8pjKcqWClql8E`
+Snapshot ID: `AAAAAO+zKXk+DNpMQQcG00eWn7Ujdykl`

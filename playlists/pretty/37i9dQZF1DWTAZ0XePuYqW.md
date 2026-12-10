@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTAZ0XePuYqW.md) - [plain]
 
 > Don Toliver's got that big energy.
 
-[Spotify](https://open.spotify.com/user/spotify) - 57,745 likes - 50 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 57,748 likes - 50 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTAZ0XePuYqW.md) - [plain]
 | 2 | [Why Die When You Can Dance?](https://open.spotify.com/track/0dpFFVul4ABmvEYR0hdWfJ) | [DijahSB](https://open.spotify.com/artist/4H9N7llvyhoddyD2oIrXWt) | [Why Die When You Can Dance?](https://open.spotify.com/album/2JGDUWYtSqJ7LISND4Eedh) | 2:12 |
 | 3 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
 | 4 | [Lil Freak](https://open.spotify.com/track/0s5xdk6ueWF2BFhab7tBUn) | [B2K](https://open.spotify.com/artist/51d3rUlLuMh7EW09aMe7yj) | [Lil Freak](https://open.spotify.com/album/2mWcr2R2jFzgcBNjCl20dm) | 2:40 |
-| 5 | [Just Might Go \(feat\. Travis Scott\)](https://open.spotify.com/track/4b4XGnysKKSNZk2UqItJX1) | [Yung Miami](https://open.spotify.com/artist/5lbW0rNhFyCiSlClBMYbki), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [Watch Dis!](https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j) | 3:32 |
+| 5 | [Just Might Go \(feat\. Travis Scott\)](https://open.spotify.com/track/4b4XGnysKKSNZk2UqItJX1) | [Yung Miami](https://open.spotify.com/artist/5lbW0rNhFyCiSlClBMYbki), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [Watch Dis!](https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j) | 3:31 |
 | 6 | [Memories](https://open.spotify.com/track/1wyzwFsSpEh65mQqApmd7o) | [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI) | [Memories](https://open.spotify.com/album/7iva1QVtX8yUQOzR2ysAVj) | 4:44 |
 | 7 | [Good Karma](https://open.spotify.com/track/3mPIT4FDXOIYDFmDLV9WAP) | [ARDN](https://open.spotify.com/artist/5jxe5kzLkm5ICEy03BcLwo) | [Good Karma](https://open.spotify.com/album/4ynfISPekj2DBoTL09R3ta) | 3:07 |
 | 8 | [TTW \- Kaytranada Remix](https://open.spotify.com/track/18rZ6reSIBiaJNSe8ZGOmy) | [Rochelle Jordan](https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3), [KAYTRANADA](https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu) | [TTW \(Kaytranada Remix\)](https://open.spotify.com/album/1xAna72t1R4SFlsztBiGvr) | 4:27 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTAZ0XePuYqW.md) - [plain]
 | 49 | [Jamaican \(Bam Bam\)](https://open.spotify.com/track/1ExjoMeJQxAYtHFke6eW31) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [SOLTO \(FR\)](https://open.spotify.com/artist/0F3tUZeb9dLNEpxCpzEBQt) | [Jamaican \(Bam Bam\)](https://open.spotify.com/album/1BweAtoAn6XFcPa4iJtO6G) | 2:36 |
 | 50 | [get down on it](https://open.spotify.com/track/5rbzoOu97UwrjgrGGr7NNI) | [Young Franco](https://open.spotify.com/artist/6mK0vAO13gT8jWYANyoXAl), [Kool & The Gang](https://open.spotify.com/artist/3VNITwohbvU5Wuy5PC6dsI) | [get down on it](https://open.spotify.com/album/4BzuesRLAFoF9k0sHW3a3d) | 3:27 |
 
-Snapshot ID: `AAAAABN2fHNkq8yuCfyvK8iAqtEa30RI`
+Snapshot ID: `AAAAAHAnOvnhyv745HnSYrWNkLTVC6zD`

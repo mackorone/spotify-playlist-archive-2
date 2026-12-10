@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZCxWmiA1Zy3.md) - [plain]
 
 > Pátria Rock apresenta.\. O Melhor do Rock 2026
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,654 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,662 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZCxWmiA1Zy3.md) - [plain]
 | 49 | [Aceleração](https://open.spotify.com/track/1ytWr2DLv9xdTxc1vJQsd1) | [Turno Noturno](https://open.spotify.com/artist/72qp9nLI5VFwopDeCQpLs1) | [Aceleração](https://open.spotify.com/album/49V35LbDrHrmGgqModSxwF) | 3:29 |
 | 50 | [Tudo Isso Brilha](https://open.spotify.com/track/0I5L27CvSdFOV39WN75asc) | [Colibri](https://open.spotify.com/artist/3R9wxOS0XWvgNBJZxtXi4y) | [3R \(Pt\. III\)](https://open.spotify.com/album/7CsDn8RkdFY7yzVFxfcoRJ) | 5:50 |
 
-Snapshot ID: `AAAAAGKE6SNp4sj7uinPfFzx8zItTPo/`
+Snapshot ID: `AAAAAPlrF2eU7k19qcMujvEQ5i3XJGY6`

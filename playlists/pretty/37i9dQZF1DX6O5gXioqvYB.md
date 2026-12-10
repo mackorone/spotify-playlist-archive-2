@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 
 > tutte le migliori novità indie 🇮🇹 FARES in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 35,972 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 35,971 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6O5gXioqvYB.md) - [plain]
 | 99 | [HAI SCELTO](https://open.spotify.com/track/1EKqBf7vzQvN7UqPL7Dd6d) | [VOLPI](https://open.spotify.com/artist/5wmojKMSezsXJ9pRUaVUJ7) | [HAI SCELTO](https://open.spotify.com/album/49HGZ2XwL03hnbkH2T5oUa) | 2:58 |
 | 100 | [Sottopelle](https://open.spotify.com/track/1FNOofleMOLHYrfzwdvG5Z) | [Ai!](https://open.spotify.com/artist/5BmWr6brwfMjs2J8lFwEEQ) | [Sottopelle](https://open.spotify.com/album/75blirncPsrJHXkgeZUpFo) | 4:59 |
 
-Snapshot ID: `AAAAABqaSfQudkYK46n/aRJrsK44ftR0`
+Snapshot ID: `AAAAAIvLtlpop+gy+TyIoc5rpOHqow24`

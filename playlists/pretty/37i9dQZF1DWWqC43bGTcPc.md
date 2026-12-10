@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 
 > 最新最 HITO 的華語流行歌曲就在這立即收聽！Cover: aMEI 張惠妹
 
-[Spotify](https://open.spotify.com/user/spotify) - 513,427 likes - 50 songs - 3 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 513,430 likes - 50 songs - 3 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWqC43bGTcPc.md) - [plain]
 | 49 | [求放過](https://open.spotify.com/track/3t8xBJWtT4rsY5UXCdG5xB) | [Nine Chen](https://open.spotify.com/artist/4MMQmzYiUiuD8VwjrJu3v6) | [求放過](https://open.spotify.com/album/5CGYvdVrZSsgEXnVePjcxY) | 1:41 |
 | 50 | [KARMA](https://open.spotify.com/track/3dX8hj0G8BJ2ID8ViyWDLZ) | [方品融](https://open.spotify.com/artist/4Z5hQV5kCmLtsWuhHvIVJ9) | [KARMA](https://open.spotify.com/album/1jKtCMcr9e1vL7loaBO5ZF) | 2:38 |
 
-Snapshot ID: `AAAAAGg4jDvr/MdSrHH6X+j6Is5G/hb8`
+Snapshot ID: `AAAAAC7ewp5Id26pOvvPZdGvY3V+tbbM`

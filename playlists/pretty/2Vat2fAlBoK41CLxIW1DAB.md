@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 
 > 
 
-[Nitro Square](https://open.spotify.com/user/31axnmyfs3rzdpedj6kiuibxqy6a) - 1,577 likes - 1,230 songs - 3 day 5 hr 0 min
+[Nitro Square](https://open.spotify.com/user/31axnmyfs3rzdpedj6kiuibxqy6a) - 1,577 likes - 1,230 songs - 3 day 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -710,7 +710,7 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 | 700 | [Ikarus](https://open.spotify.com/track/2PvSo3TDClWfzl9l0VJImJ) | [Third Man Syndrome](https://open.spotify.com/artist/3lAIAONdfY1eX60ugwwuDB) | [Ikarus](https://open.spotify.com/album/58kMEpX9jmUpYZ3A2fBIen) | 5:17 |
 | 701 | [Trauma](https://open.spotify.com/track/1RWtbCJxriOGSPkuCIC5kb) | [ColourMind](https://open.spotify.com/artist/6qAV0axr2ScfQCauvSZlKO) | [Trauma](https://open.spotify.com/album/13mRAPJ4vThjfBcZyt8hom) | 3:27 |
 | 702 | [Fruit Flies](https://open.spotify.com/track/6rY8QNp26wvxJIZcOLpLLp) | [Semachos](https://open.spotify.com/artist/1CG5ZIyrRrIWEBMMu6cvLH) | [Fruit Flies](https://open.spotify.com/album/28WvifoppUEl3lL0iRmxfT) | 2:42 |
-| 703 | [Després del Silenci](https://open.spotify.com/track/0Qm2wRADPXsTwfRh4YeFCD) | [Saüc](https://open.spotify.com/artist/4OmgmK0ZHxYO6oHDkeMSVN), [Kristina Vega](https://open.spotify.com/artist/7C4Bake7aAau6Hdo4Qr1Tr) | [Després del Silenci](https://open.spotify.com/album/6sq1R9tVhE82F6Gs14nkFD) | 5:51 |
+| 703 | [Després del Silenci](https://open.spotify.com/track/0Qm2wRADPXsTwfRh4YeFCD) | [Saüc](https://open.spotify.com/artist/4OmgmK0ZHxYO6oHDkeMSVN), [Kristina Vega](https://open.spotify.com/artist/4FrOof3v14hjWh7laME8hI) | [Després del Silenci](https://open.spotify.com/album/6sq1R9tVhE82F6Gs14nkFD) | 5:51 |
 | 704 | [Till Someone Better Comes Along](https://open.spotify.com/track/2ulrSrWDptkymzaeYloYxX) | [OnlinePain](https://open.spotify.com/artist/7vKfqgyFwdZRpKMZixrHyO) | [Till Someone Better Comes Along](https://open.spotify.com/album/70CqbNrVGxqcAah9wXEgsk) | 3:54 |
 | 705 | [March of Death](https://open.spotify.com/track/3XUQ8G9RnCgCzNGr5wu4So) | [The Fractal Conspiracy](https://open.spotify.com/artist/4WDXqVdmLgXcZd5iQkvrgQ) | [The Fractal Conspiracy](https://open.spotify.com/album/5BC2Nr5oz8j2tB6VcV6hvS) | 3:34 |
 | 706 | [JEALOUSY FELONY](https://open.spotify.com/track/40910IXv67C4bPF53pNyif) | [Lina Cooper](https://open.spotify.com/artist/0YxNJr7YsY95zd86zCjSYH) | [JEALOUSY FELONY](https://open.spotify.com/album/71411bMbn35KIS48L2JlYP) | 3:46 |
@@ -1072,7 +1072,7 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 | 1062 | [there is no war in Ba Sing Se](https://open.spotify.com/track/1fPADWrVVP3L2rKa2TcdHQ) | [Four Stars](https://open.spotify.com/artist/2tdl7uw2qVGiuAk0AjUpGG) | [there is no war in Ba Sing Se](https://open.spotify.com/album/77PqBYTLSidzdJ0fd4huqF) | 3:09 |
 | 1063 | [Dog Daze Haze](https://open.spotify.com/track/5UfjfOt3mwzpaGeO1Hwgdw) | [Roses!Hands!](https://open.spotify.com/artist/2IIPLXX4gc8oKR37sOsa9o), [yukigloom](https://open.spotify.com/artist/6JGwAjF1SceQb8y5mMVuha) | [MMXXII](https://open.spotify.com/album/6vRRH7PlhC05goJHMlpwGN) | 3:14 |
 | 1064 | [Climate](https://open.spotify.com/track/7ccukurfHBNqH7vPfLyIe1) | [DirtBasement](https://open.spotify.com/artist/5Tkdd3BzpV96DMDdrR2k4v) | [Smash or Pass](https://open.spotify.com/album/7MAEkzmsXAZCmR3ZZg1fZE) | 3:50 |
-| 1065 | [Middle Finger](https://open.spotify.com/track/49z0vk7gRVI5N5ENKQ1iys) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Too Broke For Money](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 1:57 |
+| 1065 | [](https://open.spotify.com/track/49z0vk7gRVI5N5ENKQ1iys) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 0:00 |
 | 1066 | [100 Hod](https://open.spotify.com/track/0iV71apxpIvDdd4vLdj4wr) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [100 Hod](https://open.spotify.com/album/62pqGsxT3FIQJdCv6unCH9) | 2:31 |
 | 1067 | [Pay & Obey](https://open.spotify.com/track/6mcOiLKX3q2MNo8BFnMVwA) | [Nukore](https://open.spotify.com/artist/76hPQa6sCQSpbMsSzLVSAw) | [Pay & Obey](https://open.spotify.com/album/3TREww5YIu9EtitsaifdSK) | 3:33 |
 | 1068 | [Emotional Bloodstorm](https://open.spotify.com/track/2hAppVdjgJipmobwvTqvVX) | [Nukehole](https://open.spotify.com/artist/68Qg8Ukjg5zs3PimhwUBKZ) | [Emotional Bloodstorm](https://open.spotify.com/album/6KMHZnoonR5kH2qs3siGW6) | 4:52 |
@@ -1121,7 +1121,7 @@ pretty - [cumulative](/playlists/cumulative/2Vat2fAlBoK41CLxIW1DAB.md) - [plain]
 | 1111 | [Breakdown](https://open.spotify.com/track/5AAy77zRxM2JHsJKEQFsFC) | [Beyond the touch](https://open.spotify.com/artist/7lhZrZDGFVZFlw86EmXo93) | [Strange Illusions](https://open.spotify.com/album/2mUj79wj2jdhbk3744NgG7) | 4:28 |
 | 1112 | [Wake up and Fight](https://open.spotify.com/track/3duWpO4oBjxoKrnyrlbiAy) | [Beyond the touch](https://open.spotify.com/artist/7lhZrZDGFVZFlw86EmXo93) | [Heaven](https://open.spotify.com/album/42zMCWgOZdPBSZjFIRYzEX) | 2:45 |
 | 1113 | [Blu](https://open.spotify.com/track/3a0PWRmVydOg6S6o8JhmWh) | [Valley's Rim](https://open.spotify.com/artist/0genBNJjEU2iYudBf1UWTd) | [Blu](https://open.spotify.com/album/0YMSMiqbCV4KEzx0pQLAMi) | 4:52 |
-| 1114 | [Fuck It, Let’s Go Bowling](https://open.spotify.com/track/1nVy9utuNfq77uaQTm4v5t) | [S/ash66](https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68) | [Too Broke For Money](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 1:35 |
+| 1114 | [](https://open.spotify.com/track/1nVy9utuNfq77uaQTm4v5t) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ) | 0:00 |
 | 1115 | [Carpe Diem](https://open.spotify.com/track/1ePuMbJvzw6sYp715igXf0) | [Damaged & Co.](https://open.spotify.com/artist/4eFPVyywxPZeake2ATbQrk) | [Life's Grand Delusion](https://open.spotify.com/album/7v31yZRkX1t0b98BMlEjbd) | 3:29 |
 | 1116 | [Shadows in the Rain](https://open.spotify.com/track/5H1h9lPxcjDFHcF0AcUlQb) | [Nights Like Thieves](https://open.spotify.com/artist/4Cko9sylBuS1mZsqiU9692) | [Shadows in the Rain](https://open.spotify.com/album/5sRVHNjuHYpe18uOAZLBtu) | 3:37 |
 | 1117 | [Not Good Looking](https://open.spotify.com/track/18nzCaK563NXqbAISp4Ugc) | [RamShackle](https://open.spotify.com/artist/0io5dV4KEggh6b7TR1EOPV) | [Not Good Looking](https://open.spotify.com/album/4vfFHUGpEigDldRb9SuhRo) | 3:34 |

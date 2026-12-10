@@ -768,7 +768,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 139354,
       "name": "Celebrate",
       "url": "https://open.spotify.com/track/65f9wNMjXKBxPMHGsphncH"
@@ -4292,6 +4292,28 @@
       "duration_ms": 159668,
       "name": "JOY!",
       "url": "https://open.spotify.com/track/6Lj7IFSKXS2v36B4kWliJM"
+    },
+    {
+      "album": {
+        "name": "Joyful Joyful",
+        "url": "https://open.spotify.com/album/58GiXgshHNpd87M0YI0mND"
+      },
+      "artists": [
+        {
+          "name": "ash wiseman",
+          "url": "https://open.spotify.com/artist/1ajtUdfdUZ7ZDTKRpWEOVm"
+        },
+        {
+          "name": "Jordynne Bently",
+          "url": "https://open.spotify.com/artist/4F21dpaSwSKbFFa1MiDjyO"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210000,
+      "name": "Joyful Joyful",
+      "url": "https://open.spotify.com/track/7w8Yz6Wq7JFZhBiiSKTIrb"
     },
     {
       "album": {

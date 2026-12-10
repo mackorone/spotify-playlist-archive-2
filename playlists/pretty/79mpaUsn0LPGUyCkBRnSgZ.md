@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 819 songs - 2 day 5 hr 3 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 821 songs - 2 day 5 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -827,5 +827,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 817 | [The Moat \(feat\. Shoko Igarashi\)](https://open.spotify.com/track/4PuFAwHZLfIzlX0KiDGw7Q) | [Perfect Angels](https://open.spotify.com/artist/4MhKmr86h9cgtmRisd5SE4), [Shoko Igarashi](https://open.spotify.com/artist/0rhogygCtWJLauB3rYvQsK) | [Exit from the Ultra\-World](https://open.spotify.com/album/5dmzc4dkA74g3ei6w7MbDN) | 2:22 |
 | 818 | [More Than Cords](https://open.spotify.com/track/2mPso14prg8dCEAKrEjFvR) | [Martyr Group](https://open.spotify.com/artist/23dOS1od9s4MesAPrMHhj2) | [Non\-Bloody Martyrdom](https://open.spotify.com/album/5W0aQfkHx1RWh20lyeC82R) | 2:19 |
 | 819 | [苦難精算師](https://open.spotify.com/track/6eGUJXdHOrlprCeqohtlW3) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 4:05 |
+| 820 | [The End](https://open.spotify.com/track/7vt4XrqYjI7v8PSEWrhuPp) | [Star Moles](https://open.spotify.com/artist/2E5hF0ef37SEkbFT7JItSf) | [Highway to Hell](https://open.spotify.com/album/1zRzmOFaTP1xz8HuYFQPwY) | 2:28 |
+| 821 | [Godspeed!](https://open.spotify.com/track/4OhFetTqEf8haq1x7Vj1p0) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [33](https://open.spotify.com/album/0cUaE4tfNSCtDpYLvmwjwx) | 4:47 |
 
-Snapshot ID: `AAAKHTpI55Y0GW1Caurc8ndu0uuvAPuK`
+Snapshot ID: `AAAKHw9HbCxn8qYEiienxeHaUwa9qqqF`

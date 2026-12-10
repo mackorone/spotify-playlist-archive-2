@@ -1,12 +1,12 @@
 {
   "description": "Music that means it. Cover: Jamie T",
-  "num_followers": 132622,
+  "num_followers": 132627,
   "original_name": "Proper Belters",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADC9ljSD0yZ6Bv2q+N4Wvi6gaGcZ",
+  "snapshot_id": "AAAAAMh4JTDKl4oDzVWUrRQcxxUJDID2",
   "tracks": [
     {
       "added_at": "2026-10-23 12:49:56",
@@ -479,22 +479,6 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Me, a God",
-        "url": "https://open.spotify.com/album/7FOOP8923ntObbfD29u4t5"
-      },
-      "artists": [
-        {
-          "name": "Seb Lowe",
-          "url": "https://open.spotify.com/artist/3ebD7fhAtxAuVaIxi1T2BJ"
-        }
-      ],
-      "duration_ms": 165449,
-      "name": "Me, a God",
-      "url": "https://open.spotify.com/track/45oUklxUW0xwrdNM56yj14"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
         "name": "Fall Back",
         "url": "https://open.spotify.com/album/1TZuXKic3BlDGc8rt39H8l"
       },
@@ -507,6 +491,22 @@
       "duration_ms": 193182,
       "name": "Goodnight",
       "url": "https://open.spotify.com/track/4mYALBEaw2EEyuxJ2PhYwG"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
+        "name": "Me, a God",
+        "url": "https://open.spotify.com/album/7FOOP8923ntObbfD29u4t5"
+      },
+      "artists": [
+        {
+          "name": "Seb Lowe",
+          "url": "https://open.spotify.com/artist/3ebD7fhAtxAuVaIxi1T2BJ"
+        }
+      ],
+      "duration_ms": 165449,
+      "name": "Me, a God",
+      "url": "https://open.spotify.com/track/45oUklxUW0xwrdNM56yj14"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Songs From The Wedding Cake",
-        "url": "https://open.spotify.com/album/50t0TEz7Owjimd7bakSpkg"
-      },
-      "artists": [
-        {
-          "name": "Blossoms",
-          "url": "https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5"
-        }
-      ],
-      "duration_ms": 245720,
-      "name": "The Kardashians",
-      "url": "https://open.spotify.com/track/7JlbrqQVlHh8rnaTlAzy9j"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
         "name": "Bliss",
         "url": "https://open.spotify.com/album/3l0RUrCJPrULbRb6BDjETu"
       },
@@ -611,6 +595,22 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
+        "name": "Songs From The Wedding Cake",
+        "url": "https://open.spotify.com/album/50t0TEz7Owjimd7bakSpkg"
+      },
+      "artists": [
+        {
+          "name": "Blossoms",
+          "url": "https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5"
+        }
+      ],
+      "duration_ms": 245720,
+      "name": "The Kardashians",
+      "url": "https://open.spotify.com/track/7JlbrqQVlHh8rnaTlAzy9j"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
         "name": "Cardinals",
         "url": "https://open.spotify.com/album/6ljdAA4873Yi5Yoj2eX2Cp"
       },
@@ -639,22 +639,6 @@
       "duration_ms": 175891,
       "name": "Romance Is A Desert",
       "url": "https://open.spotify.com/track/5TST4kEA5XGYK6OvUcjCVY"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
-        "name": "Gary",
-        "url": "https://open.spotify.com/album/7xFJr8gwGjiWzyKV39882t"
-      },
-      "artists": [
-        {
-          "name": "Blossoms",
-          "url": "https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5"
-        }
-      ],
-      "duration_ms": 150005,
-      "name": "Gary",
-      "url": "https://open.spotify.com/track/59EKMmwwDJxtEw6EjMVeaT"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -691,6 +675,22 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
+        "name": "Gary",
+        "url": "https://open.spotify.com/album/7xFJr8gwGjiWzyKV39882t"
+      },
+      "artists": [
+        {
+          "name": "Blossoms",
+          "url": "https://open.spotify.com/artist/22RISwgVJyZu9lpqAcv1F5"
+        }
+      ],
+      "duration_ms": 150005,
+      "name": "Gary",
+      "url": "https://open.spotify.com/track/59EKMmwwDJxtEw6EjMVeaT"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
         "name": "I Was Just A Boy",
         "url": "https://open.spotify.com/album/4ffSTZhbeStSzbPxq5OWLj"
       },
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Peace Song",
-        "url": "https://open.spotify.com/album/3U4GdhvZRA0RBQVD6sxHwm"
-      },
-      "artists": [
-        {
-          "name": "Fat Dog",
-          "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
-        }
-      ],
-      "duration_ms": 190784,
-      "name": "Peace Song",
-      "url": "https://open.spotify.com/track/2FPcTfECQrZviBAarAHv1f"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
         "name": "We Get By",
         "url": "https://open.spotify.com/album/7oxuY6hojOHrp5ID7baSOW"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 194059,
       "name": "This Place",
       "url": "https://open.spotify.com/track/3ikQWoaMOYK0NztKM1MM0R"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
+        "name": "Peace Song",
+        "url": "https://open.spotify.com/album/3U4GdhvZRA0RBQVD6sxHwm"
+      },
+      "artists": [
+        {
+          "name": "Fat Dog",
+          "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
+        }
+      ],
+      "duration_ms": 190784,
+      "name": "Peace Song",
+      "url": "https://open.spotify.com/track/2FPcTfECQrZviBAarAHv1f"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -915,18 +915,18 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Moving Target",
-        "url": "https://open.spotify.com/album/4CBGWqdfWqIKs8WvfjWn8z"
+        "name": "The Theory Of Whatever",
+        "url": "https://open.spotify.com/album/5kyMgf8ogldA8iLY9ppyAV"
       },
       "artists": [
         {
-          "name": "Lime Garden",
-          "url": "https://open.spotify.com/artist/5GA6j57yIPCBrWk1lTvF9o"
+          "name": "Jamie T",
+          "url": "https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh"
         }
       ],
-      "duration_ms": 195811,
-      "name": "Moving Target",
-      "url": "https://open.spotify.com/track/4AE2XU5eDmnXzQGhO3IZDt"
+      "duration_ms": 235666,
+      "name": "The Old Style Raiders",
+      "url": "https://open.spotify.com/track/07wuA7wnqcAEi1pWm9hXYW"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -963,34 +963,18 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "The Theory Of Whatever",
-        "url": "https://open.spotify.com/album/5kyMgf8ogldA8iLY9ppyAV"
+        "name": "Moving Target",
+        "url": "https://open.spotify.com/album/4CBGWqdfWqIKs8WvfjWn8z"
       },
       "artists": [
         {
-          "name": "Jamie T",
-          "url": "https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh"
+          "name": "Lime Garden",
+          "url": "https://open.spotify.com/artist/5GA6j57yIPCBrWk1lTvF9o"
         }
       ],
-      "duration_ms": 235666,
-      "name": "The Old Style Raiders",
-      "url": "https://open.spotify.com/track/07wuA7wnqcAEi1pWm9hXYW"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
-        "name": "Poor Advice",
-        "url": "https://open.spotify.com/album/3ThL2DprG4nlpYk1V10xxB"
-      },
-      "artists": [
-        {
-          "name": "Basht.",
-          "url": "https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE"
-        }
-      ],
-      "duration_ms": 207202,
-      "name": "Vermilion Reptilian",
-      "url": "https://open.spotify.com/track/7D6aIZblEJNDGaTfrqdT02"
+      "duration_ms": 195811,
+      "name": "Moving Target",
+      "url": "https://open.spotify.com/track/4AE2XU5eDmnXzQGhO3IZDt"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1007,6 +991,22 @@
       "duration_ms": 204543,
       "name": "Diamond In The Dark",
       "url": "https://open.spotify.com/track/6cWSuPDQT56oPVqWSsNSee"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
+        "name": "Poor Advice",
+        "url": "https://open.spotify.com/album/3ThL2DprG4nlpYk1V10xxB"
+      },
+      "artists": [
+        {
+          "name": "Basht.",
+          "url": "https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE"
+        }
+      ],
+      "duration_ms": 207202,
+      "name": "Vermilion Reptilian",
+      "url": "https://open.spotify.com/track/7D6aIZblEJNDGaTfrqdT02"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1043,6 +1043,22 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
+        "name": "Back To Belle Vue",
+        "url": "https://open.spotify.com/album/5Cgt08t9NHyDqtVkBCH6Pp"
+      },
+      "artists": [
+        {
+          "name": "Arkayla",
+          "url": "https://open.spotify.com/artist/09w9cxzjdgXxzACb0N3C50"
+        }
+      ],
+      "duration_ms": 198109,
+      "name": "Vivian",
+      "url": "https://open.spotify.com/track/4nOZyZqzpEJmryrYWM0NoC"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
         "name": "Meet Me In Love",
         "url": "https://open.spotify.com/album/1dG3C2nPstMJcrrtvZGJyM"
       },
@@ -1071,22 +1087,6 @@
       "duration_ms": 179093,
       "name": "Dirty White",
       "url": "https://open.spotify.com/track/7cZTo3rLTEysAgfprKRnR4"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
-        "name": "Back To Belle Vue",
-        "url": "https://open.spotify.com/album/5Cgt08t9NHyDqtVkBCH6Pp"
-      },
-      "artists": [
-        {
-          "name": "Arkayla",
-          "url": "https://open.spotify.com/artist/09w9cxzjdgXxzACb0N3C50"
-        }
-      ],
-      "duration_ms": 198109,
-      "name": "Vivian",
-      "url": "https://open.spotify.com/track/4nOZyZqzpEJmryrYWM0NoC"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1299,22 +1299,6 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Vain",
-        "url": "https://open.spotify.com/album/7K3ynbeFFjIy39mj9idlQE"
-      },
-      "artists": [
-        {
-          "name": "Basht.",
-          "url": "https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE"
-        }
-      ],
-      "duration_ms": 156106,
-      "name": "Vain",
-      "url": "https://open.spotify.com/track/6gmLt2fSHmI04GFp3dcBOQ"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
         "name": "Inaction",
         "url": "https://open.spotify.com/album/2pB6NLUOEyMdybOjH0Cgl9"
       },
@@ -1327,6 +1311,22 @@
       "duration_ms": 186437,
       "name": "Inaction",
       "url": "https://open.spotify.com/track/4rtbWvbrcoVtnSyjgMz0qm"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
+        "name": "Vain",
+        "url": "https://open.spotify.com/album/7K3ynbeFFjIy39mj9idlQE"
+      },
+      "artists": [
+        {
+          "name": "Basht.",
+          "url": "https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE"
+        }
+      ],
+      "duration_ms": 156106,
+      "name": "Vain",
+      "url": "https://open.spotify.com/track/6gmLt2fSHmI04GFp3dcBOQ"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1363,22 +1363,6 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Kick in the Shins",
-        "url": "https://open.spotify.com/album/2uKLlmvupV6Kx6BheOIZcA"
-      },
-      "artists": [
-        {
-          "name": "Radio Free Alice",
-          "url": "https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj"
-        }
-      ],
-      "duration_ms": 179187,
-      "name": "Kick in the Shins",
-      "url": "https://open.spotify.com/track/49HPE6994YbBkPBZ2p88HJ"
-    },
-    {
-      "added_at": "2026-10-23 12:49:56",
-      "album": {
         "name": "From the Night",
         "url": "https://open.spotify.com/album/7cx6OCRk4hVPXL9VzX6AzE"
       },
@@ -1395,18 +1379,18 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Tell It Me Straight",
-        "url": "https://open.spotify.com/album/3QnHN82D5eZz77Lt2QWMSm"
+        "name": "Kick in the Shins",
+        "url": "https://open.spotify.com/album/2uKLlmvupV6Kx6BheOIZcA"
       },
       "artists": [
         {
-          "name": "XL Poncho",
-          "url": "https://open.spotify.com/artist/2Jsgu3UPSWXzicWCwwZLWy"
+          "name": "Radio Free Alice",
+          "url": "https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj"
         }
       ],
-      "duration_ms": 196777,
-      "name": "Tell It Me Straight",
-      "url": "https://open.spotify.com/track/2PkNbKqot8WMuqDwEssK6p"
+      "duration_ms": 179187,
+      "name": "Kick in the Shins",
+      "url": "https://open.spotify.com/track/49HPE6994YbBkPBZ2p88HJ"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1427,18 +1411,18 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "I Blow Out Big Candles",
-        "url": "https://open.spotify.com/album/0zd0dbI6jBG4lVYatitkCT"
+        "name": "Tell It Me Straight",
+        "url": "https://open.spotify.com/album/3QnHN82D5eZz77Lt2QWMSm"
       },
       "artists": [
         {
-          "name": "Freak Slug",
-          "url": "https://open.spotify.com/artist/5wk7sY8GIg5ihSI09EbWeS"
+          "name": "XL Poncho",
+          "url": "https://open.spotify.com/artist/2Jsgu3UPSWXzicWCwwZLWy"
         }
       ],
-      "duration_ms": 183925,
-      "name": "Killer",
-      "url": "https://open.spotify.com/track/0fc2aV1nOvTsSAA1ghGu0d"
+      "duration_ms": 196777,
+      "name": "Tell It Me Straight",
+      "url": "https://open.spotify.com/track/2PkNbKqot8WMuqDwEssK6p"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1455,6 +1439,22 @@
       "duration_ms": 180694,
       "name": "Millionaires",
       "url": "https://open.spotify.com/track/3Y8JwwPSJaPSRbSYSmI6eq"
+    },
+    {
+      "added_at": "2026-10-23 12:49:56",
+      "album": {
+        "name": "I Blow Out Big Candles",
+        "url": "https://open.spotify.com/album/0zd0dbI6jBG4lVYatitkCT"
+      },
+      "artists": [
+        {
+          "name": "Freak Slug",
+          "url": "https://open.spotify.com/artist/5wk7sY8GIg5ihSI09EbWeS"
+        }
+      ],
+      "duration_ms": 183925,
+      "name": "Killer",
+      "url": "https://open.spotify.com/track/0fc2aV1nOvTsSAA1ghGu0d"
     },
     {
       "added_at": "2026-10-23 12:49:56",
@@ -1603,18 +1603,18 @@
     {
       "added_at": "2026-10-23 12:49:56",
       "album": {
-        "name": "Keira Knightley",
-        "url": "https://open.spotify.com/album/6hP36kS9qD7sLDZml4OFyl"
+        "name": "Coming of Age",
+        "url": "https://open.spotify.com/album/2zDS01VT4oGDTJELj9pYD9"
       },
       "artists": [
         {
-          "name": "Basht.",
-          "url": "https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE"
+          "name": "the north",
+          "url": "https://open.spotify.com/artist/2DOGRYfLhyYwjyBNeYIM6v"
         }
       ],
-      "duration_ms": 205554,
-      "name": "Keira Knightley",
-      "url": "https://open.spotify.com/track/5nl7E1Mp7gXhizBse0fR5Y"
+      "duration_ms": 181081,
+      "name": "Coming of Age",
+      "url": "https://open.spotify.com/track/0jnPGD9FIVHa5SsM9upOr0"
     }
   ],
   "unique_name": "Proper Belters",

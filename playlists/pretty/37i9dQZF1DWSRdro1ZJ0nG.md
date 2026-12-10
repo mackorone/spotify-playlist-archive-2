@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSRdro1ZJ0nG.md) - [plain]
 
 > DJ Kerry and DJ Tom  are joined in The Chamber with the winner of Vice City’s Biggest Metal Fan contest, Big Fan Brian\. Crushing metal is finally on the map and you hear it on The Chamber 106.6\. The station plays classic metal from the 80s \(+ a handful 90s/00s\), including the Big 4 \(Metallica, Megadeth, Anthrax, Slayer\).
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,201 likes - 22 songs - 1 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,035 likes - 22 songs - 1 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,4 +31,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSRdro1ZJ0nG.md) - [plain]
 | 21 | [Rotten to the Core](https://open.spotify.com/track/3ZNjJ400PFYG0OXWLrMmpg) | [Overkill](https://open.spotify.com/artist/0NmYchKQ8JIR9QHYJA0FRe) | [Rotten to the Core](https://open.spotify.com/album/6rOh75as1qH0OO537W38av) | 6:41 |
 | 22 | [Bonded by Blood](https://open.spotify.com/track/2riiohLaKgMFlu4RQT1MPV) | [Exodus](https://open.spotify.com/artist/76S65NHJHrNy4JTrXHP2BH) | [Bonded by Blood](https://open.spotify.com/album/1IfG1UITBGxTIIVZ3qgUrD) | 3:44 |
 
-Snapshot ID: `AAAAAMFSRmYomFwHSrZVFXJKOSygXY40`
+Snapshot ID: `AAAAAOcE2ZHV563H1ZTkkYioJHBcP+I1`

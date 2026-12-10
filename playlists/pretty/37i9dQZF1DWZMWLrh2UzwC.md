@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from CLAUDIA, SIENNA SPIRO, Slayyyter, Sufian Suhaimi, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,431 likes - 93 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,417 likes - 93 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -102,4 +102,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 92 | [Afterlife](https://open.spotify.com/track/4N4HNNGLEfMtx842cNS7qV) | [Kastra](https://open.spotify.com/artist/6sQYSV8XvcA9CQZb6OBHHC), [Mingue](https://open.spotify.com/artist/4esHHdhDN4oeg9zYkAFpUs) | [Afterlife](https://open.spotify.com/album/2d8eMDfdgnVkMNNRpFCIDn) | 3:13 |
 | 93 | [NeverChanges](https://open.spotify.com/track/7Hmnf4LqUh3AO76t7ofE80) | [Mascolo](https://open.spotify.com/artist/1hssO6mIBREUt4w6riUeBp) | [NeverChanges](https://open.spotify.com/album/2Sr3RNcxKSg4ORZfI0XP5r) | 3:25 |
 
-Snapshot ID: `AAAAALTncNfJm3s4LvFyBh8+VvXcHlGy`
+Snapshot ID: `AAAAAOdMXmuEJXbLYK++LsPWmqsh2Ewh`

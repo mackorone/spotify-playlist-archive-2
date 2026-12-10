@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KBgD4Jf5tY.md) - [plain]
 
 > Solo musica indipendente 🇮🇹, aggiornata il mercoledì\. <a href="spotify:artist:048IEBDc0lctSV2QvGoH1G">Ibisco</a> in cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,356 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,358 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KBgD4Jf5tY.md) - [plain]
 | 49 | [Leo Rising](https://open.spotify.com/track/6LENG17ho9hTsMj7hLztoC) | [Danxgerous](https://open.spotify.com/artist/0Gt3wzw2zPVUVVAhGkeLuT) | [Old Soul](https://open.spotify.com/album/0FblhYZcHoGu6OKIRohd6p) | 3:16 |
 | 50 | [Esci a giocare](https://open.spotify.com/track/6xH2EbV4yhOmCijp9IudAw) | [La Rivoluzione Industriale e le sue Conseguenze](https://open.spotify.com/artist/1oEMqcj6YTvRlRzV6Szyyl) | [Esci a giocare](https://open.spotify.com/album/4a3c4BBx4taaoKY8WMGlx9) | 2:33 |
 
-Snapshot ID: `AAAAAIRgyqqoB8TDEpbaCYk05IpypKM6`
+Snapshot ID: `AAAAANq1m3gwnkXVhb+4WdUlzmvhNCSM`

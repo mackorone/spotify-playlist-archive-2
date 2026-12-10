@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 
 > From Ashes to New are on top of today's best Metal playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,660,163 likes - 100 songs - 6 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,660,200 likes - 100 songs - 6 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcqUzwhNmKv.md) - [plain]
 | 99 | [Hunter](https://open.spotify.com/track/5zGD0suXP7fHcFVlyua3V0) | [Deafheaven](https://open.spotify.com/artist/4XpPveeg7RuYS3CgLo75t9) | [At Work In The Fields Of The Bomb](https://open.spotify.com/album/7tIVbLtTqWrlTnoPiLLA1R) | 7:16 |
 | 100 | [Living/Ending](https://open.spotify.com/track/77u9CeQx36eluADaPXVZyD) | [Godflesh](https://open.spotify.com/artist/5A4ebXQf38xWIq0xSWLhsS) | [Living/Ending](https://open.spotify.com/album/2t4y0xuK6G0Wgg2eiZycci) | 5:07 |
 
-Snapshot ID: `AAAAAMcRy1UslCg6FUI+vz4q4hagUTK5`
+Snapshot ID: `AAAAAE0nw6vVtlbWPhiVgodhgmjqwuvt`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 
 > The newest r&b drops, every week\. Cover: Lekan
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,120,902 likes - 250 songs - 13 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,120,848 likes - 250 songs - 13 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -259,4 +259,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzFXarNiofw.md) - [plain]
 | 249 | [Dangerous](https://open.spotify.com/track/4Cjdia5gVaTKHXuXkod2t5) | [Joyce Wrice](https://open.spotify.com/artist/24Cf1irKt7kcewb9OOkPum) | [MACHIKO](https://open.spotify.com/album/4sbsIebNfM8SrLOnQNXOgc) | 3:42 |
 | 250 | [FOR SIXXX IN THE MORNIN \(with Samara Cyn\)](https://open.spotify.com/track/5hGnrxC9mJHSZolU7DZPiA) | [Jessie Reyez](https://open.spotify.com/artist/3KedxarmBCyFBevnqQHy3P), [Samara Cyn](https://open.spotify.com/artist/4nqQTosM2Mbg7iRjvJU0N0) | [FOR SIXXX IN THE MORNIN \(with Samara Cyn\)](https://open.spotify.com/album/2RG13AEWo5I4OQaHuvtJ5N) | 3:54 |
 
-Snapshot ID: `AAAAAOdhd7BxbsRr7KWG/254/joQvjUZ`
+Snapshot ID: `AAAAAEGFrn2cxqBHCq1GTXVxrp3TDiOa`

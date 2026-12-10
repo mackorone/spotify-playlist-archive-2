@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWJOmJ7nRx0C.md) - [plain]
 
 > Rock songs you need to know\. Turn it  ⬆️ Cover: Evanescence
 
-[Spotify](https://open.spotify.com/user/spotify) - 949,346 likes - 100 songs - 6 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 949,316 likes - 100 songs - 6 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWJOmJ7nRx0C.md) - [plain]
 | 99 | [Unconquered \(feat\. KNEECAP\)](https://open.spotify.com/track/2U0Ib01dRj6WI6IRC3oUW8) | [Tom Morello](https://open.spotify.com/artist/74NBPbyyftqJ4SpDZ4c1Ed), [KNEECAP](https://open.spotify.com/artist/1ZVACPeq7ccGCoUXwtafUU) | [Everyone Gets Everything They Want](https://open.spotify.com/album/6IKkPh0dAyMdbZfC6yg0Jr) | 2:45 |
 | 100 | [HAPPY FEELS LIKE](https://open.spotify.com/track/3zRJRc9jQqfX3df6cTO1Uh) | [Ninth Key](https://open.spotify.com/artist/4lcvro3hYRhGU6BtcNIIYx), [Ekoh](https://open.spotify.com/artist/5lC7N2Mm9i92KSfW4opawO), [Lø Spirit](https://open.spotify.com/artist/7cImXesjInq0e25gQLHWoV) | [HAPPY FEELS LIKE](https://open.spotify.com/album/7nMQFa6bK6jv7IRDcRLuTT) | 2:50 |
 
-Snapshot ID: `AAAAAEac4yno/0dPva9hxuzALSbnMDFK`
+Snapshot ID: `AAAAAGQLd9zKBjNvuMVN2+DTfBi5ocnw`

@@ -4,7 +4,7 @@
 
 > <a href="spotify:artist:4Jh6PxSFH7CrZrQpDivlYf">Amine K</a>'s favorite tracks\. Updated regularly\. Curated by Amine K\. Discover more track IDs playlists <a href="spotify:genre:track\_id">here</a>.
 
-462 songs - 1 day 15 hr 33 min
+463 songs - 1 day 15 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -423,6 +423,7 @@
 | [Tinker Bell](https://open.spotify.com/track/2fNq6WH08oHUZXEDB4RK0w) | [Amine K](https://open.spotify.com/artist/4Jh6PxSFH7CrZrQpDivlYf), [Robert Owens](https://open.spotify.com/artist/407nV5hO7mZap3UJdpTr4t) | [Tinker Bell](https://open.spotify.com/album/0iwBCT2LQa6lFnenr8q8gB) | 5:42 | 2025-03-04 | 2025-07-15 |
 | [Touch Me \- Hotlap Remix](https://open.spotify.com/track/1wOdMqYDHqILKGco6AbKdB) | [Pole Position](https://open.spotify.com/artist/6VTArO79WpJg6t4vx9QjHF), [HotLap](https://open.spotify.com/artist/7fQllKIlkVSl9JD1aJ8XYg) | [Touch Me](https://open.spotify.com/album/36cDGGk2xLAMthlGd8Q9mH) | 3:25 | 2026-08-30 |  |
 | [Transient](https://open.spotify.com/track/4OdyI2KYWKbaS0WBOX6beN) | [Mr\. G](https://open.spotify.com/artist/1xietQVw6iUIK01sfhmWSN) | [50/50 EP](https://open.spotify.com/album/3uPc1FgISLBUrBpX1Eny39) | 9:07 | 2025-07-14 |  |
+| [Tribal Evolution](https://open.spotify.com/track/5p4UmvDHyYFAwp4w8Ts7nc) | [Stanny Abram](https://open.spotify.com/artist/7H8yej1uexvZZLdON4b2k8) | [Tribal Evolution](https://open.spotify.com/album/30ND9EIhvocXivgrdpsg5e) | 4:42 | 2026-12-10 |  |
 | [Tribalica](https://open.spotify.com/track/30B5lQXuu4hUJXqSrX7IVR) | [FEX \(IT\)](https://open.spotify.com/artist/7vNtBWHGUqhiQ0D0S0bvlA) | [El Ritmo Del Alma](https://open.spotify.com/album/2lwYBEBpOHd2chXZ515VCq) | 3:05 | 2023-07-27 | 2023-12-16 |
 | [Tropical Drumer \- Original Mix](https://open.spotify.com/track/4qmkkLsVdgAixUtvyNwyJF) | [Silvano Del Gado](https://open.spotify.com/artist/3sxWIeO2uiWcI5xPwWekYq) | [Tropical Drumer](https://open.spotify.com/album/7khBmWqh5ZeQjQbTps4vhZ) | 5:22 | 2024-01-30 | 2025-03-05 |
 | [Trumpets Are Back](https://open.spotify.com/track/6dm3dc3rvODxGrvHqPougj) | [Danny Serrano](https://open.spotify.com/artist/3kerdbIX1DaNMNBcgvKtDR) | [Mantra / Trumpets Are Back](https://open.spotify.com/album/0EXK1efujpKOoGUZMhEv7R) | 4:01 | 2022-11-07 | 2024-03-23 |

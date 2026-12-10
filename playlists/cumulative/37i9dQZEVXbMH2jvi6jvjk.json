@@ -2580,7 +2580,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 299389,
       "name": "Ama Baffalo Nama Elephant",
       "url": "https://open.spotify.com/track/0CyUpyCXdfg3j3aeNefnvE"
@@ -5228,7 +5228,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 287712,
       "name": "Awulutho Wena (with Chulumanco M)",
       "url": "https://open.spotify.com/track/7KMi0Qmjryvga8w37vtOIc"
@@ -17502,7 +17502,7 @@
       ],
       "date_added": "2026-05-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 411428,
       "name": "Everybody Wanna Be In Love",
       "url": "https://open.spotify.com/track/6c4MbGlY1XHjnHuF2HeZUX"
@@ -25412,7 +25412,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 296100,
       "name": "Imfene Yakho",
       "url": "https://open.spotify.com/track/6OZCjoMHM7V0xL0IJ87Fhl"
@@ -26430,7 +26430,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 179826,
       "name": "Ingilosi",
       "url": "https://open.spotify.com/track/23eXtP8oOl1WC1DqhpBmBl"
@@ -30626,7 +30626,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 332447,
       "name": "Khanyisa",
       "url": "https://open.spotify.com/track/3GsPtcvp0lpkBwoiFVnoN5"
@@ -36849,6 +36849,28 @@
     },
     {
       "album": {
+        "name": "MaZulu",
+        "url": "https://open.spotify.com/album/5lVpOT3mgNf6VQ1gicLjES"
+      },
+      "artists": [
+        {
+          "name": "Empro",
+          "url": "https://open.spotify.com/artist/7qW54SKGCLpQmny8mOL9wT"
+        },
+        {
+          "name": "Dolphin_DX",
+          "url": "https://open.spotify.com/artist/4cV5iCkYqFQWSHwOhrbsWc"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255803,
+      "name": "MaZulu",
+      "url": "https://open.spotify.com/track/1fnPQxsF4kIBRfKByTTWVy"
+    },
+    {
+      "album": {
         "name": "MASS COUNTRY",
         "url": "https://open.spotify.com/album/376vzaVcBQAbefjO1t7vu5"
       },
@@ -37424,7 +37446,7 @@
       ],
       "date_added": "2025-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 535310,
       "name": "Methodist Medley",
       "url": "https://open.spotify.com/track/4iitLhHIPZIyTPt9HfsykG"
@@ -53650,7 +53672,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 291146,
       "name": "SMONGI (Di Baddie)",
       "url": "https://open.spotify.com/track/4gfu5s5r7ZRx51V4ltb5xo"
@@ -57530,7 +57552,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 220264,
       "name": "Thando lwathola kabi (feat. KaMaphanga & Yolokazi)",
       "url": "https://open.spotify.com/track/3YsFaC4312p9Zu3CoRg2Eo"
@@ -61378,7 +61400,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 238000,
       "name": "Ukhokhoba Nje Uphumaphi",
       "url": "https://open.spotify.com/track/6K30tzcJNhvaZQMIdpsgwU"
@@ -63738,7 +63760,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 222000,
       "name": "Uyangibambezela (feat. KaMaphanga & Yolokazi)",
       "url": "https://open.spotify.com/track/0N2FZJNnHrxvuzvJd3LqqC"
@@ -68038,8 +68060,8 @@
           "url": "https://open.spotify.com/artist/0UDlBvCj6BwV8uYLf8zzKS"
         },
         {
-          "name": "Ag\u2019zo",
-          "url": "https://open.spotify.com/artist/2oXhbgRUrHXO6qOMmS1cYE"
+          "name": "Ag'zo",
+          "url": "https://open.spotify.com/artist/7fFBrQbrXeRMqudomlc0As"
         },
         {
           "name": "Djy Mash SA",

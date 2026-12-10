@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > The latest from Don Toliver, Slayyyter, KAROL G, Lil Baby, Flower Face and femtanyl.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,337 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,275 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 | 99 | [On My Mind](https://open.spotify.com/track/3QBuE5V4BMDqlhMNNpHAS0) | [Chandler McFadden](https://open.spotify.com/artist/4j1BMv29IPIAAdIATJhxIa), [TÖME](https://open.spotify.com/artist/2aRiWRO2A7xUI2sqZyJJmX) | [On My Mind](https://open.spotify.com/album/0gU3ILKvAO6iklBwvAz8Cv) | 3:40 |
 | 100 | [Doing the Limbo](https://open.spotify.com/track/3PQqxS6QwLf28J3a5zdw1q) | [Alesun Vale](https://open.spotify.com/artist/3uxOGeGZpZTznvkbZNdFTM) | [Doing the Limbo](https://open.spotify.com/album/2PHbHA8Fo6OUQCVAUmDDqH) | 4:24 |
 
-Snapshot ID: `AAAAADbauaJA8CF4fgAOVWU9aGueF8wd`
+Snapshot ID: `AAAAAEXnoA/MrKVhB3pJdQD665YwiLoM`

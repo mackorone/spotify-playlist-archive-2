@@ -2,9 +2,9 @@
 
 ### [Rock Out.](https://open.spotify.com/playlist/37i9dQZF1DX7VfcxcuiL8Z)
 
-> The best in new rock\. Cover: Ball Park Music
+> The best in new rock\. Cover: Kings of Leon
 
-825 songs - 2 day 0 hr 37 min
+827 songs - 2 day 0 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -217,7 +217,7 @@
 | [easy rider](https://open.spotify.com/track/6R4jGWPkqmfGHyaLTJekTr) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [easy rider](https://open.spotify.com/album/2gwi64eVUVuQddXfNcaFLH) | 3:54 | 2026-09-17 | 2026-10-30 |
 | [Easy Street](https://open.spotify.com/track/415xhtL862VVvSiKWuS2SW) | [Queens of the Stone Age](https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn) | [Easy Street](https://open.spotify.com/album/1RL2L40aUcxmRFKHJbhX8n) | 3:51 | 2026-07-16 | 2026-09-25 |
 | [Edge of the Earth](https://open.spotify.com/track/4Zy6m1QjUivLl8Zt7E8uxr) | [The Beaches](https://open.spotify.com/artist/6ws5XBA70XgeBpnLZhQBoy) | [Blame My Ex](https://open.spotify.com/album/1a5idDFSq90ej8CzQC7YDc) | 2:40 | 2024-04-09 | 2024-07-12 |
-| [Emailz](https://open.spotify.com/track/2rGaO3kO003kM8k9rBYClO) | [DMA'S](https://open.spotify.com/artist/1iUTUix5kea176M0uJTsh4) | [DMA'S](https://open.spotify.com/album/4Kv9OwVTPZLYN8h0OJIHid) | 3:37 | 2026-08-20 |  |
+| [Emailz](https://open.spotify.com/track/2rGaO3kO003kM8k9rBYClO) | [DMA'S](https://open.spotify.com/artist/1iUTUix5kea176M0uJTsh4) | [DMA'S](https://open.spotify.com/album/4Kv9OwVTPZLYN8h0OJIHid) | 3:37 | 2026-08-20 | 2026-12-10 |
 | [End of You](https://open.spotify.com/track/0PsFsv5xUyX06ZhIEtFkeA) | [Poppy](https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv), [Amy Lee](https://open.spotify.com/artist/0fGVuq5ed21pM7iWwTcMyk), [Courtney LaPlante](https://open.spotify.com/artist/1g9j6GF1jyjrhixt3Vurzs) | [End of You](https://open.spotify.com/album/7heJiiZpgQXmqVIoz2Fra1) | 3:12 | 2025-09-11 | 2025-12-05 |
 | [enjoy the ride](https://open.spotify.com/track/7knEfWGJmJ7zgTNv3NA6cI) | [almost monday](https://open.spotify.com/artist/42FzVuyJH8YbkhzWSR2n8E) | [enjoy the ride](https://open.spotify.com/album/1EjxPT3Q4ONre5zZakmEhU) | 2:51 | 2025-08-07 | 2026-02-13 |
 | [Enough for you](https://open.spotify.com/track/7CYPzawmBUJUN3tDGhQh1I) | [Wisp](https://open.spotify.com/artist/3TJZG17pjOKXwx1ELKJPfm) | [Enough for you](https://open.spotify.com/album/2Bwu2eMLYU42jisflVhIvJ) | 3:05 | 2024-04-09 | 2024-07-05 |
@@ -561,6 +561,7 @@
 | [Problem](https://open.spotify.com/track/7Ir0Knh7XigLnRpTH1GyQc) | [NO CIGAR](https://open.spotify.com/artist/3XQd5pdqTHayJ1nUL3yqjT) | [Problem](https://open.spotify.com/album/4PJPq7BIK2LvUE59pJfVcD) | 3:58 | 2025-02-06 | 2025-09-12 |
 | [Profane Prophecy](https://open.spotify.com/track/5EIMb9DtKFDvq9JSHgmVbs) | [The Black Crowes](https://open.spotify.com/artist/5krkohEVJYw0qoB5VWwxaC) | [Profane Prophecy and Pharmacy Chronicles](https://open.spotify.com/album/3mbekn6ySDgzBW57jz6B1U) | 4:07 | 2026-01-15 | 2026-03-13 |
 | [Promise](https://open.spotify.com/track/2YQx9jZoT0nXoT3w3msqPZ) | [Ocean Sleeper](https://open.spotify.com/artist/04LbaB3D3XOMbfPnWmObAi) | [Peace When I'm Dead](https://open.spotify.com/album/35En7DlVdpWb1hQPe7Hcpt) | 3:42 | 2026-08-27 | 2026-10-23 |
+| [PROTOTYPE](https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF), [Sega Bodega](https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077), [Sonic 4 Soundtrack](https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3) | [PROTOTYPE](https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz) | 3:48 | 2026-12-10 |  |
 | [Proud Daddy](https://open.spotify.com/track/7GYhyz8hQ8btugI4Uj0wZH) | [Seether](https://open.spotify.com/artist/6B5c4sch27tWHAGdarpPaW) | [Beneath The Surface](https://open.spotify.com/album/1iGRMwv01LJb3nJLeoQDh5) | 3:54 | 2026-04-16 | 2026-08-07 |
 | [PTRCK](https://open.spotify.com/track/0IhSSRDZyXYZ63KK83O8Fn) | [Lotte Gallagher](https://open.spotify.com/artist/2JxsTclANm7fsrgko9AUgx) | [PTRCK](https://open.spotify.com/album/5GyYnIKSicvq3ogUg15Lev) | 2:32 | 2025-07-03 | 2025-08-21 |
 | [PTRCK](https://open.spotify.com/track/32GOdJModoO0lIO40uMIYw) | [Lotte Gallagher](https://open.spotify.com/artist/2JxsTclANm7fsrgko9AUgx) | [F U IN MORSE CODE](https://open.spotify.com/album/2GbYbt9hZVZlMA8jP13ihR) | 2:32 | 2025-08-20 | 2025-08-22 |
@@ -653,6 +654,7 @@
 | [Stay The Same](https://open.spotify.com/track/1b4gM8Anj0piC4hcNUZwE9) | [Beddy Rays](https://open.spotify.com/artist/4qn6hSO1qLlaAW8jiyOw18) | [Stay The Same](https://open.spotify.com/album/5Ki28cE9svnGJdBbSuBT71) | 4:26 | 2024-11-15 | 2025-04-11 |
 | [Stepper](https://open.spotify.com/track/1Zgttkd7YzZfaYsqAStfsU) | [Good Charlotte](https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS) | [Stepper](https://open.spotify.com/album/5dBr1Boqy6E8nzO41caVvO) | 3:16 | 2025-07-17 | 2025-10-03 |
 | [Still Around](https://open.spotify.com/track/7juNlAXIudyUaFCmtXZovu) | [Friko](https://open.spotify.com/artist/5HViQsHNdOovxKa420CPGR) | [Still Around](https://open.spotify.com/album/5cdSrrqvN3I3EMJ5A7u5FU) | 3:24 | 2026-04-02 | 2026-05-08 |
+| [Still Point in a Turning World](https://open.spotify.com/track/6P87vfyOfdnjm4FXORpJAd) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Still Point in a Turning World](https://open.spotify.com/album/0OeLCBxyePTGG8CvGP7NIo) | 3:57 | 2026-12-10 |  |
 | [Stitches](https://open.spotify.com/track/3OjP1LPQS6v6Lw9g8JXKPj) | [Blindspott](https://open.spotify.com/artist/3ygVOsvZu30UQVK26idggu) | [Stitches](https://open.spotify.com/album/7oMX6wZaw5suQy56lTrf4y) | 4:23 | 2026-10-22 |  |
 | [Stone Fruit](https://open.spotify.com/track/0GuYLoC2G9eXMGwwXH8xt1) | [Blondshell](https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij) | [Violins](https://open.spotify.com/album/6ahtjSXlZpJsOxSOucSuRg) | 3:35 | 2026-09-24 | 2026-12-03 |
 | [Strange Place](https://open.spotify.com/track/0mz5SWYPnVLjReRyOB5ItI) | [The Living End](https://open.spotify.com/artist/3ExT45ORJ8pT516HRZbr7G) | [Strange Place](https://open.spotify.com/album/4RejF2vhT7y1NwE080Hy0i) | 2:50 | 2025-06-26 | 2025-09-12 |
@@ -699,7 +701,7 @@
 | [The End](https://open.spotify.com/track/6O07S5jyxG1e2hri4pcIjY) | [Mammoth](https://open.spotify.com/artist/6WKdhhc03LqnixYI2ZzWzO) | [The End](https://open.spotify.com/album/6pktSS5acVnqbT5VNnRagN) | 3:33 | 2025-05-22 | 2025-08-22 |
 | [The Fall](https://open.spotify.com/track/5JGxNbaQDvKbWvOINQsmJT) | [THEATRE](https://open.spotify.com/artist/3bkMM2QzmYCMgXvVGEzVTc) | [The Fall](https://open.spotify.com/album/1xBoBXfB0PemI4P8ugKkHx) | 4:19 | 2026-04-16 | 2026-07-31 |
 | [the first time](https://open.spotify.com/track/5yTWtC6Hrb40M5yWrtdyNN) | [Eskimo Joe](https://open.spotify.com/artist/3yW6jTzGjHUUkLvLkjLOVn) | [the first time](https://open.spotify.com/album/76Nth0BGpoCypOPzUGSYD0) | 3:16 | 2024-04-09 | 2024-07-27 |
-| [The Greatest Show On Earth](https://open.spotify.com/track/1nuMwM4FenyuzMbcmx6Lxk) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [The Greatest Show On Earth](https://open.spotify.com/album/1QUyNWLkJ8tEaYuxBCagCb) | 5:34 | 2026-10-15 |  |
+| [The Greatest Show On Earth](https://open.spotify.com/track/1nuMwM4FenyuzMbcmx6Lxk) | [U2](https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ) | [The Greatest Show On Earth](https://open.spotify.com/album/1QUyNWLkJ8tEaYuxBCagCb) | 5:34 | 2026-10-15 | 2026-12-10 |
 | [The Hallway](https://open.spotify.com/track/72t91cy0ZOAZmFIPG32PI8) | [Sly Withers](https://open.spotify.com/artist/59vpAv1Esa36VUiOvx0nYX) | [The Hallway](https://open.spotify.com/album/5WPDCTU1UNc9Cfi9eAU5RR) | 3:12 | 2026-03-26 | 2026-08-14 |
 | [The Headache](https://open.spotify.com/track/67A1kIgbpNZM3Ls7mswvu8) | [alexsucks](https://open.spotify.com/artist/0zmxCsd8aIJHfNC95gdT2i) | [The Headache](https://open.spotify.com/album/3HtBoi74E38TJ3Ve6H7fhj) | 3:19 | 2025-09-11 | 2026-03-13 |
 | [The Hives Forever Forever The Hives](https://open.spotify.com/track/2jfiQnjMbn7tnvcNiJIml2) | [The Hives](https://open.spotify.com/artist/4DToQR3aKrHQSSRzSz8Nzt) | [The Hives Forever Forever The Hives](https://open.spotify.com/album/4dhvyOGnFrrfCIYoENyUiL) | 3:03 | 2025-08-14 | 2025-10-17 |

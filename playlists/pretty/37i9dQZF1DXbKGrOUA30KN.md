@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 
 > Deutschpop, der jetzt passiert\. Cover: Luca Noel
 
-[Spotify](https://open.spotify.com/user/spotify) - 639,676 likes - 90 songs - 4 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 639,612 likes - 90 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKGrOUA30KN.md) - [plain]
 | 89 | [hier zu frieren fühlt sich warm an](https://open.spotify.com/track/0BRn4Knf41DBnuFeKjWRmz) | [maja kemper](https://open.spotify.com/artist/18mccMGkbMAxvuQ5D6a7lk) | [hier zu frieren fühlt sich warm an](https://open.spotify.com/album/4u6K6DSpGDbM5jEuqZkoIw) | 4:06 |
 | 90 | [Nicht Verliebt](https://open.spotify.com/track/4heikGZhOysj6ry7m8nGVk) | [Ellice](https://open.spotify.com/artist/7sAaTbbHDafboXdSERjtEl) | [Nicht Verliebt](https://open.spotify.com/album/2wnhOdWh5vMaqRmXG2dneO) | 2:45 |
 
-Snapshot ID: `AAAAALJeWhThQqq0JJBdW4MM6puVhLH9`
+Snapshot ID: `AAAAAHA9QJj9kIKfXnZkXzNUOXM8Ar+D`

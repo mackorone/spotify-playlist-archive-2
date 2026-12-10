@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZFZauB74Yho.md) - [plain]
 
 > The latest releases from bluegrass and string bands alike\. Cover: Britney Haas
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,088 likes - 100 songs - 5 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,090 likes - 100 songs - 5 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZFZauB74Yho.md) - [plain]
 | 99 | [Little Delilah](https://open.spotify.com/track/1VBQ9R8fU6bFtO28JHisq8) | [Mike Mitchell](https://open.spotify.com/artist/6ycwdPrYURJSt1itMpTcGp) | [Little Delilah](https://open.spotify.com/album/1BOLtw81hoA3kn0hB7dxqM) | 2:55 |
 | 100 | [Blue Night](https://open.spotify.com/track/4wMzY3Ppuc9eHhM4TbU1Km) | [Bryan Sutton](https://open.spotify.com/artist/1LFHqGsLJjUP2jqIAznlLm), [Joe Bonamassa](https://open.spotify.com/artist/2SNzxY1OsSCHBLVi77mpPQ) | [Blue Night](https://open.spotify.com/album/1VOmpfma0UivK1IYlnyQ8P) | 4:06 |
 
-Snapshot ID: `AAAAAGCaKRFVtBUDRSbvN5/RpwGFD0p4`
+Snapshot ID: `AAAAAPFZBHhVIaGTyLjXd2VHNc3C4So9`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6NYc6NOT7sQ.md) - [plain]
 
 > <a href="spotify:artist:3gNEIgLeknpwkNViU8WAhg">Oceanvs Orientalis</a>' favorite tracks\. Updated regularly\. Curated by Oceanvs Orientalis\. Discover more track IDs playlists <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 93,736 likes - 100 songs - 9 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 93,775 likes - 100 songs - 9 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6NYc6NOT7sQ.md) - [plain]
 | 99 | [Lady Luck](https://open.spotify.com/track/4zdSkZqBNo0fHmviHOtxGe) | [Richard Swift](https://open.spotify.com/artist/7fSjnDr8tBO37Xbb2UXuYr) | [The Atlantic Ocean](https://open.spotify.com/album/4IwiiZ3EaJ1FKeHyVatLIO) | 4:18 |
 | 100 | [Veysel Forewarns Who the Scarmiglione Is](https://open.spotify.com/track/0J3YNPDCOpNClp0ktoZmHh) | [Orçun Barni](https://open.spotify.com/artist/7gOSLq3ujEx1F2xgRhrICy), [Kamer Kaya](https://open.spotify.com/artist/1M2ncHXsNMaDbJ5KhLz1ce) | [Veysel Forewarns Who the Scarmiglione Is](https://open.spotify.com/album/6yBep54tPBYGi9XSdur5uV) | 5:45 |
 
-Snapshot ID: `AAAAANwTQQke7RJfOksOLQuQSjRISabH`
+Snapshot ID: `AAAAAJtRBbD5OKThysjXhPrFpK46gjk4`

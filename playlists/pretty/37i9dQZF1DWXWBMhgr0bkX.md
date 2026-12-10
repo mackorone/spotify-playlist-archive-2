@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXWBMhgr0bkX.md) - [plain]
 
 > New pop releases from the UK & Ireland 🌟 cover: Dua Lipa
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,955 likes - 90 songs - 4 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,956 likes - 90 songs - 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXWBMhgr0bkX.md) - [plain]
 | 89 | [Killing Kind](https://open.spotify.com/track/17Ge1Dz5RRnGdXPULhXaQ3) | [Gigi Moss](https://open.spotify.com/artist/38NVCgrJsx212T9Tk3yMv6) | [Killing Kind](https://open.spotify.com/album/6eQE45k1F7Ux1UFImcQc5m) | 3:42 |
 | 90 | [Nice To Know You](https://open.spotify.com/track/1mw0ZVDHvenwJPULBxAUdF) | [Mackenzy Mackay](https://open.spotify.com/artist/28WNtilgFPn1mdz3h0FjHl) | [Nice To Know You](https://open.spotify.com/album/1Jna3AVd6Iy71TJgtySpBX) | 2:04 |
 
-Snapshot ID: `AAAAAGPiQy1CAk/nWCZRLf9TCypN0LYO`
+Snapshot ID: `AAAAANn8onKgRFs/NFKbOC0WkqrFEvSW`

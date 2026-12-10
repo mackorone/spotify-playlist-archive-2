@@ -5936,7 +5936,7 @@
       ],
       "date_added": "2025-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 217043,
       "name": "Lim\u00e3o",
       "url": "https://open.spotify.com/track/0ND0hIRaK0GfPYIqELyp2Z"
@@ -10174,6 +10174,24 @@
       "duration_ms": 159635,
       "name": "the man",
       "url": "https://open.spotify.com/track/6OTVvKhi3Wb16TEiQEokrs"
+    },
+    {
+      "album": {
+        "name": "The Skinny Horse",
+        "url": "https://open.spotify.com/album/6DZl3IA9JokRKbzGz4gzG0"
+      },
+      "artists": [
+        {
+          "name": "Adam Guerrero",
+          "url": "https://open.spotify.com/artist/3GJmCYBp0vJTVDDi5Vd9wn"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 106353,
+      "name": "The Skinny Horse",
+      "url": "https://open.spotify.com/track/5kx4SgkrPuXauaiFetQMSh"
     },
     {
       "album": {

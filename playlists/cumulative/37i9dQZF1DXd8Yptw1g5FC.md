@@ -4,7 +4,7 @@
 
 > Adamlar ve haftanın en iyi çıkışları!
 
-11,384 songs - 24 day 7 hr 52 min
+11,385 songs - 24 day 7 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -927,6 +927,7 @@
 | [ağlasana](https://open.spotify.com/track/0NHJecqoMCQZlGlfz3iLKh) | [emriboi](https://open.spotify.com/artist/4uby8wNIiOVRacoC1AgADI) | [ağlasana](https://open.spotify.com/album/5WxrTfz1ruFU0L6cggWCE0) | 2:31 | 2025-08-21 | 2025-08-29 |
 | [Ağlattı Kader](https://open.spotify.com/track/0LJHsyDPGvAODWZ81UtfiQ) | [Murat Kekilli](https://open.spotify.com/artist/1av8oluskzg2mOBajdzRI9) | [Ağlattı Kader](https://open.spotify.com/album/7mxb2clMtKmuPf79FxJh5y) | 3:32 | 2025-06-05 | 2025-06-13 |
 | [Ağlatır](https://open.spotify.com/track/40a00iwprEqiqtQ89t3412) | [Şehzade](https://open.spotify.com/artist/6jL7MqFF4eGgLfwO4upOkz) | [Ağlatır](https://open.spotify.com/album/3e00vcc6HTEW4ykwXm08Kz) | 2:52 | 2026-03-05 | 2026-03-13 |
+| [Ağlaşırız Beraber](https://open.spotify.com/track/0zM6Vn8Yo0LVMmsxzLRujO) | [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg) | [Ağlaşırız Beraber](https://open.spotify.com/album/4s78ttzE1w4rNLZcoQMBfy) | 2:50 | 2026-12-03 |  |
 | [AĞLICAK OMZUN OLSA NOLUR?](https://open.spotify.com/track/749L4yvw6HIE2lrhoYtaX9) | [TERSKELEPCE](https://open.spotify.com/artist/1mk3gL8FwhKkuHvWYMVY9t), [dora](https://open.spotify.com/artist/1jeekm8vDD1UFSBfLhFHZg) | [AĞLICAK OMZUN OLSA NOLUR?](https://open.spotify.com/album/6nqcXWFaIQwDHaBhSzJahO) | 2:10 | 2025-10-23 | 2025-10-31 |
 | [Ağlıyor Sevgilim](https://open.spotify.com/track/1BbFVbHS8tisexEBrNgTgt) | [Başar Keklik](https://open.spotify.com/artist/5m5Z5rAO3wYF1rvJmzhv7o) | [Ağlıyor Sevgilim](https://open.spotify.com/album/0XZtp6uXGrNqkkAOj4Bhyh) | 2:54 | 2026-03-26 | 2026-04-03 |
 | [AĞRI DAĞI](https://open.spotify.com/track/0yz8axiUJnwLljdus6Lewg) | [Zen\-G](https://open.spotify.com/artist/4HSiNCPhdU2snKaVJytlUM) | [AĞRI DAĞI](https://open.spotify.com/album/1CndhuUiKzfhkJXyBgDJn4) | 2:16 | 2026-10-29 | 2026-11-06 |

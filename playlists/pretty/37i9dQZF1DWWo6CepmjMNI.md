@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWo6CepmjMNI.md) - [plain]
 
 > เพลงอินดี้ใหม่และดีที่อยากแนะนำ\. ศิลปิน: SOK
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,250 likes - 50 songs - 3 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,252 likes - 50 songs - 3 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWo6CepmjMNI.md) - [plain]
 | 49 | [ต่างยอมรับ \(Silent Pact\)](https://open.spotify.com/track/7G3SOkMDRIYn1hXi1qqm1d) | [pOd](https://open.spotify.com/artist/3ZEGtVa1KqQuV0KfZJYnyQ) | [ต่างยอมรับ \(Silent Pact\)](https://open.spotify.com/album/6m0uEmAH9DJf0EBnAdAX66) | 6:36 |
 | 50 | [เปลี่ยนฟ้า \(find.fine\)](https://open.spotify.com/track/1Xpp5yTaFEzLtPrITfIMdd) | [vavava](https://open.spotify.com/artist/6506cUJ2eosNoizZbvDRFu) | [เปลี่ยนฟ้า \(find.fine\)](https://open.spotify.com/album/4AkJbg6p4uzfChGRwyklWd) | 7:09 |
 
-Snapshot ID: `AAAAAFCpONhi3JQ7J6aT/Hp+y569OAor`
+Snapshot ID: `AAAAAMwIzyMNfey3AikeVNthtsL8w1Yz`

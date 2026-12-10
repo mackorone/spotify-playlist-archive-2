@@ -2,7 +2,7 @@
 
 ### [Locked In](https://open.spotify.com/playlist/37i9dQZF1DWTl4y3vgJOXW)
 
-> Fourth quarter, two minutes left .\. get locked in\. Cover: Scottie Barnes
+> Fourth quarter, two minutes left .\. get locked in\. Cover: Jayson Tatum
 
 972 songs - 2 day 1 hr 4 min
 

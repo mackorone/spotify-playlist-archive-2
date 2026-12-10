@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jgyAiPl8Af.md) - [plain]
 
 > Unwind to these calm classical guitar pieces.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,439,000 likes - 166 songs - 7 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,438,983 likes - 166 songs - 7 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -175,4 +175,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0jgyAiPl8Af.md) - [plain]
 | 165 | [Helix](https://open.spotify.com/track/1gzalRgd6177ItWli3V6fI) | [Jan Wanninger](https://open.spotify.com/artist/2lVbTuG8gjTFAX8WH5zyDs) | [Helix](https://open.spotify.com/album/36IKErRzj6twXIiIPDh4TN) | 2:12 |
 | 166 | [Bourgogne](https://open.spotify.com/track/7o4WGcO36C0d6ouMsJOylY) | [Maitre](https://open.spotify.com/artist/4lz66um9dJ0YB7ugJHeoZe) | [Bourgogne](https://open.spotify.com/album/1DUWrx08k0dAUfM2ZwIXuT) | 2:01 |
 
-Snapshot ID: `AAAAAH7CSgXwc4VU71IG6CgSQbv8MFU5`
+Snapshot ID: `AAAAAMkrR2+ZLIx7HVifdlAlzqZDVmJQ`

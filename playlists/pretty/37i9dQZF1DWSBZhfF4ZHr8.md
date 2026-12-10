@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 
 > Les meilleures nouveautés de la variété française avec Ambre.
 
-[Spotify](https://open.spotify.com/user/spotify) - 287,034 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 287,006 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 | 49 | [I <3 you](https://open.spotify.com/track/6RSSA85jNZ5tRCgEXg0Y53) | [Tibz](https://open.spotify.com/artist/2fAaFNSG0aQucjQigOtHZF) | [I <3 you](https://open.spotify.com/album/7gWBTQxRBcxDx5joFYlYyW) | 3:20 |
 | 50 | [Rends\-moi mes secondes](https://open.spotify.com/track/7Fib92j6rWWhyIkN8goIxg) | [Nuit Incolore](https://open.spotify.com/artist/2oOAiE62UgqjCEWTHPdn0F) | [Re:Naissance Part\. 1](https://open.spotify.com/album/4WdMh8A2LAf4RATENEXu9a) | 2:31 |
 
-Snapshot ID: `AAAAAHbkAaEcvFtXIPHUFF6LJfaD+gWl`
+Snapshot ID: `AAAAAMAEGqAcuRi3/BC2yKZNsG/eRJ5d`

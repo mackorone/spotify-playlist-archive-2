@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 
 > le canzoni di cui siamo ossessionati 💛 sangio in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 644,636 likes - 83 songs - 4 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 644,626 likes - 83 songs - 4 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 | 53 | [Vorrei essere un po’ più alto](https://open.spotify.com/track/6rjtyTMW02B0eIoaFGdw4l) | [Giuse The Lizia](https://open.spotify.com/artist/5RUZs42sw44u16SpQQvubK) | [MDMA](https://open.spotify.com/album/5CGnFM04nKBlAWbSKDF38B) | 3:13 |
 | 54 | [Maledetto me](https://open.spotify.com/track/0RkFzXmEJzSv4Bu6YwZJx6) | [Fulminacci](https://open.spotify.com/artist/1QeqGmpgU5Yg74GNcjIIq3) | [CALCINACCI](https://open.spotify.com/album/0idasMxjLcTfRitXmkvJ93) | 2:59 |
 | 55 | [Viriditas](https://open.spotify.com/track/0VKyU8AuGvExEz2XuykTbo) | [Francesca Michielin](https://open.spotify.com/artist/4jFlmD92WULLlaRS8Cj6QS) | [Magia Bianca, Magia Nera](https://open.spotify.com/album/1A5BFtt4pcKnJy0qAHvUDE) | 3:06 |
-| 56 | [Marika \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
+| 56 | [Marika ꩜ \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
 | 57 | [Ho già le mie battaglie](https://open.spotify.com/track/6lOthX3tH1e36s7JjBkJRL) | [Primogenito](https://open.spotify.com/artist/5kFvZ6VFcWQehxrg2PI8Ce) | [Ho già le mie battaglie](https://open.spotify.com/album/4a8AYt7cTqwSMVb0x7zoLn) | 2:14 |
 | 58 | [ROMANTICA](https://open.spotify.com/track/3jG1o72wNvvjQn2kDoNsIu) | [Ultimo](https://open.spotify.com/artist/3hN3iJMbbBmqBSAMx5veDa) | [ROMANTICA](https://open.spotify.com/album/10y0yFd5imPOaVmDIQ2lP1) | 3:13 |
 | 59 | [Troia \(vattene\)](https://open.spotify.com/track/2Bi3Ch7rpX1uQjjAI6LkA9) | [Rizzo](https://open.spotify.com/artist/2ALJBMyhbGODOEpstHfEqN) | [Tutte le ragazze hanno bisogno d'amore](https://open.spotify.com/album/1jrI9y8w7oIzf0ItGrTEYN) | 3:02 |
@@ -92,4 +92,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX01NP73ErE8b.md) - [plain]
 | 82 | [DEDICA](https://open.spotify.com/track/5ETMm9vLDEK6rvuSH6OUK0) | [Ernia](https://open.spotify.com/artist/3fhMfkPPzksWuw0hEm4ldm) | [PER SOLDI E PER AMORE](https://open.spotify.com/album/1JEkXSngDEfx9tLPCOjPgd) | 3:30 |
 | 83 | [portami a ballare in primavera](https://open.spotify.com/track/39J4IyWQJWcBPU6tMnlD07) | [faccianuvola](https://open.spotify.com/artist/5KVUHVqS6B5MZKXf5PXDg1) | [il dolce ricordo della nostra disperata gioventù](https://open.spotify.com/album/1nUcm1FiMWkZ2u2xT3FvoD) | 3:50 |
 
-Snapshot ID: `AAAAAMtGoc8bHyp98Z6GIEs4+pBuRp7I`
+Snapshot ID: `AAAAAA36vLEV2vYpyXTTD9zZ3yfHocNz`

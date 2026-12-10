@@ -1,12 +1,12 @@
 {
   "description": "Every song that's Trending NOW from Malayalam! \nCover: ARJN, KDS, FIFTY4, Shreya Ghoshal",
-  "num_followers": 756566,
+  "num_followers": 756799,
   "original_name": "Trending Now Malayalam",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAnp5aXtSi6TEVfwWPoXFIkmkkmc",
+  "snapshot_id": "AAAAAGhdyKTydmDOgHJzeMGwpMS9Zve4",
   "tracks": [
     {
       "added_at": "2026-11-26 07:58:05",
@@ -712,12 +712,12 @@
           "url": "https://open.spotify.com/artist/4CB5jLRM1EUNK2y6l7kixx"
         },
         {
-          "name": "E3Y",
-          "url": "https://open.spotify.com/artist/1kfF1kkbyruQ6Abd540tNL"
-        },
-        {
           "name": "Suhas",
           "url": "https://open.spotify.com/artist/4p2Sm00Hqt9ICdLO7ASkcO"
+        },
+        {
+          "name": "E3Y",
+          "url": "https://open.spotify.com/artist/1kfF1kkbyruQ6Abd540tNL"
         }
       ],
       "duration_ms": 161413,

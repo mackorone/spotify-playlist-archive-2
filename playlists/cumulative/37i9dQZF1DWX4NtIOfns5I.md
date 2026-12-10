@@ -4,7 +4,7 @@
 
 > we can finally listen to “river of dust” on repeat!!! and this phoebe cover…
 
-986 songs - 2 day 11 hr 46 min
+987 songs - 2 day 11 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -503,6 +503,7 @@
 | [Let The Light In \(feat\. Father John Misty\)](https://open.spotify.com/track/4qG7hWhljsqqENL5PaLA2z) | [Lana Del Rey](https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa), [Father John Misty](https://open.spotify.com/artist/2kGBy2WHvF0VdZyqiVCkDT) | [Did you know that there's a tunnel under Ocean Blvd](https://open.spotify.com/album/5HOHne1wzItQlIYmLXLYfZ) | 4:38 | 2024-02-09 | 2024-08-27 |
 | [Let Things Go](https://open.spotify.com/track/2g7TUO62UQ5rHBAKbdz0Dd) | [Caamp](https://open.spotify.com/artist/0wyMPXGfOuQzNR54ujR9Ix) | [Let Things Go](https://open.spotify.com/album/58lNKQfn5OHWQCraTu6BFC) | 3:00 | 2025-02-21 | 2025-08-09 |
 | [Let You Know](https://open.spotify.com/track/102MWefF5h8IGe5OgJiqx8) | [Cicada](https://open.spotify.com/artist/1Vt0r4emAfug3oHrH4GIvD) | [Crystal Teeth World Tour](https://open.spotify.com/album/4CaJxFgJFazfa5ULRz9r6G) | 2:05 | 2026-09-25 |  |
+| [Lightweight Champion](https://open.spotify.com/track/6FAjdy6vFBcTOnUtdHJArz) | [Danny Griffiths](https://open.spotify.com/artist/1D7ogs6m8zs5JAY950koox) | [Lightweight Champion](https://open.spotify.com/album/3rinsdgI7YLezbos7RucRm) | 3:35 | 2026-12-09 |  |
 | [Like a Brother](https://open.spotify.com/track/0WtfEK4wbbrlFnzvsg4XpU) | [hey, nothing](https://open.spotify.com/artist/6YWqJQS9TETSb8LgZONUzI) | [Like a Brother](https://open.spotify.com/album/2CUiaafQS9YOvcEZmyuKBM) | 3:32 | 2023-10-06 | 2024-04-27 |
 | [Like Real People Do \(feat\. NATURE\)](https://open.spotify.com/track/06qMEP66rkjgsCoie3WeQl) | [Hozier](https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS), [NATURE](https://open.spotify.com/artist/1clB4n7uMUiSx5ZZ0FQoM1) | [Like Real People Do \(feat\. NATURE\)](https://open.spotify.com/album/6of1wza1AE9KmiY1RLc8iP) | 3:21 | 2025-05-21 | 2025-09-13 |
 | [Like The Rain](https://open.spotify.com/track/0qBoobvEvFNnbCzvgtHjM8) | [Andrea Bejar](https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8) | [Love Again](https://open.spotify.com/album/55GVOmy6g6oRXIuUklMxnS) | 3:07 | 2025-08-15 | 2026-02-21 |

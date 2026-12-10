@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 
 > Najlepsze polskie piosenki na czasie\. Cover: Oskar Cyms
 
-[Spotify](https://open.spotify.com/user/spotify) - 269,520 likes - 70 songs - 3 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 269,517 likes - 70 songs - 3 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTnbCPOmjbdB.md) - [plain]
 | 69 | [RESTAURACJA Z GWIAZDKĄ](https://open.spotify.com/track/4eKtX9cTqWPqk6j2WB2LaM) | [Julia Rocka](https://open.spotify.com/artist/3KK1cO0sCWl01U14rS7wwN) | [RESTAURACJA Z GWIAZDKĄ](https://open.spotify.com/album/6xiAiX87h7dRYxQLN4Feod) | 2:20 |
 | 70 | [Ona](https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL) | [Jeremi Sikorski](https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw) | [WRACAM](https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca) | 3:42 |
 
-Snapshot ID: `AAAAAN1dgjduriRZZl4OUD4a3i1e/nUY`
+Snapshot ID: `AAAAAM0cI27YZm20/P9a3bM0SO8DXvSb`

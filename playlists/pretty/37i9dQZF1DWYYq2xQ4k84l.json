@@ -1,12 +1,12 @@
 {
   "description": "The biggest songs in Latin America in 2004. Cover: Juanes",
-  "num_followers": 53365,
+  "num_followers": 53385,
   "original_name": "Latin Hits 2004",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOtdAO5jqVW0MTXNwK4/5/eDN9Si",
+  "snapshot_id": "AAAAABHB61IAsStdpeBpHXBGY2hDPipV",
   "tracks": [
     {
       "added_at": "2024-07-13 01:25:09",
@@ -835,18 +835,22 @@
     {
       "added_at": "2024-07-13 01:25:09",
       "album": {
-        "name": "A puro Rock de ma\u00f1ana",
-        "url": "https://open.spotify.com/album/2qz0A7Td6fdsOANJCvtwyP"
+        "name": "Los Bacatranes",
+        "url": "https://open.spotify.com/album/6L3AvTd86IFDOEcPCLUmf7"
       },
       "artists": [
         {
-          "name": "\u00c1rbol",
-          "url": "https://open.spotify.com/artist/6OO01j5rLKCyPg4i3FuzIT"
+          "name": "Trebol Clan",
+          "url": "https://open.spotify.com/artist/3YXpTiyVmYCfANOlnWv6vr"
+        },
+        {
+          "name": "Joan",
+          "url": "https://open.spotify.com/artist/3qwPsUOXt2No13DRpS31L8"
         }
       ],
-      "duration_ms": 237800,
-      "name": "El Fantasma",
-      "url": "https://open.spotify.com/track/4mJpqrtwWRtNdvd836vAsG"
+      "duration_ms": 208106,
+      "name": "Gata Fiera (feat. Joan)",
+      "url": "https://open.spotify.com/track/3UnbRNCJlDzSKz5Yq0dIOs"
     }
   ],
   "unique_name": "Latin Hits 2004",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTYKFynxp6Fs.md) - [plain]
 
 > Every song that's Trending NOW from Malayalam! <br/>Cover: ARJN, KDS, FIFTY4, Shreya Ghoshal
 
-[Spotify](https://open.spotify.com/user/spotify) - 756,566 likes - 50 songs - 3 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 756,799 likes - 50 songs - 3 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTYKFynxp6Fs.md) - [plain]
 | 25 | [Saroja](https://open.spotify.com/track/7GMQi5djhTlWedSR9Oz4uN) | [Farhash](https://open.spotify.com/artist/1ItD3Wb7aZHGyfgNaFU1zq), [Muthu](https://open.spotify.com/artist/5pGgvi8S9gtudjUjPiWq3q), [Cee Vee](https://open.spotify.com/artist/3qwO7jZS4372xoMiDshzLT), [Ashley Milred](https://open.spotify.com/artist/0XtbBAgEHkxh36kqmHFXyA) | [Saroja](https://open.spotify.com/album/28DJ2lOE1N6GRyfe7kqiNa) | 3:09 |
 | 26 | [Vellarathaaram \(From "Sarvam Maya"\)](https://open.spotify.com/track/2LzLaaGYFBzg7esTGqmpDR) | [Justin Prabhakaran](https://open.spotify.com/artist/3ocTwOjekTkFdD695eKuQr), [Vineeth Sreenivasan](https://open.spotify.com/artist/2uocTdMBXjTsS7QmAj7src), [Manu Manjith](https://open.spotify.com/artist/2Ac7n5L5b7LMXonUHZRrWy) | [Vellarathaaram \(From "Sarvam Maya"\)](https://open.spotify.com/album/76xhNcZY5zLItrivJ5Bz3Z) | 4:39 |
 | 27 | [Komala Thaamara \(From "Masthishka Maranam"\)](https://open.spotify.com/track/4qhoyAQcI2UwpE6Z3GOtyP) | [Varkey](https://open.spotify.com/artist/3lGO2vlBKprFARQoF8BjEI), [Pranavam Sasi](https://open.spotify.com/artist/7vi3MHqgN9oJYXCC4gne6R), [Anil Lal](https://open.spotify.com/artist/1gbV35Iow08JRtXyfUeFk9), [Andre](https://open.spotify.com/artist/62MmQzKk1o00qu8ttVLnrn) | [Komala Thaamara \(From "Masthishka Maranam"\)](https://open.spotify.com/album/3Y3ToQEBZjYZyWgklNlGBD) | 2:31 |
-| 28 | [Cringe Paattu](https://open.spotify.com/track/4bcOWgsod1G0ZBwaxty2sk) | [Eechuu](https://open.spotify.com/artist/4CB5jLRM1EUNK2y6l7kixx), [E3Y](https://open.spotify.com/artist/1kfF1kkbyruQ6Abd540tNL), [Suhas](https://open.spotify.com/artist/4p2Sm00Hqt9ICdLO7ASkcO) | [Cringe Paattu](https://open.spotify.com/album/7bAb1KTkiuKFYRgvFeNBxY) | 2:41 |
+| 28 | [Cringe Paattu](https://open.spotify.com/track/4bcOWgsod1G0ZBwaxty2sk) | [Eechuu](https://open.spotify.com/artist/4CB5jLRM1EUNK2y6l7kixx), [Suhas](https://open.spotify.com/artist/4p2Sm00Hqt9ICdLO7ASkcO), [E3Y](https://open.spotify.com/artist/1kfF1kkbyruQ6Abd540tNL) | [Cringe Paattu](https://open.spotify.com/album/7bAb1KTkiuKFYRgvFeNBxY) | 2:41 |
 | 29 | [Vayojana Zombie \- From "Prakambanam"](https://open.spotify.com/track/3G0YPT4Zo3AEMtGxkdVdGn) | [Bibin Ashok](https://open.spotify.com/artist/2r4835RasDrA3mvrZqYv1S), [Hanan Shaah](https://open.spotify.com/artist/5WGX9SJLY7TCqRUJcfcaYi), [Suhail Koya](https://open.spotify.com/artist/1d3zWx1pD19ZF60KcVUPYv) | [Vayojana Zombie \(From "Prakambanam"\)](https://open.spotify.com/album/0NlXWEILHdLcugwBhxynAb) | 3:25 |
 | 30 | [Belyol](https://open.spotify.com/track/1gSxCX6p00kxVqQjCN2PQY) | [Dabzee](https://open.spotify.com/artist/2JJKoRrK7Eec7jlcjFB7sc), [Edappal Bappu](https://open.spotify.com/artist/2YSIJrfYC4n4yh5nuAtVxI), [Rishi Roy](https://open.spotify.com/artist/1CPC6yBRVnK1WxibuqwNNH) | [Belyol](https://open.spotify.com/album/0AHOtjeUSQi96z5RoYTwKC) | 2:57 |
 | 31 | [Thathamma Peru](https://open.spotify.com/track/4lMHMjgCZfCRVQFK23wBi3) | [Vidyasagar](https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5), [K\. J\. Yesudas](https://open.spotify.com/artist/2wPsNCwhEGb0KvChZ5DD52), [Sujatha](https://open.spotify.com/artist/2JEjaa7hWhE1BbL3OcoeFR), [S\. Ramesan Nair](https://open.spotify.com/artist/41WUIUjubkup3MiIWr6WdU) | [Dosth \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/270nQj6SJnNEwBmyElnH03) | 4:39 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTYKFynxp6Fs.md) - [plain]
 | 49 | [NOOR](https://open.spotify.com/track/5F3AGUDGd6aolSQAvr5Rao) | [MBL\_](https://open.spotify.com/artist/2O4n1UEgFiUF7nRYOH114z), [AYARKAY](https://open.spotify.com/artist/2tyf0OD4TeO48e8FVasZ0P) | [NOOR](https://open.spotify.com/album/5qSkWadQGiYygLIS74i3A8) | 3:16 |
 | 50 | [Pularaan Neram](https://open.spotify.com/track/3EPHaxloBVjAiCSW235Zh5) | [Sooraj Santhosh](https://open.spotify.com/artist/66PGnr0hE7ZIcWir6IwitB) | [Android Kunjappan Version 5.25 \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3VDp27puFT9VKU7di95YUf) | 3:26 |
 
-Snapshot ID: `AAAAAAnp5aXtSi6TEVfwWPoXFIkmkkmc`
+Snapshot ID: `AAAAAGhdyKTydmDOgHJzeMGwpMS9Zve4`

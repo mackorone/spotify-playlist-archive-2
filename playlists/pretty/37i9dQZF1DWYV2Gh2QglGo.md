@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 
 > The home of Canadian country music\. Cover: Thelma & James
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,579 likes - 200 songs - 10 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,578 likes - 200 songs - 10 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYV2Gh2QglGo.md) - [plain]
 | 199 | [Wanted Me To Be](https://open.spotify.com/track/1Nww2oddtMYh25oGMVp7HD) | [Josh Ross](https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U) | [Wanted Me To Be](https://open.spotify.com/album/5BjaOkDHHlGDvvCg3bPzyK) | 3:05 |
 | 200 | [Sunglasses](https://open.spotify.com/track/0PJltXf36bt5BrE18BH7mk) | [Kerrington Gillespie](https://open.spotify.com/artist/68xYQGUaaSPp2cKgWs0udv) | [Sunglasses](https://open.spotify.com/album/6OgaztwHZyNolPc9PwBwlS) | 2:46 |
 
-Snapshot ID: `AAAAAFR5fcJjJEchn+JzrJI3dUGOXvhe`
+Snapshot ID: `AAAAANCZITEs8dY4FfwNOHA6RV63udVT`

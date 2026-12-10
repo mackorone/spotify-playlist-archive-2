@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 
 > The latest in hip\-hop, refreshed weekly\. Cover: Lil Baby
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,518 likes - 49 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,528 likes - 49 songs - 2 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 | 48 | [Intrinsic](https://open.spotify.com/track/2AMcLaIcZXP3HVLyZ59nUb) | [Quincy Owns](https://open.spotify.com/artist/1l9uhs5adXAKNIJijf7yTJ) | [Intrinsic](https://open.spotify.com/album/2lcdI0t2PXYnzc3H4PbjAC) | 2:23 |
 | 49 | [FLA Flow \(feat\. 454\) \[from GTAVI: The Album\]](https://open.spotify.com/track/4aTgB7wv2my0zci7gOqa5A) | [Denzel Curry](https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [454](https://open.spotify.com/artist/29fUSOyH1ufr9HZbErHpc4) | [FLA Flow \(feat\. 454\) \[from GTAVI: The Album\]](https://open.spotify.com/album/2RPlP81TutpmLCuJlyjJWO) | 3:01 |
 
-Snapshot ID: `AAAAAN4njz3I9mwM6JswnfGCAidkc2aC`
+Snapshot ID: `AAAAADSmXpZBeYpMxkoCuTgvOxg1LsAy`

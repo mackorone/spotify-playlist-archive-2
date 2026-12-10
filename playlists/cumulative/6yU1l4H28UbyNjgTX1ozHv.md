@@ -4,7 +4,7 @@
 
 > Driving songs acoustic style! Sit back and enjoy the ride!
 
-343 songs - 17 hr 30 min
+344 songs - 17 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -193,6 +193,7 @@
 | [Lovely Day \- Acoustic](https://open.spotify.com/track/0E0S0qGWnQJz3tr8SFwOc2) | [Callum J Wright](https://open.spotify.com/artist/47KiS7rrEXolpFicX0aTGe), [Jae Hall](https://open.spotify.com/artist/1rxN6Kd4PGaLmhhW8ktW3d) | [Lovely Day \(Acoustic\)](https://open.spotify.com/album/21xpcm4980RyqV2Asq7PWv) | 3:01 | 2022-04-22 | 2022-06-27 |
 | [Lovely Day \- Acoustic](https://open.spotify.com/track/4EbymPiRoHnMoTmo23X9qK) | [Franklyn Jay](https://open.spotify.com/artist/6x84plwzEZTisIcJUFiNcr) | [Lovely Day \(Acoustic\)](https://open.spotify.com/album/2tvz3xvxfXIxN8mQg2oDcs) | 2:56 | 2023-08-06 | 2024-02-10 |
 | [Lovely Day \- Acoustic Live Session](https://open.spotify.com/track/01pPSz0tquPLuIze7UHjsd) | [Rosie Holloway](https://open.spotify.com/artist/4eWiocR8XDrooQ0LAMMV3m), [STABAL](https://open.spotify.com/artist/14Fy429gXhC1L1LJ7Etyyf) | [Lovely Day \(Acoustic Live Session\)](https://open.spotify.com/album/3HDbFrRgCE6MHA4jWXZLDi) | 2:47 | 2024-05-17 |  |
+| [Lucky Man \- Acoustic](https://open.spotify.com/track/76HIPFQwTAkawBcslgiySV) | [Kevin Simm](https://open.spotify.com/artist/1CuoMwkIXKILoyW9dIXziU) | [Lucky Man \(Acoustic\)](https://open.spotify.com/album/5CcUKMdPysBRpYRDt2BxBg) | 2:58 | 2026-12-09 |  |
 | [Mad World \- Acoustic](https://open.spotify.com/track/2WZ1wOlucndS0RBIltQnQj) | [Jae Hall](https://open.spotify.com/artist/1rxN6Kd4PGaLmhhW8ktW3d) | [Mad World \(Acoustic\)](https://open.spotify.com/album/6Lp5nb13LglZANk9txeQ1i) | 3:00 | 2020-12-24 | 2025-06-15 |
 | [Made You Look \- Acoustic](https://open.spotify.com/track/4c4S1XXmKxdUP9y4kP9kz6) | [Hannah's Yard](https://open.spotify.com/artist/08qkAEn1wetskAwcPrcOPf) | [Made You Look \(Acoustic\)](https://open.spotify.com/album/2QUadiT3xJWSW17m8tn2Qf) | 2:24 | 2023-06-30 | 2024-02-03 |
 | [Magnetised \- Acoustic](https://open.spotify.com/track/5baXzOMmD0sf26hayRqfqI) | [Tom Odell](https://open.spotify.com/artist/2txHhyCwHjUEpJjWrEyqyX) | [Magnetised \(Acoustic\)](https://open.spotify.com/album/2UQjNLTufvDV6PKx2Kn8v2) | 4:52 | 2019-10-13 |  |
@@ -328,7 +329,7 @@
 | [Wouldn't It Be Nice \- Acoustic](https://open.spotify.com/track/2ppKBymgYtlGBzWjRTkrKQ) | [Bailey Rushlow](https://open.spotify.com/artist/1tTQcokfKcsCxZaHF2pIhw) | [Wouldn't It Be Nice \(Acoustic\)](https://open.spotify.com/album/085kDnx6X3C0TI7uocKr1C) | 2:49 | 2023-04-01 | 2024-10-05 |
 | [Wrecking Ball \- Acoustic](https://open.spotify.com/track/6qjfaap6n00ayRLpKRitPE) | [Two Worlds](https://open.spotify.com/artist/472pLATJRRVRxQSxnnlcrB), [Nick Voelker](https://open.spotify.com/artist/1ioHUd8iMMyBVm20hxrhv3), [Adiel Mitchell](https://open.spotify.com/artist/7r2Kask1ZMP3i9Ak4qlfp8) | [Wrecking Ball \(Acoustic\)](https://open.spotify.com/album/0W0N2EV8TziBOv5eyd3NiN) | 3:33 | 2019-10-13 |  |
 | [Yellow \- Acoustic](https://open.spotify.com/track/4cNXu88dudLEAhsIbikLvU) | [Jonah Baker](https://open.spotify.com/artist/6cpVjPOo5Ozn28hUfYBXqm) | [Yellow \(Acoustic\)](https://open.spotify.com/album/1hcpmhJzMlYjKjyuGOEmMh) | 3:25 | 2020-10-16 | 2023-01-14 |
-| [You & Me Song](https://open.spotify.com/track/06ZdO83tsG5PCZVbXRpaI1) | [Kevin Simm](https://open.spotify.com/artist/1CuoMwkIXKILoyW9dIXziU) | [You & Me Song](https://open.spotify.com/album/6eAp0xOHqFaldWq3jztzMV) | 2:22 | 2025-08-07 |  |
+| [You & Me Song](https://open.spotify.com/track/06ZdO83tsG5PCZVbXRpaI1) | [Kevin Simm](https://open.spotify.com/artist/1CuoMwkIXKILoyW9dIXziU) | [You & Me Song](https://open.spotify.com/album/6eAp0xOHqFaldWq3jztzMV) | 2:22 | 2025-08-07 | 2026-12-10 |
 | [You & Me Song \- Acoustic](https://open.spotify.com/track/1BGqPCs8lTqaRHc6AWBvts) | [Paul Canning](https://open.spotify.com/artist/6KJzTOkw6FCQx81JK09TJN) | [You & Me Song \(Acoustic\)](https://open.spotify.com/album/7dKiRJqvMpIOMkbMafTc8k) | 2:52 | 2023-01-18 | 2023-04-11 |
 | [You Are Not Alone \- Acoustic](https://open.spotify.com/track/4uHUIPYbU9ZFXnPcKYwPRv) | [Mateo Oxley](https://open.spotify.com/artist/1BJ81QRILzVFcTt8fmqN9r) | [You Are Not Alone \(Acoustic\)](https://open.spotify.com/album/0Q1migL2N2PEP3nAR57vTy) | 2:24 | 2024-05-17 | 2025-04-26 |
 | [You Belong With Me \- Acoustic](https://open.spotify.com/track/2kLo4Rvt1RKvo4vjDZ9fHy) | [Dan Berk](https://open.spotify.com/artist/2kfmnXYxa9yh0RkUBPjSwZ) | [You Belong With Me \(Acoustic\)](https://open.spotify.com/album/3EmhJjJNNnUk6j7FfASff0) | 3:54 | 2022-03-25 | 2023-01-28 |

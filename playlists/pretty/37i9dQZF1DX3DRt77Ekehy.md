@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3DRt77Ekehy.md) - [plain]
 
 > A positive Solfeggio Frequency, used by many for meditation, manifestation and healing.
 
-[Spotify](https://open.spotify.com/user/spotify) - 267,647 likes - 165 songs - 7 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 267,900 likes - 165 songs - 7 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -174,4 +174,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3DRt77Ekehy.md) - [plain]
 | 164 | [Passes By \(432 Hz\)](https://open.spotify.com/track/2EXIBZl36ZYRd9hfZgJjA1) | [golden voyager](https://open.spotify.com/artist/6noA1Q3BQPV4KMIB10iTQe) | [Passes By \(432 Hz\)](https://open.spotify.com/album/2cVukEMRelAiKRfGVYGiW8) | 3:02 |
 | 165 | [Gentle Flow 432 Hz](https://open.spotify.com/track/4YmiE3SX3IdjmrRnpvHdac) | [Magnapinna](https://open.spotify.com/artist/6P7OXLySYL37liPzAalPf4) | [Gentle Flow 432 Hz](https://open.spotify.com/album/5k0BL2EJyayOWPje3qY5gz) | 2:18 |
 
-Snapshot ID: `AAAAAI1UO3WxLV4wfQ8KASbZMztAo0pq`
+Snapshot ID: `AAAAAMQpBcSFkzS8d+cnJZMxhfc3yNbm`

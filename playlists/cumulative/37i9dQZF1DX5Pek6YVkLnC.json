@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/0z6AgzCkvA98oPgdK5sFWl"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2026-08-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/7jqv1X4zsHtXqwFt1igO8c"
+    },
+    {
+      "album": {
         "name": "$TRIP CLUB",
         "url": "https://open.spotify.com/album/5Q5wGjOUfPqZ8nz26WOKdf"
       },
@@ -16722,24 +16740,6 @@
       "duration_ms": 147692,
       "name": "Rial",
       "url": "https://open.spotify.com/track/2wbYhkwk2cpVRNoH4cxREv"
-    },
-    {
-      "album": {
-        "name": "Rica",
-        "url": "https://open.spotify.com/album/0z6AgzCkvA98oPgdK5sFWl"
-      },
-      "artists": [
-        {
-          "name": "Anubiis",
-          "url": "https://open.spotify.com/artist/5X8Uu9qHN3KXLH2Fws87LB"
-        }
-      ],
-      "date_added": "2026-08-14",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 143762,
-      "name": "Rica",
-      "url": "https://open.spotify.com/track/7jqv1X4zsHtXqwFt1igO8c"
     },
     {
       "album": {

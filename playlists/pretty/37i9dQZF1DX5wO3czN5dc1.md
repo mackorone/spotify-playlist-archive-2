@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 
 > The heartbeat of Afro House from Africa and around the globe\. Cover: JAZZWRLD & Thukuthela
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,565 likes - 86 songs - 6 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,612 likes - 86 songs - 6 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 | 85 | [INtombi Entsha \(feat\. Essa Kay, Mnqobi Yazo & Mpumi\)](https://open.spotify.com/track/7CI6r9oceCzafniw8Yq739) | [TNS](https://open.spotify.com/artist/5uAbOIIAk6nHfy7gikjmYy), [Essa Kay](https://open.spotify.com/artist/3trQ6ETzQzpc6EWLwIVLHh), [Mnqobi Yazo](https://open.spotify.com/artist/59IoFDxTdsmr1m1z8euRFu), [Mpumi](https://open.spotify.com/artist/7IoFnVmSBtCK528aCfFQdJ) | [INtombi Entsha \(feat\. Essa Kay, Mnqobi Yazo & Mpumi\)](https://open.spotify.com/album/6ig0oDi8TK85VmuNuQYXKJ) | 5:28 |
 | 86 | [when the party's over](https://open.spotify.com/track/18FFF8WK84eJXvg1xlXJjV) | [bees & honey](https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi), [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [when the party's over](https://open.spotify.com/album/75mltEWsKzhP0XZQdDiqN5) | 3:04 |
 
-Snapshot ID: `AAAAAN9IpKjmYA2d7RO9R/jsN6SZTrfN`
+Snapshot ID: `AAAAAFOSftnQ6OWfQHjuIZ41KspEITpM`

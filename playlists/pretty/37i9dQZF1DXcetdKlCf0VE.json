@@ -1,12 +1,12 @@
 {
   "description": "Jean Sibelius: Finnish hero, notorious lobster enthusiast, and composer of truly monumental music. Discover his famous works in this essential playlist.",
-  "num_followers": 33622,
+  "num_followers": 33627,
   "original_name": "This Is Sibelius",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKUQlf8g51Tjfh7/LJwzm29cJwDd",
+  "snapshot_id": "AAAAAIZylNzY6h51sHcKX2EBaiGTwO5Q",
   "tracks": [
     {
       "added_at": "2025-12-15 12:16:59",
@@ -371,30 +371,6 @@
     {
       "added_at": "2025-12-15 12:16:59",
       "album": {
-        "name": "Sibelius: Songs",
-        "url": "https://open.spotify.com/album/1t9yxMlQZM7nOYClXz7Aqs"
-      },
-      "artists": [
-        {
-          "name": "Jean Sibelius",
-          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
-        },
-        {
-          "name": "Tom Krause",
-          "url": "https://open.spotify.com/artist/0uRyoGMnJfoX8u1vDScXkk"
-        },
-        {
-          "name": "Irwin Gage",
-          "url": "https://open.spotify.com/artist/4uR3qmb8hWYkPh3BQNwAtt"
-        }
-      ],
-      "duration_ms": 108133,
-      "name": "Segelfahrt (Under Sail)",
-      "url": "https://open.spotify.com/track/71AD2BFesI6fQcHzhuaaWs"
-    },
-    {
-      "added_at": "2025-12-15 12:16:59",
-      "album": {
         "name": "Sibelius Symphonies No 4 & 6",
         "url": "https://open.spotify.com/album/1PTjXCHlzdVev7qZrsW1xK"
       },
@@ -415,6 +391,30 @@
       "duration_ms": 766933,
       "name": "Symphony No.4 in A Minor, Op. 63: III. Il tempo largo",
       "url": "https://open.spotify.com/track/0MlZNthCGTUf2tn5NzdJY4"
+    },
+    {
+      "added_at": "2025-12-15 12:16:59",
+      "album": {
+        "name": "Sibelius: Songs",
+        "url": "https://open.spotify.com/album/1t9yxMlQZM7nOYClXz7Aqs"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Tom Krause",
+          "url": "https://open.spotify.com/artist/0uRyoGMnJfoX8u1vDScXkk"
+        },
+        {
+          "name": "Irwin Gage",
+          "url": "https://open.spotify.com/artist/4uR3qmb8hWYkPh3BQNwAtt"
+        }
+      ],
+      "duration_ms": 108133,
+      "name": "Segelfahrt (Under Sail)",
+      "url": "https://open.spotify.com/track/71AD2BFesI6fQcHzhuaaWs"
     },
     {
       "added_at": "2025-12-15 12:16:59",
@@ -551,50 +551,6 @@
     {
       "added_at": "2025-12-15 12:16:59",
       "album": {
-        "name": "Sibelius: Symphony No. 4; Finlandia; Luonnotar",
-        "url": "https://open.spotify.com/album/0zeqpsvDkcWy7VgvBeHCAH"
-      },
-      "artists": [
-        {
-          "name": "Jean Sibelius",
-          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
-        },
-        {
-          "name": "Philharmonia Orchestra",
-          "url": "https://open.spotify.com/artist/09KZU0NsS7jRa5p0SflmGY"
-        },
-        {
-          "name": "Vladimir Ashkenazy",
-          "url": "https://open.spotify.com/artist/20iZXzMb8LoWXOeca32i82"
-        }
-      ],
-      "duration_ms": 581066,
-      "name": "Symphony No. 4 in A Minor, Op. 63: I. Tempo molto moderato, quasi adagio",
-      "url": "https://open.spotify.com/track/0XhydK0yl8bGwCFiBJtqlU"
-    },
-    {
-      "added_at": "2025-12-15 12:16:59",
-      "album": {
-        "name": "Sibelius Piano Works",
-        "url": "https://open.spotify.com/album/7azglOe1PUdjuomHyXH2DO"
-      },
-      "artists": [
-        {
-          "name": "Jean Sibelius",
-          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
-        },
-        {
-          "name": "Janne Mertanen",
-          "url": "https://open.spotify.com/artist/2qYhukUeIDcRRtE7CsqA8V"
-        }
-      ],
-      "duration_ms": 209880,
-      "name": "Ten Pieces, Op. 24: Idyll, Op. 24: No. 6",
-      "url": "https://open.spotify.com/track/2qvjgKcSEDndhfQyWRadRU"
-    },
-    {
-      "added_at": "2025-12-15 12:16:59",
-      "album": {
         "name": "Suite for Violin and String Orchestra, Js 185 (Live)",
         "url": "https://open.spotify.com/album/77smjWFvvpixNL5HSWzieK"
       },
@@ -636,9 +592,33 @@
           "url": "https://open.spotify.com/artist/2qYhukUeIDcRRtE7CsqA8V"
         }
       ],
-      "duration_ms": 297453,
-      "name": "Ten Pieces, Op. 24: Barcarola, Op. 24: No. 10",
-      "url": "https://open.spotify.com/track/3DTRA5OK78rKaNPiu6vqdZ"
+      "duration_ms": 209880,
+      "name": "Ten Pieces, Op. 24: Idyll, Op. 24: No. 6",
+      "url": "https://open.spotify.com/track/2qvjgKcSEDndhfQyWRadRU"
+    },
+    {
+      "added_at": "2025-12-15 12:16:59",
+      "album": {
+        "name": "Sibelius: Symphony No. 4; Finlandia; Luonnotar",
+        "url": "https://open.spotify.com/album/0zeqpsvDkcWy7VgvBeHCAH"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Philharmonia Orchestra",
+          "url": "https://open.spotify.com/artist/09KZU0NsS7jRa5p0SflmGY"
+        },
+        {
+          "name": "Vladimir Ashkenazy",
+          "url": "https://open.spotify.com/artist/20iZXzMb8LoWXOeca32i82"
+        }
+      ],
+      "duration_ms": 581066,
+      "name": "Symphony No. 4 in A Minor, Op. 63: I. Tempo molto moderato, quasi adagio",
+      "url": "https://open.spotify.com/track/0XhydK0yl8bGwCFiBJtqlU"
     },
     {
       "added_at": "2025-12-15 12:16:59",
@@ -684,9 +664,49 @@
           "url": "https://open.spotify.com/artist/2qYhukUeIDcRRtE7CsqA8V"
         }
       ],
+      "duration_ms": 297453,
+      "name": "Ten Pieces, Op. 24: Barcarola, Op. 24: No. 10",
+      "url": "https://open.spotify.com/track/3DTRA5OK78rKaNPiu6vqdZ"
+    },
+    {
+      "added_at": "2025-12-15 12:16:59",
+      "album": {
+        "name": "Sibelius Piano Works",
+        "url": "https://open.spotify.com/album/7azglOe1PUdjuomHyXH2DO"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Janne Mertanen",
+          "url": "https://open.spotify.com/artist/2qYhukUeIDcRRtE7CsqA8V"
+        }
+      ],
       "duration_ms": 209893,
       "name": "Ten Pieces, Op. 24: Nocturno Op. 24: No. 8",
       "url": "https://open.spotify.com/track/1eGxfn4HNrxee4x1uY0yfv"
+    },
+    {
+      "added_at": "2025-12-15 12:16:59",
+      "album": {
+        "name": "Colin Davis conducts Sibelius",
+        "url": "https://open.spotify.com/album/7oQGD0ewpZNngUmqP4IhH1"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Sir Colin Davis",
+          "url": "https://open.spotify.com/artist/0TrG2LSot4KhaXqdf5K2zE"
+        }
+      ],
+      "duration_ms": 134093,
+      "name": "Rakastava, Op. 14: The Path of his Beloved",
+      "url": "https://open.spotify.com/track/4XjmOjgHta5EJ8gltegaav"
     },
     {
       "added_at": "2025-12-15 12:16:59",
@@ -728,49 +748,9 @@
           "url": "https://open.spotify.com/artist/0TrG2LSot4KhaXqdf5K2zE"
         }
       ],
-      "duration_ms": 134093,
-      "name": "Rakastava, Op. 14: The Path of his Beloved",
-      "url": "https://open.spotify.com/track/4XjmOjgHta5EJ8gltegaav"
-    },
-    {
-      "added_at": "2025-12-15 12:16:59",
-      "album": {
-        "name": "Colin Davis conducts Sibelius",
-        "url": "https://open.spotify.com/album/7oQGD0ewpZNngUmqP4IhH1"
-      },
-      "artists": [
-        {
-          "name": "Jean Sibelius",
-          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
-        },
-        {
-          "name": "Sir Colin Davis",
-          "url": "https://open.spotify.com/artist/0TrG2LSot4KhaXqdf5K2zE"
-        }
-      ],
       "duration_ms": 477613,
       "name": "Rakastava, Op. 14: Good Evening... Farewell!",
       "url": "https://open.spotify.com/track/6xMJI052R1mlEFtT6ej2Va"
-    },
-    {
-      "added_at": "2025-12-15 12:16:59",
-      "album": {
-        "name": "Intimate Voices: Grieg, Nielsen, Sibelius",
-        "url": "https://open.spotify.com/album/7c0bdLGF2HeDHobb6xahAU"
-      },
-      "artists": [
-        {
-          "name": "Jean Sibelius",
-          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
-        },
-        {
-          "name": "Emerson String Quartet",
-          "url": "https://open.spotify.com/artist/4IBl8k6ZsBagsI5zRjyXH7"
-        }
-      ],
-      "duration_ms": 149093,
-      "name": "String Quartet in D Minor, Op. 56 \"Voces intimae\": II. Vivace",
-      "url": "https://open.spotify.com/track/7CBAYws0XMc8xNr7ylploe"
     },
     {
       "added_at": "2025-12-15 12:16:59",
@@ -791,6 +771,26 @@
       "duration_ms": 464666,
       "name": "Rakastava",
       "url": "https://open.spotify.com/track/27GIzgkAX3NFkjiZpDOQKE"
+    },
+    {
+      "added_at": "2025-12-15 12:16:59",
+      "album": {
+        "name": "Intimate Voices: Grieg, Nielsen, Sibelius",
+        "url": "https://open.spotify.com/album/7c0bdLGF2HeDHobb6xahAU"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Emerson String Quartet",
+          "url": "https://open.spotify.com/artist/4IBl8k6ZsBagsI5zRjyXH7"
+        }
+      ],
+      "duration_ms": 149093,
+      "name": "String Quartet in D Minor, Op. 56 \"Voces intimae\": II. Vivace",
+      "url": "https://open.spotify.com/track/7CBAYws0XMc8xNr7ylploe"
     },
     {
       "added_at": "2025-12-15 12:16:59",

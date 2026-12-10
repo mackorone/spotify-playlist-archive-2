@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 
 > La scène française branchée sur courant alternatif\. Photo: miki.
 
-[Spotify](https://open.spotify.com/user/spotify) - 119,891 likes - 49 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 119,896 likes - 49 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4TqmALHVh5A.md) - [plain]
 | 48 | [Quand est\-ce qu'on oublie qu'on aime](https://open.spotify.com/track/2mOGkkEHVnivEvMVjhKQSq) | [Zed Yun Pavarotti](https://open.spotify.com/artist/2TM7WyJwjfD5wKyX9OtIWJ), [Marguerite Thiam](https://open.spotify.com/artist/0q8xRKBXrsCAzK5Ynq4U8B) | [Quand est\-ce qu'on oublie qu'on aime](https://open.spotify.com/album/5abHchSNqSZF0M4mhPlKDR) | 3:32 |
 | 49 | [les avis](https://open.spotify.com/track/5onrNrMHrx84uZOFQzjzun) | [Spider ZED](https://open.spotify.com/artist/4kAzmAcboZ0F6bCCb4jj8I) | [les avis](https://open.spotify.com/album/5cYDpMZoijhv5qiknimyvi) | 1:58 |
 
-Snapshot ID: `AAAAAFo2tvtLM/UzQiFXUZ2Cul6GXevw`
+Snapshot ID: `AAAAAHS2vqfZkyAJyMIM6yKnngjAMAwL`

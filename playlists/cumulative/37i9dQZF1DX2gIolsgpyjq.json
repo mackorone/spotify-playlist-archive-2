@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-02-10",
-  "description": "The best new music by independent artists in the Nordics. Cover: Astrid Matthesen",
+  "description": "The best new music by independent artists in the Nordics. Cover: CURBZ",
   "name": "Fresh Finds Nordics",
   "tracks": [
     {
@@ -462,7 +462,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 122823,
       "name": "A Girl Who Needs A Brain",
       "url": "https://open.spotify.com/track/4SNeJ2ZfT0KWbwbWXK3VjT"
@@ -596,7 +596,7 @@
       ],
       "date_added": "2026-09-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 158332,
       "name": "A Time A Place",
       "url": "https://open.spotify.com/track/1azZ3646tSl9yfkksD4GgI"
@@ -1580,6 +1580,24 @@
       "duration_ms": 274292,
       "name": "Another Life",
       "url": "https://open.spotify.com/track/2cWbWkRjDuDX3VhZCN50Do"
+    },
+    {
+      "album": {
+        "name": "Signs",
+        "url": "https://open.spotify.com/album/6hX1vRNXPouIKxa2ZuA4cg"
+      },
+      "artists": [
+        {
+          "name": "Gone Future",
+          "url": "https://open.spotify.com/artist/4qlD6ohmoQ4jbj8Bu27Ci5"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229628,
+      "name": "Another Way",
+      "url": "https://open.spotify.com/track/7rg2YE4upUVlAeEo49RLuE"
     },
     {
       "album": {
@@ -2758,7 +2776,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 213786,
       "name": "Berlin Wall",
       "url": "https://open.spotify.com/track/0feVCA3YybJUJ18LbsGgNJ"
@@ -3858,7 +3876,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 205653,
       "name": "Bury The Dust",
       "url": "https://open.spotify.com/track/2kbm5u3IUnhIxVWBqHT54r"
@@ -4234,6 +4252,24 @@
       "duration_ms": 114501,
       "name": "calvins",
       "url": "https://open.spotify.com/track/43QatUAxd1zeptHRhq5pTV"
+    },
+    {
+      "album": {
+        "name": "Can I Learn",
+        "url": "https://open.spotify.com/album/4NXkfAiI0jh1Nx3FEuxar5"
+      },
+      "artists": [
+        {
+          "name": "nikocorlin",
+          "url": "https://open.spotify.com/artist/4eIb8b7I3OGJGnEacJgtXm"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155117,
+      "name": "Can I Learn",
+      "url": "https://open.spotify.com/track/2FN3wL34cNobx3DZjiyDUm"
     },
     {
       "album": {
@@ -8572,7 +8608,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 164441,
       "name": "Eyes On Me",
       "url": "https://open.spotify.com/track/2V3vjSqRbYfhPkUrczYnxo"
@@ -13278,7 +13314,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 155443,
       "name": "I love being sad",
       "url": "https://open.spotify.com/track/2GZRpTxf2Rh8eZVwttrTHe"
@@ -14609,6 +14645,24 @@
     },
     {
       "album": {
+        "name": "Paley Various Artists",
+        "url": "https://open.spotify.com/album/7cEbFa45SBa7bqluVAN0st"
+      },
+      "artists": [
+        {
+          "name": "DJ Rawel",
+          "url": "https://open.spotify.com/artist/00AbykXgDLIcBQLFH1ZPUL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 306428,
+      "name": "Infinity",
+      "url": "https://open.spotify.com/track/3Qe4D5I303VBQxonf61Cky"
+    },
+    {
+      "album": {
         "name": "i love you, say it back (full)",
         "url": "https://open.spotify.com/album/1Ecw4iWdx1V8zzNqorIw9i"
       },
@@ -14870,6 +14924,28 @@
       "duration_ms": 203271,
       "name": "It Takes a Wack Mind to See Clear",
       "url": "https://open.spotify.com/track/2ERwIjkPrgelS0BDoF9C4a"
+    },
+    {
+      "album": {
+        "name": "belongs",
+        "url": "https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx"
+      },
+      "artists": [
+        {
+          "name": "soccer Committee",
+          "url": "https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX"
+        },
+        {
+          "name": "Fergus Jones",
+          "url": "https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254005,
+      "name": "It's An Easy Way To Find",
+      "url": "https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx"
     },
     {
       "album": {
@@ -16704,7 +16780,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 183591,
       "name": "Lime Green Jello",
       "url": "https://open.spotify.com/track/16adKkSJLx6sqUhuzjWGg9"
@@ -21572,7 +21648,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 172373,
       "name": "Our Luv",
       "url": "https://open.spotify.com/track/0IczaTwsNqf9UUaPNaf3mn"
@@ -22374,7 +22450,7 @@
       ],
       "date_added": "2026-08-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 181308,
       "name": "Pipe Dream",
       "url": "https://open.spotify.com/track/5C3OWPfMnUxeJUdnuz9u1a"

@@ -1,12 +1,12 @@
 {
   "description": "K'ID = Korean ID. Welcome to the K-Rock anthem! (Cover: Lacuna) (\ud56b\ud55c \uad6d\ub0b4 \ub85d \uc74c\uc545\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!)",
-  "num_followers": 250794,
+  "num_followers": 250769,
   "original_name": "Cool K'IDs Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALsrPC3pTAI7Y7uxSDeNTMjx1o9G",
+  "snapshot_id": "AAAAAEMpSt/77Kb6Cl4vXPWhTjJslQrX",
   "tracks": [
     {
       "added_at": "2026-12-08 10:03:09",
@@ -783,18 +783,18 @@
     {
       "added_at": "2026-12-08 10:03:09",
       "album": {
-        "name": "AGAIN!",
-        "url": "https://open.spotify.com/album/6VdoTGVMCuK4pVd2cnHW5p"
+        "name": "The High Tide Club",
+        "url": "https://open.spotify.com/album/5q0iAwNwPXjXfatRJ2sdYs"
       },
       "artists": [
         {
-          "name": "LUCY",
-          "url": "https://open.spotify.com/artist/4eh2JeBpQaScfHKKXZh5vO"
+          "name": "The Poles",
+          "url": "https://open.spotify.com/artist/7isCii8IZOBPInAYFn2n5Q"
         }
       ],
-      "duration_ms": 223000,
-      "name": "AGAIN!",
-      "url": "https://open.spotify.com/track/0bglrEVMAhh6SP8433mpnk"
+      "duration_ms": 224000,
+      "name": "space",
+      "url": "https://open.spotify.com/track/0DHyNlgEaolgfVxPhyFDTq"
     },
     {
       "added_at": "2026-12-08 10:03:09",
@@ -815,18 +815,18 @@
     {
       "added_at": "2026-12-08 10:03:09",
       "album": {
-        "name": "The High Tide Club",
-        "url": "https://open.spotify.com/album/5q0iAwNwPXjXfatRJ2sdYs"
+        "name": "AGAIN!",
+        "url": "https://open.spotify.com/album/6VdoTGVMCuK4pVd2cnHW5p"
       },
       "artists": [
         {
-          "name": "The Poles",
-          "url": "https://open.spotify.com/artist/7isCii8IZOBPInAYFn2n5Q"
+          "name": "LUCY",
+          "url": "https://open.spotify.com/artist/4eh2JeBpQaScfHKKXZh5vO"
         }
       ],
-      "duration_ms": 224000,
-      "name": "space",
-      "url": "https://open.spotify.com/track/0DHyNlgEaolgfVxPhyFDTq"
+      "duration_ms": 223000,
+      "name": "AGAIN!",
+      "url": "https://open.spotify.com/track/0bglrEVMAhh6SP8433mpnk"
     }
   ],
   "unique_name": "Cool K'IDs Rock",

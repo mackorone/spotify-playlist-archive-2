@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3Ajgac.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,968 likes - 50 songs - 1 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,013 likes - 50 songs - 1 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3Ajgac.md) - [plain]
 | 49 | [Feelings](https://open.spotify.com/track/2rEXY5RRWr9z0DxtnQx1Cp) | [Elmo](https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R), [Sesame Street’s Rudy](https://open.spotify.com/artist/0UjD1ag9GatzDn2IbgUoyd), [AM Spider](https://open.spotify.com/artist/74gXg7nqytlJwRZX2sbX36), [Little Jack Horner](https://open.spotify.com/artist/6g9fOZBpdtHZ1Uw3oDODRc) | [So Many Ways to Be Me](https://open.spotify.com/album/2fqxLORpEJViGrvDYsmIo8) | 1:30 |
 | 50 | [I Can Be Anything!](https://open.spotify.com/track/3rejSYJVGVt9qIvKZK2yYD) | [Sesame Street’s Charlie](https://open.spotify.com/artist/4bfEr94LI5n6CTxlWRA6fX), [Elmo](https://open.spotify.com/artist/64TYMfqkpGQsUEuF5xqS2R), [Sesame Street’s Baby Bear](https://open.spotify.com/artist/1HbFPjk3GtN8ICLqfFJLdO), [Sesame Street’s James](https://open.spotify.com/artist/246hiR7kg9lcUlGJx9vLFR), [Sesame Street's Nina](https://open.spotify.com/artist/7fogFx1w3SiLDqHnODpLCL), [Sesame Street’s Mia](https://open.spotify.com/artist/1GW7UVtaClGkvZF1uUgGUF), [Sesame Street](https://open.spotify.com/artist/50bY8HGxT0SuDgJX3AilTT) | [Let's Grow Together](https://open.spotify.com/album/1l734c5LwoQbTVRUjIEh3J) | 1:35 |
 
-Snapshot ID: `axX3AAAAAACSGEGENtThI2GMiNZmGbv9`
+Snapshot ID: `axX3AAAAAACLMapP3y0KoQBk6vF+x7EM`

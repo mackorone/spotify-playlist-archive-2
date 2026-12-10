@@ -4,7 +4,7 @@
 
 > Enjoy the holidays with this fresh mix of new and classic Christmas songs!
 
-445 songs - 1 day 1 hr 41 min
+446 songs - 1 day 1 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@
 | [By Christmas Day](https://open.spotify.com/track/6TAHH756Svb7OuUD50erUo) | [Israel & New Breed](https://open.spotify.com/artist/77HU1Zb1VDIFvWKteJii0E) | [A Timeless Christmas](https://open.spotify.com/album/3F5Wb3mMFiioGLmZxyYxQ8) | 3:49 | 2024-07-29 | 2026-11-26 |
 | [Carol of the Bells](https://open.spotify.com/track/2SK6i0VNGDwlDkUIoNUNx1) | [Mary Mary](https://open.spotify.com/artist/12Kgt2eahvxNWhD5PnSUde) | [A Mary Mary Christmas](https://open.spotify.com/album/3OAd6N0ci79PHcxjBvgQ73) | 3:22 | 2024-07-29 | 2026-10-30 |
 | [Carol of the Bells / Sing We Now of Christmas](https://open.spotify.com/track/7hHVcFvJn0DQXxzl1RTPdB) | [BarlowGirl](https://open.spotify.com/artist/3VMSmJURVM7s6LkrIaPZvi) | [Home for Christmas](https://open.spotify.com/album/60AfMfaRKCmu1EqLIib6Td) | 4:00 | 2021-12-24 |  |
-| [Celebrate](https://open.spotify.com/track/65f9wNMjXKBxPMHGsphncH) | [Nu Tone](https://open.spotify.com/artist/4FWnJfV0P82pAx3nD0ZarA), [Kidd Lee](https://open.spotify.com/artist/0M120oS8JMyuyba6YoweKS), [Tds Cam](https://open.spotify.com/artist/5q4hnN0uz6odNPqIs40XbT) | [Celebrate](https://open.spotify.com/album/0cP3oGKO9Y6dbOommCxJFD) | 2:19 | 2024-12-13 |  |
+| [Celebrate](https://open.spotify.com/track/65f9wNMjXKBxPMHGsphncH) | [Nu Tone](https://open.spotify.com/artist/4FWnJfV0P82pAx3nD0ZarA), [Kidd Lee](https://open.spotify.com/artist/0M120oS8JMyuyba6YoweKS), [Tds Cam](https://open.spotify.com/artist/5q4hnN0uz6odNPqIs40XbT) | [Celebrate](https://open.spotify.com/album/0cP3oGKO9Y6dbOommCxJFD) | 2:19 | 2024-12-13 | 2026-12-10 |
 | [Christ Is Born \(Happy Birthday\)](https://open.spotify.com/track/7CAzuEpPobaDVObnp4Zibt) | [Evan Craft](https://open.spotify.com/artist/4vEpUOtKWtpotWkuv0Vlx4) | [Christ Is Born \(Happy Birthday\)](https://open.spotify.com/album/4H7SNEqHLSeaEzUR5XmkuT) | 2:23 | 2025-11-16 |  |
 | [Christmas '24](https://open.spotify.com/track/7HCjziuytGlAhUGgg49dSH) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP), [Cxldaf](https://open.spotify.com/artist/2SAKglF2F0Wb3G2xd9ddfS), [chandler in space](https://open.spotify.com/artist/5jpKsn00STUBE2g1IBjVG6) | [Christmas '24](https://open.spotify.com/album/7foeVzrtz85zL7RgeuuMRg) | 2:24 | 2024-12-13 | 2025-10-29 |
 | [Christmas \(What the World Needs\)](https://open.spotify.com/track/7LVlVysevTfk1xvuyZjt4N) | [Cochren & Co.](https://open.spotify.com/artist/50hkKRxo0g8Ck4JqlwoJr4) | [Christmas \(What the World Needs\)](https://open.spotify.com/album/52B8nEKBwBTIdj6DhyoJ8h) | 3:36 | 2022-12-11 |  |
@@ -227,6 +227,7 @@
 | [Joy To The World \- Spotify Singles Holiday](https://open.spotify.com/track/7eY3FLrGc3cdEj3xbMOfHl) | [Kirk Franklin](https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu) | [Joy To The World \- Spotify Singles Holiday](https://open.spotify.com/album/7gHKfU5w1qlLNoOp9DNnyv) | 3:57 | 2023-11-17 |  |
 | [Joy to the World \- Vibe Mix](https://open.spotify.com/track/0TXLYeya6P90fpASH9veIQ) | [BrvndonP](https://open.spotify.com/artist/0hO40pJ3oZNnq7joT2xQGy), [Eris Ford](https://open.spotify.com/artist/1zZDuiPTuQzsbXPj4N58G4) | [Trap Worship: Christmas Edition](https://open.spotify.com/album/1VYATtHauIKvv8Uk8o6UFt) | 4:00 | 2025-12-12 |  |
 | [JOY!](https://open.spotify.com/track/6Lj7IFSKXS2v36B4kWliJM) | [ELEVATION RHYTHM](https://open.spotify.com/artist/0qZ8aSF0iMCQI99AAXikF8) | [JOY!](https://open.spotify.com/album/65o6I2FdBaDI0OAOrt4au1) | 2:39 | 2023-11-03 |  |
+| [Joyful Joyful](https://open.spotify.com/track/7w8Yz6Wq7JFZhBiiSKTIrb) | [ash wiseman](https://open.spotify.com/artist/1ajtUdfdUZ7ZDTKRpWEOVm), [Jordynne Bently](https://open.spotify.com/artist/4F21dpaSwSKbFFa1MiDjyO) | [Joyful Joyful](https://open.spotify.com/album/58GiXgshHNpd87M0YI0mND) | 3:30 | 2026-12-07 |  |
 | [Joyful, Joyful \(We Singin' Out\)](https://open.spotify.com/track/3I0cXSSs8UPA8S4ZKZUEDL) | [Blanca](https://open.spotify.com/artist/0GMSpOzEVXA4kboHiyvddO) | [Joyful, Joyful \(We Singin' Out\)](https://open.spotify.com/album/3UgYH3P0VyggmkT50CjLjV) | 3:10 | 2026-10-30 |  |
 | [Just A Breath Away \(Noel\) \- Radio Version](https://open.spotify.com/track/1UGK7thDiNRQA7P4rQVOrd) | [Jonas Myrin](https://open.spotify.com/artist/2NFO8MvrS1FOyjQZKwgra5) | [Just A Breath Away \(Noel\) \[Radio Version\]](https://open.spotify.com/album/2BIt2v8Y5YJ3o1gzZy8i7B) | 3:10 | 2021-12-24 | 2024-05-22 |
 | [Keep The Fire On](https://open.spotify.com/track/5UOCErQ8T4ZD7fKnmBtgXJ) | [AO1 Collective](https://open.spotify.com/artist/7B1PFNIplX3KFKPizcl8e5), [Saint James](https://open.spotify.com/artist/0i3IFzWtRtl3IDWx6GhECi), [Marie Love](https://open.spotify.com/artist/5K9zbxy7ezNSd4Jj5DUR2h) | [Keep The Fire On](https://open.spotify.com/album/1chKbzdQ4Jdn9ZUKVnwdek) | 2:40 | 2022-12-11 | 2024-07-30 |

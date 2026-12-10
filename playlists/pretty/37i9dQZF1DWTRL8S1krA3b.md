@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTRL8S1krA3b.md) - [plain]
 
 > This year's new country holiday songs! Cover: Ashley Cooke
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,028 likes - 64 songs - 3 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,060 likes - 64 songs - 3 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,4 +73,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTRL8S1krA3b.md) - [plain]
 | 63 | [Christmas in Dixie](https://open.spotify.com/track/5jHnZ8W8oEmhBu6ZHbyJqs) | [Scotty Inman](https://open.spotify.com/artist/3pWCPKVckgJonKRHNkGY2o), [Chosen Road](https://open.spotify.com/artist/2DFoaBr8ZkxOjcQ8Qvwqwh) | [Christmas in Dixie](https://open.spotify.com/album/17y61aySQrunp1m5a95hNo) | 3:30 |
 | 64 | [Candy Cane Cowboy](https://open.spotify.com/track/4YsPbko6vO4c82HgXYqz7r) | [Savannah Jade](https://open.spotify.com/artist/26QKf6FL7JcSuAkoos1WW5) | [Candy Cane Cowboy](https://open.spotify.com/album/3D1PGwJlZ3MlwVLZ5yboGK) | 3:12 |
 
-Snapshot ID: `AAAAACWllNsWN6SiTGQbw527RNRdAXc1`
+Snapshot ID: `AAAAADRpdv2tVgyLd6PwLeYmKQ+J5t2g`

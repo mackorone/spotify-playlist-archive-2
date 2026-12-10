@@ -1,12 +1,12 @@
 {
   "description": "Get down and jam out to these throwback '80s R&B and soul tunes!",
-  "num_followers": 876514,
+  "num_followers": 876541,
   "original_name": "\u201980s Jam Session",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA70WQNgCdjnCEKkDvNanrOMk7l/",
+  "snapshot_id": "AAAAAJX+r+IFWNWT0hWjkVJFCHT1rJEV",
   "tracks": [
     {
       "added_at": "2021-04-01 19:37:56",
@@ -649,20 +649,24 @@
       "url": "https://open.spotify.com/track/24gxdUxufJ5eSamdYcPAKH"
     },
     {
-      "added_at": "2021-04-01 19:37:56",
+      "added_at": "2021-07-01 19:39:13",
       "album": {
-        "name": "R&B: From Doo-Wop To Hip-Hop",
-        "url": "https://open.spotify.com/album/4he7R24eqd1EbF9kegiAK8"
+        "name": "TP (Expanded Edition)",
+        "url": "https://open.spotify.com/album/0zxNyboTeS8TpOOOBjwVoO"
       },
       "artists": [
         {
-          "name": "Mtume",
-          "url": "https://open.spotify.com/artist/5bHSSREflcAADAyCMlmxmh"
+          "name": "Teddy Pendergrass",
+          "url": "https://open.spotify.com/artist/68kACMx6A3D2BYiO056MeQ"
+        },
+        {
+          "name": "Stephanie Mills",
+          "url": "https://open.spotify.com/artist/0PcIlEZa7rreM7729ot05g"
         }
       ],
-      "duration_ms": 272400,
-      "name": "Juicy Fruit",
-      "url": "https://open.spotify.com/track/2hn1lerQkPC6fOI0QFjr8r"
+      "duration_ms": 332866,
+      "name": "Feel the Fire",
+      "url": "https://open.spotify.com/track/2Dlo3MHqNxgRKOX6KAmWWO"
     }
   ],
   "unique_name": "\u201980s Jam Session",

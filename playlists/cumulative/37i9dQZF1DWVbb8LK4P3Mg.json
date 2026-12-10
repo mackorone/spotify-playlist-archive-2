@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-28",
-  "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: LISA)",
+  "description": "Enjoy the wonderful holiday season with K-Pop! (Cover: Junggigo)",
   "name": "Christmas K-Pop (\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \ucf00\uc774\ud31d)",
   "tracks": [
     {
@@ -990,7 +990,7 @@
       ],
       "date_added": "2023-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 230253,
       "name": "Christmas Time",
       "url": "https://open.spotify.com/track/3ctivX3Mw4AbJe7CVMXCAh"
@@ -1012,6 +1012,24 @@
       "duration_ms": 219800,
       "name": "Christmas Train",
       "url": "https://open.spotify.com/track/4SCRho0YNe4F2s0UnTFfkB"
+    },
+    {
+      "album": {
+        "name": "Christmas Tree",
+        "url": "https://open.spotify.com/album/3yxkYlKu9s1Pv3qFdbreQt"
+      },
+      "artists": [
+        {
+          "name": "CHUU",
+          "url": "https://open.spotify.com/artist/1q86WVZhETqii5kKjEwYuB"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193000,
+      "name": "Christmas Tree",
+      "url": "https://open.spotify.com/track/3pSuAKN0PXAanUBLMSDFzL"
     },
     {
       "album": {
@@ -2566,7 +2584,7 @@
       ],
       "date_added": "2021-12-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 222160,
       "name": "Love Wishes",
       "url": "https://open.spotify.com/track/7rHnD8s71BcgDebwESWAKG"
@@ -2940,6 +2958,24 @@
       "duration_ms": 273287,
       "name": "Miracles in December",
       "url": "https://open.spotify.com/track/7HrCnwDvbtCKSZtpNDmII9"
+    },
+    {
+      "album": {
+        "name": "Wonderland",
+        "url": "https://open.spotify.com/album/0hmv23u8MKRqcKXvwWUePW"
+      },
+      "artists": [
+        {
+          "name": "Junggigo",
+          "url": "https://open.spotify.com/artist/6zTIxEXFWjoNu2VXauDITb"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247706,
+      "name": "Misty",
+      "url": "https://open.spotify.com/track/3vlOuwLMcALJTmT4nRIQGn"
     },
     {
       "album": {

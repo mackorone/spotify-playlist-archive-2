@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX19xRtMyA5LM.md) - [plain]
 
 > ❗️Nieuwe tracks van Philly & Kingsize, JoeyAK en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 698,944 likes - 60 songs - 2 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 698,863 likes - 60 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX19xRtMyA5LM.md) - [plain]
 | 59 | [Al Blancocino](https://open.spotify.com/track/5xqYeSU1PxLW4Eh4f7Cq52) | [Leblanco](https://open.spotify.com/artist/3xPDzlchimtvIGqPc1lZl2) | [Al Blancocino](https://open.spotify.com/album/4wHUcYPm0jRvqVDYpaTPMM) | 2:21 |
 | 60 | [Andersom \(feat\. Boef\)](https://open.spotify.com/track/5kYM2ac4h8SDGyoT6O7Q0i) | [D\-Double](https://open.spotify.com/artist/7sgdV8Ka9ILeZdzSqjzItk), [Boef](https://open.spotify.com/artist/0Jsk5iYMr5aNjHury7blm1) | [Andersom \(feat\. Boef\)](https://open.spotify.com/album/0eZLLmggsAmrXm8ZISADy8) | 3:50 |
 
-Snapshot ID: `AAAAAE7tY8JUB4B3o6IdiaOgeYcC7p/q`
+Snapshot ID: `AAAAAFPwI01XEdnIltxia9RMk40tih3R`

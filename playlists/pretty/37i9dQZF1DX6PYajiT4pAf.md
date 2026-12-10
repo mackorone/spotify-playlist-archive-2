@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Martin Garrix & Aitana, Karol G & La Obsesión, Ozuna & De La Rose, Morad y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 420,304 likes - 85 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,300 likes - 85 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 | 84 | [aini](https://open.spotify.com/track/11IyPyyT0tvRjtKQ0jkJ1x) | [Lasspina](https://open.spotify.com/artist/1qeLLSEU942x1bwDa14wnT) | [aini](https://open.spotify.com/album/6qorKfrndtFkmbWSjYs7G2) | 3:22 |
 | 85 | [SUPREME](https://open.spotify.com/track/2yALpM4TBomh2ZOPGH5u8I) | [Adro](https://open.spotify.com/artist/3fIosUcY5QJLhbLXy43OLV), [roomtrash6](https://open.spotify.com/artist/1VdDHkm5XpSy9OZiNTCzjE) | [GTA LIVE CITY](https://open.spotify.com/album/6dNOz3L1Vv6RjmDujutzzE) | 2:03 |
 
-Snapshot ID: `AAAAAAYDXKICRNEqfyTRnHGvoEZqDDtS`
+Snapshot ID: `AAAAAKLva9Ngfzs/Mba7kr9566ULmV+g`

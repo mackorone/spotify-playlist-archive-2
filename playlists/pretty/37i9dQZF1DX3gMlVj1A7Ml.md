@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3gMlVj1A7Ml.md) - [plain]
 
 > Ascultă la volum maxim vocile feminine din România și piesele alese de editorii noștri\. Cover: Alexandra Căpitănescu
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,137 likes - 50 songs - 2 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,136 likes - 50 songs - 2 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3gMlVj1A7Ml.md) - [plain]
 | 49 | [Copilul din mine](https://open.spotify.com/track/4LxBdFuk1wZZFeFiw8jjiq) | [Andreea Balan](https://open.spotify.com/artist/0EzdKL71gSNlSxnAmEQeGV) | [Copilul din mine](https://open.spotify.com/album/4i405DpqgnKPLBXKR8pRFv) | 3:16 |
 | 50 | [Pentru Tine](https://open.spotify.com/track/7BH9SjC8LMfLTcT9zaZCBd) | [Alina Sorescu](https://open.spotify.com/artist/0k6aOCLRqYyjTilwpgu1Vt) | [Pentru Tine](https://open.spotify.com/album/5ePmSbiAhyTCESxVBy9fPj) | 2:43 |
 
-Snapshot ID: `AAAAAIzB+odq2txltbIm/dOZ8cya8mnZ`
+Snapshot ID: `AAAAAL67VURqXoIFa/FVeXj9UT9p5zJI`

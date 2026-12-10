@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 
 > No rules\. No boundaries\. The best new alternative tracks\. Cover: Balu Brigada
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,242,585 likes - 175 songs - 10 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,242,588 likes - 175 songs - 10 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -184,4 +184,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82GYcclJ3Ug.md) - [plain]
 | 174 | [White Collar](https://open.spotify.com/track/6HUlCUZK5DzmHIeX8lC3a1) | [daine](https://open.spotify.com/artist/4lyCoxLN0aW7nJy5rec0tG) | [In Endless Awe & Agony](https://open.spotify.com/album/2mAo6jXxhO8hTHwgTUD0yc) | 3:12 |
 | 175 | [Searrach](https://open.spotify.com/track/5hTTecgllzDt918G76baiq) | [Madra Salach](https://open.spotify.com/artist/4ndHOxgaVPMt9xqdNzldgp) | [Searrach](https://open.spotify.com/album/3Ne9RmiFRQ8Lbnm26sFIi7) | 4:59 |
 
-Snapshot ID: `AAAAAIVNdSY8R1It1YOpJD78cqXZavuO`
+Snapshot ID: `AAAAAAUWF6QuOi3kpTGsdCi5LZk7yLxa`

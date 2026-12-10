@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2BCjruDQhfl.md) - [plain]
 
 > Tracks voor de juiste vibe\. Cover: F3miii
 
-[Spotify](https://open.spotify.com/user/spotify) - 192,860 likes - 60 songs - 2 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 192,845 likes - 60 songs - 2 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2BCjruDQhfl.md) - [plain]
 | 59 | [So Amazing](https://open.spotify.com/track/2K4g1jqXcHov6GBfSaBd25) | [Dylisa](https://open.spotify.com/artist/1EZhPZUiU6c52gOAZLIcR2), [FJ](https://open.spotify.com/artist/78tcT7iDWCsXTEt4m4Ko49) | [So Amazing](https://open.spotify.com/album/4lpKhHcpX7Cq2Z70z9rhFt) | 2:28 |
 | 60 | [HEART](https://open.spotify.com/track/5MExgHwOCLbBARAv74OCOA) | [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw), [Jandro](https://open.spotify.com/artist/7hofCdl9njgv82JjU0HPwI) | [HEART](https://open.spotify.com/album/2XQKrvcYx5Oby2oTLv0xkn) | 2:26 |
 
-Snapshot ID: `AAAAAB+iXlTja50uDr7X03EYwJnUVabH`
+Snapshot ID: `AAAAADLZrO6qB+lPfDo6t/J2kUV67zgh`

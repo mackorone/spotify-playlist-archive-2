@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUHxBb0SYtLj.md) - [plain]
 
 > Artiste italiane da ascoltare a tutto volume 💚 Cover: Adiel
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,975 likes - 99 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,974 likes - 99 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUHxBb0SYtLj.md) - [plain]
 | 98 | [Stasera](https://open.spotify.com/track/2Qcm0bkXHHP4PvrmTImdlo) | [Saintess](https://open.spotify.com/artist/1rZmAfzhpXD8kgq8ZMFl1J), [aura6am](https://open.spotify.com/artist/55mMu19vJ9H8pAbgXsULmU) | [Stasera](https://open.spotify.com/album/6juP7dJMSaxA6XOvDn79Va) | 2:36 |
 | 99 | [girotondo](https://open.spotify.com/track/3kYGjV7BajkpHI1Pw2Wbt8) | [HÅN](https://open.spotify.com/artist/7n3jYxJuLzLuOv8Fk1s9N1) | [Una Nuova Fine](https://open.spotify.com/album/3tmk2AyDEyPSY2JhfLjF3I) | 2:58 |
 
-Snapshot ID: `AAAAABqTbhyHZG+6Qzty4Nw/PChsIuOw`
+Snapshot ID: `AAAAABCKd9sckoZ/mNM5EO+F6fYo5ecx`

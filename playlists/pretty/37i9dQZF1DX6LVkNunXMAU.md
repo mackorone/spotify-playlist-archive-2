@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6LVkNunXMAU.md) - [plain]
 
 > Folk latino de estación\. Foto: Sofia Macchi
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,709 likes - 99 songs - 5 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,714 likes - 99 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6LVkNunXMAU.md) - [plain]
 | 98 | [Horizón](https://open.spotify.com/track/5hAgTOgcDKBXP58fvuWrdz) | [Diosque](https://open.spotify.com/artist/3Ib6KIEhkT9Funk4mqF4Lh), [Juliana Gattas](https://open.spotify.com/artist/4beHLf0L7m2eBwhyifF9Kn) | [Horizón](https://open.spotify.com/album/44cyiCDqkX7yEHxNPy1uIQ) | 2:13 |
 | 99 | [Horas](https://open.spotify.com/track/4FaScgamlCykrD6cVF3oh8) | [Sol Melisma](https://open.spotify.com/artist/3EkEaGrhiS1N76uTeKRNQb) | [Horas](https://open.spotify.com/album/2o4y3NPQW9V0NkofUArRUr) | 2:23 |
 
-Snapshot ID: `AAAAAEJa7l+uK7iPUnT9v/BRw3iKB8WS`
+Snapshot ID: `AAAAACEoJCGjRY+pEEeZt+cb9JOA/WV+`

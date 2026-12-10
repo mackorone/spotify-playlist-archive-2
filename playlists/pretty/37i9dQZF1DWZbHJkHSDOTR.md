@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZbHJkHSDOTR.md) - [plain]
 
 > The best of Canadian R&B this year, handpicked by Spotify Canada editors\. Cover: RAAHiiM
 
-[Spotify](https://open.spotify.com/user/spotify) - 19,323 likes - 75 songs - 3 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,343 likes - 75 songs - 3 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZbHJkHSDOTR.md) - [plain]
 | 74 | [WHIP](https://open.spotify.com/track/5VSUBxfNbjniBXbK4vjg72) | [Magi Merlin](https://open.spotify.com/artist/6uOvQgcFOmdzhunx7n83J2) | [POWER HOUSE](https://open.spotify.com/album/5kUUGiBRGfcA8tN0b79Z7h) | 3:12 |
 | 75 | [Heart on the Line](https://open.spotify.com/track/4qjccGJ1UJrVhfzLD643bu) | [Maya Jade](https://open.spotify.com/artist/7tK7zDUhoiskbWyv8F0DRq) | [Orchid](https://open.spotify.com/album/6Q5Ev3ugg71O1R8JB2Volp) | 3:37 |
 
-Snapshot ID: `AAAAAOuHa9KNmgBkm8xW6YVZ+s8j6Zod`
+Snapshot ID: `AAAAAFQbZKDGSj5dJSyyhfVzWPVx84Xn`

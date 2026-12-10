@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO4wpPxg.md) - [plain]
 | 49 | [Above My Head](https://open.spotify.com/track/0ltsGMIZD51fDLiV7lhr6i) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Rev\. Blind Gary Davis](https://open.spotify.com/album/4eXDWspSXpOveNTqI1sJNG) | 3:00 |
 | 50 | [Lord, I Wish I Could See](https://open.spotify.com/track/6KX8xLpTnIIfa4D5mB9zxS) | [Rev\. Gary Davis](https://open.spotify.com/artist/7DtrCdyysCDj5BlVKcassv) | [Rev\. Blind Gary Davis 1935 \- 1949](https://open.spotify.com/album/6d9OIAdRyHLbwwblrIplW2) | 3:03 |
 
-Snapshot ID: `axX3AAAAAAAfY2NeRQdBaDkyAhrbKlPW`
+Snapshot ID: `axX3AAAAAAB7dZisnxjo5fANZkisxAf7`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMAcZLI8XCI.md) - [plain]
 
 > <a href="spotify:artist:3wc57nV2fGEoM8x4xPK1O9">Dixon</a>'s favorite tracks\. Updated regularly\. Curated by Dixon\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,096 likes - 51 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,105 likes - 51 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMAcZLI8XCI.md) - [plain]
 | 50 | [JOY \(Play Power\) \- Source](https://open.spotify.com/track/3tF8b3uxRm97a7sjzp7YUF) | [Joy Anonymous](https://open.spotify.com/artist/3pK4EcflBpG1Kpmjk5LK2R) | [Us People \(Source Material\)](https://open.spotify.com/album/6ORPiglgxHRmP0KgqfKgvU) | 5:25 |
 | 51 | [Nova](https://open.spotify.com/track/5i1ysTJOWBLYz4NObhMDQC) | [Eartheater](https://open.spotify.com/artist/18ca9d5EU5R1AhVKPR1cm0) | [Heavenly Body: If I'm The Bottle You're The Message](https://open.spotify.com/album/6e9wfJP9MkML5BqpviZlk8) | 5:55 |
 
-Snapshot ID: `AAAAAH8aeQfAsPVZCJjFzAU9lSk5IWex`
+Snapshot ID: `AAAAAJ4yT3qGkz0rUFhwbON1k6JOXFrJ`

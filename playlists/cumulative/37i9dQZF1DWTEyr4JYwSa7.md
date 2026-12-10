@@ -4,7 +4,7 @@
 
 > La playlist qui sent le sapin pis la joie!
 
-407 songs - 22 hr 6 min
+408 songs - 22 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@
 | [C'est Noël, je m'en fous](https://open.spotify.com/track/7kqTx49wL7kTBRHG5Z85dR) | [Maude Audet](https://open.spotify.com/artist/4cevhLjv2nMVIOpUnS23n5) | [C'est Noël, je m'en fous](https://open.spotify.com/album/3ylnYUKj77fN8RSlTnfEis) | 3:16 | 2021-12-17 | 2026-08-22 |
 | [Cadeau](https://open.spotify.com/track/2S0YYjl0Ij1GRaZYxQr62U) | [Shirley Théroux](https://open.spotify.com/artist/3UsDgAEOj0kz11teLs3SRM) | [En robe de neige](https://open.spotify.com/album/04OobBfEyP2hF1OZtLRMzp) | 3:39 | 2021-12-17 | 2022-07-27 |
 | [Cantilène \(Notre\-Dame est assise\)](https://open.spotify.com/track/0LorS8ndEmnYMTeEEZwD6V) | [Belle Grand Fille](https://open.spotify.com/artist/3xMp2n97jzSF7mQFzqKoL2), [Sainte Béatrix](https://open.spotify.com/artist/4CJqT5BGCRncYghaL7sDlO) | [Cantilène \(Notre\-Dame est assise\)](https://open.spotify.com/album/1cxxbkzbwjcB8cEDT5YTm5) | 3:11 | 2026-11-13 |  |
+| [Cette nuit sans toi](https://open.spotify.com/track/2hIlcAVGvnLkOCmvllYVxS) | [Statzz](https://open.spotify.com/artist/3HhrftnwBRRopMc07FopkK), [Erika Rollin](https://open.spotify.com/artist/4M6I1B9lXtqtA5cyyxH6yU) | [Cette nuit sans toi](https://open.spotify.com/album/0iNG37aIvLBGHb0YYhPpnu) | 3:04 | 2026-12-04 |  |
 | [Chanson de Noël](https://open.spotify.com/track/5borCmWBLvd8FjYjJlbIIq) | [Rémi Chassé](https://open.spotify.com/artist/4ZHPSX8wbALZv186ysJ37P) | [L'étrange Noël d'Amandine et de Gédéon](https://open.spotify.com/album/4Dlto9hf8TyXoiX3ASO2Rv) | 2:13 | 2025-12-12 | 2026-12-04 |
 | [Chanson du rigodon](https://open.spotify.com/track/3rmSypow6s4obdwBJMwOkR) | [Guylaine Tremblay](https://open.spotify.com/artist/0xoUoGFFPr2ll9d6kXA0sq) | [L'étrange Noël d'Amandine et de Gédéon](https://open.spotify.com/album/4Dlto9hf8TyXoiX3ASO2Rv) | 2:14 | 2025-11-07 | 2026-11-13 |
 | [Chanson pour une nuit d'hiver](https://open.spotify.com/track/4v5igJYEez7gAKiyHuVFBo) | [Emilie\-Claire Barlow](https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg) | [Lumières d'hiver](https://open.spotify.com/album/4GVVHF9DXhDaXh8b74Uyjo) | 4:23 | 2021-12-17 | 2026-12-04 |
@@ -93,7 +94,7 @@
 | [Douce nuit sainte nuit](https://open.spotify.com/track/4qbRqSZjfjl0LZydge2kMK) | [Nana Mouskouri](https://open.spotify.com/artist/6p7iFdv6Wn9iaS7AwVLvod) | [Les plus grands tubes Noël](https://open.spotify.com/album/3C96pK5SKEyw5NSxyHqRiw) | 2:18 | 2021-12-17 | 2022-07-29 |
 | [Doux Noël](https://open.spotify.com/track/77YWf8hm0teYjhoL5S8bLV) | [Marc Hervieux](https://open.spotify.com/artist/574kdGr9fdC7k7ZUOpbNb5) | [Un air d'hiver](https://open.spotify.com/album/0RUe6nqKd06UO2DZmCjOCy) | 4:08 | 2021-12-17 | 2022-07-29 |
 | [Driving Home for Christmas \- Spotify Singles Holiday](https://open.spotify.com/track/2gciS7UJjv59l7608DFGNl) | [Dasha](https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I) | [Driving Home for Christmas \- Spotify Singles Holiday](https://open.spotify.com/album/0gmojjrEnKs0BoN1WnYh8x) | 2:46 | 2024-12-06 | 2025-12-13 |
-| [Décembre](https://open.spotify.com/track/5kp7nuFOJNTzL0egrHvKOW) | [Georgette](https://open.spotify.com/artist/0XWZoub8BMI2GUcGmcH2ts) | [Décembre](https://open.spotify.com/album/36M83laqSwFwxV4ucIN0xa) | 2:50 | 2025-12-12 |  |
+| [Décembre](https://open.spotify.com/track/5kp7nuFOJNTzL0egrHvKOW) | [Georgette](https://open.spotify.com/artist/0XWZoub8BMI2GUcGmcH2ts) | [Décembre](https://open.spotify.com/album/36M83laqSwFwxV4ucIN0xa) | 2:50 | 2025-12-12 | 2026-12-10 |
 | [Encore Noël](https://open.spotify.com/track/4AIZfsh34WREIgo9TJMOUw) | [May Wells](https://open.spotify.com/artist/0HNGulVqHBZ6r9jIwqizZM) | [Encore Noël](https://open.spotify.com/album/05ezFhL2RfHGwYFlLxU8WA) | 3:02 | 2025-12-12 | 2026-03-14 |
 | [Enfin décembre](https://open.spotify.com/track/6pT4PZ9utLne3wMJT2DjYE) | [Marjolaine Morasse](https://open.spotify.com/artist/5DjFqqAgxFV47vjrnGaiLW) | [Enfin décembre](https://open.spotify.com/album/71bwoZ9o0ATzfWrSJRzpUx) | 2:12 | 2021-12-17 | 2022-07-26 |
 | [Ensemble](https://open.spotify.com/track/7o4QAEXawrmfMvWnk2nvvg) | [Alex Doré](https://open.spotify.com/artist/11ncL4JoY6eIGYGaoaxoV5) | [Ensemble](https://open.spotify.com/album/7ilSvtaSNT9aHwjRB2Hn8g) | 2:49 | 2025-12-12 | 2026-05-22 |

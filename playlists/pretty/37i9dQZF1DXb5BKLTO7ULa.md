@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: Slayyyter, Rene Froger & Tino Martin, Zoë Tauran, SIENNA SPIRO, Pommelien Thijs en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,778 likes - 80 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,751 likes - 80 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 79 | [It's you](https://open.spotify.com/track/7ySfj3sRvWRS5OFSDj1O8p) | [Might Delete Later](https://open.spotify.com/artist/71j4PhDtWqw0LIG5MXBLxT) | [It's you](https://open.spotify.com/album/2i4890bD9dBVslX8XJCEv1) | 3:05 |
 | 80 | [BERÜHR MICH](https://open.spotify.com/track/6WH65OEVmVFzoM26KOANgq) | [Helene Fischer](https://open.spotify.com/artist/7MzHPIXAqIOCnvK0sVY72W) | [WIR](https://open.spotify.com/album/70wLpYzErK6NsJUhrJlh6o) | 2:42 |
 
-Snapshot ID: `AAAAAEZwLYzD0uqYE5i1WqjZCV0xEt5O`
+Snapshot ID: `AAAAAE1qyafbl+HyWKPKrmbR2KoTjUDR`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > it's rockie rode's world\. <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,184,142 likes - 143 songs - 8 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,184,112 likes - 143 songs - 8 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -152,4 +152,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 | 142 | [Eternal Summer](https://open.spotify.com/track/6IRzBP4gVoV4D2zHmocoWy) | [The Strokes](https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V) | [The New Abnormal](https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN) | 6:15 |
 | 143 | [closing day](https://open.spotify.com/track/1KLeZg9uoUd0PxCeJUOm6Q) | [lustr](https://open.spotify.com/artist/58hki6fDZRnymwgCSwmwNY), [Babe Dylan](https://open.spotify.com/artist/0xd16ai4mtpBCnoaAHCw1a) | [closing day](https://open.spotify.com/album/6A5HhjrEuaDOBVzQu7ZwD6) | 2:10 |
 
-Snapshot ID: `AAAAAJHJ4Pd3zlxt7+nr0bXCxFsHVtXP`
+Snapshot ID: `AAAAAK4ZrZaDPsc1bBYTp3hNYw4CHpTs`

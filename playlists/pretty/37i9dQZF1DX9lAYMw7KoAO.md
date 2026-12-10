@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9lAYMw7KoAO.md) - [plain]
 
 > The Hottest Christian and Gospel music across the African continent in 2026\.   Cover: <a href=https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO?si=fSDP\-KfUQWy8jfRXcf\-DaA>BisiManuel</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 354,767 likes - 50 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 354,901 likes - 50 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9lAYMw7KoAO.md) - [plain]
 | 49 | [Tare \- Live](https://open.spotify.com/track/0J6FWAS09oaW0fy0pI6q2y) | [kaestrings](https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC) | [Rahama \(Live\)](https://open.spotify.com/album/4kQttyy3r4QbpxPwL3ImZl) | 7:57 |
 | 50 | [Wonder](https://open.spotify.com/track/7lu3WaqWNpyipOU14owmub) | [Mercy Chinwo](https://open.spotify.com/artist/68ra9ISZg5HZYwKaPtKvMp) | [Elevated](https://open.spotify.com/album/0G4EjDz1aJ77Cry03hGIqg) | 3:54 |
 
-Snapshot ID: `AAAAAMI26SI9cATTHolX+x+mXAndTbQ9`
+Snapshot ID: `AAAAAKmvhx3e9nS2btb/4/k8dDQL5sqY`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Negros Tou Moria, SIDARTA
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,716 likes - 60 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,711 likes - 60 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 59 | [OKEAN 2](https://open.spotify.com/track/1sCuHFqeaB0Sw45kSlJf22) | [Yolte](https://open.spotify.com/artist/41Pv6UAIHbAoaWNKRTdENm), [MG](https://open.spotify.com/artist/6SWOdiks4Ac3lMM8NCqDm0) | [OKEAN 2](https://open.spotify.com/album/0iDL7T1RzyH9P3lX2PUVro) | 3:09 |
 | 60 | [THALASSA AKRIVI](https://open.spotify.com/track/4acmCWFp0K23UfX89ZqxR6) | [RACK](https://open.spotify.com/artist/6YYOTK6Qyv6PuFipPxCCoe), [LILA](https://open.spotify.com/artist/69EosSfMcqIxCMw7VeVPVC), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP), [Sin Laurent](https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE) | [Love, Rack.](https://open.spotify.com/album/71OmR1jsVbmkUt0LGhZFdu) | 2:49 |
 
-Snapshot ID: `AAAAADEHpM6Lj+6tmCOh+efZkZICMWcI`
+Snapshot ID: `AAAAABrlHN3s0nNOgiVFDWYa6EsuimNE`

@@ -2,18 +2,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9L0PulSSl2E.md) - [plain]
 
 ### [Chill Karlo](https://open.spotify.com/playlist/37i9dQZF1DX9L0PulSSl2E)
 
-> Sit back, thand rakho te Chill Karlo with Parmish Verma
+> Sit back, thand rakho te Chill Karlo with Yo Yo Honey Singh
 
-[Spotify](https://open.spotify.com/user/spotify) - 185,519 likes - 50 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 185,543 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Busy](https://open.spotify.com/track/707dVK7TR7V5aZCIOZUAfv) | [Parmish Verma](https://open.spotify.com/artist/3OQRPFFS3OsltFjFAXu1kE), [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Starboy X](https://open.spotify.com/artist/0Fvud1OrUvlMHqxbEGmtnj) | [Victory Lap](https://open.spotify.com/album/15lQCBUQm0PeQdFnRDVDZn) | 2:07 |
-| 2 | [Only Dose](https://open.spotify.com/track/1hOfoNUeYGSZLnORSks4Sn) | [Jind Universe](https://open.spotify.com/artist/5KmFbbptaZhEtmMibvibUE) | [Only Dose](https://open.spotify.com/album/7anm9MHd8AthJXSYPGobLj) | 2:57 |
-| 3 | [ANTIDOTE](https://open.spotify.com/track/7KmCQLSSde0UX5OqCgvGN9) | [Karan Aujla](https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ) | [Four Me](https://open.spotify.com/album/09LRfKybx7mDRlMtysHrcX) | 3:07 |
-| 4 | [Time Zone](https://open.spotify.com/track/7BYUk5oobYwgPmA3AI0Cfk) | [Kaka](https://open.spotify.com/artist/1Oh5bPXjw5jreVFhKc4jux) | [Time Zone](https://open.spotify.com/album/6Abzn75tCTcYpYAIwiT8qR) | 2:50 |
-| 5 | [Phantom Ferrari](https://open.spotify.com/track/0dnt38asO3oUxL04np42Ir) | [Sidhu Moose Wala](https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Phantom Ferrari](https://open.spotify.com/album/5nLvz4ICyKXppqj0zvpq3a) | 4:48 |
-| 6 | [Heater](https://open.spotify.com/track/0FI43BWpVXYhuAI2IO9pNH) | [Supreme Sidhu](https://open.spotify.com/artist/1ZepPUbPtyDgmq1ktCLqcN), [Shiiv](https://open.spotify.com/artist/1QNNJQV9fWB0o73y3fZAnj) | [Better Late Than Never](https://open.spotify.com/album/7LZj19MRlz22g0fdtzHspn) | 2:27 |
+| 1 | [Vigdiyan Heeran \(From "Honey 3.0"\)](https://open.spotify.com/track/7qz4tPvG6hm4XeyjtTKNfT) | [Yo Yo Honey Singh](https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR), [Rony Ajnali](https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw), [Gill Machhrai](https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE) | [Honey 3.0](https://open.spotify.com/album/1M0Pn9Sjn6dxI5rxOJQW5V) | 3:17 |
+| 2 | [Busy](https://open.spotify.com/track/707dVK7TR7V5aZCIOZUAfv) | [Parmish Verma](https://open.spotify.com/artist/3OQRPFFS3OsltFjFAXu1kE), [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Starboy X](https://open.spotify.com/artist/0Fvud1OrUvlMHqxbEGmtnj) | [Victory Lap](https://open.spotify.com/album/15lQCBUQm0PeQdFnRDVDZn) | 2:07 |
+| 3 | [Only Dose](https://open.spotify.com/track/1hOfoNUeYGSZLnORSks4Sn) | [Jind Universe](https://open.spotify.com/artist/5KmFbbptaZhEtmMibvibUE) | [Only Dose](https://open.spotify.com/album/7anm9MHd8AthJXSYPGobLj) | 2:57 |
+| 4 | [ANTIDOTE](https://open.spotify.com/track/7KmCQLSSde0UX5OqCgvGN9) | [Karan Aujla](https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ) | [Four Me](https://open.spotify.com/album/09LRfKybx7mDRlMtysHrcX) | 3:07 |
+| 5 | [Time Zone](https://open.spotify.com/track/7BYUk5oobYwgPmA3AI0Cfk) | [Kaka](https://open.spotify.com/artist/1Oh5bPXjw5jreVFhKc4jux) | [Time Zone](https://open.spotify.com/album/6Abzn75tCTcYpYAIwiT8qR) | 2:50 |
+| 6 | [Phantom Ferrari](https://open.spotify.com/track/0dnt38asO3oUxL04np42Ir) | [Sidhu Moose Wala](https://open.spotify.com/artist/4PULA4EFzYTrxYvOVlwpiQ), [Intense](https://open.spotify.com/artist/0OS0NZnK7TGIAWx8MkWNFN) | [Phantom Ferrari](https://open.spotify.com/album/5nLvz4ICyKXppqj0zvpq3a) | 4:48 |
 | 7 | [Tension](https://open.spotify.com/track/0BlESrrPor7TRRpRz3nRZ5) | [Diljit Dosanjh](https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR) | [Advisory](https://open.spotify.com/album/6iVdKO5iCIgmovlO6VP2oj) | 2:48 |
 | 8 | [Mangda Wapis Kyun](https://open.spotify.com/track/0uxLzgP3Y2SgLOyWDDUc6f) | [Talwiinder](https://open.spotify.com/artist/6QoCrBHsojKnOrsGNfRcTN), [Kidjaywest](https://open.spotify.com/artist/2S34cREqbQ10LEU0hvvpCF), [NDS](https://open.spotify.com/artist/5xh6szshoZ0UfZD1x6QzZG) | [Mangda Wapis Kyun](https://open.spotify.com/album/06gZ62SyRZF80Ty5RxMvWL) | 3:18 |
 | 9 | [Ghost](https://open.spotify.com/track/2XGq7b9C2P2eErFfJbS3Xt) | [Cheema Y](https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt), [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5) | [Area 51](https://open.spotify.com/album/0xbUJSj0z43fgIUCEr3cmJ) | 2:27 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9L0PulSSl2E.md) - [plain]
 | 49 | [SO SHY](https://open.spotify.com/track/04gAznL5X1bQ2E24e2osov) | [Real Boss](https://open.spotify.com/artist/7mAbpafXc2MIAZn4ldxEuP), [Gur Sidhu](https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5) | [SO SHY](https://open.spotify.com/album/4L4hREzzC9akWCTAS2Lx0r) | 2:19 |
 | 50 | [VOGUE](https://open.spotify.com/track/1JdCyAEy9YLNj5LDDpz73F) | [Guru Randhawa](https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL), [Gill Machhrai](https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE), [Rony Ajnali](https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw), [Dilmaan](https://open.spotify.com/artist/5iRP5VM9JGkM6aMQbbfkBK) | [VOGUE](https://open.spotify.com/album/1PawA1kXPiDO3BHKow7VzH) | 2:22 |
 
-Snapshot ID: `AAAAAF5zJyZbiX0idX7Y+lt5sr03cepD`
+Snapshot ID: `AAAAAPSmxRP7voEV4urNnuMMfc+iCAI+`

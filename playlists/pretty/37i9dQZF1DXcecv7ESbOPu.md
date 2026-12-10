@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Slayyyter, Emelie Trahan och Bladee med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,096 likes - 50 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,082 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 49 | [Obsessed](https://open.spotify.com/track/1WRwHAY3cMizqIXdLox058) | [John Dahlbäck](https://open.spotify.com/artist/15xvsJMf8phaNa1LYvL9Qv), [Gino Ingrosso](https://open.spotify.com/artist/4hXieI14EhBCUy3h4y4hNu) | [Obsessed](https://open.spotify.com/album/5R7K9bzRhlcZcQzZ2K4cqP) | 2:27 |
 | 50 | [It's An Easy Way To Find](https://open.spotify.com/track/1B0DB6e5D5yyksSMR36xEx) | [soccer Committee](https://open.spotify.com/artist/4lwhEHD1hNVosYgIULtQzX), [Fergus Jones](https://open.spotify.com/artist/2dDbUEQ3tvdUVuODBa6dwO) | [belongs](https://open.spotify.com/album/3NSTGi8Sv3KqixiU7lKrbx) | 4:14 |
 
-Snapshot ID: `AAAAAO86UMy9wSrie+7ykT2QxvNpB6iD`
+Snapshot ID: `AAAAABJ9orqUcyA0sADjWJYRu1fBoRTz`

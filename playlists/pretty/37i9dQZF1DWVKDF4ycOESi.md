@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani dei Pinguini Tattici Nucleari, Madame con Tony Boy, Shiva, California e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,107 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,056 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 99 | [Radio Emilia Zona Autonoma](https://open.spotify.com/track/5BeEwu4DlNvF78VZq01Y45) | [pianura](https://open.spotify.com/artist/0cOIqH4yt6byMJXKlTlTee) | [Agitazione Sintetica](https://open.spotify.com/album/52Eg9yWgdk8b2kaUShhBNA) | 3:27 |
 | 100 | [comesto:](https://open.spotify.com/track/3v9qJmDRMvSMA9AV2ghSqU) | [TIMO](https://open.spotify.com/artist/0BoiRy3aEodXWsrjG6mtWR) | [comesto:](https://open.spotify.com/album/62Kq28VDptE4nJiQLhYEim) | 3:12 |
 
-Snapshot ID: `AAAAALTWqUD5s/cKVTZW1krBumHkn/rt`
+Snapshot ID: `AAAAAFsBCcSewX+ir1Tb+URIlNtEAja5`

@@ -5,6 +5,42 @@
   "tracks": [
     {
       "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2026-08-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/1nVy9utuNfq77uaQTm4v5t"
+    },
+    {
+      "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2026-07-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/49z0vk7gRVI5N5ENKQ1iys"
+    },
+    {
+      "album": {
         "name": "'Till the Well Runs Dry",
         "url": "https://open.spotify.com/album/0UCuvWFklmqyyFn4QByOkG"
       },
@@ -4427,7 +4463,7 @@
         },
         {
           "name": "Kristina Vega",
-          "url": "https://open.spotify.com/artist/7C4Bake7aAau6Hdo4Qr1Tr"
+          "url": "https://open.spotify.com/artist/4FrOof3v14hjWh7laME8hI"
         }
       ],
       "date_added": "2025-10-09",
@@ -6676,24 +6712,6 @@
       "duration_ms": 162884,
       "name": "Fruit Flies",
       "url": "https://open.spotify.com/track/6rY8QNp26wvxJIZcOLpLLp"
-    },
-    {
-      "album": {
-        "name": "Too Broke For Money",
-        "url": "https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ"
-      },
-      "artists": [
-        {
-          "name": "S/ash66",
-          "url": "https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68"
-        }
-      ],
-      "date_added": "2026-08-06",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 95400,
-      "name": "Fuck It, Let\u2019s Go Bowling",
-      "url": "https://open.spotify.com/track/1nVy9utuNfq77uaQTm4v5t"
     },
     {
       "album": {
@@ -11162,24 +11180,6 @@
       "duration_ms": 258631,
       "name": "Miasma",
       "url": "https://open.spotify.com/track/5h6VI7hqGOEHKZ2SB841o1"
-    },
-    {
-      "album": {
-        "name": "Too Broke For Money",
-        "url": "https://open.spotify.com/album/7MX4Q2DfTrscHAIl5SoUtZ"
-      },
-      "artists": [
-        {
-          "name": "S/ash66",
-          "url": "https://open.spotify.com/artist/1xsscyfz0W3JGZSUmIqp68"
-        }
-      ],
-      "date_added": "2026-07-03",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 117479,
-      "name": "Middle Finger",
-      "url": "https://open.spotify.com/track/49z0vk7gRVI5N5ENKQ1iys"
     },
     {
       "album": {

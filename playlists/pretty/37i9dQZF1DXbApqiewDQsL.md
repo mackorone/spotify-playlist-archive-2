@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbApqiewDQsL.md) - [plain]
 
 > The 75 best Latin songs from new, independent artists in 2026, as chosen by our editors\. Cover: Ilusion Eterno
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,700 likes - 75 songs - 3 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,728 likes - 75 songs - 3 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbApqiewDQsL.md) - [plain]
 | 74 | [Tu Carcel](https://open.spotify.com/track/70cQrpYDOg3Kl6qGKdoroo) | [Diego Gonzalez](https://open.spotify.com/artist/2vkCqMB5QRkjCTv0kwEw6i) | [Un Album Versatil](https://open.spotify.com/album/6MS6H74HKJ7wBHUxqhKsRl) | 3:11 |
 | 75 | [¿Quién Perdió?](https://open.spotify.com/track/5i0ANnQNEZzZ3Wqwo9nA1d) | [Keith Nieto](https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p) | [¿Quién Perdió?](https://open.spotify.com/album/1E9px3ZHdOy2fLUNO7C7CT) | 3:35 |
 
-Snapshot ID: `AAAAAJO3CgqJptKYnAHgSl7TTCrV4lxv`
+Snapshot ID: `AAAAAPct+OItBzKj3oJHmSRbAW8g5Wfq`

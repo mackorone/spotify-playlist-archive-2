@@ -1,12 +1,12 @@
 {
   "description": "Go hard or go home. Cover: SOTA",
-  "num_followers": 77462,
+  "num_followers": 77463,
   "original_name": "Jump Up!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADAO8PfU8CIMBrdwwum+/gaNEIGS",
+  "snapshot_id": "AAAAAOFF23nryTinsGPe63nNLXh5T2GN",
   "tracks": [
     {
       "added_at": "2026-10-22 23:00:31",
@@ -327,6 +327,22 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
+        "name": "Do U Feel It Now?",
+        "url": "https://open.spotify.com/album/7va8M0Y0BPQTDR93pJw5GL"
+      },
+      "artists": [
+        {
+          "name": "SOTA",
+          "url": "https://open.spotify.com/artist/78UYwUXnotbqcp2NTxjujP"
+        }
+      ],
+      "duration_ms": 231724,
+      "name": "Do U Feel It Now?",
+      "url": "https://open.spotify.com/track/6y83sQah0y3Zgc6XyHCjma"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
         "name": "Gas",
         "url": "https://open.spotify.com/album/3X9a2fO7SiOsTxzXpOG98S"
       },
@@ -347,22 +363,6 @@
       "duration_ms": 186751,
       "name": "Gas",
       "url": "https://open.spotify.com/track/2sJKDHPYn5lZmVQhhMoStI"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Do U Feel It Now?",
-        "url": "https://open.spotify.com/album/7va8M0Y0BPQTDR93pJw5GL"
-      },
-      "artists": [
-        {
-          "name": "SOTA",
-          "url": "https://open.spotify.com/artist/78UYwUXnotbqcp2NTxjujP"
-        }
-      ],
-      "duration_ms": 231724,
-      "name": "Do U Feel It Now?",
-      "url": "https://open.spotify.com/track/6y83sQah0y3Zgc6XyHCjma"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -419,26 +419,6 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
-        "name": "Energy In Motion (A.M.C Remix)",
-        "url": "https://open.spotify.com/album/5iMr6Uas4a1sL2PZjJDpDB"
-      },
-      "artists": [
-        {
-          "name": "Circadian",
-          "url": "https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE"
-        },
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        }
-      ],
-      "duration_ms": 183448,
-      "name": "Energy In Motion - A.M.C Remix",
-      "url": "https://open.spotify.com/track/2p0La37C82W5Nsfarwx2xe"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
         "name": "NO SURRENDER (No Retreat)",
         "url": "https://open.spotify.com/album/2YTbTLwXVyRDmR8zyo8a77"
       },
@@ -455,6 +435,26 @@
       "duration_ms": 209828,
       "name": "NO SURRENDER (No Retreat)",
       "url": "https://open.spotify.com/track/1BwAmOqvZjLf8ynLWnQ9LC"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
+        "name": "Energy In Motion (A.M.C Remix)",
+        "url": "https://open.spotify.com/album/5iMr6Uas4a1sL2PZjJDpDB"
+      },
+      "artists": [
+        {
+          "name": "Circadian",
+          "url": "https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE"
+        },
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        }
+      ],
+      "duration_ms": 183448,
+      "name": "Energy In Motion - A.M.C Remix",
+      "url": "https://open.spotify.com/track/2p0La37C82W5Nsfarwx2xe"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -507,6 +507,26 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
+        "name": "Planet Dust (Latte Remix)",
+        "url": "https://open.spotify.com/album/6lveuYxSFFgdgL1VMOGiJT"
+      },
+      "artists": [
+        {
+          "name": "Bad Company UK",
+          "url": "https://open.spotify.com/artist/4AAf6BI1IJxvkqv98mDHin"
+        },
+        {
+          "name": "Latte",
+          "url": "https://open.spotify.com/artist/63RlEaEuJxvoGSoO7nBQK3"
+        }
+      ],
+      "duration_ms": 358620,
+      "name": "Planet Dust - Latte Remix",
+      "url": "https://open.spotify.com/track/2mWKhxXzTebK51PqWoDsVv"
+    },
+    {
+      "added_at": "2026-10-22 23:00:31",
+      "album": {
         "name": "Terminal",
         "url": "https://open.spotify.com/album/1HbxyMY0nIc5irTOpPXYU2"
       },
@@ -535,22 +555,18 @@
     {
       "added_at": "2026-10-22 23:00:31",
       "album": {
-        "name": "Planet Dust (Latte Remix)",
-        "url": "https://open.spotify.com/album/6lveuYxSFFgdgL1VMOGiJT"
+        "name": "Feel The Pulse",
+        "url": "https://open.spotify.com/album/11EmKfSdfbhFslAWgr9EAQ"
       },
       "artists": [
         {
-          "name": "Bad Company UK",
-          "url": "https://open.spotify.com/artist/4AAf6BI1IJxvkqv98mDHin"
-        },
-        {
-          "name": "Latte",
-          "url": "https://open.spotify.com/artist/63RlEaEuJxvoGSoO7nBQK3"
+          "name": "Mozey",
+          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
         }
       ],
-      "duration_ms": 358620,
-      "name": "Planet Dust - Latte Remix",
-      "url": "https://open.spotify.com/track/2mWKhxXzTebK51PqWoDsVv"
+      "duration_ms": 200028,
+      "name": "Feel The Pulse",
+      "url": "https://open.spotify.com/track/6l0VAs8qEzsGh1mqusoQQx"
     },
     {
       "added_at": "2026-10-22 23:00:31",
@@ -571,22 +587,6 @@
       "duration_ms": 177136,
       "name": "Outlaw",
       "url": "https://open.spotify.com/track/1dgTcXVMLvp0aeiBFPtW9a"
-    },
-    {
-      "added_at": "2026-10-22 23:00:31",
-      "album": {
-        "name": "Feel The Pulse",
-        "url": "https://open.spotify.com/album/11EmKfSdfbhFslAWgr9EAQ"
-      },
-      "artists": [
-        {
-          "name": "Mozey",
-          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
-        }
-      ],
-      "duration_ms": 200028,
-      "name": "Feel The Pulse",
-      "url": "https://open.spotify.com/track/6l0VAs8qEzsGh1mqusoQQx"
     },
     {
       "added_at": "2026-10-22 23:00:31",

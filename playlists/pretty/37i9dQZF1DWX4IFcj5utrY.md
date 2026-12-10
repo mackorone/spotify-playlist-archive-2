@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4IFcj5utrY.md) - [plain]
 
 > The best dance hits in Africa\. Cover: Mpho.Wav
 
-[Spotify](https://open.spotify.com/user/spotify) - 122,824 likes - 60 songs - 5 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 122,854 likes - 60 songs - 5 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWX4IFcj5utrY.md) - [plain]
 | 59 | [Come To Me \(My Love\)](https://open.spotify.com/track/1ZCRAO91HC9X8d4WloR59a) | [Charisse C](https://open.spotify.com/artist/3t8cTcgOoxQb0K8gkyKC0n), [Khandasi](https://open.spotify.com/artist/4mDed0KOVrbDs2SfagQwZR), [TAPIWA](https://open.spotify.com/artist/18fxzBELWLV9RCCOqqjyEd) | [Come To Me \(My Love\)](https://open.spotify.com/album/2YkSQ0CGMyrvt4MLNg8N1M) | 5:27 |
 | 60 | [Sfede \- General C'mamane Remix](https://open.spotify.com/track/376p6zyHczxRSRR7DljBNU) | [Drega](https://open.spotify.com/artist/1Gj6W2RfGpl6ebJGle93VG), [Thandi Draai](https://open.spotify.com/artist/5YOTbvFffpPKwdMKEyKIcG), [General C'Mamane](https://open.spotify.com/artist/3EJuq3QjLiJfFc3SaTaN9g) | [Sfede \(Remix Pack\)](https://open.spotify.com/album/1Y6PfuxBIvj35wgsuTgTAD) | 4:47 |
 
-Snapshot ID: `AAAAAPuu6FcUd8Su0dS7oXoPbiGWKxWS`
+Snapshot ID: `AAAAAOb7f0yBejeY6orPwh3tUYR+GGin`

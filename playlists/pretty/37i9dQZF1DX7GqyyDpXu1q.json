@@ -1,12 +1,12 @@
 {
   "description": "Modern southern rock swagger served neat. Cover: The Black Crowes",
-  "num_followers": 96407,
+  "num_followers": 96417,
   "original_name": "Southern Comfort",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIwu+//u0AGMkGhmW1hiWAw+yWLZ",
+  "snapshot_id": "AAAAAGUWpzmvx4nmHai9Jn29xyJzgy3C",
   "tracks": [
     {
       "added_at": "2026-04-10 16:28:54",
@@ -527,22 +527,6 @@
     {
       "added_at": "2026-04-10 16:28:54",
       "album": {
-        "name": "Hard Working Man",
-        "url": "https://open.spotify.com/album/49kNMARqo9FtWJ8OFIGF7s"
-      },
-      "artists": [
-        {
-          "name": "Marcus King",
-          "url": "https://open.spotify.com/artist/0FeWKiZSwBRdGzqeCdlH1a"
-        }
-      ],
-      "duration_ms": 217066,
-      "name": "Hard Working Man",
-      "url": "https://open.spotify.com/track/2DaEFCMaprAH4vZmzQYaxc"
-    },
-    {
-      "added_at": "2026-04-10 16:28:54",
-      "album": {
         "name": "Addictions",
         "url": "https://open.spotify.com/album/5bUMRuNysQnyqJfxGM6PKM"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 187680,
       "name": "Addictions",
       "url": "https://open.spotify.com/track/0aplFNbDGW0ZbUfqpjJXX1"
+    },
+    {
+      "added_at": "2026-04-10 16:28:54",
+      "album": {
+        "name": "Hard Working Man",
+        "url": "https://open.spotify.com/album/49kNMARqo9FtWJ8OFIGF7s"
+      },
+      "artists": [
+        {
+          "name": "Marcus King",
+          "url": "https://open.spotify.com/artist/0FeWKiZSwBRdGzqeCdlH1a"
+        }
+      ],
+      "duration_ms": 217066,
+      "name": "Hard Working Man",
+      "url": "https://open.spotify.com/track/2DaEFCMaprAH4vZmzQYaxc"
     },
     {
       "added_at": "2026-04-10 16:28:54",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-04-10 16:28:54",
       "album": {
-        "name": "Wine On Venus",
-        "url": "https://open.spotify.com/album/0jyiNPsHsc940i2MwOBCnB"
-      },
-      "artists": [
-        {
-          "name": "The Hodge Podge",
-          "url": "https://open.spotify.com/artist/3JX7toZYBPbth2CCq78kBx"
-        }
-      ],
-      "duration_ms": 278133,
-      "name": "Tell Me Why U Do That",
-      "url": "https://open.spotify.com/track/4Qnu29eLWDP2KZCiGHdNdh"
-    },
-    {
-      "added_at": "2026-04-10 16:28:54",
-      "album": {
         "name": "Lie to You",
         "url": "https://open.spotify.com/album/6LoWEtyw51LNXFfDp3EnVV"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 218174,
       "name": "Lie to You",
       "url": "https://open.spotify.com/track/6vuEHF2KMhRyBUiZuOPuCl"
+    },
+    {
+      "added_at": "2026-04-10 16:28:54",
+      "album": {
+        "name": "Wine On Venus",
+        "url": "https://open.spotify.com/album/0jyiNPsHsc940i2MwOBCnB"
+      },
+      "artists": [
+        {
+          "name": "The Hodge Podge",
+          "url": "https://open.spotify.com/artist/3JX7toZYBPbth2CCq78kBx"
+        }
+      ],
+      "duration_ms": 278133,
+      "name": "Tell Me Why U Do That",
+      "url": "https://open.spotify.com/track/4Qnu29eLWDP2KZCiGHdNdh"
     },
     {
       "added_at": "2026-04-10 16:28:54",

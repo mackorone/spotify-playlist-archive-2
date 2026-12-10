@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Steve Crown
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,152 likes - 102 songs - 9 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,188 likes - 102 songs - 9 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 | 101 | [Jaye](https://open.spotify.com/track/5aPuOTfUG7VpPe8r2iOUkE) | [BadmanTeey](https://open.spotify.com/artist/1dVPsc3h4BRUH9Pf76Xrf6), [Black Viking](https://open.spotify.com/artist/3EXjPFFF4xHEZfPGd8pqFZ), [Masster Lee](https://open.spotify.com/artist/75UHx1YBeRQmJ1PDfzqszo) | [Jaye](https://open.spotify.com/album/4twb6NkBFP1fMXGGaUyLHp) | 3:04 |
 | 102 | [Halle Hallelujah](https://open.spotify.com/track/2Uv5SUmvu8wPjKqUXarurZ) | [Minstrel John Leke](https://open.spotify.com/artist/4Y9c0hrqtHikpZFb7lif8o) | [Halle Hallelujah](https://open.spotify.com/album/2ZEw3NGtSfXCUpqKNeC7Xw) | 2:52 |
 
-Snapshot ID: `AAAAACmbRDpq0LvBZ96yZ9//I3dljuL1`
+Snapshot ID: `AAAAAB9jNJ7prNgo1Wo6tWBCnErOg6IE`

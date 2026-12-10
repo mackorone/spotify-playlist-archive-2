@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUKOGt2rVvOT.md) - [plain]
 
 > 新歌不只用聽的，還要用看的！最新華語 MV 一次收好，現在就看起來！Cover: 頑童Mj116
 
-[Spotify](https://open.spotify.com/user/spotify) - 140,830 likes - 75 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 140,819 likes - 75 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUKOGt2rVvOT.md) - [plain]
 | 74 | [重啟 \- 原創影集《重生密碼》主題曲](https://open.spotify.com/track/22hBu3qXJq6uEUrQFsH6rs) | [WeiBird](https://open.spotify.com/artist/7y3HnWCFEvWj4KM9GFSkiX) | [重啟 \(原創影集《重生密碼》主題曲\)](https://open.spotify.com/album/0otnQbEq5tG4kvnp0TNvl5) | 3:00 |
 | 75 | [101](https://open.spotify.com/track/6ceN4yL9T8Nt4Chw7VZE6h) | [U:NUS](https://open.spotify.com/artist/5MU3mwZkyvAeTD2vEMs6dZ) | [U:NFOLD](https://open.spotify.com/album/17c9mW5MqLtBQudtLXgsya) | 3:04 |
 
-Snapshot ID: `AAAAABTcDh7IjZKHHeRobdZQTwHOPofX`
+Snapshot ID: `AAAAAFZEGKP48vRUEgucPLCj9SDMOETf`

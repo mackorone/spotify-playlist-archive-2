@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "\ud55c\uad6d R&B. The new & fresh K-R&B is here. (Cover: imzoo)",
+  "description": "\ud55c\uad6d R&B. The new & fresh K-R&B is here. (Cover: Bryan Chase, DIMO REX)",
   "name": "K-R&B Now",
   "tracks": [
     {
@@ -1220,7 +1220,7 @@
       ],
       "date_added": "2026-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 213749,
       "name": "Barely (Feat. HANRORO)",
       "url": "https://open.spotify.com/track/0xRxPl9X1k8o6tAi69uXLo"
@@ -1424,6 +1424,32 @@
       "duration_ms": 185102,
       "name": "Best Part",
       "url": "https://open.spotify.com/track/1Ik2R65BbnFxfv3byMoLko"
+    },
+    {
+      "album": {
+        "name": "BEST WORST",
+        "url": "https://open.spotify.com/album/1epdQxlFy5AxWkXfFHa75H"
+      },
+      "artists": [
+        {
+          "name": "Bryan Chase",
+          "url": "https://open.spotify.com/artist/0qOcjTObT75YJLbDBfSgXw"
+        },
+        {
+          "name": "Jay Park",
+          "url": "https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI"
+        },
+        {
+          "name": "DIMO REX",
+          "url": "https://open.spotify.com/artist/0GAYGBzZBTtYKkHIZs9ADH"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187589,
+      "name": "BEST WORST",
+      "url": "https://open.spotify.com/track/0jrB3dZCk39FPskJH2nzmY"
     },
     {
       "album": {
@@ -1756,6 +1782,24 @@
       "duration_ms": 158586,
       "name": "Butterflies",
       "url": "https://open.spotify.com/track/41wU3rrHdHoQlNlGqy2tzX"
+    },
+    {
+      "album": {
+        "name": "Send off",
+        "url": "https://open.spotify.com/album/35EqbZHFI2JOZqNVzqioWQ"
+      },
+      "artists": [
+        {
+          "name": "JAMES.",
+          "url": "https://open.spotify.com/artist/7totLTM9IT1PEhXZ52hOnk"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174000,
+      "name": "BUTTERFLY",
+      "url": "https://open.spotify.com/track/2XeGw9OrMnacVBEAZuH2g8"
     },
     {
       "album": {
@@ -3240,7 +3284,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 194625,
       "name": "Dizzy",
       "url": "https://open.spotify.com/track/2KVIe3JZWBKj8lUvicHERa"
@@ -5098,7 +5142,7 @@
       ],
       "date_added": "2026-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 258424,
       "name": "Heart To Fall",
       "url": "https://open.spotify.com/track/6AHrOU6Gw6eBVQx78ZTIof"
@@ -6504,7 +6548,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 191000,
       "name": "Layback",
       "url": "https://open.spotify.com/track/6svaR3ZzkDtHv0a2EHhOY7"
@@ -7300,6 +7344,24 @@
       "duration_ms": 192733,
       "name": "Lovestruck",
       "url": "https://open.spotify.com/track/6XDITtqHGbwGabvBRoVDIV"
+    },
+    {
+      "album": {
+        "name": "Loving You Is Easy",
+        "url": "https://open.spotify.com/album/3l7hiKa0xPsUynbdqNmaKs"
+      },
+      "artists": [
+        {
+          "name": "Adelyn Paik",
+          "url": "https://open.spotify.com/artist/5FGnjqVQ2v6N5BLsBwYwPP"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167595,
+      "name": "Loving You Is Easy",
+      "url": "https://open.spotify.com/track/1ZDHZ8jgKgSiAr4QZy0PPL"
     },
     {
       "album": {
@@ -8685,6 +8747,24 @@
     },
     {
       "album": {
+        "name": "on my way",
+        "url": "https://open.spotify.com/album/1QRmCd40bTIt1RAR5JD4FP"
+      },
+      "artists": [
+        {
+          "name": "JIHYO",
+          "url": "https://open.spotify.com/artist/7F1iAHRYxR3MY7yAEuFqgL"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195461,
+      "name": "on my way",
+      "url": "https://open.spotify.com/track/6jsipUvXOUhgmj8QxJH0nn"
+    },
+    {
+      "album": {
         "name": "On Television",
         "url": "https://open.spotify.com/album/2X6AqA8wXcPAVHrxW1mMlF"
       },
@@ -9622,7 +9702,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 265909,
       "name": "REM sleep (Feat. g0nny)",
       "url": "https://open.spotify.com/track/50NicUJDfUkXeHcdkAvS5m"

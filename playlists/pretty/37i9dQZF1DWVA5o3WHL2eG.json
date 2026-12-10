@@ -1,12 +1,12 @@
 {
   "description": "Women at full volume! Cover: badm\u00f3mzjay",
-  "num_followers": 51807,
+  "num_followers": 51812,
   "original_name": "Best of EQUAL GSA 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIdc+kEumcOR95FJ56wkSARS8Y6Q",
+  "snapshot_id": "AAAAAFngYz9w5ntgucYEqwdR17ojyv0/",
   "tracks": [
     {
       "added_at": "2026-12-02 12:17:21",
@@ -371,22 +371,6 @@
     {
       "added_at": "2026-12-02 12:17:21",
       "album": {
-        "name": "Tiptoes",
-        "url": "https://open.spotify.com/album/2ODOdUYUH0eIXmW1mdzYf3"
-      },
-      "artists": [
-        {
-          "name": "Eileen Alister",
-          "url": "https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2"
-        }
-      ],
-      "duration_ms": 208880,
-      "name": "Tiptoes",
-      "url": "https://open.spotify.com/track/1qeLlMkDuVySs1febJY0fI"
-    },
-    {
-      "added_at": "2026-12-02 12:17:21",
-      "album": {
         "name": "Dis-moi Pierre",
         "url": "https://open.spotify.com/album/4eEEPfr41WyheW6BEE4o8f"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 179641,
       "name": "Dis-moi Pierre",
       "url": "https://open.spotify.com/track/6OiCrvN2wIH3DROwj3JPrr"
+    },
+    {
+      "added_at": "2026-12-02 12:17:21",
+      "album": {
+        "name": "Tiptoes",
+        "url": "https://open.spotify.com/album/2ODOdUYUH0eIXmW1mdzYf3"
+      },
+      "artists": [
+        {
+          "name": "Eileen Alister",
+          "url": "https://open.spotify.com/artist/2XPubfqZp6J4uEEJop2OL2"
+        }
+      ],
+      "duration_ms": 208880,
+      "name": "Tiptoes",
+      "url": "https://open.spotify.com/track/1qeLlMkDuVySs1febJY0fI"
     },
     {
       "added_at": "2026-12-02 12:17:21",

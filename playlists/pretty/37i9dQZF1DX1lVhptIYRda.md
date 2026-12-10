@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lVhptIYRda.md) - [plain]
 
 > Today's top country hits\. Cover: Lainey Wilson
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,608,809 likes - 50 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,608,258 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lVhptIYRda.md) - [plain]
 | 49 | [Get To Drinkin'](https://open.spotify.com/track/61fEaMHDhvx2kKBYkuUWD1) | [Zach John King](https://open.spotify.com/artist/7d00Y5kG1ZIPvWNl8LgHqB) | [Get To Drinkin'](https://open.spotify.com/album/7kL6TzLQdBZjsIvASzipIB) | 2:48 |
 | 50 | [Blood Runs Thicker](https://open.spotify.com/track/1ZzMmeMv0O9Unpd6Fn1uZm) | [Avery Anna](https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D) | [forgive, forget.](https://open.spotify.com/album/2VdjF3nvUQCrpmxbsd9fNp) | 3:29 |
 
-Snapshot ID: `AAAAAONxYNW3bX5X8En1+I1R4fgteQDz`
+Snapshot ID: `AAAAAAgk5we7t38UuprV6ob3YcUueTY3`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 
 > Les hits dancehall, shatta, bouyon & dembow du moment\. Photo : Meryl
 
-[Spotify](https://open.spotify.com/user/spotify) - 258,616 likes - 50 songs - 2 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 258,624 likes - 50 songs - 2 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9QYRS3EMTFh.md) - [plain]
 | 49 | [Mamie](https://open.spotify.com/track/7rQ2oM7BVDAPaTQgiXhQ2g) | [LIANKY](https://open.spotify.com/artist/7sFXoYRHKDhA5YvYvjM6HU) | [Mamie](https://open.spotify.com/album/3FxtSc65QFqATTFxC1RHB1) | 3:24 |
 | 50 | [kouf kouf](https://open.spotify.com/track/0rKSDmbzCJXXmWGDQXTIBR) | [Danthology](https://open.spotify.com/artist/6Rii9NJk3gtAOB1qnbTYPM), [Foxii](https://open.spotify.com/artist/5nU3O7mV2w9OiOxQFzlHEv), [Mikado](https://open.spotify.com/artist/41Csk4RHbXp1jnMN4NWwOE), [ZKM STUDIO](https://open.spotify.com/artist/4G3bV5F6pi1HbG32l2Prwr) | [kouf kouf](https://open.spotify.com/album/1FOATNCZe0DPLfXN4uy3lh) | 2:14 |
 
-Snapshot ID: `AAAAADxOgnLiVq/yE5cJBtZzig218FmI`
+Snapshot ID: `AAAAAN0UaaihWlZnQnlrryti8zo8tCtC`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Helene Fischer, Paula Hartmann, Sosa La M, Tokio Hotel, LACAZETTE, Luciano & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 939,838 likes - 72 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 939,762 likes - 72 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,4 +81,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 | 71 | [Work It](https://open.spotify.com/track/17AXh6w3NZ0dU0TnAEBKZC) | [Mika Heggemann](https://open.spotify.com/artist/629DRpzxtk6FhLuqMfSqqP), [Matty Ralph](https://open.spotify.com/artist/37HNoMIyEavGIJnIPCA6Kv) | [Work It](https://open.spotify.com/album/0VYA7tVd0TMm4i4bzkzUFE) | 3:25 |
 | 72 | [time](https://open.spotify.com/track/1tvzkMNNlUSlhjhymg6ULG) | [Montell Fish](https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2), [dj gummy bear](https://open.spotify.com/artist/78ECvrY5jP8mbGU52iyNSw) | [time](https://open.spotify.com/album/0O7m0TuMLOa64bd4UyMMO1) | 2:27 |
 
-Snapshot ID: `AAAAAMReq2z5q8ZcVpY/CyZQooiI122E`
+Snapshot ID: `AAAAADwfs4UqosATIiX+29sq0whk/ofG`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 
 > Bouss au top de la première playlist de rap français.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,419,887 likes - 40 songs - 1 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,419,542 likes - 40 songs - 1 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X23oiQRTB5.md) - [plain]
 | 39 | [Poulet Roti](https://open.spotify.com/track/2sfibS4Ny890PpiP0XqiKs) | [RK](https://open.spotify.com/artist/2s7fZ34RK8RUJQ2ewsh6I5), [Konieur](https://open.spotify.com/artist/3OFleM2K9wTLzf0wry6He3) | [Poulet Roti](https://open.spotify.com/album/0iMSWgjGwMktiWhHHeWzDw) | 2:58 |
 | 40 | [C'EST NOUS](https://open.spotify.com/track/0NbqOg775aApRnRvHHcTPz) | [Iss](https://open.spotify.com/artist/4BLLuraEiS8Sb3j5csO1jd), [Doulkha](https://open.spotify.com/artist/746NtgxeCDrfBTLUOOvjBw) | [C'EST NOUS](https://open.spotify.com/album/7xS9tt6smNa4H2Olu9yz63) | 3:06 |
 
-Snapshot ID: `AAAAAOiqzvnjWrzbcFVX8N0gYhf5QMpx`
+Snapshot ID: `AAAAAI1wz+eNw5qv1w9IoyqgIiVOwgSz`

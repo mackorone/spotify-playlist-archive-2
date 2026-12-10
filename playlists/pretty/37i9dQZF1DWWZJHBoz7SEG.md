@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 
 > Ya encontraron a su alma gemela 👀 DANNA en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,261,971 likes - 76 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,261,940 likes - 76 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWZJHBoz7SEG.md) - [plain]
 | 75 | [Madrid](https://open.spotify.com/track/3eHGTwQncPTV2cOGWPxg1W) | [Doble Cargo](https://open.spotify.com/artist/1AQ8vDXO1Jbp2auPYybQM3) | [Madrid](https://open.spotify.com/album/5h8N1x3gerhGUjlv8tPQGC) | 3:00 |
 | 76 | [Te Quiero](https://open.spotify.com/track/1OCRhC2kmjEbLXM858e1So) | [Javier Barraza](https://open.spotify.com/artist/7CLQm3771FVoCCYgXOkA9v) | [Te Quiero](https://open.spotify.com/album/3q7iejLBsTJSr9yy8GD2yd) | 3:46 |
 
-Snapshot ID: `AAAAANfepXkxT7yu1/WSt5v6W5XIEhPv`
+Snapshot ID: `AAAAAEHQhZfACPBwQURYxxWlyIML0qqj`

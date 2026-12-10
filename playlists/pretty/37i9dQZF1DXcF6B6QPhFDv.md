@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 
 > Rock never dies\. It's alive with Winona Fighter.
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,123,770 likes - 86 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,123,172 likes - 86 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -95,4 +95,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcF6B6QPhFDv.md) - [plain]
 | 85 | [Sensational](https://open.spotify.com/track/0aU5XPireiOWn6or4RPSVS) | [Wishy](https://open.spotify.com/artist/1TkiNxDsrc0PgIWBrATCbe) | [Sensational](https://open.spotify.com/album/14Raz7hdVfOisYs3nrg3Qq) | 3:36 |
 | 86 | [Clouds](https://open.spotify.com/track/37s8XEmnZaCjt6KxkYGhnU) | [THEATRE](https://open.spotify.com/artist/3bkMM2QzmYCMgXvVGEzVTc) | [Clouds](https://open.spotify.com/album/2VjsIVJ5AH4NOuwLLtlcQW) | 3:10 |
 
-Snapshot ID: `AAAAAKCvaL07qEBrkrn3p6+tKoKENnaF`
+Snapshot ID: `AAAAAPHCeKcZi/wHfrxYFM2/9lpeU9bc`

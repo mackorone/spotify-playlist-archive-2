@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6hYrNXR8P2U.md) - [plain]
 
 > Sunlid en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 346,349 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 346,296 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6hYrNXR8P2U.md) - [plain]
 | 99 | [Ey](https://open.spotify.com/track/6rWgI0LK0DJHWPTixrJWQB) | [El viaje de Jim](https://open.spotify.com/artist/4HZlVffDdcnUIZEJPgZRbY) | [Prender fuego la Máquina](https://open.spotify.com/album/1SGk6bqm3Q6KFIVUiaXtHi) | 5:10 |
 | 100 | [Pierdo la cabeza](https://open.spotify.com/track/01Dxgbmb8DPGqv9RAVvegW) | [Ceretti](https://open.spotify.com/artist/1mxmzlsBQxSDeXBDIj9emf) | [Pierdo la cabeza](https://open.spotify.com/album/35aHq0UtKY4UPw2ja5QIOD) | 4:15 |
 
-Snapshot ID: `AAAAANr4Iziju8/IboOFavBgQFVuuviq`
+Snapshot ID: `AAAAACLnco4xySIstNZ3ccBO3VjJU6nD`

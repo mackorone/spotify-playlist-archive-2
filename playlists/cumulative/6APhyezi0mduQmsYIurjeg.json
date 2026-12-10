@@ -5959,6 +5959,24 @@
     },
     {
       "album": {
+        "name": "Lobo Enjaulado",
+        "url": "https://open.spotify.com/album/63rBMmyVAlIWjCJGGa7ySM"
+      },
+      "artists": [
+        {
+          "name": "P.R.O.A.",
+          "url": "https://open.spotify.com/artist/6cMptGtvHkjH88qP0s57eO"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 365774,
+      "name": "Lobo Enjaulado",
+      "url": "https://open.spotify.com/track/1Emlppibbbk0q4dwzbdGMr"
+    },
+    {
+      "album": {
         "name": "Lockdown",
         "url": "https://open.spotify.com/album/4xh6tIrwnMUuOCCyvceBcP"
       },

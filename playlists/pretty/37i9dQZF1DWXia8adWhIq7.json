@@ -1,12 +1,12 @@
 {
   "description": "Ou\u00e7a as novidades e sucessos do Pop Crist\u00e3o. Foto: BENITO",
-  "num_followers": 113276,
+  "num_followers": 113284,
   "original_name": "Pop Gospel",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMcz+i9ADDKUNfKYJN+7maUOOjLs",
+  "snapshot_id": "AAAAALVan3fFM3+VHyuO9GEu9tv8l7tH",
   "tracks": [
     {
       "added_at": "2026-10-16 03:01:01",
@@ -119,6 +119,22 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
+        "name": "Excede o Entendimento (Live Session)",
+        "url": "https://open.spotify.com/album/3x4L1uJleQeCfUqDpWxQKr"
+      },
+      "artists": [
+        {
+          "name": "Lis Avancini",
+          "url": "https://open.spotify.com/artist/30ywC9c3B3POkE02OXf2nE"
+        }
+      ],
+      "duration_ms": 224556,
+      "name": "Excede o Entendimento - Live Session",
+      "url": "https://open.spotify.com/track/6SxNpnjmsSTi7xNw3MR7Pr"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
         "name": "Entre Milh\u00f5es",
         "url": "https://open.spotify.com/album/24zbpVWJfdko6LTVjDHJhJ"
       },
@@ -135,22 +151,6 @@
       "duration_ms": 251000,
       "name": "Entre Milh\u00f5es",
       "url": "https://open.spotify.com/track/2V4oWQWf6LKvEEsSskyM2j"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
-        "name": "Excede o Entendimento (Live Session)",
-        "url": "https://open.spotify.com/album/3x4L1uJleQeCfUqDpWxQKr"
-      },
-      "artists": [
-        {
-          "name": "Lis Avancini",
-          "url": "https://open.spotify.com/artist/30ywC9c3B3POkE02OXf2nE"
-        }
-      ],
-      "duration_ms": 224556,
-      "name": "Excede o Entendimento - Live Session",
-      "url": "https://open.spotify.com/track/6SxNpnjmsSTi7xNw3MR7Pr"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -211,6 +211,26 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
+        "name": "Entardecer",
+        "url": "https://open.spotify.com/album/3vK0UgEbZSAvTOQRfVIxL0"
+      },
+      "artists": [
+        {
+          "name": "Avipa",
+          "url": "https://open.spotify.com/artist/61IkIw7upLhDJOQl528uyq"
+        },
+        {
+          "name": "Thiago Ramalho",
+          "url": "https://open.spotify.com/artist/5maeLmILKilfauXPQFcemJ"
+        }
+      ],
+      "duration_ms": 218863,
+      "name": "Entardecer",
+      "url": "https://open.spotify.com/track/7dc6mrQJRolSAjV8PlAm2A"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
         "name": "Esque\u00e7o At\u00e9 o Tempo",
         "url": "https://open.spotify.com/album/6PeOq6vvMPDB1TixVs3AjU"
       },
@@ -231,26 +251,6 @@
       "duration_ms": 159825,
       "name": "Esque\u00e7o At\u00e9 o Tempo (Ac\u00fastico)",
       "url": "https://open.spotify.com/track/73v7T2BnMUZBgvazzWS8eZ"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
-        "name": "Entardecer",
-        "url": "https://open.spotify.com/album/3vK0UgEbZSAvTOQRfVIxL0"
-      },
-      "artists": [
-        {
-          "name": "Avipa",
-          "url": "https://open.spotify.com/artist/61IkIw7upLhDJOQl528uyq"
-        },
-        {
-          "name": "Thiago Ramalho",
-          "url": "https://open.spotify.com/artist/5maeLmILKilfauXPQFcemJ"
-        }
-      ],
-      "duration_ms": 218863,
-      "name": "Entardecer",
-      "url": "https://open.spotify.com/track/7dc6mrQJRolSAjV8PlAm2A"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -579,6 +579,22 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
+        "name": "Tens o Meu Sim",
+        "url": "https://open.spotify.com/album/57Fxlm00hYPsdzsaFYfUfx"
+      },
+      "artists": [
+        {
+          "name": "Amanda Dutra",
+          "url": "https://open.spotify.com/artist/7cgQz3P8pAb9fEAr33Apo1"
+        }
+      ],
+      "duration_ms": 224000,
+      "name": "Tens o Meu Sim",
+      "url": "https://open.spotify.com/track/2VW8ntuRL6gWNyhQ1tJmCQ"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
         "name": "N\u00e3o \u00c9 S\u00f3 um Rol\u00ea",
         "url": "https://open.spotify.com/album/1G1qBHy1it4CLI9uFjoIPc"
       },
@@ -599,22 +615,6 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
-        "name": "Tens o Meu Sim",
-        "url": "https://open.spotify.com/album/57Fxlm00hYPsdzsaFYfUfx"
-      },
-      "artists": [
-        {
-          "name": "Amanda Dutra",
-          "url": "https://open.spotify.com/artist/7cgQz3P8pAb9fEAr33Apo1"
-        }
-      ],
-      "duration_ms": 224000,
-      "name": "Tens o Meu Sim",
-      "url": "https://open.spotify.com/track/2VW8ntuRL6gWNyhQ1tJmCQ"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
         "name": "SAI DO CH\u00c3O",
         "url": "https://open.spotify.com/album/50U61DNRIMJDFnB9mpyaoz"
       },
@@ -627,6 +627,22 @@
       "duration_ms": 156521,
       "name": "BAILE DE M\u00c1SCARAS",
       "url": "https://open.spotify.com/track/6SHC773RxGrSvTttmvhjXj"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
+        "name": "Bom \u00c2nimo",
+        "url": "https://open.spotify.com/album/0CfAnKQwuN2MVy93bPPP4Z"
+      },
+      "artists": [
+        {
+          "name": "Thaiane Seghetto",
+          "url": "https://open.spotify.com/artist/3NTei7B7tmvJh8ZC8GdcDG"
+        }
+      ],
+      "duration_ms": 176520,
+      "name": "Bom \u00c2nimo",
+      "url": "https://open.spotify.com/track/5MYnTJlPVqp9oiAmeUiW8F"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -647,22 +663,6 @@
       "duration_ms": 160050,
       "name": "Esque\u00e7o At\u00e9 o Tempo",
       "url": "https://open.spotify.com/track/1hLQBVG5zm1VuMEDtgN2lN"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
-        "name": "Bom \u00c2nimo",
-        "url": "https://open.spotify.com/album/0CfAnKQwuN2MVy93bPPP4Z"
-      },
-      "artists": [
-        {
-          "name": "Thaiane Seghetto",
-          "url": "https://open.spotify.com/artist/3NTei7B7tmvJh8ZC8GdcDG"
-        }
-      ],
-      "duration_ms": 176520,
-      "name": "Bom \u00c2nimo",
-      "url": "https://open.spotify.com/track/5MYnTJlPVqp9oiAmeUiW8F"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
-        "name": "Copinho de Extrato de Tomate",
-        "url": "https://open.spotify.com/album/7ktV3hvFEh2JABI8JDX55C"
-      },
-      "artists": [
-        {
-          "name": "Marcela Tais",
-          "url": "https://open.spotify.com/artist/5gkNoT08CuWtH3NOwrdvrt"
-        }
-      ],
-      "duration_ms": 276642,
-      "name": "Copinho de Extrato de Tomate",
-      "url": "https://open.spotify.com/track/1lVd6sm5t1GxblrTsicl9A"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
         "name": "Sonhar",
         "url": "https://open.spotify.com/album/7vVCfO9Xrgps6yj1IvjcSK"
       },
@@ -787,6 +771,22 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
+        "name": "Copinho de Extrato de Tomate",
+        "url": "https://open.spotify.com/album/7ktV3hvFEh2JABI8JDX55C"
+      },
+      "artists": [
+        {
+          "name": "Marcela Tais",
+          "url": "https://open.spotify.com/artist/5gkNoT08CuWtH3NOwrdvrt"
+        }
+      ],
+      "duration_ms": 276642,
+      "name": "Copinho de Extrato de Tomate",
+      "url": "https://open.spotify.com/track/1lVd6sm5t1GxblrTsicl9A"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
         "name": "Testemunho",
         "url": "https://open.spotify.com/album/1hzZ5ugTa68A1Q96rolfAQ"
       },
@@ -799,22 +799,6 @@
       "duration_ms": 139000,
       "name": "Testemunho",
       "url": "https://open.spotify.com/track/6HcUgggcWIqOEQASujbMy0"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
-        "name": "Festa no Deserto (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5KVAXZ4gX0alasxFXhi2QC"
-      },
-      "artists": [
-        {
-          "name": "Andr\u00e9 e Felipe",
-          "url": "https://open.spotify.com/artist/5QQUuUIP9gjrkI8amLfIlb"
-        }
-      ],
-      "duration_ms": 227717,
-      "name": "Festa no Deserto - Ao Vivo",
-      "url": "https://open.spotify.com/track/31FV1KWZD274iuKlqRe08T"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -839,6 +823,22 @@
       "duration_ms": 192000,
       "name": "Teu V\u00f4o",
       "url": "https://open.spotify.com/track/3s1puxrckxaAKtsqGcHuPD"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
+        "name": "Festa no Deserto (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5KVAXZ4gX0alasxFXhi2QC"
+      },
+      "artists": [
+        {
+          "name": "Andr\u00e9 e Felipe",
+          "url": "https://open.spotify.com/artist/5QQUuUIP9gjrkI8amLfIlb"
+        }
+      ],
+      "duration_ms": 227717,
+      "name": "Festa no Deserto - Ao Vivo",
+      "url": "https://open.spotify.com/track/31FV1KWZD274iuKlqRe08T"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -967,6 +967,22 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
+        "name": "Voltar",
+        "url": "https://open.spotify.com/album/7IhZtnkevW11CFBDn0MtMw"
+      },
+      "artists": [
+        {
+          "name": "Eric Cortes",
+          "url": "https://open.spotify.com/artist/7Mvuu6yhnhyYtZATxe5C8F"
+        }
+      ],
+      "duration_ms": 256874,
+      "name": "Voltar",
+      "url": "https://open.spotify.com/track/7nGWHqmxy7YbXSW2bQ3gwM"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
         "name": "Faltava Voc\u00ea",
         "url": "https://open.spotify.com/album/2VRthZpnrLNcoM9gvy5717"
       },
@@ -983,22 +999,6 @@
       "duration_ms": 194643,
       "name": "Faltava Voc\u00ea",
       "url": "https://open.spotify.com/track/2p9hwoULyrP14ccQmIMqFO"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
-        "name": "Voltar",
-        "url": "https://open.spotify.com/album/7IhZtnkevW11CFBDn0MtMw"
-      },
-      "artists": [
-        {
-          "name": "Eric Cortes",
-          "url": "https://open.spotify.com/artist/7Mvuu6yhnhyYtZATxe5C8F"
-        }
-      ],
-      "duration_ms": 256874,
-      "name": "Voltar",
-      "url": "https://open.spotify.com/track/7nGWHqmxy7YbXSW2bQ3gwM"
     },
     {
       "added_at": "2026-10-16 03:01:01",
@@ -1059,22 +1059,6 @@
     {
       "added_at": "2026-10-16 03:01:01",
       "album": {
-        "name": "Enganoso Cora\u00e7\u00e3o",
-        "url": "https://open.spotify.com/album/3bH6OZFff0l1tkhJg28nUx"
-      },
-      "artists": [
-        {
-          "name": "Bea Rodrigues",
-          "url": "https://open.spotify.com/artist/6QdkjyPcxIa4L8JYoIh16i"
-        }
-      ],
-      "duration_ms": 190023,
-      "name": "Enganoso Cora\u00e7\u00e3o",
-      "url": "https://open.spotify.com/track/61vB9Mg9vX8G4uwLKmn2n9"
-    },
-    {
-      "added_at": "2026-10-16 03:01:01",
-      "album": {
         "name": "Selo do Perd\u00e3o (Legado)",
         "url": "https://open.spotify.com/album/4JJ0Zaa6iXKKMkMQfVNd7Q"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 250186,
       "name": "Selo do Perd\u00e3o (Legado)",
       "url": "https://open.spotify.com/track/4CPCxW7WZUUKyOrMNfERFA"
+    },
+    {
+      "added_at": "2026-10-16 03:01:01",
+      "album": {
+        "name": "Enganoso Cora\u00e7\u00e3o",
+        "url": "https://open.spotify.com/album/3bH6OZFff0l1tkhJg28nUx"
+      },
+      "artists": [
+        {
+          "name": "Bea Rodrigues",
+          "url": "https://open.spotify.com/artist/6QdkjyPcxIa4L8JYoIh16i"
+        }
+      ],
+      "duration_ms": 190023,
+      "name": "Enganoso Cora\u00e7\u00e3o",
+      "url": "https://open.spotify.com/track/61vB9Mg9vX8G4uwLKmn2n9"
     },
     {
       "added_at": "2026-10-16 03:01:01",

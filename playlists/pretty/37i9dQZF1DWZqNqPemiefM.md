@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqNqPemiefM.md) - [plain]
 
 > The artisanal ambient and alternative sounds make you float in the air\. / 上質なアンビエントとオルタナティブミュージック cover: Chihei Hatakeyama
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,166 likes - 195 songs - 15 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,177 likes - 195 songs - 15 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqNqPemiefM.md) - [plain]
 | 10 | [Crawling Ashore](https://open.spotify.com/track/2ZoS4bCNhoFKWDaVk5Y5vC) | [Kali Malone](https://open.spotify.com/artist/1I0rODlh5K9pW3JhEla2H9) | [Burning Song](https://open.spotify.com/album/6rkiieHSmjekjpj5OZ05wQ) | 6:42 |
 | 11 | [Stratus](https://open.spotify.com/track/7l4d9qUYwO1nXcMDME0WQV) | [Resavoir](https://open.spotify.com/artist/4Sl3fpSDeo9cMb3ouKm0rV) | [Above the Clouds](https://open.spotify.com/album/6IT3XFem0qpEue9Q6kXOP3) | 2:13 |
 | 12 | [Descend](https://open.spotify.com/track/4F6P11IHEGqbutqs6a4ptY) | [Bnnyhunna](https://open.spotify.com/artist/13itA83Wg0KCCk1odzFFpD) | [Descend/After the Silence](https://open.spotify.com/album/6lCmgtOmVUdldsrHrU9BGk) | 3:01 |
-| 13 | [Reflecting \(On Us\)/Strange City](https://open.spotify.com/track/04zNzFGmlKKwxKOEFYhlIN) | [Damon Locks](https://open.spotify.com/artist/6TlQM2KMbYG7xE7Zy1BMUy), [D\-Composed](https://open.spotify.com/artist/3U9BX7gopNhxOfa20DlTCI) | [Reflecting \(On Us\)/Strange City](https://open.spotify.com/album/4l9tFNiN9bV5SsXLF7zMje) | 7:49 |
+| 13 | [Reflecting \(On Us\)/Strange City](https://open.spotify.com/track/04zNzFGmlKKwxKOEFYhlIN) | [Damon Locks](https://open.spotify.com/artist/6TlQM2KMbYG7xE7Zy1BMUy), [D\-Composed](https://open.spotify.com/artist/4x2J8tF3Jc3kIj4SixSAbD) | [Reflecting \(On Us\)/Strange City](https://open.spotify.com/album/4l9tFNiN9bV5SsXLF7zMje) | 7:49 |
 | 14 | [Leave Me Alone](https://open.spotify.com/track/6hQWMD8jG26ijfi2sAzlIO) | [DjRUM](https://open.spotify.com/artist/4HwlolvniI44ETSg5tajeZ) | [Leave Me Alone](https://open.spotify.com/album/5oBx0lLuGnFz9QSxvd9ib4) | 3:46 |
 | 15 | [Doubles](https://open.spotify.com/track/5bausfZaUCEWCVd0HAeMmX) | [Jeremiah Chiu](https://open.spotify.com/artist/1RpHbIW5eeEBs693nyrhSa) | [Doubles](https://open.spotify.com/album/4Ax9sUE2EVqXq4uha2rjN0) | 2:55 |
 | 16 | [Elevator Music \- Bonus Track](https://open.spotify.com/track/0jehLE3H2Djod5CCLkaCrL) | [Gigi Masin](https://open.spotify.com/artist/0dCVhSVXD9JhJh2bTySJZx) | [Elevator Music \(Bonus Track\)](https://open.spotify.com/album/6ONzKKfG5crNPZYjSuXTt4) | 2:59 |
@@ -204,4 +204,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqNqPemiefM.md) - [plain]
 | 194 | [Virga \(feat\. Darlingside\)](https://open.spotify.com/track/3hhJFk8PZEb0h3aAMbQRcM) | [Yasmin Williams](https://open.spotify.com/artist/4j8CsPzssbM8TCjSvgnmSs), [Darlingside](https://open.spotify.com/artist/3DkhgIw7lIyxekurpXNTrm) | [Virga \(feat\. Darlingside\)](https://open.spotify.com/album/4Atmmk5jUaQVGxd0XtvsfG) | 6:22 |
 | 195 | [light seeing 3\-3](https://open.spotify.com/track/4g075PjQ7O0idXks99Z64A) | [Hideyuki Hashimoto](https://open.spotify.com/artist/3NMfMCA11Xo7RUc91o64Og) | [hikari umi](https://open.spotify.com/album/6vUZxXuYMmuQrTHYr1tViF) | 3:14 |
 
-Snapshot ID: `AAAAAJx5X5TdencCsW/Ys634IpbdSaFl`
+Snapshot ID: `AAAAAJgna+TZfzIgdpWZeQTi7srVQq6B`

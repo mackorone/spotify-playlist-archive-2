@@ -1,12 +1,12 @@
 {
   "description": "Hand-curated cuts from the vault, no record player required. ",
-  "num_followers": 196470,
+  "num_followers": 196504,
   "original_name": "Turntable",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAA2gl1WNTfyPnT0HxJJo3XQVYDN",
+  "snapshot_id": "AAAAAGZAFIYgdn5ytFwLBzJtjf+Adtdd",
   "tracks": [
     {
       "added_at": "2026-04-03 04:00:50",
@@ -199,22 +199,6 @@
     {
       "added_at": "2026-04-03 04:00:50",
       "album": {
-        "name": "Danielle (smile on my face)",
-        "url": "https://open.spotify.com/album/7xni0tZQ8q2rTHkIeBYr1Y"
-      },
-      "artists": [
-        {
-          "name": "Fred again..",
-          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
-        }
-      ],
-      "duration_ms": 201230,
-      "name": "Danielle (smile on my face)",
-      "url": "https://open.spotify.com/track/2sLVs5iX0osogh4jcsAJkv"
-    },
-    {
-      "added_at": "2026-04-03 04:00:50",
-      "album": {
         "name": "NO SKIN",
         "url": "https://open.spotify.com/album/1nPrTtEBU85rcPfVwHUOyQ"
       },
@@ -231,6 +215,22 @@
       "duration_ms": 278124,
       "name": "NO SKIN",
       "url": "https://open.spotify.com/track/0ObzkSnoXbfcJxOjwG09u0"
+    },
+    {
+      "added_at": "2026-04-03 04:00:50",
+      "album": {
+        "name": "Danielle (smile on my face)",
+        "url": "https://open.spotify.com/album/7xni0tZQ8q2rTHkIeBYr1Y"
+      },
+      "artists": [
+        {
+          "name": "Fred again..",
+          "url": "https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe"
+        }
+      ],
+      "duration_ms": 201230,
+      "name": "Danielle (smile on my face)",
+      "url": "https://open.spotify.com/track/2sLVs5iX0osogh4jcsAJkv"
     },
     {
       "added_at": "2026-04-03 04:00:50",
@@ -279,22 +279,6 @@
     {
       "added_at": "2026-04-03 04:00:50",
       "album": {
-        "name": "Slick",
-        "url": "https://open.spotify.com/album/2j2cyqYnr84LjriiNoTtqb"
-      },
-      "artists": [
-        {
-          "name": "Eddie Kendricks",
-          "url": "https://open.spotify.com/artist/2Uuon75BhnuuxdKLYn4wHn"
-        }
-      ],
-      "duration_ms": 353453,
-      "name": "Intimate Friends",
-      "url": "https://open.spotify.com/track/35YSCRS2BshfXYdNAQxrs8"
-    },
-    {
-      "added_at": "2026-04-03 04:00:50",
-      "album": {
         "name": "The Miraculous Hump Returns From The Moon",
         "url": "https://open.spotify.com/album/4EUJpUUKkFMIzq10y3CbvZ"
       },
@@ -307,6 +291,22 @@
       "duration_ms": 314653,
       "name": "Fazon",
       "url": "https://open.spotify.com/track/6l5Rzt6HhkL89NhWLOGom0"
+    },
+    {
+      "added_at": "2026-04-03 04:00:50",
+      "album": {
+        "name": "Slick",
+        "url": "https://open.spotify.com/album/2j2cyqYnr84LjriiNoTtqb"
+      },
+      "artists": [
+        {
+          "name": "Eddie Kendricks",
+          "url": "https://open.spotify.com/artist/2Uuon75BhnuuxdKLYn4wHn"
+        }
+      ],
+      "duration_ms": 353453,
+      "name": "Intimate Friends",
+      "url": "https://open.spotify.com/track/35YSCRS2BshfXYdNAQxrs8"
     },
     {
       "added_at": "2026-04-03 04:00:50",
@@ -999,22 +999,6 @@
     {
       "added_at": "2026-04-03 04:00:50",
       "album": {
-        "name": "We Need Each Other",
-        "url": "https://open.spotify.com/album/2gwtUQfKm4CBPWbdTx5kWD"
-      },
-      "artists": [
-        {
-          "name": "Leo's Sunshipp",
-          "url": "https://open.spotify.com/artist/4EekqrO6EowqVZsapOHOPF"
-        }
-      ],
-      "duration_ms": 305293,
-      "name": "I'm Back For More",
-      "url": "https://open.spotify.com/track/1Fg71dcYDegFwGLfjy00ks"
-    },
-    {
-      "added_at": "2026-04-03 04:00:50",
-      "album": {
         "name": "Safe In My Arms / YourLove",
         "url": "https://open.spotify.com/album/2B7X9jUKwOhDLouk997Ut3"
       },
@@ -1027,6 +1011,22 @@
       "duration_ms": 218226,
       "name": "Safe In My Arms",
       "url": "https://open.spotify.com/track/1pgmZnHzFNG8aS2GootLig"
+    },
+    {
+      "added_at": "2026-04-03 04:00:50",
+      "album": {
+        "name": "We Need Each Other",
+        "url": "https://open.spotify.com/album/2gwtUQfKm4CBPWbdTx5kWD"
+      },
+      "artists": [
+        {
+          "name": "Leo's Sunshipp",
+          "url": "https://open.spotify.com/artist/4EekqrO6EowqVZsapOHOPF"
+        }
+      ],
+      "duration_ms": 305293,
+      "name": "I'm Back For More",
+      "url": "https://open.spotify.com/track/1Fg71dcYDegFwGLfjy00ks"
     },
     {
       "added_at": "2026-04-03 04:00:50",

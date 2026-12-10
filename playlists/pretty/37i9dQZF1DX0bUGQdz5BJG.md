@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,932 likes - 202 songs - 10 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,971 likes - 202 songs - 10 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -211,4 +211,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 | 201 | [Emergency Contact](https://open.spotify.com/track/5Gqc0v0mskcOQvuwY0Xlqg) | [Ryan Hurd](https://open.spotify.com/artist/7lDVEkjIURPMyUYwoQRrpw) | [Emergency Contact](https://open.spotify.com/album/5lWcVSohH4aaeyw6046o2F) | 3:06 |
 | 202 | [Young Dumb and Reckless](https://open.spotify.com/track/0DAe1OQHxuQyNx5uC9euei) | [Logan Michael](https://open.spotify.com/artist/3id1CBPBWkf8n5eeIM7q1y) | [Young Dumb and Reckless](https://open.spotify.com/album/51uhC1ysVl2zGNiAIe7gqp) | 3:51 |
 
-Snapshot ID: `AAAAABfTVhRu6tgOQTiejZ8uqxQWDL6s`
+Snapshot ID: `AAAAAKCXauxD1BfZ8negEA9mO5cWR0cF`

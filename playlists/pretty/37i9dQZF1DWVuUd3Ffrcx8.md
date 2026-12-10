@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVuUd3Ffrcx8.md) - [plain]
 
 > 지금 국내에서 떠오르고 있는 팝 음악을 만나보세요! \(커버: Slayyyter\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,628 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,616 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVuUd3Ffrcx8.md) - [plain]
 | 49 | [Leaves \(Reimagined\)](https://open.spotify.com/track/4WgfuNwzjQPRmvqz7GGAmf) | [Ben&Ben](https://open.spotify.com/artist/4DAcJXcjX0zlQAZAPAx4Zb) | [Leaves \(Reimagined\)](https://open.spotify.com/album/3aScrLHSKGCyo8MRiyJop0) | 6:05 |
 | 50 | [Pay That Toll](https://open.spotify.com/track/27vUVky3YOxLK8o7mGlCyp) | [OneRepublic](https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ) | [Pay That Toll](https://open.spotify.com/album/43xlz2NkEE6ScD7HMXiSRh) | 2:47 |
 
-Snapshot ID: `AAAAAPrnOFhMXVTX4+sly+Vx5+uU2ORf`
+Snapshot ID: `AAAAABSA6hJrh/3zL2pRC3cOe7b/+wsM`

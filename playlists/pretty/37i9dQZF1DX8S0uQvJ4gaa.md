@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8S0uQvJ4gaa.md) - [plain]
 
 > Break them in, wear them out\. Cover: The Jack Wharff Band
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,348,618 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,348,598 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8S0uQvJ4gaa.md) - [plain]
 | 99 | [Ain't My Problem](https://open.spotify.com/track/7mZaZMRLm3b8QVbXmLcGha) | [Mitchell Tenpenny](https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc) | [Ain't My Problem](https://open.spotify.com/album/33CMEIByvxkfdhKXWHasei) | 2:52 |
 | 100 | [Old Me Knew Me](https://open.spotify.com/track/574ljHKjW9a16EiP6301Ml) | [Randall King](https://open.spotify.com/artist/4Uux6BdaCNrVFQ0bqGRtfh) | [Old Me Knew Me](https://open.spotify.com/album/6CvUcmJydolIqcKcZNtPPo) | 2:35 |
 
-Snapshot ID: `AAAAANhPiAyIF4TFMJUsGNb07ZNAqjW2`
+Snapshot ID: `AAAAADF+GyQeOpYuTWXWfUhIJKU6J46t`

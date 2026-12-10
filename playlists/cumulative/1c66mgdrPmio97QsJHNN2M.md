@@ -4,10 +4,11 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,411 songs - 7 day 11 hr 10 min
+3,414 songs - 7 day 11 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [](https://open.spotify.com/track/5nDfoma25h7ejDE3AotzWG) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/1KA0Q7jN9rGo9xBvHUin5l) | 0:00 | 2026-11-18 |  |
 | [\#StopRunning](https://open.spotify.com/track/3K63bCMpRcwhbbnRNtD27H) | [Deptford Sound Collective](https://open.spotify.com/artist/6c9JRO3gcCLarrBUQlsx3H) | [\#StopRunning](https://open.spotify.com/album/25nBJMBU7uCZbGEjS6Hp54) | 3:19 | 2026-05-16 | 2026-06-17 |
 | [& there it goes](https://open.spotify.com/track/2YJtasL5iLxFKg01HVtoAd) | [leï blu](https://open.spotify.com/artist/0IZx2rcHklXDrgH2Ov1nGj) | [& there it goes](https://open.spotify.com/album/5lowlitiWrzWpYe4vJWJv2) | 2:57 | 2026-02-12 | 2026-03-16 |
 | [\(Don't\) Let Me In](https://open.spotify.com/track/6U9VvLQRn5qnfSdIH5klD0) | [Braddock Lee](https://open.spotify.com/artist/58MoohBMI6K1NhQhioD8AB) | [\(Don't\) Let Me In](https://open.spotify.com/album/00hkK9m0mNoZNrTpUgNn0a) | 2:40 | 2026-03-16 | 2026-04-17 |
@@ -479,6 +480,7 @@
 | [chandelier](https://open.spotify.com/track/77ho7KSzYoU7bTYa1dnz9t) | [Gwammz](https://open.spotify.com/artist/61M7qdbyweH4aLzPmRGy3b) | [Lavenderlight](https://open.spotify.com/album/6O9Ke55bG1MnKrqqroA5eW) | 3:38 | 2025-11-10 | 2025-12-11 |
 | [Change](https://open.spotify.com/track/6tMtJphfj5XDQ3mPcxmhd9) | [Nova Laen](https://open.spotify.com/artist/0TyUS7iLsP9ctdwhKk2AdG) | [Stories from Jupiter!](https://open.spotify.com/album/2wDlgWBl64xQ5jcP2f3C5S) | 1:30 | 2026-01-11 | 2026-02-12 |
 | [Changing](https://open.spotify.com/track/7AawO8Au948AP772MTdJWF) | [Dion Isaiah](https://open.spotify.com/artist/3voFDI6eBJt7uGs6c91sws) | [Changing](https://open.spotify.com/album/0Aj4VjAR1PvnZbuf4OBaVK) | 2:31 | 2026-11-06 | 2026-12-08 |
+| [Chaos in my calm](https://open.spotify.com/track/43N2bP26tjq26cYLT2v7ce) | [WinHawk](https://open.spotify.com/artist/69PYUUAKjvws4rRmgN3tqw) | [Chaos in my calm](https://open.spotify.com/album/1ujpNLadVW66t9ULn0wvi7) | 2:31 | 2026-12-09 |  |
 | [Charcoal Gray](https://open.spotify.com/track/1uX1wInA0DAuNlbxU0HsUR) | [Lexis](https://open.spotify.com/artist/3G9nEokOr2vfTHCgEnQsbM) | [Charcoal Gray](https://open.spotify.com/album/0UtfuMSLZtlzBER0XEiXHm) | 3:10 | 2026-03-23 | 2026-04-17 |
 | [Charot](https://open.spotify.com/track/1LYc9NkpBRppZEGCtbMdr4) | [Tamtax](https://open.spotify.com/artist/63avwgm3xCK2Lxp0sn1JGi) | [Charot](https://open.spotify.com/album/6eSIcLzarh6LTx6a2tRqwf) | 2:36 | 2026-07-28 | 2026-09-01 |
 | [Chasing After Wind](https://open.spotify.com/track/5dxbLC5jWekOKYhBSBIgPU) | [Brainfreeze Lemonade](https://open.spotify.com/artist/0mwxSMPvIUyJY4O2Nq5tt0) | [Chasing After Wind](https://open.spotify.com/album/3cuAcH4AZzr8ddUuwA56NQ) | 3:29 | 2026-06-12 | 2026-07-13 |
@@ -1533,6 +1535,7 @@
 | [Just Me](https://open.spotify.com/track/0Rs63HNBA6VplT4eN3SyMS) | [B\. Michelle](https://open.spotify.com/artist/28cXBZIFsQpoD102bPZdKh) | [Just Me](https://open.spotify.com/album/6vnDapgvI2Sc6Zw26mkZ4T) | 4:46 | 2026-01-21 | 2026-02-24 |
 | [Just Ride](https://open.spotify.com/track/0j10T9XIwM5mVVtVd5Lf4f) | [Vulpes Argenteus](https://open.spotify.com/artist/5X28aXMhYs62yIy4zT6frY) | [Just Ride](https://open.spotify.com/album/6iTZWxkHPfpyNpBTLnRXxz) | 3:08 | 2026-09-30 | 2026-11-04 |
 | [Just Say Yes](https://open.spotify.com/track/7JyVChaXT4aOEjfALDOsfY) | [Ailia Hikaru](https://open.spotify.com/artist/2BBmE70NRfp0d8IObYnPiX) | [Just Say Yes](https://open.spotify.com/album/1waQeSlXp32NcU2ewYtGac) | 2:49 | 2025-10-20 | 2025-11-23 |
+| [Just Saying](https://open.spotify.com/track/1nzDZ94KErJlGt9CtIPBi8) | [Cessie](https://open.spotify.com/artist/08pqkEM99xOVxoc7YXJN3G) | [Just Saying](https://open.spotify.com/album/0BfSv3RH2lx34JcLKhpyX1) | 2:44 | 2026-12-09 |  |
 | [Just the two of us](https://open.spotify.com/track/0Wz3uozIlLJzTDK29eY8rY) | [OMER AHMET](https://open.spotify.com/artist/3JVxVTJNYcvna9BAZh0n1w) | [Just the two of us](https://open.spotify.com/album/3TwtB955dmn6wGK4M7siPC) | 2:28 | 2026-08-02 | 2026-09-05 |
 | [Just Us](https://open.spotify.com/track/6cQ29umh2K5DgdxKaXulTX) | [TELMAN GRAY](https://open.spotify.com/artist/7go1gXb6ih0MNIuZhCu0nS) | [Just Us](https://open.spotify.com/album/5DF0i9KWbZLxli0y7n8U5f) | 2:30 | 2026-07-12 | 2026-08-15 |
 | [Just Us Two \- Radio Edit](https://open.spotify.com/track/6un2VVHBZn5g1JeUaBeKBk) | [Riot Hype](https://open.spotify.com/artist/6AkTxR6fyVtmtsXJ6IBMeK) | [Just Us Two \(Radio Edit\)](https://open.spotify.com/album/56OA0rwvbjzqGPflLcijPl) | 3:48 | 2026-02-03 | 2026-03-07 |
@@ -2609,7 +2612,6 @@
 | [Soleil Couchant](https://open.spotify.com/track/5mmzh2zj74aDp1udbL6k2E) | [Waxstar](https://open.spotify.com/artist/5SwgOzP6r2vlpGuQeoVws0) | [Early Frequencies 5](https://open.spotify.com/album/5KzWy7euLdjPf5txSEfBx4) | 3:38 | 2025-12-14 | 2026-01-15 |
 | [Solsticio Verano III](https://open.spotify.com/track/37ccZ0JtdWlreQNvOq3Uz5) | [Morus](https://open.spotify.com/artist/4Cp0bEJANFeVhsFKIlYZf1) | [Solsticio Verano](https://open.spotify.com/album/58HCtEWPF2bizP7rRgNM6a) | 3:46 | 2026-01-04 | 2026-02-05 |
 | [Some Hearts Dont Break](https://open.spotify.com/track/43gPk2sJOauGMn2PsnrzzW) | [Walters fall](https://open.spotify.com/artist/1vSZimclLOOqCmbFyE0RgJ) | [Some Hearts Dont Break](https://open.spotify.com/album/7p2DAitLxNE8BfFvIrPfL8) | 3:22 | 2026-04-12 | 2026-05-14 |
-| [SoMe\(Likee,Likee\)](https://open.spotify.com/track/5nDfoma25h7ejDE3AotzWG) | [Eivigo](https://open.spotify.com/artist/1BijXDV95SsBMuWdxoHP4w) | [SoMe\(Likee,Likee\)](https://open.spotify.com/album/1KA0Q7jN9rGo9xBvHUin5l) | 3:06 | 2026-11-18 |  |
 | [Somebody Help Britney](https://open.spotify.com/track/4RWms6XOnmNqzmUaHBERaS) | [Kari Ann Peniche](https://open.spotify.com/artist/7g4m4uKcZWZjFr5FcOshGT) | [Somebody Help Britney](https://open.spotify.com/album/24nnJOAQwCLOrNMui0rOvj) | 3:36 | 2026-09-09 | 2026-10-11 |
 | [Somebody New](https://open.spotify.com/track/4PKn3aHxeB6nOTasidJqp2) | [IRABELLE](https://open.spotify.com/artist/0UJmliJse12UCesStFxaZr) | [Somebody New](https://open.spotify.com/album/1tiOJ517tJQS5MxJ9sH7SQ) | 2:15 | 2025-10-21 | 2025-11-23 |
 | [Somebody's Son](https://open.spotify.com/track/5RxO73DZwdavSpvifQkdqr) | [Tega.wav](https://open.spotify.com/artist/43TH67cXzFf3PoIMnaNP5q) | [Somebody's Son](https://open.spotify.com/album/2XY4zNpqkZCJcFAQU9bRjs) | 2:08 | 2026-07-12 | 2026-08-15 |
@@ -2866,6 +2868,7 @@
 | [The Hummingbird](https://open.spotify.com/track/4efXbrQXTZmXPZCIBKhfBa) | [Sia Vaiz](https://open.spotify.com/artist/3KXDHgGTsVxS9tVl3bVX64) | [The Hummingbird](https://open.spotify.com/album/3abO1C1HoLQxF79SIoqMOg) | 3:05 | 2026-05-29 | 2026-07-01 |
 | [The Illusion of Freedom](https://open.spotify.com/track/7cSYywcw6ZupLdPqzQlx1n) | [Tramp Sail](https://open.spotify.com/artist/11QpwimYAQJPzcke9vtxgy) | [Under Dark Light](https://open.spotify.com/album/7wJCH2ObNKMxFHLTqKGwxO) | 5:34 | 2026-08-24 | 2026-09-25 |
 | [The kid I Was](https://open.spotify.com/track/0HKbxI8F3cHGjZ4wu2nZj0) | [Phanu3l](https://open.spotify.com/artist/1EImC9TRmyEvE3L6CtWSMD) | [The kid I Was](https://open.spotify.com/album/6talRnYrkpbTyvvdvlCIxo) | 1:13 | 2026-05-29 | 2026-07-01 |
+| [the last bus leaves at 11:11](https://open.spotify.com/track/7s0Yl1LiffKZgdkXAmoM3F) | [auabstract](https://open.spotify.com/artist/2pfR8wMwdo96EqL95q0RgC), [Seraphiel](https://open.spotify.com/artist/4wgTZLCtdhCsDMNWkaDuE3) | [the last bus leaves at 11:11](https://open.spotify.com/album/5Gv8SHMPSHLsg7yBNKnJSy) | 2:32 | 2026-12-09 |  |
 | [The Legacy](https://open.spotify.com/track/6qX6IIyyaPPsNnq3At161S) | [Milo Sol](https://open.spotify.com/artist/6sIIdbOU8d3sXoeTPHPUd0) | [The Legacy](https://open.spotify.com/album/1iularfpT0bDjSCC5IcUbW) | 3:28 | 2025-11-21 | 2025-12-23 |
 | [The Letter Falls](https://open.spotify.com/track/7wKXSiDZ3IWwfH62EfncqE) | [S\. Lithgow](https://open.spotify.com/artist/5KAF3JLJzJ6Wz290F7yzYE) | [The Letter Falls](https://open.spotify.com/album/5x2O0YVrThXTAE6fNHrrUx) | 4:00 | 2026-06-01 | 2026-07-02 |
 | [the lies](https://open.spotify.com/track/2xUT0RImVEOucCADJ2EJwU) | [kyser](https://open.spotify.com/artist/7qK5gaelYJPfb78fRgqN2s), [KIMI](https://open.spotify.com/artist/1T1rcoRQo5IqHxX0GlVuwP) | [windhowl canyon](https://open.spotify.com/album/54qaI9kLXXVIm0M8Kk8O4q) | 2:06 | 2026-04-13 | 2026-05-14 |

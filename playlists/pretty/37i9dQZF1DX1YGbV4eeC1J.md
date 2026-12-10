@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YGbV4eeC1J.md) - [plain]
 
 > What is your love language? Say it in Swahili\.  Cover: Nandy
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,247 likes - 60 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,273 likes - 60 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YGbV4eeC1J.md) - [plain]
 | 59 | [Subira](https://open.spotify.com/track/2utgOHRwphmYpiSP3CHN5p) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Subira](https://open.spotify.com/album/1v0fPa8B379OhGZg2dMW2D) | 4:05 |
 | 60 | [Pole](https://open.spotify.com/track/5QcJEd09y1NUi2QxNw7MIz) | [Yammi](https://open.spotify.com/artist/6yV5HfoLnS2Yn7qKtS2fIK) | [After All](https://open.spotify.com/album/6skxQDk7Zs9qVRkQKPDNdf) | 3:16 |
 
-Snapshot ID: `AAAAAEW5MCr1cMT8znqyQsFY+tTjiyQN`
+Snapshot ID: `AAAAANR8g7WN2tM+r2RPm9vN8f5licws`

@@ -4,7 +4,7 @@
 
 > Tune into the finest of Tamil Indie music!<br/>Cover : Saurav Srisan & Tanisha Gnanavel
 
-840 songs - 2 day 1 hr 19 min
+841 songs - 2 day 1 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -153,7 +153,7 @@
 | [Edhuvum Kedaikalana? \- From "Think Indie"](https://open.spotify.com/track/5Qbu0YMMuM7CfiAmPhhFlb) | [vaisagh](https://open.spotify.com/artist/61ARIGyeQjBmULCy2ckSTp) | [Edhuvum Kedaikalana? \(From "Think Indie"\)](https://open.spotify.com/album/15uNR5mPqm88Kj5Y614Oxc) | 2:49 | 2022-10-10 | 2023-11-07 |
 | [Elley Loh](https://open.spotify.com/track/7yC4h7vt7rKqkUm5Xd5Fk6) | [Ram Nath RNB](https://open.spotify.com/artist/4ZhOflcedK9HGUVUeZzyWg) | [Elley Loh](https://open.spotify.com/album/5pp4p2QpfEVkZajZZVMWdw) | 3:11 | 2022-01-10 | 2022-07-18 |
 | [En Aalukku Birthday](https://open.spotify.com/track/721hBO1peW3fD2nK0D4cqL) | [Karthik Rajan](https://open.spotify.com/artist/4mHETCj5ZNgwCU5r2mO1sc), [Sahithi Chaganti](https://open.spotify.com/artist/01dP5AXWzqsUZj4VIcUSDM) | [En Aalukku Birthday](https://open.spotify.com/album/7jXNMrkmGewfet27sHjIuF) | 4:01 | 2024-09-02 | 2024-09-20 |
-| [En Azhagi](https://open.spotify.com/track/3ELuzYrD4aGwelk2smuP7s) | [I Am SGS](https://open.spotify.com/artist/2gqbchIInZikLDhPMaWjee), [R Sivas](https://open.spotify.com/artist/5NH8lE0Vn5RNUrlEncZp7m) | [En Azhagi](https://open.spotify.com/album/0BwhWKqQzUkqii2y9pyOMw) | 4:16 | 2026-04-08 |  |
+| [En Azhagi](https://open.spotify.com/track/3ELuzYrD4aGwelk2smuP7s) | [I Am SGS](https://open.spotify.com/artist/2gqbchIInZikLDhPMaWjee), [R Sivas](https://open.spotify.com/artist/5NH8lE0Vn5RNUrlEncZp7m) | [En Azhagi](https://open.spotify.com/album/0BwhWKqQzUkqii2y9pyOMw) | 4:16 | 2026-04-08 | 2026-12-10 |
 | [en kadhali \- k\. remix](https://open.spotify.com/track/7s2jrNJVdS4nnfujXqJrmv) | [Keethan](https://open.spotify.com/artist/6pPhJfUm9223ZTDFuz3ISJ), [Jimmy Francis John](https://open.spotify.com/artist/0LQFqghLXxYbgbCfTh8y1d), [copiedthecat](https://open.spotify.com/artist/1t3dzWfQqSMa3uIziPcWBO), [k\. remix](https://open.spotify.com/artist/0aHv5YAfYdl5rehsTXMp2N) | [en kadhali \(k\. remix\)](https://open.spotify.com/album/7h5N6KlrjzCLJ1mIHBqolk) | 3:41 | 2026-08-04 |  |
 | [En kannadi](https://open.spotify.com/track/4GMGeCR4xu5gHs2DUIKO6p) | [Shangeerththan](https://open.spotify.com/artist/1Gn7YwjhMEyenRUcN4o5jt), [Sathurshana](https://open.spotify.com/artist/0PdJEgyoTPGKPiTjA4TdTr) | [Rose](https://open.spotify.com/album/2VqiAb5LyoLpNEjL5RW7ly) | 4:47 | 2024-12-05 | 2024-12-21 |
 | [En Kannae Pogathey](https://open.spotify.com/track/7mdGxqgNLZx98ZnBzSIm0D) | [Al Rufian](https://open.spotify.com/artist/57o1IPq5xCi32XkPLCDsjh), [Sruthi Ranjani](https://open.spotify.com/artist/2fkz5g1C3WDxs52QxJi4KL), [Rubesh Radhakrishnan](https://open.spotify.com/artist/2qIYXydYDYpTGiPBeh2eNx) | [En Kannae Pogathey](https://open.spotify.com/album/2U5qUOrOkAcp654GSBTlmW) | 4:40 | 2023-04-03 | 2024-11-21 |
@@ -388,6 +388,7 @@
 | [Maduthu \(From "MM Originals"\) \(Original Soundtrack\)](https://open.spotify.com/track/1j9Dfhj3VrRx2SvWjbEm6x) | [Kavya Ajit](https://open.spotify.com/artist/50ydDju7QfqeZrLfjlJMQ3) | [Maduthu \(From "MM Originals"\) \(Original Soundtrack\)](https://open.spotify.com/album/7MFMjY2TiIGa1y6q0p8QAi) | 3:09 | 2023-12-18 | 2024-08-15 |
 | [Maiyal](https://open.spotify.com/track/5CDoT9DeBTgLbJP9h7cNNn) | [K L Revanth](https://open.spotify.com/artist/3FGLO2665aCenkZD9vF1eB), [Varshini Shankar](https://open.spotify.com/artist/0ckwDyqphwaCPqdYubBF02) | [Maiyal](https://open.spotify.com/album/1O8xGmpRfJs3VAppThcJcE) | 3:44 | 2023-02-24 | 2024-04-02 |
 | [Majili Marvels](https://open.spotify.com/track/2xboIsvvkyvOV8CNIJBngG) | [John Robins](https://open.spotify.com/artist/4vrGxEyhSmRkywIlWp8Xqc), [Madras Miran](https://open.spotify.com/artist/2uGJ4HB24UySISeUlOHsNb) | [Majili Marvels](https://open.spotify.com/album/3PjOfkLCURKWdbpgOSo48Z) | 3:08 | 2026-04-08 | 2026-11-10 |
+| [Malai Yerum](https://open.spotify.com/track/07W0wqpaRqh2htRa2j5iBy) | [Ajaey Shravan](https://open.spotify.com/artist/3U1ldHA1sIAPz4WfN3yJDW) | [Malai Yerum](https://open.spotify.com/album/0yr6xl9jzRQsFumuJzyp9N) | 5:32 | 2026-12-09 |  |
 | [Malar](https://open.spotify.com/track/23oT1fb1GhQD0kSeLpVtHv) | [Ashwin Aryan](https://open.spotify.com/artist/7w7JsEht5xieUuMnFgLNZ1) | [Malar](https://open.spotify.com/album/05IECVozPGpijuQFN2a9wI) | 3:35 | 2022-10-14 | 2022-11-15 |
 | [Malar Katre](https://open.spotify.com/track/3fLQTJuhgOzBQ7wzjtGck0) | [Nivas](https://open.spotify.com/artist/4xhaMczwBV4FBeTAxr6I7O) | [Malar Katre](https://open.spotify.com/album/1sSNRMiIgxSfR44HiHTWFz) | 3:15 | 2023-10-19 | 2023-12-01 |
 | [Malarum Vazhvey](https://open.spotify.com/track/1CFga4SrXszXXs7B6Oum4v) | [Sanathan Shree Krishnan](https://open.spotify.com/artist/0FkY0miVokq6NnCKVg2Gko) | [Malarum Vazhvey](https://open.spotify.com/album/3tqlZLdtK0XIdCYhoMfHtw) | 2:54 | 2023-03-16 | 2023-03-23 |

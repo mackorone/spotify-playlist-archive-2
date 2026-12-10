@@ -3731,17 +3731,17 @@
     {
       "added_at": "2026-07-20 01:34:08",
       "album": {
-        "name": "EN LA OSCURIDAD",
+        "name": "",
         "url": "https://open.spotify.com/album/0aQfgd0GcxnaKySVypnat5"
       },
       "artists": [
         {
-          "name": "R.PIKA",
-          "url": "https://open.spotify.com/artist/4jBOFlrT04gqRPSfXkHve1"
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
         }
       ],
-      "duration_ms": 153000,
-      "name": "EN LA OSCURIDAD",
+      "duration_ms": 0,
+      "name": "",
       "url": "https://open.spotify.com/track/2jb29mYmq3ckmlrxoMjocQ"
     },
     {

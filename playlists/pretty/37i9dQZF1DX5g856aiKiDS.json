@@ -1,12 +1,12 @@
 {
   "description": "Laid-back Korean tunes for a quiet afternoon at a cafe. (\uc5ec\uc720\ub85c\uc6b4 \uc624\ud6c4, \uce74\ud398\uc5d0\uc11c \ub4e3\uae30 \uc88b\uc740 \ud55c\uad6d \uc74c\uc545\uc744 \uac10\uc0c1\ud558\uc138\uc694.)",
-  "num_followers": 520413,
+  "num_followers": 520395,
   "original_name": "iced americano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAENYSQwtn1Yn+DnpKFvVw+u9cfbg",
+  "snapshot_id": "AAAAAAS9z2/I9jviNpJI8tm75/wiO0KI",
   "tracks": [
     {
       "added_at": "2026-12-09 04:23:05",
@@ -499,22 +499,6 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Godspeed!",
-        "url": "https://open.spotify.com/album/1hLx4lbtbE7QgAbUxJSdHz"
-      },
-      "artists": [
-        {
-          "name": "HYUKOH",
-          "url": "https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp"
-        }
-      ],
-      "duration_ms": 287879,
-      "name": "Godspeed!",
-      "url": "https://open.spotify.com/track/4PgHTCD1Qgs3i45JSr0Job"
-    },
-    {
-      "added_at": "2026-12-09 04:23:05",
-      "album": {
         "name": "Lovey Dovey",
         "url": "https://open.spotify.com/album/3TqLzwIwkkIqAoSISGip4k"
       },
@@ -535,22 +519,6 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Bye Bye My Blue",
-        "url": "https://open.spotify.com/album/7a9EHrlQGVQsJe590lX4LU"
-      },
-      "artists": [
-        {
-          "name": "Yerin Baek",
-          "url": "https://open.spotify.com/artist/6dhfy4ByARPJdPtMyrUYJK"
-        }
-      ],
-      "duration_ms": 203409,
-      "name": "Bye Bye My Blue",
-      "url": "https://open.spotify.com/track/4GUqcCrsISpXTbiAFz6FcO"
-    },
-    {
-      "added_at": "2026-12-09 04:23:05",
-      "album": {
         "name": "SoulMate (feat. IU)",
         "url": "https://open.spotify.com/album/0aDnkPxX660ezxCWBcqzVo"
       },
@@ -567,6 +535,38 @@
       "duration_ms": 219390,
       "name": "SoulMate (feat. IU)",
       "url": "https://open.spotify.com/track/1pz24zu5H9A0S1a2NKT4F0"
+    },
+    {
+      "added_at": "2026-12-09 04:23:05",
+      "album": {
+        "name": "Godspeed!",
+        "url": "https://open.spotify.com/album/1hLx4lbtbE7QgAbUxJSdHz"
+      },
+      "artists": [
+        {
+          "name": "HYUKOH",
+          "url": "https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp"
+        }
+      ],
+      "duration_ms": 287879,
+      "name": "Godspeed!",
+      "url": "https://open.spotify.com/track/4PgHTCD1Qgs3i45JSr0Job"
+    },
+    {
+      "added_at": "2026-12-09 04:23:05",
+      "album": {
+        "name": "Bye Bye My Blue",
+        "url": "https://open.spotify.com/album/7a9EHrlQGVQsJe590lX4LU"
+      },
+      "artists": [
+        {
+          "name": "Yerin Baek",
+          "url": "https://open.spotify.com/artist/6dhfy4ByARPJdPtMyrUYJK"
+        }
+      ],
+      "duration_ms": 203409,
+      "name": "Bye Bye My Blue",
+      "url": "https://open.spotify.com/track/4GUqcCrsISpXTbiAFz6FcO"
     },
     {
       "added_at": "2026-12-09 04:23:05",
@@ -823,22 +823,6 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Loving you came easy",
-        "url": "https://open.spotify.com/album/2Bsv2RBvYrUT4rKpfIqd3B"
-      },
-      "artists": [
-        {
-          "name": "9duck",
-          "url": "https://open.spotify.com/artist/5qGrtWZ90pILRYjvawmTro"
-        }
-      ],
-      "duration_ms": 182920,
-      "name": "Loving you came easy",
-      "url": "https://open.spotify.com/track/1qVTJQBU7Kq5HjFH9pVcyl"
-    },
-    {
-      "added_at": "2026-12-09 04:23:05",
-      "album": {
         "name": "FRR",
         "url": "https://open.spotify.com/album/17GjPCmRcDP1ZerwRSduIC"
       },
@@ -851,6 +835,22 @@
       "duration_ms": 220506,
       "name": "FRR",
       "url": "https://open.spotify.com/track/231FbnNQRNo9PMwEyu8Tp9"
+    },
+    {
+      "added_at": "2026-12-09 04:23:05",
+      "album": {
+        "name": "Loving you came easy",
+        "url": "https://open.spotify.com/album/2Bsv2RBvYrUT4rKpfIqd3B"
+      },
+      "artists": [
+        {
+          "name": "9duck",
+          "url": "https://open.spotify.com/artist/5qGrtWZ90pILRYjvawmTro"
+        }
+      ],
+      "duration_ms": 182920,
+      "name": "Loving you came easy",
+      "url": "https://open.spotify.com/track/1qVTJQBU7Kq5HjFH9pVcyl"
     },
     {
       "added_at": "2026-12-09 04:23:05",
@@ -871,22 +871,18 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Like a Fool",
-        "url": "https://open.spotify.com/album/6qUbqU5WUNc4tQuwdVsFMQ"
+        "name": "A-TEEN Part. 2",
+        "url": "https://open.spotify.com/album/0vRTiHetZUMy6HGswfv73J"
       },
       "artists": [
         {
-          "name": "NIve",
-          "url": "https://open.spotify.com/artist/1qOPo6b0U3t7BpyO8Ti1MF"
-        },
-        {
-          "name": "SAM KIM",
-          "url": "https://open.spotify.com/artist/4BBN286rBKyCWsSPq2cxYO"
+          "name": "So Soo Bin",
+          "url": "https://open.spotify.com/artist/5ghNwcHNesKq0Q3zfK39ic"
         }
       ],
-      "duration_ms": 214426,
-      "name": "Like a Fool",
-      "url": "https://open.spotify.com/track/3yjlkUlDhK2XwLlOM6TO5Q"
+      "duration_ms": 204942,
+      "name": "I'II be your star",
+      "url": "https://open.spotify.com/track/0l9LpCsYufB1e5PJSvOXbU"
     }
   ],
   "unique_name": "iced americano",

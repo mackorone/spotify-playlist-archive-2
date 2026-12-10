@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXca8AyWK6Y7g.md) - [plain]
 
 > just trying our best 📸 Stevie Bill
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,510,053 likes - 100 songs - 5 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,509,810 likes - 100 songs - 5 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXca8AyWK6Y7g.md) - [plain]
 | 99 | [Maggie](https://open.spotify.com/track/4a2r6VPZAbFcSX1qf0Aw74) | [Cassandra Coleman](https://open.spotify.com/artist/1O6GvgnaHzgcFlCX6RlhYV) | [Maggie](https://open.spotify.com/album/4OmNQi3AudOnWKdhTQpkD7) | 3:32 |
 | 100 | [Noah](https://open.spotify.com/track/1Ez185Inp2jiQWtcvtAQXl) | [Emei](https://open.spotify.com/artist/7E2aQQjErJocovYFjYLzWU) | [Night at the Opera](https://open.spotify.com/album/30XL7bANBr0cBA9nVCq8CN) | 2:39 |
 
-Snapshot ID: `AAAAAIJRcKza+cQyVNRwx1VqF0u/Au0+`
+Snapshot ID: `AAAAACbH8+zoDxv7AB5wOn4Z7kXnGLhZ`

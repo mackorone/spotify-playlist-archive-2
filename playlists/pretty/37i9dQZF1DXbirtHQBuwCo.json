@@ -1,12 +1,12 @@
 {
   "description": "\bTrendy & Chill Korean R&B music. (Cover: Loco)",
-  "num_followers": 1093620,
+  "num_followers": 1093514,
   "original_name": "TrenChill K-R&B",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGgNbl/pNn4T4Dwf08AF1HXsrxhz",
+  "snapshot_id": "AAAAALuK4wcPa2lcEAALTPjenolpJJdL",
   "tracks": [
     {
       "added_at": "2026-12-08 09:38:16",
@@ -875,8 +875,8 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
-        "name": "Moodswings In This Order",
-        "url": "https://open.spotify.com/album/2hPHncbZRuWiCBauEUJxyA"
+        "name": "Moodswings In To Order",
+        "url": "https://open.spotify.com/album/7vp2iMEQzhNX4sEIUbHpiJ"
       },
       "artists": [
         {
@@ -884,9 +884,9 @@
           "url": "https://open.spotify.com/artist/2o8gT0fQmFxGNbowbdgeZe"
         }
       ],
-      "duration_ms": 195013,
-      "name": "Nerves",
-      "url": "https://open.spotify.com/track/2qwplOI7upNGwg2mLVrraw"
+      "duration_ms": 189946,
+      "name": "Ballroom Extravaganza",
+      "url": "https://open.spotify.com/track/4vJfBno2d0mTjMcYn5lEln"
     },
     {
       "added_at": "2026-12-08 09:38:16",
@@ -959,8 +959,8 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
-        "name": "Moodswings In To Order",
-        "url": "https://open.spotify.com/album/7vp2iMEQzhNX4sEIUbHpiJ"
+        "name": "Moodswings In This Order",
+        "url": "https://open.spotify.com/album/2hPHncbZRuWiCBauEUJxyA"
       },
       "artists": [
         {
@@ -968,9 +968,9 @@
           "url": "https://open.spotify.com/artist/2o8gT0fQmFxGNbowbdgeZe"
         }
       ],
-      "duration_ms": 189946,
-      "name": "Ballroom Extravaganza",
-      "url": "https://open.spotify.com/track/4vJfBno2d0mTjMcYn5lEln"
+      "duration_ms": 195013,
+      "name": "Nerves",
+      "url": "https://open.spotify.com/track/2qwplOI7upNGwg2mLVrraw"
     },
     {
       "added_at": "2026-12-08 09:38:16",
@@ -987,6 +987,38 @@
       "duration_ms": 193413,
       "name": "Thirsty",
       "url": "https://open.spotify.com/track/6nICBdDevG4NZysIqDFPEa"
+    },
+    {
+      "added_at": "2026-12-08 09:38:16",
+      "album": {
+        "name": "ABG",
+        "url": "https://open.spotify.com/album/2ffzFWbrwSDrnKYQo5HHlI"
+      },
+      "artists": [
+        {
+          "name": "Joh!",
+          "url": "https://open.spotify.com/artist/13Gmz7fhew38A0i3bkkgp6"
+        }
+      ],
+      "duration_ms": 110103,
+      "name": "ABG",
+      "url": "https://open.spotify.com/track/4wMXivIRf9HsR3eKXBWVgF"
+    },
+    {
+      "added_at": "2026-12-08 09:38:16",
+      "album": {
+        "name": "love you twice",
+        "url": "https://open.spotify.com/album/03NnLJWmvbNiDAk8l8W3b4"
+      },
+      "artists": [
+        {
+          "name": "HUH YUNJIN",
+          "url": "https://open.spotify.com/artist/13yWtUnz63q5VIs5SwoMhy"
+        }
+      ],
+      "duration_ms": 172189,
+      "name": "love you twice",
+      "url": "https://open.spotify.com/track/0GLXQAdrh4tdvz0JLw8DX8"
     },
     {
       "added_at": "2026-12-08 09:38:16",
@@ -1011,38 +1043,6 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
-        "name": "Cute & Anxiety",
-        "url": "https://open.spotify.com/album/4iz6A2tTDUz4qExXlaGYfd"
-      },
-      "artists": [
-        {
-          "name": "Yves",
-          "url": "https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce"
-        }
-      ],
-      "duration_ms": 152493,
-      "name": "Polaroid",
-      "url": "https://open.spotify.com/track/55iomGptxGNCATEVvwqKB5"
-    },
-    {
-      "added_at": "2026-12-08 09:38:16",
-      "album": {
-        "name": "ABG",
-        "url": "https://open.spotify.com/album/2ffzFWbrwSDrnKYQo5HHlI"
-      },
-      "artists": [
-        {
-          "name": "Joh!",
-          "url": "https://open.spotify.com/artist/13Gmz7fhew38A0i3bkkgp6"
-        }
-      ],
-      "duration_ms": 110103,
-      "name": "ABG",
-      "url": "https://open.spotify.com/track/4wMXivIRf9HsR3eKXBWVgF"
-    },
-    {
-      "added_at": "2026-12-08 09:38:16",
-      "album": {
         "name": "Moodswings In This Order",
         "url": "https://open.spotify.com/album/2hPHncbZRuWiCBauEUJxyA"
       },
@@ -1059,18 +1059,18 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
-        "name": "love you twice",
-        "url": "https://open.spotify.com/album/03NnLJWmvbNiDAk8l8W3b4"
+        "name": "Cute & Anxiety",
+        "url": "https://open.spotify.com/album/4iz6A2tTDUz4qExXlaGYfd"
       },
       "artists": [
         {
-          "name": "HUH YUNJIN",
-          "url": "https://open.spotify.com/artist/13yWtUnz63q5VIs5SwoMhy"
+          "name": "Yves",
+          "url": "https://open.spotify.com/artist/6AkddQqEu75QRbsCo12zce"
         }
       ],
-      "duration_ms": 172189,
-      "name": "love you twice",
-      "url": "https://open.spotify.com/track/0GLXQAdrh4tdvz0JLw8DX8"
+      "duration_ms": 152493,
+      "name": "Polaroid",
+      "url": "https://open.spotify.com/track/55iomGptxGNCATEVvwqKB5"
     },
     {
       "added_at": "2026-12-08 09:38:16",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
-        "name": "Peaches - The 2nd Mini Album",
-        "url": "https://open.spotify.com/album/1meyTrwRpRw7RnD8aoFfj0"
-      },
-      "artists": [
-        {
-          "name": "KAI",
-          "url": "https://open.spotify.com/artist/6iVo62B0bdTknRcrktCmak"
-        }
-      ],
-      "duration_ms": 198080,
-      "name": "Peaches",
-      "url": "https://open.spotify.com/track/237OjBs3wvamAFpHp0yItw"
-    },
-    {
-      "added_at": "2026-12-08 09:38:16",
-      "album": {
         "name": "Chi-Ka",
         "url": "https://open.spotify.com/album/6r2U2zmsO98xn2s7MGt4Pb"
       },
@@ -1271,6 +1255,22 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
+        "name": "Peaches - The 2nd Mini Album",
+        "url": "https://open.spotify.com/album/1meyTrwRpRw7RnD8aoFfj0"
+      },
+      "artists": [
+        {
+          "name": "KAI",
+          "url": "https://open.spotify.com/artist/6iVo62B0bdTknRcrktCmak"
+        }
+      ],
+      "duration_ms": 198080,
+      "name": "Peaches",
+      "url": "https://open.spotify.com/track/237OjBs3wvamAFpHp0yItw"
+    },
+    {
+      "added_at": "2026-12-08 09:38:16",
+      "album": {
         "name": "By My Side",
         "url": "https://open.spotify.com/album/6RkSKePFywXU4SlO2R0nRS"
       },
@@ -1287,8 +1287,8 @@
     {
       "added_at": "2026-12-08 09:38:16",
       "album": {
-        "name": "Hello, World - The 4th Mini Album",
-        "url": "https://open.spotify.com/album/6t6uh1uD01cnqef1Y7NVxA"
+        "name": "Essence of Reverie",
+        "url": "https://open.spotify.com/album/5m3xaHvFvODdctmtdQ9qzB"
       },
       "artists": [
         {
@@ -1296,9 +1296,9 @@
           "url": "https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl"
         }
       ],
-      "duration_ms": 195946,
-      "name": "Pineapple Slice",
-      "url": "https://open.spotify.com/track/13U2hhhgeN57hffBCuaUcw"
+      "duration_ms": 186386,
+      "name": "Elevator",
+      "url": "https://open.spotify.com/track/0mFkmiC5u1V4JBP6PsoVP0"
     },
     {
       "added_at": "2026-12-08 09:38:16",

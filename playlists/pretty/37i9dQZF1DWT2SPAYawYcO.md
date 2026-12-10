@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from Slayyyter, Balu Brigada, BOY SODA, PNAU, LATASHÁ, SIENA SPIRO + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 463,660 likes - 82 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 463,617 likes - 82 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 31 | [South On 35](https://open.spotify.com/track/6is9aaGhntwg9dJFADbojE) | [Waxahatchee](https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF), [Kevin Morby](https://open.spotify.com/artist/6fxk3UXHTFYET8qCT9WlBF) | [South On 35](https://open.spotify.com/album/2wjzxKuov0Pp86kcaka23l) | 3:39 |
 | 32 | [U Remind Me](https://open.spotify.com/track/323rc1juJoGNPjxvG860j4) | [Joel Corry](https://open.spotify.com/artist/6DgP9otnZw5z6daOntINxp) | [U Remind Me](https://open.spotify.com/album/0T8h5A7txPM4rybKV0I9vJ) | 2:31 |
 | 33 | [Taste In Music](https://open.spotify.com/track/0oSowW30tNC6r8o0ZEFOtm) | [Holly Hebe](https://open.spotify.com/artist/3K511ClkYJM2a9tcaf2R3t) | [Taste In Music](https://open.spotify.com/album/4YUNGENRZvxORi7fjDJyxU) | 3:01 |
-| 34 | [Vaseline](https://open.spotify.com/track/3v1clbb3knGcWYtB70infv) | [Goody Plum](https://open.spotify.com/artist/38ybaX8F0AwpK7tpaGQbnS), [Spice](https://open.spotify.com/artist/0wEvWMQRqaXcgnrZv6KtyL) | [Spice Presents Perpetual Volume 1](https://open.spotify.com/album/1HEaB7AQgIpS9h3WrDEaDM) | 2:42 |
+| 34 | [Vaseline](https://open.spotify.com/track/3v1clbb3knGcWYtB70infv) | [Goody Plum](https://open.spotify.com/artist/38ybaX8F0AwpK7tpaGQbnS), [Spice](https://open.spotify.com/artist/0wEvWMQRqaXcgnrZv6KtyL) | [Spice Perpetual Volume 1](https://open.spotify.com/album/1HEaB7AQgIpS9h3WrDEaDM) | 2:42 |
 | 35 | [Lemme Hear Ya!](https://open.spotify.com/track/1T9RQxr7aonfqzeWPRUl5n) | [William Kiss](https://open.spotify.com/artist/2AI2RMWWeOAhkMhrQgxyNx) | [Sticky](https://open.spotify.com/album/1TX84IvKeDWyHlNyhQBJSr) | 5:14 |
 | 36 | [Home For The Holidays](https://open.spotify.com/track/6JLzsIVGtPYab44lMjVway) | [Amélie Farren](https://open.spotify.com/artist/6xRbdqe7I2llmjw533rYnG) | [Home For The Holidays](https://open.spotify.com/album/06sC41Rfnt01MU3rBYgBBi) | 3:56 |
 | 37 | [CHANGING](https://open.spotify.com/track/7zz745dKtRwu9SUwawMNBu) | [Montell2099](https://open.spotify.com/artist/47MGg5VHBSS5yHRuMGt6b0) | [CHANGING : RAVERMOD](https://open.spotify.com/album/4O0Vrg0sNo9Fr6ylyEb9IO) | 4:10 |
@@ -91,4 +91,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 81 | [BIG TOOTIE](https://open.spotify.com/track/2inbGF7ZguvNZdkKR92FYZ) | [Maxo](https://open.spotify.com/artist/758sHPdw5FpB5ZM8f5MpXe), [FearDorian](https://open.spotify.com/artist/2VddwtW7ie3dDcW8WKXHdn) | [BIG TOOTIE](https://open.spotify.com/album/6t6RcPXbbBlZPAT6JEzCAY) | 4:04 |
 | 82 | [SKOOCH](https://open.spotify.com/track/36Km74nhT933I1S0gLo5WX) | [Siala](https://open.spotify.com/artist/74NRwx8DjZNrYjExNs7X1D) | [SKOOCH](https://open.spotify.com/album/5BywMAOF9I3qYXdWE3gxHh) | 1:57 |
 
-Snapshot ID: `AAAAAPbLH0Hlmls32sTKp9sM7iMGNT55`
+Snapshot ID: `AAAAABinGNMNYwnZVSsEnrlcKauqjIb5`

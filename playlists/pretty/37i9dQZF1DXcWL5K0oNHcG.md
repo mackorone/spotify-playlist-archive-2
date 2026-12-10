@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcWL5K0oNHcG.md) - [plain]
 
 > The 50 best jazz songs from new, independent artists in 2026, as chosen by our editors\. Cover: Cover: Zohar & Adam Artwork: Joy Yamusangie.
 
-[Spotify](https://open.spotify.com/user/spotify) - 248,380 likes - 50 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 248,416 likes - 50 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcWL5K0oNHcG.md) - [plain]
 | 49 | [Break The Motion](https://open.spotify.com/track/4nOg9QgZeifAO1s3izKZ0f) | [Tara Lily](https://open.spotify.com/artist/1bt3qLrv0clLAZStcQf4zy) | [Break The Motion](https://open.spotify.com/album/1wyVhNjmIz5s3uWvQ2HhP6) | 2:31 |
 | 50 | [Thinking Will Get You Nowhere](https://open.spotify.com/track/5yT128gB1iK1rp4LGTIwjx) | [Surfer Dave](https://open.spotify.com/artist/0xbNWCGKRUJ5wILr2dvQEO) | [Thinking Will Get You Nowhere](https://open.spotify.com/album/1ykB7UhhCCWv4KdNb4iX3h) | 5:50 |
 
-Snapshot ID: `AAAAAO6MS9RVEXj16aGeo8jl7/RgihIX`
+Snapshot ID: `AAAAAAdWXeW03HPmjOwIuiNsnVRciz1w`

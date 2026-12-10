@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUa8ZRTfalHk.md) - [plain]
 
 > Who's now and next in pop\. Cover: Freya Skye
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,188,843 likes - 99 songs - 5 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,188,583 likes - 99 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUa8ZRTfalHk.md) - [plain]
 | 98 | [had to leave](https://open.spotify.com/track/1vJiAQOwfffp2KYHG7wjik) | [Lexi Jayde](https://open.spotify.com/artist/69761NObDw2KwmmFgZmxzC) | [LOVER GIRL \(Deluxe\)](https://open.spotify.com/album/2PznXHNi9seUNV8YsKgC5O) | 3:14 |
 | 99 | [Sad Song](https://open.spotify.com/track/5MrsWtJVzVfMQ5hWCt4BzZ) | [Knox](https://open.spotify.com/artist/61S5H9Lxn1PDUvu1TV0kCX) | [My Midwest Best](https://open.spotify.com/album/7dk59UXUbGolU6WYsNz1N9) | 3:28 |
 
-Snapshot ID: `AAAAAPGFEqjM2k4bhluxd6AvWQ80zMSx`
+Snapshot ID: `AAAAAEqBZXZlZ46O3gohb+C40oDG+0e2`

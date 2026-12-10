@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7FqJtg90sGe.md) - [plain]
 
 > ruido y adrenalina\.  con Pressive en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 87,923 likes - 75 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 87,922 likes - 75 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7FqJtg90sGe.md) - [plain]
 | 74 | [DEPTHS](https://open.spotify.com/track/77LUHqjZUv9vNLuqcyF2ZL) | [SUICIDE MESSIAH](https://open.spotify.com/artist/43d9cIWGbJrzetNX3zi4JO), [ENEMY 906](https://open.spotify.com/artist/7KxQQIZ8rQ6jOM6FcimDp0), [Blegh! Label](https://open.spotify.com/artist/7igNgb0c4WUYyGZm84aaOl) | [DEPTHS](https://open.spotify.com/album/4Ci4DonjInElqisA3x30q3) | 3:16 |
 | 75 | [Mortales Sentimientos](https://open.spotify.com/track/1osfr6lb0wzlIzvbNKWsUI) | [BMR](https://open.spotify.com/artist/4CUfRPQ1jlxwgFXtGXitmb) | [Edén](https://open.spotify.com/album/2dGp4B0Sn1XLhzVc4wzW0O) | 3:40 |
 
-Snapshot ID: `AAAAAO03Ukd1rTfzz/Xwo275tJbJiLfs`
+Snapshot ID: `AAAAACS8dk/u4aoWm2jnl0XlxV/cDBpX`

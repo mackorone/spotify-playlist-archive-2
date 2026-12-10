@@ -1,12 +1,12 @@
 {
   "description": "Soothe your broken heart with these timeless Bollywood tunes.",
-  "num_followers": 628039,
+  "num_followers": 628436,
   "original_name": "90s Sad Bollywood",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACn3E6em0clgAV8O5NKETsLbcPI6",
+  "snapshot_id": "AAAAAEUI5dawgpMd0s3p4+DbTIdQG5DH",
   "tracks": [
     {
       "added_at": "2026-01-29 06:49:19",
@@ -768,8 +768,16 @@
       },
       "artists": [
         {
+          "name": "Bappi Lahiri",
+          "url": "https://open.spotify.com/artist/2jqTyPt0UZGrthPF4KMpeN"
+        },
+        {
           "name": "Alka Yagnik",
           "url": "https://open.spotify.com/artist/3gBKY0y3dFFVRqicLnVZYz"
+        },
+        {
+          "name": "Sameer Anjaan",
+          "url": "https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH"
         }
       ],
       "duration_ms": 409040,

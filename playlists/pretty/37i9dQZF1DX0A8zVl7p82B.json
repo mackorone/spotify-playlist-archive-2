@@ -1,12 +1,12 @@
 {
   "description": "All the best in new and classic Christmas Pop! Cover: Ariana Grande",
-  "num_followers": 2482592,
+  "num_followers": 2486340,
   "original_name": "Christmas Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALsElvwBba1EUXQmMN/TT88bACJ2",
+  "snapshot_id": "AAAAAOxAKduV2VqRzOrs/O8DZrmi15Sf",
   "tracks": [
     {
       "added_at": "2026-12-03 05:06:33",
@@ -59,46 +59,6 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "When Christmas Comes Around...",
-        "url": "https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU"
-      },
-      "artists": [
-        {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
-        },
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 242644,
-      "name": "Santa, Can\u2019t You Hear Me",
-      "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "You Make It Feel Like Christmas (Deluxe Edition - 2020)",
-        "url": "https://open.spotify.com/album/0xXKtxOYqLBTjcefyh8Oz8"
-      },
-      "artists": [
-        {
-          "name": "Gwen Stefani",
-          "url": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
-        },
-        {
-          "name": "Blake Shelton",
-          "url": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
-        }
-      ],
-      "duration_ms": 156773,
-      "name": "You Make It Feel Like Christmas (with Blake Shelton)",
-      "url": "https://open.spotify.com/track/3SjaE7SExrVnRZi45KXT3O"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
         "name": "The Christmas Song",
         "url": "https://open.spotify.com/album/1XihsRNijZ4GXrAHmQQv6n"
       },
@@ -131,18 +91,58 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "take me home (4 christmas)",
-        "url": "https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B"
+        "name": "When Christmas Comes Around...",
+        "url": "https://open.spotify.com/album/5sVFXIMrFRKBtDOexVlBBU"
       },
       "artists": [
         {
-          "name": "Olivia Rodrigo",
-          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        },
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 177685,
-      "name": "take me home (4 christmas)",
-      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
+      "duration_ms": 242644,
+      "name": "Santa, Can\u2019t You Hear Me",
+      "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "Under The Mistletoe (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p"
+      },
+      "artists": [
+        {
+          "name": "Justin Bieber",
+          "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
+        }
+      ],
+      "duration_ms": 182946,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "You Make It Feel Like Christmas (Deluxe Edition - 2020)",
+        "url": "https://open.spotify.com/album/0xXKtxOYqLBTjcefyh8Oz8"
+      },
+      "artists": [
+        {
+          "name": "Gwen Stefani",
+          "url": "https://open.spotify.com/artist/4yiQZ8tQPux8cPriYMWUFP"
+        },
+        {
+          "name": "Blake Shelton",
+          "url": "https://open.spotify.com/artist/1UTPBmNbXNTittyMJrNkvw"
+        }
+      ],
+      "duration_ms": 156773,
+      "name": "You Make It Feel Like Christmas (with Blake Shelton)",
+      "url": "https://open.spotify.com/track/3SjaE7SExrVnRZi45KXT3O"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -163,6 +163,22 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
+        "name": "take me home (4 christmas)",
+        "url": "https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B"
+      },
+      "artists": [
+        {
+          "name": "Olivia Rodrigo",
+          "url": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG"
+        }
+      ],
+      "duration_ms": 177685,
+      "name": "take me home (4 christmas)",
+      "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
         "name": "Everyday Is Christmas (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
       },
@@ -175,22 +191,6 @@
       "duration_ms": 165900,
       "name": "Snowman",
       "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "Under The Mistletoe (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p"
-      },
-      "artists": [
-        {
-          "name": "Justin Bieber",
-          "url": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s"
-        }
-      ],
-      "duration_ms": 182946,
-      "name": "Mistletoe",
-      "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -243,22 +243,6 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "Merry Christmas Darling - Spotify Singles Holiday",
-        "url": "https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU"
-      },
-      "artists": [
-        {
-          "name": "NIKI",
-          "url": "https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh"
-        }
-      ],
-      "duration_ms": 157927,
-      "name": "Merry Christmas Darling - Spotify Singles Holiday",
-      "url": "https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
         "name": "Twenty Five",
         "url": "https://open.spotify.com/album/5HaOXSCK1IlwzV4ve7CUKY"
       },
@@ -291,22 +275,6 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "Christmas Tree Farm",
-        "url": "https://open.spotify.com/album/5JnnrTE35MQagEnEkFthiF"
-      },
-      "artists": [
-        {
-          "name": "Taylor Swift",
-          "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
-        }
-      ],
-      "duration_ms": 228026,
-      "name": "Christmas Tree Farm",
-      "url": "https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
         "name": "The Greatest Christmas Hits",
         "url": "https://open.spotify.com/album/4tRcSRjaE98LsBVOm6cSJT"
       },
@@ -335,6 +303,38 @@
       "duration_ms": 150209,
       "name": "Gifts For Me",
       "url": "https://open.spotify.com/track/0nhpTFbJ3uX4qqL9qaQj5B"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "Merry Christmas Darling - Spotify Singles Holiday",
+        "url": "https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU"
+      },
+      "artists": [
+        {
+          "name": "NIKI",
+          "url": "https://open.spotify.com/artist/2kxP07DLgs4xlWz8YHlvfh"
+        }
+      ],
+      "duration_ms": 157927,
+      "name": "Merry Christmas Darling - Spotify Singles Holiday",
+      "url": "https://open.spotify.com/track/4ukTFyAEnLtqAYC1uw57aD"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "Christmas Tree Farm",
+        "url": "https://open.spotify.com/album/5JnnrTE35MQagEnEkFthiF"
+      },
+      "artists": [
+        {
+          "name": "Taylor Swift",
+          "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+        }
+      ],
+      "duration_ms": 228026,
+      "name": "Christmas Tree Farm",
+      "url": "https://open.spotify.com/track/2mvabkN1i2gLnGAPUVdwek"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -695,6 +695,26 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
+        "name": "Warmer In The Winter (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/7wfjL0ZBEycLvXzJmHF45g"
+      },
+      "artists": [
+        {
+          "name": "Lindsey Stirling",
+          "url": "https://open.spotify.com/artist/378dH6EszOLFShpRzAQkVM"
+        },
+        {
+          "name": "Sabrina Carpenter",
+          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
+        }
+      ],
+      "duration_ms": 166133,
+      "name": "You\u2019re A Mean One, Mr. Grinch",
+      "url": "https://open.spotify.com/track/6TXAjof8V0Gr4zFoY00zHR"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
         "name": "Under the Tree (from \u201cThat Christmas\u201d)",
         "url": "https://open.spotify.com/album/3HcgqKuPvj9ZpqLCny0GWg"
       },
@@ -707,6 +727,22 @@
       "duration_ms": 242826,
       "name": "Under the Tree (from \u201cThat Christmas\u201d)",
       "url": "https://open.spotify.com/track/3emyfamOMxgrus8oZQh6Mx"
+    },
+    {
+      "added_at": "2026-12-03 05:06:33",
+      "album": {
+        "name": "1 Wish",
+        "url": "https://open.spotify.com/album/7KlrorqixG3qKh4nHmfoJt"
+      },
+      "artists": [
+        {
+          "name": "Ava Max",
+          "url": "https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F"
+        }
+      ],
+      "duration_ms": 167105,
+      "name": "1 Wish",
+      "url": "https://open.spotify.com/track/1knrvScmRb6ZCPPsBzDHcy"
     },
     {
       "added_at": "2026-12-03 05:06:33",
@@ -759,26 +795,6 @@
     {
       "added_at": "2026-12-03 05:06:33",
       "album": {
-        "name": "Warmer In The Winter (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/7wfjL0ZBEycLvXzJmHF45g"
-      },
-      "artists": [
-        {
-          "name": "Lindsey Stirling",
-          "url": "https://open.spotify.com/artist/378dH6EszOLFShpRzAQkVM"
-        },
-        {
-          "name": "Sabrina Carpenter",
-          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
-        }
-      ],
-      "duration_ms": 166133,
-      "name": "You\u2019re A Mean One, Mr. Grinch",
-      "url": "https://open.spotify.com/track/6TXAjof8V0Gr4zFoY00zHR"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
         "name": "O Holy Night - Spotify Singles Holiday",
         "url": "https://open.spotify.com/album/7CtbtLDxCIS5bhtVCHTSvL"
       },
@@ -807,22 +823,6 @@
       "duration_ms": 202635,
       "name": "Christmas Lights",
       "url": "https://open.spotify.com/track/5sZR7OC7uHArUWvNyunS3T"
-    },
-    {
-      "added_at": "2026-12-03 05:06:33",
-      "album": {
-        "name": "1 Wish",
-        "url": "https://open.spotify.com/album/7KlrorqixG3qKh4nHmfoJt"
-      },
-      "artists": [
-        {
-          "name": "Ava Max",
-          "url": "https://open.spotify.com/artist/4npEfmQ6YuiwW1GpUmaq3F"
-        }
-      ],
-      "duration_ms": 167105,
-      "name": "1 Wish",
-      "url": "https://open.spotify.com/track/1knrvScmRb6ZCPPsBzDHcy"
     },
     {
       "added_at": "2026-12-03 05:06:33",

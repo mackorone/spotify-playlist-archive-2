@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Luis Miguel, KAROL G & La Obsesion, Alleh, Fuerza Regida and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,582 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 646,543 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 | 49 | [Si Me Baila](https://open.spotify.com/track/3F9wFQONVABotYD0u7s3C6) | [Dejota2021](https://open.spotify.com/artist/5NpCde9H57MxIZqbmfkElY) | [Mute PT1](https://open.spotify.com/album/6wPbvQvM8saBvXUGvjB17A) | 2:42 |
 | 50 | [Vida De Artista](https://open.spotify.com/track/6mNOJWTg0mRe1GA6EfSLr7) | [SEBAZ](https://open.spotify.com/artist/0Kxtg0Mr1NPaHoJxu5IwfX) | [Vida De Artista](https://open.spotify.com/album/1hvt3ifUorpntNhQM3hGdo) | 3:37 |
 
-Snapshot ID: `AAAAAH++usxjxtxzVaW3pZouvLCjKjgg`
+Snapshot ID: `AAAAAHIJk5r7ifC0vWuA5V6lTmaV+1OI`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKxnYoweJNI.md) - [plain]
 
 > 無論風格氣味廠牌出身，創作就是音樂自主，唱作表現清清楚楚！Cover: 五月天 阿信
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,384 likes - 50 songs - 2 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,380 likes - 50 songs - 2 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbKxnYoweJNI.md) - [plain]
 | 49 | [生存專家](https://open.spotify.com/track/4uAMMY9P6M1i0P9o0PRzGT) | [OBSESS](https://open.spotify.com/artist/1CnX88uQKiTPRNeFInBey9) | [生存專家](https://open.spotify.com/album/05yDYyQ81Wu46lI99Fcxve) | 3:52 |
 | 50 | [但](https://open.spotify.com/track/54hpc7UxPBdpcsC7xFKEWB) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 2:22 |
 
-Snapshot ID: `AAAAALtrzeWs19ggJYqe1RYfrFeOobE1`
+Snapshot ID: `AAAAAOS1TpJLba/0dYLYpvfVCB5VwX9e`

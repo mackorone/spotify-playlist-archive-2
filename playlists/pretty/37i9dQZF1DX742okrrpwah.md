@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Laylow x snuggle, Jul, Slayyyter, Alan Walker x Khalid x ERA & miki x Milky au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 418,701 likes - 97 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 418,647 likes - 97 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -106,4 +106,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 96 | [Premières classes](https://open.spotify.com/track/01XeYTTYrkNxjGhNmmksnB) | [Bijo](https://open.spotify.com/artist/12el1TrVaGG0OXPFI50TZq) | [Yuna](https://open.spotify.com/album/7yqAqkrwcVrYblzYg3520s) | 2:46 |
 | 97 | [Vermelho e Branco](https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN) | [Ninos Du Brasil](https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa) | [Ordem Micelial](https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1) | 4:26 |
 
-Snapshot ID: `AAAAAKQ4X+qwGgpOsPq92Z7dYUmCXoZj`
+Snapshot ID: `AAAAACa7Y634D3BZZP80V/WCpa2ryCA8`

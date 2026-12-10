@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/3QX3YzE51B2iuT5ol1U6BC">Murda Beatz</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 12,841 likes - 313 songs - 16 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 12,838 likes - 320 songs - 16 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -321,5 +321,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFA0CfcznYLLB.md) - [plain]
 | 311 | [Stay](https://open.spotify.com/track/6otCmruLPVXztgo0G214fQ) | [Jessica Pilnäs](https://open.spotify.com/artist/3JejDgpeIfaq5wi5jZWYuf) | [Pretender](https://open.spotify.com/album/7BLFYoqfUvAudtlVq882nN) | 4:06 |
 | 312 | [Body Parts](https://open.spotify.com/track/0PRldWb2v0PVYHHmK3ammB) | [Bomshot](https://open.spotify.com/artist/3SSMWOv4oxoSrm1lJP5kfc) | [Abomination](https://open.spotify.com/album/32eTpy2grvmPhZ7WjPXtBD) | 3:22 |
 | 313 | [City Girls](https://open.spotify.com/track/3eGXiQ0xwjzu5B4bdxE14e) | [Todd Beasley](https://open.spotify.com/artist/4udSYVL9DLYtvOHnNYNN5R) | [City Girls](https://open.spotify.com/album/0zb9WXHVd14zSKmDjZwcmi) | 3:29 |
+| 314 | [Pop Off \(feat\. Offset\)](https://open.spotify.com/track/5omj6Otu394SjlcWe8OZrU) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 2:03 |
+| 315 | [She the Truth \(feat\. Quavo & Jeremih\)](https://open.spotify.com/track/2gHGnXMQHnFQF9e5uUoH10) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [Jeremih](https://open.spotify.com/artist/3KV3p5EY4AvKxOlhGHORLg) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 3:38 |
+| 316 | [I Just \(feat\. Quavo\)](https://open.spotify.com/track/5qIGM1uXfltFvP2uwL1QPo) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 1:36 |
+| 317 | [Yacht Master \(feat\. 2 Chainz & Swae Lee\)](https://open.spotify.com/track/2UKUMOxiwFJp2BOgrNbgyz) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Swae Lee](https://open.spotify.com/artist/1zNqQNIdeOUZHb8zbZRFMX), [2 Chainz](https://open.spotify.com/artist/17lzZA2AlOHwCwFALHttmp) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 3:12 |
+| 318 | [9 Times Out Of 10 \(feat\. Ty Dolla $ign\)](https://open.spotify.com/track/3ZHX7RLbVX74s6Ll2laUQf) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 3:32 |
+| 319 | [Drop Out \(feat\. Jimmy Prime\)](https://open.spotify.com/track/0qeoC4louCVDEzH6BGRx03) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [Jimmy Prime](https://open.spotify.com/artist/4FtU90cHXNvErDdCM5ibqi) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 3:12 |
+| 320 | [Roller Coasters \(feat\. 24Hrs\)](https://open.spotify.com/track/6tRJg1RVmzcHRnLbANjyuc) | [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC), [24hrs](https://open.spotify.com/artist/4isewEHTP7Az2QheDdBQ6J) | [Keep God First \(10 Year Anniversary\)](https://open.spotify.com/album/3WdvlVAuu4m4zsOSKeWsxS) | 2:36 |
 
-Snapshot ID: `AcjzzgAAAAC5GP7f8NMPnISHb/RsAfnc`
+Snapshot ID: `Acj6NgAAAADJs3aHL+o/Hf7Thg6Qw++D`

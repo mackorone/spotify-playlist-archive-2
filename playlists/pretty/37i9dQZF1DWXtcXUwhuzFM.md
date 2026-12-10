@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Averagekidluke & Vesala, NOTO, Lilja Lundén..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,264 likes - 52 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,256 likes - 52 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -61,4 +61,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 51 | [One More Time \(feat\. Krista Siegfrids\)](https://open.spotify.com/track/44aZFvAQqBDIPZPAGUxG5s) | [DJ Oku Luukkainen](https://open.spotify.com/artist/0oOzqM7AYuqx34YGcfaSao), [Basic Element](https://open.spotify.com/artist/30LHVVkGfgsyMZB8vjUwpZ), [Krista Siegfrids](https://open.spotify.com/artist/5bqU2hCGu9WZW4HfKiNH39) | [Greatest Hits](https://open.spotify.com/album/2J62YIlYmmQV6CMRwtKW4u) | 3:00 |
 | 52 | [Can't You See](https://open.spotify.com/track/6FKI639ARM9k00d1T0f8Va) | [Prof\. Stranger](https://open.spotify.com/artist/10oCYNVAWe1XK0Ui8sgzgp) | [Can't You See](https://open.spotify.com/album/2N6XnufTMUMCe5SIhVpp2s) | 3:33 |
 
-Snapshot ID: `AAAAALN29A9m4TaBT2oOiTiOZw72+kcM`
+Snapshot ID: `AAAAAB/GNDebmppSsCs3vK1TxPfDAOrd`

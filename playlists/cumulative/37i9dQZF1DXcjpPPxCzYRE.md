@@ -4,7 +4,7 @@
 
 > Música tranquila para evadirse.
 
-604 songs - 1 day 10 hr 7 min
+605 songs - 1 day 10 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -314,7 +314,7 @@
 | [Life In The Time](https://open.spotify.com/track/4Cj6hfQwoGvJPfiNyNG5eV) | [Ben Howard](https://open.spotify.com/artist/5schNIzWdI9gJ1QRK8SBnc) | [Life In The Time](https://open.spotify.com/album/30r6TlQJHRQOeC1iq8rAWS) | 3:30 | 2023-06-09 | 2023-07-23 |
 | [Life Is A Movie](https://open.spotify.com/track/5wLORt31zVolrz4fvekc9P) | [TRISTÁN!](https://open.spotify.com/artist/4XWTmdheb3gjg0P3tNQwT0) | [Life Is A Movie](https://open.spotify.com/album/3IJhzIBopdSE70xsu1RthO) | 3:01 | 2025-02-25 | 2025-06-08 |
 | [Like You](https://open.spotify.com/track/6sVI9FHyt9hfcHOOTDKOK6) | [Xenia](https://open.spotify.com/artist/4A4iJY0b5mySlZkZveuuPR) | [Like You](https://open.spotify.com/album/3AodZkuHP0JGLslBdE3ozw) | 2:14 | 2026-03-13 | 2026-04-10 |
-| [Limão](https://open.spotify.com/track/0ND0hIRaK0GfPYIqELyp2Z) | [navxja](https://open.spotify.com/artist/1H5AZwBOL8ETpshyqPvYQh) | [Limão](https://open.spotify.com/album/4zNnHX6IxlhzI5TMXKxgow) | 3:37 | 2025-09-18 |  |
+| [Limão](https://open.spotify.com/track/0ND0hIRaK0GfPYIqELyp2Z) | [navxja](https://open.spotify.com/artist/1H5AZwBOL8ETpshyqPvYQh) | [Limão](https://open.spotify.com/album/4zNnHX6IxlhzI5TMXKxgow) | 3:37 | 2025-09-18 | 2026-12-10 |
 | [Lista de deseos](https://open.spotify.com/track/7r0X1bQXJbZFxttpw3VXG5) | [Medianoche](https://open.spotify.com/artist/0cdMQNFIPkvbCvtapjvbkk) | [Lista de deseos](https://open.spotify.com/album/2wADzv1uyKI64HIC7B2FWL) | 3:16 | 2025-09-18 | 2026-10-14 |
 | [Livin´ On a Prayer](https://open.spotify.com/track/33wSIvyZvFVzOap7H89JMG) | [Softband](https://open.spotify.com/artist/7KS4igpkjzmjCn4nhTnhhV) | [Acoustic Hits](https://open.spotify.com/album/2QL3fVo50dTiXdvmCc1I9q) | 3:48 | 2024-04-11 | 2025-09-19 |
 | [Llévame](https://open.spotify.com/track/4uxTvwFypCgeL7VT7V5NZh) | [Leanys](https://open.spotify.com/artist/0e1Zih19iuVEnhZPOuqL9V) | [Llévame](https://open.spotify.com/album/1XweC6MnJea3Pz9jlLImji) | 3:28 | 2025-03-31 | 2025-06-03 |
@@ -536,6 +536,7 @@
 | [The Echo & The Shadow](https://open.spotify.com/track/6FytDcO847O1h7JlWbY838) | [The Well Pennies](https://open.spotify.com/artist/1bkuqagwavNQJVWEmYDoQi) | [Endlings](https://open.spotify.com/album/5v6P6f9bt9tBOUXzuMoVEC) | 3:48 | 2023-08-18 |  |
 | [The Great Unknown](https://open.spotify.com/track/7CeJuYHjC7wmtwMWBDKcvV) | [Mighty Oaks](https://open.spotify.com/artist/5AVJt6VYXT4hMRP8D3MRAC) | [Dreamers](https://open.spotify.com/album/56iF3zN01TJO6yhr1HCVfA) | 4:12 | 2024-04-11 |  |
 | [the man](https://open.spotify.com/track/6OTVvKhi3Wb16TEiQEokrs) | [de clair.](https://open.spotify.com/artist/0XcoKb34hnRUc4u9agLp6o) | [the man](https://open.spotify.com/album/5c4WcxUUeJNjIkGfylXRBI) | 2:39 | 2024-04-11 | 2024-06-17 |
+| [The Skinny Horse](https://open.spotify.com/track/5kx4SgkrPuXauaiFetQMSh) | [Adam Guerrero](https://open.spotify.com/artist/3GJmCYBp0vJTVDDi5Vd9wn) | [The Skinny Horse](https://open.spotify.com/album/6DZl3IA9JokRKbzGz4gzG0) | 1:46 | 2026-12-03 |  |
 | [The Spark](https://open.spotify.com/track/1jkBuvWI9IGEz9thXiKOlP) | [Joshua Hyslop](https://open.spotify.com/artist/1I7oHjCjMrMUz66v67yJJu) | [In Deepest Blue \(Bonus Track Version\)](https://open.spotify.com/album/6xWGNnipxLJCfRPPB9e9Iy) | 3:21 | 2022-11-11 | 2023-05-24 |
 | [THINGS BEHIND THINGS BEHIND THINGS](https://open.spotify.com/track/2kyL1eP0mluFHYlAwKySzj) | [Bon Iver](https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ) | [SABLE,](https://open.spotify.com/album/2Cwxsws0uZcu61gliYLOEm) | 3:20 | 2025-01-10 | 2025-06-20 |
 | [Things You Can't Change](https://open.spotify.com/track/4PBz2XQqKs9KICMO69iaiH) | [Rhys Lewis](https://open.spotify.com/artist/4T2k9bgIoC8bbqjqiEl9vZ) | [In Between Minds](https://open.spotify.com/album/5tsh7OJm1nTJeWpkbTA0sC) | 3:19 | 2022-11-11 | 2023-07-07 |

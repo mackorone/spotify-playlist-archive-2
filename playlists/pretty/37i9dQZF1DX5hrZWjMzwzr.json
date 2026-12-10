@@ -1,12 +1,12 @@
 {
   "description": "Nagrody rozdane! Pos\u0142uchaj zwyci\u0119zc\u00f3w i  nominowanych utwor\u00f3w w kategorii singiel roku. ",
-  "num_followers": 11561,
+  "num_followers": 11559,
   "original_name": "Popkillery 2026: Singiel Roku",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJrwHg98V5VYBC4G4ViC5wvJepzd",
+  "snapshot_id": "AAAAALWH+zRaV1gmUS8VkCudFqdHoIop",
   "tracks": [
     {
       "added_at": "2026-04-09 22:12:46",
@@ -583,26 +583,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "Quattro",
-        "url": "https://open.spotify.com/album/264RetMxM0ihGubycm2Y4L"
-      },
-      "artists": [
-        {
-          "name": "Kabe",
-          "url": "https://open.spotify.com/artist/4Q3xLVaD2uBZGVxmCYuSkt"
-        },
-        {
-          "name": "Opiat",
-          "url": "https://open.spotify.com/artist/001oyhl94fb7YKL6fVqHOo"
-        }
-      ],
-      "duration_ms": 177933,
-      "name": "Quattro",
-      "url": "https://open.spotify.com/track/0lMpZ1eELPt7WENvcei807"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "W co ja si\u0119 wjeba\u0142em - Nowe Rozdanie | S1",
         "url": "https://open.spotify.com/album/6PnfYYqAiGUgPr1JV8zPQ8"
       },
@@ -631,6 +611,26 @@
       "duration_ms": 186929,
       "name": "W co ja si\u0119 wjeba\u0142em - Nowe Rozdanie | S1",
       "url": "https://open.spotify.com/track/5LreD4p6buqBGNwV84YsZb"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "Quattro",
+        "url": "https://open.spotify.com/album/264RetMxM0ihGubycm2Y4L"
+      },
+      "artists": [
+        {
+          "name": "Kabe",
+          "url": "https://open.spotify.com/artist/4Q3xLVaD2uBZGVxmCYuSkt"
+        },
+        {
+          "name": "Opiat",
+          "url": "https://open.spotify.com/artist/001oyhl94fb7YKL6fVqHOo"
+        }
+      ],
+      "duration_ms": 177933,
+      "name": "Quattro",
+      "url": "https://open.spotify.com/track/0lMpZ1eELPt7WENvcei807"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1135,26 +1135,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "LET'S DANCE MIXTAPE",
-        "url": "https://open.spotify.com/album/7bITUtLMeiSWGM6RzZjpu6"
-      },
-      "artists": [
-        {
-          "name": "AG",
-          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
-        },
-        {
-          "name": "lohleq",
-          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
-        }
-      ],
-      "duration_ms": 124833,
-      "name": "STYL POPPIN",
-      "url": "https://open.spotify.com/track/2ifECaZoMt964XTfJpfKOe"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "Rajzefiber",
         "url": "https://open.spotify.com/album/1zySj2zrLpCvz5B9ruqpse"
       },
@@ -1175,6 +1155,26 @@
       "duration_ms": 188181,
       "name": "Nie \u015api\u0119",
       "url": "https://open.spotify.com/track/1n8PfVTsFblQrdcWHIRNfC"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "LET'S DANCE MIXTAPE",
+        "url": "https://open.spotify.com/album/7bITUtLMeiSWGM6RzZjpu6"
+      },
+      "artists": [
+        {
+          "name": "AG",
+          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
+        },
+        {
+          "name": "lohleq",
+          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
+        }
+      ],
+      "duration_ms": 124833,
+      "name": "STYL POPPIN",
+      "url": "https://open.spotify.com/track/2ifECaZoMt964XTfJpfKOe"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1255,6 +1255,26 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
+        "name": "3",
+        "url": "https://open.spotify.com/album/22SiXjbw6WwEpXowkjl8zo"
+      },
+      "artists": [
+        {
+          "name": "VBS",
+          "url": "https://open.spotify.com/artist/6dLmkDJ0rahtzUgcpUyxGQ"
+        },
+        {
+          "name": "Kwiatek HAZE",
+          "url": "https://open.spotify.com/artist/4q06j2wJJG6LmjdDg2O4pk"
+        }
+      ],
+      "duration_ms": 200354,
+      "name": "DAW",
+      "url": "https://open.spotify.com/track/5P4uwcftTRTxywyscGVfHJ"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
         "name": "RAPUJ KURWO (BEDOES DISS)",
         "url": "https://open.spotify.com/album/6cdw3VdG2rPjpRx7VNcy9R"
       },
@@ -1287,26 +1307,6 @@
       "duration_ms": 144468,
       "name": "Samiec beta",
       "url": "https://open.spotify.com/track/063bdnZfIfQ9Kya60Fv8um"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
-        "name": "3",
-        "url": "https://open.spotify.com/album/22SiXjbw6WwEpXowkjl8zo"
-      },
-      "artists": [
-        {
-          "name": "VBS",
-          "url": "https://open.spotify.com/artist/6dLmkDJ0rahtzUgcpUyxGQ"
-        },
-        {
-          "name": "Kwiatek HAZE",
-          "url": "https://open.spotify.com/artist/4q06j2wJJG6LmjdDg2O4pk"
-        }
-      ],
-      "duration_ms": 200354,
-      "name": "DAW",
-      "url": "https://open.spotify.com/track/5P4uwcftTRTxywyscGVfHJ"
     },
     {
       "added_at": "2026-04-09 22:12:46",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2026-04-09 22:12:46",
       "album": {
-        "name": "Wszystkim Czym Chcesz",
-        "url": "https://open.spotify.com/album/1kbMxFfZKogWufKQMWhM6a"
-      },
-      "artists": [
-        {
-          "name": "wane",
-          "url": "https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh"
-        }
-      ],
-      "duration_ms": 74629,
-      "name": "Wszystkim Czym Chcesz",
-      "url": "https://open.spotify.com/track/3piNWwmgQXO4YzamCZQcTh"
-    },
-    {
-      "added_at": "2026-04-09 22:12:46",
-      "album": {
         "name": "Czwarta Rano",
         "url": "https://open.spotify.com/album/6U5SqvclMhXUaI0lWlJxgp"
       },
@@ -1419,6 +1403,22 @@
       "duration_ms": 160851,
       "name": "Czwarta Rano",
       "url": "https://open.spotify.com/track/3GMbyrZOt6OsEq8id8jU4h"
+    },
+    {
+      "added_at": "2026-04-09 22:12:46",
+      "album": {
+        "name": "Wszystkim Czym Chcesz",
+        "url": "https://open.spotify.com/album/1kbMxFfZKogWufKQMWhM6a"
+      },
+      "artists": [
+        {
+          "name": "wane",
+          "url": "https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh"
+        }
+      ],
+      "duration_ms": 74629,
+      "name": "Wszystkim Czym Chcesz",
+      "url": "https://open.spotify.com/track/3piNWwmgQXO4YzamCZQcTh"
     },
     {
       "added_at": "2026-04-09 22:12:46",

@@ -1,12 +1,12 @@
 {
   "description": "Your favorite pop songs, classically reimagined.",
-  "num_followers": 1029310,
+  "num_followers": 1029284,
   "original_name": "Pop Goes Classical",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHxjryi1nzU0pfX23zNblhpNbfui",
+  "snapshot_id": "AAAAAAZ+b0BVqdmbCHTgmbIH5Ynz7Hnp",
   "tracks": [
     {
       "added_at": "2026-11-27 04:01:02",
@@ -71,10 +71,6 @@
         "url": "https://open.spotify.com/album/6GqWEiG7xcQsKiYuSdUuMY"
       },
       "artists": [
-        {
-          "name": "Joni Mitchell",
-          "url": "https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve"
-        },
         {
           "name": "Steven Osborne",
           "url": "https://open.spotify.com/artist/23G1DjI5kQBbjOaLbUONgK"

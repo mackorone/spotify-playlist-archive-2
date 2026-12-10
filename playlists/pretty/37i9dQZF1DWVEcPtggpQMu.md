@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 
 > Only the hottest South African rap\. <br/>Cover: Thato Saul
 
-[Spotify](https://open.spotify.com/user/spotify) - 121,892 likes - 100 songs - 5 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 121,929 likes - 100 songs - 5 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 | 99 | [for my dawgs](https://open.spotify.com/track/3sMKZMUWOc8F5U4vAcTWfr) | [Amarii](https://open.spotify.com/artist/3gKOKbH38pzUAC6c0ybcCY) | [for my dawgs](https://open.spotify.com/album/7KoWVuHqvnQQ0wLU44B68u) | 2:02 |
 | 100 | [ASKIES, ASKIES](https://open.spotify.com/track/44nCEL0ISsDqvGV8cLb4uo) | [Herc Cut The Lights](https://open.spotify.com/artist/0VhIHga32pr5ME5Eb8WXcP), [Priddy Ugly](https://open.spotify.com/artist/04bckYvJEXGoKmBWW9leSz) | [ASKIES, ASKIES](https://open.spotify.com/album/2EoTA6josoEKcUhXjVC1VF) | 2:33 |
 
-Snapshot ID: `AAAAADSg0n1zahtWZ8c8ggld4miam2gu`
+Snapshot ID: `AAAAACKV3mAYSBGPOqGBAM2CWJC3NDkc`

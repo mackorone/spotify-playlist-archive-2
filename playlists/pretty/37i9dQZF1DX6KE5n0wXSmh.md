@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6KE5n0wXSmh.md) - [plain]
 
 > Our Rock editors' picks of the very best rock, alternative, metal and punk songs of last month\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,677 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,697 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6KE5n0wXSmh.md) - [plain]
 | 49 | [Remedy](https://open.spotify.com/track/0WxTlVZ766YSMmXvWZv4dL) | [FFO: Chillin](https://open.spotify.com/artist/38WvayVX9Fd5CmQwSIAVWL) | [High Horse](https://open.spotify.com/album/3xGmVML0lDNH7dKnFRm0F0) | 2:08 |
 | 50 | [Threads](https://open.spotify.com/track/2ef3FqqLb4MVMrj79r1CUY) | [Bite My Tongue](https://open.spotify.com/artist/7CbAVTK8CqlzZVUpFtNo0k) | [This Is Never Gonna Last](https://open.spotify.com/album/1qE8Aj22yErpHlvS4f1GZS) | 3:59 |
 
-Snapshot ID: `AAAAADhJxdUlFsPXTckZVCuCoF2+H9J9`
+Snapshot ID: `AAAAAHpIL9ZhASaVwQMK1yNmMpJwHuOE`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6yQB7bkflag.md) - [plain]
 
 > Lagu\-lagu teranyar yang akan menjadi favoritmu selanjutnya\. Cover: Slayyyter
 
-[Spotify](https://open.spotify.com/user/spotify) - 113,962 likes - 90 songs - 5 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 113,935 likes - 90 songs - 5 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6yQB7bkflag.md) - [plain]
 | 89 | [TOO SOON \(feat\. Babyface\)](https://open.spotify.com/track/1FcuNoGjKXQ7XvwuV0B9ke) | [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ), [Babyface](https://open.spotify.com/artist/3aVoqlJOYx31lH1gibGDt3) | [Sweet Action II](https://open.spotify.com/album/37s3KcWi2HUuBOsfhRBXh4) | 2:21 |
 | 90 | [Hey, People](https://open.spotify.com/track/0dQbsj0KMwoaa5xzzx4nwK) | [James Blunt](https://open.spotify.com/artist/7KMqksf0UMdyA0UCf4R3ux) | [Airplane Mode](https://open.spotify.com/album/379McNO5sSbweTq3tZi68P) | 3:40 |
 
-Snapshot ID: `AAAAAK9RNeLL+9s5TFznbMp7QJnY9EJt`
+Snapshot ID: `AAAAADbFLJfiex7I86LOTHVaI6MKRsg2`

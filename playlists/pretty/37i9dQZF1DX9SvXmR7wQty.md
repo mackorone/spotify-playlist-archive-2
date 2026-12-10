@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 
 > Du neuf, du bon, du  <a href="https://open.spotify.com/genre/0JQ5DAqbMKFAH7OEQjCEex">franco</a> !  avec miki, Roxane Bruneau, Classe Moyenne, Angèle, Feu! Chatterton, Fléau Dicaprio, Les Trois Accords, miki, et plus!
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,342 likes - 98 songs - 4 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,337 likes - 98 songs - 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -107,4 +107,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 | 97 | [De la poussière sur les bottes](https://open.spotify.com/track/2axHRgVIqP8nJSsmPeiSKe) | [Bouleau Gagnon](https://open.spotify.com/artist/4pYZ1MdJavaYtXR8IMAVKE) | [La traverse](https://open.spotify.com/album/1FqY2PFo064KRZU4gWTNIO) | 3:25 |
 | 98 | [Je serai là](https://open.spotify.com/track/0Heg2azWjg7y0wJU2fq4QF) | [Bonne nuit, chérie](https://open.spotify.com/artist/7ug7YjtHvqyA1QY2tRfjC9), [Van Carton](https://open.spotify.com/artist/5jXef6fvFEv3lpdZNbMsSc) | [Je serai là](https://open.spotify.com/album/43xgxG7Gw9QJXh1PJKWciF) | 3:41 |
 
-Snapshot ID: `AAAAALN9VRSOY6MQxcjFgBimFT9XDAtn`
+Snapshot ID: `AAAAAIPTBRGSLvvaUFDPrrKKQ3wY+rSa`

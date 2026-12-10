@@ -4,7 +4,7 @@
 
 > your cheat sheet for all that's on the rise in alt/rock\. Cover: Esmeralda Road
 
-4,491 songs - 10 day 2 hr 41 min
+4,492 songs - 10 day 2 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -4272,6 +4272,7 @@
 | [Wasteman](https://open.spotify.com/track/6eaT24I2d7nfLLFiGx2Dco) | [Nautics](https://open.spotify.com/artist/0r9IcImlPkFnyRuypiDR6G) | [Wasteman](https://open.spotify.com/album/6Bec9bTpLs8b4dJQfPfPP4) | 3:04 | 2026-02-27 | 2026-04-18 |
 | [Wasterpiece](https://open.spotify.com/track/0SxY0AzOnS96W8qAvD2dAc) | [The Kills](https://open.spotify.com/artist/5BYuBzqmTXwUDw2rYkwExr) | [Wasterpiece](https://open.spotify.com/album/1OgkglNXgSMZsMzSlDjOAg) | 3:11 | 2023-10-27 | 2023-11-18 |
 | [Wasting Time](https://open.spotify.com/track/2dyfiq5cuKr4fJEJP9GP53) | [Raue](https://open.spotify.com/artist/0N3GaGdqGJYLZTa6L04tuI) | [...Or Forever Hold Your Peace](https://open.spotify.com/album/0lSOXNInz6sk3PYHa8wL6R) | 2:37 | 2024-05-17 | 2024-06-22 |
+| [Watch Me Bleed](https://open.spotify.com/track/3EhyhKeJPfRNx9yoPVQbSp) | [Meter](https://open.spotify.com/artist/5u883ydIc0OqMhplMjdSAE) | [Testing My Patience](https://open.spotify.com/album/41Ul6JM9deWxwwdz1fgMTZ) | 4:03 | 2026-12-09 |  |
 | [Watch You Go](https://open.spotify.com/track/6VD9nT0dBYokELI1MEYBDt) | [The Story So Far](https://open.spotify.com/artist/6meTcQ79DrfkIuSLPZkpBg) | [I Want To Disappear](https://open.spotify.com/album/3E6iXP2MtzpyhgFmeB4vyo) | 2:10 | 2024-06-21 | 2024-07-27 |
 | [WATCHDOG](https://open.spotify.com/track/2dCUhwM0A5Md3NsS2YAztF) | [Mind’s Eye](https://open.spotify.com/artist/4o6dCIkmONTJL0ByDDUNYd) | [RUN LIKE HELL](https://open.spotify.com/album/2FRwLkLVppCojILhRzYDKW) | 2:53 | 2025-09-26 | 2025-12-20 |
 | [Water for Nothing](https://open.spotify.com/track/2QxODPfzF1MM3NW7R0MAWQ) | [Glom](https://open.spotify.com/artist/0OY528sf5HGsPB2xi8BJ4H) | [Water for Nothing](https://open.spotify.com/album/6jxwsvbgJYctMwM5FxhRlo) | 2:55 | 2026-11-13 |  |

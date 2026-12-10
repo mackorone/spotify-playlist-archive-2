@@ -1,12 +1,12 @@
 {
   "description": "Life sucks...i need some rock!",
-  "num_followers": 304875,
+  "num_followers": 304877,
   "original_name": "Anger Management",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAG32QlqqcgAsCjCw9cGtMf3QoiL",
+  "snapshot_id": "AAAAAK7kKqp6pL3jO2/pLW+bKIZM0HJ+",
   "tracks": [
     {
       "added_at": "2024-12-03 09:27:47",
@@ -259,22 +259,6 @@
     {
       "added_at": "2024-12-03 09:27:47",
       "album": {
-        "name": "Getting Away With Murder",
-        "url": "https://open.spotify.com/album/1OO7kdJ4OzWbjcroJEpfTH"
-      },
-      "artists": [
-        {
-          "name": "Papa Roach",
-          "url": "https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X"
-        }
-      ],
-      "duration_ms": 191372,
-      "name": "Getting Away With Murder",
-      "url": "https://open.spotify.com/track/40dHZ1HyySmu9FmTINRbqM"
-    },
-    {
-      "added_at": "2024-12-03 09:27:47",
-      "album": {
         "name": "Appeal To Reason",
         "url": "https://open.spotify.com/album/4ebodSLpRqbuQjpGlDZglH"
       },
@@ -287,6 +271,22 @@
       "duration_ms": 222453,
       "name": "Re-Education (Through Labor)",
       "url": "https://open.spotify.com/track/6c1Bdvp208X0jbLmFnWbkC"
+    },
+    {
+      "added_at": "2024-12-03 09:27:47",
+      "album": {
+        "name": "Getting Away With Murder",
+        "url": "https://open.spotify.com/album/1OO7kdJ4OzWbjcroJEpfTH"
+      },
+      "artists": [
+        {
+          "name": "Papa Roach",
+          "url": "https://open.spotify.com/artist/4RddZ3iHvSpGV4dvATac9X"
+        }
+      ],
+      "duration_ms": 191372,
+      "name": "Getting Away With Murder",
+      "url": "https://open.spotify.com/track/40dHZ1HyySmu9FmTINRbqM"
     },
     {
       "added_at": "2024-12-03 09:27:47",
@@ -843,22 +843,6 @@
     {
       "added_at": "2024-12-03 09:27:47",
       "album": {
-        "name": "Oh No!!!",
-        "url": "https://open.spotify.com/album/4tZXu9mrH5lukHf9ujbSUp"
-      },
-      "artists": [
-        {
-          "name": "grandson",
-          "url": "https://open.spotify.com/artist/4ZgQDCtRqZlhLswVS6MHN4"
-        }
-      ],
-      "duration_ms": 215035,
-      "name": "Oh No!!!",
-      "url": "https://open.spotify.com/track/1hHn2SG7j8Ux61wWiUcXPq"
-    },
-    {
-      "added_at": "2024-12-03 09:27:47",
-      "album": {
         "name": "AB III",
         "url": "https://open.spotify.com/album/5k9IKUeX7Czrh9BzhUGT86"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 253720,
       "name": "Isolation",
       "url": "https://open.spotify.com/track/5G2c0FDSToVnmhrk9EJuv2"
+    },
+    {
+      "added_at": "2024-12-03 09:27:47",
+      "album": {
+        "name": "Oh No!!!",
+        "url": "https://open.spotify.com/album/4tZXu9mrH5lukHf9ujbSUp"
+      },
+      "artists": [
+        {
+          "name": "grandson",
+          "url": "https://open.spotify.com/artist/4ZgQDCtRqZlhLswVS6MHN4"
+        }
+      ],
+      "duration_ms": 215035,
+      "name": "Oh No!!!",
+      "url": "https://open.spotify.com/track/1hHn2SG7j8Ux61wWiUcXPq"
     },
     {
       "added_at": "2024-12-03 09:27:47",
@@ -1435,22 +1435,6 @@
     {
       "added_at": "2024-12-03 09:27:47",
       "album": {
-        "name": "Sunday / Medicine",
-        "url": "https://open.spotify.com/album/3vVBTMmnaRBkJacdaY1sl1"
-      },
-      "artists": [
-        {
-          "name": "Narrow Head",
-          "url": "https://open.spotify.com/artist/4g6ODwOQYRZLsP89kEoBIu"
-        }
-      ],
-      "duration_ms": 256466,
-      "name": "Medicine",
-      "url": "https://open.spotify.com/track/0J2Xun0cRXE37bEzL9JQHB"
-    },
-    {
-      "added_at": "2024-12-03 09:27:47",
-      "album": {
         "name": "Fail You",
         "url": "https://open.spotify.com/album/61vbfezZOW5EoWGZjQFqur"
       },
@@ -1463,6 +1447,22 @@
       "duration_ms": 186052,
       "name": "Fail You",
       "url": "https://open.spotify.com/track/5TJY2hDoYeTjUrOlXFwK8c"
+    },
+    {
+      "added_at": "2024-12-03 09:27:47",
+      "album": {
+        "name": "Sunday / Medicine",
+        "url": "https://open.spotify.com/album/3vVBTMmnaRBkJacdaY1sl1"
+      },
+      "artists": [
+        {
+          "name": "Narrow Head",
+          "url": "https://open.spotify.com/artist/4g6ODwOQYRZLsP89kEoBIu"
+        }
+      ],
+      "duration_ms": 256466,
+      "name": "Medicine",
+      "url": "https://open.spotify.com/track/0J2Xun0cRXE37bEzL9JQHB"
     },
     {
       "added_at": "2024-12-03 09:27:47",

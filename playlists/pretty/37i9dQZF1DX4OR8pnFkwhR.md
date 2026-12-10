@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4OR8pnFkwhR.md) - [plain]
 
 > Spotifyが注目するニューカマー・プレイリスト。 Cover: SATOH
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,277 likes - 60 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,279 likes - 60 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4OR8pnFkwhR.md) - [plain]
 | 59 | [maindish\(me@\)](https://open.spotify.com/track/3NwfrTZZSeXEtnB1RcZEFw) | [Geloomy](https://open.spotify.com/artist/21NKv3DBcDuDjOCxipK7KK) | [MENU](https://open.spotify.com/album/0c0QYzga2gli6lmA03bWav) | 3:07 |
 | 60 | [Semishigure](https://open.spotify.com/track/6r1byZ4FjUUO0WXFn54JzQ) | [Maverick Mom](https://open.spotify.com/artist/6NNwLjvIy9AnM3EJ9w0Pbb) | [Semishigure](https://open.spotify.com/album/4XSX01sFZZ5MhNeuSayivT) | 4:07 |
 
-Snapshot ID: `AAAAAODKsazHnJBru2jzEexMwty4/Ew7`
+Snapshot ID: `AAAAAJbOB9hnsrLz52N/zIDctUoNd6cU`

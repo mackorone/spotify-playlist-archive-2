@@ -4,7 +4,7 @@
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;6APhyezi0mduQmsYIurjeg
 
-647 songs - 1 day 15 hr 12 min
+648 songs - 1 day 15 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -331,6 +331,7 @@
 | [Like It or Not](https://open.spotify.com/track/1f3qXwfGyOtBDqpXH1bBSe) | [Private Party](https://open.spotify.com/artist/1Nelw0xdSyeJOqMhjL4IkL) | [Like It or Not](https://open.spotify.com/album/67v7EdBMd9ZC2Ym9frnWVd) | 3:12 | 2023-03-25 |  |
 | [Little Bird](https://open.spotify.com/track/3wQzsUPqKEly3Eg7sc15dC) | [Tom Markey](https://open.spotify.com/artist/72jot9x20bkvfxFVjs4xNJ) | [Little Bird](https://open.spotify.com/album/0NvL8Q1EtDZR5wzBsnj2O2) | 3:22 | 2025-03-29 |  |
 | [Little Jolie](https://open.spotify.com/track/3OxnFROm8zegbkLGCRBO6r) | [Pär Stenström](https://open.spotify.com/artist/470csy88vVgW8gLUuVAhva) | [Little Jolie](https://open.spotify.com/album/650ORU2g86Iq53ZTVswtQ8) | 4:01 | 2026-06-29 |  |
+| [Lobo Enjaulado](https://open.spotify.com/track/1Emlppibbbk0q4dwzbdGMr) | [P.R.O.A.](https://open.spotify.com/artist/6cMptGtvHkjH88qP0s57eO) | [Lobo Enjaulado](https://open.spotify.com/album/63rBMmyVAlIWjCJGGa7ySM) | 6:05 | 2026-12-10 |  |
 | [Lockdown](https://open.spotify.com/track/7dNNncnaQ8cr5ECcujXd3H) | [The Ratskins](https://open.spotify.com/artist/6ge5wjSR7ea1mgxcodIF8V) | [Lockdown](https://open.spotify.com/album/4xh6tIrwnMUuOCCyvceBcP) | 2:05 | 2025-03-15 |  |
 | [Long Time Side Effects](https://open.spotify.com/track/3eMgZKrfFolwoDlxQRHCmP) | [Cat and the Underdogs](https://open.spotify.com/artist/2EC0c7ACeBqm0WQf3TBuG4) | [Punk Rock Overdrive](https://open.spotify.com/album/7xX9yYzGiF9KbrGFONEnpa) | 1:48 | 2023-03-26 |  |
 | [Long Walk Home](https://open.spotify.com/track/0THpAKif54ZY03WA93YQHe) | [Colider](https://open.spotify.com/artist/69s9BHfKknFYjpRwml8BAf) | [Long Walk Home](https://open.spotify.com/album/0axMqYmSod8cxl64QQoBHE) | 3:38 | 2026-11-17 |  |

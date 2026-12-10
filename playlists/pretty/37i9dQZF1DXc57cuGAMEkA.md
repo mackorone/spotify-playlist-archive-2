@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Ayumu Imazu, SIENNA SPIRO, Slayyyter, ATEEZ and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 176,502 likes - 77 songs - 4 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,494 likes - 77 songs - 4 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -86,4 +86,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 | 76 | [waiting at the peak](https://open.spotify.com/track/4XTexsYUm3ywxma0Fxeyn2) | [Sara Miä](https://open.spotify.com/artist/1bEe7EFDaAfVcBzu8JKJrV) | [waiting at the peak](https://open.spotify.com/album/0XxjUNQL7E2TqX53rEpa1N) | 2:06 |
 | 77 | [Don’t Recede](https://open.spotify.com/track/4ubUuPlaG6JQRanadM496K) | [Damon Locks & D\-Composed](https://open.spotify.com/artist/36jfihHS19zoqMFzz6Nn29), [Monique Golding](https://open.spotify.com/artist/3jHleQFPEqkhLSYcUXL5Ma) | [Dawning](https://open.spotify.com/album/4snfmFJsuO64z0Dk1Wii7w) | 6:31 |
 
-Snapshot ID: `AAAAAIOLNBxkCt0vpQrp70gAnaU/wyWc`
+Snapshot ID: `AAAAADHsoHjypnCJgKOgvhQgftK92daU`

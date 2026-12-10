@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVGjWxwGtpup.md) - [plain]
 
 > Tous les hits latino du moment sont ici\. Photo : Ozuna x De La Rose
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,682 likes - 50 songs - 2 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,681 likes - 50 songs - 2 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVGjWxwGtpup.md) - [plain]
 | 49 | [pikito pikito](https://open.spotify.com/track/5cqtbeHYOKTb687NsG4sp3) | [Ricky Martin](https://open.spotify.com/artist/7slfeZO9LsJbWgpkIoXBUJ), [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1) | [pikito pikito](https://open.spotify.com/album/0hy02gZ63hkLSnoQsuGEKB) | 3:00 |
 | 50 | [SOY MEJOR 2.0](https://open.spotify.com/track/0rBmgEXrNfd0Qa9xEDvn6X) | [Kristina](https://open.spotify.com/artist/07Z7bvJe6gxi40UxVpuEL1), [Quevedo](https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K), [Came Beats](https://open.spotify.com/artist/6Q3ske8DX705YojfAgidez) | [SOY MEJOR 2.0](https://open.spotify.com/album/0fFEVpZeqiwDXNThou56Lc) | 3:19 |
 
-Snapshot ID: `AAAAABYKLGFUT/zv4kTuhcxWkMbjaFw3`
+Snapshot ID: `AAAAAHClMUeHf3xj6puGwkMGVEmw76BC`

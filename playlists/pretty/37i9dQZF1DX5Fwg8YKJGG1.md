@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Fwg8YKJGG1.md) - [plain]
 
 > Christmas favourites played on music box and glockenspiel.
 
-[Spotify](https://open.spotify.com/user/spotify) - 19,945 likes - 47 songs - 1 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,964 likes - 47 songs - 1 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,4 +56,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Fwg8YKJGG1.md) - [plain]
 | 46 | [A Virgin Unspotted](https://open.spotify.com/track/0fGjPi24GHm1SGlFUf9WZ4) | [Christoff Joyce](https://open.spotify.com/artist/037q0CFVlvZlDQ0XB7Z9s4) | [A Virgin Unspotted](https://open.spotify.com/album/0PWYXmLRDzfioIjROKABnE) | 1:19 |
 | 47 | [Feliz Navidad](https://open.spotify.com/track/6MJpv7POTvRHO1KYlgfSK7) | [Juan Mergilla](https://open.spotify.com/artist/2ZOuDHSAh86zcZITUBggDR) | [Feliz Navidad](https://open.spotify.com/album/7l2ZT8qvOA78NLxorH5cBc) | 2:06 |
 
-Snapshot ID: `AAAAAHlFaWfOdU5PDOpdTuQMZ/ObsiUz`
+Snapshot ID: `AAAAAC8KzoC7xU/gBpltLjpTZ8yu0sKH`

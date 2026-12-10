@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSxnGhnykt9Y.md) - [plain]
 
 > Some of the most influential and innovative voices in afrobeats, afropop, amapiano, hiplife and everything in between, from earliest acts to newest stars\. <br/><br/>Cover: Lady Du
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,814 likes - 80 songs - 3 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,847 likes - 80 songs - 3 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSxnGhnykt9Y.md) - [plain]
 | 79 | [D GA](https://open.spotify.com/track/2TxXO0GXIOCHkwRR35q4vP) | [LinLin](https://open.spotify.com/artist/1D7nUBd4i2mrVpmLQmHI0n), [Theodora](https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2) | [D GA](https://open.spotify.com/album/2EDrkvEVqIClNvvqLc4xT6) | 3:00 |
 | 80 | [Don't Want](https://open.spotify.com/track/1a4kuAuM9rMX49yalPL3at) | [Solana](https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR) | [Girl From The West](https://open.spotify.com/album/4frT3p7rhaAyLgtRSIO2U2) | 2:37 |
 
-Snapshot ID: `AAAAAJGSXp1EHB78kHG+3zsa+S8HsFMQ`
+Snapshot ID: `AAAAAIKTVTzczXJbXNhsFSk7diJSqmXw`

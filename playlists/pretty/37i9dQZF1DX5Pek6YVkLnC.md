@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Pek6YVkLnC.md) - [plain]
 
 > P fkn R\. The many sounds of the island 🇵🇷<br/>Cover: FANTA ROSARIO
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,281 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,271 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,9 +54,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Pek6YVkLnC.md) - [plain]
 | 44 | [Gati](https://open.spotify.com/track/7nQzmlFBLW64QVoH2QhVs8) | [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo), [Hades66](https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE), [Dei V](https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP) | [Mi Carpe Diem](https://open.spotify.com/album/5xNpY6LGUqNbluWuLJRNSl) | 3:39 |
 | 45 | [SI ME HICIERA EL DE LA LENGUA \(REMIX\) \(feat\. Luar La L\)](https://open.spotify.com/track/1ILSTelC5zM5zF1zMgb9pE) | [FANTA ROSARIO](https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN), [Jon Z](https://open.spotify.com/artist/5bWUlnPx9OYKsLiUJrhCA1), [Hades66](https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE), [Ñengo Flow](https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz), [Luar La L](https://open.spotify.com/artist/4axKuDPr6WKcDCyh8vueTY) | [SI ME HICIERA EL DE LA LENGUA \(REMIX\) \(feat\. Luar La L\)](https://open.spotify.com/album/7j6wj2Hw3jsgGqxbjAoLFe) | 5:24 |
 | 46 | [baby girl REfe](https://open.spotify.com/track/6uV2SNZAcsOE8ZpE9SzX7L) | [Remers](https://open.spotify.com/artist/5bVgn8ImAnQDIB1NjxfSvb) | [La Ré Baby](https://open.spotify.com/album/6R5MKQczFVsfNTDRY3Ct2i) | 1:55 |
-| 47 | [Rica](https://open.spotify.com/track/7jqv1X4zsHtXqwFt1igO8c) | [Anubiis](https://open.spotify.com/artist/5X8Uu9qHN3KXLH2Fws87LB) | [Rica](https://open.spotify.com/album/0z6AgzCkvA98oPgdK5sFWl) | 2:23 |
+| 47 | [](https://open.spotify.com/track/7jqv1X4zsHtXqwFt1igO8c) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/0z6AgzCkvA98oPgdK5sFWl) | 0:00 |
 | 48 | [Tuyaiia](https://open.spotify.com/track/4Mv2w5KEXVFbdYnedgdsDz) | [Jay Kalyl](https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7) | [Tuyaiia](https://open.spotify.com/album/2Hpj4H3ecWsKPXk0eKysH0) | 3:03 |
 | 49 | [Vámonos De Viaje](https://open.spotify.com/track/25fbKaCDdcNpWFqfl5vHSt) | [Bebo Dumont](https://open.spotify.com/artist/1K3l8XdgOtySWPTvBfhgYe) | [Vámonos De Viaje](https://open.spotify.com/album/4D21K4mDpDm9LQbp4XhllT) | 3:19 |
 | 50 | [Dime Baby](https://open.spotify.com/track/4Du97m5kFIyMZ1nTekYlnh) | [Clarent](https://open.spotify.com/artist/78F6Xkd46aMHkr4AP60TXY) | [Dime Baby](https://open.spotify.com/album/3ORiiEK2HQQYUAA9IFmtQJ) | 3:09 |
 
-Snapshot ID: `AAAAAFLtNl+Ozh6WHhaIdmONrDFeRbJb`
+Snapshot ID: `AAAAAIAFBbzjEa/zGHTgxLm79sp/Qlri`

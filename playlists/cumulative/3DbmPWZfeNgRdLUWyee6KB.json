@@ -29567,6 +29567,24 @@
     },
     {
       "album": {
+        "name": "Todo va a salir bien",
+        "url": "https://open.spotify.com/album/2XUEtNtVxkcSZMwefZfJrz"
+      },
+      "artists": [
+        {
+          "name": "LuzAzuL",
+          "url": "https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195440,
+      "name": "Todo va a salir bien",
+      "url": "https://open.spotify.com/track/6VZzhC7afhXcilHde5w6BG"
+    },
+    {
+      "album": {
         "name": "Together Forever",
         "url": "https://open.spotify.com/album/6rRWrGfD2j9MsJIIYwlRCR"
       },

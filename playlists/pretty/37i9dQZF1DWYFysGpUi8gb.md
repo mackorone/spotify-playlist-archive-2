@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYFysGpUi8gb.md) - [plain]
 
 > unearthing music that makes life feel interesting, featuring studio20
 
-[Spotify](https://open.spotify.com/user/spotify) - 402,081 likes - 80 songs - 4 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 402,051 likes - 80 songs - 4 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYFysGpUi8gb.md) - [plain]
 | 79 | [Euro Stomper](https://open.spotify.com/track/1eRaBvZFR2FPFkCR7fn3Tm) | [Party Dozen](https://open.spotify.com/artist/5LeiYFiAx31mpoPKxdOLOm) | [Euro Stomper](https://open.spotify.com/album/5zVjHk98YkzPLjq1As8wPS) | 4:01 |
 | 80 | [Diamonds Coming Down](https://open.spotify.com/track/2sHpkvvB1MEfmo3cFYdwzT) | [Gia Ford](https://open.spotify.com/artist/238uE9s8BDKrIYbzpxIgOX) | [A Room Within A Room](https://open.spotify.com/album/4HAVc6YzBbuuyVizCEJ2Zy) | 3:50 |
 
-Snapshot ID: `AAAAAD6Oye9yhLZqn/i23UZNdK/49UKV`
+Snapshot ID: `AAAAAAdyvGpVkNL4cAkd3eKsgu3rKK5t`

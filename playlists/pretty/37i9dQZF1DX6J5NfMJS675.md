@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6J5NfMJS675.md) - [plain]
 
 > Welcome to the dark side of the club.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,704,332 likes - 100 songs - 7 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,704,441 likes - 100 songs - 7 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6J5NfMJS675.md) - [plain]
 | 99 | [Step Back](https://open.spotify.com/track/5LhLrLqvSdCvbD3fRaAmLQ) | [Tao Andra](https://open.spotify.com/artist/1zcGW4JIJJPbA8SdYwNLLC), [Stone Van Brooken](https://open.spotify.com/artist/6EDjOukLqruZ4pSChCPZ6W) | [Altan](https://open.spotify.com/album/467r1bWWP03bd8sl2wS760) | 4:36 |
 | 100 | [Radar](https://open.spotify.com/track/7BnZO7HxjFL5DRgysSoHaz) | [Mattia Saviolo](https://open.spotify.com/artist/0CHQALTC4ovqi6EU4xvUeq) | [Radar](https://open.spotify.com/album/1gOT7jyrd5FabUdWno57wg) | 3:20 |
 
-Snapshot ID: `AAAAAI0cXLU6V+kL4SkjvBNdq8YVlVMx`
+Snapshot ID: `AAAAAJIB6u6GBWxDrOUCmG0RBsCbMBeB`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 
 > Future K\-Pop hits! \(Cover: CODE KUNST\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 881,347 likes - 50 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 881,301 likes - 50 songs - 2 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4FcAKI5Nhzq.md) - [plain]
 | 49 | [Fruits \(Feat\. Gemini\)](https://open.spotify.com/track/4XNkq4wCao7xQSpU84oVTZ) | [kwacamolee](https://open.spotify.com/artist/0rTxTUZTuPGp4faAnCgcxM), [Gemini](https://open.spotify.com/artist/67IWlRdLy3UcfY3q968euj) | [The Axis](https://open.spotify.com/album/7riPD8f4L7HRJEv212Ildn) | 3:15 |
 | 50 | [KOREAN ANTHEM](https://open.spotify.com/track/4vYLZn6tCxVmabeB18FmUH) | [HAON](https://open.spotify.com/artist/2krUNMgFZYm5s4Nn0g91W9), [NOWIMYOUNG](https://open.spotify.com/artist/66LxteaHD7NvxCnkQoyw2G), [JMIN](https://open.spotify.com/artist/6iXlk59DNP0FJWQPpUP4zo), [KC](https://open.spotify.com/artist/0hQTMC0zU4pFW0Lc7ExB6f) | [2000 TAPE](https://open.spotify.com/album/0HhoqCRYpuH5sc9mlgCgrF) | 3:31 |
 
-Snapshot ID: `AAAAADz2THMB9XOdZS9qltA8KUorqvOm`
+Snapshot ID: `AAAAAH6jCVOntJn9cXsexM6HA9BIaHw4`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 
 > Les  meilleures nouveautés de la chanson française avec Feu! Chatterton
 
-[Spotify](https://open.spotify.com/user/spotify) - 444,633 likes - 50 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 444,620 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTIykNHRogOx.md) - [plain]
 | 49 | [oreiller froid](https://open.spotify.com/track/0eloccyjeMx4sOfVcNGuS4) | [Jean Castel](https://open.spotify.com/artist/1mNalEbDGiL0rHTGwagfr1) | [oreiller froid](https://open.spotify.com/album/1dWWUkcGsFJJzkotmAEjLP) | 2:25 |
 | 50 | [Juste une femme \- Rendez\-vous Sylvestre \- Saison 2](https://open.spotify.com/track/4DIXbnG6kIGmkwwPRzBOHH) | [Albin de la Simone](https://open.spotify.com/artist/4VuZOySa9AIegZZzNIjPLC) | [Juste une femme \(Rendez\-vous Sylvestre \- Saison 2\)](https://open.spotify.com/album/3qXijU5DRIwNx3cCXl1dfx) | 4:06 |
 
-Snapshot ID: `AAAAAJYdBgBaeA8Y0mU+gHG8g1Xfh/JT`
+Snapshot ID: `AAAAAFXl8Kpxp5XZXOESOCwke3uF2UCX`

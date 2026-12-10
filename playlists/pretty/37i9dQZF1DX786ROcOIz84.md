@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX786ROcOIz84.md) - [plain]
 
 > the best beats from new lofi in 2026, picked by our editors\. focus, chill, see you in 2027\. cover: Ptr.
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,207 likes - 100 songs - 3 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,247 likes - 100 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX786ROcOIz84.md) - [plain]
 | 99 | [Awakening](https://open.spotify.com/track/17CwEPAHes0NjgbLfZCt9s) | [Toti Cisneros](https://open.spotify.com/artist/2RzBTtaoFmXDvt5vP8lPYf), [very noise person](https://open.spotify.com/artist/1YAZ1Efx4AY14uJAfsBEDv) | [Awakening](https://open.spotify.com/album/4dD3GqdQ2WsfXsSWtjtp8s) | 1:57 |
 | 100 | [Dreamers](https://open.spotify.com/track/2T9J7u3qnwjk4rFCOumvaJ) | [Revoir](https://open.spotify.com/artist/7FBH8ul4xUiYw1eYeBJs1f) | [Dreamers](https://open.spotify.com/album/1HNSazvpSgvrx5FzJ7YYZz) | 1:49 |
 
-Snapshot ID: `AAAAAJf3rYhG+vFGfRsz28ZlUpQshpUx`
+Snapshot ID: `AAAAANFRleiOgMihxLgtpzGuz8lf7sEX`

@@ -1,12 +1,12 @@
 {
   "description": "your cheat sheet for all that's on the rise in alt/rock. Cover: Esmeralda Road",
-  "num_followers": 475651,
+  "num_followers": 475622,
   "original_name": "New Noise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA7DQKOVq8mmppQctYbDQqL5vxv5",
+  "snapshot_id": "AAAAAFHW3VuJjXU5xSwHdsaUhoxrid9J",
   "tracks": [
     {
       "added_at": "2026-12-04 05:00:36",
@@ -251,6 +251,22 @@
       "duration_ms": 228000,
       "name": "Bounce",
       "url": "https://open.spotify.com/track/3CB7llj7xCZVsYugsBNrba"
+    },
+    {
+      "added_at": "2026-12-09 15:52:53",
+      "album": {
+        "name": "Testing My Patience",
+        "url": "https://open.spotify.com/album/41Ul6JM9deWxwwdz1fgMTZ"
+      },
+      "artists": [
+        {
+          "name": "Meter",
+          "url": "https://open.spotify.com/artist/5u883ydIc0OqMhplMjdSAE"
+        }
+      ],
+      "duration_ms": 243920,
+      "name": "Watch Me Bleed",
+      "url": "https://open.spotify.com/track/3EhyhKeJPfRNx9yoPVQbSp"
     },
     {
       "added_at": "2026-12-04 05:00:36",

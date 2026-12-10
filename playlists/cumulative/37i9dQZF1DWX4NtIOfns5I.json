@@ -9099,6 +9099,24 @@
     },
     {
       "album": {
+        "name": "Lightweight Champion",
+        "url": "https://open.spotify.com/album/3rinsdgI7YLezbos7RucRm"
+      },
+      "artists": [
+        {
+          "name": "Danny Griffiths",
+          "url": "https://open.spotify.com/artist/1D7ogs6m8zs5JAY950koox"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215968,
+      "name": "Lightweight Champion",
+      "url": "https://open.spotify.com/track/6FAjdy6vFBcTOnUtdHJArz"
+    },
+    {
+      "album": {
         "name": "Like a Brother",
         "url": "https://open.spotify.com/album/2CUiaafQS9YOvcEZmyuKBM"
       },

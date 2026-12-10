@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Balu Brigada
 
-[Spotify](https://open.spotify.com/user/spotify) - 177,971 likes - 89 songs - 4 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 177,975 likes - 89 songs - 4 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -98,4 +98,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hcTuUCeYxa.md) - [plain]
 | 88 | [Feld Aus Steinen](https://open.spotify.com/track/2ETLwlyx7hkZQKHeWLlPZ3) | [Fuffifufzich](https://open.spotify.com/artist/0OTPSlPphf1sKeK7rjl2uv) | [Feld Aus Steinen](https://open.spotify.com/album/1HXgEkLeomZe4WfUtgf4l4) | 3:29 |
 | 89 | [If I Hurt Myself](https://open.spotify.com/track/0rK36qiyRaswqvJFYkkgxq) | [Lancer](https://open.spotify.com/artist/5vRmD7KJ6YTo3tMKaywbbb) | [If I Hurt Myself](https://open.spotify.com/album/2b76JshvqyfDApcQbi0qmz) | 3:05 |
 
-Snapshot ID: `AAAAAG8lGuhd4p3enKQBTNPCtv8PmVk0`
+Snapshot ID: `AAAAAJfjNe/17U5XJp9DVGVzf8YyPImX`

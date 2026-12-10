@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ67NucVVTxV.md) - [plain]
 
 > My enemy na sapa
 
-[Spotify](https://open.spotify.com/user/spotify) - 98,352 likes - 84 songs - 3 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 98,463 likes - 84 songs - 3 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -93,4 +93,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZ67NucVVTxV.md) - [plain]
 | 83 | [Money In A Wheelbarrow](https://open.spotify.com/track/65K31Yui1Sfn4pSub3uKJP) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [Money In A Wheelbarrow](https://open.spotify.com/album/32m2f3GYYruC2fGBN6su7c) | 2:31 |
 | 84 | [Rockstar](https://open.spotify.com/track/2L2sCi5xRaK7oXumD9NMgx) | [Yedika](https://open.spotify.com/artist/0SzHZFIFLpRQwGde6xhXBp) | [Rockstar](https://open.spotify.com/album/2j7kM4h23tPBbNEKrxgGjH) | 2:59 |
 
-Snapshot ID: `AAAAAAEgbNi4qS2ow3km7QsOB+nxzDy6`
+Snapshot ID: `AAAAANoowxqSvTXuj/nwRryy5AFaI3Zs`

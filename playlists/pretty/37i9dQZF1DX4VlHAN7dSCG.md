@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 兩人成組、三人成團，硬地主流都在台灣開花！風格豐富力量大！Cover: 我是機車少女 I'mdifficult
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,552 likes - 65 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,556 likes - 65 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 64 | [The March](https://open.spotify.com/track/6KydUqN346lqqY2nBx7y6j) | [連亞喆](https://open.spotify.com/artist/429U9T2kTbizvwpXBclX33) | [And Another Lake](https://open.spotify.com/album/3uAGGDNAvWsGTf9G4KHId9) | 3:52 |
 | 65 | [自然組](https://open.spotify.com/track/5psomM9eMGIuWxEbzUANBw) | [STACO](https://open.spotify.com/artist/2zztZu8VnEsHm25yTJfof9) | [自然組](https://open.spotify.com/album/2C7RY5poDAV6YFiksVAwlH) | 3:18 |
 
-Snapshot ID: `AAAAAGRxN5+bjqbvjtT6zWSe6yZcg1WT`
+Snapshot ID: `AAAAAKF3NHDDourYePZ8d+TS+drSuoC1`

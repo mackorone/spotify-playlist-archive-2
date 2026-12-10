@@ -4147,6 +4147,24 @@
     },
     {
       "album": {
+        "name": "Heaven",
+        "url": "https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P"
+      },
+      "artists": [
+        {
+          "name": "Itohan",
+          "url": "https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180799,
+      "name": "Heaven",
+      "url": "https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1"
+    },
+    {
+      "album": {
         "name": "Soon The Streets Of Gold",
         "url": "https://open.spotify.com/album/7ufnY8WFPIPW9Jra85UMZa"
       },
@@ -7782,7 +7800,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 178923,
       "name": "Paid In Full",
       "url": "https://open.spotify.com/track/7xTXWNqYLMdltritiBjsu1"

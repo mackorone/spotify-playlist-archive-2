@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYCIYGXn56uz.md) - [plain]
 
 > solo le tracce con l'aura migliore 👾 Madame & The 🐐 in cover \(geniali\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 455,104 likes - 101 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 455,068 likes - 101 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYCIYGXn56uz.md) - [plain]
 | 100 | [LENTIGGINI](https://open.spotify.com/track/1YXR6Fvqz6rRnZYStqVHNJ) | [SETTEMBRE](https://open.spotify.com/artist/3NYjsnTwQg5ukSulmf8JY2) | [LENTIGGINI](https://open.spotify.com/album/6aeOCggQb28q7vHm6hp0Ug) | 2:59 |
 | 101 | [Cuore rotto](https://open.spotify.com/track/45vry78xJDOxCzW6oPbLyN) | [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk), [Finesse](https://open.spotify.com/artist/3GWuJyC9r6Ug0F6jeLzTpY) | [Cuore rotto](https://open.spotify.com/album/3IZTQfXDz7gAJtqB6UDKt9) | 2:20 |
 
-Snapshot ID: `AAAAAP3/LnobdB4fT+VmsfboxFeNYbjf`
+Snapshot ID: `AAAAAFq0nv7Kbk+2jil6u1xT6bV576Zk`

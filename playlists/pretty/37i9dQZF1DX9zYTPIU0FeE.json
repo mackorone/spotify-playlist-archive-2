@@ -1,12 +1,12 @@
 {
   "description": "Journey through the sounds of South African Jazz. Cover: Saul Madiope",
-  "num_followers": 15016,
+  "num_followers": 15019,
   "original_name": "Jazz NEXT",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJElwKaJ+pNRZ9E/3z8BBKNRGdGl",
+  "snapshot_id": "AAAAAGRvbGhsoTm13KqObdoYnd4a3nVF",
   "tracks": [
     {
       "added_at": "2026-11-27 08:57:45",
@@ -207,22 +207,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Hymn For Hani",
-        "url": "https://open.spotify.com/album/1ii3szb5NzB9ssDm4Vghvg"
-      },
-      "artists": [
-        {
-          "name": "Kujenga",
-          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
-        }
-      ],
-      "duration_ms": 716000,
-      "name": "Hymn For Hani",
-      "url": "https://open.spotify.com/track/1dyINry7aQw296piLxPzUB"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "Ndilapha",
         "url": "https://open.spotify.com/album/794Pfh9JnYrNIVox3OVtax"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 398530,
       "name": "Wendile",
       "url": "https://open.spotify.com/track/72eOisbgNdPmSKNMrokUIQ"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Hymn For Hani",
+        "url": "https://open.spotify.com/album/1ii3szb5NzB9ssDm4Vghvg"
+      },
+      "artists": [
+        {
+          "name": "Kujenga",
+          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
+        }
+      ],
+      "duration_ms": 716000,
+      "name": "Hymn For Hani",
+      "url": "https://open.spotify.com/track/1dyINry7aQw296piLxPzUB"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -291,22 +291,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "In The Wake",
-        "url": "https://open.spotify.com/album/7vBYVegNxjgWj8eJwiXEWq"
-      },
-      "artists": [
-        {
-          "name": "Kujenga",
-          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
-        }
-      ],
-      "duration_ms": 602023,
-      "name": "Lesedi",
-      "url": "https://open.spotify.com/track/7yCLdDtr0RBqQ36gQ0OYhO"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "The Beyond",
         "url": "https://open.spotify.com/album/5xTKYO7RjVCdaROa9kvBcN"
       },
@@ -319,6 +303,22 @@
       "duration_ms": 105500,
       "name": "The Beyond",
       "url": "https://open.spotify.com/track/1CFaQyXq0nSHSBQ9AAALDQ"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "In The Wake",
+        "url": "https://open.spotify.com/album/7vBYVegNxjgWj8eJwiXEWq"
+      },
+      "artists": [
+        {
+          "name": "Kujenga",
+          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
+        }
+      ],
+      "duration_ms": 602023,
+      "name": "Lesedi",
+      "url": "https://open.spotify.com/track/7yCLdDtr0RBqQ36gQ0OYhO"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -535,6 +535,22 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
+        "name": "A Dance More Sweetly Played",
+        "url": "https://open.spotify.com/album/46foYmXHYg5B9s8F1tg9J7"
+      },
+      "artists": [
+        {
+          "name": "Kyle Shepherd Trio",
+          "url": "https://open.spotify.com/artist/4ZQ1alIeuLSNI5DkiYNzxx"
+        }
+      ],
+      "duration_ms": 384853,
+      "name": "Teardrop",
+      "url": "https://open.spotify.com/track/25Ucl6VZIn1hCcYVCdFor8"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
         "name": "The Y-Factor Project",
         "url": "https://open.spotify.com/album/6RFLbolbRVLiQwcn2yXk5s"
       },
@@ -551,22 +567,6 @@
       "duration_ms": 258920,
       "name": "Elusive Freedom",
       "url": "https://open.spotify.com/track/0WWQOyWlBzOvAq8XQdQ9Y3"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "A Dance More Sweetly Played",
-        "url": "https://open.spotify.com/album/46foYmXHYg5B9s8F1tg9J7"
-      },
-      "artists": [
-        {
-          "name": "Kyle Shepherd Trio",
-          "url": "https://open.spotify.com/artist/4ZQ1alIeuLSNI5DkiYNzxx"
-        }
-      ],
-      "duration_ms": 384853,
-      "name": "Teardrop",
-      "url": "https://open.spotify.com/track/25Ucl6VZIn1hCcYVCdFor8"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -619,26 +619,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Reawakening",
-        "url": "https://open.spotify.com/album/6kXVFaMcxjNoB9X11MhxOb"
-      },
-      "artists": [
-        {
-          "name": "Keenan Meyer",
-          "url": "https://open.spotify.com/artist/0JZcAWFy9viaXUHqu08nFG"
-        },
-        {
-          "name": "Muneyi",
-          "url": "https://open.spotify.com/artist/6JzpDqY5CZkjLU40GmmTkM"
-        }
-      ],
-      "duration_ms": 449112,
-      "name": "A Fallist's Prayer",
-      "url": "https://open.spotify.com/track/5ezGQd7f7t9FgSdGobmIEw"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "Common Ground",
         "url": "https://open.spotify.com/album/0CxcBTRqAXosN7Ux6aNqAw"
       },
@@ -675,6 +655,26 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
+        "name": "Reawakening",
+        "url": "https://open.spotify.com/album/6kXVFaMcxjNoB9X11MhxOb"
+      },
+      "artists": [
+        {
+          "name": "Keenan Meyer",
+          "url": "https://open.spotify.com/artist/0JZcAWFy9viaXUHqu08nFG"
+        },
+        {
+          "name": "Muneyi",
+          "url": "https://open.spotify.com/artist/6JzpDqY5CZkjLU40GmmTkM"
+        }
+      ],
+      "duration_ms": 449112,
+      "name": "A Fallist's Prayer",
+      "url": "https://open.spotify.com/track/5ezGQd7f7t9FgSdGobmIEw"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
         "name": "kulungile",
         "url": "https://open.spotify.com/album/2Z7VkHwAezY18EJ9wHPeR9"
       },
@@ -691,6 +691,38 @@
       "duration_ms": 346924,
       "name": "kulungile",
       "url": "https://open.spotify.com/track/5IMyRcJrykW4EQKUEwOIrC"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "A Semblance: Of Return",
+        "url": "https://open.spotify.com/album/2BzJDkyvW1nT6XotKEkgZl"
+      },
+      "artists": [
+        {
+          "name": "Asher Gamedze",
+          "url": "https://open.spotify.com/artist/0seHw20kF6a8af3qsufKyQ"
+        }
+      ],
+      "duration_ms": 393781,
+      "name": "Air",
+      "url": "https://open.spotify.com/track/7AO25tDOP5b6vphirmFJqk"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Ransome",
+        "url": "https://open.spotify.com/album/1OVSlDC8KEWjuB7kpI2zHl"
+      },
+      "artists": [
+        {
+          "name": "Kujenga",
+          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
+        }
+      ],
+      "duration_ms": 322073,
+      "name": "Ransome, Pt. 1",
+      "url": "https://open.spotify.com/track/6Qq0U6mp8ziiObrYHiVFwU"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -727,38 +759,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Ransome",
-        "url": "https://open.spotify.com/album/1OVSlDC8KEWjuB7kpI2zHl"
-      },
-      "artists": [
-        {
-          "name": "Kujenga",
-          "url": "https://open.spotify.com/artist/46zBMWkU58KyXCD5WuS3ha"
-        }
-      ],
-      "duration_ms": 322073,
-      "name": "Ransome, Pt. 1",
-      "url": "https://open.spotify.com/track/6Qq0U6mp8ziiObrYHiVFwU"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "A Semblance: Of Return",
-        "url": "https://open.spotify.com/album/2BzJDkyvW1nT6XotKEkgZl"
-      },
-      "artists": [
-        {
-          "name": "Asher Gamedze",
-          "url": "https://open.spotify.com/artist/0seHw20kF6a8af3qsufKyQ"
-        }
-      ],
-      "duration_ms": 393781,
-      "name": "Air",
-      "url": "https://open.spotify.com/track/7AO25tDOP5b6vphirmFJqk"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "H.O.P.E (Holding On to Positive Expectations)",
         "url": "https://open.spotify.com/album/0hbHnPzMH1eesjHzByYvSF"
       },
@@ -771,6 +771,22 @@
       "duration_ms": 365000,
       "name": "H.O.P.E",
       "url": "https://open.spotify.com/track/0R15zq6ZETyMiu1bG2lf3a"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Let The Sky Open Under Your Feet",
+        "url": "https://open.spotify.com/album/5KbTt2xYPBeZXvChMbMwec"
+      },
+      "artists": [
+        {
+          "name": "Skyjack",
+          "url": "https://open.spotify.com/artist/6gSBRCbcqIIaD7slbHymwa"
+        }
+      ],
+      "duration_ms": 395213,
+      "name": "Let The Sky Open Under Your Feet",
+      "url": "https://open.spotify.com/track/2Pe4C7EbOhkb2ELEGsLfDc"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -795,22 +811,6 @@
       "duration_ms": 129998,
       "name": "Brunch In Harlem",
       "url": "https://open.spotify.com/track/3DNguS5r1FV5U8nikhRkJ9"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
-        "name": "Let The Sky Open Under Your Feet",
-        "url": "https://open.spotify.com/album/5KbTt2xYPBeZXvChMbMwec"
-      },
-      "artists": [
-        {
-          "name": "Skyjack",
-          "url": "https://open.spotify.com/artist/6gSBRCbcqIIaD7slbHymwa"
-        }
-      ],
-      "duration_ms": 395213,
-      "name": "Let The Sky Open Under Your Feet",
-      "url": "https://open.spotify.com/track/2Pe4C7EbOhkb2ELEGsLfDc"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -871,26 +871,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Tones of Epiphany",
-        "url": "https://open.spotify.com/album/3xGxUaz3ASDBegpjbmChea"
-      },
-      "artists": [
-        {
-          "name": "Zu.",
-          "url": "https://open.spotify.com/artist/1CQAguK72YsRMOjz1ECeqq"
-        },
-        {
-          "name": "Zuko Collective",
-          "url": "https://open.spotify.com/artist/7ES5SeD9pzZlWsStxrVUMK"
-        }
-      ],
-      "duration_ms": 362790,
-      "name": "The Aha Moment",
-      "url": "https://open.spotify.com/track/5DCuEzR8CjK94M2DWwKygy"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "iLadi",
         "url": "https://open.spotify.com/album/2fxOL93WjnYC4tNoPGkKqL"
       },
@@ -907,26 +887,22 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "Water from an Ancient Well",
-        "url": "https://open.spotify.com/album/1uv54Z6J6BygVGHWYzFHN0"
+        "name": "Tones of Epiphany",
+        "url": "https://open.spotify.com/album/3xGxUaz3ASDBegpjbmChea"
       },
       "artists": [
         {
-          "name": "Abdullah Ibrahim",
-          "url": "https://open.spotify.com/artist/39mb0I6tdTcCXkeigvzxOJ"
+          "name": "Zu.",
+          "url": "https://open.spotify.com/artist/1CQAguK72YsRMOjz1ECeqq"
         },
         {
-          "name": "Noah Jackson",
-          "url": "https://open.spotify.com/artist/5n3YSxzEv2ZTuEpCNAsUDe"
-        },
-        {
-          "name": "Cleave Guyton Jr.",
-          "url": "https://open.spotify.com/artist/705SGaMmdej3DZJ8cJdMLC"
+          "name": "Zuko Collective",
+          "url": "https://open.spotify.com/artist/7ES5SeD9pzZlWsStxrVUMK"
         }
       ],
-      "duration_ms": 244278,
-      "name": "Water from an Ancient Well - Single Edit",
-      "url": "https://open.spotify.com/track/3Bvd6K9tTXq51kJxtL9sbj"
+      "duration_ms": 362790,
+      "name": "The Aha Moment",
+      "url": "https://open.spotify.com/track/5DCuEzR8CjK94M2DWwKygy"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -967,6 +943,30 @@
       "duration_ms": 337500,
       "name": "Ngoma",
       "url": "https://open.spotify.com/track/21HJycogNkwu5A3oaNY1e2"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "Water from an Ancient Well",
+        "url": "https://open.spotify.com/album/1uv54Z6J6BygVGHWYzFHN0"
+      },
+      "artists": [
+        {
+          "name": "Abdullah Ibrahim",
+          "url": "https://open.spotify.com/artist/39mb0I6tdTcCXkeigvzxOJ"
+        },
+        {
+          "name": "Noah Jackson",
+          "url": "https://open.spotify.com/artist/5n3YSxzEv2ZTuEpCNAsUDe"
+        },
+        {
+          "name": "Cleave Guyton Jr.",
+          "url": "https://open.spotify.com/artist/705SGaMmdej3DZJ8cJdMLC"
+        }
+      ],
+      "duration_ms": 244278,
+      "name": "Water from an Ancient Well - Single Edit",
+      "url": "https://open.spotify.com/track/3Bvd6K9tTXq51kJxtL9sbj"
     },
     {
       "added_at": "2026-11-27 08:57:45",
@@ -1031,26 +1031,6 @@
     {
       "added_at": "2026-11-27 08:57:45",
       "album": {
-        "name": "ZINZA",
-        "url": "https://open.spotify.com/album/7zGVonHUJ4gCvcFNrol6qv"
-      },
-      "artists": [
-        {
-          "name": "BandaBanda",
-          "url": "https://open.spotify.com/artist/3OLZRJOs5iUQCJfzhRBT6k"
-        },
-        {
-          "name": "Fatoumata Diawara",
-          "url": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
-        }
-      ],
-      "duration_ms": 270120,
-      "name": "Ngeke!",
-      "url": "https://open.spotify.com/track/0Km8060UTy8Bd2pUnbRanR"
-    },
-    {
-      "added_at": "2026-11-27 08:57:45",
-      "album": {
         "name": "Usuku Oluzayo (feat. Ndabo Zulu & Terrace Martin)",
         "url": "https://open.spotify.com/album/0UMsyKw3yImVOrbpIFXGle"
       },
@@ -1075,6 +1055,26 @@
       "duration_ms": 471952,
       "name": "Usuku Oluzayo (feat. Ndabo Zulu & Terrace Martin)",
       "url": "https://open.spotify.com/track/4tuvLHfZ9vHeGS000zP20G"
+    },
+    {
+      "added_at": "2026-11-27 08:57:45",
+      "album": {
+        "name": "ZINZA",
+        "url": "https://open.spotify.com/album/7zGVonHUJ4gCvcFNrol6qv"
+      },
+      "artists": [
+        {
+          "name": "BandaBanda",
+          "url": "https://open.spotify.com/artist/3OLZRJOs5iUQCJfzhRBT6k"
+        },
+        {
+          "name": "Fatoumata Diawara",
+          "url": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
+        }
+      ],
+      "duration_ms": 270120,
+      "name": "Ngeke!",
+      "url": "https://open.spotify.com/track/0Km8060UTy8Bd2pUnbRanR"
     },
     {
       "added_at": "2026-11-27 08:57:45",

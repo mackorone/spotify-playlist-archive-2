@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Bitter Breath
 
-[Spotify](https://open.spotify.com/user/spotify) - 812,605 likes - 200 songs - 12 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 812,674 likes - 200 songs - 12 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -209,4 +209,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5J7FIl4q56G.md) - [plain]
 | 199 | [Ghost](https://open.spotify.com/track/38wHJiS0vadCRHOOybRPl7) | [The Body](https://open.spotify.com/artist/1VFYpTpgmp7ANXqok2dTg3), [Cel Genesis](https://open.spotify.com/artist/1mVhZVWVHZIUmwNLVcqMSY) | [Whole Wide World](https://open.spotify.com/album/3BjRxsayp9KF8Cm1Z9ZjLy) | 3:25 |
 | 200 | [Music For Furbies](https://open.spotify.com/track/0Mjmb5LVgSDi69PRNclX3z) | [Gatta Morta](https://open.spotify.com/artist/2sgOs9kQ7DRwFWxqQ65rKz) | [Music For Furbies](https://open.spotify.com/album/5oNzR0yfEHByVmIXzmxM5e) | 2:37 |
 
-Snapshot ID: `AAAAANQOhIQWT1d+/hZkEr8uFhuE6Owz`
+Snapshot ID: `AAAAAGZwb5W2YY1nTrEfh2KwFL7rEgKK`

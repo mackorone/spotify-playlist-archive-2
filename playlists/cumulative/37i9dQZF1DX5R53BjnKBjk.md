@@ -2,9 +2,9 @@
 
 ### [Fresh Finds Brasil](https://open.spotify.com/playlist/37i9dQZF1DX5R53BjnKBjk)
 
-> Uma seleção de novos artistas da cena brasileira que você precisa conhecer\.  Foto: Camargo
+> Uma seleção de novos artistas da cena brasileira que você precisa conhecer\.  Foto: Augusta Barna
 
-386 songs - 19 hr 57 min
+387 songs - 20 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -79,6 +79,7 @@
 | [Celebração do Xingu ao Congo](https://open.spotify.com/track/2o96Fy3tpJkB9OWl2Yl77r) | [Mbé](https://open.spotify.com/artist/4BX83dK6A0IGZuCbnLfNv2) | [ROCINHA](https://open.spotify.com/album/4OvfJwaPFkTOnHJyXoZj8c) | 4:39 | 2022-01-07 | 2022-08-13 |
 | [celular](https://open.spotify.com/track/4Favpt6XGeo3pQ7x9lgfEe) | [enzo dicarlo](https://open.spotify.com/artist/2pHcjPecYYnna8IQyiBYR2), [adieu](https://open.spotify.com/artist/6UzTLaO4vzhybwSrD6Mnik) | [0800](https://open.spotify.com/album/2eEkhalGRVyJ6mkGWwfuCf) | 3:09 | 2022-09-09 | 2022-12-10 |
 | [Chama Grana](https://open.spotify.com/track/6z5ShAbGvJjDMUPksnZh1i) | [Terra Preta](https://open.spotify.com/artist/5ngE7XJPqw9CoOq3agu5FP), [Cabal](https://open.spotify.com/artist/1NaCje3joxxJ1jduJoV5Xt) | [POR SUA CAUSA](https://open.spotify.com/album/670ZOn9MBhuXQzuRoDXW0p) | 3:29 | 2022-01-14 | 2022-02-12 |
+| [Cheira o Amor](https://open.spotify.com/track/5RpcHjDBgRzhda3hBUcDSn) | [Augusta Barna](https://open.spotify.com/artist/1nCqVLF06AcC2U5Tq2RkRk) | [O Dia do Peso Pesado](https://open.spotify.com/album/7vxqXPttJ2dksZZVtjLUnR) | 2:41 | 2026-12-09 |  |
 | [Chocolate Branco](https://open.spotify.com/track/53Ut7bzms6gC6t7fPuiMRx) | [DFONNSO](https://open.spotify.com/artist/1wd9IiAXbROc1j9woj6yOR) | [Chocolate Branco](https://open.spotify.com/album/5fSGaCA3QMxI4T7Oe5fdKS) | 2:56 | 2022-10-14 | 2022-12-10 |
 | [Chuva de Verão](https://open.spotify.com/track/6HEfROuxbeZxDYPQsDrNng) | [Yasmim Silveira](https://open.spotify.com/artist/2tiDdUYnIf0lN7EC5wzE1s), [Raphael Garrido](https://open.spotify.com/artist/4NgK77VcKix9IFvO78qzLT) | [Chuva de Verão](https://open.spotify.com/album/5l29R0Ztm14OgLi7BCJi1U) | 3:00 | 2022-08-26 | 2022-12-24 |
 | [Ciberneticamará](https://open.spotify.com/track/6w4wyRmLicvlRDG9ooxjB5) | [Luísa Bahia](https://open.spotify.com/artist/0cCiJNLI7Fe1aqYIP3FuYb), [Flaira Ferro](https://open.spotify.com/artist/3gmFXyR7bHc8wQW3y6c2UI) | [Ciberneticamará](https://open.spotify.com/album/3lWH340RTmPGs5qU2agBCC) | 3:24 | 2022-02-11 | 2022-09-24 |
@@ -137,7 +138,7 @@
 | [Eu Não Sei Brincar](https://open.spotify.com/track/1JV9pzSaSkFw3S9R5ZZZSl) | [NANNY](https://open.spotify.com/artist/3kosy0ERWA2PZ1zNi7PHSt) | [Eu Não Sei Brincar](https://open.spotify.com/album/7dDuVrVyt8cPynbjZIXuH2) | 2:19 | 2022-09-23 | 2022-12-03 |
 | [Eu Voltei](https://open.spotify.com/track/3NLlQqrUUCHkRtqjl5UIly) | [Versa Libertália](https://open.spotify.com/artist/3oyRcui3kEHDq4LNvvR4ht) | [Uma Nova Forma de Enxergar a Vida](https://open.spotify.com/album/0XtsARQNFAuGxChVgyMMgl) | 3:51 | 2022-04-01 | 2022-09-20 |
 | [Ex\-Melhor Amigo](https://open.spotify.com/track/7m604nggEys9csDMi0pTsC) | [Veni](https://open.spotify.com/artist/6NPLv8VA9rs9EEhGxHDmzl) | [Ex\-Melhor Amigo](https://open.spotify.com/album/3siYvHqoPipVcMasKdgg3b) | 4:02 | 2022-08-19 | 2022-12-03 |
-| [eyes](https://open.spotify.com/track/6Dqp3yGMW9Ieenpra36Quz) | [Erro Coração](https://open.spotify.com/artist/128k4zZvKWQ43qw2KJsNKA) | [eyes](https://open.spotify.com/album/6zdZyXRycmRScvnimJkSNj) | 3:18 | 2026-09-02 |  |
+| [eyes](https://open.spotify.com/track/6Dqp3yGMW9Ieenpra36Quz) | [Erro Coração](https://open.spotify.com/artist/128k4zZvKWQ43qw2KJsNKA) | [eyes](https://open.spotify.com/album/6zdZyXRycmRScvnimJkSNj) | 3:18 | 2026-09-02 | 2026-12-10 |
 | [faking it](https://open.spotify.com/track/4Kk5FikZ0xNUhXm3s5MTZH) | [Gab Ferreira](https://open.spotify.com/artist/70DRYhcYN1cmMFUjDLf9FU) | [faking it](https://open.spotify.com/album/6jrsAhgiUnsXTVxYeHpSLN) | 2:31 | 2022-02-25 | 2022-09-24 |
 | [Febre](https://open.spotify.com/track/0UUV7GzuwKoMoEfrJUX8Sl) | [Turmallina](https://open.spotify.com/artist/17QuIOSsq6D8vweWi2xqhd) | [Febre](https://open.spotify.com/album/1EOQRSZ7tf1tGHMj4RLbGL) | 2:54 | 2022-12-02 | 2026-02-28 |
 | [Febre](https://open.spotify.com/track/5JpVjKEfkd2xPc4pkiMqaG) | [Turmallina](https://open.spotify.com/artist/17QuIOSsq6D8vweWi2xqhd) | [Febre](https://open.spotify.com/album/6HEzMbPopwfY36iXBtVxzi) | 2:54 | 2023-02-13 | 2024-04-19 |

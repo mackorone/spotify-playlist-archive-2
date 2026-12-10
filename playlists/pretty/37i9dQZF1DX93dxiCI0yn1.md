@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 
 > 【ROOTSステージ楽曲を公開！】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
-[Spotify](https://open.spotify.com/user/spotify) - 27,527 likes - 130 songs - 6 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 27,685 likes - 130 songs - 6 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 | 67 | [Filter \(feat\. JJJ & Campanella\)](https://open.spotify.com/track/2zxCoDmHhil2orScdDJ2C3) | [KM](https://open.spotify.com/artist/2Nz5XwOa02deTyyS2vw5Wa), [JJJ](https://open.spotify.com/artist/4BuaC48pvatn5gWSqV45cR), [Campanella](https://open.spotify.com/artist/1HCVppGB3oVA6Kt7pRVifZ) | [EVERYTHING INSIDE](https://open.spotify.com/album/01vHNbfLgPmT4vIckImSzy) | 4:12 |
 | 68 | [1day \(R\)](https://open.spotify.com/track/1Vts9sixN6QUtX6VwguIbm) | [FARMHOUSE](https://open.spotify.com/artist/30zptKpJ1amp2A00OOx3DM), [Kee Rooz](https://open.spotify.com/artist/6aelVE9DrlIT69rDWD29lh), [RhymeTube](https://open.spotify.com/artist/31iJDnqpS43YIG18nTFx14) | [1day \(R\)](https://open.spotify.com/album/2dOjxVcntajWvghmopMNf7) | 3:29 |
 | 69 | [UMAKEMEFEELLIKE](https://open.spotify.com/track/0EnksFzYhyA5gw7i2cFy6M) | [diegodiablo](https://open.spotify.com/artist/4EBF7NkckAgSddl10Rh8IJ), [krynX](https://open.spotify.com/artist/1py5oZLR8kK3me6CZFcaQo) | [UMAKEMEFEELLIKE](https://open.spotify.com/album/5rpukCNIktkUKhk3C7V2yu) | 2:37 |
-| 70 | [Triangle](https://open.spotify.com/track/1W1erYdbE3mhOYOp97Dk56) | [will away](https://open.spotify.com/artist/72cmH2tWadeBebjqyrZSMA), [Dumbperson](https://open.spotify.com/artist/1Y1cCFvKukSAMYGPKrWGT7), [Jairo nark](https://open.spotify.com/artist/1lmUrNTjONM6jJsBpyBULM) | [Triangle](https://open.spotify.com/album/2OuMbLodMDM2lNi2V0i6sv) | 2:21 |
+| 70 | [Triangle](https://open.spotify.com/track/1W1erYdbE3mhOYOp97Dk56) | [will away](https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36), [Dumbperson](https://open.spotify.com/artist/1wE10VAKwnX23fLkN5AoqS), [Jairo nark](https://open.spotify.com/artist/1lmUrNTjONM6jJsBpyBULM) | [Triangle](https://open.spotify.com/album/2OuMbLodMDM2lNi2V0i6sv) | 2:21 |
 | 71 | [Jewelry Box](https://open.spotify.com/track/32A6cwA0UtFQi7Xx9Ickim) | [Hameln](https://open.spotify.com/artist/6VRxyHxQe8Opi7El2dGcBE) | [JEWELRY BOX](https://open.spotify.com/album/4n9Da5NqbsDYk8DiFjxFmO) | 2:52 |
 | 72 | [イケメン](https://open.spotify.com/track/5p3jhk43IPaeNJFqukz4tn) | [TAKEKO420](https://open.spotify.com/artist/2FtjPnppfeem0hu0wteHr0), [Filix王](https://open.spotify.com/artist/2a58G4RDpD2sloCYWYkMXC) | [イケメン](https://open.spotify.com/album/1nxEU4hVfjYLwq0zwOMQnb) | 3:11 |
 | 73 | [B2B2](https://open.spotify.com/track/6LiIe1G2q4W1QO4AIiJjdI) | [Benjazzy](https://open.spotify.com/artist/491qzCBIds12Ab7kNjlZMb), [Bonbero](https://open.spotify.com/artist/4XOzeKvdkxm12dE22GJrpM) | [B2B2](https://open.spotify.com/album/417AdfT1zE29fD1weTZyBu) | 3:06 |
@@ -139,4 +139,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX93dxiCI0yn1.md) - [plain]
 | 129 | [尾田栄一郎](https://open.spotify.com/track/0w1yV65ChSmWQueYkJBAO9) | [Nust B](https://open.spotify.com/artist/7oHVVNzpDc4oxhQ8INY6X5) | [Type B](https://open.spotify.com/album/4qOaRMn8d51qHyqZGzM34C) | 2:18 |
 | 130 | [合法的トビ方ノススメ](https://open.spotify.com/track/3z6X1pQSGdky5rQADTLM2g) | [Creepy Nuts](https://open.spotify.com/artist/0pWR7TsFhvSCnbmHDjWgrE) | [INDIES COMPLETE](https://open.spotify.com/album/77eV8yKbsB79ANtICA6ZN9) | 4:00 |
 
-Snapshot ID: `AAAAAD0a/SN+5fuwETqry+BYqbrJjPbS`
+Snapshot ID: `AAAAADoTcHYMD6t5IP62ExK0lwvQjn/2`

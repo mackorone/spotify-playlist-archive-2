@@ -1,12 +1,12 @@
 {
   "description": "\u65e5\u672c\u306e\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc\u3092\u7279\u96c6\u3002Featuring Japanese Singer-Songwriters. Cover: \u306b\u3057\u306a",
-  "num_followers": 65830,
+  "num_followers": 65825,
   "original_name": "\u30b7\u30f3\u30ac\u30fc\u30bd\u30f3\u30b0\u30e9\u30a4\u30bf\u30fc Singer-Songwriter Japan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFH0NhRj32R6ZJJkxnxjAFUKvmGC",
+  "snapshot_id": "AAAAAMFIH/y7eyNFBEgfWPrZ26m5Peoq",
   "tracks": [
     {
       "added_at": "2026-12-08 15:00:42",
@@ -599,6 +599,22 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
+        "name": "\u305d\u308c\u306a\u306e\u306b",
+        "url": "https://open.spotify.com/album/6HHNNh9GDwBAGugWY0MfRB"
+      },
+      "artists": [
+        {
+          "name": "Uru",
+          "url": "https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k"
+        }
+      ],
+      "duration_ms": 238480,
+      "name": "\u305d\u308c\u306a\u306e\u306b",
+      "url": "https://open.spotify.com/track/1eaNSqJCRAAGPpTiEVKyTI"
+    },
+    {
+      "added_at": "2026-12-08 15:00:42",
+      "album": {
         "name": "\u50d5\u3089\u306e\u4e8b\u306b\u3055\u305b\u3066 (Prod. Vaundy)",
         "url": "https://open.spotify.com/album/1Mjrfn6qqRAAJM6OTjxnaz"
       },
@@ -615,22 +631,6 @@
       "duration_ms": 317102,
       "name": "\u50d5\u3089\u306e\u4e8b\u306b\u3055\u305b\u3066 (Prod. Vaundy)",
       "url": "https://open.spotify.com/track/73PjaJWkRvlTqGekbZ3rjZ"
-    },
-    {
-      "added_at": "2026-12-08 15:00:42",
-      "album": {
-        "name": "\u305d\u308c\u306a\u306e\u306b",
-        "url": "https://open.spotify.com/album/6HHNNh9GDwBAGugWY0MfRB"
-      },
-      "artists": [
-        {
-          "name": "Uru",
-          "url": "https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k"
-        }
-      ],
-      "duration_ms": 238480,
-      "name": "\u305d\u308c\u306a\u306e\u306b",
-      "url": "https://open.spotify.com/track/1eaNSqJCRAAGPpTiEVKyTI"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u907a\u66f8",
-        "url": "https://open.spotify.com/album/7Ex3hlv37lOp1yyoml6zUL"
-      },
-      "artists": [
-        {
-          "name": "Tatsuya Kitani",
-          "url": "https://open.spotify.com/artist/7mvhRvEAHiCTQHUnH7fgnv"
-        }
-      ],
-      "duration_ms": 185139,
-      "name": "\u907a\u66f8",
-      "url": "https://open.spotify.com/track/7fS84wIuhxleSaECc0CRua"
-    },
-    {
-      "added_at": "2026-12-08 15:00:42",
-      "album": {
         "name": "\u30d0\u30d6\u30eb - Bubble",
         "url": "https://open.spotify.com/album/6ndrC8VMLmXj8W5ORtUO1B"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 198080,
       "name": "\u30d0\u30d6\u30eb - Bubble",
       "url": "https://open.spotify.com/track/0czwFOJ6lZAcV0FgZOyKpa"
+    },
+    {
+      "added_at": "2026-12-08 15:00:42",
+      "album": {
+        "name": "\u907a\u66f8",
+        "url": "https://open.spotify.com/album/7Ex3hlv37lOp1yyoml6zUL"
+      },
+      "artists": [
+        {
+          "name": "Tatsuya Kitani",
+          "url": "https://open.spotify.com/artist/7mvhRvEAHiCTQHUnH7fgnv"
+        }
+      ],
+      "duration_ms": 185139,
+      "name": "\u907a\u66f8",
+      "url": "https://open.spotify.com/track/7fS84wIuhxleSaECc0CRua"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -859,8 +859,8 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u3072\u3068\u3072\u3089",
-        "url": "https://open.spotify.com/album/6bvqkbS0z1yQlpERbRoUVi"
+        "name": "\u30d5\u30e9\u30b0\u30e1\u30f3\u30c4",
+        "url": "https://open.spotify.com/album/5FHDxRBvVVQ9ECCHo8pzLN"
       },
       "artists": [
         {
@@ -868,9 +868,9 @@
           "url": "https://open.spotify.com/artist/706WzkJEacBrtkHKRpBU2q"
         }
       ],
-      "duration_ms": 235750,
-      "name": "\u3072\u3068\u3072\u3089",
-      "url": "https://open.spotify.com/track/3NfXlt9a6Vp5STs4uTrqrY"
+      "duration_ms": 214600,
+      "name": "\u30d5\u30e9\u30b0\u30e1\u30f3\u30c4",
+      "url": "https://open.spotify.com/track/682kDzzNPTlIB1CdWTNAgt"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -939,8 +939,8 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u30d5\u30e9\u30b0\u30e1\u30f3\u30c4",
-        "url": "https://open.spotify.com/album/5FHDxRBvVVQ9ECCHo8pzLN"
+        "name": "\u3072\u3068\u3072\u3089",
+        "url": "https://open.spotify.com/album/6bvqkbS0z1yQlpERbRoUVi"
       },
       "artists": [
         {
@@ -948,9 +948,9 @@
           "url": "https://open.spotify.com/artist/706WzkJEacBrtkHKRpBU2q"
         }
       ],
-      "duration_ms": 214600,
-      "name": "\u30d5\u30e9\u30b0\u30e1\u30f3\u30c4",
-      "url": "https://open.spotify.com/track/682kDzzNPTlIB1CdWTNAgt"
+      "duration_ms": 235750,
+      "name": "\u3072\u3068\u3072\u3089",
+      "url": "https://open.spotify.com/track/3NfXlt9a6Vp5STs4uTrqrY"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1007,22 +1007,6 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u98fd\u3005 - Akiaki",
-        "url": "https://open.spotify.com/album/2pK0DdmBYd4Dkgvwt8zdxR"
-      },
-      "artists": [
-        {
-          "name": "jo0ji",
-          "url": "https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk"
-        }
-      ],
-      "duration_ms": 225951,
-      "name": "\u98fd\u3005 - Akiaki",
-      "url": "https://open.spotify.com/track/34Jr5X1tMIBMeW5rE0AMuG"
-    },
-    {
-      "added_at": "2026-12-08 15:00:42",
-      "album": {
         "name": "\u30aa\u30ea\u30fc\u30d6",
         "url": "https://open.spotify.com/album/4TN5rvYtw92VnfRiG2auyP"
       },
@@ -1035,6 +1019,22 @@
       "duration_ms": 275416,
       "name": "\u30aa\u30ea\u30fc\u30d6",
       "url": "https://open.spotify.com/track/56XMo48qEtAlwP2iVX0hKh"
+    },
+    {
+      "added_at": "2026-12-08 15:00:42",
+      "album": {
+        "name": "\u98fd\u3005 - Akiaki",
+        "url": "https://open.spotify.com/album/2pK0DdmBYd4Dkgvwt8zdxR"
+      },
+      "artists": [
+        {
+          "name": "jo0ji",
+          "url": "https://open.spotify.com/artist/5Wfhi0FggHCfOSa3ux39fk"
+        }
+      ],
+      "duration_ms": 225951,
+      "name": "\u98fd\u3005 - Akiaki",
+      "url": "https://open.spotify.com/track/34Jr5X1tMIBMeW5rE0AMuG"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1167,18 +1167,18 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u60b2\u3057\u307f\u3055\u3048\u5927\u4eba\u3073\u3066",
-        "url": "https://open.spotify.com/album/2yQEuKkCsYFOlwCi4sAOsZ"
+        "name": "\u611b\u306a\u3093\u3066",
+        "url": "https://open.spotify.com/album/4cPOrjOLMnDZDyeVpk0yZp"
       },
       "artists": [
         {
-          "name": "amazarashi",
-          "url": "https://open.spotify.com/artist/6T4K8YuFc0JPDrYgABbxao"
+          "name": "\u308c\u3093",
+          "url": "https://open.spotify.com/artist/2Hf3gzOBTpBaL0SqyPjX8m"
         }
       ],
-      "duration_ms": 265337,
-      "name": "\u60b2\u3057\u307f\u3055\u3048\u5927\u4eba\u3073\u3066",
-      "url": "https://open.spotify.com/track/3x2Gfxh6jk60ZBAr1hH6xr"
+      "duration_ms": 215000,
+      "name": "\u611b\u306a\u3093\u3066",
+      "url": "https://open.spotify.com/track/5O2RScbUHtFInUWpDLugjm"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1199,34 +1199,18 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u611b\u306a\u3093\u3066",
-        "url": "https://open.spotify.com/album/4cPOrjOLMnDZDyeVpk0yZp"
+        "name": "\u60b2\u3057\u307f\u3055\u3048\u5927\u4eba\u3073\u3066",
+        "url": "https://open.spotify.com/album/2yQEuKkCsYFOlwCi4sAOsZ"
       },
       "artists": [
         {
-          "name": "\u308c\u3093",
-          "url": "https://open.spotify.com/artist/2Hf3gzOBTpBaL0SqyPjX8m"
+          "name": "amazarashi",
+          "url": "https://open.spotify.com/artist/6T4K8YuFc0JPDrYgABbxao"
         }
       ],
-      "duration_ms": 215000,
-      "name": "\u611b\u306a\u3093\u3066",
-      "url": "https://open.spotify.com/track/5O2RScbUHtFInUWpDLugjm"
-    },
-    {
-      "added_at": "2026-12-08 15:00:42",
-      "album": {
-        "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b (Spotify BLUE? It's Okay Ver.)",
-        "url": "https://open.spotify.com/album/1mWiuwhV5RBXLPCAHyq3LA"
-      },
-      "artists": [
-        {
-          "name": "\u306b\u3057\u306a",
-          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
-        }
-      ],
-      "duration_ms": 328000,
-      "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b - Spotify BLUE? It's Okay Ver.",
-      "url": "https://open.spotify.com/track/21F8twSEPo58JWpRqUZH9v"
+      "duration_ms": 265337,
+      "name": "\u60b2\u3057\u307f\u3055\u3048\u5927\u4eba\u3073\u3066",
+      "url": "https://open.spotify.com/track/3x2Gfxh6jk60ZBAr1hH6xr"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1243,6 +1227,22 @@
       "duration_ms": 317600,
       "name": "\u3082\u3057\u3001",
       "url": "https://open.spotify.com/track/7fYV1z2NNeAr8SZ2wtvD3o"
+    },
+    {
+      "added_at": "2026-12-08 15:00:42",
+      "album": {
+        "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b (Spotify BLUE? It's Okay Ver.)",
+        "url": "https://open.spotify.com/album/1mWiuwhV5RBXLPCAHyq3LA"
+      },
+      "artists": [
+        {
+          "name": "\u306b\u3057\u306a",
+          "url": "https://open.spotify.com/artist/2aoUBwmHWln0JSEZbi9E70"
+        }
+      ],
+      "duration_ms": 328000,
+      "name": "\u305d\u3057\u3066\u50d5\u306f\u9014\u65b9\u306b\u66ae\u308c\u308b - Spotify BLUE? It's Okay Ver.",
+      "url": "https://open.spotify.com/track/21F8twSEPo58JWpRqUZH9v"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1375,6 +1375,26 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
+        "name": "My Home",
+        "url": "https://open.spotify.com/album/4EvV9giGx7TnBSKggCFKwE"
+      },
+      "artists": [
+        {
+          "name": "\u8309\u3072\u308b",
+          "url": "https://open.spotify.com/artist/5bWP5BvE7omi0VcYqs2S5R"
+        },
+        {
+          "name": "Glenn Yong",
+          "url": "https://open.spotify.com/artist/30OV13xhfDuLD5dIMT3GNA"
+        }
+      ],
+      "duration_ms": 265519,
+      "name": "My Home",
+      "url": "https://open.spotify.com/track/6tVbSlML7j3fpbFEgRKQOx"
+    },
+    {
+      "added_at": "2026-12-08 15:00:42",
+      "album": {
         "name": "\u30a2\u30f3\u30ea\u30a2\u30eb\u30ba",
         "url": "https://open.spotify.com/album/2RXj78kH4LU4sKPr822Mqv"
       },
@@ -1423,26 +1443,6 @@
       "duration_ms": 212705,
       "name": "\u5e78\u305b\u3067\u6d99\u304c\u51fa\u308b\u306e\u306f\u3002",
       "url": "https://open.spotify.com/track/5ejGLMzqvaK1diWirAoDeY"
-    },
-    {
-      "added_at": "2026-12-08 15:00:42",
-      "album": {
-        "name": "My Home",
-        "url": "https://open.spotify.com/album/4EvV9giGx7TnBSKggCFKwE"
-      },
-      "artists": [
-        {
-          "name": "\u8309\u3072\u308b",
-          "url": "https://open.spotify.com/artist/5bWP5BvE7omi0VcYqs2S5R"
-        },
-        {
-          "name": "Glenn Yong",
-          "url": "https://open.spotify.com/artist/30OV13xhfDuLD5dIMT3GNA"
-        }
-      ],
-      "duration_ms": 265519,
-      "name": "My Home",
-      "url": "https://open.spotify.com/track/6tVbSlML7j3fpbFEgRKQOx"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1527,22 +1527,6 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "MUJO",
-        "url": "https://open.spotify.com/album/7Ju5q0g98VDLgoaNXhMvML"
-      },
-      "artists": [
-        {
-          "name": "Kazuya Yoshii",
-          "url": "https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj"
-        }
-      ],
-      "duration_ms": 249383,
-      "name": "MUJO",
-      "url": "https://open.spotify.com/track/6yXfrAofIwIYl3vdl6rN8W"
-    },
-    {
-      "added_at": "2026-12-08 15:00:42",
-      "album": {
         "name": "\u30e9\u30c3\u30ad\u30fc",
         "url": "https://open.spotify.com/album/6hpC9SlFsWO5j7n9K4krRY"
       },
@@ -1559,18 +1543,18 @@
     {
       "added_at": "2026-12-08 15:00:42",
       "album": {
-        "name": "\u30a2\u30f3\u30ea\u30a2\u30eb\u30ba",
-        "url": "https://open.spotify.com/album/1JAeFQirCOSnu6n4rPjgUe"
+        "name": "MUJO",
+        "url": "https://open.spotify.com/album/7Ju5q0g98VDLgoaNXhMvML"
       },
       "artists": [
         {
-          "name": "sanetii",
-          "url": "https://open.spotify.com/artist/109bnAEaRhXbAKv7rlP1yy"
+          "name": "Kazuya Yoshii",
+          "url": "https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj"
         }
       ],
-      "duration_ms": 160183,
-      "name": "\u30a2\u30f3\u30ea\u30a2\u30eb\u30ba",
-      "url": "https://open.spotify.com/track/1Dk0ir8mfxqkruXfOk7Bgq"
+      "duration_ms": 249383,
+      "name": "MUJO",
+      "url": "https://open.spotify.com/track/6yXfrAofIwIYl3vdl6rN8W"
     },
     {
       "added_at": "2026-12-08 15:00:42",
@@ -1587,6 +1571,22 @@
       "duration_ms": 183382,
       "name": "yokaze",
       "url": "https://open.spotify.com/track/2AvVVhk0dp4806AkLqsdvJ"
+    },
+    {
+      "added_at": "2026-12-08 15:00:42",
+      "album": {
+        "name": "\u30a2\u30f3\u30ea\u30a2\u30eb\u30ba",
+        "url": "https://open.spotify.com/album/1JAeFQirCOSnu6n4rPjgUe"
+      },
+      "artists": [
+        {
+          "name": "sanetii",
+          "url": "https://open.spotify.com/artist/109bnAEaRhXbAKv7rlP1yy"
+        }
+      ],
+      "duration_ms": 160183,
+      "name": "\u30a2\u30f3\u30ea\u30a2\u30eb\u30ba",
+      "url": "https://open.spotify.com/track/1Dk0ir8mfxqkruXfOk7Bgq"
     },
     {
       "added_at": "2026-12-08 15:00:42",

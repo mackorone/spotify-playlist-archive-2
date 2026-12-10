@@ -1223,6 +1223,40 @@
     },
     {
       "album": {
+        "name": "Calendar Girls",
+        "url": "https://open.spotify.com/album/2IIP8D9IjBiwJOWXyqkTS3"
+      },
+      "artists": [
+        {
+          "name": "\u308f\u304b",
+          "url": "https://open.spotify.com/artist/0BLxMRkaiGWM51JVDT3whG"
+        },
+        {
+          "name": "\u3075\u3046\u308a",
+          "url": "https://open.spotify.com/artist/2iHEDs0E5ZEvtrWzFqsAMw"
+        },
+        {
+          "name": "\u3059\u306a\u304a",
+          "url": "https://open.spotify.com/artist/683epNpqSgpv0KiISycISW"
+        },
+        {
+          "name": "\u308a\u3059\u3053",
+          "url": "https://open.spotify.com/artist/6zLRbPoNnxGxDxl5lY8ded"
+        },
+        {
+          "name": "STAR\u2606ANIS",
+          "url": "https://open.spotify.com/artist/6AoELdE5lI3gQXrF1HOegI"
+        }
+      ],
+      "date_added": "2026-11-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 298573,
+      "name": "Signalize!",
+      "url": "https://open.spotify.com/track/2Xi57bNjVQRppSQabyRb4x"
+    },
+    {
+      "album": {
         "name": "TV\u30a2\u30cb\u30e1/\u30c7\u30fc\u30bf\u30ab\u30fc\u30c9\u30c0\u30b9\u300e\u30a2\u30a4\u30ab\u30c4!\u300f\u4e3b\u984c\u6b4c/\u633f\u5165\u6b4c 1\u5e74\u76ee\u2460",
         "url": "https://open.spotify.com/album/4m4sqRHHpPhSXtocfoCWvM"
       },
@@ -1234,7 +1268,7 @@
       ],
       "date_added": "2022-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 299600,
       "name": "Signalize!",
       "url": "https://open.spotify.com/track/6t0AeW9qsw25DjexIPnv0N"

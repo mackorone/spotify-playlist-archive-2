@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,606 songs - 13 day 1 hr 38 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,606 songs - 13 day 1 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -757,12 +757,12 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 747 | [Amarti](https://open.spotify.com/track/2ofLhsIhX6nEZa21cmfHGD) | [Bekruud](https://open.spotify.com/artist/5chx6Kbsyug2xjG91C6eay) | [Progressioni](https://open.spotify.com/album/0dGmrzc0FxXhl5PuDPT4sf) | 5:08 |
 | 748 | [Il mondo fuori \-Germi\-](https://open.spotify.com/track/5QbMgWRsu06UnkFvhClKOb) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Elettricità \(Radio Version\)](https://open.spotify.com/album/5XqEsAqAOJQS52RC0qOq7A) | 2:56 |
 | 749 | [Normale](https://open.spotify.com/track/32CWOqPhaaE0ULrDFEqMiJ) | [ANTaRTide](https://open.spotify.com/artist/5A1amXG62NE1v0Q19CZSrT) | [Normale](https://open.spotify.com/album/2jlyR4XNUXKjTEZmyQx5Pm) | 2:31 |
-| 750 | [Relax](https://open.spotify.com/track/0XLDuwC2BUMr54SU1LCYX8) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Relax](https://open.spotify.com/album/2wq8ECH2d938pINlrNdwzd) | 2:19 |
+| 750 | [](https://open.spotify.com/track/0XLDuwC2BUMr54SU1LCYX8) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/2wq8ECH2d938pINlrNdwzd) | 0:00 |
 | 751 | [Rita la streghetta, la vera storia di Whisky il ragnetto](https://open.spotify.com/track/2F272x6gs47D9RWfCxcBHJ) | [Fakkinautika](https://open.spotify.com/artist/7t98FJi0ooEfFTHybstPgl) | [Una m minuscola](https://open.spotify.com/album/0f7f5G5phzcCVBevSPNaXK) | 2:44 |
 | 752 | [Spirito](https://open.spotify.com/track/02TjmGXQJlFWIjMZHIirkM) | [Bekruud](https://open.spotify.com/artist/5chx6Kbsyug2xjG91C6eay) | [Progressioni](https://open.spotify.com/album/0dGmrzc0FxXhl5PuDPT4sf) | 3:51 |
 | 753 | [Apnea](https://open.spotify.com/track/1sT98Sbal2QFeCGqlwtcYP) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Apnea](https://open.spotify.com/album/5YGNXqexHVhrsW3oj0ZhdK) | 2:57 |
 | 754 | [Incipit! \- Instrumental Version](https://open.spotify.com/track/6LdsM3LBiGEgFUXoPPzeSq) | [Menervah](https://open.spotify.com/artist/2aiGy5FSWy22PUb03v0qSU) | [Hard Times](https://open.spotify.com/album/4tDfAiPRA9WeZpZmXars8U) | 2:00 |
-| 755 | [Magic Stars](https://open.spotify.com/track/02HXbXer3RygM8jy9rMB68) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Magic Stars](https://open.spotify.com/album/5SidTnfDmZlPsjRfWi4ul8) | 2:30 |
+| 755 | [](https://open.spotify.com/track/02HXbXer3RygM8jy9rMB68) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/5SidTnfDmZlPsjRfWi4ul8) | 0:00 |
 | 756 | [Nemico](https://open.spotify.com/track/4OVEZSLIihj89PgVUuc8fv) | [Holyroh](https://open.spotify.com/artist/0LPwMpSScA73gR7VENCleQ) | [Nemico](https://open.spotify.com/album/1iMQ6bxPZSpNgw3jY9eT4u) | 2:47 |
 | 757 | [Senza Battito](https://open.spotify.com/track/2CK3CIyx7clRRYB4uzmvEw) | [ChiaroScuro](https://open.spotify.com/artist/5eseuLgyBu4fzbBag8nSOq) | [Senza Battito](https://open.spotify.com/album/15D2F95aYZYekRbTycxGVz) | 3:17 |
 | 758 | [Krazy Fly](https://open.spotify.com/track/63fTDMggPOZl8KFLWFE3en) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Krazy Fly](https://open.spotify.com/album/0nw5Lh2StuDmifWAH4dWxt) | 3:54 |
@@ -778,7 +778,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 768 | [Mi Fotti l'Anima](https://open.spotify.com/track/0DDTonQ2Vta5evZq8F60JN) | [ChiaroScuro](https://open.spotify.com/artist/5eseuLgyBu4fzbBag8nSOq) | [Mi Fotti l'Anima](https://open.spotify.com/album/4CBHa3GpO1HbyqwUg1m5xP) | 3:48 |
 | 769 | [Indimenticabile](https://open.spotify.com/track/4ochTtaaqxdPsoPLbF2bCu) | [Zelda Mab](https://open.spotify.com/artist/3tRheBiXq85niJZd1pN84U) | [Elettricità \(Radio Version\)](https://open.spotify.com/album/5XqEsAqAOJQS52RC0qOq7A) | 3:09 |
 | 770 | [Truman Show](https://open.spotify.com/track/1ydnnYfGssqlnLsfJX3Ked) | [Guida Galattica](https://open.spotify.com/artist/6dALgmDuM8lbsYjTRh7xlv) | [Truman Show](https://open.spotify.com/album/3zvQuQUm2qMwDOD49kRNi1) | 3:29 |
-| 771 | [Story Of A Journey](https://open.spotify.com/track/2UPxDVFQ2RqFEBZFwYXHgB) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Story Of A Journey](https://open.spotify.com/album/6CK5j6N0671hNoTHVUswwL) | 2:48 |
+| 771 | [](https://open.spotify.com/track/2UPxDVFQ2RqFEBZFwYXHgB) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/6CK5j6N0671hNoTHVUswwL) | 0:00 |
 | 772 | [SCATOLE CINESI](https://open.spotify.com/track/7x8Y0faXt3j3p31B75XTHb) | [VENDANT](https://open.spotify.com/artist/33KF3I4XUnQuS1RvwdtPWX) | [SCATOLE CINESI](https://open.spotify.com/album/2iXAZw3y2Bua43wiH9aiA3) | 3:36 |
 | 773 | [Favola a metà \- Remake](https://open.spotify.com/track/26RB0NTgRDqikA7tuQXpXR) | [Alessia Brightly](https://open.spotify.com/artist/5TCSLH5N1fkEbZmXerjINv) | [Senti\-Menti](https://open.spotify.com/album/7aTSmhAZwj0e0Mh1uwWRcY) | 3:48 |
 | 774 | [Eternamente Noi](https://open.spotify.com/track/2e96D2JE6aYBMWpOnlmgWs) | [ChiaroScuro](https://open.spotify.com/artist/5eseuLgyBu4fzbBag8nSOq) | [Eternamente Noi](https://open.spotify.com/album/5LJJ5DqENtySvKRHVbWEZh) | 3:36 |
@@ -883,7 +883,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 873 | [Ovunque comunque](https://open.spotify.com/track/6YA1D0KVmBpbqVHa7K9upi) | [Alessia Brightly](https://open.spotify.com/artist/5TCSLH5N1fkEbZmXerjINv) | [Senti\-Menti](https://open.spotify.com/album/7aTSmhAZwj0e0Mh1uwWRcY) | 3:58 |
 | 874 | [Nel cuore il mare](https://open.spotify.com/track/653e1Ju2TLLd3pQCEFf9bq) | [Marco Tobia](https://open.spotify.com/artist/03GV1BPNJYaXeo748CRhn8) | [11 novembre](https://open.spotify.com/album/1WJtkZgT9lAIGoF4MVX243) | 3:16 |
 | 875 | [QUELLO SBAGLIATO \(feat\. Nina Zilli\)](https://open.spotify.com/track/1Epvn9ddRoVGvTWrcWLwXR) | [Finley](https://open.spotify.com/artist/7JOervne0BnU0raxSI5Ooc), [Nina Zilli](https://open.spotify.com/artist/5zRmtoBOCk7JaYHI78Y5b5) | [QUELLO SBAGLIATO \(feat\. Nina Zilli\)](https://open.spotify.com/album/48kOjh22Rad3pBtkO4fcGk) | 2:40 |
-| 876 | [Song For Everyone](https://open.spotify.com/track/3ZvxODeu0qzkfDK1Pm4KP7) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Song For Everyone](https://open.spotify.com/album/5BNgXfgfTnhB9ckG7U4Bhk) | 2:12 |
+| 876 | [](https://open.spotify.com/track/3ZvxODeu0qzkfDK1Pm4KP7) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/5BNgXfgfTnhB9ckG7U4Bhk) | 0:00 |
 | 877 | [Non sono te](https://open.spotify.com/track/23iCusSk6qVDIOD5umPavY) | [OCCHIali](https://open.spotify.com/artist/2Teew5cjcAJRAQtvLqUJgd) | [Niente per niente](https://open.spotify.com/album/56cNKn5NnojKn1k8ocKYR6) | 3:06 |
 | 878 | [sei ore](https://open.spotify.com/track/6jRosOK5OnF3Cm75Ti1f2Y) | [Fast Animals and Slow Kids](https://open.spotify.com/artist/2n92OcdDhE5g2CpDI1rjH6) | [sei ore](https://open.spotify.com/album/2ZMaIMhaaAc4N7WDn4Bj4c) | 3:20 |
 | 879 | [Woop](https://open.spotify.com/track/2ePP3rSVuDyPqR52MMYjLe) | [Aledo](https://open.spotify.com/artist/1zut1l8F8d0ZF4KHCmhdy2), [Lilg YK](https://open.spotify.com/artist/0IDFBBEfukaoe0QZbe5V9x), [Jeve](https://open.spotify.com/artist/2oLaoMDrS45QdcUb49wWmc) | [Woop](https://open.spotify.com/album/6wC8KpnWUBsnfXdIzrgUno) | 3:37 |
@@ -1169,7 +1169,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 1159 | [Stop Me](https://open.spotify.com/track/4CuXQ9mercSGlJj0n7yOfw) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Stop Me](https://open.spotify.com/album/2KEXeYDi8pDJIPSDxR61b6) | 3:38 |
 | 1160 | [Crash Test](https://open.spotify.com/track/3kes5PMCzEHq3UjwaX9efM) | [Clod](https://open.spotify.com/artist/18bz99p6owi3MR35r1iiOQ) | [.Luxuria.](https://open.spotify.com/album/0EIPzJoZ46LUnkmMj3uCbZ) | 2:51 |
 | 1161 | [Dominates The Wall](https://open.spotify.com/track/0jnYNKIWcNnDTPxngafl0h) | [Ric art](https://open.spotify.com/artist/0lcbVRdnBooIR3KjqwfNRe), [RR!!c,..](https://open.spotify.com/artist/7B6wiQehIFEiAWbH4Fwi39) | [Dominates The Wall](https://open.spotify.com/album/5kvY47dNW2AiqkVclxcZ7R) | 2:11 |
-| 1162 | [Start The Universe](https://open.spotify.com/track/396Q9Vjx0OUlqf1fU3RLQu) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Start The Universe](https://open.spotify.com/album/1jq9LOYsNSTQLVXrH8aa4r) | 3:02 |
+| 1162 | [](https://open.spotify.com/track/396Q9Vjx0OUlqf1fU3RLQu) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/1jq9LOYsNSTQLVXrH8aa4r) | 0:00 |
 | 1163 | [Sono solo un uomo](https://open.spotify.com/track/6jwaAJV8FIpTh9jPUMOpBl) | [Giuseppe Maria Bità](https://open.spotify.com/artist/3Ad4P8c3SfurSzDt4SEJvY) | [Torna a scrivere per me](https://open.spotify.com/album/3SCF4pfu4XiNOEbWWNwXZa) | 3:54 |
 | 1164 | [The Obstacle](https://open.spotify.com/track/0yhK4EsaD1HMMmKZZMt1uu) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [The Obstacle](https://open.spotify.com/album/28ANvZsJFkBgQZ3fS2q5d7) | 3:48 |
 | 1165 | [From east to west](https://open.spotify.com/track/6ReVKHnqarCSlUzHct6pbw) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [From east to west](https://open.spotify.com/album/5TGWXU79TkABEo2bKm4aTG) | 4:54 |

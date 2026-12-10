@@ -4,7 +4,7 @@
 
 > 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: Sagiri Sól
 
-3,961 songs - 10 day 11 hr 53 min
+3,962 songs - 10 day 11 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1974,6 +1974,7 @@
 | [The Lady](https://open.spotify.com/track/3xRImSHrjR3NvA1z3m5fwL) | [Hannah Warm](https://open.spotify.com/artist/3NpwE88TR2nUKcmg87MeL7) | [The Lady](https://open.spotify.com/album/36O0qoIfcIEZMk5fygWZSU) | 3:49 | 2024-02-06 | 2024-02-14 |
 | [The Light](https://open.spotify.com/track/6Jf6l54ftlk6rvk14v0kma) | [Perfume](https://open.spotify.com/artist/2XMxWKPKCxoLkSdpCViCnr) | [The Light](https://open.spotify.com/album/3S3qjC95LDdkcmZ8G0w7Tt) | 3:35 | 2024-05-28 | 2024-06-19 |
 | [The Light is You \- feat\. TOMOO](https://open.spotify.com/track/4LarFf7VLuRu6PCpunabOh) | [象眠舎](https://open.spotify.com/artist/7KSV9OZfpTakHP1o9uPFG6), [TOMOO](https://open.spotify.com/artist/6rm1uaZjykvKCobTzRPs35) | [ひかりと、せかい](https://open.spotify.com/album/6OQ9CX6smpjSJWFTeFMz9I) | 6:38 | 2026-11-24 |  |
+| [The Lost Seasons](https://open.spotify.com/track/3FSnHHCXibkI6OMTWPzeZo) | [美波](https://open.spotify.com/artist/1KXJUpTiNeMv93LrJbbm7G) | [The Lost Seasons](https://open.spotify.com/album/5VJ3gfu9YBS9oTIA8BPj3v) | 5:31 | 2026-12-08 |  |
 | [The Memory of Persona](https://open.spotify.com/track/79wjyH8GhWosLYAlcBZWca) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [Falling into your eyes Record](https://open.spotify.com/album/5KLZZ5X7b8eM8OXXUBYfgz) | 3:20 | 2022-08-18 | 2022-08-24 |
 | [The Moon × 星なんて言わず](https://open.spotify.com/track/0d7SVjLgnPByAyPNR0NvPf) | [NakamuraEmi](https://open.spotify.com/artist/7eX8mTJPAukkgwgRvwrgFC), [藤原さくら](https://open.spotify.com/artist/5ciduzWXdsgIJYfJVkoEEa) | [The Moon × 星なんて言わず](https://open.spotify.com/album/2aMZjasuLppWmJiFE7g8MN) | 5:23 | 2022-09-15 | 2022-09-28 |
 | [The Nails](https://open.spotify.com/track/2etvnOCgpIt7Zz0d44h5oM) | [Tota](https://open.spotify.com/artist/5WIXXPkyVYncLscyUbDrpi) | [The Nails](https://open.spotify.com/album/67QCIL6ILTQRP9e7MRMkgl) | 4:19 | 2023-12-12 | 2024-01-31 |
@@ -3083,7 +3084,7 @@
 | [今を抱きしめて](https://open.spotify.com/track/3ZF2nGBsBYnAJylIEGslbZ) | [satomoka](https://open.spotify.com/artist/0yFTQM79Y12E6J6aOPRoZg) | [今を抱きしめて](https://open.spotify.com/album/5Pna8aXR0HdRtjqrevSumt) | 4:42 | 2025-11-04 | 2025-11-19 |
 | [今夜はHearty Party \(feat\. ひかり\)](https://open.spotify.com/track/38lA3pwmZVRNQ9OTeYv6ec) | [Tokimeki Records](https://open.spotify.com/artist/73vrL9RiKlSaQFo2izavC1), [ひかり](https://open.spotify.com/artist/7FqXFvzwNYVhW12u5O3yUc) | [今夜はHearty Party \(feat\. ひかり\)](https://open.spotify.com/album/3PQ48cj9CeKNdkOZthBeDt) | 4:52 | 2024-11-19 | 2024-12-11 |
 | [今日だけは思い出していい?](https://open.spotify.com/track/5objh7fI7Hl6Tw5oKOI1e1) | [Kaho Takada](https://open.spotify.com/artist/2naxjb1Tw8wasBjrc35Svj) | [今日だけは思い出していい?](https://open.spotify.com/album/5Fg4XX1oVtcblY2i2lvRha) | 3:17 | 2022-06-21 | 2022-07-26 |
-| [今日という日を](https://open.spotify.com/track/2iZFyqTZpXgh6mZFxvHtgS) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [今日という日を](https://open.spotify.com/album/4BAoQY8BW3PTfjVUeH1Pfw) | 4:37 | 2026-02-11 |  |
+| [今日という日を](https://open.spotify.com/track/2iZFyqTZpXgh6mZFxvHtgS) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [今日という日を](https://open.spotify.com/album/4BAoQY8BW3PTfjVUeH1Pfw) | 4:37 | 2026-02-11 | 2026-12-10 |
 | [今日の日はさようなら](https://open.spotify.com/track/4HsVLYW6FZbr20ZXZR61Wz) | [Little Glee Monster](https://open.spotify.com/artist/2N19kPGlqKY8GiyE4DkAtp) | [今日の日はさようなら](https://open.spotify.com/album/5mcAElDTPz2VjJiorse1Z8) | 2:18 | 2024-03-26 | 2024-04-10 |
 | [今生の喜](https://open.spotify.com/track/71dBOO3g27m1HPqA7bV7CP) | [Tina Moon](https://open.spotify.com/artist/3I1vLdkE4jPKqsbzkOQOIQ) | [今生の喜](https://open.spotify.com/album/2GUaWPSbCAaEDTGBvjHBW8) | 4:08 | 2023-10-31 | 2023-11-08 |
 | [令和Lady恋愛賛歌](https://open.spotify.com/track/3O6MkX4eUxdNcxGZRZ2y4H) | [Mitsuki Takahata](https://open.spotify.com/artist/6n21y1MVxkEBZnezjLGiXk) | [令和Lady恋愛賛歌](https://open.spotify.com/album/4vb0ONbzwvZBg4RedryIkn) | 2:45 | 2026-08-25 | 2026-10-16 |

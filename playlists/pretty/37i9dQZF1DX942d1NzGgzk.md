@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX942d1NzGgzk.md) - [plain]
 
 > The latest of R&B rising in the UK\. Cover: zuriel.
 
-[Spotify](https://open.spotify.com/user/spotify) - 170,594 likes - 69 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 170,603 likes - 69 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,4 +78,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX942d1NzGgzk.md) - [plain]
 | 68 | [Good Intentions](https://open.spotify.com/track/6QtcGEyLF3SPMoR8i5bsKI) | [Ego Ella May](https://open.spotify.com/artist/7ANeFdhioipksT9lqg0Ay6), [J Warner](https://open.spotify.com/artist/2qFIyqgMSxeb3rb9UDnOuo) | [Good Intentions](https://open.spotify.com/album/7KZbPMVX1MIgaamombQinf) | 3:14 |
 | 69 | [So…](https://open.spotify.com/track/1W31Osw7XybJ4YcS3NCOZ5) | [Ama](https://open.spotify.com/artist/2tAqnHDAgnGtjnlzyoa38L) | [So…](https://open.spotify.com/album/0OzdBCnFDAXd02FELiFPuN) | 3:16 |
 
-Snapshot ID: `AAAAACP18srACDOcwcRptzzfMugaREDh`
+Snapshot ID: `AAAAACaqh1lH1Osb6llNJbim2xW75jbf`

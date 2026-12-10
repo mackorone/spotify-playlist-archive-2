@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 
 > 今週も話題の新曲を最速で。 Cover: 折坂悠太 \*👉 <a href="https://spice.eplus.jp/articles/351042">連動記事</a>をSPICEでチェック!
 
-[Spotify](https://open.spotify.com/user/spotify) - 256,959 likes - 70 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 256,954 likes - 70 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 61 | [ファーストキス](https://open.spotify.com/track/4OZy1hr3UxdQ9TGnoAlwrz) | [Uru](https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k) | [それなのに](https://open.spotify.com/album/1zYoYdoDIqQfY3fyMpl0fY) | 3:52 |
 | 62 | [ラストログ](https://open.spotify.com/track/3aHFOcJARodWRfdP357jO3) | [PoNE.](https://open.spotify.com/artist/6TOrtAj85uIBnDcOUiYQA4) | [ネガフィルム](https://open.spotify.com/album/5xHLpNG65pJ4pktwXUdLYL) | 3:17 |
 | 63 | [Starlight](https://open.spotify.com/track/14Y04BsxYJIrwB0etouKmk) | [森光奏太](https://open.spotify.com/artist/57B5qOXdr6uX05jB77vl2I) | [Orbit](https://open.spotify.com/album/2jgDhu2vlMEoRYwhBxa1s5) | 3:15 |
-| 64 | [sweetie](https://open.spotify.com/track/13kOVK06vDRNZ56cusnT5Q) | [ponytailmama](https://open.spotify.com/artist/5IQlEyjvQlDqGQdFUkZIE0) | [sweetie](https://open.spotify.com/album/6AV8ZR2OpsUQ1qK15GS8Ag) | 3:45 |
+| 64 | [sweetie](https://open.spotify.com/track/13kOVK06vDRNZ56cusnT5Q) | [ponytailmama](https://open.spotify.com/artist/5IQlEyjvQlDqGQdFUkZIE0) | [sweetie](https://open.spotify.com/album/6AV8ZR2OpsUQ1qK15GS8Ag) | 3:28 |
 | 65 | [XTRAIN](https://open.spotify.com/track/3VJ8RZE69yRCrLWn6PceFj) | [XAMIYA](https://open.spotify.com/artist/6pscTrZm8WmvDi2oABuwgC) | [XTRAIN](https://open.spotify.com/album/0jFEwUefetPgmNQFrJ6H33) | 2:03 |
 | 66 | [Not yet \(feat\. Warbo\)](https://open.spotify.com/track/5PmKaPWQdsw1xL3m8ItvPL) | [906 / Nine\-O\-Six](https://open.spotify.com/artist/1Am4iFYCHbHzsstVYToEmK), [Warbo](https://open.spotify.com/artist/6qUWO5oN0ev54RCRiNa6eK) | [Not yet \(feat\. Warbo\)](https://open.spotify.com/album/54DWCNR7EG6q0ZhpeXPayU) | 2:50 |
 | 67 | [時々](https://open.spotify.com/track/5V4bKoORpSKI1mr5EM2XuF) | [idom](https://open.spotify.com/artist/2f1JDLogY8kLi804QEmMzx) | [時々](https://open.spotify.com/album/5Od6wSer7n0l47mBJw4yrH) | 3:25 |
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 69 | [Spin](https://open.spotify.com/track/44ZHXqCQZD1eXqwYfCWERt) | [Nezumi Coo](https://open.spotify.com/artist/485gYZbLuEOqVA4QqYsXjs), [FiJA](https://open.spotify.com/artist/37yszP4OZkNSupZFSPGtKl) | [Spin](https://open.spotify.com/album/68K9sUI8ScFy1l54a83A7G) | 2:44 |
 | 70 | [眠らない夜だ](https://open.spotify.com/track/4aoRPl487k47P4suALZiLQ) | [HoSoVoSo](https://open.spotify.com/artist/7iIrHfIBAARkPX2T9nQg9g) | [眠らない夜だ](https://open.spotify.com/album/5ZfwkUqKCEuauYf2FtBk0W) | 4:12 |
 
-Snapshot ID: `AAAAAAYW0ctX9nYm4yLaFQXHxj6cqVp9`
+Snapshot ID: `AAAAAFHQgGcxmanrF/8SZXumXiy+pG5l`

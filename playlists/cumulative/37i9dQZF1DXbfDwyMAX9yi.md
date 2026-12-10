@@ -4,7 +4,7 @@
 
 > The final chapter of Ruby and James\. Listen to the music from all three seasons of Maxton Hall: The World Between Us, now streaming on Prime Video.
 
-99 songs - 4 hr 43 min
+100 songs - 4 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -55,7 +55,8 @@
 | [Just The Two Of Us \- From "Maxton Hall"](https://open.spotify.com/track/0N9XLomQD4nfUcsLQ3jEsI) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6) | [Maxton Hall: The World Between Us \(Season 2\) \(Prime Video Original Series Soundtrack\)](https://open.spotify.com/album/3eUhERPCrMicJgO3oAQfil) | 1:24 | 2025-12-01 |  |
 | [Let Down \(Acoustic Version\) \(feat\. Victoria Hillestad\) \- from "Maxton Hall"](https://open.spotify.com/track/6kH6AdZkHsvlBVc6nfEmsr) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Victoria Hillestad](https://open.spotify.com/artist/5PQx75WvXW8l49ONY0C7IC) | [Maxton Hall: The World Between Us \(Season 1\) \(Amazon Original Series Soundtrack\)](https://open.spotify.com/album/3AjUBcGTv6uYjAH0VUPRQt) | 0:53 | 2024-06-06 |  |
 | [Let Down \(Extended Album Version\) \(feat\. Victoria Hillestad\) \- from "Maxton Hall"](https://open.spotify.com/track/2GWYhPDOC925K0J4Q3h7jn) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Victoria Hillestad](https://open.spotify.com/artist/5PQx75WvXW8l49ONY0C7IC) | [Maxton Hall: The World Between Us \(Season 1\) \(Amazon Original Series Soundtrack\)](https://open.spotify.com/album/3AjUBcGTv6uYjAH0VUPRQt) | 3:33 | 2024-06-06 |  |
-| [Let Go](https://open.spotify.com/track/6B4727cQxQekr0xRSofsEy) | [Alex Martura](https://open.spotify.com/artist/37tjt3cGt6FQPLu6IsorqP) | [Let Go](https://open.spotify.com/album/3txlx4xfHJmt0xQjZ8p6q1) | 4:26 | 2026-12-09 |  |
+| [Let Go](https://open.spotify.com/track/0Bary1wm0KXq4SaU5Cv1Co) | [Alex Martura](https://open.spotify.com/artist/37tjt3cGt6FQPLu6IsorqP) | [Let Go](https://open.spotify.com/album/3yrlP5qTICVrncMfOUDhRg) | 2:36 | 2026-12-09 |  |
+| [Let Go](https://open.spotify.com/track/6B4727cQxQekr0xRSofsEy) | [Alex Martura](https://open.spotify.com/artist/37tjt3cGt6FQPLu6IsorqP) | [Let Go](https://open.spotify.com/album/3txlx4xfHJmt0xQjZ8p6q1) | 4:26 | 2026-12-09 | 2026-12-10 |
 | [Let Go \(feat\. Kenyatta Joyner\) \- from "Maxton Hall"](https://open.spotify.com/track/0NABMdcwb40YzsJ634rzGe) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Kenyatta Joyner](https://open.spotify.com/artist/1pZg0JIQopGmtqbcODO0uD) | [Maxton Hall: The World Between Us \(Season 2\) \(Prime Video Original Series Soundtrack\)](https://open.spotify.com/album/3eUhERPCrMicJgO3oAQfil) | 1:46 | 2025-12-01 |  |
 | [Let You Down](https://open.spotify.com/track/52okn5MNA47tk87PeZJLEL) | [NF](https://open.spotify.com/artist/6fOMl44jA4Sp5b9PpYCkzz) | [Perception](https://open.spotify.com/album/1KOmHyNLuOe5YrPhD3Juuf) | 3:32 | 2025-12-01 |  |
 | [Like It Like That \(feat\. Dominik Büchele & Victoria Hillestad\) \- from "Maxton Hall"](https://open.spotify.com/track/5SKtQDtiEBWO0JPxVRoqth) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Dominik Büchele](https://open.spotify.com/artist/64t0VvGLsXyyru4FQ0GsGY), [Victoria Hillestad](https://open.spotify.com/artist/5PQx75WvXW8l49ONY0C7IC) | [Maxton Hall: The World Between Us \(Season 3 \- Episodes 1 & 2\) \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/7i2a1zgup1EKrozcSVR66e) | 2:01 | 2026-12-09 |  |

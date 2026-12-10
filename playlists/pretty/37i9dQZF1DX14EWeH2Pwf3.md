@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX14EWeH2Pwf3.md) - [plain]
 
 > MACE nelle 🎧 di tutti, e in cover della playlist urban più 🔥
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,111,914 likes - 64 songs - 3 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,111,755 likes - 64 songs - 3 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX14EWeH2Pwf3.md) - [plain]
 | 5 | [NON SEI PIÙ TU \(feat\. Lazza\)](https://open.spotify.com/track/1mkBx5wejPP9j4TVdcUQny) | [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s), [Lazza](https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM) | [TUTTO È POSSIBILE \- ATTO II](https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK) | 2:54 |
 | 6 | [Victory Lap \(feat\. Shiva, Geolier\)](https://open.spotify.com/track/2tmwbR99VkM2oJ2dWZ8Vx4) | [Sfera Ebbasta](https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz), [Shiva](https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS), [Geolier](https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s) | [PUROSANGUE](https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw) | 3:31 |
 | 7 | [KOPI LUWAK \(feat\. Kid Yugi, Marracash\)](https://open.spotify.com/track/6ieM664umhAKbH2Te9FabJ) | [TY1](https://open.spotify.com/artist/2DWRgncNMnTfwDiKSI0VoP), [Kid Yugi](https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca), [Marracash](https://open.spotify.com/artist/5AZuEF0feCXMkUCwQiQlW7) | [JUNKIE MUSIK](https://open.spotify.com/album/0LAqmRqZ6qLcI21wWcGE5l) | 3:33 |
-| 8 | [Marika \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
+| 8 | [Marika ꩜ \(con Artie 5ive\)](https://open.spotify.com/track/0ZPxhcWqqH8k9v1QJDoFbM) | [MACE](https://open.spotify.com/artist/7gjqZ8coFZimZDtdk04WP1), [Artie 5ive](https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF) | [SANGHA](https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD) | 3:11 |
 | 9 | [ME LO MERITO](https://open.spotify.com/track/4p8U0Nls3dmfb25GuXKuTB) | [Don Pero](https://open.spotify.com/artist/2KLafS2cc489GVGuYm5aE2) | [ME LO MERITO](https://open.spotify.com/album/2Y1WeU37VLuOKwKnaMAKAA) | 2:30 |
 | 10 | [SINTOMI FEAT TONY BOY](https://open.spotify.com/track/2dfbKRulZsi6sgbPFnuSre) | [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3), [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [SINTOMI FEAT TONY BOY](https://open.spotify.com/album/7JRnC0mQkPkRTuACTMdF36) | 2:50 |
 | 11 | [Moonlight \(feat\. Tony Boy\)](https://open.spotify.com/track/3QiRgLsRUWrErKPrWiD3NS) | [Sfera Ebbasta](https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz), [Tony Boy](https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk) | [PUROSANGUE](https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw) | 3:13 |
@@ -73,4 +73,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX14EWeH2Pwf3.md) - [plain]
 | 63 | [PROIETTILI \(feat\. Noyz Narcos, Guè, RRARI DAL TACCO\)](https://open.spotify.com/track/6aCwrGD1DSdpTcE4NATPdR) | [TY1](https://open.spotify.com/artist/2DWRgncNMnTfwDiKSI0VoP), [Noyz Narcos](https://open.spotify.com/artist/49UAapOfpOg1ZOU4xf2NgY), [Guè](https://open.spotify.com/artist/7F2utINZ6tSokSiZTQBE27), [RRARI DAL TACCO](https://open.spotify.com/artist/30fnIb0InCgAp2IPY17nqd) | [JUNKIE MUSIK](https://open.spotify.com/album/0LAqmRqZ6qLcI21wWcGE5l) | 2:50 |
 | 64 | [Pookie \(feat\. Capo Plaza\) \- Remix](https://open.spotify.com/track/1MtmXPxXP4ntSjfF5xnOyM) | [Aya Nakamura](https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg), [Capo Plaza](https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n) | [Pookie \(feat\. Capo Plaza\) \[Remix\]](https://open.spotify.com/album/75Y58W3tVyLOv1gOMXoNdq) | 3:08 |
 
-Snapshot ID: `AAAAAJQIQ/muiqasoyPn+H/dUzA6GtIr`
+Snapshot ID: `AAAAAM14EvPaMMWohSlq9EyJWVAXIR+N`

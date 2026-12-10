@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,069 likes - 134 songs - 8 hr 39 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,070 likes - 146 songs - 9 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -142,5 +142,17 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 132 | [Scratched from Existence](https://open.spotify.com/track/2AW5AuBb9OgatQbJ5dzJqI) | [Peace After Pain](https://open.spotify.com/artist/3QqmHJ9pTpYSPLzJ4aJgT7) | [Scratched From Existence](https://open.spotify.com/album/05eok6tNZibd8hueb3cD43) | 3:35 |
 | 133 | [Sullen & Grey](https://open.spotify.com/track/16i6odnp5Js6pzQJrHSbGD) | [Massey's Cross](https://open.spotify.com/artist/44srOgIHTKwyOBmWW1tqkQ) | [Unbroken After the Storm](https://open.spotify.com/album/7wsDt2Eqn8EXfE6W22o1Lo) | 4:34 |
 | 134 | [Jim](https://open.spotify.com/track/5adq0eY0H1RGu2O8czY5eC) | [Fuzz Ritual](https://open.spotify.com/artist/3RJsFvH7ObflzxKcOrGM82) | [Jim](https://open.spotify.com/album/1nIkyHVQ3PptQVMaBc8bzO) | 4:42 |
+| 135 | [Sweet Jezebel](https://open.spotify.com/track/29SbNKg34YbAaC27eGGiQ7) | [Massey's Cross](https://open.spotify.com/artist/44srOgIHTKwyOBmWW1tqkQ) | [Memorial](https://open.spotify.com/album/2k8sdKIeYBSy6QTWZLPGWK) | 3:53 |
+| 136 | [Famous with Daydreams](https://open.spotify.com/track/41kEMScDig1HegmbTHUdd4) | [Exit 451](https://open.spotify.com/artist/03dRGz4YAGJoPZZxfJXP6v) | [Famous with Daydreams](https://open.spotify.com/album/2mCRbxToIj7G2IcM6an8CZ) | 3:31 |
+| 137 | [After Dark](https://open.spotify.com/track/42Zv80nRqZIFXxwCs3Q1GO) | [SS.PERSIAN](https://open.spotify.com/artist/0OrIsLM9dCRG7SzGpzlhNJ) | [After Dark](https://open.spotify.com/album/3e1s5HIjxf3f81dYnWxmIh) | 4:07 |
+| 138 | [Night Owl](https://open.spotify.com/track/1UyY96jznnAnBBZsMCLe8W) | [Sons of Artemis](https://open.spotify.com/artist/3CJUgHDUYepXNXEqqXUGgh) | [Night Owl](https://open.spotify.com/album/0VoBuK1zHSGAfr49KBxddN) | 3:24 |
+| 139 | [Party Animal](https://open.spotify.com/track/2Vd98cmLVJdJgdkGpTah1E) | [Lenny the Heart](https://open.spotify.com/artist/02OkwDl311lopqsuAp2o1U) | [ROKKLENIN](https://open.spotify.com/album/1DzQxWk6hHcDmrFteFUpSn) | 4:25 |
+| 140 | [This Minute](https://open.spotify.com/track/05c1xXHP0C7DZzwo5XcIbu) | [Bandana Sons](https://open.spotify.com/artist/5ZtCpzKBvWl7hr0RijnrUH) | [This Minute](https://open.spotify.com/album/0RkysnwHA3QJX0rYfxmQ1m) | 3:37 |
+| 141 | [Falling](https://open.spotify.com/track/3fL8rMHszjxoOpCGZLM0Mf) | [Corporation D](https://open.spotify.com/artist/1jbnzCUkphvx4X9cW7qZky) | [100 000 V](https://open.spotify.com/album/2eLpD9mzRJjBfHk11fJBUr) | 4:28 |
+| 142 | [Espíritu Obsesor](https://open.spotify.com/track/4unbolexWKQdRLDDmRHdFO) | [Leandro Barbosa](https://open.spotify.com/artist/7EDpTG6N9LLCLG1Jph113P) | [Espíritu Obsesor](https://open.spotify.com/album/3t3uOlFfs1PuTTSAg5AhsX) | 3:49 |
+| 143 | [Fight For It](https://open.spotify.com/track/6Z69YLG33FcALcDo18W5s5) | [Gravens](https://open.spotify.com/artist/3ynl82AyQaG2Rw8Kws3f7Y) | [Bone Doll](https://open.spotify.com/album/5qmKSW8uJP1eKDonVStibv) | 3:31 |
+| 144 | [Old Enough](https://open.spotify.com/track/72Fx8gY38Wr9XxETrPEvKd) | [Harold Payne](https://open.spotify.com/artist/1BfgVctke9PP5LJDIWrUxC) | [Old Enough](https://open.spotify.com/album/7b6P1hUrUxbPTOXU4E7EkI) | 3:26 |
+| 145 | [You Have To Know](https://open.spotify.com/track/1lPyg53yaQ0jtjIMPgwUUo) | [Mike Power](https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b) | [You Have To Know](https://open.spotify.com/album/1U5AF1nIfxDw87PUIqsdyg) | 2:44 |
+| 146 | [Devil's Tritone](https://open.spotify.com/track/3iPRRYGK6HDcxWNMebuc60) | [Tommy Schenker](https://open.spotify.com/artist/6xKu6qqRUAd7RJHarRoIyC) | [Devil's Tritone](https://open.spotify.com/album/2rd9CGbE1VFveckWCmPptu) | 3:06 |
 
-Snapshot ID: `AAANp8jqOJiKfCPpbyXz0aMREkmzng+z`
+Snapshot ID: `AAANs8Ue4XwyXiWSep5UetR4xC1iK5/7`

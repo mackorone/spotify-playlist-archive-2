@@ -17895,6 +17895,24 @@
     },
     {
       "album": {
+        "name": "A\u011fla\u015f\u0131r\u0131z Beraber",
+        "url": "https://open.spotify.com/album/4s78ttzE1w4rNLZcoQMBfy"
+      },
+      "artists": [
+        {
+          "name": "Mert \u00c7odur",
+          "url": "https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg"
+        }
+      ],
+      "date_added": "2026-12-03",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170274,
+      "name": "A\u011fla\u015f\u0131r\u0131z Beraber",
+      "url": "https://open.spotify.com/track/0zM6Vn8Yo0LVMmsxzLRujO"
+    },
+    {
+      "album": {
         "name": "A\u011eLICAK OMZUN OLSA NOLUR?",
         "url": "https://open.spotify.com/album/6nqcXWFaIQwDHaBhSzJahO"
       },

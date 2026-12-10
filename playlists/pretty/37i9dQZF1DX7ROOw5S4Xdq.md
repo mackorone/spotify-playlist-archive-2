@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 
 > Ouça os últimos lançamentos da música Cristã\. Foto: Sarah Farias
 
-[Spotify](https://open.spotify.com/user/spotify) - 386,611 likes - 50 songs - 4 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 386,654 likes - 50 songs - 4 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 | 49 | [Eu Proclamo Jesus](https://open.spotify.com/track/1Ym10f5DUzjTfP6efvs5BG) | [Marianna Goes](https://open.spotify.com/artist/1R9EKfsx0KKM7M0M7Cz8gf) | [Eu Proclamo Jesus](https://open.spotify.com/album/6Dom5vKXTjhWq5LbqMMbg6) | 4:48 |
 | 50 | [Eu Vou Louvando](https://open.spotify.com/track/152yEreUlLDBrqqVGUq0Y7) | [Lu Quirino](https://open.spotify.com/artist/0Xd97yg7GBn14A591IQyzf) | [Eu Vou Louvando](https://open.spotify.com/album/16iila9Abomthy69Myt0b2) | 3:58 |
 
-Snapshot ID: `AAAAANvZ9rb84yZj1cz/b8cyoOHzewpy`
+Snapshot ID: `AAAAALACU+h9sHy89r/+gbPSqVXK+lcG`

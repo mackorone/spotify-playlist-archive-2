@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 
 > Weekly new Hardstyle releases! Cover: Project One
 
-[Spotify](https://open.spotify.com/user/spotify) - 309,401 likes - 100 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 309,505 likes - 100 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7NhGf24haor.md) - [plain]
 | 99 | [COCO](https://open.spotify.com/track/45iei77F3AcNyxY72PNEiC) | [Hans Glock](https://open.spotify.com/artist/2z6v7CjHOFGCsZlICgl52s), [Ruthless](https://open.spotify.com/artist/0xMCuSqF7uPefaatWnEx7F), [Dr Rude](https://open.spotify.com/artist/5akubyqg9eYtnCtDEeJz2s), [Papi Mikey Dinero](https://open.spotify.com/artist/1ZzkltVaZc6BPQ9tluPtGi) | [COCO](https://open.spotify.com/album/3S0geRnQJwqUUF8dmwnz1A) | 2:25 |
 | 100 | [Funked Up](https://open.spotify.com/track/6MZOvJg1lacY1OWFksZq3u) | [Primeshock](https://open.spotify.com/artist/0BtiMLqwAvO3yHcPh5BWCS) | [Funked Up](https://open.spotify.com/album/5IgxCQWvJ8Wclxbvj9f5Co) | 2:03 |
 
-Snapshot ID: `AAAAALwXr0SqAOu+r0GLQ3R0EQAwkqtA`
+Snapshot ID: `AAAAAOTwC4p3bcPYVR8QmwJPsqN7zJUw`

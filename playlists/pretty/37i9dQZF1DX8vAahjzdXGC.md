@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari  Lafa Pratomo, Hindia, Banda Neira, SIENNA SPIRO dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,692 likes - 78 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,648 likes - 78 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,4 +87,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 77 | [Afterlife](https://open.spotify.com/track/4N4HNNGLEfMtx842cNS7qV) | [Kastra](https://open.spotify.com/artist/6sQYSV8XvcA9CQZb6OBHHC), [Mingue](https://open.spotify.com/artist/4esHHdhDN4oeg9zYkAFpUs) | [Afterlife](https://open.spotify.com/album/2d8eMDfdgnVkMNNRpFCIDn) | 3:13 |
 | 78 | [NeverChanges](https://open.spotify.com/track/7Hmnf4LqUh3AO76t7ofE80) | [Mascolo](https://open.spotify.com/artist/1hssO6mIBREUt4w6riUeBp) | [NeverChanges](https://open.spotify.com/album/2Sr3RNcxKSg4ORZfI0XP5r) | 3:25 |
 
-Snapshot ID: `AAAAAAXnBWq7iUSI7kV5nVD71uvchUHj`
+Snapshot ID: `AAAAALiEJj0IIVPQNywP4kaFEEhVe+0l`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3EbcelyrZPd.md) - [plain]
 
 > Get your fill of vibes straight out of Tanzania\. Cover: S2kizzy
 
-[Spotify](https://open.spotify.com/user/spotify) - 141,297 likes - 60 songs - 3 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 141,357 likes - 60 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3EbcelyrZPd.md) - [plain]
 | 59 | [Kama Sio](https://open.spotify.com/track/6S920U14Kw9v5dedojzQLA) | [Kusah](https://open.spotify.com/artist/260q55nLIeMDgpXiUJYTRK), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Kama Sio](https://open.spotify.com/album/3jlIsMfVbLH2l8aS8EgDvJ) | 3:14 |
 | 60 | [Nitakesha \(feat\. Dogo Paten\)](https://open.spotify.com/track/2C8obvSqFeBOtO9Q7OI0FG) | [Mocco Genius](https://open.spotify.com/artist/0qR7Js4rYymyutq0Sh8Fz9), [Dogo Paten](https://open.spotify.com/artist/0IVlD4qNndd1mcbVLILBQ9) | [Nitakesha \(feat\. Dogo Paten\)](https://open.spotify.com/album/0qjaqLhn7nZGb1SMxmROJz) | 2:19 |
 
-Snapshot ID: `AAAAAOFQEzAPjK4jNTiL3ah1WOAIJ1Vb`
+Snapshot ID: `AAAAACO9ro4r7uDC+VztiznXfy9i/uqm`

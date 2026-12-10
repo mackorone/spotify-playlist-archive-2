@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,791 songs - 4 day 8 hr 49 min
+1,792 songs - 4 day 8 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1569,6 +1569,7 @@
 | [Timewasters](https://open.spotify.com/track/56G3Tk04fSDDi4foq9PGvX) | [Worldview](https://open.spotify.com/artist/53AOSoE3dHnIV5IO2F1A0J) | [Timewasters](https://open.spotify.com/album/60UHrTyIUWd2vJGCJzhkao) | 3:50 | 2026-10-20 | 2026-12-04 |
 | [Tita](https://open.spotify.com/track/3szBoeI0YAihQVqTI70Dgz) | [Last Song Bea](https://open.spotify.com/artist/4EMwMsHZTGFZSE4Mxl3dhV) | [Tita](https://open.spotify.com/album/27TYK7VqoPwcGZFhU880y7) | 5:08 | 2026-05-19 | 2026-07-03 |
 | [To Love And Be Loved](https://open.spotify.com/track/5KJgyTaeYJ29Jj5To4gGLJ) | [Kirsten McCormick](https://open.spotify.com/artist/5aVcXf0H7xVRjipXnldgi8) | [Loving Well and Badly](https://open.spotify.com/album/4kT4HzepPBPjrbVm7vIFDU) | 4:53 | 2026-12-01 |  |
+| [Todo va a salir bien](https://open.spotify.com/track/6VZzhC7afhXcilHde5w6BG) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Todo va a salir bien](https://open.spotify.com/album/2XUEtNtVxkcSZMwefZfJrz) | 3:15 | 2026-12-10 |  |
 | [Together Forever](https://open.spotify.com/track/52iZ8XgcPT09O8zs4KZz48) | [Distortion Peak](https://open.spotify.com/artist/7f6wI2Pt4JIYxcvjwyfCix) | [Together Forever](https://open.spotify.com/album/6rRWrGfD2j9MsJIIYwlRCR) | 2:45 | 2026-08-08 | 2026-09-17 |
 | [Told You](https://open.spotify.com/track/6pZsGdDiSmd3LprU64nkJZ) | [Tanner Boyle](https://open.spotify.com/artist/0z56LGlbYts7mFcxurWIbt) | [Told You](https://open.spotify.com/album/3dhWJaOEj6IPGewYz7x46O) | 3:23 | 2026-04-21 | 2026-06-05 |
 | [Tomando lo que me hace bien](https://open.spotify.com/track/5liTgR5jBraxJwnBdY9uy8) | [Orlando Vitale](https://open.spotify.com/artist/2CQ4n8I7rMZiujKRFlQqZa) | [Tomando lo que me hace bien](https://open.spotify.com/album/4242ndADN3vGSm0Yw1EqHf) | 5:05 | 2026-04-24 | 2026-06-05 |

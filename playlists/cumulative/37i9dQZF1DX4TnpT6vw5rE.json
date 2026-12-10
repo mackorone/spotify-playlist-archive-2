@@ -4264,7 +4264,7 @@
       ],
       "date_added": "2022-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 196000,
       "name": "Liberation",
       "url": "https://open.spotify.com/track/2CbHrpzQRhQ1uG0J2dMrCP"
@@ -7250,6 +7250,32 @@
       "duration_ms": 196029,
       "name": "Thusly",
       "url": "https://open.spotify.com/track/48F6iXWHoSdCYPAuhEYNKZ"
+    },
+    {
+      "album": {
+        "name": "Tides Inside a Frame",
+        "url": "https://open.spotify.com/album/3Ulbd3IgkmfzRwJHYU5xIA"
+      },
+      "artists": [
+        {
+          "name": "LUMA",
+          "url": "https://open.spotify.com/artist/1kRH2n1ypScj3o93vHpUyl"
+        },
+        {
+          "name": "Luis \u00c1lvarez",
+          "url": "https://open.spotify.com/artist/3zowTYcPBFKlG4Hi98bPpq"
+        },
+        {
+          "name": "Margarida Mari\u00f1o",
+          "url": "https://open.spotify.com/artist/6d46QvDHqOF8PZJlEEsC4u"
+        }
+      ],
+      "date_added": "2026-10-05",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182000,
+      "name": "Tides Inside a Frame",
+      "url": "https://open.spotify.com/track/2CROpG7QTQsBd3MAcs3Wsw"
     },
     {
       "album": {

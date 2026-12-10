@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The best new music from independent artists and labels.  Featuring Slippers. Curated with love by human Spotify editors.",
+  "description": "The best new music from independent artists and labels.  Featuring imzoo. Curated with love by human Spotify editors.",
   "name": "Fresh Finds",
   "tracks": [
     {
@@ -1426,7 +1426,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 209916,
       "name": "23",
       "url": "https://open.spotify.com/track/3ST1e6Qzh9VeWOPSOTHSuq"
@@ -8716,7 +8716,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 279480,
       "name": "Amazing Grace",
       "url": "https://open.spotify.com/track/7wdVWU0mWfXieiORD0PNh6"
@@ -13546,7 +13546,7 @@
       ],
       "date_added": "2026-04-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 206470,
       "name": "Backseat",
       "url": "https://open.spotify.com/track/6joa4w2yIUVroOguntE5s4"
@@ -14152,7 +14152,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 249659,
       "name": "Bad Guy",
       "url": "https://open.spotify.com/track/7jsz9cVdlb9cLyQP251FFZ"
@@ -17538,6 +17538,24 @@
       "duration_ms": 262427,
       "name": "Best of Me",
       "url": "https://open.spotify.com/track/4Sy2gpNfLf7xbmhbTubbRl"
+    },
+    {
+      "album": {
+        "name": "Best Thing About You",
+        "url": "https://open.spotify.com/album/5FH6cnwcActIdCYprc6s7B"
+      },
+      "artists": [
+        {
+          "name": "Miluhska",
+          "url": "https://open.spotify.com/artist/7N3So4jUBd3uUbbx40TjpY"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189677,
+      "name": "Best Thing About You",
+      "url": "https://open.spotify.com/track/3W5BiJJrv3dSDInp29NYbg"
     },
     {
       "album": {
@@ -27084,7 +27102,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 142869,
       "name": "Call Me If You Need Me",
       "url": "https://open.spotify.com/track/7bjYJFNaeUcgbCy4fkoFxO"
@@ -29282,6 +29300,24 @@
       "duration_ms": 351219,
       "name": "CAT",
       "url": "https://open.spotify.com/track/7Mb68gtrUlxBbGgcE2Fv0Y"
+    },
+    {
+      "album": {
+        "name": "Catalina Speedwash",
+        "url": "https://open.spotify.com/album/6XYc4uWuag1BaIIbbJYytH"
+      },
+      "artists": [
+        {
+          "name": "Sterling Gavinski",
+          "url": "https://open.spotify.com/artist/17Ruw3s2qX8baiOxvui0Wj"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258857,
+      "name": "Catalina Speedwash",
+      "url": "https://open.spotify.com/track/5YXZUCGIWzJweix4HLppcr"
     },
     {
       "album": {
@@ -31876,7 +31912,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 220235,
       "name": "Circles",
       "url": "https://open.spotify.com/track/4YL9FdpRzBMTxzjKK9YILf"
@@ -32002,7 +32038,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 273230,
       "name": "CIT\u00cd",
       "url": "https://open.spotify.com/track/2GkWdBXhJv0NYA3e5nYM1T"
@@ -39834,6 +39870,24 @@
       "duration_ms": 123767,
       "name": "DAPS, HANDSHAKES & HUGS",
       "url": "https://open.spotify.com/track/3ysekpjPtqYR1YvW50KOBI"
+    },
+    {
+      "album": {
+        "name": "Dare to talk",
+        "url": "https://open.spotify.com/album/7oFKuh1onKn1DaHb99sC6B"
+      },
+      "artists": [
+        {
+          "name": "Zoumer",
+          "url": "https://open.spotify.com/artist/2gvZEOoUMIzYFrXeqMaALB"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143800,
+      "name": "Dare to talk",
+      "url": "https://open.spotify.com/track/0vSovpy2oSbWg9z6hhj02h"
     },
     {
       "album": {
@@ -55952,7 +56006,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 170776,
       "name": "Fear Gone",
       "url": "https://open.spotify.com/track/3gr8hUGo6FIF38u263pkpq"
@@ -66695,6 +66749,24 @@
     },
     {
       "album": {
+        "name": "Going Nowhere",
+        "url": "https://open.spotify.com/album/42rcpVnBBFKAwUFNs38oRO"
+      },
+      "artists": [
+        {
+          "name": "Babitha",
+          "url": "https://open.spotify.com/artist/2I2YUGgtWpuhyI1mUzom4y"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261540,
+      "name": "Going Nowhere",
+      "url": "https://open.spotify.com/track/4wTTx5fx6pJCsGreDGcw3H"
+    },
+    {
+      "album": {
         "name": "going nowhere",
         "url": "https://open.spotify.com/album/7CmqBe0Ox1yRHKMckWkXeA"
       },
@@ -70309,6 +70381,24 @@
     },
     {
       "album": {
+        "name": "Hang in there, baby!",
+        "url": "https://open.spotify.com/album/30CXytWttA1q8s9rauSufY"
+      },
+      "artists": [
+        {
+          "name": "Evelyn Gray",
+          "url": "https://open.spotify.com/artist/3ROjDWkV3PwlHpHKrSv1T8"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262146,
+      "name": "Hang in there, baby!",
+      "url": "https://open.spotify.com/track/11obReeKUngbfGckgWPrH1"
+    },
+    {
+      "album": {
         "name": "Hang It Up",
         "url": "https://open.spotify.com/album/7fkZLGTOfCVShnn8X0JLjj"
       },
@@ -71864,7 +71954,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 110869,
       "name": "Healing",
       "url": "https://open.spotify.com/track/1tKz8mIet8YXUbbVhtvaiZ"
@@ -78548,7 +78638,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 183857,
       "name": "I Am God",
       "url": "https://open.spotify.com/track/1I0bdA0ZAyDYDriO2aLZ34"
@@ -87862,7 +87952,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 184864,
       "name": "It's a Fever",
       "url": "https://open.spotify.com/track/4enhiMk65c2Ea7GFUSCvwv"
@@ -90224,6 +90314,24 @@
       "duration_ms": 210871,
       "name": "Just Being Honest",
       "url": "https://open.spotify.com/track/7IHcCpSyRjHr9R5OPbnrUH"
+    },
+    {
+      "album": {
+        "name": "SHOW TRACKS",
+        "url": "https://open.spotify.com/album/1uuFuMWqiL73zrY9DBhc8U"
+      },
+      "artists": [
+        {
+          "name": "Atura",
+          "url": "https://open.spotify.com/artist/5nn0cIrXfm1pZ7jKFFexei"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197647,
+      "name": "Just Dance",
+      "url": "https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz"
     },
     {
       "album": {
@@ -97429,6 +97537,24 @@
     },
     {
       "album": {
+        "name": "Like We Used To Dream",
+        "url": "https://open.spotify.com/album/7n3HT9d14OBPxMNntRsDWe"
+      },
+      "artists": [
+        {
+          "name": "PASH",
+          "url": "https://open.spotify.com/artist/3jEgbW70PXxv993symSK35"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189886,
+      "name": "Like We Used To Dream",
+      "url": "https://open.spotify.com/track/0N0a6YcCtlRIwPkhbR7tzW"
+    },
+    {
+      "album": {
         "name": "like we're an indie movie",
         "url": "https://open.spotify.com/album/3LQV5S9PwcnBKe8veDhCbP"
       },
@@ -99220,6 +99346,24 @@
       "duration_ms": 189173,
       "name": "Lonely In Nairobi",
       "url": "https://open.spotify.com/track/6ilStQsc2cozlrjmseAJ7N"
+    },
+    {
+      "album": {
+        "name": "Lonely Room",
+        "url": "https://open.spotify.com/album/5MLCBG2RU6dJAtD1joYiS8"
+      },
+      "artists": [
+        {
+          "name": "Bella Band",
+          "url": "https://open.spotify.com/artist/3rY0E1mJxaFOI8FFLQoxPO"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154455,
+      "name": "Lonely Room",
+      "url": "https://open.spotify.com/track/7DZZ4MLSM4e1mjHYAntTQY"
     },
     {
       "album": {
@@ -101062,6 +101206,24 @@
       "duration_ms": 146754,
       "name": "LOVE CAN BE",
       "url": "https://open.spotify.com/track/2DDnB30ylJxaGGOk5echSP"
+    },
+    {
+      "album": {
+        "name": "Love Don\u2019t Come For Free",
+        "url": "https://open.spotify.com/album/2vhtlxhGL1jnS4NVBeAUnr"
+      },
+      "artists": [
+        {
+          "name": "Stevie Bill",
+          "url": "https://open.spotify.com/artist/72TRHiF9vPzDe78D4PmHWv"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241766,
+      "name": "Love Don\u2019t Come For Free",
+      "url": "https://open.spotify.com/track/65E8WX6GeWQtJM6kT4sbgG"
     },
     {
       "album": {
@@ -104654,6 +104816,24 @@
       "duration_ms": 243918,
       "name": "Make You Mad",
       "url": "https://open.spotify.com/track/5rCAIpNJOv4Kw9QOuvHUPA"
+    },
+    {
+      "album": {
+        "name": "Make you mine.",
+        "url": "https://open.spotify.com/album/3quvlROWJ5Jq8VI4EcAhyV"
+      },
+      "artists": [
+        {
+          "name": "Favour",
+          "url": "https://open.spotify.com/artist/7gOKBA8pmCoAX4KJXkjOpT"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 102857,
+      "name": "Make you mine.",
+      "url": "https://open.spotify.com/track/1827NnE8yYR8N9XBoqIGsE"
     },
     {
       "album": {
@@ -111162,7 +111342,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 202058,
       "name": "Moonlight",
       "url": "https://open.spotify.com/track/4gEL12We9HXKCV1MyXgLXB"
@@ -118273,6 +118453,24 @@
     },
     {
       "album": {
+        "name": "No More",
+        "url": "https://open.spotify.com/album/3nwEwmA4jrGVKeMk9WWnB0"
+      },
+      "artists": [
+        {
+          "name": "Sam Alfred",
+          "url": "https://open.spotify.com/artist/4PVzoVUDxey3mxGdkf4HgR"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233382,
+      "name": "No More",
+      "url": "https://open.spotify.com/track/6SFJFa24WYNJA2kNAfdWyo"
+    },
+    {
+      "album": {
         "name": "No More Favors",
         "url": "https://open.spotify.com/album/2RX13sEOl5v5XrfXfYdw3V"
       },
@@ -118566,28 +118764,6 @@
       "duration_ms": 174545,
       "name": "NO SE LO K TENES",
       "url": "https://open.spotify.com/track/4OAHUIoloKdik5KGTLJYqX"
-    },
-    {
-      "album": {
-        "name": "NO SLEEP JUST DRUGS",
-        "url": "https://open.spotify.com/album/28nF64lhimE9JL2R71L3N0"
-      },
-      "artists": [
-        {
-          "name": "deBasement",
-          "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl"
-        },
-        {
-          "name": "u.r.trax",
-          "url": "https://open.spotify.com/artist/5bGQtNvk4LrSUTZGzBiZq5"
-        }
-      ],
-      "date_added": "2026-12-02",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 192727,
-      "name": "NO SLEEP JUST DRUGS",
-      "url": "https://open.spotify.com/track/53jRqSNDaBT1Kp2fkLfyar"
     },
     {
       "album": {
@@ -120812,6 +120988,28 @@
       "duration_ms": 135384,
       "name": "Nside",
       "url": "https://open.spotify.com/track/02JosnlLwG7wEaG5NdUgJP"
+    },
+    {
+      "album": {
+        "name": "NSJD",
+        "url": "https://open.spotify.com/album/28nF64lhimE9JL2R71L3N0"
+      },
+      "artists": [
+        {
+          "name": "deBasement",
+          "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl"
+        },
+        {
+          "name": "u.r.trax",
+          "url": "https://open.spotify.com/artist/5bGQtNvk4LrSUTZGzBiZq5"
+        }
+      ],
+      "date_added": "2026-12-02",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192727,
+      "name": "NSJD",
+      "url": "https://open.spotify.com/track/53jRqSNDaBT1Kp2fkLfyar"
     },
     {
       "album": {
@@ -125168,6 +125366,24 @@
       "duration_ms": 263133,
       "name": "Out Of My Bag",
       "url": "https://open.spotify.com/track/1g8tO5yzWzparJKCJwj1ht"
+    },
+    {
+      "album": {
+        "name": "TMVVV",
+        "url": "https://open.spotify.com/album/0aHfmbEJkiGUPREkgWW06c"
+      },
+      "artists": [
+        {
+          "name": "imzoo",
+          "url": "https://open.spotify.com/artist/6j2dniBiWyEM20bd5GEc0Y"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214000,
+      "name": "Out of My Hands",
+      "url": "https://open.spotify.com/track/1xS7OxbT07r2hx7yHSW8l3"
     },
     {
       "album": {
@@ -130014,6 +130230,28 @@
       "duration_ms": 180000,
       "name": "Pinto",
       "url": "https://open.spotify.com/track/3OddtSTZ5AA8bqCyeTGkgi"
+    },
+    {
+      "album": {
+        "name": "Herzsprung",
+        "url": "https://open.spotify.com/album/0bOMbuBlJbKyajSoFMJxf1"
+      },
+      "artists": [
+        {
+          "name": "GB",
+          "url": "https://open.spotify.com/artist/4YMJGenzGCHYz30PRdTJP8"
+        },
+        {
+          "name": "Alba Akvama",
+          "url": "https://open.spotify.com/artist/0aOHcQWEx7wsZg277ZOcGe"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181308,
+      "name": "Pipe Dream",
+      "url": "https://open.spotify.com/track/5C3OWPfMnUxeJUdnuz9u1a"
     },
     {
       "album": {
@@ -138528,6 +138766,24 @@
       "duration_ms": 144147,
       "name": "RICK DENIMS",
       "url": "https://open.spotify.com/track/6uqcUT0cuNiMrZb480CpTA"
+    },
+    {
+      "album": {
+        "name": "Leave The Rodeo",
+        "url": "https://open.spotify.com/album/0mpmZSxQL3OCi3fgjxCH4n"
+      },
+      "artists": [
+        {
+          "name": "Tyler Miller",
+          "url": "https://open.spotify.com/artist/7tD6cGrcNPMfUl71KlFdBI"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155776,
+      "name": "Ricky Jones",
+      "url": "https://open.spotify.com/track/2PuGFoulOpYLrIGcCwXegf"
     },
     {
       "album": {
@@ -147676,7 +147932,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 202333,
       "name": "Shut up!",
       "url": "https://open.spotify.com/track/6b8fpbaD1gNQE8yxfvGegq"
@@ -157162,7 +157418,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 145979,
       "name": "still love",
       "url": "https://open.spotify.com/track/0nDlNp62aSOxg468sLnBUs"
@@ -158130,7 +158386,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 200144,
       "name": "Strawberry Kiss",
       "url": "https://open.spotify.com/track/46VzFee4gUQyGKqqajNQHG"
@@ -160968,7 +161224,7 @@
       ],
       "date_added": "2026-11-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 186155,
       "name": "Supernova",
       "url": "https://open.spotify.com/track/3HYStRor1g78cGa98YqMVK"
@@ -166596,7 +166852,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 234234,
       "name": "the garden",
       "url": "https://open.spotify.com/track/6UNPXam1VvfncctASM2EAy"
@@ -167362,6 +167618,24 @@
       "duration_ms": 152435,
       "name": "the mom song",
       "url": "https://open.spotify.com/track/1ll3KUyYBk2TQrOWQQ4ICV"
+    },
+    {
+      "album": {
+        "name": "The Mood for Love",
+        "url": "https://open.spotify.com/album/6gIVQxo5dU7Qi9EwF7r31g"
+      },
+      "artists": [
+        {
+          "name": "Malou",
+          "url": "https://open.spotify.com/artist/5r6KfrnIX83BPQFb9Paa2d"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192027,
+      "name": "The Mood for Love",
+      "url": "https://open.spotify.com/track/59brl7Wz3tYepc8QZlelvy"
     },
     {
       "album": {
@@ -169224,6 +169498,28 @@
       "duration_ms": 236734,
       "name": "Things Change",
       "url": "https://open.spotify.com/track/5UAzCfWYHNROeoFQxPcz2m"
+    },
+    {
+      "album": {
+        "name": "things I really meant (feat. Anatole Muster)",
+        "url": "https://open.spotify.com/album/7qYATo39oBlaYQxAINrghn"
+      },
+      "artists": [
+        {
+          "name": "SISTRA",
+          "url": "https://open.spotify.com/artist/0Y1A0tTg1P1q6FKqhM7grU"
+        },
+        {
+          "name": "Anatole Muster",
+          "url": "https://open.spotify.com/artist/3wfxadqnYdgo7M31acbDVK"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128842,
+      "name": "things I really meant (feat. Anatole Muster)",
+      "url": "https://open.spotify.com/track/3ISDutDfoqHdGiLSNiAZ5v"
     },
     {
       "album": {
@@ -180930,6 +181226,24 @@
       "duration_ms": 137647,
       "name": "Watch Me",
       "url": "https://open.spotify.com/track/6319BpXP42QAaXeELaPLmU"
+    },
+    {
+      "album": {
+        "name": "Testing My Patience",
+        "url": "https://open.spotify.com/album/41Ul6JM9deWxwwdz1fgMTZ"
+      },
+      "artists": [
+        {
+          "name": "Meter",
+          "url": "https://open.spotify.com/artist/5u883ydIc0OqMhplMjdSAE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243920,
+      "name": "Watch Me Bleed",
+      "url": "https://open.spotify.com/track/3EhyhKeJPfRNx9yoPVQbSp"
     },
     {
       "album": {

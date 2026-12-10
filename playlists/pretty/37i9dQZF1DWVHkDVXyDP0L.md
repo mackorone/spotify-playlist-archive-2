@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 
 > New and local indie noise\. Cover: West Thebarton
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,701 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,694 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVHkDVXyDP0L.md) - [plain]
 | 99 | [Batteries](https://open.spotify.com/track/7KtZDFSgmnkjIQ1rR89DZs) | [The Gnomes](https://open.spotify.com/artist/1Ax3BC6GoOGjSw2ipoi6P6) | [Batteries](https://open.spotify.com/album/5X2jlCCDBkW6N1qR6Bo7og) | 4:02 |
 | 100 | [i wanna \(feat\. Cat & Calmell\)](https://open.spotify.com/track/1h1uqphhKXQQfafA2hKyzy) | [REDD.](https://open.spotify.com/artist/57P5LrPq0ndI2MXkwVeDa9), [Cat & Calmell](https://open.spotify.com/artist/0SaaipFXHYbYDLDB6atAoR) | [i wanna \(feat\. Cat & Calmell\)](https://open.spotify.com/album/3MDLZIUel6QRneXgHS6NBv) | 2:52 |
 
-Snapshot ID: `AAAAAFZSHCc2p7wLHjEwBTnIKX7Yl3bA`
+Snapshot ID: `AAAAAKnB2JowEldII96GBqwvY2y6vGdR`

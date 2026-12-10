@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,345 likes - 126 songs - 7 hr 39 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,346 likes - 127 songs - 7 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -134,5 +134,6 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 124 | [CHIKI DOS](https://open.spotify.com/track/213VYXBUgUbIVwOF73VscN) | [DOXAN](https://open.spotify.com/artist/5X246ObvluQlKKfjS2nZVJ) | [CHIKI DOS](https://open.spotify.com/album/7dex6SPLx1mZGpzNb9TR0Y) | 5:50 |
 | 125 | [Two Souls](https://open.spotify.com/track/0y0ykZ1dkGc38jen90qV1j) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [Two Souls](https://open.spotify.com/album/3j90ztJwBxuyHuXoibG5Pa) | 4:00 |
 | 126 | [Страшная сила](https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF) | [два человека](https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ) | [Страшная сила](https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo) | 3:41 |
+| 127 | [Todo va a salir bien](https://open.spotify.com/track/6VZzhC7afhXcilHde5w6BG) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Todo va a salir bien](https://open.spotify.com/album/2XUEtNtVxkcSZMwefZfJrz) | 3:15 |
 
-Snapshot ID: `AAAaW2nAzRzPpylaz7aZskfiCDcMf9KI`
+Snapshot ID: `AAAaXHlAIT8QAgULpR6P919flne1saNx`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7EF8wVxBVhG.md) - [plain]
 
 > Enhance your concentration by traveling through different brainwave frequencies until you reach peak awareness in Gamma state.
 
-[Spotify](https://open.spotify.com/user/spotify) - 939,713 likes - 95 songs - 4 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 939,981 likes - 95 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7EF8wVxBVhG.md) - [plain]
 | 94 | [Mindscape Alpha 141 Hz \- 151 Hz](https://open.spotify.com/track/7rCbST2NMtDZYl92l98CPR) | [Brainbox](https://open.spotify.com/artist/54SQU5335smXLXiFTvOo30) | [Mindscape Alpha 141 Hz \- 151 Hz](https://open.spotify.com/album/09QbGjy5frXzGZSH2ohQjY) | 2:12 |
 | 95 | [Alpha Presence 65 Hz \- 73 Hz](https://open.spotify.com/track/7phsjQrEmCcJUSXnuhWpGC) | [Hertiva](https://open.spotify.com/artist/74FEcZMe3NSWC7TrZvmBOw) | [Alpha Presence 65 Hz \- 73 Hz](https://open.spotify.com/album/6qHywrzOdtv9YDWHu71sB2) | 2:48 |
 
-Snapshot ID: `AAAAAFO+/A+x2hbj7DM4tV1lt23IQJhu`
+Snapshot ID: `AAAAADTNyMKepjfEwHRZBRy6NRNYzq2t`

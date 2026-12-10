@@ -4,7 +4,7 @@
 
 > Playlist
 
-671 songs - 1 day 15 hr 43 min
+672 songs - 1 day 15 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -63,6 +63,7 @@
 | [Back in the Valley](https://open.spotify.com/track/42ifli02Y5C3OFZOIPDZ1m) | [Golf Trip](https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A) | [Back in the Valley](https://open.spotify.com/album/6avarjaIMnNNnszdJOWa3m) | 3:12 | 2026-05-15 |  |
 | [Backroads](https://open.spotify.com/track/5Ue710uILIzMHDOFOnWoyA) | [Grayson Hamm](https://open.spotify.com/artist/1zQbqJWYcdrVXef2iatspr) | [Backroads](https://open.spotify.com/album/2XS7exBkgGc8oReKKnOPfx) | 4:04 | 2026-09-02 |  |
 | [Balkan Boy](https://open.spotify.com/track/5fpMaZM0inTWBLJ3fPVXiZ) | [Hector Gachan](https://open.spotify.com/artist/7JWTyY1F2DGO4WphbQo2yM) | [Untitled '91](https://open.spotify.com/album/17YZ462PRpLKH87XkxSZGu) | 3:26 | 2023-10-25 |  |
+| [Ballerina](https://open.spotify.com/track/7p25mKFXPgeix1ufrzhl8w) | [Floral Couches](https://open.spotify.com/artist/3HiT8riBEhEKIuP2fyUOr6) | [Ballerina](https://open.spotify.com/album/4Z8EeaZNiLjkFaq42h4x1J) | 3:35 | 2026-12-09 |  |
 | [Be on My Side](https://open.spotify.com/track/2BoKtmCA83bq5AJ6m5Jvub) | [Kip Nelson](https://open.spotify.com/artist/5k62M5NJX9w9TbHpUKiRTs), [Bira](https://open.spotify.com/artist/5vNl7HjjP0VRlI0IZa1Osi) | [Be on My Side](https://open.spotify.com/album/69Xak2S0XkCpQhUBJUll1g) | 2:44 | 2023-10-25 |  |
 | [Beaches](https://open.spotify.com/track/49mCMSO35lFQ6suIp6YVMW) | [Tamasene](https://open.spotify.com/artist/3An7eBBOli7vKqSGCTnjLA) | [Beaches](https://open.spotify.com/album/1jgCxu2RcoDDscmiPMaJQt) | 3:22 | 2024-06-12 |  |
 | [Bed with Springs](https://open.spotify.com/track/0JnXTcOpySuaInMIfF5O0b) | [Butter Bath](https://open.spotify.com/artist/5iZ8TjSyYZoBSmVSZRIJjg) | [Bed with Springs](https://open.spotify.com/album/42DQbSpg4xgDSsl4COlGUs) | 3:58 | 2023-10-25 |  |

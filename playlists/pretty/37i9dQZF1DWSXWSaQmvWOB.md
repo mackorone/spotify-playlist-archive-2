@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSXWSaQmvWOB.md) - [plain]
 
 > New soul\-infused music! Cover: Bruno Mars
 
-[Spotify](https://open.spotify.com/user/spotify) - 825,027 likes - 116 songs - 6 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 825,055 likes - 116 songs - 6 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Kamikazi](https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86) | [D'Angelo](https://open.spotify.com/artist/336vr2M3Va0FjyvB55lJEd), [Slingbaum](https://open.spotify.com/artist/1PWbIqVLjvg2W4dU0LdMA2) | [Kamikazi](https://open.spotify.com/album/04YHw3mpkB0q9BHYT60Vxu) | 4:22 |
-| 2 | [Dance With Me](https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [The Romantic](https://open.spotify.com/album/7vI4iTxDmgEN63liQHPEX1) | 3:39 |
+| 1 | [Dance With Me](https://open.spotify.com/track/1myZ6GQewhAzMH2dKtKSWK) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C) | [The Romantic](https://open.spotify.com/album/7vI4iTxDmgEN63liQHPEX1) | 3:39 |
+| 2 | [Kamikazi](https://open.spotify.com/track/5NsWLe50IEKoV99IShQg86) | [D'Angelo](https://open.spotify.com/artist/336vr2M3Va0FjyvB55lJEd), [Slingbaum](https://open.spotify.com/artist/1PWbIqVLjvg2W4dU0LdMA2) | [Kamikazi](https://open.spotify.com/album/04YHw3mpkB0q9BHYT60Vxu) | 4:22 |
 | 3 | [Supernova](https://open.spotify.com/track/5UQPo4DofgIrrSZfliJYKR) | [Snoh Aalegra](https://open.spotify.com/artist/1A9o3Ljt67pFZ89YtPPL5X) | [Legendary Love](https://open.spotify.com/album/74ExA1UleSA3kSC0TyNObv) | 2:51 |
 | 4 | [Check In](https://open.spotify.com/track/4pietxRA7NhQXhgwhpNz2Q) | [Yas Mayou](https://open.spotify.com/artist/23tleadB20w0exvWcMYROK) | [\(Self\) Therapy](https://open.spotify.com/album/3opDWtbpgQFHKnmfmgxyrU) | 3:17 |
 | 5 | [Right Time](https://open.spotify.com/track/3X1a4hcEb7Tfek7dkoCtCU) | [Family Company](https://open.spotify.com/artist/68TMIdW3csuFrzKleLKrM0), [Sam Pounds](https://open.spotify.com/artist/1XoE8WpGuDGZ0SY1piWND1), [Shea Givens](https://open.spotify.com/artist/3JrKj7XoBT5EbFJB4exFKB) | [Pieces Of Us \(Deluxe\)](https://open.spotify.com/album/10qechH0IyuzRMXC25Ad2p) | 3:45 |
@@ -125,4 +125,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSXWSaQmvWOB.md) - [plain]
 | 115 | [DIG! \(feat\. Brian Jackson\)](https://open.spotify.com/track/58MkiOEe314jQ1MBUq3T49) | [Mamas Gun](https://open.spotify.com/artist/09bP40OuEV5tOM1rQnZNxI), [Brian Jackson](https://open.spotify.com/artist/2UXhlYaVdXWvO950p0wwrU) | [DIG! \(feat\. Brian Jackson\)](https://open.spotify.com/album/6GiZ0tbtdGBq8XvkJNndWM) | 3:36 |
 | 116 | [Do Whatchu Gotta](https://open.spotify.com/track/62BJVIeKG6pyFvJJKflaHi) | [Jarrod Lawson](https://open.spotify.com/artist/4iWcAreTBOIi9hUBa1TM2f) | [Do Whatchu Gotta](https://open.spotify.com/album/7ah6GnmzfDb4WWe1uFm8tq) | 3:38 |
 
-Snapshot ID: `AAAAALkPvnrsFigKOEErPTwGeTjfjmlz`
+Snapshot ID: `AAAAACv8/50WK8ts2H5Y867Kg4S3yNzP`

@@ -1,12 +1,12 @@
 {
   "description": "Novidades e hits do pop nacional pra te deixar mais leve. Foto: Elana Dara",
-  "num_followers": 432536,
+  "num_followers": 432530,
   "original_name": "Pop Leve",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABA5cD6iBJfzRdqqjYPwahJTcMnl",
+  "snapshot_id": "AAAAACNlKZ17NzXJ7PEmqlxQsF1Xehb9",
   "tracks": [
     {
       "added_at": "2026-12-04 03:00:15",
@@ -219,6 +219,26 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Mantra / A Ordem Natural das Coisas (Ao Vivo)",
+        "url": "https://open.spotify.com/album/17D4ALScZJK6Cq7IVZGCnw"
+      },
+      "artists": [
+        {
+          "name": "Rubel",
+          "url": "https://open.spotify.com/artist/0slVGXBggrLglTLNKbeEyW"
+        },
+        {
+          "name": "Emicida",
+          "url": "https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K"
+        }
+      ],
+      "duration_ms": 415296,
+      "name": "Mantra / A Ordem Natural das Coisas - Ao Vivo",
+      "url": "https://open.spotify.com/track/6h0Ftpxv9Ca9C4f5RJD6Uy"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "Fa\u00e7a Chuva Ou Fa\u00e7a Sol",
         "url": "https://open.spotify.com/album/55NNE6eRfjnatWPLa0aKx6"
       },
@@ -239,26 +259,6 @@
       "duration_ms": 277858,
       "name": "Fa\u00e7a Chuva Ou Fa\u00e7a Sol",
       "url": "https://open.spotify.com/track/67xifhsKAR6BpUc0zuGZW5"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Mantra / A Ordem Natural das Coisas (Ao Vivo)",
-        "url": "https://open.spotify.com/album/17D4ALScZJK6Cq7IVZGCnw"
-      },
-      "artists": [
-        {
-          "name": "Rubel",
-          "url": "https://open.spotify.com/artist/0slVGXBggrLglTLNKbeEyW"
-        },
-        {
-          "name": "Emicida",
-          "url": "https://open.spotify.com/artist/2d9LRvQJnAXRijqIJDDs2K"
-        }
-      ],
-      "duration_ms": 415296,
-      "name": "Mantra / A Ordem Natural das Coisas - Ao Vivo",
-      "url": "https://open.spotify.com/track/6h0Ftpxv9Ca9C4f5RJD6Uy"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -451,22 +451,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Navio",
-        "url": "https://open.spotify.com/album/3uTPn1oRVyrY4aLFm9yCgg"
-      },
-      "artists": [
-        {
-          "name": "Sim\u00e3o",
-          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
-        }
-      ],
-      "duration_ms": 182678,
-      "name": "Navio",
-      "url": "https://open.spotify.com/track/7qzbZOrOhXz3V0H5uXFL8P"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "Eu s\u00f3 quero um xod\u00f3",
         "url": "https://open.spotify.com/album/2s6qsazRApew3tJUkjoyps"
       },
@@ -487,6 +471,22 @@
       "duration_ms": 119340,
       "name": "Eu s\u00f3 quero um xod\u00f3",
       "url": "https://open.spotify.com/track/6BwXtSsM5we6sX5sVSRlLw"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "Navio",
+        "url": "https://open.spotify.com/album/3uTPn1oRVyrY4aLFm9yCgg"
+      },
+      "artists": [
+        {
+          "name": "Sim\u00e3o",
+          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
+        }
+      ],
+      "duration_ms": 182678,
+      "name": "Navio",
+      "url": "https://open.spotify.com/track/7qzbZOrOhXz3V0H5uXFL8P"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Camila",
-        "url": "https://open.spotify.com/album/40FPjU7VemrLrAzSLWWXpn"
-      },
-      "artists": [
-        {
-          "name": "Bruno Chelles",
-          "url": "https://open.spotify.com/artist/0QRmYyPJ4gzQmSVWMYgF2d"
-        }
-      ],
-      "duration_ms": 148786,
-      "name": "Camila",
-      "url": "https://open.spotify.com/track/62mxnhi9nH86C2AhmVik9L"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "Um Segundo",
         "url": "https://open.spotify.com/album/0OzG1R8ELj6KQFkLrvkqiC"
       },
@@ -671,6 +655,22 @@
       "duration_ms": 182000,
       "name": "Um Segundo",
       "url": "https://open.spotify.com/track/749ZjUqKkA5ZwL04eIkrK2"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "Camila",
+        "url": "https://open.spotify.com/album/40FPjU7VemrLrAzSLWWXpn"
+      },
+      "artists": [
+        {
+          "name": "Bruno Chelles",
+          "url": "https://open.spotify.com/artist/0QRmYyPJ4gzQmSVWMYgF2d"
+        }
+      ],
+      "duration_ms": 148786,
+      "name": "Camila",
+      "url": "https://open.spotify.com/track/62mxnhi9nH86C2AhmVik9L"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -691,6 +691,26 @@
       "duration_ms": 218651,
       "name": "NORTEAR",
       "url": "https://open.spotify.com/track/2xIOmAZZWIV7JBGqpuuwPN"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "Improv\u00e1vel",
+        "url": "https://open.spotify.com/album/6kkj8J3XRedTgUw3c02AVp"
+      },
+      "artists": [
+        {
+          "name": "Pe Lu",
+          "url": "https://open.spotify.com/artist/4ngRN8F4JgsyWOGiaW5WvD"
+        },
+        {
+          "name": "Roberta Campos",
+          "url": "https://open.spotify.com/artist/5CC2At3k0Xnyc5s9yHdyax"
+        }
+      ],
+      "duration_ms": 176862,
+      "name": "Improv\u00e1vel",
+      "url": "https://open.spotify.com/track/0XwEszywPr2yHuJB0pTxnY"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -719,26 +739,6 @@
       "duration_ms": 124005,
       "name": "Onde Mora Voc\u00ea",
       "url": "https://open.spotify.com/track/55e8KE3qMjGejMgwMm6si7"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Improv\u00e1vel",
-        "url": "https://open.spotify.com/album/6kkj8J3XRedTgUw3c02AVp"
-      },
-      "artists": [
-        {
-          "name": "Pe Lu",
-          "url": "https://open.spotify.com/artist/4ngRN8F4JgsyWOGiaW5WvD"
-        },
-        {
-          "name": "Roberta Campos",
-          "url": "https://open.spotify.com/artist/5CC2At3k0Xnyc5s9yHdyax"
-        }
-      ],
-      "duration_ms": 176862,
-      "name": "Improv\u00e1vel",
-      "url": "https://open.spotify.com/track/0XwEszywPr2yHuJB0pTxnY"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -779,18 +779,18 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Setembro",
-        "url": "https://open.spotify.com/album/664fP87yIBwGsVN1ceZjO5"
+        "name": "QUASE",
+        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
       },
       "artists": [
         {
-          "name": "Sim\u00e3o",
-          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
+          "name": "Gabi Vicari",
+          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
         }
       ],
-      "duration_ms": 181690,
-      "name": "Setembro",
-      "url": "https://open.spotify.com/track/5R7UoAtZIQACKBWe4nY7Mi"
+      "duration_ms": 158023,
+      "name": "QUASE",
+      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Setembro",
+        "url": "https://open.spotify.com/album/664fP87yIBwGsVN1ceZjO5"
+      },
+      "artists": [
+        {
+          "name": "Sim\u00e3o",
+          "url": "https://open.spotify.com/artist/2wkEw9j9xteOnF00DqUI34"
+        }
+      ],
+      "duration_ms": 181690,
+      "name": "Setembro",
+      "url": "https://open.spotify.com/track/5R7UoAtZIQACKBWe4nY7Mi"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "Inimagin\u00e1vel (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/1AjehfvtwQTt5vFZMbv8Ue"
       },
@@ -827,22 +843,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "QUASE",
-        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
-      },
-      "artists": [
-        {
-          "name": "Gabi Vicari",
-          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
-        }
-      ],
-      "duration_ms": 158023,
-      "name": "QUASE",
-      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "Pura Magia",
         "url": "https://open.spotify.com/album/6R7mMrwV8JIgnQWulpGT8X"
       },
@@ -855,6 +855,22 @@
       "duration_ms": 220204,
       "name": "Pura Magia",
       "url": "https://open.spotify.com/track/75IBjswrHlkeuB2viQFjUs"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
+        "name": "Cabelo Molhado",
+        "url": "https://open.spotify.com/album/0WXbfYp2B1teHWuEoEVEDg"
+      },
+      "artists": [
+        {
+          "name": "Santino",
+          "url": "https://open.spotify.com/artist/3uOdcexXWraBw0SYLSHxBa"
+        }
+      ],
+      "duration_ms": 158672,
+      "name": "Cabelo Molhado",
+      "url": "https://open.spotify.com/track/3hu95EQmu9uiYCrR5Q1aZb"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -879,6 +895,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Muita Sede",
+        "url": "https://open.spotify.com/album/6KPdqbAdr9hFFzOxfd9SmT"
+      },
+      "artists": [
+        {
+          "name": "Filipe Toca",
+          "url": "https://open.spotify.com/artist/0jODqzGbGbc5yl0nfnGhVZ"
+        }
+      ],
+      "duration_ms": 185166,
+      "name": "Outro \u00c1udio Meu",
+      "url": "https://open.spotify.com/track/45eC4p277r4CJukj5RZiHN"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "NOVA: Surpresa",
         "url": "https://open.spotify.com/album/1WfQ7zdLni16pLdaQ6ohqD"
       },
@@ -895,22 +927,6 @@
       "duration_ms": 255333,
       "name": "NOVA: Surpresa",
       "url": "https://open.spotify.com/track/23L47wD7F1BF6JEzF8KiEN"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Muita Sede",
-        "url": "https://open.spotify.com/album/6KPdqbAdr9hFFzOxfd9SmT"
-      },
-      "artists": [
-        {
-          "name": "Filipe Toca",
-          "url": "https://open.spotify.com/artist/0jODqzGbGbc5yl0nfnGhVZ"
-        }
-      ],
-      "duration_ms": 185166,
-      "name": "Outro \u00c1udio Meu",
-      "url": "https://open.spotify.com/track/45eC4p277r4CJukj5RZiHN"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -1047,6 +1063,26 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "MARIA, MEDUSA",
+        "url": "https://open.spotify.com/album/5IPInMeJ1FgVaNDQmIzuHf"
+      },
+      "artists": [
+        {
+          "name": "LAURO",
+          "url": "https://open.spotify.com/artist/0QDKEP0EJvT2EKXzLpBuNa"
+        },
+        {
+          "name": "CANETARIA",
+          "url": "https://open.spotify.com/artist/6P6uQzjvmHHsygCrGiEmBS"
+        }
+      ],
+      "duration_ms": 161386,
+      "name": "MARIA, MEDUSA",
+      "url": "https://open.spotify.com/track/4xDbnfmae1qivhMtVrZAjt"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "VAMO Sessions: Na Sala De Casa | MaiP\u00ea",
         "url": "https://open.spotify.com/album/50cEE3xuwBsf3sQD8S5Sd3"
       },
@@ -1075,26 +1111,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "MARIA, MEDUSA",
-        "url": "https://open.spotify.com/album/5IPInMeJ1FgVaNDQmIzuHf"
-      },
-      "artists": [
-        {
-          "name": "LAURO",
-          "url": "https://open.spotify.com/artist/0QDKEP0EJvT2EKXzLpBuNa"
-        },
-        {
-          "name": "CANETARIA",
-          "url": "https://open.spotify.com/artist/6P6uQzjvmHHsygCrGiEmBS"
-        }
-      ],
-      "duration_ms": 161386,
-      "name": "MARIA, MEDUSA",
-      "url": "https://open.spotify.com/track/4xDbnfmae1qivhMtVrZAjt"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "Tudo que deu pra fazer em um ano",
         "url": "https://open.spotify.com/album/5ef1VhRr9OuXuEnqErdp5I"
       },
@@ -1111,22 +1127,6 @@
       "duration_ms": 131538,
       "name": "Nada vai ser como antes",
       "url": "https://open.spotify.com/track/6EGAre3TGtj7hlhR8C7A1n"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Cabelo Molhado",
-        "url": "https://open.spotify.com/album/0WXbfYp2B1teHWuEoEVEDg"
-      },
-      "artists": [
-        {
-          "name": "Santino",
-          "url": "https://open.spotify.com/artist/3uOdcexXWraBw0SYLSHxBa"
-        }
-      ],
-      "duration_ms": 158672,
-      "name": "Cabelo Molhado",
-      "url": "https://open.spotify.com/track/3hu95EQmu9uiYCrR5Q1aZb"
     },
     {
       "added_at": "2026-12-04 03:00:15",
@@ -1335,6 +1335,22 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Disco Tropical",
+        "url": "https://open.spotify.com/album/48u742La5dmspDrdWrvHvC"
+      },
+      "artists": [
+        {
+          "name": "Lucas Pretti",
+          "url": "https://open.spotify.com/artist/248XKLuHF7rx0BAJmgq1Op"
+        }
+      ],
+      "duration_ms": 177655,
+      "name": "Jungle Kids",
+      "url": "https://open.spotify.com/track/7KMFSpd2r9OqOCQBgpXXFI"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "gosto de gostar",
         "url": "https://open.spotify.com/album/01AQXivCzaBbmtMDVYtm4Y"
       },
@@ -1371,26 +1387,6 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
-        "name": "Te Amar",
-        "url": "https://open.spotify.com/album/7AdfzKVnZDHIHl4Oh9Arat"
-      },
-      "artists": [
-        {
-          "name": "Aydan",
-          "url": "https://open.spotify.com/artist/6fKyodrAgP9ewRR1mGgSmU"
-        },
-        {
-          "name": "Machadez",
-          "url": "https://open.spotify.com/artist/1CbWrXtZpVnkN8cstE2VL2"
-        }
-      ],
-      "duration_ms": 178645,
-      "name": "Te Amar",
-      "url": "https://open.spotify.com/track/2guWowZjpG8OPiIWaNRQOf"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
         "name": "Banco De Tr\u00e1s",
         "url": "https://open.spotify.com/album/3jxAmtuA0KkQrJEl9WtqeB"
       },
@@ -1411,6 +1407,26 @@
     {
       "added_at": "2026-12-04 03:00:15",
       "album": {
+        "name": "Te Amar",
+        "url": "https://open.spotify.com/album/7AdfzKVnZDHIHl4Oh9Arat"
+      },
+      "artists": [
+        {
+          "name": "Aydan",
+          "url": "https://open.spotify.com/artist/6fKyodrAgP9ewRR1mGgSmU"
+        },
+        {
+          "name": "Machadez",
+          "url": "https://open.spotify.com/artist/1CbWrXtZpVnkN8cstE2VL2"
+        }
+      ],
+      "duration_ms": 178645,
+      "name": "Te Amar",
+      "url": "https://open.spotify.com/track/2guWowZjpG8OPiIWaNRQOf"
+    },
+    {
+      "added_at": "2026-12-04 03:00:15",
+      "album": {
         "name": "GOSTO DE VOC\u00ca",
         "url": "https://open.spotify.com/album/0fTmv8Jc4lANy301NMiAXR"
       },
@@ -1423,22 +1439,6 @@
       "duration_ms": 195718,
       "name": "GOSTO DE VOC\u00ca",
       "url": "https://open.spotify.com/track/0Wk81KrRymVXfLVmJcpfnZ"
-    },
-    {
-      "added_at": "2026-12-04 03:00:15",
-      "album": {
-        "name": "Disco Tropical",
-        "url": "https://open.spotify.com/album/48u742La5dmspDrdWrvHvC"
-      },
-      "artists": [
-        {
-          "name": "Lucas Pretti",
-          "url": "https://open.spotify.com/artist/248XKLuHF7rx0BAJmgq1Op"
-        }
-      ],
-      "duration_ms": 177655,
-      "name": "Jungle Kids",
-      "url": "https://open.spotify.com/track/7KMFSpd2r9OqOCQBgpXXFI"
     },
     {
       "added_at": "2026-12-04 03:00:15",

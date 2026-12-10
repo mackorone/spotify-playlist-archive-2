@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,995 songs - 7 day 5 hr 20 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,996 songs - 7 day 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1696,7 +1696,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 1686 | [Hazte oir](https://open.spotify.com/track/1dfB3PNQCu7FMhf9xae073) | [Marcoo](https://open.spotify.com/artist/78r09t3sUYBpJSrYZqeAxb) | [Hazte oir](https://open.spotify.com/album/0iqOcbtUyjYtnHZgU8Jdzv) | 3:09 |
 | 1687 | [blame](https://open.spotify.com/track/2idlewO0rAgZpP1eXv0ZPB) | [diet lemon](https://open.spotify.com/artist/4w4tyhOTLrFjXwPzuUmT3U) | [juno](https://open.spotify.com/album/57Q0bfVvpxM4rZiulDEN4X) | 3:07 |
 | 1688 | [Eu Confesso](https://open.spotify.com/track/2JN9RaAhfUwuoRcEBedbUo) | [AlonUshi](https://open.spotify.com/artist/5ff5myNBPYGziyBDXwsEAp) | [Eu Confesso](https://open.spotify.com/album/3r8W5VCdCfjAAHPqVkagqv) | 3:10 |
-| 1689 | [Tócame](https://open.spotify.com/track/2wqJij98B0rouH14batoif) | [Yunez](https://open.spotify.com/artist/3WqoLbV8XYbKrXUTTScsKI) | [Tócame](https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P) | 2:32 |
+| 1689 | [](https://open.spotify.com/track/2wqJij98B0rouH14batoif) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P) | 0:00 |
 | 1690 | [Fate](https://open.spotify.com/track/6dbK2kIWkKi2KJIH7d8nsm) | [Gr!t](https://open.spotify.com/artist/3Wm8pFKXhnyxtVlW4npip2) | [Fate](https://open.spotify.com/album/4RZfPgZAzjpXh722bIQhyw) | 3:06 |
 | 1691 | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/track/2tGj48yEbynyn0L1wa1I78) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/album/4l2lAICEgG8GGUSVzJkBst) | 3:31 |
 | 1692 | [SAN MARTINO TRAP](https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [SAN MARTINO TRAP](https://open.spotify.com/album/1ak5hcXFSs4QX7lQPauozI) | 1:53 |
@@ -2565,7 +2565,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2555 | [Twilight Tuxedos](https://open.spotify.com/track/3cHtp1Rh0IdOVrFO7ydYPS) | [Aural Nouveau](https://open.spotify.com/artist/0su1VTrnP1IEDCdcsn7C8i) | [Twilight Tuxedos](https://open.spotify.com/album/07Vmwtp1onSlRIVTD8Phds) | 2:23 |
 | 2556 | [Joakim](https://open.spotify.com/track/5gdwmsCeG3xqES0lZfNwvX) | [Ubaye](https://open.spotify.com/artist/4lJw57BJeFpdkJ0CWegxCy) | [Ani](https://open.spotify.com/album/4RXVWWfxIi6fnVIgC0rRxT) | 3:34 |
 | 2557 | [Change \- Live](https://open.spotify.com/track/67fwh9pjo1EhZv6CRdGn0k) | [Ordinary Rebel](https://open.spotify.com/artist/2xda5wpmZV4e87JXCiqa1n) | [F\#ck your algorithm \(Live\)](https://open.spotify.com/album/1Owmdso3Q3KVgdCWKFhV9k) | 1:36 |
-| 2558 | [Still Here](https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL) | [Luminette](https://open.spotify.com/artist/6EDrUPkkMaONedx9KMIwFK), [MASK CX](https://open.spotify.com/artist/1KrxJKNuzMTqHBGq3vaBHl) | [Still Here](https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH) | 3:23 |
+| 2558 | [](https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH) | 0:00 |
 | 2559 | [BOUDICCA'S THEME](https://open.spotify.com/track/0BmDv4ru9o2f8EdEmpXtLV) | [Omega Horizon](https://open.spotify.com/artist/1bqspJKjaQkVdVG5LD04QA) | [BOUDICCA'S THEME](https://open.spotify.com/album/0UlXd4zHKvweA828vg6f8c) | 3:09 |
 | 2560 | [Hampir Saja](https://open.spotify.com/track/402MPYl6n9BtEVH8xvjro6) | [Eklyra](https://open.spotify.com/artist/2ROoPAHDGn6hHs986H0y9V) | [Hampir Saja](https://open.spotify.com/album/0KTMY3iGT5MDmK35lWJdph) | 3:23 |
 | 2561 | [Il Pinguino all'Equatore](https://open.spotify.com/track/3bt8vxAIbEphRxnfnoYGCu) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Il Pinguino all'Equatore](https://open.spotify.com/album/6XyjAUoOY30MSNAimNl0nT) | 2:59 |
@@ -3003,5 +3003,6 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2993 | [Milk, Coffee, and My Chair](https://open.spotify.com/track/1OIqs0fVHdVSGe6NRwvElD) | [Stellartree](https://open.spotify.com/artist/4m8q3QfxJRXSWpm4lDw2TS) | [Milk, Coffee, and My Chair](https://open.spotify.com/album/5thv3iezEFyT0C70JyOjpw) | 1:42 |
 | 2994 | [Ame](https://open.spotify.com/track/4i8OXTvBa5uSmWxA6VLwks) | [Akira Tsukikage](https://open.spotify.com/artist/2U1RzRcvPx9ieudpsCj2v8) | [Ame](https://open.spotify.com/album/0ln4V4fXyqywNv1lz1kICA) | 1:41 |
 | 2995 | [Where The Birds Fly](https://open.spotify.com/track/0qXTGNhN7XyPMR5k3Vd88d) | [Igor Lisul](https://open.spotify.com/artist/3de5NTioEw6SOdFLIQ0HLa) | [Where The Birds Fly](https://open.spotify.com/album/0QlrMF8DVbxBI18h3Hl3Fr) | 2:02 |
+| 2996 | [Casino](https://open.spotify.com/track/7gzO1ZLzXsgih9IHXKFEct) | [auxblood](https://open.spotify.com/artist/2WnA3tLUzfLMdfKBNfu7qE) | [Casino](https://open.spotify.com/album/7ppZqkXk7hCnK7maDLuj3f) | 2:24 |
 
-Snapshot ID: `AAAMg+PxNZqJGze52FCSS0RjgZdWZVx+`
+Snapshot ID: `AAAMhIZ6u3yk4j6vnBtFWm3et+kTiC/7`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 
 > The best new music from the wide world of punk\. Cover: The Distillers
 
-[Spotify](https://open.spotify.com/user/spotify) - 336,957 likes - 110 songs - 5 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 336,969 likes - 110 songs - 5 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -119,4 +119,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0KpeLFwA3tO.md) - [plain]
 | 109 | [If You're Nowhere I Want To Be, Nowhere Too](https://open.spotify.com/track/0ByeeTgNuDmPwGVumEhz40) | [Make Do And Mend](https://open.spotify.com/artist/1KBB5t7pNUa4HbuUzx2SQ8) | [If You're Nowhere I Want To Be, Nowhere Too](https://open.spotify.com/album/3bxe7sG67SIj1qDPLDUnfu) | 3:26 |
 | 110 | [Male Loneliness Epidemic](https://open.spotify.com/track/4cX4GE29xkuWXxMIb1nIx7) | [Mhaol](https://open.spotify.com/artist/3YQdlHhWbhvV46g0bDtaFN) | [Male Loneliness Epidemic](https://open.spotify.com/album/1VwpC36Ai1rf3Rvkk1MOHu) | 2:48 |
 
-Snapshot ID: `AAAAANK+c9HNN4e/7F5OvY6ab+bL40zQ`
+Snapshot ID: `AAAAALyzq+yntDU5gmtfBGulMbtqFrbO`

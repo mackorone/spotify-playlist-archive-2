@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > This week's best new tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Ellie Holcomb
 
-[Spotify](https://open.spotify.com/user/spotify) - 377,094 likes - 100 songs - 7 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 377,113 likes - 100 songs - 7 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 99 | [Trumpet](https://open.spotify.com/track/6Kufm6wELIBnNqCdWdTAr7) | [Rehmahz](https://open.spotify.com/artist/2n4Cjxgsst568zKdsmsEnY), [Johay](https://open.spotify.com/artist/5AMZQzbWtj39A4bRoObz9e), [Holy drill](https://open.spotify.com/artist/3SN6XTw03dI5Cn49oeqz6j) | [Trumpet](https://open.spotify.com/album/33BN4O4GVR6okySG5gZFHT) | 2:26 |
 | 100 | [God I'm Just Grateful \(Reggae\)](https://open.spotify.com/track/1dLiuxFHhhbgyRpGtipCxw) | [Sherwin Gardner](https://open.spotify.com/artist/3Dvmmnxs0w0LNL9hoCPQKW) | [God I'm Just Grateful \(Reggae\)](https://open.spotify.com/album/6wo9zuJu85JfNN47z7UokW) | 3:56 |
 
-Snapshot ID: `AAAAAFWckJxsEgu4a9sbO3Tdlo5z5xvt`
+Snapshot ID: `AAAAAAh4fvKcGFWaxXH+Gz3/RZDgP4E7`

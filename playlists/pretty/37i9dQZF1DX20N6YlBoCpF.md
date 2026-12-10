@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 
 > Al die nuutste Afrikaanse musiek met Wentzel, Karlien Van Jaarsveld, Tasché, Posduif, Loufi, Early B en meer!
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,189 likes - 100 songs - 5 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,201 likes - 100 songs - 5 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX20N6YlBoCpF.md) - [plain]
 | 99 | [Bokkie](https://open.spotify.com/track/46JCxw82UtpNEJvlg0pafu) | [Nicholis Louw](https://open.spotify.com/artist/7bia2GuWoBGpV5eV4gizJI) | [Bokkie](https://open.spotify.com/album/4Z1aIbhVI8E90mv7EIPyWV) | 3:36 |
 | 100 | [Al Wat Ek Wil Hê](https://open.spotify.com/track/7a6SwIG3fQusFlCI4ig6VC) | [Leah](https://open.spotify.com/artist/46aCUT92RT7Q9QwhZuaNXh) | [Al Wat Ek Wil Hê](https://open.spotify.com/album/3mhTfrH8gZWE2zfrAj4PBS) | 2:44 |
 
-Snapshot ID: `AAAAAIWycDRa8xtNDTHK7Z2A1SK3ecQt`
+Snapshot ID: `AAAAAHbZcaiofSM+cDEmZ6KwEK6UVeHy`

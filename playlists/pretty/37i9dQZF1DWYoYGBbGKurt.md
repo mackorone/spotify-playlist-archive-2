@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoYGBbGKurt.md) - [plain]
 
 > Lazy slow lofi beats for laid\-back moments.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,150,700 likes - 205 songs - 7 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,150,933 likes - 205 songs - 7 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -214,4 +214,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYoYGBbGKurt.md) - [plain]
 | 204 | [at the blue hour](https://open.spotify.com/track/5PXW1rFIHsKhU0LMSkinZn) | [Lenny Loops](https://open.spotify.com/artist/6MvnyPinXRQbUCMsPoymhR), [Nokiaa](https://open.spotify.com/artist/0ikgHu560bYMZOOXFQnRLN) | [at the blue hour](https://open.spotify.com/album/3bNe0OcNAuOCnbINzUx6Sh) | 1:44 |
 | 205 | [Always What It Seems](https://open.spotify.com/track/1EfRIMGa28dH3Adr11HPLn) | [Guustavv](https://open.spotify.com/artist/4ztOXfl03SlHkzRIsrvWmX) | [Always What It Seems](https://open.spotify.com/album/2RyZoQVGu0k1YPIt8fFry3) | 2:18 |
 
-Snapshot ID: `AAAAAId2sQ6uDtdZMzjEoPrKAwvMjzo4`
+Snapshot ID: `AAAAALRC5UYXExEfVqmil+lcsGCyl1lq`

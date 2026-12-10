@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXz9uZQKizRS.md) - [plain]
 
 > Najlepsza świeża polska alternatywa\. Cover: maks.tachasiuk
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,592 likes - 100 songs - 5 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,590 likes - 100 songs - 5 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXz9uZQKizRS.md) - [plain]
 | 99 | [Neverland](https://open.spotify.com/track/4zjBlmxiJAAXE38bGkKlV8) | [BOKKA](https://open.spotify.com/artist/6R2e6FSXY9vhgOulV08FO3), [SMOLIK / KEV FOX](https://open.spotify.com/artist/2OAlnCxEWQ3i4P2FGcefBp) | [Neverland](https://open.spotify.com/album/6gmKh9dQwvoMDEZ7PV4ViL) | 4:41 |
 | 100 | [365 widoków na przyszłość](https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc) | [metro](https://open.spotify.com/artist/5TuV5KauTXLFX1ODD7mEb0) | [365 widoków na przyszłość](https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq) | 3:35 |
 
-Snapshot ID: `AAAAAEZaUeO7c5d9Q7nT8Yy3wKo+76M9`
+Snapshot ID: `AAAAAHplcCI1asxo1SJQ8HEAAPx25hec`

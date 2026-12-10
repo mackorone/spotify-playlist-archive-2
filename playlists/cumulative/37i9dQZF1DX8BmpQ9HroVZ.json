@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-22",
-  "description": "The hottest tracks trending in Pakistan \ud83d\udd25 Cover: Zain Zohaib",
+  "description": "The hottest tracks trending in Pakistan \ud83d\udd25 Cover: Samar Jafri",
   "name": "Hot Hits Pakistan",
   "tracks": [
     {
@@ -983,6 +983,32 @@
     },
     {
       "album": {
+        "name": "Alfaaz - Acoustic",
+        "url": "https://open.spotify.com/album/58WRLuwv8A5G5P6Keqzr6I"
+      },
+      "artists": [
+        {
+          "name": "Hamza Malik",
+          "url": "https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9"
+        },
+        {
+          "name": "Zain Zohaib",
+          "url": "https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP"
+        },
+        {
+          "name": "Atif Khan",
+          "url": "https://open.spotify.com/artist/3LvcJcr6BJ3ultuvOxDpQN"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235521,
+      "name": "Alfaaz - Acoustic",
+      "url": "https://open.spotify.com/track/3OyVrKvDdLQ0RmYTjZBYSt"
+    },
+    {
+      "album": {
         "name": "Alfaaz - Vocals",
         "url": "https://open.spotify.com/album/44FAgDX3YEMQ6KmkUxCOuf"
       },
@@ -1312,7 +1338,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 218110,
       "name": "Aujla Szn",
       "url": "https://open.spotify.com/track/6FA6lEbtWNxknRtaok2Ua4"
@@ -2740,7 +2766,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 183652,
       "name": "Casa Tupka Anthemo",
       "url": "https://open.spotify.com/track/0cbmbkbCIg97a0CTt2c0Y0"
@@ -3216,6 +3242,40 @@
       "duration_ms": 174253,
       "name": "Cupid - Twin Ver.",
       "url": "https://open.spotify.com/track/7FbrGaHYVDmfr7KoLIZnQ7"
+    },
+    {
+      "album": {
+        "name": "Daddy Cool - KING Version (From \"KING\")",
+        "url": "https://open.spotify.com/album/1XokkwDBuyzSHwcKNqvAeX"
+      },
+      "artists": [
+        {
+          "name": "Sachin-Jigar",
+          "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+        },
+        {
+          "name": "Boney M.",
+          "url": "https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb"
+        },
+        {
+          "name": "Arijit Singh",
+          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+        },
+        {
+          "name": "Shilpa Rao",
+          "url": "https://open.spotify.com/artist/19LIHDDSHBD5NyYHI3gpzB"
+        },
+        {
+          "name": "Kumaar",
+          "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200024,
+      "name": "Daddy Cool - KING Version (From \"KING\")",
+      "url": "https://open.spotify.com/track/5sKxTjr1XdLH3CoJHflVC5"
     },
     {
       "album": {
@@ -3957,6 +4017,28 @@
     },
     {
       "album": {
+        "name": "Dilfek",
+        "url": "https://open.spotify.com/album/255lUMVCDU6Y9FtI7GmHMf"
+      },
+      "artists": [
+        {
+          "name": "Rito Riba",
+          "url": "https://open.spotify.com/artist/63QHbwCDdJ50C72D4ojeo1"
+        },
+        {
+          "name": "Siddhant Kaushal",
+          "url": "https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173138,
+      "name": "Dilruba Dilnasheen",
+      "url": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF"
+    },
+    {
+      "album": {
         "name": "dilrubaa",
         "url": "https://open.spotify.com/album/7soQBh3lLNgnLkb3FPskkB"
       },
@@ -3993,6 +4075,36 @@
     },
     {
       "album": {
+        "name": "Diwanay Dil | Coke Studio Nu.WAV",
+        "url": "https://open.spotify.com/album/7iQNQFsZj6GhmnjrQuMyDM"
+      },
+      "artists": [
+        {
+          "name": "Talha Anjum",
+          "url": "https://open.spotify.com/artist/69xcFpmqTOmFNOL08Bxyci"
+        },
+        {
+          "name": "Talhah Yunus",
+          "url": "https://open.spotify.com/artist/3mGW1eoqwNtCxd8R3hIOM5"
+        },
+        {
+          "name": "Sabaat Batin",
+          "url": "https://open.spotify.com/artist/3Q10GP2eLMD5yS7sczpwju"
+        },
+        {
+          "name": "Jokhay",
+          "url": "https://open.spotify.com/artist/0Nl4kTPLk2ucrARvaf55zQ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230211,
+      "name": "Diwanay Dil | Coke Studio Nu.WAV",
+      "url": "https://open.spotify.com/track/5FTDjvIGEkugdKPrhGaHTu"
+    },
+    {
+      "album": {
         "name": "Do Pall",
         "url": "https://open.spotify.com/album/5CzQml11pRldKzo1Eh0FGb"
       },
@@ -4012,7 +4124,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 209388,
       "name": "Do Pall",
       "url": "https://open.spotify.com/track/30OSumHYAfErUPV3qDGJOU"
@@ -6266,7 +6378,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 177893,
       "name": "Ishq de Fanniyar - Female Version",
       "url": "https://open.spotify.com/track/0KpdEdrrlqV9X58YAbSsY9"
@@ -6918,7 +7030,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 167441,
       "name": "Kaali Hoodie",
       "url": "https://open.spotify.com/track/6dMtF9R8tWQlGVUm5d9ObP"
@@ -7330,7 +7442,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 312000,
       "name": "Kath Lagda",
       "url": "https://open.spotify.com/track/3zoM4v1qTX94ZqfPYRReJh"
@@ -8774,7 +8886,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 128000,
       "name": "Majaal",
       "url": "https://open.spotify.com/track/3o3KPmpaI6QqLX9VOGF70Q"
@@ -9709,6 +9821,28 @@
     },
     {
       "album": {
+        "name": "Nazar Lagi",
+        "url": "https://open.spotify.com/album/2iWpte3fx59HAv0YqTNV4q"
+      },
+      "artists": [
+        {
+          "name": "Goldie Sohel",
+          "url": "https://open.spotify.com/artist/5Y9YGMxRoQYfJFj4kJ9TVv"
+        },
+        {
+          "name": "Asees Kaur",
+          "url": "https://open.spotify.com/artist/1sVmXkzX2ukc6QvasrDBES"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207428,
+      "name": "Nazar Lagi",
+      "url": "https://open.spotify.com/track/3MC7xAf4DcyWYnYfU933rj"
+    },
+    {
+      "album": {
         "name": "Nazrein",
         "url": "https://open.spotify.com/album/3emh3nvHTAVjBRbcgqxX4o"
       },
@@ -9724,7 +9858,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 142500,
       "name": "Nazrein",
       "url": "https://open.spotify.com/track/0JpcVTQz4Pgmplp9sxJnnB"
@@ -9776,6 +9910,24 @@
       "duration_ms": 273290,
       "name": "NEURON (with Gaeko & YOON MIRAE)",
       "url": "https://open.spotify.com/track/11sirgYaEutV40tkvgpHN6"
+    },
+    {
+      "album": {
+        "name": "Never Left",
+        "url": "https://open.spotify.com/album/0GHQcRFWJRabw6UEgFn5jy"
+      },
+      "artists": [
+        {
+          "name": "Shubh",
+          "url": "https://open.spotify.com/artist/5r3wPya2PpeTTsXsGhQU8O"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205338,
+      "name": "Never Left",
+      "url": "https://open.spotify.com/track/35zKLzdHPLIUgXYLpX9T4y"
     },
     {
       "album": {
@@ -9948,6 +10100,32 @@
     {
       "album": {
         "name": "F.A.T.H.E.R",
+        "url": "https://open.spotify.com/album/5MVk0TZ6R6iCop5cKC2qho"
+      },
+      "artists": [
+        {
+          "name": "Baggh-e SMG",
+          "url": "https://open.spotify.com/artist/4eu7AyzvnafwOygTQlfAMu"
+        },
+        {
+          "name": "Farmaan SMG",
+          "url": "https://open.spotify.com/artist/3yXzSYXBOTZ0m1QAfjlzKK"
+        },
+        {
+          "name": "BIG KAY SMG",
+          "url": "https://open.spotify.com/artist/0z4Mzficie9vUzDmz4Hy9G"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169087,
+      "name": "NYPD",
+      "url": "https://open.spotify.com/track/4NcQnaEJ2g4zgxsLoIGEE9"
+    },
+    {
+      "album": {
+        "name": "F.A.T.H.E.R",
         "url": "https://open.spotify.com/album/7nNqIv9elEdHbJ5l9mGKDV"
       },
       "artists": [
@@ -9966,7 +10144,7 @@
       ],
       "date_added": "2026-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 169090,
       "name": "NYPD",
       "url": "https://open.spotify.com/track/1wQfumpCUxZf5dwx06FSTE"
@@ -10058,7 +10236,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 175205,
       "name": "O Re Bewafa",
       "url": "https://open.spotify.com/track/1nYpVTN4XBheAksZvw9NkZ"
@@ -10076,7 +10254,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 265449,
       "name": "O Sanam",
       "url": "https://open.spotify.com/track/7HuuShTJs1tf6rFLDElyik"
@@ -10911,6 +11089,28 @@
     },
     {
       "album": {
+        "name": "LA POSTAL",
+        "url": "https://open.spotify.com/album/3mfhO7yPczONj4ymNVWoG1"
+      },
+      "artists": [
+        {
+          "name": "Daddy Yankee",
+          "url": "https://open.spotify.com/artist/4VMYDCV2IEDYJArk749S6m"
+        },
+        {
+          "name": "Diljit Dosanjh",
+          "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181826,
+      "name": "POKITO",
+      "url": "https://open.spotify.com/track/0mOmaf2ZmkCyE5D8HBq52S"
+    },
+    {
+      "album": {
         "name": "Popular (Music from the HBO Original Series)",
         "url": "https://open.spotify.com/album/5O0zUvdnJr0RbWzLFneN2i"
       },
@@ -11158,6 +11358,28 @@
       "duration_ms": 219574,
       "name": "Radha",
       "url": "https://open.spotify.com/track/0oOVxu88I7Bj9jjDnXVRus"
+    },
+    {
+      "album": {
+        "name": "Keychain Laalu",
+        "url": "https://open.spotify.com/album/5jM78a6vX4iA10kgwzwjj9"
+      },
+      "artists": [
+        {
+          "name": "Arpit Bala",
+          "url": "https://open.spotify.com/artist/6qtADmCOQ6a9NlpMULzJj9"
+        },
+        {
+          "name": "Adil",
+          "url": "https://open.spotify.com/artist/3iTfVWPV4ur3XkrBwz41VZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205800,
+      "name": "Rakhlo Tum Chupaake",
+      "url": "https://open.spotify.com/track/2AnT5iXM8ET5kiqBuE8Mpi"
     },
     {
       "album": {
@@ -11596,7 +11818,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 222439,
       "name": "Sadaayein",
       "url": "https://open.spotify.com/track/1a2mSdWOWMcdXiohlzuo6S"
@@ -13564,7 +13786,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 365294,
       "name": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
       "url": "https://open.spotify.com/track/5uvG5xETXhVkBSr09RBjyC"
@@ -14172,7 +14394,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 348280,
       "name": "Toh Phir Aao - Original Version",
       "url": "https://open.spotify.com/track/10rTRsKQDEke6Dd1Qj57Jd"
@@ -14308,7 +14530,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 132085,
       "name": "Tu",
       "url": "https://open.spotify.com/track/2GzjIHQ87BF2zgbmmthZzO"
@@ -14539,6 +14761,40 @@
     },
     {
       "album": {
+        "name": "Tu Mil Jaaye (From \"KING\")",
+        "url": "https://open.spotify.com/album/2tZVL9wbyu3UXw9ctZ36X1"
+      },
+      "artists": [
+        {
+          "name": "Sachin-Jigar",
+          "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+        },
+        {
+          "name": "Ed Sheeran",
+          "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        },
+        {
+          "name": "Arijit Singh",
+          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+        },
+        {
+          "name": "Kumaar",
+          "url": "https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk"
+        },
+        {
+          "name": "Madhubanti Bagchi",
+          "url": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 315000,
+      "name": "Tu Mil Jaaye (From \"KING\")",
+      "url": "https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3"
+    },
+    {
+      "album": {
         "name": "Tu Thodi Der Aur Thehar Ja (From \"Half Girlfriend\")",
         "url": "https://open.spotify.com/album/5jg2uBAvjjDGlL9u2gI8RC"
       },
@@ -14720,6 +14976,24 @@
       "duration_ms": 321225,
       "name": "Tum Se Hi",
       "url": "https://open.spotify.com/track/7eQl3Yqv35ioqUfveKHitE"
+    },
+    {
+      "album": {
+        "name": "Tum Se Tum Tak",
+        "url": "https://open.spotify.com/album/32XyxmW8ngh6Dk4ce5FHQR"
+      },
+      "artists": [
+        {
+          "name": "Niyam",
+          "url": "https://open.spotify.com/artist/5gSTgaslwP1tp7SO8cHBYL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157043,
+      "name": "Tum Se Tum Tak",
+      "url": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd"
     },
     {
       "album": {
@@ -15653,6 +15927,28 @@
     },
     {
       "album": {
+        "name": "Xyz",
+        "url": "https://open.spotify.com/album/7re8biApDmCZwoq3sD4YqQ"
+      },
+      "artists": [
+        {
+          "name": "Real Boss",
+          "url": "https://open.spotify.com/artist/7mAbpafXc2MIAZn4ldxEuP"
+        },
+        {
+          "name": "Arvin Beatz",
+          "url": "https://open.spotify.com/artist/2GaqYSHNeH0PKPCl0Vcn84"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150000,
+      "name": "XYZ",
+      "url": "https://open.spotify.com/track/64cKGPrHXNM05AiRLX3Pm0"
+    },
+    {
+      "album": {
         "name": "Street Dreams",
         "url": "https://open.spotify.com/album/3UFq6P2Qu3yNM2hMZqfZ1Y"
       },
@@ -15824,6 +16120,28 @@
       "duration_ms": 182222,
       "name": "Zaalima",
       "url": "https://open.spotify.com/track/0U8xGuKNtRz2PWVGaLjJ8V"
+    },
+    {
+      "album": {
+        "name": "The Arijit Singh Collection",
+        "url": "https://open.spotify.com/album/1QOwvBk3LNWAaEvARxPDNd"
+      },
+      "artists": [
+        {
+          "name": "Arijit Singh",
+          "url": "https://open.spotify.com/artist/4YRxDV8wJFPHPTeXepOstw"
+        },
+        {
+          "name": "Harshdeep Kaur",
+          "url": "https://open.spotify.com/artist/3xU8YsNNkmWSPewlB18NUz"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299333,
+      "name": "Zaalima",
+      "url": "https://open.spotify.com/track/4MU4Kfkd9EnkArK2ocQyqK"
     },
     {
       "album": {

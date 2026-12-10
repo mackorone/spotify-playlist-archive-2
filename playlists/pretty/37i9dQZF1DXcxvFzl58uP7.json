@@ -1,12 +1,12 @@
 {
   "description": "Dreamy melodies and hushed vocals. Cover: Gabriela Bee",
-  "num_followers": 1155827,
+  "num_followers": 1156044,
   "original_name": "Bedroom Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAERcX9iknqlUTgxrxXfeTp54RcQl",
+  "snapshot_id": "AAAAABK8jImc0IjRViuXXABTj8mpRIsG",
   "tracks": [
     {
       "added_at": "2026-12-04 05:02:42",
@@ -175,22 +175,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Absolutely",
-        "url": "https://open.spotify.com/album/4E691gbRgo2Zb6ToII2DWO"
-      },
-      "artists": [
-        {
-          "name": "Dijon",
-          "url": "https://open.spotify.com/artist/0knGpCTbmG4ctl1wzYRZs4"
-        }
-      ],
-      "duration_ms": 184767,
-      "name": "The Dress",
-      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "i wanna be your girlfriend",
         "url": "https://open.spotify.com/album/14cEutEbb3i2vDp3ZopdJf"
       },
@@ -203,6 +187,22 @@
       "duration_ms": 204990,
       "name": "i wanna be your girlfriend",
       "url": "https://open.spotify.com/track/5PjdC2gMATetx5xdnwGUu7"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "Absolutely",
+        "url": "https://open.spotify.com/album/4E691gbRgo2Zb6ToII2DWO"
+      },
+      "artists": [
+        {
+          "name": "Dijon",
+          "url": "https://open.spotify.com/artist/0knGpCTbmG4ctl1wzYRZs4"
+        }
+      ],
+      "duration_ms": 184767,
+      "name": "The Dress",
+      "url": "https://open.spotify.com/track/0YMe6PHRbeDcN7KJdCG0bW"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1227,22 +1227,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "cool",
-        "url": "https://open.spotify.com/album/6NdrJfXmCBgolsEN8KzNdf"
-      },
-      "artists": [
-        {
-          "name": "Gabriela Bee",
-          "url": "https://open.spotify.com/artist/4z0EquFxDCtiHuPGiWDCq1"
-        }
-      ],
-      "duration_ms": 222600,
-      "name": "cool",
-      "url": "https://open.spotify.com/track/2JcMAbURj7oQ9krdqPMW3z"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "The Bed I Made",
         "url": "https://open.spotify.com/album/0SnCg2Vli2V2i5sh21E4lp"
       },
@@ -1255,6 +1239,22 @@
       "duration_ms": 143480,
       "name": "I Said What I Said",
       "url": "https://open.spotify.com/track/2etUjNggUGmR9rbD91qvzP"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "cool",
+        "url": "https://open.spotify.com/album/6NdrJfXmCBgolsEN8KzNdf"
+      },
+      "artists": [
+        {
+          "name": "Gabriela Bee",
+          "url": "https://open.spotify.com/artist/4z0EquFxDCtiHuPGiWDCq1"
+        }
+      ],
+      "duration_ms": 222600,
+      "name": "cool",
+      "url": "https://open.spotify.com/track/2JcMAbURj7oQ9krdqPMW3z"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1275,22 +1275,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Cherry Red Balloon",
-        "url": "https://open.spotify.com/album/2gEE29RM7xDqWrhFcEio9P"
-      },
-      "artists": [
-        {
-          "name": "Remy Bond",
-          "url": "https://open.spotify.com/artist/2voadhFGdduSYHDvsVqyXo"
-        }
-      ],
-      "duration_ms": 157567,
-      "name": "Cherry Red Balloon",
-      "url": "https://open.spotify.com/track/1fvDKiM3cQ0L4fYBbqfB0q"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "soul",
         "url": "https://open.spotify.com/album/37ehSiY8tQRSKGx7cQyRtg"
       },
@@ -1307,18 +1291,18 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Untitled '91",
-        "url": "https://open.spotify.com/album/17YZ462PRpLKH87XkxSZGu"
+        "name": "Cherry Red Balloon",
+        "url": "https://open.spotify.com/album/2gEE29RM7xDqWrhFcEio9P"
       },
       "artists": [
         {
-          "name": "Hector Gachan",
-          "url": "https://open.spotify.com/artist/7JWTyY1F2DGO4WphbQo2yM"
+          "name": "Remy Bond",
+          "url": "https://open.spotify.com/artist/2voadhFGdduSYHDvsVqyXo"
         }
       ],
-      "duration_ms": 87966,
-      "name": "Flook",
-      "url": "https://open.spotify.com/track/4uJygJrv9ZRqkxfDijPxod"
+      "duration_ms": 157567,
+      "name": "Cherry Red Balloon",
+      "url": "https://open.spotify.com/track/1fvDKiM3cQ0L4fYBbqfB0q"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1335,6 +1319,22 @@
       "duration_ms": 181960,
       "name": "Baby Baby",
       "url": "https://open.spotify.com/track/5zdOAL1xFVSbSCKxBbuKxh"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "Untitled '91",
+        "url": "https://open.spotify.com/album/17YZ462PRpLKH87XkxSZGu"
+      },
+      "artists": [
+        {
+          "name": "Hector Gachan",
+          "url": "https://open.spotify.com/artist/7JWTyY1F2DGO4WphbQo2yM"
+        }
+      ],
+      "duration_ms": 87966,
+      "name": "Flook",
+      "url": "https://open.spotify.com/track/4uJygJrv9ZRqkxfDijPxod"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1471,18 +1471,18 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "daydream",
-        "url": "https://open.spotify.com/album/2gvlIWggmJfiOr6RfwVYFF"
+        "name": "Ordinary, Extraordinary",
+        "url": "https://open.spotify.com/album/2jE0K3sXDhqkzaDXm3kcEm"
       },
       "artists": [
         {
-          "name": "Ivytide",
-          "url": "https://open.spotify.com/artist/1FYG11siqeY73Lu2hrFMYp"
+          "name": "Ghostly Kisses",
+          "url": "https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj"
         }
       ],
-      "duration_ms": 185500,
-      "name": "daydream",
-      "url": "https://open.spotify.com/track/1aqGJEUdNQaSrtNXeHFws8"
+      "duration_ms": 204880,
+      "name": "Ordinary, Extraordinary",
+      "url": "https://open.spotify.com/track/6NWc5cS7mmwRqSy9fviIMd"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1503,18 +1503,18 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Ordinary, Extraordinary",
-        "url": "https://open.spotify.com/album/2jE0K3sXDhqkzaDXm3kcEm"
+        "name": "daydream",
+        "url": "https://open.spotify.com/album/2gvlIWggmJfiOr6RfwVYFF"
       },
       "artists": [
         {
-          "name": "Ghostly Kisses",
-          "url": "https://open.spotify.com/artist/7EkzQPP0cgt2qCnXUg6PHj"
+          "name": "Ivytide",
+          "url": "https://open.spotify.com/artist/1FYG11siqeY73Lu2hrFMYp"
         }
       ],
-      "duration_ms": 204880,
-      "name": "Ordinary, Extraordinary",
-      "url": "https://open.spotify.com/track/6NWc5cS7mmwRqSy9fviIMd"
+      "duration_ms": 185500,
+      "name": "daydream",
+      "url": "https://open.spotify.com/track/1aqGJEUdNQaSrtNXeHFws8"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1555,22 +1555,6 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "This Old Dog",
-        "url": "https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"
-      },
-      "artists": [
-        {
-          "name": "Mac DeMarco",
-          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
-        }
-      ],
-      "duration_ms": 182306,
-      "name": "For the First Time",
-      "url": "https://open.spotify.com/track/2R4AlwtrrkMaRKojcTIzmL"
-    },
-    {
-      "added_at": "2026-12-04 05:02:42",
-      "album": {
         "name": "MESS U MADE",
         "url": "https://open.spotify.com/album/4TAKHVBXzplL7jNu7HWkEP"
       },
@@ -1587,18 +1571,18 @@
     {
       "added_at": "2026-12-04 05:02:42",
       "album": {
-        "name": "Good God!",
-        "url": "https://open.spotify.com/album/3fIxJzinc2MADbgfkLrmYY"
+        "name": "This Old Dog",
+        "url": "https://open.spotify.com/album/4NNq2vwTapv4fSJcrZbPH7"
       },
       "artists": [
         {
-          "name": "Rio Romeo",
-          "url": "https://open.spotify.com/artist/22y08IZx7u6SWpsfap1Cub"
+          "name": "Mac DeMarco",
+          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
         }
       ],
-      "duration_ms": 211000,
-      "name": "Nothing's New",
-      "url": "https://open.spotify.com/track/0EF1EE8zusg3Y869e56JFd"
+      "duration_ms": 182306,
+      "name": "For the First Time",
+      "url": "https://open.spotify.com/track/2R4AlwtrrkMaRKojcTIzmL"
     },
     {
       "added_at": "2026-12-04 05:02:42",
@@ -1631,6 +1615,22 @@
       "duration_ms": 182946,
       "name": "Ease Your Mind",
       "url": "https://open.spotify.com/track/73c34EROCHGpIDvSPUbqZ5"
+    },
+    {
+      "added_at": "2026-12-04 05:02:42",
+      "album": {
+        "name": "Good God!",
+        "url": "https://open.spotify.com/album/3fIxJzinc2MADbgfkLrmYY"
+      },
+      "artists": [
+        {
+          "name": "Rio Romeo",
+          "url": "https://open.spotify.com/artist/22y08IZx7u6SWpsfap1Cub"
+        }
+      ],
+      "duration_ms": 211000,
+      "name": "Nothing's New",
+      "url": "https://open.spotify.com/track/0EF1EE8zusg3Y869e56JFd"
     },
     {
       "added_at": "2026-12-04 05:02:42",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXagUeYbNSnOA.md) - [plain]
 
 > The 75 best Latin songs from new, independent artists in 2026, as chosen by our editors\. Cover: aLex vs aLex
 
-[Spotify](https://open.spotify.com/user/spotify) - 189,683 likes - 75 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 189,773 likes - 75 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXagUeYbNSnOA.md) - [plain]
 | 74 | [Ataques en mi ciudad](https://open.spotify.com/track/5bPlBlbed488nYF8lWkvvX) | [Sakatumba](https://open.spotify.com/artist/205zSqF4seFuqDGmmQEMad) | [Ataques en mi ciudad](https://open.spotify.com/album/5Uf4QqRyjV8sVwzCGjDAcC) | 2:39 |
 | 75 | [Amiga nueva](https://open.spotify.com/track/2K1DxInVvVnn5GZ8eoaE9x) | [Así me dicen](https://open.spotify.com/artist/6bURd0UiRabz8ox39FmLG8), [Rosario Alfonso](https://open.spotify.com/artist/7mirwC8eaTt7tswix93TFZ) | [Amiga nueva](https://open.spotify.com/album/5DHWCH8ABQgiZaBho47MGm) | 4:24 |
 
-Snapshot ID: `AAAAAJlkstyoXvIeeRinou647Qzid5rK`
+Snapshot ID: `AAAAAF3tROkvOkjUCa7Rk1SQQB0QJgr1`

@@ -1,12 +1,12 @@
 {
   "description": "Chill rap e R&B: \u00c9 um mood suave e envolvente. Foto: Al\u00e9xia.",
-  "num_followers": 56507,
+  "num_followers": 56510,
   "original_name": "Seda",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADL4ExG6f/6R8vCZ+/L9JhPUInzg",
+  "snapshot_id": "AAAAAOTwe+yn/83HJz97G5mgluex0YKe",
   "tracks": [
     {
       "added_at": "2026-11-26 23:00:44",
@@ -479,22 +479,18 @@
     {
       "added_at": "2026-11-26 23:00:44",
       "album": {
-        "name": "Deixa",
-        "url": "https://open.spotify.com/album/76k3c9eFKJG6hpkp8OIWiS"
+        "name": "Calma",
+        "url": "https://open.spotify.com/album/76YoWFZEncJeVpaVZ6FVmE"
       },
       "artists": [
         {
           "name": "Bluay",
           "url": "https://open.spotify.com/artist/18jB1ZnaJSWmro1ExvqZo4"
-        },
-        {
-          "name": "Deejay Telio",
-          "url": "https://open.spotify.com/artist/7BWNRZyZ9mhgp5t0m7Ny0n"
         }
       ],
-      "duration_ms": 172368,
-      "name": "Deixa",
-      "url": "https://open.spotify.com/track/3kOkOSGBvj2sJjDc5NxmyA"
+      "duration_ms": 177586,
+      "name": "Calma",
+      "url": "https://open.spotify.com/track/2tISXxwodSLlthdraiuHxW"
     },
     {
       "added_at": "2026-11-26 23:00:44",
@@ -579,18 +575,22 @@
     {
       "added_at": "2026-11-26 23:00:44",
       "album": {
-        "name": "Calma",
-        "url": "https://open.spotify.com/album/76YoWFZEncJeVpaVZ6FVmE"
+        "name": "Deixa",
+        "url": "https://open.spotify.com/album/76k3c9eFKJG6hpkp8OIWiS"
       },
       "artists": [
         {
           "name": "Bluay",
           "url": "https://open.spotify.com/artist/18jB1ZnaJSWmro1ExvqZo4"
+        },
+        {
+          "name": "Deejay Telio",
+          "url": "https://open.spotify.com/artist/7BWNRZyZ9mhgp5t0m7Ny0n"
         }
       ],
-      "duration_ms": 177586,
-      "name": "Calma",
-      "url": "https://open.spotify.com/track/2tISXxwodSLlthdraiuHxW"
+      "duration_ms": 172368,
+      "name": "Deixa",
+      "url": "https://open.spotify.com/track/3kOkOSGBvj2sJjDc5NxmyA"
     },
     {
       "added_at": "2026-11-26 23:00:44",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-11-26 23:00:44",
       "album": {
-        "name": "Clima",
-        "url": "https://open.spotify.com/album/5C4aCWJtiISw7Cu6g6HVMf"
-      },
-      "artists": [
-        {
-          "name": "Bluay",
-          "url": "https://open.spotify.com/artist/18jB1ZnaJSWmro1ExvqZo4"
-        }
-      ],
-      "duration_ms": 176425,
-      "name": "Clima",
-      "url": "https://open.spotify.com/track/4WlMcUCtmXRHncPULo3wmK"
-    },
-    {
-      "added_at": "2026-11-26 23:00:44",
-      "album": {
         "name": "SWEET LIKE SUGAR",
         "url": "https://open.spotify.com/album/297FcXyyU9OWhW1aulhNMJ"
       },
@@ -775,26 +759,6 @@
       "duration_ms": 170723,
       "name": "SWEET LIKE SUGAR",
       "url": "https://open.spotify.com/track/02Z5w9818U2uGmdCf2RasX"
-    },
-    {
-      "added_at": "2026-11-26 23:00:44",
-      "album": {
-        "name": "Chakras",
-        "url": "https://open.spotify.com/album/1Mz8AqAAgcwDwF9LglSk6K"
-      },
-      "artists": [
-        {
-          "name": "Ivandro",
-          "url": "https://open.spotify.com/artist/1pPbDeOdNUcLq32HTTLbZm"
-        },
-        {
-          "name": "Julinho Ksd",
-          "url": "https://open.spotify.com/artist/7kR1Yw4RqYhhDD3a8QRyG6"
-        }
-      ],
-      "duration_ms": 196384,
-      "name": "Chakras",
-      "url": "https://open.spotify.com/track/3dbWR5RYjRmbtY6QIGNUs4"
     },
     {
       "added_at": "2026-11-26 23:00:44",
@@ -815,6 +779,42 @@
       "duration_ms": 201962,
       "name": "S\u00f3 D\u00e1",
       "url": "https://open.spotify.com/track/3LcKyZ2ks4uoiap6wo0LPc"
+    },
+    {
+      "added_at": "2026-11-26 23:00:44",
+      "album": {
+        "name": "Clima",
+        "url": "https://open.spotify.com/album/5C4aCWJtiISw7Cu6g6HVMf"
+      },
+      "artists": [
+        {
+          "name": "Bluay",
+          "url": "https://open.spotify.com/artist/18jB1ZnaJSWmro1ExvqZo4"
+        }
+      ],
+      "duration_ms": 176425,
+      "name": "Clima",
+      "url": "https://open.spotify.com/track/4WlMcUCtmXRHncPULo3wmK"
+    },
+    {
+      "added_at": "2026-11-26 23:00:44",
+      "album": {
+        "name": "Chakras",
+        "url": "https://open.spotify.com/album/1Mz8AqAAgcwDwF9LglSk6K"
+      },
+      "artists": [
+        {
+          "name": "Ivandro",
+          "url": "https://open.spotify.com/artist/1pPbDeOdNUcLq32HTTLbZm"
+        },
+        {
+          "name": "Julinho Ksd",
+          "url": "https://open.spotify.com/artist/7kR1Yw4RqYhhDD3a8QRyG6"
+        }
+      ],
+      "duration_ms": 196384,
+      "name": "Chakras",
+      "url": "https://open.spotify.com/track/3dbWR5RYjRmbtY6QIGNUs4"
     },
     {
       "added_at": "2026-11-26 23:00:44",
@@ -851,6 +851,26 @@
     {
       "added_at": "2026-11-26 23:00:44",
       "album": {
+        "name": "ALTA COSTURA",
+        "url": "https://open.spotify.com/album/1W9sthlkh5jxTd0NloMCnJ"
+      },
+      "artists": [
+        {
+          "name": "Van Zee",
+          "url": "https://open.spotify.com/artist/2Rjx4IV5w0P4JOv17xCWMS"
+        },
+        {
+          "name": "FRANKIEONTHEGUITAR",
+          "url": "https://open.spotify.com/artist/4p2ytjUztJseG5ujVkv5Po"
+        }
+      ],
+      "duration_ms": 183092,
+      "name": "Como Seria? / Amor S\u00f3brio",
+      "url": "https://open.spotify.com/track/7uekYsGKTZM2LfyjB87x0Y"
+    },
+    {
+      "added_at": "2026-11-26 23:00:44",
+      "album": {
         "name": "Gota D'Espa\u00e7o",
         "url": "https://open.spotify.com/album/5gBDraKQzQb4A7rEjzACEJ"
       },
@@ -883,42 +903,6 @@
     {
       "added_at": "2026-11-26 23:00:44",
       "album": {
-        "name": "ALTA COSTURA",
-        "url": "https://open.spotify.com/album/1W9sthlkh5jxTd0NloMCnJ"
-      },
-      "artists": [
-        {
-          "name": "Van Zee",
-          "url": "https://open.spotify.com/artist/2Rjx4IV5w0P4JOv17xCWMS"
-        },
-        {
-          "name": "FRANKIEONTHEGUITAR",
-          "url": "https://open.spotify.com/artist/4p2ytjUztJseG5ujVkv5Po"
-        }
-      ],
-      "duration_ms": 183092,
-      "name": "Como Seria? / Amor S\u00f3brio",
-      "url": "https://open.spotify.com/track/7uekYsGKTZM2LfyjB87x0Y"
-    },
-    {
-      "added_at": "2026-11-26 23:00:44",
-      "album": {
-        "name": "Interestelar",
-        "url": "https://open.spotify.com/album/02PsewjrcAwfmprEsadxBa"
-      },
-      "artists": [
-        {
-          "name": "Plutonio",
-          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
-        }
-      ],
-      "duration_ms": 188593,
-      "name": "Interestelar",
-      "url": "https://open.spotify.com/track/0itv2Wy3TruEEZy4dRsu32"
-    },
-    {
-      "added_at": "2026-11-26 23:00:44",
-      "album": {
         "name": "FIM DO NADA DELUXE",
         "url": "https://open.spotify.com/album/4IV29ZB0IT2qKAnbFze2KO"
       },
@@ -939,6 +923,22 @@
       "duration_ms": 240000,
       "name": "Fora do Normal (feat. Nenny & Chelsea Dinorath)",
       "url": "https://open.spotify.com/track/5l5yIu3BV9JFcS7lBDJGIU"
+    },
+    {
+      "added_at": "2026-11-26 23:00:44",
+      "album": {
+        "name": "Interestelar",
+        "url": "https://open.spotify.com/album/02PsewjrcAwfmprEsadxBa"
+      },
+      "artists": [
+        {
+          "name": "Plutonio",
+          "url": "https://open.spotify.com/artist/39HJXjH5hKcCzaU0g6mv8G"
+        }
+      ],
+      "duration_ms": 188593,
+      "name": "Interestelar",
+      "url": "https://open.spotify.com/track/0itv2Wy3TruEEZy4dRsu32"
     },
     {
       "added_at": "2026-11-26 23:00:44",
@@ -1219,22 +1219,6 @@
     {
       "added_at": "2026-11-26 23:00:44",
       "album": {
-        "name": "Amar De Cor",
-        "url": "https://open.spotify.com/album/5ZPiexjhraYvJ8j1rh11vu"
-      },
-      "artists": [
-        {
-          "name": "Van Zee",
-          "url": "https://open.spotify.com/artist/2Rjx4IV5w0P4JOv17xCWMS"
-        }
-      ],
-      "duration_ms": 165333,
-      "name": "Amar De Cor",
-      "url": "https://open.spotify.com/track/7lpqxqXjVuOQz6LAJLsLFw"
-    },
-    {
-      "added_at": "2026-11-26 23:00:44",
-      "album": {
         "name": "Set Do Black Spygo Vol.2",
         "url": "https://open.spotify.com/album/603eL3sEFGT6HoXBASoyOR"
       },
@@ -1283,6 +1267,22 @@
       "duration_ms": 458666,
       "name": "Set Do Black Spygo Vol.2 - \"Teu Nome\"",
       "url": "https://open.spotify.com/track/2ie2w6zRuo3aP1UbTntVZb"
+    },
+    {
+      "added_at": "2026-11-26 23:00:44",
+      "album": {
+        "name": "Amar De Cor",
+        "url": "https://open.spotify.com/album/5ZPiexjhraYvJ8j1rh11vu"
+      },
+      "artists": [
+        {
+          "name": "Van Zee",
+          "url": "https://open.spotify.com/artist/2Rjx4IV5w0P4JOv17xCWMS"
+        }
+      ],
+      "duration_ms": 165333,
+      "name": "Amar De Cor",
+      "url": "https://open.spotify.com/track/7lpqxqXjVuOQz6LAJLsLFw"
     },
     {
       "added_at": "2026-11-26 23:00:44",

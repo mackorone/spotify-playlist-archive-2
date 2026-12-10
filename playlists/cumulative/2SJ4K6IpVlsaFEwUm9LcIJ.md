@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,123 songs - 2 day 20 hr 39 min
+1,127 songs - 2 day 20 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -618,6 +618,7 @@
 | [Midnight Round Mekines](https://open.spotify.com/track/3Fsgp9pjoP5BUmFl5KeBsx) | [Javier Bergia](https://open.spotify.com/artist/00UEHtbE9afbslwaeYm9mw) | [Tagomago](https://open.spotify.com/album/5OkTZ0yybDXoA6BDNxPKyE) | 5:19 | 2025-04-28 | 2025-07-04 |
 | [Mild, Lattermild og Gavmild](https://open.spotify.com/track/0xkkBd6BZvV6jIQbjanGYV) | [Anne Linnet](https://open.spotify.com/artist/6AWEo7TFXeaDNDMMFuE2YY) | [Min Sang](https://open.spotify.com/album/4mOZ7MczqhpvIIwx7WewRE) | 3:41 | 2025-12-24 | 2026-01-15 |
 | [Mileage \(feat\. Chief Keef\)](https://open.spotify.com/track/1oNcc2isuz7d3hc1fMoHqj) | [Playboi Carti](https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD), [Chief Keef](https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P) | [Die Lit](https://open.spotify.com/album/7dAm8ShwJLFm9SaJ6Yc58O) | 2:29 | 2026-07-06 | 2026-10-05 |
+| [Million years](https://open.spotify.com/track/2dt4xkZL0QhYnNAbeF2Yem) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:41 | 2026-12-10 |  |
 | [Mint](https://open.spotify.com/track/0RYwEPSvf7KSj5YI0VA72t) | [Cola](https://open.spotify.com/artist/1KCSUZBJy1bAsIz7wUYkd8) | [Deep in View](https://open.spotify.com/album/6xCiTaBETJXjbRP68e7g0P) | 3:23 | 2024-01-08 | 2024-03-10 |
 | [Minute papillon](https://open.spotify.com/track/6h9DpgttzIscg0VXEnyUUx) | [World Brain](https://open.spotify.com/artist/2CiVXlqZHnOj4nWFBj3s2k) | [Open Source](https://open.spotify.com/album/3zUPEKdFY8AdS9Efz2BMLs) | 3:50 | 2025-07-28 | 2025-08-08 |
 | [Miracles](https://open.spotify.com/track/1rYu6IaPWvIWkrSBlxwj8e) | [Johnnie Frierson](https://open.spotify.com/artist/2hWD9jbxq2spqxPTuNyuVN) | [Have You Been Good to Yourself](https://open.spotify.com/album/1kcDLZXZRUnZdRlCea4Yne) | 3:38 | 2026-02-04 | 2026-03-13 |
@@ -641,6 +642,7 @@
 | [Mr\. Chill](https://open.spotify.com/track/4nWuo3JijyNAyHSzdftaoU) | [Friendship](https://open.spotify.com/artist/3IxsVnysqUrIyJ3eKdpugA) | [Love the Stranger](https://open.spotify.com/album/4o57TCoYfoKGnbUeD3Rnpx) | 3:11 | 2025-12-28 | 2026-01-15 |
 | [Mr\. Oh So Suave & Debonaire](https://open.spotify.com/track/4jnz75XaJDbHDKEkuSz8OM) | [Gaze](https://open.spotify.com/artist/7nRXUCPuFbA0y7dGZ06Jlq) | [Shake the Pounce](https://open.spotify.com/album/3eMTYeAfSefi2vy5TTbB4Q) | 1:40 | 2024-05-29 | 2024-06-06 |
 | [Mrs\. Bean](https://open.spotify.com/track/4j8ONr3RwQfMxBJDkcynks) | [The Essex Green](https://open.spotify.com/artist/2hLQppESVnOV9ntMD3uA4G) | [Everything Is Green](https://open.spotify.com/album/7d7j8g2LvfVm8wU4a4G5KI) | 3:21 | 2025-01-21 | 2025-03-02 |
+| [Much to say](https://open.spotify.com/track/29TXdFHh1HoZj9mceEtv5M) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:17 | 2026-12-10 |  |
 | [Multi\-Family Garage Sale \(Bargain\-Bin Mix\)](https://open.spotify.com/track/314KmbRrSXcQHFujzdOr9v) | [Land of the Loops](https://open.spotify.com/artist/0H4Rek6UJ2GpLm5HduQ9uv) | [Bundle of Joy](https://open.spotify.com/album/6c1VIXuJZJBDkmNM236bXt) | 4:15 | 2024-05-24 | 2024-07-12 |
 | [MUNYUN](https://open.spotify.com/track/2JJFJEvFSWyQ59Pwl2gqSF) | [Playboi Carti](https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD) | [MUSIC](https://open.spotify.com/album/0fSfkmx0tdPqFYkJuNX74a) | 2:34 | 2025-03-23 | 2025-05-09 |
 | [Murmurations](https://open.spotify.com/track/434K63nCgwOq27Z6UBnEah) | [Vega Trails](https://open.spotify.com/artist/0gbsttCxz1wkYMjN64WCgR) | [Sierra Tracks](https://open.spotify.com/album/7HLOgO7dhpJ3gQYQnbczKJ) | 5:11 | 2025-09-10 | 2025-11-15 |
@@ -991,6 +993,7 @@
 | [There's That Grin](https://open.spotify.com/track/2rV6guDDixTkeYco2wJSST) | [Deerhoof](https://open.spotify.com/artist/7AZwAitWq1KcFoIJhRWb6V) | [Breakup Song](https://open.spotify.com/album/5JunU3flt52yhYBKhmUnM1) | 3:18 | 2024-08-01 | 2024-09-08 |
 | [There's Your Trouble](https://open.spotify.com/track/69m9WDPBvemwujQwdONslk) | [The Chicks](https://open.spotify.com/artist/25IG9fa7cbdmCIy3OnuH57) | [Wide Open Spaces](https://open.spotify.com/album/11Rni6y5dnNo6NRVuxltIj) | 3:13 | 2025-09-25 | 2025-11-15 |
 | [There’s Always A Dream Come True](https://open.spotify.com/track/77Wuz7RW7ObLiHDbul3aKw) | [Genevieve Artadi](https://open.spotify.com/artist/4FGpdN4lqGwjrFx9f2E1RI) | [There’s Always A Dream Come True](https://open.spotify.com/album/7LxA3OMSFh8gk4p9xj0314) | 3:22 | 2026-10-04 | 2026-10-09 |
+| [Thin Ice](https://open.spotify.com/track/5zLvXK7T6R5tWHBAkBSa1i) | [Ms Ray](https://open.spotify.com/artist/1OwAcRe2gUEpDZhLAkiLRp) | [Melt](https://open.spotify.com/album/7cEtUVohvvYSuTsxSoiMQq) | 3:31 | 2026-12-10 |  |
 | [Things To You](https://open.spotify.com/track/1HkPnxK2lzKyDlzfOyiHE4) | [Skeeter Davis](https://open.spotify.com/artist/5b2OzvLaL6nyxw5pbVbSdy), [NRBQ](https://open.spotify.com/artist/5PpcyAkdpuo9a08HiU6yfi) | [She Sings, They Play \(Deluxe Edition\)](https://open.spotify.com/album/6VOmn4CoyJ9iHaWRv20Q1c) | 3:03 | 2025-05-08 | 2025-07-04 |
 | [This and That](https://open.spotify.com/track/2be4e2JQH0O2JdGdfuOsuA) | [The Maybellines](https://open.spotify.com/artist/1JvhzOsfMYwQHRB9cSYaBu) | [You’re Still Young At Heart](https://open.spotify.com/album/4khidwLMn0qGScYDSpM8J7) | 2:34 | 2025-05-08 | 2025-05-14 |
 | [This Morning You Take a Stroll out to the Pictish Stone](https://open.spotify.com/track/6xO1y57RRX1OM9BPYXcCJm) | [Aidan O'Rourke](https://open.spotify.com/artist/0PBTXsGBjdX8llmfBQyDOi), [Kit Downes](https://open.spotify.com/artist/5KAxF8BtuqO5emnRCjorwk) | [365 Complete Works 3](https://open.spotify.com/album/0ZH2CnksuVlh4NqToYDtUV) | 3:19 | 2026-07-29 | 2026-10-05 |
@@ -1083,6 +1086,7 @@
 | [Whirlweek](https://open.spotify.com/track/6O7wJ5qyIeiBwCzbepuYnK) | [David Grubbs](https://open.spotify.com/artist/03XSVbjjgDX2hrw1VXlj87) | [The Spectrum Between](https://open.spotify.com/album/5WhrK9nlsdcle9fGCLvE3I) | 4:35 | 2024-08-10 | 2024-09-08 |
 | [White Hop](https://open.spotify.com/track/335x3VZtXVQGcDoWEjZwt5) | [The Aggrovators](https://open.spotify.com/artist/2qX63C7rYqUDrY3CD7sbUm) | [Rocksteady Reverie](https://open.spotify.com/album/4Vg0XOP6lgwtONH1w991qP) | 3:39 | 2025-08-05 | 2025-09-11 |
 | [Who Is Still Dreaming?](https://open.spotify.com/track/3R8LmdtIrw2TDwuIHZO0qG) | [June11](https://open.spotify.com/artist/615aT4UKAuj5e7tcsGuPg4), [Jan Van den Broeke](https://open.spotify.com/artist/1DtoDQLFn1I1WjswcE3Dwn) | [11000 Dreams](https://open.spotify.com/album/5DQN7twmOnzfqxM3m9PbGb) | 3:32 | 2026-12-07 |  |
+| [Who Knows Where The Time Goes?](https://open.spotify.com/track/3t5C5qQI3wqJasYIKOJEB7) | [Fairport Convention](https://open.spotify.com/artist/2LIdnZDzySb04oH40be1fR) | [Unhalfbricking \(Bonus Track Edition\)](https://open.spotify.com/album/4iBu85RXwpJbpNLa8SMqrx) | 5:05 | 2026-12-10 |  |
 | [Who's Gonna Buy You Ribbons](https://open.spotify.com/track/3q1Bx4GURmhkVafAtU5tOQ) | [Paul Clayton](https://open.spotify.com/artist/0OP3vGdafC4R9cXSoyRm9B) | [Paul Clayton Sings Home Made Songs And Ballads](https://open.spotify.com/album/7D75T3r9whYRbxy3gZ41FV) | 2:54 | 2025-11-14 | 2026-01-15 |
 | [Whoops](https://open.spotify.com/track/31Py5T2AyzhjcFJYHhZO2q) | [Daryl Johns](https://open.spotify.com/artist/7K48RaFMB6BhTLc0KspbTh) | [Barbecue in the Sun / Whoops](https://open.spotify.com/album/4g2KpP7elPxojIWn0d1yRD) | 3:38 | 2024-11-18 | 2025-01-12 |
 | [Why Do You Ask](https://open.spotify.com/track/0LFoXRQ74Z8xksGA1z9EVB) | [Donna Regina](https://open.spotify.com/artist/28d8oiCt6QMG9d5i95Pn5h) | [Northern Classic](https://open.spotify.com/album/49w9XEYsCNsmcRU0mM6Edr) | 4:56 | 2026-06-26 | 2026-07-19 |

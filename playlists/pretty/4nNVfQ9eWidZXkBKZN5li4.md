@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4nNVfQ9eWidZXkBKZN5li4.md) - [plain]
 
 > Chart\-topping Bollywood anthems in one place! From Gehra Hua and Dilruba Dilnasheen to the latest hits from Arijit Singh, Shreya Ghoshal, Vishal\-Shekhar, Pritam and more\. The freshest Hindi film songs of 2026, blockbuster soundtracks and soulful love songs\. Updated weekly!
 
-[Filtr India](https://open.spotify.com/user/filtrindia) - 224,129 likes - 119 songs - 8 hr 17 min
+[Filtr India](https://open.spotify.com/user/filtrindia) - 224,106 likes - 119 songs - 8 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

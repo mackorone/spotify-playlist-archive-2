@@ -1,12 +1,12 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Los Rojos en portada.",
-  "num_followers": 533047,
+  "num_followers": 533059,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKpgXFhgNHg1153PV4wbMSAPmFq0",
+  "snapshot_id": "AAAAALYjaCyCRRQloawutdQLJQyHulpq",
   "tracks": [
     {
       "added_at": "2026-12-04 17:23:41",
@@ -375,26 +375,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Mu\u00f1equita",
-        "url": "https://open.spotify.com/album/2A9fNiRubhkZAHbbcXMXnz"
-      },
-      "artists": [
-        {
-          "name": "Clemente y su Elexion Privada",
-          "url": "https://open.spotify.com/artist/0SjOPw3wYrdgkBYivPTdV7"
-        },
-        {
-          "name": "Los Primos del Este",
-          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
-        }
-      ],
-      "duration_ms": 182000,
-      "name": "Mu\u00f1equita",
-      "url": "https://open.spotify.com/track/4udQRTCT3vuWMcmaj4d0kp"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "Qui\u00e9reme mientras se pueda",
         "url": "https://open.spotify.com/album/4D3ME9fj92h9i91MfLZOOE"
       },
@@ -419,18 +399,42 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Sin Ti",
-        "url": "https://open.spotify.com/album/44u0YqrJSVXucB6qs5hdkP"
+        "name": "Mu\u00f1equita",
+        "url": "https://open.spotify.com/album/2A9fNiRubhkZAHbbcXMXnz"
+      },
+      "artists": [
+        {
+          "name": "Clemente y su Elexion Privada",
+          "url": "https://open.spotify.com/artist/0SjOPw3wYrdgkBYivPTdV7"
+        },
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "duration_ms": 182000,
+      "name": "Mu\u00f1equita",
+      "url": "https://open.spotify.com/track/4udQRTCT3vuWMcmaj4d0kp"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Ponte Bonita",
+        "url": "https://open.spotify.com/album/7MwgfDkiNM51w3v3gf145j"
       },
       "artists": [
         {
           "name": "LOS DOS DE TAMAULIPAS",
           "url": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
+        },
+        {
+          "name": "Clave Especial",
+          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
         }
       ],
-      "duration_ms": 117136,
-      "name": "Sin Ti",
-      "url": "https://open.spotify.com/track/4LPNlYouyfk0R2kvIiVWgB"
+      "duration_ms": 161086,
+      "name": "Ponte Bonita",
+      "url": "https://open.spotify.com/track/7i5KGCofSsgoU801R2wW8m"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -503,22 +507,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Ponte Bonita",
-        "url": "https://open.spotify.com/album/7MwgfDkiNM51w3v3gf145j"
+        "name": "Sin Ti",
+        "url": "https://open.spotify.com/album/44u0YqrJSVXucB6qs5hdkP"
       },
       "artists": [
         {
           "name": "LOS DOS DE TAMAULIPAS",
           "url": "https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi"
-        },
-        {
-          "name": "Clave Especial",
-          "url": "https://open.spotify.com/artist/0NlNru2YcUz6RbnpYGQz26"
         }
       ],
-      "duration_ms": 161086,
-      "name": "Ponte Bonita",
-      "url": "https://open.spotify.com/track/7i5KGCofSsgoU801R2wW8m"
+      "duration_ms": 117136,
+      "name": "Sin Ti",
+      "url": "https://open.spotify.com/track/4LPNlYouyfk0R2kvIiVWgB"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -623,22 +623,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Cuando Se Haga De Noche",
-        "url": "https://open.spotify.com/album/1JBjepMflPft1aLR3dwWFN"
-      },
-      "artists": [
-        {
-          "name": "Intocable",
-          "url": "https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02"
-        }
-      ],
-      "duration_ms": 198466,
-      "name": "Cuando Se Haga De Noche",
-      "url": "https://open.spotify.com/track/2gBbXhcJKwji4r3aWTEksV"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "En La Sand\u00eda",
         "url": "https://open.spotify.com/album/6GYiYhHSE15ELc2lumPjJd"
       },
@@ -663,18 +647,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Ex de Verdad",
-        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
+        "name": "Cuando Se Haga De Noche",
+        "url": "https://open.spotify.com/album/1JBjepMflPft1aLR3dwWFN"
       },
       "artists": [
         {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+          "name": "Intocable",
+          "url": "https://open.spotify.com/artist/108moq3rq6bm1M4Ypz0J02"
         }
       ],
-      "duration_ms": 187722,
-      "name": "Ex de Verdad",
-      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
+      "duration_ms": 198466,
+      "name": "Cuando Se Haga De Noche",
+      "url": "https://open.spotify.com/track/2gBbXhcJKwji4r3aWTEksV"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -695,18 +679,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Dulce Amargo",
-        "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
+        "name": "Ex de Verdad",
+        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
       },
       "artists": [
         {
-          "name": "Los Primos del Este",
-          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
         }
       ],
-      "duration_ms": 129802,
-      "name": "TREMENDA",
-      "url": "https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M"
+      "duration_ms": 187722,
+      "name": "Ex de Verdad",
+      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -727,6 +711,22 @@
       "duration_ms": 114549,
       "name": "C\u00f3mo Le Digo a Mi Am\u00e1",
       "url": "https://open.spotify.com/track/3uLbuKcBSaw5ecbvYMSyar"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Dulce Amargo",
+        "url": "https://open.spotify.com/album/0xw1ObVPQtZLK3NLNVDlGZ"
+      },
+      "artists": [
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "duration_ms": 129802,
+      "name": "TREMENDA",
+      "url": "https://open.spotify.com/track/3yaA1F3bvFbZyx5db6fm5M"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -763,6 +763,26 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
+        "name": "El Peor De Mi Mesa",
+        "url": "https://open.spotify.com/album/5691IAIucRJE6c7jOTsHE4"
+      },
+      "artists": [
+        {
+          "name": "Juan Freer",
+          "url": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl"
+        },
+        {
+          "name": "Grupo Descarga Del 3030",
+          "url": "https://open.spotify.com/artist/7b5a0FZafkLHB56YkKZHAL"
+        }
+      ],
+      "duration_ms": 171392,
+      "name": "El Peor De Mi Mesa",
+      "url": "https://open.spotify.com/track/5qGUDJgppK6r5RlcupGEkL"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
         "name": "Renacer",
         "url": "https://open.spotify.com/album/0opXTeDZShv3Si2I2XWJsi"
       },
@@ -791,26 +811,6 @@
       "duration_ms": 194306,
       "name": "Siempre Para Arriba",
       "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
-        "name": "El Peor De Mi Mesa",
-        "url": "https://open.spotify.com/album/5691IAIucRJE6c7jOTsHE4"
-      },
-      "artists": [
-        {
-          "name": "Juan Freer",
-          "url": "https://open.spotify.com/artist/0a9vSkyCTnB36E2iZbRVtl"
-        },
-        {
-          "name": "Grupo Descarga Del 3030",
-          "url": "https://open.spotify.com/artist/7b5a0FZafkLHB56YkKZHAL"
-        }
-      ],
-      "duration_ms": 171392,
-      "name": "El Peor De Mi Mesa",
-      "url": "https://open.spotify.com/track/5qGUDJgppK6r5RlcupGEkL"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -919,22 +919,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Desde El Ensayo Vol.1",
-        "url": "https://open.spotify.com/album/020HUblc2diWXTsCKgPrBn"
-      },
-      "artists": [
-        {
-          "name": "Grupo Recluta",
-          "url": "https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo"
-        }
-      ],
-      "duration_ms": 182917,
-      "name": "Desv\u00e9late conmigo",
-      "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "El Zorrillo",
         "url": "https://open.spotify.com/album/6GfDt18SS3AEteQzxayscR"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 137939,
       "name": "El Zorrillo",
       "url": "https://open.spotify.com/track/3RuFHq3HtvHtwZ1u4Qxi9b"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Desde El Ensayo Vol.1",
+        "url": "https://open.spotify.com/album/020HUblc2diWXTsCKgPrBn"
+      },
+      "artists": [
+        {
+          "name": "Grupo Recluta",
+          "url": "https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo"
+        }
+      ],
+      "duration_ms": 182917,
+      "name": "Desv\u00e9late conmigo",
+      "url": "https://open.spotify.com/track/0OjdgenD6rcxEt7quScAyc"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1035,7 +1035,7 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Par De Anillos",
+        "name": "Par De Anillos (En Vivo)",
         "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
       },
       "artists": [
@@ -1045,7 +1045,7 @@
         }
       ],
       "duration_ms": 261480,
-      "name": "Par De Anillos",
+      "name": "Par De Anillos - En Vivo",
       "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
     },
     {
@@ -1179,6 +1179,38 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
+        "name": "Clean Hats",
+        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
+      },
+      "artists": [
+        {
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
+        }
+      ],
+      "duration_ms": 257927,
+      "name": "Clean Hats",
+      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "PELIBLACK",
+        "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
+      },
+      "artists": [
+        {
+          "name": "Los Juniors de La Monta\u00f1a",
+          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+        }
+      ],
+      "duration_ms": 113824,
+      "name": "PELIBLACK",
+      "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
         "name": "La Loteria",
         "url": "https://open.spotify.com/album/66SMUDjiObL6694DcDwxDe"
       },
@@ -1199,18 +1231,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "PELIBLACK",
-        "url": "https://open.spotify.com/album/0Ytf6G19OsC3e8PQWtkRwN"
+        "name": "FAMA",
+        "url": "https://open.spotify.com/album/1KQ5wnsxehARC9rHIZOm0X"
       },
       "artists": [
         {
-          "name": "Los Juniors de La Monta\u00f1a",
-          "url": "https://open.spotify.com/artist/304T5qiPITdwBthiURWORg"
+          "name": "Grupo Privado",
+          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
         }
       ],
-      "duration_ms": 113824,
-      "name": "PELIBLACK",
-      "url": "https://open.spotify.com/track/3Sm7LzlMDOR19M9IH6zibS"
+      "duration_ms": 166230,
+      "name": "FAMA",
+      "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1247,22 +1279,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "FAMA",
-        "url": "https://open.spotify.com/album/1KQ5wnsxehARC9rHIZOm0X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Privado",
-          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
-        }
-      ],
-      "duration_ms": 166230,
-      "name": "FAMA",
-      "url": "https://open.spotify.com/track/14dK1FZ9qjecW6ZLSlS0TZ"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "Faltaba Fe",
         "url": "https://open.spotify.com/album/7iaRcI3nN3VWZVtcn700h5"
       },
@@ -1291,22 +1307,6 @@
       "duration_ms": 201588,
       "name": "Hombre Fino",
       "url": "https://open.spotify.com/track/1CuiV3l0UfTTRRViPwAm3r"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
-        "name": "Clean Hats",
-        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 257927,
-      "name": "Clean Hats",
-      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1611,22 +1611,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Cuesti\u00f3n Que Quieras",
-        "url": "https://open.spotify.com/album/5ufEErsLzCtHoSxFzyINTm"
-      },
-      "artists": [
-        {
-          "name": "La Ventaja",
-          "url": "https://open.spotify.com/artist/6tmdudtl1wM5WwTIqZX0WD"
-        }
-      ],
-      "duration_ms": 117214,
-      "name": "Cuesti\u00f3n Que Quieras",
-      "url": "https://open.spotify.com/track/1uuwJy5EJ0U9a4KF8o6TPT"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "Mi Versi\u00f3n",
         "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
       },
@@ -1639,6 +1623,22 @@
       "duration_ms": 207750,
       "name": "Mi Versi\u00f3n",
       "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Cuesti\u00f3n Que Quieras",
+        "url": "https://open.spotify.com/album/5ufEErsLzCtHoSxFzyINTm"
+      },
+      "artists": [
+        {
+          "name": "La Ventaja",
+          "url": "https://open.spotify.com/artist/6tmdudtl1wM5WwTIqZX0WD"
+        }
+      ],
+      "duration_ms": 117214,
+      "name": "Cuesti\u00f3n Que Quieras",
+      "url": "https://open.spotify.com/track/1uuwJy5EJ0U9a4KF8o6TPT"
     },
     {
       "added_at": "2026-12-04 17:23:41",

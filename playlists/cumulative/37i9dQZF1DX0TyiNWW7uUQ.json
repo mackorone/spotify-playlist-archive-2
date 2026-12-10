@@ -4183,6 +4183,32 @@
     },
     {
       "album": {
+        "name": "O.M: Operation Mole (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/7l3EzPIUl4oaDr77IGQp7T"
+      },
+      "artists": [
+        {
+          "name": "Sai Abhyankkar",
+          "url": "https://open.spotify.com/artist/5jJrJU7VVmxQQLcLAmmxXc"
+        },
+        {
+          "name": "Harini",
+          "url": "https://open.spotify.com/artist/41BeeC5hYqvtGkM79RYvN4"
+        },
+        {
+          "name": "Adesh Krishna",
+          "url": "https://open.spotify.com/artist/30LwulQlfH8xE5Bf9P7QaK"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181294,
+      "name": "Senjudare (From \"O.M: Operation Mole\")",
+      "url": "https://open.spotify.com/track/127XG6cMwxSHxRidsNV8i6"
+    },
+    {
+      "album": {
         "name": "Bogan (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/7HELb8dimYZvajrbPJGPXV"
       },

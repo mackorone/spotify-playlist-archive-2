@@ -2467,6 +2467,24 @@
     },
     {
       "album": {
+        "name": "Safe Place",
+        "url": "https://open.spotify.com/album/7o7mVo813c9ZVp2nhXbt58"
+      },
+      "artists": [
+        {
+          "name": "Dario Margeli",
+          "url": "https://open.spotify.com/artist/7mxNhEknpLj1TyWByXLrlt"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224727,
+      "name": "Quell'allegro Calore",
+      "url": "https://open.spotify.com/track/4tCoetKzf33fCn6UFAOZnN"
+    },
+    {
+      "album": {
         "name": "Rainbow",
         "url": "https://open.spotify.com/album/3T9MyhIWzknmBECzO1DR4x"
       },
@@ -2646,6 +2664,24 @@
       "duration_ms": 178203,
       "name": "Shortcomings",
       "url": "https://open.spotify.com/track/4K76QXncsxBqcXwz9I5sJm"
+    },
+    {
+      "album": {
+        "name": "Simulator",
+        "url": "https://open.spotify.com/album/3ywClavjbxfZOpRJMdzeLl"
+      },
+      "artists": [
+        {
+          "name": "Westshore",
+          "url": "https://open.spotify.com/artist/5Xx0X72nNvUqxDbJ1vcX1p"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241697,
+      "name": "Simulator",
+      "url": "https://open.spotify.com/track/0IyggyAjlf10NDRXU8MpFS"
     },
     {
       "album": {

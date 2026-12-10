@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6yU1l4H28UbyNjgTX1ozHv.md) - [plain]
 
 > Driving songs acoustic style! Sit back and enjoy the ride!
 
-[Matt Johnson](https://open.spotify.com/user/117687144) - 8,500 likes - 159 songs - 8 hr 28 min
+[Matt Johnson](https://open.spotify.com/user/117687144) - 8,497 likes - 159 songs - 8 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/6yU1l4H28UbyNjgTX1ozHv.md) - [plain]
 | 26 | [Best of My Love \- Acoustic](https://open.spotify.com/track/43YhSpSNiobe3hDynefcCL) | [Mateo Oxley](https://open.spotify.com/artist/1BJ81QRILzVFcTt8fmqN9r) | [Best of My Love \(Acoustic\)](https://open.spotify.com/album/6lKeM00G8sjHr2t9YBfew3) | 2:29 |
 | 27 | [If You’re Not the One \- Acoustic](https://open.spotify.com/track/18EIbpObtonmDPeobklR4k) | [John Adams](https://open.spotify.com/artist/4LaimQU44rsz2kMWQmY6Bi), [Jae Hall](https://open.spotify.com/artist/1rxN6Kd4PGaLmhhW8ktW3d) | [If You’re Not the One \(Acoustic\)](https://open.spotify.com/album/72a8ItRcGOJfwQNcgVBuKM) | 2:31 |
 | 28 | [With a Little Help from My Friends \- Acoustic](https://open.spotify.com/track/1AZCVMOIw5SNah2RvXpBHm) | [Franklyn Jay](https://open.spotify.com/artist/6x84plwzEZTisIcJUFiNcr) | [With a Little Help from My Friends \(Acoustic\)](https://open.spotify.com/album/34UXdWmWwbiiKiWPSm9DbG) | 2:50 |
-| 29 | [You & Me Song](https://open.spotify.com/track/06ZdO83tsG5PCZVbXRpaI1) | [Kevin Simm](https://open.spotify.com/artist/1CuoMwkIXKILoyW9dIXziU) | [You & Me Song](https://open.spotify.com/album/6eAp0xOHqFaldWq3jztzMV) | 2:22 |
+| 29 | [Lucky Man \- Acoustic](https://open.spotify.com/track/76HIPFQwTAkawBcslgiySV) | [Kevin Simm](https://open.spotify.com/artist/1CuoMwkIXKILoyW9dIXziU) | [Lucky Man \(Acoustic\)](https://open.spotify.com/album/5CcUKMdPysBRpYRDt2BxBg) | 2:58 |
 | 30 | [Big Girls Don't Cry](https://open.spotify.com/track/55eqiKZdQSdbya2Oty6vDE) | [Nelly Hope](https://open.spotify.com/artist/2MYa23iZLfrK6Yj4eAIOGt) | [Big Girls Don't Cry](https://open.spotify.com/album/6t7KpPbua4qyuK4VYPs4T6) | 2:43 |
 | 31 | [Miss You Like Crazy](https://open.spotify.com/track/6QD4kzyVdkvIbCa2yCi0lF) | [Dave Moffatt](https://open.spotify.com/artist/7qwDy02WdmGebMlToaDyoY) | [Miss You Like Crazy](https://open.spotify.com/album/2oSjdkNVIdyTzHyRq7DTMY) | 3:54 |
 | 32 | [For Once in My Life \- Acoustic](https://open.spotify.com/track/67KMSGyRuUiB66SfkXhBaC) | [Hannah's Yard](https://open.spotify.com/artist/08qkAEn1wetskAwcPrcOPf) | [For Once in My Life \(Acoustic\)](https://open.spotify.com/album/0HoMdL5BTmDdjMiYcaw2JS) | 3:09 |
@@ -168,4 +168,4 @@ pretty - [cumulative](/playlists/cumulative/6yU1l4H28UbyNjgTX1ozHv.md) - [plain]
 | 158 | [Magnetised \- Acoustic](https://open.spotify.com/track/5baXzOMmD0sf26hayRqfqI) | [Tom Odell](https://open.spotify.com/artist/2txHhyCwHjUEpJjWrEyqyX) | [Magnetised \(Acoustic\)](https://open.spotify.com/album/2UQjNLTufvDV6PKx2Kn8v2) | 4:52 |
 | 159 | [Champagne Supernova \- Acoustic](https://open.spotify.com/track/4u4a98HYVpQjhF66sRNMZK) | [Blame Jones](https://open.spotify.com/artist/4FCvYJ06Q8c4AScPG501KY) | [Covers Vol\. 1 \(Acoustic\)](https://open.spotify.com/album/2iKra1NUEayECHIBkJ2sz1) | 2:43 |
 
-Snapshot ID: `AAAGO8156v2rvlTHmrJemCyf6r1RqYFq`
+Snapshot ID: `AAAGPWPoP26Z+cmT3dE4aLzTRvbMjshA`

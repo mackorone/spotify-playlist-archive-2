@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUvzPS8uIABd.md) - [plain]
 
 > Tämän hetken kovimmat suomihitit.
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,994 likes - 100 songs - 4 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,976 likes - 100 songs - 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUvzPS8uIABd.md) - [plain]
 | 99 | [Sinfoniaa](https://open.spotify.com/track/4gXjGeJjVmDeBHkecLGxTr) | [Isac Elliot](https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D) | [Sinfoniaa](https://open.spotify.com/album/4x5w1WOBRdtc2rPEbbZMu2) | 3:07 |
 | 100 | [Virta](https://open.spotify.com/track/6ib6e7TErz1lK5uhoC6Wpy) | [AHTI](https://open.spotify.com/artist/2E93OTghhH2JKYUWt48gFK) | [Mikä muutti kaiken](https://open.spotify.com/album/0GvB5YVmzpXq6MyBE8UvLb) | 3:08 |
 
-Snapshot ID: `AAAAABaF7vQ1KdZgrcNyZPsApcNjYNl3`
+Snapshot ID: `AAAAAN1/jCq9ZpK0cIt011NDWcYRzkaL`

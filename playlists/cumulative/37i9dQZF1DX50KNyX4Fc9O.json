@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-06-18",
-  "description": "Keep your finger on the pulse of pop. Cover: Kita Alexander",
+  "description": "Keep your finger on the pulse of pop. Cover: Jack River",
   "name": "Pop n' Fresh",
   "tracks": [
     {
@@ -8560,7 +8560,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 164218,
       "name": "Caught in the Middle",
       "url": "https://open.spotify.com/track/7EBGDGpVVJpoMI4yMLHcAr"
@@ -10064,6 +10064,24 @@
       "duration_ms": 223000,
       "name": "Complicated",
       "url": "https://open.spotify.com/track/03PzXJ9aMLK4QgTnL7lOmK"
+    },
+    {
+      "album": {
+        "name": "Confess",
+        "url": "https://open.spotify.com/album/4IzbNOSdKBZI6gi665qPQX"
+      },
+      "artists": [
+        {
+          "name": "Akala Newman",
+          "url": "https://open.spotify.com/artist/45nmkIvpt1SCzsEENmhbJF"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136935,
+      "name": "Confess",
+      "url": "https://open.spotify.com/track/4hC9FgQK4IXTdN87j6PKKB"
     },
     {
       "album": {
@@ -14667,6 +14685,24 @@
     },
     {
       "album": {
+        "name": "Easy",
+        "url": "https://open.spotify.com/album/1hAbTX6fYtxBA4p1vtl7Z9"
+      },
+      "artists": [
+        {
+          "name": "Jess Josie Lee",
+          "url": "https://open.spotify.com/artist/7yyRoG7q9ljvxCMy7CScuz"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222875,
+      "name": "Easy",
+      "url": "https://open.spotify.com/track/37J9rHkf2ChcFFo3uOdtyl"
+    },
+    {
+      "album": {
         "name": "Young In Love",
         "url": "https://open.spotify.com/album/0QSODGFtWdtOAfy7LzHnTx"
       },
@@ -15158,6 +15194,28 @@
       "duration_ms": 190452,
       "name": "Empty Garden",
       "url": "https://open.spotify.com/track/766DQH0fC0VJoDmq8T0aCw"
+    },
+    {
+      "album": {
+        "name": "Empty Pages (with Ingrid Michaelson)",
+        "url": "https://open.spotify.com/album/0A8UWOcxgb9h13evjbFqPU"
+      },
+      "artists": [
+        {
+          "name": "Ryan Nealon",
+          "url": "https://open.spotify.com/artist/6eeu1cHi3LjiKnTxa7eJux"
+        },
+        {
+          "name": "Ingrid Michaelson",
+          "url": "https://open.spotify.com/artist/2vm8GdHyrJh2O2MfbQFYG0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167625,
+      "name": "Empty Pages (with Ingrid Michaelson)",
+      "url": "https://open.spotify.com/track/1L3oc2ztDicgd67I41XfKF"
     },
     {
       "album": {
@@ -16834,7 +16892,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 228661,
       "name": "Film Noir",
       "url": "https://open.spotify.com/track/7DjfpeQoZzZv2DUe0kHaLT"
@@ -20700,7 +20758,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 164383,
       "name": "Grocery Store",
       "url": "https://open.spotify.com/track/6sCa1jrt7RjV9ZpzM3sOqA"
@@ -21700,7 +21758,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 214335,
       "name": "He Likes Boys",
       "url": "https://open.spotify.com/track/5FvbcPcVuIp7kmQV7qTpTo"
@@ -22718,7 +22776,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 220032,
       "name": "Hey, People",
       "url": "https://open.spotify.com/track/0dQbsj0KMwoaa5xzzx4nwK"
@@ -24110,6 +24168,24 @@
       "duration_ms": 182925,
       "name": "HOTBOX",
       "url": "https://open.spotify.com/track/398rCeBrqZr360MpS6EXE9"
+    },
+    {
+      "album": {
+        "name": "Hotel",
+        "url": "https://open.spotify.com/album/6IjgJJn3UlZc5e8s7fvlep"
+      },
+      "artists": [
+        {
+          "name": "Paige",
+          "url": "https://open.spotify.com/artist/2hscsIIlxYGIUYsfarFCG7"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161183,
+      "name": "Hotel",
+      "url": "https://open.spotify.com/track/50ijJFV0b5EeTs246ZEQjq"
     },
     {
       "album": {
@@ -26130,6 +26206,24 @@
       "duration_ms": 171666,
       "name": "I Want That",
       "url": "https://open.spotify.com/track/3F2BLyGt6zYLrHYpbdTw5L"
+    },
+    {
+      "album": {
+        "name": "I Will Wait For You",
+        "url": "https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214021,
+      "name": "I Will Wait For You",
+      "url": "https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b"
     },
     {
       "album": {
@@ -32498,7 +32592,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 179426,
       "name": "Lover's Lane",
       "url": "https://open.spotify.com/track/4wXJ5NYrRREkiQzc7thPeH"
@@ -32910,6 +33004,24 @@
       "duration_ms": 137493,
       "name": "Madonna",
       "url": "https://open.spotify.com/track/1v3YvbPK8LG05o1V6EOrkI"
+    },
+    {
+      "album": {
+        "name": "Magnolia",
+        "url": "https://open.spotify.com/album/20y81lDrb3DepjToFGvbJ3"
+      },
+      "artists": [
+        {
+          "name": "Jack River",
+          "url": "https://open.spotify.com/artist/4xrDCETyApzUQ6xzcc6QtS"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173250,
+      "name": "Magnolia",
+      "url": "https://open.spotify.com/track/2GhcVXY8nBBmodc377z3Wv"
     },
     {
       "album": {
@@ -34224,7 +34336,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 185991,
       "name": "Mine! Mine! Mine!",
       "url": "https://open.spotify.com/track/2iYDREZOOuXBrFkRimaRZ0"
@@ -34982,6 +35094,24 @@
       "duration_ms": 188664,
       "name": "Moviestar",
       "url": "https://open.spotify.com/track/0ItVps4GAVBmOg8o9ZHEip"
+    },
+    {
+      "album": {
+        "name": "Moviestar",
+        "url": "https://open.spotify.com/album/79z8dCTCRHIUoLznwMZoTU"
+      },
+      "artists": [
+        {
+          "name": "Surely Shirley",
+          "url": "https://open.spotify.com/artist/1X6Wtc4LhhMVsG78I869pB"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213893,
+      "name": "Moviestar",
+      "url": "https://open.spotify.com/track/34krreSG4FHMm8NHEFQ5tb"
     },
     {
       "album": {
@@ -37744,7 +37874,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 229714,
       "name": "Omg",
       "url": "https://open.spotify.com/track/0rTmdvM0cpmzD9nzrRQ5FE"
@@ -44826,7 +44956,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 180100,
       "name": "shut me up!",
       "url": "https://open.spotify.com/track/1R8uHuQGQAuslKdmypbZNQ"
@@ -45830,7 +45960,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 206250,
       "name": "SO BLUE",
       "url": "https://open.spotify.com/track/6s0RRWk4SVmCXXHZ6nWzGz"
@@ -48214,7 +48344,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 142822,
       "name": "Sucker",
       "url": "https://open.spotify.com/track/4UTuxDSXCteNXp5UJsFKcs"
@@ -49052,7 +49182,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 194112,
       "name": "Survival",
       "url": "https://open.spotify.com/track/2PEr5UBQqLCtEXH64zInV0"
@@ -49691,6 +49821,24 @@
     },
     {
       "album": {
+        "name": "Take Me To The Moon!",
+        "url": "https://open.spotify.com/album/30rS714dRY865SwX6uA53Y"
+      },
+      "artists": [
+        {
+          "name": "MIZUKI",
+          "url": "https://open.spotify.com/artist/5W4qFWZPn8boKQH0z5CpsD"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147000,
+      "name": "Take Me To The Moon!",
+      "url": "https://open.spotify.com/track/0BEkIIXIwus59AuUUyTFXc"
+    },
+    {
+      "album": {
         "name": "take me under",
         "url": "https://open.spotify.com/album/4hcozZVNufMM4ajk4JrFWr"
       },
@@ -49970,7 +50118,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 171104,
       "name": "Tarantino",
       "url": "https://open.spotify.com/track/3bgnrHHwyYRtz3ykzAVImy"
@@ -54196,6 +54344,42 @@
       "duration_ms": 156685,
       "name": "toxic till the end",
       "url": "https://open.spotify.com/track/1z5ebC9238uGoBgzYyvGpQ"
+    },
+    {
+      "album": {
+        "name": "makes me wonder",
+        "url": "https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib"
+      },
+      "artists": [
+        {
+          "name": "dee holt",
+          "url": "https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 4",
+      "url": "https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN"
+    },
+    {
+      "album": {
+        "name": "DIRTY BLONDE: CHEMICAL CUT",
+        "url": "https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90"
+      },
+      "artists": [
+        {
+          "name": "Bebe Rexha",
+          "url": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "Track 6",
+      "url": "https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I"
     },
     {
       "album": {
@@ -58469,6 +58653,24 @@
     },
     {
       "album": {
+        "name": "wish list (oh boy)",
+        "url": "https://open.spotify.com/album/2LUHsPx0dwatpQDw8xT5TN"
+      },
+      "artists": [
+        {
+          "name": "merci, mercy",
+          "url": "https://open.spotify.com/artist/524oC8NzSWvqPbwiRkYSLH"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199213,
+      "name": "wish list (oh boy)",
+      "url": "https://open.spotify.com/track/7mUguJyhdY7LxVJx8Kx3V9"
+    },
+    {
+      "album": {
         "name": "Wish We Could",
         "url": "https://open.spotify.com/album/76vXnOVjvSC7eGNSKp8Zpb"
       },
@@ -58846,6 +59048,24 @@
       "duration_ms": 179304,
       "name": "Work On Me",
       "url": "https://open.spotify.com/track/4sBu2cWKISwM1w89yWB1Iw"
+    },
+    {
+      "album": {
+        "name": "world apart",
+        "url": "https://open.spotify.com/album/1XDzsSEMlSfLdAOjGOVqxY"
+      },
+      "artists": [
+        {
+          "name": "Hudson Stone",
+          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183511,
+      "name": "world apart",
+      "url": "https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV"
     },
     {
       "album": {

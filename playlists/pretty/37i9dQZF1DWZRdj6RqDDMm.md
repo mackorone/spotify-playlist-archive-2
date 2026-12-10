@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 
 > Just wanna Praise the Lord and chill\. Here is a perfect one! Cover: Sal Ly
 
-[Spotify](https://open.spotify.com/user/spotify) - 62,869 likes - 102 songs - 7 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 62,899 likes - 102 songs - 7 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZRdj6RqDDMm.md) - [plain]
 | 101 | [Your Will](https://open.spotify.com/track/34pLFLezYPMW7axIVsfjfu) | [Gideon MOG](https://open.spotify.com/artist/0tHJJtTUpS1MyDCVAeMiO6), [Tony Richie](https://open.spotify.com/artist/3rWOkbS2stonIeXCFKZ9wm) | [Your Will](https://open.spotify.com/album/48g53LbM893Ch2U9YPszyj) | 3:06 |
 | 102 | [Yesu Zo](https://open.spotify.com/track/2H1NNsPwGDt9yHJ3Unt3KR) | [Jennifer Ahonen](https://open.spotify.com/artist/2qDngxRoJC05fBkcOhDyq9), [Amasah](https://open.spotify.com/artist/5DU8wR9tw3qrWX1GJuCju1) | [Yesu Zo](https://open.spotify.com/album/1kuzURR3iwERa90A2D5Vgn) | 4:04 |
 
-Snapshot ID: `AAAAAL27rSmMCi1b74e7oo4dHVHDQbGy`
+Snapshot ID: `AAAAAIAO7+9uaetvjLlg3iragBrj7NSJ`

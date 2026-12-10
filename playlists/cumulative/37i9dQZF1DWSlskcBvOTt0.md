@@ -4,7 +4,7 @@
 
 > Hypnotic melodic and afro <a href="spotify:genre:house">house</a> to light up the night.
 
-1,224 songs - 4 day 2 hr 12 min
+1,225 songs - 4 day 2 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -855,6 +855,7 @@
 | [Power](https://open.spotify.com/track/2fHtXQkRN2Mwp6nFTSxH9q) | [AMÉMÉ](https://open.spotify.com/artist/1txb9Qg5lJ3KATxPcIYyvO), [Mario Reyes](https://open.spotify.com/artist/0Hf3UN7p1AVi3bQBish6YX) | [Power](https://open.spotify.com/album/2c8F3AAuXBYz3npCbBmFRO) | 7:49 | 2022-09-30 | 2023-11-05 |
 | [Praah Com Poesia](https://open.spotify.com/track/5wA6aFuMZw783ghYlxVybw) | [Spaniol](https://open.spotify.com/artist/379N7T3a4nmax4XPxffDn1) | [Confluencias II: Montaña](https://open.spotify.com/album/59OxHbwWRRJ20ZGENMwRSq) | 6:16 | 2021-04-21 | 2022-06-07 |
 | [Premier Gaou \- Nitefreak Remix](https://open.spotify.com/track/57e5ib2PnvuiaTvaI4jGDp) | [Francis Mercier](https://open.spotify.com/artist/44qAhQu52dYKcHOFQd3esf), [Magic System](https://open.spotify.com/artist/6MvRVq0CtpQQlwnIiszV8F), [Nitefreak](https://open.spotify.com/artist/6lbUCWVW3hgQgrJwB8wadJ) | [Premier Gaou \(Nitefreak Remix\)](https://open.spotify.com/album/1kfRbSlDcUF3hz3P9Zhg4c) | 3:42 | 2023-02-22 | 2024-11-09 |
+| [Prins Henrik](https://open.spotify.com/track/7zbnYpdUt9dNyHwVrrwGls) | [Tripolism](https://open.spotify.com/artist/18JlbX3l0yzlwdnQVJrLsp), [Orsay](https://open.spotify.com/artist/0jbyfa9yocQWIf7nXO8LH4) | [Prins Henrik](https://open.spotify.com/album/3mt7JRIMCRDzjfNG0tnf9S) | 3:58 | 2026-12-04 |  |
 | [Prisoner](https://open.spotify.com/track/34Wg9FZYv2ExwHuS1SguqN) | [Notre Dame](https://open.spotify.com/artist/6Q1Ps2F5LkdxLAM6S7KPpt) | [Prisoner](https://open.spotify.com/album/1E6qZMld3GIRp7Ii5UReWv) | 6:20 | 2024-04-19 | 2024-06-09 |
 | [Promised Land \- Solomun Remix](https://open.spotify.com/track/04BIRcOMlj5DBtjXOBqW7s) | [Joe Smooth](https://open.spotify.com/artist/4BIamAD25vwYldaOWTEsXd), [Solomun](https://open.spotify.com/artist/5wJK4kQAkVGjqM9x46KQOC) | [Promised Land \(Solomun Remix\)](https://open.spotify.com/album/5M06GH1qZPiVoOdfO3D19v) | 3:11 | 2024-08-23 | 2025-02-15 |
 | [PROVENZA \- Sistek Remix](https://open.spotify.com/track/2SYfJeselsgIJ1yK0NgCto) | [Sistek](https://open.spotify.com/artist/7AfIBbjDpPR6FlLWLsAcHu), [KAROL G](https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla) | [PROVENZA \(Sistek Remix\)](https://open.spotify.com/album/2pbds46rDlZp6BjwcOi7vl) | 3:48 | 2024-05-03 | 2026-02-21 |
@@ -1175,7 +1176,7 @@
 | [Watching Over Me](https://open.spotify.com/track/63Fu6cZVHFsxxeXEBvMBs6) | [Eelke Kleijn](https://open.spotify.com/artist/1FY8kqUQKHwjibwLbp5cey), [Emily Roberts](https://open.spotify.com/artist/3RBqLTttwN1orqQozYfmJo) | [Watching Over Me](https://open.spotify.com/album/6VxEbABUynP9EO928oMktg) | 4:37 | 2025-03-07 | 2025-05-24 |
 | [Waves of the Soul](https://open.spotify.com/track/3pIFT7NY5IjtUoLlD1kWOt) | [Massane](https://open.spotify.com/artist/0cjvrTtv350Ls87eGY80iz) | [Waves of the Soul](https://open.spotify.com/album/3j0ZhOcH3kccfgsVKUa7mL) | 3:32 | 2022-06-03 | 2022-10-13 |
 | [Waves of the Soul](https://open.spotify.com/track/4bkdXYkvmAAji6VWevl6Ve) | [Massane](https://open.spotify.com/artist/0cjvrTtv350Ls87eGY80iz) | [Waves of the Soul](https://open.spotify.com/album/16eDzM06HNV3eGenqZknA5) | 3:32 | 2022-07-01 | 2023-06-24 |
-| [Waya](https://open.spotify.com/track/4Dd72AtS6qXYPNSLE8cpMq) | [Kasango](https://open.spotify.com/artist/3jteNJj8zf2v4qYMGDXa8r), [Benji](https://open.spotify.com/artist/4VmGrnGFwIKUkAGfKfeVOo), [Kryptic \(UK\)](https://open.spotify.com/artist/59UMeQA7p4vUyRBrlOWeSJ), [Shayan](https://open.spotify.com/artist/5pOyB5GTPmBekPeDXbAuac) | [Waya](https://open.spotify.com/album/1KDIQD5as4eTpPS8YfgKfB) | 3:42 | 2026-03-13 |  |
+| [Waya](https://open.spotify.com/track/4Dd72AtS6qXYPNSLE8cpMq) | [Kasango](https://open.spotify.com/artist/3jteNJj8zf2v4qYMGDXa8r), [Benji](https://open.spotify.com/artist/4VmGrnGFwIKUkAGfKfeVOo), [Kryptic \(UK\)](https://open.spotify.com/artist/59UMeQA7p4vUyRBrlOWeSJ), [Shayan](https://open.spotify.com/artist/5pOyB5GTPmBekPeDXbAuac) | [Waya](https://open.spotify.com/album/1KDIQD5as4eTpPS8YfgKfB) | 3:42 | 2026-03-13 | 2026-12-10 |
 | [We Could Be Lost](https://open.spotify.com/track/5u6GURxX3K8eDWpUw2envj) | [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM) | [We Could Be Lost](https://open.spotify.com/album/6BhIPqjTvWExNpJGwqTSsL) | 3:51 | 2026-10-09 |  |
 | [We Will Forgive Ourselves](https://open.spotify.com/track/7MbPQvkLAQEsmln2BRn2u0) | [JOPLYN](https://open.spotify.com/artist/32Jt1AK733JbFR82hEZ0Ih) | [We Will Forgive Ourselves](https://open.spotify.com/album/11IyXqq9Br1aLPdmTQJ4TD) | 6:31 | 2022-04-29 | 2022-07-29 |
 | [Wespennest \- Edit](https://open.spotify.com/track/4O2pqaEaHXhSXFmcy7bNLV) | [DJ Koze](https://open.spotify.com/artist/1kR99O4MgSTasyeJh8UFCg), [Sophia Kennedy](https://open.spotify.com/artist/1bQat2UgYwJAsNOrZxcfa5) | [Wespennest](https://open.spotify.com/album/0XkiX0O9zILe3t5Zm815lz) | 3:30 | 2023-07-14 | 2023-12-15 |

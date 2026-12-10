@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Rock para cantar en todos lados! Sabino en portada.",
-  "num_followers": 40471,
+  "num_followers": 40487,
   "original_name": "Pop Rock Latino",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANiC8bxvjTESACJzqy9fuinUK+4b",
+  "snapshot_id": "AAAAAGAwqikcKZMqDpCmgImlKJu4s2Ul",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:17",
@@ -363,22 +363,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "50 Horas",
-        "url": "https://open.spotify.com/album/1VAw66UdPTMhoKLRTk7OrA"
+        "name": "\u00bfQui\u00e9n Gan\u00f3?",
+        "url": "https://open.spotify.com/album/3c88JcbntIqCVkgxtguh8R"
       },
       "artists": [
         {
-          "name": "Coti",
-          "url": "https://open.spotify.com/artist/1OUDQLymoysITxprkd0Qvj"
-        },
-        {
-          "name": "Silvestre y La Naranja",
-          "url": "https://open.spotify.com/artist/1hE5imhaIrCEKoHLHW9aCO"
+          "name": "Los Vaguens",
+          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
         }
       ],
-      "duration_ms": 164758,
-      "name": "50 Horas",
-      "url": "https://open.spotify.com/track/6F4aIikY2WK9tHZtJCubp9"
+      "duration_ms": 195616,
+      "name": "\u00bfQui\u00e9n Gan\u00f3?",
+      "url": "https://open.spotify.com/track/0oVjMzqIPzgPkGnis5Aikt"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -399,18 +395,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "\u00bfQui\u00e9n Gan\u00f3?",
-        "url": "https://open.spotify.com/album/3c88JcbntIqCVkgxtguh8R"
+        "name": "50 Horas",
+        "url": "https://open.spotify.com/album/1VAw66UdPTMhoKLRTk7OrA"
       },
       "artists": [
         {
-          "name": "Los Vaguens",
-          "url": "https://open.spotify.com/artist/0cE1FRPmspxRadK6z3zQb2"
+          "name": "Coti",
+          "url": "https://open.spotify.com/artist/1OUDQLymoysITxprkd0Qvj"
+        },
+        {
+          "name": "Silvestre y La Naranja",
+          "url": "https://open.spotify.com/artist/1hE5imhaIrCEKoHLHW9aCO"
         }
       ],
-      "duration_ms": 195616,
-      "name": "\u00bfQui\u00e9n Gan\u00f3?",
-      "url": "https://open.spotify.com/track/0oVjMzqIPzgPkGnis5Aikt"
+      "duration_ms": 164758,
+      "name": "50 Horas",
+      "url": "https://open.spotify.com/track/6F4aIikY2WK9tHZtJCubp9"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -499,18 +499,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Reina de Mis Ruinas",
-        "url": "https://open.spotify.com/album/1spdlZlTmD0Ygr5HhlYqSv"
+        "name": "CUERPOS, Vol. 1",
+        "url": "https://open.spotify.com/album/08oCrWpJJhLBSRqd6WczEV"
       },
       "artists": [
         {
-          "name": "SERBIA",
-          "url": "https://open.spotify.com/artist/3ygIl3frs6gQCo1f0AGnRj"
+          "name": "Babasonicos",
+          "url": "https://open.spotify.com/artist/2F9pvj94b52wGKs0OqiNi2"
         }
       ],
-      "duration_ms": 253333,
-      "name": "Reina de Mis Ruinas",
-      "url": "https://open.spotify.com/track/42Lq9zTpYsKeLzS4JoYYF2"
+      "duration_ms": 226181,
+      "name": "TIEMPO OFF",
+      "url": "https://open.spotify.com/track/6VZrGs2utNJM028PV2gPJB"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -535,18 +535,18 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "CUERPOS, Vol. 1",
-        "url": "https://open.spotify.com/album/08oCrWpJJhLBSRqd6WczEV"
+        "name": "Reina de Mis Ruinas",
+        "url": "https://open.spotify.com/album/1spdlZlTmD0Ygr5HhlYqSv"
       },
       "artists": [
         {
-          "name": "Babasonicos",
-          "url": "https://open.spotify.com/artist/2F9pvj94b52wGKs0OqiNi2"
+          "name": "SERBIA",
+          "url": "https://open.spotify.com/artist/3ygIl3frs6gQCo1f0AGnRj"
         }
       ],
-      "duration_ms": 226181,
-      "name": "TIEMPO OFF",
-      "url": "https://open.spotify.com/track/6VZrGs2utNJM028PV2gPJB"
+      "duration_ms": 253333,
+      "name": "Reina de Mis Ruinas",
+      "url": "https://open.spotify.com/track/42Lq9zTpYsKeLzS4JoYYF2"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Mismo Equipo",
-        "url": "https://open.spotify.com/album/3DRj60LZXcFq8xhIuDI05O"
-      },
-      "artists": [
-        {
-          "name": "Los Claxons",
-          "url": "https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf"
-        }
-      ],
-      "duration_ms": 280733,
-      "name": "Mismo Equipo",
-      "url": "https://open.spotify.com/track/6mhPIHBGJC5Np4iVpN4qfD"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Zero",
         "url": "https://open.spotify.com/album/36qFySoOy3b1rfHDqg5olY"
       },
@@ -735,6 +719,22 @@
       "duration_ms": 272386,
       "name": "Zero (Feat. Zaira Jabnell)",
       "url": "https://open.spotify.com/track/669OFp5ut5nydyepuuS0Eg"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "Mismo Equipo",
+        "url": "https://open.spotify.com/album/3DRj60LZXcFq8xhIuDI05O"
+      },
+      "artists": [
+        {
+          "name": "Los Claxons",
+          "url": "https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf"
+        }
+      ],
+      "duration_ms": 280733,
+      "name": "Mismo Equipo",
+      "url": "https://open.spotify.com/track/6mhPIHBGJC5Np4iVpN4qfD"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -771,6 +771,26 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "Igual de gris",
+        "url": "https://open.spotify.com/album/01ue76B6p752PENdJ6eurO"
+      },
+      "artists": [
+        {
+          "name": "Sebastian Llosa",
+          "url": "https://open.spotify.com/artist/10vr6MNGdriyVivl7Ls8Xx"
+        },
+        {
+          "name": "LAGOS",
+          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
+        }
+      ],
+      "duration_ms": 196395,
+      "name": "Igual de gris",
+      "url": "https://open.spotify.com/track/4cScSwuQMKmvAsJmwQt4E0"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "qu\u00e9 ves en m\u00ed? / interesante",
         "url": "https://open.spotify.com/album/4tcCh5G7uvLuG7MCC7M9pw"
       },
@@ -803,26 +823,6 @@
       "duration_ms": 251733,
       "name": "Llorando en Pel\u00edculas",
       "url": "https://open.spotify.com/track/5sj2tefgjNVgkvtiyvyWzW"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "Igual de gris",
-        "url": "https://open.spotify.com/album/01ue76B6p752PENdJ6eurO"
-      },
-      "artists": [
-        {
-          "name": "Sebastian Llosa",
-          "url": "https://open.spotify.com/artist/10vr6MNGdriyVivl7Ls8Xx"
-        },
-        {
-          "name": "LAGOS",
-          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
-        }
-      ],
-      "duration_ms": 196395,
-      "name": "Igual de gris",
-      "url": "https://open.spotify.com/track/4cScSwuQMKmvAsJmwQt4E0"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -931,22 +931,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "D\u00edscolo",
-        "url": "https://open.spotify.com/album/22MYjYwCITSV9lJQfkPiJw"
-      },
-      "artists": [
-        {
-          "name": "El Kuelgue",
-          "url": "https://open.spotify.com/artist/6jRUKVZllu1wtgXHbqvUmT"
-        }
-      ],
-      "duration_ms": 183506,
-      "name": "Haditas",
-      "url": "https://open.spotify.com/track/6Rqc7r9cZ7IG8c8xvPyQvK"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Miel",
         "url": "https://open.spotify.com/album/62w772P9uxu5l8OmVWpj6Q"
       },
@@ -967,6 +951,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "D\u00edscolo",
+        "url": "https://open.spotify.com/album/22MYjYwCITSV9lJQfkPiJw"
+      },
+      "artists": [
+        {
+          "name": "El Kuelgue",
+          "url": "https://open.spotify.com/artist/6jRUKVZllu1wtgXHbqvUmT"
+        }
+      ],
+      "duration_ms": 183506,
+      "name": "Haditas",
+      "url": "https://open.spotify.com/track/6Rqc7r9cZ7IG8c8xvPyQvK"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "El Reloj Me Miente",
         "url": "https://open.spotify.com/album/5OLRpRcnGYLR1u0HFy0DTk"
       },
@@ -983,22 +983,6 @@
       "duration_ms": 223274,
       "name": "El Reloj Me Miente",
       "url": "https://open.spotify.com/track/0OiQup7RDj8XgOe4yHIDpP"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "\u00bfY Todo Para Qu\u00e9?",
-        "url": "https://open.spotify.com/album/6qPRhJkzOQQhbro2qb43ML"
-      },
-      "artists": [
-        {
-          "name": "Motel",
-          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
-        }
-      ],
-      "duration_ms": 198333,
-      "name": "\u00bfY Todo Para Qu\u00e9?",
-      "url": "https://open.spotify.com/track/2Md4AfbYI9viZmB6pXvFiT"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1031,6 +1015,22 @@
       "duration_ms": 213000,
       "name": "Se Me Va",
       "url": "https://open.spotify.com/track/3k8cy0mnztuAVC267hrLLm"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "\u00bfY Todo Para Qu\u00e9?",
+        "url": "https://open.spotify.com/album/6qPRhJkzOQQhbro2qb43ML"
+      },
+      "artists": [
+        {
+          "name": "Motel",
+          "url": "https://open.spotify.com/artist/19IsMFpELM7g2UDuwDlZvU"
+        }
+      ],
+      "duration_ms": 198333,
+      "name": "\u00bfY Todo Para Qu\u00e9?",
+      "url": "https://open.spotify.com/track/2Md4AfbYI9viZmB6pXvFiT"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1115,6 +1115,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "Alta Fidelidad",
+        "url": "https://open.spotify.com/album/7bhy6RPPMvCNgn2XAYRWbJ"
+      },
+      "artists": [
+        {
+          "name": "LAGOS",
+          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
+        }
+      ],
+      "duration_ms": 230097,
+      "name": "Quisiera Ser Como T\u00fa",
+      "url": "https://open.spotify.com/track/5Ik9AlzPoV7NPUnOczG58f"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "Har\u00e9 lo que me pidas",
         "url": "https://open.spotify.com/album/024FLAMfTOoPYGweO8Cjmt"
       },
@@ -1131,22 +1147,6 @@
       "duration_ms": 230000,
       "name": "Har\u00e9 lo que me pidas",
       "url": "https://open.spotify.com/track/5XyfjGMnDT3qVrecOG0A1X"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "Alta Fidelidad",
-        "url": "https://open.spotify.com/album/7bhy6RPPMvCNgn2XAYRWbJ"
-      },
-      "artists": [
-        {
-          "name": "LAGOS",
-          "url": "https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia"
-        }
-      ],
-      "duration_ms": 230097,
-      "name": "Quisiera Ser Como T\u00fa",
-      "url": "https://open.spotify.com/track/5Ik9AlzPoV7NPUnOczG58f"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1199,6 +1199,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "La vida de Nadie",
+        "url": "https://open.spotify.com/album/3zzUdNCdGCDobDktA3v6yi"
+      },
+      "artists": [
+        {
+          "name": "Besmaya",
+          "url": "https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97"
+        }
+      ],
+      "duration_ms": 167943,
+      "name": "Nadie",
+      "url": "https://open.spotify.com/track/2Dsf9be24UFTl9dcdKeBb5"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "7 Secretos",
         "url": "https://open.spotify.com/album/1DHS9kMaklrQAiiOxUAzmO"
       },
@@ -1231,22 +1247,6 @@
       "duration_ms": 178160,
       "name": "Hagamos Que",
       "url": "https://open.spotify.com/track/6dERO18avM16kki5aCjTkb"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "La vida de Nadie",
-        "url": "https://open.spotify.com/album/3zzUdNCdGCDobDktA3v6yi"
-      },
-      "artists": [
-        {
-          "name": "Besmaya",
-          "url": "https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97"
-        }
-      ],
-      "duration_ms": 167943,
-      "name": "Nadie",
-      "url": "https://open.spotify.com/track/2Dsf9be24UFTl9dcdKeBb5"
     },
     {
       "added_at": "2026-12-04 06:00:17",

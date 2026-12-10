@@ -2615,6 +2615,28 @@
     },
     {
       "album": {
+        "name": "Crudo",
+        "url": "https://open.spotify.com/album/124j1NzPilV7TckByrgoS2"
+      },
+      "artists": [
+        {
+          "name": "dublon",
+          "url": "https://open.spotify.com/artist/5Nzul0jB2OCPX7vmCFoJXD"
+        },
+        {
+          "name": "Nathan Haines",
+          "url": "https://open.spotify.com/artist/0nswuaAPTwnY9EBFPExHYy"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 107000,
+      "name": "Crudo",
+      "url": "https://open.spotify.com/track/5tuZcMaoAL0AEbz9ncjwzl"
+    },
+    {
+      "album": {
         "name": "softscars",
         "url": "https://open.spotify.com/album/7t01lwQRDjtEvwiAm88ACH"
       },
@@ -8532,6 +8554,24 @@
       "duration_ms": 243423,
       "name": "Otherside - Jasper Tygner Remix",
       "url": "https://open.spotify.com/track/5nVMKc9crIiOReGVTVgs9e"
+    },
+    {
+      "album": {
+        "name": "Out of Time",
+        "url": "https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp"
+      },
+      "artists": [
+        {
+          "name": "Roosevelt",
+          "url": "https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253204,
+      "name": "Out of Time",
+      "url": "https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd"
     },
     {
       "album": {

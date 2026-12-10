@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcLP9S6ATGK.md) - [plain]
 
 > Menemani akhir pekanmu dengan lagu\-lagu terbaru\. Cover: Ardhito Pramono, Bemby Gusti
 
-[Spotify](https://open.spotify.com/user/spotify) - 167,393 likes - 100 songs - 6 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 167,352 likes - 100 songs - 6 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTcLP9S6ATGK.md) - [plain]
 | 99 | [Simalakama](https://open.spotify.com/track/4f3gvreckyOhQWzBnTwulB) | [Badai](https://open.spotify.com/artist/57tOtIMTb7Ng8GDugStcRf) | [The Story Will Never End](https://open.spotify.com/album/35yAvP6UDxzamgIZvDmy4H) | 3:54 |
 | 100 | [Versi Terbaik](https://open.spotify.com/track/7eoIAp85ttwVf7ZZLxBpD7) | [Alisha Dira](https://open.spotify.com/artist/7HGA1yaatBdtc7N7S7gPFi) | [Versi Terbaik](https://open.spotify.com/album/4Ubw0cWnPyCpFGhGHT0aK8) | 2:42 |
 
-Snapshot ID: `AAAAAAX3lsi48rLbsNgGxcpmjwIsSIaQ`
+Snapshot ID: `AAAAACzXkMH05E9g/EmfyLDMqg0ICXeH`

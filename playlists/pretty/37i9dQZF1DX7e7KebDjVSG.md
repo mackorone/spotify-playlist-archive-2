@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7e7KebDjVSG.md) - [plain]
 
 > There is no light where we're going\. Listen to the music from and inspired by Verity\. In theaters now.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,729 likes - 48 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,735 likes - 48 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -57,4 +57,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7e7KebDjVSG.md) - [plain]
 | 47 | [Revelations](https://open.spotify.com/track/0v4WX7I94WkCN2qAPUuKZB) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 8:16 |
 | 48 | [Ending Credits \- Verity](https://open.spotify.com/track/7gzy3e63rp8oYxDv9q57wZ) | [Volker Bertelmann](https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA) | [Verity \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/3h7o3OEjUgp7yBZ0xZEIu2) | 4:51 |
 
-Snapshot ID: `AAAAAMUIyJq8AAP2FF0l3gUZHpvXPAzq`
+Snapshot ID: `AAAAAGNqf6y7eB5rtQPp8gBrUOkOtfJ4`

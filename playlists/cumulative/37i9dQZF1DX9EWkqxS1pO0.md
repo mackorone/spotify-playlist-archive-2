@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: Öykü
 
-522 songs - 1 day 2 hr 54 min
+523 songs - 1 day 2 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | [Akşama Kaldım](https://open.spotify.com/track/2wk3wspfJCBIQ7ggh2jTEH) | [Çetin Dilsiz](https://open.spotify.com/artist/3xVNtr8NgvJI6VmJ2DoYUs) | [Akşama Kaldım](https://open.spotify.com/album/4kpGoHsiKri3IehBFidw3n) | 3:31 | 2025-09-25 | 2025-10-22 |
 | [Alaaddin](https://open.spotify.com/track/7CMBLeVj36I0yHVsGCDzAB) | [Tuana Tetik](https://open.spotify.com/artist/4hVkWQ0iAHxtfV6TSARSxR) | [Alaaddin](https://open.spotify.com/album/18bzdTfekL5mXeYrTeHB8n) | 2:46 | 2024-10-24 | 2024-11-13 |
 | [Alabora](https://open.spotify.com/track/5dGPB6fmNgdLsFiOl0Ho0s) | [Kaan Malkoç](https://open.spotify.com/artist/7aDwkYjLH6yvueCOmZNYtZ) | [Alabora](https://open.spotify.com/album/6u6aFjaF9pRnzYDm5SUdVy) | 2:09 | 2025-07-07 | 2025-09-19 |
-| [Altı Çürük](https://open.spotify.com/track/6PERhMUasBoesr7xgFpH3b) | [DÜNYADA BİR YER](https://open.spotify.com/artist/4W6ickpNp3C00jyvOTSy6R) | [Altı Çürük](https://open.spotify.com/album/7C9o6nWmyJDpAHqtM5YRP4) | 4:15 | 2026-11-10 |  |
+| [Altı Çürük](https://open.spotify.com/track/6PERhMUasBoesr7xgFpH3b) | [DÜNYADA BİR YER](https://open.spotify.com/artist/4W6ickpNp3C00jyvOTSy6R) | [Altı Çürük](https://open.spotify.com/album/7C9o6nWmyJDpAHqtM5YRP4) | 4:15 | 2026-11-10 | 2026-12-10 |
 | [Alışamadım Yokluğuna](https://open.spotify.com/track/6L0xiIMpwxbUZRMTrYZ0ji) | [Mertkan Özkan](https://open.spotify.com/artist/6PY0jfDNXGvg6uqSSJ0sZh) | [Alışamadım Yokluğuna](https://open.spotify.com/album/0ttwaSqJ4v4qVDUsHkyeQX) | 3:19 | 2025-09-25 | 2025-11-17 |
 | [Alıştım](https://open.spotify.com/track/3EQTVieK6RrSLrXVwna8Nq) | [Flu](https://open.spotify.com/artist/1pTcYSU6MNJRLU4EcEDCVw) | [Alıştım](https://open.spotify.com/album/0qcTaZnOWFvkTaVVfQrNhr) | 4:28 | 2026-05-29 | 2026-09-16 |
 | [Aman Aman](https://open.spotify.com/track/3dI2caeCgFZkI0z86jxgGh) | [Umur Doma](https://open.spotify.com/artist/2kv6srmlOrk6584oHo4XGj) | [Aman Aman](https://open.spotify.com/album/2DIFHpkBiMguUMUiqNyLQH) | 3:18 | 2024-10-24 | 2025-03-06 |
@@ -289,6 +289,7 @@
 | [Koynumda](https://open.spotify.com/track/0aHhfqMmkbLZZyd2JID6Ts) | [Polen](https://open.spotify.com/artist/3l78tHbr4raiOhKaZffRyl) | [Koynumda](https://open.spotify.com/album/3scIO1UkwUSwqeJoj5YfSy) | 3:00 | 2026-04-03 | 2026-05-21 |
 | [Koştum Sana](https://open.spotify.com/track/4mzA94C3c4CSpkvZLd8TUu) | [Fiza](https://open.spotify.com/artist/5cuYII7uDbqFawTP02f2yB) | [Koştum Sana](https://open.spotify.com/album/72oHd7HZwtfBNj6Dm43YBC) | 2:42 | 2024-06-20 | 2024-08-02 |
 | [Kulak Asmadım](https://open.spotify.com/track/6O7HCwehEX8mU3GIW2JUnN) | [Eda Atlas](https://open.spotify.com/artist/7evFI1HE86akQXdNhdWJVd) | [Kulak Asmadım](https://open.spotify.com/album/7kUyOzxZwDwXjZ1AAAbcPy) | 2:39 | 2024-10-17 | 2024-11-29 |
+| [KUMDAN KALE](https://open.spotify.com/track/0kFkqqL581J02EiWbTHGbP) | [Venus88](https://open.spotify.com/artist/563SpITdz9Y0murGMwtJrR) | [KUMDAN KALE](https://open.spotify.com/album/33Ysr2MGsamYJaaVbbjtdE) | 1:55 | 2026-12-08 |  |
 | [kurutmuşsun gülleri](https://open.spotify.com/track/7rtzpqq8Ppmf4A7XpXjET9) | [Betül Çiçekyurt](https://open.spotify.com/artist/4k4sIsTkO5Rsp8S0uE7KGq) | [kurutmuşsun gülleri](https://open.spotify.com/album/5tyImfZB7Ozinm3M8PBAjW) | 2:40 | 2026-04-03 | 2026-04-18 |
 | [Kurşun Geçirmez](https://open.spotify.com/track/5PYVDbanQhK4Ts0pQq7WD5) | [ÖzgürCan](https://open.spotify.com/artist/6m1bPVZMf5Hsi8cgmEs1yy) | [Kurşun Geçirmez](https://open.spotify.com/album/5GDdiPBsPEqo6ag2vuFOgl) | 2:05 | 2026-09-29 | 2026-10-14 |
 | [Kötü Bir Rüya](https://open.spotify.com/track/0hOuPWmay971tP26taJmHb) | [Sarkopenya](https://open.spotify.com/artist/5gWZMQPBKOuupwvDFkgbIX) | [Kötü Bir Rüya](https://open.spotify.com/album/7Gr9rgFWJpG6QUGGRG22x9) | 2:28 | 2026-12-01 |  |

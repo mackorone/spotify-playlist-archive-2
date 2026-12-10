@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX90J378QbJS3.md) - [plain]
 
 > Your personalized GTAIII radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,599 likes - 34 songs - 1 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,622 likes - 34 songs - 1 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX90J378QbJS3.md) - [plain]
 | 4 | [I'm Hot Tonight](https://open.spotify.com/track/0NyHYTAbkw7AEXs1Z47rsb) | [E.G\. Daily](https://open.spotify.com/artist/3QVL6A4hJlJVP44ZnvCguk) | [Scarface \(Expanded Motion Picture Soundtrack\)](https://open.spotify.com/album/6ccQdoDqZsqWlflxEIg0F3) | 3:13 |
 | 5 | [Change](https://open.spotify.com/track/2cynDwURUjGR7ZXhJ0Ipll) | [Conor & Jay](https://open.spotify.com/artist/2kuMq4j0KOBLQUK2AvWBLw) | [Grand Theft Auto III: Head Radio](https://open.spotify.com/album/6l5vvV8dtLI3kOiqLLfqEi) | 3:42 |
 | 6 | [Bump to the Music](https://open.spotify.com/track/0pVOwTf0BoqYRhNOqLKm4r) | [Fatamarse](https://open.spotify.com/artist/2YasOneq3FMIYnfVDFaqVJ) | [Grand Theft Auto III: Lips 106](https://open.spotify.com/album/2KPnMdAHEXxghE7kkapvy7) | 2:38 |
-| 7 | [Rising To The Top](https://open.spotify.com/track/3eFyL2sxUrjWxtJsAMe9VE) | [8\-Off Agallah Featuring Sean Price & Bazaar Royale](https://open.spotify.com/artist/1HpeNXcML3EVkAmZlfl2Nv) | [Game Tight](https://open.spotify.com/album/2fq6xLDQhwbswMqTL3ey9M) | 5:02 |
-| 8 | [Fade Away](https://open.spotify.com/track/1BUZ8xsTdOFFq8Qxichblb) | [Craig Gray](https://open.spotify.com/artist/4TZTI9WL3wdWxebylXWPUO) | [Grand Theft Auto III: Head Radio](https://open.spotify.com/album/6l5vvV8dtLI3kOiqLLfqEi) | 3:20 |
+| 7 | [Fade Away](https://open.spotify.com/track/1BUZ8xsTdOFFq8Qxichblb) | [Craig Gray](https://open.spotify.com/artist/4TZTI9WL3wdWxebylXWPUO) | [Grand Theft Auto III: Head Radio](https://open.spotify.com/album/6l5vvV8dtLI3kOiqLLfqEi) | 3:20 |
+| 8 | [Rising To The Top](https://open.spotify.com/track/3eFyL2sxUrjWxtJsAMe9VE) | [8\-Off Agallah Featuring Sean Price & Bazaar Royale](https://open.spotify.com/artist/1HpeNXcML3EVkAmZlfl2Nv) | [Game Tight](https://open.spotify.com/album/2fq6xLDQhwbswMqTL3ey9M) | 5:02 |
 | 9 | [Forever](https://open.spotify.com/track/7JZjHHg0Wtledq3vFEVkLB) | [Lucy](https://open.spotify.com/artist/0sV6QzECLIDKuGvscO13V5) | [Grand Theft Auto III: Lips 106](https://open.spotify.com/album/2KPnMdAHEXxghE7kkapvy7) | 3:22 |
 | 10 | [Feels Like I Just Can't Take No More](https://open.spotify.com/track/3cpsDJjWqjO71MuKUP0Rsq) | [April's In Paris](https://open.spotify.com/artist/74qqbcHWzK0fp9rnU49loe) | [Grand Theft Auto III: Lips 106](https://open.spotify.com/album/2KPnMdAHEXxghE7kkapvy7) | 3:21 |
 | 11 | [Stripe Summer](https://open.spotify.com/track/5hW667Mdvc1HKWFv3B9CeG) | [Dil Don't](https://open.spotify.com/artist/1tFKRJ5i8vYKz4n8eT98To) | [Grand Theft Auto III: Head Radio](https://open.spotify.com/album/6l5vvV8dtLI3kOiqLLfqEi) | 2:52 |
@@ -43,4 +43,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX90J378QbJS3.md) - [plain]
 | 33 | [The Mummy’s Shroud](https://open.spotify.com/track/2wXAyyGW9meZIAEaWMNNNF) | [Scientist](https://open.spotify.com/artist/1edl5fzpdS471TaQ8Bgs3w) | [Andy Smith Presents: Greensleeves Document](https://open.spotify.com/album/667iTvF0V8hMRNjnwgcsvl) | 1:26 |
 | 34 | [Dance of the Vampires](https://open.spotify.com/track/0AhOgKbgIsm2Re5Ehi1tfr) | [Scientist](https://open.spotify.com/artist/1edl5fzpdS471TaQ8Bgs3w) | [Rids the World of the Evil Curse of the Vampires \(Hd Remastered\)](https://open.spotify.com/album/0MntiF3TSAgMGC5KVWptjK) | 3:25 |
 
-Snapshot ID: `AAAAAH+PTYKL2+7HdwwmHZwJDCcLWWsg`
+Snapshot ID: `AAAAAEs6imUI97LNduZSuzMcWODgEhg7`

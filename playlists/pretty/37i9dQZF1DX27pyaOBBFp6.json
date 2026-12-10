@@ -1,12 +1,12 @@
 {
   "description": "Beste Nederlandstalige songs uit de 60's! Cover: Boudewijn de Groot",
-  "num_followers": 26926,
+  "num_followers": 26931,
   "original_name": "60's Nederlandstalig",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALcTHnZxq3ZfuvKqHpz6wNsSvYeM",
+  "snapshot_id": "AAAAAJX3CjCzrLFbYGOaIfPnBJ2rz+6O",
   "tracks": [
     {
       "added_at": "2024-07-19 06:41:15",
@@ -191,6 +191,22 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
+        "name": "Die Goeie Ouwe Tijd Top 100",
+        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
+      },
+      "artists": [
+        {
+          "name": "Egbert Douwe",
+          "url": "https://open.spotify.com/artist/6P88irnnuZ1Nk5UyGNXfp2"
+        }
+      ],
+      "duration_ms": 201240,
+      "name": "Kom Uit De Bedstee M'n Liefste",
+      "url": "https://open.spotify.com/track/4DRM9sJB3gThCiic3nH01l"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
         "name": "Ramses Shaffy - Laat Me",
         "url": "https://open.spotify.com/album/68G1Wx6lZkRrw4Tn8W8Y73"
       },
@@ -219,22 +235,6 @@
       "duration_ms": 159533,
       "name": "Kom van dat dak af",
       "url": "https://open.spotify.com/track/4I07xdkqgw91HqlP4t5h9B"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
-        "name": "Die Goeie Ouwe Tijd Top 100",
-        "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
-      },
-      "artists": [
-        {
-          "name": "Egbert Douwe",
-          "url": "https://open.spotify.com/artist/6P88irnnuZ1Nk5UyGNXfp2"
-        }
-      ],
-      "duration_ms": 201240,
-      "name": "Kom Uit De Bedstee M'n Liefste",
-      "url": "https://open.spotify.com/track/4DRM9sJB3gThCiic3nH01l"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -439,22 +439,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Hollands Glorie",
-        "url": "https://open.spotify.com/album/1uqfT0g5mzIUmovRoXrhG8"
-      },
-      "artists": [
-        {
-          "name": "Het Cocktail Trio",
-          "url": "https://open.spotify.com/artist/4utchSczIK6dlfPDkpVn9w"
-        }
-      ],
-      "duration_ms": 201760,
-      "name": "Wie heeft de sleutels van de jukebox gezien",
-      "url": "https://open.spotify.com/track/765nN5UPfEY3cf956Qvzpj"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Lowland Trio",
         "url": "https://open.spotify.com/album/5cuRfpQZqI2F6cahasPgwE"
       },
@@ -467,6 +451,22 @@
       "duration_ms": 203226,
       "name": "Ik Kan Geen Kikker Van De Kant Afduwen",
       "url": "https://open.spotify.com/track/3UzgV7RakYC3cwMa1zcCeJ"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Hollands Glorie",
+        "url": "https://open.spotify.com/album/1uqfT0g5mzIUmovRoXrhG8"
+      },
+      "artists": [
+        {
+          "name": "Het Cocktail Trio",
+          "url": "https://open.spotify.com/artist/4utchSczIK6dlfPDkpVn9w"
+        }
+      ],
+      "duration_ms": 201760,
+      "name": "Wie heeft de sleutels van de jukebox gezien",
+      "url": "https://open.spotify.com/track/765nN5UPfEY3cf956Qvzpj"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -747,22 +747,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Beste van De Heikrekels - Instrumentaal",
-        "url": "https://open.spotify.com/album/6FDILW7wS2fySJcupx92JG"
-      },
-      "artists": [
-        {
-          "name": "De Heikrekels",
-          "url": "https://open.spotify.com/artist/3GOkYicm1xxsurU3bGY5JR"
-        }
-      ],
-      "duration_ms": 184944,
-      "name": "Mooier Dan Rode Rozen",
-      "url": "https://open.spotify.com/track/4FV84ccMAe9cpTkMyiGGfx"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Die Goeie Ouwe Tijd Top 100",
         "url": "https://open.spotify.com/album/39BzI7vL8N9czgVxsstZO3"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 195440,
       "name": "Tearoom-Tango",
       "url": "https://open.spotify.com/track/3vJRgNNPQlhFzD4PWhIY45"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Het Beste van De Heikrekels - Instrumentaal",
+        "url": "https://open.spotify.com/album/6FDILW7wS2fySJcupx92JG"
+      },
+      "artists": [
+        {
+          "name": "De Heikrekels",
+          "url": "https://open.spotify.com/artist/3GOkYicm1xxsurU3bGY5JR"
+        }
+      ],
+      "duration_ms": 184944,
+      "name": "Mooier Dan Rode Rozen",
+      "url": "https://open.spotify.com/track/4FV84ccMAe9cpTkMyiGGfx"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -795,22 +795,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Hollands Glorie",
-        "url": "https://open.spotify.com/album/3XDzNzyKKI4VnFt1HmU81F"
-      },
-      "artists": [
-        {
-          "name": "Wilma",
-          "url": "https://open.spotify.com/artist/5qfQ89hvnImhLth6VTewEi"
-        }
-      ],
-      "duration_ms": 146093,
-      "name": "Tachtig Rode Rozen",
-      "url": "https://open.spotify.com/track/7loJOA8d0eXsIsKr2xXBWX"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Het Beste van Armand",
         "url": "https://open.spotify.com/album/3v789DbvAeqXKPoSwOC4q6"
       },
@@ -827,18 +811,18 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Beste van De Heikrekels - Instrumentaal",
-        "url": "https://open.spotify.com/album/6FDILW7wS2fySJcupx92JG"
+        "name": "Hollands Glorie",
+        "url": "https://open.spotify.com/album/3XDzNzyKKI4VnFt1HmU81F"
       },
       "artists": [
         {
-          "name": "De Heikrekels",
-          "url": "https://open.spotify.com/artist/3GOkYicm1xxsurU3bGY5JR"
+          "name": "Wilma",
+          "url": "https://open.spotify.com/artist/5qfQ89hvnImhLth6VTewEi"
         }
       ],
-      "duration_ms": 199097,
-      "name": "Ik Wil Alleen Maar Van Je Houden",
-      "url": "https://open.spotify.com/track/6gCHX6FcXgtP4P9qfcqh41"
+      "duration_ms": 146093,
+      "name": "Tachtig Rode Rozen",
+      "url": "https://open.spotify.com/track/7loJOA8d0eXsIsKr2xXBWX"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -855,6 +839,22 @@
       "duration_ms": 197853,
       "name": "Hou Je Echt Nog Van Mij Rockin Billy !",
       "url": "https://open.spotify.com/track/32MfolngBWl0RVIOfWDIIu"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Het Beste van De Heikrekels - Instrumentaal",
+        "url": "https://open.spotify.com/album/6FDILW7wS2fySJcupx92JG"
+      },
+      "artists": [
+        {
+          "name": "De Heikrekels",
+          "url": "https://open.spotify.com/artist/3GOkYicm1xxsurU3bGY5JR"
+        }
+      ],
+      "duration_ms": 199097,
+      "name": "Ik Wil Alleen Maar Van Je Houden",
+      "url": "https://open.spotify.com/track/6gCHX6FcXgtP4P9qfcqh41"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -923,18 +923,18 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Beste van Ronnie Tober",
-        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
+        "name": "Een Avond Met Wim Sonneveld",
+        "url": "https://open.spotify.com/album/3Loxvfv6tOPhOoQBmLBrDI"
       },
       "artists": [
         {
-          "name": "Ronnie Tober",
-          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
+          "name": "Wim Sonneveld",
+          "url": "https://open.spotify.com/artist/6PeXy9NJcXE6CUH12YsboM"
         }
       ],
-      "duration_ms": 117874,
-      "name": "Geweldig",
-      "url": "https://open.spotify.com/track/6Xjg93yoJu0h64r8SKRtld"
+      "duration_ms": 499933,
+      "name": "Frater Venantius - Live",
+      "url": "https://open.spotify.com/track/7nnjpu2Cbh9DUdSSp8hFJA"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -955,18 +955,18 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Een Avond Met Wim Sonneveld",
-        "url": "https://open.spotify.com/album/3Loxvfv6tOPhOoQBmLBrDI"
+        "name": "Het Beste van Ronnie Tober",
+        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
       },
       "artists": [
         {
-          "name": "Wim Sonneveld",
-          "url": "https://open.spotify.com/artist/6PeXy9NJcXE6CUH12YsboM"
+          "name": "Ronnie Tober",
+          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
         }
       ],
-      "duration_ms": 499933,
-      "name": "Frater Venantius - Live",
-      "url": "https://open.spotify.com/track/7nnjpu2Cbh9DUdSSp8hFJA"
+      "duration_ms": 117874,
+      "name": "Geweldig",
+      "url": "https://open.spotify.com/track/6Xjg93yoJu0h64r8SKRtld"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -987,6 +987,22 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
+        "name": "Rijst Met Kouseband (En Andere Poku's)",
+        "url": "https://open.spotify.com/album/56aQwxkpYt8PWWbOqLZuMz"
+      },
+      "artists": [
+        {
+          "name": "Max Woiski Jr.",
+          "url": "https://open.spotify.com/artist/5S2Y2OyMuLYbua54iv2QNF"
+        }
+      ],
+      "duration_ms": 124893,
+      "name": "Je Bent Nog Niet Gelukkig Met Een Mooie Vrouw",
+      "url": "https://open.spotify.com/track/5Ov14kIrKrGbIdmwZcyT5A"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
         "name": "Zingt",
         "url": "https://open.spotify.com/album/1KoK4OFIIoQffVwLee1T4R"
       },
@@ -999,22 +1015,6 @@
       "duration_ms": 493800,
       "name": "Wil u een stekkie? In een rijtuigie. Op een mooie Pinksterdag. M'n opa.",
       "url": "https://open.spotify.com/track/0iY2Ju7FiPTP505dYq3A6T"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
-        "name": "Het Beste van Ronnie Tober",
-        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
-      },
-      "artists": [
-        {
-          "name": "Ronnie Tober",
-          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
-        }
-      ],
-      "duration_ms": 156667,
-      "name": "Iedere Avond",
-      "url": "https://open.spotify.com/track/27K4ItIdSmWm9VKiteM5m2"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -1035,18 +1035,18 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Rijst Met Kouseband (En Andere Poku's)",
-        "url": "https://open.spotify.com/album/56aQwxkpYt8PWWbOqLZuMz"
+        "name": "Het Beste van Ronnie Tober",
+        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
       },
       "artists": [
         {
-          "name": "Max Woiski Jr.",
-          "url": "https://open.spotify.com/artist/5S2Y2OyMuLYbua54iv2QNF"
+          "name": "Ronnie Tober",
+          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
         }
       ],
-      "duration_ms": 124893,
-      "name": "Je Bent Nog Niet Gelukkig Met Een Mooie Vrouw",
-      "url": "https://open.spotify.com/track/5Ov14kIrKrGbIdmwZcyT5A"
+      "duration_ms": 156667,
+      "name": "Iedere Avond",
+      "url": "https://open.spotify.com/track/27K4ItIdSmWm9VKiteM5m2"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
-        "name": "Het Beste van Ronnie Tober",
-        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
-      },
-      "artists": [
-        {
-          "name": "Ronnie Tober",
-          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
-        }
-      ],
-      "duration_ms": 167164,
-      "name": "Verboden Vruchten",
-      "url": "https://open.spotify.com/track/4EAzFow27dcGBbLyuEMa1e"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
         "name": "Hollands Glorie",
         "url": "https://open.spotify.com/album/7Hwcw0ieQVVRrJ8pYFtZjd"
       },
@@ -1131,6 +1115,22 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
+        "name": "Het Beste van Ronnie Tober",
+        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
+      },
+      "artists": [
+        {
+          "name": "Ronnie Tober",
+          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
+        }
+      ],
+      "duration_ms": 167164,
+      "name": "Verboden Vruchten",
+      "url": "https://open.spotify.com/track/4EAzFow27dcGBbLyuEMa1e"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
         "name": "Vroeger - 20 Liedjes Uit Die Goeie Ouwe Tijd, Deel 1",
         "url": "https://open.spotify.com/album/6ENEIx4kuriPCwKq4ZwmyO"
       },
@@ -1143,38 +1143,6 @@
       "duration_ms": 189360,
       "name": "Vrijgezellenflat",
       "url": "https://open.spotify.com/track/2GHLGh39XwbBAjcdx13ojX"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
-        "name": "Kom Uit De Bedstee Mijn Liefste (Bonus Track)",
-        "url": "https://open.spotify.com/album/5R5atJoMJqLCowLQgyP7xo"
-      },
-      "artists": [
-        {
-          "name": "Egbert Douwe",
-          "url": "https://open.spotify.com/artist/6P88irnnuZ1Nk5UyGNXfp2"
-        }
-      ],
-      "duration_ms": 227166,
-      "name": "Vader Is De Dader - Bonus Track",
-      "url": "https://open.spotify.com/track/1Mqd5anFyBvNSxbNAgR4d6"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
-        "name": "Het Beste van Ronnie Tober",
-        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
-      },
-      "artists": [
-        {
-          "name": "Ronnie Tober",
-          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
-        }
-      ],
-      "duration_ms": 191341,
-      "name": "Arrivederci Ans",
-      "url": "https://open.spotify.com/track/7xu8NzGEawIl7MztxduoGv"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -1195,6 +1163,22 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
+        "name": "Kom Uit De Bedstee Mijn Liefste (Bonus Track)",
+        "url": "https://open.spotify.com/album/5R5atJoMJqLCowLQgyP7xo"
+      },
+      "artists": [
+        {
+          "name": "Egbert Douwe",
+          "url": "https://open.spotify.com/artist/6P88irnnuZ1Nk5UyGNXfp2"
+        }
+      ],
+      "duration_ms": 227166,
+      "name": "Vader Is De Dader - Bonus Track",
+      "url": "https://open.spotify.com/track/1Mqd5anFyBvNSxbNAgR4d6"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
         "name": "Favorieten Expres",
         "url": "https://open.spotify.com/album/7ghZOFhVXnKPQrcsZ0mJXl"
       },
@@ -1211,6 +1195,22 @@
     {
       "added_at": "2024-07-19 06:41:15",
       "album": {
+        "name": "Het Beste van Ronnie Tober",
+        "url": "https://open.spotify.com/album/6588JMhX6PqxYEo5k0Uqg3"
+      },
+      "artists": [
+        {
+          "name": "Ronnie Tober",
+          "url": "https://open.spotify.com/artist/7AHlsFyu6r8OVqezmQRbhm"
+        }
+      ],
+      "duration_ms": 191341,
+      "name": "Arrivederci Ans",
+      "url": "https://open.spotify.com/track/7xu8NzGEawIl7MztxduoGv"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
         "name": "Teddybeer",
         "url": "https://open.spotify.com/album/4c6viEUmnbWPVgetFhChEM"
       },
@@ -1223,6 +1223,22 @@
       "duration_ms": 142066,
       "name": "Teddybeer",
       "url": "https://open.spotify.com/track/7Abqdhr2qG6SdczwtyEXMY"
+    },
+    {
+      "added_at": "2024-07-19 06:41:15",
+      "album": {
+        "name": "Hollandse Sterren",
+        "url": "https://open.spotify.com/album/4zUjc5MAG9tJUNAIEhDLhs"
+      },
+      "artists": [
+        {
+          "name": "Ben Cramer",
+          "url": "https://open.spotify.com/artist/6ZGYLlgUagyNo2UXDTHU1U"
+        }
+      ],
+      "duration_ms": 159613,
+      "name": "Mona Lisa",
+      "url": "https://open.spotify.com/track/47YsvianwaXFBWYz0J8OQo"
     },
     {
       "added_at": "2024-07-19 06:41:15",
@@ -1255,22 +1271,6 @@
       "duration_ms": 121826,
       "name": "Jij Alleen",
       "url": "https://open.spotify.com/track/6Fa3DamR01xXEz7tB0rrf6"
-    },
-    {
-      "added_at": "2024-07-19 06:41:15",
-      "album": {
-        "name": "Hollandse Sterren",
-        "url": "https://open.spotify.com/album/4zUjc5MAG9tJUNAIEhDLhs"
-      },
-      "artists": [
-        {
-          "name": "Ben Cramer",
-          "url": "https://open.spotify.com/artist/6ZGYLlgUagyNo2UXDTHU1U"
-        }
-      ],
-      "duration_ms": 159613,
-      "name": "Mona Lisa",
-      "url": "https://open.spotify.com/track/47YsvianwaXFBWYz0J8OQo"
     },
     {
       "added_at": "2024-07-19 06:41:15",

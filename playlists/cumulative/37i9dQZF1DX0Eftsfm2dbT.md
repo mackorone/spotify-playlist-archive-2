@@ -4,7 +4,7 @@
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Charlu / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-3,244 songs - 6 day 17 hr 52 min
+3,245 songs - 6 day 17 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1539,6 +1539,7 @@
 | [Mariage \(Acoustic Session\)](https://open.spotify.com/track/2eWYWK6w0gRXAMCoMYvLqa) | [Shurkn Pap](https://open.spotify.com/artist/1LFHjuuofxqkQL8vrJtpFB) | [Mariage \(Acoustic Session\)](https://open.spotify.com/album/1j7Fnl12oJcfpMNkupUPh7) | 2:34 | 2026-11-24 |  |
 | [Marines Freestyle](https://open.spotify.com/track/21hqB6Pz2lZTavt7yDkJw1) | [Bonbero](https://open.spotify.com/artist/4XOzeKvdkxm12dE22GJrpM) | [HideAway](https://open.spotify.com/album/4uhEcFjC8TvjLPKTsW5SIQ) | 1:45 | 2026-07-14 | 2026-07-22 |
 | [Marmot](https://open.spotify.com/track/5BE8nmeeVfLv3TmRMTilIl) | [Yvng Patra](https://open.spotify.com/artist/2gkb6UKhXZeuEN5EBQkQv8) | [Marmot](https://open.spotify.com/album/4nFJGNzMaehMhLng7f1P4F) | 2:49 | 2023-12-12 | 2024-02-14 |
+| [Maryjane Christmas](https://open.spotify.com/track/0jQ8HeuSZV46Gc8v4RFFnH) | [Candee](https://open.spotify.com/artist/1L9s7TypQNTxmJ12OuG2yR) | [Maryjane Christmas](https://open.spotify.com/album/4HP4Jd5AJhmXMgFnQvCFgb) | 1:56 | 2026-12-08 |  |
 | [Masta Key](https://open.spotify.com/track/3skwBpkvnf2WxeLxEffK7e) | [ISSUGI](https://open.spotify.com/artist/37hLlbtNh8yXKbVHK13gsp), [16FLIP](https://open.spotify.com/artist/5FDuoCFktB6LXQ73XCPFvT), [DJ GQ](https://open.spotify.com/artist/5rlW5h3q9dTaNgRAk64RgZ) | [Masta Key](https://open.spotify.com/album/2iYdpH1Nua1Ovj72Wj6lbK) | 1:32 | 2024-05-21 | 2024-07-03 |
 | [Master Piece](https://open.spotify.com/track/76890CDqkrO0bteb2X0dIn) | [BUPPON](https://open.spotify.com/artist/4Q4bzvnwPmKRWqdL33NIQ6), [ILL\-BOSSTINO](https://open.spotify.com/artist/5jhQeriKleBz95HuKGNcbO) | [Master Piece](https://open.spotify.com/album/4AJJcvPWdfEfHtUxGCTVva) | 3:25 | 2023-10-17 | 2023-10-25 |
 | [Master's master](https://open.spotify.com/track/4RBobuRhHoHuTUVwRh6yj8) | [Hiyadam](https://open.spotify.com/artist/5akLOzzp3zMfvne1K2tv7e) | [Master's master](https://open.spotify.com/album/35T0Hc0p5CQJQBbs1mofIt) | 2:54 | 2026-06-23 | 2026-07-22 |

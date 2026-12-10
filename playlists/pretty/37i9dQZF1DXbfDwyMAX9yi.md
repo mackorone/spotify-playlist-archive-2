@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbfDwyMAX9yi.md) - [plain]
 
 > The final chapter of Ruby and James\. Listen to the music from all three seasons of Maxton Hall: The World Between Us, now streaming on Prime Video.
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,600 likes - 98 songs - 4 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 106,105 likes - 98 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [I Love You, I'm Sorry](https://open.spotify.com/track/51rfRCiUSvxXlCSCfIztBy) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [The Secret of Us](https://open.spotify.com/album/56bdWeO40o3WfAD2Lja4dl) | 2:37 |
 | 2 | [Hide My Thunder \(feat\. Danina Elise\) \- from "Maxton Hall"](https://open.spotify.com/track/6O4Frqv3q5hs8o493MW52G) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Danina Elise](https://open.spotify.com/artist/7qjB8KA21dBRZ78Sx8yply) | [Maxton Hall: The World Between Us \(Season 3 \- Episodes 1 & 2\) \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/7i2a1zgup1EKrozcSVR66e) | 2:53 |
 | 3 | [Heads Will Roll \- A\-Trak Remix](https://open.spotify.com/track/5bs8OXiOt4BPF2FAnRFP1u) | [Yeah Yeah Yeahs](https://open.spotify.com/artist/3TNt4aUIxgfy9aoaft5Jj2), [A\-Trak](https://open.spotify.com/artist/3TaUSUXn41GixL7zbvrIDt) | [Heads Will Roll \(A\-Trak Remix\)](https://open.spotify.com/album/4IZSrYZHALLavs8TTndGiV) | 6:23 |
-| 4 | [Let Go](https://open.spotify.com/track/6B4727cQxQekr0xRSofsEy) | [Alex Martura](https://open.spotify.com/artist/37tjt3cGt6FQPLu6IsorqP) | [Let Go](https://open.spotify.com/album/3txlx4xfHJmt0xQjZ8p6q1) | 4:26 |
+| 4 | [Let Go](https://open.spotify.com/track/0Bary1wm0KXq4SaU5Cv1Co) | [Alex Martura](https://open.spotify.com/artist/37tjt3cGt6FQPLu6IsorqP) | [Let Go](https://open.spotify.com/album/3yrlP5qTICVrncMfOUDhRg) | 2:36 |
 | 5 | [My Becoming \(feat\. Kenyatta Joyner\) \- from "Maxton Hall"](https://open.spotify.com/track/0RJvYbDpnVvvbt90ct9LEP) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Kenyatta Joyner](https://open.spotify.com/artist/1pZg0JIQopGmtqbcODO0uD) | [Maxton Hall: The World Between Us \(Season 3 \- Episodes 1 & 2\) \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/7i2a1zgup1EKrozcSVR66e) | 2:05 |
 | 6 | [How Villains Are Made](https://open.spotify.com/track/1HbYQltjl5TMkgKuu5DZ6h) | [Madalen Duke](https://open.spotify.com/artist/5qElg3REYcoPscmGLy0NmU) | [Talking to Myself](https://open.spotify.com/album/5RNjmpv2H68w4h8XyYgnmr) | 3:26 |
 | 7 | [On Your Throne \(feat\. Emin Gashi\) \- from "Maxton Hall"](https://open.spotify.com/track/23kZyLjqmbl8AUVOu9B1WF) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Emin Gashi](https://open.spotify.com/artist/1xrwtRLYQDCqBn94agYS9p) | [Maxton Hall: The World Between Us \(Season 3 \- Episodes 1 & 2\) \(Prime Original Series Soundtrack\)](https://open.spotify.com/album/7i2a1zgup1EKrozcSVR66e) | 3:56 |
@@ -107,4 +107,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbfDwyMAX9yi.md) - [plain]
 | 97 | [Something's Off \- from "Maxton Hall"](https://open.spotify.com/track/2InEuGzKI41WCTMS4vnXUy) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6) | [Maxton Hall: The World Between Us \(Season 1\) \(Amazon Original Series Soundtrack\)](https://open.spotify.com/album/3AjUBcGTv6uYjAH0VUPRQt) | 1:46 |
 | 98 | [Let Down \(Acoustic Version\) \(feat\. Victoria Hillestad\) \- from "Maxton Hall"](https://open.spotify.com/track/6kH6AdZkHsvlBVc6nfEmsr) | [songs in cinema](https://open.spotify.com/artist/23BjnFsuLGv1a5TNFqmSP6), [Victoria Hillestad](https://open.spotify.com/artist/5PQx75WvXW8l49ONY0C7IC) | [Maxton Hall: The World Between Us \(Season 1\) \(Amazon Original Series Soundtrack\)](https://open.spotify.com/album/3AjUBcGTv6uYjAH0VUPRQt) | 0:53 |
 
-Snapshot ID: `AAAAAP94/8WvmiFgEv7VDA6DgQoor+sD`
+Snapshot ID: `AAAAAGNGte61zkZhNIfpygVBBVkJFMNp`

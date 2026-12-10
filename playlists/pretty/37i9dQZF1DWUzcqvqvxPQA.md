@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 
 > The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,661 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,671 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,9 +46,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 36 | [I Love You Lord \(Because you Loved me\)](https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy) | [Nick Herbert](https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS) | [The Writing Room](https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng) | 3:22 |
 | 37 | [A Home](https://open.spotify.com/track/1bW42PUDpXYDlNclguRfoX) | [Stephen Willo](https://open.spotify.com/artist/34uEJg0k0siI2NxKK2TeHa) | [A Home](https://open.spotify.com/album/4lVWKD4da9U9rfcYT6g0HZ) | 3:01 |
 | 38 | [Great Is Thy Faithfulness](https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs) | [Chad Graham](https://open.spotify.com/artist/4Pxdl89t4lmaURMT1Yakep), [Fallon Graham](https://open.spotify.com/artist/5j3s0l1jY44TmPB6jwKvOg) | [Great Is Thy Faithfulness](https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G) | 2:50 |
-| 39 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |
-| 40 | [Holyyy](https://open.spotify.com/track/6BIqxltXDYT6O9txkfrGHe) | [Grace Marr](https://open.spotify.com/artist/1P3CFDHqo5bzitX1Y3fOZd) | [Saving Grace \(to be set apart for...\)](https://open.spotify.com/album/0XAxRkBa24vrCFw3kylJs5) | 3:14 |
-| 41 | [This Little Light](https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4) | [Carsen Gray](https://open.spotify.com/artist/2Rghdsv4GA0dvKqLAnAWZs) | [This Little Light](https://open.spotify.com/album/0uwNyqu5fmJNpWc9oq1T9L) | 3:57 |
+| 39 | [This Little Light](https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4) | [Carsen Gray](https://open.spotify.com/artist/2Rghdsv4GA0dvKqLAnAWZs) | [This Little Light](https://open.spotify.com/album/0uwNyqu5fmJNpWc9oq1T9L) | 3:57 |
+| 40 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |
+| 41 | [Holyyy](https://open.spotify.com/track/6BIqxltXDYT6O9txkfrGHe) | [Grace Marr](https://open.spotify.com/artist/1P3CFDHqo5bzitX1Y3fOZd) | [Saving Grace \(to be set apart for...\)](https://open.spotify.com/album/0XAxRkBa24vrCFw3kylJs5) | 3:14 |
 | 42 | [Softly](https://open.spotify.com/track/0QST4dTRitZquNmLodBdON) | [Sondae](https://open.spotify.com/artist/2PCl4hx9Qds8sjcnoWUdqp) | [Softly](https://open.spotify.com/album/0FQHtuBu64K3EW1kc2oiKx) | 3:36 |
 | 43 | [Walk With Me](https://open.spotify.com/track/6rZJYuFcQ33R9TbFa9ld3u) | [The Porter's Gate](https://open.spotify.com/artist/3lFjLxwdFzhGr9fhWzE0SW), [Tinayeshe](https://open.spotify.com/artist/6xRJNS1IbS0nKZp81T05F6), [Sandra McCracken](https://open.spotify.com/artist/435UmkDo0uchwmDeHdKWGN) | [Walk With Me](https://open.spotify.com/album/7N3eZlO1SG6n8PzXTLrNcQ) | 2:42 |
 | 44 | [The Gardener](https://open.spotify.com/track/3dZILL9CJXjOdIs2Bhy3oK) | [Sarah Kroger](https://open.spotify.com/artist/22cW8LmhiJAWAaFd0cfEbH) | [The Gardener](https://open.spotify.com/album/1H4kzo0ZeHaH9lVuUkfvbs) | 4:06 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 49 | [Make My Life a Letter](https://open.spotify.com/track/169Lpda7bRxVDEx9Q8TXQo) | [Joshua's Giants](https://open.spotify.com/artist/6ULNzmxY00PU4YfT3ZZp7T), [Haydon](https://open.spotify.com/artist/5EBqNSGqpUzEF4CTH1T4EW) | [Make My Life a Letter](https://open.spotify.com/album/4joZUbtWuCNEvwvXN6RdaX) | 3:01 |
 | 50 | [What Does It Look Like](https://open.spotify.com/track/4yTwZMQRCNSJGnHA1E0YYU) | [Christian Singleton](https://open.spotify.com/artist/5KGTTFuyg5XfMMep5hTokE) | [Sometimes](https://open.spotify.com/album/0OP6EXNM6ffaHVVPw8TEok) | 3:53 |
 
-Snapshot ID: `AAAAALC5jLrIZsqXP47V9cmGab5trybE`
+Snapshot ID: `AAAAAJI+fTtLEu8ebp4kSQdHjy4auvjg`

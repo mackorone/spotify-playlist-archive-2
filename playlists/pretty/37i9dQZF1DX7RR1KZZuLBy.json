@@ -1,12 +1,12 @@
 {
   "description": "Listen to your favourite tunes for inspiration and upliftment.",
-  "num_followers": 70387,
+  "num_followers": 70412,
   "original_name": "Gospel Greatness",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMol/FZCk04Mv31P5NC4Izg1ca6O",
+  "snapshot_id": "AAAAAORiw4AMzd+vpWgQiXieYyEo58XY",
   "tracks": [
     {
       "added_at": "2023-12-01 00:01:00",
@@ -577,6 +577,22 @@
       "url": "https://open.spotify.com/track/53wwaMp15eGyE12Cm7sxLa"
     },
     {
+      "added_at": "2026-11-27 00:01:34",
+      "album": {
+        "name": "A Place We Call Home",
+        "url": "https://open.spotify.com/album/60DfAfmOv2nJCwkU5N6Czx"
+      },
+      "artists": [
+        {
+          "name": "Thanda Choir",
+          "url": "https://open.spotify.com/artist/0A2XryBGpXQ6fYWTRTzl9a"
+        }
+      ],
+      "duration_ms": 288357,
+      "name": "Bayede",
+      "url": "https://open.spotify.com/track/5JamrVIOGP4xBg00zMpEAc"
+    },
+    {
       "added_at": "2024-07-05 00:01:00",
       "album": {
         "name": "No Longer Bound (I'm Free)",
@@ -615,22 +631,6 @@
       "duration_ms": 234667,
       "name": "Wonder",
       "url": "https://open.spotify.com/track/7lu3WaqWNpyipOU14owmub"
-    },
-    {
-      "added_at": "2026-11-27 00:01:34",
-      "album": {
-        "name": "A Place We Call Home",
-        "url": "https://open.spotify.com/album/60DfAfmOv2nJCwkU5N6Czx"
-      },
-      "artists": [
-        {
-          "name": "Thanda Choir",
-          "url": "https://open.spotify.com/artist/0A2XryBGpXQ6fYWTRTzl9a"
-        }
-      ],
-      "duration_ms": 288357,
-      "name": "Bayede",
-      "url": "https://open.spotify.com/track/5JamrVIOGP4xBg00zMpEAc"
     },
     {
       "added_at": "2024-05-31 23:59:00",
@@ -889,20 +889,20 @@
       "url": "https://open.spotify.com/track/7kN3bGZtBKwWwYKSkE3RER"
     },
     {
-      "added_at": "2024-11-22 00:01:00",
+      "added_at": "2023-12-01 00:01:00",
       "album": {
-        "name": "Ohlonishwayo",
-        "url": "https://open.spotify.com/album/4ia3MqnSbmwoDAYzI3aNbH"
+        "name": "Joyous Celebration 23 - Live at the CTICC Cape Town",
+        "url": "https://open.spotify.com/album/4opHAaQZPtP5nMZacYfZtj"
       },
       "artists": [
         {
-          "name": "Oncemore Six",
-          "url": "https://open.spotify.com/artist/2dvNUHcfNDLyItfiAB40Rd"
+          "name": "Joyous Celebration",
+          "url": "https://open.spotify.com/artist/6jG7VTyXJjdrVP4jNjDX9W"
         }
       ],
-      "duration_ms": 484000,
-      "name": "Ohlonishwayo",
-      "url": "https://open.spotify.com/track/1wbUhqVaUooVOryYgwZd4z"
+      "duration_ms": 349973,
+      "name": "Yesu Wena UnguMhlobo - Live",
+      "url": "https://open.spotify.com/track/3j3Jn0bcG8rzliG4vHBYCa"
     },
     {
       "added_at": "2024-01-26 00:01:00",
@@ -929,20 +929,20 @@
       "url": "https://open.spotify.com/track/7EK0Se77nYoRndoAJXUWHq"
     },
     {
-      "added_at": "2023-12-01 00:01:00",
+      "added_at": "2024-11-22 00:01:00",
       "album": {
-        "name": "Joyous Celebration 23 - Live at the CTICC Cape Town",
-        "url": "https://open.spotify.com/album/4opHAaQZPtP5nMZacYfZtj"
+        "name": "Ohlonishwayo",
+        "url": "https://open.spotify.com/album/4ia3MqnSbmwoDAYzI3aNbH"
       },
       "artists": [
         {
-          "name": "Joyous Celebration",
-          "url": "https://open.spotify.com/artist/6jG7VTyXJjdrVP4jNjDX9W"
+          "name": "Oncemore Six",
+          "url": "https://open.spotify.com/artist/2dvNUHcfNDLyItfiAB40Rd"
         }
       ],
-      "duration_ms": 349973,
-      "name": "Yesu Wena UnguMhlobo - Live",
-      "url": "https://open.spotify.com/track/3j3Jn0bcG8rzliG4vHBYCa"
+      "duration_ms": 484000,
+      "name": "Ohlonishwayo",
+      "url": "https://open.spotify.com/track/1wbUhqVaUooVOryYgwZd4z"
     },
     {
       "added_at": "2023-12-01 00:01:00",

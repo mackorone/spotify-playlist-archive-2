@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVTKDs2aOkxu.md) - [plain]
 
 > The best indie music of the moment\. Cover: The Healing Power of Horses
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,919,314 likes - 80 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,919,139 likes - 80 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVTKDs2aOkxu.md) - [plain]
 | 79 | [The Intersection](https://open.spotify.com/track/5s6OlGDfWIIuJ7SfWBGeFs) | [Radio Free Alice](https://open.spotify.com/artist/4cCA6V2DRIDqeYDyGIcEoj) | [What's In Between](https://open.spotify.com/album/0o3Zhp5zTfwhgCjPxPYZOj) | 3:42 |
 | 80 | [Loser's Prize](https://open.spotify.com/track/4D0rf55hqEL8PjxHJuDCo2) | [Greg Freeman](https://open.spotify.com/artist/7naOvlP3zuvwVn7hiSeGwJ) | [Loser's Prize](https://open.spotify.com/album/6fqTyj0rpCM3oUd7IafzZl) | 4:42 |
 
-Snapshot ID: `AAAAABfO68It3o4+AUz0yChuRHGjq37Y`
+Snapshot ID: `AAAAAOCpfy+a9vdZb5VR/bPkizvwiZfc`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZk2SPZ3bugX.md) - [plain]
 
 > 🍾
 
-[Spotify](https://open.spotify.com/user/spotify) - 290,896 likes - 60 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 290,900 likes - 60 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZk2SPZ3bugX.md) - [plain]
 | 59 | [Heavenly Sea](https://open.spotify.com/track/2Dypv6hOMF9aooaL4Vg47V) | [Girls of the Internet](https://open.spotify.com/artist/5tGmvKTFVL9bGZTxtvopHE), [EVA](https://open.spotify.com/artist/0v6LuGKJtBASsQuJVSf0K0) | [Heavenly Sea](https://open.spotify.com/album/7e4HuwUijm4aFa721ixfBU) | 3:13 |
 | 60 | [Camouflage](https://open.spotify.com/track/2a8mqTYjErkuGZXvyu4wYV) | [Milky Chance](https://open.spotify.com/artist/1hzfo8twXdOegF3xireCYs) | [Trip Tape III](https://open.spotify.com/album/2msYWXAkZvkbOBUHLs3QcM) | 2:25 |
 
-Snapshot ID: `AAAAADRWbP07u8StTMv0diBhtY9uXwlM`
+Snapshot ID: `AAAAALHnttjVybFhQM2+Qe6FmUxYisFV`

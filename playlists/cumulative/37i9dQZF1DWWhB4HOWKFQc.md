@@ -2,7 +2,7 @@
 
 ### [Lagi Viral](https://open.spotify.com/playlist/37i9dQZF1DWWhB4HOWKFQc)
 
-> Kumpulan lagu yang sedang menyebar luas\. Cover: ALPHA DRIVE ONE
+> Kumpulan lagu yang sedang menyebar luas\. Cover: keshi
 
 1,745 songs - 4 day 9 hr 22 min
 

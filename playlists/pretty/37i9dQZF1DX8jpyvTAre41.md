@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8jpyvTAre41.md) - [plain]
 
 > The best rock songs of the moment\. Cover: Death From Above 1979
 
-[Spotify](https://open.spotify.com/user/spotify) - 191,510 likes - 150 songs - 8 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 191,494 likes - 150 songs - 8 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8jpyvTAre41.md) - [plain]
 | 149 | [Bug](https://open.spotify.com/track/30G2j91d9mA5VLNU7PsQGw) | [Gliiico](https://open.spotify.com/artist/0ZNWpCvfaeqJo4sbjlBUmK) | [The Veil \(Deluxe\)](https://open.spotify.com/album/40PLdArhWuT0qaA15yEq7n) | 3:09 |
 | 150 | [Heya](https://open.spotify.com/track/1phV9t2iyMfjXxGygcQ75k) | [Greta Van Fleet](https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl) | [Palace for the People](https://open.spotify.com/album/1qog58rW47hLVPpG63TLyS) | 4:39 |
 
-Snapshot ID: `AAAAACV0/+DPF3T3L9X6oU9V9EphIvB9`
+Snapshot ID: `AAAAALKAIuc7DpEX58FG2KW8KyG2eIUx`

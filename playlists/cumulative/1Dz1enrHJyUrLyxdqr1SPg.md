@@ -4,7 +4,7 @@
 
 > NEW  POPULAR MUSIC BY  INDIE AND ESTABLISHED ARTISTS .\. Free submission  \- 1 week on the list  NO EXPLICITS \- NO RAP Active supporters who play and share the list will get more time  \-so please play and share \- Thank you &lt;3  https:&\#x2F;&\#x2F;www.instagram.com&\#x2F;enilsounds&\#x2F;
 
-208 songs - 12 hr 11 min
+210 songs - 12 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -137,6 +137,7 @@
 | [Pale Shelter](https://open.spotify.com/track/1RLzufJY0HcUCJvyHcOk8V) | [Mal Fantome](https://open.spotify.com/artist/2bc1lfZRNtQD0kKa0wo49Y) | [OK UK](https://open.spotify.com/album/0GEnQQPbmgngYDDxvEz2CM) | 4:12 | 2025-11-06 | 2025-11-24 |
 | [Party Wave](https://open.spotify.com/track/5Hk2jymqYWyHQ8ZElS9rDj) | [Joss Jaffe](https://open.spotify.com/artist/2Nj9Ni0ML57eyiursEE5xx), [Jim "Kimo" West](https://open.spotify.com/artist/51aljngqSf5fmjeQEOXp0k) | [Delphinus](https://open.spotify.com/album/4Rpf27BgEZsKx15Gr9yjsR) | 3:51 | 2026-10-28 |  |
 | [Peruvian Order](https://open.spotify.com/track/3D2yelidsyWytazDCEfPY8) | [Forwardman](https://open.spotify.com/artist/4biSHaP7pPMoeLLlVluXLR) | [Peruvian Order](https://open.spotify.com/album/5wBfWVVyQHL8bGhLFR9Uuq) | 3:52 | 2026-09-16 |  |
+| [Quell'allegro Calore](https://open.spotify.com/track/4tCoetKzf33fCn6UFAOZnN) | [Dario Margeli](https://open.spotify.com/artist/7mxNhEknpLj1TyWByXLrlt) | [Safe Place](https://open.spotify.com/album/7o7mVo813c9ZVp2nhXbt58) | 3:44 | 2026-12-09 |  |
 | [Rainbow](https://open.spotify.com/track/3GB94rRWmLt9bHNWgy7Z80) | [OS](https://open.spotify.com/artist/2reYn5CRdrqSoiIwODFqUg), [Silverbird](https://open.spotify.com/artist/035EbN0ZDZgyxcR2nzZUvW) | [Rainbow](https://open.spotify.com/album/3T9MyhIWzknmBECzO1DR4x) | 2:59 | 2026-11-12 | 2026-12-03 |
 | [Rainbows](https://open.spotify.com/track/099QNnhccADj016aDyFnfK) | [Rose Finn](https://open.spotify.com/artist/355cfiXBdAFLcLr2ZVWtUz), [Tom Tyson](https://open.spotify.com/artist/1W81LzWQZwPBjjH8uSGmVV) | [Rainbows](https://open.spotify.com/album/2SE9JJtLa3MXV9q0IyctMf) | 3:41 | 2025-08-20 |  |
 | [Ritual Machine](https://open.spotify.com/track/5iRCTvZua67oHhedzRlkLs) | [RA MAJOR](https://open.spotify.com/artist/4R017zXb6MjKJwJ6numWFj), [Silvr Sage](https://open.spotify.com/artist/4eIkMybet5tbTEONKsUgqf), [Suffolk](https://open.spotify.com/artist/7MkrnGTAdUdV1Yo32Qnaqe) | [Ritual Machine](https://open.spotify.com/album/53zDHfQfSTBj4QPNNwuf8u) | 4:09 | 2026-09-02 | 2026-09-24 |
@@ -146,6 +147,7 @@
 | [Shallow One](https://open.spotify.com/track/7oy9mEkLxR28XH0gzvL6Do) | [J.H.M](https://open.spotify.com/artist/54YZ5anLIELQDNrxiEKfqE) | [Gone](https://open.spotify.com/album/0KGf5lHR0tIYuN0FNE2rvo) | 3:18 | 2026-02-06 | 2026-03-25 |
 | [Shore](https://open.spotify.com/track/7APVFRanbYN3p12ykiERSs) | [Purple Microdot](https://open.spotify.com/artist/7a8uvG9bm2pkf2BeVpJiB4), [Enlia](https://open.spotify.com/artist/4pGE3dPAL7rlSvoBgTw91S) | [Shore](https://open.spotify.com/album/4xqU6Iymdrx74JdjCoPfPg) | 3:02 | 2026-11-01 | 2026-12-03 |
 | [Shortcomings](https://open.spotify.com/track/4K76QXncsxBqcXwz9I5sJm) | [Leopold Kroll](https://open.spotify.com/artist/7IQLre078p4JqLAq5wX2Lb) | [Shortcomings](https://open.spotify.com/album/6mtOm34OMbSzzvk4RipzI5) | 2:58 | 2025-04-02 |  |
+| [Simulator](https://open.spotify.com/track/0IyggyAjlf10NDRXU8MpFS) | [Westshore](https://open.spotify.com/artist/5Xx0X72nNvUqxDbJ1vcX1p) | [Simulator](https://open.spotify.com/album/3ywClavjbxfZOpRJMdzeLl) | 4:01 | 2026-12-09 |  |
 | [Slow Fade / R](https://open.spotify.com/track/61pOnOh9ei1L7w9IlUg1eb) | [Röyksopp](https://open.spotify.com/artist/5nPOO9iTcrs9k6yFffPxjH) | [Nebulous Nights \- An Ambient Excursion into Profound Mysteries](https://open.spotify.com/album/11ZDuAqV3SoB9HopxTTmub) | 1:32 | 2024-12-18 | 2025-12-17 |
 | [Smartest Person](https://open.spotify.com/track/0SoGiDaTzJok5dNgawvdvS) | [Simon Reich](https://open.spotify.com/artist/3Uq55ANDuS6k1kuIHddeCi) | [Smartest Person](https://open.spotify.com/album/1BBnZe53EDJ9IoXw7R5ySU) | 3:35 | 2024-09-24 | 2026-09-03 |
 | [Snowflakes](https://open.spotify.com/track/6CTBCWSE4tmCwTnzX7h0Jz) | [ENILSounds](https://open.spotify.com/artist/4OzICHv6oK0sL7gco6JibF) | [Snowflakes](https://open.spotify.com/album/31fzXR0LbgWXaeiVja3Iw9) | 2:56 | 2025-11-13 |  |

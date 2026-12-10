@@ -27945,6 +27945,24 @@
     },
     {
       "album": {
+        "name": "wounds",
+        "url": "https://open.spotify.com/album/7tHEKdj2O2i3dExpNPaVse"
+      },
+      "artists": [
+        {
+          "name": "Underbelly",
+          "url": "https://open.spotify.com/artist/0sRH4nJGFNV1pu9cutNw5O"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199647,
+      "name": "wounds",
+      "url": "https://open.spotify.com/track/1mnnMCpiCCHkv1EhC6oUEg"
+    },
+    {
+      "album": {
         "name": "WYGD",
         "url": "https://open.spotify.com/album/0nuPNR9F9QyfuxtOT0Fqhs"
       },

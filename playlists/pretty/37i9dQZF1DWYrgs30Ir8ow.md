@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrgs30Ir8ow.md) - [plain]
 
 > Altijd frisse hits! Cover: Kris Kross Amsterdam, Carel & Jonna Fraser
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,436 likes - 40 songs - 1 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,429 likes - 40 songs - 1 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYrgs30Ir8ow.md) - [plain]
 | 39 | [Team](https://open.spotify.com/track/5AAmx0PVyKogRIn9bEfO47) | [Langa](https://open.spotify.com/artist/0BFood0cmj86LkpdOArhNs), [Elf](https://open.spotify.com/artist/614gyrOAR88aE11ft8wnZ0), [Veertien](https://open.spotify.com/artist/65XrFrwnIwNQkttpOgrmJo), [Bix](https://open.spotify.com/artist/7KbMCOvCe7lYFcRzdd9BJn) | [Team](https://open.spotify.com/album/0fIZfL92hzRoUXA7MCS85f) | 2:28 |
 | 40 | [Coming Up Roses](https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ) | [Harry Styles](https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3) | [Kiss All The Time\. Disco, Occasionally.](https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR) | 4:08 |
 
-Snapshot ID: `AAAAAJ8Lghp0rbmxu3AM7/0Tx8GpQnIW`
+Snapshot ID: `AAAAAPDpr3asWQhQtoJCcHiUTXuCnjx7`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6APhyezi0mduQmsYIurjeg.md) - [plain]
 
 > Submit your song: https:&\#x2F;&\#x2F;dailyplaylists.com&\#x2F;playlists&\#x2F;6APhyezi0mduQmsYIurjeg
 
-[RADIO PLUG PRO](https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e) - 1,281 likes - 654 songs - 1 day 15 hr 38 min
+[RADIO PLUG PRO](https://open.spotify.com/user/31j62y3lgk2wiycoov2nuie5hp3e) - 1,281 likes - 655 songs - 1 day 15 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -662,5 +662,6 @@ pretty - [cumulative](/playlists/cumulative/6APhyezi0mduQmsYIurjeg.md) - [plain]
 | 652 | [Triste Señal](https://open.spotify.com/track/1JoEJgeDlUi6GjTrkS0xDa) | [Soporte 68](https://open.spotify.com/artist/7o3krkEDErKnl4s0D7JpSJ) | [Tras las Vías](https://open.spotify.com/album/2hQ1snLP14MEsk32QQXEA6) | 3:22 |
 | 653 | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/track/0tEQmp7WJpC3Ry6F5HUZnY) | [Ty McElroy](https://open.spotify.com/artist/4Gf1eXHCYpPISY8tYCHzI9), [Grant Nesmith](https://open.spotify.com/artist/4wetEkSdgGinGlReTyLCzG) | [Then I Looked At You \(Tír na nÓg\)](https://open.spotify.com/album/5g0iHEhyTDmn14QCu7KuPE) | 3:52 |
 | 654 | [13 Years \(Thank You For The Past\)](https://open.spotify.com/track/6qENecMTTT9m6eXYeeibdd) | [Moes Planet Music](https://open.spotify.com/artist/4PjFysWgJziFXOkADrM7KA) | [13 Years \(Thank You For The Past\)](https://open.spotify.com/album/30Bb19NyX6RlpqPmYqPhsm) | 4:13 |
+| 655 | [Lobo Enjaulado](https://open.spotify.com/track/1Emlppibbbk0q4dwzbdGMr) | [P.R.O.A.](https://open.spotify.com/artist/6cMptGtvHkjH88qP0s57eO) | [Lobo Enjaulado](https://open.spotify.com/album/63rBMmyVAlIWjCJGGa7ySM) | 6:05 |
 
-Snapshot ID: `AAADJPwqI3piC1AZV/DoGZObulgXY/Ly`
+Snapshot ID: `AAADJerq/o9JuuDa0axihG/+ijbsFRzs`

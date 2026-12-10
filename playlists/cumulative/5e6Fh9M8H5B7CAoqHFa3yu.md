@@ -4,10 +4,12 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,934 songs - 7 day 1 hr 42 min
+2,935 songs - 7 day 1 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [](https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH) | 0:00 | 2026-08-26 |  |
+| [](https://open.spotify.com/track/2wqJij98B0rouH14batoif) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P) | 0:00 | 2025-11-25 |  |
 | ["baby, heaven feels lonely" \- subway version](https://open.spotify.com/track/3HXETrvNgbx0EBcAobkbhJ) | [hysteric angel](https://open.spotify.com/artist/2BXEjifQYFS8nRGfgaXcin) | ["baby, heaven feels lonely" \(subway version\)](https://open.spotify.com/album/3IyIlA9kYMmTGoWgbYQwGE) | 2:36 | 2025-07-28 |  |
 | [$in Efectivo \- Live](https://open.spotify.com/track/11wgRWs8pcbAAWi5YzINsD) | [majorea](https://open.spotify.com/artist/2Jmw8pBHcLa6JMCwk3rmRq) | [$in Efectivo \(Live\)](https://open.spotify.com/album/0adR0ZzHrSCIJQa4Q9DYNr) | 3:23 | 2025-06-10 |  |
 | ['Maybe I've fallen out of love with you'](https://open.spotify.com/track/3HajiMNrCFAo2VnqtZvptz) | [Tommy Snow](https://open.spotify.com/artist/7MD1sZsn15FxxsklgG5bNq) | ['Maybe I've fallen out of love with you'](https://open.spotify.com/album/4cnffIVYczSKzzhEm0u2FH) | 2:08 | 2025-06-09 |  |
@@ -405,6 +407,7 @@
 | [Carosello](https://open.spotify.com/track/6kmlwM94J4MmnBEgAH3Oeb) | [Maldimarte](https://open.spotify.com/artist/1B7WanK5AVSJp64eXruATD) | [Carosello](https://open.spotify.com/album/0nlIJ1YO4UbYIYl5mNe1gp) | 3:35 | 2025-05-06 |  |
 | [Casa de Memorias](https://open.spotify.com/track/6tlzr7RsVd6vGGPEAlxPNS) | [Amanda Mendonça](https://open.spotify.com/artist/1s5C2TxIUhi2kpfthNYnZm) | [Casa de Memorias](https://open.spotify.com/album/7LEcUT8sQ7Mi7qG0zMsJvR) | 4:12 | 2026-03-24 |  |
 | [Casa de Memórias \- Deluxe](https://open.spotify.com/track/5eQBa7QH5ad00aD9AO7tO3) | [Amanda Mendonça](https://open.spotify.com/artist/1s5C2TxIUhi2kpfthNYnZm) | [Casa de Memórias \(Deluxe\)](https://open.spotify.com/album/2f05SypLlzEEF3HEBrGUed) | 3:08 | 2026-09-13 |  |
+| [Casino](https://open.spotify.com/track/7gzO1ZLzXsgih9IHXKFEct) | [auxblood](https://open.spotify.com/artist/2WnA3tLUzfLMdfKBNfu7qE) | [Casino](https://open.spotify.com/album/7ppZqkXk7hCnK7maDLuj3f) | 2:24 | 2026-12-10 |  |
 | [Castles In The Sand](https://open.spotify.com/track/69BPGdSMjgoqMc7ARHTWD3) | [Teezee](https://open.spotify.com/artist/7tOHddgqzhOY9lDz3NfL9D) | [Castles In The Sand](https://open.spotify.com/album/0DAvX41yl9ymrUie0E6Dp9) | 3:57 | 2026-02-05 |  |
 | [Catch a Vibe](https://open.spotify.com/track/2LXdb1bFCf6rdl9W8kE9Te) | [Dubcitium](https://open.spotify.com/artist/3vb7BXwVSGwsLCmNnqL4AV) | [Drifter's Mind EP](https://open.spotify.com/album/58wdujL0AZOYkc0723H5Kc) | 4:19 | 2024-06-30 |  |
 | [Catch A Wave](https://open.spotify.com/track/71NOaWAnbzTlUjmXT718MP) | [Digsby](https://open.spotify.com/artist/2svG4IsrYb68sAGhIQ9UXA) | [Death of the Party](https://open.spotify.com/album/5dBxgjLQ6wWiqyhSgChjDy) | 3:58 | 2026-03-08 |  |
@@ -2352,7 +2355,6 @@
 | [Stereo](https://open.spotify.com/track/2kg23zzELIPwjvoHdrs6f1) | [Paris Heart](https://open.spotify.com/artist/1zd1nUPhQbqxICwQuxNPFA) | [Stereo](https://open.spotify.com/album/0k2s755S8RZgHl2Ou0WmDd) | 2:34 | 2025-09-22 |  |
 | [Sticker Happy](https://open.spotify.com/track/3qxB1Hc3Fv4pGB9E2IEsnY) | [Sunshine Riot Commune](https://open.spotify.com/artist/1sAEqe2vPCiXX10D3wI6HE) | [Sticker Happy](https://open.spotify.com/album/0BOyjQtnYiJKLEYokkLwxk) | 3:17 | 2026-01-14 |  |
 | [Still Feeling Me \- Radio Edit](https://open.spotify.com/track/0oaRlOgYRIiWNJEn4z4ddO) | [Joseph Gristina](https://open.spotify.com/artist/6HO7xBgx3kvUEAHFPZr77H) | [Still Feeling Me](https://open.spotify.com/album/0LrKoDmbgGGZLT90fjpbah) | 2:47 | 2025-05-01 |  |
-| [Still Here](https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL) | [Luminette](https://open.spotify.com/artist/6EDrUPkkMaONedx9KMIwFK), [MASK CX](https://open.spotify.com/artist/1KrxJKNuzMTqHBGq3vaBHl) | [Still Here](https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH) | 3:23 | 2026-08-26 |  |
 | [Storm Riders](https://open.spotify.com/track/0XS4HBLNXNNKaomvmfhBSb) | [DJ Qbert](https://open.spotify.com/artist/5MxgS8Fg1h5k4ccyioVcT0) | [Next Cosmos](https://open.spotify.com/album/4xujc3TQVLCm6hrR7DsPMs) | 2:37 | 2026-02-07 |  |
 | [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 | 2026-11-23 |  |
 | [Stranger](https://open.spotify.com/track/3RNtsRKaFQQLyvH6O9R7Vx) | [Arden Bird](https://open.spotify.com/artist/4l9k8pAHsXspm1CE2d30RT) | [Stranger](https://open.spotify.com/album/31UKGuwhErFbhQcPDBJde2) | 3:48 | 2026-01-10 |  |
@@ -2649,7 +2651,6 @@
 | [Twin Love](https://open.spotify.com/track/1u4zA3DZJaZ2dSsUhnsRKC) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [NBD TOUBIEY](https://open.spotify.com/artist/30wLa6xEyDBxeRJzwyEpPu), [NBD YOUNG LORD](https://open.spotify.com/artist/5KxzPbKVTz8hYw5cMXhCaO), [MARAW](https://open.spotify.com/artist/6iG4LePQUr0cmkUgUanzYR) | [Love in the Hood](https://open.spotify.com/album/6FQsl1RFuWcQzklNjwcRbE) | 3:15 | 2026-11-26 |  |
 | [Twisted](https://open.spotify.com/track/1mGvvyLacsnDLQOhQOmg3o) | [Yxngex](https://open.spotify.com/artist/0d0dXzwgVkfOBeOZEfCdbz), [Velll](https://open.spotify.com/artist/3IQkPreO643OIfIdJHKx37), [Tee El](https://open.spotify.com/artist/26toZDZj8tnjsNOZVsvBZy) | [End Of The Line](https://open.spotify.com/album/32Sq6609YnxfoSMG3cuD3U) | 3:21 | 2026-08-18 |  |
 | [Two Princes](https://open.spotify.com/track/4ePP9So5xRzspjLFVVbj90) | [Spin Doctors](https://open.spotify.com/artist/2PSiyldxmJze7xiqbz658m) | [Pocket Full Of Kryptonite](https://open.spotify.com/album/2TWdmpnFNCMlZDQROleupK) | 4:16 | 2024-03-04 |  |
-| [Tócame](https://open.spotify.com/track/2wqJij98B0rouH14batoif) | [Yunez](https://open.spotify.com/artist/3WqoLbV8XYbKrXUTTScsKI) | [Tócame](https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P) | 2:32 | 2025-11-25 |  |
 | [Tô de Boa](https://open.spotify.com/track/15hI0GEN7t3t0NBDeKbfTZ) | [J\. Bernard](https://open.spotify.com/artist/6cw4bvntntvCFSZ6zS2nx2) | [Tô de Boa](https://open.spotify.com/album/581fmi1sdvGarhkV6mbVEy) | 1:59 | 2026-10-12 |  |
 | [Tükröm](https://open.spotify.com/track/66lj9fWMUcvwcFjy9WxMEp) | [BRUMIKO](https://open.spotify.com/artist/5SVttRH8PTal59RNTpPGpE) | [Felejtsd el!](https://open.spotify.com/album/2BvhBusLCqco5GyiSinxSV) | 4:09 | 2025-12-17 |  |
 | [U Be Like That](https://open.spotify.com/track/1biRzp48CoiW027BiihwZy) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Oscar Ken](https://open.spotify.com/artist/18NBt7ThpqpvlMkCMIeCA1) | [A Minute of Your Time](https://open.spotify.com/album/5SuWHJeNlY71EnDtYuLL4E) | 1:34 | 2026-11-26 |  |

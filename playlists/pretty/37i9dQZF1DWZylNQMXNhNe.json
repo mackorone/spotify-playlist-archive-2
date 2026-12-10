@@ -1,12 +1,12 @@
 {
   "description": "Os hits e novidades de artistas LGBTQIAPN+ est\u00e3o aqui. Foto: Katy da Voz e As Abusadas",
-  "num_followers": 247161,
+  "num_followers": 247150,
   "original_name": "GLOW Brasil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACIYQoZK3NaNHdL8TL3Qc4WYnK5n",
+  "snapshot_id": "AAAAAHAklO9oAbJCUrknTyIj+1pa5zvW",
   "tracks": [
     {
       "added_at": "2026-12-04 03:00:26",
@@ -331,26 +331,6 @@
     {
       "added_at": "2026-12-04 03:00:26",
       "album": {
-        "name": "BODY TYPE",
-        "url": "https://open.spotify.com/album/1vbnBkORYGIzRDUYP6WR3J"
-      },
-      "artists": [
-        {
-          "name": "Pabllo Vittar",
-          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
-        },
-        {
-          "name": "Urias",
-          "url": "https://open.spotify.com/artist/6BXiBj4eAZsiynbcmSRHUs"
-        }
-      ],
-      "duration_ms": 146500,
-      "name": "BODY TYPE",
-      "url": "https://open.spotify.com/track/5B08DVCm1Ed627Buhuuxxo"
-    },
-    {
-      "added_at": "2026-12-04 03:00:26",
-      "album": {
         "name": "FRITA",
         "url": "https://open.spotify.com/album/475viyFTeBgpITohrRcMh8"
       },
@@ -375,6 +355,26 @@
       "duration_ms": 130000,
       "name": "FRITA",
       "url": "https://open.spotify.com/track/6Wo9UWpmJXwH1MjVAjIE7J"
+    },
+    {
+      "added_at": "2026-12-04 03:00:26",
+      "album": {
+        "name": "BODY TYPE",
+        "url": "https://open.spotify.com/album/1vbnBkORYGIzRDUYP6WR3J"
+      },
+      "artists": [
+        {
+          "name": "Pabllo Vittar",
+          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
+        },
+        {
+          "name": "Urias",
+          "url": "https://open.spotify.com/artist/6BXiBj4eAZsiynbcmSRHUs"
+        }
+      ],
+      "duration_ms": 146500,
+      "name": "BODY TYPE",
+      "url": "https://open.spotify.com/track/5B08DVCm1Ed627Buhuuxxo"
     },
     {
       "added_at": "2026-12-04 03:00:26",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUN2ernEEdZ0.md) - [plain]
 
 > Introducing the hottest classical music of 2026🔥
 
-[Spotify](https://open.spotify.com/user/spotify) - 47,508 likes - 170 songs - 13 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 47,520 likes - 170 songs - 13 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -179,4 +179,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUN2ernEEdZ0.md) - [plain]
 | 169 | [Piano Trio No\. 22 in A Major, Op\. 27 No\. 1, Hob\. XV:9: I\. Adagio](https://open.spotify.com/track/6BxUzRHUrRnSV4WPUbEiyx) | [Joseph Haydn](https://open.spotify.com/artist/656RXuyw7CE0dtjdPgjJV6), [Trio Gaspard](https://open.spotify.com/artist/0uq8O8713svA6zUJC982Vs) | [Haydn: Complete Piano Trios, Vol\. 5](https://open.spotify.com/album/0gzz4q6tNjbFeEKU1elYW8) | 5:44 |
 | 170 | [10 Pieces for Piano from "Romeo and Juliet", Op\. 75: No\. 6, Montagues and Capulets "Dance of the Knights"](https://open.spotify.com/track/7mEFSmm0EQjNP70Xdnk9Tk) | [Sergei Prokofiev](https://open.spotify.com/artist/4kHtgiRnpmFIV5Tm4BIs8l), [Isata Kanneh\-Mason](https://open.spotify.com/artist/7FEzSfCBSOo0wAmdk9pQ6M) | [Prokofiev: Piano Concerto No\. 3](https://open.spotify.com/album/6Vkirf3gFsrlCrfVhbplSi) | 4:16 |
 
-Snapshot ID: `AAAAAHcXXPERF30yYtv8Qfbf+X+FPvPo`
+Snapshot ID: `AAAAAOZbqn3eZsb5SpGOgv+FDI/R9Aph`

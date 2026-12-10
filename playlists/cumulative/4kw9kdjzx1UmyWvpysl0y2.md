@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,352 songs - 3 day 2 hr 51 min
+1,353 songs - 3 day 2 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1342,6 +1342,7 @@
 | [Worlds Apart \- PROFF Remix](https://open.spotify.com/track/11vdTubFrrMporME9bLiib) | [Shingo Nakamura](https://open.spotify.com/artist/58zz0VTpGNHn7MGTlW2cxQ), [Warung](https://open.spotify.com/artist/2V1Ub5tTf23y9LkBjLT5hz), [PROFF](https://open.spotify.com/artist/3jAosRBCdrybxqTnrI4Sld) | [Worlds Apart \(PROFF Remix\)](https://open.spotify.com/album/3WWTinkXft98zVVbuJYqdF) | 3:16 | 2025-10-22 | 2026-01-27 |
 | [Worst Night of My Life](https://open.spotify.com/track/5QP7Wvkr7TG1qxtOZ88Ri8) | [Slushii](https://open.spotify.com/artist/41rVuRHYAiH7ltBTHVR9We), [SPIRIT LINK](https://open.spotify.com/artist/4k42mHalwBTdZWvAy3ucTc) | [Worst Night of My Life](https://open.spotify.com/album/0LV7hVjylBE8h9ZxbOXapY) | 2:55 | 2024-05-20 | 2024-08-14 |
 | [Worthy](https://open.spotify.com/track/5UPI2X8D7949HFbRHoyYAe) | [LTN](https://open.spotify.com/artist/2IK99qf3aYxFWkgCkc7kQ3), [Ghostbeat](https://open.spotify.com/artist/6HM5cyDWiTq4ijhdsaRZiS) | [Silk Selections 01](https://open.spotify.com/album/5iIXHLFmPol8ATbxEuLQ87) | 2:56 | 2024-09-10 | 2024-12-03 |
+| [wounds](https://open.spotify.com/track/1mnnMCpiCCHkv1EhC6oUEg) | [Underbelly](https://open.spotify.com/artist/0sRH4nJGFNV1pu9cutNw5O) | [wounds](https://open.spotify.com/album/7tHEKdj2O2i3dExpNPaVse) | 3:19 | 2026-12-09 |  |
 | [WYGD](https://open.spotify.com/track/2TRhRhzp9xGrS7yWtDJili) | [Bishu](https://open.spotify.com/artist/1DzQInbDVhE9Lh5s6T0DUL) | [WYGD](https://open.spotify.com/album/0nuPNR9F9QyfuxtOT0Fqhs) | 2:28 | 2022-03-01 | 2022-05-13 |
 | [Yellow Lights](https://open.spotify.com/track/1dD7hIDGV3lfMn0AGh5Q4d) | [Virtual Riot](https://open.spotify.com/artist/4FXGRMSHh2JjHxVwS8dhH1), [Said The Sky](https://open.spotify.com/artist/4LZ4De2MoO3lP6QaNCfvcu), [HYMNALS](https://open.spotify.com/artist/2seVQaAt7DMkQXYDMQ5nL7) | [Yellow Lights](https://open.spotify.com/album/61ObyNFh91Dcvz8lIFyaLz) | 3:56 | 2026-04-09 | 2026-07-21 |
 | [Yesterday](https://open.spotify.com/track/6Wz9kNEppcp9U6jHptH6sQ) | [No Mana](https://open.spotify.com/artist/20yuGdfbRkW0HH3OfG1Nkg) | [Yesterday](https://open.spotify.com/album/0MU0ovgIP5zFj9CJLbkTaM) | 4:33 | 2022-09-02 | 2022-11-05 |

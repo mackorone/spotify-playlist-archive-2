@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6ZdaKEG7LCXZGLiHuZuJgZ">Missy Elliott</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-452 songs - 1 day 4 hr 59 min
+453 songs - 1 day 5 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -86,6 +86,7 @@
 | [Circles](https://open.spotify.com/track/08TILUAN56HJoS1d9mNRty) | [Megan Thee Stallion](https://open.spotify.com/artist/181bsRPaVXVlUKXrxwZfHK) | [Good News](https://open.spotify.com/album/0KjckH1EE6HRRurMIXSc0r) | 2:50 | 2023-12-30 |  |
 | [Click Clack](https://open.spotify.com/track/6XcO3qAAFG9e7DzbgVOEoV) | [Missy Elliott](https://open.spotify.com/artist/2wIVse2owClT7go1WT98tk) | [The Cookbook](https://open.spotify.com/album/6vV5UrXcfyQD1wu4Qo2I9K) | 2:54 | 2023-12-30 |  |
 | [Clouds Never Get Old](https://open.spotify.com/track/4z3X794EXFeZLsaF7FEwTj) | [Bas](https://open.spotify.com/artist/70gP6Ry4Uo0Yx6uzPIdaiJ) | [Too High To Riot](https://open.spotify.com/album/0djZBLLoZgWveXvSGQ6AHI) | 3:08 | 2023-12-30 |  |
+| [Cobra](https://open.spotify.com/track/6esE3NNWOh6qiQSo4I62Lv) | [LISA](https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT) | [PRESS PLAY](https://open.spotify.com/album/7H0c8sfmrbAbrMjYuEvWQk) | 2:19 | 2026-12-09 |  |
 | [Code Red \(feat\. Missy Elliott & Laiyah\)](https://open.spotify.com/track/2xMmmIOl2nUNZ2Dh7MS8rK) | [Monica](https://open.spotify.com/artist/6nzxy2wXs6tLgzEtqOkEi2), [Missy Elliott](https://open.spotify.com/artist/2wIVse2owClT7go1WT98tk), [Laiyah](https://open.spotify.com/artist/793DeApRlFsQlb9OX2NJoH) | [Code Red](https://open.spotify.com/album/6swMxrdIwr5SMa2R3Zfqp9) | 4:24 | 2023-12-30 |  |
 | [Cold Rock a Party](https://open.spotify.com/track/1iVdwLsbPsKnqUoZOWlEqv) | [MC Lyte](https://open.spotify.com/artist/2ZbWlThDW0qSbI3hinpl0w) | [Bad As I Wanna B](https://open.spotify.com/album/1E3ssiuLLWw9OqRYQ59UjK) | 4:07 | 2023-12-30 |  |
 | [Come Baby Come](https://open.spotify.com/track/2b8RCiPb2rtG5AQ1FwyUZX) | [K7](https://open.spotify.com/artist/23H1ellgs9wxOBx2V0fkao) | [Swing Batta Swing](https://open.spotify.com/album/0BFZy6FBVmJmSK5FjQj2RN) | 3:59 | 2023-12-30 |  |

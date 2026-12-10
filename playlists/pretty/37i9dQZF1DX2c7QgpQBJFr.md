@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 
 > la nuova scena pop 🇮🇹 Will in cover
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,850 likes - 99 songs - 4 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,848 likes - 99 songs - 4 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2c7QgpQBJFr.md) - [plain]
 | 98 | [Ekokokolisaio](https://open.spotify.com/track/7MjTSu36czA1fnxs80g3CO) | [Sirlene](https://open.spotify.com/artist/53BNmi5BhSHNAFejitkWmF) | [Primitivi Evoluti](https://open.spotify.com/album/7zV1k3aGkOXHuVR0RalgyC) | 2:59 |
 | 99 | [SIAMO IN TANTI](https://open.spotify.com/track/364ibCiSbnQT8qUfUf1zI4) | [Emma Nolde](https://open.spotify.com/artist/5Ti3nqsUZsSrsk3qcOADjK) | [SIAMO IN TANTI](https://open.spotify.com/album/3CJKiitPJKBKnqTUVGAt1M) | 3:14 |
 
-Snapshot ID: `AAAAAIoDWsRvCXQGpDk6wh+r9ANasa+r`
+Snapshot ID: `AAAAAFlfDDLzodVJfwvV7kjtdkc76RKM`

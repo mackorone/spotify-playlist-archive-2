@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTGsgbBDhyNA.md) - [plain]
 
 > aspero\. WAKINA en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 118,869 likes - 22 songs - 1 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 118,848 likes - 22 songs - 1 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,4 +31,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTGsgbBDhyNA.md) - [plain]
 | 21 | [BACCARAT](https://open.spotify.com/track/1nRrcQzz4lnM2WDfv1VayN) | [Neithan](https://open.spotify.com/artist/7uB3ISWL0AIMgnFbxymctl) | [Ringtones Vol.2: Heartbreaker.](https://open.spotify.com/album/6WAQR1Lkfji5MwDfX7Rmzy) | 2:26 |
 | 22 | [pungabe](https://open.spotify.com/track/0K6FFnNKJYF21bPl33PBtm) | [bubo](https://open.spotify.com/artist/0MC6OSeXIo78a7OHFJZcHt) | [pungabe](https://open.spotify.com/album/65wGOQCxOAslaFVbk4jgPO) | 4:19 |
 
-Snapshot ID: `AAAAAD2a3QNRdGzmHviVAtLLkN6tufcU`
+Snapshot ID: `AAAAAF159L/8eE/7/AMmabDfrPhaX54+`

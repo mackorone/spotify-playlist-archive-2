@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3u9TSHqpdJC.md) - [plain]
 
 > The best 75 tracks from Fresh Finds Pop in 2026 chosen by pop editors\. Cover: Julia Campbell\. Artwork by Paola Saliby
 
-[Spotify](https://open.spotify.com/user/spotify) - 247,080 likes - 75 songs - 3 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 247,196 likes - 75 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3u9TSHqpdJC.md) - [plain]
 | 74 | [Baby Again](https://open.spotify.com/track/3DRdm0cEIMTe8QbL63AN4b) | [Madhavi Devi](https://open.spotify.com/artist/0htjgBT1mgEJG1hvSOnToR) | [Luck of the Draw](https://open.spotify.com/album/4Pl5OaVAIUmHmY4ExUu3Hh) | 4:17 |
 | 75 | [baseball bat](https://open.spotify.com/track/0rrkD4WGzDMIb3YFSUVgQj) | [madamestarlet](https://open.spotify.com/artist/5gz0PsGyJT53vqv8TGjY7l) | [baseball bat](https://open.spotify.com/album/1FtB8GZCGyb2ssMCyjRLg9) | 2:47 |
 
-Snapshot ID: `AAAAAKWuXCtcwTKhA3r2FMMm8CxM416a`
+Snapshot ID: `AAAAAL/Kvw3ZpfJTkXuGGYFbdY/E0naK`

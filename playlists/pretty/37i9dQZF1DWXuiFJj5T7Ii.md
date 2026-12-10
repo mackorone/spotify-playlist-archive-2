@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuiFJj5T7Ii.md) - [plain]
 
 > Our editors' picks for best country songs of the year\. Cover: Ella Langley
 
-[Spotify](https://open.spotify.com/user/spotify) - 240,768 likes - 75 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 240,894 likes - 75 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuiFJj5T7Ii.md) - [plain]
 | 74 | [Burn My Boat](https://open.spotify.com/track/2FUXmYhDWkVZozu4N7Jbfl) | [Kenny Chesney](https://open.spotify.com/artist/3grHWM9bx2E9vwJCdlRv9O) | [Silver Sands Marina](https://open.spotify.com/album/0ESd1qZt6XOB3kbqiRlTuS) | 3:00 |
 | 75 | [Drop Anchor Here](https://open.spotify.com/track/5za25Jtm5rdrKKHKoAMJEa) | [Gabby Barrett](https://open.spotify.com/artist/6Iz3eq2aQGFf7TbGT2iahL) | [Drop Anchor Here](https://open.spotify.com/album/1dbEt8HquK1ogAVXcPV3ve) | 3:23 |
 
-Snapshot ID: `AAAAAM6ZDW75enN75nR3NfT4kK/2bsAw`
+Snapshot ID: `AAAAAK79tyyEVvE9pv1Ms6m8kj5QXyJr`

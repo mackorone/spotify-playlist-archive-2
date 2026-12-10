@@ -36273,6 +36273,24 @@
     },
     {
       "album": {
+        "name": "Testing My Patience",
+        "url": "https://open.spotify.com/album/41Ul6JM9deWxwwdz1fgMTZ"
+      },
+      "artists": [
+        {
+          "name": "Meter",
+          "url": "https://open.spotify.com/artist/5u883ydIc0OqMhplMjdSAE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243920,
+      "name": "Watch Me Bleed",
+      "url": "https://open.spotify.com/track/3EhyhKeJPfRNx9yoPVQbSp"
+    },
+    {
+      "album": {
         "name": "Watch Me Break",
         "url": "https://open.spotify.com/album/42SD0Ruq8nFCzt9aVc4Vv0"
       },
@@ -36770,7 +36788,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 158935,
       "name": "what's the point",
       "url": "https://open.spotify.com/track/1ZHhKFsn99oGBWTEAe0DLf"

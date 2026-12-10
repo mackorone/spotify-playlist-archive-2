@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOiy3rOFsDS.md) - [plain]
 
 > Romance a la antigüita con Valdo Rodríguez y Wuicho Kun en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 531,401 likes - 100 songs - 5 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 531,309 likes - 100 songs - 5 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,19 +94,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYOiy3rOFsDS.md) - [plain]
 | 84 | [La Apuesta](https://open.spotify.com/track/1vnHzi9TUsfNInui1SzkI0) | [Laura Itandehui](https://open.spotify.com/artist/3uxDXFazxpQa87VTMJAdcK) | [La Apuesta](https://open.spotify.com/album/3YsjbaCHFK0qo8MIeRnw0f) | 2:53 |
 | 85 | [Aquellos Ojos Verdes](https://open.spotify.com/track/7dtD3zuEh0Kx6HsVKHQIJg) | [Japonica](https://open.spotify.com/artist/2cI95BrKbMFINYuR0IanPD) | [Aquellos Ojos Verdes](https://open.spotify.com/album/1n9kSE3g9kTSVfUlBEAImx) | 3:10 |
 | 86 | [A escondidas](https://open.spotify.com/track/4D3N95CZeCnsFQoGFDId84) | [Cumbia Pedregal](https://open.spotify.com/artist/5wApHJOjQqf9w4OPesyWca) | [A escondidas](https://open.spotify.com/album/42PNF3MKzjOVfVJnep4Ce4) | 3:32 |
-| 87 | [Mirando desde afuera](https://open.spotify.com/track/4OMlNCvyT33krYLAtFy1Rx) | [Damaris Bojor](https://open.spotify.com/artist/611RCawF857UVjTN5ttzup), [Agley](https://open.spotify.com/artist/610h9Z4AAchvlW9qbE3hrY) | [Mirando desde afuera](https://open.spotify.com/album/6P6Vgi6tDT8ZbOVwSTsiyN) | 3:23 |
-| 88 | [Empecemos a Empezar](https://open.spotify.com/track/3DGy4S1hW4LOiSXW1xFDki) | [Licenciado Cariño](https://open.spotify.com/artist/2uEHk08DPegu9Q5e0OoG1m), [José y el Toro](https://open.spotify.com/artist/5Bq8Ri1jFba5clhChG8Cex) | [Empecemos a Empezar](https://open.spotify.com/album/1DjuOKT64S3kVkajN4jFU4) | 3:20 |
+| 87 | [Empecemos a Empezar](https://open.spotify.com/track/3DGy4S1hW4LOiSXW1xFDki) | [Licenciado Cariño](https://open.spotify.com/artist/2uEHk08DPegu9Q5e0OoG1m), [José y el Toro](https://open.spotify.com/artist/5Bq8Ri1jFba5clhChG8Cex) | [Empecemos a Empezar](https://open.spotify.com/album/1DjuOKT64S3kVkajN4jFU4) | 3:20 |
+| 88 | [Mirando desde afuera](https://open.spotify.com/track/4OMlNCvyT33krYLAtFy1Rx) | [Damaris Bojor](https://open.spotify.com/artist/611RCawF857UVjTN5ttzup), [Agley](https://open.spotify.com/artist/610h9Z4AAchvlW9qbE3hrY) | [Mirando desde afuera](https://open.spotify.com/album/6P6Vgi6tDT8ZbOVwSTsiyN) | 3:23 |
 | 89 | [Lo Mejor](https://open.spotify.com/track/0rsozShCG7kkI7qFGJ086R) | [Los Rumberos](https://open.spotify.com/artist/05k3uSz8dyKtbllIY988Ip) | [Lo Mejor](https://open.spotify.com/album/32dsC61ldEAoFxbl04NkAI) | 3:05 |
-| 90 | [La Copa Rota](https://open.spotify.com/track/4tl5rhoOV51BDiQ4TIfz7o) | [La Santa Cecilia](https://open.spotify.com/artist/2FZrEn80eCoWrrkGXPLF0v) | [La Copa Rota](https://open.spotify.com/album/3drxZZ3WbobQSPlWE41EKM) | 3:09 |
+| 90 | [Compañera](https://open.spotify.com/track/4OPLWuafZDX9jQnc4gZn3y) | [Reyli Barba](https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ), [Los Rumberos](https://open.spotify.com/artist/05k3uSz8dyKtbllIY988Ip), [SanJuan](https://open.spotify.com/artist/5COk5Ii3aTVBA7DsJLlNBq) | [Compañera](https://open.spotify.com/album/5h84UO1R50sJvoPpt5EHeR) | 3:13 |
 | 91 | [Matina](https://open.spotify.com/track/50DhWeIArP5tldIMUPtaVe) | [Zuaraz](https://open.spotify.com/artist/4TtZLRWNlqoLHQXJLIU8Ch) | [Matina](https://open.spotify.com/album/22Tb1zKcJiUELDEnSRA34A) | 2:08 |
-| 92 | [Compañera](https://open.spotify.com/track/4OPLWuafZDX9jQnc4gZn3y) | [Reyli Barba](https://open.spotify.com/artist/69BUYvpG9MbjCyIZfsFdhJ), [Los Rumberos](https://open.spotify.com/artist/05k3uSz8dyKtbllIY988Ip), [SanJuan](https://open.spotify.com/artist/5COk5Ii3aTVBA7DsJLlNBq) | [Compañera](https://open.spotify.com/album/5h84UO1R50sJvoPpt5EHeR) | 3:13 |
+| 92 | [La Copa Rota](https://open.spotify.com/track/4tl5rhoOV51BDiQ4TIfz7o) | [La Santa Cecilia](https://open.spotify.com/artist/2FZrEn80eCoWrrkGXPLF0v) | [La Copa Rota](https://open.spotify.com/album/3drxZZ3WbobQSPlWE41EKM) | 3:09 |
 | 93 | [Idas y Vueltas](https://open.spotify.com/track/5Ajw26Yo7IDiwTjDva2VIr) | [Maria Mulata](https://open.spotify.com/artist/1oZNtWMNjry3xwoMamQR9Q), [Maite Hontelé](https://open.spotify.com/artist/1Pe4MoTbike2NZeexUUBrU) | [Idas y Vueltas](https://open.spotify.com/album/4V9raKN14W4W670fMeaCiO) | 3:52 |
 | 94 | [No me reproches](https://open.spotify.com/track/3dYMoXfLNJveflEypwaUeA) | [Café Quijano](https://open.spotify.com/artist/2ECP3nWC88LaFz4oQzTo3Z) | [Lo esencial de Orígenes: El Bolero](https://open.spotify.com/album/6JJJE2Mp1nfIHVdKR7C8MZ) | 2:54 |
 | 95 | [Un poema duerme en mi cama](https://open.spotify.com/track/4gP1fhi83i8ZITpokd9vqj) | [Tufic](https://open.spotify.com/artist/5vtHlotcrr5pZQUgdnozWV), [El Otro Polo](https://open.spotify.com/artist/6guLg5yfcFlYyRp4DzrEO2) | [Parada Obligatoria \(1ra Parada\)](https://open.spotify.com/album/2egjoQlWOOcvoUu0YwDfJt) | 3:30 |
 | 96 | [Caso Cerrado](https://open.spotify.com/track/5ufFr8RZTUaR6onPwL4vQb) | [Marissa Mur](https://open.spotify.com/artist/5kt4v3JNtP8svtTI8PDFOT), [Jósean Log](https://open.spotify.com/artist/1LMyTeRhjaitILs98h3MaF) | [Caso Cerrado](https://open.spotify.com/album/4QyAhMcjSCY1OjNMfIgSuq) | 3:09 |
-| 97 | [México no es nada sin ti](https://open.spotify.com/track/4cJr9Kk0Sig1ZvPVfewLR6) | [La Bruja de Texcoco](https://open.spotify.com/artist/7gnuQGVeNQv0QTjZ5QLHpu) | [México no es nada sin ti](https://open.spotify.com/album/5QGumVuYhqDMZeXjOMfeEX) | 3:27 |
-| 98 | [Por Debajo de la Mesa](https://open.spotify.com/track/3DhB2He4Zi1TQe8YqJ3167) | [Carlos Ponce](https://open.spotify.com/artist/4ff5IojFqry4841QjwULTV) | [Boleros](https://open.spotify.com/album/58MCZcbUtpCZO2AxzN6ft2) | 3:17 |
-| 99 | [Arrancando Flores](https://open.spotify.com/track/3mBGB9VB86DA220iGo9uIA) | [Escarlata](https://open.spotify.com/artist/6eDMcSQvrGt2zoVFSIwmgZ) | [Escarlata](https://open.spotify.com/album/6dHtfspjlnEwvbCoKc1NYT) | 2:30 |
-| 100 | [qué triste, qué desastre \(bolero\)](https://open.spotify.com/track/4UVaHNLL9WLObHhYpjvdJY) | [Çantamarta](https://open.spotify.com/artist/5Ayb9yqemFxECJB8LEG8ln), [Jerry Di](https://open.spotify.com/artist/7f02bxFbZIOVdSbYRNYvLT) | [nomeolvides](https://open.spotify.com/album/3RuMWGbodLpBMlUzJ2VchT) | 2:59 |
+| 97 | [Cenicero](https://open.spotify.com/track/7zUFhXRcQ9CiswkoiSGnZ9) | [Diana Meril](https://open.spotify.com/artist/2VzNlNyc9lEAKr7wjKnTlo) | [Cenicero](https://open.spotify.com/album/5iT7CyiJDHVZxOyLWlxV07) | 3:12 |
+| 98 | [qué triste, qué desastre \(bolero\)](https://open.spotify.com/track/4UVaHNLL9WLObHhYpjvdJY) | [Çantamarta](https://open.spotify.com/artist/5Ayb9yqemFxECJB8LEG8ln), [Jerry Di](https://open.spotify.com/artist/7f02bxFbZIOVdSbYRNYvLT) | [nomeolvides](https://open.spotify.com/album/3RuMWGbodLpBMlUzJ2VchT) | 2:59 |
+| 99 | [México no es nada sin ti](https://open.spotify.com/track/4cJr9Kk0Sig1ZvPVfewLR6) | [La Bruja de Texcoco](https://open.spotify.com/artist/7gnuQGVeNQv0QTjZ5QLHpu) | [México no es nada sin ti](https://open.spotify.com/album/5QGumVuYhqDMZeXjOMfeEX) | 3:27 |
+| 100 | [Por Debajo de la Mesa](https://open.spotify.com/track/3DhB2He4Zi1TQe8YqJ3167) | [Carlos Ponce](https://open.spotify.com/artist/4ff5IojFqry4841QjwULTV) | [Boleros](https://open.spotify.com/album/58MCZcbUtpCZO2AxzN6ft2) | 3:17 |
 
-Snapshot ID: `AAAAAEtl0cIowRgUkzGQXIwl4qU4dJSx`
+Snapshot ID: `AAAAAIIHl7wWQ2amVBRY44qEyPaltHHH`

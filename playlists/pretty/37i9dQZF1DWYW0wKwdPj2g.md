@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 
 > In the mood for live Christian and Gospel music? This is the one\. Cover: Kaestrings
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,911 likes - 105 songs - 15 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,009 likes - 105 songs - 15 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,4 +114,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYW0wKwdPj2g.md) - [plain]
 | 104 | [we gonna change the world \- Live at De Stanley Brothers Campus Tour](https://open.spotify.com/track/1wT4dgUWS2ZE6e5kuBHlal) | [De Stanley Brothers](https://open.spotify.com/artist/5QcpMCOrA4nVxileunNZD3) | [The Message \(Live at De stanley Brothers Campus Tour\)](https://open.spotify.com/album/2gNOh25kMUnKpxfPg19rV8) | 8:08 |
 | 105 | [Holy Ground/ Wakwetsima \- Live](https://open.spotify.com/track/4XxJCiK1tNsR7YxECqrsYQ) | [Collen Maluleke](https://open.spotify.com/artist/6JA48HBbK5Nd0PUHHRyTEm) | [The Revival \(Live\)](https://open.spotify.com/album/1d4THaTiX6HC6P3vQyGqUa) | 10:55 |
 
-Snapshot ID: `AAAAAKHQHHtHjH3FqWwNqqm83etAod7U`
+Snapshot ID: `AAAAAN/lj26XQ0ckVOMEEGFvw862CIQF`

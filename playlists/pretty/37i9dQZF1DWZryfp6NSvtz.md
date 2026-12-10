@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: STARSET
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,724 likes - 284 songs - 16 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,756 likes - 284 songs - 16 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -293,4 +293,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 283 | [Your Love](https://open.spotify.com/track/1fNKvkFoz5O2XggQCRR57G) | [swell foop](https://open.spotify.com/artist/5zQi16UXlsQxpqeIOYBu7r) | [Most Likely](https://open.spotify.com/album/1OQizYD8KIkRSmD1U3m9Vg) | 3:11 |
 | 284 | [SPIDER](https://open.spotify.com/track/6WqcZe2i6KQQNYGvf5jmTV) | [Liily](https://open.spotify.com/artist/2asx6eXv9qzj5rA0ESrdO3) | [WAX](https://open.spotify.com/album/37Wi06BEEb2kzol34pHcQY) | 3:57 |
 
-Snapshot ID: `AAAAAAkuFy/htadV/+uYVR05F+a3Ov7v`
+Snapshot ID: `AAAAABgwy6VEc+k3sr+jS1iPjUk/Ko/7`

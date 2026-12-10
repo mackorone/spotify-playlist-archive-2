@@ -908,7 +908,7 @@
     {
       "album": {
         "name": "Let Go",
-        "url": "https://open.spotify.com/album/3txlx4xfHJmt0xQjZ8p6q1"
+        "url": "https://open.spotify.com/album/3yrlP5qTICVrncMfOUDhRg"
       },
       "artists": [
         {
@@ -919,6 +919,24 @@
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 156200,
+      "name": "Let Go",
+      "url": "https://open.spotify.com/track/0Bary1wm0KXq4SaU5Cv1Co"
+    },
+    {
+      "album": {
+        "name": "Let Go",
+        "url": "https://open.spotify.com/album/3txlx4xfHJmt0xQjZ8p6q1"
+      },
+      "artists": [
+        {
+          "name": "Alex Martura",
+          "url": "https://open.spotify.com/artist/37tjt3cGt6FQPLu6IsorqP"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": "2026-12-10",
       "duration_ms": 266250,
       "name": "Let Go",
       "url": "https://open.spotify.com/track/6B4727cQxQekr0xRSofsEy"

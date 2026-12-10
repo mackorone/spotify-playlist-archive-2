@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 
 > Shiva in cover della playlist dello street rap italiano ⛓️
 
-[Spotify](https://open.spotify.com/user/spotify) - 917,201 likes - 49 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 917,167 likes - 49 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXU2naFUn37x.md) - [plain]
 | 48 | [LA SCOPO CO O' SGUARDO](https://open.spotify.com/track/4jQRIx85zOOBY07JJg61To) | [Dagood YL](https://open.spotify.com/artist/4zHxCzvTEP15QarBTgB9hw) | [DEMONIO](https://open.spotify.com/album/2VPualNpVXNRL8DajVkbP8) | 2:13 |
 | 49 | [AVIATOR \(feat\. Pitta\)](https://open.spotify.com/track/7JRX06m6COvbmgpUZDu4PL) | [Incis ZONE](https://open.spotify.com/artist/2I7HXUVJWZJ8mHJq3pOZNt), [4TheNight](https://open.spotify.com/artist/523cP8Y8ivlsc3sLEgdNTH), [Pitta](https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT) | [AVIATOR \(feat\. Pitta\)](https://open.spotify.com/album/4jlM8mTOx6eIEQf8qxxwJL) | 1:18 |
 
-Snapshot ID: `AAAAABgZ70FW6QgvxvNQMz5gdtg1bHhS`
+Snapshot ID: `AAAAADiXIu6g8SKgkEF+Bc2etpBuVKI+`

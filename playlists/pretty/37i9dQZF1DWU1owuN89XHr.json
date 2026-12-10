@@ -1,12 +1,12 @@
 {
   "description": "Historias y versos que tocan la piel. ",
-  "num_followers": 295617,
+  "num_followers": 295591,
   "original_name": "Esenciales Trova",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIesmJeX6neUkOqOzUvhdGGAm83B",
+  "snapshot_id": "AAAAAJ48s+AZ4YiJRPGS0+mB+hAYbayA",
   "tracks": [
     {
       "added_at": "2021-07-29 16:46:05",
@@ -415,8 +415,8 @@
     {
       "added_at": "2021-07-29 16:46:05",
       "album": {
-        "name": "Albanta",
-        "url": "https://open.spotify.com/album/71bflvCi5VkZBS5IV81b8M"
+        "name": "Auterretratos",
+        "url": "https://open.spotify.com/album/6D0h0IHPCoZag4aphOG7Mv"
       },
       "artists": [
         {
@@ -424,9 +424,9 @@
           "url": "https://open.spotify.com/artist/67h1eGw2OFs89l8EnaOdoS"
         }
       ],
-      "duration_ms": 297040,
-      "name": "Al Alba",
-      "url": "https://open.spotify.com/track/5zftYFI80oeA7UKfisvRUt"
+      "duration_ms": 212200,
+      "name": "De Alguna Manera",
+      "url": "https://open.spotify.com/track/7MtdhnO67fNwuF7Bes1xOh"
     },
     {
       "added_at": "2021-07-29 16:46:05",
@@ -495,8 +495,8 @@
     {
       "added_at": "2021-07-29 16:46:05",
       "album": {
-        "name": "Auterretratos",
-        "url": "https://open.spotify.com/album/6D0h0IHPCoZag4aphOG7Mv"
+        "name": "Albanta",
+        "url": "https://open.spotify.com/album/71bflvCi5VkZBS5IV81b8M"
       },
       "artists": [
         {
@@ -504,9 +504,9 @@
           "url": "https://open.spotify.com/artist/67h1eGw2OFs89l8EnaOdoS"
         }
       ],
-      "duration_ms": 212200,
-      "name": "De Alguna Manera",
-      "url": "https://open.spotify.com/track/7MtdhnO67fNwuF7Bes1xOh"
+      "duration_ms": 297040,
+      "name": "Al Alba",
+      "url": "https://open.spotify.com/track/5zftYFI80oeA7UKfisvRUt"
     },
     {
       "added_at": "2021-07-29 16:46:05",
@@ -787,22 +787,6 @@
     {
       "added_at": "2021-07-29 16:46:05",
       "album": {
-        "name": "Arde Estocolmo",
-        "url": "https://open.spotify.com/album/2wj1Bn2fDfq5o7aQadrFPE"
-      },
-      "artists": [
-        {
-          "name": "Pedro Guerra",
-          "url": "https://open.spotify.com/artist/2GrNjfw23jqL1NTopPlc6c"
-        }
-      ],
-      "duration_ms": 193875,
-      "name": "M\u00e1rgenes",
-      "url": "https://open.spotify.com/track/0QSE0jxcnhvp0yfxCmAz6r"
-    },
-    {
-      "added_at": "2021-07-29 16:46:05",
-      "album": {
         "name": "Est\u00e1s Aqu\u00ed (feat. Tania Libertad & Armando Manzanero)",
         "url": "https://open.spotify.com/album/6GhAIUmsWHKihwzCfo1c0U"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 206618,
       "name": "Est\u00e1s Aqu\u00ed (feat. Tania Libertad & Armando Manzanero)",
       "url": "https://open.spotify.com/track/7yFZQU08FsmAQl5iDOkr9i"
+    },
+    {
+      "added_at": "2021-07-29 16:46:05",
+      "album": {
+        "name": "Arde Estocolmo",
+        "url": "https://open.spotify.com/album/2wj1Bn2fDfq5o7aQadrFPE"
+      },
+      "artists": [
+        {
+          "name": "Pedro Guerra",
+          "url": "https://open.spotify.com/artist/2GrNjfw23jqL1NTopPlc6c"
+        }
+      ],
+      "duration_ms": 193875,
+      "name": "M\u00e1rgenes",
+      "url": "https://open.spotify.com/track/0QSE0jxcnhvp0yfxCmAz6r"
     },
     {
       "added_at": "2021-07-29 16:46:05",
@@ -1405,22 +1405,6 @@
       "url": "https://open.spotify.com/track/0Sp3VjpbsMuMv72CHBuQFc"
     },
     {
-      "added_at": "2021-07-29 16:46:05",
-      "album": {
-        "name": "Escarlata",
-        "url": "https://open.spotify.com/album/3TWcdcy2vPnaIXmDYfCpj0"
-      },
-      "artists": [
-        {
-          "name": "Edgar Oceransky",
-          "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
-        }
-      ],
-      "duration_ms": 216035,
-      "name": "Ella es un Volc\u00e1n",
-      "url": "https://open.spotify.com/track/7jXYvUbqMQHLBDn12Yruxp"
-    },
-    {
       "added_at": "2021-10-26 03:29:04",
       "album": {
         "name": "Vagamundo",
@@ -1451,6 +1435,22 @@
       "duration_ms": 279440,
       "name": "Alfonsina y el Mar",
       "url": "https://open.spotify.com/track/4QknKPpA2m8Yw8vQimkKHQ"
+    },
+    {
+      "added_at": "2021-07-29 16:46:05",
+      "album": {
+        "name": "Juro",
+        "url": "https://open.spotify.com/album/34eOeoTPpnB8xQMKCv6dN8"
+      },
+      "artists": [
+        {
+          "name": "Edgar Oceransky",
+          "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
+        }
+      ],
+      "duration_ms": 222783,
+      "name": "Juro",
+      "url": "https://open.spotify.com/track/3uGbe1nJQcC8nWoQ03Ebuf"
     },
     {
       "added_at": "2021-07-29 16:46:05",
@@ -1491,22 +1491,6 @@
     {
       "added_at": "2021-07-29 16:46:05",
       "album": {
-        "name": "Juro",
-        "url": "https://open.spotify.com/album/34eOeoTPpnB8xQMKCv6dN8"
-      },
-      "artists": [
-        {
-          "name": "Edgar Oceransky",
-          "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
-        }
-      ],
-      "duration_ms": 222783,
-      "name": "Juro",
-      "url": "https://open.spotify.com/track/3uGbe1nJQcC8nWoQ03Ebuf"
-    },
-    {
-      "added_at": "2021-07-29 16:46:05",
-      "album": {
         "name": "1978-1988",
         "url": "https://open.spotify.com/album/4NquOcku810JUHEDBv2YHy"
       },
@@ -1535,6 +1519,22 @@
       "duration_ms": 264946,
       "name": "Lo Mejor Que Hay En Mi Vida",
       "url": "https://open.spotify.com/track/4Z1A6CF9EumHQuz9vaogdf"
+    },
+    {
+      "added_at": "2021-07-29 16:46:05",
+      "album": {
+        "name": "Escarlata",
+        "url": "https://open.spotify.com/album/3TWcdcy2vPnaIXmDYfCpj0"
+      },
+      "artists": [
+        {
+          "name": "Edgar Oceransky",
+          "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
+        }
+      ],
+      "duration_ms": 233125,
+      "name": "Cu\u00e9ntame",
+      "url": "https://open.spotify.com/track/4W7WkBcU2lucZ3idMydUS3"
     },
     {
       "added_at": "2021-07-29 16:46:05",
@@ -1607,22 +1607,6 @@
     {
       "added_at": "2021-07-29 16:46:05",
       "album": {
-        "name": "Escarlata",
-        "url": "https://open.spotify.com/album/3TWcdcy2vPnaIXmDYfCpj0"
-      },
-      "artists": [
-        {
-          "name": "Edgar Oceransky",
-          "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
-        }
-      ],
-      "duration_ms": 233125,
-      "name": "Cu\u00e9ntame",
-      "url": "https://open.spotify.com/track/4W7WkBcU2lucZ3idMydUS3"
-    },
-    {
-      "added_at": "2021-07-29 16:46:05",
-      "album": {
         "name": "Alfonsina y el mar",
         "url": "https://open.spotify.com/album/5xdeYhxDcLbjtENmpVla9L"
       },
@@ -1635,6 +1619,26 @@
       "duration_ms": 292987,
       "name": "Alfonsina y el mar",
       "url": "https://open.spotify.com/track/4E1WiDbcYl6HkzrWzB9tFy"
+    },
+    {
+      "added_at": "2021-07-29 16:46:05",
+      "album": {
+        "name": "S\u00f3lo / Ni Tan S\u00f3lo 2",
+        "url": "https://open.spotify.com/album/4nB4bxKtBnl30ZhYLs6o6T"
+      },
+      "artists": [
+        {
+          "name": "Edgar Oceransky",
+          "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
+        },
+        {
+          "name": "Ra\u00fal Ornelas",
+          "url": "https://open.spotify.com/artist/3C6Jn2YYPlZoe7pBPQl845"
+        }
+      ],
+      "duration_ms": 245413,
+      "name": "El Manual de Lo Prohibido",
+      "url": "https://open.spotify.com/track/4ZigeFK2QTarNLSLallsti"
     },
     {
       "added_at": "2021-07-29 16:46:05",
@@ -1671,22 +1675,18 @@
     {
       "added_at": "2021-07-29 16:46:05",
       "album": {
-        "name": "S\u00f3lo / Ni Tan S\u00f3lo 2",
-        "url": "https://open.spotify.com/album/4nB4bxKtBnl30ZhYLs6o6T"
+        "name": "Escarlata",
+        "url": "https://open.spotify.com/album/3TWcdcy2vPnaIXmDYfCpj0"
       },
       "artists": [
         {
           "name": "Edgar Oceransky",
           "url": "https://open.spotify.com/artist/6genEcweKnEZ92TZvdeLFl"
-        },
-        {
-          "name": "Ra\u00fal Ornelas",
-          "url": "https://open.spotify.com/artist/3C6Jn2YYPlZoe7pBPQl845"
         }
       ],
-      "duration_ms": 245413,
-      "name": "El Manual de Lo Prohibido",
-      "url": "https://open.spotify.com/track/4ZigeFK2QTarNLSLallsti"
+      "duration_ms": 216035,
+      "name": "Ella es un Volc\u00e1n",
+      "url": "https://open.spotify.com/track/7jXYvUbqMQHLBDn12Yruxp"
     },
     {
       "added_at": "2021-07-29 16:46:05",

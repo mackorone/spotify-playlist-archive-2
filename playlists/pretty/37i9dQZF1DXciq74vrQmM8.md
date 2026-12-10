@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXciq74vrQmM8.md) - [plain]
 
 > welcome to our universe ft\. yeule
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,091,475 likes - 80 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,091,444 likes - 80 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXciq74vrQmM8.md) - [plain]
 | 79 | [Bad Dog](https://open.spotify.com/track/0OiIkiaS11BG7LAns0IHgl) | [Westislonely](https://open.spotify.com/artist/4aLDZqT6rZaIMWRtXaCH69) | [Bad Dog](https://open.spotify.com/album/0EnU1PTVHSsqVyCfkGpPyE) | 3:25 |
 | 80 | [I STILL KNOW YOU](https://open.spotify.com/track/73G7FMzRimBDLnuZ9v72M1) | [KiNG MALA](https://open.spotify.com/artist/5Lz5CnywFeg4Rs4l76OtG2) | [And You Who Drowned in the Grief of a Golden Thing \(The Director's Cut\)](https://open.spotify.com/album/14boQaEdORXEpj4CJNvepV) | 3:54 |
 
-Snapshot ID: `AAAAACocfY7+/QUF1KQMCte1hgSkzmuw`
+Snapshot ID: `AAAAAHtEXDURO4+n+Zbc+R6KjS8Bnv37`

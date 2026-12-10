@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYVURwQHUqnN.md) - [plain]
 
 > Photo : Jul
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,148,914 likes - 50 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,148,800 likes - 50 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYVURwQHUqnN.md) - [plain]
 | 49 | [Pas satisfait](https://open.spotify.com/track/6V8Cjmmy7p1snZecFu4s7V) | [Graya](https://open.spotify.com/artist/6AmKZ6kQdFR64iIiUsRMHT) | [Richesse et Sacrifice](https://open.spotify.com/album/5hyo6rwMbLuPxRCVu3EVtM) | 2:41 |
 | 50 | [Je reste seul](https://open.spotify.com/track/3oCciZWVkoP9y5xkzyeoi9) | [Nada](https://open.spotify.com/artist/3ITEeeUF199eEtg4xg3mzB) | [Je reste seul](https://open.spotify.com/album/1P4fMDWMaJrXGUPeoG3exx) | 2:58 |
 
-Snapshot ID: `AAAAAO2Hnfty7Tq4/76SI86GSp72Ip0N`
+Snapshot ID: `AAAAADQ5GmAADpx65BqRU4C0Q3cw9xps`

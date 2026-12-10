@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTU63finroJM.md) - [plain]
 
 > Best RADAR tracks from 2026 as determined by our editors\. Cover: ADÉLA
 
-[Spotify](https://open.spotify.com/user/spotify) - 88,797 likes - 64 songs - 3 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 88,828 likes - 64 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,4 +73,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTU63finroJM.md) - [plain]
 | 63 | [all in](https://open.spotify.com/track/4W5XTCtji4ew31hQm0p9Zf) | [pami](https://open.spotify.com/artist/4cC1AQC0SUwmemy2FHBST8) | [all in](https://open.spotify.com/album/1fLw3tbWVz3Zk0k80C7uaj) | 3:46 |
 | 64 | [Nonchalant \(ไม่แยแส\)](https://open.spotify.com/track/7kFGuvFN7jNwxlA8FjmHcw) | [JustmineNika](https://open.spotify.com/artist/3qsG1NIop7eqpcnbYdZpL0) | [Nonchalant \(ไม่แยแส\)](https://open.spotify.com/album/0MaqBB0QddQBX63ptGqE9K) | 3:32 |
 
-Snapshot ID: `AAAAAPcXVyQFq56iIU+vxi4B9oellpyo`
+Snapshot ID: `AAAAALEEz7/W/78Kk0yWpXzgvud1BCiB`

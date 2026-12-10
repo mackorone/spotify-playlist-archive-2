@@ -1,12 +1,12 @@
 {
   "description": "The best from Britain's vibrant scene. Cover: Moses Boyd",
-  "num_followers": 339163,
+  "num_followers": 339176,
   "original_name": "Jazz UK",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFzvLSV/TZUvvsoNLeTKfdkGeEjC",
+  "snapshot_id": "AAAAAESN2ql5/mcvIxwPdidm4jkylbSN",
   "tracks": [
     {
       "added_at": "2026-10-30 00:00:20",
@@ -843,18 +843,18 @@
     {
       "added_at": "2026-10-30 00:00:20",
       "album": {
-        "name": "Eyes On Us",
-        "url": "https://open.spotify.com/album/1WvPx3iKweoLPne95JKyMz"
+        "name": "Soften",
+        "url": "https://open.spotify.com/album/0bDHHs74NH4n7Ta8TwfzlP"
       },
       "artists": [
         {
-          "name": "IFULKI",
-          "url": "https://open.spotify.com/artist/5R4QEGd2PqiDdBQjcsaR0T"
+          "name": "Laura Misch",
+          "url": "https://open.spotify.com/artist/0NrVrf231eji48nhNUJTXe"
         }
       ],
-      "duration_ms": 183762,
-      "name": "Eyes On Us",
-      "url": "https://open.spotify.com/track/4fpREBvPFKAuSqdp1pK9HJ"
+      "duration_ms": 251041,
+      "name": "Soften",
+      "url": "https://open.spotify.com/track/3X9yLXt2yAbeCwTUc6dyVU"
     },
     {
       "added_at": "2026-10-30 00:00:20",
@@ -875,18 +875,18 @@
     {
       "added_at": "2026-10-30 00:00:20",
       "album": {
-        "name": "Soften",
-        "url": "https://open.spotify.com/album/0bDHHs74NH4n7Ta8TwfzlP"
+        "name": "Eyes On Us",
+        "url": "https://open.spotify.com/album/1WvPx3iKweoLPne95JKyMz"
       },
       "artists": [
         {
-          "name": "Laura Misch",
-          "url": "https://open.spotify.com/artist/0NrVrf231eji48nhNUJTXe"
+          "name": "IFULKI",
+          "url": "https://open.spotify.com/artist/5R4QEGd2PqiDdBQjcsaR0T"
         }
       ],
-      "duration_ms": 251041,
-      "name": "Soften",
-      "url": "https://open.spotify.com/track/3X9yLXt2yAbeCwTUc6dyVU"
+      "duration_ms": 183762,
+      "name": "Eyes On Us",
+      "url": "https://open.spotify.com/track/4fpREBvPFKAuSqdp1pK9HJ"
     },
     {
       "added_at": "2026-10-30 00:00:20",
@@ -1027,26 +1027,6 @@
     {
       "added_at": "2026-10-30 00:00:20",
       "album": {
-        "name": "Cali",
-        "url": "https://open.spotify.com/album/0Yj5zhtDAOsEX8Ttvf0ezI"
-      },
-      "artists": [
-        {
-          "name": "Ife Ogunjobi",
-          "url": "https://open.spotify.com/artist/2nkMktddAGCSVHJlsO6eUK"
-        },
-        {
-          "name": "Samm Henshaw",
-          "url": "https://open.spotify.com/artist/1Q2mS59tFYLm2KGFoCgWN4"
-        }
-      ],
-      "duration_ms": 175247,
-      "name": "Cali",
-      "url": "https://open.spotify.com/track/0QLMIFB1tGQBQ3HlGVKWsp"
-    },
-    {
-      "added_at": "2026-10-30 00:00:20",
-      "album": {
         "name": "Pinch",
         "url": "https://open.spotify.com/album/4dcQ7NEJlOUFp5mkYnP8QD"
       },
@@ -1063,6 +1043,26 @@
       "duration_ms": 277200,
       "name": "Pinch",
       "url": "https://open.spotify.com/track/2oBc2lx30NnvvNmRsm8J2f"
+    },
+    {
+      "added_at": "2026-10-30 00:00:20",
+      "album": {
+        "name": "Cali",
+        "url": "https://open.spotify.com/album/0Yj5zhtDAOsEX8Ttvf0ezI"
+      },
+      "artists": [
+        {
+          "name": "Ife Ogunjobi",
+          "url": "https://open.spotify.com/artist/2nkMktddAGCSVHJlsO6eUK"
+        },
+        {
+          "name": "Samm Henshaw",
+          "url": "https://open.spotify.com/artist/1Q2mS59tFYLm2KGFoCgWN4"
+        }
+      ],
+      "duration_ms": 175247,
+      "name": "Cali",
+      "url": "https://open.spotify.com/track/0QLMIFB1tGQBQ3HlGVKWsp"
     },
     {
       "added_at": "2026-10-30 00:00:20",
@@ -1135,6 +1135,22 @@
     {
       "added_at": "2026-10-30 00:00:20",
       "album": {
+        "name": "Kismet",
+        "url": "https://open.spotify.com/album/49H3UEmVZXpJwCIEg7eq48"
+      },
+      "artists": [
+        {
+          "name": "CROOKS INC.",
+          "url": "https://open.spotify.com/artist/50HRK8mAnUhlSOOp7MgZxp"
+        }
+      ],
+      "duration_ms": 188449,
+      "name": "Change",
+      "url": "https://open.spotify.com/track/2uv3a1ldsRDax1xAldu0Tw"
+    },
+    {
+      "added_at": "2026-10-30 00:00:20",
+      "album": {
         "name": "Day x2 (feat. MIKE & Marco Bernardis)",
         "url": "https://open.spotify.com/album/11BEsLzTeQyffuSXa3W6Fe"
       },
@@ -1155,22 +1171,6 @@
       "duration_ms": 199613,
       "name": "Day x2 (feat. MIKE & Marco Bernardis)",
       "url": "https://open.spotify.com/track/0IHLe0jsqkQokL1At1vwBS"
-    },
-    {
-      "added_at": "2026-10-30 00:00:20",
-      "album": {
-        "name": "Kismet",
-        "url": "https://open.spotify.com/album/49H3UEmVZXpJwCIEg7eq48"
-      },
-      "artists": [
-        {
-          "name": "CROOKS INC.",
-          "url": "https://open.spotify.com/artist/50HRK8mAnUhlSOOp7MgZxp"
-        }
-      ],
-      "duration_ms": 188449,
-      "name": "Change",
-      "url": "https://open.spotify.com/track/2uv3a1ldsRDax1xAldu0Tw"
     },
     {
       "added_at": "2026-10-30 00:00:20",
@@ -1251,34 +1251,18 @@
     {
       "added_at": "2026-10-30 00:00:20",
       "album": {
-        "name": "Never Gonna Be A Boxer",
-        "url": "https://open.spotify.com/album/7rtY9Btpo8FbCMtKhCocNs"
+        "name": "balance",
+        "url": "https://open.spotify.com/album/5JXZK9UfkbChAMN0zyKmtk"
       },
       "artists": [
         {
-          "name": "Knats",
-          "url": "https://open.spotify.com/artist/0l2OFUKz7eXLlPfO1LrGt7"
+          "name": "cktrl",
+          "url": "https://open.spotify.com/artist/2eO4klJg324zroGqnBkqk3"
         }
       ],
-      "duration_ms": 372644,
-      "name": "Never Gonna Be A Boxer",
-      "url": "https://open.spotify.com/track/38d90hGqh10VeQXDmlbYcE"
-    },
-    {
-      "added_at": "2026-10-30 00:00:20",
-      "album": {
-        "name": "Where We're Calling From",
-        "url": "https://open.spotify.com/album/1qoedtHskQaRmtVLswk7N7"
-      },
-      "artists": [
-        {
-          "name": "Orchard",
-          "url": "https://open.spotify.com/artist/1VOK0qiCsKHkdblP97zcMd"
-        }
-      ],
-      "duration_ms": 248432,
-      "name": "Moonlight",
-      "url": "https://open.spotify.com/track/5NLxA4kDzcKlKgYLpQ3DSZ"
+      "duration_ms": 174537,
+      "name": "balance",
+      "url": "https://open.spotify.com/track/1UbFmeNiUpZUvVuLq2j8nu"
     },
     {
       "added_at": "2026-10-30 00:00:20",
@@ -1307,18 +1291,34 @@
     {
       "added_at": "2026-10-30 00:00:20",
       "album": {
-        "name": "balance",
-        "url": "https://open.spotify.com/album/5JXZK9UfkbChAMN0zyKmtk"
+        "name": "Never Gonna Be A Boxer",
+        "url": "https://open.spotify.com/album/7rtY9Btpo8FbCMtKhCocNs"
       },
       "artists": [
         {
-          "name": "cktrl",
-          "url": "https://open.spotify.com/artist/2eO4klJg324zroGqnBkqk3"
+          "name": "Knats",
+          "url": "https://open.spotify.com/artist/0l2OFUKz7eXLlPfO1LrGt7"
         }
       ],
-      "duration_ms": 174537,
-      "name": "balance",
-      "url": "https://open.spotify.com/track/1UbFmeNiUpZUvVuLq2j8nu"
+      "duration_ms": 372644,
+      "name": "Never Gonna Be A Boxer",
+      "url": "https://open.spotify.com/track/38d90hGqh10VeQXDmlbYcE"
+    },
+    {
+      "added_at": "2026-10-30 00:00:20",
+      "album": {
+        "name": "Where We're Calling From",
+        "url": "https://open.spotify.com/album/1qoedtHskQaRmtVLswk7N7"
+      },
+      "artists": [
+        {
+          "name": "Orchard",
+          "url": "https://open.spotify.com/artist/1VOK0qiCsKHkdblP97zcMd"
+        }
+      ],
+      "duration_ms": 248432,
+      "name": "Moonlight",
+      "url": "https://open.spotify.com/track/5NLxA4kDzcKlKgYLpQ3DSZ"
     },
     {
       "added_at": "2026-10-30 00:00:20",

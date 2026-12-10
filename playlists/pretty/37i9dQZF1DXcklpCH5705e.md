@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 
 > Hotpot & HOTPOP 我們都愛！新鮮滾熱辣 Mando\-HOTpop track ! Cover: 徐佳瑩LaLa Hsu
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,839 likes - 75 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,834 likes - 75 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcklpCH5705e.md) - [plain]
 | 74 | [我墜落你自由](https://open.spotify.com/track/2NqWjIezRyoERdDH5hupfy) | [Andrew Tan](https://open.spotify.com/artist/5AhK8gDgOZT7lE1UlbyF1c) | [我墜落你自由](https://open.spotify.com/album/3R4kQKu9hP6kQyRUCyWMKQ) | 3:47 |
 | 75 | [原諒我離開](https://open.spotify.com/track/0c7kCBNDlH0xuqg3PPqgAS) | [GBOYSWAG](https://open.spotify.com/artist/2QOj4jFuDei3DWSkDHfWTm) | [原諒我離開](https://open.spotify.com/album/7GoM5D9FmX99yNufCuf8By) | 2:49 |
 
-Snapshot ID: `AAAAAP4XRNoCVDMyasNi4fKy1gVUdSVH`
+Snapshot ID: `AAAAALSyHmydeCZ0JdEtToea3Oghjk3E`

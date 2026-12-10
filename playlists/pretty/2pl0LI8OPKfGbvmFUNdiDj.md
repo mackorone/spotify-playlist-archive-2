@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 
 > Hand\-picked songs by unsigned bands and independent artists\. Updated Daily.
 
-[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,418 likes - 55 songs - 3 hr 11 min
+[pma4real](https://open.spotify.com/user/jasonwaroff) - 1,423 likes - 58 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,5 +63,8 @@ pretty - [cumulative](/playlists/cumulative/2pl0LI8OPKfGbvmFUNdiDj.md) - [plain]
 | 53 | [Long Way Back](https://open.spotify.com/track/5KzTKN4TB4pPsMLQMuzUAr) | [Sweet Electric](https://open.spotify.com/artist/2I2JaAstxZhlU1fmnRZSEm) | [Long Way Back](https://open.spotify.com/album/69LFgCAV86GGkkVkBABtTG) | 3:52 |
 | 54 | [Funny Pills](https://open.spotify.com/track/6ZwQXmc58Zhg4epKm6S1Dd) | [Nayla Salzmann](https://open.spotify.com/artist/41J6ppdYoUtSogli4x9Jxo) | [home ANYMORE](https://open.spotify.com/album/17LlS0edP2jyVRe1D73Hjs) | 3:35 |
 | 55 | [Suona](https://open.spotify.com/track/6dgDvISIgviDZUTsj1GKEP) | [Johnny Freak](https://open.spotify.com/artist/7H0nJ5zwaSVs6GJ1bivNKZ) | [Suona](https://open.spotify.com/album/4zafOs6GpDjdFT82psIV16) | 4:29 |
+| 56 | [Faded Frame](https://open.spotify.com/track/7cp30T4Tq9svGTTdC3zpc6) | [Jack Dahlqvist](https://open.spotify.com/artist/3J2oT5Sue8H2uhUVDvw1bI) | [Faded Frame](https://open.spotify.com/album/7oIHG7kk5S9199mAIv5FWF) | 3:31 |
+| 57 | [Forget\-Me\-Not](https://open.spotify.com/track/0oGA4vdW816Yx0hRbKOsB1) | [Beach Of Diamonds](https://open.spotify.com/artist/79oochOGUxGcTYLQtJh7Pc) | [Forget\-Me\-Not](https://open.spotify.com/album/3hTIA1NpCyxxro5aT8TTxo) | 2:59 |
+| 58 | [strange!](https://open.spotify.com/track/1ghrdMu33eFpiGQlxEm4kW) | [Wavediffraction](https://open.spotify.com/artist/76q0NXdh3xAMgtSVhmpHpd) | [strange!](https://open.spotify.com/album/3dCR2wuIZsgHtpRSaicUlt) | 2:14 |
 
-Snapshot ID: `AAAE0F0tlH5/jh2HTpUPQXtWdf1xITvR`
+Snapshot ID: `AAAE07P6doPh6thwXUnfIrrd1+Ogd1y8`

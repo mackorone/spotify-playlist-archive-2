@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxStm5ni6tl.md) - [plain]
 
 > The best new music by independent artists and labels in Canada\. Updates every week\. Cover: Etienne Dufresne, Artwork: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,680 likes - 49 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,683 likes - 49 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxStm5ni6tl.md) - [plain]
 | 48 | [Give You Flowers](https://open.spotify.com/track/0GzPrpPNALa2HdzbpzDriP) | [Jasmine Kiara](https://open.spotify.com/artist/2kGdlxpCZxXsqJ9d5BqD5f) | [Baby, Is That You?](https://open.spotify.com/album/5GwOVIIj9fcvDc1o4a0uNX) | 2:27 |
 | 49 | [Keep It Together](https://open.spotify.com/track/5ByocDaHLsuz8TPjCbPvDc) | [Brandi Vezina](https://open.spotify.com/artist/4y3FWeoOu53s9YtdagtFdy) | [Keep It Together](https://open.spotify.com/album/2gnQWtpFeJsCKgBhKFrymh) | 3:46 |
 
-Snapshot ID: `AAAAAI4n/5nddyeLVP0+eJIQzDq14xYY`
+Snapshot ID: `AAAAAIZ1N0Nh+Rxj+3+6gl/bKbwiY0MP`

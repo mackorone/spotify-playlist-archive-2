@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXgtgITTKvYl.md) - [plain]
 
 > A collection of the best recent Prog Rock tracks\. Cover: Pink Floyd
 
-[Spotify](https://open.spotify.com/user/spotify) - 142,083 likes - 75 songs - 8 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 142,137 likes - 75 songs - 8 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXgtgITTKvYl.md) - [plain]
 | 74 | [The Spiral](https://open.spotify.com/track/2u6YcnSfdT316a3BvBNHeg) | [Long Distance Calling](https://open.spotify.com/artist/3SiCxhceGZgzusCLHd4Zz6) | [The Spiral](https://open.spotify.com/album/4Jy9gUq15gQmITGxDllHYc) | 6:13 |
 | 75 | [Scattering Like Flies](https://open.spotify.com/track/2ns0HPsoqZebb2OGPgoyWz) | [The Pineapple Thief](https://open.spotify.com/artist/4lrBMUSk8PiNnCEZfsmPAk) | [Far and Wide](https://open.spotify.com/album/4RKFxREh8GmCTshkaA9m1o) | 6:36 |
 
-Snapshot ID: `AAAAAChZc1deJ/GYXD//CVLnZU2VVOo7`
+Snapshot ID: `AAAAAN707k/5mRUCalj+zlCIFgIcXlXK`

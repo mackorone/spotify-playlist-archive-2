@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXHyhanaNMoy.md) - [plain]
 
 > Motion & good vibes! Cover: Idaly
 
-[Spotify](https://open.spotify.com/user/spotify) - 333,351 likes - 70 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 333,322 likes - 70 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXHyhanaNMoy.md) - [plain]
 | 69 | [Obsesíon](https://open.spotify.com/track/0fBteXpHd8vCMptP4YLtTi) | [Team Rush Hour](https://open.spotify.com/artist/3GV34zJlfaSxsr8YZ1zEbP), [KARYO](https://open.spotify.com/artist/5axX3V9XC7KOWoquBOdA59) | [Obsesión](https://open.spotify.com/album/2S8bpFQn8cc2yl6EQKhWHi) | 3:16 |
 | 70 | [Fashionweek](https://open.spotify.com/track/3AsS2rFZd9yvysDmPIXkDk) | [Lil Kleine](https://open.spotify.com/artist/3AlRiyjMywTVNzTcHbf9QT), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [F\*CK KLEINE](https://open.spotify.com/album/0uaSqnvZNTvMPspvhjk1E7) | 2:29 |
 
-Snapshot ID: `AAAAAL+4OugfNx57GX3l+Pv5+JNjeSiL`
+Snapshot ID: `AAAAAMbzBYQezX1FNhEMWTcBzqWwv1dd`

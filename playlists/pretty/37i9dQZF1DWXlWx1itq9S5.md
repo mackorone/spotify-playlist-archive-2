@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXlWx1itq9S5.md) - [plain]
 
 > <a href="https://www.youtube.com/live/Ym\_hXcGJM7w"> Activa la notificación para el Livestream aquí</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 189,435 likes - 55 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 189,514 likes - 55 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,4 +64,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXlWx1itq9S5.md) - [plain]
 | 54 | [Valores del West](https://open.spotify.com/track/7yi7Pek2ChHY0y5FgHjG1b) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Foking](https://open.spotify.com/artist/60n2WytJgR3JHkeqJxZQrm) | [Valores del West](https://open.spotify.com/album/1LR5PVfJEQo3j0cQLnHTFi) | 3:22 |
 | 55 | [Bajo De La Piel](https://open.spotify.com/track/3sc0Wv64rOuIRVkQO7rrer) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3) | [La Vida Era Más Corta](https://open.spotify.com/album/0sQR1p7NyAUqMPmWdZ6UBd) | 2:48 |
 
-Snapshot ID: `AAAAAG7s98wZedaIrWENY+dqf0xCMORl`
+Snapshot ID: `AAAAAC+6+Cm8XGQyVQ7g0rxhew5DcdXm`

@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Fc6dTpvGAz.md) - [plain]
 
 > Grotesquely thrilling fiction.
 
-[Spotify](https://open.spotify.com/user/spotify) - 585 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 586 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAANm5Ljjkb6wuaO+nTP5PZ8uXFiT7`
+Snapshot ID: `AAAAALM7GPt0bE2hV7EsSOqMQv0kUdhY`

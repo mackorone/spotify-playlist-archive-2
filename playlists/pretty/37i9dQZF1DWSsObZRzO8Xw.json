@@ -1,12 +1,12 @@
 {
   "description": "Complex rhythms and mesmerizing loops. Cover: Elephant Gym",
-  "num_followers": 229249,
+  "num_followers": 229295,
   "original_name": "Math Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHyuqSfyTsRRr/6exKKQb0SbvikC",
+  "snapshot_id": "AAAAACQRlkk/2x4QYSRFCIfk84s8daAk",
   "tracks": [
     {
       "added_at": "2026-11-26 11:19:04",
@@ -267,22 +267,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Newborn Sun",
-        "url": "https://open.spotify.com/album/6gDHF6BrncxR8UlIuvfUpT"
-      },
-      "artists": [
-        {
-          "name": "Chon",
-          "url": "https://open.spotify.com/artist/2JFljHPanIjYy2QqfNYvC0"
-        }
-      ],
-      "duration_ms": 172437,
-      "name": "Bubble Dream",
-      "url": "https://open.spotify.com/track/0mnyjCNu9XUi5dv0JD3UqM"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Young Mountain",
         "url": "https://open.spotify.com/album/4In2V4QylBdWT8HJ0dLDw5"
       },
@@ -295,6 +279,22 @@
       "duration_ms": 293173,
       "name": "Quiet",
       "url": "https://open.spotify.com/track/4llDF3RuBQYj2nkjTCJY4w"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Newborn Sun",
+        "url": "https://open.spotify.com/album/6gDHF6BrncxR8UlIuvfUpT"
+      },
+      "artists": [
+        {
+          "name": "Chon",
+          "url": "https://open.spotify.com/artist/2JFljHPanIjYy2QqfNYvC0"
+        }
+      ],
+      "duration_ms": 172437,
+      "name": "Bubble Dream",
+      "url": "https://open.spotify.com/track/0mnyjCNu9XUi5dv0JD3UqM"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -511,22 +511,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Home Alone",
-        "url": "https://open.spotify.com/album/4InJztZgp2sTfqULyMZE1U"
-      },
-      "artists": [
-        {
-          "name": "Totorro",
-          "url": "https://open.spotify.com/artist/470SGea4tIbGLTpKcYJfLx"
-        }
-      ],
-      "duration_ms": 212016,
-      "name": "Chevalier Bulltoe",
-      "url": "https://open.spotify.com/track/6SBxee2sZTBLCfNZYz0lww"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Time Will Die and Love Will Bury It",
         "url": "https://open.spotify.com/album/6VZQ25XyT12V0wH7oai4cG"
       },
@@ -539,6 +523,22 @@
       "duration_ms": 232493,
       "name": "Aftermath",
       "url": "https://open.spotify.com/track/60qzUWBoLLARs9B82yD346"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Home Alone",
+        "url": "https://open.spotify.com/album/4InJztZgp2sTfqULyMZE1U"
+      },
+      "artists": [
+        {
+          "name": "Totorro",
+          "url": "https://open.spotify.com/artist/470SGea4tIbGLTpKcYJfLx"
+        }
+      ],
+      "duration_ms": 212016,
+      "name": "Chevalier Bulltoe",
+      "url": "https://open.spotify.com/track/6SBxee2sZTBLCfNZYz0lww"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "American Don",
-        "url": "https://open.spotify.com/album/3y1aPtqR1BkUXAaOUoDCRo"
-      },
-      "artists": [
-        {
-          "name": "Don Caballero",
-          "url": "https://open.spotify.com/artist/30h1cDhDvSG9RZlfBHmt9C"
-        }
-      ],
-      "duration_ms": 283213,
-      "name": "Fire Back About Your New Baby's Sex",
-      "url": "https://open.spotify.com/track/01VhYbUIdJABCY4Ceupxbn"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Friends",
         "url": "https://open.spotify.com/album/57bo48KRDqNLZv0Yycsjj1"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 175057,
       "name": "Pineapple",
       "url": "https://open.spotify.com/track/2lyO4Da4ZPbK8cpC2eo3CQ"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "American Don",
+        "url": "https://open.spotify.com/album/3y1aPtqR1BkUXAaOUoDCRo"
+      },
+      "artists": [
+        {
+          "name": "Don Caballero",
+          "url": "https://open.spotify.com/artist/30h1cDhDvSG9RZlfBHmt9C"
+        }
+      ],
+      "duration_ms": 283213,
+      "name": "Fire Back About Your New Baby's Sex",
+      "url": "https://open.spotify.com/track/01VhYbUIdJABCY4Ceupxbn"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -947,18 +947,18 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "So\u00f1\u00e9 Que Era Inmortal",
-        "url": "https://open.spotify.com/album/6FOOuMn5cGYKDnzJA4gD1d"
+        "name": "Get In Losers, We\u2019re Going to Eternal Damnation",
+        "url": "https://open.spotify.com/album/4c2Nq7XkRFNISEOZ9uYrbc"
       },
       "artists": [
         {
-          "name": "Cataratas en Siberia",
-          "url": "https://open.spotify.com/artist/6BU30hGWYhYs61mYBgNdUf"
+          "name": "Forests",
+          "url": "https://open.spotify.com/artist/2ew0XBmcP0n50UWzVVQygC"
         }
       ],
-      "duration_ms": 183500,
-      "name": "So\u00f1\u00e9 Que Era Inmortal",
-      "url": "https://open.spotify.com/track/1EOhdsBO0gMfAwgIocLZEZ"
+      "duration_ms": 183286,
+      "name": "Saint Loser",
+      "url": "https://open.spotify.com/track/4E1L60kHbxTpsHx0AKocTF"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -995,18 +995,18 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Get In Losers, We\u2019re Going to Eternal Damnation",
-        "url": "https://open.spotify.com/album/4c2Nq7XkRFNISEOZ9uYrbc"
+        "name": "If It Hadn't Ended Then, It Would've Ended Now (2023)",
+        "url": "https://open.spotify.com/album/4Ft3QViqXzQtEi7pScuGg3"
       },
       "artists": [
         {
-          "name": "Forests",
-          "url": "https://open.spotify.com/artist/2ew0XBmcP0n50UWzVVQygC"
+          "name": "The Year End",
+          "url": "https://open.spotify.com/artist/3TAbCYRVx4d1HX3BNfK4KR"
         }
       ],
-      "duration_ms": 183286,
-      "name": "Saint Loser",
-      "url": "https://open.spotify.com/track/4E1L60kHbxTpsHx0AKocTF"
+      "duration_ms": 266000,
+      "name": "If It Hadn't Ended Then, It Would've Ended Now - 2023",
+      "url": "https://open.spotify.com/track/6VRllAKog8Hlnv4IG7iW1x"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1027,18 +1027,18 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "If It Hadn't Ended Then, It Would've Ended Now (2023)",
-        "url": "https://open.spotify.com/album/4Ft3QViqXzQtEi7pScuGg3"
+        "name": "So\u00f1\u00e9 Que Era Inmortal",
+        "url": "https://open.spotify.com/album/6FOOuMn5cGYKDnzJA4gD1d"
       },
       "artists": [
         {
-          "name": "The Year End",
-          "url": "https://open.spotify.com/artist/3TAbCYRVx4d1HX3BNfK4KR"
+          "name": "Cataratas en Siberia",
+          "url": "https://open.spotify.com/artist/6BU30hGWYhYs61mYBgNdUf"
         }
       ],
-      "duration_ms": 266000,
-      "name": "If It Hadn't Ended Then, It Would've Ended Now - 2023",
-      "url": "https://open.spotify.com/track/6VRllAKog8Hlnv4IG7iW1x"
+      "duration_ms": 183500,
+      "name": "So\u00f1\u00e9 Que Era Inmortal",
+      "url": "https://open.spotify.com/track/1EOhdsBO0gMfAwgIocLZEZ"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1143,22 +1143,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "51\u00b031'47\"S 58\u00b007'44\"W",
-        "url": "https://open.spotify.com/album/6G3EKAe7lqV1xYaLGxow6O"
-      },
-      "artists": [
-        {
-          "name": "Puerto Austral",
-          "url": "https://open.spotify.com/artist/4PeFo2mhFvz9CeURn4nQ5o"
-        }
-      ],
-      "duration_ms": 213512,
-      "name": "Bamb\u00fa",
-      "url": "https://open.spotify.com/track/0blSP29ZqkQxUGImV3rB2o"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Trees Before Fall",
         "url": "https://open.spotify.com/album/2T1bfNOah0IU8Q5XNYWN4i"
       },
@@ -1171,6 +1155,22 @@
       "duration_ms": 299484,
       "name": "Cloudy",
       "url": "https://open.spotify.com/track/31R2zckDu43rRW9inEVtoS"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "51\u00b031'47\"S 58\u00b007'44\"W",
+        "url": "https://open.spotify.com/album/6G3EKAe7lqV1xYaLGxow6O"
+      },
+      "artists": [
+        {
+          "name": "Puerto Austral",
+          "url": "https://open.spotify.com/artist/4PeFo2mhFvz9CeURn4nQ5o"
+        }
+      ],
+      "duration_ms": 213512,
+      "name": "Bamb\u00fa",
+      "url": "https://open.spotify.com/track/0blSP29ZqkQxUGImV3rB2o"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Valerio Benustelli",
-        "url": "https://open.spotify.com/album/3ycc6AzUEeovj9wuiVNhGc"
-      },
-      "artists": [
-        {
-          "name": "Jean Loup",
-          "url": "https://open.spotify.com/artist/5u1Kdzzcl9FcgY7ty8Du0U"
-        }
-      ],
-      "duration_ms": 206007,
-      "name": "Valerio Benustelli",
-      "url": "https://open.spotify.com/track/3E5cNqPeDlVFaxRkhE5oil"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Canis Allegro",
         "url": "https://open.spotify.com/album/71YTAB1yF7RROLkgKOLFy6"
       },
@@ -1219,6 +1203,22 @@
       "duration_ms": 302869,
       "name": "Jazztas",
       "url": "https://open.spotify.com/track/6Zgvox4B5noLH83xf0ZiUC"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Valerio Benustelli",
+        "url": "https://open.spotify.com/album/3ycc6AzUEeovj9wuiVNhGc"
+      },
+      "artists": [
+        {
+          "name": "Jean Loup",
+          "url": "https://open.spotify.com/artist/5u1Kdzzcl9FcgY7ty8Du0U"
+        }
+      ],
+      "duration_ms": 206007,
+      "name": "Valerio Benustelli",
+      "url": "https://open.spotify.com/track/3E5cNqPeDlVFaxRkhE5oil"
     },
     {
       "added_at": "2026-11-26 11:19:04",
@@ -1495,22 +1495,6 @@
     {
       "added_at": "2026-11-26 11:19:04",
       "album": {
-        "name": "Gamba Tesa",
-        "url": "https://open.spotify.com/album/33mx3VUpMKOqFEjSirUPcG"
-      },
-      "artists": [
-        {
-          "name": "Scumma do Mar",
-          "url": "https://open.spotify.com/artist/6ebpYhUiGhoc4cXeEHTpjH"
-        }
-      ],
-      "duration_ms": 112616,
-      "name": "x Maria Violenza",
-      "url": "https://open.spotify.com/track/3I2SPI12BIfal418Rz2NtB"
-    },
-    {
-      "added_at": "2026-11-26 11:19:04",
-      "album": {
         "name": "Fern\u00e1ndez",
         "url": "https://open.spotify.com/album/6mUGFYdjj6WKPfLOPdXbzw"
       },
@@ -1539,6 +1523,22 @@
       "duration_ms": 234306,
       "name": "Friends Suck",
       "url": "https://open.spotify.com/track/42pO1zZememxps3eSEXfnp"
+    },
+    {
+      "added_at": "2026-11-26 11:19:04",
+      "album": {
+        "name": "Gamba Tesa",
+        "url": "https://open.spotify.com/album/33mx3VUpMKOqFEjSirUPcG"
+      },
+      "artists": [
+        {
+          "name": "Scumma do Mar",
+          "url": "https://open.spotify.com/artist/6ebpYhUiGhoc4cXeEHTpjH"
+        }
+      ],
+      "duration_ms": 112616,
+      "name": "x Maria Violenza",
+      "url": "https://open.spotify.com/track/3I2SPI12BIfal418Rz2NtB"
     },
     {
       "added_at": "2026-11-26 11:19:04",

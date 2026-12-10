@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYXIq7bVewyc.md) - [plain]
 
 > Guidance for rest, resilience, and self\-care.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,052 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 1,054 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAAF/knMTyxu6CbgoF/3jY5DV20xcy`
+Snapshot ID: `AAAAAFVfyKKa5XeVnf9pMEi5Y5Pc3zyp`

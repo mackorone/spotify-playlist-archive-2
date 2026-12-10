@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Los \u00e9xitos de banda que necesitas! Pancho Barraza \ud83d\udcf8",
-  "num_followers": 1296442,
+  "num_followers": 1296439,
   "original_name": "Banda 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAH7OKCt3d57L40xZKD9+XMeEM4Ms",
+  "snapshot_id": "AAAAAOkzwt55V/+RhkS5DdKZls64aFGN",
   "tracks": [
     {
       "added_at": "2026-11-27 14:18:30",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "\u00bfA Poco Te Decepcion\u00e9?",
-        "url": "https://open.spotify.com/album/1VsErjzfI7U49A6jtUx0aP"
-      },
-      "artists": [
-        {
-          "name": "La Inolvidable Banda Agua De La Llave",
-          "url": "https://open.spotify.com/artist/77JusW9TBpD4pfdcMSSNE3"
-        }
-      ],
-      "duration_ms": 178552,
-      "name": "\u00bfA Poco Te Decepcion\u00e9?",
-      "url": "https://open.spotify.com/track/1eiZv0QfGHKNfASJB0KKvI"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Aprend\u00ed La Lecci\u00f3n",
         "url": "https://open.spotify.com/album/2gKLdULUWctb0JSPkZofpI"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 178808,
       "name": "Aprend\u00ed La Lecci\u00f3n",
       "url": "https://open.spotify.com/track/5jfkYc3IyXwbtFnIpB9una"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "\u00bfA Poco Te Decepcion\u00e9?",
+        "url": "https://open.spotify.com/album/1VsErjzfI7U49A6jtUx0aP"
+      },
+      "artists": [
+        {
+          "name": "La Inolvidable Banda Agua De La Llave",
+          "url": "https://open.spotify.com/artist/77JusW9TBpD4pfdcMSSNE3"
+        }
+      ],
+      "duration_ms": 178552,
+      "name": "\u00bfA Poco Te Decepcion\u00e9?",
+      "url": "https://open.spotify.com/track/1eiZv0QfGHKNfASJB0KKvI"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -747,7 +747,7 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Par De Anillos",
+        "name": "Par De Anillos (En Vivo)",
         "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
       },
       "artists": [
@@ -757,7 +757,7 @@
         }
       ],
       "duration_ms": 261480,
-      "name": "Par De Anillos",
+      "name": "Par De Anillos - En Vivo",
       "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
     },
     {
@@ -1087,18 +1087,22 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Me Voy",
-        "url": "https://open.spotify.com/album/6xeDrNGwSZzs0A2b6phaDf"
+        "name": "Ya Se Muri\u00f3",
+        "url": "https://open.spotify.com/album/5llKBTyQq7WOAuqbEr2IAJ"
       },
       "artists": [
         {
-          "name": "Max Peraza",
-          "url": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
+          "name": "Tierra Cali",
+          "url": "https://open.spotify.com/artist/4JqzwqRUOCEHeIVRDWG5Jv"
+        },
+        {
+          "name": "Humberto Plancarte",
+          "url": "https://open.spotify.com/artist/6qIeJLACuivBzb3iPhpM3g"
         }
       ],
-      "duration_ms": 215714,
-      "name": "Me Voy",
-      "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
+      "duration_ms": 235091,
+      "name": "Ya Se Muri\u00f3",
+      "url": "https://open.spotify.com/track/6VEg4MhQufQOIVJVbiMGVm"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1119,22 +1123,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Ya Se Muri\u00f3",
-        "url": "https://open.spotify.com/album/5llKBTyQq7WOAuqbEr2IAJ"
+        "name": "Me Voy",
+        "url": "https://open.spotify.com/album/6xeDrNGwSZzs0A2b6phaDf"
       },
       "artists": [
         {
-          "name": "Tierra Cali",
-          "url": "https://open.spotify.com/artist/4JqzwqRUOCEHeIVRDWG5Jv"
-        },
-        {
-          "name": "Humberto Plancarte",
-          "url": "https://open.spotify.com/artist/6qIeJLACuivBzb3iPhpM3g"
+          "name": "Max Peraza",
+          "url": "https://open.spotify.com/artist/40XLXsvXDPJuQ6adeK9zh7"
         }
       ],
-      "duration_ms": 235091,
-      "name": "Ya Se Muri\u00f3",
-      "url": "https://open.spotify.com/track/6VEg4MhQufQOIVJVbiMGVm"
+      "duration_ms": 215714,
+      "name": "Me Voy",
+      "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1207,22 +1207,6 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "\u00bfY Qu\u00e9 Creen?",
-        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
-      },
-      "artists": [
-        {
-          "name": "El Bebeto",
-          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
-        }
-      ],
-      "duration_ms": 179705,
-      "name": "\u00bfY Qu\u00e9 Creen?",
-      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
         "name": "Al Diablo Mi Orgullo",
         "url": "https://open.spotify.com/album/4aIB5TQdP45dtNFjhw1leO"
       },
@@ -1239,18 +1223,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "Apoco",
-        "url": "https://open.spotify.com/album/67ShWOKPHYlSZjuGTmOMvO"
+        "name": "\u00bfY Qu\u00e9 Creen?",
+        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
       },
       "artists": [
         {
-          "name": "Banda La Coste\u00f1a",
-          "url": "https://open.spotify.com/artist/1r8tUG15NMJEj1j5NynES7"
+          "name": "El Bebeto",
+          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
         }
       ],
-      "duration_ms": 206634,
-      "name": "Apoco",
-      "url": "https://open.spotify.com/track/3SSEE7X6M7PZ7QGTg0D6Bq"
+      "duration_ms": 179705,
+      "name": "\u00bfY Qu\u00e9 Creen?",
+      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1267,6 +1251,22 @@
       "duration_ms": 171886,
       "name": "Quisiera Rozar Tu Piel",
       "url": "https://open.spotify.com/track/6CfW6eeZUnAvEOdbmAuH8e"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
+        "name": "Apoco",
+        "url": "https://open.spotify.com/album/67ShWOKPHYlSZjuGTmOMvO"
+      },
+      "artists": [
+        {
+          "name": "Banda La Coste\u00f1a",
+          "url": "https://open.spotify.com/artist/1r8tUG15NMJEj1j5NynES7"
+        }
+      ],
+      "duration_ms": 206634,
+      "name": "Apoco",
+      "url": "https://open.spotify.com/track/3SSEE7X6M7PZ7QGTg0D6Bq"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1391,6 +1391,22 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
+        "name": "Desde La Mochila Con La Banda Session 2 (En Vivo)",
+        "url": "https://open.spotify.com/album/7oKlBewCFw1v1OxcStGAT5"
+      },
+      "artists": [
+        {
+          "name": "Giovanny Ayala",
+          "url": "https://open.spotify.com/artist/0OmIOUU8SceGFVrqrEm70j"
+        }
+      ],
+      "duration_ms": 187200,
+      "name": "Cuando El Sol Salga Al Rev\u00e9s - En Vivo",
+      "url": "https://open.spotify.com/track/7Cw8DJs4OKvWk6DDQI19S6"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
         "name": "Por Salud Mental",
         "url": "https://open.spotify.com/album/5daCtEvl4hwiozKbCQxc9h"
       },
@@ -1407,22 +1423,6 @@
       "duration_ms": 200346,
       "name": "Por Salud Mental",
       "url": "https://open.spotify.com/track/3scDoFYqOF2LxyN066Dp5s"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
-        "name": "Desde La Mochila Con La Banda Session 2 (En Vivo)",
-        "url": "https://open.spotify.com/album/7oKlBewCFw1v1OxcStGAT5"
-      },
-      "artists": [
-        {
-          "name": "Giovanny Ayala",
-          "url": "https://open.spotify.com/artist/0OmIOUU8SceGFVrqrEm70j"
-        }
-      ],
-      "duration_ms": 187200,
-      "name": "Cuando El Sol Salga Al Rev\u00e9s - En Vivo",
-      "url": "https://open.spotify.com/track/7Cw8DJs4OKvWk6DDQI19S6"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1739,6 +1739,26 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
+        "name": "La Historia",
+        "url": "https://open.spotify.com/album/627lsi0ts4XWNOO4DprjEL"
+      },
+      "artists": [
+        {
+          "name": "Banda Tierra Mojada",
+          "url": "https://open.spotify.com/artist/7qiTcZri2NHe9Et3zAPAci"
+        },
+        {
+          "name": "Jonathan Becerra",
+          "url": "https://open.spotify.com/artist/4vGDCWZzYH5Q0ID7kQgG5v"
+        }
+      ],
+      "duration_ms": 181082,
+      "name": "A Que No Te Atreves",
+      "url": "https://open.spotify.com/track/5KrIlZPtzJfnFpSZoxScIv"
+    },
+    {
+      "added_at": "2026-11-27 14:18:30",
+      "album": {
         "name": "Lo Pasado Pisado",
         "url": "https://open.spotify.com/album/2bWKVxM0V9o4XvTKCfK9ei"
       },
@@ -1751,22 +1771,6 @@
       "duration_ms": 185250,
       "name": "Lo Pasado Pisado",
       "url": "https://open.spotify.com/track/1AAVFhZxgvJBZVLCMntz77"
-    },
-    {
-      "added_at": "2026-11-27 14:18:30",
-      "album": {
-        "name": "Se Nos Acab\u00f3 El Amor",
-        "url": "https://open.spotify.com/album/6Z4vKKQ3ih2etNrEBi0sSI"
-      },
-      "artists": [
-        {
-          "name": "Banda Playa Grande",
-          "url": "https://open.spotify.com/artist/22Mt7QupEbM69UrYe7wRl0"
-        }
-      ],
-      "duration_ms": 216733,
-      "name": "Se Nos Acab\u00f3 El Amor",
-      "url": "https://open.spotify.com/track/2bXo6a27ObT9EgjrE5g7Vc"
     },
     {
       "added_at": "2026-11-27 14:18:30",
@@ -1787,22 +1791,18 @@
     {
       "added_at": "2026-11-27 14:18:30",
       "album": {
-        "name": "La Historia",
-        "url": "https://open.spotify.com/album/627lsi0ts4XWNOO4DprjEL"
+        "name": "Se Nos Acab\u00f3 El Amor",
+        "url": "https://open.spotify.com/album/6Z4vKKQ3ih2etNrEBi0sSI"
       },
       "artists": [
         {
-          "name": "Banda Tierra Mojada",
-          "url": "https://open.spotify.com/artist/7qiTcZri2NHe9Et3zAPAci"
-        },
-        {
-          "name": "Jonathan Becerra",
-          "url": "https://open.spotify.com/artist/4vGDCWZzYH5Q0ID7kQgG5v"
+          "name": "Banda Playa Grande",
+          "url": "https://open.spotify.com/artist/22Mt7QupEbM69UrYe7wRl0"
         }
       ],
-      "duration_ms": 181082,
-      "name": "A Que No Te Atreves",
-      "url": "https://open.spotify.com/track/5KrIlZPtzJfnFpSZoxScIv"
+      "duration_ms": 216733,
+      "name": "Se Nos Acab\u00f3 El Amor",
+      "url": "https://open.spotify.com/track/2bXo6a27ObT9EgjrE5g7Vc"
     },
     {
       "added_at": "2026-11-27 14:18:30",

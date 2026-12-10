@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX53b8g3ZSsaM.md) - [plain]
 
 > Las canciones colombianas que marcaron el año\. Con Luister La Voz en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,785 likes - 50 songs - 2 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,779 likes - 50 songs - 2 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX53b8g3ZSsaM.md) - [plain]
 | 49 | [Parcera](https://open.spotify.com/track/724Txk8NEBXqNK7nIvY6MK) | [Penyair](https://open.spotify.com/artist/0hKJVChUaok3RN4noo7G3c), [Alka Produce](https://open.spotify.com/artist/7g38keVpPTJYsgkh7I4V3q) | [Parcera](https://open.spotify.com/album/2iiuzRYwehvW5XKRY1r5Fk) | 3:09 |
 | 50 | [Bluzz](https://open.spotify.com/track/7dhkR65sPVPYCEgtyPPbk8) | [Kei Linch](https://open.spotify.com/artist/343DJXR8dV27YepfAS5uGf), [Oblivion's Mighty Trash](https://open.spotify.com/artist/3UKTWNfZH3dyR2hI1rNtUH) | [Bluzz](https://open.spotify.com/album/1rWBQLisHHWNCd9AMWsqEV) | 2:49 |
 
-Snapshot ID: `AAAAAGxpoOLdUW6moz7RNX9cSiBegjPx`
+Snapshot ID: `AAAAAGLiSymwQGuP4d3CNumzugjdm0h1`

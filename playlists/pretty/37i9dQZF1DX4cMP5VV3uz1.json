@@ -1,12 +1,12 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167596,
+  "num_followers": 167603,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI8FZcLfENpfA2SArpjhKMCvY7VS",
+  "snapshot_id": "AAAAAAkkis4seIhi4qgRp28aYXSZLNsT",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:23",
@@ -131,6 +131,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "U & I",
+        "url": "https://open.spotify.com/album/7nyQq9UwNu6U3PXihBCI5t"
+      },
+      "artists": [
+        {
+          "name": "Culture Shock",
+          "url": "https://open.spotify.com/artist/6lp2VnIRXXpC9Wz7hSX6RE"
+        }
+      ],
+      "duration_ms": 176551,
+      "name": "U & I",
+      "url": "https://open.spotify.com/track/1AZi5pbLqIP0uHt1iiVLMH"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "SODP",
         "url": "https://open.spotify.com/album/4KGTPtq3QFEzvjIGINoRI8"
       },
@@ -151,22 +167,6 @@
       "duration_ms": 155657,
       "name": "SODP",
       "url": "https://open.spotify.com/track/4XVj17nyyCDynk59WJ2mgx"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "U & I",
-        "url": "https://open.spotify.com/album/7nyQq9UwNu6U3PXihBCI5t"
-      },
-      "artists": [
-        {
-          "name": "Culture Shock",
-          "url": "https://open.spotify.com/artist/6lp2VnIRXXpC9Wz7hSX6RE"
-        }
-      ],
-      "duration_ms": 176551,
-      "name": "U & I",
-      "url": "https://open.spotify.com/track/1AZi5pbLqIP0uHt1iiVLMH"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -487,26 +487,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Heart & Soul",
-        "url": "https://open.spotify.com/album/1nxwMs1fUObRVCj0Nv65k8"
-      },
-      "artists": [
-        {
-          "name": "Hamdi",
-          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
-        },
-        {
-          "name": "D Double E",
-          "url": "https://open.spotify.com/artist/6bwkMlweHsBCpI2a0C5nnN"
-        }
-      ],
-      "duration_ms": 195428,
-      "name": "Heart & Soul",
-      "url": "https://open.spotify.com/track/6B92qqLTgnAZBo46AuDkM8"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Options",
         "url": "https://open.spotify.com/album/0coZoi5RIGHl1myhhZLZi6"
       },
@@ -527,6 +507,26 @@
       "duration_ms": 202758,
       "name": "Options",
       "url": "https://open.spotify.com/track/4owdWOLUOV9GuYxaTRIcdu"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Heart & Soul",
+        "url": "https://open.spotify.com/album/1nxwMs1fUObRVCj0Nv65k8"
+      },
+      "artists": [
+        {
+          "name": "Hamdi",
+          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
+        },
+        {
+          "name": "D Double E",
+          "url": "https://open.spotify.com/artist/6bwkMlweHsBCpI2a0C5nnN"
+        }
+      ],
+      "duration_ms": 195428,
+      "name": "Heart & Soul",
+      "url": "https://open.spotify.com/track/6B92qqLTgnAZBo46AuDkM8"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -619,22 +619,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Trippin",
-        "url": "https://open.spotify.com/album/0mSBVhdmCPBTfll09ao591"
-      },
-      "artists": [
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        }
-      ],
-      "duration_ms": 265603,
-      "name": "Trippin",
-      "url": "https://open.spotify.com/track/1O0tQhBMGSvZMdBDy10QVk"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "fondofme",
         "url": "https://open.spotify.com/album/1caBJnGrPXT0eSzdNduS50"
       },
@@ -671,6 +655,22 @@
       "duration_ms": 138857,
       "name": "Stepped Out",
       "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Trippin",
+        "url": "https://open.spotify.com/album/0mSBVhdmCPBTfll09ao591"
+      },
+      "artists": [
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        }
+      ],
+      "duration_ms": 265603,
+      "name": "Trippin",
+      "url": "https://open.spotify.com/track/1O0tQhBMGSvZMdBDy10QVk"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -823,6 +823,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
+      },
+      "artists": [
+        {
+          "name": "Mefjus",
+          "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
+        },
+        {
+          "name": "Kate McGill",
+          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
+        }
+      ],
+      "duration_ms": 251162,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Sharp",
         "url": "https://open.spotify.com/album/6SYmJ4TpUfFUfDxAEwa4Q9"
       },
@@ -859,26 +879,6 @@
       "duration_ms": 183506,
       "name": "Nakal (ft. Eka)",
       "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Weightless",
-        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
-      },
-      "artists": [
-        {
-          "name": "Mefjus",
-          "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
-        },
-        {
-          "name": "Kate McGill",
-          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
-        }
-      ],
-      "duration_ms": 251162,
-      "name": "Weightless",
-      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -987,22 +987,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "R UMAD? Volume 2",
-        "url": "https://open.spotify.com/album/4Sr9mMTNf1IDlHofg8EyDd"
-      },
-      "artists": [
-        {
-          "name": "Document One",
-          "url": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
-        }
-      ],
-      "duration_ms": 174000,
-      "name": "Pick Up The Tempo",
-      "url": "https://open.spotify.com/track/2w90RUZjjQMxtCzFyVXgXD"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Revival",
         "url": "https://open.spotify.com/album/3bWQuWVizOR2XxzSDJRWeX"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 194571,
       "name": "Revival",
       "url": "https://open.spotify.com/track/7jhGzwO9ZsNUa3OlIHxlgl"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "R UMAD? Volume 2",
+        "url": "https://open.spotify.com/album/4Sr9mMTNf1IDlHofg8EyDd"
+      },
+      "artists": [
+        {
+          "name": "Document One",
+          "url": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
+        }
+      ],
+      "duration_ms": 174000,
+      "name": "Pick Up The Tempo",
+      "url": "https://open.spotify.com/track/2w90RUZjjQMxtCzFyVXgXD"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1163,26 +1163,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Area Farda",
-        "url": "https://open.spotify.com/album/2f3b0lVsLubx2ssnjMuvdU"
-      },
-      "artists": [
-        {
-          "name": "Truth",
-          "url": "https://open.spotify.com/artist/0ZDCCJSvjcdJZH9hOl1uYc"
-        },
-        {
-          "name": "Magugu",
-          "url": "https://open.spotify.com/artist/6zfXNcgsqAJvIgEqWcX9hL"
-        }
-      ],
-      "duration_ms": 166285,
-      "name": "Area Farda",
-      "url": "https://open.spotify.com/track/3AHONzAiXQFewWxI96vYi1"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Diamonds",
         "url": "https://open.spotify.com/album/2eZH1iX2yegT5rtfqf8mIc"
       },
@@ -1223,6 +1203,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Area Farda",
+        "url": "https://open.spotify.com/album/2f3b0lVsLubx2ssnjMuvdU"
+      },
+      "artists": [
+        {
+          "name": "Truth",
+          "url": "https://open.spotify.com/artist/0ZDCCJSvjcdJZH9hOl1uYc"
+        },
+        {
+          "name": "Magugu",
+          "url": "https://open.spotify.com/artist/6zfXNcgsqAJvIgEqWcX9hL"
+        }
+      ],
+      "duration_ms": 166285,
+      "name": "Area Farda",
+      "url": "https://open.spotify.com/track/3AHONzAiXQFewWxI96vYi1"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Sensation",
         "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
       },
@@ -1235,6 +1235,46 @@
       "duration_ms": 224914,
       "name": "Sensation",
       "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Explorer",
+        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
+      },
+      "artists": [
+        {
+          "name": "TJB",
+          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
+        },
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        }
+      ],
+      "duration_ms": 248060,
+      "name": "Explorer",
+      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Divide",
+        "url": "https://open.spotify.com/album/2gSAexo18VLrvqY0I7e4yZ"
+      },
+      "artists": [
+        {
+          "name": "Sub Killaz",
+          "url": "https://open.spotify.com/artist/5prZyzacNgCvsfzZjztfTZ"
+        },
+        {
+          "name": "Amplify",
+          "url": "https://open.spotify.com/artist/64EuuwyWuF2bYlwwrLyN1n"
+        }
+      ],
+      "duration_ms": 274285,
+      "name": "Divide",
+      "url": "https://open.spotify.com/track/6nQND6wJ3haJTgR2R4ydCK"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1271,26 +1311,6 @@
       "duration_ms": 249951,
       "name": "Stop & Search - Break Remix",
       "url": "https://open.spotify.com/track/4YWUvv870M07dtEZMZ3DMT"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Divide",
-        "url": "https://open.spotify.com/album/2gSAexo18VLrvqY0I7e4yZ"
-      },
-      "artists": [
-        {
-          "name": "Sub Killaz",
-          "url": "https://open.spotify.com/artist/5prZyzacNgCvsfzZjztfTZ"
-        },
-        {
-          "name": "Amplify",
-          "url": "https://open.spotify.com/artist/64EuuwyWuF2bYlwwrLyN1n"
-        }
-      ],
-      "duration_ms": 274285,
-      "name": "Divide",
-      "url": "https://open.spotify.com/track/6nQND6wJ3haJTgR2R4ydCK"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1351,26 +1371,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Explorer",
-        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
-      },
-      "artists": [
-        {
-          "name": "TJB",
-          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
-        },
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        }
-      ],
-      "duration_ms": 248060,
-      "name": "Explorer",
-      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "JD",
         "url": "https://open.spotify.com/album/5oPOkuY3oMRCsxWnFZjlk8"
       },
@@ -1415,6 +1415,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Holy Moly (VIP)",
+        "url": "https://open.spotify.com/album/1IRwkwVuNeReBF1E9ANuxJ"
+      },
+      "artists": [
+        {
+          "name": "Document One",
+          "url": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
+        }
+      ],
+      "duration_ms": 253793,
+      "name": "Holy Moly - VIP",
+      "url": "https://open.spotify.com/track/2lR38u65dPKs0ZJ3BHVoz6"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Outta Control",
         "url": "https://open.spotify.com/album/60aXe6yVgonzkTm2c1xtp7"
       },
@@ -1431,22 +1447,6 @@
       "duration_ms": 160000,
       "name": "Outta Control",
       "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Holy Moly (VIP)",
-        "url": "https://open.spotify.com/album/1IRwkwVuNeReBF1E9ANuxJ"
-      },
-      "artists": [
-        {
-          "name": "Document One",
-          "url": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
-        }
-      ],
-      "duration_ms": 253793,
-      "name": "Holy Moly - VIP",
-      "url": "https://open.spotify.com/track/2lR38u65dPKs0ZJ3BHVoz6"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1531,6 +1531,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Junt / This Or That",
+        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
+      },
+      "artists": [
+        {
+          "name": "skantia",
+          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
+        }
+      ],
+      "duration_ms": 204943,
+      "name": "Junt",
+      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Lick Off Ya Head",
         "url": "https://open.spotify.com/album/73xXKbDjHBRLANaky1sx4N"
       },
@@ -1603,22 +1619,6 @@
       "duration_ms": 206296,
       "name": "Our Story",
       "url": "https://open.spotify.com/track/1TgHTZxYU6lFBF07Zd4Snx"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Junt / This Or That",
-        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
-      },
-      "artists": [
-        {
-          "name": "skantia",
-          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
-        }
-      ],
-      "duration_ms": 204943,
-      "name": "Junt",
-      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1715,22 +1715,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Back To My Roots EP",
-        "url": "https://open.spotify.com/album/0Zi46RSjOxnHhcYaorSa8A"
-      },
-      "artists": [
-        {
-          "name": "Turno",
-          "url": "https://open.spotify.com/artist/1TVDml0EOLsjUxBCFzqWes"
-        }
-      ],
-      "duration_ms": 222171,
-      "name": "Invasion",
-      "url": "https://open.spotify.com/track/0EArar8p2qXMqBWvDYvwJ5"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Hot (Niall T Remix)",
         "url": "https://open.spotify.com/album/5283nItqUmYJJRompTzyzh"
       },
@@ -1747,6 +1731,22 @@
       "duration_ms": 139142,
       "name": "Hot - Niall T Remix",
       "url": "https://open.spotify.com/track/7A1Ordhe6P9MARHxG5S8Cb"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Back To My Roots EP",
+        "url": "https://open.spotify.com/album/0Zi46RSjOxnHhcYaorSa8A"
+      },
+      "artists": [
+        {
+          "name": "Turno",
+          "url": "https://open.spotify.com/artist/1TVDml0EOLsjUxBCFzqWes"
+        }
+      ],
+      "duration_ms": 222171,
+      "name": "Invasion",
+      "url": "https://open.spotify.com/track/0EArar8p2qXMqBWvDYvwJ5"
     },
     {
       "added_at": "2026-12-04 00:00:23",

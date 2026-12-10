@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5C8ObEZ48JQ.md) - [plain]
 
 > The 50 songs from new, and independent African artists in 2026, as chosen by our editors\. Featuring Solana, Zaituni, Earldridge, Braye and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 33,366 likes - 50 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 33,530 likes - 50 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5C8ObEZ48JQ.md) - [plain]
 | 49 | [I Wonder](https://open.spotify.com/track/1Ihnxgm56AuFTelJ5J7JAx) | [Aubrey Gift](https://open.spotify.com/artist/66loHjDA3JRrdVfxkNg880) | [Might Delete Later](https://open.spotify.com/album/1rrcujwBt5fwfKaww26XsS) | 2:19 |
 | 50 | [Sitoki](https://open.spotify.com/track/6SPjg2pisSLtkSBPbdLyqj) | [Vic West](https://open.spotify.com/artist/6vxLy2Ac6bCYJMz1Y2fKaO), [Zaituni](https://open.spotify.com/artist/3HDy7kXvN8bcez9yh6wu3R) | [Sitoki](https://open.spotify.com/album/029aryi1fOXR3nBhcPyh5L) | 2:36 |
 
-Snapshot ID: `AAAAAAND1KOOlYCJZhOoOfya9WB508GI`
+Snapshot ID: `AAAAAD/DNEP95G9Ls/41nEqM5xxpJUlG`

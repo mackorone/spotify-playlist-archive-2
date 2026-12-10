@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVJK4aT7pmk.md) - [plain]
 
 > Catch the hottest Punjabi tracks\. Cover: Gur Sidhu
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,586,107 likes - 50 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,586,227 likes - 50 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXVJK4aT7pmk.md) - [plain]
 | 49 | [Ace](https://open.spotify.com/track/33H3JkG5kAlqwgtI5rYbpP) | [Shubh](https://open.spotify.com/artist/5r3wPya2PpeTTsXsGhQU8O) | [Chapter IV](https://open.spotify.com/album/3RRSy7ypBCuUbPorgw6bO7) | 2:45 |
 | 50 | [Shady AF](https://open.spotify.com/track/33K736rFp5T2TvQluF5B9O) | [Jass Goraya](https://open.spotify.com/artist/69HryyPGvyQHAbI0K5ulce), [Prem Dhillon](https://open.spotify.com/artist/6IP4VnqS1pOiQcPVP4zx0H), [CHEETAH](https://open.spotify.com/artist/48jxktLmsxYggMW9XpdI15) | [The Takeover](https://open.spotify.com/album/7BO4EeSXksZZ8s5GZ88cE1) | 3:15 |
 
-Snapshot ID: `AAAAABQMwgslGX271OcQnAffH841Se+3`
+Snapshot ID: `AAAAAJLQrnECNCpHB4nt8/gCeXqOIq/3`

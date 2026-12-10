@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWr5uieiPUVM.md) - [plain]
 
 > 1M x 0 🔫,  comprar a casa da mãe
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,551,308 likes - 50 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,551,274 likes - 50 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWr5uieiPUVM.md) - [plain]
 | 49 | [JOHNNY WALKER](https://open.spotify.com/track/6vw9ICVczNQTXTNKpTO7NZ) | [Brocasito](https://open.spotify.com/artist/6ixe2JpfacOq9BvkwQ9rXM), [bgkcorporation](https://open.spotify.com/artist/2z20Mft2Bj5KTNpwfveosk), [Abbot](https://open.spotify.com/artist/1ZcIMjx9kP46pUdFOdjWKQ), [Nvnes](https://open.spotify.com/artist/2jRwHm19qtYn38Ta8SNywB) | [BGK SLIMES FOREVER](https://open.spotify.com/album/3t8JmRndmrUWWELP81vGVQ) | 1:55 |
 | 50 | [Ademar Pigue](https://open.spotify.com/track/0pr4w0lwQjf3t3lKAtoFtL) | [okie](https://open.spotify.com/artist/7cPUUMttmnzfRdM8smHaVZ), [Vhulto](https://open.spotify.com/artist/7jG8QiCKXdGdRIsCTiQYdB) | [Super Negro Vol.1](https://open.spotify.com/album/59Z3pymUOfVG6vhNifn84p) | 2:01 |
 
-Snapshot ID: `AAAAAEQLv7gq/VLywIUuUOJK8btOGPFm`
+Snapshot ID: `AAAAAGWpIAsEmR3X579H0zW5q8/r93LX`

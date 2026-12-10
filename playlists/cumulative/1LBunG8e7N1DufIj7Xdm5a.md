@@ -4,10 +4,15 @@
 
 > playlist spotify free
 
-5,560 songs - 12 day 23 hr 11 min
+5,560 songs - 12 day 22 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
+| [](https://open.spotify.com/track/02HXbXer3RygM8jy9rMB68) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/5SidTnfDmZlPsjRfWi4ul8) | 0:00 | 2025-05-27 |  |
+| [](https://open.spotify.com/track/0XLDuwC2BUMr54SU1LCYX8) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/2wq8ECH2d938pINlrNdwzd) | 0:00 | 2025-05-27 |  |
+| [](https://open.spotify.com/track/2UPxDVFQ2RqFEBZFwYXHgB) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/6CK5j6N0671hNoTHVUswwL) | 0:00 | 2025-05-27 |  |
+| [](https://open.spotify.com/track/396Q9Vjx0OUlqf1fU3RLQu) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/1jq9LOYsNSTQLVXrH8aa4r) | 0:00 | 2025-06-05 |  |
+| [](https://open.spotify.com/track/3ZvxODeu0qzkfDK1Pm4KP7) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/5BNgXfgfTnhB9ckG7U4Bhk) | 0:00 | 2025-06-01 |  |
 | [\#brrrrrrr](https://open.spotify.com/track/5scNgUCobmoS8Td4vVlpMY) | [jtski](https://open.spotify.com/artist/4DrtgcIgkPKiS3yoXyiE4n) | [\#brrrrrrr](https://open.spotify.com/album/2RDO1yruxNWZxfYwxjqxpr) | 1:51 | 2025-07-28 |  |
 | [\#Trending](https://open.spotify.com/track/3qgIdSNrJBoklh43ithwmd) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Greatest pop hits](https://open.spotify.com/album/7n78DBhkS59rCEEcfBxF54) | 2:24 | 2025-09-17 |  |
 | [\#Trending \(another\)](https://open.spotify.com/track/4BgyiROTwCCLPsYLG91nsX) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Greatest pop hits](https://open.spotify.com/album/7n78DBhkS59rCEEcfBxF54) | 2:54 | 2025-09-17 |  |
@@ -2914,7 +2919,6 @@
 | [Maestral Breeze](https://open.spotify.com/track/16e0k9YwUb4SWW9JAh7K6N) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Maestral Breeze](https://open.spotify.com/album/7srPa67XrPGGAYS1VNl4iO) | 3:41 | 2025-12-10 |  |
 | [Mafala](https://open.spotify.com/track/4PAhL19b0PrdKs4a3DFxs2) | [Presenter Kai](https://open.spotify.com/artist/5SVqEOQ0V3lJbzjWp5pfx4), [Diana Yegon & The Duo](https://open.spotify.com/artist/1XzbBZqXFZIYh9G0w1VXTa) | [Mafala](https://open.spotify.com/album/2AZjgzueIcQ0FK1xEBgbin) | 4:12 | 2025-12-09 |  |
 | [Magdalene](https://open.spotify.com/track/1OFF9CUPCokNb8A24iyHqz) | [Railway Athletic](https://open.spotify.com/artist/4i5DLwG9DeSmYHTgh8rxD9) | [Alco\-Pop](https://open.spotify.com/album/4PMlLGxFM68fEBMRqNKqG5) | 3:42 | 2025-11-05 |  |
-| [Magic Stars](https://open.spotify.com/track/02HXbXer3RygM8jy9rMB68) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Magic Stars](https://open.spotify.com/album/5SidTnfDmZlPsjRfWi4ul8) | 2:30 | 2025-05-27 |  |
 | [MAGNET](https://open.spotify.com/track/1RF6zZReSNe8j5OcWkQDxR) | [Borilin](https://open.spotify.com/artist/65km278PALH7Kv41YHQCey) | [MAGNET](https://open.spotify.com/album/12EJ7ILlLpOUTVI04KT70G) | 3:08 | 2025-05-16 |  |
 | [Magnetic Fever](https://open.spotify.com/track/1XQIZrHl1aIsE08oDDvt8t) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Tape'n roll](https://open.spotify.com/album/6yfNduDodOKYVRsLkl2Awp) | 3:19 | 2025-09-19 |  |
 | [Magnetic Groove](https://open.spotify.com/track/2vaOKutQY18k0OokvotgEZ) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Tape Music](https://open.spotify.com/album/2X1ZnNcAoPKI9wGc2Mtt9V) | 4:09 | 2025-09-20 |  |
@@ -3878,7 +3882,6 @@
 | [Relationship](https://open.spotify.com/track/4Z46jUuLEPTi53ubwSb9PQ) | [Joey Glam](https://open.spotify.com/artist/272ANGjK3r7UvU1pk0Xm5P), [Oliver Yung Dee](https://open.spotify.com/artist/2ujBMoAh8CrTYWPew7z3mT) | [Relationship](https://open.spotify.com/album/4dL28Z3hfQaIWobz0iKmHJ) | 3:08 | 2025-06-04 |  |
 | [Relato de tu piel](https://open.spotify.com/track/0nSVNJKx1PWhK6MxAsjXxE) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Líricamente Amor](https://open.spotify.com/album/3ZNUy4vxDoNvswR7IGj78z) | 2:54 | 2026-03-15 |  |
 | [Relax](https://open.spotify.com/track/3ugkTU1CHtrsjW70yQd66X) | [Frankie Goes To Hollywood](https://open.spotify.com/artist/1mZu3rO7qSD09GdDpePHhY) | [Bang!..\. The Greatest Hits Of Frankie Goes To Hollywood](https://open.spotify.com/album/2vxEjSAimjhPZORMxkMnLA) | 3:57 | 2026-11-03 |  |
-| [Relax](https://open.spotify.com/track/0XLDuwC2BUMr54SU1LCYX8) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Relax](https://open.spotify.com/album/2wq8ECH2d938pINlrNdwzd) | 2:19 | 2025-05-27 |  |
 | [Remain with Grey](https://open.spotify.com/track/4pnj4tte4lPQ5R6OWa0SUZ) | [Tilt 360](https://open.spotify.com/artist/32oplagvPK0sLgWgOm5u2x) | [Remain with Grey](https://open.spotify.com/album/6NvuxISNMzES9LPDmKBWvW) | 3:34 | 2026-03-27 |  |
 | [Remember Me](https://open.spotify.com/track/5PK1dJanZLQX6XeRrby4CP) | [Barmy Rote](https://open.spotify.com/artist/0gsHnK7UzxQeEF0egFiX9W) | [Injustice For All](https://open.spotify.com/album/6X7jSbLl6gIQHXqn0772yt) | 5:29 | 2026-06-04 |  |
 | [Remember My Name](https://open.spotify.com/track/74U3RSDvW0WmyUufIHGgjn) | [Sons of Legion](https://open.spotify.com/artist/4WBCjNjq0MGPsvcXyOPWKW) | [Remember My Name](https://open.spotify.com/album/0h23dGYOWAvQW3rNXX9lCd) | 3:46 | 2025-02-02 |  |
@@ -4365,7 +4368,6 @@
 | [Somewhere Unknown](https://open.spotify.com/track/5vaJe0O125oOMZnjDrv7ca) | [Valley Souls](https://open.spotify.com/artist/26ph4Q3k8XDUvaUf2uAmo3) | [Somewhere Unknown](https://open.spotify.com/album/7nGLkpkRmwx9g39hngKcR9) | 3:01 | 2026-01-01 |  |
 | [Son latidos](https://open.spotify.com/track/5VOSgEmunAUim5YrSTvOqE) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Distancias](https://open.spotify.com/album/0f6YPVRdJql2lBmpkqxxRz) | 2:41 | 2026-04-12 |  |
 | [Song For Cory](https://open.spotify.com/track/79AzgeqBWkSH4agap7ymJc) | [Railway Athletic](https://open.spotify.com/artist/4i5DLwG9DeSmYHTgh8rxD9) | [Alco\-Rhythm](https://open.spotify.com/album/4GO11BTRtDwQANUqmiGqwI) | 3:05 | 2025-11-05 |  |
-| [Song For Everyone](https://open.spotify.com/track/3ZvxODeu0qzkfDK1Pm4KP7) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Song For Everyone](https://open.spotify.com/album/5BNgXfgfTnhB9ckG7U4Bhk) | 2:12 | 2025-06-01 |  |
 | [song for when the bar closes](https://open.spotify.com/track/2NXtYnEeJbRQ3pqngPCHYO) | [ericdoa](https://open.spotify.com/artist/4hR6Bm9YYtktXzjmKhb1Cn) | [song for when the bar closes](https://open.spotify.com/album/7G09YgyPIN394QdH5Z3LuZ) | 1:44 | 2025-07-28 |  |
 | [Song I Wrote When I Was Drunk](https://open.spotify.com/track/2igM94WWz5N4oj2EOkw5Mx) | [Liquid Monk](https://open.spotify.com/artist/680C1w0kjIC2LAf5xShvhJ) | [Happy Ends](https://open.spotify.com/album/15euZd3OvETjmiqmibJfhC) | 3:28 | 2025-05-25 |  |
 | [Song nine](https://open.spotify.com/track/6SIBnENiNFdYaOunNATpES) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [80's music inspired](https://open.spotify.com/album/52EpTauHULa82DwbMx0Pdh) | 4:03 | 2025-08-28 |  |
@@ -4476,7 +4478,6 @@
 | [Stars of Despair](https://open.spotify.com/track/6wb0S9gGBeSPeKbhcXDmVM) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Stars heavy metal](https://open.spotify.com/album/7HkBZLfsiLHGy655iF1WCQ) | 4:36 | 2025-09-16 |  |
 | [Stars of Despair \(another\)](https://open.spotify.com/track/4i15dNwuOtakQRddCS6r05) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Stars heavy metal](https://open.spotify.com/album/7HkBZLfsiLHGy655iF1WCQ) | 4:48 | 2025-09-16 |  |
 | [START](https://open.spotify.com/track/3ZKgRHXnJJq1T3I3YGglaY) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb), [DJ MIKY](https://open.spotify.com/artist/6PicgxyeAhjzXUeLiZ1mfb) | [START](https://open.spotify.com/album/5FPr8q6EARqyVtEwVoMAES) | 2:56 | 2025-12-10 |  |
-| [Start The Universe](https://open.spotify.com/track/396Q9Vjx0OUlqf1fU3RLQu) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Start The Universe](https://open.spotify.com/album/1jq9LOYsNSTQLVXrH8aa4r) | 3:02 | 2025-06-05 |  |
 | [Stasera non sei più con me \- Nuova Versione](https://open.spotify.com/track/0jnt0jqPAdhRFna0OWT7q1) | [Luca Caperna](https://open.spotify.com/artist/3Qv0BzsqKNH5yUtu0EXM1X) | [Arrivi e partenze \(Nuova Versione\)](https://open.spotify.com/album/4hv8oKn3zYBcwBhIiaKamk) | 5:28 | 2025-03-23 |  |
 | [Stasi](https://open.spotify.com/track/7KyrqgSsxy2cmWaEB7zyml) | [Guida Galattica](https://open.spotify.com/artist/6dALgmDuM8lbsYjTRh7xlv) | [Stasi](https://open.spotify.com/album/0hNwQhJlDWjfIo41kR1n7T) | 3:10 | 2025-06-01 |  |
 | [State of the Art \- A.E.I.O.U.](https://open.spotify.com/track/1oHp0l35qOOJS4zrElISNb) | [Jim James](https://open.spotify.com/artist/1MhtYlJvUqfd2EgHSQTGK4) | [Regions of Light and Sound of God](https://open.spotify.com/album/3S9HLKJlIahphBAjzsHDzi) | 5:17 | 2026-11-03 |  |
@@ -4513,7 +4514,6 @@
 | [Stopper](https://open.spotify.com/track/4PHOyudoqaGAFwDr8D3vqm) | [Rubber Block](https://open.spotify.com/artist/45JwohjuGbElTpuk8Kqjuk) | [Psychosomatic](https://open.spotify.com/album/0eDV5oAQ1vJtTpxYp3hEkf) | 5:33 | 2026-07-15 |  |
 | [Stories](https://open.spotify.com/track/4dbT44ru3cBCaZF3xmRHwy) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [SEMIQUINCENTENNIAL VOICES](https://open.spotify.com/album/4q3D0mA0dP458GXE7Z6NIE) | 2:42 | 2026-04-13 |  |
 | [Storm in My Head](https://open.spotify.com/track/5I96Ksec6DFpsWNeHLDb2I) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Burn th Night, Vol\. 2](https://open.spotify.com/album/732QXoYcUYkM9K7nICidlq) | 2:28 | 2025-09-12 |  |
-| [Story Of A Journey](https://open.spotify.com/track/2UPxDVFQ2RqFEBZFwYXHgB) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [Story Of A Journey](https://open.spotify.com/album/6CK5j6N0671hNoTHVUswwL) | 2:48 | 2025-05-27 |  |
 | [Story of My Life](https://open.spotify.com/track/65y7LnPdsx57OGXhV7lCK8) | [BabyDaiz](https://open.spotify.com/artist/75ffkjzl2yQm2wRvP5QL4s) | [NFH: The Mixtape](https://open.spotify.com/album/2ykeThsBr2GJjdoGNmwjbx) | 2:12 | 2025-05-16 |  |
 | [Story of Our Life Duet](https://open.spotify.com/track/7Hiu2hNrCJtEeXT3WqVOds) | [Bumblebird](https://open.spotify.com/artist/4lVB3K4TyKgC359oQUasTv) | [Story of Our Life Duet](https://open.spotify.com/album/6h9iyftJccnWO1M3qgQA02) | 3:37 | 2025-05-27 |  |
 | [Straight To Hell](https://open.spotify.com/track/2wcq4xhbnIvMO2imZUKtc9) | [Inside the Hole](https://open.spotify.com/artist/3JxM81V4nUkfQHjvhHyyZV) | [The Rotten Side](https://open.spotify.com/album/1JtYspMEKhSsJRe1IFw6sv) | 2:39 | 2025-05-29 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 
 > Súbete a la nueva ola del rock español\. Foto: Las Petunias.
 
-[Spotify](https://open.spotify.com/user/spotify) - 36,996 likes - 100 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,007 likes - 100 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 | 99 | [ESTÁN LAS TUMBAS LLENAS](https://open.spotify.com/track/706v22CxkbY5ygxHolUN8b) | [Los Punsetes](https://open.spotify.com/artist/1jr0mAgIhKtTeKTZwk0HjF) | [UN RÍO DE ANGUSTIA DESBOCADA](https://open.spotify.com/album/3QZXNy7iiMvbyAEHPbKPpg) | 3:07 |
 | 100 | [Suena ABBA cuando enciendes el motor](https://open.spotify.com/track/5o5gREn2fF6DIa4GHMviDO) | [Niña Polaca](https://open.spotify.com/artist/7wItEsGHPEaFKnb1iJhbmW) | [Suena ABBA cuando enciendes el motor](https://open.spotify.com/album/0jDWkzqnSB2EysZMI57kCt) | 2:21 |
 
-Snapshot ID: `AAAAAImy4vKWbfkR4I+IgD/naTC2901u`
+Snapshot ID: `AAAAADfnDdmjxb75F5w5dtq2mQ+QC6Yr`

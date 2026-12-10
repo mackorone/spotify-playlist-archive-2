@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07Bg0Q5GozA.md) - [plain]
 
 > New music off the beaten track\. Cover: Everything Everything
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,104 likes - 75 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,063 likes - 75 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX07Bg0Q5GozA.md) - [plain]
 | 74 | [All In For You \(feat\. KUČKA\)](https://open.spotify.com/track/7dnWj4jcFqGbRhc3eyr66W) | [Logic1000](https://open.spotify.com/artist/2EFsfh1zewsSWhDINv7j1I), [KUČKA](https://open.spotify.com/artist/6JcD2YKEhgimweLpUI0NEw) | [All In For You \(feat\. KUČKA\)](https://open.spotify.com/album/1VCXiq1FH0cpjhMnSwueEK) | 2:54 |
 | 75 | [Why Why](https://open.spotify.com/track/7JuZuYCMq9RK4LgnJ3xnJS) | [BLOND:ISH](https://open.spotify.com/artist/6zsJjoCtL1WByG0VsuFWzR) | [Why Why](https://open.spotify.com/album/2oTmIJ3msSnvWWWwAqOvb5) | 3:05 |
 
-Snapshot ID: `AAAAAM4M4R3ISGNSB7E85DEWgRjlo+qq`
+Snapshot ID: `AAAAADTuNUnWipzjT/JC7h052z3kiLap`

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-13",
-  "description": "The hottest hits right now. ",
+  "description": "The hottest hits right now in Morocco.",
   "name": "Hot Hits Morocco",
   "tracks": [
     {
@@ -603,6 +603,28 @@
     },
     {
       "album": {
+        "name": "A MAN WITH A GUN",
+        "url": "https://open.spotify.com/album/1fPQXsgkWCQIvcLMgOeztV"
+      },
+      "artists": [
+        {
+          "name": "Tchubi",
+          "url": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1"
+        },
+        {
+          "name": "Saintemin",
+          "url": "https://open.spotify.com/artist/6yeHGVO3MrzOipOFQ2mvAL"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188500,
+      "name": "ANA BGHITEK",
+      "url": "https://open.spotify.com/track/6yD7n9UHwbmIJPPOswHn1h"
+    },
+    {
+      "album": {
         "name": "Ana wiyek (feat. ElGrandeToto)",
         "url": "https://open.spotify.com/album/5C7AcWhYlE9sBvtxDwdEqn"
       },
@@ -974,6 +996,32 @@
       "duration_ms": 227186,
       "name": "Balak",
       "url": "https://open.spotify.com/track/19rbX7Z2gQniLuShTi7VxP"
+    },
+    {
+      "album": {
+        "name": "POLARIS",
+        "url": "https://open.spotify.com/album/62y4sgKzQK4sNGAkRMpHBT"
+      },
+      "artists": [
+        {
+          "name": "Ramoon",
+          "url": "https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja"
+        },
+        {
+          "name": "Shaw",
+          "url": "https://open.spotify.com/artist/22XDOoz1O9YU6Ekq5FEcK1"
+        },
+        {
+          "name": "Balti",
+          "url": "https://open.spotify.com/artist/4cgw3nEf6uOQ2NqHwSXErR"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218666,
+      "name": "BALBOA",
+      "url": "https://open.spotify.com/track/6g2jU67glYfRMmuaXafiPI"
     },
     {
       "album": {
@@ -5712,7 +5760,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 336398,
       "name": "Life Is Real",
       "url": "https://open.spotify.com/track/70Ou8rph9E3tqebWIhn8T9"
@@ -7710,7 +7758,7 @@
       ],
       "date_added": "2025-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 183685,
       "name": "NUEVAYoL",
       "url": "https://open.spotify.com/track/5TFD2bmFKGhoCRbX61nXY5"
@@ -9389,6 +9437,24 @@
     },
     {
       "album": {
+        "name": "KAYIP PERSONA",
+        "url": "https://open.spotify.com/album/0gWJ1CcNLmXTdlgT8e9QRp"
+      },
+      "artists": [
+        {
+          "name": "BLOK3",
+          "url": "https://open.spotify.com/artist/1GMwSpFzrLd12jUX15bHB6"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186475,
+      "name": "Sebebi Yar",
+      "url": "https://open.spotify.com/track/1gd1TicErR4bwjR3CYxyra"
+    },
+    {
+      "album": {
         "name": "Sensa",
         "url": "https://open.spotify.com/album/04aZ9bzLSxCBwKBmo7UXwW"
       },
@@ -9712,7 +9778,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 157377,
       "name": "Skyline",
       "url": "https://open.spotify.com/track/1j2G3mA1IU54sGcsEON6HB"

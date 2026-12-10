@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-10-21",
-  "description": "Sit back, thand rakho te Chill Karlo with Parmish Verma\n",
+  "description": "Sit back, thand rakho te Chill Karlo with Yo Yo Honey Singh\n",
   "name": "Chill Karlo",
   "tracks": [
     {
@@ -922,7 +922,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 147582,
       "name": "Heater",
       "url": "https://open.spotify.com/track/0FI43BWpVXYhuAI2IO9pNH"
@@ -2248,6 +2248,32 @@
       "duration_ms": 156000,
       "name": "UNO REVERSE",
       "url": "https://open.spotify.com/track/4Nu4Yrk5SRK7KLRwSJ1iGi"
+    },
+    {
+      "album": {
+        "name": "Honey 3.0",
+        "url": "https://open.spotify.com/album/1M0Pn9Sjn6dxI5rxOJQW5V"
+      },
+      "artists": [
+        {
+          "name": "Yo Yo Honey Singh",
+          "url": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR"
+        },
+        {
+          "name": "Rony Ajnali",
+          "url": "https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw"
+        },
+        {
+          "name": "Gill Machhrai",
+          "url": "https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197295,
+      "name": "Vigdiyan Heeran (From \"Honey 3.0\")",
+      "url": "https://open.spotify.com/track/7qz4tPvG6hm4XeyjtTKNfT"
     },
     {
       "album": {

@@ -29,4 +29,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT7ItcGUvgJi.md) - [plain]
 | 19 | [ALL A DREAM](https://open.spotify.com/track/2Hk7vG2StUccLanpxy5lZF) | [LOVE LANGUAGE](https://open.spotify.com/artist/1S6Yd5OflS0VBmlfxlSoTM), [LISP](https://open.spotify.com/artist/6xA7T8KlOWbWzuOfsZZDYN) | [CANTLOSETHEHEAT](https://open.spotify.com/album/0BOyBmLaeltojjcnbkIF00) | 3:41 |
 | 20 | [Smoke & Mirrors](https://open.spotify.com/track/7dRMRxjFdMCnd59Bq4yxZs) | [Luke Million](https://open.spotify.com/artist/1khu4DLsGK5MWLbUlfKkgz), [Munan](https://open.spotify.com/artist/3ua99a1Zgdi8qY3Cpv92gE) | [Smoke & Mirrors](https://open.spotify.com/album/2GjQtKTmmaXnFtv87GAn6m) | 3:22 |
 
-Snapshot ID: `AAAAAAzowY3YEwD5TgAUMz3GcWYAo9P+`
+Snapshot ID: `AAAAAAsR4Y+Cp6pxz09QkefqlekHBDBt`

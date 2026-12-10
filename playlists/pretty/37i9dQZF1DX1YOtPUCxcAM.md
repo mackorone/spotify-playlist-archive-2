@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YOtPUCxcAM.md) - [plain]
 
 > The best and finest 90s Funk\. Cover: The Brand New Heavies.
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,893 likes - 102 songs - 8 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,931 likes - 102 songs - 8 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YOtPUCxcAM.md) - [plain]
 | 3 | [Groove Is in the Heart](https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb) | [Deee\-Lite](https://open.spotify.com/artist/4eQJIXFEujzhTVVS1gIfu5) | [World Clique](https://open.spotify.com/album/4sTAgYLZy5zwqR3kT1g0oh) | 3:51 |
 | 4 | [Apparently Nothin' \- Soul River](https://open.spotify.com/track/4vrb86qzVCqp9bBF0nCieR) | [Young Disciples](https://open.spotify.com/artist/3kJihkcV0ZHZCoKngxp5c4) | [Road To Freedom](https://open.spotify.com/album/11yGRDzeFpvgNVPwCW2QlU) | 5:21 |
 | 5 | [Turn On, Tune In, Cop Out \- Radio Edit](https://open.spotify.com/track/2SC4TS2QvUcKvXRFGgyyDc) | [Freak Power](https://open.spotify.com/artist/0uh9TDn4yP8gqCmrnIcOPJ) | [Drive\-Thru Booty](https://open.spotify.com/album/30CvHpK3jlKpgndhjOx3n2) | 4:24 |
-| 6 | [No Time To Play](https://open.spotify.com/track/0pPf7GFLcuqp3Eis5Hm5yw) | [Guru](https://open.spotify.com/artist/6xyaria4AcxjRuJZLkWvMW), [Ronny Jordan](https://open.spotify.com/artist/32WK2OuP2PG4r7sH7bUfN9), [DC Lee](https://open.spotify.com/artist/5KbqBh2kNs9JzwTtcQrgss) | [Jazzmatazz Volume 1](https://open.spotify.com/album/64J8girYqmK86ebqBayrjQ) | 4:54 |
+| 6 | [No Time To Play](https://open.spotify.com/track/0pPf7GFLcuqp3Eis5Hm5yw) | [Guru](https://open.spotify.com/artist/6xyaria4AcxjRuJZLkWvMW), [Ronny Jordan](https://open.spotify.com/artist/32WK2OuP2PG4r7sH7bUfN9), [Dee C\. Lee](https://open.spotify.com/artist/694Ao86qG13aI7X1bbWrOX) | [Jazzmatazz Volume 1](https://open.spotify.com/album/64J8girYqmK86ebqBayrjQ) | 4:54 |
 | 7 | [Sexy M.F.](https://open.spotify.com/track/3DqvBu9MpNNz4UToUXDJ4u) | [Prince](https://open.spotify.com/artist/5a2EaR3hamoenG9rDuVn8j) | [\[Love Symbol\]](https://open.spotify.com/album/03JxJZCOK54jmkrhlDczlA) | 5:26 |
 | 8 | [Fantastic Voyage](https://open.spotify.com/track/3QlTzofanSqDWywxEzGGE2) | [Coolio](https://open.spotify.com/artist/3y24n3XhZ96wgwRXjvS17T) | [It Takes a Thief](https://open.spotify.com/album/3AZYNdRI9wD3xaRYuqMmZB) | 5:34 |
 | 9 | [Blow Your Brains Out](https://open.spotify.com/track/4xnCBaYumvPVj57y3G0wKt) | [Brooklyn Funk Essentials](https://open.spotify.com/artist/4r4tRC1EUpfUCLjwQXP5EA) | [Cool And Steady And Easy](https://open.spotify.com/album/4MTudI2qwuB2eV3tbVvwBA) | 4:58 |
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YOtPUCxcAM.md) - [plain]
 | 101 | [Throw Your Hands Up \- Treach Version](https://open.spotify.com/track/5AQXqGCGr4AIKsWDMv18YB) | [L.V.](https://open.spotify.com/artist/2LhsePRtgCo4THVKULQBL7) | [I Am L.V.](https://open.spotify.com/album/0ul5KNzHUj1BIIaJPsiKgT) | 3:50 |
 | 102 | [Short but Funky](https://open.spotify.com/track/6wgHXUrJziEmONrs4kioJe) | [Too $hort](https://open.spotify.com/artist/4sb7rZNN93BSS6Gqgepo4v) | [Short Dog's In The House](https://open.spotify.com/album/3zelBkWHW8aaKkSSX1fdSt) | 4:13 |
 
-Snapshot ID: `AAAAABPJ39g8p95lz5LLZ4Oqxbingdtr`
+Snapshot ID: `AAAAAC66n70lAW5/SAUV7gx1EDo472qH`

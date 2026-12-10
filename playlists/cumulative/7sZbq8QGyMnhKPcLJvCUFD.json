@@ -5609,6 +5609,24 @@
     },
     {
       "album": {
+        "name": "Burn",
+        "url": "https://open.spotify.com/album/7Bk2RZrhY32IkWheXWwxsR"
+      },
+      "artists": [
+        {
+          "name": "Diamond Eyes",
+          "url": "https://open.spotify.com/artist/7u7MDzwo7VtVe7FhS3cq8Y"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150697,
+      "name": "Burn",
+      "url": "https://open.spotify.com/track/6tWyozO0Ht8l6P4VF5Wucs"
+    },
+    {
+      "album": {
         "name": "Burn 'Em",
         "url": "https://open.spotify.com/album/1ido5O2sm2e594j6Qfx2Rp"
       },

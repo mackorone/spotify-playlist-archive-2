@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0TrWIhtmeqJ.md) - [plain]
 
 > For the new generation of trendsetters coming through, we move\. Cover: deathtoricky
 
-[Spotify](https://open.spotify.com/user/spotify) - 99,683 likes - 60 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 99,681 likes - 60 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0TrWIhtmeqJ.md) - [plain]
 | 59 | [FLASH!](https://open.spotify.com/track/5p0mOiV4U0PyMvcXnruLVC) | [Ahmed, With Love.](https://open.spotify.com/artist/1qYmvB1zTqFQRaRL6j2ZuK) | [FLASH!](https://open.spotify.com/album/26gmA1Dt5vWvmlK2iCMW5x) | 2:03 |
 | 60 | [whatsmyname.](https://open.spotify.com/track/1unfFHOtE6yRnX6o9bvPy3) | [Twenty'8](https://open.spotify.com/artist/0rQFPuJq7wkvQny90lguiu), [MASTACHEEF](https://open.spotify.com/artist/4WaCPYw2LOzejumrKnnJsk) | [whatsmyname.](https://open.spotify.com/album/198YsoNgf6041tbh9Qi94P) | 2:10 |
 
-Snapshot ID: `AAAAAHDMsB3ByjhLCeO6HUToxgU/huLC`
+Snapshot ID: `AAAAACT7h5Y23Km97QHHYr9DEV4Cuh37`

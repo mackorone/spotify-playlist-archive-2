@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from  Zinoleesky  and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 234,013 likes - 64 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 234,117 likes - 64 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -73,4 +73,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 63 | [Happiness](https://open.spotify.com/track/2u38eiI5eOrVmTghd0vvip) | [Mr Leo](https://open.spotify.com/artist/0sfURdhcmXyrcFEWaJ2IJI), [Eddy Kenzo](https://open.spotify.com/artist/3eTpitQsrNQdmkQJHS2v2j) | [Happiness](https://open.spotify.com/album/3f9KvMKGeq9YAPFcKqmaxm) | 3:12 |
 | 64 | [Symphony](https://open.spotify.com/track/2RP9vNhe3PV5yiaoxWXYV4) | [Wademix](https://open.spotify.com/artist/0bXGq88PdstXaKPeLLDg3q), [Tehga](https://open.spotify.com/artist/4JaPodDelWK74qBNwXwy9a) | [Symphony](https://open.spotify.com/album/0JoXySbPhfHqTuJwXu00QU) | 2:41 |
 
-Snapshot ID: `AAAAAEYQshvVYijA55qXI6t60fbr5jAJ`
+Snapshot ID: `AAAAADDoLmEL3ov79F/HKfJo3vFcZGjm`

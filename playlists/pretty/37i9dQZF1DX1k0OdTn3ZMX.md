@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1k0OdTn3ZMX.md) - [plain]
 
 > nü\-metal revival is happening here and now with Empty Shell Casing
 
-[Spotify](https://open.spotify.com/user/spotify) - 136,367 likes - 100 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 136,429 likes - 100 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1k0OdTn3ZMX.md) - [plain]
 | 99 | [Anywhere But Here](https://open.spotify.com/track/59zuxuMunHtFDKYPq1EtR0) | [Moodring](https://open.spotify.com/artist/75gi4UlMiDGTClCgtZVpH0) | [Anywhere But Here](https://open.spotify.com/album/5fixRDMNxDv5L58J8jhEpG) | 3:20 |
 | 100 | [Brand New Generation](https://open.spotify.com/track/0vt7iixdB9F0AHNsjIu9Dk) | [Eralise](https://open.spotify.com/artist/504J12bSagoGwTf3FICGTB), [Dropout Kings](https://open.spotify.com/artist/0COl8x4QKImQ0IBO8KjomQ) | [Brand New Generation](https://open.spotify.com/album/4f2YafQIQbHdTwE6jvLEwA) | 3:29 |
 
-Snapshot ID: `AAAAAO/mmA2kwfujPU5RgOz7xXBglDoL`
+Snapshot ID: `AAAAAOW5f6VNPg0uGX8jWGVuVAWecNsd`

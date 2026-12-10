@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ESMLExvnY4.md) - [plain]
 
 > Our editors' picks for best indie songs of the year\. Cover: Remi Wolf
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,856 likes - 100 songs - 5 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 85,056 likes - 100 songs - 5 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3ESMLExvnY4.md) - [plain]
 | 99 | [I Don't Know Why I Said That](https://open.spotify.com/track/0sGgseWHrfxZsCSLZ1YjtZ) | [Me As A Girl](https://open.spotify.com/artist/5TwlVv5wao2sHAZJ0MVJOQ) | [I Don't Know Why I Said That](https://open.spotify.com/album/4eUgX0wMxNLxWFFRNgJgZm) | 2:46 |
 | 100 | [Thank You](https://open.spotify.com/track/0YwtsLxxci8s57omyhPvfV) | [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [Stick Around For Tea](https://open.spotify.com/album/6fHv4lP1mfXizl1StQkRLU) | 3:36 |
 
-Snapshot ID: `AAAAADSVr1uMgifqpsodHU9KfVEgikAW`
+Snapshot ID: `AAAAAPWYcvUl2WtUCTgc4Q1vhXcNP+BI`

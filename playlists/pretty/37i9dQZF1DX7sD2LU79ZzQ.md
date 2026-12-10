@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 
 > Lagu\-lagu terkini yang sedang beranjak menjadi hit\. Cover: kira
 
-[Spotify](https://open.spotify.com/user/spotify) - 153,727 likes - 101 songs - 6 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 153,731 likes - 101 songs - 6 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sD2LU79ZzQ.md) - [plain]
 | 100 | [Ini Bukan Cinta](https://open.spotify.com/track/3KFi5afCTz6clzLXK7noue) | [ASTRI](https://open.spotify.com/artist/7rn4Z9vVBJDsz4ehMwCmOg) | [Ini Bukan Cinta](https://open.spotify.com/album/2BScMn8yGahXrZs5qAV0Ex) | 2:54 |
 | 101 | [Bingung](https://open.spotify.com/track/3pYQtXUacsV3D0ZQDutYX2) | [Deredia](https://open.spotify.com/artist/2suoGMN4uGe4gCBFwfkfoz) | [Bingung](https://open.spotify.com/album/4UO1rDZd4ULuEaCxCmFbwS) | 3:48 |
 
-Snapshot ID: `AAAAAGigssLQvvi6n0ne2Fps1DqO0wER`
+Snapshot ID: `AAAAAIYWv3e3/GF15tEPkEY7zL5BbIyf`

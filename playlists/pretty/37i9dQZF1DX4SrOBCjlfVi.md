@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring 2 Chainz, Don Toliver, Sexyy Red and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 399,562 likes - 50 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 399,608 likes - 50 songs - 2 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 49 | [Black Truck](https://open.spotify.com/track/5qh4AdvNVcLJg7SHLqzdTJ) | [414JungleBaby](https://open.spotify.com/artist/3TFyq714PjLQ9qtsCiC1GM) | [Black Truck](https://open.spotify.com/album/7svAeY2zHmoRqlpgpGvQwK) | 1:39 |
 | 50 | [HAVING MOTION](https://open.spotify.com/track/7gvAHNrHWMMDNEtytxEK75) | [Fijimacintosh](https://open.spotify.com/artist/5NaFXQQX19INaDDdIZ02sp), [Trippie Redd](https://open.spotify.com/artist/6Xgp2XMz1fhVYe7i6yNAax) | [UNISEX](https://open.spotify.com/album/6yQsbmXSVeOClwgDVRGjMa) | 3:07 |
 
-Snapshot ID: `AAAAAMklhVTilW97SEZ/66CyNLTe0p6f`
+Snapshot ID: `AAAAAGHc4ZLuMO4dEbI65bBM2KnqKCyN`

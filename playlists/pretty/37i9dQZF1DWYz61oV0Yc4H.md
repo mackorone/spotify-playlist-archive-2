@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYz61oV0Yc4H.md) - [plain]
 
 > Our editor's picks for the best indie songs of 2026\. Cover: Fontaines D.C.
 
-[Spotify](https://open.spotify.com/user/spotify) - 79,627 likes - 75 songs - 4 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 79,637 likes - 75 songs - 4 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYz61oV0Yc4H.md) - [plain]
 | 74 | [call me yours](https://open.spotify.com/track/6IND7ZZc6Lr775gQ0tH0Us) | [hanbee](https://open.spotify.com/artist/1so016J03vtcKN2mKWprQk) | [daydream radio](https://open.spotify.com/album/2QDEGhH0dJtK4IjjSL7tE4) | 3:24 |
 | 75 | [Marina](https://open.spotify.com/track/2DFDBlqU1kwvGj9pAzygIa) | [Ugly \(UK\)](https://open.spotify.com/artist/5V1vRp27m0PLepQehI2tnf) | [The South Facade](https://open.spotify.com/album/3rx3E58LXTjVFsgzu7DYP9) | 3:25 |
 
-Snapshot ID: `AAAAAEtp+cQlmeZ+UdgIBSIyluFjsBmQ`
+Snapshot ID: `AAAAAAHbX9oCjwZy54T+H4KB9dsft5mz`

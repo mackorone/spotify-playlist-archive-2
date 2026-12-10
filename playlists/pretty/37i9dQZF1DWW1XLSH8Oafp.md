@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW1XLSH8Oafp.md) - [plain]
 
 > ur on the list bb 🪐 featuring Ammara
 
-[Spotify](https://open.spotify.com/user/spotify) - 479,250 likes - 100 songs - 5 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 479,239 likes - 100 songs - 5 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW1XLSH8Oafp.md) - [plain]
 | 99 | [why? \(nebula\)](https://open.spotify.com/track/3hS2uX4kSjgGjZptEFbgCr) | [Sillage](https://open.spotify.com/artist/5tQCbzDeBy8NlI90GKQdf6), [Sophiz](https://open.spotify.com/artist/5H1y7yh5JGs79h3Dfa59d4) | [why? \(nebula\)](https://open.spotify.com/album/0hLzNv94kBjFkSGpmPf6Ul) | 3:29 |
 | 100 | [Lost Signal](https://open.spotify.com/track/2I597clj5PJWixyMR47HRi) | [Internet Cafe](https://open.spotify.com/artist/53k5QCjTcDkWtbltJLSIq6) | [Lost Signal](https://open.spotify.com/album/5kThtU5Z2FvPVAvjA0opCQ) | 2:33 |
 
-Snapshot ID: `AAAAAK284Fdnh6ckMpyx6aJ8aCZ23hFv`
+Snapshot ID: `AAAAAIEFuNWD7yNIy2Wf8ch0U/x0+NOj`

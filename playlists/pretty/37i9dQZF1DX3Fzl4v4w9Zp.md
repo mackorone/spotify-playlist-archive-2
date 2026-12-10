@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Fzl4v4w9Zp.md) - [plain]
 
 > Where roots meet what’s next\. Cover: Eddie 9V
 
-[Spotify](https://open.spotify.com/user/spotify) - 620,594 likes - 99 songs - 6 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 620,584 likes - 99 songs - 6 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Fzl4v4w9Zp.md) - [plain]
 | 98 | [Ride On](https://open.spotify.com/track/0JRAb68EKNBaZwrkUBMVvq) | [Coleman Jennings](https://open.spotify.com/artist/3hxrh6IPuATmIiJuGNSdpp) | [Ride On](https://open.spotify.com/album/4wZ9RtuL0b46pD8dHzl606) | 2:58 |
 | 99 | [Hill Folk](https://open.spotify.com/track/2MWXqBWawV1GCgN9JIDrko) | [Nick Shoulders](https://open.spotify.com/artist/4Vydw38lzh6aKIGqzZdwRS) | [Refugia Blues](https://open.spotify.com/album/6FVYuULGKRAC9dbCTpILg8) | 3:42 |
 
-Snapshot ID: `AAAAACDsvQmWvsJOpg/sgUW6a18Ej1nC`
+Snapshot ID: `AAAAABELUc3eS6XBSAyuEFl3yre4lJa2`

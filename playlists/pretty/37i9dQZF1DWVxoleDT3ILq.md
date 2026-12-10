@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxoleDT3ILq.md) - [plain]
 
 > Humboldt en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 113,056 likes - 70 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 113,038 likes - 70 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVxoleDT3ILq.md) - [plain]
 | 69 | [DIAS LLUVIOSOS](https://open.spotify.com/track/76FdJ7Kb3cNaXPoOAyW2Wi) | [Jas Marty](https://open.spotify.com/artist/5TEGj13rqwwEDuuCCECNWE), [Plastikboy](https://open.spotify.com/artist/3VN7GXEjDqW4IyEO3HgLYp) | [DIAS LLUVIOSOS](https://open.spotify.com/album/0LlsOHPgUsMadauJL0VALz) | 2:40 |
 | 70 | [Ánima](https://open.spotify.com/track/5hLydDD0bzmrybiZJJ0Uis) | [Spiral Vortex](https://open.spotify.com/artist/4bvm188tbbv8vPZvWExXsb), [Vinyl Williams](https://open.spotify.com/artist/7GJ7lI9jmrNOuxBEcNQHPT) | [Ánima](https://open.spotify.com/album/5WbdyZc6AuwNxtpih7qSd2) | 3:49 |
 
-Snapshot ID: `AAAAAKjfbeWu5BkBY9D9d0dCM5u/NCNG`
+Snapshot ID: `AAAAAL6DuGKqurZrB/o0zLV+yT2k9yHU`

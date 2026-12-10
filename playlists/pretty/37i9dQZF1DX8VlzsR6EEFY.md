@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8VlzsR6EEFY.md) - [plain]
 
 > Los videos más frescos de la <a href="spotify:genre:0JQ5DAqbMKFDTEtSaS4R92"> Música Mexicana</a>\. Marco Marroquin en portada 🌹
 
-[Spotify](https://open.spotify.com/user/spotify) - 178,348 likes - 62 songs - 3 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 178,372 likes - 62 songs - 3 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8VlzsR6EEFY.md) - [plain]
 | 9 | [Mi Tesoro \- Boleros De Siempre \(En Vivo\)](https://open.spotify.com/track/2mGi6DYHITqZ7z0Opx0RnC) | [PALOMAZO NORTEÑO](https://open.spotify.com/artist/3Ok9uA7y10FoqTp6hC1ZkC) | [Desde La México Capítulo 5 \(Boleros De Siempre\) \(En Vivo\)](https://open.spotify.com/album/6aDllX40LCZvO7h2cOUgTz) | 2:48 |
 | 10 | [Mirar La Luna](https://open.spotify.com/track/09fQPypTWpF3lsNj6zp74o) | [Gabito Ballesteros](https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf) | [Mirar La Luna](https://open.spotify.com/album/5LyIL8ZVFNfJMReUfVgCNS) | 3:06 |
 | 11 | [Allá En Sonora](https://open.spotify.com/track/6YVjpUkK6U0pTLYNGZ44uw) | [Chino Pacas](https://open.spotify.com/artist/2rmkQLzj0k4nZdQehOUByO), [Jonathan Caro](https://open.spotify.com/artist/7y6eZQZwyUvR4PlZOVSR7I) | [Allá En Sonora](https://open.spotify.com/album/08AO5vA6G0vmLQPZ2t3O72) | 3:15 |
-| 12 | [Par De Anillos](https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF) | [El De Las R's](https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j) | [Par De Anillos](https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA) | 4:21 |
+| 12 | [Par De Anillos \- En Vivo](https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF) | [El De Las R's](https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j) | [Par De Anillos \(En Vivo\)](https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA) | 4:21 |
 | 13 | [Perdón, Perdón](https://open.spotify.com/track/6LJakDnOC0db74PGOS21hY) | [La Imponente Vientos de Jalisco](https://open.spotify.com/artist/4Tx6Ti44QhL2JRmHSu1mU7) | [Perdón, Perdón](https://open.spotify.com/album/7cns8h9N88CZmD9JyLTDmE) | 3:49 |
 | 14 | [Recuerdos en Común](https://open.spotify.com/track/1OTu4EnkuDeqXc737rTPkf) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV), [Alfredo Olivas](https://open.spotify.com/artist/5xYNmNkaWRqu3e5F4UXME8) | [Recuerdos en Común](https://open.spotify.com/album/7AQjCCvBckdQQ1OJ3zv9iT) | 3:34 |
 | 15 | [Volteando Al Pasado](https://open.spotify.com/track/746MTR5qF4EJs3p3ugWkHT) | [Los Ejemplares del Rancho](https://open.spotify.com/artist/6kimDIidGkVRPLCAxNVBgY) | [Volteando Al Pasado](https://open.spotify.com/album/4zQjpRS8EW15R8dHCUR1DF) | 3:35 |
@@ -71,4 +71,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8VlzsR6EEFY.md) - [plain]
 | 61 | [Don Julio](https://open.spotify.com/track/0peBqx4JfplNavU6rmDH7s) | [Asmed](https://open.spotify.com/artist/03LtkSHCEhzQtKTdt7R1Ad), [Moy Bobadilla](https://open.spotify.com/artist/6H8yLg2ml8H94LRjriezMR) | [Don Julio](https://open.spotify.com/album/62IpRGB3quY1GXT2kjt3fF) | 3:25 |
 | 62 | [Amor Incondicional](https://open.spotify.com/track/5CKScf4f1WFhzhiHw6v3ND) | [Raymix](https://open.spotify.com/artist/0hHT2BH7XTm3ZdZb6CX064) | [Raymix X](https://open.spotify.com/album/4YBHbLRO6mrkG4QC3p9cfD) | 4:15 |
 
-Snapshot ID: `AAAAACUspOnLS3gPzz10Tp4wBHACTIbj`
+Snapshot ID: `AAAAAMWOm2sj/MZepVTrvaL2MtpuBKqd`

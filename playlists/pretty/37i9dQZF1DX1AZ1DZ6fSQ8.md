@@ -4,9 +4,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1AZ1DZ6fSQ8.md) - [plain]
 
 > Delightful scares for the whole family.
 
-[Spotify](https://open.spotify.com/user/spotify) - 148 likes - 0 song - 0 sec
+[Spotify](https://open.spotify.com/user/spotify) - 147 likes - 0 song - 0 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 
-Snapshot ID: `AAAAACGQ032x+CekoECuIyzJ6/bxkNmB`
+Snapshot ID: `AAAAAI84B/gsquUbPv+I0ZDFDXklXTWG`

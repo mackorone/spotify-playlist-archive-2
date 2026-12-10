@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5OWRwJruafQ.md) - [plain]
 
 > Keep it Punjabi, keep it real\. Cover: Karan Aujla
 
-[Spotify](https://open.spotify.com/user/spotify) - 121,672 likes - 100 songs - 4 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 121,736 likes - 100 songs - 4 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5OWRwJruafQ.md) - [plain]
 | 99 | [California](https://open.spotify.com/track/1SlT79Pmk6vTiyO8l7bEdB) | [NIJJAR](https://open.spotify.com/artist/4tnu4MuDLf51KcBOYvaB5W) | [California](https://open.spotify.com/album/73T4yFzSVGkDw9WeYsVZtN) | 2:48 |
 | 100 | [Have Too](https://open.spotify.com/track/3OKiaEUDDEnsZeh4yOvhLp) | [Jass Bajwa](https://open.spotify.com/artist/4ziCsS6bX7D9e5cuCVRktx) | [Have Too](https://open.spotify.com/album/2MxwtkkcQv2GYahjmuKnNS) | 2:04 |
 
-Snapshot ID: `AAAAACyfG3hvKCX5Pb5Kp3SwwlGBtoLv`
+Snapshot ID: `AAAAAJgVg20FwiXSiVLkqvLJJMH2/13X`

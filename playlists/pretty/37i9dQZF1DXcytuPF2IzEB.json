@@ -1,12 +1,12 @@
 {
   "description": "Disco, acid and synths galore - all your favourite 80s dance hits!",
-  "num_followers": 301076,
+  "num_followers": 301094,
   "original_name": "80s Dance Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACG1ulpJkl/vf55xOd3Tb+8oCdJD",
+  "snapshot_id": "AAAAAK7t5hdYGTt9NVaM0cVIaz9Tehpl",
   "tracks": [
     {
       "added_at": "2024-03-18 17:19:47",
@@ -775,22 +775,18 @@
     {
       "added_at": "2024-03-18 17:19:47",
       "album": {
-        "name": "The Best Of Mantronix (1985 - 1999)",
-        "url": "https://open.spotify.com/album/20UnpDF1GFqUYHOPiLjWGK"
+        "name": "Foundation",
+        "url": "https://open.spotify.com/album/3ogZnk3kh6WOdJi8v1W0fH"
       },
       "artists": [
         {
-          "name": "Mantronix",
-          "url": "https://open.spotify.com/artist/0grZF2s6ADKiTGwf8EVZEY"
-        },
-        {
-          "name": "Wondress",
-          "url": "https://open.spotify.com/artist/7KIhpjxlijX6ntQgj6rAmH"
+          "name": "Ten City",
+          "url": "https://open.spotify.com/artist/3DIaOWIVFxJdTYyEb9mXzi"
         }
       ],
-      "duration_ms": 247000,
-      "name": "Got To Have Your Love - Radio Edit",
-      "url": "https://open.spotify.com/track/4qMkEKu8MVqEafFMrncGRa"
+      "duration_ms": 255200,
+      "name": "That's the Way Love Is - Underground Mix; Edit",
+      "url": "https://open.spotify.com/track/5eFCFpmDbqGqpdOVE9CXCh"
     },
     {
       "added_at": "2024-03-18 17:19:47",
@@ -811,18 +807,22 @@
     {
       "added_at": "2024-03-18 17:19:47",
       "album": {
-        "name": "Foundation",
-        "url": "https://open.spotify.com/album/3ogZnk3kh6WOdJi8v1W0fH"
+        "name": "The Best Of Mantronix (1985 - 1999)",
+        "url": "https://open.spotify.com/album/20UnpDF1GFqUYHOPiLjWGK"
       },
       "artists": [
         {
-          "name": "Ten City",
-          "url": "https://open.spotify.com/artist/3DIaOWIVFxJdTYyEb9mXzi"
+          "name": "Mantronix",
+          "url": "https://open.spotify.com/artist/0grZF2s6ADKiTGwf8EVZEY"
+        },
+        {
+          "name": "Wondress",
+          "url": "https://open.spotify.com/artist/7KIhpjxlijX6ntQgj6rAmH"
         }
       ],
-      "duration_ms": 255200,
-      "name": "That's the Way Love Is - Underground Mix; Edit",
-      "url": "https://open.spotify.com/track/5eFCFpmDbqGqpdOVE9CXCh"
+      "duration_ms": 247000,
+      "name": "Got To Have Your Love - Radio Edit",
+      "url": "https://open.spotify.com/track/4qMkEKu8MVqEafFMrncGRa"
     },
     {
       "added_at": "2024-03-18 17:19:47",

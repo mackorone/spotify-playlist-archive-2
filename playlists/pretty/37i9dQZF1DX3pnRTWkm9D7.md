@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3pnRTWkm9D7.md) - [plain]
 
 > <a href="spotify:user:spotify:playlist:37i9dQZF1DWXQXM7agvwjO">.ORG</a>  presents Asian Indie songs we loved the most in 2026\. \#SpotifyWrapped Cover: Silica Gel
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,371 likes - 75 songs - 4 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,375 likes - 75 songs - 4 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3pnRTWkm9D7.md) - [plain]
 | 74 | [Space Between](https://open.spotify.com/track/3tMd2EbpFTb2OFdmdztIa8) | [Rosalyn](https://open.spotify.com/artist/0eBxT8cgP2efRvTQWyomVY) | [Liquid Fire](https://open.spotify.com/album/45Wua7XMdr2jDLDciTfOkA) | 5:02 |
 | 75 | [平凡的一天](https://open.spotify.com/track/3gHHVUR1TqD2qKazAuETGg) | [紙鳶](https://open.spotify.com/artist/05delKph4l4CQoZ5seRwW9), [知更](https://open.spotify.com/artist/5L84ifCEkzPSo2pE0FQ6KE) | [缺頁的名冊](https://open.spotify.com/album/52tjZJdSVdWrT0gYuyiQ6H) | 4:40 |
 
-Snapshot ID: `AAAAAOMGyh6Gh6zDAI50efAkSK6h5V7d`
+Snapshot ID: `AAAAAInxmF5/sTRB2gIc5nHNZekgpzhP`

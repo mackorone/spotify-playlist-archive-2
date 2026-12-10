@@ -2,9 +2,9 @@
 
 ### [Chill Karlo](https://open.spotify.com/playlist/37i9dQZF1DX9L0PulSSl2E)
 
-> Sit back, thand rakho te Chill Karlo with Parmish Verma
+> Sit back, thand rakho te Chill Karlo with Yo Yo Honey Singh
 
-109 songs - 5 hr 10 min
+110 songs - 5 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@
 | [God Damn](https://open.spotify.com/track/209QxKVJzh2FLUmZHpYs4m) | [Badshah](https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1), [Karan Aujla](https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ), [Hiten](https://open.spotify.com/artist/597A6e3D22Vq4gxyh4mUjh) | [Ek Tha Raja](https://open.spotify.com/album/0LcyzKKw3RjFKL6ygISTeU) | 2:47 | 2025-10-17 |  |
 | [Goriye](https://open.spotify.com/track/1FOPiw2HXNHmxg76vFfN4I) | [Deep Jandu](https://open.spotify.com/artist/2RJawMqX9ESxws2KMtHyP3) | [Goriye](https://open.spotify.com/album/0QNTv6Cq8t4LaFRqDxfMVD) | 3:05 | 2025-10-17 | 2025-10-25 |
 | [Gustakhiyan \(From"Madhaniyan"\) \- Original Motion Picture Soundtrack](https://open.spotify.com/track/1Ogj157TMEJugMZchWKscQ) | [The Landers](https://open.spotify.com/artist/7KEQQy9VJpx2xaojUu2VTp), [Jasmeen Akhtar](https://open.spotify.com/artist/26Nqjj62IAXWZJptGopt9C), [Davi Singh](https://open.spotify.com/artist/04C4hliPNKc6VZsTzmyyq0), [SYNC](https://open.spotify.com/artist/2AgkVvon5F9e3XEBveFe5K) | [Gustakhiyan \(From"Madhaniyan"\) \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/4rjHEHa2D2sIxaya1ciyxl) | 2:43 | 2025-10-17 | 2026-08-22 |
-| [Heater](https://open.spotify.com/track/0FI43BWpVXYhuAI2IO9pNH) | [Supreme Sidhu](https://open.spotify.com/artist/1ZepPUbPtyDgmq1ktCLqcN), [Shiiv](https://open.spotify.com/artist/1QNNJQV9fWB0o73y3fZAnj) | [Better Late Than Never](https://open.spotify.com/album/7LZj19MRlz22g0fdtzHspn) | 2:27 | 2026-09-11 |  |
+| [Heater](https://open.spotify.com/track/0FI43BWpVXYhuAI2IO9pNH) | [Supreme Sidhu](https://open.spotify.com/artist/1ZepPUbPtyDgmq1ktCLqcN), [Shiiv](https://open.spotify.com/artist/1QNNJQV9fWB0o73y3fZAnj) | [Better Late Than Never](https://open.spotify.com/album/7LZj19MRlz22g0fdtzHspn) | 2:27 | 2026-09-11 | 2026-12-10 |
 | [HeatWave](https://open.spotify.com/track/18Kbm07VKHPd5RJcPgI0rw) | [Merza](https://open.spotify.com/artist/1pbDpKcGxY1oLZXhHGzk4U), [40k](https://open.spotify.com/artist/6nAMu7pGqdwUSsGMZPUvSk) | [HeatWave](https://open.spotify.com/album/1MjTUCspk4VLjJUlBKZzjK) | 2:09 | 2026-06-12 | 2026-07-04 |
 | [Hero \(From "Badnaam"\)](https://open.spotify.com/track/0jF77Ini9zPCMMs7lmfogV) | [Navaan Sandhu](https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1), [Jayy Randhawa](https://open.spotify.com/artist/6VlwEqlRo5sra59dvTcB9w), [Yaari Ghuman](https://open.spotify.com/artist/1joJsPgNOvnSwUlCKwst3N) | [Hero \(From "Badnaam"\)](https://open.spotify.com/album/6WZJofCfrV15hdQX7AyfeL) | 3:33 | 2025-10-17 | 2025-12-11 |
 | [HIM.](https://open.spotify.com/track/2TQy6HAI99JYNw2cKGYAE8) | [Karan Aujla](https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ), [Ikky](https://open.spotify.com/artist/3nqS8jzqmsPKFJTp0BOIel) | [P\-POP CULTURE](https://open.spotify.com/album/56ojNOZ9rz0PnhSaHHTL7y) | 3:11 | 2025-10-17 |  |
@@ -105,6 +105,7 @@
 | [Time Zone](https://open.spotify.com/track/7BYUk5oobYwgPmA3AI0Cfk) | [Kaka](https://open.spotify.com/artist/1Oh5bPXjw5jreVFhKc4jux) | [Time Zone](https://open.spotify.com/album/6Abzn75tCTcYpYAIwiT8qR) | 2:50 | 2026-10-23 |  |
 | [Tu Hi Tu](https://open.spotify.com/track/6CJJrzYY70oy6cxA8BkVIL) | [Garry Sandhu](https://open.spotify.com/artist/7M3xY5iHSzEtoL3FpqOD75), [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Avvy Sra](https://open.spotify.com/artist/4qjiRRFcM4WZ0aJ3IHdWPN) | [Tu Hi Tu](https://open.spotify.com/album/3ut0f8F0cZvrZQGwP2gcoe) | 2:38 | 2026-04-23 | 2026-05-22 |
 | [UNO REVERSE](https://open.spotify.com/track/4Nu4Yrk5SRK7KLRwSJ1iGi) | [Xvir Grewal](https://open.spotify.com/artist/6kGxwXzhQX2OfUcGNi5Rh6) | [UNO REVERSE](https://open.spotify.com/album/2S0ihVhOLkBCfk5T1ZFCK2) | 2:36 | 2025-10-17 | 2025-11-07 |
+| [Vigdiyan Heeran \(From "Honey 3.0"\)](https://open.spotify.com/track/7qz4tPvG6hm4XeyjtTKNfT) | [Yo Yo Honey Singh](https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR), [Rony Ajnali](https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw), [Gill Machhrai](https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE) | [Honey 3.0](https://open.spotify.com/album/1M0Pn9Sjn6dxI5rxOJQW5V) | 3:17 | 2026-12-09 |  |
 | [VOGUE](https://open.spotify.com/track/1JdCyAEy9YLNj5LDDpz73F) | [Guru Randhawa](https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL), [Gill Machhrai](https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE), [Rony Ajnali](https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw), [Dilmaan](https://open.spotify.com/artist/5iRP5VM9JGkM6aMQbbfkBK) | [VOGUE](https://open.spotify.com/album/1PawA1kXPiDO3BHKow7VzH) | 2:22 | 2026-03-25 |  |
 | [Volcano Lava](https://open.spotify.com/track/04aAGNvZUMU8RVivF8yBRn) | [Romey Maan](https://open.spotify.com/artist/2hmIpieYhZEQJDzlWpNMQg), [Sulfa](https://open.spotify.com/artist/3eHfEU2o61RWizp6PrD9T0) | [Volcano Lava](https://open.spotify.com/album/1Aj5Uo9cWxGXhYAAXltefQ) | 2:36 | 2026-03-13 | 2026-05-23 |
 | [VPO](https://open.spotify.com/track/2YHbCcS4DB4bajUZ4awjOz) | [Mankirt Aulakh](https://open.spotify.com/artist/3uHUKCspaCzAab9A3LlGAr), [Sultaan](https://open.spotify.com/artist/7frYUe4C7A42uZqCzD34Y4), [Dr Zeus](https://open.spotify.com/artist/1zrFFDzoE9XXyjEqqgDpMm) | [Dealer Is Back](https://open.spotify.com/album/6anMG6Hhio7fN3eMgPUBTs) | 2:45 | 2026-05-22 | 2026-06-26 |

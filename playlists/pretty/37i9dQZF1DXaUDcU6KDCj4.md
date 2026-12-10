@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 
 > Hear what's new in folk, roots & indie singer\-songwriter\. Cover: Kevin Morby & Waxahatchee <3
 
-[Spotify](https://open.spotify.com/user/spotify) - 886,475 likes - 199 songs - 12 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 886,439 likes - 199 songs - 12 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -208,4 +208,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaUDcU6KDCj4.md) - [plain]
 | 198 | [Instant Validation](https://open.spotify.com/track/4q6JcwpmeKEXq2G6QrL592) | [Meg Lui](https://open.spotify.com/artist/0ei3gCD1ByhH4bn6DeGBsJ), [Sufjan Stevens](https://open.spotify.com/artist/4MXUO7sVCaFgFjoTI5ox5c) | [Instant Validation](https://open.spotify.com/album/4BvEr5LslWxTNmYsZ4gcgD) | 3:36 |
 | 199 | [Grace Notes \- Acoustic](https://open.spotify.com/track/3eErerl3mq1grqPsgr1CPK) | [Iron & Wine](https://open.spotify.com/artist/4M5nCE77Qaxayuhp3fVn4V) | [Hen's Teeth \(Deluxe Edition\)](https://open.spotify.com/album/535KMvufT0zWU4ODZPpsOx) | 4:47 |
 
-Snapshot ID: `AAAAAN918qZE26/2P1TCNp4HwbbdAAmR`
+Snapshot ID: `AAAAAEWvcWrKET0BUFKXJAqefJdHUHKn`

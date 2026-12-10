@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Ethel Cain
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,285,727 likes - 190 songs - 11 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,285,653 likes - 190 songs - 11 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -199,4 +199,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 189 | [Flashback](https://open.spotify.com/track/6k6YMNQLTcKo9PfyJ0rNNC) | [Sen Morimoto](https://open.spotify.com/artist/3zlWvRPwLwGSi2v6ltrhOl) | [Time Is On Your Side](https://open.spotify.com/album/4JixhXYxAWZziENxa3dfsy) | 3:08 |
 | 190 | [What we want and need from love](https://open.spotify.com/track/6KoBqazoogdxoa2fs42ktF) | [Mila Bea](https://open.spotify.com/artist/2zNoOjMtnHPRWgZKqEhxXm) | [What we want and need from love](https://open.spotify.com/album/6vr03B0AIqHXL597wAroV2) | 4:13 |
 
-Snapshot ID: `AAAAAJATRMKaTNnODNChSIinELty9Sa2`
+Snapshot ID: `AAAAALup1M5QqMcC8smiKySZuYH1m+LV`

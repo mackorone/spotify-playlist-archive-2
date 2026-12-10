@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 
 > The very best in new music from around the world, with Slayyyter on the cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 531,989 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 531,999 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 | 99 | [“What’s your dream?”, “Don’t have one”](https://open.spotify.com/track/7h3TuYJHyb7lqJ0vfZ0icw) | [Mark Lee](https://open.spotify.com/artist/70DFixYAFPv4Pf9kgSfR9O) | [WINDMILL](https://open.spotify.com/album/0PsvB5n8Tk6Jfsx4tsd7pk) | 3:10 |
 | 100 | [PSYCHOSURF](https://open.spotify.com/track/7KtIUKc3uZF8MC0efzM6sx) | [Tanna Leone](https://open.spotify.com/artist/1bPYCoigTRLOQwNfjpwmff) | [Accidentally Popular](https://open.spotify.com/album/66swec2J6LtcsMHjZrteaH) | 1:53 |
 
-Snapshot ID: `AAAAAApo8Un+MqIW9nSlu9HryglR64DE`
+Snapshot ID: `AAAAACBM0BcHec7la2QC3tZWQFEbYWaT`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 
 > The 75 best hip\-hop tracks of 2026 from independent artists & labels\. Cover: Belly Gang Kushington
 
-[Spotify](https://open.spotify.com/user/spotify) - 298,584 likes - 75 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 298,707 likes - 75 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 | 39 | [I KNOW](https://open.spotify.com/track/4MwsSRDksdzL28a2AlN048) | [Seph Pablo](https://open.spotify.com/artist/6Gwutl16MwnUFO9JKZ59pX) | [I KNOW](https://open.spotify.com/album/35CBMu9UySkfgmfzylznla) | 1:49 |
 | 40 | [stfu & trap.](https://open.spotify.com/track/1SbghZZ4M4ZN0jDK37Osnq) | [Trigga500k](https://open.spotify.com/artist/3sKEcXiXfFmjp7qOo44qfx), [Bally Baby](https://open.spotify.com/artist/7I0vkHapi0O00Yd6BZcl2Z) | [The Dirty Dealer](https://open.spotify.com/album/1UUvD2bBVPA3br6VYqlH6i) | 2:59 |
 | 41 | [Bowling](https://open.spotify.com/track/30DMkOn32Lw05KrzAxczJu) | [Iconic Savvy](https://open.spotify.com/artist/2rs4EKIuoLOqrH89wLZ2mC) | [Bowling](https://open.spotify.com/album/1XpXXuqTFnmv1EQYZmAbd2) | 1:48 |
-| 42 | [Bae Please \[Remix\]](https://open.spotify.com/track/0ETXcXvxt8kiDA0bexLHvw) | [Moneymyface](https://open.spotify.com/artist/3a1IbN5VL3VvvEiLblCDMq), [Fox BD](https://open.spotify.com/artist/2yGWnsBhRJCKKjuaiUsoYD) | [Bae Please \[Remix\]](https://open.spotify.com/album/561Lr9ulKjda6MgSXdWsve) | 3:02 |
+| 42 | [Bae Please \- Remix](https://open.spotify.com/track/0ETXcXvxt8kiDA0bexLHvw) | [Moneymyface](https://open.spotify.com/artist/3a1IbN5VL3VvvEiLblCDMq), [Fox BD](https://open.spotify.com/artist/2yGWnsBhRJCKKjuaiUsoYD) | [Bae Please \(Remix\)](https://open.spotify.com/album/561Lr9ulKjda6MgSXdWsve) | 3:02 |
 | 43 | [ON YOU BAD](https://open.spotify.com/track/2pqbIydY0FMJeVcq5nsx4i) | [51 June](https://open.spotify.com/artist/556z91jDKTTuSoTNxbi8OQ) | [HER FAVORITE HUSTLER 2](https://open.spotify.com/album/0RpieAE3YpaWwzMtYoSF0G) | 2:18 |
 | 44 | [WYM \(I Ain't Fresh\)](https://open.spotify.com/track/2XM18Uw0HEMGGeRGPxTeD7) | [Tahjaee](https://open.spotify.com/artist/6PvayPkNZDVr1LHKzaCAs2), [jhonniedamnd](https://open.spotify.com/artist/7qWZ7Mw71hkXKztqoEy727) | [WYM \(I Ain't Fresh\)](https://open.spotify.com/album/0bSDvvWRojNGeTkoAKqX1t) | 2:53 |
 | 45 | [Pink Blush](https://open.spotify.com/track/7hVkWGXGtvAKtiLmHmKjPr) | [Dolly Babe](https://open.spotify.com/artist/647qQOSIMSyoEoUEnN5LsM) | [Pink Blush](https://open.spotify.com/album/75iQA2tixDzDK7QqyN6cSx) | 2:05 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 | 74 | [The Spokesman](https://open.spotify.com/track/4gKr3DugzfrLMQRXeVnVRD) | [HeadHuncho Amir](https://open.spotify.com/artist/1DRED2ii095cFu6EY1YkNm) | [The Spokesman](https://open.spotify.com/album/2bHtxcCLXxjc7ChsbWaP7h) | 2:33 |
 | 75 | [Go Get Some Money \( GGSM \)](https://open.spotify.com/track/3Zswafjaed0TW5FZkgQvc8) | [oksurf](https://open.spotify.com/artist/5MwvbPn9LtALRZDrMKxKnM) | [Go Get Some Money \( GGSM \)](https://open.spotify.com/album/4mL2oUsid5qWnsmFYLOWpe) | 1:52 |
 
-Snapshot ID: `AAAAAEQV8f1R7LyYoD5CHYL9hS/5o3WA`
+Snapshot ID: `AAAAAN0xXbgCqOXDv3VTEUoroNmFnr/n`

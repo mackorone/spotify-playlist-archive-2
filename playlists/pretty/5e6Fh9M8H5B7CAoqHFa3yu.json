@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMg+PxNZqJGze52FCSS0RjgZdWZVx+",
+  "snapshot_id": "AAAMhIZ6u3yk4j6vnBtFWm3et+kTiC/7",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -28927,17 +28927,17 @@
     {
       "added_at": "2025-11-25 00:01:03",
       "album": {
-        "name": "T\u00f3came",
+        "name": "",
         "url": "https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P"
       },
       "artists": [
         {
-          "name": "Yunez",
-          "url": "https://open.spotify.com/artist/3WqoLbV8XYbKrXUTTScsKI"
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
         }
       ],
-      "duration_ms": 152569,
-      "name": "T\u00f3came",
+      "duration_ms": 0,
+      "name": "",
       "url": "https://open.spotify.com/track/2wqJij98B0rouH14batoif"
     },
     {
@@ -43419,21 +43419,17 @@
     {
       "added_at": "2026-08-26 12:29:14",
       "album": {
-        "name": "Still Here",
+        "name": "",
         "url": "https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH"
       },
       "artists": [
         {
-          "name": "Luminette",
-          "url": "https://open.spotify.com/artist/6EDrUPkkMaONedx9KMIwFK"
-        },
-        {
-          "name": "MASK CX",
-          "url": "https://open.spotify.com/artist/1KrxJKNuzMTqHBGq3vaBHl"
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
         }
       ],
-      "duration_ms": 203040,
-      "name": "Still Here",
+      "duration_ms": 0,
+      "name": "",
       "url": "https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL"
     },
     {
@@ -51075,6 +51071,22 @@
       "duration_ms": 122000,
       "name": "Where The Birds Fly",
       "url": "https://open.spotify.com/track/0qXTGNhN7XyPMR5k3Vd88d"
+    },
+    {
+      "added_at": "2026-12-10 10:11:14",
+      "album": {
+        "name": "Casino",
+        "url": "https://open.spotify.com/album/7ppZqkXk7hCnK7maDLuj3f"
+      },
+      "artists": [
+        {
+          "name": "auxblood",
+          "url": "https://open.spotify.com/artist/2WnA3tLUzfLMdfKBNfu7qE"
+        }
+      ],
+      "duration_ms": 144030,
+      "name": "Casino",
+      "url": "https://open.spotify.com/track/7gzO1ZLzXsgih9IHXKFEct"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

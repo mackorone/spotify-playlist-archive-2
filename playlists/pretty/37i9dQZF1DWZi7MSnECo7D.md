@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZi7MSnECo7D.md) - [plain]
 
 > Música brasileira fora da curva\. Foto: pedro lanches
 
-[Spotify](https://open.spotify.com/user/spotify) - 736,986 likes - 76 songs - 4 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 736,782 likes - 76 songs - 4 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZi7MSnECo7D.md) - [plain]
 | 75 | [Inês](https://open.spotify.com/track/2E7kMm2RIUzeFxuVVM11FV) | [Pedro Constantino](https://open.spotify.com/artist/68ZfCMezY7LSGo9HfkhasW) | [SETOR](https://open.spotify.com/album/0VSmput9OOKMRScDdAd96N) | 5:03 |
 | 76 | [No Lugar](https://open.spotify.com/track/1vhNRQZLL0PtdpkzLucwK0) | [Maia](https://open.spotify.com/artist/4lU6ZXW6wDgV02U4aPMU9u) | [No Lugar](https://open.spotify.com/album/1k6CBaapU4uoa4f1RgARjz) | 3:07 |
 
-Snapshot ID: `AAAAAA0XVTsc0l/HLyT6JcSx+41TRUh7`
+Snapshot ID: `AAAAAGfyrZFqUrz0Ct3eR0JRl1pZq82O`

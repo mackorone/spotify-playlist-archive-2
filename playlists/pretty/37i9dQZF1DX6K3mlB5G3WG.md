@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6K3mlB5G3WG.md) - [plain]
 
 > PTN in cover  + le migliori nuove uscite 🇮🇹 e 🌎!
 
-[Spotify](https://open.spotify.com/user/spotify) - 65,279 likes - 101 songs - 5 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 65,280 likes - 101 songs - 5 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -110,4 +110,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6K3mlB5G3WG.md) - [plain]
 | 100 | [Feel Alright](https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [Feel Alright](https://open.spotify.com/album/2tkpoFs09vZRoSEhtwzeqF) | 3:49 |
 | 101 | [OWA](https://open.spotify.com/track/1iRyyVcMKJ5n7Dkw5bP7wq) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [OWA](https://open.spotify.com/album/66l5AkzI0KXG12dbb6YVDo) | 2:35 |
 
-Snapshot ID: `AAAAAMCHdXRPpT6EFNBxgkg8x9E4MZgs`
+Snapshot ID: `AAAAABghv47LWC2mCljpdLUsolMCAaHM`

@@ -14742,7 +14742,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 78826,
       "name": "Clapping",
       "url": "https://open.spotify.com/track/1xBcovQFi9O70qjadFN4DV"
@@ -15606,6 +15606,28 @@
       "duration_ms": 160506,
       "name": "Concerto for Violin and Strings in G minor, Op. 8, No. 2, R.315 \"L'estate\": 3. Presto (Tempo impetuoso d'estate)",
       "url": "https://open.spotify.com/track/3pbqLDtYHSqtiwEg2TCwPp"
+    },
+    {
+      "album": {
+        "name": "Mozart Vol.4 - Disque 1/12",
+        "url": "https://open.spotify.com/album/3VKZoUndsv2Wiu5iV4RTfJ"
+      },
+      "artists": [
+        {
+          "name": "Alainstradamus",
+          "url": "https://open.spotify.com/artist/3ID2K7e63h26BsRQx3T6De"
+        },
+        {
+          "name": "Wolfgang Amadeus Mozart",
+          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 354000,
+      "name": "Concerto No. 1 in F Major, K37 - II. Andante",
+      "url": "https://open.spotify.com/track/43Wq639EaF0AO4mS3WL4Gr"
     },
     {
       "album": {
@@ -19078,6 +19100,24 @@
       "duration_ms": 212680,
       "name": "Dime Qui\u00e9n",
       "url": "https://open.spotify.com/track/7CRodV5Cwy7IyKbP9rYTOx"
+    },
+    {
+      "album": {
+        "name": "Boom Boom The Ultimate Animals",
+        "url": "https://open.spotify.com/album/4yAl4uz6eEVXm0ApV3cjCF"
+      },
+      "artists": [
+        {
+          "name": "The Animals",
+          "url": "https://open.spotify.com/artist/3ICflSq6ZgYAIrm2CTkfVP"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171493,
+      "name": "Dimples",
+      "url": "https://open.spotify.com/track/3McLaUzQM3Y87GQuHQfUuD"
     },
     {
       "album": {
@@ -46620,7 +46660,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 137760,
       "name": "Maldito Sudaca",
       "url": "https://open.spotify.com/track/5Vyv7ku7NJfAmcOTVZd93P"
@@ -49748,7 +49788,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 248893,
       "name": "Muevan Las Industrias",
       "url": "https://open.spotify.com/track/2VsisBSfFfdNOkDRIQLAXg"

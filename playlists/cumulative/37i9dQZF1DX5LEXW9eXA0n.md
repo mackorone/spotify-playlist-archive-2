@@ -4,7 +4,7 @@
 
 > New & hot K\-Pop ballads\. \(Cover: Jo Hyun Ah \(조현아\)\) \(가장 핫한 최신 국내 발라드를 만나보세요!\)
 
-1,837 songs - 4 day 23 hr 18 min
+1,838 songs - 4 day 23 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -258,6 +258,7 @@
 | [CHECKLIST](https://open.spotify.com/track/4Qs0LHbUWwhHFQ7iflUfht) | [KyoungSeo](https://open.spotify.com/artist/4rxWm4OrS8IRQ3YxDUwnJA) | [CHECKLIST](https://open.spotify.com/album/6tZwL5giROuqK4YZnl185Y) | 3:09 | 2022-11-01 | 2023-01-21 |
 | [Cherry Pink](https://open.spotify.com/track/1v1BaddwAdO140TemWG1Yy) | [KyoungSeo](https://open.spotify.com/artist/4rxWm4OrS8IRQ3YxDUwnJA) | [Cherry Pink](https://open.spotify.com/album/7y70AqYlhTBHeeUucSv8WX) | 3:17 | 2024-06-04 | 2024-09-24 |
 | [Cherryblossom After Winter](https://open.spotify.com/track/4bPrLVDX3YmQKCgDr0BxES) | [Ok Jin Wook](https://open.spotify.com/artist/5vv7jB97vBzRCk5QH9YO6u) | [Cherryblossom After Winter Pt.2 \(Original Television Soundtrack\)](https://open.spotify.com/album/5nM4gkd2ZvGJt772h61R2I) | 3:19 | 2022-03-24 | 2022-04-14 |
+| [Childhood](https://open.spotify.com/track/75fTpExEx9ZZqhetHGhbLx) | [Kim Yeonji](https://open.spotify.com/artist/220c8fiYAk89nqAgw4x4z4) | [Childhood](https://open.spotify.com/album/3zvTgbQ1gQkaKSvTEYvzmB) | 4:09 | 2026-12-10 |  |
 | [children of star \[CLEF X Lee Chan Sol \(Bandage\)\]](https://open.spotify.com/track/7DR0PZQ5ytIFRPXn7E100W) | [Lee Chan Sol](https://open.spotify.com/artist/7E09MibBCbxOQjZDdCx6q8) | [CLEF X CREW, 3rd Story](https://open.spotify.com/album/3cHcrIOrzlAd5M6oZstfn6) | 3:43 | 2022-08-19 | 2022-11-04 |
 | [chronicle](https://open.spotify.com/track/7qXb2U3ORyYHUfUO55b4vQ) | [Jung Seung Hwan](https://open.spotify.com/artist/7l8rOFwZFQ3G0sgZ7gjGng) | [chronicle](https://open.spotify.com/album/186gD7vKW3i16leSXdBKXQ) | 4:21 | 2022-03-24 | 2022-04-19 |
 | [Cleaning \(My love X Standing Egg\)](https://open.spotify.com/track/0iBOrzJwA8NMbJQ4FdsjT6) | [Standing Egg](https://open.spotify.com/artist/6a3Mfrn2XBR1DfPg1QGa1d) | [Cleaning \(My love X Standing Egg\)](https://open.spotify.com/album/4TNhvO9jg4MwnONsFotbqP) | 3:57 | 2023-04-28 | 2023-09-19 |
@@ -529,7 +530,7 @@
 | [Hard to Say I Love You](https://open.spotify.com/track/2ilUqImdWBVPrzWL4kTbxx) | [Zia](https://open.spotify.com/artist/2vAxwTAH2OaInCfMxriCqk) | [Red Balloon OST Part.3](https://open.spotify.com/album/5fvFvfK7fzy9jTZdiqGPNS) | 4:05 | 2023-01-20 | 2023-02-15 |
 | [Have A Good Time](https://open.spotify.com/track/5FIBWD7WZLgbtOpzS8ijKU) | [Paul Kim](https://open.spotify.com/artist/4qRXrzUmdy3p33lgvJEzdv), [YUQI](https://open.spotify.com/artist/22aCD8IrQZjcPgZw728QT6) | [Have A Good Time](https://open.spotify.com/album/4z0qDxvdwY7wb5yCJrVaEV) | 2:00 | 2025-11-17 | 2026-03-07 |
 | [Have You Been Well?](https://open.spotify.com/track/6qZ6fPm0thFsNiV0IoXPqP) | [DOKO](https://open.spotify.com/artist/7y5E5llLKviR9WIXK5lrag) | [Have You Been Well?](https://open.spotify.com/album/5jyOYnachD65HetuScbTim) | 2:59 | 2026-04-22 | 2026-08-08 |
-| [He Broke Up](https://open.spotify.com/track/5TT2xjJZ9BtmnTvJEgI9uu) | [Gavy NJ](https://open.spotify.com/artist/6Iyc2IvCGBNStXUmPa8hmu) | [He Broke Up](https://open.spotify.com/album/6ZqhKdNbdssQzaJKFTlb8F) | 4:23 | 2026-05-06 |  |
+| [He Broke Up](https://open.spotify.com/track/5TT2xjJZ9BtmnTvJEgI9uu) | [Gavy NJ](https://open.spotify.com/artist/6Iyc2IvCGBNStXUmPa8hmu) | [He Broke Up](https://open.spotify.com/album/6ZqhKdNbdssQzaJKFTlb8F) | 4:23 | 2026-05-06 | 2026-12-10 |
 | [He's next to you, instead of me](https://open.spotify.com/track/1vMxDpmSBRHhh0eRCLxQcQ) | [TOIL](https://open.spotify.com/artist/698zn8fEOIr1OrfqG4283S), [Kid Wine](https://open.spotify.com/artist/4AUvnqezrLIzhkWD7TuICb) | [He's next to you, instead of me](https://open.spotify.com/album/0blCdfQUSARuYDtwzHUxqP) | 2:52 | 2022-02-17 | 2022-07-06 |
 | [He'story](https://open.spotify.com/track/5i1eunjj1liTM6lwNygo8v) | [Sin Ye Young](https://open.spotify.com/artist/02SENF0XVfxRTZrniEV2aF) | [He'story \(Shin Ye Young X Lulu\-lala Friends 2\)](https://open.spotify.com/album/4csirJdWT7NZ1cFYRcPXXV) | 4:25 | 2026-04-23 |  |
 | [Healing](https://open.spotify.com/track/3jXvQPiwLDtgA1JdhhMYLV) | [Hwang Karam](https://open.spotify.com/artist/61jr8e2uLQusD1PLqTKqQc) | [Healing](https://open.spotify.com/album/5RioRsDCuLZA1FJ274ZvEA) | 3:49 | 2025-08-04 | 2025-12-03 |

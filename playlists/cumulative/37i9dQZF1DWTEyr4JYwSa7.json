@@ -979,6 +979,28 @@
     },
     {
       "album": {
+        "name": "Cette nuit sans toi",
+        "url": "https://open.spotify.com/album/0iNG37aIvLBGHb0YYhPpnu"
+      },
+      "artists": [
+        {
+          "name": "Statzz",
+          "url": "https://open.spotify.com/artist/3HhrftnwBRRopMc07FopkK"
+        },
+        {
+          "name": "Erika Rollin",
+          "url": "https://open.spotify.com/artist/4M6I1B9lXtqtA5cyyxH6yU"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184778,
+      "name": "Cette nuit sans toi",
+      "url": "https://open.spotify.com/track/2hIlcAVGvnLkOCmvllYVxS"
+    },
+    {
+      "album": {
         "name": "L'\u00e9trange No\u00ebl d'Amandine et de G\u00e9d\u00e9on",
         "url": "https://open.spotify.com/album/4Dlto9hf8TyXoiX3ASO2Rv"
       },
@@ -1594,7 +1616,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 170721,
       "name": "D\u00e9cembre",
       "url": "https://open.spotify.com/track/5kp7nuFOJNTzL0egrHvKOW"

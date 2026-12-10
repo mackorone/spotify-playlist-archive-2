@@ -679,6 +679,24 @@
     },
     {
       "album": {
+        "name": "Doing life with me",
+        "url": "https://open.spotify.com/album/1BNY3OoXh655tejIRFYMKH"
+      },
+      "artists": [
+        {
+          "name": "Moli",
+          "url": "https://open.spotify.com/artist/1UytzAp8ZnC60ZAMBROqW6"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152536,
+      "name": "Doing life with me",
+      "url": "https://open.spotify.com/track/7E8WENVsfbfT64mDOgobSf"
+    },
+    {
+      "album": {
         "name": "Don't Look Back (feat. Moli)",
         "url": "https://open.spotify.com/album/3Zq6nGhlOOTMYuOo8WDZux"
       },

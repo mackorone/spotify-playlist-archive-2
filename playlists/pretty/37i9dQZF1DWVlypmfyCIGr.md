@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlypmfyCIGr.md) - [plain]
 
 > 独自の進化を遂げる日本のポップ文化。「キラキラポップ」なナンバーをひとつのプレイリストに。Curated by ふくりゅう（音楽コンシェルジュ）Cover: Foi
 
-[Spotify](https://open.spotify.com/user/spotify) - 79,901 likes - 80 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 79,911 likes - 80 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlypmfyCIGr.md) - [plain]
 | 79 | [幸せの価値](https://open.spotify.com/track/2p3dWS3mQqGbSTc0HaWGrc) | [HIRAIDAI](https://open.spotify.com/artist/7JthQ6zwNzfxRfIEjp6wUs) | [幸せの価値](https://open.spotify.com/album/0Uos6orQ3Py8lPdRyB7TTD) | 3:04 |
 | 80 | [WELCOME TO THE TWILIGHT](https://open.spotify.com/track/1AapIlVhixpMUU8aDHDXPa) | [BOØWY](https://open.spotify.com/artist/0pr3ep0knQaPHEZ2X8niA0) | [JUST A HERO](https://open.spotify.com/album/5RRPu2iwR77Ov6fq8c8D03) | 6:00 |
 
-Snapshot ID: `AAAAAKd3S9aQAkpmV6J5lCBNuAy0RszX`
+Snapshot ID: `AAAAAMu+SzXHTrmdSq4xhbTphWd9aOC3`

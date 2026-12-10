@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Jul, Helene Fischer, GIMS, Mike Candys, Dardan, Paula Hartmann & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,579 likes - 91 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,571 likes - 91 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -100,4 +100,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 90 | [Work It](https://open.spotify.com/track/17AXh6w3NZ0dU0TnAEBKZC) | [Mika Heggemann](https://open.spotify.com/artist/629DRpzxtk6FhLuqMfSqqP), [Matty Ralph](https://open.spotify.com/artist/37HNoMIyEavGIJnIPCA6Kv) | [Work It](https://open.spotify.com/album/0VYA7tVd0TMm4i4bzkzUFE) | 3:25 |
 | 91 | [time](https://open.spotify.com/track/1tvzkMNNlUSlhjhymg6ULG) | [Montell Fish](https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2), [dj gummy bear](https://open.spotify.com/artist/78ECvrY5jP8mbGU52iyNSw) | [time](https://open.spotify.com/album/0O7m0TuMLOa64bd4UyMMO1) | 2:27 |
 
-Snapshot ID: `AAAAALm5MQSZqnPsjLExb9UQodo6YpLI`
+Snapshot ID: `AAAAAAE9RdAt9GZyj0PX0Hzhds0qg6e4`

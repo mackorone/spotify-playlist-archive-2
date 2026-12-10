@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 522 likes - 329 songs - 17 hr 22 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 330 songs - 17 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -337,5 +337,6 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 327 | [Tell me](https://open.spotify.com/track/3jlRzfkupKX4lW7TlPGqAX) | [Barry Postlethwaite](https://open.spotify.com/artist/1xGEOSqUsYYL3SZCASwPEo) | [The Circle and the Stone](https://open.spotify.com/album/3R1XzgDWQ4Geeyl3YQeQTQ) | 4:15 |
 | 328 | [Get Back Up](https://open.spotify.com/track/0GFDkQVmvmgFQnTAooIOLP) | [LeRoy Stoltzfus](https://open.spotify.com/artist/5Q7K5GJiNLRz7L056UpwYf) | [Get Back Up](https://open.spotify.com/album/1aR00e35yfsIZ3DIQDIWbv) | 2:33 |
 | 329 | [Fetiche](https://open.spotify.com/track/0kRiZvMuqaLQQ0xwziClHi) | [Mr Asiel](https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP) | [Fetiche](https://open.spotify.com/album/1MdcNfCaSKDAWX67voGvpH) | 2:45 |
+| 330 | [cara a cara](https://open.spotify.com/track/3byKbP5lFvzXDpPDWLNE2S) | [angeloo](https://open.spotify.com/artist/1uS0Q6RegE1F38wY7OtjQ7), [ceURR](https://open.spotify.com/artist/6Y0WoIjWZioX80GDPiAirt) | [cara a cara](https://open.spotify.com/album/1lxxj0QxVaerI5O4iOhKPZ) | 2:35 |
 
-Snapshot ID: `AAAWUGz5vF8p/350KoJOPr8+hHumDKzy`
+Snapshot ID: `AAAWUZ8YoMILYlXd/UdDSk8a+iEfZC+/`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVgsJtp58d1t.md) - [plain]
 
 > The best of Black music in 2026! Cover: <a href="spotify:artist:4Gso3d4CscCijv0lmajZWs">Don Toliver</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,158,568 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,158,578 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVgsJtp58d1t.md) - [plain]
 | 99 | [Mantra](https://open.spotify.com/track/2C03kn5yuBbreti2ZcO1og) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [SWALLOW!](https://open.spotify.com/album/3dQzmmWFcow0z84wGW6RpD) | 3:05 |
 | 100 | [Illusion](https://open.spotify.com/track/7CVEZE9RSUO3MfdqF4TRgv) | [Tomike](https://open.spotify.com/artist/1kETB3sIaKJ2uuC9xb6eCI) | [Illusion](https://open.spotify.com/album/2x5ye8DOvnqm9csJAHUbmW) | 2:23 |
 
-Snapshot ID: `AAAAAH7Z/Ut8KYYDbmkVVCFqyb90K9Tk`
+Snapshot ID: `AAAAAAaqL4dQwCmQLye9wWFRLvnJYuBU`

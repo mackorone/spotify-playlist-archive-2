@@ -8791,6 +8791,24 @@
     },
     {
       "album": {
+        "name": "Tribal Evolution",
+        "url": "https://open.spotify.com/album/30ND9EIhvocXivgrdpsg5e"
+      },
+      "artists": [
+        {
+          "name": "Stanny Abram",
+          "url": "https://open.spotify.com/artist/7H8yej1uexvZZLdON4b2k8"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282421,
+      "name": "Tribal Evolution",
+      "url": "https://open.spotify.com/track/5p4UmvDHyYFAwp4w8Ts7nc"
+    },
+    {
+      "album": {
         "name": "El Ritmo Del Alma",
         "url": "https://open.spotify.com/album/2lwYBEBpOHd2chXZ515VCq"
       },

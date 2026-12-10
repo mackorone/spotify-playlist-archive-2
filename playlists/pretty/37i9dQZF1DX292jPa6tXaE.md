@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX292jPa6tXaE.md) - [plain]
 
 > The 75 best Punjabi songs from new, independent artists in 2026, as chosen by our editors\. Cover: Aishmeen
 
-[Spotify](https://open.spotify.com/user/spotify) - 15,145 likes - 75 songs - 3 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 15,173 likes - 75 songs - 3 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX292jPa6tXaE.md) - [plain]
 | 74 | [AFTERLOVE](https://open.spotify.com/track/4dv0bPXJBIdL0W6oEuQdjm) | [RonakGabbi](https://open.spotify.com/artist/7MNjVIX9xevDEWLvFPABQD), [Karan gabbi](https://open.spotify.com/artist/6KWAjthn80YsAlmNVhOvrK), [SNXZZI](https://open.spotify.com/artist/1TQy4uxRgiinxebqYP67oI) | [AFTERLOVE](https://open.spotify.com/album/6xZJi0DhV2AJx6DrRkc62L) | 2:44 |
 | 75 | [Beloved](https://open.spotify.com/track/5SO7zCUpmVTRv67dP54rRa) | [CheemaBeatz](https://open.spotify.com/artist/3QEIlc0qx1Aq84jCd8RfXu), [RATED TG](https://open.spotify.com/artist/5rjheLV3CFsipqTV0EC3xg), [GSING](https://open.spotify.com/artist/4EwvbjrlUGLAQBHGbPc0km) | [Coast 2 Coast](https://open.spotify.com/album/2KW4QKiST5xzrxMvngQTOc) | 3:09 |
 
-Snapshot ID: `AAAAALn6uK5NjZ67A+SASmVnHLmXf1Bl`
+Snapshot ID: `AAAAAItx2DErjw7fhfugnevLnDKvJEGn`

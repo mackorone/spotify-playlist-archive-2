@@ -1,12 +1,12 @@
 {
   "description": "This week's best new <a href=\"spotify:genre:edm_dance\">dance and electronic releases</a> from Fcukers, Larry Latenight, Jackie Hollander, Rampa, & more!",
-  "num_followers": 578668,
+  "num_followers": 578598,
   "original_name": "All New Dance",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK3JFJU4MMljrnO57oSVndT+lCU4",
+  "snapshot_id": "AAAAAL7XbrgOU9CH2fI0S7jhtXeaJ4Q/",
   "tracks": [
     {
       "added_at": "2026-12-04 05:04:18",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
+        "name": "Oh My Dayz",
+        "url": "https://open.spotify.com/album/5393UcmZ0qQYy5zavjOTXy"
+      },
+      "artists": [
+        {
+          "name": "Creeds",
+          "url": "https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5"
+        }
+      ],
+      "duration_ms": 221854,
+      "name": "Oh My Dayz",
+      "url": "https://open.spotify.com/track/3xEmoermmCR2roaBSwNmfC"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
         "name": "Show Me The Way",
         "url": "https://open.spotify.com/album/1TpkbnwdMQaaXXYCeyBUSx"
       },
@@ -827,18 +843,22 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Oh My Dayz",
-        "url": "https://open.spotify.com/album/5393UcmZ0qQYy5zavjOTXy"
+        "name": "My Baby's Gone (feat. Sarah Herz)",
+        "url": "https://open.spotify.com/album/2hfdC0audmJZFoVzRFi7YH"
       },
       "artists": [
         {
-          "name": "Creeds",
-          "url": "https://open.spotify.com/artist/2gW0M5fn2r7Lo4Hn1r8HZ5"
+          "name": "KSHMR",
+          "url": "https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe"
+        },
+        {
+          "name": "Sarah Herz",
+          "url": "https://open.spotify.com/artist/003YLW0xcEPffwlgLfnsft"
         }
       ],
-      "duration_ms": 221854,
-      "name": "Oh My Dayz",
-      "url": "https://open.spotify.com/track/3xEmoermmCR2roaBSwNmfC"
+      "duration_ms": 229400,
+      "name": "My Baby's Gone (feat. Sarah Herz)",
+      "url": "https://open.spotify.com/track/6qruCHTzL4tF9XMPNBU42M"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -875,26 +895,6 @@
       "duration_ms": 235922,
       "name": "Way To Go - M-High Remix",
       "url": "https://open.spotify.com/track/6QxhoiIjJug4oqQMOUqXwT"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "My Baby's Gone (feat. Sarah Herz)",
-        "url": "https://open.spotify.com/album/2hfdC0audmJZFoVzRFi7YH"
-      },
-      "artists": [
-        {
-          "name": "KSHMR",
-          "url": "https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe"
-        },
-        {
-          "name": "Sarah Herz",
-          "url": "https://open.spotify.com/artist/003YLW0xcEPffwlgLfnsft"
-        }
-      ],
-      "duration_ms": 229400,
-      "name": "My Baby's Gone (feat. Sarah Herz)",
-      "url": "https://open.spotify.com/track/6qruCHTzL4tF9XMPNBU42M"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1003,22 +1003,6 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Acid Rain",
-        "url": "https://open.spotify.com/album/26Jm1XsK4th0N7LYdOVHwu"
-      },
-      "artists": [
-        {
-          "name": "Ladyhawke",
-          "url": "https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14"
-        }
-      ],
-      "duration_ms": 157615,
-      "name": "Acid Rain",
-      "url": "https://open.spotify.com/track/4qo1yxGDudDBrECVhBtXOs"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
         "name": "Half Light",
         "url": "https://open.spotify.com/album/1blqsy61c6lqFTTPSIXjgD"
       },
@@ -1031,6 +1015,22 @@
       "duration_ms": 277344,
       "name": "Half Light",
       "url": "https://open.spotify.com/track/3RwL67O3GlG7Q6XLYdMDak"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Acid Rain",
+        "url": "https://open.spotify.com/album/26Jm1XsK4th0N7LYdOVHwu"
+      },
+      "artists": [
+        {
+          "name": "Ladyhawke",
+          "url": "https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14"
+        }
+      ],
+      "duration_ms": 157615,
+      "name": "Acid Rain",
+      "url": "https://open.spotify.com/track/4qo1yxGDudDBrECVhBtXOs"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1063,6 +1063,26 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
+        "name": "No Love Lost",
+        "url": "https://open.spotify.com/album/3BX0IcTYPqL0ocgptLsM2Q"
+      },
+      "artists": [
+        {
+          "name": "ARMNHMR",
+          "url": "https://open.spotify.com/artist/0P2bZXPyjHYRW4guHVAFl1"
+        },
+        {
+          "name": "Saint Monet",
+          "url": "https://open.spotify.com/artist/4e2ZNjwJe4tq6QEkvie7hR"
+        }
+      ],
+      "duration_ms": 211343,
+      "name": "No Love Lost",
+      "url": "https://open.spotify.com/track/2XvSXTnBAJsmxcJ1nOSgNw"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
         "name": "Mal\u00edcia",
         "url": "https://open.spotify.com/album/3xks2kk87WU9l7Jk4kjzrY"
       },
@@ -1083,26 +1103,6 @@
       "duration_ms": 145859,
       "name": "Mal\u00edcia",
       "url": "https://open.spotify.com/track/76Q79AOPnNOX7G2yEGdBuf"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "No Love Lost",
-        "url": "https://open.spotify.com/album/3BX0IcTYPqL0ocgptLsM2Q"
-      },
-      "artists": [
-        {
-          "name": "ARMNHMR",
-          "url": "https://open.spotify.com/artist/0P2bZXPyjHYRW4guHVAFl1"
-        },
-        {
-          "name": "Saint Monet",
-          "url": "https://open.spotify.com/artist/4e2ZNjwJe4tq6QEkvie7hR"
-        }
-      ],
-      "duration_ms": 211343,
-      "name": "No Love Lost",
-      "url": "https://open.spotify.com/track/2XvSXTnBAJsmxcJ1nOSgNw"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1215,6 +1215,30 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
+        "name": "I Wanna Teach You",
+        "url": "https://open.spotify.com/album/4ocAu7C37Jl3Tkz8XShWH9"
+      },
+      "artists": [
+        {
+          "name": "RAJE",
+          "url": "https://open.spotify.com/artist/2dPCWh9rFrw0MyUSr3sEyQ"
+        },
+        {
+          "name": "2UP!",
+          "url": "https://open.spotify.com/artist/2aU5nfXO2aJpqHtjls9vnz"
+        },
+        {
+          "name": "GOME",
+          "url": "https://open.spotify.com/artist/2kXp8r42AOwb6s5GzdiukU"
+        }
+      ],
+      "duration_ms": 208109,
+      "name": "I Wanna Teach You",
+      "url": "https://open.spotify.com/track/5EEOnbefJq9BDd4XYLa2Lh"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
         "name": "Eat That",
         "url": "https://open.spotify.com/album/3V4lWDjddVwzDmKq2EZMOf"
       },
@@ -1231,22 +1255,6 @@
       "duration_ms": 157046,
       "name": "Eat That",
       "url": "https://open.spotify.com/track/7mok00u2gQmLMcYL5HYLgH"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "SHOW TRACKS",
-        "url": "https://open.spotify.com/album/1uuFuMWqiL73zrY9DBhc8U"
-      },
-      "artists": [
-        {
-          "name": "Atura",
-          "url": "https://open.spotify.com/artist/5nn0cIrXfm1pZ7jKFFexei"
-        }
-      ],
-      "duration_ms": 197647,
-      "name": "Just Dance",
-      "url": "https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1295,58 +1303,18 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "I Wanna Teach You",
-        "url": "https://open.spotify.com/album/4ocAu7C37Jl3Tkz8XShWH9"
+        "name": "SHOW TRACKS",
+        "url": "https://open.spotify.com/album/1uuFuMWqiL73zrY9DBhc8U"
       },
       "artists": [
         {
-          "name": "RAJE",
-          "url": "https://open.spotify.com/artist/2dPCWh9rFrw0MyUSr3sEyQ"
-        },
-        {
-          "name": "2UP!",
-          "url": "https://open.spotify.com/artist/2aU5nfXO2aJpqHtjls9vnz"
-        },
-        {
-          "name": "GOME",
-          "url": "https://open.spotify.com/artist/2kXp8r42AOwb6s5GzdiukU"
+          "name": "Atura",
+          "url": "https://open.spotify.com/artist/5nn0cIrXfm1pZ7jKFFexei"
         }
       ],
-      "duration_ms": 208109,
-      "name": "I Wanna Teach You",
-      "url": "https://open.spotify.com/track/5EEOnbefJq9BDd4XYLa2Lh"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Vida Loca",
-        "url": "https://open.spotify.com/album/4LlEilzcnhxTXo61cg0koH"
-      },
-      "artists": [
-        {
-          "name": "Sistek",
-          "url": "https://open.spotify.com/artist/7AfIBbjDpPR6FlLWLsAcHu"
-        }
-      ],
-      "duration_ms": 193278,
-      "name": "Vida Loca",
-      "url": "https://open.spotify.com/track/7m02hveaVPHwjN5kjxrUpO"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Melisma",
-        "url": "https://open.spotify.com/album/1GefaWZmjYFtkfLIwXU9Y2"
-      },
-      "artists": [
-        {
-          "name": "Eelke Kleijn",
-          "url": "https://open.spotify.com/artist/1FY8kqUQKHwjibwLbp5cey"
-        }
-      ],
-      "duration_ms": 181549,
-      "name": "Melisma",
-      "url": "https://open.spotify.com/track/5lheWnFtxsB1mLsehye0hq"
+      "duration_ms": 197647,
+      "name": "Just Dance",
+      "url": "https://open.spotify.com/track/71bf5gNpcwKtYVHIm6Vnoz"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1363,26 +1331,6 @@
       "duration_ms": 173174,
       "name": "Disruptor",
       "url": "https://open.spotify.com/track/7xoq4a01dnF2hlyE3qHOA9"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Overdose",
-        "url": "https://open.spotify.com/album/3dIvFyGyMUSfbshxBLDZpL"
-      },
-      "artists": [
-        {
-          "name": "Cyclops",
-          "url": "https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN"
-        },
-        {
-          "name": "Gabriel Eli",
-          "url": "https://open.spotify.com/artist/6Ro6AlBLndB1ttsLAOZP6h"
-        }
-      ],
-      "duration_ms": 199862,
-      "name": "Overdose",
-      "url": "https://open.spotify.com/track/5HMeIf8vdAJrEu8DHTZzlI"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1407,66 +1355,18 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "All The Lovers",
-        "url": "https://open.spotify.com/album/2kPj8GdjBxBC1ijs9dTHcQ"
+        "name": "Vida Loca",
+        "url": "https://open.spotify.com/album/4LlEilzcnhxTXo61cg0koH"
       },
       "artists": [
         {
-          "name": "Luke Alessi",
-          "url": "https://open.spotify.com/artist/3Foat3c8Ui3HkvZghZAzQp"
+          "name": "Sistek",
+          "url": "https://open.spotify.com/artist/7AfIBbjDpPR6FlLWLsAcHu"
         }
       ],
-      "duration_ms": 246229,
-      "name": "All The Lovers",
-      "url": "https://open.spotify.com/track/4X7LmWHI0QTgZVj2y9rLvN"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Ordem Micelial",
-        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1"
-      },
-      "artists": [
-        {
-          "name": "Ninos Du Brasil",
-          "url": "https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa"
-        }
-      ],
-      "duration_ms": 266786,
-      "name": "Vermelho e Branco",
-      "url": "https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Belong to You",
-        "url": "https://open.spotify.com/album/7BbD5LjGwT19pgBh2KOLWe"
-      },
-      "artists": [
-        {
-          "name": "Eros for you",
-          "url": "https://open.spotify.com/artist/6hFvN0YDYv2sbSn7aY9AOa"
-        }
-      ],
-      "duration_ms": 163544,
-      "name": "Belong to You",
-      "url": "https://open.spotify.com/track/5K2CT4AScq9faK9NWdxzUd"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Middle Of The Night",
-        "url": "https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm"
-      },
-      "artists": [
-        {
-          "name": "Z3LLA",
-          "url": "https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02"
-        }
-      ],
-      "duration_ms": 161142,
-      "name": "Middle Of The Night",
-      "url": "https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3"
+      "duration_ms": 193278,
+      "name": "Vida Loca",
+      "url": "https://open.spotify.com/track/7m02hveaVPHwjN5kjxrUpO"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1491,6 +1391,122 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
+        "name": "Belong to You",
+        "url": "https://open.spotify.com/album/7BbD5LjGwT19pgBh2KOLWe"
+      },
+      "artists": [
+        {
+          "name": "Eros for you",
+          "url": "https://open.spotify.com/artist/6hFvN0YDYv2sbSn7aY9AOa"
+        }
+      ],
+      "duration_ms": 163544,
+      "name": "Belong to You",
+      "url": "https://open.spotify.com/track/5K2CT4AScq9faK9NWdxzUd"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Melisma",
+        "url": "https://open.spotify.com/album/1GefaWZmjYFtkfLIwXU9Y2"
+      },
+      "artists": [
+        {
+          "name": "Eelke Kleijn",
+          "url": "https://open.spotify.com/artist/1FY8kqUQKHwjibwLbp5cey"
+        }
+      ],
+      "duration_ms": 181549,
+      "name": "Melisma",
+      "url": "https://open.spotify.com/track/5lheWnFtxsB1mLsehye0hq"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Overdose",
+        "url": "https://open.spotify.com/album/3dIvFyGyMUSfbshxBLDZpL"
+      },
+      "artists": [
+        {
+          "name": "Cyclops",
+          "url": "https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN"
+        },
+        {
+          "name": "Gabriel Eli",
+          "url": "https://open.spotify.com/artist/6Ro6AlBLndB1ttsLAOZP6h"
+        }
+      ],
+      "duration_ms": 199862,
+      "name": "Overdose",
+      "url": "https://open.spotify.com/track/5HMeIf8vdAJrEu8DHTZzlI"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Middle Of The Night",
+        "url": "https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm"
+      },
+      "artists": [
+        {
+          "name": "Z3LLA",
+          "url": "https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02"
+        }
+      ],
+      "duration_ms": 161142,
+      "name": "Middle Of The Night",
+      "url": "https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Ordem Micelial",
+        "url": "https://open.spotify.com/album/25GEExl4xWZBmg14JCgLh1"
+      },
+      "artists": [
+        {
+          "name": "Ninos Du Brasil",
+          "url": "https://open.spotify.com/artist/2ALx5yXpSTe5aPEF2vLeGa"
+        }
+      ],
+      "duration_ms": 266786,
+      "name": "Vermelho e Branco",
+      "url": "https://open.spotify.com/track/3GMqif4ot4yzagMA4jiBFN"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "All The Lovers",
+        "url": "https://open.spotify.com/album/2kPj8GdjBxBC1ijs9dTHcQ"
+      },
+      "artists": [
+        {
+          "name": "Luke Alessi",
+          "url": "https://open.spotify.com/artist/3Foat3c8Ui3HkvZghZAzQp"
+        }
+      ],
+      "duration_ms": 246229,
+      "name": "All The Lovers",
+      "url": "https://open.spotify.com/track/4X7LmWHI0QTgZVj2y9rLvN"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Fast Times",
+        "url": "https://open.spotify.com/album/6V0UtTLRmASYUTHzpt69Gm"
+      },
+      "artists": [
+        {
+          "name": "Felix Cartal",
+          "url": "https://open.spotify.com/artist/6roDXEmZ6AARdOUv6x5U2v"
+        }
+      ],
+      "duration_ms": 197192,
+      "name": "Fast Times",
+      "url": "https://open.spotify.com/track/1Ll0gE8FTYQQ5idew9u0VY"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
         "name": "Forever Pimpin EP",
         "url": "https://open.spotify.com/album/0L7i1wv5Gr7hOMHxQL3eUv"
       },
@@ -1503,6 +1519,22 @@
       "duration_ms": 238604,
       "name": "Forever Pimpin",
       "url": "https://open.spotify.com/track/3h6Ht7BAzL1rjXZLIftpdv"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1531,38 +1563,6 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Kinda Like That",
-        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
-      },
-      "artists": [
-        {
-          "name": "Emily Nash",
-          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Move",
-      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Fast Times",
-        "url": "https://open.spotify.com/album/6V0UtTLRmASYUTHzpt69Gm"
-      },
-      "artists": [
-        {
-          "name": "Felix Cartal",
-          "url": "https://open.spotify.com/artist/6roDXEmZ6AARdOUv6x5U2v"
-        }
-      ],
-      "duration_ms": 197192,
-      "name": "Fast Times",
-      "url": "https://open.spotify.com/track/1Ll0gE8FTYQQ5idew9u0VY"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
         "name": "Electric Blue",
         "url": "https://open.spotify.com/album/3QzA32gOJqvBRbp5nnvAi5"
       },
@@ -1575,6 +1575,26 @@
       "duration_ms": 208949,
       "name": "Electric Blue",
       "url": "https://open.spotify.com/track/28wIjC5qI7czBDWgb1lku8"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Bad Girls",
+        "url": "https://open.spotify.com/album/0rPJCpXXDpUxjN2fGdUkhW"
+      },
+      "artists": [
+        {
+          "name": "Party Pupils",
+          "url": "https://open.spotify.com/artist/4F61H4lx1js4wtWfb2Rfnt"
+        },
+        {
+          "name": "Kaleena Zanders",
+          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
+        }
+      ],
+      "duration_ms": 183414,
+      "name": "Bad Girls",
+      "url": "https://open.spotify.com/track/40Fa5OVNE01fPE6Lb2U74Y"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1631,26 +1651,6 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Bad Girls",
-        "url": "https://open.spotify.com/album/0rPJCpXXDpUxjN2fGdUkhW"
-      },
-      "artists": [
-        {
-          "name": "Party Pupils",
-          "url": "https://open.spotify.com/artist/4F61H4lx1js4wtWfb2Rfnt"
-        },
-        {
-          "name": "Kaleena Zanders",
-          "url": "https://open.spotify.com/artist/0Sz2jslaxjcw2VM5zYh2jK"
-        }
-      ],
-      "duration_ms": 183414,
-      "name": "Bad Girls",
-      "url": "https://open.spotify.com/track/40Fa5OVNE01fPE6Lb2U74Y"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
         "name": "Me and You",
         "url": "https://open.spotify.com/album/3cKZtC75b4NDcroAKqUTZt"
       },
@@ -1665,24 +1665,20 @@
       "url": "https://open.spotify.com/track/6kPCK3ntobb6AFE1KiieqB"
     },
     {
-      "added_at": "2026-12-04 05:04:18",
+      "added_at": "2026-12-04 16:07:51",
       "album": {
-        "name": "NSJD",
-        "url": "https://open.spotify.com/album/28nF64lhimE9JL2R71L3N0"
+        "name": "Really?",
+        "url": "https://open.spotify.com/album/4eOkHFICObkzpTPirsb4pA"
       },
       "artists": [
         {
-          "name": "deBasement",
-          "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl"
-        },
-        {
-          "name": "u.r.trax",
-          "url": "https://open.spotify.com/artist/5bGQtNvk4LrSUTZGzBiZq5"
+          "name": "VENGA",
+          "url": "https://open.spotify.com/artist/4SHOU5SKwu9LVOwGPHUotS"
         }
       ],
-      "duration_ms": 192727,
-      "name": "NSJD",
-      "url": "https://open.spotify.com/track/53jRqSNDaBT1Kp2fkLfyar"
+      "duration_ms": 172361,
+      "name": "Really?",
+      "url": "https://open.spotify.com/track/5QRfa8Y6ZIDBn68EWT3U5j"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1703,34 +1699,22 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Eruption",
-        "url": "https://open.spotify.com/album/1mloUrNLT3A1AoHwSH4viF"
+        "name": "NSJD",
+        "url": "https://open.spotify.com/album/28nF64lhimE9JL2R71L3N0"
       },
       "artists": [
         {
-          "name": "Nora En Pure",
-          "url": "https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs"
-        }
-      ],
-      "duration_ms": 192580,
-      "name": "Eruption",
-      "url": "https://open.spotify.com/track/0sXLUA2dwnWJ0GiqT8qASp"
-    },
-    {
-      "added_at": "2026-12-04 16:07:51",
-      "album": {
-        "name": "Really?",
-        "url": "https://open.spotify.com/album/4eOkHFICObkzpTPirsb4pA"
-      },
-      "artists": [
+          "name": "deBasement",
+          "url": "https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl"
+        },
         {
-          "name": "VENGA",
-          "url": "https://open.spotify.com/artist/4SHOU5SKwu9LVOwGPHUotS"
+          "name": "u.r.trax",
+          "url": "https://open.spotify.com/artist/5bGQtNvk4LrSUTZGzBiZq5"
         }
       ],
-      "duration_ms": 172361,
-      "name": "Really?",
-      "url": "https://open.spotify.com/track/5QRfa8Y6ZIDBn68EWT3U5j"
+      "duration_ms": 192727,
+      "name": "NSJD",
+      "url": "https://open.spotify.com/track/53jRqSNDaBT1Kp2fkLfyar"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1767,38 +1751,18 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Bad Operation",
-        "url": "https://open.spotify.com/album/4xmJfJMzesCvKDvrGSmSBJ"
+        "name": "Eruption",
+        "url": "https://open.spotify.com/album/1mloUrNLT3A1AoHwSH4viF"
       },
       "artists": [
         {
-          "name": "Sam Binga",
-          "url": "https://open.spotify.com/artist/2oyU4eToyQkxAFjkB3blsi"
-        },
-        {
-          "name": "Fracture",
-          "url": "https://open.spotify.com/artist/5imJlmURJJk9wicePHiqvo"
+          "name": "Nora En Pure",
+          "url": "https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs"
         }
       ],
-      "duration_ms": 386142,
-      "name": "Cuvier",
-      "url": "https://open.spotify.com/track/3zCRwzCgQ2J48kvR4vCzVF"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Can't You See",
-        "url": "https://open.spotify.com/album/2N6XnufTMUMCe5SIhVpp2s"
-      },
-      "artists": [
-        {
-          "name": "Prof. Stranger",
-          "url": "https://open.spotify.com/artist/10oCYNVAWe1XK0Ui8sgzgp"
-        }
-      ],
-      "duration_ms": 213451,
-      "name": "Can't You See",
-      "url": "https://open.spotify.com/track/6FKI639ARM9k00d1T0f8Va"
+      "duration_ms": 192580,
+      "name": "Eruption",
+      "url": "https://open.spotify.com/track/0sXLUA2dwnWJ0GiqT8qASp"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1819,6 +1783,42 @@
       "duration_ms": 232725,
       "name": "Domino - AM\u00c9M\u00c9's Touch",
       "url": "https://open.spotify.com/track/5DL0egdleMUS9QRJ3R5Ehh"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Perverse",
+        "url": "https://open.spotify.com/album/0jaN1cVutJOBJ8xQJdkUFO"
+      },
+      "artists": [
+        {
+          "name": "Jeff Sorkowitz",
+          "url": "https://open.spotify.com/artist/2398j57F5pxJjxadRLVZCC"
+        }
+      ],
+      "duration_ms": 177230,
+      "name": "Perverse",
+      "url": "https://open.spotify.com/track/08rP6bSXklgmXvsvwNUFEN"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Bad Operation",
+        "url": "https://open.spotify.com/album/4xmJfJMzesCvKDvrGSmSBJ"
+      },
+      "artists": [
+        {
+          "name": "Sam Binga",
+          "url": "https://open.spotify.com/artist/2oyU4eToyQkxAFjkB3blsi"
+        },
+        {
+          "name": "Fracture",
+          "url": "https://open.spotify.com/artist/5imJlmURJJk9wicePHiqvo"
+        }
+      ],
+      "duration_ms": 386142,
+      "name": "Cuvier",
+      "url": "https://open.spotify.com/track/3zCRwzCgQ2J48kvR4vCzVF"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -1863,6 +1863,22 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
+        "name": "Can't You See",
+        "url": "https://open.spotify.com/album/2N6XnufTMUMCe5SIhVpp2s"
+      },
+      "artists": [
+        {
+          "name": "Prof. Stranger",
+          "url": "https://open.spotify.com/artist/10oCYNVAWe1XK0Ui8sgzgp"
+        }
+      ],
+      "duration_ms": 213451,
+      "name": "Can't You See",
+      "url": "https://open.spotify.com/track/6FKI639ARM9k00d1T0f8Va"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
         "name": "BACK2U",
         "url": "https://open.spotify.com/album/5YKgkMzHtMQ4U8neZFkZxC"
       },
@@ -1895,22 +1911,6 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Perverse",
-        "url": "https://open.spotify.com/album/0jaN1cVutJOBJ8xQJdkUFO"
-      },
-      "artists": [
-        {
-          "name": "Jeff Sorkowitz",
-          "url": "https://open.spotify.com/artist/2398j57F5pxJjxadRLVZCC"
-        }
-      ],
-      "duration_ms": 177230,
-      "name": "Perverse",
-      "url": "https://open.spotify.com/track/08rP6bSXklgmXvsvwNUFEN"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
         "name": "Anything",
         "url": "https://open.spotify.com/album/08nPdQC8Ll6Y1P6j3x1Yj7"
       },
@@ -1931,38 +1931,6 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Everything Is Better With You",
-        "url": "https://open.spotify.com/album/71KC75nNQIo00Tgh1kd7Zl"
-      },
-      "artists": [
-        {
-          "name": "Carista",
-          "url": "https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ"
-        }
-      ],
-      "duration_ms": 249687,
-      "name": "Everything Is Better With You - Radio Edit",
-      "url": "https://open.spotify.com/track/3KovJiXtwyvJSWlNDuZmzy"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Sticky",
-        "url": "https://open.spotify.com/album/1TX84IvKeDWyHlNyhQBJSr"
-      },
-      "artists": [
-        {
-          "name": "William Kiss",
-          "url": "https://open.spotify.com/artist/2AI2RMWWeOAhkMhrQgxyNx"
-        }
-      ],
-      "duration_ms": 314920,
-      "name": "Lemme Hear Ya!",
-      "url": "https://open.spotify.com/track/1T9RQxr7aonfqzeWPRUl5n"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
         "name": "TIRED",
         "url": "https://open.spotify.com/album/5yn1jb7VpGku4Rm9dUWq67"
       },
@@ -1979,6 +1947,54 @@
       "duration_ms": 177313,
       "name": "TIRED",
       "url": "https://open.spotify.com/track/0406GWQp7pDUSCb7b1G6Dk"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Everything Is Better With You",
+        "url": "https://open.spotify.com/album/71KC75nNQIo00Tgh1kd7Zl"
+      },
+      "artists": [
+        {
+          "name": "Carista",
+          "url": "https://open.spotify.com/artist/7HbRQEEsvAKurr1v8YjwzZ"
+        }
+      ],
+      "duration_ms": 249687,
+      "name": "Everything Is Better With You - Radio Edit",
+      "url": "https://open.spotify.com/track/3KovJiXtwyvJSWlNDuZmzy"
+    },
+    {
+      "added_at": "2026-12-04 16:07:51",
+      "album": {
+        "name": "Secret EP",
+        "url": "https://open.spotify.com/album/6JKGGRkWNv73xFolRpOQwj"
+      },
+      "artists": [
+        {
+          "name": "RAYZIR",
+          "url": "https://open.spotify.com/artist/0SyO8xciHr7YgddHXRVJLQ"
+        }
+      ],
+      "duration_ms": 191875,
+      "name": "Secret",
+      "url": "https://open.spotify.com/track/1IZPswMuyYP3DXLhYLCP99"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Sticky",
+        "url": "https://open.spotify.com/album/1TX84IvKeDWyHlNyhQBJSr"
+      },
+      "artists": [
+        {
+          "name": "William Kiss",
+          "url": "https://open.spotify.com/artist/2AI2RMWWeOAhkMhrQgxyNx"
+        }
+      ],
+      "duration_ms": 314920,
+      "name": "Lemme Hear Ya!",
+      "url": "https://open.spotify.com/track/1T9RQxr7aonfqzeWPRUl5n"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -2053,22 +2069,6 @@
       "url": "https://open.spotify.com/track/2FuT4QFhBuADVbDz5ep6Tq"
     },
     {
-      "added_at": "2026-12-04 16:07:51",
-      "album": {
-        "name": "Secret EP",
-        "url": "https://open.spotify.com/album/6JKGGRkWNv73xFolRpOQwj"
-      },
-      "artists": [
-        {
-          "name": "RAYZIR",
-          "url": "https://open.spotify.com/artist/0SyO8xciHr7YgddHXRVJLQ"
-        }
-      ],
-      "duration_ms": 191875,
-      "name": "Secret",
-      "url": "https://open.spotify.com/track/1IZPswMuyYP3DXLhYLCP99"
-    },
-    {
       "added_at": "2026-12-04 05:04:18",
       "album": {
         "name": "Who's On Ur Mind",
@@ -2111,22 +2111,6 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "Burnin'",
-        "url": "https://open.spotify.com/album/2JdSQk0bojbCYSuaG0MdaT"
-      },
-      "artists": [
-        {
-          "name": "AstroHertz",
-          "url": "https://open.spotify.com/artist/5vaObyIjKlwnyb9PVTtn6c"
-        }
-      ],
-      "duration_ms": 208730,
-      "name": "Burnin'",
-      "url": "https://open.spotify.com/track/19nRJkyH9dmypYP7VvMau3"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
         "name": "Storm Runner",
         "url": "https://open.spotify.com/album/1lnfc82cPREZ3EvZVJHoOU"
       },
@@ -2147,22 +2131,18 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
-        "name": "BACK AGAIN + NOT RELEVANT",
-        "url": "https://open.spotify.com/album/1ngtrLgmAifxqqfYaBvaxc"
+        "name": "Burnin'",
+        "url": "https://open.spotify.com/album/2JdSQk0bojbCYSuaG0MdaT"
       },
       "artists": [
         {
-          "name": "JAEL",
-          "url": "https://open.spotify.com/artist/5p77ntJBUVTiJ00bmwhQaO"
-        },
-        {
-          "name": "Subten",
-          "url": "https://open.spotify.com/artist/1D7TdByuV3l9cpOf6bGV3n"
+          "name": "AstroHertz",
+          "url": "https://open.spotify.com/artist/5vaObyIjKlwnyb9PVTtn6c"
         }
       ],
-      "duration_ms": 223714,
-      "name": "BACK AGAIN",
-      "url": "https://open.spotify.com/track/5p56D1O4O5xVqo4Vty34Br"
+      "duration_ms": 208730,
+      "name": "Burnin'",
+      "url": "https://open.spotify.com/track/19nRJkyH9dmypYP7VvMau3"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -2207,6 +2187,26 @@
     {
       "added_at": "2026-12-04 05:04:18",
       "album": {
+        "name": "BACK AGAIN + NOT RELEVANT",
+        "url": "https://open.spotify.com/album/1ngtrLgmAifxqqfYaBvaxc"
+      },
+      "artists": [
+        {
+          "name": "JAEL",
+          "url": "https://open.spotify.com/artist/5p77ntJBUVTiJ00bmwhQaO"
+        },
+        {
+          "name": "Subten",
+          "url": "https://open.spotify.com/artist/1D7TdByuV3l9cpOf6bGV3n"
+        }
+      ],
+      "duration_ms": 223714,
+      "name": "BACK AGAIN",
+      "url": "https://open.spotify.com/track/5p56D1O4O5xVqo4Vty34Br"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
         "name": "Cosmic Stardust Disco",
         "url": "https://open.spotify.com/album/07n4ig9mIOKq6uct0RXS9J"
       },
@@ -2235,6 +2235,22 @@
       "duration_ms": 152374,
       "name": "FREAKBITCH",
       "url": "https://open.spotify.com/track/6r5l9LO3l7Jg0h6q1U35ui"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "Alien Boogie",
+        "url": "https://open.spotify.com/album/0dYtmoZVYqrRKxxwwqGX3I"
+      },
+      "artists": [
+        {
+          "name": "PAULY!",
+          "url": "https://open.spotify.com/artist/48fT8l5w6DNra9lwmMgCdk"
+        }
+      ],
+      "duration_ms": 190909,
+      "name": "Alien Boogie",
+      "url": "https://open.spotify.com/track/5a9IlVz30TfdNnoFyvnFz1"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -2291,22 +2307,6 @@
       "duration_ms": 328492,
       "name": "Me Pega - DJ Babatr Remix",
       "url": "https://open.spotify.com/track/2hXJmUgWfM9Gvkj4SqMgIG"
-    },
-    {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "Alien Boogie",
-        "url": "https://open.spotify.com/album/0dYtmoZVYqrRKxxwwqGX3I"
-      },
-      "artists": [
-        {
-          "name": "PAULY!",
-          "url": "https://open.spotify.com/artist/48fT8l5w6DNra9lwmMgCdk"
-        }
-      ],
-      "duration_ms": 190909,
-      "name": "Alien Boogie",
-      "url": "https://open.spotify.com/track/5a9IlVz30TfdNnoFyvnFz1"
     },
     {
       "added_at": "2026-12-04 05:04:18",
@@ -2369,22 +2369,6 @@
       "url": "https://open.spotify.com/track/3hV74otZSGUjOKkC6Y6vrR"
     },
     {
-      "added_at": "2026-12-04 05:04:18",
-      "album": {
-        "name": "One By One",
-        "url": "https://open.spotify.com/album/6h7rBGBISKz3yBnPSGfOOb"
-      },
-      "artists": [
-        {
-          "name": "Mentum",
-          "url": "https://open.spotify.com/artist/7q7ESkyTOB2AJsJmL7kUE3"
-        }
-      ],
-      "duration_ms": 165230,
-      "name": "One By One",
-      "url": "https://open.spotify.com/track/3BlAqqar9JSso3vjFkxHE0"
-    },
-    {
       "added_at": "2026-12-04 16:07:51",
       "album": {
         "name": "Small Circle of Friends",
@@ -2403,6 +2387,22 @@
       "duration_ms": 166935,
       "name": "Small Circle of Friends",
       "url": "https://open.spotify.com/track/2Fdyb4DMtCL8oi1ZFROkNy"
+    },
+    {
+      "added_at": "2026-12-04 05:04:18",
+      "album": {
+        "name": "One By One",
+        "url": "https://open.spotify.com/album/6h7rBGBISKz3yBnPSGfOOb"
+      },
+      "artists": [
+        {
+          "name": "Mentum",
+          "url": "https://open.spotify.com/artist/7q7ESkyTOB2AJsJmL7kUE3"
+        }
+      ],
+      "duration_ms": 165230,
+      "name": "One By One",
+      "url": "https://open.spotify.com/track/3BlAqqar9JSso3vjFkxHE0"
     },
     {
       "added_at": "2026-12-04 05:04:18",

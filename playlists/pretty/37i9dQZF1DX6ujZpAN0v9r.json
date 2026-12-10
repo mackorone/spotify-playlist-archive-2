@@ -1,12 +1,12 @@
 {
   "description": "The essential beautiful noise: sweet and sour fuzz to warm your heart. Slowdive on cover",
-  "num_followers": 709388,
+  "num_followers": 709520,
   "original_name": "Shoegaze Classics",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAL/pJGyTwq0i6nUZ+/hsyI2Hr7Gy",
+  "snapshot_id": "AAAAAC6UFf2RrIH13asdf7tryPYbxLcd",
   "tracks": [
     {
       "added_at": "2023-12-08 16:49:10",
@@ -361,6 +361,22 @@
       "url": "https://open.spotify.com/track/0Sr9uJqXFAvqHcgwg3UjY5"
     },
     {
+      "added_at": "2023-10-19 18:31:49",
+      "album": {
+        "name": "return",
+        "url": "https://open.spotify.com/album/2wSCeijPFFOhlfvOQhgdss"
+      },
+      "artists": [
+        {
+          "name": "Blue Smiley",
+          "url": "https://open.spotify.com/artist/4zaUiALGzCjfr0s9WKXCXL"
+        }
+      ],
+      "duration_ms": 102421,
+      "name": "bird",
+      "url": "https://open.spotify.com/track/6aC2oJJirBozj0cT6E2g1t"
+    },
+    {
       "added_at": "2021-06-03 02:39:04",
       "album": {
         "name": "The Crow Original Motion Picture Soundtrack",
@@ -379,22 +395,6 @@
       "duration_ms": 231226,
       "name": "Time Baby III",
       "url": "https://open.spotify.com/track/5tujK4iuRbqaDQv94ZRH98"
-    },
-    {
-      "added_at": "2023-10-19 18:31:49",
-      "album": {
-        "name": "return",
-        "url": "https://open.spotify.com/album/2wSCeijPFFOhlfvOQhgdss"
-      },
-      "artists": [
-        {
-          "name": "Blue Smiley",
-          "url": "https://open.spotify.com/artist/4zaUiALGzCjfr0s9WKXCXL"
-        }
-      ],
-      "duration_ms": 102421,
-      "name": "bird",
-      "url": "https://open.spotify.com/track/6aC2oJJirBozj0cT6E2g1t"
     },
     {
       "added_at": "2024-10-15 03:39:28",
@@ -445,22 +445,6 @@
       "url": "https://open.spotify.com/track/68jU8rPQuQufjrIoUdS3vS"
     },
     {
-      "added_at": "2024-08-19 20:51:16",
-      "album": {
-        "name": "Ozean",
-        "url": "https://open.spotify.com/album/3FTlAoDqVX3LDdsRdAe8jM"
-      },
-      "artists": [
-        {
-          "name": "Ozean",
-          "url": "https://open.spotify.com/artist/7oG49IUY8ulam2msuMN8v0"
-        }
-      ],
-      "duration_ms": 299546,
-      "name": "Fall",
-      "url": "https://open.spotify.com/track/0nxOpJ3zHKAvrWtx8l7XQ8"
-    },
-    {
       "added_at": "2021-06-03 02:39:04",
       "album": {
         "name": "Siamese Dream (2011 - Remaster)",
@@ -497,20 +481,20 @@
       "url": "https://open.spotify.com/track/2e3KUBfcAwAyQtgbeUBKob"
     },
     {
-      "added_at": "2021-06-03 02:39:04",
+      "added_at": "2024-08-19 20:51:16",
       "album": {
-        "name": "Best Of",
-        "url": "https://open.spotify.com/album/3aZ04o7EWxUYaJiQA1f9EE"
+        "name": "Ozean",
+        "url": "https://open.spotify.com/album/3FTlAoDqVX3LDdsRdAe8jM"
       },
       "artists": [
         {
-          "name": "Chapterhouse",
-          "url": "https://open.spotify.com/artist/3r94PF71LWRI5K6wqclNjQ"
+          "name": "Ozean",
+          "url": "https://open.spotify.com/artist/7oG49IUY8ulam2msuMN8v0"
         }
       ],
-      "duration_ms": 314706,
-      "name": "Pearl - 12'' Version",
-      "url": "https://open.spotify.com/track/19QGKOXTqmk1ezHQpiUIwA"
+      "duration_ms": 299546,
+      "name": "Fall",
+      "url": "https://open.spotify.com/track/0nxOpJ3zHKAvrWtx8l7XQ8"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -527,6 +511,22 @@
       "duration_ms": 242066,
       "name": "Now I Know You Could Never Be The One",
       "url": "https://open.spotify.com/track/5ilQ6xjKxxGDTrQQNDp6Tw"
+    },
+    {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
+        "name": "Best Of",
+        "url": "https://open.spotify.com/album/3aZ04o7EWxUYaJiQA1f9EE"
+      },
+      "artists": [
+        {
+          "name": "Chapterhouse",
+          "url": "https://open.spotify.com/artist/3r94PF71LWRI5K6wqclNjQ"
+        }
+      ],
+      "duration_ms": 314706,
+      "name": "Pearl - 12'' Version",
+      "url": "https://open.spotify.com/track/19QGKOXTqmk1ezHQpiUIwA"
     },
     {
       "added_at": "2021-06-03 02:39:04",
@@ -1059,22 +1059,6 @@
     {
       "added_at": "2021-06-03 02:39:04",
       "album": {
-        "name": "Years Too Late",
-        "url": "https://open.spotify.com/album/3HEEpQxUXRB7GX9HUcwu6v"
-      },
-      "artists": [
-        {
-          "name": "Alcian Blue",
-          "url": "https://open.spotify.com/artist/3hIgKWB9U0IMNJsBLfixET"
-        }
-      ],
-      "duration_ms": 260346,
-      "name": "A Fading Smile",
-      "url": "https://open.spotify.com/track/4zV1IR8ZGLMWgBbVNGnYgd"
-    },
-    {
-      "added_at": "2021-06-03 02:39:04",
-      "album": {
         "name": "EP1",
         "url": "https://open.spotify.com/album/0nXVT3uABRGS2yObbKA2eQ"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 207000,
       "name": "The Seaside - Edit",
       "url": "https://open.spotify.com/track/1NzrEMlDGFMhVpkquqO8zZ"
+    },
+    {
+      "added_at": "2021-06-03 02:39:04",
+      "album": {
+        "name": "Years Too Late",
+        "url": "https://open.spotify.com/album/3HEEpQxUXRB7GX9HUcwu6v"
+      },
+      "artists": [
+        {
+          "name": "Alcian Blue",
+          "url": "https://open.spotify.com/artist/3hIgKWB9U0IMNJsBLfixET"
+        }
+      ],
+      "duration_ms": 260346,
+      "name": "A Fading Smile",
+      "url": "https://open.spotify.com/track/4zV1IR8ZGLMWgBbVNGnYgd"
     },
     {
       "added_at": "2021-06-03 02:39:04",

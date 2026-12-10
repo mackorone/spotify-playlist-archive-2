@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 
 > Uma playlist de pura alma pop! Foto: Lucas Maia
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,567 likes - 75 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,562 likes - 75 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ViL9RcFABv.md) - [plain]
 | 74 | [Contigo](https://open.spotify.com/track/2OTVKuQcr2PnW2O1b99WJL) | [Badoxa](https://open.spotify.com/artist/5ZOMkfINXvTF4GqNwHPsfW), [Noninho Navarro](https://open.spotify.com/artist/4Upsc5DYZ209aRDVIAgbrm) | [Contigo](https://open.spotify.com/album/2Y3M8GGPlGUR6zT0Rm8Fkr) | 3:19 |
 | 75 | [Oito e Meia \- 20 Anos Ao Vivo no Coliseu Do Porto](https://open.spotify.com/track/4NoWClOtHYofNmOKIojBXx) | [Os Azeitonas](https://open.spotify.com/artist/580DM82FybhvbJYUtEjkEz) | [Oito e Meia \(20 Anos Ao Vivo no Coliseu Do Porto\)](https://open.spotify.com/album/1LIpVPJV4EUnUMaS3UU3EQ) | 5:28 |
 
-Snapshot ID: `AAAAAHu3JXp4Oe6IeYLnZ6tuYgYfsqcO`
+Snapshot ID: `AAAAAFPHPFoUCoGG3O3ViLQ4LIe7+RVW`

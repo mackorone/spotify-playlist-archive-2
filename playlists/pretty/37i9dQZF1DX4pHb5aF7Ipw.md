@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 
 > Fresh Punjabi Hip\-Hop Tracks by SMG, BAD Junkie, Romey Maan and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 53,957 likes - 75 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 53,963 likes - 75 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 | 74 | [Dealer by Pass](https://open.spotify.com/track/1Cv7LpDzKtyQxSRd8iSuQo) | [Harman Maan](https://open.spotify.com/artist/0niBFnnehtHgttBrGhUFOO), [Adrey](https://open.spotify.com/artist/3bNBehiQ5j9vSNy45Js3eH) | [Dealer by Pass](https://open.spotify.com/album/4fx70h4gApuoCih8zWxOlc) | 2:35 |
 | 75 | [Hustling Tales](https://open.spotify.com/track/567pGWUPuZ1BM8l64FJLzd) | [Jass Malkeet](https://open.spotify.com/artist/76z7lCF5Yq4nhKrVeqWqId), [Kxlsi](https://open.spotify.com/artist/3fNpXbdTnqtIsNjl9XHiy2) | [Hustling Tales](https://open.spotify.com/album/4yvXsf2EGOF8VgVgQ6t8Km) | 3:09 |
 
-Snapshot ID: `AAAAANRVJ6VVS9WePYwFDq22wC1YD7lW`
+Snapshot ID: `AAAAAPpPipALOe8ujrlfvEmfTj8q6nEC`

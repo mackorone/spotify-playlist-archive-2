@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUPafHP1BJw1.md) - [plain]
 
 > Your favorite pop songs, classically reimagined.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,029,310 likes - 213 songs - 12 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,029,284 likes - 213 songs - 12 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [360 \(Arr\. For Cello Obligato and String Quartet\)](https://open.spotify.com/track/22B0img3GewOBsjGMoYx9T) | [Peter Gregson](https://open.spotify.com/artist/71tFaKKy6x1inyCFHjpzUE) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 2:11 |
 | 2 | [End of Beginning \(Arr\. For String Quartet by Maya Magub\)](https://open.spotify.com/track/6dEjFOK0FQzoZoCCXDhSaT) | [Joe Keery](https://open.spotify.com/artist/3dEydEkjc6jpEA1jz0jrP7), [RmX Quartet](https://open.spotify.com/artist/1BmTCGXIPn3IYeqNy1ZbiI), [Maya Magub](https://open.spotify.com/artist/1oGX73DWQVzJ5BcNDd9hG2) | [End of Beginning \(Arr\. For String Quartet by Maya Magub\)](https://open.spotify.com/album/1f7MYnp0QgEFGKKn5Hpbvd) | 2:43 |
 | 3 | [Enchanted](https://open.spotify.com/track/296XTKncz9ZLktJWUM2Xsh) | [Joseph William Morgan](https://open.spotify.com/artist/3iZ86mYR1dGoTWIHFMoT03) | [Bridgerton Season Four \(Covers from the Netflix Series – Pt\. 1\)](https://open.spotify.com/album/4aXB7bXpydzYA3cGf277Rn) | 3:55 |
-| 4 | [A Case of You \(Arr\. Osborne for Piano\)](https://open.spotify.com/track/0epa1JlvGlpKXFMG1A828N) | [Joni Mitchell](https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve), [Steven Osborne](https://open.spotify.com/artist/23G1DjI5kQBbjOaLbUONgK) | [A Case of You \(Arr\. Osborne for Piano\)](https://open.spotify.com/album/6GqWEiG7xcQsKiYuSdUuMY) | 3:23 |
+| 4 | [A Case of You \(Arr\. Osborne for Piano\)](https://open.spotify.com/track/0epa1JlvGlpKXFMG1A828N) | [Steven Osborne](https://open.spotify.com/artist/23G1DjI5kQBbjOaLbUONgK) | [A Case of You \(Arr\. Osborne for Piano\)](https://open.spotify.com/album/6GqWEiG7xcQsKiYuSdUuMY) | 3:23 |
 | 5 | [Espresso](https://open.spotify.com/track/6mbrwy2qyswMGrhXcfkjNE) | [Vitamin String Quartet](https://open.spotify.com/artist/6MERXsiRbur2oJZFgYRDKz) | [Espresso](https://open.spotify.com/album/0WSzv4640pPFZ6gqo78TCx) | 2:55 |
 | 6 | [Abracadabra \(Arr\. for String Quartet\)](https://open.spotify.com/track/4Z44fK8U95sL5ARJDPjiDI) | [Music Lab Collective](https://open.spotify.com/artist/1ylcY77FWeSVQKh5et1VGp) | [Abracadabra \(Arr\. for String Quartet\) \[Inspired by Bridgerton\]](https://open.spotify.com/album/0cDNO29HiVSdEpMb6gzmV7) | 3:27 |
 | 7 | [BIRDS OF A FEATHER](https://open.spotify.com/track/19PMNa4BwoSyZu8EUvxafW) | [Peter Gregson](https://open.spotify.com/artist/71tFaKKy6x1inyCFHjpzUE) | [Portraits \(Popular Songs for Cello\)](https://open.spotify.com/album/5bOwnUAh0rvfcsgCeEYsmw) | 4:29 |
@@ -222,4 +222,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUPafHP1BJw1.md) - [plain]
 | 212 | [Such Great Heights](https://open.spotify.com/track/0i75xg1hBO4BQuivKkGio1) | [The Section Quartet](https://open.spotify.com/artist/4XBvsNUbZyZT9eynxBQutr) | [Fuzzbox](https://open.spotify.com/album/5qaF3UTjIIzapiEvfaDnfc) | 4:38 |
 | 213 | [Telephone](https://open.spotify.com/track/7dGI1Zix46a22EPZggjoic) | [Aston](https://open.spotify.com/artist/7sl2Pn0eUTlijsuzJEt2HV) | [Telephone](https://open.spotify.com/album/3tO7eCXXvz3gN9Mkilrf17) | 3:45 |
 
-Snapshot ID: `AAAAAHxjryi1nzU0pfX23zNblhpNbfui`
+Snapshot ID: `AAAAAAZ+b0BVqdmbCHTgmbIH5Ynz7Hnp`

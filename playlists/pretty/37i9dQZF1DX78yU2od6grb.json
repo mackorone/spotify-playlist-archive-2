@@ -1,12 +1,12 @@
 {
   "description": "Quer fazer aquele exerc\u00edcio empolgante e sem estresse? Fizemos uma playlist com o som certo para voc\u00ea alcan\u00e7ar novas metas.",
-  "num_followers": 518989,
+  "num_followers": 518900,
   "original_name": "Corra numa Boa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIQRx1r0oSVDigdLawzhVfgJRv1Q",
+  "snapshot_id": "AAAAAH/7mEEOJK7UmwqUfmCV/CSKm8BJ",
   "tracks": [
     {
       "added_at": "2025-02-07 03:01:15",
@@ -1619,6 +1619,30 @@
     {
       "added_at": "2025-02-07 03:01:15",
       "album": {
+        "name": "How Beautiful (she is)",
+        "url": "https://open.spotify.com/album/0BzSvuNSqq9DRtme4i2Pys"
+      },
+      "artists": [
+        {
+          "name": "Salt Cathedral",
+          "url": "https://open.spotify.com/artist/1HhSYZFNNPTTZuOlSfZUJP"
+        },
+        {
+          "name": "duendita",
+          "url": "https://open.spotify.com/artist/4vZBqD3QXrKiE3mZ6zHr22"
+        },
+        {
+          "name": "MC Bin Laden",
+          "url": "https://open.spotify.com/artist/2PC0CLpUsoEQPNIZKg2ZX0"
+        }
+      ],
+      "duration_ms": 207586,
+      "name": "How Beautiful (she is)",
+      "url": "https://open.spotify.com/track/53TbfWFcp3COCSs3zkVfSR"
+    },
+    {
+      "added_at": "2025-02-07 03:01:15",
+      "album": {
         "name": "LOW",
         "url": "https://open.spotify.com/album/026fudJsLFwB4U0WBYRdXm"
       },
@@ -1659,30 +1683,6 @@
       "duration_ms": 179279,
       "name": "Swing",
       "url": "https://open.spotify.com/track/0Hb1y5PXdcuhNmLC1iytPw"
-    },
-    {
-      "added_at": "2025-02-07 03:01:15",
-      "album": {
-        "name": "How Beautiful (she is)",
-        "url": "https://open.spotify.com/album/0BzSvuNSqq9DRtme4i2Pys"
-      },
-      "artists": [
-        {
-          "name": "Salt Cathedral",
-          "url": "https://open.spotify.com/artist/1HhSYZFNNPTTZuOlSfZUJP"
-        },
-        {
-          "name": "duendita",
-          "url": "https://open.spotify.com/artist/4vZBqD3QXrKiE3mZ6zHr22"
-        },
-        {
-          "name": "MC Bin Laden",
-          "url": "https://open.spotify.com/artist/2PC0CLpUsoEQPNIZKg2ZX0"
-        }
-      ],
-      "duration_ms": 207586,
-      "name": "How Beautiful (she is)",
-      "url": "https://open.spotify.com/track/53TbfWFcp3COCSs3zkVfSR"
     }
   ],
   "unique_name": "Corra numa Boa",

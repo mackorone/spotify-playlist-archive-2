@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUileP28ODwg.md) - [plain]
 
 > Tune in here for new and current hits in Contemporary Christian music! Cover:  Brandon Lake
 
-[Spotify](https://open.spotify.com/user/spotify) - 457,752 likes - 80 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 457,810 likes - 80 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUileP28ODwg.md) - [plain]
 | 79 | [growing pains](https://open.spotify.com/track/4WeCo6hl3XULFtcDqhIQkp) | [the King will come](https://open.spotify.com/artist/50Md8FmMNvcWAHVjqVCeA8), [Jake Hansen](https://open.spotify.com/artist/1hIkaJxaj6hvoIbVR5cvP3) | [growing pains](https://open.spotify.com/album/2lRJ5ZXkcEWk27SIrksfgH) | 3:25 |
 | 80 | [Passing Through](https://open.spotify.com/track/2OJRpRXpMyEotrzmr1GyBD) | [Warren Peay](https://open.spotify.com/artist/4CV1cMFPuOL5ZTE4AB7GNh) | [Passing Through](https://open.spotify.com/album/5H1TIRB0hFoEwp3XJpnphM) | 3:20 |
 
-Snapshot ID: `AAAAAPujdZ7K/AyVtnreWPX2xNORRb0e`
+Snapshot ID: `AAAAANZx866IkgCX8Kp77mmRzKC5yDxI`

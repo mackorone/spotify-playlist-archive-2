@@ -4,7 +4,7 @@
 
 > Chill techno, melodic house and tech house.
 
-820 songs - 3 day 3 hr 28 min
+821 songs - 3 day 3 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -218,7 +218,7 @@
 | [Elements of Trust \- Sanchez & Pietkun Remix](https://open.spotify.com/track/0TT6SbrHgkhmWx01S03jah) | [Gabriel Filip](https://open.spotify.com/artist/0RTHaVU7mWqrznMzZ9PwTP), [Pietkun](https://open.spotify.com/artist/2TAEAlmHigdK9FoOiSiruu), [Ignacio Sanchez](https://open.spotify.com/artist/61EaMjDo9dzzoU2FJVwWew) | [Elements of Trust](https://open.spotify.com/album/7aIdMrakwT0uSvy4CTsMjp) | 7:01 | 2019-08-06\* | 2019-09-13 |
 | [Elevation](https://open.spotify.com/track/118BQT160hFuM2JsBsa92g) | [Oliver Koletzki](https://open.spotify.com/artist/1WjBIvYAnZTkTh5UiZNwlR), [Hidden Empire](https://open.spotify.com/artist/44Ga1YqZthFOzZSTHiNWkC) | [Elevation](https://open.spotify.com/album/5DHK349qDEGtNXfpmQ32hN) | 6:41 | 2023-11-27 | 2024-12-07 |
 | [Emerge As New](https://open.spotify.com/track/4NHmMiu6zav9APbX1JNgU4) | [Monvol](https://open.spotify.com/artist/3AbpwdjSWkaLmsXyZhmIFl) | [Emerge As New](https://open.spotify.com/album/7KUSyPorZaNXUhNjda6BFM) | 5:10 | 2022-02-25 | 2022-07-19 |
-| [Empty Skies](https://open.spotify.com/track/1JFWNrBSaz1HdWUPPILJ3V) | [Switch Disco](https://open.spotify.com/artist/4dEayBlrVBjaQOktGkmWki), [Korolova](https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx) | [Empty Skies](https://open.spotify.com/album/1A8ijkzRwAmJuzLN6IVWxs) | 3:34 | 2026-01-16 |  |
+| [Empty Skies](https://open.spotify.com/track/1JFWNrBSaz1HdWUPPILJ3V) | [Switch Disco](https://open.spotify.com/artist/4dEayBlrVBjaQOktGkmWki), [Korolova](https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx) | [Empty Skies](https://open.spotify.com/album/1A8ijkzRwAmJuzLN6IVWxs) | 3:34 | 2026-01-16 | 2026-12-10 |
 | [Empty Theatre, Pretty Picture](https://open.spotify.com/track/7Djw8fIOWbZC7T6JMxLLZ8) | [Lane 8](https://open.spotify.com/artist/27gtK7m9vYwCyJ04zz0kIb), [Davey Havok](https://open.spotify.com/artist/1Q1ItjYrk6Si5q4tQtRbx8) | [Empty Theatre, Pretty Picture](https://open.spotify.com/album/4MXinFbftiy9loZOapfUhu) | 5:01 | 2026-05-22 | 2026-06-30 |
 | [ENERGY](https://open.spotify.com/track/0uctQM22xBeaklsxCtOcrk) | [Gordo](https://open.spotify.com/artist/4Ge9GwmWnOQsohwPTrXyHc), [WhoMadeWho](https://open.spotify.com/artist/50Lr1puweM1hFsF1LpIZLM) | [ENERGY](https://open.spotify.com/album/3NcLjhT0XNhY6NmMgjFL8P) | 3:35 | 2026-08-07 |  |
 | [Engine](https://open.spotify.com/track/1gLucsjGXqpbyiA8Hkp8Z1) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy) | [Engine](https://open.spotify.com/album/0vD5h7ShEyz40OqiHrw5Dx) | 8:00 | 2026-03-09 | 2026-05-26 |
@@ -280,6 +280,7 @@
 | [Gimme Something](https://open.spotify.com/track/6JcHGCnx7iWrtZS26TJGK3) | [Drauf & Dran](https://open.spotify.com/artist/7vDF2oFndw0LFoqtF1nopb), [Rich Vom Dorf](https://open.spotify.com/artist/1j1jzA1X6Lr19bxTlBS8n9) | [Gimme Something](https://open.spotify.com/album/0lTIOKZtFl72ZEnr8EH6BR) | 5:53 | 2020-03-10 | 2021-12-21 |
 | [Ginger](https://open.spotify.com/track/16lQpZjF3WfsPOo7tJJ8rF) | [Boris Brejcha](https://open.spotify.com/artist/6caPJFLv1wesmM7gwK1ACy) | [Ginger](https://open.spotify.com/album/3rRynKB1uolIl6HwikbFnS) | 7:35 | 2025-08-01 |  |
 | [Give It All to You](https://open.spotify.com/track/1j4K66xky5S6qU3ng5YQoD) | [Anja Schneider](https://open.spotify.com/artist/0f14r70OISSfJoyqYaHbgV) | [Give It All to You](https://open.spotify.com/album/065o4Yye2hn6zHa9g1yvFV) | 6:39 | 2019-08-06\* | 2019-08-29 |
+| [Gladiator](https://open.spotify.com/track/7a4csxPgrIegnWeoos9IAc) | [Sultan + Shepard](https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau) | [Gladiator](https://open.spotify.com/album/4bp7U9aZLVb1ApKn0kzMdH) | 8:30 | 2026-12-04 |  |
 | [Glow](https://open.spotify.com/track/43Y8J1INTd88M9zJTUPMaT) | [AKA AKA](https://open.spotify.com/artist/64fjAjykuM8Oc3Bqup4g72), [JØREN OZ](https://open.spotify.com/artist/5VKVgpHKOCFbto8DwpnadA) | [Glow](https://open.spotify.com/album/2NtTJ9sWOH2NeTX5LLGgM8) | 5:36 | 2021-01-09 | 2022-04-16 |
 | [glow](https://open.spotify.com/track/3i9QKRl5Ql3pgUfNdYBVTc) | [Fred again..](https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe), [Duskus](https://open.spotify.com/artist/59MDSNIYoOY0WRYuodzJPD), [Four Tet](https://open.spotify.com/artist/7Eu1txygG6nJttLHbZdQOh), [Joy Anonymous](https://open.spotify.com/artist/3pK4EcflBpG1Kpmjk5LK2R), [Skrillex](https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX) | [ten days](https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh) | 7:33 | 2024-09-06 | 2026-11-27 |
 | [Goldene Acht](https://open.spotify.com/track/0wMGlXj34dld1ovW8XT6zO) | [Dominik Eulberg](https://open.spotify.com/artist/44zcDDVZOY0ck7KECNUPK1) | [Goldene Acht](https://open.spotify.com/album/0NFG9sWMpYbtfrGt7QJdxt) | 8:52 | 2019-08-06\* | 2021-05-27 |

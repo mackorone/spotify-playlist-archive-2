@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 
 > いま話題のバイラルヒット曲をまとめてチェック。Cover: BIGBANG
 
-[Spotify](https://open.spotify.com/user/spotify) - 230,573 likes - 50 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 230,562 likes - 50 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 30 | [Beautiful](https://open.spotify.com/track/2ruHYPN3a77Ra8WvvPyfwb) | [Superfly](https://open.spotify.com/artist/5M8AXrOifBT8elkLKbGPQZ) | [WHITE](https://open.spotify.com/album/5pLjsnW9X7xn7cZCpMQnQd) | 4:57 |
 | 31 | [ザッツ！超常](https://open.spotify.com/track/5u9rjyUgfIJXRk0RHKQ2GK) | [M!LK](https://open.spotify.com/artist/4jhJ8cnJ9vYKyCh289nuwQ) | [ザッツ！超常](https://open.spotify.com/album/5AtnsWEeAPZcN2kO7Hm2B9) | 3:25 |
 | 32 | [No Shoelace](https://open.spotify.com/track/1m3JjdiaqJQkmVthIwSgd1) | [27AM](https://open.spotify.com/artist/2is0dsRjGdhfOeHUnFfJFm) | [No Shoelace](https://open.spotify.com/album/2jvQHcokGKKzEbXnakZtCb) | 2:29 |
-| 33 | [Because...](https://open.spotify.com/track/1llgH5T60Y7lbBTrWiDwIb) | [LGYankees](https://open.spotify.com/artist/3qKf83smOrqL8pvSbS1uMc), [Maiko Nakamura](https://open.spotify.com/artist/09lQqeo8BbaAxrWUHcGuJK) | [CURE](https://open.spotify.com/album/2nEU6xKFsyWaKKJAsODQLF) | 6:31 |
+| 33 | [Because...feat.中村舞子](https://open.spotify.com/track/1llgH5T60Y7lbBTrWiDwIb) | [LGYankees](https://open.spotify.com/artist/3qKf83smOrqL8pvSbS1uMc) | [CURE](https://open.spotify.com/album/2nEU6xKFsyWaKKJAsODQLF) | 6:31 |
 | 34 | [silent](https://open.spotify.com/track/7LsVUX6kePVHSohmWmAwaO) | [SEKAI NO OWARI](https://open.spotify.com/artist/7HwzlRPa9Ad0I8rK0FPzzK) | [scent of memory](https://open.spotify.com/album/4itk7c0pByLsMzpwsajyW3) | 5:10 |
 | 35 | [Sweet Dreams](https://open.spotify.com/track/70iaxGLJhXPLzV8U8Vpqt7) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [Sweet Dreams](https://open.spotify.com/album/6Fq5Q7rRDatKZDXxkKtk4h) | 3:05 |
 | 36 | [友よ 〜 この先もずっと・・・](https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC) | [Ketsumeishi](https://open.spotify.com/artist/4FyAgiZa3q0eeljDvcOXFh) | [KETSUNOPOLIS 10](https://open.spotify.com/album/3VTcoQOyIlYaxVI7gVg8uP) | 5:15 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 49 | [The Nights](https://open.spotify.com/track/0QjpQP1w7apeMXzioL8sqN) | [Avicii](https://open.spotify.com/artist/1vCWHaC5f2uS3yhpwWbIA6) | [Stories](https://open.spotify.com/album/4TQBKFrKq5dNxsAXZwn8tZ) | 2:56 |
 | 50 | [One \- feat\. eill](https://open.spotify.com/track/0lQQUrH4rOEwOVHuWbQjJ1) | [SIRUP](https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh), [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn) | [Whereabouts?](https://open.spotify.com/album/4JicSvSDXId2undBIr2rGq) | 3:09 |
 
-Snapshot ID: `AAAAAC2vHHoHfg36hkz1r+x2rOm82Ryg`
+Snapshot ID: `AAAAAGev4ewUsUOYzwuSopWbDHrT8OQN`

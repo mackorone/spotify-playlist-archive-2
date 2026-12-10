@@ -4,7 +4,7 @@
 
 > 
 
-316 songs - 16 hr 34 min
+317 songs - 16 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [BURI ENDEMONIAO](https://open.spotify.com/track/6OYOWLHlok3ProIUXIyW10) | [Mala Fama G](https://open.spotify.com/artist/6CmxGetOUMaZvdL2QQeLRY), [Tente](https://open.spotify.com/artist/1LAGbvUX2QG5pAtnVhwl2M), [EL TIO ZETTA](https://open.spotify.com/artist/52prEhuq9zDgQht8UfCLe0) | [BURI ENDEMONIAO](https://open.spotify.com/album/1qTnvUtjY681bIevE4Z2Wc) | 1:58 | 2026-06-30 |  |
 | [Cadeado na Cabeça](https://open.spotify.com/track/2cRuFyGzf3dqC7VvWGu97Q) | [Trilogia Urbana](https://open.spotify.com/artist/7JEEQ1GSiNLKy8RNgEFlOM) | [Cadeado na Cabeça](https://open.spotify.com/album/37gI2wJQTpRB5TUdWNpSSD) | 2:48 | 2026-06-29 |  |
 | [Can't Stop Loving You](https://open.spotify.com/track/2IxP7XlBTr1ytzNunInCHa) | [ARK IDENTITY](https://open.spotify.com/artist/569UPpViTfeKYYJRjggAz8) | [Can’t Stop Loving You](https://open.spotify.com/album/1YrnwVbQVVEFcwwVC6CYD0) | 4:37 | 2025-08-14 |  |
+| [cara a cara](https://open.spotify.com/track/3byKbP5lFvzXDpPDWLNE2S) | [angeloo](https://open.spotify.com/artist/1uS0Q6RegE1F38wY7OtjQ7), [ceURR](https://open.spotify.com/artist/6Y0WoIjWZioX80GDPiAirt) | [cara a cara](https://open.spotify.com/album/1lxxj0QxVaerI5O4iOhKPZ) | 2:35 | 2026-12-09 |  |
 | [Cat On A Sofa](https://open.spotify.com/track/4RAg254W5pNhp8I10LkDbc) | [Glorification](https://open.spotify.com/artist/5VAtjGCSSccAG7AoeyxM5I) | [One](https://open.spotify.com/album/6Nq8LT0hzTEbeMBOKKLA34) | 3:05 | 2026-12-01 |  |
 | [Ce monde est sale](https://open.spotify.com/track/4mGlOdhgRBOtTZPHGXt6A4) | [Adanah](https://open.spotify.com/artist/6eG9vnRQdyCjQCfJnpC03N) | [SATURATION](https://open.spotify.com/album/2BQB5dXXMSsYAQKx0V8YMb) | 1:39 | 2026-06-22 |  |
 | [Celestial](https://open.spotify.com/track/5gcoaokLTC7ZdJEYwYtQJS) | [Assey](https://open.spotify.com/artist/2xeEHeQMEqevIxTnHp2OCN) | [Celestial](https://open.spotify.com/album/0Fpdy4Owrkflqt1VoDrrd9) | 2:47 | 2026-07-15 |  |

@@ -1,12 +1,12 @@
 {
   "description": "Las\u0103-te inspirat pe ritmuri de hip-hop & R'n'B. Cover: Mgk666, CERCEL",
-  "num_followers": 23787,
+  "num_followers": 23788,
   "original_name": "Suflet + Sunet",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABeTlj8kKpRH6MHDKWoOy2hDvEq9",
+  "snapshot_id": "AAAAAD3Mst1qm+kQKAry3deXb7qOvltx",
   "tracks": [
     {
       "added_at": "2026-11-26 22:00:41",
@@ -443,26 +443,6 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
-        "name": "ANGELINA JOLIE",
-        "url": "https://open.spotify.com/album/6b6tDxSxIkIf8XP6p3PUNQ"
-      },
-      "artists": [
-        {
-          "name": "NOUA UNSPE",
-          "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
-        },
-        {
-          "name": "Oscar",
-          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
-        }
-      ],
-      "duration_ms": 187659,
-      "name": "ANGELINA JOLIE",
-      "url": "https://open.spotify.com/track/14NwdA5jpFrLI4LCs2GBtp"
-    },
-    {
-      "added_at": "2026-11-26 22:00:41",
-      "album": {
         "name": "Complicat",
         "url": "https://open.spotify.com/album/5gIwB4ELoUEOaWaBkajJNa"
       },
@@ -479,6 +459,26 @@
       "duration_ms": 151875,
       "name": "Complicat",
       "url": "https://open.spotify.com/track/5M8RZLWYRdVjhjhr0raySE"
+    },
+    {
+      "added_at": "2026-11-26 22:00:41",
+      "album": {
+        "name": "ANGELINA JOLIE",
+        "url": "https://open.spotify.com/album/6b6tDxSxIkIf8XP6p3PUNQ"
+      },
+      "artists": [
+        {
+          "name": "NOUA UNSPE",
+          "url": "https://open.spotify.com/artist/1fYKCWegShlSGe4yATnpdp"
+        },
+        {
+          "name": "Oscar",
+          "url": "https://open.spotify.com/artist/6dKPNkSEQOrRRvZz63Y47F"
+        }
+      ],
+      "duration_ms": 187659,
+      "name": "ANGELINA JOLIE",
+      "url": "https://open.spotify.com/track/14NwdA5jpFrLI4LCs2GBtp"
     },
     {
       "added_at": "2026-11-26 22:00:41",
@@ -539,22 +539,6 @@
     {
       "added_at": "2026-11-26 22:00:41",
       "album": {
-        "name": "SCRISOARE DE CARTIER",
-        "url": "https://open.spotify.com/album/5Oozk0jQPOXmIP309aDwgP"
-      },
-      "artists": [
-        {
-          "name": "DZWS",
-          "url": "https://open.spotify.com/artist/5ChWT8CfHjk2PnRG70ZgWV"
-        }
-      ],
-      "duration_ms": 101015,
-      "name": "SCRISOARE DE CARTIER",
-      "url": "https://open.spotify.com/track/2sU6IJD04FX2bWwH5MAH6c"
-    },
-    {
-      "added_at": "2026-11-26 22:00:41",
-      "album": {
         "name": "Sa MM Care Pleaca",
         "url": "https://open.spotify.com/album/641PCOIaSeSDJaqczpIZds"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 119343,
       "name": "Sa MM Care Pleaca",
       "url": "https://open.spotify.com/track/2sCUjlQUEVP8Sn4Lfk71T6"
+    },
+    {
+      "added_at": "2026-11-26 22:00:41",
+      "album": {
+        "name": "SCRISOARE DE CARTIER",
+        "url": "https://open.spotify.com/album/5Oozk0jQPOXmIP309aDwgP"
+      },
+      "artists": [
+        {
+          "name": "DZWS",
+          "url": "https://open.spotify.com/artist/5ChWT8CfHjk2PnRG70ZgWV"
+        }
+      ],
+      "duration_ms": 101015,
+      "name": "SCRISOARE DE CARTIER",
+      "url": "https://open.spotify.com/track/2sU6IJD04FX2bWwH5MAH6c"
     },
     {
       "added_at": "2026-11-26 22:00:41",

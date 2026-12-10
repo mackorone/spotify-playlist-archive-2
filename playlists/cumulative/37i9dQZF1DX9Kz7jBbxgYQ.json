@@ -1935,6 +1935,24 @@
     },
     {
       "album": {
+        "name": "You Are Now Heading: OutStation",
+        "url": "https://open.spotify.com/album/7GEzMksMWApVPsga6vSiU1"
+      },
+      "artists": [
+        {
+          "name": "OutStation",
+          "url": "https://open.spotify.com/artist/1mPbly9dEPJVrAGPkkgAgH"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149819,
+      "name": "Dilhaara",
+      "url": "https://open.spotify.com/track/43RMan6JJampgJy3u7Dqjj"
+    },
+    {
+      "album": {
         "name": "dilrubaa",
         "url": "https://open.spotify.com/album/7soQBh3lLNgnLkb3FPskkB"
       },
@@ -2892,6 +2910,28 @@
       "duration_ms": 167202,
       "name": "I Could Save You",
       "url": "https://open.spotify.com/track/6itdaQh0oR32nRC5gcpP8q"
+    },
+    {
+      "album": {
+        "name": "I Met Her Again",
+        "url": "https://open.spotify.com/album/4Vkrye5i3q1Hd5Tb7dfDBy"
+      },
+      "artists": [
+        {
+          "name": "Maan Panu",
+          "url": "https://open.spotify.com/artist/3lRhKw5gfTNnpnPFFE7TfQ"
+        },
+        {
+          "name": "tav",
+          "url": "https://open.spotify.com/artist/0vBZXvMTqOaXp3oKnrpvoy"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216176,
+      "name": "I Met Her Again",
+      "url": "https://open.spotify.com/track/0iAV4HUaAXBZ4U1EBNVM94"
     },
     {
       "album": {
@@ -4536,7 +4576,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 206285,
       "name": "Main Heer Teri",
       "url": "https://open.spotify.com/track/3BAmJqcRP0Mf11YAungMFq"
@@ -6238,7 +6278,7 @@
       ],
       "date_added": "2025-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 139206,
       "name": "Safar",
       "url": "https://open.spotify.com/track/4Y7lsapW6wDDj2NzugnW9h"

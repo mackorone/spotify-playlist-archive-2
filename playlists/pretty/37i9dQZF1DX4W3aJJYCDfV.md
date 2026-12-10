@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Slayyyter, Don Toliver, F3miii, SIENNA SPIRO and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,040,116 likes - 88 songs - 4 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,013 likes - 88 songs - 4 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -97,4 +97,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 87 | [Freckle Face](https://open.spotify.com/track/4qQjbZST5XveDJjXCzNIAd) | [TAMMIE](https://open.spotify.com/artist/6jRwwKnIyUB02nBzse5T4B) | [Freckle Face](https://open.spotify.com/album/6lVyfhZQeKC0DWlQmAeXqh) | 4:32 |
 | 88 | [Protein](https://open.spotify.com/track/15DH47DvvAN621LRKqUPPJ) | [Tom Rasmussen](https://open.spotify.com/artist/1FWk2wt5rW1viTKVsPd4Gf), [Alison Goldfrapp](https://open.spotify.com/artist/72f5AR6hMeL3BwtcO7HqhS) | [Protein](https://open.spotify.com/album/4874eoSV82BTGeda0UUy5P) | 3:06 |
 
-Snapshot ID: `AAAAAA4b4nGAvy5fb8JPTTO17E7NBmou`
+Snapshot ID: `AAAAAEuRIhOvUFQanE8Uli1TMdd9ZFiC`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaRf94BiB7fV.md) - [plain]
 
 > The 75 best songs from new, independent artists in 2026, as chosen by our editors\. Cover: Niyam
 
-[Spotify](https://open.spotify.com/user/spotify) - 67,121 likes - 75 songs - 4 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 67,192 likes - 75 songs - 4 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaRf94BiB7fV.md) - [plain]
 | 74 | [Gire Gire](https://open.spotify.com/track/2MSoINy2BomVmP8ZVW11GF) | [Abhin Joshi](https://open.spotify.com/artist/3JpbtSxoGcENGrjtZPWbtq) | [Gire Gire](https://open.spotify.com/album/0leRbf6yQ0m1BVAbRFD9Ja) | 3:59 |
 | 75 | [Waiting on Nothing](https://open.spotify.com/track/5IAd2YfP8ificqniAaaRyp) | [Purple Cassette](https://open.spotify.com/artist/4xZ8YVXNE6n0bhcZAmdCdb) | [Waiting on Nothing](https://open.spotify.com/album/0g4BvO0kYz92BeB7i2imMH) | 3:35 |
 
-Snapshot ID: `AAAAACGmux9Yhtm1/OFKaJqR51C6ishf`
+Snapshot ID: `AAAAACttQnbrQLi2iOJGklBIr1bBVnvt`

@@ -1,12 +1,12 @@
 {
   "description": "A legmen\u0151bb \u00e9s legtrendibb dalok egy helyen \ud83d\udd25\ud83d\udd25\ud83d\udd25",
-  "num_followers": 33642,
+  "num_followers": 33641,
   "original_name": "Most Men\u0151",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEQjphd/FgzBDgTjct/69K3aj5zf",
+  "snapshot_id": "AAAAAJ33fStGBcK3/cJrszjW6+zgrrOx",
   "tracks": [
     {
       "added_at": "2026-12-07 16:52:23",
@@ -319,22 +319,6 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "Ordinary",
-        "url": "https://open.spotify.com/album/6xomx5ekO7qHDvDh57rZ5S"
-      },
-      "artists": [
-        {
-          "name": "Alex Warren",
-          "url": "https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB"
-        }
-      ],
-      "duration_ms": 186964,
-      "name": "Ordinary",
-      "url": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe"
-    },
-    {
-      "added_at": "2026-12-07 16:52:23",
-      "album": {
         "name": "Blood In Your Eyes (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 161219,
       "name": "Blood In Your Eyes (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
+    },
+    {
+      "added_at": "2026-12-07 16:52:23",
+      "album": {
+        "name": "Ordinary",
+        "url": "https://open.spotify.com/album/6xomx5ekO7qHDvDh57rZ5S"
+      },
+      "artists": [
+        {
+          "name": "Alex Warren",
+          "url": "https://open.spotify.com/artist/0fTSzq9jAh4c36UVb4V7CB"
+        }
+      ],
+      "duration_ms": 186964,
+      "name": "Ordinary",
+      "url": "https://open.spotify.com/track/6qqrTXSdwiJaq8SO0X2lSe"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -783,8 +783,8 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "UTCA",
-        "url": "https://open.spotify.com/album/2tmyUAUCLbtLKMekYCi6Y6"
+        "name": "AFTERPARTY (Bruno)",
+        "url": "https://open.spotify.com/album/3KeX6WBU1frIGsFPfZCJmd"
       },
       "artists": [
         {
@@ -792,13 +792,13 @@
           "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
         },
         {
-          "name": "KKevin",
-          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
+          "name": "mollywood",
+          "url": "https://open.spotify.com/artist/4JUoajUgI0mmICMBpV6iEP"
         }
       ],
-      "duration_ms": 162555,
-      "name": "UTCA",
-      "url": "https://open.spotify.com/track/1HKO552g5ZkCXubx3i3MwW"
+      "duration_ms": 144069,
+      "name": "AFTERPARTY - Bruno",
+      "url": "https://open.spotify.com/track/1nu8OLdO1U77pxAmyZLdjv"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -887,8 +887,8 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "AFTERPARTY (Bruno)",
-        "url": "https://open.spotify.com/album/3KeX6WBU1frIGsFPfZCJmd"
+        "name": "UTCA",
+        "url": "https://open.spotify.com/album/2tmyUAUCLbtLKMekYCi6Y6"
       },
       "artists": [
         {
@@ -896,13 +896,13 @@
           "url": "https://open.spotify.com/artist/5ALUgNuS421MZrrrAhM9Bv"
         },
         {
-          "name": "mollywood",
-          "url": "https://open.spotify.com/artist/4JUoajUgI0mmICMBpV6iEP"
+          "name": "KKevin",
+          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
         }
       ],
-      "duration_ms": 144069,
-      "name": "AFTERPARTY - Bruno",
-      "url": "https://open.spotify.com/track/1nu8OLdO1U77pxAmyZLdjv"
+      "duration_ms": 162555,
+      "name": "UTCA",
+      "url": "https://open.spotify.com/track/1HKO552g5ZkCXubx3i3MwW"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -955,18 +955,22 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "Bulv\u00e1r",
-        "url": "https://open.spotify.com/album/06MpMOPmdvq4tlu8JzXxkn"
+        "name": "TR\u00c9FA",
+        "url": "https://open.spotify.com/album/43D1btG0DbLCDJrgQug8KK"
       },
       "artists": [
         {
-          "name": "Nagy Bogi",
-          "url": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
+          "name": "BELANO",
+          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
+        },
+        {
+          "name": "VINI",
+          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
         }
       ],
-      "duration_ms": 128784,
-      "name": "Bulv\u00e1r",
-      "url": "https://open.spotify.com/track/5qUR1466s8i5FvQnVD0oUy"
+      "duration_ms": 154736,
+      "name": "TR\u00c9FA",
+      "url": "https://open.spotify.com/track/3nidcwzm6ik5ZIwzudGXhn"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -991,22 +995,18 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "TR\u00c9FA",
-        "url": "https://open.spotify.com/album/43D1btG0DbLCDJrgQug8KK"
+        "name": "Bulv\u00e1r",
+        "url": "https://open.spotify.com/album/06MpMOPmdvq4tlu8JzXxkn"
       },
       "artists": [
         {
-          "name": "BELANO",
-          "url": "https://open.spotify.com/artist/3YuXDaxA5aNH0yA4SLeEPA"
-        },
-        {
-          "name": "VINI",
-          "url": "https://open.spotify.com/artist/7Ac0uxdCzBBRgjbtel2bbV"
+          "name": "Nagy Bogi",
+          "url": "https://open.spotify.com/artist/3VgOKuwKvAYU4aT7atESfM"
         }
       ],
-      "duration_ms": 154736,
-      "name": "TR\u00c9FA",
-      "url": "https://open.spotify.com/track/3nidcwzm6ik5ZIwzudGXhn"
+      "duration_ms": 128784,
+      "name": "Bulv\u00e1r",
+      "url": "https://open.spotify.com/track/5qUR1466s8i5FvQnVD0oUy"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -1083,26 +1083,6 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "ELSZ\u00c1LL AZ ID\u0150",
-        "url": "https://open.spotify.com/album/1eovnHxU8LohEgnA78PPlI"
-      },
-      "artists": [
-        {
-          "name": "Kiss Kevin",
-          "url": "https://open.spotify.com/artist/2qiyCYzYvsFEsMn1gSMNed"
-        },
-        {
-          "name": "Marics Peti",
-          "url": "https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp"
-        }
-      ],
-      "duration_ms": 165129,
-      "name": "ELSZ\u00c1LL AZ ID\u0150",
-      "url": "https://open.spotify.com/track/2Jg0OT3lCm4vwBbC9vv7KJ"
-    },
-    {
-      "added_at": "2026-12-07 16:52:23",
-      "album": {
         "name": "SHOW ME WHAT YOU GOT",
         "url": "https://open.spotify.com/album/6ESO4ZbS6LSGHhByv5E0nC"
       },
@@ -1123,6 +1103,26 @@
       "duration_ms": 262800,
       "name": "SHOW ME WHAT YOU GOT",
       "url": "https://open.spotify.com/track/3NfFj4Tcdp9LtI5tnKoJLR"
+    },
+    {
+      "added_at": "2026-12-07 16:52:23",
+      "album": {
+        "name": "ELSZ\u00c1LL AZ ID\u0150",
+        "url": "https://open.spotify.com/album/1eovnHxU8LohEgnA78PPlI"
+      },
+      "artists": [
+        {
+          "name": "Kiss Kevin",
+          "url": "https://open.spotify.com/artist/2qiyCYzYvsFEsMn1gSMNed"
+        },
+        {
+          "name": "Marics Peti",
+          "url": "https://open.spotify.com/artist/3AL01X7ic44uuE4xsMVPbp"
+        }
+      ],
+      "duration_ms": 165129,
+      "name": "ELSZ\u00c1LL AZ ID\u0150",
+      "url": "https://open.spotify.com/track/2Jg0OT3lCm4vwBbC9vv7KJ"
     },
     {
       "added_at": "2026-12-07 16:52:23",
@@ -1487,22 +1487,6 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "Suttog a sz\u00e9l",
-        "url": "https://open.spotify.com/album/4IxmvNpvwBFC8vj1JVl9qY"
-      },
-      "artists": [
-        {
-          "name": "Parno Graszt",
-          "url": "https://open.spotify.com/artist/5hBCfYFEDK8otrksMYuzoL"
-        }
-      ],
-      "duration_ms": 271090,
-      "name": "F\u00fajj meg sz\u00e9l",
-      "url": "https://open.spotify.com/track/4pWG3fl6XukJyLm349JLfS"
-    },
-    {
-      "added_at": "2026-12-07 16:52:23",
-      "album": {
         "name": "gy\u00f3gy\u00edt\u00f3 frekvenci\u00e1k",
         "url": "https://open.spotify.com/album/6gkKqaV7xx606MJbzt4rDG"
       },
@@ -1519,22 +1503,34 @@
     {
       "added_at": "2026-12-07 16:52:23",
       "album": {
-        "name": "SAVAGE",
-        "url": "https://open.spotify.com/album/1vKMG0YR60YQc6L3pQ6Gaj"
+        "name": "Suttog a sz\u00e9l",
+        "url": "https://open.spotify.com/album/4IxmvNpvwBFC8vj1JVl9qY"
       },
       "artists": [
         {
-          "name": "KKevin",
-          "url": "https://open.spotify.com/artist/2O9w0WQhGtr7oQWG6nUqh5"
-        },
-        {
-          "name": "RZMVS",
-          "url": "https://open.spotify.com/artist/2OFqNrzP6JRCfsX9xglMH4"
+          "name": "Parno Graszt",
+          "url": "https://open.spotify.com/artist/5hBCfYFEDK8otrksMYuzoL"
         }
       ],
-      "duration_ms": 157586,
-      "name": "WAY TOO HIGH",
-      "url": "https://open.spotify.com/track/17WIFL0Bicx4Eo3133nu4S"
+      "duration_ms": 271090,
+      "name": "F\u00fajj meg sz\u00e9l",
+      "url": "https://open.spotify.com/track/4pWG3fl6XukJyLm349JLfS"
+    },
+    {
+      "added_at": "2026-12-07 16:52:23",
+      "album": {
+        "name": "KERTES H\u00c1Z",
+        "url": "https://open.spotify.com/album/1ny0U9RJ5otFtQwBpyxfDd"
+      },
+      "artists": [
+        {
+          "name": "LMEN PRALA",
+          "url": "https://open.spotify.com/artist/3IIFNhvPllMor8rcbecmSj"
+        }
+      ],
+      "duration_ms": 139551,
+      "name": "KERTES H\u00c1Z",
+      "url": "https://open.spotify.com/track/1YEzjWjdDNHFeycih2VNGm"
     }
   ],
   "unique_name": "Most Men\u0151",

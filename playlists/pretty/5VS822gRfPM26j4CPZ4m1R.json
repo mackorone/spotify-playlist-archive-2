@@ -1,13 +1,29 @@
 {
   "description": "Playlist",
-  "num_followers": 18163,
+  "num_followers": 18161,
   "original_name": "Nice Guys | 24/7 Radio",
   "owner": {
     "name": "Nice Guys",
     "url": "https://open.spotify.com/user/vns8t2j9vmjlada5b8ximt9jc"
   },
-  "snapshot_id": "AAAMqO9Eln7omxLrUDUCfBzXxr9iLRiY",
+  "snapshot_id": "AAAMqVukMqCwPC9+gKUDB8MU3SPdJMaf",
   "tracks": [
+    {
+      "added_at": "2026-12-09 16:38:36",
+      "album": {
+        "name": "Ballerina",
+        "url": "https://open.spotify.com/album/4Z8EeaZNiLjkFaq42h4x1J"
+      },
+      "artists": [
+        {
+          "name": "Floral Couches",
+          "url": "https://open.spotify.com/artist/3HiT8riBEhEKIuP2fyUOr6"
+        }
+      ],
+      "duration_ms": 215005,
+      "name": "Ballerina",
+      "url": "https://open.spotify.com/track/7p25mKFXPgeix1ufrzhl8w"
+    },
     {
       "added_at": "2026-12-01 08:42:44",
       "album": {

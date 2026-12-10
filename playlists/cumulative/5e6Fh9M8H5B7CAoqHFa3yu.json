@@ -5,6 +5,42 @@
   "tracks": [
     {
       "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2026-08-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL"
+    },
+    {
+      "album": {
+        "name": "",
+        "url": "https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P"
+      },
+      "artists": [
+        {
+          "name": "artist",
+          "url": "https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of"
+        }
+      ],
+      "date_added": "2025-11-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 0,
+      "name": "",
+      "url": "https://open.spotify.com/track/2wqJij98B0rouH14batoif"
+    },
+    {
+      "album": {
         "name": "\"baby, heaven feels lonely\" (subway version)",
         "url": "https://open.spotify.com/album/3IyIlA9kYMmTGoWgbYQwGE"
       },
@@ -7676,6 +7712,24 @@
       "duration_ms": 188920,
       "name": "Casa de Mem\u00f3rias - Deluxe",
       "url": "https://open.spotify.com/track/5eQBa7QH5ad00aD9AO7tO3"
+    },
+    {
+      "album": {
+        "name": "Casino",
+        "url": "https://open.spotify.com/album/7ppZqkXk7hCnK7maDLuj3f"
+      },
+      "artists": [
+        {
+          "name": "auxblood",
+          "url": "https://open.spotify.com/artist/2WnA3tLUzfLMdfKBNfu7qE"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144030,
+      "name": "Casino",
+      "url": "https://open.spotify.com/track/7gzO1ZLzXsgih9IHXKFEct"
     },
     {
       "album": {
@@ -44717,28 +44771,6 @@
     },
     {
       "album": {
-        "name": "Still Here",
-        "url": "https://open.spotify.com/album/41sYQqwzW8Z5yDvcNpjKpH"
-      },
-      "artists": [
-        {
-          "name": "Luminette",
-          "url": "https://open.spotify.com/artist/6EDrUPkkMaONedx9KMIwFK"
-        },
-        {
-          "name": "MASK CX",
-          "url": "https://open.spotify.com/artist/1KrxJKNuzMTqHBGq3vaBHl"
-        }
-      ],
-      "date_added": "2026-08-26",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 203040,
-      "name": "Still Here",
-      "url": "https://open.spotify.com/track/2pvxqf7svdVW4lsEDInBgL"
-    },
-    {
-      "album": {
         "name": "Next Cosmos",
         "url": "https://open.spotify.com/album/4xujc3TQVLCm6hrR7DsPMs"
       },
@@ -50348,24 +50380,6 @@
       "duration_ms": 256733,
       "name": "Two Princes",
       "url": "https://open.spotify.com/track/4ePP9So5xRzspjLFVVbj90"
-    },
-    {
-      "album": {
-        "name": "T\u00f3came",
-        "url": "https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P"
-      },
-      "artists": [
-        {
-          "name": "Yunez",
-          "url": "https://open.spotify.com/artist/3WqoLbV8XYbKrXUTTScsKI"
-        }
-      ],
-      "date_added": "2025-11-25",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 152569,
-      "name": "T\u00f3came",
-      "url": "https://open.spotify.com/track/2wqJij98B0rouH14batoif"
     },
     {
       "album": {

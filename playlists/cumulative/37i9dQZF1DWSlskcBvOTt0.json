@@ -18591,6 +18591,28 @@
     },
     {
       "album": {
+        "name": "Prins Henrik",
+        "url": "https://open.spotify.com/album/3mt7JRIMCRDzjfNG0tnf9S"
+      },
+      "artists": [
+        {
+          "name": "Tripolism",
+          "url": "https://open.spotify.com/artist/18JlbX3l0yzlwdnQVJrLsp"
+        },
+        {
+          "name": "Orsay",
+          "url": "https://open.spotify.com/artist/0jbyfa9yocQWIf7nXO8LH4"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238643,
+      "name": "Prins Henrik",
+      "url": "https://open.spotify.com/track/7zbnYpdUt9dNyHwVrrwGls"
+    },
+    {
+      "album": {
         "name": "Prisoner",
         "url": "https://open.spotify.com/album/1E6qZMld3GIRp7Ii5UReWv"
       },
@@ -25622,7 +25644,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 222096,
       "name": "Waya",
       "url": "https://open.spotify.com/track/4Dd72AtS6qXYPNSLE8cpMq"

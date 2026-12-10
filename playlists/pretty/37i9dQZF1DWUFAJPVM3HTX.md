@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUFAJPVM3HTX.md) - [plain]
 
 > The best r&b songs from new, independent artists in 2026, as chosen by our editors\. Featuring LAYA, REMI, rjtheweirdo and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 297,142 likes - 79 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 297,339 likes - 79 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,4 +88,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUFAJPVM3HTX.md) - [plain]
 | 78 | [Air Balloon](https://open.spotify.com/track/1Pnsx7KsoO1w4sEykLtvDT) | [JNR WILLIAMS](https://open.spotify.com/artist/7GZfE8P3kSPhhzq854OMxk) | [Air Balloon](https://open.spotify.com/album/0fdhCVaDlJUSdzOxNu69xq) | 3:23 |
 | 79 | [Dali \(Reach Out\)](https://open.spotify.com/track/5QZ0brQWYd1pLejf3mPRlu) | [Chiderah](https://open.spotify.com/artist/51lUXxQwHhDVh60qJGeidd) | [Dali \(Reach Out\)](https://open.spotify.com/album/5kbD2HnWaU9kzHYiMuaQin) | 3:11 |
 
-Snapshot ID: `AAAAANPF+hay2Dvh8SQWpnrx2OiGn3/v`
+Snapshot ID: `AAAAACbM34yjsDGJ8zBvgifOCkG0gqPX`

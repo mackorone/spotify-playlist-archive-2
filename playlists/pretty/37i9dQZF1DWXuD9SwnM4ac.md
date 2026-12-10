@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 
 > All the new indie tracks worth knowing about\. Cover: Balu Brigada
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,235 likes - 100 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,228 likes - 100 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXuD9SwnM4ac.md) - [plain]
 | 99 | [Dance On Fire](https://open.spotify.com/track/4zGVd6SH3st8rMEvYiBW8Y) | [Sarah Blasko](https://open.spotify.com/artist/75jU2q0uEWzSIlqRJtedJV), [War Child Australia](https://open.spotify.com/artist/6sUxWZARLpqGR29ZgdmYOr) | [Dance On Fire](https://open.spotify.com/album/4rckvxNkk2WADrJ1mDGDxn) | 2:52 |
 | 100 | [If you wanna come down](https://open.spotify.com/track/3ga7J4qgOlL0YcSgmQ371w) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 3:38 |
 
-Snapshot ID: `AAAAAKINjDA+y0tveqDeNvJ+lt1AzFNe`
+Snapshot ID: `AAAAAIi4BB2ji0WGJ/X34aomUTJafF2u`

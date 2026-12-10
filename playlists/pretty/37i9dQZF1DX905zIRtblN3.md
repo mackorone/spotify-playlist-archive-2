@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX905zIRtblN3.md) - [plain]
 
 > ¡Las más placosas y llegadoras de nuestra música! Al millón con Fuerza Regida.
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,865,072 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,865,235 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX905zIRtblN3.md) - [plain]
 | 49 | [Bajón Emocional](https://open.spotify.com/track/19X9Y3l16W6wPUKJwiwHdC) | [Yuridia](https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2) | [Bajón Emocional](https://open.spotify.com/album/0DFSDliY3G4lBL76rwipGm) | 3:17 |
 | 50 | [Texas Girls Don't Fall In Love](https://open.spotify.com/track/3Ldf9i3RXY6ppZwx7pZl8J) | [Grupo Zenzio](https://open.spotify.com/artist/0phhTEgdg0vxSb5G3dPVsC) | [Texas Girls Don't Fall In Love](https://open.spotify.com/album/7JMGPPGbp8QZ5LpkipMFe1) | 3:10 |
 
-Snapshot ID: `AAAAAN2+EsWTxRJrCvhd1bCAhf97p0A3`
+Snapshot ID: `AAAAAGqimiPPI8+WiWmZImnSOL3RItRO`

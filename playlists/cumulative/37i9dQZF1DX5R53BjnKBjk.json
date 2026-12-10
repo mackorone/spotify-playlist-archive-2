@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-09",
-  "description": "Uma sele\u00e7\u00e3o de novos artistas da cena brasileira que voc\u00ea precisa conhecer.  Foto: Camargo",
+  "description": "Uma sele\u00e7\u00e3o de novos artistas da cena brasileira que voc\u00ea precisa conhecer.  Foto: Augusta Barna",
   "name": "Fresh Finds Brasil",
   "tracks": [
     {
@@ -1383,6 +1383,24 @@
     },
     {
       "album": {
+        "name": "O Dia do Peso Pesado",
+        "url": "https://open.spotify.com/album/7vxqXPttJ2dksZZVtjLUnR"
+      },
+      "artists": [
+        {
+          "name": "Augusta Barna",
+          "url": "https://open.spotify.com/artist/1nCqVLF06AcC2U5Tq2RkRk"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161772,
+      "name": "Cheira o Amor",
+      "url": "https://open.spotify.com/track/5RpcHjDBgRzhda3hBUcDSn"
+    },
+    {
+      "album": {
         "name": "Chocolate Branco",
         "url": "https://open.spotify.com/album/5fSGaCA3QMxI4T7Oe5fdKS"
       },
@@ -2526,7 +2544,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 198053,
       "name": "eyes",
       "url": "https://open.spotify.com/track/6Dqp3yGMW9Ieenpra36Quz"

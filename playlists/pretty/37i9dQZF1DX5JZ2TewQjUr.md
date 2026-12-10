@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5JZ2TewQjUr.md) - [plain]
 
 > 香港獨立樂隊及音樂人新浪潮集合晒喺度！記得聽真啲！Cover: Mato
 
-[Spotify](https://open.spotify.com/user/spotify) - 14,892 likes - 100 songs - 5 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 14,895 likes - 100 songs - 5 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5JZ2TewQjUr.md) - [plain]
 | 99 | [Metronome](https://open.spotify.com/track/507cUSXS7nznC8SUeXLhGo) | [Deb Fan](https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m) | [ACT I: Moth](https://open.spotify.com/album/3lRsl8uycOZduaI6TOSmr9) | 3:17 |
 | 100 | [最後係我企咗喺度 \(電影《一個部門的誕生》片尾曲\)](https://open.spotify.com/track/1tnbCyYL5TMyIyu6m3SLj3) | [Novel Fergus](https://open.spotify.com/artist/2JFP3hk2ys0hH6nnoduRkR) | [最後係我企咗喺度 \(電影《一個部門的誕生》片尾曲\)](https://open.spotify.com/album/3gOboxsBP1qVLyWOAbkPOa) | 4:19 |
 
-Snapshot ID: `AAAAANJBf6UaUJeWC/BEp5br/2VgKLUW`
+Snapshot ID: `AAAAANMpxGzVOno8/X+kzZSMYVXoakZG`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9j444F9NCBa.md) - [plain]
 
 > Soft instrumental piano covers of hit songs to relax and unwind.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,312,519 likes - 140 songs - 6 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,312,721 likes - 140 songs - 6 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -149,4 +149,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9j444F9NCBa.md) - [plain]
 | 139 | [Slide](https://open.spotify.com/track/2GYewQA5xHPJUn2baNR3Ub) | [Kit Sutton](https://open.spotify.com/artist/0mqyygSn1RlqnfLsUqOjCh) | [Slide](https://open.spotify.com/album/3tUIMVFfL1MU7HC5L4sLlQ) | 2:53 |
 | 140 | [Apologize](https://open.spotify.com/track/51q9sjxT1PNjgRTPWBRuha) | [Samuel Kahn](https://open.spotify.com/artist/2kgaihMoGZ9AeL17aug2Fb) | [Apologize](https://open.spotify.com/album/7bYf0q4qmq29ylK2wIWFkc) | 3:43 |
 
-Snapshot ID: `AAAAAH6Ur5sJTrOrqb53S+g5Mq6HRY8l`
+Snapshot ID: `AAAAAP3LlCSe2emPS3skUDj2nplawRVq`

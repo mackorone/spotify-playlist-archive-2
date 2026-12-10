@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7vZYLzFGQXc.md) - [plain]
 
 > 스포티파이 에디터가 선정한 Fresh Finds Korea 2026 베스트 트랙을 만나보세요\. \(Cover: Yeonwoo\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,790 likes - 100 songs - 5 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,792 likes - 100 songs - 5 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7vZYLzFGQXc.md) - [plain]
 | 99 | [Why Does My Heart](https://open.spotify.com/track/6duJ6byY1PHElRrKRnBOZO) | [Wack](https://open.spotify.com/artist/2xZ90sIUz3qPXu5clQEYZr) | [Why Does My Heart](https://open.spotify.com/album/5hUG4NaCUCVsS7AQtbTydi) | 3:33 |
 | 100 | [Don't Cry](https://open.spotify.com/track/00J5g1QoLIInU4XER7JLMu) | [dori](https://open.spotify.com/artist/4Db1gte7TUAeZyRdo4FLE7) | [bo1](https://open.spotify.com/album/7ievUM2bjICgHvTPVSu9e0) | 2:52 |
 
-Snapshot ID: `AAAAABOo6DW2FrzDpZuBLbCLCquaHK8R`
+Snapshot ID: `AAAAALeNi2D6Z/h1AB+v0o8E7GH/PrcY`

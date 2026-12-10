@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Pommelien Thijs, Axelle Red & Peet, Dressed Like Boys, Slayyyter, Bart Peeters, Jul & more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,185 likes - 96 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,183 likes - 96 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -105,4 +105,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 | 95 | [My Baby's Gone \(feat\. Sarah Herz\)](https://open.spotify.com/track/6qruCHTzL4tF9XMPNBU42M) | [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe), [Sarah Herz](https://open.spotify.com/artist/003YLW0xcEPffwlgLfnsft) | [My Baby's Gone \(feat\. Sarah Herz\)](https://open.spotify.com/album/2hfdC0audmJZFoVzRFi7YH) | 3:49 |
 | 96 | [Through The White](https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u) | [Breaking Benjamin](https://open.spotify.com/artist/5BtHciL0e0zOP7prIHn3pP) | [Through The White](https://open.spotify.com/album/5ZvEeopm9Hq3tR4GhL5Wnv) | 2:48 |
 
-Snapshot ID: `AAAAAIObEbRjwsz2yFH0NsQWaoaQQlLv`
+Snapshot ID: `AAAAAGy36kKzGyfzJDmE3XFOmtoPetDy`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Luis Miguel.
 
-[Spotify](https://open.spotify.com/user/spotify) - 823,347 likes - 75 songs - 4 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 823,188 likes - 75 songs - 4 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 74 | [Niño al Revés](https://open.spotify.com/track/5iIi3QOw7D96uZxI83aaYo) | [Lisandro Aristimuño](https://open.spotify.com/artist/0ovfSEcDqepf0vqJc811zQ) | [Niño al Revés](https://open.spotify.com/album/6TL6hl9NFYZp7JJmYLkkic) | 4:05 |
 | 75 | [Yo te llevo](https://open.spotify.com/track/5Dnp6m0HaBJBEA70d1p8S6) | [Piel Camaleón](https://open.spotify.com/artist/1cfJThcgMhg9IU5kYVhUbq), [Plastical People](https://open.spotify.com/artist/2CRgHQ611m9QPLCSN2G3k6) | [audio cámara flash \(Deluuuuxe\)](https://open.spotify.com/album/756e3ACRKLdFVJHiBX55wg) | 3:07 |
 
-Snapshot ID: `AAAAAAhdoa0wqsAyVJ2Zc+sVKmYkUtYU`
+Snapshot ID: `AAAAABEUzLuSz2YTyOCTlSG2Nul1oySX`

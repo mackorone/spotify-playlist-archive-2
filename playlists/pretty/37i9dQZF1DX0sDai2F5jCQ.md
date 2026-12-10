@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sDai2F5jCQ.md) - [plain]
 
 > Your shortcut to the best new Hip Hop\. Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 497,808 likes - 80 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 497,769 likes - 80 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0sDai2F5jCQ.md) - [plain]
 | 79 | [kylie](https://open.spotify.com/track/1e1HDiKRvgF4274sY5iNsA) | [sayso](https://open.spotify.com/artist/12Av8CCJTyPhv7Uk6yG5Lh) | [kylie](https://open.spotify.com/album/3WP9jFGj0Fi5bbBcAdSkuL) | 2:07 |
 | 80 | [FREE AT LAST](https://open.spotify.com/track/0mQN6moZZUUZz0N3MheGtu) | [Chandler Jewels](https://open.spotify.com/artist/3Jd7z115OQPFsb8W96yPjv) | [FREE AT LAST](https://open.spotify.com/album/0nokDqIaXChWyg7naH2C1b) | 3:29 |
 
-Snapshot ID: `AAAAAC3Tw2MDCdSe0l/eFuW2sFme246I`
+Snapshot ID: `AAAAAHy2TSjRhNrM5lh7za9PUodzsDl5`

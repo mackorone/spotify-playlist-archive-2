@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzw50tzi795.md) - [plain]
 
 > เพลงไทยฮิตล่าสุด ฟังได้ที่นี่เลย! ศิลปิน: PUN
 
-[Spotify](https://open.spotify.com/user/spotify) - 494,426 likes - 50 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 494,431 likes - 50 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdzw50tzi795.md) - [plain]
 | 49 | [ของขวัญปีใหม่ \(Golden Night\)](https://open.spotify.com/track/43JyEMmiEB4LJDwMDnIqvz) | [Jeff Satur](https://open.spotify.com/artist/5xq3BK55BJmutN0X7eTyQB) | [ของขวัญปีใหม่ \(Golden Night\)](https://open.spotify.com/album/4PmVt4yjh8yTVM031pigzp) | 3:59 |
 | 50 | [แฟนใครปะคะ \(Final Call\)](https://open.spotify.com/track/3NoLOb2z1kWZCNNQDO9eE3) | [PP KRIT](https://open.spotify.com/artist/1xrRqVDsJaZPw0sXme5i2T), [Girly Berry](https://open.spotify.com/artist/01HDNDrV3oXyU78MNW4qrZ) | [แฟนใครปะคะ \(Final Call\)](https://open.spotify.com/album/7gbhdy8uyq1zThUAKVTYM8) | 2:51 |
 
-Snapshot ID: `AAAAAOTLnWq9zKZuqLBaN3ETjAYhpVaw`
+Snapshot ID: `AAAAAHQytxn1xSCfXUUNr9rrzPE7nxo8`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3zN05ePDN6Q.md) - [plain]
 
 > boom bap renasce todo dia\. Foto: Maru2D
 
-[Spotify](https://open.spotify.com/user/spotify) - 90,178 likes - 75 songs - 3 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 90,186 likes - 75 songs - 3 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3zN05ePDN6Q.md) - [plain]
 | 74 | [Manilha](https://open.spotify.com/track/28gQLRZiGQH5yT5MCq9EE3) | [Pete Mcee](https://open.spotify.com/artist/7hYxiVrQD6owMinIaG9QuB), [Gyylo](https://open.spotify.com/artist/0SU90Y0GlSJKkS3zelkgbS) | [Manilha](https://open.spotify.com/album/7n5tR0WRKwux0NdBOQSZxw) | 3:05 |
 | 75 | [Visão](https://open.spotify.com/track/7DjoXdHlrEbVFursvIQr9l) | [DENI](https://open.spotify.com/artist/3lV2AlHBLg7PlxnmR2D6BJ), [mayksoundsystem](https://open.spotify.com/artist/4Fe8FRX4IS2EluuU5J0Gd5) | [Visão](https://open.spotify.com/album/6k6GuREvPpGAqtjapoprXP) | 2:18 |
 
-Snapshot ID: `AAAAADccRcuJDc/vVjPskZsCZqtI2eoq`
+Snapshot ID: `AAAAAKy9qtC5LvV/VeX18xubqxdgcfmI`

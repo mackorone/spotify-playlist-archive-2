@@ -870,7 +870,7 @@
       ],
       "date_added": "2026-06-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 244642,
       "name": "50 MIL PIEX",
       "url": "https://open.spotify.com/track/7gSrtsnkzmO9bbDcEN3nz0"
@@ -1566,7 +1566,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 187045,
       "name": "Adonay",
       "url": "https://open.spotify.com/track/2cDLZfE4bwNhfcdYsGArRz"
@@ -1632,7 +1632,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 187045,
       "name": "Adonay",
       "url": "https://open.spotify.com/track/7tpgGpXgDyae64lgEgTsEq"
@@ -2320,7 +2320,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 190004,
       "name": "Amanece",
       "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK"
@@ -2892,7 +2892,7 @@
       ],
       "date_added": "2025-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 166704,
       "name": "Arbolito De Navidad",
       "url": "https://open.spotify.com/track/0kuuwmDh8I6GawCQKhWQjG"
@@ -3045,12 +3045,12 @@
         },
         {
           "name": "Jorge Sol\u00eds",
-          "url": "https://open.spotify.com/artist/1reY0a17u02VndROtflcB7"
+          "url": "https://open.spotify.com/artist/7nLUECHbwHEqQoXv0XOp1o"
         }
       ],
       "date_added": "2025-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 228408,
       "name": "As\u00ed Te Quiero Yo",
       "url": "https://open.spotify.com/track/1MkfADSfUp9Q9nvkcWLdSs"
@@ -3196,7 +3196,7 @@
       ],
       "date_added": "2026-01-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 305786,
       "name": "Ayer Y Hoy",
       "url": "https://open.spotify.com/track/5HCk7iruzhQ1FbxyS3igmM"
@@ -3484,7 +3484,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 138976,
       "name": "Bachateo",
       "url": "https://open.spotify.com/track/2uxr0pjA4XuAhprkOqPyNe"
@@ -3572,10 +3572,28 @@
       ],
       "date_added": "2025-01-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 367725,
       "name": "BAILE INoLVIDABLE",
       "url": "https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2"
+    },
+    {
+      "album": {
+        "name": "Historia Musical de Pastor L\u00f3pez",
+        "url": "https://open.spotify.com/album/35ujbVpz83fkSh1YdI6NhY"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175600,
+      "name": "Bai\u00f3n de Madrid",
+      "url": "https://open.spotify.com/track/0fk5Z2mjcoegDkDJUTKkYi"
     },
     {
       "album": {
@@ -4714,7 +4732,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 202673,
       "name": "Boquita de Caramelo",
       "url": "https://open.spotify.com/track/7lqJq0npZMImtIWgw7aXvj"
@@ -4736,7 +4754,7 @@
       ],
       "date_added": "2023-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 205280,
       "name": "Boquita de Caramelo",
       "url": "https://open.spotify.com/track/5mWJj3O2Rxq47YtLI2AhZh"
@@ -5615,6 +5633,28 @@
     },
     {
       "album": {
+        "name": "De Triunfo En Triunfo",
+        "url": "https://open.spotify.com/album/5HU4NtkymRSp9BpEgd6gMW"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "Los Hispanos",
+          "url": "https://open.spotify.com/artist/6zk8WqI12buD0B67tteQ5h"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176021,
+      "name": "Cantares De Navidad",
+      "url": "https://open.spotify.com/track/6uqB3nBxRepgcWfsXti9bL"
+    },
+    {
+      "album": {
         "name": "De Triunfo en Triunfo",
         "url": "https://open.spotify.com/album/5pefwZ3srZQo7kBZgIBnkk"
       },
@@ -5868,7 +5908,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 226730,
       "name": "Cari\u00f1ito",
       "url": "https://open.spotify.com/track/6FUcSh5mMUzhkZ7eeaGpRN"
@@ -5912,7 +5952,7 @@
       ],
       "date_added": "2024-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 230306,
       "name": "Cari\u00f1ito",
       "url": "https://open.spotify.com/track/0aSchN9e2PIuwej57T3eBB"
@@ -6648,7 +6688,7 @@
       ],
       "date_added": "2025-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 204794,
       "name": "Coleccionando Heridas",
       "url": "https://open.spotify.com/track/3ddJ8Vbc5tYPxq5zKRVke6"
@@ -7068,7 +7108,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 181502,
       "name": "Con qui\u00e9n andar\u00e1?",
       "url": "https://open.spotify.com/track/3xbhYZfPldyCNrVMX2wxJC"
@@ -7294,7 +7334,7 @@
       ],
       "date_added": "2025-05-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 241648,
       "name": "COQUETA",
       "url": "https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV"
@@ -7824,7 +7864,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 327488,
       "name": "Cuando No Era Cantante RMX - Remix",
       "url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa"
@@ -8280,7 +8320,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 124068,
       "name": "Dame Hombro",
       "url": "https://open.spotify.com/track/1FXksRH3lFxHPlBauolc3C"
@@ -8298,7 +8338,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 171374,
       "name": "Dame Tu Mujer Jos\u00e9",
       "url": "https://open.spotify.com/track/3zatWvL4uqTiv3GQ76YfRw"
@@ -8444,7 +8484,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 198053,
       "name": "Daniela",
       "url": "https://open.spotify.com/track/4zUOe7obSwObZUMnySdh1K"
@@ -8466,7 +8506,7 @@
       ],
       "date_added": "2023-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 200666,
       "name": "Daniela",
       "url": "https://open.spotify.com/track/4eMjJ98X5b5bu4wzdW4U6l"
@@ -9176,7 +9216,7 @@
       ],
       "date_added": "2026-01-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 173154,
       "name": "Destino Final",
       "url": "https://open.spotify.com/track/2E4TYekUduml1DWIqQWNcj"
@@ -9272,7 +9312,7 @@
       ],
       "date_added": "2026-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 246428,
       "name": "Dichavate",
       "url": "https://open.spotify.com/track/6Ab2trdJulkRRhaJ9zVGQa"
@@ -10305,6 +10345,24 @@
     },
     {
       "album": {
+        "name": "Estos Son los Cantantes",
+        "url": "https://open.spotify.com/album/26ApjLtXxAgTtux2ezLlIU"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206546,
+      "name": "El Ausente",
+      "url": "https://open.spotify.com/track/6rfsWsD4tYHHPaxfrVgvmN"
+    },
+    {
+      "album": {
         "name": "Sus M\u00e1s Grandes \u00c9xitos Volume 1",
         "url": "https://open.spotify.com/album/3Zh2ReqhDsU5aiR8aO6rfM"
       },
@@ -10388,7 +10446,7 @@
       ],
       "date_added": "2025-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 174320,
       "name": "El Bailador",
       "url": "https://open.spotify.com/track/1jjginYoFhuH2rx5FcqS9C"
@@ -10780,7 +10838,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 173386,
       "name": "El Hijo Ausente",
       "url": "https://open.spotify.com/track/3NxExyKQZeEiAg9tIV9qXR"
@@ -10816,7 +10874,7 @@
       ],
       "date_added": "2023-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 173386,
       "name": "El Hijo Ausente",
       "url": "https://open.spotify.com/track/0MylXcqKagwOrtMNQDyj1B"
@@ -10834,7 +10892,7 @@
       ],
       "date_added": "2023-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 240039,
       "name": "El Hijo de Tuta",
       "url": "https://open.spotify.com/track/3Af1yB8FrreRZsWddbJ3me"
@@ -11132,7 +11190,7 @@
       ],
       "date_added": "2025-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 191400,
       "name": "El Pich\u00f3n",
       "url": "https://open.spotify.com/track/1UcmXqYYHTe3qvYaisKwsc"
@@ -11168,7 +11226,7 @@
       ],
       "date_added": "2025-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-04",
+      "date_removed": null,
       "duration_ms": 192440,
       "name": "El P\u00e1jaro Amarillo",
       "url": "https://open.spotify.com/track/5vRTCLLuoqmaAmtCYCltKT"
@@ -11408,6 +11466,28 @@
       "duration_ms": 239293,
       "name": "El Tel\u00e9fono",
       "url": "https://open.spotify.com/track/1sbiqeh3fCNwebhohDRXAp"
+    },
+    {
+      "album": {
+        "name": "El Titi",
+        "url": "https://open.spotify.com/album/7iDT6lS1OaZfFuJRTd2FL1"
+      },
+      "artists": [
+        {
+          "name": "Ryan Castro",
+          "url": "https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz"
+        },
+        {
+          "name": "SOG",
+          "url": "https://open.spotify.com/artist/18dspUI6gqabm5XCC2RcUD"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181046,
+      "name": "El Titi",
+      "url": "https://open.spotify.com/track/5xu8DoWgDb3OL4HoRK9gKC"
     },
     {
       "album": {
@@ -12698,7 +12778,7 @@
       ],
       "date_added": "2026-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 187076,
       "name": "EXCESOS",
       "url": "https://open.spotify.com/track/6UtWwuheJr5LLDeVypPNx7"
@@ -13536,6 +13616,28 @@
     {
       "album": {
         "name": "Una Leyenda: Rodolfo Aicardi (Exitos)",
+        "url": "https://open.spotify.com/album/2tC9Ev9Q2Mrc3jDTLfxMp3"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "Los Hispanos",
+          "url": "https://open.spotify.com/artist/6zk8WqI12buD0B67tteQ5h"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202571,
+      "name": "Fiesta en Mi Pueblo",
+      "url": "https://open.spotify.com/track/2GZMvnQQPgMOl1Ec7tMzzZ"
+    },
+    {
+      "album": {
+        "name": "Una Leyenda: Rodolfo Aicardi (Exitos)",
         "url": "https://open.spotify.com/album/2pGgv9foPyYI6IqX1IhhKn"
       },
       "artists": [
@@ -14210,7 +14312,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 139805,
       "name": "GALACTICOS",
       "url": "https://open.spotify.com/track/2d2jqLlDPOx4z1Ff1tlM2E"
@@ -14280,7 +14382,7 @@
       ],
       "date_added": "2026-08-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 146086,
       "name": "GAMINA",
       "url": "https://open.spotify.com/track/5E6Mn8HCO1izFhRm2PFxNq"
@@ -15015,6 +15117,24 @@
     },
     {
       "album": {
+        "name": "Historia Musical de Pastor L\u00f3pez",
+        "url": "https://open.spotify.com/album/35ujbVpz83fkSh1YdI6NhY"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213840,
+      "name": "Golpe Con Golpe",
+      "url": "https://open.spotify.com/track/4Dt3vL53Z76AeqLJLUQqiu"
+    },
+    {
+      "album": {
         "name": "Exito",
         "url": "https://open.spotify.com/album/47KNauaaXrTkZ6GcR1ggRF"
       },
@@ -15044,7 +15164,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 213840,
       "name": "Golpe Con Golpe",
       "url": "https://open.spotify.com/track/2CXljRq3oevI9mvapa5Q6R"
@@ -15596,7 +15716,7 @@
       ],
       "date_added": "2026-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 262079,
       "name": "Hace Mucho Tiempo",
       "url": "https://open.spotify.com/track/6QTckciPQ3qzXGnjrvVNbn"
@@ -15744,7 +15864,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 156330,
       "name": "Hagalo",
       "url": "https://open.spotify.com/track/2uSSMgA8oCq7LkvvJWczSV"
@@ -15770,7 +15890,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 209411,
       "name": "HAGALO - Remix",
       "url": "https://open.spotify.com/track/5dKwSBvFI4VN4iJAp7jj4u"
@@ -15796,7 +15916,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 186000,
       "name": "Happy Monday - W Sound 10",
       "url": "https://open.spotify.com/track/3IOUSbYmye1CFqdUjXYLFF"
@@ -16774,7 +16894,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 269533,
       "name": "Instagram",
       "url": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP"
@@ -17821,6 +17941,28 @@
     },
     {
       "album": {
+        "name": "Historia Musical de Rodolfo Bailable",
+        "url": "https://open.spotify.com/album/3l7Fd0pmT6wdIgJmG0TaoJ"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "La Tipica Ra7",
+          "url": "https://open.spotify.com/artist/0WJbT6T0nkWfYO5zEbUPOG"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220020,
+      "name": "La Colegiala",
+      "url": "https://open.spotify.com/track/662j8y4AbnZO5WphVUZqOM"
+    },
+    {
+      "album": {
         "name": "\u00c9xitos De Rodolfo Aicardi, Vol. 1",
         "url": "https://open.spotify.com/album/2nZbI4CGmtsPKHpoQTRkOK"
       },
@@ -18450,7 +18592,7 @@
       ],
       "date_added": "2023-12-26",
       "date_added_asterisk": false,
-      "date_removed": "2024-01-04",
+      "date_removed": null,
       "duration_ms": 278240,
       "name": "La Plata",
       "url": "https://open.spotify.com/track/61xyQGDYH9yMn4H9MpTh3g"
@@ -18981,6 +19123,42 @@
     },
     {
       "album": {
+        "name": "Historia Musical de Pastor L\u00f3pez",
+        "url": "https://open.spotify.com/album/35ujbVpz83fkSh1YdI6NhY"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202106,
+      "name": "Las Cale\u00f1as",
+      "url": "https://open.spotify.com/track/2r1urzog260n1cHt728TFW"
+    },
+    {
+      "album": {
+        "name": "Estos Son los Cantantes",
+        "url": "https://open.spotify.com/album/26ApjLtXxAgTtux2ezLlIU"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211120,
+      "name": "Las Cale\u00f1as",
+      "url": "https://open.spotify.com/track/5laURGcp39yiRUWZ3KtASj"
+    },
+    {
+      "album": {
         "name": "Sus M\u00e1s Grandes \u00c9xitos Volume 1",
         "url": "https://open.spotify.com/album/3Zh2ReqhDsU5aiR8aO6rfM"
       },
@@ -19104,7 +19282,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 159840,
       "name": "Las mas bonitas son p#tas",
       "url": "https://open.spotify.com/track/03mxohHsDtJf7B95DK7gvg"
@@ -19697,6 +19875,24 @@
     },
     {
       "album": {
+        "name": "De Regreso - Tropical y Original",
+        "url": "https://open.spotify.com/album/0uLUJK42WHPPte0wJc6jIr"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260607,
+      "name": "Limoncito Con Ron",
+      "url": "https://open.spotify.com/track/7F2lZpmXaKESeTMXWUoX5P"
+    },
+    {
+      "album": {
         "name": "LINDOS RECUERDOS",
         "url": "https://open.spotify.com/album/2gXWrKNLjcZTi51GepYx3C"
       },
@@ -19834,7 +20030,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 164642,
       "name": "LNMLDM",
       "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq"
@@ -20204,7 +20400,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 287146,
       "name": "Loquito por Ti",
       "url": "https://open.spotify.com/track/3wu3GFuhfJeklMzhKzdWsG"
@@ -20248,7 +20444,7 @@
       ],
       "date_added": "2025-12-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 287459,
       "name": "Loquito Por Ti",
       "url": "https://open.spotify.com/track/7uyyqYSLvNnzOkpKpOzSjX"
@@ -20354,7 +20550,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 280000,
       "name": "Los Diablos",
       "url": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ"
@@ -20456,7 +20652,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 158515,
       "name": "Los Sabanales",
       "url": "https://open.spotify.com/track/0XUU1w8Al73DocyHSf2juA"
@@ -20522,7 +20718,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 162826,
       "name": "Los Sabanales",
       "url": "https://open.spotify.com/track/6v21nzGIlgyxpHF5CmWXNK"
@@ -20912,7 +21108,7 @@
       ],
       "date_added": "2025-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 161935,
       "name": "Mal Amor",
       "url": "https://open.spotify.com/track/1j4XwpoLvqdkWllikDu7Rm"
@@ -21248,7 +21444,7 @@
       ],
       "date_added": "2025-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 184173,
       "name": "Marlboro Rojo",
       "url": "https://open.spotify.com/track/3hpm0fTeSqlhJbnqAgaLZs"
@@ -21947,6 +22143,28 @@
     },
     {
       "album": {
+        "name": "Para Mi Fanaticada",
+        "url": "https://open.spotify.com/album/43vnYNazgx4KoAaw5m4DFa"
+      },
+      "artists": [
+        {
+          "name": "Diomedes Diaz",
+          "url": "https://open.spotify.com/artist/66NweiA3nU84k1S3SZdTSG"
+        },
+        {
+          "name": "Colacho Mendoza",
+          "url": "https://open.spotify.com/artist/54LZrrClgVEeAQcFrk3BJj"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255893,
+      "name": "Mensaje De Navidad",
+      "url": "https://open.spotify.com/track/5cNCj7aVKzMFiVQ85fZ7NR"
+    },
+    {
+      "album": {
         "name": "EL PEOR HOMBRE DEL MUNDO",
         "url": "https://open.spotify.com/album/5SRrJ19R5JyGcGHE3r8nnb"
       },
@@ -22160,7 +22378,7 @@
       ],
       "date_added": "2026-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 212783,
       "name": "MERO TOTE",
       "url": "https://open.spotify.com/track/26wRv00loYD9urTl85LFbI"
@@ -22280,7 +22498,7 @@
       ],
       "date_added": "2025-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-06",
+      "date_removed": null,
       "duration_ms": 157731,
       "name": "Mi Fortuna",
       "url": "https://open.spotify.com/track/6Z6SZeBkGP0qmJdq4RvvUY"
@@ -23924,7 +24142,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 217731,
       "name": "Neblina",
       "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso"
@@ -25463,6 +25681,28 @@
     },
     {
       "album": {
+        "name": "Historia Musical de Rodolfo Bailable",
+        "url": "https://open.spotify.com/album/3l7Fd0pmT6wdIgJmG0TaoJ"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "La Tipica Ra7",
+          "url": "https://open.spotify.com/artist/0WJbT6T0nkWfYO5zEbUPOG"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220354,
+      "name": "Ojitos Hechiceros",
+      "url": "https://open.spotify.com/track/6WABOZXltneNNm8Fn4J2OJ"
+    },
+    {
+      "album": {
         "name": "Muy Tropical y Bailable",
         "url": "https://open.spotify.com/album/3dnu3CBOjTrPaywVmogHjT"
       },
@@ -26206,6 +26446,24 @@
       "duration_ms": 219751,
       "name": "Padre Tiempo",
       "url": "https://open.spotify.com/track/1PtXtGJSDKTkB5urVEZ7rf"
+    },
+    {
+      "album": {
+        "name": "Plegaria Vallenata",
+        "url": "https://open.spotify.com/album/2exQcvAq88DmQerdJgn9qV"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227146,
+      "name": "Pagar\u00e1s",
+      "url": "https://open.spotify.com/track/26wSJSwhEoHU8kZErv9siZ"
     },
     {
       "album": {
@@ -31498,7 +31756,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 219498,
       "name": "Se Va la Vida",
       "url": "https://open.spotify.com/track/36BVjAw1AKu5HhGTUz4Ovo"
@@ -31560,7 +31818,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 218920,
       "name": "Se V\u00e1 la Vida",
       "url": "https://open.spotify.com/track/7csAIjc6cFGMEyJDdHwxv9"
@@ -33294,7 +33552,7 @@
       ],
       "date_added": "2021-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 212106,
       "name": "Sorbito De Champagne",
       "url": "https://open.spotify.com/track/4sqWFfgDfDt0g7iROxQsPl"
@@ -33598,7 +33856,7 @@
       ],
       "date_added": "2026-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 194685,
       "name": "SUPERSTAR",
       "url": "https://open.spotify.com/track/7rbUoVsxRtX2t5nzXhJcX0"
@@ -33650,7 +33908,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 111655,
       "name": "Suzuki (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT"
@@ -33686,10 +33944,28 @@
       ],
       "date_added": "2026-03-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 159007,
       "name": "SWIM",
       "url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712"
+    },
+    {
+      "album": {
+        "name": "Historia Musical de Pastor L\u00f3pez",
+        "url": "https://open.spotify.com/album/35ujbVpz83fkSh1YdI6NhY"
+      },
+      "artists": [
+        {
+          "name": "Pastor Lopez",
+          "url": "https://open.spotify.com/artist/6Ud6RjvNXVe39mKiGUb7zE"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169920,
+      "name": "S\u00f3lo un Cigarro",
+      "url": "https://open.spotify.com/track/5dk53pftfsIp6zCIaCv5aW"
     },
     {
       "album": {
@@ -33966,7 +34242,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 200000,
       "name": "Tal Vez Un Ignorante Fui",
       "url": "https://open.spotify.com/track/3rU1WJzA8NNQjwZJGGVfsC"
@@ -35638,7 +35914,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 225880,
       "name": "Tu Boda",
       "url": "https://open.spotify.com/track/5mp6OBKCAjN4UYRvhOuUze"
@@ -37278,6 +37554,28 @@
       "duration_ms": 172119,
       "name": "Vagabundo Soy",
       "url": "https://open.spotify.com/track/2pkvBOxojPrqH4wZ0dTDUY"
+    },
+    {
+      "album": {
+        "name": "El Baile del Siglo Con Rodolfo Aicardi y Gustavo Quintero",
+        "url": "https://open.spotify.com/album/54NgMg5OFx0zec7Ui3XE8g"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "La Tipica Ra7",
+          "url": "https://open.spotify.com/artist/0WJbT6T0nkWfYO5zEbUPOG"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172119,
+      "name": "Vagabundo Soy",
+      "url": "https://open.spotify.com/track/3cAUsN5wWUskjuz2w2SCzE"
     },
     {
       "album": {

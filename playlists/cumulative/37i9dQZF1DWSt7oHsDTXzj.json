@@ -498,7 +498,7 @@
       ],
       "date_added": "2024-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 144654,
       "name": "Another Sappy Xmas Love Song",
       "url": "https://open.spotify.com/track/45dXG5XwdHHVPIngz4VmJc"
@@ -2103,6 +2103,24 @@
     },
     {
       "album": {
+        "name": "I Speak Because I Can",
+        "url": "https://open.spotify.com/album/7x98osNfh0aUookqE7MMQ1"
+      },
+      "artists": [
+        {
+          "name": "Laura Marling",
+          "url": "https://open.spotify.com/artist/7B2edU3Q7btJoNsoHCNohM"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225166,
+      "name": "Goodbye England (Covered In Snow)",
+      "url": "https://open.spotify.com/track/7KMd4njKt3hOh2T2IC0Zzn"
+    },
+    {
+      "album": {
         "name": "Hallelujah",
         "url": "https://open.spotify.com/album/7f7BojlN7pow14eayG4UOn"
       },
@@ -2832,7 +2850,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 168640,
       "name": "Jesus Fucking Christmas",
       "url": "https://open.spotify.com/track/5Xs7BSN0HvUhcrc0X3tTa7"
@@ -3605,6 +3623,24 @@
     },
     {
       "album": {
+        "name": "Let It Die",
+        "url": "https://open.spotify.com/album/1dukVxiix2ckr6CMs1T1zI"
+      },
+      "artists": [
+        {
+          "name": "Feist",
+          "url": "https://open.spotify.com/artist/6CWTBjOJK75cTE8Xv8u1kj"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224506,
+      "name": "Mushaboom",
+      "url": "https://open.spotify.com/track/66olzBxCgKlpFRB1LKH5pO"
+    },
+    {
+      "album": {
         "name": "Must Be Santa (Spotify Singles Holiday)",
         "url": "https://open.spotify.com/album/0wJyKcyU78UBHupNdCEtW4"
       },
@@ -3736,6 +3772,24 @@
       "duration_ms": 209801,
       "name": "On Christmas Night",
       "url": "https://open.spotify.com/track/7AhwtvWWMdohC9G1n0LJH2"
+    },
+    {
+      "album": {
+        "name": "Bloom",
+        "url": "https://open.spotify.com/album/02PXepuNHYKvGnXYy03oCp"
+      },
+      "artists": [
+        {
+          "name": "Beach House",
+          "url": "https://open.spotify.com/artist/56ZTgzPBDge0OvCGgMO3OY"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 332466,
+      "name": "On the Sea",
+      "url": "https://open.spotify.com/track/5sKb4ShexCtnNcZlWHGDrE"
     },
     {
       "album": {
@@ -5220,7 +5274,7 @@
       ],
       "date_added": "2024-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 163973,
       "name": "Winter Song",
       "url": "https://open.spotify.com/track/1j2CmnmtAdGBjuvnFj6UiM"

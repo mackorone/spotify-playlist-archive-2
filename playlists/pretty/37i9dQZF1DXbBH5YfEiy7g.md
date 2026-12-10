@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 
 > Praise and Worship your way with the best South African Gospel music\.  Cover: Benjamin Dube
 
-[Spotify](https://open.spotify.com/user/spotify) - 81,265 likes - 100 songs - 11 hr 18 min
+[Spotify](https://open.spotify.com/user/spotify) - 81,327 likes - 100 songs - 11 hr 18 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBH5YfEiy7g.md) - [plain]
 | 99 | [Ngiyabonga](https://open.spotify.com/track/7z1CeYr4VpiyJ9r5HXtcSe) | [Sipho Makhabane](https://open.spotify.com/artist/5sFc16mtmgH8IiVYtJ2rF2) | [Ngiyabonga](https://open.spotify.com/album/7lgHRNpZbmmYHL6qnM0Kw3) | 4:38 |
 | 100 | [Ivangeli](https://open.spotify.com/track/3Dty5aNckcIkJdBhBl81ml) | [Spirit of Praise Choir](https://open.spotify.com/artist/598iFL4vIXJNBPQHcB8jDG), [Nhlanhla Sibisi](https://open.spotify.com/artist/0IVAeXQr9He3cUd2QTdsHK) | [Ivangeli](https://open.spotify.com/album/249JJMW3R8hNiFgOzpkCTz) | 5:25 |
 
-Snapshot ID: `AAAAABc50ZE+I1qPA7pQQxeWbzXc/G9i`
+Snapshot ID: `AAAAAGS2gYW7QkXIJ3QgvPBKGrc4l8Jp`

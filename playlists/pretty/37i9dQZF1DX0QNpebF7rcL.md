@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0QNpebF7rcL.md) - [plain]
 
 > The best in blues right now\. Cover: Christone "Kingfish" Ingram
 
-[Spotify](https://open.spotify.com/user/spotify) - 161,773 likes - 100 songs - 6 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 161,794 likes - 100 songs - 6 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0QNpebF7rcL.md) - [plain]
 | 99 | [Who Are These Men](https://open.spotify.com/track/52l5jET3AK3xJnFKYiQVvr) | [ROZZZQWEEN](https://open.spotify.com/artist/7EE9HI3pj86iVpw46vrhh5), [FunkBuddy Official](https://open.spotify.com/artist/14pptHoet53ND2ZtGRQBcW) | [Who Are These Men](https://open.spotify.com/album/6r1maWifeE8Qa88Ibsqr6l) | 3:28 |
 | 100 | [Drunk on Your Love](https://open.spotify.com/track/3bEiLUc6SNYVtJr1FgcN4k) | [Jovin Webb](https://open.spotify.com/artist/7tPs43oKJNTRvGr6IQ8N9k) | [Drifter](https://open.spotify.com/album/3K3Pd91BolfUsaTUhp6jZR) | 3:42 |
 
-Snapshot ID: `AAAAAOvhuqiYpPwHlDLsQWKL8Eu0g0rQ`
+Snapshot ID: `AAAAAFzAXVyFyvPhBhTmFyGna05nI6x6`

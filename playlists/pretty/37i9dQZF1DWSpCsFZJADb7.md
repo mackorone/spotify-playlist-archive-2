@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSpCsFZJADb7.md) - [plain]
 
 > Listen to stories from your friends on Sesame Street.
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,923 likes - 40 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,937 likes - 40 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSpCsFZJADb7.md) - [plain]
 | 9 | [Elmo's Potty Time](https://open.spotify.com/track/5iKtv3hS1C4ai7ypgXDWaS) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [Elmo's Potty Time](https://open.spotify.com/album/14WiKTmbYnx45WLeTqhux7) | 2:46 |
 | 10 | [The Three Little Pigs](https://open.spotify.com/track/1zJsIyscJ995blMMopzL0g) | [Sesame Street's Gordon](https://open.spotify.com/artist/3gC3iIFCSULaG9w18MsSJe) | [Sesame Street: Big Bird's Birdtime Stories](https://open.spotify.com/album/0VtvMBiPF3xR8GueFuXVaU) | 5:27 |
 | 11 | [Monsters in the Bathroom](https://open.spotify.com/track/5Hejj6N61MmLrUghdJolkJ) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [Monsters in the Bathroom](https://open.spotify.com/album/2w6j1GMUU42kxWsFOU7OS8) | 4:25 |
-| 12 | [Elmo and Ernie's Joke Book](https://open.spotify.com/track/7mno9TPVfTfzXIG3LmWMPg) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [Elmo and Ernie's Joke Book](https://open.spotify.com/album/13Daw6hEtn9ID0aj37tQWz) | 5:09 |
+| 12 | [Elmo and Ernie's Joke Book](https://open.spotify.com/track/7mno9TPVfTfzXIG3LmWMPg) | [Sesame Street Storytime](https://open.spotify.com/artist/7l9F4cZsvNasV0DYElXITZ) | [Elmo and Ernie's Joke Book](https://open.spotify.com/album/13Daw6hEtn9ID0aj37tQWz) | 5:09 |
 | 13 | [Big Block Party](https://open.spotify.com/track/5Dl0A2VkS6lo5o9L9vutHD) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [Big Block Party](https://open.spotify.com/album/4DhY48G1JKCefE22rMmIt3) | 9:34 |
 | 14 | [Hansel and Gretel](https://open.spotify.com/track/6rAAnCV6AP6u6JHJf4UFYW) | [Cookie Monster](https://open.spotify.com/artist/0KUfoAHP20vQHuDhiEAa8r) | [Sesame Street: The Sesame Street Fairy Tale Album](https://open.spotify.com/album/0hqmmMhV62n51CaXNYO7sS) | 4:04 |
 | 15 | [Elmo and Abby's Wacky Weather Day](https://open.spotify.com/track/0fw1t2cn6FHKhGqSjEsq2Y) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [Elmo and Abby's Wacky Weather Day](https://open.spotify.com/album/1UgME4NORizY4KTVj57Sg6) | 4:31 |
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSpCsFZJADb7.md) - [plain]
 | 39 | [Rosita and Elmo Read a Recipe](https://open.spotify.com/track/4qyaLmPUo0mDY7Wc9hZQQE) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [Rosita and Elmo Read a Recipe](https://open.spotify.com/album/3bQp3jOm1movpHyYgFBd9m) | 7:44 |
 | 40 | [My Baby Brother Is a Little Monster](https://open.spotify.com/track/4mW2QZQatoHag1c66pIzJD) | [Sesame Street Storytime](https://open.spotify.com/artist/6ZeDryVizTyTHzJnzPm8yw) | [My Baby Brother Is a Little Monster](https://open.spotify.com/album/7c61hteCsdSXQPQISMEyov) | 5:51 |
 
-Snapshot ID: `AAAAAKJAZkVwmaVJ8ZJGsqTUCRbzHFJ5`
+Snapshot ID: `AAAAAJNQjxfId/CePOXEoCn1JnwWKI/T`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXQXM7agvwjO.md) - [plain]
 
 > Hottest indie sounds from Asia\. Cover: 我是機車少女 I’mdifficult \(Taiwan\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 150,236 likes - 100 songs - 6 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 150,229 likes - 100 songs - 6 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXQXM7agvwjO.md) - [plain]
 | 99 | [Happy Birthday](https://open.spotify.com/track/36jM3wOMKe3sGyKa3ou7NQ) | [桃子假象 Peach Illusion](https://open.spotify.com/artist/6rvYLG3eX4BkQdWNb0v8rM), [Yakenohara](https://open.spotify.com/artist/77VqmU59LUqBzpjBCvKN8K) | [Happy Birthday](https://open.spotify.com/album/6TyNIWMUQhOu1WgKk8FOWb) | 4:05 |
 | 100 | [Something New](https://open.spotify.com/track/49azZ8KcbexQXVYyM57WJJ) | [the Po](https://open.spotify.com/artist/23qS4TGkqncMl8f04IJMhG) | [Something New](https://open.spotify.com/album/1HXY4poVfztGjxB56CCFkb) | 2:49 |
 
-Snapshot ID: `AAAAAOMCXNtdYMUfWWDE/8N7FwgKP6vI`
+Snapshot ID: `AAAAAOlmXISMNv2QTps12PhOG9rYw0yd`

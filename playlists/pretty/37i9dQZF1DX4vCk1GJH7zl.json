@@ -1,12 +1,12 @@
 {
   "description": "Sucessos e novidades do rock calminho pra relaxar o seu dia! Foto: Flerte Flamingo",
-  "num_followers": 157410,
+  "num_followers": 157398,
   "original_name": "Rock Leve",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG+R7OXimBgraO2sO5/eWZdKGA/l",
+  "snapshot_id": "AAAAAJUoFtFwV8gA7tS3c/6WF6bgSpH2",
   "tracks": [
     {
       "added_at": "2026-12-04 03:03:17",
@@ -79,6 +79,22 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
+        "name": "Guardei Voc\u00ea Aqui",
+        "url": "https://open.spotify.com/album/1g87BklyE0unlCz2ekmPr9"
+      },
+      "artists": [
+        {
+          "name": "Zimbra",
+          "url": "https://open.spotify.com/artist/11xX6bMCvpstEFOyx8lxYg"
+        }
+      ],
+      "duration_ms": 228720,
+      "name": "Guardei Voc\u00ea Aqui",
+      "url": "https://open.spotify.com/track/0xL0pZRHQtqCQVZX7z8ASI"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
         "name": "Beijos, Blues e Poesia",
         "url": "https://open.spotify.com/album/0ILIY5R8PY4BXfOxhXaM8D"
       },
@@ -95,22 +111,6 @@
       "duration_ms": 184000,
       "name": "Beijos, Blues e Poesia",
       "url": "https://open.spotify.com/track/4WAhdM7KNEmezzmKwWsK5J"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Guardei Voc\u00ea Aqui",
-        "url": "https://open.spotify.com/album/1g87BklyE0unlCz2ekmPr9"
-      },
-      "artists": [
-        {
-          "name": "Zimbra",
-          "url": "https://open.spotify.com/artist/11xX6bMCvpstEFOyx8lxYg"
-        }
-      ],
-      "duration_ms": 228720,
-      "name": "Guardei Voc\u00ea Aqui",
-      "url": "https://open.spotify.com/track/0xL0pZRHQtqCQVZX7z8ASI"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -135,6 +135,22 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
+        "name": "Eu e Voc\u00ea Sempre",
+        "url": "https://open.spotify.com/album/0grw7ElksQbguzvdcwpuSz"
+      },
+      "artists": [
+        {
+          "name": "Suricato",
+          "url": "https://open.spotify.com/artist/35j8oMehl8Q9mLnVmkVqMC"
+        }
+      ],
+      "duration_ms": 306000,
+      "name": "Eu e Voc\u00ea Sempre",
+      "url": "https://open.spotify.com/track/57rZJTASgLcOEV1uSAN6CK"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
         "name": "N\u00e3o Vou Me Adaptar (Ao Vivo)",
         "url": "https://open.spotify.com/album/4EdfAeoDFDnsoh1xey5M30"
       },
@@ -151,22 +167,6 @@
       "duration_ms": 276887,
       "name": "N\u00e3o Vou Me Adaptar - Ao Vivo",
       "url": "https://open.spotify.com/track/4EXzmoiU4KAggC3UbBueCl"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Eu e Voc\u00ea Sempre",
-        "url": "https://open.spotify.com/album/0grw7ElksQbguzvdcwpuSz"
-      },
-      "artists": [
-        {
-          "name": "Suricato",
-          "url": "https://open.spotify.com/artist/35j8oMehl8Q9mLnVmkVqMC"
-        }
-      ],
-      "duration_ms": 306000,
-      "name": "Eu e Voc\u00ea Sempre",
-      "url": "https://open.spotify.com/track/57rZJTASgLcOEV1uSAN6CK"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -367,22 +367,6 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
-        "name": "One (Songs Of Surrender)",
-        "url": "https://open.spotify.com/album/0PeDmZjgRyVSgqZPTpgwEq"
-      },
-      "artists": [
-        {
-          "name": "U2",
-          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
-        }
-      ],
-      "duration_ms": 216374,
-      "name": "One - Songs Of Surrender",
-      "url": "https://open.spotify.com/track/75afCBeMaRgeOZDe2Eyxrd"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
         "name": "Flagra",
         "url": "https://open.spotify.com/album/1AR6eFADiEfwFGhrJ6MWWS"
       },
@@ -395,6 +379,22 @@
       "duration_ms": 196946,
       "name": "Flagra",
       "url": "https://open.spotify.com/track/4frLfd7EJQz25oLrqcj92k"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
+        "name": "One (Songs Of Surrender)",
+        "url": "https://open.spotify.com/album/0PeDmZjgRyVSgqZPTpgwEq"
+      },
+      "artists": [
+        {
+          "name": "U2",
+          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
+        }
+      ],
+      "duration_ms": 216374,
+      "name": "One - Songs Of Surrender",
+      "url": "https://open.spotify.com/track/75afCBeMaRgeOZDe2Eyxrd"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -439,6 +439,22 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
+        "name": "Tudo Fica Bem (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/3ELasphaer4uFY996px5iC"
+      },
+      "artists": [
+        {
+          "name": "Tianastacia",
+          "url": "https://open.spotify.com/artist/3ucYi2JRu3j12lHbfqms9u"
+        }
+      ],
+      "duration_ms": 165489,
+      "name": "Tudo Fica Bem - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/5IQiul9hH6sL4WNm8QS397"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
         "name": "N\u00e3o Diga Nada",
         "url": "https://open.spotify.com/album/3kf71hYy9zqknjwKGyi2mj"
       },
@@ -455,22 +471,6 @@
       "duration_ms": 250133,
       "name": "N\u00e3o Diga Nada",
       "url": "https://open.spotify.com/track/1T1xneWDmxbb9rcgB0Svz8"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Tudo Fica Bem (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/3ELasphaer4uFY996px5iC"
-      },
-      "artists": [
-        {
-          "name": "Tianastacia",
-          "url": "https://open.spotify.com/artist/3ucYi2JRu3j12lHbfqms9u"
-        }
-      ],
-      "duration_ms": 165489,
-      "name": "Tudo Fica Bem - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/5IQiul9hH6sL4WNm8QS397"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -523,6 +523,22 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
+        "name": "Jardins da Babil\u00f4nia",
+        "url": "https://open.spotify.com/album/4Kw69wsBFl5uk0ihSvT2Wj"
+      },
+      "artists": [
+        {
+          "name": "Ana Ca\u00f1as",
+          "url": "https://open.spotify.com/artist/4v1mao101nIWvxzotCSKyz"
+        }
+      ],
+      "duration_ms": 200175,
+      "name": "Jardins da Babil\u00f4nia",
+      "url": "https://open.spotify.com/track/6WrAU8YZweTk0aHC7a0A0x"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
         "name": "Rotorquestra de Liquidificafu",
         "url": "https://open.spotify.com/album/6RENFX4W1yO5Jb6R6fwRIa"
       },
@@ -543,18 +559,18 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
-        "name": "Jardins da Babil\u00f4nia",
-        "url": "https://open.spotify.com/album/4Kw69wsBFl5uk0ihSvT2Wj"
+        "name": "Uma Estrela Misteriosa",
+        "url": "https://open.spotify.com/album/3fBnUzq7UsPTNcI6BRww9W"
       },
       "artists": [
         {
-          "name": "Ana Ca\u00f1as",
-          "url": "https://open.spotify.com/artist/4v1mao101nIWvxzotCSKyz"
+          "name": "Nando Reis",
+          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
         }
       ],
-      "duration_ms": 200175,
-      "name": "Jardins da Babil\u00f4nia",
-      "url": "https://open.spotify.com/track/6WrAU8YZweTk0aHC7a0A0x"
+      "duration_ms": 426853,
+      "name": "Estrela Misteriosa",
+      "url": "https://open.spotify.com/track/4Ulq4jkpbjAorWd164P2cG"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -571,22 +587,6 @@
       "duration_ms": 216860,
       "name": "Estive com Stevie",
       "url": "https://open.spotify.com/track/0gBsFURSrkTWWrIaZnYo9D"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "Uma Estrela Misteriosa",
-        "url": "https://open.spotify.com/album/3fBnUzq7UsPTNcI6BRww9W"
-      },
-      "artists": [
-        {
-          "name": "Nando Reis",
-          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
-        }
-      ],
-      "duration_ms": 426853,
-      "name": "Estrela Misteriosa",
-      "url": "https://open.spotify.com/track/4Ulq4jkpbjAorWd164P2cG"
     },
     {
       "added_at": "2026-12-04 03:03:17",

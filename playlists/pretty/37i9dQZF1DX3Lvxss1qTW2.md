@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 
 > The future hits of today\. Up Next: EF Moon
 
-[Spotify](https://open.spotify.com/user/spotify) - 126,255 likes - 80 songs - 3 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 126,361 likes - 80 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3Lvxss1qTW2.md) - [plain]
 | 79 | [Too Many](https://open.spotify.com/track/4K2gYCSzMVgGxr34K224V9) | [Bayanni](https://open.spotify.com/artist/6FbCERtE2CKqEWihHMYjcG) | [LOTHARIO](https://open.spotify.com/album/12uwo37wj6jfulOyeEBoC1) | 2:36 |
 | 80 | [wait a minute!](https://open.spotify.com/track/7rdtsG7DC4g37nbo9PV4GD) | [Kold AF](https://open.spotify.com/artist/30nT1GUVxPdjDFnXpP1wh8) | [karnage!](https://open.spotify.com/album/3xEqcjCNM1XYOngoSH3oEg) | 3:17 |
 
-Snapshot ID: `AAAAAHEuLXu1AhUzFTdn0nQzJM0ikLNa`
+Snapshot ID: `AAAAAGAP4exGJdhow8P32LEU//NoSdNj`

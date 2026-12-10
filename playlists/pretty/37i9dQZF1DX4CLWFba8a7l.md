@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4CLWFba8a7l.md) - [plain]
 
 > The best local tracks added to Turn Up Aus in 2026, as chosen by our Editors\. Cover: Genesis Owusu
 
-[Spotify](https://open.spotify.com/user/spotify) - 139,399 likes - 50 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 139,394 likes - 50 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4CLWFba8a7l.md) - [plain]
 | 49 | [Be The Diva](https://open.spotify.com/track/6UEDJiYCKVUMShsBISSmck) | [aleksiah](https://open.spotify.com/artist/2zQnvTW2xp6dVyK6qFqht9) | [Good On Paper](https://open.spotify.com/album/2o7SMccQvGDVsn5B09GSOq) | 3:07 |
 | 50 | [Stuntn](https://open.spotify.com/track/6hMvp0LhXoFwS9eJU4Eu5w) | [Hooligan Hefs](https://open.spotify.com/artist/1VXE1xqGNlT9HG6TcjpQ9I) | [Stuntn](https://open.spotify.com/album/7yvbGWAVQjdneslunN6ije) | 2:31 |
 
-Snapshot ID: `AAAAABGhdcebar/lVkwtHV6zsIOW9UvA`
+Snapshot ID: `AAAAAJnH0O93kiK7IGkMep1Ha/vRUQeq`

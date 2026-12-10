@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT1y71ZcMPe5.md) - [plain]
 
 > The hottest songs you need to listen to right now\. Cover: CODE KUNST
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,165,027 likes - 50 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,164,499 likes - 50 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT1y71ZcMPe5.md) - [plain]
 | 49 | [UP](https://open.spotify.com/track/2DpMn9r9LPpa5PaR4XGFBP) | [ATEEZ](https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L) | [GOLDEN HOUR : Part.6](https://open.spotify.com/album/5UKj0Dge5ik5jw3JVjoxof) | 3:26 |
 | 50 | [One More Dance](https://open.spotify.com/track/0jFRmX3j6XHuQZ3oparXDd) | [YAMASHITA TOMOHISA](https://open.spotify.com/artist/3guYSm9Rp77d1f2ZKt2ZZF) | [DREAMING](https://open.spotify.com/album/57gfx1Ubt39ZZYSNeM7WT9) | 3:33 |
 
-Snapshot ID: `AAAAAAHDljHloq1gDhC7aq95vWJpP+E5`
+Snapshot ID: `AAAAAPg+J+e60YhFo88wHnJABJ30EQtP`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX91gZ5XTbTPm.md) - [plain]
 
 > The Midwest is always on time\. Cover: Smino
 
-[Spotify](https://open.spotify.com/user/spotify) - 163,385 likes - 100 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 163,386 likes - 100 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX91gZ5XTbTPm.md) - [plain]
 | 72 | [Immigrants](https://open.spotify.com/track/0wkWMbqr3SgM9TdgdzMsXv) | [Freddie Gibbs](https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb) | [RBT](https://open.spotify.com/album/7tRd6qHR20ZfJKcGYGXbai) | 3:10 |
 | 73 | [Squatter](https://open.spotify.com/track/5RlOh3btlWSx7LCzgMz1zm) | [Noname](https://open.spotify.com/artist/1EpyA68dKpjf7jXmQL88Hy), [DRAM](https://open.spotify.com/artist/5M0lbkGluOPXLeFjApw8r8) | [Squatter](https://open.spotify.com/album/6ewazfQlZzV5j02cmVogIG) | 2:27 |
 | 74 | [Heart Cold](https://open.spotify.com/track/74hdjAMdKaBTaWS1UDLcaY) | [Babyface Ray](https://open.spotify.com/artist/3zZ88AwlTwfCJkowsFCvLA) | [Heart Cold](https://open.spotify.com/album/7EdFXBY4byYWOKDz39D8Dg) | 3:24 |
-| 75 | [Rackies \(feat\. ATL Jacob\)](https://open.spotify.com/track/0UcuymskcvzMYexnJiVBmd) | [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A), [ATL Jacob](https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq) | [Yo Favorite Trappa Favorite Rappa \(Hosted by DJ Holiday\)](https://open.spotify.com/album/4lnnjuRw10Swa4WrMXRhOk) | 2:53 |
+| 75 | [Rackies \- DJ Holiday Version](https://open.spotify.com/track/0UcuymskcvzMYexnJiVBmd) | [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A), [ATL Jacob](https://open.spotify.com/artist/7jAs1uPnpfNmT6e5qtEPxq) | [Yo Favorite Trappa Favorite Rappa \(Hosted by DJ Holiday\)](https://open.spotify.com/album/4lnnjuRw10Swa4WrMXRhOk) | 2:53 |
 | 76 | [FATHER \(feat\. Travis Scott\)](https://open.spotify.com/track/5pfn68duSmBKo4FhYknOms) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [BULLY](https://open.spotify.com/album/5poA9SAx0Xiz1cf17fWBLS) | 2:49 |
 | 77 | [Bac & Forth \(feat\. Babyfxce E\)](https://open.spotify.com/track/3DKHCzK5jRqokifYAQ6E2l) | [1up Tee](https://open.spotify.com/artist/1yqmgJoPnWJO0pxbZvxvCX), [Babyfxce E](https://open.spotify.com/artist/7a8ZndeHGrkS7xIM8060Xw) | [Upper Vol.2](https://open.spotify.com/album/0vDSNmUQ7k7NQE47CgXFA3) | 2:31 |
 | 78 | [Breaking Down](https://open.spotify.com/track/3UD1RKbaDLeBCSAGDG2OFS) | [Chief Keef](https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P) | [Skeletor](https://open.spotify.com/album/3IAgMv1WFncG3ucFS0Jywd) | 4:21 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX91gZ5XTbTPm.md) - [plain]
 | 99 | [Can't Hide It \(feat\. Jhené Aiko\)](https://open.spotify.com/track/0jl2VaNUWun3uwy5LPbDyx) | [Lil Durk](https://open.spotify.com/artist/3hcs9uc56yIGFCSy9leWe7), [Jhené Aiko](https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk) | [Can't Hide It \(feat\. Jhené Aiko\)](https://open.spotify.com/album/0gIhjFBD2U7TX7O7ZGRsb4) | 2:42 |
 | 100 | [Runner](https://open.spotify.com/track/47mijfmaoGHOIDYaHjsSjd) | [Chief Keef](https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P) | [Almighty So 2](https://open.spotify.com/album/6xw2hoSzBYynn2dGmERunp) | 2:54 |
 
-Snapshot ID: `AAAAAEoKzND2vlInhafFBgFyjQDb+xHm`
+Snapshot ID: `AAAAAGQDLgiaKnYXTJDnufLPD2Pv44ov`

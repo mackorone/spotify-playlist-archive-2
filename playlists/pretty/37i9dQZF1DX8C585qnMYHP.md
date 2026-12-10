@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8C585qnMYHP.md) - [plain]
 
 > The 75 best experimental songs from new, independent artists in 2026, as chosen by our editors\. Cover: KatzPascale
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,694 likes - 75 songs - 5 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,732 likes - 75 songs - 5 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8C585qnMYHP.md) - [plain]
 | 74 | [We're Stuck In Drive](https://open.spotify.com/track/5wdjhiZZpvC32FlBWzO4P2) | [Bug Bus Piano](https://open.spotify.com/artist/14NVhQaaXhn0ekSenNZ4c7) | [Our Broken Time Machine](https://open.spotify.com/album/70rYzeALn9bzR91v7r666f) | 3:52 |
 | 75 | [Buthaigir/Puffin](https://open.spotify.com/track/2Oa9i4ptkPvwAWkvmPnvsx) | [Garefowl](https://open.spotify.com/artist/2q9b7aWjSIqatMl3aWybpr) | [Things That Vanish](https://open.spotify.com/album/6VV1vekiqAM0frVAZoPbfb) | 4:29 |
 
-Snapshot ID: `AAAAAIbhs2WVhXu/vz42pylKMBuZ3Nxm`
+Snapshot ID: `AAAAAGtXpF3ucyILgmayWoUaFuP0VZpY`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 
 > Latest Pakistani pop releases\. Like this? Listen to the Pop hits in <a href="https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b"> Pakistani Pop</a>\. Cover \- Hassan Sheikh
 
-[Spotify](https://open.spotify.com/user/spotify) - 22,987 likes - 99 songs - 5 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,007 likes - 99 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 | 98 | [Safarnama](https://open.spotify.com/track/3biLaInk6jObVctUjcgrcQ) | [AUR](https://open.spotify.com/artist/2cjQTf2J5yCaNY8qHpW855) | [Safarnama](https://open.spotify.com/album/7btWv7FKrWEUqnT98g3ITC) | 3:43 |
 | 99 | [Phir Se](https://open.spotify.com/track/4VXJnL5FqhACSVIZ2fxl2O) | [Ahmed Khan](https://open.spotify.com/artist/49w12XrOuzUevVP12bgfge) | [Phir Se](https://open.spotify.com/album/2SuIRExqnweutPWo2PlW1u) | 2:30 |
 
-Snapshot ID: `AAAAAI5/Mvi54LuCh8nPgtwWaXUQqxLp`
+Snapshot ID: `AAAAAF1TX2wEqR2M0rIN94nPowvFoYxs`

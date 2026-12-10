@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqTcNLmb3sH.md) - [plain]
 
 > Check out the latest hits from Sandalwood!<br/>Cover : Anna from Mexico
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,361 likes - 100 songs - 5 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,377 likes - 100 songs - 5 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqTcNLmb3sH.md) - [plain]
 | 99 | [Nan Amma \(From "KHELA"\)](https://open.spotify.com/track/3iMSrinyp1aSAEgP3lzOki) | [Thyagaraja M.S](https://open.spotify.com/artist/6h0s6nu545c3GUh5GquDaY), [Manoj Sowgandh](https://open.spotify.com/artist/4xG9GIV71NfFZq7wpRSlV5), [Aniruddha Sastry](https://open.spotify.com/artist/4eBhDqKsVw41KLAgusBZPa) | [Nan Amma \(From "KHELA"\)](https://open.spotify.com/album/7b0BiMIO6AEECgZsopnvzn) | 3:25 |
 | 100 | [Kottana Jaratari Seere \(From "Hulibeera"\)](https://open.spotify.com/track/5VMHayQfxKBgDOIRXpDvn7) | [Sangeetha Katti](https://open.spotify.com/artist/20K7c4KKuOy98zaujRNNTg), [Veer Samarth](https://open.spotify.com/artist/4y7yOpyqmE7aXMngtperyb), [Madarangi Mallikarjun](https://open.spotify.com/artist/2ktFFkZNsfkZhUyombzw0Y) | [Kottana Jaratari Seere \(From "Hulibeera"\)](https://open.spotify.com/album/2PMEg7xjxCqjBneGAiSQ1k) | 2:31 |
 
-Snapshot ID: `AAAAACjkXOej7AiTfyaVbXrMVwve+tml`
+Snapshot ID: `AAAAAEK+7qu/FLboJrXsf07xqOzI0nDa`

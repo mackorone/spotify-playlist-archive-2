@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 
 > Lo más nuevo de la Música Mexicana\. Cover: Tombochio 📸
 
-[Spotify](https://open.spotify.com/user/spotify) - 729,955 likes - 80 songs - 4 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 729,924 likes - 80 songs - 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6Adf5JEwIPs.md) - [plain]
 | 79 | [Ya No Me Llames Amor](https://open.spotify.com/track/6284xcGBkAZIvqUjYACp5x) | [Grupo Marca Registrada](https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC) | [Disco Duro](https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg) | 4:04 |
 | 80 | [Máscara](https://open.spotify.com/track/0EaRUdHtdMq2PzOFqB8dCC) | [Yandel](https://open.spotify.com/artist/0eHQ9o50hj6ZDNBt6Ys1sD), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [Máscara](https://open.spotify.com/album/1azhxOhp22sBy9vbyclsVN) | 3:29 |
 
-Snapshot ID: `AAAAALrRnI+RQMPblU7LengbrSvug4th`
+Snapshot ID: `AAAAAI1Yi5PIcS9uoTBzaIDTaA66WeLN`

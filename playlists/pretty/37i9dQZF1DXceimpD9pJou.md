@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXceimpD9pJou.md) - [plain]
 
 > Las mejores nuevas canciones Cristianas\. Foto: Tommy Royale & Aaron Moses
 
-[Spotify](https://open.spotify.com/user/spotify) - 173,143 likes - 100 songs - 7 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 173,160 likes - 100 songs - 7 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXceimpD9pJou.md) - [plain]
 | 99 | [Gloria A Dios Aleluya Amén](https://open.spotify.com/track/3T8ZYvtXYvUgIz37y41DHP) | [Hillsong en Español](https://open.spotify.com/artist/3phVKYqeq84Ai91CHTQfNq) | [Santo Es Su Nombre](https://open.spotify.com/album/27X0U0GsZ7d4dqouOnFesh) | 5:11 |
 | 100 | [Llama de Amor](https://open.spotify.com/track/62wjAskajfnVz6ff2nzMBg) | [Alma Misas](https://open.spotify.com/artist/6Pk2MWzl3iMgIOYxD2yLhy) | [Llama de Amor](https://open.spotify.com/album/0oTzZ8zIhcth6jePIPtjEj) | 4:37 |
 
-Snapshot ID: `AAAAANO3dO2cQcTvjR6yxlN0+4AOEiDq`
+Snapshot ID: `AAAAACLWRWPpVRoF8YhwMs73jKzP+GlZ`

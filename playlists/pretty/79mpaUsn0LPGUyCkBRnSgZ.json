@@ -6,7 +6,7 @@
     "name": "Zack Amiton",
     "url": "https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt"
   },
-  "snapshot_id": "AAAKHTpI55Y0GW1Caurc8ndu0uuvAPuK",
+  "snapshot_id": "AAAKHw9HbCxn8qYEiienxeHaUwa9qqqF",
   "tracks": [
     {
       "added_at": "2021-08-26 23:11:19",
@@ -13707,6 +13707,38 @@
       "duration_ms": 245946,
       "name": "\u82e6\u96e3\u7cbe\u7b97\u5e2b",
       "url": "https://open.spotify.com/track/6eGUJXdHOrlprCeqohtlW3"
+    },
+    {
+      "added_at": "2026-12-09 17:04:49",
+      "album": {
+        "name": "Highway to Hell",
+        "url": "https://open.spotify.com/album/1zRzmOFaTP1xz8HuYFQPwY"
+      },
+      "artists": [
+        {
+          "name": "Star Moles",
+          "url": "https://open.spotify.com/artist/2E5hF0ef37SEkbFT7JItSf"
+        }
+      ],
+      "duration_ms": 148708,
+      "name": "The End",
+      "url": "https://open.spotify.com/track/7vt4XrqYjI7v8PSEWrhuPp"
+    },
+    {
+      "added_at": "2026-12-09 17:15:26",
+      "album": {
+        "name": "33",
+        "url": "https://open.spotify.com/album/0cUaE4tfNSCtDpYLvmwjwx"
+      },
+      "artists": [
+        {
+          "name": "HYUKOH",
+          "url": "https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp"
+        }
+      ],
+      "duration_ms": 287879,
+      "name": "Godspeed!",
+      "url": "https://open.spotify.com/track/4OhFetTqEf8haq1x7Vj1p0"
     }
   ],
   "unique_name": "Zacklog",

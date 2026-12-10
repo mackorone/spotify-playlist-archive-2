@@ -1,12 +1,12 @@
 {
   "description": "Move your body with your favorite 90s songs.",
-  "num_followers": 647684,
+  "num_followers": 647887,
   "original_name": "90's Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAP8aZIPHMjxLXYM7rQjcqPfGXmfJ",
+  "snapshot_id": "AAAAAO/P7+e5Ah2W9ewgNWGIYcIwcLSa",
   "tracks": [
     {
       "added_at": "2024-07-12 19:59:45",
@@ -463,26 +463,6 @@
     {
       "added_at": "2024-07-12 19:59:45",
       "album": {
-        "name": "The Greatest Hits",
-        "url": "https://open.spotify.com/album/3bRdFxQZdU5g6VjLq8KaU7"
-      },
-      "artists": [
-        {
-          "name": "Run\u2013D.M.C.",
-          "url": "https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA"
-        },
-        {
-          "name": "Jason Nevins",
-          "url": "https://open.spotify.com/artist/5w0ka9nPOmEH6CcZrutyP2"
-        }
-      ],
-      "duration_ms": 250626,
-      "name": "It's Like That",
-      "url": "https://open.spotify.com/track/0CtkjgZpkgnW7U6WmHsakD"
-    },
-    {
-      "added_at": "2024-07-12 19:59:45",
-      "album": {
         "name": "Jagged Little Thrill",
         "url": "https://open.spotify.com/album/2LFRjzwf61Y7CIl54Kiq8j"
       },
@@ -499,6 +479,26 @@
       "duration_ms": 232573,
       "name": "Where the Party At (feat. Nelly)",
       "url": "https://open.spotify.com/track/5mNV8Mz59bzyuQ53gTw0c0"
+    },
+    {
+      "added_at": "2024-07-12 19:59:45",
+      "album": {
+        "name": "The Greatest Hits",
+        "url": "https://open.spotify.com/album/3bRdFxQZdU5g6VjLq8KaU7"
+      },
+      "artists": [
+        {
+          "name": "Run\u2013D.M.C.",
+          "url": "https://open.spotify.com/artist/3CQIn7N5CuRDP8wEI7FiDA"
+        },
+        {
+          "name": "Jason Nevins",
+          "url": "https://open.spotify.com/artist/5w0ka9nPOmEH6CcZrutyP2"
+        }
+      ],
+      "duration_ms": 250626,
+      "name": "It's Like That",
+      "url": "https://open.spotify.com/track/0CtkjgZpkgnW7U6WmHsakD"
     },
     {
       "added_at": "2024-07-12 19:59:45",

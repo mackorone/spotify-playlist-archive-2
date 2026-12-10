@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 
 > Największe rapowe kawałki w tej chwili\. Cover: SVM!R, Offset
 
-[Spotify](https://open.spotify.com/user/spotify) - 572,266 likes - 50 songs - 2 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 572,262 likes - 50 songs - 2 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 | 49 | [Dom](https://open.spotify.com/track/3Lxr86TMVB6os3baoF8cmL) | [wane](https://open.spotify.com/artist/3KL9m4NwBRDjBEcybcgfyh) | [BLUEPRINT](https://open.spotify.com/album/3yicFMcjxT9VPawzGoDKhG) | 2:26 |
 | 50 | [BOLI MNIE](https://open.spotify.com/track/4FdIQfIq7jdBB9L1iAJWr3) | [javier](https://open.spotify.com/artist/7cLA1cTY8dCn9Kb8r8JdKY), [gogetmxney](https://open.spotify.com/artist/2vezpzmo1fwbcolcyQed5c) | [BOLI MNIE](https://open.spotify.com/album/33sPR65ErK5gOf2OH220UJ) | 2:02 |
 
-Snapshot ID: `AAAAAAiFw2iQjWnNSFhH490rZIWpIy6o`
+Snapshot ID: `AAAAAO3hOKVxkN+uEZITnwuFhpNxyEaP`

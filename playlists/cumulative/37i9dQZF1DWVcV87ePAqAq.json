@@ -4977,6 +4977,24 @@
     },
     {
       "album": {
+        "name": "The Night The Sun Came Up",
+        "url": "https://open.spotify.com/album/0w5yDAPhmukgZIyuency1n"
+      },
+      "artists": [
+        {
+          "name": "DEV",
+          "url": "https://open.spotify.com/artist/7Ip2u3e5Nv6fFb5xyIHxEE"
+        }
+      ],
+      "date_added": "2025-10-21",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226226,
+      "name": "In The Dark",
+      "url": "https://open.spotify.com/track/4QCVvLRNP45j83odN8Gzml"
+    },
+    {
+      "album": {
         "name": "In the Name of Love",
         "url": "https://open.spotify.com/album/1FOJ5IXGXe8dl0cXvCU6wK"
       },
@@ -10598,7 +10616,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-10",
       "duration_ms": 147428,
       "name": "Viva La Vida",
       "url": "https://open.spotify.com/track/3PzfAzqI03wcX8OikTdrH2"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Ldddduma5t.md) - [plain]
 
 > Check out the best new music videos from around the world\. Music videos only available on Premium.
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,260 likes - 40 songs - 2 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,293 likes - 40 songs - 2 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Ldddduma5t.md) - [plain]
 | 39 | [Half Alive \- From The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/track/1kz9S3PUFmvuApkUlbFV3e) | [Mckenna Grace](https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [Half Alive](https://open.spotify.com/album/2RtwzCVjgLkIpVXyB67kct) | 4:01 |
 | 40 | [Sad Face \(feat\. Davido\)](https://open.spotify.com/track/52i9czkU3qXyxUNGitkahr) | [Sleepy Hallow](https://open.spotify.com/artist/6EPlBSH2RSiettczlz7ihV), [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh) | [STILL SLEEP ??](https://open.spotify.com/album/2Viod36wE7KWkL2FME0plW) | 2:36 |
 
-Snapshot ID: `AAAAAP93Q99Mf6isP8GKJL86kRzKTrlD`
+Snapshot ID: `AAAAAG3XkYN/pGJhWdVnd1O9++V/3QII`

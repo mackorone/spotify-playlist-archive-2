@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 
 > The official soundtrack for EA SPORTS FC 27.
 
-[Spotify](https://open.spotify.com/user/spotify) - 437,550 likes - 107 songs - 5 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 437,535 likes - 107 songs - 5 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,8 +28,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 18 | [Last of a Dying Breed](https://open.spotify.com/track/7b9FXvaDafdfqKuoq9ai5Q) | [Joji](https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq) | [Piss In The Wind](https://open.spotify.com/album/7MLyEn1CPizpS8bjZ7zzrT) | 2:29 |
 | 19 | [STORM I](https://open.spotify.com/track/75kRRY9tR1RsymoFSbTFJB) | [GENER8ION](https://open.spotify.com/artist/5xXSrTidFvVRJmiam2Zh1o), [Yung Lean](https://open.spotify.com/artist/67lytN32YpUxiSeWlKfHJ3) | [STORM](https://open.spotify.com/album/6QaIcWWsEpkU9ybIP8mMZA) | 3:29 |
 | 20 | [Red Flag](https://open.spotify.com/track/5m8QBWMfWxq9F8e8uI53hp) | [The Neighbourhood](https://open.spotify.com/artist/77SW9BnxLY8rJ0RciFqkHh) | [\(\(\(\(\(ultraSOUND\)\)\)\)\)+](https://open.spotify.com/album/5Wa03W4vfkVvMETp0QOKcZ) | 3:11 |
-| 21 | [Colors Collide](https://open.spotify.com/track/5pj1lxRJRonuzTu8DfsbUz) | [French 79](https://open.spotify.com/artist/6MJKlN8ya42Agsw3iQZs6e), [New Constellations](https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9) | [Colors Collide](https://open.spotify.com/album/6LBcn5Cx8AEo0dBHy8cGRb) | 3:35 |
-| 22 | [Muero](https://open.spotify.com/track/4Y9IOTRm5rEgZ0jSP9KGmM) | [CA7RIEL & Paco Amoroso](https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX) | [FREE SPIRITS](https://open.spotify.com/album/2lbCB2zwGvqqn7IkRQGaEo) | 3:49 |
+| 21 | [Muero](https://open.spotify.com/track/4Y9IOTRm5rEgZ0jSP9KGmM) | [CA7RIEL & Paco Amoroso](https://open.spotify.com/artist/6I8TDGeUmmLom8auKPzMdX) | [FREE SPIRITS](https://open.spotify.com/album/2lbCB2zwGvqqn7IkRQGaEo) | 3:49 |
+| 22 | [Colors Collide](https://open.spotify.com/track/5pj1lxRJRonuzTu8DfsbUz) | [French 79](https://open.spotify.com/artist/6MJKlN8ya42Agsw3iQZs6e), [New Constellations](https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9) | [Colors Collide](https://open.spotify.com/album/6LBcn5Cx8AEo0dBHy8cGRb) | 3:35 |
 | 23 | [Waist 36 Leg 32](https://open.spotify.com/track/3IPLwU2d6nETANRwM5OoLb) | [Jamie T](https://open.spotify.com/artist/3Rsr4Z96O6U3lToOiV3zBh) | [Ghosts \(100 Days of Morning\)](https://open.spotify.com/album/3F9ZnOWuIZZpf3oV1SvRTy) | 3:50 |
 | 24 | [idk idk](https://open.spotify.com/track/3CZ0ba4RIVdv40FbjHpOEA) | [Jim Legxacy](https://open.spotify.com/artist/7IrBqZo6diq3hV3GpUhrs2) | [idk idk](https://open.spotify.com/album/1ovpuKaHI7hSKSUTQtLfJ1) | 2:26 |
 | 25 | [DOLCE](https://open.spotify.com/track/4Y8aEVWS9Wtc63EkEACjS4) | [Cazzu](https://open.spotify.com/artist/6w3SkAHYPsQ1bxV7VDlG5y) | [DOLCE](https://open.spotify.com/album/0QJKGRAF89Fcgw2ho6oW6A) | 3:21 |
@@ -53,8 +53,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 43 | [FITNESS FIRST](https://open.spotify.com/track/64FZ6XLObgyJwDQWkVU07k) | [NOTION](https://open.spotify.com/artist/1uRVM0wBdtyEuU582EeKJM), [Slew](https://open.spotify.com/artist/0kkFzERMQHK5WcWnACLby3) | [FITNESS FIRST](https://open.spotify.com/album/62FuCq483syEgtWTFD03zP) | 2:45 |
 | 44 | [El Hombre Planeta](https://open.spotify.com/track/6lAFH3RZ8ksjDrT2tITV4d) | [Alcalá Norte](https://open.spotify.com/artist/7raVfIwIqNjj5OGBbBQNDR) | [El Hombre Planeta](https://open.spotify.com/album/75WJJbM7cHUVEKBE9ofNx8) | 3:52 |
 | 45 | [Avalanche](https://open.spotify.com/track/58ypfg7I2GmsgoXyqkGwTs) | [Grace Ives](https://open.spotify.com/artist/4TZieE5978SbTInJswaay2) | [Girlfriend](https://open.spotify.com/album/5vQw01aNO9psubvwEU8eO4) | 3:12 |
-| 46 | [Garage](https://open.spotify.com/track/1UiTxC6y88t1Li8yrIga8F) | [Kyan](https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh), [Enzo from the Block](https://open.spotify.com/artist/2cb6bVhjolxjqG8xXpn3G3), [Mu540](https://open.spotify.com/artist/13yQqjPy4Esq0Ru3R1fipU) | [JOGA BONITO](https://open.spotify.com/album/3MxiIcnkAdx7gJg6zvhkId) | 2:48 |
-| 47 | [APRENDER A AMAR](https://open.spotify.com/track/3IIwWeUz1DEKHfY01uej6N) | [NATHY PELUSO](https://open.spotify.com/artist/3VHAySZQPlfGlNLslzXYpN) | [GRASA](https://open.spotify.com/album/2ab0PTJ5OG7I6YfSqpDFZv) | 1:39 |
+| 46 | [APRENDER A AMAR](https://open.spotify.com/track/3IIwWeUz1DEKHfY01uej6N) | [NATHY PELUSO](https://open.spotify.com/artist/3VHAySZQPlfGlNLslzXYpN) | [GRASA](https://open.spotify.com/album/2ab0PTJ5OG7I6YfSqpDFZv) | 1:39 |
+| 47 | [Garage](https://open.spotify.com/track/1UiTxC6y88t1Li8yrIga8F) | [Kyan](https://open.spotify.com/artist/05qCf6M7E7AxizHVmrcPqh), [Enzo from the Block](https://open.spotify.com/artist/2cb6bVhjolxjqG8xXpn3G3), [Mu540](https://open.spotify.com/artist/13yQqjPy4Esq0Ru3R1fipU) | [JOGA BONITO](https://open.spotify.com/album/3MxiIcnkAdx7gJg6zvhkId) | 2:48 |
 | 48 | [Autopilot](https://open.spotify.com/track/2HB0CSmHzShtuZzvvo7FC2) | [alexsucks](https://open.spotify.com/artist/0zmxCsd8aIJHfNC95gdT2i) | [Autopilot](https://open.spotify.com/album/4Clo73J4CkcN63demIeZ2F) | 2:46 |
 | 49 | [Feel So Good Around U](https://open.spotify.com/track/7arXWdNWVrppJH0w9hgGKf) | [LB aka LABAT](https://open.spotify.com/artist/02fHczhlgEBCCjzjsNvJAh), [Skin On Skin](https://open.spotify.com/artist/5mnxMXIM6BNhVVTXnBatKa) | [Feel So Good Around U](https://open.spotify.com/album/5pitE0A89EPXOxhkl3HJYh) | 4:32 |
 | 50 | [Stain](https://open.spotify.com/track/6VDZf8IXQapl5FGw2nduU6) | [LEMONSUCKR](https://open.spotify.com/artist/3GOEpVQKFuVvZeFAyu8a8M) | [Stain](https://open.spotify.com/album/6HVBzBJLeI9yDFf0IprO85) | 3:07 |
@@ -80,8 +80,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 70 | [Look Up](https://open.spotify.com/track/4Zluf3UZvWHcx3nDe6PrXs) | [Sycco](https://open.spotify.com/artist/4meTRfbaVba24HXyBwbKJ0) | [Look Up](https://open.spotify.com/album/4gvR5KMuBMZRFRX6Y0urnk) | 3:04 |
 | 71 | [Chirotear](https://open.spotify.com/track/4TQ4Q6zYB3bNvujQUApEYd) | [Joaquín Coronel](https://open.spotify.com/artist/5NoHhsqkBw0TMQFfig7eLT) | [Chirotear](https://open.spotify.com/album/1VBlETVglxgCmCd9QsMBYL) | 2:37 |
 | 72 | [Motivation](https://open.spotify.com/track/0LpEb3Nz2TM0v6QCA2oMfu) | [Rylo & Le Prof](https://open.spotify.com/artist/1BU6jib1ToNI7Lh7qxCRl4) | [Motivation](https://open.spotify.com/album/2yrs2NkdZBt3vxu2S5AZ7s) | 2:42 |
-| 73 | [Cherophobe Rock](https://open.spotify.com/track/59B6zKfTrcZ5Rj6itkAb1F) | [Yard Act](https://open.spotify.com/artist/2h3ooJn8m8X8cL2g1BZ1Rd) | [You're Gonna Need A Little Music](https://open.spotify.com/album/3OVsFANxuVt1F4Ja2Vg3bO) | 2:52 |
-| 74 | [Joga Bonito](https://open.spotify.com/track/2UHYoi6pW9N29YGXwWjhCb) | [Nonô](https://open.spotify.com/artist/2izgj6WOKJsuCRCQUKOoVO) | [Joga Bonito](https://open.spotify.com/album/39i5d3bQBuVnOd2kTwflPw) | 2:04 |
+| 73 | [Joga Bonito](https://open.spotify.com/track/2UHYoi6pW9N29YGXwWjhCb) | [Nonô](https://open.spotify.com/artist/2izgj6WOKJsuCRCQUKOoVO) | [Joga Bonito](https://open.spotify.com/album/39i5d3bQBuVnOd2kTwflPw) | 2:04 |
+| 74 | [Cherophobe Rock](https://open.spotify.com/track/59B6zKfTrcZ5Rj6itkAb1F) | [Yard Act](https://open.spotify.com/artist/2h3ooJn8m8X8cL2g1BZ1Rd) | [You're Gonna Need A Little Music](https://open.spotify.com/album/3OVsFANxuVt1F4Ja2Vg3bO) | 2:52 |
 | 75 | [This World Of Mine](https://open.spotify.com/track/6bttpK4KFgtKwCfQ8oIaWQ) | [Bluprint](https://open.spotify.com/artist/4wCBSh6bVNDGxOfnem1F5Z), [Confz](https://open.spotify.com/artist/0rDKqHGVAr2uveD7FEyVCE), [Hayley May](https://open.spotify.com/artist/1WcwbtAnG5HWNbPPK84ued) | [This World Of Mine](https://open.spotify.com/album/67qqzqcaVGJ0FBAkfy6J38) | 3:06 |
 | 76 | [Chat dans la nuit](https://open.spotify.com/track/4uDKCKUgF4H4yD3qRH8qOy) | [DOPAMOON](https://open.spotify.com/artist/5vNhYUKZMEv2QMJXY7IPTK), [Romain Muller](https://open.spotify.com/artist/2kNosEaCDLK4OdSzpZWaDu) | [DOPALOVA](https://open.spotify.com/album/1ljWrYpF8cvC6UeWyYszn9) | 3:10 |
 | 77 | [MEGATRON](https://open.spotify.com/track/1rLgNK4AuVQj5ZimlUkX9l) | [Laylow](https://open.spotify.com/artist/0LnhY2fzptb0QEs5Q5gM7S) | [TRINITY](https://open.spotify.com/album/48GuVeZZVvfy6lpdprJFlv) | 2:56 |
@@ -89,8 +89,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 79 | [Aguaráchate](https://open.spotify.com/track/5zxQOlEtF759QnUzq43f7v) | [Monsieur Periné](https://open.spotify.com/artist/36KsCCwgI0Dep97yVJWmkK) | [Aguaráchate](https://open.spotify.com/album/4VZJ6snqnaC0Z2eNrcbeSv) | 2:36 |
 | 80 | [Calla \- Montoya Remix](https://open.spotify.com/track/1juH9h43VicSB5pDv6NNMV) | [Rubio](https://open.spotify.com/artist/79YjWaAoD88XGLETIsnnQV), [Montoya](https://open.spotify.com/artist/52pEvBJxxzBacaaxVOSyxa) | [Venus & Blue \- RMX](https://open.spotify.com/album/12C8BSEBff8Ksh0GNlyrL6) | 3:53 |
 | 81 | [Le Summerlove](https://open.spotify.com/track/5XwFXBpMTtxzAy9KniGwm6) | [Miel De Montagne](https://open.spotify.com/artist/2iGwIqfIXRskkGakunO9sf) | [Le Summerlove](https://open.spotify.com/album/42J5qshFUBSi2mXh1fzEjY) | 3:38 |
-| 82 | [Do As I Please](https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif) | [Adult DVD](https://open.spotify.com/artist/1lT3vDbjqz299SxePec6ZG) | [Adult DVD](https://open.spotify.com/album/17BEYcycElkLNpRbd85OT7) | 3:25 |
-| 83 | [Arrow](https://open.spotify.com/track/3nAcQSav21VEB1alqUHnZy) | [Lala Lala](https://open.spotify.com/artist/492I2sQFcHDcsZECYX25dE) | [Heaven 2](https://open.spotify.com/album/5DNFT7cSHevC4ayOuLA22e) | 3:29 |
+| 82 | [Arrow](https://open.spotify.com/track/3nAcQSav21VEB1alqUHnZy) | [Lala Lala](https://open.spotify.com/artist/492I2sQFcHDcsZECYX25dE) | [Heaven 2](https://open.spotify.com/album/5DNFT7cSHevC4ayOuLA22e) | 3:29 |
+| 83 | [Do As I Please](https://open.spotify.com/track/0750whlQFm7r6nN3RTKcif) | [Adult DVD](https://open.spotify.com/artist/1lT3vDbjqz299SxePec6ZG) | [Adult DVD](https://open.spotify.com/album/17BEYcycElkLNpRbd85OT7) | 3:25 |
 | 84 | [Look Into My Eyes](https://open.spotify.com/track/5ecgJKrVy6Kl7tcjo6QJg2) | [Of The Trees](https://open.spotify.com/artist/5V7NIXgCnX2KuQ01Bxg20c), [EARTHGANG](https://open.spotify.com/artist/5MbNzCW3qokGyoo9giHA3V) | [Look Into My Eyes](https://open.spotify.com/album/4JoCQNTEXBtF9FdARsICHp) | 3:03 |
 | 85 | [Eyesore](https://open.spotify.com/track/4U34LgBduKiubvUIbqaLmc) | [Kumo 99](https://open.spotify.com/artist/31UoyJXnXTjUzdwSX1Ylg5) | [PULL!](https://open.spotify.com/album/648lpKLEqArep6MeMl90ae) | 2:25 |
 | 86 | [Lemon Squeeze](https://open.spotify.com/track/1bXf8lGXz9mkTOcELttDoH) | [Lolo Zouaï](https://open.spotify.com/artist/2qDIR2WlcW3llkGqJWg9VJ), [Lous and The Yakuza](https://open.spotify.com/artist/2HPiMwJktBXqakN0hnON2R) | [Reverie](https://open.spotify.com/album/5newvs2aGEj6sYvNIECgiZ) | 2:35 |
@@ -116,4 +116,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4vgOVqe6BJn.md) - [plain]
 | 106 | [BOP](https://open.spotify.com/track/55B7h4UVKWsKG5prz7xRr3) | [Gentleman's Dub Club](https://open.spotify.com/artist/6AGZSUNP6AVZ2BTxUsbJsr), [Jolie P](https://open.spotify.com/artist/7LoympcZMyx1ySTpekLmzB) | [BOP](https://open.spotify.com/album/6w1Dq46a5GjDEcVCmgnYrv) | 4:15 |
 | 107 | [More Love](https://open.spotify.com/track/2u61bnDMLxqboFAZLin2XL) | [Adé](https://open.spotify.com/artist/3NIFl4tsySuu3eu8Yt8c0s) | [More Love](https://open.spotify.com/album/20hbGMg4Xyaa9sJ0HC3lSH) | 2:40 |
 
-Snapshot ID: `AAAAAPG/h3wF98MJi1xquHDHTcOb6Obv`
+Snapshot ID: `AAAAAG/XU3L/TV3KRWtztyuSsVnLOzIO`
