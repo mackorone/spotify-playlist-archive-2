@@ -526,7 +526,7 @@
       ],
       "date_added": "2026-08-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151285,
       "name": "Amazing Grace (feat. Black Sherif)",
       "url": "https://open.spotify.com/track/1rTRsNoNdFXhLkmXflhPwS"
@@ -606,7 +606,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 196192,
       "name": "Antigua",
       "url": "https://open.spotify.com/track/5ZCRfow7u1txLEVETJFvMk"
@@ -2246,7 +2246,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158570,
       "name": "Cold",
       "url": "https://open.spotify.com/track/37hUGd9DPyMkKrH9LC5ei0"
@@ -2554,7 +2554,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 237561,
       "name": "Deja Vu",
       "url": "https://open.spotify.com/track/5DY6BHrUCp98AesuKVjuxd"
@@ -5838,7 +5838,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180007,
       "name": "MIX MIX (KINGSIZE)",
       "url": "https://open.spotify.com/track/7gtiDA3nmDP7ZascKWBGVr"
@@ -8179,6 +8179,28 @@
     },
     {
       "album": {
+        "name": "Shame On Dem",
+        "url": "https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7"
+      },
+      "artists": [
+        {
+          "name": "Bankulli",
+          "url": "https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS"
+        },
+        {
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190107,
+      "name": "Shame On Dem",
+      "url": "https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw"
+    },
+    {
+      "album": {
         "name": "JAMZ",
         "url": "https://open.spotify.com/album/4N96XJi7wu1B0ACzCgPLLc"
       },
@@ -8933,6 +8955,24 @@
     },
     {
       "album": {
+        "name": "Sugar Daddy",
+        "url": "https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl"
+      },
+      "artists": [
+        {
+          "name": "Mr Eazi",
+          "url": "https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "Sugar Daddy",
+      "url": "https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69"
+    },
+    {
+      "album": {
         "name": "Sugarcane",
         "url": "https://open.spotify.com/album/2y8kLNrsi23YWGA7uHDXpp"
       },
@@ -9582,7 +9622,7 @@
       ],
       "date_added": "2026-07-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 132000,
       "name": "TREASURE",
       "url": "https://open.spotify.com/track/3arRudOsaktr2TIHIBrrPW"
@@ -10052,7 +10092,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160000,
       "name": "Wings",
       "url": "https://open.spotify.com/track/4OLg97i6GF3qN6RbjsA2vi"

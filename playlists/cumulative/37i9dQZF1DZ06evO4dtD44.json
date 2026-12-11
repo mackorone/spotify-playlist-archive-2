@@ -640,7 +640,7 @@
       ],
       "date_added": "2026-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 76946,
       "name": "Cordeiro De Nana",
       "url": "https://open.spotify.com/track/5kt5alVboZoGHzyYbqEE3Z"
@@ -696,6 +696,32 @@
       "duration_ms": 76293,
       "name": "Cordeiro de Nan\u00e3",
       "url": "https://open.spotify.com/track/1L9QMIM4agEbJzJiRCd9ZB"
+    },
+    {
+      "album": {
+        "name": "Brazil",
+        "url": "https://open.spotify.com/album/1glghqZ5sKn4ByRkcvRMN3"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        },
+        {
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
+        },
+        {
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76293,
+      "name": "Cordeiro de Nan\u00e3",
+      "url": "https://open.spotify.com/track/29f0XkKhDlKSfRtzl48JO3"
     },
     {
       "album": {

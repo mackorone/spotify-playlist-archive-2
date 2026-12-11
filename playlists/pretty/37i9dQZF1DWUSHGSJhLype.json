@@ -1,31 +1,39 @@
 {
-  "description": "aqui tem feijoada hot dog com pur\u00ea sushi moqueca a\u00e7a\u00ed cm peixe frito mta coisa / Foto: L\u00e9o Foguete",
-  "num_followers": 766459,
+  "description": "aqui tem feijoada hot dog com pur\u00ea sushi moqueca a\u00e7a\u00ed cm peixe frito mta coisa / Foto: LUDMILLA",
+  "num_followers": 766469,
   "original_name": "Puro Suco do Brasil",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJioS1BCnIPgjb4ZksyP9DXMzU/1",
+  "snapshot_id": "AAAAAJkUZwPdLUBrOWYbTDuWUzido5KW",
   "tracks": [
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
-        "name": "Primeiro Eu (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3GhlmZe2NZdVEVEsaxSInl"
+        "name": "Joga \u00c1gua",
+        "url": "https://open.spotify.com/album/5WLln3CcEqLyTohdK4nQf7"
       },
       "artists": [
         {
-          "name": "L\u00e9o Foguete",
-          "url": "https://open.spotify.com/artist/1DuBkL1pAgaZQHXKPiVr08"
+          "name": "LUDMILLA",
+          "url": "https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi"
+        },
+        {
+          "name": "Psirico",
+          "url": "https://open.spotify.com/artist/20L3gYREq24KddkFreyiNv"
+        },
+        {
+          "name": "HITMAKER",
+          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
         }
       ],
-      "duration_ms": 125627,
-      "name": "Primeiro Eu - Ao Vivo",
-      "url": "https://open.spotify.com/track/1k4bRloLYGUwotE4HU7Ktv"
+      "duration_ms": 116074,
+      "name": "Joga \u00c1gua",
+      "url": "https://open.spotify.com/track/4oWFP37d6KUxh9tVL9DL6O"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Flash (Minha Mente) \ud83d\udca0",
         "url": "https://open.spotify.com/album/1Am3FeY3VXp8QYEJ1H6Rxp"
@@ -45,7 +53,7 @@
       "url": "https://open.spotify.com/track/4mTwKZPVhgWs6olQWxtUEG"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Resenha 011",
         "url": "https://open.spotify.com/album/1LhebDO6XtaZgHniXxYL6q"
@@ -84,10 +92,6 @@
           "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
         },
         {
-          "name": "Gaab",
-          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
-        },
-        {
           "name": "MC Dricka",
           "url": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
         },
@@ -98,6 +102,10 @@
         {
           "name": "Mc Lele JP",
           "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        },
+        {
+          "name": "Gaab",
+          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
         }
       ],
       "duration_ms": 489489,
@@ -105,39 +113,7 @@
       "url": "https://open.spotify.com/track/5pgi3SjJBTZWKBZ7wj0ZCc"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Fogo e Gasolina / Fala Baixinho",
-        "url": "https://open.spotify.com/album/6E52saw4YWMckePyBE7e6H"
-      },
-      "artists": [
-        {
-          "name": "Diggo",
-          "url": "https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu"
-        }
-      ],
-      "duration_ms": 163600,
-      "name": "Fogo e Gasolina / Fala Baixinho",
-      "url": "https://open.spotify.com/track/1wE8UKXro5pIbRXQm0AOkl"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Viva WS no Modo Prime",
-        "url": "https://open.spotify.com/album/2q5RI4RDot4sVFFpVUuudZ"
-      },
-      "artists": [
-        {
-          "name": "Wesley Safad\u00e3o",
-          "url": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
-        }
-      ],
-      "duration_ms": 135226,
-      "name": "Devagarinho",
-      "url": "https://open.spotify.com/track/3ZvpLoyAxsL9wvlaeKi4qr"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Um Pe\u00e3o Desse",
         "url": "https://open.spotify.com/album/43EVZuxIOSUXRtsffARn2X"
@@ -157,7 +133,31 @@
       "url": "https://open.spotify.com/track/1p2YiVHqQQB1ECpKiv9ZeN"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Picol\u00e9",
+        "url": "https://open.spotify.com/album/2VsUOvQDhTQXp1hWwINXkZ"
+      },
+      "artists": [
+        {
+          "name": "DENNIS",
+          "url": "https://open.spotify.com/artist/6xlRSRMLgZbsSNd0BMobwy"
+        },
+        {
+          "name": "Lu\u00edsa Sonza",
+          "url": "https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d"
+        },
+        {
+          "name": "Melody",
+          "url": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI"
+        }
+      ],
+      "duration_ms": 137499,
+      "name": "Picol\u00e9",
+      "url": "https://open.spotify.com/track/62HbswBgbo3paGalHSUIOy"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Pared\u00e3o do Nattan (Ao Vivo Em Fortaleza)",
         "url": "https://open.spotify.com/album/42CsFg3kxKccXG5YONxcaS"
@@ -177,7 +177,23 @@
       "url": "https://open.spotify.com/track/6bpIrlJ06Fb6amL5M9djmi"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Terapia de Ver\u00e3o 4.0 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2iIscghO2BHoIzGRfgpXnQ"
+      },
+      "artists": [
+        {
+          "name": "Henry Freitas",
+          "url": "https://open.spotify.com/artist/6wduHvHCH5QZtWs6ULilDM"
+        }
+      ],
+      "duration_ms": 108382,
+      "name": "Clima de Ver\u00e3o - Ao Vivo",
+      "url": "https://open.spotify.com/track/7i6IRw4aYlAYou5aUgaD7P"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Pe\u00e3o Todo Tatuado",
         "url": "https://open.spotify.com/album/1K4G4HwbkRTxwhlEOy9HWL"
@@ -197,7 +213,23 @@
       "url": "https://open.spotify.com/track/1wrA9K1P177mkPNt9BB2OZ"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Salvador City (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6XBwOCIax1H2v9OAscAyF7"
+      },
+      "artists": [
+        {
+          "name": "Ivete Sangalo",
+          "url": "https://open.spotify.com/artist/7dzq55YG3wjViqexDwiycQ"
+        }
+      ],
+      "duration_ms": 232060,
+      "name": "Salvador City - Ao Vivo",
+      "url": "https://open.spotify.com/track/0jHi8UF5fo2xoKMBbwaM9N"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Ao Vivo em Goi\u00e2nia - Ep.2",
         "url": "https://open.spotify.com/album/5cW3Mva0Gob5jJEbG157FF"
@@ -217,7 +249,7 @@
       "url": "https://open.spotify.com/track/4RuRAwMmuBxw4QsKeFVhxh"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Mega Hair (Ao Vivo)",
         "url": "https://open.spotify.com/album/6x2tya5gbF2JqQIvW1p0ST"
@@ -237,23 +269,7 @@
       "url": "https://open.spotify.com/track/6lZjGV5YRf4JP82ylbO0yu"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Mari no Barzinho (Ao Vivo em Fortaleza)",
-        "url": "https://open.spotify.com/album/6P4kv2DgtMn2d9YnxZYBrX"
-      },
-      "artists": [
-        {
-          "name": "Mari Fernandez",
-          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
-        }
-      ],
-      "duration_ms": 167692,
-      "name": "Telefone Sem Fio - Ao Vivo",
-      "url": "https://open.spotify.com/track/0mo4IFJlaejAEzwUmyOyTD"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Resenha dos Amigos 2.0 ( Especial )",
         "url": "https://open.spotify.com/album/2C9dlY2KoeQhFNoaKCQoAi"
@@ -297,27 +313,23 @@
       "url": "https://open.spotify.com/track/7wW8HwFnKatnDBIFmbOLc5"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
-        "name": "Meu Forr\u00f3 \u00c9 Mundo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3sC9tJZqJHFEwLeEMOLoyN"
+        "name": "Mari no Barzinho (Ao Vivo em Fortaleza)",
+        "url": "https://open.spotify.com/album/6P4kv2DgtMn2d9YnxZYBrX"
       },
       "artists": [
         {
-          "name": "Wesley Safad\u00e3o",
-          "url": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
-        },
-        {
-          "name": "Rey Vaqueiro",
-          "url": "https://open.spotify.com/artist/2LiTVEYDOEckioqrkD83jL"
+          "name": "Mari Fernandez",
+          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
         }
       ],
-      "duration_ms": 158589,
-      "name": "Displicente - Ao Vivo",
-      "url": "https://open.spotify.com/track/7cYwK2NkBOMpKs44d6HroI"
+      "duration_ms": 167692,
+      "name": "Telefone Sem Fio - Ao Vivo",
+      "url": "https://open.spotify.com/track/0mo4IFJlaejAEzwUmyOyTD"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Paralelos (Ao Vivo)",
         "url": "https://open.spotify.com/album/2rRbdZp33TwMs4kyZ6nFkd"
@@ -333,7 +345,7 @@
       "url": "https://open.spotify.com/track/10a26720hpdHY8JVsHrrdQ"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Eu Me Apaixonei",
         "url": "https://open.spotify.com/album/4KTpdC3znS9wWKo4KQw6oA"
@@ -349,27 +361,7 @@
       "url": "https://open.spotify.com/track/4SjcIkVc4cvFgURD1EHxDM"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "OS CARA MEXE",
-        "url": "https://open.spotify.com/album/1CCeIkFtX3PQtfLiP1QjGx"
-      },
-      "artists": [
-        {
-          "name": "Pedro e Benicio",
-          "url": "https://open.spotify.com/artist/6fh11OgZMuzObXNUf4AEOr"
-        },
-        {
-          "name": "Diego & Victor Hugo",
-          "url": "https://open.spotify.com/artist/3k68C6mNMJL6OaAdWeW2ZF"
-        }
-      ],
-      "duration_ms": 131008,
-      "name": "OS CARA MEXE",
-      "url": "https://open.spotify.com/track/7zDs8FbSIEdpy1rv13P6EP"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Ai Beb\u00ea",
         "url": "https://open.spotify.com/album/4tnhEIKhyCE2rsVXsjSp7i"
@@ -393,7 +385,27 @@
       "url": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "OS CARA MEXE",
+        "url": "https://open.spotify.com/album/1CCeIkFtX3PQtfLiP1QjGx"
+      },
+      "artists": [
+        {
+          "name": "Pedro e Benicio",
+          "url": "https://open.spotify.com/artist/6fh11OgZMuzObXNUf4AEOr"
+        },
+        {
+          "name": "Diego & Victor Hugo",
+          "url": "https://open.spotify.com/artist/3k68C6mNMJL6OaAdWeW2ZF"
+        }
+      ],
+      "duration_ms": 131008,
+      "name": "OS CARA MEXE",
+      "url": "https://open.spotify.com/track/7zDs8FbSIEdpy1rv13P6EP"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "5 Letras (Ao Vivo)",
         "url": "https://open.spotify.com/album/2n2rkUusoJrLQkawfBNs7G"
@@ -409,7 +421,7 @@
       "url": "https://open.spotify.com/track/5dWKCieYjorGiDPrjIvTXv"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Traidor",
         "url": "https://open.spotify.com/album/5S4YtBmGC3LGBIYKMZJCEN"
@@ -429,7 +441,7 @@
       "url": "https://open.spotify.com/track/6gjqPHut0PC4OS2VJWgDtB"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "A Mais Amada Do Brasil",
         "url": "https://open.spotify.com/album/5QRsFSBXTxPSIINOpzuSdY"
@@ -449,7 +461,7 @@
       "url": "https://open.spotify.com/track/4wCKcA0EqDPHRvWJUGLk22"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Saudade do Carai",
         "url": "https://open.spotify.com/album/3PWOSqpHDsgbSNFjnsDTLn"
@@ -473,7 +485,23 @@
       "url": "https://open.spotify.com/track/0HixceBFegrCY3GFBB7SlQ"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Fogo e Gasolina / Fala Baixinho",
+        "url": "https://open.spotify.com/album/6E52saw4YWMckePyBE7e6H"
+      },
+      "artists": [
+        {
+          "name": "Diggo",
+          "url": "https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu"
+        }
+      ],
+      "duration_ms": 163600,
+      "name": "Fogo e Gasolina / Fala Baixinho",
+      "url": "https://open.spotify.com/track/1wE8UKXro5pIbRXQm0AOkl"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Turma no Quintal (Ao Vivo)",
         "url": "https://open.spotify.com/album/1N4vxCa92pFS7jdcLBTOqu"
@@ -493,7 +521,7 @@
       "url": "https://open.spotify.com/track/1N19UVD4GRBFT6UrDaX6rk"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "P do Pecado (Ao Vivo)",
         "url": "https://open.spotify.com/album/2JyYavPMFsaTRZFrc77bc3"
@@ -513,7 +541,7 @@
       "url": "https://open.spotify.com/track/7EknynLJTt9YMm1HL37s5D"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Sentimento",
         "url": "https://open.spotify.com/album/3q2x3jEOwVOL0BUU5F5k1E"
@@ -529,7 +557,43 @@
       "url": "https://open.spotify.com/track/4rvk9VCJDbB4oSQJATrces"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Farra \u00c9 Comigo",
+        "url": "https://open.spotify.com/album/05YET1uGss7qzt2oeV236O"
+      },
+      "artists": [
+        {
+          "name": "Mari Fernandez",
+          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
+        },
+        {
+          "name": "Eduardinho dos Teclados",
+          "url": "https://open.spotify.com/artist/1quJu43mKzxzA3WxItCYvx"
+        }
+      ],
+      "duration_ms": 164014,
+      "name": "Farra \u00c9 Comigo",
+      "url": "https://open.spotify.com/track/0rs0jpDbhI3v8SNtcjpZQt"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Viva WS no Modo Prime",
+        "url": "https://open.spotify.com/album/2q5RI4RDot4sVFFpVUuudZ"
+      },
+      "artists": [
+        {
+          "name": "Wesley Safad\u00e3o",
+          "url": "https://open.spotify.com/artist/1AL2GKpmRrKXkYIcASuRFa"
+        }
+      ],
+      "duration_ms": 135226,
+      "name": "Devagarinho",
+      "url": "https://open.spotify.com/track/3ZvpLoyAxsL9wvlaeKi4qr"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "SEQU\u00caNCIA FEITICEIRA",
         "url": "https://open.spotify.com/album/1PUmgnEGrn78cJ6g0O6jry"
@@ -561,51 +625,7 @@
       "url": "https://open.spotify.com/track/4Lwm0XFseZ09OBdmUJlcYp"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Farra \u00c9 Comigo",
-        "url": "https://open.spotify.com/album/05YET1uGss7qzt2oeV236O"
-      },
-      "artists": [
-        {
-          "name": "Mari Fernandez",
-          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
-        },
-        {
-          "name": "Eduardinho dos Teclados",
-          "url": "https://open.spotify.com/artist/1quJu43mKzxzA3WxItCYvx"
-        }
-      ],
-      "duration_ms": 164014,
-      "name": "Farra \u00c9 Comigo",
-      "url": "https://open.spotify.com/track/0rs0jpDbhI3v8SNtcjpZQt"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Assunto",
-        "url": "https://open.spotify.com/album/4zqZKFQDTIlLAPeYXbdyiE"
-      },
-      "artists": [
-        {
-          "name": "Paulo Pires",
-          "url": "https://open.spotify.com/artist/3whgFbrRxsOmYVrq3t4hCY"
-        },
-        {
-          "name": "Hungria",
-          "url": "https://open.spotify.com/artist/0vLuOi2k62sHujIfplInlK"
-        },
-        {
-          "name": "\u00c9aBest",
-          "url": "https://open.spotify.com/artist/7skt0YXuBGQZr4LGkyTShp"
-        }
-      ],
-      "duration_ms": 133396,
-      "name": "Assunto",
-      "url": "https://open.spotify.com/track/21KxzoufcNs3QeO325eVt2"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "MOLHO (Ao Vivo)",
         "url": "https://open.spotify.com/album/3UPm3oi5dO7mFqjpMCMk8Y"
@@ -621,7 +641,7 @@
       "url": "https://open.spotify.com/track/5v747rXdm2NzkchPoMjb2U"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "RomantiDog",
         "url": "https://open.spotify.com/album/00kVv1eVa8WDdhUrGg9yAW"
@@ -649,7 +669,7 @@
       "url": "https://open.spotify.com/track/2GylVVMD21R4SqgAt8gGC5"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Nem Pagando",
         "url": "https://open.spotify.com/album/6Sm3MUWysWug42nMUMTbK6"
@@ -669,7 +689,7 @@
       "url": "https://open.spotify.com/track/1haTu99Drbh0fs7d09UNPu"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Hipnotiza",
         "url": "https://open.spotify.com/album/5STRX5pctUIuJJZ4eVFSNS"
@@ -689,31 +709,23 @@
       "url": "https://open.spotify.com/track/55PclCORPD6GpFEUva4MOX"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
-        "name": "Ensaios Da Anitta",
-        "url": "https://open.spotify.com/album/6EkCnMeO4zOURLKlTKbl39"
+        "name": "Primeiro Eu (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3GhlmZe2NZdVEVEsaxSInl"
       },
       "artists": [
         {
-          "name": "Anitta",
-          "url": "https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb"
-        },
-        {
-          "name": "Felipe Amorim",
-          "url": "https://open.spotify.com/artist/3CIIaeZuFYrAD6PRVyuO4U"
-        },
-        {
-          "name": "HITMAKER",
-          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
+          "name": "L\u00e9o Foguete",
+          "url": "https://open.spotify.com/artist/1DuBkL1pAgaZQHXKPiVr08"
         }
       ],
-      "duration_ms": 129090,
-      "name": "GOSTOSIN",
-      "url": "https://open.spotify.com/track/2s4nhrlWTnmzSnGFH5pyAM"
+      "duration_ms": 125627,
+      "name": "Primeiro Eu - Ao Vivo",
+      "url": "https://open.spotify.com/track/1k4bRloLYGUwotE4HU7Ktv"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Churrasquinho 3 (Ao Vivo)",
         "url": "https://open.spotify.com/album/4o4fRzbvBpmoiSpkr68mmC"
@@ -729,43 +741,27 @@
       "url": "https://open.spotify.com/track/2je7f5dovpUabOqTSfyD5V"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
-        "name": "S\u00f3 Poesias No M\u00e9dio Grave (Vol.1)",
-        "url": "https://open.spotify.com/album/5tY1spD2VSjVodP2V8FZSS"
+        "name": "Dois Lados",
+        "url": "https://open.spotify.com/album/3nnzlDZUdbp8Kdkh3NQSIR"
       },
       "artists": [
         {
-          "name": "Filho do Piseiro",
-          "url": "https://open.spotify.com/artist/4vZcLTSiYdIBUFYtaps1uW"
-        }
-      ],
-      "duration_ms": 136333,
-      "name": "Raparigas",
-      "url": "https://open.spotify.com/track/5puMdJT0vTBEnn0k0Cnah4"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "\u00daltima Noite (Solo)",
-        "url": "https://open.spotify.com/album/1kvxwru59TxOAvrRUIPTG5"
-      },
-      "artists": [
-        {
-          "name": "L\u00e9o Foguete",
-          "url": "https://open.spotify.com/artist/1DuBkL1pAgaZQHXKPiVr08"
+          "name": "Davi Motta",
+          "url": "https://open.spotify.com/artist/4o3iHfv6VQMClnSGkieKh5"
         },
         {
-          "name": "Acertei",
-          "url": "https://open.spotify.com/artist/1zzQeAzbxN9ctihMrpTo3H"
+          "name": "DLIMA7",
+          "url": "https://open.spotify.com/artist/29u3JaZVRn9ICRK7M82Ynr"
         }
       ],
-      "duration_ms": 154553,
-      "name": "\u00daltima Noite - Solo",
-      "url": "https://open.spotify.com/track/2Doe6AaIpyDy4JvFTsxSDn"
+      "duration_ms": 161508,
+      "name": "Dois Lados",
+      "url": "https://open.spotify.com/track/2ljKrvT1QAagYrPChI87YB"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Na Imagina\u00e7\u00e3o",
         "url": "https://open.spotify.com/album/6AXA2rbQCaAJfCcqgYPHcE"
@@ -789,47 +785,7 @@
       "url": "https://open.spotify.com/track/1sWx8hqMdjT3Gc7F9BSbUY"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "KINKY",
-        "url": "https://open.spotify.com/album/2P3o7T3rBrFKd5i8wkIssO"
-      },
-      "artists": [
-        {
-          "name": "PEDRO SAMPAIO",
-          "url": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
-        },
-        {
-          "name": "Kenia Os",
-          "url": "https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG"
-        }
-      ],
-      "duration_ms": 123750,
-      "name": "KINKY",
-      "url": "https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Pela \u00daltima Vez (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5QVFS3TZhg8te5X8Eq20zV"
-      },
-      "artists": [
-        {
-          "name": "Grupo Menos \u00c9 Mais",
-          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
-        },
-        {
-          "name": "NATTAN",
-          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
-        }
-      ],
-      "duration_ms": 162325,
-      "name": "Pela \u00daltima Vez - Ao Vivo",
-      "url": "https://open.spotify.com/track/4bxyHku6rNffRealVxu30p"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "N\u00e3o Vou Te Bloquear",
         "url": "https://open.spotify.com/album/6IZebaqHqHmeL0uoapPQQB"
@@ -849,23 +805,47 @@
       "url": "https://open.spotify.com/track/6DocVKVk9h2TXdd1gdpfjK"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
-        "name": "Sign Of The Times",
-        "url": "https://open.spotify.com/album/6Yy19mVk13f6IvtHLx1TSB"
+        "name": "\u00daltima Noite (Solo)",
+        "url": "https://open.spotify.com/album/1kvxwru59TxOAvrRUIPTG5"
       },
       "artists": [
         {
-          "name": "\u00cdkaro Mendes",
-          "url": "https://open.spotify.com/artist/1wwKPlc0xyhK6Z0gEITJpO"
+          "name": "L\u00e9o Foguete",
+          "url": "https://open.spotify.com/artist/1DuBkL1pAgaZQHXKPiVr08"
+        },
+        {
+          "name": "Acertei",
+          "url": "https://open.spotify.com/artist/1zzQeAzbxN9ctihMrpTo3H"
         }
       ],
-      "duration_ms": 167737,
-      "name": "Sign Of The Times - Arrocha",
-      "url": "https://open.spotify.com/track/5lEwqFPxb3tfbFLJjD2szM"
+      "duration_ms": 154553,
+      "name": "\u00daltima Noite - Solo",
+      "url": "https://open.spotify.com/track/2Doe6AaIpyDy4JvFTsxSDn"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Pela \u00daltima Vez (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5QVFS3TZhg8te5X8Eq20zV"
+      },
+      "artists": [
+        {
+          "name": "Grupo Menos \u00c9 Mais",
+          "url": "https://open.spotify.com/artist/6vTqEFbTtTRJsuIpzZgjxi"
+        },
+        {
+          "name": "NATTAN",
+          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+        }
+      ],
+      "duration_ms": 162325,
+      "name": "Pela \u00daltima Vez - Ao Vivo",
+      "url": "https://open.spotify.com/track/4bxyHku6rNffRealVxu30p"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "QUANDO VOC\u00ca SE FOI CHOREI (SORRI, SOU REI)",
         "url": "https://open.spotify.com/album/0fCdf2W6IcPdWaFceqJMLo"
@@ -893,7 +873,23 @@
       "url": "https://open.spotify.com/track/4YQ37NPJlIUMFo8Kq51heS"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Sign Of The Times",
+        "url": "https://open.spotify.com/album/6Yy19mVk13f6IvtHLx1TSB"
+      },
+      "artists": [
+        {
+          "name": "\u00cdkaro Mendes",
+          "url": "https://open.spotify.com/artist/1wwKPlc0xyhK6Z0gEITJpO"
+        }
+      ],
+      "duration_ms": 167737,
+      "name": "Sign Of The Times - Arrocha",
+      "url": "https://open.spotify.com/track/5lEwqFPxb3tfbFLJjD2szM"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "N\u00e3o Era Eu no Bol\u00e3o",
         "url": "https://open.spotify.com/album/4JJ5FvvX0H4369iQQZFe9f"
@@ -913,7 +909,7 @@
       "url": "https://open.spotify.com/track/1pCCxV7HyOl9Ef9TmCYmlc"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Ilha do Arrocha (Ao Vivo)",
         "url": "https://open.spotify.com/album/4pwSZHx7ecBtj2vDuL9OuI"
@@ -933,7 +929,7 @@
       "url": "https://open.spotify.com/track/5EibUIcUpw6CnkSk2sVFns"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Bregu\u00edssimo",
         "url": "https://open.spotify.com/album/0MvbkHT4M8vWtS5kS2C9Tt"
@@ -949,7 +945,7 @@
       "url": "https://open.spotify.com/track/7pJE5wSLgS6b1RwaMRuUTW"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Proposta",
         "url": "https://open.spotify.com/album/4HylpCvsT1Lxp7AbT7a1XZ"
@@ -969,23 +965,7 @@
       "url": "https://open.spotify.com/track/03o3R6UWjz6daixWmvhzoB"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "L\u00e9o Santana 20 Anos - DNA De GG (Ao Vivo / Parte 1)",
-        "url": "https://open.spotify.com/album/3SqKJaLr8HxJfC3UdDR5ie"
-      },
-      "artists": [
-        {
-          "name": "L\u00e9o Santana",
-          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
-        }
-      ],
-      "duration_ms": 160223,
-      "name": "Marquinha De Fitinha - Ao Vivo",
-      "url": "https://open.spotify.com/track/0TBwd8gAbZV8uPo1Ub6Ymb"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Biquini de Croch\u00ea (Ao Vivo)",
         "url": "https://open.spotify.com/album/2EK55FfUlkMsuYBFxEwV1x"
@@ -1005,43 +985,7 @@
       "url": "https://open.spotify.com/track/1eAlbcVnD9Eld8KOgccocD"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Do Velho Testamento",
-        "url": "https://open.spotify.com/album/48XG3OIWFse7bJXCaOIaRF"
-      },
-      "artists": [
-        {
-          "name": "Tierry",
-          "url": "https://open.spotify.com/artist/4FUMTycjZlEY6ZxMgqNjC8"
-        },
-        {
-          "name": "Hungria",
-          "url": "https://open.spotify.com/artist/0vLuOi2k62sHujIfplInlK"
-        }
-      ],
-      "duration_ms": 147826,
-      "name": "Volta",
-      "url": "https://open.spotify.com/track/7oK2RJCk2cr3lBASlOg3eK"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Bregu\u00edssimo (Vol.1)",
-        "url": "https://open.spotify.com/album/0Bqf7qn2GytcYPRZCghWiS"
-      },
-      "artists": [
-        {
-          "name": "Grelo",
-          "url": "https://open.spotify.com/artist/1eIYP01ZLPKEExhcV6xFgt"
-        }
-      ],
-      "duration_ms": 166399,
-      "name": "O Rosto E O Resto",
-      "url": "https://open.spotify.com/track/4rxwbN8v8OebKEBQIZzOVY"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Radar de Rapariga",
         "url": "https://open.spotify.com/album/1N4WumlhhkAqS7rHh5kg2j"
@@ -1061,7 +1005,7 @@
       "url": "https://open.spotify.com/track/268Q0othQ2ZJBSFUrIfBXb"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Forr\u00f3 S\u00f3 Presta Assim - Vol. III - Pt. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/3D3L2lSKxNv6qZOxqb8fRB"
@@ -1085,7 +1029,7 @@
       "url": "https://open.spotify.com/track/5rLNmsuHCUmcooghm78Ofv"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Divina Sinuosa",
         "url": "https://open.spotify.com/album/58xXV9FHQiAoPwSdi5Md1i"
@@ -1113,7 +1057,7 @@
       "url": "https://open.spotify.com/track/2WXD3hOolU9dFCZpTGzs8T"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Na Manha",
         "url": "https://open.spotify.com/album/5VWqu3zetGSOS1xx7ceclH"
@@ -1129,79 +1073,7 @@
       "url": "https://open.spotify.com/track/5wdUd8sx9XVDe6Z0lGPIV4"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Esse \u00e9 o Meu Forr\u00f3 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3crirzaSmwNGPurObvejJM"
-      },
-      "artists": [
-        {
-          "name": "Henry Freitas",
-          "url": "https://open.spotify.com/artist/6wduHvHCH5QZtWs6ULilDM"
-        },
-        {
-          "name": "Solange Almeida",
-          "url": "https://open.spotify.com/artist/3Hew3AuvrbKxCbehT4Rorq"
-        }
-      ],
-      "duration_ms": 169891,
-      "name": "Se N\u00e3o Valorizar (Umbrella) - Ao Vivo",
-      "url": "https://open.spotify.com/track/1Xe8atEzhJ9xOMCGq5CV5c"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Salgadinha",
-        "url": "https://open.spotify.com/album/5QxVt3jCUmWhLzE1faRcln"
-      },
-      "artists": [
-        {
-          "name": "Adriel",
-          "url": "https://open.spotify.com/artist/6YotJTfTvWAmmovnr3g9Hx"
-        },
-        {
-          "name": "L\u00e9o Santana",
-          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
-        },
-        {
-          "name": "MC Kevinho",
-          "url": "https://open.spotify.com/artist/1mXAhKnZEdF6rotyyd4GBi"
-        },
-        {
-          "name": "CO.LABS",
-          "url": "https://open.spotify.com/artist/0riDlnXsOWdg8H7AhgA7X6"
-        }
-      ],
-      "duration_ms": 98295,
-      "name": "Salgadinha",
-      "url": "https://open.spotify.com/track/3POnZy4X7OpeVqhFbCiZVd"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Eu Me Apaixonei (Bregadeira)",
-        "url": "https://open.spotify.com/album/2P0lK4oH2O55OGahlJnvek"
-      },
-      "artists": [
-        {
-          "name": "DJ WF",
-          "url": "https://open.spotify.com/artist/7axKJQe4DFW00ooZsahBAn"
-        },
-        {
-          "name": "Vitinho Imperador",
-          "url": "https://open.spotify.com/artist/6xrc4RXcso9uKlYWlIANPU"
-        },
-        {
-          "name": "Falc\u00e3o dos Bailes",
-          "url": "https://open.spotify.com/artist/6zwNQ2LWzOm8x0umuK056a"
-        }
-      ],
-      "duration_ms": 171428,
-      "name": "Eu Me Apaixonei (Bregadeira)",
-      "url": "https://open.spotify.com/track/1lynMVa4JcCtCQVC9bi8ib"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Cont\u00e1gio",
         "url": "https://open.spotify.com/album/4KnEviHskXTMD7jEmXPwsQ"
@@ -1229,7 +1101,35 @@
       "url": "https://open.spotify.com/track/0ecohKlsV2UhUzuIWi8sis"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Salgadinha",
+        "url": "https://open.spotify.com/album/5QxVt3jCUmWhLzE1faRcln"
+      },
+      "artists": [
+        {
+          "name": "Adriel",
+          "url": "https://open.spotify.com/artist/6YotJTfTvWAmmovnr3g9Hx"
+        },
+        {
+          "name": "L\u00e9o Santana",
+          "url": "https://open.spotify.com/artist/7KVJCU4z5L4EUHILL8aMxR"
+        },
+        {
+          "name": "MC Kevinho",
+          "url": "https://open.spotify.com/artist/1mXAhKnZEdF6rotyyd4GBi"
+        },
+        {
+          "name": "CO.LABS",
+          "url": "https://open.spotify.com/artist/0riDlnXsOWdg8H7AhgA7X6"
+        }
+      ],
+      "duration_ms": 98295,
+      "name": "Salgadinha",
+      "url": "https://open.spotify.com/track/3POnZy4X7OpeVqhFbCiZVd"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Flash",
         "url": "https://open.spotify.com/album/0fd3XzQKsK27vubD1vPZ2p"
@@ -1245,27 +1145,7 @@
       "url": "https://open.spotify.com/track/4WJE5Tr1LhAMNe4legusbB"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Pr\u00edncipe Malvado",
-        "url": "https://open.spotify.com/album/7DbktIAeEVZ771PDcldcpE"
-      },
-      "artists": [
-        {
-          "name": "Psirico",
-          "url": "https://open.spotify.com/artist/20L3gYREq24KddkFreyiNv"
-        },
-        {
-          "name": "T\u00edlia",
-          "url": "https://open.spotify.com/artist/0YaewQrKXrfODqVgpZDloo"
-        }
-      ],
-      "duration_ms": 157376,
-      "name": "Pr\u00edncipe Malvado",
-      "url": "https://open.spotify.com/track/1wfN83s0Vt8FHLI5AL3V0z"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Tasquinho do Passado (Ao Vivo)",
         "url": "https://open.spotify.com/album/6iA1wqAXW33XM082iHYdbt"
@@ -1285,7 +1165,7 @@
       "url": "https://open.spotify.com/track/7qQPoVGbxYSkRZxnG5WROL"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Na Liga em Sampa (Ao Vivo)",
         "url": "https://open.spotify.com/album/1RmjfeUd6VTJNB4PJr2v3I"
@@ -1301,31 +1181,7 @@
       "url": "https://open.spotify.com/track/1XVbPUw5TejRT1IZHd7bOh"
     },
     {
-      "added_at": "2026-12-07 17:05:01",
-      "album": {
-        "name": "Tubar\u00f5es (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3bkQySbqPTpts4A2bGFCAB"
-      },
-      "artists": [
-        {
-          "name": "Diego & Victor Hugo",
-          "url": "https://open.spotify.com/artist/3k68C6mNMJL6OaAdWeW2ZF"
-        },
-        {
-          "name": "Diego",
-          "url": "https://open.spotify.com/artist/7LhZFr6gyaW6KzVCMr40M8"
-        },
-        {
-          "name": "Victor Hugo",
-          "url": "https://open.spotify.com/artist/2l49kVAvFQsuOM2SGsq0Pz"
-        }
-      ],
-      "duration_ms": 162580,
-      "name": "Tubar\u00f5es - Ao Vivo",
-      "url": "https://open.spotify.com/track/6Emsu0BaMpG0ilZCRT8KHZ"
-    },
-    {
-      "added_at": "2026-12-07 17:05:01",
+      "added_at": "2026-12-11 03:00:21",
       "album": {
         "name": "Ilha do Arrocha, Vol. 1 (Ao Vivo)",
         "url": "https://open.spotify.com/album/5qjR3lMaqF61ZNQeWPhIMt"
@@ -1343,6 +1199,70 @@
       "duration_ms": 153721,
       "name": "Mega Hair - Ao Vivo",
       "url": "https://open.spotify.com/track/6ad36mVIDEoBOwhnlnjhcl"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "S\u00f3 A Galera Mesmo, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4E8wrXihHCovtT83b3qtce"
+      },
+      "artists": [
+        {
+          "name": "Matheus Fernandes",
+          "url": "https://open.spotify.com/artist/37mqXU98U5GmH5ZDtlHM1c"
+        },
+        {
+          "name": "NATTAN",
+          "url": "https://open.spotify.com/artist/1SXhEXzOTF7YeuQX59m7pT"
+        }
+      ],
+      "duration_ms": 142026,
+      "name": "Biquini de Croch\u00ea - Ao Vivo",
+      "url": "https://open.spotify.com/track/4MssRKwgZr40K0E7lcLCnb"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Pega Geral",
+        "url": "https://open.spotify.com/album/2ot9nbmYKK5bdTx0vGtdwX"
+      },
+      "artists": [
+        {
+          "name": "Viviane Batid\u00e3o",
+          "url": "https://open.spotify.com/artist/1p2aDZsmPNSKQynqjXN7Hj"
+        },
+        {
+          "name": "HITMAKER",
+          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
+        },
+        {
+          "name": "MC Nito",
+          "url": "https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw"
+        }
+      ],
+      "duration_ms": 137333,
+      "name": "Pega Geral",
+      "url": "https://open.spotify.com/track/5iwRVaMmbMqDCl6AEvyc7I"
+    },
+    {
+      "added_at": "2026-12-11 03:00:21",
+      "album": {
+        "name": "Vai e Volta",
+        "url": "https://open.spotify.com/album/6uf752rtMaDutasMvIW70o"
+      },
+      "artists": [
+        {
+          "name": "Tony Salles",
+          "url": "https://open.spotify.com/artist/65wb6r9GvL7JUySeWfDD9q"
+        },
+        {
+          "name": "Mari Fernandez",
+          "url": "https://open.spotify.com/artist/0BHm7qbh3ENxvXzkQAG7MP"
+        }
+      ],
+      "duration_ms": 184615,
+      "name": "Vai e Volta",
+      "url": "https://open.spotify.com/track/4i4VJUUed7pBUYyFx3Szkz"
     }
   ],
   "unique_name": "Puro Suco do Brasil",

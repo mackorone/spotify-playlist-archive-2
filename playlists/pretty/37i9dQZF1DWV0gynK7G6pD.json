@@ -1,1318 +1,50 @@
 {
-  "description": "Updated every Friday with the very best classical new releases. Cover:  Laurence Equilbey\n\n",
-  "num_followers": 760720,
+  "description": "Updated every Friday with the very best classical new releases. Cover:  Eldbj\u00f8rg Hemsing\n\n",
+  "num_followers": 760789,
   "original_name": "New Classical",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHs1N86BRhehfMTLlDOX8LFQmdRT",
+  "snapshot_id": "AAAAAHPInPKXp2tpY29og/3DWj2QLahC",
   "tracks": [
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Emilie Mayer: Piano Concerto: II. Un poco adagio",
-        "url": "https://open.spotify.com/album/00wwoO32AsEdb9IONlUpMS"
+        "name": "Impromptu Variation (After 6 Impromptus, Op. 5: No. 5 in B Minor)",
+        "url": "https://open.spotify.com/album/1XZX9r6uex9Ii9RX2e91nT"
       },
       "artists": [
         {
-          "name": "Emilie Mayer",
-          "url": "https://open.spotify.com/artist/4zkusum5eZdIObW4RHOkIh"
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
         },
         {
-          "name": "Laurence Equilbey",
-          "url": "https://open.spotify.com/artist/3UzPUByZ2mlcfGjh24HtUS"
+          "name": "Jan-Peter Kl\u00f6pfel",
+          "url": "https://open.spotify.com/artist/7fpQh1lgdWnKPcAVJHsl4h"
         },
         {
-          "name": "Insula orchestra",
-          "url": "https://open.spotify.com/artist/53SDbCQ26ICWOcZljJPfuh"
+          "name": "Eldbj\u00f8rg Hemsing",
+          "url": "https://open.spotify.com/artist/4M2W6hcJWi6Nrd3XelpO3F"
+        },
+        {
+          "name": "Oslo Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/5cp6B8bMNsXdQKgE6exdzx"
+        },
+        {
+          "name": "Gergely Madaras",
+          "url": "https://open.spotify.com/artist/3jiXjdEZDytG3lzR7HZYKc"
         }
       ],
-      "duration_ms": 410253,
-      "name": "Mayer: Piano Concerto in B-Flat Major: II. Un poco adagio",
-      "url": "https://open.spotify.com/track/0aN12e3L2i8GaT7FWZdAXI"
+      "duration_ms": 192453,
+      "name": "Impromptu Variation (After 6 Impromptus, Op. 5: No. 5 in B Minor)",
+      "url": "https://open.spotify.com/track/4EDwoOFsvJJReHJn1Aeu4x"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Beethoven: The Complete String Quartets \u2013 Vol. 1",
-        "url": "https://open.spotify.com/album/3fGeVIxMFLSxiLoUHV3TvV"
-      },
-      "artists": [
-        {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Quatuor Modigliani",
-          "url": "https://open.spotify.com/artist/2fbteiPyBVLs1bq9Vw6ucK"
-        }
-      ],
-      "duration_ms": 360040,
-      "name": "String Quartet No. 2 in G Major, Op. 18 No. 2: II. Adagio cantabile - Allegro",
-      "url": "https://open.spotify.com/track/1f3DwpmnqbRFga6RY6b0Ac"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Chopin: 24 Preludes, Op. 28: No. 15 in D-Flat Major \"Raindrop Prelude\"",
-        "url": "https://open.spotify.com/album/5Ynh3lRtXfqYQD8k8uB9OH"
-      },
-      "artists": [
-        {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
-        },
-        {
-          "name": "Tianyao Lyu",
-          "url": "https://open.spotify.com/artist/2iNguVBjticjYuPmhr39hj"
-        }
-      ],
-      "duration_ms": 378213,
-      "name": "24 Preludes, Op. 28: No. 15 in D-Flat Major \"Raindrop Prelude\"",
-      "url": "https://open.spotify.com/track/6ccunazEckI7vQv2tmGLED"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Arturo M\u00e1rquez: Danz\u00f3n No. 2 (Arr. for Violin and Piano by Arturo M\u00e1rquez)",
-        "url": "https://open.spotify.com/album/7woHgOHzXEN2nFWOeKmE0T"
-      },
-      "artists": [
-        {
-          "name": "Arturo M\u00e1rquez",
-          "url": "https://open.spotify.com/artist/6R2JGjQ4DM6iCPUAbhjnKZ"
-        },
-        {
-          "name": "Anne Akiko Meyers",
-          "url": "https://open.spotify.com/artist/3zwc3op5xOGjJSRjlALDlK"
-        },
-        {
-          "name": "Max Levinson",
-          "url": "https://open.spotify.com/artist/1L8ofoma4P0psv9M0ANzbP"
-        }
-      ],
-      "duration_ms": 617333,
-      "name": "Danz\u00f3n No. 2 (Arr. for Violin and Piano by Arturo M\u00e1rquez)",
-      "url": "https://open.spotify.com/track/16GfHuXDcY1j3a0oD0V9in"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Liszt: 5 Hungarian Folksongs, S. 245: No. 4, Beh! sok falut, beh! sok v\u00e1rost bej\u00e1rtam",
-        "url": "https://open.spotify.com/album/5yslySRMk5ieo5sUZwfy6q"
-      },
-      "artists": [
-        {
-          "name": "Franz Liszt",
-          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
-        },
-        {
-          "name": "Saskia Giorgini",
-          "url": "https://open.spotify.com/artist/6f0ZL3mEG76EVXcUk8eEXL"
-        }
-      ],
-      "duration_ms": 69707,
-      "name": "5 Hungarian Folksongs, S. 245: No. 4, Beh! sok falut, beh! sok v\u00e1rost bej\u00e1rtam",
-      "url": "https://open.spotify.com/track/3P72oDjtgi9qdjD6an1Y2I"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "T\u00e1rrega: Caprice arabe (Volubilis)",
-        "url": "https://open.spotify.com/album/70wL4AeLrDRggH94f1DBb5"
-      },
-      "artists": [
-        {
-          "name": "Francisco T\u00e1rrega",
-          "url": "https://open.spotify.com/artist/3cYz1jb3gzmFv2R0Dj3U2t"
-        },
-        {
-          "name": "Thibaut Garc\u00eda",
-          "url": "https://open.spotify.com/artist/6ZgXLDSjEsWxgYP8MeLS1t"
-        }
-      ],
-      "duration_ms": 319933,
-      "name": "T\u00e1rrega: Capricho \u00e1rabe",
-      "url": "https://open.spotify.com/track/2aOPiPdZ1fLXvENJDR1jzF"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Tchaikovsky: The Nutcracker, Act II",
-        "url": "https://open.spotify.com/album/3URjvQkUaWpQFEnH1eiwEq"
-      },
-      "artists": [
-        {
-          "name": "Pyotr Ilyich Tchaikovsky",
-          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
-        },
-        {
-          "name": "London Symphony Orchestra",
-          "url": "https://open.spotify.com/artist/5yxyJsFanEAuwSM5kOuZKc"
-        },
-        {
-          "name": "Sir Simon Rattle",
-          "url": "https://open.spotify.com/artist/4GQwgdcDQwqtcHICjUNndp"
-        }
-      ],
-      "duration_ms": 202653,
-      "name": "The Nutcracker, Op. 71, Act II: No. 12b, Divertissement. Coffee - Arabian Dance",
-      "url": "https://open.spotify.com/track/67jKPmS11amSEUbZV4qng5"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Song for Hope",
-        "url": "https://open.spotify.com/album/2D1p3Qe7vrsuQ9TfzpY6n9"
-      },
-      "artists": [
-        {
-          "name": "Alexis Ffrench",
-          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
-        }
-      ],
-      "duration_ms": 174571,
-      "name": "Song for Hope",
-      "url": "https://open.spotify.com/track/64QjD2Sg4X4ouodvWaizl6"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Crossroads",
-        "url": "https://open.spotify.com/album/3B3Z19OG6TRdjrQRjtknHu"
-      },
-      "artists": [
-        {
-          "name": "Fritz Kreisler",
-          "url": "https://open.spotify.com/artist/0HdNDZaNm7xLt18v9aWDfe"
-        },
-        {
-          "name": "Federico Colli",
-          "url": "https://open.spotify.com/artist/41QunmeFmLPn6MPOT2JIN6"
-        }
-      ],
-      "duration_ms": 245680,
-      "name": "Praeludium & Allegro in the Style of Pugnani (Arr. for Piano by Grigory Ginzburg)",
-      "url": "https://open.spotify.com/track/3JUst7apVhJ0F5k180aTwy"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Christmas Has a Beauty",
-        "url": "https://open.spotify.com/album/3wvbZd94q7K12EIqK6nHcJ"
-      },
-      "artists": [
-        {
-          "name": "Francis Poulenc",
-          "url": "https://open.spotify.com/artist/4IAWVxo2fpTBPn6k7GZ3eY"
-        },
-        {
-          "name": "Rosie Bennet",
-          "url": "https://open.spotify.com/artist/0kiQ1OKhXM3wmO6IGpJM7E"
-        }
-      ],
-      "duration_ms": 240866,
-      "name": "O Magnum Mysterium (Arr. for Guitar by Rosie Bennet)",
-      "url": "https://open.spotify.com/track/7ofxwMTLC4FSlzE0Oa0OMA"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Gulda: Play Piano Play: I. Moderato",
-        "url": "https://open.spotify.com/album/5LmecIJ2dv6moZhfD45hN7"
-      },
-      "artists": [
-        {
-          "name": "Friedrich Gulda",
-          "url": "https://open.spotify.com/artist/2sjOsPGCavFqNIgpCoy2hJ"
-        },
-        {
-          "name": "Yeol Eum Son",
-          "url": "https://open.spotify.com/artist/2QBjNinkTc5i8PLOYYlHsl"
-        }
-      ],
-      "duration_ms": 109186,
-      "name": "Play Piano Play: No. 1, Moderato",
-      "url": "https://open.spotify.com/track/0KqBJouWB5Kuzaed4QKSC0"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Monteverdi: S\u00ec dolce \u00e8'l tormento, SV 332 (Version for Cello, Theorbo and Basso Continuo by Christian-Pierre La Marca)",
-        "url": "https://open.spotify.com/album/450Ro4B0TduOCNFnQt7rwO"
-      },
-      "artists": [
-        {
-          "name": "Claudio Monteverdi",
-          "url": "https://open.spotify.com/artist/5iAhVgz6P8Nylxijb0C65v"
-        },
-        {
-          "name": "Christian-Pierre La Marca",
-          "url": "https://open.spotify.com/artist/5nRDtK82lHmYRXnKjAzI9j"
-        },
-        {
-          "name": "Thibault Roussel",
-          "url": "https://open.spotify.com/artist/7JxA06allM7VFr44gvzCH4"
-        },
-        {
-          "name": "Robin de Talhou\u00ebt",
-          "url": "https://open.spotify.com/artist/5GF4XxuyURpv9SfT2yXbTm"
-        }
-      ],
-      "duration_ms": 186493,
-      "name": "S\u00ec dolce \u00e8'l tormento, SV 332 - Theorbo and Basso Continuo by Christian-Pierre La Marca",
-      "url": "https://open.spotify.com/track/0oGjgeaLGUuxxTbAaxAM5j"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Histoires crois\u00e9es: France \u2013 Hong Kong",
-        "url": "https://open.spotify.com/album/67Lpcu5Lu1AZ4gxnLcDOay"
-      },
-      "artists": [
-        {
-          "name": "Hua Yanjun (Abing)",
-          "url": "https://open.spotify.com/artist/0WEw6eKPCsqEELp7gIX8iZ"
-        },
-        {
-          "name": "Trey Lee",
-          "url": "https://open.spotify.com/artist/2MqNUWdIdgw6RIu1DVBXvb"
-        },
-        {
-          "name": "Musicus Soloists Hong Kong",
-          "url": "https://open.spotify.com/artist/6xlDt0aBrpbmHYBinfUwpc"
-        },
-        {
-          "name": "Anna-Liisa Bezrodny",
-          "url": "https://open.spotify.com/artist/7DhYEUQC2x1ZBlG7OpHRa1"
-        }
-      ],
-      "duration_ms": 434000,
-      "name": "Erquan Yingyue - Arr. for cello & strings by Tam Yat-sing",
-      "url": "https://open.spotify.com/track/50Q69I6u9xjMWat8AC1wDp"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Beethoven: Piano Sonata No. 22 in F Major, Op. 54: II. Allegretto",
-        "url": "https://open.spotify.com/album/10Pl0Ukbe3UzhKYwm9IRmK"
-      },
-      "artists": [
-        {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Tanguy de Williencourt",
-          "url": "https://open.spotify.com/artist/2j31b8VuqHDIsGnGMvThiD"
-        }
-      ],
-      "duration_ms": 334626,
-      "name": "Piano Sonata No. 22 in F Major, Op. 54: II. Allegretto",
-      "url": "https://open.spotify.com/track/3PvzLyMzHMe3FzXXp44frl"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Crossing Borders 2",
-        "url": "https://open.spotify.com/album/3Ggw9liNvRq2l9nev03TCF"
-      },
-      "artists": [
-        {
-          "name": "Antonio Vivaldi",
-          "url": "https://open.spotify.com/artist/2QOIawHpSlOwXDvSqQ9YJR"
-        },
-        {
-          "name": "La Serenissima",
-          "url": "https://open.spotify.com/artist/15PIcAgtP1zCipRK3sniUN"
-        },
-        {
-          "name": "Adrian Chandler",
-          "url": "https://open.spotify.com/artist/7qJsLLT3iv2Uc0XbpnmEKz"
-        }
-      ],
-      "duration_ms": 233333,
-      "name": "Concerto for Violin, Strings & Continuo in B-Flat Major, RV 380: III. Allegro",
-      "url": "https://open.spotify.com/track/1a8oleYIBlg07XjhfmEGa1"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Liszt: Ann\u00e9es de p\u00e8lerinage II, Italie, S. 161: V. Sonetto 104 del Petrarca",
-        "url": "https://open.spotify.com/album/7oBEn4iCaKElkp6pXbMGmR"
-      },
-      "artists": [
-        {
-          "name": "Franz Liszt",
-          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
-        },
-        {
-          "name": "Stephen Hough",
-          "url": "https://open.spotify.com/artist/3G5zQYaRH9y6ruE4QnoITP"
-        }
-      ],
-      "duration_ms": 371666,
-      "name": "Ann\u00e9es de p\u00e8lerinage II, Italie, S. 161: V. Sonetto 104 del Petrarca",
-      "url": "https://open.spotify.com/track/0GyoPsVoSasgGtAuVi4ilI"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Zedginidze: Homage to Mozart, for Violin and String Orchestra",
-        "url": "https://open.spotify.com/album/7tNEDlaLbq0FPWbInYLSSa"
-      },
-      "artists": [
-        {
-          "name": "Tsotne Zedginidze",
-          "url": "https://open.spotify.com/artist/1XPaEuWc4CXw0aHSk9gOLs"
-        },
-        {
-          "name": "Lisa Batiashvili",
-          "url": "https://open.spotify.com/artist/7nstqHP5wRNlaUeSByC86I"
-        },
-        {
-          "name": "Kammerakademie Potsdam",
-          "url": "https://open.spotify.com/artist/3Xyr46anTBdukjErlpKfXH"
-        },
-        {
-          "name": "Fran\u00e7ois Leleux",
-          "url": "https://open.spotify.com/artist/2OmtnJTgdAAVVe6moOqecH"
-        }
-      ],
-      "duration_ms": 302671,
-      "name": "Homage to Mozart, for Violin and String Orchestra",
-      "url": "https://open.spotify.com/track/239Z3byt0IkGjmKN2lvGCk"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Symphonic Masterworks, Vol. 5 - Mozart: Symphonies Nos. 35 \u201cHaffner\u201d & 41 \u201cJupiter\u201d",
-        "url": "https://open.spotify.com/album/3qNPnZ4CFntqJPYDxEDSEC"
-      },
-      "artists": [
-        {
-          "name": "Wolfgang Amadeus Mozart",
-          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
-        },
-        {
-          "name": "Riccardo Muti",
-          "url": "https://open.spotify.com/artist/7silW8RiEOoLBgAg5JBCL1"
-        },
-        {
-          "name": "Orchestra Luigi Cherubini",
-          "url": "https://open.spotify.com/artist/2En6ZyXm253PlQTqavRKqx"
-        }
-      ],
-      "duration_ms": 558787,
-      "name": "Symphony No. 41 in C Major, K. 551 \u201cJupiter\u201d: IV. Molto allegro",
-      "url": "https://open.spotify.com/track/2wTNVXpsrzkvZbUFTULoIR"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "On The Nature Of Daylight",
-        "url": "https://open.spotify.com/album/0B3IFvLtNigHMLC3Xyoydp"
-      },
-      "artists": [
-        {
-          "name": "Pl\u00ednio Fernandes",
-          "url": "https://open.spotify.com/artist/0FK16dJDaoLTqNO9YhawG8"
-        }
-      ],
-      "duration_ms": 331762,
-      "name": "On The Nature Of Daylight (Arr. Assad for Guitar)",
-      "url": "https://open.spotify.com/track/3djXXIF4ktdUomlMT1DGHS"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Adams: \"Visions fugitives\": song without words",
-        "url": "https://open.spotify.com/album/1Y1X64wZyasfSOgtjijiwF"
-      },
-      "artists": [
-        {
-          "name": "John Adams",
-          "url": "https://open.spotify.com/artist/35OhI7DSls022v9Bz9r0VZ"
-        },
-        {
-          "name": "V\u00edkingur \u00d3lafsson",
-          "url": "https://open.spotify.com/artist/0iqgjl0OG3z53PZVIB7ZyD"
-        }
-      ],
-      "duration_ms": 431140,
-      "name": "\"Visions fugitives\": song without words",
-      "url": "https://open.spotify.com/track/3qf7Y1LZ5FtCS4DzwlDuRk"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Haydn: Symphony No. 45 in F-Sharp Minor, Hob.I:45 \"Farewell\" \u2013 III. Minuet. Allegretto",
-        "url": "https://open.spotify.com/album/2FwBmoS1HkqM84HbPRyqD8"
-      },
-      "artists": [
-        {
-          "name": "Joseph Haydn",
-          "url": "https://open.spotify.com/artist/656RXuyw7CE0dtjdPgjJV6"
-        },
-        {
-          "name": "K\u00f6lner Akademie",
-          "url": "https://open.spotify.com/artist/2EuaWz2LnVKvUcygvMhBnw"
-        },
-        {
-          "name": "Michael Alexander Willens",
-          "url": "https://open.spotify.com/artist/57Gzkes3RHKDd60RYVEEGL"
-        }
-      ],
-      "duration_ms": 201880,
-      "name": "Symphony No. 45 in F-Sharp Minor, Hob.I:45 \"Farewell\": III. Minuet. Allegretto",
-      "url": "https://open.spotify.com/track/1N9WKhOg3REFE7RTG0YurG"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "The Violin Dances \u2013 The Nutcracker",
-        "url": "https://open.spotify.com/album/3JvxDd6UdGThA8hdmsr5AC"
-      },
-      "artists": [
-        {
-          "name": "Pyotr Ilyich Tchaikovsky",
-          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
-        },
-        {
-          "name": "Maya Magub",
-          "url": "https://open.spotify.com/artist/1oGX73DWQVzJ5BcNDd9hG2"
-        },
-        {
-          "name": "Matthew Schellhorn",
-          "url": "https://open.spotify.com/artist/7IsuoO5SQiZu9GsGLv1QaP"
-        }
-      ],
-      "duration_ms": 224000,
-      "name": "The Nutcracker Suite, Op. 71a: IId. Arabian Dance \"Coffee\" (Arr. for Violin and Piano by Maya Magub)",
-      "url": "https://open.spotify.com/track/1kEGbdez1p1vGK9SkMVdxO"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Winterhauch",
-        "url": "https://open.spotify.com/album/4L6EfE9XxCKybxsSqxtFEE"
-      },
-      "artists": [
-        {
-          "name": "Caf\u00e9 del Mundo",
-          "url": "https://open.spotify.com/artist/6Vaar3GSj3czeE9EtOrKUJ"
-        }
-      ],
-      "duration_ms": 249873,
-      "name": "What Child Is This",
-      "url": "https://open.spotify.com/track/0bWGSdF26Z1EVbSxn0GBrp"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Ropartz: Jeune filles: V. La capricieuse",
-        "url": "https://open.spotify.com/album/2h11TrSTNhdN2ekvVAxSv2"
-      },
-      "artists": [
-        {
-          "name": "Guy Ropartz",
-          "url": "https://open.spotify.com/artist/5dPR5LYM2CxXWlZGwntQ5C"
-        },
-        {
-          "name": "Martin Jones",
-          "url": "https://open.spotify.com/artist/1VzJXXVXsYbEK773GWSoND"
-        }
-      ],
-      "duration_ms": 155000,
-      "name": "Jeune filles: V. La capricieuse",
-      "url": "https://open.spotify.com/track/3e4DDlPznw2iH9Bhq8UUCY"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Home",
-        "url": "https://open.spotify.com/album/3ZYrdtX0JgWburm7XOHj2P"
-      },
-      "artists": [
-        {
-          "name": "Florian Christl",
-          "url": "https://open.spotify.com/artist/4yanWaefFUJnIUV0aITdvV"
-        }
-      ],
-      "duration_ms": 176177,
-      "name": "Home",
-      "url": "https://open.spotify.com/track/0G8k0iX4CHPJlEnQSajWuf"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Hahn: Les Cygnes (Version for Voice, Cello and Guitar by Gabriel Bianco)",
-        "url": "https://open.spotify.com/album/2Fr9LVnPZqgQjiWHwhCYkY"
-      },
-      "artists": [
-        {
-          "name": "Reynaldo Hahn",
-          "url": "https://open.spotify.com/artist/6Eu8djOGFxGaykaqJlbzEf"
-        },
-        {
-          "name": "Marina Viotti",
-          "url": "https://open.spotify.com/artist/79i3gkVE8U1ff8X4TRX7y4"
-        },
-        {
-          "name": "Gabriel Bianco",
-          "url": "https://open.spotify.com/artist/1LtxVQvpgmHffiFkbm4hYb"
-        },
-        {
-          "name": "Leonard Disselhorst",
-          "url": "https://open.spotify.com/artist/2CCxVOtwgNynkwVJipLCpC"
-        }
-      ],
-      "duration_ms": 244506,
-      "name": "Les cygnes - Cello and Guitar by Gabriel Bianco",
-      "url": "https://open.spotify.com/track/1P1uokZUwwAXgLBGy6wduI"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "ANDY",
-        "url": "https://open.spotify.com/album/5d0MVVTNXO5f31V2dbVorf"
-      },
-      "artists": [
-        {
-          "name": "Thibault Cauvin",
-          "url": "https://open.spotify.com/artist/6d81rjlV6r9u8qPMAjavRV"
-        }
-      ],
-      "duration_ms": 323304,
-      "name": "ANDY",
-      "url": "https://open.spotify.com/track/3Uw3yLB3XPDwE3h7Cje8FR"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Schlichte Weisen, Op. 76: No. 52, Mary's Cradle Song",
-        "url": "https://open.spotify.com/album/6eFDBAzFE0cmuuEtNFZqi9"
-      },
-      "artists": [
-        {
-          "name": "Max Reger",
-          "url": "https://open.spotify.com/artist/2qpchAUtJNY45rG7auwQgz"
-        },
-        {
-          "name": "The Girl Choristers of Merton College, Oxford",
-          "url": "https://open.spotify.com/artist/2tqULuvEn42IitDEfnPeUh"
-        },
-        {
-          "name": "Benjamin Nicholas",
-          "url": "https://open.spotify.com/artist/1JGGawPzxXW8e6AM6agKNx"
-        },
-        {
-          "name": "Oxford Contemporary Sinfonia",
-          "url": "https://open.spotify.com/artist/69NmDOjJ3ApudTKfPz2gyl"
-        }
-      ],
-      "duration_ms": 124803,
-      "name": "Schlichte Weisen, Op. 76: No. 52, Mary's Cradle Song",
-      "url": "https://open.spotify.com/track/1RjfElp14Ln5b2t76cSvfx"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Ascending",
-        "url": "https://open.spotify.com/album/7x53b23Ed7lPygKFfEgQmb"
-      },
-      "artists": [
-        {
-          "name": "Felix Hans Vermeirsch",
-          "url": "https://open.spotify.com/artist/5Y12d2L1e1Rlk4AtJiTgFt"
-        },
-        {
-          "name": "Dominik Wagner",
-          "url": "https://open.spotify.com/artist/2ammHSL7orFukDZ9J78coP"
-        },
-        {
-          "name": "Lauma Skride",
-          "url": "https://open.spotify.com/artist/2li0Ad2EyB2oyqCMtuBdvz"
-        }
-      ],
-      "duration_ms": 236953,
-      "name": "Ascending",
-      "url": "https://open.spotify.com/track/389lt7CuAQ2xmoGA6nc4vU"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "David: Les quatre saisons (Excerpts)",
-        "url": "https://open.spotify.com/album/1sh83z7aZ7qavwxIAL0WSX"
-      },
-      "artists": [
-        {
-          "name": "F\u00e9licien David",
-          "url": "https://open.spotify.com/artist/1YoZTZy3ByTo8b3mMLKsU6"
-        },
-        {
-          "name": "Kurpf\u00e4lzisches Kammerorchester",
-          "url": "https://open.spotify.com/artist/1B192t7Nmz0wFzdjf8wbVT"
-        },
-        {
-          "name": "Paul Meyer",
-          "url": "https://open.spotify.com/artist/31rALqMKxBY8SoTJhNwJhn"
-        }
-      ],
-      "duration_ms": 390110,
-      "name": "Les quatre saisons: No. 2, Soir\u00e9e d'\u00e9t\u00e9: I. Adagio espressivo",
-      "url": "https://open.spotify.com/track/43yY0EaJezUikcJSuALb79"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "From Elise",
-        "url": "https://open.spotify.com/album/2IsF7bmLy3TzN7eITRVZPX"
-      },
-      "artists": [
-        {
-          "name": "Marina Baranova",
-          "url": "https://open.spotify.com/artist/01nevKNRkYwwRvEkA2LUQi"
-        }
-      ],
-      "duration_ms": 228381,
-      "name": "From Elise",
-      "url": "https://open.spotify.com/track/3LQS48amc3JxSXAmCoSScW"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Valley for Chamber Orchestra",
-        "url": "https://open.spotify.com/album/0RwmA2tdjPB9AwtNixoIjs"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Marcondes",
-          "url": "https://open.spotify.com/artist/2mD77cPDGmHGBrJoSa5fS5"
-        }
-      ],
-      "duration_ms": 195771,
-      "name": "Mantiqueira and Sea",
-      "url": "https://open.spotify.com/track/2XEQxmQo6ZLnVmdfJ38PBt"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Ravel: \u00c0 la mani\u00e8re de Borodine, M. 63: No. 1",
-        "url": "https://open.spotify.com/album/0oD1PUwMYY9qo6nw3LNMk8"
-      },
-      "artists": [
-        {
-          "name": "Maurice Ravel",
-          "url": "https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY"
-        },
-        {
-          "name": "Giovanni Umberto Battel",
-          "url": "https://open.spotify.com/artist/4Td2eaE5IAd7otneAIOToo"
-        }
-      ],
-      "duration_ms": 108863,
-      "name": "\u00c0 la mani\u00e8re de Borodine, M. 63: No. 1",
-      "url": "https://open.spotify.com/track/0l8CUlF14smjgwUvLDc7oY"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Pachelbel: Magnificat III",
-        "url": "https://open.spotify.com/album/7BBCzokVH6RsmcoOn0Qwaj"
-      },
-      "artists": [
-        {
-          "name": "Johann Pachelbel",
-          "url": "https://open.spotify.com/artist/62TD7509VQIxUe4WpwO0s3"
-        },
-        {
-          "name": "Himlische Cantorey",
-          "url": "https://open.spotify.com/artist/4HDFuftm38FiD1fkc1gbYx"
-        },
-        {
-          "name": "Hofkapelle Schloss Seehaus",
-          "url": "https://open.spotify.com/artist/3BRn5N8R2mV5hQCJnBczwj"
-        },
-        {
-          "name": "Jan Kobow",
-          "url": "https://open.spotify.com/artist/0Yn468tSIsDATfHXkFmUoC"
-        }
-      ],
-      "duration_ms": 245664,
-      "name": "Deus in adiutorium in D Major, PWV 1404: IV. Sicut erat in principio",
-      "url": "https://open.spotify.com/track/2C81xhcVCcMhY67MEYcCLg"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Clara Schumann: Three Romances for Violin and Piano, Op. 22: II Allegretto. Mit zartem Vortrage",
-        "url": "https://open.spotify.com/album/5okfbtUJgKsDoRQiLjlGGM"
-      },
-      "artists": [
-        {
-          "name": "Clara Schumann",
-          "url": "https://open.spotify.com/artist/2yzaWNFV3cxmcRZtwtr5WC"
-        },
-        {
-          "name": "Juan Mar\u00eda Braceras",
-          "url": "https://open.spotify.com/artist/6QMqWPu9G70tpWIb54FJAE"
-        },
-        {
-          "name": "Dana Ciocarlie",
-          "url": "https://open.spotify.com/artist/0x2egwmnxwXkxKBOKSQKhZ"
-        }
-      ],
-      "duration_ms": 173053,
-      "name": "Three Romances for Violin and Piano, Op. 22: II. Allegretto. Mit zartem Vortrage",
-      "url": "https://open.spotify.com/track/74cGjslOvGypoj7zCPT1IG"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Christmas with The King's Men",
-        "url": "https://open.spotify.com/album/3HTTJ1s50g3ZChLGiqfxp3"
-      },
-      "artists": [
-        {
-          "name": "Jule Styne",
-          "url": "https://open.spotify.com/artist/3vAPM1qiCuClMH5DNbAgtC"
-        },
-        {
-          "name": "The King's Men, Cambridge",
-          "url": "https://open.spotify.com/artist/1bHaJCM1VLwPIn88qLq67O"
-        },
-        {
-          "name": "Alexander Winnifrith",
-          "url": "https://open.spotify.com/artist/3OScLRYTMn6b7701jGZI8F"
-        },
-        {
-          "name": "Tom Pickard",
-          "url": "https://open.spotify.com/artist/72m32Hj89jw8u1ne5215b8"
-        },
-        {
-          "name": "Joshua Dennis",
-          "url": "https://open.spotify.com/artist/2XzzjFVhQcy6YOb4VLn8rq"
-        },
-        {
-          "name": "Harry Gant",
-          "url": "https://open.spotify.com/artist/1bFTT9vYv9VAVhJIjCxL97"
-        },
-        {
-          "name": "Ben Thurlow",
-          "url": "https://open.spotify.com/artist/2m6zU3BBM3X9EHCUts20kP"
-        },
-        {
-          "name": "William Rodgers",
-          "url": "https://open.spotify.com/artist/25tMAYI1AcozgTYZq9xYpo"
-        }
-      ],
-      "duration_ms": 174013,
-      "name": "Let It Snow! (Arr. for Vocal Ensemble by Owen Elsley)",
-      "url": "https://open.spotify.com/track/0cvTWFUf3obdPbJhnLNEes"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Mozart: Die Zauberfl\u00f6te, KV 620 (Arr. for String Quartet)",
-        "url": "https://open.spotify.com/album/3Scn4fSUKdKuO8Js4MHis2"
-      },
-      "artists": [
-        {
-          "name": "Wolfgang Amadeus Mozart",
-          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
-        },
-        {
-          "name": "Ars Antiqua Austria",
-          "url": "https://open.spotify.com/artist/51vN9buYcY05AYqm2vlpwd"
-        },
-        {
-          "name": "Gunar Letzbor",
-          "url": "https://open.spotify.com/artist/5eNgx0bYXtdQVLQEzH2qw6"
-        }
-      ],
-      "duration_ms": 187840,
-      "name": "Die Zauberfl\u00f6te, KV 620 (Arr. for String Quartet): Der Vogelf\u00e4nger bin ich ja",
-      "url": "https://open.spotify.com/track/1CiSutc0VQyaywyLWzIjB8"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "24 Preludes, Op. 28: No. 7 in A Major. Andantino",
-        "url": "https://open.spotify.com/album/4XW5CjobvAcrOQE4Pt6u0n"
-      },
-      "artists": [
-        {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
-        },
-        {
-          "name": "David Khrikuli",
-          "url": "https://open.spotify.com/artist/6PTfS4sKykoaKigUMT4Kjs"
-        }
-      ],
-      "duration_ms": 38720,
-      "name": "24 Preludes, Op. 28: No. 7 in A Major. Andantino",
-      "url": "https://open.spotify.com/track/7BdnbzpU1uXqgZLKOWGfNl"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Louis Glass: Symphony No. 2 in C Minor, Op. 28 & Episodes from H.C. Andersen's Fairy-Tale \"The Elf Hill\", Op. 67",
-        "url": "https://open.spotify.com/album/1gKuiRnPcFYaffb9KEvGYZ"
-      },
-      "artists": [
-        {
-          "name": "Louis Glass",
-          "url": "https://open.spotify.com/artist/2auwaSid4ZHVqorBocPGyk"
-        },
-        {
-          "name": "Staatsorchester Rheinische Philharmonie",
-          "url": "https://open.spotify.com/artist/3LAco04qVwPlKbZb2Dd677"
-        },
-        {
-          "name": "Daniel Raiskin",
-          "url": "https://open.spotify.com/artist/1lSZs0Q7lOGujWeSizY37A"
-        }
-      ],
-      "duration_ms": 583474,
-      "name": "Symphony No. 2 in C Minor, Op. 28: II. Presto",
-      "url": "https://open.spotify.com/track/3XdcUTsH1upBc7Q2cMW99Y"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Rewired Music",
-        "url": "https://open.spotify.com/album/7hNcswy82DGuCco5T2RibQ"
-      },
-      "artists": [
-        {
-          "name": "Clara Schumann",
-          "url": "https://open.spotify.com/artist/2yzaWNFV3cxmcRZtwtr5WC"
-        },
-        {
-          "name": "Anna Kondrashina",
-          "url": "https://open.spotify.com/artist/2NR5rDIQBmlWiURZfsc8gu"
-        },
-        {
-          "name": "Pavel Timofeyevsky",
-          "url": "https://open.spotify.com/artist/3tIIOCCJb42oWcCoEc9asw"
-        }
-      ],
-      "duration_ms": 164026,
-      "name": "Three Romances for Violin and Piano, Op. 22 (Arr. for Flute and Piano by A. Kondrashina/P. Timofeyevsky): I. Andante",
-      "url": "https://open.spotify.com/track/2rdJx57T9TGzpW9daUCDhI"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Danzi, Martines & Mozart: Works for Winds & Keyboard",
-        "url": "https://open.spotify.com/album/2wC4ARtjoxJ3TxmGz24YrV"
-      },
-      "artists": [
-        {
-          "name": "Wolfgang Amadeus Mozart",
-          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
-        },
-        {
-          "name": "Die Freitagsakademie",
-          "url": "https://open.spotify.com/artist/4wY9b2lZXScIREnjdtxaLr"
-        },
-        {
-          "name": "Edoardo Torbianelli",
-          "url": "https://open.spotify.com/artist/5IKFHA9msiBB2rZi4Guex9"
-        }
-      ],
-      "duration_ms": 346552,
-      "name": "Quintet for Winds & Piano in E-Flat Major, K. 452: III. Allegretto",
-      "url": "https://open.spotify.com/track/5OtCa6jSNW2c1dp9podyJH"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Transatlantic Echoes",
-        "url": "https://open.spotify.com/album/0pcVGpbCjuWgx4IX8XPN8L"
-      },
-      "artists": [
-        {
-          "name": "Ennio Morricone",
-          "url": "https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C"
-        },
-        {
-          "name": "Caroline Fauchet",
-          "url": "https://open.spotify.com/artist/0rcCyv7nV7qwXGES9cht41"
-        },
-        {
-          "name": "Beno\u00eet d'Hau",
-          "url": "https://open.spotify.com/artist/5UM1H9z2utQYpE3dBzd9ZN"
-        }
-      ],
-      "duration_ms": 170537,
-      "name": "La Califfa - Arr. for Trumpet & Piano by Benoit d'Hau",
-      "url": "https://open.spotify.com/track/0MQFyAhFDxau8uc3zghzVe"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "If I Ever Become A Great Man...",
-        "url": "https://open.spotify.com/album/2q0VeIgvLwvG2nhsJ1fkpl"
-      },
-      "artists": [
-        {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Cristian Sandrin",
-          "url": "https://open.spotify.com/artist/05QRJhCzyQtdyE0HOJjkwe"
-        }
-      ],
-      "duration_ms": 408490,
-      "name": "Piano Sonata No. 3 in C Major, Op. 2 No. 3: II. Adagio",
-      "url": "https://open.spotify.com/track/5AJwWNh0QogdqwHiCJtAI0"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Villancicos (Arr. for Guitar by Mirta Alvarez)",
-        "url": "https://open.spotify.com/album/6nID01l3aZop6C2NXOPaAJ"
-      },
-      "artists": [
-        {
-          "name": "Anonymous",
-          "url": "https://open.spotify.com/artist/1wiiEIpsdhd8L0aTfMkrH4"
-        },
-        {
-          "name": "Mirta Alvarez",
-          "url": "https://open.spotify.com/artist/4zEFyJWmosnx8lZKfy8EkZ"
-        }
-      ],
-      "duration_ms": 161440,
-      "name": "Villancicos (Arr. for Guitar by Mirta Alvarez)",
-      "url": "https://open.spotify.com/track/1RAf2SH0pbWHFex76WTECT"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Opus 2 for String Quartet",
-        "url": "https://open.spotify.com/album/4X5lmqglUMEhO7q8S6Mqmk"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Marcondes",
-          "url": "https://open.spotify.com/artist/2mD77cPDGmHGBrJoSa5fS5"
-        },
-        {
-          "name": "Access Core",
-          "url": "https://open.spotify.com/artist/3UtKt7ISVnKHv8WjofHn3D"
-        }
-      ],
-      "duration_ms": 179434,
-      "name": "Epigram No. 11",
-      "url": "https://open.spotify.com/track/1JvAKcm7ugTNel4iW3iD1Y"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "BEAUTY",
-        "url": "https://open.spotify.com/album/0fiZ2Xco7Xj7ghO0Ts1wwS"
-      },
-      "artists": [
-        {
-          "name": "Takiaya Reed",
-          "url": "https://open.spotify.com/artist/7kWvvSsMTfTdSpZxBSMcbE"
-        },
-        {
-          "name": "Divide And Dissolve",
-          "url": "https://open.spotify.com/artist/4YmPo9Zke9OYNmV5WW7CMS"
-        }
-      ],
-      "duration_ms": 324520,
-      "name": "BEAUTY",
-      "url": "https://open.spotify.com/track/5z9XktYwxAuwvFlMGDSoSO"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Beethoven: Complete String Quartets",
-        "url": "https://open.spotify.com/album/2M2fwgs8QKhEon6mma3mTW"
-      },
-      "artists": [
-        {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Kamus Quartet",
-          "url": "https://open.spotify.com/artist/7dP2RQQ3stP7aMb04iXJzR"
-        }
-      ],
-      "duration_ms": 370013,
-      "name": "String Quartet No. 14 in C-Sharp Minor, Op. 131: VII. Allegro",
-      "url": "https://open.spotify.com/track/5UtOLWvJr5dXWExMydgPEj"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Schubert: 4 Impromptus, Op. 90, D. 899: No. 4 in A-Flat Major, Allegretto",
-        "url": "https://open.spotify.com/album/5s5atKYfYVDW0ft0C3fsj0"
-      },
-      "artists": [
-        {
-          "name": "Franz Schubert",
-          "url": "https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP"
-        },
-        {
-          "name": "Aleyson Scopel",
-          "url": "https://open.spotify.com/artist/5nZXMXyaCFhV0MU1t23gtq"
-        }
-      ],
-      "duration_ms": 469693,
-      "name": "4 Impromptus, Op. 90, D. 899: No. 4 in A-Flat Major, Allegretto",
-      "url": "https://open.spotify.com/track/13RwVGCaKosYvQzkp8Vtlc"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Incanto",
-        "url": "https://open.spotify.com/album/3OB01vHLgDvx3lRCCIb7sU"
-      },
-      "artists": [
-        {
-          "name": "Giuseppe Verdi",
-          "url": "https://open.spotify.com/artist/1JOQXgYdQV2yfrhewqx96o"
-        },
-        {
-          "name": "Camila Titinger",
-          "url": "https://open.spotify.com/artist/1cGzsmS3x3JDqVukEF7GUi"
-        },
-        {
-          "name": "Moravian Philharmonic Olomouc",
-          "url": "https://open.spotify.com/artist/7elspX9U85hAshzSdEwICs"
-        },
-        {
-          "name": "Peter Valentovi\u010d",
-          "url": "https://open.spotify.com/artist/4BaySlByesv639iMH27MEW"
-        }
-      ],
-      "duration_ms": 274608,
-      "name": "Otello: Ave Maria",
-      "url": "https://open.spotify.com/track/3QdxqMrmU8e8t0QqdGcwl0"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "A Christmas Meditation No. 2",
-        "url": "https://open.spotify.com/album/02yB1rptn4ToDwTRmw5xpw"
-      },
-      "artists": [
-        {
-          "name": "Goldb\u00e6k",
-          "url": "https://open.spotify.com/artist/2CxGH13O1qZqOnfxsvF4qO"
-        }
-      ],
-      "duration_ms": 211287,
-      "name": "A Christmas Meditation No. 2",
-      "url": "https://open.spotify.com/track/0WqJWdIUM8XIHkyIjOnhG1"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Kinetic Etudes",
-        "url": "https://open.spotify.com/album/0JnTkBY63ZlvSBPTUsQCJo"
-      },
-      "artists": [
-        {
-          "name": "Karhik Subramany",
-          "url": "https://open.spotify.com/artist/4FvH8KniJS4DOlGf40kuD4"
-        },
-        {
-          "name": "Karthik Subramany",
-          "url": "https://open.spotify.com/artist/0aU3cqtaIrxBAgQDaSwO7f"
-        }
-      ],
-      "duration_ms": 180960,
-      "name": "Cascades in Motion",
-      "url": "https://open.spotify.com/track/3psJhGTX1tSaVWop0k8Q6M"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Schumann: M\u00e4rchenbilder, Op. 113 (Transc. by Joshua Hyde for Saxophone and Piano), IV. Langsam, mit melancholischen Ausdruck",
-        "url": "https://open.spotify.com/album/7ckjk6UKyfSVOL6SNBhdxF"
-      },
-      "artists": [
-        {
-          "name": "Robert Schumann",
-          "url": "https://open.spotify.com/artist/2UqjDAXnDxejEyE0CzfUrZ"
-        },
-        {
-          "name": "Joshua Hyde",
-          "url": "https://open.spotify.com/artist/2vj92gzNdEsnMvkCymBEa4"
-        },
-        {
-          "name": "Antoine Alerini",
-          "url": "https://open.spotify.com/artist/1HtOZ8G03NekkBykkNNSLx"
-        }
-      ],
-      "duration_ms": 324573,
-      "name": "M\u00e4rchenbilder, Op. 113 (Transc. by Joshua Hyde for Saxophone and Piano): IV. Langsam, mit melancholischen Ausdruck",
-      "url": "https://open.spotify.com/track/1KufbotBVWFXjZ5kVjQHGO"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Nicholas Michael Smith: Love, Friendship and Longing",
-        "url": "https://open.spotify.com/album/4fdLNFnaSpVJFl6zCmwC9O"
-      },
-      "artists": [
-        {
-          "name": "Nicholas Michael Smith",
-          "url": "https://open.spotify.com/artist/65jsuPPQt94tyUhRUaAL5v"
-        },
-        {
-          "name": "Mimi Doulton",
-          "url": "https://open.spotify.com/artist/2XU7XlQ9QZUGaiDuuDj4yY"
-        },
-        {
-          "name": "Susan Legg",
-          "url": "https://open.spotify.com/artist/2nE4kCwsV3BO0huVspluOj"
-        },
-        {
-          "name": "Ben Hancox-Lachman",
-          "url": "https://open.spotify.com/artist/2hoO73f15vaLnw1UiGvJ58"
-        },
-        {
-          "name": "Christopher Foster",
-          "url": "https://open.spotify.com/artist/2LVgJKYfNiVNeLKHZUF1SP"
-        },
-        {
-          "name": "Shen Yue",
-          "url": "https://open.spotify.com/artist/7qDhD73DHhEbg1Ue5rE3kU"
-        },
-        {
-          "name": "William Hancox",
-          "url": "https://open.spotify.com/artist/0nFqKSYRRWpB3kUOwvb0dl"
-        }
-      ],
-      "duration_ms": 139213,
-      "name": "Love, Friendship and Longing: No. 9, Alone with No-One in Sight",
-      "url": "https://open.spotify.com/track/2EgmKee229SFINKIwPaQSd"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Suite bergamasque, L. 75: III. Clair de lune",
-        "url": "https://open.spotify.com/album/32KFDM6BawHznXozbsIeIA"
-      },
-      "artists": [
-        {
-          "name": "Claude Debussy",
-          "url": "https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP"
-        },
-        {
-          "name": "Elisabeth Guang",
-          "url": "https://open.spotify.com/artist/1HMRzUfLdKxqnChQfsS6dQ"
-        }
-      ],
-      "duration_ms": 354062,
-      "name": "Suite bergamasque, L. 75: III. Clair de lune",
-      "url": "https://open.spotify.com/track/2qhf9FLdaNXvKKWoBYaBkF"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "My Legacy, l'Oboe Moderno",
-        "url": "https://open.spotify.com/album/5Eb7Derqvdb2kICsK6aWkd"
-      },
-      "artists": [
-        {
-          "name": "Francis Poulenc",
-          "url": "https://open.spotify.com/artist/4IAWVxo2fpTBPn6k7GZ3eY"
-        },
-        {
-          "name": "Diego Dini Ciacci",
-          "url": "https://open.spotify.com/artist/6HZJxHdzzIn0JSKle8TnfL"
-        },
-        {
-          "name": "Sabrina Reale",
-          "url": "https://open.spotify.com/artist/7kVzqIXGzZPmgig10W8YD8"
-        }
-      ],
-      "duration_ms": 295920,
-      "name": "Oboe Sonata, FP 185: I. El\u00e9gie",
-      "url": "https://open.spotify.com/track/3te7PtjUupxSklI4swC2oR"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Merry Christmas, Mr. Lawrence (Arr. for Saxophone Quartet by Kebyart)",
-        "url": "https://open.spotify.com/album/6Lrl51HzafNCkcZAdKjBR9"
-      },
-      "artists": [
-        {
-          "name": "Ryuichi Sakamoto",
-          "url": "https://open.spotify.com/artist/1tcgfoMTT1szjUeaikxRjA"
-        },
-        {
-          "name": "Kebyart",
-          "url": "https://open.spotify.com/artist/4jpS6AbghbYWfsr37QAYaM"
-        }
-      ],
-      "duration_ms": 235233,
-      "name": "Merry Christmas, Mr. Lawrence (Arr. for Saxophone Quartet by Kebyart)",
-      "url": "https://open.spotify.com/track/1umdSn4kBZKhjcLyNLeRz2"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Beethoven: Sonata No. 11 in B-Flat Major, Op. 22",
-        "url": "https://open.spotify.com/album/4N3OAOROVnQWT6f9C7ncER"
-      },
-      "artists": [
-        {
-          "name": "Ludwig van Beethoven",
-          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
-        },
-        {
-          "name": "Moritz Winkelmann",
-          "url": "https://open.spotify.com/artist/61gfMMupL5N4AlhsWgdGbA"
-        }
-      ],
-      "duration_ms": 444000,
-      "name": "Piano Sonata No. 11 in B-flat Major, Op. 22: I. Allegro con brio",
-      "url": "https://open.spotify.com/track/5D3tTX6W4LnEcoynh0JOu4"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Anton Bruckner: 6. Sinfonie in A-Dur (Edition Badische Staatskapelle)",
-        "url": "https://open.spotify.com/album/2JqqIRc4gCiVLroa0cTOYJ"
-      },
-      "artists": [
-        {
-          "name": "Anton Bruckner",
-          "url": "https://open.spotify.com/artist/2bM3j1JQWBkmzuoZKu4zj2"
-        },
-        {
-          "name": "Badische Staatskapelle",
-          "url": "https://open.spotify.com/artist/6HVTV8A4zkTSc7BWgRZ1Qe"
-        },
-        {
-          "name": "Georg Fritzsch",
-          "url": "https://open.spotify.com/artist/7812pfLcKVIP8snDa4vMnR"
-        }
-      ],
-      "duration_ms": 919973,
-      "name": "6. Sinfonie in A Major, WAB 106: I. Majestoso",
-      "url": "https://open.spotify.com/track/4orgKCYrrOBQoXM92KtTFi"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "J.S. Bach: The Well-Tempered Clavier, Book I: Prelude in C Major, BWV 846",
-        "url": "https://open.spotify.com/album/5NpgqsxQOeXAX4mPnN0M7d"
+        "name": "J.S. Bach: Flute Sonata in E Minor, BWV 1034: III. Andante (Arr. Sowicz for Flute & Guitar)",
+        "url": "https://open.spotify.com/album/7eGCj3xnoCszLzX7TphfsN"
       },
       "artists": [
         {
@@ -1320,239 +52,23 @@
           "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
         },
         {
-          "name": "Alessandro Deljavan",
-          "url": "https://open.spotify.com/artist/60YDZf6o3FXnne3f6rlxHM"
+          "name": "Jeehee Han",
+          "url": "https://open.spotify.com/artist/1GE8P7UNvyPVBhAO1PtCXJ"
+        },
+        {
+          "name": "Pl\u00ednio Fernandes",
+          "url": "https://open.spotify.com/artist/0FK16dJDaoLTqNO9YhawG8"
         }
       ],
-      "duration_ms": 161821,
-      "name": "The Well-Tempered Clavier, Book I: Prelude in C Major, BWV 846",
-      "url": "https://open.spotify.com/track/4bwVoJ2qnsyFytH4OWnQQq"
+      "duration_ms": 209444,
+      "name": "Flute Sonata in E Minor, BWV 1034: III. Andante (Arr. Sowicz for Flute & Guitar)",
+      "url": "https://open.spotify.com/track/60UdVlGMg2f20heeJHR4IG"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Prelude and Sth for Clarinet Quartet",
-        "url": "https://open.spotify.com/album/5R66aDiGr7oVIg3ewFkMpP"
-      },
-      "artists": [
-        {
-          "name": "Tasos Kyranastasis",
-          "url": "https://open.spotify.com/artist/38Jek0SYSZDll636fIK06y"
-        }
-      ],
-      "duration_ms": 218500,
-      "name": "Prelude and Sth for Clarinet Quartet",
-      "url": "https://open.spotify.com/track/3TzhkSSKlucJnz6Giu8MQS"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Emma Lou Diemer: Complete Sonatas and Seven Etudes for Piano",
-        "url": "https://open.spotify.com/album/1LsAwypyMzGqrC4k1IddCz"
-      },
-      "artists": [
-        {
-          "name": "Emma Lou Diemer",
-          "url": "https://open.spotify.com/artist/1LHzEIV8QFpmud6vmgaNWl"
-        },
-        {
-          "name": "Matthew Weissman",
-          "url": "https://open.spotify.com/artist/5Zs2QrQazgXkTMvTTX0V2t"
-        }
-      ],
-      "duration_ms": 139360,
-      "name": "Seven Etudes: No. 1, Selma-Montgomery; Fast, energetic",
-      "url": "https://open.spotify.com/track/692kDu1Ql1tIviuorBrXz5"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Revelation: The Later Symphonies of William C. Banfield",
-        "url": "https://open.spotify.com/album/6IDoWmAvXPjDDaW1wIbawF"
-      },
-      "artists": [
-        {
-          "name": "William Banfield",
-          "url": "https://open.spotify.com/artist/0mw3gL1GRoqq8ewuES3JP0"
-        },
-        {
-          "name": "Wisconsin Chamber Orchestra",
-          "url": "https://open.spotify.com/artist/7Dl2CBx5p2mvLOsIzlF0q4"
-        }
-      ],
-      "duration_ms": 644880,
-      "name": "Symphony No. 14, \"Revelation\": VII. Radiance",
-      "url": "https://open.spotify.com/track/1VMa90sGXd7iP9xWwlkSC2"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Eug\u00e8ne On\u00e9gin, Op. 24, Act II Scene 2: Lensky's Aria",
-        "url": "https://open.spotify.com/album/4K6jQ0zONRQ7Sp9DTBOXn1"
-      },
-      "artists": [
-        {
-          "name": "Pyotr Ilyich Tchaikovsky",
-          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
-        },
-        {
-          "name": "Tassilo Probst",
-          "url": "https://open.spotify.com/artist/2lzOIQLdUgSlNRsijUBWA0"
-        },
-        {
-          "name": "Maxim Lando",
-          "url": "https://open.spotify.com/artist/2Xio9ESCpTlpzXvCjvDU7S"
-        }
-      ],
-      "duration_ms": 352178,
-      "name": "Eug\u00e8ne On\u00e9gin, Op. 24, Act II Scene 2: Lensky's Aria (Arr. for Violin and Piano by Leopold Auer)",
-      "url": "https://open.spotify.com/track/5tXDcyt7uwNxT6x54tmdBz"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Chopin Relevations",
-        "url": "https://open.spotify.com/album/3sxxf3pAuM79UVK6dbBBvr"
-      },
-      "artists": [
-        {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
-        },
-        {
-          "name": "Adam Ka\u0142du\u0144ski",
-          "url": "https://open.spotify.com/artist/5lU2YBZ1gaZFFiU6RNupoe"
-        }
-      ],
-      "duration_ms": 389520,
-      "name": "Sonata in B-flat minor, Op. 35 IV. Finale. Presto / Mazurka in F minor, Op. 68 No. 4",
-      "url": "https://open.spotify.com/track/6pMlVtgB1RRPm0qy14LIcB"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Alkan: Piano Music, Vol. 2",
-        "url": "https://open.spotify.com/album/42OSSQ4XrnBHobzsseI0eN"
-      },
-      "artists": [
-        {
-          "name": "Carl Maria von Weber",
-          "url": "https://open.spotify.com/artist/1p6wR69pnH9LBWZvwliuz2"
-        },
-        {
-          "name": "Igor Do Amaral",
-          "url": "https://open.spotify.com/artist/7ANbE50iy6x0SHgXleuGlv"
-        }
-      ],
-      "duration_ms": 276316,
-      "name": "Trio in G Minor, Op. 63, J. 259: II. Scherzo. Allegro vivace (Arr. for Piano by Charles-Valentin Alkan)",
-      "url": "https://open.spotify.com/track/4kl838ooQDKDDE9PHAuoHx"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Amilcare Ponchielli - Composizioni inedite",
-        "url": "https://open.spotify.com/album/27Unrl2t8sxsFTs8wyMz7x"
-      },
-      "artists": [
-        {
-          "name": "Amilcare Ponchielli",
-          "url": "https://open.spotify.com/artist/088fpww3Ae4U9cMZv5O6m8"
-        },
-        {
-          "name": "Bazzini Consort",
-          "url": "https://open.spotify.com/artist/6fwIwdavqImw7rCI0OqJRi"
-        },
-        {
-          "name": "Federico Mantovani",
-          "url": "https://open.spotify.com/artist/6lhhBZXSsM88j2yqbXsemM"
-        }
-      ],
-      "duration_ms": 713520,
-      "name": "Sinfonia in La maggiore, Op. 113",
-      "url": "https://open.spotify.com/track/2ttfYuL6X6Zjk1ltyBazWN"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Exotic Etudes",
-        "url": "https://open.spotify.com/album/64YepOOIoYEdUPXhT5HBu8"
-      },
-      "artists": [
-        {
-          "name": "Stephen Paulus",
-          "url": "https://open.spotify.com/artist/4WoqkIaM67iDWsXNQM6hri"
-        },
-        {
-          "name": "Michelle LaCourse",
-          "url": "https://open.spotify.com/artist/0XSJVBgEs9ZXq51BFTkiV1"
-        },
-        {
-          "name": "Heather Braun",
-          "url": "https://open.spotify.com/artist/0Y8auPUtrm992smp7tdmJe"
-        },
-        {
-          "name": "Daniel Do\u00f1a",
-          "url": "https://open.spotify.com/artist/7u9ki8YzGHA7qpgLyZlpFY"
-        },
-        {
-          "name": "Hyun-Ji Kwon",
-          "url": "https://open.spotify.com/artist/2C4ltIyB3ot5sZlgBzQeXA"
-        },
-        {
-          "name": "Martin Amlin",
-          "url": "https://open.spotify.com/artist/0g6nfchI44lU3ZWLyVVL5S"
-        }
-      ],
-      "duration_ms": 301240,
-      "name": "Exotic Etudes: I. Energetic",
-      "url": "https://open.spotify.com/track/04EWzwdYI0E9JhIT21h3MX"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Strong Ties: Saxophone Music by Guillermo Lago",
-        "url": "https://open.spotify.com/album/3JKRVD2GDRsFy8gxxt6VMu"
-      },
-      "artists": [
-        {
-          "name": "Guillermo Lago",
-          "url": "https://open.spotify.com/artist/3vem7wLvPu9aSegbxQMSxG"
-        },
-        {
-          "name": "Colere Quartet",
-          "url": "https://open.spotify.com/artist/1HLr5N41wsvIOwCybgHpIt"
-        }
-      ],
-      "duration_ms": 289600,
-      "name": "Ciudades: VI. Tokyo (Japan)",
-      "url": "https://open.spotify.com/track/02SwXJpL6UL9PlbDqQVNew"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Solos & Duos: Instrumental Chamber Music by Douglas Anderson",
-        "url": "https://open.spotify.com/album/1AS7xBuN53lWopzROAvMk0"
-      },
-      "artists": [
-        {
-          "name": "Douglas Anderson",
-          "url": "https://open.spotify.com/artist/6ZZy2R7zNvuFcuMCP0iKQk"
-        },
-        {
-          "name": "Gregor Kitzis",
-          "url": "https://open.spotify.com/artist/3lrMzSyGak8Kg4NToAIFFw"
-        }
-      ],
-      "duration_ms": 354006,
-      "name": "\"\u2026intervals, expanding\u2026\"",
-      "url": "https://open.spotify.com/track/23PNgyOhTwuEvcgz5IYoO6"
-    },
-    {
-      "added_at": "2026-12-04 04:00:53",
-      "album": {
-        "name": "Beethoven: The Complete String Quartets \u2013 Vol. 1",
-        "url": "https://open.spotify.com/album/3fGeVIxMFLSxiLoUHV3TvV"
+        "name": "Beethoven: Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
+        "url": "https://open.spotify.com/album/3gbLiCettRgbulolEfDPO0"
       },
       "artists": [
         {
@@ -1560,107 +76,327 @@
           "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
         },
         {
-          "name": "Quatuor Modigliani",
-          "url": "https://open.spotify.com/artist/2fbteiPyBVLs1bq9Vw6ucK"
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
         }
       ],
-      "duration_ms": 263040,
-      "name": "String Quartet No. 2 in G Major, Op. 18 No. 2: III. Scherzo. Allegro",
-      "url": "https://open.spotify.com/track/0xj2kAHouyqBQgZxSL9Zie"
+      "duration_ms": 173053,
+      "name": "Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
+      "url": "https://open.spotify.com/track/0e2a4267bzZpIIjXYq0Vdu"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Beethoven: Kurf\u00fcrsten Sonatas (Early Piano Sonatas)",
-        "url": "https://open.spotify.com/album/7cBimhILKKHyP0G7XMgRhH"
+        "name": "Violin Concerto No. 2 in D Major, K. 211: III. Rondeau. Allegro",
+        "url": "https://open.spotify.com/album/5rQoUDIrb9NUVuSiw3ZCfl"
       },
       "artists": [
         {
-          "name": "Charles-Valentin Alkan",
-          "url": "https://open.spotify.com/artist/07OhqeLloDO7wu0yCaVO2D"
+          "name": "Wolfgang Amadeus Mozart",
+          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
         },
         {
-          "name": "Massimiliano Grotto",
-          "url": "https://open.spotify.com/artist/1X6a3Em6QVjj0LVdyh6Oy5"
+          "name": "Benjamin Baker",
+          "url": "https://open.spotify.com/artist/2BSrRPW36EtjRdP1lSlhVx"
+        },
+        {
+          "name": "London Mozart Players",
+          "url": "https://open.spotify.com/artist/1sylrdKARMDYTJbs8IPWGy"
+        },
+        {
+          "name": "Jonathan Bloxham",
+          "url": "https://open.spotify.com/artist/6prHdp2XYpJbkxLmox1Qlh"
         }
       ],
-      "duration_ms": 543000,
-      "name": "Souvenirs De Musique De Chambre: Beethoven - Cavatina from String Quartet No.13, Op. 130: Adagio Molto Espressivo",
-      "url": "https://open.spotify.com/track/5F8kjD0TwtsACQm71zTx7U"
+      "duration_ms": 288246,
+      "name": "Violin Concerto No. 2 in D Major, K. 211: III. Rondeau. Allegro",
+      "url": "https://open.spotify.com/track/5iqXkUgMOVjKmIDgoFYLom"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Opus 2 for String Quartet",
-        "url": "https://open.spotify.com/album/4X5lmqglUMEhO7q8S6Mqmk"
+        "name": "Two Waltzes: No. 2 in E Minor",
+        "url": "https://open.spotify.com/album/1GJEZbtDWKkUVyBitkqd38"
       },
       "artists": [
         {
-          "name": "Felipe Hasui",
-          "url": "https://open.spotify.com/artist/2L0abWkD8V3NvdDYCTn2te"
+          "name": "Alexander Griboyedov",
+          "url": "https://open.spotify.com/artist/0PIzCm3VvvBIyft5aPjHg2"
         },
         {
-          "name": "Access Core",
-          "url": "https://open.spotify.com/artist/3UtKt7ISVnKHv8WjofHn3D"
+          "name": "Alexander Malofeev",
+          "url": "https://open.spotify.com/artist/02QMwZF7kLqDVGDTZ5GoSw"
         }
       ],
-      "duration_ms": 198674,
-      "name": "Escape Noturno",
-      "url": "https://open.spotify.com/track/4irfUuZhaPvl0dkJHaVFPH"
+      "duration_ms": 144898,
+      "name": "Two Waltzes: No. 2 in E Minor",
+      "url": "https://open.spotify.com/track/07JqiqbDPCjIXsg4xN6v0C"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Spotless",
-        "url": "https://open.spotify.com/album/1Lk7byjF7BeQNBYt8TufoR"
+        "name": "While The Flood Rages (Unplugged)",
+        "url": "https://open.spotify.com/album/6Fpx8b6agr9PKvkCEXYsyE"
       },
       "artists": [
         {
-          "name": "Tom\u00e1s Luis de Victoria",
-          "url": "https://open.spotify.com/artist/6kxOoWR3e76CmJsX9WIu4d"
-        },
-        {
-          "name": "Skylark Vocal Ensemble",
-          "url": "https://open.spotify.com/artist/0NbBJmMOm7ueYWbxCghJKY"
-        },
-        {
-          "name": "Matthew Guard",
-          "url": "https://open.spotify.com/artist/5nMCcgxxRFYK0jSppRjv2U"
+          "name": "Max Richter",
+          "url": "https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW"
         }
       ],
-      "duration_ms": 200270,
-      "name": "O magnum mysterium",
-      "url": "https://open.spotify.com/track/1aW8bBG7kCcLCV137OnOmV"
+      "duration_ms": 166671,
+      "name": "Oh Let Me Not Be Proud",
+      "url": "https://open.spotify.com/track/5KVcFe6iI7H2jJtlPNc4Tv"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "For Mattia (For Marimba & Alto Saxophone)",
-        "url": "https://open.spotify.com/album/79EW6sDExr3m8JNLSOKLsI"
+        "name": "Prokofiev: Piano Concerto No. 2 in G Minor, Op. 16: II. Scherzo. Vivace",
+        "url": "https://open.spotify.com/album/0Zpobk6sy0yyVJWWZfAJgV"
       },
       "artists": [
         {
-          "name": "Douwe Eisenga",
-          "url": "https://open.spotify.com/artist/27N81TYBTcFNF8UnH376My"
+          "name": "Sergei Prokofiev",
+          "url": "https://open.spotify.com/artist/4kHtgiRnpmFIV5Tm4BIs8l"
         },
         {
-          "name": "Sietske Trinks",
-          "url": "https://open.spotify.com/artist/4oGUF21KkCdRmOGshWXEcZ"
+          "name": "Yuja Wang",
+          "url": "https://open.spotify.com/artist/7HUNjWo242UAVHZvj9zk4w"
         },
         {
-          "name": "Johannes Terpstra",
-          "url": "https://open.spotify.com/artist/0LqiATQfnZCKH5k67HFByY"
+          "name": "Berliner Philharmoniker",
+          "url": "https://open.spotify.com/artist/6uRJnvQ3f8whVnmeoecv5Z"
+        },
+        {
+          "name": "Paavo J\u00e4rvi",
+          "url": "https://open.spotify.com/artist/3V9McxlPI0G2RmkU0DhYGO"
         }
       ],
-      "duration_ms": 508969,
-      "name": "For Mattia (For Marimba & Alto Saxophone)",
-      "url": "https://open.spotify.com/track/0qW8zQSh2LgpSlxO6PJnmR"
+      "duration_ms": 140834,
+      "name": "Piano Concerto No. 2 in G Minor, Op. 16: II. Scherzo. Vivace - Live",
+      "url": "https://open.spotify.com/track/75Zbe0qHqbCBv2FX43Xzcm"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Schubert: 4 Impromptus, Op. 90, D. 899: No. 4 in A-Flat Major, Allegretto",
-        "url": "https://open.spotify.com/album/5s5atKYfYVDW0ft0C3fsj0"
+        "name": "Alla Turca Jazz",
+        "url": "https://open.spotify.com/album/7cS15qK5yJGKssifB1NHQW"
+      },
+      "artists": [
+        {
+          "name": "Faz\u0131l Say",
+          "url": "https://open.spotify.com/artist/15NSFL63oPhmpXLcZHny2N"
+        }
+      ],
+      "duration_ms": 105733,
+      "name": "Alla Turca Jazz, Op. 5a",
+      "url": "https://open.spotify.com/track/59Eqmk89oiQElWWSZ5nSII"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+        "url": "https://open.spotify.com/album/1xO1JNIkGQGQa582n7acVb"
+      },
+      "artists": [
+        {
+          "name": "Philip Glass",
+          "url": "https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC"
+        },
+        {
+          "name": "Lavinia Meijer",
+          "url": "https://open.spotify.com/artist/1QpDFI4PxPwdv2E3iS6pCp"
+        }
+      ],
+      "duration_ms": 173548,
+      "name": "Raising the Sail (Arr. for Harp by Reyer Zwart)",
+      "url": "https://open.spotify.com/track/28B9Xh2dhVdLwyskCVeKRh"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Simple Music For Piano",
+        "url": "https://open.spotify.com/album/2CWpMMaY26x4aqaCJGnkXv"
+      },
+      "artists": [
+        {
+          "name": "Giya Kancheli",
+          "url": "https://open.spotify.com/artist/7eZXdqPC0XYtALWzaVjGLh"
+        },
+        {
+          "name": "Olga Jegunova-Oppetit",
+          "url": "https://open.spotify.com/artist/2FaeI2ZMtqtXfOCP2YyTnl"
+        }
+      ],
+      "duration_ms": 110800,
+      "name": "33 Miniatures: No. 31, Main Theme from Sunny Night",
+      "url": "https://open.spotify.com/track/4Q3ZjHS3BUpfUIWVt8yOlz"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Stravinsky: Symphony of Psalms, K052",
+        "url": "https://open.spotify.com/album/5Wr2ejuBqW4l2zEp52uthC"
+      },
+      "artists": [
+        {
+          "name": "Igor Stravinsky",
+          "url": "https://open.spotify.com/artist/7ie36YytMoKtPiL7tUvmoE"
+        },
+        {
+          "name": "Bavarian Radio Symphony Orchestra",
+          "url": "https://open.spotify.com/artist/74gWOpgM97HU3Mn8A8d0Vm"
+        },
+        {
+          "name": "Sir Simon Rattle",
+          "url": "https://open.spotify.com/artist/4GQwgdcDQwqtcHICjUNndp"
+        },
+        {
+          "name": "Bavarian Radio Chorus",
+          "url": "https://open.spotify.com/artist/536pGG9V0mbcKOSgw37g4m"
+        }
+      ],
+      "duration_ms": 186464,
+      "name": "Symphony of Psalms, K052: I. Exaudi orationem meam",
+      "url": "https://open.spotify.com/track/5MlN5XccOfZySnbKXhhF1V"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Dupont: Po\u00e8me pour piano et quatuor \u00e0 cordes: II. Clair et calme",
+        "url": "https://open.spotify.com/album/1axXQEwZSGXII0RD3rUI6u"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Dupont",
+          "url": "https://open.spotify.com/artist/1ioNBPhjY2VcZviexx8oyV"
+        },
+        {
+          "name": "Quintette Syntonia",
+          "url": "https://open.spotify.com/artist/03PwRaEb8NxyqyifGmN7vp"
+        }
+      ],
+      "duration_ms": 326320,
+      "name": "Po\u00e8me pour piano et quatuor \u00e0 cordes: II. Clair et calme",
+      "url": "https://open.spotify.com/track/24j05AY5XsCQhr9PgqpGCr"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Christmas Concerto, Op. 6 No. 8: VI. Largo",
+        "url": "https://open.spotify.com/album/0UuVb7tvO365jBpITOr4jv"
+      },
+      "artists": [
+        {
+          "name": "Arcangelo Corelli",
+          "url": "https://open.spotify.com/artist/5dmMpIyAVaH6b9FLFgWPrF"
+        },
+        {
+          "name": "Peter Breiner",
+          "url": "https://open.spotify.com/artist/50MREZ0LJcSvrtKuyTV8Su"
+        }
+      ],
+      "duration_ms": 220960,
+      "name": "Concerto Grosso in G Minor, Op. 6 No. 8 \"Christmas Concerto\": VI. Pastorale ad libitum: Largo (Arr. for Piano by Peter Breiner)",
+      "url": "https://open.spotify.com/track/6s3gaPZgnfVR90KCRVUXey"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "In Between Dreams",
+        "url": "https://open.spotify.com/album/2JKnu5PoWD8aFLJEkz6X8Y"
+      },
+      "artists": [
+        {
+          "name": "Keane Wang",
+          "url": "https://open.spotify.com/artist/03uAZJV3EydDTU5C8fAYfA"
+        }
+      ],
+      "duration_ms": 213260,
+      "name": "Where Do We Go? - Piano & Strings",
+      "url": "https://open.spotify.com/track/5Vn6fcPZaEQ60t65YT2qoG"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Glass: String Quartet No. 3 \"Mishima\" (Arr. for Organ by James McVinnie): III. Blood Oath",
+        "url": "https://open.spotify.com/album/4ByQifYjyBKGrpwBMEGoHs"
+      },
+      "artists": [
+        {
+          "name": "Philip Glass",
+          "url": "https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC"
+        },
+        {
+          "name": "James McVinnie",
+          "url": "https://open.spotify.com/artist/4aFXwGxCEd4fSBcXE7N3V5"
+        }
+      ],
+      "duration_ms": 232480,
+      "name": "String Quartet No. 3 \"Mishima\" (Arr. for Organ by James McVinnie): III. Blood Oath",
+      "url": "https://open.spotify.com/track/27LMshjAGuNw0VLQukMDub"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Little Things (Christmas Version)",
+        "url": "https://open.spotify.com/album/1xgrOPCsbFYPrC7nlag1un"
+      },
+      "artists": [
+        {
+          "name": "Adri\u00e1n Berenguer",
+          "url": "https://open.spotify.com/artist/7rIUiy8qJEFQ5oooWdnhQv"
+        }
+      ],
+      "duration_ms": 191606,
+      "name": "Little Things - Christmas Version",
+      "url": "https://open.spotify.com/track/3QF0ZSv0xz3V5eiPbz3Czq"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "L'\u00eele (de-constructed)",
+        "url": "https://open.spotify.com/album/7LwKjWAtCSYfKKbZv1rGfA"
+      },
+      "artists": [
+        {
+          "name": "Alban Claudin",
+          "url": "https://open.spotify.com/artist/6lhj65affyKVttGzdfUrJp"
+        }
+      ],
+      "duration_ms": 147200,
+      "name": "L'\u00eele (de-constructed)",
+      "url": "https://open.spotify.com/track/4Va8cXIsG5pOagnfDswfuJ"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Britten: Complete Chamber Works for Oboe",
+        "url": "https://open.spotify.com/album/58wGihIaDoWpMBTxyFdco0"
+      },
+      "artists": [
+        {
+          "name": "Benjamin Britten",
+          "url": "https://open.spotify.com/artist/7MJ1pB5d6Vjmzep2zQlorn"
+        },
+        {
+          "name": "Traditional",
+          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
+        },
+        {
+          "name": "Nicholas Daniel",
+          "url": "https://open.spotify.com/artist/2B7g3x3ODIEjpdoOLIoa2C"
+        }
+      ],
+      "duration_ms": 242600,
+      "name": "Tom Bowling and Other Song Arrangements: No. 6, I Wonder as I Wander (Perf. on Oboe & English Horn)",
+      "url": "https://open.spotify.com/track/3ki7xhNlsbj00h1meiP3rs"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Schubert: Lieder for Cello and Piano",
+        "url": "https://open.spotify.com/album/3EDkcUZXYONvM6PY5jWnci"
       },
       "artists": [
         {
@@ -1668,79 +404,715 @@
           "url": "https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP"
         },
         {
-          "name": "Aleyson Scopel",
-          "url": "https://open.spotify.com/artist/5nZXMXyaCFhV0MU1t23gtq"
+          "name": "Natasha Otero",
+          "url": "https://open.spotify.com/artist/1mcPoExsguzt5Iee4A4DyP"
+        },
+        {
+          "name": "Ther\u00e9se Ther\u00e9n",
+          "url": "https://open.spotify.com/artist/27L2UTyUaO5OCJSNPYgks6"
         }
       ],
-      "duration_ms": 349080,
-      "name": "4 Impromptus, Op. 90, D. 899: No. 3 in G-Flat Major, Andante",
-      "url": "https://open.spotify.com/track/3SIsfRPkabh4MbiWsLr2Xp"
+      "duration_ms": 315830,
+      "name": "Du bist die Ruh, D. 776 - Arr. for Cello by Natasha Otero",
+      "url": "https://open.spotify.com/track/46xt6ojXSgjhWEkYsYrHBg"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Nocturnes, Op. 15: No. 1 in F Major",
-        "url": "https://open.spotify.com/album/0Elauy56FijgJraFlnndq1"
+        "name": "Le Jardin de l'Ab\u00eeme",
+        "url": "https://open.spotify.com/album/2t7WZePkKmfiiTrMWsGhn8"
       },
       "artists": [
         {
-          "name": "Fr\u00e9d\u00e9ric Chopin",
-          "url": "https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4"
+          "name": "Dora Peja\u010devi\u0107",
+          "url": "https://open.spotify.com/artist/7il2giIHOCLntXkt1oejXw"
         },
         {
-          "name": "Mikael Mint",
-          "url": "https://open.spotify.com/artist/3WEvS9i4IbPlWa5CG4JbAl"
+          "name": "Roberta Pandolfi",
+          "url": "https://open.spotify.com/artist/0KJeYa4U6DhsduzLAjIiva"
         }
       ],
-      "duration_ms": 276375,
-      "name": "Nocturnes, Op. 15: No. 1 in F Major",
-      "url": "https://open.spotify.com/track/6pIPqs8wFyO8Rxu6SVuo4A"
+      "duration_ms": 178816,
+      "name": "Blumenleben, Op. 19: VI. Rote Nelken (Red Carnations)",
+      "url": "https://open.spotify.com/track/5H9H2G8wSe2L96MmwfYKT0"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "20th Century Masterworks for Classical Saxophone the Classical Voice Vol. 1",
-        "url": "https://open.spotify.com/album/0m9nbHddGt3N31othoSefK"
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/3WRnpflB1UEy802fJtmQ5e"
       },
       "artists": [
         {
-          "name": "Pierre Max Dubois",
-          "url": "https://open.spotify.com/artist/6Jyj1F9xSqxa3ZiPdMiFAV"
+          "name": "Irving Berlin",
+          "url": "https://open.spotify.com/artist/32zXZpxwb2bq7oGzAhe1Ii"
         },
         {
-          "name": "Giuseppe Lapiscopia",
-          "url": "https://open.spotify.com/artist/1nsyO9sfknhO2t81DPCglV"
+          "name": "Patrick Hamilton",
+          "url": "https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ"
         }
       ],
-      "duration_ms": 193179,
-      "name": "Pieces caract\u00e9ristiques en forme de Suite \u00e0 la Francaise - Live",
-      "url": "https://open.spotify.com/track/6gpjuzq4UN0Mvk3p6qEkKj"
+      "duration_ms": 172613,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/1Zc2eDQDaN9WLvykwG4YEA"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Frescobaldi: Canzon terza",
-        "url": "https://open.spotify.com/album/7LxmsiaXIoswEAiCfebQcq"
+        "name": "Handel: Judas Maccabaeus: Soli & Chorus. Sing unto God (Israelites)",
+        "url": "https://open.spotify.com/album/7EQag2TGsD0mzg2OjwOfSn"
       },
       "artists": [
         {
-          "name": "Girolamo Frescobaldi",
-          "url": "https://open.spotify.com/artist/3t1716FlIhsjG7C26XkR2F"
+          "name": "George Frideric Handel",
+          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
         },
         {
-          "name": "Mvsica Perdvta",
-          "url": "https://open.spotify.com/artist/00HkIoA9mOhe2jPo4Nr5uJ"
+          "name": "Justin Doyle",
+          "url": "https://open.spotify.com/artist/4VPMDJE3CTPpPDAvCtriKE"
+        },
+        {
+          "name": "Helen Charlston",
+          "url": "https://open.spotify.com/artist/4pLQBB3y9xr8EhZj5u9rlW"
+        },
+        {
+          "name": "Benjamin Hulett",
+          "url": "https://open.spotify.com/artist/1fe8ef25l1AS0ZZCQtTMAj"
+        },
+        {
+          "name": "RIAS Kammerchor",
+          "url": "https://open.spotify.com/artist/2UVXU77knJMYOM6Avvw6Yx"
+        },
+        {
+          "name": "Akademie f\u00fcr Alte Musik Berlin",
+          "url": "https://open.spotify.com/artist/1R1hwKrqqLqYiD53NtXEBJ"
         }
       ],
-      "duration_ms": 270880,
-      "name": "Canzon terza",
-      "url": "https://open.spotify.com/track/243RzazxHzZGbd6bKHDfTW"
+      "duration_ms": 167493,
+      "name": "Judas Maccabaeus, HWV 63, Act III: Soli & Chorus. Sing unto God (Israelites)",
+      "url": "https://open.spotify.com/track/6buP1wlfRwTKGlGO9rCrXK"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Solus Cum Sola",
-        "url": "https://open.spotify.com/album/7ei9DrNAlu0E1NlWq1MZbD"
+        "name": "Anton Reicha: III. Menuetto (from: Symphony in E-flat major)",
+        "url": "https://open.spotify.com/album/23cILXTvQ4I93CW81AdIUL"
+      },
+      "artists": [
+        {
+          "name": "Anton Reicha",
+          "url": "https://open.spotify.com/artist/2Cmy1GqPRS06VTKCIMBsLW"
+        },
+        {
+          "name": "Munich Radio Orchestra",
+          "url": "https://open.spotify.com/artist/0epMHcfPfSyf4QArBZCxWX"
+        },
+        {
+          "name": "Valentin Egel",
+          "url": "https://open.spotify.com/artist/3E57oYobThdSysOGNtNYDq"
+        }
+      ],
+      "duration_ms": 182060,
+      "name": "Symphony in E-flat major AJR I:19 - III. Menuetto",
+      "url": "https://open.spotify.com/track/0pNp8PTATSH5yTdfWmD1Uz"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Rebikov Berceuse Variation (After 3 Morceaux, Op. 7: I. Berceuse)",
+        "url": "https://open.spotify.com/album/3oorPjRUMfvsiQHhY2Gm9Z"
+      },
+      "artists": [
+        {
+          "name": "Vladimir Rebikov",
+          "url": "https://open.spotify.com/artist/0egrebhFLsNr4p5IlkMDzk"
+        },
+        {
+          "name": "Pascal Hahn",
+          "url": "https://open.spotify.com/artist/5sNJE4IdFzknWoI016cXZI"
+        },
+        {
+          "name": "Gabriele Bagnati",
+          "url": "https://open.spotify.com/artist/0OG7Jsxh29ESIeAHlElBOj"
+        }
+      ],
+      "duration_ms": 107622,
+      "name": "Rebikov Berceuse Variation (After 3 Morceaux, Op. 7: I. Berceuse)",
+      "url": "https://open.spotify.com/track/2EIIHtR7CM1x8A5ABiK9u4"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Preludes and Bagatelles",
+        "url": "https://open.spotify.com/album/6cwPJSEvqf9l41Hkd38uPt"
+      },
+      "artists": [
+        {
+          "name": "Nikol B\u00f3kov\u00e1",
+          "url": "https://open.spotify.com/artist/1DJIVS5agS3vUgeC5No2oQ"
+        },
+        {
+          "name": "Tomas Jamnik",
+          "url": "https://open.spotify.com/artist/04BGMF0S9AEOQTnRc8hs1M"
+        }
+      ],
+      "duration_ms": 204087,
+      "name": "Three Preludes for Violoncello and Piano: Prelude No. 1",
+      "url": "https://open.spotify.com/track/60Mvkp0Ip1uqP0j0IlDVeC"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "No\u00ebls",
+        "url": "https://open.spotify.com/album/4HTb3TXzHdS1Qgr8ZiWYeZ"
+      },
+      "artists": [
+        {
+          "name": "Traditionnel",
+          "url": "https://open.spotify.com/artist/6JlQAgsJo4GjXsJwGjoDv5"
+        },
+        {
+          "name": "Dulci Jubilo",
+          "url": "https://open.spotify.com/artist/1M83lpsVqz4BObNkZZrdKm"
+        },
+        {
+          "name": "Christopher Gibert",
+          "url": "https://open.spotify.com/artist/1WjuvGAk2tozBzELCgbxI0"
+        }
+      ],
+      "duration_ms": 245600,
+      "name": "The First Nowell",
+      "url": "https://open.spotify.com/track/1KKp0O3BnnqscUheIRfIoG"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Handel: El Mes\u00edas, HWV 56",
+        "url": "https://open.spotify.com/album/6bzlJFNcR7RPbqgVKWAWXq"
+      },
+      "artists": [
+        {
+          "name": "George Frideric Handel",
+          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
+        },
+        {
+          "name": "Bach Collegium San Diego",
+          "url": "https://open.spotify.com/artist/54cjRHDDuXRwtLDNJsblaH"
+        },
+        {
+          "name": "Estel\u00ed Gomez",
+          "url": "https://open.spotify.com/artist/6Bn1wPNJYXk4uzkS2ObUJV"
+        },
+        {
+          "name": "Martin Davids",
+          "url": "https://open.spotify.com/artist/6gxrZ3315SvMuip62FaNpm"
+        },
+        {
+          "name": "Ruben Valenzuela",
+          "url": "https://open.spotify.com/artist/4sDRMZKCtQcI89mz20JS9u"
+        }
+      ],
+      "duration_ms": 384346,
+      "name": "El Mes\u00edas, HWV 56: Pt. III, No. 40. Aria: Yo s\u00e9 que mi Redentor vive",
+      "url": "https://open.spotify.com/track/2va2InrjM8bJx4FKLN6W6H"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Opus 1 for String Quartet",
+        "url": "https://open.spotify.com/album/1gtZg9MASLNPLEBFeS79nB"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Marcondes",
+          "url": "https://open.spotify.com/artist/2mD77cPDGmHGBrJoSa5fS5"
+        },
+        {
+          "name": "Ad Libitum",
+          "url": "https://open.spotify.com/artist/70vY7kUrozYyE3DVnZq5eQ"
+        }
+      ],
+      "duration_ms": 155258,
+      "name": "Epigram No. 10",
+      "url": "https://open.spotify.com/track/11Qiy9sLZSdrFFGu3QspgT"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Deux L\u00e9gendes, S. 175: No. 2, St. Fran\u00e7ois de Paule marchant sur les flots",
+        "url": "https://open.spotify.com/album/55ZLVnkXHDg0gzrVGzUba0"
+      },
+      "artists": [
+        {
+          "name": "Franz Liszt",
+          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
+        },
+        {
+          "name": "Alexandra Kaptein",
+          "url": "https://open.spotify.com/artist/6hO8ctqtTHlT1gIhSnJuM3"
+        }
+      ],
+      "duration_ms": 493505,
+      "name": "Deux L\u00e9gendes, S. 175: No. 2, St. Fran\u00e7ois de Paule marchant sur les flots",
+      "url": "https://open.spotify.com/track/4N7871YJtfud7h3ySa99Wo"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "GALLIARD: III. Grave from Sonata No. 1 for Recorder and Basso Continuo in E minor, Op. 1",
+        "url": "https://open.spotify.com/album/15OIDEzyAi3TzvDPZjLbRx"
+      },
+      "artists": [
+        {
+          "name": "Johann Ernst Galliard",
+          "url": "https://open.spotify.com/artist/6S9aDgGY7gWSA5iS64XOHC"
+        },
+        {
+          "name": "Heidi Fardell",
+          "url": "https://open.spotify.com/artist/2NI5YazXHDaS5KOCmrk0QY"
+        },
+        {
+          "name": "Poppy Walshaw",
+          "url": "https://open.spotify.com/artist/1emShMD6JW1Vl7SbIa1jSh"
+        },
+        {
+          "name": "Lynda Sayce",
+          "url": "https://open.spotify.com/artist/1b7yUJP0Dqye953qfxa4MH"
+        },
+        {
+          "name": "Robin Bigwood",
+          "url": "https://open.spotify.com/artist/1Yw8vf1yTzkLfrbaOtnljP"
+        }
+      ],
+      "duration_ms": 102173,
+      "name": "6 Sonatas for Recorder and Basso Continuo, Op. 1 Sonata No. 3 in E minor III. Grave",
+      "url": "https://open.spotify.com/track/7kU7jG2WqOLafhqZQtPSRB"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Philidor: Suite No. 6 in G Major, Op. 1: II. Gigue",
+        "url": "https://open.spotify.com/album/1DzW1V9VexdTphOcdnvoWg"
+      },
+      "artists": [
+        {
+          "name": "Pierre Danican Philidor",
+          "url": "https://open.spotify.com/artist/6LEvZYV093KqikMlCFZpb3"
+        },
+        {
+          "name": "Musica Gloria",
+          "url": "https://open.spotify.com/artist/3CuqidpLlXPi8sC9u3PIiy"
+        },
+        {
+          "name": "Nele Vertommen",
+          "url": "https://open.spotify.com/artist/1NGJ9hTlZvGp49tqUmffNj"
+        },
+        {
+          "name": "Beniamino Paganini",
+          "url": "https://open.spotify.com/artist/2mOcNdGonfacxsOdlYzjTb"
+        }
+      ],
+      "duration_ms": 96000,
+      "name": "Suite No. 6 in G Major, Op. 1: II. Gigue",
+      "url": "https://open.spotify.com/track/0Bpeuyr7juOtz86R1FIOx3"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Handel: Alexander Balus, HWV 65: Recit. and Aria. Convey Me to Some Peaceful Shore (Cleopatra)",
+        "url": "https://open.spotify.com/album/40CxHa4BiefINDVfPmaI0L"
+      },
+      "artists": [
+        {
+          "name": "George Frideric Handel",
+          "url": "https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2"
+        },
+        {
+          "name": "Catherine Trottmann",
+          "url": "https://open.spotify.com/artist/1KQCmrvh7vx3BWGkvxzaZ0"
+        },
+        {
+          "name": "Orchestre de l'Op\u00e9ra Royal",
+          "url": "https://open.spotify.com/artist/1x6clnvFctZ2IAsSvREWCp"
+        },
+        {
+          "name": "Stefan Plewniak",
+          "url": "https://open.spotify.com/artist/1VT4byzSDVcseb95CHKsDf"
+        }
+      ],
+      "duration_ms": 214960,
+      "name": "Alexander Balus, HWV 65: Recit. and Aria. Convey Me to Some Peaceful Shore (Cleopatra)",
+      "url": "https://open.spotify.com/track/0BHgNDMkJTXrxKVxgS3xV4"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Richter: Recomposed. Vivaldi, The Four Seasons: XI. Winter 2",
+        "url": "https://open.spotify.com/album/19fzY8zArLAEiYhwVIoLSn"
+      },
+      "artists": [
+        {
+          "name": "Max Richter",
+          "url": "https://open.spotify.com/artist/2VZNmg4vCnew4Pavo8zDdW"
+        },
+        {
+          "name": "Sayaka Shoji",
+          "url": "https://open.spotify.com/artist/11OqwK96LZdmndmul6hPex"
+        },
+        {
+          "name": "Franz Schubert Filharmonia",
+          "url": "https://open.spotify.com/artist/63in8wW3EtzAtHirTHVBRf"
+        }
+      ],
+      "duration_ms": 179309,
+      "name": "Recomposed. Vivaldi, The Four Seasons: XI. Winter 2",
+      "url": "https://open.spotify.com/track/6zJQh26WD50MMVQYvQw337"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Estudio en Mi Menor",
+        "url": "https://open.spotify.com/album/0q3LnMn6kQD5lTSpRMJDVy"
+      },
+      "artists": [
+        {
+          "name": "Francisco T\u00e1rrega",
+          "url": "https://open.spotify.com/artist/3cYz1jb3gzmFv2R0Dj3U2t"
+        },
+        {
+          "name": "Aire Andaluz",
+          "url": "https://open.spotify.com/artist/6RdSFA3tqMYaa2GZcoF0uO"
+        }
+      ],
+      "duration_ms": 98820,
+      "name": "Estudio en Mi Menor",
+      "url": "https://open.spotify.com/track/4IoAcvn4aTJXrsNmRRVj0r"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "The Well-Tempered Spinet, Abridged Vol. I (Spirit)",
+        "url": "https://open.spotify.com/album/66kaDLdIjMdlJsaoUQ0LlB"
+      },
+      "artists": [
+        {
+          "name": "Mitchell Yoshida",
+          "url": "https://open.spotify.com/artist/06gYJPWKugUWCHLjkJJJkF"
+        }
+      ],
+      "duration_ms": 170703,
+      "name": "11. Simple Song in E-flat Major (Abridged)",
+      "url": "https://open.spotify.com/track/1OGoQgDd7Vhf1hPwHHdhec"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Lambert: Thread",
+        "url": "https://open.spotify.com/album/1z14a3lwtSkhZBD27D9ZvW"
+      },
+      "artists": [
+        {
+          "name": "Shaya Lambert",
+          "url": "https://open.spotify.com/artist/4ufjHFGTvKJU6ER2dd4fwE"
+        },
+        {
+          "name": "Sonoras",
+          "url": "https://open.spotify.com/artist/3RKsji0xguJsjRL5SrgWwx"
+        }
+      ],
+      "duration_ms": 124382,
+      "name": "Thread",
+      "url": "https://open.spotify.com/track/1D4kkpr3oFRnLjnVjBOUsF"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Christmas Across the Pond (Live)",
+        "url": "https://open.spotify.com/album/53S31llVctAaaSRCHQsU1r"
+      },
+      "artists": [
+        {
+          "name": "Traditional",
+          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
+        },
+        {
+          "name": "VocalEssence Ensemble Singers",
+          "url": "https://open.spotify.com/artist/6GXquNIUxzlehwt29kZHSD"
+        },
+        {
+          "name": "Philip Brunelle",
+          "url": "https://open.spotify.com/artist/2O5SQtMlqUkS8tyYDGpxyv"
+        }
+      ],
+      "duration_ms": 102280,
+      "name": "I Believe This Is Jesus (Arr. for vocal ensemble by Undine Smith Moore) - Live",
+      "url": "https://open.spotify.com/track/7pQeP0MI8EPqHJY1X9nk2U"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Fran\u00e7aix: Le jeu sentimental, No. 7, Finale",
+        "url": "https://open.spotify.com/album/0jz8BWjVbJChVUnaJ9iY4h"
+      },
+      "artists": [
+        {
+          "name": "Jean Fran\u00e7aix",
+          "url": "https://open.spotify.com/artist/3WYaVkaqreSv0ARzFzXDoW"
+        },
+        {
+          "name": "Ransom Wilson",
+          "url": "https://open.spotify.com/artist/5rnhCuyKTQeAwLz0lSCKQ5"
+        },
+        {
+          "name": "Orchestre Pasdeloup",
+          "url": "https://open.spotify.com/artist/4RI1MqXofEBy6t4hgXVxjJ"
+        }
+      ],
+      "duration_ms": 389066,
+      "name": "Le jeu sentimental: No. 7, Finale",
+      "url": "https://open.spotify.com/track/24V6igWDICeGZuTnyD2Be3"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "God Rest Ye, Merry Gentlemen (arr. for recorder quartet by Fredrik \u00d6sterling)",
+        "url": "https://open.spotify.com/album/2JwvRbK1D8HcCIsrt9Ac9P"
+      },
+      "artists": [
+        {
+          "name": "Woodpeckers Recorder Quartet",
+          "url": "https://open.spotify.com/artist/0oOwarInLgm3KSHrTAFkfs"
+        },
+        {
+          "name": "Jadran Duncumb",
+          "url": "https://open.spotify.com/artist/2ljwiV1SUWT5WmLYkn2Rdq"
+        }
+      ],
+      "duration_ms": 94613,
+      "name": "God Rest Ye, Merry Gentlemen (arr. for recorder quartet by Fredrik \u00d6sterling)",
+      "url": "https://open.spotify.com/track/5DBK0nUlQ8rkrcwoay7DlD"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Franz Schubert: Im Abendrot, D. 799 (Transcr. for Cello and Piano by Christoph Heesch)",
+        "url": "https://open.spotify.com/album/6gz7b2YKY2mBdbjURw6GZM"
+      },
+      "artists": [
+        {
+          "name": "Franz Schubert",
+          "url": "https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP"
+        },
+        {
+          "name": "Christoph Heesch",
+          "url": "https://open.spotify.com/artist/3rByudmKUugApQWEQIonkf"
+        },
+        {
+          "name": "Nuron Mukumi",
+          "url": "https://open.spotify.com/artist/3MmQ9i4bHeVJPklqoMLwhA"
+        }
+      ],
+      "duration_ms": 209146,
+      "name": "Im Abendrot, D. 799 (Transcr. for Cello and Piano by Christoph Heesch)",
+      "url": "https://open.spotify.com/track/50n19LoHMiHAdZz1lCBA3a"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Tableaux d'une exposition: V. Ballet des poussins dans leurs coques (Arr. for Piano Trio by Boris de Larochelambert)",
+        "url": "https://open.spotify.com/album/6xMWzNlywrfOgG69UT2799"
+      },
+      "artists": [
+        {
+          "name": "Modest Mussorgsky",
+          "url": "https://open.spotify.com/artist/284mnx33IWcymQEpMxyfHl"
+        },
+        {
+          "name": "Trio Chausson",
+          "url": "https://open.spotify.com/artist/0lJyDuNV2Ap7pSrnbgzjQb"
+        }
+      ],
+      "duration_ms": 80086,
+      "name": "Tableaux d'une exposition: V. Ballet des poussins dans leurs coques (Arr. for Piano Trio by Boris de Larochelambert)",
+      "url": "https://open.spotify.com/track/5XdbwFOP2WgP3XGApIIRMZ"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Piano Classics",
+        "url": "https://open.spotify.com/album/7aQcBLcQdTqQK9gZVSdN3A"
+      },
+      "artists": [
+        {
+          "name": "OLEH IVONCHYK",
+          "url": "https://open.spotify.com/artist/3nRYb6jTdU40yDzcavEScU"
+        }
+      ],
+      "duration_ms": 91231,
+      "name": "Prelude in C minor BWV 847",
+      "url": "https://open.spotify.com/track/5SPYqDvXtpFV15zva0j6M1"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Erich Riede: Riccio (9. Szene)",
+        "url": "https://open.spotify.com/album/7tGJZCspHW11xPvqIeOzsl"
+      },
+      "artists": [
+        {
+          "name": "Erich Riede",
+          "url": "https://open.spotify.com/artist/1wue6P2gYWQuZJiAPZrOFQ"
+        },
+        {
+          "name": "Capitol Symphonie Orchester",
+          "url": "https://open.spotify.com/artist/5IndMQqMsaxOQyvpcD3NAl"
+        },
+        {
+          "name": "Yuval Zorn",
+          "url": "https://open.spotify.com/artist/777TQ2QiHfHt5XfIzu1Fq8"
+        },
+        {
+          "name": "Simon Bailey",
+          "url": "https://open.spotify.com/artist/0ZJl6olXrGIiAAWXorANNi"
+        },
+        {
+          "name": "Gleb Ivanov",
+          "url": "https://open.spotify.com/artist/4UxbeSOrJARCwI92GI6reW"
+        },
+        {
+          "name": "Piotr Niewiadomski",
+          "url": "https://open.spotify.com/artist/1gbwXTE9uMBKV4fst8J2mK"
+        },
+        {
+          "name": "Johannes Schwarz",
+          "url": "https://open.spotify.com/artist/1L29e1hi0z6bY6TozoyfAn"
+        }
+      ],
+      "duration_ms": 458933,
+      "name": "9. Szene - K\u00f6nig Darnley, Earl von Brothwell, Duncan",
+      "url": "https://open.spotify.com/track/0QxTFmCrC4uqtqQJKsExHf"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Solo Eight (Vol. 2)",
+        "url": "https://open.spotify.com/album/0OY8Cpj1zwGQ6O2rxv9Uqm"
+      },
+      "artists": [
+        {
+          "name": "Philip Glass",
+          "url": "https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC"
+        },
+        {
+          "name": "Marc Djokic",
+          "url": "https://open.spotify.com/artist/1u5WCiVEQwhAozoypoRDz3"
+        }
+      ],
+      "duration_ms": 273664,
+      "name": "Knee Play 5",
+      "url": "https://open.spotify.com/track/516ucBw5bLktorOVe6SpJc"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Alumni Vol.2",
+        "url": "https://open.spotify.com/album/5xaHV0jvwuFpDLIn5Hbmz3"
+      },
+      "artists": [
+        {
+          "name": "Marie-Emmanuel-Augustin Savard",
+          "url": "https://open.spotify.com/artist/3ojVyPrjuRcyGjQrTkjySA"
+        },
+        {
+          "name": "Francesco Corsini",
+          "url": "https://open.spotify.com/artist/4QSc5k4qUTNnbgdfB8Fbe3"
+        },
+        {
+          "name": "Matteo Petten\u00e0",
+          "url": "https://open.spotify.com/artist/45RafcCTLSELzVupnyqhpp"
+        },
+        {
+          "name": "Liceo Musicale Percoto",
+          "url": "https://open.spotify.com/artist/0Bi4doUWpBUeNMLTrf4jTO"
+        }
+      ],
+      "duration_ms": 448266,
+      "name": "Morceau de Concours",
+      "url": "https://open.spotify.com/track/1iYmSqNLL3aDHt5QuLufxe"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Les Feuilles d'Automne",
+        "url": "https://open.spotify.com/album/58IQjPy4Q7CJ73skN3QJJy"
+      },
+      "artists": [
+        {
+          "name": "Antoine Boyer",
+          "url": "https://open.spotify.com/artist/2UKlumP0ZZDFcnuOSeNxHP"
+        },
+        {
+          "name": "Benjamin Valette",
+          "url": "https://open.spotify.com/artist/6HkzZ1PbbqLOyTOV54ZJph"
+        }
+      ],
+      "duration_ms": 225080,
+      "name": "Les Feuilles d'Automne",
+      "url": "https://open.spotify.com/track/2wgBvsCOA5U1Is7pve2YSw"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Out of the Silence: American Art Songs, Spirituals, Chamber Music & Piano Works",
+        "url": "https://open.spotify.com/album/73FmPAxXA0nPENZB8xqx2w"
+      },
+      "artists": [
+        {
+          "name": "Cecil Cohen",
+          "url": "https://open.spotify.com/artist/1gdFBVvT9DMSYM9prDOWvO"
+        },
+        {
+          "name": "Emery Stephens",
+          "url": "https://open.spotify.com/artist/7GjeGvanGV1pW7Pg1yRira"
+        },
+        {
+          "name": "Bryon Wilson",
+          "url": "https://open.spotify.com/artist/1YjFQEX7KLnol3260N2vq9"
+        }
+      ],
+      "duration_ms": 118698,
+      "name": "Epitaph for a Poet",
+      "url": "https://open.spotify.com/track/2deWEmS9sF8spvWmN59CJk"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Nadalenques Valencianes",
+        "url": "https://open.spotify.com/album/4JZYCIn6Kr0q6yiWQfD6xo"
+      },
+      "artists": [
+        {
+          "name": "Eduardo Betes",
+          "url": "https://open.spotify.com/artist/0DHJEOStSpp7LVRhHmXdZ7"
+        },
+        {
+          "name": "Ximo Tar\u00edn Mic\u00f3",
+          "url": "https://open.spotify.com/artist/1iWZCInpSHePQe064SGgRz"
+        },
+        {
+          "name": "Barcelona Wind Symphony",
+          "url": "https://open.spotify.com/artist/7EAXyrIPYP32U2l4pXfjTG"
+        }
+      ],
+      "duration_ms": 700600,
+      "name": "Nadalenques Valencianes",
+      "url": "https://open.spotify.com/track/7v8qHAt4MMT07WOYTj4jM3"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "The English Experience - Ways to Dowland",
+        "url": "https://open.spotify.com/album/493ty0A5wwYiX8ZKhuJuiN"
       },
       "artists": [
         {
@@ -1748,147 +1120,107 @@
           "url": "https://open.spotify.com/artist/1mhwtKvBm1ncoOrUtnQUgk"
         },
         {
-          "name": "Solmund Nystabakk",
-          "url": "https://open.spotify.com/artist/53ikZtmxn6xrDL4vfaEgob"
+          "name": "Capella De La Torre",
+          "url": "https://open.spotify.com/artist/1VtxfxxhrAloLeDH1rOabp"
+        },
+        {
+          "name": "Katharina Bauml",
+          "url": "https://open.spotify.com/artist/6jztEWsnKxZ7Ozirsl0DAL"
+        },
+        {
+          "name": "Margaret Hunter",
+          "url": "https://open.spotify.com/artist/4yHb7zs5oBKZCc3k4Uv1xM"
         }
       ],
-      "duration_ms": 103000,
-      "name": "Can She Excuse",
-      "url": "https://open.spotify.com/track/6KTUdmSzpa7DS4NqDt2ulI"
+      "duration_ms": 225216,
+      "name": "The Second Book of Songes: No. 2, Flow, My Tears",
+      "url": "https://open.spotify.com/track/485GlenHEIiuzeVtrgmBVp"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Exotic Etudes",
-        "url": "https://open.spotify.com/album/0L2kDZ0EwOHakNnwfb4Uom"
+        "name": "Pachelbel: Ciacona in F Minor, P. 43",
+        "url": "https://open.spotify.com/album/5IZDD5vCIbAhT0makkrUml"
       },
       "artists": [
         {
-          "name": "Stephen Paulus",
-          "url": "https://open.spotify.com/artist/4WoqkIaM67iDWsXNQM6hri"
+          "name": "Johann Pachelbel",
+          "url": "https://open.spotify.com/artist/62TD7509VQIxUe4WpwO0s3"
         },
         {
-          "name": "Michelle LaCourse",
-          "url": "https://open.spotify.com/artist/0XSJVBgEs9ZXq51BFTkiV1"
-        },
-        {
-          "name": "Heather Braun",
-          "url": "https://open.spotify.com/artist/4i8gL3O8EZl05kPU2MKiJ8"
-        },
-        {
-          "name": "Daniel Do\u00f1a",
-          "url": "https://open.spotify.com/artist/6SHrnD1eJgP5W2EFxteI9x"
-        },
-        {
-          "name": "Hyun-Ji Kwon",
-          "url": "https://open.spotify.com/artist/2C4ltIyB3ot5sZlgBzQeXA"
-        },
-        {
-          "name": "Martin Amlin",
-          "url": "https://open.spotify.com/artist/0g6nfchI44lU3ZWLyVVL5S"
+          "name": "Daniel Trumbull",
+          "url": "https://open.spotify.com/artist/4tcs7VdnJO9UwbeVPjVOmt"
         }
       ],
-      "duration_ms": 301240,
-      "name": "Exotic Etudes: I. Energetic",
-      "url": "https://open.spotify.com/track/2fnPLC70FkLU89AV4H2C6U"
+      "duration_ms": 386863,
+      "name": "Ciacona in F Minor, P. 43",
+      "url": "https://open.spotify.com/track/5WEwDgvGBraDwGet1CVu3w"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Memoirs",
-        "url": "https://open.spotify.com/album/5WLNu4RF9X21PDJUZS80M6"
+        "name": "Lux - Recitar cantando alla francese",
+        "url": "https://open.spotify.com/album/232Je4zK17d7xMgwVBQSA6"
       },
       "artists": [
         {
-          "name": "Ian Jamison",
-          "url": "https://open.spotify.com/artist/2rBQKu8y0AItogS5JfdZRP"
+          "name": "Guillaume Bouzignac",
+          "url": "https://open.spotify.com/artist/7ejfqFJueP2cYQOAG1Pnhl"
         },
         {
-          "name": "James Klein",
-          "url": "https://open.spotify.com/artist/2qNCyUmi7McwN9eObrdFEx"
+          "name": "Pietro Consoloni",
+          "url": "https://open.spotify.com/artist/23DpEc8I9xmWiMODaOPx3x"
         },
         {
-          "name": "Jim Klein",
-          "url": "https://open.spotify.com/artist/7kBE3YWJ825ylG2me3tLGF"
-        },
-        {
-          "name": "Dino Imeri",
-          "url": "https://open.spotify.com/artist/5D0nSTDuChXe6JqJ2qd0qA"
+          "name": "Lunaensemble",
+          "url": "https://open.spotify.com/artist/63BMR8fiUwtFKeNVthcL31"
         }
       ],
-      "duration_ms": 170465,
-      "name": "I-70: IV. Glenwood Canyon",
-      "url": "https://open.spotify.com/track/4R3iMLswaS9jzIW8HBIBzu"
+      "duration_ms": 303749,
+      "name": "Dum silentium teneret omnia",
+      "url": "https://open.spotify.com/track/06AixcNhsWByVqX6RwzTIi"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Petunias: String Music by Black Women",
-        "url": "https://open.spotify.com/album/5h8Q74OzEhbIT3YjQvCyBr"
+        "name": "Marcondes: Jobiniana No. 6 for String Quintet",
+        "url": "https://open.spotify.com/album/38VloWTnnnMREHOcPtx3oT"
       },
       "artists": [
         {
-          "name": "Madison D. Bush",
-          "url": "https://open.spotify.com/artist/45aZJo2GXveTexlud2sg3g"
-        },
-        {
-          "name": "Charlotte Strings Collective",
-          "url": "https://open.spotify.com/artist/1oI9HmZ7Vr3VrkdTSC1syy"
-        },
-        {
-          "name": "Kari Giles",
-          "url": "https://open.spotify.com/artist/51ZLGe6SZb2uUEtJRaj8XI"
-        },
-        {
-          "name": "Alice Silva",
-          "url": "https://open.spotify.com/artist/6HiRFGYjxuAWtw5tstlWF7"
-        },
-        {
-          "name": "Marcus Pyle",
-          "url": "https://open.spotify.com/artist/0T5MnKGQFxedtsprpr1Q6g"
-        },
-        {
-          "name": "Mira Frisch",
-          "url": "https://open.spotify.com/artist/1DM0VXvRrbDelcEPtNDe4Y"
-        },
-        {
-          "name": "Eric Thompson",
-          "url": "https://open.spotify.com/artist/64jNNKO9t8O2j3a47n7Zkk"
+          "name": "Jo\u00e3o Marcondes",
+          "url": "https://open.spotify.com/artist/2mD77cPDGmHGBrJoSa5fS5"
         }
       ],
-      "duration_ms": 505266,
-      "name": "Mother's Petunias",
-      "url": "https://open.spotify.com/track/367ZL7D3nwPXCm3p1WiGou"
+      "duration_ms": 105734,
+      "name": "Jobiniana No. 6 for String Quintet",
+      "url": "https://open.spotify.com/track/2bbsNHVI6OuxQiIAWpIQbg"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Strong Ties: Saxophone Music by Guillermo Lago",
-        "url": "https://open.spotify.com/album/24aMVOwevGBFIruFlIDi6p"
+        "name": "Komitas: Hoi Nazan im (Arr. for Piano by Robert Andriasyan)",
+        "url": "https://open.spotify.com/album/0A70Lb3a6hIqhngbB6stYj"
       },
       "artists": [
         {
-          "name": "Guillermo Lago",
-          "url": "https://open.spotify.com/artist/3vem7wLvPu9aSegbxQMSxG"
+          "name": "Komitas",
+          "url": "https://open.spotify.com/artist/4Yiwp7GT4REEHykKPHSWv3"
         },
         {
-          "name": "Elissa Kana",
-          "url": "https://open.spotify.com/artist/0dgQ6Y7dDaIYqjU6vq9cqk"
-        },
-        {
-          "name": "Casey Dierlam Tse",
-          "url": "https://open.spotify.com/artist/7AvuXd5Iy4oXbvQUUYJvkw"
+          "name": "Ruben Kozin",
+          "url": "https://open.spotify.com/artist/7ERjRZYpO3UxNC2dOxaawH"
         }
       ],
-      "duration_ms": 240400,
-      "name": "Dos Caras: I. Amable",
-      "url": "https://open.spotify.com/track/2w4kiQ7eW2SS4oisr556SP"
+      "duration_ms": 86973,
+      "name": "Hoi Nazan im (Arr. for Piano by Robert Andriasyan)",
+      "url": "https://open.spotify.com/track/7GtbyVKDkdLVH7lyRDcRvF"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "J.S. Bach: Toccata, Adagio and Fugue in C Major, BWV 564: I. Toccata",
-        "url": "https://open.spotify.com/album/2wf7BbQBkJbnyWT8y2hKEI"
+        "name": "J.S. Bach: Prelude and Fugue in E Minor, BWV 548",
+        "url": "https://open.spotify.com/album/0MZrC0iD6X0K7kbYUPrGIm"
       },
       "artists": [
         {
@@ -1900,33 +1232,125 @@
           "url": "https://open.spotify.com/artist/04bKFixYZGbPhn6GPHFd3q"
         }
       ],
-      "duration_ms": 343875,
-      "name": "Toccata, Adagio and Fugue in C Major, BWV 564: I. Toccata",
-      "url": "https://open.spotify.com/track/04y2hgJKDCfz0abHB3S3u6"
+      "duration_ms": 361500,
+      "name": "Prelude and Fugue in E Minor, BWV 548: I. Prelude",
+      "url": "https://open.spotify.com/track/7HpAWGJHGBNEB5cEcCEZVP"
     },
     {
-      "added_at": "2026-12-04 04:00:53",
+      "added_at": "2026-12-11 04:00:40",
       "album": {
-        "name": "Four Colours (Live)",
-        "url": "https://open.spotify.com/album/66YMCFxheIQ6LE54i1EJfD"
+        "name": "Bach: Eleven Chorale Preludes, Op. 122: No. 10, Herzlich tut mich verlangen (Transc. for Cello and Piano by Gwendal Giguelay and Louis Rodde)",
+        "url": "https://open.spotify.com/album/06NCgGBGJu87Mr5Mzu6sT8"
       },
       "artists": [
         {
-          "name": "Marco P\u00fctz",
-          "url": "https://open.spotify.com/artist/5Sw02SDMFLOZWDWcJWWn2v"
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
         },
         {
-          "name": "Philharmonisches Orchester des Staatstheaters Cottbus",
-          "url": "https://open.spotify.com/artist/1dIcKqjGeJ1R7lgO8DcyRw"
+          "name": "Louis Rodde",
+          "url": "https://open.spotify.com/artist/5OFyR6vslFqhDqoLo8opbc"
         },
         {
-          "name": "Alexander Merzyn",
-          "url": "https://open.spotify.com/artist/0w499IVoa3qIW4ugbYXl5U"
+          "name": "Gwendal Giguelay",
+          "url": "https://open.spotify.com/artist/6a9sZoDl2jE9zdcjqHHcpZ"
         }
       ],
-      "duration_ms": 723440,
-      "name": "Symphonie Nr. 1: III. Blau - Live",
-      "url": "https://open.spotify.com/track/0PsJtI7G4ya5LnrRnpncL7"
+      "duration_ms": 152493,
+      "name": "Eleven Chorale Preludes, Op. 122: No. 10, Herzlich tut mich verlangen (Transc. for Cello and Piano by Gwendal Giguelay and Louis Rodde)",
+      "url": "https://open.spotify.com/track/5ywz04ExTzusI6uX3UnwI2"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Notes of Connections",
+        "url": "https://open.spotify.com/album/1rxkcx4ny2zQmY2vsr5qPF"
+      },
+      "artists": [
+        {
+          "name": "Nobuhito Sato",
+          "url": "https://open.spotify.com/artist/2Rt5uLnnoQQppIz0u9D3zs"
+        },
+        {
+          "name": "Nathan Mertens",
+          "url": "https://open.spotify.com/artist/7hC1FqycrisZz1QsN4ZPd8"
+        },
+        {
+          "name": "Christina Jennings",
+          "url": "https://open.spotify.com/artist/5QNPYt1dP9mvaNQvjVl9Ge"
+        },
+        {
+          "name": "Margaret McDonald",
+          "url": "https://open.spotify.com/artist/1JB0GS3qsvqt4qEJgu8tfB"
+        }
+      ],
+      "duration_ms": 245891,
+      "name": "My Favorite Scent: I. Scent of Sakura",
+      "url": "https://open.spotify.com/track/3rrGWY1ZtGhQ0vwytitTf5"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "De La Chica: After Beauty",
+        "url": "https://open.spotify.com/album/49xQxPAzYH647oTSXiSftm"
+      },
+      "artists": [
+        {
+          "name": "Juli\u00e1n De La Chica",
+          "url": "https://open.spotify.com/artist/00o0u4kyKFYqNK7mLwe3HW"
+        },
+        {
+          "name": "Kahlo Quartet",
+          "url": "https://open.spotify.com/artist/4k3FaLW0fkOjx5jRGAm8C5"
+        }
+      ],
+      "duration_ms": 141735,
+      "name": "String Quartet No. 1 \u201cHypnagogia\u201d, Op. 7: Cycle III",
+      "url": "https://open.spotify.com/track/5pYLvJiOXZm6rDH4iMmPmu"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Tomkins: In Nomine Domini (Gloria tibi Trinitas)",
+        "url": "https://open.spotify.com/album/52HdN6cvEVWhhFdE2On0uD"
+      },
+      "artists": [
+        {
+          "name": "Thomas Tomkins",
+          "url": "https://open.spotify.com/artist/406LG2d0ZT26U7HIM6fWfp"
+        },
+        {
+          "name": "Jan Willem Jansen",
+          "url": "https://open.spotify.com/artist/5THvIVXV9Rc06i5tOpEDmT"
+        }
+      ],
+      "duration_ms": 273080,
+      "name": "In Nomine Domini (Gloria tibi Trinitas)",
+      "url": "https://open.spotify.com/track/2Xh7bZAYfLdfd4V963ZjY2"
+    },
+    {
+      "added_at": "2026-12-11 04:00:40",
+      "album": {
+        "name": "Johann Pachelbel MAGNIFICAT PRIMI TONI",
+        "url": "https://open.spotify.com/album/2tP0t4cCRSaqZwqArqfWUq"
+      },
+      "artists": [
+        {
+          "name": "Johann Pachelbel",
+          "url": "https://open.spotify.com/artist/62TD7509VQIxUe4WpwO0s3"
+        },
+        {
+          "name": "Leonardo Antonio Di Chiara Leonardo Di Chiara",
+          "url": "https://open.spotify.com/artist/4EIEoMnBYD84VWVG32IX3w"
+        },
+        {
+          "name": "Leonardo Antonio Di Chiara",
+          "url": "https://open.spotify.com/artist/5b4NOp6WwVdICvpuJWhmmO"
+        }
+      ],
+      "duration_ms": 102123,
+      "name": "Magnificat Primi Toni VI",
+      "url": "https://open.spotify.com/track/0ITIOOvxfhnMjiMyPzxOLx"
     }
   ],
   "unique_name": "New Classical",

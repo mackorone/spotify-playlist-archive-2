@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1211278,
+  "num_followers": 1211318,
   "original_name": "This Is Amy Winehouse",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAABh9nNha86+fkHEiTkaCQ9e",
+  "snapshot_id": "axiaAAAAAAACFiHR4XW5fN+ChFYz1rWO",
   "tracks": [
     {
       "added_at": null,
@@ -204,41 +204,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 230853,
-      "name": "Half Time",
-      "url": "https://open.spotify.com/track/4d0dY3ZeMdoYrD5YmdFvWZ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Back To Black (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/0E4xv5gPjykrwBgBZzI8XG"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 228853,
-      "name": "Cupid - Deluxe Edition Version",
-      "url": "https://open.spotify.com/track/5kG1ARHk8dli0bKiMN2oE6"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Back To Black",
-        "url": "https://open.spotify.com/album/097eYvf9NKjFnv4xA9s2oV"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 213760,
-      "name": "Rehab",
-      "url": "https://open.spotify.com/track/1L5tZi0izXsi5Kk5OJf4W0"
+      "duration_ms": 248093,
+      "name": "Tears Dry - Original Version",
+      "url": "https://open.spotify.com/track/0IEGGuRHP8ylbCXausRF9p"
     },
     {
       "added_at": null,
@@ -259,6 +227,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Back To Black",
+        "url": "https://open.spotify.com/album/097eYvf9NKjFnv4xA9s2oV"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 213760,
+      "name": "Rehab",
+      "url": "https://open.spotify.com/track/1L5tZi0izXsi5Kk5OJf4W0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Back To Black (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0E4xv5gPjykrwBgBZzI8XG"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 228853,
+      "name": "Cupid - Deluxe Edition Version",
+      "url": "https://open.spotify.com/track/5kG1ARHk8dli0bKiMN2oE6"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Lioness: Hidden Treasures",
         "url": "https://open.spotify.com/album/4xdRjOhY9NHmMpI7U3e2c3"
       },
@@ -268,15 +268,15 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 248093,
-      "name": "Tears Dry - Original Version",
-      "url": "https://open.spotify.com/track/0IEGGuRHP8ylbCXausRF9p"
+      "duration_ms": 230853,
+      "name": "Half Time",
+      "url": "https://open.spotify.com/track/4d0dY3ZeMdoYrD5YmdFvWZ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Back To Black (20th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
+        "name": "Frank (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2rWBGF3pKx8Jla9VYMQ8Xc"
       },
       "artists": [
         {
@@ -284,9 +284,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 216346,
-      "name": "I'm No Good - You Know I'm No Good / Original Demo",
-      "url": "https://open.spotify.com/track/6pLlzFUxxR1tLvpMwcAtP0"
+      "duration_ms": 128933,
+      "name": "(There Is) No Greater Love",
+      "url": "https://open.spotify.com/track/1jLNxsmGsEQAM4CUkHemfS"
     },
     {
       "added_at": null,
@@ -307,8 +307,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Frank (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2rWBGF3pKx8Jla9VYMQ8Xc"
+        "name": "Back To Black (20th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
       },
       "artists": [
         {
@@ -316,9 +316,9 @@
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 128933,
-      "name": "(There Is) No Greater Love",
-      "url": "https://open.spotify.com/track/1jLNxsmGsEQAM4CUkHemfS"
+      "duration_ms": 216346,
+      "name": "I'm No Good - You Know I'm No Good / Original Demo",
+      "url": "https://open.spotify.com/track/6pLlzFUxxR1tLvpMwcAtP0"
     },
     {
       "added_at": null,
@@ -407,22 +407,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Back To Black (20th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 153266,
-      "name": "You're Wondering Now",
-      "url": "https://open.spotify.com/track/32hc4EBnQCe9KxrlAELQog"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Frank (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2rWBGF3pKx8Jla9VYMQ8Xc"
       },
@@ -435,6 +419,22 @@
       "duration_ms": 301000,
       "name": "Help Yourself",
       "url": "https://open.spotify.com/track/5TImISmK9CQtBrt0rLbq0R"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Back To Black (20th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 153266,
+      "name": "You're Wondering Now",
+      "url": "https://open.spotify.com/track/32hc4EBnQCe9KxrlAELQog"
     },
     {
       "added_at": null,
@@ -471,6 +471,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Frank (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2rWBGF3pKx8Jla9VYMQ8Xc"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 234106,
+      "name": "Intro / Stronger Than Me",
+      "url": "https://open.spotify.com/track/2qPwYT63eEx3JNWdVE6bb0"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Back To Black (20th Anniversary Edition)",
         "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
       },
@@ -491,22 +507,6 @@
       "duration_ms": 214880,
       "name": "Hey Little Rich Girl",
       "url": "https://open.spotify.com/track/3Qr31s6VvhQCwegs4pR7wL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Frank (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2rWBGF3pKx8Jla9VYMQ8Xc"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 234106,
-      "name": "Intro / Stronger Than Me",
-      "url": "https://open.spotify.com/track/2qPwYT63eEx3JNWdVE6bb0"
     },
     {
       "added_at": null,
@@ -543,22 +543,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Back To Black (20th Anniversary Edition)",
-        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 275640,
-      "name": "Close To The Front",
-      "url": "https://open.spotify.com/track/5pdIwZWegOJLUCGi2Uo6XP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Frank (Deluxe Edition)",
         "url": "https://open.spotify.com/album/2rWBGF3pKx8Jla9VYMQ8Xc"
       },
@@ -571,6 +555,22 @@
       "duration_ms": 268306,
       "name": "Someone To Watch Over Me - Demo",
       "url": "https://open.spotify.com/track/1NwqbR2nzLJ17TSoW1iiQW"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Back To Black (20th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 275640,
+      "name": "Close To The Front",
+      "url": "https://open.spotify.com/track/5pdIwZWegOJLUCGi2Uo6XP"
     },
     {
       "added_at": null,
@@ -615,6 +615,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Life Is Good",
+        "url": "https://open.spotify.com/album/4tpG2K3nqcrFNGBikX3dc0"
+      },
+      "artists": [
+        {
+          "name": "Nas",
+          "url": "https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q"
+        },
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 356466,
+      "name": "Cherry Wine",
+      "url": "https://open.spotify.com/track/4K7jd5Wm09iF9xum3gfExb"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Back To Black (20th Anniversary Edition)",
         "url": "https://open.spotify.com/album/3JW4P2Mt4E772Bov2eN0qH"
       },
@@ -627,22 +647,6 @@
       "duration_ms": 193586,
       "name": "I've Been Drinkin' - Just Friends / Alternative Version",
       "url": "https://open.spotify.com/track/36Y00tjSwYowJizmnj9q69"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Rehab (Remixes & B Sides)",
-        "url": "https://open.spotify.com/album/59tk7qXLhxAKaWa5BghvGD"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 217960,
-      "name": "Rehab - Demo Version",
-      "url": "https://open.spotify.com/track/6HygFcocG8OrWHVnxBXp6b"
     },
     {
       "added_at": null,
@@ -683,22 +687,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Life Is Good",
-        "url": "https://open.spotify.com/album/4tpG2K3nqcrFNGBikX3dc0"
+        "name": "Rehab (Remixes & B Sides)",
+        "url": "https://open.spotify.com/album/59tk7qXLhxAKaWa5BghvGD"
       },
       "artists": [
-        {
-          "name": "Nas",
-          "url": "https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q"
-        },
         {
           "name": "Amy Winehouse",
           "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
         }
       ],
-      "duration_ms": 356466,
-      "name": "Cherry Wine",
-      "url": "https://open.spotify.com/track/4K7jd5Wm09iF9xum3gfExb"
+      "duration_ms": 217960,
+      "name": "Rehab - Demo Version",
+      "url": "https://open.spotify.com/track/6HygFcocG8OrWHVnxBXp6b"
     },
     {
       "added_at": null,
@@ -743,22 +743,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Fuckery (Me & Mr Jones - Original Demo)",
-        "url": "https://open.spotify.com/album/4XW0oFx8MjEVQ42KzvOosp"
-      },
-      "artists": [
-        {
-          "name": "Amy Winehouse",
-          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
-        }
-      ],
-      "duration_ms": 151840,
-      "name": "Fuckery - Me & Mr Jones / Original Demo",
-      "url": "https://open.spotify.com/track/1XzafONBlJpskpZhO3QgZX"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Frank",
         "url": "https://open.spotify.com/album/3kGbxqlVl3LqjifxlubtcT"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 130080,
       "name": "I Heard Love Is Blind",
       "url": "https://open.spotify.com/track/6hNQwu4W67RNkPOTiQe3iZ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fuckery (Me & Mr Jones - Original Demo)",
+        "url": "https://open.spotify.com/album/4XW0oFx8MjEVQ42KzvOosp"
+      },
+      "artists": [
+        {
+          "name": "Amy Winehouse",
+          "url": "https://open.spotify.com/artist/6Q192DXotxtaysaqNPy5yR"
+        }
+      ],
+      "duration_ms": 151840,
+      "name": "Fuckery - Me & Mr Jones / Original Demo",
+      "url": "https://open.spotify.com/track/1XzafONBlJpskpZhO3QgZX"
     },
     {
       "added_at": null,

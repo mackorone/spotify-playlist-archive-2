@@ -4,7 +4,7 @@
 
 > Heartwarming carols and classical Christmas favourites, guaranteed to make any festive occasion merry and bright.
 
-277 songs - 15 hr 9 min
+278 songs - 15 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -148,6 +148,7 @@
 | [Little Drummer Boy](https://open.spotify.com/track/0BEC6RRx5w9UvbYzyWai49) | [The City of Prague Philharmonic Orchestra](https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu), [Crouch End Festival Chorus](https://open.spotify.com/artist/5z1FDKqosEGwr8HrgzNa0q) | [The Greatest Christmas Choral Classics](https://open.spotify.com/album/6ofE22BFZVaJ54SmWgHtkk) | 3:01 | 2021-11-29 |  |
 | [Little Drummer Boy](https://open.spotify.com/track/5Bk7yTPZY9CV4mbIR1hHVO) | [The City of Prague Philharmonic Orchestra](https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu), [Crouch End Festival Chorus](https://open.spotify.com/artist/5z1FDKqosEGwr8HrgzNa0q) | [The Greatest Christmas Choral Classics](https://open.spotify.com/album/6v5ZUwOa6PrDi4hEzYUjkc) | 3:01 | 2021-11-29 | 2022-12-04 |
 | [Little Drummer Boy](https://open.spotify.com/track/7Dt5udIZei9CnQ9dSlckpG) | [The City of Prague Philharmonic Orchestra](https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu), [Crouch End Festival Chorus](https://open.spotify.com/artist/5z1FDKqosEGwr8HrgzNa0q) | [Christmas Choral Classics](https://open.spotify.com/album/7flf53PSWVU2cHuNn6oVJi) | 3:01 | 2022-11-25 | 2024-04-19 |
+| [Little Things \- Christmas Version](https://open.spotify.com/track/3QF0ZSv0xz3V5eiPbz3Czq) | [Adrián Berenguer](https://open.spotify.com/artist/7rIUiy8qJEFQ5oooWdnhQv) | [Little Things \(Christmas Version\)](https://open.spotify.com/album/1xgrOPCsbFYPrC7nlag1un) | 3:11 | 2026-12-11 |  |
 | [Lo, How a Rose E'er Blooming](https://open.spotify.com/track/3BS658jjE4Os7pl8mZ1JK0) | [Michael Praetorius](https://open.spotify.com/artist/0OTPgUKkDp058dC3czXFM2), [Jan Sandström](https://open.spotify.com/artist/7F9CKy8D6gXd8FWRP2DxyY), [Elora Festival Singers](https://open.spotify.com/artist/5nT4cLeFAQJszMSk06DvDy), [Noel Edison](https://open.spotify.com/artist/3XDSnbQl8YjKtXZjweDQjy) | [The Wonder of Christmas](https://open.spotify.com/album/31FdebdWzsv9oGTkgIEMJP) | 3:26 | 2021-11-29 | 2024-04-19 |
 | [Lo, How a Rose E'er Blooming](https://open.spotify.com/track/7BpEUnCvEqCULdHH4Ja3z8) | [Michael Praetorius](https://open.spotify.com/artist/0OTPgUKkDp058dC3czXFM2), [Jan Sandström](https://open.spotify.com/artist/7F9CKy8D6gXd8FWRP2DxyY), [The Elora Singers](https://open.spotify.com/artist/6V3rM6AuJ8NIe35TeOiSR5), [Noel Edison](https://open.spotify.com/artist/3XDSnbQl8YjKtXZjweDQjy) | [The Wonder of Christmas](https://open.spotify.com/album/4haacqQmvY9rUIcb5HyC4J) | 3:26 | 2021-11-29 |  |
 | [Lully, Lulla, Lullay](https://open.spotify.com/track/5IH3g2BW7Jw5yRSMPyZTL4) | [Philip Stopford](https://open.spotify.com/artist/0hmhv5CTaXOilOf0hGeIvN), [Caroline Halls](https://open.spotify.com/artist/6euU6qXdcVXMg6a7iLtRKh), [Owen Rees](https://open.spotify.com/artist/2Ow7eyDTZeStZGBfQcacUt) | [Carols from Queen's](https://open.spotify.com/album/3tjzMxDobWALsXVD812u27) | 4:17 | 2021-11-29 |  |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaRH3BidpSgn.md) - [plain]
 
 > <a href="spotify:artist:0ygIgsjUzKivFgxgjQ9iV9">Jacques Greene</a>'s favourite tracks\. Updated regularly\. Curated by Jacques Greene\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,362 likes - 50 songs - 3 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,370 likes - 50 songs - 3 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaRH3BidpSgn.md) - [plain]
 | 49 | [Elktorn](https://open.spotify.com/track/3AUP3FpNi8ORH8HyPZsq6f) | [Loukeman](https://open.spotify.com/artist/10JL2s5aUztzFyURrFrxtL) | [Sd\-3](https://open.spotify.com/album/1zKvlBFE8d9zNjcBjzitcS) | 2:38 |
 | 50 | [Creationizm](https://open.spotify.com/track/3lvRuQaYkPm6gpfhvhVHnK) | [Otik](https://open.spotify.com/artist/6yvENIf7GmNwYnspB8UCpB) | [Oxytoxin](https://open.spotify.com/album/6IB5Af6Ipn3EWd6S6eZhel) | 5:05 |
 
-Snapshot ID: `AAAAAGEYcOoHtOQeDsP3yBmiMJfljeEK`
+Snapshot ID: `AAAAAAk7/lKJHFmrux1OuhSU2TlR6NcR`

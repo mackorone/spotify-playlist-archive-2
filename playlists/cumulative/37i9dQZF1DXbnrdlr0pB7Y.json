@@ -387,6 +387,24 @@
     },
     {
       "album": {
+        "name": "Brisa Soberana",
+        "url": "https://open.spotify.com/album/12nlssEJXs8WpFghDnv6A7"
+      },
+      "artists": [
+        {
+          "name": "Leo Testoni",
+          "url": "https://open.spotify.com/artist/0aG115WGfnrG8Ck2HFiMm4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184218,
+      "name": "Brisa Soberana",
+      "url": "https://open.spotify.com/track/0rnbWtU5bZ2hgzb8YNSsKZ"
+    },
+    {
+      "album": {
         "name": "Alma Espa\u00f1ola",
         "url": "https://open.spotify.com/album/11nbxi80GDTxHccaAxF50M"
       },

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-10",
-  "description": "Un \u00edcono que marc\u00f3 la m\u00fasica para siempre, gracias Willie Col\u00f3n. \ud83d\udd4a\ufe0f Lo nuevo y lo mejor de la salsa.",
+  "description": "Lo nuevo y lo mejor de la salsa. Cover: Maluma & Grupo Niche",
   "name": "Salsa Nation",
   "tracks": [
     {
@@ -2212,7 +2212,7 @@
       ],
       "date_added": "2024-01-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 231833,
       "name": "Es Ajena",
       "url": "https://open.spotify.com/track/0NIEDfSwUEQ2jfZ0VS0FSz"
@@ -3406,6 +3406,28 @@
       "duration_ms": 383040,
       "name": "Loco Pero Feliz",
       "url": "https://open.spotify.com/track/5yGzJ9gphxtII2eoI1Qj9t"
+    },
+    {
+      "album": {
+        "name": "Loco x Volver (Versi\u00f3n Salsa)",
+        "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2"
+      },
+      "artists": [
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213825,
+      "name": "Loco x Volver - Versi\u00f3n Salsa",
+      "url": "https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ"
     },
     {
       "album": {

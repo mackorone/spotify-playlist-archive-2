@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Pop you need to hear! Cover: Bella Kay",
+  "description": "Pop you need to hear! Cover: Freya Skye",
   "name": "The Pop List",
   "tracks": [
     {
@@ -630,6 +630,28 @@
       "duration_ms": 197639,
       "name": "Angel Of My Dreams",
       "url": "https://open.spotify.com/track/46cW6zufU9Woo11TLs2i6X"
+    },
+    {
+      "album": {
+        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
+      },
+      "artists": [
+        {
+          "name": "JADE",
+          "url": "https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3"
+        },
+        {
+          "name": "Lara Raj",
+          "url": "https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
     },
     {
       "album": {
@@ -3361,6 +3383,24 @@
     },
     {
       "album": {
+        "name": "crushed",
+        "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187834,
+      "name": "crushed",
+      "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
+    },
+    {
+      "album": {
         "name": "Cry about it! (feat. Ravyn Lenae)",
         "url": "https://open.spotify.com/album/4gbcThRmONElpN3nvdqBWd"
       },
@@ -5710,7 +5750,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 262896,
       "name": "FF",
       "url": "https://open.spotify.com/track/5WJSOTl4LAuEipWkTMPSYo"
@@ -12211,6 +12251,24 @@
     },
     {
       "album": {
+        "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
+        "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
+      },
+      "artists": [
+        {
+          "name": "Slayyyter",
+          "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192881,
+      "name": "nekromantik!",
+      "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW"
+    },
+    {
+      "album": {
         "name": "Never Be Yours",
         "url": "https://open.spotify.com/album/3KWfY3MZ8PGDfjQSwqIxJF"
       },
@@ -14292,7 +14350,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 222439,
       "name": "Record Timing",
       "url": "https://open.spotify.com/track/6EFzgukKGkwSscDePNRWL4"
@@ -15354,7 +15412,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187658,
       "name": "Shy Girl",
       "url": "https://open.spotify.com/track/2LIOTreGvPk5GdpeGUqYIu"
@@ -15900,7 +15958,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178425,
       "name": "Something Kinda Strange",
       "url": "https://open.spotify.com/track/5VOLcjt7HsECg5lER5XTAx"
@@ -17650,6 +17708,24 @@
       "duration_ms": 197062,
       "name": "The End",
       "url": "https://open.spotify.com/track/1KNI1JuCWWGet03MmoRp4R"
+    },
+    {
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
     },
     {
       "album": {

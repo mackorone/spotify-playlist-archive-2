@@ -604,7 +604,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 152733,
       "name": "ABIKU",
       "url": "https://open.spotify.com/track/3Fm2esc2BryN2a6hs5Liby"
@@ -816,6 +816,24 @@
       "duration_ms": 178903,
       "name": "Adwoa",
       "url": "https://open.spotify.com/track/6OM34AepZAyNTdRcQFZrd3"
+    },
+    {
+      "album": {
+        "name": "African Baddie",
+        "url": "https://open.spotify.com/album/67AaH8SyLzg8Gay1Cl8r96"
+      },
+      "artists": [
+        {
+          "name": "Tiwa Savage",
+          "url": "https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157777,
+      "name": "African Baddie",
+      "url": "https://open.spotify.com/track/6j6BUfZgqVTq7edXZuq4mG"
     },
     {
       "album": {
@@ -3644,7 +3662,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 206968,
       "name": "BIG TIME (feat. Wizkid)",
       "url": "https://open.spotify.com/track/4zGLBKonWuLSeK35mrUXf0"
@@ -4274,7 +4292,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 311150,
       "name": "Burukutu",
       "url": "https://open.spotify.com/track/4vwzDIuXLtdevmmjPtnemz"
@@ -6480,11 +6498,15 @@
         {
           "name": "Minz",
           "url": "https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT"
+        },
+        {
+          "name": "Zerrydl",
+          "url": "https://open.spotify.com/artist/3sHq8pB8IoGvnatMuoixwd"
         }
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 147539,
       "name": "detty decemba",
       "url": "https://open.spotify.com/track/2xemUae3IA0SlPUqIdawjv"
@@ -10130,7 +10152,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155974,
       "name": "Good Girls",
       "url": "https://open.spotify.com/track/5Nzi4cGdsrGx1Z7bdezBLT"
@@ -10790,6 +10812,36 @@
       "duration_ms": 122264,
       "name": "Hello",
       "url": "https://open.spotify.com/track/6IaFkxSTFT8Fk6Zd3c1deR"
+    },
+    {
+      "album": {
+        "name": "Hello",
+        "url": "https://open.spotify.com/album/6gYV3JBdpOv1WAT92zGTfw"
+      },
+      "artists": [
+        {
+          "name": "No Limit",
+          "url": "https://open.spotify.com/artist/2Ns3GuAU2LYllDr7z20d0e"
+        },
+        {
+          "name": "Tiakola",
+          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        {
+          "name": "Skread",
+          "url": "https://open.spotify.com/artist/6BbceEVcjow8mhQPYK3eBK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196105,
+      "name": "Hello",
+      "url": "https://open.spotify.com/track/6QFXeM42zjNSjwodtLRndq"
     },
     {
       "album": {
@@ -12050,7 +12102,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 235471,
       "name": "Idinma",
       "url": "https://open.spotify.com/track/4WWvP5kgnBfw9YcAQfojh6"
@@ -12222,7 +12274,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 156106,
       "name": "Ikebe Supa",
       "url": "https://open.spotify.com/track/3n1Be6YWSQsSxWggGc0V4l"
@@ -14513,6 +14565,32 @@
     },
     {
       "album": {
+        "name": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+        "url": "https://open.spotify.com/album/6ecQBe2kLkPzBgLeb4UBlW"
+      },
+      "artists": [
+        {
+          "name": "Tempoe",
+          "url": "https://open.spotify.com/artist/1X7glgDhqNq1qn0Qv9g3K4"
+        },
+        {
+          "name": "OMAH LAY",
+          "url": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
+        },
+        {
+          "name": "Victony",
+          "url": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165848,
+      "name": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+      "url": "https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ"
+    },
+    {
+      "album": {
         "name": "LITTLE & LEGENDARY",
         "url": "https://open.spotify.com/album/4oHJ6JejDytkQ5b9GUSohI"
       },
@@ -15628,6 +15706,32 @@
       "duration_ms": 167881,
       "name": "Many Things",
       "url": "https://open.spotify.com/track/7rIHP8C7oHYONnJpLjVnAc"
+    },
+    {
+      "album": {
+        "name": "MANYA",
+        "url": "https://open.spotify.com/album/7sCr2AzWcCbJXxGSRETCnv"
+      },
+      "artists": [
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        },
+        {
+          "name": "WAVE$TAR",
+          "url": "https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ"
+        },
+        {
+          "name": "DaveTheOracle",
+          "url": "https://open.spotify.com/artist/5KbCVC6DvprtEp30AA093z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175636,
+      "name": "MANYA",
+      "url": "https://open.spotify.com/track/2PqhvrDCrPuut8UtsL8Hhd"
     },
     {
       "album": {
@@ -23195,6 +23299,28 @@
     },
     {
       "album": {
+        "name": "Sobobo (with Khaid)",
+        "url": "https://open.spotify.com/album/2AtBfJyWlxjP86o0KuyUYk"
+      },
+      "artists": [
+        {
+          "name": "255",
+          "url": "https://open.spotify.com/artist/7dNuDxuZN795qebo6RlTwK"
+        },
+        {
+          "name": "Khaid",
+          "url": "https://open.spotify.com/artist/2mM6BxFQCd6BHzW4W7VhQP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185739,
+      "name": "Sobobo (with Khaid)",
+      "url": "https://open.spotify.com/track/4wUUDNxeSbBqSC66Ga0cti"
+    },
+    {
+      "album": {
         "name": "Soja",
         "url": "https://open.spotify.com/album/0WrpYqyMi0ZU8EY9AzCdht"
       },
@@ -23514,7 +23640,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 148741,
       "name": "Sound of Freedom",
       "url": "https://open.spotify.com/track/03SVC1mmVkDlUHr82tvygI"
@@ -24270,6 +24396,28 @@
       "duration_ms": 156473,
       "name": "SWAGGA",
       "url": "https://open.spotify.com/track/3TGKQazDOeJyub3Bg7Te7K"
+    },
+    {
+      "album": {
+        "name": "swagged out",
+        "url": "https://open.spotify.com/album/0t2TcS8vuAUxrDDI9KIsF3"
+      },
+      "artists": [
+        {
+          "name": "FOLA",
+          "url": "https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z"
+        },
+        {
+          "name": "Olamide",
+          "url": "https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186902,
+      "name": "swagged out",
+      "url": "https://open.spotify.com/track/1p3Soc1xfFdEr90DAloqEX"
     },
     {
       "album": {
@@ -26787,6 +26935,28 @@
     },
     {
       "album": {
+        "name": "Teni's Party Pack",
+        "url": "https://open.spotify.com/album/6BogBKQ1IauGUWQNT27XmQ"
+      },
+      "artists": [
+        {
+          "name": "Teni",
+          "url": "https://open.spotify.com/artist/3ukrG1BmfEiuo0KDj8YTTS"
+        },
+        {
+          "name": "Timaya",
+          "url": "https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152307,
+      "name": "WHINE AM",
+      "url": "https://open.spotify.com/track/5lwndk3Nh38L9Ake3QdyPh"
+    },
+    {
+      "album": {
         "name": "WHITE LAMBO",
         "url": "https://open.spotify.com/album/3FaUK0uSyAxqfdfW26VuZv"
       },
@@ -26820,7 +26990,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 159945,
       "name": "who does that? (feat. Bella Shmurda)",
       "url": "https://open.spotify.com/track/3ZR7IlqBPK8TrJyZYfFX9L"

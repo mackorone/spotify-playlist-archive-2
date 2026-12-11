@@ -4,7 +4,7 @@
 
 > Workout with Haryanvi Songs.
 
-204 songs - 9 hr 56 min
+205 songs - 9 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -103,7 +103,7 @@
 | [His Grace](https://open.spotify.com/track/332MWQx06lB5rX26awlEou) | [Ndee Kundu](https://open.spotify.com/artist/61P6g4b3TgZ9m2caJlXS4K), [Bintu Pabra](https://open.spotify.com/artist/74L1hcSZY4R6mo3yWNflRe), [Shine](https://open.spotify.com/artist/0tSuiGWMqg0KzeweQKeiIM) | [His Grace](https://open.spotify.com/album/7pEeKnBVNMSxL1L098K1VB) | 3:37 | 2025-09-18 |  |
 | [How We Flex](https://open.spotify.com/track/77KvbW654HJ4iPwcTH4xtY) | [Deep13Bhai](https://open.spotify.com/artist/718tfbSBs9LZeNVAAn19XD), [Shaitan](https://open.spotify.com/artist/3p486QTcZzNDrForILESQ3) | [How We Flex](https://open.spotify.com/album/3cMsgRtPhkpsfOc1K1l4tW) | 2:36 | 2024-12-13 | 2025-05-18 |
 | [HR Alee](https://open.spotify.com/track/7dvIesoeetHINXgjqGJNXD) | [Deepak Sharma](https://open.spotify.com/artist/1rAdtSzr09FZquUOXkEMNQ) | [HR Alee](https://open.spotify.com/album/1uCXOyeJUEJ6mYLOZsUau0) | 2:57 | 2024-05-09 | 2025-09-13 |
-| [Improve](https://open.spotify.com/track/0OItbjp25jDXmq5KJD2RnY) | [Bintu Pabra](https://open.spotify.com/artist/74L1hcSZY4R6mo3yWNflRe) | [Improve](https://open.spotify.com/album/6lI9ygH62c5FqztAqNrgzk) | 3:08 | 2026-10-01 |  |
+| [Improve](https://open.spotify.com/track/0OItbjp25jDXmq5KJD2RnY) | [Bintu Pabra](https://open.spotify.com/artist/74L1hcSZY4R6mo3yWNflRe) | [Improve](https://open.spotify.com/album/6lI9ygH62c5FqztAqNrgzk) | 3:08 | 2026-10-01 | 2026-12-11 |
 | [Inaam](https://open.spotify.com/track/51O38IidoQaQ8XwIoJZ4fw) | [Masoom Sharma](https://open.spotify.com/artist/36iDrP3UnCxsSH9LuSdkDj), [Manisha Sharma](https://open.spotify.com/artist/0zVGGSBVti6Dx67hJstvSf) | [Inaam](https://open.spotify.com/album/5xhWijw7nDOj8OodK0fa1e) | 3:04 | 2023-07-24 | 2024-04-19 |
 | [Inaam](https://open.spotify.com/track/6sR651uGpEJxhZqqnLdYRh) | [Masoom Sharma](https://open.spotify.com/artist/36iDrP3UnCxsSH9LuSdkDj), [Manisha Sharma](https://open.spotify.com/artist/0zVGGSBVti6Dx67hJstvSf) | [Inaam](https://open.spotify.com/album/2XtzyKgKRtm3PcVS01l2zz) | 3:04 | 2024-04-17 | 2025-02-28 |
 | [Intro](https://open.spotify.com/track/4doPskLCTEmR9az9gwiQKj) | [Happie](https://open.spotify.com/artist/1eGqvRKEMYXmbXzOLPVnB8), [Sihag Muzik](https://open.spotify.com/artist/04XbdTO8fkae4s1ExLeYyC) | [Intro](https://open.spotify.com/album/51YgKSHDHcjJIIsA3eUOn9) | 2:42 | 2025-04-18 | 2025-09-25 |
@@ -147,6 +147,7 @@
 | [On The Way](https://open.spotify.com/track/0eXigexcbhLwQXgEtfO8Zv) | [Khasa Aala Chahar](https://open.spotify.com/artist/3yOHCFUZRsaHUu1yefR8ck), [KD](https://open.spotify.com/artist/7iLbRJb6dj3iKikgCmapXn) | [On the Way](https://open.spotify.com/album/39KJPgQ0FsWskTQS3h2UCw) | 3:31 | 2023-07-24 | 2024-04-19 |
 | [On The Way](https://open.spotify.com/track/2iPHhqfqRUEDiHhBq5WICc) | [Khasa Aala Chahar](https://open.spotify.com/artist/3yOHCFUZRsaHUu1yefR8ck), [KD DESIROCK](https://open.spotify.com/artist/4Pq2LW79qotJK4YAMFwlO0) | [On The Way](https://open.spotify.com/album/6w2anhBM6gSig6lvPQncTc) | 3:31 | 2024-04-17 | 2025-01-09 |
 | [One Man Army \(feat\. Prithviraj Pilania & Vaishali Chaudhary\)](https://open.spotify.com/track/12RK89LfoWt2i6hgW9Zjjf) | [Masoom Sharma](https://open.spotify.com/artist/36iDrP3UnCxsSH9LuSdkDj), [Ashu Twinkle](https://open.spotify.com/artist/5J23fam8Qq5thmzmk91qob), [Prithviraj Pilania](https://open.spotify.com/artist/2Sw4dNokvWTGmDnrKL019k), [Vaishali Chaudhary](https://open.spotify.com/artist/1IAz1o1bWqWHYzx0qKoarq) | [One Man Army \(feat\. Prithviraj Pilania & Vaishali Chaudhary\)](https://open.spotify.com/album/0JHg5HFzkC2FCBqRZRJ9LH) | 2:47 | 2025-10-17 | 2025-12-29 |
+| [Or Bta](https://open.spotify.com/track/6HetfF6GSrLE8vMfEldkJT) | [Sintaa](https://open.spotify.com/artist/5Tjcx2u1QHdkVArO0ayf1P) | [Or Bta](https://open.spotify.com/album/3or7mZznEb2Y8tWxPDOFPb) | 2:47 | 2026-12-11 |  |
 | [Original Gangster](https://open.spotify.com/track/6yganQdeXdluMvUWwEKQLI) | [Eshan Bhati](https://open.spotify.com/artist/2wjfEAuQR3ymFMZhyo7aBf) | [Original Gangster](https://open.spotify.com/album/0eBL64eE3sRzvRNDqOH8UE) | 3:01 | 2024-08-30 | 2024-10-24 |
 | [Over Confidence](https://open.spotify.com/track/06uSHFvu4crGsylvkgCroZ) | [Billa Sonipat Ala](https://open.spotify.com/artist/2meesqiC5l9NfNShrgP8Hf), [Komal Chaudhary](https://open.spotify.com/artist/3NDoCvXtQOPngtgRsqjcd3), [Deepty](https://open.spotify.com/artist/6V0gxfUlhg6fOcQGEhcpel) | [Over Confidence](https://open.spotify.com/album/681CueFKwbAwt5kCRVbjRC) | 2:38 | 2025-01-08 | 2026-09-16 |
 | [Pahalwani](https://open.spotify.com/track/3pIyIe9dwEnQyXUQfxaIcd) | [Krishan Madha](https://open.spotify.com/artist/7GTkzMSNgDarYvOGiBHRtL), [Moni Hooda](https://open.spotify.com/artist/7sTD73ts93UaMiWy1hk9KI) | [Pahalwani](https://open.spotify.com/album/7HfKGDVQgJcsZyXN5lklcl) | 4:00 | 2024-05-24 | 2026-02-18 |

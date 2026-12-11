@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-08-09",
-  "description": "Agarren su pareja que es momento de mover ese botecito. De Parranda y Los Morales en portada \ud83e\udd20",
+  "description": "Agarren su pareja que es momento de mover ese botecito. Roberto Luna portada \ud83e\udd20",
   "name": "Cumbia Norte\u00f1a",
   "tracks": [
     {
@@ -412,7 +412,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130500,
       "name": "Bandidas",
       "url": "https://open.spotify.com/track/3SroxZM38FVMw2G1Ggia2P"
@@ -676,6 +676,24 @@
       "duration_ms": 180491,
       "name": "Chimenea - En Vivo",
       "url": "https://open.spotify.com/track/1cgLvBPuUENkEPApSFpt30"
+    },
+    {
+      "album": {
+        "name": "Con M\u00e1s Poder",
+        "url": "https://open.spotify.com/album/7kWBNrqZSS5zgcZDuDIxIy"
+      },
+      "artists": [
+        {
+          "name": "Grupo Poderoso",
+          "url": "https://open.spotify.com/artist/2zx5bY1D24Gse0B3iAeFmB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175542,
+      "name": "Chiquilla",
+      "url": "https://open.spotify.com/track/1nyr1tJQDpyneiznnzfhSh"
     },
     {
       "album": {
@@ -1189,6 +1207,24 @@
     },
     {
       "album": {
+        "name": "Desde El Patio Western Club Sesi\u00f3n 3",
+        "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
+      },
+      "artists": [
+        {
+          "name": "Roberto Luna",
+          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173538,
+      "name": "DON",
+      "url": "https://open.spotify.com/track/6aFdBSeV95UEELRfLTnh5k"
+    },
+    {
+      "album": {
         "name": "Entre Dos Tiempos",
         "url": "https://open.spotify.com/album/12IsEBQE0uDrM5zg71jg1j"
       },
@@ -1605,6 +1641,24 @@
     },
     {
       "album": {
+        "name": "Desde El Patio Western Club Vol.6",
+        "url": "https://open.spotify.com/album/5eSJn6ibIONTWqSULstzKE"
+      },
+      "artists": [
+        {
+          "name": "Sangre X Sangre",
+          "url": "https://open.spotify.com/artist/4vsYsjLDww5ulHaAH5vrew"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153923,
+      "name": "Gracias a Dios",
+      "url": "https://open.spotify.com/track/04C7g2d8YliSMrNaeE3vnQ"
+    },
+    {
+      "album": {
         "name": "Gringo Star",
         "url": "https://open.spotify.com/album/5y0Z4NlZX3DSYqWqrLKD1z"
       },
@@ -1924,6 +1978,24 @@
       "duration_ms": 134234,
       "name": "La Flechita - En Vivo",
       "url": "https://open.spotify.com/track/1MKJ9FCBXbavUvd3hvpdTg"
+    },
+    {
+      "album": {
+        "name": "La F\u00f3rmula",
+        "url": "https://open.spotify.com/album/1kRg7oaG7HzwexbEVZsxLX"
+      },
+      "artists": [
+        {
+          "name": "Grupo Tropical Los Gorriones",
+          "url": "https://open.spotify.com/artist/6wvFzCADgRjzoPoXcC0ucM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203946,
+      "name": "La F\u00f3rmula",
+      "url": "https://open.spotify.com/track/6gjF24W8PzA2tbc2ga72CR"
     },
     {
       "album": {
@@ -3141,6 +3213,24 @@
     },
     {
       "album": {
+        "name": "Es Parte De",
+        "url": "https://open.spotify.com/album/0xMU4DZ23QrDBd5BPOiWH3"
+      },
+      "artists": [
+        {
+          "name": "Roberto Luna",
+          "url": "https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229738,
+      "name": "Qu\u00e9date",
+      "url": "https://open.spotify.com/track/3XmQ5UDFjRH75DK6Wx5bl4"
+    },
+    {
+      "album": {
         "name": "Qu\u00edtame esa morra",
         "url": "https://open.spotify.com/album/7hXQlPZym5DfBktCfKxvLt"
       },
@@ -3434,6 +3524,28 @@
       "duration_ms": 169904,
       "name": "Tocando Fondo - En Vivo",
       "url": "https://open.spotify.com/track/29FTqVtmdmLl5CQQ6DDHPl"
+    },
+    {
+      "album": {
+        "name": "Triplico",
+        "url": "https://open.spotify.com/album/0lYTjc4nF6RhHj1frW9xA5"
+      },
+      "artists": [
+        {
+          "name": "DobleFilo",
+          "url": "https://open.spotify.com/artist/7GngFO995uQKPXfSdyLyPF"
+        },
+        {
+          "name": "Mando",
+          "url": "https://open.spotify.com/artist/5je9bD2UleIqUBGMNnFyPc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153653,
+      "name": "Triplico",
+      "url": "https://open.spotify.com/track/6TXyeFGirVUB134vuYlERn"
     },
     {
       "album": {

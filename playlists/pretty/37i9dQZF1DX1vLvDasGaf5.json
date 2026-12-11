@@ -1,12 +1,12 @@
 {
   "description": "\u662d\u548c\u306e\u6642\u4ee3\u3092\u5f69\u3063\u305f\u30a2\u30cb\u30e1\u30bd\u30f3\u30b0\u3092\u7279\u96c6\u3002Illustration by <a href=\"https://www.instagram.com/nostalook7090/\">NOSTALOOK</a>",
-  "num_followers": 14449,
+  "num_followers": 14464,
   "original_name": "\u662d\u548c\u30a2\u30cb\u30e1",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAP3Q7WTW+wgkwu6KlDziEloH5jvT",
+  "snapshot_id": "AAAAALU0GQTvMRJ5dd5jovPRZhMCha7f",
   "tracks": [
     {
       "added_at": "2025-06-13 16:40:18",
@@ -591,22 +591,6 @@
     {
       "added_at": "2025-06-13 16:40:18",
       "album": {
-        "name": "2000BEST\uff08\u30df\u30ec\u30cb\u30a2\u30e0\u30d9\u30b9\u30c8\uff09\u4e2d\u539f\u3081\u3044\u3053\u3000\u30d9\u30b9\u30c8",
-        "url": "https://open.spotify.com/album/1br0H7DDGX0tXAANMR8AC3"
-      },
-      "artists": [
-        {
-          "name": "Meiko Nakahara",
-          "url": "https://open.spotify.com/artist/0dIGBGRHRiNzdTpZofcJ3Z"
-        }
-      ],
-      "duration_ms": 215226,
-      "name": "\u93e1\u306e\u4e2d\u306e\u30a2\u30af\u30c8\u30ec\u30b9",
-      "url": "https://open.spotify.com/track/5Aqe880HNpsQAkjWqWGqdu"
-    },
-    {
-      "added_at": "2025-06-13 16:40:18",
-      "album": {
         "name": "\u88c5\u7532\u9a0e\u5175\u30dc\u30c8\u30e0\u30ba TV\u7248 \u30aa\u30ea\u30b8\u30ca\u30eb\u30fb\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af \u7dcf\u97f3\u697d\u96c6",
         "url": "https://open.spotify.com/album/353tlzrqPB83dc5xyV30es"
       },
@@ -619,6 +603,22 @@
       "duration_ms": 200200,
       "name": "\u708e\u306e\u3055\u3060\u3081",
       "url": "https://open.spotify.com/track/3Id0aE90BTr56qTxuILr8x"
+    },
+    {
+      "added_at": "2025-06-13 16:40:18",
+      "album": {
+        "name": "2000BEST\uff08\u30df\u30ec\u30cb\u30a2\u30e0\u30d9\u30b9\u30c8\uff09\u4e2d\u539f\u3081\u3044\u3053\u3000\u30d9\u30b9\u30c8",
+        "url": "https://open.spotify.com/album/1br0H7DDGX0tXAANMR8AC3"
+      },
+      "artists": [
+        {
+          "name": "Meiko Nakahara",
+          "url": "https://open.spotify.com/artist/0dIGBGRHRiNzdTpZofcJ3Z"
+        }
+      ],
+      "duration_ms": 215226,
+      "name": "\u93e1\u306e\u4e2d\u306e\u30a2\u30af\u30c8\u30ec\u30b9",
+      "url": "https://open.spotify.com/track/5Aqe880HNpsQAkjWqWGqdu"
     },
     {
       "added_at": "2025-06-13 16:40:18",

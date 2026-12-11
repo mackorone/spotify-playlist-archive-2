@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-18",
-  "description": "M\u00fasica brasileira fora da curva. Foto: pedro lanches",
+  "description": "M\u00fasica brasileira fora da curva. Foto: Jovem Dion\u00edsio",
   "name": "alt BR",
   "tracks": [
     {
@@ -1578,7 +1578,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 142682,
       "name": "ARMADURA ARMADILHA",
       "url": "https://open.spotify.com/track/2qtSDKYyQVr1ef0XgIfPcw"
@@ -5858,7 +5858,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 353179,
       "name": "Elas Dizem Tudo pra Quem Caminha",
       "url": "https://open.spotify.com/track/4q7bIdBEYSFpt3xsK63Kkn"
@@ -5952,6 +5952,24 @@
       "duration_ms": 239253,
       "name": "emocionado",
       "url": "https://open.spotify.com/track/4uCH6RwQDCsAkJKXTjjtkC"
+    },
+    {
+      "album": {
+        "name": "Encanadores",
+        "url": "https://open.spotify.com/album/5dXf3Onxo8zv8jNJmgLICo"
+      },
+      "artists": [
+        {
+          "name": "Celacanto",
+          "url": "https://open.spotify.com/artist/1zbFg089KZ1A5YYby6qYtQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210857,
+      "name": "Encanadores",
+      "url": "https://open.spotify.com/track/0yik9McyvXk3fmqQOrL81A"
     },
     {
       "album": {
@@ -10890,7 +10908,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200887,
       "name": "Morcega",
       "url": "https://open.spotify.com/track/4X6ahvTtoxqt99uFNvzmVb"
@@ -11588,7 +11606,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187500,
       "name": "No Lugar",
       "url": "https://open.spotify.com/track/1vhNRQZLL0PtdpkzLucwK0"
@@ -13597,6 +13615,24 @@
     },
     {
       "album": {
+        "name": "Perigos da Noite",
+        "url": "https://open.spotify.com/album/288w5d5plBV8NxsGnXFJBE"
+      },
+      "artists": [
+        {
+          "name": "Jovem Dionisio",
+          "url": "https://open.spotify.com/artist/4m5LghDfOKFZNEBZ0GO1OQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192938,
+      "name": "Perigos da Noite",
+      "url": "https://open.spotify.com/track/6PkQfM2WktcrDzhoGDE63a"
+    },
+    {
+      "album": {
         "name": "Noite de Lua Torta",
         "url": "https://open.spotify.com/album/7IBmOqntSb3i6HSOFIdBCV"
       },
@@ -15105,6 +15141,28 @@
     },
     {
       "album": {
+        "name": "Roqui de Ver\u00e3o",
+        "url": "https://open.spotify.com/album/6WDcE8wUvJUKmsLMlxX5wq"
+      },
+      "artists": [
+        {
+          "name": "T\u00e1tio",
+          "url": "https://open.spotify.com/artist/7C4o7kUxg8IUZhFmn7WWRu"
+        },
+        {
+          "name": "Luiza Brina",
+          "url": "https://open.spotify.com/artist/09h0yBO50UAcaFa4papv3X"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268506,
+      "name": "Roqui de Ver\u00e3o",
+      "url": "https://open.spotify.com/track/30LMbzksfdZTit4CBXFmLQ"
+    },
+    {
+      "album": {
         "name": "Rotina",
         "url": "https://open.spotify.com/album/2VTSX1KLy3MtO0qcrZBoG9"
       },
@@ -16010,7 +16068,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 242500,
       "name": "SIM!",
       "url": "https://open.spotify.com/track/0FKiqBavvrUq9csPKGQxEY"
@@ -18900,6 +18958,24 @@
       "duration_ms": 245496,
       "name": "Vidadulta",
       "url": "https://open.spotify.com/track/2h79C5Bj9nrI3FotE3TbZ8"
+    },
+    {
+      "album": {
+        "name": "Desvarios em sextas-feiras \u00e0 noite (estendido)",
+        "url": "https://open.spotify.com/album/2G0ivZ77QkYxiW6oBYNjFN"
+      },
+      "artists": [
+        {
+          "name": "TINN",
+          "url": "https://open.spotify.com/artist/36I80iG1HUNzgtpM34yJlq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176210,
+      "name": "Vidalouca",
+      "url": "https://open.spotify.com/track/5UGb4m9pj0MHmCTL9B5O1j"
     },
     {
       "album": {

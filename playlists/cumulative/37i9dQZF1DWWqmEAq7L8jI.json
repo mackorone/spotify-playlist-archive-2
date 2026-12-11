@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-20",
-  "description": "Dale play y que la m\u00fasica te acompa\u00f1e  \ud83d\udcf8 Rusherking",
+  "description": "Dale play y que la m\u00fasica te acompa\u00f1e  \ud83d\udcf8 Silvestre Y La Naranja",
   "name": "Radio Pop",
   "tracks": [
     {
@@ -728,6 +728,24 @@
       "duration_ms": 157194,
       "name": "Amor Aburrido",
       "url": "https://open.spotify.com/track/1obViPsBiBhsZY2fuBPLD0"
+    },
+    {
+      "album": {
+        "name": "Amor Digital",
+        "url": "https://open.spotify.com/album/0pTmMt7oACl4Cdftb46n66"
+      },
+      "artists": [
+        {
+          "name": "Silvestre y La Naranja",
+          "url": "https://open.spotify.com/artist/1hE5imhaIrCEKoHLHW9aCO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176383,
+      "name": "Amor Digital",
+      "url": "https://open.spotify.com/track/00ooH7ryVlo7ohFbi8c4e7"
     },
     {
       "album": {
@@ -1878,6 +1896,28 @@
       "duration_ms": 191979,
       "name": "Como Antes",
       "url": "https://open.spotify.com/track/2d7y3J6e0lJudzXXhpy5qJ"
+    },
+    {
+      "album": {
+        "name": "Coraz\u00f3n Desvelado",
+        "url": "https://open.spotify.com/album/7ikhvkp5yAtmoGy8Hn5cou"
+      },
+      "artists": [
+        {
+          "name": "Joelle Levy",
+          "url": "https://open.spotify.com/artist/3PDji1lPMrS6awaEbXwa45"
+        },
+        {
+          "name": "esperanzah.",
+          "url": "https://open.spotify.com/artist/1vRM1MjuevPK5oTTYOoZS6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178062,
+      "name": "Como el Mar",
+      "url": "https://open.spotify.com/track/523zGl2GS2HYfDIO6g1OEc"
     },
     {
       "album": {
@@ -3188,7 +3228,7 @@
       ],
       "date_added": "2025-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220240,
       "name": "El Problema Del Amor",
       "url": "https://open.spotify.com/track/7yWTrC2PBucZfyt8EJ3v17"
@@ -3672,7 +3712,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158029,
       "name": "Friends and Lovers",
       "url": "https://open.spotify.com/track/0QRbb9XrIYZECU7mutfpV0"
@@ -6677,6 +6717,28 @@
     },
     {
       "album": {
+        "name": "no me acuerdo de mis ex",
+        "url": "https://open.spotify.com/album/6VdrL2FtrpEk6EA5ufMC3c"
+      },
+      "artists": [
+        {
+          "name": "Olivia Wald",
+          "url": "https://open.spotify.com/artist/2NprLCmdQotBBAaeXrjSU0"
+        },
+        {
+          "name": "Chiara Oliver",
+          "url": "https://open.spotify.com/artist/5zeSRJxJzaOyxt9p4kxMLg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172926,
+      "name": "no me acuerdo de mis ex",
+      "url": "https://open.spotify.com/track/3nuVMGFda0x05wEcUSQL0z"
+    },
+    {
+      "album": {
         "name": "NO ME APURES",
         "url": "https://open.spotify.com/album/6G8FpsRV5dChImgTRyeyDZ"
       },
@@ -8228,7 +8290,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 236240,
       "name": "Ser\u00e1 mejor",
       "url": "https://open.spotify.com/track/3ii1yByF0OjwTx7JZAm6uN"
@@ -8776,6 +8838,24 @@
       "duration_ms": 199612,
       "name": "Supersuave",
       "url": "https://open.spotify.com/track/6S9PfhipGEpTmXZNL9FyfO"
+    },
+    {
+      "album": {
+        "name": "Su\u00e9ltame",
+        "url": "https://open.spotify.com/album/0EEwskaoLPlaEX71VW2CKs"
+      },
+      "artists": [
+        {
+          "name": "Soffia Philo",
+          "url": "https://open.spotify.com/artist/5o1ARHZ2fhll5jILdQp84X"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180612,
+      "name": "Su\u00e9ltame",
+      "url": "https://open.spotify.com/track/2VQZMRbt9a8UsukGTTdeML"
     },
     {
       "album": {
@@ -9632,7 +9712,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 186260,
       "name": "Tus Errores",
       "url": "https://open.spotify.com/track/57JOyleJlwAZRzB5LQQQVf"

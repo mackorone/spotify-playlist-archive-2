@@ -1,35 +1,83 @@
 {
   "description": "\u00d6ll bestu l\u00f6gin \u00ed augnablikinu!",
-  "num_followers": 30266,
+  "num_followers": 30261,
   "original_name": "Hot Hits Iceland",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPV389xt4aoo2VWfwJTxUw2tDRSC",
+  "snapshot_id": "AAAAAJQeib/qsYKQ3+/c1Adqo4P+tuG6",
   "tracks": [
     {
-      "added_at": "2026-11-02 10:22:32",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
-        "name": "\u00cd fyrsta sinn",
-        "url": "https://open.spotify.com/album/5w5Wp6KXfODAxMeHhdI0ju"
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
       },
       "artists": [
         {
-          "name": "Maron Birnir",
-          "url": "https://open.spotify.com/artist/5ZND8KTohJiibAgLwfkpXK"
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
         },
         {
-          "name": "HelgiT",
-          "url": "https://open.spotify.com/artist/18GKco27D5UR5NpzIMugbL"
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
         }
       ],
-      "duration_ms": 115340,
-      "name": "\u00c9g sver",
-      "url": "https://open.spotify.com/track/7kbSw7VB605Dx7BwL2MMWl"
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
-      "added_at": "2026-11-02 10:30:51",
+      "added_at": "2026-12-11 00:00:05",
+      "album": {
+        "name": "H\u00e6rra",
+        "url": "https://open.spotify.com/album/4JmkvpPkwtE07WREkhrz8J"
+      },
+      "artists": [
+        {
+          "name": "S\u00e9ra Bj\u00f6ssi",
+          "url": "https://open.spotify.com/artist/2Gnn51iidR6UIRSFc8vkHF"
+        },
+        {
+          "name": "REA",
+          "url": "https://open.spotify.com/artist/2A2rwKj9sRgbaB8r3cXcFx"
+        },
+        {
+          "name": "H\u00e1ski",
+          "url": "https://open.spotify.com/artist/4sFpLVLUs2JUcRucrWxnVE"
+        }
+      ],
+      "duration_ms": 175000,
+      "name": "H\u00e6rra",
+      "url": "https://open.spotify.com/track/0bEF1BlC30Co2sNjkeucfT"
+    },
+    {
+      "added_at": "2026-12-11 00:00:05",
+      "album": {
+        "name": "L\u00edf 2",
+        "url": "https://open.spotify.com/album/6gW07ArrcAQf2D6B0CDV2z"
+      },
+      "artists": [
+        {
+          "name": "tatjana",
+          "url": "https://open.spotify.com/artist/291ohykNwzL3QugnbCf4Ju"
+        },
+        {
+          "name": "Birnir",
+          "url": "https://open.spotify.com/artist/7FRQP6Ivwv3DQCLxpR3I6Z"
+        }
+      ],
+      "duration_ms": 246850,
+      "name": "Efsta h\u00e6\u00f0",
+      "url": "https://open.spotify.com/track/1HtSW5DsVfMXHJGDZiBNju"
+    },
+    {
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Housewife",
         "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
@@ -45,7 +93,7 @@
       "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
     },
     {
-      "added_at": "2026-11-02 10:30:51",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "City Of Joy",
         "url": "https://open.spotify.com/album/2Phb5pZhEo0LRYWyoTfuw6"
@@ -73,7 +121,7 @@
       "url": "https://open.spotify.com/track/4vDJSDWkxVobVfmI6hKgDo"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Hugsa sk\u00fdrt",
         "url": "https://open.spotify.com/album/7sG8kELrHVV8esBSVfnzgK"
@@ -93,31 +141,7 @@
       "url": "https://open.spotify.com/track/3Pe74NsPbSjp1Kv2he8ZHr"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
-      "album": {
-        "name": "H\u00e6rra",
-        "url": "https://open.spotify.com/album/4JmkvpPkwtE07WREkhrz8J"
-      },
-      "artists": [
-        {
-          "name": "S\u00e9ra Bj\u00f6ssi",
-          "url": "https://open.spotify.com/artist/2Gnn51iidR6UIRSFc8vkHF"
-        },
-        {
-          "name": "REA",
-          "url": "https://open.spotify.com/artist/2A2rwKj9sRgbaB8r3cXcFx"
-        },
-        {
-          "name": "H\u00e1ski",
-          "url": "https://open.spotify.com/artist/4sFpLVLUs2JUcRucrWxnVE"
-        }
-      ],
-      "duration_ms": 175000,
-      "name": "H\u00e6rra",
-      "url": "https://open.spotify.com/track/0bEF1BlC30Co2sNjkeucfT"
-    },
-    {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "bararara",
         "url": "https://open.spotify.com/album/3FH7CWfONspUH95avG1TNA"
@@ -133,7 +157,27 @@
       "url": "https://open.spotify.com/track/24wNSeNXxSruy3iDu9OSD5"
     },
     {
-      "added_at": "2026-11-30 18:23:36",
+      "added_at": "2026-12-11 00:00:05",
+      "album": {
+        "name": "\u00cd fyrsta sinn",
+        "url": "https://open.spotify.com/album/5w5Wp6KXfODAxMeHhdI0ju"
+      },
+      "artists": [
+        {
+          "name": "Maron Birnir",
+          "url": "https://open.spotify.com/artist/5ZND8KTohJiibAgLwfkpXK"
+        },
+        {
+          "name": "HelgiT",
+          "url": "https://open.spotify.com/artist/18GKco27D5UR5NpzIMugbL"
+        }
+      ],
+      "duration_ms": 115340,
+      "name": "\u00c9g sver",
+      "url": "https://open.spotify.com/track/7kbSw7VB605Dx7BwL2MMWl"
+    },
+    {
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
         "url": "https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8"
@@ -165,7 +209,7 @@
       "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "PRIMA",
         "url": "https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs"
@@ -181,7 +225,7 @@
       "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
     },
     {
-      "added_at": "2026-11-02 10:30:51",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Stoppa stutt",
         "url": "https://open.spotify.com/album/77JskpXowBNYQetwTzntqS"
@@ -201,7 +245,7 @@
       "url": "https://open.spotify.com/track/5xZR4S2NyQFhXJe9vmKBpH"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "F\u00e6ddur til \u00feess a\u00f0 vera \u00feinn",
         "url": "https://open.spotify.com/album/38Tyw3AWAHGy2MCN4SKRTs"
@@ -217,27 +261,7 @@
       "url": "https://open.spotify.com/track/4uUuzqYK8VMSHm8Ugf0BQx"
     },
     {
-      "added_at": "2026-11-02 10:30:51",
-      "album": {
-        "name": "L\u00edf 2",
-        "url": "https://open.spotify.com/album/6gW07ArrcAQf2D6B0CDV2z"
-      },
-      "artists": [
-        {
-          "name": "tatjana",
-          "url": "https://open.spotify.com/artist/291ohykNwzL3QugnbCf4Ju"
-        },
-        {
-          "name": "Birnir",
-          "url": "https://open.spotify.com/artist/7FRQP6Ivwv3DQCLxpR3I6Z"
-        }
-      ],
-      "duration_ms": 246850,
-      "name": "Efsta h\u00e6\u00f0",
-      "url": "https://open.spotify.com/track/1HtSW5DsVfMXHJGDZiBNju"
-    },
-    {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Visitor",
         "url": "https://open.spotify.com/album/1Aye7tEOHfJ3hDJIeJFggF"
@@ -253,7 +277,7 @@
       "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Stopp",
         "url": "https://open.spotify.com/album/0jxRKNAaXKXxE2jusA5Pfl"
@@ -273,7 +297,7 @@
       "url": "https://open.spotify.com/track/5B6HbortdKqmO6fnR1LqSV"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "LEIKURINN ER LEIKURINN",
         "url": "https://open.spotify.com/album/68Q0d4B71X0kVm0eZUh0ZP"
@@ -293,7 +317,7 @@
       "url": "https://open.spotify.com/track/4TF2zIRzf7lYueF8M3m10c"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Stj\u00f6rnuhr\u00f6p",
         "url": "https://open.spotify.com/album/4FlZbwNWO19SPnbqVxc8s1"
@@ -317,7 +341,7 @@
       "url": "https://open.spotify.com/track/536orMCZdnA0P1tKewcrHp"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "\u00daT",
         "url": "https://open.spotify.com/album/7M1QvUgGaNM5tEPBQ5iqiR"
@@ -333,7 +357,7 @@
       "url": "https://open.spotify.com/track/3m24tIcvw6Uu84F9bQ2bKN"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Sama sta\u00f0",
         "url": "https://open.spotify.com/album/4OILmcTnYETZPOdtoakQKi"
@@ -349,7 +373,7 @@
       "url": "https://open.spotify.com/track/4N06eE0cjXt4ZPJTSzS5Ny"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Barnsfa\u00f0ir",
         "url": "https://open.spotify.com/album/6xkNGVQ0RlYtSCslHYVY6F"
@@ -369,7 +393,7 @@
       "url": "https://open.spotify.com/track/6HqnOqevEhQvUOuqxyiEVL"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "V\u00e6ntanlega",
         "url": "https://open.spotify.com/album/0DWeIfrAEVYMfIl0IHsTdM"
@@ -393,7 +417,7 @@
       "url": "https://open.spotify.com/track/2OA8cDpbtPE3nx6H0JmMmj"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "you seem pretty sad for a girl so in love",
         "url": "https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl"
@@ -409,7 +433,7 @@
       "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Oh yeah?",
         "url": "https://open.spotify.com/album/289GZwycrFReuNB706obBx"
@@ -425,7 +449,7 @@
       "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "T\u00d3NLIST TIL A\u00d0 SIGRA VI\u00d0",
         "url": "https://open.spotify.com/album/2yqwaUL7NiAtvNGYRTlWCW"
@@ -445,7 +469,7 @@
       "url": "https://open.spotify.com/track/7dx6iDysKE7LuFXvXoatcr"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "hate that i made you love me",
         "url": "https://open.spotify.com/album/1x159B5VzbDWAGBik5cr1z"
@@ -461,7 +485,7 @@
       "url": "https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "T\u00edgrisd\u00fdr",
         "url": "https://open.spotify.com/album/5avpFx1jpMBAkvnCQzYWHP"
@@ -481,7 +505,7 @@
       "url": "https://open.spotify.com/track/1gOizp5qByisN2mKI64Eox"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Dandelion",
         "url": "https://open.spotify.com/album/6nrtxtgaD9zSYBl9APvOCH"
@@ -497,7 +521,7 @@
       "url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Animal",
         "url": "https://open.spotify.com/album/3ybCwWDhYDt2GYSCYFiF83"
@@ -513,7 +537,7 @@
       "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Naggar",
         "url": "https://open.spotify.com/album/0SMScaF88wMBN08ZGvA6vz"
@@ -537,7 +561,7 @@
       "url": "https://open.spotify.com/track/0yHR1QnAjAsSC8WAJIWXSS"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Dai Dai",
         "url": "https://open.spotify.com/album/2eeufspLkAubwTJfOGSrI8"
@@ -557,23 +581,7 @@
       "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
-      "album": {
-        "name": "Don't Forget About Me, Demos",
-        "url": "https://open.spotify.com/album/05jbNkYoEQdjVDHEHtg1gY"
-      },
-      "artists": [
-        {
-          "name": "Dominic Fike",
-          "url": "https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs"
-        }
-      ],
-      "duration_ms": 97960,
-      "name": "Babydoll",
-      "url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc"
-    },
-    {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Alveg farinn",
         "url": "https://open.spotify.com/album/49yLYuCIvr9OsEAfpv8D1f"
@@ -589,7 +597,7 @@
       "url": "https://open.spotify.com/track/1jGqqFrSgtknDJCcrpeyBz"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "\u00cdslenski draumurinn",
         "url": "https://open.spotify.com/album/5z5KYSkxzw2AalpJVLxSya"
@@ -609,7 +617,7 @@
       "url": "https://open.spotify.com/track/2gXAPQRBr1WWqJos2EaXzM"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Mitt Litla Leyndarm\u00e1l",
         "url": "https://open.spotify.com/album/47oxtFvxJm1rsd4PVXpe6T"
@@ -629,7 +637,7 @@
       "url": "https://open.spotify.com/track/4pXl4BU2KqwsplN0tCJX4U"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Sumari\u00f0",
         "url": "https://open.spotify.com/album/4URlqV3L76lvnmrBpBKCCk"
@@ -645,7 +653,7 @@
       "url": "https://open.spotify.com/track/0C0KHWR5vwYzDWGv81pfaw"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "MEIRA.",
         "url": "https://open.spotify.com/album/0ULKuGYiKOjKKd98bn3bgS"
@@ -665,7 +673,7 @@
       "url": "https://open.spotify.com/track/3SFBKbYnK6bW0GJCCicGT6"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "THIS MUSIC MAY CONTAIN HOPE.",
         "url": "https://open.spotify.com/album/3ZN01xzenGMhWHdC5kfAe9"
@@ -681,7 +689,7 @@
       "url": "https://open.spotify.com/track/7eYzn1CuiJK6VvUhf8zA6k"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "T\u00d3NLIST TIL A\u00d0 SIGRA VI\u00d0",
         "url": "https://open.spotify.com/album/2yqwaUL7NiAtvNGYRTlWCW"
@@ -697,7 +705,7 @@
       "url": "https://open.spotify.com/track/5x5co4f7pHOWzYcnponeMk"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "MEIRA.",
         "url": "https://open.spotify.com/album/0ULKuGYiKOjKKd98bn3bgS"
@@ -721,7 +729,7 @@
       "url": "https://open.spotify.com/track/2VlHnGdXiVYsgWPVqV92Pt"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "The Divine Feminine",
         "url": "https://open.spotify.com/album/6f6tko6NWoH00cyFOl4VYQ"
@@ -741,7 +749,7 @@
       "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Ekkert Breyst",
         "url": "https://open.spotify.com/album/3Cpyn9KzmidNBmjwNJLiKu"
@@ -757,7 +765,7 @@
       "url": "https://open.spotify.com/track/1mQW5cs5e794MYX52o4icD"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "KBE kynnir: Legend \u00ed Leiknum",
         "url": "https://open.spotify.com/album/5hoR5fg75A1FiQMjOLgpj3"
@@ -773,7 +781,7 @@
       "url": "https://open.spotify.com/track/6dqtXAD7TqlhZVroaUigVC"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "MEIRA.",
         "url": "https://open.spotify.com/album/0ULKuGYiKOjKKd98bn3bgS"
@@ -797,7 +805,7 @@
       "url": "https://open.spotify.com/track/47EtQZ3hh5FTwMapLxtDLm"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "F\u00cdLA\u00d0A",
         "url": "https://open.spotify.com/album/1Q4ddJky3ZihDx2IbODfIU"
@@ -817,7 +825,7 @@
       "url": "https://open.spotify.com/track/4Ye1rAbzwDmaycmkKN1GCz"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Self Aware",
         "url": "https://open.spotify.com/album/7Cdqksm4yTfiq0EfKPa86M"
@@ -833,7 +841,7 @@
       "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "ICEMAN",
         "url": "https://open.spotify.com/album/0OAv7DCME2AV4q1KPO95HY"
@@ -849,7 +857,7 @@
       "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Midnight Sun",
         "url": "https://open.spotify.com/album/014U2yqVgeCNqykPGzgyki"
@@ -865,7 +873,7 @@
       "url": "https://open.spotify.com/track/37UCSVSqiPGdR1DijOFyYY"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "F\u00f6studagurinn langi",
         "url": "https://open.spotify.com/album/3Njj4OSymSFbEYxshHrtU2"
@@ -881,7 +889,7 @@
       "url": "https://open.spotify.com/track/78WfDuDCfJzUhOiD9vzsIf"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "OCTANE",
         "url": "https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN"
@@ -897,7 +905,7 @@
       "url": "https://open.spotify.com/track/3B4cjvGlPvyBLNG3AzEgkZ"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "Miklu betri einn",
         "url": "https://open.spotify.com/album/0iWWosOl3XNiDJLEyNpFRM"
@@ -913,7 +921,7 @@
       "url": "https://open.spotify.com/track/5DFkMQKi0vlTWoILzaFpc4"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "S\u00e1tt",
         "url": "https://open.spotify.com/album/5MKoXI1asA8qMwmnPB4QHF"
@@ -929,7 +937,7 @@
       "url": "https://open.spotify.com/track/42l2RMDpR6dKE8SSUzxdiG"
     },
     {
-      "added_at": "2026-10-02 00:00:02",
+      "added_at": "2026-12-11 00:00:05",
       "album": {
         "name": "I Barely Know Her",
         "url": "https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA"

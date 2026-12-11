@@ -4,7 +4,7 @@
 
 > BIG ROOM NEVER DIES \- big room \- bigroom \- bigroom songs \- big room music \- festival music \- future rave songs \- big room dance \- party music \- mainstage songs \- mainstage music \- rave songs \- new edm \- edm songs
 
-306 songs - 14 hr 46 min
+308 songs - 14 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@
 | [Black & Blue \- BLK RSE Remix](https://open.spotify.com/track/0kC1G3OmKcJ20D5F9H508Z) | [KAAZE](https://open.spotify.com/artist/6WGE3kO8ULME2ErBcOksSR), [Simon Ward](https://open.spotify.com/artist/2yi9c8OXkt7PrwbBFOMgjP), [BLK RSE](https://open.spotify.com/artist/2caQqGZcs7vbmAEE0uAWBz) | [Black & Blue \(BLK RSE Remix\)](https://open.spotify.com/album/2Nc36zhlxoObHqvzDStdMp) | 2:52 | 2025-07-04 | 2026-09-11 |
 | [Blinded by Flashing Lights](https://open.spotify.com/track/5wtUh09o65cMwokEiIY1pb) | [YPhor.ia](https://open.spotify.com/artist/7MvldFUr8THcRr14t9belG), [Revealed Recordings](https://open.spotify.com/artist/6aaMlV5Qz8DK66IWgwoUH8) | [Blinded by Flashing Lights](https://open.spotify.com/album/3bgrlM2n8hgr7PoxuVY29K) | 2:49 | 2025-07-04 |  |
 | [Blow The Speakers](https://open.spotify.com/track/3qbqvbfHDtu3nvRFBpnfZB) | [Dr Phunk](https://open.spotify.com/artist/1naX4fxuRaDFlj9tGfIUZk), [Maikki](https://open.spotify.com/artist/6kK6lCbJfPgDH6plFWQQID) | [Blow The Speakers](https://open.spotify.com/album/6gKOvFcZaVixudwxDSsfYb) | 2:43 | 2025-07-04 | 2026-10-02 |
+| [Blow Your Mind](https://open.spotify.com/track/3PxuLPrGqnaFuSbIMsitSV) | [MOR3L](https://open.spotify.com/artist/2yQvf6Yx0YNX3AEB5rJ1sc) | [Blow Your Mind](https://open.spotify.com/album/7yhyq5fQv5kKAitCEELAvK) | 4:01 | 2026-12-10 |  |
 | [BOOM WAVE](https://open.spotify.com/track/2J5oCtJWZ44br5u3uS657f) | [Kohey](https://open.spotify.com/artist/5700ea7BYSV4Uv5qEPQDnx), [AVY](https://open.spotify.com/artist/2oGlEGX1R82pjwdo8ZXEts), [Revealed Recordings](https://open.spotify.com/artist/6aaMlV5Qz8DK66IWgwoUH8) | [BOOM WAVE](https://open.spotify.com/album/0QJsTXNrsZqrAtCEXkmNP5) | 2:30 | 2025-08-21 |  |
 | [Booty](https://open.spotify.com/track/0sStFnqXXLMfS1z8FaXyCz) | [Vaibhav Nagare](https://open.spotify.com/artist/0cH9NkVLSlkxmTB0Vw64pg), [STRBLAST](https://open.spotify.com/artist/7waCeZR7phX8e6XMbijhiT), [Revealed Recordings](https://open.spotify.com/artist/6aaMlV5Qz8DK66IWgwoUH8) | [Booty](https://open.spotify.com/album/6O6bSwqlo49uyVJXUvmuTw) | 2:02 | 2025-07-04 |  |
 | [Booyah](https://open.spotify.com/track/55SPQmrp0XawJSbBtPelaA) | [Showtek](https://open.spotify.com/artist/3gk0OYeLFWYupGFRHqLSR7), [We Are Loud](https://open.spotify.com/artist/2INDI0xc49oGYTZC7fBZjX), [Sonny Wilson](https://open.spotify.com/artist/3gTl4XARdQR2Sy59osG0Ia) | [Booyah](https://open.spotify.com/album/5ci6vrfvJcqiaMGtgatm4o) | 5:11 | 2025-07-04 | 2026-11-21 |
@@ -143,6 +144,7 @@
 | [Imagine](https://open.spotify.com/track/2xH3TsdsxDGIXvRFUPCshQ) | [Matt Dybal](https://open.spotify.com/artist/4QdIbNe6CEKwlaucgaLnA2) | [Imagine](https://open.spotify.com/album/7tDa20mJPcJDrsUWnSq2f3) | 2:36 | 2025-07-04 | 2025-11-08 |
 | [In My Dreams](https://open.spotify.com/track/0rOqHnkfi8KF4xZfkpO3vU) | [Alex Mueller](https://open.spotify.com/artist/6hPJjDkls4G9H1nRUqBPGS), [KATYA BLANCA](https://open.spotify.com/artist/5ljkYJwF54lGQ3buGwzZWV) | [In My Dreams](https://open.spotify.com/album/3UFi1LajksAoUG9fPbk0m1) | 3:12 | 2025-07-04 | 2026-07-24 |
 | [In My Head](https://open.spotify.com/track/6KazYyaSBfKJh3bnHTqzfy) | [MYKRIS](https://open.spotify.com/artist/74FoBhis1hShJt1oBnmXkC) | [In My Head](https://open.spotify.com/album/6qM1AtVAPlGGojDdYfR28o) | 2:30 | 2026-10-15 |  |
+| [In The Moment](https://open.spotify.com/track/24JDXpRdYfWJ6ZDHvnxnXB) | [Josh Le Tissier](https://open.spotify.com/artist/69pPboQes8it3uCuKTF3l9) | [In The Moment](https://open.spotify.com/album/17tVuK9DnsEzWafXFnMFLN) | 2:26 | 2026-12-10 |  |
 | [Inside Your Arms](https://open.spotify.com/track/0tATqVAVy1G5qrXup05Gn3) | [Waxel](https://open.spotify.com/artist/2ntcMtENqlteqaa8NdB087), [BÔN](https://open.spotify.com/artist/4IJUhBXXz5jLD7LkPCmHaK), [Slake Slagger](https://open.spotify.com/artist/72tp31XqMIjIopAqxgD9H2), [Clancy](https://open.spotify.com/artist/1xoxzp7WBw37bAGVrNPnK7) | [Inside Your Arms](https://open.spotify.com/album/2RJkFeHAeEPAPWh6QCSpr8) | 2:59 | 2025-07-04 | 2026-05-23 |
 | [Invictus](https://open.spotify.com/track/7r48kVqgyorgHEf0cm4aWy) | [Bogar Uriel](https://open.spotify.com/artist/3jbFY4fmWJ53dHwGXRYCa4) | [Invictus](https://open.spotify.com/album/11nf92ui8swrMLdwDa3uVk) | 3:14 | 2025-07-04 | 2026-02-14 |
 | [I’m a Psych](https://open.spotify.com/track/0LzP8jmcRl35F655ozju0w) | [Wasback](https://open.spotify.com/artist/3rmYE7edorDWoKVPGk9iLZ), [VolTrack](https://open.spotify.com/artist/0VdqCAMdwy98iuRaUA1psR) | [I’m a Psych](https://open.spotify.com/album/1ozZJ8xkpXnptdVWUb1JFD) | 2:52 | 2025-07-04 |  |

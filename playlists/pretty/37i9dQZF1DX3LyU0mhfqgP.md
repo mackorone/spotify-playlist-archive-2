@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3LyU0mhfqgP.md) - [plain]
 
 > Best GLOW tracks from 2026 as determined by our editors\. Cover: Slayyyter
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,063,378 likes - 76 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,063,282 likes - 76 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3LyU0mhfqgP.md) - [plain]
 | 75 | [Non ci si ama solo in primavera](https://open.spotify.com/track/6P0Bmiv2zEEroMtD3cBrAk) | [Santamarea](https://open.spotify.com/artist/016AD2neE2X7e0ChuREr4o) | [Non ci si ama solo in primavera](https://open.spotify.com/album/4O4w4WbUZvNxPZ2ijhHCdw) | 3:20 |
 | 76 | [HANGOVER GIRL](https://open.spotify.com/track/4IRpoipsrAESkDp5fxW4b9) | [M¥SS KETA](https://open.spotify.com/artist/594PwrFy2mmLueuUwUgoCM), [Miss Bashful](https://open.spotify.com/artist/5skHU2PrWHKFfSTpq9y56C) | [HANGOVER GIRL](https://open.spotify.com/album/4KzO8wGVIUOguCqVWoG70t) | 3:04 |
 
-Snapshot ID: `AAAAAKDc0aT5mvIWZlRjFKq4GC0ngJA6`
+Snapshot ID: `AAAAAH3ovB/lRzd8EzbVMH6jE52g4mwA`

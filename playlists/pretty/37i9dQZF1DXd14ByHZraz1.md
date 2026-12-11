@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd14ByHZraz1.md) - [plain]
 
 > Vem com as tracks dos maiores nomes da música eletrônica nacional\. Foto: Roddy Lima
 
-[Spotify](https://open.spotify.com/user/spotify) - 903,821 likes - 50 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 903,721 likes - 50 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd14ByHZraz1.md) - [plain]
 | 49 | [Vida Passageira](https://open.spotify.com/track/2r8EseX5JeIxVAGvLyRD3d) | [illusionize](https://open.spotify.com/artist/3RloA7E4XMItSP4FjMBv3L), [Brisotti](https://open.spotify.com/artist/3L0kwteWrevLGtjvQVYLcl), [MC Tuto](https://open.spotify.com/artist/6aoGgTKGqtsjj48ymcNs4Z) | [Vida Passageira](https://open.spotify.com/album/0JvpismjshezhHk6qltzqw) | 2:41 |
 | 50 | [Baby Boy](https://open.spotify.com/track/3bMmU5C3OOeG2MiEEnzSaD) | [Malik Mustache](https://open.spotify.com/artist/5FcXaC6DLXy2s4HFGqERWU) | [Baby Boy](https://open.spotify.com/album/1bYCy4wdRo9gq2aZbL9rFo) | 3:30 |
 
-Snapshot ID: `AAAAAH8lDXmxqBOk1uOjtIlWpSmOzWxD`
+Snapshot ID: `AAAAALrjdbOOa6avdGXS7wgaf60MRwzH`

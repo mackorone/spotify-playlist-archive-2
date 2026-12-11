@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 
 > The songs soundtracking the best years
 
-[Spotify](https://open.spotify.com/user/spotify) - 88,985 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 89,060 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,10 +45,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 | 35 | [MAD](https://open.spotify.com/track/6mGUY6CaFbnK9a6YxV5lpJ) | [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ), [WurlD](https://open.spotify.com/artist/5x2vmU3Hj2Y66luW7c7vIn) | [MAD](https://open.spotify.com/album/0zlsKxFVoZdXOJKtfx6Qwa) | 3:58 |
 | 36 | [Coolest Kid in Africa \(feat\. Nasty C\)](https://open.spotify.com/track/6A7oGoKJDwL0l0FBwREQJP) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Nasty C](https://open.spotify.com/artist/2gzWmhOZhDN6gXL49JW9qj) | [Son of Mercy \- EP](https://open.spotify.com/album/33te65RWNpXJCwL2cFDRTP) | 3:48 |
 | 37 | [Money](https://open.spotify.com/track/6kiPKAH8bHNiHAkIsxYcnZ) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [About 30](https://open.spotify.com/album/3ssy7tJKSX4ohRxWvfqsJo) | 3:05 |
-| 38 | [Otedola](https://open.spotify.com/track/1hQyklmtL6RqaxAN19UkFL) | [Dice Ailes](https://open.spotify.com/artist/6k96FH3t0HYJRLaMi3TNXa) | [Money Symphony](https://open.spotify.com/album/6Y09q1ChXcorX4V97153QS) | 3:05 |
+| 38 | [Sample You](https://open.spotify.com/track/5QADSCCiRaRlDFyJc53Ay8) | [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [Sample You](https://open.spotify.com/album/2Ex8kmPlBCTu8HelDgIsfe) | 3:33 |
 | 39 | [Totori](https://open.spotify.com/track/1yTWPSRe64KqojEYHRjxnc) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Id Cabasa](https://open.spotify.com/artist/3UEwKs997VRicCpjEYTprR) | [Totori](https://open.spotify.com/album/36VLr78k31cN2mq0bFBrFP) | 3:24 |
 | 40 | [Good Morning Riddim](https://open.spotify.com/track/3H2yJkmKQXfjOtIKlPm300) | [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ) | [Sinym \(Sarz Is Not Your Mate\)](https://open.spotify.com/album/3ZPMvMpc49XwdxVMZZsjRy) | 3:35 |
-| 41 | [Sample You](https://open.spotify.com/track/5QADSCCiRaRlDFyJc53Ay8) | [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [Sample You](https://open.spotify.com/album/2Ex8kmPlBCTu8HelDgIsfe) | 3:33 |
+| 41 | [Otedola](https://open.spotify.com/track/1hQyklmtL6RqaxAN19UkFL) | [Dice Ailes](https://open.spotify.com/artist/6k96FH3t0HYJRLaMi3TNXa) | [Money Symphony](https://open.spotify.com/album/6Y09q1ChXcorX4V97153QS) | 3:05 |
 | 42 | [Bend Down Pause](https://open.spotify.com/track/4GlmmPb6uYFxw92xDRzdvL) | [Runtown](https://open.spotify.com/artist/6mMtnxEQkYoY5FfJIQ9Rhb), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [Soundgod Fest Vol.1](https://open.spotify.com/album/6m2ccnWsYoPtpVHgeSx249) | 3:17 |
 | 43 | [Available](https://open.spotify.com/track/5m6aJAmW3ZJ50eK0Gg0HgL) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq) | [Available](https://open.spotify.com/album/52Av15Tg6Sx7Ye0Rn20ONE) | 3:34 |
 | 44 | [Jamb Question](https://open.spotify.com/track/3UEr2skHqjc4WSmQiI6Vmn) | [Simi](https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0) | [Jamb Question](https://open.spotify.com/album/3RGCZabTafNhGBKbZ75UY8) | 3:24 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 | 49 | [Issa Goal](https://open.spotify.com/track/6PeDYFqR0COrg3IeHajh4F) | [Naira Marley](https://open.spotify.com/artist/5DfaMudUwkoz6TAPYifqkJ), [Lil Kesh](https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT), [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Issa Goal](https://open.spotify.com/album/5KBQm2cd0OVCCkOc23wQ4E) | 3:36 |
 | 50 | [Shele Gan Gan](https://open.spotify.com/track/4umLGm81374u2zCfa4ugjQ) | [Lil Kesh](https://open.spotify.com/artist/38XiDu0kK3Z5jdHUDqBzNT) | [Shele Gan Gan](https://open.spotify.com/album/59vlF8oPYgqngDXwuHKfTp) | 3:40 |
 
-Snapshot ID: `AAAAAE4R7g0g40OLcfdpZedTyP39nhuB`
+Snapshot ID: `AAAAAFV/XlB82bzPoNWXI6MxaYzLfMqd`

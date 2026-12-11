@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lskIHz70Ye.md) - [plain]
 
 > Piezas acústicas para cenar a la luz de las velas con alguien especial.
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,063 likes - 106 songs - 5 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,071 likes - 106 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,19 +17,19 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lskIHz70Ye.md) - [plain]
 | 7 | [Sun Beam](https://open.spotify.com/track/5cUqHAqFyRdoh1d84IExHD) | [Benjamins Friend](https://open.spotify.com/artist/54Pp9oG56ETWzr0DC65tld) | [Sun Beam](https://open.spotify.com/album/7Hcg1wCXtBKqxljQFcgywZ) | 3:19 |
 | 8 | [Lascia Fare A Me](https://open.spotify.com/track/6w9aMtE5ZxHnOrfzSkDuTs) | [Valerio Castilla](https://open.spotify.com/artist/4kot0Uzr67BAdjYsmnUczI) | [Lascia Fare A Me](https://open.spotify.com/album/293fwp3wtlduTDJxkRVUOv) | 3:05 |
 | 9 | [Seville](https://open.spotify.com/track/1pkqemCYXtYloDgcWgInN3) | [Sven Simons](https://open.spotify.com/artist/6OaZTQIF7xhBOSNSj3D1PU) | [Seville](https://open.spotify.com/album/06zRVt9kgXnYQsqMo6Foiv) | 2:08 |
-| 10 | [El Sur De La Playa](https://open.spotify.com/track/10OirwvrDIp2KymmwGQ5Rw) | [Matthew Kaff](https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk) | [El Sur De La Playa](https://open.spotify.com/album/7mP4vGXJ8CfMcHLb2ZPdUw) | 2:10 |
-| 11 | [Portinari](https://open.spotify.com/track/35USnhAKetfjiZ21ywcU8a) | [Finlep](https://open.spotify.com/artist/1CIIFCOCvjPkzlNRxw0XNp) | [Portinari](https://open.spotify.com/album/7yeFLW7Tdz9if068I3nWEn) | 2:15 |
-| 12 | [Serene Sea](https://open.spotify.com/track/5mfYwOxLzCLO0yiUpklhxI) | [6 strings Guy](https://open.spotify.com/artist/195Dns39hXiNuoATNy03T1) | [Serene Sea](https://open.spotify.com/album/0eYtkKp3w0yxoInwPjPvHk) | 2:09 |
-| 13 | [Grindenwald](https://open.spotify.com/track/7CXyCkaDup65KOrBWrUeAC) | [Armand Beck](https://open.spotify.com/artist/2XPkhhGa0J9qSSTtJU0GEa) | [Grindenwald](https://open.spotify.com/album/44ZOl2tjLn0ZeV5HSGYAMX) | 2:04 |
-| 14 | [Antiques](https://open.spotify.com/track/5Ma7R5NkweVB9H39IfxVjm) | [Quinn Sage](https://open.spotify.com/artist/4k3ooZfSTsaIT5DPGL2dhz) | [Antiques](https://open.spotify.com/album/47Y0BDt1BR8iuRLwBiOfzG) | 3:16 |
-| 15 | [Summer Soon](https://open.spotify.com/track/4VZ2YB3Gt6EhYE7uTmMuBy) | [Oddn](https://open.spotify.com/artist/3EJCkCtqUOD8WWdMB3BqCN) | [Summer Soon](https://open.spotify.com/album/7GeHByUQuBxbAkUZuvHsxg) | 2:34 |
-| 16 | [Stars](https://open.spotify.com/track/1vF22s3CRpZRbOuplV9jql) | [David Sereno](https://open.spotify.com/artist/25j4WPpCFt8QQUnb7TmREb) | [Stars](https://open.spotify.com/album/020pJe0xdiidQg4fW2oHRU) | 2:15 |
-| 17 | [Elizabeth](https://open.spotify.com/track/79Z5yXBRvSyTkClUowAiWe) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Elizabeth](https://open.spotify.com/album/0m9OjqhtdawqAZSUjdL24I) | 2:14 |
-| 18 | [Madame Señora](https://open.spotify.com/track/3N3Oyfhwsf3Y9xkpgxDnck) | [Esteban Delano](https://open.spotify.com/artist/1L2SxyOV2Cl8bHGXKDZOrN) | [Madame Señora](https://open.spotify.com/album/3RncnfVEmFPkZB92PQl0HD) | 2:18 |
-| 19 | [Preciosa](https://open.spotify.com/track/0QCxaAab6D7LfafCUEKgzb) | [Samuel Kahn](https://open.spotify.com/artist/2kgaihMoGZ9AeL17aug2Fb) | [Preciosa](https://open.spotify.com/album/0pglYJR5nQuBRyBjYiNfgN) | 2:34 |
-| 20 | [the perfect pair](https://open.spotify.com/track/6S6GaeO6bvkTDnS1Ko12Sq) | [Luis Diseminado](https://open.spotify.com/artist/7HxrZhLg59A2fZKgDWbebz) | [the perfect pair](https://open.spotify.com/album/2HSor7tKfJt2ECLTi4PeeK) | 2:45 |
-| 21 | [Windwhispers](https://open.spotify.com/track/2n9g8qHLjanQ5eSpDu20cp) | [David Sereno](https://open.spotify.com/artist/25j4WPpCFt8QQUnb7TmREb) | [Windwhispers](https://open.spotify.com/album/2QMZTILUZ2LgzIAejVjzx2) | 2:32 |
-| 22 | [In Any Direction](https://open.spotify.com/track/3e5pYvJwKCGq8aYD5wrUdt) | [Sven Simons](https://open.spotify.com/artist/6OaZTQIF7xhBOSNSj3D1PU) | [In Any Direction](https://open.spotify.com/album/2XpHP8ZoZUFKRmCgcdFaoT) | 2:24 |
+| 10 | [In Any Direction](https://open.spotify.com/track/3e5pYvJwKCGq8aYD5wrUdt) | [Sven Simons](https://open.spotify.com/artist/6OaZTQIF7xhBOSNSj3D1PU) | [In Any Direction](https://open.spotify.com/album/2XpHP8ZoZUFKRmCgcdFaoT) | 2:24 |
+| 11 | [El Sur De La Playa](https://open.spotify.com/track/10OirwvrDIp2KymmwGQ5Rw) | [Matthew Kaff](https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk) | [El Sur De La Playa](https://open.spotify.com/album/7mP4vGXJ8CfMcHLb2ZPdUw) | 2:10 |
+| 12 | [Portinari](https://open.spotify.com/track/35USnhAKetfjiZ21ywcU8a) | [Finlep](https://open.spotify.com/artist/1CIIFCOCvjPkzlNRxw0XNp) | [Portinari](https://open.spotify.com/album/7yeFLW7Tdz9if068I3nWEn) | 2:15 |
+| 13 | [Serene Sea](https://open.spotify.com/track/5mfYwOxLzCLO0yiUpklhxI) | [6 strings Guy](https://open.spotify.com/artist/195Dns39hXiNuoATNy03T1) | [Serene Sea](https://open.spotify.com/album/0eYtkKp3w0yxoInwPjPvHk) | 2:09 |
+| 14 | [Grindenwald](https://open.spotify.com/track/7CXyCkaDup65KOrBWrUeAC) | [Armand Beck](https://open.spotify.com/artist/2XPkhhGa0J9qSSTtJU0GEa) | [Grindenwald](https://open.spotify.com/album/44ZOl2tjLn0ZeV5HSGYAMX) | 2:04 |
+| 15 | [Antiques](https://open.spotify.com/track/5Ma7R5NkweVB9H39IfxVjm) | [Quinn Sage](https://open.spotify.com/artist/4k3ooZfSTsaIT5DPGL2dhz) | [Antiques](https://open.spotify.com/album/47Y0BDt1BR8iuRLwBiOfzG) | 3:16 |
+| 16 | [Summer Soon](https://open.spotify.com/track/4VZ2YB3Gt6EhYE7uTmMuBy) | [Oddn](https://open.spotify.com/artist/3EJCkCtqUOD8WWdMB3BqCN) | [Summer Soon](https://open.spotify.com/album/7GeHByUQuBxbAkUZuvHsxg) | 2:34 |
+| 17 | [Stars](https://open.spotify.com/track/1vF22s3CRpZRbOuplV9jql) | [David Sereno](https://open.spotify.com/artist/25j4WPpCFt8QQUnb7TmREb) | [Stars](https://open.spotify.com/album/020pJe0xdiidQg4fW2oHRU) | 2:15 |
+| 18 | [Elizabeth](https://open.spotify.com/track/79Z5yXBRvSyTkClUowAiWe) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Elizabeth](https://open.spotify.com/album/0m9OjqhtdawqAZSUjdL24I) | 2:14 |
+| 19 | [Madame Señora](https://open.spotify.com/track/3N3Oyfhwsf3Y9xkpgxDnck) | [Esteban Delano](https://open.spotify.com/artist/1L2SxyOV2Cl8bHGXKDZOrN) | [Madame Señora](https://open.spotify.com/album/3RncnfVEmFPkZB92PQl0HD) | 2:18 |
+| 20 | [Preciosa](https://open.spotify.com/track/0QCxaAab6D7LfafCUEKgzb) | [Samuel Kahn](https://open.spotify.com/artist/2kgaihMoGZ9AeL17aug2Fb) | [Preciosa](https://open.spotify.com/album/0pglYJR5nQuBRyBjYiNfgN) | 2:34 |
+| 21 | [the perfect pair](https://open.spotify.com/track/6S6GaeO6bvkTDnS1Ko12Sq) | [Luis Diseminado](https://open.spotify.com/artist/7HxrZhLg59A2fZKgDWbebz) | [the perfect pair](https://open.spotify.com/album/2HSor7tKfJt2ECLTi4PeeK) | 2:45 |
+| 22 | [Windwhispers](https://open.spotify.com/track/2n9g8qHLjanQ5eSpDu20cp) | [David Sereno](https://open.spotify.com/artist/25j4WPpCFt8QQUnb7TmREb) | [Windwhispers](https://open.spotify.com/album/2QMZTILUZ2LgzIAejVjzx2) | 2:32 |
 | 23 | [Holding Hands](https://open.spotify.com/track/6XUTzew4WENpk18JlfU9BU) | [Josephine Forrester](https://open.spotify.com/artist/3hGRgVdSwQQVheMJ6pizcz) | [Holding Hands](https://open.spotify.com/album/5tdIQB7ClKnQJNAONbtcTy) | 2:28 |
 | 24 | [Travels With](https://open.spotify.com/track/4JDoLzT7035DoHKErpgDQV) | [Matthew Kaff](https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk) | [Travels With](https://open.spotify.com/album/3jJFkoxvlrXqR8qVQr4JpE) | 2:31 |
 | 25 | [Barranquilla](https://open.spotify.com/track/1PHfOJSTE5nDbLl82HF4Vj) | [Andreas Horschel](https://open.spotify.com/artist/7jtXTNxn8Q0LVzvSjIlldV) | [Barranquilla](https://open.spotify.com/album/3oTQSSQPFnYtbPk494Y5Cx) | 2:38 |
@@ -115,4 +115,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lskIHz70Ye.md) - [plain]
 | 105 | [Por Mi Algun Dia Vendras](https://open.spotify.com/track/51FyeJufmEKsnAvs0UXfpw) | [Los Suculentos](https://open.spotify.com/artist/7bTwrUAlEQ5eq0GILDbSYN) | [Por Mi Algun Dia Vendras](https://open.spotify.com/album/6W9Mi99vA15orWdmxqptJu) | 3:03 |
 | 106 | [El Banco De La Plaza](https://open.spotify.com/track/4dvP23JMvMggnNx9SWSL1d) | [Los Viajantes](https://open.spotify.com/artist/4YAXYtBeaRHUxQ8R3TKheZ) | [El Banco De La Plaza](https://open.spotify.com/album/5eczeMrsbmQ7eMcDEy7od3) | 4:37 |
 
-Snapshot ID: `AAAAAJy5of/J2+zH+b6h2KAMVAyVG0Ak`
+Snapshot ID: `AAAAAEZdeKMhpP0fRtcukJq8XkPVTJht`

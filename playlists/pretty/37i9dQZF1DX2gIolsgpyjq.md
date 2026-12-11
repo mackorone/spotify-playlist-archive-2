@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2gIolsgpyjq.md) - [plain]
 
 > The best new music by independent artists in the Nordics\. Cover: CURBZ
 
-[Spotify](https://open.spotify.com/user/spotify) - 32,358 likes - 50 songs - 2 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 32,369 likes - 50 songs - 2 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2gIolsgpyjq.md) - [plain]
 | 49 | [Creep](https://open.spotify.com/track/6kHW0KB8dm9PUWdotPYjtH) | [Glayden](https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj) | [Creep](https://open.spotify.com/album/1p8bdKa0J6JspspjYK8IkP) | 2:23 |
 | 50 | [No Reality](https://open.spotify.com/track/6bruYyprlxwkDGPG5BYGkM) | [JÁNA](https://open.spotify.com/artist/4Ny2ysC72ccnLmUgauWy7F) | [No Reality](https://open.spotify.com/album/7r3rriNZvEOow3qsSbd3C0) | 2:50 |
 
-Snapshot ID: `AAAAAJ63eX3FyI+GoXdghGL/sVNAT9dv`
+Snapshot ID: `AAAAAOkbP+N0bSLIlgAhTLu0H3toNQKF`

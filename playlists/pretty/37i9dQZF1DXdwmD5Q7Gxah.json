@@ -1,13 +1,29 @@
 {
-  "description": "it's rockie rode's world. <a href=\"https://loremandfriends.substack.com/p/sincerely-and-always-forever\"> plus ~new substack ft Heathers & Sammie Pearson here~</a>   ",
-  "num_followers": 1184112,
+  "description": "eilish constance \ud83e\udd1d new york <a href=\"https://loremandfriends.substack.com/p/sincerely-and-always-forever\"> plus ~new substack ft Heathers & Sammie Pearson here~</a>   ",
+  "num_followers": 1184097,
   "original_name": "Lorem",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK4ZrZaDPsc1bBYTp3hNYw4CHpTs",
+  "snapshot_id": "AAAAABz4EmoQF/Nyb1rCAmY1mT9xc43g",
   "tracks": [
+    {
+      "added_at": "2026-12-11 05:01:27",
+      "album": {
+        "name": "New York baby",
+        "url": "https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP"
+      },
+      "artists": [
+        {
+          "name": "Eilish Constance",
+          "url": "https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj"
+        }
+      ],
+      "duration_ms": 142555,
+      "name": "New york baby",
+      "url": "https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84"
+    },
     {
       "added_at": "2026-12-08 18:27:34",
       "album": {
@@ -25,20 +41,36 @@
       "url": "https://open.spotify.com/track/6c6t6DiEZweXRf7v0C8e6h"
     },
     {
-      "added_at": "2026-11-30 03:59:24",
+      "added_at": "2026-12-11 05:01:27",
       "album": {
-        "name": "Plastic Poppies",
-        "url": "https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG"
+        "name": "mourning dove",
+        "url": "https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R"
       },
       "artists": [
         {
-          "name": "The Femcels",
-          "url": "https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK"
+          "name": "smush",
+          "url": "https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU"
         }
       ],
-      "duration_ms": 181506,
-      "name": "Plastic Poppies",
-      "url": "https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr"
+      "duration_ms": 204013,
+      "name": "mourning dove",
+      "url": "https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs"
+    },
+    {
+      "added_at": "2026-12-08 18:27:34",
+      "album": {
+        "name": "Siamese Dream (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0bQglEvsHphrS19FGODEGo"
+      },
+      "artists": [
+        {
+          "name": "The Smashing Pumpkins",
+          "url": "https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i"
+        }
+      ],
+      "duration_ms": 201173,
+      "name": "Today - 2011 Remaster",
+      "url": "https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak"
     },
     {
       "added_at": "2026-12-07 21:59:46",
@@ -55,6 +87,22 @@
       "duration_ms": 230760,
       "name": "Are You Happy Now?",
       "url": "https://open.spotify.com/track/5B7XIcS5T76NJZFOHX30Io"
+    },
+    {
+      "added_at": "2026-12-11 05:01:27",
+      "album": {
+        "name": "Takin' Advantage of Me",
+        "url": "https://open.spotify.com/album/16TKOapEY2UXCfVY3Gss6H"
+      },
+      "artists": [
+        {
+          "name": "Sasha Cee",
+          "url": "https://open.spotify.com/artist/4vhO32tbkt2HLcENE65OX5"
+        }
+      ],
+      "duration_ms": 201936,
+      "name": "Takin' Advantage of Me",
+      "url": "https://open.spotify.com/track/7e0acbavxBxH53dC2wRRsG"
     },
     {
       "added_at": "2026-12-04 05:01:03",
@@ -91,22 +139,6 @@
     {
       "added_at": "2026-12-08 18:27:34",
       "album": {
-        "name": "Siamese Dream (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/0bQglEvsHphrS19FGODEGo"
-      },
-      "artists": [
-        {
-          "name": "The Smashing Pumpkins",
-          "url": "https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i"
-        }
-      ],
-      "duration_ms": 201173,
-      "name": "Today - 2011 Remaster",
-      "url": "https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak"
-    },
-    {
-      "added_at": "2026-12-08 18:27:34",
-      "album": {
         "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
         "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
       },
@@ -119,6 +151,22 @@
       "duration_ms": 249272,
       "name": "perfect woman",
       "url": "https://open.spotify.com/track/1wZG6fNNoPf1eyxP5oeDkr"
+    },
+    {
+      "added_at": "2026-11-30 03:59:24",
+      "album": {
+        "name": "Plastic Poppies",
+        "url": "https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG"
+      },
+      "artists": [
+        {
+          "name": "The Femcels",
+          "url": "https://open.spotify.com/artist/6IEfd4F10D3zvJ9N6DNmvK"
+        }
+      ],
+      "duration_ms": 181506,
+      "name": "Plastic Poppies",
+      "url": "https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr"
     },
     {
       "added_at": "2026-11-13 17:04:59",
@@ -295,6 +343,22 @@
       "duration_ms": 250953,
       "name": "You Are Mistaken",
       "url": "https://open.spotify.com/track/5FO51sTJlUfUmx5BTT4uG2"
+    },
+    {
+      "added_at": "2026-09-25 04:02:54",
+      "album": {
+        "name": "I Won't Cry",
+        "url": "https://open.spotify.com/album/06mN2pGUc6dylBWpLSl4Wo"
+      },
+      "artists": [
+        {
+          "name": "Remi Wolf",
+          "url": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
+        }
+      ],
+      "duration_ms": 260146,
+      "name": "I Won\u2019t Cry",
+      "url": "https://open.spotify.com/track/1FP6gZVvRnvFkaFhgfGYBT"
     },
     {
       "added_at": "2026-12-03 19:50:39",
@@ -491,22 +555,6 @@
       "duration_ms": 279480,
       "name": "Amazing Grace",
       "url": "https://open.spotify.com/track/7wdVWU0mWfXieiORD0PNh6"
-    },
-    {
-      "added_at": "2026-09-25 04:02:54",
-      "album": {
-        "name": "I Won't Cry",
-        "url": "https://open.spotify.com/album/06mN2pGUc6dylBWpLSl4Wo"
-      },
-      "artists": [
-        {
-          "name": "Remi Wolf",
-          "url": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
-        }
-      ],
-      "duration_ms": 260146,
-      "name": "I Won\u2019t Cry",
-      "url": "https://open.spotify.com/track/1FP6gZVvRnvFkaFhgfGYBT"
     },
     {
       "added_at": "2026-11-13 05:01:41",

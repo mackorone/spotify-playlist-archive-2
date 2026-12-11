@@ -1702,6 +1702,24 @@
     {
       "album": {
         "name": "N\u00e3o",
+        "url": "https://open.spotify.com/album/1o4d0teebCvzD4kLWeKgYK"
+      },
+      "artists": [
+        {
+          "name": "Zudizilla",
+          "url": "https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267473,
+      "name": "N\u00e3o",
+      "url": "https://open.spotify.com/track/1GuRgydUrTEiNqbXoRH7RO"
+    },
+    {
+      "album": {
+        "name": "N\u00e3o",
         "url": "https://open.spotify.com/album/2GM5jnRyzUeMAgxxMDkcvp"
       },
       "artists": [

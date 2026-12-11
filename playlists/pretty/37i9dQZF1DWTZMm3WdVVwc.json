@@ -1,12 +1,12 @@
 {
   "description": "\u5bd2\u3044\u51ac\u306f\u5fc3\u3092\u6696\u3081\u308b\u30cf\u30fc\u30c8\u30d5\u30eb\u306a\u697d\u66f2\u3092\u304a\u4f9b\u306b\u3002\u3042\u306a\u305f\u306e\u65e5\u3005\u306b\u97f3\u697d\u3092\u3002",
-  "num_followers": 27595,
+  "num_followers": 27642,
   "original_name": "\u51ac\u306e\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFQmt5tKje/WPnK+vFVXxNh7jL9e",
+  "snapshot_id": "AAAAAL9D6HfERL8H+a+2oL63PYlDkD8y",
   "tracks": [
     {
       "added_at": "2025-10-23 13:55:51",
@@ -605,22 +605,6 @@
       "url": "https://open.spotify.com/track/7fQYRdNX6y8BpfmHvWVPm8"
     },
     {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "\u5e78\u305b\u306a\u7d50\u672b",
-        "url": "https://open.spotify.com/album/0THQJwnRlNNmlxtoDMp5Rf"
-      },
-      "artists": [
-        {
-          "name": "\u5927\u6edd\u8a60\u4e00",
-          "url": "https://open.spotify.com/artist/0cFJWqLH2LZPzuTGS1ljV0"
-        }
-      ],
-      "duration_ms": 276866,
-      "name": "\u5e78\u305b\u306a\u7d50\u672b",
-      "url": "https://open.spotify.com/track/5osxC77ZVAIXIE5Q3DMUuu"
-    },
-    {
       "added_at": "2025-12-24 00:34:11",
       "album": {
         "name": "\u30ac\u30a4\u30a2",
@@ -635,6 +619,22 @@
       "duration_ms": 367306,
       "name": "\u9732",
       "url": "https://open.spotify.com/track/24dFX0UYYObDzUrY9Mdnqm"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "\u5e78\u305b\u306a\u7d50\u672b",
+        "url": "https://open.spotify.com/album/0THQJwnRlNNmlxtoDMp5Rf"
+      },
+      "artists": [
+        {
+          "name": "\u5927\u6edd\u8a60\u4e00",
+          "url": "https://open.spotify.com/artist/0cFJWqLH2LZPzuTGS1ljV0"
+        }
+      ],
+      "duration_ms": 276866,
+      "name": "\u5e78\u305b\u306a\u7d50\u672b",
+      "url": "https://open.spotify.com/track/5osxC77ZVAIXIE5Q3DMUuu"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -935,6 +935,22 @@
     {
       "added_at": "2025-10-24 07:45:46",
       "album": {
+        "name": "Happy X-mas (War Is Over)",
+        "url": "https://open.spotify.com/album/4eP51T6TYR1cOFYwZNc6XE"
+      },
+      "artists": [
+        {
+          "name": "Awich",
+          "url": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
+        }
+      ],
+      "duration_ms": 268000,
+      "name": "Happy X-mas (War Is Over)",
+      "url": "https://open.spotify.com/track/4JQS958NdP0PqfcoYFxrhV"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
         "name": "\u798f\u8033 THE BEST ACOUSTIC WORKS",
         "url": "https://open.spotify.com/album/6oH1VVOsOcDEEhhVbdCP6a"
       },
@@ -951,22 +967,6 @@
       "duration_ms": 202266,
       "name": "\u306a\u3054\u308a\u96ea",
       "url": "https://open.spotify.com/track/3ntXrq0GLtqddVD6Mais9H"
-    },
-    {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "Happy X-mas (War Is Over)",
-        "url": "https://open.spotify.com/album/4eP51T6TYR1cOFYwZNc6XE"
-      },
-      "artists": [
-        {
-          "name": "Awich",
-          "url": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
-        }
-      ],
-      "duration_ms": 268000,
-      "name": "Happy X-mas (War Is Over)",
-      "url": "https://open.spotify.com/track/4JQS958NdP0PqfcoYFxrhV"
     },
     {
       "added_at": "2026-12-08 15:00:34",
@@ -1083,22 +1083,6 @@
     {
       "added_at": "2025-10-24 07:45:46",
       "album": {
-        "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
-        "url": "https://open.spotify.com/album/5fWcpMjZtpv1lc74m62bwm"
-      },
-      "artists": [
-        {
-          "name": "Original Love",
-          "url": "https://open.spotify.com/artist/76QaFuQNldIJkAkDmaMAck"
-        }
-      ],
-      "duration_ms": 292960,
-      "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
-      "url": "https://open.spotify.com/track/3ngihcNtaHh3ggXwPPpXYv"
-    },
-    {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
         "name": "Junior Sweet",
         "url": "https://open.spotify.com/album/6mOQ8WkcSPoIk8w3zA6ZuG"
       },
@@ -1111,6 +1095,22 @@
       "duration_ms": 232760,
       "name": "\u30df\u30eb\u30af",
       "url": "https://open.spotify.com/track/3tFY3KX0w4DwynMKepKkUU"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
+        "url": "https://open.spotify.com/album/5fWcpMjZtpv1lc74m62bwm"
+      },
+      "artists": [
+        {
+          "name": "Original Love",
+          "url": "https://open.spotify.com/artist/76QaFuQNldIJkAkDmaMAck"
+        }
+      ],
+      "duration_ms": 292960,
+      "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
+      "url": "https://open.spotify.com/track/3ngihcNtaHh3ggXwPPpXYv"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1129,22 +1129,6 @@
       "url": "https://open.spotify.com/track/7gRwEA36B5Oq7oUlCcWLKb"
     },
     {
-      "added_at": "2026-11-10 09:14:46",
-      "album": {
-        "name": "M25",
-        "url": "https://open.spotify.com/album/523noajUhbyPeCzT9u1yVK"
-      },
-      "artists": [
-        {
-          "name": "Mika Nakashima",
-          "url": "https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F"
-        }
-      ],
-      "duration_ms": 360146,
-      "name": "\u96ea\u306e\u83ef\uff082026 Rerecorded\uff09",
-      "url": "https://open.spotify.com/track/0BeXv4ZE6h6duxdKCblrat"
-    },
-    {
       "added_at": "2025-10-23 13:55:51",
       "album": {
         "name": "\u51ac\u306e\u4e88\u611f",
@@ -1159,6 +1143,22 @@
       "duration_ms": 201462,
       "name": "\u51ac\u306e\u4e88\u611f",
       "url": "https://open.spotify.com/track/7oRPjRlfRnWZcBH4j8WAAT"
+    },
+    {
+      "added_at": "2026-11-10 09:14:46",
+      "album": {
+        "name": "M25",
+        "url": "https://open.spotify.com/album/523noajUhbyPeCzT9u1yVK"
+      },
+      "artists": [
+        {
+          "name": "Mika Nakashima",
+          "url": "https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F"
+        }
+      ],
+      "duration_ms": 360146,
+      "name": "\u96ea\u306e\u83ef\uff082026 Rerecorded\uff09",
+      "url": "https://open.spotify.com/track/0BeXv4ZE6h6duxdKCblrat"
     },
     {
       "added_at": "2025-03-11 22:40:18",
@@ -1209,22 +1209,6 @@
       "url": "https://open.spotify.com/track/3RN23f4eu6flCYbmqam9Xl"
     },
     {
-      "added_at": "2025-03-11 22:40:18",
-      "album": {
-        "name": "Moonlight",
-        "url": "https://open.spotify.com/album/1B7s0MuLuwvGpSMOpzKDTN"
-      },
-      "artists": [
-        {
-          "name": "Yo-Sea",
-          "url": "https://open.spotify.com/artist/0ayU6CR43tInomJqB9JfRw"
-        }
-      ],
-      "duration_ms": 209639,
-      "name": "Moonlight",
-      "url": "https://open.spotify.com/track/20oWyi2kyCBXvgmD41XYEm"
-    },
-    {
       "added_at": "2025-10-23 13:55:51",
       "album": {
         "name": "\u30cf\u30d4\u30cd\u30b9EP",
@@ -1239,22 +1223,6 @@
       "duration_ms": 257746,
       "name": "\u30cf\u30d4\u30cd\u30b9",
       "url": "https://open.spotify.com/track/13ndjn8Ro8ytUJQJfNVYz4"
-    },
-    {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "MOOOOD",
-        "url": "https://open.spotify.com/album/1751AqwDqxs2FCPBUUUwrM"
-      },
-      "artists": [
-        {
-          "name": "GOOD BYE APRIL",
-          "url": "https://open.spotify.com/artist/39dx9cIjJILxA81LkcPf38"
-        }
-      ],
-      "duration_ms": 224786,
-      "name": "PASSENGER",
-      "url": "https://open.spotify.com/track/5pUloHnkhzBRg2y8xnWKcL"
     },
     {
       "added_at": "2026-12-08 15:00:34",
@@ -1279,6 +1247,54 @@
       "duration_ms": 204705,
       "name": "\u3086\u3081\u304f\u3089\u3044",
       "url": "https://open.spotify.com/track/2SvT9uyXLyEmTC38fJBv7p"
+    },
+    {
+      "added_at": "2026-12-08 15:00:34",
+      "album": {
+        "name": "\u51ac\u7389",
+        "url": "https://open.spotify.com/album/3mjIwFazXedQ1CAfnNyMzB"
+      },
+      "artists": [
+        {
+          "name": "Yuta Orisaka",
+          "url": "https://open.spotify.com/artist/27ZpqmpHDgVgmAcBULfzTH"
+        }
+      ],
+      "duration_ms": 215082,
+      "name": "\u51ac\u304c\u308c",
+      "url": "https://open.spotify.com/track/67pPUg8YlFftM613bEAVFo"
+    },
+    {
+      "added_at": "2026-12-08 15:00:34",
+      "album": {
+        "name": "MOOOOD",
+        "url": "https://open.spotify.com/album/1751AqwDqxs2FCPBUUUwrM"
+      },
+      "artists": [
+        {
+          "name": "GOOD BYE APRIL",
+          "url": "https://open.spotify.com/artist/39dx9cIjJILxA81LkcPf38"
+        }
+      ],
+      "duration_ms": 224786,
+      "name": "PASSENGER",
+      "url": "https://open.spotify.com/track/5pUloHnkhzBRg2y8xnWKcL"
+    },
+    {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "Moonlight",
+        "url": "https://open.spotify.com/album/1B7s0MuLuwvGpSMOpzKDTN"
+      },
+      "artists": [
+        {
+          "name": "Yo-Sea",
+          "url": "https://open.spotify.com/artist/0ayU6CR43tInomJqB9JfRw"
+        }
+      ],
+      "duration_ms": 209639,
+      "name": "Moonlight",
+      "url": "https://open.spotify.com/track/20oWyi2kyCBXvgmD41XYEm"
     },
     {
       "added_at": "2026-11-10 09:14:46",
@@ -1315,22 +1331,6 @@
     {
       "added_at": "2025-12-05 00:27:18",
       "album": {
-        "name": "shiro",
-        "url": "https://open.spotify.com/album/6hrv5WgeX3p6ZAOibTowfS"
-      },
-      "artists": [
-        {
-          "name": "Offo tokyo",
-          "url": "https://open.spotify.com/artist/24dGzgKTwpUdb4cGdnFj7y"
-        }
-      ],
-      "duration_ms": 221900,
-      "name": "shiro",
-      "url": "https://open.spotify.com/track/13B7xIMV9eLj9xWO4EJF6r"
-    },
-    {
-      "added_at": "2025-12-05 00:27:18",
-      "album": {
         "name": "Underneath the Lights",
         "url": "https://open.spotify.com/album/1Ooh0rrEUtMuFq0bNTpJf5"
       },
@@ -1343,6 +1343,22 @@
       "duration_ms": 236551,
       "name": "Underneath the Lights",
       "url": "https://open.spotify.com/track/2NOeS29mW1tNJ9oEuw0njn"
+    },
+    {
+      "added_at": "2025-12-05 00:27:18",
+      "album": {
+        "name": "shiro",
+        "url": "https://open.spotify.com/album/6hrv5WgeX3p6ZAOibTowfS"
+      },
+      "artists": [
+        {
+          "name": "Offo tokyo",
+          "url": "https://open.spotify.com/artist/24dGzgKTwpUdb4cGdnFj7y"
+        }
+      ],
+      "duration_ms": 221900,
+      "name": "shiro",
+      "url": "https://open.spotify.com/track/13B7xIMV9eLj9xWO4EJF6r"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1393,22 +1409,6 @@
       "url": "https://open.spotify.com/track/15cyI9UoqIOBXtnb5fPkq3"
     },
     {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "FEVER",
-        "url": "https://open.spotify.com/album/1vxnMxxHXdOtL6wYnpZGdm"
-      },
-      "artists": [
-        {
-          "name": "Daichi Miura",
-          "url": "https://open.spotify.com/artist/4UTEZqrPqLDOhBfraPNciJ"
-        }
-      ],
-      "duration_ms": 246840,
-      "name": "\u3075\u308c\u3042\u3046\u3060\u3051\u3067 \u301cAlways with you\u301c",
-      "url": "https://open.spotify.com/track/0mxAShonBvdqpCTlZ1Amvu"
-    },
-    {
       "added_at": "2025-03-11 22:40:18",
       "album": {
         "name": "Present",
@@ -1439,6 +1439,22 @@
       "duration_ms": 219000,
       "name": "\u30c9\u30ad\u30c9\u30ad",
       "url": "https://open.spotify.com/track/54eEYFkKjiOe58ex5Ih8cf"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "FEVER",
+        "url": "https://open.spotify.com/album/1vxnMxxHXdOtL6wYnpZGdm"
+      },
+      "artists": [
+        {
+          "name": "Daichi Miura",
+          "url": "https://open.spotify.com/artist/4UTEZqrPqLDOhBfraPNciJ"
+        }
+      ],
+      "duration_ms": 246840,
+      "name": "\u3075\u308c\u3042\u3046\u3060\u3051\u3067 \u301cAlways with you\u301c",
+      "url": "https://open.spotify.com/track/0mxAShonBvdqpCTlZ1Amvu"
     },
     {
       "added_at": "2025-03-11 22:40:18",
@@ -1487,6 +1503,22 @@
       "duration_ms": 275014,
       "name": "to you",
       "url": "https://open.spotify.com/track/3POXPYAY4VVZPwoYknIM7N"
+    },
+    {
+      "added_at": "2026-12-08 15:00:34",
+      "album": {
+        "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
+        "url": "https://open.spotify.com/album/3bzlDdQf4zJoyIzrDOj37e"
+      },
+      "artists": [
+        {
+          "name": "DEAN FUJIOKA",
+          "url": "https://open.spotify.com/artist/59m6Auk4r76d16XDpOznCY"
+        }
+      ],
+      "duration_ms": 243693,
+      "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
+      "url": "https://open.spotify.com/track/1TLlxqCFCXqt1rCDmHLgQI"
     },
     {
       "added_at": "2025-12-11 02:28:39",
@@ -1571,54 +1603,18 @@
     {
       "added_at": "2026-12-08 15:00:34",
       "album": {
-        "name": "\u30ab\u30a4\u30ed",
-        "url": "https://open.spotify.com/album/7xQBnp9JUmqfDiclVZOF8S"
+        "name": "\u706f\u308a",
+        "url": "https://open.spotify.com/album/6LBw7KhzOp2396KzaQHLyH"
       },
       "artists": [
         {
-          "name": "Rinko",
-          "url": "https://open.spotify.com/artist/6eOehyQmnIKAN8ahkzMglf"
+          "name": "FUNKY MONKEY B\u039bBY'S",
+          "url": "https://open.spotify.com/artist/2w4WfstEu2xDTe7y0vLhN9"
         }
       ],
-      "duration_ms": 236800,
-      "name": "\u30ab\u30a4\u30ed",
-      "url": "https://open.spotify.com/track/3kwFtrDSsHKbWlgQGyO6W7"
-    },
-    {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "WHITE BREATH feat. Shunsk\u00e9 G & The Peas",
-        "url": "https://open.spotify.com/album/2DaJ4QSVrwJ4NXNVXkt21M"
-      },
-      "artists": [
-        {
-          "name": "s**t kingz",
-          "url": "https://open.spotify.com/artist/4eRPT3dCcYsuZ2dFqqcaYx"
-        },
-        {
-          "name": "Shunsk\u00e9 G & The Peas",
-          "url": "https://open.spotify.com/artist/4nG6AljOHbxWNAuEitih5N"
-        }
-      ],
-      "duration_ms": 260100,
-      "name": "WHITE BREATH feat. Shunsk\u00e9 G & The Peas",
-      "url": "https://open.spotify.com/track/7fT1j8h1tdqRgq7JzDwv1o"
-    },
-    {
-      "added_at": "2025-12-16 15:00:32",
-      "album": {
-        "name": "Won't You Call My Name?",
-        "url": "https://open.spotify.com/album/1UBebukFuzfG9fjPPveYo1"
-      },
-      "artists": [
-        {
-          "name": "Nagie Lane",
-          "url": "https://open.spotify.com/artist/1NSPGP2G2k6pZFFZERvOwC"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "Won't You Call My Name?",
-      "url": "https://open.spotify.com/track/7KVUvkuNDMIK1ZFHI7Aafv"
+      "duration_ms": 257760,
+      "name": "\u706f\u308a",
+      "url": "https://open.spotify.com/track/4hGlajUUcCFKxoJaFdeASL"
     }
   ],
   "unique_name": "\u51ac\u306e\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",

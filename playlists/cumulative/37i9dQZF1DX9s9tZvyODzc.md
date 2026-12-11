@@ -4,7 +4,7 @@
 
 > Dale play y dejá que la música te lleve.
 
-334 songs - 20 hr 42 min
+335 songs - 20 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -166,6 +166,7 @@
 | [LAS DUDAS Y LAS DEUDAS](https://open.spotify.com/track/17zGXdUhsGEIESPojAjx5b) | [Lucy Patané](https://open.spotify.com/artist/0ocA2OjaXb4KyFX7zJE2Ld) | [HIJA DE RUTA](https://open.spotify.com/album/5K7TbLA4SM88TQAxJ8s7rT) | 3:22 | 2024-07-26 | 2024-08-17 |
 | [Las Nieves](https://open.spotify.com/track/0liwnBAblIu1qtPg9MzccA) | [Rey Mapache](https://open.spotify.com/artist/1vBAqj7KPZjGGJJzk4nMkN) | [SUPERCANCIONES'26](https://open.spotify.com/album/0O6g8sBhTFl8x4mhiRtLSQ) | 3:29 | 2026-11-20 | 2026-12-04 |
 | [Le conté a mi psicólogo de vos](https://open.spotify.com/track/0peDKddtxstiRwgEJBRN7o) | [NOTA](https://open.spotify.com/artist/3diz4968GyTG9QV0xVv9lf) | [Le conté a mi psicólogo de vos](https://open.spotify.com/album/7CGx8wKrOGJ8wKIe6FF1Mc) | 3:25 | 2025-07-18 | 2025-11-08 |
+| [Linyera](https://open.spotify.com/track/2oiVi7fVqC4BMwB8DU6rMK) | [Gauchito Club](https://open.spotify.com/artist/58gIcdW6E0jd0846aI1sVj) | [Linyera](https://open.spotify.com/album/2SUleTb2SYKF7nyoXiODgq) | 3:23 | 2026-12-11 |  |
 | [Listen To Your Heart](https://open.spotify.com/track/5JvsxPAHsGxwNq4xto2HtM) | [Roxette](https://open.spotify.com/artist/2SHhfs4BiDxGQ3oxqf0UHY) | [Look Sharp! \(Extended Version\)](https://open.spotify.com/album/4rQV5S9FhajZdyzFfcyYw9) | 5:28 | 2023-12-07 | 2024-06-17 |
 | [Livin' On A Prayer](https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF) | [Bon Jovi](https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp) | [Slippery When Wet](https://open.spotify.com/album/0kBfgEilUFCMIQY5IOjG4t) | 4:09 | 2023-12-07 | 2026-07-25 |
 | [LLAMASTE](https://open.spotify.com/track/2BrDhDJ925z4H636Pla2bW) | [Tomi Lago](https://open.spotify.com/artist/2dHAhHoEkSxTu3PvCh14ug), [Fonso](https://open.spotify.com/artist/7F0EJprm2nfF3OmKCa4Ox4) | [SOLO POR HOY](https://open.spotify.com/album/1NmWkRWCldn3E85eHBiDO5) | 2:36 | 2026-07-24 | 2026-08-22 |
@@ -217,7 +218,7 @@
 | [Nene de Antes](https://open.spotify.com/track/0VZpqCugL1y5mBGPkw0foP) | [Divididos](https://open.spotify.com/artist/6ZIgPKHzpcswB8zh7sRIhx) | [Gol De Mujer](https://open.spotify.com/album/5qNbbDBwCJn5haKSWxsBJS) | 4:10 | 2026-07-24 |  |
 | [Nicolás Cage](https://open.spotify.com/track/5KRXGRFDEBA7ukH5MUTQH1) | [Alan Sutton y las criaturitas de la ansiedad](https://open.spotify.com/artist/3OFrGQrdXwm0UgTERW6LAV) | [Nicolás Cage](https://open.spotify.com/album/2r08YHQj8C5sMCexnqfsDe) | 3:30 | 2024-06-14 | 2024-08-31 |
 | [No Hay Brindis Vacíos](https://open.spotify.com/track/6OauqvmynSjh6pnKjRv5ac) | [Negro Jacinto](https://open.spotify.com/artist/1vmU64v5EuGkNp3eaYesik) | [DE AHORA EN ADELANTE](https://open.spotify.com/album/2VK3Is91SUZiqE97oaqXzX) | 3:55 | 2026-11-20 |  |
-| [No lo hago más](https://open.spotify.com/track/0l02o64qVkR3cjoHGmqpOv) | [Loch Ness](https://open.spotify.com/artist/6Lph86klZ03ejYv6Z5Kmm8), [Juanchi Baleiron](https://open.spotify.com/artist/4CivXQqYkJ5ur1gzzQ9jx0) | [El origen de la suerte](https://open.spotify.com/album/2oRkft2H94hmfAqnSrYtCj) | 2:18 | 2026-12-04 |  |
+| [No lo hago más](https://open.spotify.com/track/0l02o64qVkR3cjoHGmqpOv) | [Loch Ness](https://open.spotify.com/artist/6Lph86klZ03ejYv6Z5Kmm8), [Juanchi Baleiron](https://open.spotify.com/artist/4CivXQqYkJ5ur1gzzQ9jx0) | [El origen de la suerte](https://open.spotify.com/album/2oRkft2H94hmfAqnSrYtCj) | 2:18 | 2026-12-04 | 2026-12-11 |
 | [No Me Animo](https://open.spotify.com/track/26pwfgxWbRmvfYTMX58jEK) | [Parientes](https://open.spotify.com/artist/76lUSSvc6Z83CLrIVB7YrE), [Angeles Arboleda](https://open.spotify.com/artist/4Szs5CjsoWRH6pxFoZj3sL) | [No Me Animo](https://open.spotify.com/album/7eZTswCGyLROOMrfcLHobQ) | 3:16 | 2024-02-15 | 2024-02-24 |
 | [NO PASARÁN](https://open.spotify.com/track/4PaRbFygnnHjx9t766RRg7) | [Eruca Sativa](https://open.spotify.com/artist/2RPNbhguRnI9uqahGYcUc6) | [NO PASARÁN](https://open.spotify.com/album/6BH7DmrA6qENxehHba4kDv) | 3:50 | 2025-02-20 | 2025-11-08 |
 | [No Tanto](https://open.spotify.com/track/6jMdWOB6UAk16hzN5Fmq43) | [Juku Ares](https://open.spotify.com/artist/02WiMWJUw1eRS0d2tEJauw) | [No Tanto](https://open.spotify.com/album/4viqNM0axVQJEI9TBNBxQr) | 2:57 | 2026-08-21 | 2026-09-04 |

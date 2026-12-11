@@ -206,6 +206,24 @@
     {
       "album": {
         "name": "The Promise",
+        "url": "https://open.spotify.com/album/03jEIpwDBf80jqCrwyPrhv"
+      },
+      "artists": [
+        {
+          "name": "Deborah Cox",
+          "url": "https://open.spotify.com/artist/601893mmW5hl1FBOykWZHG"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250266,
+      "name": "Beautiful U R",
+      "url": "https://open.spotify.com/track/1WtNom0PCEZWOLj77z9eg0"
+    },
+    {
+      "album": {
+        "name": "The Promise",
         "url": "https://open.spotify.com/album/7a36clUB9EeYb5ATXyBfxb"
       },
       "artists": [
@@ -234,7 +252,7 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 250266,
       "name": "Beautiful U R",
       "url": "https://open.spotify.com/track/5oL0hajsnGW2U3UKvRFt6J"
@@ -306,10 +324,28 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 234066,
       "name": "Big",
       "url": "https://open.spotify.com/track/16rS604ZDQUYLk3ZuxkGzi"
+    },
+    {
+      "album": {
+        "name": "Lyrics of Fury III",
+        "url": "https://open.spotify.com/album/5tOWaB3FLVahkZqendsEoZ"
+      },
+      "artists": [
+        {
+          "name": "Brassmunk",
+          "url": "https://open.spotify.com/artist/0mkac0FVvXY3uiOvQlcmtj"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234066,
+      "name": "Big",
+      "url": "https://open.spotify.com/track/5qJJWQfmxQWkVIhz6Gl0Rh"
     },
     {
       "album": {
@@ -368,7 +404,7 @@
       ],
       "date_added": "2023-12-19",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 208093,
       "name": "Born And Raised In The Ghetto",
       "url": "https://open.spotify.com/track/3Roa6JPUXLn1TOS3fdz6Xr"
@@ -386,7 +422,7 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208093,
       "name": "Born And Raised In The Ghetto",
       "url": "https://open.spotify.com/track/7J4NU5c7UoEgFdkkDHLCJv"
@@ -416,6 +452,32 @@
     {
       "album": {
         "name": "Bad Dreams",
+        "url": "https://open.spotify.com/album/5Rk5YNORw92Os7qZmnPDAC"
+      },
+      "artists": [
+        {
+          "name": "Swollen Members",
+          "url": "https://open.spotify.com/artist/30QbUq31PEXAT4QFYZyBAM"
+        },
+        {
+          "name": "Madchild",
+          "url": "https://open.spotify.com/artist/2mOzrayQHznyyCwOcGGHOr"
+        },
+        {
+          "name": "Moka Only",
+          "url": "https://open.spotify.com/artist/7G9ZUoEjbi5Z2bR5w60S0h"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194600,
+      "name": "Bring It Home",
+      "url": "https://open.spotify.com/track/02nCvAJHE2kLHtryQNk4nL"
+    },
+    {
+      "album": {
+        "name": "Bad Dreams",
         "url": "https://open.spotify.com/album/1CGFeeLL6owKpbxTuZ8Rje"
       },
       "artists": [
@@ -434,7 +496,7 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 194600,
       "name": "Bring It Home",
       "url": "https://open.spotify.com/track/5yI6BchTdUhyXpAoYvM4aR"
@@ -767,6 +829,24 @@
     },
     {
       "album": {
+        "name": "Breaking Atoms (Ultimate Collectors Edition)",
+        "url": "https://open.spotify.com/album/4fbIeW3Kaxb9wSYRbGkdGe"
+      },
+      "artists": [
+        {
+          "name": "Main Source",
+          "url": "https://open.spotify.com/artist/0zi2OowIfzNqUQiuUVyGLs"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221213,
+      "name": "Fakin' The Funk - Bonus",
+      "url": "https://open.spotify.com/track/47Tqp7EIVPk2avhHY2iWKF"
+    },
+    {
+      "album": {
         "name": "The Science",
         "url": "https://open.spotify.com/album/2ghPaVly0Hh1w1bEjH0IXF"
       },
@@ -778,7 +858,7 @@
       ],
       "date_added": "2024-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220206,
       "name": "Fakin' The Funk - Sound Track Version",
       "url": "https://open.spotify.com/track/3Z3H0nC21PLinRbUbJlMGN"
@@ -974,6 +1054,28 @@
     {
       "album": {
         "name": "The Audacity of Hope",
+        "url": "https://open.spotify.com/album/5T1qRZY0A6ZZbc0tba5bsm"
+      },
+      "artists": [
+        {
+          "name": "King Reign",
+          "url": "https://open.spotify.com/artist/2NBqojWIwPlNQC5yKru1OJ"
+        },
+        {
+          "name": "Saukrates",
+          "url": "https://open.spotify.com/artist/4xvUHg4mIFbXo2caP0PO73"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190458,
+      "name": "Guilty Party",
+      "url": "https://open.spotify.com/track/6YWIuOe8gPfjEgVFnvtWgO"
+    },
+    {
+      "album": {
+        "name": "The Audacity of Hope",
         "url": "https://open.spotify.com/album/1x24RwZTox5DOT4GweZHK5"
       },
       "artists": [
@@ -988,7 +1090,7 @@
       ],
       "date_added": "2023-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 190458,
       "name": "Guilty Party",
       "url": "https://open.spotify.com/track/74hV9D3YfraLGHuskKa2TA"
@@ -1592,7 +1694,7 @@
       ],
       "date_added": "2024-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 254955,
       "name": "Missed Your Chance",
       "url": "https://open.spotify.com/track/1dzYBoC286S0UpHO4S8FH5"
@@ -1610,7 +1712,7 @@
       ],
       "date_added": "2022-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 255743,
       "name": "Missed Your Chance",
       "url": "https://open.spotify.com/track/3uVUL7r2Z6kEIurmQURWCL"
@@ -1653,6 +1755,28 @@
     },
     {
       "album": {
+        "name": "The Desired Effect",
+        "url": "https://open.spotify.com/album/1RZ2xo0RSxUgGZJmnblF5w"
+      },
+      "artists": [
+        {
+          "name": "Moka Only",
+          "url": "https://open.spotify.com/artist/7G9ZUoEjbi5Z2bR5w60S0h"
+        },
+        {
+          "name": "MF DOOM",
+          "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131080,
+      "name": "More Soup",
+      "url": "https://open.spotify.com/track/6APjVGpfvq1QDEG6OBkLyw"
+    },
+    {
+      "album": {
         "name": "Desired Effect",
         "url": "https://open.spotify.com/album/6yI6FFPozffhLeNvzmRhr1"
       },
@@ -1690,7 +1814,7 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 131080,
       "name": "More Soup (feat. MF Doom)",
       "url": "https://open.spotify.com/track/3sITI1dXm6vOhCSF1FaZM9"
@@ -1798,10 +1922,28 @@
       ],
       "date_added": "2022-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205000,
       "name": "No Regrets",
       "url": "https://open.spotify.com/track/0y48Vn1QnEnD3evUyFRmCz"
+    },
+    {
+      "album": {
+        "name": "X-Quisite",
+        "url": "https://open.spotify.com/album/0wM9sRTMUcBKmgJLSRNBIK"
+      },
+      "artists": [
+        {
+          "name": "X-Quisite",
+          "url": "https://open.spotify.com/artist/6AdCSR2BYiv4YyHAr2mijR"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205000,
+      "name": "No Regrets",
+      "url": "https://open.spotify.com/track/3P4EjB2Z7Lonii5wosP8HN"
     },
     {
       "album": {
@@ -2128,6 +2270,28 @@
     {
       "album": {
         "name": "Welcome To The Game",
+        "url": "https://open.spotify.com/album/6NCnRZwcfoXsjpMLzOZi1P"
+      },
+      "artists": [
+        {
+          "name": "Checkmate",
+          "url": "https://open.spotify.com/artist/6nfguy4Wxd0sQ8Bq7O3zYT"
+        },
+        {
+          "name": "Red One",
+          "url": "https://open.spotify.com/artist/6ZiYIOp3lwpBoSfS1dwItp"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273600,
+      "name": "Rap Passion (feat. Red One)",
+      "url": "https://open.spotify.com/track/3hKiaxsufdrnMDxNaf0M0Z"
+    },
+    {
+      "album": {
+        "name": "Welcome To The Game",
         "url": "https://open.spotify.com/album/5RUtDILSiQz96aSdNM1a1o"
       },
       "artists": [
@@ -2142,7 +2306,7 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 273600,
       "name": "Rap Passion (feat. Red One)",
       "url": "https://open.spotify.com/track/0OKl5o9g4coiF36u9UXCzq"
@@ -2480,6 +2644,28 @@
     {
       "album": {
         "name": "Monsters in the Closet",
+        "url": "https://open.spotify.com/album/3nD6O11AU2QwCZ3W6kIewg"
+      },
+      "artists": [
+        {
+          "name": "Swollen Members",
+          "url": "https://open.spotify.com/artist/30QbUq31PEXAT4QFYZyBAM"
+        },
+        {
+          "name": "Moka Only",
+          "url": "https://open.spotify.com/artist/7G9ZUoEjbi5Z2bR5w60S0h"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205215,
+      "name": "Steppin Thru",
+      "url": "https://open.spotify.com/track/4gM4xrOKrmv3gh49uo8GpR"
+    },
+    {
+      "album": {
+        "name": "Monsters in the Closet",
         "url": "https://open.spotify.com/album/2zaHwAWL8g21luLKss2qXr"
       },
       "artists": [
@@ -2490,7 +2676,7 @@
       ],
       "date_added": "2022-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205200,
       "name": "Steppin Thru (feat. Moka Only)",
       "url": "https://open.spotify.com/track/2HeuwaGl0RTrdhZzsIOL5d"
@@ -2802,6 +2988,24 @@
     {
       "album": {
         "name": "IAMJRDN",
+        "url": "https://open.spotify.com/album/1gGdaWkN9qPvseuQmHjrBD"
+      },
+      "artists": [
+        {
+          "name": "JRDN",
+          "url": "https://open.spotify.com/artist/2YVjMQPHJLrs0zA0ILNoEs"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191266,
+      "name": "U Can Have It All",
+      "url": "https://open.spotify.com/track/2IwjLn3AaJ4QCpcSAczwyQ"
+    },
+    {
+      "album": {
+        "name": "IAMJRDN",
         "url": "https://open.spotify.com/album/179DxfuuPAq1CobzAL9ui3"
       },
       "artists": [
@@ -2812,7 +3016,7 @@
       ],
       "date_added": "2022-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191266,
       "name": "U Can Have It All",
       "url": "https://open.spotify.com/track/53ZIzhozH4pkPvQTVeEbsm"

@@ -4975,6 +4975,28 @@
     },
     {
       "album": {
+        "name": "As Tall as Iam",
+        "url": "https://open.spotify.com/album/6CFnGC040hzwuhGr0UnVcp"
+      },
+      "artists": [
+        {
+          "name": "D Voice",
+          "url": "https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm"
+        },
+        {
+          "name": "Zuchu",
+          "url": "https://open.spotify.com/artist/6LzSS8yBk2YQpAvQxzOu0M"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162391,
+      "name": "Kamdomo",
+      "url": "https://open.spotify.com/track/7w99CknCvgFyw0u2YoTrjU"
+    },
+    {
+      "album": {
         "name": "Kana Sifa",
         "url": "https://open.spotify.com/album/3SjZHb8Jl1HVOVP29S8AFx"
       },
@@ -9553,6 +9575,28 @@
     },
     {
       "album": {
+        "name": "Nimekumiss",
+        "url": "https://open.spotify.com/album/1mIwuGEdewCkw061vDcNOk"
+      },
+      "artists": [
+        {
+          "name": "Malkia Karen",
+          "url": "https://open.spotify.com/artist/7b06gok59Tl7xADRHWKpnr"
+        },
+        {
+          "name": "Rayvanny",
+          "url": "https://open.spotify.com/artist/7G9dCn1mqomAa0ucJoBm6J"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252166,
+      "name": "Nimekumiss",
+      "url": "https://open.spotify.com/track/1p87oXWjYkmr9keh8s9aI3"
+    },
+    {
+      "album": {
         "name": "Nimekuzoea",
         "url": "https://open.spotify.com/album/0Hr25mTjVlrkNexp2CbKDc"
       },
@@ -12186,7 +12230,7 @@
       ],
       "date_added": "2026-03-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 186816,
       "name": "Siku Ya Mwisho",
       "url": "https://open.spotify.com/track/3nEFbbSfxFShykmjP1KlXD"
@@ -14256,7 +14300,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 201750,
       "name": "Utanionea",
       "url": "https://open.spotify.com/track/03ew6T1bKkiC73ZpamiyI9"

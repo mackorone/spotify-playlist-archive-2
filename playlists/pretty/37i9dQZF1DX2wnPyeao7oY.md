@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2wnPyeao7oY.md) - [plain]
 
 > The 75 best Heavy songs from new, independent artists in 2026, as chosen by our editors\. Cover: Gore.
 
-[Spotify](https://open.spotify.com/user/spotify) - 50,188 likes - 75 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 50,239 likes - 75 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2wnPyeao7oY.md) - [plain]
 | 74 | [Gun In The Duffel Bag](https://open.spotify.com/track/27MixsuGrkyJS8PFbFSncV) | [Left to Suffer](https://open.spotify.com/artist/36d1uVy1ZuZWqfnsPxCUOk) | [Unwelcome Guest](https://open.spotify.com/album/4LchU9bc3MTZbssgHixTXN) | 3:07 |
 | 75 | [Black Rose](https://open.spotify.com/track/6fBk3Z3gIqxWjrbKVAcmtq) | [The Frst](https://open.spotify.com/artist/51pujOHRXZEQWnqgyUviVe), [Logan Ledger](https://open.spotify.com/artist/4KcXOZaofRdvBDl0b8LOYM), [Bodybox](https://open.spotify.com/artist/0umvpzkCMoxVBy0IoNpN4Q) | [Black Rose](https://open.spotify.com/album/1IZ4lQbx5NxddgZ8SCOgZM) | 3:33 |
 
-Snapshot ID: `AAAAAK1pI1M17NQeCPEkeukr0seWUjRU`
+Snapshot ID: `AAAAANSeMhbz09OCiMsd/czusqfkxhQB`

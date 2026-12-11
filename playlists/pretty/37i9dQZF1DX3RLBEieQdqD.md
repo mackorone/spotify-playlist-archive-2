@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3RLBEieQdqD.md) - [plain]
 
 > ¡Popular, Mariachi, Vallenato y más pa' sentarse a beber! Foto: Joaquin Guiller
 
-[Spotify](https://open.spotify.com/user/spotify) - 169,215 likes - 85 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 169,245 likes - 85 songs - 5 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [El Agropecuario](https://open.spotify.com/track/3Xq3SxdRD48Cz3i8L7P70r) | [Joaquin Guiller](https://open.spotify.com/artist/2AHbxv3jnfIDz6BmPn979c) | [El Agropecuario](https://open.spotify.com/album/033EobOjqzf4mRbJH5OxGZ) | 2:55 |
 | 2 | [Volvió el Dolor](https://open.spotify.com/track/2SV9OTkT0LZGCrGFY7cr1f) | [Binomio de Oro de América](https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ) | [A Su Gusto](https://open.spotify.com/album/2vAJSOQt8Fa6yOSYqQcXQS) | 4:32 |
 | 3 | [Mal Amor](https://open.spotify.com/track/1j4XwpoLvqdkWllikDu7Rm) | [Luis Alberto Posada](https://open.spotify.com/artist/70OAdYggwWl6EApsgp1jNX) | [Mal Amor](https://open.spotify.com/album/6ImNw6NsqZ93Wxj2fGoNhV) | 2:41 |
-| 4 | [Todo Lo Que Está Bien](https://open.spotify.com/track/1QeQTKLHLcn5ttGtuxWUdi) | [Paola Jara](https://open.spotify.com/artist/6y4IOQcDIDg6I1OEKf2oJk), [Lauta](https://open.spotify.com/artist/5ELYwDwhy00ecTXhfsKWci) | [Todo Lo Que Está Bien](https://open.spotify.com/album/4L4bhnKrMLJK7TkZ2svKcL) | 2:20 |
+| 4 | [Gracias Pero No](https://open.spotify.com/track/7u6CR9CIvyrwQe8m5LWfe6) | [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ) | [Aquellos Vatos](https://open.spotify.com/album/3r3hRQz38eMI4hGIkrZRKy) | 4:24 |
 | 5 | [Sabor a Tequila](https://open.spotify.com/track/2Yf4vYhuvTeoV2AaisltKc) | [Luis Alfonso](https://open.spotify.com/artist/0GchaVw5KfSVEm0xl0OXEe), [Xavi](https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [Sabor a Tequila](https://open.spotify.com/album/1GVyTNO2C4Xd4qwBNe0iaX) | 3:22 |
 | 6 | [COQUETA](https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV) | [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt), [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [MALA MÍA](https://open.spotify.com/album/5utxE1ImIDJFXRHf137hoy) | 4:01 |
 | 7 | [Bandido Retirado](https://open.spotify.com/track/561vviXjNbKS5gXTI8QzW2) | [Nico Hernández](https://open.spotify.com/artist/3aiVpKhE6bg52ZvxMDmlip), [Yeison Jimenez](https://open.spotify.com/artist/3SEztK9fNxg81qZ8qETGNT) | [Bandido Retirado](https://open.spotify.com/album/23NV0BcdonkkabcGsnSQbV) | 2:52 |
@@ -19,10 +19,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3RLBEieQdqD.md) - [plain]
 | 9 | [Sin Medir Distancias](https://open.spotify.com/track/1p3kQIzyl2NKeJ45uDQw4G) | [Diomedes Diaz](https://open.spotify.com/artist/66NweiA3nU84k1S3SZdTSG), [El Cocha Molina](https://open.spotify.com/artist/3mGBnso9JtXG8OeNT7fqMs) | [Grandes Exitos](https://open.spotify.com/album/4xjVnNwDXWCPv9dsH6oITz) | 4:58 |
 | 10 | [Pa' Que No Me Anden Contando \- Remix](https://open.spotify.com/track/5FjpV47OZnzaU85s0KToQS) | [Jessi Uribe](https://open.spotify.com/artist/3SN7I8KV2qBwTCZ4aNDcbS), [Juan Pablo Marquez](https://open.spotify.com/artist/6vQ0XC3lBnVgYUzUzDv990), [Voz De Mando](https://open.spotify.com/artist/5sLCZx5RvQ1Cv6kguDLCLx) | [Pa' Que No Me Anden Contando \(Remix\)](https://open.spotify.com/album/08kLAE1CtYDg0EklM8LhwW) | 2:44 |
 | 11 | [En Manos Ajenas](https://open.spotify.com/track/2dI7d5VHT2xkHZMfHpX8e2) | [Arelys Henao](https://open.spotify.com/artist/7G2AGQxjKPwIfraPoQvkDC), [Grupo Exterminador](https://open.spotify.com/artist/3slJwKuB6Ij5V0mCOKT8Jn) | [En Manos Ajenas](https://open.spotify.com/album/1grKmKBL3YQrsruRAWs02m) | 3:07 |
-| 12 | [Infidelidad](https://open.spotify.com/track/21TwmbukrZe8iJ6rwwZdoA) | [Paola Jara](https://open.spotify.com/artist/6y4IOQcDIDg6I1OEKf2oJk), [Jessi Uribe](https://open.spotify.com/artist/3SN7I8KV2qBwTCZ4aNDcbS) | [Despecho a 2 Voces](https://open.spotify.com/album/65OKqVsg03YaIul5cSlvDY) | 2:33 |
-| 13 | [Contentoso](https://open.spotify.com/track/2Pm3YD2PlePljgdzgBRr1h) | [Luis Alfonso](https://open.spotify.com/artist/0GchaVw5KfSVEm0xl0OXEe) | [Contentoso](https://open.spotify.com/album/2F96HODzvQI22dMNKLiEG6) | 2:49 |
-| 14 | [Con el corazón](https://open.spotify.com/track/1xTWu5aArww0QtXqX2ScBI) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Yeison Jimenez](https://open.spotify.com/artist/3SEztK9fNxg81qZ8qETGNT) | [Con el corazón](https://open.spotify.com/album/0HBt7W6GF6XZujwyxNCoT1) | 3:09 |
-| 15 | [Las 8 am](https://open.spotify.com/track/4W0v7w7afRDhk2Kx663as0) | [Andres Franco](https://open.spotify.com/artist/5Tw2nWnTuaIEoItqYrH1dJ) | [Las 8 am](https://open.spotify.com/album/6KcNFxRwX6JtrVvxNlus6J) | 3:30 |
+| 12 | [Contentoso](https://open.spotify.com/track/2Pm3YD2PlePljgdzgBRr1h) | [Luis Alfonso](https://open.spotify.com/artist/0GchaVw5KfSVEm0xl0OXEe) | [Contentoso](https://open.spotify.com/album/2F96HODzvQI22dMNKLiEG6) | 2:49 |
+| 13 | [Con el corazón](https://open.spotify.com/track/1xTWu5aArww0QtXqX2ScBI) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau), [Yeison Jimenez](https://open.spotify.com/artist/3SEztK9fNxg81qZ8qETGNT) | [Con el corazón](https://open.spotify.com/album/0HBt7W6GF6XZujwyxNCoT1) | 3:09 |
+| 14 | [Las 8 am](https://open.spotify.com/track/4W0v7w7afRDhk2Kx663as0) | [Andres Franco](https://open.spotify.com/artist/5Tw2nWnTuaIEoItqYrH1dJ) | [Las 8 am](https://open.spotify.com/album/6KcNFxRwX6JtrVvxNlus6J) | 3:30 |
+| 15 | [Todo Lo Que Está Bien](https://open.spotify.com/track/1QeQTKLHLcn5ttGtuxWUdi) | [Paola Jara](https://open.spotify.com/artist/6y4IOQcDIDg6I1OEKf2oJk), [Lauta](https://open.spotify.com/artist/5ELYwDwhy00ecTXhfsKWci) | [Todo Lo Que Está Bien](https://open.spotify.com/album/4L4bhnKrMLJK7TkZ2svKcL) | 2:20 |
 | 16 | [La Última y Nos Vamos](https://open.spotify.com/track/5mzJyr7eDmHGADsQHITYgx) | [Galy Galiano](https://open.spotify.com/artist/2OSKh2JIKMr66DxByxhwzT) | [La Última y Nos Vamos](https://open.spotify.com/album/0xfR57ueKytmSS8FNvIaU5) | 4:52 |
 | 17 | [El Karma](https://open.spotify.com/track/6mKQ6QdpAMc7cFrMVCqexx) | [Dayanara](https://open.spotify.com/artist/6HxyqkGDMKQmzp9OsI9e0Q) | [El Karma](https://open.spotify.com/album/6C9xQuTD01lOujdRjYYwqx) | 2:56 |
 | 18 | [Hasta La Madre](https://open.spotify.com/track/2ZXu8wKzZ9eSAOHxrxcraF) | [Yeison Jimenez](https://open.spotify.com/artist/3SEztK9fNxg81qZ8qETGNT), [Pasabordo](https://open.spotify.com/artist/6tYuW96NhiYI3sAxEDsqK4) | [Hasta La Madre](https://open.spotify.com/album/1amlimmx04UgT7cL4aRkq5) | 2:38 |
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3RLBEieQdqD.md) - [plain]
 | 84 | [El Último No](https://open.spotify.com/track/72iaGfH2eadMiQqseAJ8G4) | [Jessi Uribe](https://open.spotify.com/artist/3SN7I8KV2qBwTCZ4aNDcbS) | [El Último No](https://open.spotify.com/album/1r6z23zwQ719W2vxbnvawD) | 3:13 |
 | 85 | [Señora](https://open.spotify.com/track/5tY5SZELFkC8VTlHAp9HPx) | [Otto Serge](https://open.spotify.com/artist/5CSek6ot4XS2AWiw1NFTiF), [Rafael Ricardo](https://open.spotify.com/artist/2Aq0u75FM7QuhP4vUqsFVe) | [Los 50 vallenatos más recordados, dedicados, vendidos y sonados](https://open.spotify.com/album/4cVUjJKyfpB5JH7mf34YRA) | 3:58 |
 
-Snapshot ID: `AAAAAABrGNk6bqRLGYBX5WBtXfg9RII1`
+Snapshot ID: `AAAAAKzhGLWHd+BcH7u8IlCodJFaTFae`

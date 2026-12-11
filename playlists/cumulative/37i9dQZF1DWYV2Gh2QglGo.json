@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "The home of Canadian country music. Cover: Thelma & James",
+  "description": "The home of Canadian country music. Cover: Noah Brigden",
   "name": "North Country",
   "tracks": [
     {
@@ -5604,10 +5604,32 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 168000,
       "name": "Hanging Out In My Head",
       "url": "https://open.spotify.com/track/5ValF3UWlU0MasMfGFXXle"
+    },
+    {
+      "album": {
+        "name": "Hanging Out In My Head",
+        "url": "https://open.spotify.com/album/3zuYUnSH04zZ4S6x39dZw7"
+      },
+      "artists": [
+        {
+          "name": "The Strumbellas",
+          "url": "https://open.spotify.com/artist/6ujr1NkqbZpYOhquczUUfl"
+        },
+        {
+          "name": "High Valley",
+          "url": "https://open.spotify.com/artist/5sQqZtsAbXAoAnvA8iN9kN"
+        }
+      ],
+      "date_added": "2026-09-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "Hanging Out In My Head",
+      "url": "https://open.spotify.com/track/5XcxRO27H2UzcOxESFjCEn"
     },
     {
       "album": {
@@ -6164,10 +6186,28 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 194168,
       "name": "HOLD YA TO IT",
       "url": "https://open.spotify.com/track/2GPqJ7sK3AJjJjMGmpQSq9"
+    },
+    {
+      "album": {
+        "name": "PRETTY ROUGH: VOL. 1",
+        "url": "https://open.spotify.com/album/3YAZCTtAz26AkQA39oRWdn"
+      },
+      "artists": [
+        {
+          "name": "Alli Walker",
+          "url": "https://open.spotify.com/artist/7nspbN0Rr5jTKLOqJoUnPj"
+        }
+      ],
+      "date_added": "2026-09-18",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194168,
+      "name": "HOLD YA TO IT",
+      "url": "https://open.spotify.com/track/4Z5Rurn5DaSs3ExCGFcCqR"
     },
     {
       "album": {
@@ -6382,6 +6422,24 @@
       "duration_ms": 193228,
       "name": "honey, have i lost my mind?",
       "url": "https://open.spotify.com/track/5je62XgKGO5LLHklklRR3l"
+    },
+    {
+      "album": {
+        "name": "Hood Of My Car (Backroad Mix)",
+        "url": "https://open.spotify.com/album/3QTpXnH8n5TCzW6vzEPG41"
+      },
+      "artists": [
+        {
+          "name": "Chad Brownlee",
+          "url": "https://open.spotify.com/artist/6k8x9QgjJkEQ1xRIDYa0tU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182790,
+      "name": "Hood Of My Car (Backroad Mix)",
+      "url": "https://open.spotify.com/track/44F8ZUqMGrGB6Fbz0pYLUw"
     },
     {
       "album": {
@@ -7024,7 +7082,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 209166,
       "name": "I Sure Hope So",
       "url": "https://open.spotify.com/track/1sx70yd6jpIAGZPy9xgocz"
@@ -9330,10 +9388,28 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215000,
       "name": "Me Without My Hometown",
       "url": "https://open.spotify.com/track/3hugLTwzVbMVMxrcvK2gsC"
+    },
+    {
+      "album": {
+        "name": "In The Feeling (Deluxe)",
+        "url": "https://open.spotify.com/album/5TPWHD9a20t0eVW4RYrCME"
+      },
+      "artists": [
+        {
+          "name": "Owen Riegling",
+          "url": "https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu"
+        }
+      ],
+      "date_added": "2026-09-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215000,
+      "name": "Me Without My Hometown",
+      "url": "https://open.spotify.com/track/4I8dUfVaPxT06kW2r3R1p0"
     },
     {
       "album": {
@@ -9572,10 +9648,28 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 198357,
       "name": "Mine",
       "url": "https://open.spotify.com/track/2sHlRHRW1UHGbithoIHKYa"
+    },
+    {
+      "album": {
+        "name": "Mine",
+        "url": "https://open.spotify.com/album/5VtarHSwXZYxAu9jrdjpfT"
+      },
+      "artists": [
+        {
+          "name": "Dylan Burk",
+          "url": "https://open.spotify.com/artist/4gey8MMHoIbHz7edJBq1Wx"
+        }
+      ],
+      "date_added": "2026-09-25",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198484,
+      "name": "Mine",
+      "url": "https://open.spotify.com/track/3ya2MVQu8J33y0nM2oAUul"
     },
     {
       "album": {
@@ -10356,6 +10450,24 @@
       "duration_ms": 205484,
       "name": "Nostalgic for Nothing",
       "url": "https://open.spotify.com/track/1IyuQt0f9LFMIkyNeI84Cd"
+    },
+    {
+      "album": {
+        "name": "Not Enough",
+        "url": "https://open.spotify.com/album/5eK4Hh96Ee3T3VoDJHqci0"
+      },
+      "artists": [
+        {
+          "name": "Noah Brigden",
+          "url": "https://open.spotify.com/artist/5EdacsFISJ3eDuq0Knbbub"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241578,
+      "name": "Not Enough",
+      "url": "https://open.spotify.com/track/41eqQhK74eoFbnKZPuDVqZ"
     },
     {
       "album": {
@@ -12422,10 +12534,28 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 217248,
       "name": "Rust",
       "url": "https://open.spotify.com/track/5hqL1dLFlBzjAJz5i9HqUg"
+    },
+    {
+      "album": {
+        "name": "Rust",
+        "url": "https://open.spotify.com/album/46j8c8qFipKU5sUCIVJ92I"
+      },
+      "artists": [
+        {
+          "name": "Gord Bamford",
+          "url": "https://open.spotify.com/artist/1w9VjfHGE5qPLJQy3dKups"
+        }
+      ],
+      "date_added": "2026-10-16",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217248,
+      "name": "Rust",
+      "url": "https://open.spotify.com/track/7klkapxfW7TXsvWoJxZ3iT"
     },
     {
       "album": {
@@ -13251,6 +13381,24 @@
     },
     {
       "album": {
+        "name": "So We Begin",
+        "url": "https://open.spotify.com/album/1d10E68MXjNatf4ZudAVlA"
+      },
+      "artists": [
+        {
+          "name": "The Dead South",
+          "url": "https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 49642,
+      "name": "So We Begin",
+      "url": "https://open.spotify.com/track/0rqVAkVaee9s6yXmI7swls"
+    },
+    {
+      "album": {
         "name": "Sober",
         "url": "https://open.spotify.com/album/4fwcfYjceW9f6ADq3vi8l9"
       },
@@ -13320,6 +13468,24 @@
       "duration_ms": 214954,
       "name": "Somebody",
       "url": "https://open.spotify.com/track/4To7mPuAzvr3SEv11JydSu"
+    },
+    {
+      "album": {
+        "name": "Somebody Else",
+        "url": "https://open.spotify.com/album/09Gxnb4RYXy1Ee345u2O2q"
+      },
+      "artists": [
+        {
+          "name": "Dave Sampson",
+          "url": "https://open.spotify.com/artist/6uGkbfEf30iy7nVOqZIWJp"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225920,
+      "name": "Somebody Else",
+      "url": "https://open.spotify.com/track/1mSYYaccmiJzwEecL6ZXql"
     },
     {
       "album": {
@@ -14004,7 +14170,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 166236,
       "name": "Sunglasses",
       "url": "https://open.spotify.com/track/0PJltXf36bt5BrE18BH7mk"
@@ -14830,7 +14996,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 199186,
       "name": "The Smell of August",
       "url": "https://open.spotify.com/track/5Bw0sfBf0Js5zMmzUMbtnI"
@@ -14888,10 +15054,28 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205460,
       "name": "The Way Life Goes",
       "url": "https://open.spotify.com/track/1ekaUp3V2OZl0pHOCiX4pQ"
+    },
+    {
+      "album": {
+        "name": "The Way Life Goes",
+        "url": "https://open.spotify.com/album/4RIQoiPtbzQ2VJbTavYfnf"
+      },
+      "artists": [
+        {
+          "name": "CARV",
+          "url": "https://open.spotify.com/artist/5YQT7e8jtdgdaT8lJsOx9A"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205460,
+      "name": "The Way Life Goes",
+      "url": "https://open.spotify.com/track/6PsyihpiqaxkrE7nedxy0h"
     },
     {
       "album": {
@@ -15804,10 +15988,28 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167152,
       "name": "Want For Nothing",
       "url": "https://open.spotify.com/track/5pIWnSAzQuBUnJcXjL4auI"
+    },
+    {
+      "album": {
+        "name": "The Hard Way (Complete Edition)",
+        "url": "https://open.spotify.com/album/29cQMYmvacopwkV567Ocbl"
+      },
+      "artists": [
+        {
+          "name": "Cameron Whitcomb",
+          "url": "https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR"
+        }
+      ],
+      "date_added": "2026-07-31",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167152,
+      "name": "Want For Nothing",
+      "url": "https://open.spotify.com/track/62FoSy5jJ0m06S1uMIPhw1"
     },
     {
       "album": {
@@ -15844,7 +16046,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185169,
       "name": "Wanted Me To Be",
       "url": "https://open.spotify.com/track/1Nww2oddtMYh25oGMVp7HD"
@@ -16688,10 +16890,28 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 234154,
       "name": "why am I not over you",
       "url": "https://open.spotify.com/track/1jUAopEA53rT217zv2HgEB"
+    },
+    {
+      "album": {
+        "name": "why am I not over you",
+        "url": "https://open.spotify.com/album/2dPwOStxMq2RlICi9EfblA"
+      },
+      "artists": [
+        {
+          "name": "Dylan Burk",
+          "url": "https://open.spotify.com/artist/4gey8MMHoIbHz7edJBq1Wx"
+        }
+      ],
+      "date_added": "2026-10-23",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234196,
+      "name": "why am I not over you",
+      "url": "https://open.spotify.com/track/5WpSKrqp2LmUNwv8g7TnFR"
     },
     {
       "album": {

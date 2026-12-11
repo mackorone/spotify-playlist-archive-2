@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 211517,
+  "num_followers": 211586,
   "original_name": "This Is J\u00e3o",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAACJk/LGjE6OgwrrR3Lk3Hcr",
+  "snapshot_id": "axiaAAAAAACtXJBuKBhUnPD5fwJVcrRh",
   "tracks": [
     {
       "added_at": null,
@@ -344,9 +344,9 @@
           "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
         }
       ],
-      "duration_ms": 195575,
-      "name": "Jabuticabeira",
-      "url": "https://open.spotify.com/track/3HBIHTgDPLk0qKa4qTqeEl"
+      "duration_ms": 303397,
+      "name": "Literatura",
+      "url": "https://open.spotify.com/track/4Rphxy5MoU5bf50GQYIDN4"
     },
     {
       "added_at": null,
@@ -511,22 +511,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mal",
-        "url": "https://open.spotify.com/album/66cKlnpPVfGXR0Xgec7lK7"
+        "name": "LOBOS",
+        "url": "https://open.spotify.com/album/67a6pDoMKQYOKGMnmUQZbq"
       },
       "artists": [
         {
           "name": "J\u00e3o",
           "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
-        },
-        {
-          "name": "Gustavo Mioto",
-          "url": "https://open.spotify.com/artist/1X6ORK7IekgmyjV6IFPszP"
         }
       ],
-      "duration_ms": 166255,
-      "name": "Mal",
-      "url": "https://open.spotify.com/track/3Q97FKXvvhX7xNE9T3rp0Z"
+      "duration_ms": 178186,
+      "name": "Imaturo",
+      "url": "https://open.spotify.com/track/0S86atec73KKaexn67JsDy"
     },
     {
       "added_at": null,
@@ -563,6 +559,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Mal",
+        "url": "https://open.spotify.com/album/66cKlnpPVfGXR0Xgec7lK7"
+      },
+      "artists": [
+        {
+          "name": "J\u00e3o",
+          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
+        },
+        {
+          "name": "Gustavo Mioto",
+          "url": "https://open.spotify.com/artist/1X6ORK7IekgmyjV6IFPszP"
+        }
+      ],
+      "duration_ms": 166255,
+      "name": "Mal",
+      "url": "https://open.spotify.com/track/3Q97FKXvvhX7xNE9T3rp0Z"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "LOBOS",
         "url": "https://open.spotify.com/album/67a6pDoMKQYOKGMnmUQZbq"
       },
@@ -572,25 +588,9 @@
           "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
         }
       ],
-      "duration_ms": 178186,
-      "name": "Imaturo",
-      "url": "https://open.spotify.com/track/0S86atec73KKaexn67JsDy"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Louquinho",
-        "url": "https://open.spotify.com/album/3ibAprngolKW66RngB6cBs"
-      },
-      "artists": [
-        {
-          "name": "J\u00e3o",
-          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
-        }
-      ],
-      "duration_ms": 176556,
-      "name": "Louquinho",
-      "url": "https://open.spotify.com/track/3lEfEePgxGH2WwsB5fHC1K"
+      "duration_ms": 196658,
+      "name": "Me Beija Com Raiva",
+      "url": "https://open.spotify.com/track/7kRhodBTcAQXGoZdTEw8fZ"
     },
     {
       "added_at": null,
@@ -627,6 +627,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Louquinho",
+        "url": "https://open.spotify.com/album/3ibAprngolKW66RngB6cBs"
+      },
+      "artists": [
+        {
+          "name": "J\u00e3o",
+          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
+        }
+      ],
+      "duration_ms": 176556,
+      "name": "Louquinho",
+      "url": "https://open.spotify.com/track/3lEfEePgxGH2WwsB5fHC1K"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "LOBOS",
         "url": "https://open.spotify.com/album/67a6pDoMKQYOKGMnmUQZbq"
       },
@@ -636,9 +652,9 @@
           "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
         }
       ],
-      "duration_ms": 196658,
-      "name": "Me Beija Com Raiva",
-      "url": "https://open.spotify.com/track/7kRhodBTcAQXGoZdTEw8fZ"
+      "duration_ms": 189707,
+      "name": "Eu Quero Ser Como Voc\u00ea",
+      "url": "https://open.spotify.com/track/3XbqMexOs4oiE9n6ATZ35K"
     },
     {
       "added_at": null,
@@ -695,22 +711,6 @@
       "duration_ms": 229868,
       "name": "Sim",
       "url": "https://open.spotify.com/track/1CDItzs1Ud0u9PDKdJgrio"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "LOBOS",
-        "url": "https://open.spotify.com/album/67a6pDoMKQYOKGMnmUQZbq"
-      },
-      "artists": [
-        {
-          "name": "J\u00e3o",
-          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
-        }
-      ],
-      "duration_ms": 189707,
-      "name": "Eu Quero Ser Como Voc\u00ea",
-      "url": "https://open.spotify.com/track/3XbqMexOs4oiE9n6ATZ35K"
     },
     {
       "added_at": null,

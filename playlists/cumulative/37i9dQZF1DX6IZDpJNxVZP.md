@@ -4,7 +4,7 @@
 
 > Celebrate the season with these fun tracks
 
-419 songs - 18 hr 16 min
+420 songs - 18 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -79,7 +79,7 @@
 | [Deck The Halls](https://open.spotify.com/track/57BVt9b2z7W2Ih2TxfdNqs) | [Dora The Explorer](https://open.spotify.com/artist/4zMssRZ6iG7sJm54RwFozt) | [Dora's Christmas](https://open.spotify.com/album/06d3icNwTGKGMOP7SDsXaF) | 2:54 | 2024-11-21 | 2026-11-27 |
 | [Deck the Halls](https://open.spotify.com/track/4oU1MnU8IVozO4VpYodGTX) | [Genevieve Goings](https://open.spotify.com/artist/33FChbguJKySyP5Spe5jiN) | [Disney Junior Music: Holiday Classics](https://open.spotify.com/album/2USXZSmAueWsHffgOa6GUk) | 1:24 | 2024-11-26 | 2026-11-20 |
 | [Deck The Halls](https://open.spotify.com/track/0Sgku2nA8qb8IJOrE5SrO0) | [LooLoo Kids](https://open.spotify.com/artist/2njkfzRhOJFKLWFTu8FNWx) | [Deck The Halls](https://open.spotify.com/album/3PlVUL9KDpgRilnx0v6kov) | 2:20 | 2025-11-14 |  |
-| [Deck The Halls](https://open.spotify.com/track/4gP2ESQlBm0drE6UUhmAr5) | [MusicClubKids!](https://open.spotify.com/artist/0swDLHqK8p8VqaUz8aR83w) | [Deck the Halls with MusicClubKids!](https://open.spotify.com/album/6VwAB01urKaj2iAUNklGRZ) | 2:04 | 2024-12-02 |  |
+| [Deck The Halls](https://open.spotify.com/track/4gP2ESQlBm0drE6UUhmAr5) | [MusicClubKids!](https://open.spotify.com/artist/0swDLHqK8p8VqaUz8aR83w) | [Deck the Halls with MusicClubKids!](https://open.spotify.com/album/6VwAB01urKaj2iAUNklGRZ) | 2:04 | 2024-12-02 | 2026-12-11 |
 | [Deck The Halls](https://open.spotify.com/track/61QdAkUJEX8UwQtgXz0nJ1) | [Rubble & Crew](https://open.spotify.com/artist/5dTEmJBPdvOyfo7QjYsEai), [PAW Patrol](https://open.spotify.com/artist/1JPhbKU3boL67fftU3U1ED) | [Deck The Halls](https://open.spotify.com/album/3DCmmYIAagBcZFRIc8w3u0) | 0:33 | 2026-11-20 |  |
 | [Dem Bones \(The Skeleton Song\)](https://open.spotify.com/track/2CByDfanNXrPwv6KRihe83) | [The Countdown Kids](https://open.spotify.com/artist/6PZYFmF3PH6cOREAzfXiAL) | [Dem Bones \(The Skeleton Song\)](https://open.spotify.com/album/1xwaYpB7sL80dl0WOoXZRi) | 2:20 | 2024-10-18 | 2025-09-26 |
 | [Ding Dong The Witch Is Dead](https://open.spotify.com/track/5mkjplHZNNa8ebq0ZEucBh) | [Cooltime Kids](https://open.spotify.com/artist/5Cx0MO39eG4ElGaD1juoZQ) | [Halloween y diversión para peques](https://open.spotify.com/album/3l7nn2ZoTDBGnMrOzsB6dT) | 2:41 | 2022-10-11 | 2022-11-13 |
@@ -386,6 +386,7 @@
 | [Up on the Housetop](https://open.spotify.com/track/3psbuTV2kE7qTFdTDQU39w) | [Fisher\-Price](https://open.spotify.com/artist/6TjbqpZF5EKmSYlcUZULk1), [Mattel](https://open.spotify.com/artist/6HoB8dDlgkJJXl9tH1qBaY) | [Fisher\-Price Holiday Favorites](https://open.spotify.com/album/1Zb1osR7tSDPUcbh28NqaR) | 1:23 | 2024-11-29 |  |
 | [Vampire](https://open.spotify.com/track/1bVekwfDE002pouhCuo46n) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [KIDZ BOP Halloween \- 2025](https://open.spotify.com/album/0zpp0s65RPkN4RTu1NSOlj) | 3:40 | 2026-08-31 | 2026-11-06 |
 | [Vampire Wedding](https://open.spotify.com/track/2hH8xQrEH39WJ2cOckewvQ) | [Pinkfong](https://open.spotify.com/artist/7cTXfwpe9peK0UE1bZyIWZ) | [Halloween Songs 3](https://open.spotify.com/album/3JoS9KsDBydpJuxJ0YFbKV) | 1:21 | 2021-08-30 | 2026-11-06 |
+| [Waiting on Santa Fox](https://open.spotify.com/track/4czY2jn9eArnco6gY1BWRz) | [Disney Junior](https://open.spotify.com/artist/2mo58TszPz2XVmsp1IZt0H), [Ozzy Fox](https://open.spotify.com/artist/1YzwZ87k1mqvNAhrCtSO1i) | [Disney Jr\. Music: Ozzy Fox \- Holiday](https://open.spotify.com/album/0NE9suHw0FVC2BN92Havhb) | 2:07 | 2026-12-11 |  |
 | [Walking in the Air](https://open.spotify.com/track/6WIPdAfs8ZIBMIE3XYIijs) | [Peter Auty](https://open.spotify.com/artist/3CECMsOPoB4JSPZYFrtVaZ) | [The Snowman](https://open.spotify.com/album/6EIjBXAl4Xv7Z353KnjSXD) | 3:29 | 2024-11-26 |  |
 | [We Are Elves](https://open.spotify.com/track/5ukNSmBxkPqqMn6WtlSxq9) | [Super Simple Songs](https://open.spotify.com/artist/7CdGfkCRgPhElnqy3HPJ4a), [Noodle & Pals](https://open.spotify.com/artist/5r4Bnflqc1rt8z3UIhwwKf) | [We Are Elves](https://open.spotify.com/album/4OW4RnyuWb3sDOYforLO5D) | 2:09 | 2025-12-05 |  |
 | [We Haunt These Halls](https://open.spotify.com/track/1ZNUHl1HRIIIczZuko0qaj) | [Monster High](https://open.spotify.com/artist/43niWwvn8OX1HmJLXu4aLV), [Mattel](https://open.spotify.com/artist/6HoB8dDlgkJJXl9tH1qBaY) | [We Haunt These Halls](https://open.spotify.com/album/41ktHCJaSL8UXGFIt3CI47) | 2:01 | 2024-10-04 | 2025-10-07 |

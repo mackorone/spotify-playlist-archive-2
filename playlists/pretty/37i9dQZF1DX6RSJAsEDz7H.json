@@ -1,13 +1,37 @@
 {
   "description": "Listen to all the music from <a href=\"spotify:webview:editorial-gta-vi\">Grand Theft Auto VI</a> and more, out NOW! ",
-  "num_followers": 1173041,
+  "num_followers": 1187669,
   "original_name": "Grand Theft Auto Official Playlist",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN3B3qSNZ14BlWtZuV8/aK6ug/WQ",
+  "snapshot_id": "AAAAAP6pUltROOxkST8OGLqxDTtN0uJv",
   "tracks": [
+    {
+      "added_at": "2026-12-11 05:01:18",
+      "album": {
+        "name": "Grand Theft Auto VI: Original Score",
+        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "The Weeknd",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 299887,
+      "name": "My Only Vice (feat. The Weeknd)",
+      "url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
+    },
     {
       "added_at": "2026-12-04 05:01:22",
       "album": {
@@ -57,10 +81,10 @@
       "url": "https://open.spotify.com/track/53pabicUMt71nzAQ8kw7uF"
     },
     {
-      "added_at": "2026-12-04 05:01:22",
+      "added_at": "2026-12-11 05:01:18",
       "album": {
-        "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-        "url": "https://open.spotify.com/album/5TZmF4xF98fss6CqT3oCSh"
+        "name": "Grand Theft Auto VI: Original Score",
+        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
       },
       "artists": [
         {
@@ -68,17 +92,17 @@
           "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
         },
         {
-          "name": "Michael McDonald",
-          "url": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy"
+          "name": "Djo",
+          "url": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
         },
         {
           "name": "Grand Theft Auto VI",
           "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 190538,
-      "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-      "url": "https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR"
+      "duration_ms": 258700,
+      "name": "The Night's Coming (feat. Djo)",
+      "url": "https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY"
     },
     {
       "added_at": "2026-12-04 05:01:22",
@@ -120,13 +144,13 @@
       },
       "artists": [
         {
-          "name": "Playboi Carti",
-          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+          "name": "Tove Lo",
+          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
         }
       ],
-      "duration_ms": 120865,
-      "name": "AHH YEA",
-      "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
+      "duration_ms": 161219,
+      "name": "Blood In Your Eyes",
+      "url": "https://open.spotify.com/track/606u5IuPr3lDZR5LnzgxxW"
     },
     {
       "added_at": "2026-12-04 05:01:22",
@@ -136,13 +160,13 @@
       },
       "artists": [
         {
-          "name": "Tove Lo",
-          "url": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK"
+          "name": "Playboi Carti",
+          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
         }
       ],
-      "duration_ms": 161219,
-      "name": "Blood In Your Eyes",
-      "url": "https://open.spotify.com/track/606u5IuPr3lDZR5LnzgxxW"
+      "duration_ms": 120865,
+      "name": "AHH YEA",
+      "url": "https://open.spotify.com/track/5tLZfwzwK8KxoBsNwbNFDI"
     },
     {
       "added_at": "2026-12-04 05:01:22",
@@ -175,18 +199,26 @@
     {
       "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Grand Theft Auto VI: The Album",
-        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
+        "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/5TZmF4xF98fss6CqT3oCSh"
       },
       "artists": [
         {
-          "name": "Morgan Wallen",
-          "url": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Michael McDonald",
+          "url": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 196000,
-      "name": "Last Thing You Need",
-      "url": "https://open.spotify.com/track/1KVvsmAWUhd3Xyex4IS3DD"
+      "duration_ms": 190538,
+      "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR"
     },
     {
       "added_at": "2026-12-04 05:01:22",
@@ -207,22 +239,18 @@
     {
       "added_at": "2026-12-04 05:01:22",
       "album": {
-        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
-        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
+        "name": "Grand Theft Auto VI: The Album",
+        "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
       "artists": [
         {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+          "name": "Morgan Wallen",
+          "url": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM"
         }
       ],
-      "duration_ms": 230954,
-      "name": "Speedboat Sunset [From GTAVI: Original Score]",
-      "url": "https://open.spotify.com/track/3xoM5oSmwRO4VjLgGstJxh"
+      "duration_ms": 196000,
+      "name": "Last Thing You Need",
+      "url": "https://open.spotify.com/track/1KVvsmAWUhd3Xyex4IS3DD"
     },
     {
       "added_at": "2026-12-04 05:01:22",
@@ -343,6 +371,26 @@
     {
       "added_at": "2026-12-04 05:01:22",
       "album": {
+        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 230954,
+      "name": "Speedboat Sunset [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/3xoM5oSmwRO4VjLgGstJxh"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
         "name": "Grand Theft Auto VI: The Album",
         "url": "https://open.spotify.com/album/5BYKG4MHfySZthe2W6r7n4"
       },
@@ -423,26 +471,6 @@
       "duration_ms": 173881,
       "name": "Macacoa 2000",
       "url": "https://open.spotify.com/track/2oOtzWzQrHPmvtMAzoms7Q"
-    },
-    {
-      "added_at": "2026-12-04 05:01:22",
-      "album": {
-        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
-        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
-      },
-      "artists": [
-        {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 301109,
-      "name": "Ambulance Ride [From GTAVI: Original Score]",
-      "url": "https://open.spotify.com/track/6SmqVjW5fQmC4m2T25gjSM"
     },
     {
       "added_at": "2026-12-04 05:01:22",
@@ -551,6 +579,26 @@
       "duration_ms": 148246,
       "name": "Dance With Me (feat. elkan)",
       "url": "https://open.spotify.com/track/2gKi3NbZSf7aFjaQ3C94Yj"
+    },
+    {
+      "added_at": "2026-12-04 05:01:22",
+      "album": {
+        "name": "Ambulance Ride | Speedboat Sunset [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/1mLK1urHtYqoLtGTIbXV7y"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 301109,
+      "name": "Ambulance Ride [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/6SmqVjW5fQmC4m2T25gjSM"
     },
     {
       "added_at": "2026-12-04 05:01:22",

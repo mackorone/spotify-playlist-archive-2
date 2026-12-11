@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Jan Marczewski, Hugo Tarres",
+  "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Polka",
   "name": "up next",
   "tracks": [
     {
@@ -2424,7 +2424,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191718,
       "name": "B\u0142ysk",
       "url": "https://open.spotify.com/track/4PJCgoSFXXdEMgXVhoHcma"
@@ -3424,6 +3424,24 @@
       "duration_ms": 206530,
       "name": "Cruel World",
       "url": "https://open.spotify.com/track/6ixFBgPQbt7tII7yAShbT1"
+    },
+    {
+      "album": {
+        "name": "cyrkonie",
+        "url": "https://open.spotify.com/album/3UJhqIPMPVoaXaDUWGszEk"
+      },
+      "artists": [
+        {
+          "name": "ggluv",
+          "url": "https://open.spotify.com/artist/2YjBfW9J5WxnoYKDuYyj5D"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138857,
+      "name": "cyrkonie",
+      "url": "https://open.spotify.com/track/5TK9PL3mETQSyRa7TWNu36"
     },
     {
       "album": {
@@ -6056,6 +6074,24 @@
       "duration_ms": 210472,
       "name": "Haj",
       "url": "https://open.spotify.com/track/7Bz45WFQCVlSs72wP9HpRz"
+    },
+    {
+      "album": {
+        "name": "HAJ$ COOL MUSICAL",
+        "url": "https://open.spotify.com/album/5p2izgrz0WHB4en3ADdLw4"
+      },
+      "artists": [
+        {
+          "name": "Micha\u0142 Anio\u0142",
+          "url": "https://open.spotify.com/artist/7jIDRyneRCnRsLQyuO91pS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 106798,
+      "name": "HAJ$ COOL MUSICAL",
+      "url": "https://open.spotify.com/track/0kiKEIJ304C256LgVTayk5"
     },
     {
       "album": {
@@ -10028,7 +10064,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178909,
       "name": "Moulin Rouge",
       "url": "https://open.spotify.com/track/2gyPFCycuWJz2VBEhWsiy2"
@@ -10090,7 +10126,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 159529,
       "name": "mo\u017cemorze",
       "url": "https://open.spotify.com/track/0IE7cjqYVMWRliklJuU0nn"
@@ -11792,7 +11828,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178331,
       "name": "non stop",
       "url": "https://open.spotify.com/track/6tHKBq4Vb21lez5ielAVBo"
@@ -17989,6 +18025,24 @@
     },
     {
       "album": {
+        "name": "w klubie z\u0142amanych serc",
+        "url": "https://open.spotify.com/album/1Q9lk6xKpC8xKFXtSKp3xW"
+      },
+      "artists": [
+        {
+          "name": "Dominika P\u0142onka",
+          "url": "https://open.spotify.com/artist/7CyMpvAC2CTnxaZVFh9aO8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187619,
+      "name": "w klubie z\u0142amanych serc",
+      "url": "https://open.spotify.com/track/6xQRy9mSgyiyS2jqAOGvx5"
+    },
+    {
+      "album": {
         "name": "W moim \u015bnie",
         "url": "https://open.spotify.com/album/1cboBq4Gu3OhwHsr48YVHe"
       },
@@ -18022,7 +18076,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 143157,
       "name": "W OGIE\u0143",
       "url": "https://open.spotify.com/track/7h5JNX0yR8wriqEGmmxJ3Z"
@@ -18890,6 +18944,24 @@
       "duration_ms": 204155,
       "name": "wspomnienie o",
       "url": "https://open.spotify.com/track/5y64rWFoYGPagbptX7pTGB"
+    },
+    {
+      "album": {
+        "name": "Wstyd",
+        "url": "https://open.spotify.com/album/7Fs7hjoEFWmLaSqfemFRGf"
+      },
+      "artists": [
+        {
+          "name": "Sandra Reizer",
+          "url": "https://open.spotify.com/artist/0yTmOzQtdJ0sRxikIoMpug"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200744,
+      "name": "Wstyd",
+      "url": "https://open.spotify.com/track/73CcaTt22wXawN59Zr9Kcy"
     },
     {
       "album": {
@@ -19958,6 +20030,24 @@
       "duration_ms": 173333,
       "name": "Znak",
       "url": "https://open.spotify.com/track/0lTP9dBVc2QyUu24PfikM3"
+    },
+    {
+      "album": {
+        "name": "znowu ty, znaczy on",
+        "url": "https://open.spotify.com/album/6kQNqtytN9mSfZpc5NwE9h"
+      },
+      "artists": [
+        {
+          "name": "Polka",
+          "url": "https://open.spotify.com/artist/6pPrbmk3yfOcfPqRn4aPxu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157149,
+      "name": "znowu ty, znaczy on",
+      "url": "https://open.spotify.com/track/2gsfDAN5PIqi3BKrYKzjWz"
     },
     {
       "album": {

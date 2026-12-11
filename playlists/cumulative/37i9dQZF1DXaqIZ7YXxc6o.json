@@ -26097,6 +26097,32 @@
     },
     {
       "album": {
+        "name": "Twenty One (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV"
+      },
+      "artists": [
+        {
+          "name": "HUGEL",
+          "url": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+        },
+        {
+          "name": "A Boogie Wit da Hoodie",
+          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
+        },
+        {
+          "name": "Gatano",
+          "url": "https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145238,
+      "name": "Faded",
+      "url": "https://open.spotify.com/track/3sEbwLeq5A4tFjLF3xI7Qy"
+    },
+    {
+      "album": {
         "name": "Faded",
         "url": "https://open.spotify.com/album/6IQP1dPdqcqrjANBdiK33y"
       },
@@ -84540,24 +84566,6 @@
       "duration_ms": 260194,
       "name": "Toys",
       "url": "https://open.spotify.com/track/4kvlc8CUlIxiqZP3Z2TSUG"
-    },
-    {
-      "album": {
-        "name": "Twenty One (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV"
-      },
-      "artists": [
-        {
-          "name": "HUGEL",
-          "url": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-        }
-      ],
-      "date_added": "2026-12-10",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 0,
-      "name": "Track 5",
-      "url": "https://open.spotify.com/track/3sEbwLeq5A4tFjLF3xI7Qy"
     },
     {
       "album": {

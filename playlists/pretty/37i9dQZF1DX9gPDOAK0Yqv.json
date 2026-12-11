@@ -1,12 +1,12 @@
 {
   "description": "A hypnotic journey through Melodic Techno. Photographer: Kevin Mazur via Getty Images",
-  "num_followers": 190600,
+  "num_followers": 190657,
   "original_name": "Melodic Techno Elements",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACVhHZa4yZkE+EKApmOxri1+NZLs",
+  "snapshot_id": "AAAAAIv90mth6szoO1QFizQzme33+yrN",
   "tracks": [
     {
       "added_at": "2026-11-26 23:02:21",
@@ -703,22 +703,18 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Rain",
-        "url": "https://open.spotify.com/album/3BiRyCQFu9ftb7sASphBHQ"
+        "name": "Perception",
+        "url": "https://open.spotify.com/album/2VAQkslaimMoY3kAIBwash"
       },
       "artists": [
         {
-          "name": "Miss Monique",
-          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
-        },
-        {
-          "name": "Poppy Baskcomb",
-          "url": "https://open.spotify.com/artist/4STmXOXUF3UieHU46NWLVt"
+          "name": "Chris Avantgarde",
+          "url": "https://open.spotify.com/artist/715OI7hiv58daVlEDXM47U"
         }
       ],
-      "duration_ms": 198190,
-      "name": "Rain",
-      "url": "https://open.spotify.com/track/5UzmK3aMmpW9X1pKjRdrMi"
+      "duration_ms": 282247,
+      "name": "Perception",
+      "url": "https://open.spotify.com/track/1ekuYNPiJXmXqb92TORiPX"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -743,18 +739,22 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Perception",
-        "url": "https://open.spotify.com/album/2VAQkslaimMoY3kAIBwash"
+        "name": "Rain",
+        "url": "https://open.spotify.com/album/3BiRyCQFu9ftb7sASphBHQ"
       },
       "artists": [
         {
-          "name": "Chris Avantgarde",
-          "url": "https://open.spotify.com/artist/715OI7hiv58daVlEDXM47U"
+          "name": "Miss Monique",
+          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
+        },
+        {
+          "name": "Poppy Baskcomb",
+          "url": "https://open.spotify.com/artist/4STmXOXUF3UieHU46NWLVt"
         }
       ],
-      "duration_ms": 282247,
-      "name": "Perception",
-      "url": "https://open.spotify.com/track/1ekuYNPiJXmXqb92TORiPX"
+      "duration_ms": 198190,
+      "name": "Rain",
+      "url": "https://open.spotify.com/track/5UzmK3aMmpW9X1pKjRdrMi"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -799,26 +799,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Rollin'",
-        "url": "https://open.spotify.com/album/3CEENecoQXHFjOxgWpZVgE"
-      },
-      "artists": [
-        {
-          "name": "Miss Monique",
-          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
-        },
-        {
-          "name": "Glowal",
-          "url": "https://open.spotify.com/artist/4XCU9tk7hogxz1SRTvVXLJ"
-        }
-      ],
-      "duration_ms": 172900,
-      "name": "Rollin'",
-      "url": "https://open.spotify.com/track/64hm5dK5l4NMdj4iCofo83"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Rajada",
         "url": "https://open.spotify.com/album/6kYN2vsmpLd6fw6o3RwdbI"
       },
@@ -855,6 +835,26 @@
       "duration_ms": 220009,
       "name": "Se Que Quiere",
       "url": "https://open.spotify.com/track/6lG1GtM6FvL18EvOVQELC8"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "Rollin'",
+        "url": "https://open.spotify.com/album/3CEENecoQXHFjOxgWpZVgE"
+      },
+      "artists": [
+        {
+          "name": "Miss Monique",
+          "url": "https://open.spotify.com/artist/29TpNOsTNYbLb6Xa10H0PR"
+        },
+        {
+          "name": "Glowal",
+          "url": "https://open.spotify.com/artist/4XCU9tk7hogxz1SRTvVXLJ"
+        }
+      ],
+      "duration_ms": 172900,
+      "name": "Rollin'",
+      "url": "https://open.spotify.com/track/64hm5dK5l4NMdj4iCofo83"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1051,26 +1051,22 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Be My Own",
-        "url": "https://open.spotify.com/album/3fpEe2Kl7Um32VkOkLsoU5"
+        "name": "Turn Up The Dose",
+        "url": "https://open.spotify.com/album/4QVwTM7fq8X71sXAPhMi7P"
       },
       "artists": [
         {
-          "name": "Kevin de Vries",
-          "url": "https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx"
+          "name": "KREAM",
+          "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
         },
         {
-          "name": "Stylo",
-          "url": "https://open.spotify.com/artist/0e8a2RTD02fJ5lmCBOR7DI"
-        },
-        {
-          "name": "MONTE",
-          "url": "https://open.spotify.com/artist/5u7JRRh8fKRbjCA2CueKkX"
+          "name": "SCRIPT",
+          "url": "https://open.spotify.com/artist/4CvDmoy5yE6L4hdBOHg1sz"
         }
       ],
-      "duration_ms": 179076,
-      "name": "Be My Own",
-      "url": "https://open.spotify.com/track/4YhVo4VniHUGeTE6bOYF41"
+      "duration_ms": 172615,
+      "name": "Turn Up The Dose",
+      "url": "https://open.spotify.com/track/4IIb4DQxNBAowpUJmKYNMD"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1095,22 +1091,26 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Turn Up The Dose",
-        "url": "https://open.spotify.com/album/4QVwTM7fq8X71sXAPhMi7P"
+        "name": "Be My Own",
+        "url": "https://open.spotify.com/album/3fpEe2Kl7Um32VkOkLsoU5"
       },
       "artists": [
         {
-          "name": "KREAM",
-          "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
+          "name": "Kevin de Vries",
+          "url": "https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx"
         },
         {
-          "name": "SCRIPT",
-          "url": "https://open.spotify.com/artist/4CvDmoy5yE6L4hdBOHg1sz"
+          "name": "Stylo",
+          "url": "https://open.spotify.com/artist/0e8a2RTD02fJ5lmCBOR7DI"
+        },
+        {
+          "name": "MONTE",
+          "url": "https://open.spotify.com/artist/5u7JRRh8fKRbjCA2CueKkX"
         }
       ],
-      "duration_ms": 172615,
-      "name": "Turn Up The Dose",
-      "url": "https://open.spotify.com/track/4IIb4DQxNBAowpUJmKYNMD"
+      "duration_ms": 179076,
+      "name": "Be My Own",
+      "url": "https://open.spotify.com/track/4YhVo4VniHUGeTE6bOYF41"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1431,26 +1431,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Love Within",
-        "url": "https://open.spotify.com/album/2ZVcdV2EuArlBdAvTHTmvf"
-      },
-      "artists": [
-        {
-          "name": "Adam Beyer",
-          "url": "https://open.spotify.com/artist/1btv9qmIpbp7q1ixCYNdHu"
-        },
-        {
-          "name": "Mark Reeve",
-          "url": "https://open.spotify.com/artist/58zZkWGb6qvx0AJ6L3ttlZ"
-        }
-      ],
-      "duration_ms": 224328,
-      "name": "Love Within",
-      "url": "https://open.spotify.com/track/0O5J5xw0Geb9csWY6rg3uj"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Lost",
         "url": "https://open.spotify.com/album/62zfpf6wMu4nMyPqPAO0L6"
       },
@@ -1467,6 +1447,26 @@
       "duration_ms": 225361,
       "name": "Lost",
       "url": "https://open.spotify.com/track/3fDv3H85PgOOg65JZZP6ki"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "Love Within",
+        "url": "https://open.spotify.com/album/2ZVcdV2EuArlBdAvTHTmvf"
+      },
+      "artists": [
+        {
+          "name": "Adam Beyer",
+          "url": "https://open.spotify.com/artist/1btv9qmIpbp7q1ixCYNdHu"
+        },
+        {
+          "name": "Mark Reeve",
+          "url": "https://open.spotify.com/artist/58zZkWGb6qvx0AJ6L3ttlZ"
+        }
+      ],
+      "duration_ms": 224328,
+      "name": "Love Within",
+      "url": "https://open.spotify.com/track/0O5J5xw0Geb9csWY6rg3uj"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1491,6 +1491,22 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
+        "name": "Galaxy",
+        "url": "https://open.spotify.com/album/6Ef5H4o43CHIat5nXoGdms"
+      },
+      "artists": [
+        {
+          "name": "ARTBAT",
+          "url": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1"
+        }
+      ],
+      "duration_ms": 193357,
+      "name": "Galaxy",
+      "url": "https://open.spotify.com/track/2gtR8ffUU1xAOsTNeaEe3A"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
         "name": "Underground",
         "url": "https://open.spotify.com/album/23WfD5u5LWYBFlKo07p3Fc"
       },
@@ -1507,22 +1523,6 @@
       "duration_ms": 208578,
       "name": "Underground",
       "url": "https://open.spotify.com/track/3GCfgCb2mbTj6VeKmazKGh"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
-        "name": "Galaxy",
-        "url": "https://open.spotify.com/album/6Ef5H4o43CHIat5nXoGdms"
-      },
-      "artists": [
-        {
-          "name": "ARTBAT",
-          "url": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1"
-        }
-      ],
-      "duration_ms": 193357,
-      "name": "Galaxy",
-      "url": "https://open.spotify.com/track/2gtR8ffUU1xAOsTNeaEe3A"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1587,26 +1587,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "The Present",
-        "url": "https://open.spotify.com/album/5RJGiUtK43Fgp3clT5LX7A"
-      },
-      "artists": [
-        {
-          "name": "Goodboys",
-          "url": "https://open.spotify.com/artist/2nm38smINjms1LtczR0Cei"
-        },
-        {
-          "name": "Korolova",
-          "url": "https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx"
-        }
-      ],
-      "duration_ms": 193125,
-      "name": "The Present",
-      "url": "https://open.spotify.com/track/0maA6RvbajdIFwz4F9wxCD"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Pull Out",
         "url": "https://open.spotify.com/album/1WyoGZphtDpMXxCD3iYuBJ"
       },
@@ -1655,18 +1635,22 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "I Will Find You",
-        "url": "https://open.spotify.com/album/1XxDcTMBN3ag8yHjusNpIv"
+        "name": "The Present",
+        "url": "https://open.spotify.com/album/5RJGiUtK43Fgp3clT5LX7A"
       },
       "artists": [
         {
-          "name": "Mathame",
-          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+          "name": "Goodboys",
+          "url": "https://open.spotify.com/artist/2nm38smINjms1LtczR0Cei"
+        },
+        {
+          "name": "Korolova",
+          "url": "https://open.spotify.com/artist/0I6oCyQQ1Q50q97y9B9gAx"
         }
       ],
-      "duration_ms": 209090,
-      "name": "I Will Find You",
-      "url": "https://open.spotify.com/track/74XpVeIclja8aFEtCQq1Y5"
+      "duration_ms": 193125,
+      "name": "The Present",
+      "url": "https://open.spotify.com/track/0maA6RvbajdIFwz4F9wxCD"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1711,6 +1695,22 @@
       "duration_ms": 221102,
       "name": "Told You So - Agents Of Time Remix",
       "url": "https://open.spotify.com/track/2lQnyDTZSKQEgPYZtXYMaV"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "I Will Find You",
+        "url": "https://open.spotify.com/album/1XxDcTMBN3ag8yHjusNpIv"
+      },
+      "artists": [
+        {
+          "name": "Mathame",
+          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+        }
+      ],
+      "duration_ms": 209090,
+      "name": "I Will Find You",
+      "url": "https://open.spotify.com/track/74XpVeIclja8aFEtCQq1Y5"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1795,26 +1795,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "I Look Good",
-        "url": "https://open.spotify.com/album/538gE7qZ8YA2vZeYO8jO36"
-      },
-      "artists": [
-        {
-          "name": "Jackie Hollander",
-          "url": "https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ"
-        },
-        {
-          "name": "Lizzy Land",
-          "url": "https://open.spotify.com/artist/1Cg7AdS9hOJBqmGUdbQ6Ux"
-        }
-      ],
-      "duration_ms": 164659,
-      "name": "I Look Good",
-      "url": "https://open.spotify.com/track/2nO5YCEAQLPYKLbza7N64Z"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Tell Me (Agents Of Time Remix)",
         "url": "https://open.spotify.com/album/32a7vonlW2nBISBwdrK4MJ"
       },
@@ -1835,6 +1815,26 @@
       "duration_ms": 244153,
       "name": "Tell Me - Agents Of Time Remix",
       "url": "https://open.spotify.com/track/2ynHJcxkFdocBHpW40ujLB"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "I Look Good",
+        "url": "https://open.spotify.com/album/538gE7qZ8YA2vZeYO8jO36"
+      },
+      "artists": [
+        {
+          "name": "Jackie Hollander",
+          "url": "https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ"
+        },
+        {
+          "name": "Lizzy Land",
+          "url": "https://open.spotify.com/artist/1Cg7AdS9hOJBqmGUdbQ6Ux"
+        }
+      ],
+      "duration_ms": 164659,
+      "name": "I Look Good",
+      "url": "https://open.spotify.com/track/2nO5YCEAQLPYKLbza7N64Z"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1955,26 +1955,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Endless",
-        "url": "https://open.spotify.com/album/3ZzkgSv5FF4L7BKt0ZqzlV"
-      },
-      "artists": [
-        {
-          "name": "Mathame",
-          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
-        },
-        {
-          "name": "Jex",
-          "url": "https://open.spotify.com/artist/0NO8SsF6umjI3iQJzTycVF"
-        }
-      ],
-      "duration_ms": 196691,
-      "name": "Endless",
-      "url": "https://open.spotify.com/track/1I7qxmsvOhsQpJLL5s7WET"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Deadly Valentine",
         "url": "https://open.spotify.com/album/1KrV7mXE0n4n6OncRaEuPB"
       },
@@ -1991,6 +1971,26 @@
       "duration_ms": 213023,
       "name": "Deadly Valentine",
       "url": "https://open.spotify.com/track/1LM3MTj0LQxIdrPgsoaoEa"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "Endless",
+        "url": "https://open.spotify.com/album/3ZzkgSv5FF4L7BKt0ZqzlV"
+      },
+      "artists": [
+        {
+          "name": "Mathame",
+          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+        },
+        {
+          "name": "Jex",
+          "url": "https://open.spotify.com/artist/0NO8SsF6umjI3iQJzTycVF"
+        }
+      ],
+      "duration_ms": 196691,
+      "name": "Endless",
+      "url": "https://open.spotify.com/track/1I7qxmsvOhsQpJLL5s7WET"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2031,22 +2031,18 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Weightless",
-        "url": "https://open.spotify.com/album/4PeopsVYBPuPyr83e3T0H0"
+        "name": "Paradigm",
+        "url": "https://open.spotify.com/album/6IEvNtAI3YvtjPk6xR8OyB"
       },
       "artists": [
         {
           "name": "KREAM",
           "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
-        },
-        {
-          "name": "Camden Cox",
-          "url": "https://open.spotify.com/artist/5mNpMP01Co4vXZ3U0fWP3C"
         }
       ],
-      "duration_ms": 225130,
-      "name": "Weightless",
-      "url": "https://open.spotify.com/track/65EggkdDWHv0HcijDXcjhk"
+      "duration_ms": 212812,
+      "name": "Paradigm",
+      "url": "https://open.spotify.com/track/3qklz3reI4PMULFdMnvh9E"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2091,26 +2087,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "RIDERS ON THE STORM",
-        "url": "https://open.spotify.com/album/1NW9uJa0pdHCzueCxOFUQS"
-      },
-      "artists": [
-        {
-          "name": "RUBACK",
-          "url": "https://open.spotify.com/artist/2fdRphXxW7ncxOnkX4J3Pg"
-        },
-        {
-          "name": "Sevenn",
-          "url": "https://open.spotify.com/artist/7bNqXqIrIfwJnipx7oGeU4"
-        }
-      ],
-      "duration_ms": 310819,
-      "name": "RIDERS ON THE STORM",
-      "url": "https://open.spotify.com/track/6X9FcXuVtEUMaZrgcXING2"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Touch It",
         "url": "https://open.spotify.com/album/3gTF2ONDns1Byk5PO0YMdL"
       },
@@ -2131,18 +2107,42 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Paradigm",
-        "url": "https://open.spotify.com/album/6IEvNtAI3YvtjPk6xR8OyB"
+        "name": "RIDERS ON THE STORM",
+        "url": "https://open.spotify.com/album/1NW9uJa0pdHCzueCxOFUQS"
+      },
+      "artists": [
+        {
+          "name": "RUBACK",
+          "url": "https://open.spotify.com/artist/2fdRphXxW7ncxOnkX4J3Pg"
+        },
+        {
+          "name": "Sevenn",
+          "url": "https://open.spotify.com/artist/7bNqXqIrIfwJnipx7oGeU4"
+        }
+      ],
+      "duration_ms": 310819,
+      "name": "RIDERS ON THE STORM",
+      "url": "https://open.spotify.com/track/6X9FcXuVtEUMaZrgcXING2"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/4PeopsVYBPuPyr83e3T0H0"
       },
       "artists": [
         {
           "name": "KREAM",
           "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
+        },
+        {
+          "name": "Camden Cox",
+          "url": "https://open.spotify.com/artist/5mNpMP01Co4vXZ3U0fWP3C"
         }
       ],
-      "duration_ms": 212812,
-      "name": "Paradigm",
-      "url": "https://open.spotify.com/track/3qklz3reI4PMULFdMnvh9E"
+      "duration_ms": 225130,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/65EggkdDWHv0HcijDXcjhk"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2187,22 +2187,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Dreams Control / Rock 'n Roll - EP",
-        "url": "https://open.spotify.com/album/2PhwDlPYnxHOTuNjWoKChO"
-      },
-      "artists": [
-        {
-          "name": "Shapov",
-          "url": "https://open.spotify.com/artist/36VSvhsPFTdsj1CtmatPiQ"
-        }
-      ],
-      "duration_ms": 194032,
-      "name": "Dreams Control",
-      "url": "https://open.spotify.com/track/326P7mByhALBFbO9XXAHiN"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Lights Don't Lie",
         "url": "https://open.spotify.com/album/0HhLJaeDNT3SYpnurSdG1e"
       },
@@ -2227,6 +2211,26 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
+        "name": "Gate / Masterplan",
+        "url": "https://open.spotify.com/album/6cQx7mXhkQnfG96b3YlglI"
+      },
+      "artists": [
+        {
+          "name": "K\u00f6lsch",
+          "url": "https://open.spotify.com/artist/2D9Oe8R9UhbMvFAsMJpXj0"
+        },
+        {
+          "name": "Kevin de Vries",
+          "url": "https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx"
+        }
+      ],
+      "duration_ms": 343764,
+      "name": "Gate",
+      "url": "https://open.spotify.com/track/0lenLbjzr7nDOUt5Ll9iwf"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
         "name": "Famax (Goom Gum Remix)",
         "url": "https://open.spotify.com/album/6NaIUD5NH59gzeSYwkkI8V"
       },
@@ -2247,22 +2251,18 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Gate / Masterplan",
-        "url": "https://open.spotify.com/album/6cQx7mXhkQnfG96b3YlglI"
+        "name": "Dreams Control / Rock 'n Roll - EP",
+        "url": "https://open.spotify.com/album/2PhwDlPYnxHOTuNjWoKChO"
       },
       "artists": [
         {
-          "name": "K\u00f6lsch",
-          "url": "https://open.spotify.com/artist/2D9Oe8R9UhbMvFAsMJpXj0"
-        },
-        {
-          "name": "Kevin de Vries",
-          "url": "https://open.spotify.com/artist/11aPF3sc8lDWNqPVInm4Zx"
+          "name": "Shapov",
+          "url": "https://open.spotify.com/artist/36VSvhsPFTdsj1CtmatPiQ"
         }
       ],
-      "duration_ms": 343764,
-      "name": "Gate",
-      "url": "https://open.spotify.com/track/0lenLbjzr7nDOUt5Ll9iwf"
+      "duration_ms": 194032,
+      "name": "Dreams Control",
+      "url": "https://open.spotify.com/track/326P7mByhALBFbO9XXAHiN"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2435,6 +2435,22 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
+        "name": "Lose Yourself",
+        "url": "https://open.spotify.com/album/1ylCng8k8SHjJ4sXRvchYq"
+      },
+      "artists": [
+        {
+          "name": "Mathame",
+          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
+        }
+      ],
+      "duration_ms": 150000,
+      "name": "Lose Yourself",
+      "url": "https://open.spotify.com/track/28yki2yPVLHmaIHP0Mcan2"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
         "name": "Pankrepas",
         "url": "https://open.spotify.com/album/5p3jdI5wKt2X0En9WxQ44W"
       },
@@ -2455,22 +2471,6 @@
       "duration_ms": 230087,
       "name": "Pankrepas",
       "url": "https://open.spotify.com/track/39Ynos9s3WJPvss8z4JBg8"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
-        "name": "Lose Yourself",
-        "url": "https://open.spotify.com/album/1ylCng8k8SHjJ4sXRvchYq"
-      },
-      "artists": [
-        {
-          "name": "Mathame",
-          "url": "https://open.spotify.com/artist/6QSwQEz8CDMg8Rqk8dEkxS"
-        }
-      ],
-      "duration_ms": 150000,
-      "name": "Lose Yourself",
-      "url": "https://open.spotify.com/track/28yki2yPVLHmaIHP0Mcan2"
     },
     {
       "added_at": "2026-11-26 23:02:21",

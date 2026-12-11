@@ -4,7 +4,7 @@
 
 > Warm instrumental versions of your favorite Christmas songs.
 
-211 songs - 10 hr 44 min
+213 songs - 10 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@
 | [Frosty The Snowman](https://open.spotify.com/track/6i78EhlNpCODok4KjHKLrf) | [Irvin Smith](https://open.spotify.com/artist/72epe9asXn1RtuXkKrtBcE) | [Frosty The Snowman](https://open.spotify.com/album/1I9rcVH3yBxsNGUHb8X5Wk) | 2:02 | 2022-10-06 | 2026-11-07 |
 | [Frosty The Snowman](https://open.spotify.com/track/1vhjeweVA3yg4cwWZgtSCj) | [Jason Starman](https://open.spotify.com/artist/52a7FDR4OUPloosqc20P3K) | [Christmas Time Is Here](https://open.spotify.com/album/4QieYF9NU48QWzoazTI7C9) | 2:10 | 2021-12-21 | 2022-10-07 |
 | [Frosty the Snowman](https://open.spotify.com/track/3ziEAitg0GZH56fX6CbrDo) | [Seiden Trio](https://open.spotify.com/artist/5rCxWhctByK27tk9lc3wgA) | [Frosty the Snowman](https://open.spotify.com/album/7nTKwjqd5EcNgeeqeQmRrg) | 2:15 | 2026-11-06 |  |
-| [Go Tell It on the Mountain](https://open.spotify.com/track/0DX11hT4Ff6ST0WeaNHbta) | [Karl\-Erik Trio](https://open.spotify.com/artist/6Q43Skxi3s0lux1BZuTZnv) | [Go Tell It on the Mountain](https://open.spotify.com/album/40IXcKtQ9pykHw7dEezEgC) | 2:48 | 2024-12-05 |  |
+| [Go Tell It on the Mountain](https://open.spotify.com/track/0DX11hT4Ff6ST0WeaNHbta) | [Karl\-Erik Trio](https://open.spotify.com/artist/6Q43Skxi3s0lux1BZuTZnv) | [Go Tell It on the Mountain](https://open.spotify.com/album/40IXcKtQ9pykHw7dEezEgC) | 2:48 | 2024-12-05 | 2026-12-11 |
 | [God Rest Ye Merry Gentlemen](https://open.spotify.com/track/0fpmiqjmRvG6zk3y3RSkW0) | [Charlie Haden](https://open.spotify.com/artist/5Pqc0ZFA20Y9zGJZ3ojUin), [Hank Jones](https://open.spotify.com/artist/0BhFfJmScFj7OzqVaDqnSv) | [It Came Upon The Midnight Clear / God Rest Ye Merry Gentlemen](https://open.spotify.com/album/5MkXBVo1xAvfjfTg6Sn6yP) | 2:31 | 2021-12-21 | 2022-10-08 |
 | [God Rest Ye, Merry Gentlemen](https://open.spotify.com/track/4uTqFlXMoLOn8qbc50Ib5d) | [Rossdale Junction](https://open.spotify.com/artist/07lLIhOAtuwjGaZ0goh3iO) | [God Rest Ye, Merry Gentlemen](https://open.spotify.com/album/4YL35s4guMbT7Sfn696Rny) | 2:00 | 2022-10-07 | 2026-11-20 |
 | [Good King Wenceslas](https://open.spotify.com/track/2ZSUAGIAUGFRBifcs0SuNt) | [The Mill Basin Band](https://open.spotify.com/artist/4lMgo5IwaCdF1fRSdubcUU) | [Good King Wenceslas](https://open.spotify.com/album/3hgjaTTBTZVIHuXLbUN5my) | 2:24 | 2021-12-21 |  |
@@ -142,6 +142,7 @@
 | [Santa Baby](https://open.spotify.com/track/2dAfFeRPrMoUb6ZKObAHrr) | [Matt Marantz Quartet](https://open.spotify.com/artist/0UaQ3qnMEuBWsPnbKWJo8V) | [Blue Christmas](https://open.spotify.com/album/1LmktIGUC5EwQ7YRKP76iO) | 2:53 | 2023-10-20 | 2026-11-14 |
 | [Santa Baby](https://open.spotify.com/track/2SZbb4778sTHtlKVIhJhIV) | [The Basement Jazz Trio](https://open.spotify.com/artist/4zeFXE0vLwXYmvHTmHkpYL) | [Santa Baby](https://open.spotify.com/album/7dY1hwOgtsJ38EJKK276NN) | 2:37 | 2026-11-13 |  |
 | [Santa Baby](https://open.spotify.com/track/4t7gSDW8t9Nzoy3z63Q253) | [William Chu](https://open.spotify.com/artist/1OMbaqIBBz86y7FdoMcwMv) | [Santa Baby](https://open.spotify.com/album/0oVxHx60zwj8nRiPgkcDGp) | 2:17 | 2021-12-21 | 2023-10-20 |
+| [Santa Claus Is Comin' to Town](https://open.spotify.com/track/4DPGL4PmZdoZFUD6pMM7Ue) | [Karl\-Erik Trio](https://open.spotify.com/artist/6Q43Skxi3s0lux1BZuTZnv) | [Santa Claus Is Coming To Town](https://open.spotify.com/album/0YbHwb9ssay385MktcWpWO) | 3:38 | 2026-12-11 |  |
 | [Santa tell me](https://open.spotify.com/track/1g5N61jKCHgVpSYYBz9FDV) | [Kuipers & Winter](https://open.spotify.com/artist/1afLjwMvnNhyy6JpewWpeK) | [Santa tell me](https://open.spotify.com/album/7Jtr3x70ZlCJ5Igqw1Zwhu) | 2:18 | 2023-10-13 | 2026-11-14 |
 | [Santa Tell Me](https://open.spotify.com/track/44RdYUqTwUvlQlTBnRNUkq) | [Kuipers & Winter](https://open.spotify.com/artist/1afLjwMvnNhyy6JpewWpeK) | [christmas piano](https://open.spotify.com/album/55yWhghxRRxUI6WNEFLHZc) | 2:18 | 2023-10-13 | 2023-10-14 |
 | [Santa´s Way Back Home](https://open.spotify.com/track/6XKsktRYFT4GBdIpwEmL6h) | [Chris Memento](https://open.spotify.com/artist/6dLMos1sm6vC0KWbloaCXb) | [Santa´s Way Back Home](https://open.spotify.com/album/4M19bTTZnpjR0zPsJEAEOZ) | 3:30 | 2024-11-11 | 2026-11-14 |
@@ -159,6 +160,7 @@
 | [Somewhere In My Memory](https://open.spotify.com/track/2okeg8ZIf25wcY5QGCjZAz) | [Ron Bladworth](https://open.spotify.com/artist/0BqBNOQfrBTClJMq6n03Mf) | [Somewhere In My Memory](https://open.spotify.com/album/3xVrlYjcB3OKVvfdvzMbCX) | 3:22 | 2023-11-10 |  |
 | [Still, Still, Still](https://open.spotify.com/track/1L0op2aXXuCnWsGT8ltTMW) | [Kyle Mendes Jazz Trio](https://open.spotify.com/artist/0KZqPiOKt79SlPR6kzZUm2) | [I'll Be Home For Christmas](https://open.spotify.com/album/3JFeZMiH5g3cXfrxpNkXtS) | 2:21 | 2022-10-20 | 2025-09-05 |
 | [Suzy Snowflake](https://open.spotify.com/track/58zVXwV16mxnrtwi9WBng8) | [Ryder Quartet](https://open.spotify.com/artist/03feorh2ud2VxCrgRcsaLx) | [Suzy Snowflake](https://open.spotify.com/album/0sT6voPsLMtPNClQBItqWD) | 3:10 | 2024-10-25 |  |
+| [The Advent Calendar](https://open.spotify.com/track/7l7gbDm5mJZjptTSzqk6re) | [Southside Trio](https://open.spotify.com/artist/2XVJkKNBPA834yV4NKISBw) | [The Advent Calendar](https://open.spotify.com/album/1shG7JXUS2YSZ4vNEboiG9) | 2:16 | 2026-12-11 |  |
 | [The Bells of Christmas Day](https://open.spotify.com/track/3d02iej3oebiIKixEFOE5N) | [Fred Hayes](https://open.spotify.com/artist/62p6oXKfOk0e0tLh9uO94a) | [The Bells of Christmas Day](https://open.spotify.com/album/3hnUpIBVBVtLe9s81PCVXR) | 3:43 | 2026-11-27 |  |
 | [The Boar's Head Carol](https://open.spotify.com/track/76MGFBv1q0lxsEE6p1Is7t) | [Trio Serena](https://open.spotify.com/artist/0rdaxUS2UanmnFN66x4Y8Z) | [The Boar's Head Carol](https://open.spotify.com/album/6KMnu9pR2hmYwBP3kDClYb) | 3:19 | 2025-10-03 |  |
 | [The Chipmunk Song](https://open.spotify.com/track/0fQOIeqzT092q2p8wDDBYl) | [Sonny Magic Trio](https://open.spotify.com/artist/5UBpgvMO0TGIUiuD69RAP3) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/3owNP9iL5Db7iKu7JEyWEg) | 2:43 | 2022-10-07 | 2025-09-05 |

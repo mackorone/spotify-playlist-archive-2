@@ -2,9 +2,9 @@
 
 ### [أقوى المهرجانات](https://open.spotify.com/playlist/37i9dQZF1DX4qF0846GNk8)
 
-> أجمد المهرجانات في مصر! الغلاف: عصام صاصا
+> أجمد المهرجانات في مصر! الغلاف: حمو المرشدي
 
-417 songs - 1 day 1 hr 56 min
+418 songs - 1 day 2 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -182,7 +182,7 @@
 | [تحياتى](https://open.spotify.com/track/6FIFfDWXkCyemoSCm3AQoK) | [Team Omda](https://open.spotify.com/artist/1wut91Z0aLx8JiFdEbaZNm) | [تحياتى](https://open.spotify.com/album/2c3SleX5t0QgpTQMWTZK0Q) | 2:14 | 2026-04-21 | 2026-05-06 |
 | [تعالي شوف في ايه يا صديق](https://open.spotify.com/track/189eXZnM4jAIVST0ESW7UC) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu), [Hamo El Tikha](https://open.spotify.com/artist/4sdlH0LsKi46VZpApChqZM) | [تعالي شوف في ايه يا صديق](https://open.spotify.com/album/3CO40kFO1xDPRxnBq3416a) | 4:23 | 2022-02-01 | 2022-10-17 |
 | [تليفونى للسؤال](https://open.spotify.com/track/6gbjsT7U7b1I0iARVPUoy8) | [حمو الطيخا](https://open.spotify.com/artist/5ti8g7X1OG2lGsagt6GB3t), [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [تليفونى للسؤال](https://open.spotify.com/album/3hzCVYGtdd3YzDcmFw53ll) | 3:38 | 2022-07-30 | 2022-11-24 |
-| [توبه نصوحه](https://open.spotify.com/track/50VU8XBZLUdTwLjY1SWrNd) | [Resha Costa](https://open.spotify.com/artist/5VXbENspI2Q0cRiVZ828U8), [Samara Now](https://open.spotify.com/artist/33C02CFofpaWCgYTPD1au0) | [توبه نصوحه](https://open.spotify.com/album/6KtFQkJfyyPtcD1wHDAQ4R) | 2:14 | 2026-09-01 |  |
+| [توبه نصوحه](https://open.spotify.com/track/50VU8XBZLUdTwLjY1SWrNd) | [Resha Costa](https://open.spotify.com/artist/5VXbENspI2Q0cRiVZ828U8), [Samara Now](https://open.spotify.com/artist/33C02CFofpaWCgYTPD1au0) | [توبه نصوحه](https://open.spotify.com/album/6KtFQkJfyyPtcD1wHDAQ4R) | 2:14 | 2026-09-01 | 2026-12-11 |
 | [توينز الشظية \( الجزء الثالث \)](https://open.spotify.com/track/5Lo2x2ioZU4Zb3WNPyS5iF) | [El Dakhlowya](https://open.spotify.com/artist/2USLQtjScbiQCPSJ4ipYnP) | [توينز الشظية \( الجزء الثالث \)](https://open.spotify.com/album/0iroGarFwEa7AI0AnzxUjh) | 6:34 | 2024-06-25 | 2025-07-25 |
 | [جامد](https://open.spotify.com/track/7dhkgivsendkxVgtB9zZo6) | [Mido Gad](https://open.spotify.com/artist/6ZcugQ1o2uf7lkFEage28f) | [جامد](https://open.spotify.com/album/50Bc0tbgEIIQ1imsPKeZkO) | 3:00 | 2021-12-16 | 2022-10-25 |
 | [جنب الحيط بس اسد لو اتحطيت](https://open.spotify.com/track/6YDzE2uS3lmoqxpmKKs7F2) | [Ahmed Moza](https://open.spotify.com/artist/4vOfY5JSqJJPspHqGp4EZl) | [جنب الحيط بس اسد لو اتحطيت](https://open.spotify.com/album/5F4lAWGZejo8HpVkBOipVE) | 5:13 | 2023-10-03 | 2024-06-21 |
@@ -425,5 +425,6 @@
 | [يلا نفتح الحساب](https://open.spotify.com/track/12h9Zu7E5LG8pRj0XnPX9A) | [احمد موزه](https://open.spotify.com/artist/7rXpNIZpdGCQIENvuY5jJx), [Essam Saasa](https://open.spotify.com/artist/5NlV2I6zpxnF0hodATO7wG) | [يلا نفتح الحساب](https://open.spotify.com/album/4x1nQ9tP0qe3ZclwgXdCNF) | 3:48 | 2022-07-19 | 2022-09-25 |
 | [يلا نلعبو جوله](https://open.spotify.com/track/7AVngULvj8UIiF4TvM2zFt) | [حوده بوده](https://open.spotify.com/artist/4aa4VlPLbYO184dQMWmwcx), [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [يلا نلعبو جوله](https://open.spotify.com/album/1F3vUJFcQynW76e1bwvF0w) | 0:48 | 2024-01-31 | 2025-04-23 |
 | [ِEH YA ALBI](https://open.spotify.com/track/6cIeSjNhDY3S88nFTFyZZK) | [Mohamed Ramadan](https://open.spotify.com/artist/4CflzQprp6nZxKiv0t78tH) | [ِEH YA ALBI](https://open.spotify.com/album/3DB5LrS2hLa5ieVCrRggva) | 2:40 | 2026-04-21 | 2026-05-06 |
+| [‎⁨هيفرد جناحه هقصقصه](https://open.spotify.com/track/7Ha9WnOKJygtuQ6Ge9KA2T) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [‎⁨هيفرد جناحه هقصقصه](https://open.spotify.com/album/3jDl0x0avIFWEyuyNToDgA) | 3:23 | 2026-12-10 |  |
 
 \*This playlist was first scraped on 2021-12-28. Prior content cannot be recovered.

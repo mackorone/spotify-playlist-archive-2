@@ -1,12 +1,12 @@
 {
   "description": "Keep your night easy and light with this acoustic mix.",
-  "num_followers": 1098545,
+  "num_followers": 1098420,
   "original_name": "Evening Acoustic",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIGFLe0cU0WIhlTFCpMi2w5z+it1",
+  "snapshot_id": "AAAAAHuSkASYQWJQKvLGJ6HGD9gG6iTS",
   "tracks": [
     {
       "added_at": "2024-08-23 15:12:14",
@@ -491,22 +491,6 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
-        "name": "Bare",
-        "url": "https://open.spotify.com/album/11uRisUr2dNqeKIn8dhB3Z"
-      },
-      "artists": [
-        {
-          "name": "Rosie Carney",
-          "url": "https://open.spotify.com/artist/3Aut8hgiqZSy2qmJluZMU9"
-        }
-      ],
-      "duration_ms": 234546,
-      "name": "Bare",
-      "url": "https://open.spotify.com/track/0hEUr7PprXg3ia1nl5kEaQ"
-    },
-    {
-      "added_at": "2024-08-23 15:12:14",
-      "album": {
         "name": "Gloria Duplex",
         "url": "https://open.spotify.com/album/33kQ6VPlEEAQTctQZQmd1b"
       },
@@ -523,18 +507,18 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
-        "name": "Still I Wait",
-        "url": "https://open.spotify.com/album/6FWJCsTKkSXcnf4LjwVdUi"
+        "name": "Bare",
+        "url": "https://open.spotify.com/album/11uRisUr2dNqeKIn8dhB3Z"
       },
       "artists": [
         {
-          "name": "Anna Leone",
-          "url": "https://open.spotify.com/artist/7tGGprmubBZNvpTST8qQTj"
+          "name": "Rosie Carney",
+          "url": "https://open.spotify.com/artist/3Aut8hgiqZSy2qmJluZMU9"
         }
       ],
-      "duration_ms": 229880,
-      "name": "Still I Wait",
-      "url": "https://open.spotify.com/track/2PxnTu2sRwHWEU40frBGCo"
+      "duration_ms": 234546,
+      "name": "Bare",
+      "url": "https://open.spotify.com/track/0hEUr7PprXg3ia1nl5kEaQ"
     },
     {
       "added_at": "2024-08-23 15:12:14",
@@ -567,6 +551,22 @@
       "duration_ms": 224812,
       "name": "love (ain\u0092t always so good)",
       "url": "https://open.spotify.com/track/7lY3juj1MLv4gjpRxkj27Z"
+    },
+    {
+      "added_at": "2024-08-23 15:12:14",
+      "album": {
+        "name": "Still I Wait",
+        "url": "https://open.spotify.com/album/6FWJCsTKkSXcnf4LjwVdUi"
+      },
+      "artists": [
+        {
+          "name": "Anna Leone",
+          "url": "https://open.spotify.com/artist/7tGGprmubBZNvpTST8qQTj"
+        }
+      ],
+      "duration_ms": 229880,
+      "name": "Still I Wait",
+      "url": "https://open.spotify.com/track/2PxnTu2sRwHWEU40frBGCo"
     },
     {
       "added_at": "2024-08-23 15:12:14",
@@ -1351,6 +1351,22 @@
     {
       "added_at": "2024-08-23 15:12:14",
       "album": {
+        "name": "Feel For Me",
+        "url": "https://open.spotify.com/album/4Zk4BGwIPN4Gwi5IRK7m4G"
+      },
+      "artists": [
+        {
+          "name": "Foy Vance",
+          "url": "https://open.spotify.com/artist/4bUqnkrDrb4f7rqmDR9yDu"
+        }
+      ],
+      "duration_ms": 350426,
+      "name": "Guiding Light - Radio Edit",
+      "url": "https://open.spotify.com/track/7uBXwmUteKqu0FDmp3huYX"
+    },
+    {
+      "added_at": "2024-08-23 15:12:14",
+      "album": {
         "name": "Anchor",
         "url": "https://open.spotify.com/album/7FTALPLhRQiMuMyaSd1M5d"
       },
@@ -1619,22 +1635,6 @@
       "duration_ms": 297178,
       "name": "And You Evade Him/Born in the Blood",
       "url": "https://open.spotify.com/track/3QPb4YCMslM3omndws57Cr"
-    },
-    {
-      "added_at": "2024-08-23 15:12:14",
-      "album": {
-        "name": "Listen to Formation, Look for the Signs",
-        "url": "https://open.spotify.com/album/0eeWqSci9uLlAuTP0bXwLR"
-      },
-      "artists": [
-        {
-          "name": "Nadia Reid",
-          "url": "https://open.spotify.com/artist/6ZoRg8NnEtVmtUhgCTSCrn"
-        }
-      ],
-      "duration_ms": 212816,
-      "name": "Call the Days",
-      "url": "https://open.spotify.com/track/43zbl1HtPGmdXktjOzRFXX"
     }
   ],
   "unique_name": "Evening Acoustic",

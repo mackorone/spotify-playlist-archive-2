@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-07-23",
-  "description": "Eletr\u00f4nico do momento para curtir onde estiver. Foto: Mila Journ\u00e9e",
+  "description": "Eletr\u00f4nico do momento para curtir onde estiver. Foto: Vintage Culture, Nariman",
   "name": "Dance Paradise",
   "tracks": [
     {
@@ -1732,7 +1732,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214838,
       "name": "Baby Do You Wanna Bump",
       "url": "https://open.spotify.com/track/6dL7IcJKZsMk2ClvsW65GX"
@@ -2255,6 +2255,28 @@
     },
     {
       "album": {
+        "name": "Be Like You",
+        "url": "https://open.spotify.com/album/7viNykEbly8KInJLtCkNzy"
+      },
+      "artists": [
+        {
+          "name": "J\u00d8RD",
+          "url": "https://open.spotify.com/artist/2dhLVCzAEMbAu1SSkAoOGV"
+        },
+        {
+          "name": "Dodi",
+          "url": "https://open.spotify.com/artist/4EnqNMAlxI4dewzlGdBCTE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168188,
+      "name": "Be Like You",
+      "url": "https://open.spotify.com/track/70uF3LB1l5dNQNderUw7wx"
+    },
+    {
+      "album": {
         "name": "Be With You (with Dubdogz) [Extended Mix]",
         "url": "https://open.spotify.com/album/7BrSNrt0bl1dpX7vREjczM"
       },
@@ -2318,7 +2340,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 149826,
       "name": "Beatzinho de Bandido",
       "url": "https://open.spotify.com/track/35nEJJMKB3W30qVF4g7hE1"
@@ -3112,7 +3134,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 199426,
       "name": "Bottles",
       "url": "https://open.spotify.com/track/5iX0VDC8l5Vl0Ae4XN6Tiz"
@@ -4228,7 +4250,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184615,
       "name": "Closer",
       "url": "https://open.spotify.com/track/4HJ0zn4lCBt9GsqM3lwP7j"
@@ -5652,10 +5674,32 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 193691,
       "name": "Do For Love",
       "url": "https://open.spotify.com/track/4IvvBFEmQxWgDcvi5Jn6r0"
+    },
+    {
+      "album": {
+        "name": "Do The Dance",
+        "url": "https://open.spotify.com/album/2t95GLCoP9z65L7NIbkOJg"
+      },
+      "artists": [
+        {
+          "name": "Zerb",
+          "url": "https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy"
+        },
+        {
+          "name": "carteblanche",
+          "url": "https://open.spotify.com/artist/6laKnr07BfCDke48edvIPG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262278,
+      "name": "Do The Dance",
+      "url": "https://open.spotify.com/track/5JZh3s3fYKXBZWxu4vPAyG"
     },
     {
       "album": {
@@ -7286,7 +7330,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 177713,
       "name": "Faded Eyes",
       "url": "https://open.spotify.com/track/6xO2IVnHMQ8szZq67ctTSM"
@@ -8038,7 +8082,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178873,
       "name": "Follow The Road",
       "url": "https://open.spotify.com/track/7rjJ2JrXVsqGGNyDlf952w"
@@ -15317,6 +15361,24 @@
     },
     {
       "album": {
+        "name": "ECHOES",
+        "url": "https://open.spotify.com/album/0tHa092zleOxRBv823H2di"
+      },
+      "artists": [
+        {
+          "name": "GOBAITH",
+          "url": "https://open.spotify.com/artist/7m7cqf2HQsPXvAhfU2e320"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163200,
+      "name": "Naked",
+      "url": "https://open.spotify.com/track/2cqc14tObtb4R90wo3Hkmr"
+    },
+    {
+      "album": {
         "name": "Nebula",
         "url": "https://open.spotify.com/album/3UV2KjXNKuht6JO7y1hnzk"
       },
@@ -15776,7 +15838,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 222720,
       "name": "Nobody Else",
       "url": "https://open.spotify.com/track/2qMSHqoUuCc1oI0hrgFXmU"
@@ -16514,7 +16576,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 204462,
       "name": "Other Dimension",
       "url": "https://open.spotify.com/track/5IQCfDD1PwrArvdEFDLUZ2"
@@ -17088,6 +17150,50 @@
       "duration_ms": 193464,
       "name": "Passion (R U Satisfied)",
       "url": "https://open.spotify.com/track/6XqRL8W59LbyLuIQ7wyjON"
+    },
+    {
+      "album": {
+        "name": "Patron & Molly - EP",
+        "url": "https://open.spotify.com/album/08itmaUmosUffDhpgkAuWH"
+      },
+      "artists": [
+        {
+          "name": "Mojjo",
+          "url": "https://open.spotify.com/artist/6AVyGjQ7gNzSkGlBldHS1j"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146140,
+      "name": "Patron",
+      "url": "https://open.spotify.com/track/68mGwfhZ9hOEdxKiHKP25I"
+    },
+    {
+      "album": {
+        "name": "Peach",
+        "url": "https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw"
+      },
+      "artists": [
+        {
+          "name": "Vintage Culture",
+          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
+        },
+        {
+          "name": "Nariman",
+          "url": "https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va"
+        },
+        {
+          "name": "SOLIN",
+          "url": "https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210235,
+      "name": "Peach",
+      "url": "https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7"
     },
     {
       "album": {
@@ -18278,7 +18384,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 204379,
       "name": "Ritus",
       "url": "https://open.spotify.com/track/6BruNAiH0v0spkNZg2lxno"
@@ -21684,6 +21790,28 @@
     {
       "album": {
         "name": "Time",
+        "url": "https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "Massano",
+          "url": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172615,
+      "name": "Time",
+      "url": "https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH"
+    },
+    {
+      "album": {
+        "name": "Time",
         "url": "https://open.spotify.com/album/1df6ziwZ5bEQ5ofdkEMj8q"
       },
       "artists": [
@@ -22018,6 +22146,24 @@
       "duration_ms": 154290,
       "name": "Top Of The Crowd",
       "url": "https://open.spotify.com/track/2NcKDnBIn0bxeSUrJabAys"
+    },
+    {
+      "album": {
+        "name": "Tornado",
+        "url": "https://open.spotify.com/album/2LjSx5puDS79HdjHFz0tfw"
+      },
+      "artists": [
+        {
+          "name": "Bhaskar",
+          "url": "https://open.spotify.com/artist/6kT18gnkVrCz8xJQcrib7L"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236640,
+      "name": "Tornado",
+      "url": "https://open.spotify.com/track/0J00Jn5sRxFfEVBWrMURGK"
     },
     {
       "album": {

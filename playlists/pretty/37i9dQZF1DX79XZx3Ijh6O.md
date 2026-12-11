@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX79XZx3Ijh6O.md) - [plain]
 
 > Найліпша музика від українських артистів\-початківців\. Обкладинка: Daryna
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,462 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,479 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX79XZx3Ijh6O.md) - [plain]
 | 49 | [Щастя в очі](https://open.spotify.com/track/1A0p0VST9ro70zHg6IqvQg) | [Septima](https://open.spotify.com/artist/5DhrG8jZSJCg0QaLi3gbKe) | [Щастя в очі](https://open.spotify.com/album/3YFaLkjP9tSXbcKuzcbgC5) | 2:54 |
 | 50 | [здатність бути тут](https://open.spotify.com/track/6PGFhn3NTw1jcfngN2gbuN) | [сліпток](https://open.spotify.com/artist/56M3mfXvDAZ8eYzHfM6lu0) | [здатність бути тут](https://open.spotify.com/album/4JDFP7a7kgZCX0sM8zjyNi) | 1:32 |
 
-Snapshot ID: `AAAAACFjk5J2rCqoZVGlStJ/xcxGRrO2`
+Snapshot ID: `AAAAAPOC3Sw8yv4Zv95+O8LLnIjeGCue`

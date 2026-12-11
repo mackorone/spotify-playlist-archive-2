@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 958 likes - 69 songs - 3 hr 54 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 961 likes - 70 songs - 3 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,5 +77,6 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 67 | [Gravity Bong Top](https://open.spotify.com/track/3jVJn58VpAOqVgrJefQtVL) | [Late Human Art](https://open.spotify.com/artist/79sWXjV67c37nfEmN0SK4X) | [Gravity Bong Top](https://open.spotify.com/album/4q2bVgGyk0azEeDrNoe8CX) | 3:40 |
 | 68 | [If I Leave](https://open.spotify.com/track/6AIay8XGCE1EQaAU34Yo0j) | [Nat Longordo](https://open.spotify.com/artist/6LsIJrk7MwFz6waLUTV8hg), [Nick Barone](https://open.spotify.com/artist/44ZrVV2xoUesi81G23Th9i) | [If I Leave](https://open.spotify.com/album/0Zc0PYs6sdtFUL5lSeQw6T) | 3:34 |
 | 69 | [BAD GAME](https://open.spotify.com/track/7KwBjKoOlcjY1gl2rEVfpA) | [Condition Baker](https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu) | [BENNINGTON STREET](https://open.spotify.com/album/5Ggf3woWQiwf74Ls5vjnw6) | 4:14 |
+| 70 | [Shangri\-La](https://open.spotify.com/track/1MKVixjR7B3XwgvSFTXfos) | [Mr\. Gentleman](https://open.spotify.com/artist/2DIigqyTPAzKZq91xLS5tb) | [Shangri\-La](https://open.spotify.com/album/3a5sZYFg0udbpCVni9y9AL) | 4:22 |
 
-Snapshot ID: `AAAENl/9RwIcD78ipc7MBQRoYiiywdLh`
+Snapshot ID: `AAAEN0AQUKfOaNcUoVe1LqM6NazrKaJF`

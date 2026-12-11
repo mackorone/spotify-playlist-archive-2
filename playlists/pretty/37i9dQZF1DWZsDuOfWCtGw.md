@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZsDuOfWCtGw.md) - [plain]
 
 > The hottest house tracks our editors had on repeat in 2026\. Cover: Prospa, Cloonee
 
-[Spotify](https://open.spotify.com/user/spotify) - 39,535 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 39,772 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZsDuOfWCtGw.md) - [plain]
 | 74 | [Run](https://open.spotify.com/track/1nhVskO05VfB7wY7IdHS5I) | [Mura](https://open.spotify.com/artist/1bpcn6wsTlAC2ntuOHksLd), [Tina Ardor](https://open.spotify.com/artist/6PfUzWVHGENDyfBVEYNIZD), [Ally Fresh](https://open.spotify.com/artist/24M2bc8mgxvQdYvMZJFDPh), [Watendawili](https://open.spotify.com/artist/0q5lwUUiJEjoNVtHQv1jdn) | [Murata](https://open.spotify.com/album/79vNvcRr5wS1OD1jHTGT1A) | 6:00 |
 | 75 | [Take You There](https://open.spotify.com/track/0TlJ9h0O9wJeda51rW9ktj) | [Odd Mob](https://open.spotify.com/artist/4qLwtWhlhyAoQ4S9mSrDW9), [OMNOM](https://open.spotify.com/artist/3PYRXP25JcbqhvNaJYcnWy), [HYPERBEAM](https://open.spotify.com/artist/1b4DIAooTye6qmHHYRck9n) | [Take You There](https://open.spotify.com/album/4EdMwpLJIKhipUrX5tdaGk) | 2:52 |
 
-Snapshot ID: `AAAAAKchCXHoXWAfpXuxe1FQzFF4P/KV`
+Snapshot ID: `AAAAADavHklImtVxXPC+Aizcko9+W95k`

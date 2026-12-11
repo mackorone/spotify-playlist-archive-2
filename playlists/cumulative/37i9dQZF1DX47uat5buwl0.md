@@ -4,7 +4,7 @@
 
 > Banger na banger\. Cover: Turfy Gang
 
-249 songs - 11 hr 7 min
+250 songs - 11 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | [Astronaut](https://open.spotify.com/track/3O0gQuyw3xDzm9tvW4db36) | [Young Dylan](https://open.spotify.com/artist/6qqRfVXPotai8VXd2Umpyc), [Nachtdienst](https://open.spotify.com/artist/3064mDVay7KaKF8TyuD8kw), [JIM & JAAF](https://open.spotify.com/artist/45jRKxB5cVjHKJrxAN3tQE) | [Astronaut](https://open.spotify.com/album/6D9lAQPn4ZH7HK06EtvQ2x) | 2:33 | 2025-07-17 | 2026-02-13 |
 | [Bad Bitches Luisteren Def](https://open.spotify.com/track/2EIyJASJ9P8cVUV3J33mc9) | [Def](https://open.spotify.com/artist/7xSvzzpRGlGKyXVOI6IeWk) | [Bad Bitches Luisteren Def](https://open.spotify.com/album/28dmgMrhKpJmGNPlfvcaOI) | 1:35 | 2025-09-09 | 2026-07-03 |
 | [Bare Minimum](https://open.spotify.com/track/3aj18nggqoyQrlKPMvfOYd) | [Roxy Dekker](https://open.spotify.com/artist/6YznhKZUZFVr418x7OUi3z) | [SUPERSTAR](https://open.spotify.com/album/2jZzND3FctUUDWC8I4MYNK) | 2:32 | 2026-08-20 |  |
-| [Bare Minimum \(Starboy\)](https://open.spotify.com/track/6GhAQffyGx6IgDejJQC4yR) | [Frsh](https://open.spotify.com/artist/19CxlXaWOlZh2pqZrJlHxN), [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw), [LA$$A](https://open.spotify.com/artist/36WPIJMvnC1lSvjwMHrGAR) | [Bare Minimum \(Starboy\)](https://open.spotify.com/album/3vnMnkcCgl4jF9E1IlKV4j) | 2:26 | 2026-06-17 |  |
+| [Bare Minimum \(Starboy\)](https://open.spotify.com/track/6GhAQffyGx6IgDejJQC4yR) | [Frsh](https://open.spotify.com/artist/19CxlXaWOlZh2pqZrJlHxN), [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw), [LA$$A](https://open.spotify.com/artist/36WPIJMvnC1lSvjwMHrGAR) | [Bare Minimum \(Starboy\)](https://open.spotify.com/album/3vnMnkcCgl4jF9E1IlKV4j) | 2:26 | 2026-06-17 | 2026-12-11 |
 | [Barman](https://open.spotify.com/track/57FswJp3cmjj0EXolasm8o) | [Young Dylan](https://open.spotify.com/artist/6qqRfVXPotai8VXd2Umpyc), [Ammar](https://open.spotify.com/artist/4EqldbhBZVOhfGdAFG0zRb) | [Barman](https://open.spotify.com/album/609khigXToopoRE1yguAQ8) | 2:54 | 2025-10-06 | 2026-02-06 |
 | [Beetje Van Mij](https://open.spotify.com/track/2zqqu4TbRW3yOI5wqdrgDL) | [Antoon](https://open.spotify.com/artist/5sBoNBXFMzoZjgHLbQueeG) | [Beetje Van Mij](https://open.spotify.com/album/3MTu2qGVdcRf5vmFzzVPuw) | 2:30 | 2025-07-17 |  |
 | [Ben Je Morgen Vrij?](https://open.spotify.com/track/2ytB93cB0vNztVGnzYF7Rz) | [Bankzitters](https://open.spotify.com/artist/1g9nyCbUH0kbNgXAsw7tUB), [Ronnie Flex](https://open.spotify.com/artist/5eir5zFJpES4j7gsymbVyl) | [Ben Je Morgen Vrij?](https://open.spotify.com/album/6sc6ZWqZa0J5FYzr5M15JD) | 2:33 | 2025-08-25 | 2025-12-27 |
@@ -40,6 +40,7 @@
 | [Bon Bini](https://open.spotify.com/track/2b8b6hpLWKD2MKiblkqhYN) | [Luca Ferron](https://open.spotify.com/artist/19AdBUGKGQJk2hyMb8MKG0), [Ninochello](https://open.spotify.com/artist/6JdcexCU89cX0E9tDtTcsF), [Gio](https://open.spotify.com/artist/6EYEbuEhF2WMVU47iUJNBS) | [Bon Bini](https://open.spotify.com/album/17lnrp9WEtqzc71ZtwuuTR) | 2:32 | 2026-10-12 |  |
 | [Borderline](https://open.spotify.com/track/5LrWZ8K4SPr1Qe0ZBqJGTq) | [Ely Oaks](https://open.spotify.com/artist/2MdFJmUQf3ckA99IhFF9my), [LAVINIA](https://open.spotify.com/artist/3VASiWHuSkZzujob6UXob6) | [Borderline](https://open.spotify.com/album/7orKsJO9Qi5l33hosrYYAf) | 1:58 | 2025-07-17 | 2026-05-29 |
 | [Boy In The Picture](https://open.spotify.com/track/3V95FzQssIWw3wcqV1a9sy) | [Kid Crème](https://open.spotify.com/artist/21LRoheW1z49N5d52wlQ5X), [Jolyon Petch](https://open.spotify.com/artist/00Ja3YjvU4DYCHWt6cPs42), [Sian Evans](https://open.spotify.com/artist/2DTw633fgdoxrqv7uPdcCw) | [Boy In The Picture](https://open.spotify.com/album/7MlzrIAecngRdLwUnzoqYa) | 3:27 | 2026-07-07 | 2026-09-05 |
+| [Boze Kakkertjes](https://open.spotify.com/track/1VvQujIAnikknXmfpNQQZ8) | [Ritse](https://open.spotify.com/artist/7CKb0N4FZ4f1MG1vViQB1d) | [Boze Kakkertjes](https://open.spotify.com/album/7AF6f2zuAqKU8iEs99Ad8N) | 1:49 | 2026-12-10 |  |
 | [Bro Code](https://open.spotify.com/track/3FQ5BOtI48xiIjWesIXvET) | [Bankzitters](https://open.spotify.com/artist/1g9nyCbUH0kbNgXAsw7tUB) | [Bro Code](https://open.spotify.com/album/0n0xggIZu6JxTChKME0kea) | 2:11 | 2025-07-17 | 2025-09-10 |
 | [Casual](https://open.spotify.com/track/1Oq4ei25SeGivbXLcCnz7z) | [Roxy Dekker](https://open.spotify.com/artist/6YznhKZUZFVr418x7OUi3z) | [Mama I Made It](https://open.spotify.com/album/1XPgbgeD9VSzx5Ww6mWlMj) | 2:22 | 2025-07-17 | 2025-11-14 |
 | [Chaos](https://open.spotify.com/track/2wz7MrwJMq90RMuapVv0e3) | [Antoon](https://open.spotify.com/artist/5sBoNBXFMzoZjgHLbQueeG) | [Chaos](https://open.spotify.com/album/2cUXkhXp0T5uWU1rgfWku2) | 2:51 | 2025-07-17 | 2025-09-26 |

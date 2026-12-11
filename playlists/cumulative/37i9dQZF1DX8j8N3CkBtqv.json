@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-05-19",
-  "description": "Naye Indie gaano ka khazana, featuring Viepsa Arora, Keshav Tyohar, Kushal Choksi and other exciting artists.\n",
+  "description": "Naye Indie gaano ka khazana, featuring Shubha Mudgal, Alif, sudan, Tsumyoki and other exciting artists.\n",
   "name": "Naya Indiestan",
   "tracks": [
     {
@@ -3122,7 +3122,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211799,
       "name": "Back to the Beginning",
       "url": "https://open.spotify.com/track/759KblBb2LaGW9inDp5mCV"
@@ -6776,7 +6776,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205714,
       "name": "Dariya",
       "url": "https://open.spotify.com/track/03QjLVKEQvTRYFeomTJgks"
@@ -9939,6 +9939,28 @@
     },
     {
       "album": {
+        "name": "Fuego Love",
+        "url": "https://open.spotify.com/album/53Cx0uKxbfnuTbhDYUyvGL"
+      },
+      "artists": [
+        {
+          "name": "Tsumyoki",
+          "url": "https://open.spotify.com/artist/19jx3wc1iRshvEKMvzZc1X"
+        },
+        {
+          "name": "Lorna",
+          "url": "https://open.spotify.com/artist/6py8pOyrNT9t2unlMDnfU1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187838,
+      "name": "Fuego Love",
+      "url": "https://open.spotify.com/track/3kF762GCqOj9d556ptylTY"
+    },
+    {
+      "album": {
         "name": "Fufaji",
         "url": "https://open.spotify.com/album/6Ux3UFEDhb43kaA0ugf8rk"
       },
@@ -12430,7 +12452,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214193,
       "name": "Ibaadat",
       "url": "https://open.spotify.com/track/1slyVQqUEBVmnsnAnlozEv"
@@ -12492,6 +12514,32 @@
       "duration_ms": 198000,
       "name": "Ik Dafa",
       "url": "https://open.spotify.com/track/2gBnaF4e3aPLQhUDfSdAxE"
+    },
+    {
+      "album": {
+        "name": "Ikebana (Maati S2)",
+        "url": "https://open.spotify.com/album/2zyUUttewmOuXRJy8y9mGW"
+      },
+      "artists": [
+        {
+          "name": "Alif",
+          "url": "https://open.spotify.com/artist/66PL9mtBViWeqR2wUrS0Bk"
+        },
+        {
+          "name": "Shubha Mudgal",
+          "url": "https://open.spotify.com/artist/1cXjeY6DeuvHqOLioXcHZk"
+        },
+        {
+          "name": "sudan",
+          "url": "https://open.spotify.com/artist/7xLQxBMXlCJT50jWVZfSME"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249600,
+      "name": "Ikebana - Maati S2",
+      "url": "https://open.spotify.com/track/1RP6lbqBsdnETJ5uDuuXNm"
     },
     {
       "album": {
@@ -14692,6 +14740,24 @@
       "duration_ms": 149250,
       "name": "Judaiyaan",
       "url": "https://open.spotify.com/track/0v4Mhi0uJxih8p8sTtXTg4"
+    },
+    {
+      "album": {
+        "name": "Jugnoo",
+        "url": "https://open.spotify.com/album/5EfinHa9qViRYXnvZKHlJv"
+      },
+      "artists": [
+        {
+          "name": "Zohaan",
+          "url": "https://open.spotify.com/artist/5VqSttHD5Wa7EiIcgUorGB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149946,
+      "name": "Jugnoo",
+      "url": "https://open.spotify.com/track/05zBWdf4urigz77dmKbBHp"
     },
     {
       "album": {

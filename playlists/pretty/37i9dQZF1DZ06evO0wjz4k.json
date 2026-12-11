@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 36979,
+  "num_followers": 36982,
   "original_name": "This Is Parker McCollum",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAACZQ4rLlLcx6YI9LrTIFbqp",
+  "snapshot_id": "axiaAAAAAACxDy35aksNehToQlWH87F5",
   "tracks": [
     {
       "added_at": null,
@@ -59,8 +59,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Parker McCollum",
-        "url": "https://open.spotify.com/album/0yqDWZNB69J3FYyQPgF4xA"
+        "name": "Probably Wrong",
+        "url": "https://open.spotify.com/album/3G3zeMAjvhy88MFOlgv6ci"
       },
       "artists": [
         {
@@ -68,9 +68,9 @@
           "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
         }
       ],
-      "duration_ms": 259146,
-      "name": "What Kinda Man",
-      "url": "https://open.spotify.com/track/2uH74oFgwuk5x0DlD3EFJ1"
+      "duration_ms": 257773,
+      "name": "I Can't Breathe",
+      "url": "https://open.spotify.com/track/02ZvAl0VJLTMa4cfvjtCwB"
     },
     {
       "added_at": null,
@@ -91,22 +91,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Probably Wrong",
-        "url": "https://open.spotify.com/album/3G3zeMAjvhy88MFOlgv6ci"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 257773,
-      "name": "I Can't Breathe",
-      "url": "https://open.spotify.com/track/02ZvAl0VJLTMa4cfvjtCwB"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Young Man's Blues",
         "url": "https://open.spotify.com/album/5ix6PvaO7elQgjgLsxcb0j"
       },
@@ -119,6 +103,38 @@
       "duration_ms": 206037,
       "name": "Young Man's Blues",
       "url": "https://open.spotify.com/track/6ywiHcxaHBR39gRhud37XK"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Parker McCollum (The Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4WISa1TyvE8My12P4ie0Ql"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 259146,
+      "name": "What Kinda Man",
+      "url": "https://open.spotify.com/track/7a7XtoQTxPg4WmeLtZkZzm"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Probably Wrong",
+        "url": "https://open.spotify.com/album/3G3zeMAjvhy88MFOlgv6ci"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 232653,
+      "name": "Hell of a Year",
+      "url": "https://open.spotify.com/track/0kz85nFVQ3JzZo0CRG5SQc"
     },
     {
       "added_at": null,
@@ -155,22 +171,6 @@
       "duration_ms": 223062,
       "name": "Love (feat. Parker McCollum)",
       "url": "https://open.spotify.com/track/12n0Z1dIlqXZYXx43MSHoG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Probably Wrong",
-        "url": "https://open.spotify.com/album/3G3zeMAjvhy88MFOlgv6ci"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 232653,
-      "name": "Hell of a Year",
-      "url": "https://open.spotify.com/track/0kz85nFVQ3JzZo0CRG5SQc"
     },
     {
       "added_at": null,
@@ -271,6 +271,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Big Ole Fancy House (Acoustic)",
+        "url": "https://open.spotify.com/album/6oNgOpksiHjRzxceMkNCrq"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 303300,
+      "name": "Big Ole Fancy House - Acoustic",
+      "url": "https://open.spotify.com/track/5q6AeXUb3Qq9i2Q6WgPQGH"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Tommy Jackson",
         "url": "https://open.spotify.com/album/3uov1lpwET62tQjA1zl1yc"
       },
@@ -287,22 +303,6 @@
       "duration_ms": 305609,
       "name": "Tommy Jackson",
       "url": "https://open.spotify.com/track/4nlDfq6tduLEza742Awsbo"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Big Ole Fancy House (Acoustic)",
-        "url": "https://open.spotify.com/album/6oNgOpksiHjRzxceMkNCrq"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 303300,
-      "name": "Big Ole Fancy House - Acoustic",
-      "url": "https://open.spotify.com/track/5q6AeXUb3Qq9i2Q6WgPQGH"
     },
     {
       "added_at": null,
@@ -387,22 +387,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Parker McCollum",
-        "url": "https://open.spotify.com/album/0yqDWZNB69J3FYyQPgF4xA"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 285680,
-      "name": "Hope That I\u2019m Enough",
-      "url": "https://open.spotify.com/track/0UiRMlvrPJKKM4FCsoFDAf"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gold Chain Cowboy",
         "url": "https://open.spotify.com/album/6uiblZVOgKdhYp96cSCtqu"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 194973,
       "name": "Drinkin'",
       "url": "https://open.spotify.com/track/6P7aZG4PRvErVyxtHIBts5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Parker McCollum (The Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4WISa1TyvE8My12P4ie0Ql"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 285680,
+      "name": "Hope That I\u2019m Enough",
+      "url": "https://open.spotify.com/track/4zC4jrOWGePjo2CcZUGvCL"
     },
     {
       "added_at": null,
@@ -435,6 +435,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Limestone Kid",
+        "url": "https://open.spotify.com/album/2kAU2XG75F3QLzSQrlHo2P"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 251520,
+      "name": "High Above the Water",
+      "url": "https://open.spotify.com/track/4oJU2pJNmtAlduLSAMJ7QE"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Made From The Dirt: The Blooms",
         "url": "https://open.spotify.com/album/7Mui85kJDWahH18S8i5WlA"
       },
@@ -451,22 +467,6 @@
       "duration_ms": 200773,
       "name": "Sounds Like Something I'd Say",
       "url": "https://open.spotify.com/track/6LgITNy6uzycSiJ5DqIDYg"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Limestone Kid",
-        "url": "https://open.spotify.com/album/2kAU2XG75F3QLzSQrlHo2P"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 251520,
-      "name": "High Above the Water",
-      "url": "https://open.spotify.com/track/4oJU2pJNmtAlduLSAMJ7QE"
     },
     {
       "added_at": null,
@@ -503,22 +503,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live From Sound City",
-        "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 269533,
-      "name": "'Til the End - Acoustic",
-      "url": "https://open.spotify.com/track/5XuOK4ZuhRnJLg9QtHlpKm"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Limestone Kid",
         "url": "https://open.spotify.com/album/2kAU2XG75F3QLzSQrlHo2P"
       },
@@ -531,6 +515,22 @@
       "duration_ms": 265906,
       "name": "Silhouette",
       "url": "https://open.spotify.com/track/30qsfPMvKe7oMgrqHb5OXN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Live From Sound City",
+        "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 269533,
+      "name": "'Til the End - Acoustic",
+      "url": "https://open.spotify.com/track/5XuOK4ZuhRnJLg9QtHlpKm"
     },
     {
       "added_at": null,
@@ -567,22 +567,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live From Sound City",
-        "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 221333,
-      "name": "Better Alone - Acoustic",
-      "url": "https://open.spotify.com/track/0gmgenGc22fdjFpX3UBWnd"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "In Defense of Drinking",
         "url": "https://open.spotify.com/album/2CU1ydBFrQ1JFbt0GG1txx"
       },
@@ -599,6 +583,22 @@
       "duration_ms": 221578,
       "name": "Beer Garden Baby",
       "url": "https://open.spotify.com/track/7iUN9ytQekHf0EazrYHoGk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Live From Sound City",
+        "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 221333,
+      "name": "Better Alone - Acoustic",
+      "url": "https://open.spotify.com/track/0gmgenGc22fdjFpX3UBWnd"
     },
     {
       "added_at": null,
@@ -699,6 +699,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Parker McCollum",
+        "url": "https://open.spotify.com/album/0yqDWZNB69J3FYyQPgF4xA"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        },
+        {
+          "name": "Cody Johnson",
+          "url": "https://open.spotify.com/artist/6zLBxLdl60ekBLpawtT63I"
+        }
+      ],
+      "duration_ms": 231466,
+      "name": "Good Time Charlie's Got The Blues",
+      "url": "https://open.spotify.com/track/1LOFK4zdpDABD2mmT5wRKH"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Postcards From Texas",
         "url": "https://open.spotify.com/album/2c12Spm8XcLAT2xYtQdgGK"
       },
@@ -719,22 +739,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Live From Sound City",
-        "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 300466,
-      "name": "Kill Me Now - Acoustic",
-      "url": "https://open.spotify.com/track/1GHynpEMqAxdg9lTkloc2C"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Limestone Kid",
         "url": "https://open.spotify.com/album/2kAU2XG75F3QLzSQrlHo2P"
       },
@@ -747,6 +751,22 @@
       "duration_ms": 226453,
       "name": "All Day",
       "url": "https://open.spotify.com/track/3RA49JwahNc3mWkvnpnHjX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Live From Sound City",
+        "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 300466,
+      "name": "Kill Me Now - Acoustic",
+      "url": "https://open.spotify.com/track/1GHynpEMqAxdg9lTkloc2C"
     },
     {
       "added_at": null,
@@ -783,6 +803,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Parker McCollum",
+        "url": "https://open.spotify.com/album/0yqDWZNB69J3FYyQPgF4xA"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "duration_ms": 382440,
+      "name": "My Worst Enemy",
+      "url": "https://open.spotify.com/track/3gOgwr98Q77o37zmf6H43i"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Live From Sound City",
         "url": "https://open.spotify.com/album/3cF0CmRy4jMsWM7naXCYdR"
       },
@@ -795,38 +831,6 @@
       "duration_ms": 183106,
       "name": "One Less Mouth - Acoustic",
       "url": "https://open.spotify.com/track/40ZITrxVJNQASpJBh62j7Y"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Parker McCollum (The Deluxe Edition)",
-        "url": "https://open.spotify.com/album/4WISa1TyvE8My12P4ie0Ql"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 220240,
-      "name": "The One Before The One",
-      "url": "https://open.spotify.com/track/4q0xcRhjaHS2xdOzyj1OnF"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Probably Wrong",
-        "url": "https://open.spotify.com/album/3G3zeMAjvhy88MFOlgv6ci"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 210053,
-      "name": "Learn to Fly",
-      "url": "https://open.spotify.com/track/0B2kWR9V7Z4JZOtXgWG8Qr"
     }
   ],
   "unique_name": "This Is Parker McCollum",

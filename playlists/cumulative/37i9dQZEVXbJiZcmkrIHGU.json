@@ -47146,7 +47146,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 132890,
       "name": "Komplett",
       "url": "https://open.spotify.com/track/7MkDA8BBHw8WXiOCmj588z"
@@ -58880,7 +58880,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 255293,
       "name": "My Only Wish (This Year)",
       "url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM"
@@ -61020,7 +61020,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178102,
       "name": "Nirvana",
       "url": "https://open.spotify.com/track/75tEoVhES1ZytGBRe4vakv"
@@ -73792,6 +73792,24 @@
       "duration_ms": 158493,
       "name": "Schockstarre",
       "url": "https://open.spotify.com/track/5iddrTFG7zJ4g9UkgpPxJv"
+    },
+    {
+      "album": {
+        "name": "Die Bestie in Menschengestalt",
+        "url": "https://open.spotify.com/album/45k6PgHs2LwTtoEGhpxUC7"
+      },
+      "artists": [
+        {
+          "name": "Die \u00c4rzte",
+          "url": "https://open.spotify.com/artist/0cbL6CYnRqpAxf1evwUVQD"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252600,
+      "name": "Schrei nach Liebe",
+      "url": "https://open.spotify.com/track/4P4PHxZQ1FcwQKKnfEPsAZ"
     },
     {
       "album": {

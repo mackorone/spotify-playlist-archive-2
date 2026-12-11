@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "Folk latino de estaci\u00f3n. Foto: Sofia Macchi",
+  "description": "Folk latino de estaci\u00f3n. Foto: Josearmen",
   "name": "folk & primavera",
   "tracks": [
     {
@@ -418,6 +418,28 @@
       "duration_ms": 245673,
       "name": "Amar al Mar",
       "url": "https://open.spotify.com/track/1ljAkjjUioQUcLzPrIoFw3"
+    },
+    {
+      "album": {
+        "name": "es el pop",
+        "url": "https://open.spotify.com/album/4lASSpIquYIkffxmwSVDZF"
+      },
+      "artists": [
+        {
+          "name": "Josearmen",
+          "url": "https://open.spotify.com/artist/2RB7pU0xCVApiluKSjpwyf"
+        },
+        {
+          "name": "Paula Prieto",
+          "url": "https://open.spotify.com/artist/03ZdCrkA0RaY3tslOLbSTl"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117500,
+      "name": "amarillo",
+      "url": "https://open.spotify.com/track/1S22zwlfnJ7Eq5hWmEtjHy"
     },
     {
       "album": {
@@ -2782,7 +2804,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 280961,
       "name": "El Mal Menor",
       "url": "https://open.spotify.com/track/338n877tcV0WcO8zWUt79v"
@@ -5422,6 +5444,28 @@
       "duration_ms": 374038,
       "name": "Noche",
       "url": "https://open.spotify.com/track/1Blb2LWFnWEolYrBxEYMDh"
+    },
+    {
+      "album": {
+        "name": "Noche No Te Vayas",
+        "url": "https://open.spotify.com/album/74JrL2Fs7uYWMHCM6GUPLd"
+      },
+      "artists": [
+        {
+          "name": "Virado",
+          "url": "https://open.spotify.com/artist/2x5bC0BILZ4lQjCeZELupU"
+        },
+        {
+          "name": "minuel",
+          "url": "https://open.spotify.com/artist/3zQJfyieBgl4gIlcxDQMmI"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170942,
+      "name": "Noche No Te Vayas",
+      "url": "https://open.spotify.com/track/0ro8yFQcjXsj8M2IO95btV"
     },
     {
       "album": {

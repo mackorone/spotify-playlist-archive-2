@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lp03JVa0o6.md) - [plain]
 
 > Today's biggest dance hits! Cover: CYRIL
 
-[Spotify](https://open.spotify.com/user/spotify) - 447,727 likes - 85 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 447,721 likes - 85 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -94,4 +94,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lp03JVa0o6.md) - [plain]
 | 84 | [Beautiful Noise In My Head](https://open.spotify.com/track/2GoLYTvdOKOTNJYOBUk7N6) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Beautiful Noise In My Head](https://open.spotify.com/album/27gneoLHvNb0VWRWUd1K8N) | 3:31 |
 | 85 | [BAD BEHAVIOUR](https://open.spotify.com/track/0dTmdNvehhnQKXtafbGmbm) | [Joel Fletcher](https://open.spotify.com/artist/2Z4QqhmV5Xw5vX2ZI70HOR) | [BAD BEHAVIOUR](https://open.spotify.com/album/61due0SVoUMBxlYzDd4kpr) | 2:35 |
 
-Snapshot ID: `AAAAAJtbOmc2io15Kt/BEhl4K/tliFTe`
+Snapshot ID: `AAAAADkOFY3M95hUTAEHBVwoxugwMnP+`

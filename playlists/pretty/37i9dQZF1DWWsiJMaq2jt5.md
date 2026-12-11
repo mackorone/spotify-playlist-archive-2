@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWsiJMaq2jt5.md) - [plain]
 
 > Najlepsze utwory EQUAL Polska w 2026 według naszej redakcji\. Słuchaj kobiet na cały głos! Cover: Zalia
 
-[Spotify](https://open.spotify.com/user/spotify) - 29,077 likes - 75 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 29,075 likes - 75 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWsiJMaq2jt5.md) - [plain]
 | 74 | [OBCA](https://open.spotify.com/track/5QE2lhZGKtuFmEgpFZOve7) | [QueenKutee](https://open.spotify.com/artist/5eqHDE9r1yrBnr3kPAu96H) | [OBCA](https://open.spotify.com/album/2WUaeqGEUf1WXkFyJtFvnW) | 2:19 |
 | 75 | [to nie ja](https://open.spotify.com/track/34D56OQQ6FoGI2Eg73zUuj) | [svberia](https://open.spotify.com/artist/79mtmfbLFLIJweQ0qxkZhe), [hesa](https://open.spotify.com/artist/3ueQnW1kfCP39gUeeRUcal) | [ICE TOWER](https://open.spotify.com/album/5vW9P90cEFv5TnSV9Av7RW) | 1:27 |
 
-Snapshot ID: `AAAAANzbghqnwLB29AnHARJmEO9O0Rc9`
+Snapshot ID: `AAAAAFyR9s6F9R8EK4LwvxEao1ZvNLiy`

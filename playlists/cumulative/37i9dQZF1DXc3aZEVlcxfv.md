@@ -4,7 +4,7 @@
 
 > If you're blessed!
 
-715 songs - 2 day 0 hr 23 min
+716 songs - 2 day 0 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@
 | [Alive & Grateful \- Acoustic](https://open.spotify.com/track/1v8pPbs31czJDdA4B5P4bT) | [Lyrical HI](https://open.spotify.com/artist/3OznZXIgCjaZwePdGC5FNU), [TEHGAH](https://open.spotify.com/artist/4scHETu7kmTovJLCQq8Rla) | [Alive & Grateful \(Acoustic\)](https://open.spotify.com/album/7Frueb6SNxMKvNNX5nyaxn) | 9:15 | 2025-11-21 | 2026-01-15 |
 | [All Around](https://open.spotify.com/track/3OrBVGYz6opSiyzn4xruDa) | [Kojo Dave](https://open.spotify.com/artist/2SjA4XyWd56a9VEfOoXrce), [Jordan May](https://open.spotify.com/artist/0lx6baQe1oEBLm8jkDWI8v) | [All Around](https://open.spotify.com/album/5H0eZ8emSE3bW2QSkhuFZp) | 2:44 | 2025-07-25 | 2025-08-16 |
 | [All Joy](https://open.spotify.com/track/2Gpmj69SvjOvQ8VulFin1O) | [Laolu Adewumi](https://open.spotify.com/artist/4bLvRbw3aelMQlVPBnxFG7) | [All Joy](https://open.spotify.com/album/122hkcSAoi32jiFRRdCtLD) | 2:53 | 2025-03-07 | 2026-02-27 |
-| [All My Life](https://open.spotify.com/track/3l6ek8A46LHzqPDSbWfBXw) | [Oge Stan](https://open.spotify.com/artist/3aL8XwNOqOVv8NwpVLFo1c) | [All My Life](https://open.spotify.com/album/1HMUdkIPCBsOBJy7518Hh6) | 4:31 | 2026-03-27 |  |
+| [All My Life](https://open.spotify.com/track/3l6ek8A46LHzqPDSbWfBXw) | [Oge Stan](https://open.spotify.com/artist/3aL8XwNOqOVv8NwpVLFo1c) | [All My Life](https://open.spotify.com/album/1HMUdkIPCBsOBJy7518Hh6) | 4:31 | 2026-03-27 | 2026-12-11 |
 | [All Over Me](https://open.spotify.com/track/4iVGBdNJHUBcQZKHkKhMTN) | [Precious Marc](https://open.spotify.com/artist/3oFa0DpAlB8ayyBuXA2WDB), [Skerz beatz](https://open.spotify.com/artist/4dhY6CUts7Uklc5Poshg7a), [Ko'rale](https://open.spotify.com/artist/4Fvr1wBzDl0Qy3QwcbAVnS) | [All Over Me](https://open.spotify.com/album/7jMOJrMAvlIcTSsiSimmTJ) | 2:56 | 2026-08-21 | 2026-09-13 |
 | [All That Matters](https://open.spotify.com/track/7aDw6ABFrazUlM4PRfUYLI) | [Minister GUC](https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL) | [The Message](https://open.spotify.com/album/4Ms9jXii2uQWm8mjxvnqLd) | 6:10 | 2024-09-27 | 2025-02-28 |
 | [All The Way](https://open.spotify.com/track/5xoTK2L3G7eLbUdHo4TnpU) | [Maikon West](https://open.spotify.com/artist/3QKJ7PXenJvvf1MiicgBIG), [Afolake](https://open.spotify.com/artist/6BQJqR87wQhMbTca9VP8H8), [Tite Tunez](https://open.spotify.com/artist/4kkaELRqmzjvexnCIKPyBT) | [All The Way](https://open.spotify.com/album/6UkFSOzDVAsJkXjmOG3iwB) | 3:07 | 2025-06-06 | 2025-09-12 |
@@ -325,6 +325,7 @@
 | [IDINMA \(Mercy Prevails\) \- Live](https://open.spotify.com/track/4oqxo4bkaRbnOqXMsWxP1Y) | [Ebuka Songs](https://open.spotify.com/artist/1voWj2pMS3ApzUroyIcHXM) | [IDINMA \(Mercy Prevails\) \[Live\]](https://open.spotify.com/album/4vDlB283bSnqfdk1IC4upA) | 11:55 | 2025-05-16 | 2025-11-28 |
 | [If E No Be You Jesus](https://open.spotify.com/track/0RlbvNt1jx208AZAdsMpBv) | [Blessings Ng](https://open.spotify.com/artist/7pEGK08h9Nk2NyhuiZ2u9m), [Tkeyz](https://open.spotify.com/artist/6MRNiMCUDv9mDmMcaXhjgI), [Elijah Daniel Omo Majemu](https://open.spotify.com/artist/4lq5l1U6f3A8KwEOsvyTlG) | [If E No Be You Jesus](https://open.spotify.com/album/6WV20H3NhF71GS2PDb2wPw) | 3:54 | 2026-06-26 | 2026-08-08 |
 | [If I Count](https://open.spotify.com/track/2mG1hVqKRLf1QTB6YxElUM) | [Jlyricz](https://open.spotify.com/artist/4cubKpeUAFDsrOnFRs9DGi) | [The Redeemed](https://open.spotify.com/album/56IXmzU5PiDWYEYu6YAuef) | 2:36 | 2024-11-01 | 2025-02-07 |
+| [IF NO BE GOD](https://open.spotify.com/track/5I4atOdDnOm2dQoueDLo2N) | [Tobi Walker](https://open.spotify.com/artist/5lWnHXLsUJDZ9gfcvovpxW) | [IF NO BE GOD](https://open.spotify.com/album/02xaTZA7yp2jgahtkbIvuE) | 3:46 | 2026-11-27 |  |
 | [If Not God](https://open.spotify.com/track/68nODsfxjljPKmaB9CB32c) | [TELMAN](https://open.spotify.com/artist/1yUoEAx9505meg1nEyulne) | [If Not God](https://open.spotify.com/album/2iUg1oEVToUlHLGsVg3iJz) | 2:44 | 2025-08-22 | 2026-03-20 |
 | [ife](https://open.spotify.com/track/2dTsN61HPz0EjLpv70QOyq) | [Aghogho](https://open.spotify.com/artist/4yAFPEJ5k77Ev31V4e5POh), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [God First](https://open.spotify.com/album/4bcYm108DwI3sdT3yW8g8F) | 2:30 | 2025-06-20 | 2025-08-08 |
 | [Ife](https://open.spotify.com/track/30SbSJ28UDIMrZcduXXMmy) | [Donndagreat](https://open.spotify.com/artist/0Ug5Xy3Ce7GB95HjK2Ohwi), [Henrisoul](https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL) | [Ife](https://open.spotify.com/album/2oNJr6H7HUWerNcx4xH6HE) | 2:43 | 2025-08-22 | 2025-10-03 |

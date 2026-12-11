@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5275\u4f5c\u5c31\u662f\u97f3\u6a02\u81ea\u4e3b\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: \u4e94\u6708\u5929 \u963f\u4fe1",
-  "name": "\u5531\u4f5c\u6700\u524d\u7dda",
+  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: \u5e15\u5d0e\u62c9PACHILA",
+  "name": "\u8072\u6027\u4e0d\u7f88",
   "tracks": [
     {
       "album": {
@@ -2062,7 +2062,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 181224,
       "name": "Aray ko Salikaka",
       "url": "https://open.spotify.com/track/0InYOQQHeBIIMySjQJbxCv"
@@ -6952,10 +6952,28 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191818,
       "name": "E\u592b\u4eba",
       "url": "https://open.spotify.com/track/3gtAtfeojWasYuovQA6mkb"
+    },
+    {
+      "album": {
+        "name": "\u8207\u4f60\u540c\u5728",
+        "url": "https://open.spotify.com/album/0735lfx1NwH5IokWmohvkF"
+      },
+      "artists": [
+        {
+          "name": "\u5e15\u5d0e\u62c9PACHILA",
+          "url": "https://open.spotify.com/artist/5nXlEFPq9PX2TJjNA6ZgbW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189405,
+      "name": "F419",
+      "url": "https://open.spotify.com/track/3yguT077toiVx3W4CKZvIV"
     },
     {
       "album": {
@@ -10600,6 +10618,24 @@
       "duration_ms": 156000,
       "name": "In It",
       "url": "https://open.spotify.com/track/0FakhN9MF58SpRV50Lbfdx"
+    },
+    {
+      "album": {
+        "name": "Far Motor Luminescence",
+        "url": "https://open.spotify.com/album/0tRTJvW0i72fVWatAUaekd"
+      },
+      "artists": [
+        {
+          "name": "\u6211\u5922\u898b\u9577\u9838\u9e7f\u5c0d\u6211\u8aaa",
+          "url": "https://open.spotify.com/artist/5QfFcgiiDqsrl6CUPOYkvn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292875,
+      "name": "In My Mind",
+      "url": "https://open.spotify.com/track/6M1rdMgZjNNC1WfV0394Bu"
     },
     {
       "album": {
@@ -15613,6 +15649,24 @@
     },
     {
       "album": {
+        "name": "again & a gain",
+        "url": "https://open.spotify.com/album/4Gw0TRIio81n2d5x09UEFN"
+      },
+      "artists": [
+        {
+          "name": "ZUMI",
+          "url": "https://open.spotify.com/artist/2Pm3gCRNSgOkuhBhwA6VRF"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153600,
+      "name": "Ocean in your eyes",
+      "url": "https://open.spotify.com/track/2X3QOYCsy4W7BF8AuQTdxk"
+    },
+    {
+      "album": {
         "name": "OGS",
         "url": "https://open.spotify.com/album/7D9rOL7WY5ZIJVpVAkhvs5"
       },
@@ -16128,7 +16182,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 247944,
       "name": "Outta My Way",
       "url": "https://open.spotify.com/track/2Rle8nZeL1JWheyeTCBkA3"
@@ -19369,6 +19423,28 @@
     },
     {
       "album": {
+        "name": "SOS",
+        "url": "https://open.spotify.com/album/5qAIca4TgOq4hgGqHLtxGA"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Sokko",
+          "url": "https://open.spotify.com/artist/3risOBDAx6GGVaCcBuhswz"
+        },
+        {
+          "name": "Belle Sisoski",
+          "url": "https://open.spotify.com/artist/1bNd6DQP6ZstuJ2FsFQO6a"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174539,
+      "name": "SOS",
+      "url": "https://open.spotify.com/track/6RqzxbvEm0p7fceiAr0JDH"
+    },
+    {
+      "album": {
         "name": "SOUL COOL",
         "url": "https://open.spotify.com/album/0dXDWNM1gLViVwaNmP3ZOt"
       },
@@ -20326,7 +20402,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205001,
       "name": "Take 5",
       "url": "https://open.spotify.com/track/42Ad4zF3fCUgQz2bkQcX1W"
@@ -60369,6 +60445,24 @@
     },
     {
       "album": {
+        "name": "\u6d3b\u53d7\u7f6a",
+        "url": "https://open.spotify.com/album/3OOIhPwIOLjRwj9LX3tLWb"
+      },
+      "artists": [
+        {
+          "name": "BZARCO",
+          "url": "https://open.spotify.com/artist/1sepm0Y2MfJYFy4lArI1Wl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217915,
+      "name": "\u6d3b\u53d7\u7f6a",
+      "url": "https://open.spotify.com/track/0TxqYbSsaLCuiAYXMaAv7h"
+    },
+    {
+      "album": {
         "name": "\u6d3b\u8fc7\uff08\u300a\u955c\u50cf\u4eba\u00b7\u660e\u65e5\u9752\u6625\u300b\u7535\u5f71\u4e3b\u9898\u66f2\uff09",
         "url": "https://open.spotify.com/album/5kAqVM8GUfxZzRDvxlM3lH"
       },
@@ -64162,7 +64256,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 232000,
       "name": "\u751f\u5b58\u5c08\u5bb6",
       "url": "https://open.spotify.com/track/4uAMMY9P6M1i0P9o0PRzGT"

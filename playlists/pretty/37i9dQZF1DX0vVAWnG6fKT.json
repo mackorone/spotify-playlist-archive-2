@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADZgKvVVxW6LLBLdw5hrGkgNaUDL",
+  "snapshot_id": "AAAAALem4ZVel8X/JZYATZSpkcce7SFb",
   "tracks": [
     {
       "added_at": "2026-02-11 22:46:25",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-02-11 22:46:25",
       "album": {
-        "name": "Capitol Collectors Series",
-        "url": "https://open.spotify.com/album/5WNgZP1HqQyYgvmWCNgaPv"
-      },
-      "artists": [
-        {
-          "name": "Tennessee Ernie Ford",
-          "url": "https://open.spotify.com/artist/7u6FSuqT3SWE2kO8rNVjfp"
-        }
-      ],
-      "duration_ms": 155160,
-      "name": "The Shot-Gun Boogie",
-      "url": "https://open.spotify.com/track/6tuSry6Ttn4qiyCFTa3XPl"
-    },
-    {
-      "added_at": "2026-02-11 22:46:25",
-      "album": {
         "name": "Classic Western Swing",
         "url": "https://open.spotify.com/album/0kA18wsVKRmpMdRcQj4gqX"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 140866,
       "name": "Stay a Little Longer",
       "url": "https://open.spotify.com/track/3T9kdYeXp2E242GvF1ZB9m"
+    },
+    {
+      "added_at": "2026-02-11 22:46:25",
+      "album": {
+        "name": "Capitol Collectors Series",
+        "url": "https://open.spotify.com/album/5WNgZP1HqQyYgvmWCNgaPv"
+      },
+      "artists": [
+        {
+          "name": "Tennessee Ernie Ford",
+          "url": "https://open.spotify.com/artist/7u6FSuqT3SWE2kO8rNVjfp"
+        }
+      ],
+      "duration_ms": 155160,
+      "name": "The Shot-Gun Boogie",
+      "url": "https://open.spotify.com/track/6tuSry6Ttn4qiyCFTa3XPl"
     },
     {
       "added_at": "2026-02-11 22:46:25",
@@ -575,22 +575,6 @@
     {
       "added_at": "2026-02-11 22:46:25",
       "album": {
-        "name": "Guitar Legend: The RCA Years",
-        "url": "https://open.spotify.com/album/0ulLNifT0Lvwf8jCSHEIS0"
-      },
-      "artists": [
-        {
-          "name": "Chet Atkins & His Colorado Mountain Boys",
-          "url": "https://open.spotify.com/artist/3AraZqCe00xoEnx2JOBbq1"
-        }
-      ],
-      "duration_ms": 152893,
-      "name": "Canned Heat - Buddha Remastered - 2000",
-      "url": "https://open.spotify.com/track/0OzRwhv4HwIlMTabLvt0bE"
-    },
-    {
-      "added_at": "2026-02-11 22:46:25",
-      "album": {
         "name": "The Essential Bob Wills And His Texas Playboys",
         "url": "https://open.spotify.com/album/0eGgfMqA31IfnO12jGmoXa"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 156373,
       "name": "New San Antonio Rose",
       "url": "https://open.spotify.com/track/0ENjQO4pgtxXRFEPS3GXUv"
+    },
+    {
+      "added_at": "2026-02-11 22:46:25",
+      "album": {
+        "name": "Guitar Legend: The RCA Years",
+        "url": "https://open.spotify.com/album/0ulLNifT0Lvwf8jCSHEIS0"
+      },
+      "artists": [
+        {
+          "name": "Chet Atkins & His Colorado Mountain Boys",
+          "url": "https://open.spotify.com/artist/3AraZqCe00xoEnx2JOBbq1"
+        }
+      ],
+      "duration_ms": 152893,
+      "name": "Canned Heat - Buddha Remastered - 2000",
+      "url": "https://open.spotify.com/track/0OzRwhv4HwIlMTabLvt0bE"
     },
     {
       "added_at": "2026-02-11 22:46:25",

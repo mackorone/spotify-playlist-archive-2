@@ -2239,6 +2239,24 @@
     },
     {
       "album": {
+        "name": "Snowman",
+        "url": "https://open.spotify.com/album/6a0GFalLwhETpyzB9LYnSo"
+      },
+      "artists": [
+        {
+          "name": "Roman Nagel",
+          "url": "https://open.spotify.com/artist/626S6PZGVnDqMhH6EHaZq8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253750,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/0PkxD3g7Ij5WE2UGfsrvMl"
+    },
+    {
+      "album": {
         "name": "Somewhere in my memory (arr. L Lucero)",
         "url": "https://open.spotify.com/album/02boQxTnksOLSOSCFOCSKd"
       },
@@ -2696,6 +2714,28 @@
       "duration_ms": 249480,
       "name": "White Christmas",
       "url": "https://open.spotify.com/track/6zrXZLbL6gPCVLeodyN0bd"
+    },
+    {
+      "album": {
+        "name": "White Christmas",
+        "url": "https://open.spotify.com/album/3WRnpflB1UEy802fJtmQ5e"
+      },
+      "artists": [
+        {
+          "name": "Irving Berlin",
+          "url": "https://open.spotify.com/artist/32zXZpxwb2bq7oGzAhe1Ii"
+        },
+        {
+          "name": "Patrick Hamilton",
+          "url": "https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172613,
+      "name": "White Christmas",
+      "url": "https://open.spotify.com/track/1Zc2eDQDaN9WLvykwG4YEA"
     },
     {
       "album": {

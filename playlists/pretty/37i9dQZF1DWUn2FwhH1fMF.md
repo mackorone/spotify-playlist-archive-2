@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUn2FwhH1fMF.md) - [plain]
 
 > Our editors' picks for best dance songs of the year! Cover: ANOTR
 
-[Spotify](https://open.spotify.com/user/spotify) - 96,100 likes - 75 songs - 4 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 96,175 likes - 75 songs - 4 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUn2FwhH1fMF.md) - [plain]
 | 74 | [Put That Banger On Next](https://open.spotify.com/track/33cAefQUMWqmFXTWiZ1nLb) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Capo Lee](https://open.spotify.com/artist/4KKnsk3tGkfwChmUmmJ0kh) | [P ★ K I](https://open.spotify.com/album/2y1prRtwVuujlCVYcbcwEg) | 3:19 |
 | 75 | [SHAKEUP](https://open.spotify.com/track/0GNevYV44uHe2mkQ2rGYr7) | [OOTORO](https://open.spotify.com/artist/3kWLEfykUXgiuhbR2NwnLI) | [SHAKEUP](https://open.spotify.com/album/4lPV3eMg0fcb0cCDkXhaq5) | 3:33 |
 
-Snapshot ID: `AAAAAMciJiDWF6/XPpp5lfN8/8RsNbju`
+Snapshot ID: `AAAAAFpodb2a8VRCry6UqaxZBx5EFLEa`

@@ -1,13 +1,113 @@
 {
-  "description": "A levantar polvadera con lo mejor de la m\u00fasica de sax \ud83c\udfb7 Los Del North Texas en portada \ud83d\udcf8",
+  "description": "A levantar polvadera con lo mejor de la m\u00fasica de sax \ud83c\udfb7Los Primos del Este en portada \ud83d\udcf8",
   "num_followers": 400464,
   "original_name": "Norte\u00f1o Sax",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHtpN2j8mqeqzS2TNx56CYoiHnov",
+  "snapshot_id": "AAAAAN06Drb+YnyYv7clH4GwAVLyfPud",
   "tracks": [
+    {
+      "added_at": "2026-12-11 06:00:38",
+      "album": {
+        "name": "Las Que Nunca Fallan (En Vivo)",
+        "url": "https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj"
+      },
+      "artists": [
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "duration_ms": 200093,
+      "name": "Ni\u00f1a de Mi Coraz\u00f3n - En Vivo",
+      "url": "https://open.spotify.com/track/6GZqQUDyXpj2OOo2MGiN39"
+    },
+    {
+      "added_at": "2026-12-11 06:00:38",
+      "album": {
+        "name": "Ya No Te Buscar\u00e9",
+        "url": "https://open.spotify.com/album/53mOORdHUsxGpFaM9YbRNn"
+      },
+      "artists": [
+        {
+          "name": "La Alianza Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/6RTbXTYbxbg4hHHwu12xdw"
+        }
+      ],
+      "duration_ms": 201770,
+      "name": "Ya No Te Buscar\u00e9",
+      "url": "https://open.spotify.com/track/6E8U6npA6kUV8JoVyoI1KC"
+    },
+    {
+      "added_at": "2026-12-11 06:00:38",
+      "album": {
+        "name": "Quiza",
+        "url": "https://open.spotify.com/album/5HgowRCnKEicaOvyWlbnSf"
+      },
+      "artists": [
+        {
+          "name": "Alteza Norte\u00f1a de San Luis Potos\u00ed",
+          "url": "https://open.spotify.com/artist/3GbcliLmA8ntUk64KzOO1G"
+        }
+      ],
+      "duration_ms": 157671,
+      "name": "Quiza",
+      "url": "https://open.spotify.com/track/0pO1ffAV3SYXwcu8wfrEDQ"
+    },
+    {
+      "added_at": "2026-12-11 06:00:38",
+      "album": {
+        "name": "Mistletoe",
+        "url": "https://open.spotify.com/album/0xo1ewcPDx3h3n0LTaRZ8c"
+      },
+      "artists": [
+        {
+          "name": "Estrategia Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/4vIk33tlQ0uZrRguQxhwcO"
+        }
+      ],
+      "duration_ms": 190506,
+      "name": "Mistletoe",
+      "url": "https://open.spotify.com/track/29rIq5ySr8aXdkjoBmjZTd"
+    },
+    {
+      "added_at": "2026-12-11 06:00:38",
+      "album": {
+        "name": "Nuestra Noche",
+        "url": "https://open.spotify.com/album/5o3dlbMkW6TJrCIT3gkFzf"
+      },
+      "artists": [
+        {
+          "name": "Antonio Cerda",
+          "url": "https://open.spotify.com/artist/6IL1ygeul6zc8iu4ul4sOu"
+        },
+        {
+          "name": "La Zenda Norte\u00f1a",
+          "url": "https://open.spotify.com/artist/01brs471Oes6kMnkVJBfGG"
+        }
+      ],
+      "duration_ms": 168504,
+      "name": "Nuestra Noche",
+      "url": "https://open.spotify.com/track/6rslUgUfn6WRgKEXl8RolE"
+    },
+    {
+      "added_at": "2026-12-11 06:00:38",
+      "album": {
+        "name": "Margarita",
+        "url": "https://open.spotify.com/album/7DsnjpKx0xV0LJSxKfAHZM"
+      },
+      "artists": [
+        {
+          "name": "Los Del North Texas",
+          "url": "https://open.spotify.com/artist/55UZ2MKN6ATq3tQcA9XCHE"
+        }
+      ],
+      "duration_ms": 188491,
+      "name": "Margarita",
+      "url": "https://open.spotify.com/track/0idi3R1RFiOaXiXszEKNEC"
+    },
     {
       "added_at": "2026-10-23 06:00:35",
       "album": {
@@ -75,22 +175,6 @@
       "duration_ms": 223034,
       "name": "Seremos - Live",
       "url": "https://open.spotify.com/track/5jB3zsNW3hiEDFT4fovdCl"
-    },
-    {
-      "added_at": "2026-10-23 06:00:35",
-      "album": {
-        "name": "Por Tus Amores Juanita (En Vivo)",
-        "url": "https://open.spotify.com/album/7BuceWvTrbVvf7o4B75d4c"
-      },
-      "artists": [
-        {
-          "name": "Keith Nieto",
-          "url": "https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p"
-        }
-      ],
-      "duration_ms": 206894,
-      "name": "Por Tus Amores Juanita - En Vivo",
-      "url": "https://open.spotify.com/track/6oo8Bwdi51XQFl7E7oK209"
     },
     {
       "added_at": "2026-10-23 06:00:35",
@@ -215,22 +299,6 @@
     {
       "added_at": "2026-10-23 06:00:35",
       "album": {
-        "name": "INNOVACI\u00d3N",
-        "url": "https://open.spotify.com/album/0JGaftlxzNCXZZjrwsjEw1"
-      },
-      "artists": [
-        {
-          "name": "Los Del North Texas",
-          "url": "https://open.spotify.com/artist/55UZ2MKN6ATq3tQcA9XCHE"
-        }
-      ],
-      "duration_ms": 175240,
-      "name": "ELLA",
-      "url": "https://open.spotify.com/track/2rk85MqkJmJHHWadZA3UlL"
-    },
-    {
-      "added_at": "2026-10-23 06:00:35",
-      "album": {
         "name": "La Ladrona (Tribal)",
         "url": "https://open.spotify.com/album/5YLMcWH53tw6Fxd8bpdM1h"
       },
@@ -261,22 +329,6 @@
       "url": "https://open.spotify.com/track/31caXEZMAiXGmVgTY7NCHn"
     },
     {
-      "added_at": "2026-10-23 06:00:35",
-      "album": {
-        "name": "M\u00ednimo",
-        "url": "https://open.spotify.com/album/741xNc6tplLs7HHK86sZTs"
-      },
-      "artists": [
-        {
-          "name": "Los de la Marka",
-          "url": "https://open.spotify.com/artist/0p6PG9EBHMF1JmPda9dg9y"
-        }
-      ],
-      "duration_ms": 169605,
-      "name": "Contesta",
-      "url": "https://open.spotify.com/track/1WTl2kuLm1TgZ6nXXE09xO"
-    },
-    {
       "added_at": "2026-09-04 06:00:40",
       "album": {
         "name": "La canci\u00f3n del beso \u00e1rabe",
@@ -291,22 +343,6 @@
       "duration_ms": 176111,
       "name": "La canci\u00f3n del beso \u00e1rabe",
       "url": "https://open.spotify.com/track/0ukSGcOsxjKKvK5afPFgQ1"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
-        "name": "Desleal",
-        "url": "https://open.spotify.com/album/7uvm9jAxiCBbI38VZJQH9D"
-      },
-      "artists": [
-        {
-          "name": "Grupo Inercia de R\u00edo Grande Zacatecas",
-          "url": "https://open.spotify.com/artist/6kp4mfSfXha3KTlQ8XDmkd"
-        }
-      ],
-      "duration_ms": 179353,
-      "name": "Desleal",
-      "url": "https://open.spotify.com/track/3TeKPgz2FObind24OTZsdM"
     },
     {
       "added_at": "2026-09-04 06:00:40",
@@ -343,22 +379,6 @@
       "duration_ms": 173975,
       "name": "Te Ves Tan Bien",
       "url": "https://open.spotify.com/track/2jQSAAik7RO3EGv0YeJtXV"
-    },
-    {
-      "added_at": "2026-10-23 06:00:35",
-      "album": {
-        "name": "Una Noche (En Vivo Desde La FENAPO)",
-        "url": "https://open.spotify.com/album/1tnAiqTT81eyVkjOx3eMa1"
-      },
-      "artists": [
-        {
-          "name": "La Maquinaria Norte\u00f1a",
-          "url": "https://open.spotify.com/artist/7uGhSk7fVURjDaiXW1FSbL"
-        }
-      ],
-      "duration_ms": 182602,
-      "name": "Aventuras - En Vivo Desde La FENAPO",
-      "url": "https://open.spotify.com/track/3BaPtIsDH4lReS921sN62f"
     },
     {
       "added_at": "2026-09-04 06:00:40",
@@ -487,22 +507,6 @@
     {
       "added_at": "2026-09-04 06:00:40",
       "album": {
-        "name": "\u00bfC\u00f3mo Le Voy A Hacer?",
-        "url": "https://open.spotify.com/album/2Ocm32SZQ12fPpocNoIKyZ"
-      },
-      "artists": [
-        {
-          "name": "Conjunto Rienda Real",
-          "url": "https://open.spotify.com/artist/5N3AyFVEE8vJa7AZEl7nD3"
-        }
-      ],
-      "duration_ms": 177032,
-      "name": "\u00bfC\u00f3mo Le Voy A Hacer?",
-      "url": "https://open.spotify.com/track/1wseArVMD9H4NU3dl2RxJs"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
         "name": "Cuando te vi",
         "url": "https://open.spotify.com/album/5H36rBeI86dn9t7I5aIIfV"
       },
@@ -519,58 +523,6 @@
       "duration_ms": 150000,
       "name": "Cuando te vi",
       "url": "https://open.spotify.com/track/6SYo6CYaZrzqKiimPr7ycb"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
-        "name": "Y M\u00e1s Te Estoy Queriendo (Live Session)",
-        "url": "https://open.spotify.com/album/2y6IPxD4wdMwJYYJusrY1N"
-      },
-      "artists": [
-        {
-          "name": "Los Hermanos Chairez",
-          "url": "https://open.spotify.com/artist/2FKz4R9R1rislfgOah34kv"
-        }
-      ],
-      "duration_ms": 184665,
-      "name": "Y M\u00e1s Te Estoy Queriendo - Live Session",
-      "url": "https://open.spotify.com/track/5rpskcVJBiWZiXaCxQpFRt"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
-        "name": "FACKIT",
-        "url": "https://open.spotify.com/album/6V2T2UcQfFL2LgPImXIqXL"
-      },
-      "artists": [
-        {
-          "name": "La Maquinaria Norte\u00f1a",
-          "url": "https://open.spotify.com/artist/7uGhSk7fVURjDaiXW1FSbL"
-        },
-        {
-          "name": "Keith Nieto",
-          "url": "https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p"
-        }
-      ],
-      "duration_ms": 162922,
-      "name": "El Amor Nos Gana",
-      "url": "https://open.spotify.com/track/2usub9ZYULGp9flVwiV9rx"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
-        "name": "Sed\u00faceme",
-        "url": "https://open.spotify.com/album/5MsmolKgYmtyC6ZhwOFFEZ"
-      },
-      "artists": [
-        {
-          "name": "Jonatan Sanchez",
-          "url": "https://open.spotify.com/artist/4RBmbtdnz7QK9ddu4CWz1L"
-        }
-      ],
-      "duration_ms": 221596,
-      "name": "Sed\u00faceme",
-      "url": "https://open.spotify.com/track/3JPPq8FtQsQojTi1gCcgeY"
     },
     {
       "added_at": "2026-10-23 06:00:35",
@@ -1003,22 +955,6 @@
     {
       "added_at": "2026-09-04 06:00:40",
       "album": {
-        "name": "A\u00fan Vives T\u00fa",
-        "url": "https://open.spotify.com/album/4JazYuzaN7sHYmXzhreTyL"
-      },
-      "artists": [
-        {
-          "name": "La Reunion Nortena",
-          "url": "https://open.spotify.com/artist/554Ew2NdutSKKljCiK3s3n"
-        }
-      ],
-      "duration_ms": 211291,
-      "name": "A\u00fan Vives T\u00fa",
-      "url": "https://open.spotify.com/track/4WfaakRxGEpRTrUy5eFSTE"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
         "name": "\u00bfC\u00f3mo Te Va Mi Amor?",
         "url": "https://open.spotify.com/album/23aXDAB6nd22S01mxexaDs"
       },
@@ -1199,22 +1135,6 @@
       "duration_ms": 189120,
       "name": "\u00bfQu\u00e9 Pasar\u00e1 Ma\u00f1ana?",
       "url": "https://open.spotify.com/track/3sHxsVpiib6QOEIdIByHHm"
-    },
-    {
-      "added_at": "2026-09-04 06:00:40",
-      "album": {
-        "name": "PAM, PAM",
-        "url": "https://open.spotify.com/album/2qQkdL9uC7jZpc0Rqt7d5D"
-      },
-      "artists": [
-        {
-          "name": "Conjunto Amanecer",
-          "url": "https://open.spotify.com/artist/0wCyyn2rUtk96O0ZBzgM33"
-        }
-      ],
-      "duration_ms": 151136,
-      "name": "PAM, PAM",
-      "url": "https://open.spotify.com/track/1CHhDIX9xfMgrMDDKjWsmG"
     },
     {
       "added_at": "2026-09-04 06:00:40",

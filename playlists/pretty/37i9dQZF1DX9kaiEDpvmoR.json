@@ -1,31 +1,47 @@
 {
   "description": "Aktuell musik med etablerade och intressanta artister. ",
-  "num_followers": 93654,
+  "num_followers": 93659,
   "original_name": "Aktuellt",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADSJEY53E5HI4BL4Y7QNxqp+Ztpu",
+  "snapshot_id": "AAAAACsRUs8sGDZCjTfIUMgr4+KYXA8l",
   "tracks": [
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "TRE MINUTER TILL",
-        "url": "https://open.spotify.com/album/1CGJModO9zIuRGnjgmiJPb"
+        "name": "Dennis jag saknar dig",
+        "url": "https://open.spotify.com/album/56gkINo3aP5VqYkl0cZM0R"
       },
       "artists": [
         {
-          "name": "Petra Marklund",
-          "url": "https://open.spotify.com/artist/2ZX1rncu0C7WOuSFC1aEbh"
+          "name": "Korslagda",
+          "url": "https://open.spotify.com/artist/7uW0TRg4ie6mixKsuLEuAv"
         }
       ],
-      "duration_ms": 222225,
-      "name": "TRE MINUTER TILL",
-      "url": "https://open.spotify.com/track/21yCCFqQQEJ4kFgCztHHMQ"
+      "duration_ms": 262899,
+      "name": "Dennis jag saknar dig",
+      "url": "https://open.spotify.com/track/1Zz3d9vrP4BW8EFebHOiqm"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Hiraeth",
+        "url": "https://open.spotify.com/album/57T4Exy2NOyyYBXJdNpUzA"
+      },
+      "artists": [
+        {
+          "name": "Joakim Berg",
+          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
+        }
+      ],
+      "duration_ms": 269986,
+      "name": "N\u00e4r hon ler",
+      "url": "https://open.spotify.com/track/3ECtZbuJi5KKgF0tzkGelb"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Need Your Love",
         "url": "https://open.spotify.com/album/3UZVtXHg8FsA3Y9H1S1NbI"
@@ -41,23 +57,7 @@
       "url": "https://open.spotify.com/track/3FK9wVJHNdJhqVPbIcoZsn"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Porslin - Live p\u00e5 Scandinavium",
-        "url": "https://open.spotify.com/album/0OE1IqBEnutC8piq2iACSf"
-      },
-      "artists": [
-        {
-          "name": "Miss Li",
-          "url": "https://open.spotify.com/artist/04HqRx07Bv9gh7rsrMTqs7"
-        }
-      ],
-      "duration_ms": 255700,
-      "name": "Porslin - Live p\u00e5 Scandinavium",
-      "url": "https://open.spotify.com/track/0IPYlFnqmw3TfhN3FGdyiS"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Everything Under The Sun",
         "url": "https://open.spotify.com/album/09VHUtGwNd9PR9eiRAnrDv"
@@ -73,23 +73,31 @@
       "url": "https://open.spotify.com/track/5XXXFERLsHPaaO4TI4KC8b"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Ompa Lompa",
-        "url": "https://open.spotify.com/album/7vDiObsuneGZ9M9zHlQE7s"
+        "name": "Din tid kommer (Stockholms Gossk\u00f6r)",
+        "url": "https://open.spotify.com/album/0QY3AymR2Yx0XOzflj5dJz"
       },
       "artists": [
         {
-          "name": "Arvid Nero",
-          "url": "https://open.spotify.com/artist/3f0ldp5c4bOfR1zVcaFYew"
+          "name": "Stockholms Gossk\u00f6r",
+          "url": "https://open.spotify.com/artist/0FWDPRCjH6e0oDkBiHVlBH"
+        },
+        {
+          "name": "H\u00e5kan Hellstr\u00f6m",
+          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
+        },
+        {
+          "name": "Otto Knows",
+          "url": "https://open.spotify.com/artist/5fahUm8t5c0GIdeTq0ZaG8"
         }
       ],
-      "duration_ms": 186863,
-      "name": "Ompa Lompa",
-      "url": "https://open.spotify.com/track/2MBlgQaha3XpeEySlvAY2d"
+      "duration_ms": 246186,
+      "name": "Din tid kommer (Stockholms Gossk\u00f6r)",
+      "url": "https://open.spotify.com/track/1NgxLvJFM91dBYUsxSva8O"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "The Greatest Show On Earth",
         "url": "https://open.spotify.com/album/1QUyNWLkJ8tEaYuxBCagCb"
@@ -105,23 +113,23 @@
       "url": "https://open.spotify.com/track/1nuMwM4FenyuzMbcmx6Lxk"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Ska nya r\u00f6ster sjunga",
-        "url": "https://open.spotify.com/album/6VAeYr88or8Ji0eZGZwqGp"
+        "name": "TRE MINUTER TILL",
+        "url": "https://open.spotify.com/album/1CGJModO9zIuRGnjgmiJPb"
       },
       "artists": [
         {
-          "name": "Th\u00e5str\u00f6m",
-          "url": "https://open.spotify.com/artist/2PBhJmRqee1QAyQU2kBu1H"
+          "name": "Petra Marklund",
+          "url": "https://open.spotify.com/artist/2ZX1rncu0C7WOuSFC1aEbh"
         }
       ],
-      "duration_ms": 249013,
-      "name": "Hon kommer \u00f6ver \u00e4ngarna",
-      "url": "https://open.spotify.com/track/7ehSXZW5K4LPacE7jfHuRv"
+      "duration_ms": 222225,
+      "name": "TRE MINUTER TILL",
+      "url": "https://open.spotify.com/track/21yCCFqQQEJ4kFgCztHHMQ"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "My Whole World",
         "url": "https://open.spotify.com/album/5J4m4brX6zUdVXeQbSpFpe"
@@ -137,7 +145,7 @@
       "url": "https://open.spotify.com/track/2tfc81XZfVReM0kYQqv7o3"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Bonjour, Pardon, Merci",
         "url": "https://open.spotify.com/album/02QlnQYs9hya4kAG0Zw0jJ"
@@ -153,23 +161,23 @@
       "url": "https://open.spotify.com/track/2jAXPXIejP3yz5mUtZLkOX"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Bakom oss bara dimma",
-        "url": "https://open.spotify.com/album/4lGirLEjaDsZzYjpIItB9Y"
+        "name": "Porslin - Live p\u00e5 Scandinavium",
+        "url": "https://open.spotify.com/album/0OE1IqBEnutC8piq2iACSf"
       },
       "artists": [
         {
-          "name": "H\u00e5kan Hellstr\u00f6m",
-          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
+          "name": "Miss Li",
+          "url": "https://open.spotify.com/artist/04HqRx07Bv9gh7rsrMTqs7"
         }
       ],
-      "duration_ms": 249812,
-      "name": "Bakom oss bara dimma (Filmversion fr\u00e5n J\u00e4vla karlar)",
-      "url": "https://open.spotify.com/track/2EfcQOJiJBtoN4zYghioen"
+      "duration_ms": 255700,
+      "name": "Porslin - Live p\u00e5 Scandinavium",
+      "url": "https://open.spotify.com/track/0IPYlFnqmw3TfhN3FGdyiS"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Silencio",
         "url": "https://open.spotify.com/album/4Hl2KEhHL8HVL9fWlcbWBB"
@@ -185,23 +193,23 @@
       "url": "https://open.spotify.com/track/6eVoCbEtFjzfYeWJjkD3gP"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Look At You",
-        "url": "https://open.spotify.com/album/3S2u5fv2cIUi8a3ByngJ5G"
+        "name": "Ska nya r\u00f6ster sjunga",
+        "url": "https://open.spotify.com/album/6VAeYr88or8Ji0eZGZwqGp"
       },
       "artists": [
         {
-          "name": "Ellen Krauss",
-          "url": "https://open.spotify.com/artist/1hY6WSJRQy3FPTnmprOBVh"
+          "name": "Th\u00e5str\u00f6m",
+          "url": "https://open.spotify.com/artist/2PBhJmRqee1QAyQU2kBu1H"
         }
       ],
-      "duration_ms": 143502,
-      "name": "Look At You",
-      "url": "https://open.spotify.com/track/1cwsPU0nmZE7fllF580Xdt"
+      "duration_ms": 249013,
+      "name": "Hon kommer \u00f6ver \u00e4ngarna",
+      "url": "https://open.spotify.com/track/7ehSXZW5K4LPacE7jfHuRv"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "\u00c4r det h\u00e4r det \u00e4r party",
         "url": "https://open.spotify.com/album/5f6dKBzjWA6S1anxk4wW58"
@@ -217,7 +225,23 @@
       "url": "https://open.spotify.com/track/3LUv3ZP70kKfDx9ui4mF2f"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Look At You",
+        "url": "https://open.spotify.com/album/3S2u5fv2cIUi8a3ByngJ5G"
+      },
+      "artists": [
+        {
+          "name": "Ellen Krauss",
+          "url": "https://open.spotify.com/artist/1hY6WSJRQy3FPTnmprOBVh"
+        }
+      ],
+      "duration_ms": 143502,
+      "name": "Look At You",
+      "url": "https://open.spotify.com/track/1cwsPU0nmZE7fllF580Xdt"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Superlim & silvertejp",
         "url": "https://open.spotify.com/album/6jZHjCPFSxmbsCWUo4FxVm"
@@ -237,7 +261,7 @@
       "url": "https://open.spotify.com/track/5lOGSH8HAnmJlvwnVFBa1s"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Who You Callin' Crazy",
         "url": "https://open.spotify.com/album/3a3jw6AMMrGQDnuPq2Y8jQ"
@@ -253,7 +277,7 @@
       "url": "https://open.spotify.com/track/6ObNPmAOuQRDekdah3BZQk"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Street Of Dreams",
         "url": "https://open.spotify.com/album/1ivlBe4lilutfAmOoQWxxS"
@@ -269,7 +293,7 @@
       "url": "https://open.spotify.com/track/70X6SFkjCUZ0nRBUGXddTn"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Your Favorite Toy",
         "url": "https://open.spotify.com/album/5qKZaYgZJakL0qIE1kKgSJ"
@@ -285,7 +309,7 @@
       "url": "https://open.spotify.com/track/1N8fvq9XcxxpRdGydlSqC1"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "L\u00e4ngtan till v\u00e5ren",
         "url": "https://open.spotify.com/album/6OFxTZikOMONn2rlBXbmJW"
@@ -301,7 +325,7 @@
       "url": "https://open.spotify.com/track/21yl33grFUgtUVt7KjdAkR"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "H\u00f6gsbo Riviera",
         "url": "https://open.spotify.com/album/2aBTX786uODU6398tiT9F9"
@@ -317,7 +341,7 @@
       "url": "https://open.spotify.com/track/5GgwN0GRRi3z7uftDPS5MK"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Foreign Tongues",
         "url": "https://open.spotify.com/album/6jfU2DEetUUo8nmxrzwkhc"
@@ -333,7 +357,7 @@
       "url": "https://open.spotify.com/track/2NxvINbGnBMtcphlpX3UDE"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Dansons",
         "url": "https://open.spotify.com/album/18y0UlYOveexsqLeSswHG5"
@@ -349,7 +373,7 @@
       "url": "https://open.spotify.com/track/7qRK8GXzeSjfOOjDASmXs8"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Iconic",
         "url": "https://open.spotify.com/album/0HgLE4fEcT5oFPbMRF4Ej3"
@@ -365,7 +389,7 @@
       "url": "https://open.spotify.com/track/5FjvINvxiM03aNN7o1nUVc"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Lonely by Another Name",
         "url": "https://open.spotify.com/album/7zGuV7WxIznZ5dxithXlvN"
@@ -381,7 +405,7 @@
       "url": "https://open.spotify.com/track/2QXjZJP4MBo3EnM8HK8lOP"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Streets of Minneapolis (Radio Mix)",
         "url": "https://open.spotify.com/album/5fto6noZ6cH98MASeDxMed"
@@ -397,7 +421,7 @@
       "url": "https://open.spotify.com/track/6AtgHxdvghUjcjdPX1VhWN"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Easter Lily EP",
         "url": "https://open.spotify.com/album/1DY06ZzIoHYFQ83jPfm9aF"
@@ -413,7 +437,7 @@
       "url": "https://open.spotify.com/track/1fbIlgO7EgYsDzk3r3uRz2"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Glasshouse",
         "url": "https://open.spotify.com/album/5y6ilMb7yPnyeF1kTrZl36"
@@ -433,7 +457,7 @@
       "url": "https://open.spotify.com/track/3igailADWMRi9mHKiv7Xo2"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Miracle",
         "url": "https://open.spotify.com/album/5WFkoeD18MlAtIPCPWULZa"
@@ -449,7 +473,7 @@
       "url": "https://open.spotify.com/track/6wTYe0HC4MIpNpjuxX9R5E"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Days We Left Behind",
         "url": "https://open.spotify.com/album/2OoaCsbD9saV4x6LRh73gY"
@@ -465,7 +489,7 @@
       "url": "https://open.spotify.com/track/3kiOcEPP4WyssVslhHSL7A"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "tutto passa",
         "url": "https://open.spotify.com/album/5BwuWUXizujBSicrDPbEzz"
@@ -481,7 +505,7 @@
       "url": "https://open.spotify.com/track/3nzrTBdDYoy7OBVlRcSoa3"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Arkadien",
         "url": "https://open.spotify.com/album/2PGQIDyU2gv1Zlm51Huh8h"
@@ -497,7 +521,7 @@
       "url": "https://open.spotify.com/track/5x7C2GUAvBfd4s1P33dgRc"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "What Love Is",
         "url": "https://open.spotify.com/album/3iKB1YRZqrO6YVeEnNGaAm"
@@ -513,7 +537,7 @@
       "url": "https://open.spotify.com/track/6nliQtmwAzeEXnynfX6TNf"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "The Best",
         "url": "https://open.spotify.com/album/5wjfDqEmIWfst84JhCDqbk"
@@ -529,7 +553,7 @@
       "url": "https://open.spotify.com/track/6F5ZmNzsrApPjgoGQnnQs4"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "The Kiss",
         "url": "https://open.spotify.com/album/7iRKKi7ffTXgwb94K3qBze"
@@ -545,7 +569,7 @@
       "url": "https://open.spotify.com/track/4C9hsJRqrkTn1BO8rAZJv9"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Leva f\u00f6r alltid (Sveriges officiella VM-l\u00e5t 2026)",
         "url": "https://open.spotify.com/album/4eBwT9tto4VD3x0wvI4hCg"
@@ -561,7 +585,7 @@
       "url": "https://open.spotify.com/track/29LodsetZFyeTG00AJUoJz"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Framtiden som aldrig blev av",
         "url": "https://open.spotify.com/album/2ydJbEdyPq7pPoJhBUcHC0"
@@ -577,7 +601,7 @@
       "url": "https://open.spotify.com/track/2qf4HEGKdkQzrUK0jAgxnV"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Bar N\u00eemes - Primi",
         "url": "https://open.spotify.com/album/06AGXEqbJ1UENdFc72MHwt"
@@ -593,23 +617,7 @@
       "url": "https://open.spotify.com/track/7owM8j72H8DL82iaeKWzfQ"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Farsans Lilla Anneli",
-        "url": "https://open.spotify.com/album/5PLPDDZeVUpa2jSmcIE72B"
-      },
-      "artists": [
-        {
-          "name": "HOFFMAESTRO",
-          "url": "https://open.spotify.com/artist/6hL8IlB7tKuRiqChLyEJGr"
-        }
-      ],
-      "duration_ms": 180213,
-      "name": "Farsans Lilla Anneli",
-      "url": "https://open.spotify.com/track/4MqDDf2TgZQcJBjFIq8Iqd"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Ain't Built For Leaving",
         "url": "https://open.spotify.com/album/0PKcL6pMkHUV8SxxcefHL9"
@@ -625,7 +633,23 @@
       "url": "https://open.spotify.com/track/0ENM2AleJ8dzdYrYar0jPA"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Farsans Lilla Anneli",
+        "url": "https://open.spotify.com/album/5PLPDDZeVUpa2jSmcIE72B"
+      },
+      "artists": [
+        {
+          "name": "HOFFMAESTRO",
+          "url": "https://open.spotify.com/artist/6hL8IlB7tKuRiqChLyEJGr"
+        }
+      ],
+      "duration_ms": 180213,
+      "name": "Farsans Lilla Anneli",
+      "url": "https://open.spotify.com/track/4MqDDf2TgZQcJBjFIq8Iqd"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Farsans h\u00e4nder",
         "url": "https://open.spotify.com/album/2sc5mcCEfmeKSjBxziE6Uz"
@@ -641,7 +665,7 @@
       "url": "https://open.spotify.com/track/5Q6hZUb0wqqasN62P0N3wD"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Moderna tider",
         "url": "https://open.spotify.com/album/1d3a5sjYx3iiaDffKC1BJl"
@@ -657,7 +681,7 @@
       "url": "https://open.spotify.com/track/1TR2P4Q2GeMdQd3EBQL9zZ"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Potatisl\u00e5ten",
         "url": "https://open.spotify.com/album/3XQrZRQ3RbvkinNLcbpIZf"
@@ -673,23 +697,23 @@
       "url": "https://open.spotify.com/track/4qxLriw41OHdEa6HaDwFf9"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "I Thought We Were the Same",
-        "url": "https://open.spotify.com/album/0hKPCLMN5IS0x6WnvaE9fw"
+        "name": "Blau Hajmel",
+        "url": "https://open.spotify.com/album/3DIvFNXorFGjJEJ4A0aTDL"
       },
       "artists": [
         {
-          "name": "Ane Brun",
-          "url": "https://open.spotify.com/artist/2L3kwZFd16zjHz9a5kEPAm"
+          "name": "Moonica Mac",
+          "url": "https://open.spotify.com/artist/4EeCKtQAywZzC578wwGp1n"
         }
       ],
-      "duration_ms": 180513,
-      "name": "Shock Treatment",
-      "url": "https://open.spotify.com/track/1415LHNNQk0H9QxA1czv9q"
+      "duration_ms": 250725,
+      "name": "Blau hajmel",
+      "url": "https://open.spotify.com/track/2ReNW98lO8s37jZvETSlMA"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "P\u00e5 egna ben (feat. Carola)",
         "url": "https://open.spotify.com/album/3JbjxrypmK5nXtxo5Qco3U"
@@ -709,7 +733,23 @@
       "url": "https://open.spotify.com/track/6hZlxqZfxucXVRs3lZRhju"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "I Thought We Were the Same",
+        "url": "https://open.spotify.com/album/0hKPCLMN5IS0x6WnvaE9fw"
+      },
+      "artists": [
+        {
+          "name": "Ane Brun",
+          "url": "https://open.spotify.com/artist/2L3kwZFd16zjHz9a5kEPAm"
+        }
+      ],
+      "duration_ms": 180513,
+      "name": "Shock Treatment",
+      "url": "https://open.spotify.com/track/1415LHNNQk0H9QxA1czv9q"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "S\u00e5 l\u00e4tt",
         "url": "https://open.spotify.com/album/69xPHVyPT1C0V6kvB00K9g"
@@ -725,107 +765,7 @@
       "url": "https://open.spotify.com/track/0FTLZJk8x9qJrI7Dgwotr9"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Blau Hajmel",
-        "url": "https://open.spotify.com/album/3DIvFNXorFGjJEJ4A0aTDL"
-      },
-      "artists": [
-        {
-          "name": "Moonica Mac",
-          "url": "https://open.spotify.com/artist/4EeCKtQAywZzC578wwGp1n"
-        }
-      ],
-      "duration_ms": 250725,
-      "name": "Blau hajmel",
-      "url": "https://open.spotify.com/track/2ReNW98lO8s37jZvETSlMA"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Solen",
-        "url": "https://open.spotify.com/album/0CYBceyCn54dpx1hOwLhUf"
-      },
-      "artists": [
-        {
-          "name": "Yukimi",
-          "url": "https://open.spotify.com/artist/2T87tqNRh6ZRDPw0qj2ZGo"
-        },
-        {
-          "name": "Little Dragon",
-          "url": "https://open.spotify.com/artist/6Tyzp9KzpiZ04DABQoedps"
-        }
-      ],
-      "duration_ms": 190413,
-      "name": "Solen",
-      "url": "https://open.spotify.com/track/6bjkdtQ8CD9zil8oXEsSeF"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "V\u00e4lkommen hem",
-        "url": "https://open.spotify.com/album/5xa9ItPBGEmhciNBLU9Vyp"
-      },
-      "artists": [
-        {
-          "name": "Seinabo Sey",
-          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
-        }
-      ],
-      "duration_ms": 198796,
-      "name": "Sagolik",
-      "url": "https://open.spotify.com/track/24oAjahzc5cQkZV6k22qvZ"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Kontrollen & f\u00f6rlusten av den",
-        "url": "https://open.spotify.com/album/7JPUfsQrBO9S6Z6vY9PcI7"
-      },
-      "artists": [
-        {
-          "name": "Den svenska bj\u00f6rnstammen",
-          "url": "https://open.spotify.com/artist/0NyrvUybTePmsuED5vZi4G"
-        }
-      ],
-      "duration_ms": 183749,
-      "name": "Kontrollen & f\u00f6rlusten av den",
-      "url": "https://open.spotify.com/track/3N7nomr3lQ8x9GPMVYSbKf"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Waste Your Love",
-        "url": "https://open.spotify.com/album/1GqD0bu8057H5RIbVuQEui"
-      },
-      "artists": [
-        {
-          "name": "Sanna Nielsen",
-          "url": "https://open.spotify.com/artist/3PvEhkL4pgu9glR6yOlYKK"
-        }
-      ],
-      "duration_ms": 173000,
-      "name": "Waste Your Love",
-      "url": "https://open.spotify.com/track/4bm0u48rIv7Ezj25lEkevq"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Himlen \u00e4r oskyldigt bl\u00e5",
-        "url": "https://open.spotify.com/album/2YeDXQKCSMPg9H1j244Wwl"
-      },
-      "artists": [
-        {
-          "name": "Oskar Linnros",
-          "url": "https://open.spotify.com/artist/3E8Mx37sikkaFoX5DRecLi"
-        }
-      ],
-      "duration_ms": 262644,
-      "name": "Himlen \u00e4r oskyldigt bl\u00e5",
-      "url": "https://open.spotify.com/track/1hYwe6tTSED5oiZoUaH0b6"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Vann du livet?",
         "url": "https://open.spotify.com/album/51zCJ9ZtvJBNer1IhhzGb3"
@@ -849,7 +789,107 @@
       "url": "https://open.spotify.com/track/7Aba1eJrqLrAP4NlMAvwK0"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "V\u00e4lkommen hem",
+        "url": "https://open.spotify.com/album/5xa9ItPBGEmhciNBLU9Vyp"
+      },
+      "artists": [
+        {
+          "name": "Seinabo Sey",
+          "url": "https://open.spotify.com/artist/4X0v8sFoDZ6rIfkeOeVm2i"
+        }
+      ],
+      "duration_ms": 198796,
+      "name": "Sagolik",
+      "url": "https://open.spotify.com/track/24oAjahzc5cQkZV6k22qvZ"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Kontrollen & f\u00f6rlusten av den",
+        "url": "https://open.spotify.com/album/7JPUfsQrBO9S6Z6vY9PcI7"
+      },
+      "artists": [
+        {
+          "name": "Den svenska bj\u00f6rnstammen",
+          "url": "https://open.spotify.com/artist/0NyrvUybTePmsuED5vZi4G"
+        }
+      ],
+      "duration_ms": 183749,
+      "name": "Kontrollen & f\u00f6rlusten av den",
+      "url": "https://open.spotify.com/track/3N7nomr3lQ8x9GPMVYSbKf"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Waste Your Love",
+        "url": "https://open.spotify.com/album/1GqD0bu8057H5RIbVuQEui"
+      },
+      "artists": [
+        {
+          "name": "Sanna Nielsen",
+          "url": "https://open.spotify.com/artist/3PvEhkL4pgu9glR6yOlYKK"
+        }
+      ],
+      "duration_ms": 173000,
+      "name": "Waste Your Love",
+      "url": "https://open.spotify.com/track/4bm0u48rIv7Ezj25lEkevq"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Himlen \u00e4r oskyldigt bl\u00e5",
+        "url": "https://open.spotify.com/album/2YeDXQKCSMPg9H1j244Wwl"
+      },
+      "artists": [
+        {
+          "name": "Oskar Linnros",
+          "url": "https://open.spotify.com/artist/3E8Mx37sikkaFoX5DRecLi"
+        }
+      ],
+      "duration_ms": 262644,
+      "name": "Himlen \u00e4r oskyldigt bl\u00e5",
+      "url": "https://open.spotify.com/track/1hYwe6tTSED5oiZoUaH0b6"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Solen",
+        "url": "https://open.spotify.com/album/0CYBceyCn54dpx1hOwLhUf"
+      },
+      "artists": [
+        {
+          "name": "Yukimi",
+          "url": "https://open.spotify.com/artist/2T87tqNRh6ZRDPw0qj2ZGo"
+        },
+        {
+          "name": "Little Dragon",
+          "url": "https://open.spotify.com/artist/6Tyzp9KzpiZ04DABQoedps"
+        }
+      ],
+      "duration_ms": 190413,
+      "name": "Solen",
+      "url": "https://open.spotify.com/track/6bjkdtQ8CD9zil8oXEsSeF"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Bakom oss bara dimma",
+        "url": "https://open.spotify.com/album/4lGirLEjaDsZzYjpIItB9Y"
+      },
+      "artists": [
+        {
+          "name": "H\u00e5kan Hellstr\u00f6m",
+          "url": "https://open.spotify.com/artist/3H7Ez7cwaYw4L3ELy4v3Lc"
+        }
+      ],
+      "duration_ms": 249812,
+      "name": "Bakom oss bara dimma (Filmversion fr\u00e5n J\u00e4vla karlar)",
+      "url": "https://open.spotify.com/track/2EfcQOJiJBtoN4zYghioen"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Arg och frustrerad",
         "url": "https://open.spotify.com/album/0kEE2525KmF0rxNuAsaaDn"
@@ -865,7 +905,7 @@
       "url": "https://open.spotify.com/track/3AJTFCvjpsMSk0XB85dUp0"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "MITT HJ\u00c4RTA EN REBELL",
         "url": "https://open.spotify.com/album/2wSAeBhPk56MwhfaXhfePx"
@@ -881,23 +921,7 @@
       "url": "https://open.spotify.com/track/5vWwVISfokXhL3ZAK7Y5yj"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Noll personlig utveckling",
-        "url": "https://open.spotify.com/album/27s0zZKUi93wyJaGvx6h2J"
-      },
-      "artists": [
-        {
-          "name": "Jonas Lundqvist",
-          "url": "https://open.spotify.com/artist/5zGcn4MRRQ6nB88eyh9TX7"
-        }
-      ],
-      "duration_ms": 205673,
-      "name": "Kolm\u00e5rden",
-      "url": "https://open.spotify.com/track/6cnnQYWX1oe4pGabrvqxVg"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Det h\u00f6gsta ljud jag h\u00f6rt",
         "url": "https://open.spotify.com/album/3WYtGbzsy5rUpYKf7u9tlY"
@@ -913,7 +937,23 @@
       "url": "https://open.spotify.com/track/5r2KPAo67ayJ5CyDH6uhql"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Noll personlig utveckling",
+        "url": "https://open.spotify.com/album/27s0zZKUi93wyJaGvx6h2J"
+      },
+      "artists": [
+        {
+          "name": "Jonas Lundqvist",
+          "url": "https://open.spotify.com/artist/5zGcn4MRRQ6nB88eyh9TX7"
+        }
+      ],
+      "duration_ms": 205673,
+      "name": "Kolm\u00e5rden",
+      "url": "https://open.spotify.com/track/6cnnQYWX1oe4pGabrvqxVg"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Jealous Lover",
         "url": "https://open.spotify.com/album/7ubZyifk1IUlccV9qKsOoM"
@@ -929,7 +969,7 @@
       "url": "https://open.spotify.com/track/2W1okJYTmZtO70IRDGEFVu"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Home to Us",
         "url": "https://open.spotify.com/album/1FZqNQGtTdGPWyvkYCzgjP"
@@ -949,7 +989,7 @@
       "url": "https://open.spotify.com/track/6dG0y3fCXIc5rl56dhQfuX"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "En s\u00e5ng till modet",
         "url": "https://open.spotify.com/album/0phUs84n1MODY1e3lxUNJg"
@@ -965,7 +1005,7 @@
       "url": "https://open.spotify.com/track/5dmgYzNxEx0iNfGLMTbTyc"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Din S\u00e5ng",
         "url": "https://open.spotify.com/album/64vTKNWTHScWdFu6eG4LJr"
@@ -981,7 +1021,7 @@
       "url": "https://open.spotify.com/track/7z9yS76hKaktbg1cJieHQC"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Alien",
         "url": "https://open.spotify.com/album/1WeMx6SIhFCKkjSG2kVxVR"
@@ -1001,7 +1041,7 @@
       "url": "https://open.spotify.com/track/1Tsr6x9gUkkggXgLRtnO0f"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Eld fire fogo",
         "url": "https://open.spotify.com/album/3FvqIdXrAw1CSKnLqXwWDq"
@@ -1025,7 +1065,7 @@
       "url": "https://open.spotify.com/track/6bUjuJns2EqRNhAr9HTa96"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Jack & Coke",
         "url": "https://open.spotify.com/album/6DCsB2yLcHvzdolCVqAJpQ"
@@ -1041,7 +1081,23 @@
       "url": "https://open.spotify.com/track/3zXXeMCgfZKj7OHEzoCuqh"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Just n\u00e4r du trodde allt var \u00f6ver",
+        "url": "https://open.spotify.com/album/6BFhRkDiD2KnD8Iv6N4yC2"
+      },
+      "artists": [
+        {
+          "name": "Bo Kaspers Orkester",
+          "url": "https://open.spotify.com/artist/2VE6Ge0qFHrqDC6KG6ECJn"
+        }
+      ],
+      "duration_ms": 232869,
+      "name": "N\u00e5got vi beh\u00f6ver",
+      "url": "https://open.spotify.com/track/7xqxpjGvMlMYc5Cf4WCqaU"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Har du ocks\u00e5 k\u00e4nt den",
         "url": "https://open.spotify.com/album/7756xsFANOT1qnKlLIYojt"
@@ -1061,23 +1117,7 @@
       "url": "https://open.spotify.com/track/2EOs4OdGE2bfr3PalXWh3m"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Just n\u00e4r du trodde allt var \u00f6ver",
-        "url": "https://open.spotify.com/album/6BFhRkDiD2KnD8Iv6N4yC2"
-      },
-      "artists": [
-        {
-          "name": "Bo Kaspers Orkester",
-          "url": "https://open.spotify.com/artist/2VE6Ge0qFHrqDC6KG6ECJn"
-        }
-      ],
-      "duration_ms": 232869,
-      "name": "N\u00e5got vi beh\u00f6ver",
-      "url": "https://open.spotify.com/track/7xqxpjGvMlMYc5Cf4WCqaU"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Sciura",
         "url": "https://open.spotify.com/album/5ZXEMjNP17Sq4etVaWJWfP"
@@ -1093,7 +1133,7 @@
       "url": "https://open.spotify.com/track/2HvBHmIOIhK5BXQP1sbT2A"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Bron",
         "url": "https://open.spotify.com/album/6Um07e76S7DUZQCCIiOQrq"
@@ -1109,39 +1149,7 @@
       "url": "https://open.spotify.com/track/4KT53sRdagBGBXMFDiwb6K"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Closer",
-        "url": "https://open.spotify.com/album/1jYPzM2CSlHcKuf5OOGqbG"
-      },
-      "artists": [
-        {
-          "name": "Shout Out Louds",
-          "url": "https://open.spotify.com/artist/0UOrN3LNaKApiOSdvJiETl"
-        }
-      ],
-      "duration_ms": 246241,
-      "name": "Closer",
-      "url": "https://open.spotify.com/track/0RWObFtXnP27I1XHL7pc2a"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "All My Life",
-        "url": "https://open.spotify.com/album/1yz0XQiokSATLkqDCqgBnO"
-      },
-      "artists": [
-        {
-          "name": "Robbie Williams",
-          "url": "https://open.spotify.com/artist/2HcwFjNelS49kFbfvMxQYw"
-        }
-      ],
-      "duration_ms": 233026,
-      "name": "All My Life",
-      "url": "https://open.spotify.com/track/3E1R7Y8GnRHJcLPelaiiWI"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "More!",
         "url": "https://open.spotify.com/album/0AAhCDNL26bSYXcLnMjcaf"
@@ -1157,7 +1165,39 @@
       "url": "https://open.spotify.com/track/0Q3xlAwtGbNhqrDvHrozHk"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "All My Life",
+        "url": "https://open.spotify.com/album/1yz0XQiokSATLkqDCqgBnO"
+      },
+      "artists": [
+        {
+          "name": "Robbie Williams",
+          "url": "https://open.spotify.com/artist/2HcwFjNelS49kFbfvMxQYw"
+        }
+      ],
+      "duration_ms": 233026,
+      "name": "All My Life",
+      "url": "https://open.spotify.com/track/3E1R7Y8GnRHJcLPelaiiWI"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Closer",
+        "url": "https://open.spotify.com/album/1jYPzM2CSlHcKuf5OOGqbG"
+      },
+      "artists": [
+        {
+          "name": "Shout Out Louds",
+          "url": "https://open.spotify.com/artist/0UOrN3LNaKApiOSdvJiETl"
+        }
+      ],
+      "duration_ms": 246241,
+      "name": "Closer",
+      "url": "https://open.spotify.com/track/0RWObFtXnP27I1XHL7pc2a"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Can't Frame the Moonlight",
         "url": "https://open.spotify.com/album/6D3Pzr2mWkMoMVSBf0RUWP"
@@ -1177,39 +1217,7 @@
       "url": "https://open.spotify.com/track/0o7TU4ysA7q39FChpwVv0G"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "F\u00f6rbannad",
-        "url": "https://open.spotify.com/album/56JsPGMWUICFmcAgtUTQAF"
-      },
-      "artists": [
-        {
-          "name": "Clara Klingenstr\u00f6m",
-          "url": "https://open.spotify.com/artist/3tl4Gc5RItD9lE6MJZGhLg"
-        }
-      ],
-      "duration_ms": 155409,
-      "name": "F\u00f6rbannad",
-      "url": "https://open.spotify.com/track/0k2KMrEPyj5WmZxd4bE1qx"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Tale of four broken men",
-        "url": "https://open.spotify.com/album/3UlpP2wvOYPnKutrayA7wL"
-      },
-      "artists": [
-        {
-          "name": "Takida",
-          "url": "https://open.spotify.com/artist/3E33tPtYu9wX1t1cp8ELAW"
-        }
-      ],
-      "duration_ms": 192746,
-      "name": "Tale of four broken men",
-      "url": "https://open.spotify.com/track/3Iv0kDOjiKgEOB84GZUvRY"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "jaywalking",
         "url": "https://open.spotify.com/album/2HLlLIQ0ix7wufudTXUV4x"
@@ -1225,7 +1233,39 @@
       "url": "https://open.spotify.com/track/71Sada6IOdfaCS8PKo1bRw"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Tale of four broken men",
+        "url": "https://open.spotify.com/album/3UlpP2wvOYPnKutrayA7wL"
+      },
+      "artists": [
+        {
+          "name": "Takida",
+          "url": "https://open.spotify.com/artist/3E33tPtYu9wX1t1cp8ELAW"
+        }
+      ],
+      "duration_ms": 192746,
+      "name": "Tale of four broken men",
+      "url": "https://open.spotify.com/track/3Iv0kDOjiKgEOB84GZUvRY"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "F\u00f6rbannad",
+        "url": "https://open.spotify.com/album/56JsPGMWUICFmcAgtUTQAF"
+      },
+      "artists": [
+        {
+          "name": "Clara Klingenstr\u00f6m",
+          "url": "https://open.spotify.com/artist/3tl4Gc5RItD9lE6MJZGhLg"
+        }
+      ],
+      "duration_ms": 155409,
+      "name": "F\u00f6rbannad",
+      "url": "https://open.spotify.com/track/0k2KMrEPyj5WmZxd4bE1qx"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Dansa p\u00e5 min grav (2026 version)",
         "url": "https://open.spotify.com/album/4cYbbUpyWqmU8LD72qXqQO"
@@ -1241,7 +1281,7 @@
       "url": "https://open.spotify.com/track/4tVmwNcAHYvVDj5BUrxyrb"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Tiden",
         "url": "https://open.spotify.com/album/16q6FX0WuHi5RhtwGhf5Gc"
@@ -1257,39 +1297,7 @@
       "url": "https://open.spotify.com/track/4FJ0spbrJdbUTuD4bior44"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "D\u00e4r hela v\u00e4rlden v\u00e4ntar",
-        "url": "https://open.spotify.com/album/4u1XhQVQ6dbY1Irc9jPdNC"
-      },
-      "artists": [
-        {
-          "name": "Klara Almstr\u00f6m",
-          "url": "https://open.spotify.com/artist/2xUZsZaMqJSqpxIoTJl9D3"
-        }
-      ],
-      "duration_ms": 182746,
-      "name": "D\u00e4r hela v\u00e4rlden v\u00e4ntar",
-      "url": "https://open.spotify.com/track/4kRZAIVd5BBkYSPRsqj2D2"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "In your bed",
-        "url": "https://open.spotify.com/album/1KLwNzhTlwED7ErQ5aMcqN"
-      },
-      "artists": [
-        {
-          "name": "Takida",
-          "url": "https://open.spotify.com/artist/3E33tPtYu9wX1t1cp8ELAW"
-        }
-      ],
-      "duration_ms": 206325,
-      "name": "In your bed",
-      "url": "https://open.spotify.com/track/0gRWM06ZFk93KLPctCOAu8"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Fast Lane",
         "url": "https://open.spotify.com/album/2vMgit0PMLiycYbYeu1Zas"
@@ -1305,23 +1313,39 @@
       "url": "https://open.spotify.com/track/0KraHSiibM4cJR5pgfbI97"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Where It Hurts",
-        "url": "https://open.spotify.com/album/7tIPlpdRMKyOXAvyCmlwoX"
+        "name": "In your bed",
+        "url": "https://open.spotify.com/album/1KLwNzhTlwED7ErQ5aMcqN"
       },
       "artists": [
         {
-          "name": "Jill Johnson",
-          "url": "https://open.spotify.com/artist/2aaGbpl5Y2ykZsNFZM6ofw"
+          "name": "Takida",
+          "url": "https://open.spotify.com/artist/3E33tPtYu9wX1t1cp8ELAW"
         }
       ],
-      "duration_ms": 215973,
-      "name": "Where It Hurts",
-      "url": "https://open.spotify.com/track/4iH7pAwprx7RPoIM2yEkQI"
+      "duration_ms": 206325,
+      "name": "In your bed",
+      "url": "https://open.spotify.com/track/0gRWM06ZFk93KLPctCOAu8"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "D\u00e4r hela v\u00e4rlden v\u00e4ntar",
+        "url": "https://open.spotify.com/album/4u1XhQVQ6dbY1Irc9jPdNC"
+      },
+      "artists": [
+        {
+          "name": "Klara Almstr\u00f6m",
+          "url": "https://open.spotify.com/artist/2xUZsZaMqJSqpxIoTJl9D3"
+        }
+      ],
+      "duration_ms": 182746,
+      "name": "D\u00e4r hela v\u00e4rlden v\u00e4ntar",
+      "url": "https://open.spotify.com/track/4kRZAIVd5BBkYSPRsqj2D2"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "You Got The Look",
         "url": "https://open.spotify.com/album/09yaAfP25nx0lDev4REZ5R"
@@ -1337,7 +1361,23 @@
       "url": "https://open.spotify.com/track/1upR4RGAXKQQMKxjzkZr6g"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
+      "album": {
+        "name": "Where It Hurts",
+        "url": "https://open.spotify.com/album/7tIPlpdRMKyOXAvyCmlwoX"
+      },
+      "artists": [
+        {
+          "name": "Jill Johnson",
+          "url": "https://open.spotify.com/artist/2aaGbpl5Y2ykZsNFZM6ofw"
+        }
+      ],
+      "duration_ms": 215973,
+      "name": "Where It Hurts",
+      "url": "https://open.spotify.com/track/4iH7pAwprx7RPoIM2yEkQI"
+    },
+    {
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Muscle In",
         "url": "https://open.spotify.com/album/6FxRfieHkLJ0mhHZixMQQT"
@@ -1353,7 +1393,7 @@
       "url": "https://open.spotify.com/track/3ch0DUTirH85StJjiTNqFq"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Borderline",
         "url": "https://open.spotify.com/album/6f5Tud1MiF43PSymYrnBsW"
@@ -1369,23 +1409,23 @@
       "url": "https://open.spotify.com/track/5EQHQ0F7pcog3RKgu38IIp"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Revalution Club",
-        "url": "https://open.spotify.com/album/6VrlawQweOnhs94WOGWl4D"
+        "name": "Forevers",
+        "url": "https://open.spotify.com/album/1Cwlh31SKFozdbGskNJWbJ"
       },
       "artists": [
         {
-          "name": "Eva Dahlgren",
-          "url": "https://open.spotify.com/artist/7IK2JpZglDYTrso4ILEKE0"
+          "name": "Johnossi",
+          "url": "https://open.spotify.com/artist/0k5NrYJAazGYrIhzrDslcT"
         }
       ],
-      "duration_ms": 269250,
-      "name": "Musiken som h\u00f6rs fr\u00e5n Rival",
-      "url": "https://open.spotify.com/track/0799iI2UqqtWpf2TUjR8aM"
+      "duration_ms": 229770,
+      "name": "Inner City Ghosts",
+      "url": "https://open.spotify.com/track/1wQ00RmlR3rtTdQXui3xrh"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Ikon",
         "url": "https://open.spotify.com/album/0n5fdQFtWFBsjV2PU31yZj"
@@ -1409,23 +1449,23 @@
       "url": "https://open.spotify.com/track/1wBDo7aJeGFt4H5g18J9j0"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Prinsessa",
-        "url": "https://open.spotify.com/album/4GumTSRgywolC98wanKLun"
+        "name": "Revalution Club",
+        "url": "https://open.spotify.com/album/6VrlawQweOnhs94WOGWl4D"
       },
       "artists": [
         {
-          "name": "Naomi Wiehe",
-          "url": "https://open.spotify.com/artist/1ynawIBfmB26A6kkqkBxQ2"
+          "name": "Eva Dahlgren",
+          "url": "https://open.spotify.com/artist/7IK2JpZglDYTrso4ILEKE0"
         }
       ],
-      "duration_ms": 241000,
-      "name": "Prinsessa",
-      "url": "https://open.spotify.com/track/41BCn8oMNZEDvuFqXFMMrY"
+      "duration_ms": 269250,
+      "name": "Musiken som h\u00f6rs fr\u00e5n Rival",
+      "url": "https://open.spotify.com/track/0799iI2UqqtWpf2TUjR8aM"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
         "name": "Of All People",
         "url": "https://open.spotify.com/album/1Df1pG5H92VbkhbTehf6Sn"
@@ -1441,52 +1481,20 @@
       "url": "https://open.spotify.com/track/1jhI5gfOIA2iGOWk6gp1xc"
     },
     {
-      "added_at": "2026-12-03 23:00:25",
+      "added_at": "2026-12-10 23:00:44",
       "album": {
-        "name": "Livets rytm",
-        "url": "https://open.spotify.com/album/0vhWiYgi4sMrsaggbDKyYY"
+        "name": "Prinsessa",
+        "url": "https://open.spotify.com/album/4GumTSRgywolC98wanKLun"
       },
       "artists": [
         {
-          "name": "Mauro Scocco",
-          "url": "https://open.spotify.com/artist/0qC4DawW3xCirhuq5cvaKV"
+          "name": "Naomi Wiehe",
+          "url": "https://open.spotify.com/artist/1ynawIBfmB26A6kkqkBxQ2"
         }
       ],
-      "duration_ms": 196560,
-      "name": "Jag kan h\u00f6ra musiken",
-      "url": "https://open.spotify.com/track/2eFTJs1i5VHXd4DNQOhFKe"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "Himmel helvete",
-        "url": "https://open.spotify.com/album/0ddsTPi7LV7rfVC01CCZc5"
-      },
-      "artists": [
-        {
-          "name": "Genom Natten",
-          "url": "https://open.spotify.com/artist/5UkGksYXrb5tn3IEjgVFb9"
-        }
-      ],
-      "duration_ms": 209146,
-      "name": "Himmel helvete",
-      "url": "https://open.spotify.com/track/2HaAG5udHa2CJdit4MDWU3"
-    },
-    {
-      "added_at": "2026-12-03 23:00:25",
-      "album": {
-        "name": "EXISTENS",
-        "url": "https://open.spotify.com/album/0XDsq9zTHP8OI5UW1PE9lm"
-      },
-      "artists": [
-        {
-          "name": "Hurula",
-          "url": "https://open.spotify.com/artist/5haVwjDd8z1dsR0uQewwoP"
-        }
-      ],
-      "duration_ms": 172874,
-      "name": "EXISTENS",
-      "url": "https://open.spotify.com/track/1HQnWOBDLYgRpHRc0YvQBo"
+      "duration_ms": 241000,
+      "name": "Prinsessa",
+      "url": "https://open.spotify.com/track/41BCn8oMNZEDvuFqXFMMrY"
     }
   ],
   "unique_name": "Aktuellt",

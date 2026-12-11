@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb26bE6oYIvY.md) - [plain]
 
 > The videos we couldn't stop watching this year\. Music videos only on Premium.
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,614 likes - 40 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,710 likes - 40 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb26bE6oYIvY.md) - [plain]
 | 39 | [High Hopes 3000](https://open.spotify.com/track/69wt3kOH6ZtogwiLGOt394) | [ROLE MODEL](https://open.spotify.com/artist/1dy5WNgIKQU6ezkpZs4y8z) | [High Hopes 3000](https://open.spotify.com/album/6FFIUdRFaJW6cr2ZaD40hZ) | 4:05 |
 | 40 | [the bridge](https://open.spotify.com/track/1PpODh3GDSFoG7EGOekVu2) | [Kelela](https://open.spotify.com/artist/1U0sIzpRtDkvu1hXXzxh60), [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [new avatar](https://open.spotify.com/album/0t1I0Ic8IzTND3sesj9tDE) | 3:53 |
 
-Snapshot ID: `AAAAANu6+zqdOnNKV8iF3ZuRcUWfNo8b`
+Snapshot ID: `AAAAAOgboVXkTWTcRv+EHevC6SAnsFE5`

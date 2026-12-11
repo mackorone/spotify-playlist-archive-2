@@ -1,12 +1,12 @@
 {
-  "description": "\u5168\u53f0\u6700\u7d05\u897f\u6d0b\u6b4c\u55ae\uff01\u71b1\u9580\u76e1\u5728\u6b64\uff01Cover:  Slayyyter",
-  "num_followers": 79992,
+  "description": "\u5168\u53f0\u6700\u7d05\u897f\u6d0b\u6b4c\u55ae\uff01\u71b1\u9580\u76e1\u5728\u6b64\uff01Cover:  Justice, Djo",
+  "num_followers": 80000,
   "original_name": "\u6700Hit\u897f\u6d0b\u699c",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMkbJclqIA8EtWc09o47+M2DlmIY",
+  "snapshot_id": "AAAAAOBemoMUGwWJfDmmmePCac3WKgG2",
   "tracks": [
     {
       "added_at": "2026-11-20 05:02:12",
@@ -41,20 +41,28 @@
       "url": "https://open.spotify.com/track/6btmjh1p327BMAJAczq9Lf"
     },
     {
-      "added_at": "2026-12-04 04:00:58",
+      "added_at": "2026-12-11 05:01:49",
       "album": {
-        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+        "name": "Grand Theft Auto VI: Original Score",
+        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
       },
       "artists": [
         {
-          "name": "SIENNA SPIRO",
-          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Djo",
+          "url": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
         }
       ],
-      "duration_ms": 170718,
-      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
-      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+      "duration_ms": 258700,
+      "name": "The Night's Coming (feat. Djo)",
+      "url": "https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY"
     },
     {
       "added_at": "2026-11-06 03:14:34",
@@ -71,6 +79,102 @@
       "duration_ms": 208810,
       "name": "Housewife",
       "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
+    },
+    {
+      "added_at": "2026-12-04 04:00:58",
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+      "added_at": "2026-12-11 05:01:49",
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
+    },
+    {
+      "added_at": "2026-12-11 05:01:49",
+      "album": {
+        "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+        "url": "https://open.spotify.com/album/0vjCjrezbR6MCymfzcs2pY"
+      },
+      "artists": [
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        },
+        {
+          "name": "Summer Walker",
+          "url": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
+        }
+      ],
+      "duration_ms": 223861,
+      "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+      "url": "https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6"
+    },
+    {
+      "added_at": "2026-11-06 03:14:34",
+      "album": {
+        "name": "HABIBTI (FOMO)",
+        "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
+      },
+      "artists": [
+        {
+          "name": "Drake",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 218388,
+      "name": "Solar Eclipse (feat. Don Toliver)",
+      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u"
+    },
+    {
+      "added_at": "2026-12-04 04:00:58",
+      "album": {
+        "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
+        "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
+      },
+      "artists": [
+        {
+          "name": "Slayyyter",
+          "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
+        }
+      ],
+      "duration_ms": 192881,
+      "name": "nekromantik!",
+      "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW"
     },
     {
       "added_at": "2026-11-06 03:14:34",
@@ -107,18 +211,18 @@
     {
       "added_at": "2026-12-04 04:00:58",
       "album": {
-        "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
-        "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
+        "name": "Mud",
+        "url": "https://open.spotify.com/album/19cvoEE5d3pMkxLFL5TsAG"
       },
       "artists": [
         {
-          "name": "Slayyyter",
-          "url": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC"
+          "name": "Remi Wolf",
+          "url": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
         }
       ],
-      "duration_ms": 192881,
-      "name": "nekromantik!",
-      "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW"
+      "duration_ms": 260146,
+      "name": "I Won\u2019t Cry",
+      "url": "https://open.spotify.com/track/6JtquM5z5dHAasE2FneWgP"
     },
     {
       "added_at": "2026-11-20 05:02:12",
@@ -137,22 +241,6 @@
       "url": "https://open.spotify.com/track/3DS1UrDXwnpnYZsLjNnugt"
     },
     {
-      "added_at": "2026-12-04 04:00:58",
-      "album": {
-        "name": "Mud",
-        "url": "https://open.spotify.com/album/19cvoEE5d3pMkxLFL5TsAG"
-      },
-      "artists": [
-        {
-          "name": "Remi Wolf",
-          "url": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
-        }
-      ],
-      "duration_ms": 260146,
-      "name": "I Won\u2019t Cry",
-      "url": "https://open.spotify.com/track/6JtquM5z5dHAasE2FneWgP"
-    },
-    {
       "added_at": "2026-11-13 04:00:43",
       "album": {
         "name": "Leave You (Never)",
@@ -167,6 +255,26 @@
       "duration_ms": 168154,
       "name": "Leave You (Never)",
       "url": "https://open.spotify.com/track/3e3CdVMNH7gIvjKrzO63b7"
+    },
+    {
+      "added_at": "2026-12-11 05:01:49",
+      "album": {
+        "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+        "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx"
+      },
+      "artists": [
+        {
+          "name": "Imagine Dragons",
+          "url": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
+        },
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "duration_ms": 194395,
+      "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+      "url": "https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO"
     },
     {
       "added_at": "2026-11-20 05:02:12",
@@ -189,22 +297,6 @@
       "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4"
     },
     {
-      "added_at": "2026-11-20 05:02:12",
-      "album": {
-        "name": "young & dumb",
-        "url": "https://open.spotify.com/album/4NYe4gTTihWZ0jBTKJkg37"
-      },
-      "artists": [
-        {
-          "name": "GIRLSET",
-          "url": "https://open.spotify.com/artist/3D2TVeexyIXOtc8F4qEZ6P"
-        }
-      ],
-      "duration_ms": 170212,
-      "name": "young & dumb",
-      "url": "https://open.spotify.com/track/3LAsfRkeWzKUmVQT1wElPr"
-    },
-    {
       "added_at": "2026-11-06 03:14:34",
       "album": {
         "name": "Just Your Type",
@@ -221,20 +313,20 @@
       "url": "https://open.spotify.com/track/2SsR0sFUhVlWIyjjlcRDnw"
     },
     {
-      "added_at": "2026-12-04 04:00:58",
+      "added_at": "2026-11-20 05:02:12",
       "album": {
-        "name": "crushed",
-        "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
+        "name": "young & dumb",
+        "url": "https://open.spotify.com/album/4NYe4gTTihWZ0jBTKJkg37"
       },
       "artists": [
         {
-          "name": "Freya Skye",
-          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+          "name": "GIRLSET",
+          "url": "https://open.spotify.com/artist/3D2TVeexyIXOtc8F4qEZ6P"
         }
       ],
-      "duration_ms": 187834,
-      "name": "crushed",
-      "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
+      "duration_ms": 170212,
+      "name": "young & dumb",
+      "url": "https://open.spotify.com/track/3LAsfRkeWzKUmVQT1wElPr"
     },
     {
       "added_at": "2026-11-27 04:01:21",
@@ -251,6 +343,22 @@
       "duration_ms": 162681,
       "name": "Like a Dog",
       "url": "https://open.spotify.com/track/4uedQsQUuamDPlCRAct8jZ"
+    },
+    {
+      "added_at": "2026-12-04 04:00:58",
+      "album": {
+        "name": "crushed",
+        "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "duration_ms": 187834,
+      "name": "crushed",
+      "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
     },
     {
       "added_at": "2026-11-06 03:14:34",
@@ -271,22 +379,6 @@
     {
       "added_at": "2026-11-06 03:14:34",
       "album": {
-        "name": "blue",
-        "url": "https://open.spotify.com/album/3kxuW16FADFPyKmeke0wlR"
-      },
-      "artists": [
-        {
-          "name": "girl in red",
-          "url": "https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9"
-        }
-      ],
-      "duration_ms": 250049,
-      "name": "blue",
-      "url": "https://open.spotify.com/track/0RJB6ldc79QC6jW5OR2Pv1"
-    },
-    {
-      "added_at": "2026-11-06 03:14:34",
-      "album": {
         "name": "The Life of a Showgirl: The Encore",
         "url": "https://open.spotify.com/album/4hF2gTGuPYlykYuphDxi8J"
       },
@@ -299,6 +391,22 @@
       "duration_ms": 225868,
       "name": "Patient Zero",
       "url": "https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub"
+    },
+    {
+      "added_at": "2026-11-06 03:14:34",
+      "album": {
+        "name": "blue",
+        "url": "https://open.spotify.com/album/3kxuW16FADFPyKmeke0wlR"
+      },
+      "artists": [
+        {
+          "name": "girl in red",
+          "url": "https://open.spotify.com/artist/3uwAm6vQy7kWPS2bciKWx9"
+        }
+      ],
+      "duration_ms": 250049,
+      "name": "blue",
+      "url": "https://open.spotify.com/track/0RJB6ldc79QC6jW5OR2Pv1"
     },
     {
       "added_at": "2026-11-20 05:02:12",
@@ -433,22 +541,6 @@
       "url": "https://open.spotify.com/track/0ibJ83Ei65gTmiV0aHZg47"
     },
     {
-      "added_at": "2026-11-13 04:00:43",
-      "album": {
-        "name": "Gone",
-        "url": "https://open.spotify.com/album/7DCS0Edb6mJp36uJOoh9gP"
-      },
-      "artists": [
-        {
-          "name": "Paloma Faith",
-          "url": "https://open.spotify.com/artist/4fwuXg6XQHfdlOdmw36OHa"
-        }
-      ],
-      "duration_ms": 184590,
-      "name": "Gone",
-      "url": "https://open.spotify.com/track/5auaK9IRKn6ayXwoTdJEPr"
-    },
-    {
       "added_at": "2026-11-27 04:01:21",
       "album": {
         "name": "LOVE YOU LESS",
@@ -463,6 +555,22 @@
       "duration_ms": 201186,
       "name": "LOVE YOU LESS",
       "url": "https://open.spotify.com/track/5bhTUxSNkAZ4H3uFjSJRTY"
+    },
+    {
+      "added_at": "2026-12-11 05:01:49",
+      "album": {
+        "name": "Smiling",
+        "url": "https://open.spotify.com/album/6AV5lW2LuzsrAoUPvqUvjM"
+      },
+      "artists": [
+        {
+          "name": "Oh Wonder",
+          "url": "https://open.spotify.com/artist/5cIc3SBFuBLVxJz58W2tU9"
+        }
+      ],
+      "duration_ms": 174508,
+      "name": "Smiling",
+      "url": "https://open.spotify.com/track/24P5wPdaklcWAUOIlEjl7u"
     },
     {
       "added_at": "2026-12-04 04:00:58",
@@ -549,6 +657,22 @@
       "url": "https://open.spotify.com/track/2StTTNEWsqY0hp9D3wKUay"
     },
     {
+      "added_at": "2026-12-11 05:01:49",
+      "album": {
+        "name": "I Will Wait For You",
+        "url": "https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        }
+      ],
+      "duration_ms": 214021,
+      "name": "I Will Wait For You",
+      "url": "https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b"
+    },
+    {
       "added_at": "2026-11-13 04:00:43",
       "album": {
         "name": "Legendary Love",
@@ -597,6 +721,22 @@
       "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"
     },
     {
+      "added_at": "2026-12-11 05:01:49",
+      "album": {
+        "name": "On Me",
+        "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM"
+      },
+      "artists": [
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        }
+      ],
+      "duration_ms": 236548,
+      "name": "On Me",
+      "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
+    },
+    {
       "added_at": "2026-11-06 03:14:34",
       "album": {
         "name": "Stop The Wedding!",
@@ -627,22 +767,6 @@
       "duration_ms": 225928,
       "name": "breaks open",
       "url": "https://open.spotify.com/track/4W71gGoFVlggStxF27m3nU"
-    },
-    {
-      "added_at": "2026-11-06 03:14:34",
-      "album": {
-        "name": "YOU NEED TO HEAR THIS",
-        "url": "https://open.spotify.com/album/34Uj3zsTjnK1wupqOM1aZh"
-      },
-      "artists": [
-        {
-          "name": "Full Circle Boys",
-          "url": "https://open.spotify.com/artist/0YfeVLbLdLI28s03XYXfnJ"
-        }
-      ],
-      "duration_ms": 165733,
-      "name": "POLITE",
-      "url": "https://open.spotify.com/track/6CNF6SXpaPvKvUHTZaQClG"
     },
     {
       "added_at": "2026-11-06 03:14:34",
@@ -681,54 +805,6 @@
       "url": "https://open.spotify.com/track/0aPzjD5yzdjz1simTm9mdL"
     },
     {
-      "added_at": "2026-11-20 05:02:12",
-      "album": {
-        "name": "underneath",
-        "url": "https://open.spotify.com/album/3Ef5QxE08ZcBYp7ruQDAhU"
-      },
-      "artists": [
-        {
-          "name": "Amie Blu",
-          "url": "https://open.spotify.com/artist/3WWvqxymB3Nypxej8XcQKC"
-        }
-      ],
-      "duration_ms": 209058,
-      "name": "underneath",
-      "url": "https://open.spotify.com/track/17fYcNeZOig9908CA4paoO"
-    },
-    {
-      "added_at": "2026-11-27 04:01:21",
-      "album": {
-        "name": "Tyber",
-        "url": "https://open.spotify.com/album/7u3S5uILHRjXE4m6QUpMIT"
-      },
-      "artists": [
-        {
-          "name": "FKJ",
-          "url": "https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z"
-        }
-      ],
-      "duration_ms": 196908,
-      "name": "Changes Rising",
-      "url": "https://open.spotify.com/track/2jxyhYMmPCGtc5E656GRIW"
-    },
-    {
-      "added_at": "2026-11-06 03:14:34",
-      "album": {
-        "name": "Bass Persuades",
-        "url": "https://open.spotify.com/album/6x7zk5GeCgqRn0Yujq135L"
-      },
-      "artists": [
-        {
-          "name": "Miley Cyrus",
-          "url": "https://open.spotify.com/artist/5YGY8feqx7naU7z4HrwZM6"
-        }
-      ],
-      "duration_ms": 216104,
-      "name": "Let\u2019s Get Married",
-      "url": "https://open.spotify.com/track/3Ln4JSpTO4Zc7oRinGsp4k"
-    },
-    {
       "added_at": "2026-11-06 03:14:34",
       "album": {
         "name": "Babydoll",
@@ -745,26 +821,6 @@
       "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
     },
     {
-      "added_at": "2026-11-06 03:14:34",
-      "album": {
-        "name": "Draw You Out",
-        "url": "https://open.spotify.com/album/6AAZV1VyL6Y6HC4hbPg3Cr"
-      },
-      "artists": [
-        {
-          "name": "Noah Kahan",
-          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
-        },
-        {
-          "name": "The Hunger Games",
-          "url": "https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF"
-        }
-      ],
-      "duration_ms": 255984,
-      "name": "Draw You Out - From The Hunger Games: Sunrise on the Reaping - The Album",
-      "url": "https://open.spotify.com/track/5KTcGJKm4HgLhLt8Tc7EQ5"
-    },
-    {
       "added_at": "2026-11-13 04:00:43",
       "album": {
         "name": "Cruel World\u2026So It Ends",
@@ -779,26 +835,6 @@
       "duration_ms": 203021,
       "name": "Killing The Mood",
       "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
-    },
-    {
-      "added_at": "2026-11-06 03:14:34",
-      "album": {
-        "name": "Lies (feat. Lana Del Rey)",
-        "url": "https://open.spotify.com/album/2JGeJAaYYGEB2geK9ejaoF"
-      },
-      "artists": [
-        {
-          "name": "Zach Bryan",
-          "url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
-        },
-        {
-          "name": "Lana Del Rey",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        }
-      ],
-      "duration_ms": 220588,
-      "name": "Lies (feat. Lana Del Rey)",
-      "url": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA"
     },
     {
       "added_at": "2026-11-06 03:14:34",
@@ -831,26 +867,6 @@
       "duration_ms": 180686,
       "name": "Love Depressed",
       "url": "https://open.spotify.com/track/7dob6HYh8OhMqUXdklI9l5"
-    },
-    {
-      "added_at": "2026-11-06 03:14:34",
-      "album": {
-        "name": "HABIBTI (FOMO)",
-        "url": "https://open.spotify.com/album/4gvyJRNQPBb1kOWqwZjUYI"
-      },
-      "artists": [
-        {
-          "name": "Drake",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 218388,
-      "name": "Solar Eclipse (feat. Don Toliver)",
-      "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u"
     }
   ],
   "unique_name": "\u6700Hit\u897f\u6d0b\u699c",

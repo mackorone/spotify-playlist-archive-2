@@ -1,12 +1,12 @@
 {
   "description": "Encuentra un mix de cl\u00e1sicos y nuevos talentos. Foto: Fother Muckers",
-  "num_followers": 179178,
+  "num_followers": 179141,
   "original_name": "Rock Chileno",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAzYmqJ173V8R+8mKQdqtwr4ugVa",
+  "snapshot_id": "AAAAALIbKwDyw9S0mUhnf4k902WUKu9h",
   "tracks": [
     {
       "added_at": "2026-12-04 03:00:45",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-12-04 03:00:45",
       "album": {
-        "name": "T\u00fa y yo",
-        "url": "https://open.spotify.com/album/5a7sLXe6QboFGrKJZ955qg"
-      },
-      "artists": [
-        {
-          "name": "Flangr",
-          "url": "https://open.spotify.com/artist/1tUjulrz0ekNbpxrStQDPG"
-        }
-      ],
-      "duration_ms": 170146,
-      "name": "T\u00fa y yo",
-      "url": "https://open.spotify.com/track/2ZQmqMw6HnLY7qYvpGpqQ6"
-    },
-    {
-      "added_at": "2026-12-04 03:00:45",
-      "album": {
         "name": "Te van a olvidar",
         "url": "https://open.spotify.com/album/458faUpDTootevU4wWRBY9"
       },
@@ -479,6 +463,22 @@
       "duration_ms": 241651,
       "name": "Te van a olvidar",
       "url": "https://open.spotify.com/track/2cZjl4wIclVjzFzCZYVQRP"
+    },
+    {
+      "added_at": "2026-12-04 03:00:45",
+      "album": {
+        "name": "T\u00fa y yo",
+        "url": "https://open.spotify.com/album/5a7sLXe6QboFGrKJZ955qg"
+      },
+      "artists": [
+        {
+          "name": "Flangr",
+          "url": "https://open.spotify.com/artist/1tUjulrz0ekNbpxrStQDPG"
+        }
+      ],
+      "duration_ms": 170146,
+      "name": "T\u00fa y yo",
+      "url": "https://open.spotify.com/track/2ZQmqMw6HnLY7qYvpGpqQ6"
     },
     {
       "added_at": "2026-12-04 03:00:45",
@@ -699,8 +699,8 @@
     {
       "added_at": "2026-12-04 03:00:45",
       "album": {
-        "name": "Plumas",
-        "url": "https://open.spotify.com/album/1KxjF6uxm8ZeYbugagqqgG"
+        "name": "Mis Hermanos Sue\u00f1an Despiertos",
+        "url": "https://open.spotify.com/album/5eSV2mQOF7eUBcyc59i4kg"
       },
       "artists": [
         {
@@ -708,9 +708,9 @@
           "url": "https://open.spotify.com/artist/3y5Ow3rtN1WGkfFIXLIxMg"
         }
       ],
-      "duration_ms": 262530,
-      "name": "Todo Cae",
-      "url": "https://open.spotify.com/track/6gdC1mhWIYI9JUWoaubh0J"
+      "duration_ms": 204829,
+      "name": "Mis Hermanos Sue\u00f1an Despiertos",
+      "url": "https://open.spotify.com/track/4zkPhAfJssqmudOKotu0vr"
     },
     {
       "added_at": "2026-12-04 03:00:45",
@@ -779,8 +779,8 @@
     {
       "added_at": "2026-12-04 03:00:45",
       "album": {
-        "name": "Mis Hermanos Sue\u00f1an Despiertos",
-        "url": "https://open.spotify.com/album/5eSV2mQOF7eUBcyc59i4kg"
+        "name": "Plumas",
+        "url": "https://open.spotify.com/album/1KxjF6uxm8ZeYbugagqqgG"
       },
       "artists": [
         {
@@ -788,9 +788,9 @@
           "url": "https://open.spotify.com/artist/3y5Ow3rtN1WGkfFIXLIxMg"
         }
       ],
-      "duration_ms": 204829,
-      "name": "Mis Hermanos Sue\u00f1an Despiertos",
-      "url": "https://open.spotify.com/track/4zkPhAfJssqmudOKotu0vr"
+      "duration_ms": 262530,
+      "name": "Todo Cae",
+      "url": "https://open.spotify.com/track/6gdC1mhWIYI9JUWoaubh0J"
     },
     {
       "added_at": "2026-12-04 03:00:45",

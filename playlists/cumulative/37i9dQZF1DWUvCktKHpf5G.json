@@ -123,6 +123,24 @@
     },
     {
       "album": {
+        "name": "XMENOSUNO",
+        "url": "https://open.spotify.com/album/0nUUEFaZYImSbzG7RjXx9c"
+      },
+      "artists": [
+        {
+          "name": "Leo X",
+          "url": "https://open.spotify.com/artist/3W4km1swUPuED74s4dPH3A"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155862,
+      "name": "A Las 00",
+      "url": "https://open.spotify.com/track/3x6Pg5xrR27br5k4OM3GNe"
+    },
+    {
+      "album": {
         "name": "A MI MANERA",
         "url": "https://open.spotify.com/album/4a50kWdOD7EHd3turyarV9"
       },
@@ -865,7 +883,7 @@
     },
     {
       "album": {
-        "name": "Cay\u00f3 La Noche (feat. Abhir Hathi, Bejo, EL IMA & Cruzzi)",
+        "name": "Cay\u00f3 La Noche (feat. Cruzzi, Abhir Hathi, Bejo, EL IMA) [Remix]",
         "url": "https://open.spotify.com/album/0GkI5Xq0n0McicAumkuGyb"
       },
       "artists": [
@@ -902,7 +920,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 413110,
-      "name": "Cay\u00f3 La Noche (feat. Bejo, Abhir Hathi, EL IMA & Cruzzi)",
+      "name": "Cay\u00f3 La Noche (feat. Cruzzi, Abhir Hathi, Bejo, EL IMA) [Remix]",
       "url": "https://open.spotify.com/track/0Bv7O6fmZk3GrNQFYJaXPn"
     },
     {
@@ -2850,6 +2868,24 @@
       "duration_ms": 219048,
       "name": "La Curiosidad",
       "url": "https://open.spotify.com/track/4HYDUMY0xSpeBr0AMY9cUz"
+    },
+    {
+      "album": {
+        "name": "La Falda",
+        "url": "https://open.spotify.com/album/0tbf8UBDFwP0zMfcc7zqJh"
+      },
+      "artists": [
+        {
+          "name": "Judeline",
+          "url": "https://open.spotify.com/artist/1H6X7yhnXZg73f9bssaj1Q"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155586,
+      "name": "La Falda",
+      "url": "https://open.spotify.com/track/3RskBcs0Iu92bHl4KmRryd"
     },
     {
       "album": {
@@ -5003,6 +5039,28 @@
     },
     {
       "album": {
+        "name": "PAC-MAN",
+        "url": "https://open.spotify.com/album/1TrtACZbgRinhcV7h1sVkB"
+      },
+      "artists": [
+        {
+          "name": "Yoss Bones",
+          "url": "https://open.spotify.com/artist/0SmgVe3giVHaJjGmIz8xA4"
+        },
+        {
+          "name": "Alan Dazmel",
+          "url": "https://open.spotify.com/artist/3C1SUHXW7THF8hkOP7Rekm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188387,
+      "name": "PAC-MAN",
+      "url": "https://open.spotify.com/track/1aPYs4kQtsR3IsKGcC7Ed8"
+    },
+    {
+      "album": {
         "name": "Pal Apareo",
         "url": "https://open.spotify.com/album/4dN2iAFdatJQitWmacRSUz"
       },
@@ -5358,7 +5416,7 @@
       ],
       "date_added": "2023-05-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211707,
       "name": "Podemos Repetirlo",
       "url": "https://open.spotify.com/track/0If7xxzqs7Dv1SSO2MFKXF"
@@ -5926,7 +5984,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 139200,
       "name": "RITMO COXINO",
       "url": "https://open.spotify.com/track/0jD1B0GQOGmay5VfzVsCRu"
@@ -6528,7 +6586,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155308,
       "name": "Sin Libreta",
       "url": "https://open.spotify.com/track/0ldqPlngOlTvSPDqNAvGPJ"

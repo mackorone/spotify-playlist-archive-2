@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 
 > Resonancias extraordinarias de luminiscencia inclasificable\. Con Irepelusa en portada.
 
-[Spotify](https://open.spotify.com/user/spotify) - 171,310 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 171,309 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX42OMh36xkYf.md) - [plain]
 | 49 | [Alma Mia](https://open.spotify.com/track/0UbHQ7wLwqGetrn2dOVBVc) | [Hermanos Gutiérrez](https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV) | [Los Ojos Del Cóndor](https://open.spotify.com/album/2C8ZUoLNFrEO7KzPg03329) | 3:14 |
 | 50 | [Vino del D1](https://open.spotify.com/track/584JzoseZ1FmgleFWKTUYH) | [Lady Arias](https://open.spotify.com/artist/07rWcDaGp6UoyzJLMu4y90) | [Vino del D1](https://open.spotify.com/album/7oCrNFZy9vcGXALrlhlaZI) | 3:57 |
 
-Snapshot ID: `AAAAAITIzguIhk3euvYorUtcKwbwSbSC`
+Snapshot ID: `AAAAAMvbLNYHCAMjaP/KlGpTWeFL5WqK`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 
 > 今、日本のティーンエイジャーに聴かれている話題曲をひとつのプレイリストに。Cover: 幾田りら
 
-[Spotify](https://open.spotify.com/user/spotify) - 206,229 likes - 70 songs - 4 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 206,272 likes - 70 songs - 4 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8XStIuaEA9J.md) - [plain]
 | 69 | [DND](https://open.spotify.com/track/38Ly5TWg9E7B7inRwrcAbs) | [Litty](https://open.spotify.com/artist/7bpKgZBJlORKsMKNMoGwc0) | [DND](https://open.spotify.com/album/21z1fNY6xXjnVRc9H35nDb) | 2:26 |
 | 70 | [ニンゲン失格](https://open.spotify.com/track/4ug9QI2ELixkWIebJ7dfYT) | [Dannie May](https://open.spotify.com/artist/1ZUDSRNUUa69sTk4pMiyp7) | [ニンゲン失格](https://open.spotify.com/album/4IwxRULuVBBPNBFDIYsgj1) | 3:11 |
 
-Snapshot ID: `AAAAAMcizZCzq9K6PJsctkMgwpYxP6Pi`
+Snapshot ID: `AAAAAFEA4f2slw/ZIkf1OeVId5DcOq/Y`

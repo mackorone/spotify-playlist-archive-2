@@ -1,12 +1,12 @@
 {
   "description": "'Tis the season! All new holiday releases. Cover: LISA",
-  "num_followers": 282590,
+  "num_followers": 283500,
   "original_name": "New Music Holiday",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGX+dnBVsKOb+iYLaONkUU/K6Cup",
+  "snapshot_id": "AAAAAFI/NEOV2zx5+zXv8zj8fLmSiEna",
   "tracks": [
     {
       "added_at": "2026-12-04 05:01:38",
@@ -39,6 +39,22 @@
       "duration_ms": 257896,
       "name": "Calico Christmas",
       "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
+    },
+    {
+      "added_at": "2026-12-11 05:00:52",
+      "album": {
+        "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+        "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ"
+      },
+      "artists": [
+        {
+          "name": "The Kid LAROI",
+          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
+        }
+      ],
+      "duration_ms": 184040,
+      "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+      "url": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx"
     },
     {
       "added_at": "2026-11-13 05:41:06",
@@ -91,22 +107,6 @@
       "duration_ms": 224023,
       "name": "Christmas Wonderland",
       "url": "https://open.spotify.com/track/0SwJIaB6TBJj5QxfTkBDU6"
-    },
-    {
-      "added_at": "2026-12-04 05:01:38",
-      "album": {
-        "name": "Run Run Rudolph",
-        "url": "https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W"
-      },
-      "artists": [
-        {
-          "name": "Russell Dickerson",
-          "url": "https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw"
-        }
-      ],
-      "duration_ms": 154325,
-      "name": "Run Run Rudolph",
-      "url": "https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek"
     },
     {
       "added_at": "2026-11-13 05:41:06",
@@ -181,6 +181,38 @@
       "url": "https://open.spotify.com/track/3AvstMypDHgQBvNUE3Y7U9"
     },
     {
+      "added_at": "2026-12-11 05:00:52",
+      "album": {
+        "name": "Last Christmas",
+        "url": "https://open.spotify.com/album/5OJMJVlt1ZSxUuNl9PIRSK"
+      },
+      "artists": [
+        {
+          "name": "Cherry Bomb",
+          "url": "https://open.spotify.com/artist/2MpXbvJeuKYA2qyxdB0eCM"
+        }
+      ],
+      "duration_ms": 231982,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/750YJQJnNsdo4XXPSKjmlT"
+    },
+    {
+      "added_at": "2026-12-04 05:01:38",
+      "album": {
+        "name": "Run Run Rudolph",
+        "url": "https://open.spotify.com/album/2zY7eN2JttpaRmulu4f36W"
+      },
+      "artists": [
+        {
+          "name": "Russell Dickerson",
+          "url": "https://open.spotify.com/artist/1E2AEtxaFaJtH0lO7kgNKw"
+        }
+      ],
+      "duration_ms": 154325,
+      "name": "Run Run Rudolph",
+      "url": "https://open.spotify.com/track/0KdRbQf8jmAUyWswnI50Ek"
+    },
+    {
       "added_at": "2026-12-04 05:01:38",
       "album": {
         "name": "December",
@@ -195,6 +227,22 @@
       "duration_ms": 232162,
       "name": "Silent Enough",
       "url": "https://open.spotify.com/track/1wINz38SuCCO8zvWA9eh50"
+    },
+    {
+      "added_at": "2026-12-11 05:00:52",
+      "album": {
+        "name": "All Winter Longing",
+        "url": "https://open.spotify.com/album/64w55YoEoRhxEJAWVIfuOB"
+      },
+      "artists": [
+        {
+          "name": "Liz Lawrence",
+          "url": "https://open.spotify.com/artist/5v4XGACPGcMZs2ANXBzVmC"
+        }
+      ],
+      "duration_ms": 198546,
+      "name": "All Winter Longing",
+      "url": "https://open.spotify.com/track/7LpvYZo3K6KLtW9b3zqWWl"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -263,6 +311,22 @@
       "duration_ms": 147049,
       "name": "Christmas (Baby Please Come Home)",
       "url": "https://open.spotify.com/track/3dRtz8VeOzvL7nyPCfYD4W"
+    },
+    {
+      "added_at": "2026-12-11 05:00:52",
+      "album": {
+        "name": "Waltz Across Christmas",
+        "url": "https://open.spotify.com/album/0awCnN0KT4XXzZoHfhUnhN"
+      },
+      "artists": [
+        {
+          "name": "Mikaela Davis",
+          "url": "https://open.spotify.com/artist/6CbL78A3tB1CPFoduF7UM5"
+        }
+      ],
+      "duration_ms": 219500,
+      "name": "That Was the Worst Christmas Ever!",
+      "url": "https://open.spotify.com/track/0256nwMRmnQjCIzB0hXoqy"
     },
     {
       "added_at": "2026-12-04 05:01:38",
@@ -411,6 +475,26 @@
       "duration_ms": 261135,
       "name": "Driving Home For Christmas",
       "url": "https://open.spotify.com/track/5YDR4nY3VttZpKSocw7Qqq"
+    },
+    {
+      "added_at": "2026-12-11 05:00:52",
+      "album": {
+        "name": "Christmas All The Time",
+        "url": "https://open.spotify.com/album/5WTokudyFe9mDHH142DyDL"
+      },
+      "artists": [
+        {
+          "name": "Kelsie Watts",
+          "url": "https://open.spotify.com/artist/5yAh5wDiseQhWhh0Z2QY27"
+        },
+        {
+          "name": "Brandon Brits",
+          "url": "https://open.spotify.com/artist/5Rfc7ojcbBPQIbz4oqNGwj"
+        }
+      ],
+      "duration_ms": 178867,
+      "name": "Mary Did You Know",
+      "url": "https://open.spotify.com/track/0oG13EAETbBGsQXCZuyxau"
     },
     {
       "added_at": "2026-12-04 05:01:38",

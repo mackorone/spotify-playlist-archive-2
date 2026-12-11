@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdBREWaHui4o.md) - [plain]
 
 > Editors pick the best songs from Anime Now in 2026\.  2026年にプレイリスト「Anime Now」で聴かれた楽曲を総まとめ。cover:  Natori なとり
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,539 likes - 50 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,589 likes - 50 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdBREWaHui4o.md) - [plain]
 | 49 | [CATCH!!!](https://open.spotify.com/track/6EnaMPmxQwv0Hy3sbv6yaw) | [THREEE](https://open.spotify.com/artist/29XdcKZcwr9ikcmxud5UEa) | [CATCH!!!](https://open.spotify.com/album/35CagDuUQABqYxk4hghz5a) | 3:33 |
 | 50 | [AIYOU](https://open.spotify.com/track/0jjygW2mhgfVT8OOgEyp7U) | [Eve](https://open.spotify.com/artist/58oPVy7oihAEXE0Ott6JOf) | [AIYOU](https://open.spotify.com/album/2XhSVmF3l0I59LYAn9J6Ph) | 2:39 |
 
-Snapshot ID: `AAAAANONDhcpFpC50JAVUqJTFzWuheJQ`
+Snapshot ID: `AAAAAH3NPdgqAbTs9ph8WiRSXL4nq7oS`

@@ -4,7 +4,7 @@
 
 > Fourth quarter, two minutes left .\. get locked in\. Cover: Jayson Tatum
 
-972 songs - 2 day 1 hr 4 min
+973 songs - 2 day 1 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -564,6 +564,7 @@
 | [Mopstick \(feat\. Kodak Black\)](https://open.spotify.com/track/5FAQb7Cfps6JCYl2ZjtWHO) | [French Montana](https://open.spotify.com/artist/6vXTefBL93Dj5IqAWq6OTv), [Kodak Black](https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7) | [Mopstick \(feat\. Kodak Black\)](https://open.spotify.com/album/1RuIdS69hrZ6ToCFOIRjYK) | 3:36 | 2022-06-24 | 2023-06-09 |
 | [Morant \(feat\. Skilla Baby\)](https://open.spotify.com/track/3skAfNDUhLK3dZsF9ac7Fw) | [Rowdy Rebel](https://open.spotify.com/artist/6LXRvV2OAtXF7685fzh3mj), [Skilla Baby](https://open.spotify.com/artist/1GVenmuuAtusi17LY6FvgI) | [Back Outside](https://open.spotify.com/album/4g0tiSLEGgiPOPTOMS5UGP) | 2:59 | 2023-12-08 | 2024-01-20 |
 | [Motion \(feat\. Sexyy Red & NaNaski\)](https://open.spotify.com/track/5Ryy52nsMyZhYhAxypC2b8) | [PLUTO](https://open.spotify.com/artist/4uqHgaeBynLBQgfhMEIm1G), [NaNaski](https://open.spotify.com/artist/0mEBhT853pcpz3xM3URKXf), [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A) | [Motion \(feat\. Sexyy Red & NaNaski\)](https://open.spotify.com/album/3uGhJedbjmZ0kGDqjp3bkP) | 3:12 | 2025-09-12 | 2025-10-18 |
+| [Motion \(with Jack Harlow\)](https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6) | [BNYX®](https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG), [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Motion \(with Jack Harlow\)](https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj) | 2:04 | 2026-12-11 |  |
 | [Motion God](https://open.spotify.com/track/4FpgCVHDfwcHQ17hJ9SyuL) | [Moneybagg Yo](https://open.spotify.com/artist/3tJoFztHeIJkJWMrx0td2f) | [Hard To Love](https://open.spotify.com/album/12QMwxaBwtZWp7BKBwzaol) | 2:22 | 2023-06-09 | 2024-04-19 |
 | [Motion God](https://open.spotify.com/track/75ZoVrZ4mXEsDxv1bQbEAS) | [Moneybagg Yo](https://open.spotify.com/artist/3tJoFztHeIJkJWMrx0td2f) | [Motion God](https://open.spotify.com/album/1TwrnBDlShNlNIn20c5h31) | 2:23 | 2023-05-18 | 2024-09-01 |
 | [Move Wrong \(feat\. VonOff1700\)](https://open.spotify.com/track/2SMF2u7O3EWWQOGOWV0saV) | [Polo G](https://open.spotify.com/artist/6AgTAQt8XS6jRWi4sX7w49), [VonOff1700](https://open.spotify.com/artist/47UhY4DqayBiq2gp43WOcZ) | [Move Wrong \(feat\. VonOff1700\)](https://open.spotify.com/album/7v6gSKQkaHs78xNG9FMLFd) | 2:19 | 2025-08-15 | 2025-11-29 |
@@ -864,7 +865,7 @@
 | [Time Today](https://open.spotify.com/track/6uVfaw60YYqa8dgBQMiPpl) | [Moneybagg Yo](https://open.spotify.com/artist/3tJoFztHeIJkJWMrx0td2f) | [Block Party Hits](https://open.spotify.com/album/3MvJRcMotAC5SFEoQqHa2X) | 2:16 | 2022-09-02 | 2022-11-14 |
 | [Time Today](https://open.spotify.com/track/2bo0HCDcZj8BYjoht9zYgk) | [Moneybagg Yo](https://open.spotify.com/artist/3tJoFztHeIJkJWMrx0td2f) | [Time Today](https://open.spotify.com/album/6bhDYrLxUl1AocYR05p91R) | 2:16 | 2021-09-02 |  |
 | [TMTC \(feat\. Quavo & G Herbo\)](https://open.spotify.com/track/39063YmH7xiNsJ3HptPR91) | [Yung Miami](https://open.spotify.com/artist/5lbW0rNhFyCiSlClBMYbki), [Quavo](https://open.spotify.com/artist/0VRj0yCOv2FXJNP47XQnx5), [G Herbo](https://open.spotify.com/artist/5QdEbQJ3ylBnc3gsIASAT5) | [Watch Dis!](https://open.spotify.com/album/6vGsnz0EkIqv9zYPFKub3j) | 3:24 | 2026-10-23 | 2026-11-07 |
-| [TODAY](https://open.spotify.com/track/33GV0jnaAWHmnSmYKrUTrq) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7) | [LOCKED IN](https://open.spotify.com/album/4yaN3XpOWa9P0oimUBQVpJ) | 2:03 | 2026-09-04 |  |
+| [TODAY](https://open.spotify.com/track/33GV0jnaAWHmnSmYKrUTrq) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7) | [LOCKED IN](https://open.spotify.com/album/4yaN3XpOWa9P0oimUBQVpJ) | 2:03 | 2026-09-04 | 2026-12-11 |
 | [TOES \(feat\. Lil Baby & Moneybagg Yo\)](https://open.spotify.com/track/2FvD20Z8aoWIePi7PoN8sG) | [DaBaby](https://open.spotify.com/artist/4r63FhuTkUYltbVAg5TQnk), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK), [Moneybagg Yo](https://open.spotify.com/artist/3tJoFztHeIJkJWMrx0td2f) | [KIRK](https://open.spotify.com/album/1NsTSXjVNE7XmZ8PmyW0wl) | 2:16 | 2021-09-02 | 2022-06-25 |
 | [TOKYO DRIFT](https://open.spotify.com/track/1hjDhXme9NEFlMjVwV8dd8) | [Nemzzz](https://open.spotify.com/artist/3DHtfeD4PsmR9YGhCP4VF7) | [LOCKED IN](https://open.spotify.com/album/4yaN3XpOWa9P0oimUBQVpJ) | 1:47 | 2026-09-04 | 2026-11-07 |
 | [Told ya](https://open.spotify.com/track/1OlqujaIFRNBKUIU6myAwe) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx) | [Up 2 Më](https://open.spotify.com/album/1x55Z0fYARLdeJVjG2UESs) | 3:08 | 2023-02-17 | 2023-02-22 |

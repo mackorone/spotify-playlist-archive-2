@@ -1558,7 +1558,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 161250,
       "name": "BADASS",
       "url": "https://open.spotify.com/track/6nIRQecf0Wpfbm078oZTsr"
@@ -9790,7 +9790,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 288500,
       "name": "Phantom Ferrari",
       "url": "https://open.spotify.com/track/0dnt38asO3oUxL04np42Ir"
@@ -13091,6 +13091,36 @@
     },
     {
       "album": {
+        "name": "Tuu",
+        "url": "https://open.spotify.com/album/2dWIdOxVv9NvNEEvaopnE5"
+      },
+      "artists": [
+        {
+          "name": "Harrdy Sandhu",
+          "url": "https://open.spotify.com/artist/4ITkqBlf5eoVCOFwsJCnqo"
+        },
+        {
+          "name": "Rony Ajnali",
+          "url": "https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw"
+        },
+        {
+          "name": "Gill Machhrai",
+          "url": "https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE"
+        },
+        {
+          "name": "MixSingh",
+          "url": "https://open.spotify.com/artist/05dG9pMLRWenxzvSmefE6U"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201854,
+      "name": "Tuu",
+      "url": "https://open.spotify.com/track/0EAnqEVLCcbRj3TXa6UC0K"
+    },
+    {
+      "album": {
         "name": "U Dnt Even Knw",
         "url": "https://open.spotify.com/album/3tgsNV9N5urgheGUWQbS6U"
       },
@@ -13952,6 +13982,28 @@
       "duration_ms": 178146,
       "name": "Who\u2019s That Girl",
       "url": "https://open.spotify.com/track/1mbDRFQEnfgUHdHs3iBWMC"
+    },
+    {
+      "album": {
+        "name": "Why?",
+        "url": "https://open.spotify.com/album/6gq9HC3DOPD96qfakj3eLw"
+      },
+      "artists": [
+        {
+          "name": "Kunwarr",
+          "url": "https://open.spotify.com/artist/6AnFaupnhQD1Ps8DX7Z7mV"
+        },
+        {
+          "name": "Dishant",
+          "url": "https://open.spotify.com/artist/03NjaVnVwllxUUcSUDglNJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157700,
+      "name": "Why?",
+      "url": "https://open.spotify.com/track/4N26X9sL75PL7UgVQPsOiG"
     },
     {
       "album": {

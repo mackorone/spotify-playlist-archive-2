@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdx7sCF75xKy.md) - [plain]
 
 > Our editors' top picks from EQUAL Singapore & Malaysia 2026\. Cover: Mimifly
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,378 likes - 60 songs - 3 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,376 likes - 60 songs - 3 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdx7sCF75xKy.md) - [plain]
 | 59 | [不怪不愛](https://open.spotify.com/track/2gXSlO4Oijj85CW102xMqf) | [Yokez](https://open.spotify.com/artist/5wtspqsX3OxPu1JTRQTqus), [Soph T.](https://open.spotify.com/artist/2lP0iXobpSDobEhi2eI4eP), [J.M3](https://open.spotify.com/artist/1iuvFwzMREPmNlzoX1h8gx) | [不怪不愛](https://open.spotify.com/album/5zt7AO4ZL3Kw6cWC3Z9I4R) | 2:39 |
 | 60 | [if you don't love me](https://open.spotify.com/track/0QHvql697SLFk35xL6J8If) | [Yuna](https://open.spotify.com/artist/3kHVioJpVxlazAAKQ64pC1) | [THE VALOUR HOUR](https://open.spotify.com/album/2FHhVwTH9nsnSRNfFO0aHv) | 2:57 |
 
-Snapshot ID: `AAAAAJCv6fmlRvEZ/ZkbpoLtKmeFE0oQ`
+Snapshot ID: `AAAAAFEamx1N6bUmCjv9Yuuda8wk4exa`

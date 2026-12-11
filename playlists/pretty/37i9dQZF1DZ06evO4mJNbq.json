@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAABces1NoE36MIJaj4odkXBh",
+  "snapshot_id": "axiaAAAAAACOd4YaRTQPNTFwpeMF16ll",
   "tracks": [
     {
       "added_at": null,
@@ -123,22 +123,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Queen of Hearts",
-        "url": "https://open.spotify.com/album/5uAQzG8eTpqgOLqXqiGoIk"
-      },
-      "artists": [
-        {
-          "name": "Zolita",
-          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
-        }
-      ],
-      "duration_ms": 210893,
-      "name": "Small Town Scandal",
-      "url": "https://open.spotify.com/track/6HDN6dR62FhfxT9vhlXqfR"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Queen of Hearts (Deluxe Edition)",
         "url": "https://open.spotify.com/album/78gqMA4jrmtgwb9O94ZgYh"
       },
@@ -155,8 +139,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Evil Angel",
-        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
+        "name": "Queen of Hearts",
+        "url": "https://open.spotify.com/album/5uAQzG8eTpqgOLqXqiGoIk"
       },
       "artists": [
         {
@@ -164,9 +148,25 @@
           "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
         }
       ],
-      "duration_ms": 195616,
-      "name": "Shut Up and Cry",
-      "url": "https://open.spotify.com/track/0wtRqA9GmvxSpB7qSzPZYR"
+      "duration_ms": 210893,
+      "name": "Small Town Scandal",
+      "url": "https://open.spotify.com/track/6HDN6dR62FhfxT9vhlXqfR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Immaculate Conception",
+        "url": "https://open.spotify.com/album/6yQDhrI79pfK0n07dh0ZE7"
+      },
+      "artists": [
+        {
+          "name": "Zolita",
+          "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
+        }
+      ],
+      "duration_ms": 182608,
+      "name": "Holy",
+      "url": "https://open.spotify.com/track/31fgruFIDb9BwdU3xZgtHe"
     },
     {
       "added_at": null,
@@ -187,8 +187,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Immaculate Conception",
-        "url": "https://open.spotify.com/album/6yQDhrI79pfK0n07dh0ZE7"
+        "name": "Evil Angel",
+        "url": "https://open.spotify.com/album/6I71YS1YRE68mrNEM2Z7lO"
       },
       "artists": [
         {
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/7nnTzZ5tZrPx14iDnmjksU"
         }
       ],
-      "duration_ms": 182608,
-      "name": "Holy",
-      "url": "https://open.spotify.com/track/31fgruFIDb9BwdU3xZgtHe"
+      "duration_ms": 195616,
+      "name": "Shut Up and Cry",
+      "url": "https://open.spotify.com/track/0wtRqA9GmvxSpB7qSzPZYR"
     },
     {
       "added_at": null,

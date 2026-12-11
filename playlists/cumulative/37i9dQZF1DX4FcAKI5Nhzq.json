@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-10-13",
-  "description": "Future K-Pop hits! (Cover: CODE KUNST)",
+  "description": "Future K-Pop hits! (Cover: tripleS)",
   "name": "K-Pop Rising",
   "tracks": [
     {
@@ -1610,6 +1610,24 @@
       "duration_ms": 144458,
       "name": "attitude",
       "url": "https://open.spotify.com/track/1vUe6mjbe0ojhOzLGP51lL"
+    },
+    {
+      "album": {
+        "name": "Aura <Dream Drip>",
+        "url": "https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI"
+      },
+      "artists": [
+        {
+          "name": "tripleS",
+          "url": "https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254000,
+      "name": "Aura <Dream Drip>",
+      "url": "https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo"
     },
     {
       "album": {
@@ -16230,7 +16248,7 @@
       ],
       "date_added": "2026-07-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211573,
       "name": "KOREAN ANTHEM",
       "url": "https://open.spotify.com/track/4vYLZn6tCxVmabeB18FmUH"

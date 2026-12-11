@@ -1118,7 +1118,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 176568,
       "name": "Ah\u00ed",
       "url": "https://open.spotify.com/track/6DoUDG1GJrJf6eGQLUBBnm"
@@ -1765,6 +1765,24 @@
     },
     {
       "album": {
+        "name": "Amor Digital",
+        "url": "https://open.spotify.com/album/0pTmMt7oACl4Cdftb46n66"
+      },
+      "artists": [
+        {
+          "name": "Silvestre y La Naranja",
+          "url": "https://open.spotify.com/artist/1hE5imhaIrCEKoHLHW9aCO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176383,
+      "name": "Amor Digital",
+      "url": "https://open.spotify.com/track/00ooH7ryVlo7ohFbi8c4e7"
+    },
+    {
+      "album": {
         "name": "PITADA",
         "url": "https://open.spotify.com/album/5zSmYPGllvnokcYJfKBHYH"
       },
@@ -1944,6 +1962,28 @@
       "duration_ms": 170666,
       "name": "ANDO XXIL",
       "url": "https://open.spotify.com/track/0LxKI4Y1yMuJZzdJKcttU0"
+    },
+    {
+      "album": {
+        "name": "Angel",
+        "url": "https://open.spotify.com/album/3GIFRSRJBuBrW7vOBi1Gdb"
+      },
+      "artists": [
+        {
+          "name": "FMK",
+          "url": "https://open.spotify.com/artist/0dUyjgCyjfj5eMx6bX2TWf"
+        },
+        {
+          "name": "Los Cafres",
+          "url": "https://open.spotify.com/artist/2ST5XwWB4uXGKk2NXP8DUI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234285,
+      "name": "Angel",
+      "url": "https://open.spotify.com/track/7nyWg16sVDE4gtvS89ok8x"
     },
     {
       "album": {
@@ -2852,6 +2892,24 @@
       "duration_ms": 199032,
       "name": "back to friends",
       "url": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6"
+    },
+    {
+      "album": {
+        "name": "backstage / nosotros dos",
+        "url": "https://open.spotify.com/album/5sDdarIaCaRIPu5QZflcID"
+      },
+      "artists": [
+        {
+          "name": "Saramalacara",
+          "url": "https://open.spotify.com/artist/3QchzUOTSCKWmaRGEEiuir"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130285,
+      "name": "backstage",
+      "url": "https://open.spotify.com/track/4iZjJANuA2XK9EKSDPiIYZ"
     },
     {
       "album": {
@@ -8207,6 +8265,24 @@
     },
     {
       "album": {
+        "name": "Tierra De Chacareras",
+        "url": "https://open.spotify.com/album/34ekULw6AQFa1cszytgWCu"
+      },
+      "artists": [
+        {
+          "name": "Luciano Pereyra",
+          "url": "https://open.spotify.com/artist/6ZZ2DeepA3GpoGU4KwqSlU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159785,
+      "name": "El Mata Ara\u00f1as",
+      "url": "https://open.spotify.com/track/3dc4075OhsIzCdZ6ouh34Z"
+    },
+    {
+      "album": {
         "name": "El Merengue",
         "url": "https://open.spotify.com/album/6sU751LOdNBPvVErW1GunP"
       },
@@ -9384,6 +9460,28 @@
       "duration_ms": 191250,
       "name": "ESTA QUE QUEMA",
       "url": "https://open.spotify.com/track/38H5RjvcICmF10kJeZeyPM"
+    },
+    {
+      "album": {
+        "name": "Primera en casa",
+        "url": "https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM"
+      },
+      "artists": [
+        {
+          "name": "DJ Tao",
+          "url": "https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU"
+        },
+        {
+          "name": "L-Gante",
+          "url": "https://open.spotify.com/artist/4YYxffPVDFe9XoqqbRW6Bq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145116,
+      "name": "Estrellas",
+      "url": "https://open.spotify.com/track/5rtWZ8eT9XoUnQptkePm1q"
     },
     {
       "album": {
@@ -10588,7 +10686,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 291752,
       "name": "Gente Com\u00fan",
       "url": "https://open.spotify.com/track/64q641Y4BCpL4JLWMNdUfR"
@@ -14098,7 +14196,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 207280,
       "name": "Loco Un Poco",
       "url": "https://open.spotify.com/track/7dmdwwxTx9aoUsfXbRHIoQ"
@@ -15146,7 +15244,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 144650,
       "name": "MATADORA",
       "url": "https://open.spotify.com/track/6cWxlpfHEcNXojMyCKcIpx"
@@ -15222,7 +15320,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 140073,
       "name": "me asfixia LA CIUDAD",
       "url": "https://open.spotify.com/track/51hMMibOQhxk6kWWZdlL7m"
@@ -15462,6 +15560,28 @@
       "duration_ms": 173573,
       "name": "ME GUSTAS CC",
       "url": "https://open.spotify.com/track/4Hkp1TiYqGYhknFwtUsbqd"
+    },
+    {
+      "album": {
+        "name": "Me Hiciste Mierda",
+        "url": "https://open.spotify.com/album/61iA8QG8UMRTS7FbSfYVtg"
+      },
+      "artists": [
+        {
+          "name": "KHEA",
+          "url": "https://open.spotify.com/artist/4m6ubhNsdwF4psNf3R8kwR"
+        },
+        {
+          "name": "La T y La M",
+          "url": "https://open.spotify.com/artist/1FxPMQ9A0882eNDx3ZkD6B"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184402,
+      "name": "Me Hiciste Mierda",
+      "url": "https://open.spotify.com/track/0uumjfhuQmOKzm8XOysHrP"
     },
     {
       "album": {
@@ -16090,6 +16210,24 @@
       "duration_ms": 194896,
       "name": "mi nombre",
       "url": "https://open.spotify.com/track/0SOxTwy4KpvythrIe3xToH"
+    },
+    {
+      "album": {
+        "name": "CUMBIA EN EL FOG\u00d3N",
+        "url": "https://open.spotify.com/album/6ff7s6VNIltVPjibOTMPE9"
+      },
+      "artists": [
+        {
+          "name": "Rei",
+          "url": "https://open.spotify.com/artist/4IG1SDlwgNKzqTmjBrvY3K"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198236,
+      "name": "Mi persona favorita",
+      "url": "https://open.spotify.com/track/1eWqK6zWLDF6fz1FPNJw5F"
     },
     {
       "album": {
@@ -18866,7 +19004,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 186735,
       "name": "Pa' la Selecci\u00f3n",
       "url": "https://open.spotify.com/track/2l0hr2jYYXdkbF393AThLm"
@@ -22186,6 +22324,24 @@
       "duration_ms": 206946,
       "name": "REMIX EXCLUSIVO",
       "url": "https://open.spotify.com/track/3eqCJfgJJs8iKx49KO12s3"
+    },
+    {
+      "album": {
+        "name": "Reparto Argento",
+        "url": "https://open.spotify.com/album/0TNmm0ghqUjjFcuwZAOkIf"
+      },
+      "artists": [
+        {
+          "name": "mhtresuno",
+          "url": "https://open.spotify.com/artist/1S1AhqtlhBuOTsEaM1kAOQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173571,
+      "name": "Reparto Argento",
+      "url": "https://open.spotify.com/track/4l1cJu30N9QbCzW7JpmToV"
     },
     {
       "album": {
@@ -26138,7 +26294,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 232163,
       "name": "torpe",
       "url": "https://open.spotify.com/track/3zyaRbV2qnkJG8oIBv3P3I"
@@ -26705,6 +26861,24 @@
     },
     {
       "album": {
+        "name": "Tu Mentira",
+        "url": "https://open.spotify.com/album/4WvviMH8siqocjD2iH1Gjb"
+      },
+      "artists": [
+        {
+          "name": "Dalila",
+          "url": "https://open.spotify.com/artist/3ruk44IzmsPppwo7VOknwZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237217,
+      "name": "Tu Mentira",
+      "url": "https://open.spotify.com/track/3eVD8mc3e379aIpjOrgsEp"
+    },
+    {
+      "album": {
         "name": "Miranda Es Imposible!",
         "url": "https://open.spotify.com/album/1UTpvroWrhmgpntarWj1OO"
       },
@@ -26876,7 +27050,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 194560,
       "name": "Tu y yo",
       "url": "https://open.spotify.com/track/3TPJ3wIbNBNoYb9cisIAXY"
@@ -29252,7 +29426,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 143172,
       "name": "YA SUFRI POR AMOR",
       "url": "https://open.spotify.com/track/1QGwQaCkWA88Rcw8xuq4Py"

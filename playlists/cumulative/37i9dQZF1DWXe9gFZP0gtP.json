@@ -592,7 +592,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 148999,
       "name": "Amberine",
       "url": "https://open.spotify.com/track/7fwk43eNlb4uWiXzQK6M03"
@@ -2324,6 +2324,24 @@
       "duration_ms": 269500,
       "name": "Clarity",
       "url": "https://open.spotify.com/track/7mgX4lCdmvSN2lacmXAlSK"
+    },
+    {
+      "album": {
+        "name": "Cliffs of Light",
+        "url": "https://open.spotify.com/album/62XBBS6BNMRy9WAWxLsy5I"
+      },
+      "artists": [
+        {
+          "name": "Planetone",
+          "url": "https://open.spotify.com/artist/4epLhV6jzBnism1loSlMcD"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176000,
+      "name": "Cliffs of Light",
+      "url": "https://open.spotify.com/track/2ciheNZexTDOieBkT0r4YT"
     },
     {
       "album": {
@@ -4744,6 +4762,24 @@
       "duration_ms": 143376,
       "name": "Fading Into Dreams",
       "url": "https://open.spotify.com/track/7oGd6fxsrIDOP3Z6Wm6xm0"
+    },
+    {
+      "album": {
+        "name": "Fading Lights",
+        "url": "https://open.spotify.com/album/3f2S9tuBDEtYBnM7APmvkM"
+      },
+      "artists": [
+        {
+          "name": "Leon White",
+          "url": "https://open.spotify.com/artist/72ScelHE6WamhCvVXl9lp2"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147810,
+      "name": "Fading Lights",
+      "url": "https://open.spotify.com/track/6yK7I0md4HbXL6nr3pgw1Z"
     },
     {
       "album": {
@@ -7609,6 +7645,24 @@
     },
     {
       "album": {
+        "name": "Lingerer",
+        "url": "https://open.spotify.com/album/05Q7ZIAqEqdNztiPeO2Ftu"
+      },
+      "artists": [
+        {
+          "name": "Solitudine Sono",
+          "url": "https://open.spotify.com/artist/6QYh2EMjHTxtBCOxhBIRnZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168421,
+      "name": "Lingerer",
+      "url": "https://open.spotify.com/track/1D7lDrObnXPwNm1FcupysW"
+    },
+    {
+      "album": {
         "name": "Lioraen",
         "url": "https://open.spotify.com/album/51gKqYfluVLF9ge5xHBM6F"
       },
@@ -9262,6 +9316,24 @@
       "duration_ms": 198333,
       "name": "Nocturnal Vibes",
       "url": "https://open.spotify.com/track/5OhMr3bntCGijbYyib6rJp"
+    },
+    {
+      "album": {
+        "name": "North of Sleep",
+        "url": "https://open.spotify.com/album/7zQrkHjIjXmCoGTVuIXC1w"
+      },
+      "artists": [
+        {
+          "name": "Ekoha",
+          "url": "https://open.spotify.com/artist/6g6mFGyvQcunLY0Bfef1B4"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134000,
+      "name": "North of Sleep",
+      "url": "https://open.spotify.com/track/0SLvBuoANtQnc7QqMr6zej"
     },
     {
       "album": {
@@ -13690,6 +13762,42 @@
       "duration_ms": 169412,
       "name": "Through Your Eyes",
       "url": "https://open.spotify.com/track/1DERFIlUdiUtFCoLQIGdLj"
+    },
+    {
+      "album": {
+        "name": "Tidal Lock",
+        "url": "https://open.spotify.com/album/5CyzZjVCXriJQrIr7ZmyrH"
+      },
+      "artists": [
+        {
+          "name": "hue spell",
+          "url": "https://open.spotify.com/artist/2SlGjkq4is7FWe9pcI80a6"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152876,
+      "name": "Tidal Lock",
+      "url": "https://open.spotify.com/track/7ivmOgAeBd2d7Q67qdcz77"
+    },
+    {
+      "album": {
+        "name": "Time Reimagined",
+        "url": "https://open.spotify.com/album/7DW3HUZvUr692dQGUepEni"
+      },
+      "artists": [
+        {
+          "name": "Claddagh Glas",
+          "url": "https://open.spotify.com/artist/5bN4xLWNDmClCk5kO9tPfi"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "Time Reimagined",
+      "url": "https://open.spotify.com/track/35GOq4mXR5Q9VABfTiRqWE"
     },
     {
       "album": {

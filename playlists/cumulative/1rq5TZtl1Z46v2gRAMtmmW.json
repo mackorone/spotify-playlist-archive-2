@@ -6709,6 +6709,24 @@
     },
     {
       "album": {
+        "name": "Light Up",
+        "url": "https://open.spotify.com/album/5xlRYoi2vvP2dai6GHJvg1"
+      },
+      "artists": [
+        {
+          "name": "Elderbrook",
+          "url": "https://open.spotify.com/artist/2vf4pRsEY6LpL5tKmqWb64"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241992,
+      "name": "Light Up",
+      "url": "https://open.spotify.com/track/6rCd0IsZc3QTxo0G4ie2OW"
+    },
+    {
+      "album": {
         "name": "Like I Say (I runaway)",
         "url": "https://open.spotify.com/album/3jdwbGosiLl00nmhwpxFIx"
       },

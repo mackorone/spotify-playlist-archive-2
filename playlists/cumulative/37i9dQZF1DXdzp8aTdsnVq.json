@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-09-07",
-  "description": "Novedades y cl\u00e1sicos del popular g\u00e9nero colombiano. Foto: Binomio de Oro de Am\u00e9rica",
+  "description": "Novedades y cl\u00e1sicos del popular g\u00e9nero colombiano. Foto: Silvestre Dangond y Feid",
   "name": "Lo + del Vallenato",
   "tracks": [
     {
@@ -1222,7 +1222,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214015,
       "name": "Dos Inviernos",
       "url": "https://open.spotify.com/track/6dxiz1eCk52U62Yo69G0YJ"
@@ -1778,6 +1778,28 @@
       "duration_ms": 260049,
       "name": "Feliz Aniversario",
       "url": "https://open.spotify.com/track/5OTmOskSgLB3ZfH6mBL9gE"
+    },
+    {
+      "album": {
+        "name": "FLOREXER",
+        "url": "https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Silvestre Dangond",
+          "url": "https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202715,
+      "name": "FLOREXER",
+      "url": "https://open.spotify.com/track/3QF6MUJNpswKBkGtipsG2g"
     },
     {
       "album": {

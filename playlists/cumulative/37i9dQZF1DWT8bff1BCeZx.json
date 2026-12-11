@@ -2264,7 +2264,7 @@
       ],
       "date_added": "2026-05-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 1615365,
       "name": "BASKET OF PRAISE 3.0",
       "url": "https://open.spotify.com/track/6qpKHL8qjscYrzfYoSJoG9"
@@ -13605,6 +13605,32 @@
     },
     {
       "album": {
+        "name": "Father's House",
+        "url": "https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX"
+      },
+      "artists": [
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "LE:GEND",
+          "url": "https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2"
+        },
+        {
+          "name": "Sunkey Daniel",
+          "url": "https://open.spotify.com/artist/7IdxAtzHsVz6Huvtylg2uB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211760,
+      "name": "Moli",
+      "url": "https://open.spotify.com/track/3W685fAux52ys6yYukSQy9"
+    },
+    {
+      "album": {
         "name": "Moment",
         "url": "https://open.spotify.com/album/22PQQnMMjotxsJ42Qgjrl8"
       },
@@ -17418,7 +17444,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155789,
       "name": "O\u2019ZA",
       "url": "https://open.spotify.com/track/1FBMdIausLGvaXp5munFks"
@@ -18792,6 +18818,28 @@
       "duration_ms": 189382,
       "name": "Right Here (It Must Be)",
       "url": "https://open.spotify.com/track/3WE6NG4DHL1RbbPoKvId64"
+    },
+    {
+      "album": {
+        "name": "Rise Again",
+        "url": "https://open.spotify.com/album/5FrJflz2EWkq9f03XQEx5D"
+      },
+      "artists": [
+        {
+          "name": "yoyo michael",
+          "url": "https://open.spotify.com/artist/2UJIApZoVW4enFYjW39Tfv"
+        },
+        {
+          "name": "nedrich",
+          "url": "https://open.spotify.com/artist/4sB1pk30amMaMVQhAkxACL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223448,
+      "name": "Rise Again",
+      "url": "https://open.spotify.com/track/22hwQsNi8ZXbldgBnRGdXm"
     },
     {
       "album": {

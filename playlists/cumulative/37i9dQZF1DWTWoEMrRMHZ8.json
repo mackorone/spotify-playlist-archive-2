@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-18",
-  "description": "As belas novidades da MPB. Foto: Anelis Assump\u00e7\u00e3o",
+  "description": "As belas novidades da MPB. Foto: Luedji Luna",
   "name": "Divina MPB",
   "tracks": [
     {
@@ -4013,6 +4013,24 @@
     },
     {
       "album": {
+        "name": "Bras\u00edlia",
+        "url": "https://open.spotify.com/album/0wtWA5QlBq59Gja3oMGCwu"
+      },
+      "artists": [
+        {
+          "name": "Fi Barreto",
+          "url": "https://open.spotify.com/artist/5hJ0ykBQGDxLmp3Lw7DpBe"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180358,
+      "name": "Bras\u00edlia",
+      "url": "https://open.spotify.com/track/3y30STY0AkiGvjdZDRW7YC"
+    },
+    {
+      "album": {
         "name": "Fantasia + Breu",
         "url": "https://open.spotify.com/album/0CdueUTNeWbN9cKQ780s7v"
       },
@@ -7672,7 +7690,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205415,
       "name": "Dr\u00e3o",
       "url": "https://open.spotify.com/track/3iULRVHchU7ARgxHrIzsTS"
@@ -8560,6 +8578,28 @@
       "duration_ms": 147925,
       "name": "Estrela Negr\u00edssima",
       "url": "https://open.spotify.com/track/3Hiq2UxTdyOQdZ1EUaZCUG"
+    },
+    {
+      "album": {
+        "name": "Estrelas Ca\u00eddas (Inspirada na obra de Renata Leoa)",
+        "url": "https://open.spotify.com/album/68l3mcTaF7kxYihUDv5AjS"
+      },
+      "artists": [
+        {
+          "name": "Luedji Luna",
+          "url": "https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc"
+        },
+        {
+          "name": "TOTAL ARTE",
+          "url": "https://open.spotify.com/artist/5c32CVtPyHhvnaaBpfROK7"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228739,
+      "name": "Estrelas Ca\u00eddas (Inspirada na obra de Renata Leoa)",
+      "url": "https://open.spotify.com/track/5tMLXRAKV6sMvUUkupinSb"
     },
     {
       "album": {
@@ -17008,7 +17048,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 249856,
       "name": "Os Amantes (Trilha Sonora de \u201cA Nobreza do Amor\u201d)",
       "url": "https://open.spotify.com/track/2qsEj3ukRXgYA1bJuOkD0m"
@@ -18176,7 +18216,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 138875,
       "name": "PIOR EM TUDO",
       "url": "https://open.spotify.com/track/6VJSeqMRawJ5OKavnBZCvT"
@@ -19320,7 +19360,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 213157,
       "name": "Previs\u00e3o do Tempo",
       "url": "https://open.spotify.com/track/6WhTPX1PJdBWE2deYUnEpc"
@@ -22463,6 +22503,24 @@
     },
     {
       "album": {
+        "name": "Serotonina",
+        "url": "https://open.spotify.com/album/3JCDP9C8uiGpQ9guuafTzH"
+      },
+      "artists": [
+        {
+          "name": "Lizandra",
+          "url": "https://open.spotify.com/artist/3sxbfZzDDFlTIqJ8jBwLLl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198496,
+      "name": "Serotonina",
+      "url": "https://open.spotify.com/track/1OUGtze5i545rvGJW5Sc2t"
+    },
+    {
+      "album": {
         "name": "Ser\u00e1 que eu t\u00f4 gostando dela?",
         "url": "https://open.spotify.com/album/3slNVgQpPfoynH15INuJuG"
       },
@@ -25160,7 +25218,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 102143,
       "name": "Uirapuru",
       "url": "https://open.spotify.com/track/0g0D5vPj0f3a0IX4Ji6KrJ"

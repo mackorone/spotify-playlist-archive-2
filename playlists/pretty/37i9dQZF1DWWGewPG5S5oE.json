@@ -1,12 +1,12 @@
 {
   "description": "\u65e5\u672c\u306e\u73fe\u4ee3\u30b8\u30e3\u30ba\u30b7\u30fc\u30f3\u3067\u6d3b\u8e8d\u3059\u308b\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u3092\u30d4\u30c3\u30af\u30a2\u30c3\u30d7\u3002 cover: 4Aces",
-  "num_followers": 51868,
+  "num_followers": 51874,
   "original_name": "Modern Jazz Japan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABUPHWtfjQw3ngWwQj2l7GUhTWr6",
+  "snapshot_id": "AAAAAKkkqalmWINuT2e/zNtUv/lr0DRx",
   "tracks": [
     {
       "added_at": "2026-11-10 15:00:23",
@@ -615,6 +615,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "A Gift for You",
+        "url": "https://open.spotify.com/album/5Nlj7ixqkpgloUZZWFdOKM"
+      },
+      "artists": [
+        {
+          "name": "YoYo the \"Pianoman\"",
+          "url": "https://open.spotify.com/artist/13JV96EGwDoC6yn9h2HIl7"
+        }
+      ],
+      "duration_ms": 362551,
+      "name": "Beautiful Smile - \"Pianoman\" Album Full ver.",
+      "url": "https://open.spotify.com/track/16tAecK1qfWKagmzFIYG30"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Sue Ann \uff5e\u30a2\u30f3\u30c8\u30cb\u30aa\u30fb\u30ab\u30eb\u30ed\u30b9\u30fb\u30b8\u30e7\u30d3\u30f3\u3078\u306e\u30aa\u30de\u30fc\u30b8\u30e5 (Deluxe)",
         "url": "https://open.spotify.com/album/7hKAowNMFPIFXqXkxUWab3"
       },
@@ -631,18 +647,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "A Gift for You",
-        "url": "https://open.spotify.com/album/5Nlj7ixqkpgloUZZWFdOKM"
+        "name": "Motion",
+        "url": "https://open.spotify.com/album/3vvWOj5tFzPWTGMQRfODnX"
       },
       "artists": [
         {
-          "name": "YoYo the \"Pianoman\"",
-          "url": "https://open.spotify.com/artist/13JV96EGwDoC6yn9h2HIl7"
+          "name": "soraya",
+          "url": "https://open.spotify.com/artist/7DoRNL58n5KeGL50dxSvlB"
         }
       ],
-      "duration_ms": 362551,
-      "name": "Beautiful Smile - \"Pianoman\" Album Full ver.",
-      "url": "https://open.spotify.com/track/16tAecK1qfWKagmzFIYG30"
+      "duration_ms": 349329,
+      "name": "Gravity",
+      "url": "https://open.spotify.com/track/4y91NCwOXl4y3wM9S40N3v"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -663,22 +679,6 @@
       "duration_ms": 291040,
       "name": "Go around in circles",
       "url": "https://open.spotify.com/track/2tJc9tvjkhmYlk191KcLJc"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Motion",
-        "url": "https://open.spotify.com/album/3vvWOj5tFzPWTGMQRfODnX"
-      },
-      "artists": [
-        {
-          "name": "soraya",
-          "url": "https://open.spotify.com/artist/7DoRNL58n5KeGL50dxSvlB"
-        }
-      ],
-      "duration_ms": 349329,
-      "name": "Gravity",
-      "url": "https://open.spotify.com/track/4y91NCwOXl4y3wM9S40N3v"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -791,34 +791,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Looking Back, Looking Forward",
-        "url": "https://open.spotify.com/album/6w0M77ojQG15lyvKfwNsBq"
+        "name": "TAPES of ACES - Side A",
+        "url": "https://open.spotify.com/album/1yjAcsYQJsIV0clinEa7XC"
       },
       "artists": [
         {
-          "name": "\u79e9\u7236\u82f1\u91cc",
-          "url": "https://open.spotify.com/artist/3zVWuFMxi3W6BBeKUZX8GO"
-        },
-        {
-          "name": "Remy Le Boeuf",
-          "url": "https://open.spotify.com/artist/6fKaPbQlGgDcbtF90RD8iH"
-        },
-        {
-          "name": "Charlie Lincoln",
-          "url": "https://open.spotify.com/artist/1yr32zeF3gnfCdUZwDn5xr"
-        },
-        {
-          "name": "Keita Ogawa",
-          "url": "https://open.spotify.com/artist/65DEy8AaHS57VLDqkpOm84"
-        },
-        {
-          "name": "Kan",
-          "url": "https://open.spotify.com/artist/3wjmuKXErsPpqNOtjT3j2x"
+          "name": "4Aces",
+          "url": "https://open.spotify.com/artist/0cGZA2kMIfhG2EJ4O6cIoL"
         }
       ],
-      "duration_ms": 369506,
-      "name": "Fuji",
-      "url": "https://open.spotify.com/track/5RCinVhZYDE08L3TF4OW1R"
+      "duration_ms": 409000,
+      "name": "S.Y.P.T. (Show Your PentaTonic)",
+      "url": "https://open.spotify.com/track/0gFKed5Y8BJrJ8EB34SNT4"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -855,18 +839,34 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "TAPES of ACES - Side A",
-        "url": "https://open.spotify.com/album/1yjAcsYQJsIV0clinEa7XC"
+        "name": "Looking Back, Looking Forward",
+        "url": "https://open.spotify.com/album/6w0M77ojQG15lyvKfwNsBq"
       },
       "artists": [
         {
-          "name": "4Aces",
-          "url": "https://open.spotify.com/artist/0cGZA2kMIfhG2EJ4O6cIoL"
+          "name": "\u79e9\u7236\u82f1\u91cc",
+          "url": "https://open.spotify.com/artist/3zVWuFMxi3W6BBeKUZX8GO"
+        },
+        {
+          "name": "Remy Le Boeuf",
+          "url": "https://open.spotify.com/artist/6fKaPbQlGgDcbtF90RD8iH"
+        },
+        {
+          "name": "Charlie Lincoln",
+          "url": "https://open.spotify.com/artist/1yr32zeF3gnfCdUZwDn5xr"
+        },
+        {
+          "name": "Keita Ogawa",
+          "url": "https://open.spotify.com/artist/65DEy8AaHS57VLDqkpOm84"
+        },
+        {
+          "name": "Kan",
+          "url": "https://open.spotify.com/artist/3wjmuKXErsPpqNOtjT3j2x"
         }
       ],
-      "duration_ms": 409000,
-      "name": "S.Y.P.T. (Show Your PentaTonic)",
-      "url": "https://open.spotify.com/track/0gFKed5Y8BJrJ8EB34SNT4"
+      "duration_ms": 369506,
+      "name": "Fuji",
+      "url": "https://open.spotify.com/track/5RCinVhZYDE08L3TF4OW1R"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -919,18 +919,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "kopfkino",
-        "url": "https://open.spotify.com/album/5E2B6rVoK14lDOjYsXQHSN"
+        "name": "Lines",
+        "url": "https://open.spotify.com/album/2p4PWeYlcUFGCRKZfge8Fe"
       },
       "artists": [
         {
-          "name": "\u9999\u7530 \u60a0\u771f",
-          "url": "https://open.spotify.com/artist/6VzrikesByN5Ogb8A67n47"
+          "name": "\u58f7\u962a\u5065\u767b",
+          "url": "https://open.spotify.com/artist/2fTo5V5D3gAogcZuVKIpdQ"
         }
       ],
-      "duration_ms": 183973,
-      "name": "kopfkino",
-      "url": "https://open.spotify.com/track/20ZQW7lVjcw1XP7LWtJLeB"
+      "duration_ms": 313080,
+      "name": "Rhizome Changes",
+      "url": "https://open.spotify.com/track/5ed2reDZh99JGolP1p8AXc"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -951,34 +951,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Lines",
-        "url": "https://open.spotify.com/album/2p4PWeYlcUFGCRKZfge8Fe"
+        "name": "kopfkino",
+        "url": "https://open.spotify.com/album/5E2B6rVoK14lDOjYsXQHSN"
       },
       "artists": [
         {
-          "name": "\u58f7\u962a\u5065\u767b",
-          "url": "https://open.spotify.com/artist/2fTo5V5D3gAogcZuVKIpdQ"
+          "name": "\u9999\u7530 \u60a0\u771f",
+          "url": "https://open.spotify.com/artist/6VzrikesByN5Ogb8A67n47"
         }
       ],
-      "duration_ms": 313080,
-      "name": "Rhizome Changes",
-      "url": "https://open.spotify.com/track/5ed2reDZh99JGolP1p8AXc"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "SOLA no SOLO",
-        "url": "https://open.spotify.com/album/5wJnz1agDgSQUdhO9knOwU"
-      },
-      "artists": [
-        {
-          "name": "\u85e4\u4e95 \u7a7a",
-          "url": "https://open.spotify.com/artist/2AMGwrpqbwLg1tZjDgnvQt"
-        }
-      ],
-      "duration_ms": 241932,
-      "name": "\u9752\u306b\u67d3\u307e\u308b\u6a4b",
-      "url": "https://open.spotify.com/track/1GIBSgeHXVffa70A6H6x6v"
+      "duration_ms": 183973,
+      "name": "kopfkino",
+      "url": "https://open.spotify.com/track/20ZQW7lVjcw1XP7LWtJLeB"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1019,6 +1003,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "SOLA no SOLO",
+        "url": "https://open.spotify.com/album/5wJnz1agDgSQUdhO9knOwU"
+      },
+      "artists": [
+        {
+          "name": "\u85e4\u4e95 \u7a7a",
+          "url": "https://open.spotify.com/artist/2AMGwrpqbwLg1tZjDgnvQt"
+        }
+      ],
+      "duration_ms": 241932,
+      "name": "\u9752\u306b\u67d3\u307e\u308b\u6a4b",
+      "url": "https://open.spotify.com/track/1GIBSgeHXVffa70A6H6x6v"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Into My System",
         "url": "https://open.spotify.com/album/44TqGExh3o6ucPOPsokHRt"
       },
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Blood But Blues",
-        "url": "https://open.spotify.com/album/5aUhK30kDj2pXn31qT634w"
-      },
-      "artists": [
-        {
-          "name": "Okazaki Brothers",
-          "url": "https://open.spotify.com/artist/01qkwx0gz2UsuCR9iTTi1d"
-        }
-      ],
-      "duration_ms": 433586,
-      "name": "Gotta Decent Shoes?",
-      "url": "https://open.spotify.com/track/5QKHJtbjIt9kKGmVmVvTDq"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "A Walk in Life",
         "url": "https://open.spotify.com/album/66a5UKnW2qZdFmItUgReg3"
       },
@@ -1087,6 +1071,22 @@
       "duration_ms": 485612,
       "name": "Pathos",
       "url": "https://open.spotify.com/track/55kHKJPafkM9HynXY0oozI"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Blood But Blues",
+        "url": "https://open.spotify.com/album/5aUhK30kDj2pXn31qT634w"
+      },
+      "artists": [
+        {
+          "name": "Okazaki Brothers",
+          "url": "https://open.spotify.com/artist/01qkwx0gz2UsuCR9iTTi1d"
+        }
+      ],
+      "duration_ms": 433586,
+      "name": "Gotta Decent Shoes?",
+      "url": "https://open.spotify.com/track/5QKHJtbjIt9kKGmVmVvTDq"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Today Is Another Day",
-        "url": "https://open.spotify.com/album/1rfz7JSqXPVU4w2gxm49Yf"
-      },
-      "artists": [
-        {
-          "name": "Chihiro Yamanaka",
-          "url": "https://open.spotify.com/artist/6o9XvN8S83IlUqiDA4XIqD"
-        }
-      ],
-      "duration_ms": 376013,
-      "name": "So Tender",
-      "url": "https://open.spotify.com/track/6SGFjRU5INlp6dBTLWfr4O"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "\u5076\u7136\u306e\u4e00\u81f4",
         "url": "https://open.spotify.com/album/77LZP3ZbG1hbKmSUzzdgkJ"
       },
@@ -1179,6 +1163,22 @@
       "duration_ms": 251445,
       "name": "\u5076\u7136\u306e\u4e00\u81f4",
       "url": "https://open.spotify.com/track/4t9kLLMLdjWfEtXbM3K6r1"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Today Is Another Day",
+        "url": "https://open.spotify.com/album/1rfz7JSqXPVU4w2gxm49Yf"
+      },
+      "artists": [
+        {
+          "name": "Chihiro Yamanaka",
+          "url": "https://open.spotify.com/artist/6o9XvN8S83IlUqiDA4XIqD"
+        }
+      ],
+      "duration_ms": 376013,
+      "name": "So Tender",
+      "url": "https://open.spotify.com/track/6SGFjRU5INlp6dBTLWfr4O"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1241,6 +1241,22 @@
       "url": "https://open.spotify.com/track/6hvdH8mYINFsY9YtbhD1DU"
     },
     {
+      "added_at": "2026-12-11 01:46:32",
+      "album": {
+        "name": "\u30d6\u30e9\u30c3\u30af\u30fb\u30aa\u30fc\u30b7\u30e3\u30f3",
+        "url": "https://open.spotify.com/album/2qYeCCYYs8fPEkZMsTxaJr"
+      },
+      "artists": [
+        {
+          "name": "Mayumi Kojima",
+          "url": "https://open.spotify.com/artist/69KwGDPRjF78N117D0rLSU"
+        }
+      ],
+      "duration_ms": 186546,
+      "name": "\u30d6\u30e9\u30c3\u30af\u30fb\u30aa\u30fc\u30b7\u30e3\u30f3",
+      "url": "https://open.spotify.com/track/6Z3VElK2YASCpfNRDVnVig"
+    },
+    {
       "added_at": "2026-09-15 15:00:14",
       "album": {
         "name": "HARU",
@@ -1255,22 +1271,6 @@
       "duration_ms": 311935,
       "name": "HARU",
       "url": "https://open.spotify.com/track/5JhwlmQCauaK3cxXXRo5wz"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Bird Of Beauty",
-        "url": "https://open.spotify.com/album/0qvKH6LujY8DPBZXRzeVAI"
-      },
-      "artists": [
-        {
-          "name": "\u77f3\u5ddd\u7d05\u5948",
-          "url": "https://open.spotify.com/artist/3UPdKdHrWLHKDMWIMVk5kz"
-        }
-      ],
-      "duration_ms": 362559,
-      "name": "Bird Of Beauty",
-      "url": "https://open.spotify.com/track/5OmSzWSzMLHpTK1tp4zm95"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1291,18 +1291,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Quiet Clown",
-        "url": "https://open.spotify.com/album/0bqi6Hw8qCq4s5TFt9n7Wn"
+        "name": "Bird Of Beauty",
+        "url": "https://open.spotify.com/album/0qvKH6LujY8DPBZXRzeVAI"
       },
       "artists": [
         {
-          "name": "Solitary Circus",
-          "url": "https://open.spotify.com/artist/3tC21Y0BhX2kIIhcUIvaL3"
+          "name": "\u77f3\u5ddd\u7d05\u5948",
+          "url": "https://open.spotify.com/artist/3UPdKdHrWLHKDMWIMVk5kz"
         }
       ],
-      "duration_ms": 247266,
-      "name": "Half Moon",
-      "url": "https://open.spotify.com/track/2M0XvBBSxE26LTFfGIJQdU"
+      "duration_ms": 362559,
+      "name": "Bird Of Beauty",
+      "url": "https://open.spotify.com/track/5OmSzWSzMLHpTK1tp4zm95"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1319,6 +1319,22 @@
       "duration_ms": 250279,
       "name": "Terracotta",
       "url": "https://open.spotify.com/track/1w5v26yZEOV1hglLvElyI0"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Quiet Clown",
+        "url": "https://open.spotify.com/album/0bqi6Hw8qCq4s5TFt9n7Wn"
+      },
+      "artists": [
+        {
+          "name": "Solitary Circus",
+          "url": "https://open.spotify.com/artist/3tC21Y0BhX2kIIhcUIvaL3"
+        }
+      ],
+      "duration_ms": 247266,
+      "name": "Half Moon",
+      "url": "https://open.spotify.com/track/2M0XvBBSxE26LTFfGIJQdU"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1375,6 +1391,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "\u7167\u3089\u3059",
+        "url": "https://open.spotify.com/album/4pWSCXLQMUlFHlKzxQ17BE"
+      },
+      "artists": [
+        {
+          "name": "\u9b5a\u8fd4\u660e\u672a",
+          "url": "https://open.spotify.com/artist/1fxVeIoQpbBUEVZycjl8AP"
+        }
+      ],
+      "duration_ms": 399600,
+      "name": "\u66c7\u308a\u7a7a",
+      "url": "https://open.spotify.com/track/1CpklF118GMJNBM8HFtq0v"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Unstoppable journey",
         "url": "https://open.spotify.com/album/0sVwGWNZIzQm6kyWtwWHEN"
       },
@@ -1391,46 +1423,6 @@
       "duration_ms": 241714,
       "name": "Unstoppable journey",
       "url": "https://open.spotify.com/track/6xsIxv84qSgqehvLu7HPhK"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Sakura",
-        "url": "https://open.spotify.com/album/6Z3K33I4C210gGaHUwTt65"
-      },
-      "artists": [
-        {
-          "name": "Besties our sounds.",
-          "url": "https://open.spotify.com/artist/6FJMOfckruFu4GrRukKfcE"
-        },
-        {
-          "name": "Saori Yano",
-          "url": "https://open.spotify.com/artist/1w3uljZIAvrXeTUK5zj8ly"
-        },
-        {
-          "name": "\u4e08\u9752",
-          "url": "https://open.spotify.com/artist/2OIV28kmSGmQQUmgjOV5J5"
-        }
-      ],
-      "duration_ms": 259151,
-      "name": "Sakura",
-      "url": "https://open.spotify.com/track/7djuD2TyLhcKMaH9270auq"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "\u7167\u3089\u3059",
-        "url": "https://open.spotify.com/album/4pWSCXLQMUlFHlKzxQ17BE"
-      },
-      "artists": [
-        {
-          "name": "\u9b5a\u8fd4\u660e\u672a",
-          "url": "https://open.spotify.com/artist/1fxVeIoQpbBUEVZycjl8AP"
-        }
-      ],
-      "duration_ms": 399600,
-      "name": "\u66c7\u308a\u7a7a",
-      "url": "https://open.spotify.com/track/1CpklF118GMJNBM8HFtq0v"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1459,6 +1451,30 @@
       "duration_ms": 394065,
       "name": "Danse Macabre",
       "url": "https://open.spotify.com/track/7yhQ6CwshrZgwlW4JipRPQ"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Sakura",
+        "url": "https://open.spotify.com/album/6Z3K33I4C210gGaHUwTt65"
+      },
+      "artists": [
+        {
+          "name": "Besties our sounds.",
+          "url": "https://open.spotify.com/artist/6FJMOfckruFu4GrRukKfcE"
+        },
+        {
+          "name": "Saori Yano",
+          "url": "https://open.spotify.com/artist/1w3uljZIAvrXeTUK5zj8ly"
+        },
+        {
+          "name": "\u4e08\u9752",
+          "url": "https://open.spotify.com/artist/2OIV28kmSGmQQUmgjOV5J5"
+        }
+      ],
+      "duration_ms": 259151,
+      "name": "Sakura",
+      "url": "https://open.spotify.com/track/7djuD2TyLhcKMaH9270auq"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1503,6 +1519,22 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
+        "name": "Kazumi Tateishi Trio meets Beautiful Standards",
+        "url": "https://open.spotify.com/album/0eEfR2lSeW2SaYZ4BEFXUH"
+      },
+      "artists": [
+        {
+          "name": "Kazumi Tateishi Trio",
+          "url": "https://open.spotify.com/artist/0lrEYsRTl6UNtTagWmJAqZ"
+        }
+      ],
+      "duration_ms": 290933,
+      "name": "Raindrops Keep Fallin' On My Head",
+      "url": "https://open.spotify.com/track/2O4uIdTdn1JPC9DtnQpefK"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
         "name": "Frames",
         "url": "https://open.spotify.com/album/7tDTqHUZiN1exzi6bhrsI5"
       },
@@ -1523,22 +1555,6 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Kazumi Tateishi Trio meets Beautiful Standards",
-        "url": "https://open.spotify.com/album/0eEfR2lSeW2SaYZ4BEFXUH"
-      },
-      "artists": [
-        {
-          "name": "Kazumi Tateishi Trio",
-          "url": "https://open.spotify.com/artist/0lrEYsRTl6UNtTagWmJAqZ"
-        }
-      ],
-      "duration_ms": 290933,
-      "name": "Raindrops Keep Fallin' On My Head",
-      "url": "https://open.spotify.com/track/2O4uIdTdn1JPC9DtnQpefK"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
         "name": "Fresh Edge",
         "url": "https://open.spotify.com/album/1wOzTEloZZszyurStxt9Al"
       },
@@ -1551,6 +1567,22 @@
       "duration_ms": 81824,
       "name": "Fresh Edge",
       "url": "https://open.spotify.com/track/54h9qgJ1dKeLTEeS2eyy9P"
+    },
+    {
+      "added_at": "2026-09-15 15:00:14",
+      "album": {
+        "name": "Lithium",
+        "url": "https://open.spotify.com/album/2FT4ZcvJeEJbhDGWdpoS4f"
+      },
+      "artists": [
+        {
+          "name": "BIGYUKI",
+          "url": "https://open.spotify.com/artist/5bQhICu3eC2RFDr4OPRQHq"
+        }
+      ],
+      "duration_ms": 238939,
+      "name": "Lithium",
+      "url": "https://open.spotify.com/track/3z6bcFNsj7eZNzMuYgCYDV"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1571,22 +1603,6 @@
       "duration_ms": 195000,
       "name": "My Samba (feat. Skaai)",
       "url": "https://open.spotify.com/track/22vlyrI5cI6bnyCg2suFFs"
-    },
-    {
-      "added_at": "2026-09-15 15:00:14",
-      "album": {
-        "name": "Lithium",
-        "url": "https://open.spotify.com/album/2FT4ZcvJeEJbhDGWdpoS4f"
-      },
-      "artists": [
-        {
-          "name": "BIGYUKI",
-          "url": "https://open.spotify.com/artist/5bQhICu3eC2RFDr4OPRQHq"
-        }
-      ],
-      "duration_ms": 238939,
-      "name": "Lithium",
-      "url": "https://open.spotify.com/track/3z6bcFNsj7eZNzMuYgCYDV"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1699,18 +1715,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "HOPE FOR TOMORROW (LIVE)",
-        "url": "https://open.spotify.com/album/5XFMFFK0I0MArDSHcfFiM5"
+        "name": "Zig-Zag",
+        "url": "https://open.spotify.com/album/2uB686S8OuIgQ3QZHbJxyy"
       },
       "artists": [
         {
-          "name": "Sadao Watanabe",
-          "url": "https://open.spotify.com/artist/2hGDAhezELu9olOncSWZYI"
+          "name": "Hiroaki Nakahara",
+          "url": "https://open.spotify.com/artist/0SEnJE6D4QGANQU6IYGEq5"
         }
       ],
-      "duration_ms": 413506,
-      "name": "BUTTERFLY (LIVE)",
-      "url": "https://open.spotify.com/track/6ND3US4IXyqUN1v9UQEpl0"
+      "duration_ms": 266000,
+      "name": "Zig-Zag",
+      "url": "https://open.spotify.com/track/2TtrLyX6HKHCZPX0mebwEw"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1731,18 +1747,18 @@
     {
       "added_at": "2026-09-15 15:00:14",
       "album": {
-        "name": "Zig-Zag",
-        "url": "https://open.spotify.com/album/2uB686S8OuIgQ3QZHbJxyy"
+        "name": "HOPE FOR TOMORROW (LIVE)",
+        "url": "https://open.spotify.com/album/5XFMFFK0I0MArDSHcfFiM5"
       },
       "artists": [
         {
-          "name": "Hiroaki Nakahara",
-          "url": "https://open.spotify.com/artist/0SEnJE6D4QGANQU6IYGEq5"
+          "name": "Sadao Watanabe",
+          "url": "https://open.spotify.com/artist/2hGDAhezELu9olOncSWZYI"
         }
       ],
-      "duration_ms": 266000,
-      "name": "Zig-Zag",
-      "url": "https://open.spotify.com/track/2TtrLyX6HKHCZPX0mebwEw"
+      "duration_ms": 413506,
+      "name": "BUTTERFLY (LIVE)",
+      "url": "https://open.spotify.com/track/6ND3US4IXyqUN1v9UQEpl0"
     },
     {
       "added_at": "2026-09-15 15:00:14",
@@ -1839,6 +1855,22 @@
       "duration_ms": 213600,
       "name": "Raccoon",
       "url": "https://open.spotify.com/track/20ZpdLjSxQ7yAupAFQpMM7"
+    },
+    {
+      "added_at": "2026-12-11 01:46:32",
+      "album": {
+        "name": "Dressing Room",
+        "url": "https://open.spotify.com/album/5bcBJOjo07KMLq0WB0t40a"
+      },
+      "artists": [
+        {
+          "name": "JUTESETS",
+          "url": "https://open.spotify.com/artist/2CPomDYCyBRq6RT6VuKuGe"
+        }
+      ],
+      "duration_ms": 230505,
+      "name": "Dressing Room",
+      "url": "https://open.spotify.com/track/3g69RKvE7AebcFgJpfd425"
     },
     {
       "added_at": "2026-09-15 15:00:14",

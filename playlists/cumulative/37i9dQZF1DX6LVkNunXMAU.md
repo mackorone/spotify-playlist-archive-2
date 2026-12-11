@@ -2,9 +2,9 @@
 
 ### [folk & primavera](https://open.spotify.com/playlist/37i9dQZF1DX6LVkNunXMAU)
 
-> Folk latino de estación\. Foto: Sofia Macchi
+> Folk latino de estación\. Foto: Josearmen
 
-445 songs - 1 day 0 hr 29 min
+447 songs - 1 day 0 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [Amanece](https://open.spotify.com/track/3Jz3zwnn36LsrMfHExiyi8) | [Domingo Ondiz](https://open.spotify.com/artist/4HFtTxVr05lp6aUqDewlPH) | [Amanece](https://open.spotify.com/album/3h9qPl9P09pA3jzW0QJsfX) | 2:14 | 2022-05-20 | 2022-12-17 |
 | [Amante](https://open.spotify.com/track/63ItGyBtbfsR2zXTIxQZBz) | [Casandra Paz](https://open.spotify.com/artist/09uLTF7iK7cR3WsyhGJCoQ) | [Amante](https://open.spotify.com/album/1oHRJevcSdW6KVVZH81Uuk) | 3:51 | 2022-05-20 | 2026-01-28 |
 | [Amar al Mar](https://open.spotify.com/track/1ljAkjjUioQUcLzPrIoFw3) | [Leilén](https://open.spotify.com/artist/5ee7mOQEjMoEZyLVXrm3QG) | [Amar al Mar](https://open.spotify.com/album/3erEYkSwOCffOXdwnaCmR8) | 4:05 | 2023-07-28 | 2023-10-07 |
+| [amarillo](https://open.spotify.com/track/1S22zwlfnJ7Eq5hWmEtjHy) | [Josearmen](https://open.spotify.com/artist/2RB7pU0xCVApiluKSjpwyf), [Paula Prieto](https://open.spotify.com/artist/03ZdCrkA0RaY3tslOLbSTl) | [es el pop](https://open.spotify.com/album/4lASSpIquYIkffxmwSVDZF) | 1:57 | 2026-12-10 |  |
 | [Amiga](https://open.spotify.com/track/1MyeYdKKegyVW2LHenX63b) | [Miau Trío](https://open.spotify.com/artist/0WIn93XS8EmNaLPG3AZpeL) | [Amiga](https://open.spotify.com/album/0YaIQWmzrG5b0iWDwzvf5x) | 2:37 | 2023-07-21 | 2024-09-27 |
 | [amigas](https://open.spotify.com/track/7g7Ac0KHbnLTmVWg3tsorC) | [Lola Sanchez](https://open.spotify.com/artist/0KxltikyByuV300CJVM5xO) | [amigas](https://open.spotify.com/album/4zEnHXy8jciGLBavpnvleE) | 4:36 | 2026-11-20 |  |
 | [Amigos](https://open.spotify.com/track/3paGS7YujQAdNtfVUVMo7m) | [Cineplexx](https://open.spotify.com/artist/3lYwzzMJbMCXmBqjo0OdSz), [Sabina Odone](https://open.spotify.com/artist/6RCzTQcz74WFBYsX0xz9Pj) | [Amigos](https://open.spotify.com/album/4BZG3VdjcUO9c0fRoUaKHj) | 3:34 | 2023-10-06 | 2023-12-03 |
@@ -151,7 +152,7 @@
 | [el film \- Versión Acústica](https://open.spotify.com/track/7wCAh65r75ZHqyCJL4ZgZn) | [Los Otros Días](https://open.spotify.com/artist/3XQc1ORL38qQC9U0Z4do9V) | [Acústico](https://open.spotify.com/album/0eyeF19njYTKXXGLOmY4G5) | 2:49 | 2024-03-21 | 2026-08-28 |
 | [el gil](https://open.spotify.com/track/0j5MACLCW2AQVh82thXuJ7) | [Camarú](https://open.spotify.com/artist/36yItyZJx0Tw3OpFQADb8z) | [el gil](https://open.spotify.com/album/5floVE8LEUynVJ14Pr9EHD) | 4:32 | 2023-10-26 | 2026-05-29 |
 | [El Golpe](https://open.spotify.com/track/0xaFoCtIDOGIYZbv0Ptfli) | [Avepez](https://open.spotify.com/artist/5rErs8ODO5tJwXT53QeMMV), [Rosario Ortega](https://open.spotify.com/artist/6AvVNBiwAW7CXZPACAo2OB) | [El Golpe](https://open.spotify.com/album/2mM9AGAvBdr7AuS6Rmluv6) | 3:13 | 2023-05-12 | 2023-06-24 |
-| [El Mal Menor](https://open.spotify.com/track/338n877tcV0WcO8zWUt79v) | [Diego Lorenzini](https://open.spotify.com/artist/58ogXGbkmpbFtAbePMPiQ4) | [El Mal Menor](https://open.spotify.com/album/7cRBb3uHhCxSQhIpDsIGjh) | 4:40 | 2026-11-20 |  |
+| [El Mal Menor](https://open.spotify.com/track/338n877tcV0WcO8zWUt79v) | [Diego Lorenzini](https://open.spotify.com/artist/58ogXGbkmpbFtAbePMPiQ4) | [El Mal Menor](https://open.spotify.com/album/7cRBb3uHhCxSQhIpDsIGjh) | 4:40 | 2026-11-20 | 2026-12-11 |
 | [El Momento Perfecto](https://open.spotify.com/track/4OGw9dLKXsntDtdG1GLORh) | [El Zar](https://open.spotify.com/artist/1cj1ov4uZ0Htsx9PWDpNvi) | [El Momento Perfecto](https://open.spotify.com/album/5tHjR6ANArX00z5PzAhOvS) | 3:21 | 2022-05-20 | 2023-04-15 |
 | [El Mundo Siempre Estuvo Dividido en Dos](https://open.spotify.com/track/2mdZOkJvBqGaPmuqLLMp88) | [Alan Sutton y las criaturitas de la ansiedad](https://open.spotify.com/artist/3OFrGQrdXwm0UgTERW6LAV) | [El Mundo Siempre Estuvo Dividido en Dos](https://open.spotify.com/album/4DwDKGqyR2hp8roLeNrhYh) | 2:05 | 2023-04-21 | 2024-09-27 |
 | [El Olvido](https://open.spotify.com/track/6AAZTWONcwtb1exqHb4Qp6) | [Francisca y Los Exploradores](https://open.spotify.com/artist/2axDF0woEL8GYIoW93gPPf) | [El Olvido](https://open.spotify.com/album/4CoRBu3efY2P1QkJENdAg3) | 3:04 | 2023-07-07 | 2023-10-07 |
@@ -286,6 +287,7 @@
 | [No Te Puedo Decir Que No](https://open.spotify.com/track/2BB4nJnuMJnFy3jKGUWPni) | [Connie Isla](https://open.spotify.com/artist/3rRWzsERkCNBl27Nih029a), [Marki](https://open.spotify.com/artist/5wspxNfJ40p3YMUrwUaJ8J) | [No Te Puedo Decir Que No](https://open.spotify.com/album/0s4Yzgd1fDrjq05WBFSvvp) | 3:03 | 2022-05-20 | 2024-09-27 |
 | [No Ves Tal Vez](https://open.spotify.com/track/4vKh9YiqQQQHq7Bn2IdNbN) | [Lisandro Aristimuño](https://open.spotify.com/artist/0ovfSEcDqepf0vqJc811zQ), [Jono McCleery](https://open.spotify.com/artist/23usQJ95w7f95tnN4MJEgy) | [No Ves Tal Vez](https://open.spotify.com/album/3C4Cqb16lrZSpFoc772AIv) | 3:29 | 2023-04-07 | 2024-09-27 |
 | [Noche](https://open.spotify.com/track/1Blb2LWFnWEolYrBxEYMDh) | [Loli Cosmica](https://open.spotify.com/artist/4yDQsYGzevEpvJ9wfCCgkf), [Kren Organico](https://open.spotify.com/artist/5nDTov9cpo3TvqGjV64EfD) | [Noche](https://open.spotify.com/album/2D433GdpGuWT66rJZjCaTM) | 6:14 | 2025-10-27 |  |
+| [Noche No Te Vayas](https://open.spotify.com/track/0ro8yFQcjXsj8M2IO95btV) | [Virado](https://open.spotify.com/artist/2x5bC0BILZ4lQjCeZELupU), [minuel](https://open.spotify.com/artist/3zQJfyieBgl4gIlcxDQMmI) | [Noche No Te Vayas](https://open.spotify.com/album/74JrL2Fs7uYWMHCM6GUPLd) | 2:50 | 2026-12-10 |  |
 | [Noche Temática](https://open.spotify.com/track/7k6lLVdDN1pczDJzUhm4n7) | [Todo El Verano](https://open.spotify.com/artist/36ql1hMBBeWfqeQmK5vXn9) | [Noche Temática](https://open.spotify.com/album/551AmNqvXTAgw2NU5DfRJX) | 3:39 | 2023-07-07 | 2024-05-06 |
 | [nomás tú](https://open.spotify.com/track/2QOWWawJs7RLfttH4BXPXa) | [El David](https://open.spotify.com/artist/61h5RLs6eo1eapzuDzoA5b) | [nomás tú](https://open.spotify.com/album/638iojk5ANMxC2zlVcjd16) | 2:37 | 2022-05-20 | 2023-06-24 |
 | [Nosotros Dos](https://open.spotify.com/track/2dX6OVcDAYCjopRIoQalKQ) | [Cítrico](https://open.spotify.com/artist/00CoCNLLdB7cWFgA8NG5q9), [Goyo Degano](https://open.spotify.com/artist/2jdmT8GGcp6lWM58D0ROYf) | [Nosotros Dos](https://open.spotify.com/album/2u8lXaejQL4N9yhOeLdspj) | 4:06 | 2022-05-20 | 2023-10-07 |

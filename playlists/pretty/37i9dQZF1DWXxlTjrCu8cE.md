@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXxlTjrCu8cE.md) - [plain]
 
 > Pagodeira apresenta..\. O Melhor do Pagode 2026.
 
-[Spotify](https://open.spotify.com/user/spotify) - 209,973 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 210,024 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXxlTjrCu8cE.md) - [plain]
 | 49 | [Recente Demais \- Ao Vivo](https://open.spotify.com/track/77kob7tATBRaf2BLy6OxCk) | [Marvvila](https://open.spotify.com/artist/0pC5o5Jo4P8uNn2SSNmpXz), [Kamisa 10](https://open.spotify.com/artist/39VceBo0jXir85LCeAmAIs) | [Recente Demais \(Ao Vivo\)](https://open.spotify.com/album/6ubhnTDyttcykBUW89nOPD) | 2:54 |
 | 50 | [Por Inteiro \- Ao Vivo](https://open.spotify.com/track/1YxgQBYW4603XncYWcue0z) | [Ivete Sangalo](https://open.spotify.com/artist/7dzq55YG3wjViqexDwiycQ), [Péricles](https://open.spotify.com/artist/6gEzJZrbm0F4ihvE9iXR9z) | [Ivete Clareou \(Ao Vivo\)](https://open.spotify.com/album/4z5f87eXmibtf2VKzGbQZW) | 3:56 |
 
-Snapshot ID: `AAAAAODlQgMCwTBUSqlSnyHtBtJpc0fZ`
+Snapshot ID: `AAAAAMYVQLV+eUS9IIu0vQQ/3ZyZA4lN`

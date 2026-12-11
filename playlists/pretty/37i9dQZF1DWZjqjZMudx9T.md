@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjqjZMudx9T.md) - [plain]
 
 > De la Calle a la Cima con Anuel AA.
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,839,146 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,838,585 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjqjZMudx9T.md) - [plain]
 | 18 | [ESA NOTA](https://open.spotify.com/track/5neDRSv92WBRaVM6BpdiFo) | [Benja Valencia](https://open.spotify.com/artist/2N4rDzKt2aZK1ksES0YKBP), [Pablo Chill\-E](https://open.spotify.com/artist/2XcZshqzPKm3iZcmt73R8D), [Distobal](https://open.spotify.com/artist/2fbx2ZUJ47fJKCT3RKDEWD) | [ESA NOTA](https://open.spotify.com/album/1Qz8jdCTr8oBiZfFwkBUuY) | 3:04 |
 | 19 | [COGIENDO PAREJA](https://open.spotify.com/track/2A7dp4Skk43uXwKgaLMMJK) | [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B), [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [Apambichao, Vol\. 2](https://open.spotify.com/album/52MlGKVyJ0SCV9QDSZE96h) | 2:33 |
 | 20 | [Choque](https://open.spotify.com/track/13BRTUZGqD9ALCKVTxAePG) | [Bad Gyal](https://open.spotify.com/artist/4F4pp8NUW08JuXwnoxglpN), [Chencho Corleone](https://open.spotify.com/artist/37230BxxYs9ksS7OkZw3IU) | [Más Cara](https://open.spotify.com/album/1xrj7cbZtRtEt1KjXNFQ26) | 3:19 |
-| 21 | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
+| 21 | [Malas Ideas](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
 | 22 | [Vulnerable](https://open.spotify.com/track/7yRjUvz7l9z88Ln4RLaVTt) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [Ñengo Flow](https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz), [Jory Boy](https://open.spotify.com/artist/5lFhCi03HDneWzvCxGctrT) | [Vulnerable](https://open.spotify.com/album/4lJFHzrwI3bVojNcltDf9i) | 4:03 |
 | 23 | [WINDOW SHOPPER](https://open.spotify.com/track/39W7F5Ayk3AH8cS1IoT9zV) | [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX) | [WINDOW SHOPPER](https://open.spotify.com/album/35PiOjp1Z2AGxSbIh1fUGl) | 3:01 |
 | 24 | [Chulalai](https://open.spotify.com/track/30RQ0dBEbRWaIxb8Sfq9pa) | [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG), [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP) | [Chulalai](https://open.spotify.com/album/1HliYPbEeC03oqZAEbLlDk) | 3:33 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZjqjZMudx9T.md) - [plain]
 | 49 | [VeLDÁ](https://open.spotify.com/track/7d6yK8v8J484SWH5prIQiE) | [Bad Bunny](https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X), [Omar Courtz](https://open.spotify.com/artist/3E12tRURRvPfHz0hAMCFYc), [Dei V](https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP) | [DeBÍ TiRAR MáS FOToS](https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb) | 3:55 |
 | 50 | [Yo te conozco :\):](https://open.spotify.com/track/1yG1za0O6OK6sKa79xGtsA) | [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [FX De La Rose](https://open.spotify.com/album/10FrXNEY6Inn07cZFBf3k3) | 1:58 |
 
-Snapshot ID: `AAAAABhvU5S1E4c2PkYkv5LmpUdYhJ/W`
+Snapshot ID: `AAAAAK5B0+7xtp+uLtnkHLyWEjwI6jzN`

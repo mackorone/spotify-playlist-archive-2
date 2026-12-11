@@ -1,13 +1,33 @@
 {
-  "description": "May the odds be ever in your favor.",
-  "num_followers": 2077239,
+  "description": "girl groups unite \u270c\ufe0f",
+  "num_followers": 2077165,
   "original_name": "teen beats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACrEW1HZVaKSHZCOhGVvQ55KObOv",
+  "snapshot_id": "AAAAAEBXWDEV8mlRctqTK53YCSVX//iT",
   "tracks": [
+    {
+      "added_at": "2026-12-11 05:01:30",
+      "album": {
+        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
+      },
+      "artists": [
+        {
+          "name": "JADE",
+          "url": "https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3"
+        },
+        {
+          "name": "Lara Raj",
+          "url": "https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG"
+        }
+      ],
+      "duration_ms": 213000,
+      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
+    },
     {
       "added_at": "2026-11-13 05:02:19",
       "album": {
@@ -29,22 +49,6 @@
       "url": "https://open.spotify.com/track/1kz9S3PUFmvuApkUlbFV3e"
     },
     {
-      "added_at": "2026-11-06 05:01:54",
-      "album": {
-        "name": "My Body Isn't Ready (Orchestral Version from Sound City)",
-        "url": "https://open.spotify.com/album/7kjFKbcW8aAOXPLgZgjscS"
-      },
-      "artists": [
-        {
-          "name": "sombr",
-          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
-        }
-      ],
-      "duration_ms": 225550,
-      "name": "My Body Isn't Ready - Orchestral Version from Sound City",
-      "url": "https://open.spotify.com/track/5wA2qmCu9hcu6KAqNE4FOC"
-    },
-    {
       "added_at": "2026-12-04 05:01:42",
       "album": {
         "name": "crushed",
@@ -61,20 +65,20 @@
       "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
     },
     {
-      "added_at": "2026-12-04 05:01:42",
+      "added_at": "2026-12-11 05:01:30",
       "album": {
-        "name": "Christmas Kisses",
-        "url": "https://open.spotify.com/album/5MfeQZrrNfMqcaq03U9qOr"
+        "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+        "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ"
       },
       "artists": [
         {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+          "name": "The Kid LAROI",
+          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
         }
       ],
-      "duration_ms": 203653,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/5xDrO9DEDJGUQGfyoHvgDJ"
+      "duration_ms": 184040,
+      "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+      "url": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx"
     },
     {
       "added_at": "2026-11-23 00:02:20",
@@ -93,6 +97,54 @@
       "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe"
     },
     {
+      "added_at": "2026-10-20 00:37:35",
+      "album": {
+        "name": "Housewife",
+        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
+      },
+      "artists": [
+        {
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        }
+      ],
+      "duration_ms": 208810,
+      "name": "Housewife",
+      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
+    },
+    {
+      "added_at": "2026-12-04 05:01:42",
+      "album": {
+        "name": "Christmas Kisses",
+        "url": "https://open.spotify.com/album/5MfeQZrrNfMqcaq03U9qOr"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 203653,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/5xDrO9DEDJGUQGfyoHvgDJ"
+    },
+    {
+      "added_at": "2026-11-06 05:01:54",
+      "album": {
+        "name": "My Body Isn't Ready (Orchestral Version from Sound City)",
+        "url": "https://open.spotify.com/album/7kjFKbcW8aAOXPLgZgjscS"
+      },
+      "artists": [
+        {
+          "name": "sombr",
+          "url": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S"
+        }
+      ],
+      "duration_ms": 225550,
+      "name": "My Body Isn't Ready - Orchestral Version from Sound City",
+      "url": "https://open.spotify.com/track/5wA2qmCu9hcu6KAqNE4FOC"
+    },
+    {
       "added_at": "2026-11-06 05:01:54",
       "album": {
         "name": "take me home (4 christmas)",
@@ -107,6 +159,22 @@
       "duration_ms": 177685,
       "name": "take me home (4 christmas)",
       "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu"
+    },
+    {
+      "added_at": "2026-12-11 05:01:30",
+      "album": {
+        "name": "world apart",
+        "url": "https://open.spotify.com/album/1XDzsSEMlSfLdAOjGOVqxY"
+      },
+      "artists": [
+        {
+          "name": "Hudson Stone",
+          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
+        }
+      ],
+      "duration_ms": 183511,
+      "name": "world apart",
+      "url": "https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV"
     },
     {
       "added_at": "2026-10-09 04:00:48",
@@ -125,20 +193,36 @@
       "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
     },
     {
-      "added_at": "2026-10-20 00:37:35",
+      "added_at": "2026-09-04 04:02:32",
       "album": {
-        "name": "Housewife",
-        "url": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl"
+        "name": "PRIMA",
+        "url": "https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs"
       },
       "artists": [
         {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+          "name": "AD\u00c9LA",
+          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
         }
       ],
-      "duration_ms": 208810,
-      "name": "Housewife",
-      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0"
+      "duration_ms": 181270,
+      "name": "Nicole Kidman",
+      "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"
+    },
+    {
+      "added_at": "2026-11-20 06:18:33",
+      "album": {
+        "name": "Music All Over Her Body",
+        "url": "https://open.spotify.com/album/4JFxbRpXOCpwTX17AVL9qP"
+      },
+      "artists": [
+        {
+          "name": "Finn Askew",
+          "url": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
+        }
+      ],
+      "duration_ms": 153290,
+      "name": "Music All Over Her Body",
+      "url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8"
     },
     {
       "added_at": "2026-11-20 16:48:42",
@@ -155,6 +239,22 @@
       "duration_ms": 260146,
       "name": "I Won\u2019t Cry",
       "url": "https://open.spotify.com/track/6JtquM5z5dHAasE2FneWgP"
+    },
+    {
+      "added_at": "2026-12-11 05:01:30",
+      "album": {
+        "name": "Calico Christmas",
+        "url": "https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "duration_ms": 257896,
+      "name": "Calico Christmas",
+      "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
     },
     {
       "added_at": "2026-12-04 05:01:42",
@@ -205,6 +305,22 @@
       "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg"
     },
     {
+      "added_at": "2026-12-11 05:01:30",
+      "album": {
+        "name": "It's so fine",
+        "url": "https://open.spotify.com/album/5D5ymdmlSHDG7umrBcZ3hy"
+      },
+      "artists": [
+        {
+          "name": "Mckenna Grace",
+          "url": "https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE"
+        }
+      ],
+      "duration_ms": 178600,
+      "name": "It's so fine",
+      "url": "https://open.spotify.com/track/0BI04Da7YLU10A36jlirJd"
+    },
+    {
       "added_at": "2026-12-02 14:28:35",
       "album": {
         "name": "Just Your Type",
@@ -237,20 +353,20 @@
       "url": "https://open.spotify.com/track/3Cz6MZdwncB4qasyRPen4S"
     },
     {
-      "added_at": "2026-09-04 04:02:32",
+      "added_at": "2026-11-13 05:02:19",
       "album": {
-        "name": "PRIMA",
-        "url": "https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs"
+        "name": "ONCE UPON A TIME",
+        "url": "https://open.spotify.com/album/6EdSkWoFNcsrKV4tRPlzmq"
       },
       "artists": [
         {
-          "name": "AD\u00c9LA",
-          "url": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP"
+          "name": "PEGGY",
+          "url": "https://open.spotify.com/artist/1E6ADXoD9nUhFEwKgwjEdh"
         }
       ],
-      "duration_ms": 181270,
-      "name": "Nicole Kidman",
-      "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"
+      "duration_ms": 196000,
+      "name": "HERETIC",
+      "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
     },
     {
       "added_at": "2026-07-31 04:01:38",
@@ -267,6 +383,22 @@
       "duration_ms": 238505,
       "name": "brand new chanel$",
       "url": "https://open.spotify.com/track/3FZoov0ORtnr8TznSNI1y2"
+    },
+    {
+      "added_at": "2026-12-11 05:01:30",
+      "album": {
+        "name": "Monochrome",
+        "url": "https://open.spotify.com/album/1eSRKqXL2sY3uv8dDDtoBk"
+      },
+      "artists": [
+        {
+          "name": "Ella Red",
+          "url": "https://open.spotify.com/artist/1hH4ajSTZKIBhwRymnZi5R"
+        }
+      ],
+      "duration_ms": 188571,
+      "name": "Monochrome",
+      "url": "https://open.spotify.com/track/3XsSIaQMYMlTTBZKO3cO3d"
     },
     {
       "added_at": "2026-12-04 21:39:35",
@@ -333,38 +465,6 @@
       "url": "https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62"
     },
     {
-      "added_at": "2026-11-20 06:18:33",
-      "album": {
-        "name": "Music All Over Her Body",
-        "url": "https://open.spotify.com/album/4JFxbRpXOCpwTX17AVL9qP"
-      },
-      "artists": [
-        {
-          "name": "Finn Askew",
-          "url": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X"
-        }
-      ],
-      "duration_ms": 153290,
-      "name": "Music All Over Her Body",
-      "url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8"
-    },
-    {
-      "added_at": "2026-09-25 04:10:44",
-      "album": {
-        "name": "Talk",
-        "url": "https://open.spotify.com/album/2OFhbCpaulAiQr1AxmKIMP"
-      },
-      "artists": [
-        {
-          "name": "Hudson Stone",
-          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
-        }
-      ],
-      "duration_ms": 181490,
-      "name": "Talk",
-      "url": "https://open.spotify.com/track/3P8mp28VUVV0YQtyAYgwRM"
-    },
-    {
       "added_at": "2026-10-20 00:37:35",
       "album": {
         "name": "gay allegations ft. my girlfriend",
@@ -411,6 +511,22 @@
       "duration_ms": 206466,
       "name": "WHEREVER YOU ARE",
       "url": "https://open.spotify.com/track/2iOKMCvIUuekNonIJHDDKi"
+    },
+    {
+      "added_at": "2026-12-11 05:01:30",
+      "album": {
+        "name": "Crying While Kissing",
+        "url": "https://open.spotify.com/album/1J53mcvVOHwo0FFxNkewMy"
+      },
+      "artists": [
+        {
+          "name": "Lilah Pate",
+          "url": "https://open.spotify.com/artist/6nRNtZgO1Gw7sEYkduIN3I"
+        }
+      ],
+      "duration_ms": 202945,
+      "name": "Crying While Kissing",
+      "url": "https://open.spotify.com/track/7E1uBo4CUPukZFErpifHIn"
     },
     {
       "added_at": "2026-11-27 05:01:07",
@@ -565,6 +681,22 @@
       "url": "https://open.spotify.com/track/16tuNooxMkq5tjZ2loG8kP"
     },
     {
+      "added_at": "2026-10-16 04:01:42",
+      "album": {
+        "name": "Shy Girl",
+        "url": "https://open.spotify.com/album/3geXpNNZHdQD15uZV0uRj5"
+      },
+      "artists": [
+        {
+          "name": "Haute & Freddy",
+          "url": "https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR"
+        }
+      ],
+      "duration_ms": 187727,
+      "name": "Shy Girl",
+      "url": "https://open.spotify.com/track/7KNFJbMvPdplvrolBUkK2N"
+    },
+    {
       "added_at": "2026-11-25 00:15:40",
       "album": {
         "name": "Best Side",
@@ -659,22 +791,6 @@
       "duration_ms": 199270,
       "name": "Get \u2018Em Girls",
       "url": "https://open.spotify.com/track/0PLJ8yOxocpIiRlo20Bp0f"
-    },
-    {
-      "added_at": "2026-11-13 05:02:19",
-      "album": {
-        "name": "ONCE UPON A TIME",
-        "url": "https://open.spotify.com/album/6EdSkWoFNcsrKV4tRPlzmq"
-      },
-      "artists": [
-        {
-          "name": "PEGGY",
-          "url": "https://open.spotify.com/artist/1E6ADXoD9nUhFEwKgwjEdh"
-        }
-      ],
-      "duration_ms": 196000,
-      "name": "HERETIC",
-      "url": "https://open.spotify.com/track/5u74bjEr8UeSVFcBAcYGtP"
     },
     {
       "added_at": "2026-11-20 05:10:00",
@@ -789,22 +905,6 @@
       "url": "https://open.spotify.com/track/5ijSQwNVtyHAOZmaZuypAI"
     },
     {
-      "added_at": "2026-11-20 05:10:00",
-      "album": {
-        "name": "Leave With Me (Featured in Always Lalisa)",
-        "url": "https://open.spotify.com/album/4HlM53Ct0IOnrRdWLAGmAn"
-      },
-      "artists": [
-        {
-          "name": "LISA",
-          "url": "https://open.spotify.com/artist/5L1lO4eRHmJ7a0Q6csE5cT"
-        }
-      ],
-      "duration_ms": 184788,
-      "name": "Leave With Me",
-      "url": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G"
-    },
-    {
       "added_at": "2026-11-20 05:28:47",
       "album": {
         "name": "PERFECT STORM",
@@ -835,22 +935,6 @@
       "duration_ms": 212633,
       "name": "Someone to Hold (from the Netflix Film \"Steps\")",
       "url": "https://open.spotify.com/track/41GdHxKlxBzXZde4io6tbz"
-    },
-    {
-      "added_at": "2026-09-18 04:10:04",
-      "album": {
-        "name": "bad taste",
-        "url": "https://open.spotify.com/album/4w1gQavyvVaZmHcUuuKxJL"
-      },
-      "artists": [
-        {
-          "name": "Freya Skye",
-          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
-        }
-      ],
-      "duration_ms": 170400,
-      "name": "bad taste",
-      "url": "https://open.spotify.com/track/3TDVbddsKv0TrYdnLdrZZs"
     },
     {
       "added_at": "2026-11-20 05:28:47",
@@ -919,22 +1003,6 @@
       "duration_ms": 223935,
       "name": "expectations (feat. Chappell Roan)",
       "url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD"
-    },
-    {
-      "added_at": "2026-10-16 04:01:42",
-      "album": {
-        "name": "Shy Girl",
-        "url": "https://open.spotify.com/album/3geXpNNZHdQD15uZV0uRj5"
-      },
-      "artists": [
-        {
-          "name": "Haute & Freddy",
-          "url": "https://open.spotify.com/artist/66T34XqGkEWbzKWALSBDuR"
-        }
-      ],
-      "duration_ms": 187727,
-      "name": "Shy Girl",
-      "url": "https://open.spotify.com/track/7KNFJbMvPdplvrolBUkK2N"
     },
     {
       "added_at": "2026-11-13 05:02:19",
@@ -1045,22 +1113,6 @@
       "url": "https://open.spotify.com/track/4BuyW9oEVj7oliRL4P2kcs"
     },
     {
-      "added_at": "2026-11-13 05:02:19",
-      "album": {
-        "name": "GOLDEN HOUR : Part.6",
-        "url": "https://open.spotify.com/album/5UKj0Dge5ik5jw3JVjoxof"
-      },
-      "artists": [
-        {
-          "name": "ATEEZ",
-          "url": "https://open.spotify.com/artist/68KmkJeZGfwe1OUaivBa2L"
-        }
-      ],
-      "duration_ms": 206320,
-      "name": "UP",
-      "url": "https://open.spotify.com/track/2DpMn9r9LPpa5PaR4XGFBP"
-    },
-    {
       "added_at": "2026-10-30 04:01:42",
       "album": {
         "name": "Sensitive to the room, sensitive to the sound",
@@ -1157,22 +1209,6 @@
       "url": "https://open.spotify.com/track/62rwEl9PfnDqrjqNjApOwV"
     },
     {
-      "added_at": "2026-10-30 04:01:42",
-      "album": {
-        "name": "NOBODY'S HERO",
-        "url": "https://open.spotify.com/album/3eYPVRi6W4fG3JyzAcHnAA"
-      },
-      "artists": [
-        {
-          "name": "Ari Abdul",
-          "url": "https://open.spotify.com/artist/25jJ6vyXwTRa0e6XCcdR6U"
-        }
-      ],
-      "duration_ms": 199014,
-      "name": "NOBODY'S HERO",
-      "url": "https://open.spotify.com/track/4xK0It4Kdk80QGGVSW5ec9"
-    },
-    {
       "added_at": "2026-10-23 04:15:21",
       "album": {
         "name": "Nobody Wants This: Season 3 (Soundtrack from the Netflix Series)",
@@ -1187,22 +1223,6 @@
       "duration_ms": 212416,
       "name": "Home Tonight",
       "url": "https://open.spotify.com/track/15JWJHmZIpQMP0ojCUEW27"
-    },
-    {
-      "added_at": "2026-11-06 05:01:54",
-      "album": {
-        "name": "last call",
-        "url": "https://open.spotify.com/album/0jGPdZRhoVU4IM1BDdHCoK"
-      },
-      "artists": [
-        {
-          "name": "charlieonnafriday",
-          "url": "https://open.spotify.com/artist/1hmTCch4tWOJmdqkf8nSRA"
-        }
-      ],
-      "duration_ms": 155773,
-      "name": "last call",
-      "url": "https://open.spotify.com/track/3IzGKKKqXgL2aVcbQd3l3E"
     },
     {
       "added_at": "2026-10-30 04:01:42",
@@ -1283,22 +1303,6 @@
       "duration_ms": 156106,
       "name": "IMPULSIVE",
       "url": "https://open.spotify.com/track/6HkdUz90Kmcxr0cprI10UL"
-    },
-    {
-      "added_at": "2026-10-23 04:15:21",
-      "album": {
-        "name": "Nobody Wants This: Season 3 (Soundtrack from the Netflix Series)",
-        "url": "https://open.spotify.com/album/3NxKJiRAZkeZTJ6JvcHK0b"
-      },
-      "artists": [
-        {
-          "name": "Jessie Murph",
-          "url": "https://open.spotify.com/artist/2yLzlEFtIS0Q9UkyBZdQA7"
-        }
-      ],
-      "duration_ms": 184413,
-      "name": "Gorgeous",
-      "url": "https://open.spotify.com/track/4yBofFU6RdztFsyffEFwIp"
     },
     {
       "added_at": "2026-10-09 04:00:48",
@@ -1413,38 +1417,6 @@
       "url": "https://open.spotify.com/track/1qeDiZrY4LBsycOVHSlYWI"
     },
     {
-      "added_at": "2026-10-23 04:15:21",
-      "album": {
-        "name": "I Love You, or Whatever",
-        "url": "https://open.spotify.com/album/5HPRb2tueCP2qFJFbRLHPc"
-      },
-      "artists": [
-        {
-          "name": "Katherine Li",
-          "url": "https://open.spotify.com/artist/6C7CCNJVIGEla8AI1LuBxI"
-        }
-      ],
-      "duration_ms": 225480,
-      "name": "Glad You're Happy",
-      "url": "https://open.spotify.com/track/0P8aTiBuqNTtqxgLGv8XhM"
-    },
-    {
-      "added_at": "2026-10-16 04:01:42",
-      "album": {
-        "name": "December",
-        "url": "https://open.spotify.com/album/60cGJFX6vy6JxUODLUMJbS"
-      },
-      "artists": [
-        {
-          "name": "nate sib",
-          "url": "https://open.spotify.com/artist/4TNu2ZIE566yKwEhOT8eTv"
-        }
-      ],
-      "duration_ms": 142274,
-      "name": "December",
-      "url": "https://open.spotify.com/track/0fRUI9Za9WmVqnN8U2fAZ2"
-    },
-    {
       "added_at": "2026-10-02 04:02:19",
       "album": {
         "name": "Molly",
@@ -1481,38 +1453,6 @@
       "url": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4"
     },
     {
-      "added_at": "2026-10-20 00:37:35",
-      "album": {
-        "name": "TRALALA",
-        "url": "https://open.spotify.com/album/4pfxDNLAqfyDk5xVjddGIr"
-      },
-      "artists": [
-        {
-          "name": "manifest",
-          "url": "https://open.spotify.com/artist/2WjzL05RyqIk5n53sZc9nf"
-        }
-      ],
-      "duration_ms": 195869,
-      "name": "TRALALA",
-      "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg"
-    },
-    {
-      "added_at": "2026-10-23 04:15:21",
-      "album": {
-        "name": "Passion Isn't Rare",
-        "url": "https://open.spotify.com/album/7Iehhp14cGzyFbsl9suqCv"
-      },
-      "artists": [
-        {
-          "name": "Sarah Lola",
-          "url": "https://open.spotify.com/artist/1BLuDhATwVggi6ciHsgNNe"
-        }
-      ],
-      "duration_ms": 190828,
-      "name": "Passion Isn't Rare",
-      "url": "https://open.spotify.com/track/42J7aNa2mO69y98CQRdFis"
-    },
-    {
       "added_at": "2026-07-03 04:02:26",
       "album": {
         "name": "Visitor",
@@ -1527,26 +1467,6 @@
       "duration_ms": 173975,
       "name": "Great Expectation",
       "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe"
-    },
-    {
-      "added_at": "2026-10-02 04:02:19",
-      "album": {
-        "name": "Asleep Talking",
-        "url": "https://open.spotify.com/album/0yOCs3FpLPQhlEApShEkzi"
-      },
-      "artists": [
-        {
-          "name": "Magnus Ferrell",
-          "url": "https://open.spotify.com/artist/5CljSCTqoS1Yu0tNJZJcKe"
-        },
-        {
-          "name": "Kylie Cantrall",
-          "url": "https://open.spotify.com/artist/20EGKg0XsxPJ0GRHxfb9LX"
-        }
-      ],
-      "duration_ms": 156329,
-      "name": "Asleep Talking (feat. Kylie Cantrall)",
-      "url": "https://open.spotify.com/track/7J1LX5jk1ev01SFBxDphaa"
     },
     {
       "added_at": "2026-10-23 04:15:21",
@@ -1723,22 +1643,6 @@
       "duration_ms": 188531,
       "name": "SaWaDiKa",
       "url": "https://open.spotify.com/track/1VWiDyYTrqQhhmnWANWkFa"
-    },
-    {
-      "added_at": "2026-07-24 04:02:42",
-      "album": {
-        "name": "Animal",
-        "url": "https://open.spotify.com/album/3ybCwWDhYDt2GYSCYFiF83"
-      },
-      "artists": [
-        {
-          "name": "KATSEYE",
-          "url": "https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn"
-        }
-      ],
-      "duration_ms": 158494,
-      "name": "Animal",
-      "url": "https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX"
     },
     {
       "added_at": "2026-09-18 04:10:04",

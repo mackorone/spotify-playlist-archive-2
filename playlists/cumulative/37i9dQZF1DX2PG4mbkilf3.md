@@ -4,7 +4,7 @@
 
 > Your guide to R&B in Canada, with Pino from Ajax, ON.
 
-1,851 songs - 4 day 0 hr 1 min
+1,852 songs - 4 day 0 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -109,7 +109,7 @@
 | [Angel Dust](https://open.spotify.com/track/3zh9krWqUtV7THEJA4gnw5) | [Kid Riz](https://open.spotify.com/artist/3prhbrzge1TX4LaZRSfwme) | [Angel Dust](https://open.spotify.com/album/1SgKGoNrQdQartSZJN3U1S) | 2:29 | 2022-11-11 | 2023-01-14 |
 | [Angels](https://open.spotify.com/track/3Zc22PrRJsAz224ELkB9jr) | [KOLA](https://open.spotify.com/artist/5f5JnmJLC6Wmi8FMXbJzsq) | [Angels](https://open.spotify.com/album/6M3b2ludgfBrd8GGNyg72z) | 3:23 | 2025-10-24 | 2026-02-07 |
 | [Angels](https://open.spotify.com/track/3BCcONCqfKFuF2RtRLZj0V) | [RealestK](https://open.spotify.com/artist/35R1B97CfrqKFFI3QBkTDx) | [Angels](https://open.spotify.com/album/1ch8qxU1pN8ntH9y3WN82x) | 2:36 | 2026-02-20 | 2026-04-04 |
-| [Anomaly](https://open.spotify.com/track/0qypuARp05aHkuPOdYlHTM) | [TEAL](https://open.spotify.com/artist/5NytFJvO3EADsrWT0KWufj) | [Anomaly](https://open.spotify.com/album/4ex21PDNsSdsyGgPiaUOEg) | 3:37 | 2026-09-11 |  |
+| [Anomaly](https://open.spotify.com/track/0qypuARp05aHkuPOdYlHTM) | [TEAL](https://open.spotify.com/artist/5NytFJvO3EADsrWT0KWufj) | [Anomaly](https://open.spotify.com/album/4ex21PDNsSdsyGgPiaUOEg) | 3:37 | 2026-09-11 | 2026-12-11 |
 | [Another](https://open.spotify.com/track/3yEUC5XUSxWv7Z4nkcYW4Q) | [Mileena](https://open.spotify.com/artist/3zMmBYE6UVHfnURPeagEZu) | [Another](https://open.spotify.com/album/2wS9q6nJ6AL1KhRaD3JDc7) | 3:19 | 2023-06-09 | 2023-06-24 |
 | [Another Heartbreak](https://open.spotify.com/track/29CQnZlg4xzTqdaZaYnGZ7) | [Savannah Ré](https://open.spotify.com/artist/3qfqqDpGv4XNfa3G0EfP9s) | [Another Heartbreak](https://open.spotify.com/album/0PY6nhGDYTVIQdf2XmRFhj) | 3:37 | 2026-06-26 |  |
 | [Another Life](https://open.spotify.com/track/5AURcgKlQ044RuuH6UoX4p) | [Fidelina](https://open.spotify.com/artist/1AGhQu02t4zChMztMSoJSS) | [Another Life](https://open.spotify.com/album/32zbSiD4STV0f9M5voFH3T) | 2:29 | 2026-06-26 | 2026-07-11 |
@@ -592,6 +592,7 @@
 | [Garden](https://open.spotify.com/track/7tqncrBGsGJQqc24e5Ffiv) | [Jay Isaiah](https://open.spotify.com/artist/0oMty0VPLJbB8WAQ8otDAs) | [Garden](https://open.spotify.com/album/2AZjeSF9UHQkPhyjMXP9aa) | 2:28 | 2022-05-27 | 2022-08-27 |
 | [Gasoline](https://open.spotify.com/track/3AEhzP83T8HxudeMahwjAV) | [Liza](https://open.spotify.com/artist/7CeUn1UNtIFSZIIBNXV8jk) | [The Alternate Ending](https://open.spotify.com/album/79J7lTojt5GNstcDpZhD0z) | 2:00 | 2024-05-24 | 2024-06-01 |
 | [Gemini Season \(You Don't Know Me\)](https://open.spotify.com/track/6NIvS0dnPIL4gK259AW7ut) | [Gracie Ella](https://open.spotify.com/artist/3HjHBNeLc1IOdv8BMgFrXj), [polun](https://open.spotify.com/artist/64bB4K2Z0AohDMCrnTtypq) | [Gemini Season \(You Don't Know Me\)](https://open.spotify.com/album/5mEUou1YIVRufhBXxkV06R) | 3:03 | 2023-12-08 | 2024-06-15 |
+| [Get Through](https://open.spotify.com/track/6O0mVRqJf2GeQv0C57l7pH) | [Naja](https://open.spotify.com/artist/2Vlp1Yhd2umgmn4pitGXHR) | [Get Through](https://open.spotify.com/album/2wMiDkYchARQLfQjYI7n1g) | 3:42 | 2026-12-11 |  |
 | [Get to You](https://open.spotify.com/track/2Ka7ipcvtIMb5TsvDm4rzc) | [Begonia](https://open.spotify.com/artist/4imuw38jkxPpTDqeMZDZD6) | [Get to You](https://open.spotify.com/album/5KgFFgn5C4IeL2CItwMCuZ) | 3:40 | 2024-05-03 | 2024-09-28 |
 | [GETAWAY \(feat\. Kimmortal\)](https://open.spotify.com/track/2y9kErdcvZQ8vbRjVzrUo1) | [DACEY](https://open.spotify.com/artist/76y8Or7IQGZcKZZ4B8ypw0), [Kimmortal](https://open.spotify.com/artist/0ioYxkShKhYOKpQh0ERVFS) | [GETAWAY \(feat\. Kimmortal\)](https://open.spotify.com/album/2bHNrkYxX9tCjDFzOl7152) | 3:42 | 2023-06-09 | 2023-07-08 |
 | [Ghosted](https://open.spotify.com/track/1t3WDyT8y7jGdYrqjRTrFe) | [K\. Forest](https://open.spotify.com/artist/1uaS3ZokV40ZrpzSRhx4Ol) | [Ghosted](https://open.spotify.com/album/6Q8uj6O7efdVIOr7TEzlPM) | 3:47 | 2022-03-04 | 2022-04-23 |

@@ -3647,6 +3647,40 @@
     },
     {
       "album": {
+        "name": "Pa que Hablen",
+        "url": "https://open.spotify.com/album/67J1SFF5SHzKXuM8cvZHbh"
+      },
+      "artists": [
+        {
+          "name": "Tropa do Bruxo",
+          "url": "https://open.spotify.com/artist/4s3lxX76LwxzMdQEAFYdzv"
+        },
+        {
+          "name": "Ra\u00edssa Real",
+          "url": "https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk"
+        },
+        {
+          "name": "Neomai",
+          "url": "https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz"
+        },
+        {
+          "name": "New Religion Lab",
+          "url": "https://open.spotify.com/artist/3MlMygM5FWRuDjw6r8rD9v"
+        },
+        {
+          "name": "Ronny Leon",
+          "url": "https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219166,
+      "name": "Pa que Hablen",
+      "url": "https://open.spotify.com/track/5qk8tnpuiGABagE2bbxbkx"
+    },
+    {
+      "album": {
         "name": "PA QUE LA VEAN",
         "url": "https://open.spotify.com/album/1suxbHFVPtiTwhi3dvV9sU"
       },

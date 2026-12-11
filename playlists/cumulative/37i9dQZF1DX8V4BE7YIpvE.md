@@ -4,7 +4,7 @@
 
 > Focus, game or just chill to these smooth synthwave beats.
 
-256 songs - 12 hr 37 min
+259 songs - 12 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [Calm Days](https://open.spotify.com/track/2NAdgD9fBTZA0C45RIPRS9) | [c152](https://open.spotify.com/artist/61ldkgdUuSCTWorEjwAIeB) | [Calm Days](https://open.spotify.com/album/5SBXFGjwmiTW8dBKOP5lsF) | 1:42 | 2025-09-22 | 2025-11-26 |
 | [Caught In Between](https://open.spotify.com/track/4eVyFEBhBZZPRfx4H0eKYo) | [Out Runner](https://open.spotify.com/artist/3QstF3bI4Hk8PkQHRehY8v) | [Caught In Between](https://open.spotify.com/album/2fQPzKoAwWKQPCxoS7fHhB) | 3:29 | 2025-11-25 | 2026-04-25 |
 | [Chromatic Sky](https://open.spotify.com/track/5YhUq6wODRqhDilhRpRIyw) | [Retrophoria](https://open.spotify.com/artist/0NkBsV2lsvsJJXOMx1zRgf) | [Chromatic Sky](https://open.spotify.com/album/5jbTBh9JClFOg0sLu2p5H1) | 2:40 | 2024-09-27 |  |
+| [Chromatic Velocity](https://open.spotify.com/track/66laYK40rPdYMSAqrJp1eL) | [After Dark](https://open.spotify.com/artist/01oXEIT0WHf08pPiMUuY9k) | [Chromatic Velocity](https://open.spotify.com/album/64lUOReODc6in0qGRjWsbp) | 2:28 | 2026-12-11 |  |
 | [Chromatica](https://open.spotify.com/track/4ZI0XaUvczHi9CmzJiDF70) | [Megahit](https://open.spotify.com/artist/31r426ivwXMoZRDpTOTLLA) | [Chromatica](https://open.spotify.com/album/4nocgZUZcSRH9Jj0SYvxjl) | 3:32 | 2025-08-27 | 2026-01-17 |
 | [chrome Runner](https://open.spotify.com/track/47seoZBlaXV71oz1UCMdJw) | [n3on\-horizon](https://open.spotify.com/artist/0J8Pjbq6OuWELWBiXwPREe) | [chrome Runner](https://open.spotify.com/album/4SRTgdKhN7yXqmgXO33Mce) | 2:18 | 2026-11-27 |  |
 | [Closing Time](https://open.spotify.com/track/6WKcQAFYIuTGn5pKbieIkJ) | [Silver Silk](https://open.spotify.com/artist/6QLATz6O5GQx3s24kJb96O) | [Closing Time](https://open.spotify.com/album/33clJsstzLJi7PFhzuZM57) | 3:46 | 2024-06-06 | 2024-09-14 |
@@ -47,6 +48,7 @@
 | [Darkwave](https://open.spotify.com/track/2Z39vhTrNHXhbGLl9SnIjc) | [Ben Elson](https://open.spotify.com/artist/1OuL8Cuw5Ed403k0dUnloa) | [Darkwave](https://open.spotify.com/album/5GBXBeG59ekMEGyeJ2HXOd) | 3:09 | 2024-06-06 | 2024-06-21 |
 | [Daydream](https://open.spotify.com/track/0OqwcqfTHQbZ3LluIO2qUH) | [Krosia](https://open.spotify.com/artist/3DMRmCWZFPz3IX8LUgoLVb) | [Daydream](https://open.spotify.com/album/2g6pKr2JYfYNrG8dWh9mJm) | 3:12 | 2024-09-13 | 2026-11-28 |
 | [Daytona Dystopia](https://open.spotify.com/track/6bY7tkvLkGsoTyRYYYkzS1) | [Dylan Sitts](https://open.spotify.com/artist/6quCxsPM8fOxowmqOx5j93) | [Daytona Dystopia](https://open.spotify.com/album/5JUfGko6YzunuWbYYnRwZK) | 2:37 | 2024-06-06 | 2025-02-08 |
+| [Dead Freqs](https://open.spotify.com/track/7vhhNv2UQ59K4vn7qwTjlt) | [D3LT4 3CH0](https://open.spotify.com/artist/1Np1qiWFeCuscioaOAq6Kq) | [Dead Freqs](https://open.spotify.com/album/6YcK0P5qbNNUTmmP6H7pU0) | 2:30 | 2026-12-11 |  |
 | [Deep Inside \- slowed](https://open.spotify.com/track/3lmvwR0aCgNbA1J6xLEAUT) | [Dopamine](https://open.spotify.com/artist/4awW7iQuJoBoEMSaeYslIk) | [Deep Inside](https://open.spotify.com/album/1zgy8X2DbtF6LJJXTb83mf) | 3:32 | 2025-11-07 |  |
 | [Defender](https://open.spotify.com/track/2umQRNsUUMGAlbFFRoLzIx) | [Tiën](https://open.spotify.com/artist/3kRYpFgIOADMkDpUnclkVh) | [Defender](https://open.spotify.com/album/7msZ4RqD6NLKz5O7wKNe8U) | 3:44 | 2024-06-06 | 2024-06-21 |
 | [Departure](https://open.spotify.com/track/1XNX3zYqm1kC440jrgqa7J) | [Babbage](https://open.spotify.com/artist/0T8qVnPB5nOuzTVncV4RWg) | [Departure](https://open.spotify.com/album/6KIH666Du91FCUnjK8gSbx) | 2:21 | 2024-10-18 |  |
@@ -86,6 +88,7 @@
 | [Faded](https://open.spotify.com/track/7hBhvWoutyueUsCOjz6FZa) | [Hotel Pools](https://open.spotify.com/artist/5bQ1u5yLlL2WZv49doSgRz) | [Faded](https://open.spotify.com/album/4qVesAkDopkAbgW15jedIe) | 3:19 | 2024-06-06 | 2024-06-21 |
 | [Fantasy](https://open.spotify.com/track/3yheR5yWllEIQ9OkjRxAfR) | [The Motion](https://open.spotify.com/artist/2Oa32CWdPcsW36MkDRjM5n), [ØFFalling](https://open.spotify.com/artist/2ojS6yIcU29iRfOFEwQnIV) | [Fantasy](https://open.spotify.com/album/2HWsHeP2S3mcyV3i21yLUu) | 3:50 | 2025-11-25 |  |
 | [Feel the Music](https://open.spotify.com/track/0OzHgnO748U2mdmgV57cgy) | [T\-Shirts & Sweats](https://open.spotify.com/artist/0FcaySiOfyoo0GzdrWsiVD) | [Feel the Music](https://open.spotify.com/album/1JU3vcpO1AHV04dtw1Fh1t) | 3:26 | 2024-07-16 | 2025-02-08 |
+| [Final Destination](https://open.spotify.com/track/3tZAR8syOY9D0YCS5ADD6b) | [Grid X](https://open.spotify.com/artist/0SSUUOtLEZJn2VJRiFt5KG) | [Final Destination](https://open.spotify.com/album/3bdzEW1vMb3sKrQCI6TjFS) | 2:18 | 2026-12-11 |  |
 | [First Juice](https://open.spotify.com/track/5LXurYxYNMyJKCSMq9dyIK) | [Matt Bleu](https://open.spotify.com/artist/6sL4jX2tlj46oaPlC7Nn22) | [First Juice](https://open.spotify.com/album/6kwdmcC0pL681Yq7CvlerR) | 2:14 | 2024-06-06 |  |
 | [Forgotten Summer](https://open.spotify.com/track/223hBrvnfpTCqk2IJya5aN) | [FNL BO$$](https://open.spotify.com/artist/6ZLon0iHgFixJOzwdwPTUX) | [Forgotten Summer](https://open.spotify.com/album/10yDRYLxtUGzx3mbAoLvwo) | 2:38 | 2024-06-06 | 2024-06-21 |
 | [Fork!](https://open.spotify.com/track/4sJinP3uGtTJTbL7UyA4Wk) | [ELFL](https://open.spotify.com/artist/72xDdmrHFi38fW3rdLzvnU) | [Fork!](https://open.spotify.com/album/2SbQuH99se8HcOYNMOwyE7) | 2:53 | 2024-06-06 | 2025-03-29 |

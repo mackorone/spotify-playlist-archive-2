@@ -88,7 +88,7 @@
       ],
       "date_added": "2026-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215440,
       "name": "Activity Grrrl",
       "url": "https://open.spotify.com/track/2AcF2eTslhoR8ktNt03rlc"
@@ -360,6 +360,24 @@
       "duration_ms": 159023,
       "name": "Be Straight - Shadow Album Version",
       "url": "https://open.spotify.com/track/2g2JRavaY9302oDa7TXaLa"
+    },
+    {
+      "album": {
+        "name": "I Love Rock 'N Roll (The Shadow Album)",
+        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125249,
+      "name": "Bits and Pieces - Shadow Album Version",
+      "url": "https://open.spotify.com/track/3NjqEggOYg41LipCEXu2gN"
     },
     {
       "album": {
@@ -720,7 +738,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 139173,
       "name": "Fun, Fun, Fun",
       "url": "https://open.spotify.com/track/0zp6Byr3O05jhRYFhgTKSV"
@@ -926,10 +944,28 @@
       ],
       "date_added": "2026-04-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182800,
       "name": "I Love Playin' With Fire",
       "url": "https://open.spotify.com/track/3umY8W04g6IleknmXNEPVV"
+    },
+    {
+      "album": {
+        "name": "I Love Rock 'N Roll (The Shadow Album)",
+        "url": "https://open.spotify.com/album/0fA7sVTuXoORUQXeAPPNA7"
+      },
+      "artists": [
+        {
+          "name": "Joan Jett & the Blackhearts",
+          "url": "https://open.spotify.com/artist/1Fmb52lZ6Jv7FMWXXTPO3K"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163952,
+      "name": "I Love Playin' with Fire - Shadow Album Version",
+      "url": "https://open.spotify.com/track/40DbLWg2EmA4nra66xMDsc"
     },
     {
       "album": {
@@ -1592,7 +1628,7 @@
       ],
       "date_added": "2025-03-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 213666,
       "name": "Roadrunner",
       "url": "https://open.spotify.com/track/14422jQTovCSyqhd1Q7StC"

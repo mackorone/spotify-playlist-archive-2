@@ -4,7 +4,7 @@
 
 > Bold and pioneering\. LGBTQIA+ artists and allies at the center of dance music culture\. Featuring MJ Nebreda.
 
-518 songs - 1 day 7 hr 24 min
+520 songs - 1 day 7 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@
 | [Amber Rush](https://open.spotify.com/track/0OvsbQdI2xvN7HXosDtfoJ) | [Joshua James](https://open.spotify.com/artist/3g6L9paGFaZxGp7lxChRqh) | [Amber Rush](https://open.spotify.com/album/0nAGpiOiKPhWd8rYe7JdgF) | 6:05 | 2023-10-13 | 2024-04-19 |
 | [Amber Rush](https://open.spotify.com/track/4AqvfnUyIfQoa4hIbEPYnt) | [Joshua James](https://open.spotify.com/artist/3g6L9paGFaZxGp7lxChRqh) | [Amber Rush](https://open.spotify.com/album/7ahTHniOH0ml5SiymYAhmW) | 6:05 | 2021-10-15 | 2024-06-08 |
 | [And Groove \- Edit](https://open.spotify.com/track/3flV2wHEamgIEu3nUkHnH6) | [I\. JORDAN](https://open.spotify.com/artist/5RMLpCv3ic2KtGnqJ7eMG4) | [And Groove](https://open.spotify.com/album/4GhTjZLhittgWgSzN65sYt) | 3:25 | 2021-10-15 | 2022-07-15 |
-| [Angelina](https://open.spotify.com/track/5UKlKiy1ijaCNFNPJxExa7) | [Tsatsamis](https://open.spotify.com/artist/3z2RaxEObO8hXkvmG5xou0) | [Angelina](https://open.spotify.com/album/200LAacp5mXwgFAr490iKq) | 3:43 | 2026-04-03 |  |
+| [Angelina](https://open.spotify.com/track/5UKlKiy1ijaCNFNPJxExa7) | [Tsatsamis](https://open.spotify.com/artist/3z2RaxEObO8hXkvmG5xou0) | [Angelina](https://open.spotify.com/album/200LAacp5mXwgFAr490iKq) | 3:43 | 2026-04-03 | 2026-12-11 |
 | [Anywhere](https://open.spotify.com/track/3Bm1Zv03TJzPKd2eRwYSnU) | [Will Watt](https://open.spotify.com/artist/01GObtyNNir2fl1CBUMwyq) | [Anywhere](https://open.spotify.com/album/1vpj7hrzWeTPA6jOZaeSag) | 2:37 | 2025-03-21 | 2025-10-18 |
 | [Aperol Spritz](https://open.spotify.com/track/10V1mRpItQP4ZNCfEiOuF7) | [deBasement](https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl) | [Aperol Spritz](https://open.spotify.com/album/6WuSVFwTdlUGqq4Q5t6uR5) | 2:59 | 2025-06-20 | 2026-07-18 |
 | [Aquamarine / Arcamarine](https://open.spotify.com/track/5Ay8JjpPx5LUauY9G0FMuV) | [Addison Rae](https://open.spotify.com/artist/4gvjmrtzydbMpyJaXUtwvP), [Arca](https://open.spotify.com/artist/4SQdUpG4f7UbkJG3cJ2Iyj) | [Aquamarine / Arcamarine](https://open.spotify.com/album/1rZqd8GKPidOGirnCmU9WN) | 3:14 | 2024-11-22 | 2025-05-17 |
@@ -104,7 +104,7 @@
 | [Control](https://open.spotify.com/track/73LsTcoLtLDwmqZCOuUoET) | [Bimini](https://open.spotify.com/artist/5QSfJ3Ny5A3AAmv2gg1pCk) | [Control](https://open.spotify.com/album/1gS8hhaRWmdJ6MV8vVhoKn) | 2:15 | 2024-10-25 | 2025-01-11 |
 | [CooCool](https://open.spotify.com/track/0C8jkmcNV7VxyHemnI917F) | [Róisín Murphy](https://open.spotify.com/artist/3qwabfaWewpfli7hMNM3O8), [DJ Koze](https://open.spotify.com/artist/1kR99O4MgSTasyeJh8UFCg) | [CooCool](https://open.spotify.com/album/4oPrQ3KXGrzE2DxJVnAU7F) | 4:31 | 2023-03-31 | 2023-08-31 |
 | [COZ I'M THAT MOTHERF\*CKIN](https://open.spotify.com/track/2yjfNNjUEWLsnIp7N21PNt) | [MISFYA](https://open.spotify.com/artist/1O8tZYYaRppS0CGIAVI8sc) | [COZ I'M THAT MOTHERF\*CKIN](https://open.spotify.com/album/0vPUz1x0IchSUrBZqFKUb1) | 2:06 | 2023-03-31 | 2024-06-22 |
-| [CRANK](https://open.spotify.com/track/5lFu1VR7s2EvuKAi6qxU0G) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [CRANK](https://open.spotify.com/album/3zAXDaMbv8dr2TTw32vEnT) | 2:55 | 2025-10-24 |  |
+| [CRANK](https://open.spotify.com/track/5lFu1VR7s2EvuKAi6qxU0G) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [CRANK](https://open.spotify.com/album/3zAXDaMbv8dr2TTw32vEnT) | 2:55 | 2025-10-24 | 2026-12-11 |
 | [CRAZY](https://open.spotify.com/track/5BBQ9u0jtX77fE6TcMXPg5) | [BIG WETT](https://open.spotify.com/artist/5EbB3qseTBegpJEACqHfHB) | [CRAZY](https://open.spotify.com/album/2ihBNJlvKO7yhKqAHwnCEc) | 3:47 | 2025-03-14 | 2025-07-19 |
 | [CUNTY](https://open.spotify.com/track/6AKm7mdC27HWaHomhoKGS9) | [JIALING](https://open.spotify.com/artist/6DeRQclhjr2FXuJZvkQr24) | [WUPS!](https://open.spotify.com/album/2TLPuNYPn0sNJV4MWfs6By) | 4:35 | 2025-08-08 |  |
 | [CUT THE LINE \(feat\. DJ ADHD & Nikki Nair\)](https://open.spotify.com/track/3Fxebmm6QwVVS1HsuqyeqN) | [deBasement](https://open.spotify.com/artist/76Hqz0xVLDA9UwwqKR1JVl), [DJ ADHD](https://open.spotify.com/artist/7hOtK8fa4BkYO3CvLMpZCo), [Nikki Nair](https://open.spotify.com/artist/27JCep1zDO3K8GY50trDo6) | [CUT THE LINE \(feat\. DJ ADHD & Nikki Nair\)](https://open.spotify.com/album/0Q3Qz11aspOYa9oUbVKQLH) | 4:41 | 2026-07-01 |  |
@@ -312,6 +312,7 @@
 | [Miasto](https://open.spotify.com/track/0weYBSmvIBpSgwfNECBjzn) | [Baasch](https://open.spotify.com/artist/063D0MKbIbbBjKgtYRGBga) | [Noc](https://open.spotify.com/album/4VRsOPNYWyOBqaG02BDVEf) | 4:12 | 2024-06-01 | 2024-06-15 |
 | [Mine](https://open.spotify.com/track/2hPA6eCXmilws9KXeKwOGN) | [Giolì & Assia](https://open.spotify.com/artist/6mM9a86Nrw0y7f9MaJGbpU) | [Mine](https://open.spotify.com/album/0ugHcuARkUFmlZTRIpN00U) | 3:41 | 2024-06-28 | 2024-10-12 |
 | [MISS MAX](https://open.spotify.com/track/58dDRolmHM5yH9HM2I6djH) | [Evissimax](https://open.spotify.com/artist/3KRbZfhEbntEDFNV3b48Cv) | [PRESS X](https://open.spotify.com/album/5fIHkB8RI8ieqvGfPGKM4Y) | 3:55 | 2025-11-07 | 2026-03-07 |
+| [MISS MAX \- Miss Jay Remix](https://open.spotify.com/track/0FO5DG7PxvOcXuI68SDygP) | [Evissimax](https://open.spotify.com/artist/3KRbZfhEbntEDFNV3b48Cv), [Miss Jay](https://open.spotify.com/artist/2282mHW48ronyIbZWsubbn) | [PRESS X](https://open.spotify.com/album/32DGLTBvcL4eQfNnBJNq5g) | 4:03 | 2026-12-11 |  |
 | [Moodboard](https://open.spotify.com/track/6fpqzhSCpzGQthHJGA3j6u) | [Aliyah's Interlude](https://open.spotify.com/artist/7maQENQfaF8xDdEJp4i545) | [Moodboard](https://open.spotify.com/album/2e2Y4XowuTP4qR48PBvHZA) | 2:12 | 2024-09-06 | 2026-04-18 |
 | [MOVE IT](https://open.spotify.com/track/4kM0cCRw8ufrtbEdORq60P) | [Bob's Dance Shop](https://open.spotify.com/artist/2dPiYsxFbqCHiJNQxRlai0) | [MOVE IT](https://open.spotify.com/album/0Jw5vqLrsrqOBflPL2o7JA) | 2:39 | 2025-08-08 | 2026-04-18 |
 | [Moved 2 LA](https://open.spotify.com/track/1rGEWjkvYitclorCMdraGf) | [Ty Sunderland](https://open.spotify.com/artist/31JqNN8V3p95rXgJ7WjeOI), [Queen Of Melrose](https://open.spotify.com/artist/4D4TS44nU8GMC5wPNZcs8J) | [Moved 2 LA](https://open.spotify.com/album/2noiCSRSTjX22GVq3lTtSD) | 2:33 | 2024-11-08 | 2025-03-01 |
@@ -336,6 +337,7 @@
 | [Next Bitch](https://open.spotify.com/track/3L5PP4wAUVn1HhUf1RmpHU) | [Brooke Candy](https://open.spotify.com/artist/3amwMyDd1uxTBoUZlazZ9m) | [Next Bitch](https://open.spotify.com/album/47z5Oj1ND52QDudcIViyG4) | 2:03 | 2024-09-06 | 2025-02-01 |
 | [Night Creature](https://open.spotify.com/track/3qEel6r284fp9ti2CYuO12) | [Maya Jane Coles](https://open.spotify.com/artist/6TshTCYwh9ySzOO6Jy4Ux2) | [Night Creature](https://open.spotify.com/album/7f74ViVWoWCIdBaRzKjpuu) | 3:31 | 2022-06-03 | 2023-06-02 |
 | [Night Train](https://open.spotify.com/track/3fEft7Ezhzt2ESDNqs6u1A) | [Alinka](https://open.spotify.com/artist/3qBqW8kIRZbPxbSgAyP7ls) | [Night Train](https://open.spotify.com/album/4UhjBwS7SsAA9Wh9iyhU2I) | 6:42 | 2024-06-01 | 2024-06-15 |
+| [Ninja Beat 2](https://open.spotify.com/track/4iBjxVRpAP8NRKOnUt3iM8) | [Aerobica](https://open.spotify.com/artist/0Vdpq1MzMW6xiHjnrRb0bl), [Nico Castro](https://open.spotify.com/artist/3BPUQKAxccyClPyj2A4vv9), [Pepo Fernandez](https://open.spotify.com/artist/0DR47gYDjSGYu5euwMRCmP), [TofuQuing](https://open.spotify.com/artist/0mM7GWLHE9FVuk1q8Sr9HR) | [Ninja Beat 2](https://open.spotify.com/album/5JGoK7xUPXPbrZejW1HzOI) | 4:13 | 2026-12-11 |  |
 | [No Idol \- Remix](https://open.spotify.com/track/1eRLxk3ZvgJFsH2wJFcyGq) | [DJ Haram](https://open.spotify.com/artist/13VynrBSvRLrAX5YqdD1vl) | [Grace EP](https://open.spotify.com/album/6ODJBf2C5LXJGIcB9QHU7p) | 2:36 | 2022-07-14 | 2023-04-30 |
 | [No Idol \- Remix](https://open.spotify.com/track/3x15lvHEgJoj7XhRV5aXCo) | [DJ Haram](https://open.spotify.com/artist/13VynrBSvRLrAX5YqdD1vl) | [Grace EP](https://open.spotify.com/album/0Ooq11mWBxMx34PbeorVkz) | 2:36 | 2021-10-15 | 2022-07-29 |
 | [No Idol \- Remix](https://open.spotify.com/track/6uVCNLms1D9lQLIg9JG7Jr) | [DJ Haram](https://open.spotify.com/artist/13VynrBSvRLrAX5YqdD1vl) | [Grace EP](https://open.spotify.com/album/1KqDdW5d7l4g9y7JzGyyDB) | 2:36 | 2023-03-31 | 2023-07-22 |

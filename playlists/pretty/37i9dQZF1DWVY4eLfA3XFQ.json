@@ -1,36 +1,36 @@
 {
-  "description": "50% techno, 50% house \ud83d\udc83\ud83c\udffd Tech house operators, featuring Joseph Capriati + Max Styler",
-  "num_followers": 722505,
+  "description": "50% techno, 50% house \ud83c\udf51 Tech house operators, featuring Vintage Culture + Nariman",
+  "num_followers": 722589,
   "original_name": "Tech House Operator",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHJz18+/EfBxCI2z/C0RKHTdwEMd",
+  "snapshot_id": "AAAAAADouEzZq6r9tH9UrS3Ul47/qkN2",
   "tracks": [
     {
-      "added_at": "2026-12-04 05:00:53",
+      "added_at": "2026-12-11 05:00:46",
       "album": {
-        "name": "Love Forever (feat. Kuuda) [Joseph Capriati Remix]",
-        "url": "https://open.spotify.com/album/51c5DQdrqnpo31rEsaevkq"
+        "name": "Peach",
+        "url": "https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw"
       },
       "artists": [
         {
-          "name": "Max Styler",
-          "url": "https://open.spotify.com/artist/3NKKngINK1tP6BFy0WOyWk"
+          "name": "Vintage Culture",
+          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
         },
         {
-          "name": "Kuuda",
-          "url": "https://open.spotify.com/artist/2aPOSo3CvB3a15zDorFBCh"
+          "name": "Nariman",
+          "url": "https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va"
         },
         {
-          "name": "Joseph Capriati",
-          "url": "https://open.spotify.com/artist/7onsqSWPufMm5ZnUCECDpf"
+          "name": "SOLIN",
+          "url": "https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i"
         }
       ],
-      "duration_ms": 177692,
-      "name": "Love Forever (feat. Kuuda) - Joseph Capriati Remix",
-      "url": "https://open.spotify.com/track/6AtGvpAXRFywRl9kEQkUAH"
+      "duration_ms": 210235,
+      "name": "Peach",
+      "url": "https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7"
     },
     {
       "added_at": "2026-11-13 05:00:52",
@@ -69,6 +69,70 @@
       "url": "https://open.spotify.com/track/1S6zM3qxtd1OFNXwvWLFdq"
     },
     {
+      "added_at": "2026-12-11 05:00:46",
+      "album": {
+        "name": "Gateway 02",
+        "url": "https://open.spotify.com/album/0cCRJmDa8tVz0jchLS9T4s"
+      },
+      "artists": [
+        {
+          "name": "Adam Sellouk",
+          "url": "https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq"
+        },
+        {
+          "name": "Blank Sense",
+          "url": "https://open.spotify.com/artist/1mNaFNd040ikmEIjqfuYpw"
+        },
+        {
+          "name": "Nevve",
+          "url": "https://open.spotify.com/artist/3RTklnRcfHgkQJwFpgOq3t"
+        }
+      ],
+      "duration_ms": 196874,
+      "name": "Cash bby",
+      "url": "https://open.spotify.com/track/0nv1H8i8gWpwdfJvioJMOA"
+    },
+    {
+      "added_at": "2026-12-04 05:00:53",
+      "album": {
+        "name": "Love Forever (feat. Kuuda) [Joseph Capriati Remix]",
+        "url": "https://open.spotify.com/album/51c5DQdrqnpo31rEsaevkq"
+      },
+      "artists": [
+        {
+          "name": "Max Styler",
+          "url": "https://open.spotify.com/artist/3NKKngINK1tP6BFy0WOyWk"
+        },
+        {
+          "name": "Kuuda",
+          "url": "https://open.spotify.com/artist/2aPOSo3CvB3a15zDorFBCh"
+        },
+        {
+          "name": "Joseph Capriati",
+          "url": "https://open.spotify.com/artist/7onsqSWPufMm5ZnUCECDpf"
+        }
+      ],
+      "duration_ms": 177692,
+      "name": "Love Forever (feat. Kuuda) - Joseph Capriati Remix",
+      "url": "https://open.spotify.com/track/6AtGvpAXRFywRl9kEQkUAH"
+    },
+    {
+      "added_at": "2026-12-11 05:00:46",
+      "album": {
+        "name": "Pleasures",
+        "url": "https://open.spotify.com/album/4LdD3hbEbYiGgSdymZ5b70"
+      },
+      "artists": [
+        {
+          "name": "Crewcutz",
+          "url": "https://open.spotify.com/artist/3wRmWPRKhXTatAYGQUsC4E"
+        }
+      ],
+      "duration_ms": 214158,
+      "name": "Pleasures",
+      "url": "https://open.spotify.com/track/2z7DzJ4A87VFX5PYAND2Jp"
+    },
+    {
       "added_at": "2026-12-04 05:00:53",
       "album": {
         "name": "Addicted",
@@ -89,24 +153,20 @@
       "url": "https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao"
     },
     {
-      "added_at": "2026-12-04 05:00:53",
+      "added_at": "2026-12-11 05:00:46",
       "album": {
-        "name": "TOOLS 4 HARDWORKS 010",
-        "url": "https://open.spotify.com/album/3HvUe0WT21hHApDxHHZVgV"
+        "name": "Love Thang",
+        "url": "https://open.spotify.com/album/4GaCCiws66juGaSsnlLuE3"
       },
       "artists": [
         {
-          "name": "Beltran",
-          "url": "https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP"
-        },
-        {
-          "name": "Simas",
-          "url": "https://open.spotify.com/artist/6oSvQR9kDo5qO1BNGQ4PeS"
+          "name": "J. Worra",
+          "url": "https://open.spotify.com/artist/4q0N3EI67tVnAeeaXbNQIj"
         }
       ],
-      "duration_ms": 275018,
-      "name": "Campo Belo",
-      "url": "https://open.spotify.com/track/4ByEBNYNkpg8ZfdmAgEE2q"
+      "duration_ms": 193920,
+      "name": "Love Thang",
+      "url": "https://open.spotify.com/track/4tf6rdbBKhZSYSxNrPO9DV"
     },
     {
       "added_at": "2026-11-13 05:00:52",
@@ -123,6 +183,42 @@
       "duration_ms": 188534,
       "name": "F.D.A.U.",
       "url": "https://open.spotify.com/track/30raKEY04Zev0oWpix9GWc"
+    },
+    {
+      "added_at": "2026-12-04 05:00:53",
+      "album": {
+        "name": "fine lil shiii",
+        "url": "https://open.spotify.com/album/6iUn6OSpXFFGSQxb1RSdC1"
+      },
+      "artists": [
+        {
+          "name": "Jackie Hollander",
+          "url": "https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ"
+        },
+        {
+          "name": "coop",
+          "url": "https://open.spotify.com/artist/39Fgy3DGHvOP32RcQ8U4bv"
+        }
+      ],
+      "duration_ms": 158898,
+      "name": "fine lil shiii",
+      "url": "https://open.spotify.com/track/106q4adDEY7C6uuthKmx1d"
+    },
+    {
+      "added_at": "2026-12-11 05:00:46",
+      "album": {
+        "name": "Talk 2 Me",
+        "url": "https://open.spotify.com/album/7LaCZICcEkD3SWO6lBcoz6"
+      },
+      "artists": [
+        {
+          "name": "SEBS",
+          "url": "https://open.spotify.com/artist/1IiulXLg9QcKr5GIwoEAnv"
+        }
+      ],
+      "duration_ms": 176106,
+      "name": "Talk 2 Me",
+      "url": "https://open.spotify.com/track/6GVOmOiwc6YrFeIMD5V5qU"
     },
     {
       "added_at": "2026-11-27 05:01:31",
@@ -149,24 +245,68 @@
       "url": "https://open.spotify.com/track/4WrAzuj4m5NvlqqRxPIDlm"
     },
     {
-      "added_at": "2026-12-04 05:00:53",
+      "added_at": "2026-11-20 05:00:43",
       "album": {
-        "name": "fine lil shiii",
-        "url": "https://open.spotify.com/album/6iUn6OSpXFFGSQxb1RSdC1"
+        "name": "Street Player (ESSED Remix)",
+        "url": "https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo"
       },
       "artists": [
         {
-          "name": "Jackie Hollander",
-          "url": "https://open.spotify.com/artist/5ykY9Uweo3gl5VFpb6z6pQ"
+          "name": "Chicago",
+          "url": "https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0"
         },
         {
-          "name": "coop",
-          "url": "https://open.spotify.com/artist/39Fgy3DGHvOP32RcQ8U4bv"
+          "name": "ESSED",
+          "url": "https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo"
         }
       ],
-      "duration_ms": 158898,
-      "name": "fine lil shiii",
-      "url": "https://open.spotify.com/track/106q4adDEY7C6uuthKmx1d"
+      "duration_ms": 164332,
+      "name": "Street Player (ESSED Remix)",
+      "url": "https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq"
+    },
+    {
+      "added_at": "2026-12-11 05:00:46",
+      "album": {
+        "name": "On Me",
+        "url": "https://open.spotify.com/album/2tDkYIGfARK5BgwSj8KgOB"
+      },
+      "artists": [
+        {
+          "name": "Mal\u00f3ne Morez",
+          "url": "https://open.spotify.com/artist/7fQMET8UaHL3gpH9LhqINM"
+        },
+        {
+          "name": "RISCAT",
+          "url": "https://open.spotify.com/artist/6goXtuLYgacfLbAxCq0oye"
+        },
+        {
+          "name": "Hans Groover",
+          "url": "https://open.spotify.com/artist/6dzF3aTz736viZu0yezZg8"
+        }
+      ],
+      "duration_ms": 208793,
+      "name": "On Me - Original Mix",
+      "url": "https://open.spotify.com/track/2x63FKDuJTmpRi1RqDaUl5"
+    },
+    {
+      "added_at": "2026-11-20 05:00:43",
+      "album": {
+        "name": "No Rush",
+        "url": "https://open.spotify.com/album/7f5YQZGN3AbMeiY79WQg1G"
+      },
+      "artists": [
+        {
+          "name": "WELKER",
+          "url": "https://open.spotify.com/artist/2cKII1nypeEZZ1JsRSPs3t"
+        },
+        {
+          "name": "Voltech",
+          "url": "https://open.spotify.com/artist/66DRc0RcwzeQcm1wKdDQ4o"
+        }
+      ],
+      "duration_ms": 202500,
+      "name": "No Rush",
+      "url": "https://open.spotify.com/track/51X2bZdwxtdf9drFp9xZZ8"
     },
     {
       "added_at": "2026-10-16 04:01:00",
@@ -191,118 +331,6 @@
       "duration_ms": 205871,
       "name": "When We're Dancing",
       "url": "https://open.spotify.com/track/0BwJAN2zQWD9Zi42s2Zpso"
-    },
-    {
-      "added_at": "2026-11-27 05:01:31",
-      "album": {
-        "name": "Talk",
-        "url": "https://open.spotify.com/album/51fsCKmqe9USFUyqgXyOO3"
-      },
-      "artists": [
-        {
-          "name": "Toni B",
-          "url": "https://open.spotify.com/artist/3qWTx02uCfYKSvb2JToFZt"
-        }
-      ],
-      "duration_ms": 226976,
-      "name": "Talk",
-      "url": "https://open.spotify.com/track/6e3oQD7XgqOCYxrp72RBO8"
-    },
-    {
-      "added_at": "2026-12-04 05:00:53",
-      "album": {
-        "name": "Big Mouth EP",
-        "url": "https://open.spotify.com/album/5jJrzkGBSOMOcGbEIpl1KF"
-      },
-      "artists": [
-        {
-          "name": "Pitros",
-          "url": "https://open.spotify.com/artist/1qoyJsbPjo0dpWnfSlRGLv"
-        }
-      ],
-      "duration_ms": 150923,
-      "name": "Big Mouth",
-      "url": "https://open.spotify.com/track/0XVeWigTZeNJ70NQ4eXfpz"
-    },
-    {
-      "added_at": "2026-11-20 05:00:43",
-      "album": {
-        "name": "Street Player (ESSED Remix)",
-        "url": "https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo"
-      },
-      "artists": [
-        {
-          "name": "Chicago",
-          "url": "https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0"
-        },
-        {
-          "name": "ESSED",
-          "url": "https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo"
-        }
-      ],
-      "duration_ms": 164332,
-      "name": "Street Player (ESSED Remix)",
-      "url": "https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq"
-    },
-    {
-      "added_at": "2026-12-04 05:00:53",
-      "album": {
-        "name": "Bow 4 Me",
-        "url": "https://open.spotify.com/album/6s2iJJPXwkIjqcqC6QDHKJ"
-      },
-      "artists": [
-        {
-          "name": "Boss Priester",
-          "url": "https://open.spotify.com/artist/0aut7mlvs8CZUwZKn5e3ZE"
-        }
-      ],
-      "duration_ms": 164625,
-      "name": "Bow 4 Me",
-      "url": "https://open.spotify.com/track/1VFca9mkjojPuV5tSol05M"
-    },
-    {
-      "added_at": "2026-11-20 05:00:43",
-      "album": {
-        "name": "No Rush",
-        "url": "https://open.spotify.com/album/7f5YQZGN3AbMeiY79WQg1G"
-      },
-      "artists": [
-        {
-          "name": "WELKER",
-          "url": "https://open.spotify.com/artist/2cKII1nypeEZZ1JsRSPs3t"
-        },
-        {
-          "name": "Voltech",
-          "url": "https://open.spotify.com/artist/66DRc0RcwzeQcm1wKdDQ4o"
-        }
-      ],
-      "duration_ms": 202500,
-      "name": "No Rush",
-      "url": "https://open.spotify.com/track/51X2bZdwxtdf9drFp9xZZ8"
-    },
-    {
-      "added_at": "2026-12-04 05:00:53",
-      "album": {
-        "name": "Justice",
-        "url": "https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D"
-      },
-      "artists": [
-        {
-          "name": "Tair Haim",
-          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
-        },
-        {
-          "name": "Adam Ten",
-          "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
-        },
-        {
-          "name": "Kino Todo",
-          "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
-        }
-      ],
-      "duration_ms": 225468,
-      "name": "Justice",
-      "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
     },
     {
       "added_at": "2026-11-27 05:01:31",
@@ -339,6 +367,162 @@
       "duration_ms": 154615,
       "name": "Don't Call Me (feat. EVALINA)",
       "url": "https://open.spotify.com/track/2T8WhPKsCxZeylhcxL5z3Y"
+    },
+    {
+      "added_at": "2026-11-20 05:00:43",
+      "album": {
+        "name": "Hard Feelings EP",
+        "url": "https://open.spotify.com/album/1ORgjcLJo706BGIBcURPSb"
+      },
+      "artists": [
+        {
+          "name": "Discip",
+          "url": "https://open.spotify.com/artist/6K16NRv0isbkftsv5lmlMT"
+        }
+      ],
+      "duration_ms": 145697,
+      "name": "Hard Feelings",
+      "url": "https://open.spotify.com/track/1IDEBzrNjsYnix1WgPOKfs"
+    },
+    {
+      "added_at": "2026-11-27 05:01:31",
+      "album": {
+        "name": "Talk",
+        "url": "https://open.spotify.com/album/51fsCKmqe9USFUyqgXyOO3"
+      },
+      "artists": [
+        {
+          "name": "Toni B",
+          "url": "https://open.spotify.com/artist/3qWTx02uCfYKSvb2JToFZt"
+        }
+      ],
+      "duration_ms": 226976,
+      "name": "Talk",
+      "url": "https://open.spotify.com/track/6e3oQD7XgqOCYxrp72RBO8"
+    },
+    {
+      "added_at": "2026-12-11 05:00:46",
+      "album": {
+        "name": "Money Dance (feat. UNIIQU3)",
+        "url": "https://open.spotify.com/album/2c53aXq90kIEFoNeEYjRI2"
+      },
+      "artists": [
+        {
+          "name": "ChaseWest",
+          "url": "https://open.spotify.com/artist/4770WxUOyJMOJ1CHiZi2d6"
+        },
+        {
+          "name": "Will Sass",
+          "url": "https://open.spotify.com/artist/1yCIbpGEKpVs3fZbGItAXc"
+        },
+        {
+          "name": "Benni Ola",
+          "url": "https://open.spotify.com/artist/4q90901wzb3GPqUBKuhoRg"
+        },
+        {
+          "name": "UNIIQU3",
+          "url": "https://open.spotify.com/artist/5aR8qSaApKChlZvzB0Jfpx"
+        }
+      ],
+      "duration_ms": 166832,
+      "name": "Money Dance (feat. UNIIQU3)",
+      "url": "https://open.spotify.com/track/5j5eGjuNxNPqMNwaMTeRaV"
+    },
+    {
+      "added_at": "2026-12-04 05:00:53",
+      "album": {
+        "name": "Big Mouth EP",
+        "url": "https://open.spotify.com/album/5jJrzkGBSOMOcGbEIpl1KF"
+      },
+      "artists": [
+        {
+          "name": "Pitros",
+          "url": "https://open.spotify.com/artist/1qoyJsbPjo0dpWnfSlRGLv"
+        }
+      ],
+      "duration_ms": 150923,
+      "name": "Big Mouth",
+      "url": "https://open.spotify.com/track/0XVeWigTZeNJ70NQ4eXfpz"
+    },
+    {
+      "added_at": "2026-12-04 05:00:53",
+      "album": {
+        "name": "Bow 4 Me",
+        "url": "https://open.spotify.com/album/6s2iJJPXwkIjqcqC6QDHKJ"
+      },
+      "artists": [
+        {
+          "name": "Boss Priester",
+          "url": "https://open.spotify.com/artist/0aut7mlvs8CZUwZKn5e3ZE"
+        }
+      ],
+      "duration_ms": 164625,
+      "name": "Bow 4 Me",
+      "url": "https://open.spotify.com/track/1VFca9mkjojPuV5tSol05M"
+    },
+    {
+      "added_at": "2026-12-04 05:00:53",
+      "album": {
+        "name": "Justice",
+        "url": "https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D"
+      },
+      "artists": [
+        {
+          "name": "Tair Haim",
+          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
+        },
+        {
+          "name": "Adam Ten",
+          "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
+        },
+        {
+          "name": "Kino Todo",
+          "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
+        }
+      ],
+      "duration_ms": 225468,
+      "name": "Justice",
+      "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
+    },
+    {
+      "added_at": "2026-12-04 05:00:53",
+      "album": {
+        "name": "TOOLS 4 HARDWORKS 010",
+        "url": "https://open.spotify.com/album/3HvUe0WT21hHApDxHHZVgV"
+      },
+      "artists": [
+        {
+          "name": "Beltran",
+          "url": "https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP"
+        },
+        {
+          "name": "Simas",
+          "url": "https://open.spotify.com/artist/6oSvQR9kDo5qO1BNGQ4PeS"
+        }
+      ],
+      "duration_ms": 275018,
+      "name": "Campo Belo",
+      "url": "https://open.spotify.com/track/4ByEBNYNkpg8ZfdmAgEE2q"
+    },
+    {
+      "added_at": "2026-12-11 05:00:46",
+      "album": {
+        "name": "No Deep",
+        "url": "https://open.spotify.com/album/6N2aAFkCAkeZ46GBfKAkcd"
+      },
+      "artists": [
+        {
+          "name": "Wax Motif",
+          "url": "https://open.spotify.com/artist/7zm3aSdmGiOkTt0aZFSO8R"
+        },
+        {
+          "name": "VOLAC",
+          "url": "https://open.spotify.com/artist/4Nl6PVYLwbCFfr3UqQlFtE"
+        }
+      ],
+      "duration_ms": 181846,
+      "name": "No Deep",
+      "url": "https://open.spotify.com/track/6fDxzLrw4kHW4EwTD6MK11"
     },
     {
       "added_at": "2026-12-04 05:00:53",
@@ -379,22 +563,6 @@
       "duration_ms": 191875,
       "name": "Secret",
       "url": "https://open.spotify.com/track/1IZPswMuyYP3DXLhYLCP99"
-    },
-    {
-      "added_at": "2026-11-20 05:00:43",
-      "album": {
-        "name": "Hard Feelings EP",
-        "url": "https://open.spotify.com/album/1ORgjcLJo706BGIBcURPSb"
-      },
-      "artists": [
-        {
-          "name": "Discip",
-          "url": "https://open.spotify.com/artist/6K16NRv0isbkftsv5lmlMT"
-        }
-      ],
-      "duration_ms": 145697,
-      "name": "Hard Feelings",
-      "url": "https://open.spotify.com/track/1IDEBzrNjsYnix1WgPOKfs"
     },
     {
       "added_at": "2026-12-04 05:00:53",
@@ -633,22 +801,6 @@
       "url": "https://open.spotify.com/track/08rP6bSXklgmXvsvwNUFEN"
     },
     {
-      "added_at": "2026-11-20 05:00:43",
-      "album": {
-        "name": "Sex Appeal",
-        "url": "https://open.spotify.com/album/6R9qRm0gvMe7jRNF4bTCwP"
-      },
-      "artists": [
-        {
-          "name": "Mahony",
-          "url": "https://open.spotify.com/artist/0IM6etys8CAJAph5dOoGBp"
-        }
-      ],
-      "duration_ms": 167343,
-      "name": "Sex Appeal",
-      "url": "https://open.spotify.com/track/4iX1YAYBf3PV5Dd31Ojeeq"
-    },
-    {
       "added_at": "2026-10-16 04:01:00",
       "album": {
         "name": "Odd Boys",
@@ -755,22 +907,6 @@
       "duration_ms": 164651,
       "name": "Hands Up",
       "url": "https://open.spotify.com/track/47lqAmNoSOzP8e6M0KqxTb"
-    },
-    {
-      "added_at": "2026-10-30 04:00:45",
-      "album": {
-        "name": "Slide",
-        "url": "https://open.spotify.com/album/7ujLAdE3iZJDVf5tZlpZ3c"
-      },
-      "artists": [
-        {
-          "name": "Jake Bleu",
-          "url": "https://open.spotify.com/artist/46yegH77IvTiL6hRD3TOEN"
-        }
-      ],
-      "duration_ms": 222102,
-      "name": "Slide",
-      "url": "https://open.spotify.com/track/1bfYuDstqfvDy0dN0Hbm8V"
     },
     {
       "added_at": "2026-11-20 05:00:43",
@@ -989,26 +1125,6 @@
       "url": "https://open.spotify.com/track/5fQ38wdCvgkrFTYlQmfJYr"
     },
     {
-      "added_at": "2026-11-13 05:00:52",
-      "album": {
-        "name": "No Feelings",
-        "url": "https://open.spotify.com/album/1x34VuowLYUSH0MRkLtHhM"
-      },
-      "artists": [
-        {
-          "name": "Draxx (ITA)",
-          "url": "https://open.spotify.com/artist/57QKWHmmY0jb44T2w7ln73"
-        },
-        {
-          "name": "JHAY RHOD",
-          "url": "https://open.spotify.com/artist/0rie5jiyAOzD8ArOo9E5WM"
-        }
-      ],
-      "duration_ms": 151384,
-      "name": "No Feelings",
-      "url": "https://open.spotify.com/track/4r1MJQpcpGjEzc44E2VgqV"
-    },
-    {
       "added_at": "2026-11-20 05:00:43",
       "album": {
         "name": "Do It Right",
@@ -1063,30 +1179,6 @@
       "duration_ms": 192755,
       "name": "Freak",
       "url": "https://open.spotify.com/track/4UdjPuj8j8qXg2uVCXZ8t7"
-    },
-    {
-      "added_at": "2026-10-30 04:00:45",
-      "album": {
-        "name": "SILK SCARF (Chris Lake Remix)",
-        "url": "https://open.spotify.com/album/62A6IA2egW27EQFNsdqtIQ"
-      },
-      "artists": [
-        {
-          "name": "Tiga",
-          "url": "https://open.spotify.com/artist/5l9wiTZVfqQTfMDOt0HtwC"
-        },
-        {
-          "name": "Fcukers",
-          "url": "https://open.spotify.com/artist/3UtzOHYm3lQALkKzVD4wyO"
-        },
-        {
-          "name": "Chris Lake",
-          "url": "https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE"
-        }
-      ],
-      "duration_ms": 285962,
-      "name": "SILK SCARF - Chris Lake Remix",
-      "url": "https://open.spotify.com/track/7zaEgzOLvTbc33n5iyiK2K"
     },
     {
       "added_at": "2026-11-13 05:00:52",
@@ -1289,26 +1381,6 @@
       "url": "https://open.spotify.com/track/014B9aKiAvY8vwRCJc4uz1"
     },
     {
-      "added_at": "2026-10-16 04:01:00",
-      "album": {
-        "name": "Technophobic",
-        "url": "https://open.spotify.com/album/2ju2koJrez6HY33SumVcSh"
-      },
-      "artists": [
-        {
-          "name": "Westend",
-          "url": "https://open.spotify.com/artist/4epc3Bd0DOBA0kDywkRAsu"
-        },
-        {
-          "name": "Modapit",
-          "url": "https://open.spotify.com/artist/6KodO7gtDTYK7uhiu1z1Zb"
-        }
-      ],
-      "duration_ms": 166818,
-      "name": "Technophobic",
-      "url": "https://open.spotify.com/track/3pIO1TRLTvHfYsGcjr1ZNp"
-    },
-    {
       "added_at": "2026-10-02 04:03:08",
       "album": {
         "name": "Mi Casa",
@@ -1375,26 +1447,6 @@
     {
       "added_at": "2026-10-02 04:03:08",
       "album": {
-        "name": "Time To Move",
-        "url": "https://open.spotify.com/album/15AD6vEGZNQRrpIBhdNoDY"
-      },
-      "artists": [
-        {
-          "name": "Pinco",
-          "url": "https://open.spotify.com/artist/1P3mW4QxxLzCl3wljOtMrH"
-        },
-        {
-          "name": "Roiko (RH)",
-          "url": "https://open.spotify.com/artist/3PFlUF5p3ykeQLr21hSxfg"
-        }
-      ],
-      "duration_ms": 162187,
-      "name": "Time To Move",
-      "url": "https://open.spotify.com/track/01n5pPQ3rjahlpijn5SQfJ"
-    },
-    {
-      "added_at": "2026-10-02 04:03:08",
-      "album": {
         "name": "Lets Go Down",
         "url": "https://open.spotify.com/album/3PdQAOzlsY96sAbXcLmay7"
       },
@@ -1423,26 +1475,6 @@
       "duration_ms": 222461,
       "name": "Divine",
       "url": "https://open.spotify.com/track/68HXIwiK1hbQaxz7pzmjcV"
-    },
-    {
-      "added_at": "2026-10-02 04:03:08",
-      "album": {
-        "name": "Watch Your Back",
-        "url": "https://open.spotify.com/album/0dGfVDMm3ra7jamStz7PnQ"
-      },
-      "artists": [
-        {
-          "name": "Micah Simmons",
-          "url": "https://open.spotify.com/artist/0buF28K0OKSmkb7jvfr8MA"
-        },
-        {
-          "name": "Bear Weigle",
-          "url": "https://open.spotify.com/artist/0BEvRPz2CsrrAFOiGCm7q9"
-        }
-      ],
-      "duration_ms": 207022,
-      "name": "Watch Your Back",
-      "url": "https://open.spotify.com/track/6MCQSL5biAbcvX0ZL7Kypt"
     },
     {
       "added_at": "2026-10-02 04:03:08",
@@ -1643,26 +1675,6 @@
       "duration_ms": 214838,
       "name": "Baby Do You Wanna Bump",
       "url": "https://open.spotify.com/track/6dL7IcJKZsMk2ClvsW65GX"
-    },
-    {
-      "added_at": "2026-09-25 04:01:59",
-      "album": {
-        "name": "Resist The System",
-        "url": "https://open.spotify.com/album/5TAmPaGr6S7H8x4YHAT6J6"
-      },
-      "artists": [
-        {
-          "name": "Shilla",
-          "url": "https://open.spotify.com/artist/46RRZQejikNAQDn87KvrmE"
-        },
-        {
-          "name": "FRANCO BA",
-          "url": "https://open.spotify.com/artist/4scG3MM222bFgXRcJ7Yajx"
-        }
-      ],
-      "duration_ms": 183067,
-      "name": "Audio Flex",
-      "url": "https://open.spotify.com/track/7eH80EZ2m5kNw37O8VoYiP"
     },
     {
       "added_at": "2026-08-28 04:01:43",

@@ -1,12 +1,12 @@
 {
   "description": "Cosmo's Midnight sounding amazing as always \ud83c\udf1d  metropolis is your home for the best indie dance",
-  "num_followers": 864389,
+  "num_followers": 864349,
   "original_name": "metropolis",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKIUAD5ssoGnIKf9AY6KLe39INFO",
+  "snapshot_id": "AAAAADotB1WhrjoacrJeQP9tEcfb722u",
   "tracks": [
     {
       "added_at": "2026-12-04 05:01:55",
@@ -27,6 +27,110 @@
       "duration_ms": 218144,
       "name": "Feelin You",
       "url": "https://open.spotify.com/track/7Il3gxs20qvkdZRRB9emdN"
+    },
+    {
+      "added_at": "2026-10-16 04:02:04",
+      "album": {
+        "name": "No Bad Memories",
+        "url": "https://open.spotify.com/album/3De7Ues320SIjGCaz5b6fX"
+      },
+      "artists": [
+        {
+          "name": "The Avalanches",
+          "url": "https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED"
+        },
+        {
+          "name": "Loaded Honey",
+          "url": "https://open.spotify.com/artist/2vTfPvhJkpW1DTjmMvHjOB"
+        }
+      ],
+      "duration_ms": 97693,
+      "name": "I Give Everything I Have 2 U (feat. Loaded Honey)",
+      "url": "https://open.spotify.com/track/08DdQe8ybw5ya8ZMeYXkIu"
+    },
+    {
+      "added_at": "2026-12-11 05:01:08",
+      "album": {
+        "name": "Out of Time",
+        "url": "https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp"
+      },
+      "artists": [
+        {
+          "name": "Roosevelt",
+          "url": "https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7"
+        }
+      ],
+      "duration_ms": 253204,
+      "name": "Out of Time",
+      "url": "https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd"
+    },
+    {
+      "added_at": "2026-12-04 05:01:55",
+      "album": {
+        "name": "Red Wine",
+        "url": "https://open.spotify.com/album/4Ru6d7ppQWNrpX9FbNSL6S"
+      },
+      "artists": [
+        {
+          "name": "GEE LEE",
+          "url": "https://open.spotify.com/artist/77uLXqHKG5n6UYMUr0b0e5"
+        },
+        {
+          "name": "Hutcher",
+          "url": "https://open.spotify.com/artist/2nwnPxZXwF9Mfaik9pQNXI"
+        },
+        {
+          "name": "Tentendo",
+          "url": "https://open.spotify.com/artist/3eUpxakSdjFZ5ROQKgfL2W"
+        },
+        {
+          "name": "MXXWLL",
+          "url": "https://open.spotify.com/artist/2KAcGNHkwCFJb7w19oaqmU"
+        }
+      ],
+      "duration_ms": 238817,
+      "name": "Red Wine",
+      "url": "https://open.spotify.com/track/6hPeHtTiDehuLGnz8PcTs3"
+    },
+    {
+      "added_at": "2026-12-11 05:01:08",
+      "album": {
+        "name": "WE BELONG IN LOVE",
+        "url": "https://open.spotify.com/album/41sHmrIUb1NDl3MchbSFgA"
+      },
+      "artists": [
+        {
+          "name": "Jean Tonique",
+          "url": "https://open.spotify.com/artist/6BVLQfvzlvlNZ43WjbFgbI"
+        }
+      ],
+      "duration_ms": 177120,
+      "name": "WE BELONG IN LOVE",
+      "url": "https://open.spotify.com/track/2wdOGSGab3h7VlS9QC4ZO2"
+    },
+    {
+      "added_at": "2026-12-11 05:01:08",
+      "album": {
+        "name": "Me In Your Head (Joe Goddard Remix)",
+        "url": "https://open.spotify.com/album/03L2hnQU9ugh0WD0VTnFUS"
+      },
+      "artists": [
+        {
+          "name": "Hot Chip",
+          "url": "https://open.spotify.com/artist/37uLId6Z5ZXCx19vuruvv5"
+        },
+        {
+          "name": "Beth Ditto",
+          "url": "https://open.spotify.com/artist/7y8lzaGqtadGmtAtg2SGv4"
+        },
+        {
+          "name": "Joe Goddard",
+          "url": "https://open.spotify.com/artist/380fnmlGnkyueBMqGWx2k5"
+        }
+      ],
+      "duration_ms": 348173,
+      "name": "Me In Your Head - Joe Goddard Remix",
+      "url": "https://open.spotify.com/track/40LKhtxGpVhosEqCZSKM0s"
     },
     {
       "added_at": "2026-11-13 05:01:44",
@@ -69,26 +173,6 @@
       "url": "https://open.spotify.com/track/2zljh354j3qDj79AUyLa1t"
     },
     {
-      "added_at": "2026-10-16 04:02:04",
-      "album": {
-        "name": "No Bad Memories",
-        "url": "https://open.spotify.com/album/3De7Ues320SIjGCaz5b6fX"
-      },
-      "artists": [
-        {
-          "name": "The Avalanches",
-          "url": "https://open.spotify.com/artist/3C8RpaI3Go0yFF9whvKoED"
-        },
-        {
-          "name": "Loaded Honey",
-          "url": "https://open.spotify.com/artist/2vTfPvhJkpW1DTjmMvHjOB"
-        }
-      ],
-      "duration_ms": 97693,
-      "name": "I Give Everything I Have 2 U (feat. Loaded Honey)",
-      "url": "https://open.spotify.com/track/08DdQe8ybw5ya8ZMeYXkIu"
-    },
-    {
       "added_at": "2026-11-13 05:01:44",
       "album": {
         "name": "I Still Want You",
@@ -111,34 +195,6 @@
     {
       "added_at": "2026-12-04 05:01:55",
       "album": {
-        "name": "Red Wine",
-        "url": "https://open.spotify.com/album/4Ru6d7ppQWNrpX9FbNSL6S"
-      },
-      "artists": [
-        {
-          "name": "GEE LEE",
-          "url": "https://open.spotify.com/artist/77uLXqHKG5n6UYMUr0b0e5"
-        },
-        {
-          "name": "Hutcher",
-          "url": "https://open.spotify.com/artist/2nwnPxZXwF9Mfaik9pQNXI"
-        },
-        {
-          "name": "Tentendo",
-          "url": "https://open.spotify.com/artist/3eUpxakSdjFZ5ROQKgfL2W"
-        },
-        {
-          "name": "MXXWLL",
-          "url": "https://open.spotify.com/artist/2KAcGNHkwCFJb7w19oaqmU"
-        }
-      ],
-      "duration_ms": 238817,
-      "name": "Red Wine",
-      "url": "https://open.spotify.com/track/6hPeHtTiDehuLGnz8PcTs3"
-    },
-    {
-      "added_at": "2026-12-04 05:01:55",
-      "album": {
         "name": "Rekt (pt II)",
         "url": "https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH"
       },
@@ -151,6 +207,22 @@
       "duration_ms": 278219,
       "name": "Rekt (pt II)",
       "url": "https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI"
+    },
+    {
+      "added_at": "2026-12-11 05:01:08",
+      "album": {
+        "name": "nyc forever",
+        "url": "https://open.spotify.com/album/2Unfd6dOqWFmaLNZ8eDamP"
+      },
+      "artists": [
+        {
+          "name": "bad tuner",
+          "url": "https://open.spotify.com/artist/6a5fdBQLjJqoSGN5gythKm"
+        }
+      ],
+      "duration_ms": 200000,
+      "name": "nyc forever",
+      "url": "https://open.spotify.com/track/0C0vIFTTn9cSSpD3TLjN2d"
     },
     {
       "added_at": "2026-11-13 05:01:44",
@@ -167,26 +239,6 @@
       "duration_ms": 121333,
       "name": "tea party",
       "url": "https://open.spotify.com/track/4Ld9itujTC7hLw1eFg1UdW"
-    },
-    {
-      "added_at": "2026-11-20 05:01:12",
-      "album": {
-        "name": "Me In Your Head",
-        "url": "https://open.spotify.com/album/6PiuWrTrN4NEA59gln8x3S"
-      },
-      "artists": [
-        {
-          "name": "Hot Chip",
-          "url": "https://open.spotify.com/artist/37uLId6Z5ZXCx19vuruvv5"
-        },
-        {
-          "name": "Beth Ditto",
-          "url": "https://open.spotify.com/artist/7y8lzaGqtadGmtAtg2SGv4"
-        }
-      ],
-      "duration_ms": 222186,
-      "name": "Me In Your Head",
-      "url": "https://open.spotify.com/track/7vQXPJFTVl9co8Fxqeb4yq"
     },
     {
       "added_at": "2026-12-04 05:01:55",
@@ -217,6 +269,22 @@
       "url": "https://open.spotify.com/track/48BShkp4RNxk1OQxvdtki6"
     },
     {
+      "added_at": "2026-12-11 05:01:08",
+      "album": {
+        "name": "Jubilance",
+        "url": "https://open.spotify.com/album/6iYOLt70UhAdqktNUM65zh"
+      },
+      "artists": [
+        {
+          "name": "Supertaste",
+          "url": "https://open.spotify.com/artist/6C4cWzfNlyH0l5xTQPLQa6"
+        }
+      ],
+      "duration_ms": 273749,
+      "name": "Jubilance",
+      "url": "https://open.spotify.com/track/28RaD2XDysoqTrkMgabBv1"
+    },
+    {
       "added_at": "2026-10-09 04:02:18",
       "album": {
         "name": "Can I Smoke In Here?",
@@ -231,6 +299,30 @@
       "duration_ms": 162461,
       "name": "Can I Smoke In Here?",
       "url": "https://open.spotify.com/track/5No1sIcO5UJmQk8U3StIrG"
+    },
+    {
+      "added_at": "2026-12-11 05:01:08",
+      "album": {
+        "name": "VISIONS IN THE NIGHT",
+        "url": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0"
+      },
+      "artists": [
+        {
+          "name": "Kid Cudi",
+          "url": "https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu"
+        },
+        {
+          "name": "RAGER",
+          "url": "https://open.spotify.com/artist/2QOe6iv97uHHOaUdEaRVDJ"
+        },
+        {
+          "name": "CASANDRA",
+          "url": "https://open.spotify.com/artist/1zrtALLG8cavle3fFQ0dFH"
+        }
+      ],
+      "duration_ms": 198000,
+      "name": "Trust In Love (feat. CASANDRA)",
+      "url": "https://open.spotify.com/track/1A3hWN54YoGWIQwVJ3UmAB"
     },
     {
       "added_at": "2026-11-20 05:01:12",
@@ -291,6 +383,26 @@
       "duration_ms": 245235,
       "name": "Klouds Will Carry Me To Sleep - Peaches Remix",
       "url": "https://open.spotify.com/track/05d30WbI7PeWxGOTaicQDd"
+    },
+    {
+      "added_at": "2026-11-20 05:01:12",
+      "album": {
+        "name": "Me In Your Head",
+        "url": "https://open.spotify.com/album/6PiuWrTrN4NEA59gln8x3S"
+      },
+      "artists": [
+        {
+          "name": "Hot Chip",
+          "url": "https://open.spotify.com/artist/37uLId6Z5ZXCx19vuruvv5"
+        },
+        {
+          "name": "Beth Ditto",
+          "url": "https://open.spotify.com/artist/7y8lzaGqtadGmtAtg2SGv4"
+        }
+      ],
+      "duration_ms": 222186,
+      "name": "Me In Your Head",
+      "url": "https://open.spotify.com/track/7vQXPJFTVl9co8Fxqeb4yq"
     },
     {
       "added_at": "2026-11-06 05:01:12",
@@ -813,26 +925,6 @@
       "url": "https://open.spotify.com/track/6piQHctdZsdfpTBinuBalt"
     },
     {
-      "added_at": "2026-11-06 05:01:12",
-      "album": {
-        "name": "Carottes",
-        "url": "https://open.spotify.com/album/13FqAGKOtw4NxPS7vSeiu6"
-      },
-      "artists": [
-        {
-          "name": "1tbsp",
-          "url": "https://open.spotify.com/artist/6G01WYFYF91rjG5LtwMhY4"
-        },
-        {
-          "name": "miki",
-          "url": "https://open.spotify.com/artist/55Dacc2jL4tgb6Af23NlF6"
-        }
-      ],
-      "duration_ms": 215906,
-      "name": "Carottes",
-      "url": "https://open.spotify.com/track/78mrAmRMY1Pv0aD6JqD4RE"
-    },
-    {
       "added_at": "2026-10-09 04:02:18",
       "album": {
         "name": "come to mommy",
@@ -847,26 +939,6 @@
       "duration_ms": 163658,
       "name": "potion",
       "url": "https://open.spotify.com/track/42cTujnWEeALsFQKiKcg6w"
-    },
-    {
-      "added_at": "2026-10-23 04:01:15",
-      "album": {
-        "name": "4 Dear Life",
-        "url": "https://open.spotify.com/album/3dQ53LVCduqD4PZHMju80i"
-      },
-      "artists": [
-        {
-          "name": "Gus Dapperton",
-          "url": "https://open.spotify.com/artist/6sHCvZe1PHrOAuYlwTLNH4"
-        },
-        {
-          "name": "Ledbyher",
-          "url": "https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s"
-        }
-      ],
-      "duration_ms": 236628,
-      "name": "Sweet Tooth",
-      "url": "https://open.spotify.com/track/5qOFirGHlFXnfLc7r6pCSV"
     },
     {
       "added_at": "2026-10-02 04:02:21",
@@ -915,22 +987,6 @@
       "duration_ms": 195692,
       "name": "Sunshine",
       "url": "https://open.spotify.com/track/4LNNDH29X4ks2mxrFGfDFz"
-    },
-    {
-      "added_at": "2026-09-18 04:02:55",
-      "album": {
-        "name": "JOY (Shit You Make Me Feel)",
-        "url": "https://open.spotify.com/album/5ifEOf2h67SLAzkQyVQvhp"
-      },
-      "artists": [
-        {
-          "name": "Joy Anonymous",
-          "url": "https://open.spotify.com/artist/3pK4EcflBpG1Kpmjk5LK2R"
-        }
-      ],
-      "duration_ms": 190284,
-      "name": "JOY (Shit You Make Me Feel)",
-      "url": "https://open.spotify.com/track/5IHS5zIm7YG641JTXbwyJY"
     },
     {
       "added_at": "2026-10-02 04:02:21",
@@ -1623,22 +1679,6 @@
     {
       "added_at": "2026-07-10 04:02:03",
       "album": {
-        "name": "Someday, Somewhere",
-        "url": "https://open.spotify.com/album/4FlY87oGWuZ49lYMVdofEj"
-      },
-      "artists": [
-        {
-          "name": "Jungle",
-          "url": "https://open.spotify.com/artist/59oA5WbbQvomJz2BuRG071"
-        }
-      ],
-      "duration_ms": 151609,
-      "name": "Someday, Somewhere",
-      "url": "https://open.spotify.com/track/20FqWsyuUaQTU5tk4nP6eN"
-    },
-    {
-      "added_at": "2026-07-10 04:02:03",
-      "album": {
         "name": "HUMAN AGAIN",
         "url": "https://open.spotify.com/album/6wTs6A9l7dl7C3WcqvF8XX"
       },
@@ -1655,46 +1695,6 @@
       "duration_ms": 196972,
       "name": "HUMAN AGAIN",
       "url": "https://open.spotify.com/track/3uP7jqdt4haiuL4acLhrDY"
-    },
-    {
-      "added_at": "2026-07-03 04:02:04",
-      "album": {
-        "name": "Dope Swings",
-        "url": "https://open.spotify.com/album/3xMyMlucKXHSRCjYURa2xf"
-      },
-      "artists": [
-        {
-          "name": "LOVE LANGUAGE",
-          "url": "https://open.spotify.com/artist/1S6Yd5OflS0VBmlfxlSoTM"
-        },
-        {
-          "name": "America Rose",
-          "url": "https://open.spotify.com/artist/36zE9OL9hwqZSkqIxm71mT"
-        }
-      ],
-      "duration_ms": 233631,
-      "name": "Dope Swings",
-      "url": "https://open.spotify.com/track/2M0Tu29WfWONoAD8WVr3cN"
-    },
-    {
-      "added_at": "2026-07-17 04:01:59",
-      "album": {
-        "name": "Natural",
-        "url": "https://open.spotify.com/album/3wpvi9rpEsy8F90PxnuGN8"
-      },
-      "artists": [
-        {
-          "name": "Dylan C. Greene",
-          "url": "https://open.spotify.com/artist/5E6C1T3ALDIdlJCWL0ZPC4"
-        },
-        {
-          "name": "From Dave",
-          "url": "https://open.spotify.com/artist/0mZidOoBt44GjnhNMUr9F6"
-        }
-      ],
-      "duration_ms": 177813,
-      "name": "Natural",
-      "url": "https://open.spotify.com/track/12q7nog4QsQdtvjVDBWZV2"
     },
     {
       "added_at": "2026-06-19 04:16:01",

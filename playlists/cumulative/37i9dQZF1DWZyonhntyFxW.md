@@ -2,9 +2,9 @@
 
 ### [ملوك السين](https://open.spotify.com/playlist/37i9dQZF1DWZyonhntyFxW)
 
-> أقوى تراكات الهيب هوب في مصر\. الغلاف: زياد ظاظا
+> أقوى تراكات الهيب هوب في مصر\. الغلاف: دبل زوكش
 
-510 songs - 1 day 0 hr 47 min
+512 songs - 1 day 0 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 | [7ABAYBY](https://open.spotify.com/track/6pcftuLAqLrKmMP3WJwhqJ) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO) | [7ABAYBY](https://open.spotify.com/album/3azkh7kw6gTSaIbpHdr4bV) | 2:36 | 2023-05-25 | 2023-06-04 |
 | [7abayby](https://open.spotify.com/track/7dc5rPTGzN3WUXO717YWFc) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Mostt](https://open.spotify.com/artist/4xCFJxipdDrobk0MtuV84B) | [7abayby](https://open.spotify.com/album/6j2XnIRR7YziaIoKRURo7x) | 2:36 | 2023-06-03 | 2023-08-18 |
 | [7abba Fo2](https://open.spotify.com/track/7H4mKyHWHkZF5pDpAtzLES) | [Abo El Anwar](https://open.spotify.com/artist/2H6XYL9D5Z3ErkxCD0gmD6), [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Mousv](https://open.spotify.com/artist/6CGE1o9Swi1tAEa23wRTah) | [7abba Fo2 // 7abba Ta7t](https://open.spotify.com/album/1o6axxoJca4D2hO5l288gi) | 3:20 | 2024-01-25 | 2024-02-29 |
-| [7adana](https://open.spotify.com/track/1KPz54jwOt4TVWzvAGrjbN) | [ONUY](https://open.spotify.com/artist/33Dgas4QUk9jjh2TnolVwj), [Coolpix](https://open.spotify.com/artist/3ZMiLbKwMsHFQekTHnBBdZ) | [7adana](https://open.spotify.com/album/5qZ56wDr3oWLmI1Ka0c32m) | 2:00 | 2026-07-06 |  |
+| [7adana](https://open.spotify.com/track/1KPz54jwOt4TVWzvAGrjbN) | [ONUY](https://open.spotify.com/artist/33Dgas4QUk9jjh2TnolVwj), [Coolpix](https://open.spotify.com/artist/3ZMiLbKwMsHFQekTHnBBdZ) | [7adana](https://open.spotify.com/album/5qZ56wDr3oWLmI1Ka0c32m) | 2:00 | 2026-07-06 | 2026-12-11 |
 | [7aleyan Dawal Mota7](https://open.spotify.com/track/4j8VgIrBRugvTSyZIevnrj) | [Omar Taa'i](https://open.spotify.com/artist/4qCH9MNMlv47zWDC51u9k8), [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Barakat](https://open.spotify.com/artist/6VJ4YzOWef7k84FYAYoIdm) | [Monologue](https://open.spotify.com/album/3GLaPHbqFaHgck2CaqDPBY) | 3:26 | 2026-05-18 | 2026-06-10 |
 | [7AQIBA](https://open.spotify.com/track/6ctaPVnYjdO4mm3QPBsrmX) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [7AQIBA](https://open.spotify.com/album/3fbiInrJN3oDkFHqOqrBQV) | 2:30 | 2026-08-12 |  |
 | [7een Maysara](https://open.spotify.com/track/7B5bU1o9ReQz0J8R7y8FYh) | [Molotof](https://open.spotify.com/artist/57UiSuUcw9m0MV4bC2DukM) | [7een Maysara](https://open.spotify.com/album/6xloo6KQt8sMmC723Hds7N) | 3:12 | 2023-02-23 | 2023-06-16 |
@@ -58,6 +58,7 @@
 | [AHWAGY](https://open.spotify.com/track/37EWbHlj1GLBqC2pFT0XXh) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [SAN STEFANO](https://open.spotify.com/album/3CgLfVX8nK0jEZZMY3PHM1) | 3:21 | 2022-08-08 | 2022-11-08 |
 | [AIRPLANE MODE](https://open.spotify.com/track/4S06nzlWnSbCL2sDTQm4ms) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb) | [الجلسة الاولى: إنكار](https://open.spotify.com/album/7G4Q5iVg1SpWgM2nylODkr) | 3:06 | 2024-08-05 | 2024-09-06 |
 | [AL ARBA3](https://open.spotify.com/track/0w3CE6Zu4zqkMpZLekSzLs) | [Marwan Pablo](https://open.spotify.com/artist/56chSp36PsMhpQvUn1kdR3) | [AL ARBA3](https://open.spotify.com/album/3A9Z5JbdG6CwMdWrDkROjp) | 3:20 | 2024-06-20 | 2025-04-02 |
+| [AL9ERCH](https://open.spotify.com/track/0Tba7lnq7Vju3tgV5NeDfZ) | [Ramoon](https://open.spotify.com/artist/7sxSSGqEv1mo7yXBqfX0Ja), [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [AL9ERCH](https://open.spotify.com/album/535Sxo3OD2mcIIH4OZIHqt) | 3:17 | 2026-12-10 |  |
 | [ALANKE \(Freedom Music\)](https://open.spotify.com/track/4tKWw3ClrkgYC6KMtuXuD6) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Freek](https://open.spotify.com/artist/3mDNOQ147emFZ8WK7Fa2nI), [Big Moe](https://open.spotify.com/artist/6sBqHpSlcT0xxekqD15BTn) | [ALANKE \(Freedom Music\)](https://open.spotify.com/album/0XzAGlu3c7tBgD0DUZQh4V) | 1:57 | 2024-06-09 | 2024-07-24 |
 | [Algham](https://open.spotify.com/track/2omOoA2OZT6WknldqlJIJj) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO), [Dr\. Mo3geza](https://open.spotify.com/artist/2uqzfYOC6xMRyqLeIw0gDl) | [Algham](https://open.spotify.com/album/4Rt5knrXLMrv82PkbRawDb) | 2:47 | 2023-10-05 | 2023-12-23 |
 | [Aloomek](https://open.spotify.com/track/4U7uW9KlqalDKu8ff9OyDm) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb) | [Beeny we Beenek](https://open.spotify.com/album/198vpQGBG1ZBoLCpxR1Qvn) | 5:06 | 2022-05-10 | 2023-05-26 |
@@ -133,7 +134,7 @@
 | [De El Taree2a \(From Sakr W Canaria Movie\)](https://open.spotify.com/track/6uPZpAw51X73ORLBydHizI) | [Ahmed Santa](https://open.spotify.com/artist/2jRxGTrLGVw35yRsElgsXj) | [De El Taree2a \(From Sakr W Canaria Movie\)](https://open.spotify.com/album/0RwZOf3Ryy01VKgt3MtRrp) | 2:04 | 2026-07-21 |  |
 | [Deep](https://open.spotify.com/track/58FNOZG0cfPdnnqTPdjirs) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO) | [Deep](https://open.spotify.com/album/7b9Om4YTB1qXMAzjcDtRbb) | 2:05 | 2022-05-10 | 2022-09-28 |
 | [DENYA](https://open.spotify.com/track/4TlpHDwcmq6aCZhRVzHXDi) | [Mond](https://open.spotify.com/artist/3mUUUQDWnVlttF1yERxmPQ) | [DENYA](https://open.spotify.com/album/1t4vC8tZK7qnnFGfCN0iyA) | 2:52 | 2026-05-22 | 2026-11-13 |
-| [Diaa Diaa \(from Leila Bazet Khales\)](https://open.spotify.com/track/4gCmTyXkgn7PYJndcEGVNR) | [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [Diaa Diaa \(from Leila Bazet Khales\)](https://open.spotify.com/album/6kuQ6VrTK8nU2Y3gF7SJt5) | 2:43 | 2026-11-25 |  |
+| [Diaa Diaa \(from Leila Bazet Khales\)](https://open.spotify.com/track/4gCmTyXkgn7PYJndcEGVNR) | [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [Diaa Diaa \(from Leila Bazet Khales\)](https://open.spotify.com/album/6kuQ6VrTK8nU2Y3gF7SJt5) | 2:43 | 2026-11-25 | 2026-12-11 |
 | [DKHOOL\\\\KHROOG](https://open.spotify.com/track/7bHLhelEYKQPnRPFmyzOyH) | [Marwan Moussa](https://open.spotify.com/artist/2BBnFUgIaLHqoRYPfshoPb) | [IMPORT//EXPORT](https://open.spotify.com/album/2MUyfrxcVoLhkPDI7hVDp9) | 2:45 | 2023-09-06 | 2023-09-22 |
 | [Do](https://open.spotify.com/track/59548fTGuQyKSryFEOCnON) | [Abyusif](https://open.spotify.com/artist/4o6vIkdmHiEXZOesrJj3KO) | [Do](https://open.spotify.com/album/7qkbB0Bcn6yzBt8fEcrfEE) | 3:27 | 2026-05-20 | 2026-08-25 |
 | [DON'T CALL ME TODAY](https://open.spotify.com/track/14nb4zJx6gSeqtBEQ3JfHa) | [Mousv](https://open.spotify.com/artist/6CGE1o9Swi1tAEa23wRTah) | [MAFIA](https://open.spotify.com/album/4PbcFg08rKsFnESVcBnDwH) | 2:33 | 2026-03-30 | 2026-05-29 |
@@ -264,6 +265,7 @@
 | [Ma3rafnish](https://open.spotify.com/track/35f5B1FqqHkHIJhi85wDYz) | [Eldab3](https://open.spotify.com/artist/6vLkOAl2dLtfh5IDzZaMjh), [Wezza Montaser](https://open.spotify.com/artist/7nMcSzdtvLtrKIXIuLnxmj) | [3awdet Eldab3](https://open.spotify.com/album/3JtWRyNJQGsi9naZlMrOQv) | 2:40 | 2023-05-25 | 2023-06-16 |
 | [Maalosh Beymot Leh ?](https://open.spotify.com/track/3RiDHz3sX2V0hyKUnzcrLR) | [ZIAD ZAZA](https://open.spotify.com/artist/03V846UE00DEjP9OaGvjKM) | [OQAY OQAY](https://open.spotify.com/album/1uWQcxrrmMmkdG8lO0YB7M) | 2:17 | 2026-01-12 |  |
 | [MADARETSH](https://open.spotify.com/track/20ug862pGPnJRSuENJp3ae) | [Mosalem](https://open.spotify.com/artist/0GAz4YKcVJUZHWQxvQit51), [Bashmohannad](https://open.spotify.com/artist/4GLe8RzslZ4xgt3Jl2Tz1m) | [SALEM](https://open.spotify.com/album/3B8uIcXsXw8SA8FU6oTZjM) | 2:28 | 2024-02-03 | 2024-04-19 |
+| [Madina](https://open.spotify.com/track/131LfkWWTmkmFkzaTTnGry) | [Double Zuksh](https://open.spotify.com/artist/02T4vKIGje48LHpXmJoEwo) | [Madina](https://open.spotify.com/album/5ciVBPGj2DKuormYowyP1O) | 2:40 | 2026-12-10 |  |
 | [Mafesh Mane3](https://open.spotify.com/track/3oE8bLxqY4L14n7GPLSRR3) | [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9) | [Mafesh Mane3](https://open.spotify.com/album/3pkXXciOn1FgsroRvaR9Lj) | 3:40 | 2023-08-08 | 2023-08-18 |
 | [MAFHOOM](https://open.spotify.com/track/0ncJHVZ8L6MAYJPAkA5bYk) | [Omar Keif](https://open.spotify.com/artist/2sc7PVTWRHueOWkvt4cxEf), [Lege\-Cy](https://open.spotify.com/artist/6FJeuwLBCX8VSTf6hp1Vc9) | [MAFHOOM](https://open.spotify.com/album/3ChfQ5spwL55P2xEKkhWsK) | 2:54 | 2026-05-22 |  |
 | [MAGANEEN](https://open.spotify.com/track/128stPZbUIBhJU6cYiyNrU) | [Mosalem](https://open.spotify.com/artist/0GAz4YKcVJUZHWQxvQit51) | [MAGANEEN](https://open.spotify.com/album/7qDjmgVN6jRPH2Kue0njD8) | 4:00 | 2023-09-09 | 2023-10-01 |

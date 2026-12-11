@@ -269,6 +269,32 @@
     },
     {
       "album": {
+        "name": "Alta Gama",
+        "url": "https://open.spotify.com/album/2q73EGQUHLXzP0HLPWV2x8"
+      },
+      "artists": [
+        {
+          "name": "Dj Jester",
+          "url": "https://open.spotify.com/artist/3acXvaPqSOwM7EabXX0225"
+        },
+        {
+          "name": "Endo",
+          "url": "https://open.spotify.com/artist/47G4aZmzN6mRtKCSoLoNDM"
+        },
+        {
+          "name": "Jarell El Menor",
+          "url": "https://open.spotify.com/artist/2lQXxs9qwk049mPObsqOHG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "Alta Gama",
+      "url": "https://open.spotify.com/track/5ihSXULPlYnEoOcnwVmVGf"
+    },
+    {
+      "album": {
         "name": "MA\u00d1ANA SER\u00c1 BONITO",
         "url": "https://open.spotify.com/album/4kS7bSuU0Jm9LYMosFU2x5"
       },
@@ -394,6 +420,32 @@
       "duration_ms": 156734,
       "name": "Az\u00f3tala",
       "url": "https://open.spotify.com/track/4tCXVTfdgsA3DZKkqr8jsP"
+    },
+    {
+      "album": {
+        "name": "Beso Coraz\u00f3n",
+        "url": "https://open.spotify.com/album/7at1mbrdBG2UglsVcQIZiC"
+      },
+      "artists": [
+        {
+          "name": "El Bogueto",
+          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+        },
+        {
+          "name": "Dj Drewther",
+          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
+        },
+        {
+          "name": "Sonido La Changa",
+          "url": "https://open.spotify.com/artist/6tJNsGnrDvwoMmwv18wmUK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210525,
+      "name": "Beso Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/05ygkkbs7UwmBRcMjGoLh2"
     },
     {
       "album": {
@@ -778,7 +830,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165840,
       "name": "Como Perro",
       "url": "https://open.spotify.com/track/553E2NEQSpBL5uswEcnVYd"
@@ -858,7 +910,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 146400,
       "name": "Cuando Empec\u00e9",
       "url": "https://open.spotify.com/track/009ZJ92D0w5PEdCXcr7nWs"
@@ -880,7 +932,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169567,
       "name": "CUANDO TE VEO - DELUXE",
       "url": "https://open.spotify.com/track/6vLuE7XBQEZqz6KYYaT4nx"
@@ -924,6 +976,32 @@
       "duration_ms": 150370,
       "name": "DALLAX",
       "url": "https://open.spotify.com/track/4cZiqNmLWLoAx67ENn53YG"
+    },
+    {
+      "album": {
+        "name": "DE A PINOCHO",
+        "url": "https://open.spotify.com/album/36Ha3Tg4AoMDjsI0coVXOu"
+      },
+      "artists": [
+        {
+          "name": "Ruzzo Doblezz",
+          "url": "https://open.spotify.com/artist/4GK4U1lkvejUHBFsqyv23D"
+        },
+        {
+          "name": "El More",
+          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
+        },
+        {
+          "name": "elakkka",
+          "url": "https://open.spotify.com/artist/2ovQecRjUZ8mmjcj9hHRLJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168315,
+      "name": "DE A PINOCHO",
+      "url": "https://open.spotify.com/track/2nuaXmbxcpbAhao2lNkFCo"
     },
     {
       "album": {
@@ -1186,6 +1264,28 @@
       "duration_ms": 151400,
       "name": "EL CUARTO DE FERXXO",
       "url": "https://open.spotify.com/track/1WBwck9KqWfe6mr2j06UEM"
+    },
+    {
+      "album": {
+        "name": "El Envidioso",
+        "url": "https://open.spotify.com/album/4ml3FF4ppyGd0DoXCTrmjV"
+      },
+      "artists": [
+        {
+          "name": "Dj Esli",
+          "url": "https://open.spotify.com/artist/10qjZu7jW6R0cuqwY40SVd"
+        },
+        {
+          "name": "El Krack Mx",
+          "url": "https://open.spotify.com/artist/5ti1sFtNy3wjVTwNFNxH2i"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187129,
+      "name": "El Envidioso",
+      "url": "https://open.spotify.com/track/7j5pfpGLpFftHF8THy5fjM"
     },
     {
       "album": {
@@ -1474,7 +1574,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 144466,
       "name": "Folleteo",
       "url": "https://open.spotify.com/track/3V1W881oZ1J7lCYnzphow2"
@@ -1799,6 +1899,24 @@
     },
     {
       "album": {
+        "name": "Juana",
+        "url": "https://open.spotify.com/album/4MUX0H2Ae1E7Eg3xl6r4Zz"
+      },
+      "artists": [
+        {
+          "name": "Cachirula",
+          "url": "https://open.spotify.com/artist/5vcFoQxKd0ZpA178xDU12G"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116505,
+      "name": "Juana",
+      "url": "https://open.spotify.com/track/67QRKgMoQkOcNgb6Qz1J9G"
+    },
+    {
+      "album": {
         "name": "Juanito Alima\u00f1a",
         "url": "https://open.spotify.com/album/2afkzGUOezqjKvflWwxnws"
       },
@@ -1928,6 +2046,36 @@
       "duration_ms": 226010,
       "name": "La Botella",
       "url": "https://open.spotify.com/track/6GPBXtnSepHovJi1uD1Ggj"
+    },
+    {
+      "album": {
+        "name": "La Cadillac",
+        "url": "https://open.spotify.com/album/0thJ57kLZNtat2n0nob3R6"
+      },
+      "artists": [
+        {
+          "name": "Nuco",
+          "url": "https://open.spotify.com/artist/2FCR4hKgXtEmNCRH8pyENS"
+        },
+        {
+          "name": "ARTH2R",
+          "url": "https://open.spotify.com/artist/5cIUFqI7nMzglJA55agwU6"
+        },
+        {
+          "name": "Elee Bermudez",
+          "url": "https://open.spotify.com/artist/3XL83JdrAA1BDV1yVTcskW"
+        },
+        {
+          "name": "Agw Beats",
+          "url": "https://open.spotify.com/artist/5cCs0AWlMd3d3sBMqE2gLy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166542,
+      "name": "La Cadillac",
+      "url": "https://open.spotify.com/track/4tUokrB9voSZdWscrN0am7"
     },
     {
       "album": {
@@ -2070,7 +2218,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 164210,
       "name": "LIL WAYNE",
       "url": "https://open.spotify.com/track/7M5E13NCPwRsRUxZuVmwy1"
@@ -2161,6 +2309,28 @@
     },
     {
       "album": {
+        "name": "Lul\u00fa",
+        "url": "https://open.spotify.com/album/1f8nWoqJrZGJbxxNmOtUuw"
+      },
+      "artists": [
+        {
+          "name": "Nes",
+          "url": "https://open.spotify.com/artist/3dC19P4w1BbDuwCailjybv"
+        },
+        {
+          "name": "El Bogueto",
+          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151200,
+      "name": "Lul\u00fa",
+      "url": "https://open.spotify.com/track/2iamuL2M7tlq2TK9qt6rcb"
+    },
+    {
+      "album": {
         "name": "FERXXOCALIPSIS",
         "url": "https://open.spotify.com/album/0lgs2Sa82lyX89nBUWyUy6"
       },
@@ -2206,6 +2376,32 @@
       "duration_ms": 150000,
       "name": "L\u00e4 ReYnA D tAcUbAyA",
       "url": "https://open.spotify.com/track/5qPeplS9Xp41DGVRnw63RT"
+    },
+    {
+      "album": {
+        "name": "PERREOLANDIA",
+        "url": "https://open.spotify.com/album/7mBNys9KwJZ8A03i0D97w9"
+      },
+      "artists": [
+        {
+          "name": "Lewis Somes",
+          "url": "https://open.spotify.com/artist/6U574RAq08wVaurzSaqEY3"
+        },
+        {
+          "name": "Markush.Dlfr",
+          "url": "https://open.spotify.com/artist/4x2bnqnjBvpRLa7JpiLY1h"
+        },
+        {
+          "name": "Mateo on the Beatz",
+          "url": "https://open.spotify.com/artist/07WSqyexqFJM0ZeQVPqJJg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152571,
+      "name": "MAFIA DFLR",
+      "url": "https://open.spotify.com/track/6nZW0os0k9SR1qUHbWK4yn"
     },
     {
       "album": {
@@ -3465,6 +3661,32 @@
     },
     {
       "album": {
+        "name": "Rakataka",
+        "url": "https://open.spotify.com/album/7k6fVF2YJHCGfqGBwhEPMR"
+      },
+      "artists": [
+        {
+          "name": "Rasboy",
+          "url": "https://open.spotify.com/artist/7krnA0uUdmzg5DQ9wSRoCH"
+        },
+        {
+          "name": "MyhoodMX",
+          "url": "https://open.spotify.com/artist/0dDLiSAwjdUIAU6NPviKgF"
+        },
+        {
+          "name": "DimeloooLexx",
+          "url": "https://open.spotify.com/artist/0pQdk4uZKj9CljcSt9jCSO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "Rakataka",
+      "url": "https://open.spotify.com/track/0ry7GKnGaDqvIyRKKRb5WE"
+    },
+    {
+      "album": {
         "name": "Regres\u00e9",
         "url": "https://open.spotify.com/album/1IvX6AN3z7OH8iXKRw3rXw"
       },
@@ -3564,7 +3786,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147096,
       "name": "Rodolfo el \u00d1ero",
       "url": "https://open.spotify.com/track/2PjQiaCJSrwrjJZEUJBsC0"
@@ -3624,7 +3846,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130186,
       "name": "Sale Sale Reggaeton Dembow",
       "url": "https://open.spotify.com/track/51UgeSPElclgVI3gosZSNu"
@@ -3734,7 +3956,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 231995,
       "name": "Sesi\u00f3n Rkt 4",
       "url": "https://open.spotify.com/track/3Tju8tHrIzjdWRhpVe611H"
@@ -4430,7 +4652,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208666,
       "name": "TEPITO BRAVO",
       "url": "https://open.spotify.com/track/0jac5hsD9pQg2ZARHshjax"

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-04-22",
-  "description": "Sangre fresca en las escenas del indie y el rock. Jumbo en portada. ",
+  "description": "Sangre fresca en las escenas del indie y el rock. Elli Noise en portada. ",
   "name": "EL ROCK NO HA MUERTO",
   "tracks": [
     {
@@ -360,7 +360,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 149138,
       "name": "A.C.A.B.",
       "url": "https://open.spotify.com/track/4w8aR4fX28Y66eECoFut9R"
@@ -1735,6 +1735,32 @@
     },
     {
       "album": {
+        "name": "Bienvenidos A Mi Templo",
+        "url": "https://open.spotify.com/album/35wsc8LHidEGM0U9rYNfWn"
+      },
+      "artists": [
+        {
+          "name": "Pressive",
+          "url": "https://open.spotify.com/artist/0A5tnsz3SjTXp9SOWc2Rx4"
+        },
+        {
+          "name": "Lng Sht",
+          "url": "https://open.spotify.com/artist/2q9p1IXueDbcN4de5C9fI2"
+        },
+        {
+          "name": "Toser One",
+          "url": "https://open.spotify.com/artist/1oHPSeQJBwNmpq0J52Wjn1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217498,
+      "name": "Bienvenidos A Mi Templo",
+      "url": "https://open.spotify.com/track/46RgN07KeFIv5040KP3F9N"
+    },
+    {
+      "album": {
         "name": "Bier & Ska",
         "url": "https://open.spotify.com/album/4pxMygdzZTAmzRSqmeb6sn"
       },
@@ -1764,7 +1790,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 270000,
       "name": "Bigger Splash",
       "url": "https://open.spotify.com/track/1Iglg0BzSGKUh1bdoloFpb"
@@ -3132,7 +3158,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167545,
       "name": "Como un Phantasma",
       "url": "https://open.spotify.com/track/2a0xb85fH3BaXGeAExHVWa"
@@ -4922,7 +4948,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211552,
       "name": "El Baile de los que Sobran",
       "url": "https://open.spotify.com/track/3exRD3fiAdmpQ4aaabdf5A"
@@ -6591,6 +6617,24 @@
     },
     {
       "album": {
+        "name": "F\u00e9nix",
+        "url": "https://open.spotify.com/album/2AZVOyy8Y0wBYCuRMUCpSa"
+      },
+      "artists": [
+        {
+          "name": "Elli Noise",
+          "url": "https://open.spotify.com/artist/6yphIkIqAO5zE9v47ybUFE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208000,
+      "name": "F\u00e9nix",
+      "url": "https://open.spotify.com/track/6L44snew9mPQbRUAApCmaT"
+    },
+    {
+      "album": {
         "name": "F\u00fatbol Rock",
         "url": "https://open.spotify.com/album/4RrNTXqxiZkwT1qAJVrdrR"
       },
@@ -7332,6 +7376,24 @@
       "duration_ms": 212123,
       "name": "Infinito Mar",
       "url": "https://open.spotify.com/track/6DfCculWFs8nCDNPe4aNmU"
+    },
+    {
+      "album": {
+        "name": "inopia",
+        "url": "https://open.spotify.com/album/3Khu4L3MUNt8gGEFI40RxS"
+      },
+      "artists": [
+        {
+          "name": "vestigio",
+          "url": "https://open.spotify.com/artist/3aYtF0V0wYXBwmZ6aY3YWf"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224000,
+      "name": "inopia",
+      "url": "https://open.spotify.com/track/6BQvZ6QrlhGm7Dx90n6Ng0"
     },
     {
       "album": {
@@ -10883,6 +10945,24 @@
     },
     {
       "album": {
+        "name": "Nada para ti",
+        "url": "https://open.spotify.com/album/3UYQpNSO6VQaP1NzjKvKOl"
+      },
+      "artists": [
+        {
+          "name": "Duck Fizz",
+          "url": "https://open.spotify.com/artist/6sk1tzWevukbzNTIDTlhzy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230321,
+      "name": "Nada para ti",
+      "url": "https://open.spotify.com/track/4jPFqAXwiVBGRhsYofFu3s"
+    },
+    {
+      "album": {
         "name": "NADA QUE CELEBRAR",
         "url": "https://open.spotify.com/album/2fKMFrZ2OZD1LGBNsndwrq"
       },
@@ -13540,7 +13620,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 196719,
       "name": "Rico McPato",
       "url": "https://open.spotify.com/track/3wlRoMiTgckvvXlo79Z2F2"
@@ -13722,6 +13802,24 @@
       "duration_ms": 216716,
       "name": "Rosa Pastel",
       "url": "https://open.spotify.com/track/7bxCh7glDIF88qCo33Fcxm"
+    },
+    {
+      "album": {
+        "name": "rotoplas",
+        "url": "https://open.spotify.com/album/4s5FGlbn67EFK5sYzAts2Y"
+      },
+      "artists": [
+        {
+          "name": "P\u00e1jaros Vampiro",
+          "url": "https://open.spotify.com/artist/1mDd7cul31CzwMxrjL6wXd"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115744,
+      "name": "rotoplas",
+      "url": "https://open.spotify.com/track/0IZW4f9V97hNmWplH8iKv9"
     },
     {
       "album": {
@@ -15745,6 +15843,24 @@
     },
     {
       "album": {
+        "name": "Triste Sister",
+        "url": "https://open.spotify.com/album/5oqZ31S4rSwXVVSsG1usFe"
+      },
+      "artists": [
+        {
+          "name": "BRUSES",
+          "url": "https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220586,
+      "name": "Triste Sister",
+      "url": "https://open.spotify.com/track/1jKwDwyQFq4P35RBp8Y40w"
+    },
+    {
+      "album": {
         "name": "Amor Compartido",
         "url": "https://open.spotify.com/album/5iNKAEiXpsvzu1Q9NyoVSy"
       },
@@ -17482,7 +17598,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172390,
       "name": "\u00bfQui\u00e9n Jugar\u00e1 Nintendo? (25 Aniversario)",
       "url": "https://open.spotify.com/track/17BBXV7LiZ0fXviquoHLkt"

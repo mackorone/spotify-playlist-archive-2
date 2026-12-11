@@ -4009,6 +4009,28 @@
     },
     {
       "album": {
+        "name": "pajama songs",
+        "url": "https://open.spotify.com/album/2EZhbDIDvLpZBoWGXZwvhv"
+      },
+      "artists": [
+        {
+          "name": "Sakura Fujiwara",
+          "url": "https://open.spotify.com/artist/5tvnQkP9zNAqYW2YKYk1Et"
+        },
+        {
+          "name": "Shun Ishiwaka",
+          "url": "https://open.spotify.com/artist/440Vu15E7JrOSOTlYA819R"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247122,
+      "name": "Pipes of Peace",
+      "url": "https://open.spotify.com/track/1IaNYOVabsWHjCHsSwijfQ"
+    },
+    {
+      "album": {
         "name": "Please, Please, Please, Let Me Get What I Want",
         "url": "https://open.spotify.com/album/3PvhQmWBkXkg8Ydw3Hk1ey"
       },
@@ -5412,7 +5434,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 244748,
       "name": "Unknown",
       "url": "https://open.spotify.com/track/3ymmhmikPwzb3ZdDZ8GBgl"
@@ -5470,6 +5492,24 @@
       "duration_ms": 284920,
       "name": "Utero",
       "url": "https://open.spotify.com/track/6Ni01Ptke62rV8WkAYiBMM"
+    },
+    {
+      "album": {
+        "name": "waiting at the peak",
+        "url": "https://open.spotify.com/album/0XxjUNQL7E2TqX53rEpa1N"
+      },
+      "artists": [
+        {
+          "name": "Sara Mi\u00e4",
+          "url": "https://open.spotify.com/artist/1bEe7EFDaAfVcBzu8JKJrV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126000,
+      "name": "waiting at the peak",
+      "url": "https://open.spotify.com/track/4XTexsYUm3ywxma0Fxeyn2"
     },
     {
       "album": {
@@ -6610,7 +6650,7 @@
       ],
       "date_added": "2023-01-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 327098,
       "name": "\u307e\u305f\u306d",
       "url": "https://open.spotify.com/track/1nGRhES32vNvNMoLHSCY1m"
@@ -6776,7 +6816,7 @@
       ],
       "date_added": "2024-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 363241,
       "name": "\u30a2\u30e9\u30d9\u30b9\u30af",
       "url": "https://open.spotify.com/track/4xYEyIGfjHDLiLcMh5zFts"
@@ -7483,6 +7523,32 @@
     },
     {
       "album": {
+        "name": "pajama songs",
+        "url": "https://open.spotify.com/album/2EZhbDIDvLpZBoWGXZwvhv"
+      },
+      "artists": [
+        {
+          "name": "Sakura Fujiwara",
+          "url": "https://open.spotify.com/artist/5tvnQkP9zNAqYW2YKYk1Et"
+        },
+        {
+          "name": "Gensuke Kanki",
+          "url": "https://open.spotify.com/artist/6wKIQpK2Xmxfoto8ezWfZC"
+        },
+        {
+          "name": "Chawool",
+          "url": "https://open.spotify.com/artist/1NwyafFmvijU7E9b1PjgQm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206544,
+      "name": "\u4e00\u65e5\u306e\u7d42\u308f\u308a\u306b (feat. Chawool)",
+      "url": "https://open.spotify.com/track/0r2m8zPwO5LRQUJStYUH4c"
+    },
+    {
+      "album": {
         "name": "\u4e16\u754c\u306f\u3053\u3053\u3067\u56de\u308b\u3088",
         "url": "https://open.spotify.com/album/4DzFPjfbnCxtrku5WDvt9J"
       },
@@ -7733,6 +7799,24 @@
     },
     {
       "album": {
+        "name": "\u3074\u304b\u3074\u304b Closet",
+        "url": "https://open.spotify.com/album/0AgJWffOi50mCL75ZhQeCY"
+      },
+      "artists": [
+        {
+          "name": "\u5ca9\u5d0e\u6843\u5b50",
+          "url": "https://open.spotify.com/artist/0Yb6qJAprge68CFUcfIYu6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244743,
+      "name": "\u56fd\u969b\u30ed\u30de\u30f3\u30b9\u8a50\u6b3a - Closet ver.",
+      "url": "https://open.spotify.com/track/008BanEyUnLaoSwghkXljU"
+    },
+    {
+      "album": {
         "name": "Retronym",
         "url": "https://open.spotify.com/album/0l7UtNpyBJeATV6nnvdZpj"
       },
@@ -7906,7 +7990,7 @@
       ],
       "date_added": "2024-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 212484,
       "name": "\u591c\u306f\u3084\u3055\u3057",
       "url": "https://open.spotify.com/track/26VxGKT6FoKO4YFQz1WLwk"
@@ -8632,7 +8716,7 @@
       ],
       "date_added": "2024-03-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 329666,
       "name": "\u661f\u660e\u304b\u308a\u306e\u30c8\u30ed\u30a4\u30e1\u30e9\u30a4",
       "url": "https://open.spotify.com/track/1PGaIt3b8ABOLZDZN0WKZS"
@@ -9938,6 +10022,32 @@
       "duration_ms": 301693,
       "name": "\u8857\u8def\u6a39",
       "url": "https://open.spotify.com/track/1LvQW7xwIYdH2eCH028AGn"
+    },
+    {
+      "album": {
+        "name": "pajama songs",
+        "url": "https://open.spotify.com/album/2EZhbDIDvLpZBoWGXZwvhv"
+      },
+      "artists": [
+        {
+          "name": "Sakura Fujiwara",
+          "url": "https://open.spotify.com/artist/5tvnQkP9zNAqYW2YKYk1Et"
+        },
+        {
+          "name": "\u6e21\u8fba\u7fd4\u592a",
+          "url": "https://open.spotify.com/artist/6v8wDyIrJSvfY7lFIX4Byr"
+        },
+        {
+          "name": "Yuga",
+          "url": "https://open.spotify.com/artist/2QPqMxppznwSxghh3R8WrT"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253698,
+      "name": "\u898b\u4e0a\u3052\u3066\u3054\u3089\u3093\u591c\u306e\u661f\u3092 (feat. \u512a\u6cb3)",
+      "url": "https://open.spotify.com/track/0gyJXgTxcVV7iYuHrjj3uU"
     },
     {
       "album": {

@@ -1,15 +1,47 @@
 {
   "description": "Listen to the best in AfroTech as it travels the world's dancefloors. Cover: <a href=\"https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE?si=IDV6FFKHTZqZY6esFdH2-A\">Thakzin</a>",
-  "num_followers": 94028,
+  "num_followers": 94037,
   "original_name": "AfroTech Now",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG6GBIo7H4NhpSRWt0SUi4rKbV5L",
+  "snapshot_id": "AAAAAMxIINOvvg1cWi9eHxUnFD48Wd//",
   "tracks": [
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
+      "album": {
+        "name": "Bun Is Bun!",
+        "url": "https://open.spotify.com/album/4bhAOO1bAljTnlfNleZvRH"
+      },
+      "artists": [
+        {
+          "name": "Bun Xapa",
+          "url": "https://open.spotify.com/artist/0tD4QlKohHKqpuPZKELnwZ"
+        }
+      ],
+      "duration_ms": 120500,
+      "name": "Bun Is Bun!",
+      "url": "https://open.spotify.com/track/03fFGoob44yTJstYZkpkXG"
+    },
+    {
+      "added_at": "2026-12-10 22:00:20",
+      "album": {
+        "name": "The Calling Of Ime EP",
+        "url": "https://open.spotify.com/album/5LK39UCdbQGmYEia8De5rK"
+      },
+      "artists": [
+        {
+          "name": "Jazzuelle",
+          "url": "https://open.spotify.com/artist/2jDw8yQFISqLWdK63ITATu"
+        }
+      ],
+      "duration_ms": 409385,
+      "name": "Chymera",
+      "url": "https://open.spotify.com/track/5WozdFTd6UtYqDGblANYEe"
+    },
+    {
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Bozza Mthathe / Release & Sustain",
         "url": "https://open.spotify.com/album/5qGLCLdPiBmizIwl5cnbjC"
@@ -25,7 +57,7 @@
       "url": "https://open.spotify.com/track/4TVq89a085gdNh8QZps0h1"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Finally Famous Too",
         "url": "https://open.spotify.com/album/2fJHuylS0WyxccTNW1nwU9"
@@ -45,7 +77,7 @@
       "url": "https://open.spotify.com/track/72V7ipYJNBUkLWc2ZR49z0"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Nzara (CLARAA Remix)",
         "url": "https://open.spotify.com/album/3NeEeOpMtzzobn9EZQ8OVA"
@@ -73,7 +105,7 @@
       "url": "https://open.spotify.com/track/68LffvHeeRRrd4wnuiauCk"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Zaya",
         "url": "https://open.spotify.com/album/31WLM1lVSpA5nn2HTeh72j"
@@ -93,7 +125,7 @@
       "url": "https://open.spotify.com/track/0QBSUWfddnwtBSY5p6Fsxt"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "First Impressions",
         "url": "https://open.spotify.com/album/1Po1pJ8v81cEzbfxCk52Dm"
@@ -113,7 +145,7 @@
       "url": "https://open.spotify.com/track/2k46iqHrhqENRkHSukPpD4"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Milele",
         "url": "https://open.spotify.com/album/6Nchf02NjGIWGNg4qEKq5V"
@@ -137,7 +169,7 @@
       "url": "https://open.spotify.com/track/0LHKVAolLXwlR6ASumS9N4"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Abo Malume (Edits)",
         "url": "https://open.spotify.com/album/3LbRc6ExQ48yQ7a4HR31Cl"
@@ -157,7 +189,7 @@
       "url": "https://open.spotify.com/track/5zrjK2Yb9IbEn94oL8l0ni"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Kiveti (Tefo Foxx Remix)",
         "url": "https://open.spotify.com/album/3qFoGXCg0q7l99LJkHUJyD"
@@ -181,7 +213,7 @@
       "url": "https://open.spotify.com/track/1elJM7cko9obdm2ZwNXqCd"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Shona Malanga",
         "url": "https://open.spotify.com/album/6rKHTwWyF87TJfZMBKuTnT"
@@ -197,7 +229,7 @@
       "url": "https://open.spotify.com/track/21rk9fuo6MGaOBLyTa0yVZ"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Umgubho",
         "url": "https://open.spotify.com/album/0EnJUgglPDfC0vbUTzEbq6"
@@ -213,7 +245,7 @@
       "url": "https://open.spotify.com/track/3TEt6Z7LiyB0IKRTWmpaun"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "The Iron Fist",
         "url": "https://open.spotify.com/album/3oE4XuXQT9BwVIriAxeCb5"
@@ -237,7 +269,7 @@
       "url": "https://open.spotify.com/track/7A7RjqHueiQvI0H7quamtT"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Closer",
         "url": "https://open.spotify.com/album/78fVXahvUO9sKQqsptYthB"
@@ -261,7 +293,7 @@
       "url": "https://open.spotify.com/track/4Pqume6IMFJO51bv9v3Joz"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Wajua",
         "url": "https://open.spotify.com/album/4RyAtK1z190HOmv8B3JQz8"
@@ -289,7 +321,7 @@
       "url": "https://open.spotify.com/track/2Mqw8qvBBq9ozOxqZccdig"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Phantom",
         "url": "https://open.spotify.com/album/0SXHoQnE0Vm4GuY2V9lX1F"
@@ -305,7 +337,7 @@
       "url": "https://open.spotify.com/track/39NWjUqpyT5phUwVG7xo8e"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Moozikah",
         "url": "https://open.spotify.com/album/6OBnh2SayhqDzBGBwOM2KT"
@@ -325,7 +357,7 @@
       "url": "https://open.spotify.com/track/1IwKOHCNE8TwanPodf3uDc"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "INKUNZI",
         "url": "https://open.spotify.com/album/4w3GcCAG3Mq6LO9farbyKT"
@@ -341,7 +373,7 @@
       "url": "https://open.spotify.com/track/6KhNNTyJ1bloukFKzVq0Zc"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Banyathele",
         "url": "https://open.spotify.com/album/3G9vtKzP7IV7DiA8Dl2SNx"
@@ -369,7 +401,7 @@
       "url": "https://open.spotify.com/track/3u4SW3dGyuaGN6SQDLP19j"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Rain On",
         "url": "https://open.spotify.com/album/3dVE9OHGlXjS8Na4ABpGM1"
@@ -393,7 +425,7 @@
       "url": "https://open.spotify.com/track/3In7ZBOtXXgYU0lC1Mgshi"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Dlala",
         "url": "https://open.spotify.com/album/3xQ2BDNENs5ywd9wQCnYtb"
@@ -425,7 +457,7 @@
       "url": "https://open.spotify.com/track/4s8M4pcxUatmX5B6RgZrT1"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Mwangaza",
         "url": "https://open.spotify.com/album/3zEqp9rOpIq3DGr8mQKwf4"
@@ -441,7 +473,7 @@
       "url": "https://open.spotify.com/track/4qEIgh4ttDivpqtVB51M07"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "GYAL",
         "url": "https://open.spotify.com/album/0lOYztEh9TfPJ6XEKevhKJ"
@@ -465,7 +497,7 @@
       "url": "https://open.spotify.com/track/5BTHPpaLIxfxHKO7tKGivm"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "What's There Not to Love About Here ?",
         "url": "https://open.spotify.com/album/4xDqsfvtRS0Wsuk4aITk03"
@@ -489,7 +521,7 @@
       "url": "https://open.spotify.com/track/6SdLwNv5vIByW02nmKAEyY"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "2G2 EP",
         "url": "https://open.spotify.com/album/2zpQ8uHxH9O2vYQIZb300I"
@@ -509,7 +541,7 @@
       "url": "https://open.spotify.com/track/4vqRQoSL3EPs5Ck4vcklvF"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "God's Art",
         "url": "https://open.spotify.com/album/4emZDJ3ChJrmtTCHbMLnsr"
@@ -525,7 +557,7 @@
       "url": "https://open.spotify.com/track/7bfao9M7n6Jz2G6gMR6msg"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Flash A Flashlight",
         "url": "https://open.spotify.com/album/04dLg20qgfaXrKZ16gwNRU"
@@ -545,7 +577,7 @@
       "url": "https://open.spotify.com/track/6baTCdgQyjTcydYmPEGzsj"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Harder to Breathe",
         "url": "https://open.spotify.com/album/2DNDDsbu309G8lWzA4YuDG"
@@ -565,7 +597,7 @@
       "url": "https://open.spotify.com/track/4sJsXwykmnUXaS0sJPVV5c"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "SHO!",
         "url": "https://open.spotify.com/album/7C9dcKJ1oH2flHLb0jWiCk"
@@ -581,7 +613,7 @@
       "url": "https://open.spotify.com/track/5OPONV5C8sgv8Sh49gbXIP"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Africa Mumba",
         "url": "https://open.spotify.com/album/7pzpYGwjaU1L5B0jowQ2En"
@@ -605,7 +637,7 @@
       "url": "https://open.spotify.com/track/1vQIpM6W6vUZZJYtjSJnjk"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "2G2 EP",
         "url": "https://open.spotify.com/album/2zpQ8uHxH9O2vYQIZb300I"
@@ -625,7 +657,7 @@
       "url": "https://open.spotify.com/track/7HszQtWScQdLtk40jiidCk"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "In The Den",
         "url": "https://open.spotify.com/album/2sGwO85qThVJZtR18mIdvZ"
@@ -641,7 +673,7 @@
       "url": "https://open.spotify.com/track/4DFjJ8hZEKyDJYAbSe9bkL"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "House 116",
         "url": "https://open.spotify.com/album/0F4AvBkaubLbPfMHS2N0dd"
@@ -665,7 +697,7 @@
       "url": "https://open.spotify.com/track/3mHlbe9Q6Ib83KZwzsf0nm"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Axum",
         "url": "https://open.spotify.com/album/4RMvtPfC4M6OtolTlz2G8d"
@@ -681,7 +713,7 @@
       "url": "https://open.spotify.com/track/5KMNNbHZSNohqC9nFPSfz8"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Amadolo",
         "url": "https://open.spotify.com/album/17WDWhQKzom3Tpl5mWq3TD"
@@ -705,7 +737,7 @@
       "url": "https://open.spotify.com/track/3N6UJdbV4gFUMK7m19APbN"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Like Dat (Ape Drums Remix)",
         "url": "https://open.spotify.com/album/3YJqSdB9sI55m2keWWNK41"
@@ -729,7 +761,7 @@
       "url": "https://open.spotify.com/track/6pv5Ajnc2fp12ilnkD5Xrr"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "3AM in CPT",
         "url": "https://open.spotify.com/album/55vdGJKCYBwIXSBhQapMiX"
@@ -749,7 +781,7 @@
       "url": "https://open.spotify.com/track/5V1bp7stvocsC5lInRfXYY"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Never Apart",
         "url": "https://open.spotify.com/album/5UBpwYMEbEtStN3MYZaoUU"
@@ -769,7 +801,7 @@
       "url": "https://open.spotify.com/track/63sse5DQhCelly0AFM3sh1"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Izwi",
         "url": "https://open.spotify.com/album/6m0u88E7k48ysHYBaEsLNX"
@@ -793,7 +825,7 @@
       "url": "https://open.spotify.com/track/6zJdfrKtcetnFsqEsucTDT"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Ifuna",
         "url": "https://open.spotify.com/album/0KtSz0v8VwVbchGvPcL3Q6"
@@ -813,7 +845,7 @@
       "url": "https://open.spotify.com/track/2wYHEj4ayTyCJ0u3clSuGA"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Shimova",
         "url": "https://open.spotify.com/album/3n3f1lT9mBJIxdp3iejIBx"
@@ -829,7 +861,7 @@
       "url": "https://open.spotify.com/track/7uVSGwfkpnOJP3SLkg8Rxc"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Isaka (6am) Vanco Mix - In Joburg",
         "url": "https://open.spotify.com/album/2pSnEC7Cf4IhMSUrXPjrUN"
@@ -853,7 +885,7 @@
       "url": "https://open.spotify.com/track/5ncLgVY26bAfHhUjTm7Sz4"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "YOU",
         "url": "https://open.spotify.com/album/6kvj6ID8HgqNHTnmbvuyXL"
@@ -873,7 +905,7 @@
       "url": "https://open.spotify.com/track/7aZSz6NfQKseporMeqLfvs"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Inyembezi (Remix)",
         "url": "https://open.spotify.com/album/3zOrGb5lIH8ZFWvAry7A5u"
@@ -897,7 +929,7 @@
       "url": "https://open.spotify.com/track/4VGbSXRRcwjlaLM7KXBW2g"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "The Day We Met",
         "url": "https://open.spotify.com/album/1K6cwUwx3IbJFpujuTgiAz"
@@ -921,7 +953,7 @@
       "url": "https://open.spotify.com/track/6sJcKqM1nQOLoBoQFTZKGC"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "For Real House Lovers II",
         "url": "https://open.spotify.com/album/7nNNdLBt7n7XiwJYl3cDEl"
@@ -941,7 +973,7 @@
       "url": "https://open.spotify.com/track/7F8J8p10izYmXxBPqY28k9"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Fear of the Ordinary",
         "url": "https://open.spotify.com/album/2yvEB0qNJ0wTzsmv3hk4QL"
@@ -961,7 +993,7 @@
       "url": "https://open.spotify.com/track/6VKNjhrAOoloDV9KuSbhpJ"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "iMali",
         "url": "https://open.spotify.com/album/6ggoVHjrshZtOhuEpHjOXN"
@@ -985,7 +1017,7 @@
       "url": "https://open.spotify.com/track/280MTeg7bZYCHaHxhaAtPq"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Platinumb Heart Beating",
         "url": "https://open.spotify.com/album/5I1PuwMzFN5Ooh8R5zUncS"
@@ -1009,7 +1041,7 @@
       "url": "https://open.spotify.com/track/1AfjVOW1tXh1gLT0pJ5IMz"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Imithandazo",
         "url": "https://open.spotify.com/album/6sfIEqJvqAFwp9gu84U0mP"
@@ -1029,7 +1061,7 @@
       "url": "https://open.spotify.com/track/0A4jDbgV8Y1dSmQsURjONR"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Don't Wake Up (Citizen Blaq Mix) (feat. Sir Trill)",
         "url": "https://open.spotify.com/album/0ot7uPauEdSTO2iwWfAdCX"
@@ -1053,7 +1085,7 @@
       "url": "https://open.spotify.com/track/577gR2DoV0c6ZUtkRRo36g"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Moya Wa Taola",
         "url": "https://open.spotify.com/album/4OAWp8cNsUVwN6qQ7TJOl1"
@@ -1077,7 +1109,7 @@
       "url": "https://open.spotify.com/track/3fQaQ80aDL1pgtU99jZCS4"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Impumelelo",
         "url": "https://open.spotify.com/album/6WvGzuoGR657hUkHIj0n3z"
@@ -1101,7 +1133,7 @@
       "url": "https://open.spotify.com/track/4Pj90rucekz58MVskPdXWM"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Panthera Onca (The Jaguar)",
         "url": "https://open.spotify.com/album/1V9Meucgq6GJnJYQjgAr2D"
@@ -1121,7 +1153,7 @@
       "url": "https://open.spotify.com/track/549Rbj1H0DJKlp7zUnMvvl"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Shimza Amapiano Afrotech Remixes",
         "url": "https://open.spotify.com/album/1sKI0OHaJnwq7h0nOygsAm"
@@ -1153,7 +1185,7 @@
       "url": "https://open.spotify.com/track/2bKZu1kbb2XSSvRYPbscuL"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Dazz-B MusiQ & Busi Mhlongo M2KR 2025",
         "url": "https://open.spotify.com/album/0UyC8tIIwqtjEMr4CIw6Lk"
@@ -1181,7 +1213,7 @@
       "url": "https://open.spotify.com/track/7LfiTwkJMnPASx0WsY48ZD"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Agolo (Da Capo's Touch)",
         "url": "https://open.spotify.com/album/0PMhkcozXB0evBnUoZIgrY"
@@ -1201,7 +1233,7 @@
       "url": "https://open.spotify.com/track/47oYm6GkEl2dAgrxNXSxOj"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Road Trip",
         "url": "https://open.spotify.com/album/5AzXeukxvO8Wb1vMMY4v58"
@@ -1221,7 +1253,7 @@
       "url": "https://open.spotify.com/track/75LjpFrtUjZCZTCm9xdFoN"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Amabele",
         "url": "https://open.spotify.com/album/3R8Y5YKldy4nMHhCcRLtxK"
@@ -1249,7 +1281,7 @@
       "url": "https://open.spotify.com/track/4svj1eqfxNKHzw0r4l6oeh"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Panthera Onca (The Jaguar)",
         "url": "https://open.spotify.com/album/1V9Meucgq6GJnJYQjgAr2D"
@@ -1277,7 +1309,7 @@
       "url": "https://open.spotify.com/track/08CBfzCNYpE9LPfdOo2Iya"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "The Cradle Of Art",
         "url": "https://open.spotify.com/album/0sSMJHFf9UMYfIqSvLLx4a"
@@ -1301,7 +1333,7 @@
       "url": "https://open.spotify.com/track/5CmEZVVPmR0V7c5MNIZGFo"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "African Vibe PT 2 - Ka Valungu (3 Step Remix)",
         "url": "https://open.spotify.com/album/5JvzmgfOX9gzhwcXUt2NrI"
@@ -1321,7 +1353,7 @@
       "url": "https://open.spotify.com/track/3jbBtITwX7GLqWcqz3odek"
     },
     {
-      "added_at": "2025-08-21 22:00:38",
+      "added_at": "2026-12-10 22:00:20",
       "album": {
         "name": "Nomvula (feat. Nia Pearl & Bontle Smith)",
         "url": "https://open.spotify.com/album/7kvszdC2oRoR9eQzlKT8DM"

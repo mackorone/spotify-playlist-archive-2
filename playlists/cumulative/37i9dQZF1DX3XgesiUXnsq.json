@@ -824,10 +824,28 @@
       ],
       "date_added": "2024-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 277226,
       "name": "Against All Odds",
       "url": "https://open.spotify.com/track/0P1gmN35r2OnPy59kgspnZ"
+    },
+    {
+      "album": {
+        "name": "The Don Killuminati: The 7 Day Theory",
+        "url": "https://open.spotify.com/album/2gWrUaBkh1uQARjbjvUGNp"
+      },
+      "artists": [
+        {
+          "name": "Makaveli",
+          "url": "https://open.spotify.com/artist/4pmNqFu71wEmFXSsYAiWK8"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277226,
+      "name": "Against All Odds",
+      "url": "https://open.spotify.com/track/29YwR5PSDnjzBU9mkmlZag"
     },
     {
       "album": {
@@ -3200,10 +3218,52 @@
       ],
       "date_added": "2025-01-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 319180,
       "name": "COMMUNITY",
       "url": "https://open.spotify.com/track/3IDL1MuZlqnTBsfljKA0Jd"
+    },
+    {
+      "album": {
+        "name": "TO BE AN (ARAB)",
+        "url": "https://open.spotify.com/album/5cPq2aYTHvpr6W50CLv3DP"
+      },
+      "artists": [
+        {
+          "name": "NARCY",
+          "url": "https://open.spotify.com/artist/0dkcQCK8GjDBCGrjlUJhlg"
+        },
+        {
+          "name": "NIKO IS",
+          "url": "https://open.spotify.com/artist/7Ci28o541njEn2byuNfjfs"
+        },
+        {
+          "name": "Talib Kweli",
+          "url": "https://open.spotify.com/artist/0lEssBAxQl2In4RpaB1C2Y"
+        },
+        {
+          "name": "Dave Chappelle",
+          "url": "https://open.spotify.com/artist/504DdVupqJJUEkzmHzJEfs"
+        },
+        {
+          "name": "Mo Amer",
+          "url": "https://open.spotify.com/artist/6LGCy0CxqJPQtRgCcghJpp"
+        },
+        {
+          "name": "Donnell Rawlings",
+          "url": "https://open.spotify.com/artist/5nvjpU3Y7L6Hpe54QuvDjy"
+        },
+        {
+          "name": "Issa Ali",
+          "url": "https://open.spotify.com/artist/6VRdQzjxhLf81RwMrEba9W"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 319180,
+      "name": "COMMUNITY (feat. Dave Chappelle, Mo Amer, Donnell Rawlings & Issa Ali)",
+      "url": "https://open.spotify.com/track/4PfnZvdIhcOns32bP8VxIq"
     },
     {
       "album": {
@@ -3778,10 +3838,58 @@
       ],
       "date_added": "2024-04-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191040,
       "name": "DBZ",
       "url": "https://open.spotify.com/track/5YxyOJnOHFUnPU4UeKZMf6"
+    },
+    {
+      "album": {
+        "name": "Movie",
+        "url": "https://open.spotify.com/album/7f0G09R5vl5POfjLl22jP8"
+      },
+      "artists": [
+        {
+          "name": "Your Old Droog",
+          "url": "https://open.spotify.com/artist/20dRvQDfCTLJU0pgq13ZYp"
+        },
+        {
+          "name": "Method Man",
+          "url": "https://open.spotify.com/artist/4VmEWwd8y9MCLwexFMdpwt"
+        },
+        {
+          "name": "Denzel Curry",
+          "url": "https://open.spotify.com/artist/6fxyWrfmjcbj5d12gXeiNV"
+        },
+        {
+          "name": "Madlib",
+          "url": "https://open.spotify.com/artist/5LhTec3c7dcqBvpLRWbMcf"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191040,
+      "name": "DBZ",
+      "url": "https://open.spotify.com/track/3BCZionCF49MKJJJq0kgCk"
+    },
+    {
+      "album": {
+        "name": "The Come Up Mixtape Vol. 1",
+        "url": "https://open.spotify.com/album/1gLxZ6zyiAGKQxOiJua2dp"
+      },
+      "artists": [
+        {
+          "name": "J. Cole",
+          "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189361,
+      "name": "Dead Presidents",
+      "url": "https://open.spotify.com/track/5z02Gc70rlOtC5xs8A6Ptl"
     },
     {
       "album": {
@@ -3796,7 +3904,7 @@
       ],
       "date_added": "2024-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 189361,
       "name": "Dead Presidents",
       "url": "https://open.spotify.com/track/6n7IN1ggUQFWT57ye4CxxX"
@@ -4945,6 +5053,24 @@
     },
     {
       "album": {
+        "name": "Fantastic, Vol 2:10",
+        "url": "https://open.spotify.com/album/4V9gXcZsoUVujuOGTQkjEk"
+      },
+      "artists": [
+        {
+          "name": "Slum Village",
+          "url": "https://open.spotify.com/artist/1020a42xVklY6c56imNcaa"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235212,
+      "name": "Fall In Love",
+      "url": "https://open.spotify.com/track/0DyR3WFGySwyI2BqDM9POZ"
+    },
+    {
+      "album": {
         "name": "Fantastic, Vol. 2.10",
         "url": "https://open.spotify.com/album/3bF7UefpUmG1BAriPPLLez"
       },
@@ -4956,7 +5082,7 @@
       ],
       "date_added": "2023-09-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 235212,
       "name": "Fall In Love",
       "url": "https://open.spotify.com/track/2KBo6O5rkNdtYT3wYjkEkq"
@@ -5948,6 +6074,28 @@
     {
       "album": {
         "name": "BORN LIKE THIS",
+        "url": "https://open.spotify.com/album/7CH0mQyyiZY60t9zduc4cz"
+      },
+      "artists": [
+        {
+          "name": "MF DOOM",
+          "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL"
+        },
+        {
+          "name": "J Dilla",
+          "url": "https://open.spotify.com/artist/0IVcLMMbm05VIjnzPkGCyp"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254666,
+      "name": "GAZZILLION EAR",
+      "url": "https://open.spotify.com/track/16kFefJKCdmP1SRQHOBjvl"
+    },
+    {
+      "album": {
+        "name": "BORN LIKE THIS",
         "url": "https://open.spotify.com/album/2XfBjZ0ZwKMfwYJDX0JR1O"
       },
       "artists": [
@@ -5962,7 +6110,7 @@
       ],
       "date_added": "2025-01-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 254666,
       "name": "GAZZILLION EAR",
       "url": "https://open.spotify.com/track/5KeW2rotY0Gdsml5RPOBN8"
@@ -9644,6 +9792,24 @@
     {
       "album": {
         "name": "We Can't Be Stopped",
+        "url": "https://open.spotify.com/album/6cuQoJjhBCBUzoFRWhRUQj"
+      },
+      "artists": [
+        {
+          "name": "Geto Boys",
+          "url": "https://open.spotify.com/artist/3f5fB1YUbkUnW7cf7I0R48"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 308733,
+      "name": "Mind Playing Tricks on Me",
+      "url": "https://open.spotify.com/track/4j3sD1EcYquM2ltqNH19ec"
+    },
+    {
+      "album": {
+        "name": "We Can't Be Stopped",
         "url": "https://open.spotify.com/album/2MJEvcUvsLPjsvVgqn8xa4"
       },
       "artists": [
@@ -9654,7 +9820,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 308733,
       "name": "Mind Playing Tricks on Me",
       "url": "https://open.spotify.com/track/63BokRfXSQhEU6Qi2dSJpZ"
@@ -15678,6 +15844,32 @@
     {
       "album": {
         "name": "Liberation 2",
+        "url": "https://open.spotify.com/album/38c3Cu0pl1nyzabDxXolfi"
+      },
+      "artists": [
+        {
+          "name": "Talib Kweli",
+          "url": "https://open.spotify.com/artist/0lEssBAxQl2In4RpaB1C2Y"
+        },
+        {
+          "name": "Madlib",
+          "url": "https://open.spotify.com/artist/5LhTec3c7dcqBvpLRWbMcf"
+        },
+        {
+          "name": "Mac Miller",
+          "url": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+        }
+      ],
+      "date_added": "2026-11-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171562,
+      "name": "The Right To Love Us",
+      "url": "https://open.spotify.com/track/1pANQAjMgzXxtXHBojmZNI"
+    },
+    {
+      "album": {
+        "name": "Liberation 2",
         "url": "https://open.spotify.com/album/0zsoWKnMDhi7TgMMST7sYn"
       },
       "artists": [
@@ -15696,7 +15888,7 @@
       ],
       "date_added": "2024-04-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171562,
       "name": "The Right To Love Us",
       "url": "https://open.spotify.com/track/41sYW1EhLzlMWlaefZGWvq"

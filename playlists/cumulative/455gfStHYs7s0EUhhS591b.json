@@ -2817,6 +2817,32 @@
     },
     {
       "album": {
+        "name": "Labour",
+        "url": "https://open.spotify.com/album/3iQUFAvFVIJgsxjPmCLI4e"
+      },
+      "artists": [
+        {
+          "name": "Summer Is Calling",
+          "url": "https://open.spotify.com/artist/34q9Zt0mBwYXGMeRq9m94u"
+        },
+        {
+          "name": "Vijay & Sofia Zlatko",
+          "url": "https://open.spotify.com/artist/23BtKJexFLn0Ri6s7BEC4d"
+        },
+        {
+          "name": "Guitk",
+          "url": "https://open.spotify.com/artist/6idiMykt5CGq3Jlvj8Fjmb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158000,
+      "name": "Labour",
+      "url": "https://open.spotify.com/track/2GHvj8cGI7kwUOrxEBeQFj"
+    },
+    {
+      "album": {
         "name": "Late Night Text",
         "url": "https://open.spotify.com/album/0K6a2B6ZWMW2fLfn4nQAec"
       },

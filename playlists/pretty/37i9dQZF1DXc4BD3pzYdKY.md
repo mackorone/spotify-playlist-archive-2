@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc4BD3pzYdKY.md) - [plain]
 
 > The best of Christian Rap & Hip Hop today\.  Cover: Jackie Hill Perry
 
-[Spotify](https://open.spotify.com/user/spotify) - 304,730 likes - 75 songs - 3 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 304,744 likes - 75 songs - 3 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc4BD3pzYdKY.md) - [plain]
 | 74 | [Big Brother \- Remix](https://open.spotify.com/track/2EVJ3XFbgJUYpr6EHGuDaG) | [EGR](https://open.spotify.com/artist/4EJIkbig1thbV3C3B68c56), [Lecrae](https://open.spotify.com/artist/1CFCsEqKrCyvAFKOATQHiW) | [Big Brother \(Remix\)](https://open.spotify.com/album/7k5oIQc1ZTtpL1Y5v03UJC) | 3:07 |
 | 75 | [Come To Me](https://open.spotify.com/track/3FOnm1j0dQGaJcVRWdLePE) | [Red Tips](https://open.spotify.com/artist/0e6JPJ634Hw3I95aKMEaD7) | [Come to me](https://open.spotify.com/album/2Il5I8aJW4zTbirPM1eItB) | 2:28 |
 
-Snapshot ID: `AAAAAK0K6rZHNRIzHWtqEyeDnQ0h93ub`
+Snapshot ID: `AAAAAEnsFpxVwSTFWVSsvrmOgQ8ghUUu`

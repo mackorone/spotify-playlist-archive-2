@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Neues aus der Welt des Pop. Cover: Cloudy June",
+  "description": "Neues aus der Welt des Pop. Cover: Leony",
   "name": "Pop Brandneu",
   "tracks": [
     {
@@ -276,7 +276,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171299,
       "name": "1990s",
       "url": "https://open.spotify.com/track/5O9qaqBv6K6D0FEY1h88Sr"
@@ -2247,6 +2247,28 @@
     },
     {
       "album": {
+        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
+      },
+      "artists": [
+        {
+          "name": "JADE",
+          "url": "https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3"
+        },
+        {
+          "name": "Lara Raj",
+          "url": "https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
+    },
+    {
+      "album": {
         "name": "Angel Of Satisfaction",
         "url": "https://open.spotify.com/album/7EhvxUYBMcsxAjt2Ub0E9n"
       },
@@ -2902,7 +2924,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 124207,
       "name": "Around You",
       "url": "https://open.spotify.com/track/3tTGaPYwzirwlwjmUgQP34"
@@ -3214,7 +3236,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 246117,
       "name": "Baby Blues",
       "url": "https://open.spotify.com/track/6NpKRHXTiPIeOT6jUzYYxc"
@@ -4584,7 +4606,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 233256,
       "name": "Bello Love",
       "url": "https://open.spotify.com/track/6DUJpDcQrJ3N8r9MuWZA3a"
@@ -11632,7 +11654,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180303,
       "name": "Dishonest",
       "url": "https://open.spotify.com/track/1yvWBkPTw6GoafyjSmQaNZ"
@@ -12039,6 +12061,28 @@
     },
     {
       "album": {
+        "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+        "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx"
+      },
+      "artists": [
+        {
+          "name": "Imagine Dragons",
+          "url": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
+        },
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194395,
+      "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+      "url": "https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO"
+    },
+    {
+      "album": {
         "name": "Don't Let Me Go",
         "url": "https://open.spotify.com/album/5ipsC4SrBYv87aO75cHV7o"
       },
@@ -12418,6 +12462,24 @@
       "duration_ms": 214216,
       "name": "Dot Dot Dot",
       "url": "https://open.spotify.com/track/0rfJWyEgNWNGnzRKgSwe1C"
+    },
+    {
+      "album": {
+        "name": "double edged sword",
+        "url": "https://open.spotify.com/album/4L8ba3GomaZtYNuK0UMa2T"
+      },
+      "artists": [
+        {
+          "name": "Julia Alexa",
+          "url": "https://open.spotify.com/artist/0Tw99NzcM3Y2t7Q2q88Xss"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182855,
+      "name": "double edged sword",
+      "url": "https://open.spotify.com/track/1jNot37r2gxQFD6QGARaUi"
     },
     {
       "album": {
@@ -15269,6 +15331,24 @@
     },
     {
       "album": {
+        "name": "makes me wonder",
+        "url": "https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib"
+      },
+      "artists": [
+        {
+          "name": "dee holt",
+          "url": "https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191489,
+      "name": "feels like home",
+      "url": "https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN"
+    },
+    {
+      "album": {
         "name": "feelslikeimfallinginlove",
         "url": "https://open.spotify.com/album/6RjTapeTvms8jSeIRGc5Ve"
       },
@@ -16642,6 +16722,28 @@
       "duration_ms": 212345,
       "name": "Free (with Ellie Goulding)",
       "url": "https://open.spotify.com/track/3NxB1jubUWY6zit9rOk8ZC"
+    },
+    {
+      "album": {
+        "name": "Stoney (10 Year Anniversary)",
+        "url": "https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt"
+      },
+      "artists": [
+        {
+          "name": "Post Malone",
+          "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+        },
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185125,
+      "name": "Free - 10 Year Anniversary",
+      "url": "https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO"
     },
     {
       "album": {
@@ -20672,7 +20774,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 246054,
       "name": "Here Then We're Gone - From The Hunger Games: Sunrise on the Reaping - The Album",
       "url": "https://open.spotify.com/track/6xNzyD86vjr7FFaW7uk83G"
@@ -23491,6 +23593,24 @@
     },
     {
       "album": {
+        "name": "I Love Myself",
+        "url": "https://open.spotify.com/album/66VP3YBd30ymDum7fquO50"
+      },
+      "artists": [
+        {
+          "name": "Leony",
+          "url": "https://open.spotify.com/artist/2NpPlwwDVYR5dIj0F31EcC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176500,
+      "name": "I Love Myself",
+      "url": "https://open.spotify.com/track/3YD1imtFkXpGmTAGeQIPHA"
+    },
+    {
+      "album": {
         "name": "I LOVE YOU (feat. Armani White)",
         "url": "https://open.spotify.com/album/7zd33p1hPWK24q3v3LhKeD"
       },
@@ -24792,7 +24912,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 149360,
       "name": "inshallah",
       "url": "https://open.spotify.com/track/0TunvMyFJM6EzZvUR9Znch"
@@ -25625,6 +25745,24 @@
     },
     {
       "album": {
+        "name": "juliette",
+        "url": "https://open.spotify.com/album/4Zar7XNZpeXnTaOyXaFM01"
+      },
+      "artists": [
+        {
+          "name": "Hailey Picardi",
+          "url": "https://open.spotify.com/artist/1DmaV9kf0Na68JAi0NylBI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148028,
+      "name": "juliette",
+      "url": "https://open.spotify.com/track/0ppTIIhXF4ey9TenCgTo5O"
+    },
+    {
+      "album": {
         "name": "JUMP",
         "url": "https://open.spotify.com/album/3hzoZlx2KwtvJEUl9piPWr"
       },
@@ -26144,7 +26282,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 203021,
       "name": "Killing The Mood",
       "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
@@ -26889,6 +27027,24 @@
     },
     {
       "album": {
+        "name": "LEAD WITH LOVE",
+        "url": "https://open.spotify.com/album/2bRiVXflgFMghXMtucC960"
+      },
+      "artists": [
+        {
+          "name": "Booshle G.",
+          "url": "https://open.spotify.com/artist/1QSMqcINjuDyxFbacapl0s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246206,
+      "name": "LEAD WITH LOVE",
+      "url": "https://open.spotify.com/track/33w5RvH2OzZygcNMberZ88"
+    },
+    {
+      "album": {
         "name": "Leading Role",
         "url": "https://open.spotify.com/album/2iDegbYh5BArlz0ybseNUt"
       },
@@ -27066,7 +27222,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 168154,
       "name": "Leave You (Never)",
       "url": "https://open.spotify.com/track/3e3CdVMNH7gIvjKrzO63b7"
@@ -27424,7 +27580,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 194866,
       "name": "life gets in the way",
       "url": "https://open.spotify.com/track/70tYh9fa00bC8MB4BP44zg"
@@ -30472,7 +30628,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178920,
       "name": "Meet Me on the Dance Floor (from the Netflix Film \"Steps\")",
       "url": "https://open.spotify.com/track/1DmjYF2U6PZg2CxbDoYEHM"
@@ -30790,7 +30946,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208676,
       "name": "METEOR FROM MARS",
       "url": "https://open.spotify.com/track/3rTgH2EMFDihuk4rueiGsq"
@@ -33103,6 +33259,24 @@
     },
     {
       "album": {
+        "name": "nights like these",
+        "url": "https://open.spotify.com/album/5ylH8elGMwQWvehNInrEhq"
+      },
+      "artists": [
+        {
+          "name": "clide",
+          "url": "https://open.spotify.com/artist/5BmVxdltuGK9CqZVaiUEKy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151698,
+      "name": "nights like these",
+      "url": "https://open.spotify.com/track/3pktt7t7WZaACp9WD11Qgw"
+    },
+    {
+      "album": {
         "name": "No Heartbreak's Killed Me Yet",
         "url": "https://open.spotify.com/album/65xHRIaffZ3DYvtKvSrLHW"
       },
@@ -35014,6 +35188,24 @@
       "duration_ms": 147423,
       "name": "Paraiso",
       "url": "https://open.spotify.com/track/4AdM5EcWPehGPXivufXQj7"
+    },
+    {
+      "album": {
+        "name": "Part of Me",
+        "url": "https://open.spotify.com/album/37MGk01Epd1rDYiOq4jN25"
+      },
+      "artists": [
+        {
+          "name": "Noa Dear",
+          "url": "https://open.spotify.com/artist/22pvoqQ30AljyB7Vxi0F0U"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204230,
+      "name": "Part of Me",
+      "url": "https://open.spotify.com/track/6QSA3LJG6ZHoj3Xrxs9d2m"
     },
     {
       "album": {
@@ -39669,6 +39861,24 @@
     },
     {
       "album": {
+        "name": "Season Two",
+        "url": "https://open.spotify.com/album/3jDgFyPKIIdus5N7H7y3KL"
+      },
+      "artists": [
+        {
+          "name": "ilja",
+          "url": "https://open.spotify.com/artist/25Uh2RQ8ApyPxubF1r3UJO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167789,
+      "name": "Season Two",
+      "url": "https://open.spotify.com/track/2zXqaM2QGcq2at8m5gcigm"
+    },
+    {
+      "album": {
         "name": "Second Chance",
         "url": "https://open.spotify.com/album/0SyyjYxgxMJH09uWIPYww7"
       },
@@ -40204,6 +40414,24 @@
       "duration_ms": 176733,
       "name": "Shine",
       "url": "https://open.spotify.com/track/64DAkoW3n3vD48E7i19K8Z"
+    },
+    {
+      "album": {
+        "name": "Shine A Light",
+        "url": "https://open.spotify.com/album/1CalTXzhXqbLrqyAZpxgOD"
+      },
+      "artists": [
+        {
+          "name": "SOLEROY",
+          "url": "https://open.spotify.com/artist/31VejJFhcFbkEdKEag93nM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228589,
+      "name": "Shine A Light",
+      "url": "https://open.spotify.com/track/3Mf1uSR50P2vndQVCshIg1"
     },
     {
       "album": {
@@ -41107,6 +41335,24 @@
     },
     {
       "album": {
+        "name": "Smiling",
+        "url": "https://open.spotify.com/album/6AV5lW2LuzsrAoUPvqUvjM"
+      },
+      "artists": [
+        {
+          "name": "Oh Wonder",
+          "url": "https://open.spotify.com/artist/5cIc3SBFuBLVxJz58W2tU9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174508,
+      "name": "Smiling",
+      "url": "https://open.spotify.com/track/24P5wPdaklcWAUOIlEjl7u"
+    },
+    {
+      "album": {
         "name": "Smoke & Mirrors",
         "url": "https://open.spotify.com/album/4AHVQizkcBOUBvVWtZnsrD"
       },
@@ -41176,7 +41422,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 266031,
       "name": "Snakes and Ladders",
       "url": "https://open.spotify.com/track/4FPwr5LSSPOTrNIyypIgoa"
@@ -41756,6 +42002,24 @@
       "duration_ms": 200966,
       "name": "Someone In This Room (feat. Bailey Zimmerman)",
       "url": "https://open.spotify.com/track/3kvgQZmOgwjfVnuduPPDZG"
+    },
+    {
+      "album": {
+        "name": "Handwritten Vol. 2",
+        "url": "https://open.spotify.com/album/3fFjkQROgYR5IYuVqcwKVN"
+      },
+      "artists": [
+        {
+          "name": "Naeman",
+          "url": "https://open.spotify.com/artist/2hIvmgGacBSX5BgmHiQHrX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182400,
+      "name": "someone like you",
+      "url": "https://open.spotify.com/track/25dF0WrfcfNhRC2MkMEp7b"
     },
     {
       "album": {
@@ -43422,6 +43686,24 @@
       "duration_ms": 176330,
       "name": "summer crush",
       "url": "https://open.spotify.com/track/0GUxRbOBtelFeczRQkxV8H"
+    },
+    {
+      "album": {
+        "name": "DIRTY BLONDE: CHEMICAL CUT",
+        "url": "https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90"
+      },
+      "artists": [
+        {
+          "name": "Bebe Rexha",
+          "url": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197752,
+      "name": "Summer Is A State of Mind",
+      "url": "https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I"
     },
     {
       "album": {
@@ -47222,7 +47504,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208880,
       "name": "Tiptoes",
       "url": "https://open.spotify.com/track/1qeLlMkDuVySs1febJY0fI"
@@ -47944,7 +48226,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160161,
       "name": "TRIGGER WARNINGS",
       "url": "https://open.spotify.com/track/1ZQR4vyDIcBm8fLPU9pBoB"
@@ -50523,6 +50805,24 @@
     },
     {
       "album": {
+        "name": "What A Life",
+        "url": "https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg"
+      },
+      "artists": [
+        {
+          "name": "Aaron Rowe",
+          "url": "https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223908,
+      "name": "What A Life",
+      "url": "https://open.spotify.com/track/5I7ZR8Nk04WGoDXEmeq68k"
+    },
+    {
+      "album": {
         "name": "Little House",
         "url": "https://open.spotify.com/album/0AK4t5Hu653u7ipxbKBL0y"
       },
@@ -52309,6 +52609,24 @@
     },
     {
       "album": {
+        "name": "world apart",
+        "url": "https://open.spotify.com/album/1XDzsSEMlSfLdAOjGOVqxY"
+      },
+      "artists": [
+        {
+          "name": "Hudson Stone",
+          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183511,
+      "name": "world apart",
+      "url": "https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV"
+    },
+    {
+      "album": {
         "name": "World's Greatest!",
         "url": "https://open.spotify.com/album/4cEt3Sgt7LFAet0bAJ7W6A"
       },
@@ -52468,6 +52786,24 @@
       "duration_ms": 199198,
       "name": "Wreck Of Me",
       "url": "https://open.spotify.com/track/4Ezd8z85fB3hmxrIEF6m2M"
+    },
+    {
+      "album": {
+        "name": "SECONDHAND SMOKE (DELUXE)",
+        "url": "https://open.spotify.com/album/1XHPA0KCPhJ9gqAsZ6FyQV"
+      },
+      "artists": [
+        {
+          "name": "Elle Coves",
+          "url": "https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233000,
+      "name": "Y/N",
+      "url": "https://open.spotify.com/track/3GwL3iySQSWxffCXenFqcN"
     },
     {
       "album": {
@@ -53020,7 +53356,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180254,
       "name": "Young And Dumb",
       "url": "https://open.spotify.com/track/57IFPHbDoRCf2Fu7CVCpRq"

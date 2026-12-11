@@ -803,6 +803,24 @@
     },
     {
       "album": {
+        "name": "30 Days 30 Nights",
+        "url": "https://open.spotify.com/album/3jPldTqxwFKEfabna42B1L"
+      },
+      "artists": [
+        {
+          "name": "Yungeen Ace",
+          "url": "https://open.spotify.com/artist/7hj7ffJe6UkF1gsMpuweSI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181333,
+      "name": "30 Days 30 Nights",
+      "url": "https://open.spotify.com/track/2LNEobsqZ2LPQhvBQmY7gX"
+    },
+    {
+      "album": {
         "name": "Cry For Help",
         "url": "https://open.spotify.com/album/0ecyqAyhmOZFnKLPeGCzhQ"
       },
@@ -2916,7 +2934,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 162977,
       "name": "Amerikkka\u2019s Nightmare",
       "url": "https://open.spotify.com/track/6LxhX7UimOLE22xQ4DlSBN"
@@ -15342,7 +15360,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 183000,
       "name": "Gang Talk",
       "url": "https://open.spotify.com/track/6p7fw1ZGhw7XQnwFOfYWeK"
@@ -21230,7 +21248,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 148438,
       "name": "IKYFL (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/0su0OAiFQvsbw18Fy4ruoF"
@@ -24052,7 +24070,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147692,
       "name": "Let's Do It",
       "url": "https://open.spotify.com/track/5Zq8pmErVYlLCSOmLf34Az"
@@ -25452,6 +25470,24 @@
       "duration_ms": 122999,
       "name": "Lumberjack",
       "url": "https://open.spotify.com/track/7fXgSlTS783UInCrJOnO0r"
+    },
+    {
+      "album": {
+        "name": "Lump Sums",
+        "url": "https://open.spotify.com/album/7c6EkRHDvA3RQUgbxkPCYE"
+      },
+      "artists": [
+        {
+          "name": "Ro$ama",
+          "url": "https://open.spotify.com/artist/6sacEP77oivRMuZRlOuSCr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121690,
+      "name": "Lump Sums",
+      "url": "https://open.spotify.com/track/2UkPc0nbVKC2b2dPxTjtHa"
     },
     {
       "album": {
@@ -30888,7 +30924,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 131578,
       "name": "On Dat Time Again",
       "url": "https://open.spotify.com/track/2S62gFcG1QI390vhfRVJQX"
@@ -32252,6 +32288,28 @@
       "duration_ms": 157639,
       "name": "Pain & Strife (feat. Offset)",
       "url": "https://open.spotify.com/track/5sER6mjVIHvloVenvFbgT1"
+    },
+    {
+      "album": {
+        "name": "The Last Sipper (Deluxe)",
+        "url": "https://open.spotify.com/album/03Lzg9piBQXVQbQIUgePXG"
+      },
+      "artists": [
+        {
+          "name": "Bally Baby",
+          "url": "https://open.spotify.com/artist/7I0vkHapi0O00Yd6BZcl2Z"
+        },
+        {
+          "name": "NoCap",
+          "url": "https://open.spotify.com/artist/4PNHuWkk4ee6R8WEhFVPf5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178992,
+      "name": "Pain in My Eyes (feat. NoCap)",
+      "url": "https://open.spotify.com/track/2iEKt8qxLS6s09otIDUo6f"
     },
     {
       "album": {
@@ -48914,6 +48972,24 @@
       "duration_ms": 167125,
       "name": "Woedy",
       "url": "https://open.spotify.com/track/0SA4nmbOKqfmpgu7yuRVLE"
+    },
+    {
+      "album": {
+        "name": "Still Lit",
+        "url": "https://open.spotify.com/album/5rucvmPGYxerE4bCsCi0JF"
+      },
+      "artists": [
+        {
+          "name": "Chicken P",
+          "url": "https://open.spotify.com/artist/1a4lUV1KZJoCAkTUMu7zlr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133616,
+      "name": "Woke Up Too 100K",
+      "url": "https://open.spotify.com/track/65fwxFqr86MWgPZ0LyTakb"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "Get ready to these songs that'll make you feel like you're the QUEEEEN! \nCover : Sreeleela",
-  "num_followers": 65416,
+  "num_followers": 65438,
   "original_name": "#GRWM Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJZCqgzeUkYEoGfdjq/t2yNVyoLL",
+  "snapshot_id": "AAAAAM3Q52NvmND1zrF5TVCUwGeRjpsX",
   "tracks": [
     {
       "added_at": "2022-10-13 05:39:22",
@@ -173,26 +173,6 @@
       "url": "https://open.spotify.com/track/0dnDTvdUco2UbaBjUtPxNS"
     },
     {
-      "added_at": "2025-02-10 12:33:38",
-      "album": {
-        "name": "Aradhya (From \"Kushi\") (Telugu)",
-        "url": "https://open.spotify.com/album/0kE8dio9BXYdLd8KGbJ6Zo"
-      },
-      "artists": [
-        {
-          "name": "Hesham Abdul Wahab",
-          "url": "https://open.spotify.com/artist/50iBEPSw6kQ8GQkumXz7XZ"
-        },
-        {
-          "name": "Chinmayi",
-          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
-        }
-      ],
-      "duration_ms": 282222,
-      "name": "Aradhya (From \"Kushi\") (Telugu)",
-      "url": "https://open.spotify.com/track/4KwsXvFDCoW7l1cfxhjTdD"
-    },
-    {
       "added_at": "2026-08-12 09:24:21",
       "album": {
         "name": "Mahathma",
@@ -215,6 +195,26 @@
       "duration_ms": 216842,
       "name": "Neela Poori",
       "url": "https://open.spotify.com/track/48COQEa9dLJBadH5EO9VwB"
+    },
+    {
+      "added_at": "2025-02-10 12:33:38",
+      "album": {
+        "name": "Aradhya (From \"Kushi\") (Telugu)",
+        "url": "https://open.spotify.com/album/0kE8dio9BXYdLd8KGbJ6Zo"
+      },
+      "artists": [
+        {
+          "name": "Hesham Abdul Wahab",
+          "url": "https://open.spotify.com/artist/50iBEPSw6kQ8GQkumXz7XZ"
+        },
+        {
+          "name": "Chinmayi",
+          "url": "https://open.spotify.com/artist/5UJ2sHO2ELrgW6aXeRLTQQ"
+        }
+      ],
+      "duration_ms": 282222,
+      "name": "Aradhya (From \"Kushi\") (Telugu)",
+      "url": "https://open.spotify.com/track/4KwsXvFDCoW7l1cfxhjTdD"
     },
     {
       "added_at": "2025-02-10 12:33:38",
@@ -373,30 +373,6 @@
       "url": "https://open.spotify.com/track/2YZZFwARteC3gM1aEgHHMr"
     },
     {
-      "added_at": "2026-05-20 07:09:05",
-      "album": {
-        "name": "Geetanjali",
-        "url": "https://open.spotify.com/album/47kIGyjTnOO3dnLaZeCejc"
-      },
-      "artists": [
-        {
-          "name": "Ilaiyaraaja",
-          "url": "https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7"
-        },
-        {
-          "name": "K. S. Chithra",
-          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
-        },
-        {
-          "name": "Veturi Sundararama Murthy",
-          "url": "https://open.spotify.com/artist/6W53NvDczSISycLfI8GnUC"
-        }
-      ],
-      "duration_ms": 248308,
-      "name": "Jallantha",
-      "url": "https://open.spotify.com/track/4IPLeLGrZBfJGVIsVHojWb"
-    },
-    {
       "added_at": "2026-01-16 04:59:17",
       "album": {
         "name": "Mem Famous",
@@ -421,6 +397,46 @@
       "url": "https://open.spotify.com/track/4U2anLGEB7OGFFEO3SjMdg"
     },
     {
+      "added_at": "2026-05-20 07:09:05",
+      "album": {
+        "name": "Geetanjali",
+        "url": "https://open.spotify.com/album/47kIGyjTnOO3dnLaZeCejc"
+      },
+      "artists": [
+        {
+          "name": "Ilaiyaraaja",
+          "url": "https://open.spotify.com/artist/3m49WVMU4zCkaVEKb8kFW7"
+        },
+        {
+          "name": "K. S. Chithra",
+          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
+        },
+        {
+          "name": "Veturi Sundararama Murthy",
+          "url": "https://open.spotify.com/artist/6W53NvDczSISycLfI8GnUC"
+        }
+      ],
+      "duration_ms": 248308,
+      "name": "Jallantha",
+      "url": "https://open.spotify.com/track/4IPLeLGrZBfJGVIsVHojWb"
+    },
+    {
+      "added_at": "2022-10-13 05:39:22",
+      "album": {
+        "name": "Nenu Naa Raakshasi",
+        "url": "https://open.spotify.com/album/2VkPKVHmwhmwJMK7Dl3F8i"
+      },
+      "artists": [
+        {
+          "name": "Vishwa Vemuri",
+          "url": "https://open.spotify.com/artist/6leWXPFiNHLxf5IAjsD8P4"
+        }
+      ],
+      "duration_ms": 267173,
+      "name": "Padithinammo",
+      "url": "https://open.spotify.com/track/3fiN8y8c2EvwCNNvVAERbx"
+    },
+    {
       "added_at": "2022-10-13 05:39:22",
       "album": {
         "name": "Uppena",
@@ -439,22 +455,6 @@
       "duration_ms": 312374,
       "name": "Nee Kannu Neeli Samudram - Telugu",
       "url": "https://open.spotify.com/track/1C9SYGI40nNYh98gN87Fwr"
-    },
-    {
-      "added_at": "2022-10-13 05:39:22",
-      "album": {
-        "name": "Nenu Naa Raakshasi",
-        "url": "https://open.spotify.com/album/2VkPKVHmwhmwJMK7Dl3F8i"
-      },
-      "artists": [
-        {
-          "name": "Vishwa Vemuri",
-          "url": "https://open.spotify.com/artist/6leWXPFiNHLxf5IAjsD8P4"
-        }
-      ],
-      "duration_ms": 267173,
-      "name": "Padithinammo",
-      "url": "https://open.spotify.com/track/3fiN8y8c2EvwCNNvVAERbx"
     },
     {
       "added_at": "2022-10-13 05:39:22",
@@ -815,6 +815,26 @@
     {
       "added_at": "2022-10-13 05:39:22",
       "album": {
+        "name": "Gudumba Shankar",
+        "url": "https://open.spotify.com/album/330aGp8Rl5dhqKoPRsY203"
+      },
+      "artists": [
+        {
+          "name": "Mallikarjun",
+          "url": "https://open.spotify.com/artist/40Ce6P4AGMq3NXCDXVSZaa"
+        },
+        {
+          "name": "Premgi Amaren",
+          "url": "https://open.spotify.com/artist/4GxNKj50amLne9azxcrqK2"
+        }
+      ],
+      "duration_ms": 354716,
+      "name": "Chitti Nadumune",
+      "url": "https://open.spotify.com/track/4NugyVw9Of2Z4uyBXf33tX"
+    },
+    {
+      "added_at": "2022-10-13 05:39:22",
+      "album": {
         "name": "Gabbar Singh",
         "url": "https://open.spotify.com/album/57x6HaiiJdeTg9yhfoMcSr"
       },
@@ -867,26 +887,6 @@
     {
       "added_at": "2022-10-13 05:39:22",
       "album": {
-        "name": "Gudumba Shankar",
-        "url": "https://open.spotify.com/album/330aGp8Rl5dhqKoPRsY203"
-      },
-      "artists": [
-        {
-          "name": "Mallikarjun",
-          "url": "https://open.spotify.com/artist/40Ce6P4AGMq3NXCDXVSZaa"
-        },
-        {
-          "name": "Premgi Amaren",
-          "url": "https://open.spotify.com/artist/4GxNKj50amLne9azxcrqK2"
-        }
-      ],
-      "duration_ms": 354716,
-      "name": "Chitti Nadumune",
-      "url": "https://open.spotify.com/track/4NugyVw9Of2Z4uyBXf33tX"
-    },
-    {
-      "added_at": "2022-10-13 05:39:22",
-      "album": {
         "name": "Parugu",
         "url": "https://open.spotify.com/album/7eJXTAO0qIPduGIE4Pqk5C"
       },
@@ -899,22 +899,6 @@
       "duration_ms": 286639,
       "name": "Nammavemo",
       "url": "https://open.spotify.com/track/5DN8dF1Q0K8G6pgCQjqVvF"
-    },
-    {
-      "added_at": "2022-10-13 05:39:22",
-      "album": {
-        "name": "Nuvvostanante Nenoddantana",
-        "url": "https://open.spotify.com/album/5I3dEH9cXdYmo8MVIdOkxO"
-      },
-      "artists": [
-        {
-          "name": "Shankar Mahadevan",
-          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
-        }
-      ],
-      "duration_ms": 255292,
-      "name": "Chandrullo Unde",
-      "url": "https://open.spotify.com/track/4b4xkbpRpA8jHbP8GVLYWR"
     },
     {
       "added_at": "2022-10-13 05:39:22",
@@ -939,6 +923,22 @@
     {
       "added_at": "2022-10-13 05:39:22",
       "album": {
+        "name": "Nuvvostanante Nenoddantana",
+        "url": "https://open.spotify.com/album/5I3dEH9cXdYmo8MVIdOkxO"
+      },
+      "artists": [
+        {
+          "name": "Shankar Mahadevan",
+          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+        }
+      ],
+      "duration_ms": 255292,
+      "name": "Chandrullo Unde",
+      "url": "https://open.spotify.com/track/4b4xkbpRpA8jHbP8GVLYWR"
+    },
+    {
+      "added_at": "2022-10-13 05:39:22",
+      "album": {
         "name": "Jalsa",
         "url": "https://open.spotify.com/album/4TmtWuheIr8ejxIjBpLU2u"
       },
@@ -955,6 +955,22 @@
       "duration_ms": 258818,
       "name": "Jenniper Lopez",
       "url": "https://open.spotify.com/track/7DogGBT86sbjsNWQSIGLtB"
+    },
+    {
+      "added_at": "2023-02-02 11:15:02",
+      "album": {
+        "name": "Govindudu Andarivaadele",
+        "url": "https://open.spotify.com/album/6IKZJLQIyKWHYk9iarEI0W"
+      },
+      "artists": [
+        {
+          "name": "Javed Ali",
+          "url": "https://open.spotify.com/artist/4W91bbPB2CTSsHwt7eqNl7"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "Gulabi Kallu Rendu Mullu",
+      "url": "https://open.spotify.com/track/7Kd2C4NcmMRk0N7M3LRvLS"
     },
     {
       "added_at": "2022-10-13 05:39:22",
@@ -975,6 +991,22 @@
       "duration_ms": 265283,
       "name": "Sweety",
       "url": "https://open.spotify.com/track/0JwGSIPH2wzFVl6ZW1RQoW"
+    },
+    {
+      "added_at": "2022-10-13 05:39:22",
+      "album": {
+        "name": "Chandamama",
+        "url": "https://open.spotify.com/album/2eASY2UZa4O8pdXvK9SNgC"
+      },
+      "artists": [
+        {
+          "name": "Rajesh",
+          "url": "https://open.spotify.com/artist/6aQ5LDX0WlnyDLI8TGU0wK"
+        }
+      ],
+      "duration_ms": 272759,
+      "name": "Buggey Bangarama",
+      "url": "https://open.spotify.com/track/18RUE4llLj46NIQKojerlw"
     },
     {
       "added_at": "2022-10-13 05:39:22",
@@ -1019,42 +1051,6 @@
       "duration_ms": 254399,
       "name": "Athiloka Sundari",
       "url": "https://open.spotify.com/track/1dV7KaJKMVIBCrHdmCAdyA"
-    },
-    {
-      "added_at": "2022-10-13 05:39:22",
-      "album": {
-        "name": "Chandamama",
-        "url": "https://open.spotify.com/album/2eASY2UZa4O8pdXvK9SNgC"
-      },
-      "artists": [
-        {
-          "name": "Rajesh",
-          "url": "https://open.spotify.com/artist/6aQ5LDX0WlnyDLI8TGU0wK"
-        }
-      ],
-      "duration_ms": 272759,
-      "name": "Buggey Bangarama",
-      "url": "https://open.spotify.com/track/18RUE4llLj46NIQKojerlw"
-    },
-    {
-      "added_at": "2022-10-13 05:39:22",
-      "album": {
-        "name": "Oke Okkadu",
-        "url": "https://open.spotify.com/album/1WCAy8NWpdJ0NtzBTtxXvu"
-      },
-      "artists": [
-        {
-          "name": "S. P. Balasubrahmanyam",
-          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
-        },
-        {
-          "name": "Harini",
-          "url": "https://open.spotify.com/artist/41BeeC5hYqvtGkM79RYvN4"
-        }
-      ],
-      "duration_ms": 373826,
-      "name": "Andaala Raakshsive",
-      "url": "https://open.spotify.com/track/5xUZRi3ph5h01vbgx3u65X"
     }
   ],
   "unique_name": "#GRWM Telugu",

@@ -4,7 +4,7 @@
 
 > Os hits e novidades de artistas LGBTQIAPN+ estão aqui\. Foto: Katy da Voz e As Abusadas
 
-294 songs - 15 hr 4 min
+295 songs - 15 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -289,6 +289,7 @@
 | [Tóxico](https://open.spotify.com/track/3Pmh33KdrzB0imutuOUjoZ) | [Jotta A](https://open.spotify.com/artist/1q0fWAYirCJgGf8ysLla6y) | [La Drácula](https://open.spotify.com/album/2oCiS07G3GJuZUQhv6J8MV) | 3:08 | 2023-02-10 | 2023-04-01 |
 | [Tô Preocupada \(Calma Amiga\) \(feat\. Anitta\)](https://open.spotify.com/track/70jrNdP6R9AKHazjaurG3Z) | [Rebecca](https://open.spotify.com/artist/5MS6HieNmKxzkAM8amE8sr), [DJ Will22](https://open.spotify.com/artist/4WrL8YBVkibeodZIhBLjsn), [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [Tô Preocupada \(Calma Amiga\) \(feat\. Anitta\)](https://open.spotify.com/album/4uBj6yxHhzeEau2ZQt52uZ) | 2:00 | 2022-04-29 | 2024-06-27 |
 | [Vai Passar](https://open.spotify.com/track/5HT43fgoZ6rQZOMJzUqXEk) | [Davi Bandeira](https://open.spotify.com/artist/3qinG2yx6n5OipjLIKPJ68) | [Vai Passar](https://open.spotify.com/album/7JQ6MyS1hTp7CRKgEJh4P4) | 3:16 | 2022-04-29 | 2022-10-08 |
+| [Vale då Sombra \(II\)](https://open.spotify.com/track/2f7tMGP4kSeZyPpAAne4aJ) | [Davi Sabbag](https://open.spotify.com/artist/5XqH779LPE3MY0wFSg9JY8), [DJ ÅNJO](https://open.spotify.com/artist/2dYbMv07G72igGiZeFkctO), [Katy da Voz e as abusadas](https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb), [FUSO!](https://open.spotify.com/artist/2nVbDbaNm0KhD8zfkTk6pq), [RKills](https://open.spotify.com/artist/4hnqmucHwl4H2F3N2bkgdn) | [ÅNJO MAÜ:DEKAI](https://open.spotify.com/album/3fxQanf6s3Ga2cTQy1bSYy) | 4:03 | 2026-12-11 |  |
 | [Vampira \- Remix](https://open.spotify.com/track/6xVXGHIp2UaCQIu68ZlyaJ) | [Mia Badgyal](https://open.spotify.com/artist/4fEVOU30FExLu4AzdKtyqc), [DAY LIMNS](https://open.spotify.com/artist/1x1qM3ZqHhJOn11m42svnc) | [Vampira \(Remix\)](https://open.spotify.com/album/5a1QHyVkFNM1paAMHIZZ3B) | 2:58 | 2024-06-26 | 2025-11-22 |
 | [Vem Pra Tribo](https://open.spotify.com/track/1fEa0FwCrA9oLH6d4XbqPv) | [TriboQ](https://open.spotify.com/artist/3CD2SgS4OfPkbrldGW8UDr) | [Vem Pra Tribo](https://open.spotify.com/album/6cVZ6qUfB83fqx44Moh8Ck) | 2:13 | 2022-06-24 | 2022-07-23 |
 | [VERMELHO](https://open.spotify.com/track/4EVzu5mYyigjyLrryKbZs7) | [Gloria Groove](https://open.spotify.com/artist/7rXMvXRnWHaSwnVvPeUUfw) | [LADY LESTE](https://open.spotify.com/album/4Qq4x0tJGWEFZt6jnvOKrQ) | 2:32 | 2022-04-29 | 2024-06-27 |

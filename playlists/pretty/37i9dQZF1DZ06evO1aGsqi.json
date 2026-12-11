@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 16807,
+  "num_followers": 16811,
   "original_name": "This Is Ludwig G\u00f6ransson",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAADKXk+rOGPqXOqfg3Ki5NG6",
+  "snapshot_id": "axiaAAAAAADUdBfd1nQNiIn/VlBV2lYh",
   "tracks": [
     {
       "added_at": null,
@@ -320,9 +320,9 @@
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 214093,
-      "name": "A Lowly Shoe Salesman",
-      "url": "https://open.spotify.com/track/7nYZlOq4JtGeF9fs8Zs66j"
+      "duration_ms": 347533,
+      "name": "Meeting Kitty",
+      "url": "https://open.spotify.com/track/6iOuLRFr7G2bvUSOtYx4jw"
     },
     {
       "added_at": null,
@@ -396,9 +396,9 @@
           "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
         }
       ],
-      "duration_ms": 347533,
-      "name": "Meeting Kitty",
-      "url": "https://open.spotify.com/track/6iOuLRFr7G2bvUSOtYx4jw"
+      "duration_ms": 214093,
+      "name": "A Lowly Shoe Salesman",
+      "url": "https://open.spotify.com/track/7nYZlOq4JtGeF9fs8Zs66j"
     },
     {
       "added_at": null,
@@ -583,26 +583,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Black Panther: Wakanda Forever (Original Score)",
-        "url": "https://open.spotify.com/album/2lPz7qiqG7TfvKr3S1Lv6p"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        },
-        {
-          "name": "Busiswa",
-          "url": "https://open.spotify.com/artist/3RThWxnHbyN5Hvkr66eYj7"
-        }
-      ],
-      "duration_ms": 155480,
-      "name": "We Know What You Whisper",
-      "url": "https://open.spotify.com/track/55SCtqrks5WVsUHC2TxnLC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Creed II (Score & Music from the Original Motion Picture)",
         "url": "https://open.spotify.com/album/4VODNHZZp8qxuMLJQK2G4u"
       },
@@ -635,22 +615,6 @@
       "duration_ms": 480945,
       "name": "RAINY NIGHT IN TALLINN",
       "url": "https://open.spotify.com/track/5r6l0sPvfeAPjQ67fCgOwG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Creed (Original Motion Picture Score)",
-        "url": "https://open.spotify.com/album/03vOJD9TKf7hjwrakeYb8n"
-      },
-      "artists": [
-        {
-          "name": "Ludwig G\u00f6ransson",
-          "url": "https://open.spotify.com/artist/24eDfi2MSYo3A87hCcgpIL"
-        }
-      ],
-      "duration_ms": 266081,
-      "name": "You're a Creed",
-      "url": "https://open.spotify.com/track/4ZGv1NJogrgT4VWO3al1at"
     },
     {
       "added_at": null,

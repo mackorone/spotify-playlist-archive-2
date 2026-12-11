@@ -2,9 +2,9 @@
 
 ### [Lorem](https://open.spotify.com/playlist/37i9dQZF1DXdwmD5Q7Gxah)
 
-> it's rockie rode's world\. <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
+> eilish constance 🤝 new york <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
 
-4,114 songs - 9 day 9 hr 55 min
+4,117 songs - 9 day 10 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2404,6 +2404,7 @@
 | [Motocross](https://open.spotify.com/track/71PfgIUSVJEE9lsuDf4MsK) | [Huron John](https://open.spotify.com/artist/3CfbFUXY5EE7NmKE4n1Q3v) | [Apocalypse Wow](https://open.spotify.com/album/24n0t3wZV2NWGp0gZhdygu) | 3:52 | 2020-04-22 | 2020-07-31 |
 | [Motorcycle](https://open.spotify.com/track/0pJAiDG0LmZHlPuMudDvjs) | [Remi Wolf](https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d) | [Motorcycle](https://open.spotify.com/album/7mhREQUR2GbBqPILSsKz7g) | 2:46 | 2024-06-14 | 2024-07-27 |
 | [Mountain](https://open.spotify.com/track/04TCm13pPRL7HqKdWc8Pf6) | [Hannah Cohen](https://open.spotify.com/artist/7ovXNdlB2DNSC16TbKgros) | [Earthstar Mountain](https://open.spotify.com/album/29NwfbBz9hexhTMa6rfBTF) | 3:59 | 2025-03-28 | 2025-05-21 |
+| [mourning dove](https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs) | [smush](https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU) | [mourning dove](https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R) | 3:24 | 2026-12-11 |  |
 | [Move](https://open.spotify.com/track/1Yr3ult5AjLxwYQ0bFxlQr) | [Jany Green](https://open.spotify.com/artist/1Qg99NvQcJaAMmmDl6nPRv) | [Move](https://open.spotify.com/album/53Gw66ZyMyoIfO6oOI11m9) | 3:14 | 2020-12-03 | 2021-01-12 |
 | [Movie](https://open.spotify.com/track/6FmZZsRbAxA9Hy6ovUSokr) | [Soraya Cinema](https://open.spotify.com/artist/3DP8fD0P68CorpqJY6mjc9) | [Movie](https://open.spotify.com/album/1RGmyFUGEd0razyJzFmKPc) | 3:00 | 2026-11-20 |  |
 | [moving in](https://open.spotify.com/track/6V68DOoiw4Z8iPPDIxtgWY) | [miaw](https://open.spotify.com/artist/5KW0bWRTHpvoJbpgCCbSt8) | [moving in](https://open.spotify.com/album/1E6E9b6Do9vazfKNHzJnpk) | 4:05 | 2026-01-23 | 2026-07-25 |
@@ -2483,6 +2484,7 @@
 | [New Slang](https://open.spotify.com/track/1wAqhAF1dynDjMy7m5CSSE) | [The Shins](https://open.spotify.com/artist/4LG4Bs1Gadht7TCrMytQUO) | [Oh, Inverted World](https://open.spotify.com/album/1OXUnUd8QPoVJpStlBGn0J) | 3:51 | 2022-05-12 | 2022-07-30 |
 | [New York](https://open.spotify.com/track/0Q9kIg9o8w1XKepXWmDUmT) | [Addison Rae](https://open.spotify.com/artist/4gvjmrtzydbMpyJaXUtwvP) | [Addison](https://open.spotify.com/album/2ffVa2UhHUDwMHnr685zJ4) | 2:32 | 2025-06-10 | 2025-08-16 |
 | [New York](https://open.spotify.com/track/6a2HBMpj2G2wXSrgBl9ZNT) | [Junior Varsity](https://open.spotify.com/artist/27tsCOGutD6wmFnv4eKWMp) | [New York](https://open.spotify.com/album/0fi5QEzJUB4aSYoRNTGqVa) | 2:43 | 2024-10-11 | 2025-03-14 |
+| [New york baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 | 2026-12-11 |  |
 | [News At 9](https://open.spotify.com/track/4ve3XvrdiYbKeDZ1QdeBU7) | [Peter McPoland](https://open.spotify.com/artist/23E65IfLBGQv0FBrMwCcG2) | [News At 9](https://open.spotify.com/album/7xc9xUwYtVKNIA2DEx51ce) | 3:13 | 2022-04-22 | 2022-06-10 |
 | [Next Summer](https://open.spotify.com/track/5wqOKs1a7wSB3yUzYoRjHb) | [Internet Girl](https://open.spotify.com/artist/2eVTKG3Z5bbKk2OWMIe3iL) | [Next Summer](https://open.spotify.com/album/19sockWCm1L90iLEqMTur0) | 3:08 | 2020-07-31 | 2020-10-16 |
 | [NFU](https://open.spotify.com/track/1RG9wGYVd6YyrYDDUqz2LU) | [Del Water Gap](https://open.spotify.com/artist/0xPoVNPnxIIUS1vrxAYV00) | [NFU](https://open.spotify.com/album/6e5xluOlHaZPnI1ORf483L) | 3:41 | 2023-09-29 | 2023-11-11 |
@@ -3491,6 +3493,7 @@
 | [Take Me Where Your Heart Is](https://open.spotify.com/track/1RJl5cZ8kFpoVFOS2x6scI) | [Q](https://open.spotify.com/artist/22vqVhfPJab5kkU9txDGX3) | [The Shave Experiment \(Director's Cut\)](https://open.spotify.com/album/6Q3iHNU0fOwOxoCvyteue0) | 3:12 | 2021-10-06 | 2022-04-09 |
 | [Take Time](https://open.spotify.com/track/3NXOn6Jurm7LXk8P2S3aBj) | [The Books](https://open.spotify.com/artist/4UvhuGdFf75Cfan7lEU1J1) | [The Lemon of Pink \(Remastered\)](https://open.spotify.com/album/6zwjQ6buUEcF3E9IGTJXtP) | 3:36 | 2026-09-04 |  |
 | [take yr time](https://open.spotify.com/track/7lQbnpAD7WJj6MaPowEcwx) | [dad sports](https://open.spotify.com/artist/62iEYJuqOpo6M5UAu4aw3U) | [take yr time](https://open.spotify.com/album/1VH9FaS0iG8QiB5cE475b0) | 3:55 | 2024-01-12 | 2024-06-01 |
+| [Takin' Advantage of Me](https://open.spotify.com/track/7e0acbavxBxH53dC2wRRsG) | [Sasha Cee](https://open.spotify.com/artist/4vhO32tbkt2HLcENE65OX5) | [Takin' Advantage of Me](https://open.spotify.com/album/16TKOapEY2UXCfVY3Gss6H) | 3:21 | 2026-12-11 |  |
 | [Taking Care](https://open.spotify.com/track/2vMIRRYXaDoGNxoTYymgyr) | [Oscar Louis](https://open.spotify.com/artist/3beovFcnzA9hTr18ZxymFK) | [Taking Care](https://open.spotify.com/album/0BsBKyEWnX2pwTVrMlnMaT) | 2:29 | 2022-06-03 | 2022-06-22 |
 | [Talk](https://open.spotify.com/track/1upVvXlWQUwAPuLN3oh8lk) | [beabadoobee](https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB) | [Talk](https://open.spotify.com/album/2UqdKTiPEdLx7IqEeZ7CWV) | 2:38 | 2022-03-25 | 2022-05-07 |
 | [Talk Down](https://open.spotify.com/track/4AZk9awBXJRVaLS7gOsaMO) | [Dijon](https://open.spotify.com/artist/0knGpCTbmG4ctl1wzYRZs4) | [Absolutely](https://open.spotify.com/album/4E691gbRgo2Zb6ToII2DWO) | 2:31 | 2021-11-20 | 2022-01-08 |

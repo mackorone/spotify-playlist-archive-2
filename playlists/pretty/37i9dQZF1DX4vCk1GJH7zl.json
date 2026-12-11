@@ -1,12 +1,12 @@
 {
   "description": "Sucessos e novidades do rock calminho pra relaxar o seu dia! Foto: Flerte Flamingo",
-  "num_followers": 157398,
+  "num_followers": 157384,
   "original_name": "Rock Leve",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJUoFtFwV8gA7tS3c/6WF6bgSpH2",
+  "snapshot_id": "AAAAAFq1DaiWvSJbel4m5op+tRN+GQTR",
   "tracks": [
     {
       "added_at": "2026-12-04 03:03:17",
@@ -367,38 +367,6 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
-        "name": "Flagra",
-        "url": "https://open.spotify.com/album/1AR6eFADiEfwFGhrJ6MWWS"
-      },
-      "artists": [
-        {
-          "name": "Criolo",
-          "url": "https://open.spotify.com/artist/37ZflmHTdxkSLQuT8w9NBs"
-        }
-      ],
-      "duration_ms": 196946,
-      "name": "Flagra",
-      "url": "https://open.spotify.com/track/4frLfd7EJQz25oLrqcj92k"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
-        "name": "One (Songs Of Surrender)",
-        "url": "https://open.spotify.com/album/0PeDmZjgRyVSgqZPTpgwEq"
-      },
-      "artists": [
-        {
-          "name": "U2",
-          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
-        }
-      ],
-      "duration_ms": 216374,
-      "name": "One - Songs Of Surrender",
-      "url": "https://open.spotify.com/track/75afCBeMaRgeOZDe2Eyxrd"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
         "name": "Olha (Ao Vivo)",
         "url": "https://open.spotify.com/album/7rdkUMxJldLwK6FsfElzeH"
       },
@@ -419,6 +387,38 @@
       "duration_ms": 235294,
       "name": "Olha - Ao Vivo",
       "url": "https://open.spotify.com/track/5CvJrLIPIKMZOydisCcByM"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
+        "name": "One (Songs Of Surrender)",
+        "url": "https://open.spotify.com/album/0PeDmZjgRyVSgqZPTpgwEq"
+      },
+      "artists": [
+        {
+          "name": "U2",
+          "url": "https://open.spotify.com/artist/51Blml2LZPmy7TTiAg47vQ"
+        }
+      ],
+      "duration_ms": 216374,
+      "name": "One - Songs Of Surrender",
+      "url": "https://open.spotify.com/track/75afCBeMaRgeOZDe2Eyxrd"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
+        "name": "Flagra",
+        "url": "https://open.spotify.com/album/1AR6eFADiEfwFGhrJ6MWWS"
+      },
+      "artists": [
+        {
+          "name": "Criolo",
+          "url": "https://open.spotify.com/artist/37ZflmHTdxkSLQuT8w9NBs"
+        }
+      ],
+      "duration_ms": 196946,
+      "name": "Flagra",
+      "url": "https://open.spotify.com/track/4frLfd7EJQz25oLrqcj92k"
     },
     {
       "added_at": "2026-12-04 03:03:17",
@@ -507,22 +507,6 @@
     {
       "added_at": "2026-12-04 03:03:17",
       "album": {
-        "name": "Power Trio",
-        "url": "https://open.spotify.com/album/4my2f5Jg1MTotcaknswcxR"
-      },
-      "artists": [
-        {
-          "name": "Humberto Gessinger",
-          "url": "https://open.spotify.com/artist/4A4HpNHrbu2nzPyIGFTaJ5"
-        }
-      ],
-      "duration_ms": 243504,
-      "name": "No Delta dos Rios",
-      "url": "https://open.spotify.com/track/7ifgiwIrIWAlckZPXSL2m2"
-    },
-    {
-      "added_at": "2026-12-04 03:03:17",
-      "album": {
         "name": "Jardins da Babil\u00f4nia",
         "url": "https://open.spotify.com/album/4Kw69wsBFl5uk0ihSvT2Wj"
       },
@@ -535,6 +519,22 @@
       "duration_ms": 200175,
       "name": "Jardins da Babil\u00f4nia",
       "url": "https://open.spotify.com/track/6WrAU8YZweTk0aHC7a0A0x"
+    },
+    {
+      "added_at": "2026-12-04 03:03:17",
+      "album": {
+        "name": "Power Trio",
+        "url": "https://open.spotify.com/album/4my2f5Jg1MTotcaknswcxR"
+      },
+      "artists": [
+        {
+          "name": "Humberto Gessinger",
+          "url": "https://open.spotify.com/artist/4A4HpNHrbu2nzPyIGFTaJ5"
+        }
+      ],
+      "duration_ms": 243504,
+      "name": "No Delta dos Rios",
+      "url": "https://open.spotify.com/track/7ifgiwIrIWAlckZPXSL2m2"
     },
     {
       "added_at": "2026-12-04 03:03:17",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYUfsq4hxHWP.md) - [plain]
 
 > The 75 best country songs from new, independent artists in 2026, as chosen by our editors\. Cover: Abbie Callahan
 
-[Spotify](https://open.spotify.com/user/spotify) - 131,230 likes - 75 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 131,275 likes - 75 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYUfsq4hxHWP.md) - [plain]
 | 74 | [Vivian](https://open.spotify.com/track/0gRJ0uDvYkMTMBLxunTbVL) | [Sicily Rose](https://open.spotify.com/artist/7xGakrFMjygqxnh8juF3xY) | [Vivian](https://open.spotify.com/album/02Et8Kf8QRGPSTm3j4BKI5) | 3:34 |
 | 75 | [Spend My Time Lovin’](https://open.spotify.com/track/1EdjxTLFmoLB4xO8vYB4fG) | [Trey Pendley](https://open.spotify.com/artist/2oOEyLAK9imfmtCtg591wy) | [Signs Of Life](https://open.spotify.com/album/7EqP6vOMlwIXoYMC7OWwgm) | 3:06 |
 
-Snapshot ID: `AAAAALsoX7iMzv25HcUYAwmTd9Xxd+xY`
+Snapshot ID: `AAAAAC9LtYXC8k2aeI6ZmJlE6dO5JOZ+`

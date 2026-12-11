@@ -1,13 +1,33 @@
 {
-  "description": "\u00a1Las m\u00e1s placosas y llegadoras de nuestra m\u00fasica! Al mill\u00f3n con Fuerza Regida.",
-  "num_followers": 3865235,
+  "description": "\u00a1Las m\u00e1s placosas y llegadoras de nuestra m\u00fasica! Al mill\u00f3n con Josi Cuen y Jorge Medina",
+  "num_followers": 3865365,
   "original_name": "La Reina: \u00c9xitos de la M\u00fasica Mexicana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGqimiPPI8+WiWmZImnSOL3RItRO",
+  "snapshot_id": "AAAAALf/tp5tFKQURG74+msi8h3rY1Et",
   "tracks": [
+    {
+      "added_at": "2026-12-11 06:00:37",
+      "album": {
+        "name": "Siempre Juntos",
+        "url": "https://open.spotify.com/album/0yFPuaHgq62YJIyVMwAM4v"
+      },
+      "artists": [
+        {
+          "name": "Josi Cuen",
+          "url": "https://open.spotify.com/artist/5nhpUbjd9KtuE0vi67czgY"
+        },
+        {
+          "name": "Jorge Medina",
+          "url": "https://open.spotify.com/artist/4uZP9vHYfFu3DW9ywwtLpf"
+        }
+      ],
+      "duration_ms": 216864,
+      "name": "Siempre Juntos",
+      "url": "https://open.spotify.com/track/4X56gqq8vP2ZXVP6uIBsrP"
+    },
     {
       "added_at": "2026-12-04 06:00:21",
       "album": {
@@ -29,6 +49,26 @@
       "url": "https://open.spotify.com/track/3TG6Wsd3CLkUXncNFc0Kgc"
     },
     {
+      "added_at": "2026-12-11 06:00:37",
+      "album": {
+        "name": "Vuelve (Remix)",
+        "url": "https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm"
+      },
+      "artists": [
+        {
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
+        },
+        {
+          "name": "Grupo Firme",
+          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+        }
+      ],
+      "duration_ms": 189184,
+      "name": "Vuelve - Remix",
+      "url": "https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE"
+    },
+    {
       "added_at": "2026-12-04 06:00:21",
       "album": {
         "name": "Disco Duro",
@@ -45,6 +85,22 @@
       "url": "https://open.spotify.com/track/6284xcGBkAZIvqUjYACp5x"
     },
     {
+      "added_at": "2026-12-11 06:00:37",
+      "album": {
+        "name": "\u00bfQu\u00e9 Dijimos?",
+        "url": "https://open.spotify.com/album/7kkMzfhqF4Bfq4RV1PfOnL"
+      },
+      "artists": [
+        {
+          "name": "Alfredo Olivas",
+          "url": "https://open.spotify.com/artist/5xYNmNkaWRqu3e5F4UXME8"
+        }
+      ],
+      "duration_ms": 179372,
+      "name": "\u00bfQu\u00e9 Dijimos?",
+      "url": "https://open.spotify.com/track/3hFJk1A9wJXAoa0HFc6Dg3"
+    },
+    {
       "added_at": "2026-12-04 06:00:21",
       "album": {
         "name": "Volver\u00e9 a Amar",
@@ -59,6 +115,22 @@
       "duration_ms": 231160,
       "name": "Volvere A Amar",
       "url": "https://open.spotify.com/track/5QFuPzUEkWsTszwYyswsbB"
+    },
+    {
+      "added_at": "2026-12-11 06:00:37",
+      "album": {
+        "name": "\u00a1Ay Coraz\u00f3n!",
+        "url": "https://open.spotify.com/album/5sJgmmtlcOTTH1gBIes3bK"
+      },
+      "artists": [
+        {
+          "name": "Yuridia",
+          "url": "https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2"
+        }
+      ],
+      "duration_ms": 193800,
+      "name": "\u00a1Ay Coraz\u00f3n!",
+      "url": "https://open.spotify.com/track/5YNhHRqt0t9zUBFoKL5CKw"
     },
     {
       "added_at": "2026-12-04 06:00:21",
@@ -495,22 +567,6 @@
     {
       "added_at": "2026-12-04 06:00:21",
       "album": {
-        "name": "Lo Que Tu No Me Das",
-        "url": "https://open.spotify.com/album/7FwBu1dXrDjKJ9GJCUt3dQ"
-      },
-      "artists": [
-        {
-          "name": "Secretto",
-          "url": "https://open.spotify.com/artist/1p2oJls3t03KjBx99Lj2ZQ"
-        }
-      ],
-      "duration_ms": 169666,
-      "name": "Lo Que Tu No Me Das",
-      "url": "https://open.spotify.com/track/5zluN3LDZhKSac5sR5TWYn"
-    },
-    {
-      "added_at": "2026-12-04 06:00:21",
-      "album": {
         "name": "Que Te Vas (En Vivo)",
         "url": "https://open.spotify.com/album/6N8asR6tJrNnLcQhcrO3J6"
       },
@@ -695,22 +751,6 @@
     {
       "added_at": "2026-12-04 06:00:21",
       "album": {
-        "name": "El error de mi vida",
-        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
-      },
-      "artists": [
-        {
-          "name": "Abraham Vazquez",
-          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
-        }
-      ],
-      "duration_ms": 190714,
-      "name": "El error de mi vida",
-      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
-    },
-    {
-      "added_at": "2026-12-04 06:00:21",
-      "album": {
         "name": "Esquina 22",
         "url": "https://open.spotify.com/album/1eghflM8a7rxXrHyMtigOO"
       },
@@ -839,38 +879,6 @@
       "duration_ms": 224582,
       "name": "Casi Algo",
       "url": "https://open.spotify.com/track/5eaLzflCOZknktPA5PdoAV"
-    },
-    {
-      "added_at": "2026-12-04 06:00:21",
-      "album": {
-        "name": "Baj\u00f3n Emocional",
-        "url": "https://open.spotify.com/album/0DFSDliY3G4lBL76rwipGm"
-      },
-      "artists": [
-        {
-          "name": "Yuridia",
-          "url": "https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2"
-        }
-      ],
-      "duration_ms": 197000,
-      "name": "Baj\u00f3n Emocional",
-      "url": "https://open.spotify.com/track/19X9Y3l16W6wPUKJwiwHdC"
-    },
-    {
-      "added_at": "2026-12-04 06:00:21",
-      "album": {
-        "name": "Texas Girls Don't Fall In Love",
-        "url": "https://open.spotify.com/album/7JMGPPGbp8QZ5LpkipMFe1"
-      },
-      "artists": [
-        {
-          "name": "Grupo Zenzio",
-          "url": "https://open.spotify.com/artist/0phhTEgdg0vxSb5G3dPVsC"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "Texas Girls Don't Fall In Love",
-      "url": "https://open.spotify.com/track/3Ldf9i3RXY6ppZwx7pZl8J"
     }
   ],
   "unique_name": "La Reina: \u00c9xitos de la M\u00fasica Mexicana",

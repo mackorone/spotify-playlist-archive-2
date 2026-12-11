@@ -358,7 +358,7 @@
       ],
       "date_added": "2026-06-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 146086,
       "name": "Bare Minimum (Starboy)",
       "url": "https://open.spotify.com/track/6GhAQffyGx6IgDejJQC4yR"
@@ -662,6 +662,24 @@
       "duration_ms": 207161,
       "name": "Boy In The Picture",
       "url": "https://open.spotify.com/track/3V95FzQssIWw3wcqV1a9sy"
+    },
+    {
+      "album": {
+        "name": "Boze Kakkertjes",
+        "url": "https://open.spotify.com/album/7AF6f2zuAqKU8iEs99Ad8N"
+      },
+      "artists": [
+        {
+          "name": "Ritse",
+          "url": "https://open.spotify.com/artist/7CKb0N4FZ4f1MG1vViQB1d"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109142,
+      "name": "Boze Kakkertjes",
+      "url": "https://open.spotify.com/track/1VvQujIAnikknXmfpNQQZ8"
     },
     {
       "album": {

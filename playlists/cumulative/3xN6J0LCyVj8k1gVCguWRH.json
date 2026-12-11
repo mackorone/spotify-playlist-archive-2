@@ -32915,6 +32915,24 @@
     },
     {
       "album": {
+        "name": "Eden for a Week",
+        "url": "https://open.spotify.com/album/5hhEE9G9YahPogcOWXkkhF"
+      },
+      "artists": [
+        {
+          "name": "Venkiah",
+          "url": "https://open.spotify.com/artist/16ngms2clMmnM7cFrbfTid"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185365,
+      "name": "Eden for a Week",
+      "url": "https://open.spotify.com/track/61dcdDikifeS5Yuhi2XrQa"
+    },
+    {
+      "album": {
         "name": "Edge of Reckoning",
         "url": "https://open.spotify.com/album/4By3UunjUqua0F3clNnElN"
       },
@@ -39586,6 +39604,24 @@
       "duration_ms": 156053,
       "name": "Follow Me To The Bathroom",
       "url": "https://open.spotify.com/track/5K9uKDr9FoFqX256NO1Spo"
+    },
+    {
+      "album": {
+        "name": "Christmas on the Mountain",
+        "url": "https://open.spotify.com/album/2n8xrKdLSp2MGuvmaCXmPK"
+      },
+      "artists": [
+        {
+          "name": "Winterfield",
+          "url": "https://open.spotify.com/artist/1XoJNJGbuVqSbHIZDqr072"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184500,
+      "name": "Follow the Star",
+      "url": "https://open.spotify.com/track/0yZYzy95h3n7ysRyPBttZv"
     },
     {
       "album": {
@@ -47796,6 +47832,24 @@
       "duration_ms": 216000,
       "name": "Heart to Bone",
       "url": "https://open.spotify.com/track/2gbKV8shxDVy0BWHcbg6pP"
+    },
+    {
+      "album": {
+        "name": "Palm of My Hand",
+        "url": "https://open.spotify.com/album/3jFQ6jCvtVYq6ejqiD90E7"
+      },
+      "artists": [
+        {
+          "name": "Ivan Hartle",
+          "url": "https://open.spotify.com/artist/3JVVGMRtCA1lsynAOn8AU6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250009,
+      "name": "Heartbeats",
+      "url": "https://open.spotify.com/track/4lMv7jl4ADADZjYGG8fIUL"
     },
     {
       "album": {
@@ -124984,7 +125038,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 189310,
       "name": "Why don't you love me?",
       "url": "https://open.spotify.com/track/7j9gBMcOf7BZAPqMhuX7JC"

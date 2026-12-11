@@ -4,7 +4,7 @@
 
 > El campo suena fuerte\. Sumate a la fiesta\. Foto: Santhyago Rios
 
-240 songs - 13 hr 22 min
+242 songs - 13 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Carnavalito Quebradeño](https://open.spotify.com/track/4cuQJH5MMz7mskIw1W1Zc0) | [Gauchos Of The Pampa](https://open.spotify.com/artist/3rinfPP8tgOSDHnmmfEWCN), [Raly Barrionuevo](https://open.spotify.com/artist/0mdD8YXAyJDJ2BHxIKF0Yf) | [Carnavalito Quebradeño](https://open.spotify.com/album/7mdiHjNKKIXkyXYoKHHwtc) | 2:55 | 2021-12-31 | 2026-07-21 |
 | [Carnavalito\-Cumbia](https://open.spotify.com/track/3LmrwJkgv0FnU8Jw9sFIF2) | [Los Tekis](https://open.spotify.com/artist/0iutktJLkNNtErs8c3EoF6) | [Carnavalito\-Cumbia](https://open.spotify.com/album/7m71siD2EP9qJfuaK3iOWk) | 2:39 | 2022-02-04 | 2026-07-21 |
 | [Chacarera Del Sufrido](https://open.spotify.com/track/2de99vfNF4BxBydh5xa4af) | [Gauchos Of The Pampa](https://open.spotify.com/artist/3rinfPP8tgOSDHnmmfEWCN), [EMI](https://open.spotify.com/artist/6ITLgutvUhAIXVBbdr7FB1) | [Chacarera Del Sufrido](https://open.spotify.com/album/4sXFarPa7FiFjTUVSu9iag) | 3:09 | 2024-04-26 | 2026-07-21 |
+| [Chamame Session \#1](https://open.spotify.com/track/0abM8jBmIjNy0NlyGaVIYl) | [Santiago Cañete](https://open.spotify.com/artist/3t9iUHXTw9NmuEvmtUWEl2) | [Chamame Session \#1](https://open.spotify.com/album/0jwJ3OlTXrGohMVlTgr59O) | 4:06 | 2026-12-11 |  |
 | [Cholita](https://open.spotify.com/track/4rmeIgv5bslDzqdNydVEBF) | [Tunay](https://open.spotify.com/artist/2DOko7nsPsOifCkDahE8o4) | [Cholita](https://open.spotify.com/album/70gUHAQL7yLXM9fBuTXLbD) | 3:12 | 2026-05-18 | 2026-07-21 |
 | [Cielo de la Baguala](https://open.spotify.com/track/1oBlxQKBDeuxTlxhM4Cbnz) | [Daniela Toro](https://open.spotify.com/artist/0UcY9AtRAa1rSQBaUoiLau), [Campedrinos](https://open.spotify.com/artist/5EQuMf3chH4yv7UPEiVIxx) | [Alma Andina](https://open.spotify.com/album/78b7ydPgTanHedDDZ4pqIZ) | 2:43 | 2022-07-01 | 2024-04-19 |
 | [Cielo de la Baguala](https://open.spotify.com/track/0AjOTP9Ald9iClH4oavIVX) | [Daniela Toro](https://open.spotify.com/artist/0UcY9AtRAa1rSQBaUoiLau), [Campedrinos](https://open.spotify.com/artist/5EQuMf3chH4yv7UPEiVIxx) | [Alma Andina](https://open.spotify.com/album/7GTOLniDL5ZCpwv3C3cacz) | 2:48 | 2021-12-31 | 2026-07-21 |
@@ -154,6 +155,7 @@
 | [Mi Última Carta](https://open.spotify.com/track/43WqH65SJnBZThYmkQ7qzE) | [Los Nocheros](https://open.spotify.com/artist/2ydE5oBt6cwsDxH1TpIFmO), [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [Mi Última Carta](https://open.spotify.com/album/11O74gRggmfrtEYoNAem0U) | 3:05 | 2024-07-12 | 2025-01-11 |
 | [Mientes](https://open.spotify.com/track/6w8vrqjspBrCckBZOerReI) | [Ceibo](https://open.spotify.com/artist/77AuP9c2svnUoh7JK5HrOp) | [Ceibo](https://open.spotify.com/album/1bop3bvcBDJjOFRhyVBIGs) | 3:36 | 2021-12-31 | 2024-07-13 |
 | [Mundo](https://open.spotify.com/track/2jL5pH60kWWSNEyoxENRol) | [Nahuel Pennisi](https://open.spotify.com/artist/4IjHltwoSKbUeZLPeULyDe), [Abel Pintos](https://open.spotify.com/artist/6HTUcOExehqydqa7C3usAa) | [Mundo](https://open.spotify.com/album/3irWZcLfE9HCACenWfVp3E) | 3:42 | 2021-12-31 | 2026-07-21 |
+| [Más Allá del Amor](https://open.spotify.com/track/5CJbxcIJAaWeqAQy7LejAM) | [Yoel Hernández](https://open.spotify.com/artist/71qS8a5DwnQL3b8LtqhgR7), [Yuli Urse](https://open.spotify.com/artist/182oAQ8zBucI6VV97Fnriu) | [Más Allá del Amor](https://open.spotify.com/album/6P3iwjL9Y4PyTSwfBrtMbQ) | 3:01 | 2026-12-11 |  |
 | [Nada \- REMIX](https://open.spotify.com/track/2TjYOCmxd4HTjcZxtjoj1c) | [Los del Portezuelo](https://open.spotify.com/artist/2803Kpv7qVYIAyKWfl2RNc), [Destino San Javier](https://open.spotify.com/artist/26EVG2B9cd0c1gAfDsA7uW) | [Nada \(REMIX\)](https://open.spotify.com/album/5CHPMtTMwLIL2vK6GnDjMM) | 3:31 | 2022-08-26 | 2026-02-21 |
 | [Navidad y Año Nuevo](https://open.spotify.com/track/60SbkLG67htrmPIUDWv68D) | [Destino San Javier](https://open.spotify.com/artist/26EVG2B9cd0c1gAfDsA7uW) | [Navidad y Año Nuevo](https://open.spotify.com/album/1HRNGUWQDfazHryTekdgpN) | 2:24 | 2021-12-31 | 2022-07-02 |
 | [No me sale](https://open.spotify.com/track/6tGbECLnN7puAijzjAflJx) | [Campedrinos](https://open.spotify.com/artist/5EQuMf3chH4yv7UPEiVIxx), [Sele Vera Y Los Pampas](https://open.spotify.com/artist/4HV6BIPvbEwBgQT3y7yGOM) | [No me sale](https://open.spotify.com/album/4u3sxsJQ69ExpQcsyY8GYB) | 3:28 | 2024-09-26 | 2026-05-19 |

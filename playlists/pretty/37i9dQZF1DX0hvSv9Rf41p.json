@@ -1,53 +1,13 @@
 {
-  "description": "All things <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">bass</a> \ud83d\ude80\ud83d\ude80 featuring NGHTMRE + Arcando",
-  "num_followers": 995866,
+  "description": "All things <a href=\"spotify:genre:0JQ5DAqbMKFCuT8GwyTHgN\">bass</a> \ud83d\ude80\ud83d\ude80 featuring St. Mary",
+  "num_followers": 995870,
   "original_name": "Bass Arcade",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABCC7xd7ifhNZIrcmY1ti4zzpRqB",
+  "snapshot_id": "AAAAALd6VSqPQ5n0Mb/PetT73QAgtZYM",
   "tracks": [
-    {
-      "added_at": "2026-12-04 05:01:31",
-      "album": {
-        "name": "Inhale",
-        "url": "https://open.spotify.com/album/5wD4YmHQryJbNnyLaZfQlE"
-      },
-      "artists": [
-        {
-          "name": "NGHTMRE",
-          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
-        },
-        {
-          "name": "Arcando",
-          "url": "https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy"
-        },
-        {
-          "name": "Mougleta",
-          "url": "https://open.spotify.com/artist/4gmndqcVVyxmzgOunTiuAD"
-        }
-      ],
-      "duration_ms": 215172,
-      "name": "Inhale",
-      "url": "https://open.spotify.com/track/6ioHfQTyEW4qrzH8vxJmch"
-    },
-    {
-      "added_at": "2026-11-27 05:01:40",
-      "album": {
-        "name": "Trail Mix EP",
-        "url": "https://open.spotify.com/album/1uUmSMYIoI30uFIuVl5ky2"
-      },
-      "artists": [
-        {
-          "name": "Subtronics",
-          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
-        }
-      ],
-      "duration_ms": 172800,
-      "name": "Trail Mix",
-      "url": "https://open.spotify.com/track/2StEpMsVd9I95pSCJvcIF4"
-    },
     {
       "added_at": "2026-11-20 05:01:54",
       "album": {
@@ -69,44 +29,64 @@
       "url": "https://open.spotify.com/track/4SfmfGdmkNKaAehfaJNBLI"
     },
     {
-      "added_at": "2026-12-04 05:01:31",
+      "added_at": "2026-10-30 04:01:26",
       "album": {
-        "name": "Waiting",
-        "url": "https://open.spotify.com/album/7dnMc4khkuhZsc5sE10iAZ"
+        "name": "WITH ME [Crankdat Remix]",
+        "url": "https://open.spotify.com/album/3gHTcUva1zhO2SZHu6dxa8"
       },
       "artists": [
         {
-          "name": "GRiZ",
-          "url": "https://open.spotify.com/artist/25oLRSUjJk4YHNUsQXk7Ut"
+          "name": "John Summit",
+          "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
         },
         {
-          "name": "A Little Sound",
-          "url": "https://open.spotify.com/artist/1Jv2F8VFJsSr2XKte0vpbQ"
+          "name": "Julia Wolf",
+          "url": "https://open.spotify.com/artist/5yvGiZLSWJTPBlZpVbPnEZ"
+        },
+        {
+          "name": "Crankdat",
+          "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb"
         }
       ],
-      "duration_ms": 195348,
-      "name": "Waiting",
-      "url": "https://open.spotify.com/track/4i0zhaZWHfXBFkVqWNCzCT"
+      "duration_ms": 138591,
+      "name": "WITH ME - Crankdat Remix",
+      "url": "https://open.spotify.com/track/0CNeSfSqaXGDkTKOG8soRk"
     },
     {
-      "added_at": "2026-11-13 05:01:48",
+      "added_at": "2026-12-11 06:34:32",
       "album": {
-        "name": "Escapism Vol. II",
-        "url": "https://open.spotify.com/album/4aqUvBOO4ieaXIuXDrvAW2"
+        "name": "Holy",
+        "url": "https://open.spotify.com/album/1AyQEeAOlP2dYXyxcogrJd"
       },
       "artists": [
         {
-          "name": "Levity",
-          "url": "https://open.spotify.com/artist/1PbO7aQiVeKbGp8GYWDL9C"
+          "name": "St. Mary",
+          "url": "https://open.spotify.com/artist/053q2D9p8VzxaIzwGZhCUM"
         },
         {
-          "name": "Emi Grace",
-          "url": "https://open.spotify.com/artist/0U6MHJ9KRB5A1M7iHN06sS"
+          "name": "Brieanna Grace",
+          "url": "https://open.spotify.com/artist/5tpQ8DM8YGZRtBI0zyxTwg"
         }
       ],
-      "duration_ms": 205241,
-      "name": "Eternity (feat. Emi Grace)",
-      "url": "https://open.spotify.com/track/6CwEB6vhbFxiX5JaOzpWM5"
+      "duration_ms": 217600,
+      "name": "Holy",
+      "url": "https://open.spotify.com/track/46PQfChsuZZdk4I4BVtUQB"
+    },
+    {
+      "added_at": "2026-11-27 05:01:40",
+      "album": {
+        "name": "Trail Mix EP",
+        "url": "https://open.spotify.com/album/1uUmSMYIoI30uFIuVl5ky2"
+      },
+      "artists": [
+        {
+          "name": "Subtronics",
+          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
+        }
+      ],
+      "duration_ms": 172800,
+      "name": "Trail Mix",
+      "url": "https://open.spotify.com/track/2StEpMsVd9I95pSCJvcIF4"
     },
     {
       "added_at": "2026-11-13 05:01:48",
@@ -139,22 +119,38 @@
     {
       "added_at": "2026-12-04 05:01:31",
       "album": {
-        "name": "HEAR2MOVE, Vol. 1",
-        "url": "https://open.spotify.com/album/37ayPPDNcaMkiGy9l8EgUS"
+        "name": "Waiting",
+        "url": "https://open.spotify.com/album/7dnMc4khkuhZsc5sE10iAZ"
       },
       "artists": [
         {
-          "name": "TroyBoi",
-          "url": "https://open.spotify.com/artist/0tvpihdAsKiNnP6sWS3jUI"
+          "name": "GRiZ",
+          "url": "https://open.spotify.com/artist/25oLRSUjJk4YHNUsQXk7Ut"
         },
         {
-          "name": "Jon Casey",
-          "url": "https://open.spotify.com/artist/5ttBnysifryX99bjzeFPGr"
+          "name": "A Little Sound",
+          "url": "https://open.spotify.com/artist/1Jv2F8VFJsSr2XKte0vpbQ"
         }
       ],
-      "duration_ms": 137742,
-      "name": "WTF? (What the Funk?)",
-      "url": "https://open.spotify.com/track/1ktEblZsU673oiLFXhY2rd"
+      "duration_ms": 195348,
+      "name": "Waiting",
+      "url": "https://open.spotify.com/track/4i0zhaZWHfXBFkVqWNCzCT"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "Wherever I May Roam Dub",
+        "url": "https://open.spotify.com/album/32NlqzGkfLJRmfyd8LQmBr"
+      },
+      "artists": [
+        {
+          "name": "Mary Droppinz",
+          "url": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS"
+        }
+      ],
+      "duration_ms": 102000,
+      "name": "Wherever I May Roam Dub",
+      "url": "https://open.spotify.com/track/7uN0A5WH32KBeoj6NPM56Z"
     },
     {
       "added_at": "2026-10-30 04:01:26",
@@ -179,46 +175,98 @@
     {
       "added_at": "2026-12-04 05:01:31",
       "album": {
-        "name": "die4u",
-        "url": "https://open.spotify.com/album/3pExxrjpFI8BdNjXJWENTJ"
+        "name": "Middle Of The Night",
+        "url": "https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm"
       },
       "artists": [
         {
-          "name": "Dabin",
-          "url": "https://open.spotify.com/artist/7lZauDnRoAC3kmaYae2opv"
-        },
-        {
-          "name": "Ray Volpe",
-          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
+          "name": "Z3LLA",
+          "url": "https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02"
         }
       ],
-      "duration_ms": 152571,
-      "name": "die4u",
-      "url": "https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc"
+      "duration_ms": 161142,
+      "name": "Middle Of The Night",
+      "url": "https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3"
     },
     {
-      "added_at": "2026-10-30 04:01:26",
+      "added_at": "2026-12-04 05:01:31",
       "album": {
-        "name": "WITH ME [Crankdat Remix]",
-        "url": "https://open.spotify.com/album/3gHTcUva1zhO2SZHu6dxa8"
+        "name": "Inhale",
+        "url": "https://open.spotify.com/album/5wD4YmHQryJbNnyLaZfQlE"
       },
       "artists": [
         {
-          "name": "John Summit",
-          "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
+          "name": "NGHTMRE",
+          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
         },
         {
-          "name": "Julia Wolf",
-          "url": "https://open.spotify.com/artist/5yvGiZLSWJTPBlZpVbPnEZ"
+          "name": "Arcando",
+          "url": "https://open.spotify.com/artist/0ycvq8upLhNmddPdQXhLOy"
         },
         {
-          "name": "Crankdat",
-          "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb"
+          "name": "Mougleta",
+          "url": "https://open.spotify.com/artist/4gmndqcVVyxmzgOunTiuAD"
         }
       ],
-      "duration_ms": 138591,
-      "name": "WITH ME - Crankdat Remix",
-      "url": "https://open.spotify.com/track/0CNeSfSqaXGDkTKOG8soRk"
+      "duration_ms": 215172,
+      "name": "Inhale",
+      "url": "https://open.spotify.com/track/6ioHfQTyEW4qrzH8vxJmch"
+    },
+    {
+      "added_at": "2026-11-13 05:01:48",
+      "album": {
+        "name": "Escapism Vol. II",
+        "url": "https://open.spotify.com/album/4aqUvBOO4ieaXIuXDrvAW2"
+      },
+      "artists": [
+        {
+          "name": "Levity",
+          "url": "https://open.spotify.com/artist/1PbO7aQiVeKbGp8GYWDL9C"
+        },
+        {
+          "name": "Emi Grace",
+          "url": "https://open.spotify.com/artist/0U6MHJ9KRB5A1M7iHN06sS"
+        }
+      ],
+      "duration_ms": 205241,
+      "name": "Eternity (feat. Emi Grace)",
+      "url": "https://open.spotify.com/track/6CwEB6vhbFxiX5JaOzpWM5"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "Ecstasy",
+        "url": "https://open.spotify.com/album/0kjE1y3OlTXwljk7b4cHr3"
+      },
+      "artists": [
+        {
+          "name": "LEVEL UP",
+          "url": "https://open.spotify.com/artist/1ZpDxqXS6HAvoZyCzQfKRb"
+        }
+      ],
+      "duration_ms": 193655,
+      "name": "Ecstasy",
+      "url": "https://open.spotify.com/track/1LXPOtAhQFn5ewnnoQ6Ebi"
+    },
+    {
+      "added_at": "2026-12-04 05:01:31",
+      "album": {
+        "name": "HEAR2MOVE, Vol. 1",
+        "url": "https://open.spotify.com/album/37ayPPDNcaMkiGy9l8EgUS"
+      },
+      "artists": [
+        {
+          "name": "TroyBoi",
+          "url": "https://open.spotify.com/artist/0tvpihdAsKiNnP6sWS3jUI"
+        },
+        {
+          "name": "Jon Casey",
+          "url": "https://open.spotify.com/artist/5ttBnysifryX99bjzeFPGr"
+        }
+      ],
+      "duration_ms": 137742,
+      "name": "WTF? (What the Funk?)",
+      "url": "https://open.spotify.com/track/1ktEblZsU673oiLFXhY2rd"
     },
     {
       "added_at": "2026-09-25 04:02:58",
@@ -241,6 +289,62 @@
       "url": "https://open.spotify.com/track/0ELmB2r0C0iusi6b0zJH7s"
     },
     {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "Pressure Rising",
+        "url": "https://open.spotify.com/album/1qipeXheCHTXgsykYvvfJH"
+      },
+      "artists": [
+        {
+          "name": "SLESS",
+          "url": "https://open.spotify.com/artist/3S0eOpa13f24tV5Lv7yOX9"
+        }
+      ],
+      "duration_ms": 176914,
+      "name": "Pressure Rising",
+      "url": "https://open.spotify.com/track/2ZgOHekjbvrULHZmoRwcHt"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "BACK IN BLACK",
+        "url": "https://open.spotify.com/album/3Ar3ckjaibyqG6Bd7NHxTs"
+      },
+      "artists": [
+        {
+          "name": "PUNKT",
+          "url": "https://open.spotify.com/artist/1d7vN4Gp0TDUjZkfZa0dd1"
+        }
+      ],
+      "duration_ms": 205940,
+      "name": "BACK IN BLACK",
+      "url": "https://open.spotify.com/track/7iKd5EzkiFuTKmk72uSqEs"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "Severed",
+        "url": "https://open.spotify.com/album/7bJiVZhqzwwvlRf4yNtTfS"
+      },
+      "artists": [
+        {
+          "name": "Shades",
+          "url": "https://open.spotify.com/artist/3hZYcnuncZYCJzqO9pwpAK"
+        },
+        {
+          "name": "Eprom",
+          "url": "https://open.spotify.com/artist/2c2X6dr1PHctH24BxNOjHi"
+        },
+        {
+          "name": "Alix Perez",
+          "url": "https://open.spotify.com/artist/4e6pQ61gYReORJoXcrQH1Z"
+        }
+      ],
+      "duration_ms": 223014,
+      "name": "Who Can't Hear Must Feel",
+      "url": "https://open.spotify.com/track/1Q6H5FeIMyLf6pI2xc0SaZ"
+    },
+    {
       "added_at": "2026-11-20 05:01:54",
       "album": {
         "name": "Ritual",
@@ -255,6 +359,42 @@
       "duration_ms": 168827,
       "name": "RITUAL",
       "url": "https://open.spotify.com/track/6YWDDf2iAmrQzzw9sNdfeA"
+    },
+    {
+      "added_at": "2026-12-04 05:01:31",
+      "album": {
+        "name": "die4u",
+        "url": "https://open.spotify.com/album/3pExxrjpFI8BdNjXJWENTJ"
+      },
+      "artists": [
+        {
+          "name": "Dabin",
+          "url": "https://open.spotify.com/artist/7lZauDnRoAC3kmaYae2opv"
+        },
+        {
+          "name": "Ray Volpe",
+          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
+        }
+      ],
+      "duration_ms": 152571,
+      "name": "die4u",
+      "url": "https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/7HtsTshiBconrhTZi4vt0I"
+      },
+      "artists": [
+        {
+          "name": "Dillon Francis",
+          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
+        }
+      ],
+      "duration_ms": 150400,
+      "name": "Breaking My Heart",
+      "url": "https://open.spotify.com/track/7s6UogyQ8HI3GccollWxvO"
     },
     {
       "added_at": "2026-12-04 05:01:31",
@@ -277,6 +417,26 @@
       "url": "https://open.spotify.com/track/5HMeIf8vdAJrEu8DHTZzlI"
     },
     {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "RECORDS!",
+        "url": "https://open.spotify.com/album/6qnWyrlqWCV2Ac5qJJG6wm"
+      },
+      "artists": [
+        {
+          "name": "GorillaT",
+          "url": "https://open.spotify.com/artist/3zcOegUrWqti1S0lu4juJz"
+        },
+        {
+          "name": "PANDO!",
+          "url": "https://open.spotify.com/artist/5xfort720TWcbChXRHTGDu"
+        }
+      ],
+      "duration_ms": 140571,
+      "name": "RECORDS!",
+      "url": "https://open.spotify.com/track/63x7dPav3hwcEbSq8HOrJA"
+    },
+    {
       "added_at": "2026-10-30 04:01:26",
       "album": {
         "name": "BassQuest Vol. 3",
@@ -293,40 +453,48 @@
       "url": "https://open.spotify.com/track/4gR5Cn1UOr9wYX2VaRMy4z"
     },
     {
-      "added_at": "2026-12-04 05:01:31",
+      "added_at": "2026-11-27 05:01:40",
       "album": {
-        "name": "Middle Of The Night",
-        "url": "https://open.spotify.com/album/30FOh1SlIKeVwPspYxDATm"
+        "name": "Trail Mix EP",
+        "url": "https://open.spotify.com/album/1uUmSMYIoI30uFIuVl5ky2"
       },
       "artists": [
         {
-          "name": "Z3LLA",
-          "url": "https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02"
-        }
-      ],
-      "duration_ms": 161142,
-      "name": "Middle Of The Night",
-      "url": "https://open.spotify.com/track/6bJ4UI9N9An4XJgPw8TRw3"
-    },
-    {
-      "added_at": "2026-11-20 05:01:54",
-      "album": {
-        "name": "NOT ANOTHER LOVE SONG",
-        "url": "https://open.spotify.com/album/2ROgoSKr1XZzCzfsD2KCnw"
-      },
-      "artists": [
-        {
-          "name": "AVELLO",
-          "url": "https://open.spotify.com/artist/1ZR5GnPw0Jkb5M4hnBwzuZ"
+          "name": "Subtronics",
+          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
         },
         {
-          "name": "Darla Jade",
-          "url": "https://open.spotify.com/artist/615ZycClQL8KQ8qzZiuP8T"
+          "name": "Crankdat",
+          "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb"
         }
       ],
-      "duration_ms": 186086,
-      "name": "NOT ANOTHER LOVE SONG",
-      "url": "https://open.spotify.com/track/2iuyhZ4LYo82yYHBE0fthZ"
+      "duration_ms": 123983,
+      "name": "B.O.B.",
+      "url": "https://open.spotify.com/track/5WWaqWKbkiceByEE5uqc5I"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "HOV",
+        "url": "https://open.spotify.com/album/2jN23D6JluRblgJCAbpuIZ"
+      },
+      "artists": [
+        {
+          "name": "Acyan",
+          "url": "https://open.spotify.com/artist/0o70ZPcBroPuIcUOOLWDI4"
+        },
+        {
+          "name": "Synova",
+          "url": "https://open.spotify.com/artist/0nZkBPxczfHoKnG6SKOHFd"
+        },
+        {
+          "name": "Crumb Pit",
+          "url": "https://open.spotify.com/artist/7FB7TG2lBUfqoNQlWz7z1I"
+        }
+      ],
+      "duration_ms": 212571,
+      "name": "HOV",
+      "url": "https://open.spotify.com/track/6e96ziJlVASp9zKcwIcETm"
     },
     {
       "added_at": "2026-11-13 05:01:48",
@@ -351,6 +519,122 @@
       "duration_ms": 183882,
       "name": "Euphoria",
       "url": "https://open.spotify.com/track/4KZaLTZmcJYeqIrRRuyuVn"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "WUB.FM",
+        "url": "https://open.spotify.com/album/7CrCkEw2uMBlZnEUqFeI0a"
+      },
+      "artists": [
+        {
+          "name": "PIERCE",
+          "url": "https://open.spotify.com/artist/1sg7LKlpfKmZSvI0xxqNWC"
+        }
+      ],
+      "duration_ms": 116571,
+      "name": "WORK",
+      "url": "https://open.spotify.com/track/63xsMcCaR7uy79CDML8QdL"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "PLAGUE",
+        "url": "https://open.spotify.com/album/5Z283DPkwFVaGe7RJ966k0"
+      },
+      "artists": [
+        {
+          "name": "Samplifire",
+          "url": "https://open.spotify.com/artist/57gGqESEggWfCpE3KOzdVa"
+        }
+      ],
+      "duration_ms": 213103,
+      "name": "PLAGUE",
+      "url": "https://open.spotify.com/track/57Qba6eygdV5zuwHhHtUMm"
+    },
+    {
+      "added_at": "2026-11-13 05:01:48",
+      "album": {
+        "name": "Stars Align",
+        "url": "https://open.spotify.com/album/3RlsefkAjlaJxYKxEPCng0"
+      },
+      "artists": [
+        {
+          "name": "1991",
+          "url": "https://open.spotify.com/artist/2IP71LH7CbwddhsEXBI0fy"
+        },
+        {
+          "name": "Grace Barton",
+          "url": "https://open.spotify.com/artist/6sliIMvgGGdk8GRPD2FwMx"
+        }
+      ],
+      "duration_ms": 190344,
+      "name": "Stars Align",
+      "url": "https://open.spotify.com/track/30XyoSeZQXJiP6y0fCeUWx"
+    },
+    {
+      "added_at": "2026-11-06 10:03:38",
+      "album": {
+        "name": "Give You Love",
+        "url": "https://open.spotify.com/album/1wNw1N3oGXnGZt0pbUEaJS"
+      },
+      "artists": [
+        {
+          "name": "SLANDER",
+          "url": "https://open.spotify.com/artist/20DZAfCuP1TKZl5KcY7z3Q"
+        },
+        {
+          "name": "Excision",
+          "url": "https://open.spotify.com/artist/5FKchcZpQOkqFvXBj1aCvb"
+        },
+        {
+          "name": "Blanke",
+          "url": "https://open.spotify.com/artist/59Yq0xrABEihHANsfo9QMT"
+        }
+      ],
+      "duration_ms": 174870,
+      "name": "Give You Love",
+      "url": "https://open.spotify.com/track/6Bv6ovdcP1uCEJjnF9qvBg"
+    },
+    {
+      "added_at": "2026-12-11 06:34:32",
+      "album": {
+        "name": "KAMIKAZE",
+        "url": "https://open.spotify.com/album/6NgxvCz3BahT1oRfJDSddE"
+      },
+      "artists": [
+        {
+          "name": "Yellow Claw",
+          "url": "https://open.spotify.com/artist/47z7ZrgFoBvVpCnElCE3Zh"
+        },
+        {
+          "name": "REXY=DEXY",
+          "url": "https://open.spotify.com/artist/2dDxUopU3lpeumfdSzsICh"
+        }
+      ],
+      "duration_ms": 142454,
+      "name": "KAMIKAZE",
+      "url": "https://open.spotify.com/track/5PrqlvHvwHORhEv4upFwmO"
+    },
+    {
+      "added_at": "2026-11-20 05:01:54",
+      "album": {
+        "name": "NOT ANOTHER LOVE SONG",
+        "url": "https://open.spotify.com/album/2ROgoSKr1XZzCzfsD2KCnw"
+      },
+      "artists": [
+        {
+          "name": "AVELLO",
+          "url": "https://open.spotify.com/artist/1ZR5GnPw0Jkb5M4hnBwzuZ"
+        },
+        {
+          "name": "Darla Jade",
+          "url": "https://open.spotify.com/artist/615ZycClQL8KQ8qzZiuP8T"
+        }
+      ],
+      "duration_ms": 186086,
+      "name": "NOT ANOTHER LOVE SONG",
+      "url": "https://open.spotify.com/track/2iuyhZ4LYo82yYHBE0fthZ"
     },
     {
       "added_at": "2026-12-04 05:01:31",
@@ -381,46 +665,6 @@
       "url": "https://open.spotify.com/track/7wvsuB9yY41K2ntgkgC6KT"
     },
     {
-      "added_at": "2026-11-27 05:01:40",
-      "album": {
-        "name": "Trail Mix EP",
-        "url": "https://open.spotify.com/album/1uUmSMYIoI30uFIuVl5ky2"
-      },
-      "artists": [
-        {
-          "name": "Subtronics",
-          "url": "https://open.spotify.com/artist/3NJ94iuAmmMjbszODYT6pO"
-        },
-        {
-          "name": "Crankdat",
-          "url": "https://open.spotify.com/artist/5lCekoJW9jNq01B1wiqdAb"
-        }
-      ],
-      "duration_ms": 123983,
-      "name": "B.O.B.",
-      "url": "https://open.spotify.com/track/5WWaqWKbkiceByEE5uqc5I"
-    },
-    {
-      "added_at": "2026-11-13 05:01:48",
-      "album": {
-        "name": "Stars Align",
-        "url": "https://open.spotify.com/album/3RlsefkAjlaJxYKxEPCng0"
-      },
-      "artists": [
-        {
-          "name": "1991",
-          "url": "https://open.spotify.com/artist/2IP71LH7CbwddhsEXBI0fy"
-        },
-        {
-          "name": "Grace Barton",
-          "url": "https://open.spotify.com/artist/6sliIMvgGGdk8GRPD2FwMx"
-        }
-      ],
-      "duration_ms": 190344,
-      "name": "Stars Align",
-      "url": "https://open.spotify.com/track/30XyoSeZQXJiP6y0fCeUWx"
-    },
-    {
       "added_at": "2026-12-04 05:01:31",
       "album": {
         "name": "BELOW*GROUND",
@@ -439,30 +683,6 @@
       "duration_ms": 134117,
       "name": "26 MURK",
       "url": "https://open.spotify.com/track/6J820Ntxl8Hov3uayap8Kg"
-    },
-    {
-      "added_at": "2026-11-06 10:03:38",
-      "album": {
-        "name": "Give You Love",
-        "url": "https://open.spotify.com/album/1wNw1N3oGXnGZt0pbUEaJS"
-      },
-      "artists": [
-        {
-          "name": "SLANDER",
-          "url": "https://open.spotify.com/artist/20DZAfCuP1TKZl5KcY7z3Q"
-        },
-        {
-          "name": "Excision",
-          "url": "https://open.spotify.com/artist/5FKchcZpQOkqFvXBj1aCvb"
-        },
-        {
-          "name": "Blanke",
-          "url": "https://open.spotify.com/artist/59Yq0xrABEihHANsfo9QMT"
-        }
-      ],
-      "duration_ms": 174870,
-      "name": "Give You Love",
-      "url": "https://open.spotify.com/track/6Bv6ovdcP1uCEJjnF9qvBg"
     },
     {
       "added_at": "2026-12-04 05:01:31",
@@ -603,26 +823,6 @@
       "duration_ms": 226206,
       "name": "When The Light Breaks - Koven Remix",
       "url": "https://open.spotify.com/track/2HkZsGS977YEU9OBkRYJ0g"
-    },
-    {
-      "added_at": "2026-10-30 04:01:26",
-      "album": {
-        "name": "PAPARAZZI",
-        "url": "https://open.spotify.com/album/4A9aQ0cv6eqJxLTecMzwFO"
-      },
-      "artists": [
-        {
-          "name": "AVELLO",
-          "url": "https://open.spotify.com/artist/1ZR5GnPw0Jkb5M4hnBwzuZ"
-        },
-        {
-          "name": "Z3LLA",
-          "url": "https://open.spotify.com/artist/5GsXRkwr74MAPYBjrgUT02"
-        }
-      ],
-      "duration_ms": 236000,
-      "name": "PAPARAZZI",
-      "url": "https://open.spotify.com/track/67cKUqNk98NmuwAhJQS83I"
     },
     {
       "added_at": "2026-10-30 04:01:26",
@@ -809,46 +1009,6 @@
       "url": "https://open.spotify.com/track/70jHr7J04Phv1wmf4dajCr"
     },
     {
-      "added_at": "2026-11-13 05:01:48",
-      "album": {
-        "name": "SANCTUARY",
-        "url": "https://open.spotify.com/album/3pna4izltUzZe477nEKBxx"
-      },
-      "artists": [
-        {
-          "name": "Ravenscoon",
-          "url": "https://open.spotify.com/artist/7vfvYuEyJbh1Tf3QlOTAmZ"
-        },
-        {
-          "name": "Emurse",
-          "url": "https://open.spotify.com/artist/3tpz0jU6HSLJH7IxrAb9T4"
-        },
-        {
-          "name": "Devilish Trio",
-          "url": "https://open.spotify.com/artist/45brkGrBxvV5pxj8eiImiF"
-        }
-      ],
-      "duration_ms": 248888,
-      "name": "SEE ME AGAIN",
-      "url": "https://open.spotify.com/track/0Ji7c9DcSDN6fbZQ4tBYoP"
-    },
-    {
-      "added_at": "2026-11-06 10:03:38",
-      "album": {
-        "name": "DANCE DISRUPTOR",
-        "url": "https://open.spotify.com/album/0oz0f2csE01RZJU4NfEB4J"
-      },
-      "artists": [
-        {
-          "name": "Pirapus",
-          "url": "https://open.spotify.com/artist/7KgEOoJ0CawH7NOaLe34Qe"
-        }
-      ],
-      "duration_ms": 237510,
-      "name": "AVENUES",
-      "url": "https://open.spotify.com/track/6MjhoglMGvyrMp7ddeudwU"
-    },
-    {
       "added_at": "2026-11-20 05:01:54",
       "album": {
         "name": "Hear The Horns (Persian March)",
@@ -867,26 +1027,6 @@
       "duration_ms": 240000,
       "name": "Hear The Horns (Persian March)",
       "url": "https://open.spotify.com/track/2xxPqizW7f19XOk9QooPBE"
-    },
-    {
-      "added_at": "2026-11-13 05:01:48",
-      "album": {
-        "name": "Bounce FM",
-        "url": "https://open.spotify.com/album/0d7nVKGRfBSdXeW4TAMQ6Y"
-      },
-      "artists": [
-        {
-          "name": "Moody Good",
-          "url": "https://open.spotify.com/artist/3EN8pUGJtYWutzf2fUxrDH"
-        },
-        {
-          "name": "Dr. Ush\u016bu",
-          "url": "https://open.spotify.com/artist/5UCxi2O9gdyXj7fNgQE9xR"
-        }
-      ],
-      "duration_ms": 265714,
-      "name": "Bounce FM",
-      "url": "https://open.spotify.com/track/3TCkKDvs4C2ZFhZ9bu6b5K"
     },
     {
       "added_at": "2026-10-09 04:02:04",
@@ -1277,26 +1417,6 @@
       "url": "https://open.spotify.com/track/0im0RIk0Wc8vzsTRMPoK7U"
     },
     {
-      "added_at": "2026-11-06 10:03:38",
-      "album": {
-        "name": "Split Signal",
-        "url": "https://open.spotify.com/album/2fOopypzh9Jm4aPX1Vf5ZP"
-      },
-      "artists": [
-        {
-          "name": "Habstrakt",
-          "url": "https://open.spotify.com/artist/1YYJxpOXYk1z1WtqdeLMkn"
-        },
-        {
-          "name": "Nostalgix",
-          "url": "https://open.spotify.com/artist/6CarTAUaWnQb6bp7yjP0Zz"
-        }
-      ],
-      "duration_ms": 179555,
-      "name": "Split Signal",
-      "url": "https://open.spotify.com/track/1QLPvlwhqNhoEtybsYuO79"
-    },
-    {
       "added_at": "2026-10-30 04:01:26",
       "album": {
         "name": "EARTHQUAKE",
@@ -1365,26 +1485,6 @@
       "url": "https://open.spotify.com/track/3BN8ZvwgmKKr6GWAzYmzxK"
     },
     {
-      "added_at": "2026-10-09 04:12:00",
-      "album": {
-        "name": "HARDCORE DIVA",
-        "url": "https://open.spotify.com/album/2Fin9olY1bjzCciF2KccCr"
-      },
-      "artists": [
-        {
-          "name": "ISOxo",
-          "url": "https://open.spotify.com/artist/4zVCMnjw54nkhGHU4e1Pav"
-        },
-        {
-          "name": "Madeon",
-          "url": "https://open.spotify.com/artist/4pb4rqWSoGUgxm63xmJ8xc"
-        }
-      ],
-      "duration_ms": 198400,
-      "name": "MOLLY TALK",
-      "url": "https://open.spotify.com/track/64zclJhMujuU4lzEUTelQo"
-    },
-    {
       "added_at": "2026-10-16 04:01:59",
       "album": {
         "name": "The Power",
@@ -1441,30 +1541,6 @@
       "url": "https://open.spotify.com/track/3jDXVV12qJ0sZB3Ixp3srB"
     },
     {
-      "added_at": "2026-10-16 04:01:59",
-      "album": {
-        "name": "Just Smoak It.",
-        "url": "https://open.spotify.com/album/3uWuqBtNbL4JfquLzhRm8Q"
-      },
-      "artists": [
-        {
-          "name": "Smoakland",
-          "url": "https://open.spotify.com/artist/6409kgOB4tZEkNZci6BiUs"
-        },
-        {
-          "name": "Pretty Sweet",
-          "url": "https://open.spotify.com/artist/1tGxccjxxG3IlNwSs2x8eX"
-        },
-        {
-          "name": "Era Harris",
-          "url": "https://open.spotify.com/artist/0LblmjSaHxJvyBMDCWLr3f"
-        }
-      ],
-      "duration_ms": 143496,
-      "name": "Just Smoak It.",
-      "url": "https://open.spotify.com/track/2nLpOEAtQ0WpqLvJZrOPN0"
-    },
-    {
       "added_at": "2026-10-02 04:02:51",
       "album": {
         "name": "Loosen Up",
@@ -1517,46 +1593,6 @@
       "url": "https://open.spotify.com/track/6p0UeENf3kkdW6Gxwp4erX"
     },
     {
-      "added_at": "2026-10-09 04:02:04",
-      "album": {
-        "name": "Insanity",
-        "url": "https://open.spotify.com/album/3K4Tpg7rhiJoLjjiHCjkii"
-      },
-      "artists": [
-        {
-          "name": "Virtual Riot",
-          "url": "https://open.spotify.com/artist/4FXGRMSHh2JjHxVwS8dhH1"
-        },
-        {
-          "name": "Whales",
-          "url": "https://open.spotify.com/artist/5zId1SmYy46E9v2KQsSTFR"
-        }
-      ],
-      "duration_ms": 222827,
-      "name": "Insanity",
-      "url": "https://open.spotify.com/track/3du1ULb91ZeCuAnEet30Z0"
-    },
-    {
-      "added_at": "2026-10-02 04:02:51",
-      "album": {
-        "name": "True Killers",
-        "url": "https://open.spotify.com/album/3zxiqAY7Q2xxxbCK03mYIo"
-      },
-      "artists": [
-        {
-          "name": "Excision",
-          "url": "https://open.spotify.com/artist/5FKchcZpQOkqFvXBj1aCvb"
-        },
-        {
-          "name": "Space Laces",
-          "url": "https://open.spotify.com/artist/37PZXblQTqpEWGdjctNcGP"
-        }
-      ],
-      "duration_ms": 224000,
-      "name": "True Killers",
-      "url": "https://open.spotify.com/track/1AWhg4oDF4SIERk3KKoZCq"
-    },
-    {
       "added_at": "2026-10-02 04:02:51",
       "album": {
         "name": "DIS FUNCTION",
@@ -1577,26 +1613,6 @@
       "url": "https://open.spotify.com/track/6tGqADF1MUkCEwHbY6EKCr"
     },
     {
-      "added_at": "2026-09-25 04:02:58",
-      "album": {
-        "name": "Shakin' TT's",
-        "url": "https://open.spotify.com/album/0uTyKCh6g3HiWKWpkp9MUe"
-      },
-      "artists": [
-        {
-          "name": "Smoakland",
-          "url": "https://open.spotify.com/artist/6409kgOB4tZEkNZci6BiUs"
-        },
-        {
-          "name": "SubDocta",
-          "url": "https://open.spotify.com/artist/2fRdiG5FNFFs4OjG7p6yxk"
-        }
-      ],
-      "duration_ms": 212248,
-      "name": "Shakin' TT's",
-      "url": "https://open.spotify.com/track/6wklSi0rxnEOT7XYWPqSu9"
-    },
-    {
       "added_at": "2026-09-11 04:02:00",
       "album": {
         "name": "Scary Monsters & Nice Sprites (PhaseOne Remake)",
@@ -1611,30 +1627,6 @@
       "duration_ms": 185142,
       "name": "Scary Monsters & Nice Sprites (PhaseOne Remake)",
       "url": "https://open.spotify.com/track/7e2zNm90ULXbzAm1NXfbac"
-    },
-    {
-      "added_at": "2026-10-09 04:02:04",
-      "album": {
-        "name": "Keep It Live",
-        "url": "https://open.spotify.com/album/6wMAe5FJnYIxnmNMYLXX6W"
-      },
-      "artists": [
-        {
-          "name": "Big Gigantic",
-          "url": "https://open.spotify.com/artist/7o7mC95EDbJKTcPAAs8C3r"
-        },
-        {
-          "name": "Steller",
-          "url": "https://open.spotify.com/artist/7fNu9x4iV166BQmQQKOmXl"
-        },
-        {
-          "name": "The Palmer Squares",
-          "url": "https://open.spotify.com/artist/0W7bHqLjZ2UVlUSEWSMTXZ"
-        }
-      ],
-      "duration_ms": 200725,
-      "name": "Keep It Live",
-      "url": "https://open.spotify.com/track/66MX2l5x6JSaj7Ag3lhx3R"
     },
     {
       "added_at": "2026-09-11 04:02:00",
@@ -1763,26 +1755,6 @@
       "duration_ms": 171428,
       "name": "World Away - GorillaT Remix",
       "url": "https://open.spotify.com/track/4goygFQQW67Jfg83OhGsol"
-    },
-    {
-      "added_at": "2026-08-21 04:02:23",
-      "album": {
-        "name": "No Air",
-        "url": "https://open.spotify.com/album/2VFS1Gyx1f9abu19Nf7kRd"
-      },
-      "artists": [
-        {
-          "name": "NGHTMRE",
-          "url": "https://open.spotify.com/artist/76M2Ekj8bG8W7X2nbx2CpF"
-        },
-        {
-          "name": "Jordin Sparks",
-          "url": "https://open.spotify.com/artist/2AQjGvtT0pFYfxR3neFcvz"
-        }
-      ],
-      "duration_ms": 197241,
-      "name": "No Air",
-      "url": "https://open.spotify.com/track/5MHzqBhWNta6P2jqws2CbA"
     },
     {
       "added_at": "2026-08-28 04:02:39",

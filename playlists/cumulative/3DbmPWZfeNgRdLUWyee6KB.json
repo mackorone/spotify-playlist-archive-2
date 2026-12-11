@@ -13759,6 +13759,24 @@
     },
     {
       "album": {
+        "name": "It's Alright Even If",
+        "url": "https://open.spotify.com/album/5vK1cQsAr0zNLAcnfdSDVS"
+      },
+      "artists": [
+        {
+          "name": "David Monni",
+          "url": "https://open.spotify.com/artist/0yL1F00rnkzQbRlb4FBmRx"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236233,
+      "name": "It's Alright Even If",
+      "url": "https://open.spotify.com/track/4zqgAxKsae14N9Nv2huK2d"
+    },
+    {
+      "album": {
         "name": "It's Around Us",
         "url": "https://open.spotify.com/album/0TL8jDhLFhTEp8PMghFsiv"
       },

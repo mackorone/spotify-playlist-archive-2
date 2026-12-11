@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 8432,
+  "num_followers": 8435,
   "original_name": "This Is Funeral For A Friend",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAABjil7reaXr41u31b76xp/p",
+  "snapshot_id": "axiaAAAAAACinOeqlHXeOWR0UDFnRyGA",
   "tracks": [
     {
       "added_at": null,
@@ -123,6 +123,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Your History Is Mine: 2002-2009",
+        "url": "https://open.spotify.com/album/7eLjvOgusZTUPHeg35TUwe"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 222320,
+      "name": "10.45 Amsterdam Conversations",
+      "url": "https://open.spotify.com/track/47VKk5QlhRMXdNzn5K4SBz"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Hours",
         "url": "https://open.spotify.com/album/6ehpQ6J2cx9nlge4GlJcJ7"
       },
@@ -219,6 +235,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/4CF5iDzxarsfbhBqc8ZcdH"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 220573,
+      "name": "The Diary",
+      "url": "https://open.spotify.com/track/47KSg94NVnpiPBKHV5IiDO"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Your History Is Mine: 2002-2009",
         "url": "https://open.spotify.com/album/7eLjvOgusZTUPHeg35TUwe"
       },
@@ -247,6 +279,38 @@
       "duration_ms": 210613,
       "name": "Recovery",
       "url": "https://open.spotify.com/track/5Xf3jkF3S5IB2u29aSLKjf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Casually Dressed And Deep In Conversation",
+        "url": "https://open.spotify.com/album/2bYoFP0paBuoznlUnAHYv0"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 215266,
+      "name": "She Drove Me to Daytime Television",
+      "url": "https://open.spotify.com/track/6v1iCqLDznDBwjDkP2tCt8"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tales Don't Tell Themselves",
+        "url": "https://open.spotify.com/album/4CF5iDzxarsfbhBqc8ZcdH"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 206800,
+      "name": "All Hands on Deck, Pt. 1: Raise the Sail",
+      "url": "https://open.spotify.com/track/69OUP9n8fk8Y6bmHeSGHQB"
     },
     {
       "added_at": null,
@@ -363,22 +427,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chapter and Verse (Bonus Track Version)",
-        "url": "https://open.spotify.com/album/08yfDfdvG31NTTmsDROzBA"
-      },
-      "artists": [
-        {
-          "name": "Funeral For A Friend",
-          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
-        }
-      ],
-      "duration_ms": 223626,
-      "name": "1%",
-      "url": "https://open.spotify.com/track/70LOIlDOCvCgkJdlAjTiBI"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Juneau",
         "url": "https://open.spotify.com/album/7vmCr91Hlwofzj7tVZqg81"
       },
@@ -391,6 +439,38 @@
       "duration_ms": 172866,
       "name": "Kiss And Makeup (All Bets Are Off) - Radio One Rock Show",
       "url": "https://open.spotify.com/track/0kW8jLewouNxnXogAJAG7Q"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Your History Is Mine: 2002-2009",
+        "url": "https://open.spotify.com/album/7eLjvOgusZTUPHeg35TUwe"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 164866,
+      "name": "No Honour Among Thieves",
+      "url": "https://open.spotify.com/track/4ALq38AjjMixTna7WTidZn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Conduit",
+        "url": "https://open.spotify.com/album/3fk1CkRCk9fCkbt5YHRGnl"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 165573,
+      "name": "Best Friends and Hospital Beds",
+      "url": "https://open.spotify.com/track/4xDN8GRBtJ4CKuzfvskvQ8"
     },
     {
       "added_at": null,
@@ -411,8 +491,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Streetcar",
-        "url": "https://open.spotify.com/album/5lKrUDYLVWkzPxeDs48x5o"
+        "name": "Chapter and Verse (Bonus Track Version)",
+        "url": "https://open.spotify.com/album/08yfDfdvG31NTTmsDROzBA"
       },
       "artists": [
         {
@@ -420,15 +500,15 @@
           "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
         }
       ],
-      "duration_ms": 169626,
-      "name": "Lazarus (In the Wilderness)",
-      "url": "https://open.spotify.com/track/0QKkv1YGBqWAw4VzjzC1X0"
+      "duration_ms": 223626,
+      "name": "1%",
+      "url": "https://open.spotify.com/track/70LOIlDOCvCgkJdlAjTiBI"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Welcome Home Armageddon (Deluxe Version)",
-        "url": "https://open.spotify.com/album/2ObWkJiimQOByPUb7AzYY4"
+        "name": "Your History Is Mine: 2002-2009",
+        "url": "https://open.spotify.com/album/7eLjvOgusZTUPHeg35TUwe"
       },
       "artists": [
         {
@@ -436,9 +516,9 @@
           "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
         }
       ],
-      "duration_ms": 209666,
-      "name": "Broken Foundation",
-      "url": "https://open.spotify.com/track/6PO156FelDyqyknNMq1T1z"
+      "duration_ms": 151173,
+      "name": "Wrench",
+      "url": "https://open.spotify.com/track/3pMrnjdNTIcT5thhMVazS5"
     },
     {
       "added_at": null,
@@ -459,6 +539,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Welcome Home Armageddon (Deluxe Version)",
+        "url": "https://open.spotify.com/album/2ObWkJiimQOByPUb7AzYY4"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 209666,
+      "name": "Broken Foundation",
+      "url": "https://open.spotify.com/track/6PO156FelDyqyknNMq1T1z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Streetcar",
+        "url": "https://open.spotify.com/album/5lKrUDYLVWkzPxeDs48x5o"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 169626,
+      "name": "Lazarus (In the Wilderness)",
+      "url": "https://open.spotify.com/track/0QKkv1YGBqWAw4VzjzC1X0"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Escape Artists Never Die (EW283CD)",
         "url": "https://open.spotify.com/album/0hIICy37k8CO37mIuPbDkH"
       },
@@ -471,38 +583,6 @@
       "duration_ms": 158373,
       "name": "10 Scene Points to the Winner",
       "url": "https://open.spotify.com/track/0xZ6LaCRWAs3IZiLEmR1c5"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Young And Defenceless EP",
-        "url": "https://open.spotify.com/album/4xtPw47mQoYkayIXpT3d89"
-      },
-      "artists": [
-        {
-          "name": "Funeral For A Friend",
-          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
-        }
-      ],
-      "duration_ms": 205733,
-      "name": "Serpents in Solitude",
-      "url": "https://open.spotify.com/track/2v79Ji3CqxYQ5NpgdGC7qh"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Welcome Home Armageddon (Deluxe Version)",
-        "url": "https://open.spotify.com/album/2ObWkJiimQOByPUb7AzYY4"
-      },
-      "artists": [
-        {
-          "name": "Funeral For A Friend",
-          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
-        }
-      ],
-      "duration_ms": 217373,
-      "name": "Aftertaste",
-      "url": "https://open.spotify.com/track/64WTjCulN3svPjeVgujYsb"
     },
     {
       "added_at": null,
@@ -523,8 +603,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Monsters",
-        "url": "https://open.spotify.com/album/4pZcafB8p6eH2p5cs8ZaW4"
+        "name": "Welcome Home Armageddon (Deluxe Version)",
+        "url": "https://open.spotify.com/album/2ObWkJiimQOByPUb7AzYY4"
       },
       "artists": [
         {
@@ -532,9 +612,73 @@
           "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
         }
       ],
-      "duration_ms": 264720,
-      "name": "Sunday Bloody Sunday",
-      "url": "https://open.spotify.com/track/686ZsEtJzTwS9cDcrQkoBQ"
+      "duration_ms": 217373,
+      "name": "Aftertaste",
+      "url": "https://open.spotify.com/track/64WTjCulN3svPjeVgujYsb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Between Order and Model",
+        "url": "https://open.spotify.com/album/09pyNkO8GT3vvGgiIJEiDU"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 142128,
+      "name": "The Art of American Football",
+      "url": "https://open.spotify.com/track/5jAbXsbYk7ZufSShbIWyym"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Young And Defenceless EP",
+        "url": "https://open.spotify.com/album/4xtPw47mQoYkayIXpT3d89"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 205733,
+      "name": "Serpents in Solitude",
+      "url": "https://open.spotify.com/track/2v79Ji3CqxYQ5NpgdGC7qh"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Conduit",
+        "url": "https://open.spotify.com/album/3fk1CkRCk9fCkbt5YHRGnl"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 137906,
+      "name": "Conduit",
+      "url": "https://open.spotify.com/track/7zbgfKuAZDah3JcjJLTIqd"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Welcome Home Armageddon (Deluxe Version)",
+        "url": "https://open.spotify.com/album/2ObWkJiimQOByPUb7AzYY4"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 209346,
+      "name": "Damned If You Do, Dead If You Don't",
+      "url": "https://open.spotify.com/track/3Uzu6CiAddGPdV6dxCxoWC"
     },
     {
       "added_at": null,
@@ -555,6 +699,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Monsters",
+        "url": "https://open.spotify.com/album/4pZcafB8p6eH2p5cs8ZaW4"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 264720,
+      "name": "Sunday Bloody Sunday",
+      "url": "https://open.spotify.com/track/686ZsEtJzTwS9cDcrQkoBQ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Conduit",
         "url": "https://open.spotify.com/album/3fk1CkRCk9fCkbt5YHRGnl"
       },
@@ -571,6 +731,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Between Order and Model",
+        "url": "https://open.spotify.com/album/09pyNkO8GT3vvGgiIJEiDU"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 222844,
+      "name": "Juno",
+      "url": "https://open.spotify.com/track/2UDhqlhFbCKRlRhRNGBxFT"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Memory and Humanity",
         "url": "https://open.spotify.com/album/40lhp9rQ2PHckeczn15xuP"
       },
@@ -583,6 +759,38 @@
       "duration_ms": 214240,
       "name": "Beneath the Burning Tree",
       "url": "https://open.spotify.com/track/5wsw7wzq89oQLc6nzSXbEJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Chapter and Verse (Bonus Track Version)",
+        "url": "https://open.spotify.com/album/08yfDfdvG31NTTmsDROzBA"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 158360,
+      "name": "You've Got A Bad Case Of The Religions",
+      "url": "https://open.spotify.com/track/5ioXaKBEbaoXK5uAH5ipA3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Memory and Humanity",
+        "url": "https://open.spotify.com/album/40lhp9rQ2PHckeczn15xuP"
+      },
+      "artists": [
+        {
+          "name": "Funeral For A Friend",
+          "url": "https://open.spotify.com/artist/4AbDWrmJPSOeIbT2Ou60ik"
+        }
+      ],
+      "duration_ms": 264493,
+      "name": "Waterfront Dance Club",
+      "url": "https://open.spotify.com/track/4iWVLNcfik1T1OxfLG7KEx"
     },
     {
       "added_at": null,

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "New music from your favorite women.  Cover: Jastin Martin",
+  "description": "New music from your favorite women.  Cover: Qui",
   "name": "Queen",
   "tracks": [
     {
@@ -52,7 +52,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 259066,
       "name": "'Til We Meet Again",
       "url": "https://open.spotify.com/track/3d9Bq1knalWiwoTjkMwISL"
@@ -2122,7 +2122,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 162023,
       "name": "Body",
       "url": "https://open.spotify.com/track/6qoZAmXo12RLxqy829tiJm"
@@ -2900,7 +2900,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160869,
       "name": "Catch Me (Before It's Too Late) - Acoustic Instrumental",
       "url": "https://open.spotify.com/track/2LnZgJfzEULE4jbbT12DI1"
@@ -3296,6 +3296,28 @@
       "duration_ms": 192000,
       "name": "Come Home",
       "url": "https://open.spotify.com/track/3s1s0R29XccW507Vjxoqlu"
+    },
+    {
+      "album": {
+        "name": "Come Inside",
+        "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "TheARTI$t",
+          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173760,
+      "name": "Come Inside",
+      "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
     },
     {
       "album": {
@@ -5081,6 +5103,24 @@
     },
     {
       "album": {
+        "name": "Soundtrack de la vie",
+        "url": "https://open.spotify.com/album/0JyahBHXnmrEQbrGwNwm3V"
+      },
+      "artists": [
+        {
+          "name": "Chrystel",
+          "url": "https://open.spotify.com/artist/256du56ykQ0aoQBdKFCDH0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 86935,
+      "name": "Everybody",
+      "url": "https://open.spotify.com/track/4qEUAEtoj67vy2VoflR6CJ"
+    },
+    {
+      "album": {
         "name": "blue water road",
         "url": "https://open.spotify.com/album/2WfV3cpI2BUuIxMISh9nqF"
       },
@@ -5244,7 +5284,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 141176,
       "name": "Fair Exchange",
       "url": "https://open.spotify.com/track/6w7R8Ki7x3X4GxpHNS5IPf"
@@ -8558,7 +8598,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 226840,
       "name": "It Would Be",
       "url": "https://open.spotify.com/track/7FOHuxnnNpNoB0t8BhTV0I"
@@ -10272,7 +10312,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154809,
       "name": "Missing U",
       "url": "https://open.spotify.com/track/0agEB0xxyWYZFkXptUcOQI"
@@ -10362,7 +10402,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 145564,
       "name": "Money",
       "url": "https://open.spotify.com/track/3HO0z1sdSZCTJ7LGjnCpLq"
@@ -11921,6 +11961,24 @@
     },
     {
       "album": {
+        "name": "Kehlani, Live from Blue Note LA",
+        "url": "https://open.spotify.com/album/5ZWFw0A5o2EulZXe8wy8Kd"
+      },
+      "artists": [
+        {
+          "name": "Kehlani",
+          "url": "https://open.spotify.com/artist/0cGUm45nv7Z6M6qdXYQGTX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 372046,
+      "name": "Out The Window - Live from Blue Note LA",
+      "url": "https://open.spotify.com/track/7GNJ9UkXiSgviAu6KzZere"
+    },
+    {
+      "album": {
         "name": "Outside",
         "url": "https://open.spotify.com/album/4oNiVZ9G3qyfQYLYU48w10"
       },
@@ -11976,6 +12034,24 @@
       "duration_ms": 242256,
       "name": "Over and Over",
       "url": "https://open.spotify.com/track/1nxrZb6CTpxdajFn2NhpQx"
+    },
+    {
+      "album": {
+        "name": "7 months later...",
+        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151124,
+      "name": "overcast",
+      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
     },
     {
       "album": {
@@ -12520,7 +12596,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160615,
       "name": "Pretty Ain't Perfect",
       "url": "https://open.spotify.com/track/1IkXZEIgyc7v1MYKn8mdtz"
@@ -14910,7 +14986,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 213283,
       "name": "Still",
       "url": "https://open.spotify.com/track/0Ntgg91du8iTGOobonADUu"
@@ -17302,7 +17378,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180000,
       "name": "Westside",
       "url": "https://open.spotify.com/track/5oI9TTtpWU1bxS7COtNy9r"

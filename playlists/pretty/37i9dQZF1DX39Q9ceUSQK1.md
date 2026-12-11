@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX39Q9ceUSQK1.md) - [plain]
 
 > Nieuwe alternative & rock releases\. Cover: Honey I'm Home
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,369 likes - 100 songs - 5 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,371 likes - 100 songs - 5 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX39Q9ceUSQK1.md) - [plain]
 | 99 | [Seriously](https://open.spotify.com/track/3dZTrUqLpivFUkSuIpSoyb) | [Editors](https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI) | [Seriously](https://open.spotify.com/album/6rE9QBWb6TtCjz13ipuwVv) | 4:09 |
 | 100 | [Wilson's At The Door](https://open.spotify.com/track/1rcneJH2JD4t2dzkEJApxy) | [Wilson A.](https://open.spotify.com/artist/5brK3zQCrbjQMdfAaiwlL2) | [Wilson's At The Door](https://open.spotify.com/album/3OJPJSRiZ23PRvW0XG5Gd6) | 2:25 |
 
-Snapshot ID: `AAAAAICpDCtGXzU7u9bGIkEGPMXmekn/`
+Snapshot ID: `AAAAADPgiaclrRQ7RuyxA/2RTiuIPl88`

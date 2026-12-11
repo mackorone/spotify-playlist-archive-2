@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-11-02",
-  "description": "pearl of the week \u2728NATHALIA\u2728",
+  "description": "pearl of the week \u2728Don Toliver\u2728",
   "name": "Oyster",
   "tracks": [
     {
@@ -5501,6 +5501,24 @@
     },
     {
       "album": {
+        "name": "Karmic Fuse Box EP",
+        "url": "https://open.spotify.com/album/3lEtwaYF21HN5CQpyWTshp"
+      },
+      "artists": [
+        {
+          "name": "Bertolucci Jr",
+          "url": "https://open.spotify.com/artist/3wTT0TyvK2lhWq60yGrtzr"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 291819,
+      "name": "Blessed are We",
+      "url": "https://open.spotify.com/track/3DudqXffJhjKYf6MAyDqf7"
+    },
+    {
+      "album": {
         "name": "blessing me (feat. Kali Uchis) (remix)",
         "url": "https://open.spotify.com/album/645zTMEqAie03KrgBvhJxa"
       },
@@ -5840,7 +5858,7 @@
       ],
       "date_added": "2026-05-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 245452,
       "name": "blue+green",
       "url": "https://open.spotify.com/track/7cLHzL62KYEIDvqhmml7fx"
@@ -8618,7 +8636,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 123000,
       "name": "CITY BOY",
       "url": "https://open.spotify.com/track/77jsGvu5t2fr2r9RypWUFO"
@@ -13296,7 +13314,7 @@
       ],
       "date_added": "2026-04-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 256266,
       "name": "Eleanor's Escape",
       "url": "https://open.spotify.com/track/21LcmaUSmbrzdxqHUEhi8B"
@@ -23047,6 +23065,24 @@
     },
     {
       "album": {
+        "name": "In Aikulla",
+        "url": "https://open.spotify.com/album/3HKcU3d6L8z9OWIj53Zews"
+      },
+      "artists": [
+        {
+          "name": "Croatian Amor",
+          "url": "https://open.spotify.com/artist/67QjO1hSxmYnra5p51qjig"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218536,
+      "name": "In Aikulla",
+      "url": "https://open.spotify.com/track/33x7po53G7YLUM9mrMkeSo"
+    },
+    {
+      "album": {
         "name": "in heaven",
         "url": "https://open.spotify.com/album/1H2sEfR1sXPiAv3t7T0HsB"
       },
@@ -25440,7 +25476,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151607,
       "name": "lao wai",
       "url": "https://open.spotify.com/track/1Kz4kdsoG9XqZReNL3RWZ4"
@@ -31319,6 +31355,28 @@
     },
     {
       "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Ye",
+          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231940,
+      "name": "NEW LIFE (feat. Ye)",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT"
+    },
+    {
+      "album": {
         "name": "New Light",
         "url": "https://open.spotify.com/album/5YUbjgU5aKndFo4wIcT5rn"
       },
@@ -31682,7 +31740,7 @@
       ],
       "date_added": "2026-06-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 139303,
       "name": "niu bi",
       "url": "https://open.spotify.com/track/30rghBUS6FM25ojA0G5Htm"
@@ -33386,6 +33444,36 @@
       "duration_ms": 197960,
       "name": "Only Wit U",
       "url": "https://open.spotify.com/track/3aQaxtRXSnUP30wnecYsl8"
+    },
+    {
+      "album": {
+        "name": "ONONON (Aasthma Remix)",
+        "url": "https://open.spotify.com/album/1XMyO8qzpeUtf7KGWYrBbK"
+      },
+      "artists": [
+        {
+          "name": "Dandelion",
+          "url": "https://open.spotify.com/artist/4q4PCOVbaLoCD4C3iBLs3c"
+        },
+        {
+          "name": "Aasthma",
+          "url": "https://open.spotify.com/artist/0oWDC2Rq9mbNIzMxoRpdoc"
+        },
+        {
+          "name": "Peder Mannerfelt",
+          "url": "https://open.spotify.com/artist/3IuyAl5gMAvYhn0VjRzC1g"
+        },
+        {
+          "name": "Grindvik",
+          "url": "https://open.spotify.com/artist/3Wbd2KTQchnWgoc5jkbFCu"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 292554,
+      "name": "ONONON - Aasthma Remix",
+      "url": "https://open.spotify.com/track/3GoutMbDh4hWk8gmorKdDL"
     },
     {
       "album": {
@@ -38504,7 +38592,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153625,
       "name": "Savage Love",
       "url": "https://open.spotify.com/track/6L6fIEJZx5yAGmxD3OPthh"
@@ -42640,7 +42728,7 @@
       ],
       "date_added": "2026-04-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 173433,
       "name": "STORM II",
       "url": "https://open.spotify.com/track/0FZd4IaxB12sUTKSUUGwWq"
@@ -43091,6 +43179,24 @@
     },
     {
       "album": {
+        "name": "marras",
+        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
+      },
+      "artists": [
+        {
+          "name": "finnj\u00e4vel",
+          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207718,
+      "name": "summer's over",
+      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
+    },
+    {
+      "album": {
         "name": "Summertime / Can't Stop",
         "url": "https://open.spotify.com/album/34FVW2V09s0IXrcgjx1AmG"
       },
@@ -43428,6 +43534,28 @@
       "duration_ms": 87000,
       "name": "Surface",
       "url": "https://open.spotify.com/track/6IXXt8w0QHyD6D3YI0mqE1"
+    },
+    {
+      "album": {
+        "name": "Surreal",
+        "url": "https://open.spotify.com/album/7xvpFo5XEShjQQsZGdav2o"
+      },
+      "artists": [
+        {
+          "name": "Jasper Tygner",
+          "url": "https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh"
+        },
+        {
+          "name": "Megra",
+          "url": "https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214285,
+      "name": "Surreal",
+      "url": "https://open.spotify.com/track/15BFwNsXfRmJyLMdzMiZlu"
     },
     {
       "album": {

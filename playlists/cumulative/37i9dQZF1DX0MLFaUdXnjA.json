@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-04-26",
-  "description": "Sit back and relax to the chillest pop.  Cover: Lana Del Rey",
+  "description": "Sit back and relax to the chillest pop.  Cover: Sarah Lola",
   "name": "Chill Pop",
   "tracks": [
     {
@@ -13266,7 +13266,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 141497,
       "name": "Even Roses Die",
       "url": "https://open.spotify.com/track/7boIu5FtLrXwEpkkU3t9Gw"
@@ -14692,6 +14692,24 @@
       "duration_ms": 152317,
       "name": "Feels Like",
       "url": "https://open.spotify.com/track/5AsUMMM0euIPrmRrLfb7ly"
+    },
+    {
+      "album": {
+        "name": "makes me wonder",
+        "url": "https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib"
+      },
+      "artists": [
+        {
+          "name": "dee holt",
+          "url": "https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191489,
+      "name": "feels like home",
+      "url": "https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN"
     },
     {
       "album": {
@@ -24457,6 +24475,24 @@
     },
     {
       "album": {
+        "name": "Know You Now",
+        "url": "https://open.spotify.com/album/5u0oKPb50L6AODrNjiyLLR"
+      },
+      "artists": [
+        {
+          "name": "Carol Ades",
+          "url": "https://open.spotify.com/artist/3WuoKYR1zeLGxR29c53Vdr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261770,
+      "name": "Know You Now",
+      "url": "https://open.spotify.com/track/6jX2jM91Kw2Ltx0HBOoYxG"
+    },
+    {
+      "album": {
         "name": "KODACHROMATIC",
         "url": "https://open.spotify.com/album/0SmsDmuBvapjk6uVgh5zVa"
       },
@@ -29348,6 +29384,24 @@
       "duration_ms": 208549,
       "name": "Missing You",
       "url": "https://open.spotify.com/track/3tTvqSzvPjjWu1MZB8eL0p"
+    },
+    {
+      "album": {
+        "name": "Love Before Loss",
+        "url": "https://open.spotify.com/album/7AkgMVrO4VEi8iqIKrv6AL"
+      },
+      "artists": [
+        {
+          "name": "Sarah Lola",
+          "url": "https://open.spotify.com/artist/1BLuDhATwVggi6ciHsgNNe"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163319,
+      "name": "Missing You",
+      "url": "https://open.spotify.com/track/7xTdAjTny3OdzBKUHE6Yer"
     },
     {
       "album": {
@@ -42534,7 +42588,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214778,
       "name": "Sunflower",
       "url": "https://open.spotify.com/track/7hKd8osKVrmehhIx1FP6Lz"
@@ -42660,7 +42714,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 146217,
       "name": "Super Superficial",
       "url": "https://open.spotify.com/track/04Dkv6Mde5HWHPiH4hdtfN"
@@ -51225,6 +51279,24 @@
     },
     {
       "album": {
+        "name": "world apart",
+        "url": "https://open.spotify.com/album/1XDzsSEMlSfLdAOjGOVqxY"
+      },
+      "artists": [
+        {
+          "name": "Hudson Stone",
+          "url": "https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183511,
+      "name": "world apart",
+      "url": "https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV"
+    },
+    {
+      "album": {
         "name": "Worlds Collide (Inspired by Arcane League of Legends)",
         "url": "https://open.spotify.com/album/0kEn5uReYi5megeo5W3IeC"
       },
@@ -51558,7 +51630,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169278,
       "name": "You and I",
       "url": "https://open.spotify.com/track/3veAtMxHWM7SbZOXfJ142t"

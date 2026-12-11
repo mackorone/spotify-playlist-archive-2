@@ -2,7 +2,7 @@
 
 ### [Latest Tamil](https://open.spotify.com/playlist/37i9dQZF1DWVo4cdnikh7Z)
 
-> New Music from Kollywood.<br/>Cover : Scene
+> New Music from Kollywood.<br/>Cover : Purushan
 
 2,869 songs - 7 day 2 hr 51 min
 

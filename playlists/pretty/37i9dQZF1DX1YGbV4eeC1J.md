@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YGbV4eeC1J.md) - [plain]
 
 > What is your love language? Say it in Swahili\.  Cover: Nandy
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,273 likes - 60 songs - 3 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,297 likes - 60 songs - 3 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Natulizana](https://open.spotify.com/track/5JVCPxHDsOBbTn9lw0yhP1) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod) | [Natulizana](https://open.spotify.com/album/3rqu6ac3lZYgzvLdYWq6Tg) | 4:26 |
-| 2 | [My Love](https://open.spotify.com/track/4AlAnCEFRGkEce5Cm0gbJq) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3), [Bobby V.](https://open.spotify.com/artist/4HgF4KnohByNElYid7iCNb) | [911](https://open.spotify.com/album/2GbjisCZ2WprELtU0wTp2o) | 2:41 |
+| 2 | [My Love](https://open.spotify.com/track/4AlAnCEFRGkEce5Cm0gbJq) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3), [Bobby V.](https://open.spotify.com/artist/4HgF4KnohByNElYid7iCNb) | [911](https://open.spotify.com/album/2GbjisCZ2WprELtU0wTp2o) | 2:42 |
 | 3 | [Malaika](https://open.spotify.com/track/4pDrRoXNJ89IcAVzYLlNkn) | [Mbosso](https://open.spotify.com/artist/2aD5NzVGvpZmoMKu07M6Sa), [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3), [S2kizzy](https://open.spotify.com/artist/3qnWVd92pqdPqRk7GGnuMc) | [Malaika](https://open.spotify.com/album/0ncMgAh9d9EphTcCTSYVqK) | 3:21 |
 | 4 | [I Choose You \(feat\. Jovial\)](https://open.spotify.com/track/4QXLr3G3YXUzyTIoDTTgpe) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj), [Jovial](https://open.spotify.com/artist/2iULDphri5hyIfw6Z1HhcH) | [The Real King Of The East](https://open.spotify.com/album/0Y8Ypi9J7BAyPoilrtoAEc) | 3:06 |
 | 5 | [I Do](https://open.spotify.com/track/6Jwiz7dPghIJ09mx7CkBf0) | [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL), [Ya Levis](https://open.spotify.com/artist/45oFvHE9QZYC1vn5pVCDlu) | [31](https://open.spotify.com/album/3zNp3g5kEnRMrhAoxg2qhs) | 2:59 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YGbV4eeC1J.md) - [plain]
 | 59 | [Subira](https://open.spotify.com/track/2utgOHRwphmYpiSP3CHN5p) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Subira](https://open.spotify.com/album/1v0fPa8B379OhGZg2dMW2D) | 4:05 |
 | 60 | [Pole](https://open.spotify.com/track/5QcJEd09y1NUi2QxNw7MIz) | [Yammi](https://open.spotify.com/artist/6yV5HfoLnS2Yn7qKtS2fIK) | [After All](https://open.spotify.com/album/6skxQDk7Zs9qVRkQKPDNdf) | 3:16 |
 
-Snapshot ID: `AAAAANR8g7WN2tM+r2RPm9vN8f5licws`
+Snapshot ID: `AAAAAOi3gVgEQLwzrj8imDG8WOYeovlZ`

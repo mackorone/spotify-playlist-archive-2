@@ -1729,6 +1729,32 @@
     },
     {
       "album": {
+        "name": "ATLANTA",
+        "url": "https://open.spotify.com/album/28CEFOZKwFa3HiLFAua5Id"
+      },
+      "artists": [
+        {
+          "name": "barna",
+          "url": "https://open.spotify.com/artist/23eoqVWpg8GbZEYxzriMdc"
+        },
+        {
+          "name": "Captain Sam",
+          "url": "https://open.spotify.com/artist/2koVfUI1qrEgbNcRLKnEUN"
+        },
+        {
+          "name": "MIKEY",
+          "url": "https://open.spotify.com/artist/5HdvbU9TmS1UHrSYHLi8vo"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160800,
+      "name": "ATLANTA",
+      "url": "https://open.spotify.com/track/6fgXXU9dz7tOKNtzcqFTwf"
+    },
+    {
+      "album": {
         "name": "Autobahn",
         "url": "https://open.spotify.com/album/3sUdzCjeHR5mI5nuHtfQKm"
       },
@@ -12620,6 +12646,24 @@
       "duration_ms": 135172,
       "name": "GITTI",
       "url": "https://open.spotify.com/track/5lsScqnMOsS8e5qghQVz3c"
+    },
+    {
+      "album": {
+        "name": "GLASSIGT",
+        "url": "https://open.spotify.com/album/3T8wToh5N3hEXx1fVKTFzI"
+      },
+      "artists": [
+        {
+          "name": "Emil Asserg\u00e5rd",
+          "url": "https://open.spotify.com/artist/3fpHdW8mp95bOCzRLcauZm"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181106,
+      "name": "GLASSIGT",
+      "url": "https://open.spotify.com/track/2ORyT8pZSNzmWk66jUtg3V"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "150%",
-  "num_followers": 1904921,
+  "num_followers": 1904781,
   "original_name": "sped up songs",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAIa56jocGlJSKjE8GcfVTdFgYjX",
+  "snapshot_id": "AAAAAOUjFJ7ND7pqGe7/IRG/6d0lsYuJ",
   "tracks": [
     {
       "added_at": "2026-10-09 20:44:28",
@@ -131,22 +131,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Those Eyes (Alternate Versions)",
-        "url": "https://open.spotify.com/album/55J0IqFDDMrc9v672IDED2"
-      },
-      "artists": [
-        {
-          "name": "New West",
-          "url": "https://open.spotify.com/artist/69bG9tC62d8oTFC9aTTosn"
-        }
-      ],
-      "duration_ms": 167658,
-      "name": "Those Eyes - Sped Up",
-      "url": "https://open.spotify.com/track/6XDBohkvajOwoqr8jHPjzQ"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "tell you straight (Speed Garage)",
         "url": "https://open.spotify.com/album/7k9LXSIhJe0FDIPZJh1VGn"
       },
@@ -183,6 +167,22 @@
       "duration_ms": 190053,
       "name": "Lights - Sped Up Version",
       "url": "https://open.spotify.com/track/4TZ2Ub8bZh4LTs06eANDXa"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Those Eyes (Alternate Versions)",
+        "url": "https://open.spotify.com/album/55J0IqFDDMrc9v672IDED2"
+      },
+      "artists": [
+        {
+          "name": "New West",
+          "url": "https://open.spotify.com/artist/69bG9tC62d8oTFC9aTTosn"
+        }
+      ],
+      "duration_ms": 167658,
+      "name": "Those Eyes - Sped Up",
+      "url": "https://open.spotify.com/track/6XDBohkvajOwoqr8jHPjzQ"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -435,6 +435,22 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
+        "name": "Bad Habit (Sped Up)",
+        "url": "https://open.spotify.com/album/5vg6tTa6EHy0c9NNSOSM8T"
+      },
+      "artists": [
+        {
+          "name": "Steve Lacy",
+          "url": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp"
+        }
+      ],
+      "duration_ms": 191335,
+      "name": "Bad Habit - Sped Up",
+      "url": "https://open.spotify.com/track/4i7HqWsN7iJzsXpsW5h1nb"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
         "name": "Somebody's Pleasure - Sped Up",
         "url": "https://open.spotify.com/album/1JezApQUnDj1SkWmZy1Sn3"
       },
@@ -451,18 +467,22 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Bad Habit (Sped Up)",
-        "url": "https://open.spotify.com/album/5vg6tTa6EHy0c9NNSOSM8T"
+        "name": "Pool (Gravagerz Version - Sped Up & Slowed Down)",
+        "url": "https://open.spotify.com/album/0x2OZtWCIZP5tDBazcPdlJ"
       },
       "artists": [
         {
-          "name": "Steve Lacy",
-          "url": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp"
+          "name": "Gravagerz",
+          "url": "https://open.spotify.com/artist/2zoy9aYWHueNXCIqh2MStc"
+        },
+        {
+          "name": "kiki wera",
+          "url": "https://open.spotify.com/artist/6eASDw4CfEHesj5HQCzBp6"
         }
       ],
-      "duration_ms": 191335,
-      "name": "Bad Habit - Sped Up",
-      "url": "https://open.spotify.com/track/4i7HqWsN7iJzsXpsW5h1nb"
+      "duration_ms": 117039,
+      "name": "Pool - Gravagerz Version - Sped Up",
+      "url": "https://open.spotify.com/track/0yQOKvmYpZDzMmOMS9qY1u"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -503,26 +523,6 @@
       "duration_ms": 221185,
       "name": "Me Gustas Tu - Sped Up Version",
       "url": "https://open.spotify.com/track/1H0i9N9bFrYfNThZkjCaLe"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
-        "name": "Pool (Gravagerz Version - Sped Up & Slowed Down)",
-        "url": "https://open.spotify.com/album/0x2OZtWCIZP5tDBazcPdlJ"
-      },
-      "artists": [
-        {
-          "name": "Gravagerz",
-          "url": "https://open.spotify.com/artist/2zoy9aYWHueNXCIqh2MStc"
-        },
-        {
-          "name": "kiki wera",
-          "url": "https://open.spotify.com/artist/6eASDw4CfEHesj5HQCzBp6"
-        }
-      ],
-      "duration_ms": 117039,
-      "name": "Pool - Gravagerz Version - Sped Up",
-      "url": "https://open.spotify.com/track/0yQOKvmYpZDzMmOMS9qY1u"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -591,22 +591,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Say Yes To Heaven",
-        "url": "https://open.spotify.com/album/6jVg0POvGYH1Pt6lISl3ok"
-      },
-      "artists": [
-        {
-          "name": "Lana Del Rey",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        }
-      ],
-      "duration_ms": 156116,
-      "name": "Say Yes To Heaven - Sped Up",
-      "url": "https://open.spotify.com/track/2f5WkystuejnBzgV18GTGa"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Shootout (Sped Up)",
         "url": "https://open.spotify.com/album/7Ez9fBTpqn7pTEK09TqMJr"
       },
@@ -623,6 +607,22 @@
       "duration_ms": 242142,
       "name": "Shootout (Sped Up)",
       "url": "https://open.spotify.com/track/3r44Otr6SVUja3SYsCuhVY"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Say Yes To Heaven",
+        "url": "https://open.spotify.com/album/6jVg0POvGYH1Pt6lISl3ok"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "duration_ms": 156116,
+      "name": "Say Yes To Heaven - Sped Up",
+      "url": "https://open.spotify.com/track/2f5WkystuejnBzgV18GTGa"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -675,26 +675,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Summertime Sadness (Sped Up)",
-        "url": "https://open.spotify.com/album/29PibmV31F3q6DRVq7gzZc"
-      },
-      "artists": [
-        {
-          "name": "Lana Del Rey",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        },
-        {
-          "name": "Speed Radio",
-          "url": "https://open.spotify.com/artist/7lbOsvk3lUWYry0Kjzsj5V"
-        }
-      ],
-      "duration_ms": 197353,
-      "name": "Summertime Sadness - Sped Up",
-      "url": "https://open.spotify.com/track/78dtqFPt7cvYgS2zTXtZKV"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Say It Right (Sped Up Remix)",
         "url": "https://open.spotify.com/album/5Bsu0xoGyVm5sGRxHYH52F"
       },
@@ -711,6 +691,26 @@
       "duration_ms": 194160,
       "name": "Say It Right - Sped Up Remix",
       "url": "https://open.spotify.com/track/3iWOZkQNDekZQqkiJqqeGy"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Summertime Sadness (Sped Up)",
+        "url": "https://open.spotify.com/album/29PibmV31F3q6DRVq7gzZc"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        },
+        {
+          "name": "Speed Radio",
+          "url": "https://open.spotify.com/artist/7lbOsvk3lUWYry0Kjzsj5V"
+        }
+      ],
+      "duration_ms": 197353,
+      "name": "Summertime Sadness - Sped Up",
+      "url": "https://open.spotify.com/track/78dtqFPt7cvYgS2zTXtZKV"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -791,22 +791,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Obsessed (Sped Up)",
-        "url": "https://open.spotify.com/album/21t6njcg8r0YOL51j9Hwbu"
-      },
-      "artists": [
-        {
-          "name": "Six Dior",
-          "url": "https://open.spotify.com/artist/4Soc06zRsHw2US0abt3TAa"
-        }
-      ],
-      "duration_ms": 214285,
-      "name": "Obsessed - Sped Up",
-      "url": "https://open.spotify.com/track/6gYCc3olxE5YjnIoF5CouN"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Kill Bill",
         "url": "https://open.spotify.com/album/63nEYsFMdabB1qkWCOhsv7"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 137528,
       "name": "Kill Bill - Sped Up Version",
       "url": "https://open.spotify.com/track/2ty6DmPnxVPpEFuB23XM0x"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Obsessed (Sped Up)",
+        "url": "https://open.spotify.com/album/21t6njcg8r0YOL51j9Hwbu"
+      },
+      "artists": [
+        {
+          "name": "Six Dior",
+          "url": "https://open.spotify.com/artist/4Soc06zRsHw2US0abt3TAa"
+        }
+      ],
+      "duration_ms": 214285,
+      "name": "Obsessed - Sped Up",
+      "url": "https://open.spotify.com/track/6gYCc3olxE5YjnIoF5CouN"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1019,22 +1019,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "greedy (remixes)",
-        "url": "https://open.spotify.com/album/0dIpV8isK5mSDnSm8odPWW"
-      },
-      "artists": [
-        {
-          "name": "Tate McRae",
-          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
-        }
-      ],
-      "duration_ms": 119871,
-      "name": "greedy sped up",
-      "url": "https://open.spotify.com/track/6y6KaCid6AI0P5h8ozb0eZ"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Soaked (Sped Up)",
         "url": "https://open.spotify.com/album/4GrvG3QBiwLAfDEJ1cx2Fn"
       },
@@ -1063,6 +1047,22 @@
       "duration_ms": 176286,
       "name": "Give It To Me",
       "url": "https://open.spotify.com/track/04SSxcKDNjAkTvPeT0UUMN"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "greedy (remixes)",
+        "url": "https://open.spotify.com/album/0dIpV8isK5mSDnSm8odPWW"
+      },
+      "artists": [
+        {
+          "name": "Tate McRae",
+          "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
+        }
+      ],
+      "duration_ms": 119871,
+      "name": "greedy sped up",
+      "url": "https://open.spotify.com/track/6y6KaCid6AI0P5h8ozb0eZ"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1179,22 +1179,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Wasted Summers (Sped Up)",
-        "url": "https://open.spotify.com/album/4P0oxvMiZmCAnbkb6iWxLx"
-      },
-      "artists": [
-        {
-          "name": "juju<3",
-          "url": "https://open.spotify.com/artist/496w0Fyed8J7IRzn5Ffb6x"
-        }
-      ],
-      "duration_ms": 118280,
-      "name": "Wasted Summers - Sped Up",
-      "url": "https://open.spotify.com/track/3D68y3ta9qkxpSdjLjPOoS"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "3D : The Remixes",
         "url": "https://open.spotify.com/album/0fJ0beklzFwoBv01U8792s"
       },
@@ -1211,6 +1195,22 @@
       "duration_ms": 168888,
       "name": "3D (feat. Jack Harlow) (Sped Up)",
       "url": "https://open.spotify.com/track/1ewYtP6BZlak8qokzZe4Bx"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Wasted Summers (Sped Up)",
+        "url": "https://open.spotify.com/album/4P0oxvMiZmCAnbkb6iWxLx"
+      },
+      "artists": [
+        {
+          "name": "juju<3",
+          "url": "https://open.spotify.com/artist/496w0Fyed8J7IRzn5Ffb6x"
+        }
+      ],
+      "duration_ms": 118280,
+      "name": "Wasted Summers - Sped Up",
+      "url": "https://open.spotify.com/track/3D68y3ta9qkxpSdjLjPOoS"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Feather (Sped Up)",
-        "url": "https://open.spotify.com/album/0TCgFAC92fkbHe2lJkwZRF"
-      },
-      "artists": [
-        {
-          "name": "Sabrina Carpenter",
-          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
-        }
-      ],
-      "duration_ms": 153087,
-      "name": "Feather - Sped Up",
-      "url": "https://open.spotify.com/track/2WkrEyLzATbOK8U3xt8Ggq"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "KOLLECTIVE",
         "url": "https://open.spotify.com/album/53i6MDOkEaGjpTrRZeW1ah"
       },
@@ -1271,22 +1255,18 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "XIII SORROWS (ODECORE MIX)",
-        "url": "https://open.spotify.com/album/6wrKIZQJP4vyo7eIsAv5vE"
+        "name": "Feather (Sped Up)",
+        "url": "https://open.spotify.com/album/0TCgFAC92fkbHe2lJkwZRF"
       },
       "artists": [
         {
-          "name": "ODECORE",
-          "url": "https://open.spotify.com/artist/3GMH7ApqfVpvBM1MuToQR7"
-        },
-        {
-          "name": "Odetari",
-          "url": "https://open.spotify.com/artist/7ITMCzIU9uII8gwRg8JAhc"
+          "name": "Sabrina Carpenter",
+          "url": "https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B"
         }
       ],
-      "duration_ms": 117034,
-      "name": "HYPNOTIC DATA - Sped Up",
-      "url": "https://open.spotify.com/track/3iLEjZtu5Za0ZR35lYIDeu"
+      "duration_ms": 153087,
+      "name": "Feather - Sped Up",
+      "url": "https://open.spotify.com/track/2WkrEyLzATbOK8U3xt8Ggq"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1303,6 +1283,26 @@
       "duration_ms": 189608,
       "name": "Adrenaline (Speed Up Ver.)",
       "url": "https://open.spotify.com/track/3nGoOCoxgADXa6Fxl9eQsd"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "XIII SORROWS (ODECORE MIX)",
+        "url": "https://open.spotify.com/album/6wrKIZQJP4vyo7eIsAv5vE"
+      },
+      "artists": [
+        {
+          "name": "ODECORE",
+          "url": "https://open.spotify.com/artist/3GMH7ApqfVpvBM1MuToQR7"
+        },
+        {
+          "name": "Odetari",
+          "url": "https://open.spotify.com/artist/7ITMCzIU9uII8gwRg8JAhc"
+        }
+      ],
+      "duration_ms": 117034,
+      "name": "HYPNOTIC DATA - Sped Up",
+      "url": "https://open.spotify.com/track/3iLEjZtu5Za0ZR35lYIDeu"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1363,6 +1363,26 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
+        "name": "just wanna rock (Lil Uzi Vert) [Sped Up Version]",
+        "url": "https://open.spotify.com/album/7u8Cd4sL0qRPr48vGjI5Ji"
+      },
+      "artists": [
+        {
+          "name": "sped up nightcore",
+          "url": "https://open.spotify.com/artist/0M2CO5ijP35MDhNwvpgxTV"
+        },
+        {
+          "name": "Lil Uzi Vert",
+          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
+        }
+      ],
+      "duration_ms": 100383,
+      "name": "just wanna rock - Sped Up Version",
+      "url": "https://open.spotify.com/track/5BDZ8atcxq0QHGn66YwTwh"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
         "name": "XIII SORROWS (ODECORE MIX)",
         "url": "https://open.spotify.com/album/6wrKIZQJP4vyo7eIsAv5vE"
       },
@@ -1383,26 +1403,6 @@
       "duration_ms": 128000,
       "name": "LOOK DON'T TOUCH - Sped Up",
       "url": "https://open.spotify.com/track/2m9Ho5nRJ1JwHBmSkzRQQq"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
-        "name": "just wanna rock (Lil Uzi Vert) [Sped Up Version]",
-        "url": "https://open.spotify.com/album/7u8Cd4sL0qRPr48vGjI5Ji"
-      },
-      "artists": [
-        {
-          "name": "sped up nightcore",
-          "url": "https://open.spotify.com/artist/0M2CO5ijP35MDhNwvpgxTV"
-        },
-        {
-          "name": "Lil Uzi Vert",
-          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
-        }
-      ],
-      "duration_ms": 100383,
-      "name": "just wanna rock - Sped Up Version",
-      "url": "https://open.spotify.com/track/5BDZ8atcxq0QHGn66YwTwh"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1687,22 +1687,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Demons + Paint The Town Red",
-        "url": "https://open.spotify.com/album/6nFN6jMhxevXL4Y7tuivv9"
-      },
-      "artists": [
-        {
-          "name": "Doja Cat",
-          "url": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
-        }
-      ],
-      "duration_ms": 210681,
-      "name": "Paint The Town Red - Sped Up",
-      "url": "https://open.spotify.com/track/0Rjj6c6oThmuTeNu3EP3um"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Memory Reboot",
         "url": "https://open.spotify.com/album/38leU2pvDRxNx2u59BENZb"
       },
@@ -1719,6 +1703,22 @@
       "duration_ms": 166174,
       "name": "Memory Reboot - Sped Up",
       "url": "https://open.spotify.com/track/0rSRw7Okw0PdZk7ASyggQV"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Demons + Paint The Town Red",
+        "url": "https://open.spotify.com/album/6nFN6jMhxevXL4Y7tuivv9"
+      },
+      "artists": [
+        {
+          "name": "Doja Cat",
+          "url": "https://open.spotify.com/artist/5cj0lLjcoR7YOSnhnX0Po5"
+        }
+      ],
+      "duration_ms": 210681,
+      "name": "Paint The Town Red - Sped Up",
+      "url": "https://open.spotify.com/track/0Rjj6c6oThmuTeNu3EP3um"
     },
     {
       "added_at": "2026-10-09 20:44:28",
@@ -1811,22 +1811,6 @@
     {
       "added_at": "2026-10-09 20:44:28",
       "album": {
-        "name": "Perfume",
-        "url": "https://open.spotify.com/album/3uPWYkXGsureGGnZeDSvZL"
-      },
-      "artists": [
-        {
-          "name": "Billi Royce",
-          "url": "https://open.spotify.com/artist/0t5043yIoMTnAwLa0uNuic"
-        }
-      ],
-      "duration_ms": 142220,
-      "name": "Perfume - gassed up",
-      "url": "https://open.spotify.com/track/5MM2Sb9G3hXuQVwIkAbcbE"
-    },
-    {
-      "added_at": "2026-10-09 20:44:28",
-      "album": {
         "name": "Blue Valentine (MIXX Ver.)",
         "url": "https://open.spotify.com/album/6jy5700dqaCui8Wosnaaar"
       },
@@ -1839,6 +1823,22 @@
       "duration_ms": 150000,
       "name": "Blue Valentine - Sped Up Ver.",
       "url": "https://open.spotify.com/track/4LiufIB6RRB2VaxjEOcnGF"
+    },
+    {
+      "added_at": "2026-10-09 20:44:28",
+      "album": {
+        "name": "Perfume",
+        "url": "https://open.spotify.com/album/3uPWYkXGsureGGnZeDSvZL"
+      },
+      "artists": [
+        {
+          "name": "Billi Royce",
+          "url": "https://open.spotify.com/artist/0t5043yIoMTnAwLa0uNuic"
+        }
+      ],
+      "duration_ms": 142220,
+      "name": "Perfume - gassed up",
+      "url": "https://open.spotify.com/track/5MM2Sb9G3hXuQVwIkAbcbE"
     }
   ],
   "unique_name": "sped up songs",

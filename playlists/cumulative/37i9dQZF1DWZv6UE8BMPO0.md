@@ -4,7 +4,7 @@
 
 > Instrumental Christmas favorites to set the perfect mood for your swinging cocktail party this holiday season.
 
-234 songs - 11 hr 29 min
+235 songs - 11 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -144,7 +144,8 @@
 | [My Favourite Time of Year](https://open.spotify.com/track/61IXkIVYvfpKdjzEQeMU54) | [Kingsley Thomas](https://open.spotify.com/artist/754IxKxKlDAQO5YATUAd6t) | [My Favourite Time of Year](https://open.spotify.com/album/5erwrkAgvvtsofeB64etXw) | 4:02 | 2021-12-21 | 2025-09-05 |
 | [O Christmas Tree](https://open.spotify.com/track/7Ly3EsRB1wLcnXPEHSOOjH) | [Joe Pass](https://open.spotify.com/artist/4DuZTASH5eSyd0K73W6fuZ) | [Joe Pass \- Six String Santa](https://open.spotify.com/album/1SXRnss2fnudVkXZrVxIJX) | 3:30 | 2021-12-21 | 2022-10-08 |
 | [O Christmas Tree](https://open.spotify.com/track/2pugU8m3w8iOxqRUx4YVAc) | [Magpie Jazz Trio](https://open.spotify.com/artist/4TOpL8dUMkZ1oydrBsfuWf) | [O Christmas Tree](https://open.spotify.com/album/3Sd8I0Q3VutJvWZPqvttyD) | 3:18 | 2025-10-03 | 2026-11-20 |
-| [O Come All Ye Faithful](https://open.spotify.com/track/6ayK59JrXwTFNIO4l8YeHr) | [Michael Stylez & Co](https://open.spotify.com/artist/64jHiDhZlL99Y3MxOwQ4qT) | [Deck the Halls](https://open.spotify.com/album/3ih4Z7j1laYHVbeCzxssop) | 2:40 | 2021-12-21 |  |
+| [O Come All Ye Faithful](https://open.spotify.com/track/6ayK59JrXwTFNIO4l8YeHr) | [Michael Stylez & Co](https://open.spotify.com/artist/64jHiDhZlL99Y3MxOwQ4qT) | [Deck the Halls](https://open.spotify.com/album/3ih4Z7j1laYHVbeCzxssop) | 2:40 | 2021-12-21 | 2026-12-11 |
+| [O Come All Ye Faithful](https://open.spotify.com/track/7aDgTVboLZKMOhlUmUWU09) | [New Dawn Jazz Trio](https://open.spotify.com/artist/6S0AwpQSNFlTi160I0K0js) | [O Come All Ye Faithful](https://open.spotify.com/album/0ZSkc3DTEMU4CIZzBY4cy9) | 2:37 | 2026-12-11 |  |
 | [O Come, O Come Emmanuel](https://open.spotify.com/track/0GlynfYCzLa4rjZqbJcVyS) | [N.B.H\-Trio](https://open.spotify.com/artist/5oooIIdGmAuNyfQiWehfmX) | [O Come, O Come Emmanuel](https://open.spotify.com/album/3JnBzkJI52l6jJkAX84pVV) | 4:10 | 2021-12-21 | 2023-12-06 |
 | [O Holy Night](https://open.spotify.com/track/25iEQTtIhKXhhZedTn7YZm) | [Jennie Reigen](https://open.spotify.com/artist/4gefXT9y8hdGtxBmkHN2HA) | [O Holy Night](https://open.spotify.com/album/77u3EzT2GRPilIcGSaI5lQ) | 4:54 | 2021-12-21 | 2025-09-05 |
 | [O Little Town of Bethlehem](https://open.spotify.com/track/4YTS1yerDZpQ0HavKMfXNj) | [Dennis Riley\-Jones](https://open.spotify.com/artist/5x35NpbnjiEoY5sntHQLgr) | [O Little Town of Bethlehem](https://open.spotify.com/album/4pnzveZqEZsuWz8155kYcn) | 2:32 | 2025-10-03 |  |

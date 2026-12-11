@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 
 > Our editors' picks of the best <a href="spotify:genre:0JQ5DAqbMKFImHYGo3eTSg">Fresh Finds</a>  tracks around the world this year\. Cover: Stevie Bill
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,630 likes - 100 songs - 5 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,680 likes - 100 songs - 5 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUveMfbHTH6A.md) - [plain]
 | 99 | [LASTDAYS](https://open.spotify.com/track/7qeSBpGkbrcCCYJUNdQ4yQ) | [maja matusiak](https://open.spotify.com/artist/6wr9tdybLl2G2w164luQxS) | [LASTDAYS](https://open.spotify.com/album/5ZFiU6VVfb3knfFvIBTLZX) | 2:57 |
 | 100 | [My Forever](https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO) | [Sal Ly](https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ) | [My Forever](https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6) | 4:09 |
 
-Snapshot ID: `AAAAAKFI7YSy6a/VW2ADrlXTMchHTfnU`
+Snapshot ID: `AAAAAPsAgC1PF19ViYIHxnu/Q12I51Ny`

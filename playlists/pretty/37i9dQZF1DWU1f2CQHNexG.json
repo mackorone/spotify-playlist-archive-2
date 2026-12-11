@@ -1,12 +1,12 @@
 {
   "description": "Dancing to electro-pop like a robot from 1984. Cover: Bronski Beat",
-  "num_followers": 226948,
+  "num_followers": 227023,
   "original_name": "Synthpop Classics ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHyXmvBQdTkb214B9tDz//YlTuy6",
+  "snapshot_id": "AAAAAO6PxD0L0VlVoB4xRLPXBfHTQNsY",
   "tracks": [
     {
       "added_at": "2024-07-09 02:45:34",
@@ -1003,18 +1003,18 @@
     {
       "added_at": "2024-07-09 02:45:34",
       "album": {
-        "name": "Burning Bridges",
-        "url": "https://open.spotify.com/album/6yRpzEmRaZbj1tFD0zYLe8"
+        "name": "Rebel Yell",
+        "url": "https://open.spotify.com/album/6yDq3SrTcstT7zD1hv3hgM"
       },
       "artists": [
         {
-          "name": "Naked Eyes",
-          "url": "https://open.spotify.com/artist/3C6chBmZ9wzisBhoh8G2nK"
+          "name": "Billy Idol",
+          "url": "https://open.spotify.com/artist/7lzordPuZEXxwt9aoVZYmG"
         }
       ],
-      "duration_ms": 218933,
-      "name": "Always Something There to Remind Me",
-      "url": "https://open.spotify.com/track/0KlJjhnfwAnPacNd7EH45J"
+      "duration_ms": 299240,
+      "name": "Eyes Without A Face",
+      "url": "https://open.spotify.com/track/0A1QehwXuYOGcIoZHy7UTb"
     },
     {
       "added_at": "2024-07-09 02:45:34",
@@ -1035,6 +1035,22 @@
     {
       "added_at": "2024-07-09 02:45:34",
       "album": {
+        "name": "Burning Bridges",
+        "url": "https://open.spotify.com/album/6yRpzEmRaZbj1tFD0zYLe8"
+      },
+      "artists": [
+        {
+          "name": "Naked Eyes",
+          "url": "https://open.spotify.com/artist/3C6chBmZ9wzisBhoh8G2nK"
+        }
+      ],
+      "duration_ms": 218933,
+      "name": "Always Something There to Remind Me",
+      "url": "https://open.spotify.com/track/0KlJjhnfwAnPacNd7EH45J"
+    },
+    {
+      "added_at": "2024-07-09 02:45:34",
+      "album": {
         "name": "Into The Gap",
         "url": "https://open.spotify.com/album/0jcUegqpKCfHQ8va6aWwv0"
       },
@@ -1047,22 +1063,6 @@
       "duration_ms": 286666,
       "name": "Hold Me Now",
       "url": "https://open.spotify.com/track/0BJU4rYOfj43xHw6gvTIwE"
-    },
-    {
-      "added_at": "2024-07-09 02:45:34",
-      "album": {
-        "name": "Rebel Yell",
-        "url": "https://open.spotify.com/album/6yDq3SrTcstT7zD1hv3hgM"
-      },
-      "artists": [
-        {
-          "name": "Billy Idol",
-          "url": "https://open.spotify.com/artist/7lzordPuZEXxwt9aoVZYmG"
-        }
-      ],
-      "duration_ms": 299240,
-      "name": "Eyes Without A Face",
-      "url": "https://open.spotify.com/track/0A1QehwXuYOGcIoZHy7UTb"
     },
     {
       "added_at": "2024-07-09 02:45:34",

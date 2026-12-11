@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-23",
-  "description": "The new school of M\u00fasica Mexicana. EL DE LA TINTA \ud83d\udcf8",
+  "description": "The new school of M\u00fasica Mexicana. Janeth Valenzuela \ud83d\udcf8",
   "name": "M\u00fasica Mexicana Rising",
   "tracks": [
     {
@@ -3254,7 +3254,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 126111,
       "name": "Bahamas",
       "url": "https://open.spotify.com/track/5UTf0jc3Bx7g2YoHhB7TLU"
@@ -4312,7 +4312,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 239084,
       "name": "Bolero Estelar",
       "url": "https://open.spotify.com/track/2P1NnqLiwh4of8UPSl3U7a"
@@ -6303,6 +6303,24 @@
     },
     {
       "album": {
+        "name": "CODICIADO",
+        "url": "https://open.spotify.com/album/5VtNEUdztqEv86vDuiTO1S"
+      },
+      "artists": [
+        {
+          "name": "Julian Leyva",
+          "url": "https://open.spotify.com/artist/4D2pOQ11Kvv8aMdiIRqjCv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152430,
+      "name": "CODICIADO",
+      "url": "https://open.spotify.com/track/47j8sB8kP3d7JA9T5uKACn"
+    },
+    {
+      "album": {
         "name": "Colgando En Tus Manos",
         "url": "https://open.spotify.com/album/1iEr0YDJQx813gCSAcyDTp"
       },
@@ -7460,7 +7478,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 246309,
       "name": "Cuatro de Tr\u00e9bol",
       "url": "https://open.spotify.com/track/0WkXmuT7kKp9Dm3tDbBGXp"
@@ -7765,6 +7783,28 @@
     },
     {
       "album": {
+        "name": "EN LA PEDA YA ANDO BIEN PEDO, Vol. I",
+        "url": "https://open.spotify.com/album/5rZkj9j9p2rMNdbstBZ864"
+      },
+      "artists": [
+        {
+          "name": "Eddy",
+          "url": "https://open.spotify.com/artist/3dhMDOAn4QhiSEerNabrnG"
+        },
+        {
+          "name": "Calle 24",
+          "url": "https://open.spotify.com/artist/6dLuQ5qXxIuWc5urxfIiZR"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157125,
+      "name": "Cu\u00e1nto Sale",
+      "url": "https://open.spotify.com/track/0juQfRDJmHQ5byDN2iEzcG"
+    },
+    {
+      "album": {
         "name": "Cu\u00e9ntame",
         "url": "https://open.spotify.com/album/1YElPMls8uTayRx3ubFRaS"
       },
@@ -7838,7 +7878,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 114549,
       "name": "C\u00f3mo Le Digo a Mi Am\u00e1",
       "url": "https://open.spotify.com/track/3uLbuKcBSaw5ecbvYMSyar"
@@ -8363,6 +8403,24 @@
     },
     {
       "album": {
+        "name": "Delincuente",
+        "url": "https://open.spotify.com/album/5txAg4tNz4tUk4VwBBtU6K"
+      },
+      "artists": [
+        {
+          "name": "El Padrinito Toys",
+          "url": "https://open.spotify.com/artist/04mzq9GH08zOBRdV2gzmXm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196580,
+      "name": "Delincuente",
+      "url": "https://open.spotify.com/track/4Is5lP4BgcQRr4TcmYJePK"
+    },
+    {
+      "album": {
         "name": "CORRIDOS FELICES (DELUXE)",
         "url": "https://open.spotify.com/album/6aUFW1CXXtZfeZJ6hTZhPo"
       },
@@ -8592,6 +8650,28 @@
       "duration_ms": 214357,
       "name": "Desvelado",
       "url": "https://open.spotify.com/track/53TrBLNj6U6Sq8rb7ITcGt"
+    },
+    {
+      "album": {
+        "name": "Det\u00e9n El Tiempo (En Vivo)",
+        "url": "https://open.spotify.com/album/3hCrepmdRSoQZPLcl0mIPL"
+      },
+      "artists": [
+        {
+          "name": "Ysrael Barajas",
+          "url": "https://open.spotify.com/artist/1KUm2LsC3HnPKHvIoo4cKu"
+        },
+        {
+          "name": "Ra\u00fal Beltran",
+          "url": "https://open.spotify.com/artist/1XrNDYzPQVM08PdMRn1mvP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171368,
+      "name": "Det\u00e9n El Tiempo - En Vivo",
+      "url": "https://open.spotify.com/track/6vblLzBFRW8NAnefzfIycf"
     },
     {
       "album": {
@@ -13530,7 +13610,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 148142,
       "name": "Farandula",
       "url": "https://open.spotify.com/track/1U4s94pxodwbqEqPaVDdeH"
@@ -15224,7 +15304,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187386,
       "name": "holanda - Remix",
       "url": "https://open.spotify.com/track/5ZZT0sywNVtrYhpbVER8lO"
@@ -16084,7 +16164,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165098,
       "name": "Jefazo",
       "url": "https://open.spotify.com/track/2TOwJV2u8ZpJG9DH367mKX"
@@ -17165,6 +17245,24 @@
     },
     {
       "album": {
+        "name": "Las del Proceso (En Vivo)",
+        "url": "https://open.spotify.com/album/6GvsscCiI98pLgQkH9Jp4I"
+      },
+      "artists": [
+        {
+          "name": "Janeth Valenzuela",
+          "url": "https://open.spotify.com/artist/4fqTtvwo9kLosNr5VPnx1G"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273043,
+      "name": "La Orden Ya Viene de Arriba - En Vivo",
+      "url": "https://open.spotify.com/track/2c4BjQj8L75S6UAqRNXf1F"
+    },
+    {
+      "album": {
         "name": "LA PEDA",
         "url": "https://open.spotify.com/album/5Xt2TO0oHWLB37UmW59ZuW"
       },
@@ -17320,7 +17418,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 145710,
       "name": "La Rienda (Perfume De Vieja)",
       "url": "https://open.spotify.com/track/2iu0CeFFEHBMrOnSMraLJJ"
@@ -19190,7 +19288,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205636,
       "name": "Luna",
       "url": "https://open.spotify.com/track/6afVwvKAcz7akvDVhr5Tvr"
@@ -20078,7 +20176,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169450,
       "name": "MAYWEATHER",
       "url": "https://open.spotify.com/track/4X7qQsHKMJiO1e3DVYluXF"
@@ -20842,7 +20940,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200096,
       "name": "Merino",
       "url": "https://open.spotify.com/track/3Vc3AYEnEtFFIq4V9hJ6sS"
@@ -21024,7 +21122,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 222581,
       "name": "Mi Civilizaci\u00f3n",
       "url": "https://open.spotify.com/track/64iMcqtWuxcoatirwuEIsi"
@@ -27548,7 +27646,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 186529,
       "name": "Princesa",
       "url": "https://open.spotify.com/track/4br4zFlJph6OI5FFy6ZCBx"
@@ -32225,6 +32323,24 @@
     },
     {
       "album": {
+        "name": "S\u00c1LVAME",
+        "url": "https://open.spotify.com/album/4NgbmiSuDEqoeJ6ylvNvsV"
+      },
+      "artists": [
+        {
+          "name": "Octavio Cuadras",
+          "url": "https://open.spotify.com/artist/2DleHTnLZ18SJy0LCcoIGp"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190000,
+      "name": "S\u00c1LVAME",
+      "url": "https://open.spotify.com/track/2v9cEudVTHX3KFULyK16hn"
+    },
+    {
+      "album": {
         "name": "S\u00f3lo Qu\u00e9date En Silencio",
         "url": "https://open.spotify.com/album/3rzb50l98jMMGriN7naWwJ"
       },
@@ -32330,7 +32446,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187850,
       "name": "Tan Enamorado",
       "url": "https://open.spotify.com/track/2v3rDI9m1xlQi5dOASaZtB"
@@ -35350,7 +35466,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 173963,
       "name": "Vibrando bajo",
       "url": "https://open.spotify.com/track/3uXyUBP9LLfpmHwsxSlDx9"
@@ -35820,7 +35936,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 149627,
       "name": "Wow",
       "url": "https://open.spotify.com/track/4U5ppJiMhk3OfovjsS9EQW"

@@ -4,7 +4,7 @@
 
 > Bossa Nova e MPB como acompanhamento / Bossa y música brasileña para todo momento.
 
-174 songs - 10 hr 25 min
+175 songs - 10 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@
 | [Depressa a Vida Passa](https://open.spotify.com/track/4CEYFrHQhdutercm6HahHo) | [Renato Braz](https://open.spotify.com/artist/69urXE3DptYZDfblOG15D5) | [Depressa a Vida Passa](https://open.spotify.com/album/1lDrbSt52KH4mRi4U3HvRH) | 4:53 | 2021-11-26 | 2024-02-16 |
 | [Doralice](https://open.spotify.com/track/5mndIuaQ0tJqaSJsvXA1no) | [Adriana Arias](https://open.spotify.com/artist/2GhgatL5H573yU98hb14OK) | [Outra Vez](https://open.spotify.com/album/3PQfcnc1ZdNn7eTGTizZ2B) | 2:47 | 2021-11-26 |  |
 | [Duro Na Queda](https://open.spotify.com/track/3N6tmw4XSBACtxPlWcYB1l) | [João Bosco](https://open.spotify.com/artist/3DF0ClNOUuvS3gh8V8sRJH) | [Mano Que Zuera](https://open.spotify.com/album/0eSCFDaXV1lwmAL5t3SDAK) | 4:30 | 2021-11-26 |  |
+| [E Assim Começou](https://open.spotify.com/track/4dPmolg3Vx4qjaOV8cIfd0) | [Urca Bossa Jazz](https://open.spotify.com/artist/4rUUf62R0iykkPKJO2SsxS), [Roberto Menescal](https://open.spotify.com/artist/2r1d0isPFggU8QaBzvAWmG), [Matheus VK](https://open.spotify.com/artist/4agPByDLehnJiSLBWK1Csl) | [E Assim Começou](https://open.spotify.com/album/19oyXaT7q0jzUiIKuVKCuC) | 3:34 | 2026-12-11 |  |
 | [Encanto](https://open.spotify.com/track/65DMUS1kBbHlMR0SqUB6Gb) | [Isaac Magalhães](https://open.spotify.com/artist/0YfCfLGoNdmBaFdxLarzL2) | [Encanto](https://open.spotify.com/album/1Vw26Oqt5OuVmte9VXlvUX) | 3:29 | 2021-11-26 |  |
 | [entre o mar e o céu](https://open.spotify.com/track/2O1OdpqavDnaN8it2x2JuX) | [Yantó](https://open.spotify.com/artist/7AWzwadReIV5rSGll9bIcw), [Chicão](https://open.spotify.com/artist/6JnJLHs6aNcGE473u29cXP), [Guilherme Kafé](https://open.spotify.com/artist/13DLx8ABOqhcqKuM9lU1QG) | [entre o mar e o céu](https://open.spotify.com/album/7ew2ugCeEgiTMEB6spRuzZ) | 3:42 | 2024-10-11 |  |
 | [Escada Infinita](https://open.spotify.com/track/22tlsA8FUS6wDbGjqioZnq) | [Danny Mandalay](https://open.spotify.com/artist/34aetUeuJ0C1phjVY5F4vl) | [Novo Bossa Nova](https://open.spotify.com/album/3SZQaNaCS69Nvos8Ix5jzM) | 3:20 | 2021-11-26 |  |
@@ -160,7 +161,7 @@
 | [Tin Tin Por Tin Tin](https://open.spotify.com/track/1yn208Litwnt7zPBgqKBe5) | [Ana Solari](https://open.spotify.com/artist/1Gv09zvQN6BmMpFygO3SiP) | [Tin Tin Por Tin Tin](https://open.spotify.com/album/6DP8FaANahc0bYzH1AlnYK) | 2:20 | 2021-11-26 |  |
 | [Tristeza de Nós Dois](https://open.spotify.com/track/217s4JPQy0sZkKzB6aqcxn) | [Quarteto do Rio](https://open.spotify.com/artist/2IRXlLBgHK3HSNJ7YlbyW4), [Mauricio Einhorn](https://open.spotify.com/artist/0u4Cmv7waxYlCcsd9msylI) | [Tristeza de Nós Dois](https://open.spotify.com/album/27um7gvskpbYdoD4QnU1EP) | 3:42 | 2025-05-23 |  |
 | [Um Caso Perdido](https://open.spotify.com/track/4iRdzybP9SgiBqFrdRjVg6) | [Zé Renato](https://open.spotify.com/artist/4qKsdS2IGIfnj00bQRP2mL) | [O Amor é um Segredo Zé Renato canta Paulinho da Viola](https://open.spotify.com/album/7Mk4XTh9NVPd9mJMIW9v7e) | 2:52 | 2021-11-26 | 2024-04-19 |
-| [Um Caso Perdido](https://open.spotify.com/track/5IAoNNSqOtbApvFarcAXSq) | [Zé Renato](https://open.spotify.com/artist/4qKsdS2IGIfnj00bQRP2mL) | [O Amor é um Segredo \- Zé Renato Canta Paulinho da Viola](https://open.spotify.com/album/0jdtilr4ow2LiQXW0A6ecm) | 2:52 | 2021-11-26 |  |
+| [Um Caso Perdido](https://open.spotify.com/track/5IAoNNSqOtbApvFarcAXSq) | [Zé Renato](https://open.spotify.com/artist/4qKsdS2IGIfnj00bQRP2mL) | [O Amor é um Segredo \- Zé Renato Canta Paulinho da Viola](https://open.spotify.com/album/0jdtilr4ow2LiQXW0A6ecm) | 2:52 | 2021-11-26 | 2026-12-11 |
 | [Um Dia No Mar](https://open.spotify.com/track/1EZYeNyXTPKOVAP7Vn9wCi) | [Claudio Fonseca Quartet](https://open.spotify.com/artist/3cxnRW4ENZ1c41HbbXy8Bf) | [Um Dia No Mar](https://open.spotify.com/album/4QrobV7gNlPPVdJ6MY8Y2U) | 2:41 | 2021-11-26 |  |
 | [Vaga\-Lumes](https://open.spotify.com/track/4tmiDNIEre4ltERgyXkhBK) | [Tainá](https://open.spotify.com/artist/0XXftdqBugbSuMCYFiisaC), [Tiago Nacarato](https://open.spotify.com/artist/3mwYj8Nb9VZbAnLpli7l8X) | [Vaga\-Lumes](https://open.spotify.com/album/76FPkGP3zOyO3RasfgG3aw) | 3:01 | 2024-05-31 |  |
 | [Vaidoso](https://open.spotify.com/track/30wH1ebVpN4yCfXqEbNhMG) | [Ramiro Pinheiro](https://open.spotify.com/artist/3OXQ3e6cnm6HYisXCRpPRV), [Alvar Monfort](https://open.spotify.com/artist/5tgFZn6lbPjBQ2lWuiuRxm) | [Vaidoso](https://open.spotify.com/album/1c8sfO9ugBr4SHYChqewTC) | 3:00 | 2021-11-26 | 2024-04-19 |

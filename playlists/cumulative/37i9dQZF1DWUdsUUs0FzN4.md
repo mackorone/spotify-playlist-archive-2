@@ -2,7 +2,7 @@
 
 ### [luz negra](https://open.spotify.com/playlist/37i9dQZF1DWUdsUUs0FzN4)
 
-> bailando en el antro con Fito Silva hasta el amanecer
+> bailando en el antro con Karol G y La Obsesión Factory hasta el amanecer
 
 591 songs - 1 day 4 hr 34 min
 

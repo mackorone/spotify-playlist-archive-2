@@ -533,6 +533,24 @@
     },
     {
       "album": {
+        "name": "Call Your Mommy",
+        "url": "https://open.spotify.com/album/2OttbF5PUzo3ASREVUW7ZW"
+      },
+      "artists": [
+        {
+          "name": "Noga Erez",
+          "url": "https://open.spotify.com/artist/5VwCIS8jdx9ZHjApLFNrTZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147666,
+      "name": "Call Your Mommy",
+      "url": "https://open.spotify.com/track/6LHLXY1r1wXffyPzFv14BG"
+    },
+    {
+      "album": {
         "name": "Can\u2019t Die from Love",
         "url": "https://open.spotify.com/album/0W36CAaQMcFGDu56ysbw0L"
       },
@@ -1998,7 +2016,7 @@
       ],
       "date_added": "2025-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180352,
       "name": "PENNY LAME",
       "url": "https://open.spotify.com/track/4OiPfVNluW2rsWpqjERciX"
@@ -2052,7 +2070,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 145893,
       "name": "Pieces",
       "url": "https://open.spotify.com/track/0x9p5RP00yvHShK0DqiFJJ"
@@ -2436,7 +2454,7 @@
       ],
       "date_added": "2025-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179000,
       "name": "Sun & Lemonade",
       "url": "https://open.spotify.com/track/1RzAEB9ax0DDEMCxcCP2p1"
@@ -2954,7 +2972,7 @@
       ],
       "date_added": "2025-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 241046,
       "name": "\u05d0\u05d5\u05dc\u05d9 \u05d9\u05db\u05d5\u05dc\u05ea\u05d9 \u05d9\u05d5\u05ea\u05e8",
       "url": "https://open.spotify.com/track/4XfuFnOvQv7FsKdSlmrCUy"
@@ -7249,6 +7267,28 @@
     },
     {
       "album": {
+        "name": "\u05de\u05e2\u05d9\u05d9\u05df",
+        "url": "https://open.spotify.com/album/5agabg1MjjPC2nsrycIpnO"
+      },
+      "artists": [
+        {
+          "name": "Hila Ruach",
+          "url": "https://open.spotify.com/artist/24Rzfui4UwLMlhZcWYYk7P"
+        },
+        {
+          "name": "Korin Allal",
+          "url": "https://open.spotify.com/artist/3IF20nS3xzinWeuc1PZHW7"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301360,
+      "name": "\u05de\u05e2\u05d9\u05d9\u05df",
+      "url": "https://open.spotify.com/track/2sU36ECoIsfK3wEYlAJ8ar"
+    },
+    {
+      "album": {
         "name": "\u05d1\u05d7\u05d6\u05e8\u05d4 \u05dc\u05e9\u05d1\u05dc\u05d5\u05dc - \u05e6\u05d3 \u05e0\u05d5\u05e1\u05e3",
         "url": "https://open.spotify.com/album/5ArghaNMlcUd6Qlh64FfQE"
       },
@@ -7366,6 +7406,24 @@
       "duration_ms": 197566,
       "name": "\u05de\u05e9\u05d4\u05d5 \u05dc\u05ea\u05ea",
       "url": "https://open.spotify.com/track/4AhPbFtFCfAQfWYmGHOGFi"
+    },
+    {
+      "album": {
+        "name": "\u05de\u05e9\u05d4\u05d5 \u05de\u05ea\u05d5\u05e7",
+        "url": "https://open.spotify.com/album/5CLYnPFL4AcpuY7j5LDy2V"
+      },
+      "artists": [
+        {
+          "name": "Koevary",
+          "url": "https://open.spotify.com/artist/514hNDaF4aEem1kTBmnobn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151851,
+      "name": "\u05de\u05e9\u05d4\u05d5 \u05de\u05ea\u05d5\u05e7",
+      "url": "https://open.spotify.com/track/29W0TVOh6BzO622HanwClr"
     },
     {
       "album": {
@@ -8938,6 +8996,32 @@
       "duration_ms": 207583,
       "name": "\u05e9\u05de\u05e9 \u05e9\u05d6\u05d5\u05e8\u05d7\u05ea \u05d1\u05e1\u05d9\u05e0\u05d9",
       "url": "https://open.spotify.com/track/3pslexQONUx4UMRZUFH5wf"
+    },
+    {
+      "album": {
+        "name": "\u05e9\u05e0\u05d9\u05e0\u05d5 \u05d1\u05d9\u05d7\u05d3",
+        "url": "https://open.spotify.com/album/1pIfzAmFt7Qmg7bdFnISnT"
+      },
+      "artists": [
+        {
+          "name": "Maor Cohen",
+          "url": "https://open.spotify.com/artist/2vPzfdWIYB3zCD8qEIvMM0"
+        },
+        {
+          "name": "Peter Roth",
+          "url": "https://open.spotify.com/artist/5lLE5NXuUO1dpOIEKMwA5d"
+        },
+        {
+          "name": "Geva Alon",
+          "url": "https://open.spotify.com/artist/1kW6jqgrymK0l58M3OqVMz"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209421,
+      "name": "\u05e9\u05e0\u05d9\u05e0\u05d5 \u05d1\u05d9\u05d7\u05d3",
+      "url": "https://open.spotify.com/track/0knOBiHbPCt85CjokOCvx3"
     },
     {
       "album": {

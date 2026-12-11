@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHvlKWAPxTzSmE96o3UbTSzeH/DQ",
+  "snapshot_id": "AAAAAB/LiP+DFGXXs7YUbC5jnkp2JANg",
   "tracks": [
     {
       "added_at": "2026-08-07 06:00:38",
@@ -835,18 +835,18 @@
     {
       "added_at": "2026-08-07 06:00:38",
       "album": {
-        "name": "En Sentido Contrario",
-        "url": "https://open.spotify.com/album/1eW1g24GLcMwUKFyQBX5vx"
+        "name": "S\u00e9 Lo Que Hicieron el Disco Pasado (Del Creador de Suicida)",
+        "url": "https://open.spotify.com/album/7fn7RJLP6jySOnTxhRefLm"
       },
       "artists": [
         {
-          "name": "Troleb\u00fas",
-          "url": "https://open.spotify.com/artist/4vQGniIPKVpBklxzuUX1M3"
+          "name": "Charlie Monttana",
+          "url": "https://open.spotify.com/artist/6hszx52doSbSMupWHUGdTv"
         }
       ],
-      "duration_ms": 157988,
-      "name": "Barata y Descont\u00f3",
-      "url": "https://open.spotify.com/track/0TaVjqxCBLG7p2dnwTYfti"
+      "duration_ms": 278666,
+      "name": "De Que el Amor Apesta",
+      "url": "https://open.spotify.com/track/36GyJisOpesFuVqrcoXOjk"
     },
     {
       "added_at": "2026-08-07 06:00:38",
@@ -867,18 +867,18 @@
     {
       "added_at": "2026-08-07 06:00:38",
       "album": {
-        "name": "S\u00e9 Lo Que Hicieron el Disco Pasado (Del Creador de Suicida)",
-        "url": "https://open.spotify.com/album/7fn7RJLP6jySOnTxhRefLm"
+        "name": "En Sentido Contrario",
+        "url": "https://open.spotify.com/album/1eW1g24GLcMwUKFyQBX5vx"
       },
       "artists": [
         {
-          "name": "Charlie Monttana",
-          "url": "https://open.spotify.com/artist/6hszx52doSbSMupWHUGdTv"
+          "name": "Troleb\u00fas",
+          "url": "https://open.spotify.com/artist/4vQGniIPKVpBklxzuUX1M3"
         }
       ],
-      "duration_ms": 278666,
-      "name": "De Que el Amor Apesta",
-      "url": "https://open.spotify.com/track/36GyJisOpesFuVqrcoXOjk"
+      "duration_ms": 157988,
+      "name": "Barata y Descont\u00f3",
+      "url": "https://open.spotify.com/track/0TaVjqxCBLG7p2dnwTYfti"
     },
     {
       "added_at": "2026-08-07 06:00:38",

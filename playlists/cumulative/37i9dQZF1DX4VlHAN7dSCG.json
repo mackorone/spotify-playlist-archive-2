@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u5169\u4eba\u6210\u7d44\u3001\u4e09\u4eba\u6210\u5718\uff0c\u786c\u5730\u4e3b\u6d41\u90fd\u5728\u53f0\u7063\u958b\u82b1\uff01\u98a8\u683c\u8c50\u5bcc\u529b\u91cf\u5927\uff01Cover: \u6211\u662f\u6a5f\u8eca\u5c11\u5973 I'mdifficult",
-  "name": "\u7d44\u5718\u98c6\u6b4c",
+  "description": "\u786c\u5730\u4e3b\u6d41\u90fd\u5728\u958b\u82b1\uff01Cover: aDAN \u859b\u8a52\u4e39",
+  "name": "\u7368\u7acb\u4e4b\u8072",
   "tracks": [
     {
       "album": {
@@ -208,6 +208,24 @@
       "duration_ms": 200464,
       "name": "\\ LUCY!!!!!! /",
       "url": "https://open.spotify.com/track/1xLLP5pWq1XELc9PSMteGM"
+    },
+    {
+      "album": {
+        "name": "A Scorpio Affair",
+        "url": "https://open.spotify.com/album/4tnYg45aPO561e6HxnLDuN"
+      },
+      "artists": [
+        {
+          "name": "Yufu",
+          "url": "https://open.spotify.com/artist/4lq7hzzPRSVIU1bvThHpPj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212909,
+      "name": "A Scorpio Affair",
+      "url": "https://open.spotify.com/track/3y7yzGfRJ2uFmhzfAqnXY8"
     },
     {
       "album": {
@@ -2512,7 +2530,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 292875,
       "name": "In My Mind",
       "url": "https://open.spotify.com/track/6M1rdMgZjNNC1WfV0394Bu"
@@ -5715,6 +5733,24 @@
     },
     {
       "album": {
+        "name": "\u6211\u60f3\u4f60\u6703\u8b8a\u6210\u9019\u6a23\u90fd\u662f\u6211\u5bb3\u7684 (20th Anniversary Remaster)",
+        "url": "https://open.spotify.com/album/3kkBOh0ZKLM1SWPdU6ncvU"
+      },
+      "artists": [
+        {
+          "name": "Tizzy Bac",
+          "url": "https://open.spotify.com/artist/6Rv0ndBVPEQJ7KagPDtC5H"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 398299,
+      "name": "You'll See (Remastered 2026)",
+      "url": "https://open.spotify.com/track/0vLxOWifBURqRVmkFMen8i"
+    },
+    {
+      "album": {
         "name": "You'll See_XX",
         "url": "https://open.spotify.com/album/29XPBlkOqmVs5y3IJycgSK"
       },
@@ -5726,7 +5762,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 308930,
       "name": "You'll See_XX",
       "url": "https://open.spotify.com/track/3t4IPZOJlWQUzFqJAHFVHE"
@@ -10535,6 +10571,24 @@
     },
     {
       "album": {
+        "name": "\u5c31\u9019\u9ebc\u4e00\u9996\u6b4c",
+        "url": "https://open.spotify.com/album/2LF2AyQb7jCfyctRCavc4E"
+      },
+      "artists": [
+        {
+          "name": "aDAN",
+          "url": "https://open.spotify.com/artist/4sbZb3GwHmK7Ou1PVA4U5z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228180,
+      "name": "\u5c31\u9019\u9ebc\u4e00\u9996\u6b4c",
+      "url": "https://open.spotify.com/track/54rFjjuOcWxa2slFBlDJYn"
+    },
+    {
+      "album": {
         "name": "\u5c71\u4e2d\u68ee\u6797 (\u96fb\u5f71\u3010\u5c71\u4e2d\u68ee\u6797\u3011\u4e3b\u984c\u66f2)",
         "url": "https://open.spotify.com/album/1Ma7FMpQ3oWNscFyInAqum"
       },
@@ -12461,6 +12515,24 @@
     },
     {
       "album": {
+        "name": "\u6211\u7684\u4fbf\u7576\u9322\u501f\u4f60\u8cb7\u4e86\u83f8",
+        "url": "https://open.spotify.com/album/2huAy5uAC8fYWsHWNGD3Rp"
+      },
+      "artists": [
+        {
+          "name": "Supercats",
+          "url": "https://open.spotify.com/artist/6L1iinEBGYTEUToUL3twQr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181818,
+      "name": "\u6211\u7684\u4fbf\u7576\u9322\u501f\u4f60\u8cb7\u4e86\u83f8",
+      "url": "https://open.spotify.com/track/7pTKTsNgZrDJmfXPygrCiK"
+    },
+    {
+      "album": {
         "name": "\u66ae\u591c\u5f90\u884c",
         "url": "https://open.spotify.com/album/0ijkqmoHUFvMd8K4uY81Mo"
       },
@@ -12490,7 +12562,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 183692,
       "name": "\u6211\u786e\u5b9a (I'm Sure)",
       "url": "https://open.spotify.com/track/63QKZra02YnbROijJYChjG"
@@ -12856,6 +12928,24 @@
       "duration_ms": 272229,
       "name": "\u642c\u5bb6 Little Zebra",
       "url": "https://open.spotify.com/track/2RHByhR9WiNmhOtAwpHVcN"
+    },
+    {
+      "album": {
+        "name": "\u5973\u4e5f 2",
+        "url": "https://open.spotify.com/album/6YmR6lDOn6VFGSBn9uu0dy"
+      },
+      "artists": [
+        {
+          "name": "\u7ac7\u9756\u7ae5",
+          "url": "https://open.spotify.com/artist/3BE5bmdNoQkPW4qTPH1npC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231002,
+      "name": "\u64c1\u62b1",
+      "url": "https://open.spotify.com/track/25XVVl8gQIzpKKprBS9w1h"
     },
     {
       "album": {
@@ -16834,7 +16924,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 248400,
       "name": "\u7e3d\u6709\u4e00\u5de5",
       "url": "https://open.spotify.com/track/6a1Vc9cjuo3uir25udeagc"
@@ -16856,7 +16946,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 239480,
       "name": "\u7e3d\u6709\u4e00\u9846\u5c6c\u65bc\u4f60\u7684\u661f\u7403 (Your Own Star)",
       "url": "https://open.spotify.com/track/43wspxaX8tKNjkjN8A4Xl5"
@@ -18533,6 +18623,24 @@
     },
     {
       "album": {
+        "name": "\u602a\u7269",
+        "url": "https://open.spotify.com/album/0wfwih6gSe6a5Rtmo2a7fj"
+      },
+      "artists": [
+        {
+          "name": "NeciKen",
+          "url": "https://open.spotify.com/artist/2LzIV2DbLNmH0DG89BNbD6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209852,
+      "name": "\u900f\u660e",
+      "url": "https://open.spotify.com/track/5T1Un5govL0NuWFzThJtbg"
+    },
+    {
+      "album": {
         "name": "\u9019\u4e0d\u662f\u6613\u788e\u54c1\u7684\u5e74\u4ee3",
         "url": "https://open.spotify.com/album/2ehMrJ3HwEA46YBHC5Ru7F"
       },
@@ -18988,7 +19096,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 395355,
       "name": "\u91d1\u9b5a",
       "url": "https://open.spotify.com/track/071oX62odlquYhUsL8V19F"

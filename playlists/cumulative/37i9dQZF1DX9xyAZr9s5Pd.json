@@ -2467,6 +2467,24 @@
     },
     {
       "album": {
+        "name": "quema",
+        "url": "https://open.spotify.com/album/5EgUo26VYrcCkpS4lKr1rE"
+      },
+      "artists": [
+        {
+          "name": "Andry Kiddos",
+          "url": "https://open.spotify.com/artist/3mXFyGsGwiXIybo2Sr4EG2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129000,
+      "name": "quema",
+      "url": "https://open.spotify.com/track/7B8PTPW61P6quUAipFr0S6"
+    },
+    {
+      "album": {
         "name": "Quema o Ilumina",
         "url": "https://open.spotify.com/album/7j8xxj87pZFSbvdNgxxTpb"
       },

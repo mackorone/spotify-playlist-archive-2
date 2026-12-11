@@ -4,7 +4,7 @@
 
 > "Omringd door muizen om motors en al die vieze ratten\. Voor die hele kleine prijs is hij niet meer je makker." \- Casperr
 
-102 songs - 4 hr 34 min
+103 songs - 4 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -49,6 +49,7 @@
 | [Gerechtigheid](https://open.spotify.com/track/1IswIiRshxMSGMWGEdsOuw) | [JayKoppig](https://open.spotify.com/artist/6uQiTAaIF0UBTED52UMcZp) | [Gerechtigheid](https://open.spotify.com/album/3FZgUvklx7yGLJO4GfPtBs) | 3:26 | 2025-06-27 |  |
 | [Grimmig](https://open.spotify.com/track/7mHHDz5Z4HJ3Vusz20ndns) | [Ella](https://open.spotify.com/artist/2LQwOII1L3oQrjWHaNgeWd) | [Grimmig](https://open.spotify.com/album/0pnHayMlrea3RqrkY0h0ay) | 2:08 | 2026-03-12 | 2026-11-03 |
 | [Hell](https://open.spotify.com/track/7AJlgDOogKdezrlVDefj5c) | [Rseis](https://open.spotify.com/artist/5xwEnl3D1t6Y03Mr1YsibX), [Fearblow](https://open.spotify.com/artist/35xHCzQHAXuCWut0PxO793), [RResstante](https://open.spotify.com/artist/2VBibXVmZwmvX8tn3maHMC) | [Hell](https://open.spotify.com/album/425iX3QYrvCFtJLh9n2GFu) | 2:41 | 2026-04-09 | 2026-11-07 |
+| [HIM](https://open.spotify.com/track/627sj6Bfg5Rj7FJ4adNbiP) | [Djaga Djaga](https://open.spotify.com/artist/4mg1S6eUvRL9IZKzEShYB8) | [HIM](https://open.spotify.com/album/020TjvXnBbxagFg6Ifir01) | 2:32 | 2026-12-10 |  |
 | [HOOFD HEET](https://open.spotify.com/track/4vzRLazetY00bIIND51cbG) | [ILLIE](https://open.spotify.com/artist/04fDz5ShbYBrGXsujOoVT5), [Marone](https://open.spotify.com/artist/6BWzlvYNWf5v6W0aoE08x4) | [ILLIEGALITEIT](https://open.spotify.com/album/3i3Tfr42wK3GZ3x8A8AeKF) | 2:48 | 2025-06-27 | 2026-10-02 |
 | [Houma](https://open.spotify.com/track/1QcUHlIkOOFOdl1PAhJDKn) | [BVL](https://open.spotify.com/artist/0uh9dHfZu6d53AyFVaFolJ) | [Houma](https://open.spotify.com/album/3qdZxnCd2DFx397VbCBOTw) | 2:25 | 2026-09-11 |  |
 | [Hurrr Nor Thurr \(feat\. Sexyy Red\)](https://open.spotify.com/track/3raBR3SY78nNv4uGEv3CNY) | [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4), [Sexyy Red](https://open.spotify.com/artist/3DbwFQlvLxRSi2uX8mf81A) | [HABIBTI](https://open.spotify.com/album/0P6B5R3yRSkhkmequL5Yno) | 3:08 | 2026-07-07 | 2026-09-08 |
@@ -100,7 +101,7 @@
 | [Sporttassen](https://open.spotify.com/track/36d9KBxFuAtHaDvkZnhloR) | [Hefner](https://open.spotify.com/artist/0kmyGm8XFYQyoysy0dpuVx), [Mootje](https://open.spotify.com/artist/6h25mcyPFd39bL8lnFELW7) | [Sporttassen](https://open.spotify.com/album/1C5I6oWWNGOHJqFFlMYsMv) | 2:58 | 2025-06-27 | 2026-06-18 |
 | [STRAAT VAN HORMUZ](https://open.spotify.com/track/1EkX8cuRcpKKuAzUch3ALF) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [STRAAT VAN HORMUZ](https://open.spotify.com/album/4Icu867uMbpG2Kq7R0EYIh) | 3:16 | 2026-09-11 |  |
 | [SUPREME](https://open.spotify.com/track/5quw3QXbs7SPmC1bUkHzp7) | [Ashafar](https://open.spotify.com/artist/438nTuoZFCZCyBl33jE9dU), [Leblanco](https://open.spotify.com/artist/3xPDzlchimtvIGqPc1lZl2) | [SUPREME](https://open.spotify.com/album/1h4e2OXH9T9Hb2cHLvC4E7) | 2:12 | 2025-08-28 |  |
-| [Terug Naar Toen \(feat\. Lijpe\)](https://open.spotify.com/track/78MjdEavkSKQCungaxkd7V) | [Boef](https://open.spotify.com/artist/0Jsk5iYMr5aNjHury7blm1), [Lijpe](https://open.spotify.com/artist/6INEFmHKLhMIJAQzHUBAMd) | [93](https://open.spotify.com/album/5tEjoImmdtJeQVYQx9Ogy4) | 3:20 | 2025-06-27 |  |
+| [Terug Naar Toen \(feat\. Lijpe\)](https://open.spotify.com/track/78MjdEavkSKQCungaxkd7V) | [Boef](https://open.spotify.com/artist/0Jsk5iYMr5aNjHury7blm1), [Lijpe](https://open.spotify.com/artist/6INEFmHKLhMIJAQzHUBAMd) | [93](https://open.spotify.com/album/5tEjoImmdtJeQVYQx9Ogy4) | 3:20 | 2025-06-27 | 2026-12-11 |
 | [TOPFIT](https://open.spotify.com/track/6FLujRTgsyT07W57DzfziG) | [C7EVN](https://open.spotify.com/artist/1x3tuAfcbsouIU4tcaSKFw) | [TOPFIT](https://open.spotify.com/album/51IDT6haSxJgdBw0Ncp4ZV) | 1:17 | 2026-10-01 | 2026-11-03 |
 | [U23 \- Freestyle](https://open.spotify.com/track/61saPoK8jz62MCcnWcRkmr) | [Leblanco](https://open.spotify.com/artist/3xPDzlchimtvIGqPc1lZl2) | [U23 \- Freestyle](https://open.spotify.com/album/5KKRZt3Yi7PmctbZNqRjfb) | 2:16 | 2025-06-27 |  |
 | [Wat Gaat](https://open.spotify.com/track/3zVYfCzJ7PPvshOl1Lt0vi) | [PB](https://open.spotify.com/artist/6az4M83MZIelLYgaCKe6Rq) | [Wat Gaat](https://open.spotify.com/album/2aaK8lpaj2jLzU0RQ9CQD1) | 2:05 | 2026-11-19 |  |

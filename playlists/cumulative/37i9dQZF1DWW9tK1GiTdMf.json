@@ -157,6 +157,28 @@
     },
     {
       "album": {
+        "name": ".II",
+        "url": "https://open.spotify.com/album/3JemXdkRBjHCtyqccoBmWp"
+      },
+      "artists": [
+        {
+          "name": ".ANAMIRTA",
+          "url": "https://open.spotify.com/artist/152NNCTZGUSRhS2geGSN4n"
+        },
+        {
+          "name": "Goosie",
+          "url": "https://open.spotify.com/artist/1Q5MLomG7ynZZsa8RcAEwI"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161754,
+      "name": ".pelle",
+      "url": "https://open.spotify.com/track/7B58YGJN3RiMDGfI6NcwsB"
+    },
+    {
+      "album": {
         "name": "0 SENTIMENTO",
         "url": "https://open.spotify.com/album/5DzCgb5qGCuUBPB7DQuWFE"
       },
@@ -3964,7 +3986,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184000,
       "name": "bestia",
       "url": "https://open.spotify.com/track/0vrdXP9gEGviRVofZXwTuu"
@@ -13708,7 +13730,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182000,
       "name": "Godzilla",
       "url": "https://open.spotify.com/track/0FGuBvIqcYBLFMVhQdOMQK"
@@ -16779,6 +16801,28 @@
     },
     {
       "album": {
+        "name": "LA CURA (con Salmo)",
+        "url": "https://open.spotify.com/album/5aQT9mSDBsk7Pu3FbzrZ53"
+      },
+      "artists": [
+        {
+          "name": "Pitta",
+          "url": "https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT"
+        },
+        {
+          "name": "Salmo",
+          "url": "https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194653,
+      "name": "LA CURA (con Salmo)",
+      "url": "https://open.spotify.com/track/3Hdjfw2BGiS7TfrZ2KJSfI"
+    },
+    {
+      "album": {
         "name": "PROTOMARANZA",
         "url": "https://open.spotify.com/album/7974d9vxiVh64fS6m4k0J6"
       },
@@ -18829,6 +18873,24 @@
     },
     {
       "album": {
+        "name": "MALE DAVVERO",
+        "url": "https://open.spotify.com/album/7wOoYAgsrgiV8rRnSbHOpI"
+      },
+      "artists": [
+        {
+          "name": "Iperiixo",
+          "url": "https://open.spotify.com/artist/0WKv1YjYjSTv95Yoz4B7Qv"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151000,
+      "name": "MALE DAVVERO",
+      "url": "https://open.spotify.com/track/5EdrpQKx0GJB0cxyGuJ6Ae"
+    },
+    {
+      "album": {
         "name": "Male e Bene",
         "url": "https://open.spotify.com/album/46pTEEeTXZ0Z4ACn6IHjFd"
       },
@@ -19732,7 +19794,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 120774,
       "name": "microplastiche",
       "url": "https://open.spotify.com/track/51yeFlHZP0S5KQeOWrsWKk"
@@ -25643,6 +25705,24 @@
     },
     {
       "album": {
+        "name": "PUOI SENTIRE?",
+        "url": "https://open.spotify.com/album/42Uuq8lbKvH0gZV9az9r40"
+      },
+      "artists": [
+        {
+          "name": "Dominogodd",
+          "url": "https://open.spotify.com/artist/0cdloSKiB2wHOyKDPCZ7QN"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135620,
+      "name": "PUOI SENTIRE?",
+      "url": "https://open.spotify.com/track/4Z7o5XHzSig7Cn7vtwFm8c"
+    },
+    {
+      "album": {
         "name": "pupille",
         "url": "https://open.spotify.com/album/7JTUUekkfQj1HkQhbGVugt"
       },
@@ -26134,6 +26214,24 @@
       "duration_ms": 166416,
       "name": "Qui per sempre",
       "url": "https://open.spotify.com/track/0PPck0I81P6AGTR1rRJh6s"
+    },
+    {
+      "album": {
+        "name": "ragazza veleno",
+        "url": "https://open.spotify.com/album/7sp3tHdpN7fP5knAkbPvzP"
+      },
+      "artists": [
+        {
+          "name": "Saphe",
+          "url": "https://open.spotify.com/artist/0PfwY5WJuVYmUc6PJzQ9TO"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247384,
+      "name": "ragazza veleno",
+      "url": "https://open.spotify.com/track/0xVER2HLPzC6KbWIbnapAC"
     },
     {
       "album": {
@@ -30903,6 +31001,24 @@
     },
     {
       "album": {
+        "name": "STORTA",
+        "url": "https://open.spotify.com/album/5Af4CyUGzBhfhze4MfeUFu"
+      },
+      "artists": [
+        {
+          "name": "IRBIS37",
+          "url": "https://open.spotify.com/artist/2u9Wpl7T6gCu1t3ymd6aXL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214482,
+      "name": "STORTA",
+      "url": "https://open.spotify.com/track/6W0dxF3aWSeXpzyeLx5qmK"
+    },
+    {
+      "album": {
         "name": "strada di casa",
         "url": "https://open.spotify.com/album/5rkOuQSQBmUPNMFvlE47Io"
       },
@@ -32548,7 +32664,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155111,
       "name": "ti regaler\u00f2 una spada",
       "url": "https://open.spotify.com/track/6hZESvGRaVBXa3xgDW1o2P"

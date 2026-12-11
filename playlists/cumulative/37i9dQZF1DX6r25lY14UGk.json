@@ -739,6 +739,24 @@
     },
     {
       "album": {
+        "name": "Animal",
+        "url": "https://open.spotify.com/album/3TxRXow95cYKbZ2yc6qd4M"
+      },
+      "artists": [
+        {
+          "name": "Kidz Bop Kids",
+          "url": "https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156457,
+      "name": "Animal",
+      "url": "https://open.spotify.com/track/4OZwqg1MroCEyaWFunCAc8"
+    },
+    {
+      "album": {
         "name": "Sooo Wiggly Vol. 2",
         "url": "https://open.spotify.com/album/2YSBAA5ij7uuezojPkpWYc"
       },

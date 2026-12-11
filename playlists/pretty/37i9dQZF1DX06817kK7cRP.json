@@ -1,12 +1,12 @@
 {
   "description": "Soft Jazz beats in the background while you're focusing, studying or relaxing.",
-  "num_followers": 204280,
+  "num_followers": 204287,
   "original_name": "Smooth Jazz Beats",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACKUCbllvK0x705E8khcpSx7SfHM",
+  "snapshot_id": "AAAAALMFmf3jRDF+22HSxE1QOivaL4CJ",
   "tracks": [
     {
       "added_at": "2026-10-16 07:28:54",
@@ -103,8 +103,8 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Harmony",
-        "url": "https://open.spotify.com/album/3kJbuSpcEHxSoJKROpvJfd"
+        "name": "Nightwalk",
+        "url": "https://open.spotify.com/album/1i2XRp6UQR6tGCMHMNSuGW"
       },
       "artists": [
         {
@@ -112,9 +112,9 @@
           "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
         }
       ],
-      "duration_ms": 128888,
-      "name": "Harmony",
-      "url": "https://open.spotify.com/track/3QY1tpcHJRJupHyN3W99Rx"
+      "duration_ms": 121519,
+      "name": "Nightwalk",
+      "url": "https://open.spotify.com/track/3vHDfrh0JSscioPnGvRavd"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -195,8 +195,8 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Nightwalk",
-        "url": "https://open.spotify.com/album/1i2XRp6UQR6tGCMHMNSuGW"
+        "name": "Harmony",
+        "url": "https://open.spotify.com/album/3kJbuSpcEHxSoJKROpvJfd"
       },
       "artists": [
         {
@@ -204,9 +204,9 @@
           "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
         }
       ],
-      "duration_ms": 121519,
-      "name": "Nightwalk",
-      "url": "https://open.spotify.com/track/3vHDfrh0JSscioPnGvRavd"
+      "duration_ms": 128888,
+      "name": "Harmony",
+      "url": "https://open.spotify.com/track/3QY1tpcHJRJupHyN3W99Rx"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -227,30 +227,6 @@
       "duration_ms": 102077,
       "name": "Vacation",
       "url": "https://open.spotify.com/track/0NGkpWYvNF7GOdp5k0wGW5"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
-        "name": "Green Soju",
-        "url": "https://open.spotify.com/album/0bhdYL3ErDclyErpII52fu"
-      },
-      "artists": [
-        {
-          "name": "Langston",
-          "url": "https://open.spotify.com/artist/4PT0WPDrchM47JRRojzjhA"
-        },
-        {
-          "name": "Hicks",
-          "url": "https://open.spotify.com/artist/7o25rnG6F8ccCGxmyGY5mV"
-        },
-        {
-          "name": "ARISU",
-          "url": "https://open.spotify.com/artist/2jqODWgHJI8JDjZOyf7Xy4"
-        }
-      ],
-      "duration_ms": 124235,
-      "name": "Green Soju",
-      "url": "https://open.spotify.com/track/0KFQ697GYrwEscuMJ8oO9V"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -287,6 +263,30 @@
       "duration_ms": 107294,
       "name": "Backhouse Bounce",
       "url": "https://open.spotify.com/track/4nsiwpMeYUodbmMBs17OEZ"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "Green Soju",
+        "url": "https://open.spotify.com/album/0bhdYL3ErDclyErpII52fu"
+      },
+      "artists": [
+        {
+          "name": "Langston",
+          "url": "https://open.spotify.com/artist/4PT0WPDrchM47JRRojzjhA"
+        },
+        {
+          "name": "Hicks",
+          "url": "https://open.spotify.com/artist/7o25rnG6F8ccCGxmyGY5mV"
+        },
+        {
+          "name": "ARISU",
+          "url": "https://open.spotify.com/artist/2jqODWgHJI8JDjZOyf7Xy4"
+        }
+      ],
+      "duration_ms": 124235,
+      "name": "Green Soju",
+      "url": "https://open.spotify.com/track/0KFQ697GYrwEscuMJ8oO9V"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Your Vibe",
-        "url": "https://open.spotify.com/album/1eD9lTW6CovQPyM1bZGxDJ"
-      },
-      "artists": [
-        {
-          "name": "Screen Jazzmaster",
-          "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
-        }
-      ],
-      "duration_ms": 122926,
-      "name": "Your Vibe",
-      "url": "https://open.spotify.com/track/6j28jY5MmBEnokS9i3irIr"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
         "name": "Velvet Hours",
         "url": "https://open.spotify.com/album/1rDPoVP7U1erNslRjWyMZ8"
       },
@@ -415,42 +399,18 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Arizona",
-        "url": "https://open.spotify.com/album/2Sb3J6ExQSAl16YdNkgKys"
+        "name": "Your Vibe",
+        "url": "https://open.spotify.com/album/1eD9lTW6CovQPyM1bZGxDJ"
       },
       "artists": [
         {
-          "name": "lorleaf",
-          "url": "https://open.spotify.com/artist/4dIQxgH4s739dGAHaKAw0y"
-        },
-        {
-          "name": "Jones McJonsen",
-          "url": "https://open.spotify.com/artist/7HOOvYURNE4ioNmIPclYhZ"
+          "name": "Screen Jazzmaster",
+          "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
         }
       ],
-      "duration_ms": 149624,
-      "name": "Arizona",
-      "url": "https://open.spotify.com/track/2mag4uJrjz3ub8ycjASBrZ"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
-        "name": "Lava Lamp",
-        "url": "https://open.spotify.com/album/4uaf1d87TUIuyo60wU09WK"
-      },
-      "artists": [
-        {
-          "name": "Lock",
-          "url": "https://open.spotify.com/artist/0gpKex5pDrVpQ6YGOrOb6A"
-        },
-        {
-          "name": "pepperonibeats",
-          "url": "https://open.spotify.com/artist/6umzt0RZKFvgGpph8tRqDT"
-        }
-      ],
-      "duration_ms": 125783,
-      "name": "Lava Lamp",
-      "url": "https://open.spotify.com/track/1Zk4cXeXgFzRZRFxj9xqqc"
+      "duration_ms": 122926,
+      "name": "Your Vibe",
+      "url": "https://open.spotify.com/track/6j28jY5MmBEnokS9i3irIr"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -475,6 +435,26 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
+        "name": "Lava Lamp",
+        "url": "https://open.spotify.com/album/4uaf1d87TUIuyo60wU09WK"
+      },
+      "artists": [
+        {
+          "name": "Lock",
+          "url": "https://open.spotify.com/artist/0gpKex5pDrVpQ6YGOrOb6A"
+        },
+        {
+          "name": "pepperonibeats",
+          "url": "https://open.spotify.com/artist/6umzt0RZKFvgGpph8tRqDT"
+        }
+      ],
+      "duration_ms": 125783,
+      "name": "Lava Lamp",
+      "url": "https://open.spotify.com/track/1Zk4cXeXgFzRZRFxj9xqqc"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
         "name": "skills",
         "url": "https://open.spotify.com/album/6wrc9Wgs0TbJBweRqWWj8W"
       },
@@ -487,6 +467,26 @@
       "duration_ms": 120000,
       "name": "skills",
       "url": "https://open.spotify.com/track/2I0IyaxKWCbpsWpKqTm17U"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "Arizona",
+        "url": "https://open.spotify.com/album/2Sb3J6ExQSAl16YdNkgKys"
+      },
+      "artists": [
+        {
+          "name": "lorleaf",
+          "url": "https://open.spotify.com/artist/4dIQxgH4s739dGAHaKAw0y"
+        },
+        {
+          "name": "Jones McJonsen",
+          "url": "https://open.spotify.com/artist/7HOOvYURNE4ioNmIPclYhZ"
+        }
+      ],
+      "duration_ms": 149624,
+      "name": "Arizona",
+      "url": "https://open.spotify.com/track/2mag4uJrjz3ub8ycjASBrZ"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -527,8 +527,8 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Wind",
-        "url": "https://open.spotify.com/album/0UkQR5qvcniCN4wF8Xu7e1"
+        "name": "moments",
+        "url": "https://open.spotify.com/album/4JNzCvA37BbzSpNWVDIDqi"
       },
       "artists": [
         {
@@ -536,29 +536,13 @@
           "url": "https://open.spotify.com/artist/6g67HuwuliYaN3y0I3C3o8"
         },
         {
-          "name": "The Flipside",
-          "url": "https://open.spotify.com/artist/3mY04DjYiRz57V8FeLyuJ1"
+          "name": "wielandwieland",
+          "url": "https://open.spotify.com/artist/5Lz8NfVK4TCVMmRTfaak6n"
         }
       ],
-      "duration_ms": 130500,
-      "name": "Wind",
-      "url": "https://open.spotify.com/track/604BAQOd2ZXTnQkVIUKK1c"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
-        "name": "Know You",
-        "url": "https://open.spotify.com/album/6E1T3eTNSIxE8UrqOmb2QW"
-      },
-      "artists": [
-        {
-          "name": "Korey Wade",
-          "url": "https://open.spotify.com/artist/5EMhnsc8XoFAR7Cpb8TjPv"
-        }
-      ],
-      "duration_ms": 136062,
-      "name": "Know You",
-      "url": "https://open.spotify.com/track/1XJxXhc5f6USETATnHxdzc"
+      "duration_ms": 113323,
+      "name": "tuesday evenings",
+      "url": "https://open.spotify.com/track/1Rl4Qph0hXgF6cadGi4qcd"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -579,6 +563,22 @@
       "duration_ms": 137142,
       "name": "canvas",
       "url": "https://open.spotify.com/track/3CrwuTDI5YwuPJhUZrG6vg"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "Know You",
+        "url": "https://open.spotify.com/album/6E1T3eTNSIxE8UrqOmb2QW"
+      },
+      "artists": [
+        {
+          "name": "Korey Wade",
+          "url": "https://open.spotify.com/artist/5EMhnsc8XoFAR7Cpb8TjPv"
+        }
+      ],
+      "duration_ms": 136062,
+      "name": "Know You",
+      "url": "https://open.spotify.com/track/1XJxXhc5f6USETATnHxdzc"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -619,8 +619,8 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "moments",
-        "url": "https://open.spotify.com/album/4JNzCvA37BbzSpNWVDIDqi"
+        "name": "Wind",
+        "url": "https://open.spotify.com/album/0UkQR5qvcniCN4wF8Xu7e1"
       },
       "artists": [
         {
@@ -628,13 +628,13 @@
           "url": "https://open.spotify.com/artist/6g67HuwuliYaN3y0I3C3o8"
         },
         {
-          "name": "wielandwieland",
-          "url": "https://open.spotify.com/artist/5Lz8NfVK4TCVMmRTfaak6n"
+          "name": "The Flipside",
+          "url": "https://open.spotify.com/artist/3mY04DjYiRz57V8FeLyuJ1"
         }
       ],
-      "duration_ms": 113323,
-      "name": "tuesday evenings",
-      "url": "https://open.spotify.com/track/1Rl4Qph0hXgF6cadGi4qcd"
+      "duration_ms": 130500,
+      "name": "Wind",
+      "url": "https://open.spotify.com/track/604BAQOd2ZXTnQkVIUKK1c"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Good Life",
-        "url": "https://open.spotify.com/album/1ICaCOfTCfaa6lIImFCKx4"
-      },
-      "artists": [
-        {
-          "name": "Harry Hawaii",
-          "url": "https://open.spotify.com/artist/7fQVHvcP2LSpPU3pNU7wKA"
-        }
-      ],
-      "duration_ms": 126005,
-      "name": "Good Life",
-      "url": "https://open.spotify.com/track/2Ud7OQ3gvBuKOhMrzX1SVe"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
         "name": "Home Cottage",
         "url": "https://open.spotify.com/album/76o4eRw1lGY1NCXMWHyV4i"
       },
@@ -999,22 +983,18 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Missed The Bus",
-        "url": "https://open.spotify.com/album/1avRrVZQ9pw41KpqYowUC3"
+        "name": "Good Life",
+        "url": "https://open.spotify.com/album/1ICaCOfTCfaa6lIImFCKx4"
       },
       "artists": [
         {
-          "name": "Drxnk",
-          "url": "https://open.spotify.com/artist/0wN7ALPeSqOb16sG7vl4RC"
-        },
-        {
-          "name": "S\u00e1tyr",
-          "url": "https://open.spotify.com/artist/5D6V4Z6oPz4waooiuBaWIf"
+          "name": "Harry Hawaii",
+          "url": "https://open.spotify.com/artist/7fQVHvcP2LSpPU3pNU7wKA"
         }
       ],
-      "duration_ms": 99397,
-      "name": "Missed The Bus",
-      "url": "https://open.spotify.com/track/2xjiEAWpBAOzrW23LNTBH6"
+      "duration_ms": 126005,
+      "name": "Good Life",
+      "url": "https://open.spotify.com/track/2Ud7OQ3gvBuKOhMrzX1SVe"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -1039,6 +1019,26 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
+        "name": "Missed The Bus",
+        "url": "https://open.spotify.com/album/1avRrVZQ9pw41KpqYowUC3"
+      },
+      "artists": [
+        {
+          "name": "Drxnk",
+          "url": "https://open.spotify.com/artist/0wN7ALPeSqOb16sG7vl4RC"
+        },
+        {
+          "name": "S\u00e1tyr",
+          "url": "https://open.spotify.com/artist/5D6V4Z6oPz4waooiuBaWIf"
+        }
+      ],
+      "duration_ms": 99397,
+      "name": "Missed The Bus",
+      "url": "https://open.spotify.com/track/2xjiEAWpBAOzrW23LNTBH6"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
         "name": "Coastlines",
         "url": "https://open.spotify.com/album/3blTvmgTpVLMMpVAppaYNi"
       },
@@ -1059,26 +1059,6 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Feels Like Home",
-        "url": "https://open.spotify.com/album/2f7pevpH8LUkHCSTRdUh1D"
-      },
-      "artists": [
-        {
-          "name": "OMMI",
-          "url": "https://open.spotify.com/artist/75GHk4deBRJlGhw6TehRuR"
-        },
-        {
-          "name": "Korey Wade",
-          "url": "https://open.spotify.com/artist/5EMhnsc8XoFAR7Cpb8TjPv"
-        }
-      ],
-      "duration_ms": 114394,
-      "name": "Feels Like Home",
-      "url": "https://open.spotify.com/track/7Bcs07Br3nImaiqs5kXcpP"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
         "name": "Midwinter",
         "url": "https://open.spotify.com/album/1xt4asJhgJkJrHP3DAELoz"
       },
@@ -1095,6 +1075,26 @@
       "duration_ms": 129473,
       "name": "Midwinter",
       "url": "https://open.spotify.com/track/54HrOr8kE2HJZb1af5qBuD"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "Feels Like Home",
+        "url": "https://open.spotify.com/album/2f7pevpH8LUkHCSTRdUh1D"
+      },
+      "artists": [
+        {
+          "name": "OMMI",
+          "url": "https://open.spotify.com/artist/75GHk4deBRJlGhw6TehRuR"
+        },
+        {
+          "name": "Korey Wade",
+          "url": "https://open.spotify.com/artist/5EMhnsc8XoFAR7Cpb8TjPv"
+        }
+      ],
+      "duration_ms": 114394,
+      "name": "Feels Like Home",
+      "url": "https://open.spotify.com/track/7Bcs07Br3nImaiqs5kXcpP"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -1183,26 +1183,6 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "sunday morning stroll",
-        "url": "https://open.spotify.com/album/6betGZCqz1FSDDVjylmDtW"
-      },
-      "artists": [
-        {
-          "name": "Montreux Stay-Behinds",
-          "url": "https://open.spotify.com/artist/5mEBf65zxCBabQFW03V6xd"
-        },
-        {
-          "name": "chill.farm",
-          "url": "https://open.spotify.com/artist/4tPOKN9ZM2sn8f6F0cRVmF"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "sunday morning stroll",
-      "url": "https://open.spotify.com/track/4DNoCeluuyNlWt9FrEQYyi"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
         "name": "Cruise Control",
         "url": "https://open.spotify.com/album/7tSLPHy2Sg8YmHTTvREaAB"
       },
@@ -1219,6 +1199,26 @@
       "duration_ms": 144000,
       "name": "Cruise Control",
       "url": "https://open.spotify.com/track/5xSQbBayVvZcjreQ4t3KhQ"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "sunday morning stroll",
+        "url": "https://open.spotify.com/album/6betGZCqz1FSDDVjylmDtW"
+      },
+      "artists": [
+        {
+          "name": "Montreux Stay-Behinds",
+          "url": "https://open.spotify.com/artist/5mEBf65zxCBabQFW03V6xd"
+        },
+        {
+          "name": "chill.farm",
+          "url": "https://open.spotify.com/artist/4tPOKN9ZM2sn8f6F0cRVmF"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "sunday morning stroll",
+      "url": "https://open.spotify.com/track/4DNoCeluuyNlWt9FrEQYyi"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -1335,22 +1335,6 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Hi",
-        "url": "https://open.spotify.com/album/6zAeYgebURbZNvR5AoyQ7A"
-      },
-      "artists": [
-        {
-          "name": "Sidual.",
-          "url": "https://open.spotify.com/artist/5ghUUQxtMMankpzWRxckkI"
-        }
-      ],
-      "duration_ms": 175714,
-      "name": "Hi",
-      "url": "https://open.spotify.com/track/4ndGRAECW0JscMcund7I7Q"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
         "name": "THIQ",
         "url": "https://open.spotify.com/album/58DFMetPJSIf1H2uhefB6u"
       },
@@ -1363,6 +1347,22 @@
       "duration_ms": 143283,
       "name": "THIQ",
       "url": "https://open.spotify.com/track/0nVkXSPPznif7IifqC2T8H"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "Hi",
+        "url": "https://open.spotify.com/album/6zAeYgebURbZNvR5AoyQ7A"
+      },
+      "artists": [
+        {
+          "name": "Sidual.",
+          "url": "https://open.spotify.com/artist/5ghUUQxtMMankpzWRxckkI"
+        }
+      ],
+      "duration_ms": 175714,
+      "name": "Hi",
+      "url": "https://open.spotify.com/track/4ndGRAECW0JscMcund7I7Q"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -1419,22 +1419,6 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "brief staycation",
-        "url": "https://open.spotify.com/album/2SdYBTDZjriMIdyAqphN2S"
-      },
-      "artists": [
-        {
-          "name": "Pat Laine",
-          "url": "https://open.spotify.com/artist/4ayEtUqC4VtbghdfnMjW9g"
-        }
-      ],
-      "duration_ms": 131137,
-      "name": "brief staycation",
-      "url": "https://open.spotify.com/track/1ZipyL9f6fwhuSEnh9Z5gO"
-    },
-    {
-      "added_at": "2026-10-16 07:28:54",
-      "album": {
         "name": "Party Life",
         "url": "https://open.spotify.com/album/1UGqZB7FGCWvMbwdc2eAW1"
       },
@@ -1447,6 +1431,22 @@
       "duration_ms": 189521,
       "name": "Yellow Rose",
       "url": "https://open.spotify.com/track/0NoXLmUqcyoGB6mwGA1HmC"
+    },
+    {
+      "added_at": "2026-10-16 07:28:54",
+      "album": {
+        "name": "brief staycation",
+        "url": "https://open.spotify.com/album/2SdYBTDZjriMIdyAqphN2S"
+      },
+      "artists": [
+        {
+          "name": "Pat Laine",
+          "url": "https://open.spotify.com/artist/4ayEtUqC4VtbghdfnMjW9g"
+        }
+      ],
+      "duration_ms": 131137,
+      "name": "brief staycation",
+      "url": "https://open.spotify.com/track/1ZipyL9f6fwhuSEnh9Z5gO"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -1743,8 +1743,8 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Classic",
-        "url": "https://open.spotify.com/album/1UcpTP6wYotthmSrBtDg3X"
+        "name": "Lush Life",
+        "url": "https://open.spotify.com/album/6emeWUHnD2Sro9YwBlsblI"
       },
       "artists": [
         {
@@ -1752,9 +1752,9 @@
           "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
         }
       ],
-      "duration_ms": 117073,
-      "name": "Classic",
-      "url": "https://open.spotify.com/track/5pLwQA52xYGDpK0EEEFRyF"
+      "duration_ms": 114000,
+      "name": "Lush Life",
+      "url": "https://open.spotify.com/track/7asjWIkKWVDRz6hy6O6uaC"
     },
     {
       "added_at": "2026-10-16 07:28:54",
@@ -1775,8 +1775,8 @@
     {
       "added_at": "2026-10-16 07:28:54",
       "album": {
-        "name": "Lush Life",
-        "url": "https://open.spotify.com/album/6emeWUHnD2Sro9YwBlsblI"
+        "name": "Classic",
+        "url": "https://open.spotify.com/album/1UcpTP6wYotthmSrBtDg3X"
       },
       "artists": [
         {
@@ -1784,9 +1784,9 @@
           "url": "https://open.spotify.com/artist/0ccv58yNhOu5FERx9Kpvgt"
         }
       ],
-      "duration_ms": 114000,
-      "name": "Lush Life",
-      "url": "https://open.spotify.com/track/7asjWIkKWVDRz6hy6O6uaC"
+      "duration_ms": 117073,
+      "name": "Classic",
+      "url": "https://open.spotify.com/track/5pLwQA52xYGDpK0EEEFRyF"
     }
   ],
   "unique_name": "Smooth Jazz Beats",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 8,247 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,103 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,14 +22,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 12 | [Broken Wings](https://open.spotify.com/track/78FHUZRbFDCG6VkRAQdFLm) | [Mr\. Mister](https://open.spotify.com/artist/7Bah8E0kCETqEpAHI6CPzQ) | [Welcome To The Real World](https://open.spotify.com/album/682sQ449vmcJXS2AGIMrsl) | 5:43 |
 | 13 | [Gold](https://open.spotify.com/track/2X9fsxb6O6bYEopJYmUbNC) | [Spandau Ballet](https://open.spotify.com/artist/2urZrEdsq72kx0UzfYN8Yv) | [Gold \- The Best of Spandau Ballet](https://open.spotify.com/album/5UUutTu9xlQnG9duYrIIW7) | 3:51 |
 | 14 | [More Than This](https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185) | [Roxy Music](https://open.spotify.com/artist/3fhOTtm0LBJ3Ojn4hIljLo) | [Avalon](https://open.spotify.com/album/3JXODSjT9mUz2lIb4YIErw) | 4:30 |
-| 15 | [Video Killed The Radio Star](https://open.spotify.com/track/6t1FIJlZWTQfIZhsGjaulM) | [The Buggles](https://open.spotify.com/artist/057gc1fxmJ2vkctjQJ7Tal) | [The Age Of Plastic](https://open.spotify.com/album/5KKpKvLOS4tCV7cSOwIOWF) | 4:13 |
-| 16 | [Bark at the Moon](https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs) | [Ozzy Osbourne](https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY) | [Bark At The Moon \(Expanded Edition\)](https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn) | 4:17 |
+| 15 | [Bark at the Moon](https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs) | [Ozzy Osbourne](https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY) | [Bark At The Moon \(Expanded Edition\)](https://open.spotify.com/album/537qKeG5gbEvKJpQ4Qmszn) | 4:17 |
+| 16 | [Video Killed The Radio Star](https://open.spotify.com/track/6t1FIJlZWTQfIZhsGjaulM) | [The Buggles](https://open.spotify.com/artist/057gc1fxmJ2vkctjQJ7Tal) | [The Age Of Plastic](https://open.spotify.com/album/5KKpKvLOS4tCV7cSOwIOWF) | 4:13 |
 | 17 | [Sister Christian](https://open.spotify.com/track/57trQKFZdJxHia4sMJioWk) | [Night Ranger](https://open.spotify.com/artist/1Ha0Fz4i0d4gu5fZbhBCtH) | [Midnight Madness](https://open.spotify.com/album/0XSzjoQ6rMkWeoOQdQAWRs) | 5:02 |
 | 18 | [Peace Sells \- Remastered](https://open.spotify.com/track/5a2hIQWInPjqkkFiUEgxoX) | [Megadeth](https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf) | [Peace Sells...But Who's Buying \(Deluxe Edition \- Remastered\)](https://open.spotify.com/album/4PqSk2iBHnsYQK0ecXjS9k) | 4:04 |
 | 19 | [Sunglasses At Night](https://open.spotify.com/track/1QbQL5m30YNvukitIqAnFG) | [Corey Hart](https://open.spotify.com/artist/0smy8yDrRoI4CnhpOuthg0) | [The Singles](https://open.spotify.com/album/5BDE3Z6clvwbPoWWwiSyGp) | 5:20 |
 | 20 | [Keep On Loving You \(2024 Remaster\)](https://open.spotify.com/track/3PzK9Rm8DANCry1ivpAuy7) | [REO Speedwagon](https://open.spotify.com/artist/55vs7NT1KxcFjbMC4y202E) | [Hi Infidelity \(2024 Remaster\)](https://open.spotify.com/album/7yvlmAcOx3Ru6hDzJx1TWh) | 3:20 |
-| 21 | [Tempted](https://open.spotify.com/track/5r2z0FHOoFI06GZEVGDjzM) | [Squeeze](https://open.spotify.com/artist/6Jrj26oAY96EEC2lqC6fua) | [East Side Story](https://open.spotify.com/album/4178w40uOpDld2RnR1ifCy) | 4:00 |
-| 22 | [Last Night a D.J\. Saved My Life](https://open.spotify.com/track/7pHswjfOmxFhnsq5XYrkTS) | [Indeep](https://open.spotify.com/artist/50xejJlMNloQ4PUB7lGP9h) | [Last Night a D.J\. Saved My Life](https://open.spotify.com/album/2WKOkBQI3FDC1KqWs9pBk2) | 5:40 |
+| 21 | [Last Night a D.J\. Saved My Life](https://open.spotify.com/track/7pHswjfOmxFhnsq5XYrkTS) | [Indeep](https://open.spotify.com/artist/50xejJlMNloQ4PUB7lGP9h) | [Last Night a D.J\. Saved My Life](https://open.spotify.com/album/2WKOkBQI3FDC1KqWs9pBk2) | 5:40 |
+| 22 | [Tempted](https://open.spotify.com/track/5r2z0FHOoFI06GZEVGDjzM) | [Squeeze](https://open.spotify.com/artist/6Jrj26oAY96EEC2lqC6fua) | [East Side Story](https://open.spotify.com/album/4178w40uOpDld2RnR1ifCy) | 4:00 |
 | 23 | [Cum on Feel the Noize](https://open.spotify.com/track/6FBmHx1FuaSnTnnnaThgbF) | [Quiet Riot](https://open.spotify.com/artist/1dLWg6m8RRhizsdqJbhyj3) | [Quiet Riot \- Greatest Hits](https://open.spotify.com/album/1JSjQhsnC2xElFjTVG3Qhy) | 4:47 |
 | 24 | [Pale Shelter](https://open.spotify.com/track/3bq6GVy7ol5FdMU0OtKVkz) | [Tears For Fears](https://open.spotify.com/artist/4bthk9UfsYUYdcFyqxmSUU) | [The Hurting \(Deluxe Edition\)](https://open.spotify.com/album/6Sv5PjYWap5poTCrJJYjwk) | 4:03 |
 | 25 | [I'll Be Good](https://open.spotify.com/track/2SPNs07BKygbkbf48KNFEQ) | [Rene & Angela](https://open.spotify.com/artist/01Wck2m10xhdxUrLaMq60y) | [Street Called Desire \(Expanded Edition\)](https://open.spotify.com/album/3pUaS5txjbE7K6LwdTTay5) | 5:21 |
@@ -76,8 +76,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 66 | [Magic's Wand](https://open.spotify.com/track/36NJUiNewXaHmAEln2KG0Z) | [Whodini](https://open.spotify.com/artist/4dBOV77d0Fy9KcTZkieXcu) | [Funky Beat: The Best Of Whodini](https://open.spotify.com/album/4ZBTpx9ju9NzpId9WZMBph) | 5:37 |
 | 67 | [Poison Arrow](https://open.spotify.com/track/3PzT8HdsF1kqkiF8eqXhmB) | [ABC](https://open.spotify.com/artist/2s79xe5F6eUQkjwjww27Fh) | [20th Century Masters: The Millennium Collection: Best Of ABC](https://open.spotify.com/album/25wSOjnexSXVdtSmUyELkk) | 3:26 |
 | 68 | [Añunga Ñunga](https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL) | [Irakere](https://open.spotify.com/artist/2xbLfmO8N89nCiA55XsSeI) | [THE BEST OF IRAKERE](https://open.spotify.com/album/3AGqXHRrA1xhUM2TRHhKmV) | 6:01 |
-| 69 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
-| 70 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
+| 69 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
+| 70 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
 | 71 | [Raining Blood](https://open.spotify.com/track/01Mpj13vURSO3cCLprPt5T) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood](https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN) | 4:14 |
 | 72 | [She Sells Sanctuary](https://open.spotify.com/track/66glXjjFvlS5r1gDUK4ugq) | [The Cult](https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS) | [Pure Cult](https://open.spotify.com/album/34rzRePuHmHNXxYEAge4E9) | 4:12 |
 | 73 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 101 | [Act Like You Know](https://open.spotify.com/track/057OXepOd9iu0BcPsA3ufX) | [Fat Larry's Band](https://open.spotify.com/artist/0DapOnrmvQGwToOmgk6Fz8) | [Breakin Out](https://open.spotify.com/album/6hqL5anxKEoaXiPSZkezut) | 0:48 |
 | 102 | [A Gozar Con Mi Combo](https://open.spotify.com/track/1Jrz51wVnENgdwmJw9qWv2) | [Cachao](https://open.spotify.com/artist/1Qa5p9ajnRIvq7bfsdtzqQ) | [Master Sessions Volume I](https://open.spotify.com/album/0YOruYXLt4ZpouDf9aOFHf) | 6:18 |
 
-Snapshot ID: `AAAAALQcHi3MFg/fuIUIy0DzjvnW+I6g`
+Snapshot ID: `AAAAAKNivzZGzK4tdFQ6foYr7BIPzkv9`

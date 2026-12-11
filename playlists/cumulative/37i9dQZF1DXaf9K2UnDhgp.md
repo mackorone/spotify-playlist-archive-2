@@ -4,7 +4,7 @@
 
 > Riffing around the Christmas tree with Fall Out Boy.
 
-240 songs - 13 hr 7 min
+241 songs - 13 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@
 | [Fairytale of New York \(feat\. Kirsty MacColl\)](https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK) | [The Pogues](https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH), [Kirsty MacColl](https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq) | [If I Should Fall from Grace with God \(Expanded Edition\)](https://open.spotify.com/album/4V92Puney9WxGPecKtLG4L) | 4:32 | 2022-11-09 |  |
 | [Father Christmas](https://open.spotify.com/track/5U0TaXGTMzraMovH4YVDzn) | [Bad Religion](https://open.spotify.com/artist/2yJwXpWAQOOl5XFzbCxLs9) | [Father Christmas](https://open.spotify.com/album/1nLuPilmOhqU4iE4XCMsPR) | 2:56 | 2021-11-26 | 2022-07-29 |
 | [Father Christmas](https://open.spotify.com/track/606bXynpjFXW1YLOkWCeeC) | [Bad Religion](https://open.spotify.com/artist/2yJwXpWAQOOl5XFzbCxLs9) | [Father Christmas](https://open.spotify.com/album/3Q70AtqjnWHfV7Sfvox7Jw) | 2:56 | 2021-11-26 | 2022-11-09 |
-| [Father Christmas](https://open.spotify.com/track/2fARp1aruu7SCi4e3XdnwP) | [Lauran Hibberd](https://open.spotify.com/artist/33ReZaGVb63WaJE68WgWuU) | [Father Christmas](https://open.spotify.com/album/7voAxY5cusvcdJynnQzggG) | 3:19 | 2022-12-20 |  |
+| [Father Christmas](https://open.spotify.com/track/2fARp1aruu7SCi4e3XdnwP) | [Lauran Hibberd](https://open.spotify.com/artist/33ReZaGVb63WaJE68WgWuU) | [Father Christmas](https://open.spotify.com/album/7voAxY5cusvcdJynnQzggG) | 3:19 | 2022-12-20 | 2026-12-11 |
 | [Father Christmas](https://open.spotify.com/track/6M2vktau9g7DbSDySsco8e) | [The Kinks](https://open.spotify.com/artist/1SQRv42e4PjEYfPhS0Tk9E) | [Picture Book](https://open.spotify.com/album/1YB1LqKpVsdtL9dmjhWXGf) | 3:40 | 2021-11-26 |  |
 | [Father Christmas](https://open.spotify.com/track/6eiS2z4hXTZ2VsNBJHsvM3) | [The Kinks](https://open.spotify.com/artist/1SQRv42e4PjEYfPhS0Tk9E) | [Picture Book](https://open.spotify.com/album/74kgMXHNs79ChPu0xi8FAe) | 3:40 | 2023-10-25 | 2024-04-19 |
 | [Father Christmas](https://open.spotify.com/track/0wtZQyqCVwaF5QuqkbHZT9) | [The Kinks](https://open.spotify.com/artist/1SQRv42e4PjEYfPhS0Tk9E) | [Come Dancing with the Kinks \(The Best of the Kinks 1977\-1986\)](https://open.spotify.com/album/0JnB2CLFLJqHrqsCQr3auR) | 3:42 | 2021-11-26 | 2023-11-17 |
@@ -160,6 +160,7 @@
 | [Nothing For Christmas](https://open.spotify.com/track/7oAq8Lm87Wk5ogjkJ9w0n9) | [New Found Glory](https://open.spotify.com/artist/4ghjRm4M2vChDfTUycx0Ce) | [Nothing For Christmas](https://open.spotify.com/album/1rCvPSC0DI4dclEYbyyg67) | 3:43 | 2021-11-26 |  |
 | [O Family \(Why Can't I Leave\)](https://open.spotify.com/track/4jin1Yy8zECo9GA2V5f27L) | [The Orphan The Poet](https://open.spotify.com/artist/4cqHx0neEP7BFbGlKkmIHQ) | [O Family \(Why Can't I Leave\)](https://open.spotify.com/album/3VBQvEjSggD2SN2yaZBzn7) | 2:34 | 2021-11-26 | 2022-11-09 |
 | [O Holy Night](https://open.spotify.com/track/60nAcvowUyfI1d4C4I5AMr) | [Go Radio](https://open.spotify.com/artist/0abIHznUj0oKhDB29cpBZ9) | [Tis The Season To Be Fearless](https://open.spotify.com/album/7LEZCqGn4YQ5NsO1pj2E6a) | 4:31 | 2021-11-26 | 2022-11-09 |
+| [O Holy Night](https://open.spotify.com/track/6w483e6FtpxXM08pIwXnEN) | [Nathan Willett](https://open.spotify.com/artist/7wEIArE2DKbAdDH0G6jxyA) | [New & Used](https://open.spotify.com/album/5jSHfcmmFnNGq1Ykm0ZaRE) | 3:54 | 2026-12-11 |  |
 | [Oh Holy Night](https://open.spotify.com/track/3YbjsDg6swqZPjmOobf6Hs) | [Apocalyptica](https://open.spotify.com/artist/4Lm0pUvmisUHMdoky5ch2I) | [Oh Holy Night](https://open.spotify.com/album/7AamTlpklHzHo8Ki6mhQfK) | 4:55 | 2021-11-26 | 2023-12-02 |
 | [Oh My Christmas Tree](https://open.spotify.com/track/4GARaubo2Crixv8UVOIAe7) | [My Morning Jacket](https://open.spotify.com/artist/43O3c6wewpzPKwVaGEEtBM) | [Happy Holiday!](https://open.spotify.com/album/3OM6XAmkfIl5mSmTnyekOO) | 4:12 | 2023-11-24 |  |
 | [Oh, Holy Night](https://open.spotify.com/track/7vu44m5Z9nUQY4y3eWpXgD) | [Hey Monday](https://open.spotify.com/artist/6we2CCxymhh4v30lZRhhpa) | [The Christmas EP](https://open.spotify.com/album/09sySCP5nPgwgFRz0rJ0Nm) | 3:34 | 2021-11-26 |  |

@@ -1,28 +1,32 @@
 {
-  "description": "Tomorrow's <a href=\"spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n\">dance hits</a>, featuring Omar+",
-  "num_followers": 1798499,
+  "description": "Tomorrow's <a href=\"spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n\">dance hits</a>, featuring X Club and KETTAMA",
+  "num_followers": 1798359,
   "original_name": "Dance Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPML8M7ocubwcmDfArHU7H9QTejO",
+  "snapshot_id": "AAAAADrrNZKjtm4y8/ESt+tUihoMB4zw",
   "tracks": [
     {
-      "added_at": "2026-12-04 05:00:50",
+      "added_at": "2026-12-11 05:00:43",
       "album": {
-        "name": "White Jeep",
-        "url": "https://open.spotify.com/album/5UwyJkZMfucNz2dWvTJNqx"
+        "name": "Heaven Knows",
+        "url": "https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB"
       },
       "artists": [
         {
-          "name": "Omar+",
-          "url": "https://open.spotify.com/artist/06HO1b1nd4kQzRakdZBTSc"
+          "name": "X CLUB.",
+          "url": "https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ"
+        },
+        {
+          "name": "KETTAMA",
+          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
         }
       ],
-      "duration_ms": 192005,
-      "name": "White Jeep",
-      "url": "https://open.spotify.com/track/1foMReJmDkBZLxvzbMbuDd"
+      "duration_ms": 238782,
+      "name": "Heaven Knows",
+      "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
     },
     {
       "added_at": "2026-12-04 05:00:50",
@@ -43,6 +47,46 @@
       "duration_ms": 158898,
       "name": "fine lil shiii",
       "url": "https://open.spotify.com/track/106q4adDEY7C6uuthKmx1d"
+    },
+    {
+      "added_at": "2026-12-11 05:00:43",
+      "album": {
+        "name": "Peach",
+        "url": "https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw"
+      },
+      "artists": [
+        {
+          "name": "Vintage Culture",
+          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
+        },
+        {
+          "name": "Nariman",
+          "url": "https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va"
+        },
+        {
+          "name": "SOLIN",
+          "url": "https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i"
+        }
+      ],
+      "duration_ms": 210235,
+      "name": "Peach",
+      "url": "https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7"
+    },
+    {
+      "added_at": "2026-12-04 05:00:50",
+      "album": {
+        "name": "White Jeep",
+        "url": "https://open.spotify.com/album/5UwyJkZMfucNz2dWvTJNqx"
+      },
+      "artists": [
+        {
+          "name": "Omar+",
+          "url": "https://open.spotify.com/artist/06HO1b1nd4kQzRakdZBTSc"
+        }
+      ],
+      "duration_ms": 192005,
+      "name": "White Jeep",
+      "url": "https://open.spotify.com/track/1foMReJmDkBZLxvzbMbuDd"
     },
     {
       "added_at": "2026-11-27 05:00:38",
@@ -165,6 +209,62 @@
       "url": "https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5"
     },
     {
+      "added_at": "2026-11-20 20:08:24",
+      "album": {
+        "name": "Feel The Power",
+        "url": "https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU"
+      },
+      "artists": [
+        {
+          "name": "IDEMI",
+          "url": "https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT"
+        }
+      ],
+      "duration_ms": 170909,
+      "name": "Feel The Power",
+      "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
+    },
+    {
+      "added_at": "2026-12-04 05:00:50",
+      "album": {
+        "name": "Justice",
+        "url": "https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D"
+      },
+      "artists": [
+        {
+          "name": "Tair Haim",
+          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
+        },
+        {
+          "name": "Adam Ten",
+          "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
+        },
+        {
+          "name": "Kino Todo",
+          "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
+        }
+      ],
+      "duration_ms": 225468,
+      "name": "Justice",
+      "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
+    },
+    {
+      "added_at": "2026-12-11 05:00:43",
+      "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
+    },
+    {
       "added_at": "2026-11-13 05:00:32",
       "album": {
         "name": "Panic Attack",
@@ -201,22 +301,6 @@
       "url": "https://open.spotify.com/track/1Uda389AsyXdaWZx9GdBi8"
     },
     {
-      "added_at": "2026-11-20 20:08:24",
-      "album": {
-        "name": "Feel The Power",
-        "url": "https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU"
-      },
-      "artists": [
-        {
-          "name": "IDEMI",
-          "url": "https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT"
-        }
-      ],
-      "duration_ms": 170909,
-      "name": "Feel The Power",
-      "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
-    },
-    {
       "added_at": "2026-11-13 05:00:32",
       "album": {
         "name": "Last All Night",
@@ -251,30 +335,6 @@
       "duration_ms": 280320,
       "name": "Amen",
       "url": "https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5"
-    },
-    {
-      "added_at": "2026-12-04 05:00:50",
-      "album": {
-        "name": "Justice",
-        "url": "https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D"
-      },
-      "artists": [
-        {
-          "name": "Tair Haim",
-          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
-        },
-        {
-          "name": "Adam Ten",
-          "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
-        },
-        {
-          "name": "Kino Todo",
-          "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
-        }
-      ],
-      "duration_ms": 225468,
-      "name": "Justice",
-      "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
     },
     {
       "added_at": "2026-11-20 20:08:24",
@@ -395,42 +455,6 @@
     {
       "added_at": "2026-12-04 05:00:50",
       "album": {
-        "name": "die4u",
-        "url": "https://open.spotify.com/album/3pExxrjpFI8BdNjXJWENTJ"
-      },
-      "artists": [
-        {
-          "name": "Dabin",
-          "url": "https://open.spotify.com/artist/7lZauDnRoAC3kmaYae2opv"
-        },
-        {
-          "name": "Ray Volpe",
-          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
-        }
-      ],
-      "duration_ms": 152571,
-      "name": "die4u",
-      "url": "https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc"
-    },
-    {
-      "added_at": "2026-12-04 05:00:50",
-      "album": {
-        "name": "Life Extension",
-        "url": "https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF"
-      },
-      "artists": [
-        {
-          "name": "Partiboi69",
-          "url": "https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL"
-        }
-      ],
-      "duration_ms": 240001,
-      "name": "Baby",
-      "url": "https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL"
-    },
-    {
-      "added_at": "2026-12-04 05:00:50",
-      "album": {
         "name": "Phantom",
         "url": "https://open.spotify.com/album/1GhQcP6hjEkHmssm3UuOgu"
       },
@@ -469,6 +493,22 @@
       "url": "https://open.spotify.com/track/13bAH1ZIkrRQ0Tse1zPyI6"
     },
     {
+      "added_at": "2026-12-04 05:00:50",
+      "album": {
+        "name": "Life Extension",
+        "url": "https://open.spotify.com/album/0XeZMgWdBJ3BxSQn7to4JF"
+      },
+      "artists": [
+        {
+          "name": "Partiboi69",
+          "url": "https://open.spotify.com/artist/0CutULGVZ24wOr1HHYoEOL"
+        }
+      ],
+      "duration_ms": 240001,
+      "name": "Baby",
+      "url": "https://open.spotify.com/track/1N0CkZErfglx4ASEkHEAKL"
+    },
+    {
       "added_at": "2026-11-06 05:01:47",
       "album": {
         "name": "SWALLOW!",
@@ -483,6 +523,42 @@
       "duration_ms": 185330,
       "name": "Mantra",
       "url": "https://open.spotify.com/track/2C03kn5yuBbreti2ZcO1og"
+    },
+    {
+      "added_at": "2026-12-11 05:00:43",
+      "album": {
+        "name": "Ecstasy",
+        "url": "https://open.spotify.com/album/0kjE1y3OlTXwljk7b4cHr3"
+      },
+      "artists": [
+        {
+          "name": "LEVEL UP",
+          "url": "https://open.spotify.com/artist/1ZpDxqXS6HAvoZyCzQfKRb"
+        }
+      ],
+      "duration_ms": 193655,
+      "name": "Ecstasy",
+      "url": "https://open.spotify.com/track/1LXPOtAhQFn5ewnnoQ6Ebi"
+    },
+    {
+      "added_at": "2026-12-04 05:00:50",
+      "album": {
+        "name": "die4u",
+        "url": "https://open.spotify.com/album/3pExxrjpFI8BdNjXJWENTJ"
+      },
+      "artists": [
+        {
+          "name": "Dabin",
+          "url": "https://open.spotify.com/artist/7lZauDnRoAC3kmaYae2opv"
+        },
+        {
+          "name": "Ray Volpe",
+          "url": "https://open.spotify.com/artist/2K9qsrYnsu1EWt7ZQkkuXb"
+        }
+      ],
+      "duration_ms": 152571,
+      "name": "die4u",
+      "url": "https://open.spotify.com/track/67mvZnIexRlcJCHXuxPWgc"
     },
     {
       "added_at": "2026-10-23 04:00:54",
@@ -657,6 +733,26 @@
       "url": "https://open.spotify.com/track/3PfdD5fDE4tIF1qU6y60a9"
     },
     {
+      "added_at": "2026-12-11 05:00:43",
+      "album": {
+        "name": "riflessi riflessi",
+        "url": "https://open.spotify.com/album/2fWFykZRudAL8qRYG25jeq"
+      },
+      "artists": [
+        {
+          "name": "okgiorgio",
+          "url": "https://open.spotify.com/artist/3SAZh4k4iDPFngB60QKpxg"
+        },
+        {
+          "name": "PARISI",
+          "url": "https://open.spotify.com/artist/1UJfZU4rQx3bJ3tGypRuAT"
+        }
+      ],
+      "duration_ms": 224879,
+      "name": "Liberi liberi",
+      "url": "https://open.spotify.com/track/1bhYYzBfj0rRQhRM8dNks1"
+    },
+    {
       "added_at": "2026-12-04 05:00:50",
       "album": {
         "name": "You Know",
@@ -711,22 +807,6 @@
       "duration_ms": 234374,
       "name": "What's So Funny",
       "url": "https://open.spotify.com/track/5SXvHuvzGBTuAqwlVxGeYG"
-    },
-    {
-      "added_at": "2026-11-13 05:00:32",
-      "album": {
-        "name": "Trippin' In The 16th",
-        "url": "https://open.spotify.com/album/0dB5rqB3rKgpWCkmCIVZZU"
-      },
-      "artists": [
-        {
-          "name": "Ragie Ban",
-          "url": "https://open.spotify.com/artist/7lz52Oe1rAo5DwfSRwFsQL"
-        }
-      ],
-      "duration_ms": 187500,
-      "name": "Trippin' In The 16th",
-      "url": "https://open.spotify.com/track/0PT6lC09Xyte5Ljp8sNhyR"
     },
     {
       "added_at": "2026-10-09 04:01:50",
@@ -1069,62 +1149,6 @@
       "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
     },
     {
-      "added_at": "2026-10-30 04:00:58",
-      "album": {
-        "name": "HARDCORE HEALING",
-        "url": "https://open.spotify.com/album/6PSdMCidiUE3pvFKA9HTmp"
-      },
-      "artists": [
-        {
-          "name": "horsegiirL",
-          "url": "https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2"
-        },
-        {
-          "name": "Cannelle",
-          "url": "https://open.spotify.com/artist/0wBhtCF5VHSgXPGm7xfDtg"
-        }
-      ],
-      "duration_ms": 174917,
-      "name": "have u eva (feat. Cannelle)",
-      "url": "https://open.spotify.com/track/04Vr0uQLZ9pQbCRhXZP0db"
-    },
-    {
-      "added_at": "2026-11-20 20:08:24",
-      "album": {
-        "name": "Mortified",
-        "url": "https://open.spotify.com/album/6vMtIBwdBOwkFxbBmkuIYr"
-      },
-      "artists": [
-        {
-          "name": "Casey Club",
-          "url": "https://open.spotify.com/artist/2bmnpyZiHHOCrU988FwaJj"
-        }
-      ],
-      "duration_ms": 169714,
-      "name": "Mortified",
-      "url": "https://open.spotify.com/track/5PgfieaNe0wl09xqymacqw"
-    },
-    {
-      "added_at": "2026-11-13 05:00:32",
-      "album": {
-        "name": "Modern Dystopia",
-        "url": "https://open.spotify.com/album/3rVmNlXzEkRlsXa8l4jAU1"
-      },
-      "artists": [
-        {
-          "name": "DJ Seinfeld",
-          "url": "https://open.spotify.com/artist/37YzpfBeFju8QRZ3g0Ha1Q"
-        },
-        {
-          "name": "Peter Xan",
-          "url": "https://open.spotify.com/artist/2szFgPvkzJHtlrmuVdhSBP"
-        }
-      ],
-      "duration_ms": 203637,
-      "name": "Modern Dystopia",
-      "url": "https://open.spotify.com/track/6IqHpduxivldFZLl346XkU"
-    },
-    {
       "added_at": "2026-11-13 05:00:32",
       "album": {
         "name": "Rockin' With The Best",
@@ -1143,62 +1167,6 @@
     {
       "added_at": "2026-10-30 04:00:58",
       "album": {
-        "name": "Zoolander",
-        "url": "https://open.spotify.com/album/4kyAhZXrjak2lRoRD4lJ53"
-      },
-      "artists": [
-        {
-          "name": "Beave",
-          "url": "https://open.spotify.com/artist/4hdzhylhAgcDNgyyMTNQaS"
-        }
-      ],
-      "duration_ms": 178238,
-      "name": "Zoolander",
-      "url": "https://open.spotify.com/track/0r9uFqP5srMqWEkrBfWyjD"
-    },
-    {
-      "added_at": "2026-10-23 04:00:54",
-      "album": {
-        "name": "Looking For You",
-        "url": "https://open.spotify.com/album/2IgaakNoCPdEyt9SO6LO2g"
-      },
-      "artists": [
-        {
-          "name": "Mita Gami",
-          "url": "https://open.spotify.com/artist/6Y9N9gdo5jpzGsExWDymS8"
-        }
-      ],
-      "duration_ms": 210952,
-      "name": "Looking For You",
-      "url": "https://open.spotify.com/track/7njAlusJWPMvC6RTSWMlYs"
-    },
-    {
-      "added_at": "2026-10-23 04:00:54",
-      "album": {
-        "name": "Off Your Mind (feat. Last Lights)",
-        "url": "https://open.spotify.com/album/4ktoV4yoXYmzjblrGQnBRm"
-      },
-      "artists": [
-        {
-          "name": "BIJOU",
-          "url": "https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA"
-        },
-        {
-          "name": "BYOR",
-          "url": "https://open.spotify.com/artist/0Upxnyh9nIUNSOmNE8WF4R"
-        },
-        {
-          "name": "Last Lights",
-          "url": "https://open.spotify.com/artist/61RR77kYzFX0BnK7wbuYHh"
-        }
-      ],
-      "duration_ms": 155076,
-      "name": "Off Your Mind (feat. Last Lights)",
-      "url": "https://open.spotify.com/track/35TcttWngjTFpUCO2VuTWX"
-    },
-    {
-      "added_at": "2026-10-30 04:00:58",
-      "album": {
         "name": "Takes Me",
         "url": "https://open.spotify.com/album/5scm2yACuFl5yzHvsWvtVY"
       },
@@ -1211,30 +1179,6 @@
       "duration_ms": 202846,
       "name": "Takes Me",
       "url": "https://open.spotify.com/track/67bFYf2med80JPPkf4rPoO"
-    },
-    {
-      "added_at": "2026-10-16 04:00:57",
-      "album": {
-        "name": "Mi Casa",
-        "url": "https://open.spotify.com/album/4vqfsjZ6UQcc2VqI5hZP1z"
-      },
-      "artists": [
-        {
-          "name": "TSHA",
-          "url": "https://open.spotify.com/artist/2kLa7JZu4Ijdz1Gle2khZh"
-        },
-        {
-          "name": "MAFRO",
-          "url": "https://open.spotify.com/artist/2Y9v3pyVuYM0o8bSLAUUZm"
-        },
-        {
-          "name": "Norma Jean Martine",
-          "url": "https://open.spotify.com/artist/2fsk4VlJdNF6G8cCMDrrzB"
-        }
-      ],
-      "duration_ms": 199148,
-      "name": "OMG (feat. Norma Jean Martine)",
-      "url": "https://open.spotify.com/track/31183C4ldHNA1d3lr9VBpB"
     },
     {
       "added_at": "2026-10-09 04:01:50",
@@ -1301,54 +1245,6 @@
       "url": "https://open.spotify.com/track/0FeVfJULLFzARZb1TvZroq"
     },
     {
-      "added_at": "2026-10-16 04:00:57",
-      "album": {
-        "name": "Deja Vu",
-        "url": "https://open.spotify.com/album/5sV43JXMs6AI5hk9mlQ7KU"
-      },
-      "artists": [
-        {
-          "name": "Conducta",
-          "url": "https://open.spotify.com/artist/1lMcg4Y7nW5hHgIVsN9Shn"
-        },
-        {
-          "name": "DJ Swisha",
-          "url": "https://open.spotify.com/artist/3rnWXUmpJQJzzP3TIoqp8H"
-        }
-      ],
-      "duration_ms": 262285,
-      "name": "Deja Vu",
-      "url": "https://open.spotify.com/track/6pRl3q116U4k2xv2dR03r1"
-    },
-    {
-      "added_at": "2026-11-06 05:01:47",
-      "album": {
-        "name": "Right Before My Eyes 4x4",
-        "url": "https://open.spotify.com/album/0o4yA9KuHIwMysllcaHReG"
-      },
-      "artists": [
-        {
-          "name": "Grant Nelson",
-          "url": "https://open.spotify.com/artist/6uEi6lYYhf6Fkd40ZVCKqi"
-        },
-        {
-          "name": "Kallaghan",
-          "url": "https://open.spotify.com/artist/3JUhLQVscB3juawfNkohf7"
-        },
-        {
-          "name": "N'n'G",
-          "url": "https://open.spotify.com/artist/7JdSmZkXrTELT4gr6kGfX6"
-        },
-        {
-          "name": "Norris 'Da Boss' Windross",
-          "url": "https://open.spotify.com/artist/4jfpZcxtHz06HhZ9Cxxw9F"
-        }
-      ],
-      "duration_ms": 144673,
-      "name": "Right Before My Eyes 4x4",
-      "url": "https://open.spotify.com/track/2Dr3YT7CxPMebgfZPqnUZn"
-    },
-    {
       "added_at": "2026-10-09 04:01:50",
       "album": {
         "name": "Someone Like You",
@@ -1363,22 +1259,6 @@
       "duration_ms": 327151,
       "name": "Someone Like You",
       "url": "https://open.spotify.com/track/34kzZyRcTKCDql0or0qKLS"
-    },
-    {
-      "added_at": "2026-10-02 04:03:10",
-      "album": {
-        "name": "Ghosts in the Static",
-        "url": "https://open.spotify.com/album/2ohC4XrHClJHBY9ayNjLpW"
-      },
-      "artists": [
-        {
-          "name": "Tape B",
-          "url": "https://open.spotify.com/artist/59tlsKpLWoLTxjNNS2wdPi"
-        }
-      ],
-      "duration_ms": 142500,
-      "name": "No Fool",
-      "url": "https://open.spotify.com/track/39SiHwLHq2k3SxC1EnVnoL"
     },
     {
       "added_at": "2026-10-09 04:01:50",

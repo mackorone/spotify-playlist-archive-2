@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2ddCYH6QIK5.md) - [plain]
 
 ### [Fresh Finds GSA](https://open.spotify.com/playlist/37i9dQZF1DX2ddCYH6QIK5)
 
-> The best new music by independent artists and labels from GSA, updated every Wednesday\. Cover: Zunday
+> Taking a short break, see you in 2027! Cover: Zunday
 
-[Spotify](https://open.spotify.com/user/spotify) - 36,101 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 36,115 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2ddCYH6QIK5.md) - [plain]
 | 49 | [Hide Away](https://open.spotify.com/track/1R6jBoaFX5a0Mw6LgBL2Ud) | [Lone Aires](https://open.spotify.com/artist/2FEOMYlsXOwVMtYfQWsXgM) | [Alone](https://open.spotify.com/album/13XIjeF1fSfjpaORQ0G0KV) | 3:46 |
 | 50 | [Futter](https://open.spotify.com/track/0T1e0OCdFsMpAdDdT4GmKc) | [TILLY PANTHA](https://open.spotify.com/artist/3Nf3qSr0whAxsa3YNYG3P6) | [Futter](https://open.spotify.com/album/0rOioaJkBeyRKAiQC2KCGL) | 2:41 |
 
-Snapshot ID: `AAAAADgm1r+Py7JyVGU4xu7PTFbeebaV`
+Snapshot ID: `AAAAAF0Mu5cbUDphOLGyzJ79L8XU+4bd`

@@ -2,9 +2,9 @@
 
 ### [Spinnin' Records Brand New](https://open.spotify.com/playlist/4173ENNA5eMzHrz9pipvxI)
 
-> New and trending dance hits released by Spinnin' Records and its sublabels\. For more new Dance, click <a href="https://open.spotify.com/playlist/7FspvXYqFgcUdxn479q2pr?si=b45626bb4f804244">here</a>\. Cover: CYRIL
+> New and trending dance hits released by Spinnin' Records and its sublabels\. For more new Dance, click <a href="https://open.spotify.com/playlist/7FspvXYqFgcUdxn479q2pr?si=b45626bb4f804244">here</a>\. Cover: MORTEN
 
-2,110 songs - 4 day 5 hr 38 min
+2,111 songs - 4 day 5 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2009,6 +2009,7 @@
 | [We Could Be Together \(feat\. Gabry Ponte, LUM!X, Daddy DJ\) \[Slowed Version\]](https://open.spotify.com/track/0w78MPLqL4TAJ8sWjFbrcc) | [Nightcore Slowed Down Tunes](https://open.spotify.com/artist/6I9v0QaDWnhDW8TYjus5zs) | [We Could Be Together \(feat\. Gabry Ponte, LUM!X, Daddy DJ\) \[Slowed Version\]](https://open.spotify.com/album/2yABaRhkLfs02tctHdCUyb) | 3:08 | 2023-02-17 | 2023-02-25 |
 | [We Could Be Together \(feat\. Gabry Ponte, LUM!X, Daddy DJ\) \[Sped Up Version\]](https://open.spotify.com/track/4fL5CfiMJwMP8rqaIPmB0R) | [Nightcore Sped Up Tunes](https://open.spotify.com/artist/2ts13g0k5xRvkUV4yGvXYF) | [We Could Be Together \(feat\. Gabry Ponte, LUM!X, Daddy DJ\) \[Sped Up Version\]](https://open.spotify.com/album/3W2NXmSP5lmi1YgN7mO7Ub) | 2:05 | 2023-02-17 | 2023-02-25 |
 | [We Don't Need](https://open.spotify.com/track/6Yowk2GeIUCOvxmLVIdAOg) | [FatSync](https://open.spotify.com/artist/6H11mqvcME7dP66oQ9Nf8U), [Hot Bullet](https://open.spotify.com/artist/4vDtyZl3NELBWbdvHQ28M5) | [We Don't Need](https://open.spotify.com/album/6QFn2S5NqgwmXkr4kTsmlm) | 2:27 | 2026-03-19 |  |
+| [We Don't Need](https://open.spotify.com/track/1EavPpxS3x2etIR04iVObM) | [G\-POL](https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM), [MORTEN](https://open.spotify.com/artist/19HFRWmRCl27kTk6LeqAO8) | [We Don't Need](https://open.spotify.com/album/1KKeJaVCAUeYcl93bGwezz) | 2:23 | 2026-12-10 |  |
 | [We Don’t Need](https://open.spotify.com/track/7CMHF9xJYMXIHlOkD1NCGg) | [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom) | [To The World](https://open.spotify.com/album/465mvLX0RMXAvsz9KtcSRa) | 2:36 | 2024-08-29 | 2024-09-28 |
 | [We Don’t Need](https://open.spotify.com/track/5URyPutSQvq9tTbBYybv5n) | [Oliver Heldens](https://open.spotify.com/artist/5nki7yRhxgM509M5ADlN1p), [Piero Pirupa](https://open.spotify.com/artist/5FD9tbbiWd6th8FaOdCtnB) | [We Don’t Need](https://open.spotify.com/album/1b2GlCzIW4CaMIfaRA9mjE) | 3:08 | 2022-07-29 | 2022-08-13 |
 | [We Don’t Need \- MistaJam Remix](https://open.spotify.com/track/5Iy8pAEdAJljnpbAMKfKNd) | [Piero Pirupa](https://open.spotify.com/artist/5FD9tbbiWd6th8FaOdCtnB), [MistaJam](https://open.spotify.com/artist/3qi5fhSI6aUecvRN0XqIJ2) | [We Don’t Need \(MistaJam Remix\)](https://open.spotify.com/album/2H2Xu8YhzemUlg6G1bUGRI) | 3:02 | 2022-06-10 | 2022-06-25 |

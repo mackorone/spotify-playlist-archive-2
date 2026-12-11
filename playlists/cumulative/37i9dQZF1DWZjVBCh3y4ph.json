@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "Les hits zouk & kompa du moment. Photo : Kim x Youka",
+  "description": "Les hits zouk & kompa du moment. Photo : Fanny J",
   "name": "Zouk Station",
   "tracks": [
     {
@@ -216,7 +216,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 257945,
       "name": "A Z\u00e9ro",
       "url": "https://open.spotify.com/track/2x9BzKuFhJABtptUcieU5d"
@@ -1090,6 +1090,28 @@
       "duration_ms": 193103,
       "name": "C' Mort",
       "url": "https://open.spotify.com/track/2YP3BlXblVJv54FVvIFkc4"
+    },
+    {
+      "album": {
+        "name": "C'est flou",
+        "url": "https://open.spotify.com/album/5kuaQ4hnPvTE04HJTQQveY"
+      },
+      "artists": [
+        {
+          "name": "Colette GAZE",
+          "url": "https://open.spotify.com/artist/2rRmWyQHBvAMVd1O4q9Q6U"
+        },
+        {
+          "name": "Sosey",
+          "url": "https://open.spotify.com/artist/2hykaYfQ8ZioeEip3azsF0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171725,
+      "name": "C'est flou",
+      "url": "https://open.spotify.com/track/2QCe1kc4k4O9qxk5eVyis6"
     },
     {
       "album": {
@@ -3164,6 +3186,28 @@
       "duration_ms": 236674,
       "name": "Faut doser",
       "url": "https://open.spotify.com/track/0x2VefZ4j8ruCDXjJQxZMm"
+    },
+    {
+      "album": {
+        "name": "FAUX",
+        "url": "https://open.spotify.com/album/7fXkJSsEuZloanl8DH0ngn"
+      },
+      "artists": [
+        {
+          "name": "Dj Luka",
+          "url": "https://open.spotify.com/artist/6vC48LzZzD1DDzMUjedooF"
+        },
+        {
+          "name": "Alg\u00e9ric",
+          "url": "https://open.spotify.com/artist/6V788FEftK2VvhtleSaPwY"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192592,
+      "name": "FAUX",
+      "url": "https://open.spotify.com/track/1ULhSwnzy5WqsaKmfxiBYm"
     },
     {
       "album": {
@@ -5284,7 +5328,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191758,
       "name": "Manipulateur",
       "url": "https://open.spotify.com/track/7ibcfZLvRzmJyBThUnDfSH"
@@ -6994,6 +7038,32 @@
       "duration_ms": 164470,
       "name": "Papillon",
       "url": "https://open.spotify.com/track/0Vl2qHHtv0TPMJ1v39DqZS"
+    },
+    {
+      "album": {
+        "name": "Par amour",
+        "url": "https://open.spotify.com/album/0bjIUB5e7LbWIi97UCiiTE"
+      },
+      "artists": [
+        {
+          "name": "Dory",
+          "url": "https://open.spotify.com/artist/0cZJ5gjr184hSsTcm7PNBK"
+        },
+        {
+          "name": "DJ LIL KILLA",
+          "url": "https://open.spotify.com/artist/4pXORd8xyM94gwecZm18es"
+        },
+        {
+          "name": "MJTX",
+          "url": "https://open.spotify.com/artist/5oYrabnj98r8zzsTsD5PbP"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177142,
+      "name": "Par amour",
+      "url": "https://open.spotify.com/track/2I1yLn6a1AqloZLDyn03rP"
     },
     {
       "album": {
@@ -10314,7 +10384,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 174285,
       "name": "Zarlor",
       "url": "https://open.spotify.com/track/0Y1TIh7rd6tfE5SqqVdHvE"

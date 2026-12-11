@@ -2,9 +2,9 @@
 
 ### [Our Generation](https://open.spotify.com/playlist/37i9dQZF1DX2Z1pVUBGGZs)
 
-> a playlist without boundaries 🚀 cover: Soraya Cinema
+> a playlist without boundaries 🚀 cover: Leonie Biney
 
-1,268 songs - 2 day 17 hr 0 min
+1,271 songs - 2 day 17 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -241,6 +241,7 @@
 | [Creepy](https://open.spotify.com/track/5FyVzyckWhLmWrlYACfoFW) | [Soraya Cinema](https://open.spotify.com/artist/3DP8fD0P68CorpqJY6mjc9) | [Creepy](https://open.spotify.com/album/2N1iMsS1iSvwYD4en0iuKn) | 2:20 | 2026-08-21 | 2026-11-06 |
 | [crickets!!!](https://open.spotify.com/track/5wFONkT1kjKdDVz9jePnRu) | [hard life](https://open.spotify.com/artist/7uwY65fDg3FVJ8MkJ5QuZK) | [crickets!!!](https://open.spotify.com/album/7LvJPylY82V3nH6M7a5u8k) | 1:39 | 2025-07-17 | 2025-10-10 |
 | [Crocodile Woman](https://open.spotify.com/track/4UusBRHn8xwrFS9Uokutcz) | [Saam Sultan](https://open.spotify.com/artist/3SgILNFTHSwmacOonffY93) | [Crocodile Woman](https://open.spotify.com/album/26r8iB0XKZCFtRPW4w20uh) | 4:26 | 2026-03-20 | 2026-05-08 |
+| [cruel 2 u](https://open.spotify.com/track/7GsE1qdviyLVRoc3NleJJd) | [@WAR](https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU) | [Cruelwrld](https://open.spotify.com/album/68Jp2ZDrkn5KXGcDoVJ9gY) | 1:34 | 2026-12-11 |  |
 | [Cruel Lover](https://open.spotify.com/track/3Mh7mMOetadl22rdUBVbMQ) | [ARI LEE](https://open.spotify.com/artist/2CR4RXDXZVMvjEV3rrEVA7) | [Cruel Lover](https://open.spotify.com/album/2gjIgSUjNaXklJybK2hztB) | 2:27 | 2025-10-23 | 2026-02-06 |
 | [Cruel World](https://open.spotify.com/track/6ixFBgPQbt7tII7yAShbT1) | [Holly Humberstone](https://open.spotify.com/artist/0nnYdIpahs41QiZ9MWp5Wx) | [Cruel World](https://open.spotify.com/album/0FTIFzNoKAbv4kjpjbRbDQ) | 3:26 | 2026-03-13 | 2026-04-17 |
 | [Crush](https://open.spotify.com/track/4e3XIJVMnWGcIvoB3KCscD) | [Déyyess](https://open.spotify.com/artist/59bzGvKWNwalsyer84z5HK) | [Crush](https://open.spotify.com/album/4v0FY8QFBT9XT7YQbotV4Y) | 3:06 | 2026-05-28 | 2026-06-19 |
@@ -547,7 +548,7 @@
 | [I Told You So](https://open.spotify.com/track/5yOzCwzm2uXh2aEyhEKAK6) | [Lola Huckel](https://open.spotify.com/artist/0WoXnDr3lvdXVGs3VIICGo) | [I Told You So](https://open.spotify.com/album/4LBg07esnHUIy15rL31jEB) | 2:42 | 2025-05-08 | 2025-06-20 |
 | [I Told You Things](https://open.spotify.com/track/5V6mK1pEu22104f22m8KkX) | [Gracie Abrams](https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5) | [The Secret of Us \(Deluxe\)](https://open.spotify.com/album/0hBRqPYPXhr1RkTDG3n4Mk) | 3:41 | 2025-08-21 | 2025-09-26 |
 | [I Tried](https://open.spotify.com/track/1oyjOqbtRMnjc6gG6eovDT) | [Trooh Hippi](https://open.spotify.com/artist/62XEUcqnIRwA2y2PeRLRMC) | [I Tried](https://open.spotify.com/album/5ocn987lj68ns6WYkmSAYZ) | 2:12 | 2026-09-25 | 2026-11-06 |
-| [I WANNA LOVE YOU BABE](https://open.spotify.com/track/3jNgp0vOXGqd0Dy9V4KdsB) | [LAUNDRY DAY](https://open.spotify.com/artist/0SwK6bwzmGkViNoxSbJ5Mk) | [I WANNA LOVE YOU BABE](https://open.spotify.com/album/2bMNH52yTI8iJczEutL43W) | 4:34 | 2026-09-17 |  |
+| [I WANNA LOVE YOU BABE](https://open.spotify.com/track/3jNgp0vOXGqd0Dy9V4KdsB) | [LAUNDRY DAY](https://open.spotify.com/artist/0SwK6bwzmGkViNoxSbJ5Mk) | [I WANNA LOVE YOU BABE](https://open.spotify.com/album/2bMNH52yTI8iJczEutL43W) | 4:34 | 2026-09-17 | 2026-12-11 |
 | [I Wonder If You Think Of Me](https://open.spotify.com/track/2LoaIEaEmDlvF1erVNk5Y0) | [two kalme](https://open.spotify.com/artist/7mjadfpeejXDP4e0sFTFAR) | [I Wonder If You Think Of Me](https://open.spotify.com/album/3ERtz3WcBRptVQwQCU1V5B) | 3:35 | 2026-11-06 |  |
 | [I'd Do Anything](https://open.spotify.com/track/1Ff8iIGVvs5EMzoOYYI197) | [Ruby Roberts](https://open.spotify.com/artist/1NBOzhyeQS5kLMtiQiZkFD) | [I'd Do Anything](https://open.spotify.com/album/6I7Cscx9NaCR5LjDQeEZcv) | 3:44 | 2026-02-27 | 2026-05-29 |
 | [I'll Be Here When You're Back](https://open.spotify.com/track/6IijyawfpXoDdzH2HieSrd) | [beaux](https://open.spotify.com/artist/6aw3gb4KA0sfz1Vac4JNaj) | [I'll Be Here When You're Back](https://open.spotify.com/album/5Ai5GMX7fAnolWbsJgilzr) | 3:38 | 2024-06-27 | 2024-07-19 |
@@ -583,7 +584,7 @@
 | [Infinite](https://open.spotify.com/track/2DiCZQljCbMyty6dYhIMuL) | [The Man The Myth The Meatslab](https://open.spotify.com/artist/3uhjejTsZkmlshdJwNP35x) | [Infinite](https://open.spotify.com/album/4WhwCj945Sb7bg2oomFbV7) | 3:16 | 2025-03-14 | 2025-05-30 |
 | [Inventing](https://open.spotify.com/track/7J9yJOa21b55I5GGUwFgfL) | [Matilda Mann](https://open.spotify.com/artist/76oY04bOzECod3aGVTDtzu) | [Inventing](https://open.spotify.com/album/6Ueeq9CJhTfh1FBdSmuKmk) | 3:21 | 2025-11-14 | 2026-03-27 |
 | [Ireland](https://open.spotify.com/track/5iXvUuow4NySBMCtWiGz9m) | [su i think](https://open.spotify.com/artist/0naoKcKsqj169ZzvaW4OR1) | [Ireland](https://open.spotify.com/album/2uzgtFzX2z8L9NnRrSUKgm) | 2:56 | 2026-10-08 |  |
-| [Is It That Deep?](https://open.spotify.com/track/0IAHJ9bxdoF56QbLIUEv9t) | [Cat Burns](https://open.spotify.com/artist/6WFDpw4u23uSpon4BHvFRn) | [Is It That Deep?](https://open.spotify.com/album/60Jot68Vp3ZpUhsiaxGrfZ) | 2:51 | 2026-10-08 |  |
+| [Is It That Deep?](https://open.spotify.com/track/0IAHJ9bxdoF56QbLIUEv9t) | [Cat Burns](https://open.spotify.com/artist/6WFDpw4u23uSpon4BHvFRn) | [Is It That Deep?](https://open.spotify.com/album/60Jot68Vp3ZpUhsiaxGrfZ) | 2:51 | 2026-10-08 | 2026-12-11 |
 | [Is This What Love Is?](https://open.spotify.com/track/4GOfwIZckKlsgnt62esc40) | [Wasia Project](https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0) | [Is This What Love Is?](https://open.spotify.com/album/5kVea5Ulg8bpNHhRbWfAkt) | 3:37 | 2024-06-27 | 2024-07-12 |
 | [isla, darling](https://open.spotify.com/track/3pnJ2u8iLXtk56SwICBOMZ) | [Yxngxr1](https://open.spotify.com/artist/2jwRHcdgkRhelYEMqndDKe) | [isla, darling](https://open.spotify.com/album/2XFl60ZbLBGu3kJknGkA4I) | 1:46 | 2024-09-26 | 2025-01-03 |
 | [It All Comes To End](https://open.spotify.com/track/5cFVITQoaMtt6pMZQav5JC) | [Essence Martins](https://open.spotify.com/artist/4DahLnNm7J5zRiQmiQeWec) | [It All Comes To End](https://open.spotify.com/album/5j820r3qXPjho7Sehhlkr2) | 4:09 | 2026-10-30 |  |
@@ -662,6 +663,7 @@
 | [Lights Off](https://open.spotify.com/track/3RH8lBYK7rpmRmyYY79t0J) | [Nectar Woode](https://open.spotify.com/artist/6XwbawUNwNcZ7OXtvMVyKK) | [Lights Off](https://open.spotify.com/album/1qxqjgKbzcUdLaxyza6ZuH) | 2:42 | 2026-02-27 | 2026-06-12 |
 | [Like a Kid](https://open.spotify.com/track/6nd2chEQAzNeVc35EuRG31) | [LOTTS](https://open.spotify.com/artist/2CCQ9gvSonrYi0dN6YKz49) | [What a Life!](https://open.spotify.com/album/5oq2B7jNG1R67WoYOhe0ad) | 3:18 | 2026-11-27 |  |
 | [Like Honey](https://open.spotify.com/track/2BHjccS8tjcww3NwIgbMIz) | [Yuneki](https://open.spotify.com/artist/53r8hPKEBgXFSRpg2Hbpmi) | [Like Honey](https://open.spotify.com/album/0trNw0ZdkN4za0xh96II1F) | 3:28 | 2024-10-03 | 2025-01-31 |
+| [like this like that](https://open.spotify.com/track/1NPtJJW3UXIEcGpngmBVjU) | [deathtoricky](https://open.spotify.com/artist/2dj6hqelYanB2vqOgf1O4T), [YT](https://open.spotify.com/artist/0YsYhESxyHC1kuMm9Mbm3C) | [like this like that](https://open.spotify.com/album/2apfgg18ke3YeUUa2turRA) | 2:33 | 2026-12-11 |  |
 | [LIL❀THINGS](https://open.spotify.com/track/2nL7RJfoM4ff4okIiwNcVZ) | [CARSTEN2X](https://open.spotify.com/artist/0Un2To5Ct6WgajC9z1xDud), [KhakiKid](https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp) | [LIL❀THINGS](https://open.spotify.com/album/7Fyf6MyMLJxi34RICHfPRl) | 3:11 | 2024-08-02 | 2024-08-23 |
 | [Lipstick](https://open.spotify.com/track/4YJMCZyLpwErIlfGh9q2Ok) | [Luvcat](https://open.spotify.com/artist/2IprcYDAYTYzCl4AJH3AuT) | [Lipstick](https://open.spotify.com/album/2KHQiWbDodCqph0HU9ltMk) | 3:36 | 2025-05-08 | 2025-07-18 |
 | [Little Italy](https://open.spotify.com/track/7vAaKxAmT9WjALNoyySkts) | [Annie\-Dog](https://open.spotify.com/artist/0kWbyk1GXEB8RrVVOlKmVU) | [Little Italy](https://open.spotify.com/album/41BvV1WnJ6vgyPm5T03qVs) | 2:26 | 2024-10-24 | 2024-11-08 |
@@ -766,6 +768,7 @@
 | [Music All Over Her Body](https://open.spotify.com/track/2RKLOqwsqYlDqj8oqSbRGw) | [Finn Askew](https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X) | [Music All Over Her Body](https://open.spotify.com/album/6UO2BGF3gMhNcnO9kkRRyF) | 2:33 | 2026-09-17 |  |
 | [MUST BE A MAN](https://open.spotify.com/track/5zHq7aa0DhWs2KyXvrV7Ab) | [KhakiKid](https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp) | [MUST BE A MAN](https://open.spotify.com/album/3PZnvcW0kb7m3wVdLhIbIk) | 2:41 | 2026-11-06 |  |
 | [mutual butterflies](https://open.spotify.com/track/1fkwRAlyoANO7TENCWQQls) | [Rio Rainz](https://open.spotify.com/artist/1r6P4oTQ7kUvMXTkNjrb4C) | [mutual butterflies](https://open.spotify.com/album/3J7hHqMXYFJUyCZOJJ4btM) | 2:43 | 2024-09-05 | 2025-01-17 |
+| [mwuah](https://open.spotify.com/track/3x4WlZKfhdRoZWq4jPm1Az) | [RADA](https://open.spotify.com/artist/4Mt29F9smgR7ghycaf5fI5) | [mwuah](https://open.spotify.com/album/1MhVbT7v5u86hqgFmbknTB) | 2:05 | 2026-12-11 |  |
 | [My Best](https://open.spotify.com/track/4ZymouWt2nNptreEh93ByP) | [Downtown Kayoto](https://open.spotify.com/artist/1iq8YeJvyhHB44r0bJj8RR) | [Thinking With My Ears](https://open.spotify.com/album/1Ia99w2Ob3HprO65ePGeVk) | 2:05 | 2024-07-18 | 2024-09-06 |
 | [My Best Friend](https://open.spotify.com/track/3Vk3eZgCp9L4LlVBk8U0Qd) | [Lontalius](https://open.spotify.com/artist/6v6tycmzJDLrgOXTj7mbT9) | [My Best Friend](https://open.spotify.com/album/0fVdj6w8YyTsoAqyxr3zWc) | 2:34 | 2026-02-06 | 2026-05-01 |
 | [My Body Isn't Ready](https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [My Body Isn't Ready](https://open.spotify.com/album/27fL8TMJUfW4XRXZqougTh) | 3:37 | 2026-06-25 | 2026-09-18 |
@@ -890,7 +893,7 @@
 | [Questions](https://open.spotify.com/track/0eaFxL9uBQJlbt1mKXAdZI) | [Maisie Peters](https://open.spotify.com/artist/2RVvqRBon9NgaGXKfywDSs) | [Florescence](https://open.spotify.com/album/0MOWqwwatV0LXDxhBZg5qO) | 3:07 | 2026-05-21 | 2026-07-10 |
 | [Quiet & Perfect](https://open.spotify.com/track/4CL65tRNZjpBwcXjSOVuAR) | [Essence Martins](https://open.spotify.com/artist/4DahLnNm7J5zRiQmiQeWec) | [Quiet & Perfect](https://open.spotify.com/album/2lACASAcN0qTsGT9yc9Mbn) | 3:38 | 2024-07-25 | 2024-10-18 |
 | [Rabbit](https://open.spotify.com/track/1BEemD48y6mh62yV0aaI6T) | [Cyst](https://open.spotify.com/artist/6rykAKGU8NhN8Sbpe2MZkT), [Iglooghost](https://open.spotify.com/artist/7LCDnUQYE07fnKbo46SVLB), [daisy\*](https://open.spotify.com/artist/799y9UGBODaDBZ8XSbEr1A) | [Rabbit](https://open.spotify.com/album/3wnttB1pXHezmp05emenyE) | 2:37 | 2026-07-23 | 2026-09-04 |
-| [RADICAL CASUAL ROMANCE](https://open.spotify.com/track/5Xn7X4n8chsylW9kYpYO5M) | [Alex Apolline](https://open.spotify.com/artist/45daMU0LyV9jLb0e8gbKvU) | [RADICAL CASUAL ROMANCE](https://open.spotify.com/album/24EJGfvBargk3myHe47IOc) | 3:55 | 2026-09-17 |  |
+| [RADICAL CASUAL ROMANCE](https://open.spotify.com/track/5Xn7X4n8chsylW9kYpYO5M) | [Alex Apolline](https://open.spotify.com/artist/45daMU0LyV9jLb0e8gbKvU) | [RADICAL CASUAL ROMANCE](https://open.spotify.com/album/24EJGfvBargk3myHe47IOc) | 3:55 | 2026-09-17 | 2026-12-11 |
 | [Rainbow Gal](https://open.spotify.com/track/7FZxZL2arm9wNi5G8owCgo) | [Cavetown](https://open.spotify.com/artist/2hR4h1Cao2ueuI7Cx9c7V8) | [Rainbow Gal](https://open.spotify.com/album/32MEZOAewxpH43adsG0yGS) | 2:22 | 2025-09-11 | 2025-10-31 |
 | [Rather You Leave](https://open.spotify.com/track/1kJlbNplwduN7UfsAf5jEU) | [Grace Carter](https://open.spotify.com/artist/2LuHL7im4aCEmfOlD4rxBC) | [Rather You Leave](https://open.spotify.com/album/0VhlajjpFQPn7OPPSE6NmG) | 2:28 | 2026-09-25 | 2026-11-13 |
 | [Ready](https://open.spotify.com/track/0fOCbHAYQXDFSIY6Csvz39) | [CMAT](https://open.spotify.com/artist/3VBNIRx1LxVdRqOiPgkLwv) | [EURO\-COUNTRY](https://open.spotify.com/album/6p8GFQi9D44s9ODeml47ag) | 3:36 | 2025-08-28 | 2025-09-26 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTI0B69TStH2.md) - [plain]
 
 > Najlepsze utwory Fresh Finds Polska w 2026 według naszej redakcji\. Cover: Natalia Marczuk
 
-[Spotify](https://open.spotify.com/user/spotify) - 32,162 likes - 75 songs - 4 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 32,159 likes - 75 songs - 4 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTI0B69TStH2.md) - [plain]
 | 74 | [Miliony monet](https://open.spotify.com/track/6sBGJxNbGz52xKnLj1uELI) | [Kuba Kamik](https://open.spotify.com/artist/4D2PCg640w5R8SGfAlO2ZR) | [Greatest Hits: Side A+B](https://open.spotify.com/album/4Ljb1dccvl4r71qM0JzCze) | 2:01 |
 | 75 | [muszę trochę się rozpaść](https://open.spotify.com/track/1XJCkfXkcALBRQAzODt1Ku) | [misia horbatowska](https://open.spotify.com/artist/0AnhClvd0lTTUibEslLMAI) | [muszę trochę się rozpaść](https://open.spotify.com/album/2bSS4iqAio3vmeQboU2Frr) | 3:21 |
 
-Snapshot ID: `AAAAAN3abNlYWi1x6SnbV8v8x23srNyI`
+Snapshot ID: `AAAAAAF96lROjTrhC8XbCMtZFvcHudH7`

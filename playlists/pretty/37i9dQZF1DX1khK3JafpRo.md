@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1khK3JafpRo.md) - [plain]
 
 > <a href="spotify:artist:6RsLLSkSTcL4YrvgRcBTQd">Jimi Jules</a>' favorite tracks\. Curated by Jimi Jules\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,924 likes - 62 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,927 likes - 62 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -71,4 +71,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1khK3JafpRo.md) - [plain]
 | 61 | [Beyond The Kármán Line](https://open.spotify.com/track/5gkhV8hc03oFN2nnXUVVOC) | [Pablo Nouvelle](https://open.spotify.com/artist/2OIJq28O1lXrZ2x3NGSk8P) | [Beyond The Kármán Line](https://open.spotify.com/album/4UCYCxxgeR4w5x34REl5GK) | 3:06 |
 | 62 | [Trippy Yeah](https://open.spotify.com/track/1CM0kiqrtCSHClFjTccTOb) | [Jimi Jules](https://open.spotify.com/artist/6RsLLSkSTcL4YrvgRcBTQd), [Black Coffee](https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc) | [Trippy Yeah](https://open.spotify.com/album/2kcnbaQIOOEz7zb5yWhVp3) | 3:58 |
 
-Snapshot ID: `AAAAAO1Mv8wEYaYaawiBxtxlBcaAbQxr`
+Snapshot ID: `AAAAALtexTSji00xbp26mfrslTDjhMFp`

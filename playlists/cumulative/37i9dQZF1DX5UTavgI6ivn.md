@@ -4,7 +4,7 @@
 
 > Made pa' perrear, pa' cantar y pa' brindar\. Made pa' acá y pa' allá\. Made in Colombia\. Foto: Køddy G, Ryan Castro
 
-643 songs - 1 day 11 hr 38 min
+644 songs - 1 day 11 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@
 | [Feliz Cumpleaños Ferxxo](https://open.spotify.com/track/2CeKVsFFXG4QzA415QygGb) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo) | [FELIZ CUMPLEAÑOS FERXXO TE PIRATEAMOS EL ÁLBUM](https://open.spotify.com/album/7pijRxgRaBirPz6wDaJIp9) | 2:35 | 2025-11-28 | 2025-12-16 |
 | [FERXXO 151](https://open.spotify.com/track/1LFXWfARjkBkc9Abofmgp8) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [ICON](https://open.spotify.com/artist/0SSbTivuMrvdqgCt7ln6jD) | [FERXXO 151](https://open.spotify.com/album/7JsvGZNqsoZlFOl41TKucq) | 3:15 | 2023-09-08 | 2024-01-20 |
 | [Flaca](https://open.spotify.com/track/18PywrD2EQCVJEXMjETy8p) | [Nanpa Básico](https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG) | [Flaca](https://open.spotify.com/album/1rGB0EkQQ96tB4iYTklDIy) | 3:24 | 2022-01-12 | 2023-06-30 |
+| [FLOREXER](https://open.spotify.com/track/3QF6MUJNpswKBkGtipsG2g) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [FLOREXER](https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo) | 3:22 | 2026-12-11 |  |
 | [frente al mar](https://open.spotify.com/track/60u6hcpH5Qm1M3xESdNBrB) | [Beéle](https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7) | [frente al mar](https://open.spotify.com/album/0Wf0E2diHQJRdkPR12BcXs) | 2:45 | 2024-10-08 | 2025-05-24 |
 | [Gaga](https://open.spotify.com/track/1CmXpRe5Z7bKhX9N0mzAZM) | [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5), [SAIKO](https://open.spotify.com/artist/2O8vbr4RYPpk6MRA4fio7u) | [Gaga](https://open.spotify.com/album/0s0AvUobBkq1X2wIyapBME) | 3:08 | 2024-07-17 | 2025-01-18 |
 | [GALACTICOS](https://open.spotify.com/track/2d2jqLlDPOx4z1Ff1tlM2E) | [Bigg Danny](https://open.spotify.com/artist/0Rau977tAQyDpdkK7LMWqI), [El Americano 4KT](https://open.spotify.com/artist/7JGdIwHe5RyFZvLEuRdR7N), [El Goldo](https://open.spotify.com/artist/2Uz6P0j7gDmtKVIFbPrOvt) | [GALACTICOS](https://open.spotify.com/album/7t4LzFoWtMFyPj6SiReWoU) | 2:19 | 2026-09-18 | 2026-10-24 |
@@ -634,7 +635,7 @@
 | [Waka Waka \(Esto es Africa\) \(feat\. Freshlyground\)](https://open.spotify.com/track/0W8nDs4H2cqxxAgszNMYO3) | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp), [Freshlyground](https://open.spotify.com/artist/7AcV1lk8Zrgo1691PDWEle) | [Waka Waka \(Esto es Africa\) \(feat\. Freshlyground\)](https://open.spotify.com/album/6zuPC93NJGRvfQAO3yzfCj) | 3:22 | 2023-05-25 | 2023-06-07 |
 | [Ware](https://open.spotify.com/track/0NzSvGk8z27koEiDX9Iyg7) | [Skinny TLW](https://open.spotify.com/artist/3ArCxywf9nzWOeQ24a6iSj), [Mr Jastin](https://open.spotify.com/artist/27WpZLTLfGwueF05GccNw6) | [Ware](https://open.spotify.com/album/1DOhItN9LTo2LRFlD3xj07) | 2:04 | 2026-07-09 | 2026-10-24 |
 | [Ware \- Remix](https://open.spotify.com/track/7npnloHzWpHCfmduIITlis) | [Skinny TLW](https://open.spotify.com/artist/3ArCxywf9nzWOeQ24a6iSj), [Mr Plata](https://open.spotify.com/artist/0UWiPOyp26dwNCEKRwo7qO), [Topboy TGR](https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei), [Luis Brown](https://open.spotify.com/artist/1f7FtdbdaRjeeOr0gK9f3L), [DFZM](https://open.spotify.com/artist/6ndLrsgT3MV5CNxIrW71fw), [Mr Jastin](https://open.spotify.com/artist/27WpZLTLfGwueF05GccNw6) | [Ware \(Remix\)](https://open.spotify.com/album/7rMSF8k1ZlRL0Gn2qId5Al) | 5:07 | 2026-11-27 |  |
-| [WINDOW SHOPPER](https://open.spotify.com/track/39W7F5Ayk3AH8cS1IoT9zV) | [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX) | [WINDOW SHOPPER](https://open.spotify.com/album/35PiOjp1Z2AGxSbIh1fUGl) | 3:01 | 2026-11-06 |  |
+| [WINDOW SHOPPER](https://open.spotify.com/track/39W7F5Ayk3AH8cS1IoT9zV) | [Blessd](https://open.spotify.com/artist/1TA5sGRlKUJXBN4ZyJuDIX) | [WINDOW SHOPPER](https://open.spotify.com/album/35PiOjp1Z2AGxSbIh1fUGl) | 3:01 | 2026-11-06 | 2026-12-11 |
 | [X TI](https://open.spotify.com/track/4TFjpINnVhINpTdrtNQIvx) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i), [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo) | [POR SI ALGUIEN NOS ESCUCHA](https://open.spotify.com/album/0t4IoD2ctBdtx0zRYc8lFe) | 3:35 | 2025-07-18 | 2026-08-19 |
 | [X\-TRA \- Spotify Sessions](https://open.spotify.com/track/0aQWDp9ppbVjZgRd8pFVFh) | [Crudo Means Raw](https://open.spotify.com/artist/3fQP5a7SIC91kV4N8AOy53) | [Crudo Means Raw \- Spotify Sessions](https://open.spotify.com/album/6aL43UMiBePvZrK2aTN6PC) | 1:59 | 2025-11-07 | 2026-02-03 |
 | [Y Si Te Quedas, ¿Qué?](https://open.spotify.com/track/0Y9c9SRQgswjlt4BzCsJv4) | [Santiago Cruz](https://open.spotify.com/artist/5ClJtuiNlr83ua45Dvpcf7) | [Cruce de Caminos](https://open.spotify.com/album/5AwLil0ISb4xv118YW3QVW) | 3:38 | 2025-07-25 | 2026-02-04 |

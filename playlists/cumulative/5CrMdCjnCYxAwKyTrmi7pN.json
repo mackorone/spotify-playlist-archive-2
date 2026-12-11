@@ -23,6 +23,24 @@
     },
     {
       "album": {
+        "name": "L'undertaker",
+        "url": "https://open.spotify.com/album/1rXL3cUD3A3EU693Dolxrn"
+      },
+      "artists": [
+        {
+          "name": "Mauvais djo",
+          "url": "https://open.spotify.com/artist/51OKuyM4BiiYxFm8Mi6fa9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140026,
+      "name": "4",
+      "url": "https://open.spotify.com/track/2IEzETw6a4UmDVw0j0hjJt"
+    },
+    {
+      "album": {
         "name": "A Moment",
         "url": "https://open.spotify.com/album/5QqwK8Qf8W4hoVkuCzBtMa"
       },
@@ -2455,6 +2473,24 @@
     },
     {
       "album": {
+        "name": "For The Love Of It",
+        "url": "https://open.spotify.com/album/76UA7GmA2udBcHefdGS8wp"
+      },
+      "artists": [
+        {
+          "name": "Ilse DeLange",
+          "url": "https://open.spotify.com/artist/3FTKP1k9VbOng3m1rgnsqx"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158600,
+      "name": "For The Love Of It",
+      "url": "https://open.spotify.com/track/56CLNRFmLAnQu0rWk4IR7p"
+    },
+    {
+      "album": {
         "name": "found u/me",
         "url": "https://open.spotify.com/album/2GFo9R1vPgwrkWxRPwvz6p"
       },
@@ -3140,7 +3176,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 131958,
       "name": "Hij Geeft Alleen Om Mij",
       "url": "https://open.spotify.com/track/1Cs2ymdVvKUtfBtXRWU30A"
@@ -6602,6 +6638,28 @@
       "duration_ms": 209556,
       "name": "Schuilen",
       "url": "https://open.spotify.com/track/4HgOcLYz9T8jZLr3xyc40T"
+    },
+    {
+      "album": {
+        "name": "Scuba",
+        "url": "https://open.spotify.com/album/5ijpDOOLDPhNHSkQJ5D5OG"
+      },
+      "artists": [
+        {
+          "name": "Djaksparo",
+          "url": "https://open.spotify.com/artist/6bVOzLEn1sLSoMHUIr6rtA"
+        },
+        {
+          "name": "Gambi",
+          "url": "https://open.spotify.com/artist/1lB3I3SI30v2ZOpR4XQqzJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165500,
+      "name": "Scuba",
+      "url": "https://open.spotify.com/track/3p1NIjk7tUKV57RJlMZtTT"
     },
     {
       "album": {

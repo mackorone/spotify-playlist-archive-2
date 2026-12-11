@@ -1,12 +1,12 @@
 {
   "description": "The highlights of Eurovision from the 50s, 60s & 70s. Cover: ABBA",
-  "num_followers": 6379,
+  "num_followers": 6383,
   "original_name": "Eurovision Gold",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALEmuHGfoojEHcOUjadxkW0MJlmL",
+  "snapshot_id": "AAAAABUXCBHGMILNIsPxIIJSgaPEeMCb",
   "tracks": [
     {
       "added_at": "2025-03-14 16:55:23",
@@ -203,22 +203,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Lo Mejor de Massiel",
-        "url": "https://open.spotify.com/album/44JyWGnSQObZVILBVQ4hnF"
-      },
-      "artists": [
-        {
-          "name": "Massiel",
-          "url": "https://open.spotify.com/artist/7gAcNqHWOMnqnsTBjq7v0T"
-        }
-      ],
-      "duration_ms": 152600,
-      "name": "La, La, La",
-      "url": "https://open.spotify.com/track/1ApXNkjfjxkSDoezO8Kh8g"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Gianni Morandi",
         "url": "https://open.spotify.com/album/0Bp1XMvxKay4gZrEkMXn6w"
       },
@@ -231,6 +215,22 @@
       "duration_ms": 172240,
       "name": "Occhi di ragazza",
       "url": "https://open.spotify.com/track/1w7ID6DNVqWTkFigG5bHgE"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Lo Mejor de Massiel",
+        "url": "https://open.spotify.com/album/44JyWGnSQObZVILBVQ4hnF"
+      },
+      "artists": [
+        {
+          "name": "Massiel",
+          "url": "https://open.spotify.com/artist/7gAcNqHWOMnqnsTBjq7v0T"
+        }
+      ],
+      "duration_ms": 152600,
+      "name": "La, La, La",
+      "url": "https://open.spotify.com/track/1ApXNkjfjxkSDoezO8Kh8g"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -303,22 +303,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "The Albums 1970-73",
-        "url": "https://open.spotify.com/album/7fCJV5AS4vWwgSaeYPwKEj"
-      },
-      "artists": [
-        {
-          "name": "The New Seekers",
-          "url": "https://open.spotify.com/artist/4jrTNltJtTMUfXybDdsHDn"
-        }
-      ],
-      "duration_ms": 167600,
-      "name": "Beg, Steal Or Borrow",
-      "url": "https://open.spotify.com/track/0oIL0V8acWjmUDs79Uiqsz"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "80",
         "url": "https://open.spotify.com/album/3ISffmPs7HEqXFUi9gXDXy"
       },
@@ -331,6 +315,22 @@
       "duration_ms": 166946,
       "name": "Jennifer Jennings",
       "url": "https://open.spotify.com/track/4nZ516wquSpoubxkqQ4ban"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "The Albums 1970-73",
+        "url": "https://open.spotify.com/album/7fCJV5AS4vWwgSaeYPwKEj"
+      },
+      "artists": [
+        {
+          "name": "The New Seekers",
+          "url": "https://open.spotify.com/artist/4jrTNltJtTMUfXybDdsHDn"
+        }
+      ],
+      "duration_ms": 167600,
+      "name": "Beg, Steal Or Borrow",
+      "url": "https://open.spotify.com/track/0oIL0V8acWjmUDs79Uiqsz"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -351,22 +351,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Als Het Om De Liefde Gaat (Expanded Edition)",
-        "url": "https://open.spotify.com/album/2HzLXyhWFusIaDoV436sNf"
-      },
-      "artists": [
-        {
-          "name": "Sandra & Andres",
-          "url": "https://open.spotify.com/artist/6l30WCGgvUeyAdbs9JvB6V"
-        }
-      ],
-      "duration_ms": 176026,
-      "name": "Als Het Om De Liefde Gaat",
-      "url": "https://open.spotify.com/track/0ehNTBTIg4yPF0gwSSUqVM"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Bobby Solo Cantaitalia",
         "url": "https://open.spotify.com/album/6ESzygL26GaA2DNaG8UHNy"
       },
@@ -379,6 +363,22 @@
       "duration_ms": 204336,
       "name": "Se Piangi Se Ridi",
       "url": "https://open.spotify.com/track/3KFtTMzhe5hVTfMur4osaL"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Als Het Om De Liefde Gaat (Expanded Edition)",
+        "url": "https://open.spotify.com/album/2HzLXyhWFusIaDoV436sNf"
+      },
+      "artists": [
+        {
+          "name": "Sandra & Andres",
+          "url": "https://open.spotify.com/artist/6l30WCGgvUeyAdbs9JvB6V"
+        }
+      ],
+      "duration_ms": 176026,
+      "name": "Als Het Om De Liefde Gaat",
+      "url": "https://open.spotify.com/track/0ehNTBTIg4yPF0gwSSUqVM"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -575,22 +575,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "1971",
-        "url": "https://open.spotify.com/album/7mLIJEPJI0tObeFsLuf0tI"
-      },
-      "artists": [
-        {
-          "name": "Family Four",
-          "url": "https://open.spotify.com/artist/59G5sH1IBBPWNAIgOzfpGs"
-        }
-      ],
-      "duration_ms": 191240,
-      "name": "Vita vidder",
-      "url": "https://open.spotify.com/track/0xC2WfHIDroVb1FXHsyrLI"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Lo Mejor de Betty Missiego",
         "url": "https://open.spotify.com/album/1JvPV0pEYkITh1BRze9Ufi"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 183093,
       "name": "Su Canci\u00f3n",
       "url": "https://open.spotify.com/track/2YDMHFV05yjkhAbh2gDm6B"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "1971",
+        "url": "https://open.spotify.com/album/7mLIJEPJI0tObeFsLuf0tI"
+      },
+      "artists": [
+        {
+          "name": "Family Four",
+          "url": "https://open.spotify.com/artist/59G5sH1IBBPWNAIgOzfpGs"
+        }
+      ],
+      "duration_ms": 191240,
+      "name": "Vita vidder",
+      "url": "https://open.spotify.com/track/0xC2WfHIDroVb1FXHsyrLI"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -903,22 +903,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "L'essentiel",
-        "url": "https://open.spotify.com/album/2mmOO4TUSuodwuFoao1rYd"
-      },
-      "artists": [
-        {
-          "name": "Pierre Rapsat",
-          "url": "https://open.spotify.com/artist/3Jsgw675Kwq2u5MxmBmW7g"
-        }
-      ],
-      "duration_ms": 170400,
-      "name": "Judy et cie",
-      "url": "https://open.spotify.com/track/73T2aSDbeMFuIN8CvDKCrg"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Collection: Sergio Endrigo",
         "url": "https://open.spotify.com/album/3I41nPHRdOpInP57Noytru"
       },
@@ -931,6 +915,22 @@
       "duration_ms": 190080,
       "name": "Marianne",
       "url": "https://open.spotify.com/track/6qjTf8vArMndh5BalX4qGv"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "L'essentiel",
+        "url": "https://open.spotify.com/album/2mmOO4TUSuodwuFoao1rYd"
+      },
+      "artists": [
+        {
+          "name": "Pierre Rapsat",
+          "url": "https://open.spotify.com/artist/3Jsgw675Kwq2u5MxmBmW7g"
+        }
+      ],
+      "duration_ms": 170400,
+      "name": "Judy et cie",
+      "url": "https://open.spotify.com/track/73T2aSDbeMFuIN8CvDKCrg"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -1047,22 +1047,6 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Popp Songs",
-        "url": "https://open.spotify.com/album/4wvER0DV3Av6iGOwfbeMsj"
-      },
-      "artists": [
-        {
-          "name": "Rachel",
-          "url": "https://open.spotify.com/artist/6DYyXD1zYrJj8t9gzWhdii"
-        }
-      ],
-      "duration_ms": 142552,
-      "name": "Le chant de Mallory",
-      "url": "https://open.spotify.com/track/5ATFYzJdCMISJUUVRDUHMA"
-    },
-    {
-      "added_at": "2025-03-14 16:55:23",
-      "album": {
         "name": "Golden Girls",
         "url": "https://open.spotify.com/album/0bUaCbCLyGV2aneWfDSDcV"
       },
@@ -1079,18 +1063,18 @@
     {
       "added_at": "2025-03-14 16:55:23",
       "album": {
-        "name": "Big-5: Marion",
-        "url": "https://open.spotify.com/album/1wLH0O9ZGMxKl9R9JbFM6U"
+        "name": "Popp Songs",
+        "url": "https://open.spotify.com/album/4wvER0DV3Av6iGOwfbeMsj"
       },
       "artists": [
         {
-          "name": "Marion Rung",
-          "url": "https://open.spotify.com/artist/3IUX9s0yHuyUq3KSo4SXym"
+          "name": "Rachel",
+          "url": "https://open.spotify.com/artist/6DYyXD1zYrJj8t9gzWhdii"
         }
       ],
-      "duration_ms": 175746,
-      "name": "Tom Tom Tom",
-      "url": "https://open.spotify.com/track/5r4mWGBL8NKQL02ARMP2dg"
+      "duration_ms": 142552,
+      "name": "Le chant de Mallory",
+      "url": "https://open.spotify.com/track/5ATFYzJdCMISJUUVRDUHMA"
     },
     {
       "added_at": "2025-03-14 16:55:23",
@@ -1107,6 +1091,22 @@
       "duration_ms": 173013,
       "name": "That's What Friends Are For",
       "url": "https://open.spotify.com/track/1rz4rSUxJmeIF4CuYarTnp"
+    },
+    {
+      "added_at": "2025-03-14 16:55:23",
+      "album": {
+        "name": "Big-5: Marion",
+        "url": "https://open.spotify.com/album/1wLH0O9ZGMxKl9R9JbFM6U"
+      },
+      "artists": [
+        {
+          "name": "Marion Rung",
+          "url": "https://open.spotify.com/artist/3IUX9s0yHuyUq3KSo4SXym"
+        }
+      ],
+      "duration_ms": 175746,
+      "name": "Tom Tom Tom",
+      "url": "https://open.spotify.com/track/5r4mWGBL8NKQL02ARMP2dg"
     },
     {
       "added_at": "2025-03-14 16:55:23",

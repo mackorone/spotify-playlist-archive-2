@@ -1,12 +1,12 @@
 {
   "description": "Our editors\u2019 picks for this year's best-kept pop secrets. Cover: Wasia Project",
-  "num_followers": 45461,
+  "num_followers": 45936,
   "original_name": "2026 pop songs you may have missed  ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGmcl/r/20Pu2nfl37Uj7YD5ZMuF",
+  "snapshot_id": "AAAAAHWM6/4K7GrVvg2NSTOaQ9rO2H9o",
   "tracks": [
     {
       "added_at": "2026-12-02 12:15:22",
@@ -359,22 +359,6 @@
     {
       "added_at": "2026-12-02 12:15:22",
       "album": {
-        "name": "When Saturn Returns",
-        "url": "https://open.spotify.com/album/7747qoZwY5j8OkSkQ4kM51"
-      },
-      "artists": [
-        {
-          "name": "Grace Carter",
-          "url": "https://open.spotify.com/artist/2LuHL7im4aCEmfOlD4rxBC"
-        }
-      ],
-      "duration_ms": 204845,
-      "name": "Girls Girl",
-      "url": "https://open.spotify.com/track/3b2OEzF5rlmxyMiwU3d7lz"
-    },
-    {
-      "added_at": "2026-12-02 12:15:22",
-      "album": {
         "name": "Come My Way",
         "url": "https://open.spotify.com/album/36ocXZA5Xnny4cdKULKoFF"
       },
@@ -391,6 +375,22 @@
       "duration_ms": 192863,
       "name": "Come My Way",
       "url": "https://open.spotify.com/track/7326q9PcJDcKuAFcrSkN0t"
+    },
+    {
+      "added_at": "2026-12-02 12:15:22",
+      "album": {
+        "name": "When Saturn Returns",
+        "url": "https://open.spotify.com/album/7747qoZwY5j8OkSkQ4kM51"
+      },
+      "artists": [
+        {
+          "name": "Grace Carter",
+          "url": "https://open.spotify.com/artist/2LuHL7im4aCEmfOlD4rxBC"
+        }
+      ],
+      "duration_ms": 204845,
+      "name": "Girls Girl",
+      "url": "https://open.spotify.com/track/3b2OEzF5rlmxyMiwU3d7lz"
     },
     {
       "added_at": "2026-12-02 12:15:22",
@@ -479,6 +479,22 @@
     {
       "added_at": "2026-12-02 12:15:22",
       "album": {
+        "name": "Detour",
+        "url": "https://open.spotify.com/album/1sWzJ2hL5b64u7n9a8owqc"
+      },
+      "artists": [
+        {
+          "name": "Kim Petras",
+          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
+        }
+      ],
+      "duration_ms": 177576,
+      "name": "Brutalist",
+      "url": "https://open.spotify.com/track/3lE4ZuXxXKddwOZHsvTSsQ"
+    },
+    {
+      "added_at": "2026-12-02 12:15:22",
+      "album": {
         "name": "Fantasize",
         "url": "https://open.spotify.com/album/4iimDF0uw3Y6oS1BDpKggD"
       },
@@ -507,22 +523,6 @@
       "duration_ms": 184689,
       "name": "Memories",
       "url": "https://open.spotify.com/track/403gawZsw405TxgN5LIuDp"
-    },
-    {
-      "added_at": "2026-12-02 12:15:22",
-      "album": {
-        "name": "Detour",
-        "url": "https://open.spotify.com/album/1sWzJ2hL5b64u7n9a8owqc"
-      },
-      "artists": [
-        {
-          "name": "Kim Petras",
-          "url": "https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J"
-        }
-      ],
-      "duration_ms": 177576,
-      "name": "Brutalist",
-      "url": "https://open.spotify.com/track/3lE4ZuXxXKddwOZHsvTSsQ"
     },
     {
       "added_at": "2026-12-02 12:15:22",
@@ -559,6 +559,22 @@
     {
       "added_at": "2026-12-02 12:15:22",
       "album": {
+        "name": "what do i know",
+        "url": "https://open.spotify.com/album/5zt3FqkSfRiMLSbUPbaMaF"
+      },
+      "artists": [
+        {
+          "name": "Joshua Baraka",
+          "url": "https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW"
+        }
+      ],
+      "duration_ms": 158374,
+      "name": "what do i know",
+      "url": "https://open.spotify.com/track/4f8n33TNaDSEl9alg3OyPF"
+    },
+    {
+      "added_at": "2026-12-02 12:15:22",
+      "album": {
         "name": "miss me, babe?",
         "url": "https://open.spotify.com/album/3LeiiP0672l0t05qCYNXVC"
       },
@@ -575,22 +591,6 @@
       "duration_ms": 183750,
       "name": "miss me, babe?",
       "url": "https://open.spotify.com/track/6MJpUadKNHJfSFNaG0HHhu"
-    },
-    {
-      "added_at": "2026-12-02 12:15:22",
-      "album": {
-        "name": "what do i know",
-        "url": "https://open.spotify.com/album/5zt3FqkSfRiMLSbUPbaMaF"
-      },
-      "artists": [
-        {
-          "name": "Joshua Baraka",
-          "url": "https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW"
-        }
-      ],
-      "duration_ms": 158374,
-      "name": "what do i know",
-      "url": "https://open.spotify.com/track/4f8n33TNaDSEl9alg3OyPF"
     },
     {
       "added_at": "2026-12-02 12:15:22",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-12-02 12:15:22",
       "album": {
-        "name": "QWERTY III",
-        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
-      },
-      "artists": [
-        {
-          "name": "Saya Gray",
-          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
-        }
-      ],
-      "duration_ms": 159618,
-      "name": "FERAL CHILD ;-0",
-      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
-    },
-    {
-      "added_at": "2026-12-02 12:15:22",
-      "album": {
         "name": "LEGEND",
         "url": "https://open.spotify.com/album/4NV0xZWO9K9iDhgh07eIsG"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 148920,
       "name": "FLIP FLAP",
       "url": "https://open.spotify.com/track/04Elgacz7YJ3u93ZhjSkUp"
+    },
+    {
+      "added_at": "2026-12-02 12:15:22",
+      "album": {
+        "name": "QWERTY III",
+        "url": "https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY"
+      },
+      "artists": [
+        {
+          "name": "Saya Gray",
+          "url": "https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl"
+        }
+      ],
+      "duration_ms": 159618,
+      "name": "FERAL CHILD ;-0",
+      "url": "https://open.spotify.com/track/3piymdCmCYONn6VT8mOjlW"
     },
     {
       "added_at": "2026-12-02 12:15:22",
@@ -727,22 +727,6 @@
     {
       "added_at": "2026-12-02 12:15:22",
       "album": {
-        "name": "Leap",
-        "url": "https://open.spotify.com/album/5L0UdEERU935VXMzq8pGyH"
-      },
-      "artists": [
-        {
-          "name": "Emelie Trahan",
-          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
-        }
-      ],
-      "duration_ms": 221250,
-      "name": "Leap",
-      "url": "https://open.spotify.com/track/1wQO7RFvhGSWPkDvU5981J"
-    },
-    {
-      "added_at": "2026-12-02 12:15:22",
-      "album": {
         "name": "gao dan dan",
         "url": "https://open.spotify.com/album/79UIu9ToXdjzDmL7GqGZOJ"
       },
@@ -759,18 +743,18 @@
     {
       "added_at": "2026-12-02 12:15:22",
       "album": {
-        "name": "I Am God",
-        "url": "https://open.spotify.com/album/7qUhXBrMILFJCFziNaJPOP"
+        "name": "Leap",
+        "url": "https://open.spotify.com/album/5L0UdEERU935VXMzq8pGyH"
       },
       "artists": [
         {
-          "name": "Petra",
-          "url": "https://open.spotify.com/artist/2TY5w00pKl0LDL4VGdzaHd"
+          "name": "Emelie Trahan",
+          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
         }
       ],
-      "duration_ms": 183857,
-      "name": "I Am God",
-      "url": "https://open.spotify.com/track/1I0bdA0ZAyDYDriO2aLZ34"
+      "duration_ms": 221250,
+      "name": "Leap",
+      "url": "https://open.spotify.com/track/1wQO7RFvhGSWPkDvU5981J"
     },
     {
       "added_at": "2026-12-02 12:15:22",
@@ -787,6 +771,22 @@
       "duration_ms": 179641,
       "name": "Dis-moi Pierre",
       "url": "https://open.spotify.com/track/6OiCrvN2wIH3DROwj3JPrr"
+    },
+    {
+      "added_at": "2026-12-02 12:15:22",
+      "album": {
+        "name": "I Am God",
+        "url": "https://open.spotify.com/album/7qUhXBrMILFJCFziNaJPOP"
+      },
+      "artists": [
+        {
+          "name": "Petra",
+          "url": "https://open.spotify.com/artist/2TY5w00pKl0LDL4VGdzaHd"
+        }
+      ],
+      "duration_ms": 183857,
+      "name": "I Am God",
+      "url": "https://open.spotify.com/track/1I0bdA0ZAyDYDriO2aLZ34"
     },
     {
       "added_at": "2026-12-02 12:15:22",

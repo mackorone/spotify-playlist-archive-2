@@ -1,12 +1,12 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Los Rojos en portada.",
-  "num_followers": 533059,
+  "num_followers": 533057,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALYjaCyCRRQloawutdQLJQyHulpq",
+  "snapshot_id": "AAAAACNnlKBuxyH//9jJr2h963pr6+80",
   "tracks": [
     {
       "added_at": "2026-12-04 17:23:41",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Ex de Verdad",
-        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
-      },
-      "artists": [
-        {
-          "name": "La Receta",
-          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
-        }
-      ],
-      "duration_ms": 187722,
-      "name": "Ex de Verdad",
-      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "C\u00f3mo Le Digo a Mi Am\u00e1",
         "url": "https://open.spotify.com/album/4hcBCjMGHl38BJGHcqOmJo"
       },
@@ -711,6 +695,22 @@
       "duration_ms": 114549,
       "name": "C\u00f3mo Le Digo a Mi Am\u00e1",
       "url": "https://open.spotify.com/track/3uLbuKcBSaw5ecbvYMSyar"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Ex de Verdad",
+        "url": "https://open.spotify.com/album/4hD0pkPksY2fzoBCWcQrG3"
+      },
+      "artists": [
+        {
+          "name": "La Receta",
+          "url": "https://open.spotify.com/artist/3p8PwzenE7ktd4BVFuQzMD"
+        }
+      ],
+      "duration_ms": 187722,
+      "name": "Ex de Verdad",
+      "url": "https://open.spotify.com/track/1lumdrQ8SWVfnHwrWLaSHw"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "The Gemeliza",
-        "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
-      },
-      "artists": [
-        {
-          "name": "Los Gemelos De Sinaloa",
-          "url": "https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA"
-        }
-      ],
-      "duration_ms": 145595,
-      "name": "Chamba Chamba",
-      "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "El Peor De Mi Mesa",
         "url": "https://open.spotify.com/album/5691IAIucRJE6c7jOTsHE4"
       },
@@ -783,18 +767,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Renacer",
-        "url": "https://open.spotify.com/album/0opXTeDZShv3Si2I2XWJsi"
+        "name": "The Gemeliza",
+        "url": "https://open.spotify.com/album/2UTATs0QPurLuoLmbqOFlM"
       },
       "artists": [
         {
-          "name": "Edgardo Nu\u00f1ez",
-          "url": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv"
+          "name": "Los Gemelos De Sinaloa",
+          "url": "https://open.spotify.com/artist/1Zkxm1dM3HI3QkTmxUEVQA"
         }
       ],
-      "duration_ms": 166581,
-      "name": "Renacer",
-      "url": "https://open.spotify.com/track/3xu6gF8R4fa0ghzvj67aI6"
+      "duration_ms": 145595,
+      "name": "Chamba Chamba",
+      "url": "https://open.spotify.com/track/1rZjkFYjU8FnPaki0aJ4vf"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -811,6 +795,22 @@
       "duration_ms": 194306,
       "name": "Siempre Para Arriba",
       "url": "https://open.spotify.com/track/6aOxAL1cgF3ar7Z7ZBFcl5"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Renacer",
+        "url": "https://open.spotify.com/album/0opXTeDZShv3Si2I2XWJsi"
+      },
+      "artists": [
+        {
+          "name": "Edgardo Nu\u00f1ez",
+          "url": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv"
+        }
+      ],
+      "duration_ms": 166581,
+      "name": "Renacer",
+      "url": "https://open.spotify.com/track/3xu6gF8R4fa0ghzvj67aI6"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1087,18 +1087,18 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Reconectarme",
-        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
+        "name": "Clean Hats",
+        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
       },
       "artists": [
         {
-          "name": "Equipo HC",
-          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+          "name": "Grupo Exclusivo",
+          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
         }
       ],
-      "duration_ms": 136915,
-      "name": "Vida de Rockstar",
-      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
+      "duration_ms": 257927,
+      "name": "Clean Hats",
+      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1115,6 +1115,22 @@
       "duration_ms": 178131,
       "name": "Winnona - En Vivo",
       "url": "https://open.spotify.com/track/3ueVAvDGVTXD3AVoFa0cKM"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Reconectarme",
+        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
+      },
+      "artists": [
+        {
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+        }
+      ],
+      "duration_ms": 136915,
+      "name": "Vida de Rockstar",
+      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1175,22 +1191,6 @@
       "duration_ms": 205583,
       "name": "Rosas Blancas",
       "url": "https://open.spotify.com/track/4xnKUESYwcugJSEGgZ6sPv"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
-        "name": "Clean Hats",
-        "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
-      },
-      "artists": [
-        {
-          "name": "Grupo Exclusivo",
-          "url": "https://open.spotify.com/artist/2boZJJBos06QI6Iyj7KD9k"
-        }
-      ],
-      "duration_ms": 257927,
-      "name": "Clean Hats",
-      "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1295,22 +1295,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Corridos Finos",
-        "url": "https://open.spotify.com/album/1QeHQEgRN7m6BAiN2Psbjn"
-      },
-      "artists": [
-        {
-          "name": "Pantera De Culiacan Sinaloa",
-          "url": "https://open.spotify.com/artist/0mRXQOJkMRuEgfF345LOZ0"
-        }
-      ],
-      "duration_ms": 201588,
-      "name": "Hombre Fino",
-      "url": "https://open.spotify.com/track/1CuiV3l0UfTTRRViPwAm3r"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "El Pochio",
         "url": "https://open.spotify.com/album/56eFaG6k9x3sfdOq0PByTG"
       },
@@ -1327,6 +1311,22 @@
       "duration_ms": 177712,
       "name": "El Pochio",
       "url": "https://open.spotify.com/track/5fNnf9hEvhF8a8eUgF8Mnc"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Corridos Finos",
+        "url": "https://open.spotify.com/album/1QeHQEgRN7m6BAiN2Psbjn"
+      },
+      "artists": [
+        {
+          "name": "Pantera De Culiacan Sinaloa",
+          "url": "https://open.spotify.com/artist/0mRXQOJkMRuEgfF345LOZ0"
+        }
+      ],
+      "duration_ms": 201588,
+      "name": "Hombre Fino",
+      "url": "https://open.spotify.com/track/1CuiV3l0UfTTRRViPwAm3r"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1459,6 +1459,22 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
+        "name": "Entre Besos",
+        "url": "https://open.spotify.com/album/3HdKGjDeY3MQZLairAgdPV"
+      },
+      "artists": [
+        {
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
+        }
+      ],
+      "duration_ms": 187691,
+      "name": "Vibra Perfecta",
+      "url": "https://open.spotify.com/track/51Y0UQOWtVxTNYSu5ipSdZ"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
         "name": "Noche Perfecta",
         "url": "https://open.spotify.com/album/2wzUhUA9r9XjioenmL9b2C"
       },
@@ -1475,22 +1491,6 @@
       "duration_ms": 204321,
       "name": "Noche Perfecta",
       "url": "https://open.spotify.com/track/66g9ZeqWCbpcFfv1B2W6of"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
-        "name": "Entre Besos",
-        "url": "https://open.spotify.com/album/3HdKGjDeY3MQZLairAgdPV"
-      },
-      "artists": [
-        {
-          "name": "Emmanuel Cortes",
-          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
-        }
-      ],
-      "duration_ms": 187691,
-      "name": "Vibra Perfecta",
-      "url": "https://open.spotify.com/track/51Y0UQOWtVxTNYSu5ipSdZ"
     },
     {
       "added_at": "2026-12-04 17:23:41",
@@ -1563,22 +1563,6 @@
     {
       "added_at": "2026-12-04 17:23:41",
       "album": {
-        "name": "Tus Indirectas",
-        "url": "https://open.spotify.com/album/3PiI28abIoeM7c4hBnvoet"
-      },
-      "artists": [
-        {
-          "name": "El Cartel De Nuevo Leon",
-          "url": "https://open.spotify.com/artist/7bkfGzqtHdzcvjy15JC7G7"
-        }
-      ],
-      "duration_ms": 206905,
-      "name": "Tus Indirectas",
-      "url": "https://open.spotify.com/track/6rtLIc6TXIwHNzUNiDSGQT"
-    },
-    {
-      "added_at": "2026-12-04 17:23:41",
-      "album": {
         "name": "Desde El Patio Western Club Sesi\u00f3n 3",
         "url": "https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux"
       },
@@ -1591,6 +1575,22 @@
       "duration_ms": 170769,
       "name": "Arrullo De Estrellas",
       "url": "https://open.spotify.com/track/6Q7eJAf0kiOv1rVY7R5eI8"
+    },
+    {
+      "added_at": "2026-12-04 17:23:41",
+      "album": {
+        "name": "Tus Indirectas",
+        "url": "https://open.spotify.com/album/3PiI28abIoeM7c4hBnvoet"
+      },
+      "artists": [
+        {
+          "name": "El Cartel De Nuevo Leon",
+          "url": "https://open.spotify.com/artist/7bkfGzqtHdzcvjy15JC7G7"
+        }
+      ],
+      "duration_ms": 206905,
+      "name": "Tus Indirectas",
+      "url": "https://open.spotify.com/track/6rtLIc6TXIwHNzUNiDSGQT"
     },
     {
       "added_at": "2026-12-04 17:23:41",

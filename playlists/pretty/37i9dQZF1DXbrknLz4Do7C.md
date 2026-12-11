@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbrknLz4Do7C.md) - [plain]
 
 > Our editors' picks for the best Christian, Gospel, and inspirational songs of the year! Cover: Jamie MacDonald
 
-[Spotify](https://open.spotify.com/user/spotify) - 521,862 likes - 100 songs - 6 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 521,921 likes - 100 songs - 6 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbrknLz4Do7C.md) - [plain]
 | 99 | [Keep Ya Head Up](https://open.spotify.com/track/2nSHEOD88Yv4WyaFF3p9sq) | [Bizzle](https://open.spotify.com/artist/0P8V2XSw1mIo8739T1qjzr), [Mike Teezy](https://open.spotify.com/artist/6tO2zQcTIRfR2Xdsm9XnL7) | [Keep Ya Head Up](https://open.spotify.com/album/7JQCfiJ4JK9ibIf674Ntqj) | 3:12 |
 | 100 | [Dile en Merengue](https://open.spotify.com/track/5eAYCnFYt5UTG30875EaCt) | [Giovani](https://open.spotify.com/artist/24ChasRK4LlBoGdhRvSCRG) | [Sazón Over Everything \(S.O.E\) Vol\. 1](https://open.spotify.com/album/7L1GyCQtf6cYdR5GHeCBcO) | 1:02 |
 
-Snapshot ID: `AAAAAIE6Th/RW+XkYRJsAM1CJ0t00r06`
+Snapshot ID: `AAAAAPWWwZttGjSSorXbUtTR5Exanss9`

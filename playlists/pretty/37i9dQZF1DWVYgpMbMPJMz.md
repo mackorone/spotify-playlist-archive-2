@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVYgpMbMPJMz.md) - [plain]
 
 > Experience the lastest and the greatest Worship music right here, right now\. Cover: SEU Worship
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,624,294 likes - 80 songs - 7 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,624,326 likes - 80 songs - 7 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVYgpMbMPJMz.md) - [plain]
 | 79 | [Holy Is He](https://open.spotify.com/track/15UfzWcb7zBgDqnBMf1Ptc) | [Citipointe Worship](https://open.spotify.com/artist/4QU2KMv8a76IHXUYruc3r2), [Kate Tamsen](https://open.spotify.com/artist/5268DeVAJPgvGRryvIj1EE), [Chardon Lewis](https://open.spotify.com/artist/45LYhTlK3RpgFCIvO8fMcx) | [Holy Is He](https://open.spotify.com/album/5NKhmZWg5cDaI2JxxcFGo5) | 6:16 |
 | 80 | [Bound by Love \- Live](https://open.spotify.com/track/2MtiuCz7kbNnHZIjUKqUd9) | [The River Worship](https://open.spotify.com/artist/5FmxD8Ox8Fr0wd01yEsca0), [Joe L Barnes](https://open.spotify.com/artist/5nO7Yt0Jon48sqKR6VME4T) | [Bound by Love \(Live\)](https://open.spotify.com/album/0pMENavXYhpztIaqTZiUYM) | 7:22 |
 
-Snapshot ID: `AAAAAP4rgu+OGp/ylJTYfh8bQjD1Nnxq`
+Snapshot ID: `AAAAABlH374aYyU6L9EctOB9e3Ba6Hoa`

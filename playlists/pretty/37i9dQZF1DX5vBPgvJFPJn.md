@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5vBPgvJFPJn.md) - [plain]
 
 > The best new music videos from independent artists and labels\. Featuring 1000 Rabbits\. Music videos only available on Premium.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,555 likes - 75 songs - 3 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,561 likes - 75 songs - 3 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5vBPgvJFPJn.md) - [plain]
 | 74 | [Mysterious Ways](https://open.spotify.com/track/0S0esRxg8ldboAm5abxsnb) | [Emma Smalley](https://open.spotify.com/artist/0aS7MPo8k8PNxOAJmRVcDw) | [Mysterious Ways](https://open.spotify.com/album/3Te1iVvBmmXVs2SGhbyyNZ) | 3:44 |
 | 75 | [Almost, So Close, Maybe \(Live\) \| Spotify Fresh Finds x Sounds That Move](https://open.spotify.com/track/5c5SFx2yRVfRBlJ9tlvtYu) | [Mercer Henderson](https://open.spotify.com/artist/1CaCR4aY8KkwBTIVgAsl2L) | [Almost, So Close, Maybe \(Live\) \| Spotify Fresh Finds x Sounds That Move](https://open.spotify.com/album/0HfHRzXwJfAROpTrIPZNG9) | 3:20 |
 
-Snapshot ID: `AAAAAHcWKsScC3v2zRowKJnHkI3+1TVj`
+Snapshot ID: `AAAAAGqBfpGFj0wyxO+gr6E5wlkweTkU`

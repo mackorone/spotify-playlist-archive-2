@@ -1,12 +1,12 @@
 {
   "description": "Fj\u00e4derboa, dansgolv, alls\u00e5ng och tonartsh\u00f6jningar - nu \u00e4r det fest! \ud83e\udea9\u2728\ud83d\udc9c",
-  "num_followers": 29618,
+  "num_followers": 29615,
   "original_name": "Nu k\u00f6r vi!",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI5VzVNHiGTzlaC+e2zzfHWIUTR+",
+  "snapshot_id": "AAAAADj7n4KsvhBB39NaN6pX0Pg2oz80",
   "tracks": [
     {
       "added_at": "2026-11-25 11:15:54",
@@ -315,22 +315,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "Voices",
-        "url": "https://open.spotify.com/album/55w4D3r62g4hmMVvpnVkSV"
-      },
-      "artists": [
-        {
-          "name": "Tusse",
-          "url": "https://open.spotify.com/artist/1BwDWgdDJe3TJXLZkBkpsI"
-        }
-      ],
-      "duration_ms": 184000,
-      "name": "Voices",
-      "url": "https://open.spotify.com/track/5zxZ7M4RgWZUHlMEwac8vt"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "As I Lay Me Down",
         "url": "https://open.spotify.com/album/6PaokH8pvKEe116al1OyCT"
       },
@@ -343,6 +327,22 @@
       "duration_ms": 189120,
       "name": "As I Lay Me Down",
       "url": "https://open.spotify.com/track/5VIZcrKXPd9wL4hqE4YN8z"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "Voices",
+        "url": "https://open.spotify.com/album/55w4D3r62g4hmMVvpnVkSV"
+      },
+      "artists": [
+        {
+          "name": "Tusse",
+          "url": "https://open.spotify.com/artist/1BwDWgdDJe3TJXLZkBkpsI"
+        }
+      ],
+      "duration_ms": 184000,
+      "name": "Voices",
+      "url": "https://open.spotify.com/track/5zxZ7M4RgWZUHlMEwac8vt"
     },
     {
       "added_at": "2026-02-19 13:19:00",
@@ -743,22 +743,6 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
-        "name": "Groupie",
-        "url": "https://open.spotify.com/album/2sdkmXEk3QaSdwafuG5VQ5"
-      },
-      "artists": [
-        {
-          "name": "Samir & Viktor",
-          "url": "https://open.spotify.com/artist/4SR9oxWziAoPR4kTrekBi6"
-        }
-      ],
-      "duration_ms": 181133,
-      "name": "Groupie",
-      "url": "https://open.spotify.com/track/4ldXgqnQ9jJ1mYRTmg9O9B"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
         "name": "Ashes To Ashes",
         "url": "https://open.spotify.com/album/3PdI7t8cuGziQ76P2ooFpR"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 180883,
       "name": "Ashes To Ashes",
       "url": "https://open.spotify.com/track/1iqxk51n6yyc6OIXu7dX8o"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
+        "name": "Groupie",
+        "url": "https://open.spotify.com/album/2sdkmXEk3QaSdwafuG5VQ5"
+      },
+      "artists": [
+        {
+          "name": "Samir & Viktor",
+          "url": "https://open.spotify.com/artist/4SR9oxWziAoPR4kTrekBi6"
+        }
+      ],
+      "duration_ms": 181133,
+      "name": "Groupie",
+      "url": "https://open.spotify.com/track/4ldXgqnQ9jJ1mYRTmg9O9B"
     },
     {
       "added_at": "2026-02-19 13:19:00",
@@ -827,6 +827,22 @@
     {
       "added_at": "2026-02-19 13:19:00",
       "album": {
+        "name": "Jalla dansa Sawa",
+        "url": "https://open.spotify.com/album/6BzQc2YaBRkbDAqgChHe7g"
+      },
+      "artists": [
+        {
+          "name": "Behrang Miri",
+          "url": "https://open.spotify.com/artist/5kQo9vxRzDvaNrmP3z6OFj"
+        }
+      ],
+      "duration_ms": 181560,
+      "name": "Jalla dansa sawa",
+      "url": "https://open.spotify.com/track/6mn9gln5HdtYE11FOjQdxN"
+    },
+    {
+      "added_at": "2026-02-19 13:19:00",
+      "album": {
         "name": "90-talet",
         "url": "https://open.spotify.com/album/5xdHq3shCsEXuyt3hTPBvn"
       },
@@ -843,22 +859,6 @@
       "duration_ms": 176578,
       "name": "90-talet",
       "url": "https://open.spotify.com/track/6O27WBEqkGeyq3hNYE0BdS"
-    },
-    {
-      "added_at": "2026-02-19 13:19:00",
-      "album": {
-        "name": "Jalla dansa Sawa",
-        "url": "https://open.spotify.com/album/6BzQc2YaBRkbDAqgChHe7g"
-      },
-      "artists": [
-        {
-          "name": "Behrang Miri",
-          "url": "https://open.spotify.com/artist/5kQo9vxRzDvaNrmP3z6OFj"
-        }
-      ],
-      "duration_ms": 181560,
-      "name": "Jalla dansa sawa",
-      "url": "https://open.spotify.com/track/6mn9gln5HdtYE11FOjQdxN"
     }
   ],
   "unique_name": "Nu k\u00f6r vi!",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU6mxTL25Ms2.md) - [plain]
 
 > Enjoy music from "<br/>Umamusume: Pretty Derby! © Cygames, Inc.
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,345 likes - 75 songs - 5 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,364 likes - 75 songs - 5 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU6mxTL25Ms2.md) - [plain]
 | 74 | [WINNING MELODY \- 2021 Remastered Version](https://open.spotify.com/track/2qIamn3Cgk49M2337j32qQ) | [ウイニングチケット \(CV\. 渡部優衣\)](https://open.spotify.com/artist/1yKC4cmXl1vP0XRoPtOCCl) | [スマホゲーム『ウマ娘 プリティーダービー』STARTING GATE 11 \(2021 Remastered Version\)](https://open.spotify.com/album/2in868kwaG4qulhPOSGU8d) | 3:58 |
 | 75 | [ぼくらのブルーバードデイズ \- 2021 Remastered Version](https://open.spotify.com/track/2AWx1w1xPVtEYr2ZLeMRLU) | [ウオッカ \(CV\. 大橋彩香\)](https://open.spotify.com/artist/2QVtvjv7GbWbGBTzrW4270), [ダイワスカーレット \(CV\. 木村千咲\)](https://open.spotify.com/artist/0yaxRS7sYtdmwpNIyA1UuR), [ゴールドシップ \(CV\. 上田 瞳\)](https://open.spotify.com/artist/1tODxzD6whVt82RO4FgkFE) | [スマホゲーム『ウマ娘 プリティーダービー』STARTING GATE 03 \(2021 Remastered Version\)](https://open.spotify.com/album/561riKriuKHpKFMAdqChtL) | 4:26 |
 
-Snapshot ID: `AAAAAAhSj8fZ2oKINOtuJc5CkPmDHizh`
+Snapshot ID: `AAAAAO8qoUQ51ToEyFmJ2NsZcLi6ajJh`

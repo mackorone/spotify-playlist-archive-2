@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 
 > Die Playlist, die dich fühlt\. Cover: makko, Farin Urlaub
 
-[Spotify](https://open.spotify.com/user/spotify) - 472,970 likes - 100 songs - 4 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 472,931 likes - 100 songs - 4 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTBz12MDeCuX.md) - [plain]
 | 99 | [Offensive](https://open.spotify.com/track/5mdyon1c8wQxEjb0tW5Wtb) | [Jassin](https://open.spotify.com/artist/2hRKaY76bYHW5uCvHqbeMh) | [Offensive](https://open.spotify.com/album/1K6hZjtZHad2L1tSFvFhu8) | 3:22 |
 | 100 | [Deppata Bua](https://open.spotify.com/track/76hre90HwBjsFgmJXw4iWa) | [Laurenz Nikolaus](https://open.spotify.com/artist/0Sml2R0cEKWDqHaVLavNQq) | [aus dem Koffer](https://open.spotify.com/album/1oIqf0dnQ4NDUMz1IjFD8j) | 3:17 |
 
-Snapshot ID: `AAAAAOx9CDtz5L1/t+3EkoP4n6KOyXeH`
+Snapshot ID: `AAAAAEpA2fY0V37sF5mK1uspxJtZnnkI`

@@ -2,7 +2,7 @@
 
 ### [Top Contemporary Christian](https://open.spotify.com/playlist/37i9dQZF1DWUileP28ODwg)
 
-> Tune in here for new and current hits in Contemporary Christian music! Cover:  Brandon Lake
+> Tune in here for new and current hits in Contemporary Christian music! Cover: Pat Barrett
 
 874 songs - 2 day 5 hr 24 min
 

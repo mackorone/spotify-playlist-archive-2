@@ -4,7 +4,7 @@
 
 > La playlist qui sent le sapin pis la joie!
 
-408 songs - 22 hr 9 min
+409 songs - 22 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -294,6 +294,7 @@
 | [Noël sans faim](https://open.spotify.com/track/2W70sfUzxo1gsogZcL8Ccf) | [Wilfred LeBouthillier](https://open.spotify.com/artist/50YgUB4G1dgqAyv3aj5qRh) | [Chansons de Noël pour la Fondation Jasmin Roy](https://open.spotify.com/album/2N6KwkKULuUM5xZFuQ4v00) | 4:01 | 2021-12-17 | 2022-07-28 |
 | [Noël sans toi](https://open.spotify.com/track/1qIQUECvM6S7ZLanFpyVgP) | [Francis Bedard](https://open.spotify.com/artist/3h8yd5Ig09beZqG3Gdg0u3) | [Mes voeux de Noël](https://open.spotify.com/album/59zF13haa6pweaojC4WjKL) | 3:20 | 2021-12-17 | 2022-07-28 |
 | [Noël sans toi](https://open.spotify.com/track/6VWZDtjMRhShV1er2J5vVG) | [Francis Bedard](https://open.spotify.com/artist/3h8yd5Ig09beZqG3Gdg0u3), [Karine Ste\-Marie](https://open.spotify.com/artist/4H5cvLwGYL8Cbgi52U4NPv) | [Noël sans toi](https://open.spotify.com/album/7g77kTJYJpbQnWxcSpUf2y) | 3:20 | 2021-12-17 | 2022-07-09 |
+| [Noël sans toi](https://open.spotify.com/track/1Ap5tblgnOUdeny2UMBA22) | [Julie Fournier](https://open.spotify.com/artist/7GQp9YMvcIT1NwawQ9wUN3) | [Noël sans toi](https://open.spotify.com/album/5Pr6879AmBmUFBGbW2atVU) | 3:28 | 2026-12-11 |  |
 | [Noël Sous Les \*Cocottiers \- Radio Edit](https://open.spotify.com/track/0xsl0XCKxGkGf36nqRYptQ) | [Rose Bouche](https://open.spotify.com/artist/0Sgqy5YnNR4bJnfYsIOYPD), [FAB](https://open.spotify.com/artist/4CIdz6fLlntJNcQGgyRlfA) | [Noël Sous Les \*Cocottiers \(feat\. FAB\) \[Radio Edit\]](https://open.spotify.com/album/0MeMGp6lj7nFnv4HLp39AG) | 2:46 | 2021-12-17 | 2026-11-05 |
 | [Noël sous les tropiques](https://open.spotify.com/track/6UdpNo7Zig2ybaiyOii3aB) | [Cœur De Pirate](https://open.spotify.com/artist/2eRNMtoi82UZUuaL6naDjA) | [Chansons tristes pour Noël](https://open.spotify.com/album/0s238yyfkC4Jr1F7FBeeUI) | 3:16 | 2021-12-17 |  |
 | [Noël sur la 40](https://open.spotify.com/track/6qFElyl2Eidg58D6FYWvrU) | [Funambule](https://open.spotify.com/artist/6XwCy7IIhLGlzxdjyNH4LE) | [Noël sur la 40](https://open.spotify.com/album/3AbtsGf9hJCS5ibXhqqduU) | 2:48 | 2022-11-18 |  |
@@ -407,7 +408,7 @@
 | [Wonderful Christmastime \(Edited Version\) \[Remastered\]](https://open.spotify.com/track/1F8tXdM8cz9bH5PiK1SuAB) | [Paul McCartney](https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB) | [Now That's What I Call Christmas](https://open.spotify.com/album/2S4v9bMfAM13mpnXYsgUAi) | 3:45 | 2021-12-17 | 2022-07-28 |
 | [Wonderful Christmastime \- Edited Version / Remastered 2011](https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu) | [Paul McCartney](https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB) | [McCartney II \(Special Edition\)](https://open.spotify.com/album/48rypPDKdKiusMXKaYcEGV) | 3:47 | 2021-12-17 | 2024-04-19 |
 | [À la fin décembre](https://open.spotify.com/track/3N46SoPdsLRzjAc5JVaPhV) | [Lydia&Sebastien](https://open.spotify.com/artist/1saGaP0yZcG7aKOJVdJCse) | [À la fin décembre](https://open.spotify.com/album/1IGsxh3BHMUVT3MkJPKbK3) | 3:09 | 2021-12-17 |  |
-| [À soir c'est Noël](https://open.spotify.com/track/30Zg9WuiTalyM3wmwiqs1J) | [Marc Picard](https://open.spotify.com/artist/2cCnSvJofd7JKMNgKVeXou) | [À soir c'est Noël](https://open.spotify.com/album/14PccyfM5layefTF0yAB1z) | 2:23 | 2021-12-17 |  |
+| [À soir c'est Noël](https://open.spotify.com/track/30Zg9WuiTalyM3wmwiqs1J) | [Marc Picard](https://open.spotify.com/artist/2cCnSvJofd7JKMNgKVeXou) | [À soir c'est Noël](https://open.spotify.com/album/14PccyfM5layefTF0yAB1z) | 2:23 | 2021-12-17 | 2026-12-11 |
 | [Ça Berger](https://open.spotify.com/track/2P3wmWVzs9qVkGcIkL94Dn) | [Laurence Jalbert](https://open.spotify.com/artist/1oFTFxi0QwrD1xr3sg5S3l) | [Noël Des Anges](https://open.spotify.com/album/5l6INRksl8l9Pi3HUcWuJh) | 2:57 | 2021-12-17 |  |
 | [Ça bergers](https://open.spotify.com/track/51TcglSn8lt01fQEnKd2Jx) | [Jean\-Pierre Ferland](https://open.spotify.com/artist/6ztZs0FOUv1FqwSxsj11R3) | [Trésors de Noël](https://open.spotify.com/album/0ipMElEDtwVT3EUsv4ZqZy) | 2:26 | 2021-12-17 | 2022-07-27 |
 | [Ça c'est Noël](https://open.spotify.com/track/6C6IQBEL3HUbqF6fVfnaQX) | [Les Rats d'Swompe](https://open.spotify.com/artist/0obqXGMsH3EDyfqnbamcb8) | [Ça c'est Noël](https://open.spotify.com/album/5FcB0lSkZqIRzaN2hHUj8e) | 3:14 | 2025-12-12 | 2026-04-08 |

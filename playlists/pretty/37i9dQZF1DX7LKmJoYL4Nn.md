@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7LKmJoYL4Nn.md) - [plain]
 
 > Songs from “ENSEMBLE STARS!!” © 2014\-2019 Happy Elements K.K
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,559 likes - 75 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,561 likes - 75 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -63,8 +63,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7LKmJoYL4Nn.md) - [plain]
 | 53 | [ハロウィン・ランデブー](https://open.spotify.com/track/5flbNqi1DBVQkTZR1SALCY) | [MaM](https://open.spotify.com/artist/5haPsx8AiGH7BAgWdWKl74), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [MaM「ハロウィン・ランデブー」あんさんぶるスターズ！！ ESアイドルソング season5](https://open.spotify.com/album/05TqJzyb4R2ShnKHmiEcqa) | 3:50 |
 | 54 | [プリティのススメ♡](https://open.spotify.com/track/60mvU2t9ThXv5bSlVugniv) | [巴 日和 \(CV.花江 夏樹\)](https://open.spotify.com/artist/544MQLeLvGDKnwNc4gq4DS), [影片 みか\(CV.大須賀 純\)](https://open.spotify.com/artist/6YXI41MVTfQ2DYyXLhm0FE), [鳴上 嵐\(CV.北村 諒\)](https://open.spotify.com/artist/6OURI3uza8OUxggJF9wish), [姫宮 桃李\(CV.村瀬 歩\)](https://open.spotify.com/artist/6idlDSmmhwFjyoyrVlPulm), [白鳥 藍良\(CV.天﨑 滉平\)](https://open.spotify.com/artist/5YkXOewDmvbgd6oI8FDkbZ), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [「プリティのススメ♡」あんさんぶるスターズ！！ バラエティソングシリーズ 究極の9曲](https://open.spotify.com/album/6b9EPx8j0LIjKGOVrfVqPc) | 3:20 |
 | 55 | [Dear World \- Short ver.](https://open.spotify.com/track/4WhbXvkphy7lrFzOVelHqX) | [MELLOW DEAR US](https://open.spotify.com/artist/2oELvCzOFyhjzjq1qspx2h) | [Dear World \(Short ver.\)](https://open.spotify.com/album/5Iibsmm600yJmx7VBUHTYV) | 2:25 |
-| 56 | [ハナニナレ！](https://open.spotify.com/track/32Rqmby8BxNZUvjcbvO88C) | [Jin & Akiomi](https://open.spotify.com/artist/3ZF3KhNQq8uXuQul8EJVC6), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [Jin & Akiomi「ハナニナレ！」あんさんぶるスターズ！！ ESアイドルソング Extra](https://open.spotify.com/album/30ZTn3ofR3ISSO1cdY2OGO) | 3:19 |
-| 57 | [百花繚乱、紅月夜 \(2025 ver.\)](https://open.spotify.com/track/40CBtoFAQB16zgwkZfYRZf) | [紅月](https://open.spotify.com/artist/3vcRME7zu5NYZxk4nweuCs), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [紅月「百花繚乱、紅月夜」あんさんぶるスターズ！！ ESアイドルソング Extra](https://open.spotify.com/album/3oSqmv9f8hc0zMb4rmPGCz) | 4:20 |
+| 56 | [百花繚乱、紅月夜 \(2025 ver.\)](https://open.spotify.com/track/40CBtoFAQB16zgwkZfYRZf) | [紅月](https://open.spotify.com/artist/3vcRME7zu5NYZxk4nweuCs), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [紅月「百花繚乱、紅月夜」あんさんぶるスターズ！！ ESアイドルソング Extra](https://open.spotify.com/album/3oSqmv9f8hc0zMb4rmPGCz) | 4:20 |
+| 57 | [ハナニナレ！](https://open.spotify.com/track/32Rqmby8BxNZUvjcbvO88C) | [Jin & Akiomi](https://open.spotify.com/artist/3ZF3KhNQq8uXuQul8EJVC6), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [Jin & Akiomi「ハナニナレ！」あんさんぶるスターズ！！ ESアイドルソング Extra](https://open.spotify.com/album/30ZTn3ofR3ISSO1cdY2OGO) | 3:19 |
 | 58 | [ESCAPE](https://open.spotify.com/track/7xEXC32aRjWrLLTGfwto2N) | [伏見 弓弦\(CV.橋本 晃太朗\)](https://open.spotify.com/artist/3wKxWRqBa8UGorXkrn0CZP), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [伏見 弓弦「ESCAPE」あんさんぶるスターズ！！ ESアイドルソング Solo \-Bright me up!!\-](https://open.spotify.com/album/1IK366qtRlSNECsDHqy94o) | 3:30 |
 | 59 | [SCAB](https://open.spotify.com/track/5anTMMp6mxWV8lkhSnM6Gg) | [大神 晃牙\(CV.小野 友樹\)](https://open.spotify.com/artist/1M6bWEqikQdJtnFb0sxjTu), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx) | [大神 晃牙「SCAB」あんさんぶるスターズ！！ ESアイドルソング Solo \-Bright me up!!\-](https://open.spotify.com/album/5gMJg7a3uezBjYUweV4rBz) | 3:28 |
 | 60 | [フラジール \- Cover](https://open.spotify.com/track/1vywsFdOWEVvP6JkDOuUbU) | [ALKALOID](https://open.spotify.com/artist/31IqNAzFTjwGiGs5o3AtCL), [あんさんぶるスターズ！！](https://open.spotify.com/artist/1mWiumgVzg1qWJKIU42Evx), [東雲彰人](https://open.spotify.com/artist/5iUcWpImiyRXhdNVOQZIVI), [青柳冬弥](https://open.spotify.com/artist/0EntB8BeMF852I18Dk4SOc), [河合 泰志（Arte Refact）](https://open.spotify.com/artist/1gAPXMC0GMdFTrj5SyVEQi) | [フラジール \(feat\. 東雲彰人 & 青柳冬弥\) \[Cover\]](https://open.spotify.com/album/3KM5OtuX96tlIwmzt0GKTI) | 4:30 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7LKmJoYL4Nn.md) - [plain]
 | 74 | [迷宮電子回廊](https://open.spotify.com/track/7D064QKFIyKUiL0cENcbmo) | [Valkyrie/斎宮 宗\(CV.高橋広樹\)、影片みか\(CV.大須賀 純\)](https://open.spotify.com/artist/0ji9EuoClUyb8331TfkBCA) | [あんさんぶるスターズ！！アルバムシリーズ 『TRIP』 Valkyrie](https://open.spotify.com/album/3mb1ZiGpzS3snBjMKjFNgF) | 4:42 |
 | 75 | [Bloody Moon Vampire](https://open.spotify.com/track/3ZFGKbJOhkT07Mfm2Zpv8e) | [朔間零\(CV.増田俊樹\)](https://open.spotify.com/artist/3SlO73GGvq5EZVngxosiYS) | [あんさんぶるスターズ！ アルバムシリーズ UNDEAD](https://open.spotify.com/album/43lqUwR27wqSsy84ZFoySR) | 4:13 |
 
-Snapshot ID: `AAAAAEixSzE3kt538htRD0+lvvoMUe73`
+Snapshot ID: `AAAAAIhChSsLFVQmGCD9eX1FUsTgayBw`

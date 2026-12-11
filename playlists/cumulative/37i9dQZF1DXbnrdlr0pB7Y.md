@@ -4,7 +4,7 @@
 
 > Piezas acústicas que te ayudarán a enfocarte.
 
-127 songs - 6 hr 22 min
+128 songs - 6 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [Bolero Mientras Tanto](https://open.spotify.com/track/0iKHZPDNJBn9o4tPawbjQU) | [Las Perlas Negras](https://open.spotify.com/artist/26U6qpVYdrQQNMUPyblVPp) | [Bolero Mientras Tanto](https://open.spotify.com/album/4L055vgTYvevOpwOXPTR6Z) | 2:59 | 2023-12-15 | 2026-03-31 |
 | [Bossa Bravado](https://open.spotify.com/track/6okyzUui51pNetfcXT40zu) | [Eric Josef](https://open.spotify.com/artist/29w4oGLyEXCDDyaCvKTtfN) | [A Brand New World](https://open.spotify.com/album/1yYlElFV3Xk2tkBJCMEgJo) | 2:22 | 2023-12-15 |  |
 | [Bossa Incognito](https://open.spotify.com/track/5Hod2xD7H6NzPL6wLJXsjU) | [Sound Of Melancholy](https://open.spotify.com/artist/2HSEkc1P2xE5wKAP8GOb9H) | [Tales From The Forest](https://open.spotify.com/album/5USSfROSIe1sZ3iEqGfT8s) | 2:24 | 2023-12-15 |  |
+| [Brisa Soberana](https://open.spotify.com/track/0rnbWtU5bZ2hgzb8YNSsKZ) | [Leo Testoni](https://open.spotify.com/artist/0aG115WGfnrG8Ck2HFiMm4) | [Brisa Soberana](https://open.spotify.com/album/12nlssEJXs8WpFghDnv6A7) | 3:04 | 2026-12-11 |  |
 | [Capricho Árabe](https://open.spotify.com/track/3sm2RIjdSwQo684TGkYbm7) | [Francisco Tárrega](https://open.spotify.com/artist/3cYz1jb3gzmFv2R0Dj3U2t), [Sharon Isbin](https://open.spotify.com/artist/3TXeUeBzDNk93uvzr0byAu) | [Alma Española](https://open.spotify.com/album/11nbxi80GDTxHccaAxF50M) | 5:55 | 2023-12-15 | 2026-03-31 |
 | [Carnival](https://open.spotify.com/track/1l6hNZj7MbV2CUqDuWblY3) | [DeLand](https://open.spotify.com/artist/1Aop9zFg2iGOHdCIIbCWZ0) | [Carnival](https://open.spotify.com/album/25Kmydp2QIq58lXjCMO0xX) | 2:06 | 2023-12-15 |  |
 | [Cassandra](https://open.spotify.com/track/1bs29MvzrR0f4I2qVeuBX7) | [Tyler Lawlor](https://open.spotify.com/artist/1OS1QIANix292tO7E45jcQ) | [Cassandra](https://open.spotify.com/album/5q8DNFc1E527UDNmKZbHax) | 2:46 | 2023-12-15 |  |

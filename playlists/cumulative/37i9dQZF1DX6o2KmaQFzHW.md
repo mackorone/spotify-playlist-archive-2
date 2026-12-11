@@ -2,9 +2,9 @@
 
 ### [FOLKLORE ARGENTINO](https://open.spotify.com/playlist/37i9dQZF1DX6o2KmaQFzHW)
 
-> Lo mejor del folklore nacional 📸  Sele Vera.
+> Lo mejor del folklore nacional 📸  Luciano Pereyra
 
-299 songs - 17 hr 20 min
+300 songs - 17 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@
 | [Cuando Ya Nadie Te Nombre](https://open.spotify.com/track/0bSDRwi6Cc8Qqp7RMM9vC6) | [Horacio Guarany](https://open.spotify.com/artist/7exkSLWDTlXJYcmBhWp9cl) | [La Historia](https://open.spotify.com/album/3Vl530kXcucjG8KLFPANtR) | 3:10 | 2021-07-23 |  |
 | [Córdoba Sin Ti](https://open.spotify.com/track/6astyRCNHin1Fabs9ZeOQm) | [Luciano Pereyra](https://open.spotify.com/artist/6ZZ2DeepA3GpoGU4KwqSlU) | [Grandes Éxitos](https://open.spotify.com/album/07R9tu4qZnWCviNTWHKvNS) | 3:47 | 2021-07-23 |  |
 | [De Alberdi \- Zamba](https://open.spotify.com/track/0TY0g0YvayB5r6mJ3nUT9U) | [Los Del Suquía](https://open.spotify.com/artist/4Apvih9OZt9ghebGFIVcXI) | [Folclore \- La Colección \- Los Del Suquía](https://open.spotify.com/album/1KquXVu2VO9cPvwoAM0Oik) | 3:34 | 2021-07-23 |  |
-| [De Pueblo en Pueblo](https://open.spotify.com/track/4DNBEMR0IXStQInHkIqEeD) | [Canto Del Alma](https://open.spotify.com/artist/49HfTSafuknJYlh6S4a3wa) | [De Pueblo en Pueblo](https://open.spotify.com/album/2o3SxI91RUkkVZYyQ1uqrb) | 3:04 | 2025-09-26 |  |
+| [De Pueblo en Pueblo](https://open.spotify.com/track/4DNBEMR0IXStQInHkIqEeD) | [Canto Del Alma](https://open.spotify.com/artist/49HfTSafuknJYlh6S4a3wa) | [De Pueblo en Pueblo](https://open.spotify.com/album/2o3SxI91RUkkVZYyQ1uqrb) | 3:04 | 2025-09-26 | 2026-12-11 |
 | [Dejame Que Me Vaya](https://open.spotify.com/track/0i06kFKnrk6AXb2qibUNq9) | [Chaqueño Palavecino](https://open.spotify.com/artist/1GlOpg3dPUft550esb82K3) | [El Alma de Felipito](https://open.spotify.com/album/6oseJeN4BFwVimlioxegF5) | 2:53 | 2025-08-14 |  |
 | [Del Chucaro](https://open.spotify.com/track/2WHKDp4K8OXB6zsmZ7yIGu) | [Horacio Guarany](https://open.spotify.com/artist/7exkSLWDTlXJYcmBhWp9cl) | [Horacio Guarany](https://open.spotify.com/album/7aD2UhWw7u2wqK23hVKpsT) | 3:27 | 2021-07-23 | 2024-11-26 |
 | [Desde el Puente Carretero \(with Peteco Carabajal\)](https://open.spotify.com/track/32mWcBr72gtKjrZhbWotbi) | [Los Manseros Santiagueños](https://open.spotify.com/artist/0IAWTLWnUIzKVQDTGoYJk2), [Peteco Carabajal](https://open.spotify.com/artist/5gii2fYcxLoUHWd1lWe4aT) | [14 De Colección](https://open.spotify.com/album/4uS0algE0q6RfX07BdZkPi) | 2:26 | 2021-07-23 | 2026-06-25 |
@@ -101,7 +101,7 @@
 | [Eco de tu Adiós \(Gustito a Mistol \- Zamba de tu Adiós\)](https://open.spotify.com/track/7yd34LTdvkzDldJMGWttNj) | [Carafea](https://open.spotify.com/artist/4p3WRxIE5JSyi13vcRRvy3) | [Eco de tu Adiós \(Gustito a Mistol \-Zamba de tu Adiós\)](https://open.spotify.com/album/58rAFNDNN0e9vrCqDeFn2n) | 3:59 | 2025-08-04 | 2025-08-15 |
 | [El Alazan](https://open.spotify.com/track/6BUxDhJHSAZsLdqsMb51WQ) | [Atahualpa Yupanqui](https://open.spotify.com/artist/6I2DJf8fZwixA0GTLAvR1b) | [Sus 60 Mejores Zambas, Milongas, Canciones...](https://open.spotify.com/album/1do8NEPEUpdeHZSGSeuyTs) | 3:49 | 2021-07-23 | 2024-11-26 |
 | [El Alazan](https://open.spotify.com/track/28AbmVT1sueLjRRYV984WI) | [Atahualpa Yupanqui](https://open.spotify.com/artist/6I2DJf8fZwixA0GTLAvR1b) | [Las Canciones de Atahualpa Yupanqui](https://open.spotify.com/album/0A5XFZ01nfzgPdPnPULVjO) | 3:51 | 2022-02-21 | 2023-04-28 |
-| [El Amor Es Un Viento Que Regresa](https://open.spotify.com/track/10JPlLHxnSuldWp9NcS5wA) | [Los Nocheros](https://open.spotify.com/artist/2ydE5oBt6cwsDxH1TpIFmO) | [El Amor Es Un Viento Que Regresa](https://open.spotify.com/album/4HdvmMUv8tc15EkxjqjoFl) | 3:12 | 2025-05-16 |  |
+| [El Amor Es Un Viento Que Regresa](https://open.spotify.com/track/10JPlLHxnSuldWp9NcS5wA) | [Los Nocheros](https://open.spotify.com/artist/2ydE5oBt6cwsDxH1TpIFmO) | [El Amor Es Un Viento Que Regresa](https://open.spotify.com/album/4HdvmMUv8tc15EkxjqjoFl) | 3:12 | 2025-05-16 | 2026-12-11 |
 | [El Arriero](https://open.spotify.com/track/0DDk5QBU6Fsj4OtaDNHtfa) | [Atahualpa Yupanqui](https://open.spotify.com/artist/6I2DJf8fZwixA0GTLAvR1b) | [From Argentina To The World](https://open.spotify.com/album/6s6i8lmBcB27bjpzsNkksR) | 3:30 | 2021-07-23 | 2025-07-11 |
 | [El Corralero](https://open.spotify.com/track/5h9oRMXy6afiP2MPGMJIxy) | [El Chango Nieto](https://open.spotify.com/artist/5z7054rmpJ05mohSsOE0sM) | [Lo Mejor de la Zamba Argentina](https://open.spotify.com/album/0Pp6Z81iR3LT1y88KpX07g) | 3:26 | 2021-07-23 | 2024-11-26 |
 | [El Corralero](https://open.spotify.com/track/4aQnqYqxg3JlDz2CyS1aap) | [Hernan Figueroa Reyes](https://open.spotify.com/artist/4uIoOdivSAzUdJB8CTfP8S) | [Hernan Figueroa Reyes El Unico](https://open.spotify.com/album/1R1AaAeSP5aOfX6Sai5Lk7) | 2:48 | 2021-07-23 |  |
@@ -111,6 +111,7 @@
 | [El Gualambáo \- Grabación Original 1959](https://open.spotify.com/track/6C47UVs9GGfx43i03ZThIr) | [Ramón Ayala El Mensú](https://open.spotify.com/artist/6VBeD0MxrxKKw7FDK8FwhB) | [Monte Adentro](https://open.spotify.com/album/6LNqyYmm1jIyMCJcUEBBfR) | 2:03 | 2021-07-23 | 2024-11-14 |
 | [El Invisible](https://open.spotify.com/track/7sgfnHbbLRv3suSjBrvGXI) | [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [Cuti y Roberto Carabajal](https://open.spotify.com/artist/4GN1eZnMxHLMX8a7sBBbFc) | [La Vida Era Más Corta](https://open.spotify.com/album/0sQR1p7NyAUqMPmWdZ6UBd) | 3:23 | 2026-06-24 |  |
 | [El Linyerita](https://open.spotify.com/track/7ereLsS9rzQ5TJJfD3dpAR) | [Los Sacheros](https://open.spotify.com/artist/0TLoZhTnP0vyp61bIO4FgF) | [Entre el Cielo, Vos y Yo](https://open.spotify.com/album/4s3rhCpVOyMjLVGypuCXuY) | 3:25 | 2021-07-23 | 2024-11-14 |
+| [El Mata Arañas](https://open.spotify.com/track/3dc4075OhsIzCdZ6ouh34Z) | [Luciano Pereyra](https://open.spotify.com/artist/6ZZ2DeepA3GpoGU4KwqSlU) | [Tierra De Chacareras](https://open.spotify.com/album/34ekULw6AQFa1cszytgWCu) | 2:39 | 2026-12-11 |  |
 | [El Olvidao](https://open.spotify.com/track/523zLOhskKQKBTG8GifGNB) | [Néstor Garnica](https://open.spotify.com/artist/5MJFjxBEw8HCzFvYhYMs5w) | [La Fiesta Del Violinero](https://open.spotify.com/album/2DNMVVPeOmnUDUe9b8n5zC) | 3:00 | 2021-07-23 |  |
 | [El Olvidao](https://open.spotify.com/track/5nWttGi56oq0TQjSfW6vnV) | [Néstor Garnica](https://open.spotify.com/artist/5MJFjxBEw8HCzFvYhYMs5w) | [La Fiesta del Violinero](https://open.spotify.com/album/63O1KYHdzlbS66klVJbXiL) | 3:00 | 2022-02-21 | 2024-04-19 |
 | [El Pastor](https://open.spotify.com/track/2rx096DLTOIwU5WcE3oIKn) | [Los 3 Del Río](https://open.spotify.com/artist/36d5z1gYjS3JTSkG7qh61z) | [Los 3 Del Río](https://open.spotify.com/album/4BMvkK3SHicB9fj05q4s0Q) | 3:49 | 2021-07-23 |  |
@@ -146,7 +147,7 @@
 | [Kilometro 11](https://open.spotify.com/track/006pmTAYFmYcolgwCEDUJ2) | [Soledad](https://open.spotify.com/artist/0K59Fm1y7s3j498ueS4qzY) | [La Sole](https://open.spotify.com/album/5gPAkqdpxaPRc5ZvigqNok) | 2:13 | 2025-08-14 |  |
 | [Km\. 11](https://open.spotify.com/track/7gISQrzfd4ZRXK0QQ7qTWN) | [Los Alonsitos](https://open.spotify.com/artist/1sObDTvhRtaW8yjty7sT7H), [Los Nocheros](https://open.spotify.com/artist/2ydE5oBt6cwsDxH1TpIFmO) | [Chamame](https://open.spotify.com/album/1uXqDaLfbmyspjzHVmCEQz) | 2:51 | 2021-07-23 |  |
 | [La atardecida](https://open.spotify.com/track/2c1dbVTj8UhMammcH5rb2O) | [Jorge Cafrune](https://open.spotify.com/artist/3uy9MpO6gLAW1LHhDRXM38) | [Inolvidable \- Jorge Cafrune \-](https://open.spotify.com/album/5j1Vzvielu5xKSpS56qSJ5) | 3:51 | 2021-07-23 |  |
-| [La Cautiva](https://open.spotify.com/track/3CoSoKjB1jTBDUl4nbZfGB) | [Jorge Cafrune](https://open.spotify.com/artist/3uy9MpO6gLAW1LHhDRXM38) | [Jorge Cafrune\-Los Elegidos](https://open.spotify.com/album/40jHMGBc83ukE2rXbRUlIX) | 3:54 | 2021-07-23 |  |
+| [La Cautiva](https://open.spotify.com/track/3CoSoKjB1jTBDUl4nbZfGB) | [Jorge Cafrune](https://open.spotify.com/artist/3uy9MpO6gLAW1LHhDRXM38) | [Jorge Cafrune\-Los Elegidos](https://open.spotify.com/album/40jHMGBc83ukE2rXbRUlIX) | 3:54 | 2021-07-23 | 2026-12-11 |
 | [La Cautiva](https://open.spotify.com/track/15cSWHIrhn61e77VJ6uqYZ) | [Jorge Cafrune](https://open.spotify.com/artist/3uy9MpO6gLAW1LHhDRXM38) | [Yo Digo Lo Que Siento](https://open.spotify.com/album/6aPCsUPEEFY441vUHimyVe) | 3:55 | 2022-02-21 | 2024-04-19 |
 | [La Cerrillana](https://open.spotify.com/track/4E38Uglo9qAS9VqHdhyycF) | [Los Chalchaleros](https://open.spotify.com/artist/0t8lKcdJV0dEicuocOteOw) | [Éxitos Sin Fronteras](https://open.spotify.com/album/3SGF45hToDUlV5Gvurtmp7) | 3:00 | 2022-02-21 | 2024-04-19 |
 | [La Cerrillana](https://open.spotify.com/track/60vLLCZdOkrie9eOH75aoe) | [Los Chalchaleros](https://open.spotify.com/artist/0t8lKcdJV0dEicuocOteOw) | [Éxitos Sin Fronteras](https://open.spotify.com/album/3hOcoCrLGJOwy1imKwFSt9) | 3:00 | 2021-07-23 |  |

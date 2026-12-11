@@ -2,9 +2,9 @@
 
 ### [We Move](https://open.spotify.com/playlist/37i9dQZF1DX0TrWIhtmeqJ)
 
-> For the new generation of trendsetters coming through, we move\. Cover: deathtoricky
+> For the new generation of trendsetters coming through, we move\. Cover: @WAR
 
-300 songs - 13 hr 10 min
+302 songs - 13 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [Crashing Out!](https://open.spotify.com/track/7EMXZO6LkLU4HBsBB9LZjt) | [CARI](https://open.spotify.com/artist/1S9GkDkct0BoKbeC25gF35) | [Crashing Out!](https://open.spotify.com/album/2flNDWDgl7QUJUX1wwsxla) | 2:33 | 2026-05-28 | 2026-11-06 |
 | [Creepy](https://open.spotify.com/track/5FyVzyckWhLmWrlYACfoFW) | [Soraya Cinema](https://open.spotify.com/artist/3DP8fD0P68CorpqJY6mjc9) | [Creepy](https://open.spotify.com/album/2N1iMsS1iSvwYD4en0iuKn) | 2:20 | 2026-08-28 |  |
 | [Crocodile Woman](https://open.spotify.com/track/4UusBRHn8xwrFS9Uokutcz) | [Saam Sultan](https://open.spotify.com/artist/3SgILNFTHSwmacOonffY93) | [Crocodile Woman](https://open.spotify.com/album/26r8iB0XKZCFtRPW4w20uh) | 4:26 | 2026-03-20 | 2026-07-10 |
+| [cruel 2 u](https://open.spotify.com/track/7GsE1qdviyLVRoc3NleJJd) | [@WAR](https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU) | [Cruelwrld](https://open.spotify.com/album/68Jp2ZDrkn5KXGcDoVJ9gY) | 1:34 | 2026-12-11 |  |
 | [Dare You/N2S](https://open.spotify.com/track/1lGlrfpVqRoSRhHaq9V3sn) | [Javán](https://open.spotify.com/artist/5Q3s71M9YsjdQNa0NTkzkE) | [Dare You/N2S](https://open.spotify.com/album/5RaZ81hlhuq2Pa0R6kOxV6) | 2:29 | 2026-07-09 |  |
 | [DARLING](https://open.spotify.com/track/2zq3pwi2tlf96KbnZqDYvq) | [Troy Javelona](https://open.spotify.com/artist/3fUSXkfAy8yFTCiGK3TXho) | [DARLING](https://open.spotify.com/album/0HJRLdzJ0Y6phDRCBg6i7u) | 3:15 | 2026-04-02 | 2026-08-15 |
 | [Debut](https://open.spotify.com/track/1UZJ4hNtLJSctGQi41zqLN) | [SamRecks](https://open.spotify.com/artist/3hHIZyA3xXTamnwX8zXien), [Damzz](https://open.spotify.com/artist/0gIUtcSvpmZsNEGo3rusf4), [t.o](https://open.spotify.com/artist/3VPVf2I5XVZGmTp5WHva68) | [Yesterday's Tomorrow](https://open.spotify.com/album/3vtr18RDcJikwzUEnR0ndx) | 2:17 | 2026-02-13 | 2026-04-17 |
@@ -72,6 +73,7 @@
 | [Docs](https://open.spotify.com/track/4OCu8rrX8gbKnAfvS20ovs) | [Liv Walker](https://open.spotify.com/artist/0pJvAm4F2jKZTxIxKeWowk) | [Docs](https://open.spotify.com/album/4z79Uh8UfNC9ljmd7OpbY6) | 3:28 | 2026-05-28 | 2026-10-09 |
 | [does it still rain?](https://open.spotify.com/track/2QrFAGaJXM1gnJsbfE0zrO) | [BEASTIE](https://open.spotify.com/artist/0kxRqPeVVubS6KBRsTG0p1) | [does it still rain?](https://open.spotify.com/album/3dLcb6UK74af7IgA7vAq8B) | 3:34 | 2026-04-16 | 2026-08-29 |
 | [DON'T ASK!](https://open.spotify.com/track/47Z2SkqckoCdJiUgCs46jA) | [Natanya](https://open.spotify.com/artist/4QlEFh3gBGqmboPVc7AwUp) | [DON'T ASK!](https://open.spotify.com/album/5rqi3IpAQc4QgQoO6LadFU) | 3:02 | 2026-04-16 | 2026-11-06 |
+| [Don't Latch](https://open.spotify.com/track/5XfnwGkjonWkFyIIokY4Sp) | [BXKS](https://open.spotify.com/artist/2YEOMpI5fq8pz4BeJjoAsQ) | [Don't Latch](https://open.spotify.com/album/4sQxu6oK7f8i6c30lmWiVe) | 1:27 | 2026-12-11 |  |
 | [DON'T TOUCH THE CDJ](https://open.spotify.com/track/7H5qoxsQ0nzAgF1bHi1Qoq) | [KhakiKid](https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp), [Aki Oke](https://open.spotify.com/artist/7d76hQbV3M2NOwec3e16bv) | [DON'T TOUCH THE CDJ](https://open.spotify.com/album/6AtBMCTUBlu8w8NPqpe8xz) | 2:48 | 2025-10-23 | 2026-02-06 |
 | [Double face](https://open.spotify.com/track/3oNiGykgeauc44UGPaXmIV) | [TEZZ](https://open.spotify.com/artist/5WHEWmX2mtWPpTudevPTzp) | [Double face](https://open.spotify.com/album/57jScL4OqvUDCnTU3ImwtP) | 1:26 | 2025-12-12 | 2026-03-20 |
 | [Down 4 \(feat\. Osquello\)](https://open.spotify.com/track/2nKlFEzbCrDTgHqledJn06) | [IZCO](https://open.spotify.com/artist/4uqqEE1NaQBAa4wnDug9c1), [Osquello](https://open.spotify.com/artist/6ScAPpYnDsH3Cu3TKmhUJr) | [POWERSCROFT](https://open.spotify.com/album/4vRMGZDyQrJfRxkIwlnPsR) | 4:41 | 2026-04-30 | 2026-11-06 |
@@ -95,7 +97,7 @@
 | [Figures On The Wall](https://open.spotify.com/track/5gtVkK1PFQ7kMDfddHxMuH) | [MOIO](https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb) | [Figures On The Wall](https://open.spotify.com/album/6hY9QAvmK9VgXrknFcLFqi) | 3:02 | 2025-10-23 | 2025-11-05 |
 | [FINESSE MY BRO \(FMB\)](https://open.spotify.com/track/2wCPuCekYVOaCxJwOww3IB) | [TR Gobrazy](https://open.spotify.com/artist/2bWovm0DNeEkCevemRHN0C) | [FINESSE MY BRO \(FMB\)](https://open.spotify.com/album/3o2W3umUEXyKz0cnlPqd4q) | 1:29 | 2025-10-23 | 2025-11-21 |
 | [Fix Me](https://open.spotify.com/track/4TrkCFHI3zUBPweubDIlSD) | [Deno](https://open.spotify.com/artist/58ICshZ0AgBMNJiLHK3U8l) | [Fix Me](https://open.spotify.com/album/5ww5TbmFjRKRcn5wERL3kZ) | 2:40 | 2025-11-21 | 2026-03-13 |
-| [FLASH!](https://open.spotify.com/track/5p0mOiV4U0PyMvcXnruLVC) | [Ahmed, With Love.](https://open.spotify.com/artist/1qYmvB1zTqFQRaRL6j2ZuK) | [FLASH!](https://open.spotify.com/album/26gmA1Dt5vWvmlK2iCMW5x) | 2:03 | 2026-09-17 |  |
+| [FLASH!](https://open.spotify.com/track/5p0mOiV4U0PyMvcXnruLVC) | [Ahmed, With Love.](https://open.spotify.com/artist/1qYmvB1zTqFQRaRL6j2ZuK) | [FLASH!](https://open.spotify.com/album/26gmA1Dt5vWvmlK2iCMW5x) | 2:03 | 2026-09-17 | 2026-12-11 |
 | [fml .](https://open.spotify.com/track/4mVZ9cv6pGt36VNjm6CTue) | [fakemink](https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi) | [The Boy who cried Terrified .](https://open.spotify.com/album/2hDITFU9UORQlTBKz6vj3o) | 2:40 | 2026-01-30 | 2026-06-19 |
 | [Fucking City](https://open.spotify.com/track/0QHZKuclgLPqxLaubCQFGU) | [Bel Cobain](https://open.spotify.com/artist/6JvEcv04PhUKWrUYZJrj1F) | [Fucking City](https://open.spotify.com/album/1XxMzVdnpaFG8juiO28E97) | 3:18 | 2026-02-27 | 2026-04-03 |
 | [future millionaire \(couldn't care less\)](https://open.spotify.com/track/3tu97lTFhy5Xz2ZiUqN4zQ) | [Heroic Dragon](https://open.spotify.com/artist/4d1z8SbLjVUT8qd7kMvBdk) | [future millionaire \(couldn't care less\)](https://open.spotify.com/album/0UIzQ1OStPtWn6vL2uQyds) | 1:53 | 2026-07-09 | 2026-12-04 |
@@ -293,7 +295,7 @@
 | [What I Need](https://open.spotify.com/track/08G9Y4M8omdMuULBRhCU6G) | [Ryder](https://open.spotify.com/artist/2Lr6UcfZWL1Ur5spOaduOb), [SENGI](https://open.spotify.com/artist/1q4pwq0du7Go6pDCHk2kva) | [LONG RIDE HOME](https://open.spotify.com/album/0KGV4vvwZRqMtZ5gmTSzR8) | 2:13 | 2025-10-23 | 2025-11-21 |
 | [What Now ?](https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq) | [fakemink](https://open.spotify.com/artist/0qc4BFxcwRFZfevTck4fOi) | [What Now ?](https://open.spotify.com/album/5LkWlnabGtHMArFuot30wo) | 2:56 | 2026-12-04 |  |
 | [What's Gud?](https://open.spotify.com/track/7ivX7rXBpUVvlj0Y1upFyR) | [Kenzo Str8Drop](https://open.spotify.com/artist/4VjhEOxeofC025Or5TsoHh) | [What's Gud?](https://open.spotify.com/album/0bMbUaLiWW84O1AvxwJoDj) | 2:12 | 2026-02-13 | 2026-04-17 |
-| [whatsmyname.](https://open.spotify.com/track/1unfFHOtE6yRnX6o9bvPy3) | [Twenty'8](https://open.spotify.com/artist/0rQFPuJq7wkvQny90lguiu), [MASTACHEEF](https://open.spotify.com/artist/4WaCPYw2LOzejumrKnnJsk) | [whatsmyname.](https://open.spotify.com/album/198YsoNgf6041tbh9Qi94P) | 2:10 | 2026-09-10 |  |
+| [whatsmyname.](https://open.spotify.com/track/1unfFHOtE6yRnX6o9bvPy3) | [Twenty'8](https://open.spotify.com/artist/0rQFPuJq7wkvQny90lguiu), [MASTACHEEF](https://open.spotify.com/artist/4WaCPYw2LOzejumrKnnJsk) | [whatsmyname.](https://open.spotify.com/album/198YsoNgf6041tbh9Qi94P) | 2:10 | 2026-09-10 | 2026-12-11 |
 | [WHAT’S THE REASON?](https://open.spotify.com/track/3B8ImluWjECLwyWi3Bd455) | [Ledbyher](https://open.spotify.com/artist/4UDkTxtdr3HpZrDRu9727s) | [WHAT’S THE REASON?](https://open.spotify.com/album/4xIUXkQHnrtQN2x1C7Ls1V) | 2:12 | 2025-11-07 | 2026-04-03 |
 | [Whine Am](https://open.spotify.com/track/7GvlEVyj6lqf4FPLeomoHx) | [SuperJazzClub](https://open.spotify.com/artist/5CINjDZoikcuTmtw3wgPfp) | [Whine Am](https://open.spotify.com/album/2I2BeesRbfvWYzqxbrw4ky) | 2:56 | 2026-02-27 | 2026-05-29 |
 | [whine am well ft\. onoola\-sama](https://open.spotify.com/track/4ybF6GxAkdtcHaW37iKsWu) | [Len Lucci](https://open.spotify.com/artist/2siXaXrok89Fp1PZI7sn0s), [onoola\-sama](https://open.spotify.com/artist/21n9ybnUUCQNOj4Ea8rVxC) | [goldenboy](https://open.spotify.com/album/03zrcHL12iJSAOmMDnHeu3) | 2:49 | 2026-08-14 |  |

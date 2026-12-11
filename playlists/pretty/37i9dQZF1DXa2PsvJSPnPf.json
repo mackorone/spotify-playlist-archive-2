@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAG45UmQbCL4JpNBumJ0Q0+QOCDUo",
+  "snapshot_id": "AAAAAOu9UVunPiYxziutYCCnJvnpnleV",
   "tracks": [
     {
       "added_at": "2026-10-23 19:17:17",
@@ -451,22 +451,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Saint Cloud",
-        "url": "https://open.spotify.com/album/0LMJ5vzOvyazs0g1SoaISH"
-      },
-      "artists": [
-        {
-          "name": "Waxahatchee",
-          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
-        }
-      ],
-      "duration_ms": 195600,
-      "name": "Lilacs",
-      "url": "https://open.spotify.com/track/53hfvs9b0ykU1m7NgSWNiW"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Crooked Tree",
         "url": "https://open.spotify.com/album/1lIZUzexPXR4Q7exPmNqCc"
       },
@@ -483,6 +467,22 @@
       "duration_ms": 232827,
       "name": "Crooked Tree",
       "url": "https://open.spotify.com/track/1NlwiyN4GGn3gVgyZ8T5AW"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Saint Cloud",
+        "url": "https://open.spotify.com/album/0LMJ5vzOvyazs0g1SoaISH"
+      },
+      "artists": [
+        {
+          "name": "Waxahatchee",
+          "url": "https://open.spotify.com/artist/5IWCU0V9evBlW4gIeGY4zF"
+        }
+      ],
+      "duration_ms": 195600,
+      "name": "Lilacs",
+      "url": "https://open.spotify.com/track/53hfvs9b0ykU1m7NgSWNiW"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -703,6 +703,22 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
+        "name": "Reasons",
+        "url": "https://open.spotify.com/album/5VLjMfC2GGKl98RElwNnhv"
+      },
+      "artists": [
+        {
+          "name": "Luke Tyler Shelton",
+          "url": "https://open.spotify.com/artist/403x11RUETcMwsBZlbneLC"
+        }
+      ],
+      "duration_ms": 183776,
+      "name": "Reasons",
+      "url": "https://open.spotify.com/track/6qp7oXl2E2DDwDMJPhb1xX"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
         "name": "Peace",
         "url": "https://open.spotify.com/album/1VKekF82iIVmJtSz6BHDNU"
       },
@@ -719,22 +735,6 @@
       "duration_ms": 256920,
       "name": "Peace",
       "url": "https://open.spotify.com/track/0pVO7UthKwiYdi9cz40LAj"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
-        "name": "Reasons",
-        "url": "https://open.spotify.com/album/5VLjMfC2GGKl98RElwNnhv"
-      },
-      "artists": [
-        {
-          "name": "Luke Tyler Shelton",
-          "url": "https://open.spotify.com/artist/403x11RUETcMwsBZlbneLC"
-        }
-      ],
-      "duration_ms": 183776,
-      "name": "Reasons",
-      "url": "https://open.spotify.com/track/6qp7oXl2E2DDwDMJPhb1xX"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -935,22 +935,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Wild Turkey",
-        "url": "https://open.spotify.com/album/7iaq4ZxNNKZl9v92lOxQ7N"
-      },
-      "artists": [
-        {
-          "name": "Amythyst Kiah",
-          "url": "https://open.spotify.com/artist/1lhaaKpTyXOnjp79M3xYBl"
-        }
-      ],
-      "duration_ms": 272080,
-      "name": "Wild Turkey",
-      "url": "https://open.spotify.com/track/4aX4dqpYXTxRMTcjekxPyp"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Where is the Heart of My Country",
         "url": "https://open.spotify.com/album/2PIfdfMglh7KRBIzseJpd5"
       },
@@ -963,6 +947,22 @@
       "duration_ms": 313615,
       "name": "Where is the Heart of My Country",
       "url": "https://open.spotify.com/track/4VnrZj5hxHkKvY60VbpDLS"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Wild Turkey",
+        "url": "https://open.spotify.com/album/7iaq4ZxNNKZl9v92lOxQ7N"
+      },
+      "artists": [
+        {
+          "name": "Amythyst Kiah",
+          "url": "https://open.spotify.com/artist/1lhaaKpTyXOnjp79M3xYBl"
+        }
+      ],
+      "duration_ms": 272080,
+      "name": "Wild Turkey",
+      "url": "https://open.spotify.com/track/4aX4dqpYXTxRMTcjekxPyp"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Violet Light",
-        "url": "https://open.spotify.com/album/5hjFXxJnA3yIO5kDGjr2GC"
-      },
-      "artists": [
-        {
-          "name": "Maya De Vitry",
-          "url": "https://open.spotify.com/artist/183NiypM74rwjSbeava1pq"
-        }
-      ],
-      "duration_ms": 173077,
-      "name": "How Bad I Wanna Live",
-      "url": "https://open.spotify.com/track/4k3Cin3TLWvOwRwCPnStl5"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Thomas Csorba",
         "url": "https://open.spotify.com/album/4YDSW8TCkvKByl7sOKtyH4"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 255467,
       "name": "Heartache After Heartache",
       "url": "https://open.spotify.com/track/29iUxBEvjcdwDW8xxH0qB3"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Violet Light",
+        "url": "https://open.spotify.com/album/5hjFXxJnA3yIO5kDGjr2GC"
+      },
+      "artists": [
+        {
+          "name": "Maya De Vitry",
+          "url": "https://open.spotify.com/artist/183NiypM74rwjSbeava1pq"
+        }
+      ],
+      "duration_ms": 173077,
+      "name": "How Bad I Wanna Live",
+      "url": "https://open.spotify.com/track/4k3Cin3TLWvOwRwCPnStl5"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1283,22 +1283,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Surprise, Surprise",
-        "url": "https://open.spotify.com/album/0R4kzJi947HKhzHKepxHwE"
-      },
-      "artists": [
-        {
-          "name": "Savannah Conley",
-          "url": "https://open.spotify.com/artist/4iyGL0YdGnDUVbmuca9e2G"
-        }
-      ],
-      "duration_ms": 236276,
-      "name": "Surprise, Surprise",
-      "url": "https://open.spotify.com/track/3dcHxeQx9i7SxLb2VpWQmA"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Wake Me When It's Over",
         "url": "https://open.spotify.com/album/0TagfK04olSVvnfHtWbhJz"
       },
@@ -1323,6 +1307,22 @@
       "duration_ms": 258393,
       "name": "Wake Me When It's Over",
       "url": "https://open.spotify.com/track/0J10lTnQV1rosvX0jYYX5J"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Surprise, Surprise",
+        "url": "https://open.spotify.com/album/0R4kzJi947HKhzHKepxHwE"
+      },
+      "artists": [
+        {
+          "name": "Savannah Conley",
+          "url": "https://open.spotify.com/artist/4iyGL0YdGnDUVbmuca9e2G"
+        }
+      ],
+      "duration_ms": 236276,
+      "name": "Surprise, Surprise",
+      "url": "https://open.spotify.com/track/3dcHxeQx9i7SxLb2VpWQmA"
     },
     {
       "added_at": "2026-10-23 19:17:17",
@@ -1467,22 +1467,6 @@
     {
       "added_at": "2026-10-23 19:17:17",
       "album": {
-        "name": "Love Me Today",
-        "url": "https://open.spotify.com/album/04sgEuWq9dL2s8j8E7y97s"
-      },
-      "artists": [
-        {
-          "name": "Bryan Andrews",
-          "url": "https://open.spotify.com/artist/0YFw9O2fbwkGXgnmTxAavB"
-        }
-      ],
-      "duration_ms": 231200,
-      "name": "Love Me Today",
-      "url": "https://open.spotify.com/track/6at7kKJ4UAO7EXXto19gYU"
-    },
-    {
-      "added_at": "2026-10-23 19:17:17",
-      "album": {
         "name": "Clover On The Hillside",
         "url": "https://open.spotify.com/album/07lozbMVgjcKVQKhHkk976"
       },
@@ -1495,6 +1479,22 @@
       "duration_ms": 141072,
       "name": "Clover On The Hillside",
       "url": "https://open.spotify.com/track/0LzBbaVoutPab71K2C5L03"
+    },
+    {
+      "added_at": "2026-10-23 19:17:17",
+      "album": {
+        "name": "Love Me Today",
+        "url": "https://open.spotify.com/album/04sgEuWq9dL2s8j8E7y97s"
+      },
+      "artists": [
+        {
+          "name": "Bryan Andrews",
+          "url": "https://open.spotify.com/artist/0YFw9O2fbwkGXgnmTxAavB"
+        }
+      ],
+      "duration_ms": 231200,
+      "name": "Love Me Today",
+      "url": "https://open.spotify.com/track/6at7kKJ4UAO7EXXto19gYU"
     },
     {
       "added_at": "2026-10-23 19:17:17",

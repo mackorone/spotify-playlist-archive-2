@@ -1,12 +1,12 @@
 {
   "description": "The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!",
-  "num_followers": 34671,
+  "num_followers": 34675,
   "original_name": "Winter Spirit",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJI+fTtLEu8ebp4kSQdHjy4auvjg",
+  "snapshot_id": "AAAAAFG4U0aFS72ZthStn5Ds2sTmxMlG",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:22",
@@ -267,22 +267,6 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
-        "name": "You Were There",
-        "url": "https://open.spotify.com/album/4bcFP1yBd7q2OhN3k6HXZh"
-      },
-      "artists": [
-        {
-          "name": "CHPTRS",
-          "url": "https://open.spotify.com/artist/3BWtALtalPxptLllZwZ4QI"
-        }
-      ],
-      "duration_ms": 255837,
-      "name": "You Were There",
-      "url": "https://open.spotify.com/track/3MeR0AmJgQcmYZgHNCdIaq"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
         "name": "temporadas",
         "url": "https://open.spotify.com/album/4N1iv1OngWo2AiIs4mxq18"
       },
@@ -295,6 +279,22 @@
       "duration_ms": 217961,
       "name": "Contemplen al Rey",
       "url": "https://open.spotify.com/track/5OY3PbBDUIFgcdOGKCLLk1"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
+        "name": "You Were There",
+        "url": "https://open.spotify.com/album/4bcFP1yBd7q2OhN3k6HXZh"
+      },
+      "artists": [
+        {
+          "name": "CHPTRS",
+          "url": "https://open.spotify.com/artist/3BWtALtalPxptLllZwZ4QI"
+        }
+      ],
+      "duration_ms": 255837,
+      "name": "You Were There",
+      "url": "https://open.spotify.com/track/3MeR0AmJgQcmYZgHNCdIaq"
     },
     {
       "added_at": "2026-12-07 12:00:22",
@@ -619,6 +619,22 @@
     {
       "added_at": "2026-12-07 12:00:22",
       "album": {
+        "name": "A Home",
+        "url": "https://open.spotify.com/album/4lVWKD4da9U9rfcYT6g0HZ"
+      },
+      "artists": [
+        {
+          "name": "Stephen Willo",
+          "url": "https://open.spotify.com/artist/34uEJg0k0siI2NxKK2TeHa"
+        }
+      ],
+      "duration_ms": 181838,
+      "name": "A Home",
+      "url": "https://open.spotify.com/track/1bW42PUDpXYDlNclguRfoX"
+    },
+    {
+      "added_at": "2026-12-07 12:00:22",
+      "album": {
         "name": "Resonance",
         "url": "https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n"
       },
@@ -647,22 +663,6 @@
       "duration_ms": 202400,
       "name": "I Love You Lord (Because you Loved me)",
       "url": "https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy"
-    },
-    {
-      "added_at": "2026-12-07 12:00:22",
-      "album": {
-        "name": "A Home",
-        "url": "https://open.spotify.com/album/4lVWKD4da9U9rfcYT6g0HZ"
-      },
-      "artists": [
-        {
-          "name": "Stephen Willo",
-          "url": "https://open.spotify.com/artist/34uEJg0k0siI2NxKK2TeHa"
-        }
-      ],
-      "duration_ms": 181838,
-      "name": "A Home",
-      "url": "https://open.spotify.com/track/1bW42PUDpXYDlNclguRfoX"
     },
     {
       "added_at": "2026-12-07 12:00:22",

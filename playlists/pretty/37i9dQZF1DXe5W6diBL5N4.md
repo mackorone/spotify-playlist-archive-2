@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 
 > Enjoy the freshest K\-Pop new releases \(Cover: JIHYO\) \(국내 최신곡을 플레이리스트로 만나보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 366,092 likes - 125 songs - 7 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 366,171 likes - 125 songs - 7 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -134,4 +134,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXe5W6diBL5N4.md) - [plain]
 | 124 | [Lost & Found](https://open.spotify.com/track/6jfGYnP2Mmr6jT0kXncfzj) | [Gaho](https://open.spotify.com/artist/3ybZTNrlK0QhL4rBxfLHOc) | [Lost & Found](https://open.spotify.com/album/7IJeu8xLUbTmFO8OVMN1nQ) | 3:13 |
 | 125 | [Hysteria \(Feat\. Sik\-K\)](https://open.spotify.com/track/4H20xWiwwvoEqwV1cBjtfg) | [Way Ched](https://open.spotify.com/artist/75OcDAFGCzj0qehe1mADeM), [untell](https://open.spotify.com/artist/3A1b2Lg9tPuQyR7ab1xgp8), [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn) | [VIEWSIC](https://open.spotify.com/album/0sMxluwGB9hfWpotBwfuST) | 2:44 |
 
-Snapshot ID: `AAAAAGaEfrAMPpankiEhw9I8wmKoaDuH`
+Snapshot ID: `AAAAALIMgmPK0WWlE23qvP343aPmfTXb`

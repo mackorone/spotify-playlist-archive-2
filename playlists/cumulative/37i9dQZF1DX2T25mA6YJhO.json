@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "S\u00fabete a la nueva ola del rock espa\u00f1ol. Foto: Las Petunias.",
+  "description": "S\u00fabete a la nueva ola del rock espa\u00f1ol. Foto: Interferencias.",
   "name": "Rock 2026",
   "tracks": [
     {
@@ -966,7 +966,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208873,
       "name": "Amor en Em",
       "url": "https://open.spotify.com/track/2Q4YOglXjeGWZvHTMvV0pg"
@@ -1753,6 +1753,24 @@
     },
     {
       "album": {
+        "name": "Beso de A\u00f1o Nuevo",
+        "url": "https://open.spotify.com/album/4LM4iUIJsJCzP5rpkFc03A"
+      },
+      "artists": [
+        {
+          "name": "Selvajes",
+          "url": "https://open.spotify.com/artist/41Bkxd38yERewVUTQyOghu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189631,
+      "name": "Beso de A\u00f1o Nuevo",
+      "url": "https://open.spotify.com/track/2T8UFa0CNommMAjAJVe1QV"
+    },
+    {
+      "album": {
         "name": "Bestia del Abismo",
         "url": "https://open.spotify.com/album/51dDr8Nk0YWXm8wzHO63no"
       },
@@ -1818,7 +1836,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 199445,
       "name": "Billete de ida",
       "url": "https://open.spotify.com/track/433I508hFqLs4EHsFLY8PW"
@@ -2746,6 +2764,24 @@
       "duration_ms": 209878,
       "name": "Como el trigo",
       "url": "https://open.spotify.com/track/3d2T0VU0RHo5EakNtdykC0"
+    },
+    {
+      "album": {
+        "name": "como si nada",
+        "url": "https://open.spotify.com/album/5NLrIjUdGlXHWBImcuKtzl"
+      },
+      "artists": [
+        {
+          "name": "LA MILAGROSA",
+          "url": "https://open.spotify.com/artist/2zfICaZaVlooSb1GFh6ZiP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193962,
+      "name": "como si nada",
+      "url": "https://open.spotify.com/track/3oLXVPD1DzJItwtnFpu9d5"
     },
     {
       "album": {
@@ -5175,6 +5211,28 @@
     },
     {
       "album": {
+        "name": "Eso que te Vuela la Cabeza",
+        "url": "https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr"
+      },
+      "artists": [
+        {
+          "name": "Amaral",
+          "url": "https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi"
+        },
+        {
+          "name": "Repion",
+          "url": "https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199510,
+      "name": "Eso que te Vuela la Cabeza",
+      "url": "https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz"
+    },
+    {
+      "album": {
         "name": "Especialista",
         "url": "https://open.spotify.com/album/5Vn0816hA9rneryT11fB4D"
       },
@@ -5422,7 +5480,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187826,
       "name": "EST\u00c1N LAS TUMBAS LLENAS",
       "url": "https://open.spotify.com/track/706v22CxkbY5ygxHolUN8b"
@@ -7232,7 +7290,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220153,
       "name": "La casa",
       "url": "https://open.spotify.com/track/69iszvTgf6LKGWdNrUs88D"
@@ -9538,7 +9596,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 247707,
       "name": "Mis cr\u00edmenes",
       "url": "https://open.spotify.com/track/6q3gTtSDe43RDWOIc30LeR"
@@ -11195,6 +11253,28 @@
     },
     {
       "album": {
+        "name": "Partidazo",
+        "url": "https://open.spotify.com/album/3Morf2FgPfYwSP3COj4c6P"
+      },
+      "artists": [
+        {
+          "name": "BASURA",
+          "url": "https://open.spotify.com/artist/4LXZL180PHnQwudO2flGdI"
+        },
+        {
+          "name": "TETAS FR\u00cdAS",
+          "url": "https://open.spotify.com/artist/6Lplaf8qcklV41FjuyBw8S"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164283,
+      "name": "Partidazo",
+      "url": "https://open.spotify.com/track/4X1FoBNbCBLMryIN4PhtCQ"
+    },
+    {
+      "album": {
         "name": "Paseo de vuelta",
         "url": "https://open.spotify.com/album/6PIfqmrG9VhqdNPYN8DrN7"
       },
@@ -12754,7 +12834,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151570,
       "name": "Sabalenka",
       "url": "https://open.spotify.com/track/6IZUskjG7bR12G0MPo4IfN"
@@ -12978,6 +13058,24 @@
       "duration_ms": 169558,
       "name": "Segunda capa",
       "url": "https://open.spotify.com/track/5JjSgY4uGoujvGj984FdGv"
+    },
+    {
+      "album": {
+        "name": "Ser Horrible",
+        "url": "https://open.spotify.com/album/47vRW9dtHohTy9RznteFY4"
+      },
+      "artists": [
+        {
+          "name": "Medio Roto",
+          "url": "https://open.spotify.com/artist/5o4rM7x3iOFqK72HvTEeeW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172746,
+      "name": "Ser Horrible",
+      "url": "https://open.spotify.com/track/4iWXZwVJD54AzlXRz5mpVN"
     },
     {
       "album": {
@@ -15022,7 +15120,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 156142,
       "name": "Un a\u00f1o entero",
       "url": "https://open.spotify.com/track/5ztsyEBBUS3z0mxN1OaIzf"
@@ -15384,6 +15482,24 @@
       "duration_ms": 176230,
       "name": "VAN GOGH",
       "url": "https://open.spotify.com/track/4ARs3tQ9dmSVhxtW2AERAI"
+    },
+    {
+      "album": {
+        "name": "Velocit\u00e0 per tutti",
+        "url": "https://open.spotify.com/album/5AE70vM4pybr854EDGoPmK"
+      },
+      "artists": [
+        {
+          "name": "Tigre y Diamante",
+          "url": "https://open.spotify.com/artist/3r32x2k0DngV8Ef8AELQzf"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199695,
+      "name": "Velocit\u00e0 per tutti",
+      "url": "https://open.spotify.com/track/114lnLhSAK24qJFKftK0g9"
     },
     {
       "album": {
@@ -16412,6 +16528,24 @@
       "duration_ms": 186229,
       "name": "\u00daltimas palabras",
       "url": "https://open.spotify.com/track/6oVszSYEj3TmVyh8hJmFeL"
+    },
+    {
+      "album": {
+        "name": "\u00daltimo Intento",
+        "url": "https://open.spotify.com/album/1YTkeMq41X0qbslSis6Hlw"
+      },
+      "artists": [
+        {
+          "name": "MINIVER",
+          "url": "https://open.spotify.com/artist/3cXUhPgeqZxijuzo8HKxMj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276461,
+      "name": "\u00daltimo Intento",
+      "url": "https://open.spotify.com/track/3d7CuOu2Xc4WSgn7P8AyTK"
     },
     {
       "album": {

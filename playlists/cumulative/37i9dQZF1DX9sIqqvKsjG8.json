@@ -5912,7 +5912,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 156857,
       "name": "Green Heron",
       "url": "https://open.spotify.com/track/24cmfdN0G6Kl2qgblf8Fq2"
@@ -9200,6 +9200,24 @@
       "duration_ms": 141971,
       "name": "Metanoia",
       "url": "https://open.spotify.com/track/5fRCo9FZmnE92j7BnY3Win"
+    },
+    {
+      "album": {
+        "name": "Milos",
+        "url": "https://open.spotify.com/album/2OiRIHddo8TgRRMtFYvkvE"
+      },
+      "artists": [
+        {
+          "name": "Thiago Hernan",
+          "url": "https://open.spotify.com/artist/2HbMVXQwDL2R3QfZIIMXfv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173077,
+      "name": "Milos",
+      "url": "https://open.spotify.com/track/3zpn23Uh3FnulQWHudrJGg"
     },
     {
       "album": {
@@ -12803,6 +12821,24 @@
     },
     {
       "album": {
+        "name": "Seasons",
+        "url": "https://open.spotify.com/album/5VlbaUeU3CrHj86x4pyLGb"
+      },
+      "artists": [
+        {
+          "name": "Sorellien",
+          "url": "https://open.spotify.com/artist/6tskJzai4ETnMp76lomMzr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160689,
+      "name": "Seasons",
+      "url": "https://open.spotify.com/track/5NcGLteN0HgMK4M7AelnQt"
+    },
+    {
+      "album": {
         "name": "Seconda parte",
         "url": "https://open.spotify.com/album/0N2JoDGgvu9YfhwHbj9n3x"
       },
@@ -14540,7 +14576,7 @@
       ],
       "date_added": "2024-07-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151416,
       "name": "Tenders",
       "url": "https://open.spotify.com/track/7x6biX2PD1iTm6zFRcm3bS"
@@ -14886,7 +14922,7 @@
       ],
       "date_added": "2024-04-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 192000,
       "name": "The Dreamer's Perspective",
       "url": "https://open.spotify.com/track/1jMbcvncqIv1dReNNaWNGd"

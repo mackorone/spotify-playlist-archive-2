@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "Where roots meet what\u2019s next. Cover: Eddie 9V",
+  "description": "Where roots meet what\u2019s next. Cover: Abbie Callahan & Meels",
   "name": "The Pulse of Americana",
   "tracks": [
     {
@@ -518,6 +518,28 @@
       "duration_ms": 202146,
       "name": "Ain\u2019t Lookin\u2019",
       "url": "https://open.spotify.com/track/3RKHWmV9e2sagLCOyaZ2OB"
+    },
+    {
+      "album": {
+        "name": "Mermaid Avenue: The Complete Sessions",
+        "url": "https://open.spotify.com/album/2BUzgT0Z9A8S6URfLtjvXL"
+      },
+      "artists": [
+        {
+          "name": "Billy Bragg",
+          "url": "https://open.spotify.com/artist/5yXAFDZNUNyO92l5WTImkO"
+        },
+        {
+          "name": "Wilco",
+          "url": "https://open.spotify.com/artist/2QoU3awHVdcHS8LrZEKvSM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199711,
+      "name": "Airline To Heaven - Solo Version",
+      "url": "https://open.spotify.com/track/6rxI6gln2NqXqcAuqVNyVL"
     },
     {
       "album": {
@@ -3842,7 +3864,7 @@
       ],
       "date_added": "2026-01-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 219030,
       "name": "Dance On Thru",
       "url": "https://open.spotify.com/track/5IN1bAiqeVW8Xb7ZV2pWBj"
@@ -6108,7 +6130,7 @@
       ],
       "date_added": "2025-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 278862,
       "name": "Get It Over With",
       "url": "https://open.spotify.com/track/3U2ssFocMXixGcMyMfCK77"
@@ -8285,6 +8307,24 @@
     },
     {
       "album": {
+        "name": "Kosher Cowboy (songs for older me)",
+        "url": "https://open.spotify.com/album/0ua7bvbBWw78bI6brq8DVZ"
+      },
+      "artists": [
+        {
+          "name": "Andy Frasco & The U.N.",
+          "url": "https://open.spotify.com/artist/4scyTeRfyqCWVATfPP7SGu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205426,
+      "name": "I Belong to You",
+      "url": "https://open.spotify.com/track/0oEpyEMDeT9qw3D3gyDVUV"
+    },
+    {
+      "album": {
         "name": "I Don\u2019t Think About You At All",
         "url": "https://open.spotify.com/album/2PyzkdpQyjz7JKSuhxzuhP"
       },
@@ -10418,7 +10458,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 177413,
       "name": "Love is a Golden Lion (ft. Devon Gilfillian)",
       "url": "https://open.spotify.com/track/4L6mGV7SyDFOWXInO32PgO"
@@ -12028,6 +12068,28 @@
       "duration_ms": 206208,
       "name": "Not Mine to Begin With",
       "url": "https://open.spotify.com/track/44X23UitJjs0tc5dYx6NNh"
+    },
+    {
+      "album": {
+        "name": "Not My Circus",
+        "url": "https://open.spotify.com/album/2V6I2TEkTkiFPRD6pfP5Q9"
+      },
+      "artists": [
+        {
+          "name": "Abbie Callahan",
+          "url": "https://open.spotify.com/artist/6XwNHIhBOIQCoD7zAR2Xhm"
+        },
+        {
+          "name": "Meels",
+          "url": "https://open.spotify.com/artist/5AH6zdOi1I9eHP2jlUHLnq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148199,
+      "name": "Not My Circus",
+      "url": "https://open.spotify.com/track/0ywoHRNt62uiiNCH7TpHel"
     },
     {
       "album": {

@@ -2,9 +2,9 @@
 
 ### [The Rock List](https://open.spotify.com/playlist/37i9dQZF1DX4DZAVUAwHMT)
 
-> The UK's biggest rock playlist\. Cover: bby
+> The UK's biggest rock playlist\. Cover: loveshy
 
-1,649 songs - 3 day 21 hr 20 min
+1,651 songs - 3 day 21 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -305,7 +305,7 @@
 | [Come Back Home](https://open.spotify.com/track/3hDIyRkk42heKhWGHtnxXI) | [Blondie](https://open.spotify.com/artist/4tpUmLEVLCGFr93o8hFFIB) | [Come Back Home](https://open.spotify.com/album/0AkkMJxxOA8xN02QfhIriD) | 3:44 | 2026-11-20 |  |
 | [Come Fight Me For It](https://open.spotify.com/track/31T2dxAa2TSUtymgF7L7Oi) | [ALT BLK ERA](https://open.spotify.com/artist/4FNR2qdCVKGAep4alfgt25) | [Rave Immortal](https://open.spotify.com/album/6Wu7z5o5vdseG83pk7NB8q) | 3:41 | 2025-01-24 | 2025-04-28 |
 | [Come On Outside](https://open.spotify.com/track/6My4sJdcXQoTY4ThZdDLZh) | [ALT BLK ERA](https://open.spotify.com/artist/4FNR2qdCVKGAep4alfgt25) | [Come On Outside](https://open.spotify.com/album/7nUn7PGh1RKgBbE59TGrT1) | 2:58 | 2024-10-03 | 2025-01-17 |
-| [Coming Home](https://open.spotify.com/track/09mS03HQau1w606Jmfb0b7) | [Dogpark](https://open.spotify.com/artist/2VlmDb05CPERyCZfmZI3x7) | [Coming Home](https://open.spotify.com/album/44ZbMyOnCwdcFOxbLNEerb) | 3:37 | 2026-11-27 |  |
+| [Coming Home](https://open.spotify.com/track/09mS03HQau1w606Jmfb0b7) | [Dogpark](https://open.spotify.com/artist/2VlmDb05CPERyCZfmZI3x7) | [Coming Home](https://open.spotify.com/album/44ZbMyOnCwdcFOxbLNEerb) | 3:37 | 2026-11-27 | 2026-12-11 |
 | [Coming On Strong](https://open.spotify.com/track/0803vH8x1peM7SxVODBhVn) | [Bloc Party](https://open.spotify.com/artist/3MM8mtgFzaEJsqbjZBSsHJ) | [Coming On Strong](https://open.spotify.com/album/3oeSa6CphbMgzssPEUknVt) | 3:08 | 2026-05-14 | 2026-07-14 |
 | [Company Hunting](https://open.spotify.com/track/05ZZoNpRrlq50z5rNQ2EQU) | [Vienna Vienna](https://open.spotify.com/artist/5ZVQRC3rtUNBJVrrrSl17r) | [Company Hunting](https://open.spotify.com/album/3RfMYoc6ypAt7N5kmHhn2u) | 2:52 | 2025-10-02 | 2026-02-13 |
 | [Confidant](https://open.spotify.com/track/0wzYkzCLwEdjwllDxdyN7v) | [Twin Atlantic](https://open.spotify.com/artist/4A9xtvezlouTD7H0kyUje9) | [Separation From The Animals](https://open.spotify.com/album/6U24SurpHgAPWckYEivKrs) | 3:24 | 2026-10-01 |  |
@@ -345,7 +345,7 @@
 | [Dancer](https://open.spotify.com/track/2F7dO7OCqrxff66epaNPEU) | [IDLES](https://open.spotify.com/artist/75mafsNqNE1WSEVxIKuY5C), [LCD Soundsystem](https://open.spotify.com/artist/066X20Nz7iquqkkCW6Jxy6) | [Dancer](https://open.spotify.com/album/6AGtvMucIA2IRrLpVIP6ZR) | 3:09 | 2023-10-19 | 2023-12-15 |
 | [Dandelion](https://open.spotify.com/track/1JjL9mpChpaO3fZRFI402Z) | [Dogpark](https://open.spotify.com/artist/2VlmDb05CPERyCZfmZI3x7) | [Corporate Pudding](https://open.spotify.com/album/5nW0M9ugNbNygM09L8oMj6) | 3:14 | 2026-01-30 | 2026-04-03 |
 | [Dang](https://open.spotify.com/track/69NGfLih2nqHV7JpABexpd) | [Rainbow Kitten Surprise](https://open.spotify.com/artist/4hz8tIajF2INpgM0qzPJz2) | [Dang](https://open.spotify.com/album/2pahZPfd9RrI1zO8fY6qqv) | 3:22 | 2025-07-17 | 2025-08-08 |
-| [Dare Me](https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [ZIRP!](https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT) | 4:03 | 2026-10-30 |  |
+| [Dare Me](https://open.spotify.com/track/7hXHa6zkI2g4UEe5LEN3fE) | [DIIV](https://open.spotify.com/artist/4OrizGCKhOrW6iDDJHN9xd) | [ZIRP!](https://open.spotify.com/album/3HaXEC1Zfo0zM6OCqdpofT) | 4:03 | 2026-10-30 | 2026-12-11 |
 | [Dark Days Are Coming](https://open.spotify.com/track/5Hpgp8un1ef1VMdmI6perX) | [Kid Kapichi](https://open.spotify.com/artist/2iwVdN0Geaw5Sn2Abeh9fB) | [Fearless Nature](https://open.spotify.com/album/3xbOikndswoKv40q6HnNz5) | 4:39 | 2026-01-16 | 2026-04-24 |
 | [dark heaven](https://open.spotify.com/track/7fxZMosQVwOr2E6VUYBkoR) | [PRESIDENT](https://open.spotify.com/artist/40nPYop0FOD9Syyu5y4dAU) | [dark heaven](https://open.spotify.com/album/7woe2GdN3MCCex0aVYKCNM) | 3:32 | 2026-07-30 | 2026-09-04 |
 | [Dark Matter](https://open.spotify.com/track/0HLRccMV34ON7T0hH1qEVn) | [Pearl Jam](https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56) | [Dark Matter](https://open.spotify.com/album/23OiEvMGO1kNntkCon2ODF) | 3:31 | 2024-02-16 | 2024-03-22 |
@@ -910,6 +910,7 @@
 | [Mess To Make](https://open.spotify.com/track/0nH27MHmWfVe3RFI9ADq9k) | [JJ Wilde](https://open.spotify.com/artist/1pLZeUSXJwVVJSPhmBSwf6) | [Vices](https://open.spotify.com/album/721xgb2DpiQbycWZsicBLL) | 2:39 | 2024-09-26 | 2024-11-01 |
 | [Messages](https://open.spotify.com/track/4qKLSrUlLWTtRz420y0EOG) | [LEAP](https://open.spotify.com/artist/538iX6YCTybcgzsrjDTrFi) | [Messages](https://open.spotify.com/album/3mNYvXyK1A9Xxgkh8bG18n) | 3:31 | 2025-08-28 | 2025-10-17 |
 | [Messiah](https://open.spotify.com/track/7g4KHyPt8FZigEgVD3AYvT) | [Crawlers](https://open.spotify.com/artist/2xtmoxSauQs0TQFUoHmbfy) | [Messiah](https://open.spotify.com/album/4yOAahwdVrCD5Rap8bzQQ3) | 3:43 | 2023-06-08 | 2023-08-11 |
+| [Metamorphosis](https://open.spotify.com/track/6zfHe1LOvawYgPB4r1Laqe) | [Cassyette](https://open.spotify.com/artist/3X8VK5wNpLQCVEo4sWBH2A) | [Metamorphosis](https://open.spotify.com/album/4hFnBTYuyrZq6iMkDlNIAZ) | 3:44 | 2026-12-11 |  |
 | [Metaverse](https://open.spotify.com/track/56awJyqhhuQW0p0bu1yTCo) | [Cage The Elephant](https://open.spotify.com/artist/26T3LtbuGT1Fu9m0eRq5X3) | [Metaverse](https://open.spotify.com/album/6Ae0axgHydUkFfR4IIs8Up) | 2:14 | 2024-05-02 | 2024-05-17 |
 | [Method Actor](https://open.spotify.com/track/6I9GeNnqNqQ5Q8DSrFkkvd) | [Nilüfer Yanya](https://open.spotify.com/artist/09kXLeOXRyfNQMXRaDO4qA) | [Method Actor](https://open.spotify.com/album/0Qg3qoV8Sz5pY01lIImVeE) | 3:51 | 2024-06-13 | 2024-06-21 |
 | [Miami For The Weekend](https://open.spotify.com/track/3oRSvIPju1cKeATnqRNeoJ) | [Dead Poet Society](https://open.spotify.com/artist/31M8EXHYtEqOqVb1X7JRVe) | [Miami For The Weekend](https://open.spotify.com/album/3ieZMVI0MkSnHS5eIacQs7) | 3:24 | 2026-09-17 | 2026-10-02 |
@@ -1139,6 +1140,7 @@
 | [Private Lives](https://open.spotify.com/track/1FuKAmuSC09b2xBlyVA1Ks) | [Death From Above 1979](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj) | [Private Lives](https://open.spotify.com/album/4c2z5M8fhqX4PpS85aEltq) | 3:05 | 2026-10-01 |  |
 | [Problems](https://open.spotify.com/track/4s87x3NYR5myUhWS4osRXb) | [YONAKA](https://open.spotify.com/artist/3Wcyta3gkOdQ4TfY0WyZpu) | [Problems](https://open.spotify.com/album/7q8APfy5c1dRc78xh2gQVg) | 3:35 | 2025-09-25 | 2025-10-31 |
 | [PROCESS](https://open.spotify.com/track/3x6lOFML8ac5n3YXx8SFD0) | [Cody Frost](https://open.spotify.com/artist/3FobDbMc9jNxkZ8GCc685W) | [PROCESS](https://open.spotify.com/album/49gnJfMCTEctGmp4B6AeU5) | 2:38 | 2024-09-20 | 2025-01-17 |
+| [PROTOTYPE](https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF), [Sega Bodega](https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077), [Sonic 4 Soundtrack](https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3) | [PROTOTYPE](https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz) | 3:48 | 2026-12-11 |  |
 | [PROWLER](https://open.spotify.com/track/5fD5ikfL6P5NZkbQYCfXa7) | [Waterparks](https://open.spotify.com/artist/3QaxveoTiMetZCMp1sftiu) | [PROWLER](https://open.spotify.com/album/4o8ibLshDMD2wTrG9s2GwO) | 2:45 | 2026-04-16 | 2026-06-26 |
 | [Psycho](https://open.spotify.com/track/6s3MpvQ1ulwrTuRhBgv0Eu) | [Asking Alexandria](https://open.spotify.com/artist/1caBfBEapzw8z2Qz9q0OaQ) | [Psycho](https://open.spotify.com/album/1dK86eMRKHfAeN92ZwFaCe) | 3:56 | 2023-06-15 | 2023-11-10 |
 | [Psychopath](https://open.spotify.com/track/7KSAqfQp0BgllQJuimgdye) | [Another Sky](https://open.spotify.com/artist/08p5D6BYuwPqGsFuIDLNFr) | [Psychopath](https://open.spotify.com/album/3AbrCdHe3tzMrsyUMcuiPf) | 3:33 | 2023-04-13 | 2023-05-26 |

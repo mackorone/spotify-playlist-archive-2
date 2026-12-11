@@ -1,12 +1,12 @@
 {
   "description": "\u00a1M\u00fasica que representa a Cuba! Cover: Dany Ome & Kevincito El 13",
-  "num_followers": 169432,
+  "num_followers": 169450,
   "original_name": "Hecho en Cuba",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ315Rjykk1Ddh285yMbK3Tg0iUr",
+  "snapshot_id": "AAAAANgpysarLsvYWl6SxR/bsDmrxaOn",
   "tracks": [
     {
       "added_at": "2026-12-04 05:00:11",
@@ -411,6 +411,26 @@
     {
       "added_at": "2026-12-04 05:00:11",
       "album": {
+        "name": "Imag\u00ednate",
+        "url": "https://open.spotify.com/album/7C3VkDmLRuhVgJXnIhQ1Ho"
+      },
+      "artists": [
+        {
+          "name": "Wildey",
+          "url": "https://open.spotify.com/artist/7CNxv71fklGu3VhjX0QDiS"
+        },
+        {
+          "name": "Anyelazo",
+          "url": "https://open.spotify.com/artist/5AcUj97EYhmrk469QRbBRy"
+        }
+      ],
+      "duration_ms": 184840,
+      "name": "Imag\u00ednate",
+      "url": "https://open.spotify.com/track/298uOWWkAYQ0IgnMKbcjZX"
+    },
+    {
+      "added_at": "2026-12-04 05:00:11",
+      "album": {
         "name": "Gringa Repartera",
         "url": "https://open.spotify.com/album/32PMfaSuQA6iMKmHWxlQEv"
       },
@@ -431,26 +451,6 @@
       "duration_ms": 192903,
       "name": "Gringa Repartera",
       "url": "https://open.spotify.com/track/6gwqBHNEJn2XYcDjAwCvsX"
-    },
-    {
-      "added_at": "2026-12-04 05:00:11",
-      "album": {
-        "name": "Imag\u00ednate",
-        "url": "https://open.spotify.com/album/7C3VkDmLRuhVgJXnIhQ1Ho"
-      },
-      "artists": [
-        {
-          "name": "Wildey",
-          "url": "https://open.spotify.com/artist/7CNxv71fklGu3VhjX0QDiS"
-        },
-        {
-          "name": "Anyelazo",
-          "url": "https://open.spotify.com/artist/5AcUj97EYhmrk469QRbBRy"
-        }
-      ],
-      "duration_ms": 184840,
-      "name": "Imag\u00ednate",
-      "url": "https://open.spotify.com/track/298uOWWkAYQ0IgnMKbcjZX"
     },
     {
       "added_at": "2026-12-04 05:00:11",
@@ -679,6 +679,26 @@
     {
       "added_at": "2026-12-04 05:00:11",
       "album": {
+        "name": "LA LA LA",
+        "url": "https://open.spotify.com/album/0Ebtd1t4tY0CdyMbM4STzP"
+      },
+      "artists": [
+        {
+          "name": "Anyelazo",
+          "url": "https://open.spotify.com/artist/5AcUj97EYhmrk469QRbBRy"
+        },
+        {
+          "name": "Gallery Music",
+          "url": "https://open.spotify.com/artist/1qzFvKHuaRKKDUPrHlSGgV"
+        }
+      ],
+      "duration_ms": 132927,
+      "name": "LA LA LA",
+      "url": "https://open.spotify.com/track/3yu9nhgkR87xcxoSbI2c3I"
+    },
+    {
+      "added_at": "2026-12-04 05:00:11",
+      "album": {
         "name": "Vacaciones",
         "url": "https://open.spotify.com/album/4Uh1g3dBW75BpJLey8PV8j"
       },
@@ -703,26 +723,6 @@
       "duration_ms": 157631,
       "name": "Vacaciones",
       "url": "https://open.spotify.com/track/3PmJF3vLUXOjJ9c3l3nXgd"
-    },
-    {
-      "added_at": "2026-12-04 05:00:11",
-      "album": {
-        "name": "LA LA LA",
-        "url": "https://open.spotify.com/album/0Ebtd1t4tY0CdyMbM4STzP"
-      },
-      "artists": [
-        {
-          "name": "Anyelazo",
-          "url": "https://open.spotify.com/artist/5AcUj97EYhmrk469QRbBRy"
-        },
-        {
-          "name": "Gallery Music",
-          "url": "https://open.spotify.com/artist/1qzFvKHuaRKKDUPrHlSGgV"
-        }
-      ],
-      "duration_ms": 132927,
-      "name": "LA LA LA",
-      "url": "https://open.spotify.com/track/3yu9nhgkR87xcxoSbI2c3I"
     },
     {
       "added_at": "2026-12-04 05:00:11",
@@ -1035,26 +1035,6 @@
     {
       "added_at": "2026-12-04 05:00:11",
       "album": {
-        "name": "De Ping4",
-        "url": "https://open.spotify.com/album/75LHeZMkEZP1Nkwbum0kKg"
-      },
-      "artists": [
-        {
-          "name": "Wow Popy",
-          "url": "https://open.spotify.com/artist/6DwZmisccKHHGmMGnCn4yv"
-        },
-        {
-          "name": "Charaway",
-          "url": "https://open.spotify.com/artist/2vjXRf6qBN4ckt5Tbt4lvy"
-        }
-      ],
-      "duration_ms": 177762,
-      "name": "De Ping4",
-      "url": "https://open.spotify.com/track/0TZx2Nlsrgrsv9Dm88pmn0"
-    },
-    {
-      "added_at": "2026-12-04 05:00:11",
-      "album": {
         "name": "Las Prosti",
         "url": "https://open.spotify.com/album/1GEmOvo29J0EKZZ8hpQT0I"
       },
@@ -1071,6 +1051,26 @@
       "duration_ms": 175248,
       "name": "Las Prosti",
       "url": "https://open.spotify.com/track/2in2xA986JvLRTVc5JJbby"
+    },
+    {
+      "added_at": "2026-12-04 05:00:11",
+      "album": {
+        "name": "De Ping4",
+        "url": "https://open.spotify.com/album/75LHeZMkEZP1Nkwbum0kKg"
+      },
+      "artists": [
+        {
+          "name": "Wow Popy",
+          "url": "https://open.spotify.com/artist/6DwZmisccKHHGmMGnCn4yv"
+        },
+        {
+          "name": "Charaway",
+          "url": "https://open.spotify.com/artist/2vjXRf6qBN4ckt5Tbt4lvy"
+        }
+      ],
+      "duration_ms": 177762,
+      "name": "De Ping4",
+      "url": "https://open.spotify.com/track/0TZx2Nlsrgrsv9Dm88pmn0"
     },
     {
       "added_at": "2026-12-04 05:00:11",

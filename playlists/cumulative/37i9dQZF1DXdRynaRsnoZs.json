@@ -1289,6 +1289,24 @@
     },
     {
       "album": {
+        "name": "Joy to the World",
+        "url": "https://open.spotify.com/album/7yEeJIQBuNTN2mKtXHxhbZ"
+      },
+      "artists": [
+        {
+          "name": "Solmara",
+          "url": "https://open.spotify.com/artist/1GlYKDaukTL42TtNT3n4PF"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108000,
+      "name": "Joy to the World",
+      "url": "https://open.spotify.com/track/4NkY3cpSEQjmskUMNlBCOM"
+    },
+    {
+      "album": {
         "name": "Christmas Lullabies",
         "url": "https://open.spotify.com/album/5gcFtGz8MFUST69lxrvVol"
       },
@@ -1300,7 +1318,7 @@
       ],
       "date_added": "2022-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 108000,
       "name": "Joy to the World",
       "url": "https://open.spotify.com/track/1ZWIyUI8An10AbGznyAJS5"
@@ -1412,6 +1430,24 @@
       "duration_ms": 86367,
       "name": "Mary\u2019s Boy child",
       "url": "https://open.spotify.com/track/61VQF7MNKpHtCBZRr3TePx"
+    },
+    {
+      "album": {
+        "name": "Merry Christmas Everyone",
+        "url": "https://open.spotify.com/album/5Lg5bOaaTNFXKS6C750o2w"
+      },
+      "artists": [
+        {
+          "name": "Alban Whitmore",
+          "url": "https://open.spotify.com/artist/1eMYMwJbwG5EF1w8WQ2dm4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139071,
+      "name": "Merry Christmas Everyone",
+      "url": "https://open.spotify.com/track/2i2heHaLUBZEtCWXRuSnMQ"
     },
     {
       "album": {

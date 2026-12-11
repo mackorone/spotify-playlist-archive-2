@@ -4,7 +4,7 @@
 
 > The best in new rock\. Cover: Kings of Leon
 
-827 songs - 2 day 0 hr 45 min
+828 songs - 2 day 0 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [A Little More Understanding](https://open.spotify.com/track/6lziAsFEcJtTQuEyFtD6kw) | [Bryan Adams](https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc) | [A Little More Understanding](https://open.spotify.com/album/2MJgIXBxtShfcmVBfSrZdJ) | 4:43 | 2025-07-17 | 2025-08-08 |
 | [A Little Too High](https://open.spotify.com/track/07UhkkoVZLfX0khL5UzpoZ) | [The Black Keys](https://open.spotify.com/artist/7mnBLXK823vNxN3UWB7Gfz) | [No Rain, No Flowers](https://open.spotify.com/album/3GP6fZgniD9cydeW0nwEe4) | 3:37 | 2025-08-07 | 2025-09-12 |
 | [A Question of You](https://open.spotify.com/track/007IZ9te1tqJND9XdC8wGE) | [Inhaler](https://open.spotify.com/artist/6lyMYewq2SuTFIXgiv7OxH) | [A Question of You](https://open.spotify.com/album/7xWVXuNOomkvJLNM1lI15l) | 3:42 | 2025-01-16 | 2025-05-23 |
+| [Accidents](https://open.spotify.com/track/3bRDm1RO9AoKJ502a52tDq) | [Villainy](https://open.spotify.com/artist/3TGyAB5Aa7rjP6roX8eSHe) | [Accidents](https://open.spotify.com/album/3Qxy8tO6l96jcPCw8Ixelw) | 3:24 | 2026-12-10 |  |
 | [Accomplice](https://open.spotify.com/track/46ywwjXiSMwkQb2VP78Uqi) | [The Vanns](https://open.spotify.com/artist/7CFtg726anbQC3CY0glRDG) | [Accomplice](https://open.spotify.com/album/6vPCMylSb8OVpdTj1VWwCb) | 4:43 | 2025-07-10 | 2026-02-13 |
 | [ACES](https://open.spotify.com/track/2sCwIkIPsvrZXbHNQWkvo8) | [Fall Out Boy](https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX) | [ACES](https://open.spotify.com/album/6T9ZMACdVbFDmk22nZLpzH) | 3:31 | 2026-11-12 |  |
 | [Adeline](https://open.spotify.com/track/06rpq1YGWFvUxIevdldh96) | [Old Mervs](https://open.spotify.com/artist/3N8YzKqrEQonvd5RLQ4iYg) | [Carparks](https://open.spotify.com/album/41exX5asmlevP9n8OsoviK) | 3:00 | 2026-10-01 |  |
@@ -434,7 +435,7 @@
 | [Love to Death](https://open.spotify.com/track/7ymuSgXlOoI4tZGCafwzWv) | [Mother Mother](https://open.spotify.com/artist/0e86yPdC41PGRkLp2Q1Bph) | [Love to Death](https://open.spotify.com/album/5yeGMj1vnXgSGjrkIdaMWL) | 3:33 | 2025-04-24 | 2025-07-25 |
 | [Love Was A Stranger](https://open.spotify.com/track/33hVymJErBDnJpIpMoBGn6) | [Keli Holiday](https://open.spotify.com/artist/53IyqdnGZpmI0dRsySPdIM) | [Love Was A Stranger](https://open.spotify.com/album/0fLy3kLTDCIxnny0HHiGDk) | 2:31 | 2026-10-08 |  |
 | [Lovesick Lullaby](https://open.spotify.com/track/2LRSQhv3Vi8SkEllnvUhEK) | [YUNGBLUD](https://open.spotify.com/artist/6Ad91Jof8Niiw0lGLLi3NW) | [Lovesick Lullaby](https://open.spotify.com/album/3zwpHJVP5RXTpzQ7o2dpTu) | 2:55 | 2025-04-24 | 2025-07-18 |
-| [low](https://open.spotify.com/track/3jiJ3zrTozWgiEI3HkFnpN) | [Windwaker](https://open.spotify.com/artist/46le9d4IkW3C6zTxhkuxIS) | [smile, you're on camera](https://open.spotify.com/album/3KBhW6NhqKE1I7hYaTjdUk) | 4:02 | 2026-10-22 |  |
+| [low](https://open.spotify.com/track/3jiJ3zrTozWgiEI3HkFnpN) | [Windwaker](https://open.spotify.com/artist/46le9d4IkW3C6zTxhkuxIS) | [smile, you're on camera](https://open.spotify.com/album/3KBhW6NhqKE1I7hYaTjdUk) | 4:02 | 2026-10-22 | 2026-12-11 |
 | [LUCID](https://open.spotify.com/track/7ooMncS9qdQYXqx8RcAnKG) | [Stand Atlantic](https://open.spotify.com/artist/1W2Fv4YUnjC8hx2qQd6fGh) | [LUCID](https://open.spotify.com/album/2DHbmHGVb5BsfQUcsmlogL) | 3:08 | 2026-07-16 | 2026-09-25 |
 | [Lucky Dimes](https://open.spotify.com/track/4s1rGbXjdZ6zF35189dxDE) | [The Temper Trap](https://open.spotify.com/artist/4W48hZAnAHVOC2c8WH8pcq) | [Lucky Dimes](https://open.spotify.com/album/561fqDum4osHqw1EAIOvYO) | 3:28 | 2025-08-21 | 2026-02-20 |
 | [Lucy](https://open.spotify.com/track/7tCXixP04LDsacfpKJCBUE) | [Pacific Avenue](https://open.spotify.com/artist/0I31FkQFn7gxEVAsWGNjvZ) | [Lucy](https://open.spotify.com/album/2omalIN0hJYm2oC8PcqL43) | 2:49 | 2024-11-21 | 2025-04-11 |

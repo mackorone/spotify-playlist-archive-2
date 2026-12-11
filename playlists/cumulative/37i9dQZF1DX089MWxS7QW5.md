@@ -4,7 +4,7 @@
 
 > 한국 R&B\. The new & fresh K\-R&B is here\. \(Cover: Bryan Chase, DIMO REX\)
 
-696 songs - 1 day 13 hr 12 min
+698 songs - 1 day 13 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -456,6 +456,7 @@
 | [Once \(feat\. J.O.Y\)](https://open.spotify.com/track/5DKXbkV2NsCOFBOWZILA2L) | [Dept](https://open.spotify.com/artist/48JtfAggQQpfUXQNxkGm5U), [J.O.Y](https://open.spotify.com/artist/1oB65aeaC4Cql0h6VvX0mm) | [Once](https://open.spotify.com/album/6LqHI2g0taFCS72SOZFXDP) | 3:10 | 2022-10-04 | 2023-03-28 |
 | [One More Time](https://open.spotify.com/track/0EjyI90qLsPr9CXO1kyjJQ) | [Paul Kim](https://open.spotify.com/artist/4qRXrzUmdy3p33lgvJEzdv) | [Star](https://open.spotify.com/album/2ZEpVzbFGcMGBXuYRdYVE7) | 4:04 | 2022-06-18 | 2022-10-05 |
 | [One\-way Love \(Feat\. h3hyeon\)](https://open.spotify.com/track/6MmTxJOXZW3OKgQZ7a7nkn) | [Ryeojin](https://open.spotify.com/artist/54HLAGvxNZ89emaGdlf6Tr), [h3hyeon](https://open.spotify.com/artist/2VjfPlcTFJhQSe8ALJJ1dz) | [One\-way Love \(Feat\. h3hyeon\)](https://open.spotify.com/album/3xWjFuxEduU4dC5pFDKPvX) | 2:36 | 2026-01-22 | 2026-06-25 |
+| [open up](https://open.spotify.com/track/5VqqYtHa3Hf32Q8dbxSDcr) | [Giwon](https://open.spotify.com/artist/0p3SJn2qPmo3A4Yby7XIxV) | [open up](https://open.spotify.com/album/75IX4nz1HYAAMleQxS724B) | 2:56 | 2026-12-09 |  |
 | [Orange Clouds \(feat\. JUNNY\)](https://open.spotify.com/track/05FOn52HhxW7HsWUx0b0Lp) | [Moon Sujin](https://open.spotify.com/artist/36MQil20hjOpG5f52NQ4du), [JUNNY](https://open.spotify.com/artist/0lgENJQUkqkDbpsTYEayOr) | [Orange Clouds](https://open.spotify.com/album/5aU6IDEb4SFEokay09FxXD) | 2:26 | 2024-08-21 | 2024-12-03 |
 | [Orchid](https://open.spotify.com/track/69ihiVDYXUUv2KcxaoCYRd) | [ORORA](https://open.spotify.com/artist/11x44zHKHZ8Yyg6qTzuUoE) | [On My Way \(Extended\)](https://open.spotify.com/album/3AbYTzPegsKTsOgPwvqvYW) | 3:43 | 2026-09-21 |  |
 | [Ordinary](https://open.spotify.com/track/7eNqw8m9YmTgcKLeJU8WQr) | [Bas Bao](https://open.spotify.com/artist/0hKuWSrSFMRRNAh6t8wGXT), [That](https://open.spotify.com/artist/0XWHgRkMLtPTmrumiHhvTL) | [Ordinary](https://open.spotify.com/album/1TexFuMSAaTiaxUqKxZBo6) | 3:27 | 2023-10-20 | 2024-01-09 |
@@ -676,6 +677,7 @@
 | [With You](https://open.spotify.com/track/0YhuPLchEMFhIf6W3k0QdR) | [add9](https://open.spotify.com/artist/5K8S0MRwvPZjMczq9QrCvp) | [With You](https://open.spotify.com/album/1DT0IXcV3E12LYsRU7eVW0) | 3:17 | 2025-08-05 | 2026-02-23 |
 | [with you](https://open.spotify.com/track/6K8TFavarQRay2w70lPuVg) | [OoOo](https://open.spotify.com/artist/3g1lnUW8xnEPCO60kORskb) | [with you](https://open.spotify.com/album/5mD1tkqkQTksb36na1ifOj) | 3:13 | 2022-05-28 | 2022-06-21 |
 | [Wondering](https://open.spotify.com/track/3g7s0ksdIltUCM82h9Zrnb) | [CHAI](https://open.spotify.com/artist/0zNxCxEjUGAsb6ygZd27fC) | [Wondering](https://open.spotify.com/album/1dY56fErmPTREtwhWN8ORI) | 4:05 | 2022-05-28 | 2022-06-15 |
+| [Woo](https://open.spotify.com/track/7rxVVpvYIJoyQlXCc94MMf) | [QUAIMO](https://open.spotify.com/artist/5hHvt7uLGM43gSr3MSFn8x), [MINGI](https://open.spotify.com/artist/3ZHodgUsqkIUsek6ke65bO) | [Woo](https://open.spotify.com/album/1IQsIOzJZ1GhjdYEViSH1T) | 2:35 | 2026-12-09 |  |
 | [Woo\-Woo\-Ah\-Ah](https://open.spotify.com/track/6O5CTcegNJ4rYnT6Aleiel) | [CADEJO](https://open.spotify.com/artist/296ryPygSSpdsrZJk2x5Up) | [Woo\-Woo\-Ah\-Ah](https://open.spotify.com/album/7A3oBn1hSfPeRSDju4Xi6M) | 3:20 | 2024-09-18 | 2024-12-06 |
 | [WORD](https://open.spotify.com/track/6lvHTbbCotiic58AA421g1) | [blessed.](https://open.spotify.com/artist/54Y80c5eEYbnlvCmIPKf6W) | [WORDS](https://open.spotify.com/album/5oGk1KUbLadVunvl2jaY6J) | 3:17 | 2024-05-14 | 2024-08-11 |
 | [Worth It](https://open.spotify.com/track/5IoVUdE0ux6eOFJh91Ys4n) | [eSNa](https://open.spotify.com/artist/2jfAd4z4B5dR7yhhwTOulQ) | [Worth It](https://open.spotify.com/album/7iGhLNqA3VgbPa9qnlUqsl) | 4:05 | 2023-02-14 | 2023-08-18 |

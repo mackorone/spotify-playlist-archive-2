@@ -1,28 +1,28 @@
 {
-  "description": "the deep & minimal side of house & tech \u26cf\ufe0f\u26cf\ufe0f  \nfeaturing IDEMI",
-  "num_followers": 95271,
+  "description": "the deep & minimal side of house & tech \u26cf\ufe0f\u26cf\ufe0f  \nfeaturing Emily Nash",
+  "num_followers": 95306,
   "original_name": "Deep & Minimal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHBEnWZQf8BtsaCJAQ2TGRM/9aY9",
+  "snapshot_id": "AAAAAFs0mxf9655m2PeSE5ct+X/6V3Jm",
   "tracks": [
     {
-      "added_at": "2026-11-20 05:00:51",
+      "added_at": "2026-12-04 16:15:01",
       "album": {
-        "name": "Feel The Power",
-        "url": "https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU"
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
       },
       "artists": [
         {
-          "name": "IDEMI",
-          "url": "https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT"
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
         }
       ],
-      "duration_ms": 170909,
-      "name": "Feel The Power",
-      "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {
       "added_at": "2026-12-04 05:00:56",
@@ -41,20 +41,36 @@
       "url": "https://open.spotify.com/track/1foMReJmDkBZLxvzbMbuDd"
     },
     {
-      "added_at": "2026-11-27 05:01:25",
+      "added_at": "2026-12-11 05:00:58",
       "album": {
-        "name": "Energy EP",
-        "url": "https://open.spotify.com/album/3B38ik7ZUfeQp4kNd9tl1E"
+        "name": "Like the Way",
+        "url": "https://open.spotify.com/album/39Q8AZuuVDX46j91cd4LxS"
       },
       "artists": [
         {
-          "name": "Marsolo",
-          "url": "https://open.spotify.com/artist/19KqOfazpv8bU6RrVJpLcV"
+          "name": "Korey (UK)",
+          "url": "https://open.spotify.com/artist/2i324o33yKijEgemsCQqnb"
         }
       ],
-      "duration_ms": 205781,
-      "name": "Energy",
-      "url": "https://open.spotify.com/track/2eAIjLSqXgpM6bZoSKNxUv"
+      "duration_ms": 181374,
+      "name": "Like the Way",
+      "url": "https://open.spotify.com/track/20jCpop0Uv6FnCW7WJtriM"
+    },
+    {
+      "added_at": "2026-11-20 05:00:51",
+      "album": {
+        "name": "Feel The Power",
+        "url": "https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU"
+      },
+      "artists": [
+        {
+          "name": "IDEMI",
+          "url": "https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT"
+        }
+      ],
+      "duration_ms": 170909,
+      "name": "Feel The Power",
+      "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
     },
     {
       "added_at": "2026-10-23 04:03:24",
@@ -73,6 +89,54 @@
       "url": "https://open.spotify.com/track/6xxQxSXcJhgT5QBan2DtF2"
     },
     {
+      "added_at": "2026-12-11 05:00:58",
+      "album": {
+        "name": "Bass Diva",
+        "url": "https://open.spotify.com/album/0OirhBtKvl4ysFXqWOxsNV"
+      },
+      "artists": [
+        {
+          "name": "Dale Howard",
+          "url": "https://open.spotify.com/artist/0SnbG2YfyykWmnsXwBXonJ"
+        }
+      ],
+      "duration_ms": 165241,
+      "name": "Bass Diva",
+      "url": "https://open.spotify.com/track/2KkZ6gW5NIjc7GRgxtX010"
+    },
+    {
+      "added_at": "2026-12-11 05:00:58",
+      "album": {
+        "name": "Pleasures",
+        "url": "https://open.spotify.com/album/4LdD3hbEbYiGgSdymZ5b70"
+      },
+      "artists": [
+        {
+          "name": "Crewcutz",
+          "url": "https://open.spotify.com/artist/3wRmWPRKhXTatAYGQUsC4E"
+        }
+      ],
+      "duration_ms": 214158,
+      "name": "Pleasures",
+      "url": "https://open.spotify.com/track/2z7DzJ4A87VFX5PYAND2Jp"
+    },
+    {
+      "added_at": "2026-11-27 05:01:25",
+      "album": {
+        "name": "Energy EP",
+        "url": "https://open.spotify.com/album/3B38ik7ZUfeQp4kNd9tl1E"
+      },
+      "artists": [
+        {
+          "name": "Marsolo",
+          "url": "https://open.spotify.com/artist/19KqOfazpv8bU6RrVJpLcV"
+        }
+      ],
+      "duration_ms": 205781,
+      "name": "Energy",
+      "url": "https://open.spotify.com/track/2eAIjLSqXgpM6bZoSKNxUv"
+    },
+    {
       "added_at": "2026-11-27 05:01:25",
       "album": {
         "name": "Grace EP",
@@ -89,24 +153,20 @@
       "url": "https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge"
     },
     {
-      "added_at": "2026-11-13 05:00:46",
+      "added_at": "2026-12-11 05:00:58",
       "album": {
-        "name": "Dangerous",
-        "url": "https://open.spotify.com/album/4xM6LyAQYiLa73XcJuD0kU"
+        "name": "Bow 4 Me",
+        "url": "https://open.spotify.com/album/6s2iJJPXwkIjqcqC6QDHKJ"
       },
       "artists": [
         {
-          "name": "CHRIS STASSY",
-          "url": "https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So"
-        },
-        {
-          "name": "Interplanetary Criminal",
-          "url": "https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI"
+          "name": "Boss Priester",
+          "url": "https://open.spotify.com/artist/0aut7mlvs8CZUwZKn5e3ZE"
         }
       ],
-      "duration_ms": 286462,
-      "name": "Dangerous",
-      "url": "https://open.spotify.com/track/15tGq1xOOer8QZ268uBNxG"
+      "duration_ms": 164625,
+      "name": "Bow 4 Me",
+      "url": "https://open.spotify.com/track/1VFca9mkjojPuV5tSol05M"
     },
     {
       "added_at": "2026-12-04 05:00:56",
@@ -145,6 +205,42 @@
       "url": "https://open.spotify.com/track/6WVlCFdrvxGuvSZuRRNOvu"
     },
     {
+      "added_at": "2026-12-11 05:00:58",
+      "album": {
+        "name": "Bells n' Whistles EP",
+        "url": "https://open.spotify.com/album/5k2C1PoynErLVG0m6sXfVR"
+      },
+      "artists": [
+        {
+          "name": "Ellis Garner",
+          "url": "https://open.spotify.com/artist/6sY1arGfGF8dJ616TFEOeO"
+        }
+      ],
+      "duration_ms": 210909,
+      "name": "Bells n' Whistles",
+      "url": "https://open.spotify.com/track/6SQ8bZs1FpEd4eHTFyuWiy"
+    },
+    {
+      "added_at": "2026-11-13 05:00:46",
+      "album": {
+        "name": "Dangerous",
+        "url": "https://open.spotify.com/album/4xM6LyAQYiLa73XcJuD0kU"
+      },
+      "artists": [
+        {
+          "name": "CHRIS STASSY",
+          "url": "https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So"
+        },
+        {
+          "name": "Interplanetary Criminal",
+          "url": "https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI"
+        }
+      ],
+      "duration_ms": 286462,
+      "name": "Dangerous",
+      "url": "https://open.spotify.com/track/15tGq1xOOer8QZ268uBNxG"
+    },
+    {
       "added_at": "2026-11-20 05:00:51",
       "album": {
         "name": "SHAKIN",
@@ -159,6 +255,22 @@
       "duration_ms": 224887,
       "name": "You Want Me",
       "url": "https://open.spotify.com/track/2C9nxyC6JnvQeTUtpHjtnV"
+    },
+    {
+      "added_at": "2026-12-11 05:00:58",
+      "album": {
+        "name": "feel the heat",
+        "url": "https://open.spotify.com/album/01rBRQUPwhw5Z9SyKFgebo"
+      },
+      "artists": [
+        {
+          "name": "Jake Antonio",
+          "url": "https://open.spotify.com/artist/5jpgPXIFQ0RzKw2IHyS8JC"
+        }
+      ],
+      "duration_ms": 278181,
+      "name": "feel the heat",
+      "url": "https://open.spotify.com/track/32FXq8osLYtaxlNOJ7jpcW"
     },
     {
       "added_at": "2026-12-04 05:00:56",
@@ -199,6 +311,30 @@
       "duration_ms": 228420,
       "name": "Intentions",
       "url": "https://open.spotify.com/track/4TbnbCd2cWbfaOFa8kEUtV"
+    },
+    {
+      "added_at": "2026-12-11 05:00:58",
+      "album": {
+        "name": "Undone",
+        "url": "https://open.spotify.com/album/2P1YGrNmdyZHJTjB8fC7Lf"
+      },
+      "artists": [
+        {
+          "name": "Lu.Re",
+          "url": "https://open.spotify.com/artist/4lbpVz8PpHRQaZC6vqO0EN"
+        },
+        {
+          "name": "Charlie Boon",
+          "url": "https://open.spotify.com/artist/6NGofnQORNQtnWXN3ef270"
+        },
+        {
+          "name": "Crybaby",
+          "url": "https://open.spotify.com/artist/68sTQgQtPe9e4Bb7OtoqET"
+        }
+      ],
+      "duration_ms": 155113,
+      "name": "Undone",
+      "url": "https://open.spotify.com/track/2vnTDyxivA9eVQIXGUXgMW"
     },
     {
       "added_at": "2026-08-28 04:01:45",
@@ -281,20 +417,20 @@
       "url": "https://open.spotify.com/track/4guJccRQ3OYLW9MU88h434"
     },
     {
-      "added_at": "2026-12-04 05:00:56",
+      "added_at": "2026-12-11 05:00:58",
       "album": {
-        "name": "De Fiesta",
-        "url": "https://open.spotify.com/album/1nnOzOw8wpXiKPcJmWdV8g"
+        "name": "House Syrup",
+        "url": "https://open.spotify.com/album/4PV2t5tOqe3fXYOXAJ3dHO"
       },
       "artists": [
         {
-          "name": "GENNARO",
-          "url": "https://open.spotify.com/artist/0UVthdD1eqqsoNLX9ek4Xb"
+          "name": "Guile",
+          "url": "https://open.spotify.com/artist/3PgRvXE1unoaUkDEkWYP0L"
         }
       ],
-      "duration_ms": 211874,
-      "name": "De Fiesta",
-      "url": "https://open.spotify.com/track/7qYFkm5APyQgKr5iQGxBIY"
+      "duration_ms": 394460,
+      "name": "House Syrup - Original Mix",
+      "url": "https://open.spotify.com/track/5qs4Aj8iIuVt6thxTrYt4E"
     },
     {
       "added_at": "2026-11-27 05:01:25",
@@ -357,22 +493,6 @@
       "url": "https://open.spotify.com/track/6LcXweEte89SKhfleC7gN2"
     },
     {
-      "added_at": "2026-12-04 16:15:01",
-      "album": {
-        "name": "Kinda Like That",
-        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
-      },
-      "artists": [
-        {
-          "name": "Emily Nash",
-          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Move",
-      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
-    },
-    {
       "added_at": "2026-11-20 05:00:51",
       "album": {
         "name": "Losing Control",
@@ -427,6 +547,22 @@
       "duration_ms": 176000,
       "name": "When U Were Mine",
       "url": "https://open.spotify.com/track/6t2Z6ZjynEP2hxuhzM2WxF"
+    },
+    {
+      "added_at": "2026-12-04 05:00:56",
+      "album": {
+        "name": "De Fiesta",
+        "url": "https://open.spotify.com/album/1nnOzOw8wpXiKPcJmWdV8g"
+      },
+      "artists": [
+        {
+          "name": "GENNARO",
+          "url": "https://open.spotify.com/artist/0UVthdD1eqqsoNLX9ek4Xb"
+        }
+      ],
+      "duration_ms": 211874,
+      "name": "De Fiesta",
+      "url": "https://open.spotify.com/track/7qYFkm5APyQgKr5iQGxBIY"
     },
     {
       "added_at": "2026-11-06 05:00:58",
@@ -753,30 +889,6 @@
       "url": "https://open.spotify.com/track/3oOzvKiZlHD47XFpD5PUXb"
     },
     {
-      "added_at": "2026-11-06 05:00:58",
-      "album": {
-        "name": "Fantasy",
-        "url": "https://open.spotify.com/album/40Tzxy7sMneJM04BGJ1Rqd"
-      },
-      "artists": [
-        {
-          "name": "Scott Steer",
-          "url": "https://open.spotify.com/artist/2nVUMUFQECMKMRaCdMTO4z"
-        },
-        {
-          "name": "Aleya Mae",
-          "url": "https://open.spotify.com/artist/2O1Sw6WZ4ZVtIQO5LZIOjb"
-        },
-        {
-          "name": "HG",
-          "url": "https://open.spotify.com/artist/5ngr80dDwlJ5nrWvPCRhOL"
-        }
-      ],
-      "duration_ms": 147692,
-      "name": "Fantasy",
-      "url": "https://open.spotify.com/track/3G1xNbUCCKUhCSBFkjWFaA"
-    },
-    {
       "added_at": "2026-10-16 04:00:45",
       "album": {
         "name": "Because of You",
@@ -915,26 +1027,6 @@
       "duration_ms": 335831,
       "name": "Puff Puff Pass - Nafe Smallz & Luke Dean Remix",
       "url": "https://open.spotify.com/track/45gMbNPiHzrzEIezRwPmiB"
-    },
-    {
-      "added_at": "2026-10-02 04:01:31",
-      "album": {
-        "name": "Superstylin' (Kepler Remix)",
-        "url": "https://open.spotify.com/album/5mVCNerftJRAMPzxNfHsKy"
-      },
-      "artists": [
-        {
-          "name": "Groove Armada",
-          "url": "https://open.spotify.com/artist/67tgMwUfnmqzYsNAtnP6YJ"
-        },
-        {
-          "name": "Kepler.",
-          "url": "https://open.spotify.com/artist/4yGWhPE8bcrYShFXg6iCxV"
-        }
-      ],
-      "duration_ms": 319547,
-      "name": "Superstylin' - Kepler Remix",
-      "url": "https://open.spotify.com/track/4E4TntvfB8UQSji1QxqPVz"
     },
     {
       "added_at": "2026-10-02 04:01:31",
@@ -1185,38 +1277,6 @@
       "url": "https://open.spotify.com/track/5avtOgZJWQBLQgzetFo8M9"
     },
     {
-      "added_at": "2026-10-09 04:01:48",
-      "album": {
-        "name": "Mirror",
-        "url": "https://open.spotify.com/album/3QTOck3XlXHlOMPmwUxd4i"
-      },
-      "artists": [
-        {
-          "name": "M\u00e9ssous",
-          "url": "https://open.spotify.com/artist/48vWKWt7Ip4hTNQmfE7vlA"
-        }
-      ],
-      "duration_ms": 214153,
-      "name": "Mirror",
-      "url": "https://open.spotify.com/track/5Xe55KTe3nE8iy9ocTAT8U"
-    },
-    {
-      "added_at": "2026-09-25 04:02:00",
-      "album": {
-        "name": "Summer of Love EP",
-        "url": "https://open.spotify.com/album/68h0HdjGGRBKysB7EJWm7d"
-      },
-      "artists": [
-        {
-          "name": "Alex Culross",
-          "url": "https://open.spotify.com/artist/10mUhPf4y20AdcI5AwrNdD"
-        }
-      ],
-      "duration_ms": 214877,
-      "name": "Be My Baby",
-      "url": "https://open.spotify.com/track/0IHlCPPJKUp36it84F2NED"
-    },
-    {
       "added_at": "2026-09-04 04:01:18",
       "album": {
         "name": "Energy Crew",
@@ -1263,22 +1323,6 @@
       "duration_ms": 155515,
       "name": "Want U Back",
       "url": "https://open.spotify.com/track/3qk3Sf3hnnSBIfWTjpB9Kv"
-    },
-    {
-      "added_at": "2026-09-23 21:03:48",
-      "album": {
-        "name": "ecstasy",
-        "url": "https://open.spotify.com/album/3F7Bhg42GGhFHV2AXspD11"
-      },
-      "artists": [
-        {
-          "name": "Jake Antonio",
-          "url": "https://open.spotify.com/artist/5jpgPXIFQ0RzKw2IHyS8JC"
-        }
-      ],
-      "duration_ms": 240000,
-      "name": "ecstasy",
-      "url": "https://open.spotify.com/track/3rMhnlFH7AWi6HBCihMSPt"
     },
     {
       "added_at": "2026-09-25 04:02:00",
@@ -1493,42 +1537,6 @@
       "url": "https://open.spotify.com/track/2m608yh1RjLy7N72mSX02T"
     },
     {
-      "added_at": "2026-08-28 04:01:45",
-      "album": {
-        "name": "U know me",
-        "url": "https://open.spotify.com/album/1Em9Twkxncip9jFX4lIzLw"
-      },
-      "artists": [
-        {
-          "name": "CHRIS STASSY",
-          "url": "https://open.spotify.com/artist/3BxjasMelf9pKaE4f7Y0So"
-        },
-        {
-          "name": "Marz Fay",
-          "url": "https://open.spotify.com/artist/54n62ymWbi4eV4AbE8ol3i"
-        }
-      ],
-      "duration_ms": 194910,
-      "name": "U know me",
-      "url": "https://open.spotify.com/track/4HIyXZ63ucWnHXCfrlWWOq"
-    },
-    {
-      "added_at": "2026-09-11 04:01:32",
-      "album": {
-        "name": "Disco Jungle",
-        "url": "https://open.spotify.com/album/69ZzGvEvGIej9HJDoMu38n"
-      },
-      "artists": [
-        {
-          "name": "Crewcutz",
-          "url": "https://open.spotify.com/artist/3wRmWPRKhXTatAYGQUsC4E"
-        }
-      ],
-      "duration_ms": 219692,
-      "name": "Disco Jungle",
-      "url": "https://open.spotify.com/track/70wyVfqk6mk7Y5PFN5fiOT"
-    },
-    {
       "added_at": "2026-08-14 04:01:21",
       "album": {
         "name": "Late Night Baddies",
@@ -1705,62 +1713,6 @@
       "url": "https://open.spotify.com/track/1fSz1mn3E5Ip4GW9FSTkze"
     },
     {
-      "added_at": "2026-08-21 04:01:27",
-      "album": {
-        "name": "Best Of Relax, Vol. 1 (Club Hits)",
-        "url": "https://open.spotify.com/album/7odW2Go9zG9jYkpm06Huln"
-      },
-      "artists": [
-        {
-          "name": "Luuk Van Dijk",
-          "url": "https://open.spotify.com/artist/1KFfk3NtblIJtGEqyiR31t"
-        }
-      ],
-      "duration_ms": 386132,
-      "name": "Big Things Coming",
-      "url": "https://open.spotify.com/track/77HCn8EcJjL3j6goI3N39E"
-    },
-    {
-      "added_at": "2026-08-07 04:01:14",
-      "album": {
-        "name": "Weight Of House EP",
-        "url": "https://open.spotify.com/album/2T5JMu4xowzmPKNZziutH5"
-      },
-      "artists": [
-        {
-          "name": "ANATTA",
-          "url": "https://open.spotify.com/artist/5YhPaiXN8biK8is4uCvcJ6"
-        },
-        {
-          "name": "Jacob Kaye",
-          "url": "https://open.spotify.com/artist/4kuJ6eUf8CMvLUCm2F2bv1"
-        }
-      ],
-      "duration_ms": 134767,
-      "name": "Weight of House",
-      "url": "https://open.spotify.com/track/5yPZbV61vFlV8WqPps3Q2p"
-    },
-    {
-      "added_at": "2026-08-14 04:01:21",
-      "album": {
-        "name": "What We Got",
-        "url": "https://open.spotify.com/album/6JutkNFSDGWG0InWDuqRMN"
-      },
-      "artists": [
-        {
-          "name": "Midas Field",
-          "url": "https://open.spotify.com/artist/2CWBXfhKFuPmSoXhM4V6O1"
-        },
-        {
-          "name": "Marijn Jansen",
-          "url": "https://open.spotify.com/artist/09XO6EYxV6zgO6VVDF0epr"
-        }
-      ],
-      "duration_ms": 199000,
-      "name": "What We Got",
-      "url": "https://open.spotify.com/track/31pjp1EzkwhmLmdKzYAbFa"
-    },
-    {
       "added_at": "2026-08-07 04:01:14",
       "album": {
         "name": "Distant Star System",
@@ -1835,38 +1787,6 @@
     {
       "added_at": "2026-07-17 04:01:06",
       "album": {
-        "name": "I Just Need You",
-        "url": "https://open.spotify.com/album/4DvmM8xYBgAvjUS1bDbQvy"
-      },
-      "artists": [
-        {
-          "name": "TeeDee",
-          "url": "https://open.spotify.com/artist/6ZzzrehTAdrM8y6saVjtoN"
-        }
-      ],
-      "duration_ms": 150909,
-      "name": "I Just Need You",
-      "url": "https://open.spotify.com/track/1DKmvYdvympuinKv3bXhev"
-    },
-    {
-      "added_at": "2026-06-19 04:01:17",
-      "album": {
-        "name": "Rush",
-        "url": "https://open.spotify.com/album/2U07xqRus8Vm96YT2YZsSy"
-      },
-      "artists": [
-        {
-          "name": "Ryan Nicholls",
-          "url": "https://open.spotify.com/artist/4XraXXQSAaQ5Sn9hNEim2Q"
-        }
-      ],
-      "duration_ms": 190909,
-      "name": "Rush",
-      "url": "https://open.spotify.com/track/5X8ir6VRntSttQwkDAncjn"
-    },
-    {
-      "added_at": "2026-07-17 04:01:06",
-      "album": {
         "name": "Set You Free",
         "url": "https://open.spotify.com/album/2dIF1VlTdYgJxZ2tvElVgr"
       },
@@ -1935,26 +1855,6 @@
       "duration_ms": 181108,
       "name": "Journey",
       "url": "https://open.spotify.com/track/7KRVqlUR7iejxjIu11GI19"
-    },
-    {
-      "added_at": "2026-07-01 03:14:17",
-      "album": {
-        "name": "Get On Up",
-        "url": "https://open.spotify.com/album/5QhdZgAX6fh21Of8xx8Wj8"
-      },
-      "artists": [
-        {
-          "name": "Michel De Hey",
-          "url": "https://open.spotify.com/artist/4BY4HaWussT44zj9RiCGzh"
-        },
-        {
-          "name": "Job De Jong",
-          "url": "https://open.spotify.com/artist/0XbTWVRVTghfm7SBPI6hpI"
-        }
-      ],
-      "duration_ms": 183354,
-      "name": "Get On Up",
-      "url": "https://open.spotify.com/track/5KBUE75BEZMGmDnfW8y2gd"
     },
     {
       "added_at": "2026-03-27 04:00:16",

@@ -4,7 +4,7 @@
 
 > L’alternatif québécois à plein volume\. Photo: Kamilou
 
-756 songs - 1 day 18 hr 53 min
+759 songs - 1 day 19 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -171,7 +171,7 @@
 | [Crash](https://open.spotify.com/track/2DGzUHKVdweDIyafjIbpuC) | [Les Louanges](https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l), [Corneille](https://open.spotify.com/artist/2GBDOaCl73BVUs2RerIme7) | [Crash \(feat\. Corneille\)](https://open.spotify.com/album/4Wq3lP2QIyQ1wdx50VbgLI) | 2:59 | 2023-02-10 | 2024-11-04 |
 | [creusercreuser](https://open.spotify.com/track/6SGNMZl1YURiOVxiYyZZuZ) | [blesse](https://open.spotify.com/artist/5MGjRHDmuH8M7tuk7NVmge), [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [creusercreuser](https://open.spotify.com/album/7KjYrwYCXeAOnHZrl0iOCP) | 4:17 | 2023-02-10 | 2023-04-21 |
 | [CRY](https://open.spotify.com/track/4DOZysitSgJCJ9C1XoDHA5) | [Joseph Lorange](https://open.spotify.com/artist/5pHEbcegJNn6RgvKDo59Np) | [CRY](https://open.spotify.com/album/4WVRH77DCjp3xXHnge5FPu) | 1:58 | 2026-09-04 | 2026-11-04 |
-| [Crystal](https://open.spotify.com/track/3ISM1I1EBOpxY9HOWU4Yjn) | [Fleeting Colours](https://open.spotify.com/artist/2PCSx52krNo1ngn9H1tdBB) | [Crystal](https://open.spotify.com/album/6WrUFUEwbqmsfG6YLUHWww) | 2:28 | 2026-10-02 |  |
+| [Crystal](https://open.spotify.com/track/3ISM1I1EBOpxY9HOWU4Yjn) | [Fleeting Colours](https://open.spotify.com/artist/2PCSx52krNo1ngn9H1tdBB) | [Crystal](https://open.spotify.com/album/6WrUFUEwbqmsfG6YLUHWww) | 2:28 | 2026-10-02 | 2026-12-11 |
 | [CURSED](https://open.spotify.com/track/4BDqShv44FR6XAk7kEmQrj) | [ALIAS](https://open.spotify.com/artist/4gBaXmek9rvLOAn6WcOH9w) | [EMBRACE CHAOS](https://open.spotify.com/album/3zLHGel8t7u5cqKWccAvgX) | 2:53 | 2025-10-10 | 2026-04-04 |
 | [Cuticules](https://open.spotify.com/track/1kHYEYtQKAYww9p8D3nDIX) | [Vermeil](https://open.spotify.com/artist/2umQO1NjunQcWQSDGKNTRZ) | [Cuticules](https://open.spotify.com/album/5MjglSTL0jkUMm60ORkgEC) | 3:33 | 2025-12-05 | 2026-03-21 |
 | [Cycle trois \- partie 2](https://open.spotify.com/track/3ez9WhsTGvrT7BGvAESFQY) | [Hippie Hourrah](https://open.spotify.com/artist/3bleTECnmOHmAXDHp057aj) | [Il y eut un rythme](https://open.spotify.com/album/6k7wmXKvwCskQo2nUsahE9) | 4:14 | 2025-06-13 | 2025-11-22 |
@@ -243,6 +243,7 @@
 | [Fantômes](https://open.spotify.com/track/4nvSSgdtZJwbA8uCo3uVw1) | [Etienne Dufresne](https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv) | [Sainte\-Colère](https://open.spotify.com/album/5Xc7ZbRXsrVvAxC3RehckN) | 2:35 | 2023-02-10 | 2025-10-11 |
 | [Fascists Killed Yer Rock'N' Roll](https://open.spotify.com/track/5A0lCjxtn6HzuEfNWpNOBc) | [Elephant Stone](https://open.spotify.com/artist/47bokO26f4LIt4zaAlCQwo) | [Fascists Killed Yer Rock 'N' Roll](https://open.spotify.com/album/0TGpCN3D6yEfkkThsgkb9p) | 4:11 | 2026-06-19 | 2026-08-22 |
 | [Fatiguée](https://open.spotify.com/track/6p5wW2wyB77K43YAqTeIma) | [Jeanne Laforest](https://open.spotify.com/artist/22pR3J0Y0WNrj8gS0TSaHb) | [Puisque les heures nous manquent](https://open.spotify.com/album/0V3mQctTFlwTEASUWVmRek) | 3:21 | 2023-03-24 | 2023-08-19 |
+| [Faux pas](https://open.spotify.com/track/0apRxcHXK5AY8Ewp4eR9G3) | [lepato](https://open.spotify.com/artist/3qfYZ08eqfKf0qjyGdxuPL) | [Faux pas](https://open.spotify.com/album/2wVM54bHNfgQMslGr5zQAf) | 3:13 | 2026-12-11 |  |
 | [Femme\-Lady](https://open.spotify.com/track/1cYR2Ax5skQtU6RJngbfkH) | [Bibi Club](https://open.spotify.com/artist/3TcKgwcrTy4oLOQoEq3tGD) | [Le soleil et la mer](https://open.spotify.com/album/3U3IAHJIG9ofaeg6ZOud0s) | 3:33 | 2023-02-10 | 2024-05-11 |
 | [Ferrari](https://open.spotify.com/track/0rN69yHaCkPKCPAC1B7oy4) | [Thalia Rosaura](https://open.spotify.com/artist/5vuMOoIQLqoyIr4Mr8VeJZ) | [Para Ella](https://open.spotify.com/album/3e66JaKNGXyiLTFWNiwUS9) | 3:11 | 2026-09-18 | 2026-10-03 |
 | [Feu de forêt](https://open.spotify.com/track/7mVYp5DvhrOLm3cGg8mK8M) | [Chassepareil](https://open.spotify.com/artist/6yKVveIYmTnighfSb8E91u) | [Chicout](https://open.spotify.com/album/5jJZizjQO3LX5fDMGDymog) | 3:40 | 2023-02-10 | 2025-10-11 |
@@ -443,6 +444,7 @@
 | [merci la vie](https://open.spotify.com/track/10cdEg6FXk3Ncj1YRCLjAS) | [Aléatoire](https://open.spotify.com/artist/2JRumJlhEUldbSC3uUSnZI) | [merci la vie](https://open.spotify.com/album/0nNlOWs8MzEJT5bPa0JZjX) | 2:55 | 2026-08-28 | 2026-10-03 |
 | [Messie](https://open.spotify.com/track/6JMVUBNCmJm8ezhtkVxZEY) | [zouz](https://open.spotify.com/artist/7mjxrO1Me1ANeNOeAFXxzi) | [Messie](https://open.spotify.com/album/2iShXqWzIlmUbUFsjOB2kw) | 4:05 | 2024-05-10 | 2024-09-03 |
 | [Mikwetc](https://open.spotify.com/track/3daYKjZMOiV2ZYou1zHGXP) | [Laura Niquay](https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z) | [Nir Wactenama](https://open.spotify.com/album/3OdRlIQltc3XXbk4YhsKlB) | 4:05 | 2026-11-06 |  |
+| [Mile End](https://open.spotify.com/track/0tgvM5vOIPsOWnqNp9hYmT) | [ZEHD](https://open.spotify.com/artist/5NLjMu7RaXfk1Um3BHWOnS) | [Mile End](https://open.spotify.com/album/3NogJrb5pivb1BmTsU6MY3) | 2:06 | 2026-12-11 |  |
 | [Million Rats](https://open.spotify.com/track/3llooxIeqyhX3ySefkyrP3) | [distraction4ever](https://open.spotify.com/artist/7thbB90E6B9E50WqGJlcSh) | [Million Rats](https://open.spotify.com/album/3V1q7yanZrhK1Y0SFcDkmE) | 2:55 | 2026-02-27 | 2026-05-02 |
 | [Milquetoast](https://open.spotify.com/track/4dDV4PY0AMF9e9oRBsHla3) | [Hélène Barbier](https://open.spotify.com/artist/2b6PbrllP38ILGLTkdcrZz) | [Milquetoast](https://open.spotify.com/album/6b3lLjWwLRbksC0vHNG72T) | 2:20 | 2025-11-14 | 2026-02-21 |
 | [Mind in the Gutter](https://open.spotify.com/track/5fnRFygUlIdSf0grBkJT4l) | [Drucker](https://open.spotify.com/artist/5Zl9VaZUCcLF64614o1Zks) | [Mind in the Gutter](https://open.spotify.com/album/3nvdRckZ6CkpCpG5a0GWvG) | 2:59 | 2026-03-13 | 2026-04-04 |
@@ -523,7 +525,7 @@
 | [PERSONNE NE LE SAIT](https://open.spotify.com/track/196IGLLDKa3fzwQeVUNBZB) | [Halizé](https://open.spotify.com/artist/45xvTR0bFEpIdEUoh9QOyu) | [PERSONNE NE LE SAIT](https://open.spotify.com/album/0y4IAzgVlHEnLziXPKTNZg) | 4:07 | 2026-05-08 | 2026-05-30 |
 | [Personne proximité](https://open.spotify.com/track/7G13wfd0wZwJmsQKtqMAfx) | [CRABE](https://open.spotify.com/artist/7fOsYKtUW8t7EVXpohPmSv), [Hubert Lenoir](https://open.spotify.com/artist/0TZ8Slkdu2G6nobZiDsNEj) | [Visite du temple inné](https://open.spotify.com/album/4VXFe4n0b6ufCwbtIUxrMM) | 3:26 | 2023-12-08 | 2024-03-16 |
 | [Perséides](https://open.spotify.com/track/47xeKat4c1eZVSpVfEIqVS) | [Fleur de Peau](https://open.spotify.com/artist/6EoKem2HNXbpL23782Daoi) | [Parachute](https://open.spotify.com/album/7GAF0lfC9wJEkTWDB6qp3P) | 4:32 | 2026-06-05 | 2026-10-24 |
-| [Petcimote Ote](https://open.spotify.com/track/5mdKZOm9YtRGGMIsiRKmaJ) | [Laura Niquay](https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z) | [Petcimote Ote](https://open.spotify.com/album/6bdKzMFTr3D3kynLZLOhxu) | 3:43 | 2026-10-16 |  |
+| [Petcimote Ote](https://open.spotify.com/track/5mdKZOm9YtRGGMIsiRKmaJ) | [Laura Niquay](https://open.spotify.com/artist/0pl54zLEvzbyIPj7ork06z) | [Petcimote Ote](https://open.spotify.com/album/6bdKzMFTr3D3kynLZLOhxu) | 3:43 | 2026-10-16 | 2026-12-11 |
 | [Petit canari](https://open.spotify.com/track/300OkUCUMwKO8tNjoWORP0) | [Radiant Baby](https://open.spotify.com/artist/70NNRWCobCZaQUHWEsQtaM) | [Petit canari](https://open.spotify.com/album/1QiOn6KM23NyBfu4voBV1s) | 2:44 | 2023-09-08 | 2023-12-05 |
 | [Petit papillon blanc](https://open.spotify.com/track/6MN0IrzMfXcxq9SYL3SW8A) | [Moindre Mal](https://open.spotify.com/artist/30BtBeDtNxVUNJQtly9vFo) | [Petit papillon blanc](https://open.spotify.com/album/6SnLH2dX31iF172s9pylYf) | 2:22 | 2026-05-08 | 2026-06-06 |
 | [Peupliers](https://open.spotify.com/track/1CvXAfQiVuP7wdDK7O3xX1) | [Totalement Sublime](https://open.spotify.com/artist/1aeePX7Ou6mrvZYVUpk4OY) | [Peupliers](https://open.spotify.com/album/6Q4lWPh4rtQ4guPGOAFfpd) | 4:55 | 2023-09-29 | 2023-11-26 |
@@ -629,7 +631,7 @@
 | [Snowfall](https://open.spotify.com/track/4zw5xPwZiH3dlpFn0EzYMS) | [Serial Milk](https://open.spotify.com/artist/3KNmqpZPnc14FBQIaLgGla) | [Animal Disguise](https://open.spotify.com/album/3xV5VakGXMomm8BlpNcF3L) | 4:35 | 2026-05-01 | 2026-06-27 |
 | [So It Goes](https://open.spotify.com/track/12ryI6Y0cm3Icrj1Uyk56J) | [Family Man](https://open.spotify.com/artist/4CpA5E2uTlbIgUSrDQH9mB) | [So It Goes](https://open.spotify.com/album/7mjRiN5GruLWDkpZIwc5tC) | 2:52 | 2025-10-17 | 2025-11-22 |
 | [So Smart](https://open.spotify.com/track/5rV446j06aqas9T74HHBfE) | [Magi Merlin](https://open.spotify.com/artist/6uOvQgcFOmdzhunx7n83J2) | [So Smart](https://open.spotify.com/album/2kiDQxItZBO8QSLZqH6euQ) | 2:49 | 2026-05-08 | 2026-11-19 |
-| [Sofort, Si Fort](https://open.spotify.com/track/20P2z18pce5v5wPLtSYEfb) | [Yoo Doo Right](https://open.spotify.com/artist/2pVonF82aN2ttqFHsynVeW) | [Sofort, Si Fort](https://open.spotify.com/album/33GOfl5Ketn68EijWcLkFe) | 4:53 | 2026-09-25 |  |
+| [Sofort, Si Fort](https://open.spotify.com/track/20P2z18pce5v5wPLtSYEfb) | [Yoo Doo Right](https://open.spotify.com/artist/2pVonF82aN2ttqFHsynVeW) | [Sofort, Si Fort](https://open.spotify.com/album/33GOfl5Ketn68EijWcLkFe) | 4:53 | 2026-09-25 | 2026-12-11 |
 | [Soleil](https://open.spotify.com/track/75uP9bwpxidn9hSIBGfzG9) | [Antoine Corriveau](https://open.spotify.com/artist/2tX8NpOL2NjLZ1AqRDxQak) | [Soleil](https://open.spotify.com/album/7CUa6VocVNePJHKTSLdruZ) | 4:14 | 2026-08-21 |  |
 | [Soleil](https://open.spotify.com/track/1QhluUqz8RTvwcS3q1Tr9u) | [Mitaine](https://open.spotify.com/artist/1s9j0ssQIxeERJx6yVjb0d) | [Soleil](https://open.spotify.com/album/2iFKxNiTzvrJgdPIqV77Nw) | 3:28 | 2026-05-22 | 2026-07-04 |
 | [Soleil](https://open.spotify.com/track/65Ls0sroscrlK2RBlF9HXZ) | [Peter Peter](https://open.spotify.com/artist/52NQGJWKvdWMbKxThs2fNC) | [Éther](https://open.spotify.com/album/1n2uhtZob0c4Zq6Xvixb5A) | 6:29 | 2025-12-19 | 2026-03-21 |
@@ -656,6 +658,7 @@
 | [Surf Jesus Surf](https://open.spotify.com/track/3cpBoQaaw3TBoVwesCtfgg) | [Les Fleurs du Tapis](https://open.spotify.com/artist/1VfCqO58maY8khcq1Ul404) | [Surf Jesus Surf](https://open.spotify.com/album/6zZDvqLw0pKBpHxoBCJwgl) | 3:25 | 2026-08-14 | 2026-09-26 |
 | [Sweet montérégie](https://open.spotify.com/track/5cdHmyc2mbTB7Dzaj3Dsbw) | [Alex Burger](https://open.spotify.com/artist/03jYzuKwvEWujYj8iVtUo7) | [Sweet Montérégie](https://open.spotify.com/album/5J54uEsmf08ml6uDxOUxU3) | 3:49 | 2023-10-27 | 2024-04-19 |
 | [Sweet Montérégie](https://open.spotify.com/track/622Po4YytbjATQ1B9J6xid) | [Alex Burger](https://open.spotify.com/artist/03jYzuKwvEWujYj8iVtUo7) | [Sweet Montérégie](https://open.spotify.com/album/62dJ6IUek4cuNPKhgYRaIr) | 3:49 | 2023-02-10 | 2023-08-03 |
+| [sweet winter](https://open.spotify.com/track/3JqPVyOdI6oX3dxPmlM6al) | [worry](https://open.spotify.com/artist/69HyPNP7JNtJjVwqYBNDVM) | [Positive Memory](https://open.spotify.com/album/3NaavDXyrajH2WHEpowdAe) | 2:59 | 2026-12-11 |  |
 | [SWITCH](https://open.spotify.com/track/4LoQfMFStpm7xJF0mnDACm) | [Fyore](https://open.spotify.com/artist/1ujcXZpfDvq6knAHC6ouDk) | [SWITCH](https://open.spotify.com/album/1mMfN5sCLOShAoVVSJPyYv) | 2:53 | 2026-09-11 | 2026-09-26 |
 | [Súper Normal](https://open.spotify.com/track/1mIA0Ch3k9xp3PoGiwhZ9p) | [We Are Wolves](https://open.spotify.com/artist/1Mt6gJbSKbLoSXWbgb44LW) | [Súper Normal](https://open.spotify.com/album/2UQwcCIqEvHfokOVazqo1v) | 4:05 | 2024-07-19 | 2024-09-21 |
 | [Ta yeule, toute va ben](https://open.spotify.com/track/2WSaDhLKwesu1YFWdFoB5u) | [FUUDGE](https://open.spotify.com/artist/5VeX5PycbdHZmYuTqYGUbi) | [Ta yeule, toute va ben](https://open.spotify.com/album/7czM4O7ElmQ8WOCrav1Vxf) | 2:24 | 2023-02-10 | 2023-03-25 |

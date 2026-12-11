@@ -2,7 +2,7 @@
 
 ### [Coupé Décalé](https://open.spotify.com/playlist/37i9dQZF1DX0z1epx5KTtS)
 
-> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : KOMMANDER SAMO
+> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : Rémy Adan
 
 330 songs - 17 hr 43 min
 
@@ -241,7 +241,7 @@
 | [OLUWA OSHE](https://open.spotify.com/track/0ocKa3ZwyFVGfm2pb1xaUc) | [Mike Alabi](https://open.spotify.com/artist/6oWQR8FVaUVuvDITh8AIwM), [Bebi Philip](https://open.spotify.com/artist/4DPAkF8h2JInYO0wOLQhRt) | [OLUWA OSHE](https://open.spotify.com/album/5sQZ8G7IXc9SkjdgOuAikB) | 3:41 | 2022-11-24 | 2023-03-10 |
 | [OMPUP](https://open.spotify.com/track/4hpJebPFK6wogLTC4MzJQT) | [Shado Chris](https://open.spotify.com/artist/1Cy58GZRk3TYmX0pb6pExg), [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4) | [OMPUP](https://open.spotify.com/album/7tEDFdqTJTVI1fZi9x54rM) | 3:25 | 2026-11-19 |  |
 | [On a pris balle](https://open.spotify.com/track/3VqaDBt6C9pNns6didf0QM) | [Didi B](https://open.spotify.com/artist/2FwWGogJ04HZdALWeMxZA4) | [On a pris balle](https://open.spotify.com/album/5m5yg13KGziSTHUsOpuBOo) | 3:47 | 2022-05-05 | 2023-06-09 |
-| [On cherche](https://open.spotify.com/track/3JbKyQ1ebDGbl4drpUiR33) | [Momo Hayek](https://open.spotify.com/artist/1oP2Sl67EVqRA4Khgriski), [Azazou Satelite](https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV), [La Team Gbozon](https://open.spotify.com/artist/35mGvtGQqhlBOQV0UlvgrC) | [On cherche](https://open.spotify.com/album/66ZRr2721oUC72HVNvIzIR) | 2:54 | 2026-07-02 |  |
+| [On cherche](https://open.spotify.com/track/3JbKyQ1ebDGbl4drpUiR33) | [Momo Hayek](https://open.spotify.com/artist/1oP2Sl67EVqRA4Khgriski), [Azazou Satelite](https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV), [La Team Gbozon](https://open.spotify.com/artist/35mGvtGQqhlBOQV0UlvgrC) | [On cherche](https://open.spotify.com/album/66ZRr2721oUC72HVNvIzIR) | 2:54 | 2026-07-02 | 2026-12-11 |
 | [ON EST EN CHÉKÉTÉ](https://open.spotify.com/track/4jLmG7pmRcLMsPjBVaXkMo) | [Arii](https://open.spotify.com/artist/62QwKcRFb9gwWH5YsUTY5N), [Toto le Banzou](https://open.spotify.com/artist/6biltZdfZXfwvPkrKQItmh), [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [ON EST EN CHÉKÉTÉ](https://open.spotify.com/album/4bSKhPMBMCrIBYWh9GRn5Z) | 2:34 | 2026-01-08 | 2026-04-10 |
 | [On Est Puissant](https://open.spotify.com/track/4mWZwZ51xakJxKs9sMbASX) | [Revolution](https://open.spotify.com/artist/599jagD7OBej5DjDC24Ext) | [On Est Puissant](https://open.spotify.com/album/6uCH7SU24RiZ1qIlkdsTOO) | 3:25 | 2023-09-07 | 2024-05-24 |
 | [On me guette](https://open.spotify.com/track/7bKZl8qe0BnKh7rchIRSgt) | [Anaconda 512](https://open.spotify.com/artist/26taS43MiYz1bsD7q1QKQ9) | [On me guette](https://open.spotify.com/album/3ZHGhTQS1hYrIYQTeyxDu1) | 3:58 | 2023-04-06 | 2023-08-25 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8pdK1PVpBQz.md) - [plain]
 
 > Our Editors' picks of the best independent songs of 2026\. Cover: Swapmeet
 
-[Spotify](https://open.spotify.com/user/spotify) - 32,405 likes - 50 songs - 2 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 32,437 likes - 50 songs - 2 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8pdK1PVpBQz.md) - [plain]
 | 49 | [Live It Up](https://open.spotify.com/track/4YKFaF2UFhYsiux2bB3RzV) | [44kyn](https://open.spotify.com/artist/68ETx2aX1X2boJONo8nRRW), [RENÉE](https://open.spotify.com/artist/7qExp8NsfjVu3Kp4YVGGGD) | [Live It Up](https://open.spotify.com/album/5miIzlgPGeL2fHn7qfkVoE) | 3:31 |
 | 50 | [Overstimulation](https://open.spotify.com/track/4TalMAISBeuezixiWJQ0fe) | [Normal Pleasure](https://open.spotify.com/artist/4khBCYLWyHyGoOpkAoJkyI) | [Overstimulation](https://open.spotify.com/album/0OqxCcvKl3ZZ0hmvkbc3b8) | 3:26 |
 
-Snapshot ID: `AAAAANb/JwfOpyMhUXjJQkgpkAoa5xb+`
+Snapshot ID: `AAAAAHjETKK/9rHjkkjLfoQNmYn3MImh`

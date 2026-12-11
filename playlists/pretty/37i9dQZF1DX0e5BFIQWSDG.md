@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 
 > Οι μεγαλύτερες επιτυχίες του σήμερα και του αύριο, επιλεγμένες από την ομάδα μας\. Εξώφυλλο: TOQUEL, FLY LO
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,213 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,199 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0e5BFIQWSDG.md) - [plain]
 | 49 | [BTF](https://open.spotify.com/track/2rvf9qEEw2CCR5juZU1TGN) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN) | [BTF](https://open.spotify.com/album/46MhiVqO9KAeaagW2qanjt) | 3:39 |
 | 50 | [Paris](https://open.spotify.com/track/6ZRoikFxCekpUFknCO0HFB) | [Merko](https://open.spotify.com/artist/3NBuryo6MsorZpU4VRpHOJ), [Spize](https://open.spotify.com/artist/35k7GJlhaFK7qHpOJ1JWbm) | [Paris](https://open.spotify.com/album/0YQNRWc1QiFrDZLdOLozjE) | 2:46 |
 
-Snapshot ID: `AAAAAHUvXjRqakq5vdkUgJQQn1cXXcW7`
+Snapshot ID: `AAAAAJr9f9UGikda/0+F8kciTa46To1C`

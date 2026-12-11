@@ -4,7 +4,7 @@
 
 > This year's new country holiday songs! Cover: Ashley Cooke
 
-334 songs - 17 hr 55 min
+338 songs - 18 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -62,6 +62,7 @@
 | [Christmas Is](https://open.spotify.com/track/3bevuid8HsXwCo3RIzJv0Y) | [MaRynn Taylor](https://open.spotify.com/artist/40oKC5KWScA0TPIiKAofI8) | [Christmas Is](https://open.spotify.com/album/6vsBjtv7f5laIdOB6NNUcM) | 2:55 | 2024-11-01 | 2025-11-08 |
 | [Christmas Isn't Christmas](https://open.spotify.com/track/0pRknaXkPSLsmmkXZz8G0P) | [Michael Bolton](https://open.spotify.com/artist/6YHEMoNPbcheiWS2haGzkn), [Mickey Guyton](https://open.spotify.com/artist/6nfN5B7Jmi853SHa9106Hz) | [Christmas Isn't Christmas](https://open.spotify.com/album/0AGOmWdA3YPhNrKy4GUP3h) | 3:12 | 2023-11-24 | 2024-10-19 |
 | [Christmas Just Us Two](https://open.spotify.com/track/4w9aTg5zBHjUk6BjARqBOZ) | [Morgan Myles](https://open.spotify.com/artist/5n29LsxgPUhW67Z8aPoas5), [Sam Morrow](https://open.spotify.com/artist/5fHiDVbd5c6LzxbjRO8ZZs) | [Christmas Just Us Two](https://open.spotify.com/album/32RZKD131KvRFVbT48URUx) | 3:54 | 2023-11-24 | 2024-10-19 |
+| [Christmas Kiss](https://open.spotify.com/track/5zfm8yZin08LaogAge74O7) | [Annie Bosko](https://open.spotify.com/artist/1hBOguBu3xMBQzVEAzUeym) | [Christmas Kiss](https://open.spotify.com/album/4sg9xt4sTujO7r3U4YLb37) | 3:02 | 2026-12-11 |  |
 | [Christmas Kisses](https://open.spotify.com/track/65C5qFME49TCZPN3HFo0O3) | [Meghan Patrick](https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ), [Mitchell Tenpenny](https://open.spotify.com/artist/1p6CdzJRoicjRcSdWoB9Qc) | [Best Part of Christmas](https://open.spotify.com/album/2zrrVLiRfaN0JolzhjF9qh) | 3:17 | 2026-11-13 |  |
 | [Christmas List](https://open.spotify.com/track/67V2i0ZWDs0yJK3t0VwntH) | [Morgan Wade](https://open.spotify.com/artist/4eYE8Z6cfEHEdG22lTyucP) | [Christmas List](https://open.spotify.com/album/3wQIW2YfCu0PnzlaEo2Dxp) | 3:35 | 2026-11-13 |  |
 | [Christmas Love Song](https://open.spotify.com/track/61SGMhIsoJeJ1GPwsKJqUI) | [Willie Nelson](https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3) | [Christmas Love Song](https://open.spotify.com/album/3zVdf3OfUUjvxKdHcedawh) | 3:08 | 2025-10-24 | 2026-11-14 |
@@ -119,6 +120,7 @@
 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/0sWdvAS5A2CP2rCHEBe45J) | [Walker Hayes](https://open.spotify.com/artist/7sKxqpSqbIzphAKAhrqvlf) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/7Aot2bMAZtbbNU1PF8l8kB) | 3:27 | 2024-10-25 | 2025-11-08 |
 | [Have Yourself A Merry Little Christmas \- Acoustic](https://open.spotify.com/track/3Epks6QVfrlFZ0FjuGolSE) | [Caylee Hammack](https://open.spotify.com/artist/1ok6sI97SuTRNc7Hjj7Uj9) | [Have Yourself A Merry Little Christmas \(Acoustic\)](https://open.spotify.com/album/4c8eSrDcABmCTIwLOmGSpS) | 2:22 | 2025-12-05 | 2026-11-14 |
 | [Heart of the Holidays](https://open.spotify.com/track/5NmtWJfouVfDFGJUnhmjnl) | [Tenille Townes](https://open.spotify.com/artist/3TyeX0lk4B7k56ukfzEE0z) | [Heart of the Holidays](https://open.spotify.com/album/3l7pTfUOeqLC8qFaZ81uFm) | 2:56 | 2025-11-21 | 2026-11-14 |
+| [Here Come The Bells](https://open.spotify.com/track/74o7o05w1VvG9CiHZqp7Eo) | [Bella McCormick](https://open.spotify.com/artist/6MYu3VvEg9j6wLvLtxwgEr) | [Here Come The Bells](https://open.spotify.com/album/5JJUPzq8TbUi0sO4HU7Hsi) | 3:29 | 2026-12-11 |  |
 | [Hey Mrs Claus](https://open.spotify.com/track/7lBJWiIb2xleKBPBYOaApu) | [Lil Man J](https://open.spotify.com/artist/5zfsO7xEsAQylcNrIdKm9H) | [Hey Mrs Claus](https://open.spotify.com/album/3uTldWxsHatM0V8UiP8HJp) | 3:20 | 2024-11-15 | 2025-11-08 |
 | [Holiday Hoedown](https://open.spotify.com/track/04MgJSAXfX3yBvDqJFGhi6) | [American Authors](https://open.spotify.com/artist/0MlOPi3zIDMVrfA9R04Fe3) | [Favorite Time of the Year](https://open.spotify.com/album/1UbTyupZD7dSqKPk2ClqFd) | 2:34 | 2025-11-07 | 2026-11-14 |
 | [Holiday Honky Tonk](https://open.spotify.com/track/4T38YuftrkVsVIL9TF79ct) | [Kinsley](https://open.spotify.com/artist/7I1gwssPVIVURZ2EaBt2hU) | [Holiday Honky Tonk](https://open.spotify.com/album/1mAEbpz2c2c39y1gD3i11d) | 2:47 | 2026-11-06 |  |
@@ -197,6 +199,7 @@
 | [Maybe This Christmas](https://open.spotify.com/track/3oef7EIlHHOXYIM1OMQAaH) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3), [Carly Pearce](https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72) | [Maybe This Christmas](https://open.spotify.com/album/1qf65cYlsoY4AcGXW5a2k6) | 3:28 | 2024-11-22 | 2025-11-08 |
 | [Meet Me Under The Mistletoe](https://open.spotify.com/track/2NnCcY7h7IraxIxUn5b4mF) | [Tyla Rodrigues](https://open.spotify.com/artist/5SwnYxaLFxCb2LQ7Kl7JAV) | [Meet Me Under The Mistletoe](https://open.spotify.com/album/3YlcU7fCvOG14TXxmEpySO) | 2:47 | 2026-11-13 |  |
 | [Merry Christmas \(Welcome to the Family\)](https://open.spotify.com/track/3aHc7HHDB2HXk3N76TgCH2) | [Brett Eldredge](https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz) | [Merry Christmas \(Welcome to the Family\)](https://open.spotify.com/album/0E0pHnydub2gfVIUr8Cyi3) | 4:33 | 2024-09-27 | 2025-11-08 |
+| [Merry Christmas Baby](https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT) | [Corey Kent](https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc) | [Merry Christmas Baby](https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX) | 3:42 | 2026-12-11 |  |
 | [Merry Christmas, Baby](https://open.spotify.com/track/1zi1Jt9ht2YK1x1hjZSiHl) | [Morgan Wade](https://open.spotify.com/artist/4eYE8Z6cfEHEdG22lTyucP) | [Christmas In My Dreams](https://open.spotify.com/album/5cjyMtgKnvsGQv731exAGK) | 4:33 | 2025-11-28 | 2026-11-14 |
 | [Merry Christmas, Valentine](https://open.spotify.com/track/7sTZA6F0aJDXfQpCSnQ792) | [Trisha Yearwood](https://open.spotify.com/artist/3XlIhgydjvC4EniPFZT20j), [Garth Brooks](https://open.spotify.com/artist/4BclNkZtAUq1YrYNzye3N7) | [Merry Christmas, Valentine](https://open.spotify.com/album/7KQOlFUWcwgrUvm1JuloPA) | 3:15 | 2025-11-07 | 2026-11-14 |
 | [Merry Married Christmas](https://open.spotify.com/track/0JHDZuiXqm0fTbKfd89Qvy) | [Smithfield](https://open.spotify.com/artist/1aPmWgDU4JXEWg1d2BwH5M) | [Merry Married Christmas](https://open.spotify.com/album/09eHJ6n2lcPWnJMnHkY8VK) | 3:04 | 2024-11-15 | 2025-11-08 |
@@ -252,6 +255,7 @@
 | [Santa Baby](https://open.spotify.com/track/5ajQCyeRSRwqxByzJDsQg0) | [Harper Grace](https://open.spotify.com/artist/0iFBiDNiS0JpYjIrj2lsA5) | [Santa Baby](https://open.spotify.com/album/4iQUCVTTNj7oBflckNBBq3) | 3:22 | 2023-11-24 | 2024-10-19 |
 | [Santa Baby](https://open.spotify.com/track/3LfPVi8JOZw7YNh42fJVxq) | [Julia Cole](https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene) | [Santa Baby](https://open.spotify.com/album/1skf19zqxEck9HzJfei6TW) | 2:53 | 2023-11-24 | 2024-10-19 |
 | [Santa Baby](https://open.spotify.com/track/6O9o9QoIze9LVqQBYHXvg8) | [Just Jayne](https://open.spotify.com/artist/1ru5TgKifGAHTGB5mr4OxE) | [Jayne Christmas](https://open.spotify.com/album/3i0Sqvoxqe3gd8gO82rBxM) | 2:55 | 2026-11-13 |  |
+| [Santa Baby](https://open.spotify.com/track/3Kp6zWhKl1JpHKhdYVCFei) | [Karley Scott Collins](https://open.spotify.com/artist/3bJlfqqO9pIrMvDuvvnGaF) | [Santa Baby](https://open.spotify.com/album/4WmX1g6DEP3gIBdJsAcsMz) | 3:09 | 2026-12-11 |  |
 | [Santa Claus Baby](https://open.spotify.com/track/6ObxEgUlJfq4kt0Sr8E3aU) | [Jill Johnson](https://open.spotify.com/artist/2aaGbpl5Y2ykZsNFZM6ofw) | [Santa Claus Baby](https://open.spotify.com/album/5omeVFQaBfPCzVet2Brg5u) | 2:31 | 2023-12-22 | 2024-10-19 |
 | [Santa Claus Is Comin' To Town](https://open.spotify.com/track/2fSJL4jfb6AKz0eDvVn1M1) | [Parker McCollum](https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ) | [Santa Claus Is Comin' To Town](https://open.spotify.com/album/5rMSqfOfN6y8AQK3hwjbCO) | 2:31 | 2026-11-13 |  |
 | [Santa Claus Must Be A Cowboy](https://open.spotify.com/track/12a3z1bCyb9RE0ycK3prsR) | [Sam Stoane](https://open.spotify.com/artist/1UbbQqh0t5CzE0lz02iNTg) | [Santa Claus Must Be A Cowboy](https://open.spotify.com/album/5XptOcTbAVzr7bTCBCuBps) | 2:40 | 2024-11-22 | 2025-11-08 |

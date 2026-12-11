@@ -504,7 +504,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 124545,
       "name": "A FELP SOTT A FELP SOTT A FELP SOTT A FELP",
       "url": "https://open.spotify.com/track/6s1V17sCdhorrmeA2dOv6E"
@@ -1104,7 +1104,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160000,
       "name": "ARIA",
       "url": "https://open.spotify.com/track/5Ir2Cy3XcGiRbO1Tvh5Byz"
@@ -1532,6 +1532,24 @@
       "duration_ms": 165440,
       "name": "BEE",
       "url": "https://open.spotify.com/track/4ZTlsr3kmSylBKSTP7f2oR"
+    },
+    {
+      "album": {
+        "name": "BELEN",
+        "url": "https://open.spotify.com/album/3dEna3Rt1GhBDZiXN2RULL"
+      },
+      "artists": [
+        {
+          "name": "Lefar",
+          "url": "https://open.spotify.com/artist/6SNUCXTHmzFQayw62hSCcV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155294,
+      "name": "BELEN",
+      "url": "https://open.spotify.com/track/3B8bteEUUN1z9yrckPsmEp"
     },
     {
       "album": {
@@ -2349,6 +2367,28 @@
     },
     {
       "album": {
+        "name": "CELL&CELL",
+        "url": "https://open.spotify.com/album/2joqDrxIOiHjFnyODLr3gu"
+      },
+      "artists": [
+        {
+          "name": "Im Envy",
+          "url": "https://open.spotify.com/artist/7ytMeRTs8xzSNOEOLnwEm7"
+        },
+        {
+          "name": "Machu",
+          "url": "https://open.spotify.com/artist/0m1MFLQmJEzI4UJJz3kM60"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140645,
+      "name": "CELL&CELL",
+      "url": "https://open.spotify.com/track/1t8YMyi6xefCNn21hVjL5G"
+    },
+    {
+      "album": {
         "name": "CH CAGN?",
         "url": "https://open.spotify.com/album/4PksCZU5Up3Cihdhjr8Kgg"
       },
@@ -2930,7 +2970,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171763,
       "name": "COLPA MIA",
       "url": "https://open.spotify.com/track/1E3qz7Dq6OJa2bSYJV2lIi"
@@ -3934,7 +3974,7 @@
       ],
       "date_added": "2024-05-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155493,
       "name": "EL PIBE DE ORO",
       "url": "https://open.spotify.com/track/2bkz0YDgPTNOto5OhskjbS"
@@ -5285,6 +5325,24 @@
     },
     {
       "album": {
+        "name": "Heidi",
+        "url": "https://open.spotify.com/album/6GvsGdBs1hWMv0lEocA8qz"
+      },
+      "artists": [
+        {
+          "name": "R3versal",
+          "url": "https://open.spotify.com/artist/3ynBgWFlyMRwLE5JnAAfFP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110264,
+      "name": "Heidi",
+      "url": "https://open.spotify.com/track/7hfo9mgd572z6JXb3OC6rV"
+    },
+    {
+      "album": {
         "name": "IL CORAGGIO DEI BAMBINI - ATTO II",
         "url": "https://open.spotify.com/album/0aGXQkS5LTFhYswwXJ8vJ6"
       },
@@ -5897,6 +5955,36 @@
     },
     {
       "album": {
+        "name": "KELLY (feat. Le-one, RRARI DAL TACCO, Dipinto)",
+        "url": "https://open.spotify.com/album/3rerZ6Xbp2EYcl2foELWKL"
+      },
+      "artists": [
+        {
+          "name": "POISON",
+          "url": "https://open.spotify.com/artist/2jnjbAYKylrmBMCFZE0OCK"
+        },
+        {
+          "name": "Le-one",
+          "url": "https://open.spotify.com/artist/5Otk4eRecMMbC5YR4Iliou"
+        },
+        {
+          "name": "RRARI DAL TACCO",
+          "url": "https://open.spotify.com/artist/30fnIb0InCgAp2IPY17nqd"
+        },
+        {
+          "name": "Dipinto",
+          "url": "https://open.spotify.com/artist/26toJml6wSdf58ZgNG0ci9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208000,
+      "name": "KELLY (feat. Le-one, RRARI DAL TACCO, Dipinto)",
+      "url": "https://open.spotify.com/track/2ZBPl1BQrgHMsAKqzGaJk9"
+    },
+    {
+      "album": {
         "name": "Kiss (feat. Luch\u00e8)",
         "url": "https://open.spotify.com/album/12378C6fIxDBRaMJcaJptW"
       },
@@ -6090,7 +6178,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 199000,
       "name": "La Citt\u00e0 Che Non Dorme",
       "url": "https://open.spotify.com/track/1ozjQUzvRmUPoSiWok3esq"
@@ -9073,6 +9161,32 @@
     },
     {
       "album": {
+        "name": "O'Player",
+        "url": "https://open.spotify.com/album/23YcY8VeKoNMu2NtUqex4Q"
+      },
+      "artists": [
+        {
+          "name": "Kepa",
+          "url": "https://open.spotify.com/artist/0STOPxbjhPEECpskdc6Qjg"
+        },
+        {
+          "name": "Manuel Erry",
+          "url": "https://open.spotify.com/artist/3EuxW7IEIQFkxTKHSq8ETH"
+        },
+        {
+          "name": "1petrvx",
+          "url": "https://open.spotify.com/artist/2YMysFfMKpoj7S6trUUXe9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137952,
+      "name": "O'Player",
+      "url": "https://open.spotify.com/track/6lZlvzQElRtnlA72HmQIPt"
+    },
+    {
+      "album": {
         "name": "O'Sistem",
         "url": "https://open.spotify.com/album/4jz6bKLP1EPbzA0qZsYMa9"
       },
@@ -11187,6 +11301,28 @@
     },
     {
       "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Geolier",
+          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209361,
+      "name": "RIONE (feat. Geolier)",
+      "url": "https://open.spotify.com/track/00GbL4UEayvTmuRviSuQ2h"
+    },
+    {
+      "album": {
         "name": "TUTTO \u00c8 POSSIBILE - ATTO II",
         "url": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
       },
@@ -11674,7 +11810,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 128888,
       "name": "SATOSHI (feat. Yung Snapp)",
       "url": "https://open.spotify.com/track/0wFCXLqWEDOiwXzBN8Glgx"

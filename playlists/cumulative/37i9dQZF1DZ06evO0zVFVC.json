@@ -366,7 +366,7 @@
       ],
       "date_added": "2022-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2022-09-11",
+      "date_removed": null,
       "duration_ms": 227332,
       "name": "Deadweight",
       "url": "https://open.spotify.com/track/3sLTYZzLqbV0sY9NnqL3tU"
@@ -492,7 +492,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 134551,
       "name": "Drums of War - Live at the Sydney Opera House",
       "url": "https://open.spotify.com/track/69hjUTfuNXqXob9T8wsEmN"
@@ -514,6 +514,24 @@
       "duration_ms": 192865,
       "name": "Dying To Believe",
       "url": "https://open.spotify.com/track/7pJoK4OQGGlTF5z7QLAFSc"
+    },
+    {
+      "album": {
+        "name": "Horizons (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4GnybptVxP8FoxVfnSjMqM"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155013,
+      "name": "Feed Them to the Pigs",
+      "url": "https://open.spotify.com/track/6LIbQIlw1duibkEMrvkGy9"
     },
     {
       "album": {
@@ -748,10 +766,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 248453,
       "name": "Home Is For The Heartless",
       "url": "https://open.spotify.com/track/2mvi7qtDNLuh25oOcHVEOk"
+    },
+    {
+      "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277523,
+      "name": "Home Is for the Heartless - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/7ztAX8XvG1etZbL2j5oIwT"
     },
     {
       "album": {
@@ -766,10 +802,28 @@
       ],
       "date_added": "2022-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 339000,
       "name": "Horizons",
       "url": "https://open.spotify.com/track/2i5lnmaZ9tB8pom8Br4KS5"
+    },
+    {
+      "album": {
+        "name": "HOME (Live at the Sydney Opera House)",
+        "url": "https://open.spotify.com/album/47u2O1RD1xul2RmaencR3A"
+      },
+      "artists": [
+        {
+          "name": "Parkway Drive",
+          "url": "https://open.spotify.com/artist/159qqlGwzE04xyqpfAwRLo"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 415687,
+      "name": "Horizons - Live at the Sydney Opera House",
+      "url": "https://open.spotify.com/track/4XZEZAJcsHfz9SmRzK6Ser"
     },
     {
       "album": {
@@ -1036,7 +1090,7 @@
       ],
       "date_added": "2022-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169960,
       "name": "Old Ghost / New Regrets",
       "url": "https://open.spotify.com/track/0sSweTCEPskCfVx1hmiGiw"

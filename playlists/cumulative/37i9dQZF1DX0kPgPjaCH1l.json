@@ -3113,6 +3113,28 @@
     },
     {
       "album": {
+        "name": "PRESSURE $$$",
+        "url": "https://open.spotify.com/album/2Vld9Ljx03xCOaGxh5ndhE"
+      },
+      "artists": [
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+        },
+        {
+          "name": "JAE5",
+          "url": "https://open.spotify.com/artist/3NbqBIc16CNAe5nYSmHR3p"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189675,
+      "name": "PRESSURE $$$",
+      "url": "https://open.spotify.com/track/4O3Z7v8y4OF3Zsk54kUV4i"
+    },
+    {
+      "album": {
         "name": "Pressure, Pt.2",
         "url": "https://open.spotify.com/album/7JGxxRfF3lQVfP8nrpkUUC"
       },
@@ -3430,7 +3452,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158400,
       "name": "SHON PE (Count Your Money)",
       "url": "https://open.spotify.com/track/5OdN5ofCYSeGbqeYkXhqEN"

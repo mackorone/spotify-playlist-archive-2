@@ -1,12 +1,12 @@
 {
   "description": "Piano music for fall vibes and autumnal moods.",
-  "num_followers": 89722,
+  "num_followers": 89718,
   "original_name": "Autumn Piano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFrjdezp7extnZyrYJweRWLVzfQ6",
+  "snapshot_id": "AAAAAKLr30Ze/omspXJ4txYwENKd+dkS",
   "tracks": [
     {
       "added_at": "2026-12-04 10:23:14",
@@ -27,22 +27,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "invisible grace",
-        "url": "https://open.spotify.com/album/76H71qIvsrDgdCM8fNlOPL"
-      },
-      "artists": [
-        {
-          "name": "our distant worlds",
-          "url": "https://open.spotify.com/artist/4fMFhhP8Sqi3WWiaoOm5QT"
-        }
-      ],
-      "duration_ms": 167124,
-      "name": "invisible grace",
-      "url": "https://open.spotify.com/track/6L1TN7HFt94qtFC1vJw7Rr"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Veloura",
         "url": "https://open.spotify.com/album/18pNyU9wkPCB0P4AuTmIvG"
       },
@@ -55,6 +39,22 @@
       "duration_ms": 146718,
       "name": "Veloura",
       "url": "https://open.spotify.com/track/3LkQZrx4ozjCE1RxHON6Bc"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "invisible grace",
+        "url": "https://open.spotify.com/album/76H71qIvsrDgdCM8fNlOPL"
+      },
+      "artists": [
+        {
+          "name": "our distant worlds",
+          "url": "https://open.spotify.com/artist/4fMFhhP8Sqi3WWiaoOm5QT"
+        }
+      ],
+      "duration_ms": 167124,
+      "name": "invisible grace",
+      "url": "https://open.spotify.com/track/6L1TN7HFt94qtFC1vJw7Rr"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -283,22 +283,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Symbios",
-        "url": "https://open.spotify.com/album/2GpcAcNttDQAU3wXWgEEHE"
-      },
-      "artists": [
-        {
-          "name": "Ever So Blue",
-          "url": "https://open.spotify.com/artist/6LwcYWG1molG0KW2xwnPd2"
-        }
-      ],
-      "duration_ms": 173161,
-      "name": "Symbios",
-      "url": "https://open.spotify.com/track/36QUkXZd5QuCItDvIPSbH0"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "The Relaxing Gem",
         "url": "https://open.spotify.com/album/6LM72L5zfSMbFq0LtG3HRs"
       },
@@ -315,6 +299,22 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
+        "name": "Symbios",
+        "url": "https://open.spotify.com/album/2GpcAcNttDQAU3wXWgEEHE"
+      },
+      "artists": [
+        {
+          "name": "Ever So Blue",
+          "url": "https://open.spotify.com/artist/6LwcYWG1molG0KW2xwnPd2"
+        }
+      ],
+      "duration_ms": 173161,
+      "name": "Symbios",
+      "url": "https://open.spotify.com/track/36QUkXZd5QuCItDvIPSbH0"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
         "name": "Glimmer",
         "url": "https://open.spotify.com/album/5NwEhz0nDDaEQEBmLXvmLR"
       },
@@ -327,22 +327,6 @@
       "duration_ms": 192291,
       "name": "Glimmer",
       "url": "https://open.spotify.com/track/4gZbGwcZ7FJnRPtGkluln8"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
-        "name": "Home Beyond The Stars",
-        "url": "https://open.spotify.com/album/1EkZf87J7ga4GSU5sT9eX1"
-      },
-      "artists": [
-        {
-          "name": "Isidorus",
-          "url": "https://open.spotify.com/artist/1XvelV0uWSMLWWE5VQHbOO"
-        }
-      ],
-      "duration_ms": 141298,
-      "name": "Home Beyond The Stars",
-      "url": "https://open.spotify.com/track/2pwAMyYNW1jLjgnGXRSpzR"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -375,6 +359,22 @@
       "duration_ms": 162116,
       "name": "Time Is a River",
       "url": "https://open.spotify.com/track/6V2bLU0kshksarML59YS4U"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "Home Beyond The Stars",
+        "url": "https://open.spotify.com/album/1EkZf87J7ga4GSU5sT9eX1"
+      },
+      "artists": [
+        {
+          "name": "Isidorus",
+          "url": "https://open.spotify.com/artist/1XvelV0uWSMLWWE5VQHbOO"
+        }
+      ],
+      "duration_ms": 141298,
+      "name": "Home Beyond The Stars",
+      "url": "https://open.spotify.com/track/2pwAMyYNW1jLjgnGXRSpzR"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -427,22 +427,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "The Opening",
-        "url": "https://open.spotify.com/album/0bsAKVLQlW0IpVYZtOmCxb"
-      },
-      "artists": [
-        {
-          "name": "M\u00f3ret Labino",
-          "url": "https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP"
-        }
-      ],
-      "duration_ms": 140558,
-      "name": "The Opening",
-      "url": "https://open.spotify.com/track/5usmLdjDelMj2inEm5MmAP"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Quiet Steps",
         "url": "https://open.spotify.com/album/5MvMdWhiBnZj815YxnQvqP"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 166535,
       "name": "Quiet Steps",
       "url": "https://open.spotify.com/track/7hYeMmEdabacQXrhNvnJJK"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "The Opening",
+        "url": "https://open.spotify.com/album/0bsAKVLQlW0IpVYZtOmCxb"
+      },
+      "artists": [
+        {
+          "name": "M\u00f3ret Labino",
+          "url": "https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP"
+        }
+      ],
+      "duration_ms": 140558,
+      "name": "The Opening",
+      "url": "https://open.spotify.com/track/5usmLdjDelMj2inEm5MmAP"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -555,22 +555,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "automne",
-        "url": "https://open.spotify.com/album/64kqrsnhnRaQ4bGSBpXnh5"
-      },
-      "artists": [
-        {
-          "name": "Ethan \u00c9lgar",
-          "url": "https://open.spotify.com/artist/1LXDaNnoNOqOQwoPDViJRQ"
-        }
-      ],
-      "duration_ms": 148000,
-      "name": "automne",
-      "url": "https://open.spotify.com/track/148TgfnMm3rIu632bSYUk9"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Apart",
         "url": "https://open.spotify.com/album/0dIFaSYu3tI7NohFzFf3sr"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 181913,
       "name": "Apart",
       "url": "https://open.spotify.com/track/1Eqlx3dtG65l9KI0uF3zuP"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "automne",
+        "url": "https://open.spotify.com/album/64kqrsnhnRaQ4bGSBpXnh5"
+      },
+      "artists": [
+        {
+          "name": "Ethan \u00c9lgar",
+          "url": "https://open.spotify.com/artist/1LXDaNnoNOqOQwoPDViJRQ"
+        }
+      ],
+      "duration_ms": 148000,
+      "name": "automne",
+      "url": "https://open.spotify.com/track/148TgfnMm3rIu632bSYUk9"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1003,22 +1003,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Faith",
-        "url": "https://open.spotify.com/album/30yFD3pNvrdGDCyGHB81lE"
-      },
-      "artists": [
-        {
-          "name": "Oscar Gr\u00f6nborg",
-          "url": "https://open.spotify.com/artist/6oelQEIUrYRIGVxWcFmtwn"
-        }
-      ],
-      "duration_ms": 120900,
-      "name": "Faith",
-      "url": "https://open.spotify.com/track/4omFiQ6RZGmoC5QncFwZ5P"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Rain and Sun",
         "url": "https://open.spotify.com/album/4blmJxCpQ5MrnHwbdazQDW"
       },
@@ -1035,18 +1019,18 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "feels like home",
-        "url": "https://open.spotify.com/album/6pN0ppTy0rliZ8OkoPBKmL"
+        "name": "Faith",
+        "url": "https://open.spotify.com/album/30yFD3pNvrdGDCyGHB81lE"
       },
       "artists": [
         {
-          "name": "Ash Forrest",
-          "url": "https://open.spotify.com/artist/6hoYRcfEHX7qRbBvQpoGCV"
+          "name": "Oscar Gr\u00f6nborg",
+          "url": "https://open.spotify.com/artist/6oelQEIUrYRIGVxWcFmtwn"
         }
       ],
-      "duration_ms": 141252,
-      "name": "feels like home",
-      "url": "https://open.spotify.com/track/3v1M7kq2L1wgRKXgWuY3N3"
+      "duration_ms": 120900,
+      "name": "Faith",
+      "url": "https://open.spotify.com/track/4omFiQ6RZGmoC5QncFwZ5P"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1067,18 +1051,18 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Absence",
-        "url": "https://open.spotify.com/album/08rFgc0sVCvnbvgA9T5WoF"
+        "name": "feels like home",
+        "url": "https://open.spotify.com/album/6pN0ppTy0rliZ8OkoPBKmL"
       },
       "artists": [
         {
-          "name": "Aldo Talete",
-          "url": "https://open.spotify.com/artist/1kiwy88C2q3l8auoOUMw6W"
+          "name": "Ash Forrest",
+          "url": "https://open.spotify.com/artist/6hoYRcfEHX7qRbBvQpoGCV"
         }
       ],
-      "duration_ms": 172732,
-      "name": "Absence",
-      "url": "https://open.spotify.com/track/12Nrb9ghhJpD74pO8rj2jz"
+      "duration_ms": 141252,
+      "name": "feels like home",
+      "url": "https://open.spotify.com/track/3v1M7kq2L1wgRKXgWuY3N3"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1095,6 +1079,22 @@
       "duration_ms": 151750,
       "name": "Berceuse",
       "url": "https://open.spotify.com/track/6tw5ZIanXzO4ufu4abt7Vn"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "Absence",
+        "url": "https://open.spotify.com/album/08rFgc0sVCvnbvgA9T5WoF"
+      },
+      "artists": [
+        {
+          "name": "Aldo Talete",
+          "url": "https://open.spotify.com/artist/1kiwy88C2q3l8auoOUMw6W"
+        }
+      ],
+      "duration_ms": 172732,
+      "name": "Absence",
+      "url": "https://open.spotify.com/track/12Nrb9ghhJpD74pO8rj2jz"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1339,6 +1339,22 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
+        "name": "Peeking Through Clouds",
+        "url": "https://open.spotify.com/album/6m9ejulBzFaBPwmQo4TP4H"
+      },
+      "artists": [
+        {
+          "name": "Magnus Sakamura",
+          "url": "https://open.spotify.com/artist/6YyKxlVhFcuyUVfKutRtQr"
+        }
+      ],
+      "duration_ms": 181043,
+      "name": "Peeking Through Clouds",
+      "url": "https://open.spotify.com/track/4fmFf8EkmmnHWcYpXWNqSz"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
         "name": "Low Sun, Long Shadows",
         "url": "https://open.spotify.com/album/6HEXURK2GiNYLcrK14Jn7J"
       },
@@ -1367,22 +1383,6 @@
       "duration_ms": 142500,
       "name": "In This Moment",
       "url": "https://open.spotify.com/track/5kO6BeOS1ekqRQRDaTsJQi"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
-        "name": "Peeking Through Clouds",
-        "url": "https://open.spotify.com/album/6m9ejulBzFaBPwmQo4TP4H"
-      },
-      "artists": [
-        {
-          "name": "Magnus Sakamura",
-          "url": "https://open.spotify.com/artist/6YyKxlVhFcuyUVfKutRtQr"
-        }
-      ],
-      "duration_ms": 181043,
-      "name": "Peeking Through Clouds",
-      "url": "https://open.spotify.com/track/4fmFf8EkmmnHWcYpXWNqSz"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1487,22 +1487,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "We Persist",
-        "url": "https://open.spotify.com/album/7xalfDfiAV5jIbebi7uwtX"
-      },
-      "artists": [
-        {
-          "name": "Josephe Burke",
-          "url": "https://open.spotify.com/artist/41P9wQe7ndXNRH4dMmeWXi"
-        }
-      ],
-      "duration_ms": 159650,
-      "name": "We Persist",
-      "url": "https://open.spotify.com/track/5cWCVoVOHjhUNm0I3JE06l"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Memories of Summer",
         "url": "https://open.spotify.com/album/11L5eRAyy537VKfktEYKIp"
       },
@@ -1535,6 +1519,22 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
+        "name": "We Persist",
+        "url": "https://open.spotify.com/album/7xalfDfiAV5jIbebi7uwtX"
+      },
+      "artists": [
+        {
+          "name": "Josephe Burke",
+          "url": "https://open.spotify.com/artist/41P9wQe7ndXNRH4dMmeWXi"
+        }
+      ],
+      "duration_ms": 159650,
+      "name": "We Persist",
+      "url": "https://open.spotify.com/track/5cWCVoVOHjhUNm0I3JE06l"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
         "name": "A Silent Oath",
         "url": "https://open.spotify.com/album/0qQ0rXO2B3i7OjevLUoMLC"
       },
@@ -1547,22 +1547,6 @@
       "duration_ms": 156825,
       "name": "A Silent Oath",
       "url": "https://open.spotify.com/track/11MlnFnD90ddpz50Pk5WND"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
-        "name": "Geniality",
-        "url": "https://open.spotify.com/album/4NOyOhpuk1kTV8LIXvMRwn"
-      },
-      "artists": [
-        {
-          "name": "Crimson Memoirs",
-          "url": "https://open.spotify.com/artist/1jPw7hSDKuDDUqZE3DZYLF"
-        }
-      ],
-      "duration_ms": 170624,
-      "name": "Geniality",
-      "url": "https://open.spotify.com/track/1vaLaizp9SS2AMyadBtwzL"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1583,22 +1567,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "For Kate",
-        "url": "https://open.spotify.com/album/1eGuJ5nZme9vfMMyb5B07S"
-      },
-      "artists": [
-        {
-          "name": "Ed Chinaski",
-          "url": "https://open.spotify.com/artist/1uiURs2L2yxv1vr5vGwbSt"
-        }
-      ],
-      "duration_ms": 137519,
-      "name": "For Kate",
-      "url": "https://open.spotify.com/track/4uNQlDhz4fIKvjvdSESKou"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Meadow",
         "url": "https://open.spotify.com/album/5yg1SkBOvaRaRoZKGomL3Y"
       },
@@ -1615,18 +1583,34 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Mitternacht",
-        "url": "https://open.spotify.com/album/0LZwgyNIT6ZFHBSUGwAz39"
+        "name": "Geniality",
+        "url": "https://open.spotify.com/album/4NOyOhpuk1kTV8LIXvMRwn"
       },
       "artists": [
         {
-          "name": "Teide",
-          "url": "https://open.spotify.com/artist/31JZooajAUmQZAX2j6fPZ5"
+          "name": "Crimson Memoirs",
+          "url": "https://open.spotify.com/artist/1jPw7hSDKuDDUqZE3DZYLF"
         }
       ],
-      "duration_ms": 155693,
-      "name": "Mitternacht",
-      "url": "https://open.spotify.com/track/61LRf67gHGilGO4DbIecZz"
+      "duration_ms": 170624,
+      "name": "Geniality",
+      "url": "https://open.spotify.com/track/1vaLaizp9SS2AMyadBtwzL"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "For Kate",
+        "url": "https://open.spotify.com/album/1eGuJ5nZme9vfMMyb5B07S"
+      },
+      "artists": [
+        {
+          "name": "Ed Chinaski",
+          "url": "https://open.spotify.com/artist/1uiURs2L2yxv1vr5vGwbSt"
+        }
+      ],
+      "duration_ms": 137519,
+      "name": "For Kate",
+      "url": "https://open.spotify.com/track/4uNQlDhz4fIKvjvdSESKou"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1643,6 +1627,22 @@
       "duration_ms": 157036,
       "name": "The Dancers",
       "url": "https://open.spotify.com/track/0IVtpsYy3n218ksSFFY56m"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "Mitternacht",
+        "url": "https://open.spotify.com/album/0LZwgyNIT6ZFHBSUGwAz39"
+      },
+      "artists": [
+        {
+          "name": "Teide",
+          "url": "https://open.spotify.com/artist/31JZooajAUmQZAX2j6fPZ5"
+        }
+      ],
+      "duration_ms": 155693,
+      "name": "Mitternacht",
+      "url": "https://open.spotify.com/track/61LRf67gHGilGO4DbIecZz"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -1855,22 +1855,6 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Chrysalis",
-        "url": "https://open.spotify.com/album/4cohq3GCrl8vtb0yB8N0nR"
-      },
-      "artists": [
-        {
-          "name": "Abel Laloux",
-          "url": "https://open.spotify.com/artist/5gt4p9v2Omsd6MVkR5Tm54"
-        }
-      ],
-      "duration_ms": 151000,
-      "name": "Chrysalis",
-      "url": "https://open.spotify.com/track/6dzhIRxruUuzbiLF4gqZAz"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
         "name": "Ce Qui Est Fait, Est Fait",
         "url": "https://open.spotify.com/album/4ef3Dcy5kkBykytirIsNDQ"
       },
@@ -1883,6 +1867,22 @@
       "duration_ms": 176916,
       "name": "Ce Qui Est Fait, Est Fait",
       "url": "https://open.spotify.com/track/4ipUy1xohhoPajBFRQyPoT"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "Chrysalis",
+        "url": "https://open.spotify.com/album/4cohq3GCrl8vtb0yB8N0nR"
+      },
+      "artists": [
+        {
+          "name": "Abel Laloux",
+          "url": "https://open.spotify.com/artist/5gt4p9v2Omsd6MVkR5Tm54"
+        }
+      ],
+      "duration_ms": 151000,
+      "name": "Chrysalis",
+      "url": "https://open.spotify.com/track/6dzhIRxruUuzbiLF4gqZAz"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -2079,18 +2079,34 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Free Spirit",
-        "url": "https://open.spotify.com/album/6JAtzQkIz9U7H7sMIztDCs"
+        "name": "Finding Solace",
+        "url": "https://open.spotify.com/album/67lvz6dzqSzEtb5cVwuJFI"
       },
       "artists": [
         {
-          "name": "Thiago Izan",
-          "url": "https://open.spotify.com/artist/0Q0myhwEBVvGaX7xTOpAyt"
+          "name": "Rudy Bloom",
+          "url": "https://open.spotify.com/artist/6kw1TTFYSs8rMUKWOm7kTI"
         }
       ],
-      "duration_ms": 165483,
-      "name": "Free Spirit",
-      "url": "https://open.spotify.com/track/2dEccAScbDDWh3cqfpy6tz"
+      "duration_ms": 138251,
+      "name": "Finding Solace",
+      "url": "https://open.spotify.com/track/0iuTAXRNAI58cvwmzdR6w5"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
+        "name": "Sunset Reverie",
+        "url": "https://open.spotify.com/album/4Pk1jFOvYug2gsIt27KY46"
+      },
+      "artists": [
+        {
+          "name": "Maryam Lowell",
+          "url": "https://open.spotify.com/artist/2ALs4HgT2kgE6ktEh1XBXP"
+        }
+      ],
+      "duration_ms": 169140,
+      "name": "Sunset Reverie",
+      "url": "https://open.spotify.com/track/4WGJn1hvlk6Gq8dBeiAPQx"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -2111,18 +2127,18 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
-        "name": "Sunset Reverie",
-        "url": "https://open.spotify.com/album/4Pk1jFOvYug2gsIt27KY46"
+        "name": "Free Spirit",
+        "url": "https://open.spotify.com/album/6JAtzQkIz9U7H7sMIztDCs"
       },
       "artists": [
         {
-          "name": "Maryam Lowell",
-          "url": "https://open.spotify.com/artist/2ALs4HgT2kgE6ktEh1XBXP"
+          "name": "Thiago Izan",
+          "url": "https://open.spotify.com/artist/0Q0myhwEBVvGaX7xTOpAyt"
         }
       ],
-      "duration_ms": 169140,
-      "name": "Sunset Reverie",
-      "url": "https://open.spotify.com/track/4WGJn1hvlk6Gq8dBeiAPQx"
+      "duration_ms": 165483,
+      "name": "Free Spirit",
+      "url": "https://open.spotify.com/track/2dEccAScbDDWh3cqfpy6tz"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -2159,6 +2175,22 @@
     {
       "added_at": "2026-12-04 10:23:14",
       "album": {
+        "name": "By Candlelight",
+        "url": "https://open.spotify.com/album/7CwcvIfb1TEOaSbg7Ww4Ox"
+      },
+      "artists": [
+        {
+          "name": "Finn Laurent",
+          "url": "https://open.spotify.com/artist/2ZQAy39rSn6VA6WzsQviwR"
+        }
+      ],
+      "duration_ms": 172051,
+      "name": "By Candlelight",
+      "url": "https://open.spotify.com/track/634plYKcZ7BlUuNBFhVPWG"
+    },
+    {
+      "added_at": "2026-12-04 10:23:14",
+      "album": {
         "name": "Fr\u00fchling",
         "url": "https://open.spotify.com/album/6XqCHvckzJbuOj22CTkcAb"
       },
@@ -2187,22 +2219,6 @@
       "duration_ms": 132750,
       "name": "For Annemieke",
       "url": "https://open.spotify.com/track/6d8UCO1LCZUsDRUcN2hBUs"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
-        "name": "By Candlelight",
-        "url": "https://open.spotify.com/album/7CwcvIfb1TEOaSbg7Ww4Ox"
-      },
-      "artists": [
-        {
-          "name": "Finn Laurent",
-          "url": "https://open.spotify.com/artist/2ZQAy39rSn6VA6WzsQviwR"
-        }
-      ],
-      "duration_ms": 172051,
-      "name": "By Candlelight",
-      "url": "https://open.spotify.com/track/634plYKcZ7BlUuNBFhVPWG"
     },
     {
       "added_at": "2026-12-04 10:23:14",
@@ -2283,22 +2299,6 @@
       "duration_ms": 184018,
       "name": "Ligare Arcum",
       "url": "https://open.spotify.com/track/2SQnm2Hx9VCWopW6LMCD3N"
-    },
-    {
-      "added_at": "2026-12-04 10:23:14",
-      "album": {
-        "name": "Finding Solace",
-        "url": "https://open.spotify.com/album/67lvz6dzqSzEtb5cVwuJFI"
-      },
-      "artists": [
-        {
-          "name": "Rudy Bloom",
-          "url": "https://open.spotify.com/artist/6kw1TTFYSs8rMUKWOm7kTI"
-        }
-      ],
-      "duration_ms": 138251,
-      "name": "Finding Solace",
-      "url": "https://open.spotify.com/track/0iuTAXRNAI58cvwmzdR6w5"
     },
     {
       "added_at": "2026-12-04 10:23:14",

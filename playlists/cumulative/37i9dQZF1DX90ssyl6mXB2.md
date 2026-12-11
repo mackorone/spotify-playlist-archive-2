@@ -2,16 +2,16 @@
 
 ### [DND.](https://open.spotify.com/playlist/37i9dQZF1DX90ssyl6mXB2)
 
-> late night vibes – notifications off\. cover: Season 25
+> late night vibes – notifications off\. cover: Chase Shakur
 
-367 songs - 16 hr 52 min
+373 songs - 17 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [1:11](https://open.spotify.com/track/5WvqtTv4HfxL5nQSRNCYu1) | [Che Ecru](https://open.spotify.com/artist/45AMD9qU0ERQY5RvR7deHR) | [1:11](https://open.spotify.com/album/6ahQcLyQVBECP9fdBlMjS1) | 2:21 | 2026-05-08 |  |
 | [21](https://open.spotify.com/track/40dowkPicYLsLrVJgce4bj) | [Leo Waters](https://open.spotify.com/artist/3ZIvVs9CoUB4YkYTwG36eX) | [Torrential](https://open.spotify.com/album/4dLdtItbaaUw3KNALG3c2b) | 1:59 | 2025-06-13 | 2026-04-18 |
 | [24 Hrs \(feat\. Lil Tjay\)](https://open.spotify.com/track/5shQWg4uYedbUEoqnwG5ds) | [Kaash Paige](https://open.spotify.com/artist/0f2YkMXwFNJNSX7MymevKE), [Lil Tjay](https://open.spotify.com/artist/6jGMq4yGs7aQzuGsMgVgZR) | [S2ML](https://open.spotify.com/album/1G51luYDLyckmDyBuntQdL) | 2:47 | 2024-02-02 | 2025-10-18 |
-| [2LATE](https://open.spotify.com/track/7LNe22N7YECRhqZPpkO93V) | [DCMBR](https://open.spotify.com/artist/6sjYoprgk0hVjBA77kIXUr) | [2LATE](https://open.spotify.com/album/46VoS5qh48zYis18pVZx9n) | 4:00 | 2026-10-23 |  |
+| [2LATE](https://open.spotify.com/track/7LNe22N7YECRhqZPpkO93V) | [DCMBR](https://open.spotify.com/artist/6sjYoprgk0hVjBA77kIXUr) | [2LATE](https://open.spotify.com/album/46VoS5qh48zYis18pVZx9n) | 4:00 | 2026-10-23 | 2026-12-11 |
 | [2REAL](https://open.spotify.com/track/7uXJQVFx11unM1udUOkjoI) | [Jay Starr](https://open.spotify.com/artist/6URi35MZoSTimeBvixyJyE) | [2REAL](https://open.spotify.com/album/2B6MTDPqZLWQN4FcPv6azt) | 1:53 | 2026-09-11 |  |
 | [305](https://open.spotify.com/track/494f07w2ArJNlkwnWWZViK) | [Jordan Adetunji](https://open.spotify.com/artist/0jPHHnU8GUWEF7rwPE9osY), [Bryson Tiller](https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs) | [A Jaguar's Dream](https://open.spotify.com/album/0nhSn0jmZlFvdPrz7vr2UP) | 2:33 | 2025-01-24 | 2026-11-07 |
 | [4 This Moment](https://open.spotify.com/track/1MWJbn3Yv8R1q5DaYOOzum) | [Che Ecru](https://open.spotify.com/artist/45AMD9qU0ERQY5RvR7deHR) | [Cold Toronto](https://open.spotify.com/album/6rf8l7Cz6blLk79wWPX0Uv) | 2:07 | 2024-02-02 | 2025-07-26 |
@@ -40,6 +40,7 @@
 | [All You](https://open.spotify.com/track/4IM0dSMLSYjjQm2pIj1QQK) | [RealestK](https://open.spotify.com/artist/35R1B97CfrqKFFI3QBkTDx) | [All You](https://open.spotify.com/album/73aiCN2KEiRbGaK6EzdiGm) | 2:42 | 2024-12-06 | 2025-09-20 |
 | [Alone](https://open.spotify.com/track/1LsfJiTZ9ty64JE4Fq26gF) | [Avenoir](https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb) | [Alone](https://open.spotify.com/album/0FBiNNjtlkTBZg5WhkQCAO) | 2:25 | 2025-08-15 | 2025-09-20 |
 | [ANOTHER LOVE STORY](https://open.spotify.com/track/1jJgfnrhuDOdM68tSlugBa) | [NateTaylorr](https://open.spotify.com/artist/6FaeHLNz3ISxqrVJCprURb) | [THERES ALWAYS MORE](https://open.spotify.com/album/6FBEAmINge2toN4aABjXG7) | 3:04 | 2024-03-15 | 2025-09-20 |
+| [Are You In Love?](https://open.spotify.com/track/1QsqM8jQcsPzR7exOTKFkw) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:10 | 2026-12-11 |  |
 | [Art of War](https://open.spotify.com/track/7FdS8jLabsc3ym9VY8kGjK) | [Avenoir](https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb) | [Art of War](https://open.spotify.com/album/3PqJN4iYjY0IpMBPZqspwm) | 2:06 | 2025-02-28 | 2026-10-04 |
 | [Aura \(feat\. Bryson Tiller\)](https://open.spotify.com/track/00pby5wNQrSReTNF1sv1SI) | [Ama](https://open.spotify.com/artist/2tAqnHDAgnGtjnlzyoa38L), [Bryson Tiller](https://open.spotify.com/artist/2EMAnMvWE2eb56ToJVfCWs) | [AMA](https://open.spotify.com/album/6p11S4bs4hMNeT0Z976udB) | 4:00 | 2026-06-19 |  |
 | [Autumn](https://open.spotify.com/track/4XRR2nNTU9UWBTBOdmnmyT) | [Phora](https://open.spotify.com/artist/5XDJlfdfbGNJrOJJNxTcdq) | [Autumn](https://open.spotify.com/album/3vdIKZeNtDF9JZvodWAbFN) | 3:08 | 2024-09-13 | 2024-10-19 |
@@ -72,12 +73,14 @@
 | [Closer To Me](https://open.spotify.com/track/0o4piMLvJHGh45M68ClmYZ) | [nyan](https://open.spotify.com/artist/7G7jG8dvAGtnvRlLNvssfr) | [Cowboy From Brooklyn](https://open.spotify.com/album/0VRjbRVRxZ3MyMz31W1KLW) | 3:48 | 2025-12-12 |  |
 | [Clouded](https://open.spotify.com/track/2J6OF7CkpdQGSfm1wdclqn) | [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG) | [Fuck The World](https://open.spotify.com/album/3vi20DRHkqv4HyVg9Rt9wC) | 1:50 | 2024-02-02 | 2025-09-20 |
 | [colourNo9](https://open.spotify.com/track/6aZ4cO0fMiVBcA7zauLe8w) | [FRVRFRIDAY](https://open.spotify.com/artist/2jwmP4TgzTGqjCfcXMDayW) | [colourNo9](https://open.spotify.com/album/2CAPzrTpXMPUUJRW7rIGVL) | 2:33 | 2025-05-16 |  |
+| [Come Inside](https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC) | [Qui](https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396), [TheARTI$t](https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a) | [Come Inside](https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3) | 2:53 | 2026-12-11 |  |
 | [come thru](https://open.spotify.com/track/79Xwa8oIicEai4bFVBxsuN) | [Tyde](https://open.spotify.com/artist/72uF0XGKFzegXDiUcUwwM1) | [come thru](https://open.spotify.com/album/6iyCsIynra6MsjVoV3tnrQ) | 2:33 | 2024-02-20 | 2025-06-07 |
 | [CONTAGIOUS](https://open.spotify.com/track/4L2Vv8QvsO4jfMPG3luF3z) | [Ye Ali](https://open.spotify.com/artist/0Maq4Nk8ZM6keGZjTCXGIH), [Pino](https://open.spotify.com/artist/58DUKFTIbamsxqTHfoofpu) | [CONTAGIOUS](https://open.spotify.com/album/5Pw0A6OC6N4sHCBimyfWgm) | 3:06 | 2025-10-10 |  |
 | [Control](https://open.spotify.com/track/6czZfg7WqAHuzNDhGkcvwr) | [Dee Gatti](https://open.spotify.com/artist/7w8xMJxmzaZeeHRV8eToLT) | [Control](https://open.spotify.com/album/4LtgBIoZXPzm42lDIUei7m) | 2:27 | 2025-03-21 |  |
 | [Control](https://open.spotify.com/track/71ZjnF821UfnKTBZIMdZoE) | [Dee Gatti](https://open.spotify.com/artist/7w8xMJxmzaZeeHRV8eToLT) | [Control](https://open.spotify.com/album/2CtkXsu8Z9YsyPYTaNc1xU) | 2:27 | 2025-03-21 | 2026-06-04 |
 | [Crash](https://open.spotify.com/track/0SqZYUwMBFQYTrfHPMER6J) | [Qiuntellii](https://open.spotify.com/artist/7z4jd5dG5vdldHa66iHZvS) | [Crash](https://open.spotify.com/album/2xbCoJzjH4gkrxxdpEkHeB) | 2:32 | 2026-09-11 |  |
 | [Crisis Evasion](https://open.spotify.com/track/4i09IieVZUDPilgSnOMpin) | [Maz B](https://open.spotify.com/artist/7dmwSItAEr4EhkUH5C9aXH), [Avenoir](https://open.spotify.com/artist/3Z7onAknzpinUu3KtmgeZb) | [Crisis Evasion](https://open.spotify.com/album/3hlLYKWn1HdOujfn1NTKNP) | 2:34 | 2025-01-17 |  |
+| [cruel 2 u](https://open.spotify.com/track/7GsE1qdviyLVRoc3NleJJd) | [@WAR](https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU) | [Cruelwrld](https://open.spotify.com/album/68Jp2ZDrkn5KXGcDoVJ9gY) | 1:34 | 2026-12-11 |  |
 | [curse](https://open.spotify.com/track/5kcDKvz8ETrm8MxJy4H8nL) | [AMIRKUJO](https://open.spotify.com/artist/7nvXDn6ZoiujFBXswzAk5l) | [curse](https://open.spotify.com/album/2sXTtUVrTJD2W4vKeL8XLe) | 2:19 | 2025-12-05 |  |
 | [Customs](https://open.spotify.com/track/2MSdQcpUSU0opn77NBfk7e) | [Suubi](https://open.spotify.com/artist/7ts7O6y7ymwcgCrYbha3Si) | [Casa's Journal](https://open.spotify.com/album/1GCH6CJ00ZBX5C7NCySAyB) | 3:42 | 2025-10-17 |  |
 | [Dangerously In Love](https://open.spotify.com/track/7M5COssVtV99IUsU1HxHzS) | [Yvng Ev](https://open.spotify.com/artist/2fm64bFy2cks8y7SEMyTXN) | [Dangerously In Love](https://open.spotify.com/album/3JksmbqVD1Nj94ptBNDpBH) | 1:59 | 2024-10-25 |  |
@@ -126,6 +129,7 @@
 | [Fatal Attraction](https://open.spotify.com/track/3y9JbvYZAhVeQsAECrKAgt) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83) | [Since I Have A Lover](https://open.spotify.com/album/39JZhYotu5zFYJ8jw1D8bF) | 3:16 | 2024-03-01 |  |
 | [FAULT](https://open.spotify.com/track/6Bnweg54wjd437ncj6s9qO) | [Nobu Woods](https://open.spotify.com/artist/5ALcXwMBh6MxbInMWmHElC) | [UNTL](https://open.spotify.com/album/5tnoL3rV57PcLA1Q5FuWmG) | 4:00 | 2024-11-01 | 2025-09-20 |
 | [Feel Good](https://open.spotify.com/track/4E2j6b0NrYXnlypn9sMiOu) | [Clara La San](https://open.spotify.com/artist/3u65Tx20y4WqxO7W7khEhj) | [Good Mourning](https://open.spotify.com/album/04lPG1CAJHz9itLjPkiyuU) | 3:32 | 2025-07-25 | 2026-10-04 |
+| [Fell Asleep](https://open.spotify.com/track/1CabQrxHz69otX3DbZvBus) | [Che Ecru](https://open.spotify.com/artist/45AMD9qU0ERQY5RvR7deHR) | [Cold Toronto \(Deluxe\)](https://open.spotify.com/album/1seUsFct0Sovecy3OEjnFq) | 2:37 | 2026-12-11 |  |
 | [fiftyfive](https://open.spotify.com/track/5IpZBiClRFZ61ue19PWbp5) | [Devin Donnell](https://open.spotify.com/artist/6HL912h0I4WSdVWuArkUSc) | [fiftyfive](https://open.spotify.com/album/5X0pDpzylW7su4SfhFX8SF) | 2:11 | 2026-02-27 |  |
 | [Figure It Out](https://open.spotify.com/track/4RXgPujZmgl901y537UDsn) | [Vikter](https://open.spotify.com/artist/65ydOnRlyOCY3VQ0UdpgF9) | [Figure It Out](https://open.spotify.com/album/7dzn4ykqrLk9mUDUbBNLbc) | 1:31 | 2026-01-16 |  |
 | [FIGURED YOU OUT](https://open.spotify.com/track/7bLm3Wjv9zQF7Sc2PpDCvR) | [Devkota](https://open.spotify.com/artist/5e48iUv2r7DgotDwhI9Ulm) | [FIGURED YOU OUT](https://open.spotify.com/album/1vVgp9NEKp3kM3tR4h5DYX) | 2:14 | 2026-02-01 |  |
@@ -177,6 +181,7 @@
 | [Intro \(Landmine\)](https://open.spotify.com/track/0LxTBLGeMgCTJZvcX8rI4c) | [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh) | [Thoughts I Never Said](https://open.spotify.com/album/2Sz9KQ4T0nCCXBMDQ8TjFl) | 1:08 | 2024-05-03 |  |
 | [Is It a Crime](https://open.spotify.com/track/1jTe5liUdnRjbie1luBi6J) | [Mariah the Scientist](https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E), [Kali Uchis](https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM) | [Is It a Crime](https://open.spotify.com/album/7jafwvgoGHW0JJGxQMgOci) | 3:01 | 2025-08-01 |  |
 | [IS U DOWN?](https://open.spotify.com/track/5XBIDZeDNEebkPiUdpTpLQ) | [Shelby Ruger](https://open.spotify.com/artist/5wuTCMXCmLGpOk5eVnKBsx), [Destin Laurel](https://open.spotify.com/artist/33hj9n9Y19jGhXk8m7ezKR) | [IS U DOWN?](https://open.spotify.com/album/6mabcYXac4L7mcGz2LHTk1) | 2:24 | 2025-03-21 | 2026-04-18 |
+| [i’ll do](https://open.spotify.com/track/0HAkS6MXBDOfV4d4bFUjt9) | [Chase Shakur](https://open.spotify.com/artist/1gW1Q6W7d3a9dDXk1KlbG8) | [katerpillaaa](https://open.spotify.com/album/7H8AhJOUkZeQ5x7laXk4NF) | 3:24 | 2026-12-11 |  |
 | [Jodeci](https://open.spotify.com/track/0TqC5imTnHeNCZuSWn0ei1) | [Young Deji](https://open.spotify.com/artist/1t5tAYJj9NvTlAYjj7wXwX), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [Enjoymenting 2](https://open.spotify.com/album/0v0whlimp895NskZy3CPuv) | 3:59 | 2024-06-07 | 2024-06-22 |
 | [Just Like Me](https://open.spotify.com/track/2uD06ODYnSoHFNbskqXIn5) | [RAAHiiM](https://open.spotify.com/artist/5Bo5WRNdz8ZOSVA6nJs5M9) | [Just Like Me](https://open.spotify.com/album/5FcEHDCPADtQwrz4gw9wnh) | 3:24 | 2025-05-02 |  |
 | [KIAEESHA](https://open.spotify.com/track/78HHK0cJZIZQZVcXUmYcIR) | [SAHXL](https://open.spotify.com/artist/4vPtTSgLvrvLnk1mYnTI7h) | [KIAEESHA](https://open.spotify.com/album/2ylboHl2iEffXfO0cAHEHy) | 3:26 | 2025-03-28 |  |
@@ -214,6 +219,7 @@
 | [Middle of The Night](https://open.spotify.com/track/4AWNGXhcT1eQhEajvO6yZl) | [Maz B](https://open.spotify.com/artist/7dmwSItAEr4EhkUH5C9aXH) | [Middle of The Night](https://open.spotify.com/album/3JZIOJUYGiJ6tKhx80UW7X) | 2:12 | 2024-10-25 |  |
 | [Modern Day Suicide](https://open.spotify.com/track/6WxI6JUpelxYijiEh6O9Ra) | [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh) | [Lustropolis](https://open.spotify.com/album/4mFLlS3vDHSxAtnLRMmOrq) | 2:31 | 2024-11-15 |  |
 | [MORE THAN SORRY](https://open.spotify.com/track/1PPU73L2zCaInN9gZgWl0p) | [Ryan Trey](https://open.spotify.com/artist/5YHM0i7v5TqqibZhS0YiuX) | [STREETS SAY YOU MISS ME](https://open.spotify.com/album/3z1Cfd5yKzigwSGPrWBmKH) | 2:30 | 2024-03-29 | 2026-06-20 |
+| [MSG \(feat\. SZA\)](https://open.spotify.com/track/2CFsjQ7l5naH1TDFchGMgy) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 2:40 | 2026-12-11 |  |
 | [My Affection \(with PARTYNEXTDOOR\)](https://open.spotify.com/track/2aSM4sbNN7cSmpYOG0sf46) | [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS), [PARTYNEXTDOOR](https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV) | [Life On Earth \- EP](https://open.spotify.com/album/0MJ0Sjfn5PCa4kpUbU31JR) | 3:33 | 2024-02-02 | 2024-08-03 |
 | [N o C h i l l](https://open.spotify.com/track/1zhMHgotgZXkLCXpqNRnPK) | [PARTYNEXTDOOR](https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV) | [PARTYNEXTDOOR 4 \(P4\)](https://open.spotify.com/album/3mpMvyPWtxJnL3vywQHH5K) | 4:25 | 2024-06-07 | 2025-11-08 |
 | [NATURAL](https://open.spotify.com/track/1G6SUhnXRyuS3DuLNzXkfW) | [Aidan Vaughn](https://open.spotify.com/artist/7LdzjdaC5nwZdmP4INCdIE) | [NATURAL](https://open.spotify.com/album/1hwcCHfAuDkEERhthIjgSC) | 2:21 | 2025-04-11 |  |

@@ -1955,6 +1955,24 @@
     },
     {
       "album": {
+        "name": "Song for Hope",
+        "url": "https://open.spotify.com/album/2D1p3Qe7vrsuQ9TfzpY6n9"
+      },
+      "artists": [
+        {
+          "name": "Alexis Ffrench",
+          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174571,
+      "name": "Song for Hope",
+      "url": "https://open.spotify.com/track/64QjD2Sg4X4ouodvWaizl6"
+    },
+    {
+      "album": {
         "name": "Sonnenstrahl",
         "url": "https://open.spotify.com/album/6VUDEyOIb2fIC6XHq5Y41f"
       },

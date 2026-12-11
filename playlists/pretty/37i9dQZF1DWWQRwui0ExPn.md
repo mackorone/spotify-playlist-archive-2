@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRwui0ExPn.md) - [plain]
 
 > chill beats, lofi vibes, new tracks every week...
 
-[Spotify](https://open.spotify.com/user/spotify) - 5,524,205 likes - 233 songs - 8 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 5,524,134 likes - 233 songs - 8 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -242,4 +242,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWQRwui0ExPn.md) - [plain]
 | 232 | [blizz](https://open.spotify.com/track/2XdxihbjudHhbB95dgk3On) | [loutwo](https://open.spotify.com/artist/0GkUiuixKRnwTkGaJfEmkf) | [blizz](https://open.spotify.com/album/5oNoa4T5aGZYG5cFOYzSrc) | 2:07 |
 | 233 | [Dandelion](https://open.spotify.com/track/482TmP0lQwMVJ0Yx1k1GTb) | [nate2timez](https://open.spotify.com/artist/0vABYweyJunNI8gFdnxXps) | [Dandelion](https://open.spotify.com/album/1pCNiZH0Lxnxazq1LL2cEy) | 2:25 |
 
-Snapshot ID: `AAAAABxz5wFmKGUUFesA9kzlw6JMaDxX`
+Snapshot ID: `AAAAANIN8moKVlCRMxV1E/0bgb1DmEnY`

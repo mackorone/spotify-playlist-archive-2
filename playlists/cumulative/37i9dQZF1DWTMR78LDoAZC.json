@@ -623,6 +623,24 @@
     },
     {
       "album": {
+        "name": "California",
+        "url": "https://open.spotify.com/album/1X6LioS55GQupzO4KYKsOG"
+      },
+      "artists": [
+        {
+          "name": "no good",
+          "url": "https://open.spotify.com/artist/4TQBssOnDLpMnLN8hdeLKF"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190872,
+      "name": "California",
+      "url": "https://open.spotify.com/track/58XgSbmVgd22cDoCWkHpQk"
+    },
+    {
+      "album": {
         "name": "Spotify Singles",
         "url": "https://open.spotify.com/album/4U1VNYvSn36Xgak49ScRZD"
       },
@@ -1254,7 +1272,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167000,
       "name": "Does She Know",
       "url": "https://open.spotify.com/track/2XwYgf0bfnkVFogmQVs9Wr"

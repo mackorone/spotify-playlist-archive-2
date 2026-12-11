@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "The best mix of today's Christian music, all genres, worldwide. Cover: Forrest Frank",
+  "description": "The best mix of today's Christian music, all genres, worldwide. Cover: Limoblaze",
   "name": "Top Christian & Gospel",
   "tracks": [
     {
@@ -5596,7 +5596,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205371,
       "name": "Don't Runaway",
       "url": "https://open.spotify.com/track/5YkTu7GZrtSNfKfTLDCyJO"
@@ -11652,7 +11652,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172422,
       "name": "How Good It Is - Acoustic",
       "url": "https://open.spotify.com/track/4umeffvGNDcQAIYxLDckqr"
@@ -19706,6 +19706,28 @@
       "duration_ms": 164213,
       "name": "out of breath",
       "url": "https://open.spotify.com/track/54REGEH2eXUz959sUIEmwb"
+    },
+    {
+      "album": {
+        "name": "Father's House",
+        "url": "https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX"
+      },
+      "artists": [
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "LE:GEND",
+          "url": "https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170013,
+      "name": "Outcome",
+      "url": "https://open.spotify.com/track/2CSEiMkbokFumchneg4l1Y"
     },
     {
       "album": {
@@ -30602,6 +30624,28 @@
       "duration_ms": 236261,
       "name": "You Changed My Name - Jon Reddick Collab Version",
       "url": "https://open.spotify.com/track/5EQSJElOqQQwiVFvgIqkKh"
+    },
+    {
+      "album": {
+        "name": "You Give Me Peace",
+        "url": "https://open.spotify.com/album/2PkNcgrn6AdYKQko1r5BJD"
+      },
+      "artists": [
+        {
+          "name": "Steven Malcolm",
+          "url": "https://open.spotify.com/artist/5yqWHaDl8ZrYgeKANLyIv8"
+        },
+        {
+          "name": "Ryan Ellis",
+          "url": "https://open.spotify.com/artist/7mkCeiRcySEQSSAMYbud5C"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155555,
+      "name": "You Give Me Peace",
+      "url": "https://open.spotify.com/track/6OP8iyhaIncXo3sbczPfow"
     },
     {
       "album": {

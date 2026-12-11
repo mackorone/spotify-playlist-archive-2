@@ -4628,7 +4628,7 @@
       ],
       "date_added": "2026-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 140200,
       "name": "K\u00fcss mich - Ivo Martin x Techno Mix",
       "url": "https://open.spotify.com/track/1kEZGwMkrDH2enK3Vh9DNU"
@@ -4900,7 +4900,7 @@
       ],
       "date_added": "2024-02-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 158822,
       "name": "Lifetime",
       "url": "https://open.spotify.com/track/1oH6oeK8iKeRL9VTQY5w2r"
@@ -7860,10 +7860,6 @@
         {
           "name": "LIZOT",
           "url": "https://open.spotify.com/artist/12A83CWwFiyXy90ScLWPIe"
-        },
-        {
-          "name": "KYANU",
-          "url": "https://open.spotify.com/artist/3VuZZ1n0XGacnz96Ys8mrZ"
         }
       ],
       "date_added": "2023-10-28",

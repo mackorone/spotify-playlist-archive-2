@@ -4,7 +4,7 @@
 
 > Затишні треки для зимових днів ❄️
 
-300 songs - 16 hr 24 min
+301 songs - 16 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -284,13 +284,14 @@
 | [Тихо тихо](https://open.spotify.com/track/0oLYBXATXB2eLkJA24A0nr) | [NAZVA](https://open.spotify.com/artist/6Z0JQx2gaHoT6fiBgTS9p3), [Юля Юріна](https://open.spotify.com/artist/0iwdyeaa6WACBoexz0p0XM) | [ГУРМА](https://open.spotify.com/album/7oHTphOuMNRNykMvbk9GIC) | 2:21 | 2025-12-02 |  |
 | [Тримай мене](https://open.spotify.com/track/33ve7gKEeUALVEIJPCV0zL) | [Тонка](https://open.spotify.com/artist/2ENRblmO6FgEs7MSj2AuWG) | [Акустичний альбом](https://open.spotify.com/album/48r9xUQrkf39dqp6QYlLAr) | 3:53 | 2024-10-07 | 2024-12-01 |
 | [Тільки Ти](https://open.spotify.com/track/29ueRzbINIXfcXrkKkzd7b) | [NOTA CLÜB](https://open.spotify.com/artist/3nQCmmDVa9mwuzsZZcj7Ez), [Seba Korecky](https://open.spotify.com/artist/5LnreYK6KFwXOBG6QnBPeR) | [Тільки Ти](https://open.spotify.com/album/33qWxCQhN1VFCgRv1aWAxu) | 2:24 | 2026-03-02 | 2026-12-02 |
-| [у мріях](https://open.spotify.com/track/1ZfBH0ucmMEXujydxob6Kj) | [світанок блакитний](https://open.spotify.com/artist/75pYLuwO3SMvlFkLQwOvJN) | [злітай у мріях](https://open.spotify.com/album/5rIYMtE00DslVRCuLZszXM) | 3:18 | 2026-07-03 |  |
+| [у мріях](https://open.spotify.com/track/1ZfBH0ucmMEXujydxob6Kj) | [світанок блакитний](https://open.spotify.com/artist/75pYLuwO3SMvlFkLQwOvJN) | [злітай у мріях](https://open.spotify.com/album/5rIYMtE00DslVRCuLZszXM) | 3:18 | 2026-07-03 | 2026-12-11 |
 | [У ТОБІ](https://open.spotify.com/track/0KHXGHrnVIyhWvr3BAPRG1) | [TAYNA](https://open.spotify.com/artist/4aSOo4Ft3eF5rNS1idHvg1), [ЛЕВІТ](https://open.spotify.com/artist/0iWdKqUFX5qzMwnB5r5irh) | [У ТОБІ](https://open.spotify.com/album/76fJbyKNSOEIwX4sSzdKtL) | 2:30 | 2024-09-01 | 2024-10-06 |
 | [Убер](https://open.spotify.com/track/65zc8JAIiF5vfdccKfE5Y1) | [Женя Галич](https://open.spotify.com/artist/2UF0JmW4D3B0bXeAZMidyD), [Igor Kirilenko](https://open.spotify.com/artist/25WK0IMTJSqIG7h1ONNkHu) | [Убер](https://open.spotify.com/album/4fRPSBWsuFEIyZVvMO0xVT) | 2:00 | 2024-10-17 | 2024-12-31 |
 | [Улюблені речі](https://open.spotify.com/track/3xNsgwr07mXVhIW0meF84g) | [Sonhe](https://open.spotify.com/artist/0Zc4Oitt1HFLiF78sSw9H8) | [Улюблені речі](https://open.spotify.com/album/2yLB5xxHwr2sfcFgcFUK8O) | 2:53 | 2025-06-03 | 2025-09-02 |
 | [Фурія](https://open.spotify.com/track/3v1XYRl73UBCTJUZX9lzNd) | [BRYANGIN](https://open.spotify.com/artist/77naAAukVgb5Vy4V6bjRy8) | [Фурія](https://open.spotify.com/album/7aoCba2Hesr4NvXSeIbNyR) | 3:08 | 2025-12-02 |  |
 | [Це літо обіцяю](https://open.spotify.com/track/4vlZ4Jj4KQi7gpCdhmRaQ4) | [SKRYAGA](https://open.spotify.com/artist/4hThdWjmT0zEMdXIZ5awpw) | [Це літо обіцяю](https://open.spotify.com/album/50esmeAQ0a12TnozCWzz5y) | 2:52 | 2024-06-14 | 2024-09-02 |
 | [Центральна 44](https://open.spotify.com/track/7gBYbsGzrwsBNhlfXjnB4B) | [Valeriia Vovk](https://open.spotify.com/artist/2JujXZh274ctLCsqh0E6l8) | [Кінець моїх шляхів](https://open.spotify.com/album/0EzW1P1ByalOmCptAPRShD) | 3:51 | 2026-03-02 | 2026-06-09 |
+| [цигарки і кава](https://open.spotify.com/track/5oPMDSO5iEjC0vY85l4avx) | [SAGE](https://open.spotify.com/artist/2ItrYNZZmNn7hQaWlfReC4) | [цигарки і кава](https://open.spotify.com/album/0b0aYVPmpjat3rj2VQpl7B) | 2:40 | 2026-12-01 |  |
 | [Циклон](https://open.spotify.com/track/1c1T8pmwyN93ZRW4RTBHY3) | [GRISANA](https://open.spotify.com/artist/3EO10LHXB2cF79P8rYAVHz) | [Циклон](https://open.spotify.com/album/1EqpEl0CnUmiZb9hsf28d0) | 2:38 | 2024-11-30 | 2025-02-12 |
 | [Цукорниця Кохання](https://open.spotify.com/track/3rGvmKZuoYEMCVzzsSTXfx) | [PALMYRA](https://open.spotify.com/artist/1M4uTys4cgGmNVTGBqBzEj) | [Цукорниця Кохання](https://open.spotify.com/album/14mvyMYJ6R70KlzeoKaEhH) | 3:05 | 2025-02-24 | 2025-03-01 |
 | [Цілуй](https://open.spotify.com/track/5DAzNt68KuvlFP0ntLJ6qO) | [Adam](https://open.spotify.com/artist/19JYV5zLhGkyqClNjdSfdb), [МУЛЬТИТРЕК](https://open.spotify.com/artist/6xVfsVrltoRr7tm4Gq9oev) | [Цілуй](https://open.spotify.com/album/4j3Zg22aQBr2R61zVe2LRC) | 4:21 | 2024-06-14 | 2024-09-02 |

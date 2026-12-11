@@ -2,9 +2,9 @@
 
 ### [最Hit華語榜](https://open.spotify.com/playlist/37i9dQZF1DWWqC43bGTcPc)
 
-> 最新最 HITO 的華語流行歌曲就在這立即收聽！Cover: aMEI 張惠妹
+> 最新最 HITO 的華語流行歌曲就在這立即收聽！Cover: 徐佳瑩
 
-1,306 songs - 3 day 9 hr 13 min
+1,309 songs - 3 day 9 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@
 | [BAD](https://open.spotify.com/track/6Ld7ubihpLSmA9Tl6AN1YG) | [Diana Wang](https://open.spotify.com/artist/6qMCbcnBinopCiiCrKQlF3) | [BAD](https://open.spotify.com/album/0CL5reuiAWqcNn3D2YcyEZ) | 3:13 | 2024-04-03 | 2024-04-09 |
 | [BAD DAY](https://open.spotify.com/track/6oa6vmUpt4ADVvqD026iWE) | [Sabrina 胡恂舞](https://open.spotify.com/artist/378nUaqWlvNG3xRIszxzLs) | [花皮](https://open.spotify.com/album/1RaNchaQbeBeNivwiZ6s1g) | 3:13 | 2025-11-24 | 2025-12-02 |
 | [BAD IDEA](https://open.spotify.com/track/0MQQUWilQ2IauNHm3xUtXv) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM) | [BAD IDEA](https://open.spotify.com/album/5Zxw9q5sGZR2Zkj9fVfTC6) | 2:35 | 2026-07-23 | 2026-08-08 |
-| [BAD IDEA](https://open.spotify.com/track/4a5qPoRELzRjKrxHwPD4yI) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM) | [BAD IDEA](https://open.spotify.com/album/2DOpZAVuMfTjrW7OnPGOhr) | 2:35 | 2026-08-07 |  |
+| [BAD IDEA](https://open.spotify.com/track/4a5qPoRELzRjKrxHwPD4yI) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM) | [BAD IDEA](https://open.spotify.com/album/2DOpZAVuMfTjrW7OnPGOhr) | 2:35 | 2026-08-07 | 2026-12-11 |
 | [BAD SIGN](https://open.spotify.com/track/2QZfiES4z1qGLWREmTqUKu) | [ØZI](https://open.spotify.com/artist/7Icsejk4pdIhkq2KO5A0jD) | [BAD SIGN](https://open.spotify.com/album/6JcbSMJhx8O29eKxgwDeUi) | 3:07 | 2025-02-17 | 2025-04-08 |
 | [Beautiful Love \(原創版\)](https://open.spotify.com/track/4WXkpZtQhznXkUUM88PDrC) | [阿沁](https://open.spotify.com/artist/0HhDpqSgbrM6Nf6x596xYl) | [Beautiful Love \(原創版\)](https://open.spotify.com/album/5jWafSKTLJyeb8YVlCvhPx) | 4:45 | 2024-02-26 | 2024-03-05 |
 | [Beautiful Love \(原創版\)](https://open.spotify.com/track/7DBmfBuGgWD8YjsUbPQv0l) | [阿沁](https://open.spotify.com/artist/0HhDpqSgbrM6Nf6x596xYl) | [Beautiful Love \(原創版\)](https://open.spotify.com/album/18hf5eKkTJJRUm3aAMEgSQ) | 4:45 | 2024-02-26 | 2024-03-03 |
@@ -86,7 +86,7 @@
 | [Habit](https://open.spotify.com/track/6vQoC7mJ4GmDmOA4yW0ugn) | [陈文非](https://open.spotify.com/artist/68M7pJj6dHWnETot4fbqxu) | [习惯](https://open.spotify.com/album/7oFpFNOqlI9KXtaj6j2WrV) | 3:43 | 2025-11-10 | 2025-11-18 |
 | [Hate U MORE](https://open.spotify.com/track/2PhHhYFlT5EK01c41UjAoN) | [Shi Shi](https://open.spotify.com/artist/4XKp9GFAQfsh2NflSRnHQi) | [Hate U MORE](https://open.spotify.com/album/7HQr5rd8b4vrkQSEHaVpUb) | 3:04 | 2024-09-30 | 2024-10-22 |
 | [head.high](https://open.spotify.com/track/4dhiejFe4z3M7poOzB1JYY) | [Diverseddie](https://open.spotify.com/artist/3aia8Qn8pZXJldrYzQqOOq) | [head.high](https://open.spotify.com/album/2TqxmLBfuG6OY22WDcBDtb) | 3:00 | 2025-02-24 | 2025-03-04 |
-| [heartman.](https://open.spotify.com/track/2EXZlYPgX9wOfGVMGkBy4w) | [ØZI](https://open.spotify.com/artist/7Icsejk4pdIhkq2KO5A0jD) | [heartman.](https://open.spotify.com/album/3suwDrz4JJcq6ZHHiB8imG) | 2:35 | 2026-10-08 |  |
+| [heartman.](https://open.spotify.com/track/2EXZlYPgX9wOfGVMGkBy4w) | [ØZI](https://open.spotify.com/artist/7Icsejk4pdIhkq2KO5A0jD) | [heartman.](https://open.spotify.com/album/3suwDrz4JJcq6ZHHiB8imG) | 2:35 | 2026-10-08 | 2026-12-11 |
 | [HEAT](https://open.spotify.com/track/6o7n7ivMPF4E0N3Wwxz09J) | [ØZI](https://open.spotify.com/artist/7Icsejk4pdIhkq2KO5A0jD) | [HEAT](https://open.spotify.com/album/6LBQhdFWbqpfQRamiVWAF5) | 3:32 | 2024-12-02 | 2024-12-10 |
 | [Here I Am](https://open.spotify.com/track/5Yi0357GX0pli6pYfWUglM) | [Energy](https://open.spotify.com/artist/6GUGvmk5XZesTWRQdkp69u) | [Here I Am](https://open.spotify.com/album/1ONlWSqyHGDyOoyfNsTnoS) | 3:34 | 2024-05-06 | 2024-05-14 |
 | [Here We Are](https://open.spotify.com/track/7kK9cPXW9C6GGs8Dn7hVvM) | [頑童Mj116](https://open.spotify.com/artist/7aMQdNM05rPkcHS1ethHUx) | [Here We Are](https://open.spotify.com/album/6qGUpQ7YoIxLP7PO4rBXVe) | 5:05 | 2025-06-02 | 2025-07-01 |
@@ -111,6 +111,7 @@
 | [Jumping Machine \(跳楼机\)](https://open.spotify.com/track/1XZE0InCx3SdCnLpVsPpZl) | [LBI利比](https://open.spotify.com/artist/1xMn0bhYRWHDV01mU8gP1J) | [Jumping Machine \(跳楼机\)](https://open.spotify.com/album/0ZrCpc5hnI1DGwUH3UCCQM) | 3:21 | 2025-01-27 | 2025-07-22 |
 | [Jumping Machine跳楼机 \- with Tyson Yoshi](https://open.spotify.com/track/0R3Gc2vLh5XFSWeU1r6wYY) | [LBI利比](https://open.spotify.com/artist/1xMn0bhYRWHDV01mU8gP1J), [Tyson Yoshi](https://open.spotify.com/artist/3dayhmhJfL4I8w1PuL9MqQ) | [Jumping Machine跳樓機 \(with Tyson Yoshi\)](https://open.spotify.com/album/1cDrpSotPL2IRtKAe4xHkO) | 3:25 | 2025-06-23 | 2025-07-29 |
 | [Just You and Me](https://open.spotify.com/track/2rQgwJUT8zzyJzOqpxbzme) | [Sophie Chen](https://open.spotify.com/artist/2DIegoHjgAlIc6HYGGbu4h) | [Just You and Me](https://open.spotify.com/album/6Dmyr1ZYRGJ3F46F4hmJxy) | 4:01 | 2024-02-12 | 2024-02-20 |
+| [K21 Cypher: 饒舌歌](https://open.spotify.com/track/5QHSpVeeJDYyXaUgsk5Ofv) | [Soft Lipa](https://open.spotify.com/artist/3Xp3DA50zRP4TYOtNR7k1T), [Gordon](https://open.spotify.com/artist/4L4ArdVJzY6Uxbd82fJjqu), [Miss Ko 葛仲珊](https://open.spotify.com/artist/4qsJVo9DrBRnCzp3itrjdg), [DJ Didilong](https://open.spotify.com/artist/4VP44ZwK51R0y7ZbjJLHJR), [Leo王](https://open.spotify.com/artist/5Zn94mKQQYVZUvhiIXeXdP), [春艷](https://open.spotify.com/artist/20Ire8k6z7JX4iCFunLxxA), [Jerry Li](https://open.spotify.com/artist/0PSG0vJNGf6Nc0Vu0S1yFW), [PUZZLEMAN](https://open.spotify.com/artist/5cqDJ1LV02tRyfWJoijkpZ), [DJ MR.GIN](https://open.spotify.com/artist/6MKzM3qdx7k5WRQa1BBZIP), [陳嫺靜](https://open.spotify.com/artist/4wbipbaGeTXkuF5paNuJqB), [趙翊帆](https://open.spotify.com/artist/4aayM0ChfIX46qI4eBCgMN), [方品融](https://open.spotify.com/artist/4Z5hQV5kCmLtsWuhHvIVJ9) | [K21 Cypher: 饒舌歌](https://open.spotify.com/album/7BrzSzgRVzNCxIzyEjXPG1) | 6:12 | 2026-12-11 |  |
 | [Kampung Girl 普通人](https://open.spotify.com/track/4e04LfP6YfVB7Lau3hI4Qh) | [DIOR 大穎](https://open.spotify.com/artist/0czbvTRVGHfCdRsJLxbBGQ) | [Kampung Girl 普通人](https://open.spotify.com/album/2eJ2zxPEN0ZiubESmgHK5V) | 3:33 | 2025-12-08 | 2025-12-30 |
 | [KARMA](https://open.spotify.com/track/3dX8hj0G8BJ2ID8ViyWDLZ) | [方品融](https://open.spotify.com/artist/4Z5hQV5kCmLtsWuhHvIVJ9) | [KARMA](https://open.spotify.com/album/1jKtCMcr9e1vL7loaBO5ZF) | 2:38 | 2026-10-29 |  |
 | [L!KE](https://open.spotify.com/track/1DAGzOx1hZTRyni4aC2yQU) | [JUD 陳泳希](https://open.spotify.com/artist/12oXAua3nGur2Ma3WHyCro) | [L!KE](https://open.spotify.com/album/5Utl9VItJfJR4TIbI2XsRM) | 2:44 | 2024-10-14 | 2024-10-22 |
@@ -597,6 +598,7 @@
 | [就說你想說的 \(電影《為我辦一場西式的喪禮》主題曲\)](https://open.spotify.com/track/1b5dVCDgYYrf61U1Ff0tmC) | [告五人](https://open.spotify.com/artist/6xErgeZYatiaQ36SB5bvi8) | [就說你想說的](https://open.spotify.com/album/0FqW8002vT95qoJRrxqBWT) | 5:50 | 2024-10-21 | 2025-01-14 |
 | [就讓我再陪你](https://open.spotify.com/track/7BFnxun8jv30AMFYvAFORN) | [8lak](https://open.spotify.com/artist/08MxYfoyNQpx314MAppI8w) | [就讓我再陪你](https://open.spotify.com/album/0KrJsMfMOoXbAXOMpywft3) | 3:41 | 2025-03-17 | 2025-09-10 |
 | [左轉燈 \(1000 Times+1\)](https://open.spotify.com/track/3P6hXhSXC85qbaO9o9SaTz) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM), [mac ova seas](https://open.spotify.com/artist/1a3bTQmBNmgiY3U7sMh9pf) | [左轉燈 \(1000 Times+1\)](https://open.spotify.com/album/4s8LVjyZg1PpZdTTuu41Ts) | 3:17 | 2025-10-20 | 2026-05-08 |
+| [左轉燈 \(1000 Times+1\)](https://open.spotify.com/track/6KX7sIYgW6bk2hwlcYm6fO) | [Patrick Brasca](https://open.spotify.com/artist/1xCrrnnj9xif5G0y3ie5dM), [mac ova seas](https://open.spotify.com/artist/1a3bTQmBNmgiY3U7sMh9pf) | [BAD IDEA](https://open.spotify.com/album/2DOpZAVuMfTjrW7OnPGOhr) | 3:17 | 2026-12-11 |  |
 | [左邊的人](https://open.spotify.com/track/1n6zzsU50f2nGCvCD7UMx6) | [陳華](https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um) | [左邊的人](https://open.spotify.com/album/4J9l1jwAMA1M6rQ1qb2MVq) | 3:36 | 2024-08-26 | 2024-11-19 |
 | [左邊的人](https://open.spotify.com/track/53mUs093O4TcLm7yh86NjX) | [陳華](https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um) | [在極度愛你的日子裡](https://open.spotify.com/album/1O4zPDiUzt2SkDCWueiiBt) | 3:36 | 2024-11-25 | 2025-06-17 |
 | [已读不回](https://open.spotify.com/track/60Xz32l5rkZIM6r2TMyw81) | [Kelly Yu](https://open.spotify.com/artist/5R56NYbLCC2HpOwlYBnmeN) | [已读不回](https://open.spotify.com/album/7KK1SQDVOTcELhlLKOwxFD) | 3:39 | 2024-01-15 | 2024-01-23 |
@@ -831,7 +833,7 @@
 | [早安](https://open.spotify.com/track/6RG2TmuPNynYrecZbBGKTh) | [芒果醬 Mango Jump](https://open.spotify.com/artist/1t1GIb4bb1lARAXwWEekUN) | [早安](https://open.spotify.com/album/6yqp5T9naNRKg8ubVy5Wjo) | 3:31 | 2025-04-14 | 2025-04-22 |
 | [早安，午安，晚安 \(feat\. 陳華 \)](https://open.spotify.com/track/0khb2wGlrHas2y9BbEN325) | [Tr33](https://open.spotify.com/artist/5CkI8NcGv6BgLBOaKtgZws), [陳華](https://open.spotify.com/artist/5ZxRmJ21NzjxD2ZGBxi7um) | [早安，午安，晚安 \(feat\. 陳華 \)](https://open.spotify.com/album/5TyyA52nHbMw4q8uq9JFCe) | 4:24 | 2026-10-08 |  |
 | [时不时回头](https://open.spotify.com/track/0fUTrSX30uGW0efueo85qy) | [Ren Ran](https://open.spotify.com/artist/6f4srX54JFrLNK4aTJe2Sc) | [渐晚](https://open.spotify.com/album/3QMyal8UJrvavuxeLMMbW6) | 4:14 | 2024-06-03 | 2024-06-11 |
-| [明信片](https://open.spotify.com/track/7kbp6vt7t1otWCBeTFM0br) | [PPlin 林芃逸](https://open.spotify.com/artist/6w4UFdB9juoTUzWhBJeOlw), [TIAB](https://open.spotify.com/artist/2JbEBRuLXBuU1Cm4SLYQJ0) | [明信片](https://open.spotify.com/album/6t1xZsxupbeHMf0iENxFhZ) | 3:43 | 2026-09-17 |  |
+| [明信片](https://open.spotify.com/track/7kbp6vt7t1otWCBeTFM0br) | [PPlin 林芃逸](https://open.spotify.com/artist/6w4UFdB9juoTUzWhBJeOlw), [TIAB](https://open.spotify.com/artist/2JbEBRuLXBuU1Cm4SLYQJ0) | [明信片](https://open.spotify.com/album/6t1xZsxupbeHMf0iENxFhZ) | 3:43 | 2026-09-17 | 2026-12-11 |
 | [明天我在你身邊 \(電影《危機航線》片尾曲\)](https://open.spotify.com/track/67KtRQhwhQbSEl9SRHyuoq) | [Eric Chou](https://open.spotify.com/artist/5fEQLwq1BWWQNR8GzhOIvi) | [明天我在你身邊 \(電影《危機航線》片尾曲\)](https://open.spotify.com/album/6682vtcZcXjdmx9cZGQLR4) | 4:31 | 2024-09-23 | 2024-11-05 |
 | [明天會忘了誰的眼淚](https://open.spotify.com/track/41FdHYUiQYZzFwWSLV3pDU) | [Chen Linong](https://open.spotify.com/artist/33L43pzLHkc0qhwnfPLWAt) | [青春為名 下部曲 \- 淚](https://open.spotify.com/album/0MpbbsGmqIPOQufDQkl0Ju) | 3:58 | 2024-08-26 | 2024-09-03 |
 | [明年夏天我們會不會還在一起](https://open.spotify.com/track/3D8OZFu0Z9R1IWwKbrj6NA) | [Astro Bunny](https://open.spotify.com/artist/3PTsVPijj4pjIol9yML0rK) | [明年夏天我們會不會還在一起](https://open.spotify.com/album/4fB9VxxoY3WweTN76KIdWx) | 3:03 | 2024-11-04 | 2024-11-12 |
@@ -1099,6 +1101,7 @@
 | [聖誕星](https://open.spotify.com/track/0QZ5ixTvCuUbqfRN7x5jK4) | [Jay Chou](https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql), [Gary Yang](https://open.spotify.com/artist/4iFznCrxI2nlVer46cgvWG) | [聖誕星](https://open.spotify.com/album/0btE4CEOFvogF0mBkIvv9p) | 3:02 | 2024-01-15 | 2024-03-19 |
 | [聚光燈](https://open.spotify.com/track/0nmcxMPAZQHsJ0wsNlnLn5) | [斑恩Ben](https://open.spotify.com/artist/6GuDr0PBkuJF3z0xtcRKcJ) | [聚光燈](https://open.spotify.com/album/2YIY3Y78AsF3xXAQmmTnlI) | 2:57 | 2026-06-25 | 2026-09-18 |
 | [聰明鎮 \(Netflix 影集《聰明鎮》宣傳曲\)](https://open.spotify.com/track/3mAQPr6HpFl1PZ40Ik68wm) | [怪星](https://open.spotify.com/artist/7pd8OrAGWxfDR2ujHsVEvX) | [怪星電影院](https://open.spotify.com/album/4nYYB4OUnICXj9iTQArQGi) | 3:20 | 2026-08-20 | 2026-09-18 |
+| [聲音的隱喻](https://open.spotify.com/track/6V3XoMrmMNyaVrJhhqIxT5) | [LaLa Hsu](https://open.spotify.com/artist/3dI4Io8XE33J2o04ZwjR0Y) | [聲音的隱喻](https://open.spotify.com/album/5LFhJfK26lPIHaHtuH7b4U) | 4:26 | 2026-12-11 |  |
 | [聽你](https://open.spotify.com/track/6uLt2hCnQhjcB4RBOa9NjA) | [Sherman Zhuo](https://open.spotify.com/artist/6Ol8MzcK4ARqC8cTJbFxAw) | [交叉路口 Junctions](https://open.spotify.com/album/6shAWWZ2xrAjXgVPk11KZI) | 3:51 | 2025-11-10 | 2025-11-18 |
 | [背光的角色](https://open.spotify.com/track/7FP5KV7UzUNE0HMDfSXCmp) | [蕭景鴻](https://open.spotify.com/artist/2Gc59qel2tAk77ABsaCQDM) | [蕭景鴻 首張同名專輯](https://open.spotify.com/album/4METGEdv8Mxihlyq7J4Kjc) | 4:26 | 2026-07-16 | 2026-10-23 |
 | [能不能](https://open.spotify.com/track/7I4pOB2FJQtwLTXmmuQrl4) | [1K](https://open.spotify.com/artist/3jA4yAKBVxi0j63Fglm1pU) | [能不能](https://open.spotify.com/album/5Jp73qPA6Tet1ep1bOyGQU) | 3:19 | 2024-11-18 | 2024-11-26 |

@@ -4,7 +4,7 @@
 
 > Christmas favourites played on music box and glockenspiel.
 
-79 songs - 2 hr 36 min
+80 songs - 2 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [Away In A Manger \(Bells Lullaby Cover\)](https://open.spotify.com/track/11RLczo5NwXVkH98tqNa9V) | [Jolly Starlings](https://open.spotify.com/artist/34fFFb8Tq5nqhqa03Qjg2h) | [Away In A Manger \(Bells Lullaby Cover\)](https://open.spotify.com/album/2DMPLRZcGsQ5ePYSAidglq) | 3:33 | 2025-12-18 | 2026-11-20 |
 | [Baby It´s Cold outside](https://open.spotify.com/track/4h1fmBiCJG8VHHChAk8u7o) | [Fiona Kwinn](https://open.spotify.com/artist/6XbGfIFgEv0UY8G7PMpqTH) | [Baby It´s Cold outside](https://open.spotify.com/album/7ak6wtFConKfemEAXBYmeU) | 1:52 | 2023-11-23 | 2025-09-05 |
 | [Before the Morning](https://open.spotify.com/track/2HZ7HhpDLP5wMPE87hU8SU) | [Nicolai Petrov](https://open.spotify.com/artist/6HMX92wBEHp2HKo0x3KahZ) | [Jingle Bells](https://open.spotify.com/album/22HNDMbPPHggOXJgFTq4YC) | 2:15 | 2023-11-23 |  |
+| [Bells for a Sleeping Star](https://open.spotify.com/track/06v3kgYsX9TYpwHxAC0tSQ) | [Ted Barney](https://open.spotify.com/artist/3HZIzjAYSYsbEIj7MwSjmo) | [Bells for a Sleeping Star](https://open.spotify.com/album/3yhpE9nAIz1SD7HdpxJcUA) | 2:20 | 2026-12-11 |  |
 | [Blue Christmas](https://open.spotify.com/track/6QGzdaZSc9PanRN6aAuIcH) | [Dinky Donkey](https://open.spotify.com/artist/4574eyNS2pgBzhBc11Js7O) | [Sleigh Ride](https://open.spotify.com/album/7APkTdj46yR84I4EORhS1v) | 1:41 | 2023-11-23 |  |
 | [Christmas Lights](https://open.spotify.com/track/6EiE4MvZZeaciwpOkVbT9T) | [Planet of Dreams](https://open.spotify.com/artist/5dlacbkU1ZwH07oo3nBHAE) | [Christmas Lights](https://open.spotify.com/album/1Yg0Ynl5FazOtgdY7Adduf) | 2:39 | 2026-11-20 |  |
 | [Christmas Magic](https://open.spotify.com/track/72EQONt6qC7qBDCqFZ6U1F) | [Henry Moore](https://open.spotify.com/artist/2WvmYVLVIsquWGGtlc2iKm) | [My Favorite Christmas Songs](https://open.spotify.com/album/56qRlDlIg0yiqhIo95PwN5) | 2:28 | 2023-11-23 |  |

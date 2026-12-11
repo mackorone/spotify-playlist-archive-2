@@ -5887,6 +5887,32 @@
     },
     {
       "album": {
+        "name": "Teleza",
+        "url": "https://open.spotify.com/album/1EOqBzY7GoFyew0b3hbDYQ"
+      },
+      "artists": [
+        {
+          "name": "Moji Shortbabaa",
+          "url": "https://open.spotify.com/artist/75LES04hIh8qYY8Oqdp7rn"
+        },
+        {
+          "name": "Garvey Royal",
+          "url": "https://open.spotify.com/artist/16Kak1UGaE15pDnmAhdH2N"
+        },
+        {
+          "name": "Desito",
+          "url": "https://open.spotify.com/artist/718S1VasYwwx7zzfBwaNZ9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204909,
+      "name": "Teleza",
+      "url": "https://open.spotify.com/track/0swFpB7nLEN1NpbFdzYlbF"
+    },
+    {
+      "album": {
         "name": "TEMBEA",
         "url": "https://open.spotify.com/album/59b7qV0UrKkmT6mvLzL5Tw"
       },
@@ -6208,6 +6234,28 @@
       "duration_ms": 215000,
       "name": "Umenipea (feat. Subiri Jay)",
       "url": "https://open.spotify.com/track/4LC16THJEl85dmJwYphkxY"
+    },
+    {
+      "album": {
+        "name": "Umenipendelea",
+        "url": "https://open.spotify.com/album/4IYmge0zN2JjU37G2SatPT"
+      },
+      "artists": [
+        {
+          "name": "Obby Alpha",
+          "url": "https://open.spotify.com/artist/0PN2wNxxBHNUa4OQPb1ev6"
+        },
+        {
+          "name": "S2kizzy",
+          "url": "https://open.spotify.com/artist/3qnWVd92pqdPqRk7GGnuMc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "Umenipendelea",
+      "url": "https://open.spotify.com/track/7q74HTRooNPpADpYeKKz0L"
     },
     {
       "album": {

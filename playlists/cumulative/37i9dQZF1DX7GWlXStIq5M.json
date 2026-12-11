@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-03-24",
-  "description": "Hits e novidades do pop experimental no mesmo palco! Foto: Maya",
+  "description": "Hits e novidades do pop experimental no mesmo palco! Foto: Caike Souza",
   "name": "Palco POP",
   "tracks": [
     {
@@ -1165,6 +1165,24 @@
     },
     {
       "album": {
+        "name": "Ai Que Cal\u00f4",
+        "url": "https://open.spotify.com/album/6MscgVM25m95jo0K7LXlzd"
+      },
+      "artists": [
+        {
+          "name": "Nina Oliveira",
+          "url": "https://open.spotify.com/artist/5VCRm5ymb1B8lybUhaDIN1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171500,
+      "name": "Ai Que Cal\u00f4",
+      "url": "https://open.spotify.com/track/41gcVLYbBmt3nzHEfXI04Q"
+    },
+    {
+      "album": {
         "name": "Ai, Que Calor",
         "url": "https://open.spotify.com/album/1ZdCeqypeVqs47668BjdkZ"
       },
@@ -1846,7 +1864,7 @@
       ],
       "date_added": "2025-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 142926,
       "name": "AMOR PROIBIDO",
       "url": "https://open.spotify.com/track/0IYpbxDn2SzqblvhHFYlgH"
@@ -2274,6 +2292,28 @@
       "duration_ms": 180000,
       "name": "Assome",
       "url": "https://open.spotify.com/track/0NZWoFnMcmLxEK1zENu1dR"
+    },
+    {
+      "album": {
+        "name": "Atemporal",
+        "url": "https://open.spotify.com/album/6CpppUIBXKYGjz4u8rgPfV"
+      },
+      "artists": [
+        {
+          "name": "Mari Winter",
+          "url": "https://open.spotify.com/artist/2gpt4qdFrBhmtYFgSyHxrb"
+        },
+        {
+          "name": "Juce Rock",
+          "url": "https://open.spotify.com/artist/0536dOi2J2UZ7GBMx0O4Gv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159395,
+      "name": "Atemporal",
+      "url": "https://open.spotify.com/track/7A0FTYuewl6JVOFlCsffGk"
     },
     {
       "album": {
@@ -3112,7 +3152,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158406,
       "name": "Barrastar",
       "url": "https://open.spotify.com/track/4Jx1jOwgcTtJkVj1bd1ZuQ"
@@ -3896,6 +3936,24 @@
       "duration_ms": 165609,
       "name": "BRINCADEIRA",
       "url": "https://open.spotify.com/track/6DT9JJRSc2eYhRK8oJpMyf"
+    },
+    {
+      "album": {
+        "name": "Abrindo Espa\u00e7os",
+        "url": "https://open.spotify.com/album/05vPIxlG7TSU82sizAzYnZ"
+      },
+      "artists": [
+        {
+          "name": "Camomila Ch\u00e1",
+          "url": "https://open.spotify.com/artist/6KiGSiuoS8WbCBPrnd4HTQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 360931,
+      "name": "Brisa",
+      "url": "https://open.spotify.com/track/4ywbGoxsrNOuPg39koDkJh"
     },
     {
       "album": {
@@ -6212,7 +6270,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 193280,
       "name": "DANCE!",
       "url": "https://open.spotify.com/track/4q7cHdFobEd0QJh4VdwEIt"
@@ -7644,6 +7702,24 @@
       "duration_ms": 182779,
       "name": "dopado",
       "url": "https://open.spotify.com/track/25xpyg4ACV5XjO7yaX5SMy"
+    },
+    {
+      "album": {
+        "name": "Dose Engano",
+        "url": "https://open.spotify.com/album/0LGGClCTgxX2RH4IKHlONi"
+      },
+      "artists": [
+        {
+          "name": "Saf\u00ed",
+          "url": "https://open.spotify.com/artist/1LcbV2SKedrIQ9SNxm0Ww0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157000,
+      "name": "Dose Engano",
+      "url": "https://open.spotify.com/track/4ePSNVXXH8hZDjlz0TfETr"
     },
     {
       "album": {
@@ -10802,7 +10878,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 146207,
       "name": "G\u00eanio",
       "url": "https://open.spotify.com/track/1AXd6Stc35X0Es2a9xapwB"
@@ -12268,7 +12344,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 192241,
       "name": "LCD (feat. kouth)",
       "url": "https://open.spotify.com/track/1pcSp1ZZxInmzkFRKSfosW"
@@ -12864,7 +12940,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171428,
       "name": "L\u00c1 DE CIMA (1999)",
       "url": "https://open.spotify.com/track/7nCQ8BbP2uCHWqiYJJzex9"
@@ -15658,6 +15734,24 @@
       "duration_ms": 219333,
       "name": "Ni**as In Paris",
       "url": "https://open.spotify.com/track/4Li2WHPkuyCdtmokzW2007"
+    },
+    {
+      "album": {
+        "name": "Ningu\u00e9m me segura",
+        "url": "https://open.spotify.com/album/7klKjLRW3XwrxOKGFhYH1n"
+      },
+      "artists": [
+        {
+          "name": "Caike Souza",
+          "url": "https://open.spotify.com/artist/6tjtXcfi8CU4froDsEydxa"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209857,
+      "name": "Ningu\u00e9m me segura",
+      "url": "https://open.spotify.com/track/1BN7ZTqwz0Nds1Wg3zzKuF"
     },
     {
       "album": {
@@ -22228,7 +22322,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 341600,
       "name": "SENSA\u00c7\u00d5ES DE... (REVAMP)",
       "url": "https://open.spotify.com/track/4WlQZKwp9IMBpb6UcYwHTB"
@@ -22342,6 +22436,28 @@
       "duration_ms": 103384,
       "name": "SEQU\u00caNCIA COLOCAD\u00c3O",
       "url": "https://open.spotify.com/track/4zDaVEHAvqPiIQN7jKtmhM"
+    },
+    {
+      "album": {
+        "name": "Ser Teu Amor",
+        "url": "https://open.spotify.com/album/5PEo2OIltLBvj7XAKhPrjx"
+      },
+      "artists": [
+        {
+          "name": "Geovanna Jainy",
+          "url": "https://open.spotify.com/artist/0N8j1fdrTFzTCyzP4bGbSj"
+        },
+        {
+          "name": "Thiaguinsta",
+          "url": "https://open.spotify.com/artist/2sXqIkdBquVcHkQgt2eGt0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181147,
+      "name": "Ser Teu Amor",
+      "url": "https://open.spotify.com/track/4oXDcWDEDBp9qH5QdeyeMU"
     },
     {
       "album": {
@@ -23694,7 +23810,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165568,
       "name": "Tamborim",
       "url": "https://open.spotify.com/track/0331uqlvE3OmOHsSGkrGbB"
@@ -25593,6 +25709,40 @@
     },
     {
       "album": {
+        "name": "\u00c5NJO MA\u00dc:DEKAI",
+        "url": "https://open.spotify.com/album/3fxQanf6s3Ga2cTQy1bSYy"
+      },
+      "artists": [
+        {
+          "name": "Davi Sabbag",
+          "url": "https://open.spotify.com/artist/5XqH779LPE3MY0wFSg9JY8"
+        },
+        {
+          "name": "DJ \u00c5NJO",
+          "url": "https://open.spotify.com/artist/2dYbMv07G72igGiZeFkctO"
+        },
+        {
+          "name": "Katy da Voz e as abusadas",
+          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
+        },
+        {
+          "name": "FUSO!",
+          "url": "https://open.spotify.com/artist/2nVbDbaNm0KhD8zfkTk6pq"
+        },
+        {
+          "name": "RKills",
+          "url": "https://open.spotify.com/artist/4hnqmucHwl4H2F3N2bkgdn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243350,
+      "name": "Vale d\u00e5 Sombra (II)",
+      "url": "https://open.spotify.com/track/2f7tMGP4kSeZyPpAAne4aJ"
+    },
+    {
+      "album": {
         "name": "Vamos de Viagem",
         "url": "https://open.spotify.com/album/0bV6zqy93k54Cm6qUyZEZM"
       },
@@ -26022,7 +26172,7 @@
       ],
       "date_added": "2026-03-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 185333,
       "name": "Vida N\u00e3o Termina",
       "url": "https://open.spotify.com/track/7rxzphWZZtbafKVESNRpbi"

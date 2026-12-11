@@ -873,6 +873,24 @@
     },
     {
       "album": {
+        "name": "Awesome God",
+        "url": "https://open.spotify.com/album/2G1daAuJwvkBr6MUvjHEQe"
+      },
+      "artists": [
+        {
+          "name": "Jimmy D Psalmist",
+          "url": "https://open.spotify.com/artist/6weeLM99JwrUAncX6igRcs"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 353967,
+      "name": "Awesome God",
+      "url": "https://open.spotify.com/track/347YnxRtCIvW1Z3s3PdcsA"
+    },
+    {
+      "album": {
         "name": "Ayaaaa",
         "url": "https://open.spotify.com/album/7Dy3YwfcZwHtszp8T5u7Lg"
       },
@@ -3195,6 +3213,24 @@
     },
     {
       "album": {
+        "name": "Ever Needed",
+        "url": "https://open.spotify.com/album/2cgADSd5c5QCj0Quzm7mpZ"
+      },
+      "artists": [
+        {
+          "name": "Benji Kasule",
+          "url": "https://open.spotify.com/artist/53sV72PJJCP9xX96d6eFgh"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213975,
+      "name": "Ever Needed",
+      "url": "https://open.spotify.com/track/4vxVA1BXdLcb3cNETRKNcq"
+    },
+    {
+      "album": {
         "name": "Ever Present Help",
         "url": "https://open.spotify.com/album/2QBRXDYPqNvpKnWm2DBh7u"
       },
@@ -3850,7 +3886,7 @@
       ],
       "date_added": "2023-12-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 498332,
       "name": "For My Good (feat. Todd Galberth, Chandler Moore )",
       "url": "https://open.spotify.com/track/6QBOGJN18Sait5GtGJrW6k"
@@ -3984,7 +4020,7 @@
       ],
       "date_added": "2023-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 657059,
       "name": "Fragrance to Fire",
       "url": "https://open.spotify.com/track/7eGDM90StP3QFkcwJPaLRg"
@@ -4540,7 +4576,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 157988,
       "name": "Grass to Glory",
       "url": "https://open.spotify.com/track/1frh6yFwlonwIYDm2K48To"
@@ -6961,6 +6997,24 @@
     },
     {
       "album": {
+        "name": "Gratitude",
+        "url": "https://open.spotify.com/album/4zN1xpWCXUKETpWoAjiAzJ"
+      },
+      "artists": [
+        {
+          "name": "Joepraize",
+          "url": "https://open.spotify.com/artist/36zaJBikfrPslhG3cYnv8s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304921,
+      "name": "LORD I'M GRATEFUL",
+      "url": "https://open.spotify.com/track/6dXTX3YiPjOs4LdM0tj9Or"
+    },
+    {
+      "album": {
         "name": "Love",
         "url": "https://open.spotify.com/album/6PqDABWTAvZ67KGToVmrYi"
       },
@@ -8198,7 +8252,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 245454,
       "name": "Nikumbuke",
       "url": "https://open.spotify.com/track/1KfQkotQJ73JT93plHOxTh"

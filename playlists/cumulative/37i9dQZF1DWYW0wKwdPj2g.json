@@ -343,6 +343,24 @@
     },
     {
       "album": {
+        "name": "Art & Worship II The Experience (Live)",
+        "url": "https://open.spotify.com/album/7dJsB61QpFYlFiHzQSSxeY"
+      },
+      "artists": [
+        {
+          "name": "Khaya Mthethwa",
+          "url": "https://open.spotify.com/artist/0YJ3i0Hjw7aUuBoe4rUfPQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 336613,
+      "name": "Ancient Zion King - Live",
+      "url": "https://open.spotify.com/track/0kQJ1nBEfuCB73FQ2zrVeb"
+    },
+    {
+      "album": {
         "name": "Anesu (God with us) [Live]",
         "url": "https://open.spotify.com/album/5GI13g4MbffMBJe8adYamQ"
       },
@@ -1430,7 +1448,7 @@
       ],
       "date_added": "2024-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 826096,
       "name": "E Ti Tobi to (Live)",
       "url": "https://open.spotify.com/track/6CyvOdf4V0PM8mU3ktVzsh"
@@ -2058,7 +2076,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 763219,
       "name": "Gbemiwo - Live",
       "url": "https://open.spotify.com/track/0Xz9wb0uARMUcKKjcMY4uD"
@@ -2956,7 +2974,7 @@
       ],
       "date_added": "2024-03-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 867272,
       "name": "I Testify - Live",
       "url": "https://open.spotify.com/track/2hXrCdY4qSLeYLIgIhm5LI"
@@ -4198,7 +4216,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 852000,
       "name": "MOUNTAINS TREMBLE - Live",
       "url": "https://open.spotify.com/track/1JiH8Y5VAjuGmkcYPIHAaq"
@@ -5968,7 +5986,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 351502,
       "name": "So Good - Live",
       "url": "https://open.spotify.com/track/0QHfS2r97xd9VDPGS860UA"
@@ -5990,6 +6008,28 @@
       "duration_ms": 895059,
       "name": "Sogi Dinma - Live",
       "url": "https://open.spotify.com/track/0GfWb4fY2yBqw68W9plG4e"
+    },
+    {
+      "album": {
+        "name": "Sogo Lolo [Live]",
+        "url": "https://open.spotify.com/album/7cZXwxzZ36DbQ3nCqWy7kc"
+      },
+      "artists": [
+        {
+          "name": "Nyam Dung",
+          "url": "https://open.spotify.com/artist/2JGJRuhX6UnIOJB7DfW5iW"
+        },
+        {
+          "name": "Noro Nash",
+          "url": "https://open.spotify.com/artist/182A90ETlR8vEUoKiIgB6T"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 742000,
+      "name": "Sogo Lolo [Live]",
+      "url": "https://open.spotify.com/track/4YDFKD7Ea6qTVjdscluxOm"
     },
     {
       "album": {
@@ -6280,7 +6320,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 560944,
       "name": "The Entrance Procession - Live",
       "url": "https://open.spotify.com/track/799Lwti2ygmoiEDC20Uo16"
@@ -6576,7 +6616,7 @@
       ],
       "date_added": "2024-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 488338,
       "name": "Tobechukwu - Live",
       "url": "https://open.spotify.com/track/79zFqU5mmz9wnuKfjaiPJp"

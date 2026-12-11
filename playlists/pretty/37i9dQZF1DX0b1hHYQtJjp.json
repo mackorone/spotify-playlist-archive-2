@@ -1,12 +1,12 @@
 {
   "description": "Recent hits and new songs from your fave artists. Cover: Jamie Miller",
-  "num_followers": 957490,
+  "num_followers": 957526,
   "original_name": "Just Good Music",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAVdDSA0hDF5PKfmEs2HkRti3hbM",
+  "snapshot_id": "AAAAAONGIGZ4qfTAn2LXGUw1KtcsdDji",
   "tracks": [
     {
       "added_at": "2026-08-21 04:02:41",
@@ -209,22 +209,6 @@
       "url": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA"
     },
     {
-      "added_at": "2026-11-20 05:02:24",
-      "album": {
-        "name": "Lucky Me",
-        "url": "https://open.spotify.com/album/60ohkB52oyMIZNKtPNAp2S"
-      },
-      "artists": [
-        {
-          "name": "Ian Harrison",
-          "url": "https://open.spotify.com/artist/5KNwR0B4tskwLbpfPtt1LG"
-        }
-      ],
-      "duration_ms": 142590,
-      "name": "Lucky Me",
-      "url": "https://open.spotify.com/track/7JmAPZJMAf7VBq8rrCwduu"
-    },
-    {
       "added_at": "2026-10-02 04:00:57",
       "album": {
         "name": "Midnight Crisis",
@@ -239,22 +223,6 @@
       "duration_ms": 207654,
       "name": "Midnight Crisis",
       "url": "https://open.spotify.com/track/2EKRvcVCzYfamZCUWdYBJk"
-    },
-    {
-      "added_at": "2026-12-04 16:13:16",
-      "album": {
-        "name": "Lovesick Lounge",
-        "url": "https://open.spotify.com/album/0OqBFqUW3RgEcjyZTSmhyJ"
-      },
-      "artists": [
-        {
-          "name": "Spencer Sutherland",
-          "url": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C"
-        }
-      ],
-      "duration_ms": 192421,
-      "name": "Lovesick Lounge",
-      "url": "https://open.spotify.com/track/64sKMwZEfHSx79NeOSx5ES"
     },
     {
       "added_at": "2026-10-23 04:12:14",
@@ -273,22 +241,6 @@
       "url": "https://open.spotify.com/track/071WCTT7JXeHRFjMMX5MaT"
     },
     {
-      "added_at": "2026-11-13 05:02:16",
-      "album": {
-        "name": "Cruel World\u2026So It Ends",
-        "url": "https://open.spotify.com/album/0Q6uk8wBcCwONqiYROLo8U"
-      },
-      "artists": [
-        {
-          "name": "Holly Humberstone",
-          "url": "https://open.spotify.com/artist/0nnYdIpahs41QiZ9MWp5Wx"
-        }
-      ],
-      "duration_ms": 203021,
-      "name": "Killing The Mood",
-      "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
-    },
-    {
       "added_at": "2026-11-09 19:31:56",
       "album": {
         "name": "Lonely Guy",
@@ -303,6 +255,74 @@
       "duration_ms": 169040,
       "name": "Lonely Guy",
       "url": "https://open.spotify.com/track/1sd7RBCgu3CbV8QiiB7jn0"
+    },
+    {
+      "added_at": "2026-12-11 05:01:37",
+      "album": {
+        "name": "Empty Pages (with Ingrid Michaelson)",
+        "url": "https://open.spotify.com/album/0A8UWOcxgb9h13evjbFqPU"
+      },
+      "artists": [
+        {
+          "name": "Ryan Nealon",
+          "url": "https://open.spotify.com/artist/6eeu1cHi3LjiKnTxa7eJux"
+        },
+        {
+          "name": "Ingrid Michaelson",
+          "url": "https://open.spotify.com/artist/2vm8GdHyrJh2O2MfbQFYG0"
+        }
+      ],
+      "duration_ms": 167625,
+      "name": "Empty Pages (with Ingrid Michaelson)",
+      "url": "https://open.spotify.com/track/1L3oc2ztDicgd67I41XfKF"
+    },
+    {
+      "added_at": "2026-11-20 05:02:24",
+      "album": {
+        "name": "Lucky Me",
+        "url": "https://open.spotify.com/album/60ohkB52oyMIZNKtPNAp2S"
+      },
+      "artists": [
+        {
+          "name": "Ian Harrison",
+          "url": "https://open.spotify.com/artist/5KNwR0B4tskwLbpfPtt1LG"
+        }
+      ],
+      "duration_ms": 142590,
+      "name": "Lucky Me",
+      "url": "https://open.spotify.com/track/7JmAPZJMAf7VBq8rrCwduu"
+    },
+    {
+      "added_at": "2026-12-04 16:13:16",
+      "album": {
+        "name": "Lovesick Lounge",
+        "url": "https://open.spotify.com/album/0OqBFqUW3RgEcjyZTSmhyJ"
+      },
+      "artists": [
+        {
+          "name": "Spencer Sutherland",
+          "url": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C"
+        }
+      ],
+      "duration_ms": 192421,
+      "name": "Lovesick Lounge",
+      "url": "https://open.spotify.com/track/64sKMwZEfHSx79NeOSx5ES"
+    },
+    {
+      "added_at": "2026-11-13 05:02:16",
+      "album": {
+        "name": "Cruel World\u2026So It Ends",
+        "url": "https://open.spotify.com/album/0Q6uk8wBcCwONqiYROLo8U"
+      },
+      "artists": [
+        {
+          "name": "Holly Humberstone",
+          "url": "https://open.spotify.com/artist/0nnYdIpahs41QiZ9MWp5Wx"
+        }
+      ],
+      "duration_ms": 203021,
+      "name": "Killing The Mood",
+      "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
     },
     {
       "added_at": "2026-09-25 04:03:24",
@@ -1151,26 +1171,6 @@
       "duration_ms": 226305,
       "name": "This Heart Of Mine",
       "url": "https://open.spotify.com/track/3LZ5f8AcX36noWF4X1PkZO"
-    },
-    {
-      "added_at": "2026-09-18 13:52:21",
-      "album": {
-        "name": "GET EVEN",
-        "url": "https://open.spotify.com/album/1npdSboUQi3hE4rrlPh17O"
-      },
-      "artists": [
-        {
-          "name": "The Kid LAROI",
-          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
-        },
-        {
-          "name": "GIV\u0112ON",
-          "url": "https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP"
-        }
-      ],
-      "duration_ms": 168986,
-      "name": "GET EVEN (feat. GIVEON)",
-      "url": "https://open.spotify.com/track/3LdHQCpIe5HQKsimwG4izX"
     },
     {
       "added_at": "2026-09-18 04:00:21",

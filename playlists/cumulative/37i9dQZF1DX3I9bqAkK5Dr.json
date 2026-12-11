@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-05-19",
-  "description": "Check out the emerging independent tracks from these Telugu Artists!\nCover : Krishna Tejasvi",
+  "description": "Check out the emerging independent tracks from these Telugu Artists!\nCover : Prudhvi Chandra",
   "name": "Telugu Indie",
   "tracks": [
     {
@@ -892,7 +892,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 148500,
       "name": "Better Than Yesterday",
       "url": "https://open.spotify.com/track/1X0F2svtTzNJHzQcf0GS7t"
@@ -1926,7 +1926,7 @@
       ],
       "date_added": "2026-04-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154830,
       "name": "Deela Paddaane",
       "url": "https://open.spotify.com/track/5p9JV175zSaixDW2lMsnD4"
@@ -2290,7 +2290,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 227666,
       "name": "Ee Premanthaa Neeve",
       "url": "https://open.spotify.com/track/1QFEtarIwjZapBf7PMxKMM"
@@ -4220,6 +4220,28 @@
       "duration_ms": 246157,
       "name": "Kalama",
       "url": "https://open.spotify.com/track/7ca4IX3llXwpuXhD6v9TBk"
+    },
+    {
+      "album": {
+        "name": "Kalarani (Female Version)",
+        "url": "https://open.spotify.com/album/6RJ6R8E3ryTc3b0BRQJHNw"
+      },
+      "artists": [
+        {
+          "name": "Lakshay Naidu",
+          "url": "https://open.spotify.com/artist/0YQyBEDDFz2jQRRS8aaQ7Y"
+        },
+        {
+          "name": "Saloni",
+          "url": "https://open.spotify.com/artist/0FBuuG9cTMxcXgo4y7tudu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210652,
+      "name": "Kalarani - Female Version",
+      "url": "https://open.spotify.com/track/6bYLX5TQczZBpuTVdem7n9"
     },
     {
       "album": {
@@ -8355,6 +8377,32 @@
     },
     {
       "album": {
+        "name": "Oo Yuddanni",
+        "url": "https://open.spotify.com/album/7lPpTHmuvIyu82ZB9urfQH"
+      },
+      "artists": [
+        {
+          "name": "Prudhvi Chandra",
+          "url": "https://open.spotify.com/artist/4xUI2yJe8cZHYGhS8rk1oR"
+        },
+        {
+          "name": "Riyo Antony",
+          "url": "https://open.spotify.com/artist/7okgOgcbCs9rwaK7GFdkxx"
+        },
+        {
+          "name": "Nagendra Gopu",
+          "url": "https://open.spotify.com/artist/0JmbOI00p0Mm5LVRbknDPl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217862,
+      "name": "Oo Yuddanni",
+      "url": "https://open.spotify.com/track/6XujmhtURmQPpBMduiH9gC"
+    },
+    {
+      "album": {
         "name": "Ooha Lokam",
         "url": "https://open.spotify.com/album/19uukihI8I9TtPl5wNSmT4"
       },
@@ -8830,6 +8878,24 @@
       "duration_ms": 306465,
       "name": "Paruguna Raave",
       "url": "https://open.spotify.com/track/2S9GsyC3Nka76RGX8AXe1e"
+    },
+    {
+      "album": {
+        "name": "Paruvaanney",
+        "url": "https://open.spotify.com/album/2JkxzS1XgCRhO88JsQO5Fp"
+      },
+      "artists": [
+        {
+          "name": "Arka",
+          "url": "https://open.spotify.com/artist/0QG7C7jjHPQTOf4GBJhXyA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218339,
+      "name": "Paruvaanney",
+      "url": "https://open.spotify.com/track/74PtAdlx7LTxjziT5LCr19"
     },
     {
       "album": {
@@ -11108,7 +11174,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 144405,
       "name": "SPICYGANG",
       "url": "https://open.spotify.com/track/5hjOo3JUkew4wosrTIkGa1"
@@ -12604,6 +12670,28 @@
       "duration_ms": 181552,
       "name": "Vennela",
       "url": "https://open.spotify.com/track/5WPphyuv7OeTyqeZ3KkJ5i"
+    },
+    {
+      "album": {
+        "name": "Vennela",
+        "url": "https://open.spotify.com/album/5jP2efNCyQOAMtwnmBIlx7"
+      },
+      "artists": [
+        {
+          "name": "Hemachandra Vedala",
+          "url": "https://open.spotify.com/artist/26R3WRFIf6FbbNAQuMIjkN"
+        },
+        {
+          "name": "Baidurjya Banerjee",
+          "url": "https://open.spotify.com/artist/2qnVYtcJJ7SzjuOJdxTuNZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186600,
+      "name": "Vennela",
+      "url": "https://open.spotify.com/track/3nruLH0QSVjjTixTM2i7H6"
     },
     {
       "album": {

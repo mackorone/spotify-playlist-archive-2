@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZdsS73T1ogG.md) - [plain]
 
 > Descubre lo más nuevo del movimiento\. Cover: Ovi, Victor Mendivil & Kris R.
 
-[Spotify](https://open.spotify.com/user/spotify) - 592,643 likes - 100 songs - 5 hr 31 min
+[Spotify](https://open.spotify.com/user/spotify) - 592,898 likes - 100 songs - 5 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZdsS73T1ogG.md) - [plain]
 | 5 | [GIN TONIC](https://open.spotify.com/track/5r499Gq3m3FitQsTf6kEG8) | [El Bogueto](https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP), [LENCHO](https://open.spotify.com/artist/34pmYm95tyjrnk8Cbj6nFo), [Bastian](https://open.spotify.com/artist/4K7sffC0683anJ57UKBzyD) | [GIN TONIC](https://open.spotify.com/album/2t3668JsXTsfDoUjokLgRQ) | 3:15 |
 | 6 | [NAH 4 REAL](https://open.spotify.com/track/1nu5RWGJ9YLM7fsApy0uBW) | [El Americano 4KT](https://open.spotify.com/artist/7JGdIwHe5RyFZvLEuRdR7N), [THE FAVORITES](https://open.spotify.com/artist/7xCeAo7w31Gmz29052qZ5I) | [LAS PIRATIA 2.0](https://open.spotify.com/album/4jSPwznLbj9qC49kjiDmjl) | 2:31 |
 | 7 | [Tremendo Desastre](https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [Tremendo Desastre](https://open.spotify.com/album/6SO08tJ1GFnMqzXLzA9E3t) | 3:22 |
-| 8 | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
+| 8 | [Malas Ideas](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
 | 9 | [LNMLDM](https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq) | [Hades66](https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE) | [LNMLDM](https://open.spotify.com/album/1nEcDPHutEtjsWpvjHuPhR) | 2:44 |
 | 10 | [Últimamente \- W Sound 11](https://open.spotify.com/track/4JHDGUA2KSuqCNYtxQj44s) | [W Sound](https://open.spotify.com/artist/5uwa6tAMMfNbBFIHiI6NV4), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo), [Ovy On The Drums](https://open.spotify.com/artist/3m5qlPf2OkihLz3dRYnkPA) | [Últimamente \(W Sound 11\)](https://open.spotify.com/album/6MZHIyPHLsTxQs0SqM3ipK) | 3:39 |
 | 11 | [Humo](https://open.spotify.com/track/24xDth4qMHXeAiiOkPlso0) | [Kaydy Cain](https://open.spotify.com/artist/4nXXIxTneJksvGXrlmX8oA), [Khaled](https://open.spotify.com/artist/2YxK9SbJeVfkfk6QWHqj8K), [Yung Beef](https://open.spotify.com/artist/1rTUwYS38LkQTlT2fhikch), [Pipo Beatz](https://open.spotify.com/artist/5zDVnUun4YSqFlbGk0W1kZ) | [Humo](https://open.spotify.com/album/2BP58NNynNi88ap4GrDBKU) | 3:48 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZdsS73T1ogG.md) - [plain]
 | 99 | [ALL WHITE REMIX \(feat\. Conep, VEI HABACHE\)](https://open.spotify.com/track/1u8ISwHTmcb1eEr7xWuMtT) | [FANTA ROSARIO](https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN), [Tommy Blanco](https://open.spotify.com/artist/37GpjLgunGgS7iDMCp5Cch), [De La Ghetto](https://open.spotify.com/artist/3EiLUeyEcA6fbRPSHkG5kb), [Brray](https://open.spotify.com/artist/1GKIlPFdcewHtpDVCQ8zmJ), [Conep](https://open.spotify.com/artist/5kCv5opFav2P7nPl8FiEQx), [VEI HABACHE](https://open.spotify.com/artist/2sLkiZWy89QT6JzA3uP56Z) | [ALL WHITE REMIX \(feat\. Conep, VEI HABACHE\)](https://open.spotify.com/album/6qYxkhMJ2vzxkRrlXzsP1m) | 5:53 |
 | 100 | [SI ME HICIERA EL DE LA LENGUA \(REMIX\) \(feat\. Luar La L\)](https://open.spotify.com/track/1ILSTelC5zM5zF1zMgb9pE) | [FANTA ROSARIO](https://open.spotify.com/artist/60QJavT1315GeS57lU0YXN), [Jon Z](https://open.spotify.com/artist/5bWUlnPx9OYKsLiUJrhCA1), [Hades66](https://open.spotify.com/artist/4CQdcx66F116k2db2Y0rjE), [Ñengo Flow](https://open.spotify.com/artist/12vb80Km0Ew53ABfJOepVz), [Luar La L](https://open.spotify.com/artist/4axKuDPr6WKcDCyh8vueTY) | [SI ME HICIERA EL DE LA LENGUA \(REMIX\) \(feat\. Luar La L\)](https://open.spotify.com/album/7j6wj2Hw3jsgGqxbjAoLFe) | 5:24 |
 
-Snapshot ID: `AAAAALe0IIKE9CgsIOxdP0x3szXHBye7`
+Snapshot ID: `AAAAAE5JxqNcIR1Ct83CZdDccxej5OUF`

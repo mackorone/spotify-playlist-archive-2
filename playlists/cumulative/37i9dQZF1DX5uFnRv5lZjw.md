@@ -4,7 +4,7 @@
 
 > doom scrolling is out, off\-grid is in.
 
-140 songs - 5 hr 55 min
+141 songs - 5 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -115,6 +115,7 @@
 | [Soft Remains](https://open.spotify.com/track/2aCCSgGdfxQhFG959qfvXc) | [Lyraen](https://open.spotify.com/artist/0UWho9zZbWeCzDCPKaebro) | [Soft Remains](https://open.spotify.com/album/4KSGCtwTfz11gWnLc1OWOJ) | 3:33 | 2026-07-03 |  |
 | [Sole In Viso](https://open.spotify.com/track/46o8PS9zl4HryzFZEVgtwm) | [Emilio Abruzzo](https://open.spotify.com/artist/3Cmm3KzKAdZM69mMxxLaDK) | [Sole In Viso](https://open.spotify.com/album/6spKUg9mnuj7UNvjOR5w7S) | 2:23 | 2025-03-07 | 2025-06-11 |
 | [something familiar](https://open.spotify.com/track/49AZECHl99ZaUVgHa4JjqM) | [reinë](https://open.spotify.com/artist/4KMRoxw1UPjNsfY53yIfYR) | [something familiar](https://open.spotify.com/album/4oB5z70NjRTQTaoI4QtZau) | 2:51 | 2025-09-17 |  |
+| [Song for Hope](https://open.spotify.com/track/64QjD2Sg4X4ouodvWaizl6) | [Alexis Ffrench](https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX) | [Song for Hope](https://open.spotify.com/album/2D1p3Qe7vrsuQ9TfzpY6n9) | 2:54 | 2026-12-11 |  |
 | [Sonnenstrahl](https://open.spotify.com/track/2aXvROAzTzbFK7HQ5ML2Gh) | [Dwight Rivera](https://open.spotify.com/artist/418rmHL9Xl5t9hCYF1Wgyl) | [Sonnenstrahl](https://open.spotify.com/album/6VUDEyOIb2fIC6XHq5Y41f) | 2:50 | 2025-12-01 |  |
 | [Strangely Familiar](https://open.spotify.com/track/2nsOZMaNxxtd79bJ7dbxLb) | [Skaresnø](https://open.spotify.com/artist/6hLr4Lg3n1F95Xmzn8ZcnA) | [Strangely Familiar](https://open.spotify.com/album/0690iOy21OddNlV3HRLEgD) | 3:22 | 2025-05-13 |  |
 | [stronghold](https://open.spotify.com/track/5jG7oYc2pE5KptTutOzQWQ) | [Elarune](https://open.spotify.com/artist/0AGFEF0rviLWBlKn1DBeUu) | [stronghold](https://open.spotify.com/album/64ddUi0c1mXgTZhKIzUT0Z) | 2:05 | 2025-09-17 |  |

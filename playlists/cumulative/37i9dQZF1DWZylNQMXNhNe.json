@@ -6027,6 +6027,40 @@
     },
     {
       "album": {
+        "name": "\u00c5NJO MA\u00dc:DEKAI",
+        "url": "https://open.spotify.com/album/3fxQanf6s3Ga2cTQy1bSYy"
+      },
+      "artists": [
+        {
+          "name": "Davi Sabbag",
+          "url": "https://open.spotify.com/artist/5XqH779LPE3MY0wFSg9JY8"
+        },
+        {
+          "name": "DJ \u00c5NJO",
+          "url": "https://open.spotify.com/artist/2dYbMv07G72igGiZeFkctO"
+        },
+        {
+          "name": "Katy da Voz e as abusadas",
+          "url": "https://open.spotify.com/artist/18d98atAsxwOOhHGF9Mhxb"
+        },
+        {
+          "name": "FUSO!",
+          "url": "https://open.spotify.com/artist/2nVbDbaNm0KhD8zfkTk6pq"
+        },
+        {
+          "name": "RKills",
+          "url": "https://open.spotify.com/artist/4hnqmucHwl4H2F3N2bkgdn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243350,
+      "name": "Vale d\u00e5 Sombra (II)",
+      "url": "https://open.spotify.com/track/2f7tMGP4kSeZyPpAAne4aJ"
+    },
+    {
+      "album": {
         "name": "Vampira (Remix)",
         "url": "https://open.spotify.com/album/5a1QHyVkFNM1paAMHIZZ3B"
       },

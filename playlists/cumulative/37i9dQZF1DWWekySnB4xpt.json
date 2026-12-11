@@ -819,6 +819,32 @@
     },
     {
       "album": {
+        "name": "CCS City: Flow City Vol. 1",
+        "url": "https://open.spotify.com/album/1CsnjTMUK68qd3O4cohJft"
+      },
+      "artists": [
+        {
+          "name": "3AM",
+          "url": "https://open.spotify.com/artist/1LU7BxbUvvuA4eNDdEO22D"
+        },
+        {
+          "name": "Skisia2",
+          "url": "https://open.spotify.com/artist/0i2AykTPNRZdh7qfCy8eor"
+        },
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198181,
+      "name": "CCS City",
+      "url": "https://open.spotify.com/track/4syqjCMU1EA3YQLm4BycUt"
+    },
+    {
+      "album": {
         "name": "De mi pu\u00f1o y letra - Edicion Coleccionista",
         "url": "https://open.spotify.com/album/1cz8fhax6HNiCSE1uuV2Vs"
       },
@@ -2430,7 +2456,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 138839,
       "name": "Las Cosas Que Solo Se Hacen En La Noche (feat. Nile Rodgers)",
       "url": "https://open.spotify.com/track/0z59N9OGE9pCeN9c0yMZHq"
@@ -2902,7 +2928,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 286869,
       "name": "Mi Casita - Spotify Sessions",
       "url": "https://open.spotify.com/track/5mpFH2jOuWjaiVnCYzuIvj"
@@ -3052,7 +3078,7 @@
       ],
       "date_added": "2021-12-17",
       "date_added_asterisk": false,
-      "date_removed": "2022-10-01",
+      "date_removed": null,
       "duration_ms": 192313,
       "name": "M\u00f3naco",
       "url": "https://open.spotify.com/track/3HgvO4B5LLmdPOT2d8cSZd"
@@ -3549,6 +3575,24 @@
     },
     {
       "album": {
+        "name": "quema",
+        "url": "https://open.spotify.com/album/5EgUo26VYrcCkpS4lKr1rE"
+      },
+      "artists": [
+        {
+          "name": "Andry Kiddos",
+          "url": "https://open.spotify.com/artist/3mXFyGsGwiXIybo2Sr4EG2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129000,
+      "name": "quema",
+      "url": "https://open.spotify.com/track/7B8PTPW61P6quUAipFr0S6"
+    },
+    {
+      "album": {
         "name": "Quiero (TDH's Version)",
         "url": "https://open.spotify.com/album/0mPX5LdIJMkxNUDYhAHncL"
       },
@@ -3650,7 +3694,7 @@
       ],
       "date_added": "2021-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191075,
       "name": "Reset",
       "url": "https://open.spotify.com/track/2vGR2udwxxgDzH1nRkIAAa"

@@ -2,9 +2,9 @@
 
 ### [R&B UK](https://open.spotify.com/playlist/37i9dQZF1DX942d1NzGgzk)
 
-> The latest of R&B rising in the UK\. Cover: zuriel.
+> The latest of R&B rising in the UK\. Cover: Two Tone
 
-668 songs - 1 day 10 hr 30 min
+669 songs - 1 day 10 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -536,6 +536,7 @@
 | [Since You've Been Gone](https://open.spotify.com/track/0xm6AATpiaDaVQce6DecIZ) | [Kadeem Tyrell](https://open.spotify.com/artist/5EpRGVPs8i7MKQSCxLLauh), [James Vickery](https://open.spotify.com/artist/68tR0TsEKX89ID4fyBMgch) | [Since You've Been Gone](https://open.spotify.com/album/1SC9B04nmP42O8ckTuelR8) | 3:46 | 2023-05-15 | 2023-06-19 |
 | [Sinner](https://open.spotify.com/track/0MUSX7J41ns5rBseSaxuyT) | [Tamera](https://open.spotify.com/artist/4S68J6bchvHhqHO1Kp8W9X) | [Sinner](https://open.spotify.com/album/4pXAW15Q6SBg09Sl7lYxFF) | 2:51 | 2026-03-27 | 2026-09-25 |
 | [Sit by Me](https://open.spotify.com/track/32pVI4BhI81pdtEsZFRUqy) | [Isabelle Mettle](https://open.spotify.com/artist/0wzicZBrVg1SpiMsZzNmFC) | [Sit by Me](https://open.spotify.com/album/1E4itc9Asd3l73EHASr0Qh) | 5:18 | 2025-09-18 | 2026-03-20 |
+| [Sixteen](https://open.spotify.com/track/2oj2vGOy19a75UwoIW1EjG) | [Two Tone](https://open.spotify.com/artist/4L5eVxMoHIsjhbidLV0Tse), [Ceebo](https://open.spotify.com/artist/4wtelmF043mIcSEjNs7wWB) | [Sixteen](https://open.spotify.com/album/5rYp6Jm2ZKMyRLmd15YVDN) | 3:28 | 2026-12-11 |  |
 | [skip!](https://open.spotify.com/track/4ncEJ67Xn1yjaURi2X7aTy) | [Nolais](https://open.spotify.com/artist/1oUVVaNAeBZ6w6unHvNUCF) | [skip!](https://open.spotify.com/album/2UukWbmIAt7fb9LAK3xD81) | 2:32 | 2025-09-04 | 2026-03-20 |
 | [Slow Motion](https://open.spotify.com/track/2pN5GwdTWbFZNRgFIRlW7J) | [AMARIA BB](https://open.spotify.com/artist/1AC6rw8sH8VGrzMzgFUDG5) | [Slow Motion](https://open.spotify.com/album/2A0LsbKIz0z9so3kxFoSM0) | 2:46 | 2024-02-02 | 2024-04-19 |
 | [Slow Motion](https://open.spotify.com/track/493QaNbrvbEiQdPH9hDP6z) | [AMARIA BB](https://open.spotify.com/artist/1AC6rw8sH8VGrzMzgFUDG5) | [Slow Motion](https://open.spotify.com/album/4UOWUmv18BNHHSOimMbP0g) | 2:46 | 2022-07-17 | 2024-01-29 |
@@ -547,7 +548,7 @@
 | [sore loser \- Acoustic](https://open.spotify.com/track/4BLMoyEr9bR8RxnyCSCcEx) | [SOLOMON](https://open.spotify.com/artist/4Vw9AVIUyOYmwYYX54uRM4) | [sore loser \(Acoustic\)](https://open.spotify.com/album/6S7b3klRES1CF1Ldmplfam) | 2:11 | 2023-05-15 | 2024-09-13 |
 | [Sorry for Me](https://open.spotify.com/track/0YLOAFElqNxIl1YxerXBQu) | [Sunkissed Child](https://open.spotify.com/artist/61hgmGkN3BNk2umSvUZBBw) | [Sorry for Me](https://open.spotify.com/album/2iDGaGsNMSdtenLxFAz542) | 3:56 | 2025-07-24 | 2025-08-29 |
 | [So…](https://open.spotify.com/track/0zlKj7PA4nXQdT57MutsFB) | [Ama](https://open.spotify.com/artist/2tAqnHDAgnGtjnlzyoa38L) | [So...](https://open.spotify.com/album/3WmtgZRddBdErv8cyInEKz) | 3:16 | 2026-05-28 | 2026-06-22 |
-| [So…](https://open.spotify.com/track/1W31Osw7XybJ4YcS3NCOZ5) | [Ama](https://open.spotify.com/artist/2tAqnHDAgnGtjnlzyoa38L) | [So…](https://open.spotify.com/album/0OzdBCnFDAXd02FELiFPuN) | 3:16 | 2026-04-30 |  |
+| [So…](https://open.spotify.com/track/1W31Osw7XybJ4YcS3NCOZ5) | [Ama](https://open.spotify.com/artist/2tAqnHDAgnGtjnlzyoa38L) | [So…](https://open.spotify.com/album/0OzdBCnFDAXd02FELiFPuN) | 3:16 | 2026-04-30 | 2026-12-11 |
 | [Special Feeling](https://open.spotify.com/track/5PFwsxWhzsjb3Yfi8U9XdM) | [Noxz](https://open.spotify.com/artist/4gQHI7uYzGmbD7BRBtFLO2), [Dayo Bello](https://open.spotify.com/artist/41mwTkqJfMxPMbQmEdN2S2) | [Special Feeling](https://open.spotify.com/album/5CuVwOalisvrfvgvgvFAgx) | 3:15 | 2024-04-26 | 2024-05-11 |
 | [Spend It](https://open.spotify.com/track/290eKCMBc9f9CcSLFuQrim) | [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [Spend It](https://open.spotify.com/album/1bbRn3bCzOPvjbShgj26K9) | 2:45 | 2025-06-26 | 2025-07-24 |
 | [SPLINTER](https://open.spotify.com/track/3jjIOrKthJeLRtjwTKROfj) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [Splinter](https://open.spotify.com/album/7n9d1Se8KSPWQUjED4hkOB) | 2:53 | 2026-04-16 |  |

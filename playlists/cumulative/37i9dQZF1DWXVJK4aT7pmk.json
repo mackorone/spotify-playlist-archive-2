@@ -2857,6 +2857,32 @@
     },
     {
       "album": {
+        "name": "Area 51",
+        "url": "https://open.spotify.com/album/0xbUJSj0z43fgIUCEr3cmJ"
+      },
+      "artists": [
+        {
+          "name": "Cheema Y",
+          "url": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt"
+        },
+        {
+          "name": "Gur Sidhu",
+          "url": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5"
+        },
+        {
+          "name": "Gurlez Akhtar",
+          "url": "https://open.spotify.com/artist/55kkrbuMkdzPGD7YGA6xrJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149500,
+      "name": "Louie V",
+      "url": "https://open.spotify.com/track/4cyO4zpZcaphy6ozoq40Ao"
+    },
+    {
+      "album": {
         "name": "I'm an Artist Bro",
         "url": "https://open.spotify.com/album/4ARSnCAzktqCDEKuBUBgdE"
       },
@@ -2928,6 +2954,28 @@
       "duration_ms": 253801,
       "name": "Lutt Le Gaya",
       "url": "https://open.spotify.com/track/5pKQlv0gppPe6PYKqCPpvD"
+    },
+    {
+      "album": {
+        "name": "Area 51",
+        "url": "https://open.spotify.com/album/0xbUJSj0z43fgIUCEr3cmJ"
+      },
+      "artists": [
+        {
+          "name": "Cheema Y",
+          "url": "https://open.spotify.com/artist/0uOUeC51AxGnP6hB8gurwt"
+        },
+        {
+          "name": "Gur Sidhu",
+          "url": "https://open.spotify.com/artist/0QntOArZgiNHoemAzwJPu5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194000,
+      "name": "Luxury",
+      "url": "https://open.spotify.com/track/24FgmsNKBlFSke2I0odf5s"
     },
     {
       "album": {
@@ -4712,7 +4760,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178311,
       "name": "Supreme",
       "url": "https://open.spotify.com/track/5UGrftqh9U3zKQUt3vs7Ob"
@@ -4866,7 +4914,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220800,
       "name": "Tere Bina Na Guzara E",
       "url": "https://open.spotify.com/track/4wILHvb65fCykx1BuRlvwa"

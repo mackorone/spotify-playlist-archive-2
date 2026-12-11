@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-25",
-  "description": "Intersection of R&B and afrobeats. Cover:Gabzy",
+  "description": "Intersection of R&B and afrobeats. Cover: Bien and Muni Long",
   "name": "afro&b ",
   "tracks": [
     {
@@ -2692,7 +2692,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 197333,
       "name": "Dami",
       "url": "https://open.spotify.com/track/3sxoEMZHymc6KwMP5sIz5R"
@@ -5839,6 +5839,28 @@
     },
     {
       "album": {
+        "name": "I'll Be Okay (Pt. 2)",
+        "url": "https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef"
+      },
+      "artists": [
+        {
+          "name": "Bien",
+          "url": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
+        },
+        {
+          "name": "Muni Long",
+          "url": "https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199591,
+      "name": "I'll Be Okay (Pt. 2)",
+      "url": "https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy"
+    },
+    {
+      "album": {
         "name": "I\u2019ll Take Care Of U (ITCOFU)",
         "url": "https://open.spotify.com/album/4BMkaqDj1ckCqsD5smAuhp"
       },
@@ -8131,6 +8153,24 @@
     },
     {
       "album": {
+        "name": "One Must Imagine Sisyphus Happy",
+        "url": "https://open.spotify.com/album/3iu0SMm8SQHLfPlAkhyin3"
+      },
+      "artists": [
+        {
+          "name": "IkeN",
+          "url": "https://open.spotify.com/artist/7CaVQkC4udPIDQmSUrr4t0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273861,
+      "name": "More Than Enough",
+      "url": "https://open.spotify.com/track/7KP6EQxqEGB7mPCxjc2wZK"
+    },
+    {
+      "album": {
         "name": "MOTO",
         "url": "https://open.spotify.com/album/3MXt0hRNSIulLZy7x1XpAg"
       },
@@ -9551,6 +9591,24 @@
     },
     {
       "album": {
+        "name": "Promise",
+        "url": "https://open.spotify.com/album/1a0gvb9iTUTmdC4RJFYRtu"
+      },
+      "artists": [
+        {
+          "name": "Nana Fofie",
+          "url": "https://open.spotify.com/artist/4VUZyzya1v8H9StAeuKYXW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160640,
+      "name": "Promise",
+      "url": "https://open.spotify.com/track/4NkD5MYb4pJSqpdIrgUNBS"
+    },
+    {
+      "album": {
         "name": "But could the moments in between",
         "url": "https://open.spotify.com/album/5cHlpmNwKG3RbEv8DiEUoC"
       },
@@ -9984,6 +10042,24 @@
       "duration_ms": 167272,
       "name": "Risk (feat. Moliy)",
       "url": "https://open.spotify.com/track/2dMAggfV7EGVwdaP74xlhB"
+    },
+    {
+      "album": {
+        "name": "HBK",
+        "url": "https://open.spotify.com/album/0b66mplmDXBoOsmFLVEaq6"
+      },
+      "artists": [
+        {
+          "name": "Gabzy",
+          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173743,
+      "name": "Risk Assessment",
+      "url": "https://open.spotify.com/track/6wPtAa1cum2KSj6Xfx8Vkl"
     },
     {
       "album": {
@@ -12320,6 +12396,24 @@
       "duration_ms": 222697,
       "name": "TRAIL OF BROKEN HEARTS",
       "url": "https://open.spotify.com/track/7FOOCtzEzy31Z6JJpdeW7O"
+    },
+    {
+      "album": {
+        "name": "Soundtrack de la vie",
+        "url": "https://open.spotify.com/album/0JyahBHXnmrEQbrGwNwm3V"
+      },
+      "artists": [
+        {
+          "name": "Chrystel",
+          "url": "https://open.spotify.com/artist/256du56ykQ0aoQBdKFCDH0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 73102,
+      "name": "Travail travail",
+      "url": "https://open.spotify.com/track/6HIAdBcJtSd9zAPrrHltZo"
     },
     {
       "album": {

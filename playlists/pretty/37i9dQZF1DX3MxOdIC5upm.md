@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3MxOdIC5upm.md) - [plain]
 
 > Welcome to "high" society\. Listen to the music from Guy Ritchie's The Gentlemen, now streaming on Netflix.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,303 likes - 62 songs - 3 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,352 likes - 62 songs - 3 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -71,4 +71,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3MxOdIC5upm.md) - [plain]
 | 61 | [I Won't Let You Down](https://open.spotify.com/track/7AlJWH45s6NgsfgsKxWOIM) | [Curtis Harding](https://open.spotify.com/artist/0CUpzKPDfIVzYqMn47jiV3) | [If Words Were Flowers](https://open.spotify.com/album/0msliOKoJh1aYmcpuEoBn2) | 4:04 |
 | 62 | [Count Your Blessings](https://open.spotify.com/track/4MhiJksUFBPCFZ1CgnOmV0) | [Mattiel](https://open.spotify.com/artist/69ZtLNs4CNIFnf3Vq7wN5q) | [Mattiel](https://open.spotify.com/album/3CnqFKF88ev5INXzVEYmlE) | 3:16 |
 
-Snapshot ID: `AAAAAK8nM6THnZ2dm5rrzC6c/bICA4I6`
+Snapshot ID: `AAAAAEYcbUbtalUqs25CMFyd6efU6r0p`

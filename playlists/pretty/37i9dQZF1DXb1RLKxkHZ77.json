@@ -1,15 +1,15 @@
 {
   "description": "Lagu-lagu yang wajib ada dalam playlist. Cover: Faizal Tahir",
-  "num_followers": 343296,
+  "num_followers": 343258,
   "original_name": "Carta Malaysia 50",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALVA4okq2zm1rMNABKEVuKI4bNn6",
+  "snapshot_id": "AAAAAOEgJuEmA/axV20iwqfUk5XMWOKy",
   "tracks": [
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Kasih Tercipta",
         "url": "https://open.spotify.com/album/29tX1ZowYOPoD5cUpfoC45"
@@ -25,23 +25,7 @@
       "url": "https://open.spotify.com/track/3G2DGwJxuTjujZ9sUhBdxI"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Teh Hijau",
-        "url": "https://open.spotify.com/album/7A38wbAswxuZGB5aFvK9Qn"
-      },
-      "artists": [
-        {
-          "name": "Tulus",
-          "url": "https://open.spotify.com/artist/2iDVt6mFbtbDEZG5ax0dTi"
-        }
-      ],
-      "duration_ms": 212879,
-      "name": "Teh Hijau",
-      "url": "https://open.spotify.com/track/4R9G7azXaZe93KTX65P9fU"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Selesa",
         "url": "https://open.spotify.com/album/232Qa7xuykRTLUblmklKmd"
@@ -57,119 +41,7 @@
       "url": "https://open.spotify.com/track/1P3Eyb3d119wA5AH4BhQrj"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Sayang Orang Sama",
-        "url": "https://open.spotify.com/album/7ABh3r8ifZJGZLg0NYbTJL"
-      },
-      "artists": [
-        {
-          "name": "Adira Suhaimi",
-          "url": "https://open.spotify.com/artist/3BwdkvUUHLP8pZj9hN4FiF"
-        }
-      ],
-      "duration_ms": 202191,
-      "name": "Sayang Orang Sama",
-      "url": "https://open.spotify.com/track/1pkemoTIuhFJrX3GLKGf9y"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Dayang Nurfaizah",
-        "url": "https://open.spotify.com/album/5I6b16jmnf5nIIelgi8L4f"
-      },
-      "artists": [
-        {
-          "name": "Dayang Nurfaizah",
-          "url": "https://open.spotify.com/artist/1E5aZPein8p4Jf9zkPpBsV"
-        }
-      ],
-      "duration_ms": 235500,
-      "name": "Lelaki Teragung",
-      "url": "https://open.spotify.com/track/6g4ZuCOfJyY48vCaxA4yRu"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Tak Adil",
-        "url": "https://open.spotify.com/album/5KE1w2SeSailnWywfZg25K"
-      },
-      "artists": [
-        {
-          "name": "Aisha Retno",
-          "url": "https://open.spotify.com/artist/1eizIry8svwmH0cSjLUEYy"
-        }
-      ],
-      "duration_ms": 188012,
-      "name": "Tak Adil",
-      "url": "https://open.spotify.com/track/71RXKBoFWiQu4v2o1geh1V"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Gila Bayang",
-        "url": "https://open.spotify.com/album/7kK3k9vMCTC3XIvVqitUD2"
-      },
-      "artists": [
-        {
-          "name": "Ammar Haikal",
-          "url": "https://open.spotify.com/artist/6vBShxc5LR2M7DS6YYk9Yh"
-        }
-      ],
-      "duration_ms": 198456,
-      "name": "Gila Bayang",
-      "url": "https://open.spotify.com/track/2IuAckXwlp3GUOD812FDSC"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Terbang (Original Soundtrack From Tarung: Unforgiven)",
-        "url": "https://open.spotify.com/album/4bTdIzNK1TsWiNZ1gMZzAf"
-      },
-      "artists": [
-        {
-          "name": "Noh Salleh",
-          "url": "https://open.spotify.com/artist/4fVYwG8RsbJsREFFniszhf"
-        }
-      ],
-      "duration_ms": 175764,
-      "name": "Terbang - Original Soundtrack From Tarung: Unforgiven",
-      "url": "https://open.spotify.com/track/0Ng7ays249fbahyqJQGTi0"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Manifestasi (From \"Kudrat 1968 High Council\")",
-        "url": "https://open.spotify.com/album/3nfbQneWZOZO3WLw15ZvKY"
-      },
-      "artists": [
-        {
-          "name": "Sharul Kamal",
-          "url": "https://open.spotify.com/artist/00N9ajQ1MYWJ2VEebxJmMv"
-        }
-      ],
-      "duration_ms": 195515,
-      "name": "Manifestasi - From \"Kudrat 1968 High Council\"",
-      "url": "https://open.spotify.com/track/08IHMRh92XGDUMPJARda5P"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Telepati",
-        "url": "https://open.spotify.com/album/6L7TQes2IZBlcQzjYpPJEk"
-      },
-      "artists": [
-        {
-          "name": "Aziz Harun",
-          "url": "https://open.spotify.com/artist/1dmuM6bG5J8sDFyp26x9Nf"
-        }
-      ],
-      "duration_ms": 246903,
-      "name": "Telepati",
-      "url": "https://open.spotify.com/track/2VM0RoNs889vw5c1sFunfB"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Sampai Mati (Single)",
         "url": "https://open.spotify.com/album/6P2MAePkVyGwEsppPZZZ4i"
@@ -185,7 +57,135 @@
       "url": "https://open.spotify.com/track/0w2kjlWmp8JUMtylt0kNMh"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Teh Hijau",
+        "url": "https://open.spotify.com/album/7A38wbAswxuZGB5aFvK9Qn"
+      },
+      "artists": [
+        {
+          "name": "Tulus",
+          "url": "https://open.spotify.com/artist/2iDVt6mFbtbDEZG5ax0dTi"
+        }
+      ],
+      "duration_ms": 212879,
+      "name": "Teh Hijau",
+      "url": "https://open.spotify.com/track/4R9G7azXaZe93KTX65P9fU"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Dayang Nurfaizah",
+        "url": "https://open.spotify.com/album/5I6b16jmnf5nIIelgi8L4f"
+      },
+      "artists": [
+        {
+          "name": "Dayang Nurfaizah",
+          "url": "https://open.spotify.com/artist/1E5aZPein8p4Jf9zkPpBsV"
+        }
+      ],
+      "duration_ms": 235500,
+      "name": "Lelaki Teragung",
+      "url": "https://open.spotify.com/track/6g4ZuCOfJyY48vCaxA4yRu"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Sayang Orang Sama",
+        "url": "https://open.spotify.com/album/7ABh3r8ifZJGZLg0NYbTJL"
+      },
+      "artists": [
+        {
+          "name": "Adira Suhaimi",
+          "url": "https://open.spotify.com/artist/3BwdkvUUHLP8pZj9hN4FiF"
+        }
+      ],
+      "duration_ms": 202191,
+      "name": "Sayang Orang Sama",
+      "url": "https://open.spotify.com/track/1pkemoTIuhFJrX3GLKGf9y"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Tak Adil",
+        "url": "https://open.spotify.com/album/5KE1w2SeSailnWywfZg25K"
+      },
+      "artists": [
+        {
+          "name": "Aisha Retno",
+          "url": "https://open.spotify.com/artist/1eizIry8svwmH0cSjLUEYy"
+        }
+      ],
+      "duration_ms": 188012,
+      "name": "Tak Adil",
+      "url": "https://open.spotify.com/track/71RXKBoFWiQu4v2o1geh1V"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Gila Bayang",
+        "url": "https://open.spotify.com/album/7kK3k9vMCTC3XIvVqitUD2"
+      },
+      "artists": [
+        {
+          "name": "Ammar Haikal",
+          "url": "https://open.spotify.com/artist/6vBShxc5LR2M7DS6YYk9Yh"
+        }
+      ],
+      "duration_ms": 198456,
+      "name": "Gila Bayang",
+      "url": "https://open.spotify.com/track/2IuAckXwlp3GUOD812FDSC"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Terbang (Original Soundtrack From Tarung: Unforgiven)",
+        "url": "https://open.spotify.com/album/4bTdIzNK1TsWiNZ1gMZzAf"
+      },
+      "artists": [
+        {
+          "name": "Noh Salleh",
+          "url": "https://open.spotify.com/artist/4fVYwG8RsbJsREFFniszhf"
+        }
+      ],
+      "duration_ms": 175764,
+      "name": "Terbang - Original Soundtrack From Tarung: Unforgiven",
+      "url": "https://open.spotify.com/track/0Ng7ays249fbahyqJQGTi0"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Manifestasi (From \"Kudrat 1968 High Council\")",
+        "url": "https://open.spotify.com/album/3nfbQneWZOZO3WLw15ZvKY"
+      },
+      "artists": [
+        {
+          "name": "Sharul Kamal",
+          "url": "https://open.spotify.com/artist/00N9ajQ1MYWJ2VEebxJmMv"
+        }
+      ],
+      "duration_ms": 195515,
+      "name": "Manifestasi - From \"Kudrat 1968 High Council\"",
+      "url": "https://open.spotify.com/track/08IHMRh92XGDUMPJARda5P"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Telepati",
+        "url": "https://open.spotify.com/album/6L7TQes2IZBlcQzjYpPJEk"
+      },
+      "artists": [
+        {
+          "name": "Aziz Harun",
+          "url": "https://open.spotify.com/artist/1dmuM6bG5J8sDFyp26x9Nf"
+        }
+      ],
+      "duration_ms": 246903,
+      "name": "Telepati",
+      "url": "https://open.spotify.com/track/2VM0RoNs889vw5c1sFunfB"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Percuma",
         "url": "https://open.spotify.com/album/5DqqBHhwbOrT754X7zIc5H"
@@ -201,7 +201,7 @@
       "url": "https://open.spotify.com/track/5DvWURTD6NDpr1xT9PA2jk"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Kok Masih Rindu?",
         "url": "https://open.spotify.com/album/6ZmGnBimcLIsdQLXl2wMb4"
@@ -221,7 +221,7 @@
       "url": "https://open.spotify.com/track/3fVpFgP2I6kXEgdfIDpRKe"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Blue.",
         "url": "https://open.spotify.com/album/3dsMOi3vRhbrxnq5aRdHLG"
@@ -241,7 +241,7 @@
       "url": "https://open.spotify.com/track/2wAa43qM16H0PWAwiHTk5S"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Amnesia",
         "url": "https://open.spotify.com/album/0F1GfJmmaWOi5sE3ZQOYSm"
@@ -257,7 +257,7 @@
       "url": "https://open.spotify.com/track/5yUjO084QWrMxM4EqpgWFr"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Sementara, Selamanya",
         "url": "https://open.spotify.com/album/47wF2oUGXvb44j1Wo1aLfD"
@@ -273,7 +273,7 @@
       "url": "https://open.spotify.com/track/7vokkLgTYkd15cWSZ0lTp5"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Kita Lewati Berdua",
         "url": "https://open.spotify.com/album/5MUKAQZAisxQQqMmfTx4M4"
@@ -289,7 +289,7 @@
       "url": "https://open.spotify.com/track/5Enpui55il1ZW0HgwRTSds"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Jangan Jangan (Single)",
         "url": "https://open.spotify.com/album/1iDYCRAMaqIy7s3Ej8CA1B"
@@ -305,39 +305,7 @@
       "url": "https://open.spotify.com/track/39nyd63CJHOIlbMTVZwbFx"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Gadis Melayu Terakhir",
-        "url": "https://open.spotify.com/album/3i3J2UvwvOd1gQbbRHY0eb"
-      },
-      "artists": [
-        {
-          "name": "Amir Ahnaf",
-          "url": "https://open.spotify.com/artist/2iJlLP7E7S7ueRA0VzgrQF"
-        }
-      ],
-      "duration_ms": 218313,
-      "name": "Gadis Melayu Terakhir",
-      "url": "https://open.spotify.com/track/5m2P8HjyBzZAVwOw70kUmf"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Tergaris",
-        "url": "https://open.spotify.com/album/1R7Srv8S9yhgWKqS6C4xxu"
-      },
-      "artists": [
-        {
-          "name": "shazza",
-          "url": "https://open.spotify.com/artist/6MPxSpygdpS6heZntWsnsD"
-        }
-      ],
-      "duration_ms": 170232,
-      "name": "Tergaris",
-      "url": "https://open.spotify.com/track/4mxq6Hms814uHTTHe27e2c"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Kita",
         "url": "https://open.spotify.com/album/6JXa5LrF2GgAtgVvw0UhFS"
@@ -353,7 +321,55 @@
       "url": "https://open.spotify.com/track/4gGIHfLb4YvsQ3BRGzkjzr"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Tergaris",
+        "url": "https://open.spotify.com/album/1R7Srv8S9yhgWKqS6C4xxu"
+      },
+      "artists": [
+        {
+          "name": "shazza",
+          "url": "https://open.spotify.com/artist/6MPxSpygdpS6heZntWsnsD"
+        }
+      ],
+      "duration_ms": 170232,
+      "name": "Tergaris",
+      "url": "https://open.spotify.com/track/4mxq6Hms814uHTTHe27e2c"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Gadis Melayu Terakhir",
+        "url": "https://open.spotify.com/album/3i3J2UvwvOd1gQbbRHY0eb"
+      },
+      "artists": [
+        {
+          "name": "Amir Ahnaf",
+          "url": "https://open.spotify.com/artist/2iJlLP7E7S7ueRA0VzgrQF"
+        }
+      ],
+      "duration_ms": 218313,
+      "name": "Gadis Melayu Terakhir",
+      "url": "https://open.spotify.com/track/5m2P8HjyBzZAVwOw70kUmf"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Layak Bahagia",
+        "url": "https://open.spotify.com/album/4C6PpEx1WoyprMINBK2Yo4"
+      },
+      "artists": [
+        {
+          "name": "Sufian Suhaimi",
+          "url": "https://open.spotify.com/artist/6KEEEdAqmCL7PYOrjZCnEa"
+        }
+      ],
+      "duration_ms": 188387,
+      "name": "Layak Bahagia",
+      "url": "https://open.spotify.com/track/1JQ6uxVsB0HI23BwqtJXij"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Tentang Dirimu",
         "url": "https://open.spotify.com/album/4pPSIP31NUosxyH6F1V0rl"
@@ -369,7 +385,7 @@
       "url": "https://open.spotify.com/track/05ZTmftwxer8ZeieOSLNbg"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "kota ini tak sama tanpamu (with Aziz Harun & Aisha Retno)",
         "url": "https://open.spotify.com/album/5kr4902NFLTORUzlXyJoGR"
@@ -393,7 +409,23 @@
       "url": "https://open.spotify.com/track/75DnXTAoFiorMrqkPVbjSH"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Mantanku",
+        "url": "https://open.spotify.com/album/5B1aGygrurZNm3MgVGmr5Y"
+      },
+      "artists": [
+        {
+          "name": "Ryenald Guntabid",
+          "url": "https://open.spotify.com/artist/2rPL0xwaV8y8Ks3cmsui9D"
+        }
+      ],
+      "duration_ms": 244913,
+      "name": "Mantanku",
+      "url": "https://open.spotify.com/track/0VXJi1qfVv3JbbAPDFuRcv"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Tiwikarma",
         "url": "https://open.spotify.com/album/6VBZNKpftCTVegKkyvU3dq"
@@ -409,7 +441,7 @@
       "url": "https://open.spotify.com/track/1na13IdUEvCU6Hb6IaE3ei"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Astaga Bercanda",
         "url": "https://open.spotify.com/album/03NBHdtrGXlm3VHkjFAiSY"
@@ -429,7 +461,7 @@
       "url": "https://open.spotify.com/track/03fkIoNyruY4N2Pa5CqTvv"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "KAMI INSOMNIACKS",
         "url": "https://open.spotify.com/album/6PHlKw6G1gY3SSuq4rfpxY"
@@ -445,7 +477,7 @@
       "url": "https://open.spotify.com/track/4lWC2Sds3DHnz7juMQv7td"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "SELESAI",
         "url": "https://open.spotify.com/album/4RewrnlK7Jecm7rvMjkM4G"
@@ -461,7 +493,7 @@
       "url": "https://open.spotify.com/track/4pvLiFj1h1DfAavjpghLc9"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Bila Kau Ada",
         "url": "https://open.spotify.com/album/2hGsVIYosyi9XRFoQygYHc"
@@ -477,7 +509,7 @@
       "url": "https://open.spotify.com/track/21vvaQJiyfBZYdIwT1DNL2"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Memori Sekuntum Rindu",
         "url": "https://open.spotify.com/album/34xL8ug7Pd735BBKfSi05Z"
@@ -493,7 +525,23 @@
       "url": "https://open.spotify.com/track/6FhUExy5AMcO2FvNORA6sI"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
+      "album": {
+        "name": "Perjalanan Hati",
+        "url": "https://open.spotify.com/album/25vaYyd1jVJZyFM7J12Jqt"
+      },
+      "artists": [
+        {
+          "name": "Intan Maya",
+          "url": "https://open.spotify.com/artist/4nzjfVkKR5fM96tka8N3pa"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "Di Fikiranku",
+      "url": "https://open.spotify.com/track/63VOxbwhvn819B1Dt9D9xQ"
+    },
+    {
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Find Me",
         "url": "https://open.spotify.com/album/0qR7UhsJH17hSVwHA9h4jn"
@@ -509,7 +557,7 @@
       "url": "https://open.spotify.com/track/6cObChIsS13QAgxhwc1ATg"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "RUMAH MASA DEPAN (BLUE PILL & RED PILL)",
         "url": "https://open.spotify.com/album/4gU1yl9Gx8y9ejbu39vWRn"
@@ -525,7 +573,7 @@
       "url": "https://open.spotify.com/track/5ocMGwfKZkJeGX8kVAaXVG"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Ku Yang Berjuang",
         "url": "https://open.spotify.com/album/2qKc3HT2yePyhDP3CAw3v0"
@@ -541,7 +589,7 @@
       "url": "https://open.spotify.com/track/6vESiRXG0vOpUgI5pt3eOb"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Memori",
         "url": "https://open.spotify.com/album/0wJOfk2z6ZfDs2mwrFCJEU"
@@ -561,7 +609,7 @@
       "url": "https://open.spotify.com/track/7alsKzFZxOw8QnatxszHjW"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Sesi Potret",
         "url": "https://open.spotify.com/album/25hlG9lEbc2ARvZXY4ZDhv"
@@ -581,7 +629,7 @@
       "url": "https://open.spotify.com/track/4xoY4lZNoTjEuHsSmhgF1G"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "The First Wave",
         "url": "https://open.spotify.com/album/41tF99cHFAvyf11JSwWtYU"
@@ -597,7 +645,7 @@
       "url": "https://open.spotify.com/track/7bIJHmQrQxTrmuCwB3PL5U"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "ATMA",
         "url": "https://open.spotify.com/album/1A3pNdgvbgIHP4df6f9nnM"
@@ -613,7 +661,7 @@
       "url": "https://open.spotify.com/track/4px0J9gnerS8ecx1mMYO5G"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "GONG",
         "url": "https://open.spotify.com/album/7fTLwAzwQTR9aRbLxfOVhB"
@@ -637,7 +685,7 @@
       "url": "https://open.spotify.com/track/3Hvo32lRhLAyBBZDjEBgMz"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Hanya Sehari",
         "url": "https://open.spotify.com/album/2TIcFooB1JBefW2cf4rX6c"
@@ -657,7 +705,7 @@
       "url": "https://open.spotify.com/track/7slx4bHEexEzi10iAyfKrm"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Pawana Pawaka",
         "url": "https://open.spotify.com/album/0b1deNWLwZtMMzAsPZsWdv"
@@ -673,59 +721,7 @@
       "url": "https://open.spotify.com/track/7sGSPwoFk9E4tAa2aQtJqt"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "UMAI",
-        "url": "https://open.spotify.com/album/7l6sJH0SgFrJnTkH45kjQp"
-      },
-      "artists": [
-        {
-          "name": "Irfan Haris",
-          "url": "https://open.spotify.com/artist/0k30WyXe7aXAIgFKgUVAtP"
-        },
-        {
-          "name": "Umairah",
-          "url": "https://open.spotify.com/artist/6qIDCzCk27YtmOVGAllzpa"
-        }
-      ],
-      "duration_ms": 189616,
-      "name": "UMAI",
-      "url": "https://open.spotify.com/track/5OsI958KLSi255ATu7NTTf"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Patah Dua",
-        "url": "https://open.spotify.com/album/56S66AvVQ8B1DjX5qcFbP6"
-      },
-      "artists": [
-        {
-          "name": "Luqman Podolski",
-          "url": "https://open.spotify.com/artist/3OhGgq6XTlkr8Q99UA12Mh"
-        }
-      ],
-      "duration_ms": 162000,
-      "name": "Patah Dua",
-      "url": "https://open.spotify.com/track/3LsNU9ORUe4n8nK4AezbEt"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
-      "album": {
-        "name": "Igau (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/0Ta7a9XTsnSef3boY4gCbL"
-      },
-      "artists": [
-        {
-          "name": "Ajai",
-          "url": "https://open.spotify.com/artist/1mms4GLaDr9K3H1ujMlMxN"
-        }
-      ],
-      "duration_ms": 264877,
-      "name": "Igau - Original Motion Picture Soundtrack",
-      "url": "https://open.spotify.com/track/1v3OTb7QDVYRYC0Esaznba"
-    },
-    {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Perasaanku Terhadapmu",
         "url": "https://open.spotify.com/album/0rvMNUealJ8eMrZtl3t5P3"
@@ -741,7 +737,7 @@
       "url": "https://open.spotify.com/track/6ykFk1LUvb11lb643cOOSS"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Cinta Ini Sadis",
         "url": "https://open.spotify.com/album/7u1DruzXclN8HeDQwN68Ow"
@@ -761,7 +757,7 @@
       "url": "https://open.spotify.com/track/2iBb04x1ARDuD6kIZW6NmH"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Terbang Tinggi (From \"School Of Stars - S.O.S.\")",
         "url": "https://open.spotify.com/album/39If2YIcVOV9aRQTaNpTmB"
@@ -777,7 +773,7 @@
       "url": "https://open.spotify.com/track/6kriYWmp6j0nlbEcTjv8Cq"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Cinta Terlarang (From \" Wali Dalam Tangisan\")",
         "url": "https://open.spotify.com/album/5IfvijJQnl9ps80JAKAq3r"
@@ -793,7 +789,7 @@
       "url": "https://open.spotify.com/track/0lo2FgZ3tcb68oDTDJ8Ify"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Bersama Aku Setia Selamanya",
         "url": "https://open.spotify.com/album/0pV9BvBbid7EwUT5TQbYPr"
@@ -809,7 +805,7 @@
       "url": "https://open.spotify.com/track/0P4ChQm9K0J4e3wwOYAidG"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Adek Saye Abe Sore",
         "url": "https://open.spotify.com/album/0JI4Ff6aGDjNxn6n22jGkf"
@@ -829,7 +825,7 @@
       "url": "https://open.spotify.com/track/1EC11OC8V8duKLN71sOklm"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Jiwa Yang Mengalah",
         "url": "https://open.spotify.com/album/1qqs1JVX9tUPRN1Qrnklt5"
@@ -849,7 +845,7 @@
       "url": "https://open.spotify.com/track/5pqh7t3u55buLeYgE9eXgz"
     },
     {
-      "added_at": "2026-12-04 04:05:02",
+      "added_at": "2026-12-11 04:00:46",
       "album": {
         "name": "Iqro'",
         "url": "https://open.spotify.com/album/60e4PvVMY5S565Rt56dzHs"

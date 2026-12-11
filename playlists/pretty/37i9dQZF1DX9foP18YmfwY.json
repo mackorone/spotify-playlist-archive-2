@@ -1,12 +1,12 @@
 {
   "description": "Os padres e nomes que movem multid\u00f5es pelo pa\u00eds. Foto: Ramon e Rafael",
-  "num_followers": 384022,
+  "num_followers": 384043,
   "original_name": "M\u00fasica Cat\u00f3lica ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJQ5wpmW4vO7U+c59FU55Jk/kg9c",
+  "snapshot_id": "AAAAAKdBGqMiAMWUBcUgG4cVKxFB06Sr",
   "tracks": [
     {
       "added_at": "2026-11-27 03:01:38",
@@ -535,8 +535,8 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Cantai a Deus Com Alegria 2026",
-        "url": "https://open.spotify.com/album/12i7vYVMXJEg2VkOAPWQka"
+        "name": "Serei Tudo",
+        "url": "https://open.spotify.com/album/2QnBj9TkGghi0M8ls9g2ms"
       },
       "artists": [
         {
@@ -544,13 +544,13 @@
           "url": "https://open.spotify.com/artist/0t9f7kAQ1wKeHeLC25ZYin"
         },
         {
-          "name": "Gabriela de S\u00e1",
-          "url": "https://open.spotify.com/artist/1lIUn0y4rx85uawdgAHzjF"
+          "name": "Laura Salvador",
+          "url": "https://open.spotify.com/artist/61ebYZYHMe4kwhxnA3Evh3"
         }
       ],
-      "duration_ms": 244400,
-      "name": "Rios de \u00c1gua Viva",
-      "url": "https://open.spotify.com/track/4dbpy5OjHBsLk2kMqs4vFa"
+      "duration_ms": 264566,
+      "name": "Serei Tudo",
+      "url": "https://open.spotify.com/track/7yUwb2VL5m2fhlZBCK0dOh"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -643,8 +643,8 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Serei Tudo",
-        "url": "https://open.spotify.com/album/2QnBj9TkGghi0M8ls9g2ms"
+        "name": "Cantai a Deus Com Alegria 2026",
+        "url": "https://open.spotify.com/album/12i7vYVMXJEg2VkOAPWQka"
       },
       "artists": [
         {
@@ -652,13 +652,13 @@
           "url": "https://open.spotify.com/artist/0t9f7kAQ1wKeHeLC25ZYin"
         },
         {
-          "name": "Laura Salvador",
-          "url": "https://open.spotify.com/artist/61ebYZYHMe4kwhxnA3Evh3"
+          "name": "Gabriela de S\u00e1",
+          "url": "https://open.spotify.com/artist/1lIUn0y4rx85uawdgAHzjF"
         }
       ],
-      "duration_ms": 264566,
-      "name": "Serei Tudo",
-      "url": "https://open.spotify.com/track/7yUwb2VL5m2fhlZBCK0dOh"
+      "duration_ms": 244400,
+      "name": "Rios de \u00c1gua Viva",
+      "url": "https://open.spotify.com/track/4dbpy5OjHBsLk2kMqs4vFa"
     },
     {
       "added_at": "2026-11-27 03:01:38",
@@ -895,26 +895,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Acima dos Telhados (Acoustic)",
-        "url": "https://open.spotify.com/album/1cy1MKq0hUWIZYQ6Ws4O9x"
-      },
-      "artists": [
-        {
-          "name": "Thiago Brado",
-          "url": "https://open.spotify.com/artist/7nhFPRuBTebusd2cBMAaEK"
-        },
-        {
-          "name": "Reale",
-          "url": "https://open.spotify.com/artist/5S9ALhmjD6gJ52YKXSHJu6"
-        }
-      ],
-      "duration_ms": 395298,
-      "name": "Acima dos Telhados - Acoustic",
-      "url": "https://open.spotify.com/track/4trwDfKxmbB5SR3tTrLnt3"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "Mostra a Tua Gl\u00f3ria",
         "url": "https://open.spotify.com/album/4EDskVT9iohrgRN3Lvu2CN"
       },
@@ -939,6 +919,26 @@
       "duration_ms": 247792,
       "name": "Mostra a Tua Gl\u00f3ria",
       "url": "https://open.spotify.com/track/5XlC1vepKohkbVmuCw3heD"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "Acima dos Telhados (Acoustic)",
+        "url": "https://open.spotify.com/album/1cy1MKq0hUWIZYQ6Ws4O9x"
+      },
+      "artists": [
+        {
+          "name": "Thiago Brado",
+          "url": "https://open.spotify.com/artist/7nhFPRuBTebusd2cBMAaEK"
+        },
+        {
+          "name": "Reale",
+          "url": "https://open.spotify.com/artist/5S9ALhmjD6gJ52YKXSHJu6"
+        }
+      ],
+      "duration_ms": 395298,
+      "name": "Acima dos Telhados - Acoustic",
+      "url": "https://open.spotify.com/track/4trwDfKxmbB5SR3tTrLnt3"
     },
     {
       "added_at": "2026-11-27 03:01:38",

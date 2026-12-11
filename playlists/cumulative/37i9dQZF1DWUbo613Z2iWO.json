@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-24",
-  "description": "R&B of the moment by the artists of the future. Cover: Amaria",
+  "description": "R&B of the moment by the artists of the future. Cover: Karri",
   "name": "R&B Rising",
   "tracks": [
     {
@@ -3205,6 +3205,24 @@
     },
     {
       "album": {
+        "name": "bar to heaven",
+        "url": "https://open.spotify.com/album/08QX8ac9DbApbVnheQ9uSQ"
+      },
+      "artists": [
+        {
+          "name": "Saammy Saint",
+          "url": "https://open.spotify.com/artist/6bCO7tPjD8vT6S5NcKVxc8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180512,
+      "name": "bar to heaven",
+      "url": "https://open.spotify.com/track/3kHIw5xry8soczjR7bI8CT"
+    },
+    {
+      "album": {
         "name": "NO HArD FEELINGS",
         "url": "https://open.spotify.com/album/4QNno1ha0uOT41LYqdteGN"
       },
@@ -4416,7 +4434,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 162023,
       "name": "Body",
       "url": "https://open.spotify.com/track/6qoZAmXo12RLxqy829tiJm"
@@ -7120,6 +7138,28 @@
       "duration_ms": 192000,
       "name": "Come Home",
       "url": "https://open.spotify.com/track/3s1s0R29XccW507Vjxoqlu"
+    },
+    {
+      "album": {
+        "name": "Come Inside",
+        "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "TheARTI$t",
+          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173760,
+      "name": "Come Inside",
+      "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
     },
     {
       "album": {
@@ -10364,7 +10404,7 @@
       ],
       "date_added": "2026-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 207138,
       "name": "Elements",
       "url": "https://open.spotify.com/track/0ezvAv1ZRfqRBtJCPfMjyJ"
@@ -12488,7 +12528,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214522,
       "name": "Fly (feat. Muni Long)",
       "url": "https://open.spotify.com/track/6LelmrJwN9peV60f3KNI6N"
@@ -13070,10 +13110,32 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179800,
       "name": "Fumble",
       "url": "https://open.spotify.com/track/0wTG3NUBZPE87UO9Ow5hmB"
+    },
+    {
+      "album": {
+        "name": "Fumble (Remix)",
+        "url": "https://open.spotify.com/album/1GPtK1FPXnxLtG0hw2o2o0"
+      },
+      "artists": [
+        {
+          "name": "Eli Derby",
+          "url": "https://open.spotify.com/artist/6Zyna13TkHdrEc4NFljS9u"
+        },
+        {
+          "name": "Raheem DeVaughn",
+          "url": "https://open.spotify.com/artist/59NO6KX7wQCG7jGdtH1NtL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179000,
+      "name": "Fumble - Remix",
+      "url": "https://open.spotify.com/track/5d142LBQKrfUBtEOBICe35"
     },
     {
       "album": {
@@ -21466,7 +21528,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 219213,
       "name": "luv religion",
       "url": "https://open.spotify.com/track/3rljZmMtmTaVWmS1NLlXMD"
@@ -24973,6 +25035,24 @@
     },
     {
       "album": {
+        "name": "Okami",
+        "url": "https://open.spotify.com/album/6ki7Cj5LQzFpxGtDQeS0Kg"
+      },
+      "artists": [
+        {
+          "name": "Zacari",
+          "url": "https://open.spotify.com/artist/3qBKjEOanahMxlRojwCzhI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183080,
+      "name": "Okami",
+      "url": "https://open.spotify.com/track/6wKsfiUB7fNnDkcseQPMET"
+    },
+    {
+      "album": {
         "name": "On Cam",
         "url": "https://open.spotify.com/album/60fRgIaM94Ua327WIZ3nhr"
       },
@@ -25916,6 +25996,24 @@
       "duration_ms": 178468,
       "name": "Over Under (Remix)",
       "url": "https://open.spotify.com/track/2fTbMj4SQWZHd1M3jW5EMB"
+    },
+    {
+      "album": {
+        "name": "7 months later...",
+        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151124,
+      "name": "overcast",
+      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
     },
     {
       "album": {
@@ -27656,6 +27754,24 @@
       "duration_ms": 182001,
       "name": "Radio Love (with Fetty Wap)",
       "url": "https://open.spotify.com/track/6LH62RZ3iXMoCTx6E3hOlp"
+    },
+    {
+      "album": {
+        "name": "katerpillaaa",
+        "url": "https://open.spotify.com/album/3SWZB9PJRpvPsKuFrv08ft"
+      },
+      "artists": [
+        {
+          "name": "Chase Shakur",
+          "url": "https://open.spotify.com/artist/1gW1Q6W7d3a9dDXk1KlbG8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147053,
+      "name": "rain",
+      "url": "https://open.spotify.com/track/1rs9xPqwl7sD9EMdtiOWWj"
     },
     {
       "album": {
@@ -37003,6 +37119,24 @@
     },
     {
       "album": {
+        "name": "THE EDGE (Deluxe Version)",
+        "url": "https://open.spotify.com/album/0bkhzrDy8cxdDr6ElCb09L"
+      },
+      "artists": [
+        {
+          "name": "Tone Stith",
+          "url": "https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179714,
+      "name": "WAY I FEEL",
+      "url": "https://open.spotify.com/track/364SDjt3ohqh6j4Pb1t2U7"
+    },
+    {
+      "album": {
         "name": "SHRETA",
         "url": "https://open.spotify.com/album/1AyBR1Ra9NzELYu1kL9zT9"
       },
@@ -37516,7 +37650,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 237440,
       "name": "What\u2019s It Gonna Take?",
       "url": "https://open.spotify.com/track/78VtRnPMH2En5nJ19uWJFj"
@@ -39362,6 +39496,24 @@
       "duration_ms": 156501,
       "name": "Your Space",
       "url": "https://open.spotify.com/track/2a0JPdTcqowU1DSyrfNuhS"
+    },
+    {
+      "album": {
+        "name": "yours (i will be)",
+        "url": "https://open.spotify.com/album/4E4SVdqX9cgFs6V48msuFm"
+      },
+      "artists": [
+        {
+          "name": "Isaiah Kaleo",
+          "url": "https://open.spotify.com/artist/13b0dupEOyYPm8dZqbqtb5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224551,
+      "name": "yours (i will be)",
+      "url": "https://open.spotify.com/track/6srNp3yLqGbFwv9M3kUfNK"
     },
     {
       "album": {

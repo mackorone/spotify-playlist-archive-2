@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 
 > いま話題のバイラルヒット曲をまとめてチェック。Cover: BIGBANG
 
-[Spotify](https://open.spotify.com/user/spotify) - 230,562 likes - 50 songs - 3 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 230,560 likes - 50 songs - 3 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZZbpkxU5t9L.md) - [plain]
 | 49 | [The Nights](https://open.spotify.com/track/0QjpQP1w7apeMXzioL8sqN) | [Avicii](https://open.spotify.com/artist/1vCWHaC5f2uS3yhpwWbIA6) | [Stories](https://open.spotify.com/album/4TQBKFrKq5dNxsAXZwn8tZ) | 2:56 |
 | 50 | [One \- feat\. eill](https://open.spotify.com/track/0lQQUrH4rOEwOVHuWbQjJ1) | [SIRUP](https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh), [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn) | [Whereabouts?](https://open.spotify.com/album/4JicSvSDXId2undBIr2rGq) | 3:09 |
 
-Snapshot ID: `AAAAAGev4ewUsUOYzwuSopWbDHrT8OQN`
+Snapshot ID: `AAAAAGYuZaIRWgN7xHkKHzglJYrWPB1B`

@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUHxBb0SYtLj.md) - [plain]
 
 > Artiste italiane da ascoltare a tutto volume 💚 Cover: Adiel
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,974 likes - 99 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,976 likes - 99 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Set Me Free](https://open.spotify.com/track/4GjIE0VYM6rBtBIJemRzww) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw) | [Set Me Free](https://open.spotify.com/album/6H69i1PwbYdTsX31bGgq7f) | 5:00 |
+| 1 | [Irrational](https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw), [Elle Shimada](https://open.spotify.com/artist/6aHjJRep1QzwphdY2XGF4s) | [Sonic Identities](https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh) | 5:14 |
 | 2 | [IHATEMYPHONE!](https://open.spotify.com/track/1Ur8fP2N2o0b07cNk0Enlq) | [Ele A](https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM) | [26+4](https://open.spotify.com/album/3FwOIcNd3WrS0jef0pkreH) | 2:20 |
 | 3 | [Stracci](https://open.spotify.com/track/7e2XK5iHWrS4ZKtxApQwtj) | [Angelica Bove](https://open.spotify.com/artist/0T2LdB8gO5vgY4Ku8bYYx8) | [Stracci](https://open.spotify.com/album/76HPBXB7lRzoyocvjVJDJJ) | 3:29 |
 | 4 | [Vita da adulti](https://open.spotify.com/track/14c2UO4kudqpUxvDIbP8Ro) | [Angelina Mango](https://open.spotify.com/artist/1A6HBLulvBFzNtlMb7b08f) | [Vita da adulti](https://open.spotify.com/album/4SED6aKzCAhtVIyswgG4ia) | 3:33 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUHxBb0SYtLj.md) - [plain]
 | 98 | [Stasera](https://open.spotify.com/track/2Qcm0bkXHHP4PvrmTImdlo) | [Saintess](https://open.spotify.com/artist/1rZmAfzhpXD8kgq8ZMFl1J), [aura6am](https://open.spotify.com/artist/55mMu19vJ9H8pAbgXsULmU) | [Stasera](https://open.spotify.com/album/6juP7dJMSaxA6XOvDn79Va) | 2:36 |
 | 99 | [girotondo](https://open.spotify.com/track/3kYGjV7BajkpHI1Pw2Wbt8) | [HÅN](https://open.spotify.com/artist/7n3jYxJuLzLuOv8Fk1s9N1) | [Una Nuova Fine](https://open.spotify.com/album/3tmk2AyDEyPSY2JhfLjF3I) | 2:58 |
 
-Snapshot ID: `AAAAABCKd9sckoZ/mNM5EO+F6fYo5ecx`
+Snapshot ID: `AAAAAHdf9SBgQ5aE2FsYgHkGBHO5+Nd0`

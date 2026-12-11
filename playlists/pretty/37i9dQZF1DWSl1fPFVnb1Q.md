@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSl1fPFVnb1Q.md) - [plain]
 
 > Ibiza infiltrates Vice City and you’re on the guest list\. Antonio Carbonaro and Seth Troxler broadcast the latest and greatest underground house and techno from CircoLoco Records’ past, present, and future.
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,238 likes - 11 songs - 47 min 29 sec
+[Spotify](https://open.spotify.com/user/spotify) - 19,550 likes - 11 songs - 47 min 29 sec
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,4 +20,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSl1fPFVnb1Q.md) - [plain]
 | 10 | [COLLECT THE COMMAS](https://open.spotify.com/track/5e3NwBC0E6xjX9c1Uc8RHy) | [PAWSA](https://open.spotify.com/artist/4E0HD2PMY8kQJIjlShrLUS) | [COLLECT THE COMMAS](https://open.spotify.com/album/6AVl6czEyN0v5GRaeCr4WY) | 3:41 |
 | 11 | [CLOWN](https://open.spotify.com/track/3O1sMHcNVoAn3vIZIIYU6L) | [The Ghostbusters](https://open.spotify.com/artist/3HfMzKTuXN3CuNJBj0ejdG) | [ANYWAY](https://open.spotify.com/album/3tWjC9TJ0F8iCyHDlYA76m) | 9:12 |
 
-Snapshot ID: `AAAAAF3IUCTICqDzkVAxtumUsPOVm/o2`
+Snapshot ID: `AAAAADH4oPT47cjAnpsU/uYy6wXcqdhZ`

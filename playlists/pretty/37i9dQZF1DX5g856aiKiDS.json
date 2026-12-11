@@ -1,12 +1,12 @@
 {
   "description": "Laid-back Korean tunes for a quiet afternoon at a cafe. (\uc5ec\uc720\ub85c\uc6b4 \uc624\ud6c4, \uce74\ud398\uc5d0\uc11c \ub4e3\uae30 \uc88b\uc740 \ud55c\uad6d \uc74c\uc545\uc744 \uac10\uc0c1\ud558\uc138\uc694.)",
-  "num_followers": 520395,
+  "num_followers": 520394,
   "original_name": "iced americano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAS9z2/I9jviNpJI8tm75/wiO0KI",
+  "snapshot_id": "AAAAAI9+5REleseM3sarTz2IU6af7pyK",
   "tracks": [
     {
       "added_at": "2026-12-09 04:23:05",
@@ -319,22 +319,6 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "DUMMY",
-        "url": "https://open.spotify.com/album/7oTq9LczfvZycObUkQXxFN"
-      },
-      "artists": [
-        {
-          "name": "donny daydream",
-          "url": "https://open.spotify.com/artist/1cN7t71QLFV6b0Fs3PlkPS"
-        }
-      ],
-      "duration_ms": 195842,
-      "name": "DUMMY",
-      "url": "https://open.spotify.com/track/7HrWXshLomWHVYD1tC21S1"
-    },
-    {
-      "added_at": "2026-12-09 04:23:05",
-      "album": {
         "name": "Epik High Is Here \u4e0b (Part 2)",
         "url": "https://open.spotify.com/album/1a7B3Nn52Uvi9nhqnHacfh"
       },
@@ -351,6 +335,22 @@
       "duration_ms": 245413,
       "name": "Rain Song (Feat. Colde)",
       "url": "https://open.spotify.com/track/2qrDQX9IvOhetvjUcwPtmb"
+    },
+    {
+      "added_at": "2026-12-09 04:23:05",
+      "album": {
+        "name": "DUMMY",
+        "url": "https://open.spotify.com/album/7oTq9LczfvZycObUkQXxFN"
+      },
+      "artists": [
+        {
+          "name": "donny daydream",
+          "url": "https://open.spotify.com/artist/1cN7t71QLFV6b0Fs3PlkPS"
+        }
+      ],
+      "duration_ms": 195842,
+      "name": "DUMMY",
+      "url": "https://open.spotify.com/track/7HrWXshLomWHVYD1tC21S1"
     },
     {
       "added_at": "2026-12-09 04:23:05",
@@ -499,26 +499,6 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Lovey Dovey",
-        "url": "https://open.spotify.com/album/3TqLzwIwkkIqAoSISGip4k"
-      },
-      "artists": [
-        {
-          "name": "BIG Naughty",
-          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
-        },
-        {
-          "name": "Meenoi",
-          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
-        }
-      ],
-      "duration_ms": 219093,
-      "name": "Lovey Dovey (Feat. meenoi)",
-      "url": "https://open.spotify.com/track/1s3AJx7XASsPSA2cKJdXG6"
-    },
-    {
-      "added_at": "2026-12-09 04:23:05",
-      "album": {
         "name": "SoulMate (feat. IU)",
         "url": "https://open.spotify.com/album/0aDnkPxX660ezxCWBcqzVo"
       },
@@ -539,18 +519,22 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Godspeed!",
-        "url": "https://open.spotify.com/album/1hLx4lbtbE7QgAbUxJSdHz"
+        "name": "Lovey Dovey",
+        "url": "https://open.spotify.com/album/3TqLzwIwkkIqAoSISGip4k"
       },
       "artists": [
         {
-          "name": "HYUKOH",
-          "url": "https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp"
+          "name": "BIG Naughty",
+          "url": "https://open.spotify.com/artist/7cEaNXXTHx3LokbjUUyHal"
+        },
+        {
+          "name": "Meenoi",
+          "url": "https://open.spotify.com/artist/5KuvNz7npsGeDJdk8QHMVH"
         }
       ],
-      "duration_ms": 287879,
-      "name": "Godspeed!",
-      "url": "https://open.spotify.com/track/4PgHTCD1Qgs3i45JSr0Job"
+      "duration_ms": 219093,
+      "name": "Lovey Dovey (Feat. meenoi)",
+      "url": "https://open.spotify.com/track/1s3AJx7XASsPSA2cKJdXG6"
     },
     {
       "added_at": "2026-12-09 04:23:05",
@@ -567,6 +551,22 @@
       "duration_ms": 203409,
       "name": "Bye Bye My Blue",
       "url": "https://open.spotify.com/track/4GUqcCrsISpXTbiAFz6FcO"
+    },
+    {
+      "added_at": "2026-12-09 04:23:05",
+      "album": {
+        "name": "Godspeed!",
+        "url": "https://open.spotify.com/album/1hLx4lbtbE7QgAbUxJSdHz"
+      },
+      "artists": [
+        {
+          "name": "HYUKOH",
+          "url": "https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp"
+        }
+      ],
+      "duration_ms": 287879,
+      "name": "Godspeed!",
+      "url": "https://open.spotify.com/track/4PgHTCD1Qgs3i45JSr0Job"
     },
     {
       "added_at": "2026-12-09 04:23:05",
@@ -839,22 +839,6 @@
     {
       "added_at": "2026-12-09 04:23:05",
       "album": {
-        "name": "Loving you came easy",
-        "url": "https://open.spotify.com/album/2Bsv2RBvYrUT4rKpfIqd3B"
-      },
-      "artists": [
-        {
-          "name": "9duck",
-          "url": "https://open.spotify.com/artist/5qGrtWZ90pILRYjvawmTro"
-        }
-      ],
-      "duration_ms": 182920,
-      "name": "Loving you came easy",
-      "url": "https://open.spotify.com/track/1qVTJQBU7Kq5HjFH9pVcyl"
-    },
-    {
-      "added_at": "2026-12-09 04:23:05",
-      "album": {
         "name": "BLOSSOM - THE 3RD MINI ALBUM",
         "url": "https://open.spotify.com/album/6ZlXpA35FslDym9FIKaygk"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 140506,
       "name": "My Dear",
       "url": "https://open.spotify.com/track/2wlBxUpVGnp1M7ZDLXaeB5"
+    },
+    {
+      "added_at": "2026-12-09 04:23:05",
+      "album": {
+        "name": "Loving you came easy",
+        "url": "https://open.spotify.com/album/2Bsv2RBvYrUT4rKpfIqd3B"
+      },
+      "artists": [
+        {
+          "name": "9duck",
+          "url": "https://open.spotify.com/artist/5qGrtWZ90pILRYjvawmTro"
+        }
+      ],
+      "duration_ms": 182920,
+      "name": "Loving you came easy",
+      "url": "https://open.spotify.com/track/1qVTJQBU7Kq5HjFH9pVcyl"
     },
     {
       "added_at": "2026-12-09 04:23:05",

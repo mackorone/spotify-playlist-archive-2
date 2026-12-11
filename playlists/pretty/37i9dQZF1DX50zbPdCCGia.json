@@ -1,12 +1,12 @@
 {
   "description": "The best soft rock from the 1970s. Cover: Jimmy Buffett",
-  "num_followers": 333537,
+  "num_followers": 333585,
   "original_name": "70s Soft Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABW3orBOSC98ZJNUn4+wGvUfpQr+",
+  "snapshot_id": "AAAAAMv7Jj3WuCprlviW+DHpatjqmb7h",
   "tracks": [
     {
       "added_at": "2023-03-29 17:34:27",
@@ -589,20 +589,20 @@
       "url": "https://open.spotify.com/track/7MTX3vevnm41xuEoPxWT3j"
     },
     {
-      "added_at": "2023-03-29 17:34:27",
+      "added_at": "2023-03-30 13:21:39",
       "album": {
-        "name": "First Under The Wire (Remastered 2022)",
-        "url": "https://open.spotify.com/album/1pPsslUdE1HeBxdlgXJ7Yp"
+        "name": "Whatever Happened to Benny Santini?",
+        "url": "https://open.spotify.com/album/2A2QeagYGmPHhuavSFQXnL"
       },
       "artists": [
         {
-          "name": "Little River Band",
-          "url": "https://open.spotify.com/artist/6clbbhnIqpHnqxwtOWcilg"
+          "name": "Chris Rea",
+          "url": "https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2"
         }
       ],
-      "duration_ms": 316218,
-      "name": "Cool Change - Remastered 2022",
-      "url": "https://open.spotify.com/track/2SEGYVnWImKLUOkU3Qa8sX"
+      "duration_ms": 284533,
+      "name": "Fool (If You Think It's Over)",
+      "url": "https://open.spotify.com/track/0UHiH4dy1hXULYl8CgNxRV"
     },
     {
       "added_at": "2023-11-03 04:00:00",
@@ -623,6 +623,22 @@
     {
       "added_at": "2023-03-29 17:34:27",
       "album": {
+        "name": "First Under The Wire (Remastered 2022)",
+        "url": "https://open.spotify.com/album/1pPsslUdE1HeBxdlgXJ7Yp"
+      },
+      "artists": [
+        {
+          "name": "Little River Band",
+          "url": "https://open.spotify.com/artist/6clbbhnIqpHnqxwtOWcilg"
+        }
+      ],
+      "duration_ms": 316218,
+      "name": "Cool Change - Remastered 2022",
+      "url": "https://open.spotify.com/track/2SEGYVnWImKLUOkU3Qa8sX"
+    },
+    {
+      "added_at": "2023-03-29 17:34:27",
+      "album": {
         "name": "Lost Without Your Love",
         "url": "https://open.spotify.com/album/67VoVoP15uIXTKG7dqMlwW"
       },
@@ -635,22 +651,6 @@
       "duration_ms": 176893,
       "name": "Lost Without Your Love",
       "url": "https://open.spotify.com/track/1aRncYBtdizYoVKcSt8oaY"
-    },
-    {
-      "added_at": "2023-03-30 13:21:39",
-      "album": {
-        "name": "Whatever Happened to Benny Santini?",
-        "url": "https://open.spotify.com/album/2A2QeagYGmPHhuavSFQXnL"
-      },
-      "artists": [
-        {
-          "name": "Chris Rea",
-          "url": "https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2"
-        }
-      ],
-      "duration_ms": 284533,
-      "name": "Fool (If You Think It's Over)",
-      "url": "https://open.spotify.com/track/0UHiH4dy1hXULYl8CgNxRV"
     },
     {
       "added_at": "2023-03-29 17:34:27",

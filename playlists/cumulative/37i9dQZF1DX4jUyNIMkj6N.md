@@ -4,7 +4,7 @@
 
 > The very best in Scandifolk \- from Icelandic blues rock to Norwegicana.
 
-462 songs - 1 day 3 hr 49 min
+463 songs - 1 day 3 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -158,7 +158,7 @@
 | [From the Heart](https://open.spotify.com/track/7Mnv2hYsy2ONDPtziGSWJm) | [Stina Kjelstad](https://open.spotify.com/artist/6KHaavR52bCOwF6QccieM7) | [From the Heart](https://open.spotify.com/album/4vV4W8qbp3Kk7lL8w5nKv5) | 2:55 | 2024-03-14 | 2024-04-19 |
 | [funeral](https://open.spotify.com/track/51jglJSZSF5lIK0akIf8kq) | [de clair.](https://open.spotify.com/artist/0XcoKb34hnRUc4u9agLp6o) | [hiding mountains in the palm of my hand](https://open.spotify.com/album/6bmz99IOVuf9EuaISHm20Z) | 3:32 | 2024-03-14 | 2024-08-30 |
 | [Further Down The Road](https://open.spotify.com/track/0hwf1u8MoTNgALjovhcQmO) | [Sol Heilo](https://open.spotify.com/artist/4vUotXh0gFb0JRo5w8QQQ3) | [Further Down the Road](https://open.spotify.com/album/42peegeKxumaYyG6UqAyo2) | 3:40 | 2025-03-20 | 2026-02-27 |
-| [Fåglarna](https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp) | [Sofia HK](https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y) | [Flocken](https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK) | 4:06 | 2026-11-26 |  |
+| [Fåglarna](https://open.spotify.com/track/718tXovEnKbCe9z4KymCMp) | [Sofia HK](https://open.spotify.com/artist/4UH2w0k8p6S7FeWcYApB8Y) | [Flocken](https://open.spotify.com/album/4MyMfVZHF2k9Uh9UBmNmuK) | 4:06 | 2026-11-26 | 2026-12-11 |
 | [Garden Song \(I Prefer A Loon\)](https://open.spotify.com/track/77fdNUmzQ9aM5WTSe7ipkp) | [thea wang](https://open.spotify.com/artist/1Rlj58KRo8BwuksKHsoZCo) | [Garden Song \(I Prefer A Loon\)](https://open.spotify.com/album/4ZZOslEugfOVUAakS2xjvP) | 3:55 | 2022-07-14 | 2022-09-26 |
 | [Gardening](https://open.spotify.com/track/6FMCje8dWYwkFOc7Gvu3r0) | [Siv Jakobsen](https://open.spotify.com/artist/0vWslArrZa7drINEUobJZl) | [Gardening](https://open.spotify.com/album/1C10FGeprVt3pDvCjYHfZW) | 4:43 | 2023-02-02 | 2023-04-15 |
 | [george's shelter](https://open.spotify.com/track/771Otb2pCjDvsZMorD3AO2) | [Planet Ibiza](https://open.spotify.com/artist/2f0fVIP8exBDlW5SHhKosW) | [george's shelter](https://open.spotify.com/album/3tp3rMzZnwovJYZc89OsaY) | 3:01 | 2023-08-24 | 2023-09-26 |
@@ -236,6 +236,7 @@
 | [Kings and Aces](https://open.spotify.com/track/00FjPtTqy9JtPsjwVJMRxw) | [The White Album](https://open.spotify.com/artist/5JhaDdCfVwK1YJciYM7s6i) | [The Quiet Strum](https://open.spotify.com/album/4VHQklPYm6aSSbeRalAi62) | 2:49 | 2021-12-02 | 2022-07-19 |
 | [know me](https://open.spotify.com/track/1VClV5m249HOzIwkr8FX8C) | [Palegengas](https://open.spotify.com/artist/6pIkIT2KD2bCV02ZXqhMNj) | [know me](https://open.spotify.com/album/0jBG8K1izc6jovvuVk0s5H) | 3:35 | 2026-06-04 | 2026-06-19 |
 | [Kom heim](https://open.spotify.com/track/4GVZR9TdLp9D0ToG68ZxNh) | [Moddi](https://open.spotify.com/artist/65ltPnFGbTfv1sFjVOZBMM) | [Kom heim](https://open.spotify.com/album/445fT2wa4stnwaF4SNlJuF) | 3:22 | 2022-03-03 | 2022-07-29 |
+| [last night I had the strangest dream](https://open.spotify.com/track/1pjiLumGEO6KVtcSL6f5gc) | [Orange Oak](https://open.spotify.com/artist/622vfvXmIK16EfIZszsVYy) | [last night I had the strangest dream](https://open.spotify.com/album/37SrAGk7J4UJPkksUH20oa) | 2:18 | 2026-12-10 |  |
 | [Late December](https://open.spotify.com/track/2heuTbfTRKY1q9B6DgFxt9) | [Mathias Gundhus](https://open.spotify.com/artist/6PURFnZQmtTtjlraMNaHW7) | [Late December](https://open.spotify.com/album/5x1qkqIS9YjSizU3LAWyG8) | 2:59 | 2023-12-08 | 2025-01-19 |
 | [Let Go](https://open.spotify.com/track/6sxBh5RVUA3IP5i93WLIDn) | [Louien](https://open.spotify.com/artist/3ZwQaquUgrZdqoWDtVUUMY) | [Let Go](https://open.spotify.com/album/3qnowTLuRg2RxHRztC22DG) | 2:41 | 2023-12-14 | 2024-06-01 |
 | [Line Of Fire](https://open.spotify.com/track/2ET7YTxeo4tn7BlUGs3t4Y) | [José González](https://open.spotify.com/artist/6xrCU6zdcSTsG2hLrojpmI) | [Local Valley](https://open.spotify.com/album/6FtOADddclxzVHrpqCe79m) | 3:08 | 2022-07-14 | 2024-04-19 |

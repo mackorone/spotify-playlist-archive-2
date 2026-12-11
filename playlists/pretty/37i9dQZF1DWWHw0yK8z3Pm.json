@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHAHAenUodGTu705LAOF72mo8jS9",
+  "snapshot_id": "AAAAAKWHje9Qc3wFybcW2wUPNfsXJcoR",
   "tracks": [
     {
       "added_at": "2026-11-20 17:58:27",
@@ -415,22 +415,6 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Pair of Dice",
-        "url": "https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL"
-      },
-      "artists": [
-        {
-          "name": "Sierra Ferrell",
-          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
-        }
-      ],
-      "duration_ms": 269833,
-      "name": "Pair of Dice",
-      "url": "https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
         "name": "Pretty Little Liar",
         "url": "https://open.spotify.com/album/24dL04mo8rbTz1UjztM9Um"
       },
@@ -443,6 +427,22 @@
       "duration_ms": 242578,
       "name": "Pretty Little Liar",
       "url": "https://open.spotify.com/track/0ZHiaGvzx20AfiZychbcVN"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
+        "name": "Pair of Dice",
+        "url": "https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL"
+      },
+      "artists": [
+        {
+          "name": "Sierra Ferrell",
+          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
+        }
+      ],
+      "duration_ms": 269833,
+      "name": "Pair of Dice",
+      "url": "https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -599,22 +599,6 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Don't Feel Right",
-        "url": "https://open.spotify.com/album/5c74JMhCejvzLcT7Buzj9l"
-      },
-      "artists": [
-        {
-          "name": "Jonah Kagen",
-          "url": "https://open.spotify.com/artist/5KsRA81UaMVKvLNiwDySfp"
-        }
-      ],
-      "duration_ms": 210266,
-      "name": "Don't Feel Right",
-      "url": "https://open.spotify.com/track/7rgKSc2ZNTv28wyY7COiv7"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
         "name": "Trying to Love You",
         "url": "https://open.spotify.com/album/0EkpTvE8v9vackhs5lxMXk"
       },
@@ -631,18 +615,18 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Butter My Lover",
-        "url": "https://open.spotify.com/album/4sallK6PvSMYzgy0yht9ie"
+        "name": "Don't Feel Right",
+        "url": "https://open.spotify.com/album/5c74JMhCejvzLcT7Buzj9l"
       },
       "artists": [
         {
-          "name": "The Dead South",
-          "url": "https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA"
+          "name": "Jonah Kagen",
+          "url": "https://open.spotify.com/artist/5KsRA81UaMVKvLNiwDySfp"
         }
       ],
-      "duration_ms": 185735,
-      "name": "Butter My Lover",
-      "url": "https://open.spotify.com/track/1qHOvXNVPJucw4dCBY2H0D"
+      "duration_ms": 210266,
+      "name": "Don't Feel Right",
+      "url": "https://open.spotify.com/track/7rgKSc2ZNTv28wyY7COiv7"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -663,6 +647,22 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
+        "name": "Butter My Lover",
+        "url": "https://open.spotify.com/album/4sallK6PvSMYzgy0yht9ie"
+      },
+      "artists": [
+        {
+          "name": "The Dead South",
+          "url": "https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA"
+        }
+      ],
+      "duration_ms": 185735,
+      "name": "Butter My Lover",
+      "url": "https://open.spotify.com/track/1qHOvXNVPJucw4dCBY2H0D"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
         "name": "Too Young to Die",
         "url": "https://open.spotify.com/album/7b9deG3fNXBxkptJEyUW6r"
       },
@@ -677,10 +677,10 @@
       "url": "https://open.spotify.com/track/5oCG2Xp4fJlm1UGVhsCFQZ"
     },
     {
-      "added_at": "2026-11-20 17:58:27",
+      "added_at": "2026-12-04 05:02:58",
       "album": {
-        "name": "Good By Now",
-        "url": "https://open.spotify.com/album/3R4ZvpbQntDFuVCJF7Rw4n"
+        "name": "Whiplash",
+        "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
       },
       "artists": [
         {
@@ -688,9 +688,25 @@
           "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
         }
       ],
-      "duration_ms": 183765,
-      "name": "Good By Now",
-      "url": "https://open.spotify.com/track/714MAXEt0p1j3XDCyJ9uZT"
+      "duration_ms": 187054,
+      "name": "Whiplash",
+      "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
+        "name": "Frostbite",
+        "url": "https://open.spotify.com/album/1kGSdeHUwCRfN1Fi7v02i4"
+      },
+      "artists": [
+        {
+          "name": "Waylon Wyatt",
+          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
+        }
+      ],
+      "duration_ms": 202674,
+      "name": "Frostbite",
+      "url": "https://open.spotify.com/track/1bJPV0YFBxytUqVWnwngq5"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -743,6 +759,22 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
+        "name": "Good By Now",
+        "url": "https://open.spotify.com/album/3R4ZvpbQntDFuVCJF7Rw4n"
+      },
+      "artists": [
+        {
+          "name": "Thelma & James",
+          "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
+        }
+      ],
+      "duration_ms": 183765,
+      "name": "Good By Now",
+      "url": "https://open.spotify.com/track/714MAXEt0p1j3XDCyJ9uZT"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
         "name": "THE ALLIGATOR",
         "url": "https://open.spotify.com/album/60w2zFQHJK1wpWXSI73npq"
       },
@@ -755,38 +787,6 @@
       "duration_ms": 281185,
       "name": "THE ALLIGATOR",
       "url": "https://open.spotify.com/track/68CP4zwZSuMG623V8fQ65G"
-    },
-    {
-      "added_at": "2026-12-04 05:02:58",
-      "album": {
-        "name": "Whiplash",
-        "url": "https://open.spotify.com/album/4i1PbRC3VhmqiQbAbfoMaa"
-      },
-      "artists": [
-        {
-          "name": "Thelma & James",
-          "url": "https://open.spotify.com/artist/60WW5HfHRijpxoTRlaU8BE"
-        }
-      ],
-      "duration_ms": 187054,
-      "name": "Whiplash",
-      "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
-        "name": "Frostbite",
-        "url": "https://open.spotify.com/album/1kGSdeHUwCRfN1Fi7v02i4"
-      },
-      "artists": [
-        {
-          "name": "Waylon Wyatt",
-          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
-        }
-      ],
-      "duration_ms": 202674,
-      "name": "Frostbite",
-      "url": "https://open.spotify.com/track/1bJPV0YFBxytUqVWnwngq5"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Famous to You",
-        "url": "https://open.spotify.com/album/6kfzInEq7MP3gwjxUdusf6"
-      },
-      "artists": [
-        {
-          "name": "Max McNown",
-          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
-        }
-      ],
-      "duration_ms": 216261,
-      "name": "Famous to You",
-      "url": "https://open.spotify.com/track/4fk3Kq7uZYVCZGsaVJKcY3"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
         "name": "Dustpiles",
         "url": "https://open.spotify.com/album/7wLlEZobDhLqAYs7slQGBo"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 243960,
       "name": "The Dress",
       "url": "https://open.spotify.com/track/4pbQxmny6x7hYojKtu77SW"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
+        "name": "Famous to You",
+        "url": "https://open.spotify.com/album/6kfzInEq7MP3gwjxUdusf6"
+      },
+      "artists": [
+        {
+          "name": "Max McNown",
+          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
+        }
+      ],
+      "duration_ms": 216261,
+      "name": "Famous to You",
+      "url": "https://open.spotify.com/track/4fk3Kq7uZYVCZGsaVJKcY3"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -923,22 +923,6 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Heart You Didn't Break",
-        "url": "https://open.spotify.com/album/5uUttORPPONM7o3vhYZO2m"
-      },
-      "artists": [
-        {
-          "name": "Max McNown",
-          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
-        }
-      ],
-      "duration_ms": 192185,
-      "name": "Heart You Didn't Break",
-      "url": "https://open.spotify.com/track/3LZ9tH82f13GAbbm97c8dN"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
         "name": "Wilson Silverstar 402 Blues",
         "url": "https://open.spotify.com/album/7Ato6HH1IWAPVjBjPIoxhP"
       },
@@ -951,6 +935,22 @@
       "duration_ms": 283723,
       "name": "Wilson Silverstar 402 Blues",
       "url": "https://open.spotify.com/track/73ZTpFDEMU8wRmj4KXv0J2"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
+        "name": "Heart You Didn't Break",
+        "url": "https://open.spotify.com/album/5uUttORPPONM7o3vhYZO2m"
+      },
+      "artists": [
+        {
+          "name": "Max McNown",
+          "url": "https://open.spotify.com/artist/340PS4ZcZ4UCBgyrXzEjcp"
+        }
+      ],
+      "duration_ms": 192185,
+      "name": "Heart You Didn't Break",
+      "url": "https://open.spotify.com/track/3LZ9tH82f13GAbbm97c8dN"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -1347,26 +1347,6 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Too Many Mamas",
-        "url": "https://open.spotify.com/album/61humYv625xsE25fSRSUhh"
-      },
-      "artists": [
-        {
-          "name": "Tami Neilson",
-          "url": "https://open.spotify.com/artist/4PmC63uE7ZLY5TI3p0PGd3"
-        },
-        {
-          "name": "Willie Nelson",
-          "url": "https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3"
-        }
-      ],
-      "duration_ms": 233754,
-      "name": "Too Many Mamas",
-      "url": "https://open.spotify.com/track/0x9dWzqBdPBgQf6IAsnMxN"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
         "name": "America's Greatest Burnout",
         "url": "https://open.spotify.com/album/6Dt8xZegPiDE6unSE0n7rM"
       },
@@ -1395,6 +1375,26 @@
       "duration_ms": 203847,
       "name": "Stuff",
       "url": "https://open.spotify.com/track/7bGFbEzrG66G5oah25BnHw"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
+        "name": "Too Many Mamas",
+        "url": "https://open.spotify.com/album/61humYv625xsE25fSRSUhh"
+      },
+      "artists": [
+        {
+          "name": "Tami Neilson",
+          "url": "https://open.spotify.com/artist/4PmC63uE7ZLY5TI3p0PGd3"
+        },
+        {
+          "name": "Willie Nelson",
+          "url": "https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3"
+        }
+      ],
+      "duration_ms": 233754,
+      "name": "Too Many Mamas",
+      "url": "https://open.spotify.com/track/0x9dWzqBdPBgQf6IAsnMxN"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -1483,22 +1483,6 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
-        "name": "Too Little, Too Late",
-        "url": "https://open.spotify.com/album/0o8K4r2kU6Jv6XUJiX5r3P"
-      },
-      "artists": [
-        {
-          "name": "Orville Peck",
-          "url": "https://open.spotify.com/artist/46auOkH1pk28rWrSoUNhLo"
-        }
-      ],
-      "duration_ms": 172725,
-      "name": "Too Little, Too Late",
-      "url": "https://open.spotify.com/track/5wbN8wztvxqI5jsgrFDuM2"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
         "name": "1800 Miles",
         "url": "https://open.spotify.com/album/3Q36RgnJfohKd2UA7l8Wka"
       },
@@ -1511,6 +1495,22 @@
       "duration_ms": 207160,
       "name": "1800 Miles",
       "url": "https://open.spotify.com/track/5ZJDbPWqjiKjKZVLOV93MD"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
+        "name": "Too Little, Too Late",
+        "url": "https://open.spotify.com/album/0o8K4r2kU6Jv6XUJiX5r3P"
+      },
+      "artists": [
+        {
+          "name": "Orville Peck",
+          "url": "https://open.spotify.com/artist/46auOkH1pk28rWrSoUNhLo"
+        }
+      ],
+      "duration_ms": 172725,
+      "name": "Too Little, Too Late",
+      "url": "https://open.spotify.com/track/5wbN8wztvxqI5jsgrFDuM2"
     },
     {
       "added_at": "2026-11-20 17:58:27",
@@ -1567,6 +1567,22 @@
     {
       "added_at": "2026-11-20 17:58:27",
       "album": {
+        "name": "January",
+        "url": "https://open.spotify.com/album/54fq9FgsYBN7DqNDHMW83w"
+      },
+      "artists": [
+        {
+          "name": "Marie Dresselhuis",
+          "url": "https://open.spotify.com/artist/6mti1miVznkj8ShJdAI1eL"
+        }
+      ],
+      "duration_ms": 197963,
+      "name": "January",
+      "url": "https://open.spotify.com/track/6PezZtCN7RCDHjSAsj01fP"
+    },
+    {
+      "added_at": "2026-11-20 17:58:27",
+      "album": {
         "name": "Trespasser",
         "url": "https://open.spotify.com/album/5LsTcgEL5o7ivH0CUeAgXm"
       },
@@ -1599,22 +1615,6 @@
       "duration_ms": 228593,
       "name": "Love Is A Canyon",
       "url": "https://open.spotify.com/track/2rSuyPz6BfCzxB13UF6hpw"
-    },
-    {
-      "added_at": "2026-11-20 17:58:27",
-      "album": {
-        "name": "January",
-        "url": "https://open.spotify.com/album/54fq9FgsYBN7DqNDHMW83w"
-      },
-      "artists": [
-        {
-          "name": "Marie Dresselhuis",
-          "url": "https://open.spotify.com/artist/6mti1miVznkj8ShJdAI1eL"
-        }
-      ],
-      "duration_ms": 197963,
-      "name": "January",
-      "url": "https://open.spotify.com/track/6PezZtCN7RCDHjSAsj01fP"
     },
     {
       "added_at": "2026-11-20 17:58:27",

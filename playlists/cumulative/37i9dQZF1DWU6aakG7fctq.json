@@ -2412,7 +2412,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 186302,
       "name": "avi\u00f3n",
       "url": "https://open.spotify.com/track/2u15B2FPq3zv0D9xA7HtJN"
@@ -3032,7 +3032,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 286900,
       "name": "Blanco Tango",
       "url": "https://open.spotify.com/track/1uPaW6aP4GNEJYa8KVEUL2"
@@ -16829,6 +16829,24 @@
     },
     {
       "album": {
+        "name": "Noche Fr\u00eda",
+        "url": "https://open.spotify.com/album/58KtAK0QW6ogrurdVopIiS"
+      },
+      "artists": [
+        {
+          "name": "LUSILLON",
+          "url": "https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224660,
+      "name": "Noche Fr\u00eda",
+      "url": "https://open.spotify.com/track/3T1IEncVTw6D91tGCkoCJj"
+    },
+    {
+      "album": {
         "name": "Cervezas y Tabacos",
         "url": "https://open.spotify.com/album/6pSA268iv1lKq0Sm6wBuRq"
       },
@@ -19349,6 +19367,24 @@
     },
     {
       "album": {
+        "name": "Prisma",
+        "url": "https://open.spotify.com/album/3evMiFc1Z3BezuOoWLHu1N"
+      },
+      "artists": [
+        {
+          "name": "CLUBZ",
+          "url": "https://open.spotify.com/artist/6MoZZABXeQwEmzmcwICxwK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159066,
+      "name": "Prisma",
+      "url": "https://open.spotify.com/track/2zQnPefQmwrR1Lkov57Ckj"
+    },
+    {
+      "album": {
         "name": "Problemas",
         "url": "https://open.spotify.com/album/4SN3RhmUlb0JQZL14cPJvO"
       },
@@ -20321,6 +20357,24 @@
     },
     {
       "album": {
+        "name": "QU\u00c9DATE",
+        "url": "https://open.spotify.com/album/5kfTdFpjLVN6kcowCa8PRX"
+      },
+      "artists": [
+        {
+          "name": "Vanessa Zamora",
+          "url": "https://open.spotify.com/artist/3IZxs4ZukiitIk8vkAPAxC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159765,
+      "name": "QU\u00c9DATE",
+      "url": "https://open.spotify.com/track/1qIhwnoElrp7h9c6NEJmbX"
+    },
+    {
+      "album": {
         "name": "Qu\u00e9date conmigo",
         "url": "https://open.spotify.com/album/5C0MKHwVJmGykMnPh5r8n8"
       },
@@ -21192,7 +21246,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 102531,
       "name": "se queda corto el beat",
       "url": "https://open.spotify.com/track/2CORGIZPyBTQE6fIrGBtfc"

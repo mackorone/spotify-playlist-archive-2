@@ -1,44 +1,44 @@
 {
-  "description": "Genre-less. Quality first always. Cover: Junior Mesa",
-  "num_followers": 1325223,
+  "description": "Genre-less. Quality first always. Cover: Lancer",
+  "num_followers": 1325217,
   "original_name": "POLLEN",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANy2robHdS4/Wnw+FlbdbxAL2KzU",
+  "snapshot_id": "AAAAAHY4FVf+ut6JwGL3TPHEpuLBdryv",
   "tracks": [
     {
-      "added_at": "2026-12-04 05:01:36",
+      "added_at": "2026-12-11 05:01:41",
       "album": {
-        "name": "eye/spy/skinwalker",
-        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+        "name": "Giving Up",
+        "url": "https://open.spotify.com/album/1xCDrwC7QTl0ZTXcj22Cq3"
       },
       "artists": [
         {
-          "name": "Junior Mesa",
-          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+          "name": "Lancer",
+          "url": "https://open.spotify.com/artist/5vRmD7KJ6YTo3tMKaywbbb"
         }
       ],
-      "duration_ms": 112818,
-      "name": "a toast with the enemy",
-      "url": "https://open.spotify.com/track/1il5nl40SpFhQx1x10A8z9"
+      "duration_ms": 197973,
+      "name": "Nobody",
+      "url": "https://open.spotify.com/track/0IOCMaoNxtgiB40e8jbA0T"
     },
     {
-      "added_at": "2026-12-04 05:01:36",
+      "added_at": "2026-12-11 05:01:41",
       "album": {
-        "name": "The Perfect Place",
-        "url": "https://open.spotify.com/album/0bTI3svv8RcMTzdjbGj1QL"
+        "name": "Somebody Waits",
+        "url": "https://open.spotify.com/album/5sHRMBajbVfaiIzdBqPVJF"
       },
       "artists": [
         {
-          "name": "Zukovstheworld",
-          "url": "https://open.spotify.com/artist/0ybwRrGnCsrDOglPdosrqV"
+          "name": "Serebii",
+          "url": "https://open.spotify.com/artist/7JKAIlZcxCK8hSIHiSp4ms"
         }
       ],
-      "duration_ms": 150925,
-      "name": "Ordinary Voices",
-      "url": "https://open.spotify.com/track/3JlwwfSO6HJRM0VWTIygFF"
+      "duration_ms": 134977,
+      "name": "Somebody Waits",
+      "url": "https://open.spotify.com/track/2AMAkJDNTnjnybeURXShEo"
     },
     {
       "added_at": "2026-12-04 05:01:36",
@@ -65,6 +65,162 @@
       "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
     },
     {
+      "added_at": "2026-11-13 05:01:46",
+      "album": {
+        "name": "El Hueso",
+        "url": "https://open.spotify.com/album/6sxeIWSvy8JBemcPyy0JXM"
+      },
+      "artists": [
+        {
+          "name": "Ralphie Choo",
+          "url": "https://open.spotify.com/artist/5qjnPRE33rMgYAxIjGUrI7"
+        }
+      ],
+      "duration_ms": 143301,
+      "name": "El Hueso",
+      "url": "https://open.spotify.com/track/1Dr7IM4yoNwvucqW1KOAbk"
+    },
+    {
+      "added_at": "2026-12-04 05:01:36",
+      "album": {
+        "name": "The Perfect Place",
+        "url": "https://open.spotify.com/album/0bTI3svv8RcMTzdjbGj1QL"
+      },
+      "artists": [
+        {
+          "name": "Zukovstheworld",
+          "url": "https://open.spotify.com/artist/0ybwRrGnCsrDOglPdosrqV"
+        }
+      ],
+      "duration_ms": 150925,
+      "name": "Ordinary Voices",
+      "url": "https://open.spotify.com/track/3JlwwfSO6HJRM0VWTIygFF"
+    },
+    {
+      "added_at": "2026-12-11 05:01:41",
+      "album": {
+        "name": "lao shi (amil raja Remix)",
+        "url": "https://open.spotify.com/album/79bDf34DS2ZzZupRTjeHtJ"
+      },
+      "artists": [
+        {
+          "name": "Helena Gao",
+          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
+        },
+        {
+          "name": "amil raja",
+          "url": "https://open.spotify.com/artist/4emKkyOHSx3lMdmNNBZiUt"
+        }
+      ],
+      "duration_ms": 201719,
+      "name": "lao shi (amil raja Remix)",
+      "url": "https://open.spotify.com/track/1oHI6Tl2XhDSmNNwNUVmvi"
+    },
+    {
+      "added_at": "2026-12-11 05:01:41",
+      "album": {
+        "name": "riflessi riflessi",
+        "url": "https://open.spotify.com/album/2fWFykZRudAL8qRYG25jeq"
+      },
+      "artists": [
+        {
+          "name": "okgiorgio",
+          "url": "https://open.spotify.com/artist/3SAZh4k4iDPFngB60QKpxg"
+        },
+        {
+          "name": "PARISI",
+          "url": "https://open.spotify.com/artist/1UJfZU4rQx3bJ3tGypRuAT"
+        }
+      ],
+      "duration_ms": 224879,
+      "name": "Liberi liberi",
+      "url": "https://open.spotify.com/track/1bhYYzBfj0rRQhRM8dNks1"
+    },
+    {
+      "added_at": "2026-12-04 05:01:36",
+      "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "duration_ms": 112818,
+      "name": "a toast with the enemy",
+      "url": "https://open.spotify.com/track/1il5nl40SpFhQx1x10A8z9"
+    },
+    {
+      "added_at": "2026-12-11 05:01:41",
+      "album": {
+        "name": "Cruelwrld",
+        "url": "https://open.spotify.com/album/68Jp2ZDrkn5KXGcDoVJ9gY"
+      },
+      "artists": [
+        {
+          "name": "@WAR",
+          "url": "https://open.spotify.com/artist/31EqzztLNVAKfqgIQ3O5qU"
+        }
+      ],
+      "duration_ms": 140275,
+      "name": "worry",
+      "url": "https://open.spotify.com/track/4uCrslnkFB36IZDnx2nuyY"
+    },
+    {
+      "added_at": "2026-12-11 05:01:41",
+      "album": {
+        "name": "Giving Up",
+        "url": "https://open.spotify.com/album/1xCDrwC7QTl0ZTXcj22Cq3"
+      },
+      "artists": [
+        {
+          "name": "Lancer",
+          "url": "https://open.spotify.com/artist/5vRmD7KJ6YTo3tMKaywbbb"
+        }
+      ],
+      "duration_ms": 218666,
+      "name": "Slowjam",
+      "url": "https://open.spotify.com/track/7oqU3BFtDj4fHDzoxRKeYY"
+    },
+    {
+      "added_at": "2026-11-27 05:16:28",
+      "album": {
+        "name": "Anatomy of a Cry",
+        "url": "https://open.spotify.com/album/04f1Six4RDzxB5OdzBIyPW"
+      },
+      "artists": [
+        {
+          "name": "Crystal Murray",
+          "url": "https://open.spotify.com/artist/2lRXAjsNoYGqyYkgHxk5OH"
+        }
+      ],
+      "duration_ms": 210146,
+      "name": "73",
+      "url": "https://open.spotify.com/track/4XLJVCUlt3Gx00SX11RnWz"
+    },
+    {
+      "added_at": "2026-12-11 05:01:41",
+      "album": {
+        "name": "PLASTERBOY",
+        "url": "https://open.spotify.com/album/0cA8651b8WpTtatqBRXfQk"
+      },
+      "artists": [
+        {
+          "name": "ATRIP",
+          "url": "https://open.spotify.com/artist/4fu0Er7pG6kZZa7Awf3NMI"
+        },
+        {
+          "name": "Izza Gara",
+          "url": "https://open.spotify.com/artist/2ZYmbV91kG11F6WGuuuZov"
+        }
+      ],
+      "duration_ms": 217155,
+      "name": "out of touch",
+      "url": "https://open.spotify.com/track/4mc12gE1hZy4MDYxHeoCOw"
+    },
+    {
       "added_at": "2026-12-04 05:01:36",
       "album": {
         "name": "5432! (feat. Erick the Architect)",
@@ -85,36 +241,56 @@
       "url": "https://open.spotify.com/track/6ognsNkoRGcvG1qD5wkzWx"
     },
     {
-      "added_at": "2026-11-13 05:01:46",
+      "added_at": "2026-12-11 05:01:41",
       "album": {
-        "name": "El Hueso",
-        "url": "https://open.spotify.com/album/6sxeIWSvy8JBemcPyy0JXM"
+        "name": "ephemera",
+        "url": "https://open.spotify.com/album/1jgg4R1KKIz4QC1Zcvw7Ok"
       },
       "artists": [
         {
-          "name": "Ralphie Choo",
-          "url": "https://open.spotify.com/artist/5qjnPRE33rMgYAxIjGUrI7"
+          "name": "amil raja",
+          "url": "https://open.spotify.com/artist/4emKkyOHSx3lMdmNNBZiUt"
         }
       ],
-      "duration_ms": 143301,
-      "name": "El Hueso",
-      "url": "https://open.spotify.com/track/1Dr7IM4yoNwvucqW1KOAbk"
+      "duration_ms": 189918,
+      "name": "ill be there for u",
+      "url": "https://open.spotify.com/track/2sVCWkak70LJ7mn5NNE74y"
     },
     {
       "added_at": "2026-11-27 05:16:28",
       "album": {
-        "name": "Anatomy of a Cry",
-        "url": "https://open.spotify.com/album/04f1Six4RDzxB5OdzBIyPW"
+        "name": "things I really meant (feat. Anatole Muster) [Live]",
+        "url": "https://open.spotify.com/album/2L4Qvp58TqBNKesW4qQEqH"
       },
       "artists": [
         {
-          "name": "Crystal Murray",
-          "url": "https://open.spotify.com/artist/2lRXAjsNoYGqyYkgHxk5OH"
+          "name": "SISTRA",
+          "url": "https://open.spotify.com/artist/0Y1A0tTg1P1q6FKqhM7grU"
+        },
+        {
+          "name": "Anatole Muster",
+          "url": "https://open.spotify.com/artist/3wfxadqnYdgo7M31acbDVK"
         }
       ],
-      "duration_ms": 210146,
-      "name": "73",
-      "url": "https://open.spotify.com/track/4XLJVCUlt3Gx00SX11RnWz"
+      "duration_ms": 128842,
+      "name": "things I really meant (feat. Anatole Muster)",
+      "url": "https://open.spotify.com/track/17rkZ1AjZaFttErTVSy3Hn"
+    },
+    {
+      "added_at": "2026-12-04 05:01:36",
+      "album": {
+        "name": "Be There",
+        "url": "https://open.spotify.com/album/4hHcPkJNlBQhNAmnYKNVbf"
+      },
+      "artists": [
+        {
+          "name": "sometimes jah",
+          "url": "https://open.spotify.com/artist/2zFpubfv126GUSy7IvKoxQ"
+        }
+      ],
+      "duration_ms": 280403,
+      "name": "Be There",
+      "url": "https://open.spotify.com/track/3ZK4hlB2Hfhf60nYssbJ1X"
     },
     {
       "added_at": "2026-12-04 05:01:36",
@@ -157,22 +333,6 @@
       "url": "https://open.spotify.com/track/5zu8g394hxQMV61bpbRU7g"
     },
     {
-      "added_at": "2026-12-04 05:01:36",
-      "album": {
-        "name": "Be There",
-        "url": "https://open.spotify.com/album/4hHcPkJNlBQhNAmnYKNVbf"
-      },
-      "artists": [
-        {
-          "name": "sometimes jah",
-          "url": "https://open.spotify.com/artist/2zFpubfv126GUSy7IvKoxQ"
-        }
-      ],
-      "duration_ms": 280403,
-      "name": "Be There",
-      "url": "https://open.spotify.com/track/3ZK4hlB2Hfhf60nYssbJ1X"
-    },
-    {
       "added_at": "2026-11-13 05:01:46",
       "album": {
         "name": "Broken Hearts (feat. Central Cee & Jorja Smith)",
@@ -211,26 +371,6 @@
       "duration_ms": 224800,
       "name": "Whispers",
       "url": "https://open.spotify.com/track/4JQbBJYPjnQjqmTeuNb4VK"
-    },
-    {
-      "added_at": "2026-11-27 05:16:28",
-      "album": {
-        "name": "things I really meant (feat. Anatole Muster) [Live]",
-        "url": "https://open.spotify.com/album/2L4Qvp58TqBNKesW4qQEqH"
-      },
-      "artists": [
-        {
-          "name": "SISTRA",
-          "url": "https://open.spotify.com/artist/0Y1A0tTg1P1q6FKqhM7grU"
-        },
-        {
-          "name": "Anatole Muster",
-          "url": "https://open.spotify.com/artist/3wfxadqnYdgo7M31acbDVK"
-        }
-      ],
-      "duration_ms": 128842,
-      "name": "things I really meant (feat. Anatole Muster)",
-      "url": "https://open.spotify.com/track/17rkZ1AjZaFttErTVSy3Hn"
     },
     {
       "added_at": "2026-12-04 05:01:36",
@@ -641,22 +781,6 @@
       "url": "https://open.spotify.com/track/160wVfS6OgXxhyPkDYOhLi"
     },
     {
-      "added_at": "2026-11-20 05:01:25",
-      "album": {
-        "name": "goin' on tour!",
-        "url": "https://open.spotify.com/album/44psq7RbnEYXMmJbdWcNgr"
-      },
-      "artists": [
-        {
-          "name": "Whu Else",
-          "url": "https://open.spotify.com/artist/4YzpHOw5CeN2PhIgiEyGML"
-        }
-      ],
-      "duration_ms": 139825,
-      "name": "goin' on tour!",
-      "url": "https://open.spotify.com/track/1h3H0AoLk5LPq2ecORwEAT"
-    },
-    {
       "added_at": "2026-11-13 05:01:46",
       "album": {
         "name": "Lightworks",
@@ -863,30 +987,6 @@
       "duration_ms": 272931,
       "name": "WANT",
       "url": "https://open.spotify.com/track/2tUG60GZjYMbZTYFBBSvw7"
-    },
-    {
-      "added_at": "2026-10-30 04:01:19",
-      "album": {
-        "name": "RAINBOW_",
-        "url": "https://open.spotify.com/album/58yesTExAA0M2a9Pgv9z6D"
-      },
-      "artists": [
-        {
-          "name": "Kaicrewsade",
-          "url": "https://open.spotify.com/artist/4WgDm2J3jztBZSc1S0lMsx"
-        },
-        {
-          "name": "Kari Faux",
-          "url": "https://open.spotify.com/artist/4c2ighP1wj8E5dVGJDCOiB"
-        },
-        {
-          "name": "Lance Skiiiwalker",
-          "url": "https://open.spotify.com/artist/4jlguclMzgjLqZPqF9s19O"
-        }
-      ],
-      "duration_ms": 382492,
-      "name": "$DOOWOPZ**** (feat Kari Faux & Lance Skiiiwalker)",
-      "url": "https://open.spotify.com/track/71bHN30dUmbesFAnxCrd1A"
     },
     {
       "added_at": "2026-11-06 09:29:32",
@@ -1181,30 +1281,6 @@
       "url": "https://open.spotify.com/track/1mYnQk2RqiUYh4rVSLjzbi"
     },
     {
-      "added_at": "2026-10-09 04:00:20",
-      "album": {
-        "name": "Wilma",
-        "url": "https://open.spotify.com/album/0XkeQnIFyt4YLwi64CjcdB"
-      },
-      "artists": [
-        {
-          "name": "Daniele Luppi",
-          "url": "https://open.spotify.com/artist/1TY8JzETLheB4vm5QblKsF"
-        },
-        {
-          "name": "Orion Sun",
-          "url": "https://open.spotify.com/artist/2efrqekWSHlvhATD50AG3m"
-        },
-        {
-          "name": "Michael Kiwanuka",
-          "url": "https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj"
-        }
-      ],
-      "duration_ms": 330666,
-      "name": "You Could Be The Sun, I Could Be The Moon (feat. Orion Sun, Michael Kiwanuka)",
-      "url": "https://open.spotify.com/track/3EHWbbzKBl6SJNktsobVJJ"
-    },
-    {
       "added_at": "2026-07-10 05:01:48",
       "album": {
         "name": "Zero",
@@ -1275,22 +1351,6 @@
     {
       "added_at": "2026-10-02 04:02:34",
       "album": {
-        "name": "Honey Lemon",
-        "url": "https://open.spotify.com/album/25Px87qQrXDW4CDppjNz5g"
-      },
-      "artists": [
-        {
-          "name": "Tempest",
-          "url": "https://open.spotify.com/artist/2FBvlvG5TL6SPA2tCLiusa"
-        }
-      ],
-      "duration_ms": 201580,
-      "name": "Honey Lemon",
-      "url": "https://open.spotify.com/track/5oPtCWKKscS2fdX8rZJnPw"
-    },
-    {
-      "added_at": "2026-10-02 04:02:34",
-      "album": {
         "name": "Bite the bullet",
         "url": "https://open.spotify.com/album/4za6fKrD5xBuAul38W8UXc"
       },
@@ -1303,42 +1363,6 @@
       "duration_ms": 148124,
       "name": "Bite the bullet",
       "url": "https://open.spotify.com/track/2bNKOjlCAiglIC0nNSQJmk"
-    },
-    {
-      "added_at": "2026-09-25 04:02:36",
-      "album": {
-        "name": "TTW (Kaytranada Remix)",
-        "url": "https://open.spotify.com/album/1xAna72t1R4SFlsztBiGvr"
-      },
-      "artists": [
-        {
-          "name": "Rochelle Jordan",
-          "url": "https://open.spotify.com/artist/3MM3uKNdJbvefUael12dl3"
-        },
-        {
-          "name": "KAYTRANADA",
-          "url": "https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu"
-        }
-      ],
-      "duration_ms": 267293,
-      "name": "TTW - Kaytranada Remix",
-      "url": "https://open.spotify.com/track/18rZ6reSIBiaJNSe8ZGOmy"
-    },
-    {
-      "added_at": "2026-10-02 04:02:34",
-      "album": {
-        "name": "double",
-        "url": "https://open.spotify.com/album/4lU4ZCZP928cee0w5WZXVf"
-      },
-      "artists": [
-        {
-          "name": "TEILZ",
-          "url": "https://open.spotify.com/artist/5FXeiHtcyalHwoeViwaEno"
-        }
-      ],
-      "duration_ms": 195489,
-      "name": "double",
-      "url": "https://open.spotify.com/track/7huEKLZAuEeMwJAsvoKTVP"
     },
     {
       "added_at": "2026-09-18 04:00:29",
@@ -1439,26 +1463,6 @@
       "duration_ms": 193615,
       "name": "the cops are coming",
       "url": "https://open.spotify.com/track/1BlZIQiHakd1k4YmKsymZt"
-    },
-    {
-      "added_at": "2026-09-25 04:02:36",
-      "album": {
-        "name": "Air / Lemonder / Viper",
-        "url": "https://open.spotify.com/album/1nr62onEOu3YeRQGqhvX0q"
-      },
-      "artists": [
-        {
-          "name": "BICEP",
-          "url": "https://open.spotify.com/artist/73A3bLnfnz5BoQjb4gNCga"
-        },
-        {
-          "name": "SOARR",
-          "url": "https://open.spotify.com/artist/03By98ETMgKabSpS8Ag8Dl"
-        }
-      ],
-      "duration_ms": 262559,
-      "name": "Air",
-      "url": "https://open.spotify.com/track/2infXICqVSUM3bbGSOgFOY"
     },
     {
       "added_at": "2026-09-18 04:00:29",
@@ -1783,22 +1787,6 @@
       "duration_ms": 300764,
       "name": "Real Here Now",
       "url": "https://open.spotify.com/track/4sUUqLfVKhX3DGnT1CyFHI"
-    },
-    {
-      "added_at": "2026-05-22 04:01:41",
-      "album": {
-        "name": "lao shi",
-        "url": "https://open.spotify.com/album/2QAToXwax3o7UkhpMZSsW3"
-      },
-      "artists": [
-        {
-          "name": "Helena Gao",
-          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
-        }
-      ],
-      "duration_ms": 131440,
-      "name": "lao shi",
-      "url": "https://open.spotify.com/track/6Z3mpXWlxpH91pkxtvhfYK"
     },
     {
       "added_at": "2026-05-01 04:02:50",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8YNmLOBjUmx.md) - [plain]
 
 > Our editors' picks for the best Rock & Alternative songs this year\. Cover: Fontaines D.C.
 
-[Spotify](https://open.spotify.com/user/spotify) - 71,555 likes - 100 songs - 6 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,282 likes - 100 songs - 6 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8YNmLOBjUmx.md) - [plain]
 | 99 | [Hate My Mom](https://open.spotify.com/track/1IeLyvjv9fwB8HalE2Fr4O) | [Lina\-Mariah](https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav) | [I Feel Like Shit And It's All Your Fault](https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn) | 2:57 |
 | 100 | [Do You?](https://open.spotify.com/track/2mQjhWtvMPERHKNRSGMn25) | [Glazyhaze](https://open.spotify.com/artist/1NW0PMLRu2jVBWHhkMu0Y5) | [Do You?](https://open.spotify.com/album/2jrYe5dtqSUofXSlr5DgYI) | 3:07 |
 
-Snapshot ID: `AAAAAHM5K3AiZNoAiGjF9cjHetKWvG2a`
+Snapshot ID: `AAAAAHYo/kujdnGmthxEOTN4nNatrlCP`

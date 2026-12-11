@@ -1,12 +1,12 @@
 {
   "description": "Trending songs from Tollywood! \nCover: Aaya Sher",
-  "num_followers": 711407,
+  "num_followers": 711717,
   "original_name": "Trending Now Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJv5gSqjuARsxV/8/KE0oN3h/7T9",
+  "snapshot_id": "AAAAAF1UrLc/L3apn0huBHupv6gOn2qX",
   "tracks": [
     {
       "added_at": "2026-11-25 11:38:00",
@@ -113,30 +113,6 @@
       "url": "https://open.spotify.com/track/6O1VWYPfl85dDeKiaCJKza"
     },
     {
-      "added_at": "2026-12-08 05:56:51",
-      "album": {
-        "name": "Chandramukhi",
-        "url": "https://open.spotify.com/album/2ciPMFeLSSUCN46gnnJ5c9"
-      },
-      "artists": [
-        {
-          "name": "Vidyasagar",
-          "url": "https://open.spotify.com/artist/5TB837uKG65w8Jnz5D0bS5"
-        },
-        {
-          "name": "Sujatha",
-          "url": "https://open.spotify.com/artist/2JEjaa7hWhE1BbL3OcoeFR"
-        },
-        {
-          "name": "Yadu Balakrishna",
-          "url": "https://open.spotify.com/artist/5YKdu2dGRvNJUuZLVEx7ai"
-        }
-      ],
-      "duration_ms": 265299,
-      "name": "Konta Kalam",
-      "url": "https://open.spotify.com/track/6yg816BWMOraT5uUnY91un"
-    },
-    {
       "added_at": "2026-11-25 11:38:00",
       "album": {
         "name": "Chamiki (From \"Youth - Telugu\")",
@@ -159,6 +135,30 @@
       "duration_ms": 171692,
       "name": "Chamiki (From \"Youth - Telugu\")",
       "url": "https://open.spotify.com/track/4byflz13vp5FTVWhLhKAty"
+    },
+    {
+      "added_at": "2026-12-11 12:53:06",
+      "album": {
+        "name": "Chikitu (From \"Coolie\") (Telugu)",
+        "url": "https://open.spotify.com/album/49NwR5zFMVDNRICdfNSDXZ"
+      },
+      "artists": [
+        {
+          "name": "Anirudh Ravichander",
+          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+        },
+        {
+          "name": "T. Rajendar",
+          "url": "https://open.spotify.com/artist/4UDzzsfKqZUs5bDy3cisle"
+        },
+        {
+          "name": "Srinivasa Mouli",
+          "url": "https://open.spotify.com/artist/2y2DSOmE3xKWW4Wia2ucCi"
+        }
+      ],
+      "duration_ms": 216081,
+      "name": "Chikitu (From \"Coolie\") (Telugu)",
+      "url": "https://open.spotify.com/track/0dyI4HtwSUomUeJ48PnoJJ"
     },
     {
       "added_at": "2026-12-07 06:43:35",
@@ -189,30 +189,6 @@
       "url": "https://open.spotify.com/track/0u8f7CkuVRbGjdFyo7ylUA"
     },
     {
-      "added_at": "2026-12-09 06:37:54",
-      "album": {
-        "name": "Pichhi Premalo (From \"Alias Rukmini\")",
-        "url": "https://open.spotify.com/album/5I8Un81IGZfFlCLBmbO3OI"
-      },
-      "artists": [
-        {
-          "name": "Vijai Bulganin",
-          "url": "https://open.spotify.com/artist/6umn0ODoYa5UsGpswA99gx"
-        },
-        {
-          "name": "Karthik",
-          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
-        },
-        {
-          "name": "Krishna Kanth",
-          "url": "https://open.spotify.com/artist/2yvOLf1gt6m9qPgzzqpxQx"
-        }
-      ],
-      "duration_ms": 226517,
-      "name": "Pichhi Premalo (From \"Alias Rukmini\")",
-      "url": "https://open.spotify.com/track/73AkUdGok62HheWsuood0t"
-    },
-    {
       "added_at": "2026-11-25 11:38:00",
       "album": {
         "name": "Bommarillu",
@@ -235,6 +211,134 @@
       "duration_ms": 243265,
       "name": "Apudo Ipudo",
       "url": "https://open.spotify.com/track/01uUuX3157r7G90Gb7LKQC"
+    },
+    {
+      "added_at": "2026-12-11 12:50:32",
+      "album": {
+        "name": "Thammudu",
+        "url": "https://open.spotify.com/album/3u6dXfmUj3cQYItW8xzpdQ"
+      },
+      "artists": [
+        {
+          "name": "Ramana Gogula",
+          "url": "https://open.spotify.com/artist/4TkLTkst9LQlJ0zAmXtXmv"
+        }
+      ],
+      "duration_ms": 268251,
+      "name": "Travelling Soldier",
+      "url": "https://open.spotify.com/track/5uOqE8L9WQqjk5Iq3F6oiZ"
+    },
+    {
+      "added_at": "2026-12-11 12:50:32",
+      "album": {
+        "name": "The Avengers (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3wvpIkfl4oOgZLMaQBWadf"
+      },
+      "artists": [
+        {
+          "name": "Alan Silvestri",
+          "url": "https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA"
+        }
+      ],
+      "duration_ms": 123360,
+      "name": "The Avengers",
+      "url": "https://open.spotify.com/track/5SXsXjVJCWeJuf7FHvgBYR"
+    },
+    {
+      "added_at": "2026-12-11 12:50:32",
+      "album": {
+        "name": "Jalsa",
+        "url": "https://open.spotify.com/album/4KNR5sMQfxxL35Ob0kfBAo"
+      },
+      "artists": [
+        {
+          "name": "Devi Sri Prasad",
+          "url": "https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU"
+        },
+        {
+          "name": "Baba Sehgal",
+          "url": "https://open.spotify.com/artist/7hYZXC29LqX4vWGloviTyG"
+        },
+        {
+          "name": "Rita Thyagarajan",
+          "url": "https://open.spotify.com/artist/27bGntdBHtYYP0QPkKzqzF"
+        }
+      ],
+      "duration_ms": 258384,
+      "name": "Jalsa Jalsa",
+      "url": "https://open.spotify.com/track/0WFRytC2URiGkns4pakRsQ"
+    },
+    {
+      "added_at": "2026-12-11 12:50:32",
+      "album": {
+        "name": "Yamadonga (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2AJ2NAaGiFfA9vt4rzWD6N"
+      },
+      "artists": [
+        {
+          "name": "Daler Mehndi",
+          "url": "https://open.spotify.com/artist/6wa1AsxB9oJP7lwNSmbcYx"
+        },
+        {
+          "name": "Pranavi",
+          "url": "https://open.spotify.com/artist/1y22Qd49mZ90gsa4lhSI5c"
+        }
+      ],
+      "duration_ms": 318302,
+      "name": "Rabbaru Gagulu",
+      "url": "https://open.spotify.com/track/1KALVpYMyBYwA8AZlM1JKF"
+    },
+    {
+      "added_at": "2026-12-11 12:50:32",
+      "album": {
+        "name": "Shankerdada M B B S",
+        "url": "https://open.spotify.com/album/3zQfAsSriB2lueio8XBXWN"
+      },
+      "artists": [
+        {
+          "name": "Devi Sri Prasad",
+          "url": "https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU"
+        },
+        {
+          "name": "Chiranjeevi",
+          "url": "https://open.spotify.com/artist/1ufJdfFZl0Tui0VKz3qpXg"
+        },
+        {
+          "name": "KK",
+          "url": "https://open.spotify.com/artist/4fEkbug6kZzzJ8eYX6Kbbp"
+        }
+      ],
+      "duration_ms": 365280,
+      "name": "Chaila Chaila",
+      "url": "https://open.spotify.com/track/67lNXjRKQ1qORmKX2lHZWD"
+    },
+    {
+      "added_at": "2026-12-11 12:50:32",
+      "album": {
+        "name": "Baadshah",
+        "url": "https://open.spotify.com/album/2bxqunXn0pu4sRJTUISFiW"
+      },
+      "artists": [
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Silambarasan TR",
+          "url": "https://open.spotify.com/artist/5Hn84AFwiTEi8eMoI5B9AS"
+        },
+        {
+          "name": "Suchitra",
+          "url": "https://open.spotify.com/artist/3R0YzDT1gl2mMDLMrgdNjR"
+        },
+        {
+          "name": "Saraswati Putra Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4qVlHvud9UIJTJZsRL27kk"
+        }
+      ],
+      "duration_ms": 238443,
+      "name": "Diamond Girl",
+      "url": "https://open.spotify.com/track/67QCLR7FRwH6CpUMHq6T8v"
     },
     {
       "added_at": "2026-12-09 06:37:54",
@@ -337,54 +441,6 @@
       "url": "https://open.spotify.com/track/1I1MMjsWoJG82rwvy9RbZr"
     },
     {
-      "added_at": "2026-12-07 06:43:35",
-      "album": {
-        "name": "Scene (Telugu) [Original Motion Picture Soundtrack]",
-        "url": "https://open.spotify.com/album/1SV9brjeNCqQudljTQVBFS"
-      },
-      "artists": [
-        {
-          "name": "Sushin Shyam",
-          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
-        },
-        {
-          "name": "Mukesh Mohamed",
-          "url": "https://open.spotify.com/artist/76nnVULP6DavKGTUJv5Sbd"
-        },
-        {
-          "name": "Rakendu Mouli",
-          "url": "https://open.spotify.com/artist/2wBKMv1ci10ht9OqJzJBg8"
-        }
-      ],
-      "duration_ms": 148714,
-      "name": "Aeroplane",
-      "url": "https://open.spotify.com/track/1i3vqELuCY58apOi72n4ev"
-    },
-    {
-      "added_at": "2026-12-09 05:47:18",
-      "album": {
-        "name": "Takkari Donga",
-        "url": "https://open.spotify.com/album/4BPJ7RadJr884yZ0pIkbVC"
-      },
-      "artists": [
-        {
-          "name": "Mani Sharma",
-          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
-        },
-        {
-          "name": "S.P. Charan",
-          "url": "https://open.spotify.com/artist/1BIAyVQxDuYrMqZ8H1Faja"
-        },
-        {
-          "name": "Usha Munukutla",
-          "url": "https://open.spotify.com/artist/3ZuUs3HhXssOQ3mt9WpBfw"
-        }
-      ],
-      "duration_ms": 255516,
-      "name": "Bagundammo",
-      "url": "https://open.spotify.com/track/49lbcamJ73zDDGONNcEZgS"
-    },
-    {
       "added_at": "2026-11-25 11:38:00",
       "album": {
         "name": "Chuttamalle (From \"Devara Part 1\")",
@@ -455,6 +511,30 @@
       "duration_ms": 271937,
       "name": "Hoyna Hoyna (From \"Gang Leader\")",
       "url": "https://open.spotify.com/track/7hADNKBDHS8MblpUzLebLf"
+    },
+    {
+      "added_at": "2026-12-09 06:37:54",
+      "album": {
+        "name": "Pichhi Premalo (From \"Alias Rukmini\")",
+        "url": "https://open.spotify.com/album/5I8Un81IGZfFlCLBmbO3OI"
+      },
+      "artists": [
+        {
+          "name": "Vijai Bulganin",
+          "url": "https://open.spotify.com/artist/6umn0ODoYa5UsGpswA99gx"
+        },
+        {
+          "name": "Karthik",
+          "url": "https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD"
+        },
+        {
+          "name": "Krishna Kanth",
+          "url": "https://open.spotify.com/artist/2yvOLf1gt6m9qPgzzqpxQx"
+        }
+      ],
+      "duration_ms": 226517,
+      "name": "Pichhi Premalo (From \"Alias Rukmini\")",
+      "url": "https://open.spotify.com/track/73AkUdGok62HheWsuood0t"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -691,26 +771,6 @@
     {
       "added_at": "2026-11-25 11:38:00",
       "album": {
-        "name": "Geetha Govindam",
-        "url": "https://open.spotify.com/album/0HJz9WijjAmBKRIueDTGmm"
-      },
-      "artists": [
-        {
-          "name": "Gopi Sundar",
-          "url": "https://open.spotify.com/artist/4xlqU0G9EloUPHL1qlmWY6"
-        },
-        {
-          "name": "Sid Sriram",
-          "url": "https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN"
-        }
-      ],
-      "duration_ms": 250402,
-      "name": "Vachindamma",
-      "url": "https://open.spotify.com/track/6WQcCaXK4B1MYEMiV90j1O"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
         "name": "Dookudu",
         "url": "https://open.spotify.com/album/1SGndg8kpngYITpsJzacri"
       },
@@ -883,30 +943,6 @@
     {
       "added_at": "2026-11-25 11:38:00",
       "album": {
-        "name": "Okkadu",
-        "url": "https://open.spotify.com/album/4a4N9TFuHy8hmsUz9qp8nq"
-      },
-      "artists": [
-        {
-          "name": "Mani Sharma",
-          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
-        },
-        {
-          "name": "Udit Narayan",
-          "url": "https://open.spotify.com/artist/70B80Lwx2sxti0M1Ng9e8K"
-        },
-        {
-          "name": "Sujatha",
-          "url": "https://open.spotify.com/artist/2JEjaa7hWhE1BbL3OcoeFR"
-        }
-      ],
-      "duration_ms": 330935,
-      "name": "Cheppave Chirugali",
-      "url": "https://open.spotify.com/track/2oYTG1BD9KM0CAuwqGPaKI"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
         "name": "Panjaa",
         "url": "https://open.spotify.com/album/1bfMQJuVRZlV7sExj9X09X"
       },
@@ -927,30 +963,6 @@
       "duration_ms": 269761,
       "name": "Veyira Cheyyi Veyira",
       "url": "https://open.spotify.com/track/6mMaiY9Ja9vmRBHHWjVg4s"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
-        "name": "Dookudu",
-        "url": "https://open.spotify.com/album/1SGndg8kpngYITpsJzacri"
-      },
-      "artists": [
-        {
-          "name": "Thaman S",
-          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
-        },
-        {
-          "name": "Rahul Nambiar",
-          "url": "https://open.spotify.com/artist/5a2WF7juQ5oilpZCqikRtP"
-        },
-        {
-          "name": "Saraswati Putra Ramajogayya Sastry",
-          "url": "https://open.spotify.com/artist/4qVlHvud9UIJTJZsRL27kk"
-        }
-      ],
-      "duration_ms": 262246,
-      "name": "Guruvaram",
-      "url": "https://open.spotify.com/track/5VkOYTc7uRLjLiAOKj497a"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -1083,34 +1095,6 @@
       "duration_ms": 242149,
       "name": "Hoyila Hoyila (From \"Chennai Love Story\")",
       "url": "https://open.spotify.com/track/69HFjzMqwtoLsyZDIlf8UG"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
-        "name": "Khaleja (Deluxe Edition) [Original Motion Picture Soundtrack]",
-        "url": "https://open.spotify.com/album/6cuhdkxP4MDq8EAZ3B09MG"
-      },
-      "artists": [
-        {
-          "name": "Mani Sharma",
-          "url": "https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss"
-        },
-        {
-          "name": "Hemachandra Vedala",
-          "url": "https://open.spotify.com/artist/26R3WRFIf6FbbNAQuMIjkN"
-        },
-        {
-          "name": "Shweta Mohan",
-          "url": "https://open.spotify.com/artist/1rdQOMFFtoskDXXUVjiGo9"
-        },
-        {
-          "name": "Sirivennela Seetharama Sastry",
-          "url": "https://open.spotify.com/artist/6AgipdEVghvFGPxilhdrBO"
-        }
-      ],
-      "duration_ms": 340906,
-      "name": "Pileche",
-      "url": "https://open.spotify.com/track/0Ync0ziD4P60vFIL4aBTqg"
     },
     {
       "added_at": "2026-11-25 11:38:00",

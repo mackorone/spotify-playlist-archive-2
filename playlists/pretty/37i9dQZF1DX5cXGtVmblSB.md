@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cXGtVmblSB.md) - [plain]
 
 > Soft music to calm down cats, kittens and their humans.
 
-[Spotify](https://open.spotify.com/user/spotify) - 183,536 likes - 300 songs - 13 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 183,654 likes - 300 songs - 13 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -309,4 +309,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5cXGtVmblSB.md) - [plain]
 | 299 | [432 Hz \- Elegy of Echoes](https://open.spotify.com/track/6FCla4Um1nUCMIGPsvcsMW) | [Arnaut](https://open.spotify.com/artist/0U9aA1N7gWqV5g3lfqTrld) | [432 Hz \- Elegy of Echoes](https://open.spotify.com/album/4oVOBqLsjpEzCIjABS3AZZ) | 2:21 |
 | 300 | [Ghatam Sky](https://open.spotify.com/track/0OJR0aoHm1FuNQHvKlTgzi) | [Elysian Heart](https://open.spotify.com/artist/1x3oP4wJPV3fUtTV6KQIvD) | [Ghatam Sky](https://open.spotify.com/album/6Da52pJh6cu6CU6lcTmHIn) | 2:38 |
 
-Snapshot ID: `AAAAAH/x6mECqt9iiLKGh/H2d5VDcLYB`
+Snapshot ID: `AAAAAEfSuuDprjtdZgWc/rV0uASUjUMH`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1RLKir9EDRO.md) - [plain]
 
 > Bağımsız yerli sahneden 2026'nın keşifleri! Kapak: Arda Umurhan  Çizim: Isu Kim
 
-[Spotify](https://open.spotify.com/user/spotify) - 41,351 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 41,377 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1RLKir9EDRO.md) - [plain]
 | 49 | [Başka Bir Yerde](https://open.spotify.com/track/4MwkcwPvo7YQKULBLdBJMy) | [Alaska](https://open.spotify.com/artist/4YrRui4LXrHWOt7Z1x0xLZ) | [Başka Bir Yerde](https://open.spotify.com/album/74feFPnyYIbOjSvE70JtKr) | 3:33 |
 | 50 | [Patterns](https://open.spotify.com/track/59MVhkUf9213onRTaYnF6o) | [Particles](https://open.spotify.com/artist/5XKRiTg2TKQMB82UgJyRIu) | [Patterns](https://open.spotify.com/album/2aDuSQkCqlSvU6qKaLmiii) | 3:29 |
 
-Snapshot ID: `AAAAAA+Vj1rNPqDSERkAzz6lX8au+AYf`
+Snapshot ID: `AAAAANr74GPjMlVVQxHMmyfmpyxPMPDh`

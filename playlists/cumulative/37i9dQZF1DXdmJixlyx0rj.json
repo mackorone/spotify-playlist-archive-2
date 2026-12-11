@@ -4505,6 +4505,24 @@
     },
     {
       "album": {
+        "name": "mysterious boy",
+        "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
+      },
+      "artists": [
+        {
+          "name": "iiso",
+          "url": "https://open.spotify.com/artist/77LNT0q7AZsv4hKt7HDS8v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118800,
+      "name": "mysterious boy",
+      "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
+    },
+    {
+      "album": {
         "name": "NAIL",
         "url": "https://open.spotify.com/album/6wXgjwwY1YLZhAQupPi3m4"
       },
@@ -6382,7 +6400,7 @@
       ],
       "date_added": "2026-06-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215168,
       "name": "The Chase - 0to Remix",
       "url": "https://open.spotify.com/track/32yoamnHf2sqYvzZIN9OJr"

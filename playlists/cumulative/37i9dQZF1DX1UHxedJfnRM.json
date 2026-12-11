@@ -1829,6 +1829,28 @@
     },
     {
       "album": {
+        "name": "Loco x Volver (Versi\u00f3n Salsa)",
+        "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2"
+      },
+      "artists": [
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213825,
+      "name": "Loco x Volver - Versi\u00f3n Salsa",
+      "url": "https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ"
+    },
+    {
+      "album": {
         "name": "Soy la Generaci\u00f3n",
         "url": "https://open.spotify.com/album/68OC8H6MlIrTIrOdTqO2tt"
       },
@@ -3032,7 +3054,7 @@
       ],
       "date_added": "2026-10-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172881,
       "name": "TANRiCO - Spotify Sessions",
       "url": "https://open.spotify.com/track/6Fhof3SolwRQJhBbhyrCci"

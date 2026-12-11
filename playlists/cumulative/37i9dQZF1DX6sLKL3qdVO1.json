@@ -6763,6 +6763,24 @@
     },
     {
       "album": {
+        "name": "AfterTaste",
+        "url": "https://open.spotify.com/album/0oE8B3gXausiohnGVUP7Tz"
+      },
+      "artists": [
+        {
+          "name": "Dei V",
+          "url": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162592,
+      "name": "En Ley",
+      "url": "https://open.spotify.com/track/0siu4TQnSCbEvzrKAc6YC7"
+    },
+    {
+      "album": {
         "name": "EN VISTO",
         "url": "https://open.spotify.com/album/6zwXzb1EHzP8A7pKQJFqwo"
       },
@@ -11861,7 +11879,7 @@
     },
     {
       "album": {
-        "name": "Malas Ideas (feat. De La Rose)",
+        "name": "Malas Ideas",
         "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
       },
       "artists": [
@@ -11878,7 +11896,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 217374,
-      "name": "Malas Ideas (feat. De La Rose)",
+      "name": "Malas Ideas",
       "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
@@ -13358,7 +13376,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163764,
       "name": "Miii R",
       "url": "https://open.spotify.com/track/0csaKVzPEhl9xzaMgh32Yb"
@@ -16478,7 +16496,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130047,
       "name": "Perreo 110",
       "url": "https://open.spotify.com/track/44G9zhpbYlHKv4WQFizlWN"
@@ -18148,6 +18166,40 @@
       "duration_ms": 150705,
       "name": "Rebeca",
       "url": "https://open.spotify.com/track/235wpWfuG8l9AFsH21nxAG"
+    },
+    {
+      "album": {
+        "name": "CLICK",
+        "url": "https://open.spotify.com/album/3Ffo72qoBohSsrfMBGTRyq"
+      },
+      "artists": [
+        {
+          "name": "SINAKA",
+          "url": "https://open.spotify.com/artist/14jYF182Dap3pcHNfSxAUl"
+        },
+        {
+          "name": "Jowell",
+          "url": "https://open.spotify.com/artist/6TASDj2ogOKQptnxgEvrcP"
+        },
+        {
+          "name": "J-King y Maximan",
+          "url": "https://open.spotify.com/artist/6UBb8ZUUyarsyod6snflAR"
+        },
+        {
+          "name": "Don Chezina",
+          "url": "https://open.spotify.com/artist/1ljNTY4uIBecRJmy69UNWt"
+        },
+        {
+          "name": "NEETRAM",
+          "url": "https://open.spotify.com/artist/6lcIRYh3d5bJR02L3DFSgE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177295,
+      "name": "RECIEN SOLTERA",
+      "url": "https://open.spotify.com/track/3nTmLK7cNr22mi4lyvMXJd"
     },
     {
       "album": {
@@ -19978,7 +20030,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 137216,
       "name": "Signos",
       "url": "https://open.spotify.com/track/1ao00HROlYTKSg6UMAnuar"

@@ -912,7 +912,7 @@
       ],
       "date_added": "2026-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 279527,
       "name": "Aaye Nahin Chain",
       "url": "https://open.spotify.com/track/5ggDmXMMAyJ1P5bprEkKSv"
@@ -9404,7 +9404,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 238809,
       "name": "Ghul Jaun",
       "url": "https://open.spotify.com/track/2FJ4xAxFM6pmd8UKImkulE"
@@ -12304,7 +12304,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 170727,
       "name": "Jaadugari (From \"Jaadugari\")",
       "url": "https://open.spotify.com/track/32D66JyWNbL8BDdhUqmXJw"
@@ -20825,6 +20825,36 @@
     },
     {
       "album": {
+        "name": "O Sajna",
+        "url": "https://open.spotify.com/album/4LGdwRtEFl4wBxG7ANLwHE"
+      },
+      "artists": [
+        {
+          "name": "Javed Ali",
+          "url": "https://open.spotify.com/artist/4W91bbPB2CTSsHwt7eqNl7"
+        },
+        {
+          "name": "Vivek Kar",
+          "url": "https://open.spotify.com/artist/1abe395cgFzPVMgzrI5QHE"
+        },
+        {
+          "name": "Bhrigu Parashar",
+          "url": "https://open.spotify.com/artist/0N6B820enuBvVjGkeX0BlN"
+        },
+        {
+          "name": "Shruti Rane",
+          "url": "https://open.spotify.com/artist/69vXsJLW99gZRgxntkmPop"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214003,
+      "name": "O Sajna",
+      "url": "https://open.spotify.com/track/3B3oX83k6TwBZX7ghzOoSH"
+    },
+    {
+      "album": {
         "name": "O Soneya",
         "url": "https://open.spotify.com/album/1vpkoMwAENTMIe5FTtnqE7"
       },
@@ -21808,7 +21838,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 168463,
       "name": "Pinjra (From \"Campus Diaries - Season 2\")",
       "url": "https://open.spotify.com/track/3AFolmPIA8dZ0B3rpTV2WB"
@@ -24007,6 +24037,36 @@
     },
     {
       "album": {
+        "name": "Mr. & Mrs. Grey (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1L366KP3Po01oONHIVs2HT"
+      },
+      "artists": [
+        {
+          "name": "Rohan Rohan",
+          "url": "https://open.spotify.com/artist/6wnx3CHIWmuaOWubIXn6UE"
+        },
+        {
+          "name": "Rohan Pradhan",
+          "url": "https://open.spotify.com/artist/5OvvUIcEWpnKuP0F3HoRce"
+        },
+        {
+          "name": "Vishal Ranjan Mishra",
+          "url": "https://open.spotify.com/artist/4d8cF2wXjHoCNBjBefsuri"
+        },
+        {
+          "name": "Rohan Gokhale",
+          "url": "https://open.spotify.com/artist/4ByvpTI0IccMuJ4HyAODlZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255500,
+      "name": "Saahiba - From \"Mr. & Mrs. Grey\"",
+      "url": "https://open.spotify.com/track/4YXQdumgmquQf9atEbypYq"
+    },
+    {
+      "album": {
         "name": "Saajan Ghar Aaja",
         "url": "https://open.spotify.com/album/0M6KQUOeTGvXmBVK94MNfF"
       },
@@ -24030,6 +24090,36 @@
       "duration_ms": 164571,
       "name": "Saajan Ghar Aaja",
       "url": "https://open.spotify.com/track/6cfoqln0nM9xe1wbv7Vtt0"
+    },
+    {
+      "album": {
+        "name": "Mr. & Mrs. Grey (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/1L366KP3Po01oONHIVs2HT"
+      },
+      "artists": [
+        {
+          "name": "Sukhwinder Singh",
+          "url": "https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT"
+        },
+        {
+          "name": "Sakshi Holkar",
+          "url": "https://open.spotify.com/artist/1NzWmNFNge2tR9foXVCz7R"
+        },
+        {
+          "name": "Vishal Shelke",
+          "url": "https://open.spotify.com/artist/6yoZ3sfnKmeMLGuDUaeRnQ"
+        },
+        {
+          "name": "Ghulam Mohd. Khavar",
+          "url": "https://open.spotify.com/artist/1nLiJepEouLeaMr1YGOhIY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161571,
+      "name": "Saala Pyaar - From \"Mr. & Mrs. Grey\"",
+      "url": "https://open.spotify.com/track/7tgemnA8IpdbcuSSOEL5iQ"
     },
     {
       "album": {
@@ -24558,6 +24648,32 @@
       "duration_ms": 225976,
       "name": "Sahiba",
       "url": "https://open.spotify.com/track/6oT2z7fLePSR3kwQ2PEMyr"
+    },
+    {
+      "album": {
+        "name": "Sahiba Mirza",
+        "url": "https://open.spotify.com/album/1gVQmhaO1G8CcEkXmhfotv"
+      },
+      "artists": [
+        {
+          "name": "Sagnik Kolay",
+          "url": "https://open.spotify.com/artist/0bMaAXWJgqoOyETAQp4MIc"
+        },
+        {
+          "name": "Myaan Kashyap",
+          "url": "https://open.spotify.com/artist/7LM58UfrRFtLw1QBCTvGu5"
+        },
+        {
+          "name": "Soham Majumdar",
+          "url": "https://open.spotify.com/artist/0iUhDzcPX7mex7q2G3BRvW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184261,
+      "name": "Sahiba Mirza",
+      "url": "https://open.spotify.com/track/75KQgoMHuGEktGhh0ZbJro"
     },
     {
       "album": {
@@ -26520,7 +26636,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 227132,
       "name": "Taara",
       "url": "https://open.spotify.com/track/71WxzyyZ8io4D4cgenBhMv"
@@ -26758,6 +26874,32 @@
       "duration_ms": 189729,
       "name": "Tanhaiyaan",
       "url": "https://open.spotify.com/track/6i4mVSCgUPbpNQxtQnKqe1"
+    },
+    {
+      "album": {
+        "name": "Ganesh : Dust To Stardust (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/6PbGIbMqQtdvmc3hU6cuJJ"
+      },
+      "artists": [
+        {
+          "name": "Sunidhi Chauhan",
+          "url": "https://open.spotify.com/artist/3eDT9fwXKuHWFvgZaaYC5v"
+        },
+        {
+          "name": "Sameer Anjaan",
+          "url": "https://open.spotify.com/artist/5sifufajls8Q6k04Y4F8mH"
+        },
+        {
+          "name": "Junaid Kumar",
+          "url": "https://open.spotify.com/artist/2JDJv3xcqwBsCjeEL0oSTN"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188000,
+      "name": "Tanna Tandana - From \"Ganesh : Dust to Stardust\"",
+      "url": "https://open.spotify.com/track/5Y3pO1pd1GjEl84JF1Rkw9"
     },
     {
       "album": {

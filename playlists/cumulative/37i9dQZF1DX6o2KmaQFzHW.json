@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "Lo mejor del folklore nacional \ud83d\udcf8  Sele Vera.",
+  "description": "Lo mejor del folklore nacional \ud83d\udcf8  Luciano Pereyra",
   "name": "FOLKLORE ARGENTINO",
   "tracks": [
     {
@@ -1582,7 +1582,7 @@
       ],
       "date_added": "2025-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184656,
       "name": "De Pueblo en Pueblo",
       "url": "https://open.spotify.com/track/4DNBEMR0IXStQInHkIqEeD"
@@ -1806,7 +1806,7 @@
       ],
       "date_added": "2025-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 192717,
       "name": "El Amor Es Un Viento Que Regresa",
       "url": "https://open.spotify.com/track/10JPlLHxnSuldWp9NcS5wA"
@@ -1976,6 +1976,24 @@
       "duration_ms": 205680,
       "name": "El Linyerita",
       "url": "https://open.spotify.com/track/7ereLsS9rzQ5TJJfD3dpAR"
+    },
+    {
+      "album": {
+        "name": "Tierra De Chacareras",
+        "url": "https://open.spotify.com/album/34ekULw6AQFa1cszytgWCu"
+      },
+      "artists": [
+        {
+          "name": "Luciano Pereyra",
+          "url": "https://open.spotify.com/artist/6ZZ2DeepA3GpoGU4KwqSlU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159785,
+      "name": "El Mata Ara\u00f1as",
+      "url": "https://open.spotify.com/track/3dc4075OhsIzCdZ6ouh34Z"
     },
     {
       "album": {
@@ -2640,7 +2658,7 @@
       ],
       "date_added": "2021-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 234946,
       "name": "La Cautiva",
       "url": "https://open.spotify.com/track/3CoSoKjB1jTBDUl4nbZfGB"

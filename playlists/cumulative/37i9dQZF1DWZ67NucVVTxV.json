@@ -7457,6 +7457,36 @@
     },
     {
       "album": {
+        "name": "Hello",
+        "url": "https://open.spotify.com/album/6gYV3JBdpOv1WAT92zGTfw"
+      },
+      "artists": [
+        {
+          "name": "No Limit",
+          "url": "https://open.spotify.com/artist/2Ns3GuAU2LYllDr7z20d0e"
+        },
+        {
+          "name": "Tiakola",
+          "url": "https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh"
+        },
+        {
+          "name": "Burna Boy",
+          "url": "https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa"
+        },
+        {
+          "name": "Skread",
+          "url": "https://open.spotify.com/artist/6BbceEVcjow8mhQPYK3eBK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196105,
+      "name": "Hello",
+      "url": "https://open.spotify.com/track/6QFXeM42zjNSjwodtLRndq"
+    },
+    {
+      "album": {
         "name": "Beautiful Crisis",
         "url": "https://open.spotify.com/album/3RzAFriBsuCESXbOoEcpos"
       },
@@ -16177,6 +16207,28 @@
     },
     {
       "album": {
+        "name": "Shame On Dem",
+        "url": "https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7"
+      },
+      "artists": [
+        {
+          "name": "Bankulli",
+          "url": "https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS"
+        },
+        {
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190107,
+      "name": "Shame On Dem",
+      "url": "https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw"
+    },
+    {
+      "album": {
         "name": "Shayo",
         "url": "https://open.spotify.com/album/606tG62I0ClaZAuuHdM5rz"
       },
@@ -17460,6 +17512,28 @@
       "duration_ms": 198368,
       "name": "Testimony",
       "url": "https://open.spotify.com/track/7DBsF4GY4DHAIesHAXGGiE"
+    },
+    {
+      "album": {
+        "name": "TESTIMONY",
+        "url": "https://open.spotify.com/album/1z33fhPa40p2qCG7mJuZ45"
+      },
+      "artists": [
+        {
+          "name": "Rexxie",
+          "url": "https://open.spotify.com/artist/5z207JpMeX1oCYVvMKReku"
+        },
+        {
+          "name": "Ruhdee",
+          "url": "https://open.spotify.com/artist/35mbIBk1cdrDYqSycUjRnp"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221540,
+      "name": "TESTIMONY",
+      "url": "https://open.spotify.com/track/0eQAEEb3Q5PWYjl1XfVAXZ"
     },
     {
       "album": {
@@ -18920,6 +18994,28 @@
       "duration_ms": 159346,
       "name": "Where I\u2019m from",
       "url": "https://open.spotify.com/track/1oFabnkoJ01ksmSmyjELDl"
+    },
+    {
+      "album": {
+        "name": "Where Money Dey",
+        "url": "https://open.spotify.com/album/6IT50NDiDD0SOwHnNBTlES"
+      },
+      "artists": [
+        {
+          "name": "Atila Sothis",
+          "url": "https://open.spotify.com/artist/6wBZ7DNfHP4O2bwsixitAy"
+        },
+        {
+          "name": "Terry Apala",
+          "url": "https://open.spotify.com/artist/0lHE0lpGvHJWcbieicn5wM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185808,
+      "name": "Where Money Dey",
+      "url": "https://open.spotify.com/track/7rcRXq0Gh9BE9sRlN2MOKa"
     },
     {
       "album": {

@@ -1,13 +1,29 @@
 {
-  "description": "The home of Canadian country music. Cover: Thelma & James",
-  "num_followers": 84578,
+  "description": "The home of Canadian country music. Cover: Noah Brigden",
+  "num_followers": 84577,
   "original_name": "North Country",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANCZITEs8dY4FfwNOHA6RV63udVT",
+  "snapshot_id": "AAAAABOJWKjsBI34aLuYmsolUmxicV3y",
   "tracks": [
+    {
+      "added_at": "2026-12-11 05:02:31",
+      "album": {
+        "name": "Not Enough",
+        "url": "https://open.spotify.com/album/5eK4Hh96Ee3T3VoDJHqci0"
+      },
+      "artists": [
+        {
+          "name": "Noah Brigden",
+          "url": "https://open.spotify.com/artist/5EdacsFISJ3eDuq0Knbbub"
+        }
+      ],
+      "duration_ms": 241578,
+      "name": "Not Enough",
+      "url": "https://open.spotify.com/track/41eqQhK74eoFbnKZPuDVqZ"
+    },
     {
       "added_at": "2026-12-04 05:02:55",
       "album": {
@@ -25,6 +41,86 @@
       "url": "https://open.spotify.com/track/7o4boEkeyoQWvBQrJwMl04"
     },
     {
+      "added_at": "2026-12-11 05:02:31",
+      "album": {
+        "name": "Somebody Else",
+        "url": "https://open.spotify.com/album/09Gxnb4RYXy1Ee345u2O2q"
+      },
+      "artists": [
+        {
+          "name": "Dave Sampson",
+          "url": "https://open.spotify.com/artist/6uGkbfEf30iy7nVOqZIWJp"
+        }
+      ],
+      "duration_ms": 225920,
+      "name": "Somebody Else",
+      "url": "https://open.spotify.com/track/1mSYYaccmiJzwEecL6ZXql"
+    },
+    {
+      "added_at": "2026-11-13 05:03:24",
+      "album": {
+        "name": "In The Feeling (Deluxe)",
+        "url": "https://open.spotify.com/album/5TPWHD9a20t0eVW4RYrCME"
+      },
+      "artists": [
+        {
+          "name": "Owen Riegling",
+          "url": "https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu"
+        }
+      ],
+      "duration_ms": 213005,
+      "name": "Place And Space In Time",
+      "url": "https://open.spotify.com/track/1gR8iPbYTp8Gzpa7ScMALI"
+    },
+    {
+      "added_at": "2026-12-11 05:02:31",
+      "album": {
+        "name": "Hood Of My Car (Backroad Mix)",
+        "url": "https://open.spotify.com/album/3QTpXnH8n5TCzW6vzEPG41"
+      },
+      "artists": [
+        {
+          "name": "Chad Brownlee",
+          "url": "https://open.spotify.com/artist/6k8x9QgjJkEQ1xRIDYa0tU"
+        }
+      ],
+      "duration_ms": 182790,
+      "name": "Hood Of My Car (Backroad Mix)",
+      "url": "https://open.spotify.com/track/44F8ZUqMGrGB6Fbz0pYLUw"
+    },
+    {
+      "added_at": "2026-11-06 05:02:36",
+      "album": {
+        "name": "Picture Perfect",
+        "url": "https://open.spotify.com/album/4jJ97zwZkWNnF7tFKysYg0"
+      },
+      "artists": [
+        {
+          "name": "Tony Stevens",
+          "url": "https://open.spotify.com/artist/0YwklV2iGY9kq03JYJMtKN"
+        }
+      ],
+      "duration_ms": 156754,
+      "name": "Nothing On Me",
+      "url": "https://open.spotify.com/track/6KgrubJgF9FvBgs4uLeRC4"
+    },
+    {
+      "added_at": "2026-12-11 05:02:31",
+      "album": {
+        "name": "So We Begin",
+        "url": "https://open.spotify.com/album/1d10E68MXjNatf4ZudAVlA"
+      },
+      "artists": [
+        {
+          "name": "The Dead South",
+          "url": "https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA"
+        }
+      ],
+      "duration_ms": 49642,
+      "name": "So We Begin",
+      "url": "https://open.spotify.com/track/0rqVAkVaee9s6yXmI7swls"
+    },
+    {
       "added_at": "2026-12-04 05:02:55",
       "album": {
         "name": "The Greatest Showman",
@@ -39,6 +135,26 @@
       "duration_ms": 147080,
       "name": "The Greatest Showman",
       "url": "https://open.spotify.com/track/1sG3X8mJksIiyLbj9h3siJ"
+    },
+    {
+      "added_at": "2026-11-27 05:02:58",
+      "album": {
+        "name": "Good Ol' Boys",
+        "url": "https://open.spotify.com/album/0SdpW5gfPjt7lnRYIa4yU3"
+      },
+      "artists": [
+        {
+          "name": "Bradley Hale",
+          "url": "https://open.spotify.com/artist/1TPjClIZ0S2xtgSNfqV6gF"
+        },
+        {
+          "name": "Sully Burrows",
+          "url": "https://open.spotify.com/artist/5lCc0O15jryv68uC4A8McT"
+        }
+      ],
+      "duration_ms": 205348,
+      "name": "Good Ol' Boys",
+      "url": "https://open.spotify.com/track/03nViDKX4l6UtQU6zA9zys"
     },
     {
       "added_at": "2026-12-04 05:02:55",
@@ -73,42 +189,6 @@
       "url": "https://open.spotify.com/track/4NmcWEdvSB3nm3uCuNyxKM"
     },
     {
-      "added_at": "2026-11-27 05:02:58",
-      "album": {
-        "name": "Good Ol' Boys",
-        "url": "https://open.spotify.com/album/0SdpW5gfPjt7lnRYIa4yU3"
-      },
-      "artists": [
-        {
-          "name": "Bradley Hale",
-          "url": "https://open.spotify.com/artist/1TPjClIZ0S2xtgSNfqV6gF"
-        },
-        {
-          "name": "Sully Burrows",
-          "url": "https://open.spotify.com/artist/5lCc0O15jryv68uC4A8McT"
-        }
-      ],
-      "duration_ms": 205348,
-      "name": "Good Ol' Boys",
-      "url": "https://open.spotify.com/track/03nViDKX4l6UtQU6zA9zys"
-    },
-    {
-      "added_at": "2026-11-13 05:03:24",
-      "album": {
-        "name": "In The Feeling (Deluxe)",
-        "url": "https://open.spotify.com/album/5TPWHD9a20t0eVW4RYrCME"
-      },
-      "artists": [
-        {
-          "name": "Owen Riegling",
-          "url": "https://open.spotify.com/artist/0FDlMMfT3tLEKM0QdEIHYu"
-        }
-      ],
-      "duration_ms": 213005,
-      "name": "Place And Space In Time",
-      "url": "https://open.spotify.com/track/1gR8iPbYTp8Gzpa7ScMALI"
-    },
-    {
       "added_at": "2026-12-04 05:02:55",
       "album": {
         "name": "Sun Don't Shine",
@@ -125,6 +205,22 @@
       "url": "https://open.spotify.com/track/5OWJmdgL5BrM0iWPxSk5mQ"
     },
     {
+      "added_at": "2026-11-20 05:03:14",
+      "album": {
+        "name": "Watered Down",
+        "url": "https://open.spotify.com/album/7kk3xFRIyTPDGetfuiiLUL"
+      },
+      "artists": [
+        {
+          "name": "Parker Graye",
+          "url": "https://open.spotify.com/artist/5od7G79jgG9IA9ZOruwxM8"
+        }
+      ],
+      "duration_ms": 202000,
+      "name": "Watered Down",
+      "url": "https://open.spotify.com/track/3sWVRhF0OPt0rKasQbAaaU"
+    },
+    {
       "added_at": "2026-12-04 05:02:55",
       "album": {
         "name": "Alchemy",
@@ -139,6 +235,42 @@
       "duration_ms": 158773,
       "name": "Alchemy",
       "url": "https://open.spotify.com/track/5vkx9e5Gv3KNYy2bAfIpGd"
+    },
+    {
+      "added_at": "2026-11-06 05:02:36",
+      "album": {
+        "name": "You Won't Leave Me Tonight",
+        "url": "https://open.spotify.com/album/6niGMkAJssI44wvjXC2M0T"
+      },
+      "artists": [
+        {
+          "name": "Lucas Mason",
+          "url": "https://open.spotify.com/artist/1zZNBtF7Cqq8imxRyfV9Ra"
+        },
+        {
+          "name": "Olivia Johnston",
+          "url": "https://open.spotify.com/artist/7fBYzwdt2vq1htEJRibGVq"
+        }
+      ],
+      "duration_ms": 191641,
+      "name": "You Won't Leave Me Tonight",
+      "url": "https://open.spotify.com/track/2TTLYepZq6Jcs6QLfM7bJy"
+    },
+    {
+      "added_at": "2026-10-23 04:03:27",
+      "album": {
+        "name": "Set Me Free (from the Netflix Series \"Nobody Wants This\" Season 3)",
+        "url": "https://open.spotify.com/album/0cVPJWwvk76ZCWTykU0lDE"
+      },
+      "artists": [
+        {
+          "name": "Cameron Whitcomb",
+          "url": "https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR"
+        }
+      ],
+      "duration_ms": 176169,
+      "name": "Set Me Free (from the Netflix Series \"Nobody Wants This\" Season 3)",
+      "url": "https://open.spotify.com/track/4Qf4BzzNTJUNSuMkcY86K1"
     },
     {
       "added_at": "2026-11-20 05:03:14",
@@ -189,6 +321,38 @@
       "url": "https://open.spotify.com/track/6uVmpMqurx9SSWVyOB37Ol"
     },
     {
+      "added_at": "2026-11-27 05:02:58",
+      "album": {
+        "name": "Torn",
+        "url": "https://open.spotify.com/album/68tjhHIVqK5EBxfPDWISfA"
+      },
+      "artists": [
+        {
+          "name": "Jessica Sevier",
+          "url": "https://open.spotify.com/artist/7bEcIrpwBawp9YKL2MxLL2"
+        }
+      ],
+      "duration_ms": 219100,
+      "name": "Torn",
+      "url": "https://open.spotify.com/track/31BizD2xGYJ1ZZk4bB3Pmz"
+    },
+    {
+      "added_at": "2026-11-13 05:03:24",
+      "album": {
+        "name": "Past The Picket",
+        "url": "https://open.spotify.com/album/1w9qQxxGWEdGYn38PNHtrp"
+      },
+      "artists": [
+        {
+          "name": "Hailey Benedict",
+          "url": "https://open.spotify.com/artist/494qaFjOqqQ2NOQfCHSYce"
+        }
+      ],
+      "duration_ms": 157713,
+      "name": "Past The Picket",
+      "url": "https://open.spotify.com/track/0ompJd0umJshCVxFSw4cfH"
+    },
+    {
       "added_at": "2026-11-06 05:02:36",
       "album": {
         "name": "Sometimes It Don't",
@@ -203,22 +367,6 @@
       "duration_ms": 210182,
       "name": "Sometimes It Don't",
       "url": "https://open.spotify.com/track/20NzXDoFIIbGnvtdLLoziY"
-    },
-    {
-      "added_at": "2026-11-06 05:02:36",
-      "album": {
-        "name": "Picture Perfect",
-        "url": "https://open.spotify.com/album/4jJ97zwZkWNnF7tFKysYg0"
-      },
-      "artists": [
-        {
-          "name": "Tony Stevens",
-          "url": "https://open.spotify.com/artist/0YwklV2iGY9kq03JYJMtKN"
-        }
-      ],
-      "duration_ms": 156754,
-      "name": "Nothing On Me",
-      "url": "https://open.spotify.com/track/6KgrubJgF9FvBgs4uLeRC4"
     },
     {
       "added_at": "2026-11-27 05:02:58",
@@ -273,38 +421,6 @@
       "url": "https://open.spotify.com/track/4jJ3WhlMYXSX8jO13faOfy"
     },
     {
-      "added_at": "2026-11-13 05:03:24",
-      "album": {
-        "name": "Lucas Mason",
-        "url": "https://open.spotify.com/album/0pmgusucO04hYc5yc3BmMw"
-      },
-      "artists": [
-        {
-          "name": "Lucas Mason",
-          "url": "https://open.spotify.com/artist/1zZNBtF7Cqq8imxRyfV9Ra"
-        }
-      ],
-      "duration_ms": 196944,
-      "name": "In The Pines",
-      "url": "https://open.spotify.com/track/2z9mTx96kxeplaxkkgkhSw"
-    },
-    {
-      "added_at": "2026-11-20 05:03:14",
-      "album": {
-        "name": "Watered Down",
-        "url": "https://open.spotify.com/album/7kk3xFRIyTPDGetfuiiLUL"
-      },
-      "artists": [
-        {
-          "name": "Parker Graye",
-          "url": "https://open.spotify.com/artist/5od7G79jgG9IA9ZOruwxM8"
-        }
-      ],
-      "duration_ms": 202000,
-      "name": "Watered Down",
-      "url": "https://open.spotify.com/track/3sWVRhF0OPt0rKasQbAaaU"
-    },
-    {
       "added_at": "2026-11-06 05:02:36",
       "album": {
         "name": "Lovers",
@@ -319,38 +435,6 @@
       "duration_ms": 262401,
       "name": "Lovers",
       "url": "https://open.spotify.com/track/1RNQC5wa8N94Go2DUcOzvx"
-    },
-    {
-      "added_at": "2026-10-23 04:03:27",
-      "album": {
-        "name": "Set Me Free (from the Netflix Series \"Nobody Wants This\" Season 3)",
-        "url": "https://open.spotify.com/album/0cVPJWwvk76ZCWTykU0lDE"
-      },
-      "artists": [
-        {
-          "name": "Cameron Whitcomb",
-          "url": "https://open.spotify.com/artist/6dhXvR5MsnlwYguRuqoapR"
-        }
-      ],
-      "duration_ms": 176169,
-      "name": "Set Me Free (from the Netflix Series \"Nobody Wants This\" Season 3)",
-      "url": "https://open.spotify.com/track/4Qf4BzzNTJUNSuMkcY86K1"
-    },
-    {
-      "added_at": "2026-11-27 05:02:58",
-      "album": {
-        "name": "Torn",
-        "url": "https://open.spotify.com/album/68tjhHIVqK5EBxfPDWISfA"
-      },
-      "artists": [
-        {
-          "name": "Jessica Sevier",
-          "url": "https://open.spotify.com/artist/7bEcIrpwBawp9YKL2MxLL2"
-        }
-      ],
-      "duration_ms": 219100,
-      "name": "Torn",
-      "url": "https://open.spotify.com/track/31BizD2xGYJ1ZZk4bB3Pmz"
     },
     {
       "added_at": "2026-10-30 04:02:48",
@@ -371,22 +455,6 @@
       "duration_ms": 231369,
       "name": "Lover I'm Gonna Miss You - Country Cut",
       "url": "https://open.spotify.com/track/0rtaWamWVzkKT66w5c6a5r"
-    },
-    {
-      "added_at": "2026-11-13 05:03:24",
-      "album": {
-        "name": "Past The Picket",
-        "url": "https://open.spotify.com/album/1w9qQxxGWEdGYn38PNHtrp"
-      },
-      "artists": [
-        {
-          "name": "Hailey Benedict",
-          "url": "https://open.spotify.com/artist/494qaFjOqqQ2NOQfCHSYce"
-        }
-      ],
-      "duration_ms": 157713,
-      "name": "Past The Picket",
-      "url": "https://open.spotify.com/track/0ompJd0umJshCVxFSw4cfH"
     },
     {
       "added_at": "2026-11-20 05:03:14",
@@ -508,7 +576,7 @@
       "added_at": "2026-11-13 05:03:24",
       "album": {
         "name": "The Way Life Goes",
-        "url": "https://open.spotify.com/album/3tBxsIFG0fynZ1Sv44GuTm"
+        "url": "https://open.spotify.com/album/4RIQoiPtbzQ2VJbTavYfnf"
       },
       "artists": [
         {
@@ -518,7 +586,7 @@
       ],
       "duration_ms": 205460,
       "name": "The Way Life Goes",
-      "url": "https://open.spotify.com/track/1ekaUp3V2OZl0pHOCiX4pQ"
+      "url": "https://open.spotify.com/track/6PsyihpiqaxkrE7nedxy0h"
     },
     {
       "added_at": "2026-11-13 05:03:24",
@@ -555,6 +623,22 @@
       "duration_ms": 151970,
       "name": "NEED ME MORE OF YOU",
       "url": "https://open.spotify.com/track/0y0Miq1D0uwCky6IEm6Zzg"
+    },
+    {
+      "added_at": "2026-11-13 05:03:24",
+      "album": {
+        "name": "Lucas Mason",
+        "url": "https://open.spotify.com/album/0pmgusucO04hYc5yc3BmMw"
+      },
+      "artists": [
+        {
+          "name": "Lucas Mason",
+          "url": "https://open.spotify.com/artist/1zZNBtF7Cqq8imxRyfV9Ra"
+        }
+      ],
+      "duration_ms": 196944,
+      "name": "In The Pines",
+      "url": "https://open.spotify.com/track/2z9mTx96kxeplaxkkgkhSw"
     },
     {
       "added_at": "2026-11-13 05:03:24",
@@ -603,26 +687,6 @@
       "duration_ms": 188906,
       "name": "WOAH",
       "url": "https://open.spotify.com/track/1aFax8FQGi8QVeDZgqlbg1"
-    },
-    {
-      "added_at": "2026-11-06 05:02:36",
-      "album": {
-        "name": "You Won't Leave Me Tonight",
-        "url": "https://open.spotify.com/album/6niGMkAJssI44wvjXC2M0T"
-      },
-      "artists": [
-        {
-          "name": "Lucas Mason",
-          "url": "https://open.spotify.com/artist/1zZNBtF7Cqq8imxRyfV9Ra"
-        },
-        {
-          "name": "Olivia Johnston",
-          "url": "https://open.spotify.com/artist/7fBYzwdt2vq1htEJRibGVq"
-        }
-      ],
-      "duration_ms": 191641,
-      "name": "You Won't Leave Me Tonight",
-      "url": "https://open.spotify.com/track/2TTLYepZq6Jcs6QLfM7bJy"
     },
     {
       "added_at": "2026-10-23 04:03:27",
@@ -1056,7 +1120,7 @@
       "added_at": "2026-10-23 04:03:27",
       "album": {
         "name": "why am I not over you",
-        "url": "https://open.spotify.com/album/7wthqpRSpqsKAb4Qccn0AH"
+        "url": "https://open.spotify.com/album/2dPwOStxMq2RlICi9EfblA"
       },
       "artists": [
         {
@@ -1064,9 +1128,9 @@
           "url": "https://open.spotify.com/artist/4gey8MMHoIbHz7edJBq1Wx"
         }
       ],
-      "duration_ms": 234154,
+      "duration_ms": 234196,
       "name": "why am I not over you",
-      "url": "https://open.spotify.com/track/1jUAopEA53rT217zv2HgEB"
+      "url": "https://open.spotify.com/track/5WpSKrqp2LmUNwv8g7TnFR"
     },
     {
       "added_at": "2026-10-23 04:03:27",
@@ -1188,7 +1252,7 @@
       "added_at": "2026-10-16 19:10:59",
       "album": {
         "name": "Rust",
-        "url": "https://open.spotify.com/album/4LfvXNh6UQ7YnhSWFEsiIZ"
+        "url": "https://open.spotify.com/album/46j8c8qFipKU5sUCIVJ92I"
       },
       "artists": [
         {
@@ -1198,7 +1262,7 @@
       ],
       "duration_ms": 217248,
       "name": "Rust",
-      "url": "https://open.spotify.com/track/5hqL1dLFlBzjAJz5i9HqUg"
+      "url": "https://open.spotify.com/track/7klkapxfW7TXsvWoJxZ3iT"
     },
     {
       "added_at": "2026-10-16 04:03:23",
@@ -1499,8 +1563,8 @@
     {
       "added_at": "2026-09-04 04:03:31",
       "album": {
-        "name": "Me Without My Hometown",
-        "url": "https://open.spotify.com/album/7ofbr0JavGW7Z1pujwzXnd"
+        "name": "In The Feeling (Deluxe)",
+        "url": "https://open.spotify.com/album/5TPWHD9a20t0eVW4RYrCME"
       },
       "artists": [
         {
@@ -1510,7 +1574,7 @@
       ],
       "duration_ms": 215000,
       "name": "Me Without My Hometown",
-      "url": "https://open.spotify.com/track/3hugLTwzVbMVMxrcvK2gsC"
+      "url": "https://open.spotify.com/track/4I8dUfVaPxT06kW2r3R1p0"
     },
     {
       "added_at": "2026-10-16 04:03:23",
@@ -1744,7 +1808,7 @@
       "added_at": "2026-09-18 04:03:46",
       "album": {
         "name": "PRETTY ROUGH: VOL. 1",
-        "url": "https://open.spotify.com/album/1EjgiEc20E5cJc1F4cFaP1"
+        "url": "https://open.spotify.com/album/3YAZCTtAz26AkQA39oRWdn"
       },
       "artists": [
         {
@@ -1754,7 +1818,7 @@
       ],
       "duration_ms": 194168,
       "name": "HOLD YA TO IT",
-      "url": "https://open.spotify.com/track/2GPqJ7sK3AJjJjMGmpQSq9"
+      "url": "https://open.spotify.com/track/4Z5Rurn5DaSs3ExCGFcCqR"
     },
     {
       "added_at": "2026-09-25 04:04:21",
@@ -1844,7 +1908,7 @@
       "added_at": "2026-09-11 04:03:11",
       "album": {
         "name": "Hanging Out In My Head",
-        "url": "https://open.spotify.com/album/08Z9eJMfUvyzNl0vTCGyaM"
+        "url": "https://open.spotify.com/album/3zuYUnSH04zZ4S6x39dZw7"
       },
       "artists": [
         {
@@ -1858,7 +1922,7 @@
       ],
       "duration_ms": 168000,
       "name": "Hanging Out In My Head",
-      "url": "https://open.spotify.com/track/5ValF3UWlU0MasMfGFXXle"
+      "url": "https://open.spotify.com/track/5XcxRO27H2UzcOxESFjCEn"
     },
     {
       "added_at": "2026-09-25 04:04:21",
@@ -1944,7 +2008,7 @@
       "added_at": "2026-09-25 04:04:21",
       "album": {
         "name": "Mine",
-        "url": "https://open.spotify.com/album/3JfthE5fNSPtMHVlBuO3p8"
+        "url": "https://open.spotify.com/album/5VtarHSwXZYxAu9jrdjpfT"
       },
       "artists": [
         {
@@ -1952,9 +2016,9 @@
           "url": "https://open.spotify.com/artist/4gey8MMHoIbHz7edJBq1Wx"
         }
       ],
-      "duration_ms": 198357,
+      "duration_ms": 198484,
       "name": "Mine",
-      "url": "https://open.spotify.com/track/2sHlRHRW1UHGbithoIHKYa"
+      "url": "https://open.spotify.com/track/3ya2MVQu8J33y0nM2oAUul"
     },
     {
       "added_at": "2026-09-25 04:04:21",
@@ -2548,7 +2612,7 @@
       "added_at": "2026-07-31 04:03:45",
       "album": {
         "name": "The Hard Way (Complete Edition)",
-        "url": "https://open.spotify.com/album/5uQnCFvZnigWu4AVJS15t8"
+        "url": "https://open.spotify.com/album/29cQMYmvacopwkV567Ocbl"
       },
       "artists": [
         {
@@ -2558,7 +2622,7 @@
       ],
       "duration_ms": 167152,
       "name": "Want For Nothing",
-      "url": "https://open.spotify.com/track/5pIWnSAzQuBUnJcXjL4auI"
+      "url": "https://open.spotify.com/track/62FoSy5jJ0m06S1uMIPhw1"
     },
     {
       "added_at": "2026-08-28 04:03:47",
@@ -3115,22 +3179,6 @@
     {
       "added_at": "2026-07-31 04:03:45",
       "album": {
-        "name": "The Smell of August",
-        "url": "https://open.spotify.com/album/4tWUX0hIy9B5Y7zF9kFZgF"
-      },
-      "artists": [
-        {
-          "name": "Lucas Mason",
-          "url": "https://open.spotify.com/artist/1zZNBtF7Cqq8imxRyfV9Ra"
-        }
-      ],
-      "duration_ms": 199186,
-      "name": "The Smell of August",
-      "url": "https://open.spotify.com/track/5Bw0sfBf0Js5zMmzUMbtnI"
-    },
-    {
-      "added_at": "2026-07-31 04:03:45",
-      "album": {
         "name": "Mind Like Mine",
         "url": "https://open.spotify.com/album/71bSjCXPbNNii1X5wMj458"
       },
@@ -3291,54 +3339,6 @@
       "duration_ms": 232225,
       "name": "Change",
       "url": "https://open.spotify.com/track/1VExL9vUxqkfytmPpnmS8K"
-    },
-    {
-      "added_at": "2026-07-10 04:03:19",
-      "album": {
-        "name": "I Sure Hope So",
-        "url": "https://open.spotify.com/album/6AF4c8unC9GTqPnAc5MHUv"
-      },
-      "artists": [
-        {
-          "name": "Meghan Patrick",
-          "url": "https://open.spotify.com/artist/5bQxLohAAiOat0EMYuHjzJ"
-        }
-      ],
-      "duration_ms": 209166,
-      "name": "I Sure Hope So",
-      "url": "https://open.spotify.com/track/1sx70yd6jpIAGZPy9xgocz"
-    },
-    {
-      "added_at": "2026-05-29 08:01:08",
-      "album": {
-        "name": "Wanted Me To Be",
-        "url": "https://open.spotify.com/album/5BjaOkDHHlGDvvCg3bPzyK"
-      },
-      "artists": [
-        {
-          "name": "Josh Ross",
-          "url": "https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U"
-        }
-      ],
-      "duration_ms": 185169,
-      "name": "Wanted Me To Be",
-      "url": "https://open.spotify.com/track/1Nww2oddtMYh25oGMVp7HD"
-    },
-    {
-      "added_at": "2026-07-31 04:03:45",
-      "album": {
-        "name": "Sunglasses",
-        "url": "https://open.spotify.com/album/6OgaztwHZyNolPc9PwBwlS"
-      },
-      "artists": [
-        {
-          "name": "Kerrington Gillespie",
-          "url": "https://open.spotify.com/artist/68xYQGUaaSPp2cKgWs0udv"
-        }
-      ],
-      "duration_ms": 166236,
-      "name": "Sunglasses",
-      "url": "https://open.spotify.com/track/0PJltXf36bt5BrE18BH7mk"
     }
   ],
   "unique_name": "North Country",

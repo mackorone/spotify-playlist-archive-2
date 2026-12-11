@@ -3833,6 +3833,32 @@
     },
     {
       "album": {
+        "name": "CHOP LIFE",
+        "url": "https://open.spotify.com/album/7aexcrhY1g0cTh7mgpiCfx"
+      },
+      "artists": [
+        {
+          "name": "Kweku Smoke",
+          "url": "https://open.spotify.com/artist/7AP5AMBQvTzTBB7IUSVLzO"
+        },
+        {
+          "name": "Olivetheboy",
+          "url": "https://open.spotify.com/artist/6yCYm86uDrfUteHNs6zcg1"
+        },
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197685,
+      "name": "CHOP LIFE",
+      "url": "https://open.spotify.com/track/1qF1hiTtjAh1RAMXP6MkxE"
+    },
+    {
+      "album": {
         "name": "Chop Time, No Friend",
         "url": "https://open.spotify.com/album/7lwDFyzcdCZpjUzpDku6dY"
       },
@@ -11310,7 +11336,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 140526,
       "name": "No Days Off",
       "url": "https://open.spotify.com/track/4Wp5CGnsDETGQBXLrNfEv4"
@@ -14616,7 +14642,7 @@
       ],
       "date_added": "2025-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185719,
       "name": "See What We've Done",
       "url": "https://open.spotify.com/track/3lwmzgzAU2IS0GLPGNdZ4b"
@@ -14778,6 +14804,28 @@
       "duration_ms": 138959,
       "name": "Shame",
       "url": "https://open.spotify.com/track/4iHFJCBANWahRAsY6i6DLP"
+    },
+    {
+      "album": {
+        "name": "Shame On Dem",
+        "url": "https://open.spotify.com/album/7e1ZpUgzebyWwuZNTx8Rb7"
+      },
+      "artists": [
+        {
+          "name": "Bankulli",
+          "url": "https://open.spotify.com/artist/5vaAZTnLCHp0garbEDlorS"
+        },
+        {
+          "name": "Shatta Wale",
+          "url": "https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190107,
+      "name": "Shame On Dem",
+      "url": "https://open.spotify.com/track/5sGTOKaF4RdSZQky9zQlJw"
     },
     {
       "album": {
@@ -15434,7 +15482,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160824,
       "name": "Speak",
       "url": "https://open.spotify.com/track/4XC9UfqbR62OauedPdMiSH"
@@ -15762,6 +15810,24 @@
       "duration_ms": 138053,
       "name": "Sugar",
       "url": "https://open.spotify.com/track/0EFOT4wLwR4AZBGMTg3Ne3"
+    },
+    {
+      "album": {
+        "name": "Sugar Daddy",
+        "url": "https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl"
+      },
+      "artists": [
+        {
+          "name": "Mr Eazi",
+          "url": "https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "Sugar Daddy",
+      "url": "https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "New and local indie noise. Cover: West Thebarton",
+  "description": "New and local indie noise. Cover: Mac The Knife",
   "name": "Local Noise",
   "tracks": [
     {
@@ -1706,7 +1706,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 242428,
       "name": "Batteries",
       "url": "https://open.spotify.com/track/7KtZDFSgmnkjIQ1rR89DZs"
@@ -9626,7 +9626,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172986,
       "name": "i wanna (feat. Cat & Calmell)",
       "url": "https://open.spotify.com/track/1h1uqphhKXQQfafA2hKyzy"
@@ -11782,6 +11782,24 @@
       "duration_ms": 165196,
       "name": "Love The Bomb",
       "url": "https://open.spotify.com/track/1MScK6KZgMcPdS37aViQot"
+    },
+    {
+      "album": {
+        "name": "Low",
+        "url": "https://open.spotify.com/album/5opRmK2aaPe00TE8AJKC47"
+      },
+      "artists": [
+        {
+          "name": "Coast Arcade",
+          "url": "https://open.spotify.com/artist/1QfAgtBvfQQTNZjqSGyTEC"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235707,
+      "name": "Low",
+      "url": "https://open.spotify.com/track/3lmtX9nNH84S9XJtqTuQhK"
     },
     {
       "album": {
@@ -18486,6 +18504,24 @@
       "duration_ms": 149890,
       "name": "Still Here",
       "url": "https://open.spotify.com/track/3RCGt2PEinMbwRHWURigBg"
+    },
+    {
+      "album": {
+        "name": "Still Point in a Turning World",
+        "url": "https://open.spotify.com/album/0OeLCBxyePTGG8CvGP7NIo"
+      },
+      "artists": [
+        {
+          "name": "Mac The Knife",
+          "url": "https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237782,
+      "name": "Still Point in a Turning World",
+      "url": "https://open.spotify.com/track/6P87vfyOfdnjm4FXORpJAd"
     },
     {
       "album": {

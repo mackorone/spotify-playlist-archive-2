@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1UDtZQ2RZtGRjPy7PCzuzA.md) - [plain]
 
 > 
 
-[𝒿𝓊𝓁𝒾𝒶ִֶָ𓂃 ࣪ ִֶ࿐](https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu) - 3 likes - 1,227 songs - 3 day 1 hr 20 min
+[𝒿𝓊𝓁𝒾𝒶ִֶָ𓂃 ࣪ ִֶ࿐](https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu) - 3 likes - 1,233 songs - 3 day 1 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1235,5 +1235,11 @@ pretty - [cumulative](/playlists/cumulative/1UDtZQ2RZtGRjPy7PCzuzA.md) - [plain]
 | 1225 | [Cleanup Time \- Remastered 2010](https://open.spotify.com/track/6eJofUVk9ivGwORLGB2IzL) | [John Lennon](https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H) | [Double Fantasy](https://open.spotify.com/album/1NWA2fPLUAW5df7UGI5thp) | 2:58 |
 | 1226 | [Absolutely Cuckoo](https://open.spotify.com/track/0VBucr3q2ODilECGct97e3) | [The Magnetic Fields](https://open.spotify.com/artist/6RWjTQqILL7a1tQ0VapyLK) | [69 Love Songs](https://open.spotify.com/album/0K5FvRzJl6iTKikI9tMdAB) | 1:34 |
 | 1227 | [Punish II](https://open.spotify.com/track/7rLOWKi53xGQhlUSZYDy42) | [Ethel Cain](https://open.spotify.com/artist/0avMDS4HyoCEP6RqZJWpY2) | [Punish II](https://open.spotify.com/album/1WgtwZ7ImVXSVa5F7fo8es) | 8:35 |
+| 1228 | [Bullet In The Head](https://open.spotify.com/track/1WWgMk8nD79p8VeKFGYrOw) | [Rage Against The Machine](https://open.spotify.com/artist/2d0hyoQ5ynDBnkvAbJKORj) | [Rage Against The Machine \- XX \(20th Anniversary Special Edition\)](https://open.spotify.com/album/4Io5vWtmV1rFj4yirKb4y4) | 5:06 |
+| 1229 | [Happy Being Lonely](https://open.spotify.com/track/4vTffCDzth7KrieDrRFSKp) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Casual](https://open.spotify.com/album/7MeIQyHw8RrZnHNglyyHvx) | 1:55 |
+| 1230 | [Ladybug](https://open.spotify.com/track/3nslqQdBpKfX8lH9sjMwtp) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Falling Out of Love](https://open.spotify.com/album/0dQ7pU299I7eae3ts2hSV4) | 2:00 |
+| 1231 | [You Make Me Happy in My Sorrow](https://open.spotify.com/track/32YH3WUSJQFTdrQgecHB0U) | [Rocketship](https://open.spotify.com/artist/2dLzeuFyFPAYdWKU3UuYTA) | [Early and Unreleased Songs](https://open.spotify.com/album/4m3bYnlM1kHWxrFcEgJzwQ) | 2:45 |
+| 1232 | [Shallow Smile](https://open.spotify.com/track/78fuX7TvBOwdbKOZgZs6q6) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Falling Out of Love](https://open.spotify.com/album/0dQ7pU299I7eae3ts2hSV4) | 1:57 |
+| 1233 | [This and That](https://open.spotify.com/track/2be4e2JQH0O2JdGdfuOsuA) | [The Maybellines](https://open.spotify.com/artist/1JvhzOsfMYwQHRB9cSYaBu) | [You’re Still Young At Heart](https://open.spotify.com/album/4khidwLMn0qGScYDSpM8J7) | 2:34 |
 
-Snapshot ID: `AAAQ7jTNQuGoS6oGlJHxV0yDIsgyGkJc`
+Snapshot ID: `AAAQ9DNTTXTZVTwolzSuHtBciSTfRtnZ`

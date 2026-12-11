@@ -4,7 +4,7 @@
 
 > 寒い冬は心を暖めるハートフルな楽曲をお供に。あなたの日々に音楽を。
 
-308 songs - 21 hr 35 min
+311 songs - 21 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -152,7 +152,7 @@
 | [WE ARE THE BORDERS](https://open.spotify.com/track/0SEjMo9VZxyf3h9ObPxCWx) | [Hideki Kaji](https://open.spotify.com/artist/3k4ycHN6hzulnvkSe5IOTf) | [WINTER SONGS FOR YOU!](https://open.spotify.com/album/7EFz4zyigKAMM2JOiJvGEn) | 3:12 | 2023-12-12 | 2024-12-11 |
 | [When You Say My Name](https://open.spotify.com/track/1LFFqnGA8n1QHlNcobioF8) | [FIFTY FIFTY](https://open.spotify.com/artist/4GJ6xDCF5jaUqD6avOuQT6) | [Winter Glow](https://open.spotify.com/album/6ZnV6RIYCZdozre4yDzIOu) | 3:31 | 2024-12-17 | 2025-10-24 |
 | [Wherever you are](https://open.spotify.com/track/7a7EIFzJLd7lcDRgThMQgm) | [ONE OK ROCK](https://open.spotify.com/artist/7k73EtZwoPs516ZxE72KsO) | [Nicheシンドローム](https://open.spotify.com/album/5Txrg948JAAstSTzI0Rssa) | 4:55 | 2025-10-24 | 2026-12-09 |
-| [WHITE BREATH feat\. Shunské G & The Peas](https://open.spotify.com/track/7fT1j8h1tdqRgq7JzDwv1o) | [s\*\*t kingz](https://open.spotify.com/artist/4eRPT3dCcYsuZ2dFqqcaYx), [Shunské G & The Peas](https://open.spotify.com/artist/4nG6AljOHbxWNAuEitih5N) | [WHITE BREATH feat\. Shunské G & The Peas](https://open.spotify.com/album/2DaJ4QSVrwJ4NXNVXkt21M) | 4:20 | 2026-12-08 |  |
+| [WHITE BREATH feat\. Shunské G & The Peas](https://open.spotify.com/track/7fT1j8h1tdqRgq7JzDwv1o) | [s\*\*t kingz](https://open.spotify.com/artist/4eRPT3dCcYsuZ2dFqqcaYx), [Shunské G & The Peas](https://open.spotify.com/artist/4nG6AljOHbxWNAuEitih5N) | [WHITE BREATH feat\. Shunské G & The Peas](https://open.spotify.com/album/2DaJ4QSVrwJ4NXNVXkt21M) | 4:20 | 2026-12-08 | 2026-12-11 |
 | [White Snow](https://open.spotify.com/track/3VrvJqL0g4B2gfAvvzwJ2p) | [MALIYA](https://open.spotify.com/artist/1HpL1Q0ixotgDFMm7ZlRDU) | [White Snow](https://open.spotify.com/album/3NZc71lQ5slVbiwfLmsd8N) | 3:35 | 2023-12-12 | 2024-04-19 |
 | [White Snow](https://open.spotify.com/track/4IcWXM0Nk9DyuLvWnYUje5) | [MALIYA](https://open.spotify.com/artist/1HpL1Q0ixotgDFMm7ZlRDU) | [White Snow](https://open.spotify.com/album/16J3o3firFKfgfBWZbWEh8) | 3:35 | 2024-02-20 | 2025-01-03 |
 | [Why](https://open.spotify.com/track/1v8JIAvZLQXgqhVer4ira5) | [Gen Hoshino](https://open.spotify.com/artist/1S2S00lgLYLGHWA44qGEUs) | [Gen](https://open.spotify.com/album/1s9TxbeBWAbz939OHhl3ch) | 4:08 | 2025-10-24 |  |
@@ -170,7 +170,7 @@
 | [WinterHurts \(feat\. 笠原 瑠斗\)](https://open.spotify.com/track/1a5QOzP02gtg1YxtqwuuZ6) | [JASMINE](https://open.spotify.com/artist/76sRRqpyFhBYjdimBWjmfg), [笠原瑠斗](https://open.spotify.com/artist/7r93kNe7B9HyEXuLvbjXIr) | [WinterHurts \(feat\. 笠原 瑠斗\)](https://open.spotify.com/album/52vI57EpyKHJjTwoQiSUaf) | 3:47 | 2025-10-24 | 2026-11-11 |
 | [Wintering](https://open.spotify.com/track/4FxeY2UZeP3kpdBPbpGggN) | [The 1975](https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW) | [Being Funny In A Foreign Language](https://open.spotify.com/album/6dVCpQ7oGJD1oYs2fv1t5M) | 2:45 | 2023-12-12 | 2025-10-25 |
 | [Wish You Were Here](https://open.spotify.com/track/53wMjCppvYYhzxyWRPA1Li) | [Stone Flower Blooms](https://open.spotify.com/artist/4xrufp4lvhwz4DwmPNUICF) | [Wish You Were Here](https://open.spotify.com/album/0IADICyvDvbxG6XtgNTHPd) | 4:38 | 2023-12-19 | 2024-01-24 |
-| [Won't You Call My Name?](https://open.spotify.com/track/7KVUvkuNDMIK1ZFHI7Aafv) | [Nagie Lane](https://open.spotify.com/artist/1NSPGP2G2k6pZFFZERvOwC) | [Won't You Call My Name?](https://open.spotify.com/album/1UBebukFuzfG9fjPPveYo1) | 3:08 | 2025-12-16 |  |
+| [Won't You Call My Name?](https://open.spotify.com/track/7KVUvkuNDMIK1ZFHI7Aafv) | [Nagie Lane](https://open.spotify.com/artist/1NSPGP2G2k6pZFFZERvOwC) | [Won't You Call My Name?](https://open.spotify.com/album/1UBebukFuzfG9fjPPveYo1) | 3:08 | 2025-12-16 | 2026-12-11 |
 | [You Got This](https://open.spotify.com/track/4ZQtHM0XoIJuuyy2Njg2Pw) | [m\-flo](https://open.spotify.com/artist/4UhiMIdxKqQxmzdE9nYe6O) | [You Got This](https://open.spotify.com/album/5uN2MpBZUHi1lrOvZYJNta) | 4:15 | 2025-12-24 | 2026-11-11 |
 | [Yuki no ginga](https://open.spotify.com/track/2JWgY2yA1TblLiH9UaODZd) | [Yamato Mori](https://open.spotify.com/artist/6oekdBDEP3aA9j07IEal9w) | [Yuki no ginga](https://open.spotify.com/album/6ygfWcPLlUu4TxQ5ehwsXq) | 5:25 | 2023-12-12 | 2024-04-19 |
 | [Útdautt lag](https://open.spotify.com/track/4c2ZfeVn6yfmRGG0Iox06s) | [Jun Futamata](https://open.spotify.com/artist/1gpvbGT0Zs5ClF9dcnH7fW) | [Útdautt lag](https://open.spotify.com/album/0oR164CmvsVSVENz3p5GK5) | 3:40 | 2024-01-30 | 2025-03-05 |
@@ -200,7 +200,7 @@
 | [ゆめくらい](https://open.spotify.com/track/2SvT9uyXLyEmTC38fJBv7p) | [三田珠理とTomggg](https://open.spotify.com/artist/23mFLHOxtYTrI6XP8ltrlT), [三田珠理](https://open.spotify.com/artist/2HTIBIzcYQYA5rcOTsHIws), [Tomggg](https://open.spotify.com/artist/4IB2TdHMteDOTMAA1UbbcE) | [ゆめくらい](https://open.spotify.com/album/6jUOJIBseyI3qogyRDd3Qu) | 3:24 | 2026-12-08 |  |
 | [ゆれる](https://open.spotify.com/track/5KqIUmgtUmFGlylW0cRiwc) | [EVISBEATS](https://open.spotify.com/artist/3dkhk6RTgOerN0NQEmt8Nc), [Dengaryu](https://open.spotify.com/artist/77UuWIk4w0o7rsn3q1Peru) | [ひとつになるとき](https://open.spotify.com/album/4wGwmvxA1aqH8Q5ObKN5oA) | 4:59 | 2025-10-24 |  |
 | [らら](https://open.spotify.com/track/0UgT4PwGaBlxypqPEzoELa) | [Teikokukissa](https://open.spotify.com/artist/3Ea1v0dzfa8Q8hVc4qWqFQ) | [らら](https://open.spotify.com/album/2IblqbjvNwJIXhxdHT82yd) | 3:22 | 2025-12-11 | 2025-12-22 |
-| [カイロ](https://open.spotify.com/track/3kwFtrDSsHKbWlgQGyO6W7) | [Rinko](https://open.spotify.com/artist/6eOehyQmnIKAN8ahkzMglf) | [カイロ](https://open.spotify.com/album/7xQBnp9JUmqfDiclVZOF8S) | 3:56 | 2026-12-08 |  |
+| [カイロ](https://open.spotify.com/track/3kwFtrDSsHKbWlgQGyO6W7) | [Rinko](https://open.spotify.com/artist/6eOehyQmnIKAN8ahkzMglf) | [カイロ](https://open.spotify.com/album/7xQBnp9JUmqfDiclVZOF8S) | 3:56 | 2026-12-08 | 2026-12-11 |
 | [カブトムシ](https://open.spotify.com/track/2Os0vzke5CakbU3dkSHckx) | [aiko](https://open.spotify.com/artist/6TDMbiQCWeMClsMr9ORLRK) | [カブトムシ](https://open.spotify.com/album/435g2ph49cnQXxyUbFbYTJ) | 5:13 | 2025-10-23 |  |
 | [カメリア](https://open.spotify.com/track/1MRMWm30v4Iht0PyNFZoFo) | [THE JET BOY BANGERZ from EXILE TRIBE](https://open.spotify.com/artist/3fjFsQiDcaCYsbcnFz3Rhi) | [カメリア](https://open.spotify.com/album/3knlvLel788M075uZCKu08) | 4:03 | 2026-11-10 |  |
 | [キンモクセイ](https://open.spotify.com/track/3h3bw1hR9vvsvzNyz0NG4Q) | [Mel](https://open.spotify.com/artist/2T4LjvsrIhyjcLqNEDaCQ2) | [キンモクセイ](https://open.spotify.com/album/7kV1hiwsXPxIEY0TlEyndU) | 3:38 | 2025-12-19 |  |
@@ -243,6 +243,7 @@
 | [僕のこと](https://open.spotify.com/track/0tnhoHUrHfcLi9hPknUFZ4) | [Mrs\. GREEN APPLE](https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9) | [Attitude](https://open.spotify.com/album/3bRSI9DOQA2KdJ7t6zdW0V) | 5:21 | 2025-10-23 |  |
 | [冬がはじまるよ](https://open.spotify.com/track/3l7GLaE6NRaPJHMcy4rYRD) | [Noriyuki Makihara](https://open.spotify.com/artist/3vVDusnDA0LcPH3NvZpoyM) | [君は僕の宝物](https://open.spotify.com/album/3a5aKQqcG1rTAUcs3qYFda) | 3:50 | 2024-02-20 |  |
 | [冬がはじまるよ \- 2012 Remaster](https://open.spotify.com/track/7wNlAWoRPn53RC9w8e0sEA) | [Noriyuki Makihara](https://open.spotify.com/artist/3vVDusnDA0LcPH3NvZpoyM) | [君は僕の宝物 \(2012 Remaster\)](https://open.spotify.com/album/0xl7RrBF9tVKPUu5EHHcf3) | 3:52 | 2023-12-12 | 2024-04-19 |
+| [冬がれ](https://open.spotify.com/track/67pPUg8YlFftM613bEAVFo) | [Yuta Orisaka](https://open.spotify.com/artist/27ZpqmpHDgVgmAcBULfzTH) | [冬玉](https://open.spotify.com/album/3mjIwFazXedQ1CAfnNyMzB) | 3:35 | 2026-12-08 |  |
 | [冬が好きだ](https://open.spotify.com/track/49tbCLJbJfSLAOMwnroLKD) | [もさを。](https://open.spotify.com/artist/71KI7v1YqVU8cIFzBl47dh) | [Dear Winter](https://open.spotify.com/album/3Dwexyvt9gJ5DWLbq6xyhW) | 3:46 | 2026-11-10 |  |
 | [冬だより](https://open.spotify.com/track/6l4y7ZaVwdvDeWSWrPrDLV) | [Saki Misaka](https://open.spotify.com/artist/3p6qvvJztwO1uCSnUSnpIC) | [冬だより](https://open.spotify.com/album/41ZHgLAKxaKC1QrJjDhfPk) | 5:02 | 2023-12-19 | 2023-12-21 |
 | [冬と春](https://open.spotify.com/track/6nIoYpfSvie3Ln46dyi8FC) | [back number](https://open.spotify.com/artist/6rs1KAoQnFalSqSU4LTh8g) | [冬と春](https://open.spotify.com/album/58cT2BXPIvkR4kFP4b6xaN) | 4:16 | 2024-01-23 | 2026-11-11 |
@@ -273,6 +274,7 @@
 | [愛をさわれたら](https://open.spotify.com/track/5DA6yq9ff76RQ6ol54WU1D) | [STUTS](https://open.spotify.com/artist/0qC4CNzOUtgdmdVzRqCa1d), [SIKK\-O](https://open.spotify.com/artist/62x90xtztIeFjU7Z9eVKDR), [Mamiko Suzuki](https://open.spotify.com/artist/21bkNzNX7do9qb8SM9wFQF) | [愛をさわれたら](https://open.spotify.com/album/1bN92M7cjUtDxKiTfZeMEA) | 3:45 | 2024-12-10 | 2025-10-24 |
 | [愛模様](https://open.spotify.com/track/0SGjAOOd55L6Swf74qynfa) | [Merlion](https://open.spotify.com/artist/0DetD9qvM9Qiokxzo3Srmq) | [愛模様](https://open.spotify.com/album/52ARhaxoG22r7PomX7ODTU) | 2:59 | 2024-01-23 | 2024-12-11 |
 | [憂、燦々](https://open.spotify.com/track/3yJBEaVWZ5HmUp8nGtHbWt) | [Creep Hyp](https://open.spotify.com/artist/6POfB0fHdzXFLWL3RHxLv8) | [吹き零れる程のI、哀、愛](https://open.spotify.com/album/52VpmFJsozdaIAepSTn1Sg) | 4:10 | 2025-10-23 | 2026-11-11 |
+| [抱きしめたい](https://open.spotify.com/track/1TLlxqCFCXqt1rCDmHLgQI) | [DEAN FUJIOKA](https://open.spotify.com/artist/59m6Auk4r76d16XDpOznCY) | [抱きしめたい](https://open.spotify.com/album/3bzlDdQf4zJoyIzrDOj37e) | 4:03 | 2026-12-08 |  |
 | [星屑ビーナス](https://open.spotify.com/track/6xJCrI7afxAyh6C2X3tqkI) | [Aimer](https://open.spotify.com/artist/0bAsR2unSRpn6BQPEnNlZm) | [BEST SELECTION "blanc"](https://open.spotify.com/album/0Khac0cUceNl2y1ia11aqd) | 4:14 | 2025-10-23 | 2026-12-09 |
 | [月に吠える](https://open.spotify.com/track/7sLxvJ2Lj4Kf2K6Wa7OEk1) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [月に吠える](https://open.spotify.com/album/31wNfG1NEvrOjQxI4S1AsV) | 4:25 | 2025-10-23 |  |
 | [月光浴](https://open.spotify.com/track/6HyPxNFn7WcIIGVIPejiB1) | [ヨルシカ](https://open.spotify.com/artist/4UK2Lzi6fBfUi9rpDt6cik) | [月光浴](https://open.spotify.com/album/1I4xPMfCn7EWu1OBuQdZ6Q) | 4:08 | 2025-10-23 | 2026-11-11 |
@@ -285,6 +287,7 @@
 | [沫雪](https://open.spotify.com/track/43wA7GO59hkeojRFu6jU4n) | [yama](https://open.spotify.com/artist/7kOrrFIBIBc8uCu2zbxbLv) | [沫雪](https://open.spotify.com/album/7hMlSqny9Cm80ZQV77EC0Q) | 3:04 | 2023-12-19 |  |
 | [火星の冬](https://open.spotify.com/track/4UHzBwKTPCCB6OkpNgDM7Q) | [baboon](https://open.spotify.com/artist/7sBrAW25n2EA3ZVcYZ3TwL) | [火星の冬](https://open.spotify.com/album/1iuQx4uh0usnKThiGhSSOb) | 5:34 | 2025-01-29 | 2025-10-24 |
 | [火魅蟲](https://open.spotify.com/track/2QYVqelaqQXKBSlZyFqqkU) | [ROTH BART BARON](https://open.spotify.com/artist/3WwL2Gya2VH0zHzOdakOX2) | [火魅蟲](https://open.spotify.com/album/4EiQoikRwwBAJHC6runpRG) | 3:10 | 2024-12-17 | 2025-08-01 |
+| [灯り](https://open.spotify.com/track/4hGlajUUcCFKxoJaFdeASL) | [FUNKY MONKEY BΛBY'S](https://open.spotify.com/artist/2w4WfstEu2xDTe7y0vLhN9) | [灯り](https://open.spotify.com/album/6LBw7KhzOp2396KzaQHLyH) | 4:17 | 2026-12-08 |  |
 | [炎と森のカーニバル](https://open.spotify.com/track/5kDz0Wrx0UpaVRttDZ4KtI) | [SEKAI NO OWARI](https://open.spotify.com/artist/7HwzlRPa9Ad0I8rK0FPzzK) | [Tree](https://open.spotify.com/album/1NF6OvO7LcY8f7m5rVxU1T) | 4:58 | 2025-10-23 |  |
 | [独白](https://open.spotify.com/track/6KGVTqKatNlWRNBvkJl0px) | [山本大斗](https://open.spotify.com/artist/1KA2TRTtiLfWAN7HQBB3su) | [独白](https://open.spotify.com/album/3bohD8rUa1U2O5zMVAfLHf) | 3:52 | 2025-01-29 | 2025-10-24 |
 | [白い嘘](https://open.spotify.com/track/3qjn3ApkFORYOy9Oj0uhzn) | [ココラシカ](https://open.spotify.com/artist/2pXFmrSGSwumopP3FIlj1c) | [白い嘘](https://open.spotify.com/album/4h6mUBDl7HST1Dxzjs8Hny) | 4:06 | 2025-12-11 | 2026-12-09 |

@@ -389,6 +389,24 @@
     },
     {
       "album": {
+        "name": "Backseat Lounge",
+        "url": "https://open.spotify.com/album/0mR1NzjKVzHuEIgJNqoFNo"
+      },
+      "artists": [
+        {
+          "name": "Lazy Lama",
+          "url": "https://open.spotify.com/artist/2OIClIFaDrHXq6ilh3bICZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120274,
+      "name": "Backseat Lounge",
+      "url": "https://open.spotify.com/track/6pEoD3FWzXxyoz61LFBy28"
+    },
+    {
+      "album": {
         "name": "Barranquilla",
         "url": "https://open.spotify.com/album/5CE9xFQcu7gJWI68lw3Ejn"
       },
@@ -648,7 +666,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 104736,
       "name": "Boulangerie",
       "url": "https://open.spotify.com/track/4W5HVY99GDQSNmTPKQBxaf"
@@ -1028,7 +1046,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 144000,
       "name": "Cloudline",
       "url": "https://open.spotify.com/track/4GbVVvTMvjYCqh3pI89fJ8"
@@ -2284,7 +2302,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 124285,
       "name": "Honey Phase",
       "url": "https://open.spotify.com/track/6yOVx2152jKjTJfixviKEY"
@@ -3989,6 +4007,28 @@
     },
     {
       "album": {
+        "name": "Rivages Dor\u00e9s",
+        "url": "https://open.spotify.com/album/1BaWbr320fvVZ6ZKfq2I0S"
+      },
+      "artists": [
+        {
+          "name": "Nebulae Waves",
+          "url": "https://open.spotify.com/artist/1b3LQfWsgZxMeJOiuUriP2"
+        },
+        {
+          "name": "Moryla",
+          "url": "https://open.spotify.com/artist/679Cu2GnI3RBdkgaPxAsY0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143053,
+      "name": "Rivages Dores",
+      "url": "https://open.spotify.com/track/21U6ZmAlstDuKg0lDuZhwA"
+    },
+    {
+      "album": {
         "name": "roma to paris to jozi",
         "url": "https://open.spotify.com/album/5VacYK4XzEKDG0C0VBP0Ha"
       },
@@ -4773,6 +4813,24 @@
     },
     {
       "album": {
+        "name": "Sunset Treasure",
+        "url": "https://open.spotify.com/album/2ciXv8SraHaGUN083Ty8vV"
+      },
+      "artists": [
+        {
+          "name": "Le Bloom",
+          "url": "https://open.spotify.com/artist/2uuL4VWwOqA4i1fKHXZD46"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139571,
+      "name": "Sunset Treasure",
+      "url": "https://open.spotify.com/track/61VjkezxNa6AmP7cojgQ39"
+    },
+    {
+      "album": {
         "name": "Days In The Sun",
         "url": "https://open.spotify.com/album/4jrMiOto4gfVQVapKnhIJx"
       },
@@ -5246,6 +5304,28 @@
       "duration_ms": 196601,
       "name": "Velvety",
       "url": "https://open.spotify.com/track/4duiRZYrTr4oqINndygEv8"
+    },
+    {
+      "album": {
+        "name": "vinho verde",
+        "url": "https://open.spotify.com/album/5Fk3fOiWthtd3UgxMRjy43"
+      },
+      "artists": [
+        {
+          "name": "HOLIDAY ORANGE",
+          "url": "https://open.spotify.com/artist/4dlRSkjzVESBT2Yzoo4rEZ"
+        },
+        {
+          "name": "muscato",
+          "url": "https://open.spotify.com/artist/1F6tBDXjLyv3jmoonckbvR"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "vinho verde",
+      "url": "https://open.spotify.com/track/7cIMtLdwkxlCp4RlNTBEPw"
     },
     {
       "album": {

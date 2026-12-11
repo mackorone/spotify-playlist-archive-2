@@ -1,12 +1,12 @@
 {
   "description": "Relaxe com grandes hits da m\u00fasica nacional em vers\u00f5es ac\u00fasticas. ",
-  "num_followers": 1478142,
+  "num_followers": 1477989,
   "original_name": "Desplugado",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFjdzIB9xIAaq/J6nRLfqm5Q1mtu",
+  "snapshot_id": "AAAAAAbF17UZQtV9QuMXqO3HWVaMbD+0",
   "tracks": [
     {
       "added_at": "2026-09-04 03:00:36",
@@ -803,18 +803,18 @@
     {
       "added_at": "2026-09-04 03:00:36",
       "album": {
-        "name": "Espera a Primavera (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/6Oogk48Olj3FAbPTcRhtG4"
+        "name": "Menina do Cabelo Bagun\u00e7ado (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/43oLJEvtHocvrHKoEyuLSx"
       },
       "artists": [
         {
-          "name": "Nando Reis",
-          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
+          "name": "duogram",
+          "url": "https://open.spotify.com/artist/3fuNvXraxWHImqMp0jfQ8Y"
         }
       ],
-      "duration_ms": 254878,
-      "name": "Espera a Primavera - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/6TEVJx9cg9qmGCiydXR4oS"
+      "duration_ms": 136716,
+      "name": "Menina do Cabelo Bagun\u00e7ado - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/6kkyL9QSddcqm9Gf0N3pTf"
     },
     {
       "added_at": "2026-09-04 03:00:36",
@@ -835,6 +835,22 @@
     {
       "added_at": "2026-09-04 03:00:36",
       "album": {
+        "name": "Espera a Primavera (Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/6Oogk48Olj3FAbPTcRhtG4"
+      },
+      "artists": [
+        {
+          "name": "Nando Reis",
+          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
+        }
+      ],
+      "duration_ms": 254878,
+      "name": "Espera a Primavera - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/6TEVJx9cg9qmGCiydXR4oS"
+    },
+    {
+      "added_at": "2026-09-04 03:00:36",
+      "album": {
         "name": "Linguagem N\u00e3o Verbal",
         "url": "https://open.spotify.com/album/7oXCbPmUEkzokpSDVHjMj5"
       },
@@ -847,22 +863,6 @@
       "duration_ms": 201500,
       "name": "Linguagem N\u00e3o Verbal",
       "url": "https://open.spotify.com/track/4aCUUcW7FVCCunRs33l2rh"
-    },
-    {
-      "added_at": "2026-09-04 03:00:36",
-      "album": {
-        "name": "Menina do Cabelo Bagun\u00e7ado (Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/43oLJEvtHocvrHKoEyuLSx"
-      },
-      "artists": [
-        {
-          "name": "duogram",
-          "url": "https://open.spotify.com/artist/3fuNvXraxWHImqMp0jfQ8Y"
-        }
-      ],
-      "duration_ms": 136716,
-      "name": "Menina do Cabelo Bagun\u00e7ado - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/6kkyL9QSddcqm9Gf0N3pTf"
     },
     {
       "added_at": "2026-09-04 03:00:36",
@@ -1147,22 +1147,6 @@
     {
       "added_at": "2026-09-04 03:00:36",
       "album": {
-        "name": "Vers\u00f5es Que Eu Fiz",
-        "url": "https://open.spotify.com/album/1tHmHQwW8burYhP5I9sGx2"
-      },
-      "artists": [
-        {
-          "name": "LUTHULY",
-          "url": "https://open.spotify.com/artist/60FCr24uBUSiwk75v0vfVS"
-        }
-      ],
-      "duration_ms": 229573,
-      "name": "Cola Comigo",
-      "url": "https://open.spotify.com/track/0qMLvVQQV4jFb9dR8VDYeA"
-    },
-    {
-      "added_at": "2026-09-04 03:00:36",
-      "album": {
         "name": "GUPE - PP sessions (Ao Vivo)",
         "url": "https://open.spotify.com/album/1YAmF5rNBo5zaB0NYinl5K"
       },
@@ -1179,6 +1163,22 @@
       "duration_ms": 222582,
       "name": "beira - PP sessions - Ao Vivo",
       "url": "https://open.spotify.com/track/7xu6LZ1vFB70tghBsl4zkk"
+    },
+    {
+      "added_at": "2026-09-04 03:00:36",
+      "album": {
+        "name": "Vers\u00f5es Que Eu Fiz",
+        "url": "https://open.spotify.com/album/1tHmHQwW8burYhP5I9sGx2"
+      },
+      "artists": [
+        {
+          "name": "LUTHULY",
+          "url": "https://open.spotify.com/artist/60FCr24uBUSiwk75v0vfVS"
+        }
+      ],
+      "duration_ms": 229573,
+      "name": "Cola Comigo",
+      "url": "https://open.spotify.com/track/0qMLvVQQV4jFb9dR8VDYeA"
     },
     {
       "added_at": "2026-09-04 03:00:36",

@@ -1513,6 +1513,36 @@
     },
     {
       "album": {
+        "name": "Modern Kali",
+        "url": "https://open.spotify.com/album/5oaLflOSzVnfBNATdvd9k1"
+      },
+      "artists": [
+        {
+          "name": "Jodha",
+          "url": "https://open.spotify.com/artist/4lW5ng5q45zXLg4FeGwcFs"
+        },
+        {
+          "name": "Kang Sadiq",
+          "url": "https://open.spotify.com/artist/4DwohPJpGBkVvF5wccruib"
+        },
+        {
+          "name": "Jatinder Sohal",
+          "url": "https://open.spotify.com/artist/4zoPaoBWhQ3Krgw96Pdrvi"
+        },
+        {
+          "name": "ITS VIBEE",
+          "url": "https://open.spotify.com/artist/1UZc3uZyScqHHUTRrzbbVB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129600,
+      "name": "Modern Kali",
+      "url": "https://open.spotify.com/track/1BUglKbstHstvAXGTtISrm"
+    },
+    {
+      "album": {
         "name": "Morni",
         "url": "https://open.spotify.com/album/5XMRX2wDjcNQLlQKnZ0dwc"
       },
@@ -1924,7 +1954,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 118762,
       "name": "Sift",
       "url": "https://open.spotify.com/track/3ubdbuynat3QLfKtdtJ5BH"
@@ -2251,6 +2281,36 @@
     },
     {
       "album": {
+        "name": "Vigad Gayi",
+        "url": "https://open.spotify.com/album/0mXeR8oi2pBkK2XSTBv7Tw"
+      },
+      "artists": [
+        {
+          "name": "Yo Yo Honey Singh",
+          "url": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR"
+        },
+        {
+          "name": "Rony Ajnali",
+          "url": "https://open.spotify.com/artist/0N2lT1m7rG0klYHZrkyMPw"
+        },
+        {
+          "name": "Gill Machhrai",
+          "url": "https://open.spotify.com/artist/4r4r2gGaA74pul0n6FiRsE"
+        },
+        {
+          "name": "Elnaaz Norouzi",
+          "url": "https://open.spotify.com/artist/59l92FFLwKblV1LHUHYw43"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168349,
+      "name": "Vigad Gayi",
+      "url": "https://open.spotify.com/track/0PTNrmUkB0g95kFQNJkEg1"
+    },
+    {
+      "album": {
         "name": "Honey 3.0",
         "url": "https://open.spotify.com/album/1M0Pn9Sjn6dxI5rxOJQW5V"
       },
@@ -2270,7 +2330,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 197295,
       "name": "Vigdiyan Heeran (From \"Honey 3.0\")",
       "url": "https://open.spotify.com/track/7qz4tPvG6hm4XeyjtTKNfT"

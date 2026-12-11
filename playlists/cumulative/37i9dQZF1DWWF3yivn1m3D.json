@@ -99,6 +99,28 @@
     },
     {
       "album": {
+        "name": "Africa Suite (Live)",
+        "url": "https://open.spotify.com/album/7Cpt5GdfYsFCksJK2Aea0G"
+      },
+      "artists": [
+        {
+          "name": "Hans Zimmer",
+          "url": "https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ"
+        },
+        {
+          "name": "The Disruptive Collective",
+          "url": "https://open.spotify.com/artist/0oMhzz3sH8FqeezbdI3yAm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 303984,
+      "name": "Africa Suite, Part 1: Tears of the Sun - Kopano, Part III - Live",
+      "url": "https://open.spotify.com/track/7vCfNBx8IYzvE7XHf093HI"
+    },
+    {
+      "album": {
         "name": "Dune: Part Two (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1PeYjDmxcRNvxLd5mGHuCC"
       },

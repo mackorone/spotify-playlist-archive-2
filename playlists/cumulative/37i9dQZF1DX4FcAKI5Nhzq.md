@@ -2,9 +2,9 @@
 
 ### [K\-Pop Rising](https://open.spotify.com/playlist/37i9dQZF1DX4FcAKI5Nhzq)
 
-> Future K\-Pop hits! \(Cover: CODE KUNST\)
+> Future K\-Pop hits! \(Cover: tripleS\)
 
-1,832 songs - 4 day 1 hr 35 min
+1,833 songs - 4 day 1 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -94,6 +94,7 @@
 | [Atlantis](https://open.spotify.com/track/0BBUGRUURDjwcXmDS3kQkN) | [SHINee](https://open.spotify.com/artist/2hRQKC0gqlZGPrmUKbcchR) | [Atlantis \- The 7th Album Repackage](https://open.spotify.com/album/4hyhyzEkMEsaSHzkuMn4Ds) | 2:58 | 2021-04-13 | 2021-06-25 |
 | [Attention](https://open.spotify.com/track/2pIUpMhHL6L9Z5lnKxJJr9) | [NewJeans](https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d) | [NewJeans 1st EP 'New Jeans'](https://open.spotify.com/album/1HMLpmZAnNyl9pxvOnTovV) | 3:00 | 2022-08-12 | 2022-12-31 |
 | [attitude](https://open.spotify.com/track/1vUe6mjbe0ojhOzLGP51lL) | [xooos](https://open.spotify.com/artist/0OqnFLmTWiVGm3Ifk6mahQ) | [attitude](https://open.spotify.com/album/00CbmAscQKXWOVc2OV2Y3j) | 2:24 | 2026-06-24 | 2026-07-28 |
+| [Aura <Dream Drip>](https://open.spotify.com/track/4nxGL9UoYfGerY8lFnDRQo) | [tripleS](https://open.spotify.com/artist/5Z71xE9prhpHrqL5thVMyK) | [Aura <Dream Drip>](https://open.spotify.com/album/4ySCz3joC4845l86mEBkDI) | 4:14 | 2026-12-11 |  |
 | [AWAKE](https://open.spotify.com/track/5GFthY4y9WiwEG68wNdGn1) | [CRAVITY](https://open.spotify.com/artist/6FkhUhUwSPl3mGB6mmE8wn) | [ReDeFINE](https://open.spotify.com/album/78OxOrAiiseIh63k1LmUWX) | 2:36 | 2026-04-29 | 2026-06-10 |
 | [Awake](https://open.spotify.com/track/0jkTfpiISLOLYnIozYBX0x) | [Yerin](https://open.spotify.com/artist/7htnZJTm5SZsmKRrnOL5mk) | [Awake](https://open.spotify.com/album/1mhkm2sS4ZCj2u7yHsVmBH) | 2:58 | 2025-09-24 | 2025-11-04 |
 | [AYA](https://open.spotify.com/track/4BZXVFYCb76Q0Klojq4piV) | [MAMAMOO](https://open.spotify.com/artist/0XATRDCYuuGhk0oE7C0o5G) | [TRAVEL](https://open.spotify.com/album/3xje7wSW2xwQx2GNJ5cfNu) | 3:31 | 2020-11-03 | 2021-03-01 |
@@ -871,7 +872,7 @@
 | [KISS](https://open.spotify.com/track/7MONmJafc7senaIZE3ulWv) | [TRI.BE](https://open.spotify.com/artist/6BgYuNomEs12UIrnxhWE9a) | [LEVIOSA](https://open.spotify.com/album/6ORQnWLnQLERhWhA3ON2Z5) | 3:05 | 2022-08-12 | 2022-09-25 |
 | [KISS OR DEATH](https://open.spotify.com/track/6GnB9rbi0bBFdHATpwCzwF) | [Monsta X](https://open.spotify.com/artist/4TnGh5PKbSjpYqpIdlW5nz) | [KISS OR DEATH](https://open.spotify.com/album/5gTlYqPbpzwB1pkIQWmL5H) | 3:27 | 2021-07-28 | 2021-09-07 |
 | [KNOCK](https://open.spotify.com/track/6KiEF5zqzHiFjzdm8gChz7) | [LEE CHAE YEON](https://open.spotify.com/artist/2nkZR6LwPxaAVtaVitNIPT) | [Over The Moon](https://open.spotify.com/album/0WGMSrfOSPh1vctL94IWD3) | 2:53 | 2023-04-13 | 2023-12-02 |
-| [KOREAN ANTHEM](https://open.spotify.com/track/4vYLZn6tCxVmabeB18FmUH) | [HAON](https://open.spotify.com/artist/2krUNMgFZYm5s4Nn0g91W9), [NOWIMYOUNG](https://open.spotify.com/artist/66LxteaHD7NvxCnkQoyw2G), [JMIN](https://open.spotify.com/artist/6iXlk59DNP0FJWQPpUP4zo), [KC](https://open.spotify.com/artist/0hQTMC0zU4pFW0Lc7ExB6f) | [2000 TAPE](https://open.spotify.com/album/0HhoqCRYpuH5sc9mlgCgrF) | 3:31 | 2026-07-28 |  |
+| [KOREAN ANTHEM](https://open.spotify.com/track/4vYLZn6tCxVmabeB18FmUH) | [HAON](https://open.spotify.com/artist/2krUNMgFZYm5s4Nn0g91W9), [NOWIMYOUNG](https://open.spotify.com/artist/66LxteaHD7NvxCnkQoyw2G), [JMIN](https://open.spotify.com/artist/6iXlk59DNP0FJWQPpUP4zo), [KC](https://open.spotify.com/artist/0hQTMC0zU4pFW0Lc7ExB6f) | [2000 TAPE](https://open.spotify.com/album/0HhoqCRYpuH5sc9mlgCgrF) | 3:31 | 2026-07-28 | 2026-12-11 |
 | [LA DI DA](https://open.spotify.com/track/60M8FSYZP8MA0Wy2huOADL) | [EVERGLOW](https://open.spotify.com/artist/3ZZzT0naD25RhY2uZvIKkJ) | [\-77.82x\-78.29](https://open.spotify.com/album/1F2CtDmTEiyJRv2bCf6989) | 3:30 | 2020-10-13\* | 2021-03-18 |
 | [La La Love Me](https://open.spotify.com/track/6l0bVqiuv0HE7FxUG1TOkA) | [VIVIZ](https://open.spotify.com/artist/7Lq3yAtwi0Z7zpxEwbQQNZ) | [The 1st Album 'A Montage of \( \)'](https://open.spotify.com/album/7hc0DjpDJHNvVNF7a9PDNq) | 3:05 | 2025-07-09 | 2025-08-27 |
 | [La Luna](https://open.spotify.com/track/211bSRBUn8BeVFjWCd1H0o) | [HA:TFELT](https://open.spotify.com/artist/3Mrp5B6JdfoiObgY0WR8lF) | [La Luna](https://open.spotify.com/album/7CQBxDLDkce9zO68YmcVGg) | 3:26 | 2020-10-13\* | 2021-01-11 |

@@ -4356,7 +4356,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 126873,
       "name": "Em Paz",
       "url": "https://open.spotify.com/track/67AeXzuNIr2WMQtXoPdHZ7"
@@ -7928,7 +7928,7 @@
       ],
       "date_added": "2023-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151546,
       "name": "Las Historias",
       "url": "https://open.spotify.com/track/3cxw8PTfMwvIomnigDiRDq"
@@ -9116,7 +9116,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182650,
       "name": "Mar de Tranquilidad",
       "url": "https://open.spotify.com/track/3Lhf4N97pNKaTEQ1NKfNLC"
@@ -10725,6 +10725,24 @@
     },
     {
       "album": {
+        "name": "Old Letters",
+        "url": "https://open.spotify.com/album/6XQ6YW4jPzGdoRzmoohhep"
+      },
+      "artists": [
+        {
+          "name": "Sam With Friends",
+          "url": "https://open.spotify.com/artist/5HZyj5PKGDHT6iGBQDSTDC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187899,
+      "name": "Old Letters",
+      "url": "https://open.spotify.com/track/1z1uz736Olnl7xDho87RGB"
+    },
+    {
+      "album": {
         "name": "Old Town",
         "url": "https://open.spotify.com/album/1PTM0UlyPjP8uzRjqIS0OH"
       },
@@ -10988,7 +11006,7 @@
       ],
       "date_added": "2024-05-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 139103,
       "name": "Oregon",
       "url": "https://open.spotify.com/track/69D1Ca2iYLMhc6EZPSzhg3"
@@ -11816,7 +11834,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 129043,
       "name": "Quiet Hillside",
       "url": "https://open.spotify.com/track/3JrKNG8S0Ev7DA0AkcL1sf"
@@ -13994,7 +14012,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 198124,
       "name": "Soul in Between",
       "url": "https://open.spotify.com/track/1ID0fX5alR6EkNjzZjyYV5"
@@ -17076,7 +17094,7 @@
       ],
       "date_added": "2023-10-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 122903,
       "name": "Window",
       "url": "https://open.spotify.com/track/7Avxe9ZBaBQ8yWk1fpYM8Y"
@@ -17130,7 +17148,7 @@
       ],
       "date_added": "2024-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 219541,
       "name": "Winter Dreamin'",
       "url": "https://open.spotify.com/track/3EMWJCLAscSYAYlcBKEt65"

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-06",
-  "description": "sweet. sharp. unbothered - Ella Boh on the cover",
+  "description": "sweet. sharp. unbothered - Ella Red on the cover",
   "name": "SALT",
   "tracks": [
     {
@@ -7330,7 +7330,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 174000,
       "name": "GIRL IS A GUN",
       "url": "https://open.spotify.com/track/6WyV54hJy2cDTG0TUYzKcL"
@@ -10773,6 +10773,24 @@
     },
     {
       "album": {
+        "name": "JUST LIKE THAT",
+        "url": "https://open.spotify.com/album/4O0iE4vkDIDVx190RDNA3s"
+      },
+      "artists": [
+        {
+          "name": "Ellisar",
+          "url": "https://open.spotify.com/artist/2Qez6HccErqLCsJux3g4CW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160808,
+      "name": "JUST LIKE THAT",
+      "url": "https://open.spotify.com/track/3XGnPkOdyhtNIWrr2OFDBi"
+    },
+    {
+      "album": {
         "name": "k",
         "url": "https://open.spotify.com/album/2IoAmQn8rBf4YNpGyJarxM"
       },
@@ -12074,7 +12092,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 236527,
       "name": "LSD (Love, Sex & Diamonds)",
       "url": "https://open.spotify.com/track/2Im1SpnilgeC7uSHWC9KzG"
@@ -13029,6 +13047,24 @@
     },
     {
       "album": {
+        "name": "Monochrome",
+        "url": "https://open.spotify.com/album/1eSRKqXL2sY3uv8dDDtoBk"
+      },
+      "artists": [
+        {
+          "name": "Ella Red",
+          "url": "https://open.spotify.com/artist/1hH4ajSTZKIBhwRymnZi5R"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188571,
+      "name": "Monochrome",
+      "url": "https://open.spotify.com/track/3XsSIaQMYMlTTBZKO3cO3d"
+    },
+    {
+      "album": {
         "name": "MONSTER",
         "url": "https://open.spotify.com/album/02C4IPMfqef1jih3U6xrKx"
       },
@@ -13340,7 +13376,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 202909,
       "name": "Muse",
       "url": "https://open.spotify.com/track/7E5S9WN0WCewbPLoDMBdn1"
@@ -21830,6 +21866,24 @@
       "duration_ms": 184961,
       "name": "Yes No Okay",
       "url": "https://open.spotify.com/track/6GQzzmWX9hUV23fyhbFNm7"
+    },
+    {
+      "album": {
+        "name": "YOU & ME",
+        "url": "https://open.spotify.com/album/6HfClu5KQkcdQ9U2rudqSG"
+      },
+      "artists": [
+        {
+          "name": "VAN\u00c8S",
+          "url": "https://open.spotify.com/artist/1pTUJW4rouSRTVpWFHHHVt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "YOU & ME",
+      "url": "https://open.spotify.com/track/75VbvjI64NAMCwNmkJAEbg"
     },
     {
       "album": {

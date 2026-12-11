@@ -8293,6 +8293,24 @@
     },
     {
       "album": {
+        "name": "Everwild",
+        "url": "https://open.spotify.com/album/2pMkT4AqvHESIKrJwJpgzV"
+      },
+      "artists": [
+        {
+          "name": "Joren Wilde",
+          "url": "https://open.spotify.com/artist/5CzFN3onXTVhYoAqQPvkgU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108000,
+      "name": "Everwild",
+      "url": "https://open.spotify.com/track/4yAdakcjES1f4hWpPN7KuM"
+    },
+    {
+      "album": {
         "name": "Everything Is You",
         "url": "https://open.spotify.com/album/5Du2iKqG8PpScVLlGXJ6cY"
       },

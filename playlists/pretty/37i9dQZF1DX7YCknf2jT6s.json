@@ -1,13 +1,73 @@
 {
-  "description": "New jazz for open minds. Cover: Robert Glasper",
+  "description": "New jazz for open minds. Cover: Butcher Brown",
   "num_followers": 1050172,
   "original_name": "State of Jazz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJJ0B0VumBK2s+Khs0t/8RM9TgPm",
+  "snapshot_id": "AAAAAMIKRlKJGnk0vossQ2gechFulK84",
   "tracks": [
+    {
+      "added_at": "2026-12-11 05:00:25",
+      "album": {
+        "name": "Black Lexus",
+        "url": "https://open.spotify.com/album/4qVsMCWIODfNFMHWMYjQXK"
+      },
+      "artists": [
+        {
+          "name": "Butcher Brown",
+          "url": "https://open.spotify.com/artist/2jQ6wRQ7yP1UrctodeuYQP"
+        }
+      ],
+      "duration_ms": 200443,
+      "name": "Black Lexus",
+      "url": "https://open.spotify.com/track/60K404bUWdLVUTvdEehKw7"
+    },
+    {
+      "added_at": "2026-12-11 05:00:25",
+      "album": {
+        "name": "I Know You Know (Karriem Riggins Version)",
+        "url": "https://open.spotify.com/album/0nw7Gae66VW5CdQ5aOvKZf"
+      },
+      "artists": [
+        {
+          "name": "Esperanza Spalding",
+          "url": "https://open.spotify.com/artist/5bepW5vcdRzheNc0F8lHJ5"
+        },
+        {
+          "name": "Karriem Riggins",
+          "url": "https://open.spotify.com/artist/6e7BQ0gM6o8ecMXRZkXxlZ"
+        }
+      ],
+      "duration_ms": 201778,
+      "name": "I Know You Know - Karriem Riggins Version",
+      "url": "https://open.spotify.com/track/2ne11Ag6tcX99FSq64AOCK"
+    },
+    {
+      "added_at": "2026-12-11 05:00:25",
+      "album": {
+        "name": "Household Gods",
+        "url": "https://open.spotify.com/album/3gUre6lwl7zsUNUMbfiMeV"
+      },
+      "artists": [
+        {
+          "name": "Ethan Iverson",
+          "url": "https://open.spotify.com/artist/1S4iuO3CO7qD8l4wTetMQH"
+        },
+        {
+          "name": "Buster Williams",
+          "url": "https://open.spotify.com/artist/0pSoLnWrkv4lvm0CBl526G"
+        },
+        {
+          "name": "Billy Hart",
+          "url": "https://open.spotify.com/artist/5DFipPOMNcZT3XMGx59s5I"
+        }
+      ],
+      "duration_ms": 334160,
+      "name": "Household Gods",
+      "url": "https://open.spotify.com/track/0kXlIqNY6fNuLlZwNEckQi"
+    },
     {
       "added_at": "2026-12-04 05:01:59",
       "album": {
@@ -71,6 +131,22 @@
       "duration_ms": 360333,
       "name": "tide/turn",
       "url": "https://open.spotify.com/track/5jrMuimPWNwsedPROG21ld"
+    },
+    {
+      "added_at": "2026-12-11 05:00:25",
+      "album": {
+        "name": "ELEFANT",
+        "url": "https://open.spotify.com/album/27fobpi9CACa1s27XLxcy1"
+      },
+      "artists": [
+        {
+          "name": "DARGZ",
+          "url": "https://open.spotify.com/artist/0AggcZhPMyJglaaruoxJpN"
+        }
+      ],
+      "duration_ms": 136874,
+      "name": "ELEFANT",
+      "url": "https://open.spotify.com/track/6O7TabaPh5g6MQ6dEa9LrN"
     },
     {
       "added_at": "2026-11-06 05:00:59",
@@ -1493,22 +1569,6 @@
       "url": "https://open.spotify.com/track/49wWdpiIvXzLMjyJnhusIT"
     },
     {
-      "added_at": "2026-04-17 04:03:56",
-      "album": {
-        "name": "Call to the Void",
-        "url": "https://open.spotify.com/album/1QrNQOe4yO2ddTE3SxbNqV"
-      },
-      "artists": [
-        {
-          "name": "GoGo Penguin",
-          "url": "https://open.spotify.com/artist/19f2JXwlRU26376TCKmp6L"
-        }
-      ],
-      "duration_ms": 270906,
-      "name": "Mount Analogue",
-      "url": "https://open.spotify.com/track/0l9x68utG0aj2xZsXMPILT"
-    },
-    {
       "added_at": "2026-05-01 04:11:09",
       "album": {
         "name": "With Every Breath I Take",
@@ -1531,34 +1591,6 @@
       "duration_ms": 224466,
       "name": "With Every Breath I Take",
       "url": "https://open.spotify.com/track/70VMUCYO8Q0pjnXlGB7pCW"
-    },
-    {
-      "added_at": "2026-05-08 04:26:21",
-      "album": {
-        "name": "Chorinho Pra Ele",
-        "url": "https://open.spotify.com/album/2q13E3wCfNngMM8RsMafRw"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Grossi",
-          "url": "https://open.spotify.com/artist/4HNRaNTXCLtwCaTv5Qo5fc"
-        },
-        {
-          "name": "Laurent Coulondre",
-          "url": "https://open.spotify.com/artist/1yv7gzHLWb53t8smEXXcUV"
-        },
-        {
-          "name": "Michael League",
-          "url": "https://open.spotify.com/artist/0YzrofLyUlORKLkH8AAMm9"
-        },
-        {
-          "name": "Ruy Adri\u00e1n L\u00f3pez-Nussa",
-          "url": "https://open.spotify.com/artist/2OxIaaRFZ1avIzWc81z8FC"
-        }
-      ],
-      "duration_ms": 185724,
-      "name": "Chorinho Pra Ele",
-      "url": "https://open.spotify.com/track/2N4sN4aolOMQqbMgcog1tj"
     },
     {
       "added_at": "2026-06-05 04:27:02",
@@ -1809,46 +1841,6 @@
       "url": "https://open.spotify.com/track/1FWuIyODkKQVVyrvtYcaT4"
     },
     {
-      "added_at": "2026-05-08 04:26:21",
-      "album": {
-        "name": "Alive With Ghosts Today",
-        "url": "https://open.spotify.com/album/1rb1KllmGSy5ybN78fVA3J"
-      },
-      "artists": [
-        {
-          "name": "Chris Potter",
-          "url": "https://open.spotify.com/artist/4hdVPbHhsWAn2XTXVRJoxB"
-        },
-        {
-          "name": "Bill Frisell",
-          "url": "https://open.spotify.com/artist/3SONlwqLIP2GtaMh9pLYe5"
-        },
-        {
-          "name": "Burniss Travis",
-          "url": "https://open.spotify.com/artist/4Y4dR3x2kFHqIEJJ7SaH9c"
-        },
-        {
-          "name": "Nate Smith",
-          "url": "https://open.spotify.com/artist/3C1TdpEowpf6AMf7PycuWy"
-        },
-        {
-          "name": "Rane Moore",
-          "url": "https://open.spotify.com/artist/2J8IfJdj7z7BwB1SwLlNBe"
-        },
-        {
-          "name": "Zekkereya El-Magharbel",
-          "url": "https://open.spotify.com/artist/7KimbJw1zGH4bOmvKt6BaF"
-        },
-        {
-          "name": "Sara Caswell",
-          "url": "https://open.spotify.com/artist/5vWTZJJWBwmB2b5Nl2FWxm"
-        }
-      ],
-      "duration_ms": 476360,
-      "name": "The Heavens In Scarlet",
-      "url": "https://open.spotify.com/track/6nPLUM3kANBVz1KIBcjlOs"
-    },
-    {
       "added_at": "2026-07-31 04:01:41",
       "album": {
         "name": "Trip the Night Fantastic",
@@ -2047,22 +2039,6 @@
       "duration_ms": 160586,
       "name": "Feeling The Pressure",
       "url": "https://open.spotify.com/track/2jwqf5LH5a3jHMN5oXZYcf"
-    },
-    {
-      "added_at": "2026-04-24 04:01:10",
-      "album": {
-        "name": "Triumvirate",
-        "url": "https://open.spotify.com/album/1FZMud1NTq7sGWXg74ppxG"
-      },
-      "artists": [
-        {
-          "name": "Billy Childs",
-          "url": "https://open.spotify.com/artist/2DalOaFXdbHCB4cyMJhQtR"
-        }
-      ],
-      "duration_ms": 412746,
-      "name": "Flamenco Sketches",
-      "url": "https://open.spotify.com/track/41h01PjIJlf7KlZcxsHcN0"
     },
     {
       "added_at": "2026-07-17 04:00:49",

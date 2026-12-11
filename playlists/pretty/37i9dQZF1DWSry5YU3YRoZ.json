@@ -1,12 +1,12 @@
 {
   "description": "\ucc28\ubd84\ud558\uace0 \uac10\uc131\uc801\uc778 \uc74c\uc545\ub4e4\uacfc \ud568\uaed8 \ud3b8\uc548\ud55c \ubc24 \ub418\uc138\uc694 :) (Listen to K-Pop sleeping songs)",
-  "num_followers": 11853,
+  "num_followers": 11854,
   "original_name": "zZZ \uc798\uc790\uc694",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAM0OC1Yd7D+pqohH1YAjQb6/3oXL",
+  "snapshot_id": "AAAAAPc73jR6KwXtvBCItbeDcVdgfzGe",
   "tracks": [
     {
       "added_at": "2026-06-29 08:10:11",
@@ -579,22 +579,6 @@
     {
       "added_at": "2026-06-29 08:10:11",
       "album": {
-        "name": "1",
-        "url": "https://open.spotify.com/album/6HhqELdvnGGbBQVYoTj239"
-      },
-      "artists": [
-        {
-          "name": "615",
-          "url": "https://open.spotify.com/artist/1R2KUW45CEHkpv8fAgPADp"
-        }
-      ],
-      "duration_ms": 208238,
-      "name": "Letter",
-      "url": "https://open.spotify.com/track/6IFltGdAUMosyFl0ZieEF7"
-    },
-    {
-      "added_at": "2026-06-29 08:10:11",
-      "album": {
         "name": "\uc138\ub808\ub098\ub370 Serenade",
         "url": "https://open.spotify.com/album/0HDFUM2tbky2lkTiLfT298"
       },
@@ -611,18 +595,18 @@
     {
       "added_at": "2026-06-29 08:10:11",
       "album": {
-        "name": "My Old Story",
-        "url": "https://open.spotify.com/album/3H47XNGJiq4cp119nhrqqL"
+        "name": "1",
+        "url": "https://open.spotify.com/album/6HhqELdvnGGbBQVYoTj239"
       },
       "artists": [
         {
-          "name": "Kim Heejae",
-          "url": "https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5"
+          "name": "615",
+          "url": "https://open.spotify.com/artist/1R2KUW45CEHkpv8fAgPADp"
         }
       ],
-      "duration_ms": 236080,
-      "name": "My Old Story",
-      "url": "https://open.spotify.com/track/1H6gFy8Yfnm3JMAn4T398Y"
+      "duration_ms": 208238,
+      "name": "Letter",
+      "url": "https://open.spotify.com/track/6IFltGdAUMosyFl0ZieEF7"
     },
     {
       "added_at": "2026-06-29 08:10:11",
@@ -639,6 +623,22 @@
       "duration_ms": 191000,
       "name": "Snow spectacle",
       "url": "https://open.spotify.com/track/6YQHxc0WEKExeX0MO6qPuS"
+    },
+    {
+      "added_at": "2026-06-29 08:10:11",
+      "album": {
+        "name": "My Old Story",
+        "url": "https://open.spotify.com/album/3H47XNGJiq4cp119nhrqqL"
+      },
+      "artists": [
+        {
+          "name": "Kim Heejae",
+          "url": "https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5"
+        }
+      ],
+      "duration_ms": 236080,
+      "name": "My Old Story",
+      "url": "https://open.spotify.com/track/1H6gFy8Yfnm3JMAn4T398Y"
     },
     {
       "added_at": "2026-06-29 08:10:11",
@@ -807,18 +807,18 @@
     {
       "added_at": "2026-06-29 08:10:11",
       "album": {
-        "name": "Demo songs",
-        "url": "https://open.spotify.com/album/6MnPLoqYKHzJuzoh2CIxxi"
+        "name": "Zero gravity",
+        "url": "https://open.spotify.com/album/1O99A4FLtOXLNqsGiJ4rpW"
       },
       "artists": [
         {
-          "name": "Kim Hyunchang",
-          "url": "https://open.spotify.com/artist/2IEHO7wbuUKxOVkMKaT5KB"
+          "name": "Jo SoJeong",
+          "url": "https://open.spotify.com/artist/132BPeZOhapfWxSIOR974P"
         }
       ],
-      "duration_ms": 246874,
-      "name": "dear heart",
-      "url": "https://open.spotify.com/track/1l8m2AYyklcReKPLQcGH9d"
+      "duration_ms": 224693,
+      "name": "Zero gravity",
+      "url": "https://open.spotify.com/track/4MusxBtpbg66dyP4HPzvW5"
     }
   ],
   "unique_name": "zZZ \uc798\uc790\uc694",

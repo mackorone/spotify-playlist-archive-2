@@ -4,7 +4,7 @@
 
 > Relax to these chilled instrumental Christmas tunes.
 
-133 songs - 7 hr 4 min
+135 songs - 7 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -115,6 +115,7 @@
 | [Silent Night \(Arr\. Gjeilo for Piano\)](https://open.spotify.com/track/52IYxMsVmlYNuluq0H4tS6) | [Franz Xaver Gruber](https://open.spotify.com/artist/395Z91yDQ05pkMbRKik18y), [Ola Gjeilo](https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G) | [Winter Songs](https://open.spotify.com/album/2jFBT3xeFTFExf0p7nZPT6) | 3:46 | 2021-12-16 | 2025-11-04 |
 | [Silent Night \(Arr\. Piano\)](https://open.spotify.com/track/0s7M8v8r9dSSqEo9KiGypA) | [Music Lab Collective](https://open.spotify.com/artist/1ylcY77FWeSVQKh5et1VGp), [Music Lab Dreamtime](https://open.spotify.com/artist/0mIB3cuII0h6FIpiVMqFIi) | [Silent Night \(Arr\. Piano\)](https://open.spotify.com/album/0Lf8nFCFT3RgkCRu2t3Ces) | 2:24 | 2024-12-13 | 2025-11-04 |
 | [Sleep for Mama \(Icelandic Folk Song\)](https://open.spotify.com/track/2xI6xvh6At0gjyLeiMP9RC) | [Víkingur Ólafsson](https://open.spotify.com/artist/0iqgjl0OG3z53PZVIB7ZyD) | [Winter Tales](https://open.spotify.com/album/3o8RQHt67qDlpA3JRo59Pl) | 2:39 | 2021-12-16 |  |
+| [Snowman](https://open.spotify.com/track/0PkxD3g7Ij5WE2UGfsrvMl) | [Roman Nagel](https://open.spotify.com/artist/626S6PZGVnDqMhH6EHaZq8) | [Snowman](https://open.spotify.com/album/6a0GFalLwhETpyzB9LYnSo) | 4:13 | 2026-12-11 |  |
 | [Somewhere in my memory \(arr\. L Lucero\)](https://open.spotify.com/track/2823E8fmJUEw1j47EUXlfo) | [John Williams](https://open.spotify.com/artist/31xTJIxkX0eWMARvDuTyZl), [Leonardo Lucero](https://open.spotify.com/artist/0RmoXT2viR9SdWDQznufRE) | [Somewhere in my memory \(arr\. L Lucero\)](https://open.spotify.com/album/02boQxTnksOLSOSCFOCSKd) | 2:38 | 2021-12-16 | 2022-10-08 |
 | [Somewhere In My Memory \- from 'Home Alone'](https://open.spotify.com/track/6GHpGH1c670vptD19Mvi7A) | [Elliott Jack Sansom](https://open.spotify.com/artist/22WxwAyT9U9wWsKA7ToO7K) | [Somewhere In My Memory \(from 'Home Alone'\)](https://open.spotify.com/album/7JQDeQraMoELsWOxzd81HV) | 3:04 | 2022-10-07 |  |
 | [Starry Sky Cycle No\. 1, Op\. 10 "Northern Sky": No\. 2, Pleiades\. Maja](https://open.spotify.com/track/6wgM57XUDsamrXEAMvLLzz) | [Urmas Sisask](https://open.spotify.com/artist/47ZwWwHo8DKHvZUcwq1fR4), [Georgijs Osokins](https://open.spotify.com/artist/5Cnd5TI2AHjLWqHabxkeuO) | [Constellations](https://open.spotify.com/album/05SdielFdzs27wDzt6peE0) | 2:02 | 2026-11-20 |  |
@@ -137,6 +138,7 @@
 | [What Sweeter Music](https://open.spotify.com/track/22TtoL9ogBV2B4eHK01924) | [John Rutter](https://open.spotify.com/artist/0qlhpgr87PEG89Jd5iRpxe), [Wayne Marshall](https://open.spotify.com/artist/79q1TT7yMwKjyLdE1LL16u) | [The Piano Collection](https://open.spotify.com/album/13QCcMPgbmg9FZROLvenU3) | 4:17 | 2021-12-16 |  |
 | [White Christmas](https://open.spotify.com/track/3Kmam37aGtUbQ2TPVrpwpX) | [Beegie Adair](https://open.spotify.com/artist/5gYIhpLwCYoxh3V8KANZpI), [David Davidson](https://open.spotify.com/artist/7aKDD7HslHdPuVECyvMqcI) | [Christmas Elegance](https://open.spotify.com/album/5npdxE8fnqpl6MWSWn40Hb) | 4:09 | 2021-12-16 | 2023-07-28 |
 | [White Christmas](https://open.spotify.com/track/6zrXZLbL6gPCVLeodyN0bd) | [Beegie Adair](https://open.spotify.com/artist/5gYIhpLwCYoxh3V8KANZpI), [David Davidson](https://open.spotify.com/artist/7aKDD7HslHdPuVECyvMqcI) | [Christmas Elegance: Elegant Holiday Instrumentals Featuring Piano And Violin](https://open.spotify.com/album/59iScT5hI7Gi59PE79QnHC) | 4:09 | 2021-12-16 |  |
+| [White Christmas](https://open.spotify.com/track/1Zc2eDQDaN9WLvykwG4YEA) | [Irving Berlin](https://open.spotify.com/artist/32zXZpxwb2bq7oGzAhe1Ii), [Patrick Hamilton](https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ) | [White Christmas](https://open.spotify.com/album/3WRnpflB1UEy802fJtmQ5e) | 2:52 | 2026-12-11 |  |
 | [White Christmas \(Arr\. Goss for Guitar\)](https://open.spotify.com/track/5PmAovwItybysltFpiRxU5) | [Alexandra Whittingham](https://open.spotify.com/artist/54UqAWfr4SIdCc5xBapeMM) | [White Christmas \(Arr\. Goss for Guitar\)](https://open.spotify.com/album/331U5td0WDTs7uWBCmFdBu) | 3:10 | 2026-11-20 |  |
 | [White Christmas \(Arr\. Simon for Piano\)](https://open.spotify.com/track/5f4GJbioPtRZlhDzZXUwS7) | [Carlos Simon](https://open.spotify.com/artist/25U2MSksQUgokSJw5snr9G) | [Christmas](https://open.spotify.com/album/2twQ4SgW9167opaH0oVI6F) | 3:50 | 2024-11-15 |  |
 | [Winter](https://open.spotify.com/track/6rORUMPYmWH5gmDAM0PxXL) | [Matteo Myderwyk](https://open.spotify.com/artist/5fNGQT58pOykJbZQVDx3R6) | [Winter](https://open.spotify.com/album/2zh8USJntB8CdtUx5Z0GR8) | 2:43 | 2026-10-23 |  |

@@ -4,7 +4,7 @@
 
 > New releases for the kids\. Cover: Ms\. Rachel & Mr\. Aron
 
-1,274 songs - 2 day 3 hr 39 min
+1,275 songs - 2 day 3 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@
 | [Always Come Back](https://open.spotify.com/track/1UHqcGkEKRdoY8O73nugre) | [John Legend](https://open.spotify.com/artist/5y2Xq6xcjJb2jVM54GHK3t) | [My Favorite Dream](https://open.spotify.com/album/2Na5BI4pks8yFrWNvEK6zW) | 3:46 | 2024-08-30 | 2025-03-08 |
 | [Amped Up!](https://open.spotify.com/track/66qO1SNYUnVW7wJJzudRic) | [Monster High](https://open.spotify.com/artist/43niWwvn8OX1HmJLXu4aLV), [Mattel](https://open.spotify.com/artist/6HoB8dDlgkJJXl9tH1qBaY) | [Amped Up!](https://open.spotify.com/album/64wNULGjsSJagW5VRgeIp7) | 2:01 | 2025-07-04 | 2026-01-15 |
 | [An Undersea Ride](https://open.spotify.com/track/2OpqG7awNdN3jwcvJPu4Xm) | [Daniel Tiger’s Neighborhood](https://open.spotify.com/artist/0T91UD2v3byVXh8aSP8oHG) | [Summer Fun](https://open.spotify.com/album/4PVgBvxyHPWbP2Un3SyUMf) | 1:07 | 2026-07-31 |  |
+| [Animal](https://open.spotify.com/track/4OZwqg1MroCEyaWFunCAc8) | [Kidz Bop Kids](https://open.spotify.com/artist/1Vvvx45Apu6dQqwuZQxtgW) | [Animal](https://open.spotify.com/album/3TxRXow95cYKbZ2yc6qd4M) | 2:36 | 2026-12-11 |  |
 | [Animal Count](https://open.spotify.com/track/1RtnalL9YfEjOVtI9YMAHl) | [Fisher\-Price](https://open.spotify.com/artist/6TjbqpZF5EKmSYlcUZULk1), [Mattel](https://open.spotify.com/artist/6HoB8dDlgkJJXl9tH1qBaY) | [Sooo Wiggly Vol\. 2](https://open.spotify.com/album/2YSBAA5ij7uuezojPkpWYc) | 1:03 | 2024-04-26 | 2025-03-08 |
 | [Animal Noises are FUN!](https://open.spotify.com/track/3DgK52iIN6WIBQD6DG7pwm) | [Unka Munka](https://open.spotify.com/artist/4EJjX7DT5FJC2XUmgtBpXL) | [Animal Noises are FUN!](https://open.spotify.com/album/5GBH3MwHz5RmQmo3NDiamu) | 3:15 | 2025-10-17 | 2026-03-28 |
 | [Anything is Pasta\-ble](https://open.spotify.com/track/5MyNFmT8whC1xiaT9Zzf7l) | [Gabby's Dollhouse](https://open.spotify.com/artist/3G2Y8FK5rpUTlioNIhGB7j) | [Anything is Pasta\-ble!](https://open.spotify.com/album/1JFu2Z8e898CVx0w9CRvde) | 0:57 | 2026-01-09 | 2026-04-25 |

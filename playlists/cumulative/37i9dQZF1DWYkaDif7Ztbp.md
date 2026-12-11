@@ -2,9 +2,9 @@
 
 ### [African Heat](https://open.spotify.com/playlist/37i9dQZF1DWYkaDif7Ztbp)
 
-> The tracks heating up the continent right now!  Cover: Kabza de Small
+> The tracks heating up the continent right now!  Cover: EF Moon
 
-749 songs - 1 day 20 hr 23 min
+750 songs - 1 day 20 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -437,6 +437,7 @@
 | [Masculine Love](https://open.spotify.com/track/4qwFfzcMM1qoOxxmCJBti4) | [Llona](https://open.spotify.com/artist/3hz0ZIs5SlEnlK0ML7FmNc) | [On The Road](https://open.spotify.com/album/3Jf7CAW4GkcpfPpXfli4Oa) | 3:05 | 2026-08-07 | 2026-09-11 |
 | [Mayana](https://open.spotify.com/track/0SVGaPNKJYl3JtVoScM7tF) | [Aṣa](https://open.spotify.com/artist/0upXUo04k4k8bGVSkmgrSc) | [Mayana](https://open.spotify.com/album/3ZW36cj6b0bNOrcICqqsek) | 2:38 | 2021-12-02 | 2022-02-18 |
 | [Me & U](https://open.spotify.com/track/4nFrcGM7MY1mpoQCC7Kefj) | [Tems](https://open.spotify.com/artist/687cZJR45JO7jhk1LHIbgq) | [Me & U](https://open.spotify.com/album/0D1Qm49Hq9cwYbRDeC1HGa) | 3:12 | 2023-10-13 | 2024-06-14 |
+| [Me Gan Gan](https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ) | [EF Moon](https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9) | [Me Gan Gan](https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0) | 2:21 | 2026-12-11 |  |
 | [Me Yere Ne Me Mpena](https://open.spotify.com/track/1B75tLlhxFyn7sw5hlOSfC) | [Okomfour Kwadee](https://open.spotify.com/artist/4ELqSlk9d15aZFqVzXfSjm) | [Old School HipLife, Vol\. 1](https://open.spotify.com/album/6P07a6EPFDJ4A38MoAwLSx) | 5:45 | 2026-03-04 | 2026-03-09 |
 | [Medofo Pa](https://open.spotify.com/track/1nPRcUUd8FF5bHhvWGQgDB) | [Kojo Antwi](https://open.spotify.com/artist/01ramkYSW4rTNPKnneFa9D) | [Love Classics](https://open.spotify.com/album/3MnCoc8Ya7XHPDY7eRlvJW) | 5:40 | 2026-03-04 | 2026-03-09 |
 | [Melody \(feat\. Jaywillz\)](https://open.spotify.com/track/5c9ZCWYpUEiT00SxM1WhJI) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod), [Jaywillz](https://open.spotify.com/artist/0eYIT8bKfvhhDHFH1A0rxk) | [First Of All](https://open.spotify.com/album/6v6K6mV2H1PcOTs0KfJkBx) | 2:49 | 2022-03-11 | 2022-08-05 |

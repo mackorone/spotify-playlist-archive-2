@@ -447,6 +447,28 @@
     },
     {
       "album": {
+        "name": "Calendar Girls",
+        "url": "https://open.spotify.com/album/2IIP8D9IjBiwJOWXyqkTS3"
+      },
+      "artists": [
+        {
+          "name": "\u308f\u304b",
+          "url": "https://open.spotify.com/artist/0BLxMRkaiGWM51JVDT3whG"
+        },
+        {
+          "name": "STAR\u2606ANIS",
+          "url": "https://open.spotify.com/artist/6AoELdE5lI3gQXrF1HOegI"
+        }
+      ],
+      "date_added": "2026-11-19",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200466,
+      "name": "Growing for a dream",
+      "url": "https://open.spotify.com/track/3KcA8CyQeJxZD1sJA6fVQE"
+    },
+    {
+      "album": {
         "name": "TV\u30a2\u30cb\u30e1/\u30c7\u30fc\u30bf\u30ab\u30fc\u30c9\u30c0\u30b9\u300e\u30a2\u30a4\u30ab\u30c4!\u300fCOMPLETE SONGS6",
         "url": "https://open.spotify.com/album/3A3hNMSWlGtOWnN5OeAyYw"
       },
@@ -476,7 +498,7 @@
       ],
       "date_added": "2022-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200146,
       "name": "Growing for a dream",
       "url": "https://open.spotify.com/track/5TlBBszrXJCUmMKGQxvQzm"

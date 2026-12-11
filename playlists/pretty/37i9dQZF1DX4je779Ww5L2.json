@@ -1,12 +1,12 @@
 {
   "description": "de sfeer van 6 uur in de ochtend in de buitenlucht",
-  "num_followers": 189631,
+  "num_followers": 189620,
   "original_name": "rustig aan",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFjLAm4Ng+A5HXViktwkcKGH+/Q2",
+  "snapshot_id": "AAAAAMjfUQabENwaujo06CyDdKRXXPyk",
   "tracks": [
     {
       "added_at": "2026-12-07 23:00:39",
@@ -343,18 +343,18 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "4am",
-        "url": "https://open.spotify.com/album/5EIG5KoHg9xuwuJw46BLox"
+        "name": "sleeping with the lights on (the first nights)",
+        "url": "https://open.spotify.com/album/4mqA0shfAULmUa8Lnnt5dC"
       },
       "artists": [
         {
-          "name": "GOODWIN",
-          "url": "https://open.spotify.com/artist/0jHZBFB1WUFnfEv1FgNo7l"
+          "name": "Noha Sar\u00e9",
+          "url": "https://open.spotify.com/artist/2r3TXsrjx7eICwgL0Bk2l7"
         }
       ],
-      "duration_ms": 210520,
-      "name": "4am",
-      "url": "https://open.spotify.com/track/1OvoqDv9bEHUs4oVaX70wv"
+      "duration_ms": 172646,
+      "name": "something bout you",
+      "url": "https://open.spotify.com/track/0fpITZ0uBTBtWBq8sPmwIU"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -391,18 +391,18 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "sleeping with the lights on (the first nights)",
-        "url": "https://open.spotify.com/album/4mqA0shfAULmUa8Lnnt5dC"
+        "name": "4am",
+        "url": "https://open.spotify.com/album/5EIG5KoHg9xuwuJw46BLox"
       },
       "artists": [
         {
-          "name": "Noha Sar\u00e9",
-          "url": "https://open.spotify.com/artist/2r3TXsrjx7eICwgL0Bk2l7"
+          "name": "GOODWIN",
+          "url": "https://open.spotify.com/artist/0jHZBFB1WUFnfEv1FgNo7l"
         }
       ],
-      "duration_ms": 172646,
-      "name": "something bout you",
-      "url": "https://open.spotify.com/track/0fpITZ0uBTBtWBq8sPmwIU"
+      "duration_ms": 210520,
+      "name": "4am",
+      "url": "https://open.spotify.com/track/1OvoqDv9bEHUs4oVaX70wv"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -503,22 +503,6 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Get Out Of My Life",
-        "url": "https://open.spotify.com/album/0aCTOwf7uDiYTzGKnPQvVX"
-      },
-      "artists": [
-        {
-          "name": "June McDoom",
-          "url": "https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV"
-        }
-      ],
-      "duration_ms": 198306,
-      "name": "Get Out Of My Life",
-      "url": "https://open.spotify.com/track/1gGAivV6WCU48CFxac8SUE"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
         "name": "In December",
         "url": "https://open.spotify.com/album/4U5G547sLcysFpFMgusG6e"
       },
@@ -535,18 +519,18 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Opening Night",
-        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
+        "name": "Get Out Of My Life",
+        "url": "https://open.spotify.com/album/0aCTOwf7uDiYTzGKnPQvVX"
       },
       "artists": [
         {
-          "name": "Ocie Elliott",
-          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
+          "name": "June McDoom",
+          "url": "https://open.spotify.com/artist/01dkMVgxs4d9pNMIOgyXVV"
         }
       ],
-      "duration_ms": 211027,
-      "name": "Opening Night",
-      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
+      "duration_ms": 198306,
+      "name": "Get Out Of My Life",
+      "url": "https://open.spotify.com/track/1gGAivV6WCU48CFxac8SUE"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -563,6 +547,22 @@
       "duration_ms": 295378,
       "name": "Can You Swim?",
       "url": "https://open.spotify.com/track/2dWjtV6SUgVT1oPpA45wQH"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
+        "name": "Opening Night",
+        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
+      },
+      "artists": [
+        {
+          "name": "Ocie Elliott",
+          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
+        }
+      ],
+      "duration_ms": 211027,
+      "name": "Opening Night",
+      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -615,22 +615,6 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Rat Race",
-        "url": "https://open.spotify.com/album/7g3bUniW4uLES5gHH5nRGA"
-      },
-      "artists": [
-        {
-          "name": "Sophia Bel",
-          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
-        }
-      ],
-      "duration_ms": 190808,
-      "name": "Rat Race",
-      "url": "https://open.spotify.com/track/04rWIbi5Xi1oTVMmqDsiOJ"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
         "name": "Arrow, Four",
         "url": "https://open.spotify.com/album/613LuczeoGm3FSaJfKggZz"
       },
@@ -643,6 +627,22 @@
       "duration_ms": 215078,
       "name": "Vacuum",
       "url": "https://open.spotify.com/track/6UPyOLU7YFLz9tH6w0EmdU"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
+        "name": "Rat Race",
+        "url": "https://open.spotify.com/album/7g3bUniW4uLES5gHH5nRGA"
+      },
+      "artists": [
+        {
+          "name": "Sophia Bel",
+          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
+        }
+      ],
+      "duration_ms": 190808,
+      "name": "Rat Race",
+      "url": "https://open.spotify.com/track/04rWIbi5Xi1oTVMmqDsiOJ"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Can",
-        "url": "https://open.spotify.com/album/0aWzHhNvUVfII5KkLsvLy9"
-      },
-      "artists": [
-        {
-          "name": "Soft Loft",
-          "url": "https://open.spotify.com/artist/2AeL43nXvfqW3WrV9sDh5t"
-        }
-      ],
-      "duration_ms": 201557,
-      "name": "Can",
-      "url": "https://open.spotify.com/track/5WgC4W0XtrOaUK63WqsDAy"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
         "name": "Always The Same (feat. St. Vincent)",
         "url": "https://open.spotify.com/album/1ymjKA3yey1nVI4GuktFk0"
       },
@@ -783,6 +767,22 @@
       "duration_ms": 256875,
       "name": "Always The Same (feat. St. Vincent)",
       "url": "https://open.spotify.com/track/4gWVMKnpY7zU1SfNr7sFbg"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
+        "name": "Can",
+        "url": "https://open.spotify.com/album/0aWzHhNvUVfII5KkLsvLy9"
+      },
+      "artists": [
+        {
+          "name": "Soft Loft",
+          "url": "https://open.spotify.com/artist/2AeL43nXvfqW3WrV9sDh5t"
+        }
+      ],
+      "duration_ms": 201557,
+      "name": "Can",
+      "url": "https://open.spotify.com/track/5WgC4W0XtrOaUK63WqsDAy"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -919,18 +919,18 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Hold Me How You Always Do",
-        "url": "https://open.spotify.com/album/6ppghl97uqXWuhPf52Y0Y2"
+        "name": "Never Again",
+        "url": "https://open.spotify.com/album/4ThezZScitRuZONCfkJewe"
       },
       "artists": [
         {
-          "name": "Muylike",
-          "url": "https://open.spotify.com/artist/4HL9htdNiAsJHadqEBvb7T"
+          "name": "Thomas Azier",
+          "url": "https://open.spotify.com/artist/6AE7CSJUwDMnTXV4yKVLLv"
         }
       ],
-      "duration_ms": 196310,
-      "name": "Hold Me How You Always Do",
-      "url": "https://open.spotify.com/track/2fUyO4uHRhKs9zuFWDAMhf"
+      "duration_ms": 172920,
+      "name": "Never Again",
+      "url": "https://open.spotify.com/track/0KwMTCtE9g1K3e6VoOjf0A"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -951,34 +951,18 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Never Again",
-        "url": "https://open.spotify.com/album/4ThezZScitRuZONCfkJewe"
+        "name": "Hold Me How You Always Do",
+        "url": "https://open.spotify.com/album/6ppghl97uqXWuhPf52Y0Y2"
       },
       "artists": [
         {
-          "name": "Thomas Azier",
-          "url": "https://open.spotify.com/artist/6AE7CSJUwDMnTXV4yKVLLv"
+          "name": "Muylike",
+          "url": "https://open.spotify.com/artist/4HL9htdNiAsJHadqEBvb7T"
         }
       ],
-      "duration_ms": 172920,
-      "name": "Never Again",
-      "url": "https://open.spotify.com/track/0KwMTCtE9g1K3e6VoOjf0A"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
-        "name": "Something Ain't Right (Acoustic)",
-        "url": "https://open.spotify.com/album/1d0d9udPhXSTJEyWD0A3Cx"
-      },
-      "artists": [
-        {
-          "name": "Leah Rye",
-          "url": "https://open.spotify.com/artist/2rmiadqAd2xyJUVLbCnWvn"
-        }
-      ],
-      "duration_ms": 160523,
-      "name": "Something Ain't Right - Acoustic",
-      "url": "https://open.spotify.com/track/2K5t7RDYD1C11XZmmT3KtT"
+      "duration_ms": 196310,
+      "name": "Hold Me How You Always Do",
+      "url": "https://open.spotify.com/track/2fUyO4uHRhKs9zuFWDAMhf"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -1003,18 +987,18 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Getting Up",
-        "url": "https://open.spotify.com/album/3AzIKoISg41u5XXtchOyFI"
+        "name": "Something Ain't Right (Acoustic)",
+        "url": "https://open.spotify.com/album/1d0d9udPhXSTJEyWD0A3Cx"
       },
       "artists": [
         {
-          "name": "Noa Lee",
-          "url": "https://open.spotify.com/artist/4YGchyGbwAekTbhOxczQqM"
+          "name": "Leah Rye",
+          "url": "https://open.spotify.com/artist/2rmiadqAd2xyJUVLbCnWvn"
         }
       ],
-      "duration_ms": 274719,
-      "name": "Getting Up",
-      "url": "https://open.spotify.com/track/1JVFosBNwHoMJayaSG3wra"
+      "duration_ms": 160523,
+      "name": "Something Ain't Right - Acoustic",
+      "url": "https://open.spotify.com/track/2K5t7RDYD1C11XZmmT3KtT"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -1035,6 +1019,22 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
+        "name": "Getting Up",
+        "url": "https://open.spotify.com/album/3AzIKoISg41u5XXtchOyFI"
+      },
+      "artists": [
+        {
+          "name": "Noa Lee",
+          "url": "https://open.spotify.com/artist/4YGchyGbwAekTbhOxczQqM"
+        }
+      ],
+      "duration_ms": 274719,
+      "name": "Getting Up",
+      "url": "https://open.spotify.com/track/1JVFosBNwHoMJayaSG3wra"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
         "name": "Morning Star",
         "url": "https://open.spotify.com/album/089sojnCen4IGYJvT6GEQT"
       },
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Swimming",
-        "url": "https://open.spotify.com/album/2AmsdFE6K0JljNeAB2EqrD"
-      },
-      "artists": [
-        {
-          "name": "Jacob Drescher",
-          "url": "https://open.spotify.com/artist/0azBrYau1kmzbjLIkVG4mv"
-        }
-      ],
-      "duration_ms": 209237,
-      "name": "Swimming",
-      "url": "https://open.spotify.com/track/0LuRbtuakg2uS1z5qoDzba"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
         "name": "o pen bro ken",
         "url": "https://open.spotify.com/album/1dzccMWjUHy2txBbOTo6oZ"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 223764,
       "name": "o pen bro ken",
       "url": "https://open.spotify.com/track/1XPB97GokrgncK64pDwPoW"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
+        "name": "Swimming",
+        "url": "https://open.spotify.com/album/2AmsdFE6K0JljNeAB2EqrD"
+      },
+      "artists": [
+        {
+          "name": "Jacob Drescher",
+          "url": "https://open.spotify.com/artist/0azBrYau1kmzbjLIkVG4mv"
+        }
+      ],
+      "duration_ms": 209237,
+      "name": "Swimming",
+      "url": "https://open.spotify.com/track/0LuRbtuakg2uS1z5qoDzba"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -1247,6 +1247,26 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
+        "name": "The Farm",
+        "url": "https://open.spotify.com/album/40J82quNYkW4TBE5ebbHPs"
+      },
+      "artists": [
+        {
+          "name": "Ato P\u00e9rez",
+          "url": "https://open.spotify.com/artist/1YESxvefykMWbXEUFOkdKc"
+        },
+        {
+          "name": "Jeffrey Dol",
+          "url": "https://open.spotify.com/artist/09UVRn1NH4bTQ3lQrmvVHh"
+        }
+      ],
+      "duration_ms": 302533,
+      "name": "The End",
+      "url": "https://open.spotify.com/track/408Y9eM7N3ZRodHyvxxHyM"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
         "name": "At The Party",
         "url": "https://open.spotify.com/album/5vnuxacWPnc7oQ1UZtNfSm"
       },
@@ -1275,26 +1295,6 @@
       "duration_ms": 308293,
       "name": "Boat",
       "url": "https://open.spotify.com/track/2nWj5r88reOB7RXxZc3DvE"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
-        "name": "The Farm",
-        "url": "https://open.spotify.com/album/40J82quNYkW4TBE5ebbHPs"
-      },
-      "artists": [
-        {
-          "name": "Ato P\u00e9rez",
-          "url": "https://open.spotify.com/artist/1YESxvefykMWbXEUFOkdKc"
-        },
-        {
-          "name": "Jeffrey Dol",
-          "url": "https://open.spotify.com/artist/09UVRn1NH4bTQ3lQrmvVHh"
-        }
-      ],
-      "duration_ms": 302533,
-      "name": "The End",
-      "url": "https://open.spotify.com/track/408Y9eM7N3ZRodHyvxxHyM"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -1331,22 +1331,6 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "love so blind (night tapes)",
-        "url": "https://open.spotify.com/album/5Y6nFYEEHfToj1cXpCd5VT"
-      },
-      "artists": [
-        {
-          "name": "Rosie Carney",
-          "url": "https://open.spotify.com/artist/3Aut8hgiqZSy2qmJluZMU9"
-        }
-      ],
-      "duration_ms": 245714,
-      "name": "love so blind - night tapes",
-      "url": "https://open.spotify.com/track/2Y1WTJudhihzTMydbK49jF"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
         "name": "Dark Sky Reserve",
         "url": "https://open.spotify.com/album/6g6bUo6UVWTOU7AamVvS1m"
       },
@@ -1359,6 +1343,22 @@
       "duration_ms": 173343,
       "name": "Tree-lined Lanes",
       "url": "https://open.spotify.com/track/3eKf0AO16jh53M2IKF3KLR"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
+        "name": "love so blind (night tapes)",
+        "url": "https://open.spotify.com/album/5Y6nFYEEHfToj1cXpCd5VT"
+      },
+      "artists": [
+        {
+          "name": "Rosie Carney",
+          "url": "https://open.spotify.com/artist/3Aut8hgiqZSy2qmJluZMU9"
+        }
+      ],
+      "duration_ms": 245714,
+      "name": "love so blind - night tapes",
+      "url": "https://open.spotify.com/track/2Y1WTJudhihzTMydbK49jF"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -1411,22 +1411,6 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
-        "name": "Time Drifts",
-        "url": "https://open.spotify.com/album/4rySmePDloJBmc1nEYDk61"
-      },
-      "artists": [
-        {
-          "name": "I Am Oak",
-          "url": "https://open.spotify.com/artist/3rkCcFVpbFYCvnNKTT7LUe"
-        }
-      ],
-      "duration_ms": 237635,
-      "name": "Embers",
-      "url": "https://open.spotify.com/track/3QDvbfhuz5KyCbpEava0vw"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
         "name": "An Hour Per Day",
         "url": "https://open.spotify.com/album/32QlWfeGQTrlE5JFR3Teav"
       },
@@ -1439,6 +1423,22 @@
       "duration_ms": 217646,
       "name": "An Hour Per Day",
       "url": "https://open.spotify.com/track/7rBwAUy2w1CPrrIan7r2Rd"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
+        "name": "Time Drifts",
+        "url": "https://open.spotify.com/album/4rySmePDloJBmc1nEYDk61"
+      },
+      "artists": [
+        {
+          "name": "I Am Oak",
+          "url": "https://open.spotify.com/artist/3rkCcFVpbFYCvnNKTT7LUe"
+        }
+      ],
+      "duration_ms": 237635,
+      "name": "Embers",
+      "url": "https://open.spotify.com/track/3QDvbfhuz5KyCbpEava0vw"
     },
     {
       "added_at": "2026-12-07 23:00:39",
@@ -1491,6 +1491,22 @@
     {
       "added_at": "2026-12-07 23:00:39",
       "album": {
+        "name": "More than a warning",
+        "url": "https://open.spotify.com/album/6mDTQhx9rC4e7fnRv9qgOW"
+      },
+      "artists": [
+        {
+          "name": "Amongster",
+          "url": "https://open.spotify.com/artist/6YIKMlerK7c5j109TgfjnK"
+        }
+      ],
+      "duration_ms": 301417,
+      "name": "More than a warning",
+      "url": "https://open.spotify.com/track/2WyoxWAgDvsGzqKOWIhxPv"
+    },
+    {
+      "added_at": "2026-12-07 23:00:39",
+      "album": {
         "name": "Sincerely, Sevens",
         "url": "https://open.spotify.com/album/5v8vQHWZctWcuM6VpuLAFn"
       },
@@ -1519,22 +1535,6 @@
       "duration_ms": 238542,
       "name": "Kaleidoscope Eyes",
       "url": "https://open.spotify.com/track/3RKrbJIppvkKbfqltaSOgo"
-    },
-    {
-      "added_at": "2026-12-07 23:00:39",
-      "album": {
-        "name": "More than a warning",
-        "url": "https://open.spotify.com/album/6mDTQhx9rC4e7fnRv9qgOW"
-      },
-      "artists": [
-        {
-          "name": "Amongster",
-          "url": "https://open.spotify.com/artist/6YIKMlerK7c5j109TgfjnK"
-        }
-      ],
-      "duration_ms": 301417,
-      "name": "More than a warning",
-      "url": "https://open.spotify.com/track/2WyoxWAgDvsGzqKOWIhxPv"
     },
     {
       "added_at": "2026-12-07 23:00:39",

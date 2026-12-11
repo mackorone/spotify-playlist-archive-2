@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 
 > Music that's hard to define, but easy to love\. Cover: Serebii
 
-[Spotify](https://open.spotify.com/user/spotify) - 593,726 likes - 75 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 593,686 likes - 75 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5WTH49Vcnqp.md) - [plain]
 | 74 | [Crab](https://open.spotify.com/track/6v1d0oFmJnq0Md14QjTnAB) | [Pool Girl](https://open.spotify.com/artist/7t7suXYznGBtoP2uCT0Wv2) | [Crab](https://open.spotify.com/album/5ciVjsvsNYHZEkUaNZW75B) | 3:15 |
 | 75 | [Dwell](https://open.spotify.com/track/7qwApTSPhW04EnRwcdGEur) | [Now Always Fades](https://open.spotify.com/artist/7bdXd6MqOWlETFIx0hpPgy), [Olive Kimoto](https://open.spotify.com/artist/2mtgDA3i2MqqAeRw8AGVY6) | [Coalesce](https://open.spotify.com/album/4uNfL1imCBzXVcYpTtN9vC) | 4:34 |
 
-Snapshot ID: `AAAAAO0O9FuZkbPRlsomPr8nyWdWCeSQ`
+Snapshot ID: `AAAAAIGeiXLTBB1XPKqQ32p4rwfSwU+1`

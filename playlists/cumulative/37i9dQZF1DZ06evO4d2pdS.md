@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-96 songs - 4 hr 13 min
+97 songs - 4 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,7 +40,8 @@
 | [Freestyle](https://open.spotify.com/track/7BcMZ714Iv3B3jiKBLyTf5) | [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [In Due Time](https://open.spotify.com/album/3Oond2NSMqKhI5zseoD7Hu) | 1:27 | 2024-05-10 | 2024-07-23 |
 | [From the Bottom](https://open.spotify.com/track/2sjHIIXE36kRK8Mms0LDTw) | [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [In Due Time](https://open.spotify.com/album/3Oond2NSMqKhI5zseoD7Hu) | 1:38 | 2024-05-13 | 2024-07-08 |
 | [FYT \(Fuckin you tonight\)](https://open.spotify.com/track/0tDpmDKQVeoFtXb15iR0sM) | [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [FYT \(Fuckin you tonight\)](https://open.spotify.com/album/3s4MhPooDDud14FpO4zRR6) | 4:14 | 2024-11-20 |  |
-| [Get It Together](https://open.spotify.com/track/51KzcZ351FYyu7x5MQzOZL) | [1TakeTheGreat](https://open.spotify.com/artist/7EkLbjaNuDQFmB5WAyzSWN), [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [Get It Together](https://open.spotify.com/album/45f4FqlTCBQx6Jk4TwAVm3) | 3:20 | 2026-08-21 |  |
+| [Get it together](https://open.spotify.com/track/1wD9QYffIMr9uqg8jIRbJd) | [1TakeTheGreat](https://open.spotify.com/artist/7EkLbjaNuDQFmB5WAyzSWN), [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [Get it together](https://open.spotify.com/album/1ChG9zFdK3pYp2HM1uO80d) | 3:20 | 2026-12-11 |  |
+| [Get It Together](https://open.spotify.com/track/51KzcZ351FYyu7x5MQzOZL) | [1TakeTheGreat](https://open.spotify.com/artist/7EkLbjaNuDQFmB5WAyzSWN), [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [Get It Together](https://open.spotify.com/album/45f4FqlTCBQx6Jk4TwAVm3) | 3:20 | 2026-08-21 | 2026-12-11 |
 | [Get Ratchet](https://open.spotify.com/track/27lIN1WJRpKBfRblsq8D3u) | [Tae The Don](https://open.spotify.com/artist/5ZGmhUNmNDxC2YSPxl3MR5), [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7), [Kash Doll](https://open.spotify.com/artist/3u579Gdap91lMptBSdXTpf) | [Get Ratchet](https://open.spotify.com/album/2uzIUxdNx19ABCbkNedcNp) | 2:21 | 2024-06-22 |  |
 | [Giannis \(feat\. Icewear Vezzo & Peezy\)](https://open.spotify.com/track/4wMsfCTbVOz1UuZTr7Vlcs) | [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7), [Peezy](https://open.spotify.com/artist/6qQcyyo2dCSynZQCCTIWAK), [Icewear Vezzo](https://open.spotify.com/artist/1ZbmerOthZbxz5eR3c9Mn1) | [No Pressure \(Pt\. 2\)](https://open.spotify.com/album/7qFvB2y0azbdCp9j1dyRai) | 3:17 | 2022-10-28 | 2025-10-29 |
 | [Girl friend](https://open.spotify.com/track/4JX2QWZkfaevdrY62MQb04) | [Papa Jay](https://open.spotify.com/artist/18Q9sSUKyTM1CxVBn1s2Wg), [Lakeyah](https://open.spotify.com/artist/77gMBvQ2frbQAPyCeoYGm7) | [It's Papa](https://open.spotify.com/album/53wK6OWLvlkNwt7fYOhX6i) | 3:30 | 2025-08-18 | 2026-11-30 |

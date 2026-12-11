@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaK0O81Xtkis.md) - [plain]
 
 > a little indie, a little pop, soda featuring OK MICKEY
 
-[Spotify](https://open.spotify.com/user/spotify) - 227,316 likes - 50 songs - 2 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 227,299 likes - 50 songs - 2 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaK0O81Xtkis.md) - [plain]
 | 49 | [Miss You Till the Morning](https://open.spotify.com/track/21J2ss4musuN0Q9coFPTKg) | [Emily Burns](https://open.spotify.com/artist/6Gi8ZaXGx8MK79HwzXpuVZ) | [Miss You Till the Morning](https://open.spotify.com/album/2G0WKg14pdkf6NQ3yAYS9s) | 2:55 |
 | 50 | [will you be coming around?](https://open.spotify.com/track/1nsj01MrKqdLb0dVPUqTG2) | [Thomas Day](https://open.spotify.com/artist/5TwUXL3I6RaLckHy8le2Hq) | [will you be coming around?](https://open.spotify.com/album/4K7Uw9hrsjMBsatjmmBXCq) | 2:49 |
 
-Snapshot ID: `AAAAAB117zqF+Cw9TtgDaVbq/gTWns42`
+Snapshot ID: `AAAAAIlorfrJ684CGV9EmoaZVIwcDcgI`

@@ -2,9 +2,9 @@
 
 ### [RADAR Philippines](https://open.spotify.com/playlist/37i9dQZF1DWVp4cWdnm5ws)
 
-> Introducing RADAR Philippines Cast of 2026\. Cover: NEW LORE
+> Introducing RADAR Philippines Cast of 2026\. Cover: Paul N Ballin, Billy Crawford
 
-371 songs - 21 hr 57 min
+373 songs - 22 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,6 +90,7 @@
 | [don't matter](https://open.spotify.com/track/3DAEXv0dhydvWcT7wkXDfG) | [Denise Julia](https://open.spotify.com/artist/3L1qgTsUqavkiygkIKfWJD), [DENȲ](https://open.spotify.com/artist/2Q2uIXpaRSH3Or0oT5nFXR) | [don't matter](https://open.spotify.com/album/0pTBJMDMTj9Mu8JIXz1dnD) | 3:22 | 2024-04-02 | 2025-03-28 |
 | [DON'T WANNA THINK ABOUT U](https://open.spotify.com/track/27AGaNzgfWtygmqQ1zjiEL) | [Clien](https://open.spotify.com/artist/1zCgO4JLvzY9JUYRoUBMqK), [ALLMO$T](https://open.spotify.com/artist/0WleeEe3UurwlNbDGhb5Yz), [Mark Mendez](https://open.spotify.com/artist/35LEv5q2KA07FyZNoRE4FG), [Bolo](https://open.spotify.com/artist/2tNvirxo0YPPpZ6KMnDVaF) | [DON'T WANNA THINK ABOUT U](https://open.spotify.com/album/7CngBsQ3ChbQybleq7hKlF) | 3:48 | 2025-10-06 | 2026-04-07 |
 | [Dream](https://open.spotify.com/track/4nQvPAV3gGFsOMSfQPdOT8) | [dia maté](https://open.spotify.com/artist/4UcpNyDTbuLdGygQNjuXfd) | [Dream](https://open.spotify.com/album/1JsToJpmZ9t5GTJcSladwB) | 2:38 | 2022-03-24 | 2023-04-14 |
+| [DROP IT LOW](https://open.spotify.com/track/0S5KVhQDnBowSutRurNe1O) | [Paul N Ballin](https://open.spotify.com/artist/0Hd8r7OHPwGn4ao1e0PYAu), [Billy Crawford](https://open.spotify.com/artist/43CiK1548VVp2DT95joswS) | [DROP IT LOW](https://open.spotify.com/album/3h2hBDLeGcuoGDxL1K1LIU) | 2:44 | 2026-12-11 |  |
 | [Dulo](https://open.spotify.com/track/25Q92xh5onboBVpiOyFL9X) | [VXON](https://open.spotify.com/artist/03jMNKZ7bfBuHdZUqeJyv7) | [Dulo](https://open.spotify.com/album/21sbZvbtI5Fg2LjJ6AIxRB) | 4:43 | 2023-11-29 | 2024-01-12 |
 | [Ediwag](https://open.spotify.com/track/2XinWhSXtDDgwPKR0cxjjE) | [JERGE](https://open.spotify.com/artist/220RvBKeVFbVEZf3YE2tKC) | [Ediwag](https://open.spotify.com/album/1qUvXmwbKYMLtrDXJ1qmBf) | 4:08 | 2025-05-16 | 2026-04-07 |
 | [Eleven: Eleven](https://open.spotify.com/track/6AIX4p3MIsNw1ESu5UtITG) | [Lesha](https://open.spotify.com/artist/796yJgEbZmYnqJKvWNfeIi) | [3rd Eye](https://open.spotify.com/album/4AD7IVbMSuXMZWES5pZCKg) | 2:22 | 2022-09-29 | 2023-04-14 |
@@ -307,6 +308,7 @@
 | [sining \(feat\. Jay R\)](https://open.spotify.com/track/1imaIe1NEAaWnLF0BY0V6F) | [Dionela](https://open.spotify.com/artist/1chOgh5tgwfiyJ2zhUHwBj), [Jay R](https://open.spotify.com/artist/3z0IVhtuFvt9VYUZGT98PU) | [sining \(feat\. Jay R\)](https://open.spotify.com/album/6dsECFlRFW0X7ZmpjZzI3m) | 3:20 | 2024-06-07 | 2025-10-06 |
 | [Sink](https://open.spotify.com/track/2YgkzkCXMHLUAlCyomymc7) | [ena mori](https://open.spotify.com/artist/5FW3vzEP2gQB3RQRNmR6ON) | [Sink](https://open.spotify.com/album/2n8eGRpSFWWRml7x0g7j2m) | 4:00 | 2025-06-23 | 2026-04-07 |
 | [Slow Burn](https://open.spotify.com/track/4Vc9QBoqlzWzDNEHwwKKTU) | [Illest Morena](https://open.spotify.com/artist/2zRoFfKfqM5jaUysSG9EUI) | [Slow Burn](https://open.spotify.com/album/0Yb4SCZrLJYzxS3muoDYUl) | 2:18 | 2024-04-02 | 2025-03-28 |
+| [Smooth so sexy](https://open.spotify.com/track/30M006BuaQ2ooA6zW92uwK) | [GA Chillerong Ghetto](https://open.spotify.com/artist/3F76U6bJP4xJrxHqB0j8al), [Paul N Ballin](https://open.spotify.com/artist/0Hd8r7OHPwGn4ao1e0PYAu) | [Smooth so sexy](https://open.spotify.com/album/5VO87JA3NlEDaFqPcItTj7) | 2:36 | 2026-12-11 |  |
 | [SOFTIE \(feat\. Nicole Anjela\)](https://open.spotify.com/track/3dExO5BNaY0x25xE1jDiQy) | [Waiian](https://open.spotify.com/artist/3p5RE0gW2l4oFW82SgMv29), [Nicole Anjela](https://open.spotify.com/artist/7n28wsd032oSLlCKsEHDd8) | [BACKSHOTS](https://open.spotify.com/album/07C49ixINtIqUa1VZpVGxT) | 3:48 | 2026-04-06 |  |
 | [Someone New](https://open.spotify.com/track/3pLBPNR3ikdcDW5CP67gHY) | [Paolo Sandejas](https://open.spotify.com/artist/7aerdWadzubpu06Oxysg6R), [Martti Franca](https://open.spotify.com/artist/639kduoUmDR7ISY0QF6WlX) | [Someone New](https://open.spotify.com/album/1hOm07TU9l0hAuqvjKXvUt) | 4:15 | 2023-08-28 | 2024-04-03 |
 | [Soul Ties](https://open.spotify.com/track/6HFrOJItMlIgzlYsXcs6Fu) | [Illest Morena](https://open.spotify.com/artist/2zRoFfKfqM5jaUysSG9EUI) | [Soul Ties](https://open.spotify.com/album/3AM8Ck88yPerwlY7Fvp0oU) | 3:58 | 2023-04-13 | 2024-04-03 |

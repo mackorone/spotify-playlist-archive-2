@@ -1,12 +1,12 @@
 {
   "description": "Canciones directas y banderas al viento. Foto: reybruja",
-  "num_followers": 188678,
+  "num_followers": 188681,
   "original_name": "Rock Barrial",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAKdo1do5TrsHw9ouOQssm2CWnm8v",
+  "snapshot_id": "AAAAAB88npxTSck2YdJRZpv0vEa/S4ru",
   "tracks": [
     {
       "added_at": "2026-04-24 03:01:11",
@@ -1039,8 +1039,8 @@
     {
       "added_at": "2026-04-24 03:01:11",
       "album": {
-        "name": "Mesita del Miravalles",
-        "url": "https://open.spotify.com/album/0XzpwQu58Mfsddh1O405wA"
+        "name": "El disco maldito",
+        "url": "https://open.spotify.com/album/3FFUbuEYfvgPQIR32bLXLN"
       },
       "artists": [
         {
@@ -1048,9 +1048,9 @@
           "url": "https://open.spotify.com/artist/7aDsgRYwyCrJDUT0u1kyUV"
         }
       ],
-      "duration_ms": 203107,
-      "name": "Mesita del Miravalles",
-      "url": "https://open.spotify.com/track/6SmnXXBm7YncpNWmUujfJY"
+      "duration_ms": 231936,
+      "name": "En otra vida",
+      "url": "https://open.spotify.com/track/29lDXSXYcHIbcD6rasVEXO"
     },
     {
       "added_at": "2026-04-24 03:01:11",
@@ -1139,8 +1139,8 @@
     {
       "added_at": "2026-04-24 03:01:11",
       "album": {
-        "name": "El disco maldito",
-        "url": "https://open.spotify.com/album/3FFUbuEYfvgPQIR32bLXLN"
+        "name": "Mesita del Miravalles",
+        "url": "https://open.spotify.com/album/0XzpwQu58Mfsddh1O405wA"
       },
       "artists": [
         {
@@ -1148,9 +1148,9 @@
           "url": "https://open.spotify.com/artist/7aDsgRYwyCrJDUT0u1kyUV"
         }
       ],
-      "duration_ms": 231936,
-      "name": "En otra vida",
-      "url": "https://open.spotify.com/track/29lDXSXYcHIbcD6rasVEXO"
+      "duration_ms": 203107,
+      "name": "Mesita del Miravalles",
+      "url": "https://open.spotify.com/track/6SmnXXBm7YncpNWmUujfJY"
     }
   ],
   "unique_name": "Rock Barrial",

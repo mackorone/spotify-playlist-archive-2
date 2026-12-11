@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u0397 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03c1\u03b1\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae \u03c3\u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03ac \u03c4\u03b7\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Negros Tou Moria, SIDARTA",
+  "description": "\u0397 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03c1\u03b1\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae \u03c3\u03c4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03ac \u03c4\u03b7\u03c2. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Dani Gambino",
   "name": "Hot Greek Rap",
   "tracks": [
     {
@@ -584,6 +584,28 @@
       "duration_ms": 141333,
       "name": "50 CENT",
       "url": "https://open.spotify.com/track/27f62QDRVencjisrZxarp9"
+    },
+    {
+      "album": {
+        "name": "504",
+        "url": "https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD"
+      },
+      "artists": [
+        {
+          "name": "RICTA",
+          "url": "https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN"
+        },
+        {
+          "name": "Yanek",
+          "url": "https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173129,
+      "name": "504",
+      "url": "https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6"
     },
     {
       "album": {
@@ -2150,7 +2172,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211718,
       "name": "AVANTAGE",
       "url": "https://open.spotify.com/track/2px5Fplo9yVFFBqlFKWn74"
@@ -2861,6 +2883,28 @@
     },
     {
       "album": {
+        "name": "BEKOFONIAS",
+        "url": "https://open.spotify.com/album/2ZpKYocXiL931dN7INDhYG"
+      },
+      "artists": [
+        {
+          "name": "DAIMA",
+          "url": "https://open.spotify.com/artist/7r4upKMzJSsSZUrSBSBrwN"
+        },
+        {
+          "name": "JACK",
+          "url": "https://open.spotify.com/artist/1lnEx1FwS23OzDhfsUnLAf"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143866,
+      "name": "BEKOFONIAS",
+      "url": "https://open.spotify.com/track/4pW4iNbH7Rj4H8wwZr1DNC"
+    },
+    {
+      "album": {
         "name": "FOREVER RICH",
         "url": "https://open.spotify.com/album/56g5Gpf9lo2se0EKFKSOS6"
       },
@@ -2974,6 +3018,24 @@
       "duration_ms": 205714,
       "name": "BILLION VIEW",
       "url": "https://open.spotify.com/track/4kWPKMeijVnvEG1OULI0KV"
+    },
+    {
+      "album": {
+        "name": "TERATA KAI ASPIRINES",
+        "url": "https://open.spotify.com/album/3QiUQmUGJ3OibhJgyDVfIO"
+      },
+      "artists": [
+        {
+          "name": "Dani Gambino",
+          "url": "https://open.spotify.com/artist/0JDrljGBQpzIKFIcZ4R1H4"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "BINGO",
+      "url": "https://open.spotify.com/track/4tMqA4GMOmJOeP7i1LdyKl"
     },
     {
       "album": {
@@ -7336,7 +7398,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 133607,
       "name": "Geitonas",
       "url": "https://open.spotify.com/track/4Ee2v1YTC8CIkZ243j9b2f"
@@ -8713,6 +8775,24 @@
     },
     {
       "album": {
+        "name": "Saskepticism Vol. 3",
+        "url": "https://open.spotify.com/album/7w7ALVmTop2rgVSV0RTlQQ"
+      },
+      "artists": [
+        {
+          "name": "Saske",
+          "url": "https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148269,
+      "name": "ICONIC",
+      "url": "https://open.spotify.com/track/4G7mQUJQ28oKAHQu0VJjGl"
+    },
+    {
+      "album": {
         "name": "Ijo",
         "url": "https://open.spotify.com/album/1TKL1sWJrfgY8J8lcVo7f2"
       },
@@ -9422,7 +9502,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 190221,
       "name": "Kapnoi Kai Daimones",
       "url": "https://open.spotify.com/track/7MRFfHxOJ5VErsvdd1wKcD"
@@ -10000,7 +10080,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 144000,
       "name": "KONTAKIES",
       "url": "https://open.spotify.com/track/0oguLG6sMAtzEEzdZU8MoS"
@@ -13380,7 +13460,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 189008,
       "name": "OKEAN 2",
       "url": "https://open.spotify.com/track/1sCuHFqeaB0Sw45kSlJf22"
@@ -14494,7 +14574,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 204688,
       "name": "PARE ME STO ONEIRO",
       "url": "https://open.spotify.com/track/6Sk2IaIh3sgh68Pck8yeJq"
@@ -16569,6 +16649,24 @@
     },
     {
       "album": {
+        "name": "BECAUSE I ALWAYS WIN",
+        "url": "https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz"
+      },
+      "artists": [
+        {
+          "name": "Trannos",
+          "url": "https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141190,
+      "name": "ROULETA",
+      "url": "https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf"
+    },
+    {
+      "album": {
         "name": "ROVER",
         "url": "https://open.spotify.com/album/6Jm5Sy7NEk9P7S0qprsAoJ"
       },
@@ -17404,6 +17502,32 @@
       "duration_ms": 201931,
       "name": "SKG DRILL",
       "url": "https://open.spotify.com/track/3YKFn6I4dDHORAFWCNgvFU"
+    },
+    {
+      "album": {
+        "name": "TERATA KAI ASPIRINES",
+        "url": "https://open.spotify.com/album/3QiUQmUGJ3OibhJgyDVfIO"
+      },
+      "artists": [
+        {
+          "name": "Dani Gambino",
+          "url": "https://open.spotify.com/artist/0JDrljGBQpzIKFIcZ4R1H4"
+        },
+        {
+          "name": "Billie Kark",
+          "url": "https://open.spotify.com/artist/6hDmweft2NBTVSnCPJ5pMc"
+        },
+        {
+          "name": "Th Mark",
+          "url": "https://open.spotify.com/artist/3ll1Oo6EwG4s6xrAapzUVm"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228333,
+      "name": "SKONI STON XRONO",
+      "url": "https://open.spotify.com/track/0KofZrJaRXXMLvsKbnvUPK"
     },
     {
       "album": {
@@ -18648,7 +18772,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169485,
       "name": "THALASSA AKRIVI",
       "url": "https://open.spotify.com/track/4acmCWFp0K23UfX89ZqxR6"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTZeTXqKTge4.md) - [plain]
 
 > Les tracks qui ont marqué la scène rap québ cette année.
 
-[Spotify](https://open.spotify.com/user/spotify) - 89,709 likes - 50 songs - 2 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 89,718 likes - 50 songs - 2 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTZeTXqKTge4.md) - [plain]
 | 49 | [i was gone](https://open.spotify.com/track/4tc63itlGrACm0prjhHD8v) | [Maky Lavender](https://open.spotify.com/artist/7MdVBhgLJFByn0NuiMWwQ6), [David Campana](https://open.spotify.com/artist/0yVnVpHr5djmPUqPtg3efc) | [i was gone](https://open.spotify.com/album/5Rrmr45Yfy9dqttbh5k1ia) | 2:36 |
 | 50 | [Désert](https://open.spotify.com/track/7N2BMfbFIh3e5nPiwpxpC2) | [Ms\. Bella](https://open.spotify.com/artist/75Y3RKposeHizzrQZyg6A7) | [Désert](https://open.spotify.com/album/7anjT08bdrIvsMwmm5XpaV) | 2:40 |
 
-Snapshot ID: `AAAAAJrv4NMetTaABWtlI2QvwXMhHgoe`
+Snapshot ID: `AAAAAJGuFv3RUZaK0RYzcjScWWm+MA6P`

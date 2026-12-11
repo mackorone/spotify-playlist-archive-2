@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQKKZPHGppf.md) - [plain]
 
 > Abbiamo qualcosa da dirti <a href="spotify:watch\-feed:story:1kWkunx9oDddy3Zzb1Lenh">sul rap italiano quest'anno, premi qua</a> 👈 Cover: Madame
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,877 likes - 60 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,905 likes - 60 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYQKKZPHGppf.md) - [plain]
 | 59 | [SPORTLIFE](https://open.spotify.com/track/7l2vPfyoq0ssCGCOA8Af50) | [Nabi](https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd) | [SPORTLIFE](https://open.spotify.com/album/78hhxZVZlrHJV4UxmirBUv) | 3:20 |
 | 60 | [Trama](https://open.spotify.com/track/21gbVv0OpDZNqIYQ6vr4hi) | [R£d](https://open.spotify.com/artist/4hZ6NhyyFrGR6TAnEROtVs) | [Trama](https://open.spotify.com/album/3IDym4wyo6zI9wcbc6oA2S) | 2:10 |
 
-Snapshot ID: `AAAAAFj/Xe+jCXi32Sk8e456QTlAqzID`
+Snapshot ID: `AAAAALlBxqeru2gWbgvyRGQGGhpbPFOV`

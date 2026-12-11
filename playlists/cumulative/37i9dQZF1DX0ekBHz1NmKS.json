@@ -60,7 +60,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 253121,
       "name": "04046",
       "url": "https://open.spotify.com/track/1nsdKj6ksxojKOHkIzUOLC"
@@ -3194,7 +3194,7 @@
       ],
       "date_added": "2026-02-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171040,
       "name": "Bara du \u00e4r d\u00e4r (feat. Von Disco)",
       "url": "https://open.spotify.com/track/3No7Damf9LQeDkxQwW7NmM"
@@ -7759,6 +7759,24 @@
     },
     {
       "album": {
+        "name": "Dennis jag saknar dig",
+        "url": "https://open.spotify.com/album/56gkINo3aP5VqYkl0cZM0R"
+      },
+      "artists": [
+        {
+          "name": "Korslagda",
+          "url": "https://open.spotify.com/artist/7uW0TRg4ie6mixKsuLEuAv"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262899,
+      "name": "Dennis jag saknar dig",
+      "url": "https://open.spotify.com/track/1Zz3d9vrP4BW8EFebHOiqm"
+    },
+    {
+      "album": {
         "name": "des fleurs x stromae",
         "url": "https://open.spotify.com/album/76JZ5dHWdZx91LHr4ztqsB"
       },
@@ -11432,6 +11450,24 @@
       "duration_ms": 157451,
       "name": "Evighet",
       "url": "https://open.spotify.com/track/4cEN3svbqObdDpaZiv9sWP"
+    },
+    {
+      "album": {
+        "name": "Evighetsmaskin",
+        "url": "https://open.spotify.com/album/0U1fdauhba8m9wHvOxmkqF"
+      },
+      "artists": [
+        {
+          "name": "Terra ",
+          "url": "https://open.spotify.com/artist/38KJOj7CCAHBDSLkjczak1"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205722,
+      "name": "Evighetsmaskin",
+      "url": "https://open.spotify.com/track/2u0MoCvxYTD3PGzcWIqG3H"
     },
     {
       "album": {
@@ -25302,7 +25338,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179864,
       "name": "Man kan inte f\u00e5 allting man vill ha",
       "url": "https://open.spotify.com/track/68bQLsZ56HwfesmnQZRoWC"
@@ -39078,6 +39114,24 @@
       "duration_ms": 175595,
       "name": "Tell Me Now Honestly",
       "url": "https://open.spotify.com/track/5zJVtravUVXiPynWGClzml"
+    },
+    {
+      "album": {
+        "name": "Tell Me Why It Hurts",
+        "url": "https://open.spotify.com/album/0aokLgd2mZIWPyksPOXcx6"
+      },
+      "artists": [
+        {
+          "name": "Bligh Walter",
+          "url": "https://open.spotify.com/artist/4cIaJQvkwbHH3apPJAsUBW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161522,
+      "name": "Tell Me Why It Hurts",
+      "url": "https://open.spotify.com/track/7yfKBz2asiOcTkDQfG7Jp4"
     },
     {
       "album": {

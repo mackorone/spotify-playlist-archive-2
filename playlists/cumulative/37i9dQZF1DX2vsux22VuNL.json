@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-27",
-  "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Drik Barbosa",
+  "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Teto",
   "name": "brisa",
   "tracks": [
     {
@@ -1708,7 +1708,7 @@
       ],
       "date_added": "2024-08-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205672,
       "name": "Cairo",
       "url": "https://open.spotify.com/track/6wpqAxnc59HZ4WbdPzLjam"
@@ -7924,7 +7924,7 @@
       ],
       "date_added": "2025-01-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178795,
       "name": "Onda (Cita\u00e7\u00e3o A onda)",
       "url": "https://open.spotify.com/track/629TanzHDvm1G2Z9VQsEgE"
@@ -8040,6 +8040,28 @@
       "duration_ms": 142800,
       "name": "Ora Pois",
       "url": "https://open.spotify.com/track/5zSpPU4hNair2ajJ9b1hTy"
+    },
+    {
+      "album": {
+        "name": "Original",
+        "url": "https://open.spotify.com/album/6133lZKaROrwpZKQBKCUA0"
+      },
+      "artists": [
+        {
+          "name": "Teto",
+          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
+        },
+        {
+          "name": "Raysson Lima",
+          "url": "https://open.spotify.com/artist/4SY4LUnnBWkq97QUChZ1DD"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156631,
+      "name": "Original",
+      "url": "https://open.spotify.com/track/0WKxjCLACnYic29tAci69t"
     },
     {
       "album": {
@@ -8968,6 +8990,36 @@
       "duration_ms": 200892,
       "name": "Pra Pegar Cachu",
       "url": "https://open.spotify.com/track/1sAkWYLlensw7Lgowxs6b4"
+    },
+    {
+      "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "Ryan Fidelis",
+          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
+        },
+        {
+          "name": "Paulo DK",
+          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177600,
+      "name": "Pra Qu\u00ea?",
+      "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
     },
     {
       "album": {

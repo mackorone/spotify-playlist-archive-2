@@ -3128,7 +3128,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185744,
       "name": "Click",
       "url": "https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD"
@@ -3416,7 +3416,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153147,
       "name": "Contra Guns",
       "url": "https://open.spotify.com/track/0DITZCsjVP4T87pmfwJ8BZ"
@@ -4176,7 +4176,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 186178,
       "name": "die 4 u",
       "url": "https://open.spotify.com/track/1vDMIImTRiclzKGljF9Upk"
@@ -5225,6 +5225,24 @@
     },
     {
       "album": {
+        "name": "Every Teardrop Cried",
+        "url": "https://open.spotify.com/album/5XmDUegwL4LKc3rM4s9ZZW"
+      },
+      "artists": [
+        {
+          "name": "The Flaming Lips",
+          "url": "https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233085,
+      "name": "Every Teardrop Cried",
+      "url": "https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1"
+    },
+    {
+      "album": {
         "name": "Everybody Laughs",
         "url": "https://open.spotify.com/album/07UWuNYU2qSx5QMSJsNtkL"
       },
@@ -5711,6 +5729,24 @@
     },
     {
       "album": {
+        "name": "Collage of a Girl",
+        "url": "https://open.spotify.com/album/0kPZDDxe1hYtVJnpNzidBQ"
+      },
+      "artists": [
+        {
+          "name": "Fin Argus",
+          "url": "https://open.spotify.com/artist/1oDUPFTxn5JyS8MxUe9ko4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 315907,
+      "name": "Fireworks",
+      "url": "https://open.spotify.com/track/77mku6zHy3moeAEINTA3ei"
+    },
+    {
+      "album": {
         "name": "Five More Seconds",
         "url": "https://open.spotify.com/album/5dScjnelB84gPAcNj9UX5J"
       },
@@ -5748,6 +5784,24 @@
       "duration_ms": 226578,
       "name": "Flea",
       "url": "https://open.spotify.com/track/28LRSVfLH4wJN8MRsoyr8z"
+    },
+    {
+      "album": {
+        "name": "Last Year in Asia",
+        "url": "https://open.spotify.com/album/48CIE7XBpFMKhq90KuvCWS"
+      },
+      "artists": [
+        {
+          "name": "Past Day",
+          "url": "https://open.spotify.com/artist/2mxowI0Z2cKNUDvI4otdW5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171161,
+      "name": "Flight of Heart",
+      "url": "https://open.spotify.com/track/1AlvvkqOPoTW4hl6HTSBCD"
     },
     {
       "album": {
@@ -6442,7 +6496,7 @@
       ],
       "date_added": "2026-04-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 261747,
       "name": "Going Shopping",
       "url": "https://open.spotify.com/track/4dUOhTTMy4ITIbNQKPKYFP"
@@ -6702,7 +6756,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 126075,
       "name": "Guess That I'm Leaving",
       "url": "https://open.spotify.com/track/2Evtvahgks6But9rqOlGrS"
@@ -7470,7 +7524,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 308493,
       "name": "Human Space Volt",
       "url": "https://open.spotify.com/track/1mwWlMKcoYlVOCXoVTIylN"
@@ -9184,7 +9238,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 188122,
       "name": "LAST CALL (with honestav)",
       "url": "https://open.spotify.com/track/2sywJFFujhxADvx45QU7ty"
@@ -10774,6 +10828,24 @@
       "duration_ms": 131008,
       "name": "Money Shows",
       "url": "https://open.spotify.com/track/7neEyx45EStmfWefGkJwQR"
+    },
+    {
+      "album": {
+        "name": "Monochrome",
+        "url": "https://open.spotify.com/album/1eSRKqXL2sY3uv8dDDtoBk"
+      },
+      "artists": [
+        {
+          "name": "Ella Red",
+          "url": "https://open.spotify.com/artist/1hH4ajSTZKIBhwRymnZi5R"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188571,
+      "name": "Monochrome",
+      "url": "https://open.spotify.com/track/3XsSIaQMYMlTTBZKO3cO3d"
     },
     {
       "album": {
@@ -12433,6 +12505,28 @@
     },
     {
       "album": {
+        "name": "Paradise Rains",
+        "url": "https://open.spotify.com/album/1M809IBjQNGTHtmf4iNU7D"
+      },
+      "artists": [
+        {
+          "name": "Eartheater",
+          "url": "https://open.spotify.com/artist/18ca9d5EU5R1AhVKPR1cm0"
+        },
+        {
+          "name": "Sounds like Paulin",
+          "url": "https://open.spotify.com/artist/72vbzsCIRupAAW4r8MwKPy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195914,
+      "name": "Paradise Rains",
+      "url": "https://open.spotify.com/track/0054qfR1aE2nnIoC9iZj2t"
+    },
+    {
+      "album": {
         "name": "KYO",
         "url": "https://open.spotify.com/album/65CQU7YxtMcU1Jew3OA9R7"
       },
@@ -13324,7 +13418,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214906,
       "name": "Raise The Dead",
       "url": "https://open.spotify.com/track/3LvQdxdHm5llbLtZMw7XQJ"
@@ -14052,7 +14146,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 201533,
       "name": "Scala",
       "url": "https://open.spotify.com/track/1U4lEylsCne4GKNndGv8d8"
@@ -14908,7 +15002,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208290,
       "name": "Solar Flare",
       "url": "https://open.spotify.com/track/73mp9RK1LuSFcDnu1Lk9m4"
@@ -15801,6 +15895,24 @@
     },
     {
       "album": {
+        "name": "Swimmers",
+        "url": "https://open.spotify.com/album/423RMjvE3tNyTGovBIfcvv"
+      },
+      "artists": [
+        {
+          "name": "Racing Mount Pleasant",
+          "url": "https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 278877,
+      "name": "Swimmers",
+      "url": "https://open.spotify.com/track/02eFONg4nRjHnYf0VnfcBc"
+    },
+    {
+      "album": {
         "name": "Sympathy Magic",
         "url": "https://open.spotify.com/album/420amymxJxkmBkTr5ceDYU"
       },
@@ -16500,7 +16612,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 121147,
       "name": "The Living End",
       "url": "https://open.spotify.com/track/0dWf3aKVtIu6dxAHFcWlVu"
@@ -17313,6 +17425,24 @@
     },
     {
       "album": {
+        "name": "Tongue Tied, Mouth Shut",
+        "url": "https://open.spotify.com/album/4cq6bCAwz80ypUZYG6JsIh"
+      },
+      "artists": [
+        {
+          "name": "Devvy Dub",
+          "url": "https://open.spotify.com/artist/4UndKhphjAjPRF7e6j95V0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156440,
+      "name": "Tongue Tied, Mouth Shut",
+      "url": "https://open.spotify.com/track/1awwmlVllL36B5UHYCBjDy"
+    },
+    {
+      "album": {
         "name": "Tonight",
         "url": "https://open.spotify.com/album/0aUGNGmARJe9Ch2MGybD7L"
       },
@@ -18010,7 +18140,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 186662,
       "name": "Vinegar",
       "url": "https://open.spotify.com/track/6Mi8DfWuxbQMLECvPv9EVm"

@@ -4335,6 +4335,24 @@
     },
     {
       "album": {
+        "name": "PERFECT STORM (SOOBIN Ver.)",
+        "url": "https://open.spotify.com/album/7xUMyAMHJmiMVMHhyO1CZv"
+      },
+      "artists": [
+        {
+          "name": "TOMORROW X TOGETHER",
+          "url": "https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147000,
+      "name": "Touch the Sky",
+      "url": "https://open.spotify.com/track/4iqVnkjtiH2OUGWqOSxiQs"
+    },
+    {
+      "album": {
         "name": "Try",
         "url": "https://open.spotify.com/album/6GPLPBLhIg3iluCRV84Pyj"
       },

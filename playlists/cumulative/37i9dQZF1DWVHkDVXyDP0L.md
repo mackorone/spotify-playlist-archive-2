@@ -2,9 +2,9 @@
 
 ### [Local Noise](https://open.spotify.com/playlist/37i9dQZF1DWVHkDVXyDP0L)
 
-> New and local indie noise\. Cover: West Thebarton
+> New and local indie noise\. Cover: Mac The Knife
 
-1,245 songs - 2 day 21 hr 59 min
+1,247 songs - 2 day 22 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@
 | [BALCONY](https://open.spotify.com/track/1FqQNvS76qtUAwj3aore7f) | [Teen Jesus and the Jean Teasers](https://open.spotify.com/artist/3KrgUUwoRQ6OQp4IOmqnSF) | [BALCONY](https://open.spotify.com/album/0OwTqwcUlQbjVMKe7FvLof) | 3:25 | 2025-04-24 | 2025-07-25 |
 | [Ballad of the GOATs \(feat\. Kobie Dee\)](https://open.spotify.com/track/46NkDGw7sGjmsB5iZNETmn) | [Briggs](https://open.spotify.com/artist/7w4WTXFJlYzm8Zv90ilzfu), [Kobie Dee](https://open.spotify.com/artist/3hjzcsAgsPSXyF6zuAM4tO) | [Ballad of the GOATs \(feat\. Kobie Dee\)](https://open.spotify.com/album/63LdvMDMhukY12xq1z3FQ4) | 2:30 | 2024-09-26 | 2024-11-29 |
 | [BATH WATER](https://open.spotify.com/track/0ZjK3E7iStZSYjVZ0rKKMW) | [Teen Jesus and the Jean Teasers](https://open.spotify.com/artist/3KrgUUwoRQ6OQp4IOmqnSF) | [BATH WATER](https://open.spotify.com/album/3g2iiKMvkwdNr5WN57fTJH) | 2:29 | 2026-04-02 | 2026-06-26 |
-| [Batteries](https://open.spotify.com/track/7KtZDFSgmnkjIQ1rR89DZs) | [The Gnomes](https://open.spotify.com/artist/1Ax3BC6GoOGjSw2ipoi6P6) | [Batteries](https://open.spotify.com/album/5X2jlCCDBkW6N1qR6Bo7og) | 4:02 | 2026-10-08 |  |
+| [Batteries](https://open.spotify.com/track/7KtZDFSgmnkjIQ1rR89DZs) | [The Gnomes](https://open.spotify.com/artist/1Ax3BC6GoOGjSw2ipoi6P6) | [Batteries](https://open.spotify.com/album/5X2jlCCDBkW6N1qR6Bo7og) | 4:02 | 2026-10-08 | 2026-12-11 |
 | [Beast Of You](https://open.spotify.com/track/2uflCDlWs8f4BsdeZbW44K) | [Civic Video](https://open.spotify.com/artist/4LqvJqOgRVKAnZVI77gxaY) | [Beast Of You](https://open.spotify.com/album/2HEdIKK7hSCwn3lFWxZzAe) | 4:12 | 2024-11-07 | 2025-01-10 |
 | [Beat To Beat](https://open.spotify.com/track/4UFcCjyoEA6mGXDsur7UOD) | [Gut Health](https://open.spotify.com/artist/0WKHQ3a24pKDB991wqLjMU) | [Beat To Beat](https://open.spotify.com/album/2xzitXIQ7x8HqVfNvnzfLi) | 4:16 | 2025-08-28 | 2025-12-12 |
 | [Beautiful Country](https://open.spotify.com/track/1W1hUUuDko94HVziWmaLUh) | [William Crighton](https://open.spotify.com/artist/4EVBuMQ6XVgxeqWKH09dBM) | [Beautiful Country](https://open.spotify.com/album/0FxmyJliJRVYem01DaFhdJ) | 4:07 | 2026-02-05 | 2026-04-24 |
@@ -537,7 +537,7 @@
 | [I Need Your Connection](https://open.spotify.com/track/59qourBUJmUNiG7n4YLfyG) | [EGOISM](https://open.spotify.com/artist/6bTkIQfvR8nlRCHLAvbfOD) | [I Need Your Connection](https://open.spotify.com/album/6EXUFuDnlopKyDk1vfkvQ5) | 3:57 | 2026-11-26 |  |
 | [I Only Trust Rock n Roll](https://open.spotify.com/track/5VoHoMJWXHDEx4PRs8KMmf) | [The Living End](https://open.spotify.com/artist/3ExT45ORJ8pT516HRZbr7G) | [I Only Trust Rock n Roll](https://open.spotify.com/album/4J286a65RzW5W8JUZiP4MO) | 3:49 | 2025-07-24 | 2025-08-22 |
 | [I Speak Tongues](https://open.spotify.com/track/4NMeVS4orsFiYmqdymTqmI) | [Battlesnake](https://open.spotify.com/artist/2jrvVsbr886ElfLO355U3y) | [The Rise And Demise Of The Motorsteeple](https://open.spotify.com/album/5QnlEDIm8fpjedgjvYBXxM) | 3:11 | 2024-06-20 | 2024-07-12 |
-| [i wanna \(feat\. Cat & Calmell\)](https://open.spotify.com/track/1h1uqphhKXQQfafA2hKyzy) | [REDD.](https://open.spotify.com/artist/57P5LrPq0ndI2MXkwVeDa9), [Cat & Calmell](https://open.spotify.com/artist/0SaaipFXHYbYDLDB6atAoR) | [i wanna \(feat\. Cat & Calmell\)](https://open.spotify.com/album/3MDLZIUel6QRneXgHS6NBv) | 2:52 | 2026-10-08 |  |
+| [i wanna \(feat\. Cat & Calmell\)](https://open.spotify.com/track/1h1uqphhKXQQfafA2hKyzy) | [REDD.](https://open.spotify.com/artist/57P5LrPq0ndI2MXkwVeDa9), [Cat & Calmell](https://open.spotify.com/artist/0SaaipFXHYbYDLDB6atAoR) | [i wanna \(feat\. Cat & Calmell\)](https://open.spotify.com/album/3MDLZIUel6QRneXgHS6NBv) | 2:52 | 2026-10-08 | 2026-12-11 |
 | [I Want More Life](https://open.spotify.com/track/0Vukf9wQ1S4WPxmc1K3ii2) | [Chutney](https://open.spotify.com/artist/0x6G9fepCzjn26EtxocZDQ) | [I Want More Life](https://open.spotify.com/album/7zumMYeCe6JsxOMxvtAUOf) | 4:09 | 2024-11-07 | 2025-01-31 |
 | [I Wish I Never Loved You](https://open.spotify.com/track/349kMKxDtv5bkXPoWQTi4S) | [Le Shiv](https://open.spotify.com/artist/5G1xjxkXFx4zouU8Mr9Ua6) | [I Wish I Never Loved You](https://open.spotify.com/album/51JOrvXnoXJHBNBgHlntJA) | 3:43 | 2024-08-01 | 2024-11-08 |
 | [I'll Do Fine](https://open.spotify.com/track/2MsKw1OgPR2pUvOdk5Do9K) | [Le Shiv](https://open.spotify.com/artist/5G1xjxkXFx4zouU8Mr9Ua6) | [I'll Do Fine](https://open.spotify.com/album/3l0JZoFGiDx5t08IgRHrll) | 3:10 | 2025-11-13 | 2026-03-06 |
@@ -656,6 +656,7 @@
 | [Love Me America](https://open.spotify.com/track/3EAcyL3yq5MLnzFegseJkz) | [The Rubens](https://open.spotify.com/artist/2hrWpLNoJcs1EnWSXvB6JI) | [Love Me America](https://open.spotify.com/album/2TeHpiHgz3e5YeKJXTE4NO) | 4:02 | 2026-08-13 | 2026-10-16 |
 | [Love That Takes You Up](https://open.spotify.com/track/0zBmEE0ruiNSs1JEXUKl3I) | [Nice Biscuit](https://open.spotify.com/artist/1HDNxhUcc8y6JukY45KHyv) | [Love That Takes You Up](https://open.spotify.com/album/1MOmGID19PXLZxMaNLwvNV) | 4:55 | 2024-09-09 | 2024-10-18 |
 | [Love The Bomb](https://open.spotify.com/track/1MScK6KZgMcPdS37aViQot) | [Loitering](https://open.spotify.com/artist/281b5GOnHUyUn94ZpIaI0v) | [Baby Steps](https://open.spotify.com/album/7FfmM98GYvP02o4G7ZU03v) | 2:45 | 2024-11-28 | 2025-01-17 |
+| [Low](https://open.spotify.com/track/3lmtX9nNH84S9XJtqTuQhK) | [Coast Arcade](https://open.spotify.com/artist/1QfAgtBvfQQTNZjqSGyTEC) | [Low](https://open.spotify.com/album/5opRmK2aaPe00TE8AJKC47) | 3:55 | 2026-12-10 |  |
 | [Low](https://open.spotify.com/track/1IyygCYXb4iRXBOSejGurP) | [LATE 90s](https://open.spotify.com/artist/6nm6POBqf0Jt9TDorqIrAJ) | [Low](https://open.spotify.com/album/2h3x9R0NvULXs528yOoalc) | 3:57 | 2025-08-28 | 2025-11-14 |
 | [Lowlife](https://open.spotify.com/track/1SleOZVjERXfxVqmMxFcEj) | [Rum Jungle](https://open.spotify.com/artist/2xQ0QRK08xh3WWBf2RKpsm) | [Lowlife](https://open.spotify.com/album/26YuWRcu2mzfOtqAilwcIv) | 3:12 | 2026-04-02 | 2026-07-10 |
 | [LUCID](https://open.spotify.com/track/7ooMncS9qdQYXqx8RcAnKG) | [Stand Atlantic](https://open.spotify.com/artist/1W2Fv4YUnjC8hx2qQd6fGh) | [LUCID](https://open.spotify.com/album/2DHbmHGVb5BsfQUcsmlogL) | 3:08 | 2026-07-16 | 2026-09-25 |
@@ -1026,6 +1027,7 @@
 | [Stiletto](https://open.spotify.com/track/4NVUat14Xk5CiaCzR41ijf) | [Gut Health](https://open.spotify.com/artist/0WKHQ3a24pKDB991wqLjMU) | [Stiletto](https://open.spotify.com/album/0Tqg0XmIsN2kcWLWGKHI0M) | 7:21 | 2024-08-29 | 2024-10-11 |
 | [Still Breathing](https://open.spotify.com/track/3VxC1JwAMLkKiTKHIT9mH6) | [Joan & the Giants](https://open.spotify.com/artist/3qO9p8T3FpAu5OhHV5P0G4) | [Still Breathing](https://open.spotify.com/album/5ovpzDuX68AR4h0nBvEkKh) | 4:00 | 2025-02-27 | 2025-05-02 |
 | [Still Here](https://open.spotify.com/track/3RCGt2PEinMbwRHWURigBg) | [Sylvia](https://open.spotify.com/artist/27sPn8JZjKginoMUuztQUi) | [EP II](https://open.spotify.com/album/5lgEgYQ148dbs1aTydpkp2) | 2:29 | 2024-06-20 | 2024-08-09 |
+| [Still Point in a Turning World](https://open.spotify.com/track/6P87vfyOfdnjm4FXORpJAd) | [Mac The Knife](https://open.spotify.com/artist/3EH6Un3g3K7KwvfOVygIMb) | [Still Point in a Turning World](https://open.spotify.com/album/0OeLCBxyePTGG8CvGP7NIo) | 3:57 | 2026-12-10 |  |
 | [Stole My Heart](https://open.spotify.com/track/76dZlw6UP4oah97hHpAz8g) | [Tim Minchin](https://open.spotify.com/artist/4adgHnoK84DgtLot2jxrp2) | [Stole My Heart](https://open.spotify.com/album/5IRO8QDW1a1XVybUHa4iIw) | 2:33 | 2026-11-26 |  |
 | [Stop Destroying the Things You Love](https://open.spotify.com/track/1YC4G9Hc6v2Ec0Cmz2FTRw) | [sunbleached](https://open.spotify.com/artist/0zZcSBiteXZuym6ObZ3ZmP) | [Stop Destroying the Things You Love](https://open.spotify.com/album/6AuiciZnUYqDD5AbOaJjJc) | 3:47 | 2026-09-17 | 2026-11-20 |
 | [Straight Line Was A Lie](https://open.spotify.com/track/2cZaZRwbtf5aZXtJC43tx4) | [The Beths](https://open.spotify.com/artist/7DjwIxbe8kpw4pqnzAMoin) | [Straight Line Was A Lie](https://open.spotify.com/album/30Byf6kLkgZ3B2lp739Hlo) | 4:04 | 2025-08-28 | 2025-11-28 |

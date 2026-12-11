@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vYju3i0lNX.md) - [plain]
 
 > Mellow jazz for focus or unwinding.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,076,476 likes - 209 songs - 11 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,076,571 likes - 209 songs - 11 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -218,4 +218,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2vYju3i0lNX.md) - [plain]
 | 208 | [When We Used to Dance](https://open.spotify.com/track/5Id5aycj6xfkbsFnPPkGpM) | [Andy Goodman](https://open.spotify.com/artist/2zsZdG7rQdh5YDhxCSeVJi) | [When We Used to Dance](https://open.spotify.com/album/5n7kAGhnRuq6125wXayPR4) | 3:09 |
 | 209 | [Autumnal Ashes](https://open.spotify.com/track/7ehKsGUV1lmTQRFwLSHrrI) | [Eric Merlino](https://open.spotify.com/artist/1vL7K80AJZnr8Y10olI96q) | [Autumnal Ashes](https://open.spotify.com/album/2Hu8xZpyBUK8jYLvzQtetJ) | 3:56 |
 
-Snapshot ID: `AAAAANzHxEA5cIzRwJJAGZW+iP6l9IG9`
+Snapshot ID: `AAAAAKFwyB7Cd7iinDBMrjZADLU/PaI2`

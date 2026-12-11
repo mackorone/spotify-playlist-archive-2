@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9hThfji1Q6J.md) - [plain]
 
 > 2026年に海外で聴かれた日本の楽曲ランキング。Check out the top 50 tracks from Japanese artists, streamed globally in 2026! cover: King Gnu
 
-[Spotify](https://open.spotify.com/user/spotify) - 14,928 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 14,933 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9hThfji1Q6J.md) - [plain]
 | 49 | [ピースサイン \- Peace Sign](https://open.spotify.com/track/364JzOajs76bJymjHm3sVY) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [BOOTLEG](https://open.spotify.com/album/1mvoieMR8Dwiy7S052ihoC) | 3:58 |
 | 50 | [ReawakeR \(feat\. Felix of Stray Kids\)](https://open.spotify.com/track/5X9m0s5foWgePlu3c3FQ84) | [LiSA](https://open.spotify.com/artist/0blbVefuxOGltDBa00dspv), [Felix of Stray Kids](https://open.spotify.com/artist/3GzQpuyVjfJa369w7g4V2r) | [LACE UP](https://open.spotify.com/album/1pQSHHdneb1dWfV8RRRIeA) | 3:05 |
 
-Snapshot ID: `AAAAAFnTHHVQuK8kniV7IB3Q7pDRBhQZ`
+Snapshot ID: `AAAAAPfQnfD6gjTpDnTTIXmr4pKbXr9t`

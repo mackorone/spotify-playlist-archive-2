@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdD040nrEzxm.md) - [plain]
 
 > Our editor’s picks for best African songs of 2026.<br/> Cover: TxC
 
-[Spotify](https://open.spotify.com/user/spotify) - 90,931 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 90,932 likes - 50 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdD040nrEzxm.md) - [plain]
 | 49 | [AYAYAAH](https://open.spotify.com/track/4djtaLyWD0PPaONvLc6bmY) | [ELEMENT EleéeH](https://open.spotify.com/artist/1YtfiLJ8nbB9hKlD4QpPMU), [Joshua Baraka](https://open.spotify.com/artist/3sjmAVaeka80SCvK69bedW), [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X) | [AYAYAAH](https://open.spotify.com/album/5MTdSoEqlQJq5GTwsMhyZ5) | 3:22 |
 | 50 | [Uze Wazi](https://open.spotify.com/track/3GYiqvumhNGXCSV1OPe8H8) | [Jabulile Majola](https://open.spotify.com/artist/7hGWdecNt4fPrcIEAVf3AF), [Lia Butler](https://open.spotify.com/artist/5OKv9ZYvL5vY2slfYqRYYG) | [Ipasi](https://open.spotify.com/album/3yUNhSSh2NVxnJr3ZbiA5o) | 4:22 |
 
-Snapshot ID: `AAAAAObi1RBZJJL4WYY3uFPlZS9Q9TB5`
+Snapshot ID: `AAAAAOTXrNIR4lhWbUpt9yP+q34Jt4Ha`

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "Only the hottest South African rap. \nCover: Thato Saul",
+  "description": "Only the hottest South African rap. \nCover: Sastii",
   "name": "Mzansi Raps",
   "tracks": [
     {
@@ -4411,6 +4411,24 @@
     },
     {
       "album": {
+        "name": "FIRST YEAR BEING RICH",
+        "url": "https://open.spotify.com/album/6mHv7gTV77A9PtpVd3l7UG"
+      },
+      "artists": [
+        {
+          "name": "K1llbrady",
+          "url": "https://open.spotify.com/artist/3sQxTONLeFDlnXKCbOKuPv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261381,
+      "name": "Celebrity Issues",
+      "url": "https://open.spotify.com/track/6n1mic6ovs8VDLDFeAY2Ge"
+    },
+    {
+      "album": {
         "name": "Changed",
         "url": "https://open.spotify.com/album/32oGJP8KwLlbyPYp06ZEa9"
       },
@@ -7073,6 +7091,28 @@
     },
     {
       "album": {
+        "name": "Fashion Killa",
+        "url": "https://open.spotify.com/album/1btYCrwImHZTWh2UNe3O5e"
+      },
+      "artists": [
+        {
+          "name": "Sastii",
+          "url": "https://open.spotify.com/artist/32Mj58IRbLXY5O8uj2O0Ml"
+        },
+        {
+          "name": "jaykatana",
+          "url": "https://open.spotify.com/artist/0LTpOj4R3IrWZAkwKqHqLj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222857,
+      "name": "Fashion Killa",
+      "url": "https://open.spotify.com/track/4z4iW4oOAcZFoRs1HFLbRM"
+    },
+    {
+      "album": {
         "name": "Fast Lane",
         "url": "https://open.spotify.com/album/0rx9einNKykZUWhkFd5tOi"
       },
@@ -7410,7 +7450,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 122879,
       "name": "for my dawgs",
       "url": "https://open.spotify.com/track/3sMKZMUWOc8F5U4vAcTWfr"
@@ -17256,7 +17296,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180927,
       "name": "Phumela",
       "url": "https://open.spotify.com/track/79NgcjZWpsLm7HCtKsIXIl"

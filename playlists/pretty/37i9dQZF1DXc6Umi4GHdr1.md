@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc6Umi4GHdr1.md) - [plain]
 
 > Acoustic instrumental guitar to help focus the mind and concentrate on the task at hand.
 
-[Spotify](https://open.spotify.com/user/spotify) - 305,573 likes - 103 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 305,563 likes - 103 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,15 +12,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc6Umi4GHdr1.md) - [plain]
 | 2 | [In Time's Wake](https://open.spotify.com/track/6RV00RZtUQGMrJfIV44aH3) | [Val Monroe](https://open.spotify.com/artist/3R4gAfhxiN6cGlyueGErFo) | [In Time's Wake](https://open.spotify.com/album/53WgH7jOcfo0TKrX0iE8XZ) | 2:30 |
 | 3 | [Present in Time](https://open.spotify.com/track/39vFCMEPxWlD0HBts4fKRp) | [Enzo Costa](https://open.spotify.com/artist/08bZKTxSPaQAvmzc5YvDAQ) | [Present in Time](https://open.spotify.com/album/3oNoDzhVK91lRjBQOifgXW) | 2:29 |
 | 4 | [Field](https://open.spotify.com/track/4LrY7WhlwMyEl6dY03ckGP) | [David Sereno](https://open.spotify.com/artist/25j4WPpCFt8QQUnb7TmREb) | [Field](https://open.spotify.com/album/4diUNRlr7IBAx9TiL9EKjl) | 2:17 |
-| 5 | [Neon Waltz](https://open.spotify.com/track/6UhsI5uBwLdIAzMKHJ0etV) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Neon Waltz](https://open.spotify.com/album/1xNPIbnJdtlvBTmatV3Oy4) | 2:31 |
-| 6 | [Vitral](https://open.spotify.com/track/37PTKBLRzqUSXLW3e05Zuf) | [Armand Beck](https://open.spotify.com/artist/2XPkhhGa0J9qSSTtJU0GEa) | [Vitral](https://open.spotify.com/album/04JXDkUvyzG0vSCXf5BK6k) | 2:45 |
-| 7 | [Albatroz](https://open.spotify.com/track/6pkOGtH05w1pZh7oF7l7rA) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Albatroz](https://open.spotify.com/album/5erw9xZgmumf9gY3BuDpDb) | 2:41 |
-| 8 | [Returning](https://open.spotify.com/track/5bYMU5BA6M6Gi3wzXHtCjR) | [Matthew Kaff](https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk) | [Returning](https://open.spotify.com/album/2a96n4n8Zi0ntxC5SChwac) | 2:27 |
-| 9 | [Resolve](https://open.spotify.com/track/6YKeEQOMBRxrv9kY5A4pON) | [Pavel Bittová](https://open.spotify.com/artist/6XfO8fz3xbhOyC53SuSiQ9) | [Resolve](https://open.spotify.com/album/7CFTnTVuiu6Bz3iupotMsN) | 2:40 |
-| 10 | [Before The Water Rises](https://open.spotify.com/track/6Vlo05BBMttzQbfbvFReKa) | [Blythe Davidson](https://open.spotify.com/artist/0mVoFjwABzQkARh5w2hUBg) | [Before The Water Rises](https://open.spotify.com/album/0DbT5d0jg9rFr3w9yNuEuK) | 2:19 |
-| 11 | [The Mural](https://open.spotify.com/track/5M9bPsknT89l9tVjCh8kSI) | [Sven Simons](https://open.spotify.com/artist/6OaZTQIF7xhBOSNSj3D1PU) | [The Mural](https://open.spotify.com/album/0oCHjXHrYiPoVLjHYnum88) | 2:08 |
-| 12 | [Haze](https://open.spotify.com/track/4UPMz9K7zjY8THQ5MPBUEA) | [Finlep](https://open.spotify.com/artist/1CIIFCOCvjPkzlNRxw0XNp) | [Haze](https://open.spotify.com/album/3GHDOyyxzgRtxuLMex0l4I) | 3:08 |
-| 13 | [Desiduous Forest](https://open.spotify.com/track/3G7Ku8bRYbkkVhdm8TcnUa) | [Jonah Heather](https://open.spotify.com/artist/1wPjGpHJKKk8Nkd6fYLZMD) | [Desiduous Forest](https://open.spotify.com/album/3akGIFQqqRuyvJKgTkeIGg) | 2:19 |
+| 5 | [Desiduous Forest](https://open.spotify.com/track/3G7Ku8bRYbkkVhdm8TcnUa) | [Jonah Heather](https://open.spotify.com/artist/1wPjGpHJKKk8Nkd6fYLZMD) | [Desiduous Forest](https://open.spotify.com/album/3akGIFQqqRuyvJKgTkeIGg) | 2:19 |
+| 6 | [Neon Waltz](https://open.spotify.com/track/6UhsI5uBwLdIAzMKHJ0etV) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Neon Waltz](https://open.spotify.com/album/1xNPIbnJdtlvBTmatV3Oy4) | 2:31 |
+| 7 | [Vitral](https://open.spotify.com/track/37PTKBLRzqUSXLW3e05Zuf) | [Armand Beck](https://open.spotify.com/artist/2XPkhhGa0J9qSSTtJU0GEa) | [Vitral](https://open.spotify.com/album/04JXDkUvyzG0vSCXf5BK6k) | 2:45 |
+| 8 | [Albatroz](https://open.spotify.com/track/6pkOGtH05w1pZh7oF7l7rA) | [Toni Barella](https://open.spotify.com/artist/4SG1RjKd3TiXxwZ36G6tut) | [Albatroz](https://open.spotify.com/album/5erw9xZgmumf9gY3BuDpDb) | 2:41 |
+| 9 | [Returning](https://open.spotify.com/track/5bYMU5BA6M6Gi3wzXHtCjR) | [Matthew Kaff](https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk) | [Returning](https://open.spotify.com/album/2a96n4n8Zi0ntxC5SChwac) | 2:27 |
+| 10 | [Resolve](https://open.spotify.com/track/6YKeEQOMBRxrv9kY5A4pON) | [Pavel Bittová](https://open.spotify.com/artist/6XfO8fz3xbhOyC53SuSiQ9) | [Resolve](https://open.spotify.com/album/7CFTnTVuiu6Bz3iupotMsN) | 2:40 |
+| 11 | [Before The Water Rises](https://open.spotify.com/track/6Vlo05BBMttzQbfbvFReKa) | [Blythe Davidson](https://open.spotify.com/artist/0mVoFjwABzQkARh5w2hUBg) | [Before The Water Rises](https://open.spotify.com/album/0DbT5d0jg9rFr3w9yNuEuK) | 2:19 |
+| 12 | [The Mural](https://open.spotify.com/track/5M9bPsknT89l9tVjCh8kSI) | [Sven Simons](https://open.spotify.com/artist/6OaZTQIF7xhBOSNSj3D1PU) | [The Mural](https://open.spotify.com/album/0oCHjXHrYiPoVLjHYnum88) | 2:08 |
+| 13 | [Haze](https://open.spotify.com/track/4UPMz9K7zjY8THQ5MPBUEA) | [Finlep](https://open.spotify.com/artist/1CIIFCOCvjPkzlNRxw0XNp) | [Haze](https://open.spotify.com/album/3GHDOyyxzgRtxuLMex0l4I) | 3:08 |
 | 14 | [Nordic Glow](https://open.spotify.com/track/58yhvahn8dxalqdlfUjOjR) | [Sam Stone](https://open.spotify.com/artist/0Ostoo9TfYaBuDd5QdHz28) | [Nordic Glow](https://open.spotify.com/album/28BWSUfI8JyxRF1ekYu1rX) | 2:17 |
 | 15 | [Without Words](https://open.spotify.com/track/0BY6iUCS3WH6pUJTsO8V1i) | [Camilo Branca](https://open.spotify.com/artist/2jH6TryZOIvoPpQqb1hRmc) | [Without Words](https://open.spotify.com/album/1VKQy9fWAw8XgbuUgL3zE2) | 2:36 |
 | 16 | [Fiora Notturna](https://open.spotify.com/track/0fCuGlhzbEtKEvBBu9wcIV) | [Caylee Luna](https://open.spotify.com/artist/6gEGHbKHwwG0aslwsdWKL8) | [Fiora Notturna](https://open.spotify.com/album/4vlNde9zWcbXfvlRgzLWS3) | 3:08 |
@@ -112,4 +112,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc6Umi4GHdr1.md) - [plain]
 | 102 | [The Dust Settles](https://open.spotify.com/track/0EVXNRFGjdC9xap72VhV7C) | [Andrei Smirnova](https://open.spotify.com/artist/6wLqG3xZFWS0M5pFimbbyr) | [The Dust Settles](https://open.spotify.com/album/06u42yAuNFUuzO2CLrJWCh) | 2:27 |
 | 103 | [Welcome Another Morning](https://open.spotify.com/track/5sGlEWMqEvNwKQZWUbsGDc) | [R.B James](https://open.spotify.com/artist/2DUG73DKY1Km2VX1J866f1) | [Welcome Another Morning](https://open.spotify.com/album/60wQBZH2QIzedGgphfwBTj) | 3:04 |
 
-Snapshot ID: `AAAAAAez2qvzJmFLB0MKeiNvACWgfYQr`
+Snapshot ID: `AAAAAEk8Ku65dr/KlZhYMDZY+jH8HfSa`

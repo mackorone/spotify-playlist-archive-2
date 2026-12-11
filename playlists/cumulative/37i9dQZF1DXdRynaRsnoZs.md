@@ -4,7 +4,7 @@
 
 > Gentle instrumental versions of holiday classics to help your little one relax when Christmas excitement is in full swing.
 
-127 songs - 4 hr 52 min
+129 songs - 4 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,13 +78,15 @@
 | [Jingle Bells](https://open.spotify.com/track/14gnIb4UfQhrhnU7Wht94p) | [Tom Blund](https://open.spotify.com/artist/715D4M785npyWgVKLgtXdX) | [Jingle Bells](https://open.spotify.com/album/52Bg9Trlc6ruhgaJ0I65AS) | 2:48 | 2022-10-24 | 2026-11-20 |
 | [Jolly Old Saint Nicholas](https://open.spotify.com/track/5HcE6dI9hOcjG0t1ZqKjyK) | [Limelight Glow](https://open.spotify.com/artist/24tFl1Ahli94KF2N76dCEy) | [Winter Songs, Vol\. 2](https://open.spotify.com/album/7jLZwWbXt1vis9OzlWN1qM) | 1:46 | 2022-12-23 |  |
 | [Joy To The World](https://open.spotify.com/track/23CDgb2xHfuKlWDaFbrnoR) | [Baby Sleep Music](https://open.spotify.com/artist/6a1uY4qTyJ5hXs0eOxRQnL), [Monarch Baby Lullaby Institute](https://open.spotify.com/artist/78xDLQc4yprjfXlrEXkEYQ), [Christmas Music Lullabies](https://open.spotify.com/artist/0cob7zfjKrTWDDqKQaJKXz) | [Christmas Baby: Christmas Music,Christmas Carols, Holiday Music, Baby Lullabies & Baby Lullaby Music](https://open.spotify.com/album/6lodGpWBpMc6JO6nEpqxIN) | 2:07 | 2021-12-22 | 2022-10-15 |
-| [Joy to the World](https://open.spotify.com/track/1ZWIyUI8An10AbGznyAJS5) | [Universe Mind](https://open.spotify.com/artist/2awxN1MZogaVe4XxP4NNjG) | [Christmas Lullabies](https://open.spotify.com/album/5gcFtGz8MFUST69lxrvVol) | 1:48 | 2022-12-16 |  |
+| [Joy to the World](https://open.spotify.com/track/4NkY3cpSEQjmskUMNlBCOM) | [Solmara](https://open.spotify.com/artist/1GlYKDaukTL42TtNT3n4PF) | [Joy to the World](https://open.spotify.com/album/7yEeJIQBuNTN2mKtXHxhbZ) | 1:48 | 2026-12-11 |  |
+| [Joy to the World](https://open.spotify.com/track/1ZWIyUI8An10AbGznyAJS5) | [Universe Mind](https://open.spotify.com/artist/2awxN1MZogaVe4XxP4NNjG) | [Christmas Lullabies](https://open.spotify.com/album/5gcFtGz8MFUST69lxrvVol) | 1:48 | 2022-12-16 | 2026-12-11 |
 | [Joy to the World \(Instrumental\)](https://open.spotify.com/track/2XG2tfepUFV6ujKSLFmL7u) | [Rockabye Lullaby](https://open.spotify.com/artist/3y0d6ljlxup7X9hZKSdKbr) | [Christmas Lullabies Vol 3](https://open.spotify.com/album/17kPYRSo1D9KTGZy4fKB7n) | 3:56 | 2021-12-22 | 2022-12-17 |
 | [Let It Snow Let It Snow Let It Snow](https://open.spotify.com/track/15a8V1kcwfqimlHRe5n6Yl) | [Universe Mind](https://open.spotify.com/artist/2awxN1MZogaVe4XxP4NNjG) | [Christmas Lullabies](https://open.spotify.com/album/5gcFtGz8MFUST69lxrvVol) | 3:14 | 2021-12-22 | 2026-11-07 |
 | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/track/2KxIU5jqTLh7isySwYOi3y) | [Dag Ljungberg](https://open.spotify.com/artist/1nBTxUmAQ1XIv7TiWuSdHk) | [Let It Snow! Let It Snow! Let It Snow!](https://open.spotify.com/album/31kWrJSd8u5aIeHz22UTWN) | 2:21 | 2026-11-06 |  |
 | [Little Drummer Boy](https://open.spotify.com/track/3bdI1ZM5nteHRupb6cqHYx) | [Claire Pasteur](https://open.spotify.com/artist/6uxwKpyg4gLxdvZIWzBrDy) | [Little Drummer Boy](https://open.spotify.com/album/23nkhkP3QpkgOncjxjfLqM) | 2:08 | 2023-10-06 | 2025-09-05 |
 | [Lo, How a Rose E'er Blooming \(Instrumental Version\)](https://open.spotify.com/track/3sDAasJyBhCo7swSa9MHrk) | [The O'Neill Brothers Group](https://open.spotify.com/artist/0cylxW7HGdK9xMdubw2oYW) | [Christmas Sounds on Harp](https://open.spotify.com/album/4jiBc5Y3OuHOlllmKb0zb3) | 2:37 | 2021-12-22 |  |
 | [Mary’s Boy child](https://open.spotify.com/track/61VQF7MNKpHtCBZRr3TePx) | [Karen Joyce](https://open.spotify.com/artist/7yb60ZMXVj2XWFhMH8Yuxd) | [Christmas Harp For Babies](https://open.spotify.com/album/3kL1zKzvQYnnZbClSPZCoy) | 1:26 | 2022-09-22 | 2025-09-05 |
+| [Merry Christmas Everyone](https://open.spotify.com/track/2i2heHaLUBZEtCWXRuSnMQ) | [Alban Whitmore](https://open.spotify.com/artist/1eMYMwJbwG5EF1w8WQ2dm4) | [Merry Christmas Everyone](https://open.spotify.com/album/5Lg5bOaaTNFXKS6C750o2w) | 2:19 | 2026-12-11 |  |
 | [Night Before Christmas Eve](https://open.spotify.com/track/0jXhGYUKa1mfIJdPe8P8NQ) | [Lue Miles](https://open.spotify.com/artist/2cxel74Dv32TWXq5q9sqAU) | [Night Before Christmas Eve](https://open.spotify.com/album/59NjcNDCZcmZltsffkrQHc) | 2:47 | 2025-11-21 |  |
 | [När Juldagsmorgon glimmar](https://open.spotify.com/track/02zxsFUsoxirgTvDzB1aAn) | [Loona Björk](https://open.spotify.com/artist/2k0OWZxkmZYagyvm0lP2Jz) | [Vaggvisor Vid Jul](https://open.spotify.com/album/4gzft6hAT4tnZqZGjxFgh7) | 1:37 | 2022-10-14 | 2023-09-15 |
 | [O Christmas Tree \- Soft Piano Version](https://open.spotify.com/track/5KTMmMPIA6gUxxJX7OJP0R) | [Melody Lake](https://open.spotify.com/artist/1we36odvLMnv4ESemMwWs7) | [O Christmas Tree \(Soft Piano Version\)](https://open.spotify.com/album/1UGJaMpcL6k1gbleCBUjDY) | 1:04 | 2022-12-23 |  |

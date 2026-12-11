@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcgqrBI8yRRa.md) - [plain]
 
 > Trending rn
 
-[Spotify](https://open.spotify.com/user/spotify) - 108,928 likes - 50 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 108,940 likes - 50 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcgqrBI8yRRa.md) - [plain]
 | 49 | [ZERO](https://open.spotify.com/track/0A0guIoWqPINmiLwWu2Phg) | [CKay](https://open.spotify.com/artist/048LktY5zMnakWq7PTtFrz), [King Promise](https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf) | [BANGER BOY](https://open.spotify.com/album/6HgyYGUF6mv2UaEZWQb0VN) | 2:45 |
 | 50 | [I'M OK](https://open.spotify.com/track/2f04CjDwGwX0QBHso7qdy5) | [Pheelz](https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg), [Rii](https://open.spotify.com/artist/7qUIE0IFXYbRganFGgTvzT), [Tiwa Savage](https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc) | [I'M OK](https://open.spotify.com/album/76l0XFIFlbBpMhYHg5pgOZ) | 2:37 |
 
-Snapshot ID: `AAAAAJZC+yfyCSubTRrDRC8/hPAat+tw`
+Snapshot ID: `AAAAAOjDFevQAyPxsHwindsnOQYTJrLc`

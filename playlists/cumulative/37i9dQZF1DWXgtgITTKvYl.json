@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-26",
-  "description": "A collection of the best recent Prog Rock tracks. Cover: Pink Floyd",
+  "description": "A collection of the best recent Prog Rock releases. Cover: Pink Floyd",
   "name": "Prog Rock",
   "tracks": [
     {
@@ -146,6 +146,24 @@
       "duration_ms": 308653,
       "name": "A Long Long Way From Home",
       "url": "https://open.spotify.com/track/1JoObHW5QGdgXavWTw7ql2"
+    },
+    {
+      "album": {
+        "name": "A Rite of Passage (Live in Santiago 2026)",
+        "url": "https://open.spotify.com/album/0ASMok79CbkDFziN2MLLN8"
+      },
+      "artists": [
+        {
+          "name": "Dream Theater",
+          "url": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 566120,
+      "name": "A Rite of Passage - Live in Santiago 2026",
+      "url": "https://open.spotify.com/track/676fRZLeFoQcbtH1bjt3kQ"
     },
     {
       "album": {
@@ -608,7 +626,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 611000,
       "name": "And You And I - Live",
       "url": "https://open.spotify.com/track/5ayqc9RuUdYUUunKUaL4b8"
@@ -972,7 +990,7 @@
       ],
       "date_added": "2024-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 379853,
       "name": "Behind the Veil of a Smile",
       "url": "https://open.spotify.com/track/38j95SnduEqEJ12BqISkSk"
@@ -1624,7 +1642,7 @@
       ],
       "date_added": "2025-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 305183,
       "name": "Celestial Gaze",
       "url": "https://open.spotify.com/track/2ljBBCf7uUJTHbKXC9McL9"
@@ -1668,6 +1686,24 @@
       "duration_ms": 244480,
       "name": "Chervona ruta",
       "url": "https://open.spotify.com/track/34SFyXyVFcMtvKAaragbPH"
+    },
+    {
+      "album": {
+        "name": "Chrysalis (2026 Remixed and Remastered)",
+        "url": "https://open.spotify.com/album/3gvcwPnC1UuPa8Y7KrydnR"
+      },
+      "artists": [
+        {
+          "name": "Opeth",
+          "url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 435760,
+      "name": "Chrysalis - 2026 Remixed and Remastered",
+      "url": "https://open.spotify.com/track/0U74INleS9K6OQkeGH75Ym"
     },
     {
       "album": {
@@ -2186,6 +2222,24 @@
       "duration_ms": 306197,
       "name": "Do Angels Sing Like Rain?",
       "url": "https://open.spotify.com/track/0u3s6lOQUPphFLrDCuLZU4"
+    },
+    {
+      "album": {
+        "name": "Dogs (Early Version Rough Mix)",
+        "url": "https://open.spotify.com/album/0LaYe9UJVyNo8d3TbgObD3"
+      },
+      "artists": [
+        {
+          "name": "Pink Floyd",
+          "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 1068533,
+      "name": "Dogs - Early Version Rough Mix",
+      "url": "https://open.spotify.com/track/1O0tkixbLXDgz21QTMVhM9"
     },
     {
       "album": {
@@ -3588,10 +3642,28 @@
       ],
       "date_added": "2022-05-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 487559,
       "name": "Harridan",
       "url": "https://open.spotify.com/track/2ixHZTXZwFkPGauOYTLQrW"
+    },
+    {
+      "album": {
+        "name": "CLOSURE / CONTINUATION. LIVE. AMSTERDAM 07/11/22",
+        "url": "https://open.spotify.com/album/6hsnf0J4HhAGfrbcIOmGDY"
+      },
+      "artists": [
+        {
+          "name": "Porcupine Tree",
+          "url": "https://open.spotify.com/artist/5NXHXK6hOCotCF8lvGM1I0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 487325,
+      "name": "Harridan - CLOSURE/CONTINUATION.LIVE",
+      "url": "https://open.spotify.com/track/70EwVYKL0ZPq372RiAr5LQ"
     },
     {
       "album": {
@@ -5272,7 +5344,7 @@
       ],
       "date_added": "2022-05-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 594000,
       "name": "Machines and Men",
       "url": "https://open.spotify.com/track/1lr87YIenNN9zdmQDACsUj"
@@ -5613,6 +5685,24 @@
     },
     {
       "album": {
+        "name": "Trivia Goddess (Deluxe Version)",
+        "url": "https://open.spotify.com/album/0XRQHAekyEmy2olCZ533RA"
+      },
+      "artists": [
+        {
+          "name": "Year Of The Goat",
+          "url": "https://open.spotify.com/artist/56sorIyBAwXaDPifwqtCub"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 480226,
+      "name": "M\u00e9t Agwe",
+      "url": "https://open.spotify.com/track/32x4o6j406Cjtp1xaQyquW"
+    },
+    {
+      "album": {
         "name": "The Deviant Era",
         "url": "https://open.spotify.com/album/5d1pDYWn1ZLFfQdrN6ZGwm"
       },
@@ -5830,7 +5920,7 @@
       ],
       "date_added": "2025-03-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 1399000,
       "name": "Objects Outlive Us",
       "url": "https://open.spotify.com/track/1hiuFbjNa7Q0x41EHUfC80"
@@ -6891,6 +6981,24 @@
     },
     {
       "album": {
+        "name": "Redemption (Live in the Netherlands)",
+        "url": "https://open.spotify.com/album/42IzP6FyM3wTiKvjasRBsI"
+      },
+      "artists": [
+        {
+          "name": "Airbag",
+          "url": "https://open.spotify.com/artist/0gTqi1zdqD9s6islG2wLKC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 443453,
+      "name": "Redemption - Live",
+      "url": "https://open.spotify.com/track/2SgQdRcRE7DD0dBTA0W3zW"
+    },
+    {
+      "album": {
         "name": "Rei Theme (From \"Hokuto No Ken\")",
         "url": "https://open.spotify.com/album/21KQyztdCREZ59ZW7qPUpw"
       },
@@ -7420,7 +7528,7 @@
       ],
       "date_added": "2024-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 1043597,
       "name": "Scissors",
       "url": "https://open.spotify.com/track/365QftlsJom5yjCPY20Mco"
@@ -8897,6 +9005,24 @@
     },
     {
       "album": {
+        "name": "Apocalypse (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/6Eoa4zp4xg5eX41cP6CLPN"
+      },
+      "artists": [
+        {
+          "name": "Crown Lands",
+          "url": "https://open.spotify.com/artist/0MnazDWzh4tAnT5y4vWZFr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256145,
+      "name": "The Fall - Live at Chalet",
+      "url": "https://open.spotify.com/track/62o6LiS88zVRtKruWtI0FB"
+    },
+    {
+      "album": {
         "name": "Once There Was",
         "url": "https://open.spotify.com/album/42kxBGeBiJDczdHgpQZ7Kw"
       },
@@ -9312,6 +9438,24 @@
       "duration_ms": 271692,
       "name": "The Right Side Of This World",
       "url": "https://open.spotify.com/track/0NKC5QwCu5oC3z9mBDypjw"
+    },
+    {
+      "album": {
+        "name": "The Sea Inside",
+        "url": "https://open.spotify.com/album/0tAPx4LHjDbsmbeGYcreaA"
+      },
+      "artists": [
+        {
+          "name": "Steve Hackett",
+          "url": "https://open.spotify.com/artist/4vs7NIU7kZc2Efh6yOGKEZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299440,
+      "name": "The Sea Inside",
+      "url": "https://open.spotify.com/track/0VGK9XKRWumhf7UUlV7Bi4"
     },
     {
       "album": {
@@ -10644,7 +10788,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 361253,
       "name": "Wish You Were Here - Pedal Steel Instrumental Mix",
       "url": "https://open.spotify.com/track/0yZEOlakqvTifw6XuAit6x"

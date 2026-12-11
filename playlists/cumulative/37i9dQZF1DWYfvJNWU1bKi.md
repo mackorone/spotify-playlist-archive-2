@@ -2,7 +2,7 @@
 
 ### [Tamil Romance](https://open.spotify.com/playlist/37i9dQZF1DWYfvJNWU1bKi)
 
-> The best in romantic tunes from Tamil cinema.<br/>Cover : Sirai
+> The best in romantic tunes from Tamil cinema.<br/>Cover : Scene
 
 197 songs - 14 hr 14 min
 

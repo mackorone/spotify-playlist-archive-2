@@ -4,7 +4,7 @@
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-4,650 songs - 10 day 10 hr 8 min
+4,655 songs - 10 day 10 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@
 | [A Little Too Good](https://open.spotify.com/track/6cWk0WPW5wzVul7tsbm7Ot) | [Vincent Mason](https://open.spotify.com/artist/6QJ5CE7ujPr7oZCURhFZVS) | [A Little Too Good](https://open.spotify.com/album/22oAAci1dmFgaTye4peGx4) | 4:12 | 2023-01-20 | 2023-03-04 |
 | [A Lot More Lows Than Highs](https://open.spotify.com/track/3cgBSO06IvSFOMTGFyOnKr) | [Joe Jordan](https://open.spotify.com/artist/3agUzpPCDynMkXCQkZYVIv) | [A Lot More Lows Than Highs](https://open.spotify.com/album/3wcOSlat3uwzP5V9Y9waXP) | 3:20 | 2025-07-04 | 2025-10-11 |
 | [A Lotta Women](https://open.spotify.com/track/3N6NEHeYYa4Hv3DImS9fnH) | [Larry Fleet](https://open.spotify.com/artist/6MWr1SmTaCU5BJzOZxwJEw) | [A Lotta Women](https://open.spotify.com/album/4Uvs4kwugQfijbFdaCGGX1) | 3:13 | 2025-04-04 | 2025-05-31 |
+| [A Lover Like You](https://open.spotify.com/track/2lDrBVeOjrvAg0iLmkMJBM) | [Citycreed](https://open.spotify.com/artist/1t6HSm0c9XHmo2uM37JPCc) | [A Lover Like You](https://open.spotify.com/album/71KYhbg0DcEw1uY1GEPRAS) | 3:24 | 2026-12-11 |  |
 | [A Man Could Pray For](https://open.spotify.com/track/03Nsh7nlyRnvMshmkBJXwo) | [Jon Langston](https://open.spotify.com/artist/4BANbHDs1IluagTx5eRW2P) | [A Man Could Pray For](https://open.spotify.com/album/6f9jPBESOZXEPgZ09ESWOe) | 3:11 | 2026-11-20 |  |
 | [A Man Without A Woman](https://open.spotify.com/track/0qAuzgQAd3jdfYLm7Z4NdO) | [Dean Brody](https://open.spotify.com/artist/0ryF1Gy87xVCOF0Jb666ak) | [A Man Without A Woman](https://open.spotify.com/album/7alDpK3rtHDlToG8GFxpxm) | 3:35 | 2026-03-06 | 2026-05-09 |
 | [A Month, A Week, A Day](https://open.spotify.com/track/4tvspo1jicYZKmES4efuzM) | [The Jack Wharff Band](https://open.spotify.com/artist/7Hw6prEoT6M58ChR8A1Rlz), [Solon Holt](https://open.spotify.com/artist/6gcXckLQicjC4KJQi00EMz) | [A Month, A Week, A Day](https://open.spotify.com/album/1u629Lah0pbhsNNFnlzHFu) | 3:50 | 2026-02-06 | 2026-03-14 |
@@ -915,6 +916,7 @@
 | [Debris](https://open.spotify.com/track/6fGHAP3BoOYRCqZVrRqqCl) | [Crowe Boys](https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id) | [Made To Wander](https://open.spotify.com/album/3i7xonkApM3yPV3Fwa6Ias) | 4:19 | 2025-06-06 | 2025-09-06 |
 | [Deep Cuts](https://open.spotify.com/track/1LEOSfKAoEFCjQPiF44kqI) | [Nikita Karmen](https://open.spotify.com/artist/4nqXJm2HDxew6vauRbyUAM) | [Deep Cuts](https://open.spotify.com/album/6ZD2LgmUGRKzXWaJGf1nBM) | 4:05 | 2023-01-20 | 2023-03-11 |
 | [Deep End](https://open.spotify.com/track/3oZKmaBE04zl5LykvERK5S) | [Peech.](https://open.spotify.com/artist/0WQh63ofwTzWOy1ubiHMdk) | [Deep End](https://open.spotify.com/album/6YTorNqfEcqjXMEYZhuMat) | 2:43 | 2025-11-14 | 2026-02-21 |
+| [Deer Jesus](https://open.spotify.com/track/7tqh2ggLwuAsHofrBZhjC9) | [Micah Fletcher](https://open.spotify.com/artist/6f78Kz0Wb1MGVk3rSIodth) | [Deer Jesus](https://open.spotify.com/album/18wxaRoeafmWkOgpbkeAeB) | 3:12 | 2026-12-11 |  |
 | [Definitely, Maybe](https://open.spotify.com/track/3OnVapd4Op4VkwAgdTWQdA) | [KC Bruner](https://open.spotify.com/artist/6Hn5B6LUK3ITIJPfLBxvOg) | [Definitely, Maybe](https://open.spotify.com/album/1v89tZEZGq1KyAoWMkJrEO) | 3:29 | 2026-08-14 | 2026-11-14 |
 | [Definition](https://open.spotify.com/track/2IajuOwlut9f0ZzE3P580x) | [FINMAR](https://open.spotify.com/artist/07EtCDnMb2POsxltRSxWge) | [Definition](https://open.spotify.com/album/0iorvpQnFG1DjxHA81lpd4) | 2:45 | 2022-06-03 | 2022-09-03 |
 | [Delilah](https://open.spotify.com/track/0RcWnvOp9YwEqygTM7Hm74) | [CeCe](https://open.spotify.com/artist/3o3cMu8wu8ANNYLo660Sgs) | [Delilah](https://open.spotify.com/album/3s4WA15plagNdvTCjFKIYC) | 3:10 | 2025-04-18 | 2025-05-31 |
@@ -1170,6 +1172,7 @@
 | [Enough](https://open.spotify.com/track/15poSUJkngb2fNk04ECdTr) | [Emily Brooke](https://open.spotify.com/artist/4dfyNWkaqn6t6MEUOOgMDl) | [Enough](https://open.spotify.com/album/4EkLOP880Zw0F4Gnq1ltuj) | 3:20 | 2022-08-19 | 2022-11-19 |
 | [Enough Ain’t Enough](https://open.spotify.com/track/6GIxnUo2ntYeRHfMxeeVy1) | [Tyce Delk](https://open.spotify.com/artist/75jIXNJTz4SWN3gNpKGy6f) | [Enough Ain’t Enough](https://open.spotify.com/album/7r3u20Qk6qyjv4OguObxxg) | 3:16 | 2025-11-14 | 2026-01-15 |
 | [Enough Rope](https://open.spotify.com/track/42WcYXx9LPE4J1K33uUOfW) | [Max Alan](https://open.spotify.com/artist/5iZ49r3ayCqsUesaetPDcr) | [Enough Rope](https://open.spotify.com/album/1kFhhEDsmnxNtjZaolxc2b) | 3:46 | 2026-11-06 | 2026-11-14 |
+| [Entertained Yet?](https://open.spotify.com/track/6YDNGuSxTTAhHih5t8Smoi) | [Halle Kearns](https://open.spotify.com/artist/1qhXfHiXKvDP2563X2uFpY) | [Entertained Yet?](https://open.spotify.com/album/1phAROblUzBgGI907kGW2l) | 4:04 | 2026-12-11 |  |
 | [Ethereal Redneck Shit](https://open.spotify.com/track/26hb88vHXkt8QapTw2HTF3) | [Laci Kaye Booth](https://open.spotify.com/artist/6Gd7wERviclMCCWOG8qVR4) | [Ethereal Redneck Shit](https://open.spotify.com/album/6NNAqxMqcVvsw7L7PwTV1D) | 3:53 | 2026-06-12 | 2026-08-28 |
 | [Evangelina](https://open.spotify.com/track/6ChZogzAHtLAFh9OtG1rSL) | [Colter Wall](https://open.spotify.com/artist/3xYXYzm9H3RzyQgBrYwIcx) | [Evangelina](https://open.spotify.com/album/6icdCuxBDJTsRFwxQqU9ib) | 3:47 | 2023-04-28 | 2023-07-29 |
 | [Even the Stars](https://open.spotify.com/track/4VUI8ZaB2FxFvFYhG2XOO7) | [Abby Anderson](https://open.spotify.com/artist/0WicR9iYAPd0Bi7i3bz9MB) | [Even the Stars](https://open.spotify.com/album/4GHwtO4PjPA3rNNuEkFRi4) | 3:35 | 2022-03-04 | 2022-03-26 |
@@ -2334,6 +2337,7 @@
 | [Life Without You](https://open.spotify.com/track/1YbJ36vb1NI1wKPrylkrRu) | [The Tuten Brothers](https://open.spotify.com/artist/1SKdnfGF5KypZsRJCb7M7h) | [Life Without You](https://open.spotify.com/album/1XTExLYIaQv489gT98KCfP) | 2:51 | 2023-08-11 | 2023-11-04 |
 | [Life's Too Short](https://open.spotify.com/track/3xISh7wbRG20bjyI2pF9tZ) | [Brandon Davis](https://open.spotify.com/artist/4qdsGbPO1JC8iXFo62qcNV) | [Life's Too Short](https://open.spotify.com/album/07EUFkOFwT5YpKhhIYou2G) | 3:17 | 2023-09-01 | 2024-01-13 |
 | [Lifeboat](https://open.spotify.com/track/3VWFpxkG9LYJ1HoYmCee7I) | [Sophia Scott](https://open.spotify.com/artist/3lNLsfeVJSiSyjk2tXnPAp) | [Lifeboat](https://open.spotify.com/album/5a81dI84BLkQ1Lcg405n2k) | 4:10 | 2025-10-24 | 2026-03-14 |
+| [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 | 2026-12-11 |  |
 | [Light It Up](https://open.spotify.com/track/18gaAyaakCBj8YaHVDV3oz) | [Todd Cameron](https://open.spotify.com/artist/1GDTrfwX4qatgMsAdV5WiL) | [Light It Up](https://open.spotify.com/album/0JABLoNsVDlQaei1fdstSl) | 2:56 | 2025-07-04 | 2025-09-14 |
 | [Light of Day](https://open.spotify.com/track/5ptaewKJSljHPLaR91tU7c) | [Carson Wallace](https://open.spotify.com/artist/7a8gQGuEPK8XmHhK8tWkFF) | [Light of Day](https://open.spotify.com/album/39eYjNdVxmxoCX4tvjIl5K) | 3:28 | 2024-02-16 | 2024-08-10 |
 | [Lightning In A Bottle](https://open.spotify.com/track/67QO8DV0Zq2Anl8AKkup35) | [Nate Haller](https://open.spotify.com/artist/5nAWMdNNuSpUNxzwqaBQQr) | [Lightning In A Bottle](https://open.spotify.com/album/0cpBj2fBJO1DoD0xXfhLGe) | 2:46 | 2022-02-11 | 2022-04-29 |
@@ -2870,6 +2874,7 @@
 | [Not Like I’m In Love With You](https://open.spotify.com/track/3A9x6yHdlP1H5BY5Pz3l7P) | [Lauren Weintraub](https://open.spotify.com/artist/0eYsDVXAe2mc4F8QrBLHAq) | [Not Like I’m In Love With You](https://open.spotify.com/album/5Rf1ieZNxALb2P41tvVTfQ) | 3:05 | 2022-04-29 | 2022-07-23 |
 | [Not Like Me](https://open.spotify.com/track/0riLwYzcixemWmj3vYiWil) | [Adam Sanders](https://open.spotify.com/artist/17ewtqMhsRUPRdhpYLzMxg) | [I Wanna Be Somebody](https://open.spotify.com/album/7I8AWWmU3YiFwJyqxKqnll) | 3:42 | 2022-03-25 | 2022-05-28 |
 | [Not Meant to Be](https://open.spotify.com/track/0lhxcgI9o6oSHMuOYj4Y8Z) | [Zack Dyer](https://open.spotify.com/artist/3uabBlRSP7PRKh1822wSL2) | [Not Meant to Be](https://open.spotify.com/album/4qki8EgvxYpYfq4rQjGYxT) | 2:46 | 2022-09-30 | 2023-02-25 |
+| [Not My Circus](https://open.spotify.com/track/0ywoHRNt62uiiNCH7TpHel) | [Abbie Callahan](https://open.spotify.com/artist/6XwNHIhBOIQCoD7zAR2Xhm), [Meels](https://open.spotify.com/artist/5AH6zdOi1I9eHP2jlUHLnq) | [Not My Circus](https://open.spotify.com/album/2V6I2TEkTkiFPRD6pfP5Q9) | 2:28 | 2026-12-11 |  |
 | [Not My Problem](https://open.spotify.com/track/0QAZH7JpbCeNlK6Jwz8Osa) | [Hayden Coffman](https://open.spotify.com/artist/5p7Ph7LBiVb8cUCCSGq5aF) | [Not My Problem](https://open.spotify.com/album/2Vk9et5i5cQUqlbGqDoKYf) | 2:50 | 2024-06-28 | 2024-08-24 |
 | [Not So Fast](https://open.spotify.com/track/0nuDGQo3oaM09U0plt5jzs) | [Austin Williams](https://open.spotify.com/artist/1VKH3J7gGkVyOX0sEqsFSR) | [Not So Fast](https://open.spotify.com/album/5QHzLLv5dlVDnCesyl1TiE) | 2:53 | 2026-07-10 | 2026-08-15 |
 | [NOT SO FAST](https://open.spotify.com/track/4k3ZoBpMT6mLdirU9OHyhc) | [Nick Nash](https://open.spotify.com/artist/03evdtQP9vcuqdDU6hOluN) | [NOT SO FAST](https://open.spotify.com/album/0nSUUIG16W0Nwd7rAumS9l) | 3:35 | 2025-07-25 | 2025-10-18 |

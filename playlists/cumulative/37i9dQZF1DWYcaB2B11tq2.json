@@ -1139,6 +1139,24 @@
     },
     {
       "album": {
+        "name": "Cuan Gran Amor",
+        "url": "https://open.spotify.com/album/1lhXRDxeKylK9Ljidc9dCN"
+      },
+      "artists": [
+        {
+          "name": "Ingrid Rosario",
+          "url": "https://open.spotify.com/artist/39PYJNgoQuBHjE6LEn3ZdE"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 528800,
+      "name": "Digno Y Santo",
+      "url": "https://open.spotify.com/track/1vsA02g4fNXwTAy9BooYbX"
+    },
+    {
+      "album": {
         "name": "Dios de Lo Imposible",
         "url": "https://open.spotify.com/album/56F3pXYyl8HDFvgfazVAFo"
       },
@@ -2760,7 +2778,7 @@
       ],
       "date_added": "2021-05-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 236600,
       "name": "Me Basta",
       "url": "https://open.spotify.com/track/0BRxio3HO3AQ7Pm3Zx8xUn"

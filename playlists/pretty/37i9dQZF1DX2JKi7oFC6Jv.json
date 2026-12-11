@@ -1,12 +1,12 @@
 {
   "description": "The best in UK Funky. Cover: Roska",
-  "num_followers": 110032,
+  "num_followers": 110030,
   "original_name": "UK Funky",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALnjgUVF/QrMlUb0h3ro6KlTq9gS",
+  "snapshot_id": "AAAAABUcOv5XXZlE8HrVumTPVPdoBYka",
   "tracks": [
     {
       "added_at": "2026-06-19 15:31:00",
@@ -475,26 +475,22 @@
     {
       "added_at": "2026-06-19 15:31:00",
       "album": {
-        "name": "Peas In A Pod",
-        "url": "https://open.spotify.com/album/4pbXoYwjXiX2vHD3zOGjmE"
+        "name": "Daydreaming (Radio Edit)",
+        "url": "https://open.spotify.com/album/3eIj8Z11UWvxinKSUe8qUt"
       },
       "artists": [
         {
-          "name": "Wilfy D",
-          "url": "https://open.spotify.com/artist/42RD2DVYDZPVEVPYsGpsMR"
+          "name": "Crazy Cousinz",
+          "url": "https://open.spotify.com/artist/6VXB0WH4MfmhZyongoEYZr"
         },
         {
-          "name": "Lancey Foux",
-          "url": "https://open.spotify.com/artist/2LakckgvXEtJlKOYP6BO11"
-        },
-        {
-          "name": "Pa Salieu",
-          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
+          "name": "Calista",
+          "url": "https://open.spotify.com/artist/6A2nY049pOVi16IhBf5Ui2"
         }
       ],
-      "duration_ms": 189797,
-      "name": "Peas In A Pod",
-      "url": "https://open.spotify.com/track/7HIxhNg4Ko9CvKYpVPMS94"
+      "duration_ms": 193906,
+      "name": "Daydreaming - Radio Edit",
+      "url": "https://open.spotify.com/track/51JHr7mOf85cBREWpKlVLK"
     },
     {
       "added_at": "2026-06-19 15:31:00",
@@ -515,22 +511,26 @@
     {
       "added_at": "2026-06-19 15:31:00",
       "album": {
-        "name": "Daydreaming (Radio Edit)",
-        "url": "https://open.spotify.com/album/3eIj8Z11UWvxinKSUe8qUt"
+        "name": "Peas In A Pod",
+        "url": "https://open.spotify.com/album/4pbXoYwjXiX2vHD3zOGjmE"
       },
       "artists": [
         {
-          "name": "Crazy Cousinz",
-          "url": "https://open.spotify.com/artist/6VXB0WH4MfmhZyongoEYZr"
+          "name": "Wilfy D",
+          "url": "https://open.spotify.com/artist/42RD2DVYDZPVEVPYsGpsMR"
         },
         {
-          "name": "Calista",
-          "url": "https://open.spotify.com/artist/6A2nY049pOVi16IhBf5Ui2"
+          "name": "Lancey Foux",
+          "url": "https://open.spotify.com/artist/2LakckgvXEtJlKOYP6BO11"
+        },
+        {
+          "name": "Pa Salieu",
+          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
         }
       ],
-      "duration_ms": 193906,
-      "name": "Daydreaming - Radio Edit",
-      "url": "https://open.spotify.com/track/51JHr7mOf85cBREWpKlVLK"
+      "duration_ms": 189797,
+      "name": "Peas In A Pod",
+      "url": "https://open.spotify.com/track/7HIxhNg4Ko9CvKYpVPMS94"
     },
     {
       "added_at": "2026-06-19 15:31:00",

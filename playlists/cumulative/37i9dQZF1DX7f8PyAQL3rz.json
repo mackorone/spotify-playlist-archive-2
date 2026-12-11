@@ -464,7 +464,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 127438,
       "name": "67",
       "url": "https://open.spotify.com/track/7aJIYxk3Fn3Hxx4NYxhekl"
@@ -4538,6 +4538,40 @@
       "duration_ms": 133622,
       "name": "Dacoromode",
       "url": "https://open.spotify.com/track/3shEtQGZ9N4B5sRHtpG7Hs"
+    },
+    {
+      "album": {
+        "name": "Pro Daily Delas Mixtape",
+        "url": "https://open.spotify.com/album/67Eu5L7ugupLetrZmjq0Il"
+      },
+      "artists": [
+        {
+          "name": "KayBlack",
+          "url": "https://open.spotify.com/artist/2h5Ha0ZiMFmOQD3iYcSXsy"
+        },
+        {
+          "name": "MC Jvila",
+          "url": "https://open.spotify.com/artist/2f8xoxornfSw6ePzgyM9NO"
+        },
+        {
+          "name": "Mc Rodrigo do CN",
+          "url": "https://open.spotify.com/artist/54bV1pHNm5h5EcEgMis1RC"
+        },
+        {
+          "name": "Wall Hein",
+          "url": "https://open.spotify.com/artist/5wEgjH2s4SAiffRmzkBqHB"
+        },
+        {
+          "name": "tal do dias",
+          "url": "https://open.spotify.com/artist/1IJdAJc6XD4NdOLBJnCIBD"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247384,
+      "name": "Daily",
+      "url": "https://open.spotify.com/track/6Xww77jgp8kZejIkbkoZv8"
     },
     {
       "album": {
@@ -10554,7 +10588,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147692,
       "name": "MARCAS NOTURNAS",
       "url": "https://open.spotify.com/track/6WWMdN9VAfHIktsfE4vo6Z"
@@ -10917,6 +10951,40 @@
     },
     {
       "album": {
+        "name": "ME LIGA TALVEZ",
+        "url": "https://open.spotify.com/album/3ZBKZUecCRlDvjZfm2qD37"
+      },
+      "artists": [
+        {
+          "name": "Thalin",
+          "url": "https://open.spotify.com/artist/5dTZiJpPZA6dvt0KWhi5Yd"
+        },
+        {
+          "name": "Shirts",
+          "url": "https://open.spotify.com/artist/7rGMt1pIA4R7hIGvhnKZnL"
+        },
+        {
+          "name": "Cassiel",
+          "url": "https://open.spotify.com/artist/2n5JxhKV8AJxbVdSIoSRNO"
+        },
+        {
+          "name": "Rob Malako",
+          "url": "https://open.spotify.com/artist/6pnDQlb4WpjLHyfCGZmGww"
+        },
+        {
+          "name": "Little Aug",
+          "url": "https://open.spotify.com/artist/7wup0jKz0O0xetRTzBaAuY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246281,
+      "name": "ME LIGA TALVEZ",
+      "url": "https://open.spotify.com/track/4Drxhk99UAGU6HTWNhOw9M"
+    },
+    {
+      "album": {
         "name": "ME POSTOU NO DAILY - FESTA DO BIG G",
         "url": "https://open.spotify.com/album/1FeuF1Mscwud8pbUCzypMn"
       },
@@ -11152,7 +11220,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153386,
       "name": "Meiota",
       "url": "https://open.spotify.com/track/5hSYSWD2s2MNjCHJsLgCyf"
@@ -13791,6 +13859,28 @@
     },
     {
       "album": {
+        "name": "Original",
+        "url": "https://open.spotify.com/album/6133lZKaROrwpZKQBKCUA0"
+      },
+      "artists": [
+        {
+          "name": "Teto",
+          "url": "https://open.spotify.com/artist/68YeXpLt3jB7JHQS5ZjMGo"
+        },
+        {
+          "name": "Raysson Lima",
+          "url": "https://open.spotify.com/artist/4SY4LUnnBWkq97QUChZ1DD"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156631,
+      "name": "Original",
+      "url": "https://open.spotify.com/track/0WKxjCLACnYic29tAci69t"
+    },
+    {
+      "album": {
         "name": "Os Bico T\u00e3o Se Perguntando (Let\u2019s Go 3)",
         "url": "https://open.spotify.com/album/7bdWZHUJyzQAzV0qbBrZ4J"
       },
@@ -14266,6 +14356,32 @@
       "duration_ms": 135668,
       "name": "PAPI",
       "url": "https://open.spotify.com/track/54Q3jx0NHDJa2fUKfGq3h2"
+    },
+    {
+      "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        },
+        {
+          "name": "Aisla",
+          "url": "https://open.spotify.com/artist/4lhIuVhxYmbjTjw41KGGlF"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149538,
+      "name": "Papo de Signo",
+      "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
     },
     {
       "album": {
@@ -16618,7 +16734,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200768,
       "name": "Rimo igual Pac 2",
       "url": "https://open.spotify.com/track/65alHqaRDK6LiYOMUaDgaV"
@@ -19827,6 +19943,40 @@
     },
     {
       "album": {
+        "name": "Papatunes & Friends",
+        "url": "https://open.spotify.com/album/6rEMpRdRwEgjL18EvpHhzZ"
+      },
+      "artists": [
+        {
+          "name": "Papatunes",
+          "url": "https://open.spotify.com/artist/6GqnuhmLkkKX5pmBEyg1OD"
+        },
+        {
+          "name": "Major RD",
+          "url": "https://open.spotify.com/artist/76hYPcWML9NGEh8LashwT5"
+        },
+        {
+          "name": "Ananda",
+          "url": "https://open.spotify.com/artist/3ocjm34azq21UtebolrtKj"
+        },
+        {
+          "name": "Papatinho",
+          "url": "https://open.spotify.com/artist/0iZz25uH5PLaShpqq84uYv"
+        },
+        {
+          "name": "Joker Beats",
+          "url": "https://open.spotify.com/artist/7tsmrNpbLkT4xL1nzRLpCu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157714,
+      "name": "Toler\u00e2ncia Zero",
+      "url": "https://open.spotify.com/track/6v9jiehG4u1D07TiFFsjjR"
+    },
+    {
+      "album": {
         "name": "Toma Tapa",
         "url": "https://open.spotify.com/album/4dDBinCN2mdFZmqdHb9DHp"
       },
@@ -21160,7 +21310,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 161427,
       "name": "Welcome to Brazil",
       "url": "https://open.spotify.com/track/6z12ii98oAEZA0rgvmJTD1"

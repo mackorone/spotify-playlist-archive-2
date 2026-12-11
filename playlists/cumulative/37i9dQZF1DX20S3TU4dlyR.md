@@ -2,9 +2,9 @@
 
 ### [Reggae al Sur](https://open.spotify.com/playlist/37i9dQZF1DX20S3TU4dlyR)
 
-> Este es el Reggae, al sur del continente americano\. Foto: Dread Mar I.
+> Este es el Reggae, al sur del continente americano\. Foto: FMK & Los Cafres
 
-310 songs - 20 hr 18 min
+311 songs - 20 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,8 +26,9 @@
 | [Amiga](https://open.spotify.com/track/2GbORltBraRqviBdSVzEYt) | [Vibracion Reggae](https://open.spotify.com/artist/49YZQ7AsgHVMEPQ3qJcexs) | [Hay Más para Escuchar](https://open.spotify.com/album/4nWBfcJch4Pd5P5nd1WPUd) | 4:18 | 2022-05-06 | 2022-07-16 |
 | [amor de veraNO](https://open.spotify.com/track/6WJ2QzbVnjmPGKpmb6tmmO) | [La T y La M](https://open.spotify.com/artist/1FxPMQ9A0882eNDx3ZkD6B) | [amor de veraNO](https://open.spotify.com/album/5HcFNQRrln543myn8MwucM) | 3:18 | 2025-03-07 |  |
 | [Andei Só](https://open.spotify.com/track/3SfD0MD4vj9vRRqxbmvhLI) | [Francisco, el Hombre](https://open.spotify.com/artist/317yGDHMNsNQMfjsNNPYUg), [La Delio Valdez](https://open.spotify.com/artist/3tzacGOmngxUV8W8lU9h3Q) | [Andei Só](https://open.spotify.com/album/6HJf6QbEk7IR6zpDRiHMMd) | 5:57 | 2024-01-11 |  |
+| [Angel](https://open.spotify.com/track/7nyWg16sVDE4gtvS89ok8x) | [FMK](https://open.spotify.com/artist/0dUyjgCyjfj5eMx6bX2TWf), [Los Cafres](https://open.spotify.com/artist/2ST5XwWB4uXGKk2NXP8DUI) | [Angel](https://open.spotify.com/album/3GIFRSRJBuBrW7vOBi1Gdb) | 3:54 | 2026-12-11 |  |
 | [Aquí](https://open.spotify.com/track/19WsNAJsc47WcvNjgs8oux) | [Camaleonpaex](https://open.spotify.com/artist/2zZv6zsJTSl6flkBJFZCh5), [TBF](https://open.spotify.com/artist/0f6VqvmVA0kA7UtGehkNoX) | [Aquí](https://open.spotify.com/album/5o7nLsK9eATubVEy1NCdfv) | 3:35 | 2022-05-06 | 2022-06-23 |
-| [Arde](https://open.spotify.com/track/277Ochy22GtV7PPtYAHiWy) | [Escorpia](https://open.spotify.com/artist/1mZ7eKZB1gTlzWbwNBZszv) | [Arde](https://open.spotify.com/album/6g9EGDsax2ZfUDOwpuaYy7) | 3:06 | 2024-07-12 |  |
+| [Arde](https://open.spotify.com/track/277Ochy22GtV7PPtYAHiWy) | [Escorpia](https://open.spotify.com/artist/1mZ7eKZB1gTlzWbwNBZszv) | [Arde](https://open.spotify.com/album/6g9EGDsax2ZfUDOwpuaYy7) | 3:06 | 2024-07-12 | 2026-12-11 |
 | [Arena Version](https://open.spotify.com/track/3oAUVfFzZ7snjsyb0CqDOU) | [Hugo Lobo](https://open.spotify.com/artist/50UQHipbWWMFQiT6DZYvHN), [Sgt\. Remo](https://open.spotify.com/artist/4MF8t25abZJEK1tR7bpcTY), [Kutral Dub](https://open.spotify.com/artist/2NmjwECFpNiGCmUDtc0z5v) | [Arena Version](https://open.spotify.com/album/20VWXhoif9kqcM5LCsBSSq) | 4:04 | 2026-10-23 |  |
 | [Aroma de Café](https://open.spotify.com/track/3RQz6NX8vYIqu179IUU1Q8) | [Laguna Pai](https://open.spotify.com/artist/4NmvNRWDxYHYMKt4yiMljS) | [Aroma de Café](https://open.spotify.com/album/2U7JActlUUtkokqLmhGrvg) | 4:14 | 2022-05-06 | 2025-10-03 |
 | [Arriba](https://open.spotify.com/track/4fuHpNw6f7LtUWdKAkaHhS) | [Fidel Nadal](https://open.spotify.com/artist/7l2wptrNdI4wEHxTlWa6SS) | [Arriba](https://open.spotify.com/album/6Zqog9Lev55brNFT25qM4L) | 3:42 | 2025-05-16 |  |

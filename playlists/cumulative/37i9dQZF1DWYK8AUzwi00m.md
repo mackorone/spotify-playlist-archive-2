@@ -4,7 +4,7 @@
 
 > have yourself a chill and lofi xmas
 
-341 songs - 13 hr 9 min
+342 songs - 13 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -134,6 +134,7 @@
 | [Holly Jolly Wishes](https://open.spotify.com/track/6Ph4oxrtrV2am5Y9N88pmF) | [Gidde](https://open.spotify.com/artist/5DwyCd0VM31aNwkklawG0l) | [Holly Jolly Wishes](https://open.spotify.com/album/0sbsywGCJmZsgCeVkjxEq7) | 1:55 | 2022-11-11 |  |
 | [home for the holidays](https://open.spotify.com/track/47HwT6hNqVoiEDbJieUXTf) | [butterfli](https://open.spotify.com/artist/6A3Fdu30Vz62jf3XP5pLy5) | [home for the holidays](https://open.spotify.com/album/26g6Hnx2BKpvek0R3DOnwp) | 2:08 | 2025-10-03 |  |
 | [Hot Chocolate by the Fireplace](https://open.spotify.com/track/6oeDVbf56LkSeqFgNwgqEu) | [Linearwave](https://open.spotify.com/artist/2wIeBTEs0AsPb74kYdEcNk) | [A Lofi Christmas](https://open.spotify.com/album/2rKDNlNJ3jYuWY8Sl1yYqx) | 2:01 | 2021-12-20 |  |
+| [Hot Cocoa & Tangerines](https://open.spotify.com/track/0QXPQimznKNcdLNs64QeCD) | [Ariel T](https://open.spotify.com/artist/1jV6ZVJ5WPoWiYZfOolQV6), [Guillaume Muschalle](https://open.spotify.com/artist/43sWO6H2WXUn7HbNPnyG5X) | [Hot Cocoa & Tangerines](https://open.spotify.com/album/2QSeTUYILYuFGMRpg98Gbn) | 1:49 | 2026-12-11 |  |
 | [Hoy es Navidad](https://open.spotify.com/track/49DbI00xJF9moLOaJR6r5I) | [Iván Rosa](https://open.spotify.com/artist/7i6BoVBVFvAbmIOT7GDvDF) | [Otra Navidad Lo\-Fi en México](https://open.spotify.com/album/15ZmZRWGFgikieNcj2l0Nu) | 3:10 | 2021-12-20 | 2023-11-24 |
 | [I Saw Mommy Kissing Santa CLaus](https://open.spotify.com/track/3G2c4L9fVB4x0JE5twoXMM) | [Mad Saints](https://open.spotify.com/artist/2s6QpSMftm32hPWHjxwif7) | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/album/1qgbUmldsjkvMgkMimsBqa) | 1:59 | 2022-11-25 | 2023-10-20 |
 | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/track/7bp84JD1iNgMKgd0Pjdo6K) | [Reflejitos](https://open.spotify.com/artist/6Wa63VdHO4nX4IgCAXrd3W) | [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/album/1PtoLfMtF2rSEogd7y01Y4) | 2:37 | 2022-11-11 | 2025-09-05 |

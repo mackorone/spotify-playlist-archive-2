@@ -697,6 +697,24 @@
     },
     {
       "album": {
+        "name": "Blow Your Mind",
+        "url": "https://open.spotify.com/album/7yhyq5fQv5kKAitCEELAvK"
+      },
+      "artists": [
+        {
+          "name": "MOR3L",
+          "url": "https://open.spotify.com/artist/2yQvf6Yx0YNX3AEB5rJ1sc"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241846,
+      "name": "Blow Your Mind",
+      "url": "https://open.spotify.com/track/3PxuLPrGqnaFuSbIMsitSV"
+    },
+    {
+      "album": {
         "name": "BOOM WAVE",
         "url": "https://open.spotify.com/album/0QJsTXNrsZqrAtCEXkmNP5"
       },
@@ -2944,6 +2962,24 @@
       "duration_ms": 150065,
       "name": "In My Head",
       "url": "https://open.spotify.com/track/6KazYyaSBfKJh3bnHTqzfy"
+    },
+    {
+      "album": {
+        "name": "In The Moment",
+        "url": "https://open.spotify.com/album/17tVuK9DnsEzWafXFnMFLN"
+      },
+      "artists": [
+        {
+          "name": "Josh Le Tissier",
+          "url": "https://open.spotify.com/artist/69pPboQes8it3uCuKTF3l9"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146571,
+      "name": "In The Moment",
+      "url": "https://open.spotify.com/track/24JDXpRdYfWJ6ZDHvnxnXB"
     },
     {
       "album": {

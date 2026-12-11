@@ -1895,6 +1895,24 @@
     },
     {
       "album": {
+        "name": "New World Pt. 1",
+        "url": "https://open.spotify.com/album/3rnND8S7RhSnuW3rcEJxJO"
+      },
+      "artists": [
+        {
+          "name": "Krewella",
+          "url": "https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193985,
+      "name": "TH2C",
+      "url": "https://open.spotify.com/track/6u57quZjGaw4NzxWNSrnyl"
+    },
+    {
+      "album": {
         "name": "PEAK",
         "url": "https://open.spotify.com/album/5OmsoAP1jXbXfDDKlMv1PM"
       },

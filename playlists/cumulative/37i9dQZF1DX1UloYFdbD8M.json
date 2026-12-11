@@ -765,6 +765,24 @@
     },
     {
       "album": {
+        "name": "Anjali",
+        "url": "https://open.spotify.com/album/20XLiT8zg0FLokFIGRYeRH"
+      },
+      "artists": [
+        {
+          "name": "Reyan",
+          "url": "https://open.spotify.com/artist/0Te5urvZR7fH2ojS5H6ERM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188400,
+      "name": "Anjali",
+      "url": "https://open.spotify.com/track/3b0LxaWl9z5iBSH4WIQGbV"
+    },
+    {
+      "album": {
         "name": "Anpu Kanmanikku",
         "url": "https://open.spotify.com/album/10z0lBBhYJmbjUuVN4ZvVp"
       },
@@ -3884,6 +3902,24 @@
       "duration_ms": 238077,
       "name": "Jayiche Theeru",
       "url": "https://open.spotify.com/track/58SrpU1MqNPdkersJ49mVu"
+    },
+    {
+      "album": {
+        "name": "Jeevan Nee",
+        "url": "https://open.spotify.com/album/1o2MG1oN2tHbejpIuaNrAv"
+      },
+      "artists": [
+        {
+          "name": "Sathya Narayanan",
+          "url": "https://open.spotify.com/artist/7sKSSqwOU36u2OD4nt0jFt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249113,
+      "name": "Jeevan Nee",
+      "url": "https://open.spotify.com/track/5LiNToeNZ75cyf2OHeoZ1s"
     },
     {
       "album": {
@@ -10809,6 +10845,32 @@
     },
     {
       "album": {
+        "name": "Swaram",
+        "url": "https://open.spotify.com/album/7cdQ0DPKA9dR90jXscoNbn"
+      },
+      "artists": [
+        {
+          "name": "HAFI",
+          "url": "https://open.spotify.com/artist/2YoreN01p1yOkSFYMde0BG"
+        },
+        {
+          "name": "Shaz",
+          "url": "https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9"
+        },
+        {
+          "name": "Rehman",
+          "url": "https://open.spotify.com/artist/1INMBlxBXt4vSmspS0f35q"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233850,
+      "name": "Swaram",
+      "url": "https://open.spotify.com/track/6Oem0Guv6LBXBNRz9MTXox"
+    },
+    {
+      "album": {
         "name": "Swasamay",
         "url": "https://open.spotify.com/album/2gsKpKlh3cT5zXGeA1yLG6"
       },
@@ -12488,6 +12550,32 @@
       "duration_ms": 243204,
       "name": "Wrath",
       "url": "https://open.spotify.com/track/4aO8R0YzvBJIi0Z2GRzXC0"
+    },
+    {
+      "album": {
+        "name": "Ya Fuadi",
+        "url": "https://open.spotify.com/album/0lVPsdkm2p8NQO8QnN2D2s"
+      },
+      "artists": [
+        {
+          "name": "Fathima Jabbar",
+          "url": "https://open.spotify.com/artist/4xVIVVhIrHvvFUzm7zhn0P"
+        },
+        {
+          "name": "Shibiliic",
+          "url": "https://open.spotify.com/artist/4ZQkqti9qtQO3o7vA3CMD0"
+        },
+        {
+          "name": "Sharfu",
+          "url": "https://open.spotify.com/artist/3avQr1PDVuj9mLt0vySDYa"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237599,
+      "name": "Ya Fuadi",
+      "url": "https://open.spotify.com/track/6mpOm1HdLaEcgdvROR0qEi"
     },
     {
       "album": {

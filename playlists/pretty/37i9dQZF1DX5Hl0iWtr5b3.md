@@ -4,17 +4,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Hl0iWtr5b3.md) - [plain]
 
 > Unmask your true love\. Listen to the music from Bridgerton.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,951,315 likes - 124 songs - 6 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,951,458 likes - 124 songs - 6 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [360 \(Arr\. For Cello Obligato and String Quartet\)](https://open.spotify.com/track/22B0img3GewOBsjGMoYx9T) | [Peter Gregson](https://open.spotify.com/artist/71tFaKKy6x1inyCFHjpzUE) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 2:11 |
 | 2 | [Birds of a Feather \- Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/track/4uNMTDvUKuC1v54HwGoj4U) | [GEMINI STRINGS](https://open.spotify.com/artist/5xyr8b54iX8OxftXl69SR5) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:20 |
 | 3 | [Lose Control](https://open.spotify.com/track/2WIaOFFalasDSYeQiYz1tV) | [Vitamin String Quartet](https://open.spotify.com/artist/6MERXsiRbur2oJZFgYRDKz) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:30 |
-| 4 | [Just What I Needed](https://open.spotify.com/track/6Xk7Q0vfA9viU3cwy7Fmk3) | [Altum Quartet](https://open.spotify.com/artist/4GZOSb7n8evS56mgUeTbBi), [Berlin Session Strings](https://open.spotify.com/artist/322qBLQuS5U8SrNiLXCCA0) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:45 |
-| 5 | [The Night We Met](https://open.spotify.com/track/3j849LjxCe8WZMQjiKsl8Z) | [Joni Fuller](https://open.spotify.com/artist/1yuRLBj3cMO3LKwL98LMrw) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:28 |
-| 6 | [Never Be The Same](https://open.spotify.com/track/67owhi2vdncwSNE4fEM5Lc) | [Strings From Paris](https://open.spotify.com/artist/4c520eahgQwzeJopRch4k4) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:45 |
-| 7 | [Enchanted](https://open.spotify.com/track/296XTKncz9ZLktJWUM2Xsh) | [Joseph William Morgan](https://open.spotify.com/artist/3iZ86mYR1dGoTWIHFMoT03) | [Bridgerton Season Four \(Covers from the Netflix Series – Pt\. 1\)](https://open.spotify.com/album/4aXB7bXpydzYA3cGf277Rn) | 3:55 |
+| 4 | [Enchanted](https://open.spotify.com/track/296XTKncz9ZLktJWUM2Xsh) | [Joseph William Morgan](https://open.spotify.com/artist/3iZ86mYR1dGoTWIHFMoT03) | [Bridgerton Season Four \(Covers from the Netflix Series – Pt\. 1\)](https://open.spotify.com/album/4aXB7bXpydzYA3cGf277Rn) | 3:55 |
+| 5 | [Just What I Needed](https://open.spotify.com/track/6Xk7Q0vfA9viU3cwy7Fmk3) | [Altum Quartet](https://open.spotify.com/artist/4GZOSb7n8evS56mgUeTbBi), [Berlin Session Strings](https://open.spotify.com/artist/322qBLQuS5U8SrNiLXCCA0) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:45 |
+| 6 | [The Night We Met](https://open.spotify.com/track/3j849LjxCe8WZMQjiKsl8Z) | [Joni Fuller](https://open.spotify.com/artist/1yuRLBj3cMO3LKwL98LMrw) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:28 |
+| 7 | [Never Be The Same](https://open.spotify.com/track/67owhi2vdncwSNE4fEM5Lc) | [Strings From Paris](https://open.spotify.com/artist/4c520eahgQwzeJopRch4k4) | [Bridgerton Season Four \(Covers from the Netflix Series\)](https://open.spotify.com/album/5i1sHzYpjy5XKnhgFjukXF) | 3:45 |
 | 8 | [DJ Got US Fallin’ In Love](https://open.spotify.com/track/2EOTuQRTwNaqzyg9CAhzZr) | [Strings From Paris](https://open.spotify.com/artist/4c520eahgQwzeJopRch4k4) | [Bridgerton Season Four \(Covers from the Netflix Series – Pt\. 1\)](https://open.spotify.com/album/4aXB7bXpydzYA3cGf277Rn) | 3:22 |
 | 9 | [I Am The Tea](https://open.spotify.com/track/03LELeiepIk1GZy1C1JYDH) | [Kris Bowers](https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ) | [Bridgerton Season Four \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/6Kk8aewGFrutyVj6EcuNi2) | 2:16 |
 | 10 | [Ms\. Wilson Runs the Show](https://open.spotify.com/track/1Vul5NzyLvZURHyt3Kfiqy) | [Kris Bowers](https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ) | [Bridgerton Season Four \(Soundtrack from the Netflix Series\)](https://open.spotify.com/album/6Kk8aewGFrutyVj6EcuNi2) | 1:01 |
@@ -133,4 +133,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5Hl0iWtr5b3.md) - [plain]
 | 123 | [The Duel](https://open.spotify.com/track/1xXMP0iVs9bpZBpK0CmlVB) | [Kris Bowers](https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ) | [Bridgerton \(Music from the Netflix Original Series\)](https://open.spotify.com/album/53xXNZwyOsZj68zU023oce) | 7:13 |
 | 124 | [You Oughta Know \(feat\. Duomo & Kroma Strings\)](https://open.spotify.com/track/6NdaAfnKGJ5Z7KFrhHrYr2) | [Alanis Morissette](https://open.spotify.com/artist/6ogn9necmbUdCppmNnGOdi), [Duomo](https://open.spotify.com/artist/5dhbc8LcvYmiI2CQhByaBR), [Kroma Strings](https://open.spotify.com/artist/46YYq1tBAbtXp6jB3B3ig3) | [You Oughta Know \(feat\. Duomo & Kroma Strings\)](https://open.spotify.com/album/4TUEOyHzjvIWimTmQWiG6V) | 4:07 |
 
-Snapshot ID: `AAAAAGDos9lFrlBSHlLnwqAuFZNT/bJd`
+Snapshot ID: `AAAAAOYh3xGOIRaaECdVcERMQF8B8ZlX`

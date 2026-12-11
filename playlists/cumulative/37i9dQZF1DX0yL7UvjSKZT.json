@@ -2070,7 +2070,7 @@
       ],
       "date_added": "2024-04-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 262573,
       "name": "Daughter of the Highlands",
       "url": "https://open.spotify.com/track/30vFgOT7ribc5PafgFiJ50"
@@ -5823,6 +5823,28 @@
     },
     {
       "album": {
+        "name": "Not My Circus",
+        "url": "https://open.spotify.com/album/2V6I2TEkTkiFPRD6pfP5Q9"
+      },
+      "artists": [
+        {
+          "name": "Abbie Callahan",
+          "url": "https://open.spotify.com/artist/6XwNHIhBOIQCoD7zAR2Xhm"
+        },
+        {
+          "name": "Meels",
+          "url": "https://open.spotify.com/artist/5AH6zdOi1I9eHP2jlUHLnq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148199,
+      "name": "Not My Circus",
+      "url": "https://open.spotify.com/track/0ywoHRNt62uiiNCH7TpHel"
+    },
+    {
+      "album": {
         "name": "Queen of Time",
         "url": "https://open.spotify.com/album/03BbJ28iqI6PukTonhdbCb"
       },
@@ -7706,6 +7728,24 @@
       "duration_ms": 225941,
       "name": "Smoky Mountain Girl",
       "url": "https://open.spotify.com/track/0m3U6lCkhaJr5OCK7RSkFP"
+    },
+    {
+      "album": {
+        "name": "So We Begin",
+        "url": "https://open.spotify.com/album/1d10E68MXjNatf4ZudAVlA"
+      },
+      "artists": [
+        {
+          "name": "The Dead South",
+          "url": "https://open.spotify.com/artist/3HR1xtIsUefdFnkI1XHgeA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 49642,
+      "name": "So We Begin",
+      "url": "https://open.spotify.com/track/0rqVAkVaee9s6yXmI7swls"
     },
     {
       "album": {
@@ -9652,7 +9692,7 @@
       ],
       "date_added": "2023-08-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 221173,
       "name": "Weathered and Worn",
       "url": "https://open.spotify.com/track/5eDuOgtupzpY0Wqfvq3aK0"

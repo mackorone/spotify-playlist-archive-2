@@ -2139,6 +2139,24 @@
     },
     {
       "album": {
+        "name": "Rubel & Orquestra (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3NGLa8zENIze1NTD71K1eY"
+      },
+      "artists": [
+        {
+          "name": "Rubel",
+          "url": "https://open.spotify.com/artist/0slVGXBggrLglTLNKbeEyW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 407000,
+      "name": "Mantra / A Ordem Natural das Coisas - Ao Vivo",
+      "url": "https://open.spotify.com/track/7nf1uuTGimwFeYLvK6cp4L"
+    },
+    {
+      "album": {
         "name": "Antes Que A Terra Acabe",
         "url": "https://open.spotify.com/album/1vHp8OwaCaQMhn0fnnu1Hi"
       },
@@ -4440,7 +4458,7 @@
       ],
       "date_added": "2025-02-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211253,
       "name": "Vumbora Amar",
       "url": "https://open.spotify.com/track/56qoy2jHvVhU9BVQn218dQ"

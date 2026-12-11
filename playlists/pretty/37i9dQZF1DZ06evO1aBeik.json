@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2804392,
+  "num_followers": 2804540,
   "original_name": "This Is Post Malone",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAACN/+m2YbLmnBSqLAW3NSoD",
+  "snapshot_id": "axiaAAAAAAD18ZIj7FJaQVH1fe7FyDHa",
   "tracks": [
     {
       "added_at": null,
@@ -535,6 +535,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "POST MALONE Live from NPR's Tiny Desk",
+        "url": "https://open.spotify.com/album/3FjKntb2ldCbZf1OOvIsRn"
+      },
+      "artists": [
+        {
+          "name": "Post Malone",
+          "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+        }
+      ],
+      "duration_ms": 233529,
+      "name": "Circles - Live from NPR\u2019s Tiny Desk",
+      "url": "https://open.spotify.com/track/6uvpZyjfNjGvAxTpGWNG9A"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Twelve Carat Toothache",
         "url": "https://open.spotify.com/album/3HHNR44YbP7XogMVwzbodx"
       },
@@ -563,22 +579,6 @@
       "duration_ms": 147819,
       "name": "Mourning",
       "url": "https://open.spotify.com/track/3pI3nzi2Y0Iyj1nATDOeQV"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "POST MALONE Live from NPR's Tiny Desk",
-        "url": "https://open.spotify.com/album/3FjKntb2ldCbZf1OOvIsRn"
-      },
-      "artists": [
-        {
-          "name": "Post Malone",
-          "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
-        }
-      ],
-      "duration_ms": 233529,
-      "name": "Circles - Live from NPR\u2019s Tiny Desk",
-      "url": "https://open.spotify.com/track/6uvpZyjfNjGvAxTpGWNG9A"
     },
     {
       "added_at": null,

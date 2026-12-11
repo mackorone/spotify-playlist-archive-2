@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-09",
-  "description": "Aqu\u00ed vive el hip-hop mexicano. Gera MX en la tarima. ",
+  "description": "Aqu\u00ed vive el hip-hop mexicano. Alem\u00e1n y Cooking Soul en la tarima. ",
   "name": "Arena Hip-Hop",
   "tracks": [
     {
@@ -832,6 +832,32 @@
       "duration_ms": 257846,
       "name": "Ahog\u00e1ndome en Alcohol",
       "url": "https://open.spotify.com/track/0T2SVUCPRmf2gUbGmgJXCT"
+    },
+    {
+      "album": {
+        "name": "Ahora Soy Patr\u00f3n",
+        "url": "https://open.spotify.com/album/0FLGg7qcbFgpjjH0siezKy"
+      },
+      "artists": [
+        {
+          "name": "Alem\u00e1n",
+          "url": "https://open.spotify.com/artist/4QFG9KrGWEbr6hNA58CAqE"
+        },
+        {
+          "name": "Cookin Soul",
+          "url": "https://open.spotify.com/artist/06s35sbFfZJUEwFjAaZfiW"
+        },
+        {
+          "name": "Freddie Gibbs",
+          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258100,
+      "name": "Ahora Soy Patr\u00f3n",
+      "url": "https://open.spotify.com/track/3VzmUYzE98gALkyDWYa99U"
     },
     {
       "album": {
@@ -3106,7 +3132,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163801,
       "name": "Botellas y Hoes",
       "url": "https://open.spotify.com/track/2hMCLvqfGU1vsjWkt8jkEq"
@@ -6759,6 +6785,24 @@
     },
     {
       "album": {
+        "name": "D\u00f3nde Andar\u00e1s 2",
+        "url": "https://open.spotify.com/album/72vjwTa4DpfocuqVDG20A2"
+      },
+      "artists": [
+        {
+          "name": "Sandro Malandro",
+          "url": "https://open.spotify.com/artist/40FmJcZFhzbd6P9w4eXqgS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167755,
+      "name": "D\u00f3nde Andar\u00e1s 2",
+      "url": "https://open.spotify.com/track/3XfOJ3PkCWyuKIKYl13ySJ"
+    },
+    {
+      "album": {
         "name": "EFECTO DOMIN\u00d3",
         "url": "https://open.spotify.com/album/3JJ6MDk8nBSkTGUthfh3ZI"
       },
@@ -8775,6 +8819,32 @@
     },
     {
       "album": {
+        "name": "LO-PHY",
+        "url": "https://open.spotify.com/album/22J5nIa60q2FkTNctbjWx5"
+      },
+      "artists": [
+        {
+          "name": "Phyzh Eye",
+          "url": "https://open.spotify.com/artist/1NsRsBdRV7uWMw0SYaHo01"
+        },
+        {
+          "name": "Mike Diaz",
+          "url": "https://open.spotify.com/artist/5pR3pEU0bCMZhhAzag3DUz"
+        },
+        {
+          "name": "David bukowski",
+          "url": "https://open.spotify.com/artist/4bITAmagheKMaosETXK80X"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141686,
+      "name": "FiN",
+      "url": "https://open.spotify.com/track/1L0aE84wdHuWSiFlp5QDo7"
+    },
+    {
+      "album": {
         "name": "FISG\u00d3N",
         "url": "https://open.spotify.com/album/2oum3uiNJMHA1zKRpgbhlM"
       },
@@ -9200,7 +9270,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 246410,
       "name": "Gallos de Pelea (feat. Teeam Revolver)",
       "url": "https://open.spotify.com/track/0uacZRzRqcimPyBaSy1npS"
@@ -10352,6 +10422,32 @@
       "duration_ms": 181318,
       "name": "Invencible",
       "url": "https://open.spotify.com/track/5pakuQIl6IqFHdh7WgTQx8"
+    },
+    {
+      "album": {
+        "name": "Invfierno",
+        "url": "https://open.spotify.com/album/6RhntGOHXtQlHpDXi0NwnY"
+      },
+      "artists": [
+        {
+          "name": "Capo",
+          "url": "https://open.spotify.com/artist/5gDp77vDBzGgId5KVS3ycs"
+        },
+        {
+          "name": "Dee",
+          "url": "https://open.spotify.com/artist/1jVhcHIGJuk16eqY1Mdtuk"
+        },
+        {
+          "name": "Specialkeys",
+          "url": "https://open.spotify.com/artist/5tcO68vdoG8oEdw0RQxwxp"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153600,
+      "name": "Invfierno",
+      "url": "https://open.spotify.com/track/6sE8UZSODeRi3UOozcs5rO"
     },
     {
       "album": {
@@ -16220,7 +16316,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 231950,
       "name": "Parece Que Fue Ayer",
       "url": "https://open.spotify.com/track/7oiA1062mT4nn3l58oKXiM"
@@ -17572,7 +17668,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153250,
       "name": "Proceso",
       "url": "https://open.spotify.com/track/4kopOICDXyqKWbZFuDaFo9"
@@ -19084,6 +19180,60 @@
       "duration_ms": 300000,
       "name": "Sangre Latina",
       "url": "https://open.spotify.com/track/6UFSmkCAWAX3dt85f1TBNA"
+    },
+    {
+      "album": {
+        "name": "Sangre Latina, Vol.6",
+        "url": "https://open.spotify.com/album/1UqbVPuLaLwp884nSNvrf8"
+      },
+      "artists": [
+        {
+          "name": "Adehese",
+          "url": "https://open.spotify.com/artist/5DBTPlJ9rAnMJuyu1UZKXi"
+        },
+        {
+          "name": "Campu",
+          "url": "https://open.spotify.com/artist/6xhTfGqp6fo4Y4oFj1ptC7"
+        },
+        {
+          "name": "Grisell Castillo",
+          "url": "https://open.spotify.com/artist/2tj2iUgpaGSpehng4eT6X4"
+        },
+        {
+          "name": "Yorking HB",
+          "url": "https://open.spotify.com/artist/0I23ZjoDqCuvH7tyxEkg8d"
+        },
+        {
+          "name": "Lazy El Diablo",
+          "url": "https://open.spotify.com/artist/4zxVElQ1dwHN7WdrAfm5S5"
+        },
+        {
+          "name": "Fersha",
+          "url": "https://open.spotify.com/artist/5ONUkVKOsmXL9H19wZQRnZ"
+        },
+        {
+          "name": "Carlos PM",
+          "url": "https://open.spotify.com/artist/4DQt6FtqoyXxMp7G1Cvx65"
+        },
+        {
+          "name": "DEWIN",
+          "url": "https://open.spotify.com/artist/4xN72GEdaAk40au3B55y1f"
+        },
+        {
+          "name": "ANSWER TRW",
+          "url": "https://open.spotify.com/artist/2KtytqvrBW9HRFXRUMFKpH"
+        },
+        {
+          "name": "Flaco del Barrio",
+          "url": "https://open.spotify.com/artist/7ySzLWR2CPMPfHhF5IMxx6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250666,
+      "name": "Sangre Latina, Vol.6",
+      "url": "https://open.spotify.com/track/5lTj90L9jMPKYkgFIvmP8q"
     },
     {
       "album": {
@@ -22106,7 +22256,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 221142,
       "name": "Va a Pasar",
       "url": "https://open.spotify.com/track/6OtN5mXadNRLvGbBD3ouUc"

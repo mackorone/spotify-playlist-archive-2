@@ -3847,6 +3847,32 @@
     },
     {
       "album": {
+        "name": "Flower Bed",
+        "url": "https://open.spotify.com/album/5GifTeqoH62aSDKnRVa3uK"
+      },
+      "artists": [
+        {
+          "name": "AHNAMUSICA",
+          "url": "https://open.spotify.com/artist/2QONtzTPgMymeO5VVQ4w3h"
+        },
+        {
+          "name": "SANROKU",
+          "url": "https://open.spotify.com/artist/0jrMQzblbws00xB2g7kTip"
+        },
+        {
+          "name": "Predawn",
+          "url": "https://open.spotify.com/artist/7nK2GWw6SsLKb5OgEcfbF5"
+        }
+      ],
+      "date_added": "2026-11-06",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124000,
+      "name": "Flower Bed",
+      "url": "https://open.spotify.com/track/6HKWGoqX4XBH2UOY5xJVZE"
+    },
+    {
+      "album": {
         "name": "Flowers in June",
         "url": "https://open.spotify.com/album/73dWhP9sRHPHmZj0AZIWM9"
       },
@@ -7920,7 +7946,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205668,
       "name": "Nothing Less",
       "url": "https://open.spotify.com/track/0fvmZ01vkAqUgz7aNmnNGt"

@@ -5799,6 +5799,32 @@
     },
     {
       "album": {
+        "name": "La Lista (Bosq Disco Special)",
+        "url": "https://open.spotify.com/album/2RerdZtkFkpuX4iZxkrQTk"
+      },
+      "artists": [
+        {
+          "name": "Tati Falco",
+          "url": "https://open.spotify.com/artist/2iaZ9zGdSh6fSP3uBS6jV6"
+        },
+        {
+          "name": "Bosq",
+          "url": "https://open.spotify.com/artist/2tpbLTmBZZcGvcCHX6uw1U"
+        },
+        {
+          "name": "Pedro Mizutani",
+          "url": "https://open.spotify.com/artist/64QDqXMHjg0lUoGbXSCX2R"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233074,
+      "name": "La Lista - Bosq Disco Special",
+      "url": "https://open.spotify.com/track/1cg5eIhBxlIUP6hyL2Tojn"
+    },
+    {
+      "album": {
         "name": "La Luna",
         "url": "https://open.spotify.com/album/06TAgt1W7JwMagyzlp5t8U"
       },

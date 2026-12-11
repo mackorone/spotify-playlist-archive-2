@@ -4,7 +4,7 @@
 
 > The best of Swahili gospel music\. Cover: Moses Luka
 
-369 songs - 1 day 8 hr 37 min
+371 songs - 1 day 8 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -305,6 +305,7 @@
 | [Tabasamu](https://open.spotify.com/track/5WmaLicBL3JgFTacMphY4K) | [Timeless Noel](https://open.spotify.com/artist/5NdCpoI2mGRLFZEuR3oxKE), [Didi Man](https://open.spotify.com/artist/0u3gmLk5tQKe5RZ6Ace57A), [Jabidii](https://open.spotify.com/artist/67NSWMQJx1JvJ6su9fACTU) | [Tabasamu](https://open.spotify.com/album/3Dpof2QzB4kcRqgQa3aMaS) | 3:47 | 2024-05-17 | 2025-06-08 |
 | [Taji](https://open.spotify.com/track/1Z6nxjk7F3J5h03zhruGQy) | [FMP Pan Da Beat](https://open.spotify.com/artist/073NcyQ3qYtj7rIZE762pW) | [Taji](https://open.spotify.com/album/2gdJZmV1BZO9YkqehjnyJo) | 2:40 | 2023-07-21 | 2025-02-21 |
 | [Tamu Sana](https://open.spotify.com/track/5jo5vHtj53dSNMa338hsep) | [Boss MOG](https://open.spotify.com/artist/5bymobnzzgQnuh60dY84Ie) | [Tamu Sana](https://open.spotify.com/album/1XHFDUEo0X8FA2jhaxy2pM) | 3:37 | 2025-07-18 | 2025-08-23 |
+| [Teleza](https://open.spotify.com/track/0swFpB7nLEN1NpbFdzYlbF) | [Moji Shortbabaa](https://open.spotify.com/artist/75LES04hIh8qYY8Oqdp7rn), [Garvey Royal](https://open.spotify.com/artist/16Kak1UGaE15pDnmAhdH2N), [Desito](https://open.spotify.com/artist/718S1VasYwwx7zzfBwaNZ9) | [Teleza](https://open.spotify.com/album/1EOqBzY7GoFyew0b3hbDYQ) | 3:24 | 2026-12-11 |  |
 | [TEMBEA](https://open.spotify.com/track/0JqowWHMog6xDZ9JnECyGg) | [Koppa Gekon](https://open.spotify.com/artist/7cQJ5T9nc2H2ccc57x9WwH) | [TEMBEA](https://open.spotify.com/album/59b7qV0UrKkmT6mvLzL5Tw) | 3:26 | 2025-04-18 | 2025-05-30 |
 | [Tembea Na Yesu](https://open.spotify.com/track/1X11GRmUPJsliv7ubZYWSO) | [BELLA KOMBO](https://open.spotify.com/artist/4fCg09CBWzbspIIuw8wfVk), [John Kavishe](https://open.spotify.com/artist/4zR3xfKd7LQJXlma7VpY8w) | [Tembea Na Yesu](https://open.spotify.com/album/2zlRJMr7V72CwTkVBA8Q3S) | 8:00 | 2025-11-07 | 2025-12-26 |
 | [Thankful](https://open.spotify.com/track/2CZNoaLPWNcIBjKkNlQ9GS) | [Ngalu P](https://open.spotify.com/artist/0WSlmwtEKyf4RwcuULH3K4) | [Thankful](https://open.spotify.com/album/6ViivhHL3tS4VQodPp4DQ9) | 3:38 | 2023-06-09 | 2024-04-12 |
@@ -321,6 +322,7 @@
 | [Umejua Kunifurahisha](https://open.spotify.com/track/1cHVVMDu1J9pCWGHHoMkIA) | [Joel Lwaga](https://open.spotify.com/artist/3oGozFL9044me9JLarm8BI), [Chris Shalom](https://open.spotify.com/artist/6yUXTmXtmFqVonxo7eRqBU) | [Umejua Kunifurahisha](https://open.spotify.com/album/5xpGzNwYqlCRs1ViZqZG7w) | 5:12 | 2022-06-24 |  |
 | [Umeniamini](https://open.spotify.com/track/0x9ydAivbmutdfcybRbL6i) | [Enock Jonas](https://open.spotify.com/artist/2VrXyS2yRQrqOcZPGEfYa9), [Martha Mwaipaja](https://open.spotify.com/artist/3TWXI8QKcb1lHMbpNB5pZ4) | [Umeniamini](https://open.spotify.com/album/6iZofukmkqv4YUe4ZskYX9) | 5:28 | 2024-12-26 | 2025-08-09 |
 | [Umenipea \(feat\. Subiri Jay\)](https://open.spotify.com/track/4LC16THJEl85dmJwYphkxY) | [Boss MOG](https://open.spotify.com/artist/5bymobnzzgQnuh60dY84Ie), [Subiri Jay](https://open.spotify.com/artist/6Rco845nJCRiUlJSed7ofT) | [Umenipea \(feat\. Subiri Jay\)](https://open.spotify.com/album/3T1cVHHZIzCIPUltJEfdHp) | 3:35 | 2024-06-07 |  |
+| [Umenipendelea](https://open.spotify.com/track/7q74HTRooNPpADpYeKKz0L) | [Obby Alpha](https://open.spotify.com/artist/0PN2wNxxBHNUa4OQPb1ev6), [S2kizzy](https://open.spotify.com/artist/3qnWVd92pqdPqRk7GGnuMc) | [Umenipendelea](https://open.spotify.com/album/4IYmge0zN2JjU37G2SatPT) | 4:00 | 2026-12-11 |  |
 | [Umenipendelea](https://open.spotify.com/track/7vtGFwGDUSkxwaENLmTy8t) | [Zion Njeri](https://open.spotify.com/artist/39Kc4S8IXSqU4dO6UivqL6), [Obby Alpha](https://open.spotify.com/artist/0PN2wNxxBHNUa4OQPb1ev6) | [Umenipendelea](https://open.spotify.com/album/4YZGrBvcUDWCXMR7WJ82bn) | 3:55 | 2025-08-08 | 2026-04-24 |
 | [Umenipima](https://open.spotify.com/track/1G8ncoUZqI0R6AizwXRuR8) | [Obby Alpha](https://open.spotify.com/artist/0PN2wNxxBHNUa4OQPb1ev6) | [Umenipima](https://open.spotify.com/album/1KlFkmIt9Cvg9Z00Z7ng7T) | 4:35 | 2025-03-14 |  |
 | [Umenitendea](https://open.spotify.com/track/5WhazdGfAcEAsdkFlPDrDv) | [Angaza Singers](https://open.spotify.com/artist/1TP3yP8t1j51qOgC1yFuMM) | [Tangu Mwanzo](https://open.spotify.com/album/70AH9ZkKrDBzoB8lRs6pL9) | 6:17 | 2022-06-24 | 2023-06-09 |

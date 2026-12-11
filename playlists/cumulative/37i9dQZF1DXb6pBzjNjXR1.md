@@ -4,7 +4,7 @@
 
 > Listen to the best in AfroTech as it travels the world's dancefloors\. Cover: <a href="https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE?si=IDV6FFKHTZqZY6esFdH2\-A">Thakzin</a>
 
-368 songs - 1 day 14 hr 52 min
+370 songs - 1 day 15 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -65,11 +65,13 @@
 | [Bokahohle](https://open.spotify.com/track/4VZWAuOqhiu260B77d2ngp) | [Drumetic Boyz](https://open.spotify.com/artist/2NQ0f4GcMFHv5rwZIoyQyB) | [Bokahohle](https://open.spotify.com/album/2HYMSEeaqTMu0mN9jSkDDC) | 8:08 | 2025-01-13 | 2025-01-31 |
 | [Bozza Mthathe](https://open.spotify.com/track/4TVq89a085gdNh8QZps0h1) | [Thakzin](https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE) | [Bozza Mthathe / Release & Sustain](https://open.spotify.com/album/5qGLCLdPiBmizIwl5cnbjC) | 6:24 | 2025-07-31 |  |
 | [Bumblebee](https://open.spotify.com/track/5l9P47axQgVYwdeTj2sXcj) | [Fka Mash](https://open.spotify.com/artist/6tooLez7Cq2bgY60m3TJMq), [Sio](https://open.spotify.com/artist/4hIQjO5iXCXx71iZBQQ1Jh) | [Bumblebee](https://open.spotify.com/album/61xF9hB3dvdF6Tlyge7F0P) | 3:38 | 2022-08-11 | 2023-03-18 |
+| [Bun Is Bun!](https://open.spotify.com/track/03fFGoob44yTJstYZkpkXG) | [Bun Xapa](https://open.spotify.com/artist/0tD4QlKohHKqpuPZKELnwZ) | [Bun Is Bun!](https://open.spotify.com/album/4bhAOO1bAljTnlfNleZvRH) | 2:00 | 2026-12-10 |  |
 | [Butterfly Effect](https://open.spotify.com/track/6IGshkJ1U1oWVG8sYUbsBT) | [Joezi](https://open.spotify.com/artist/2mC93i8OOfK2jpFERbVv8B), [Tayllor](https://open.spotify.com/artist/0Z4yZfeuvWVBh1U6vNeYbD), [Tabia](https://open.spotify.com/artist/3fvAIzLvQim7Bas6O8FCK8) | [Butterfly Effect](https://open.spotify.com/album/62CYRv7rxEQj8WMtytCVFA) | 3:44 | 2025-06-12 | 2025-07-04 |
 | [Caiiro's Boot](https://open.spotify.com/track/7vXizBaB23NIwuUrwvgR8k) | [Mtee\-Mbanaire](https://open.spotify.com/artist/1o4Ot6Rhb8SrOR06YDci2y) | [Pair Of Boot](https://open.spotify.com/album/1FbUpi0eFz6CxnKjTB0joh) | 7:16 | 2025-05-15 | 2025-06-13 |
 | [Chaak](https://open.spotify.com/track/421Eli1NCAJLQu2HUd57Yl) | [Emmanuel Jal](https://open.spotify.com/artist/2yWskGGwMOlBGeIAVgfsgm), [Bun Xapa](https://open.spotify.com/artist/0tD4QlKohHKqpuPZKELnwZ) | [Chaak](https://open.spotify.com/album/0vY8kHv6gujFCWyUCnQ1Eq) | 4:21 | 2025-01-30 | 2025-07-04 |
 | [Chambers](https://open.spotify.com/track/1fvE8vUJmBQQyuIOKYvgiz) | [Candy Man](https://open.spotify.com/artist/6jeexjc4jgw4TN9Ql7Ccor) | [Chambers](https://open.spotify.com/album/1iSRp7cU9eDJqQXhU00vg3) | 6:30 | 2024-05-10 | 2025-06-13 |
 | [Chest \(feat\. PLXYGRND, Afrolektra\)](https://open.spotify.com/track/5d9bdcMu72v7NvT4i5x7CL) | [ADO](https://open.spotify.com/artist/2OAEsMvEXwG6AQQ7lHkHZ4), [Vuyina](https://open.spotify.com/artist/7pJgT4zdoIemiYQjpD8QFw), [Afrolektra](https://open.spotify.com/artist/0qy73oup9yKKAO8TsRoS1g), [PLXYGRND](https://open.spotify.com/artist/50PvUnXVMTdV9KRCcbxFMp) | [Chest \(feat\. PLXYGRND, Afrolektra\)](https://open.spotify.com/album/2t69ZCzLoLxryeJpgIVYfU) | 4:01 | 2023-12-08 | 2024-05-11 |
+| [Chymera](https://open.spotify.com/track/5WozdFTd6UtYqDGblANYEe) | [Jazzuelle](https://open.spotify.com/artist/2jDw8yQFISqLWdK63ITATu) | [The Calling Of Ime EP](https://open.spotify.com/album/5LK39UCdbQGmYEia8De5rK) | 6:49 | 2026-12-10 |  |
 | [Clarity \- Shredded Mix](https://open.spotify.com/track/5oAaNT8wiuSjHoGLIbJnRU) | [Shredder SA](https://open.spotify.com/artist/6hBPDqbndpJwIQjTXJRd7h) | [Clarity \(Shredded Mix\)](https://open.spotify.com/album/1u8BcbmT09Ue7dIYpamP1S) | 5:41 | 2022-09-09 | 2023-11-01 |
 | [Closer](https://open.spotify.com/track/4Pqume6IMFJO51bv9v3Joz) | [Loudr](https://open.spotify.com/artist/5hHhTaBiDryLXDgfZCIFHj), [SOUNDS HUMAN](https://open.spotify.com/artist/6WHYUrDNIYet9SahwHGa1G), [S.A.N.E](https://open.spotify.com/artist/1HtqQiqjT43djCWjzI9Nti) | [Closer](https://open.spotify.com/album/78fVXahvUO9sKQqsptYthB) | 2:35 | 2025-08-21 |  |
 | [Cradle in War](https://open.spotify.com/track/1GFpaXJPjhslgPE92SUPZW) | [Double Drop](https://open.spotify.com/artist/1KiSpGrzs4IkIUb83atLVr) | [Subah](https://open.spotify.com/album/0jgsoKNlPvtnQstROMXxIZ) | 5:34 | 2023-01-19 | 2024-07-27 |

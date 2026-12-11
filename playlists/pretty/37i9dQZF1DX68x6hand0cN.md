@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX68x6hand0cN.md) - [plain]
 
 > Take another hit.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,057,309 likes - 100 songs - 4 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,057,290 likes - 100 songs - 4 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX68x6hand0cN.md) - [plain]
 | 99 | [Imagine](https://open.spotify.com/track/2Gzty1Qq6pFPaE6g8NAB3L) | [Jul](https://open.spotify.com/artist/3IW7ScrzXmPvZhB27hmfgy) | [Imagine](https://open.spotify.com/album/309TyIsxGoKWwpaEA06mCz) | 3:17 |
 | 100 | [TIKI TAKA](https://open.spotify.com/track/2RMALBOw1E6ZDJJEPGrKif) | [Ashafar](https://open.spotify.com/artist/438nTuoZFCZCyBl33jE9dU), [RAF Camora](https://open.spotify.com/artist/0Dvx6p8JDyzeOPGmaCIH1L), [Elai](https://open.spotify.com/artist/41qfKbF6qreDxiWBmOX39N) | [TIKI TAKA](https://open.spotify.com/album/6bIYFuAoPgqTyMUoWLSd7d) | 3:48 |
 
-Snapshot ID: `AAAAAGd55w3BzYUtpD8VPceitMBrHrlF`
+Snapshot ID: `AAAAABuN4ijec+ZEpP2ZCHtaoPOXMdpC`

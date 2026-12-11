@@ -2,7 +2,7 @@
 
 ### [Hot Country](https://open.spotify.com/playlist/37i9dQZF1DX1lVhptIYRda)
 
-> Today's top country hits\. Cover: Lainey Wilson
+> Join Spotify and St\. Jude in the fight against childhood cancer at MusicGives.org ❤️ Cover: Tucker Wetmore
 
 1,054 songs - 2 day 9 hr 6 min
 

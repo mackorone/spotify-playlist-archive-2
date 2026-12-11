@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,525 likes - 88 songs - 5 hr 18 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,532 likes - 89 songs - 5 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -96,5 +96,6 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 86 | [Bad Omens](https://open.spotify.com/track/6avpcNvUmrYvdX0egVyjeU) | [The UNSOLVED](https://open.spotify.com/artist/2o8svnvt9r8DbgH2DHvtCO) | [Bad Omens](https://open.spotify.com/album/0uIbKWU808kXMrY9KJLRSD) | 3:53 |
 | 87 | [Wildfire](https://open.spotify.com/track/6b6zHUqfljsAoNdSwr4sIe) | [finding light](https://open.spotify.com/artist/6KC3fFczcODdiMKk0RzsFX) | [Wildfire](https://open.spotify.com/album/6Phdnlfh3jH3okO1HFRxdT) | 2:52 |
 | 88 | [Omitted from the Obituary](https://open.spotify.com/track/4xE4bKu27HwdG9Mk0Qfhi7) | [Richard Daub](https://open.spotify.com/artist/3blFR20whkRSrgXce4kemu) | [Richard Daub II](https://open.spotify.com/album/316gJgjIasKjY3HjGDgZ8I) | 5:27 |
+| 89 | [Reluctant Gods](https://open.spotify.com/track/2uM1I7M7Ro7iRMAQwN6FKA) | [The Stines](https://open.spotify.com/artist/1E9xKu2r3ILf5eM3ReCQnq) | [Kamikaze Karma](https://open.spotify.com/album/62KBVCs7pIdfzVngUYC6FP) | 3:42 |
 
-Snapshot ID: `AAAHe+Sc78QzqIjhVe1QGH3Wpt4iP6vf`
+Snapshot ID: `AAAHfLax2rDvQ+oKPkVGx98qWNOkq7uo`

@@ -8137,6 +8137,32 @@
     },
     {
       "album": {
+        "name": "Everlasting (W&W Out-A-Space Remix)",
+        "url": "https://open.spotify.com/album/1Z78HHwXjoWrcvFHX2dHUZ"
+      },
+      "artists": [
+        {
+          "name": "Armin van Buuren",
+          "url": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
+        },
+        {
+          "name": "SACHA",
+          "url": "https://open.spotify.com/artist/1VP5hxNzge9bfbtDvCJwFG"
+        },
+        {
+          "name": "W&W",
+          "url": "https://open.spotify.com/artist/2rTo8KIkBTFjQS7VvaKYQ4"
+        }
+      ],
+      "date_added": "2026-12-09",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169285,
+      "name": "Everlasting - W&W Out-A-Space Remix",
+      "url": "https://open.spotify.com/track/6NOA7Dv6AHkXfxFFkc8y4Z"
+    },
+    {
+      "album": {
         "name": "Every Other Way (Adam Ellis Remix)",
         "url": "https://open.spotify.com/album/5udCLW82EKRHiUtpcmHLn3"
       },
@@ -25334,7 +25360,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 173333,
       "name": "Take Me Home",
       "url": "https://open.spotify.com/track/2gMEsJfYojkFVlOC9gYhxH"

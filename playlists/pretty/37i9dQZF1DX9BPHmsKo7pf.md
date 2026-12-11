@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9BPHmsKo7pf.md) - [plain]
 
 > Cele mai de succes 50 de hituri în România\. Cover: Aerozen
 
-[Spotify](https://open.spotify.com/user/spotify) - 128,184 likes - 50 songs - 2 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 128,173 likes - 50 songs - 2 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9BPHmsKo7pf.md) - [plain]
 | 49 | [Picătura chinezească](https://open.spotify.com/track/0fGFLZiZq254TEntlRzHLf) | [Irina Rimes](https://open.spotify.com/artist/1OQa8VMULlbmbFmDcdfBZj) | [Picătura chinezească](https://open.spotify.com/album/1eM9CGb5d8ymqhMtZ5Nyor) | 4:51 |
 | 50 | [O să regreți](https://open.spotify.com/track/1RK4fhDFMGqndDf05EivR3) | [MADATORRICELLI](https://open.spotify.com/artist/4y2uMVYqHq7SlTTfBQpdsJ), [Alex Bittman](https://open.spotify.com/artist/7bUZ8Ldf1LQgtmRAC8jzZA) | [O să regreți](https://open.spotify.com/album/50mi0Zgpsu7y9RVUXHI2Qn) | 3:21 |
 
-Snapshot ID: `AAAAALNdHrPpD3pnSYZEz1IEPUjgOgxJ`
+Snapshot ID: `AAAAAOs1WZDTSX230ygCkLT3avsvw5AB`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaycfqyBao40.md) - [plain]
 
 > Music featured in the Prime Original series, Carrie\. Now streaming on Prime Video.
 
-[Spotify](https://open.spotify.com/user/spotify) - 19,270 likes - 75 songs - 4 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,318 likes - 75 songs - 4 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaycfqyBao40.md) - [plain]
 | 74 | [Limelight](https://open.spotify.com/track/3u5vIPxmStfoBu6Q4PaocC) | [Phoebz](https://open.spotify.com/artist/7ewOUpx0TJJu5edGtSFCXb) | [Limelight](https://open.spotify.com/album/3XilbH3lrEqXRj0Z7683om) | 3:25 |
 | 75 | [Goodbye, Old Friend](https://open.spotify.com/track/7ICqrDwJVol0urvgt2GGGY) | [Alexandra Savior](https://open.spotify.com/artist/2qqZbV6smvvtohQOUgZqKa) | [Beneath The Lilypad](https://open.spotify.com/album/3nuV6fPLQr62sQpBRBz1Pf) | 3:44 |
 
-Snapshot ID: `AAAAAGPmrcSo8Q/KKbNcUaOB5PVX9nNt`
+Snapshot ID: `AAAAAL8DasDFb/+AVQEocZjR4E9HjQkP`

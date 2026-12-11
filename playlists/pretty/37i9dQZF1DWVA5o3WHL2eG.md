@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: badmómzjay
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,812 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,810 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -46,8 +46,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 36 | [Cowboy Mouth](https://open.spotify.com/track/32ruS79cMp2lGIGajqGbEH) | [Sofie Royer](https://open.spotify.com/artist/2P2BXSc0Wxpf10Fpno38rl) | [before/after](https://open.spotify.com/album/0GWYy4xCHdEnL9Y4KJR1p1) | 3:29 |
 | 37 | [The Pretender](https://open.spotify.com/track/2oGgKnec1RtBsC2N1izzAY) | [My Ugly Clementine](https://open.spotify.com/artist/5PLynKfQumQiB3ihXcG28Y) | [Apply Autonomy](https://open.spotify.com/album/1NsZcfFWbnBl1Na5dFY2bh) | 3:32 |
 | 38 | [CHROME H<3RTS](https://open.spotify.com/track/4N9yrcEtcYE00hniOHxRRh) | [tosha](https://open.spotify.com/artist/5jkiK9die380dtxct1EnEQ) | [CHROME H<3RTS](https://open.spotify.com/album/3TMHxqr3cVOlj28hIFSOBi) | 2:30 |
-| 39 | [Save You](https://open.spotify.com/track/0yRy7vY6LV9071w4kS0MCO) | [Anna Ullrich](https://open.spotify.com/artist/50KbwRJgMFxSmT50FamuDN) | [Save You](https://open.spotify.com/album/6F5GN6Jhh60wjYQ28IIrR9) | 4:09 |
-| 40 | [20 & Irgendwas](https://open.spotify.com/track/4XGTVDCdhr59bBX8CGtlTG) | [Eli Preiss](https://open.spotify.com/artist/7JmNUb5QPlIV4psjRqNsID) | [20 & Irgendwas](https://open.spotify.com/album/6GML2MUWcdaHIXtJXzO66D) | 2:46 |
+| 39 | [20 & Irgendwas](https://open.spotify.com/track/4XGTVDCdhr59bBX8CGtlTG) | [Eli Preiss](https://open.spotify.com/artist/7JmNUb5QPlIV4psjRqNsID) | [20 & Irgendwas](https://open.spotify.com/album/6GML2MUWcdaHIXtJXzO66D) | 2:46 |
+| 40 | [Save You](https://open.spotify.com/track/0yRy7vY6LV9071w4kS0MCO) | [Anna Ullrich](https://open.spotify.com/artist/50KbwRJgMFxSmT50FamuDN) | [Save You](https://open.spotify.com/album/6F5GN6Jhh60wjYQ28IIrR9) | 4:09 |
 | 41 | [24/7](https://open.spotify.com/track/1WL00S2ZMYdvQ7wCNDnlze) | [Luna Simao](https://open.spotify.com/artist/7zXcUC3oYfken45edomJZC) | [24/7](https://open.spotify.com/album/0fLRAkFO7IYlpn4ukQaDi1) | 2:23 |
 | 42 | [Whatever](https://open.spotify.com/track/77or6m4vxYAhLTaQQh3DkR) | [Lina\-Mariah](https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav) | [I Feel Like Shit And It's All Your Fault](https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn) | 2:48 |
 | 43 | [Deinetwegen](https://open.spotify.com/track/7CEL6UDVvwJfUSWc4cdFPi) | [maïa](https://open.spotify.com/artist/3bcCrzlcDxhgXEsk5sqgmR) | [Hinter Meiner Zunge](https://open.spotify.com/album/6kaF0hoHAMefyi7izKy6TH) | 3:04 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 49 | [Fantasie](https://open.spotify.com/track/1MI0ZaXmcyNl98WeYVzWAb) | [ANNY](https://open.spotify.com/artist/4jFYJxnO6fjK8ZGc6JUyUw) | [Fantasie](https://open.spotify.com/album/38ToqQyXJFIJopgqpOfJNe) | 2:42 |
 | 50 | [do it for the plot](https://open.spotify.com/track/0zkVOcLijCmBwARQEW9v42) | [Josi Miller](https://open.spotify.com/artist/4xII91OL7Sf5ppZ5tBtLga), [Mulay](https://open.spotify.com/artist/6hxUwSTKTLQoKGmKHLle54) | [how to break your heart](https://open.spotify.com/album/1RVzFXzp4mYxJn4FsmhMsP) | 2:28 |
 
-Snapshot ID: `AAAAAFngYz9w5ntgucYEqwdR17ojyv0/`
+Snapshot ID: `AAAAAJcVZCw59Puf4dbuG2819J+etxji`

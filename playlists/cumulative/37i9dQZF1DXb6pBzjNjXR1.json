@@ -1307,6 +1307,24 @@
     },
     {
       "album": {
+        "name": "Bun Is Bun!",
+        "url": "https://open.spotify.com/album/4bhAOO1bAljTnlfNleZvRH"
+      },
+      "artists": [
+        {
+          "name": "Bun Xapa",
+          "url": "https://open.spotify.com/artist/0tD4QlKohHKqpuPZKELnwZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120500,
+      "name": "Bun Is Bun!",
+      "url": "https://open.spotify.com/track/03fFGoob44yTJstYZkpkXG"
+    },
+    {
+      "album": {
         "name": "Butterfly Effect",
         "url": "https://open.spotify.com/album/62CYRv7rxEQj8WMtytCVFA"
       },
@@ -1418,6 +1436,24 @@
       "duration_ms": 241250,
       "name": "Chest (feat. PLXYGRND, Afrolektra)",
       "url": "https://open.spotify.com/track/5d9bdcMu72v7NvT4i5x7CL"
+    },
+    {
+      "album": {
+        "name": "The Calling Of Ime EP",
+        "url": "https://open.spotify.com/album/5LK39UCdbQGmYEia8De5rK"
+      },
+      "artists": [
+        {
+          "name": "Jazzuelle",
+          "url": "https://open.spotify.com/artist/2jDw8yQFISqLWdK63ITATu"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 409385,
+      "name": "Chymera",
+      "url": "https://open.spotify.com/track/5WozdFTd6UtYqDGblANYEe"
     },
     {
       "album": {

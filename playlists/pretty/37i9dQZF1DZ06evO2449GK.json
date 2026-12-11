@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 66120,
+  "num_followers": 66137,
   "original_name": "This Is Alcolirykoz",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAAAmZeLMZa7QHoECNGDFGxwL",
+  "snapshot_id": "axiaAAAAAACvDAi2m2g2jnlv7/DJqedD",
   "tracks": [
     {
       "added_at": null,
@@ -99,22 +99,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "La Funa",
-        "url": "https://open.spotify.com/album/02wmDilrBYFz0cSkkhpmmI"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 210989,
-      "name": "La Funa",
-      "url": "https://open.spotify.com/track/3hs125LehJcsqxtgvzlU9e"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Servicios Ambulatorioz",
         "url": "https://open.spotify.com/album/13AZK07VZhsbPB5KhlRaw2"
       },
@@ -127,6 +111,22 @@
       "duration_ms": 201813,
       "name": "Normal",
       "url": "https://open.spotify.com/track/2Dj24olIFAq8Z9MlWndo6U"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "La Funa",
+        "url": "https://open.spotify.com/album/02wmDilrBYFz0cSkkhpmmI"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 210989,
+      "name": "La Funa",
+      "url": "https://open.spotify.com/track/3hs125LehJcsqxtgvzlU9e"
     },
     {
       "added_at": null,
@@ -167,22 +167,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Sancocho en Le\u00f1a",
-        "url": "https://open.spotify.com/album/0TgM0NVtPWfm1aPCYrbWaa"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 176000,
-      "name": "Sancocho en Le\u00f1a",
-      "url": "https://open.spotify.com/track/1QUqKGKN1GvzA2qvAYi2cp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Servicios Ambulatorioz",
         "url": "https://open.spotify.com/album/13AZK07VZhsbPB5KhlRaw2"
       },
@@ -199,6 +183,22 @@
       "duration_ms": 226893,
       "name": "El Malo de la Pel\u00edcula",
       "url": "https://open.spotify.com/track/66maa6bpHoJjsmtozGChDf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Sancocho en Le\u00f1a",
+        "url": "https://open.spotify.com/album/0TgM0NVtPWfm1aPCYrbWaa"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 176000,
+      "name": "Sancocho en Le\u00f1a",
+      "url": "https://open.spotify.com/track/1QUqKGKN1GvzA2qvAYi2cp"
     },
     {
       "added_at": null,
@@ -251,6 +251,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 180674,
+      "name": "Exilio",
+      "url": "https://open.spotify.com/track/6xcQyYIR9yLfr5Co0MKU1X"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Aranjuez",
         "url": "https://open.spotify.com/album/3VXuNp5vOx2aX2tfe6AaYm"
       },
@@ -287,6 +303,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 120131,
+      "name": "Simposio",
+      "url": "https://open.spotify.com/track/25EN9r3aHItKQ3ERIh3HY3"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Efectos Secundarios",
         "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
       },
@@ -311,6 +343,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Anarcolirykoz",
+        "url": "https://open.spotify.com/album/21wfgUoxj9SBtHjZrlF66I"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        },
+        {
+          "name": "Bajo Tierra",
+          "url": "https://open.spotify.com/artist/3QyEoyQFrPTPxE01tTxjNm"
+        }
+      ],
+      "duration_ms": 235000,
+      "name": "TNT",
+      "url": "https://open.spotify.com/track/0eaXWFl4NKrL14zGqOVRt8"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Servicios Ambulatorioz",
         "url": "https://open.spotify.com/album/13AZK07VZhsbPB5KhlRaw2"
       },
@@ -323,6 +375,26 @@
       "duration_ms": 244120,
       "name": "Chang\u00f3",
       "url": "https://open.spotify.com/track/3QhblCgkjpbYIkB6kfMsyE"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        },
+        {
+          "name": "Tito Agudelo",
+          "url": "https://open.spotify.com/artist/4E20VVE4wb20LhvtMqfZ49"
+        }
+      ],
+      "duration_ms": 196853,
+      "name": "Re-Sentido (feat. Tito Agudelo)",
+      "url": "https://open.spotify.com/track/2OucI7xJfZzzvbJAFvEv6N"
     },
     {
       "added_at": null,
@@ -356,29 +428,13 @@
           "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
         },
         {
-          "name": "Bajo Tierra",
-          "url": "https://open.spotify.com/artist/3QyEoyQFrPTPxE01tTxjNm"
+          "name": "Daym\u00e9 Arocena",
+          "url": "https://open.spotify.com/artist/6LcWO77VeIUPqNY22N3fI0"
         }
       ],
-      "duration_ms": 235000,
-      "name": "TNT",
-      "url": "https://open.spotify.com/track/0eaXWFl4NKrL14zGqOVRt8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 180674,
-      "name": "Exilio",
-      "url": "https://open.spotify.com/track/6xcQyYIR9yLfr5Co0MKU1X"
+      "duration_ms": 220000,
+      "name": "Estetograma",
+      "url": "https://open.spotify.com/track/6i9kgNiuLPFKr8hepwkatB"
     },
     {
       "added_at": null,
@@ -395,6 +451,26 @@
       "duration_ms": 210466,
       "name": "N.A.D.A.",
       "url": "https://open.spotify.com/track/6VpPd9Ka03ktsqQ4ucW1BD"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        },
+        {
+          "name": "Debi Nova",
+          "url": "https://open.spotify.com/artist/5zaG384VZzAb6AMfEnSy2r"
+        }
+      ],
+      "duration_ms": 216136,
+      "name": "Lapo de Enero (feat. Debi Nova)",
+      "url": "https://open.spotify.com/track/2uAqoxEqhipk1eSlI6ESA1"
     },
     {
       "added_at": null,
@@ -419,42 +495,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Anarcolirykoz",
-        "url": "https://open.spotify.com/album/21wfgUoxj9SBtHjZrlF66I"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        },
-        {
-          "name": "Daym\u00e9 Arocena",
-          "url": "https://open.spotify.com/artist/6LcWO77VeIUPqNY22N3fI0"
-        }
-      ],
-      "duration_ms": 220000,
-      "name": "Estetograma",
-      "url": "https://open.spotify.com/track/6i9kgNiuLPFKr8hepwkatB"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 120131,
-      "name": "Simposio",
-      "url": "https://open.spotify.com/track/25EN9r3aHItKQ3ERIh3HY3"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "En Letras May\u00fasculas (Reedici\u00f3n 2018)",
         "url": "https://open.spotify.com/album/4pnGRjkikanhqwLk0F98iW"
       },
@@ -467,6 +507,30 @@
       "duration_ms": 218040,
       "name": "Fruko y Sus Presos (2.018)",
       "url": "https://open.spotify.com/track/3wLZplvZc5OOSpKRxr9Uky"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Pantone",
+        "url": "https://open.spotify.com/album/4KIYSo2O5ZqH03VeHXsWNX"
+      },
+      "artists": [
+        {
+          "name": "No Rules Clan",
+          "url": "https://open.spotify.com/artist/6i28S1MHCSNJtufoq0DnPv"
+        },
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        },
+        {
+          "name": "El Arkeologo",
+          "url": "https://open.spotify.com/artist/6IB7haQdDZM6rdSssVRHre"
+        }
+      ],
+      "duration_ms": 265488,
+      "name": "Quien Va",
+      "url": "https://open.spotify.com/track/21WsQHnPcE2nGM7RUyuEay"
     },
     {
       "added_at": null,
@@ -503,50 +567,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        },
-        {
-          "name": "Tito Agudelo",
-          "url": "https://open.spotify.com/artist/4E20VVE4wb20LhvtMqfZ49"
-        }
-      ],
-      "duration_ms": 196853,
-      "name": "Re-Sentido (feat. Tito Agudelo)",
-      "url": "https://open.spotify.com/track/2OucI7xJfZzzvbJAFvEv6N"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Pantone",
-        "url": "https://open.spotify.com/album/4KIYSo2O5ZqH03VeHXsWNX"
-      },
-      "artists": [
-        {
-          "name": "No Rules Clan",
-          "url": "https://open.spotify.com/artist/6i28S1MHCSNJtufoq0DnPv"
-        },
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        },
-        {
-          "name": "El Arkeologo",
-          "url": "https://open.spotify.com/artist/6IB7haQdDZM6rdSssVRHre"
-        }
-      ],
-      "duration_ms": 265488,
-      "name": "Quien Va",
-      "url": "https://open.spotify.com/track/21WsQHnPcE2nGM7RUyuEay"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Servicios Ambulatorioz",
         "url": "https://open.spotify.com/album/13AZK07VZhsbPB5KhlRaw2"
       },
@@ -567,6 +587,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Inmensa Minor\u00eda",
+        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 131707,
+      "name": "Eleg\u00eda",
+      "url": "https://open.spotify.com/track/6UgrEMxR5jnjGt62FzjMxB"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Viejas Recetas Remixes y Otras Rarezas",
         "url": "https://open.spotify.com/album/3D9RotS2JIfLMEVT1lfBu8"
       },
@@ -583,26 +619,6 @@
       "duration_ms": 183400,
       "name": "Los Genios de la Botella - Remix Gambeta",
       "url": "https://open.spotify.com/track/1vJKRRBEYz034bWewZz146"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        },
-        {
-          "name": "Debi Nova",
-          "url": "https://open.spotify.com/artist/5zaG384VZzAb6AMfEnSy2r"
-        }
-      ],
-      "duration_ms": 216136,
-      "name": "Lapo de Enero (feat. Debi Nova)",
-      "url": "https://open.spotify.com/track/2uAqoxEqhipk1eSlI6ESA1"
     },
     {
       "added_at": null,
@@ -675,22 +691,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Efectos Secundarios",
-        "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 233906,
-      "name": "Anestesia Local - Episodio 2",
-      "url": "https://open.spotify.com/track/2CjZxvQhqXQdMilp1tAJSX"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "10",
         "url": "https://open.spotify.com/album/6pNVucax5EH9Nf90F6qqBq"
       },
@@ -711,8 +711,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Inmensa Minor\u00eda",
-        "url": "https://open.spotify.com/album/4KOTj5gZVdvgCowcdO5YJo"
+        "name": "Efectos Secundarios",
+        "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
       },
       "artists": [
         {
@@ -720,9 +720,9 @@
           "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
         }
       ],
-      "duration_ms": 131707,
-      "name": "Eleg\u00eda",
-      "url": "https://open.spotify.com/track/6UgrEMxR5jnjGt62FzjMxB"
+      "duration_ms": 233906,
+      "name": "Anestesia Local - Episodio 2",
+      "url": "https://open.spotify.com/track/2CjZxvQhqXQdMilp1tAJSX"
     },
     {
       "added_at": null,
@@ -743,6 +743,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "El Despilfarro",
+        "url": "https://open.spotify.com/album/7vB3v0khrKFPp700YjLNgc"
+      },
+      "artists": [
+        {
+          "name": "Alcolirykoz",
+          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
+        }
+      ],
+      "duration_ms": 212920,
+      "name": "Let My People",
+      "url": "https://open.spotify.com/track/7FB8V2hRTVkqGiOXnHIfy9"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Efectos Secundarios",
         "url": "https://open.spotify.com/album/72fxZydAOtlLc4XiAWeFzq"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 177693,
       "name": "No Hay Flores en Venus",
       "url": "https://open.spotify.com/track/7phGc1gPOFCbhC5RVLpRCf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "El Despilfarro",
-        "url": "https://open.spotify.com/album/7vB3v0khrKFPp700YjLNgc"
-      },
-      "artists": [
-        {
-          "name": "Alcolirykoz",
-          "url": "https://open.spotify.com/artist/3ygJTpJJIK7eEeC2EFRl9D"
-        }
-      ],
-      "duration_ms": 212920,
-      "name": "Let My People",
-      "url": "https://open.spotify.com/track/7FB8V2hRTVkqGiOXnHIfy9"
     },
     {
       "added_at": null,

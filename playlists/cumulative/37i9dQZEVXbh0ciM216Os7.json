@@ -11994,7 +11994,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 235000,
       "name": "Caminhos - Rance 1500 Remix",
       "url": "https://open.spotify.com/track/0uBVaxvl1jyOFRz6wkz7JK"
@@ -15036,7 +15036,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151384,
       "name": "Company Pt. 4 (feat. USHER)",
       "url": "https://open.spotify.com/track/65srnB2PPBmh0Svi3SrPbL"
@@ -22978,7 +22978,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169285,
       "name": "Everlasting - W&W Out-A-Space Remix",
       "url": "https://open.spotify.com/track/6NOA7Dv6AHkXfxFFkc8y4Z"
@@ -22996,7 +22996,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 105542,
       "name": "Every Conservative in America Right Now",
       "url": "https://open.spotify.com/track/3txTp1uY3dH484j0AATj19"
@@ -27944,6 +27944,24 @@
       "duration_ms": 208163,
       "name": "Geboren Damit",
       "url": "https://open.spotify.com/track/00y0iT9k62y0gB485VST2S"
+    },
+    {
+      "album": {
+        "name": "Sagas",
+        "url": "https://open.spotify.com/album/6U8JQ3mHpHp3MTp91jjTUX"
+      },
+      "artists": [
+        {
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 48412,
+      "name": "Geiteseidh",
+      "url": "https://open.spotify.com/track/2kL3fYI7dSdMSpmt8SRoBy"
     },
     {
       "album": {
@@ -37634,7 +37652,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 251707,
       "name": "Infinite",
       "url": "https://open.spotify.com/track/4gmfWIk4cyu7jGHLUVoryg"
@@ -37740,7 +37758,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 149360,
       "name": "inshallah",
       "url": "https://open.spotify.com/track/0TunvMyFJM6EzZvUR9Znch"
@@ -37878,6 +37896,24 @@
       "duration_ms": 116878,
       "name": "INTRO (HIT ME HARD AND SOFT TOUR)",
       "url": "https://open.spotify.com/track/43ZbuNZJFbgGsYR5zq5ZKd"
+    },
+    {
+      "album": {
+        "name": "The Greatest 30 Years On Earth (Live)",
+        "url": "https://open.spotify.com/album/2S7qPcX4ZJqTS8Y5mfT4GC"
+      },
+      "artists": [
+        {
+          "name": "Nightwish",
+          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76480,
+      "name": "Intro - Live in Amsterdam 2022",
+      "url": "https://open.spotify.com/track/7MD9nc5cr55Z7lbdkqPRNK"
     },
     {
       "album": {
@@ -45253,6 +45289,28 @@
     },
     {
       "album": {
+        "name": "Lose Myself (Ian Asher Remix)",
+        "url": "https://open.spotify.com/album/1tWQV1jrCY4yohxATT67Lq"
+      },
+      "artists": [
+        {
+          "name": "La Roux",
+          "url": "https://open.spotify.com/artist/3K2zB87GZv1krx031en5VA"
+        },
+        {
+          "name": "Ian Asher",
+          "url": "https://open.spotify.com/artist/5IrxhrMyvZxzgPYrC9j2km"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144995,
+      "name": "Lose Myself - Ian Asher Remix",
+      "url": "https://open.spotify.com/track/0Ietl66ylhFUMekayCkmot"
+    },
+    {
+      "album": {
         "name": "Loser",
         "url": "https://open.spotify.com/album/3xIGAElZCxV44QtMvXrPMa"
       },
@@ -49576,7 +49634,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 222219,
       "name": "Mr. Brightside",
       "url": "https://open.spotify.com/track/0YU9XmRMEyLoU51stMLFkj"
@@ -49746,10 +49804,28 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 183004,
       "name": "Murder on My Mind x Pumped Up Kicks",
       "url": "https://open.spotify.com/track/5dHVD2Tek4WRdso1RGCquP"
+    },
+    {
+      "album": {
+        "name": "Murder on My Mind x Pumped up Kicks",
+        "url": "https://open.spotify.com/album/3P8bN3RSfsuAEs8k3qlpVh"
+      },
+      "artists": [
+        {
+          "name": "Veyrix",
+          "url": "https://open.spotify.com/artist/5IHDFszbPgT7WonLsv62Me"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157500,
+      "name": "Murder on My Mind x Pumped up Kicks",
+      "url": "https://open.spotify.com/track/6CPO45nnTSr1h1uHtvExUw"
     },
     {
       "album": {
@@ -50394,6 +50470,24 @@
       "duration_ms": 170941,
       "name": "my mind is a mountain",
       "url": "https://open.spotify.com/track/6vBRAhaSk91csuuWtttPf8"
+    },
+    {
+      "album": {
+        "name": "My Moon My Man",
+        "url": "https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k"
+      },
+      "artists": [
+        {
+          "name": "FINNEAS",
+          "url": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202217,
+      "name": "My Moon My Man",
+      "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe"
     },
     {
       "album": {
@@ -54175,6 +54269,24 @@
     },
     {
       "album": {
+        "name": "On Me",
+        "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM"
+      },
+      "artists": [
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236548,
+      "name": "On Me",
+      "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
+    },
+    {
+      "album": {
         "name": "SSetilian",
         "url": "https://open.spotify.com/album/5d7jY9zDFqC9aSWHw2jeLk"
       },
@@ -55730,7 +55842,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 106957,
       "name": "OUT OF MY MIND",
       "url": "https://open.spotify.com/track/4MXFcXnEb4JzG6h4vpiUWB"
@@ -56102,7 +56214,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 227176,
       "name": "Pa Que Te Diviertas",
       "url": "https://open.spotify.com/track/6sq21QQqZokptDkGorHcXX"
@@ -57004,6 +57116,44 @@
       "duration_ms": 210430,
       "name": "Peace of Mind (feat. 9th Wonder)",
       "url": "https://open.spotify.com/track/21EuwZ7A0SxwVKNHXNF7ed"
+    },
+    {
+      "album": {
+        "name": "Whatchu Bringing? - A COLORS JAM",
+        "url": "https://open.spotify.com/album/5DJC65T3GhXWrTvgSnSj1p"
+      },
+      "artists": [
+        {
+          "name": "Terrace Martin",
+          "url": "https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz"
+        },
+        {
+          "name": "Dinner Party",
+          "url": "https://open.spotify.com/artist/6p70iKebfMSl8zbkiEwOtS"
+        },
+        {
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Kamasi Washington",
+          "url": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU"
+        },
+        {
+          "name": "9thWonder",
+          "url": "https://open.spotify.com/artist/7qpn7YQymNwFUF7c2DSurH"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222461,
+      "name": "Peace of Mind - A COLORS JAM",
+      "url": "https://open.spotify.com/track/5MdUaa09HJuLgTuTYE9lix"
     },
     {
       "album": {
@@ -66742,7 +66892,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 233452,
       "name": "Slagt",
       "url": "https://open.spotify.com/track/4BYkjLZwnWsaxAEyrityaw"
@@ -67714,6 +67864,36 @@
       "duration_ms": 81375,
       "name": "someday (interlude)",
       "url": "https://open.spotify.com/track/5FJPZaKBFgnhl3DJ3qZGRh"
+    },
+    {
+      "album": {
+        "name": "Someday at Christmas (feat. Alex Isley)",
+        "url": "https://open.spotify.com/album/0Gi0TH6to9TZShPCNduDrM"
+      },
+      "artists": [
+        {
+          "name": "Adam Blackstone",
+          "url": "https://open.spotify.com/artist/01qe6O86TULkQwNofn1zgs"
+        },
+        {
+          "name": "Tarriona 'Tank' Ball",
+          "url": "https://open.spotify.com/artist/5XcCraRoLy8cGR4zLJ2JGN"
+        },
+        {
+          "name": "Terrace Martin",
+          "url": "https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz"
+        },
+        {
+          "name": "Alex Isley",
+          "url": "https://open.spotify.com/artist/7E2ioKxoxI2J94tUkIx6As"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237241,
+      "name": "Someday at Christmas (feat. Alex Isley)",
+      "url": "https://open.spotify.com/track/4yG4LdEEJI5aGGW0AixvYR"
     },
     {
       "album": {
@@ -69123,6 +69303,24 @@
     },
     {
       "album": {
+        "name": "Just Another Face (Demo) / Stanger Rises",
+        "url": "https://open.spotify.com/album/5YbasjaRbrldqGpJXi886m"
+      },
+      "artists": [
+        {
+          "name": "Modern Baseball",
+          "url": "https://open.spotify.com/artist/1HxXNvsraqrsgfmju1yKk8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 94978,
+      "name": "Stanger Rises",
+      "url": "https://open.spotify.com/track/11D1zwHvlyWyjwnnPCfnGB"
+    },
+    {
+      "album": {
         "name": "It's Me, Not You",
         "url": "https://open.spotify.com/album/2rPy6g5DGQBsb7g96xXFGI"
       },
@@ -70042,7 +70240,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 156000,
       "name": "Stoop So Low",
       "url": "https://open.spotify.com/track/5FraLyUHBydXSxDb8uYnm9"
@@ -77498,7 +77696,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 168169,
       "name": "Through The White",
       "url": "https://open.spotify.com/track/5EKuG9mCDOetoJMeARUI4u"
@@ -81986,7 +82184,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163829,
       "name": "Walk",
       "url": "https://open.spotify.com/track/7HwEYAlMzSareLa2imIcIl"
@@ -85238,6 +85436,24 @@
       "duration_ms": 135652,
       "name": "Wild",
       "url": "https://open.spotify.com/track/6HziIqUKIzfSAHOpVtALrL"
+    },
+    {
+      "album": {
+        "name": "Diamonds",
+        "url": "https://open.spotify.com/album/3IYGAq81Wzxj1PLW6PBKDc"
+      },
+      "artists": [
+        {
+          "name": "Waylon Jennings",
+          "url": "https://open.spotify.com/artist/7wCjDgV6nqBsHguQXPAaIM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176926,
+      "name": "Wild & Blue",
+      "url": "https://open.spotify.com/track/4eT5jTrWgiKMDT8MC3rgF3"
     },
     {
       "album": {

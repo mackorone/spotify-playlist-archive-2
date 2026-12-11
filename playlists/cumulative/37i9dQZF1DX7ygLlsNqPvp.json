@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-10-01",
-  "description": "The most intense local drill music firing up the continent. Cover:  Black Sherif",
+  "description": "The most intense local drill music firing up the continent. Cover:  O'Kenneth",
   "name": "Asakaa",
   "tracks": [
     {
@@ -122,6 +122,24 @@
       "duration_ms": 146729,
       "name": "6 To 6",
       "url": "https://open.spotify.com/track/4hFEmLwPcr1BAKM2HD9koF"
+    },
+    {
+      "album": {
+        "name": "TRAPEEZIUM",
+        "url": "https://open.spotify.com/album/1Y8eLDHlDa6iO7GQkpCdeD"
+      },
+      "artists": [
+        {
+          "name": "MANAMEPEE",
+          "url": "https://open.spotify.com/artist/7Grd9ffKTRRuNAt6RXTHzk"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131094,
+      "name": "Aba Jane",
+      "url": "https://open.spotify.com/track/6Av0AzALj5GnUJvWqIlIWu"
     },
     {
       "album": {
@@ -428,7 +446,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171884,
       "name": "Akata Nante3",
       "url": "https://open.spotify.com/track/1mDLimtdFvd0JvImqPdQAK"
@@ -562,6 +580,24 @@
       "duration_ms": 188575,
       "name": "AKOHWIE PARTY",
       "url": "https://open.spotify.com/track/46tzntjf7g802oKFoJQNqJ"
+    },
+    {
+      "album": {
+        "name": "Akosua",
+        "url": "https://open.spotify.com/album/6ocTN2HjKGo4dxBoPu59YA"
+      },
+      "artists": [
+        {
+          "name": "Dei Bie",
+          "url": "https://open.spotify.com/artist/5oewkD1c34xF6EQjxEfIFY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145370,
+      "name": "Akosua",
+      "url": "https://open.spotify.com/track/6TwyfMfmwffU1S0SKuBnnb"
     },
     {
       "album": {
@@ -2140,6 +2176,24 @@
       "duration_ms": 224744,
       "name": "Ekorso",
       "url": "https://open.spotify.com/track/04qEuAt4TR3p2KQlJecNsu"
+    },
+    {
+      "album": {
+        "name": "Ensi",
+        "url": "https://open.spotify.com/album/2ndCdRcwO2bgrf0IwdCskf"
+      },
+      "artists": [
+        {
+          "name": "Jay Bahd",
+          "url": "https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187736,
+      "name": "Ensi",
+      "url": "https://open.spotify.com/track/1slC2v1hhjXGAK7M31GYeb"
     },
     {
       "album": {
@@ -4263,6 +4317,24 @@
     },
     {
       "album": {
+        "name": "Monarchy",
+        "url": "https://open.spotify.com/album/4SDwtuq4DeKDpuWsLwOC17"
+      },
+      "artists": [
+        {
+          "name": "KWESI AMEWUGA",
+          "url": "https://open.spotify.com/artist/2CdvQgo8DCIOyScP9GDkDA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150033,
+      "name": "Monarchy",
+      "url": "https://open.spotify.com/track/27Lm0GV6qtmDnFEHkpo4sn"
+    },
+    {
+      "album": {
         "name": "MOOD",
         "url": "https://open.spotify.com/album/1bS9Kowm41KATu43nV62u4"
       },
@@ -4378,6 +4450,40 @@
       "duration_ms": 186906,
       "name": "My Bro",
       "url": "https://open.spotify.com/track/40PfZ3BA3B9DXqiOC7yUFh"
+    },
+    {
+      "album": {
+        "name": "Naughty Naughty",
+        "url": "https://open.spotify.com/album/4EJDXmPHeLDpd4tLNB6hiQ"
+      },
+      "artists": [
+        {
+          "name": "Skyface SDW",
+          "url": "https://open.spotify.com/artist/4R4KEZSjfEuuLyyqTiTVtG"
+        },
+        {
+          "name": "Beeztrap KOTM",
+          "url": "https://open.spotify.com/artist/39IXXExWT64CmkWwkO2ANn"
+        },
+        {
+          "name": "Jay Bahd",
+          "url": "https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw"
+        },
+        {
+          "name": "Kwaku DMC",
+          "url": "https://open.spotify.com/artist/4gP93834jVbocef9R42gQz"
+        },
+        {
+          "name": "O'Kenneth",
+          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183823,
+      "name": "Naughty Naughty",
+      "url": "https://open.spotify.com/track/4Snq9LjAngZDsm13dKgAD9"
     },
     {
       "album": {
@@ -5477,6 +5583,28 @@
     },
     {
       "album": {
+        "name": "Room 6",
+        "url": "https://open.spotify.com/album/6gjAenuGHG84ga9Lt2pEj6"
+      },
+      "artists": [
+        {
+          "name": "GLOBALBOY COLLIN",
+          "url": "https://open.spotify.com/artist/30N25ZmNiV3kSpIct7aHeL"
+        },
+        {
+          "name": "Kwaku DMC",
+          "url": "https://open.spotify.com/artist/4gP93834jVbocef9R42gQz"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122779,
+      "name": "Room 6",
+      "url": "https://open.spotify.com/track/6BNZ2Oi4SqX5c2eM5uKqcx"
+    },
+    {
+      "album": {
         "name": "Roses",
         "url": "https://open.spotify.com/album/6dWKR2XO4GmRR18f1ckJDr"
       },
@@ -5563,6 +5691,42 @@
     },
     {
       "album": {
+        "name": "11:11",
+        "url": "https://open.spotify.com/album/3cNzUZzw9BaId8bD96McsC"
+      },
+      "artists": [
+        {
+          "name": "Kawabanga",
+          "url": "https://open.spotify.com/artist/5VcDYvRgsmMRpklUZarFEh"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132923,
+      "name": "Salaga",
+      "url": "https://open.spotify.com/track/0UsleTnthyrwCBl5Z249u7"
+    },
+    {
+      "album": {
+        "name": "Sama Me",
+        "url": "https://open.spotify.com/album/4FUTMqKfaPHgveNjaRY8bW"
+      },
+      "artists": [
+        {
+          "name": "Kawabanga",
+          "url": "https://open.spotify.com/artist/5VcDYvRgsmMRpklUZarFEh"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189000,
+      "name": "Sama Me",
+      "url": "https://open.spotify.com/track/4kVBscPICnPiPP2udxnJSN"
+    },
+    {
+      "album": {
         "name": "Savage Flow",
         "url": "https://open.spotify.com/album/22fYL3f8XHo5uVloGDbSSQ"
       },
@@ -5596,6 +5760,24 @@
       "duration_ms": 186000,
       "name": "Save Me",
       "url": "https://open.spotify.com/track/72g8hrJhYx97IcRrb7X509"
+    },
+    {
+      "album": {
+        "name": "CAME OF AGE: DELUXE EDITION",
+        "url": "https://open.spotify.com/album/0AML48tEvO24BfMfEdlYwH"
+      },
+      "artists": [
+        {
+          "name": "O'Kenneth",
+          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132592,
+      "name": "SAVE ME",
+      "url": "https://open.spotify.com/track/7eZWymo3fZhBQZDwdAOsf0"
     },
     {
       "album": {
@@ -5946,7 +6128,7 @@
       ],
       "date_added": "2025-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 178259,
       "name": "Stop Dey Worry Me",
       "url": "https://open.spotify.com/track/29BZWfMU9LfD50wJ5jxkre"
@@ -6296,6 +6478,44 @@
       "duration_ms": 165848,
       "name": "Time",
       "url": "https://open.spotify.com/track/5KwDovDFkhSaBuRlcVke0x"
+    },
+    {
+      "album": {
+        "name": "Tinkerbell",
+        "url": "https://open.spotify.com/album/3IpFpAqrKMgTzw0CkUN3Ou"
+      },
+      "artists": [
+        {
+          "name": "Beeztrap KOTM",
+          "url": "https://open.spotify.com/artist/39IXXExWT64CmkWwkO2ANn"
+        },
+        {
+          "name": "O'Kenneth",
+          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
+        },
+        {
+          "name": "Braabenk",
+          "url": "https://open.spotify.com/artist/0TUUFSxsiNUDliSybMOI7I"
+        },
+        {
+          "name": "Kwaku DMC",
+          "url": "https://open.spotify.com/artist/4gP93834jVbocef9R42gQz"
+        },
+        {
+          "name": "Jay Bahd",
+          "url": "https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw"
+        },
+        {
+          "name": "Skyface SDW",
+          "url": "https://open.spotify.com/artist/4R4KEZSjfEuuLyyqTiTVtG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204573,
+      "name": "Tinkerbell",
+      "url": "https://open.spotify.com/track/2FwkfdywYBPS7PLkp7UqC7"
     },
     {
       "album": {
@@ -6851,6 +7071,28 @@
     },
     {
       "album": {
+        "name": "Work and Pray",
+        "url": "https://open.spotify.com/album/3ag1q2MYoYelIMTAEFpdVw"
+      },
+      "artists": [
+        {
+          "name": "Kwesi Thug",
+          "url": "https://open.spotify.com/artist/24AKLKKuk7o6mGx9TRphbA"
+        },
+        {
+          "name": "Ypee",
+          "url": "https://open.spotify.com/artist/73vIVPEHNYnSjvxwN5AX6P"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178745,
+      "name": "Work and Pray",
+      "url": "https://open.spotify.com/track/02Avqgub3O1rSJvo6gEEDZ"
+    },
+    {
+      "album": {
         "name": "WOY3 GUY???",
         "url": "https://open.spotify.com/album/1Vu3sVLhd5P3Jboe3xRLEw"
       },
@@ -7218,6 +7460,24 @@
       "duration_ms": 190985,
       "name": "Zongo",
       "url": "https://open.spotify.com/track/5snX4aH3FyF3sAdoUJFJfc"
+    },
+    {
+      "album": {
+        "name": "\u0190NIMAAAA",
+        "url": "https://open.spotify.com/album/6uz7Cj8elatZy8ugkQ7VKg"
+      },
+      "artists": [
+        {
+          "name": "B4bonah",
+          "url": "https://open.spotify.com/artist/533nTGirqEiUKwUcVxYWv8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186857,
+      "name": "\u0190NIMAAAA",
+      "url": "https://open.spotify.com/track/0hk6tguxDa3uwTgl0R5cMK"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DX7ygLlsNqPvp"

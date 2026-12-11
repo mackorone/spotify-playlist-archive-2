@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-10",
-  "description": "La playlist con los m\u00e1s grandes \u00e9xitos de nuestrxs artistas mexicanxs. Los Vaguens",
+  "description": "La playlist con los m\u00e1s grandes \u00e9xitos de nuestrxs artistas mexicanxs. Padrinito Toys en portada",
   "name": "Top M\u00e9xico",
   "tracks": [
     {
@@ -1586,7 +1586,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 128409,
       "name": "Agu\u00e1ntame",
       "url": "https://open.spotify.com/track/6KtSV9qz4qtndIMEeHwb9Y"
@@ -4484,6 +4484,32 @@
       "duration_ms": 143231,
       "name": "Beso - Spotify Singles",
       "url": "https://open.spotify.com/track/2Ik9ckKC3t566rQcW1A6aE"
+    },
+    {
+      "album": {
+        "name": "Beso Coraz\u00f3n",
+        "url": "https://open.spotify.com/album/7at1mbrdBG2UglsVcQIZiC"
+      },
+      "artists": [
+        {
+          "name": "El Bogueto",
+          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+        },
+        {
+          "name": "Dj Drewther",
+          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
+        },
+        {
+          "name": "Sonido La Changa",
+          "url": "https://open.spotify.com/artist/6tJNsGnrDvwoMmwv18wmUK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210525,
+      "name": "Beso Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/05ygkkbs7UwmBRcMjGoLh2"
     },
     {
       "album": {
@@ -7924,7 +7950,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 385536,
       "name": "COQUETA - LIVE FROM RED ROCKS",
       "url": "https://open.spotify.com/track/2T6lbf4Y3thGvQVscZfn10"
@@ -9466,6 +9492,24 @@
       "duration_ms": 160500,
       "name": "Dejame Dormir",
       "url": "https://open.spotify.com/track/1ylPYGLrhUEkKsaawdizaD"
+    },
+    {
+      "album": {
+        "name": "Delincuente",
+        "url": "https://open.spotify.com/album/5txAg4tNz4tUk4VwBBtU6K"
+      },
+      "artists": [
+        {
+          "name": "El Padrinito Toys",
+          "url": "https://open.spotify.com/artist/04mzq9GH08zOBRdV2gzmXm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196580,
+      "name": "Delincuente",
+      "url": "https://open.spotify.com/track/4Is5lP4BgcQRr4TcmYJePK"
     },
     {
       "album": {
@@ -15379,6 +15423,24 @@
     },
     {
       "album": {
+        "name": "Aquellos Vatos",
+        "url": "https://open.spotify.com/album/3r3hRQz38eMI4hGIkrZRKy"
+      },
+      "artists": [
+        {
+          "name": "Car\u00edn Le\u00f3n",
+          "url": "https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264218,
+      "name": "Gracias Pero No",
+      "url": "https://open.spotify.com/track/7u6CR9CIvyrwQe8m5LWfe6"
+    },
+    {
+      "album": {
         "name": "Gracias por Nada",
         "url": "https://open.spotify.com/album/7GceIonKv0MVw9HUcHw6ra"
       },
@@ -17420,7 +17482,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 136585,
       "name": "La Buena",
       "url": "https://open.spotify.com/track/3l4k6rckgBZodaRpfMRbDA"
@@ -17905,6 +17967,24 @@
     },
     {
       "album": {
+        "name": "La Gata Bajo La Lluvia",
+        "url": "https://open.spotify.com/album/4yeeFVuvhKfXjIqsIUJR3h"
+      },
+      "artists": [
+        {
+          "name": "DANNA",
+          "url": "https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246325,
+      "name": "La Gata Bajo La Lluvia",
+      "url": "https://open.spotify.com/track/0Spzdlvmmd7ia0fFQiyOqQ"
+    },
+    {
+      "album": {
         "name": "La Guerita",
         "url": "https://open.spotify.com/album/2LcCq1U716IqmlzlwSLAct"
       },
@@ -18222,7 +18302,7 @@
       ],
       "date_added": "2026-01-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154951,
       "name": "La Morrita",
       "url": "https://open.spotify.com/track/29YP167FTBz8m3937YbKDw"
@@ -18446,7 +18526,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 183509,
       "name": "La Pelea De Mi Vida",
       "url": "https://open.spotify.com/track/4wFdorG5cMrkTAghmuFYH6"
@@ -20280,7 +20360,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215650,
       "name": "Louis",
       "url": "https://open.spotify.com/track/2GKO054Qaf5Sq65wv7b7Kt"
@@ -23538,7 +23618,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 223213,
       "name": "Moreno Fantasy rmx",
       "url": "https://open.spotify.com/track/3ypqyY9KRSP8Db1SzYwnUe"
@@ -27154,7 +27234,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 143506,
       "name": "Oveja Negra",
       "url": "https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk"
@@ -32471,6 +32551,28 @@
     },
     {
       "album": {
+        "name": "Si Esto Es Pecado (Tema de la telenovela Cruzando Destinos, Marruecos en el coraz\u00f3n)",
+        "url": "https://open.spotify.com/album/3LtA0wO9oeqin9nE9x4qMM"
+      },
+      "artists": [
+        {
+          "name": "Daniela Romo",
+          "url": "https://open.spotify.com/artist/6gvh8pQI316iafbHiT7B3y"
+        },
+        {
+          "name": "Mijares",
+          "url": "https://open.spotify.com/artist/3zhijRRIZX2B6G2T7vJl9p"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264672,
+      "name": "Si Esto Es Pecado - Tema de la telenovela Cruzando Destinos, Marruecos en el coraz\u00f3n",
+      "url": "https://open.spotify.com/track/6f7utfnS6TLZi3M1wuswuk"
+    },
+    {
+      "album": {
         "name": "Si La Mami",
         "url": "https://open.spotify.com/album/79uKrGBtEMy9IhnbH3sM5c"
       },
@@ -36273,6 +36375,24 @@
     },
     {
       "album": {
+        "name": "Triste Sister",
+        "url": "https://open.spotify.com/album/5oqZ31S4rSwXVVSsG1usFe"
+      },
+      "artists": [
+        {
+          "name": "BRUSES",
+          "url": "https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220586,
+      "name": "Triste Sister",
+      "url": "https://open.spotify.com/track/1jKwDwyQFq4P35RBp8Y40w"
+    },
+    {
+      "album": {
         "name": "Triston",
         "url": "https://open.spotify.com/album/6kBbnx1zqTNc6P1FusPLTA"
       },
@@ -38629,6 +38749,28 @@
     },
     {
       "album": {
+        "name": "Vuelve (Remix)",
+        "url": "https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm"
+      },
+      "artists": [
+        {
+          "name": "Emmanuel Cortes",
+          "url": "https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox"
+        },
+        {
+          "name": "Grupo Firme",
+          "url": "https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189184,
+      "name": "Vuelve - Remix",
+      "url": "https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE"
+    },
+    {
+      "album": {
         "name": "G\u00c9NESIS",
         "url": "https://open.spotify.com/album/7DOIN787fF8Jv9KFZEBcW6"
       },
@@ -40286,6 +40428,24 @@
       "duration_ms": 244800,
       "name": "\u00bfQui\u00e9n Cuida al Pueblo?",
       "url": "https://open.spotify.com/track/640dyQsLPdiLI4vY16mq3D"
+    },
+    {
+      "album": {
+        "name": "\u00bfQu\u00e9 Dijimos?",
+        "url": "https://open.spotify.com/album/7kkMzfhqF4Bfq4RV1PfOnL"
+      },
+      "artists": [
+        {
+          "name": "Alfredo Olivas",
+          "url": "https://open.spotify.com/artist/5xYNmNkaWRqu3e5F4UXME8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179372,
+      "name": "\u00bfQu\u00e9 Dijimos?",
+      "url": "https://open.spotify.com/track/3hFJk1A9wJXAoa0HFc6Dg3"
     },
     {
       "album": {

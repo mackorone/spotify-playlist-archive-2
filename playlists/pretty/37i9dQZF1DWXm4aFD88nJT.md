@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXm4aFD88nJT.md) - [plain]
 
 > найцікавіша інді музика у 2026 році\. Обкладинка: Anna Petrash & provulok
 
-[Spotify](https://open.spotify.com/user/spotify) - 17,295 likes - 50 songs - 2 hr 58 min
+[Spotify](https://open.spotify.com/user/spotify) - 17,303 likes - 50 songs - 2 hr 58 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXm4aFD88nJT.md) - [plain]
 | 49 | [Тебе не торкається](https://open.spotify.com/track/4Gw29VFl5sZJyyxZUDvjor) | [Потойбіч](https://open.spotify.com/artist/7MbKy01t0F1phFWyL6KVeP) | [Сама собі](https://open.spotify.com/album/5VuC2qYbT53Uv38zQQ6E3V) | 4:22 |
 | 50 | [під дощем](https://open.spotify.com/track/4oXCEKcbi8YqqMXcdC3sjp) | [SIAMÍS](https://open.spotify.com/artist/3ViTfdi8Vp3Xw6Xa4UcXrY) | [під дощем](https://open.spotify.com/album/0PqHyqGIypROxBHwptNzWV) | 2:45 |
 
-Snapshot ID: `AAAAANo/+EGK2A39zgbAmyaLhChHHf8X`
+Snapshot ID: `AAAAAFDLikeZ03nMsj5WA2ZxhKKFXM9P`

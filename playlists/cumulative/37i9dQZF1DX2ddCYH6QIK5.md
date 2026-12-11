@@ -2,7 +2,7 @@
 
 ### [Fresh Finds GSA](https://open.spotify.com/playlist/37i9dQZF1DX2ddCYH6QIK5)
 
-> The best new music by independent artists and labels from GSA, updated every Wednesday\. Cover: Zunday
+> Taking a short break, see you in 2027! Cover: Zunday
 
 1,782 songs - 4 day 2 hr 34 min
 

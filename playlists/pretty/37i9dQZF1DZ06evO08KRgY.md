@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,555 likes - 50 songs - 3 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,569 likes - 50 songs - 3 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,9 +22,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 12 | [A Matter of Feeling \- 2010 Remaster](https://open.spotify.com/track/2YQz1xf7puVbGxhF46EE1O) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 5:57 |
 | 13 | [Planet Earth \- 2010 Remaster](https://open.spotify.com/track/4PlEBjN3ntjMWDF5gvGDSF) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:03 |
 | 14 | [New Moon on Monday \- 2010 Remaster](https://open.spotify.com/track/74tXc7WOWxEDZahXcyPG9D) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:16 |
-| 15 | [The Chauffeur \- 2009 Remaster](https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:21 |
+| 15 | [The Wild Boys \- Live at Oakland Coliseum, Oakland, CA, 14/04/1984; 2004 Remaster](https://open.spotify.com/track/4YZPNMikflNQnTs67GfKKX) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Arena](https://open.spotify.com/album/2KAC3bWcF023kRkPUD4X1D) | 4:18 |
 | 16 | [Notorious \- 2010 Remaster](https://open.spotify.com/track/4yopZ4FVYS0RWKkCagdIEm) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 4:18 |
-| 17 | [The Wild Boys \- Live at Oakland Coliseum, Oakland, CA, 14/04/1984; 2004 Remaster](https://open.spotify.com/track/4YZPNMikflNQnTs67GfKKX) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Arena](https://open.spotify.com/album/2KAC3bWcF023kRkPUD4X1D) | 4:18 |
+| 17 | [The Chauffeur \- 2009 Remaster](https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:21 |
 | 18 | [Lay Lady Lay](https://open.spotify.com/track/5tk8Vf4TunD7YpTeEEkXui) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:52 |
 | 19 | [Union of the Snake \- 2010 Remaster](https://open.spotify.com/track/3JpaL6FMH9kjVWMA1mTmRl) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:19 |
 | 20 | [Serious](https://open.spotify.com/track/6UkTcCaLN5BhP75ZgQh0Qs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:21 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO08KRgY.md) - [plain]
 | 49 | [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 |
 | 50 | [Electric Barbarella](https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 5:19 |
 
-Snapshot ID: `axX3AAAAAABd1KtzyyghXOZN7JU3ueGg`
+Snapshot ID: `axiaAAAAAADMA8CxcuiZ+Jf2g46NNujD`

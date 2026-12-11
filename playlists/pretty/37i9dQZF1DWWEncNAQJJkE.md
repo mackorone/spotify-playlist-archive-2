@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEncNAQJJkE.md) - [plain]
 
 > The best of Canadian  hip\-hop this year, handpicked by Spotify Canada editors\. Cover: Casper TNG
 
-[Spotify](https://open.spotify.com/user/spotify) - 338,233 likes - 75 songs - 3 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 338,236 likes - 75 songs - 3 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWEncNAQJJkE.md) - [plain]
 | 74 | [CELLY](https://open.spotify.com/track/2qjdCPqEjoQWAJKVKUY1aI) | [TARiiiQ](https://open.spotify.com/artist/2ALwFi4e5UaTvVMddicA4g) | [CELLY](https://open.spotify.com/album/1NU0ZItLK0HCxNEHZg0wn0) | 3:23 |
 | 75 | [Wolf Back](https://open.spotify.com/track/3w9RZDGdNo1UhFQbTopRJ3) | [Roshin](https://open.spotify.com/artist/3PJqNqnYLkNjPUliUaiZig), [Sayzee](https://open.spotify.com/artist/1z5quJYr5jxx1ETXNmylsa) | [Wolf Back b/w Lysol](https://open.spotify.com/album/5idZnWkw6q0ZdTiwmuiJAK) | 1:57 |
 
-Snapshot ID: `AAAAALF1OOnsVdaahoMY4Ix1C9uV4AP5`
+Snapshot ID: `AAAAAP32gHO8iSUpuTZ92+wAUzsJcnLs`

@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 
 > Your weekly dose of new dance\. Cover: X CLUB., KETTAMA
 
-[Spotify](https://open.spotify.com/user/spotify) - 148,814 likes - 100 songs - 5 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 148,823 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Heaven Knows](https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz) | [X CLUB.](https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4) | [Heaven Knows](https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB) | 3:58 |
 | 2 | [Go](https://open.spotify.com/track/0RvQI7WdtCqacWSm5nKWhr) | [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom), [Baker Boy](https://open.spotify.com/artist/6Qpa8xhGsGitz4WBf4BkpK) | [Go](https://open.spotify.com/album/5aHq9ndiCPUNb0CVdI33xt) | 2:08 |
-| 3 | [Track 5](https://open.spotify.com/track/3sEbwLeq5A4tFjLF3xI7Qy) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By) | [Twenty One \(Deluxe Edition\)](https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV) | 0:00 |
+| 3 | [Faded](https://open.spotify.com/track/3sEbwLeq5A4tFjLF3xI7Qy) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [A Boogie Wit da Hoodie](https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I), [Gatano](https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd) | [Twenty One \(Deluxe Edition\)](https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV) | 2:25 |
 | 4 | [Hold On To Me, Pt\. 2](https://open.spotify.com/track/3Mk2FUYZiMSCINNmDQkiuN) | [Open Till L8](https://open.spotify.com/artist/6niasBrBbbzrUe7iWT6swJ), [Jay Sean](https://open.spotify.com/artist/4pADjHPWyrlAF0FA7joK2H) | [Hold On To Me, Pt\. 2](https://open.spotify.com/album/1qTgFDMsGG8FHQL55LXDur) | 2:46 |
 | 5 | [Hey Everybody \(FISHER Remix\)](https://open.spotify.com/track/2On0Qq5vfof4fXSdDEOgRt) | [Kolter](https://open.spotify.com/artist/2Invsp3HSrAeJy4u7Retry), [FISHER](https://open.spotify.com/artist/1VJ0briNOlXRtJUAzoUJdt) | [Hey Everybody \(FISHER Remix\)](https://open.spotify.com/album/2akPptt9Jbv3MwxM1uEELE) | 3:12 |
 | 6 | [Trippin](https://open.spotify.com/track/2yRkOH3pZCCRucPaDrOrBc) | [Valentina Soto](https://open.spotify.com/artist/41TOOGX3nHghrVvmDJDHhQ) | [Trippin](https://open.spotify.com/album/5JHDX5z4UqWW4Tqf2dyydV) | 3:11 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaqIZ7YXxc6o.md) - [plain]
 | 99 | [House Music](https://open.spotify.com/track/0pWg08rBtNbmc9CSoChvZW) | [Airwolf Paradise](https://open.spotify.com/artist/0c3I7EPZUCCG7khbUwQDjl) | [House Music](https://open.spotify.com/album/0VSLNpCN8iX5myRJ200Fh0) | 3:07 |
 | 100 | [Tell Your Friends You Love Them](https://open.spotify.com/track/4yYjB1TE1zkGZQnHqp49aQ) | [Soul Wun](https://open.spotify.com/artist/1p8OhmCL3zTXnRRG9z97Fp) | [Kaleidoscope](https://open.spotify.com/album/2a4KB3BrGlfUXNmOQbHPpM) | 2:13 |
 
-Snapshot ID: `AAAAAGXnR44h/CsLwt2W9H235HdmN2a3`
+Snapshot ID: `AAAAAEKAe8BNpJPdne1USW5V71RL/gkc`

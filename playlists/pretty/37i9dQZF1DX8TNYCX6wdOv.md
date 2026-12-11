@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8TNYCX6wdOv.md) - [plain]
 
 > Editor's picks of the best of Made in Singapore in 2026\. Cover: LAYYI
 
-[Spotify](https://open.spotify.com/user/spotify) - 409 likes - 50 songs - 2 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 411 likes - 50 songs - 2 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8TNYCX6wdOv.md) - [plain]
 | 49 | [Cinta Bukan Mainan](https://open.spotify.com/track/5J5NADHi6tll8uB305X7Dk) | [Faiz Zikry](https://open.spotify.com/artist/5nl0kY70ObQssofoQuoqkT) | [Cinta Bukan Mainan](https://open.spotify.com/album/4JxnddBLqA549neqFYQ5Z6) | 3:31 |
 | 50 | [IDM](https://open.spotify.com/track/2ZvkvSjY04ONlgNNcIcnj8) | [ALICIA DC](https://open.spotify.com/artist/7zh84sU4kvNPzoqUjFrE9E) | [WANNA KISS](https://open.spotify.com/album/4hH1uwmKpjFGmWNoMlkgBS) | 1:50 |
 
-Snapshot ID: `AAAAAIk24CpRaPtpEL5YF/LwD4Gbmv0E`
+Snapshot ID: `AAAAANRfSU7qCgYEPYC0+ItVmvSSDOo4`

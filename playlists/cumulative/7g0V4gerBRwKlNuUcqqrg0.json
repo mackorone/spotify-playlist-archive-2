@@ -1447,6 +1447,24 @@
     },
     {
       "album": {
+        "name": "For The Love Of It",
+        "url": "https://open.spotify.com/album/76UA7GmA2udBcHefdGS8wp"
+      },
+      "artists": [
+        {
+          "name": "Ilse DeLange",
+          "url": "https://open.spotify.com/artist/3FTKP1k9VbOng3m1rgnsqx"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158600,
+      "name": "For The Love Of It",
+      "url": "https://open.spotify.com/track/56CLNRFmLAnQu0rWk4IR7p"
+    },
+    {
+      "album": {
         "name": "Bewitched",
         "url": "https://open.spotify.com/album/1rpCHilZQkw84A3Y9czvMO"
       },

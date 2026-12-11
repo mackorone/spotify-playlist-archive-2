@@ -1,12 +1,12 @@
 {
   "description": "Grandes sucessos e novidades do rock Crist\u00e3o. Foto: Colo de Deus",
-  "num_followers": 148254,
+  "num_followers": 148247,
   "original_name": "Templo do Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPyFKkUG9yiCVxESncLzqF8eugNn",
+  "snapshot_id": "AAAAAE5Q/MTsq7MAWcRXD98JN81hf7h7",
   "tracks": [
     {
       "added_at": "2026-11-20 13:11:40",
@@ -183,22 +183,6 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Meia Noite (Ao Vivo)",
-        "url": "https://open.spotify.com/album/5I1Bi88WAhYCIksYcVWszq"
-      },
-      "artists": [
-        {
-          "name": "fhop music",
-          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
-        }
-      ],
-      "duration_ms": 223469,
-      "name": "Meia Noite - Ao Vivo",
-      "url": "https://open.spotify.com/track/1CJmhl3D2xcWhEC4nTslPD"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
         "name": "Onde Tem Lenha",
         "url": "https://open.spotify.com/album/47FqGv4uJ97rwJ6L894DJI"
       },
@@ -239,6 +223,22 @@
       "duration_ms": 164247,
       "name": "Medley Corinhos de Fogo - Ao Vivo",
       "url": "https://open.spotify.com/track/6f4FTnfOe8EJjbskXRnBHj"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
+        "name": "Meia Noite (Ao Vivo)",
+        "url": "https://open.spotify.com/album/5I1Bi88WAhYCIksYcVWszq"
+      },
+      "artists": [
+        {
+          "name": "fhop music",
+          "url": "https://open.spotify.com/artist/0V208yTQ5OGOUBZuszu6Fn"
+        }
+      ],
+      "duration_ms": 223469,
+      "name": "Meia Noite - Ao Vivo",
+      "url": "https://open.spotify.com/track/1CJmhl3D2xcWhEC4nTslPD"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -747,26 +747,18 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Rei da Gl\u00f3ria",
-        "url": "https://open.spotify.com/album/4Ql7QaliRERc2HdfTlRapP"
+        "name": "Boom!",
+        "url": "https://open.spotify.com/album/7xho4sAoA3YS6DJxZpL7lC"
       },
       "artists": [
         {
-          "name": "Central 3",
-          "url": "https://open.spotify.com/artist/72Q3HybMPVhG3c9N4A7kTL"
-        },
-        {
-          "name": "Pev\u00ea Brito",
-          "url": "https://open.spotify.com/artist/33HOfKvN2YRwhHkqO0Gj6g"
-        },
-        {
-          "name": "Laura Souguellis",
-          "url": "https://open.spotify.com/artist/0MDyxNYI11EEQWhjsrPFd2"
+          "name": "Lenha Music",
+          "url": "https://open.spotify.com/artist/2xxdCRAjSrO9HF3lziz4hO"
         }
       ],
-      "duration_ms": 339580,
-      "name": "Rei da Gl\u00f3ria",
-      "url": "https://open.spotify.com/track/4MoyWz9gecTgUvnMdL0Xz9"
+      "duration_ms": 182976,
+      "name": "Boom!",
+      "url": "https://open.spotify.com/track/3kTzGASJtWjghgB6CmMJDl"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -795,18 +787,42 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Boom!",
-        "url": "https://open.spotify.com/album/7xho4sAoA3YS6DJxZpL7lC"
+        "name": "Rei da Gl\u00f3ria",
+        "url": "https://open.spotify.com/album/4Ql7QaliRERc2HdfTlRapP"
       },
       "artists": [
         {
-          "name": "Lenha Music",
-          "url": "https://open.spotify.com/artist/2xxdCRAjSrO9HF3lziz4hO"
+          "name": "Central 3",
+          "url": "https://open.spotify.com/artist/72Q3HybMPVhG3c9N4A7kTL"
+        },
+        {
+          "name": "Pev\u00ea Brito",
+          "url": "https://open.spotify.com/artist/33HOfKvN2YRwhHkqO0Gj6g"
+        },
+        {
+          "name": "Laura Souguellis",
+          "url": "https://open.spotify.com/artist/0MDyxNYI11EEQWhjsrPFd2"
         }
       ],
-      "duration_ms": 182976,
-      "name": "Boom!",
-      "url": "https://open.spotify.com/track/3kTzGASJtWjghgB6CmMJDl"
+      "duration_ms": 339580,
+      "name": "Rei da Gl\u00f3ria",
+      "url": "https://open.spotify.com/track/4MoyWz9gecTgUvnMdL0Xz9"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
+        "name": "Minha Esperan\u00e7a",
+        "url": "https://open.spotify.com/album/0VGHwJPGZYKmlB6noaeDoq"
+      },
+      "artists": [
+        {
+          "name": "Tarik Mohallem",
+          "url": "https://open.spotify.com/artist/1gRga6tLnfNeH5SvLkB4n5"
+        }
+      ],
+      "duration_ms": 321696,
+      "name": "Minha Esperan\u00e7a",
+      "url": "https://open.spotify.com/track/0302SCCtovTOMWh2R56ICI"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -831,18 +847,18 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
-        "name": "Minha Esperan\u00e7a",
-        "url": "https://open.spotify.com/album/0VGHwJPGZYKmlB6noaeDoq"
+        "name": "S\u00f3 na Sua Gra\u00e7a",
+        "url": "https://open.spotify.com/album/6LqOhXmRoUhw7qRKHyYsN0"
       },
       "artists": [
         {
-          "name": "Tarik Mohallem",
-          "url": "https://open.spotify.com/artist/1gRga6tLnfNeH5SvLkB4n5"
+          "name": "Lenha Music",
+          "url": "https://open.spotify.com/artist/2xxdCRAjSrO9HF3lziz4hO"
         }
       ],
-      "duration_ms": 321696,
-      "name": "Minha Esperan\u00e7a",
-      "url": "https://open.spotify.com/track/0302SCCtovTOMWh2R56ICI"
+      "duration_ms": 258282,
+      "name": "S\u00f3 na Sua Gra\u00e7a",
+      "url": "https://open.spotify.com/track/6EzTkC9KcqpK8nKVJxQrod"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -875,22 +891,6 @@
       "duration_ms": 240805,
       "name": "At\u00e9 o Fim",
       "url": "https://open.spotify.com/track/2bGj7BEZEXSGpNh174GEow"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
-        "name": "S\u00f3 na Sua Gra\u00e7a",
-        "url": "https://open.spotify.com/album/6LqOhXmRoUhw7qRKHyYsN0"
-      },
-      "artists": [
-        {
-          "name": "Lenha Music",
-          "url": "https://open.spotify.com/artist/2xxdCRAjSrO9HF3lziz4hO"
-        }
-      ],
-      "duration_ms": 258282,
-      "name": "S\u00f3 na Sua Gra\u00e7a",
-      "url": "https://open.spotify.com/track/6EzTkC9KcqpK8nKVJxQrod"
     },
     {
       "added_at": "2026-11-20 13:11:40",
@@ -951,6 +951,22 @@
     {
       "added_at": "2026-11-20 13:11:40",
       "album": {
+        "name": "Me Deixa",
+        "url": "https://open.spotify.com/album/5cCRbKpQUP23wd9VD6l52e"
+      },
+      "artists": [
+        {
+          "name": "Em Um",
+          "url": "https://open.spotify.com/artist/3FQdrcZWCcXiofG7Pn4jx2"
+        }
+      ],
+      "duration_ms": 333100,
+      "name": "Me Deixa",
+      "url": "https://open.spotify.com/track/7o5GLOR6dHfRKcPwJdARGo"
+    },
+    {
+      "added_at": "2026-11-20 13:11:40",
+      "album": {
         "name": "Rodolfo Abrantes + Orquestra Sinf\u00f4nica de Santa Catarina (Ao Vivo em Florian\u00f3polis)",
         "url": "https://open.spotify.com/album/0Kd6WjHFSxtVcuDGyCS47n"
       },
@@ -971,22 +987,6 @@
       "duration_ms": 576682,
       "name": "Isaias 9 - Ao Vivo em Florian\u00f3polis",
       "url": "https://open.spotify.com/track/68EXQVZ1awR51KrRamWmDk"
-    },
-    {
-      "added_at": "2026-11-20 13:11:40",
-      "album": {
-        "name": "Me Deixa",
-        "url": "https://open.spotify.com/album/5cCRbKpQUP23wd9VD6l52e"
-      },
-      "artists": [
-        {
-          "name": "Em Um",
-          "url": "https://open.spotify.com/artist/3FQdrcZWCcXiofG7Pn4jx2"
-        }
-      ],
-      "duration_ms": 333100,
-      "name": "Me Deixa",
-      "url": "https://open.spotify.com/track/7o5GLOR6dHfRKcPwJdARGo"
     },
     {
       "added_at": "2026-11-20 13:11:40",

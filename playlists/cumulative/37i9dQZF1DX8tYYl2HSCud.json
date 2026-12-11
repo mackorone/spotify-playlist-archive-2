@@ -959,6 +959,24 @@
     },
     {
       "album": {
+        "name": "Blessings",
+        "url": "https://open.spotify.com/album/0kj1eYW7Of1jb8X7cJhPbj"
+      },
+      "artists": [
+        {
+          "name": "Jasper Oaks",
+          "url": "https://open.spotify.com/artist/73JsvU8g0A36N6Kfptpd2B"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159000,
+      "name": "Blessings",
+      "url": "https://open.spotify.com/track/0M1ry5DDfzhlSvv1wqXGCQ"
+    },
+    {
+      "album": {
         "name": "Bloom",
         "url": "https://open.spotify.com/album/0BLA0fY1p84dCuwXXagVxv"
       },
@@ -1280,6 +1298,24 @@
       "duration_ms": 179628,
       "name": "Clearing the Sky",
       "url": "https://open.spotify.com/track/0ZUK6H840sAcIxsP6fyDrk"
+    },
+    {
+      "album": {
+        "name": "Cloud Drifting",
+        "url": "https://open.spotify.com/album/36XEP7x6kpl7wC3bNd0DC7"
+      },
+      "artists": [
+        {
+          "name": "Gl\u00f8wlight",
+          "url": "https://open.spotify.com/artist/2yDoxETP17TJozaloeq5kW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "Cloud Drifting",
+      "url": "https://open.spotify.com/track/3itrAS8LgQ3dU5X2O5vjs8"
     },
     {
       "album": {
@@ -1978,7 +2014,7 @@
       ],
       "date_added": "2025-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 143200,
       "name": "Echoes in the Still",
       "url": "https://open.spotify.com/track/5o3tMhWtKjuF3SwZMpKVwO"
@@ -2507,6 +2543,24 @@
     },
     {
       "album": {
+        "name": "Eyes Closed",
+        "url": "https://open.spotify.com/album/71JfJM0dTpWUmLFSfYTmeZ"
+      },
+      "artists": [
+        {
+          "name": "Beatrix Giqueaux",
+          "url": "https://open.spotify.com/artist/3UEtEXDx8OGY1uVeguhgPg"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187500,
+      "name": "Eyes Closed",
+      "url": "https://open.spotify.com/track/4U4QcClEwdbL7jft6ya45x"
+    },
+    {
+      "album": {
         "name": "e\u0301ternite\u0301",
         "url": "https://open.spotify.com/album/4X3h5iylTfBFKTpjpsEWLc"
       },
@@ -2954,6 +3008,24 @@
       "duration_ms": 196000,
       "name": "Goawave",
       "url": "https://open.spotify.com/track/0IFOX1ZCAZuDvKTcSCxBOa"
+    },
+    {
+      "album": {
+        "name": "Gradient",
+        "url": "https://open.spotify.com/album/4r0RiiEOd9KgpliFX8C546"
+      },
+      "artists": [
+        {
+          "name": "Andromeda Mist",
+          "url": "https://open.spotify.com/artist/6sejPEipQ92HZ53LDbAjgy"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175984,
+      "name": "Gradient",
+      "url": "https://open.spotify.com/track/1Xf0TWiWLeM2im9PnCKLVM"
     },
     {
       "album": {

@@ -682,7 +682,7 @@
       ],
       "date_added": "2025-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171720,
       "name": "At the Edge of the Forest",
       "url": "https://open.spotify.com/track/3ktLfhDSbVWEsi1qcDgFdg"
@@ -1150,7 +1150,7 @@
       ],
       "date_added": "2025-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 176416,
       "name": "By Your Heart",
       "url": "https://open.spotify.com/track/0Ckg1lfUd69MQIAJ5KLexF"
@@ -3552,7 +3552,7 @@
       ],
       "date_added": "2025-02-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 132256,
       "name": "Heart and Hope",
       "url": "https://open.spotify.com/track/4Nylyd2DTfsIl7blLQasEl"
@@ -4334,6 +4334,24 @@
       "duration_ms": 186092,
       "name": "Keirin",
       "url": "https://open.spotify.com/track/0ZlIp06FN57EBXDO1oYeUp"
+    },
+    {
+      "album": {
+        "name": "Keychain",
+        "url": "https://open.spotify.com/album/0i5LUAvjDndHfdV9yzNJar"
+      },
+      "artists": [
+        {
+          "name": "Antonio Boulevard",
+          "url": "https://open.spotify.com/artist/41RSV4AuIGcLiAUFwrXMm3"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146703,
+      "name": "Keychain",
+      "url": "https://open.spotify.com/track/3aDkUIOGkKtFsiz4EBbArB"
     },
     {
       "album": {
@@ -6634,7 +6652,7 @@
       ],
       "date_added": "2024-05-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 141175,
       "name": "Sleeping Petals",
       "url": "https://open.spotify.com/track/1ySgmcM7rIXu5QbVr17F61"
@@ -6994,7 +7012,7 @@
       ],
       "date_added": "2024-07-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155073,
       "name": "Summer Meadow",
       "url": "https://open.spotify.com/track/6UKFsigRaBGHiUZWUa8HC9"
@@ -7966,7 +7984,7 @@
       ],
       "date_added": "2025-09-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160250,
       "name": "Uncharted roads",
       "url": "https://open.spotify.com/track/3oAN0qg37IOssyo0PX0p4I"

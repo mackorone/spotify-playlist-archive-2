@@ -1,12 +1,12 @@
 {
   "description": "Os funks mais \ud83d\udd11 do Brasil / Foto: PEDRO SAMPAIO, Iguinho CT,  Gordinho Bolado, MC Marsha",
-  "num_followers": 6832288,
+  "num_followers": 6832357,
   "original_name": "Funk Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAT67RnCbBSlzJXYb7AOV/73pPBS",
+  "snapshot_id": "AAAAAFEg7k7xFwwX9lL+xeH2p3ewiytW",
   "tracks": [
     {
       "added_at": "2026-12-07 16:52:04",
@@ -76,10 +76,6 @@
           "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
         },
         {
-          "name": "Gaab",
-          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
-        },
-        {
           "name": "MC Dricka",
           "url": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
         },
@@ -90,6 +86,10 @@
         {
           "name": "Mc Lele JP",
           "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        },
+        {
+          "name": "Gaab",
+          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
         }
       ],
       "duration_ms": 489489,

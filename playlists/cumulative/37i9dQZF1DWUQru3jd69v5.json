@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-12",
-  "description": "PRACI in cover della playlist con il futuro del rap italiano \ud83d\udcc8",
+  "description": "Marte in cover della playlist con il futuro del rap italiano \ud83d\udcc8",
   "name": "Raptopia",
   "tracks": [
     {
@@ -2519,6 +2519,32 @@
     },
     {
       "album": {
+        "name": "IL PREZZO DEL VELLUTO",
+        "url": "https://open.spotify.com/album/2Qo495hphv4a0vWrO3bBtN"
+      },
+      "artists": [
+        {
+          "name": "29giulio",
+          "url": "https://open.spotify.com/artist/58rXDdI5AZmDWPB1CJALzD"
+        },
+        {
+          "name": "Affanno",
+          "url": "https://open.spotify.com/artist/7fsb3rxBqJ8yOfQPkR9k1s"
+        },
+        {
+          "name": "2Rari",
+          "url": "https://open.spotify.com/artist/70WMQrrPQeYY9JaPVx1nWf"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "A-TEAM",
+      "url": "https://open.spotify.com/track/53v4W8crh40yTwyT1qNY2t"
+    },
+    {
+      "album": {
         "name": "A45S",
         "url": "https://open.spotify.com/album/6KQ0Nzqei7dU85H2OtzIrQ"
       },
@@ -5004,7 +5030,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 115488,
       "name": "Asociale",
       "url": "https://open.spotify.com/track/7m5vq4fBKanGqZyDlVDv5G"
@@ -9827,6 +9853,28 @@
     },
     {
       "album": {
+        "name": "CAPA",
+        "url": "https://open.spotify.com/album/68C3oKUxk2nBk6oB5MUDDy"
+      },
+      "artists": [
+        {
+          "name": "Lina Simons",
+          "url": "https://open.spotify.com/artist/3yhkGoGV96W6E2pLU3ymjJ"
+        },
+        {
+          "name": "Bawrut",
+          "url": "https://open.spotify.com/artist/15naE0RS2asDfn93USLJqV"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200314,
+      "name": "CAPA",
+      "url": "https://open.spotify.com/track/4p7SQ6p5IML6yKnJ3cRaCT"
+    },
+    {
+      "album": {
         "name": "GLASOND IL PRINCIPE DEI SAIYAN",
         "url": "https://open.spotify.com/album/0qLDeoXIC8bNFqXK69mQL1"
       },
@@ -14592,7 +14640,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 138205,
       "name": "DENTRO L\u2019AUDI",
       "url": "https://open.spotify.com/track/2fxBFr29Aftett7pFBb7fK"
@@ -14658,6 +14706,24 @@
       "duration_ms": 187259,
       "name": "DESTINO",
       "url": "https://open.spotify.com/track/2CVvhoDX3XxEwN4kOOlDQu"
+    },
+    {
+      "album": {
+        "name": "devi fare ci\u00f2 che ti fa stare bene",
+        "url": "https://open.spotify.com/album/6FRCKpLpmzhn6HgAQ2Mfqc"
+      },
+      "artists": [
+        {
+          "name": "ALDA",
+          "url": "https://open.spotify.com/artist/4QmwiQZRTMyOkhgfJk3U5F"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229032,
+      "name": "devi fare ci\u00f2 che ti fa stare bene",
+      "url": "https://open.spotify.com/track/61XWsBjYa039aqIfiLSfxJ"
     },
     {
       "album": {
@@ -15426,7 +15492,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 115324,
       "name": "DONTLIKE",
       "url": "https://open.spotify.com/track/5RbXB0pubT80pMOBmh4YGD"
@@ -16075,6 +16141,24 @@
     },
     {
       "album": {
+        "name": "DUEMILA",
+        "url": "https://open.spotify.com/album/1i0DiiVWEqndZphMDg3X5F"
+      },
+      "artists": [
+        {
+          "name": "BABY SIL",
+          "url": "https://open.spotify.com/artist/66GLAP3Rd1lZP6qrzuC5Gq"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126923,
+      "name": "DUEMILA",
+      "url": "https://open.spotify.com/track/6GeCoG89TkDgskdGMRNWeQ"
+    },
+    {
+      "album": {
         "name": "DURAG_1.wav",
         "url": "https://open.spotify.com/album/6WNrpAGiTir25UWOdtJEXr"
       },
@@ -16276,7 +16360,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 111477,
       "name": "Edera",
       "url": "https://open.spotify.com/track/2fFb82Hmkb9p3Y5tVgzgRr"
@@ -16702,6 +16786,24 @@
       "duration_ms": 136536,
       "name": "Er Fio De",
       "url": "https://open.spotify.com/track/1rPEVJfIOhLWSC5NsMZPLP"
+    },
+    {
+      "album": {
+        "name": "ER TEATRO MIO",
+        "url": "https://open.spotify.com/album/0vOSLlefT9BjzclXjfvfh4"
+      },
+      "artists": [
+        {
+          "name": "LUCIA",
+          "url": "https://open.spotify.com/artist/2oixIaHmLdVYyOIymluOyd"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238376,
+      "name": "ER TEATRO MIO",
+      "url": "https://open.spotify.com/track/1yuxQtB9gfy4cvlvmnq1zp"
     },
     {
       "album": {
@@ -18904,7 +19006,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 108923,
       "name": "fomo :/",
       "url": "https://open.spotify.com/track/1Ir0BU9fRhlESmLJnkkedC"
@@ -19702,7 +19804,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 122222,
       "name": "Fuoriclasse",
       "url": "https://open.spotify.com/track/31Kod48DJ68fGMrmCAWKWh"
@@ -22383,6 +22485,24 @@
     },
     {
       "album": {
+        "name": "Heidi",
+        "url": "https://open.spotify.com/album/6GvsGdBs1hWMv0lEocA8qz"
+      },
+      "artists": [
+        {
+          "name": "R3versal",
+          "url": "https://open.spotify.com/artist/3ynBgWFlyMRwLE5JnAAfFP"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110264,
+      "name": "Heidi",
+      "url": "https://open.spotify.com/track/7hfo9mgd572z6JXb3OC6rV"
+    },
+    {
+      "album": {
         "name": "Henny & Don J",
         "url": "https://open.spotify.com/album/1ETIYlcqeE1AYP75zRRrfB"
       },
@@ -23134,7 +23254,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 123333,
       "name": "I SOLDI NON FANNO FELICI",
       "url": "https://open.spotify.com/track/6SC8HnRy6ES9tVcJjlJN2W"
@@ -34195,6 +34315,24 @@
     },
     {
       "album": {
+        "name": "Nel Torace",
+        "url": "https://open.spotify.com/album/3bZLkjDoYkrw7SMnlRGNye"
+      },
+      "artists": [
+        {
+          "name": "Yele",
+          "url": "https://open.spotify.com/artist/1u1kZu6YBFpronOR6sOg2z"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193978,
+      "name": "Nel Torace",
+      "url": "https://open.spotify.com/track/77WDvSENxVSdz0xcRZtiYW"
+    },
+    {
+      "album": {
         "name": "On Drug: Nella Gabbia - capitolo 1",
         "url": "https://open.spotify.com/album/0VpCjvJIBY7fgSsDIhRKFW"
       },
@@ -35615,6 +35753,28 @@
     },
     {
       "album": {
+        "name": "Non Dirmi Di No (feat. Dav\u00ecdd)",
+        "url": "https://open.spotify.com/album/5C9hSXa5DBXGmFNaftGyuz"
+      },
+      "artists": [
+        {
+          "name": "Marshe",
+          "url": "https://open.spotify.com/artist/7Fl8QB9g3Mc3n90XPXferx"
+        },
+        {
+          "name": "Dav\u00ecdd",
+          "url": "https://open.spotify.com/artist/7JE6E2Z7l9DouV5CRmNfuu"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179115,
+      "name": "Non Dirmi Di No (feat. Dav\u00ecdd)",
+      "url": "https://open.spotify.com/track/6Vl3cYmSTRdnaN5tqareMM"
+    },
+    {
+      "album": {
         "name": "Non fa male",
         "url": "https://open.spotify.com/album/0XsXP5ABfyBQEfUQdTzRsd"
       },
@@ -36999,6 +37159,28 @@
     },
     {
       "album": {
+        "name": "OCCHI DI FENDI / DIGITALE",
+        "url": "https://open.spotify.com/album/71ZhlHh8a9UhOMiKHO25wm"
+      },
+      "artists": [
+        {
+          "name": "YD Frost",
+          "url": "https://open.spotify.com/artist/5VfyRN67E8k3yyivZ5p72L"
+        },
+        {
+          "name": "YD Teddy",
+          "url": "https://open.spotify.com/artist/0LzZVQE7lt2MXRt6txx8q4"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168503,
+      "name": "OCCHI DI FENDI / DIGITALE",
+      "url": "https://open.spotify.com/track/3pR4oe2JjSMjxWbKYYnUuJ"
+    },
+    {
+      "album": {
         "name": "#Ride #Bene #Chi #Ride #Ultimo",
         "url": "https://open.spotify.com/album/0PY6eLoydLPvJ1ca02yJim"
       },
@@ -38150,7 +38332,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 136719,
       "name": "PALO",
       "url": "https://open.spotify.com/track/2mctUmYVnBId0ranZEedmo"
@@ -40378,7 +40560,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163833,
       "name": "POCO TEMPO",
       "url": "https://open.spotify.com/track/4GLUD6KtQNMUEqdZQ6Of7v"
@@ -40692,6 +40874,32 @@
       "duration_ms": 119548,
       "name": "Pop e perc",
       "url": "https://open.spotify.com/track/0b9qUr2L9LT5zVItVlxLWk"
+    },
+    {
+      "album": {
+        "name": "COPPIA D'ATTACCO",
+        "url": "https://open.spotify.com/album/63qz7jKV1Wxv7xlRaGCdt6"
+      },
+      "artists": [
+        {
+          "name": "Blackmill",
+          "url": "https://open.spotify.com/artist/5SeYas0LiuReImA5tTojc0"
+        },
+        {
+          "name": "Joejoe",
+          "url": "https://open.spotify.com/artist/2SGdTSyPqPFhyv74y6WEiD"
+        },
+        {
+          "name": "GELATO DREAMS",
+          "url": "https://open.spotify.com/artist/3hewBZcil6DDecrMErOzYi"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153954,
+      "name": "Pop It",
+      "url": "https://open.spotify.com/track/0fsyGoCl8WG8Xok27jRYm0"
     },
     {
       "album": {
@@ -45049,6 +45257,28 @@
     },
     {
       "album": {
+        "name": "SAINT LAURENT",
+        "url": "https://open.spotify.com/album/5qpGs8d9aUcQt1CljFM2kR"
+      },
+      "artists": [
+        {
+          "name": "Malsho",
+          "url": "https://open.spotify.com/artist/1QoHY2jVpZqUrqnpZjA811"
+        },
+        {
+          "name": "Logos.Lux",
+          "url": "https://open.spotify.com/artist/3rGdjBtVPeHar0052yH97T"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139574,
+      "name": "SAINT LAURENT",
+      "url": "https://open.spotify.com/track/48ANoweu6nKUyQr2Mg8Atu"
+    },
+    {
+      "album": {
         "name": "Salam",
         "url": "https://open.spotify.com/album/6aIN0Sf1sYGrPvXq2daMrr"
       },
@@ -48634,7 +48864,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 164084,
       "name": "Sotto una Palma",
       "url": "https://open.spotify.com/track/5oXYx89HuJsUgq1lFshxSG"
@@ -49629,6 +49859,24 @@
     },
     {
       "album": {
+        "name": "STFU",
+        "url": "https://open.spotify.com/album/4Ra8YBieZPgDr8PXISEvOF"
+      },
+      "artists": [
+        {
+          "name": "Marte",
+          "url": "https://open.spotify.com/artist/3IWdXZamAg5bhIa0KyRBNb"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115000,
+      "name": "STFU",
+      "url": "https://open.spotify.com/track/7fVoVUUm3ybDGJKV7j1oV5"
+    },
+    {
+      "album": {
         "name": "Cristallo",
         "url": "https://open.spotify.com/album/6lXeYd6EcEay3YVsYGHC3s"
       },
@@ -50316,7 +50564,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 177314,
       "name": "SUL KILO",
       "url": "https://open.spotify.com/track/7q1jcY9S2RQw83wXopl9LB"
@@ -50556,7 +50804,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147744,
       "name": "SUV",
       "url": "https://open.spotify.com/track/61N4BUIESLOQ8MGH7ltnAf"
@@ -50702,7 +50950,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 168175,
       "name": "S\u00f6ttilissima",
       "url": "https://open.spotify.com/track/3hLIsPQR0K27CD54vwODVz"
@@ -51588,6 +51836,24 @@
       "duration_ms": 137032,
       "name": "Tic",
       "url": "https://open.spotify.com/track/0Zh291dBD3BuTA3FcXMrEp"
+    },
+    {
+      "album": {
+        "name": "TIC TAC",
+        "url": "https://open.spotify.com/album/0VpFrdDP8BNnYSRXw7ZcF5"
+      },
+      "artists": [
+        {
+          "name": "Ceejay",
+          "url": "https://open.spotify.com/artist/6eg2wRWO2S05u2gJjSKaxm"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150476,
+      "name": "TIC TAC",
+      "url": "https://open.spotify.com/track/7EAEBpHaa6uKjDDTHbUSym"
     },
     {
       "album": {
@@ -55134,6 +55400,24 @@
       "duration_ms": 154153,
       "name": "VESTITI ALLA MODA",
       "url": "https://open.spotify.com/track/0uYNZ9loKX79bFLsPh3xQM"
+    },
+    {
+      "album": {
+        "name": "VESTITONELLADOCCIA",
+        "url": "https://open.spotify.com/album/6Z9NF2WGisqtmBPCRiZ2Cq"
+      },
+      "artists": [
+        {
+          "name": "elliot",
+          "url": "https://open.spotify.com/artist/3qeFjeE8OEYCyQFZtKOoDb"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157774,
+      "name": "VESTITONELLADOCCIA",
+      "url": "https://open.spotify.com/track/2XpLBntruYtl9dVhqlb873"
     },
     {
       "album": {

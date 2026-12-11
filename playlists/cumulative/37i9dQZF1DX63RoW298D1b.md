@@ -4,7 +4,7 @@
 
 > Soothing piano for the ultimate wind down.
 
-274 songs - 11 hr 32 min
+275 songs - 11 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Angel Wings](https://open.spotify.com/track/2XZC2qNKbAKHLpvJH0BEZs) | [Cassandra Nestico](https://open.spotify.com/artist/5rJMWRWoISTfzsFsGHSzP9) | [Angel Wings](https://open.spotify.com/album/65XjpkXA9NZbuhOaEOqGnT) | 2:58 | 2024-02-13 | 2025-03-13 |
 | [Aquiver](https://open.spotify.com/track/3QaYNoyQzsOFfek0pTgqWi) | [Milo Liana](https://open.spotify.com/artist/28ZZN2aHGcGWIWCPSQYwPP) | [Aquiver](https://open.spotify.com/album/3O0QTpArfcQTNdpVzUGVJy) | 1:59 | 2023-05-09 | 2024-02-03 |
 | [Archipelago](https://open.spotify.com/track/5LmaeC0bRQqaHtK781KOhD) | [Damien Jeunet](https://open.spotify.com/artist/4PLGZc5uRGoXxjzjVDzlPs) | [Archipelago](https://open.spotify.com/album/5cvXAkKUZjtimQ19bN6AN9) | 2:38 | 2024-01-04 |  |
+| [Aura Levis](https://open.spotify.com/track/20k3Ut94H36Om17kdwl8hO) | [Alverano](https://open.spotify.com/artist/1VEBBMIpdfhDmssFDcnkf9) | [Aura Levis](https://open.spotify.com/album/71Tw9YLRZLKoCVrUNVW4eN) | 3:13 | 2026-12-11 |  |
 | [Authentic](https://open.spotify.com/track/79WuHtIUNcbSeDmKrUQKas) | [Mika Chastain](https://open.spotify.com/artist/7Kvs3WWtjPtuJbEKQb1UyN) | [Authentic](https://open.spotify.com/album/7vkO9Ja6IlloWVRk3PzCex) | 2:42 | 2025-01-15 | 2025-09-19 |
 | [Autumn Song](https://open.spotify.com/track/5D1S7lI0guR6YcGcKjtNbq) | [Emmanuel Sapphire](https://open.spotify.com/artist/1Xk9H6dztBzvOCUfFUaxRQ) | [Autumn Song](https://open.spotify.com/album/3wWlrBCF10tWs73IQIUnJA) | 2:30 | 2023-11-07 | 2024-11-20 |
 | [Bayou](https://open.spotify.com/track/4n5uhVSaDjV9nSHhfcbJ0B) | [Melvin Hull](https://open.spotify.com/artist/634GUifoC5N8X7DNM4M8Mz) | [Bayou](https://open.spotify.com/album/0WK8UlUY7Q9xNOv5Y6cVkj) | 2:46 | 2025-11-05 |  |
@@ -59,7 +60,7 @@
 | [Complete](https://open.spotify.com/track/0TVVSh5z1gErm5tHqMII5A) | [Ananda](https://open.spotify.com/artist/0OHO8bpZ2kCqXnA3pIICie) | [Complete](https://open.spotify.com/album/59La0fwcbgKlaa1evfBqHC) | 2:43 | 2026-07-03 | 2026-07-11 |
 | [Cozy Book](https://open.spotify.com/track/10ZghCbHdFoeu0kRIvQWFR) | [Hearth Mason](https://open.spotify.com/artist/5AOB5inMqu92bUZuE6q9L7) | [Cozy Book](https://open.spotify.com/album/4quDqRYc7WnLpAiTHMeM2R) | 2:34 | 2026-07-24 |  |
 | [Credo](https://open.spotify.com/track/7GhpnGB1M8qQ04yqHLdoaE) | [Samuel Yates](https://open.spotify.com/artist/490O7wKhdxCPXCpZyklL9R) | [Credo](https://open.spotify.com/album/7F2h54BsLRxDAfmi0Wa4f9) | 2:30 | 2023-05-09 | 2025-02-27 |
-| [Dahlia](https://open.spotify.com/track/64ovZi9kM3UqPSPgGYaf5l) | [Alfred Janders](https://open.spotify.com/artist/5Q7WksIlCit2j220mJx7ek) | [Dahlia](https://open.spotify.com/album/78wynCL5BJIJe0utApFZko) | 2:55 | 2023-12-12 |  |
+| [Dahlia](https://open.spotify.com/track/64ovZi9kM3UqPSPgGYaf5l) | [Alfred Janders](https://open.spotify.com/artist/5Q7WksIlCit2j220mJx7ek) | [Dahlia](https://open.spotify.com/album/78wynCL5BJIJe0utApFZko) | 2:55 | 2023-12-12 | 2026-12-11 |
 | [Dark Harbor](https://open.spotify.com/track/4Wr7o2wJIbu6MT4Nfb3Yx7) | [Petr Nagy](https://open.spotify.com/artist/0AEwSyrdaYbRycpzm7vN6j) | [Dark Harbor](https://open.spotify.com/album/2kdhwZ4lhdGPPME85KA7m3) | 2:18 | 2026-10-23 |  |
 | [Deferment](https://open.spotify.com/track/0ibKzzyo527y98eTHe7Ktg) | [Andrea Prine](https://open.spotify.com/artist/3tzbuAF9yZZHThB1ykHj0A) | [Deferment](https://open.spotify.com/album/24Ldw57mkv72yL3aq8yYV6) | 2:06 | 2023-11-07 | 2025-09-19 |
 | [Del Mar](https://open.spotify.com/track/4v2042FzylQz6ysJlMjAY4) | [Josh Jacobson](https://open.spotify.com/artist/3KpCBwmIHMdBD3GzV1xNtE) | [Del Mar](https://open.spotify.com/album/2IYjVks9RJ8lVKMp1FCvsQ) | 2:40 | 2023-08-01 |  |
@@ -174,10 +175,10 @@
 | [Notturno](https://open.spotify.com/track/1vwLrgMsd1sCPpXTzXxuBL) | [Finja Seiden](https://open.spotify.com/artist/4HgoiVnZ4T75NSjXygiOyH) | [Notturno](https://open.spotify.com/album/5sTu5u2ARluSip9mOYGXBc) | 3:11 | 2024-03-19 | 2025-09-18 |
 | [Now And Before](https://open.spotify.com/track/4tMEY0J6K9yqD87Soyghrk) | [Móret Labino](https://open.spotify.com/artist/61wHphM5UzG9uBBXJ3aynP) | [Now And Before](https://open.spotify.com/album/36YDYhgvnRFligfHWZbbIk) | 2:01 | 2025-02-26 |  |
 | [Now The Leaves Are Falling](https://open.spotify.com/track/04BbfF1OmlQYySiRkosklB) | [Lexi Bradley](https://open.spotify.com/artist/1CvuYflvQR5lwg1WzrhKAm) | [Now The Leaves Are Falling](https://open.spotify.com/album/2LTIXjHfpEQ5qTjGFrv9Mk) | 2:12 | 2023-11-13 | 2025-04-10 |
-| [Nuit Feutrée](https://open.spotify.com/track/2Pie7jecLOQPSpkfv4HF9r) | [Matt van Stern](https://open.spotify.com/artist/6R18bmvwvBLIz0r9XsIOza) | [Nuit Feutrée](https://open.spotify.com/album/2fe2SGz0WLmEXkfC6etUPh) | 2:44 | 2026-10-02 |  |
+| [Nuit Feutrée](https://open.spotify.com/track/2Pie7jecLOQPSpkfv4HF9r) | [Matt van Stern](https://open.spotify.com/artist/6R18bmvwvBLIz0r9XsIOza) | [Nuit Feutrée](https://open.spotify.com/album/2fe2SGz0WLmEXkfC6etUPh) | 2:44 | 2026-10-02 | 2026-12-11 |
 | [Old Love Letters](https://open.spotify.com/track/2mhP5eGS9TMJ1m29xzP7F6) | [Yasuo Zen](https://open.spotify.com/artist/4Gew7TmeuvKFbHl0PttGaz) | [Old Love Letters](https://open.spotify.com/album/1prkPC6ctTBlDKcQ6zUplq) | 2:47 | 2025-09-17 |  |
 | [On Silver Hill](https://open.spotify.com/track/2vj5NP6jpVbPqoxhopxcRA) | [Duke Wolverine](https://open.spotify.com/artist/5iYvS2jVftMWcPDcaiCwXM) | [On Silver Hill](https://open.spotify.com/album/0SRYu5fWTwlurk6AugaODm) | 2:08 | 2024-05-07 |  |
-| [Once Forever Ago](https://open.spotify.com/track/0bGOgz4DShPF9bTMglH0n5) | [Nino Carl](https://open.spotify.com/artist/3V1leSurIPtt6YdrfnJNo2) | [Once Forever Ago](https://open.spotify.com/album/4cR5Wy8LV56sEP177KVrd6) | 2:26 | 2024-03-05 |  |
+| [Once Forever Ago](https://open.spotify.com/track/0bGOgz4DShPF9bTMglH0n5) | [Nino Carl](https://open.spotify.com/artist/3V1leSurIPtt6YdrfnJNo2) | [Once Forever Ago](https://open.spotify.com/album/4cR5Wy8LV56sEP177KVrd6) | 2:26 | 2024-03-05 | 2026-12-11 |
 | [Only This](https://open.spotify.com/track/17f2DDyfRo8KFXEYAJs6UB) | [Carl Bom](https://open.spotify.com/artist/4CJJY9yn3HJK7nmGNWVQnb) | [Only This](https://open.spotify.com/album/4A2o1qKlIau3fwwN0Fa5NJ) | 3:08 | 2026-04-17 |  |
 | [Onward](https://open.spotify.com/track/6zo1cdRzbCvGZmJVJEk8TS) | [Remi Sinclair](https://open.spotify.com/artist/2e43Th3IHo39TLIcMpeFbn) | [Onward](https://open.spotify.com/album/5KO6U6HtIH8sK9sOJmJt2i) | 2:14 | 2023-06-20 |  |
 | [Open arms](https://open.spotify.com/track/4qufmy2V1ME55htSqPeSXq) | [Christian Janssen](https://open.spotify.com/artist/42vzUzUtpdNGFYxqgVcXl1) | [Open arms](https://open.spotify.com/album/0ZHswhDjOfZRtA3YtiSjL1) | 2:58 | 2023-05-09 | 2023-06-21 |
@@ -195,7 +196,7 @@
 | [Quiet Palette](https://open.spotify.com/track/7404RoJRtD7G6js1gAdZGz) | [Mijongya](https://open.spotify.com/artist/7GPrD3dPYED5wENCMHirj7) | [Quiet Palette](https://open.spotify.com/album/02ptJu9pkcqOeejvdyvJep) | 2:48 | 2025-05-29 |  |
 | [Quietly, continually](https://open.spotify.com/track/7btf0vfKva9sZ8u4kj84kp) | [Jaquline Falsamo](https://open.spotify.com/artist/4mKpjCmlzJF2PgO8SKwFhK) | [Quietly, continually](https://open.spotify.com/album/0hwbRaVJAjhTTtUA8FE25Q) | 2:18 | 2023-05-09 | 2024-08-08 |
 | [Rays](https://open.spotify.com/track/1o23KVEUtj9M51iEGJg78o) | [Floyd Nova](https://open.spotify.com/artist/4aPhtYq4FqnbM02GHtZHhz) | [Rays](https://open.spotify.com/album/2AP9ZRgQEolXjRccHlPqw1) | 2:33 | 2025-03-20 |  |
-| [Reclined](https://open.spotify.com/track/28JPAfn7GrCkx5yiHBV5xC) | [Rellendum](https://open.spotify.com/artist/35Dv8voHOrXTBT26FFYTxY) | [Reclined](https://open.spotify.com/album/63ejfiiNwhnQI6CLjA2Eul) | 2:20 | 2026-07-03 |  |
+| [Reclined](https://open.spotify.com/track/28JPAfn7GrCkx5yiHBV5xC) | [Rellendum](https://open.spotify.com/artist/35Dv8voHOrXTBT26FFYTxY) | [Reclined](https://open.spotify.com/album/63ejfiiNwhnQI6CLjA2Eul) | 2:20 | 2026-07-03 | 2026-12-11 |
 | [Remnants of a Memory](https://open.spotify.com/track/49DMiXUF1lscU8hXtLmvmR) | [Alverano](https://open.spotify.com/artist/1VEBBMIpdfhDmssFDcnkf9) | [Remnants of a Memory](https://open.spotify.com/album/5ShbkkjBraLpSswPuwfy64) | 2:30 | 2026-11-13 |  |
 | [Residue](https://open.spotify.com/track/1G8rGktpVVsVB6k15w8VKk) | [Adam Estrin](https://open.spotify.com/artist/0RyjN3ANxbj9V5mG1WiYF4) | [Residue](https://open.spotify.com/album/0r7pTejrU8nkzap2IroW2z) | 2:26 | 2023-05-09 | 2024-02-14 |
 | [Revelations](https://open.spotify.com/track/0yWAXojIUz6zPGAUGpkgeo) | [Simon Strella](https://open.spotify.com/artist/0oUJgwFn9WchGSTdT7ODyZ) | [Revelations](https://open.spotify.com/album/6Vhv1wbp54xcR3YtxFO2o7) | 2:25 | 2026-07-03 |  |
@@ -210,7 +211,7 @@
 | [Serene](https://open.spotify.com/track/4fG5KccAJKYk1EguGbGKt0) | [Will Kaufman](https://open.spotify.com/artist/1qw4AAqrPMSwFoEc1RBRLU) | [Serene](https://open.spotify.com/album/0U8AH8FOjVginjHUhK73Ov) | 2:26 | 2023-10-16 |  |
 | [Serenity](https://open.spotify.com/track/5ul8fmKLEXPOoxI2UB03Cl) | [Peighton](https://open.spotify.com/artist/1YUB5ogOMQkiMfYvaPIEPY) | [Serenity](https://open.spotify.com/album/3H4nRo9aqyV0W0CK0MyaRo) | 2:38 | 2023-05-09 | 2024-08-08 |
 | [Seuls ensemble](https://open.spotify.com/track/5r0ag6p51d3VOF8rVaL09E) | [Jean\-Marie Daviau](https://open.spotify.com/artist/4LsnrByAb2moZP6XcRHA8e) | [Seuls ensemble](https://open.spotify.com/album/1C7WhYl4YSRxMtEZSOE4tH) | 2:11 | 2023-05-09 | 2025-02-27 |
-| [Shape of Decay](https://open.spotify.com/track/6FjXWKusgtMM4GBhdsLVKA) | [Orphea Nyx](https://open.spotify.com/artist/2GpH3SIs7R1MlgFgnFQLRq) | [Shape of Decay](https://open.spotify.com/album/7FP5bruzRNbDjY3TPULNxf) | 2:33 | 2026-07-03 |  |
+| [Shape of Decay](https://open.spotify.com/track/6FjXWKusgtMM4GBhdsLVKA) | [Orphea Nyx](https://open.spotify.com/artist/2GpH3SIs7R1MlgFgnFQLRq) | [Shape of Decay](https://open.spotify.com/album/7FP5bruzRNbDjY3TPULNxf) | 2:33 | 2026-07-03 | 2026-12-11 |
 | [Silence](https://open.spotify.com/track/6gAiT0trxkYwlMVsvFjmsX) | [Adrián Úlfur](https://open.spotify.com/artist/6Ei452Lp70QGEgTKGcAqUw) | [Silence](https://open.spotify.com/album/6FKCRBpmy5c8ejELaFfFt5) | 2:21 | 2024-12-10 |  |
 | [Silent joy](https://open.spotify.com/track/5lS2q5nrx4qmBUD2ew3QMV) | [Lester Dann](https://open.spotify.com/artist/4LWygJYj8Gu9KJYUGsXBbB) | [Silent joy](https://open.spotify.com/album/29NkfVf1QGHv64uleVpGqo) | 2:25 | 2023-05-09 | 2025-02-27 |
 | [Silent Motion](https://open.spotify.com/track/6tA5NTIfjeIwfaA8IkQFNz) | [Matteus Fortini](https://open.spotify.com/artist/6DSyvYPVE5NaaOO2La5RLb) | [Silent Motion](https://open.spotify.com/album/5nG8uCkTarUEraV96po1zG) | 3:06 | 2025-04-04 | 2025-04-24 |
@@ -274,7 +275,7 @@
 | [What She Said](https://open.spotify.com/track/01DgyWLmCNuUBJJGuokRiq) | [Aiden Riedel](https://open.spotify.com/artist/77j4VlHhrvqU37GkYjwmp1) | [What She Said](https://open.spotify.com/album/4b6MJlepYeFPi7MYuaRUiT) | 2:04 | 2023-05-09 | 2024-08-08 |
 | [What Time Reveals](https://open.spotify.com/track/4Zz8LPaZgjdw2z8s9ZMCU8) | [Panner Garlix](https://open.spotify.com/artist/64ixo2TVhbwcDgM7n4koOR) | [What Time Reveals](https://open.spotify.com/album/1yTPbfXRRusyFpv8vfuqde) | 2:50 | 2025-04-16 |  |
 | [Where Silence Begins](https://open.spotify.com/track/6N19DEFhX7HjwdmPtzJecp) | [Jacob Hall](https://open.spotify.com/artist/3QbJuIiSnvn9BHetzinMUM) | [Where Silence Begins](https://open.spotify.com/album/7FM7gTxkStCFzX0Hsto8aD) | 1:40 | 2026-07-03 |  |
-| [Who Are You](https://open.spotify.com/track/59M1t2rVGVbJz2olV8nNQF) | [Ivan Malik](https://open.spotify.com/artist/1b46vh3SUeLoHOnWyfkhpm) | [Who Are You](https://open.spotify.com/album/6IgTdmASMnqYwpTMoOv7XG) | 2:18 | 2026-11-06 |  |
+| [Who Are You](https://open.spotify.com/track/59M1t2rVGVbJz2olV8nNQF) | [Ivan Malik](https://open.spotify.com/artist/1b46vh3SUeLoHOnWyfkhpm) | [Who Are You](https://open.spotify.com/album/6IgTdmASMnqYwpTMoOv7XG) | 2:18 | 2026-11-06 | 2026-12-11 |
 | [Wind In My Hair](https://open.spotify.com/track/4N82ErjM4xuWYsRfPBqACk) | [Carl Moir](https://open.spotify.com/artist/1zrM4Ly0jnhCc9KJYYgFWO) | [Wind In My Hair](https://open.spotify.com/album/2voHslwBPDj7eM3WJmy9pJ) | 2:05 | 2024-05-01 |  |
 | [Windless Morning](https://open.spotify.com/track/5NhWppp1A4BVAOLOZ3ZlyZ) | [Carl Kaleo](https://open.spotify.com/artist/4mcRi26s1KUkHVFcD3opEY) | [Windless Morning](https://open.spotify.com/album/6ZcmGaRHhXsomwFI7IzWkC) | 2:29 | 2026-07-31 |  |
 | [Wish](https://open.spotify.com/track/6xld6bFu5ST7nickcSK1lP) | [Domi Nova](https://open.spotify.com/artist/1Ld0guzIxggCOIbkE319nz) | [Wish](https://open.spotify.com/album/5tkPTjFGKUGziNsROnBfya) | 2:48 | 2023-12-12 |  |

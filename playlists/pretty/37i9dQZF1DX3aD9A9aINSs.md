@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3aD9A9aINSs.md) - [plain]
 
 > Yılın en yüksek seste dinlenen kadın sanatçıları\. Kapak: Bengü
 
-[Spotify](https://open.spotify.com/user/spotify) - 84,630 likes - 50 songs - 2 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,629 likes - 50 songs - 2 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3aD9A9aINSs.md) - [plain]
 | 49 | [Darbe](https://open.spotify.com/track/6utYISWOzCaV96ey2uXUF3) | [İntizar](https://open.spotify.com/artist/3mv52kRne0G5Las6jClwj0) | [Darbe](https://open.spotify.com/album/4rAzyr5Ase0PJUXu4Naj09) | 2:41 |
 | 50 | [Kendisi Çıktı Bu Yoldan](https://open.spotify.com/track/1Nt1tWcwS4NjjyHT29Osco) | [Melek Mosso](https://open.spotify.com/artist/5IAxUWLiTMsvc1oWPrczNj), [Cemre](https://open.spotify.com/artist/7DOyoizHnSQW6jMGndQ9pS) | [Kendisi Çıktı Bu Yoldan](https://open.spotify.com/album/5LLBJwrPLwWc2ro51AtFh1) | 2:30 |
 
-Snapshot ID: `AAAAAJxt5lSZnpN1nVmkvZ7NguF7poSM`
+Snapshot ID: `AAAAAK+b4NSnlBEqtcebptuLEvyS7vcs`

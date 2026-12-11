@@ -4,7 +4,7 @@
 
 > Discover the best hits of Lebanon.
 
-136 songs - 7 hr 57 min
+139 songs - 8 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -116,6 +116,7 @@
 | [Shukran Al Azimi](https://open.spotify.com/track/71zge5rSChnbvlrTDKxPGJ) | [Adonis](https://open.spotify.com/artist/6LfzZtIFWlA5YdsVrAu8Xv) | [12 Sa'a](https://open.spotify.com/album/0XyZg6l3LAHV9XBoZ6rQ1O) | 3:34 | 2022-04-12 | 2024-04-19 |
 | [Shukran Al Azimi](https://open.spotify.com/track/3nEjEnNRyXNcN6nWoalMvp) | [Adonis](https://open.spotify.com/artist/6LfzZtIFWlA5YdsVrAu8Xv) | [12 Sa'a](https://open.spotify.com/album/7yWLsrNU17dhFesO9R7EZa) | 3:34 | 2021-09-10 | 2024-10-09 |
 | [Shul Matloub](https://open.spotify.com/track/5JaF17AfofuEjc5jAC27IS) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj) | [Shul Matloub](https://open.spotify.com/album/3utTAcuGsFnvDhfHhZA51x) | 1:48 | 2026-06-11 |  |
+| [Taa](https://open.spotify.com/track/2rfqNjnN5W4qKN5VwGHL3a) | [AL SHAMI](https://open.spotify.com/artist/597R32EkdYgLMf1tQcHF8k) | [Taa](https://open.spotify.com/album/0xTqq2XWlJ2Uwro9azO9Ia) | 3:09 | 2026-12-10 |  |
 | [Tak Tak Albi](https://open.spotify.com/track/5CjPwqpFmFU9z6LsUXdetV) | [Wael Kfoury](https://open.spotify.com/artist/09A6IffSw0t8L8sfuOCVws) | [Tak Tak Albi](https://open.spotify.com/album/3Uxi4zHfS5wjTeFYuLgAsI) | 4:03 | 2025-10-10 |  |
 | [Tango El Hob](https://open.spotify.com/track/0MiQdhtcbj2LyXLpRGThL6) | [Gabriel Abdel Nour](https://open.spotify.com/artist/4IMFj5lZtKrcR5xEWmB9ZR) | [Tango El Hob](https://open.spotify.com/album/0YqXhIByqAbo6bzbnxIhMW) | 5:19 | 2021-09-10 | 2025-10-11 |
 | [Tawaam Hayati](https://open.spotify.com/track/0OiH9KupQNLSsklFEOaLS2) | [Haifa Wehbe](https://open.spotify.com/artist/05ai8foZsZwk0cni0IOuNj) | [Mega Haifa](https://open.spotify.com/album/5XIpOWNfS3eGY9RSxtsg8Q) | 3:54 | 2025-10-11 | 2025-11-05 |
@@ -131,11 +132,13 @@
 | [Ya Mdallaa](https://open.spotify.com/track/3NjPre3o7IrY1OkBG97Opc) | [Salim Assaf](https://open.spotify.com/artist/3D2w7u9CQ0dfJ3xi9Y86Df) | [Ya Mdallaa](https://open.spotify.com/album/5VoAawJAUcU1ExRvABtQJJ) | 2:57 | 2021-09-10 | 2025-10-11 |
 | [Ya Mdallaa](https://open.spotify.com/track/3q6TiB6NK1Fxpu6UPHJCQ9) | [Salim Assaf](https://open.spotify.com/artist/3D2w7u9CQ0dfJ3xi9Y86Df) | [Ya Mdallaa](https://open.spotify.com/album/29UXWn2MedgVcTkwsIkRgN) | 2:57 | 2023-03-13 | 2024-04-19 |
 | [Ya Tarek](https://open.spotify.com/track/1jlzJZAMqbHOVYyOtWN8hQ) | [Nader Al Atat](https://open.spotify.com/artist/07nrRL2MtV5V54nMscozei) | [Ya Tarek](https://open.spotify.com/album/2x58mqnuGWYA5Cl4NNIwZy) | 3:26 | 2021-09-10 | 2025-10-11 |
+| [Yemken](https://open.spotify.com/track/0TxHFK6dWMKbGte974Vie8) | [Adam](https://open.spotify.com/artist/2VXNaPH6tQXdoLbU3PrRVz) | [Yemken](https://open.spotify.com/album/0WGk7U2kit87k6NG7RBegy) | 2:49 | 2026-12-10 |  |
 | [â Hazzi Dehekli](https://open.spotify.com/track/3VJ14M8j85bAYBupPOdZu2) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Ana Sekketen](https://open.spotify.com/album/6sFV6GrrgCV2J6VOSPmt2o) | 3:12 | 2024-08-14 | 2025-10-11 |
 | [أنا رجعت](https://open.spotify.com/track/3QncHZbe3Y03DOb30PJMtt) | [Cyrine Abdel Nour](https://open.spotify.com/artist/5cmJD8Jj6XTpaEpcJAXDXj) | [أنا رجعت](https://open.spotify.com/album/77DthSlxlSkUXVxnvFBcLv) | 3:02 | 2021-09-10 | 2025-10-11 |
 | [بتوحشيني](https://open.spotify.com/track/5JAf3OAFDSrQ3MHonCo69E) | [Fadel Chaker](https://open.spotify.com/artist/1LljnS3oumQ36wdBhkPKrs) | [بتوحشيني](https://open.spotify.com/album/55mOWoEYw3i3WAMF23O5rg) | 3:53 | 2021-09-10 | 2025-10-11 |
 | [خسرنا بعض](https://open.spotify.com/track/6jtGSDN9IrQetrW3EkpNP9) | [Maya Diab](https://open.spotify.com/artist/4b5UHpUmrPycvsgu2M3ujz), [Ziad Bourji](https://open.spotify.com/artist/04N4sGkSTSxjVfbiItLvTj) | [خسرنا بعض](https://open.spotify.com/album/5DbCXp4qYL4y8j9Pg4Og5Q) | 3:07 | 2023-03-13 | 2024-04-19 |
 | [ضعف نظر](https://open.spotify.com/track/59QGwPhVDgjOVEj7xFgpku) | [Melhem Zein](https://open.spotify.com/artist/3pCdpK2DVRSs77L9RtxFy0) | [ضعف نظر](https://open.spotify.com/album/5NSzR6e2K7gATs0H7O97nP) | 2:48 | 2021-09-10 | 2025-10-11 |
+| [عيوني](https://open.spotify.com/track/3aNRHLEMMq3c42TnHAZfxE) | [Al Walid Hallani](https://open.spotify.com/artist/787IgWNnWqAWJ6UC9ENK8v) | [عيوني](https://open.spotify.com/album/5d5B6LEOXVqkmzwIVhKAef) | 3:27 | 2026-12-10 |  |
 | [غمرني و شد](https://open.spotify.com/track/4F98LSm3RfkRIsA5WNx0Ln) | [Maya Diab](https://open.spotify.com/artist/4b5UHpUmrPycvsgu2M3ujz) | [My Maya](https://open.spotify.com/album/2gqEvisbIF9cd8SuTgWPJm) | 3:53 | 2025-10-10 |  |
 | [قلبي دق](https://open.spotify.com/track/1BY9r3MwnSMOFoffuSmi9p) | [Melhem Zein](https://open.spotify.com/artist/3pCdpK2DVRSs77L9RtxFy0) | [٢٢](https://open.spotify.com/album/5ispGWCzyFIcUmRZB59Epa) | 3:13 | 2025-10-10 |  |
 | [كل وعد](https://open.spotify.com/track/53A95mGzwiRKw61TOI7VEW) | [Wael Jassar](https://open.spotify.com/artist/5HczG7gdd89oDKY0CUyPof) | [كل وعد](https://open.spotify.com/album/6UAXKC0N1xKuEh7otKcz3H) | 3:28 | 2024-08-14 | 2025-10-11 |

@@ -54937,6 +54937,36 @@
     },
     {
       "album": {
+        "name": "The Corner (feat. lj & 27AM) [Remix]",
+        "url": "https://open.spotify.com/album/1DA2UYyQAeU0q43dzdwr73"
+      },
+      "artists": [
+        {
+          "name": "Taiyoh",
+          "url": "https://open.spotify.com/artist/6hT6jq5757GgRKLuPi2g4h"
+        },
+        {
+          "name": "lj",
+          "url": "https://open.spotify.com/artist/7bf8nSozw4GvGHRSGJ74ez"
+        },
+        {
+          "name": "27AM",
+          "url": "https://open.spotify.com/artist/2is0dsRjGdhfOeHUnFfJFm"
+        },
+        {
+          "name": "YGF BEATS",
+          "url": "https://open.spotify.com/artist/1eA7g1NLo0JagLzECCSZ1I"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201649,
+      "name": "The Corner (feat. lj & 27AM) - Remix",
+      "url": "https://open.spotify.com/track/346oJGBWpl9cjLZVcK6P5K"
+    },
+    {
+      "album": {
         "name": "The Corner (feat. lj)",
         "url": "https://open.spotify.com/album/3tQbZ5gU7A0MEANRgW0IDE"
       },

@@ -1,12 +1,12 @@
 {
   "description": "Les meilleurs airs d'autoroute.",
-  "num_followers": 190032,
+  "num_followers": 190045,
   "original_name": "Bleu Blanc Route",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK86EGrkNZz/dwxFpC9zpvCU/G4+",
+  "snapshot_id": "AAAAABsIQprwXDThIcCrks1EH28U0Su3",
   "tracks": [
     {
       "added_at": "2026-04-17 09:45:18",
@@ -299,22 +299,6 @@
     {
       "added_at": "2026-04-17 09:45:18",
       "album": {
-        "name": "Le chanteur (Remastered)",
-        "url": "https://open.spotify.com/album/6iD2al84zRCSAx7RhShrDI"
-      },
-      "artists": [
-        {
-          "name": "Daniel Balavoine",
-          "url": "https://open.spotify.com/artist/28IqYhzq3UU46bbY0mRgn7"
-        }
-      ],
-      "duration_ms": 234112,
-      "name": "Le chanteur",
-      "url": "https://open.spotify.com/track/0VKxd6VnCZMv5uQCdC7qXf"
-    },
-    {
-      "added_at": "2026-04-17 09:45:18",
-      "album": {
         "name": "Chaque seconde",
         "url": "https://open.spotify.com/album/0c57PH26xtTFt4LPN7ZLWm"
       },
@@ -327,6 +311,22 @@
       "duration_ms": 174506,
       "name": "Ceux qu'on \u00e9tait",
       "url": "https://open.spotify.com/track/57InPX86dWSiQexyA7xx5i"
+    },
+    {
+      "added_at": "2026-04-17 09:45:18",
+      "album": {
+        "name": "Le chanteur (Remastered)",
+        "url": "https://open.spotify.com/album/6iD2al84zRCSAx7RhShrDI"
+      },
+      "artists": [
+        {
+          "name": "Daniel Balavoine",
+          "url": "https://open.spotify.com/artist/28IqYhzq3UU46bbY0mRgn7"
+        }
+      ],
+      "duration_ms": 234112,
+      "name": "Le chanteur",
+      "url": "https://open.spotify.com/track/0VKxd6VnCZMv5uQCdC7qXf"
     },
     {
       "added_at": "2026-04-17 09:45:18",
@@ -395,22 +395,6 @@
     {
       "added_at": "2026-04-17 09:45:18",
       "album": {
-        "name": "L\u00d8VE",
-        "url": "https://open.spotify.com/album/5fdRqRdlIX33J8ruK9jd3I"
-      },
-      "artists": [
-        {
-          "name": "Julien Dor\u00e9",
-          "url": "https://open.spotify.com/artist/6jStlKLflTMUN6BajxrNlj"
-        }
-      ],
-      "duration_ms": 197840,
-      "name": "Paris-Seychelles",
-      "url": "https://open.spotify.com/track/4xSZWcXvu6w4I3dQyQ7QND"
-    },
-    {
-      "added_at": "2026-04-17 09:45:18",
-      "album": {
         "name": "Rom\u00e9o Et Juliette, Les enfants de V\u00e9rone",
         "url": "https://open.spotify.com/album/7AGiDF2Rd1iX80GSauaL46"
       },
@@ -431,6 +415,22 @@
       "duration_ms": 205440,
       "name": "Les rois du monde - Rom\u00e9o & Juliette, Les enfants de V\u00e9rone",
       "url": "https://open.spotify.com/track/2QxpVhguEv67Lwlf3wwltb"
+    },
+    {
+      "added_at": "2026-04-17 09:45:18",
+      "album": {
+        "name": "L\u00d8VE",
+        "url": "https://open.spotify.com/album/5fdRqRdlIX33J8ruK9jd3I"
+      },
+      "artists": [
+        {
+          "name": "Julien Dor\u00e9",
+          "url": "https://open.spotify.com/artist/6jStlKLflTMUN6BajxrNlj"
+        }
+      ],
+      "duration_ms": 197840,
+      "name": "Paris-Seychelles",
+      "url": "https://open.spotify.com/track/4xSZWcXvu6w4I3dQyQ7QND"
     },
     {
       "added_at": "2026-04-17 09:45:18",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-04-17 09:45:18",
       "album": {
-        "name": "Bruxelles",
-        "url": "https://open.spotify.com/album/5znqZbAnfZtufdkJEyMcNN"
-      },
-      "artists": [
-        {
-          "name": "Boulevard des Airs",
-          "url": "https://open.spotify.com/artist/6px2zTzjQAPLkuea5qQ2Gx"
-        }
-      ],
-      "duration_ms": 198853,
-      "name": "Emm\u00e8ne-moi",
-      "url": "https://open.spotify.com/track/2Ji7vtyxrzN3ZlxDzm3MX4"
-    },
-    {
-      "added_at": "2026-04-17 09:45:18",
-      "album": {
         "name": "Encore un dernier baiser",
         "url": "https://open.spotify.com/album/1fNkoxAk0qg1tWuqDkKDDN"
       },
@@ -995,6 +979,22 @@
       "duration_ms": 203293,
       "name": "L'amour \u00e0 la plage",
       "url": "https://open.spotify.com/track/4mII9EfvzMukROnehYgqG3"
+    },
+    {
+      "added_at": "2026-04-17 09:45:18",
+      "album": {
+        "name": "Bruxelles",
+        "url": "https://open.spotify.com/album/5znqZbAnfZtufdkJEyMcNN"
+      },
+      "artists": [
+        {
+          "name": "Boulevard des Airs",
+          "url": "https://open.spotify.com/artist/6px2zTzjQAPLkuea5qQ2Gx"
+        }
+      ],
+      "duration_ms": 198853,
+      "name": "Emm\u00e8ne-moi",
+      "url": "https://open.spotify.com/track/2Ji7vtyxrzN3ZlxDzm3MX4"
     }
   ],
   "unique_name": "Bleu Blanc Route",

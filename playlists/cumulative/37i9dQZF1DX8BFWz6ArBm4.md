@@ -4,7 +4,7 @@
 
 > Κατευθείαν από την πίστα, τα καλύτερα λαϊκά τραγούδια αυτή τη στιγμή\. Εξώφυλλοr: Petros Iakovidis
 
-375 songs - 21 hr 25 min
+376 songs - 21 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -67,6 +67,7 @@
 | [Den Proskinisa](https://open.spotify.com/track/6pdrwsbECUSEtQbI5n8Q5p) | [Christos Menidiatis](https://open.spotify.com/artist/4SU6LvM9nyvqJqycIt1M0X) | [Den Proskinisa](https://open.spotify.com/album/4y4By6vNrmQUkzacM91dR1) | 3:42 | 2024-10-17 | 2024-11-22 |
 | [Den Vazo Ego Myalo / Kathe Vrady / Alli San Emena / Lipstick \- Live Medley](https://open.spotify.com/track/5yf0wwuvvKIP5OtNTADlim) | [Apostolia Zoi](https://open.spotify.com/artist/1Bkxsw4F0k3dwgA1GtpPaJ) | [Apostolia Zoi Live Medley 2024](https://open.spotify.com/album/79irzQ3hDAx83t4jW1Q1CB) | 3:54 | 2024-07-25 | 2024-09-20 |
 | [Deutera](https://open.spotify.com/track/3LOXEAe5FMR1PRKiHAp9wt) | [Antonis Remos](https://open.spotify.com/artist/6s26Q38Zqc4hY3xe7jrEBG) | [Deutera](https://open.spotify.com/album/09QOrsNfrqiAkgiiOewiOC) | 4:00 | 2025-11-27 |  |
+| [Dio Lepta](https://open.spotify.com/track/5zCp9GAeG3xcYZwOPqbyXu) | [Natasa Theodoridou](https://open.spotify.com/artist/4hw4chBwI0fvJltPiQxPPD) | [Dio Lepta / Athoriva](https://open.spotify.com/album/6QXs4CgwDBFcJGhfKV5tK8) | 3:22 | 2026-12-10 |  |
 | [Diskola Feggaria](https://open.spotify.com/track/3yKWUJSbDaJrgJWSu0ebAs) | [Giorgos Mazonakis](https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK) | [Me Lene Giorgo, 20 Xronia Giorgos Mazonakis \(2002\-2013\)](https://open.spotify.com/album/4eksvrTCLm08Z9rJljxzBP) | 4:41 | 2026-09-09 | 2026-09-18 |
 | [Dos' Mou Ligo Oxygono](https://open.spotify.com/track/4HY0zeEgOg19YTG8f02NjJ) | [Konstantinos Pantelidis](https://open.spotify.com/artist/3PNijcYHdpSwu3up3IWR4U), [Pantelis Pantelidis](https://open.spotify.com/artist/1TubjoUgPPYHfMoUrvJxP3) | [Dos' Mou Ligo Oxygono](https://open.spotify.com/album/6BHT3AJg58nznGsFDKZbv9) | 3:37 | 2025-10-02 | 2025-11-14 |
 | [Dromo Epikindino](https://open.spotify.com/track/100nUsCD76seBmPOxPnFcQ) | [Dimos Anastasiadis](https://open.spotify.com/artist/55N3GeGZvjQNpesIjCTZpq) | [Dromo Epikindino](https://open.spotify.com/album/1XbePDaenCezQjhkHLADJp) | 3:25 | 2024-06-27 | 2024-11-13 |
@@ -182,7 +183,7 @@
 | [Matia Mou](https://open.spotify.com/track/3cTnyjyZpo93SfoO4RAA6v) | [Ilias Vrettos](https://open.spotify.com/artist/0bBYQsnSex82PNb1HkJZt1) | [Matia Mou](https://open.spotify.com/album/0Np3xakjySsq2L133xPFFo) | 3:51 | 2026-01-15 |  |
 | [Mavra Feggaria](https://open.spotify.com/track/6R1Ovs4Aq1KSFqfo5S8Dwm) | [Lena Zevgara](https://open.spotify.com/artist/3LE41qCjcf1FeakeVX7OxB) | [Mavra Feggaria](https://open.spotify.com/album/4itX5qMwCqZv3yaOFfYAdJ) | 3:02 | 2026-05-07 | 2026-09-10 |
 | [Mavra Matia](https://open.spotify.com/track/3KpyeBandv07ri3WUu111o) | [Bossikan](https://open.spotify.com/artist/2Iy8kK89T3l62dJcAkflqM), [Aspa](https://open.spotify.com/artist/1dxuhrh05CDzJtEc9qEc3N) | [Mavra Matia](https://open.spotify.com/album/7wy2B3Gu5AchOwez9JhS4z) | 3:01 | 2025-04-10 | 2026-06-19 |
-| [MAYA](https://open.spotify.com/track/78B3DFc8zvcwGrC9Tf520Z) | [Michalis Karagkounis](https://open.spotify.com/artist/2pyJFxIC4rry7PluWUSiBD), [Sin Laurent](https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE) | [MAYA](https://open.spotify.com/album/4Wgt6axRoEIpHPkcGAECDt) | 2:34 | 2026-11-26 |  |
+| [MAYA](https://open.spotify.com/track/78B3DFc8zvcwGrC9Tf520Z) | [Michalis Karagkounis](https://open.spotify.com/artist/2pyJFxIC4rry7PluWUSiBD), [Sin Laurent](https://open.spotify.com/artist/6OBgaDVTONTa4rkGpE7sVE) | [MAYA](https://open.spotify.com/album/4Wgt6axRoEIpHPkcGAECDt) | 2:34 | 2026-11-26 | 2026-12-11 |
 | [Mazi Ston Paradiso](https://open.spotify.com/track/4xNiQuW1nG0FHUfLL2tWZY) | [Stan](https://open.spotify.com/artist/07u8NOOlwGmNmQjU9whua2) | [Mazi Ston Paradiso](https://open.spotify.com/album/2btQewZ4xhnBre6rq1FZHF) | 3:52 | 2026-02-12 | 2026-02-27 |
 | [maZW Akoma \(Ola Mou Ta Thelo\)](https://open.spotify.com/track/49OvjhB5rxkF7KzfTEk9ri) | [Giorgos Mazonakis](https://open.spotify.com/artist/1gyBRbQACz4JJX2HRROigK) | [maZW Akoma \(Ola Mou Ta Thelo\)](https://open.spotify.com/album/3mLP9WM6GglShWbaMbYsPS) | 3:28 | 2024-06-27 | 2026-09-18 |
 | [Me 'Geia Sou](https://open.spotify.com/track/7A2hkIrbMR3643optl8Utm) | [Katerina Lioliou](https://open.spotify.com/artist/6vgi3CIDWWdGEGJ6NMgQdD), [Giannis Fakinos](https://open.spotify.com/artist/4smYONeVZoYufgUmCr6FkG) | [Me 'Geia Sou](https://open.spotify.com/album/7uzlu2dTEzbZsbcFVJh96l) | 3:42 | 2025-02-13 | 2026-10-15 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdS3lvGe1GrT.md) - [plain]
 
 > The 50 best folk songs from new, independent artists in 2026, as chosen by our editors\. Cover: @
 
-[Spotify](https://open.spotify.com/user/spotify) - 113,718 likes - 50 songs - 3 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 113,789 likes - 50 songs - 3 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdS3lvGe1GrT.md) - [plain]
 | 49 | [Ghosts of Tennessee](https://open.spotify.com/track/3RYBS0Y1lm9VNDfm9ZO1J0) | [Beatrix](https://open.spotify.com/artist/70GG0H4aMaTD5kBzqUfSlh) | [We Swallowed The Sky](https://open.spotify.com/album/4aXpdBhvwU8DpY9LPgtqn8) | 3:01 |
 | 50 | [Mercy Kill \(Schrödinger's Cat\)](https://open.spotify.com/track/2wjE1Fc8Q3RsAohwZsVoyY) | [Shallow Alcove](https://open.spotify.com/artist/2hEZUJYO26jhMzfw0ZzrCj) | [Mercy Kill \(Schrödinger's Cat\)](https://open.spotify.com/album/53Vg1kYw2p14ClsJkdXBMu) | 3:48 |
 
-Snapshot ID: `AAAAAMkTxbUHrs1uagBuV3abPcgk5JKV`
+Snapshot ID: `AAAAAB+bjuKdvoXPfXehRXb5YLIfqo4+`

@@ -519,6 +519,28 @@
     },
     {
       "album": {
+        "name": "Buck 30",
+        "url": "https://open.spotify.com/album/71ay50z4LDcXVZ1XgV9ebf"
+      },
+      "artists": [
+        {
+          "name": "Big Mo",
+          "url": "https://open.spotify.com/artist/6p0IWgx77UVIe3OBcaSgdA"
+        },
+        {
+          "name": "Graham Barham",
+          "url": "https://open.spotify.com/artist/3WHWgx8Dh0IqQT1BMDTeE3"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140281,
+      "name": "Buck 30",
+      "url": "https://open.spotify.com/track/5SjpcfSbXMk596rcoHnzLm"
+    },
+    {
+      "album": {
         "name": "BUCKLE BUNNY",
         "url": "https://open.spotify.com/album/0s3PLrYRp1PojvP8W9g1qS"
       },

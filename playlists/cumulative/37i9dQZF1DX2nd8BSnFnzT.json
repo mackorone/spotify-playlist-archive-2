@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-18",
-  "description": "Lan\u00e7amentos 100% rock brasileiro. Foto: IORIGUN",
+  "description": "Lan\u00e7amentos 100% rock brasileiro. Foto: Ci\u00e7a Moreira",
   "name": "P\u00e1tria Rock",
   "tracks": [
     {
@@ -3893,6 +3893,24 @@
     },
     {
       "album": {
+        "name": "Eles Mentem (Cidad\u00e3o Polarizado)",
+        "url": "https://open.spotify.com/album/4uSI4LvViwMjVsmoC6x87m"
+      },
+      "artists": [
+        {
+          "name": "Bula",
+          "url": "https://open.spotify.com/artist/6BfpMl90lHVfcvFiUcEGNx"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225499,
+      "name": "Eles Mentem (Cidad\u00e3o Polarizado)",
+      "url": "https://open.spotify.com/track/7DOcB6ggR4fk6SuhIcmvHi"
+    },
+    {
+      "album": {
         "name": "Em Todos Esses Anos Nessa Ind\u00fastria Vital, Essa \u00c9 A Primeira Vez Que Isso Me Acontece",
         "url": "https://open.spotify.com/album/4fGqKeGZU4ih8ni5w8noTn"
       },
@@ -5670,7 +5688,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 139656,
       "name": "Imediatamente",
       "url": "https://open.spotify.com/track/3ScNag6QaSo4NEK454KqNc"
@@ -7244,7 +7262,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185586,
       "name": "Mundo C\u00e3o",
       "url": "https://open.spotify.com/track/4Yb4PeC8bGddL5c1RD2rse"
@@ -7450,7 +7468,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 146951,
       "name": "Na Hora em Que Eu Me Perder",
       "url": "https://open.spotify.com/track/1D5JVv3hWd8L37YkeEJexl"
@@ -8658,7 +8676,7 @@
       ],
       "date_added": "2026-05-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 195119,
       "name": "o que voc\u00ea quiser",
       "url": "https://open.spotify.com/track/35NplPnYaCevijnRs2bmik"
@@ -9708,7 +9726,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 101180,
       "name": "Pivete",
       "url": "https://open.spotify.com/track/5Ue9WZjfPu4o96ZyvLE25B"
@@ -10006,6 +10024,24 @@
       "duration_ms": 167507,
       "name": "Pra Continuar",
       "url": "https://open.spotify.com/track/5p5L0Cn6vXoA0z528WjwDW"
+    },
+    {
+      "album": {
+        "name": "PRA MIM MESM@",
+        "url": "https://open.spotify.com/album/3tlIgBJlup7CUFGs8bojqA"
+      },
+      "artists": [
+        {
+          "name": "Ci\u00e7a Moreira",
+          "url": "https://open.spotify.com/artist/6d4FihzI3byHpea2O2SCJt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171275,
+      "name": "PRA MIM MESM@",
+      "url": "https://open.spotify.com/track/7kmnLXtHcPExyct0nTuD2H"
     },
     {
       "album": {
@@ -11824,7 +11860,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 66844,
       "name": "Surpresinha",
       "url": "https://open.spotify.com/track/153eN3VoXfOXiUM1BrPE2F"
@@ -12962,7 +12998,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200760,
       "name": "Um por Um",
       "url": "https://open.spotify.com/track/6JSBBTVdt4QC335o8mZa8J"

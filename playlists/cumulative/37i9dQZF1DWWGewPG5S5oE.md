@@ -4,7 +4,7 @@
 
 > 日本の現代ジャズシーンで活躍するアーティストをピックアップ。 cover: 4Aces
 
-588 songs - 1 day 23 hr 53 min
+590 songs - 2 day 0 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -132,6 +132,7 @@
 | [dnp](https://open.spotify.com/track/6H43tmO7fAnFGA0MCLHXpl) | [PIANO SHIFT](https://open.spotify.com/artist/2NgVrbppUOWDrRtFqxiLgi) | [dnp](https://open.spotify.com/album/23tYBMC31KmtqRWhpZiaG6) | 4:11 | 2023-10-10 | 2023-11-29 |
 | [Downswing](https://open.spotify.com/track/7abenmV4h0adAPm9kKePyX) | [Terumasa Hino](https://open.spotify.com/artist/2BiwOj6ssDQ2KfqaowIpHH) | [Alone, Alone And Alone](https://open.spotify.com/album/7f5NHgI7Sbfs1eRxeXKm8R) | 3:21 | 2026-07-17 | 2026-11-11 |
 | [Dragonwa Noboru \- Live at Tokyo Opera City Concert Hall / 2024](https://open.spotify.com/track/63RFMDC0GwV64toJCsz0ld) | [Akiko Yano](https://open.spotify.com/artist/4edePQHgbrc5h00ChgnQns), [Hiromi](https://open.spotify.com/artist/7DeuppKQdCVhuWrzzCBBpc) | [Step Into Paradise \-LIVE IN TOKYO\-](https://open.spotify.com/album/648R59fQPldVJe9v4mQ2aM) | 6:07 | 2024-12-10 | 2025-03-05 |
+| [Dressing Room](https://open.spotify.com/track/3g69RKvE7AebcFgJpfd425) | [JUTESETS](https://open.spotify.com/artist/2CPomDYCyBRq6RT6VuKuGe) | [Dressing Room](https://open.spotify.com/album/5bcBJOjo07KMLq0WB0t40a) | 3:50 | 2026-12-11 |  |
 | [Drift](https://open.spotify.com/track/0i9piCyr9SnSfIvWVqQEAm) | [Shingo Suzuki](https://open.spotify.com/artist/2hiVnoopm3zYugUEwZBuTf), [馬場智章](https://open.spotify.com/artist/68k8V28Llh6Lg8HhKCvLHG), [渡辺翔太](https://open.spotify.com/artist/6v8wDyIrJSvfY7lFIX4Byr), [守真人](https://open.spotify.com/artist/7gtghq8vuSIih3yaQHgrbB) | [amber tones](https://open.spotify.com/album/4AgZsWtWunKv1x6gLtSged) | 3:20 | 2026-10-06 |  |
 | [Drummer is Dreamer](https://open.spotify.com/track/4iNDk2CwA2L3ngXJ04efNz) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [Drummer is Dreamer](https://open.spotify.com/album/45V0cmDFwq3DcelffosNVs) | 2:30 | 2024-12-03 | 2025-02-01 |
 | [Dynamics](https://open.spotify.com/track/7wi3S0J8v5uA12cXZI4xug) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [Dynamics](https://open.spotify.com/album/2j45BDfC3FVhEbiExfU1oS) | 2:48 | 2023-11-29 | 2024-02-01 |
@@ -544,6 +545,7 @@
 | [パスワード](https://open.spotify.com/track/58Dl8RRRMlXiXJ3pZzjxGY) | [Tomita Lab.](https://open.spotify.com/artist/0nmnnGl422TngJtYeEj5vD), [長岡亮介](https://open.spotify.com/artist/18rZSYLeI8QvUrWsfv5frK) | [M\-P\-C "Mentality, Physicality, Computer"](https://open.spotify.com/album/2k3yTcmXaR1tDH8QUiG3dD) | 4:32 | 2022-09-06 | 2024-12-18 |
 | [パティオ](https://open.spotify.com/track/58qOGejXu7bhJSBI6uEkLj) | [Satoru Shionoya](https://open.spotify.com/artist/2EgHsuNzwgFaVrPgjzHNpe) | [アロー・オブ・タイム](https://open.spotify.com/album/2sEC5YsQE5ACg1oW1lNnBB) | 5:03 | 2024-02-20 | 2024-05-29 |
 | [フィロラオス feat\. Eiko Ishibashi](https://open.spotify.com/track/68Kxl8innv2zWN3epatGk9) | [Kei Matsumaru](https://open.spotify.com/artist/3mHyQil6LHrtKvJ2hrFN6e), [Eiko Ishibashi](https://open.spotify.com/artist/0E2zPwLuNlSFdSI5wmqox7) | [フィロラオス feat\. Eiko Ishibashi](https://open.spotify.com/album/3Ykac9AA0n5R2QiodHXmxq) | 5:12 | 2022-09-27 | 2022-10-26 |
+| [ブラック・オーシャン](https://open.spotify.com/track/6Z3VElK2YASCpfNRDVnVig) | [Mayumi Kojima](https://open.spotify.com/artist/69KwGDPRjF78N117D0rLSU) | [ブラック・オーシャン](https://open.spotify.com/album/2qYeCCYYs8fPEkZMsTxaJr) | 3:06 | 2026-12-11 |  |
 | [ベストマッチグランプリ](https://open.spotify.com/track/0tIWLp37QshtVajg2zplo9) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [ベストマッチグランプリ](https://open.spotify.com/album/2hnk8qCpFHbNlT8Rqg1oLO) | 1:14 | 2024-09-03 | 2024-10-16 |
 | [ボッサ・リーブラ](https://open.spotify.com/track/0zNmAn4rFZIsP8kpvzobbC) | [Yoshiko Kishino](https://open.spotify.com/artist/1K83c657exrC5Wac0yfJc0) | [ボッサ・ノスタルジア](https://open.spotify.com/album/1KgZkzALP8AlIebiFjccWg) | 4:47 | 2022-09-06 | 2024-12-11 |
 | [マネー・ジャングル \- Live](https://open.spotify.com/track/72lmCMKToDf2R7vyeU5qbd) | [桑原あい](https://open.spotify.com/artist/6ATrUDyyYVTcuJPnlafenR) | [Money Jungle \(Live\)](https://open.spotify.com/album/48IZ2dCDjfGQ3jdg4jfCjO) | 5:47 | 2022-09-13 | 2022-10-19 |

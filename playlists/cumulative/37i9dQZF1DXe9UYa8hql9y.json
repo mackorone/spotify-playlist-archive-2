@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2022-02-10",
-  "description": "Pura rolita pa' empedar con la plebada ",
-  "name": "LA PEDA",
+  "description": "Pura rolita pa' empedar con la plebada en el marat\u00f3n Guadalupe - Reyes ",
+  "name": "Guadalupe - Reyes ",
   "tracks": [
     {
       "album": {
@@ -760,7 +760,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 204130,
       "name": "AMOR DE LEJOS",
       "url": "https://open.spotify.com/track/3WI49CwQKxXBK83uFTQljO"
@@ -1575,6 +1575,32 @@
     },
     {
       "album": {
+        "name": "Beso Coraz\u00f3n",
+        "url": "https://open.spotify.com/album/7at1mbrdBG2UglsVcQIZiC"
+      },
+      "artists": [
+        {
+          "name": "El Bogueto",
+          "url": "https://open.spotify.com/artist/3S9Hg7sRKhmtWunFZ2yAYP"
+        },
+        {
+          "name": "Dj Drewther",
+          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
+        },
+        {
+          "name": "Sonido La Changa",
+          "url": "https://open.spotify.com/artist/6tJNsGnrDvwoMmwv18wmUK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210525,
+      "name": "Beso Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/05ygkkbs7UwmBRcMjGoLh2"
+    },
+    {
+      "album": {
         "name": "Better Days (NEIKED x Mae Muller x Polo G)",
         "url": "https://open.spotify.com/album/2wcv0lHk5fUYyNGKugGa7q"
       },
@@ -2194,7 +2220,7 @@
       ],
       "date_added": "2025-03-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 297969,
       "name": "Cachondos Session #1 (feat. Sebastian Esquivel, Eugenio Esquivel, Tiagz & Los Esquivel)",
       "url": "https://open.spotify.com/track/5vNRuXbnqV6ISkNxvHEfbM"
@@ -2690,7 +2716,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 149400,
       "name": "Chicas Superpoderosas",
       "url": "https://open.spotify.com/track/64ut6dUBVdMtYJurIxydDz"
@@ -5308,7 +5334,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 223431,
       "name": "En El Radio Un Cochinero",
       "url": "https://open.spotify.com/track/2NWaWZZLFMcr5P4uI2KvWy"
@@ -7083,6 +7109,46 @@
     },
     {
       "album": {
+        "name": "Juan Camaney",
+        "url": "https://open.spotify.com/album/6g8hxEICCZjJLiwR0DSOWj"
+      },
+      "artists": [
+        {
+          "name": "Billy Manhattan",
+          "url": "https://open.spotify.com/artist/1I9GlumEmT1pb0nGd36INy"
+        },
+        {
+          "name": "Erick MA",
+          "url": "https://open.spotify.com/artist/6SNdn2jwMHmuGffKFjsRRP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128843,
+      "name": "Juan Camaney",
+      "url": "https://open.spotify.com/track/4JsCoQ3uVfwxbqQOHgmrxY"
+    },
+    {
+      "album": {
+        "name": "Juana",
+        "url": "https://open.spotify.com/album/4MUX0H2Ae1E7Eg3xl6r4Zz"
+      },
+      "artists": [
+        {
+          "name": "Cachirula",
+          "url": "https://open.spotify.com/artist/5vcFoQxKd0ZpA178xDU12G"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116505,
+      "name": "Juana",
+      "url": "https://open.spotify.com/track/67QRKgMoQkOcNgb6Qz1J9G"
+    },
+    {
+      "album": {
         "name": "Judas No Muri\u00f3",
         "url": "https://open.spotify.com/album/1T31xtoB0SHBpGlBdKuSbY"
       },
@@ -7386,6 +7452,36 @@
       "duration_ms": 229509,
       "name": "La Bicicleta",
       "url": "https://open.spotify.com/track/0Gx4VrHzS7pZOEAGrmXXBH"
+    },
+    {
+      "album": {
+        "name": "La Cadillac",
+        "url": "https://open.spotify.com/album/0thJ57kLZNtat2n0nob3R6"
+      },
+      "artists": [
+        {
+          "name": "Nuco",
+          "url": "https://open.spotify.com/artist/2FCR4hKgXtEmNCRH8pyENS"
+        },
+        {
+          "name": "ARTH2R",
+          "url": "https://open.spotify.com/artist/5cIUFqI7nMzglJA55agwU6"
+        },
+        {
+          "name": "Elee Bermudez",
+          "url": "https://open.spotify.com/artist/3XL83JdrAA1BDV1yVTcskW"
+        },
+        {
+          "name": "Agw Beats",
+          "url": "https://open.spotify.com/artist/5cCs0AWlMd3d3sBMqE2gLy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166542,
+      "name": "La Cadillac",
+      "url": "https://open.spotify.com/track/4tUokrB9voSZdWscrN0am7"
     },
     {
       "album": {
@@ -7796,7 +7892,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 188825,
       "name": "La Noche Perfecta",
       "url": "https://open.spotify.com/track/3lMiFgJ2wS111wCWGHqms6"
@@ -8154,7 +8250,7 @@
       ],
       "date_added": "2025-05-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 159452,
       "name": "LATINA FOREVA",
       "url": "https://open.spotify.com/track/10MpBpx64MNixmUMNj7f6b"
@@ -8651,6 +8747,28 @@
     },
     {
       "album": {
+        "name": "Loco x Volver (Versi\u00f3n Salsa)",
+        "url": "https://open.spotify.com/album/32tISTcmNxTT3iMHlnZls2"
+      },
+      "artists": [
+        {
+          "name": "Maluma",
+          "url": "https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau"
+        },
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213825,
+      "name": "Loco x Volver - Versi\u00f3n Salsa",
+      "url": "https://open.spotify.com/track/0mgL9pctMdfsBfaGyRJjqJ"
+    },
+    {
+      "album": {
         "name": "Colegio",
         "url": "https://open.spotify.com/album/6IJ3u6R56lp0AUT0W9snon"
       },
@@ -9031,7 +9149,7 @@
     },
     {
       "album": {
-        "name": "Malas Ideas (feat. De La Rose)",
+        "name": "Malas Ideas",
         "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
       },
       "artists": [
@@ -9048,7 +9166,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 217374,
-      "name": "Malas Ideas (feat. De La Rose)",
+      "name": "Malas Ideas",
       "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
@@ -11078,7 +11196,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171986,
       "name": "Normal",
       "url": "https://open.spotify.com/track/2z9YkcLojiOE7Eu2p9lPZR"
@@ -11832,6 +11950,28 @@
       "duration_ms": 141176,
       "name": "Para lxs dos",
       "url": "https://open.spotify.com/track/7D4IHEOgWA5LgeMs5smsr2"
+    },
+    {
+      "album": {
+        "name": "Bragados Y Migajeros En Vivo, Vol. 1",
+        "url": "https://open.spotify.com/album/3fT2kN1p1WmWVyWM7LBItS"
+      },
+      "artists": [
+        {
+          "name": "Codiciado",
+          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        },
+        {
+          "name": "Banda Estilo Maza de Esteban Moreno",
+          "url": "https://open.spotify.com/artist/6TgnsFAU5TniG9e7kvXlWO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225007,
+      "name": "Para Morir Iguales - En Vivo",
+      "url": "https://open.spotify.com/track/2RBbe8mTlcU8xsodF4Y63y"
     },
     {
       "album": {
@@ -13534,7 +13674,7 @@
       ],
       "date_added": "2023-12-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 156500,
       "name": "SABOR FRESA",
       "url": "https://open.spotify.com/track/1UMm1Qs3u59Wvk53zBUE8r"

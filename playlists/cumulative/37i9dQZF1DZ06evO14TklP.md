@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-106 songs - 4 hr 54 min
+107 songs - 4 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -114,5 +114,6 @@
 | [Vai Dar Caô](https://open.spotify.com/track/7BodzPDMnkSi75ngUgjN9x) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [Papatinho](https://open.spotify.com/artist/0iZz25uH5PLaShpqq84uYv) | [EQUILIBRIVM](https://open.spotify.com/album/0X22dVuwJtKnZDlie1Eln5) | 2:24 | 2026-04-19 |  |
 | [Vale Do Silício](https://open.spotify.com/track/0RIbrYxa06ta7MAlYCIGrI) | [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb), [Black Alien](https://open.spotify.com/artist/6aCbXH85qN6xo54C7atSMx), [LARINHX](https://open.spotify.com/artist/00kQ5yo7yxd5KC1ihuH77i) | [KM2](https://open.spotify.com/album/5o7rJ8g9O5ltC3QJeTfvjD) | 3:37 | 2025-05-15 |  |
 | [Xoxo](https://open.spotify.com/track/0TBRCcnppM6aPQaBagyA9j) | [Fresh Records](https://open.spotify.com/artist/3shBNuvo8XyNthoiWNaCYc), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb) | [Xoxo](https://open.spotify.com/album/0Vw3WqhMUCEspme58uRYHv) | 2:10 | 2023-12-30 | 2026-04-19 |
+| [Your Light](https://open.spotify.com/track/3LgqxRlVJG2uddg8fE06W9) | [Flor](https://open.spotify.com/artist/3CdTias43b3Oic66fadZWY), [Ebony](https://open.spotify.com/artist/1UBSRfDGNkhpTWQeMyCwHb) | [AMOR FATI](https://open.spotify.com/album/6Z4IcsashX3AMGzbcNt76A) | 3:35 | 2026-12-11 |  |
 
 \*This playlist was first scraped on 2023-12-31. Prior content cannot be recovered.

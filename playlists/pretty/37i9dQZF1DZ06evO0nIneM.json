@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 96546,
+  "num_followers": 96574,
   "original_name": "This Is BL\u00d8F",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAACuSL/+9kMzL/wxSGo2k5+x",
+  "snapshot_id": "axiaAAAAAABOW2YqyQfs3P8BcLcyKONm",
   "tracks": [
     {
       "added_at": null,
@@ -135,6 +135,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Naakt Onder De Hemel",
+        "url": "https://open.spotify.com/album/01QYbTcPYUIw0kNkFRcWiq"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 223000,
+      "name": "Aan De Kust",
+      "url": "https://open.spotify.com/track/7yVyTfEMnR4p1LcAbo2uiF"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Hier - Het Beste Van 20 Jaar BL\u00d8F",
         "url": "https://open.spotify.com/album/5JhhV6NYORFNFjJ7Xy270v"
       },
@@ -151,22 +167,6 @@
       "duration_ms": 232666,
       "name": "Holiday In Spain",
       "url": "https://open.spotify.com/track/5OaQpcK7S28EitZlVQbWBQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Naakt Onder De Hemel",
-        "url": "https://open.spotify.com/album/01QYbTcPYUIw0kNkFRcWiq"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 223000,
-      "name": "Aan De Kust",
-      "url": "https://open.spotify.com/track/7yVyTfEMnR4p1LcAbo2uiF"
     },
     {
       "added_at": null,
@@ -223,22 +223,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Later Als Ik Groter Ben",
-        "url": "https://open.spotify.com/album/641c0gKByBgmrpf3NfYBze"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 204429,
-      "name": "Later Als Ik Groter Ben",
-      "url": "https://open.spotify.com/track/0EoSrTdvumvFADnIUmRw0I"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Ik Besta Voor Altijd Zolang Jij Aan Mij Denkt",
         "url": "https://open.spotify.com/album/0g6FAxEKgMT5mZMQuEVAQ3"
       },
@@ -255,6 +239,22 @@
       "duration_ms": 238083,
       "name": "Laat Me Los",
       "url": "https://open.spotify.com/track/1G7e24hHShCgVSDrtu9k9k"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Later Als Ik Groter Ben",
+        "url": "https://open.spotify.com/album/641c0gKByBgmrpf3NfYBze"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 204429,
+      "name": "Later Als Ik Groter Ben",
+      "url": "https://open.spotify.com/track/0EoSrTdvumvFADnIUmRw0I"
     },
     {
       "added_at": null,
@@ -391,22 +391,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Blauwe Ruis",
-        "url": "https://open.spotify.com/album/1fkpvvE4Y5nZh6TAM9SOmK"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 267693,
-      "name": "Blauwe Ruis",
-      "url": "https://open.spotify.com/track/65hR9p90SF1JUv4VCRnatj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Umoja",
         "url": "https://open.spotify.com/album/09epXZm5KJ3IdblOCILVyt"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 283333,
       "name": "Aanzoek Zonder Ringen",
       "url": "https://open.spotify.com/track/6Cc0qQpIw9Dzm9c9GSFjRt"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Blauwe Ruis",
+        "url": "https://open.spotify.com/album/1fkpvvE4Y5nZh6TAM9SOmK"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 267693,
+      "name": "Blauwe Ruis",
+      "url": "https://open.spotify.com/track/65hR9p90SF1JUv4VCRnatj"
     },
     {
       "added_at": null,
@@ -459,22 +459,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Blauwe Ruis",
-        "url": "https://open.spotify.com/album/1fkpvvE4Y5nZh6TAM9SOmK"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 278600,
-      "name": "Mooie Dag",
-      "url": "https://open.spotify.com/track/0tWU6puNvcL3xTgWQxZ0DP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "In Het Midden Van Alles",
         "url": "https://open.spotify.com/album/0x77neZ9jpTsX2RAhdCNB6"
       },
@@ -487,6 +471,22 @@
       "duration_ms": 278813,
       "name": "Open Je Ogen",
       "url": "https://open.spotify.com/track/0TT4Qc6UEJAa9JNq4g714R"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Blauwe Ruis",
+        "url": "https://open.spotify.com/album/1fkpvvE4Y5nZh6TAM9SOmK"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 278600,
+      "name": "Mooie Dag",
+      "url": "https://open.spotify.com/track/0tWU6puNvcL3xTgWQxZ0DP"
     },
     {
       "added_at": null,
@@ -611,22 +611,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "April",
-        "url": "https://open.spotify.com/album/0UqJJtE2gbrSpmEJEn6ete"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 205080,
-      "name": "Vandaag",
-      "url": "https://open.spotify.com/track/5wHiVi4aj4J0fO8c4xB99G"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Bitterzoet",
         "url": "https://open.spotify.com/album/2EbPeDwO72ys18Q6PD2hoB"
       },
@@ -639,6 +623,22 @@
       "duration_ms": 227840,
       "name": "Bitterzoet",
       "url": "https://open.spotify.com/track/21Kz5NrURIthNXPwgO9AaM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "April",
+        "url": "https://open.spotify.com/album/0UqJJtE2gbrSpmEJEn6ete"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 205080,
+      "name": "Vandaag",
+      "url": "https://open.spotify.com/track/5wHiVi4aj4J0fO8c4xB99G"
     },
     {
       "added_at": null,
@@ -727,38 +727,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Omarm",
-        "url": "https://open.spotify.com/album/6oVjwkupd3MfWrNgH1pCKv"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 434680,
-      "name": "De Mooiste Verliezers",
-      "url": "https://open.spotify.com/track/3fLDw6PS213U606WPG0qn8"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Umoja",
-        "url": "https://open.spotify.com/album/09epXZm5KJ3IdblOCILVyt"
-      },
-      "artists": [
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 221933,
-      "name": "Hemingway",
-      "url": "https://open.spotify.com/track/783dXZcVk8s888KgelZpWi"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "We doen wat we kunnen (feat. Geike)",
         "url": "https://open.spotify.com/album/6OFRhULTO9UJf1yk7v9XfZ"
       },
@@ -779,6 +747,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Umoja",
+        "url": "https://open.spotify.com/album/09epXZm5KJ3IdblOCILVyt"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 221933,
+      "name": "Hemingway",
+      "url": "https://open.spotify.com/track/783dXZcVk8s888KgelZpWi"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Oktober",
         "url": "https://open.spotify.com/album/3Lz7PoKa3KzYBsP12TI9I0"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 280613,
       "name": "Vallende Engel",
       "url": "https://open.spotify.com/track/1zK2P4mDjEPrWQPnwAISv1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Omarm",
+        "url": "https://open.spotify.com/album/6oVjwkupd3MfWrNgH1pCKv"
+      },
+      "artists": [
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 434680,
+      "name": "De Mooiste Verliezers",
+      "url": "https://open.spotify.com/track/3fLDw6PS213U606WPG0qn8"
     },
     {
       "added_at": null,

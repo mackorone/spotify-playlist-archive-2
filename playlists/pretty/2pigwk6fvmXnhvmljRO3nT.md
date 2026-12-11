@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,533 songs - 21 day 16 hr 5 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,538 songs - 21 day 16 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8541,5 +8541,10 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8531 | [Victory](https://open.spotify.com/track/1dQhOGlFMwAYy6snzylGOv) | [Neal Acree](https://open.spotify.com/artist/5mocQZIZJJsA389LmLpCkk), [Derek Duke](https://open.spotify.com/artist/2aiwPgMCDLC1sukvKh248Y), [Overwatch](https://open.spotify.com/artist/2FjqkZDY4LZlLG7aOHq2OE), [Blizzard Entertainment](https://open.spotify.com/artist/6UJ3pPsN7xzsz0Cneucy59) | [Overwatch Collector's Edition Soundtrack](https://open.spotify.com/album/73SENSYPOTAeBUy7LDvBtr) | 2:59 |
 | 8532 | [Overture](https://open.spotify.com/track/3YelhMEtSf9ovkhWPJyigw) | [Sam Cardon](https://open.spotify.com/artist/6CmVEAwfs5FzwnQ9bIotP8), [Overwatch](https://open.spotify.com/artist/2FjqkZDY4LZlLG7aOHq2OE), [Blizzard Entertainment](https://open.spotify.com/artist/6UJ3pPsN7xzsz0Cneucy59) | [Overwatch Collector's Edition Soundtrack](https://open.spotify.com/album/73SENSYPOTAeBUy7LDvBtr) | 1:54 |
 | 8533 | [Good Luck, Babe!](https://open.spotify.com/track/0WbMK4wrZ1wFSty9F7FCgu) | [Chappell Roan](https://open.spotify.com/artist/7GlBOeep6PqTfFi59PTUUN) | [Good Luck, Babe!](https://open.spotify.com/album/1WAjjRMfZjEXtB0lQrAw6Q) | 3:38 |
+| 8534 | [If We Ever Meet Again \(Featuring Katy Perry\)](https://open.spotify.com/track/360UM2DaiHZPRu0EsrOvMp) | [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ), [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | [Shock Value II](https://open.spotify.com/album/5FK6borHO8QcztXhXCPn5H) | 4:52 |
+| 8535 | [HIGHS AND LOWS](https://open.spotify.com/track/565G1vHZu2xoxrnTyF06Qw) | [Kanye West](https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x), [Ye](https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq) | [BULLY](https://open.spotify.com/album/5poA9SAx0Xiz1cf17fWBLS) | 1:51 |
+| 8536 | [Angelic Angel](https://open.spotify.com/track/6JZgmogXQt3iGYflCznRek) | [μ's](https://open.spotify.com/artist/2hYjPkmTry3LYVVSymws5i) | [μ's Complete BEST BOX Chapter.12](https://open.spotify.com/album/37KAkBXg6g0welCu1gTTWc) | 4:56 |
+| 8537 | [Grey Butterfly](https://open.spotify.com/track/56EF0hREyvXscRJdTQSsAP) | [熊川みゆ](https://open.spotify.com/artist/7ivVCtwuf00c6Nk7CQG4X8) | [Grey Butterfly](https://open.spotify.com/album/0ZiyN68xvTAQ4wD3OpgLUD) | 3:24 |
+| 8538 | [Tequila](https://open.spotify.com/track/26SIoj7ZPRTAPgQte0r32o) | [The Champs](https://open.spotify.com/artist/3yt4IVDHz0luREG9Uf9xrp) | [Go Champs Go!](https://open.spotify.com/album/2v0WWwP02OsmQVFGKZE3fb) | 2:15 |
 
-Snapshot ID: `AAAOijTbM0egRcGZnSsQu6rOAdGi/vMk`
+Snapshot ID: `AAAOj/O/JVM2LZKxoe7Af6bt2RzH+99W`

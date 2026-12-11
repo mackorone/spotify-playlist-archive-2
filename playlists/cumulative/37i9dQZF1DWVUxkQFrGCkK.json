@@ -2891,6 +2891,28 @@
     },
     {
       "album": {
+        "name": "Be Like You",
+        "url": "https://open.spotify.com/album/7viNykEbly8KInJLtCkNzy"
+      },
+      "artists": [
+        {
+          "name": "J\u00d8RD",
+          "url": "https://open.spotify.com/artist/2dhLVCzAEMbAu1SSkAoOGV"
+        },
+        {
+          "name": "Dodi",
+          "url": "https://open.spotify.com/artist/4EnqNMAlxI4dewzlGdBCTE"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168188,
+      "name": "Be Like You",
+      "url": "https://open.spotify.com/track/70uF3LB1l5dNQNderUw7wx"
+    },
+    {
+      "album": {
         "name": "BE LIKE YOU",
         "url": "https://open.spotify.com/album/07DNJa36JEyAvvmebw9X09"
       },
@@ -6605,6 +6627,24 @@
     },
     {
       "album": {
+        "name": "Debolusa",
+        "url": "https://open.spotify.com/album/52g1cfjgWROAzgyZW2lQg1"
+      },
+      "artists": [
+        {
+          "name": "Luch",
+          "url": "https://open.spotify.com/artist/0Jp7EXwEqkmsUO7eu9kbbp"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 403306,
+      "name": "Debolusa",
+      "url": "https://open.spotify.com/track/50j559mZby4Ma62zxTe4VV"
+    },
+    {
+      "album": {
         "name": "Various Artists",
         "url": "https://open.spotify.com/album/1iPORQvynU2LUHJhtp8Rpx"
       },
@@ -8160,7 +8200,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215000,
       "name": "ENERGY",
       "url": "https://open.spotify.com/track/0uctQM22xBeaklsxCtOcrk"
@@ -29219,6 +29259,24 @@
     },
     {
       "album": {
+        "name": "Trance",
+        "url": "https://open.spotify.com/album/21ni7kxKkrZyEnjvZmVJO5"
+      },
+      "artists": [
+        {
+          "name": "Jonathan Kaspar",
+          "url": "https://open.spotify.com/artist/0R3hsihsVWcPQq5H898UP0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 509766,
+      "name": "Trance",
+      "url": "https://open.spotify.com/track/7BTONVukNXab3oCZPa9l9j"
+    },
+    {
+      "album": {
         "name": "Tranquilao",
         "url": "https://open.spotify.com/album/20SFmEkOhcF3IwYYTOO0mS"
       },
@@ -29572,7 +29630,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215040,
       "name": "U Ain't Lyin'",
       "url": "https://open.spotify.com/track/2Jiax1WNF2PvupJP0Rn6EL"
@@ -30128,7 +30186,7 @@
       ],
       "date_added": "2026-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 245972,
       "name": "Verano En NY",
       "url": "https://open.spotify.com/track/7DxrTNmUprBMQ0RV45xreb"

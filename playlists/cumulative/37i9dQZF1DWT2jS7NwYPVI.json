@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "your cheat sheet for all that's on the rise in alt/rock. Cover: Esmeralda Road",
+  "description": "your cheat sheet for all that's on the rise in alt/rock. Cover: GIFT",
   "name": "New Noise",
   "tracks": [
     {
@@ -3196,7 +3196,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182050,
       "name": "Altitude",
       "url": "https://open.spotify.com/track/1Pb6gm6fY65cMsO1zUwIYR"
@@ -9008,6 +9008,24 @@
       "duration_ms": 209666,
       "name": "Blueberry Pancakes",
       "url": "https://open.spotify.com/track/5q4ZaW736bhm3Cd9DQzCWU"
+    },
+    {
+      "album": {
+        "name": "Blueprint",
+        "url": "https://open.spotify.com/album/5fhnv6jtWBLPgCI8Zcnc25"
+      },
+      "artists": [
+        {
+          "name": "This House is Creaking",
+          "url": "https://open.spotify.com/artist/6V3iFx6crMPBzxlsvdLwtU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228305,
+      "name": "Blueprint",
+      "url": "https://open.spotify.com/track/3YsRVLg1VxNXi51Tdvxwem"
     },
     {
       "album": {
@@ -24413,6 +24431,24 @@
     },
     {
       "album": {
+        "name": "Fine Print",
+        "url": "https://open.spotify.com/album/6NTXvwdWUeeya82gXCpEjy"
+      },
+      "artists": [
+        {
+          "name": "No License",
+          "url": "https://open.spotify.com/artist/0hdl4aHmTY6thAL6ONYVCE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "Fine Print",
+      "url": "https://open.spotify.com/track/43PjfmotWkuMJlyaYcwJfk"
+    },
+    {
+      "album": {
         "name": "Fingernails",
         "url": "https://open.spotify.com/album/3V00aSV8gcalGAwjOkauKN"
       },
@@ -29960,7 +29996,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208333,
       "name": "Hand To The Flame",
       "url": "https://open.spotify.com/track/3z4jCG8WB8anomnjDK4Q3p"
@@ -38444,7 +38480,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179253,
       "name": "john dearly",
       "url": "https://open.spotify.com/track/3v34PIRb54ovlyHu8y0qhA"
@@ -41982,7 +42018,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 403960,
       "name": "Lightspheres on Their Way",
       "url": "https://open.spotify.com/track/6Pn02SExfeFCs3Mitaoow2"
@@ -46225,6 +46261,24 @@
     },
     {
       "album": {
+        "name": "Metamorphosis",
+        "url": "https://open.spotify.com/album/4hFnBTYuyrZq6iMkDlNIAZ"
+      },
+      "artists": [
+        {
+          "name": "Cassyette",
+          "url": "https://open.spotify.com/artist/3X8VK5wNpLQCVEo4sWBH2A"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224373,
+      "name": "Metamorphosis",
+      "url": "https://open.spotify.com/track/6zfHe1LOvawYgPB4r1Laqe"
+    },
+    {
+      "album": {
         "name": "Method Actor",
         "url": "https://open.spotify.com/album/0Qg3qoV8Sz5pY01lIImVeE"
       },
@@ -46470,7 +46524,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 181973,
       "name": "milkweed butterfly",
       "url": "https://open.spotify.com/track/21NzjKNEzy2k8hCP9N79NC"
@@ -48022,6 +48076,24 @@
       "duration_ms": 186196,
       "name": "Mountains At Midnight",
       "url": "https://open.spotify.com/track/5Gd7o89niXpFLpVBvvUPHD"
+    },
+    {
+      "album": {
+        "name": "mourning dove",
+        "url": "https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R"
+      },
+      "artists": [
+        {
+          "name": "smush",
+          "url": "https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204013,
+      "name": "mourning dove",
+      "url": "https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs"
     },
     {
       "album": {
@@ -52996,7 +53068,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 397818,
       "name": "Out Of My Skin",
       "url": "https://open.spotify.com/track/4UvUJaQ1oTrRXsvdqDqACh"
@@ -58176,6 +58248,24 @@
       "duration_ms": 128608,
       "name": "Remedy",
       "url": "https://open.spotify.com/track/0WxTlVZ766YSMmXvWZv4dL"
+    },
+    {
+      "album": {
+        "name": "Remember",
+        "url": "https://open.spotify.com/album/52qCsDToMN5L3C2yPf9I39"
+      },
+      "artists": [
+        {
+          "name": "Letdown.",
+          "url": "https://open.spotify.com/artist/2rP19mjQlqtCScJ3zqLUb1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183129,
+      "name": "Remember",
+      "url": "https://open.spotify.com/track/7JjqkF0FmZppmcREn9PImu"
     },
     {
       "album": {
@@ -71036,6 +71126,24 @@
       "duration_ms": 165893,
       "name": "THE FLOOR IS LAVA!!",
       "url": "https://open.spotify.com/track/7H45IsekLH01EQ4rY1bng8"
+    },
+    {
+      "album": {
+        "name": "The Fly",
+        "url": "https://open.spotify.com/album/0FqzCHn0bNaErmUchAKSAn"
+      },
+      "artists": [
+        {
+          "name": "GIFT",
+          "url": "https://open.spotify.com/artist/1dwirHaSjsKJUYDHgvl2op"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226000,
+      "name": "The Fly",
+      "url": "https://open.spotify.com/track/0rKlpJ1JvbLLTZAe6SwDjB"
     },
     {
       "album": {

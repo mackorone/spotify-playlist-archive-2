@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSRhcVioua5c.md) - [plain]
 
 > Canciones de ayer y de hoy grabadas a fuego en el corazón.
 
-[Spotify](https://open.spotify.com/user/spotify) - 94,607 likes - 90 songs - 5 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 94,614 likes - 90 songs - 5 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,4 +99,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSRhcVioua5c.md) - [plain]
 | 89 | [Fabula De Amor](https://open.spotify.com/track/0lww1e8bH0k8JUXB2rPvIp) | [Sergio Galleguillo](https://open.spotify.com/artist/4gQOceTfcyC3AQHUE2gmVt), [Los Amigos](https://open.spotify.com/artist/5oK1kIQa7yl8gYDIJhhAFt) | [Grito Chayero](https://open.spotify.com/album/23mFODVimmTGsrOTzBBp3z) | 4:02 |
 | 90 | [Zamba de Amor en Vuelo](https://open.spotify.com/track/0sCOt9VKLDozDUudjMV9a5) | [Tamara Castro](https://open.spotify.com/artist/11PnNvuse5a0xPupBIeHyW) | [Lo Mejor de Mi...](https://open.spotify.com/album/4WeG5OjOKEeerTLPiZLvUB) | 3:30 |
 
-Snapshot ID: `AAAAAHWJTlSLxYZcL/q//ecEnLKz57M/`
+Snapshot ID: `AAAAAN1ya2pRvu04JSsTcfFOx35zLM6K`

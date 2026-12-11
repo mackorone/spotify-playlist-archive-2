@@ -265,6 +265,28 @@
     },
     {
       "album": {
+        "name": "A Morning Walk",
+        "url": "https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm"
+      },
+      "artists": [
+        {
+          "name": "Larry June",
+          "url": "https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl"
+        },
+        {
+          "name": "Jake One",
+          "url": "https://open.spotify.com/artist/3uKU7PMJ1n14NcZ131I6wd"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158026,
+      "name": "12 Month Run",
+      "url": "https://open.spotify.com/track/5W61Zla499533xgsyJrffn"
+    },
+    {
+      "album": {
         "name": "Wiz Owens",
         "url": "https://open.spotify.com/album/4BSjZSAOEX6Gs4f8e1xatg"
       },
@@ -4289,6 +4311,28 @@
     },
     {
       "album": {
+        "name": "everything is a lot (still). [Deluxe]",
+        "url": "https://open.spotify.com/album/09kR3Vl4p0jshX9NILVkfb"
+      },
+      "artists": [
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        },
+        {
+          "name": "Freddie Gibbs",
+          "url": "https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190638,
+      "name": "Blanco Pt. 2 (feat. Freddie Gibbs)",
+      "url": "https://open.spotify.com/track/7FYCpgC0q9UX0C87IWOjpv"
+    },
+    {
+      "album": {
         "name": "BLESSINGS",
         "url": "https://open.spotify.com/album/1RzEe2SHJlPOIRQv6BFVSe"
       },
@@ -7818,7 +7862,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 159271,
       "name": "Crown",
       "url": "https://open.spotify.com/track/2imgEKscNLv6OKGP1HUckh"
@@ -10014,7 +10058,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 164720,
       "name": "Enjoy The Ride",
       "url": "https://open.spotify.com/track/5GYnn0spLjc3fKkKC4nnIb"
@@ -11581,6 +11625,28 @@
     },
     {
       "album": {
+        "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+        "url": "https://open.spotify.com/album/0vjCjrezbR6MCymfzcs2pY"
+      },
+      "artists": [
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        },
+        {
+          "name": "Summer Walker",
+          "url": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223861,
+      "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+      "url": "https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6"
+    },
+    {
+      "album": {
         "name": "Illmad",
         "url": "https://open.spotify.com/album/03PHVxcQtxlVwuWFeSNk6O"
       },
@@ -12503,6 +12569,36 @@
     },
     {
       "album": {
+        "name": "DILLAGENCE II (DELUXE)",
+        "url": "https://open.spotify.com/album/6LA8vtCWAxyB7hkpGxTYGq"
+      },
+      "artists": [
+        {
+          "name": "Busta Rhymes",
+          "url": "https://open.spotify.com/artist/1YfEcTuGvBQ8xSD1f53UnK"
+        },
+        {
+          "name": "J Dilla",
+          "url": "https://open.spotify.com/artist/0IVcLMMbm05VIjnzPkGCyp"
+        },
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
+        },
+        {
+          "name": "Ty Dolla $ign",
+          "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262103,
+      "name": "Get Ready",
+      "url": "https://open.spotify.com/track/64aSNVyt0La1Z527pLPvu9"
+    },
+    {
+      "album": {
         "name": "PANIC",
         "url": "https://open.spotify.com/album/3kuA7IDrIq2FqIJXDoFeSZ"
       },
@@ -12796,7 +12892,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167427,
       "name": "GOD flow.",
       "url": "https://open.spotify.com/track/3vSKDJjGerPGmFlTrhZScl"
@@ -12920,7 +13016,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 95925,
       "name": "GODDA",
       "url": "https://open.spotify.com/track/4piJKpXcEBuB2hWZG5svg9"
@@ -13318,6 +13414,32 @@
       "duration_ms": 157953,
       "name": "gossamer",
       "url": "https://open.spotify.com/track/6fwndkzociIcaO91QH9ROH"
+    },
+    {
+      "album": {
+        "name": "A Morning Walk",
+        "url": "https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm"
+      },
+      "artists": [
+        {
+          "name": "Larry June",
+          "url": "https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl"
+        },
+        {
+          "name": "Jake One",
+          "url": "https://open.spotify.com/artist/3uKU7PMJ1n14NcZ131I6wd"
+        },
+        {
+          "name": "Monroe Flow",
+          "url": "https://open.spotify.com/artist/3k1r4MyxGh3oVE906HXt9s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203933,
+      "name": "Got Me Singing",
+      "url": "https://open.spotify.com/track/2yknGupcGWT8OCEiF1j7Di"
     },
     {
       "album": {
@@ -16821,6 +16943,24 @@
     },
     {
       "album": {
+        "name": "4 Your Eyez Only (10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/2oPJrl4fP3FV5hUuNw11Gy"
+      },
+      "artists": [
+        {
+          "name": "J. Cole",
+          "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 358800,
+      "name": "Javari",
+      "url": "https://open.spotify.com/track/3k9JIYED1f0N2VqLsfsume"
+    },
+    {
+      "album": {
         "name": "Jerry Curl (feat. Larry June)",
         "url": "https://open.spotify.com/album/1E9FHhsy0KqudxNbZ8HFZb"
       },
@@ -17346,7 +17486,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 197235,
       "name": "Just Say That",
       "url": "https://open.spotify.com/track/7bojNhNhCgJarNG1ILrKb4"
@@ -29868,7 +30008,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165517,
       "name": "Suicidal Thoughts",
       "url": "https://open.spotify.com/track/7L2Ee0VifE2iYWabcHLW55"
@@ -31634,7 +31774,7 @@
       ],
       "date_added": "2025-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 192272,
       "name": "The Smooth Kind",
       "url": "https://open.spotify.com/track/4ISmCP4vmCPTW02dgh5rYN"
@@ -32118,7 +32258,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 261426,
       "name": "This Woman (feat. D'Angelo)",
       "url": "https://open.spotify.com/track/4gsr3Sbeh7q9zYrEvtWIdV"
@@ -32190,7 +32330,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153468,
       "name": "Throwed",
       "url": "https://open.spotify.com/track/33mAKo7QXQd2R4YkhSt4J4"
@@ -34728,7 +34868,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182727,
       "name": "Who I Am",
       "url": "https://open.spotify.com/track/6Xf2BTtELA96pXIYrtAPCx"

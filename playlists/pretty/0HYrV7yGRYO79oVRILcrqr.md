@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,070 likes - 146 songs - 9 hr 23 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,073 likes - 152 songs - 9 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -154,5 +154,11 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 144 | [Old Enough](https://open.spotify.com/track/72Fx8gY38Wr9XxETrPEvKd) | [Harold Payne](https://open.spotify.com/artist/1BfgVctke9PP5LJDIWrUxC) | [Old Enough](https://open.spotify.com/album/7b6P1hUrUxbPTOXU4E7EkI) | 3:26 |
 | 145 | [You Have To Know](https://open.spotify.com/track/1lPyg53yaQ0jtjIMPgwUUo) | [Mike Power](https://open.spotify.com/artist/6o38TL7BKpRI2FF4ohlo6b) | [You Have To Know](https://open.spotify.com/album/1U5AF1nIfxDw87PUIqsdyg) | 2:44 |
 | 146 | [Devil's Tritone](https://open.spotify.com/track/3iPRRYGK6HDcxWNMebuc60) | [Tommy Schenker](https://open.spotify.com/artist/6xKu6qqRUAd7RJHarRoIyC) | [Devil's Tritone](https://open.spotify.com/album/2rd9CGbE1VFveckWCmPptu) | 3:06 |
+| 147 | [LakeMichigan](https://open.spotify.com/track/4Um9VSEq5TBZR4zUsCpNUk) | [F.N.B CHAIN](https://open.spotify.com/artist/4fEpH9gSMQW4RU4TwzwRb9) | [LakeMichigan](https://open.spotify.com/album/0l7WVqwg2ucV8vLkZqumh1) | 1:25 |
+| 148 | [SUMMER BABE](https://open.spotify.com/track/3raagykmHpushoFQiMZWqA) | [Aged](https://open.spotify.com/artist/6iNZnU2w6dTfn9gRP9pn1x) | [SUMMER BABE](https://open.spotify.com/album/676J4noL94SEfKi0Gzf6B5) | 4:34 |
+| 149 | [Silvia, Eye of the Cyclone](https://open.spotify.com/track/610OPaBdrhaC6JNbyhC9Kw) | [J\. Lee Bone](https://open.spotify.com/artist/6gGiDRa5txAU73w00S1zXs) | [Finally Free](https://open.spotify.com/album/51Lx1FC4WoKP5PenBHG29O) | 4:53 |
+| 150 | [No Goodbye](https://open.spotify.com/track/0GOXnhlpakSI2VzKA2ePdb) | [Eonian](https://open.spotify.com/artist/61g2RsnmL6tG7piljTiZqi) | [No Goodbye](https://open.spotify.com/album/0jchbpYLL0fEZmWdyrUtR9) | 4:07 |
+| 151 | [La Cruz De Los Malditos](https://open.spotify.com/track/3CtWVeZMgOS4tY32IklAo9) | [Demonios Del Cielo](https://open.spotify.com/artist/3b2hIDjJn9MhCussAdvBkm) | [La Cruz De Los Malditos](https://open.spotify.com/album/3dzbcffoR6js7Ka1F4YCCK) | 5:44 |
+| 152 | [Disso Eu Tenho Certeza](https://open.spotify.com/track/3auO8dXT7kfBZd6HD4RiVF) | [Old Crow](https://open.spotify.com/artist/1pRtZmdNN5EkXAn1bVDRrI) | [Disso Eu Tenho Certeza](https://open.spotify.com/album/67W4r3croWQaoAy9DI42R7) | 3:13 |
 
-Snapshot ID: `AAANs8Ue4XwyXiWSep5UetR4xC1iK5/7`
+Snapshot ID: `AAANuY7Cm0+FMgHOY52yl4TEJft0Oiyo`

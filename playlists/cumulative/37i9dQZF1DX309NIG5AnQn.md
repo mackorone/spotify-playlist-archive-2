@@ -2,9 +2,9 @@
 
 ### [alt/rock](https://open.spotify.com/playlist/37i9dQZF1DX309NIG5AnQn)
 
-> rock alternativo y sudamericano\. <br/>📷 Las Ligas Menores
+> rock alternativo y sudamericano\. <br/>📷 No Me Toques
 
-439 songs - 1 day 0 hr 52 min
+441 songs - 1 day 0 hr 58 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -304,7 +304,7 @@
 | [Nuevo Plano](https://open.spotify.com/track/7cA4kcht49w4hcC6YYG0Ce) | [Entidad Animada](https://open.spotify.com/artist/2fa4MkhFQbeYbxkvHF3M7P) | [Nuevo Plano](https://open.spotify.com/album/6F5WoawljfNJDKEFQHNVKr) | 2:25 | 2023-07-14 | 2026-04-04 |
 | [Nunca lo van a Entender \- Spotify Sessions](https://open.spotify.com/track/0GGoZVwLBRuRTxz2qY19Tw) | [BLAIR](https://open.spotify.com/artist/5sSn8vGaBxIKeCclAk67TJ) | [BLAIR \- Spotify Sessions](https://open.spotify.com/album/3i0tFySe2LNwrrMJ430gLT) | 4:10 | 2026-06-12 | 2026-09-12 |
 | [Oro y Barro](https://open.spotify.com/track/3n3nEclXD69K27BqpqjXHB) | [Club de Haters](https://open.spotify.com/artist/5ViQWU29kpydoCB1UPAvRC) | [Oro y Barro](https://open.spotify.com/album/15txAv95srdrDAPnK1Clcc) | 3:29 | 2023-03-23 | 2023-08-12 |
-| [Orquesta China](https://open.spotify.com/track/1MLx64q9VADddmBXP8DQ05) | [Clamor](https://open.spotify.com/artist/4LbaOuP0EEYLfOLQczfBLV) | [Para No Olvidarte](https://open.spotify.com/album/0s2J7yRCNDtiYC4pZNAXZL) | 3:30 | 2026-04-03 |  |
+| [Orquesta China](https://open.spotify.com/track/1MLx64q9VADddmBXP8DQ05) | [Clamor](https://open.spotify.com/artist/4LbaOuP0EEYLfOLQczfBLV) | [Para No Olvidarte](https://open.spotify.com/album/0s2J7yRCNDtiYC4pZNAXZL) | 3:30 | 2026-04-03 | 2026-12-11 |
 | [Pagando de Más](https://open.spotify.com/track/4BMyL8QxN9W5jE4ia12l2G) | [Isla Mujeres](https://open.spotify.com/artist/2VLQDfdzVswx2x3BNYwfcS) | [Barato Ideal](https://open.spotify.com/album/3vHJZa6kVgGjot5mgsjOUg) | 2:51 | 2024-02-02 | 2025-05-17 |
 | [Papelón](https://open.spotify.com/track/0w9K6P0ig7DD4XLnuuETUb) | [Júpiter en Casa](https://open.spotify.com/artist/2FtkAsOkCkHCUbUj0Us8Wd) | [Papelón](https://open.spotify.com/album/0iyhavCHOjK6mFbUeP99QH) | 2:37 | 2026-12-04 |  |
 | [Para Caer](https://open.spotify.com/track/4uQAlEBcRHiJNJ3sGuc0sh) | [Posguerra](https://open.spotify.com/artist/6LXuhZRap06bMFoMDxGDAf) | [Todos Extraños](https://open.spotify.com/album/6TBirBFm2DtznOs4vcpm1m) | 3:42 | 2026-04-17 |  |
@@ -326,6 +326,7 @@
 | [Piedra del Águila](https://open.spotify.com/track/4MvI1v4gJiMXzkF2x8O7S1) | [Las Ligas Menores](https://open.spotify.com/artist/3MNvKeLzGSvOPtXJAjCOzf) | [Piedra del Águila](https://open.spotify.com/album/2njRQrcNYEI4hDVzD4qmuZ) | 3:14 | 2023-03-23 | 2025-10-25 |
 | [piso 20](https://open.spotify.com/track/3Km8AtaJxGsCiT6u8Uhz1m) | [reybruja](https://open.spotify.com/artist/1w9Zl7p0JQAYAf9lmDGMYz) | [GUSTAR Y OFENDER](https://open.spotify.com/album/1ZhJsTyimzQOzBz6X2XJbd) | 2:21 | 2025-11-14 | 2026-04-04 |
 | [piso 20](https://open.spotify.com/track/41IgY1X91cTDj1qwlvKiqS) | [reybruja](https://open.spotify.com/artist/1w9Zl7p0JQAYAf9lmDGMYz) | [piso 20](https://open.spotify.com/album/2NGY5QHTcAjg68I9XkiBJ1) | 2:21 | 2025-07-25 | 2026-04-04 |
+| [Pistola](https://open.spotify.com/track/4vmRhpQytrkxY1Va9IjrkC) | [No Me Toques](https://open.spotify.com/artist/31uqDrkWjG36pNZU0QSoqi) | [Intocable](https://open.spotify.com/album/6tw3vMzcIQ28WEHT9c60Y9) | 3:53 | 2026-12-11 |  |
 | [PITER \- Versión Hardcore](https://open.spotify.com/track/74BsstrLSfPxh7xZ9a3kQL) | [La Piba Berreta](https://open.spotify.com/artist/4qECsLAGxuTLtPdDtgMCST), [K4](https://open.spotify.com/artist/0yjlGMMFuIci8JCTAOb2AU) | [PITER \(Versión Hardcore\)](https://open.spotify.com/album/28idG6EmqHFGcD5R7syB4O) | 2:27 | 2023-03-23 | 2023-06-17 |
 | [Poción](https://open.spotify.com/track/1X6zLUZvZHKk8pYSIk2mqn) | [Catalina Ammaturo](https://open.spotify.com/artist/2qDGiovKpP5yS5jD2WfH7a) | [La Pena](https://open.spotify.com/album/6t8JRhxboKvuNmqh3WRv64) | 3:21 | 2026-07-17 | 2026-10-02 |
 | [Policía](https://open.spotify.com/track/24tXfp5lQntaiVWmXcT9W9) | [No Me Toques](https://open.spotify.com/artist/31uqDrkWjG36pNZU0QSoqi) | [Policía](https://open.spotify.com/album/5LalWac9RmUSyEpJiChsOd) | 3:08 | 2024-02-09 | 2026-05-23 |
@@ -346,7 +347,7 @@
 | [Pájaros](https://open.spotify.com/track/40r8exebu3RCPZsM8CGUly) | [Suarez](https://open.spotify.com/artist/3UmO1Acb6OVGSfiLnYe69n), [Julieta Salas](https://open.spotify.com/artist/3hD02itkArv5tzcKIZYpgt) | [Por última vez](https://open.spotify.com/album/6551YKhH5mVEgrJhLIWTar) | 2:57 | 2022-03-25 | 2023-03-25 |
 | [páramo](https://open.spotify.com/track/4weH787j8LRxnSfCC9HGgB) | [Mujer Cebra](https://open.spotify.com/artist/6UZQzfJ09W8Dqmr0UoU5HL) | [páramo](https://open.spotify.com/album/55sbDjtpxbSQwC7kpfqEho) | 4:27 | 2026-05-01 | 2026-09-25 |
 | [Que Bien Te Vas](https://open.spotify.com/track/2YpGNSvoxXlCqUAh6uGomm) | [Theo y Simón](https://open.spotify.com/artist/2Ab0XAShZJTAEQoJFq0nRM) | [Que Bien Te Vas](https://open.spotify.com/album/4RPYIq53M61JElggdEAmdG) | 2:44 | 2026-09-25 |  |
-| [que estás haciendo](https://open.spotify.com/track/50cKrNglskxBUWbBgzoCIt) | [BAIÉ](https://open.spotify.com/artist/448cq7WkDND4kDPWw6Weyy) | [que estás haciendo](https://open.spotify.com/album/1N8BqOrgmcMzdq84EhRanm) | 2:59 | 2026-10-02 |  |
+| [que estás haciendo](https://open.spotify.com/track/50cKrNglskxBUWbBgzoCIt) | [BAIÉ](https://open.spotify.com/artist/448cq7WkDND4kDPWw6Weyy) | [que estás haciendo](https://open.spotify.com/album/1N8BqOrgmcMzdq84EhRanm) | 2:59 | 2026-10-02 | 2026-12-11 |
 | [que se la banquen](https://open.spotify.com/track/1SDALVQe638r5X8r0NfAaJ) | [reybruja](https://open.spotify.com/artist/1w9Zl7p0JQAYAf9lmDGMYz) | [que se la banquen](https://open.spotify.com/album/2RggQwKLfVqYbNM06FDQam) | 2:26 | 2025-03-14 | 2026-11-13 |
 | [Querido chico](https://open.spotify.com/track/3jyCGPvVavcRnvOMvlJOOO) | [Nina Suárez](https://open.spotify.com/artist/1NQmLvlEcg6hE8CQ0r31GV) | [Querido chico](https://open.spotify.com/album/3Qh9uYKdwMnhZLXdI0BZsu) | 2:50 | 2025-11-21 | 2026-11-13 |
 | [Qué me importa](https://open.spotify.com/track/24h868TwxJicgv2geeijAv) | [Pelopincho](https://open.spotify.com/artist/14V8tDnnDCXIVaJctOamBG) | [Loop Adolescente](https://open.spotify.com/album/1OGDMGGnVTOkj8NxpvMMMb) | 2:33 | 2022-03-25 | 2023-03-25 |
@@ -439,6 +440,7 @@
 | [Vómito](https://open.spotify.com/track/2aFwjkdha1gFCLfPQjUBgG) | [Las Ex](https://open.spotify.com/artist/72XQhTeAhEJOtHVtJ0nZlY) | [Primera Temporada](https://open.spotify.com/album/7LDp2V0KNQGRMSYPByAvYk) | 2:17 | 2022-03-25 | 2023-03-25 |
 | [XXYY](https://open.spotify.com/track/7t3wLZi6Xit8XRt24POyQW) | [Mujer Cebra](https://open.spotify.com/artist/6UZQzfJ09W8Dqmr0UoU5HL) | [Mujer Cebra](https://open.spotify.com/album/0hVew2aVwFr9160hSXbaf3) | 2:46 | 2022-03-25 | 2026-12-04 |
 | [Y no me digan nada](https://open.spotify.com/track/5l9geiaathmbeLRXzhVidT) | [Mujer Cebra](https://open.spotify.com/artist/6UZQzfJ09W8Dqmr0UoU5HL) | [Y no me digan nada](https://open.spotify.com/album/2AvUr6qexfvypIPEcL1bRI) | 3:53 | 2023-05-19 | 2025-10-25 |
+| [Y Qué](https://open.spotify.com/track/5eJFvHgtztRMB0cDXMNtBZ) | [Mora y los Metegoles](https://open.spotify.com/artist/3bE6MHB83GAQf8NsvmcpCX) | [Y Qué](https://open.spotify.com/album/4FKkC0AfUmd0BmFEyq7FtJ) | 2:23 | 2026-12-11 |  |
 | [ya nada es igual](https://open.spotify.com/track/1wazR5obN3REn4RM70n0py) | [sunlid](https://open.spotify.com/artist/2hC9i9ExbMJICVFHLRV1hF) | [no mires atrás](https://open.spotify.com/album/5frDRBOmPziPlEkD6JuLD4) | 3:07 | 2024-09-27 | 2026-11-13 |
 | [Ya No Quiero Bailar](https://open.spotify.com/track/3NMp7NOrfSsCtx4DjOzY3e) | [Error Vanessa](https://open.spotify.com/artist/0uF5hCCa4TNv6iFcQnRujF) | [Varias Paredes Pintadas](https://open.spotify.com/album/2LWOlZkkp3aXYCEVkBpyv6) | 3:59 | 2024-07-26 | 2026-05-23 |
 | [Yo Me Quedo](https://open.spotify.com/track/6t9ENASZMz9BDBCw3Owkpp) | [RYAN](https://open.spotify.com/artist/3g7K56xAln97Nmy0G1hx8E) | [Yo Me Quedo / Todo El Bien](https://open.spotify.com/album/1FXcQJgH3C44yfym4BD7cz) | 2:54 | 2024-07-26 | 2026-04-04 |

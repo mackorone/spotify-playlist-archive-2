@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-07-19",
-  "description": "Motion & good vibes! Cover: Idaly",
+  "description": "Motion & good vibes! Cover: Spanker, Frenna & Carel",
   "name": "La Vida Loca",
   "tracks": [
     {
@@ -3152,7 +3152,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 132000,
       "name": "BADDIES",
       "url": "https://open.spotify.com/track/5pJBqZCsOCCu9vDf0SlqdE"
@@ -13353,6 +13353,28 @@
     },
     {
       "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
+      },
+      "artists": [
+        {
+          "name": "Zinoleesky",
+          "url": "https://open.spotify.com/artist/6Kp3KWPiVgi33DkJqo9T4g"
+        },
+        {
+          "name": "Adekunle Gold",
+          "url": "https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "Fast Fast",
+      "url": "https://open.spotify.com/track/5GEoYgSMlhf5LKHxzYWHdW"
+    },
+    {
+      "album": {
         "name": "Fasta Days",
         "url": "https://open.spotify.com/album/0aqTHFOwNYVys6tmQ08nyd"
       },
@@ -14764,6 +14786,28 @@
       "duration_ms": 172991,
       "name": "Gangsterchick",
       "url": "https://open.spotify.com/track/1f19LvUSBYHlu2VhviCIfj"
+    },
+    {
+      "album": {
+        "name": "In De Tussentijd",
+        "url": "https://open.spotify.com/album/3klqiVma7dOWlReRrFl5Um"
+      },
+      "artists": [
+        {
+          "name": "CHO",
+          "url": "https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R"
+        },
+        {
+          "name": "Latifah",
+          "url": "https://open.spotify.com/artist/1a4DIEh9pp70HzDHgyjioB"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222918,
+      "name": "Garantie (feat. Latifah)",
+      "url": "https://open.spotify.com/track/5NjtFOR06z2NuVRhbmVx51"
     },
     {
       "album": {
@@ -20425,6 +20469,32 @@
     },
     {
       "album": {
+        "name": "Knijpen In Die Bil",
+        "url": "https://open.spotify.com/album/5xflJyHegg34dpbBfjOnle"
+      },
+      "artists": [
+        {
+          "name": "Justice Toch",
+          "url": "https://open.spotify.com/artist/3B4UCLYCwiQTr6bmtpGnIa"
+        },
+        {
+          "name": "Willy G",
+          "url": "https://open.spotify.com/artist/3y3UjdtnpP5ibmy0JCv8Xa"
+        },
+        {
+          "name": "Casa Del Crush",
+          "url": "https://open.spotify.com/artist/6W7GKY7omUj3f8K4bEZIeN"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132571,
+      "name": "Knijpen In Die Bil",
+      "url": "https://open.spotify.com/track/6h3nio4CjoAgSCxb4p0Cay"
+    },
+    {
+      "album": {
         "name": "Koffie Op De Maan",
         "url": "https://open.spotify.com/album/3FALwdm6Iy2xT2xkfOKc6v"
       },
@@ -23941,7 +24011,7 @@
     },
     {
       "album": {
-        "name": "Malas Ideas (feat. De La Rose)",
+        "name": "Malas Ideas",
         "url": "https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v"
       },
       "artists": [
@@ -23958,7 +24028,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 217374,
-      "name": "Malas Ideas (feat. De La Rose)",
+      "name": "Malas Ideas",
       "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv"
     },
     {
@@ -26185,6 +26255,24 @@
     },
     {
       "album": {
+        "name": "Project Flex",
+        "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
+      },
+      "artists": [
+        {
+          "name": "Dopebwoy",
+          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134117,
+      "name": "MOTION",
+      "url": "https://open.spotify.com/track/7m44QJmPBo0F3qT1SgU6am"
+    },
+    {
+      "album": {
         "name": "Motion",
         "url": "https://open.spotify.com/album/0WUO3pEDeG6WEGI1hcJj0z"
       },
@@ -26636,6 +26724,32 @@
       "duration_ms": 175452,
       "name": "My Type",
       "url": "https://open.spotify.com/track/6OG7hyl1LZv2dq9QXX7WEv"
+    },
+    {
+      "album": {
+        "name": "MY TYPE?",
+        "url": "https://open.spotify.com/album/5epB4oRZU02TZkdXOjOuzx"
+      },
+      "artists": [
+        {
+          "name": "Spanker",
+          "url": "https://open.spotify.com/artist/6wMnkPepu5AcV3w9rtIw09"
+        },
+        {
+          "name": "Frenna",
+          "url": "https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5"
+        },
+        {
+          "name": "Carel",
+          "url": "https://open.spotify.com/artist/5qbldCiZAkn2KfwyUfithX"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138943,
+      "name": "MY TYPE?",
+      "url": "https://open.spotify.com/track/7Cx8LgsHwW4HmUyfVfDeVZ"
     },
     {
       "album": {
@@ -28948,6 +29062,36 @@
       "duration_ms": 139636,
       "name": "On Est La",
       "url": "https://open.spotify.com/track/6G9cPvXMkKrbwGZIuADLzZ"
+    },
+    {
+      "album": {
+        "name": "ON MY MIND",
+        "url": "https://open.spotify.com/album/7nPxG2TQvbpJwHVByf5yzq"
+      },
+      "artists": [
+        {
+          "name": "Burleson",
+          "url": "https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8"
+        },
+        {
+          "name": "MeoKidd",
+          "url": "https://open.spotify.com/artist/4ZZaPbicmQeuSRcPlbv4o6"
+        },
+        {
+          "name": "Bailey KBC",
+          "url": "https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4"
+        },
+        {
+          "name": "Omachh",
+          "url": "https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147692,
+      "name": "ON MY MIND",
+      "url": "https://open.spotify.com/track/6u10JAZUf3iSmLqVML1xvp"
     },
     {
       "album": {
@@ -32920,7 +33064,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130063,
       "name": "Roll It",
       "url": "https://open.spotify.com/track/7IJSbFW4h3G1t4v0W5QTTj"
@@ -34178,7 +34322,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 164250,
       "name": "Shawty Come On",
       "url": "https://open.spotify.com/track/2zDhPEIPW4l0e7gTzWsPt5"
@@ -34668,6 +34812,24 @@
       "duration_ms": 178648,
       "name": "Silence",
       "url": "https://open.spotify.com/track/0Md7RdBvEkiA49Y2MNX8Hq"
+    },
+    {
+      "album": {
+        "name": "SILENCE",
+        "url": "https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX"
+      },
+      "artists": [
+        {
+          "name": "Dopebwoy",
+          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122880,
+      "name": "SILENCE",
+      "url": "https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms"
     },
     {
       "album": {
@@ -36266,7 +36428,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 123573,
       "name": "Stupid (Move It)",
       "url": "https://open.spotify.com/track/6kfsiJ3wSS97qM0oQxey2n"
@@ -38251,6 +38413,40 @@
     },
     {
       "album": {
+        "name": "Top Gyal Remix (feat. Konshens)",
+        "url": "https://open.spotify.com/album/5sGxddoIkqrs3ro9aEXD9k"
+      },
+      "artists": [
+        {
+          "name": "Kybba",
+          "url": "https://open.spotify.com/artist/5I8OAPN5jY1wvHwpnsRRsA"
+        },
+        {
+          "name": "Sech",
+          "url": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
+        },
+        {
+          "name": "Hamilton",
+          "url": "https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX"
+        },
+        {
+          "name": "EL RM",
+          "url": "https://open.spotify.com/artist/3iTAQxRGntO3VhpGLt2C3P"
+        },
+        {
+          "name": "Konshens",
+          "url": "https://open.spotify.com/artist/3nwYsifpwrKmCIpw4i0HDW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174246,
+      "name": "Top Gyal Remix (feat. Konshens)",
+      "url": "https://open.spotify.com/track/3N2K5ngR6nfkVl2UfN07Dr"
+    },
+    {
+      "album": {
         "name": "Nachtvlinder 2",
         "url": "https://open.spotify.com/album/0bQsTCXR5uOP4C8vD9sC3r"
       },
@@ -40072,6 +40268,24 @@
       "duration_ms": 181714,
       "name": "Verstoppertje",
       "url": "https://open.spotify.com/track/1anlPFtoqIqt80I5XVxauQ"
+    },
+    {
+      "album": {
+        "name": "Verzekerd",
+        "url": "https://open.spotify.com/album/1OfFXkWrYGch1A3xN1fSLO"
+      },
+      "artists": [
+        {
+          "name": "Kleine John",
+          "url": "https://open.spotify.com/artist/7bTUZU8QavxiW0GtvEVP0M"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148894,
+      "name": "Verzekerd",
+      "url": "https://open.spotify.com/track/5zCtwDwgMb9qZx4Im6V9Vy"
     },
     {
       "album": {

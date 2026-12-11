@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-05-16",
-  "description": "Lo nuevo y lo m\u00e1s escuchado del pop. Foto: Nicki Nicole",
+  "description": "Lo nuevo y lo m\u00e1s escuchado del pop. Foto: Ian Lucas",
   "name": "POP!",
   "tracks": [
     {
@@ -148,6 +148,24 @@
       "duration_ms": 112840,
       "name": "1Amor (EN VIVO)",
       "url": "https://open.spotify.com/track/4RBzomoRZLlMkKi7eQCGXL"
+    },
+    {
+      "album": {
+        "name": "Lo peor que te pas\u00f3 en la vida",
+        "url": "https://open.spotify.com/album/5MlSLPKHbjWKAoWA5chEdr"
+      },
+      "artists": [
+        {
+          "name": "Hana Fox",
+          "url": "https://open.spotify.com/artist/2cCiU0BQAQIOgI2VgGFrg9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116800,
+      "name": "2 O 3 GATAS",
+      "url": "https://open.spotify.com/track/4G64IVyglABlWaTnfKSbRW"
     },
     {
       "album": {
@@ -415,6 +433,24 @@
     },
     {
       "album": {
+        "name": "A LA DERIVA",
+        "url": "https://open.spotify.com/album/1LhDOHab3KhNJUJK8Ps6DM"
+      },
+      "artists": [
+        {
+          "name": "Santy-P",
+          "url": "https://open.spotify.com/artist/2PFhyG1gFk1fU3Ko3pb5QL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157723,
+      "name": "a la deriva",
+      "url": "https://open.spotify.com/track/0bcVnkA2HQngdReqsWDW2G"
+    },
+    {
+      "album": {
         "name": "A Mi Lado",
         "url": "https://open.spotify.com/album/05l6EnHyQrjPhCP24EzjKi"
       },
@@ -593,6 +629,24 @@
     },
     {
       "album": {
+        "name": "Aguacero",
+        "url": "https://open.spotify.com/album/2FLzcxuAovKYnfkwrbr6jM"
+      },
+      "artists": [
+        {
+          "name": "Chapeaux",
+          "url": "https://open.spotify.com/artist/1wofiPduBh5W7JcgVqoLQQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132692,
+      "name": "Aguacero",
+      "url": "https://open.spotify.com/track/6y9qARG86Ntow80jzOoInM"
+    },
+    {
+      "album": {
         "name": "Funk Generation",
         "url": "https://open.spotify.com/album/6z6VObudfoxrvGNC5MtiTY"
       },
@@ -674,7 +728,7 @@
       ],
       "date_added": "2024-08-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165054,
       "name": "Alegr\u00eda",
       "url": "https://open.spotify.com/track/0c82YIGpQ5dCaXpTNCk4sb"
@@ -1820,7 +1874,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 120652,
       "name": "CHE MI AMOR",
       "url": "https://open.spotify.com/track/5d2noeCqHI8Z1SjwpTYdMb"
@@ -3269,6 +3323,28 @@
     },
     {
       "album": {
+        "name": "KOI",
+        "url": "https://open.spotify.com/album/6CheLUdmzsote4ab3UKJT6"
+      },
+      "artists": [
+        {
+          "name": "Benja Valencia",
+          "url": "https://open.spotify.com/artist/2N4rDzKt2aZK1ksES0YKBP"
+        },
+        {
+          "name": "Ramma",
+          "url": "https://open.spotify.com/artist/7b0pdDyPV9f9hyDXAhk4Sg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152227,
+      "name": "D\u00c1MELO",
+      "url": "https://open.spotify.com/track/1Jy9pH52q3ddWkzE37AyUI"
+    },
+    {
+      "album": {
         "name": "Ego\u00edsta",
         "url": "https://open.spotify.com/album/4eSKN0zYDwRAS0ZN8BsPy4"
       },
@@ -4115,6 +4191,42 @@
     },
     {
       "album": {
+        "name": "Frenes\u00ed",
+        "url": "https://open.spotify.com/album/4nvCijbHzQ83OSs6dsiYy8"
+      },
+      "artists": [
+        {
+          "name": "Soffia Philo",
+          "url": "https://open.spotify.com/artist/5o1ARHZ2fhll5jILdQp84X"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155833,
+      "name": "Frenes\u00ed",
+      "url": "https://open.spotify.com/track/481ehXyu9z5Lo3nED6F8lU"
+    },
+    {
+      "album": {
+        "name": "Friends and Lovers",
+        "url": "https://open.spotify.com/album/4heYMcNSKGlBmnm6kYLhyx"
+      },
+      "artists": [
+        {
+          "name": "Rusherking",
+          "url": "https://open.spotify.com/artist/3Apb2lGmGJaBmr0TTBJvIZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158029,
+      "name": "Friends and Lovers",
+      "url": "https://open.spotify.com/track/0QRbb9XrIYZECU7mutfpV0"
+    },
+    {
+      "album": {
         "name": "Fuga",
         "url": "https://open.spotify.com/album/5BC1GObh1VqNy08DgqP7fg"
       },
@@ -4422,7 +4534,7 @@
       ],
       "date_added": "2025-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155181,
       "name": "Hace Rato",
       "url": "https://open.spotify.com/track/27TNmLkmsU9uCNrJn9ELp3"
@@ -5358,6 +5470,24 @@
       "duration_ms": 190666,
       "name": "La Loto",
       "url": "https://open.spotify.com/track/3AbNNvo2OmyeDMvRBgf9vk"
+    },
+    {
+      "album": {
+        "name": "Y PARA VOS TAMBI\u00c9N AMOR - Vol.1 #poprock",
+        "url": "https://open.spotify.com/album/7EpX5jx19KaJbOGdgk2l8U"
+      },
+      "artists": [
+        {
+          "name": "Ian Lucas",
+          "url": "https://open.spotify.com/artist/4Y5ngKq3InS4UveL0Sp7Ik"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156000,
+      "name": "LA LUZ",
+      "url": "https://open.spotify.com/track/5FzyD5GM0dSHs3usDiqJOq"
     },
     {
       "album": {
@@ -6571,6 +6701,24 @@
     },
     {
       "album": {
+        "name": "8bits",
+        "url": "https://open.spotify.com/album/7sYrPwgB6ZL0WK1L4yMEci"
+      },
+      "artists": [
+        {
+          "name": "bautibit",
+          "url": "https://open.spotify.com/artist/3kqMwQRkXB1f0nbvxIH3e5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196154,
+      "name": "Me Tiene Mal",
+      "url": "https://open.spotify.com/track/48S72NzYqNDJaegkj5F28D"
+    },
+    {
+      "album": {
         "name": "Me Vas A Arruinar La Vida",
         "url": "https://open.spotify.com/album/4m8n48maT7XkU3oUvY7IOt"
       },
@@ -6648,7 +6796,7 @@
       ],
       "date_added": "2025-10-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 166794,
       "name": "MEJOR QUE VOS",
       "url": "https://open.spotify.com/track/36x1AGih4bK9cnPjbbChgG"
@@ -7168,7 +7316,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171555,
       "name": "Morena",
       "url": "https://open.spotify.com/track/3fqzTIiWYnI4bKdzP30pq7"
@@ -7674,6 +7822,28 @@
       "duration_ms": 129682,
       "name": "No Matter",
       "url": "https://open.spotify.com/track/1XnlpYMGAzr69JA4SetBMy"
+    },
+    {
+      "album": {
+        "name": "no me acuerdo de mis ex",
+        "url": "https://open.spotify.com/album/6VdrL2FtrpEk6EA5ufMC3c"
+      },
+      "artists": [
+        {
+          "name": "Olivia Wald",
+          "url": "https://open.spotify.com/artist/2NprLCmdQotBBAaeXrjSU0"
+        },
+        {
+          "name": "Chiara Oliver",
+          "url": "https://open.spotify.com/artist/5zeSRJxJzaOyxt9p4kxMLg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172926,
+      "name": "no me acuerdo de mis ex",
+      "url": "https://open.spotify.com/track/3nuVMGFda0x05wEcUSQL0z"
     },
     {
       "album": {
@@ -8232,7 +8402,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 129264,
       "name": "ONE & ONLY",
       "url": "https://open.spotify.com/track/3uz28qAds8sPM1D966pzyE"
@@ -8312,7 +8482,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153600,
       "name": "OTRA NOCHE M\u00c1S",
       "url": "https://open.spotify.com/track/28lGd1vKd5v8UPEvccdbsT"
@@ -8594,7 +8764,7 @@
       ],
       "date_added": "2025-07-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 162245,
       "name": "pasarella \ud83d\udc60",
       "url": "https://open.spotify.com/track/67vjKw6LVD5wewFuoC1215"
@@ -9422,7 +9592,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 128450,
       "name": "QU\u00c9 NOS PAS\u00d3?",
       "url": "https://open.spotify.com/track/6nWrPaHLvdqIYeqPvydLFu"
@@ -9546,7 +9716,7 @@
       ],
       "date_added": "2024-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 183856,
       "name": "Reci\u00e9n Soltera",
       "url": "https://open.spotify.com/track/62NnbMclYuQuF09B0ShIPV"
@@ -10505,6 +10675,24 @@
     },
     {
       "album": {
+        "name": "sos o te haces?!",
+        "url": "https://open.spotify.com/album/4Zd1Bk4sqoqjY1qbaYVvfw"
+      },
+      "artists": [
+        {
+          "name": "TULI",
+          "url": "https://open.spotify.com/artist/0ZONTh5kX91I8H6sa8QOlZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155725,
+      "name": "sos o te haces?!",
+      "url": "https://open.spotify.com/track/2hXSj43u1BhULFVL3Yuonv"
+    },
+    {
+      "album": {
         "name": "SOY",
         "url": "https://open.spotify.com/album/2ZzM2xidCrRpnQbpd2Fsd8"
       },
@@ -10552,7 +10740,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169117,
       "name": "Su Historieta",
       "url": "https://open.spotify.com/track/5STf2PtIUMgmSf57wJEZs1"
@@ -10574,6 +10762,28 @@
       "duration_ms": 183529,
       "name": "SUPERESTRELLA",
       "url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47"
+    },
+    {
+      "album": {
+        "name": "SUPERH\u00c9ROE",
+        "url": "https://open.spotify.com/album/1loStS9uZHadGnF3gUyYyj"
+      },
+      "artists": [
+        {
+          "name": "Ian Lucas",
+          "url": "https://open.spotify.com/artist/4Y5ngKq3InS4UveL0Sp7Ik"
+        },
+        {
+          "name": "Fede Vigevani",
+          "url": "https://open.spotify.com/artist/3CuloJ8QY3IiCwna8Q6SOr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144000,
+      "name": "SUPERH\u00c9ROE",
+      "url": "https://open.spotify.com/track/5nWIqIZD5VFxPbHxxm0Hle"
     },
     {
       "album": {

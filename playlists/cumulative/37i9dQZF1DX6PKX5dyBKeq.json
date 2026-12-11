@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-05-22",
-  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Finessekid, TR Gobrazy",
+  "description": "The Best of Hip-Hop, Rap, Grime and Drill from the UK. Cover: Pa Salieu",
   "name": "Rap UK",
   "tracks": [
     {
@@ -13357,6 +13357,24 @@
     },
     {
       "album": {
+        "name": "Don't Latch",
+        "url": "https://open.spotify.com/album/4sQxu6oK7f8i6c30lmWiVe"
+      },
+      "artists": [
+        {
+          "name": "BXKS",
+          "url": "https://open.spotify.com/artist/2YEOMpI5fq8pz4BeJjoAsQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 87272,
+      "name": "Don't Latch",
+      "url": "https://open.spotify.com/track/5XfnwGkjonWkFyIIokY4Sp"
+    },
+    {
+      "album": {
         "name": "Don't Play Fair",
         "url": "https://open.spotify.com/album/67l1V5C8MJnwkndNcLe4by"
       },
@@ -17412,6 +17430,24 @@
       "duration_ms": 190320,
       "name": "FSSH",
       "url": "https://open.spotify.com/track/7rhBC0NllkFAaLfxxjv4IL"
+    },
+    {
+      "album": {
+        "name": "Fuck Up",
+        "url": "https://open.spotify.com/album/1s2lfiaIshtOpr1hixtbbJ"
+      },
+      "artists": [
+        {
+          "name": "Pa Salieu",
+          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172989,
+      "name": "Fuck Up",
+      "url": "https://open.spotify.com/track/2fYbPbWNHFQSFNlTgKzj4Q"
     },
     {
       "album": {
@@ -21760,7 +21796,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 150779,
       "name": "I Lied",
       "url": "https://open.spotify.com/track/2yGvUL3VKUBmvxs5EiSKT5"
@@ -25396,6 +25432,24 @@
       "duration_ms": 155688,
       "name": "Lifestyle Cold",
       "url": "https://open.spotify.com/track/1eS0RDslTdGfjuwuzouGmh"
+    },
+    {
+      "album": {
+        "name": "LIFETIME",
+        "url": "https://open.spotify.com/album/76gBx5vYxMTw89AsHGkon5"
+      },
+      "artists": [
+        {
+          "name": "M Huncho",
+          "url": "https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210000,
+      "name": "LIFETIME",
+      "url": "https://open.spotify.com/track/2yYxn5L2D4L7FrPTAdDvy4"
     },
     {
       "album": {
@@ -30054,7 +30108,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 113337,
       "name": "MUM SAID",
       "url": "https://open.spotify.com/track/5N22PeJ72MQaf4EMAyZc1z"
@@ -31790,6 +31844,24 @@
       "duration_ms": 217241,
       "name": "Nostalgic",
       "url": "https://open.spotify.com/track/4c7hAxxli9JQ5cu5qgVyEY"
+    },
+    {
+      "album": {
+        "name": "NOT DONE YET",
+        "url": "https://open.spotify.com/album/5JBeoAwfsMCOlBvb8VWyhY"
+      },
+      "artists": [
+        {
+          "name": "Tkandz",
+          "url": "https://open.spotify.com/artist/4Uwx6qzRn0kA9sz6cCDpBO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145655,
+      "name": "NOT DONE YET",
+      "url": "https://open.spotify.com/track/4KennPL81X3O5OM0HyL9Eh"
     },
     {
       "album": {
@@ -36008,7 +36080,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167826,
       "name": "PSYCHO!",
       "url": "https://open.spotify.com/track/0KLdWtLW4mAv8hmIzIxqTd"
@@ -36438,7 +36510,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 106736,
       "name": "Race",
       "url": "https://open.spotify.com/track/2OcW8vBZBL3hR4pnzhMly1"
@@ -38678,7 +38750,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 142608,
       "name": "Run It Up",
       "url": "https://open.spotify.com/track/1E8hZPslSSHbFwHuGNziVA"
@@ -45055,6 +45127,24 @@
     },
     {
       "album": {
+        "name": "Tipsy",
+        "url": "https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC"
+      },
+      "artists": [
+        {
+          "name": "Ndotz",
+          "url": "https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 116500,
+      "name": "Tipsy",
+      "url": "https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG"
+    },
+    {
+      "album": {
         "name": "Tipsy (feat. Aitch)",
         "url": "https://open.spotify.com/album/5fjHswZXTtTNkMoIX8XV7X"
       },
@@ -46892,7 +46982,7 @@
       ],
       "date_added": "2026-07-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 247655,
       "name": "Up & Down",
       "url": "https://open.spotify.com/track/6wffE1E39cj1JUg6vhLKQG"
@@ -50322,6 +50412,36 @@
       "duration_ms": 209655,
       "name": "You Don't Know Me",
       "url": "https://open.spotify.com/track/3qAqyLkm92L6cnpOcAjjZs"
+    },
+    {
+      "album": {
+        "name": "You Know (Southside)",
+        "url": "https://open.spotify.com/album/0EITUhPWOYxidr6aHYDyqF"
+      },
+      "artists": [
+        {
+          "name": "Krept & Konan",
+          "url": "https://open.spotify.com/artist/31lnFZEM6ysvjOx59VyxRE"
+        },
+        {
+          "name": "Dirtbike Lb",
+          "url": "https://open.spotify.com/artist/3LxQ9uN2B3DAn7riENlpcQ"
+        },
+        {
+          "name": "D-Block Europe",
+          "url": "https://open.spotify.com/artist/5VadK1havLhK1OpKYsXv9y"
+        },
+        {
+          "name": "Ling Hussle",
+          "url": "https://open.spotify.com/artist/5dRGjTajHb5S33PwfxAaBj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222127,
+      "name": "You Know (Southside)",
+      "url": "https://open.spotify.com/track/5rDtQEFq8aPcyxMYMCLw6R"
     },
     {
       "album": {

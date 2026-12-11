@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX78toxP7mOaJ.md) - [plain]
 
 > The 75 best Rock & Alternative songs from new, independent artists in 2026, as chosen by our editors\. Cover: PISS
 
-[Spotify](https://open.spotify.com/user/spotify) - 180,453 likes - 75 songs - 4 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 180,524 likes - 75 songs - 4 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX78toxP7mOaJ.md) - [plain]
 | 74 | [srry i wasted yr time](https://open.spotify.com/track/4U5qHiFttnwTAN7gsKthFP) | [Softly](https://open.spotify.com/artist/1asVFyNIt8ILBV7Ae4Cjk8) | [srry i wasted yr time](https://open.spotify.com/album/5wJirvlCRzANJgD4UFkOlf) | 3:01 |
 | 75 | [Stain](https://open.spotify.com/track/6VDZf8IXQapl5FGw2nduU6) | [LEMONSUCKR](https://open.spotify.com/artist/3GOEpVQKFuVvZeFAyu8a8M) | [Stain](https://open.spotify.com/album/6HVBzBJLeI9yDFf0IprO85) | 3:07 |
 
-Snapshot ID: `AAAAABNDSsVjsfN4q+qLBlffpI7XiZz8`
+Snapshot ID: `AAAAAANnE5Weu3Yk5ETBOqeDU+AgbUh1`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX40F1hlCueZ7.md) - [plain]
 
 > Lo mejor del año  del mundo indie y alternativo, como Gara Durán.
 
-[Spotify](https://open.spotify.com/user/spotify) - 66,590 likes - 80 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 66,605 likes - 80 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX40F1hlCueZ7.md) - [plain]
 | 79 | [DÓNDE ESTÁN MIS AMIGOS](https://open.spotify.com/track/59FbYehRrdbYO5eiRACK1r) | [HORROCRUX](https://open.spotify.com/artist/1voKh33KLw9EzZHBms3NzW), [mrq](https://open.spotify.com/artist/4l7G9iUE2qw7QzZdr33ICw), [AMARILLO VERANO](https://open.spotify.com/artist/5tN67sOL2yhsIfCSD8VnL2) | [DÓNDE ESTÁN MIS AMIGOS](https://open.spotify.com/album/4gUcQhcmfkICurQmD633ib) | 3:28 |
 | 80 | [Azul, Rosa y Amarillo](https://open.spotify.com/track/2zLTz6tIWQ7vPN5FQVOTnf) | [PRENDA](https://open.spotify.com/artist/4CZAm9Ahn8YEemHClytQKk) | [Ahora Que El Mundo Termina](https://open.spotify.com/album/68kIW278tRqp2Xwfbt32iq) | 3:11 |
 
-Snapshot ID: `AAAAAO8U+otetuwRRsET3UCetP1yN9fL`
+Snapshot ID: `AAAAAOLEPT69uwhihLwMGUnHj2dbVSmd`

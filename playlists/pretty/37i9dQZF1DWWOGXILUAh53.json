@@ -1,32 +1,64 @@
 {
-  "description": "The hottest new pop with all the drops. Cover: Martin Garrix & Aitana",
-  "num_followers": 467317,
+  "description": "The hottest new pop with all the drops. Cover: Bebe Rexha",
+  "num_followers": 467622,
   "original_name": "New Dance Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAOThdU37bV8+SFuxS1hI5XbAXlO",
+  "snapshot_id": "AAAAACSHp4uHkYsb0sLoXezG29/PDl1i",
   "tracks": [
     {
-      "added_at": "2026-12-04 05:55:42",
+      "added_at": "2026-12-11 05:01:38",
       "album": {
-        "name": "Not Giving Up On Us",
-        "url": "https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK"
+        "name": "DIRTY BLONDE: CHEMICAL CUT",
+        "url": "https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90"
       },
       "artists": [
         {
-          "name": "Martin Garrix",
-          "url": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ"
-        },
-        {
-          "name": "Aitana",
-          "url": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
+          "name": "Bebe Rexha",
+          "url": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
         }
       ],
-      "duration_ms": 225458,
-      "name": "Not Giving Up On Us",
-      "url": "https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a"
+      "duration_ms": 197752,
+      "name": "Summer Is A State of Mind",
+      "url": "https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I"
+    },
+    {
+      "added_at": "2026-12-11 05:01:38",
+      "album": {
+        "name": "Know U Don't",
+        "url": "https://open.spotify.com/album/4qe0ToCw8ADudZsi9Q1cjx"
+      },
+      "artists": [
+        {
+          "name": "Diplo",
+          "url": "https://open.spotify.com/artist/5fMUXHkw8R8eOP2RNVYEZX"
+        },
+        {
+          "name": "Wiz Khalifa",
+          "url": "https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop"
+        }
+      ],
+      "duration_ms": 128678,
+      "name": "Know U Don't",
+      "url": "https://open.spotify.com/track/7eYv04falch1B5YXYpMBQV"
+    },
+    {
+      "added_at": "2026-12-11 05:01:38",
+      "album": {
+        "name": "I Will Wait For You",
+        "url": "https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex"
+      },
+      "artists": [
+        {
+          "name": "The Chainsmokers",
+          "url": "https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp"
+        }
+      ],
+      "duration_ms": 214021,
+      "name": "I Will Wait For You",
+      "url": "https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b"
     },
     {
       "added_at": "2026-12-04 05:55:42",
@@ -51,6 +83,26 @@
       "duration_ms": 209514,
       "name": "SOLITAIRE",
       "url": "https://open.spotify.com/track/6XZXo92Y3QWKjIESnOttel"
+    },
+    {
+      "added_at": "2026-12-04 05:55:42",
+      "album": {
+        "name": "Not Giving Up On Us",
+        "url": "https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK"
+      },
+      "artists": [
+        {
+          "name": "Martin Garrix",
+          "url": "https://open.spotify.com/artist/60d24wfXkVzDSfLS6hyCjZ"
+        },
+        {
+          "name": "Aitana",
+          "url": "https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25"
+        }
+      ],
+      "duration_ms": 225458,
+      "name": "Not Giving Up On Us",
+      "url": "https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a"
     },
     {
       "added_at": "2026-12-04 05:55:42",
@@ -1731,26 +1783,6 @@
     {
       "added_at": "2026-09-25 04:03:19",
       "album": {
-        "name": "KEEP ME BELIEVING",
-        "url": "https://open.spotify.com/album/4uC5QuiTQAnAiAwdN0AICf"
-      },
-      "artists": [
-        {
-          "name": "Angrybaby",
-          "url": "https://open.spotify.com/artist/5TAU3fcCF32FqKMrdbXfRr"
-        },
-        {
-          "name": "Abi Flynn",
-          "url": "https://open.spotify.com/artist/734bmNflMslwf81kYoy7bs"
-        }
-      ],
-      "duration_ms": 171966,
-      "name": "KEEP ME BELIEVING",
-      "url": "https://open.spotify.com/track/53JHWqpWfXwoGlbJsxfZjJ"
-    },
-    {
-      "added_at": "2026-09-25 04:03:19",
-      "album": {
         "name": "Way That You Look at Me",
         "url": "https://open.spotify.com/album/6n6yVe3mMOY71A7PT7u5b1"
       },
@@ -1763,26 +1795,6 @@
       "duration_ms": 183428,
       "name": "Way That You Look at Me",
       "url": "https://open.spotify.com/track/2SIs6QlFZQ3aBckuM66LWV"
-    },
-    {
-      "added_at": "2026-09-25 04:03:19",
-      "album": {
-        "name": "OPIA",
-        "url": "https://open.spotify.com/album/5P4PrekCfsSBEsWvCWeuom"
-      },
-      "artists": [
-        {
-          "name": "VITA",
-          "url": "https://open.spotify.com/artist/50gYS9Vnaod5SLK9tBJizB"
-        },
-        {
-          "name": "REINEN",
-          "url": "https://open.spotify.com/artist/0IYg6J3r1hJUPLNupSbqvt"
-        }
-      ],
-      "duration_ms": 182000,
-      "name": "HYPER (with REINEN)",
-      "url": "https://open.spotify.com/track/5IAhDcnnXyUwTzkWWqSoRW"
     },
     {
       "added_at": "2026-09-18 04:17:55",
@@ -1841,26 +1853,6 @@
       "url": "https://open.spotify.com/track/1VixD42StOF93a1naJMGnb"
     },
     {
-      "added_at": "2026-09-21 14:08:44",
-      "album": {
-        "name": "All My Life (Channel Tres Remix)",
-        "url": "https://open.spotify.com/album/50y7CGtM5ZI3OwmwME9vBb"
-      },
-      "artists": [
-        {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-        },
-        {
-          "name": "Channel Tres",
-          "url": "https://open.spotify.com/artist/4cUkGQyhLFqKHBtL58HYVp"
-        }
-      ],
-      "duration_ms": 280665,
-      "name": "All My Life - Channel Tres Remix",
-      "url": "https://open.spotify.com/track/0TgLFlVroT5JBtzPYq3qZT"
-    },
-    {
       "added_at": "2026-08-31 15:57:07",
       "album": {
         "name": "Hollow",
@@ -1879,22 +1871,6 @@
       "duration_ms": 195714,
       "name": "Hollow",
       "url": "https://open.spotify.com/track/5MSPozbZ7TQSNIBsd4qjlt"
-    },
-    {
-      "added_at": "2026-09-18 04:40:45",
-      "album": {
-        "name": "making out",
-        "url": "https://open.spotify.com/album/2kVA2DXxldHD7H9HNs0ah0"
-      },
-      "artists": [
-        {
-          "name": "2charm",
-          "url": "https://open.spotify.com/artist/7HKUxdZeGZQHLE7vFG4Syr"
-        }
-      ],
-      "duration_ms": 208757,
-      "name": "making out",
-      "url": "https://open.spotify.com/track/5SQWCnd28UO4FrMwUYpQN5"
     }
   ],
   "unique_name": "New Dance Pop",

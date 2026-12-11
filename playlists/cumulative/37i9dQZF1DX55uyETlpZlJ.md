@@ -4,7 +4,7 @@
 
 > Catch up with the Indie Songs from 'namma ooru'<br/>Cover : Shreyas B Rao
 
-761 songs - 1 day 18 hr 59 min
+762 songs - 1 day 19 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -500,7 +500,7 @@
 | [Nanu Mukkesh](https://open.spotify.com/track/3ulzOuzHA4B8570MGpUsjw) | [MC RUM](https://open.spotify.com/artist/1VOhMkYaOcjMkDEN4hSSGy) | [Nanu Mukkesh](https://open.spotify.com/album/71WyCVQ4r5C8FLx6Ulcgjx) | 3:17 | 2026-07-17 |  |
 | [Nanu Nanna Papu](https://open.spotify.com/track/3McYQVjsObXDi1LtlB1rN2) | [Karibasava Tadakal](https://open.spotify.com/artist/2tXhjGmqVhR2vYQXfqi8Ro), [Venkatesh Marakamdinni](https://open.spotify.com/artist/7GQH3o4GA4CUn2mNZQK22C) | [Nanu Nanna Papu](https://open.spotify.com/album/6D0Na9HcJwiUYrxRNvqzd0) | 4:24 | 2025-07-22 | 2026-01-15 |
 | [Nanu Ninna Gungalle](https://open.spotify.com/track/3A1SlGPj1dd5AWHyUYOKhx) | [Haston Rodrigues](https://open.spotify.com/artist/069pd0XzR1dBt9JsBWEZ7W), [D shabdha](https://open.spotify.com/artist/3q7u9e1jJCYdvxkdjnfQgh) | [Nanu Ninna Gungalle](https://open.spotify.com/album/6Fgm8pw8QSsYfZeaV3jLCR) | 2:24 | 2026-02-06 | 2026-09-26 |
-| [Nasheya Gungale](https://open.spotify.com/track/6EoyeB26hc06ENfKlCWv8C) | [Tanmay Gururaj](https://open.spotify.com/artist/2vEgbajKankISg2uwrw8w5) | [Nasheya Gungale](https://open.spotify.com/album/5UsjM4MjB0RwGEicjSOCX7) | 2:52 | 2026-05-15 |  |
+| [Nasheya Gungale](https://open.spotify.com/track/6EoyeB26hc06ENfKlCWv8C) | [Tanmay Gururaj](https://open.spotify.com/artist/2vEgbajKankISg2uwrw8w5) | [Nasheya Gungale](https://open.spotify.com/album/5UsjM4MjB0RwGEicjSOCX7) | 2:52 | 2026-05-15 | 2026-12-11 |
 | [Nataka](https://open.spotify.com/track/50n8NRFSqbKrTJZOdccH58) | [dixit](https://open.spotify.com/artist/3wlPT5A93NA3xtwjmKIeRy) | [Nataka](https://open.spotify.com/album/6DzgMLOpqummDC1CXSLId8) | 2:47 | 2026-03-23 | 2026-10-23 |
 | [Nav Irodh Hinge](https://open.spotify.com/track/1DDxP3kzCvAAJpOPkdvjv5) | [Chirayu](https://open.spotify.com/artist/6ATwCoaGJH1ah0xWbhpaBZ), [dixit](https://open.spotify.com/artist/3wlPT5A93NA3xtwjmKIeRy), [Jack Michael](https://open.spotify.com/artist/7eRsFT88i7QL8HAW10raWF) | [Nav Irodh Hinge](https://open.spotify.com/album/7jHQnws1IKppTlbm4INuPj) | 3:02 | 2023-07-14 | 2023-09-01 |
 | [Nee Hoda Mele \(From "Matte Modalinda"\)](https://open.spotify.com/track/5chXs0qT8F2Wgcq34FtCkJ) | [V\. Harikrishna](https://open.spotify.com/artist/2zPbgeprcP9vP4hbb0xQUX), [Yogaraj Bhat](https://open.spotify.com/artist/09Vx5BBfyoDuot8jRhMVd1), [Vasuki Vaibhav](https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5) | [Nee Hoda Mele \(From "Matte Modalinda"\)](https://open.spotify.com/album/0VyZgb0GjDPw9r1PL8FUiE) | 5:03 | 2025-07-15 | 2026-01-15 |
@@ -548,6 +548,7 @@
 | [Ninade Ninade](https://open.spotify.com/track/2kQqzC76HZMGZpYLjHrQol) | [Lakshmi Shankarrao](https://open.spotify.com/artist/5tx5Q0jhrCdH41bDBfSj7X), [Sahil Anwar](https://open.spotify.com/artist/3hrWJo8nMIgMdKgy57HhOr) | [Ninade Ninade](https://open.spotify.com/album/2N8K8Ns53BsMdPZOJbgBaI) | 4:58 | 2026-09-29 |  |
 | [Ninagaagi](https://open.spotify.com/track/7pHniDKvON0JFbCuBB3s7m) | [AKSH](https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137), [Törk](https://open.spotify.com/artist/7xGyFtxJOldAjiu2bvDAsy) | [Ninagaagi](https://open.spotify.com/album/2shIXMDv01uAasSN4Xdh0h) | 3:12 | 2023-06-09 | 2023-06-20 |
 | [Ninagaagi](https://open.spotify.com/track/4pEyj2beXCpZrSoxfeu6nj) | [Törk](https://open.spotify.com/artist/7xGyFtxJOldAjiu2bvDAsy), [AKSH](https://open.spotify.com/artist/4XuG5Czd9PgDg9GF87E137) | [Ninagaagi](https://open.spotify.com/album/4ua8AMfcoC231SEaTtJgsl) | 3:12 | 2023-06-27 | 2023-07-11 |
+| [Ninna Balige \(From "Dhana Dhanya Kalyana"\)](https://open.spotify.com/track/3OtaMtXthHyUWGX3QAwdmI) | [Dossmode](https://open.spotify.com/artist/1A7mR5Rc1i25LIVp8hIz4b), [Sucheth Ramprasad](https://open.spotify.com/artist/2sOvHzGW6IrBtvYwlFdEMm) | [Dhana Dhanya Kalyana \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5uiS3flM235fVadAIOrhZe) | 3:32 | 2026-12-11 |  |
 | [Ninna Benna Haadi](https://open.spotify.com/track/7rJKZAjD15dDMyogLzmcRN) | [Pavan Kumar N R](https://open.spotify.com/artist/3bU2PMblhilv78x5bCCimy), [Pavan Kumar](https://open.spotify.com/artist/0O9NcedvhpUsBKGKFgFdfF) | [Ninna Benna Haadi](https://open.spotify.com/album/0rZA4ah0v6KbsJB9JyYmOV) | 2:36 | 2024-12-12 | 2025-03-20 |
 | [Ninna Bitre](https://open.spotify.com/track/6L5O8chJfyrfCAdLgAB9Ux) | [All Ok](https://open.spotify.com/artist/2wQP7peRciPJyvzDDmroBV) | [Ninna Bitre](https://open.spotify.com/album/1IPsEqLhi5ZM8j2XFowtIs) | 3:26 | 2026-06-11 |  |
 | [Ninna Daari Kaayutali](https://open.spotify.com/track/3ooOeJYHc8J2xwJpmN5jmo) | [Surabhi Bharadwaj](https://open.spotify.com/artist/2QlJhNbj61Ci927HCUQTlr) | [Ninna Daari Kaayutali](https://open.spotify.com/album/3LJwZsVk3zi3uhVIg3R0kC) | 3:09 | 2026-05-08 | 2026-12-03 |

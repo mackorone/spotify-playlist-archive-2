@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-101 songs - 5 hr 53 min
+102 songs - 5 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -97,6 +97,7 @@
 | [Surrender The Throne](https://open.spotify.com/track/6609cCUb8ayZkTUvkJ03Rm) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [Ammunition](https://open.spotify.com/album/2F1dgnWAcVnBlX6Qp0MlBG) | 3:15 | 2023-05-02 |  |
 | [Team](https://open.spotify.com/track/3NRrvr3ctGwpV1wLRjgSSs) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [Team](https://open.spotify.com/album/4egttCfKypFMnO6eE3OT2R) | 3:06 | 2023-05-02 |  |
 | [TH2C](https://open.spotify.com/track/5vnxTBEsJQs090J05EQl7X) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [New World Pt\. 1](https://open.spotify.com/album/2Ar8jEA2FlEofQbzLZAcXz) | 3:11 | 2023-05-02 | 2026-12-03 |
+| [TH2C](https://open.spotify.com/track/6u57quZjGaw4NzxWNSrnyl) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [New World Pt\. 1](https://open.spotify.com/album/3rnND8S7RhSnuW3rcEJxJO) | 3:13 | 2026-12-11 |  |
 | [the blueprint](https://open.spotify.com/track/1JUSlVBaCTCnFXSMoNjohi) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [PEAK](https://open.spotify.com/album/5OmsoAP1jXbXfDDKlMv1PM) | 3:10 | 2026-11-20 | 2026-12-09 |
 | [the blueprint](https://open.spotify.com/track/5CpV2AyTNHN0HLb9tzLktS) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [the blueprint](https://open.spotify.com/album/2NET7sWOvYpiFKtrQwpWLc) | 3:10 | 2026-08-09 | 2026-11-15 |
 | [TILL IT HITS!](https://open.spotify.com/track/026QEX8MQKzD09OHn85HFO) | [Krewella](https://open.spotify.com/artist/0Cd6nHYwecCNM1sVEXKlYr) | [PEAK](https://open.spotify.com/album/5OmsoAP1jXbXfDDKlMv1PM) | 3:07 | 2026-09-07 |  |

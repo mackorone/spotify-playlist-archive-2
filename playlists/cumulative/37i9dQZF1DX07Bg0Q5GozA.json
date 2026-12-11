@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-12-29",
-  "description": "New music off the beaten track. Cover: Everything Everything",
+  "description": "New music off the beaten track. Cover: Roosevelt",
   "name": "OFF POP",
   "tracks": [
     {
@@ -12311,6 +12311,24 @@
     },
     {
       "album": {
+        "name": "Holding Back Secrets",
+        "url": "https://open.spotify.com/album/01etlHpYQ72gPnkF6b5FHL"
+      },
+      "artists": [
+        {
+          "name": "Junior Boys",
+          "url": "https://open.spotify.com/artist/39x9e2QDpAxK8xTuJDwRqR"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276093,
+      "name": "Holding Back Secrets",
+      "url": "https://open.spotify.com/track/6pXjtcm3ANpJhkDBdwgOCP"
+    },
+    {
+      "album": {
         "name": "Hollow",
         "url": "https://open.spotify.com/album/3DlDSdRo6uSnTzNzlj5B2Z"
       },
@@ -13802,6 +13820,28 @@
       "duration_ms": 209954,
       "name": "If I Begged You For Your Love",
       "url": "https://open.spotify.com/track/6JCK0shst0vWKxHp49jAoL"
+    },
+    {
+      "album": {
+        "name": "If I Called You (Phenomenal Handclap Remix)",
+        "url": "https://open.spotify.com/album/6mvqulRTaNZNGBPk7mrDfF"
+      },
+      "artists": [
+        {
+          "name": "Kendra Morris",
+          "url": "https://open.spotify.com/artist/7rtM2wPKQlFpsm0C4qJlDk"
+        },
+        {
+          "name": "The Phenomenal Handclap Band",
+          "url": "https://open.spotify.com/artist/4S8UOAApPhwz9WcVOj13VO"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 422145,
+      "name": "If I Called You - Phenomenal Handclap Remix",
+      "url": "https://open.spotify.com/track/6XTgpT1w1lnaex6Dptsm8c"
     },
     {
       "album": {
@@ -17890,7 +17930,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153088,
       "name": "Lovers On The Dancefloor",
       "url": "https://open.spotify.com/track/1NlIoNToanthaXHzapI3ct"
@@ -20454,7 +20494,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 196666,
       "name": "No Goodbye",
       "url": "https://open.spotify.com/track/2a8BGRk2He93HHeuQHdQ6g"
@@ -21792,6 +21832,24 @@
       "duration_ms": 213706,
       "name": "Our Home",
       "url": "https://open.spotify.com/track/5r29ub7D58nOi0vZbnvWGv"
+    },
+    {
+      "album": {
+        "name": "Out of Time",
+        "url": "https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp"
+      },
+      "artists": [
+        {
+          "name": "Roosevelt",
+          "url": "https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253204,
+      "name": "Out of Time",
+      "url": "https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd"
     },
     {
       "album": {
@@ -25582,7 +25640,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 351660,
       "name": "Soleil",
       "url": "https://open.spotify.com/track/62AUvcUNiVPQnAemsRXbJ3"
@@ -26794,7 +26852,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 250589,
       "name": "Summer Song",
       "url": "https://open.spotify.com/track/2nvKJylXIc5qUTOkCCILPp"
@@ -28334,6 +28392,28 @@
       "duration_ms": 249822,
       "name": "The Morning",
       "url": "https://open.spotify.com/track/4H8LXYMF0OABJpjL4wD4mb"
+    },
+    {
+      "album": {
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2TvymMflJX5hNrLGnah8sj"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Djo",
+          "url": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258700,
+      "name": "The Night's Coming (feat. Djo)",
+      "url": "https://open.spotify.com/track/7cIQ25VGsRz0R8mMPJlTX5"
     },
     {
       "album": {

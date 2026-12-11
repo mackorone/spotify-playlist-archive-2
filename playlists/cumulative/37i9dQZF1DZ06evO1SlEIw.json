@@ -222,6 +222,24 @@
     {
       "album": {
         "name": "Shingeki no Kiseki",
+        "url": "https://open.spotify.com/album/4YsgCmHIRwFV6n0gT6vhGh"
+      },
+      "artists": [
+        {
+          "name": "Linked Horizon",
+          "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 349693,
+      "name": "Jiyu no Daisho",
+      "url": "https://open.spotify.com/track/42z7V9zCpQty5jrDYqBODT"
+    },
+    {
+      "album": {
+        "name": "Shingeki no Kiseki",
         "url": "https://open.spotify.com/album/24pr7CLiiJk8rUsXcocSA4"
       },
       "artists": [
@@ -358,7 +376,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 139173,
       "name": "Kami no Miwaza",
       "url": "https://open.spotify.com/track/6wv7PuR3zmZOhRlXC8uVH0"
@@ -888,7 +906,7 @@
     {
       "album": {
         "name": "\u30eb\u30af\u30bb\u30f3\u30c0\u30eb\u30af\u5c0f\u7d00\u884c",
-        "url": "https://open.spotify.com/album/2y1q4O6BcBYOCpC3VPT7pP"
+        "url": "https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu"
       },
       "artists": [
         {
@@ -896,12 +914,12 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "date_added": "2022-12-23",
+      "date_added": "2026-12-11",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 488513,
       "name": "\u5e0c\u671b\u3078\u5411\u3046\u8b5a\u8a69\u66f2 - Long Version",
-      "url": "https://open.spotify.com/track/5JXpmLfv4FroyVzbkkRSEg"
+      "url": "https://open.spotify.com/track/2TgXmAwExxDQkk5JctjUyr"
     },
     {
       "album": {
@@ -916,7 +934,43 @@
       ],
       "date_added": "2022-12-23",
       "date_added_asterisk": false,
+      "date_removed": "2026-12-11",
+      "duration_ms": 488513,
+      "name": "\u5e0c\u671b\u3078\u5411\u3046\u8b5a\u8a69\u66f2 - Long Version",
+      "url": "https://open.spotify.com/track/5JXpmLfv4FroyVzbkkRSEg"
+    },
+    {
+      "album": {
+        "name": "\u30eb\u30af\u30bb\u30f3\u30c0\u30eb\u30af\u5c0f\u7d00\u884c",
+        "url": "https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu"
+      },
+      "artists": [
+        {
+          "name": "Linked Horizon",
+          "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 372004,
+      "name": "\u5f7c\u306e\u8005\u306e\u540d\u306f\u2026 - Vocalized Version",
+      "url": "https://open.spotify.com/track/0CWovibJtbgtjWKQN9OX5v"
+    },
+    {
+      "album": {
+        "name": "\u30eb\u30af\u30bb\u30f3\u30c0\u30eb\u30af\u5c0f\u7d00\u884c",
+        "url": "https://open.spotify.com/album/2y1q4O6BcBYOCpC3VPT7pP"
+      },
+      "artists": [
+        {
+          "name": "Linked Horizon",
+          "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
+        }
+      ],
+      "date_added": "2022-12-23",
+      "date_added_asterisk": false,
+      "date_removed": "2026-12-11",
       "duration_ms": 372004,
       "name": "\u5f7c\u306e\u8005\u306e\u540d\u306f\u2026 - Vocalized Version",
       "url": "https://open.spotify.com/track/7hrdmPqrrTKrMhwwUs893K"
@@ -1060,7 +1114,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 349693,
       "name": "\u81ea\u7531\u306e\u4ee3\u511f",
       "url": "https://open.spotify.com/track/2F44cjOVPs0Hod03KYF6KQ"

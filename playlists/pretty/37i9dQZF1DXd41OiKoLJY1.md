@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd41OiKoLJY1.md) - [plain]
 
 > Editors' Picks: Fresh Finds Philippines tracks that made a mark in 2026! Cover: sunset blvd
 
-[Spotify](https://open.spotify.com/user/spotify) - 72,551 likes - 50 songs - 3 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 72,565 likes - 50 songs - 3 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd41OiKoLJY1.md) - [plain]
 | 49 | [girl so cool](https://open.spotify.com/track/0tdTwjUpVFbnOAxw6saoiF) | [dree](https://open.spotify.com/artist/5ikU74erwupGYJpTmzIVoD) | [girl so cool](https://open.spotify.com/album/3sOkKw598yUeE3XJAFqNJ7) | 3:25 |
 | 50 | [Sige Lang!](https://open.spotify.com/track/12n9IalbtQrGTQHoPCTXu8) | [Dandbroom](https://open.spotify.com/artist/7eH9LgP0tS3a6TwkoEWwBI) | [Sige Lang!](https://open.spotify.com/album/2pT188jmLM5poZ9fZEpAiV) | 2:53 |
 
-Snapshot ID: `AAAAAOg/COpP7F1sEU6yoHXPpsf29AHt`
+Snapshot ID: `AAAAAEXEy4asqQqm0PLHw3ZcuuYfFqX2`

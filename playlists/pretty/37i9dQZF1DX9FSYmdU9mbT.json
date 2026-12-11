@@ -1,12 +1,12 @@
 {
   "description": "Os grandes artistas da MPB. Foto: Maria Beth\u00e2nia",
-  "num_followers": 1473424,
+  "num_followers": 1473409,
   "original_name": "O Melhor da MPB",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAML4x6WbQUQJdq+Q4vqt/968EDBW",
+  "snapshot_id": "AAAAALexhtKPAcabsokrdCV0oHGzDbAc",
   "tracks": [
     {
       "added_at": "2026-11-27 03:00:32",
@@ -243,22 +243,18 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
-        "name": "F\u00e9 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0fwc0d0RgaCypAt32HGICQ"
+        "name": "Samba Meu",
+        "url": "https://open.spotify.com/album/6oExFGPwXHfHwBFsgQsUC9"
       },
       "artists": [
         {
-          "name": "Caetano Veloso",
-          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
-        },
-        {
-          "name": "Maria Beth\u00e2nia",
-          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
+          "name": "Maria Rita",
+          "url": "https://open.spotify.com/artist/1C8UBSZs5rOPfxuxTMS6OI"
         }
       ],
-      "duration_ms": 212601,
-      "name": "F\u00e9 - Ao Vivo",
-      "url": "https://open.spotify.com/track/0JBC2rItQc5K8wMZrMDV2r"
+      "duration_ms": 227520,
+      "name": "T\u00e1 perdoado",
+      "url": "https://open.spotify.com/track/5ua6ByZaOw4hlMP6i8Vjdz"
     },
     {
       "added_at": "2026-11-27 03:00:32",
@@ -279,22 +275,6 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
-        "name": "Samba Meu",
-        "url": "https://open.spotify.com/album/6oExFGPwXHfHwBFsgQsUC9"
-      },
-      "artists": [
-        {
-          "name": "Maria Rita",
-          "url": "https://open.spotify.com/artist/1C8UBSZs5rOPfxuxTMS6OI"
-        }
-      ],
-      "duration_ms": 227520,
-      "name": "T\u00e1 perdoado",
-      "url": "https://open.spotify.com/track/5ua6ByZaOw4hlMP6i8Vjdz"
-    },
-    {
-      "added_at": "2026-11-27 03:00:32",
-      "album": {
         "name": "Amor Festa Devo\u00e7\u00e3o Ao Vivo",
         "url": "https://open.spotify.com/album/1st1nLzI6XNEZOy0iIyx38"
       },
@@ -307,6 +287,26 @@
       "duration_ms": 300333,
       "name": "Reconvexo - Ao Vivo",
       "url": "https://open.spotify.com/track/1ddeP7G76wscmc0RH5sjVA"
+    },
+    {
+      "added_at": "2026-11-27 03:00:32",
+      "album": {
+        "name": "F\u00e9 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0fwc0d0RgaCypAt32HGICQ"
+      },
+      "artists": [
+        {
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
+        },
+        {
+          "name": "Maria Beth\u00e2nia",
+          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
+        }
+      ],
+      "duration_ms": 212601,
+      "name": "F\u00e9 - Ao Vivo",
+      "url": "https://open.spotify.com/track/0JBC2rItQc5K8wMZrMDV2r"
     },
     {
       "added_at": "2026-11-27 03:00:32",
@@ -715,6 +715,22 @@
     {
       "added_at": "2026-11-27 03:00:32",
       "album": {
+        "name": "Tempo Rei (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4VeGd08QummukuDa5qlgyT"
+      },
+      "artists": [
+        {
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
+        }
+      ],
+      "duration_ms": 268973,
+      "name": "A Novidade - Ao Vivo em Bras\u00edlia",
+      "url": "https://open.spotify.com/track/78mCAKjwLAkFnuoEF70lqO"
+    },
+    {
+      "added_at": "2026-11-27 03:00:32",
+      "album": {
         "name": "Antologia Acustica - Vol. 1",
         "url": "https://open.spotify.com/album/5wHlY7AE8cBuRkMMiv9E8G"
       },
@@ -743,22 +759,6 @@
       "duration_ms": 245773,
       "name": "Ex-Amor",
       "url": "https://open.spotify.com/track/5eN58yh1jG1af8DWgZELk0"
-    },
-    {
-      "added_at": "2026-11-27 03:00:32",
-      "album": {
-        "name": "Tempo Rei (Ao Vivo)",
-        "url": "https://open.spotify.com/album/4VeGd08QummukuDa5qlgyT"
-      },
-      "artists": [
-        {
-          "name": "Gilberto Gil",
-          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
-        }
-      ],
-      "duration_ms": 268973,
-      "name": "A Novidade - Ao Vivo em Bras\u00edlia",
-      "url": "https://open.spotify.com/track/78mCAKjwLAkFnuoEF70lqO"
     },
     {
       "added_at": "2026-11-27 03:00:32",

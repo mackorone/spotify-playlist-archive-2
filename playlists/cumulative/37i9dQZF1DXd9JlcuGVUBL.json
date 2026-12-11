@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Die beste country musiek. Omslag: Dodo Nyoka",
+  "description": "Die beste country musiek. Omslag: Cordelia en Chris Else",
   "name": "Country Musiek",
   "tracks": [
     {
@@ -518,7 +518,7 @@
       ],
       "date_added": "2025-03-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 173064,
       "name": "Bar None",
       "url": "https://open.spotify.com/track/212xtcXoSqbbwFAYd0zvNP"
@@ -684,7 +684,7 @@
       ],
       "date_added": "2025-04-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 156721,
       "name": "Blink Twice",
       "url": "https://open.spotify.com/track/3f3ujFD6YndqRRVYuBcq7T"
@@ -1000,7 +1000,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 421269,
       "name": "Choosin' Texas",
       "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
@@ -1524,6 +1524,24 @@
       "duration_ms": 164833,
       "name": "Don't Cry",
       "url": "https://open.spotify.com/track/1YAnjTIRzOJtvduBcNUe8r"
+    },
+    {
+      "album": {
+        "name": "Dusty Boots",
+        "url": "https://open.spotify.com/album/2CcJxQRagfvFgE48DTYRP8"
+      },
+      "artists": [
+        {
+          "name": "BlackByrd",
+          "url": "https://open.spotify.com/artist/2EcQCsx4TPZ4VXmK8FbTbm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164337,
+      "name": "Dusty Boots",
+      "url": "https://open.spotify.com/track/03JmEy6YXWiYneh2ZhQ6pH"
     },
     {
       "album": {
@@ -2637,6 +2655,24 @@
     },
     {
       "album": {
+        "name": "I'm Ready To Go Home",
+        "url": "https://open.spotify.com/album/4j3kRuTenQfVSubMFdaquf"
+      },
+      "artists": [
+        {
+          "name": "Chris Else",
+          "url": "https://open.spotify.com/artist/0RfGDCR6iUaAP2h3BxNHjP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208551,
+      "name": "I'm Ready To Go Home",
+      "url": "https://open.spotify.com/track/6sriEDJx7xqNK8zxybPKzM"
+    },
+    {
+      "album": {
         "name": "I'm The Problem",
         "url": "https://open.spotify.com/album/0mc2gCpCL7rXvz6HGR6evD"
       },
@@ -3519,6 +3555,28 @@
     },
     {
       "album": {
+        "name": "One Day At A Time",
+        "url": "https://open.spotify.com/album/138RILb6I8ogX8RcOMDyXP"
+      },
+      "artists": [
+        {
+          "name": "Chris Else",
+          "url": "https://open.spotify.com/artist/0RfGDCR6iUaAP2h3BxNHjP"
+        },
+        {
+          "name": "Cordelia",
+          "url": "https://open.spotify.com/artist/2iYdMAkvSwwuG9uHbSnPyN"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239751,
+      "name": "One Day At A Time",
+      "url": "https://open.spotify.com/track/0V2RSKHfFZn0BDjewQdYQP"
+    },
+    {
+      "album": {
         "name": "WHERE YOU'LL FIND ME",
         "url": "https://open.spotify.com/album/3XYF72bBKt5XbmIoqjWhbb"
       },
@@ -3530,7 +3588,7 @@
       ],
       "date_added": "2025-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169958,
       "name": "ONE MORE",
       "url": "https://open.spotify.com/track/6NSoFwlKHCQV0yKfcEQxDj"
@@ -4406,6 +4464,24 @@
       "duration_ms": 173000,
       "name": "Songs About Whiskey",
       "url": "https://open.spotify.com/track/7crxg59CxoOqSxhHC7I6LY"
+    },
+    {
+      "album": {
+        "name": "Sonskyn",
+        "url": "https://open.spotify.com/album/7BvIqYgw7tPcqtLCIZ2k6o"
+      },
+      "artists": [
+        {
+          "name": "Leon Ferreira",
+          "url": "https://open.spotify.com/artist/39uCiGH9MvKNvQXdklDchX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198561,
+      "name": "Sonskyn",
+      "url": "https://open.spotify.com/track/5YAbFab4z4hBahy0Hsy1Bb"
     },
     {
       "album": {

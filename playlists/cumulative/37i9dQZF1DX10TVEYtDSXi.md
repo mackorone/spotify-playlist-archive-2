@@ -4,7 +4,7 @@
 
 > Öll bestu lögin í augnablikinu!
 
-307 songs - 16 hr 17 min
+308 songs - 16 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 | [Are You Even Real \(feat\. Givēon\)](https://open.spotify.com/track/4ZO4HvFADvujrrEidSatEC) | [Teddy Swims](https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump), [Giveon](https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP) | [Are You Even Real \(feat\. Givēon\)](https://open.spotify.com/album/0VpJTeHhzQW6Z13FeBTeJD) | 2:27 | 2025-01-10 | 2025-01-25 |
 | [Austin](https://open.spotify.com/track/4NJqhmkGN042BrvHoMKUrJ) | [Dasha](https://open.spotify.com/artist/7Ez6lTtSMjMf2YSYpukP1I) | [Austin](https://open.spotify.com/album/4JtlZzYJEa7bejLF0ASnk0) | 2:51 | 2024-06-21 | 2024-10-11 |
 | [Azizam](https://open.spotify.com/track/0GRc3eGTg8HBdWLRGYgqIc) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V) | [Azizam](https://open.spotify.com/album/37HwcDtLqY2WXN7NArODvI) | 2:42 | 2025-04-04 | 2026-01-15 |
-| [Babydoll](https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [Don't Forget About Me, Demos](https://open.spotify.com/album/05jbNkYoEQdjVDHEHtg1gY) | 1:37 | 2026-04-10 |  |
+| [Babydoll](https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs) | [Don't Forget About Me, Demos](https://open.spotify.com/album/05jbNkYoEQdjVDHEHtg1gY) | 1:37 | 2026-04-10 | 2026-12-11 |
 | [back to friends](https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [I Barely Know Her](https://open.spotify.com/album/7mvXPtV4jvA1hp5Wx2FAJA) | 3:19 | 2026-04-10 |  |
 | [Back To You](https://open.spotify.com/track/0MG5kEZwTRrjKc0RZo9iCA) | [Benjamin Ingrosso](https://open.spotify.com/artist/7jEEE187pVG6InOxn03oA5) | [Pink Velvet Theatre](https://open.spotify.com/album/5vFDUbMumlLOjC75rHioJC) | 3:23 | 2024-10-25 | 2025-02-21 |
 | [bad bitch í RVK](https://open.spotify.com/track/1qIEu0g7jbL4KhZbjTeVW9) | [ClubDub](https://open.spotify.com/artist/5A5hVxY3BogJUch1IUcuw7) | [Risa Tilkynning](https://open.spotify.com/album/7toTj3b3jGCcM77TqnB8Nt) | 2:10 | 2024-06-21 | 2025-03-14 |
@@ -291,6 +291,7 @@
 | [Victory Lap](https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP) | [Fred again..](https://open.spotify.com/artist/4oLeXFyACqeem2VImYeBFe), [Skepta](https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN), [PlaqueBoyMax](https://open.spotify.com/artist/79NDEw5QWlDC9KaIbogNhS) | [Victory Lap](https://open.spotify.com/album/1wD2xMSjGRFSVX8zkFEuMo) | 2:45 | 2025-06-27 | 2026-04-10 |
 | [Vildi Bara Segja](https://open.spotify.com/track/6eT593LOWtnVYyfb9QeGHE) | [FM95BLÖ](https://open.spotify.com/artist/3gXJ7TV8KMtWQQvOv20mRh), [Sverrir Bergmann](https://open.spotify.com/artist/6vZQqLEETz3r5dQFKnatlp), [Steindi Jr.](https://open.spotify.com/artist/4YXcE4pT7k4CLJ4SI9mtwE) | [Vildi Bara Segja](https://open.spotify.com/album/4SO8Qt2v6DV9D2sGoQx9n4) | 3:03 | 2025-08-08 | 2026-04-10 |
 | [Vitamin](https://open.spotify.com/track/2bk8MeKPbwWc9Iwv4qjz7U) | [ISSI](https://open.spotify.com/artist/2Irligkck4dss52iaG1cXL), [Emilia Hugrun](https://open.spotify.com/artist/0AiC3SnI4tn1XTyVCuF6A3) | [Vitamin](https://open.spotify.com/album/5sFMfwuYslfFAH4PgJ30br) | 2:49 | 2025-05-02 | 2026-03-13 |
+| [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n) | 3:07 | 2026-12-11 |  |
 | [Vopn](https://open.spotify.com/track/7fc5fotKDfgeD8v0NPEG3g) | [Birnir](https://open.spotify.com/artist/7FRQP6Ivwv3DQCLxpR3I6Z), [Aron Can](https://open.spotify.com/artist/4jfe3cL8wzjPxD9CViP2dW) | [Dyrnar](https://open.spotify.com/album/5yjVhol6NpMgJ3kVcKWaWo) | 3:20 | 2025-05-30 | 2026-04-10 |
 | [Væntanlega](https://open.spotify.com/track/2OA8cDpbtPE3nx6H0JmMmj) | [Háski](https://open.spotify.com/artist/4sFpLVLUs2JUcRucrWxnVE), [Lil Curly](https://open.spotify.com/artist/746fVqVoeiBPhTvtcEa93r), [Curly FM](https://open.spotify.com/artist/0UoNT73jwRPcl94NA7n4dE) | [Væntanlega](https://open.spotify.com/album/0DWeIfrAEVYMfIl0IHsTdM) | 2:35 | 2026-08-11 |  |
 | [Wait So Long \(Why Do I Have To\)](https://open.spotify.com/track/1UlkpIKiVchDMB03AN6LmT) | [Swedish House Mafia](https://open.spotify.com/artist/1h6Cn3P4NGzXbaXidqURXs) | [Wait So Long \(Why Do I Have To\)](https://open.spotify.com/album/4iJYUempAYp2xtPrUX5qKl) | 3:19 | 2025-06-20 | 2026-04-10 |

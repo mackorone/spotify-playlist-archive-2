@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,353 songs - 3 day 2 hr 54 min
+1,355 songs - 3 day 3 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -183,6 +183,7 @@
 | [Break My Body](https://open.spotify.com/track/2t7AEWTHPEd26aKzA0nvnp) | [Axel Boy](https://open.spotify.com/artist/4DabGEOrvBxxta0YlaaJpJ) | [Break My Body / Warning](https://open.spotify.com/album/6T3ZjkcWHolhEwRC8XhJld) | 2:51 | 2026-11-09 |  |
 | [BREAK THROUGH](https://open.spotify.com/track/5dWiTTEHrm1JKuU6Ae0ytl) | [Sublab](https://open.spotify.com/artist/3tjRdPCZTpme7vslZJYtJx) | [BREAK THROUGH / RADIATE](https://open.spotify.com/album/0UmwhMlIhRLcKk6UGTSMlV) | 3:15 | 2025-04-17 | 2025-07-10 |
 | [BREAK YOUR NECK](https://open.spotify.com/track/4OB9Vpew2T1eDEh8kGarFp) | [DJ Mii](https://open.spotify.com/artist/5RqV5Ga5EPI4NlgsiELB4m) | [BREAK YOUR NECK](https://open.spotify.com/album/4nIB5DVnc2ryn9UGX4JdWH) | 2:03 | 2026-03-06 | 2026-06-27 |
+| [Breaking My Heart](https://open.spotify.com/track/7s6UogyQ8HI3GccollWxvO) | [Dillon Francis](https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf) | [Euphoria](https://open.spotify.com/album/7HtsTshiBconrhTZi4vt0I) | 2:30 | 2026-12-10 |  |
 | [Breathe](https://open.spotify.com/track/691BUkDzJN4qpyfz5PX2n2) | [Bad Computer](https://open.spotify.com/artist/7uGeDBa1LJ7T1X4fpl8mwk) | [Breathe](https://open.spotify.com/album/3k0I7evLrcIRNdV1HbNfvW) | 2:29 | 2025-02-27 | 2025-05-24 |
 | [breathe](https://open.spotify.com/track/6ifoDLGesgTpLfrWzCyEZF) | [k?d](https://open.spotify.com/artist/714O3xvBNiclo82vxBn8Bf), [Nevve](https://open.spotify.com/artist/3RTklnRcfHgkQJwFpgOq3t) | [breathe](https://open.spotify.com/album/6I5AZZAixliwotjWRyrx4F) | 4:01 | 2026-06-11 | 2026-09-29 |
 | [Breathe Me Back To Life](https://open.spotify.com/track/0EI9hyJzyEOeRqQzQyitQ9) | [Stonebank](https://open.spotify.com/artist/4lC8Q0azW5ij2e1skZo377), [Lena Sue](https://open.spotify.com/artist/5rU1E0lbqZTJiUiPTMbv30) | [Breathe Me Back To Life](https://open.spotify.com/album/5qcMz7TUHmkGN8gXQLOAT3) | 2:26 | 2023-01-06 | 2023-03-22 |
@@ -1337,6 +1338,7 @@
 | [Won't Stop](https://open.spotify.com/track/6oS0xGbxzpkHh3f7ODXImB) | [Leah Culver](https://open.spotify.com/artist/0KEExJc1NKwmzJxQHbbkts) | [Won't Stop](https://open.spotify.com/album/3NXkqxY34ICPVZdMKl0CPO) | 4:38 | 2022-04-19 | 2022-06-30 |
 | [WONKY](https://open.spotify.com/track/1PqDk7xj3S2IUrvt7y8JMw) | [OddKidOut](https://open.spotify.com/artist/6l6zabESz1QE4me8Cz3uux), [AHEE](https://open.spotify.com/artist/1gbDc1TANALgP8lLvO5UEf) | [WONKY](https://open.spotify.com/album/5fnyNsCy9D1m1NWxoG0Hae) | 2:52 | 2025-03-03 | 2025-05-24 |
 | [Words Left Unsaid](https://open.spotify.com/track/56cuxHVeq2EtTpaRBZgrnX) | [Aftruu](https://open.spotify.com/artist/5j8cJ0cS4JKvSAwmX5NDcH) | [Words Left Unsaid](https://open.spotify.com/album/7nxvvQ5nrkO4aa5rlgCzyG) | 4:08 | 2022-09-07 | 2022-11-08 |
+| [World Gone Quiet](https://open.spotify.com/track/2wuhC4v9LZRSqL4YqKNjpo) | [Macon](https://open.spotify.com/artist/2Tubog1fy1Lw5OXVFOpgfJ), [Angie Robba](https://open.spotify.com/artist/73NJzy1M0iOKvQkIL1qSW4) | [World Gone Quiet](https://open.spotify.com/album/5uPkVGc7dXHOXfi6b72lT5) | 5:19 | 2026-12-10 |  |
 | [World Wide Web](https://open.spotify.com/track/65XS0xY3RjsXdn0Qzy3isF) | [Nitro Fun](https://open.spotify.com/artist/4XU5f8nGiPMr6eetud6epC) | [World Wide Web](https://open.spotify.com/album/6gEqtjzCl19g1SjJu09MgT) | 2:38 | 2024-06-04 | 2024-08-24 |
 | [Worlds Apart](https://open.spotify.com/track/43clOQYz4Jhr7AuU1hOS78) | [Shingo Nakamura](https://open.spotify.com/artist/58zz0VTpGNHn7MGTlW2cxQ), [Warung](https://open.spotify.com/artist/2V1Ub5tTf23y9LkBjLT5hz) | [Worlds Apart](https://open.spotify.com/album/7urxeMQpkbdTidAYJS6Cl8) | 3:07 | 2025-04-01 | 2025-06-24 |
 | [Worlds Apart \- PROFF Remix](https://open.spotify.com/track/11vdTubFrrMporME9bLiib) | [Shingo Nakamura](https://open.spotify.com/artist/58zz0VTpGNHn7MGTlW2cxQ), [Warung](https://open.spotify.com/artist/2V1Ub5tTf23y9LkBjLT5hz), [PROFF](https://open.spotify.com/artist/3jAosRBCdrybxqTnrI4Sld) | [Worlds Apart \(PROFF Remix\)](https://open.spotify.com/album/3WWTinkXft98zVVbuJYqdF) | 3:16 | 2025-10-22 | 2026-01-27 |

@@ -4,7 +4,7 @@
 
 > Celebrate the Holiday Season with your favorite country artists\. Cover: Dan + Shay
 
-370 songs - 20 hr 5 min
+371 songs - 20 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@
 | [Maybe This Christmas](https://open.spotify.com/track/3oef7EIlHHOXYIM1OMQAaH) | [Michael Bublé](https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3), [Carly Pearce](https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72) | [Maybe This Christmas](https://open.spotify.com/album/1qf65cYlsoY4AcGXW5a2k6) | 3:28 | 2024-11-27 |  |
 | [Meet Me Under the Mistletoe](https://open.spotify.com/track/2P5G4Z0LEaZeuKyAIdoab0) | [Hailey Whitters](https://open.spotify.com/artist/4e9TBaTlI3LVQz3tkTYC0I) | [Meet Me Under the Mistletoe](https://open.spotify.com/album/2EGPFLNRc3M1IJX1q2sqdE) | 2:53 | 2022-11-11 | 2023-12-09 |
 | [Merry Christmas Baby](https://open.spotify.com/track/6Ldujffd4je4ReO6PxcQ5O) | [Brett Eldredge](https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz) | [Mr\. Christmas](https://open.spotify.com/album/5ZsuWI1KwuIIjlhjEjpVri) | 3:45 | 2021-12-16 |  |
+| [Merry Christmas Baby](https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT) | [Corey Kent](https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc) | [Merry Christmas Baby](https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX) | 3:42 | 2026-12-11 |  |
 | [Merry Christmas, Baby](https://open.spotify.com/track/1zi1Jt9ht2YK1x1hjZSiHl) | [Morgan Wade](https://open.spotify.com/artist/4eYE8Z6cfEHEdG22lTyucP) | [Christmas In My Dreams](https://open.spotify.com/album/5cjyMtgKnvsGQv731exAGK) | 4:33 | 2025-12-03 |  |
 | [Miss You At Christmas](https://open.spotify.com/track/4scGEPn9eR5VrjWOglAOLl) | [Avery Anna](https://open.spotify.com/artist/5rjz63sgMaAUAyBMyCUK5D) | [Miss You At Christmas](https://open.spotify.com/album/14b7hHDNYherVgWPEE5RzO) | 2:59 | 2022-11-18 | 2023-12-19 |
 | [Mistletoe](https://open.spotify.com/track/5ovR9RmMqYzWrzVYKwRttk) | [Chase Matthew](https://open.spotify.com/artist/7HTLVyjNf0VRxfIgNcfRRH) | [Mistletoe](https://open.spotify.com/album/5yKrfiqUnysdF0pEJYbZ8V) | 2:53 | 2023-11-24 |  |

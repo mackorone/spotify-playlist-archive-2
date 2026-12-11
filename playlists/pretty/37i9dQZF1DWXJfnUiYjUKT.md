@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 
 > The very best in new music from around the world, with Slayyyter on the cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 531,999 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 532,507 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 | 15 | [But I Do](https://open.spotify.com/track/4pcWpybtfsl6aHjpQdLW4N) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/0ZFDP9AMruebDwTTP3Qxzc) | 2:08 |
 | 16 | [BEST DAY EVER](https://open.spotify.com/track/1D6Mxahf1onmj7YvLqz69r) | [Forrest Frank](https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ) | [THE JESUS GENERATION](https://open.spotify.com/album/25vb9UIen4h9lsOwHMXeJ8) | 1:52 |
 | 17 | [Remote Control](https://open.spotify.com/track/5MAa4suys2YASzXidVgImO) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Big Believer](https://open.spotify.com/album/5zEuoghSg4zL8kNbJcDaKq) | 3:19 |
-| 18 | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
+| 18 | [Malas Ideas](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
 | 19 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |
 | 20 | [Diana](https://open.spotify.com/track/6NYQgPZWYCEvAZbrFqvvVi) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 3:41 |
 | 21 | [Sore Eyes](https://open.spotify.com/track/4Xf6ROMykMi0X8MnwXHIs3) | [Hudson Westbrook](https://open.spotify.com/artist/0C4gtx1iHMfuaQ73GKWvtZ) | [Made You Look](https://open.spotify.com/album/3iy9oLOppchWLZ6SqNTqvW) | 3:27 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 | 99 | [“What’s your dream?”, “Don’t have one”](https://open.spotify.com/track/7h3TuYJHyb7lqJ0vfZ0icw) | [Mark Lee](https://open.spotify.com/artist/70DFixYAFPv4Pf9kgSfR9O) | [WINDMILL](https://open.spotify.com/album/0PsvB5n8Tk6Jfsx4tsd7pk) | 3:10 |
 | 100 | [PSYCHOSURF](https://open.spotify.com/track/7KtIUKc3uZF8MC0efzM6sx) | [Tanna Leone](https://open.spotify.com/artist/1bPYCoigTRLOQwNfjpwmff) | [Accidentally Popular](https://open.spotify.com/album/66swec2J6LtcsMHjZrteaH) | 1:53 |
 
-Snapshot ID: `AAAAACBM0BcHec7la2QC3tZWQFEbYWaT`
+Snapshot ID: `AAAAAO4KQ8KYJZdo9A75mu14Os/V7qoy`

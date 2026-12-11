@@ -3384,7 +3384,7 @@
       ],
       "date_added": "2025-06-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 209302,
       "name": "Bite My Tongue",
       "url": "https://open.spotify.com/track/1lVVrp2i3VJtqalIxDHcwh"
@@ -4098,6 +4098,28 @@
       "duration_ms": 224562,
       "name": "Blood Upon The Ashes",
       "url": "https://open.spotify.com/track/6gj0BlbkoBTW4ZVmHCciLd"
+    },
+    {
+      "album": {
+        "name": "Bloodline",
+        "url": "https://open.spotify.com/album/1jwZWjk9mttXveDUoXKpNA"
+      },
+      "artists": [
+        {
+          "name": "BRACES",
+          "url": "https://open.spotify.com/artist/1oZBET0PBRusndmvbnlz9W"
+        },
+        {
+          "name": "Sugar Spine",
+          "url": "https://open.spotify.com/artist/2xevVC5j2Ink2VeA2wnwkR"
+        }
+      ],
+      "date_added": "2026-11-20",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218785,
+      "name": "Bloodline",
+      "url": "https://open.spotify.com/track/7wlRF5vHF6xrAyIGddqEMW"
     },
     {
       "album": {

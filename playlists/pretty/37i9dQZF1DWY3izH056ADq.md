@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 
 > Enjoy music From "Paradox Live"! ©Paradox Live2023
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,826 likes - 50 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,822 likes - 50 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,8 +29,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 | 19 | [S.W.A.G.](https://open.spotify.com/track/1zXouHes5cmxiDoJfhuGrJ) | [獄Luck](https://open.spotify.com/artist/4R8xW1XYMELnIUPXjKsJwA) | [Paradox Live \-Road to Legend\- FINAL"REVOLUTION"](https://open.spotify.com/album/28kU1S60PMk2PTrbWyR7gA) | 3:24 |
 | 20 | [Instinct](https://open.spotify.com/track/6oJoDBsnqSj2oLkqRK9olg) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn) | [Paradox Live \-Battle of Unity\- Round1 “SURVIVE”](https://open.spotify.com/album/4isR3qDA0ZGuTCkqfKBJL9) | 2:56 |
 | 21 | [BaNG!!!](https://open.spotify.com/track/5SinNGF0VqJENVU294uCje) | [Bae](https://open.spotify.com/artist/4ZBu9jBrNpCCuyiPUXWmZH) | [Paradox Live Opening Show](https://open.spotify.com/album/6fKbSZBTnEwPvnCrqOcwLs) | 3:51 |
-| 22 | [BE A STAR](https://open.spotify.com/track/1Wp8xRAX9eE9k2j2OuG2px) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 3:12 |
-| 23 | [edN](https://open.spotify.com/track/4oGINy3fZWYNoUZSPaGoJR) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \-Road to Legend\- Round1 “FATE"](https://open.spotify.com/album/3InCCQOBaZ2Xe70LeaLyOf) | 3:56 |
+| 22 | [edN](https://open.spotify.com/track/4oGINy3fZWYNoUZSPaGoJR) | [1Nm8](https://open.spotify.com/artist/5Jo3dt6niM5mWM4udNPafs) | [Paradox Live \-Road to Legend\- Round1 “FATE"](https://open.spotify.com/album/3InCCQOBaZ2Xe70LeaLyOf) | 3:56 |
+| 23 | [BE A STAR](https://open.spotify.com/track/1Wp8xRAX9eE9k2j2OuG2px) | [VISTY](https://open.spotify.com/artist/1owUp8KymexV2zFYxUZ2oF) | [Paradox Live \-Road to Legend\- Round1 “RAGE"](https://open.spotify.com/album/1Wgf5u72mNvYRsPuYacFBp) | 3:12 |
 | 24 | [カタルシス](https://open.spotify.com/track/1p2JlehLqhUTd8WXiOI2wA) | [獄Luck](https://open.spotify.com/artist/4R8xW1XYMELnIUPXjKsJwA) | [Paradox Live 3rd album "ANTHEM"](https://open.spotify.com/album/73Hnzxkzqk4xyiWlzI58RD) | 3:30 |
 | 25 | [Good Time \- feat\. SKY\-HI](https://open.spotify.com/track/6M116cTbFxwbv7tJcMiv5G) | [cozmez](https://open.spotify.com/artist/0HLLtp14pveBWVAnD7UVPn), [SKY\-HI](https://open.spotify.com/artist/4Kbxm7oCQujaslLxf9q7k2) | [Paradox Live Exhibition Show \-cozmez\-](https://open.spotify.com/album/6JQzd5Ef2iKrF1KC758s30) | 2:48 |
 | 26 | [Do as I say](https://open.spotify.com/track/1LZTrDkC2D2VdnFZacIMyf) | [AMPRULE](https://open.spotify.com/artist/1cO53m1IwwUVEJu68wlPj0) | [Paradox Live Opening Show\-Road to Legend\-](https://open.spotify.com/album/4W6oeLcRlI6LUDRUkxHwPs) | 3:02 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWY3izH056ADq.md) - [plain]
 | 49 | [Rooftop](https://open.spotify.com/track/6rriREMck8MKJGyIvDz8RM) | [闇堂四季](https://open.spotify.com/artist/5BVVhDIGYa7cfSVBoBUAKi), [矢戸乃上那由汰](https://open.spotify.com/artist/7nVUI9CT2OrfnsQSyyU5wK) | [Paradox Live Shuffle Team Show \(Vol.1\)](https://open.spotify.com/album/1j9xsbEpvMvcYEBOsDB9Bm) | 3:19 |
 | 50 | [Frozen Ice](https://open.spotify.com/track/1VtkV6XZDHEqjeNIGl8eJC) | [team Winter](https://open.spotify.com/artist/5dVxkYHbEkFwB5jzsZPd5K) | [Paradox Live Seasonal Show](https://open.spotify.com/album/5aFRKQGeWqOhz9DHxW0926) | 3:35 |
 
-Snapshot ID: `AAAAAPb8R41AxKsyPY3YU9pwMm502wkS`
+Snapshot ID: `AAAAADpuPnxEu7SDxNB8/suql6kThdbD`

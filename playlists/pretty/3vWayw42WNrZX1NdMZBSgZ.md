@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3vWayw42WNrZX1NdMZBSgZ.md) - [plain]
 
 > The perfect mix of current Latin Pop hits! Enjoy Shakira, TINI, Camilo, Milo J, Emilia, ROSALIA, Manuel Turizo, Maluma, Rauw Alejandro, Mon Laferte and more!!! Cover: Emilia
 
-[Filtr Latino](https://open.spotify.com/user/toplatino) - 49,911 likes - 136 songs - 7 hr 15 min
+[Filtr Latino](https://open.spotify.com/user/toplatino) - 49,902 likes - 136 songs - 7 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/3vWayw42WNrZX1NdMZBSgZ.md) - [plain]
 | 7 | [Femme Fatale](https://open.spotify.com/track/4jDdN0jL9rChemWkSukF2V) | [Mon Laferte](https://open.spotify.com/artist/4boI7bJtmB1L3b1cuL75Zr) | [Femme Fatale](https://open.spotify.com/album/5QJqzUVZIzW6kEYvpttcQS) | 4:10 |
 | 8 | [Suave](https://open.spotify.com/track/7e1PsfiJBmPIkQnmSmtxkS) | [Kany García](https://open.spotify.com/artist/69UypehHabb68utzfjAVlV), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [Suave](https://open.spotify.com/album/6CbvN0W8149N5wQEcblpp6) | 3:33 |
 | 9 | [Monalisa](https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W) | [Alleh](https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p) | [CUANDO SEA GRANDE](https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK) | 2:35 |
-| 10 | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas \(feat\. De La Rose\)](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
+| 10 | [Malas Ideas](https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY), [De La Rose](https://open.spotify.com/artist/54seKvtsZauR1iauN0ptpo) | [Malas Ideas](https://open.spotify.com/album/5JPvOthyUqz3k0NrBpst6v) | 3:37 |
 | 11 | [La Medalla](https://open.spotify.com/track/3xXf2AMnx9a8ArfpsOW2Td) | [Camilo](https://open.spotify.com/artist/28gNT5KBp7IjEOQoevXf9N), [Evaluna Montaner](https://open.spotify.com/artist/52qzWdNUp6ebjcNsvgZSiC) | [Para Cuando Sean Mayores](https://open.spotify.com/album/4ObpOQskrI1sAUEysNy4FG) | 3:23 |
 | 12 | [Reliquia](https://open.spotify.com/track/4ORvXsPK9AJmDzm36BYcdy) | [ROSALÍA](https://open.spotify.com/artist/7ltDVBr6mKbRvohxheJ9h1) | [LUX](https://open.spotify.com/album/3SUEJULSGgBDG1j4GQhfYY) | 3:50 |
 | 13 | [OWA](https://open.spotify.com/track/1iRyyVcMKJ5n7Dkw5bP7wq) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [OWA](https://open.spotify.com/album/66l5AkzI0KXG12dbb6YVDo) | 2:35 |

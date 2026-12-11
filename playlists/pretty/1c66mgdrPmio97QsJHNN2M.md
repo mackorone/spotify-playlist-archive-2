@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,374 likes - 229 songs - 12 hr 4 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,375 likes - 243 songs - 12 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -237,5 +237,19 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 227 | [the last bus leaves at 11:11](https://open.spotify.com/track/7s0Yl1LiffKZgdkXAmoM3F) | [auabstract](https://open.spotify.com/artist/2pfR8wMwdo96EqL95q0RgC), [Seraphiel](https://open.spotify.com/artist/4wgTZLCtdhCsDMNWkaDuE3) | [the last bus leaves at 11:11](https://open.spotify.com/album/5Gv8SHMPSHLsg7yBNKnJSy) | 2:32 |
 | 228 | [Chaos in my calm](https://open.spotify.com/track/43N2bP26tjq26cYLT2v7ce) | [WinHawk](https://open.spotify.com/artist/69PYUUAKjvws4rRmgN3tqw) | [Chaos in my calm](https://open.spotify.com/album/1ujpNLadVW66t9ULn0wvi7) | 2:31 |
 | 229 | [Just Saying](https://open.spotify.com/track/1nzDZ94KErJlGt9CtIPBi8) | [Cessie](https://open.spotify.com/artist/08pqkEM99xOVxoc7YXJN3G) | [Just Saying](https://open.spotify.com/album/0BfSv3RH2lx34JcLKhpyX1) | 2:44 |
+| 230 | [W3 4rriv3d T0geth3r](https://open.spotify.com/track/3K6ldsZEmHfWifRewjWBYc) | [ColdWar.exe](https://open.spotify.com/artist/5haF86WnXlVK8LrzPxdmP9) | [Walking Against the Algorithm](https://open.spotify.com/album/1WoHYVP7xD3zsQsKcdV7kZ) | 2:59 |
+| 231 | [Hey, It's Christmas! \(Again\)](https://open.spotify.com/track/0CktyQP5VIVnjLpmv75sWO) | [Taylor Youngbauer](https://open.spotify.com/artist/4UeB4cZPyYIaC0VYRsaFiZ) | [Hey, It's Christmas! \(Again\)](https://open.spotify.com/album/60sr3vnui87eqdIxASAPHF) | 3:24 |
+| 232 | [Under the Tree](https://open.spotify.com/track/3uYBzaBjrU8ZHkfEO1YWfG) | [Craig Cavanagh](https://open.spotify.com/artist/2GTElyWjXSbnFBsqhsG8U9), [Ukebox](https://open.spotify.com/artist/7j0Vqy1YJG9NzqqBGTs7vS) | [Under the Tree](https://open.spotify.com/album/3oFcEhVvIu7yylnaSAIwh3) | 3:10 |
+| 233 | [Dragon of magic](https://open.spotify.com/track/4RHTFFVTnnzxMJXc2kAWT2) | [Ewa Ziagark](https://open.spotify.com/artist/0vKFzzzKy7kIztsNqp1Cgd) | [Dragon of magic](https://open.spotify.com/album/6f2LPUB0DJq3mXV31GWaU3) | 3:20 |
+| 234 | [Terraforming](https://open.spotify.com/track/1ijyDcSTRIIWiRnRESWUE1) | [The Multides](https://open.spotify.com/artist/0EBOhu8N5TYGpwRIWe1oQG) | [Mindscape](https://open.spotify.com/album/78DGsfpSzT2rCWwc88mSja) | 2:15 |
+| 235 | [NO GOOD 4 ME](https://open.spotify.com/track/4o78GptTmmGUcnh3basu6K) | [Zoe Gabrielle](https://open.spotify.com/artist/18o0M5S6lejez1ZWSQH2aq) | [HOLLYWOOD PRAYER \(Gone Wrong\)](https://open.spotify.com/album/7oLT6QYYskwwDqFOmQZMLf) | 2:54 |
+| 236 | [Twice](https://open.spotify.com/track/2CkrhBShKCbp0XsxqUQL2f) | [Upbeat Retail](https://open.spotify.com/artist/3asFvMrhmykySsmhw64lvT) | [Twice](https://open.spotify.com/album/6rHPRrMHJ3dMHaaN5BCNP9) | 3:29 |
+| 237 | [MAGIC](https://open.spotify.com/track/2JfQ4RcNiaQHXDlezwollK) | [Connor Greatorex](https://open.spotify.com/artist/5zTvj1io7fPp41MFk7qilU) | [MAGIC](https://open.spotify.com/album/5QWxBnCHAZkXgbOdrM4O9U) | 3:10 |
+| 238 | [The Day We Didn't Rush](https://open.spotify.com/track/6mjUp1q1byzjEU9CmlM3KK) | [Kasidech KRN](https://open.spotify.com/artist/2zWhj8fDLLUvPuUHAW3ZKb) | [The Day](https://open.spotify.com/album/62cZ4gcDx4e7yWWJYL2DWY) | 3:18 |
+| 239 | [Aint no stoppin me now](https://open.spotify.com/track/5Wv2QObtDt6nOaGwkj4Ihs) | [ZAYN REX](https://open.spotify.com/artist/6XYUi1Vy6fTFtpbFPMJ5ud) | [Aint no stoppin me now](https://open.spotify.com/album/70j7uVG8nL8l9Z0MvNepED) | 2:53 |
+| 240 | [I shoulda](https://open.spotify.com/track/4fo5WnCyCEu9YAhjcw9qL8) | [Fiat DeluXXe](https://open.spotify.com/artist/38M0dEg9LFd78ATuRgF0cw), [Sheena Luv](https://open.spotify.com/artist/3Gwm2lVt8ZbILM6uJIuq2O) | [I shoulda](https://open.spotify.com/album/6gs3H91J38oAK7syw5jG9E) | 3:20 |
+| 241 | [Buenos Aires \- Spanish Version](https://open.spotify.com/track/6MbYCTYokPCZ5Qv628L0yG) | [Exu Nathan](https://open.spotify.com/artist/083URtRMX2rhyEphLsQP6h) | [Buenos Aires \(Spanish Version\)](https://open.spotify.com/album/0mKTsTg2Y5zGprvtNCb4YL) | 2:11 |
+| 242 | [Just Fiddling](https://open.spotify.com/track/48EAcUYe80XkgPdTbCWUlm) | [Gerben Brouwer](https://open.spotify.com/artist/2RKszvr06mbY3KDzizcnGb) | [Just Fiddling](https://open.spotify.com/album/7x2ZI8Ws8zH6lWnyXCCMjF) | 2:45 |
+| 243 | [Hedwig's theme from Harry Potter](https://open.spotify.com/track/7CID9wdCjxyG7EEAkkYd4k) | [Eros Roselli](https://open.spotify.com/artist/0P3AunNbfXzNaTpjdHTEfE) | [A guitar through movies \(Theme Songs\)](https://open.spotify.com/album/1ODzt3qqGVCg5cdOiQqY8A) | 3:26 |
 
-Snapshot ID: `AAA+s5Ldhgy4Je67qzKG3CkJN8mgx4MO`
+Snapshot ID: `AAA+wWw8CdoIgejgXfaJo7l9Jh8gnk9o`

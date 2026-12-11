@@ -283,6 +283,28 @@
     },
     {
       "album": {
+        "name": "24 Hours",
+        "url": "https://open.spotify.com/album/0r4zyiH0eiIBuHy12aAAoV"
+      },
+      "artists": [
+        {
+          "name": "SWOR D",
+          "url": "https://open.spotify.com/artist/5qGtd7q6qiif6qoy6xWVCk"
+        },
+        {
+          "name": "SHA",
+          "url": "https://open.spotify.com/artist/6pdn0t0T5evvRrNk5VnyGh"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133533,
+      "name": "24 Hours",
+      "url": "https://open.spotify.com/track/4nDs6BY4T7J1PJwBYpDeo0"
+    },
+    {
+      "album": {
         "name": "ON TOP",
         "url": "https://open.spotify.com/album/6t6C4S2tWC8icUdNYIYHaC"
       },
@@ -4615,6 +4637,24 @@
     },
     {
       "album": {
+        "name": "DON'T LOOK",
+        "url": "https://open.spotify.com/album/5SvyAIw9VUsTdqmmg0fS0i"
+      },
+      "artists": [
+        {
+          "name": "RB Gujjar",
+          "url": "https://open.spotify.com/artist/2scdOxmJM6OYHj16gjaEl0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174949,
+      "name": "DON'T LOOK",
+      "url": "https://open.spotify.com/track/2suTFcEiOLObTlXlRf2J2K"
+    },
+    {
+      "album": {
         "name": "Donali",
         "url": "https://open.spotify.com/album/134hUe3TzaKTnB2rlSIqMC"
       },
@@ -6436,7 +6476,7 @@
       ],
       "date_added": "2023-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211480,
       "name": "Haryana Hood",
       "url": "https://open.spotify.com/track/1RdrAqXa2fUj2XytsKaUwl"
@@ -7318,7 +7358,7 @@
       ],
       "date_added": "2026-03-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191368,
       "name": "Infamous",
       "url": "https://open.spotify.com/track/3ZoEqRmRJeq3ZBtRGk98Mt"
@@ -9577,6 +9617,28 @@
     },
     {
       "album": {
+        "name": "Mankind",
+        "url": "https://open.spotify.com/album/5Vfsrs9JXEJlXTa9XoIXY9"
+      },
+      "artists": [
+        {
+          "name": "Pawar",
+          "url": "https://open.spotify.com/artist/73zbcaOitmrJxcXn52gM9C"
+        },
+        {
+          "name": "THOUGHT",
+          "url": "https://open.spotify.com/artist/5GZklBtmZD8WZsLGVbHQqC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144250,
+      "name": "Mankind",
+      "url": "https://open.spotify.com/track/6ctPVOs1v4a2w0KQMeIUpQ"
+    },
+    {
+      "album": {
         "name": "Map to Mansion",
         "url": "https://open.spotify.com/album/66Bf2kwqp4rUn2Ke6wVIWL"
       },
@@ -10028,7 +10090,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179551,
       "name": "Mexico",
       "url": "https://open.spotify.com/track/5pzGvt6YcoWBhQzzBdFqv1"
@@ -10220,6 +10282,24 @@
       "duration_ms": 115294,
       "name": "MUSCLE MOMMY",
       "url": "https://open.spotify.com/track/66ca7v9KafAQH31USDoJib"
+    },
+    {
+      "album": {
+        "name": "Mustang",
+        "url": "https://open.spotify.com/album/4j9CJXtE957J6sbN2J5KJH"
+      },
+      "artists": [
+        {
+          "name": "Sunny laaknor wala",
+          "url": "https://open.spotify.com/artist/2v6YXp3UmALpbBQgDQf9Xg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202100,
+      "name": "Mustang",
+      "url": "https://open.spotify.com/track/22cbY8YDXqu70BzegEleeB"
     },
     {
       "album": {
@@ -13141,6 +13221,24 @@
     },
     {
       "album": {
+        "name": "Salty",
+        "url": "https://open.spotify.com/album/12CMmN41yW6rFUmw9jpea7"
+      },
+      "artists": [
+        {
+          "name": "Dussi Thakur",
+          "url": "https://open.spotify.com/artist/2jmPbgfxS1Iq4pAAnAJCFG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205714,
+      "name": "Salty",
+      "url": "https://open.spotify.com/track/44adLooAsU1koUvq1kiEgQ"
+    },
+    {
+      "album": {
         "name": "Sapera",
         "url": "https://open.spotify.com/album/4vFjQcgzNp1vhXC9tHAZNL"
       },
@@ -13306,7 +13404,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 115333,
       "name": "Seat Konya Khali",
       "url": "https://open.spotify.com/track/3YOcQmuXlcECqqNHEZuXYQ"
@@ -14270,7 +14368,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 143802,
       "name": "Tansen Kaithal Ka",
       "url": "https://open.spotify.com/track/5Yt3jAVqrAoWj0Uc7DoY6I"

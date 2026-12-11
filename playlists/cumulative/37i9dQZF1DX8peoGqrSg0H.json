@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "T-Pop \u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07 T-Pop Now \u0e41\u0e25\u0e49\u0e27. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: PERSES",
+  "description": "T-Pop \u0e44\u0e21\u0e48\u0e44\u0e2b\u0e27 \u0e15\u0e49\u0e2d\u0e07\u0e1f\u0e31\u0e07 T-Pop Now \u0e41\u0e25\u0e49\u0e27. \u0e28\u0e34\u0e25\u0e1b\u0e34\u0e19: Phuwin",
   "name": "T-Pop Now",
   "tracks": [
     {
@@ -2266,7 +2266,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 133666,
       "name": "HeartQuake (\u0e2a\u0e31\u0e48\u0e19\u0e2a\u0e31\u0e48\u0e19)",
       "url": "https://open.spotify.com/track/6AZdupdchlOjlOHBL1TE5c"
@@ -2346,6 +2346,24 @@
       "duration_ms": 218125,
       "name": "Hip Chain",
       "url": "https://open.spotify.com/track/4vwJnfsN2mwrdGyqefuYbK"
+    },
+    {
+      "album": {
+        "name": "Homesick",
+        "url": "https://open.spotify.com/album/4RdDYZOwtEwPj2CaCaA4Nw"
+      },
+      "artists": [
+        {
+          "name": "BILLKIN",
+          "url": "https://open.spotify.com/artist/2a727ekkPaUHk0bMifk7fj"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242253,
+      "name": "Homesick",
+      "url": "https://open.spotify.com/track/1HWtvBRL5bJj1HETqfAbwZ"
     },
     {
       "album": {
@@ -3257,6 +3275,24 @@
     },
     {
       "album": {
+        "name": "Love Me Back",
+        "url": "https://open.spotify.com/album/2CVE6vtGeLhvdU4raKCyeq"
+      },
+      "artists": [
+        {
+          "name": "Phuwin",
+          "url": "https://open.spotify.com/artist/1dDqRhUNUraehCs3aoLks0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199810,
+      "name": "Love Me Back",
+      "url": "https://open.spotify.com/track/5A52znKEQ7oL1jyQuljZ0b"
+    },
+    {
+      "album": {
         "name": "Love Scene",
         "url": "https://open.spotify.com/album/2s3Dsr8FRex6adWgxZ9xsJ"
       },
@@ -3754,7 +3790,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 169200,
       "name": "Naughty",
       "url": "https://open.spotify.com/track/74wi9CG9YKe9GXABLpU0g1"
@@ -13868,7 +13904,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 157714,
       "name": "\u0e2a\u0e2d\u0e19\u0e17\u0e35 (Teach Me)",
       "url": "https://open.spotify.com/track/3uhPrKsewojlZuWICZOPkQ"
@@ -15134,7 +15170,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 198666,
       "name": "\u0e2d\u0e22\u0e48\u0e32\u0e21\u0e32\u0e41\u0e01\u0e25\u0e49\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e48\u0e27\u0e07",
       "url": "https://open.spotify.com/track/7j7DJuzLAcQaFCP1W1A6NT"
@@ -16502,6 +16538,24 @@
       "duration_ms": 178043,
       "name": "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e17\u0e35\u0e48\u0e08\u0e23\u0e34\u0e07\u0e43\u0e08",
       "url": "https://open.spotify.com/track/4hY513HTxKewfjrtTME3Re"
+    },
+    {
+      "album": {
+        "name": "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e1c\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e21\u0e2d (he a doc)",
+        "url": "https://open.spotify.com/album/58kVmV9Kt0X0SQwTiwukeY"
+      },
+      "artists": [
+        {
+          "name": "PROXIE",
+          "url": "https://open.spotify.com/artist/4tNPboeMQnpoUX7IEbPLdF"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151500,
+      "name": "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e1c\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e21\u0e2d (he a doc)",
+      "url": "https://open.spotify.com/track/1ac51tyHOtAyuat6CELUhK"
     },
     {
       "album": {
@@ -18930,6 +18984,24 @@
       "duration_ms": 202153,
       "name": "\u0e44\u0e21\u0e48\u0e1e\u0e39\u0e14\u0e2b\u0e19\u0e48\u0e2d\u0e22\u0e40\u0e2b\u0e23\u0e2d (Say Something)",
       "url": "https://open.spotify.com/track/0Xy2kapJcAPzwyRzrtxHi1"
+    },
+    {
+      "album": {
+        "name": "\u0e44\u0e21\u0e48\u0e21\u0e32\u0e22\u0e14\u0e4c (..Not Mine)",
+        "url": "https://open.spotify.com/album/0vnbWzmWIABo5VMM1oXBrA"
+      },
+      "artists": [
+        {
+          "name": "JustmineNika",
+          "url": "https://open.spotify.com/artist/3qsG1NIop7eqpcnbYdZpL0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215500,
+      "name": "\u0e44\u0e21\u0e48\u0e21\u0e32\u0e22\u0e14\u0e4c (..Not Mine)",
+      "url": "https://open.spotify.com/track/2XHnoYjY1hygPUN9xyoyOd"
     },
     {
       "album": {

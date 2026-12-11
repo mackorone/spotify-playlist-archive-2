@@ -1,13 +1,45 @@
 {
-  "description": "The best new and classic South African Rock. Cover: Coasters",
-  "num_followers": 29025,
+  "description": "The best new and classic South African Rock. Cover: Vreemd",
+  "num_followers": 29031,
   "original_name": "SA Rock ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJoFxMkkxn2YQNrcN3jg05VDytQ0",
+  "snapshot_id": "AAAAAAFfp/R7iruQpU0NElY+TaUkH+2d",
   "tracks": [
+    {
+      "added_at": "2026-12-10 22:00:26",
+      "album": {
+        "name": "As Ek Dink Aan Jou",
+        "url": "https://open.spotify.com/album/4s5SDILFjefqjkBxy9rw0o"
+      },
+      "artists": [
+        {
+          "name": "Vreemd",
+          "url": "https://open.spotify.com/artist/7gt2Aq05d6WndIlXkMUzh9"
+        }
+      ],
+      "duration_ms": 190122,
+      "name": "As Ek Dink Aan Jou",
+      "url": "https://open.spotify.com/track/4FlJ0LRRJrtDG4Fs2ifYMc"
+    },
+    {
+      "added_at": "2026-08-27 22:01:29",
+      "album": {
+        "name": "Finding Beauty In Negative Spaces (Bonus Track Version)",
+        "url": "https://open.spotify.com/album/59Tni3gA1OczshFWTMxmbo"
+      },
+      "artists": [
+        {
+          "name": "Seether",
+          "url": "https://open.spotify.com/artist/6B5c4sch27tWHAGdarpPaW"
+        }
+      ],
+      "duration_ms": 193893,
+      "name": "Fake It",
+      "url": "https://open.spotify.com/track/4eAwB5pnKFTmsgc3zWoYO0"
+    },
     {
       "added_at": "2026-11-26 22:00:29",
       "album": {
@@ -27,22 +59,6 @@
     {
       "added_at": "2026-08-27 22:01:29",
       "album": {
-        "name": "Finding Beauty In Negative Spaces (Bonus Track Version)",
-        "url": "https://open.spotify.com/album/59Tni3gA1OczshFWTMxmbo"
-      },
-      "artists": [
-        {
-          "name": "Seether",
-          "url": "https://open.spotify.com/artist/6B5c4sch27tWHAGdarpPaW"
-        }
-      ],
-      "duration_ms": 193893,
-      "name": "Fake It",
-      "url": "https://open.spotify.com/track/4eAwB5pnKFTmsgc3zWoYO0"
-    },
-    {
-      "added_at": "2026-08-27 22:01:29",
-      "album": {
         "name": "Spoed",
         "url": "https://open.spotify.com/album/73UtUb5VpmN7d7Pt10BTkA"
       },
@@ -55,22 +71,6 @@
       "duration_ms": 150810,
       "name": "Spoed",
       "url": "https://open.spotify.com/track/1ZCLFJW1acNaaObECCXHD6"
-    },
-    {
-      "added_at": "2026-12-03 22:00:16",
-      "album": {
-        "name": "Donderweer",
-        "url": "https://open.spotify.com/album/2PICDkTnD8hSUQptHxoQeT"
-      },
-      "artists": [
-        {
-          "name": "Dian Roux",
-          "url": "https://open.spotify.com/artist/4BEqu4XnNSCazGvgtSYbOo"
-        }
-      ],
-      "duration_ms": 230344,
-      "name": "Donderweer",
-      "url": "https://open.spotify.com/track/4Onr4ELjuCB3JSCTblDbHT"
     },
     {
       "added_at": "2026-08-27 22:01:29",
@@ -105,20 +105,20 @@
       "url": "https://open.spotify.com/track/2BLc8yO5Rf6233hFynzg3y"
     },
     {
-      "added_at": "2026-12-03 22:00:16",
+      "added_at": "2026-12-10 22:00:26",
       "album": {
-        "name": "Cherry Pit",
-        "url": "https://open.spotify.com/album/6wfKDHGt51f5aZN73OWECX"
+        "name": "Good Girl",
+        "url": "https://open.spotify.com/album/4RCsFe2BxmHZ2BBWzXi8Lu"
       },
       "artists": [
         {
-          "name": "All Out Problems",
-          "url": "https://open.spotify.com/artist/6JxJp4ssXkII6PW77lR8Qe"
+          "name": "Simeon Kriel",
+          "url": "https://open.spotify.com/artist/6gMmN8h1L9X9H6dVllgltp"
         }
       ],
-      "duration_ms": 202285,
-      "name": "Cherry Pit",
-      "url": "https://open.spotify.com/track/6XmYgfEbp790XzR5SUociG"
+      "duration_ms": 208284,
+      "name": "Good Girl",
+      "url": "https://open.spotify.com/track/7ESuyxsFi0sdGMBrNZbKdL"
     },
     {
       "added_at": "2026-10-16 08:01:36",
@@ -141,6 +141,22 @@
       "url": "https://open.spotify.com/track/0CYKkA90kXsGRV5xLrWX6L"
     },
     {
+      "added_at": "2026-12-03 22:00:16",
+      "album": {
+        "name": "Donderweer",
+        "url": "https://open.spotify.com/album/2PICDkTnD8hSUQptHxoQeT"
+      },
+      "artists": [
+        {
+          "name": "Dian Roux",
+          "url": "https://open.spotify.com/artist/4BEqu4XnNSCazGvgtSYbOo"
+        }
+      ],
+      "duration_ms": 230344,
+      "name": "Donderweer",
+      "url": "https://open.spotify.com/track/4Onr4ELjuCB3JSCTblDbHT"
+    },
+    {
       "added_at": "2026-08-27 22:01:29",
       "album": {
         "name": "DOOD",
@@ -159,22 +175,6 @@
       "duration_ms": 205191,
       "name": "DOOD",
       "url": "https://open.spotify.com/track/6I0YYOH2MtFP062f2b7sXD"
-    },
-    {
-      "added_at": "2026-11-26 22:00:29",
-      "album": {
-        "name": "A Million Miles",
-        "url": "https://open.spotify.com/album/5SYqmFLNeQj8LYQOBMFJbC"
-      },
-      "artists": [
-        {
-          "name": "Kahn Morbee",
-          "url": "https://open.spotify.com/artist/2iWHEO8h8v3D9lITyyB6GF"
-        }
-      ],
-      "duration_ms": 170730,
-      "name": "A Million Miles",
-      "url": "https://open.spotify.com/track/340TJEiepLvM5otCpibWiI"
     },
     {
       "added_at": "2026-08-27 22:01:29",
@@ -209,20 +209,24 @@
       "url": "https://open.spotify.com/track/1mUqDMg4JwzH6geIDEanrx"
     },
     {
-      "added_at": "2026-11-26 22:00:29",
+      "added_at": "2026-12-10 22:00:26",
       "album": {
-        "name": "SCARS",
-        "url": "https://open.spotify.com/album/0CekelUfu2o2fj2C45Z33T"
+        "name": "Blood Orange - 6 Irritating variations in Psychedelic Blues",
+        "url": "https://open.spotify.com/album/2lJmjsUuI60XJzR35aRObq"
       },
       "artists": [
         {
-          "name": "The Govt.",
-          "url": "https://open.spotify.com/artist/2UJWWvf4gRNfPzfrvO1VU9"
+          "name": "Reverend Beat-Man",
+          "url": "https://open.spotify.com/artist/0QadvhbAld0b6jk5ei3b5S"
+        },
+        {
+          "name": "Bye Beneco",
+          "url": "https://open.spotify.com/artist/3kMHWNlRYrb3c6NpmP8EQh"
         }
       ],
-      "duration_ms": 247000,
-      "name": "SCARS",
-      "url": "https://open.spotify.com/track/1TFwkfnZTOW2GnuxbYBG5R"
+      "duration_ms": 247080,
+      "name": "A Date With Myself",
+      "url": "https://open.spotify.com/track/4pGeeJPxrPNDAcZqp5FAKk"
     },
     {
       "added_at": "2026-10-08 22:02:27",
@@ -281,20 +285,20 @@
       "url": "https://open.spotify.com/track/5woFmhSriTtpjYcaho6Ici"
     },
     {
-      "added_at": "2026-12-03 22:00:16",
+      "added_at": "2026-12-10 22:00:26",
       "album": {
-        "name": "Dead in LA",
-        "url": "https://open.spotify.com/album/1wJypzBcYpdPBeElgJvskx"
+        "name": "DORP OPFOK",
+        "url": "https://open.spotify.com/album/1SxAhHPUSuPMbVwsCVeb7T"
       },
       "artists": [
         {
-          "name": "Our Bodies",
-          "url": "https://open.spotify.com/artist/1WROvbRgHUv2btWps6WzGW"
+          "name": "Bloumoord",
+          "url": "https://open.spotify.com/artist/0BKNk93PhvcdLj5Jgtttaa"
         }
       ],
-      "duration_ms": 225038,
-      "name": "Dead in LA",
-      "url": "https://open.spotify.com/track/3bFklBWv7RzbUPPMPDKZYV"
+      "duration_ms": 159704,
+      "name": "DORP OPFOK",
+      "url": "https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw"
     },
     {
       "added_at": "2026-08-27 22:01:29",
@@ -485,20 +489,20 @@
       "url": "https://open.spotify.com/track/07uTj3wCEQf5d1K34KZh8P"
     },
     {
-      "added_at": "2026-12-03 22:00:16",
+      "added_at": "2026-12-10 22:00:26",
       "album": {
-        "name": "Robot Girlfriend (Unplugged)",
-        "url": "https://open.spotify.com/album/1jFEVPi9njkwc8dBBcboSB"
+        "name": "Tokyo Coast",
+        "url": "https://open.spotify.com/album/4qsWlAa1vj0tMvCbdITK3p"
       },
       "artists": [
         {
-          "name": "Kabaal Klankbaan",
-          "url": "https://open.spotify.com/artist/4HrNCPJFdxokdkYcRHk4mb"
+          "name": "The Govt.",
+          "url": "https://open.spotify.com/artist/2UJWWvf4gRNfPzfrvO1VU9"
         }
       ],
-      "duration_ms": 215980,
-      "name": "Robot Girlfriend (Unplugged)",
-      "url": "https://open.spotify.com/track/0PsZ3C0d5LMq3SazB4qMza"
+      "duration_ms": 256000,
+      "name": "Tokyo Coast",
+      "url": "https://open.spotify.com/track/43RwaU1fb4fKVb7U2Iz5K8"
     },
     {
       "added_at": "2026-10-16 08:01:36",
@@ -773,22 +777,6 @@
       "url": "https://open.spotify.com/track/5I3Az6oo2LaU1P8yvRk22d"
     },
     {
-      "added_at": "2026-08-27 22:01:29",
-      "album": {
-        "name": "Pose",
-        "url": "https://open.spotify.com/album/4dnXR7WoTbMXPs8vt03NkY"
-      },
-      "artists": [
-        {
-          "name": "Blush",
-          "url": "https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F"
-        }
-      ],
-      "duration_ms": 202887,
-      "name": "Pose",
-      "url": "https://open.spotify.com/track/1EEZ2F8L9dwVhWIgRtRsp2"
-    },
-    {
       "added_at": "2026-11-13 06:35:25",
       "album": {
         "name": "Deurgeloop",
@@ -803,6 +791,22 @@
       "duration_ms": 189046,
       "name": "Deurgeloop",
       "url": "https://open.spotify.com/track/0CEJVrupqmjRwIm5H9omnm"
+    },
+    {
+      "added_at": "2026-08-27 22:01:29",
+      "album": {
+        "name": "Pose",
+        "url": "https://open.spotify.com/album/4dnXR7WoTbMXPs8vt03NkY"
+      },
+      "artists": [
+        {
+          "name": "Blush",
+          "url": "https://open.spotify.com/artist/3KUgWcAo6tBZwJPGMpgn1F"
+        }
+      ],
+      "duration_ms": 202887,
+      "name": "Pose",
+      "url": "https://open.spotify.com/track/1EEZ2F8L9dwVhWIgRtRsp2"
     },
     {
       "added_at": "2026-08-27 22:01:29",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ydNo6TM2M7.md) - [plain]
 
 > The USB essentials that defined our 2026 setlists\. Featuring BAMBII
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,155 likes - 75 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,625 likes - 75 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1ydNo6TM2M7.md) - [plain]
 | 74 | [Profil \- Josh Baker Remix](https://open.spotify.com/track/4xeCjpuxm2Mg1RifYYrRTD) | [Bonafique](https://open.spotify.com/artist/4iYZQBR8znMgLUEM949803), [Yuvèe](https://open.spotify.com/artist/2uUpxGX8XaVGhqh398dP2f), [Josh Baker](https://open.spotify.com/artist/4zf8Awb8y1X9qwL4oiVRd6) | [Terapia EP](https://open.spotify.com/album/0JkXw9RsPPgDckgj2X2QzH) | 2:58 |
 | 75 | [First Intention \(Right Here, Right Now\)](https://open.spotify.com/track/2cnRRxgxmTYIUwK06kNTJk) | [Octo Octa](https://open.spotify.com/artist/2GH8Mzo3Ur1AdOnGUUpt17) | [Sigils For Survival](https://open.spotify.com/album/6DsMqtKy0VJlvcxRFozKw8) | 8:19 |
 
-Snapshot ID: `AAAAAIdAcAC3Z2tvOboubpSXYRpbA5Vq`
+Snapshot ID: `AAAAADBVS2jQvNE98jYJPTUrdEY+/61e`

@@ -1,15 +1,67 @@
 {
-  "description": "The biggest Amapiano singles making waves right now.  Cover: Benzoo",
-  "num_followers": 1306207,
+  "description": "The biggest Amapiano singles making waves right now.  Cover: Mas Musiq, Scotts Maphuma",
+  "num_followers": 1306788,
   "original_name": "AMAPIANO GROOVES",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJ1EqeOPOs3eBz3jcXsxPivAwluJ",
+  "snapshot_id": "AAAAAN95XCStwUXzxJCck0sRzrIOtsbi",
   "tracks": [
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
+      "album": {
+        "name": "Lwetse (feat. DJ Maphorisa & Mluusician)",
+        "url": "https://open.spotify.com/album/7rSH7ZzgEAxgF7ZplAPPFY"
+      },
+      "artists": [
+        {
+          "name": "Xduppy",
+          "url": "https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i"
+        },
+        {
+          "name": "Angekebabuye Mc",
+          "url": "https://open.spotify.com/artist/43bzhXRLYpIEutFybHmm6H"
+        },
+        {
+          "name": "DJ Maphorisa",
+          "url": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
+        },
+        {
+          "name": "Mluusician",
+          "url": "https://open.spotify.com/artist/7uNPGhyPtFpwvmSP3tTiaE"
+        }
+      ],
+      "duration_ms": 373805,
+      "name": "Lwetse (feat. DJ Maphorisa & Mluusician)",
+      "url": "https://open.spotify.com/track/5WyMVQuP2iraAdx2mmaruG"
+    },
+    {
+      "added_at": "2026-12-10 22:00:11",
+      "album": {
+        "name": "Staan & Kyk",
+        "url": "https://open.spotify.com/album/5GvjLqkdVBrnUWThmsA1ag"
+      },
+      "artists": [
+        {
+          "name": "Mas Musiq",
+          "url": "https://open.spotify.com/artist/3fdFRgy3GmfiWQqeKbmFS8"
+        },
+        {
+          "name": "Scotts Maphuma",
+          "url": "https://open.spotify.com/artist/3S4T8XtipStwl34odXn1YS"
+        },
+        {
+          "name": "TOSS",
+          "url": "https://open.spotify.com/artist/0JwjW1x56tK5hnHvlRSSw9"
+        }
+      ],
+      "duration_ms": 374081,
+      "name": "Yey' Yebo (feat. Toss)",
+      "url": "https://open.spotify.com/track/4iWmlhR1qWW9o0YN5QU9KO"
+    },
+    {
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Sebam'thotsi",
         "url": "https://open.spotify.com/album/5DRSgw9jtzsNvd0RK18RrX"
@@ -33,7 +85,7 @@
       "url": "https://open.spotify.com/track/6m9zhQBASPU6UXGLRnwnb2"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Magudzumela (feat. Jauza814 & Djy Kp)",
         "url": "https://open.spotify.com/album/21wqM9z2rKxXBZRkuR1M6G"
@@ -65,7 +117,7 @@
       "url": "https://open.spotify.com/track/3Gtr86trLPdfz4uPy4UWMO"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Rorisang",
         "url": "https://open.spotify.com/album/0TElHh99ZkaRjshpiMMwvc"
@@ -85,7 +137,35 @@
       "url": "https://open.spotify.com/track/0N2ivNGNmCV6tiNWclSVmW"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
+      "album": {
+        "name": "NKULUNKULU",
+        "url": "https://open.spotify.com/album/7xbt5Uhm15K6uDFPqWQkh2"
+      },
+      "artists": [
+        {
+          "name": "Tyler ICU",
+          "url": "https://open.spotify.com/artist/2oIQCM7hRZI9tS5b9S8rj4"
+        },
+        {
+          "name": "KLY",
+          "url": "https://open.spotify.com/artist/0B6F56wObkhER2AmTNfcl3"
+        },
+        {
+          "name": "Khalil Harrison",
+          "url": "https://open.spotify.com/artist/2zq3Zm57y4TxZRbMZ05CGp"
+        },
+        {
+          "name": "Ceeka RSA",
+          "url": "https://open.spotify.com/artist/5DuhT9Ix9p7qvE42w9liWY"
+        }
+      ],
+      "duration_ms": 399384,
+      "name": "NKULUNKULU",
+      "url": "https://open.spotify.com/track/0FnpKMaIKvN1Lw0078mmg7"
+    },
+    {
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Tutu (Deluxe Version)",
         "url": "https://open.spotify.com/album/647lwGDHhDUZpq9yrTmsnw"
@@ -117,7 +197,7 @@
       "url": "https://open.spotify.com/track/79YZEFNdPaeDW89ywWThKQ"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Groovinhos Kitchen 2",
         "url": "https://open.spotify.com/album/3dfGsaImuSGUgHfk7EBZ7k"
@@ -137,7 +217,7 @@
       "url": "https://open.spotify.com/track/5Ij6p9jtc97v3vpx5JLvEx"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "31314 : THE ALBUM",
         "url": "https://open.spotify.com/album/6GcvXJpF6HvayOf33yvwvA"
@@ -169,35 +249,7 @@
       "url": "https://open.spotify.com/track/5ARRXQVqgkau6ZD49tZhbe"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
-      "album": {
-        "name": "Lwetse (feat. DJ Maphorisa & Mluusician)",
-        "url": "https://open.spotify.com/album/7rSH7ZzgEAxgF7ZplAPPFY"
-      },
-      "artists": [
-        {
-          "name": "Xduppy",
-          "url": "https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i"
-        },
-        {
-          "name": "Angekebabuye Mc",
-          "url": "https://open.spotify.com/artist/43bzhXRLYpIEutFybHmm6H"
-        },
-        {
-          "name": "DJ Maphorisa",
-          "url": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
-        },
-        {
-          "name": "Mluusician",
-          "url": "https://open.spotify.com/artist/7uNPGhyPtFpwvmSP3tTiaE"
-        }
-      ],
-      "duration_ms": 373805,
-      "name": "Lwetse (feat. DJ Maphorisa & Mluusician)",
-      "url": "https://open.spotify.com/track/5WyMVQuP2iraAdx2mmaruG"
-    },
-    {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "SZEID",
         "url": "https://open.spotify.com/album/56XKbiXriGXIin6Uq5S5tq"
@@ -213,7 +265,7 @@
       "url": "https://open.spotify.com/track/5oAunHKYK1vPSAjpQDlyNC"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Coolest in the City",
         "url": "https://open.spotify.com/album/0jw5Y8ILN4znjO3dImDgCe"
@@ -245,7 +297,7 @@
       "url": "https://open.spotify.com/track/5UaewVkts3dz159XWVIsuK"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "WOZA WOZA (feat. Tyler ICU, Mr Pilato & Tyrone Dee)",
         "url": "https://open.spotify.com/album/5J0QefVm9vi19Ycm8FFjZT"
@@ -285,7 +337,7 @@
       "url": "https://open.spotify.com/track/0FJGHJRjQpxblrJTjkPJ9R"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Jewa",
         "url": "https://open.spotify.com/album/5O9iBdD5NjGYG8Fb8tOPpg"
@@ -317,7 +369,7 @@
       "url": "https://open.spotify.com/track/3rEUPb3oZ2EzhMjWN2OmUW"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Bam Bam 22",
         "url": "https://open.spotify.com/album/2olfjkwR6CROuvJ0QgHBiK"
@@ -341,7 +393,7 @@
       "url": "https://open.spotify.com/track/1MtBgteqvrfbApgU1XydmO"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "iStoko",
         "url": "https://open.spotify.com/album/1TG20tv2PHq1xEyaE6FQOv"
@@ -373,7 +425,7 @@
       "url": "https://open.spotify.com/track/5BnspNUqWrEjREOUyElRF0"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Angikaze Ngihluleke (feat. MaWhoo & Bassie)",
         "url": "https://open.spotify.com/album/1HxDSnXTqbsqKFEOLGd3Ps"
@@ -401,7 +453,7 @@
       "url": "https://open.spotify.com/track/7tcqTD86yPePbXmCB4Qyed"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Zeke Zeke",
         "url": "https://open.spotify.com/album/0BvKrdlOJWwZVeEcDgDMSL"
@@ -429,7 +481,7 @@
       "url": "https://open.spotify.com/track/4SFaQuqlSLRsekRySTydkY"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "S\u00ffababheka",
         "url": "https://open.spotify.com/album/2C2H2BRDQ0v7EpzAqSMkoU"
@@ -457,7 +509,7 @@
       "url": "https://open.spotify.com/track/3V08E7DRqRzqHueSDus4Jb"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Sazenzela",
         "url": "https://open.spotify.com/album/052ZFsaTpRkvyNpAE7t8ZY"
@@ -489,7 +541,7 @@
       "url": "https://open.spotify.com/track/4n74nNpYv2DTmUmXG33lBn"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Intando Ka God III",
         "url": "https://open.spotify.com/album/3XJQDMNxT4IdLvOcjIsRos"
@@ -509,7 +561,7 @@
       "url": "https://open.spotify.com/track/2fXSqYwnBZgExnSr7Fmr34"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "2 Sides Of My Story",
         "url": "https://open.spotify.com/album/3feDH0xH8DPZ3yuUbXjQa4"
@@ -529,7 +581,7 @@
       "url": "https://open.spotify.com/track/4A1O0u6YTTVnxFrjycswzB"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "u'Jola Nobani (feat. Djy Mash SA & ZinedinexSguche)",
         "url": "https://open.spotify.com/album/6xtWQGQPYg7izg1ymregIt"
@@ -561,7 +613,7 @@
       "url": "https://open.spotify.com/track/4BLjZruf1iR0wQQDScvxF8"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Piazza",
         "url": "https://open.spotify.com/album/1gF31W1pJuKj1EAKi2sxON"
@@ -581,7 +633,7 @@
       "url": "https://open.spotify.com/track/4JFJIhgGY0qiJ3Sa0YN8tX"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Ifikile (feat. Uncool MC & Djy Vino)",
         "url": "https://open.spotify.com/album/37AjEkAlctSI11xdcxCFwR"
@@ -609,7 +661,7 @@
       "url": "https://open.spotify.com/track/1gURDNDz8AsxA2SqrG61Z6"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "WAV. SZN",
         "url": "https://open.spotify.com/album/71zaIsNlXApjfHLVgDkDtz"
@@ -641,7 +693,7 @@
       "url": "https://open.spotify.com/track/5YBS8PXXOWEcbWFXoLWlRn"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "EMPINI",
         "url": "https://open.spotify.com/album/12pgfJuF4EtQA28BDdVWqE"
@@ -665,7 +717,7 @@
       "url": "https://open.spotify.com/track/2h8MD1bRjrWtRpJJo5Lumh"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "UMKHWABANISI",
         "url": "https://open.spotify.com/album/4fCHW8rSYqw6zBkzYhqv8x"
@@ -693,7 +745,7 @@
       "url": "https://open.spotify.com/track/2plI9bBrVxQaJT9GBSA6Yp"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Manager (feat. Khalil Harrison, Mbuxx & Stady K)",
         "url": "https://open.spotify.com/album/7JU4vm8sV261Xursbj9Lno"
@@ -729,7 +781,7 @@
       "url": "https://open.spotify.com/track/4ItSIO5JSovLHtTX9Zfoom"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "MaKhumalo (feat. NjeBa Baba, Rogers, Neville NP, Swarryhill$ & Zwayetoven)",
         "url": "https://open.spotify.com/album/35XImCOTcPvSc3yNQ2vCkM"
@@ -777,7 +829,7 @@
       "url": "https://open.spotify.com/track/2bwYnbJGdekHKWPWFqpXO4"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Se Senkganang (feat. DJ Sushy & Dj Cleo)",
         "url": "https://open.spotify.com/album/4iC9rZ2VDLDnYHY7ULAKkk"
@@ -813,7 +865,7 @@
       "url": "https://open.spotify.com/track/4MACCwrsCpZMOpB3kkpg33"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Sesikude",
         "url": "https://open.spotify.com/album/5onbsulMtfJmZ5wD2lwm4B"
@@ -845,7 +897,7 @@
       "url": "https://open.spotify.com/track/1ZZ8D5UCl9RogJA0aXIJjm"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Sang Sokodisa",
         "url": "https://open.spotify.com/album/56So9obomaSiCPW7vTa2su"
@@ -877,7 +929,7 @@
       "url": "https://open.spotify.com/track/2CHTUUr4ofFOBxUtnmlF5K"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Confidence",
         "url": "https://open.spotify.com/album/0TNCUKGvIA5INLU18AjNrR"
@@ -901,7 +953,7 @@
       "url": "https://open.spotify.com/track/6XVqNnSoXJXoelXfbniybg"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Run Jozi",
         "url": "https://open.spotify.com/album/53nHMuhsma0LQNU4nJfuu4"
@@ -937,7 +989,7 @@
       "url": "https://open.spotify.com/track/1XxcDEcgVDMVwKXRgFBQap"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "TEZE",
         "url": "https://open.spotify.com/album/07Mrm3YPvCqZidPGhiUtpy"
@@ -957,7 +1009,7 @@
       "url": "https://open.spotify.com/track/22lzLVsOQasHbhIByuuJvj"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Gumba Fire (feat. Mr JazziQ)",
         "url": "https://open.spotify.com/album/2fsKLXdCsMSGXYGTvQiigD"
@@ -989,7 +1041,7 @@
       "url": "https://open.spotify.com/track/2PlkObdcr418UPobt3cufb"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "XVI's Diary",
         "url": "https://open.spotify.com/album/1O4kWTWfRQA6GfMvpcX6UV"
@@ -1021,7 +1073,7 @@
       "url": "https://open.spotify.com/track/64muIB9qGpiyPThWVNQb9v"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "21 Questions (Toxic Love) [feat. Kaotic Kayy, Priddy Man-Kay, Springle & Philharmonic]",
         "url": "https://open.spotify.com/album/0TdVDEA9AZezWsDgykdeDx"
@@ -1057,7 +1109,7 @@
       "url": "https://open.spotify.com/track/1kro1LReJv0zWBf5u6aGtn"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Unglimazile",
         "url": "https://open.spotify.com/album/14VEDjWRWikPrfy7ftsbQV"
@@ -1085,7 +1137,7 @@
       "url": "https://open.spotify.com/track/0koqf6YhDPe5bewag7Xoqw"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "WARZONE I I",
         "url": "https://open.spotify.com/album/1iCZMEc0g0Q5sMzEy0cPad"
@@ -1117,7 +1169,7 @@
       "url": "https://open.spotify.com/track/1MyKDIXaPfYd5BoPUo5WAM"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Unexpected (feat. DJ Maphorisa)",
         "url": "https://open.spotify.com/album/6Snrj956SjWeCusqEtnQQT"
@@ -1145,7 +1197,7 @@
       "url": "https://open.spotify.com/track/2QYGneOSJaHWWlfLr6J0Tc"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "EJO",
         "url": "https://open.spotify.com/album/4enZ0L3HFoIZS5x1HPU3Pu"
@@ -1165,7 +1217,7 @@
       "url": "https://open.spotify.com/track/3UH1HxM7bND6CG3jO8WOoB"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "2 Spin Jikeleza",
         "url": "https://open.spotify.com/album/1iwo7SpQ2ITA7rzDt2rZ58"
@@ -1189,7 +1241,7 @@
       "url": "https://open.spotify.com/track/0VD7eKjYghbtO4WGyHPEEE"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Fast Fast (feat. Roscosteazy, Optimist Music ZA & JussGigi)",
         "url": "https://open.spotify.com/album/136L7ESLmk1MiWPDmFaKOS"
@@ -1225,7 +1277,7 @@
       "url": "https://open.spotify.com/track/4djmPQfj9hWl2mnUSApYSU"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "HEY YOU SI-BU-SI-SO (feat. Myztro, Debow Taliana & Mr Pilato)",
         "url": "https://open.spotify.com/album/0uWKbEpQmrLH3KrRm0uL8w"
@@ -1265,7 +1317,7 @@
       "url": "https://open.spotify.com/track/1Pycs86BVgLeYT9utmclDz"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Ifa Lami",
         "url": "https://open.spotify.com/album/4V3Dpnuzon8YyjdOxFLtWB"
@@ -1285,7 +1337,7 @@
       "url": "https://open.spotify.com/track/674PBq5GoNgMbdfadkN8w0"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Art of Love III",
         "url": "https://open.spotify.com/album/1EdQhchxoLduwJJRA6sK4D"
@@ -1313,7 +1365,7 @@
       "url": "https://open.spotify.com/track/6QCRJmiNym5XgfvNscLyCY"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Wait Jackalas",
         "url": "https://open.spotify.com/album/70DVw68NJlapyNM7izjP7A"
@@ -1333,7 +1385,7 @@
       "url": "https://open.spotify.com/track/0mA2hdtduVTQuoMDQlBwr6"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Simi Kanje (feat. Focalistic & Mas Musiq)",
         "url": "https://open.spotify.com/album/1qIf7lGtybdN6RIpNaVFqd"
@@ -1357,7 +1409,7 @@
       "url": "https://open.spotify.com/track/0CpcIsOj97GACTtuOeAwca"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "iKhekhe (feat. Shoes Meister & DoouShii)",
         "url": "https://open.spotify.com/album/4pOrysqR9RxHfkMjHGG94F"
@@ -1393,7 +1445,7 @@
       "url": "https://open.spotify.com/track/4vYrQCj5zAFIwGEIIvd6zT"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Ngena Ngena",
         "url": "https://open.spotify.com/album/6E6QPGYemNnTDI63EZJIIo"
@@ -1421,7 +1473,7 @@
       "url": "https://open.spotify.com/track/1Qmn279d2m5DYYKNgdUm6E"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Straata",
         "url": "https://open.spotify.com/album/0AgS2PBZhyGYy0V1IoelIK"
@@ -1453,7 +1505,7 @@
       "url": "https://open.spotify.com/track/1cm7fPLAmPqI0zNimGbgbG"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Izospana",
         "url": "https://open.spotify.com/album/0q1wT5RppGdp8EnhASquBO"
@@ -1481,7 +1533,7 @@
       "url": "https://open.spotify.com/track/694FZu9aEHlemrIoZXIfFw"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Setlle'a Score",
         "url": "https://open.spotify.com/album/3wljHwVtkp6HWBBGzVaF9Q"
@@ -1509,7 +1561,7 @@
       "url": "https://open.spotify.com/track/02CsrLOzQihoMmwc9pcDAF"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Mopepe",
         "url": "https://open.spotify.com/album/69Bc4MJZDbLebKG7KvYqwt"
@@ -1533,7 +1585,7 @@
       "url": "https://open.spotify.com/track/2hMZXSgTxcuUwilbh9Kn5x"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "ZEP (feat. Uncool MC)",
         "url": "https://open.spotify.com/album/6hmdlLccKNe9ORX8ZhXO39"
@@ -1561,7 +1613,7 @@
       "url": "https://open.spotify.com/track/1K0sOGQSOUflAyPPRBhTax"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Ithuba (feat. Q Bonke)",
         "url": "https://open.spotify.com/album/22zWM1oZqDoO6Di8JU06kE"
@@ -1589,7 +1641,7 @@
       "url": "https://open.spotify.com/track/6jtXifD0ge6Kl7r6n0Jaen"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "NGEKE (feat. Scotts Maphuma)",
         "url": "https://open.spotify.com/album/7A80PqJPyj1xBt3l4iLQb0"
@@ -1621,7 +1673,7 @@
       "url": "https://open.spotify.com/track/6Rr4HJll7Yckt0sGDokse9"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "AmaRider",
         "url": "https://open.spotify.com/album/6swCK9UtZeTTl96vYWp5Td"
@@ -1645,7 +1697,7 @@
       "url": "https://open.spotify.com/track/1eXAX85fhHNygLTnnA49Dp"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Head Movement",
         "url": "https://open.spotify.com/album/2CAaiiJPmKVDpcPrgN3cXy"
@@ -1665,7 +1717,7 @@
       "url": "https://open.spotify.com/track/1uJXJdzBwA6Tx8WWi8ngBO"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Kiss",
         "url": "https://open.spotify.com/album/1D00ZUPVZbeWFFS9hmwgcs"
@@ -1721,7 +1773,7 @@
       "url": "https://open.spotify.com/track/06CUrj3TF6x7N8uCgqlOT2"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "SNOKONOKO",
         "url": "https://open.spotify.com/album/2ZoXRaK0N0KUTGH6L23CBp"
@@ -1745,7 +1797,7 @@
       "url": "https://open.spotify.com/track/1F6HMPZd1izYjwGoFsh7Ny"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Who I Am",
         "url": "https://open.spotify.com/album/0aCFxXlFzAm9dLtx5IFuYE"
@@ -1773,7 +1825,7 @@
       "url": "https://open.spotify.com/track/3UpOAGqJltveyi8DQYr0WI"
     },
     {
-      "added_at": "2026-12-03 22:00:32",
+      "added_at": "2026-12-10 22:00:11",
       "album": {
         "name": "Bang'bonile (feat. Djy Vino, Mbuzi & Seun1401)",
         "url": "https://open.spotify.com/album/1jonCAw26DqFT1Kj8cnBSw"
@@ -1811,110 +1863,6 @@
       "duration_ms": 428571,
       "name": "Bang'bonile (feat. Djy Vino, Mbuzi & Seun1401)",
       "url": "https://open.spotify.com/track/5M1kWifN6OsUf26l41jx35"
-    },
-    {
-      "added_at": "2026-12-03 22:00:32",
-      "album": {
-        "name": "Fada Xmas Akekho (feat. Al Xapo & Optimist Music ZA)",
-        "url": "https://open.spotify.com/album/1Jb6o4jwiEZnBew57ApJwP"
-      },
-      "artists": [
-        {
-          "name": "Tyler ICU",
-          "url": "https://open.spotify.com/artist/2oIQCM7hRZI9tS5b9S8rj4"
-        },
-        {
-          "name": "Xduppy",
-          "url": "https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i"
-        },
-        {
-          "name": "Benzoo",
-          "url": "https://open.spotify.com/artist/4v7teU7vW1QTe4GPPCSLD3"
-        },
-        {
-          "name": "Al Xapo",
-          "url": "https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y"
-        },
-        {
-          "name": "Optimist Music ZA",
-          "url": "https://open.spotify.com/artist/69FMBSIEqfCYBg5xqWdDQV"
-        }
-      ],
-      "duration_ms": 391941,
-      "name": "Fada Xmas Akekho (feat. Al Xapo & Optimist Music ZA)",
-      "url": "https://open.spotify.com/track/0dtwZyP1U4oyUcktOPmTjX"
-    },
-    {
-      "added_at": "2026-12-03 22:00:32",
-      "album": {
-        "name": "Ke Wave",
-        "url": "https://open.spotify.com/album/4Zzcjew6lw258v6TJ8JbhW"
-      },
-      "artists": [
-        {
-          "name": "EeQue",
-          "url": "https://open.spotify.com/artist/4VqCBSJ9fvJ1XDQUd7K2Ft"
-        },
-        {
-          "name": "Pcee",
-          "url": "https://open.spotify.com/artist/22Bl1QCNEZvpqVwRPYscE4"
-        },
-        {
-          "name": "Royal MusiQ",
-          "url": "https://open.spotify.com/artist/0UDlBvCj6BwV8uYLf8zzKS"
-        }
-      ],
-      "duration_ms": 289181,
-      "name": "Ke Wave",
-      "url": "https://open.spotify.com/track/6LZMirithOe1j0ICpsnlV0"
-    },
-    {
-      "added_at": "2026-12-03 22:00:32",
-      "album": {
-        "name": "Ngibolekeni (feat. Seun1401, LeeMcKrazy, Blxckie, Pcee, Madumane & Kabelo Sings)",
-        "url": "https://open.spotify.com/album/3AXBbWsHeukq7B3ojJbfI0"
-      },
-      "artists": [
-        {
-          "name": "DJ Maphorisa",
-          "url": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
-        },
-        {
-          "name": "Xduppy",
-          "url": "https://open.spotify.com/artist/5QsdUm4JfKqNnFEplkhV1i"
-        },
-        {
-          "name": "Scotts Maphuma",
-          "url": "https://open.spotify.com/artist/3S4T8XtipStwl34odXn1YS"
-        },
-        {
-          "name": "Seun1401",
-          "url": "https://open.spotify.com/artist/0CPfPl6Fy7ueqMoxjZjmYb"
-        },
-        {
-          "name": "LeeMcKrazy",
-          "url": "https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg"
-        },
-        {
-          "name": "Blxckie",
-          "url": "https://open.spotify.com/artist/4pQcWzOMSmmz5DK6TqO2FL"
-        },
-        {
-          "name": "Pcee",
-          "url": "https://open.spotify.com/artist/22Bl1QCNEZvpqVwRPYscE4"
-        },
-        {
-          "name": "Madumane",
-          "url": "https://open.spotify.com/artist/3kyJLSOihpXaaR1NBK42pd"
-        },
-        {
-          "name": "Kabelo Sings",
-          "url": "https://open.spotify.com/artist/3YOKEbNmcMxvIDpZxw4jvn"
-        }
-      ],
-      "duration_ms": 578571,
-      "name": "Ngibolekeni (feat. Seun1401, LeeMcKrazy, Blxckie, Pcee, Madumane & Kabelo Sings)",
-      "url": "https://open.spotify.com/track/4QdFYz1hjkDVDTqAKmIdOx"
     }
   ],
   "unique_name": "AMAPIANO GROOVES",

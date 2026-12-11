@@ -4065,6 +4065,24 @@
     },
     {
       "album": {
+        "name": "Merry Christmas Baby",
+        "url": "https://open.spotify.com/album/0jbTULxjplLO5HKXJzyncX"
+      },
+      "artists": [
+        {
+          "name": "Corey Kent",
+          "url": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 222117,
+      "name": "Merry Christmas Baby",
+      "url": "https://open.spotify.com/track/0N9ogpfJroqYJ2Sxnw4yWT"
+    },
+    {
+      "album": {
         "name": "Christmas In My Dreams",
         "url": "https://open.spotify.com/album/5cjyMtgKnvsGQv731exAGK"
       },

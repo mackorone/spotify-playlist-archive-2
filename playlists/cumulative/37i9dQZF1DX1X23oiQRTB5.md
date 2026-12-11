@@ -2,9 +2,9 @@
 
 ### [PVNCHLNRS](https://open.spotify.com/playlist/37i9dQZF1DX1X23oiQRTB5)
 
-> Bouss au top de la première playlist de rap français.
+> SCH au top de la première playlist de rap français.
 
-508 songs - 1 day 1 hr 21 min
+510 songs - 1 day 1 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -186,12 +186,13 @@
 | [Full black](https://open.spotify.com/track/3GdWREHnpwt24gHOxqKbOo) | [Guy2bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [COCO JOJO](https://open.spotify.com/album/5xNkM6KOf8SQqeNOHTYlzD) | 2:29 | 2022-01-13 | 2022-07-29 |
 | [Full black](https://open.spotify.com/track/7DPQMoNUREqcRjlnbFh2cN) | [Guy2bezbar](https://open.spotify.com/artist/07h4CCFmlXkwx0g4PL5Uuh) | [COCO JOJO](https://open.spotify.com/album/2QZYxEoqTwj45Ajifa0hxg) | 2:29 | 2022-07-28 | 2022-08-24 |
 | [FUM22 NOCIVE](https://open.spotify.com/track/3v9eCrcYmTjYjy68TWHj5b) | [Green Montana](https://open.spotify.com/artist/0zhMujl1yB8pkB023Qm4Y2) | [MELANCHOLIA 999](https://open.spotify.com/album/0bybjX3wEDFCqYe65E9q1a) | 2:11 | 2022-01-06 | 2022-08-05 |
+| [Gandhi](https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi) | [Mous\-K](https://open.spotify.com/artist/3Gcn7eKPiTv6jwqoyIhVMO), [Lagui](https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4) | [Mode de vie](https://open.spotify.com/album/0y9ISqbbVCaDmSZF7KgPsL) | 2:43 | 2026-12-10 |  |
 | [GARS DU ZOO](https://open.spotify.com/track/2x4Tzd6KDGwiMraNGopTyf) | [UZI](https://open.spotify.com/artist/5U05AU34EcZ8pfohg2dicI) | [SUR LE CHEMIN \(Phase 2\)](https://open.spotify.com/album/5snjlu5BRcHa6UFsrmF14C) | 2:45 | 2024-04-04 | 2025-03-14 |
 | [Gasolina \(feat\. Ninho\)](https://open.spotify.com/track/6CyIkPh5mRkJg7T5xXynQ8) | [Hornet La Frappe](https://open.spotify.com/artist/1kwzW1IszUiq4Gs9BFesvW), [Ninho](https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH) | [Toujours nous\-mêmes](https://open.spotify.com/album/3LYMEkvKNcITfGChENpSbP) | 2:33 | 2022-01-06 | 2022-09-23 |
 | [Gasolina \(feat\. Rsko\)](https://open.spotify.com/track/6kwmp0U8M1tPvgPHqvbwsr) | [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh), [Rsko](https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44) | [Mélo](https://open.spotify.com/album/3YjNC4de1PEvhuyZjMyxJU) | 3:03 | 2022-06-02 | 2023-03-25 |
 | [GAUCHE DROITE](https://open.spotify.com/track/3g1CbQIhd6HeCg6bzy3jDB) | [Vald](https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js) | [GAUCHE DROITE](https://open.spotify.com/album/41IZhPYwPPIhejAcFiaIOW) | 3:25 | 2025-03-06 | 2025-04-04 |
 | [Gaza](https://open.spotify.com/track/2e6LkWTmEDqlUmODfIpZsb) | [Un jour de paix](https://open.spotify.com/artist/4ClHj8bEVJatxqxBqY7SHA), [PNL](https://open.spotify.com/artist/3NH8t45zOTqzlZgBvZRjvB) | [Gaza](https://open.spotify.com/album/2wP3iEGhtn0HkcCrX44GhP) | 4:33 | 2023-12-14 | 2024-02-09 |
-| [GDG](https://open.spotify.com/track/02QtmORyVRyo2uB34OjZYN) | [Booba](https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL) | [BLANCO NEMESIS](https://open.spotify.com/album/2r2FNHpDrYUD8A7j5yZvyo) | 2:27 | 2026-10-22 |  |
+| [GDG](https://open.spotify.com/track/02QtmORyVRyo2uB34OjZYN) | [Booba](https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL) | [BLANCO NEMESIS](https://open.spotify.com/album/2r2FNHpDrYUD8A7j5yZvyo) | 2:27 | 2026-10-22 | 2026-12-11 |
 | [Genkidama](https://open.spotify.com/track/1Jbim0t3F0TlAgBcza6tty) | [Niska](https://open.spotify.com/artist/7CUFPNi1TU8RowpnFRSsZV) | [Genkidama](https://open.spotify.com/album/3pzQi3OkoXi5xWgIcHmKfZ) | 3:04 | 2022-12-01 | 2023-06-30 |
 | [GMK](https://open.spotify.com/track/5yVEQgC0GuEvvEcv9D8NpG) | [WIXO & LA2S](https://open.spotify.com/artist/0VWHKHfSFwUhP0cuvVUfRN) | [GMK](https://open.spotify.com/album/5x8V9vBC8E2OzJqzdYZv7V) | 2:05 | 2026-01-29 | 2026-09-25 |
 | [GOGETA](https://open.spotify.com/track/7qyTPWGS7llsgSbwXDDW7e) | [Lacrim](https://open.spotify.com/artist/7DUTsWY3RBd64vh8UtgtYA), [Mister You](https://open.spotify.com/artist/74YbW6s8CZdaYLxJU9HeS7) | [GOGETA](https://open.spotify.com/album/2OTTq3fLrommVqcfGplayX) | 2:48 | 2023-06-08 | 2023-07-07 |
@@ -398,7 +399,7 @@
 | [PROBATION](https://open.spotify.com/track/0Qv6p0oRQqNZpQMqXcaI8F) | [Gazo](https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I) | [PROBATION](https://open.spotify.com/album/3vAsdkeQPgpdv8eibAAmVZ) | 3:39 | 2024-11-14 | 2025-03-28 |
 | [Prohibé](https://open.spotify.com/track/7oNYzT2f496mdWLzE4J7XK) | [Bello&Dallas](https://open.spotify.com/artist/2zW6nGPGBEaGNENvqaw9lo) | [Sarah B.](https://open.spotify.com/album/3aBWGrSwqmQwcEGpCvXXLu) | 3:07 | 2026-11-05 |  |
 | [PROMENADE](https://open.spotify.com/track/1eAGQPau3pwhVT7JLINSo5) | [La Rvfleuze](https://open.spotify.com/artist/6k9F0oaxCXxbdTFDTdZihN), [Koba LaD](https://open.spotify.com/artist/1q7T9rFQ2a2ukA1PU51fo3) | [Numéro d'écrou](https://open.spotify.com/album/5d0BjgEFwZpszVVLbAbDBf) | 2:43 | 2026-04-02 | 2026-06-26 |
-| [Précipices](https://open.spotify.com/track/1jRBZIoOhzuFUZOHzsCaHk) | [SCH](https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2) | [Précipices & Professionnels](https://open.spotify.com/album/3JVJPxQ3ayZi4zvXfXMBHE) | 1:41 | 2026-11-05 |  |
+| [Précipices](https://open.spotify.com/track/1jRBZIoOhzuFUZOHzsCaHk) | [SCH](https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2) | [Précipices & Professionnels](https://open.spotify.com/album/3JVJPxQ3ayZi4zvXfXMBHE) | 1:41 | 2026-11-05 | 2026-12-11 |
 | [Préjudice](https://open.spotify.com/track/4QNPtD5yF7sTwoE92n2sSg) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY) | [Préjudice](https://open.spotify.com/album/5v5g6wVemrFkJFJDe4S77V) | 2:01 | 2023-10-12 | 2023-11-03 |
 | [Pyramide](https://open.spotify.com/track/0y79GClHejq2TTQLaYFLUT) | [Werenoi](https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh), [Damso](https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie) | [Pyramide](https://open.spotify.com/album/2IO8Jize9ml8Gpj4HoJFaF) | 3:28 | 2024-02-15 | 2025-02-07 |
 | [Périph](https://open.spotify.com/track/0J8Ff1p7vpxBMLnZuAwAUb) | [PLK](https://open.spotify.com/artist/3DCWeG2J1fZeu0Oe6i5Q6m) | [Périph](https://open.spotify.com/album/4ImOyHSUym1ZFnmV3SKXDI) | 2:48 | 2023-12-21 | 2024-09-27 |
@@ -424,6 +425,7 @@
 | [Retour aux pyramides](https://open.spotify.com/track/6LN1NUnuny49b7tpNRDt43) | [UZI](https://open.spotify.com/artist/5U05AU34EcZ8pfohg2dicI) | [Retour aux pyramides](https://open.spotify.com/album/75Z8HLG5dKEvcmdueJ4vED) | 3:05 | 2026-02-12 | 2026-05-01 |
 | [RIEN D'EXCEPTIONNEL \- A COLORS SHOW](https://open.spotify.com/track/3BLfy4wMaa7qha4Of6Owdl) | [La Fève](https://open.spotify.com/artist/2sBKOwN0fSjx39VtL2WpjJ), [COLORS](https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM) | [RIEN D'EXCEPTIONNEL \- A COLORS SHOW](https://open.spotify.com/album/7iCAUOOPAX9AVsUlwwYvch) | 3:03 | 2026-10-01 | 2026-10-23 |
 | [RODEO DRIVE \(feat\. Hamza\)](https://open.spotify.com/track/2IiCeifwD1U5cvb5rgUh6g) | [Leto](https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY), [Hamza](https://open.spotify.com/artist/5gs4Sm2WQUkcGeikMcVHbh) | [RODEO DRIVE \(feat\. Hamza\)](https://open.spotify.com/album/7KJcR218DxsTSr2RpVgYTK) | 2:25 | 2025-02-13 | 2025-04-11 |
+| [Romanée\-Conti](https://open.spotify.com/track/4xoRewbqiYpq33SWfYGBN2) | [SCH](https://open.spotify.com/artist/2kXKa3aAFngGz2P4GjG5w2) | [Romanée\-Conti](https://open.spotify.com/album/38n7kPXqXKoiqY3fR5b1Im) | 2:36 | 2026-12-10 |  |
 | [Ronnie Kray](https://open.spotify.com/track/3v0SxUb7KgiR65hKRQW1ak) | [Landy](https://open.spotify.com/artist/2EFpb61Lpi0l5ldOiqbZkK), [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh) | [Ronnie Kray](https://open.spotify.com/album/4KgE0uYQDDCYEpWiL8eL5f) | 3:46 | 2026-04-02 | 2026-06-19 |
 | [Roule un autre \- A COLORS SHOW](https://open.spotify.com/track/7FKZix4pk2qf4SZVMOYich) | [Kerchak](https://open.spotify.com/artist/1nRbtbdYK51y71nVOxu332) | [Roule un autre \(A COLORS SHOW\)](https://open.spotify.com/album/0ddT6KMNHM7qXZQww6yZWx) | 2:56 | 2023-10-19 | 2024-02-02 |
 | [Roulette Russe](https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl) | [Lagui](https://open.spotify.com/artist/3TP2Ucsow6rW1s24aq9gb4) | [Roulette Russe](https://open.spotify.com/album/16YcNlsPPEW1GaGw6G8ou9) | 2:31 | 2026-12-03 |  |

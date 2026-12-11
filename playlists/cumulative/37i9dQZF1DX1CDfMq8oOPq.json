@@ -617,6 +617,32 @@
     },
     {
       "album": {
+        "name": "As Meninas da Minha Gangue",
+        "url": "https://open.spotify.com/album/15teUUGEK5MQXba3hhOm4S"
+      },
+      "artists": [
+        {
+          "name": "Yuli",
+          "url": "https://open.spotify.com/artist/0Qopxz7nRcHrKQF0on2HNR"
+        },
+        {
+          "name": "LYONS PROD.",
+          "url": "https://open.spotify.com/artist/1uYUCETagKA8ukZ1VFmXzr"
+        },
+        {
+          "name": "Greezy",
+          "url": "https://open.spotify.com/artist/3exY81LSlWqpL03GFPTEgB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137931,
+      "name": "As Meninas da Minha Gangue",
+      "url": "https://open.spotify.com/track/0RmEe88e9Ex2yYSYJ0QytA"
+    },
+    {
+      "album": {
         "name": "As Preta Primeiro",
         "url": "https://open.spotify.com/album/1HsXss4gvRvAJ79OcdkoZw"
       },
@@ -2991,6 +3017,36 @@
     },
     {
       "album": {
+        "name": "Eunice",
+        "url": "https://open.spotify.com/album/4ZwsuuI6g01ilMAdzJDhEy"
+      },
+      "artists": [
+        {
+          "name": "Avila Beatz",
+          "url": "https://open.spotify.com/artist/7xUdVOv7jgGkwdfMlvxaRf"
+        },
+        {
+          "name": "Laura Sette",
+          "url": "https://open.spotify.com/artist/0MAXbFqd77wekpgo1nNUYc"
+        },
+        {
+          "name": "Mylena Drague",
+          "url": "https://open.spotify.com/artist/1ODMXHrfQ2k5trZl4HqM4d"
+        },
+        {
+          "name": "Alta Rec",
+          "url": "https://open.spotify.com/artist/4S88NckzXHTMwvXw7kY0Ii"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164289,
+      "name": "FATOS",
+      "url": "https://open.spotify.com/track/3OBFt4K54SALQwVstPled0"
+    },
+    {
+      "album": {
         "name": "Faz Assim",
         "url": "https://open.spotify.com/album/1qmvJynSDGx7sHhH0JO6Gf"
       },
@@ -4106,7 +4162,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 140282,
       "name": "JOYSTICK",
       "url": "https://open.spotify.com/track/1vQrVAc9sHU6jlSqTB8CFV"
@@ -9214,7 +9270,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 129856,
       "name": "UHUM",
       "url": "https://open.spotify.com/track/0slzabiVhe9m7kFBbzsKHk"

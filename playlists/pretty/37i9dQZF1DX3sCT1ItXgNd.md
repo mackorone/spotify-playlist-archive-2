@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sCT1ItXgNd.md) - [plain]
 
 > Lo mejor del pop en español\. Foto: Martin Garrix, Aitana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 990,424 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 990,330 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3sCT1ItXgNd.md) - [plain]
 | 49 | [La Semana](https://open.spotify.com/track/4NMoJRudco3Fc2EO5DCtGe) | [ELENA ROSE](https://open.spotify.com/artist/0zO8yNnw5GQgutcIyXfGBY), [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B) | [La Semana](https://open.spotify.com/album/2vdBYs1jB7bAUC495Q1ZdO) | 3:30 |
 | 50 | [Si Tú Te Vas](https://open.spotify.com/track/3qh9SrScSV7wEzIccdECR8) | [Luis Cortés](https://open.spotify.com/artist/49wxwtIqjRKbj0d3eHDMRJ) | [Si Tú Te Vas](https://open.spotify.com/album/1jxKltNf8xeT9pb1NmX8CV) | 3:13 |
 
-Snapshot ID: `AAAAAEdEcVrUrT3oDxTbo9Z7+QXT78dY`
+Snapshot ID: `AAAAANadVas4I4Erzazx/Mkcu6+IS5Np`

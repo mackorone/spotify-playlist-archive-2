@@ -3104,7 +3104,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151200,
       "name": "Baghdad (feat. Kid Yugi)",
       "url": "https://open.spotify.com/track/2Q4mwPVCB1mtFDnH0R6YqH"
@@ -4076,7 +4076,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160594,
       "name": "BOMBE",
       "url": "https://open.spotify.com/track/6pnVB2KOEjuJi7Umwef0tj"
@@ -4996,7 +4996,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 116770,
       "name": "CALVAIRATE CALIFORNIA",
       "url": "https://open.spotify.com/track/0hiYUfLiO0aQYDDUtDj3TZ"
@@ -9687,6 +9687,28 @@
     },
     {
       "album": {
+        "name": "LIVIDI",
+        "url": "https://open.spotify.com/album/5RJs4L88hm2dwHHcQk2Gbg"
+      },
+      "artists": [
+        {
+          "name": "Nabi",
+          "url": "https://open.spotify.com/artist/5CqlDzj8DSqsklkXuTYfSd"
+        },
+        {
+          "name": "Massimo Pericolo",
+          "url": "https://open.spotify.com/artist/1El4YQA8oCXX7ynFSxRTFq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159157,
+      "name": "Formidabile (feat. Massimo Pericolo)",
+      "url": "https://open.spotify.com/track/2q4s2l8OS6bfVyq0kCQGgl"
+    },
+    {
+      "album": {
         "name": "NOSTALGIA (export)",
         "url": "https://open.spotify.com/album/7nrBxtq6TJ5xs3D9G0R7ue"
       },
@@ -10384,6 +10406,28 @@
       "duration_ms": 228000,
       "name": "Ginevra (feat. Geolier)",
       "url": "https://open.spotify.com/track/311m4sWQq8MZZROimkSGF7"
+    },
+    {
+      "album": {
+        "name": "Romance",
+        "url": "https://open.spotify.com/album/0I45TkRdBbaLzZaictRQ13"
+      },
+      "artists": [
+        {
+          "name": "Quest",
+          "url": "https://open.spotify.com/artist/6YcGvxHA0U5ILR7jN00ePw"
+        },
+        {
+          "name": "Tredici Pietro",
+          "url": "https://open.spotify.com/artist/0RENwV6Phsp2y8nnFJ54UC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186361,
+      "name": "gino paoli (feat. Tredici Pietro)",
+      "url": "https://open.spotify.com/track/2oblsDT5Mb9SMA5EOEJFBz"
     },
     {
       "album": {
@@ -12443,6 +12487,32 @@
     },
     {
       "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "18K",
+          "url": "https://open.spotify.com/artist/5PVCzkHVhVLRLadPdJUdXB"
+        },
+        {
+          "name": "Macello",
+          "url": "https://open.spotify.com/artist/3DzlFEEKyk4jj7FuYnJSZZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152093,
+      "name": "K & W (feat. 18K, Macello)",
+      "url": "https://open.spotify.com/track/6fy4eT1aETv4DXppKuGxrw"
+    },
+    {
+      "album": {
         "name": "Eclissi",
         "url": "https://open.spotify.com/album/0VliboIrLzdC2Qgjdm5V4S"
       },
@@ -12901,6 +12971,28 @@
     },
     {
       "album": {
+        "name": "LA CURA (con Salmo)",
+        "url": "https://open.spotify.com/album/5aQT9mSDBsk7Pu3FbzrZ53"
+      },
+      "artists": [
+        {
+          "name": "Pitta",
+          "url": "https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT"
+        },
+        {
+          "name": "Salmo",
+          "url": "https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194653,
+      "name": "LA CURA (con Salmo)",
+      "url": "https://open.spotify.com/track/3Hdjfw2BGiS7TfrZ2KJSfI"
+    },
+    {
+      "album": {
         "name": "PROVINCIALE",
         "url": "https://open.spotify.com/album/3neHYsGA6MSGSahkig6gCq"
       },
@@ -13132,7 +13224,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 133040,
       "name": "LA SCOPO CO O' SGUARDO",
       "url": "https://open.spotify.com/track/2B9ffQfsIVfYgQ53vRaCdM"
@@ -14102,6 +14194,32 @@
       "duration_ms": 173907,
       "name": "Lucifero",
       "url": "https://open.spotify.com/track/49wZe6prFOo9iSHwsUXrLO"
+    },
+    {
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Madame",
+          "url": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3"
+        },
+        {
+          "name": "Ele A",
+          "url": "https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182066,
+      "name": "LUCKY BOY (feat. Madame, Ele A)",
+      "url": "https://open.spotify.com/track/5nRXcawnaN7zniqZXqfIl0"
     },
     {
       "album": {
@@ -16512,7 +16630,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 207084,
       "name": "NEON - Le Ali (feat. Elisa)",
       "url": "https://open.spotify.com/track/76cEI7LczlKZ1yLAHIoPBJ"
@@ -20276,7 +20394,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 188400,
       "name": "Pookie (feat. Capo Plaza) - Remix",
       "url": "https://open.spotify.com/track/1MtmXPxXP4ntSjfF5xnOyM"
@@ -21716,7 +21834,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165424,
       "name": "Ride Or Die (feat. Artie 5ive)",
       "url": "https://open.spotify.com/track/6CvTAXrT11Og63lcSXz6k0"
@@ -21798,6 +21916,28 @@
       "duration_ms": 218507,
       "name": "Rimango free (feat. Tony Effe)",
       "url": "https://open.spotify.com/track/6wLIy4qWNlG3RN3jhMDaky"
+    },
+    {
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Geolier",
+          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209361,
+      "name": "RIONE (feat. Geolier)",
+      "url": "https://open.spotify.com/track/00GbL4UEayvTmuRviSuQ2h"
     },
     {
       "album": {
@@ -24179,6 +24319,24 @@
     },
     {
       "album": {
+        "name": "STFU",
+        "url": "https://open.spotify.com/album/4Ra8YBieZPgDr8PXISEvOF"
+      },
+      "artists": [
+        {
+          "name": "Marte",
+          "url": "https://open.spotify.com/artist/3IWdXZamAg5bhIa0KyRBNb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115000,
+      "name": "STFU",
+      "url": "https://open.spotify.com/track/7fVoVUUm3ybDGJKV7j1oV5"
+    },
+    {
+      "album": {
         "name": "STORIA DI UN ARTISTA",
         "url": "https://open.spotify.com/album/6R39mixnnBezeTM7O2wxwe"
       },
@@ -26176,6 +26334,28 @@
       "duration_ms": 169980,
       "name": "USHUA\u00cfA",
       "url": "https://open.spotify.com/track/3h4Ti5e9Hlqhm8OGJw56Xr"
+    },
+    {
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Glocky",
+          "url": "https://open.spotify.com/artist/6frLp49xcNeQN6QYYrbSw7"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125493,
+      "name": "UZI (feat. Glocky)",
+      "url": "https://open.spotify.com/track/5LomumiRKKSCMvzAp0dW3m"
     },
     {
       "album": {

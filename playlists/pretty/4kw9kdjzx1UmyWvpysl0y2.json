@@ -1,13 +1,29 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121773,
+  "num_followers": 121756,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV+TRmxJ8xGGwCNSi/q2Ltg64qTwbX",
+  "snapshot_id": "AAAV+4x9018lKz+rYxVh9A5TvljYi4Im",
   "tracks": [
+    {
+      "added_at": "2026-12-10 15:44:46",
+      "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/7HtsTshiBconrhTZi4vt0I"
+      },
+      "artists": [
+        {
+          "name": "Dillon Francis",
+          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
+        }
+      ],
+      "duration_ms": 150400,
+      "name": "Breaking My Heart",
+      "url": "https://open.spotify.com/track/7s6UogyQ8HI3GccollWxvO"
+    },
     {
       "added_at": "2026-12-09 18:23:54",
       "album": {
@@ -127,6 +143,26 @@
       "duration_ms": 165942,
       "name": "Dancin",
       "url": "https://open.spotify.com/track/4LV43oE1J7UHLV6K2O5VNa"
+    },
+    {
+      "added_at": "2026-12-10 21:29:01",
+      "album": {
+        "name": "World Gone Quiet",
+        "url": "https://open.spotify.com/album/5uPkVGc7dXHOXfi6b72lT5"
+      },
+      "artists": [
+        {
+          "name": "Macon",
+          "url": "https://open.spotify.com/artist/2Tubog1fy1Lw5OXVFOpgfJ"
+        },
+        {
+          "name": "Angie Robba",
+          "url": "https://open.spotify.com/artist/73NJzy1M0iOKvQkIL1qSW4"
+        }
+      ],
+      "duration_ms": 319465,
+      "name": "World Gone Quiet",
+      "url": "https://open.spotify.com/track/2wuhC4v9LZRSqL4YqKNjpo"
     },
     {
       "added_at": "2026-11-26 14:27:57",

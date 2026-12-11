@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain]
 
 > Vibe out with Epic's latest releases here\. Cover: Molly Santana
 
-[Epic Records](https://open.spotify.com/user/epicrecords) - 7,614 likes - 55 songs - 2 hr 50 min
+[Epic Records](https://open.spotify.com/user/epicrecords) - 7,613 likes - 55 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ pretty - [cumulative](/playlists/cumulative/7wCNxGSjlhWAooeoqthbpT.md) - [plain]
 | 43 | [Milk N Cookies \(feat\. Lucky Daye\)](https://open.spotify.com/track/4wsohe3GFboFcatv1BpHnr) | [Coi Leray](https://open.spotify.com/artist/6AMd49uBDJfhf30Ak2QR5s), [Lucky Daye](https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J) | [Epic Presents: Holiday Radio](https://open.spotify.com/album/03OvaEcbxKneHjyFbYc54k) | 2:40 |
 | 44 | [CHANEL](https://open.spotify.com/track/4Q7QOaKlr9qGTYkdNqgWxk) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [A\*POP](https://open.spotify.com/album/09JgaY8X1pjMhllG2HSdiF) | 3:08 |
 | 45 | [Baby Blue](https://open.spotify.com/track/4qMTQM4BzpXCUUZnI9rUnG) | [Mai Anna](https://open.spotify.com/artist/2fTXlJF6M8NKBXu5FBWdDT) | [Baby Blue](https://open.spotify.com/album/7uSGajdgpb9gFIbrZD5kMd) | 4:22 |
-| 46 | [Dead End](https://open.spotify.com/track/6B8PyHZDCtIz6P26h02OAt) | [Quail P](https://open.spotify.com/artist/6kOrV7zImC5ky0SwYzfqA3) | [MACCLENNY](https://open.spotify.com/album/7AqVK0l4H4SsDHmIHG9tcp) | 2:51 |
+| 46 | [Dead End](https://open.spotify.com/track/6B8PyHZDCtIz6P26h02OAt) | [Quail](https://open.spotify.com/artist/45nGq6AOGnVJrnaTeNiaMU) | [MACCLENNY](https://open.spotify.com/album/7AqVK0l4H4SsDHmIHG9tcp) | 2:51 |
 | 47 | [Always On My Mind \(feat\. Sis\) \- Cover](https://open.spotify.com/track/0CWRc5di0wCAp10jrEw2Uy) | [Jawan](https://open.spotify.com/artist/1zWtqUs1JpL98hWc6B8DtA), [Sis](https://open.spotify.com/artist/3mElyLScUEWPOWsViCwVyD) | [Fresher Than Us](https://open.spotify.com/album/3OxxAVYQx7euAuwGrH1iwX) | 5:10 |
 | 48 | [KEROSENE](https://open.spotify.com/track/3ogyVq9HCQ3vE31UFFnDdI) | [SPINALL](https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP), [Young Jonn](https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI) | [ÈKÓ GROOVE](https://open.spotify.com/album/2F8tF7YFS8ZJCJ57x9Xi8z) | 2:38 |
 | 49 | [Arm Candy](https://open.spotify.com/track/608GtKp5XtFQOwmxv3pYHx) | [H3RIZON](https://open.spotify.com/artist/3ZaZApU5I9vSUHzOoUlp0D) | [Arm Candy](https://open.spotify.com/album/1Az6vDbU2UIdD7FGgIwIm0) | 2:37 |

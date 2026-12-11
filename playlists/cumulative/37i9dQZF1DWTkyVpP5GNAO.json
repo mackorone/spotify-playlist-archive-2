@@ -2196,7 +2196,7 @@
       ],
       "date_added": "2025-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 434035,
       "name": "En Tu Nombre",
       "url": "https://open.spotify.com/track/7plucZK8XQbeXEWu6t9FGl"
@@ -2952,6 +2952,24 @@
       "duration_ms": 309263,
       "name": "Hasta poder ver",
       "url": "https://open.spotify.com/track/3MH2bwGyeqHBAefP8UDj6x"
+    },
+    {
+      "album": {
+        "name": "Presencia (Live)",
+        "url": "https://open.spotify.com/album/7DrfZUMfsO93ZEkkDUcst9"
+      },
+      "artists": [
+        {
+          "name": "Averly Morillo",
+          "url": "https://open.spotify.com/artist/40oCnQkoBkpfTohVnTf40S"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 590000,
+      "name": "Hay Poder (YESHUA) - Live",
+      "url": "https://open.spotify.com/track/1jo50vx1lwREBCoCKzzMvG"
     },
     {
       "album": {
@@ -6675,6 +6693,36 @@
     },
     {
       "album": {
+        "name": "Si vuelvo a perderme (Live)",
+        "url": "https://open.spotify.com/album/7f1VOagPhIhVTPosjX8dmq"
+      },
+      "artists": [
+        {
+          "name": "PRISMA M\u00e1s Vida",
+          "url": "https://open.spotify.com/artist/2UHFb8SvTwloYRgoPz8umM"
+        },
+        {
+          "name": "Waleska Morales",
+          "url": "https://open.spotify.com/artist/6C0t2XuoPExvGxcVfo7aHc"
+        },
+        {
+          "name": "Jared Spyker",
+          "url": "https://open.spotify.com/artist/0bW5tLziQ59hA9iN0D8pnd"
+        },
+        {
+          "name": "Adeliz Spyker",
+          "url": "https://open.spotify.com/artist/6DC7chZwDQay07EhXaQslH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 407087,
+      "name": "Si vuelvo a perderme - Live",
+      "url": "https://open.spotify.com/track/3tBsVowlQSETg3G8iIHmc0"
+    },
+    {
+      "album": {
         "name": "KINTSUGI",
         "url": "https://open.spotify.com/album/47J2ZFBFAynjWuc7vrFBZo"
       },
@@ -7062,7 +7110,7 @@
       ],
       "date_added": "2026-03-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 325088,
       "name": "Te Coronamos",
       "url": "https://open.spotify.com/track/6Ft5wueAtrPghqk7P0YrOt"

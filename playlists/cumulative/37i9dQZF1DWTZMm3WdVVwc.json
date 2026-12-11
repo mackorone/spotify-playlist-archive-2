@@ -2732,7 +2732,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 260100,
       "name": "WHITE BREATH feat. Shunsk\u00e9 G & The Peas",
       "url": "https://open.spotify.com/track/7fT1j8h1tdqRgq7JzDwv1o"
@@ -3060,7 +3060,7 @@
       ],
       "date_added": "2025-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 188000,
       "name": "Won't You Call My Name?",
       "url": "https://open.spotify.com/track/7KVUvkuNDMIK1ZFHI7Aafv"
@@ -3620,7 +3620,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 236800,
       "name": "\u30ab\u30a4\u30ed",
       "url": "https://open.spotify.com/track/3kwFtrDSsHKbWlgQGyO6W7"
@@ -4399,6 +4399,24 @@
     },
     {
       "album": {
+        "name": "\u51ac\u7389",
+        "url": "https://open.spotify.com/album/3mjIwFazXedQ1CAfnNyMzB"
+      },
+      "artists": [
+        {
+          "name": "Yuta Orisaka",
+          "url": "https://open.spotify.com/artist/27ZpqmpHDgVgmAcBULfzTH"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215082,
+      "name": "\u51ac\u304c\u308c",
+      "url": "https://open.spotify.com/track/67pPUg8YlFftM613bEAVFo"
+    },
+    {
+      "album": {
         "name": "Dear Winter",
         "url": "https://open.spotify.com/album/3Dwexyvt9gJ5DWLbq6xyhW"
       },
@@ -4951,6 +4969,24 @@
     },
     {
       "album": {
+        "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
+        "url": "https://open.spotify.com/album/3bzlDdQf4zJoyIzrDOj37e"
+      },
+      "artists": [
+        {
+          "name": "DEAN FUJIOKA",
+          "url": "https://open.spotify.com/artist/59m6Auk4r76d16XDpOznCY"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243693,
+      "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
+      "url": "https://open.spotify.com/track/1TLlxqCFCXqt1rCDmHLgQI"
+    },
+    {
+      "album": {
         "name": "BEST SELECTION \"blanc\"",
         "url": "https://open.spotify.com/album/0Khac0cUceNl2y1ia11aqd"
       },
@@ -5164,6 +5200,24 @@
       "duration_ms": 190553,
       "name": "\u706b\u9b45\u87f2",
       "url": "https://open.spotify.com/track/2QYVqelaqQXKBSlZyFqqkU"
+    },
+    {
+      "album": {
+        "name": "\u706f\u308a",
+        "url": "https://open.spotify.com/album/6LBw7KhzOp2396KzaQHLyH"
+      },
+      "artists": [
+        {
+          "name": "FUNKY MONKEY B\u039bBY'S",
+          "url": "https://open.spotify.com/artist/2w4WfstEu2xDTe7y0vLhN9"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257760,
+      "name": "\u706f\u308a",
+      "url": "https://open.spotify.com/track/4hGlajUUcCFKxoJaFdeASL"
     },
     {
       "album": {

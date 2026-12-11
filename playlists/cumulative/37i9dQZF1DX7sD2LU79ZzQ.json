@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-01-20",
-  "description": "Lagu-lagu terkini yang sedang beranjak menjadi hit. Cover: kira",
+  "description": "Lagu-lagu terkini yang sedang beranjak menjadi hit. Cover: Rio Lashkart ",
   "name": "Naik Daun",
   "tracks": [
     {
@@ -1459,6 +1459,32 @@
     },
     {
       "album": {
+        "name": "Aku Yang Lebih Dulu",
+        "url": "https://open.spotify.com/album/53Ze7H0ZXrBroaYjOkc5Nt"
+      },
+      "artists": [
+        {
+          "name": "Dudy Oris",
+          "url": "https://open.spotify.com/artist/6YPfs6tdZXvnlzgZNU3SYT"
+        },
+        {
+          "name": "Pika Iskandar",
+          "url": "https://open.spotify.com/artist/3ZYWF9zaonB6IQ7KuOneIo"
+        },
+        {
+          "name": "ARDHITIO",
+          "url": "https://open.spotify.com/artist/2zOuTsIUlWngXiShXxqzRk"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185000,
+      "name": "Aku Yang Lebih Dulu",
+      "url": "https://open.spotify.com/track/10MCde3CjDfo21RhFIw9jn"
+    },
+    {
+      "album": {
         "name": "Aku, Dirimu, Dirinya",
         "url": "https://open.spotify.com/album/5uemqdxty92kE3JgB5MiAX"
       },
@@ -2042,7 +2068,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210080,
       "name": "Another Lesson",
       "url": "https://open.spotify.com/track/3zAgalfTCtmBuLaVFNfRx7"
@@ -4891,6 +4917,24 @@
     },
     {
       "album": {
+        "name": "Berserah",
+        "url": "https://open.spotify.com/album/3tGVm3iGvI1snzSKpJRkbT"
+      },
+      "artists": [
+        {
+          "name": "Dhyo Haw",
+          "url": "https://open.spotify.com/artist/2E41eUjiy7zLMmGReoBrww"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "Berserah",
+      "url": "https://open.spotify.com/track/7e9RwGQp2aJRTO050l8rvd"
+    },
+    {
+      "album": {
         "name": "Bersyukurlah",
         "url": "https://open.spotify.com/album/7ItGKIFUk7GPdSFy6bvGWZ"
       },
@@ -5094,7 +5138,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 201891,
       "name": "Biar begini, sampai ku sembuh sendiri",
       "url": "https://open.spotify.com/track/0k8298KlURNbSezZympWsB"
@@ -5296,7 +5340,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 228951,
       "name": "Bingung",
       "url": "https://open.spotify.com/track/3pYQtXUacsV3D0ZQDutYX2"
@@ -5926,7 +5970,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 285182,
       "name": "Bukan Kendalimu",
       "url": "https://open.spotify.com/track/0Ix6FtbIwpVxsHdp0WjKLH"
@@ -8176,7 +8220,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153545,
       "name": "Dear Me",
       "url": "https://open.spotify.com/track/4qARWuBuG1bIIWTA00NjUM"
@@ -9303,6 +9347,24 @@
     },
     {
       "album": {
+        "name": "Dunia Boleh Nanti",
+        "url": "https://open.spotify.com/album/6WWkKUUn4JXcGT4jb1wEWr"
+      },
+      "artists": [
+        {
+          "name": "Rio Lahskart",
+          "url": "https://open.spotify.com/artist/6yfTEQrgBQZCBETSWbGdfZ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211879,
+      "name": "Dunia Boleh Nanti",
+      "url": "https://open.spotify.com/track/1HW3XaLd54vUL9D9G1n1g9"
+    },
+    {
+      "album": {
         "name": "BORDER ROOM",
         "url": "https://open.spotify.com/album/6dIwYCSul7keEQ6pd1q83Y"
       },
@@ -9996,6 +10058,24 @@
       "duration_ms": 311556,
       "name": "Flamboyanku",
       "url": "https://open.spotify.com/track/7bR0JE6Vo5GxHUUZDUlY1r"
+    },
+    {
+      "album": {
+        "name": "Fling",
+        "url": "https://open.spotify.com/album/4UomemsaS5wkgOsBIliEoA"
+      },
+      "artists": [
+        {
+          "name": "Inara",
+          "url": "https://open.spotify.com/artist/1qcKOcPdWe0cxQn9ZXCefL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225394,
+      "name": "Fling",
+      "url": "https://open.spotify.com/track/1GRHF7jawTvXOxL8E6uFJ2"
     },
     {
       "album": {
@@ -12642,7 +12722,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 174241,
       "name": "Ini Bukan Cinta",
       "url": "https://open.spotify.com/track/3KFi5afCTz6clzLXK7noue"
@@ -12744,6 +12824,24 @@
       "duration_ms": 270029,
       "name": "Inilah Aku",
       "url": "https://open.spotify.com/track/1oIpWiJzhBLBEXEkmjPdvZ"
+    },
+    {
+      "album": {
+        "name": "Insane Lately",
+        "url": "https://open.spotify.com/album/6dePZ3dybBpwMBqDFEiTZG"
+      },
+      "artists": [
+        {
+          "name": "CHI",
+          "url": "https://open.spotify.com/artist/2cqWtfVp7U5xnm7qLnoFcw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205349,
+      "name": "Insane Lately",
+      "url": "https://open.spotify.com/track/0QgEsarlBi1lGVdQNbdWS3"
     },
     {
       "album": {
@@ -13200,7 +13298,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 213170,
       "name": "Jaga Hati Hati - Hati",
       "url": "https://open.spotify.com/track/32fuYy3iVVfsetC5H5STw4"
@@ -13670,7 +13768,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 238378,
       "name": "Janji Lamis",
       "url": "https://open.spotify.com/track/0UDwOAQN3vEZN2Y5z7lsGP"
@@ -13818,7 +13916,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 217310,
       "name": "Jatuh Di Nona",
       "url": "https://open.spotify.com/track/60oaWx7mNvJrZPdHBvlDjR"
@@ -13894,6 +13992,24 @@
       "duration_ms": 201048,
       "name": "Jatuh Sejatuh - Jatuhnya",
       "url": "https://open.spotify.com/track/1tibSQyyS5FRcW70OZXWrQ"
+    },
+    {
+      "album": {
+        "name": "Rupa",
+        "url": "https://open.spotify.com/album/2HcVahCCYNuQfK54YU2FE5"
+      },
+      "artists": [
+        {
+          "name": "Mario G klau",
+          "url": "https://open.spotify.com/artist/17d3zotBDOZtuWnZPxTf8v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285882,
+      "name": "Jauh Sendiri",
+      "url": "https://open.spotify.com/track/04asKgcH9r6bMGeKAoZpnl"
     },
     {
       "album": {
@@ -15926,7 +16042,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182389,
       "name": "Ketahuan Sedunia",
       "url": "https://open.spotify.com/track/3uZEIOA3ud7LsHvI14povo"
@@ -17946,7 +18062,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 232297,
       "name": "LIGUE",
       "url": "https://open.spotify.com/track/79g2RMzZhnqprH1rzLrbpw"
@@ -18388,6 +18504,24 @@
       "duration_ms": 158263,
       "name": "Love Forever - English Version",
       "url": "https://open.spotify.com/track/0ccTjWhYWf7OkIuKluhyZb"
+    },
+    {
+      "album": {
+        "name": "Love Halfway",
+        "url": "https://open.spotify.com/album/6cUIN0ZLDY9N0NVYKYUsPU"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Nadya",
+          "url": "https://open.spotify.com/artist/3riJuqytC4fjg5RFkYGT4O"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "Love Halfway",
+      "url": "https://open.spotify.com/track/1gHT4Sb4AiPOlRzwkLK9Bx"
     },
     {
       "album": {
@@ -20840,6 +20974,28 @@
       "duration_ms": 237695,
       "name": "Menunggu",
       "url": "https://open.spotify.com/track/3ieJ6cvnM29I5EWIUR8OOD"
+    },
+    {
+      "album": {
+        "name": "Menunggu",
+        "url": "https://open.spotify.com/album/0IB7FjQZixKG9RNayj5bc9"
+      },
+      "artists": [
+        {
+          "name": "KELJO",
+          "url": "https://open.spotify.com/artist/7Ccgqcrw1xLU7Qm5scSj0o"
+        },
+        {
+          "name": "Trisouls",
+          "url": "https://open.spotify.com/artist/7j52x6PnBrgfJxP8ovSXMw"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253642,
+      "name": "Menunggu",
+      "url": "https://open.spotify.com/track/2q51QiQU5jqQxgoVQJOCov"
     },
     {
       "album": {
@@ -25496,7 +25652,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 322134,
       "name": "Riak Riuh Realitas",
       "url": "https://open.spotify.com/track/3jp7a7yoMzEh1YRzTM4CL6"
@@ -26826,6 +26982,24 @@
       "duration_ms": 251849,
       "name": "Sampai Bertemu Lagi",
       "url": "https://open.spotify.com/track/0nXp170HMJr7a5Zj1uU5As"
+    },
+    {
+      "album": {
+        "name": "Sampai Bertemu Lagi",
+        "url": "https://open.spotify.com/album/6RyXR9KB9nyCRrbp2GVzXP"
+      },
+      "artists": [
+        {
+          "name": "The Rain",
+          "url": "https://open.spotify.com/artist/76FV2FPEhMQj3GZPIkAJP2"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195848,
+      "name": "Sampai Bertemu Lagi",
+      "url": "https://open.spotify.com/track/52huKXNm42Pr30mxAxhHqU"
     },
     {
       "album": {
@@ -29038,7 +29212,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-06-12",
+      "date_removed": null,
       "duration_ms": 274565,
       "name": "Senandung Harapan",
       "url": "https://open.spotify.com/track/6IEpHWrwg0afF4Z1xeLxj6"
@@ -30944,7 +31118,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 197844,
       "name": "Spell",
       "url": "https://open.spotify.com/track/4vLqEJvvlhQ5pjhqM7sSGw"
@@ -33739,6 +33913,28 @@
     },
     {
       "album": {
+        "name": "Terapung",
+        "url": "https://open.spotify.com/album/6Mbb0PF41SkHkmcl0am1B4"
+      },
+      "artists": [
+        {
+          "name": "Nadia Dari",
+          "url": "https://open.spotify.com/artist/39PHqmCWqcD0Tup3xFe8rP"
+        },
+        {
+          "name": "Kanda Brothers",
+          "url": "https://open.spotify.com/artist/75EXKGhQM3NztBpUmv4Vf0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205102,
+      "name": "Terapung",
+      "url": "https://open.spotify.com/track/0g3nuug3U4KWV91t7b3XXb"
+    },
+    {
+      "album": {
         "name": "Terbaik",
         "url": "https://open.spotify.com/album/6za6C9lT3O7eixKkcxAudM"
       },
@@ -34524,6 +34720,24 @@
       "duration_ms": 256156,
       "name": "Tetap Bukan Kamu (feat. Rony Parulian)",
       "url": "https://open.spotify.com/track/0taGkMseEIkIZ3noyFFfZA"
+    },
+    {
+      "album": {
+        "name": "Titik Pulang",
+        "url": "https://open.spotify.com/album/6bqSd8j1iYH1PBfFoHyYVj"
+      },
+      "artists": [
+        {
+          "name": "Budi Doremi",
+          "url": "https://open.spotify.com/artist/6Ifk2cbxyVzT41jLexYCas"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220470,
+      "name": "Tetap Diriku",
+      "url": "https://open.spotify.com/track/1mdumRIPSS35SZ462C5szQ"
     },
     {
       "album": {

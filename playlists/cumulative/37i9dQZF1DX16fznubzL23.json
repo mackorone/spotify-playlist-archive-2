@@ -1078,7 +1078,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158570,
       "name": "Cold",
       "url": "https://open.spotify.com/track/5IjHHWhcFZ06ujXySPLa9h"
@@ -1136,7 +1136,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155292,
       "name": "Come Back Home",
       "url": "https://open.spotify.com/track/2nLcTaVmWRxVC6iNxTTKMH"
@@ -5027,6 +5027,24 @@
     },
     {
       "album": {
+        "name": "HBK",
+        "url": "https://open.spotify.com/album/0b66mplmDXBoOsmFLVEaq6"
+      },
+      "artists": [
+        {
+          "name": "Gabzy",
+          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173743,
+      "name": "Risk Assessment",
+      "url": "https://open.spotify.com/track/6wPtAa1cum2KSj6Xfx8Vkl"
+    },
+    {
+      "album": {
         "name": "Routine Lover",
         "url": "https://open.spotify.com/album/1WvNXlLpJ8G40axBVvicUj"
       },
@@ -5446,6 +5464,24 @@
       "duration_ms": 133560,
       "name": "Stranger",
       "url": "https://open.spotify.com/track/5RCJ9b4Qw6mayhWRDwAjrZ"
+    },
+    {
+      "album": {
+        "name": "Streets",
+        "url": "https://open.spotify.com/album/16Mon1MOi3S0oHV0vY2sso"
+      },
+      "artists": [
+        {
+          "name": "Gabzy",
+          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151197,
+      "name": "Streets",
+      "url": "https://open.spotify.com/track/0tstERDWBAEap6x1jxPxj8"
     },
     {
       "album": {

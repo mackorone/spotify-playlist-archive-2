@@ -365,6 +365,24 @@
     },
     {
       "album": {
+        "name": "When December Comes",
+        "url": "https://open.spotify.com/album/2sTEniHwZIyXGsCf7PlOg2"
+      },
+      "artists": [
+        {
+          "name": "Jerome Louis",
+          "url": "https://open.spotify.com/artist/0PZxdzq1JhF2EQDjtvO5uJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 90224,
+      "name": "He is Born the Divine Christ Child",
+      "url": "https://open.spotify.com/track/3pOCUWLhZNsBCOvUsWitdE"
+    },
+    {
+      "album": {
         "name": "Here Comes Santa",
         "url": "https://open.spotify.com/album/6ZLd0vpnu2UBLUN7gGUeQk"
       },

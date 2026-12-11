@@ -6596,7 +6596,7 @@
       ],
       "date_added": "2022-08-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 148315,
       "name": "I'll Be There",
       "url": "https://open.spotify.com/track/4Iu8WjkHCEoN0iFOmbiKPq"
@@ -14432,6 +14432,28 @@
       "duration_ms": 161944,
       "name": "The Best Days (feat. Tabitha)",
       "url": "https://open.spotify.com/track/140XpWSdJ0jZEbLj9iVnPA"
+    },
+    {
+      "album": {
+        "name": "The Boss",
+        "url": "https://open.spotify.com/album/4YTxGOO0Ux9qsXyItVYvFM"
+      },
+      "artists": [
+        {
+          "name": "Elvis Guetta",
+          "url": "https://open.spotify.com/artist/0Za57mr3TqBK6xKRiTXfIO"
+        },
+        {
+          "name": "James Brown",
+          "url": "https://open.spotify.com/artist/7GaxyUddsPok8BuhxN6OUW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196904,
+      "name": "The Boss",
+      "url": "https://open.spotify.com/track/7ddHFLYNHcDpNlLsiNCTwB"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlWpJblBvap.md) - [plain]
 
 > All of your recent Worship hits in one place!  Cover: SEU Worship
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,173,663 likes - 50 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,173,949 likes - 50 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVlWpJblBvap.md) - [plain]
 | 49 | [You Keep Hope Alive](https://open.spotify.com/track/6Q997Jj1Z9yfmJV9248a2o) | [Mandisa](https://open.spotify.com/artist/0YPElKYjOD1sofFCtLdYj3), [Jon Reddick](https://open.spotify.com/artist/7H0gjeKVq6IPXcAUZzzhD2) | [You Keep Hope Alive](https://open.spotify.com/album/1YEaHpw2muenEoVqQ4Wblp) | 4:11 |
 | 50 | [Look What God Has Done \- Live](https://open.spotify.com/track/1a5ZUohQyPCZ99qSdr8hBL) | [Corey Voss](https://open.spotify.com/artist/1eqQW3Oj7MHXK05b8O5RHa), [Madison Street Worship](https://open.spotify.com/artist/5nLMpemYPN9MZMgpEqiv53), [Harley Rowell](https://open.spotify.com/artist/5OhHnCKkkRB39Qhh8JRyPB) | [Look What God Has Done](https://open.spotify.com/album/7eOYGeQDyPKRbiizEkGObi) | 4:04 |
 
-Snapshot ID: `AAAAACgb/QOezaqBHdjYgfEBkivUhT11`
+Snapshot ID: `AAAAADXzPAz2NuoPdgbUu9vPcU9HIbFq`

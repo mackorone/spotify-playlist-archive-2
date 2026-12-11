@@ -3817,6 +3817,24 @@
     },
     {
       "album": {
+        "name": "Little Things (Christmas Version)",
+        "url": "https://open.spotify.com/album/1xgrOPCsbFYPrC7nlag1un"
+      },
+      "artists": [
+        {
+          "name": "Adri\u00e1n Berenguer",
+          "url": "https://open.spotify.com/artist/7rIUiy8qJEFQ5oooWdnhQv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191606,
+      "name": "Little Things - Christmas Version",
+      "url": "https://open.spotify.com/track/3QF0ZSv0xz3V5eiPbz3Czq"
+    },
+    {
+      "album": {
         "name": "The Wonder of Christmas",
         "url": "https://open.spotify.com/album/31FdebdWzsv9oGTkgIEMJP"
       },

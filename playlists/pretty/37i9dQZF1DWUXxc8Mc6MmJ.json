@@ -1,12 +1,12 @@
 {
   "description": "Relive your favourite K-Drama moments with these classic soundtracks. (\uadf8 \uc2dc\uc808 \uadf8 \ub54c\uc758 \uac10\uc131\uc774 \ub2f4\uaca8 \uc788\ub294 OST \uba85\uace1\ub4e4\uc744 \ub9cc\ub098\ubcf4\uc138\uc694.)",
-  "num_followers": 1100289,
+  "num_followers": 1100474,
   "original_name": "Best of Korean OSTs (OST \uba85\uace1 \ubca0\uc2a4\ud2b8)",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFiZ1DfH4+eo0T5PYSoZLqJ1bm3n",
+  "snapshot_id": "AAAAAI45wTDKMirvoDMDEyAOIOvLmUq/",
   "tracks": [
     {
       "added_at": "2024-10-10 07:07:00",
@@ -519,22 +519,6 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "Twenty-Five Twenty-One OST Part 3",
-        "url": "https://open.spotify.com/album/3KKlnC97LdYrHuOvolb8GP"
-      },
-      "artists": [
-        {
-          "name": "BIBI",
-          "url": "https://open.spotify.com/artist/6UbmqUEgjLA6jAcXwbM1Z9"
-        }
-      ],
-      "duration_ms": 214851,
-      "name": "Very, Slowly",
-      "url": "https://open.spotify.com/track/7GkHIsnziYgk6j1lx2TK6H"
-    },
-    {
-      "added_at": "2024-10-10 07:07:00",
-      "album": {
         "name": "Lovely Runner, Pt. 1 (Original Soundtrack)",
         "url": "https://open.spotify.com/album/0yaxMWGvOI7jSirSsKQj37"
       },
@@ -547,6 +531,22 @@
       "duration_ms": 214681,
       "name": "Run Run",
       "url": "https://open.spotify.com/track/5EBtIi8j2ARUCwxzB5gc82"
+    },
+    {
+      "added_at": "2024-10-10 07:07:00",
+      "album": {
+        "name": "Twenty-Five Twenty-One OST Part 3",
+        "url": "https://open.spotify.com/album/3KKlnC97LdYrHuOvolb8GP"
+      },
+      "artists": [
+        {
+          "name": "BIBI",
+          "url": "https://open.spotify.com/artist/6UbmqUEgjLA6jAcXwbM1Z9"
+        }
+      ],
+      "duration_ms": 214851,
+      "name": "Very, Slowly",
+      "url": "https://open.spotify.com/track/7GkHIsnziYgk6j1lx2TK6H"
     },
     {
       "added_at": "2024-10-10 07:07:00",
@@ -787,22 +787,6 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "Hong Gil Dong OST",
-        "url": "https://open.spotify.com/album/5Efud8Wmo7vBQjSJI1WcJ7"
-      },
-      "artists": [
-        {
-          "name": "TAEYEON",
-          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
-        }
-      ],
-      "duration_ms": 265613,
-      "name": "If",
-      "url": "https://open.spotify.com/track/76do9IBWqoiwV3EyoP25Le"
-    },
-    {
-      "added_at": "2024-10-10 07:07:00",
-      "album": {
         "name": "STILL",
         "url": "https://open.spotify.com/album/58TmgciyuB1FVBk6pP18ZU"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 254924,
       "name": "I Don't Love You",
       "url": "https://open.spotify.com/track/7neOIVKDsLaUXV5y84jGuY"
+    },
+    {
+      "added_at": "2024-10-10 07:07:00",
+      "album": {
+        "name": "Hong Gil Dong OST",
+        "url": "https://open.spotify.com/album/5Efud8Wmo7vBQjSJI1WcJ7"
+      },
+      "artists": [
+        {
+          "name": "TAEYEON",
+          "url": "https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu"
+        }
+      ],
+      "duration_ms": 265613,
+      "name": "If",
+      "url": "https://open.spotify.com/track/76do9IBWqoiwV3EyoP25Le"
     },
     {
       "added_at": "2024-10-10 07:07:00",
@@ -835,18 +835,18 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "START-UP (Original Television Soundtrack) Pt. 5",
-        "url": "https://open.spotify.com/album/49kRt17UwsJeOAekAn84Ib"
+        "name": "ITAEWON CLASS (Original Television Soundtrack) Pt. 6",
+        "url": "https://open.spotify.com/album/7jMfA0dYFKHcqGNtgi8WCJ"
       },
       "artists": [
         {
-          "name": "Gaho",
-          "url": "https://open.spotify.com/artist/3ybZTNrlK0QhL4rBxfLHOc"
+          "name": "Kim Feel",
+          "url": "https://open.spotify.com/artist/4EPYWwU4c8eG2GzD7MenUA"
         }
       ],
-      "duration_ms": 209946,
-      "name": "Running",
-      "url": "https://open.spotify.com/track/3t0Dw9zYFXK4ezJxbM3rbj"
+      "duration_ms": 287813,
+      "name": "Someday, The Boy",
+      "url": "https://open.spotify.com/track/1N0vwih6TUIb9kYtynvlRc"
     },
     {
       "added_at": "2024-10-10 07:07:00",
@@ -867,18 +867,18 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "ITAEWON CLASS (Original Television Soundtrack) Pt. 6",
-        "url": "https://open.spotify.com/album/7jMfA0dYFKHcqGNtgi8WCJ"
+        "name": "START-UP (Original Television Soundtrack) Pt. 5",
+        "url": "https://open.spotify.com/album/49kRt17UwsJeOAekAn84Ib"
       },
       "artists": [
         {
-          "name": "Kim Feel",
-          "url": "https://open.spotify.com/artist/4EPYWwU4c8eG2GzD7MenUA"
+          "name": "Gaho",
+          "url": "https://open.spotify.com/artist/3ybZTNrlK0QhL4rBxfLHOc"
         }
       ],
-      "duration_ms": 287813,
-      "name": "Someday, The Boy",
-      "url": "https://open.spotify.com/track/1N0vwih6TUIb9kYtynvlRc"
+      "duration_ms": 209946,
+      "name": "Running",
+      "url": "https://open.spotify.com/track/3t0Dw9zYFXK4ezJxbM3rbj"
     },
     {
       "added_at": "2024-10-10 07:07:00",
@@ -931,22 +931,6 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "Moonlovers: Scarlet Heart Ryeo (Original Television Soundtrack), Pt 7",
-        "url": "https://open.spotify.com/album/5sziiV2dSUuADgsBl2M39P"
-      },
-      "artists": [
-        {
-          "name": "Baek A Yeon",
-          "url": "https://open.spotify.com/artist/5UKoKVlU7EDN4UgDuVRAbX"
-        }
-      ],
-      "duration_ms": 203046,
-      "name": "A Lot Like Love",
-      "url": "https://open.spotify.com/track/5Mu3n2L96MX1lU2EHqnD7p"
-    },
-    {
-      "added_at": "2024-10-10 07:07:00",
-      "album": {
         "name": "Guardian (Original Television Soundtrack), Pt. 6",
         "url": "https://open.spotify.com/album/6O4EixqImEZRPjS96H5ppp"
       },
@@ -959,6 +943,22 @@
       "duration_ms": 255463,
       "name": "Who Are You",
       "url": "https://open.spotify.com/track/7Jo5oEViT27zCkdRI5hEuG"
+    },
+    {
+      "added_at": "2024-10-10 07:07:00",
+      "album": {
+        "name": "Moonlovers: Scarlet Heart Ryeo (Original Television Soundtrack), Pt 7",
+        "url": "https://open.spotify.com/album/5sziiV2dSUuADgsBl2M39P"
+      },
+      "artists": [
+        {
+          "name": "Baek A Yeon",
+          "url": "https://open.spotify.com/artist/5UKoKVlU7EDN4UgDuVRAbX"
+        }
+      ],
+      "duration_ms": 203046,
+      "name": "A Lot Like Love",
+      "url": "https://open.spotify.com/track/5Mu3n2L96MX1lU2EHqnD7p"
     },
     {
       "added_at": "2024-10-10 07:07:00",
@@ -1383,22 +1383,6 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "HOSPITAL PLAYLIST Season2, Pt. 5 (Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/59BkLxDBXXGhuM3v6cvths"
-      },
-      "artists": [
-        {
-          "name": "CHO JUNG SEOK",
-          "url": "https://open.spotify.com/artist/0MU0Hxwaz1daT4FVqx3Smz"
-        }
-      ],
-      "duration_ms": 215880,
-      "name": "I Like You",
-      "url": "https://open.spotify.com/track/0yZ9MblP49OXpd9fwhgWi6"
-    },
-    {
-      "added_at": "2024-10-10 07:07:00",
-      "album": {
         "name": "Another Miss Oh, Pt. 2 (Original Television Soundtrack)",
         "url": "https://open.spotify.com/album/2etoMy8fvyHuH777g9aIwW"
       },
@@ -1415,22 +1399,6 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "HOSPITAL PLAYLIST Season2, Pt. 6 (Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/1cpmFMRuxjqfwNqzsG7UTi"
-      },
-      "artists": [
-        {
-          "name": "Mido and Falasol",
-          "url": "https://open.spotify.com/artist/3lBxyv4EPpiE80Ji1Eyfiq"
-        }
-      ],
-      "duration_ms": 216000,
-      "name": "Superstar",
-      "url": "https://open.spotify.com/track/20BE9EAAuma1el03cT4bH6"
-    },
-    {
-      "added_at": "2024-10-10 07:07:00",
-      "album": {
         "name": "Descendants Of The Sun Pt.7 (Original Television Soundtrack)",
         "url": "https://open.spotify.com/album/60XRnPYaFeSFUvrAlRYFP6"
       },
@@ -1443,6 +1411,38 @@
       "duration_ms": 254737,
       "name": "With You",
       "url": "https://open.spotify.com/track/2o2e7bYiUSJgUSFcxywNVV"
+    },
+    {
+      "added_at": "2024-10-10 07:07:00",
+      "album": {
+        "name": "HOSPITAL PLAYLIST Season2, Pt. 5 (Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/59BkLxDBXXGhuM3v6cvths"
+      },
+      "artists": [
+        {
+          "name": "CHO JUNG SEOK",
+          "url": "https://open.spotify.com/artist/0MU0Hxwaz1daT4FVqx3Smz"
+        }
+      ],
+      "duration_ms": 215880,
+      "name": "I Like You",
+      "url": "https://open.spotify.com/track/0yZ9MblP49OXpd9fwhgWi6"
+    },
+    {
+      "added_at": "2024-10-10 07:07:00",
+      "album": {
+        "name": "HOSPITAL PLAYLIST Season2, Pt. 6 (Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/1cpmFMRuxjqfwNqzsG7UTi"
+      },
+      "artists": [
+        {
+          "name": "Mido and Falasol",
+          "url": "https://open.spotify.com/artist/3lBxyv4EPpiE80Ji1Eyfiq"
+        }
+      ],
+      "duration_ms": 216000,
+      "name": "Superstar",
+      "url": "https://open.spotify.com/track/20BE9EAAuma1el03cT4bH6"
     },
     {
       "added_at": "2024-10-10 07:07:00",
@@ -1607,22 +1607,6 @@
     {
       "added_at": "2024-10-10 07:07:00",
       "album": {
-        "name": "W OST Part.2",
-        "url": "https://open.spotify.com/album/5pcvUvnnXKju9j9qR5b7HK"
-      },
-      "artists": [
-        {
-          "name": "Park Boram",
-          "url": "https://open.spotify.com/artist/6tvrEIVX5eKJlipdzt11wi"
-        }
-      ],
-      "duration_ms": 213706,
-      "name": "Please say something, even though it is a lie",
-      "url": "https://open.spotify.com/track/3w1OiIgombILLvuVo8HRAm"
-    },
-    {
-      "added_at": "2024-10-10 07:07:00",
-      "album": {
         "name": "Moonlovers: Scarlet Heart Ryeo (Original Television Soundtrack), Pt 11",
         "url": "https://open.spotify.com/album/3M3w0anYS8V9rEdljRMwPK"
       },
@@ -1651,6 +1635,22 @@
       "duration_ms": 289541,
       "name": "Gift",
       "url": "https://open.spotify.com/track/3SLTWrFWIR2Pxnwak20oWc"
+    },
+    {
+      "added_at": "2024-10-10 07:07:00",
+      "album": {
+        "name": "W OST Part.2",
+        "url": "https://open.spotify.com/album/5pcvUvnnXKju9j9qR5b7HK"
+      },
+      "artists": [
+        {
+          "name": "Park Boram",
+          "url": "https://open.spotify.com/artist/6tvrEIVX5eKJlipdzt11wi"
+        }
+      ],
+      "duration_ms": 213706,
+      "name": "Please say something, even though it is a lie",
+      "url": "https://open.spotify.com/track/3w1OiIgombILLvuVo8HRAm"
     }
   ],
   "unique_name": "Best of Korean OSTs (OST \uba85\uace1 \ubca0\uc2a4\ud2b8)",

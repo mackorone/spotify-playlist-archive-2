@@ -1,12 +1,12 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242473,
+  "num_followers": 242495,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAB/aseBJcsx6yXrjIxaYA7ZQbt6o",
+  "snapshot_id": "AAAAAJMtWpR3wyZXLTv/BZCqmIn7Heas",
   "tracks": [
     {
       "added_at": "2026-11-27 05:01:54",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "GOD's GOT WIFI",
-        "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
-      },
-      "artists": [
-        {
-          "name": "Lj the Messenger",
-          "url": "https://open.spotify.com/artist/1wxZ1Mv6pAQbaqh30Nq6hB"
-        }
-      ],
-      "duration_ms": 128360,
-      "name": "camera roll.wav",
-      "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Take Me Higher (King Topher Club Mix)",
         "url": "https://open.spotify.com/album/6n7PWpccBwPBKYzjJQEb36"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 219418,
       "name": "Perfect Duet",
       "url": "https://open.spotify.com/track/48nX2Gq9giUd0yVZZZSsga"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "GOD's GOT WIFI",
+        "url": "https://open.spotify.com/album/2YxITqH5L9BukMHWYHipPs"
+      },
+      "artists": [
+        {
+          "name": "Lj the Messenger",
+          "url": "https://open.spotify.com/artist/1wxZ1Mv6pAQbaqh30Nq6hB"
+        }
+      ],
+      "duration_ms": 128360,
+      "name": "camera roll.wav",
+      "url": "https://open.spotify.com/track/1QT2OnickucvSGyQ6SlUas"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -939,22 +939,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Revolution",
-        "url": "https://open.spotify.com/album/6AadNEcPtZv0QIJWMPc6tE"
-      },
-      "artists": [
-        {
-          "name": "JIMMY ROCK",
-          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "Revolution",
-      "url": "https://open.spotify.com/track/5gXXCepyoJsaP1smiEYVZc"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "everywhere",
         "url": "https://open.spotify.com/album/7195r5c0jwNNsbvEDuTXbn"
       },
@@ -971,6 +955,22 @@
       "duration_ms": 211653,
       "name": "everywhere",
       "url": "https://open.spotify.com/track/5jykaHK1zVpmiJV6UGGYMV"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Revolution",
+        "url": "https://open.spotify.com/album/6AadNEcPtZv0QIJWMPc6tE"
+      },
+      "artists": [
+        {
+          "name": "JIMMY ROCK",
+          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "Revolution",
+      "url": "https://open.spotify.com/track/5gXXCepyoJsaP1smiEYVZc"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1031,6 +1031,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Like Me Better (LJ1 Remix)",
+        "url": "https://open.spotify.com/album/2bGiuJ0zFQBaj7uh8MM1VA"
+      },
+      "artists": [
+        {
+          "name": "Evelyn Cormier",
+          "url": "https://open.spotify.com/artist/6oOuy3kZ9Sk07JEER1C7En"
+        }
+      ],
+      "duration_ms": 205161,
+      "name": "Like Me Better - LJ1 Remix",
+      "url": "https://open.spotify.com/track/05lsQcHOYFcGXI1Gttj3vu"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Praise The Lord",
         "url": "https://open.spotify.com/album/605PHYH4Q0gO9oaJinHg63"
       },
@@ -1047,22 +1063,6 @@
       "duration_ms": 176129,
       "name": "Praise The Lord",
       "url": "https://open.spotify.com/track/1ZlVxozEZjkjt5tUhzTOL8"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Like Me Better (LJ1 Remix)",
-        "url": "https://open.spotify.com/album/2bGiuJ0zFQBaj7uh8MM1VA"
-      },
-      "artists": [
-        {
-          "name": "Evelyn Cormier",
-          "url": "https://open.spotify.com/artist/6oOuy3kZ9Sk07JEER1C7En"
-        }
-      ],
-      "duration_ms": 205161,
-      "name": "Like Me Better - LJ1 Remix",
-      "url": "https://open.spotify.com/track/05lsQcHOYFcGXI1Gttj3vu"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1103,26 +1103,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Panorama",
-        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
-      },
-      "artists": [
-        {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
-        },
-        {
-          "name": "Coron3l",
-          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
-        }
-      ],
-      "duration_ms": 188793,
-      "name": "Panorama",
-      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "For the Beauty of the Earth",
         "url": "https://open.spotify.com/album/2mdPjnmOTECU1KlRLk3Rsz"
       },
@@ -1143,6 +1123,26 @@
       "duration_ms": 332991,
       "name": "For the Beauty of the Earth",
       "url": "https://open.spotify.com/track/0qi5pBHXka7TjyURP6gQMf"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Panorama",
+        "url": "https://open.spotify.com/album/3im4azOVIjhYWRD3a8u8Ic"
+      },
+      "artists": [
+        {
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+        },
+        {
+          "name": "Coron3l",
+          "url": "https://open.spotify.com/artist/1Tw9uSXSbqS2LFaYEh6wXg"
+        }
+      ],
+      "duration_ms": 188793,
+      "name": "Panorama",
+      "url": "https://open.spotify.com/track/02cqJ7yEmzwJoEzlWwdEn4"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1291,22 +1291,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "\u00bfQuien Podr\u00e1?",
-        "url": "https://open.spotify.com/album/5YSXjhH591I5WmZn9UdZmn"
-      },
-      "artists": [
-        {
-          "name": "Gerstronik",
-          "url": "https://open.spotify.com/artist/1s4smT9MY7n5RBoPz4jbQE"
-        }
-      ],
-      "duration_ms": 197451,
-      "name": "\u00bfQuien Podr\u00e1?",
-      "url": "https://open.spotify.com/track/0DAXO4UyxyLVvzTMNTGQgK"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Reason To Dance",
         "url": "https://open.spotify.com/album/4PNYpJEGOowrL5RdbWvbRt"
       },
@@ -1319,6 +1303,22 @@
       "duration_ms": 220296,
       "name": "Reason To Dance",
       "url": "https://open.spotify.com/track/5ZIsOPJmE5vWCcq2pjhwZi"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "\u00bfQuien Podr\u00e1?",
+        "url": "https://open.spotify.com/album/5YSXjhH591I5WmZn9UdZmn"
+      },
+      "artists": [
+        {
+          "name": "Gerstronik",
+          "url": "https://open.spotify.com/artist/1s4smT9MY7n5RBoPz4jbQE"
+        }
+      ],
+      "duration_ms": 197451,
+      "name": "\u00bfQuien Podr\u00e1?",
+      "url": "https://open.spotify.com/track/0DAXO4UyxyLVvzTMNTGQgK"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1523,22 +1523,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Manna (Vitor Maia Remix)",
-        "url": "https://open.spotify.com/album/0ZxexyeUO63s5K36sFLpfT"
-      },
-      "artists": [
-        {
-          "name": "URBAN YOUTH WORSHIP",
-          "url": "https://open.spotify.com/artist/62IHdCijCn8dCCYtMPP17u"
-        }
-      ],
-      "duration_ms": 196000,
-      "name": "Manna - Vitor Maia Remix",
-      "url": "https://open.spotify.com/track/3fuK4Qx3dDzJvDEsWHTOPs"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Lie To You",
         "url": "https://open.spotify.com/album/3D7u8J5f08c83xp5c0x4ST"
       },
@@ -1551,6 +1535,22 @@
       "duration_ms": 200689,
       "name": "Lie To You",
       "url": "https://open.spotify.com/track/68Lsmc0bIN6d5a845hmUD9"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Manna (Vitor Maia Remix)",
+        "url": "https://open.spotify.com/album/0ZxexyeUO63s5K36sFLpfT"
+      },
+      "artists": [
+        {
+          "name": "URBAN YOUTH WORSHIP",
+          "url": "https://open.spotify.com/artist/62IHdCijCn8dCCYtMPP17u"
+        }
+      ],
+      "duration_ms": 196000,
+      "name": "Manna - Vitor Maia Remix",
+      "url": "https://open.spotify.com/track/3fuK4Qx3dDzJvDEsWHTOPs"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1735,6 +1735,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "You Ain't",
+        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
+      },
+      "artists": [
+        {
+          "name": "Adia",
+          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
+        }
+      ],
+      "duration_ms": 201680,
+      "name": "You Ain't",
+      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "S150",
         "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
       },
@@ -1751,22 +1767,6 @@
       "duration_ms": 194296,
       "name": "Correr\u00e9 - Remix",
       "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "You Ain't",
-        "url": "https://open.spotify.com/album/50RKfLjSqUmZ05XBRL7qvX"
-      },
-      "artists": [
-        {
-          "name": "Adia",
-          "url": "https://open.spotify.com/artist/1FzKCmWxE6QIfp23ikbuIt"
-        }
-      ],
-      "duration_ms": 201680,
-      "name": "You Ain't",
-      "url": "https://open.spotify.com/track/3btsLaYo86o2IrzaMmm5B3"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1967,22 +1967,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "The Heart Of Worship",
-        "url": "https://open.spotify.com/album/7swXNmJHZnYG3LOxIVb4ua"
+        "name": "Hallelujah (R3HAB Remix)",
+        "url": "https://open.spotify.com/album/5NEuCXZeMNBmWW1DlrYobh"
       },
       "artists": [
         {
-          "name": "BRIGHT",
-          "url": "https://open.spotify.com/artist/1skPwnCIyV2qwyA2E2YXNj"
+          "name": "Rosa Linn",
+          "url": "https://open.spotify.com/artist/46xBNx0j6cwY6sD9LgMTm1"
         },
         {
-          "name": "Matt Redman",
-          "url": "https://open.spotify.com/artist/0bz9hDpUbAw5JElgEiuIYZ"
+          "name": "R3HAB",
+          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
         }
       ],
-      "duration_ms": 214123,
-      "name": "The Heart Of Worship - Remix",
-      "url": "https://open.spotify.com/track/7uuAV32otL9nZc4uWg9afA"
+      "duration_ms": 161176,
+      "name": "Hallelujah - R3HAB Remix",
+      "url": "https://open.spotify.com/track/5ngqSlRbYNhtAQgcTw8W12"
     }
   ],
   "unique_name": "Christian Dance",

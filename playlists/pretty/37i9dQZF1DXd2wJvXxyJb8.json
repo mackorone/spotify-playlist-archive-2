@@ -1,12 +1,12 @@
 {
   "description": "as gigas da net\n",
-  "num_followers": 1651056,
+  "num_followers": 1651204,
   "original_name": "Hits da Internet",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPoO7tNr4VBZy9wZn8F5m7IyV9dy",
+  "snapshot_id": "AAAAADPUFOQKouqBeJTLu9HbaFRQRSF3",
   "tracks": [
     {
       "added_at": "2026-12-10 12:59:17",
@@ -48,10 +48,6 @@
           "url": "https://open.spotify.com/artist/1cYhx7ZOhYoVmnDPb9KMwo"
         },
         {
-          "name": "Gaab",
-          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
-        },
-        {
           "name": "MC Dricka",
           "url": "https://open.spotify.com/artist/4d175LvxCzxt5vHbJyv49q"
         },
@@ -62,6 +58,10 @@
         {
           "name": "Mc Lele JP",
           "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        },
+        {
+          "name": "Gaab",
+          "url": "https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut"
         }
       ],
       "duration_ms": 489489,

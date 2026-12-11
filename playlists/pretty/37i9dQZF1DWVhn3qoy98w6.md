@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVhn3qoy98w6.md) - [plain]
 
 > Todos los miércoles, lo nuevo de la escena independiente española\. Foto: La Rate Timide.
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,083 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,100 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVhn3qoy98w6.md) - [plain]
 | 49 | [Azul, Rosa y Amarillo](https://open.spotify.com/track/2zLTz6tIWQ7vPN5FQVOTnf) | [PRENDA](https://open.spotify.com/artist/4CZAm9Ahn8YEemHClytQKk) | [Ahora Que El Mundo Termina](https://open.spotify.com/album/68kIW278tRqp2Xwfbt32iq) | 3:11 |
 | 50 | [Mirar](https://open.spotify.com/track/0238pkXlRK45JFg60cMDZb) | [Catalina Pocoví](https://open.spotify.com/artist/1jv0wpOspqWkPO1sHbdlzk) | [Mirar](https://open.spotify.com/album/6ug1qby4HVJEQrGkwOEqgU) | 2:27 |
 
-Snapshot ID: `AAAAAEDJe6IG6agDusAO/74zfj4lbFmd`
+Snapshot ID: `AAAAABlf4WzfmXs3ZJ1gS6GqIYSGXiJU`

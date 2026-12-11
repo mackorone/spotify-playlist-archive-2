@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-03-30",
-  "description": "Naya Hindi Hip-Hop! Cover: Fat Krrent ",
+  "description": "Naya Hindi Hip-Hop! Cover: Dflacko",
   "name": "New Rap Hindi",
   "tracks": [
     {
@@ -1951,6 +1951,28 @@
     },
     {
       "album": {
+        "name": "Aba Dubi",
+        "url": "https://open.spotify.com/album/3qOT7MhMQYKL0CTL6fHbhZ"
+      },
+      "artists": [
+        {
+          "name": "LALA",
+          "url": "https://open.spotify.com/artist/3QJoMteoDDVUSLRIiaWfQu"
+        },
+        {
+          "name": "Nesh",
+          "url": "https://open.spotify.com/artist/5R965QD7Zg74e6CFbdBlyZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166015,
+      "name": "Aba Dubi",
+      "url": "https://open.spotify.com/track/40bOacoSWHPhi335Hchy4W"
+    },
+    {
+      "album": {
         "name": "PRAA",
         "url": "https://open.spotify.com/album/4OsOipytcFs0SwulwIAtis"
       },
@@ -3744,7 +3766,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 141089,
       "name": "Baaju",
       "url": "https://open.spotify.com/track/0Ez2AiyKVWeS8yWfB4YdZj"
@@ -3854,7 +3876,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165593,
       "name": "Baarish",
       "url": "https://open.spotify.com/track/5KjMD5AeQxz8s3gOqyuilh"
@@ -19473,6 +19495,32 @@
     },
     {
       "album": {
+        "name": "I'm Him",
+        "url": "https://open.spotify.com/album/1C455mX49ld5iuzIA8S4NQ"
+      },
+      "artists": [
+        {
+          "name": "Dflacko",
+          "url": "https://open.spotify.com/artist/29EZU832cmCBp3idxrKpdM"
+        },
+        {
+          "name": "2raw",
+          "url": "https://open.spotify.com/artist/5oUQFkXemNEsbIdmZmwWmW"
+        },
+        {
+          "name": "RYDM",
+          "url": "https://open.spotify.com/artist/6W9khjGtXkfdtzVH2bUIrk"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143333,
+      "name": "I'm Him",
+      "url": "https://open.spotify.com/track/4NMXHpjnghtUAdBOh5Fj7e"
+    },
+    {
+      "album": {
         "name": "I'M OK",
         "url": "https://open.spotify.com/album/6eOGkKV2PBk1Dxhyx73XOV"
       },
@@ -19524,6 +19572,28 @@
       "duration_ms": 159870,
       "name": "ICE",
       "url": "https://open.spotify.com/track/3iNGpMjhIcTqrAliwmSaaH"
+    },
+    {
+      "album": {
+        "name": "Mr. K City",
+        "url": "https://open.spotify.com/album/6iJ8XMo6wuELbapW5xnfdQ"
+      },
+      "artists": [
+        {
+          "name": "J Trix",
+          "url": "https://open.spotify.com/artist/3mOWS2HCVfTNCiPiRuDqdf"
+        },
+        {
+          "name": "Subspace",
+          "url": "https://open.spotify.com/artist/7nw7Hh1qSVsic7HdEw6kZl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125437,
+      "name": "Icon",
+      "url": "https://open.spotify.com/track/1BouifEW0OMjNKoWOXwqcQ"
     },
     {
       "album": {
@@ -35064,7 +35134,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 148571,
       "name": "Sadabahar Flow",
       "url": "https://open.spotify.com/track/3iMMlSfIlRuSFBkmluqp8X"
@@ -37454,7 +37524,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 150408,
       "name": "Spicy Hot",
       "url": "https://open.spotify.com/track/31Zm0UQK5btt9PFbYAPm4h"
@@ -39536,7 +39606,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165205,
       "name": "That's It",
       "url": "https://open.spotify.com/track/6S3GQ5h8aaEcho7kHavxI5"

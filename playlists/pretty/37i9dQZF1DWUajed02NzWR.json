@@ -1,12 +1,12 @@
 {
   "description": "The perfect classical tunes for pruning, planting, and putting your feet up.",
-  "num_followers": 244649,
+  "num_followers": 244652,
   "original_name": "Classical Garden",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADAJy82JYIrVoA+FJRxZRUfQmXm7",
+  "snapshot_id": "AAAAAF/a0cHh5iNv85Dln4GsAJkbHC0L",
   "tracks": [
     {
       "added_at": "2026-11-27 04:00:56",
@@ -575,10 +575,14 @@
     {
       "added_at": "2026-11-27 04:00:56",
       "album": {
-        "name": "Bruckner: Symphony No. 4 in E-Flat Major, WAB 104 \"Romantic\" (1878/1881 Version)",
+        "name": "Bruckner: Symphony No. 4 in E-Flat Major \"Romantic\" (1878/1881 Version)",
         "url": "https://open.spotify.com/album/72uN6vjeSKDN2dSzimA6cW"
       },
       "artists": [
+        {
+          "name": "Anton Bruckner",
+          "url": "https://open.spotify.com/artist/2bM3j1JQWBkmzuoZKu4zj2"
+        },
         {
           "name": "Nathalie Stutzmann",
           "url": "https://open.spotify.com/artist/01nToDFj9swyFm6Pm3H2EL"

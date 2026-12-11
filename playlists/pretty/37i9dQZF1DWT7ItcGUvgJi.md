@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT7ItcGUvgJi.md) - [plain]
 
 > Where two indie music powerhouses meet, for the 4th time! \[Tune Up Meets Fresh Finds\] Vol\. 4 with Shin In Ryu & Munan is coming soon! 🎶✨ \(인디음악을 지원하는 두 프로그램의 네 번째 만남! 신인류와 무난이 함께하는 \[Tune Up Meets Fresh Finds\] Vol\. 4, 곧 찾아갑니다!\) 2026.12.11\(Fri\) at CJ azit
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,632 likes - 20 songs - 1 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,633 likes - 20 songs - 1 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,4 +29,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT7ItcGUvgJi.md) - [plain]
 | 19 | [ALL A DREAM](https://open.spotify.com/track/2Hk7vG2StUccLanpxy5lZF) | [LOVE LANGUAGE](https://open.spotify.com/artist/1S6Yd5OflS0VBmlfxlSoTM), [LISP](https://open.spotify.com/artist/6xA7T8KlOWbWzuOfsZZDYN) | [CANTLOSETHEHEAT](https://open.spotify.com/album/0BOyBmLaeltojjcnbkIF00) | 3:41 |
 | 20 | [Smoke & Mirrors](https://open.spotify.com/track/7dRMRxjFdMCnd59Bq4yxZs) | [Luke Million](https://open.spotify.com/artist/1khu4DLsGK5MWLbUlfKkgz), [Munan](https://open.spotify.com/artist/3ua99a1Zgdi8qY3Cpv92gE) | [Smoke & Mirrors](https://open.spotify.com/album/2GjQtKTmmaXnFtv87GAn6m) | 3:22 |
 
-Snapshot ID: `AAAAAAsR4Y+Cp6pxz09QkefqlekHBDBt`
+Snapshot ID: `AAAAAJWqhEFDMjcxw3vm2HIGj3BvcPDY`

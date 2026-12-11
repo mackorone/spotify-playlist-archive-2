@@ -2465,6 +2465,24 @@
     },
     {
       "album": {
+        "name": "Dressing Room",
+        "url": "https://open.spotify.com/album/5bcBJOjo07KMLq0WB0t40a"
+      },
+      "artists": [
+        {
+          "name": "JUTESETS",
+          "url": "https://open.spotify.com/artist/2CPomDYCyBRq6RT6VuKuGe"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230505,
+      "name": "Dressing Room",
+      "url": "https://open.spotify.com/track/3g69RKvE7AebcFgJpfd425"
+    },
+    {
+      "album": {
         "name": "amber tones",
         "url": "https://open.spotify.com/album/4AgZsWtWunKv1x6gLtSged"
       },
@@ -10754,6 +10772,24 @@
       "duration_ms": 312666,
       "name": "\u30d5\u30a3\u30ed\u30e9\u30aa\u30b9 feat. Eiko Ishibashi",
       "url": "https://open.spotify.com/track/68Kxl8innv2zWN3epatGk9"
+    },
+    {
+      "album": {
+        "name": "\u30d6\u30e9\u30c3\u30af\u30fb\u30aa\u30fc\u30b7\u30e3\u30f3",
+        "url": "https://open.spotify.com/album/2qYeCCYYs8fPEkZMsTxaJr"
+      },
+      "artists": [
+        {
+          "name": "Mayumi Kojima",
+          "url": "https://open.spotify.com/artist/69KwGDPRjF78N117D0rLSU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186546,
+      "name": "\u30d6\u30e9\u30c3\u30af\u30fb\u30aa\u30fc\u30b7\u30e3\u30f3",
+      "url": "https://open.spotify.com/track/6Z3VElK2YASCpfNRDVnVig"
     },
     {
       "album": {

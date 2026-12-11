@@ -2,9 +2,9 @@
 
 ### [Global Afrobeats](https://open.spotify.com/playlist/37i9dQZF1DWSZxadTyuQ2s)
 
-> The sound of Afrobeats echoing around the world\. Cover: LinLin
+> The sound of Afrobeats echoing around the world\. Cover: Bien and Muni Long
 
-265 songs - 13 hr 20 min
+266 songs - 13 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -113,6 +113,7 @@
 | [Hot Body](https://open.spotify.com/track/04yGQ4xzVt9LVAqop42ja6) | [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [Hot Body](https://open.spotify.com/album/2SIm2REe2G7YxUuldtO98Z) | 2:40 | 2025-10-10 | 2026-11-13 |
 | [Hypocrite \(deux visages\)](https://open.spotify.com/track/3Nvs1x1Vr7tNngGj71AyjV) | [KeBlack](https://open.spotify.com/artist/7x3eTVPlBiPjXHn3qotY86) | [Hypocrite \(deux visages\)](https://open.spotify.com/album/5pbFYdzBIp68TjQ4Ust45D) | 2:07 | 2026-01-16 | 2026-02-20 |
 | [I AM](https://open.spotify.com/track/1iDNf6nP0BCXilLVVptflh) | [OMAH LAY](https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO) | [CLARITY OF MIND](https://open.spotify.com/album/28c5qLjX7puNQ96Wa86t5k) | 3:12 | 2026-04-03 |  |
+| [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef) | 3:19 | 2026-12-11 |  |
 | [I'M OK](https://open.spotify.com/track/2f04CjDwGwX0QBHso7qdy5) | [Pheelz](https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg), [Rii](https://open.spotify.com/artist/7qUIE0IFXYbRganFGgTvzT), [Tiwa Savage](https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc) | [I'M OK](https://open.spotify.com/album/76l0XFIFlbBpMhYHg5pgOZ) | 2:37 | 2026-05-22 |  |
 | [Il s'appelait Tayc](https://open.spotify.com/track/2BXseQq9ypAA6Bp1urAbM4) | [Tayc](https://open.spotify.com/artist/7gU9VyFRN3JWPJ5oHOil60) | [Il s'appelait Tayc](https://open.spotify.com/album/5J0faaooCsZuiFkF7s18we) | 3:40 | 2025-11-07 | 2026-05-29 |
 | [Imvula](https://open.spotify.com/track/3ARs1fCLhABEhNUvfKtARl) | [Daecolm](https://open.spotify.com/artist/1IFAU4mznUcfPVP9z2c24N), [DJ Maphorisa](https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi) | [Imvula](https://open.spotify.com/album/6umAcziJrSVyBsr50QqUZ9) | 4:32 | 2026-09-11 | 2026-09-25 |
@@ -245,7 +246,7 @@
 | [Turbulence](https://open.spotify.com/track/6b5aOjZh1szuKcbfSU8YdK) | [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [REAL, Vol\. 1](https://open.spotify.com/album/60S0Nvtm54AmG6d8lVkhMF) | 2:25 | 2026-01-23 |  |
 | [Tão Bonito](https://open.spotify.com/track/69td3hK5bXy0HklQhgrbQn) | [IZA](https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes) | [Caos e Sal / Tão Bonito](https://open.spotify.com/album/77Y4xJC9iuWj6RncoNSPHD) | 3:20 | 2025-12-03 | 2026-01-16 |
 | [Uzizwa Kanjan](https://open.spotify.com/track/73MJ65QLIfsU2GyCt5KQ3a) | [JAZZWRLD](https://open.spotify.com/artist/3idyOn3lhSxgV2qdDQNfhz), [MaWhoo](https://open.spotify.com/artist/5kwZB1xNLgB3lln1JGS2B9), [Thukuthela](https://open.spotify.com/artist/4yNx0crmKm3VRGTjWR1L3n), [GL\_Ceejay](https://open.spotify.com/artist/3KC80ll13daYYiCUGEoXSh) | [Uzizwa Kanjan](https://open.spotify.com/album/6XBxAPLYWGJ1QOhKuZqDhZ) | 7:47 | 2025-12-03 | 2026-01-16 |
-| [Venas full](https://open.spotify.com/track/0M1CpOvPHhAT3KOIRvl1xt) | [Danny Polo](https://open.spotify.com/artist/0nhnCORnFBXUJdgWzIbPIm) | [Venas full](https://open.spotify.com/album/63nVdfpwcJdcOw1HdokqG2) | 2:26 | 2026-11-13 |  |
+| [Venas full](https://open.spotify.com/track/0M1CpOvPHhAT3KOIRvl1xt) | [Danny Polo](https://open.spotify.com/artist/0nhnCORnFBXUJdgWzIbPIm) | [Venas full](https://open.spotify.com/album/63nVdfpwcJdcOw1HdokqG2) | 2:26 | 2026-11-13 | 2026-12-11 |
 | [Very Soon](https://open.spotify.com/track/2IocWgGPI0o6rmRDeb7Zrz) | [BNXN](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x), [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [CAPTAIN](https://open.spotify.com/album/5jqvO2VFTZ4n5MlE393wwT) | 2:17 | 2025-12-03 | 2026-01-16 |
 | [Vibe](https://open.spotify.com/track/2qfg3uFdxX7YdwtyqLZWxC) | [Rael](https://open.spotify.com/artist/0GWNKI3VPEcJsOIEhUjmxd), [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi) | [Onda](https://open.spotify.com/album/0M4yn3iWiWya5suzWFpYE2) | 2:30 | 2025-12-03 | 2026-01-16 |
 | [Voodoo](https://open.spotify.com/track/0ACStLaU25Kf5KM961Hfpz) | [Chisway](https://open.spotify.com/artist/0TiQ4fVG0jUHalKrx9QvuZ), [JZyNo](https://open.spotify.com/artist/3gYUwwn7FiiBMKHe36OUaQ), [斯丹曼簇](https://open.spotify.com/artist/3J9u3zuPBQqJZSjPElrVC9) | [Voodoo](https://open.spotify.com/album/2h6GWtoj8S8rhuomEljW7P) | 3:11 | 2026-10-23 |  |

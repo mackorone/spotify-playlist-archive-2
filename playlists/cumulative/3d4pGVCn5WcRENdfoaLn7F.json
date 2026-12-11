@@ -6223,6 +6223,24 @@
     },
     {
       "album": {
+        "name": "Shangri-La",
+        "url": "https://open.spotify.com/album/3a5sZYFg0udbpCVni9y9AL"
+      },
+      "artists": [
+        {
+          "name": "Mr. Gentleman",
+          "url": "https://open.spotify.com/artist/2DIigqyTPAzKZq91xLS5tb"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262400,
+      "name": "Shangri-La",
+      "url": "https://open.spotify.com/track/1MKVixjR7B3XwgvSFTXfos"
+    },
+    {
+      "album": {
         "name": "SHARPEN",
         "url": "https://open.spotify.com/album/7xghrLC6yKsigFWWGsjUcx"
       },

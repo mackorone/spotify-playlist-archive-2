@@ -1,12 +1,12 @@
 {
   "description": "pral\u00e9m de outfit. AURA. Foto: Bruno Kroz",
-  "num_followers": 151379,
+  "num_followers": 151376,
   "original_name": "O Drip",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO6wFTZXh5ZEYQsF2izFpq1nt8tr",
+  "snapshot_id": "AAAAAO0wdrFuEumF25HQ2EYmZoFGQauP",
   "tracks": [
     {
       "added_at": "2026-11-27 15:17:05",
@@ -583,6 +583,38 @@
     {
       "added_at": "2026-11-27 15:17:05",
       "album": {
+        "name": "Sexy",
+        "url": "https://open.spotify.com/album/6kINa9GXErL9yEvjDIMv6D"
+      },
+      "artists": [
+        {
+          "name": "LAI$ROSA",
+          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
+        },
+        {
+          "name": "Pluck D",
+          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
+        },
+        {
+          "name": "UM ENT",
+          "url": "https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT"
+        },
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        },
+        {
+          "name": "Lp067",
+          "url": "https://open.spotify.com/artist/20EHnmoCDJFL4mnot2ad3M"
+        }
+      ],
+      "duration_ms": 166354,
+      "name": "Sexy",
+      "url": "https://open.spotify.com/track/1W3CW7nSiKfTXRgF5CxSYF"
+    },
+    {
+      "added_at": "2026-11-27 15:17:05",
+      "album": {
         "name": "Unique",
         "url": "https://open.spotify.com/album/2GDpipX0hCd3BWwIaXG7YL"
       },
@@ -631,38 +663,6 @@
       "duration_ms": 165539,
       "name": "SUV 2027",
       "url": "https://open.spotify.com/track/7G3u0N9kyjba68YevFhMws"
-    },
-    {
-      "added_at": "2026-11-27 15:17:05",
-      "album": {
-        "name": "Sexy",
-        "url": "https://open.spotify.com/album/6kINa9GXErL9yEvjDIMv6D"
-      },
-      "artists": [
-        {
-          "name": "LAI$ROSA",
-          "url": "https://open.spotify.com/artist/74sURGnGYZ0MsuL61biTCw"
-        },
-        {
-          "name": "Pluck D",
-          "url": "https://open.spotify.com/artist/514cPHde1lpv5Umk7f6rWq"
-        },
-        {
-          "name": "UM ENT",
-          "url": "https://open.spotify.com/artist/1ozY6QxjXGAwoU88CfyAWT"
-        },
-        {
-          "name": "NandaTsunami",
-          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
-        },
-        {
-          "name": "Lp067",
-          "url": "https://open.spotify.com/artist/20EHnmoCDJFL4mnot2ad3M"
-        }
-      ],
-      "duration_ms": 166354,
-      "name": "Sexy",
-      "url": "https://open.spotify.com/track/1W3CW7nSiKfTXRgF5CxSYF"
     },
     {
       "added_at": "2026-11-27 15:17:05",

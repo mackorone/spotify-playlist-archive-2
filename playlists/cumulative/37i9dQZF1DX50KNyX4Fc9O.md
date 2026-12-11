@@ -4,7 +4,7 @@
 
 > Keep your finger on the pulse of pop\. Cover: Jack River
 
-3,251 songs - 7 day 0 hr 35 min
+3,252 songs - 7 day 0 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -146,6 +146,7 @@
 | [Angel](https://open.spotify.com/track/61GokItjwxzCAaFiAyDtDe) | [merci, mercy](https://open.spotify.com/artist/524oC8NzSWvqPbwiRkYSLH) | [Angel](https://open.spotify.com/album/6qe0v6EQ70syKqFlsKWIvb) | 2:58 | 2024-07-12 | 2024-08-17 |
 | [ANGEL](https://open.spotify.com/track/6pu4AS4a1NOLgkt3jwLJiX) | [Venice Qin](https://open.spotify.com/artist/1w6QttbP1dpScDOCGGvecW) | [MOONLANDING](https://open.spotify.com/album/0PVET2UbI4ekE4CkHPLnWL) | 2:16 | 2025-09-18 | 2025-10-31 |
 | [Angel Of My Dreams](https://open.spotify.com/track/46cW6zufU9Woo11TLs2i6X) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3) | [Angel Of My Dreams](https://open.spotify.com/album/6Wf3fqCoGcOYah2lTcwyAA) | 3:17 | 2024-07-19 | 2024-09-13 |
+| [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3), [Lara Raj](https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:33 | 2026-12-11 |  |
 | [Angel Of Satisfaction](https://open.spotify.com/track/36jC9d0yHY8JUyxl5PrCLM) | [Rose Gray](https://open.spotify.com/artist/5YYrWH3w4JYijU4JZrOXWA) | [Angel Of Satisfaction](https://open.spotify.com/album/7EhvxUYBMcsxAjt2Ub0E9n) | 3:31 | 2024-08-16 | 2024-09-06 |
 | [Animal](https://open.spotify.com/track/12mGJAmtikELVmyctntLr7) | [alayna](https://open.spotify.com/artist/7JwNWaTv4y9WNJCihQFHpv) | [Animal](https://open.spotify.com/album/0GZXL7e2W8ckWOV1DcfGrX) | 2:45 | 2026-01-15 | 2026-02-13 |
 | [Animal](https://open.spotify.com/track/3ouNEk0tv5TTi8VWMe1xbX) | [KATSEYE](https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn) | [Animal](https://open.spotify.com/album/3ybCwWDhYDt2GYSCYFiF83) | 2:38 | 2026-07-24 | 2026-09-05 |
@@ -909,6 +910,7 @@
 | [Feeling Lost](https://open.spotify.com/track/7AUoqQqIGHBp7KFdTBX0xm) | [Ben Swissa](https://open.spotify.com/artist/5oCWqJlsPteQEIjAMxQRs8) | [Feeling Lost](https://open.spotify.com/album/4VoO3LZeyW69dwEbYyXTUD) | 3:35 | 2025-02-13 | 2025-03-28 |
 | [Feeling Lucky](https://open.spotify.com/track/53x0Yk1qOyurd2MefyF3Ny) | [BIBI](https://open.spotify.com/artist/6UbmqUEgjLA6jAcXwbM1Z9), [Jackson Wang](https://open.spotify.com/artist/1kfWoWgCugPkyxQP8lkRlY) | [Feeling Lucky](https://open.spotify.com/album/4bc9PfPyv60qCh5S5g5eMb) | 2:31 | 2024-05-01 | 2024-06-07 |
 | [Feels Like Heaven](https://open.spotify.com/track/5wvO53WMX6YaeU5p0B1ASZ) | [Sheppard](https://open.spotify.com/artist/6VxCmtR7S3yz4vnzsJqhSV) | [Feels Like Heaven](https://open.spotify.com/album/7aFd3UJRLNm0UYoYICG5JZ) | 3:46 | 2026-11-06 |  |
+| [feels like home](https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN) | [dee holt](https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL) | [makes me wonder](https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib) | 3:11 | 2026-12-10 |  |
 | [feelslikeimfallinginlove](https://open.spotify.com/track/1YsU8rW2u8z4F0pwOBQ4Ea) | [Coldplay](https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU) | [feelslikeimfallinginlove](https://open.spotify.com/album/6RjTapeTvms8jSeIRGc5Ve) | 3:57 | 2024-06-20 | 2024-08-17 |
 | [Fell Asleep At The Beach](https://open.spotify.com/track/3uKH3ejYb1hyL0WPxu1Yg8) | [Glades](https://open.spotify.com/artist/14rP13jdQNgQvuPA2AkBgm) | [Fell Asleep At The Beach](https://open.spotify.com/album/5XIOKRvs8eVhNzOdeDbVYJ) | 3:08 | 2023-08-31 | 2023-10-13 |
 | [Fever](https://open.spotify.com/track/2z4KMwAsumqwxp2AdlK0w5) | [Jerro](https://open.spotify.com/artist/1WHFu22zN1C6F11Z1rt12K), [Running Touch](https://open.spotify.com/artist/5bdwzvp6eirvqh0TwOwjgE) | [Fever](https://open.spotify.com/album/09GQx11jGc0Qk4d2nZPkJE) | 3:18 | 2024-03-21 | 2024-04-12 |
@@ -2619,6 +2621,7 @@
 | [Suit Of Blue](https://open.spotify.com/track/76g5SD45yHjayKyX5yr13L) | [Luca George](https://open.spotify.com/artist/3pg3Sp6CAX6gAt0ppey9dA) | [You'll Never Know Me Sober](https://open.spotify.com/album/1U8qsvZObGgMMWCKSX3Ch4) | 3:06 | 2023-09-07 | 2023-10-13 |
 | [Summer 2000 Baby](https://open.spotify.com/track/6x83tnP3E6Oga5ULleHjt9) | [TV Girl](https://open.spotify.com/artist/0Y6dVaC9DZtPNH4591M42W), [George Clanton](https://open.spotify.com/artist/1G5v3lpMz7TeoW0yGpRQHr) | [Summer 2000 Baby / Take a Trip](https://open.spotify.com/album/6n25jgU7JCTYlCpI4abuT4) | 4:02 | 2024-08-08 | 2024-09-20 |
 | [Summer Baby](https://open.spotify.com/track/3FyfTh70PkgooRDe4SNP0U) | [Jonas Brothers](https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD) | [The Album](https://open.spotify.com/album/7aq7a226T631f2w1Vs1vXx) | 2:41 | 2023-06-15 | 2023-07-14 |
+| [Summer Is A State of Mind](https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [DIRTY BLONDE: CHEMICAL CUT](https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90) | 3:17 | 2026-12-10 |  |
 | [Summer of Love](https://open.spotify.com/track/5f0WavAcLeulrIZf6laItA) | [Kai Bosch](https://open.spotify.com/artist/6NvsbUgzHkjZK3ZUEWui41) | [Summer of Love](https://open.spotify.com/album/0sY1693LM3rM8rXJIZH9SC) | 3:23 | 2025-07-24 | 2025-09-19 |
 | [Summer Rain](https://open.spotify.com/track/79EW8ABTuMJmbxG0VTS0D9) | [Drax Project](https://open.spotify.com/artist/6S0IvKlvPMX1RtAYtVpUV8) | [Summer Rain](https://open.spotify.com/album/6TYlMrMfyjvb31NLqgRvb8) | 3:40 | 2025-11-27 | 2026-02-06 |
 | [Summer Rain \(feat\. Signature Choir\)](https://open.spotify.com/track/0N7AyJSq3ZvjoxvW7sUeUc) | [Drax Project](https://open.spotify.com/artist/6S0IvKlvPMX1RtAYtVpUV8), [Signature Choir](https://open.spotify.com/artist/5CVBpHa9V6xL4fGQiSrR5u) | [Summer Rain \(feat\. Signature Choir\)](https://open.spotify.com/album/0b6XrZwoI6VYYhJc6Gtvvt) | 3:51 | 2026-11-19 |  |
@@ -2931,8 +2934,6 @@
 | [Tough Love](https://open.spotify.com/track/1qeDiZrY4LBsycOVHSlYWI) | [Nessa Barrett](https://open.spotify.com/artist/7pwufEBGfggjoI8twqlsmQ) | [Tough Love](https://open.spotify.com/album/7CiptkUx1T0sHuZgUcwxEq) | 3:15 | 2026-09-24 | 2026-11-06 |
 | [Tough Luck](https://open.spotify.com/track/1GexRDFzRQpNkflfXgI2lM) | [Laufey](https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO) | [Tough Luck](https://open.spotify.com/album/6fUa2nGebxcruwkUtLnOD2) | 3:12 | 2025-05-15 | 2025-06-13 |
 | [toxic till the end](https://open.spotify.com/track/1z5ebC9238uGoBgzYyvGpQ) | [ROSÉ](https://open.spotify.com/artist/3eVa5w3URK5duf6eyVDbu9) | [rosie](https://open.spotify.com/album/7kFyd5oyJdVX2pIi6P4iHE) | 2:36 | 2024-12-05 | 2025-02-14 |
-| [Track 4](https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN) | [dee holt](https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL) | [makes me wonder](https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib) | 0:00 | 2026-12-10 |  |
-| [Track 6](https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [DIRTY BLONDE: CHEMICAL CUT](https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90) | 0:00 | 2026-12-10 |  |
 | [Tracy](https://open.spotify.com/track/2Irs8tqS6DELbaFlwlwRTC) | [PASH](https://open.spotify.com/artist/3jEgbW70PXxv993symSK35) | [Tracy](https://open.spotify.com/album/6KOs8bG57zs3LK9i3rydM0) | 2:20 | 2025-11-13 | 2026-02-06 |
 | [Training Season](https://open.spotify.com/track/6Qb7YsAqH4wWFUMbGsCpap) | [Dua Lipa](https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we) | [Training Season](https://open.spotify.com/album/3sqC2sXZc0b9r7WM9z3784) | 3:29 | 2024-02-15 | 2024-03-22 |
 | [training wheels](https://open.spotify.com/track/15JC7KI98dZxwWCfz1LiH7) | [Madelline](https://open.spotify.com/artist/7t6dcfG1BhMh3LTAXhxmeL) | [training wheels](https://open.spotify.com/album/4fDKMftKwXRPw7LJwuEs9h) | 3:30 | 2025-01-09 | 2025-02-21 |

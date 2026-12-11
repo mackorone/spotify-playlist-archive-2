@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 
 > 今週も話題の新曲を最速で。 Cover: 折坂悠太 \*👉 <a href="https://spice.eplus.jp/articles/351042">連動記事</a>をSPICEでチェック!
 
-[Spotify](https://open.spotify.com/user/spotify) - 256,954 likes - 70 songs - 4 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 256,959 likes - 70 songs - 4 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,4 +79,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWYBDycFJuxRt.md) - [plain]
 | 69 | [Spin](https://open.spotify.com/track/44ZHXqCQZD1eXqwYfCWERt) | [Nezumi Coo](https://open.spotify.com/artist/485gYZbLuEOqVA4QqYsXjs), [FiJA](https://open.spotify.com/artist/37yszP4OZkNSupZFSPGtKl) | [Spin](https://open.spotify.com/album/68K9sUI8ScFy1l54a83A7G) | 2:44 |
 | 70 | [眠らない夜だ](https://open.spotify.com/track/4aoRPl487k47P4suALZiLQ) | [HoSoVoSo](https://open.spotify.com/artist/7iIrHfIBAARkPX2T9nQg9g) | [眠らない夜だ](https://open.spotify.com/album/5ZfwkUqKCEuauYf2FtBk0W) | 4:12 |
 
-Snapshot ID: `AAAAAFHQgGcxmanrF/8SZXumXiy+pG5l`
+Snapshot ID: `AAAAAOQNTe/oogS9DgwE031gGVSa2wsa`

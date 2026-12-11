@@ -2,7 +2,7 @@
 
 ### [Blues : Crossroads](https://open.spotify.com/playlist/1S3Roy5fPEnChF8lNGIsbz)
 
-> More on glitchandgold.com\. Follow @glitchandgoldmusic on Insta for interviews, Radar features and new discoveries.Submit your music on glitchandgold.com
+> Delta classics, electric blues and new players carrying the sound forward\. Instagram: https:&\#x2F;&\#x2F;www.instagram.com&\#x2F;glitchandgoldmusic&\#x2F; \| Magazine: https:&\#x2F;&\#x2F;glitchandgold.com
 
 853 songs - 2 day 1 hr 23 min
 

@@ -2,9 +2,9 @@
 
 ### [Altar JP: オルタナティブ・ダンスミュージック](https://open.spotify.com/playlist/37i9dQZF1DXbiEfzyzIRj9)
 
-> 国内外のオルタナティブダンスミュージック  Cover: ATRIP \*金曜更新。マイライブラリに保存して毎週チェックしよう
+> 国内外のオルタナティブダンスミュージック  Cover: tamanaramen \*金曜更新。マイライブラリに保存して毎週チェックしよう
 
-2,732 songs - 8 day 6 hr 30 min
+2,733 songs - 8 day 6 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1889,6 +1889,7 @@
 | [Quiver](https://open.spotify.com/track/59AhbmCmtzcGVEYuzNXFIx) | [SILK](https://open.spotify.com/artist/01epL9hgF4G7guGkrnzR8a) | [Quiver](https://open.spotify.com/album/2VkVJMy7SwL3j758hgXbvO) | 3:01 | 2023-03-16 | 2023-05-12 |
 | [qué les pasó a mis amigos?](https://open.spotify.com/track/5m1V6BHPqQr9yNNoMfkdot) | [Ela Minus](https://open.spotify.com/artist/4rdJkXHNrMgowlwUdQAg8T), [Nick León](https://open.spotify.com/artist/3qOGTt4eTeEkCn3efhAGu2) | [qué les pasó a mis amigos?](https://open.spotify.com/album/5SmSZtFGvZ4eHV75gahuLZ) | 6:18 | 2026-08-06 | 2026-09-11 |
 | [qué les pasó a mis amigos? \- Loidis Reconfiguration](https://open.spotify.com/track/74CHGhbouRpYXHMzCGUQ5t) | [Ela Minus](https://open.spotify.com/artist/4rdJkXHNrMgowlwUdQAg8T), [Nick León](https://open.spotify.com/artist/3qOGTt4eTeEkCn3efhAGu2), [Loidis](https://open.spotify.com/artist/2TDYu0uxVowgHaYN6P14k2) | [qué les pasó a mis amigos?](https://open.spotify.com/album/68gsAe1eEPk4qKeqdHXp8U) | 8:47 | 2026-12-03 |  |
+| [R.A.M.E.N.](https://open.spotify.com/track/5liBmBZtI78VyafYQtpY1Q) | [tamanaramen](https://open.spotify.com/artist/06rauF4YCx0U1NALbqdlE3), [MIYACHI](https://open.spotify.com/artist/04mGcrL09AEKdlGVrjpf1P) | [R.A.M.E.N.](https://open.spotify.com/album/5pdqPF0QHvbnaCfzYxoOcY) | 3:04 | 2026-12-10 |  |
 | [R.I.P\. Sunset（HIROSHI WATANABE aka KAITO MIX）](https://open.spotify.com/track/4s4oBN6h20F9iFyvqlE8Ux) | [Yuki Kawamura](https://open.spotify.com/artist/5cIVT5Vnkk0oDDyL7Dg5oO), [Hiroshi Watanabe](https://open.spotify.com/artist/3YMGEE2v8JFucik7FvSndd) | [R.I.P\. Sunset（HIROSHI WATANABE aka KAITO MIX）](https://open.spotify.com/album/36rDd0T75cIF3txX3Tk5nw) | 9:42 | 2024-06-06 | 2024-08-09 |
 | [Rabeta](https://open.spotify.com/track/3QnnuT4AzvlRiNV5172hdh) | [Seimei](https://open.spotify.com/artist/7zZ9WviThpO5AVYmigIf3V) | [Above The City EP](https://open.spotify.com/album/63rXYijJvimSF6T4I9LGgN) | 5:00 | 2025-09-04 | 2025-11-21 |
 | [Radiance](https://open.spotify.com/track/4Z086HzCQqB2M0m8jme8rY) | [Amelie Lens](https://open.spotify.com/artist/5Ho1vKl1Uz8bJlk4vbmvmf) | [Radiance](https://open.spotify.com/album/4e7dw7ZW7rpfPxUfoLfDcu) | 5:38 | 2023-06-29 | 2023-08-25 |

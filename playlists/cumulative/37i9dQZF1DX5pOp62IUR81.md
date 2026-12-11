@@ -4,7 +4,7 @@
 
 > Doomsday is coming\. Listen to your favorite Marvel themes and get ready for Avengers: Doomsday in theaters soon.
 
-262 songs - 11 hr 37 min
+263 songs - 11 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [Avenge Us](https://open.spotify.com/track/32GsAXIZQazsXoNMOGPoE5) | [Laura Karpman](https://open.spotify.com/artist/13eA4oLnDowghtVUqwSZSD) | [What If...? \(Episode 5\) \[Original Soundtrack\]](https://open.spotify.com/album/4uyGVW6v2abc3us2YKqISB) | 1:26 | 2024-01-05 | 2025-11-05 |
 | [Avengers Campus: Welcome Recruits \- From "Avengers Campus"](https://open.spotify.com/track/2mlsgqVNU30bSsRTek4ShD) | [Avengers Campus Orchestra](https://open.spotify.com/artist/3KTUyf4Con2LUNQSXbK5BQ) | [Avengers Campus: Welcome Recruits \(From "Avengers Campus"\)](https://open.spotify.com/album/0gIc6g5egqPoMojPYR5OMA) | 11:55 | 2024-01-05 |  |
 | [Avengers: Age of Ultron Title](https://open.spotify.com/track/1Gr42a4vVKYW4hTgPjklvh) | [Brian Tyler](https://open.spotify.com/artist/109FvbnDVNag1UcJDVpFlr) | [Avengers: Age of Ultron \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0xJzVmrwTmCvzaXWzE7jbP) | 0:43 | 2024-01-05 |  |
+| [Avengers: Doomsday End Credits](https://open.spotify.com/track/0C8xBbOTpdeeHhhG1KXmRQ) | [Alan Silvestri](https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA) | [Avengers: Doomsday \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7IeUbl7C6wCDujoF0l2MLO) | 3:43 | 2026-12-11 |  |
 | [Battle of New York](https://open.spotify.com/track/19svu34uFyJDk9pRAzrFj2) | [Christophe Beck](https://open.spotify.com/artist/1GjWNGbMtHDQ7CNYf2d7cw), [Michael Paraskevas](https://open.spotify.com/artist/4fIXHW5d4kdlUQq5NWqi84) | [Hawkeye: Vol\. 1 \(Episodes 1\-3\) \[Original Soundtrack\]](https://open.spotify.com/album/6kEKPX5fzADIWcFc33qawM) | 3:49 | 2024-01-05 | 2026-04-15 |
 | [Black Tears](https://open.spotify.com/track/76MPOMsHa41j0AHZd7oFva) | [Tyler Bates](https://open.spotify.com/artist/75fIuwXxhZ1atNzWLMrgF0) | [Guardians of the Galaxy \(Original Score\)](https://open.spotify.com/album/3KxwtSwqC6Ed49laQpSlJM) | 2:43 | 2024-01-05 |  |
 | [Born Again](https://open.spotify.com/track/18zQTt3ifDv6iLni2YuXMg) | [Rihanna](https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H) | [Black Panther: Wakanda Forever \- Music From and Inspired By](https://open.spotify.com/album/06RK0wX4GqHcxBtHlVoGH5) | 3:33 | 2024-01-05 | 2026-04-15 |

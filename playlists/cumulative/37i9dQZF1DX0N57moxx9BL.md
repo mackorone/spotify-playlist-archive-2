@@ -4,7 +4,7 @@
 
 > Listen to the recent hits of Christian Rock\.  Cover: Adelitas Way
 
-335 songs - 21 hr 18 min
+337 songs - 21 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@
 | [Familiar Shadows](https://open.spotify.com/track/49DeQeEXxSm9IgQraS6VcV) | [Death Therapy](https://open.spotify.com/artist/2Prk8CqlCnhHCQ2nGK2kZo) | [Familiar Shadows](https://open.spotify.com/album/55nqt1kWFFIhWdhFlQvLj0) | 3:46 | 2021-05-28 | 2022-01-15 |
 | [Fear](https://open.spotify.com/track/1wadt2E2tdVBtijuvWykHz) | [The Letter Black](https://open.spotify.com/artist/7AH2bTtNIOYu24O3NuFxhG) | [Pain](https://open.spotify.com/album/5L4XEDTwh2E0wTEW84oPMm) | 3:45 | 2022-03-11 | 2024-04-19 |
 | [Fear](https://open.spotify.com/track/26VRGLG9WTk8GjTnxSjuLH) | [The Letter Black](https://open.spotify.com/artist/7AH2bTtNIOYu24O3NuFxhG) | [Pain](https://open.spotify.com/album/5SQnp6ujMnSkSCOQg2g0PV) | 3:45 | 2021-05-28 | 2025-02-15 |
-| [Fear My Roar](https://open.spotify.com/track/4KiyRhocRt1fL2O5ayYHOP) | [Peyton Parrish](https://open.spotify.com/artist/62uiaKAdkbY94iXJnXyKzc) | [Fear My Roar](https://open.spotify.com/album/4awFu7J2kLCLuHhPa9XhWW) | 3:27 | 2025-02-28 |  |
+| [Fear My Roar](https://open.spotify.com/track/4KiyRhocRt1fL2O5ayYHOP) | [Peyton Parrish](https://open.spotify.com/artist/62uiaKAdkbY94iXJnXyKzc) | [Fear My Roar](https://open.spotify.com/album/4awFu7J2kLCLuHhPa9XhWW) | 3:27 | 2025-02-28 | 2026-12-11 |
 | [Fear of Missing Out](https://open.spotify.com/track/4NvVIO4OXlYGLXTqcnl9EC) | [Honor & Glory](https://open.spotify.com/artist/16bPRQeTKQ7kM03xe3n3e6), [Disciple](https://open.spotify.com/artist/4D9k73VomKTnVQ6ROnt8IO) | [Honor & Glory](https://open.spotify.com/album/2itu4IaIrGFui5Y117djYw) | 4:31 | 2022-10-29 | 2024-08-31 |
 | [Feel](https://open.spotify.com/track/4Zi1CrhsOZdeg4RB9GeVXB) | [House of Heroes](https://open.spotify.com/artist/77JuhnpOBW0tatc1nJg6qB) | [Colors](https://open.spotify.com/album/7lEzSWasG7XYYuWGjXJpXs) | 3:20 | 2021-05-28 | 2025-05-01 |
 | [Feel](https://open.spotify.com/track/74mgWWBsRrri1fCY2BPILK) | [House of Heroes](https://open.spotify.com/artist/77JuhnpOBW0tatc1nJg6qB) | [Colors](https://open.spotify.com/album/0kDyz6pYuETYz1VQTo9P1I) | 3:20 | 2022-03-11 | 2024-04-19 |
@@ -129,6 +129,7 @@
 | [Garden of Shadows](https://open.spotify.com/track/2ydy3Yb4sG4bGc6MGIP2jU) | [Seventh Day Slumber](https://open.spotify.com/artist/6kFLnclYFc3gzpNt13wim5), [12 Stones](https://open.spotify.com/artist/0DrXhci3WAyo0WJv1RBOG6), [Starringo](https://open.spotify.com/artist/3az3UoKXQwxW9oI2Awbodj) | [Garden of Shadows](https://open.spotify.com/album/1WFCULlicIkBThTerLzGMW) | 3:28 | 2025-05-09 | 2025-06-01 |
 | [Get Behind Me](https://open.spotify.com/track/1YB5yZSciFB2PNoML0ZOhr) | [Emerson Day](https://open.spotify.com/artist/2rGlpKlL9sbKTES9sPsLuJ) | [Get Behind Me](https://open.spotify.com/album/2dztwnANbx13xfrRC6vDe8) | 3:45 | 2026-01-23 |  |
 | [Get Behind Me](https://open.spotify.com/track/56FFFla4vPelcCCQjljWHH) | [Emerson Day](https://open.spotify.com/artist/2rGlpKlL9sbKTES9sPsLuJ) | [Get Behind Me](https://open.spotify.com/album/2BEl2MSwngspgXkPDxyV9Y) | 3:45 | 2025-02-07 | 2026-01-24 |
+| [Gift of Grace](https://open.spotify.com/track/0ZpxV4RLetkcnJ4L4rjpEb) | [Peyton Parrish](https://open.spotify.com/artist/62uiaKAdkbY94iXJnXyKzc) | [Evangelcore 2](https://open.spotify.com/album/1nRk8lIHthNYuiPSILAyih) | 3:23 | 2026-12-11 |  |
 | [Glitch In The Matrix](https://open.spotify.com/track/4bxBCX9Iw9IMeQe1vsujqt) | [Manafest](https://open.spotify.com/artist/4uOFEWy9mIcvQbr03IbPcL) | [Learning How To Be Human](https://open.spotify.com/album/3VeyUPjz688xgL01XFUSjt) | 2:42 | 2024-06-28 | 2025-09-27 |
 | [GOD LIKE MINE](https://open.spotify.com/track/0dxzsEv8UhVAFejUFKrfGa) | [Alive City](https://open.spotify.com/artist/5Toah6plT6mSqAKVffLAj5), [Quasarpro](https://open.spotify.com/artist/0LHG14z6WbWvKtUNTMF7Ww) | [GOD LIKE MINE](https://open.spotify.com/album/3kadN9C49ygTXwJT5ANU8q) | 2:47 | 2024-06-28 |  |
 | [GODLESS](https://open.spotify.com/track/5hQYAOxNmbCtiA8Gt5hJAm) | [Demon Hunter](https://open.spotify.com/artist/6f3a43i1MJZwdjEpV1M0oH), [Richie Faulkner](https://open.spotify.com/artist/2L4LdKZ3irp0KZ8ICiSXxS) | [GODLESS](https://open.spotify.com/album/04lvWoFp95y8I89lNt3anU) | 4:54 | 2022-10-29 | 2024-06-29 |
@@ -162,6 +163,7 @@
 | [Jericho](https://open.spotify.com/track/3fJVGWu0D6AA6G5v02Z5fe) | [Grace Graber](https://open.spotify.com/artist/5zKLAqfSLwj61spd5ereRK) | [Jericho](https://open.spotify.com/album/1UWdia2euIwkicsOj4QZeA) | 2:53 | 2026-09-25 |  |
 | [just look at HIM](https://open.spotify.com/track/7vj2tW89HC3WDK5ijLNZXp) | [The Band JAREN](https://open.spotify.com/artist/41z8g885N9Yip6AGuV5TGX) | [just look at HIM](https://open.spotify.com/album/0C3EDOYCgh2Wik5SQtkRs5) | 3:09 | 2026-04-10 | 2026-06-27 |
 | [Keep On](https://open.spotify.com/track/45DKhoX10YPqu1MKzE7kZ0) | [Swytt Poblete](https://open.spotify.com/artist/3KdxCKUQCLD8t7jTiLxPQI), [Bro Justin](https://open.spotify.com/artist/3mEwMuyf1W27Uii5xPArh3), [Ruth Lee Resuello](https://open.spotify.com/artist/2t2lODOqTfxQh0CyN6Wx20) | [Keep On](https://open.spotify.com/album/3GKqCEO8tlNqoGuc3TdJCu) | 4:15 | 2023-11-17 | 2024-05-11 |
+| [Kingdom](https://open.spotify.com/track/7w6O1Ng8izNaWy1Z1scY8o) | [Bloodlines](https://open.spotify.com/artist/3k68PbSm8ImpXNBKuhoC4s) | [To A Thousand Generations](https://open.spotify.com/album/4OPExDS09FAwEfXutlwBUR) | 2:51 | 2026-12-11 |  |
 | [KINGDOM COME](https://open.spotify.com/track/4V0XVB84bt1Dhu8kcJXvy5) | [aftrthght](https://open.spotify.com/artist/0m4Lfr9tvsHyYOUWhsbSKY), [CHANGETHEWXRLD](https://open.spotify.com/artist/2EoePmwsrpFvAgaJa5Soxe) | [KINGDOM](https://open.spotify.com/album/0iQ6ubCreyPmqyDebWPAyf) | 2:32 | 2024-06-28 | 2026-11-14 |
 | [La Verdad](https://open.spotify.com/track/5bzYivepxtHfBzE7tBvUPs) | [Zona 7](https://open.spotify.com/artist/00NjBHJBqHJXIiKr9OLAhI) | [La Verdad](https://open.spotify.com/album/3GXG3VarQFE1fn0RwBGapZ) | 3:54 | 2023-11-17 | 2024-08-10 |
 | [Lazarus](https://open.spotify.com/track/4Ku8uqOCqyxCf99iI3OLHP) | [Bellarive](https://open.spotify.com/artist/65NvBV0QogJroXpNLUTJyX) | [Before There Was](https://open.spotify.com/album/5OFTKeciwZwpxna07JM5YX) | 5:04 | 2021-05-28 | 2025-05-10 |
@@ -217,7 +219,7 @@
 | [PARALLEL \- Live](https://open.spotify.com/track/0zENtJckaa2Nn4XKoKwPZK) | [For All Seasons](https://open.spotify.com/artist/5ucjhW0VidVLW5TegvgxSf) | [PARALLEL \(Live\)](https://open.spotify.com/album/4WzVV8wFMiPCPJwLeQ7AK8) | 5:38 | 2024-11-01 | 2026-07-25 |
 | [Peace Be Still](https://open.spotify.com/track/0h5ryjBkEbR3cpHtCZ7PCy) | [Seventh Day Slumber](https://open.spotify.com/artist/6kFLnclYFc3gzpNt13wim5), [Kutless](https://open.spotify.com/artist/3lLT23km6QvzYCojCXAYtX) | [Peace Be Still](https://open.spotify.com/album/1byLaOowXxQUP6Ky7RYOau) | 4:10 | 2026-10-16 |  |
 | [Peace That Starts the War](https://open.spotify.com/track/3GDGBicHo5vRMYOEvqSURs) | [Wolves At The Gate](https://open.spotify.com/artist/0Z88iXWc4YVhtu1eFtsGk6) | [Peace That Starts the War](https://open.spotify.com/album/0OATjVGmqFTN2tNFzqxsSk) | 2:48 | 2022-03-11 | 2024-06-29 |
-| [Pls Snd Hlp](https://open.spotify.com/track/35WTnp0eA67s67qTJ7JUEu) | [Death Therapy](https://open.spotify.com/artist/2Prk8CqlCnhHCQ2nGK2kZo) | [Melancholy Machines](https://open.spotify.com/album/43yeYEvwskGrlzy2j4IDqz) | 4:15 | 2022-01-14 |  |
+| [Pls Snd Hlp](https://open.spotify.com/track/35WTnp0eA67s67qTJ7JUEu) | [Death Therapy](https://open.spotify.com/artist/2Prk8CqlCnhHCQ2nGK2kZo) | [Melancholy Machines](https://open.spotify.com/album/43yeYEvwskGrlzy2j4IDqz) | 4:15 | 2022-01-14 | 2026-12-11 |
 | [Praise](https://open.spotify.com/track/0Gvf5ZI9U0sLdUR8pe97Yv) | [Seventh Day Slumber](https://open.spotify.com/artist/6kFLnclYFc3gzpNt13wim5) | [Praise](https://open.spotify.com/album/3hzXl64gTaHZPKkm3gpiAU) | 3:38 | 2026-02-14 | 2026-10-17 |
 | [Praise With Everything \- Live](https://open.spotify.com/track/1O3NkK3h81fmNyW40GpUof) | [Planetshakers](https://open.spotify.com/artist/5A0SFJQSdSjFHGcndiGT1s) | [Praise With Everything \(Live\)](https://open.spotify.com/album/38QL3vikchBG5Kl8fT7xvF) | 2:34 | 2025-07-11 |  |
 | [Pray For You](https://open.spotify.com/track/52NyGaMBUmFvahSs4PoAoN) | [Manafest](https://open.spotify.com/artist/4uOFEWy9mIcvQbr03IbPcL) | [Pray For You](https://open.spotify.com/album/0obF1MB6AblOu6vUii5VcY) | 2:56 | 2026-10-16 | 2026-11-27 |

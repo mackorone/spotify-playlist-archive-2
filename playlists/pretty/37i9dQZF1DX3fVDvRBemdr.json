@@ -1,15 +1,47 @@
 {
   "description": "De nieuwste Hollands & Volkspop. Cover: Rene Froger & Tino Martin",
-  "num_followers": 156609,
+  "num_followers": 156620,
   "original_name": "Liever Hollands",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIXQv4LCYUyK9YVk8VkFyAKg6RL6",
+  "snapshot_id": "AAAAAEbj2Doa/J1pplNJ9sI9W52s+lbM",
   "tracks": [
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Droomdate",
+        "url": "https://open.spotify.com/album/4goVovfdir8vXidF1GapC1"
+      },
+      "artists": [
+        {
+          "name": "Daymian Van Os",
+          "url": "https://open.spotify.com/artist/0wJ3lSX1D60OTNub53er9p"
+        }
+      ],
+      "duration_ms": 153411,
+      "name": "Droomdate",
+      "url": "https://open.spotify.com/track/7I6L9oHYrWyDhyGDGviq1f"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Gas Erop",
+        "url": "https://open.spotify.com/album/5EMTqKvDyV2Bo8Jv71DwOX"
+      },
+      "artists": [
+        {
+          "name": "Leev",
+          "url": "https://open.spotify.com/artist/7FKzn9rRpQYeNSouksgMzy"
+        }
+      ],
+      "duration_ms": 133609,
+      "name": "Gas Erop",
+      "url": "https://open.spotify.com/track/3YA3kaUtBWXOOyfGSfRd6L"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "We Gaan Nog Lang Niet Omhoog",
         "url": "https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw"
@@ -29,7 +61,7 @@
       "url": "https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Stekker Uit De Klok",
         "url": "https://open.spotify.com/album/7FRRf2V4jaTkI14Bpn5a95"
@@ -45,7 +77,7 @@
       "url": "https://open.spotify.com/track/00kgiVBk00nEAoty3Y633h"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Rozen",
         "url": "https://open.spotify.com/album/3WT5OMjy3xsUho9IaMk97Y"
@@ -61,7 +93,23 @@
       "url": "https://open.spotify.com/track/0oxdLeDxRsSkmo7EpT29GU"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Tinderella",
+        "url": "https://open.spotify.com/album/6ka6VJSwOzUQibJ5LIX7jn"
+      },
+      "artists": [
+        {
+          "name": "Mike Oskam",
+          "url": "https://open.spotify.com/artist/4h0EhiZy6kumY4jKmqWjBc"
+        }
+      ],
+      "duration_ms": 146417,
+      "name": "Tinderella",
+      "url": "https://open.spotify.com/track/4oHWyndWXdLKL1wnkP5aMr"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Een Nacht In Napoli",
         "url": "https://open.spotify.com/album/1wA9f1cLuZQksu5HIUt76x"
@@ -77,7 +125,27 @@
       "url": "https://open.spotify.com/track/3pWeWUvsXKVvdJ2cRTQvoY"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Japan",
+        "url": "https://open.spotify.com/album/3S2lvz2tnFA9SP4XolJ41t"
+      },
+      "artists": [
+        {
+          "name": "Ray & Beer",
+          "url": "https://open.spotify.com/artist/3CA4JmxdhbaXZbbEq07TRt"
+        },
+        {
+          "name": "Dries Roelvink",
+          "url": "https://open.spotify.com/artist/2eIeNd8ZrIkk8R4q3zud09"
+        }
+      ],
+      "duration_ms": 164115,
+      "name": "Japan",
+      "url": "https://open.spotify.com/track/6dzif51PZSPmaemIrrnfyi"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Gezelligheidsdier",
         "url": "https://open.spotify.com/album/7eNtzN3qTNStyQpD5p3qpU"
@@ -97,87 +165,7 @@
       "url": "https://open.spotify.com/track/17QtUCnGatxnb0ojq2NzlZ"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Melody (Voor Altijd bij Jou)",
-        "url": "https://open.spotify.com/album/5dA0qv0D6SyLanWLsXQacC"
-      },
-      "artists": [
-        {
-          "name": "Frank Van Etten",
-          "url": "https://open.spotify.com/artist/6idunrSGiChqlZG6MJVhHM"
-        }
-      ],
-      "duration_ms": 263333,
-      "name": "Het Is Goed Zo",
-      "url": "https://open.spotify.com/track/227CQhjYjkxdlhO0PCyIKx"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Wat Er Ook Gebeurt",
-        "url": "https://open.spotify.com/album/3t6S0cPjutD4ab6YSVcITu"
-      },
-      "artists": [
-        {
-          "name": "Ammar",
-          "url": "https://open.spotify.com/artist/4EqldbhBZVOhfGdAFG0zRb"
-        }
-      ],
-      "duration_ms": 156750,
-      "name": "Wat Er Ook Gebeurt",
-      "url": "https://open.spotify.com/track/6tU1VpAdiHQ2J7KPeYGyfZ"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Zolang Jij Bij Me Bent",
-        "url": "https://open.spotify.com/album/28iuzfagQ6POKedlzDHtJl"
-      },
-      "artists": [
-        {
-          "name": "Maxim Froger",
-          "url": "https://open.spotify.com/artist/1DBS9sxZ31hPIcJmdH16te"
-        }
-      ],
-      "duration_ms": 181078,
-      "name": "Zolang Jij Bij Me Bent",
-      "url": "https://open.spotify.com/track/361rDaKbBy1kg5kUmNK0ii"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Gisteren Heeft Zij Mij Verlaten",
-        "url": "https://open.spotify.com/album/3KW73pGx7n5poLKiNyytQ6"
-      },
-      "artists": [
-        {
-          "name": "William Burg",
-          "url": "https://open.spotify.com/artist/4NsbHQrXLybMMQCmVBHo2y"
-        }
-      ],
-      "duration_ms": 197954,
-      "name": "Gisteren Heeft Zij Mij Verlaten",
-      "url": "https://open.spotify.com/track/2x7IfKhCLdFyaXCGTbUFus"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Zorgen Voor Later",
-        "url": "https://open.spotify.com/album/4Or7EDG7XKeUur6wbT0IF7"
-      },
-      "artists": [
-        {
-          "name": "Danilo Kuiters",
-          "url": "https://open.spotify.com/artist/4kTi1Mu4eeie3aIRImqdyu"
-        }
-      ],
-      "duration_ms": 156023,
-      "name": "Zorgen Voor Later",
-      "url": "https://open.spotify.com/track/3h0GaeiIk4152otRa35KA6"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Als ik maar je laatste ben",
         "url": "https://open.spotify.com/album/6LNkxvWtiuyN2hswXHDSCa"
@@ -193,7 +181,119 @@
       "url": "https://open.spotify.com/track/1RIhmgDsfScrcJHR7cjhYO"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Melody (Voor Altijd bij Jou)",
+        "url": "https://open.spotify.com/album/5dA0qv0D6SyLanWLsXQacC"
+      },
+      "artists": [
+        {
+          "name": "Frank Van Etten",
+          "url": "https://open.spotify.com/artist/6idunrSGiChqlZG6MJVhHM"
+        }
+      ],
+      "duration_ms": 263333,
+      "name": "Het Is Goed Zo",
+      "url": "https://open.spotify.com/track/227CQhjYjkxdlhO0PCyIKx"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Wat Er Ook Gebeurt",
+        "url": "https://open.spotify.com/album/3t6S0cPjutD4ab6YSVcITu"
+      },
+      "artists": [
+        {
+          "name": "Ammar",
+          "url": "https://open.spotify.com/artist/4EqldbhBZVOhfGdAFG0zRb"
+        }
+      ],
+      "duration_ms": 156750,
+      "name": "Wat Er Ook Gebeurt",
+      "url": "https://open.spotify.com/track/6tU1VpAdiHQ2J7KPeYGyfZ"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Zolang Jij Bij Me Bent",
+        "url": "https://open.spotify.com/album/28iuzfagQ6POKedlzDHtJl"
+      },
+      "artists": [
+        {
+          "name": "Maxim Froger",
+          "url": "https://open.spotify.com/artist/1DBS9sxZ31hPIcJmdH16te"
+        }
+      ],
+      "duration_ms": 181078,
+      "name": "Zolang Jij Bij Me Bent",
+      "url": "https://open.spotify.com/track/361rDaKbBy1kg5kUmNK0ii"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Gisteren Heeft Zij Mij Verlaten",
+        "url": "https://open.spotify.com/album/3KW73pGx7n5poLKiNyytQ6"
+      },
+      "artists": [
+        {
+          "name": "William Burg",
+          "url": "https://open.spotify.com/artist/4NsbHQrXLybMMQCmVBHo2y"
+        }
+      ],
+      "duration_ms": 197954,
+      "name": "Gisteren Heeft Zij Mij Verlaten",
+      "url": "https://open.spotify.com/track/2x7IfKhCLdFyaXCGTbUFus"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Meer Dan Ooit Gevraagd",
+        "url": "https://open.spotify.com/album/02hq5PdowY3wfR0mCg8jy6"
+      },
+      "artists": [
+        {
+          "name": "Janah Louard",
+          "url": "https://open.spotify.com/artist/0crBgCRDfk6blrpkwQeTYq"
+        }
+      ],
+      "duration_ms": 161443,
+      "name": "Meer Dan ooit Gevraagd",
+      "url": "https://open.spotify.com/track/7AnCELHyFiO4zjGvrN9Cq4"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Zorgen Voor Later",
+        "url": "https://open.spotify.com/album/4Or7EDG7XKeUur6wbT0IF7"
+      },
+      "artists": [
+        {
+          "name": "Danilo Kuiters",
+          "url": "https://open.spotify.com/artist/4kTi1Mu4eeie3aIRImqdyu"
+        }
+      ],
+      "duration_ms": 156023,
+      "name": "Zorgen Voor Later",
+      "url": "https://open.spotify.com/track/3h0GaeiIk4152otRa35KA6"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "De Zomer Van Mijn Leven",
+        "url": "https://open.spotify.com/album/71xtpUzesywtHdDgZutABm"
+      },
+      "artists": [
+        {
+          "name": "Quinten Grift",
+          "url": "https://open.spotify.com/artist/0ApOZ015YpeopzLyCTGmUi"
+        }
+      ],
+      "duration_ms": 180500,
+      "name": "De Zomer Van Mijn Leven",
+      "url": "https://open.spotify.com/track/7tqGjMLHW6YPmHKZBmEhDy"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Duizend Nieuwe Wegen",
         "url": "https://open.spotify.com/album/365gS21LFVXHd8YeL35HZJ"
@@ -209,7 +309,7 @@
       "url": "https://open.spotify.com/track/3YxpzRCacY2fM6zKdaMIJV"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Weet je",
         "url": "https://open.spotify.com/album/0l3E6Ff0EFUPjIGkFEmJP2"
@@ -225,7 +325,7 @@
       "url": "https://open.spotify.com/track/6dN7SvAW0YmuyvVKit4tUt"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Als je mij nu kon zien",
         "url": "https://open.spotify.com/album/1oOhZm3gKmtuWVn8upqkH5"
@@ -241,7 +341,7 @@
       "url": "https://open.spotify.com/track/1CSZ8aRNQQ8TjSW4ZjY7Bw"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Vlinders",
         "url": "https://open.spotify.com/album/71is3fQG4sfVH8pbOLCssp"
@@ -257,7 +357,7 @@
       "url": "https://open.spotify.com/track/1kYo0gziAjD4oe9iHWQLr3"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Jij Kan Alles Aan Me Kwijt",
         "url": "https://open.spotify.com/album/0rlwG7ADxEP3ayDP2uAtjD"
@@ -273,7 +373,7 @@
       "url": "https://open.spotify.com/track/6DhYFNbxDluQpHxpmtfItH"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Op De B\u00fchne",
         "url": "https://open.spotify.com/album/05PlHQmrLDUfgfELqcQmei"
@@ -289,7 +389,7 @@
       "url": "https://open.spotify.com/track/0q45SqL7C7uG4u8UCbmz8p"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Je Leeft Maar Ene Keer",
         "url": "https://open.spotify.com/album/02LlsDMwvj1bsTsUdNmgdN"
@@ -305,7 +405,7 @@
       "url": "https://open.spotify.com/track/2Kk1MCZRA7o5lQJ3Vwj8RH"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "We Doen Het Vandaag",
         "url": "https://open.spotify.com/album/0pIbgoavaKq189WidrFlOK"
@@ -321,7 +421,7 @@
       "url": "https://open.spotify.com/track/19PuSPNSIkWOydJeKmsy2n"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "H\u00e9 Jij",
         "url": "https://open.spotify.com/album/6yp4xRj2PFBWu6UmAZq1fp"
@@ -337,7 +437,7 @@
       "url": "https://open.spotify.com/track/6J8i09HsgwXGKVpbJa0UlM"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ze Noemen Mij Een Zangertje",
         "url": "https://open.spotify.com/album/0As9cSK4jSNYHSr9eR74qu"
@@ -353,7 +453,7 @@
       "url": "https://open.spotify.com/track/1TXUthLsghZLPyXV3WJdAE"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Vrienden Voor Altijd",
         "url": "https://open.spotify.com/album/6HUkKUsSc7gvuyQ4yLjbhI"
@@ -377,7 +477,7 @@
       "url": "https://open.spotify.com/track/3WmyRqkjV14uKcueq03IEV"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Dat Ik Je Zie",
         "url": "https://open.spotify.com/album/7E6x182kA3x2OYMWYQ6KZS"
@@ -397,7 +497,7 @@
       "url": "https://open.spotify.com/track/64vwRYnUDKYLFMyeioYbgc"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Hey Poes",
         "url": "https://open.spotify.com/album/5eKGfJrhNXed8KYrsJAOkp"
@@ -417,7 +517,7 @@
       "url": "https://open.spotify.com/track/3or3wODEzHipOyhbn9GBZp"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ja, Ja, JA!",
         "url": "https://open.spotify.com/album/2SXqmET9EqTY2SRxxFkvXn"
@@ -433,7 +533,7 @@
       "url": "https://open.spotify.com/track/5GeLEHdoQ9IdhhwBM2U535"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Laatste Zomernacht",
         "url": "https://open.spotify.com/album/3zf7LSK0lSUsjfJfvfWirf"
@@ -449,7 +549,7 @@
       "url": "https://open.spotify.com/track/3uCJLWmbMYExNHQIIaKUpA"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "100 Keer Gebeld",
         "url": "https://open.spotify.com/album/5kMTkRu0KV94z7m4Ux5iS4"
@@ -469,7 +569,7 @@
       "url": "https://open.spotify.com/track/3xeTZ8ojNqFUj1K2L4QH1F"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Kom Wat Dichterbij",
         "url": "https://open.spotify.com/album/1Fdb8kr7ugnZrYk0U9Ec5t"
@@ -493,7 +593,7 @@
       "url": "https://open.spotify.com/track/3XncYQxQNxfd9XYVgw5at7"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Tranen in 't zand",
         "url": "https://open.spotify.com/album/7HVKekpzn0Dj1yZr9d5ZED"
@@ -509,7 +609,7 @@
       "url": "https://open.spotify.com/track/3tr9OVrMatOa0t3FQNKRcz"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Kapot Van Jou",
         "url": "https://open.spotify.com/album/6X9Far7k1lUkJdeID5Ne7J"
@@ -525,7 +625,7 @@
       "url": "https://open.spotify.com/track/3PLgTcVnBsWvJWRS0k7vgk"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Hier Heb Ik Geen Tijd Meer Voor",
         "url": "https://open.spotify.com/album/4YrVk8426Rnbt5pyHuhIxL"
@@ -541,7 +641,7 @@
       "url": "https://open.spotify.com/track/0UH9tn3DjHthal2jDGRiUY"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Roots (Live in Carr\u00e9)",
         "url": "https://open.spotify.com/album/6YatVRjJ4rxpbneaNrU9D0"
@@ -557,7 +657,7 @@
       "url": "https://open.spotify.com/track/3uSQZrLZHI86cRqhM098Jt"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Als De Morgen Niet Bestaat",
         "url": "https://open.spotify.com/album/0uWuYD4VkwaUEq0o045ObB"
@@ -573,7 +673,7 @@
       "url": "https://open.spotify.com/track/5RZZKaOwxVD78IRwnZztHr"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Waar Ben Jij",
         "url": "https://open.spotify.com/album/1oaWbAqd6MMkVmYXTer7a5"
@@ -589,7 +689,7 @@
       "url": "https://open.spotify.com/track/3urXPhe8sZOz3yVAr3Z1H4"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Onderweg",
         "url": "https://open.spotify.com/album/2u5c3GvKrTaEoWAr9XmKSH"
@@ -605,7 +705,7 @@
       "url": "https://open.spotify.com/track/1M2eFR96x0IwVDD2G6Gdns"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "6 Planken",
         "url": "https://open.spotify.com/album/4gJ1IkNvRTSop8o7lPCKtI"
@@ -621,7 +721,7 @@
       "url": "https://open.spotify.com/track/6TXR29qsRYppdeUAw8RFan"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Fout & Stout",
         "url": "https://open.spotify.com/album/4bTO6aBV8HT7H1a6YgscWW"
@@ -637,7 +737,7 @@
       "url": "https://open.spotify.com/track/2mujYhFncM9ZKjMICIg7e7"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Leuke Dingen Doen (feat. Frank van Etten)",
         "url": "https://open.spotify.com/album/04ZhUtqJ4zEiS7qHQph3o8"
@@ -657,7 +757,7 @@
       "url": "https://open.spotify.com/track/6Rkcpb23SaT06PwMhXuyrB"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Onderweg Naar Jou",
         "url": "https://open.spotify.com/album/2ova964V0MHnEDVI468g5U"
@@ -681,7 +781,7 @@
       "url": "https://open.spotify.com/track/6aymBfPvCnwI3roMDFbUFK"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Groener Gras",
         "url": "https://open.spotify.com/album/5LK8IluUokUEfSok27v9Bg"
@@ -697,7 +797,7 @@
       "url": "https://open.spotify.com/track/3w86PY943GX7h02tgAQ9U1"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "We Leven Nu",
         "url": "https://open.spotify.com/album/3fesxYwu5kTqlJSugmcl8t"
@@ -713,7 +813,7 @@
       "url": "https://open.spotify.com/track/4ccQXzAjVQ0DGpWiWTVT2J"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Een 10",
         "url": "https://open.spotify.com/album/6RYXkuJUDG9SxmWeXn3zfX"
@@ -729,7 +829,7 @@
       "url": "https://open.spotify.com/track/2AJ2Zrn6xpdlBXX0bSnKmK"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Verstand Op Nul",
         "url": "https://open.spotify.com/album/5jBJOyaf5FgUeTzG2XU15E"
@@ -745,7 +845,7 @@
       "url": "https://open.spotify.com/track/79LahQP0yARLnQyQs2Fvt6"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Heb Ons Bed Op Marktplaats Gezet",
         "url": "https://open.spotify.com/album/3X1fZ31lO0WUL8JwP17O3X"
@@ -761,7 +861,7 @@
       "url": "https://open.spotify.com/track/3jZ2ifOVMHEXv8nnYICa7p"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Wees Voorzichtig Met Mijn Hart",
         "url": "https://open.spotify.com/album/7n2kmd04Cvy0v5fW3K7gAW"
@@ -777,7 +877,7 @@
       "url": "https://open.spotify.com/track/7gKc80RPemdMXkjvMW6bUc"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Bid Nu Tot God",
         "url": "https://open.spotify.com/album/6icBl1va1Bzrips13dLX0w"
@@ -793,7 +893,7 @@
       "url": "https://open.spotify.com/track/5uppUSsYBpad6cFgtFQY6c"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Bovenop de tafel",
         "url": "https://open.spotify.com/album/7tTen1Shhe0fYPZehaPC1M"
@@ -809,7 +909,7 @@
       "url": "https://open.spotify.com/track/4QJjMMznOjbWiVWQPEbvgk"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Alles Wat Ik Zocht",
         "url": "https://open.spotify.com/album/5AGJtJk38H5fOpiUHEKCcJ"
@@ -825,7 +925,7 @@
       "url": "https://open.spotify.com/track/7nWkh4euucX6Eb4ZHjuJyH"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Tijdmachine",
         "url": "https://open.spotify.com/album/2wkR4izGobDdty3PAHOn2f"
@@ -841,7 +941,7 @@
       "url": "https://open.spotify.com/track/06002juDNBuy3dpBm4OBm6"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Mijn Jongen",
         "url": "https://open.spotify.com/album/5QK53RLtI2ALiIs5AMewru"
@@ -857,7 +957,7 @@
       "url": "https://open.spotify.com/track/4U7VKqY43DgWwSC00tGjUk"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Hossel Voor Een Mossel",
         "url": "https://open.spotify.com/album/3rQpOVvO8wlnieWApiIG5I"
@@ -873,7 +973,7 @@
       "url": "https://open.spotify.com/track/7kar9hgsl2L6eTAPAYghjh"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Soms Laat Je Me Lachen",
         "url": "https://open.spotify.com/album/6P3yMZcnwjrDKP4FJhsh8V"
@@ -889,7 +989,7 @@
       "url": "https://open.spotify.com/track/0IJI3o2QnDAtVk32S7uQ8B"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Leef M\u2019n Leven In De Nacht",
         "url": "https://open.spotify.com/album/5S4XihygpXpXzJFioWLPYq"
@@ -905,7 +1005,7 @@
       "url": "https://open.spotify.com/track/1RzvJe3Ekj6pQKgjKmrVl2"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Had Het Kunnen Weten",
         "url": "https://open.spotify.com/album/6nNkIVDDAdC4aEzCrXSzCT"
@@ -921,7 +1021,7 @@
       "url": "https://open.spotify.com/track/0WO3EvGq6IxYPZvtjkDUJd"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Het Gaat Gebeuren...",
         "url": "https://open.spotify.com/album/1xAnXTBNXdYnbur72qM1pk"
@@ -937,7 +1037,7 @@
       "url": "https://open.spotify.com/track/6F5TLHftd7S49x1y0R7QYY"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Totdat De Wereld Naar Je Lacht",
         "url": "https://open.spotify.com/album/0JQ8R38mWUnF8X7ggahku6"
@@ -953,7 +1053,7 @@
       "url": "https://open.spotify.com/track/60Hz4daid6le3wTmdpu2fX"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Leef Nu M'n Eigen Leventje",
         "url": "https://open.spotify.com/album/2XunszODRd4JUofq97AJGw"
@@ -969,7 +1069,7 @@
       "url": "https://open.spotify.com/track/4Bd89kt18VcL1dgfnWpHu5"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Ga Weer Met de Vlam in de Pijp",
         "url": "https://open.spotify.com/album/7lfkxrlgTpm4TzOItgPag9"
@@ -985,7 +1085,7 @@
       "url": "https://open.spotify.com/track/2Ik8GTNn7pJXVRuZvmdqqR"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "112",
         "url": "https://open.spotify.com/album/3alD7DzwO5fygXFsrkz6wG"
@@ -1001,7 +1101,7 @@
       "url": "https://open.spotify.com/track/2HdCbn8TsRzAq1aTQZhUav"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Lijn 10",
         "url": "https://open.spotify.com/album/02qPmaQKgqYywBocD50eRh"
@@ -1017,7 +1117,7 @@
       "url": "https://open.spotify.com/track/2j8ALZQX5tK73UVzXLMRUs"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Klootzak",
         "url": "https://open.spotify.com/album/0y3c0J3WfbamdJDjkOzAXa"
@@ -1033,7 +1133,7 @@
       "url": "https://open.spotify.com/track/3uEU0UV8r09QwkofJd2hy8"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Dinero",
         "url": "https://open.spotify.com/album/4dr6QMEKIgNSUG6w4KPko1"
@@ -1049,7 +1149,7 @@
       "url": "https://open.spotify.com/track/3sKhhYulE7P91aQbse7slm"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Kan Jij Wel Kiezen",
         "url": "https://open.spotify.com/album/7srTDGb3prZNkb2cn5Wvlp"
@@ -1065,7 +1165,7 @@
       "url": "https://open.spotify.com/track/4J57KNDROyNm7RN8sEEB2H"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Amarillo",
         "url": "https://open.spotify.com/album/1XLgsHDoyPju3itFfsdKiH"
@@ -1081,7 +1181,7 @@
       "url": "https://open.spotify.com/track/1wrQccu69oY8PujdEeW9nM"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Als Die Gratis Is",
         "url": "https://open.spotify.com/album/14pxpnp7ojRHEs2HePNahe"
@@ -1097,7 +1197,7 @@
       "url": "https://open.spotify.com/track/4Ivd5ighhu4bUzPNs2VOzu"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Nog Eentje Dan",
         "url": "https://open.spotify.com/album/4fl3wzHlGD7CHyCq8L3cWc"
@@ -1113,7 +1213,7 @@
       "url": "https://open.spotify.com/track/3k43HK0AaqZyhzkJK8DDro"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Mama",
         "url": "https://open.spotify.com/album/6P7lrELyFnQD7QquzPVhpx"
@@ -1129,7 +1229,7 @@
       "url": "https://open.spotify.com/track/6fnXhJWf8b7SChzFCi2V7Q"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Valse Start",
         "url": "https://open.spotify.com/album/6XrOfwMzOUBAl7y15W8tnF"
@@ -1145,7 +1245,7 @@
       "url": "https://open.spotify.com/track/1jemmXmlgoQOXsHyGyb5DM"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Pak Het Geluk",
         "url": "https://open.spotify.com/album/4Xgps5JIwhbbbnWhkZ4eTQ"
@@ -1161,7 +1261,7 @@
       "url": "https://open.spotify.com/track/4kyRyy56ZCPl3SHrSQq2nw"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Pak Wat Je Pakken Kan",
         "url": "https://open.spotify.com/album/24IjUusnVdooVhOmusjoWC"
@@ -1177,7 +1277,7 @@
       "url": "https://open.spotify.com/track/5MoUUAJ6JTyGTm4sU3TzMp"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Vallen & Opstaan",
         "url": "https://open.spotify.com/album/5aJEJMgEAJEghoEl9ZTDRe"
@@ -1193,7 +1293,7 @@
       "url": "https://open.spotify.com/track/1bENbibgY1mG7weZC6UBXs"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Partytent",
         "url": "https://open.spotify.com/album/3fGwD8nd8KY9Sk7kesDSOU"
@@ -1213,7 +1313,7 @@
       "url": "https://open.spotify.com/track/5HndG3ksWnTSf32DUvpyUM"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Nooit Meer Weg",
         "url": "https://open.spotify.com/album/7yVu2W8COcxfpmgYD1yx6h"
@@ -1229,7 +1329,7 @@
       "url": "https://open.spotify.com/track/66BmFTlWkLHkCyBvjd7FLS"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Vanavond zijn we vrij",
         "url": "https://open.spotify.com/album/2EzXiteeUvb1yO3OOv4dG1"
@@ -1245,7 +1345,7 @@
       "url": "https://open.spotify.com/track/4VdjGmex4qvEPybRlg7FYK"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Uit Mijn Stekker",
         "url": "https://open.spotify.com/album/1OXwKLqjPSzNsTaZicpfUT"
@@ -1261,7 +1361,7 @@
       "url": "https://open.spotify.com/track/4fuXPWmNaHVK3uvwBjyrwH"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Don Juan",
         "url": "https://open.spotify.com/album/0qZSbOfk4tK06722DOdduv"
@@ -1277,7 +1377,7 @@
       "url": "https://open.spotify.com/track/6aNZD8vntHkk8M5yARpEuL"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "My Little Lady",
         "url": "https://open.spotify.com/album/26rpWpV8qFClptDjSXWHec"
@@ -1293,7 +1393,7 @@
       "url": "https://open.spotify.com/track/0gGePUZ5hNrtrCdtP7VEKe"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Houdini",
         "url": "https://open.spotify.com/album/1B0t8mqium7NAuaEycybxy"
@@ -1309,7 +1409,7 @@
       "url": "https://open.spotify.com/track/0u3ApEw00CVHDl03BPAcza"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Niks Aan De Hand Dag",
         "url": "https://open.spotify.com/album/6wAoaeJQ82uXN0QBHVOZ9j"
@@ -1325,7 +1425,7 @@
       "url": "https://open.spotify.com/track/1e1n10ufGpD0djFh0h3T78"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Terug Bij Mij",
         "url": "https://open.spotify.com/album/632FPOQ9TbwaTB0zviAflo"
@@ -1341,7 +1441,7 @@
       "url": "https://open.spotify.com/track/11Cdudg1aqYCyuiwX605RI"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Nieuwe verhalen",
         "url": "https://open.spotify.com/album/6deZqqYD15briV6rNvwjt3"
@@ -1357,7 +1457,7 @@
       "url": "https://open.spotify.com/track/2t4ezDaOLjk9OhgrQwG0Gz"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Polonaise door de Nacht",
         "url": "https://open.spotify.com/album/0py4k2MomiJ986Ybz1yO0G"
@@ -1373,7 +1473,7 @@
       "url": "https://open.spotify.com/track/72BEra9RPq2623q74LSlAH"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik wil jou",
         "url": "https://open.spotify.com/album/0p8hB4RjAuOhWgVHOgEihm"
@@ -1389,23 +1489,7 @@
       "url": "https://open.spotify.com/track/32RhYcl7oPFRhZDIExoE9J"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Hard To Get",
-        "url": "https://open.spotify.com/album/16SCvjPxjZT0pBmPIymJwf"
-      },
-      "artists": [
-        {
-          "name": "Daymian Van Os",
-          "url": "https://open.spotify.com/artist/0wJ3lSX1D60OTNub53er9p"
-        }
-      ],
-      "duration_ms": 143213,
-      "name": "Hard To Get",
-      "url": "https://open.spotify.com/track/1rUjgtpKXHLEEKvJ7S2oGz"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Creditcard Van Staal",
         "url": "https://open.spotify.com/album/10AxeFRyuXridn3Y7nsApL"
@@ -1421,23 +1505,7 @@
       "url": "https://open.spotify.com/track/7CLhThzR5NjWT4ItP60ub4"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Kiezen Of Delen",
-        "url": "https://open.spotify.com/album/29Ioo3R7foGsiCJzvLwt2P"
-      },
-      "artists": [
-        {
-          "name": "Sander Kwarten",
-          "url": "https://open.spotify.com/artist/3mF7KKbv6XN4QYjDOFFipn"
-        }
-      ],
-      "duration_ms": 196650,
-      "name": "Kiezen Of Delen",
-      "url": "https://open.spotify.com/track/0NZ89wbHHal7JDxzlPpMPV"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Kijk Door Mijn Ogen",
         "url": "https://open.spotify.com/album/3Rzr6yQZ3XYJTPWfeafNbG"
@@ -1453,7 +1521,7 @@
       "url": "https://open.spotify.com/track/1B9zpYiK0rwdFRIAda0xJ7"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Wat Doe Je Nou",
         "url": "https://open.spotify.com/album/0Cm74cq6AKtnHo52cei7mt"
@@ -1469,7 +1537,7 @@
       "url": "https://open.spotify.com/track/1WruaciKfSta360liDMtFZ"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Hangxiety",
         "url": "https://open.spotify.com/album/70LnZLv28TPOiPBGPkRqoc"
@@ -1485,7 +1553,7 @@
       "url": "https://open.spotify.com/track/0CV2Q62N0y694aWIzfXzfB"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Zolang Ik Maar Bij Je Ben",
         "url": "https://open.spotify.com/album/06Y0DAxPeLdt9ShiWWVWCy"
@@ -1501,7 +1569,7 @@
       "url": "https://open.spotify.com/track/0D7KZiQ9ZUuoiqv1LsCdRV"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Mag Ik Dan De Laatste Zijn",
         "url": "https://open.spotify.com/album/1sDXAZ3btmMWroEWKDayNt"
@@ -1517,7 +1585,7 @@
       "url": "https://open.spotify.com/track/03GoQgMWNvuCrheACxZrmE"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Een Droom",
         "url": "https://open.spotify.com/album/57BzAxJUFw1jx8V6lFIeFB"
@@ -1533,7 +1601,7 @@
       "url": "https://open.spotify.com/track/0GO9dV7Tk8uV5n5khaH7VA"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "In Het Zicht Van De Haven",
         "url": "https://open.spotify.com/album/686o9t6DBcbx2UeNMT7qfX"
@@ -1549,7 +1617,7 @@
       "url": "https://open.spotify.com/track/6b8pxVFeLkZZ6O5NWyBxg8"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Doe Niet Zo Stom 2.0",
         "url": "https://open.spotify.com/album/49qzrjQBnMnzoX1BJi4RJo"
@@ -1565,7 +1633,7 @@
       "url": "https://open.spotify.com/track/0sgAW7do5nbPmssmIkxhPi"
     },
     {
-      "added_at": "2026-12-03 23:01:34",
+      "added_at": "2026-12-10 23:01:14",
       "album": {
         "name": "Ik Slaap Wel Op De Bank",
         "url": "https://open.spotify.com/album/5hxi08D70MDgLgcOUnH0cJ"
@@ -1579,94 +1647,6 @@
       "duration_ms": 150820,
       "name": "Ik Slaap Wel Op De Bank",
       "url": "https://open.spotify.com/track/71I0SqzE5WUm1oIvqE0Ab0"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Soms Heb Ik Heimwee",
-        "url": "https://open.spotify.com/album/3Oocfz11nuuQWW18ESIy2u"
-      },
-      "artists": [
-        {
-          "name": "Robert Pater",
-          "url": "https://open.spotify.com/artist/4F9stJgctKH0bQc4JPmgfd"
-        }
-      ],
-      "duration_ms": 193125,
-      "name": "Soms Heb Ik Heimwee",
-      "url": "https://open.spotify.com/track/051MFUPSx9PrUujcgorqZp"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Laat Me Niet Alleen",
-        "url": "https://open.spotify.com/album/7CQqEFJJ7ugpI8QmFq1ne4"
-      },
-      "artists": [
-        {
-          "name": "Wesley Ponsen",
-          "url": "https://open.spotify.com/artist/4xxuGsLzFh24K7Nom9QZvO"
-        }
-      ],
-      "duration_ms": 198632,
-      "name": "Laat Me Niet Alleen",
-      "url": "https://open.spotify.com/track/4SBUtwqtqipKeqgVKGMDfx"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Beter Af Alleen",
-        "url": "https://open.spotify.com/album/0EkDnXSqADfI0b6xdTRyYF"
-      },
-      "artists": [
-        {
-          "name": "Monique Smit",
-          "url": "https://open.spotify.com/artist/5z4lUxGyk6fWkbqoITgJTv"
-        },
-        {
-          "name": "Quido van de Graaf",
-          "url": "https://open.spotify.com/artist/0EeBSdffc4ckG8Yh9HOPuj"
-        }
-      ],
-      "duration_ms": 134296,
-      "name": "Beter Af Alleen",
-      "url": "https://open.spotify.com/track/38BoNGQvfhuOSzZrsseCY3"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "Heterdaad",
-        "url": "https://open.spotify.com/album/4cssac4d77eeLoKkTFo8Ep"
-      },
-      "artists": [
-        {
-          "name": "Gino Graus",
-          "url": "https://open.spotify.com/artist/4gdJesT5lTB7pRinLDB4iT"
-        }
-      ],
-      "duration_ms": 148476,
-      "name": "Heterdaad",
-      "url": "https://open.spotify.com/track/7jSHfljwInBann2ewoJzjm"
-    },
-    {
-      "added_at": "2026-12-03 23:01:34",
-      "album": {
-        "name": "De sleutel van mijn hart",
-        "url": "https://open.spotify.com/album/5k0DtLDxlKBOmTuI70eepR"
-      },
-      "artists": [
-        {
-          "name": "Jaman",
-          "url": "https://open.spotify.com/artist/6VIHmm4hJ3OG1yy9fGbECD"
-        },
-        {
-          "name": "Elz Bakker",
-          "url": "https://open.spotify.com/artist/2cGsxIdaInZnSeazYsVi0s"
-        }
-      ],
-      "duration_ms": 193889,
-      "name": "De sleutel van mijn hart",
-      "url": "https://open.spotify.com/track/04mQTtmpCHsj2obMNH2Znp"
     }
   ],
   "unique_name": "Liever Hollands",

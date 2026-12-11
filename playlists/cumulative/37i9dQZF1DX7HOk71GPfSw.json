@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2020-10-13",
-  "description": "sad girls sing better",
+  "description": "dj, play your music in the club",
   "name": "hyperpop",
   "tracks": [
     {
@@ -558,7 +558,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172079,
       "name": "2002",
       "url": "https://open.spotify.com/track/2J2WCxTJqGCWo8huHHnXUf"
@@ -8064,7 +8064,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147172,
       "name": "BULLIES",
       "url": "https://open.spotify.com/track/1aEGO4wZSK6zgESQiPjmAO"
@@ -12231,6 +12231,32 @@
     },
     {
       "album": {
+        "name": "Dead Drop",
+        "url": "https://open.spotify.com/album/4MtXtEMkeE36EqT1l9RmiZ"
+      },
+      "artists": [
+        {
+          "name": "Muki",
+          "url": "https://open.spotify.com/artist/6D8m8pBw3RkQ1TAi1bF2e1"
+        },
+        {
+          "name": "Wolf Cutt",
+          "url": "https://open.spotify.com/artist/2tLDyyJUExjosjJrNoTqLA"
+        },
+        {
+          "name": "Switch Angel",
+          "url": "https://open.spotify.com/artist/1cEgg3zg0YIwPn8Us2Uxmj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144590,
+      "name": "Dead Drop",
+      "url": "https://open.spotify.com/track/6tqlrPxVFyrWd3RGNY6wqc"
+    },
+    {
+      "album": {
         "name": "Deadtome",
         "url": "https://open.spotify.com/album/5W4ag5ykiLR2mVinVXg7D9"
       },
@@ -13254,6 +13280,24 @@
       "duration_ms": 121245,
       "name": "distraction",
       "url": "https://open.spotify.com/track/2vXKEk0RtMsLSv1NVBe7r8"
+    },
+    {
+      "album": {
+        "name": "Quest",
+        "url": "https://open.spotify.com/album/49BDGWBRg6COeKCzZmTNcL"
+      },
+      "artists": [
+        {
+          "name": "The Deep",
+          "url": "https://open.spotify.com/artist/0hYtrPQ05Qu1N5r0QcpoDp"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140126,
+      "name": "DJ",
+      "url": "https://open.spotify.com/track/3bSUh4YyprYxAluY8zHw1o"
     },
     {
       "album": {
@@ -16731,6 +16775,24 @@
     },
     {
       "album": {
+        "name": "FAMOSA",
+        "url": "https://open.spotify.com/album/4YkHp0GyzUYOavPSOxD71t"
+      },
+      "artists": [
+        {
+          "name": "Cris Lora",
+          "url": "https://open.spotify.com/artist/6qksD3IxPOFl23vSKcwmvi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153996,
+      "name": "FAMOSA",
+      "url": "https://open.spotify.com/track/6cObzzObr9yJZgN5aGTmqU"
+    },
+    {
+      "album": {
         "name": "famous",
         "url": "https://open.spotify.com/album/5RU8ec3zzaFg8cGzZDqp9C"
       },
@@ -17276,7 +17338,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 132923,
       "name": "fin.",
       "url": "https://open.spotify.com/track/5wOnKFwoGtRfdaNXb3IC97"
@@ -19611,6 +19673,24 @@
     },
     {
       "album": {
+        "name": "the plushies, they love you bro (deluxe edition)",
+        "url": "https://open.spotify.com/album/6Q0Fjh8cFDgjIl5a7kiG2J"
+      },
+      "artists": [
+        {
+          "name": "Clara Kimera",
+          "url": "https://open.spotify.com/artist/4sQzCc8XZTTmnuSH770IBr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147692,
+      "name": "ghost in sofia",
+      "url": "https://open.spotify.com/track/014uVRm6CkBM8hyh4rTFAY"
+    },
+    {
+      "album": {
         "name": "lil spirits",
         "url": "https://open.spotify.com/album/4PiQXqTTVf4PYb0na1NqMh"
       },
@@ -20638,6 +20718,32 @@
       "duration_ms": 145080,
       "name": "Good Things Take Time",
       "url": "https://open.spotify.com/track/2osU4WkxDWd6ME9qdZ92S2"
+    },
+    {
+      "album": {
+        "name": "GOODAYS",
+        "url": "https://open.spotify.com/album/5bs4esZJcVzDAwA3lANCFS"
+      },
+      "artists": [
+        {
+          "name": "ACHEL",
+          "url": "https://open.spotify.com/artist/6in022Z3USh3c6g4gTaljW"
+        },
+        {
+          "name": "lb66",
+          "url": "https://open.spotify.com/artist/0eGp44DBSa5def9WREuZ8A"
+        },
+        {
+          "name": ".ape",
+          "url": "https://open.spotify.com/artist/5JV3xObYYjVkzqttWPv3ju"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152924,
+      "name": "GOODAYS",
+      "url": "https://open.spotify.com/track/6BwkgKLIUVbZf1IPo2GWwR"
     },
     {
       "album": {
@@ -29087,6 +29193,28 @@
     },
     {
       "album": {
+        "name": "lao shi (amil raja Remix)",
+        "url": "https://open.spotify.com/album/79bDf34DS2ZzZupRTjeHtJ"
+      },
+      "artists": [
+        {
+          "name": "Helena Gao",
+          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
+        },
+        {
+          "name": "amil raja",
+          "url": "https://open.spotify.com/artist/4emKkyOHSx3lMdmNNBZiUt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201719,
+      "name": "lao shi (amil raja Remix)",
+      "url": "https://open.spotify.com/track/1oHI6Tl2XhDSmNNwNUVmvi"
+    },
+    {
+      "album": {
         "name": "Lara's Boyfriend",
         "url": "https://open.spotify.com/album/6WzXFSfxylpQiNvdlvbyxO"
       },
@@ -30276,6 +30404,24 @@
       "duration_ms": 116026,
       "name": "live life fast",
       "url": "https://open.spotify.com/track/0uCdH3hhvzoJo4T6Zpd8lZ"
+    },
+    {
+      "album": {
+        "name": "Live, Laugh, London",
+        "url": "https://open.spotify.com/album/20WQ1qAFxc6FqAQ7JVJNkN"
+      },
+      "artists": [
+        {
+          "name": "Disco Shrine",
+          "url": "https://open.spotify.com/artist/1IkijWWvTvWKuZ90kHwdHA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124016,
+      "name": "Live, Laugh, London",
+      "url": "https://open.spotify.com/track/64Srq0fW9E2QNsBB3LTI42"
     },
     {
       "album": {
@@ -35854,7 +36000,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 229714,
       "name": "NOSTALGIA",
       "url": "https://open.spotify.com/track/4jRCHwLDVuHguDMODWwIF7"
@@ -37812,7 +37958,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 203440,
       "name": "Oxymoronic",
       "url": "https://open.spotify.com/track/5h7cDSDXfZMEL2yPiz8LW4"
@@ -40140,7 +40286,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154449,
       "name": "PROFUNDA",
       "url": "https://open.spotify.com/track/3UKgWOKAZYro19H670Yt7T"
@@ -40846,6 +40992,28 @@
       "duration_ms": 184500,
       "name": "Racked",
       "url": "https://open.spotify.com/track/6Puwg0sgPn5ByIXy4srRCj"
+    },
+    {
+      "album": {
+        "name": "mir.sound",
+        "url": "https://open.spotify.com/album/0j9DWVyM83G9Ff54LtJPYq"
+      },
+      "artists": [
+        {
+          "name": "Kill Eva",
+          "url": "https://open.spotify.com/artist/6hKH8NJ9tDDqDEOWtiUntb"
+        },
+        {
+          "name": "\u00bf\u00bf\u00bf",
+          "url": "https://open.spotify.com/artist/4NGbyLLnXiqhCUBaB2zP2t"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "rage is love",
+      "url": "https://open.spotify.com/track/0j3PIcbsLPNfc4cssh99H3"
     },
     {
       "album": {
@@ -41842,7 +42010,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187203,
       "name": "removed",
       "url": "https://open.spotify.com/track/6ZeHHTZ0HY407dPdYYIdIu"
@@ -43526,7 +43694,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 126547,
       "name": "scared",
       "url": "https://open.spotify.com/track/29K9tHQPMa1MwpW3fi93iG"
@@ -48374,6 +48542,24 @@
       "duration_ms": 55096,
       "name": "summer makes me so depressed",
       "url": "https://open.spotify.com/track/16YJGyM77WYsNhULDWfzoW"
+    },
+    {
+      "album": {
+        "name": "marras",
+        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
+      },
+      "artists": [
+        {
+          "name": "finnj\u00e4vel",
+          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207718,
+      "name": "summer's over",
+      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
     },
     {
       "album": {
@@ -56304,7 +56490,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172906,
       "name": "Ypsilanti",
       "url": "https://open.spotify.com/track/4tEP8ZsPLXWqEwg0qag16R"

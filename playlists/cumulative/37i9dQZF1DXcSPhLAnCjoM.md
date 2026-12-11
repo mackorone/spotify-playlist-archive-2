@@ -2,7 +2,7 @@
 
 ### [Grand Hit](https://open.spotify.com/playlist/37i9dQZF1DXcSPhLAnCjoM)
 
-> "Te rencontrer encore" d'ESTL est le Grand Hit de la semaine.
+> "Tricheur" de Marine est le Grand Hit de la semaine.
 
 360 songs - 18 hr 24 min
 

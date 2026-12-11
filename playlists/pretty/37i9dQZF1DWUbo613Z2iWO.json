@@ -1,13 +1,45 @@
 {
-  "description": "R&B of the moment by the artists of the future. Cover: Amaria",
-  "num_followers": 60712,
+  "description": "R&B of the moment by the artists of the future. Cover: Karri",
+  "num_followers": 60718,
   "original_name": "R&B Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAI6ESP8jT81lL89UykjrAZJHBD7",
+  "snapshot_id": "AAAAAONx/Q3TBHUH9nDp3J4GpOl4BB/a",
   "tracks": [
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+      },
+      "artists": [
+        {
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+        }
+      ],
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+    },
+    {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "THE EDGE (Deluxe Version)",
+        "url": "https://open.spotify.com/album/0bkhzrDy8cxdDr6ElCb09L"
+      },
+      "artists": [
+        {
+          "name": "Tone Stith",
+          "url": "https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44"
+        }
+      ],
+      "duration_ms": 179714,
+      "name": "WAY I FEEL",
+      "url": "https://open.spotify.com/track/364SDjt3ohqh6j4Pb1t2U7"
+    },
     {
       "added_at": "2026-12-04 06:43:08",
       "album": {
@@ -23,6 +55,22 @@
       "duration_ms": 228760,
       "name": "Undercover Lover",
       "url": "https://open.spotify.com/track/27U1hNlO19kSbWx3PZP3de"
+    },
+    {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "katerpillaaa",
+        "url": "https://open.spotify.com/album/3SWZB9PJRpvPsKuFrv08ft"
+      },
+      "artists": [
+        {
+          "name": "Chase Shakur",
+          "url": "https://open.spotify.com/artist/1gW1Q6W7d3a9dDXk1KlbG8"
+        }
+      ],
+      "duration_ms": 147053,
+      "name": "rain",
+      "url": "https://open.spotify.com/track/1rs9xPqwl7sD9EMdtiOWWj"
     },
     {
       "added_at": "2026-11-13 08:11:32",
@@ -41,6 +89,22 @@
       "url": "https://open.spotify.com/track/2b6o3jzIhpH5sWFxrsa0x5"
     },
     {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "7 months later...",
+        "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je"
+      },
+      "artists": [
+        {
+          "name": "Jastin Martin",
+          "url": "https://open.spotify.com/artist/44JW18XzNr86kKNWJq8eg1"
+        }
+      ],
+      "duration_ms": 151124,
+      "name": "overcast",
+      "url": "https://open.spotify.com/track/1Q8vU2DQ8zhv7z4Rwo51aK"
+    },
+    {
       "added_at": "2026-11-20 06:27:18",
       "album": {
         "name": "be alright",
@@ -57,20 +121,24 @@
       "url": "https://open.spotify.com/track/3terdrsJOxPmBb8n3pyGdR"
     },
     {
-      "added_at": "2026-12-04 06:43:08",
+      "added_at": "2026-12-11 05:01:00",
       "album": {
-        "name": "Stay (Don't Go Far)",
-        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+        "name": "Fumble (Remix)",
+        "url": "https://open.spotify.com/album/1GPtK1FPXnxLtG0hw2o2o0"
       },
       "artists": [
         {
-          "name": "Lekan",
-          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+          "name": "Eli Derby",
+          "url": "https://open.spotify.com/artist/6Zyna13TkHdrEc4NFljS9u"
+        },
+        {
+          "name": "Raheem DeVaughn",
+          "url": "https://open.spotify.com/artist/59NO6KX7wQCG7jGdtH1NtL"
         }
       ],
-      "duration_ms": 189176,
-      "name": "Stay (Don't Go Far)",
-      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+      "duration_ms": 179000,
+      "name": "Fumble - Remix",
+      "url": "https://open.spotify.com/track/5d142LBQKrfUBtEOBICe35"
     },
     {
       "added_at": "2026-12-04 19:30:59",
@@ -89,6 +157,26 @@
       "url": "https://open.spotify.com/track/30VjnwEG3h8e503PULifeq"
     },
     {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "Come Inside",
+        "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "TheARTI$t",
+          "url": "https://open.spotify.com/artist/0lzz7vFjUA0jCmEy1PR53a"
+        }
+      ],
+      "duration_ms": 173760,
+      "name": "Come Inside",
+      "url": "https://open.spotify.com/track/4LH7yBD5CUbSMLM6aZeqXC"
+    },
+    {
       "added_at": "2026-11-06 18:12:42",
       "album": {
         "name": "Don't Stare At The Flame",
@@ -105,24 +193,20 @@
       "url": "https://open.spotify.com/track/156QdHdgJMAyy1B8oHzAcJ"
     },
     {
-      "added_at": "2026-12-04 06:43:08",
+      "added_at": "2026-12-11 05:01:00",
       "album": {
-        "name": "Fat Ma (Remix)",
-        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
+        "name": "yours (i will be)",
+        "url": "https://open.spotify.com/album/4E4SVdqX9cgFs6V48msuFm"
       },
       "artists": [
         {
-          "name": "Qui",
-          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
-        },
-        {
-          "name": "Zae France",
-          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
+          "name": "Isaiah Kaleo",
+          "url": "https://open.spotify.com/artist/13b0dupEOyYPm8dZqbqtb5"
         }
       ],
-      "duration_ms": 157017,
-      "name": "Fat Ma (Remix)",
-      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
+      "duration_ms": 224551,
+      "name": "yours (i will be)",
+      "url": "https://open.spotify.com/track/6srNp3yLqGbFwv9M3kUfNK"
     },
     {
       "added_at": "2026-11-13 08:11:32",
@@ -143,6 +227,38 @@
       "duration_ms": 171333,
       "name": "HONEYMOON Remix (with Craig David)",
       "url": "https://open.spotify.com/track/5GpN4aH67xZ28HvpvmD1LI"
+    },
+    {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "bar to heaven",
+        "url": "https://open.spotify.com/album/08QX8ac9DbApbVnheQ9uSQ"
+      },
+      "artists": [
+        {
+          "name": "Saammy Saint",
+          "url": "https://open.spotify.com/artist/6bCO7tPjD8vT6S5NcKVxc8"
+        }
+      ],
+      "duration_ms": 180512,
+      "name": "bar to heaven",
+      "url": "https://open.spotify.com/track/3kHIw5xry8soczjR7bI8CT"
+    },
+    {
+      "added_at": "2026-12-11 05:01:00",
+      "album": {
+        "name": "Okami",
+        "url": "https://open.spotify.com/album/6ki7Cj5LQzFpxGtDQeS0Kg"
+      },
+      "artists": [
+        {
+          "name": "Zacari",
+          "url": "https://open.spotify.com/artist/3qBKjEOanahMxlRojwCzhI"
+        }
+      ],
+      "duration_ms": 183080,
+      "name": "Okami",
+      "url": "https://open.spotify.com/track/6wKsfiUB7fNnDkcseQPMET"
     },
     {
       "added_at": "2026-12-04 06:43:08",
@@ -185,26 +301,6 @@
       "url": "https://open.spotify.com/track/3fOsyoXuLdTBVbN8jcuMPx"
     },
     {
-      "added_at": "2026-11-13 08:11:32",
-      "album": {
-        "name": "Fly (feat. Muni Long)",
-        "url": "https://open.spotify.com/album/28VfI5mxbTg8T1VQcjpIwJ"
-      },
-      "artists": [
-        {
-          "name": "Tone Stith",
-          "url": "https://open.spotify.com/artist/756t7CBmWLNYsshVtS6P44"
-        },
-        {
-          "name": "Muni Long",
-          "url": "https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6"
-        }
-      ],
-      "duration_ms": 214522,
-      "name": "Fly (feat. Muni Long)",
-      "url": "https://open.spotify.com/track/6LelmrJwN9peV60f3KNI6N"
-    },
-    {
       "added_at": "2026-10-30 04:36:33",
       "album": {
         "name": "MACHIKO",
@@ -239,6 +335,26 @@
       "duration_ms": 180490,
       "name": "Let It Ride",
       "url": "https://open.spotify.com/track/052bzDGW1H88r80w2qwOGo"
+    },
+    {
+      "added_at": "2026-12-04 06:43:08",
+      "album": {
+        "name": "Fat Ma (Remix)",
+        "url": "https://open.spotify.com/album/6irRWgF6CbiFI12hggJnzU"
+      },
+      "artists": [
+        {
+          "name": "Qui",
+          "url": "https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396"
+        },
+        {
+          "name": "Zae France",
+          "url": "https://open.spotify.com/artist/7jun6jJ4LOAQfx5gSs6mJX"
+        }
+      ],
+      "duration_ms": 157017,
+      "name": "Fat Ma (Remix)",
+      "url": "https://open.spotify.com/track/5YuPeLFw6aOT7FTSrLvlRW"
     },
     {
       "added_at": "2026-12-04 06:43:08",
@@ -367,22 +483,6 @@
       "duration_ms": 251080,
       "name": "Love Is Gone",
       "url": "https://open.spotify.com/track/7xyDs0qioJ7pbEVbsyWobe"
-    },
-    {
-      "added_at": "2026-11-20 06:27:18",
-      "album": {
-        "name": "luv religion",
-        "url": "https://open.spotify.com/album/6pPWJbzmHQXLBaLZaRRzbJ"
-      },
-      "artists": [
-        {
-          "name": "Chase Shakur",
-          "url": "https://open.spotify.com/artist/1gW1Q6W7d3a9dDXk1KlbG8"
-        }
-      ],
-      "duration_ms": 219213,
-      "name": "luv religion",
-      "url": "https://open.spotify.com/track/3rljZmMtmTaVWmS1NLlXMD"
     },
     {
       "added_at": "2026-11-13 08:11:32",
@@ -1289,22 +1389,6 @@
       "url": "https://open.spotify.com/track/3n9UvBVVPoz6ZycXQ6Sm4V"
     },
     {
-      "added_at": "2026-09-25 07:19:01",
-      "album": {
-        "name": "What\u2019s It Gonna Take?",
-        "url": "https://open.spotify.com/album/6eoylEkYXlv3HR7Fd6vTQe"
-      },
-      "artists": [
-        {
-          "name": "Amaria",
-          "url": "https://open.spotify.com/artist/2clS9uX2uOrHHqkyDMkzA1"
-        }
-      ],
-      "duration_ms": 237440,
-      "name": "What\u2019s It Gonna Take?",
-      "url": "https://open.spotify.com/track/78VtRnPMH2En5nJ19uWJFj"
-    },
-    {
       "added_at": "2026-08-28 04:08:27",
       "album": {
         "name": "Dare You/N2S (Remix) [feat. Col3trane]",
@@ -1877,22 +1961,6 @@
       "url": "https://open.spotify.com/track/5zVlI1WOXOlUbPbekBU1pN"
     },
     {
-      "added_at": "2026-08-28 04:08:27",
-      "album": {
-        "name": "LOVESHY",
-        "url": "https://open.spotify.com/album/5Qpi3LZbPIwjYxWzY0u0F5"
-      },
-      "artists": [
-        {
-          "name": "Eli Derby",
-          "url": "https://open.spotify.com/artist/6Zyna13TkHdrEc4NFljS9u"
-        }
-      ],
-      "duration_ms": 179800,
-      "name": "Fumble",
-      "url": "https://open.spotify.com/track/0wTG3NUBZPE87UO9Ow5hmB"
-    },
-    {
       "added_at": "2026-09-04 04:02:39",
       "album": {
         "name": "Cry When I'm Alone",
@@ -2417,26 +2485,6 @@
       "url": "https://open.spotify.com/track/12lFre37kpLgK56sQUIMOH"
     },
     {
-      "added_at": "2026-07-17 04:38:08",
-      "album": {
-        "name": "DUMBCRAZYSTUPID (Deluxe)",
-        "url": "https://open.spotify.com/album/4nxDOlPHCqcgrIvYksn12N"
-      },
-      "artists": [
-        {
-          "name": "AKIA",
-          "url": "https://open.spotify.com/artist/4TiHWoAwePhDOFuPpcls06"
-        },
-        {
-          "name": "Landstrip Chip",
-          "url": "https://open.spotify.com/artist/30bCJGAVNB4s6UkQy8a87a"
-        }
-      ],
-      "duration_ms": 162023,
-      "name": "Body",
-      "url": "https://open.spotify.com/track/6qoZAmXo12RLxqy829tiJm"
-    },
-    {
       "added_at": "2026-07-24 04:56:43",
       "album": {
         "name": "Feels Like Home",
@@ -2707,22 +2755,6 @@
       "duration_ms": 196672,
       "name": "Let Me Love U Better",
       "url": "https://open.spotify.com/track/4Qlx8CG6EeICnlpCvFLeXY"
-    },
-    {
-      "added_at": "2026-06-05 04:01:54",
-      "album": {
-        "name": "Elements",
-        "url": "https://open.spotify.com/album/5YxDlfsJQMih8nrHyHzntp"
-      },
-      "artists": [
-        {
-          "name": "BOY SODA",
-          "url": "https://open.spotify.com/artist/2gorlgsMUJH6TSfTPhaCdW"
-        }
-      ],
-      "duration_ms": 207138,
-      "name": "Elements",
-      "url": "https://open.spotify.com/track/0ezvAv1ZRfqRBtJCPfMjyJ"
     },
     {
       "added_at": "2026-07-10 05:29:33",

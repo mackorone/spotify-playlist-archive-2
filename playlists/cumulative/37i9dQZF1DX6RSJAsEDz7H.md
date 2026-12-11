@@ -4,7 +4,7 @@
 
 > Listen to all the music from <a href="spotify:webview:editorial\-gta\-vi">Grand Theft Auto VI</a> and more, out NOW!
 
-314 songs - 20 hr 30 min
+316 songs - 20 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -172,6 +172,7 @@
 | [Mus Come A Road](https://open.spotify.com/track/29jj7PVkiwP1FGl5PmJK5w) | [Mr\. Vegas](https://open.spotify.com/artist/1pmixngtBJleMrGUG5o8DE) | [Strictly The Best Vol\. 39](https://open.spotify.com/album/6kIKelbTTvno4eox4grwOG) | 3:32 | 2021-11-17 | 2026-09-18 |
 | [Mutual Death Warrant](https://open.spotify.com/track/6n4qL92ucu2veRX9AcfK80) | [Power Trip](https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs) | 3:47 | 2026-11-23 |  |
 | [Muyè](https://open.spotify.com/track/5WgW9bG91h4zRUnBr97d6c) | [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8), [Adam Port](https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk), [&ME](https://open.spotify.com/artist/5mIowAJMp7RKNheelruV5z) | [You Are Safe](https://open.spotify.com/album/7lg5i5BW3Fhmay7kEpyORQ) | 7:49 | 2021-11-17 | 2026-09-18 |
+| [My Only Vice \(feat\. The Weeknd\)](https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 4:59 | 2026-12-11 |  |
 | [Mystery of Love](https://open.spotify.com/track/1E8hMeQvfgvQPjN3BZ2viF) | [Mr\. Fingers](https://open.spotify.com/artist/0dRiUTGvNV17AMIULRYsvn) | [Amnesia](https://open.spotify.com/album/201nAW1V2QI2jDbGci7K3g) | 7:10 | 2021-12-18 | 2026-09-18 |
 | [NIGHTMARE](https://open.spotify.com/track/3sz7nEH1eweg88MElOXHoa) | [HEALTH](https://open.spotify.com/artist/6FfjnGXMhxSsJTuGLWBDth) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2O7j5mKjiyJRLNUo4RZKzs) | 3:29 | 2026-11-23 |  |
 | [Nights](https://open.spotify.com/track/7eqoqGkKwgOaWNNHx90uEZ) | [Frank Ocean](https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM) | [Blonde](https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf) | 5:07 | 2021-11-17 | 2026-09-18 |
@@ -277,6 +278,7 @@
 | [The MBO Theme](https://open.spotify.com/track/7CTpp656yYxkqN53icMBqH) | [Klein & M.B.O.](https://open.spotify.com/artist/5MZdKmi0C80e3eu53Vzr6f) | [The MBO Theme](https://open.spotify.com/album/5BWGWhkQUMgyvl7GXhoUIy) | 6:02 | 2021-11-17 | 2024-04-19 |
 | [The MBO Theme](https://open.spotify.com/track/7Dkdo7XT32QWVJEBvMkmkI) | [Klein & M.B.O.](https://open.spotify.com/artist/5MZdKmi0C80e3eu53Vzr6f) | [The MBO Theme](https://open.spotify.com/album/5Yi2duJRmeoYkyLcOLfxk1) | 6:02 | 2021-11-17 | 2026-09-18 |
 | [The Next Episode](https://open.spotify.com/track/4LwU4Vp6od3Sb08CsP99GC) | [Dr\. Dre](https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7), [Snoop Dogg](https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG) | [2001](https://open.spotify.com/album/7q2B4M5EiBkqrlsNW8lB7N) | 2:41 | 2021-11-17 | 2026-09-18 |
+| [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 4:18 | 2026-12-11 |  |
 | [The People](https://open.spotify.com/track/1fnQT0FTGrWps17gEO9lxB) | [Photay](https://open.spotify.com/artist/1MSxOmIt7uYgvPydd1tU8F) | [The People](https://open.spotify.com/album/3mifTNqXpNk5WN8fouosdI) | 5:04 | 2021-11-17 | 2022-11-13 |
 | [The People](https://open.spotify.com/track/33vOqfo81CoGi3Pq8monZG) | [Photay](https://open.spotify.com/artist/1MSxOmIt7uYgvPydd1tU8F) | [Waking Hours](https://open.spotify.com/album/22df1sc3QyOGqE1cN9S6YW) | 5:04 | 2021-11-17 | 2023-04-29 |
 | [The People](https://open.spotify.com/track/5ivXYN8XooE2s4vDc6Lg4T) | [Photay](https://open.spotify.com/artist/1MSxOmIt7uYgvPydd1tU8F) | [The People](https://open.spotify.com/album/0iIpPrEfqiSRfkTFFccE8m) | 5:04 | 2021-11-17 | 2026-09-18 |

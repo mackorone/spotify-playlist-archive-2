@@ -2,14 +2,14 @@
 
 ### [อินดี้ศาสตร์ Indieology](https://open.spotify.com/playlist/37i9dQZF1DWXPoAK0p4FcE)
 
-> อินดี้ที่ปัง ต้องฟังอินดี้ศาสตร์! ศิลปิน: loserpop
+> อินดี้ที่ปัง ต้องฟังอินดี้ศาสตร์! ศิลปิน: AYLA's
 
-221 songs - 15 hr 20 min
+222 songs - 15 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [18 มนุษย์ทองคำ](https://open.spotify.com/track/2e6a5Ii86RwKEaDTxeMjxV) | [Playground](https://open.spotify.com/artist/2wOi2qbLUki1fdXM14aki4) | [18 มนุษย์ทองคำ](https://open.spotify.com/album/0utosybN3YUiMBodVj57v5) | 3:47 | 2026-05-07 | 2026-06-11 |
-| [44°](https://open.spotify.com/track/0mD5TlcL7lW0RTKQZ96xQt) | [loserpop](https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV) | [44°](https://open.spotify.com/album/3eonmP625PaZ1uQUAycanz) | 4:38 | 2025-05-01 |  |
+| [44°](https://open.spotify.com/track/0mD5TlcL7lW0RTKQZ96xQt) | [loserpop](https://open.spotify.com/artist/4BI5Vr4SPJSKI0ofzhlsLV) | [44°](https://open.spotify.com/album/3eonmP625PaZ1uQUAycanz) | 4:38 | 2025-05-01 | 2026-12-11 |
 | [ALICE](https://open.spotify.com/track/4nimbIVI2u2XUD70c1dOBu) | [QLER](https://open.spotify.com/artist/1P3bwZsaq5vobeBAmrsAFk) | [ALICE](https://open.spotify.com/album/51qkvedWZpnjihzV2WqrqX) | 3:42 | 2024-06-27 | 2025-03-15 |
 | [All I Know](https://open.spotify.com/track/1MFPsvn1WORn6oSbStc93A) | [lostbeans](https://open.spotify.com/artist/0PBEayF5HRtXCfElequ6Ld) | [All I Know](https://open.spotify.com/album/4leadtIteS968V9L0Hn1g3) | 3:54 | 2024-12-20 | 2025-02-22 |
 | [Angel](https://open.spotify.com/track/40xe67pm9qIBfpCmN54dm9) | [Stoondio](https://open.spotify.com/artist/1aVt6mMj51qleWROhksK8J) | [Angel](https://open.spotify.com/album/50ijriMtPab2A2JLFnDhEJ) | 2:49 | 2026-10-09 | 2026-12-01 |
@@ -198,6 +198,7 @@
 | [เห็นหน้าเธอแล้วอยากแต่งงาน](https://open.spotify.com/track/0Tjiv7NXXaSZsLoGetuuYm) | [เรนิษรา](https://open.spotify.com/artist/2UmVsCJpQoAGPcaKbCyheW) | [เห็นหน้าเธอแล้วอยากแต่งงาน](https://open.spotify.com/album/79fOgqBPYeDSoawbxZ4Ss4) | 3:44 | 2026-08-07 | 2026-08-22 |
 | [เอาความเสียใจมาไว้ที่ฉัน \(Vasopressin\)](https://open.spotify.com/track/1WJ5tWjTdfywqMANcu7jXi) | [AYLA's](https://open.spotify.com/artist/2XiaPu2j4nBMhF8pIlt6Bk) | [เอาความเสียใจมาไว้ที่ฉัน \(Vasopressin\)](https://open.spotify.com/album/4eGLMhfvQ4qCHFZ1XqDTnC) | 4:34 | 2024-06-27 | 2025-05-17 |
 | [เอเรนเดล \(EARENDEL\)](https://open.spotify.com/track/3cvnQ06TvhaROQrObb4Cai) | [Anatomy Rabbit](https://open.spotify.com/artist/73M9RjjrrKjXnf6Is6hNdg) | [เอเรนเดล \(EARENDEL\)](https://open.spotify.com/album/5xjy0OQeE3AhKyov5snKIM) | 4:39 | 2024-06-27 | 2025-11-01 |
+| [แค่อีกวัน \[Amnesia\]](https://open.spotify.com/track/7fja9UqweVe5Nb2q2jwdnT) | [AYLA's](https://open.spotify.com/artist/2XiaPu2j4nBMhF8pIlt6Bk) | [แค่อีกวัน \[Amnesia\]](https://open.spotify.com/album/524uILXZ4Gu0YMDczWGIqb) | 3:58 | 2026-12-11 |  |
 | [แด่ทุกความหวัง](https://open.spotify.com/track/0vnuqB3psAS2HImfo0C3BD) | [Moving and Cut](https://open.spotify.com/artist/4Ay4SXrEtSvyImMWgFeFZ3) | [แด่ทุกความหวัง](https://open.spotify.com/album/332NqRo6dLl5YgjpYfN96P) | 3:53 | 2024-10-18 | 2025-03-01 |
 | [แด่เพียงผู้เดียว \(If\)](https://open.spotify.com/track/3tPUesIF4izzZw5Xe5MuNr) | [Uncle Ben](https://open.spotify.com/artist/7lhxw2OpjLMGTrlUobUN3F) | [แด่เพียงผู้เดียว \(If\)](https://open.spotify.com/album/4HrU9IKZvBN8MZMFz5mbR1) | 5:05 | 2026-08-21 | 2026-09-26 |
 | [แบบที่ฉันเคยทำ](https://open.spotify.com/track/3lR3TCz0rBkXxL9XTpBMNB) | [QLER](https://open.spotify.com/artist/1P3bwZsaq5vobeBAmrsAFk) | [แบบที่ฉันเคยทำ](https://open.spotify.com/album/4obX6QrYrEGPI2LgVVWnoL) | 4:16 | 2024-06-27 | 2025-05-02 |

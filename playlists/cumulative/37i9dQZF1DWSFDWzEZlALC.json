@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-02-03",
-  "description": "Indie, Pop und Rap mit deutschen Texten. Cover: Hank",
+  "description": "Indie, Pop und Rap mit deutschen Texten. Cover: Marlo Grosshardt",
   "name": "Wilde Herzen",
   "tracks": [
     {
@@ -5665,6 +5665,28 @@
     },
     {
       "album": {
+        "name": "Bruder",
+        "url": "https://open.spotify.com/album/1yn1n0oQYD63II0xpJNDTo"
+      },
+      "artists": [
+        {
+          "name": "EASY EASY",
+          "url": "https://open.spotify.com/artist/7EflARVegRjDm9gcQOSQjT"
+        },
+        {
+          "name": "horses",
+          "url": "https://open.spotify.com/artist/0r6bpTF7xfxEnYsHqVB3mi"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197328,
+      "name": "Bruder",
+      "url": "https://open.spotify.com/track/5bflWa6Tu0zWbsSanNlAGJ"
+    },
+    {
+      "album": {
         "name": "btw",
         "url": "https://open.spotify.com/album/4zBl5NXyMGYUaNzijYWWfY"
       },
@@ -6106,6 +6128,32 @@
       "duration_ms": 215937,
       "name": "Christiania",
       "url": "https://open.spotify.com/track/2YpZkINrTUm02UhUC0GJjq"
+    },
+    {
+      "album": {
+        "name": "Christoph",
+        "url": "https://open.spotify.com/album/2xVpSZQPsUYmgqWetGxcxW"
+      },
+      "artists": [
+        {
+          "name": "THE UNHEARD",
+          "url": "https://open.spotify.com/artist/0Iq3SgvNFR5SpD6WVYtnga"
+        },
+        {
+          "name": "Savvy",
+          "url": "https://open.spotify.com/artist/31PAzAvprOXLSA01ff7elC"
+        },
+        {
+          "name": "Katha Pauer",
+          "url": "https://open.spotify.com/artist/2YxWusBgSh4BLJdypUbFbC"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270386,
+      "name": "Christoph",
+      "url": "https://open.spotify.com/track/7jIFHCglmtRZ4KbH8vqNuE"
     },
     {
       "album": {
@@ -10468,7 +10516,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154517,
       "name": "es tut nur weil's sch\u00f6n war weh",
       "url": "https://open.spotify.com/track/0vZprjl93WErvZiAZA4yAz"
@@ -11650,7 +11698,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 234760,
       "name": "flixtrain",
       "url": "https://open.spotify.com/track/7rWF25lnu83n82DmlaOxfN"
@@ -12940,7 +12988,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 152201,
       "name": "garten eden",
       "url": "https://open.spotify.com/track/4XKjDaNyOadHQ4CNZIgTaq"
@@ -13520,6 +13568,24 @@
       "duration_ms": 155638,
       "name": "gewinner_v2",
       "url": "https://open.spotify.com/track/4zECUk7oFraVwDUf3x6uR5"
+    },
+    {
+      "album": {
+        "name": "Erde an Am\u00e9lia",
+        "url": "https://open.spotify.com/album/6Ht3ChR1Jqa7lsO24Hvqk1"
+      },
+      "artists": [
+        {
+          "name": "Am\u00e9lia",
+          "url": "https://open.spotify.com/artist/54FK3m7jbipAgbP1gx8fUa"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153692,
+      "name": "Gewinnerinnenblut",
+      "url": "https://open.spotify.com/track/5NYegzsX3n3b078Sc3LR7s"
     },
     {
       "album": {
@@ -20991,6 +21057,24 @@
     },
     {
       "album": {
+        "name": "Leer geliebt",
+        "url": "https://open.spotify.com/album/5N9kThrtgwA5pssAJOZX29"
+      },
+      "artists": [
+        {
+          "name": "RAUM27",
+          "url": "https://open.spotify.com/artist/4XYLofF5uTuAHIcuEBdNdr"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216343,
+      "name": "Leer geliebt",
+      "url": "https://open.spotify.com/track/047tOm060C9pNkqXRpGL8h"
+    },
+    {
+      "album": {
         "name": "leere worte",
         "url": "https://open.spotify.com/album/6bbRgY24yo7JVP932em24f"
       },
@@ -22324,7 +22408,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154616,
       "name": "Mach dir kein Kopf",
       "url": "https://open.spotify.com/track/0o3wwst5Gzbweqw4R8QHNP"
@@ -25843,6 +25927,24 @@
     },
     {
       "album": {
+        "name": "Ohne H\u00e4nde",
+        "url": "https://open.spotify.com/album/5eRNQZW1qgcJYsOOrhDBDl"
+      },
+      "artists": [
+        {
+          "name": "Marlo Grosshardt",
+          "url": "https://open.spotify.com/artist/0oUy6JfoeDteAPMDi1lNJo"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215846,
+      "name": "Ohne H\u00e4nde",
+      "url": "https://open.spotify.com/track/6agIQKxer4cKiqL5M1cxLT"
+    },
+    {
+      "album": {
         "name": "Ohne mich",
         "url": "https://open.spotify.com/album/2u335DiEZVEsYYwSeStrmg"
       },
@@ -27108,7 +27210,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 125941,
       "name": "PORZELLAN",
       "url": "https://open.spotify.com/track/4IWVDlGPZAMeeG3Qi9OUiw"
@@ -27130,6 +27232,24 @@
       "duration_ms": 186586,
       "name": "Positive Vibes",
       "url": "https://open.spotify.com/track/2RNaKhaYCeYJSqtLpxndeg"
+    },
+    {
+      "album": {
+        "name": "Postkarte",
+        "url": "https://open.spotify.com/album/2RkfGHnMFkMsf91kT4tmq5"
+      },
+      "artists": [
+        {
+          "name": "Falschgeld",
+          "url": "https://open.spotify.com/artist/4nXKLJPNMpME7ZtV1ClQLc"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168669,
+      "name": "Postkarte",
+      "url": "https://open.spotify.com/track/3vy3XOWw0fpjUfR7487EcY"
     },
     {
       "album": {
@@ -30174,6 +30294,24 @@
       "duration_ms": 156041,
       "name": "sie",
       "url": "https://open.spotify.com/track/4sD6JuBcfYyfhdIFRIQq4c"
+    },
+    {
+      "album": {
+        "name": "sydowsydow",
+        "url": "https://open.spotify.com/album/0woV7wYu7nMQkpWaHNoypo"
+      },
+      "artists": [
+        {
+          "name": "SYDOW",
+          "url": "https://open.spotify.com/artist/5mbkFxQCZwbv7p5h2S5GVl"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158133,
+      "name": "sie",
+      "url": "https://open.spotify.com/track/3NlA16z9vOt6vnaqQLsAms"
     },
     {
       "album": {
@@ -33958,7 +34096,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158235,
       "name": "U8",
       "url": "https://open.spotify.com/track/07g4OlJkpGtMjiHN0HIMBu"
@@ -35088,6 +35226,24 @@
       "duration_ms": 191812,
       "name": "Verstand",
       "url": "https://open.spotify.com/track/132hYYFSQrvbEscKmAiMF4"
+    },
+    {
+      "album": {
+        "name": "vertigo",
+        "url": "https://open.spotify.com/album/3wcROAtan0VEpMlBvUYDLT"
+      },
+      "artists": [
+        {
+          "name": "emi x",
+          "url": "https://open.spotify.com/artist/5kDJnYkE7Xm5zgEsJHb23u"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149581,
+      "name": "vertigo",
+      "url": "https://open.spotify.com/track/1X1MdoTr3nsV5v4RnIyTyT"
     },
     {
       "album": {
@@ -36558,7 +36714,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147103,
       "name": "wei\u00dfe wand",
       "url": "https://open.spotify.com/track/27gtQESTxxnzgZSa5UpqGB"
@@ -38992,7 +39148,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 136400,
       "name": "Zu viel zu wenig",
       "url": "https://open.spotify.com/track/3yxUEMvOwCWq6rRJMHJrOX"

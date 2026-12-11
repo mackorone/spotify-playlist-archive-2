@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: Avril Jensen",
+  "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: dee holt",
   "name": "Qu\u00e9b\u00e9cois Contemporain",
   "tracks": [
     {
@@ -2318,7 +2318,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 239249,
       "name": "Dans une autre vie",
       "url": "https://open.spotify.com/track/1VJdtTZWeTouSi3y6ik8zR"
@@ -3226,6 +3226,24 @@
       "duration_ms": 343733,
       "name": "Feel '26",
       "url": "https://open.spotify.com/track/0gF9UtSCMLFv4dK8clGuUx"
+    },
+    {
+      "album": {
+        "name": "makes me wonder",
+        "url": "https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib"
+      },
+      "artists": [
+        {
+          "name": "dee holt",
+          "url": "https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191489,
+      "name": "feels like home",
+      "url": "https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN"
     },
     {
       "album": {
@@ -7239,6 +7257,24 @@
     },
     {
       "album": {
+        "name": "Mile End",
+        "url": "https://open.spotify.com/album/3NogJrb5pivb1BmTsU6MY3"
+      },
+      "artists": [
+        {
+          "name": "ZEHD",
+          "url": "https://open.spotify.com/artist/5NLjMu7RaXfk1Um3BHWOnS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126186,
+      "name": "Mile End",
+      "url": "https://open.spotify.com/track/0tgvM5vOIPsOWnqNp9hYmT"
+    },
+    {
+      "album": {
         "name": "minable",
         "url": "https://open.spotify.com/album/3UlDYwWkphGpLlyfmGxSsh"
       },
@@ -7358,10 +7394,28 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 202616,
       "name": "Mood Ring",
       "url": "https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT"
+    },
+    {
+      "album": {
+        "name": "Mort-vivant",
+        "url": "https://open.spotify.com/album/0JaX2cd9aeD5sA4hJBas4i"
+      },
+      "artists": [
+        {
+          "name": "Alex Cody",
+          "url": "https://open.spotify.com/artist/2nW0p4cWUvmo5rYJYW7yLP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251192,
+      "name": "Mort-vivant",
+      "url": "https://open.spotify.com/track/6iGHl7QSnRHK8LENYeBvfY"
     },
     {
       "album": {
@@ -11092,7 +11146,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171000,
       "name": "Th\u00e9rapie familiale",
       "url": "https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9"

@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,792 songs - 4 day 8 hr 52 min
+1,793 songs - 4 day 8 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -739,6 +739,7 @@
 | [It Gets Better](https://open.spotify.com/track/3aJL2o26QXD7KYX8daL0yX) | [Rogue](https://open.spotify.com/artist/64161WbeOZvWb8N5RmxgFQ), [honeybee](https://open.spotify.com/artist/3uRgGI7WqysQzxvmmSXMpF) | [It Gets Better](https://open.spotify.com/album/4cZdqoIPaeYn108RoDhJkV) | 3:19 | 2026-03-30 | 2026-05-03 |
 | [It Slips Out](https://open.spotify.com/track/5czxTvjUblxfYTgu3uBFT2) | [Evil Level Live](https://open.spotify.com/artist/17Vx9T9t73p6DolImgRoqe) | [It Slips Out](https://open.spotify.com/album/4ZxE206WS5pevYK2fARkpv) | 3:23 | 2026-06-26 | 2026-08-10 |
 | [It's Alright Amanda](https://open.spotify.com/track/5RwAIUjjWxrZGvDVcecyPb) | [If by Whiskey](https://open.spotify.com/artist/2BN3IyVjJZIgTjYeK2FEu5) | [Higher Planes](https://open.spotify.com/album/2kVWUkqMYdQ9C9Lrc5YjNy) | 3:46 | 2026-10-27 | 2026-12-04 |
+| [It's Alright Even If](https://open.spotify.com/track/4zqgAxKsae14N9Nv2huK2d) | [David Monni](https://open.spotify.com/artist/0yL1F00rnkzQbRlb4FBmRx) | [It's Alright Even If](https://open.spotify.com/album/5vK1cQsAr0zNLAcnfdSDVS) | 3:56 | 2026-12-11 |  |
 | [It's Around Us](https://open.spotify.com/track/17LZMhN8rYL6QWZbSS4SeH) | [Matteo Castelluccia](https://open.spotify.com/artist/1PjHSJjuRXjJwBrQyAoz53) | [It's Around Us](https://open.spotify.com/album/0TL8jDhLFhTEp8PMghFsiv) | 4:02 | 2025-12-19 | 2026-01-15 |
 | [It's Been A Year](https://open.spotify.com/track/635ncU7KUrv7RLKzOUFasu) | [Jane Marie](https://open.spotify.com/artist/4RjRKI0bYrhNIiUX0qzKf3), [Jessica Mia](https://open.spotify.com/artist/1EEnRNZ0QEgzpSGRj957B5) | [It's Been A Year](https://open.spotify.com/album/2ea8M9j1kcqXw444mZbuwA) | 3:41 | 2025-12-22 | 2026-01-24 |
 | [It's Not A Love Song](https://open.spotify.com/track/2nYU8y9PJSY6eB2KZvUSUK) | [Denny Haze](https://open.spotify.com/artist/4otN1ZekQ3YABzwrSLPsT1) | [It's Not A Love Song](https://open.spotify.com/album/4G15K8x7LWsUsoQMLR7A6V) | 4:09 | 2026-08-24 | 2026-09-20 |

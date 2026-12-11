@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX70Gho9vXY44.md) - [plain]
 
 > Desde la Sierra hasta el mar, Perú es una tierra de rimas y rap\. Foto: Norick, Penyair & Afromak
 
-[Spotify](https://open.spotify.com/user/spotify) - 26,902 likes - 80 songs - 4 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 26,904 likes - 80 songs - 4 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX70Gho9vXY44.md) - [plain]
 | 79 | [La Última Lágrima](https://open.spotify.com/track/0qJuO5hC41E1Pv4hS5R1FB) | [Umano](https://open.spotify.com/artist/76nSmuTOo6orMJPW8qJjqu) | [Los Olvidados Toman Venganza](https://open.spotify.com/album/3jA0t5OxdS8nQe3zP5MWJA) | 3:37 |
 | 80 | [A Tus Pies](https://open.spotify.com/track/7K8DFgZNe3hxslD8IeRZCv) | [Inkas Mob](https://open.spotify.com/artist/3pl31iTKhYPQIkQUHaqJcw) | [Inkas Tape](https://open.spotify.com/album/2lRHt3grjs7S9gnMvHZIAV) | 5:06 |
 
-Snapshot ID: `AAAAAO5aoOkyLXrkrP1juBqeI/KzRGDd`
+Snapshot ID: `AAAAAHbW9Pw7S1kZ9uZ3Ze1UuvXD7yCR`

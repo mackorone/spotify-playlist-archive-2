@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 
 > Del rancho a la ciudad, las historias que pocos se atreven a contar\. Cover: Codiciado, Christian Ortega, Clemente y su Elexion Privada
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,419,009 likes - 80 songs - 3 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,418,826 likes - 80 songs - 3 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 | 79 | [Maleantes](https://open.spotify.com/track/0gRACGbcwLG73b3oEHgzuS) | [Linea Personal](https://open.spotify.com/artist/5Bb18koIu6bYuvZWzYKkLJ), [Grupo En Califas](https://open.spotify.com/artist/2XD1avUsri0Gkf2IMX65wg), [Anthony VZ](https://open.spotify.com/artist/0PLXSnBmO0woxJmEBu2VXy) | [Maleantes](https://open.spotify.com/album/6ugPXa6O2KWYQgKAD0sEHo) | 2:53 |
 | 80 | [JEFFREY PALMS](https://open.spotify.com/track/1Y7dCW7WtcDm85xzRUm39G) | [Tombochio](https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r) | [STAR \(Deluxe Version\)](https://open.spotify.com/album/3ulpgz1vE0A0Mw8wrUbdnn) | 3:15 |
 
-Snapshot ID: `AAAAAIBcLRRI62IQjE4o/s9OZmrIYcjY`
+Snapshot ID: `AAAAADtO5o4kaXrfZGjf6JWXjIY2Qy1o`

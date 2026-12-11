@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Latest Pakistani pop releases. Like this? Listen to the Pop hits in <a href=\"https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b\"> Pakistani Pop</a>. Cover - Hassan Sheikh",
+  "description": "Latest Pakistani pop releases. Like this? Listen to the Pop hits in <a href=\"https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b\"> Pakistani Pop</a>. Cover - Ali Zafar",
   "name": "New Pakistani Pop",
   "tracks": [
     {
@@ -391,6 +391,28 @@
     },
     {
       "album": {
+        "name": "adakaari",
+        "url": "https://open.spotify.com/album/35iTbO3tYHMofey8eKA1QM"
+      },
+      "artists": [
+        {
+          "name": "Arshman Khan",
+          "url": "https://open.spotify.com/artist/7Gg4O0kIXEu2DYgycQrz8x"
+        },
+        {
+          "name": "Arbaz Khan",
+          "url": "https://open.spotify.com/artist/3v11KxRGgmPimlyBeiajTJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151384,
+      "name": "adakaari",
+      "url": "https://open.spotify.com/track/35NRlKRZQ9nEIOxd2BH8Ok"
+    },
+    {
+      "album": {
         "name": "Adhoori Mohabbat",
         "url": "https://open.spotify.com/album/5onKuEnxdE6itiBT1DLx4N"
       },
@@ -651,6 +673,24 @@
     },
     {
       "album": {
+        "name": "Akelay Tum Nahin",
+        "url": "https://open.spotify.com/album/7KmhdgzDe3lwcl9d1c4Y7n"
+      },
+      "artists": [
+        {
+          "name": "Saif Altaf",
+          "url": "https://open.spotify.com/artist/2dIHcU5M4hH1kv6xthhqnV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185333,
+      "name": "Akelay Tum Nahin",
+      "url": "https://open.spotify.com/track/4cQVz5sxpRPHNKqjqEb1Vk"
+    },
+    {
+      "album": {
         "name": "Akhaan",
         "url": "https://open.spotify.com/album/3H5J4I2im1qaMM4DTvoGZa"
       },
@@ -706,6 +746,24 @@
       "duration_ms": 191127,
       "name": "Akhiyan",
       "url": "https://open.spotify.com/track/0ao1tCvAsTnqriqA2So9Xd"
+    },
+    {
+      "album": {
+        "name": "Akhiyan Da Noor",
+        "url": "https://open.spotify.com/album/0alGrBTwGROFYfhDKpileB"
+      },
+      "artists": [
+        {
+          "name": "Ghayas Haider",
+          "url": "https://open.spotify.com/artist/2tkZLbhG41sN7Kf4MsiNrw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206117,
+      "name": "Akhiyan Da Noor",
+      "url": "https://open.spotify.com/track/4nlHd6Q6FYqpDJj3DKw9Dr"
     },
     {
       "album": {
@@ -1774,6 +1832,28 @@
       "duration_ms": 237870,
       "name": "Beparwah",
       "url": "https://open.spotify.com/track/62r0w5121mESNmWnMDvbCy"
+    },
+    {
+      "album": {
+        "name": "Beparwah",
+        "url": "https://open.spotify.com/album/3Lf9PRntF8CFNXRDOwrytc"
+      },
+      "artists": [
+        {
+          "name": "Ghayas Haider",
+          "url": "https://open.spotify.com/artist/2tkZLbhG41sN7Kf4MsiNrw"
+        },
+        {
+          "name": "Hadiqa Kiani",
+          "url": "https://open.spotify.com/artist/24X1z32aFn59XU4P9Vh9gP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 289237,
+      "name": "Beparwah",
+      "url": "https://open.spotify.com/track/3ylSJV4y9dHqargD6lhghz"
     },
     {
       "album": {
@@ -5553,6 +5633,28 @@
     },
     {
       "album": {
+        "name": "Hanju",
+        "url": "https://open.spotify.com/album/5Urmdqxm8fshFFKLUccJ18"
+      },
+      "artists": [
+        {
+          "name": "HAVI",
+          "url": "https://open.spotify.com/artist/3P8ZD2X9kQJfeVcjr3GLP4"
+        },
+        {
+          "name": "Samar Jafri",
+          "url": "https://open.spotify.com/artist/4UjFSd24FZluVytp1sk7qq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179469,
+      "name": "Hanju",
+      "url": "https://open.spotify.com/track/6NJgL4YaunYD4A5Y71saIG"
+    },
+    {
+      "album": {
         "name": "Har Baar",
         "url": "https://open.spotify.com/album/1oRAxwfxb55WuW7KjSx5uw"
       },
@@ -5616,6 +5718,28 @@
       "duration_ms": 258014,
       "name": "Har Wo Baat",
       "url": "https://open.spotify.com/track/3SefZExxvexC4GNOOrLnTV"
+    },
+    {
+      "album": {
+        "name": "Has Has K",
+        "url": "https://open.spotify.com/album/2Ajp1LmDi3wsKG65kpzEeH"
+      },
+      "artists": [
+        {
+          "name": "Raees Khalid",
+          "url": "https://open.spotify.com/artist/17thsktnqlfjxyN5mxgDut"
+        },
+        {
+          "name": "Kabeer Khan",
+          "url": "https://open.spotify.com/artist/0IdnVmNY5znWCoM5xM9ibt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182298,
+      "name": "Has Has K",
+      "url": "https://open.spotify.com/track/1gvzaExATubHohqsuiogcU"
     },
     {
       "album": {
@@ -6359,6 +6483,28 @@
     },
     {
       "album": {
+        "name": "Ik Daur",
+        "url": "https://open.spotify.com/album/71sBrcoqfMb4b0uwK6qxdo"
+      },
+      "artists": [
+        {
+          "name": "Musawir Khan",
+          "url": "https://open.spotify.com/artist/2NBIny5IPKXQYH3YQNtTVH"
+        },
+        {
+          "name": "Apsara Sattar",
+          "url": "https://open.spotify.com/artist/6atTFKuvVUwkJyjrXkepQA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200000,
+      "name": "Ik Daur",
+      "url": "https://open.spotify.com/track/3StriCTJSwCHfA4580lc0V"
+    },
+    {
+      "album": {
         "name": "IK Sawal",
         "url": "https://open.spotify.com/album/4zyzRUPR3Pk5v1sVAt2FYx"
       },
@@ -6624,7 +6770,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167375,
       "name": "Jaanu Na",
       "url": "https://open.spotify.com/track/5tcTFaUxXalHvbF7p1qUrw"
@@ -6668,6 +6814,28 @@
       "duration_ms": 172121,
       "name": "Jaise Hoor Aasmaani",
       "url": "https://open.spotify.com/track/3hfnqcRYwyXCHBE0NIcckI"
+    },
+    {
+      "album": {
+        "name": "Jala Na Jiya",
+        "url": "https://open.spotify.com/album/4F7ElThRAzEY29kqEm2Tn2"
+      },
+      "artists": [
+        {
+          "name": "Asad Khan Niazi",
+          "url": "https://open.spotify.com/artist/2T8BuDSqvUjuRS8izP483m"
+        },
+        {
+          "name": "Jayyke",
+          "url": "https://open.spotify.com/artist/1ARdtExcPBhLoGwsI959Kw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200005,
+      "name": "Jala Na Jiya",
+      "url": "https://open.spotify.com/track/2jHJ0RSWelEb8vYx2ru5cM"
     },
     {
       "album": {
@@ -7178,6 +7346,36 @@
       "duration_ms": 213550,
       "name": "Kabhi Mein Kabhi Tum",
       "url": "https://open.spotify.com/track/3Sz9b5LuyZ48AFgc37Db8v"
+    },
+    {
+      "album": {
+        "name": "Kabootra",
+        "url": "https://open.spotify.com/album/31vrUyFb3qdAcSpQlpRxLJ"
+      },
+      "artists": [
+        {
+          "name": "Umair Butt",
+          "url": "https://open.spotify.com/artist/4E2wX4DFQFhlLyVzRw0C1P"
+        },
+        {
+          "name": "William Gamborg",
+          "url": "https://open.spotify.com/artist/4ODEL6BNYKlXrfMUsHMK5P"
+        },
+        {
+          "name": "Shanzy Sial",
+          "url": "https://open.spotify.com/artist/5BrYcI3gTlYaQi2D0ub6lo"
+        },
+        {
+          "name": "Xulfi",
+          "url": "https://open.spotify.com/artist/1xfGMYK8s87EUP3aRQoehr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259764,
+      "name": "Kabootra",
+      "url": "https://open.spotify.com/track/5YIER8xIOMKaOpzQQaRPXU"
     },
     {
       "album": {
@@ -9043,6 +9241,28 @@
     },
     {
       "album": {
+        "name": "Maafi",
+        "url": "https://open.spotify.com/album/2mwoWjpSC1xRJ04jsnPZnC"
+      },
+      "artists": [
+        {
+          "name": "Sheheryar Rehan",
+          "url": "https://open.spotify.com/artist/4uulqSsU6e7BdsYYos6kfS"
+        },
+        {
+          "name": "Kabeer Khan",
+          "url": "https://open.spotify.com/artist/0IdnVmNY5znWCoM5xM9ibt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188571,
+      "name": "Maafi",
+      "url": "https://open.spotify.com/track/2LuPL2cZfOyr3feaMfd995"
+    },
+    {
+      "album": {
         "name": "Maahi",
         "url": "https://open.spotify.com/album/4lakyOctZohvBxj6DyhBP2"
       },
@@ -9314,7 +9534,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 236470,
       "name": "Mahiya - Reimagined",
       "url": "https://open.spotify.com/track/6H9wzw1X4Ojd9TvFtMs4B5"
@@ -9534,7 +9754,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184363,
       "name": "Majboor - Lost Frequencies Remix",
       "url": "https://open.spotify.com/track/4utpPOwM6U2LPCASKKp56n"
@@ -10528,6 +10748,28 @@
       "duration_ms": 185137,
       "name": "Naal Naal Reh",
       "url": "https://open.spotify.com/track/1BqZd4wDJ8wqIsH16B6cNW"
+    },
+    {
+      "album": {
+        "name": "NAIN AWERE",
+        "url": "https://open.spotify.com/album/3lRZr5hIPC3OEw6KspZeHB"
+      },
+      "artists": [
+        {
+          "name": "Zeeshan Ali",
+          "url": "https://open.spotify.com/artist/1Bz46nDCMO1UOKp9GJjL92"
+        },
+        {
+          "name": "Kabeer Khan",
+          "url": "https://open.spotify.com/artist/0IdnVmNY5znWCoM5xM9ibt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241333,
+      "name": "NAIN AWERE",
+      "url": "https://open.spotify.com/track/32vgP6RviQcpGE9Sf7pEpr"
     },
     {
       "album": {
@@ -11681,6 +11923,24 @@
     },
     {
       "album": {
+        "name": "Phir Milengy",
+        "url": "https://open.spotify.com/album/7hVum26Y7JkdqyyluizORU"
+      },
+      "artists": [
+        {
+          "name": "Sabaat Batin",
+          "url": "https://open.spotify.com/artist/3Q10GP2eLMD5yS7sczpwju"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186585,
+      "name": "Phir Milengy",
+      "url": "https://open.spotify.com/track/7rHLR9trLd5h4184Cx2kFI"
+    },
+    {
+      "album": {
         "name": "Phir Se",
         "url": "https://open.spotify.com/album/2SuIRExqnweutPWo2PlW1u"
       },
@@ -11692,7 +11952,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 150782,
       "name": "Phir Se",
       "url": "https://open.spotify.com/track/4VXJnL5FqhACSVIZ2fxl2O"
@@ -12123,6 +12383,24 @@
     },
     {
       "album": {
+        "name": "Qaatil",
+        "url": "https://open.spotify.com/album/1VhuxtGs6vRmHAnQ9QahO3"
+      },
+      "artists": [
+        {
+          "name": "Giraah",
+          "url": "https://open.spotify.com/artist/60sR5bhFb8IBO0shn0mnmw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181208,
+      "name": "Qaatil",
+      "url": "https://open.spotify.com/track/3bIOGZmsHqJDKYy1NDgRil"
+    },
+    {
+      "album": {
         "name": "Qaid",
         "url": "https://open.spotify.com/album/2b9kdba7uOqeseGtkYJhMJ"
       },
@@ -12234,6 +12512,24 @@
       "duration_ms": 163634,
       "name": "Raabta",
       "url": "https://open.spotify.com/track/23KKf2qQPRe1Hv7NnllHmk"
+    },
+    {
+      "album": {
+        "name": "Raah",
+        "url": "https://open.spotify.com/album/7w5lHIdWPZSsBkoczSekEA"
+      },
+      "artists": [
+        {
+          "name": "Ali Zafar",
+          "url": "https://open.spotify.com/artist/3cKNppGLfcxdt9CtoHEZmQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197441,
+      "name": "Raah",
+      "url": "https://open.spotify.com/track/1GguQmUMnUX0fmRzvrfMVo"
     },
     {
       "album": {
@@ -12626,7 +12922,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 146400,
       "name": "Ravi",
       "url": "https://open.spotify.com/track/72TY5UEEDtYDMr8lOnv8qj"
@@ -17008,6 +17304,24 @@
       "duration_ms": 242203,
       "name": "You",
       "url": "https://open.spotify.com/track/46kEe1OzYWAzQowuQBoYo5"
+    },
+    {
+      "album": {
+        "name": "You And I",
+        "url": "https://open.spotify.com/album/18Rl8jBaHwYhV6GNenrUla"
+      },
+      "artists": [
+        {
+          "name": "Hamzay",
+          "url": "https://open.spotify.com/artist/3jZgv3hijK101spub7clyS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198400,
+      "name": "You And I",
+      "url": "https://open.spotify.com/track/5zIuXGK1BmDoG2qJOnyMq9"
     },
     {
       "album": {

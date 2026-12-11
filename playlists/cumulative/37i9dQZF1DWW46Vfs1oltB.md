@@ -2,9 +2,9 @@
 
 ### [KrOWN](https://open.spotify.com/playlist/37i9dQZF1DWW46Vfs1oltB)
 
-> New & Hottest K\-Hip Hop is here\. \(Cover: Kid Milli, OKASHII\)
+> New & Hottest K\-Hip Hop is here\. \(Cover: Sik\-K, Lil Moshpit\)
 
-1,983 songs - 4 day 9 hr 44 min
+1,984 songs - 4 day 9 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -759,7 +759,7 @@
 | [i \(Feat\. Jung Yup\) \(Prod\. BOYCOLD\)](https://open.spotify.com/track/6lANlfKORDVvUtn7TAODY3) | [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0), [Jung Yup](https://open.spotify.com/artist/4WMs26vY2z4DWUmWnDVaYP) | [Black & White Film](https://open.spotify.com/album/6PIfLssUGUbQwFYf1frasa) | 2:55 | 2021-12-21 | 2022-06-29 |
 | [I AM \(feat\. PALOALTO\)](https://open.spotify.com/track/1iPSMuKBFoKwtXDCT3tyHf) | [Untell](https://open.spotify.com/artist/3A1b2Lg9tPuQyR7ab1xgp8), [Paloalto](https://open.spotify.com/artist/5pvgbizg8R3nhrmefYQu2A) | [HUMAN, the album](https://open.spotify.com/album/1QcboLvSvaTm6f8kjT6d21) | 3:00 | 2022-11-07 | 2022-11-17 |
 | [I BE LIKE \(Feat\. SOLE\)](https://open.spotify.com/track/284kuuW8ZHD7SmfAlpurZQ) | [TRADE L](https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr), [SOLE](https://open.spotify.com/artist/6naXFodImN2DwRmKCQHAUt) | [UNSTEADY](https://open.spotify.com/album/70NDJqzjQTEWAvk0cdPWKz) | 3:04 | 2023-03-27 | 2023-07-19 |
-| [I Been Freestyle](https://open.spotify.com/track/6Jr7oKWtqJqs9TXcErdM4z) | [Royal 44](https://open.spotify.com/artist/6I5eyZiVUpuPwE8mTXp7hC) | [I Been Freestyle](https://open.spotify.com/album/5ySSejT8412wv8Z2ZDNJVL) | 2:44 | 2026-05-06 |  |
+| [I Been Freestyle](https://open.spotify.com/track/6Jr7oKWtqJqs9TXcErdM4z) | [Royal 44](https://open.spotify.com/artist/6I5eyZiVUpuPwE8mTXp7hC) | [I Been Freestyle](https://open.spotify.com/album/5ySSejT8412wv8Z2ZDNJVL) | 2:44 | 2026-05-06 | 2026-12-11 |
 | [I can do it too! \(feat\. Don Mills\)](https://open.spotify.com/track/5bAHegvxvk1w2MDI0fxEpa) | [HWANG JI SANG](https://open.spotify.com/artist/3dQdwIvG10kKFroCxUjcp8), [Don Mills](https://open.spotify.com/artist/6bIsFWNkjQvSm5P4rqlxKn) | [I can do it too! \(feat\. Don Mills\)](https://open.spotify.com/album/3Jvm7AGzDclwJDo8W9WeQ3) | 2:48 | 2022-03-03 | 2022-07-06 |
 | [I can’t be cool \(with Leellamarz\)](https://open.spotify.com/track/1GnC5Vv0iJ3eTnsWtMFG4X) | [BOYCOLD](https://open.spotify.com/artist/3Rxm9TaXZGuQRw2B91Ap22), [Leellamarz](https://open.spotify.com/artist/79g2STpP2iV1xfgHuhrhX0) | [Sick of Love](https://open.spotify.com/album/3G1eFv8dHnjuXXTT1sMqIs) | 2:54 | 2024-01-31 | 2024-06-05 |
 | [I DON'T BARGAIN](https://open.spotify.com/track/2aTs07BHIgEoelYtdYONw7) | [ALLDAY PROJECT](https://open.spotify.com/artist/4gEMn0YPOdotLOygnk0Ng2) | [I DON'T BARGAIN](https://open.spotify.com/album/62Jpd59HqdZiKEu0aewPtY) | 2:50 | 2026-03-11 | 2026-07-23 |
@@ -1238,6 +1238,7 @@
 | [OHYEOHYE](https://open.spotify.com/track/1KrOm6qJGVpGG7BVcUaFdD) | [HEEDAE](https://open.spotify.com/artist/6J4oB6UcxVwsI6jmjmeMGA), [C JAMM](https://open.spotify.com/artist/2ZT3bnHPOdErwCLdP5aHqR), [BlackNut](https://open.spotify.com/artist/0T8sqjCB5w57zxvW5lp3qJ) | [DOMO](https://open.spotify.com/album/1BtFOc54jRJ5WLOfZmn6JC) | 3:33 | 2026-07-22 |  |
 | [OK](https://open.spotify.com/track/36ivhvZz9YVL0AjELWlWGP) | [sokodomo](https://open.spotify.com/artist/23LskvW8ErKu8v1teU7xFZ) | [OK](https://open.spotify.com/album/2aVzG0xQisfr60C4zSD4Um) | 4:02 | 2024-04-22 | 2024-07-31 |
 | [Ok \(with Jay Park\)](https://open.spotify.com/track/7Ai5mckgwFyTKfD7BjJdTJ) | [Marv](https://open.spotify.com/artist/1V2ep7618bYgCcTVyDKPcW), [박재범](https://open.spotify.com/artist/7aaMNmVHKrzB79hKWvSU1t) | [Ok \(with Jay Park\)](https://open.spotify.com/album/4iBeXJoh6XJNfzz0tD4A1g) | 3:24 | 2024-03-21 | 2024-06-05 |
+| [OK OK OK \(Feat\. ZICO\)](https://open.spotify.com/track/2fs8LHfmOg1hwkIMiU3Epw) | [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn), [Lil Moshpit](https://open.spotify.com/artist/0tVSrjQ0NpDlecsJwGmrMy), [ZICO](https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0) | [ANTIHERO](https://open.spotify.com/album/3EVeMrD8rrCiugNfIEKFV9) | 2:58 | 2026-12-11 |  |
 | [OKA \(Feat\. DIMO REX, Woo\) \(Prod\. by CODE KUNST\)](https://open.spotify.com/track/0YYNOAm8ldHy3AZYBlexOK) | [MASON HOME](https://open.spotify.com/artist/6fUWivVaWaEgN2G0m7c0Wa), [CODE KUNST](https://open.spotify.com/artist/4WnO2VmlwdTX77ANsThWLQ), [DIMO REX](https://open.spotify.com/artist/0GAYGBzZBTtYKkHIZs9ADH), [Woo](https://open.spotify.com/artist/5a8EJtOEbUJDF4RX3mKK02) | [Show Me The Money 12 Final](https://open.spotify.com/album/0ggz2ubI65Fw9c9tIi27xP) | 3:41 | 2026-04-05 | 2026-07-23 |
 | [OKA8 \(feat\. OKASHII, LEY, 노윤하\)](https://open.spotify.com/track/1lm1ZEQU8OfDnvprvq9DVl) | [MATTHEW](https://open.spotify.com/artist/45bThv556KUNX5tJBTIKOU), [Wuuslime](https://open.spotify.com/artist/2HW5pB8BOn42simtS907Sm), [OKASHII](https://open.spotify.com/artist/6Vs5u8gSzXsS1LPZhmXoiB), [Jeffrey White](https://open.spotify.com/artist/2CzJxatdtHWmZzJf1iZZBi), [MASON HOME](https://open.spotify.com/artist/6fUWivVaWaEgN2G0m7c0Wa), [Raf Sandou](https://open.spotify.com/artist/4FBKTurCVdtC6Fq8mSQgj8), [LEY](https://open.spotify.com/artist/5eHVUKdCnl66gpjClBrYO0), [Roh Yun Ha](https://open.spotify.com/artist/4F0KZ0SXe4z5xrgX6TXAPy) | [SLUMPED](https://open.spotify.com/album/2PaIIv8wSg1SJgBBlNpBWi) | 4:54 | 2026-11-06 |  |
 | [OKAY \(Feat\. Swings\)](https://open.spotify.com/track/4azqExDJLlQBhiSTuGi4yC) | [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE), [Swings](https://open.spotify.com/artist/6F5tPDq3TIduDv2ki6O1Oq) | [ISLAND](https://open.spotify.com/album/5FyZZQnOzCUzAMWmeWbQhO) | 2:40 | 2021-12-18 | 2022-07-06 |

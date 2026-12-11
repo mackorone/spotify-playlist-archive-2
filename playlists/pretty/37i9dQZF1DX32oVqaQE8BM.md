@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX32oVqaQE8BM.md) - [plain]
 
 > The ultimate chill out playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,016,840 likes - 220 songs - 8 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,016,853 likes - 220 songs - 8 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Early Hours](https://open.spotify.com/track/7eRylayD15qp8wsEZgdlv3) | [Bare Resonance](https://open.spotify.com/artist/1fKCu7sONna4yjdFZA4xww) | [Early Hours](https://open.spotify.com/album/6itZh2LWNICfC98kzn5AfD) | 2:07 |
-| 2 | [Hope](https://open.spotify.com/track/7g2Gcrid5eVt3eAPcQlCxf) | [apparater](https://open.spotify.com/artist/5KQgYUEYCLvjLZge7PLlZW) | [Hope](https://open.spotify.com/album/4DeVJDLdnJVOcacuxRTVdI) | 2:30 |
+| 1 | [Hope](https://open.spotify.com/track/7g2Gcrid5eVt3eAPcQlCxf) | [apparater](https://open.spotify.com/artist/5KQgYUEYCLvjLZge7PLlZW) | [Hope](https://open.spotify.com/album/4DeVJDLdnJVOcacuxRTVdI) | 2:30 |
+| 2 | [Early Hours](https://open.spotify.com/track/7eRylayD15qp8wsEZgdlv3) | [Bare Resonance](https://open.spotify.com/artist/1fKCu7sONna4yjdFZA4xww) | [Early Hours](https://open.spotify.com/album/6itZh2LWNICfC98kzn5AfD) | 2:07 |
 | 3 | [Violet](https://open.spotify.com/track/6XTaHGzwO2RJ3LTR9YRLb6) | [Astraley](https://open.spotify.com/artist/2nBlMka4XkNYVqTmazHwpI) | [Violet](https://open.spotify.com/album/2hJzQsxUIpL4juFCbqU1sN) | 1:58 |
 | 4 | [Nectar](https://open.spotify.com/track/7q9hIrQBXYR6eCrPNGuFRI) | [Yelloo Hill](https://open.spotify.com/artist/7H0V1WLSqhcvm772huQ8ke) | [Nectar](https://open.spotify.com/album/4ReGVS1HPsNTxHYtqWbRTl) | 2:29 |
 | 5 | [The Long Climb](https://open.spotify.com/track/4hKgZbXRjAyOz4fYLPFftB) | [Aurove](https://open.spotify.com/artist/5mZ3zJnbcuCLfBWUoBRFdA) | [The Long Climb](https://open.spotify.com/album/0LTIFFoeXldqAl1OYIhzwP) | 2:23 |
@@ -229,4 +229,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX32oVqaQE8BM.md) - [plain]
 | 219 | [The Reef](https://open.spotify.com/track/6ej1YzS7qoH2n7vzIoe1lf) | [Terra Azul](https://open.spotify.com/artist/0S8F8YxgukXxO7lcLyPqMf) | [The Reef](https://open.spotify.com/album/0vkFGfPiwHWRZaPrt2lKwi) | 2:19 |
 | 220 | [Feeling Alive](https://open.spotify.com/track/3oY0S0T5t7B6S9QDsPuNIE) | [Aneto](https://open.spotify.com/artist/2NN1Bm3UcCgDZEjXPt3ACs) | [Feeling Alive](https://open.spotify.com/album/06pYdbowEPjVDMEqldmdzN) | 2:54 |
 
-Snapshot ID: `AAAAAFeobSXvIF8bXsSYNtlBWQCo6ABN`
+Snapshot ID: `AAAAADOBk+rxNOzp/lPI1QGPjsPt3nwP`

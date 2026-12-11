@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SHrJsyCVuc.md) - [plain]
 
 > A new world of alternative noise\. Cover: Marcus Index
 
-[Spotify](https://open.spotify.com/user/spotify) - 21,895 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 21,898 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SHrJsyCVuc.md) - [plain]
 | 74 | [Sprinkler](https://open.spotify.com/track/1VP90IeNBq6gGOTntOrS08) | [The Genevieves](https://open.spotify.com/artist/0OZboGse6PkB47XXWqfPzm) | [Sprinkler](https://open.spotify.com/album/6bOxKtlEuxsqUU91RZeVGe) | 3:27 |
 | 75 | [Alogia](https://open.spotify.com/track/6MM1dTKvqvaaUfoMIFqJ1J) | [Gilla Band](https://open.spotify.com/artist/7IdPmzvB3PugXieZE9vS4S) | [Alogia](https://open.spotify.com/album/58TF0bXpganBLiPrTz8Xl8) | 3:24 |
 
-Snapshot ID: `AAAAAFdMOKTK0PV8TCeGmxbchkNlUCs1`
+Snapshot ID: `AAAAAMFMbV7svX3EGI1f08jOj1y3Cyth`

@@ -2,7 +2,7 @@
 
 ### [Hits du Moment](https://open.spotify.com/playlist/37i9dQZF1DWVuV87wUBNwc)
 
-> RnBoi au sommet de la première playlist de France.
+> TeddyBear au sommet de la première playlist de France.
 
 519 songs - 1 day 2 hr 17 min
 

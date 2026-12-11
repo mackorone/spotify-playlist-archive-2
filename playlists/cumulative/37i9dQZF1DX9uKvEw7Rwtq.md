@@ -4,7 +4,7 @@
 
 > Soaring soundscapes from the most epic Post\-Rock artists.
 
-194 songs - 15 hr 20 min
+196 songs - 15 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@
 | [A Dream to Call My Own \(feat\. Janell Rosa\)](https://open.spotify.com/track/1QRbOx5X5oCNla0mfHJOH3) | [Nature Feels](https://open.spotify.com/artist/1ltepWinShlb0TKyJrNfEq), [Janell Rosa](https://open.spotify.com/artist/1p9RwfShi3tpt02GuEs7HD) | [A Dream to Call My Own \(feat\. Janell Rosa\)](https://open.spotify.com/album/2VX4sX25BcOUOY7sofYgaq) | 3:49 | 2022-03-25 |  |
 | [A Letter from the Past](https://open.spotify.com/track/2Da5dLkBzADcZ0qcTOuiYk) | [Carlos Ferreira](https://open.spotify.com/artist/7J6KXAg6cV2B2BKGYZJhEB), [bu.re\_](https://open.spotify.com/artist/6CJUEvrgdk2Qy2M8M8ucy0) | [Momentary Ghosts](https://open.spotify.com/album/7sAHthUnnbu2lpLkzDdqiI) | 4:43 | 2022-03-18 |  |
 | [A Moonrise Was the Second Coming](https://open.spotify.com/track/7JmqKUTrUIoHz2uzgsEUlk) | [Hammock](https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1) | [A Moonrise Was the Second Coming](https://open.spotify.com/album/5k0Xl7zwM8V6jVJqCJOzbi) | 4:56 | 2026-11-23 |  |
-| [A Place to Breathe](https://open.spotify.com/track/6buddStONGyZPOSDaYODVU) | [Lumestria](https://open.spotify.com/artist/2EgAcyKbKswfRo9sHGG3xC) | [A Place to Breathe](https://open.spotify.com/album/1MfQ1WJQ5IihFUkqusIgxQ) | 2:58 | 2026-05-29 |  |
+| [A Place to Breathe](https://open.spotify.com/track/6buddStONGyZPOSDaYODVU) | [Lumestria](https://open.spotify.com/artist/2EgAcyKbKswfRo9sHGG3xC) | [A Place to Breathe](https://open.spotify.com/album/1MfQ1WJQ5IihFUkqusIgxQ) | 2:58 | 2026-05-29 | 2026-12-11 |
 | [Abell 1835](https://open.spotify.com/track/6hyj3mdLzyCq1Cd2F8S42o) | [LIGHTS OUT ASIA](https://open.spotify.com/artist/1jtXwxapRCfIUoU6gbGWzi) | [Hy\-Brasil](https://open.spotify.com/album/0Ovb8VJpDHHtTbqjbYhywu) | 3:55 | 2023-01-27 | 2023-11-01 |
 | [Abell 1835](https://open.spotify.com/track/7r2tHb7QeJVe04dV93tw26) | [LIGHTS OUT ASIA](https://open.spotify.com/artist/1jtXwxapRCfIUoU6gbGWzi) | [Hy\-Brasil](https://open.spotify.com/album/4t9ezLYdrfdwL042DhSPVI) | 3:55 | 2022-03-25 |  |
 | [Above the Fog \(Pt.2\)](https://open.spotify.com/track/4cjRiT6COzETZ3mWQXydnr) | [The Best Pessimist](https://open.spotify.com/artist/6W4aup6f745SyZe2vShUnZ) | [Love Is...](https://open.spotify.com/album/5RQJ2Gk1ep33nVpWZCNivn) | 8:46 | 2022-03-18 | 2026-02-28 |
@@ -26,7 +26,8 @@
 | [Anything You Synthesize \- Ambient](https://open.spotify.com/track/0OF6WSdeVmYEGBZlxvwvLq) | [The American Dollar](https://open.spotify.com/artist/5r4OqYJL7JrtZlffx7FJlb) | [Ambient One](https://open.spotify.com/album/7A6VoC5v3dHcINkZudtJaD) | 4:08 | 2022-03-25 |  |
 | [Are You There?](https://open.spotify.com/track/4uGWu07IXviuhwKIK9yafr) | [MONO](https://open.spotify.com/artist/53LVoipNTQ4lvUSJ61XKU3) | [You Are There](https://open.spotify.com/album/3eNhcJ548UV4f8lcviRGYZ) | 10:25 | 2022-03-18 | 2022-07-24 |
 | [Are You There?](https://open.spotify.com/track/5uK3MgCUXANoPoAhWqdfe8) | [MONO](https://open.spotify.com/artist/53LVoipNTQ4lvUSJ61XKU3) | [You Are There](https://open.spotify.com/album/4yT7Tq2TN7PcfgEx3EWc8k) | 10:25 | 2022-05-27 | 2024-04-19 |
-| [As She Bends Towards the Sun](https://open.spotify.com/track/4cOjEjKJjIefvdz66ejMOc) | [Teoay](https://open.spotify.com/artist/34Zt4C6Z2S3i6VLuc1ErV1) | [As She Bends Towards the Sun](https://open.spotify.com/album/0QAn5hfWiRk6VqAAmp8sF7) | 4:47 | 2022-03-18 |  |
+| [As Far As I Can](https://open.spotify.com/track/64AjWmxkyMWRoBwKtvjQRr) | [From Somewhere Quiet](https://open.spotify.com/artist/7rwEdsO6VoIZMiaI1uvZBQ), [Adam Dodson](https://open.spotify.com/artist/0me95qZRAj797NaS72KUCZ) | [As Far As I Can](https://open.spotify.com/album/37jHTi2jF8UhyBp0QGO4Pg) | 4:11 | 2026-12-10 |  |
+| [As She Bends Towards the Sun](https://open.spotify.com/track/4cOjEjKJjIefvdz66ejMOc) | [Teoay](https://open.spotify.com/artist/34Zt4C6Z2S3i6VLuc1ErV1) | [As She Bends Towards the Sun](https://open.spotify.com/album/0QAn5hfWiRk6VqAAmp8sF7) | 4:47 | 2022-03-18 | 2026-12-11 |
 | [Ascend](https://open.spotify.com/track/4L3DiPZ1ClkpvjnNW4h7NJ) | [Mellowx](https://open.spotify.com/artist/0Umj4wehIUjWv30nUg7WWg), [Coherent Energy](https://open.spotify.com/artist/0hZmc58PlSG3or2G51Dqpx) | [Ascend](https://open.spotify.com/album/1orsheoVezJd3O8B7wxVwe) | 2:18 | 2022-05-06 | 2022-07-27 |
 | [Astronomer](https://open.spotify.com/track/19XzE3XTdm2wwA6Y5OnK5L) | [From Overseas](https://open.spotify.com/artist/31PP2XORcCMGHAa8vzJEUV) | [Home](https://open.spotify.com/album/0qYTcGFEUHoPldbtmQS7Ig) | 3:50 | 2022-03-18 |  |
 | [Back To Dangerous](https://open.spotify.com/track/60E5CKMclWgAFxcqKVz0rg) | [Zelienople](https://open.spotify.com/artist/7JoqPuWVcwttLMTT0jgSgY) | [Pajama Avenue](https://open.spotify.com/album/3qAEUZXgpWwJSt9YxyAB7E) | 3:52 | 2022-03-18 |  |
@@ -41,6 +42,7 @@
 | [Deliveries](https://open.spotify.com/track/2fwzxX1uakYBKc5cT0kFN3) | [From Overseas](https://open.spotify.com/artist/31PP2XORcCMGHAa8vzJEUV) | [Volcan](https://open.spotify.com/album/1oeoW3Ucs6A2zSMMgMS0UW) | 4:44 | 2022-03-18 |  |
 | [Didn't See The Comet](https://open.spotify.com/track/02iSZuD2mo9C7bEAsrDmWr) | [Mary Lattimore](https://open.spotify.com/artist/38MKhZmMRHAZRz8LqtKIBw), [Paul Sukeena](https://open.spotify.com/artist/2BATlF7iN0eToMP3ev80mH) | [Didn't See The Comet](https://open.spotify.com/album/1yNLDRaMnJDZ1Xp81WQAfg) | 6:03 | 2022-05-06 | 2023-04-29 |
 | [Dragoon](https://open.spotify.com/track/6LGFTYASAcu8YMCcAwRG2g) | [Amparo](https://open.spotify.com/artist/55FRGLGEoc58o9fNM6gEdf) | [Dragoon](https://open.spotify.com/album/4zZR5AnYdvyChSGy0aEGEp) | 3:03 | 2022-03-18 |  |
+| [Dreamless](https://open.spotify.com/track/2c5bUCFIyp1rmHCD2YSXRq) | [God Is An Astronaut](https://open.spotify.com/artist/079svMEXkbT5nGU2kfoqO2) | [Dreamless](https://open.spotify.com/album/22YitvLVLiPiinCLVojel8) | 5:35 | 2026-12-10 |  |
 | [Drifting](https://open.spotify.com/track/2ttXU3cfx8unAngSRQ60CK) | [Ambient Endeavors](https://open.spotify.com/artist/6K2iIaKWCotVvzrL8ryV2W), [We Dream of Eden](https://open.spotify.com/artist/55dhSq6LQ1N5JlHF5DlbFf) | [Drifting](https://open.spotify.com/album/1bGo7G5JOcy9jE8S4uNo0H) | 2:53 | 2022-03-18 |  |
 | [Drifting](https://open.spotify.com/track/7yfUPnUe3VUDCah5xwvwI7) | [From Somewhere Quiet](https://open.spotify.com/artist/7rwEdsO6VoIZMiaI1uvZBQ) | [Drifting](https://open.spotify.com/album/5NgsejOQl60B4vHYoKHO5y) | 1:27 | 2026-10-05 |  |
 | [Dusk](https://open.spotify.com/track/3iGE1kGYpyDTHVSVTS55os) | [Sleepsleeprepeat](https://open.spotify.com/artist/5y1SFoys6rcYo6dj6rmGPR), [Perry Frank](https://open.spotify.com/artist/55vXnVPAEwec4swGa4P1GN) | [Dusk](https://open.spotify.com/album/3AKrk1nvaTNAxwb17DEheV) | 4:22 | 2022-03-18 | 2026-10-06 |

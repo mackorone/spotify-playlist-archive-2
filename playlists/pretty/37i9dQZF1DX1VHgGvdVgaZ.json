@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI8Bdw8pTKm/eDQSXxlq3XpVc55N",
+  "snapshot_id": "AAAAAMNPH3gNzY8Q4/8wEuyzv5gqHhtz",
   "tracks": [
     {
       "added_at": "2026-05-26 09:17:44",
@@ -387,22 +387,6 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
-        "name": "The Carnatic Violin",
-        "url": "https://open.spotify.com/album/2FCE6mcnD61Vm44xnEf6A1"
-      },
-      "artists": [
-        {
-          "name": "T. N. Krishnan",
-          "url": "https://open.spotify.com/artist/3I85A6wnNyjIh7RSlhCUmE"
-        }
-      ],
-      "duration_ms": 1067280,
-      "name": "Raga Bhairavi / Raagam-Taanam",
-      "url": "https://open.spotify.com/track/11N16vE0jjIFgLaz6jN4XF"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
         "name": "Soul of South India 2 - Instrumentals of the Greatest Traditional Melodies",
         "url": "https://open.spotify.com/album/3bhZ3lkcwIyl51rnXq6oHy"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 293893,
       "name": "Tandanana - Instrumental",
       "url": "https://open.spotify.com/track/0JON5cHB8JHm6HosXlkMRR"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "The Carnatic Violin",
+        "url": "https://open.spotify.com/album/2FCE6mcnD61Vm44xnEf6A1"
+      },
+      "artists": [
+        {
+          "name": "T. N. Krishnan",
+          "url": "https://open.spotify.com/artist/3I85A6wnNyjIh7RSlhCUmE"
+        }
+      ],
+      "duration_ms": 1067280,
+      "name": "Raga Bhairavi / Raagam-Taanam",
+      "url": "https://open.spotify.com/track/11N16vE0jjIFgLaz6jN4XF"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -524,9 +524,9 @@
           "url": "https://open.spotify.com/artist/2Qu1IdlO5ujiw2YEQdS6KP"
         }
       ],
-      "duration_ms": 712750,
-      "name": "Endharo Mahanubhavulu - Sri - Adi",
-      "url": "https://open.spotify.com/track/0qguzzX3NPA54HNDXpIhtE"
+      "duration_ms": 527000,
+      "name": "Saadhinchane - Aarabhi",
+      "url": "https://open.spotify.com/track/3agk4o0xCN0MH2yRmpKHsq"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -604,9 +604,9 @@
           "url": "https://open.spotify.com/artist/2Qu1IdlO5ujiw2YEQdS6KP"
         }
       ],
-      "duration_ms": 527000,
-      "name": "Saadhinchane - Aarabhi",
-      "url": "https://open.spotify.com/track/3agk4o0xCN0MH2yRmpKHsq"
+      "duration_ms": 712750,
+      "name": "Endharo Mahanubhavulu - Sri - Adi",
+      "url": "https://open.spotify.com/track/0qguzzX3NPA54HNDXpIhtE"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -707,6 +707,22 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
+        "name": "Blissful Veena",
+        "url": "https://open.spotify.com/album/3cfioNS9otVjJIBImSiZhG"
+      },
+      "artists": [
+        {
+          "name": "Kalaimamani Prabhavathi Ganesan",
+          "url": "https://open.spotify.com/artist/1hSMbbkHXW3qSfn5pkyL0T"
+        }
+      ],
+      "duration_ms": 344581,
+      "name": "Maha Ganapathim - Nattai - Chatusra Ekam",
+      "url": "https://open.spotify.com/track/3wKIbPtccsIQFZo4LkhSXr"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
         "name": "Classical Icons - U. Srinivas",
         "url": "https://open.spotify.com/album/6Je0QnMyx8BfMcbeJ9Agfi"
       },
@@ -723,22 +739,6 @@
       "duration_ms": 1609960,
       "name": "Srikanthimati - Raga Hemavati - Adi",
       "url": "https://open.spotify.com/track/2ZDdlty7GrKywhF1YbAFmt"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
-        "name": "Blissful Veena",
-        "url": "https://open.spotify.com/album/3cfioNS9otVjJIBImSiZhG"
-      },
-      "artists": [
-        {
-          "name": "Kalaimamani Prabhavathi Ganesan",
-          "url": "https://open.spotify.com/artist/1hSMbbkHXW3qSfn5pkyL0T"
-        }
-      ],
-      "duration_ms": 344581,
-      "name": "Maha Ganapathim - Nattai - Chatusra Ekam",
-      "url": "https://open.spotify.com/track/3wKIbPtccsIQFZo4LkhSXr"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -795,22 +795,6 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
-        "name": "Compositions Of Papanasam Sivam",
-        "url": "https://open.spotify.com/album/47yh0cq6rw9pFurWQPjIG5"
-      },
-      "artists": [
-        {
-          "name": "U. Srinivas",
-          "url": "https://open.spotify.com/artist/4vC2GtOXDzAfthZ4gnFowC"
-        }
-      ],
-      "duration_ms": 457360,
-      "name": "Thatwamaria - Reeti Gowla - Adi",
-      "url": "https://open.spotify.com/track/1PJmg2Y59CRBhT6wzrAdzl"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
         "name": "Mahathi Melodies",
         "url": "https://open.spotify.com/album/65QSYZFbuZk8FtoG6mlb9B"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 318667,
       "name": "Thevaram Mangayarkarasi - Bowli - Adi",
       "url": "https://open.spotify.com/track/1r9t9EOQNsHPaJ9VuJVqYk"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "Compositions Of Papanasam Sivam",
+        "url": "https://open.spotify.com/album/47yh0cq6rw9pFurWQPjIG5"
+      },
+      "artists": [
+        {
+          "name": "U. Srinivas",
+          "url": "https://open.spotify.com/artist/4vC2GtOXDzAfthZ4gnFowC"
+        }
+      ],
+      "duration_ms": 457360,
+      "name": "Thatwamaria - Reeti Gowla - Adi",
+      "url": "https://open.spotify.com/track/1PJmg2Y59CRBhT6wzrAdzl"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -843,22 +843,6 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
-        "name": "Laya Vinyas",
-        "url": "https://open.spotify.com/album/16lv6BLMgYb0IN5LvFuODn"
-      },
-      "artists": [
-        {
-          "name": "Trichy Sankaran",
-          "url": "https://open.spotify.com/artist/5pXWGFz6zZwtMctRbOFcUd"
-        }
-      ],
-      "duration_ms": 233693,
-      "name": "Kriti: Padavini with Vina and Mrdangam",
-      "url": "https://open.spotify.com/track/62J1F714qiqQtDfaT2Bs1Q"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
         "name": "Keeravani - Ragam, Thaanam, Pallavai",
         "url": "https://open.spotify.com/album/3iwiBgNFdHZCaPrXDTBLPN"
       },
@@ -875,18 +859,18 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
-        "name": "South India: Ranganayaki Rajagopalan\u2014Continuity in the Karaikudi Vina Style",
-        "url": "https://open.spotify.com/album/1TNRXFTFwiYduNDHEVKOGv"
+        "name": "Laya Vinyas",
+        "url": "https://open.spotify.com/album/16lv6BLMgYb0IN5LvFuODn"
       },
       "artists": [
         {
-          "name": "Ranganayaki Rajagopalan",
-          "url": "https://open.spotify.com/artist/5kUDJrh7qHEz1aZQk2QWUi"
+          "name": "Trichy Sankaran",
+          "url": "https://open.spotify.com/artist/5pXWGFz6zZwtMctRbOFcUd"
         }
       ],
-      "duration_ms": 468745,
-      "name": "R\u0101ga: Kharaharapriya / \u0100l\u0101pana",
-      "url": "https://open.spotify.com/track/1ibvLixDYokvMwAAex6ZA6"
+      "duration_ms": 233693,
+      "name": "Kriti: Padavini with Vina and Mrdangam",
+      "url": "https://open.spotify.com/track/62J1F714qiqQtDfaT2Bs1Q"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -903,22 +887,6 @@
       "duration_ms": 390635,
       "name": "Sri Ganesha - Thilang - Adi",
       "url": "https://open.spotify.com/track/1Oievd5Y3lAwGxuxHGXSM5"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
-        "name": "Mangala Nadaswaram - For Marriages And Auspicious Functions",
-        "url": "https://open.spotify.com/album/57Kgxjj6RZsfgSzgsBlTmc"
-      },
-      "artists": [
-        {
-          "name": "Kovilur K S G Somanathan",
-          "url": "https://open.spotify.com/artist/1DIXucQfbO3jesaeLZqBI2"
-        }
-      ],
-      "duration_ms": 223634,
-      "name": "Ayigiri Nandini",
-      "url": "https://open.spotify.com/track/7iCHzlWd2To9Fo54ogIdJf"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -949,6 +917,38 @@
       "url": "https://open.spotify.com/track/5twmdIDcChJG4rmq6Xf1G8"
     },
     {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "South India: Ranganayaki Rajagopalan\u2014Continuity in the Karaikudi Vina Style",
+        "url": "https://open.spotify.com/album/1TNRXFTFwiYduNDHEVKOGv"
+      },
+      "artists": [
+        {
+          "name": "Ranganayaki Rajagopalan",
+          "url": "https://open.spotify.com/artist/5kUDJrh7qHEz1aZQk2QWUi"
+        }
+      ],
+      "duration_ms": 468745,
+      "name": "R\u0101ga: Kharaharapriya / \u0100l\u0101pana",
+      "url": "https://open.spotify.com/track/1ibvLixDYokvMwAAex6ZA6"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "Mangala Nadaswaram - For Marriages And Auspicious Functions",
+        "url": "https://open.spotify.com/album/57Kgxjj6RZsfgSzgsBlTmc"
+      },
+      "artists": [
+        {
+          "name": "Kovilur K S G Somanathan",
+          "url": "https://open.spotify.com/artist/1DIXucQfbO3jesaeLZqBI2"
+        }
+      ],
+      "duration_ms": 223634,
+      "name": "Ayigiri Nandini",
+      "url": "https://open.spotify.com/track/7iCHzlWd2To9Fo54ogIdJf"
+    },
+    {
       "added_at": "2026-08-19 07:26:01",
       "album": {
         "name": "JOURNEY (Raga Charukesi)",
@@ -975,54 +975,6 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
-        "name": "Bharathiyar Songs - Veena",
-        "url": "https://open.spotify.com/album/17TcgHNFqFiVOt2SpwMsNO"
-      },
-      "artists": [
-        {
-          "name": "Rajhesh Vaidhya",
-          "url": "https://open.spotify.com/artist/4ymxXOXgxZVu5dDot8oXuL"
-        }
-      ],
-      "duration_ms": 167366,
-      "name": "Senthamizh - Natabhairavi - Adi",
-      "url": "https://open.spotify.com/track/28T2AZC7zmWY9k4KreLNBr"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
-        "name": "Veena Gana Murali",
-        "url": "https://open.spotify.com/album/06eFa1n9NgHxKD0qRSQ1M5"
-      },
-      "artists": [
-        {
-          "name": "Kalaimamani Prabhavathi Ganesan",
-          "url": "https://open.spotify.com/artist/1hSMbbkHXW3qSfn5pkyL0T"
-        }
-      ],
-      "duration_ms": 278831,
-      "name": "Ayarpadi - Kurunji - Tisra Nadai",
-      "url": "https://open.spotify.com/track/4TcL2zD8AwZCPfIr8QE03e"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
-        "name": "Mangala Nadaswaram - For Marriages And Auspicious Functions",
-        "url": "https://open.spotify.com/album/57Kgxjj6RZsfgSzgsBlTmc"
-      },
-      "artists": [
-        {
-          "name": "Kovilur K S G Somanathan",
-          "url": "https://open.spotify.com/artist/1DIXucQfbO3jesaeLZqBI2"
-        }
-      ],
-      "duration_ms": 818860,
-      "name": "Nagumomu - Abheri",
-      "url": "https://open.spotify.com/track/6bq64ZSkwzDDtuVvGEebNP"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
         "name": "Jugalbandi",
         "url": "https://open.spotify.com/album/1bPHAPrh72uPGIiNnKcije"
       },
@@ -1043,6 +995,54 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
+        "name": "Veena Gana Murali",
+        "url": "https://open.spotify.com/album/06eFa1n9NgHxKD0qRSQ1M5"
+      },
+      "artists": [
+        {
+          "name": "Kalaimamani Prabhavathi Ganesan",
+          "url": "https://open.spotify.com/artist/1hSMbbkHXW3qSfn5pkyL0T"
+        }
+      ],
+      "duration_ms": 278831,
+      "name": "Ayarpadi - Kurunji - Tisra Nadai",
+      "url": "https://open.spotify.com/track/4TcL2zD8AwZCPfIr8QE03e"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "Bharathiyar Songs - Veena",
+        "url": "https://open.spotify.com/album/17TcgHNFqFiVOt2SpwMsNO"
+      },
+      "artists": [
+        {
+          "name": "Rajhesh Vaidhya",
+          "url": "https://open.spotify.com/artist/4ymxXOXgxZVu5dDot8oXuL"
+        }
+      ],
+      "duration_ms": 167366,
+      "name": "Senthamizh - Natabhairavi - Adi",
+      "url": "https://open.spotify.com/track/28T2AZC7zmWY9k4KreLNBr"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "Mangala Nadaswaram - For Marriages And Auspicious Functions",
+        "url": "https://open.spotify.com/album/57Kgxjj6RZsfgSzgsBlTmc"
+      },
+      "artists": [
+        {
+          "name": "Kovilur K S G Somanathan",
+          "url": "https://open.spotify.com/artist/1DIXucQfbO3jesaeLZqBI2"
+        }
+      ],
+      "duration_ms": 818860,
+      "name": "Nagumomu - Abheri",
+      "url": "https://open.spotify.com/track/6bq64ZSkwzDDtuVvGEebNP"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
         "name": "South Indian Classical Music",
         "url": "https://open.spotify.com/album/0JqUGc58GMCVc8St4UP8u1"
       },
@@ -1055,22 +1055,6 @@
       "duration_ms": 459173,
       "name": "Ramabhirama Darbar Misrachappu",
       "url": "https://open.spotify.com/track/0dhXKFpfhZMFeEPgdbIGGn"
-    },
-    {
-      "added_at": "2025-07-09 11:29:57",
-      "album": {
-        "name": "Annapoorne Visalakshi - Sikkil Mala Chandrasekhar",
-        "url": "https://open.spotify.com/album/0itbkAvn096ao1mTMYOdPJ"
-      },
-      "artists": [
-        {
-          "name": "Sikkil Mala Chandrasekhar",
-          "url": "https://open.spotify.com/artist/5O7M1UF5pMIKIGd7pCHrSo"
-        }
-      ],
-      "duration_ms": 341080,
-      "name": "Annapoorne Visalakshi (Raga: Sama; Tala: Adi)",
-      "url": "https://open.spotify.com/track/3Jn8RXs7HOZLuChY5ba18t"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -1095,18 +1079,18 @@
     {
       "added_at": "2025-07-09 11:29:57",
       "album": {
-        "name": "Entharo Mahanu Bhavulu",
-        "url": "https://open.spotify.com/album/3DrMgh6rUz4s5eTAQZ8dmG"
+        "name": "Annapoorne Visalakshi - Sikkil Mala Chandrasekhar",
+        "url": "https://open.spotify.com/album/0itbkAvn096ao1mTMYOdPJ"
       },
       "artists": [
         {
-          "name": "Anayampatti Ganesan",
-          "url": "https://open.spotify.com/artist/7peRM2HNejEZitLzz6jn7U"
+          "name": "Sikkil Mala Chandrasekhar",
+          "url": "https://open.spotify.com/artist/5O7M1UF5pMIKIGd7pCHrSo"
         }
       ],
-      "duration_ms": 304666,
-      "name": "Jagadhodharana",
-      "url": "https://open.spotify.com/track/4NBwL6wloNkYC7ebNKEOiQ"
+      "duration_ms": 341080,
+      "name": "Annapoorne Visalakshi (Raga: Sama; Tala: Adi)",
+      "url": "https://open.spotify.com/track/3Jn8RXs7HOZLuChY5ba18t"
     },
     {
       "added_at": "2025-07-09 11:29:57",
@@ -1123,6 +1107,22 @@
       "duration_ms": 589200,
       "name": "Gnana Vinayakane Gambheera Natai Adi Papanasam Sivan Saxopho",
       "url": "https://open.spotify.com/track/2t01bxdtsCcuuSzWnB9UA1"
+    },
+    {
+      "added_at": "2025-07-09 11:29:57",
+      "album": {
+        "name": "Entharo Mahanu Bhavulu",
+        "url": "https://open.spotify.com/album/3DrMgh6rUz4s5eTAQZ8dmG"
+      },
+      "artists": [
+        {
+          "name": "Anayampatti Ganesan",
+          "url": "https://open.spotify.com/artist/7peRM2HNejEZitLzz6jn7U"
+        }
+      ],
+      "duration_ms": 304666,
+      "name": "Jagadhodharana",
+      "url": "https://open.spotify.com/track/4NBwL6wloNkYC7ebNKEOiQ"
     },
     {
       "added_at": "2025-07-09 11:29:57",

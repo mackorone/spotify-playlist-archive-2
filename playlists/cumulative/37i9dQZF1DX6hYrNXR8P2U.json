@@ -4868,7 +4868,7 @@
       ],
       "date_added": "2026-09-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 166250,
       "name": "Es Tarde (Genio)",
       "url": "https://open.spotify.com/track/5xU0Qv7iWCxVTzhY2t56yg"
@@ -5068,7 +5068,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165859,
       "name": "EVIDENTE",
       "url": "https://open.spotify.com/track/1pG3KNbjlnOy3fFkeXa8Qg"
@@ -6273,6 +6273,28 @@
     },
     {
       "album": {
+        "name": "Imperfecto",
+        "url": "https://open.spotify.com/album/2NOZrco6XjHY7gudORgvMo"
+      },
+      "artists": [
+        {
+          "name": "Ronpe 99",
+          "url": "https://open.spotify.com/artist/5aJWEc5r4loyrMRAXgPxsh"
+        },
+        {
+          "name": "Carajita",
+          "url": "https://open.spotify.com/artist/0EGnen60b0WKZQaoOsGsqJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 123200,
+      "name": "Imperfecto",
+      "url": "https://open.spotify.com/track/6trt5qCPScpC8GpKxx0BUM"
+    },
+    {
+      "album": {
         "name": "La ca\u00edda del velo",
         "url": "https://open.spotify.com/album/1OiEqH3N2WR2MJs3STU3s1"
       },
@@ -7446,7 +7468,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 243586,
       "name": "Llora Llora",
       "url": "https://open.spotify.com/track/1VA1FJpD05AdUZImWC1zTk"
@@ -10122,6 +10144,24 @@
       "duration_ms": 220026,
       "name": "Nosotros",
       "url": "https://open.spotify.com/track/0rKHQmL9PEArotM0WPnj7n"
+    },
+    {
+      "album": {
+        "name": "backstage / nosotros dos",
+        "url": "https://open.spotify.com/album/5sDdarIaCaRIPu5QZflcID"
+      },
+      "artists": [
+        {
+          "name": "Saramalacara",
+          "url": "https://open.spotify.com/artist/3QchzUOTSCKWmaRGEEiuir"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167571,
+      "name": "nosotros dos",
+      "url": "https://open.spotify.com/track/5hR1urakbihz24zYEOhmOP"
     },
     {
       "album": {
@@ -12872,6 +12912,28 @@
       "duration_ms": 201920,
       "name": "Si T\u00fa No Vuelves",
       "url": "https://open.spotify.com/track/37jtZLmqnI6JMVXXIWboVH"
+    },
+    {
+      "album": {
+        "name": "Siempre Nos Llamamos",
+        "url": "https://open.spotify.com/album/5YsC4tqpWKS3NhakrkTWJZ"
+      },
+      "artists": [
+        {
+          "name": "Mike Southside",
+          "url": "https://open.spotify.com/artist/4jIPjVHNkAKmqfWjfwg960"
+        },
+        {
+          "name": "Corona",
+          "url": "https://open.spotify.com/artist/61HN3ENIM36CPLXzPTvfxJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179104,
+      "name": "Siempre Nos Llamamos",
+      "url": "https://open.spotify.com/track/568e9y27wneg58WOs1dWdh"
     },
     {
       "album": {

@@ -1,47 +1,15 @@
 {
-  "description": "A collection of the best recent Prog Rock tracks. Cover: Pink Floyd",
-  "num_followers": 142137,
+  "description": "A collection of the best recent Prog Rock releases. Cover: Pink Floyd",
+  "num_followers": 142186,
   "original_name": "Prog Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAN707k/5mRUCalj+zlCIFgIcXlXK",
+  "snapshot_id": "AAAAAG5I+ziZeVp31qsQXQkENVpdK3bw",
   "tracks": [
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "Live",
-        "url": "https://open.spotify.com/album/2kMFPbsdhNCRi49gnMOEat"
-      },
-      "artists": [
-        {
-          "name": "Greg Lake",
-          "url": "https://open.spotify.com/artist/6Uw88LgaxdanDItfR0JyJ8"
-        }
-      ],
-      "duration_ms": 483133,
-      "name": "In The Court Of The Crimson King - Live, Stevenage Concert Hall, 11 November 2005",
-      "url": "https://open.spotify.com/track/4go6kd7l2gQhfQg8yVPUcP"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "Luck and Strange (Live from the Luck and Strange Concerts)",
-        "url": "https://open.spotify.com/album/227rKW6kgGlCYTUExnEn7n"
-      },
-      "artists": [
-        {
-          "name": "David Gilmour",
-          "url": "https://open.spotify.com/artist/2FcC4sDMXme2ziI7tGKMK8"
-        }
-      ],
-      "duration_ms": 355986,
-      "name": "Luck and Strange - Live from the Luck and Strange Concerts",
-      "url": "https://open.spotify.com/track/0HI5R2TXzruCnEZ53Mzstv"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Shine On You Crazy Diamond (Pts. 1-9, New Stereo Mix)",
         "url": "https://open.spotify.com/album/4B1bOlJb3djUjSzrVYDAkh"
@@ -57,7 +25,87 @@
       "url": "https://open.spotify.com/track/7Dw4ReVy2jfCQ9lzRoJ0yD"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "A Rite of Passage (Live in Santiago 2026)",
+        "url": "https://open.spotify.com/album/0ASMok79CbkDFziN2MLLN8"
+      },
+      "artists": [
+        {
+          "name": "Dream Theater",
+          "url": "https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep"
+        }
+      ],
+      "duration_ms": 566120,
+      "name": "A Rite of Passage - Live in Santiago 2026",
+      "url": "https://open.spotify.com/track/676fRZLeFoQcbtH1bjt3kQ"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "Chrysalis (2026 Remixed and Remastered)",
+        "url": "https://open.spotify.com/album/3gvcwPnC1UuPa8Y7KrydnR"
+      },
+      "artists": [
+        {
+          "name": "Opeth",
+          "url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E"
+        }
+      ],
+      "duration_ms": 435760,
+      "name": "Chrysalis - 2026 Remixed and Remastered",
+      "url": "https://open.spotify.com/track/0U74INleS9K6OQkeGH75Ym"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "Apocalypse (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/6Eoa4zp4xg5eX41cP6CLPN"
+      },
+      "artists": [
+        {
+          "name": "Crown Lands",
+          "url": "https://open.spotify.com/artist/0MnazDWzh4tAnT5y4vWZFr"
+        }
+      ],
+      "duration_ms": 256145,
+      "name": "The Fall - Live at Chalet",
+      "url": "https://open.spotify.com/track/62o6LiS88zVRtKruWtI0FB"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "Dogs (Early Version Rough Mix)",
+        "url": "https://open.spotify.com/album/0LaYe9UJVyNo8d3TbgObD3"
+      },
+      "artists": [
+        {
+          "name": "Pink Floyd",
+          "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
+        }
+      ],
+      "duration_ms": 1068533,
+      "name": "Dogs - Early Version Rough Mix",
+      "url": "https://open.spotify.com/track/1O0tkixbLXDgz21QTMVhM9"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "The Sea Inside",
+        "url": "https://open.spotify.com/album/0tAPx4LHjDbsmbeGYcreaA"
+      },
+      "artists": [
+        {
+          "name": "Steve Hackett",
+          "url": "https://open.spotify.com/artist/4vs7NIU7kZc2Efh6yOGKEZ"
+        }
+      ],
+      "duration_ms": 299440,
+      "name": "The Sea Inside",
+      "url": "https://open.spotify.com/track/0VGK9XKRWumhf7UUlV7Bi4"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Live At Hammersmith 5th November 1981: King Biscuit Flower Hour",
         "url": "https://open.spotify.com/album/38f0yJ65yWJ1SyIEF3IDyB"
@@ -73,7 +121,71 @@
       "url": "https://open.spotify.com/track/0YtRNXwaibn1EUboeOjow2"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "Redemption (Live in the Netherlands)",
+        "url": "https://open.spotify.com/album/42IzP6FyM3wTiKvjasRBsI"
+      },
+      "artists": [
+        {
+          "name": "Airbag",
+          "url": "https://open.spotify.com/artist/0gTqi1zdqD9s6islG2wLKC"
+        }
+      ],
+      "duration_ms": 443453,
+      "name": "Redemption - Live",
+      "url": "https://open.spotify.com/track/2SgQdRcRE7DD0dBTA0W3zW"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "Live",
+        "url": "https://open.spotify.com/album/2kMFPbsdhNCRi49gnMOEat"
+      },
+      "artists": [
+        {
+          "name": "Greg Lake",
+          "url": "https://open.spotify.com/artist/6Uw88LgaxdanDItfR0JyJ8"
+        }
+      ],
+      "duration_ms": 483133,
+      "name": "In The Court Of The Crimson King - Live, Stevenage Concert Hall, 11 November 2005",
+      "url": "https://open.spotify.com/track/4go6kd7l2gQhfQg8yVPUcP"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "CLOSURE / CONTINUATION. LIVE. AMSTERDAM 07/11/22",
+        "url": "https://open.spotify.com/album/6hsnf0J4HhAGfrbcIOmGDY"
+      },
+      "artists": [
+        {
+          "name": "Porcupine Tree",
+          "url": "https://open.spotify.com/artist/5NXHXK6hOCotCF8lvGM1I0"
+        }
+      ],
+      "duration_ms": 487325,
+      "name": "Harridan - CLOSURE/CONTINUATION.LIVE",
+      "url": "https://open.spotify.com/track/70EwVYKL0ZPq372RiAr5LQ"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
+      "album": {
+        "name": "Luck and Strange (Live from the Luck and Strange Concerts)",
+        "url": "https://open.spotify.com/album/227rKW6kgGlCYTUExnEn7n"
+      },
+      "artists": [
+        {
+          "name": "David Gilmour",
+          "url": "https://open.spotify.com/artist/2FcC4sDMXme2ziI7tGKMK8"
+        }
+      ],
+      "duration_ms": 355986,
+      "name": "Luck and Strange - Live from the Luck and Strange Concerts",
+      "url": "https://open.spotify.com/track/0HI5R2TXzruCnEZ53Mzstv"
+    },
+    {
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Lucro Sucio; Unfinished Business",
         "url": "https://open.spotify.com/album/0ELF3EMBRnfpjJ5e05gbEW"
@@ -89,7 +201,7 @@
       "url": "https://open.spotify.com/track/05sjEFvV5Nz50mKxB5oun0"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Bristol Custom Bike Show Concert 1986",
         "url": "https://open.spotify.com/album/0DuVSODrn0cMAPygbi9QUp"
@@ -105,7 +217,7 @@
       "url": "https://open.spotify.com/track/0OQOGTsclO3ZhDzgAyzygI"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Mirage",
         "url": "https://open.spotify.com/album/0dyCCP2kPNTrL2qOE9UZIb"
@@ -129,7 +241,7 @@
       "url": "https://open.spotify.com/track/3NhcmaIai1KnVPBkdLmZUL"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "River of Light",
         "url": "https://open.spotify.com/album/0KPEerHHu1mQB6aIbJSCLf"
@@ -145,7 +257,7 @@
       "url": "https://open.spotify.com/track/7qKaE4wxKm3TdTQZa7y2BB"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "T\u00fdr",
         "url": "https://open.spotify.com/album/0dufuWZ6dkqtpj79Orl2Ie"
@@ -161,7 +273,7 @@
       "url": "https://open.spotify.com/track/5LZ2v2hu6jrHlR6mFiZpUu"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Between Two Points (Live from the Luck and Strange Concerts)",
         "url": "https://open.spotify.com/album/5vfvkP9cyY3tHfYH9zS8kd"
@@ -181,7 +293,7 @@
       "url": "https://open.spotify.com/track/0V7zjdDdp9nZ7foEkwk3zC"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Live At Hammersmith 5th November 1981: King Biscuit Flower Hour",
         "url": "https://open.spotify.com/album/38f0yJ65yWJ1SyIEF3IDyB"
@@ -197,7 +309,7 @@
       "url": "https://open.spotify.com/track/25HT4wGfIzeTTBZEIs7xmL"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "One of These Days (Live at Pompeii - MCMLXXII - 2025 Mix)",
         "url": "https://open.spotify.com/album/5PtbJkcRsrP4ExckBuH91L"
@@ -213,7 +325,7 @@
       "url": "https://open.spotify.com/track/10q3BFCZ61K1rvMZAYvqYi"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "An Evening Of Yes Music Plus (Live, Shoreline Amphitheatre, California, 1989) [2025 Remaster]",
         "url": "https://open.spotify.com/album/2YTsxE5iBfQUff95KuOy3j"
@@ -229,39 +341,23 @@
       "url": "https://open.spotify.com/track/5hnfi1rWf003uNGG4JN1KK"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
-        "name": "Wish You Were Here 50",
-        "url": "https://open.spotify.com/album/3jlnaVYWc3QEqwCtdYCDS7"
+        "name": "Trivia Goddess (Deluxe Version)",
+        "url": "https://open.spotify.com/album/0XRQHAekyEmy2olCZ533RA"
       },
       "artists": [
         {
-          "name": "Pink Floyd",
-          "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
+          "name": "Year Of The Goat",
+          "url": "https://open.spotify.com/artist/56sorIyBAwXaDPifwqtCub"
         }
       ],
-      "duration_ms": 361253,
-      "name": "Wish You Were Here - Pedal Steel Instrumental Mix",
-      "url": "https://open.spotify.com/track/0yZEOlakqvTifw6XuAit6x"
+      "duration_ms": 480226,
+      "name": "M\u00e9t Agwe",
+      "url": "https://open.spotify.com/track/32x4o6j406Cjtp1xaQyquW"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "The Long Goodbye",
-        "url": "https://open.spotify.com/album/04qrGX5HIteDnpUN2JaISK"
-      },
-      "artists": [
-        {
-          "name": "Galahad",
-          "url": "https://open.spotify.com/artist/2IYfNXFeQLyNhYaU1I0ZiI"
-        }
-      ],
-      "duration_ms": 379853,
-      "name": "Behind the Veil of a Smile",
-      "url": "https://open.spotify.com/track/38j95SnduEqEJ12BqISkSk"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "8-Tracks",
         "url": "https://open.spotify.com/album/7boV4MiTWKwlNZHlVDYZqM"
@@ -277,7 +373,7 @@
       "url": "https://open.spotify.com/track/2v8YjRvFlvmqYRs4uZwd2W"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Sorrow (Live from the Luck and Strange Concerts)",
         "url": "https://open.spotify.com/album/6CNt3uh8gRZHJTObUvFtLL"
@@ -293,7 +389,7 @@
       "url": "https://open.spotify.com/track/0mp50P0Hoocl3MNMfsE0CK"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Parasomnia",
         "url": "https://open.spotify.com/album/0ER7sdwIe6mfM63TbWcHmd"
@@ -309,7 +405,7 @@
       "url": "https://open.spotify.com/track/68D2W6r8x6vcdzHCPVmw04"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Ol\u0113ka",
         "url": "https://open.spotify.com/album/5xHzbWyiusLmcfqgjwl872"
@@ -325,23 +421,7 @@
       "url": "https://open.spotify.com/track/2QRficRlliAxMbX1pM5EJw"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "Harridan",
-        "url": "https://open.spotify.com/album/3vjYPAzHWD2jB3SeIpoAp0"
-      },
-      "artists": [
-        {
-          "name": "Porcupine Tree",
-          "url": "https://open.spotify.com/artist/5NXHXK6hOCotCF8lvGM1I0"
-        }
-      ],
-      "duration_ms": 487559,
-      "name": "Harridan",
-      "url": "https://open.spotify.com/track/2ixHZTXZwFkPGauOYTLQrW"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Wish You Were Here (Live from the Luck and Strange Concerts)",
         "url": "https://open.spotify.com/album/5TiQGHUkNPIalX2lCqjhpo"
@@ -357,7 +437,7 @@
       "url": "https://open.spotify.com/track/2kV7mDLMhKGvRxDGP0uSV0"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Messiah Complex",
         "url": "https://open.spotify.com/album/4jjxdDrU15hFmD8uzZyaIf"
@@ -373,7 +453,7 @@
       "url": "https://open.spotify.com/track/3l9Yu4g0T5bKecEuU53Jqh"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Fly on a Windshield (Live in London 2024)",
         "url": "https://open.spotify.com/album/0uep9cjuo49UHXoDR9mCaK"
@@ -389,7 +469,7 @@
       "url": "https://open.spotify.com/track/6YUMnfV7PhtCdf6YVZq4Wl"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Machine Song (Demo #2, Revisited)",
         "url": "https://open.spotify.com/album/61uCwr4g5nbYHdPsurI9yW"
@@ -405,7 +485,7 @@
       "url": "https://open.spotify.com/track/2VshWryIlWedkCLdOWcMim"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Curious Ruminant",
         "url": "https://open.spotify.com/album/1m5tTXkBOzJEiwDz1TyPIG"
@@ -421,7 +501,7 @@
       "url": "https://open.spotify.com/track/4jmAbY7QylNBffkOOp4duw"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "PAINTER",
         "url": "https://open.spotify.com/album/5VYKCk3uGKXAQUZkRbGzr0"
@@ -437,7 +517,7 @@
       "url": "https://open.spotify.com/track/2I5zfaP0LkdMHpgy9lH1sk"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Still Living In The Past",
         "url": "https://open.spotify.com/album/5W0Fw1viLlgKZXbOwSl6uZ"
@@ -453,7 +533,7 @@
       "url": "https://open.spotify.com/track/4h5BnE4ZoAtuWIJlXOmCfp"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Pillars",
         "url": "https://open.spotify.com/album/3cbjSwjI6HMsmrDWAVmkGk"
@@ -469,7 +549,7 @@
       "url": "https://open.spotify.com/track/0ZEHy3JT9umB1DRuU5fMYj"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Lilac",
         "url": "https://open.spotify.com/album/2bx6qA19Jk5JbHyAzXLYno"
@@ -485,7 +565,7 @@
       "url": "https://open.spotify.com/track/0jsdJ36JFwadIMScIewxj5"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Magic 8-Ball",
         "url": "https://open.spotify.com/album/73KceRCbGBc1RdmYCQy4uv"
@@ -501,7 +581,7 @@
       "url": "https://open.spotify.com/track/0NKfti0d1HCO51viIBU705"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Timeless Wavelength (Live St. Louis '80)",
         "url": "https://open.spotify.com/album/3bxoGlqP1WUueGljS0hQKr"
@@ -517,7 +597,7 @@
       "url": "https://open.spotify.com/track/5eYZSdejWvrS6xSTiuZXp0"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Our Final Song (feat. Robert Soeterboek, Marcela Bovio & Peter Daltrey) [No Narration]",
         "url": "https://open.spotify.com/album/4cBzDLEg12jP83dmxzF3PT"
@@ -545,23 +625,7 @@
       "url": "https://open.spotify.com/track/09YYm1sDqmGtyuFSYNqkrh"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "Machines and Men",
-        "url": "https://open.spotify.com/album/55CrAJlqsxryfW0wiscp4v"
-      },
-      "artists": [
-        {
-          "name": "Airbag",
-          "url": "https://open.spotify.com/artist/0gTqi1zdqD9s6islG2wLKC"
-        }
-      ],
-      "duration_ms": 594000,
-      "name": "Machines and Men",
-      "url": "https://open.spotify.com/track/1lr87YIenNN9zdmQDACsUj"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Synaesthesia",
         "url": "https://open.spotify.com/album/0sYGgAFl5rWpA2oUbhoeSU"
@@ -577,43 +641,7 @@
       "url": "https://open.spotify.com/track/7ffadND3ZiB9jgKjI11SEr"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "The Overview",
-        "url": "https://open.spotify.com/album/3xOcExpIWzroZldcdc212q"
-      },
-      "artists": [
-        {
-          "name": "Steven Wilson",
-          "url": "https://open.spotify.com/artist/4X42BfuhWCAZ2swiVze9O0"
-        }
-      ],
-      "duration_ms": 1399000,
-      "name": "Objects Outlive Us",
-      "url": "https://open.spotify.com/track/1hiuFbjNa7Q0x41EHUfC80"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "And You And I (Live)",
-        "url": "https://open.spotify.com/album/7dNEhTtxWmtHJNTWc1Liux"
-      },
-      "artists": [
-        {
-          "name": "Jon Anderson",
-          "url": "https://open.spotify.com/artist/2iptQ8hQmUa7kZocEBHt7u"
-        },
-        {
-          "name": "The Band Geeks",
-          "url": "https://open.spotify.com/artist/5rSLeWi6nL5nfMNFa1vReS"
-        }
-      ],
-      "duration_ms": 611000,
-      "name": "And You And I - Live",
-      "url": "https://open.spotify.com/track/5ayqc9RuUdYUUunKUaL4b8"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Future (Proves me Right)",
         "url": "https://open.spotify.com/album/3XHZFKyvP9S5X1RN3aYJZG"
@@ -629,7 +657,7 @@
       "url": "https://open.spotify.com/track/3vg2DLWdT8eilwmMPFoYsY"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Frozen Twilight (2026)",
         "url": "https://open.spotify.com/album/0C1zvbz2tw6od4HPhaBanp"
@@ -645,23 +673,7 @@
       "url": "https://open.spotify.com/track/5gJxm7vosnl0QPhfw1z82B"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "V",
-        "url": "https://open.spotify.com/album/2ZZktLwzbKzwP1bUeZVY1J"
-      },
-      "artists": [
-        {
-          "name": "Naxatras",
-          "url": "https://open.spotify.com/artist/6HN1s0JzLowapZ7nhOAJ71"
-        }
-      ],
-      "duration_ms": 305183,
-      "name": "Celestial Gaze",
-      "url": "https://open.spotify.com/track/2ljBBCf7uUJTHbKXC9McL9"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Moving Pictures (2011 Remaster)",
         "url": "https://open.spotify.com/album/2xg7iIKoSqaDNpDbJnyCjY"
@@ -677,7 +689,7 @@
       "url": "https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Have a Cigar (Live From Prague May 2023)",
         "url": "https://open.spotify.com/album/05vEKdjSlt1pE4sZNw0W3L"
@@ -693,7 +705,7 @@
       "url": "https://open.spotify.com/track/1fJvOYN7pWDl9rYYm6p3Oy"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Go!",
         "url": "https://open.spotify.com/album/2xQUPK1bASi03xWg77unuy"
@@ -709,7 +721,7 @@
       "url": "https://open.spotify.com/track/5AQzv0sP0WEWkyZNhzhwzk"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Y\u016bgen",
         "url": "https://open.spotify.com/album/5JaA2go7NkONW5BBCCKeEd"
@@ -725,7 +737,7 @@
       "url": "https://open.spotify.com/track/3iGdGMlYle9jOxCITkef6y"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "There Is No Space For Us",
         "url": "https://open.spotify.com/album/5SehN27m83krzTq07ZiCjL"
@@ -741,7 +753,7 @@
       "url": "https://open.spotify.com/track/2V76h80EjxB0Gsn8CnOk8b"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Out There",
         "url": "https://open.spotify.com/album/4k0e36eltQ5TIZVvAe23iH"
@@ -757,7 +769,7 @@
       "url": "https://open.spotify.com/track/2E75heqp1Kq4LbbgVSazGC"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Aurora",
         "url": "https://open.spotify.com/album/0cFAAQrwE6bzh9AHQF3CA8"
@@ -773,7 +785,7 @@
       "url": "https://open.spotify.com/track/48UwvRQW3AP5ga0pa3MUtU"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Through the Looking Glass",
         "url": "https://open.spotify.com/album/5Sl1SoIYATVGMDz4ctHH5Z"
@@ -789,23 +801,7 @@
       "url": "https://open.spotify.com/track/6VGUHFiRqbkR2ECsm2a8S5"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
-      "album": {
-        "name": "Scissorgames",
-        "url": "https://open.spotify.com/album/6u0FWnutWcGPGKIxkUN602"
-      },
-      "artists": [
-        {
-          "name": "Ghost Of The Machine",
-          "url": "https://open.spotify.com/artist/2DsxxAS4AKhD0JKyqPuXhV"
-        }
-      ],
-      "duration_ms": 1043597,
-      "name": "Scissors",
-      "url": "https://open.spotify.com/track/365QftlsJom5yjCPY20Mco"
-    },
-    {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Freya Arctic Jam",
         "url": "https://open.spotify.com/album/22aRQppnLVN2GY2UPlDl9h"
@@ -825,7 +821,7 @@
       "url": "https://open.spotify.com/track/0HPegp1poSfXVlBzwsI4aK"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Live at the Factory in Deep Ellum",
         "url": "https://open.spotify.com/album/5ego3KkRnlTNUJNbfsYSDQ"
@@ -841,7 +837,7 @@
       "url": "https://open.spotify.com/track/2N0rwlgJPmNoYhciIhtTkU"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Only Time Will Tell (Live)",
         "url": "https://open.spotify.com/album/4slQOB0rCtVKgzDDEKAk7s"
@@ -857,7 +853,7 @@
       "url": "https://open.spotify.com/track/7DuletNSrxPBTmtZda7NkX"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Tear It Down",
         "url": "https://open.spotify.com/album/5tTVErPEf0dIdLB5kI8oqA"
@@ -873,7 +869,7 @@
       "url": "https://open.spotify.com/track/1JRJoWhWj91n7TxgxVDBbY"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Fly From Here - Return Trip (Instrumental Edition)",
         "url": "https://open.spotify.com/album/6L8htyDVdUhN5lyDNFIeU9"
@@ -889,7 +885,7 @@
       "url": "https://open.spotify.com/track/4JAlVlCvomij9Pr4JfItX6"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "God Knows",
         "url": "https://open.spotify.com/album/1JomwofNOqVbWlfCfcGPav"
@@ -905,7 +901,7 @@
       "url": "https://open.spotify.com/track/5lw3bKWPAqS0KZXYjAFjDF"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Serpent (2026 Mix)",
         "url": "https://open.spotify.com/album/2DzcJT2sls1LtoXiKRpMxl"
@@ -921,7 +917,7 @@
       "url": "https://open.spotify.com/track/5UuikI2t1jfLx4wtjU4KMG"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Gent\u014d",
         "url": "https://open.spotify.com/album/5ov1TW2liRti5KefILtn5H"
@@ -945,7 +941,7 @@
       "url": "https://open.spotify.com/track/1BubFQ5eSq00uhfgVwztxN"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "From Genesis To Revelation (2026 Mix)",
         "url": "https://open.spotify.com/album/6ubyJLjYSoqIMEzIwIkbPZ"
@@ -961,7 +957,7 @@
       "url": "https://open.spotify.com/track/3aWDX9CTic3hzu4Ers5PVT"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Arcadia",
         "url": "https://open.spotify.com/album/4BDLQIGU06K2ZaeB3b6GCp"
@@ -977,7 +973,7 @@
       "url": "https://open.spotify.com/track/13KuvvnxvN7QYeGcUjlzXl"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Luck and Strange Concerts",
         "url": "https://open.spotify.com/album/5HZzlB0LevBulZoKZtf4hH"
@@ -993,7 +989,7 @@
       "url": "https://open.spotify.com/track/3c4qTWBG92uSqz8oCftVGl"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Marillion.Com (Deluxe Edition)",
         "url": "https://open.spotify.com/album/3g3MbIK9ZVjEBNlnYMXrXa"
@@ -1009,7 +1005,7 @@
       "url": "https://open.spotify.com/track/32rxO3ZYcNLfj0UVEVTJ4V"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Love Is the Light (feat. Ross Jennings) [Live at Sea 2026]",
         "url": "https://open.spotify.com/album/0ZIPyM1EdjnGtTF3ascVtg"
@@ -1029,7 +1025,7 @@
       "url": "https://open.spotify.com/track/7Jo7EdcciDmGEOVQlnW9UH"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Apocalypse",
         "url": "https://open.spotify.com/album/1mNzX96PW7vyEyjFG1Dd5q"
@@ -1045,7 +1041,7 @@
       "url": "https://open.spotify.com/track/06xDTekrUDTMBRda73UEKI"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "What Lies Ahead (Dark-Side Mix)",
         "url": "https://open.spotify.com/album/3rDf22HsCKMuttMHDmZXDm"
@@ -1061,7 +1057,7 @@
       "url": "https://open.spotify.com/track/5CFVGEPgzCYmBahFQJmbHO"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Traveller (Into The Light)",
         "url": "https://open.spotify.com/album/71rL9uwHG3qGPH4V0xTBZZ"
@@ -1077,7 +1073,7 @@
       "url": "https://open.spotify.com/track/0JwAn6G5cV7HEPa3XVow3b"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Return Of The Ellington",
         "url": "https://open.spotify.com/album/0Bm3jXwKOJZkawHIwsm34N"
@@ -1093,7 +1089,7 @@
       "url": "https://open.spotify.com/track/5lkokZ1j4iAdjI2a244LCj"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Build And Destroy",
         "url": "https://open.spotify.com/album/5pftDdyVIpfChLLsaGpJ8N"
@@ -1109,7 +1105,7 @@
       "url": "https://open.spotify.com/track/37lctHJGpnrzHPluCe48S8"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Across the Universe (Recorded 2015)",
         "url": "https://open.spotify.com/album/2cwpEdpvD4OtntITIM1nYd"
@@ -1125,7 +1121,7 @@
       "url": "https://open.spotify.com/track/3wHje5G2q5mR6flX1SX0XI"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Friend Of A Phantom",
         "url": "https://open.spotify.com/album/2Ry1qg9QGKAoAVImEjreSX"
@@ -1141,7 +1137,7 @@
       "url": "https://open.spotify.com/track/0CDjBgs0c464Z550EpiQp1"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Colder and Colder",
         "url": "https://open.spotify.com/album/3gaT7kWBLwgJNKGsKP41Ar"
@@ -1157,7 +1153,7 @@
       "url": "https://open.spotify.com/track/0F0SmPtc6alMVn7UVLLYig"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Hero With A 1000 Eyes",
         "url": "https://open.spotify.com/album/7kndTL9dnBphSbOdNDVOyO"
@@ -1173,7 +1169,7 @@
       "url": "https://open.spotify.com/track/0xiypzfm6R543fYe0PIYEc"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Hazard (Live)",
         "url": "https://open.spotify.com/album/4V3f6CCyTgHC9G1rIe1OD5"
@@ -1189,7 +1185,7 @@
       "url": "https://open.spotify.com/track/1dEqLZDWOqMHTw5wEaiVc8"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Time Has Come",
         "url": "https://open.spotify.com/album/7qq3FvBEjw5ZPgYLmXiBPP"
@@ -1205,7 +1201,7 @@
       "url": "https://open.spotify.com/track/1XkKPzXnrn1K7jK2V9rT3p"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "End Of Time (Revisited)",
         "url": "https://open.spotify.com/album/6LbJJHFIBVZTFH1tl8WE0w"
@@ -1221,7 +1217,7 @@
       "url": "https://open.spotify.com/track/0vKkuw7U88Yac8bA5EyWhj"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "The Spiral",
         "url": "https://open.spotify.com/album/4Jy9gUq15gQmITGxDllHYc"
@@ -1237,7 +1233,7 @@
       "url": "https://open.spotify.com/track/2u6YcnSfdT316a3BvBNHeg"
     },
     {
-      "added_at": "2026-11-27 05:00:56",
+      "added_at": "2026-12-11 05:00:22",
       "album": {
         "name": "Far and Wide",
         "url": "https://open.spotify.com/album/4RKFxREh8GmCTshkaA9m1o"

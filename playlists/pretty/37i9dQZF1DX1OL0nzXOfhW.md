@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OL0nzXOfhW.md) - [plain]
 
 > 持續發掘香港未來新聲！Cover: 晚安莉莉
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,037 likes - 50 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,034 likes - 50 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OL0nzXOfhW.md) - [plain]
 | 49 | [一次](https://open.spotify.com/track/30I3omvARxPEULwmr5ilw7) | [Teddy Fan](https://open.spotify.com/artist/2xcfjDx4F8seDu5jN0geQH) | [一次](https://open.spotify.com/album/7sQYwOyv8v07cOQk7NuuHG) | 3:51 |
 | 50 | [MR\. SMILE](https://open.spotify.com/track/3ez7xQy4UKDqnCPz0q6cxc) | [The Hertz](https://open.spotify.com/artist/7fzX9P6uA9rnaPvp4QRD1b) | [MR\. SMILE](https://open.spotify.com/album/66P2RDdsOcRXDrDLVW5rhR) | 3:48 |
 
-Snapshot ID: `AAAAALbG3o4uNB4TBPjZMfMiKE5e8zi9`
+Snapshot ID: `AAAAAFbanAx94aMXyLXgTptmhOp7I4H7`

@@ -2,7 +2,7 @@
 
 ### [Pop Hits 2026](https://open.spotify.com/playlist/0t5sCAa21rb3bjm4Yl7xDv)
 
-> pop is SO back\. shop this year's collection <a href="https://www.umusic.ca/pages/POP">here</a>\.  Cover: Chappell Roan &amp; Olivia Rodrigo
+> pop is SO back\. shop this year's collection <a href="https://www.umusic.ca/pages/POP">here</a>\.  Cover: ADÉLA
 
 702 songs - 1 day 13 hr 14 min
 

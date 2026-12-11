@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 109439,
+  "num_followers": 109456,
   "original_name": "This Is LEGADO 7",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAABFz/8QkFKA8mWBlUnAKjA+",
+  "snapshot_id": "axiaAAAAAAAzE2TNsKq94/+mlLdbrHDK",
   "tracks": [
     {
       "added_at": null,
@@ -495,6 +495,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "Soy de Michoacan",
+        "url": "https://open.spotify.com/album/0VV440IusEvkvupgjaNNyv"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        },
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "duration_ms": 162500,
+      "name": "Soy de Michoacan",
+      "url": "https://open.spotify.com/track/6ZQfrBP5T0OAOPEirF0JbG"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "En Vivo con Tololoche Vol. 1",
         "url": "https://open.spotify.com/album/2u8iePc8KXL6TylQtflsCn"
       },
@@ -575,22 +595,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "De Peri\u00f3dico Un Gallito (En Vivo)",
-        "url": "https://open.spotify.com/album/5K5GgkBth8AKzx02bHSqEE"
+        "name": "El 7 De Fontana",
+        "url": "https://open.spotify.com/album/7DEexJ8SlFJ93Ba15pjgAG"
       },
       "artists": [
         {
-          "name": "Enigma Norte\u00f1o",
-          "url": "https://open.spotify.com/artist/3441uYrkzgTWwjXLd13R0U"
-        },
-        {
           "name": "LEGADO 7",
           "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        },
+        {
+          "name": "JTres",
+          "url": "https://open.spotify.com/artist/540HJhSFm9vELfBbvxRAEJ"
+        },
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
         }
       ],
-      "duration_ms": 207140,
-      "name": "De Peri\u00f3dico Un Gallito - En Vivo",
-      "url": "https://open.spotify.com/track/0wWuyRbvxCAOUZkDwzQ1XZ"
+      "duration_ms": 147250,
+      "name": "El 7 De Fontana",
+      "url": "https://open.spotify.com/track/208Kgt4cOL1hr0cnCTCymZ"
     },
     {
       "added_at": null,
@@ -631,6 +655,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "De Peri\u00f3dico Un Gallito (En Vivo)",
+        "url": "https://open.spotify.com/album/5K5GgkBth8AKzx02bHSqEE"
+      },
+      "artists": [
+        {
+          "name": "Enigma Norte\u00f1o",
+          "url": "https://open.spotify.com/artist/3441uYrkzgTWwjXLd13R0U"
+        },
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "duration_ms": 207140,
+      "name": "De Peri\u00f3dico Un Gallito - En Vivo",
+      "url": "https://open.spotify.com/track/0wWuyRbvxCAOUZkDwzQ1XZ"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "L7X",
         "url": "https://open.spotify.com/album/4mJCWEIyFuWVG0gNqtb8Eo"
       },
@@ -638,35 +682,11 @@
         {
           "name": "LEGADO 7",
           "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        },
-        {
-          "name": "Grupo RYE",
-          "url": "https://open.spotify.com/artist/5bN6BTVdgv8Ykc0No1RNtv"
         }
       ],
-      "duration_ms": 134890,
-      "name": "BLUE SUSHI",
-      "url": "https://open.spotify.com/track/42Ys8wiqnC6XE6bblNyKIO"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Soy de Michoacan",
-        "url": "https://open.spotify.com/album/0VV440IusEvkvupgjaNNyv"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        },
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "duration_ms": 162500,
-      "name": "Soy de Michoacan",
-      "url": "https://open.spotify.com/track/6ZQfrBP5T0OAOPEirF0JbG"
+      "duration_ms": 157056,
+      "name": "DEMENTE",
+      "url": "https://open.spotify.com/track/5TmsGiuF91q99y5gxt96Rx"
     },
     {
       "added_at": null,
@@ -683,6 +703,58 @@
       "duration_ms": 141197,
       "name": "El Amor No Va Conmigo",
       "url": "https://open.spotify.com/track/4Axm59oRT18bxcQOROTrRf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "LEGENDARIO",
+        "url": "https://open.spotify.com/album/5epM8kylXYTFEm1ZyK180p"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "duration_ms": 157250,
+      "name": "UN CAFECITO",
+      "url": "https://open.spotify.com/track/4yBJIDpM248pvtxqbNBulc"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "En Vivo con Tololoche Vol. 1",
+        "url": "https://open.spotify.com/album/2u8iePc8KXL6TylQtflsCn"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "duration_ms": 174056,
+      "name": "Pancho Conos",
+      "url": "https://open.spotify.com/track/33LPDb0QDuMH1rzGLsN980"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "L7X",
+        "url": "https://open.spotify.com/album/4mJCWEIyFuWVG0gNqtb8Eo"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        },
+        {
+          "name": "Grupo RYE",
+          "url": "https://open.spotify.com/artist/5bN6BTVdgv8Ykc0No1RNtv"
+        }
+      ],
+      "duration_ms": 134890,
+      "name": "BLUE SUSHI",
+      "url": "https://open.spotify.com/track/42Ys8wiqnC6XE6bblNyKIO"
     },
     {
       "added_at": null,
@@ -707,38 +779,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "L7X",
-        "url": "https://open.spotify.com/album/4mJCWEIyFuWVG0gNqtb8Eo"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        }
-      ],
-      "duration_ms": 157056,
-      "name": "DEMENTE",
-      "url": "https://open.spotify.com/track/5TmsGiuF91q99y5gxt96Rx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "En Vivo con Tololoche Vol. 1",
-        "url": "https://open.spotify.com/album/2u8iePc8KXL6TylQtflsCn"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        }
-      ],
-      "duration_ms": 174056,
-      "name": "Pancho Conos",
-      "url": "https://open.spotify.com/track/33LPDb0QDuMH1rzGLsN980"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Pa Que Se Motiven",
         "url": "https://open.spotify.com/album/7DNy735fYZw62qx3CHTtJL"
       },
@@ -751,66 +791,6 @@
       "duration_ms": 235711,
       "name": "El Ranchero",
       "url": "https://open.spotify.com/track/4UxemidpNmPXjC7CaycnFs"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "El 7 De Fontana",
-        "url": "https://open.spotify.com/album/7DEexJ8SlFJ93Ba15pjgAG"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        },
-        {
-          "name": "JTres",
-          "url": "https://open.spotify.com/artist/540HJhSFm9vELfBbvxRAEJ"
-        },
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "duration_ms": 147250,
-      "name": "El 7 De Fontana",
-      "url": "https://open.spotify.com/track/208Kgt4cOL1hr0cnCTCymZ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "L7X",
-        "url": "https://open.spotify.com/album/4mJCWEIyFuWVG0gNqtb8Eo"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        }
-      ],
-      "duration_ms": 129791,
-      "name": "ME VALE LO QUE DIGAN",
-      "url": "https://open.spotify.com/track/21iCh1TEu9d6Q4y2eWklHQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "LEGENDARIO",
-        "url": "https://open.spotify.com/album/5epM8kylXYTFEm1ZyK180p"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        },
-        {
-          "name": "Octavio Cuadras",
-          "url": "https://open.spotify.com/artist/2DleHTnLZ18SJy0LCcoIGp"
-        }
-      ],
-      "duration_ms": 165500,
-      "name": "MOTA CHERRY",
-      "url": "https://open.spotify.com/track/68jkcpiDPPd5zdmE5VLlfq"
     },
     {
       "added_at": null,
@@ -831,8 +811,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "UN CAFECITO",
-        "url": "https://open.spotify.com/album/6t3ZfvNZP1dEMd45nmmfFN"
+        "name": "L7X",
+        "url": "https://open.spotify.com/album/4mJCWEIyFuWVG0gNqtb8Eo"
       },
       "artists": [
         {
@@ -840,9 +820,25 @@
           "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
         }
       ],
-      "duration_ms": 157250,
-      "name": "UN CAFECITO",
-      "url": "https://open.spotify.com/track/2Wrmn4iCuxTFytg2AXuZaZ"
+      "duration_ms": 129791,
+      "name": "ME VALE LO QUE DIGAN",
+      "url": "https://open.spotify.com/track/21iCh1TEu9d6Q4y2eWklHQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "100% Corridos Verdes",
+        "url": "https://open.spotify.com/album/2MHgqohl0QpnsFLEViC7Q4"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "duration_ms": 156773,
+      "name": "Olor a Kush",
+      "url": "https://open.spotify.com/track/1hhnHl9vyHvX2rMHBoOvKY"
     },
     {
       "added_at": null,
@@ -863,22 +859,6 @@
       "duration_ms": 145375,
       "name": "Seguimos Dando Lata",
       "url": "https://open.spotify.com/track/2pTffC1NB91GiaOpOEoETt"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "100% Corridos Verdes",
-        "url": "https://open.spotify.com/album/2MHgqohl0QpnsFLEViC7Q4"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        }
-      ],
-      "duration_ms": 156773,
-      "name": "Olor a Kush",
-      "url": "https://open.spotify.com/track/1hhnHl9vyHvX2rMHBoOvKY"
     },
     {
       "added_at": null,
@@ -931,6 +911,26 @@
       "duration_ms": 167977,
       "name": "ABUNDANCIA",
       "url": "https://open.spotify.com/track/2eDoBIOHmUpXzQAaeDFaLf"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lo Mejor de Rancho Humilde 2020 Volumen 1",
+        "url": "https://open.spotify.com/album/1PWgivdbOsUizOJOKzDzmk"
+      },
+      "artists": [
+        {
+          "name": "Junior H",
+          "url": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
+        },
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "duration_ms": 259368,
+      "name": "Ojos de Maniaco",
+      "url": "https://open.spotify.com/track/7xILxpEpucMJMMpvCP95g9"
     }
   ],
   "unique_name": "This Is LEGADO 7",

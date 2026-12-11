@@ -3369,6 +3369,28 @@
     },
     {
       "album": {
+        "name": "Paname",
+        "url": "https://open.spotify.com/album/2K1zYyPeB9yMEB8AzeNkgJ"
+      },
+      "artists": [
+        {
+          "name": "Zouhair Bahaoui",
+          "url": "https://open.spotify.com/artist/0CaWnepnGfVPs8uNwOzav6"
+        },
+        {
+          "name": "RYM",
+          "url": "https://open.spotify.com/artist/2vC9iXUwT0wCCbsz4jBiOc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165853,
+      "name": "Paname",
+      "url": "https://open.spotify.com/track/4LxsKWBFX0sbofS62fR2Il"
+    },
+    {
+      "album": {
         "name": "Papa",
         "url": "https://open.spotify.com/album/0R6c5bHmnp1MeHiXr2Z928"
       },
@@ -4162,7 +4184,7 @@
       ],
       "date_added": "2024-09-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 223157,
       "name": "Ya Mektoubi",
       "url": "https://open.spotify.com/track/2Ylhm1lBkTkn9UAxKL9akH"

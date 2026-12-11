@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-11-17",
-  "description": "Cover: ONZY",
+  "description": "Cover: Shaw",
   "name": "ABAT\u2211RA",
   "tracks": [
     {
@@ -1211,6 +1211,32 @@
     },
     {
       "album": {
+        "name": "BENT SULTAN",
+        "url": "https://open.spotify.com/album/2CG76G21ayuh5pVXB9tXEc"
+      },
+      "artists": [
+        {
+          "name": "Bayadis",
+          "url": "https://open.spotify.com/artist/3wH1WgRZB3Ld4EEriSqRfU"
+        },
+        {
+          "name": "Inkonnu",
+          "url": "https://open.spotify.com/artist/7ggM69yllqpMykcU8Tror4"
+        },
+        {
+          "name": "Tchubi",
+          "url": "https://open.spotify.com/artist/4ouJcIm4Q12DGd0FpPSXO1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211929,
+      "name": "BENT SULTAN",
+      "url": "https://open.spotify.com/track/700STiYvbIYg5WGc3c0aNL"
+    },
+    {
+      "album": {
         "name": "27",
         "url": "https://open.spotify.com/album/5e3bPy9xbaSULrXRVG8fp8"
       },
@@ -1976,7 +2002,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163200,
       "name": "caramel",
       "url": "https://open.spotify.com/track/6tkMbt1Huz63gLMpeKIq2V"
@@ -2183,6 +2209,28 @@
     },
     {
       "album": {
+        "name": "Codes",
+        "url": "https://open.spotify.com/album/7dtAAZlKpY4hLzCkjN7kzH"
+      },
+      "artists": [
+        {
+          "name": "Demon324",
+          "url": "https://open.spotify.com/artist/4wbeaTvUNEa4WUdiF9iWom"
+        },
+        {
+          "name": "LFERDA",
+          "url": "https://open.spotify.com/artist/0bmKQDkU4J3gUykZS8tb6v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165000,
+      "name": "Ched Liman",
+      "url": "https://open.spotify.com/track/2EbhfcrvhCr5A8imrLCnji"
+    },
+    {
+      "album": {
         "name": "Paranormal",
         "url": "https://open.spotify.com/album/3w6eeGeDIxMGrTGqwpLtxU"
       },
@@ -2288,6 +2336,24 @@
       "duration_ms": 149096,
       "name": "CHIRON",
       "url": "https://open.spotify.com/track/46r8XGC6pHS7EEgn6xjrXD"
+    },
+    {
+      "album": {
+        "name": "Chkoun M3aya",
+        "url": "https://open.spotify.com/album/2PygRKscoQ5GHYGEt3Ppwz"
+      },
+      "artists": [
+        {
+          "name": "Yvzid",
+          "url": "https://open.spotify.com/artist/1hiAzHtDperYB5FhcWzJsW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "Chkoun M3aya",
+      "url": "https://open.spotify.com/track/1izsSnCtljIREILbHdPS8H"
     },
     {
       "album": {
@@ -4004,7 +4070,7 @@
       ],
       "date_added": "2026-04-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 162197,
       "name": "Ghalta",
       "url": "https://open.spotify.com/track/6vBzvcFgcTLY8ON2pg1qFK"
@@ -8082,7 +8148,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 153041,
       "name": "PILLAVE",
       "url": "https://open.spotify.com/track/6oAXsyL0b1vm5G43jcfNa6"
@@ -8614,6 +8680,24 @@
       "duration_ms": 196521,
       "name": "Rehab",
       "url": "https://open.spotify.com/track/4GGWAVyhrHWysVj3wyk523"
+    },
+    {
+      "album": {
+        "name": "Revenge.",
+        "url": "https://open.spotify.com/album/3vI7TbbZ9RYTOD123k0wNu"
+      },
+      "artists": [
+        {
+          "name": "PLYLIST",
+          "url": "https://open.spotify.com/artist/3s2IJ6our3HssoUtzDd4QW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142105,
+      "name": "Revenge.",
+      "url": "https://open.spotify.com/track/3r9oV83QBGdKv6MOzAy9Ac"
     },
     {
       "album": {
@@ -10207,6 +10291,24 @@
     },
     {
       "album": {
+        "name": "Pierrot",
+        "url": "https://open.spotify.com/album/7yx2hYUuxrdWMQOJeqFynA"
+      },
+      "artists": [
+        {
+          "name": "Aujiss",
+          "url": "https://open.spotify.com/artist/3EmUIvtqE5NxhLi9LowaFt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151578,
+      "name": "Tou7chtk II",
+      "url": "https://open.spotify.com/track/700E7jrNHdviOf3hueC7cp"
+    },
+    {
+      "album": {
         "name": "27",
         "url": "https://open.spotify.com/album/5e3bPy9xbaSULrXRVG8fp8"
       },
@@ -10388,7 +10490,7 @@
       ],
       "date_added": "2026-05-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 150000,
       "name": "TTH",
       "url": "https://open.spotify.com/track/5e2B0cQ76QlP0QjD05Ifu4"
@@ -11566,7 +11668,7 @@
       ],
       "date_added": "2026-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208695,
       "name": "\u00c9VIDEMMENT",
       "url": "https://open.spotify.com/track/2SlYKyAt0flJtDNjQqOwLh"

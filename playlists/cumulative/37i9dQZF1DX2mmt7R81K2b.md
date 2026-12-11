@@ -4,7 +4,7 @@
 
 > Where jazz meets classical, and classical meets jazz.
 
-171 songs - 13 hr 42 min
+172 songs - 13 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [Air on a G String](https://open.spotify.com/track/7GABoAxY91pS4eqz9nRCEw) | [Eldar Djangirov](https://open.spotify.com/artist/7oOc9wIfiBHYBs6PC83vIW) | [Three Stories](https://open.spotify.com/album/6RaJMyld9mgPJx1nZXKjvW) | 2:58 | 2021-12-02 | 2022-07-05 |
 | [Alfonsina y el Mar \(Arr\. for Viola and Ensemble by Joan Albert Amargós\)](https://open.spotify.com/track/3pzqIa6Mzz0HRwyrIUieHI) | [Ariel Ramírez](https://open.spotify.com/artist/2dTieljE0C4ydCdUPIPLRW), [Dana Zemtsov](https://open.spotify.com/artist/2fM9PXGlHkTJq2g0y4QrYH), [Anna Fedorova](https://open.spotify.com/artist/4XYFHLIlPjNVP449LBmK6E), [André Groen](https://open.spotify.com/artist/31KofmLW02OM1Fd6AWtgtI), [Nicholas Schwartz](https://open.spotify.com/artist/6YkpSGiQxK3iZ7TubJCSbD), [Angelo Verploegen](https://open.spotify.com/artist/4JWebYSPoSibiKeqAkAwfw) | [Yellow Butterfly\. Latin American Favourites](https://open.spotify.com/album/2FDUxa3L7qkKPGU19StNyK) | 6:31 | 2025-04-25 |  |
 | [Alla Blues](https://open.spotify.com/track/61zuxthywiFCabkXjZ81aN) | [Jon Batiste](https://open.spotify.com/artist/0eRbECAGCLLiTyVXPBRexU) | [Alla Blues / Alla Turc Movement](https://open.spotify.com/album/2NdqarpzyoRjVmR1JxwRlw) | 2:50 | 2026-05-08 | 2026-06-19 |
+| [Alla Turca Jazz, Op\. 5a](https://open.spotify.com/track/59Eqmk89oiQElWWSZ5nSII) | [Fazıl Say](https://open.spotify.com/artist/15NSFL63oPhmpXLcZHny2N) | [Alla Turca Jazz](https://open.spotify.com/album/7cS15qK5yJGKssifB1NHQW) | 1:45 | 2026-12-11 |  |
 | [Aria / Goldberg Variation No\. 1](https://open.spotify.com/track/3JZCddd48NgLYgHvLkLylo) | [Johann Sebastian Bach](https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408), [Iiro Rantala](https://open.spotify.com/artist/5dP0K6UFJq6UOewk4qIKmL), [Lars Danielsson](https://open.spotify.com/artist/7c9O0hfRy2u32JVcWhoope), [Morten Lund](https://open.spotify.com/artist/44ioweuAw5P80TwfcibcpP) | [My History of Jazz](https://open.spotify.com/album/7ahVUrtlbmVq29CPbt1J85) | 4:42 | 2021-12-02 |  |
 | [Arietta \- Based on Grieg's Lyrical Pieces, Op\. 12](https://open.spotify.com/track/5X9RBOhzBCfbNWTqevvuhp) | [Edvard Grieg](https://open.spotify.com/artist/5ihY290YPGc3aY2xTyx7Gy), [Tim Allhoff](https://open.spotify.com/artist/7qnobTqHT8IGF1DjMtEMDY), [Morphing Chamber Orchestra](https://open.spotify.com/artist/3NJaau60IyYeDGWI0cxI0W) | [Arietta \(Based on Grieg's Lyrical Pieces, Op\. 12\)](https://open.spotify.com/album/40SKSPh1RyASTnFrK3KBQ5) | 3:43 | 2023-06-16 |  |
 | [Autumn Glow](https://open.spotify.com/track/3ryQJmDz1Ni3z09i62LnRW) | [Brian Dickinson](https://open.spotify.com/artist/0mgC0hGoO4Jdd5SkHpSklG), [Penderecki String Quartet](https://open.spotify.com/artist/26UZ3kgvb33yqfdbh3xV4J), [Kelly Jefferson](https://open.spotify.com/artist/5RVwfGgHvUsK7QqR4wogkN), [Jim Vivian](https://open.spotify.com/artist/6cmoYqjh9eAKOxyc55iBk1) | [Autumn Glow](https://open.spotify.com/album/2wVjJ4kgWYd2BcZys8yLXD) | 8:26 | 2026-01-30 | 2026-06-19 |

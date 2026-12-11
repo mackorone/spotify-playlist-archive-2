@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8PLev4Ol7Ml.md) - [plain]
 
 > 日本独自のポップカルチャー=アイドル。"楽曲推し"でお届けします。Cover: CANDY TUNE
 
-[Spotify](https://open.spotify.com/user/spotify) - 32,854 likes - 50 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 32,871 likes - 50 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8PLev4Ol7Ml.md) - [plain]
 | 49 | [Special♡Spell](https://open.spotify.com/track/4Y6xEXSOXACz4OBgxz0jYC) | [きゅるりんってしてみて](https://open.spotify.com/artist/1tIFdPigPQapjr9pOEDP7d) | [Secret Heaven](https://open.spotify.com/album/4KaqTENqcUU0beN5ZlTse8) | 2:57 |
 | 50 | [笑止千万](https://open.spotify.com/track/0olRDaowKA8cq7zeugqySr) | [BEYOOOOONDS](https://open.spotify.com/artist/2Hxb1aGp1z04ynyk3TjMPm) | [笑止千万](https://open.spotify.com/album/455OivS2hpS8Vm3cEwfZSm) | 3:48 |
 
-Snapshot ID: `AAAAAAxFvvE7GZ8eZ74Fahx5oF2VONPV`
+Snapshot ID: `AAAAANqYeIytpd3xWPwaG7W4M2zMfbuW`

@@ -2,9 +2,9 @@
 
 ### [التوب](https://open.spotify.com/playlist/37i9dQZF1DXd3AhRYJnfcl)
 
-> أفضل الأغاني المصرية الآن من قلب مصر إلى العالم🔥🔝\. الغلاف: هيفاء وهبي
+> أفضل الأغاني المصرية الآن من قلب مصر إلى العالم🔥🔝\. الغلاف: الماس
 
-495 songs - 1 day 5 hr 12 min
+496 songs - 1 day 5 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -125,6 +125,7 @@
 | [Etnaset](https://open.spotify.com/track/5hiQSNo6jQbQ2m2gBZs7bU) | [Muslim \- مُسلِم](https://open.spotify.com/artist/2PM82jOCB674w4BL08zFVS) | [Etnaset](https://open.spotify.com/album/5nE6ovXOMjYZ1UG695iIkU) | 3:15 | 2022-04-13 | 2023-01-24 |
 | [ETTIEEL](https://open.spotify.com/track/2V7cMt98OdLnsVzPslqD8M) | [Ragheb Alama](https://open.spotify.com/artist/6uOgBVYHvqTGAQ5iVHDVT7) | [ETTIEEL](https://open.spotify.com/album/1jYqFQeUCu7rPvhyp1jLbn) | 2:47 | 2024-06-13 | 2024-07-09 |
 | [Ew3a](https://open.spotify.com/track/1LN3baoelgQTeK6XIb80q1) | [Mahmoud El Esseily](https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB) | [Ew3a](https://open.spotify.com/album/6olbtWuufnTDpFBJ5IiWFS) | 3:13 | 2023-08-08 | 2024-07-02 |
+| [Ezay Aseeb](https://open.spotify.com/track/6GUpUEUUNWbxG8T2m514yf) | [زاد](https://open.spotify.com/artist/6mPZyiInAlfLGBJbX0echu) | [Ghayb al Qamar](https://open.spotify.com/album/6lVbiJiLokwrtsSzmoGGqn) | 2:45 | 2026-12-10 |  |
 | [EZZ AL ARAB \(Music from the FIFA World Cup Qatar 2022 Official Soundtrack\)](https://open.spotify.com/track/5OFdNtPy9sgIw7UMkKhpLn) | [Wegz](https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q) | [EZZ AL ARAB \(Music from the FIFA World Cup Qatar 2022 Official Soundtrack\)](https://open.spotify.com/album/7IxVks2oX1JIfmX23Fp2Nh) | 3:33 | 2022-12-23 | 2023-02-24 |
 | [Faker](https://open.spotify.com/track/4bUhab5kmCe74AFnYlVphQ) | [Elissa](https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR) | [Asaad Wahda](https://open.spotify.com/album/1ppVmx3JFg7IYHkeMb2vBX) | 5:44 | 2026-07-21 | 2026-07-23 |
 | [FAR2 KHEBRA](https://open.spotify.com/track/53BjuhvFCmv5T0VRhKuNrb) | [Afroto](https://open.spotify.com/artist/7yBuSjd5Z3w7acodk51evR) | [FAR2 KHEBRA](https://open.spotify.com/album/08pIAC8EPHbSDQFsY0xRov) | 3:08 | 2022-04-13 | 2022-09-27 |
@@ -482,7 +483,7 @@
 | [نص سيطو مني \( احنا صحاب بلادنا \)](https://open.spotify.com/track/7FhwM9XJeuVHbmpOcuZxxs) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [نص سيطو مني \( احنا صحاب بلدنا \)](https://open.spotify.com/album/1HQLxlzb8omGEwF5CreomA) | 3:04 | 2023-06-21 | 2023-09-02 |
 | [هدي في قلبك طلقه \( لو عوزت تكلمني \)](https://open.spotify.com/track/3Ab2U2Yvs9kM0IuXxC1HmT) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [هدي في قلبك طلقه \( لو عوزت تكلمني \)](https://open.spotify.com/album/4UuC0L72EoVpiUo02fjolL) | 4:44 | 2022-10-25 | 2023-01-01 |
 | [هرمون السعادة \- من فيلم تاج](https://open.spotify.com/track/1BhCzjyNwFOJoCZqMXIdUg) | [Tamer Hosny](https://open.spotify.com/artist/4cGfgRmpFc9zgZMfuSXhqy) | [هرمون السعادة \(من فيلم تاج\)](https://open.spotify.com/album/6uXSbOjm2YQbn1JfUMuig1) | 2:47 | 2023-06-23 | 2024-07-09 |
-| [هنا مصر هفضل كل مرة اجيلك](https://open.spotify.com/track/6u5F7iulJgzOswzPix4riq) | [Mahmoud El Esseily](https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB), [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7), [Banque Misr](https://open.spotify.com/artist/52ZYmo8Rhz3Xgxr7RUJ3ql) | [هنا مصر هفضل كل مرة اجيلك](https://open.spotify.com/album/02rhbXRVnloQdLz6EycG9u) | 2:38 | 2026-04-01 |  |
+| [هنا مصر هفضل كل مرة اجيلك](https://open.spotify.com/track/6u5F7iulJgzOswzPix4riq) | [Mahmoud El Esseily](https://open.spotify.com/artist/7MGFOSQK8O3im8YslR3DLB), [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7), [Banque Misr](https://open.spotify.com/artist/52ZYmo8Rhz3Xgxr7RUJ3ql) | [هنا مصر هفضل كل مرة اجيلك](https://open.spotify.com/album/02rhbXRVnloQdLz6EycG9u) | 2:38 | 2026-04-01 | 2026-12-11 |
 | [هو اللي ساب](https://open.spotify.com/track/10jmfwITHMI0zOetiAXqlZ) | [Loai](https://open.spotify.com/artist/5OcZpV21cb8KFH7iTEnNwe) | [هو اللي ساب](https://open.spotify.com/album/3gozwCElL6bilrV360208y) | 3:36 | 2026-10-09 | 2026-11-18 |
 | [هو انت مين](https://open.spotify.com/track/1qGEGcxFCJ0LhBCBSeZmqO) | [Angham](https://open.spotify.com/artist/0IiR4LJwslf6HBSdk9W3Dg) | [تيجي نسيب](https://open.spotify.com/album/2hq36WlHifY01YuBdfLv15) | 4:41 | 2024-08-08 | 2026-02-28 |
 | [هو ده بقى!!؟](https://open.spotify.com/track/53OjKvNUqahgOdYtlQKiGJ) | [Tamer Hosny](https://open.spotify.com/artist/4cGfgRmpFc9zgZMfuSXhqy), [El Waili](https://open.spotify.com/artist/0OUma98suuyyJqFHtjX5oU), [Karim Osama](https://open.spotify.com/artist/4bQtsYtDirwKccFyRXzwUW) | [هو ده بقى!!؟](https://open.spotify.com/album/4IsZh9PAmnNWEOrTjNtCUu) | 3:16 | 2025-08-12 | 2026-06-26 |

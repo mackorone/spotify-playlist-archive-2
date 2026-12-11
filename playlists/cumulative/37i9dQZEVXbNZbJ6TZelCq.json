@@ -1002,7 +1002,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 167578,
       "name": "7 din 7",
       "url": "https://open.spotify.com/track/0tFGvE5jMG4rl8e0gP71ti"
@@ -12605,6 +12605,28 @@
     },
     {
       "album": {
+        "name": "13",
+        "url": "https://open.spotify.com/album/2X3pigghGCjjIHCuuecwtK"
+      },
+      "artists": [
+        {
+          "name": "Alex Velea",
+          "url": "https://open.spotify.com/artist/1V4elwsLx3Lz43ma61eySA"
+        },
+        {
+          "name": "VANILLA",
+          "url": "https://open.spotify.com/artist/1fofiypUoSWqYH2i4frmHn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179250,
+      "name": "De ce ma suni?",
+      "url": "https://open.spotify.com/track/7KzmW2u9YR5CHt94gzYOEa"
+    },
+    {
+      "album": {
         "name": "Nu Dau Inapoi",
         "url": "https://open.spotify.com/album/0VU7SVC18GaJx7ztJKT5SC"
       },
@@ -14128,7 +14150,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 145000,
       "name": "DOAR O GRESEALA",
       "url": "https://open.spotify.com/track/5geC0GsUWutz0XtYXV0YJI"
@@ -16350,7 +16372,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 161843,
       "name": "Eu plec cu ea",
       "url": "https://open.spotify.com/track/6Kb5cFq5B3hGj5WPNSTg1T"
@@ -32102,7 +32124,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 189000,
       "name": "M\u0103 sun\u0103 nebunele",
       "url": "https://open.spotify.com/track/14WRFJcCJpyQnPAj4hv7O7"
@@ -54614,7 +54636,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 139687,
       "name": "\u0218tiu ce vrea",
       "url": "https://open.spotify.com/track/45hU35nsO2MS8coV6qN4ns"

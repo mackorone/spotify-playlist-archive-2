@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0CgRlkzaOFL.md) - [plain]
 
 > Discover the classical side of anime with these orchestral soundtracks and classical masterpieces\.  Illustration by <a href="https://www.instagram.com/nostalook7090/">NOSTALOOK</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,908 likes - 73 songs - 3 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,949 likes - 73 songs - 3 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,9 +13,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0CgRlkzaOFL.md) - [plain]
 | 3 | [La Parfum de Fleurs](https://open.spotify.com/track/5aAWl9sN7rffpfQnND78QO) | [松司馬拓指揮 Ensemble FOVE](https://open.spotify.com/artist/5KafCCJozxvzGwbHdX8TDq) | [Oh! スケトラ!!! ユーリ!!! on ICE/オリジナル・スケートソングCOLLECTION](https://open.spotify.com/album/7fSGa139Q2t6IgAgf1Cx7n) | 2:05 |
 | 4 | [短剣](https://open.spotify.com/track/3t2ow4H66IY0zECtn7G3Qf) | [Yutaka Yamada](https://open.spotify.com/artist/0G8iubd5gKv5vdPnmHRaxT) | [「ヴィンランド・サガ」オリジナル・サウンドトラック](https://open.spotify.com/album/2OTjy0OveEEJkcf0sSbhkX) | 5:15 |
 | 5 | [One Summer's Day \(The Name of Life\) \- English Version / from 'Spirited Away'](https://open.spotify.com/track/4gzcl0yqLPlXWvytu7O8Gp) | [Joe Hisaishi](https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB), [Royal Philharmonic Orchestra](https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1), [Grace Davidson](https://open.spotify.com/artist/1J87mxfzE58rZLrRIOx5I5) | [A Symphonic Celebration \- Music from the Studio Ghibli Films of Hayao Miyazaki](https://open.spotify.com/album/561qUZZO6f2sILHUMlXmlM) | 4:04 |
-| 6 | [KICK BACK](https://open.spotify.com/track/4ASw3dUI092yrJapQcARGH) | [大島 理紗子](https://open.spotify.com/artist/3SYZMPwIZewarLCxezoMV6) | [KICK BACK](https://open.spotify.com/album/1zhPemYiQvHiLwXyspW1GE) | 3:14 |
-| 7 | [Blue Bird \(from "Naruto"\) \[Arr\. Telleria for Piano\]](https://open.spotify.com/track/4fCoA9BZaJlR4GJL0V9vRt) | [Yoshiki Mizuno](https://open.spotify.com/artist/35oUEKM1r6534EmN1soDCE), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Mizuno: Blue Bird \(from "Naruto"\) \[Arr\. Telleria for Piano\]](https://open.spotify.com/album/7vfkW6iNl1tJkNx65xnTRu) | 1:50 |
-| 8 | [海の見える街](https://open.spotify.com/track/15X1ksqhe8cY1NlEZMl7X8) | [Joe Hisaishi](https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB) | [魔女の宅急便 サントラ音楽集](https://open.spotify.com/album/4lbEQJMTPRqABuBCDkhetC) | 3:00 |
+| 6 | [海の見える街](https://open.spotify.com/track/15X1ksqhe8cY1NlEZMl7X8) | [Joe Hisaishi](https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB) | [魔女の宅急便 サントラ音楽集](https://open.spotify.com/album/4lbEQJMTPRqABuBCDkhetC) | 3:00 |
+| 7 | [KICK BACK](https://open.spotify.com/track/4ASw3dUI092yrJapQcARGH) | [大島 理紗子](https://open.spotify.com/artist/3SYZMPwIZewarLCxezoMV6) | [KICK BACK](https://open.spotify.com/album/1zhPemYiQvHiLwXyspW1GE) | 3:14 |
+| 8 | [Blue Bird \(from "Naruto"\) \[Arr\. Telleria for Piano\]](https://open.spotify.com/track/4fCoA9BZaJlR4GJL0V9vRt) | [Yoshiki Mizuno](https://open.spotify.com/artist/35oUEKM1r6534EmN1soDCE), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Mizuno: Blue Bird \(from "Naruto"\) \[Arr\. Telleria for Piano\]](https://open.spotify.com/album/7vfkW6iNl1tJkNx65xnTRu) | 1:50 |
 | 9 | [Alone Theme \(From "Naruto"\)](https://open.spotify.com/track/40BZkx12MfB7QKtjryXKGN) | [Esther Abrami](https://open.spotify.com/artist/5zCkKfOMcIx8ISU53JBPng), [The City of Prague Philharmonic Orchestra](https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu), [Ben Palmer](https://open.spotify.com/artist/7BuKIq2YqVZhxSdquEnwko) | [Cinéma](https://open.spotify.com/album/5kKfH4ksnLxzQAujQAhNrT) | 1:38 |
 | 10 | [With All My Heart](https://open.spotify.com/track/6vEdzFJ7L6NchH4TnuGOY4) | [Naoki”naotyu\-”Chiba](https://open.spotify.com/artist/0rDpmaoRczQC0M5wkWGTW1) | [プリズム輪舞曲 \- Vol\. 2 \(Soundtrack from the Netflix Anime Series\)](https://open.spotify.com/album/3c8Bo5o284tb1WPxxLDAq7) | 2:17 |
 | 11 | [The Last Smile](https://open.spotify.com/track/162Nwflqsrb2vpMsUZwp6Y) | [Joe Hisaishi](https://open.spotify.com/artist/7nzSoJISlVJsn7O0yTeMOB), [Royal Philharmonic Orchestra](https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1) | [Symphonic Suite The Boy and the Heron for piano and orchestra](https://open.spotify.com/album/74DsWZ2wqaBoJIK3EUzkgL) | 2:19 |
@@ -82,4 +82,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0CgRlkzaOFL.md) - [plain]
 | 72 | [L'isle joyeuse, CD 109](https://open.spotify.com/track/4VTnc3rElZ3Ihcz5VM8mXa) | [Claude Debussy](https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP), [Seong\-Jin Cho](https://open.spotify.com/artist/1p0J5PXJQMVqk5uVV4T1ja) | [Debussy](https://open.spotify.com/album/4tYYPSmCZM2bmfrJvXAOfr) | 6:15 |
 | 73 | [where you are](https://open.spotify.com/track/3Yr8fFmMIW72uVPX9HnuaX) | [梶浦 由記](https://open.spotify.com/artist/0BLHMPWOZ2aTI0ZCCbtZem) | [.hack//SIGN ORIGINAL SOUND & SONG TRACK２](https://open.spotify.com/album/4kwNMHXCWOkqy1MmwqCV2y) | 1:26 |
 
-Snapshot ID: `AAAAANwkSDRQgN6J4kj4ulnPnyuDRWTu`
+Snapshot ID: `AAAAAPwyRS+DuYoX+eFHWNwi0Ztgbw/h`

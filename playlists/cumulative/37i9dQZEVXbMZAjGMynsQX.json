@@ -5680,7 +5680,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 140377,
       "name": "Catalina Santana",
       "url": "https://open.spotify.com/track/2ivW84nICLjlK4SFL3RVHf"
@@ -16078,7 +16078,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 207533,
       "name": "L a k e n o s h i",
       "url": "https://open.spotify.com/track/6OoYmAP9oZtBiSomWpDTWP"
@@ -19419,6 +19419,36 @@
     },
     {
       "album": {
+        "name": "Maleantes",
+        "url": "https://open.spotify.com/album/0cf6MuATFKBejhZ4VxiCjk"
+      },
+      "artists": [
+        {
+          "name": "Yung Doggo",
+          "url": "https://open.spotify.com/artist/79pHkDwfn0PKPDx1cgXSqq"
+        },
+        {
+          "name": "Daniel Castro",
+          "url": "https://open.spotify.com/artist/6frPaFExVlZlfhJKOr4mi6"
+        },
+        {
+          "name": "Haquil",
+          "url": "https://open.spotify.com/artist/3JptABIhEERG63NRckg6EG"
+        },
+        {
+          "name": "PNATION",
+          "url": "https://open.spotify.com/artist/1TBfyTC06RqW2QiOpMjoEJ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264395,
+      "name": "Maleantes",
+      "url": "https://open.spotify.com/track/3neXVD417nB5tcmxvbTHVs"
+    },
+    {
+      "album": {
         "name": "Malibu",
         "url": "https://open.spotify.com/album/3CmKeCe807h4wAPa0OhPqV"
       },
@@ -21028,7 +21058,7 @@
       ],
       "date_added": "2025-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 232131,
       "name": "MOJABI GHOST",
       "url": "https://open.spotify.com/track/46YjJXVXWHlQ21odKktg5e"
@@ -35394,7 +35424,7 @@
       ],
       "date_added": "2026-08-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 140330,
       "name": "Voy pa' La calle",
       "url": "https://open.spotify.com/track/0kVxY38zxhm9GksyeJZEOz"
@@ -35784,7 +35814,7 @@
       ],
       "date_added": "2024-07-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 170887,
       "name": "Who",
       "url": "https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU"

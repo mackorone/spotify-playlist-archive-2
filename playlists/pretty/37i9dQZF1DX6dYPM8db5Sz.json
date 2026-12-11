@@ -1,12 +1,12 @@
 {
   "description": "The best Indie sounds from South Africa and beyond. Cover: HONEYMOAN",
-  "num_followers": 22,
+  "num_followers": 24,
   "original_name": "Indie GO",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJVA0yIt0kuKs7FiMJL1FZKtiLWH",
+  "snapshot_id": "AAAAAHJp4NVFaVWI0T/kP6h5DvvHGIfA",
   "tracks": [
     {
       "added_at": "2026-11-26 22:00:33",
@@ -205,6 +205,22 @@
       "url": "https://open.spotify.com/track/1oVAmJ2oaHv5NWFH99jCWE"
     },
     {
+      "added_at": "2026-12-11 13:48:52",
+      "album": {
+        "name": "ended up",
+        "url": "https://open.spotify.com/album/5tHWTAD1OU26Ueokml73GW"
+      },
+      "artists": [
+        {
+          "name": "Teagan",
+          "url": "https://open.spotify.com/artist/6CkLmreP33DGrqd7UmqOZi"
+        }
+      ],
+      "duration_ms": 162765,
+      "name": "ended up",
+      "url": "https://open.spotify.com/track/25lkAu5e4gAmOyc20jp7ax"
+    },
+    {
       "added_at": "2026-11-26 22:00:33",
       "album": {
         "name": "Rocket",
@@ -223,6 +239,22 @@
     {
       "added_at": "2026-11-26 22:00:33",
       "album": {
+        "name": "meaning in the madness",
+        "url": "https://open.spotify.com/album/7lwI0b8z7O80G0ZOVCWFm6"
+      },
+      "artists": [
+        {
+          "name": "Tessi Nandi",
+          "url": "https://open.spotify.com/artist/7LDVOmpX6bj3BYkD0O5jWZ"
+        }
+      ],
+      "duration_ms": 221255,
+      "name": "meaning in the madness",
+      "url": "https://open.spotify.com/track/3TX9gdGhsaDM77nGIbYRcx"
+    },
+    {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
         "name": "Halcyon",
         "url": "https://open.spotify.com/album/6qozXyj0x4k9gvSuKm6Jlq"
       },
@@ -237,20 +269,20 @@
       "url": "https://open.spotify.com/track/42G2iOzg2XJ1AGixhNV6cE"
     },
     {
-      "added_at": "2026-11-26 22:00:33",
+      "added_at": "2026-12-10 22:00:27",
       "album": {
-        "name": "meaning in the madness",
-        "url": "https://open.spotify.com/album/7lwI0b8z7O80G0ZOVCWFm6"
+        "name": "LEAD WITH LOVE",
+        "url": "https://open.spotify.com/album/2bRiVXflgFMghXMtucC960"
       },
       "artists": [
         {
-          "name": "Tessi Nandi",
-          "url": "https://open.spotify.com/artist/7LDVOmpX6bj3BYkD0O5jWZ"
+          "name": "Booshle G.",
+          "url": "https://open.spotify.com/artist/1QSMqcINjuDyxFbacapl0s"
         }
       ],
-      "duration_ms": 221255,
-      "name": "meaning in the madness",
-      "url": "https://open.spotify.com/track/3TX9gdGhsaDM77nGIbYRcx"
+      "duration_ms": 246206,
+      "name": "LEAD WITH LOVE",
+      "url": "https://open.spotify.com/track/33w5RvH2OzZygcNMberZ88"
     },
     {
       "added_at": "2025-06-26 22:00:34",
@@ -285,6 +317,22 @@
       "url": "https://open.spotify.com/track/2pJL7VBbeO4ZqVIUDf0x9H"
     },
     {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "Bluff",
+        "url": "https://open.spotify.com/album/0Kj9F6YvGFNzTkaNme7lyE"
+      },
+      "artists": [
+        {
+          "name": "Sophia Frank",
+          "url": "https://open.spotify.com/artist/4nZbINVWefKfXEpQPkSSe3"
+        }
+      ],
+      "duration_ms": 181250,
+      "name": "Bluff",
+      "url": "https://open.spotify.com/track/3iKrgXSaza7CgSV2oPqVS2"
+    },
+    {
       "added_at": "2025-06-26 22:00:34",
       "album": {
         "name": "Sciall\u00e0",
@@ -301,6 +349,22 @@
       "url": "https://open.spotify.com/track/2w30W8DtzFfUAqakTaeV78"
     },
     {
+      "added_at": "2026-12-10 22:00:27",
+      "album": {
+        "name": "On My Own",
+        "url": "https://open.spotify.com/album/44qlezC4pAtIoqwOtNuAQV"
+      },
+      "artists": [
+        {
+          "name": "Liam Burger",
+          "url": "https://open.spotify.com/artist/3JsjTWQhgrDRI1HPAG1lbZ"
+        }
+      ],
+      "duration_ms": 144042,
+      "name": "On My Own",
+      "url": "https://open.spotify.com/track/1BNs5JONIgRiIZaXTpDR8i"
+    },
+    {
       "added_at": "2025-06-19 22:00:57",
       "album": {
         "name": "SABLE, fABLE",
@@ -315,22 +379,6 @@
       "duration_ms": 316301,
       "name": "There's A Rhythmn",
       "url": "https://open.spotify.com/track/7uWS4zoWMNU9fUPojMYilC"
-    },
-    {
-      "added_at": "2026-11-26 22:00:33",
-      "album": {
-        "name": "Bluff",
-        "url": "https://open.spotify.com/album/0Kj9F6YvGFNzTkaNme7lyE"
-      },
-      "artists": [
-        {
-          "name": "Sophia Frank",
-          "url": "https://open.spotify.com/artist/4nZbINVWefKfXEpQPkSSe3"
-        }
-      ],
-      "duration_ms": 181250,
-      "name": "Bluff",
-      "url": "https://open.spotify.com/track/3iKrgXSaza7CgSV2oPqVS2"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -381,6 +429,22 @@
       "url": "https://open.spotify.com/track/6HYHIPcS5U0PLhD6u43MRX"
     },
     {
+      "added_at": "2026-12-10 22:00:27",
+      "album": {
+        "name": "Ghost of you",
+        "url": "https://open.spotify.com/album/3ANifngMLqR21joVOH7TbC"
+      },
+      "artists": [
+        {
+          "name": "Drust",
+          "url": "https://open.spotify.com/artist/7u6I0qdIKq1u7NkYRun074"
+        }
+      ],
+      "duration_ms": 170250,
+      "name": "Ghost of you",
+      "url": "https://open.spotify.com/track/6r9fnm1PuoTO8JdGpmsSym"
+    },
+    {
       "added_at": "2026-11-26 22:00:33",
       "album": {
         "name": "Everybody Scream",
@@ -397,22 +461,6 @@
       "url": "https://open.spotify.com/track/5I7zhiRLOa8VqBwyuVtfJW"
     },
     {
-      "added_at": "2026-12-03 22:00:17",
-      "album": {
-        "name": "Not The Same",
-        "url": "https://open.spotify.com/album/5v3NFhp4dYwClFJUwOfYwg"
-      },
-      "artists": [
-        {
-          "name": "Baves O",
-          "url": "https://open.spotify.com/artist/42tS8RFwfqTZFuyW0FrPIs"
-        }
-      ],
-      "duration_ms": 140352,
-      "name": "Not The Same",
-      "url": "https://open.spotify.com/track/2eOBHB39DMBmJjmz5436uO"
-    },
-    {
       "added_at": "2026-11-26 22:00:33",
       "album": {
         "name": "The Clearing",
@@ -427,6 +475,22 @@
       "duration_ms": 229880,
       "name": "Just Two Girls",
       "url": "https://open.spotify.com/track/5yKfoYiHtMr7v6A1dk5ooh"
+    },
+    {
+      "added_at": "2026-12-03 22:00:17",
+      "album": {
+        "name": "eye/spy/skinwalker",
+        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
+      },
+      "artists": [
+        {
+          "name": "Junior Mesa",
+          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
+        }
+      ],
+      "duration_ms": 166000,
+      "name": "ur over reactin",
+      "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -477,22 +541,6 @@
       "url": "https://open.spotify.com/track/6FDYvTpaGaGjXqsnNhUPXm"
     },
     {
-      "added_at": "2026-12-03 22:00:17",
-      "album": {
-        "name": "eye/spy/skinwalker",
-        "url": "https://open.spotify.com/album/7479Jqvx8n82LzeDjZ9uWK"
-      },
-      "artists": [
-        {
-          "name": "Junior Mesa",
-          "url": "https://open.spotify.com/artist/0tqSrr7nI6j3yOlMZJGCUX"
-        }
-      ],
-      "duration_ms": 166000,
-      "name": "ur over reactin",
-      "url": "https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7"
-    },
-    {
       "added_at": "2025-06-19 22:00:57",
       "album": {
         "name": "Weight",
@@ -525,22 +573,6 @@
       "url": "https://open.spotify.com/track/06pGjykKy9y55C5o9Unk0p"
     },
     {
-      "added_at": "2025-06-19 22:00:57",
-      "album": {
-        "name": "moody",
-        "url": "https://open.spotify.com/album/7eZ8bFDtTIymJEdRCEIyro"
-      },
-      "artists": [
-        {
-          "name": "Royel Otis",
-          "url": "https://open.spotify.com/artist/5b5bt4mZQpJMoCRbiQ7diH"
-        }
-      ],
-      "duration_ms": 175833,
-      "name": "moody",
-      "url": "https://open.spotify.com/track/7MerIDn7wpEH4OEGbpasSH"
-    },
-    {
       "added_at": "2025-07-03 22:00:46",
       "album": {
         "name": "Feel / mild days",
@@ -555,6 +587,22 @@
       "duration_ms": 245840,
       "name": "Feel",
       "url": "https://open.spotify.com/track/4NnOR8W05j63NwzVIhp6a8"
+    },
+    {
+      "added_at": "2025-06-19 22:00:57",
+      "album": {
+        "name": "moody",
+        "url": "https://open.spotify.com/album/7eZ8bFDtTIymJEdRCEIyro"
+      },
+      "artists": [
+        {
+          "name": "Royel Otis",
+          "url": "https://open.spotify.com/artist/5b5bt4mZQpJMoCRbiQ7diH"
+        }
+      ],
+      "duration_ms": 175833,
+      "name": "moody",
+      "url": "https://open.spotify.com/track/7MerIDn7wpEH4OEGbpasSH"
     },
     {
       "added_at": "2025-06-26 22:00:34",
@@ -721,6 +769,22 @@
       "url": "https://open.spotify.com/track/4vo4KkMSWRQCD7xpufEHdU"
     },
     {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "riverside",
+        "url": "https://open.spotify.com/album/0fG35BNgJMqCSGbduaR8mT"
+      },
+      "artists": [
+        {
+          "name": "JPson",
+          "url": "https://open.spotify.com/artist/4s9YSRHrBFUpUZPWk2mwIG"
+        }
+      ],
+      "duration_ms": 229315,
+      "name": "riverside",
+      "url": "https://open.spotify.com/track/4pDl1UorIWRv69pN2JzhYF"
+    },
+    {
       "added_at": "2025-06-19 22:00:57",
       "album": {
         "name": "Big city life",
@@ -753,22 +817,6 @@
       "url": "https://open.spotify.com/track/48MSexB0mV4AG0mG3Em3xX"
     },
     {
-      "added_at": "2025-07-03 22:00:46",
-      "album": {
-        "name": "Dancing Shoes",
-        "url": "https://open.spotify.com/album/3YFxLOJQhY5voCBsEQ1kCt"
-      },
-      "artists": [
-        {
-          "name": "Nil\u00fcfer Yanya",
-          "url": "https://open.spotify.com/artist/09kXLeOXRyfNQMXRaDO4qA"
-        }
-      ],
-      "duration_ms": 224287,
-      "name": "Kneel",
-      "url": "https://open.spotify.com/track/3zHlu8zTCOQ2R6nobGogKJ"
-    },
-    {
       "added_at": "2025-06-26 22:00:34",
       "album": {
         "name": "I quit",
@@ -785,20 +833,20 @@
       "url": "https://open.spotify.com/track/4DHDIHlWldxXFqCugQCq8m"
     },
     {
-      "added_at": "2026-11-26 22:00:33",
+      "added_at": "2025-07-03 22:00:46",
       "album": {
-        "name": "riverside",
-        "url": "https://open.spotify.com/album/0fG35BNgJMqCSGbduaR8mT"
+        "name": "Dancing Shoes",
+        "url": "https://open.spotify.com/album/3YFxLOJQhY5voCBsEQ1kCt"
       },
       "artists": [
         {
-          "name": "JPson",
-          "url": "https://open.spotify.com/artist/4s9YSRHrBFUpUZPWk2mwIG"
+          "name": "Nil\u00fcfer Yanya",
+          "url": "https://open.spotify.com/artist/09kXLeOXRyfNQMXRaDO4qA"
         }
       ],
-      "duration_ms": 229315,
-      "name": "riverside",
-      "url": "https://open.spotify.com/track/4pDl1UorIWRv69pN2JzhYF"
+      "duration_ms": 224287,
+      "name": "Kneel",
+      "url": "https://open.spotify.com/track/3zHlu8zTCOQ2R6nobGogKJ"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -1213,22 +1261,6 @@
       "url": "https://open.spotify.com/track/0voNRJ0ndsSafNOZlkAGCB"
     },
     {
-      "added_at": "2026-11-26 22:00:33",
-      "album": {
-        "name": "Brother's Friend",
-        "url": "https://open.spotify.com/album/0sWxuPqo72rfaUr9XDBKXE"
-      },
-      "artists": [
-        {
-          "name": "Anacy",
-          "url": "https://open.spotify.com/artist/2oXqSYj1115os7ZUoEAEd0"
-        }
-      ],
-      "duration_ms": 244808,
-      "name": "Brother's Friend (Radio Edit)",
-      "url": "https://open.spotify.com/track/3X2Z9sURp14miwIl9MWdLp"
-    },
-    {
       "added_at": "2025-07-03 22:00:46",
       "album": {
         "name": "llorandoenelclub_100625_v2",
@@ -1261,6 +1293,22 @@
       "url": "https://open.spotify.com/track/3IWuSaxaeNuQUXOfVtEkOE"
     },
     {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "Brother's Friend",
+        "url": "https://open.spotify.com/album/0sWxuPqo72rfaUr9XDBKXE"
+      },
+      "artists": [
+        {
+          "name": "Anacy",
+          "url": "https://open.spotify.com/artist/2oXqSYj1115os7ZUoEAEd0"
+        }
+      ],
+      "duration_ms": 244808,
+      "name": "Brother's Friend (Radio Edit)",
+      "url": "https://open.spotify.com/track/3X2Z9sURp14miwIl9MWdLp"
+    },
+    {
       "added_at": "2025-07-03 22:00:46",
       "album": {
         "name": "Funky Lovely Girl",
@@ -1275,58 +1323,6 @@
       "duration_ms": 224509,
       "name": "Funky Lovely Girl",
       "url": "https://open.spotify.com/track/43J0Mmcg3wJ0NAXNXMRG84"
-    },
-    {
-      "added_at": "2025-06-19 22:00:57",
-      "album": {
-        "name": "On My Mind EP",
-        "url": "https://open.spotify.com/album/4EILRqcx2eCnfNmyj2G87v"
-      },
-      "artists": [
-        {
-          "name": "Justin Lee",
-          "url": "https://open.spotify.com/artist/5lSVCLx0jJ09fPhHS2fRTQ"
-        }
-      ],
-      "duration_ms": 182637,
-      "name": "Wandering Stars",
-      "url": "https://open.spotify.com/track/6LnDdThBWIYltGk4bBWOrN"
-    },
-    {
-      "added_at": "2025-06-19 22:00:57",
-      "album": {
-        "name": "Falter",
-        "url": "https://open.spotify.com/album/6lzkQ9IjpbhF58gQLDthCc"
-      },
-      "artists": [
-        {
-          "name": "Acopia",
-          "url": "https://open.spotify.com/artist/276EHqxzrJ8QJKoluzYjFr"
-        }
-      ],
-      "duration_ms": 161813,
-      "name": "Falter",
-      "url": "https://open.spotify.com/track/4XA4JcVAs6IQZZYhg8iEPa"
-    },
-    {
-      "added_at": "2025-06-19 22:00:57",
-      "album": {
-        "name": "With You in Mind",
-        "url": "https://open.spotify.com/album/5dDVYZyFfxvCZR9lUrQPsC"
-      },
-      "artists": [
-        {
-          "name": "PSILK",
-          "url": "https://open.spotify.com/artist/2En0hpA97YxdCqyGVnDOK6"
-        },
-        {
-          "name": "Thando Zide",
-          "url": "https://open.spotify.com/artist/4szs3im3aqSWr8MbdoW1W2"
-        }
-      ],
-      "duration_ms": 177272,
-      "name": "With You in Mind",
-      "url": "https://open.spotify.com/track/7IbiKaKBeEC9226RizprKv"
     }
   ],
   "unique_name": "Indie GO",

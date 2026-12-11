@@ -1,12 +1,12 @@
 {
   "description": "Fresh & new Christmas songs para los d\u00edas festivos. Cover: Camilo & Evaluna Montaner",
-  "num_followers": 267157,
+  "num_followers": 267238,
   "original_name": "Feliz Navidad",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI1bqGzVw8GHntutlrhanKA9NwbJ",
+  "snapshot_id": "AAAAAPDBCpOC8I7pUbL67+FXYGgk9NjA",
   "tracks": [
     {
       "added_at": "2026-11-13 05:01:07",
@@ -427,22 +427,6 @@
     {
       "added_at": "2026-11-13 05:01:07",
       "album": {
-        "name": "El Ni\u00f1o de Bel\u00e9n",
-        "url": "https://open.spotify.com/album/2lZnxSiLKXZipWthr6gUhc"
-      },
-      "artists": [
-        {
-          "name": "Un Coraz\u00f3n",
-          "url": "https://open.spotify.com/artist/4UGA0TDpRVVt2SCz8FZOMm"
-        }
-      ],
-      "duration_ms": 244194,
-      "name": "El Ni\u00f1o de Bel\u00e9n",
-      "url": "https://open.spotify.com/track/1RhieQaUKdA7vQxZiR3zI8"
-    },
-    {
-      "added_at": "2026-11-13 05:01:07",
-      "album": {
         "name": "Estefan Family Christmas",
         "url": "https://open.spotify.com/album/49b2hgZIN5fqQrswcuVyNk"
       },
@@ -463,6 +447,22 @@
       "duration_ms": 243666,
       "name": "Doy Gracias Por Ti",
       "url": "https://open.spotify.com/track/2ZPAfGIvoOpPi3ozCqVg0L"
+    },
+    {
+      "added_at": "2026-11-13 05:01:07",
+      "album": {
+        "name": "El Ni\u00f1o de Bel\u00e9n",
+        "url": "https://open.spotify.com/album/2lZnxSiLKXZipWthr6gUhc"
+      },
+      "artists": [
+        {
+          "name": "Un Coraz\u00f3n",
+          "url": "https://open.spotify.com/artist/4UGA0TDpRVVt2SCz8FZOMm"
+        }
+      ],
+      "duration_ms": 244194,
+      "name": "El Ni\u00f1o de Bel\u00e9n",
+      "url": "https://open.spotify.com/track/1RhieQaUKdA7vQxZiR3zI8"
     },
     {
       "added_at": "2026-11-13 05:01:07",
@@ -835,22 +835,6 @@
     {
       "added_at": "2026-11-13 05:01:07",
       "album": {
-        "name": "Santa Claus Lleg\u00f3 A La Ciudad",
-        "url": "https://open.spotify.com/album/07xPl363lb9z67lLCtjuNS"
-      },
-      "artists": [
-        {
-          "name": "Xavi",
-          "url": "https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1"
-        }
-      ],
-      "duration_ms": 158629,
-      "name": "Santa Claus Lleg\u00f3 A La Ciudad",
-      "url": "https://open.spotify.com/track/4mpwuLCkeVzmzYFYjNrwMr"
-    },
-    {
-      "added_at": "2026-11-13 05:01:07",
-      "album": {
         "name": "st. Pedro's Christmas Special",
         "url": "https://open.spotify.com/album/0EtuT9P5H53CHMbfSFB49O"
       },
@@ -863,6 +847,22 @@
       "duration_ms": 195842,
       "name": "Last Christmas - Spanish Version",
       "url": "https://open.spotify.com/track/6OAjGVPVbt07wPzyG8NzOI"
+    },
+    {
+      "added_at": "2026-11-13 05:01:07",
+      "album": {
+        "name": "Santa Claus Lleg\u00f3 A La Ciudad",
+        "url": "https://open.spotify.com/album/07xPl363lb9z67lLCtjuNS"
+      },
+      "artists": [
+        {
+          "name": "Xavi",
+          "url": "https://open.spotify.com/artist/3Me35AWHCGqW4sZ7bWWJt1"
+        }
+      ],
+      "duration_ms": 158629,
+      "name": "Santa Claus Lleg\u00f3 A La Ciudad",
+      "url": "https://open.spotify.com/track/4mpwuLCkeVzmzYFYjNrwMr"
     },
     {
       "added_at": "2026-11-13 05:01:07",

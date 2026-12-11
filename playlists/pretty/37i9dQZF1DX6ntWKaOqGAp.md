@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ntWKaOqGAp.md) - [plain]
 
 > 日本ロックシーンの話題曲をひとつのプレイリストに。The biggest Japanese rock hits right now\. Cover: 吉井和哉
 
-[Spotify](https://open.spotify.com/user/spotify) - 272,921 likes - 108 songs - 6 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 272,931 likes - 108 songs - 6 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -117,4 +117,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6ntWKaOqGAp.md) - [plain]
 | 107 | [Smile](https://open.spotify.com/track/4Es0XlLKmqC8R25CEgF9pZ) | [Suchmos](https://open.spotify.com/artist/0O0hxUrO2PKxZknken3R24) | [Smile](https://open.spotify.com/album/1pMA5CkOIm2zKA3AQCFWdY) | 4:05 |
 | 108 | [Becoming Luca](https://open.spotify.com/track/4VYJOlrAVNgpKp4Kv5VvDY) | [Gesu No Kiwami Otome](https://open.spotify.com/artist/1ieluXFoq2RRxMXZIQksTz) | [Becoming Luca](https://open.spotify.com/album/2nus3OCbxTXXAzhjsjTJkw) | 3:49 |
 
-Snapshot ID: `AAAAAAEsA4CzUpossZLRmXrOEJbjzh+T`
+Snapshot ID: `AAAAANMOy8Xwh4TGYxZ2bA8KV45G7YDv`

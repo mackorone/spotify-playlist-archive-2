@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 2,996 songs - 7 day 5 hr 16 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,004 songs - 7 day 6 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3004,5 +3004,13 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 2994 | [Ame](https://open.spotify.com/track/4i8OXTvBa5uSmWxA6VLwks) | [Akira Tsukikage](https://open.spotify.com/artist/2U1RzRcvPx9ieudpsCj2v8) | [Ame](https://open.spotify.com/album/0ln4V4fXyqywNv1lz1kICA) | 1:41 |
 | 2995 | [Where The Birds Fly](https://open.spotify.com/track/0qXTGNhN7XyPMR5k3Vd88d) | [Igor Lisul](https://open.spotify.com/artist/3de5NTioEw6SOdFLIQ0HLa) | [Where The Birds Fly](https://open.spotify.com/album/0QlrMF8DVbxBI18h3Hl3Fr) | 2:02 |
 | 2996 | [Casino](https://open.spotify.com/track/7gzO1ZLzXsgih9IHXKFEct) | [auxblood](https://open.spotify.com/artist/2WnA3tLUzfLMdfKBNfu7qE) | [Casino](https://open.spotify.com/album/7ppZqkXk7hCnK7maDLuj3f) | 2:24 |
+| 2997 | [Runnin N Runnin](https://open.spotify.com/track/0K4MqcAr8kTDrdZ2Y8mpOh) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Babyy Skyy](https://open.spotify.com/artist/1wevkhCVM625l4oGh78ncC), [Oscar Ken](https://open.spotify.com/artist/18NBt7ThpqpvlMkCMIeCA1) | [Runnin N Runnin](https://open.spotify.com/album/20UIEnDhnJl68Wy06iVirY) | 3:25 |
+| 2998 | [No Shame Dub](https://open.spotify.com/track/1V8YxbwQKPiVM7r18cvgm9) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 6:57 |
+| 2999 | [Rock It Dub](https://open.spotify.com/track/1WFx6V5Nv1s7RL4BEm71PI) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:04 |
+| 3000 | [Wicked Dub](https://open.spotify.com/track/3YnitrUG53MXWsb9oLKrgT) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:36 |
+| 3001 | [Brog It Dub](https://open.spotify.com/track/6Oouvl5IDKSCaLUTDTDyjZ) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:28 |
+| 3002 | [Death Row Dub](https://open.spotify.com/track/2xF011Rt39rPUqrwoR1eZX) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:33 |
+| 3003 | [Appy Dubby](https://open.spotify.com/track/5hAQUWJb5fdzVOP9y8cXG1) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:11 |
+| 3004 | [Over Now](https://open.spotify.com/track/0rqgGTSrNMib80o6f7JRjN) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Real YUNG\-J](https://open.spotify.com/artist/0AKep9NdQTcR7rLgWxdQOE) | [Over Now](https://open.spotify.com/album/2ICi5BDv7A7RYYyjsLlSZp) | 2:57 |
 
-Snapshot ID: `AAAMhIZ6u3yk4j6vnBtFWm3et+kTiC/7`
+Snapshot ID: `AAAMh57giKzrM8LYfH9TKOdpQ9Sxeedp`

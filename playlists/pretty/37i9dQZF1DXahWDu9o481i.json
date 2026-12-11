@@ -1,12 +1,12 @@
 {
   "description": "The best new songs of the month, handpicked by Spotify editors. Cover: Julien Baker",
-  "num_followers": 125216,
+  "num_followers": 125314,
   "original_name": "Editors' Picks: Best Songs of November",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABRFwy3l1V50u/GjmSKxXsqx8CuS",
+  "snapshot_id": "AAAAANGcOUuTFompFG+RUIB/bPq6Wg63",
   "tracks": [
     {
       "added_at": "2026-12-03 21:21:09",
@@ -123,22 +123,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "Departamento",
-        "url": "https://open.spotify.com/album/540pquD3B2fmai9xx25RII"
-      },
-      "artists": [
-        {
-          "name": "LATIN MAFIA",
-          "url": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF"
-        }
-      ],
-      "duration_ms": 284533,
-      "name": "Departamento",
-      "url": "https://open.spotify.com/track/7bFKJ91RTq6wcZJMK1LQRa"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Subliminals",
         "url": "https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd"
       },
@@ -155,6 +139,22 @@
       "duration_ms": 182535,
       "name": "Subliminals",
       "url": "https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "Departamento",
+        "url": "https://open.spotify.com/album/540pquD3B2fmai9xx25RII"
+      },
+      "artists": [
+        {
+          "name": "LATIN MAFIA",
+          "url": "https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF"
+        }
+      ],
+      "duration_ms": 284533,
+      "name": "Departamento",
+      "url": "https://open.spotify.com/track/7bFKJ91RTq6wcZJMK1LQRa"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "Olivia Newton-John",
-        "url": "https://open.spotify.com/album/7rDD2fn53NRhcBax5utsUy"
-      },
-      "artists": [
-        {
-          "name": "Sydney Ross Mitchell",
-          "url": "https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr"
-        }
-      ],
-      "duration_ms": 174920,
-      "name": "Olivia Newton-John",
-      "url": "https://open.spotify.com/track/7jbYrvGxNKl5F4UgQCSNiq"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Vault 6",
         "url": "https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo"
       },
@@ -579,22 +563,18 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "New Season",
-        "url": "https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU"
+        "name": "Olivia Newton-John",
+        "url": "https://open.spotify.com/album/7rDD2fn53NRhcBax5utsUy"
       },
       "artists": [
         {
-          "name": "Sylvie",
-          "url": "https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ"
-        },
-        {
-          "name": "Sierra Ferrell",
-          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
+          "name": "Sydney Ross Mitchell",
+          "url": "https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr"
         }
       ],
-      "duration_ms": 233613,
-      "name": "California Hills",
-      "url": "https://open.spotify.com/track/79Yf8Z0lLWKFs4lUI3oA9Q"
+      "duration_ms": 174920,
+      "name": "Olivia Newton-John",
+      "url": "https://open.spotify.com/track/7jbYrvGxNKl5F4UgQCSNiq"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -611,6 +591,26 @@
       "duration_ms": 207308,
       "name": "Lipstick",
       "url": "https://open.spotify.com/track/6M5RWnOZZLzO9zQIIXWhxg"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "New Season",
+        "url": "https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU"
+      },
+      "artists": [
+        {
+          "name": "Sylvie",
+          "url": "https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ"
+        },
+        {
+          "name": "Sierra Ferrell",
+          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
+        }
+      ],
+      "duration_ms": 233613,
+      "name": "California Hills",
+      "url": "https://open.spotify.com/track/79Yf8Z0lLWKFs4lUI3oA9Q"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -663,22 +663,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "untitled (halo)",
-        "url": "https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh"
-      },
-      "artists": [
-        {
-          "name": "untitled (halo)",
-          "url": "https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn"
-        }
-      ],
-      "duration_ms": 144321,
-      "name": "how to make your love (stay)",
-      "url": "https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Amen",
         "url": "https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ"
       },
@@ -691,6 +675,22 @@
       "duration_ms": 280320,
       "name": "Amen",
       "url": "https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "untitled (halo)",
+        "url": "https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh"
+      },
+      "artists": [
+        {
+          "name": "untitled (halo)",
+          "url": "https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn"
+        }
+      ],
+      "duration_ms": 144321,
+      "name": "how to make your love (stay)",
+      "url": "https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5"
     },
     {
       "added_at": "2026-12-03 21:21:09",

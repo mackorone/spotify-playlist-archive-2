@@ -2,9 +2,9 @@
 
 ### [KALYE](https://open.spotify.com/playlist/37i9dQZF1DXbvIwPsyNnKl)
 
-> The best of Pinoy hip\-hop\. KALYE Natin 'To\. Cover: Guddhist Gunatita, Baby Blood
+> The best of Pinoy hip\-hop\. KALYE Natin 'To\. Cover: Al James
 
-504 songs - 1 day 3 hr 55 min
+506 songs - 1 day 4 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [1990](https://open.spotify.com/track/6fsp5faemLnDNnAA0H6gzJ) | [Uncle Dags](https://open.spotify.com/artist/3RM6NEfGA58GBtXSUs3G5l) | [1990](https://open.spotify.com/album/6DVFWLekezqRWl48KWwJI8) | 3:37 | 2026-02-04 | 2026-04-02 |
 | [213](https://open.spotify.com/track/1CHjcdykq6x7xWbR1OUg9R) | [Tommie King](https://open.spotify.com/artist/6rtj7FDJ5zLdvV0SYbfnNm), [SUPAFLY](https://open.spotify.com/artist/7k4KUVFc27j05vXrcJ58ih) | [213](https://open.spotify.com/album/0OHhTK1QGwMRfANFNFMzGY) | 3:03 | 2024-11-20 | 2025-06-12 |
 | [23](https://open.spotify.com/track/30VOoKxqMVqj6Wc0mmlz5V) | [HELLMERRY](https://open.spotify.com/artist/4NsbfTEC3nOcc0vOpZ1rRc) | [23](https://open.spotify.com/album/7xX0kWW7AuoasVZq3RGYht) | 2:55 | 2026-07-31 |  |
+| [24K](https://open.spotify.com/track/1Xhr0SrtOp2dQA1UbMBlhK) | [Al James](https://open.spotify.com/artist/2G7VQ1kVhVfNagytlousgm) | [24K](https://open.spotify.com/album/3oXTVz1yMhppv3PAYNQ2nK) | 2:39 | 2026-12-11 |  |
 | [26Freestyle](https://open.spotify.com/track/6nAyGcD9YYExwECvqeTtOL) | [riv](https://open.spotify.com/artist/3wn0W7LBB2D2t8ZKScTeJ6) | [26Freestyle](https://open.spotify.com/album/6BbGMxU7qiW3YJMJrnktmt) | 2:21 | 2026-04-01 | 2026-06-11 |
 | [2G](https://open.spotify.com/track/2Ok7fybrV9UE0jOn6adOpU) | [Al James](https://open.spotify.com/artist/2G7VQ1kVhVfNagytlousgm), [Because](https://open.spotify.com/artist/0n4a5imdLBN24fIrBWoqrv) | [2G](https://open.spotify.com/album/0oIicRHOSYtAZ2UeR1POdi) | 3:44 | 2025-12-24 | 2026-05-07 |
 | [2RARE \(feat\. Rjay Ty\)](https://open.spotify.com/track/3qx8Em06TXzybe6uXYGlIc) | [Waiian](https://open.spotify.com/artist/3p5RE0gW2l4oFW82SgMv29), [Rjay Ty](https://open.spotify.com/artist/6LCHWj94a1aMMGf3L3CVhx) | [2RARE \(feat\. Rjay Ty\)](https://open.spotify.com/album/1yxMYncEzuI97jWp30tKZh) | 3:44 | 2026-08-07 | 2026-12-04 |
@@ -126,7 +127,7 @@
 | [Dice](https://open.spotify.com/track/38TsFAdEh5TgGFNSRDGnak) | [Gat Putch](https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v), [Ghoti Scale](https://open.spotify.com/artist/50teFCw4EgxAKJ6boDbrJi), [Niño Armani](https://open.spotify.com/artist/56kepB22aA9Kc8FxI3YmnC) | [Dice](https://open.spotify.com/album/31OEkIavnR7iMhpUO6XHlB) | 4:19 | 2025-07-02 | 2025-09-18 |
 | [Dikapamigay](https://open.spotify.com/track/5bEoMNE8AuautKnCVKHyxf) | [Realest Cram](https://open.spotify.com/artist/3d0hhzHPK0jA5mKTeFIZc5), [ENZO MF](https://open.spotify.com/artist/1Miwe0S1KiQu7zZhTYdtJV) | [Dikapamigay](https://open.spotify.com/album/1kISZMlDKKu14boq3Ze9Qp) | 4:17 | 2024-06-26 | 2025-09-04 |
 | [Dito Ang Tingin](https://open.spotify.com/track/2KebdacoSV1MaE8QvkiL9o) | [Grizzy Bub](https://open.spotify.com/artist/3njMQgBGgW0pl1QEOnnuvw) | [Dito Ang Tingin](https://open.spotify.com/album/5EeCXk17cEknDJKrvIXSg3) | 3:38 | 2026-12-04 |  |
-| [Dito Ka Muna](https://open.spotify.com/track/12xTyqfe8N1lFDGSXV766I) | [GRA the Great](https://open.spotify.com/artist/3w5kgMZkmUD997k44uHz9N) | [Dito Ka Muna](https://open.spotify.com/album/5Hz2ZCaoj3kHjxqgBWHTMa) | 2:37 | 2026-10-23 |  |
+| [Dito Ka Muna](https://open.spotify.com/track/12xTyqfe8N1lFDGSXV766I) | [GRA the Great](https://open.spotify.com/artist/3w5kgMZkmUD997k44uHz9N) | [Dito Ka Muna](https://open.spotify.com/album/5Hz2ZCaoj3kHjxqgBWHTMa) | 2:37 | 2026-10-23 | 2026-12-11 |
 | [DOET](https://open.spotify.com/track/3BUgSPP81wY0nTM7SKwqsI) | [Xaint](https://open.spotify.com/artist/76Fv5x1GEVrSXrsIHQxA4c) | [DOET](https://open.spotify.com/album/3jCZqy3WXrOo73FI3rLLdO) | 3:15 | 2026-06-10 | 2026-09-19 |
 | [Dominga](https://open.spotify.com/track/4Nyyfm1HlgI2QsaKfuu6Ol) | [La Mave](https://open.spotify.com/artist/1G1mO2mSe2pO8yIfIX7kEx), [Nateman](https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE) | [Dominga](https://open.spotify.com/album/1eTlYrqqUnN724pPwrCNbt) | 3:47 | 2025-10-22 | 2026-05-29 |
 | [Don't Play With Us](https://open.spotify.com/track/029wtk4SD7qKs63ulhgtUc) | [OLG Zak](https://open.spotify.com/artist/3cAaV8C5Lgdvtib9ub4EGs), [Realest Cram](https://open.spotify.com/artist/3d0hhzHPK0jA5mKTeFIZc5), [ENZO MF](https://open.spotify.com/artist/1Miwe0S1KiQu7zZhTYdtJV) | [Don't Play With Us](https://open.spotify.com/album/3JIiRchM7D9BE5Ksj5aUze) | 3:23 | 2023-09-20 | 2024-02-15 |
@@ -413,7 +414,8 @@
 | [Smoke and Fuck](https://open.spotify.com/track/1LO9wuUOISToCBzwRasEFJ) | [Gat Putch](https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v), [NO LIMIT 4L](https://open.spotify.com/artist/3juGvllCh35NrOCsIgrHsG) | [Smoke and Fuck](https://open.spotify.com/album/49RzVLegc83GhzCoBYObD8) | 2:54 | 2025-07-23 | 2025-10-16 |
 | [Smoke Tayo Girl](https://open.spotify.com/track/0xWwIIiWXXHLeat23DJ0dF) | [Nateman](https://open.spotify.com/artist/14AlQdTUuzYESzQYKU6QIE), [La Mave](https://open.spotify.com/artist/0njWhWknZlXiap3N75F6Ev) | [Smoke Tayo Girl](https://open.spotify.com/album/7KXjHl96ZypgKjIoCuYUUb) | 2:32 | 2024-12-18 | 2025-04-10 |
 | [SNOWFLAKES](https://open.spotify.com/track/5qWiMr7KiX4hhUia2Ll1mi) | [BRGR](https://open.spotify.com/artist/44vb4XsoBQRJlLGflZQfkv), [GEE EXCLSV](https://open.spotify.com/artist/6rjqsmPAKDp4RbgpsoLjGB) | [SNOWFLAKES](https://open.spotify.com/album/32RJXdgUFNfRjh6bgxXGHv) | 2:37 | 2024-11-28 | 2025-04-10 |
-| [So Bad \(feat\. Samsara 304\)](https://open.spotify.com/track/4sBQ98I4jaBeuFh6aVJHzl) | [GRA the Great](https://open.spotify.com/artist/3w5kgMZkmUD997k44uHz9N), [Samsara 304](https://open.spotify.com/artist/7iDnmQrHjOaihg0RLOp4RQ) | [So Bad](https://open.spotify.com/album/1uQpwZwVmvLSGccTfKvJs5) | 3:08 | 2026-09-11 |  |
+| [So Bad \(feat\. Samsara 304\)](https://open.spotify.com/track/4sBQ98I4jaBeuFh6aVJHzl) | [GRA the Great](https://open.spotify.com/artist/3w5kgMZkmUD997k44uHz9N), [Samsara 304](https://open.spotify.com/artist/7iDnmQrHjOaihg0RLOp4RQ) | [So Bad](https://open.spotify.com/album/1uQpwZwVmvLSGccTfKvJs5) | 3:08 | 2026-09-11 | 2026-12-11 |
+| [So Bad \(with Gat Putch\)](https://open.spotify.com/track/5DEdOmalnfixTfn4B9s1p5) | [GRA the Great](https://open.spotify.com/artist/3w5kgMZkmUD997k44uHz9N), [Gat Putch](https://open.spotify.com/artist/641Pd0RfQQ81mnWu7Vlb8v) | [So Bad \(with Gat Putch\)](https://open.spotify.com/album/7orNbRMchoKX5l8Gb0mtCo) | 3:25 | 2026-12-11 |  |
 | [So Fine](https://open.spotify.com/track/1M5KNlFaSwG8gDZQCTjFx2) | [Realest Cram](https://open.spotify.com/artist/3d0hhzHPK0jA5mKTeFIZc5) | [So Fine](https://open.spotify.com/album/0I4DciUUKfcgQo54XDYtUZ) | 3:45 | 2023-09-20 | 2024-09-26 |
 | [SOBRANG SOLID](https://open.spotify.com/track/0Ol6h1ldPVt1ARNYiYLZ6g) | [Nik Makino](https://open.spotify.com/artist/3lFMRWaEWZlfXdBig97kks), [NEXXFRIDAY](https://open.spotify.com/artist/6yWj0mvdzglZZDHa0FHmpd) | [SOBRANG SOLID](https://open.spotify.com/album/7GZveuL9U8QsWEQFeG7pyC) | 3:18 | 2024-04-24 | 2025-07-24 |
 | [SOBRANG SWABE](https://open.spotify.com/track/4hrAZsIRftQWgouKcVNpn5) | [Luci J](https://open.spotify.com/artist/0HrduboguaavTbDgpOflee) | [SOBRANG SWABE](https://open.spotify.com/album/5bWsHEH7Nif5udLndhgTtU) | 3:12 | 2023-10-18 | 2023-11-11 |

@@ -2,9 +2,9 @@
 
 ### [alt/chile](https://open.spotify.com/playlist/37i9dQZF1DWVxoleDT3ILq)
 
-> Humboldt en portada.
+> Hesse Kassel en portada.
 
-631 songs - 1 day 13 hr 53 min
+634 songs - 1 day 14 hr 19 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [10 minutos](https://open.spotify.com/track/04KXaLTpgFVDwn0wYcicYL) | [Pedropiedra](https://open.spotify.com/artist/0WCbmGMzwvFFx0JT8k7THP) | [10 minutos](https://open.spotify.com/album/4sjiAFdAtZTBKbYvDr7ypI) | 3:22 | 2024-08-23 | 2026-07-25 |
 | [200 Mph](https://open.spotify.com/track/6BvLzzz4ODMhfYtZY2BQR9) | [Planeta No](https://open.spotify.com/artist/47hetBUhKhfBmk8nXeriqN) | [Traducciones](https://open.spotify.com/album/0aPvz0rCmRVUUWgPu11uem) | 2:13 | 2022-07-08 | 2023-01-28 |
 | [21 DE ENERo](https://open.spotify.com/track/7g65PzaqZSmdvhQwmOwc8i) | [Gepe](https://open.spotify.com/artist/1fHGzTSloWCtrlKfbLNVhM), [Monsieur Periné](https://open.spotify.com/artist/36KsCCwgI0Dep97yVJWmkK) | [21 DE ENERo](https://open.spotify.com/album/0e7k7AFIpnc0nwD5pBRWwE) | 2:54 | 2024-08-16 | 2026-07-25 |
+| [3300](https://open.spotify.com/track/1tl2JEaQ4NwZkLzNaEvKHy) | [Inundaremos](https://open.spotify.com/artist/7ttDbtyzbPTrvAfdfd4aSS) | [tanquemante](https://open.spotify.com/album/4eHbFAQqWkCAOWKUr64pu3) | 3:25 | 2026-12-11 |  |
 | [<3](https://open.spotify.com/track/5AKY8cSf2oXagvtUvQ2rmW) | [J18](https://open.spotify.com/artist/0DAA1By7FZlx94U5BO4d6Q) | [<3](https://open.spotify.com/album/30RTxbqOr716C3Id30XXi6) | 2:22 | 2022-11-11 | 2024-06-08 |
 | [A la Distancia](https://open.spotify.com/track/0KH6xMLizlGJe0VXSjXYBn) | [LARÓ](https://open.spotify.com/artist/30BfEIsC9RFTPJDIVy43ri) | [Bailar en la Cuerda Floja](https://open.spotify.com/album/2agLg7JdXzVDGYIJBjuUMU) | 2:54 | 2023-09-01 | 2026-07-25 |
 | [A la vez](https://open.spotify.com/track/3kIrn2c1Kg8Gpk8DOCB5XR) | [\( Me Llamo \) Sebastián](https://open.spotify.com/artist/5PoJhiT21fXvZitg3guhiJ) | [diez de espadas](https://open.spotify.com/album/3Nm1oWNavNYYIf1O2EPsNL) | 3:34 | 2023-02-03 | 2023-05-27 |
@@ -154,7 +155,7 @@
 | [Devorarte](https://open.spotify.com/track/66JRlkCDrKxJo25iBqO2Co) | [Dulce y Agraz](https://open.spotify.com/artist/5cD6bctPV8wtKpO4o8ZtTQ) | [Vida Mía ♡](https://open.spotify.com/album/0lodGLPms9cyzlTtnuuHno) | 3:45 | 2022-04-15 | 2022-12-10 |
 | [diamantes \(lorelei remix\)](https://open.spotify.com/track/4gaFr7Df75y4fkp0lbHOCZ) | [chicarica](https://open.spotify.com/artist/6FCUGgR9Bf7zx8q7Sog9dN), [Lorelei](https://open.spotify.com/artist/3whh4zpCGGs2fAhqeJ18qI) | [arde lento \(remixes\)](https://open.spotify.com/album/6cv8EMykDbV7tMt3B4ifh8) | 6:31 | 2022-04-15 | 2023-05-27 |
 | [diamantes ✧✧](https://open.spotify.com/track/02uy9ONTBAMXMisKRUeaoD) | [chicarica](https://open.spotify.com/artist/6FCUGgR9Bf7zx8q7Sog9dN) | [arde lento](https://open.spotify.com/album/63YKlDj4D6jtajVwKwoxJ8) | 3:39 | 2022-04-15 | 2022-12-10 |
-| [DIAS LLUVIOSOS](https://open.spotify.com/track/76FdJ7Kb3cNaXPoOAyW2Wi) | [Jas Marty](https://open.spotify.com/artist/5TEGj13rqwwEDuuCCECNWE), [Plastikboy](https://open.spotify.com/artist/3VN7GXEjDqW4IyEO3HgLYp) | [DIAS LLUVIOSOS](https://open.spotify.com/album/0LlsOHPgUsMadauJL0VALz) | 2:40 | 2026-08-21 |  |
+| [DIAS LLUVIOSOS](https://open.spotify.com/track/76FdJ7Kb3cNaXPoOAyW2Wi) | [Jas Marty](https://open.spotify.com/artist/5TEGj13rqwwEDuuCCECNWE), [Plastikboy](https://open.spotify.com/artist/3VN7GXEjDqW4IyEO3HgLYp) | [DIAS LLUVIOSOS](https://open.spotify.com/album/0LlsOHPgUsMadauJL0VALz) | 2:40 | 2026-08-21 | 2026-12-11 |
 | [Diferente](https://open.spotify.com/track/0SatCfjoecH19CeKlx1Qes) | [Dodo](https://open.spotify.com/artist/1CwQZInJ0vWCQYpbR9z1Iq) | [Baja Latencia](https://open.spotify.com/album/28IFWnJfsDOGfEjCzschO6) | 4:02 | 2026-11-20 |  |
 | [Diferente](https://open.spotify.com/track/5B9czb7Nibn6TP9sANx5xK) | [Planetario](https://open.spotify.com/artist/4KyZLSFxk5EZnqkceVEvga) | [IKARO](https://open.spotify.com/album/687jphzyNm4w2mjd2BASOk) | 6:03 | 2024-05-17 | 2024-12-07 |
 | [Dilema](https://open.spotify.com/track/7x9zDbwDr9jHzh5RwBhViJ) | [Eli](https://open.spotify.com/artist/5cUSmEvX8UAhepFmStBXc7), [Rulo](https://open.spotify.com/artist/1hESVb5p8cUHjbj9YzfklQ) | [Dilema](https://open.spotify.com/album/6wfLmxoovY4zVbuIEZBoFq) | 2:51 | 2023-08-04 | 2024-06-08 |
@@ -289,7 +290,7 @@
 | [La Mariposa](https://open.spotify.com/track/6fXVqKGofF0vvcj42VDt9T) | [Evelyn Cornejo](https://open.spotify.com/artist/3wV40S9AyTLTE2b0Tp0Yo6) | [La Mariposa](https://open.spotify.com/album/0xjaF0PClNPoGuHQGMMiUM) | 4:28 | 2022-07-22 | 2022-12-10 |
 | [La Mariposa](https://open.spotify.com/track/7rwX7XG5n6uZQJb56wi6Ps) | [Evelyn Cornejo](https://open.spotify.com/artist/3wV40S9AyTLTE2b0Tp0Yo6) | [La Mariposa](https://open.spotify.com/album/6z8h6Kt2P7N89CveweUf37) | 4:28 | 2022-04-15 | 2022-07-29 |
 | [La Mañana](https://open.spotify.com/track/0KIToCiD4bYgdz7nwJle93) | [Cristóbal Briceño](https://open.spotify.com/artist/0TE3FlkFJ5OgdyulXv99iX) | [La Mañana](https://open.spotify.com/album/17hJrkocBoKtoCCEHilJNk) | 4:38 | 2022-10-07 | 2023-01-28 |
-| [LA MENTIRA](https://open.spotify.com/track/6irIbX2RdQt8mJEEWPX7mE) | [Abrildefresa](https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk) | [LA MENTIRA](https://open.spotify.com/album/1vHufPTexEXLqq7eigg4ex) | 3:01 | 2026-09-25 |  |
+| [LA MENTIRA](https://open.spotify.com/track/6irIbX2RdQt8mJEEWPX7mE) | [Abrildefresa](https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk) | [LA MENTIRA](https://open.spotify.com/album/1vHufPTexEXLqq7eigg4ex) | 3:01 | 2026-09-25 | 2026-12-11 |
 | [la noche de ayer](https://open.spotify.com/track/7aSmfvPckOTRr0AJ3rmCCF) | [chicarica](https://open.spotify.com/artist/6FCUGgR9Bf7zx8q7Sog9dN) | [la noche de ayer](https://open.spotify.com/album/4e31Xo3NfTRxm9TdVgw4DR) | 4:15 | 2022-09-02 | 2023-01-28 |
 | [la paz](https://open.spotify.com/track/1ZJm8ES9wMWmb64oyZMHb5) | [gabriela arcos](https://open.spotify.com/artist/3SdRPRuSNLp9lj06iZuQlx), [Lorenzo](https://open.spotify.com/artist/1XwazivwhckyJVCfOZSKuX) | [¿nos veremos en diciembre?](https://open.spotify.com/album/0Za4wmkIP6VFTlE92ikh1F) | 3:12 | 2022-04-15 | 2022-10-15 |
 | [La Primera Luz](https://open.spotify.com/track/3NiBKMMrU7gyWMtuuGivZN) | [Camila Moreno](https://open.spotify.com/artist/0SJy1J0FgP21lbvGBMKT8H) | [La Primera Luz](https://open.spotify.com/album/2AxbnQKs5sRvx0xpYSBKNm) | 4:45 | 2025-07-02 | 2026-07-25 |
@@ -430,7 +431,7 @@
 | [Perros](https://open.spotify.com/track/43lemRdl8sjeCJv5MxsZLn) | [Nando García](https://open.spotify.com/artist/1sjAiXfRnlaJk1zNhmHSpf), [Chini.png](https://open.spotify.com/artist/2rV1GKAvHpXO40w4lLhplz) | [Lover Man](https://open.spotify.com/album/71iTpMHJIACtuz8z9u0teO) | 3:29 | 2026-07-24 |  |
 | [Persianas](https://open.spotify.com/track/35VJuVySMyCMg0sLijDMHx) | [Camila Bañados](https://open.spotify.com/artist/70PLmIOAULXzPlvKP8Zliq) | [Persianas](https://open.spotify.com/album/5YNLHu1dyy1a2zsWUoJg1i) | 3:07 | 2022-04-15 | 2022-07-17 |
 | [Petronila](https://open.spotify.com/track/3mBj9zNLz4AvSEIauquNt7) | [Belencha](https://open.spotify.com/artist/76nNpUoU7lXyRKmoAkKPTM), [Camila Moreno](https://open.spotify.com/artist/0SJy1J0FgP21lbvGBMKT8H) | [Petronila](https://open.spotify.com/album/6gyKGERNhWJWIL76C9VRq6) | 3:31 | 2022-04-15 | 2022-07-29 |
-| [Pichanga](https://open.spotify.com/track/5ViKYOAEJNFu63wda0BGsu) | [Angelo Pierattini](https://open.spotify.com/artist/4IyZZfTjtcbbJfe8gvN1Pf), [Estoy Bien](https://open.spotify.com/artist/3L2tBKYsn5RF3NM1NLQEda) | [Pichanga](https://open.spotify.com/album/2rLbN0B0Hsp4v7VxM7hgpb) | 2:33 | 2026-08-21 |  |
+| [Pichanga](https://open.spotify.com/track/5ViKYOAEJNFu63wda0BGsu) | [Angelo Pierattini](https://open.spotify.com/artist/4IyZZfTjtcbbJfe8gvN1Pf), [Estoy Bien](https://open.spotify.com/artist/3L2tBKYsn5RF3NM1NLQEda) | [Pichanga](https://open.spotify.com/album/2rLbN0B0Hsp4v7VxM7hgpb) | 2:33 | 2026-08-21 | 2026-12-11 |
 | [Pide un deseo ✩](https://open.spotify.com/track/5kNot3Gv6xhoSn8Ek7OkvA) | [Chini.png](https://open.spotify.com/artist/2rV1GKAvHpXO40w4lLhplz) | [Pide un deseo ✩](https://open.spotify.com/album/0rhlwixsHgSD2xJY493GaM) | 4:18 | 2025-07-02 | 2025-07-19 |
 | [Piedad](https://open.spotify.com/track/4vYFrN4yxgUF3mzccFYAIs) | [ataquemos](https://open.spotify.com/artist/3WMtbTa4xgtx9GJ9dPAJ7E) | [Avena](https://open.spotify.com/album/3y2tTCdRWCM3VqKQpKEsVt) | 2:20 | 2023-08-04 | 2024-06-08 |
 | [Piel](https://open.spotify.com/track/4AmhpqjEzqCVVUWuzyNf5l) | [De Mónaco](https://open.spotify.com/artist/67bpPvzKD2IiNBqcxBHAII) | [Piel](https://open.spotify.com/album/2LVCOZjkJAcFtfn7Iru7Ay) | 3:27 | 2022-04-15 | 2022-07-28 |
@@ -449,8 +450,10 @@
 | [Polvo](https://open.spotify.com/track/4p9iPAQ5q3twlJJ0x8HInz) | [Simón Campusano](https://open.spotify.com/artist/73jlslw4ZXYZ9kgh0kY2mU) | [Sobre habitar la depresión intermedia](https://open.spotify.com/album/3jF9U4Zd7HdiRyvYrpJvaC) | 3:42 | 2023-09-08 | 2024-06-08 |
 | [Por Esta Noche](https://open.spotify.com/track/4eKSEGX7T9HWN9zT9T5KpJ) | [Rou C](https://open.spotify.com/artist/2QDk2sxK8xHgNIIXNLgNZ9) | [\#777](https://open.spotify.com/album/3xc7k3yrB0A83b9tIP3PQ2) | 3:36 | 2022-05-13 | 2022-12-31 |
 | [Por Qué Me Tratas Tan Bien](https://open.spotify.com/track/4Uo5LSC0gjfu7EurU7gMHo) | [Angel Maulén](https://open.spotify.com/artist/4JwEtcpqvM9prTGz9Py1hh) | [El Pulso](https://open.spotify.com/album/3WTMigtRHTS0btKmQNNl7q) | 3:41 | 2022-08-12 | 2023-01-12 |
+| [Pornomiseria](https://open.spotify.com/track/1QQbPOSQeiBpH1vMtWH7Ey) | [Hesse Kassel](https://open.spotify.com/artist/5H88ECGf9hb6CqElLAKgld) | [Morir Saltando](https://open.spotify.com/album/4kjGLSRCXMMy6sCnz4bwpL) | 14:40 | 2026-12-11 |  |
 | [Precio y Detalles](https://open.spotify.com/track/6YHU8WZI7eaa1EicKKWX2j) | [Jorge Nada](https://open.spotify.com/artist/4BiY4IzRaBVTkCcdKtZmCZ) | [Mismas Viejas Costumbres](https://open.spotify.com/album/7jpQdWHHBjRWlya8DcYBWO) | 3:02 | 2022-04-15 | 2022-07-26 |
 | [Primera Fila](https://open.spotify.com/track/2L0596a5bepvjShPKuqYB0) | [Jorge Nada](https://open.spotify.com/artist/4BiY4IzRaBVTkCcdKtZmCZ) | [Primera Fila](https://open.spotify.com/album/2EHbgDYcIOZ1b9TwB04I32) | 3:42 | 2023-02-03 | 2023-04-11 |
+| [Prisión de carne](https://open.spotify.com/track/75g0k5RFQ9W8lSEhs7AbtP) | [Candelabro](https://open.spotify.com/artist/1vcHRdox9r4UWUTWLHZ7Au) | [Deseo, Carne y Voluntad](https://open.spotify.com/album/4XqjkJmo5IHFQEOm8PsGut) | 7:27 | 2026-12-11 |  |
 | [Prisma](https://open.spotify.com/track/3OrnisN6iubVnRmhNlmQ5g) | [Hausi Kuta](https://open.spotify.com/artist/5iVb4hi1IDpP6NKIKdEwpF), [Jo Aedo](https://open.spotify.com/artist/1Wg86Kw6IFZQJHtv0uuWWt) | [Prisma](https://open.spotify.com/album/43g4QrYuckeoF2NX1o6cr7) | 3:53 | 2023-04-28 | 2026-07-18 |
 | [Profundidad del Mar](https://open.spotify.com/track/6fM8NeVzpDJTl6AmMq28Nu) | [Fran Quintero](https://open.spotify.com/artist/2tb2LJzkF6LFQhQf43unP2) | [NAVEGANDO](https://open.spotify.com/album/6Ta9nz4E0FD8udyyCXz2KN) | 3:08 | 2022-06-10 | 2022-07-29 |
 | [Prohibido](https://open.spotify.com/track/7lxDfpa4rg908BuGv6sMQc) | [Futuralgia](https://open.spotify.com/artist/7E8546nHdwMid6Z7IUVHVW) | [Prohibido](https://open.spotify.com/album/4yC80pHcbHTa4FkPsyIxfu) | 3:31 | 2022-04-15 | 2022-07-27 |

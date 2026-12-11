@@ -388,7 +388,7 @@
       ],
       "date_added": "2025-06-29",
       "date_added_asterisk": false,
-      "date_removed": "2025-09-10",
+      "date_removed": null,
       "duration_ms": 231466,
       "name": "Good Time Charlie's Got The Blues",
       "url": "https://open.spotify.com/track/1LOFK4zdpDABD2mmT5wRKH"
@@ -568,10 +568,28 @@
       ],
       "date_added": "2025-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 285680,
       "name": "Hope That I\u2019m Enough",
       "url": "https://open.spotify.com/track/0UiRMlvrPJKKM4FCsoFDAf"
+    },
+    {
+      "album": {
+        "name": "Parker McCollum (The Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4WISa1TyvE8My12P4ie0Ql"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 285680,
+      "name": "Hope That I\u2019m Enough",
+      "url": "https://open.spotify.com/track/4zC4jrOWGePjo2CcZUGvCL"
     },
     {
       "album": {
@@ -752,7 +770,7 @@
       ],
       "date_added": "2025-08-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210053,
       "name": "Learn to Fly",
       "url": "https://open.spotify.com/track/0B2kWR9V7Z4JZOtXgWG8Qr"
@@ -998,6 +1016,24 @@
       "duration_ms": 311666,
       "name": "My Blue",
       "url": "https://open.spotify.com/track/18i60D5UgcVUjTPzZdQmPM"
+    },
+    {
+      "album": {
+        "name": "Parker McCollum",
+        "url": "https://open.spotify.com/album/0yqDWZNB69J3FYyQPgF4xA"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 382440,
+      "name": "My Worst Enemy",
+      "url": "https://open.spotify.com/track/3gOgwr98Q77o37zmf6H43i"
     },
     {
       "album": {
@@ -1454,7 +1490,7 @@
       ],
       "date_added": "2026-03-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220240,
       "name": "The One Before The One",
       "url": "https://open.spotify.com/track/4q0xcRhjaHS2xdOzyj1OnF"
@@ -1620,10 +1656,28 @@
       ],
       "date_added": "2025-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 259146,
       "name": "What Kinda Man",
       "url": "https://open.spotify.com/track/2uH74oFgwuk5x0DlD3EFJ1"
+    },
+    {
+      "album": {
+        "name": "Parker McCollum (The Deluxe Edition)",
+        "url": "https://open.spotify.com/album/4WISa1TyvE8My12P4ie0Ql"
+      },
+      "artists": [
+        {
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 259146,
+      "name": "What Kinda Man",
+      "url": "https://open.spotify.com/track/7a7XtoQTxPg4WmeLtZkZzm"
     },
     {
       "album": {

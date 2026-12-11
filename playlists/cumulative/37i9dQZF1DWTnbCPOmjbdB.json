@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Najlepsze polskie piosenki na czasie. Cover: Oskar Cyms",
+  "description": "Najlepsze polskie piosenki na czasie. Cover: Dawid Podsiad\u0142o",
   "name": "Polskie hity",
   "tracks": [
     {
@@ -884,7 +884,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151034,
       "name": "Baddie",
       "url": "https://open.spotify.com/track/7LFxKOiVcfSpDJFhJhTnwy"
@@ -1386,6 +1386,24 @@
       "duration_ms": 224594,
       "name": "BIA\u0141Y BEZ",
       "url": "https://open.spotify.com/track/5y2S26rk7wsJffWji7MUIp"
+    },
+    {
+      "album": {
+        "name": "KOOM cz I",
+        "url": "https://open.spotify.com/album/5yA0XnRdCCVTBVqWUfxbGx"
+      },
+      "artists": [
+        {
+          "name": "Tymek",
+          "url": "https://open.spotify.com/artist/1silJqJQfrrZNFvWWjAyhh"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160000,
+      "name": "BIA\u0141Y WELON",
+      "url": "https://open.spotify.com/track/2g0xV50blLRvxtf0rvqFWc"
     },
     {
       "album": {
@@ -4032,6 +4050,28 @@
       "duration_ms": 148841,
       "name": "Dla Ciebie",
       "url": "https://open.spotify.com/track/1LEFibFclLPy5pFs3WYL3y"
+    },
+    {
+      "album": {
+        "name": "Dla Fabu\u0142y",
+        "url": "https://open.spotify.com/album/0h5mSYrYaCS3FmymKmU0YQ"
+      },
+      "artists": [
+        {
+          "name": "LALE",
+          "url": "https://open.spotify.com/artist/1BaXV5IqUHk4V3QkLsSN05"
+        },
+        {
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155884,
+      "name": "Dla Fabu\u0142y",
+      "url": "https://open.spotify.com/track/0bASPIHRd0N4HLVEK3z3pi"
     },
     {
       "album": {
@@ -10204,7 +10244,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 166730,
       "name": "Mirafiori",
       "url": "https://open.spotify.com/track/27GxphRF6H3OJOFy5WSLBi"
@@ -10708,7 +10748,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 212621,
       "name": "Mo\u017cna oddycha\u0107 pod wod\u0105",
       "url": "https://open.spotify.com/track/4sSZcoPhyj4nN7108NM7UN"
@@ -13011,6 +13051,28 @@
     },
     {
       "album": {
+        "name": "Noc w \u015brodku dnia",
+        "url": "https://open.spotify.com/album/2nCMVobKuAZexYPnMe3cKs"
+      },
+      "artists": [
+        {
+          "name": "Jarek Weber",
+          "url": "https://open.spotify.com/artist/5y9kj3HeMbO7ga33FrQ2et"
+        },
+        {
+          "name": "The Voice of Poland",
+          "url": "https://open.spotify.com/artist/0tu7LpFeEMuCPewcudUKG4"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131189,
+      "name": "Noc w \u015brodku dnia",
+      "url": "https://open.spotify.com/track/56yl0CCkjI4j0M2TX0GzYY"
+    },
+    {
+      "album": {
         "name": "non stop",
         "url": "https://open.spotify.com/album/50fb1YtGDYx9Ak0VG6Bm6R"
       },
@@ -14881,6 +14943,24 @@
     },
     {
       "album": {
+        "name": "Polonia",
+        "url": "https://open.spotify.com/album/4wJoLRSI2kW9Mbgefzt1sL"
+      },
+      "artists": [
+        {
+          "name": "Vito Bambino",
+          "url": "https://open.spotify.com/artist/5XGkLMcwitYFdwroktQs7o"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252239,
+      "name": "Polonia",
+      "url": "https://open.spotify.com/track/1ovYVua22avUxgr7V10iyD"
+    },
+    {
+      "album": {
         "name": "POLSKA GUROM",
         "url": "https://open.spotify.com/album/1zDVxo6uEpzMMakY1cDsmH"
       },
@@ -15938,7 +16018,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185142,
       "name": "razy dwa (UNICEF Polska: Choose the Future for Children 2027)",
       "url": "https://open.spotify.com/track/6L4YaRFYMoEq4O5Rb0pvr2"
@@ -18202,7 +18282,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191035,
       "name": "Tatua\u017ce",
       "url": "https://open.spotify.com/track/6K8fFCTdhgDm1tpSYGLT0V"
@@ -18388,7 +18468,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171000,
       "name": "Tego typu",
       "url": "https://open.spotify.com/track/3QrTNMNIxbd4pp6iiCwqyQ"
@@ -19314,6 +19394,24 @@
       "duration_ms": 187953,
       "name": "Tylko noc (feat. Ania D\u0105browska)",
       "url": "https://open.spotify.com/track/1U53LQBf7VqYGUe67eeV8V"
+    },
+    {
+      "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200600,
+      "name": "tylko to, co znasz",
+      "url": "https://open.spotify.com/track/2Ib8mWRnIBGEKq6qVQS1Kz"
     },
     {
       "album": {
@@ -20596,6 +20694,24 @@
       "duration_ms": 168808,
       "name": "Wstyd",
       "url": "https://open.spotify.com/track/2Chdd0ANMHjBipyCkE5nWR"
+    },
+    {
+      "album": {
+        "name": "Wstyd",
+        "url": "https://open.spotify.com/album/7Fs7hjoEFWmLaSqfemFRGf"
+      },
+      "artists": [
+        {
+          "name": "Sandra Reizer",
+          "url": "https://open.spotify.com/artist/0yTmOzQtdJ0sRxikIoMpug"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200744,
+      "name": "Wstyd",
+      "url": "https://open.spotify.com/track/73CcaTt22wXawN59Zr9Kcy"
     },
     {
       "album": {

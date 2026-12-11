@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBKF9yWSvWR.md) - [plain]
 
 > Wekelijkse update met de beste Indie releases\. Cover: Lumï
 
-[Spotify](https://open.spotify.com/user/spotify) - 103,809 likes - 105 songs - 6 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 103,814 likes - 105 songs - 6 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -114,4 +114,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbBKF9yWSvWR.md) - [plain]
 | 104 | [The Better Life](https://open.spotify.com/track/3aqhWlFrwzWbdifUKTfM0x) | [Giant Rooks](https://open.spotify.com/artist/5wD0owYApRtYmjPWavWKvb) | [The Better Life](https://open.spotify.com/album/0cYi2gKf1KHy9cSUuE5QrX) | 4:29 |
 | 105 | [Gabriel](https://open.spotify.com/track/3clpq7tgqi0jcvg16K3c0V) | [Worldpeace DMT](https://open.spotify.com/artist/48Nf4afKn9nV8OqgnTP7dV) | [Gabriel](https://open.spotify.com/album/2trgK2jomllLUNEY3bnaYt) | 2:57 |
 
-Snapshot ID: `AAAAAItqElgxm7qpmCWFAZCVGuD39WO7`
+Snapshot ID: `AAAAADSxVqAKxq0OvfXGz/+CFW157SIY`

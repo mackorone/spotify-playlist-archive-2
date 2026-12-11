@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-10-18",
-  "description": "The best in South African and international R&B. Cover: Becca Hatch",
+  "description": "The best in South African and international R&B. Cover: IkeN",
   "name": "R&Beats",
   "tracks": [
     {
@@ -104,6 +104,32 @@
       "duration_ms": 154705,
       "name": "2FRESH",
       "url": "https://open.spotify.com/track/0UBGGJAUGlzl7nQ3DIUbnm"
+    },
+    {
+      "album": {
+        "name": "just 4 now",
+        "url": "https://open.spotify.com/album/6B8RPWI2jod8ECSohzkLFX"
+      },
+      "artists": [
+        {
+          "name": "j4n",
+          "url": "https://open.spotify.com/artist/42Ngq4C8jf2eU4WbJQxRDv"
+        },
+        {
+          "name": "Ndabo Zulu",
+          "url": "https://open.spotify.com/artist/2y5IQvsu5Q78XVuCREkQ33"
+        },
+        {
+          "name": "Mia",
+          "url": "https://open.spotify.com/artist/7z2DaVmImfzaRsnSJow820"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202222,
+      "name": "2nite (feat. Mia)",
+      "url": "https://open.spotify.com/track/10UNrmWBuYfY1zC8KcRtdu"
     },
     {
       "album": {
@@ -2114,7 +2140,7 @@
       ],
       "date_added": "2026-08-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220235,
       "name": "Circles",
       "url": "https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf"
@@ -2262,6 +2288,24 @@
       "duration_ms": 148163,
       "name": "Colours",
       "url": "https://open.spotify.com/track/5gD66CA3zM0JzVnnH0E8o9"
+    },
+    {
+      "album": {
+        "name": "Come Back",
+        "url": "https://open.spotify.com/album/6Gm50nebSIF4n16ya3wY6n"
+      },
+      "artists": [
+        {
+          "name": "siinaye",
+          "url": "https://open.spotify.com/artist/4iCyRYyLMg9tzqpWRFbQhm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189913,
+      "name": "Come Back",
+      "url": "https://open.spotify.com/track/2zVCEUwHC3hdjLFlkBtQbN"
     },
     {
       "album": {
@@ -5212,7 +5256,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187226,
       "name": "Here They Come II",
       "url": "https://open.spotify.com/track/6UKlx3FPcxDujf4r3MI4hT"
@@ -6088,7 +6132,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 211764,
       "name": "Intertwined",
       "url": "https://open.spotify.com/track/46jLzeCoS4lgVRQjdrRCI8"
@@ -6709,6 +6753,28 @@
     },
     {
       "album": {
+        "name": "JUNGLE",
+        "url": "https://open.spotify.com/album/1VCNqOZy82gMrqg4o9jd3B"
+      },
+      "artists": [
+        {
+          "name": "Chipego",
+          "url": "https://open.spotify.com/artist/6560RgzahjBUplHfzm454m"
+        },
+        {
+          "name": "Rochelle Daphne",
+          "url": "https://open.spotify.com/artist/1UZYi38VuMRLjwl4ryPKCU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163563,
+      "name": "JUNGLE",
+      "url": "https://open.spotify.com/track/4JWrhariNV1sCwDW0ZABYm"
+    },
+    {
+      "album": {
         "name": "Just The Start",
         "url": "https://open.spotify.com/album/6CPhshx8dpeoUO3BZXImCx"
       },
@@ -7090,7 +7156,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 164283,
       "name": "lonely (feat. L.A.X)",
       "url": "https://open.spotify.com/track/6Z8yIcTfNO3cxhGoCZhWXo"
@@ -7564,7 +7630,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 194000,
       "name": "Make It Right",
       "url": "https://open.spotify.com/track/3uWZInj0LhM1SKBcL25HE2"
@@ -8158,6 +8224,24 @@
       "duration_ms": 140307,
       "name": "MORE",
       "url": "https://open.spotify.com/track/56Oe9EY7yofIzej5nin0qa"
+    },
+    {
+      "album": {
+        "name": "One Must Imagine Sisyphus Happy",
+        "url": "https://open.spotify.com/album/3iu0SMm8SQHLfPlAkhyin3"
+      },
+      "artists": [
+        {
+          "name": "IkeN",
+          "url": "https://open.spotify.com/artist/7CaVQkC4udPIDQmSUrr4t0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273861,
+      "name": "More Than Enough",
+      "url": "https://open.spotify.com/track/7KP6EQxqEGB7mPCxjc2wZK"
     },
     {
       "album": {
@@ -9572,6 +9656,36 @@
       "duration_ms": 209550,
       "name": "Pot of Gold",
       "url": "https://open.spotify.com/track/5k6wuWfwLk7ok1uA8uDteR"
+    },
+    {
+      "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "Ryan Fidelis",
+          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
+        },
+        {
+          "name": "Paulo DK",
+          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177600,
+      "name": "Pra Qu\u00ea?",
+      "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
     },
     {
       "album": {

@@ -1,13 +1,33 @@
 {
   "description": "Club tracks and dancefloor essentials. The best floor fillers. Change your living room to a nightclub with these tracks!",
-  "num_followers": 4151,
+  "num_followers": 4150,
   "original_name": "Tech House & Clubbing 2026",
   "owner": {
     "name": "Spinnin\u2019 Records",
     "url": "https://open.spotify.com/user/spinninrecordsofficial"
   },
-  "snapshot_id": "AAASP8wt9hhIKTIWtL/YS12qkFV5T/NH",
+  "snapshot_id": "AAASQYL1atx+Q6YxiHkBBA8YgZYI1UlP",
   "tracks": [
+    {
+      "added_at": "2026-12-10 23:25:50",
+      "album": {
+        "name": "Time",
+        "url": "https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy"
+      },
+      "artists": [
+        {
+          "name": "Alok",
+          "url": "https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W"
+        },
+        {
+          "name": "Massano",
+          "url": "https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ"
+        }
+      ],
+      "duration_ms": 172615,
+      "name": "Time",
+      "url": "https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH"
+    },
     {
       "added_at": "2026-11-26 23:00:57",
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "House music lives here. United under one roof, featuring Jackie Hollander",
-  "num_followers": 2043214,
+  "num_followers": 2043701,
   "original_name": "Housewerk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAALWIcWQo+6N7YLo+BF6F6u+U2Rv1",
+  "snapshot_id": "AAAAAAWvnwy0Y7LrvJod9hYWbbQ+c0cb",
   "tracks": [
     {
       "added_at": "2026-12-04 05:00:18",
@@ -45,6 +45,26 @@
       "url": "https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2"
     },
     {
+      "added_at": "2026-12-11 05:00:40",
+      "album": {
+        "name": "Heaven Knows",
+        "url": "https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB"
+      },
+      "artists": [
+        {
+          "name": "X CLUB.",
+          "url": "https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ"
+        },
+        {
+          "name": "KETTAMA",
+          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
+        }
+      ],
+      "duration_ms": 238782,
+      "name": "Heaven Knows",
+      "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
+    },
+    {
       "added_at": "2026-12-04 05:00:18",
       "album": {
         "name": "Addicted",
@@ -63,6 +83,30 @@
       "duration_ms": 218798,
       "name": "Addicted",
       "url": "https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao"
+    },
+    {
+      "added_at": "2026-12-11 05:00:40",
+      "album": {
+        "name": "Peach",
+        "url": "https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw"
+      },
+      "artists": [
+        {
+          "name": "Vintage Culture",
+          "url": "https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts"
+        },
+        {
+          "name": "Nariman",
+          "url": "https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va"
+        },
+        {
+          "name": "SOLIN",
+          "url": "https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i"
+        }
+      ],
+      "duration_ms": 210235,
+      "name": "Peach",
+      "url": "https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -105,6 +149,22 @@
       "url": "https://open.spotify.com/track/0oNFElL1WTNy1mDxYGrFBf"
     },
     {
+      "added_at": "2026-12-11 05:00:40",
+      "album": {
+        "name": "Shapeshifter",
+        "url": "https://open.spotify.com/album/0d4wVLAwbMe9wzlEUoIYS5"
+      },
+      "artists": [
+        {
+          "name": "Jamie Jones",
+          "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji"
+        }
+      ],
+      "duration_ms": 202913,
+      "name": "Shapeshifter",
+      "url": "https://open.spotify.com/track/1pWa9vFydMlrC1xb5MiVpA"
+    },
+    {
       "added_at": "2026-11-27 05:00:39",
       "album": {
         "name": "WORLDWIDE",
@@ -119,6 +179,22 @@
       "duration_ms": 237151,
       "name": "WORLDWIDE",
       "url": "https://open.spotify.com/track/1KM2SquQT02mMqDKNwVieX"
+    },
+    {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "Kinda Like That",
+        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
+      },
+      "artists": [
+        {
+          "name": "Emily Nash",
+          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "Move",
+      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {
       "added_at": "2026-11-20 05:01:21",
@@ -139,6 +215,22 @@
       "duration_ms": 191292,
       "name": "Be Free",
       "url": "https://open.spotify.com/track/2nffh9MtxLFN81121DFLbC"
+    },
+    {
+      "added_at": "2026-12-11 05:00:40",
+      "album": {
+        "name": "Love Thang",
+        "url": "https://open.spotify.com/album/4GaCCiws66juGaSsnlLuE3"
+      },
+      "artists": [
+        {
+          "name": "J. Worra",
+          "url": "https://open.spotify.com/artist/4q0N3EI67tVnAeeaXbNQIj"
+        }
+      ],
+      "duration_ms": 193920,
+      "name": "Love Thang",
+      "url": "https://open.spotify.com/track/4tf6rdbBKhZSYSxNrPO9DV"
     },
     {
       "added_at": "2026-11-27 05:00:39",
@@ -163,26 +255,6 @@
       "duration_ms": 323402,
       "name": "Don't Play Around (from GTAVI: The Album)",
       "url": "https://open.spotify.com/track/1H8KYXECpmJPpt01Nb97h9"
-    },
-    {
-      "added_at": "2026-11-13 05:01:08",
-      "album": {
-        "name": "Can't Get Over",
-        "url": "https://open.spotify.com/album/2wmQ8zQbnejD4r1P58KYFw"
-      },
-      "artists": [
-        {
-          "name": "Gorgon City",
-          "url": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx"
-        },
-        {
-          "name": "Innellea",
-          "url": "https://open.spotify.com/artist/71rqI5HtraA3qXBwatyG6e"
-        }
-      ],
-      "duration_ms": 245273,
-      "name": "Can't Get Over",
-      "url": "https://open.spotify.com/track/13NMHfhVjL071WzEXFdLF9"
     },
     {
       "added_at": "2026-11-27 05:00:39",
@@ -237,10 +309,10 @@
       "url": "https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9"
     },
     {
-      "added_at": "2026-11-27 05:00:39",
+      "added_at": "2026-12-11 05:00:40",
       "album": {
-        "name": "4 THA STREETS",
-        "url": "https://open.spotify.com/album/6jVFuk7QXT01JaCeuqhBo6"
+        "name": "Money Dance (feat. UNIIQU3)",
+        "url": "https://open.spotify.com/album/2c53aXq90kIEFoNeEYjRI2"
       },
       "artists": [
         {
@@ -248,13 +320,21 @@
           "url": "https://open.spotify.com/artist/4770WxUOyJMOJ1CHiZi2d6"
         },
         {
-          "name": "Tristan Henry",
-          "url": "https://open.spotify.com/artist/6UyRsPqWooGjDexC857b1T"
+          "name": "Will Sass",
+          "url": "https://open.spotify.com/artist/1yCIbpGEKpVs3fZbGItAXc"
+        },
+        {
+          "name": "Benni Ola",
+          "url": "https://open.spotify.com/artist/4q90901wzb3GPqUBKuhoRg"
+        },
+        {
+          "name": "UNIIQU3",
+          "url": "https://open.spotify.com/artist/5aR8qSaApKChlZvzB0Jfpx"
         }
       ],
-      "duration_ms": 148181,
-      "name": "4 THA STREETS",
-      "url": "https://open.spotify.com/track/4lYjiK7IY7vIK34Ps4qM9p"
+      "duration_ms": 166832,
+      "name": "Money Dance (feat. UNIIQU3)",
+      "url": "https://open.spotify.com/track/5j5eGjuNxNPqMNwaMTeRaV"
     },
     {
       "added_at": "2026-10-30 04:00:59",
@@ -305,6 +385,26 @@
       "url": "https://open.spotify.com/track/6i0mauyUtfJ6Wb3QLVxKc6"
     },
     {
+      "added_at": "2026-12-04 05:00:18",
+      "album": {
+        "name": "TOOLS 4 HARDWORKS 010",
+        "url": "https://open.spotify.com/album/3HvUe0WT21hHApDxHHZVgV"
+      },
+      "artists": [
+        {
+          "name": "Beltran",
+          "url": "https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP"
+        },
+        {
+          "name": "Simas",
+          "url": "https://open.spotify.com/artist/6oSvQR9kDo5qO1BNGQ4PeS"
+        }
+      ],
+      "duration_ms": 275018,
+      "name": "Campo Belo",
+      "url": "https://open.spotify.com/track/4ByEBNYNkpg8ZfdmAgEE2q"
+    },
+    {
       "added_at": "2026-11-27 05:00:39",
       "album": {
         "name": "More Than A Friend",
@@ -345,6 +445,22 @@
       "url": "https://open.spotify.com/track/5sY6CA4GjcJrxnWctkE5Ls"
     },
     {
+      "added_at": "2026-12-11 05:00:40",
+      "album": {
+        "name": "Bass Diva",
+        "url": "https://open.spotify.com/album/0OirhBtKvl4ysFXqWOxsNV"
+      },
+      "artists": [
+        {
+          "name": "Dale Howard",
+          "url": "https://open.spotify.com/artist/0SnbG2YfyykWmnsXwBXonJ"
+        }
+      ],
+      "duration_ms": 165241,
+      "name": "Bass Diva",
+      "url": "https://open.spotify.com/track/2KkZ6gW5NIjc7GRgxtX010"
+    },
+    {
       "added_at": "2026-11-13 05:01:08",
       "album": {
         "name": "Last All Night",
@@ -381,24 +497,24 @@
       "url": "https://open.spotify.com/track/4ZdblLSO4Bny0JbLHxdDDU"
     },
     {
-      "added_at": "2026-12-04 05:00:18",
+      "added_at": "2026-11-13 05:01:08",
       "album": {
-        "name": "TOOLS 4 HARDWORKS 010",
-        "url": "https://open.spotify.com/album/3HvUe0WT21hHApDxHHZVgV"
+        "name": "Can't Get Over",
+        "url": "https://open.spotify.com/album/2wmQ8zQbnejD4r1P58KYFw"
       },
       "artists": [
         {
-          "name": "Beltran",
-          "url": "https://open.spotify.com/artist/1jgSqmZTBltb5O2L7ErmEP"
+          "name": "Gorgon City",
+          "url": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx"
         },
         {
-          "name": "Simas",
-          "url": "https://open.spotify.com/artist/6oSvQR9kDo5qO1BNGQ4PeS"
+          "name": "Innellea",
+          "url": "https://open.spotify.com/artist/71rqI5HtraA3qXBwatyG6e"
         }
       ],
-      "duration_ms": 275018,
-      "name": "Campo Belo",
-      "url": "https://open.spotify.com/track/4ByEBNYNkpg8ZfdmAgEE2q"
+      "duration_ms": 245273,
+      "name": "Can't Get Over",
+      "url": "https://open.spotify.com/track/13NMHfhVjL071WzEXFdLF9"
     },
     {
       "added_at": "2026-11-06 10:45:35",
@@ -471,6 +587,26 @@
       "duration_ms": 164322,
       "name": "Paradise",
       "url": "https://open.spotify.com/track/4TCzyYDyqYbLlNC1Z8Ewiu"
+    },
+    {
+      "added_at": "2026-12-11 05:00:40",
+      "album": {
+        "name": "No Deep",
+        "url": "https://open.spotify.com/album/6N2aAFkCAkeZ46GBfKAkcd"
+      },
+      "artists": [
+        {
+          "name": "Wax Motif",
+          "url": "https://open.spotify.com/artist/7zm3aSdmGiOkTt0aZFSO8R"
+        },
+        {
+          "name": "VOLAC",
+          "url": "https://open.spotify.com/artist/4Nl6PVYLwbCFfr3UqQlFtE"
+        }
+      ],
+      "duration_ms": 181846,
+      "name": "No Deep",
+      "url": "https://open.spotify.com/track/6fDxzLrw4kHW4EwTD6MK11"
     },
     {
       "added_at": "2026-11-27 05:00:39",
@@ -583,22 +719,6 @@
       "duration_ms": 187500,
       "name": "Trippin' In The 16th",
       "url": "https://open.spotify.com/track/0PT6lC09Xyte5Ljp8sNhyR"
-    },
-    {
-      "added_at": "2026-12-04 05:00:18",
-      "album": {
-        "name": "Kinda Like That",
-        "url": "https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX"
-      },
-      "artists": [
-        {
-          "name": "Emily Nash",
-          "url": "https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "Move",
-      "url": "https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -1087,26 +1207,6 @@
     {
       "added_at": "2026-10-16 04:00:40",
       "album": {
-        "name": "Control",
-        "url": "https://open.spotify.com/album/7AraxEpTZr2hPUt04PR48N"
-      },
-      "artists": [
-        {
-          "name": "Joseph Capriati",
-          "url": "https://open.spotify.com/artist/7onsqSWPufMm5ZnUCECDpf"
-        },
-        {
-          "name": "GENNARO",
-          "url": "https://open.spotify.com/artist/0UVthdD1eqqsoNLX9ek4Xb"
-        }
-      ],
-      "duration_ms": 161250,
-      "name": "Control",
-      "url": "https://open.spotify.com/track/4LYES3lEMg5hwWNXFfqOad"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
         "name": "Neckwear",
         "url": "https://open.spotify.com/album/7nneCCvtN7wV29VarPwRAQ"
       },
@@ -1215,26 +1315,6 @@
     {
       "added_at": "2026-10-16 04:00:40",
       "album": {
-        "name": "HARD TO EXPLAIN EP",
-        "url": "https://open.spotify.com/album/4IWMufoTMVJaXDyDOjt7Mn"
-      },
-      "artists": [
-        {
-          "name": "Matroda",
-          "url": "https://open.spotify.com/artist/45lcbTsX07JWzmTIjcdyBz"
-        },
-        {
-          "name": "Sudakov",
-          "url": "https://open.spotify.com/artist/6JqpWUuIGGEIlL6ne3HPSy"
-        }
-      ],
-      "duration_ms": 166874,
-      "name": "Nights With You",
-      "url": "https://open.spotify.com/track/6yjCdUN6liRv4rmIEnaojj"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
         "name": "Slow Down",
         "url": "https://open.spotify.com/album/7eml0DftPJ6T7Qb0K95Xw2"
       },
@@ -1295,26 +1375,6 @@
       "duration_ms": 217785,
       "name": "When I Close My Eyes",
       "url": "https://open.spotify.com/track/42QL6i4dMwfWG8xqah8KkE"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Music Don't Stop",
-        "url": "https://open.spotify.com/album/4sFGrLwLDtaAYyST7IJqLu"
-      },
-      "artists": [
-        {
-          "name": "J. Worra",
-          "url": "https://open.spotify.com/artist/4q0N3EI67tVnAeeaXbNQIj"
-        },
-        {
-          "name": "Bipolar Sunshine",
-          "url": "https://open.spotify.com/artist/0CjWKoS55T7DOt0HJuwF1H"
-        }
-      ],
-      "duration_ms": 215500,
-      "name": "Music Don't Stop",
-      "url": "https://open.spotify.com/track/0KcEUsbDhld6ZFK2eYOVtG"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -1535,50 +1595,6 @@
     {
       "added_at": "2026-10-16 04:00:40",
       "album": {
-        "name": "Beautiful Times",
-        "url": "https://open.spotify.com/album/0mY4P5lgbD5r98U3iFSBxn"
-      },
-      "artists": [
-        {
-          "name": "Claptone",
-          "url": "https://open.spotify.com/artist/4mncDFjVLUa3s025Tct3Ry"
-        },
-        {
-          "name": "MIRAMAR",
-          "url": "https://open.spotify.com/artist/1cdAAVlSzE9pXHJQHDv2AK"
-        },
-        {
-          "name": "Kurtis Wells",
-          "url": "https://open.spotify.com/artist/2HOnhVnbETGW5Q9TVdZm0S"
-        }
-      ],
-      "duration_ms": 173498,
-      "name": "Beautiful Times",
-      "url": "https://open.spotify.com/track/50pR4Bbl07sXiKHtaTJA9h"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Ask Me Tomorrow",
-        "url": "https://open.spotify.com/album/70MHD4LFrK6yOsniB1OSsz"
-      },
-      "artists": [
-        {
-          "name": "Kyle Watson",
-          "url": "https://open.spotify.com/artist/7LJSAfWhO7jhjnewy6pKyZ"
-        },
-        {
-          "name": "Walker & Royce",
-          "url": "https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV"
-        }
-      ],
-      "duration_ms": 174390,
-      "name": "Losing Focus",
-      "url": "https://open.spotify.com/track/1S6zM3qxtd1OFNXwvWLFdq"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
         "name": "In The Zone",
         "url": "https://open.spotify.com/album/0okpe8lwtGjEk7RMjm0dZE"
       },
@@ -1627,30 +1643,6 @@
       "duration_ms": 152343,
       "name": "Never Stop",
       "url": "https://open.spotify.com/track/6UOHcOQSNBGCoHqfALH9lG"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Good Measure (I Like It)",
-        "url": "https://open.spotify.com/album/0LwuDADxTSzt0ZGx8VYv9e"
-      },
-      "artists": [
-        {
-          "name": "HoneyLuv",
-          "url": "https://open.spotify.com/artist/1sl3gVNz3Nxd4poA8f76sl"
-        },
-        {
-          "name": "Gavin Turek",
-          "url": "https://open.spotify.com/artist/17czHqI0Lwj2V3htvm8afG"
-        },
-        {
-          "name": "Cor.Ece",
-          "url": "https://open.spotify.com/artist/7kBeFHrKwVJsFTP5wpRYEv"
-        }
-      ],
-      "duration_ms": 188976,
-      "name": "Good Measure (I Like It)",
-      "url": "https://open.spotify.com/track/54TBRKz1k1CfGTYvxCREWw"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -1727,26 +1719,6 @@
     {
       "added_at": "2026-10-16 04:00:40",
       "album": {
-        "name": "Back To Funk",
-        "url": "https://open.spotify.com/album/5pELdg3Dntw5icXk1N7QiN"
-      },
-      "artists": [
-        {
-          "name": "Bushbaby",
-          "url": "https://open.spotify.com/artist/6YYg4TQoF8cp50IuM2vU4C"
-        },
-        {
-          "name": "Danny P",
-          "url": "https://open.spotify.com/artist/6RImhfdBSbW7mioCBKmQOd"
-        }
-      ],
-      "duration_ms": 219111,
-      "name": "Back To Funk",
-      "url": "https://open.spotify.com/track/673evkde3J0TA7JxdCClDd"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
         "name": "Legacy (Assanssan)",
         "url": "https://open.spotify.com/album/0pMsmJy7aupQNtWicJZGUV"
       },
@@ -1759,22 +1731,6 @@
       "duration_ms": 209765,
       "name": "Legacy (Assanssan)",
       "url": "https://open.spotify.com/track/2i1aetB4r2OfsJ73ZC86dh"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "The Arrival",
-        "url": "https://open.spotify.com/album/1sHYTZjj6zi02moVuuJkwl"
-      },
-      "artists": [
-        {
-          "name": "KDAY",
-          "url": "https://open.spotify.com/artist/1KKKcBrYzcNamS31OMPGFC"
-        }
-      ],
-      "duration_ms": 211363,
-      "name": "As You Are",
-      "url": "https://open.spotify.com/track/0tGhQm627q0UTFXCwkgrJg"
     },
     {
       "added_at": "2026-10-16 04:00:40",
@@ -1847,38 +1803,6 @@
       "duration_ms": 175750,
       "name": "My Life Is A Disco (In The Mix)",
       "url": "https://open.spotify.com/track/4QNEi4zAOm0FwfwJXLgp7s"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Work It",
-        "url": "https://open.spotify.com/album/26EnkGvk5z5hqA3RE9QQJr"
-      },
-      "artists": [
-        {
-          "name": "SEBS",
-          "url": "https://open.spotify.com/artist/1IiulXLg9QcKr5GIwoEAnv"
-        }
-      ],
-      "duration_ms": 158769,
-      "name": "Work It",
-      "url": "https://open.spotify.com/track/3xcgtqFTfz0KX3JiOvooJM"
-    },
-    {
-      "added_at": "2026-10-16 04:00:40",
-      "album": {
-        "name": "Sassy",
-        "url": "https://open.spotify.com/album/4WS9pJ9OgY1DGamXbo7grr"
-      },
-      "artists": [
-        {
-          "name": "Samantha Loveridge",
-          "url": "https://open.spotify.com/artist/4j9yrmRQGfRicLiUdcvPjt"
-        }
-      ],
-      "duration_ms": 186993,
-      "name": "Sassy",
-      "url": "https://open.spotify.com/track/6yDz1uegyUcVxwrcLUo1Ke"
     },
     {
       "added_at": "2026-10-16 04:00:40",

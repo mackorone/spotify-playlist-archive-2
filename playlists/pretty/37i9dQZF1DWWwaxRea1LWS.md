@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWwaxRea1LWS.md) - [plain]
 
 > \#SpotifyTBT is gearing up for the Holidays with these 90s seasonal favorites\. Cover: Mariah Carey
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,251,375 likes - 40 songs - 2 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,251,366 likes - 40 songs - 2 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWwaxRea1LWS.md) - [plain]
 | 39 | [O Holy Night](https://open.spotify.com/track/5547x0ZawobhfSeh2QKAca) | [Céline Dion](https://open.spotify.com/artist/4S9EykWXhStSc15wEx8QFK) | [These are Special Times](https://open.spotify.com/album/5k27z7TrQn2O0mKMoiwHzN) | 5:20 |
 | 40 | [This Christmas](https://open.spotify.com/track/7DCYLcsu8YCBhT4MdGTIZJ) | [Jagged Edge](https://open.spotify.com/artist/7Aq8lpLMSt1Zxu56pe9bmp) | [Christmas Soul](https://open.spotify.com/album/7GCWjPWcrTzZVaX6f6sabs) | 5:06 |
 
-Snapshot ID: `AAAAAFSyug2qgNEVfnUUmhI4IJfm6a/R`
+Snapshot ID: `AAAAAIXss0QRF82b3gbBIRfVa7C71fuH`

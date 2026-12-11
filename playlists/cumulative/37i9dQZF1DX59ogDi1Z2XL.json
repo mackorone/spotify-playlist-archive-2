@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-10",
-  "description": "The coldest sounds in hip-hop, coming out of Canada. Cover: Devont\u00e9e",
+  "description": "The coldest sounds in hip-hop, coming out of Canada. Cover: AR Paisley & Jay Trak",
   "name": "Northern Bars",
   "tracks": [
     {
@@ -1150,7 +1150,7 @@
       ],
       "date_added": "2025-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 110526,
       "name": "5k for the Draco",
       "url": "https://open.spotify.com/track/2ynkjghe47nb0fQvAgEvBI"
@@ -4718,6 +4718,24 @@
     {
       "album": {
         "name": "4 For 4",
+        "url": "https://open.spotify.com/album/3cGcJX73Z2x7ck7GKMGoNz"
+      },
+      "artists": [
+        {
+          "name": "JD Era",
+          "url": "https://open.spotify.com/artist/3dUYZBl2y8BsN6PSH9x8Kv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184139,
+      "name": "Be A Boss",
+      "url": "https://open.spotify.com/track/3BSuLkMuxlRhUH5kHi9Sjs"
+    },
+    {
+      "album": {
+        "name": "4 For 4",
         "url": "https://open.spotify.com/album/2GyehUATJb02GBfdtN0RoR"
       },
       "artists": [
@@ -4728,7 +4746,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184139,
       "name": "Be A Boss",
       "url": "https://open.spotify.com/track/5lk1nMLPJpge6oIMS2OXHV"
@@ -5002,6 +5020,24 @@
       "duration_ms": 124426,
       "name": "Beat It",
       "url": "https://open.spotify.com/track/048f0MCTAJd5I0X7Xc4DSb"
+    },
+    {
+      "album": {
+        "name": "Beautiful Girls",
+        "url": "https://open.spotify.com/album/0wER92lZQGd3Y0YSB3Zjac"
+      },
+      "artists": [
+        {
+          "name": "Yung Tory",
+          "url": "https://open.spotify.com/artist/392I9I5QMSyoA0FmI5pVfx"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108998,
+      "name": "Beautiful Girls",
+      "url": "https://open.spotify.com/track/0dBtp0seHIUgH0OhWOSEcF"
     },
     {
       "album": {
@@ -7322,10 +7358,36 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 214837,
       "name": "BusyForYa (feat. Planet Giza, Shibo)",
       "url": "https://open.spotify.com/track/2ETcuQhpS0DmavS5v2fU6O"
+    },
+    {
+      "album": {
+        "name": "Memory Bomb",
+        "url": "https://open.spotify.com/album/4LyevrLzvyquVTex1GSjuB"
+      },
+      "artists": [
+        {
+          "name": "Kiefer",
+          "url": "https://open.spotify.com/artist/5lDtfHPqWN6MG9tFywnW8J"
+        },
+        {
+          "name": "Planet Giza",
+          "url": "https://open.spotify.com/artist/332mFY6yBda91AsIOSKirG"
+        },
+        {
+          "name": "Shibo",
+          "url": "https://open.spotify.com/artist/73BkLU3tOvi55IkQXWGFFy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214837,
+      "name": "BusyForYa (feat. Planet Giza, Shibo)",
+      "url": "https://open.spotify.com/track/6NXaqq8xGfHmPg24EAZBK9"
     },
     {
       "album": {
@@ -9300,7 +9362,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 127552,
       "name": "CODECRACKER",
       "url": "https://open.spotify.com/track/3RxZnI8iOtCibTbEPFYBVH"
@@ -9548,6 +9610,32 @@
       "duration_ms": 121020,
       "name": "COMING IN DIFFERENT",
       "url": "https://open.spotify.com/track/2mMVuFeBmY319d4zERWLn1"
+    },
+    {
+      "album": {
+        "name": "Coming of Age",
+        "url": "https://open.spotify.com/album/7c6WpS1Lw1bTxu2IhZWmlW"
+      },
+      "artists": [
+        {
+          "name": "Saint",
+          "url": "https://open.spotify.com/artist/235i2LQup4jkD2pgzjSgYj"
+        },
+        {
+          "name": "Ghostboyrj",
+          "url": "https://open.spotify.com/artist/2JOM9U6c8ef5pDlJwHAbjO"
+        },
+        {
+          "name": "Sport Mathews",
+          "url": "https://open.spotify.com/artist/7vn09bL90q69SGoT732HUi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169411,
+      "name": "Coming of Age",
+      "url": "https://open.spotify.com/track/2pGwWWlbaYIFKdmxjOmJ31"
     },
     {
       "album": {
@@ -11202,6 +11290,28 @@
       "duration_ms": 187500,
       "name": "Diamonds In The Face",
       "url": "https://open.spotify.com/track/4KnKE0OZbgADiCfaCoqEi8"
+    },
+    {
+      "album": {
+        "name": "Dicaprio",
+        "url": "https://open.spotify.com/album/78uc5qjrf0LN6tkIvWPSkq"
+      },
+      "artists": [
+        {
+          "name": "AR Paisley",
+          "url": "https://open.spotify.com/artist/4CqzwlyoNSvoGeMk7NiMhd"
+        },
+        {
+          "name": "Jay Trak",
+          "url": "https://open.spotify.com/artist/47SaOSOqcrxSJNZUuqpLuu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124272,
+      "name": "Dicaprio",
+      "url": "https://open.spotify.com/track/7zHA4HF6Iibtg3pS6iW9R5"
     },
     {
       "album": {
@@ -17255,6 +17365,28 @@
     },
     {
       "album": {
+        "name": "Knockout Mafia II",
+        "url": "https://open.spotify.com/album/2Ya8YJmHjxLnXdXMJ9ab2A"
+      },
+      "artists": [
+        {
+          "name": "TRAPMAT SAVIOR",
+          "url": "https://open.spotify.com/artist/5vaj4nUcjIF9Op1rFtebxV"
+        },
+        {
+          "name": "Monzo!",
+          "url": "https://open.spotify.com/artist/3TEuxSjKu6jSSVxB2uroC6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122331,
+      "name": "Go Ham",
+      "url": "https://open.spotify.com/track/5XLshZjYaGsQPGezFD2CDh"
+    },
+    {
+      "album": {
         "name": "Go Mode",
         "url": "https://open.spotify.com/album/3GekvJk4hGZw39M27jUcCc"
       },
@@ -19520,6 +19652,28 @@
     {
       "album": {
         "name": "Hot One (feat. Jackboy)",
+        "url": "https://open.spotify.com/album/48y810qan1zwlYioIK30Xh"
+      },
+      "artists": [
+        {
+          "name": "Bundog",
+          "url": "https://open.spotify.com/artist/4wL3ZswVcMUC6iNcvWklfO"
+        },
+        {
+          "name": "Jackboy",
+          "url": "https://open.spotify.com/artist/2S2mt1DiA4QKdKvtqwxrbB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187135,
+      "name": "Hot One (feat. Jackboy)",
+      "url": "https://open.spotify.com/track/1kn7ux94Jch9UaJBkPECO5"
+    },
+    {
+      "album": {
+        "name": "Hot One (feat. Jackboy)",
         "url": "https://open.spotify.com/album/4alm4pRtUqUjRceXsFnjUB"
       },
       "artists": [
@@ -19534,7 +19688,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187135,
       "name": "Hot One (feat. Jackboy)",
       "url": "https://open.spotify.com/track/3cgPFHlNMcsqxQJUGJmLDy"
@@ -41544,7 +41698,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 173333,
       "name": "That's the Least",
       "url": "https://open.spotify.com/track/12w5UIIg3BMpvmmd7ygjjq"
@@ -45758,7 +45912,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 121834,
       "name": "Walk of Shame",
       "url": "https://open.spotify.com/track/2Jeh5DPuVrAtNhqkE33qvB"

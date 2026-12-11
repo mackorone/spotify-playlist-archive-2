@@ -1,33 +1,13 @@
 {
   "description": "Today's top country music! Cover: Zach Bryan, Cody Johnson &amp; Cameron Whitcomb",
-  "num_followers": 35521,
+  "num_followers": 35518,
   "original_name": "Top Country Hits",
   "owner": {
     "name": "Topsify Canada",
     "url": "https://open.spotify.com/user/playlistmecanada"
   },
-  "snapshot_id": "AAAgIRjdZLXe2vPkLmmXevVxL4KmlD08",
+  "snapshot_id": "AAAgIwIAdz8tvSthT0sIR2aWbNq+rx6w",
   "tracks": [
-    {
-      "added_at": "2026-10-21 18:56:43",
-      "album": {
-        "name": "Young Manhood and Other Donatable Organs",
-        "url": "https://open.spotify.com/album/22sKPJ4HaJbLghwRQXac1u"
-      },
-      "artists": [
-        {
-          "name": "Zach Bryan",
-          "url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
-        },
-        {
-          "name": "Lana Del Rey",
-          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
-        }
-      ],
-      "duration_ms": 220588,
-      "name": "Lies (feat. Lana Del Rey)",
-      "url": "https://open.spotify.com/track/2T8ZVV7QlRrsCtXUiAoBuK"
-    },
     {
       "added_at": "2026-09-17 17:20:29",
       "album": {
@@ -63,6 +43,26 @@
       "duration_ms": 178573,
       "name": "Take Me Back (Leave Me There)",
       "url": "https://open.spotify.com/track/3eZcmEO0X0nsfV8E3NZelo"
+    },
+    {
+      "added_at": "2026-10-21 18:56:43",
+      "album": {
+        "name": "Young Manhood and Other Donatable Organs",
+        "url": "https://open.spotify.com/album/22sKPJ4HaJbLghwRQXac1u"
+      },
+      "artists": [
+        {
+          "name": "Zach Bryan",
+          "url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+        },
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "duration_ms": 220588,
+      "name": "Lies (feat. Lana Del Rey)",
+      "url": "https://open.spotify.com/track/2T8ZVV7QlRrsCtXUiAoBuK"
     },
     {
       "added_at": "2026-11-20 16:11:17",

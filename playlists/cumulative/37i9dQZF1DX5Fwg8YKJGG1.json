@@ -221,6 +221,24 @@
     },
     {
       "album": {
+        "name": "Bells for a Sleeping Star",
+        "url": "https://open.spotify.com/album/3yhpE9nAIz1SD7HdpxJcUA"
+      },
+      "artists": [
+        {
+          "name": "Ted Barney",
+          "url": "https://open.spotify.com/artist/3HZIzjAYSYsbEIj7MwSjmo"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140112,
+      "name": "Bells for a Sleeping Star",
+      "url": "https://open.spotify.com/track/06v3kgYsX9TYpwHxAC0tSQ"
+    },
+    {
+      "album": {
         "name": "Sleigh Ride",
         "url": "https://open.spotify.com/album/7APkTdj46yR84I4EORhS1v"
       },

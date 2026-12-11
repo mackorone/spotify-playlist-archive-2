@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUMIjnZuaulx.md) - [plain]
 
 > Spread the Good News with the best Gospel songs of the moment\. Cover: Marvin Sapp
 
-[Spotify](https://open.spotify.com/user/spotify) - 348,985 likes - 80 songs - 7 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 349,146 likes - 80 songs - 7 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -89,4 +89,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUMIjnZuaulx.md) - [plain]
 | 79 | [Higher](https://open.spotify.com/track/3I3CyeN4kUefehQ607eEHh) | [Dante Bowe](https://open.spotify.com/artist/60JjUCBeLsuJ95WFvqFiFz), [Revelation Worship](https://open.spotify.com/artist/7z6UChLz1HZ00M3LPN1zqN) | [Higher](https://open.spotify.com/album/7F0jledobkx7zSDnAI11A4) | 3:43 |
 | 80 | [Give Him His Crown \(Reprise\) \- Live](https://open.spotify.com/track/6u8Uo8hl0dGEmssVKuFQHs) | [Bethany Echo](https://open.spotify.com/artist/3F2bI4LAlE7z6PB78OViwc), [Meshak Muyaka](https://open.spotify.com/artist/1m5N4kZdRkpivJDGX3siiO) | [Give Him His Crown \(Live\)](https://open.spotify.com/album/2GsaAf501pCDpoGnoeDCRQ) | 3:19 |
 
-Snapshot ID: `AAAAAGNgxZaaEb9mv3oHED5gAGSRPfnm`
+Snapshot ID: `AAAAAGvoOT1Sa9qTGFmHUeD6f3Qx2SF0`

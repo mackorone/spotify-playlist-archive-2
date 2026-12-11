@@ -471,6 +471,24 @@
     },
     {
       "album": {
+        "name": "Aguacero",
+        "url": "https://open.spotify.com/album/2FLzcxuAovKYnfkwrbr6jM"
+      },
+      "artists": [
+        {
+          "name": "Chapeaux",
+          "url": "https://open.spotify.com/artist/1wofiPduBh5W7JcgVqoLQQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132692,
+      "name": "Aguacero",
+      "url": "https://open.spotify.com/track/6y9qARG86Ntow80jzOoInM"
+    },
+    {
+      "album": {
         "name": "Funk Generation",
         "url": "https://open.spotify.com/album/6z6VObudfoxrvGNC5MtiTY"
       },
@@ -708,6 +726,28 @@
       "duration_ms": 133500,
       "name": "amoureux",
       "url": "https://open.spotify.com/track/172YRaBrecw8yp15qJhnzd"
+    },
+    {
+      "album": {
+        "name": "Angel",
+        "url": "https://open.spotify.com/album/3GIFRSRJBuBrW7vOBi1Gdb"
+      },
+      "artists": [
+        {
+          "name": "FMK",
+          "url": "https://open.spotify.com/artist/0dUyjgCyjfj5eMx6bX2TWf"
+        },
+        {
+          "name": "Los Cafres",
+          "url": "https://open.spotify.com/artist/2ST5XwWB4uXGKk2NXP8DUI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234285,
+      "name": "Angel",
+      "url": "https://open.spotify.com/track/7nyWg16sVDE4gtvS89ok8x"
     },
     {
       "album": {
@@ -3677,6 +3717,24 @@
     },
     {
       "album": {
+        "name": "Friends and Lovers",
+        "url": "https://open.spotify.com/album/4heYMcNSKGlBmnm6kYLhyx"
+      },
+      "artists": [
+        {
+          "name": "Rusherking",
+          "url": "https://open.spotify.com/artist/3Apb2lGmGJaBmr0TTBJvIZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158029,
+      "name": "Friends and Lovers",
+      "url": "https://open.spotify.com/track/0QRbb9XrIYZECU7mutfpV0"
+    },
+    {
+      "album": {
         "name": "From the Start",
         "url": "https://open.spotify.com/album/5SUqRbAHrcEGeLPb38L85v"
       },
@@ -4892,7 +4950,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172119,
       "name": "La Puerta",
       "url": "https://open.spotify.com/track/5Dq9XrirQIkLoiyn5luUWu"
@@ -6146,6 +6204,24 @@
       "duration_ms": 197076,
       "name": "Mi Pecadito",
       "url": "https://open.spotify.com/track/5yrbKnKL9mKC61StX948w1"
+    },
+    {
+      "album": {
+        "name": "Mi Primavera",
+        "url": "https://open.spotify.com/album/1KrrJY2AZtJTGgYuLPWliy"
+      },
+      "artists": [
+        {
+          "name": "Alondra Bravo",
+          "url": "https://open.spotify.com/artist/1ziR8FcSwB1AyqYyJsXhE4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153712,
+      "name": "Mi Primavera",
+      "url": "https://open.spotify.com/track/7uXIp1wWBx1ttISyRh9JBk"
     },
     {
       "album": {
@@ -7790,7 +7866,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187351,
       "name": "plan A",
       "url": "https://open.spotify.com/track/528HSwS33qe4NPtC40M2bI"
@@ -7928,7 +8004,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 228256,
       "name": "POR LA VENTANA (la pastilla)",
       "url": "https://open.spotify.com/track/5egKK5FiSP9ENnxbb62dvp"
@@ -8614,6 +8690,24 @@
       "duration_ms": 200520,
       "name": "Santa Marta",
       "url": "https://open.spotify.com/track/4XIpKXTvQ3Wa94C2zsYfV1"
+    },
+    {
+      "album": {
+        "name": "Ojitos Verdes",
+        "url": "https://open.spotify.com/album/63EUz3Xi8yXEt06DJtOp9z"
+      },
+      "artists": [
+        {
+          "name": "Kidd Voodoo",
+          "url": "https://open.spotify.com/artist/10VBp06W8NIgMW4JruLCC4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151108,
+      "name": "SE DICE Q",
+      "url": "https://open.spotify.com/track/5TZdJGcSQp8grbG30zxvP4"
     },
     {
       "album": {
@@ -10218,7 +10312,7 @@
       ],
       "date_added": "2025-02-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220702,
       "name": "Un Beso Menos",
       "url": "https://open.spotify.com/track/107UcGiqICT0mWhzvDCZMK"
@@ -10722,7 +10816,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 144586,
       "name": "Volver\u00e9",
       "url": "https://open.spotify.com/track/5uRrYrFs8hRaPBT15ljKhH"

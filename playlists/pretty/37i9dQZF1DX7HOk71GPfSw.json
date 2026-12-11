@@ -1,44 +1,28 @@
 {
-  "description": "sad girls sing better",
-  "num_followers": 533604,
+  "description": "dj, play your music in the club",
+  "num_followers": 533745,
   "original_name": "hyperpop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC0ZEOFa9agsX3Q1ayA5fqO/gZw8",
+  "snapshot_id": "AAAAALrfmENASq9/VcSdn2UnFVVKIdel",
   "tracks": [
     {
-      "added_at": "2026-11-27 05:01:36",
+      "added_at": "2026-12-11 05:01:06",
       "album": {
-        "name": "Sad Girls Sing Better",
-        "url": "https://open.spotify.com/album/7KoK4POiKfU4DekYXT5q8C"
+        "name": "Quest",
+        "url": "https://open.spotify.com/album/49BDGWBRg6COeKCzZmTNcL"
       },
       "artists": [
         {
-          "name": "Mayvi",
-          "url": "https://open.spotify.com/artist/40OnC1gducPfu1ZvA0pwa8"
+          "name": "The Deep",
+          "url": "https://open.spotify.com/artist/0hYtrPQ05Qu1N5r0QcpoDp"
         }
       ],
-      "duration_ms": 156820,
-      "name": "Levels",
-      "url": "https://open.spotify.com/track/29BsuFQ6C0hhN5iibHItyI"
-    },
-    {
-      "added_at": "2026-09-25 04:01:59",
-      "album": {
-        "name": "2 GIRLS",
-        "url": "https://open.spotify.com/album/3dcrNG6wMjUXrxi59o4p8X"
-      },
-      "artists": [
-        {
-          "name": "EARTH TO EMILY",
-          "url": "https://open.spotify.com/artist/29becY8WA0wuCwIpFMIyk2"
-        }
-      ],
-      "duration_ms": 129206,
-      "name": "2 GIRLS",
-      "url": "https://open.spotify.com/track/7wUMNeJha8EZXlJyTvTV60"
+      "duration_ms": 140126,
+      "name": "DJ",
+      "url": "https://open.spotify.com/track/3bSUh4YyprYxAluY8zHw1o"
     },
     {
       "added_at": "2026-12-04 05:01:35",
@@ -61,40 +45,36 @@
       "url": "https://open.spotify.com/track/7DDE6R3nD189ibM1b4TPia"
     },
     {
-      "added_at": "2026-11-13 05:01:43",
+      "added_at": "2026-09-25 04:01:59",
       "album": {
-        "name": "SMILE! :D plus+",
-        "url": "https://open.spotify.com/album/7aPEoTeFJSI5TrMqlPRmUK"
+        "name": "2 GIRLS",
+        "url": "https://open.spotify.com/album/3dcrNG6wMjUXrxi59o4p8X"
       },
       "artists": [
         {
-          "name": "Porter Robinson",
-          "url": "https://open.spotify.com/artist/3dz0NnIZhtKKeXZxLOxCam"
-        },
-        {
-          "name": "Frost Children",
-          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+          "name": "EARTH TO EMILY",
+          "url": "https://open.spotify.com/artist/29becY8WA0wuCwIpFMIyk2"
         }
       ],
-      "duration_ms": 376615,
-      "name": "Is There Really No Happiness? - Frost Children Remix",
-      "url": "https://open.spotify.com/track/6iXAhlrnNaDDtlSTYDknex"
+      "duration_ms": 129206,
+      "name": "2 GIRLS",
+      "url": "https://open.spotify.com/track/7wUMNeJha8EZXlJyTvTV60"
     },
     {
-      "added_at": "2026-11-13 05:01:43",
+      "added_at": "2026-12-11 05:01:06",
       "album": {
-        "name": "Pirouette",
-        "url": "https://open.spotify.com/album/6TnYUZpDRbl6GiREL8Md4F"
+        "name": "Live, Laugh, London",
+        "url": "https://open.spotify.com/album/20WQ1qAFxc6FqAQ7JVJNkN"
       },
       "artists": [
         {
-          "name": "2hollis",
-          "url": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG"
+          "name": "Disco Shrine",
+          "url": "https://open.spotify.com/artist/1IkijWWvTvWKuZ90kHwdHA"
         }
       ],
-      "duration_ms": 247777,
-      "name": "The Lady In Red",
-      "url": "https://open.spotify.com/track/6YdVeCkRgNuVkrAf7ZDMdW"
+      "duration_ms": 124016,
+      "name": "Live, Laugh, London",
+      "url": "https://open.spotify.com/track/64Srq0fW9E2QNsBB3LTI42"
     },
     {
       "added_at": "2026-11-27 05:01:36",
@@ -113,6 +93,42 @@
       "url": "https://open.spotify.com/track/1pO15F4zxHGh8d7tcCsES6"
     },
     {
+      "added_at": "2026-12-11 05:01:06",
+      "album": {
+        "name": "lao shi (amil raja Remix)",
+        "url": "https://open.spotify.com/album/79bDf34DS2ZzZupRTjeHtJ"
+      },
+      "artists": [
+        {
+          "name": "Helena Gao",
+          "url": "https://open.spotify.com/artist/2s2ztYpVGqV3BWDbAcd35h"
+        },
+        {
+          "name": "amil raja",
+          "url": "https://open.spotify.com/artist/4emKkyOHSx3lMdmNNBZiUt"
+        }
+      ],
+      "duration_ms": 201719,
+      "name": "lao shi (amil raja Remix)",
+      "url": "https://open.spotify.com/track/1oHI6Tl2XhDSmNNwNUVmvi"
+    },
+    {
+      "added_at": "2026-11-27 05:01:36",
+      "album": {
+        "name": "Sad Girls Sing Better",
+        "url": "https://open.spotify.com/album/7KoK4POiKfU4DekYXT5q8C"
+      },
+      "artists": [
+        {
+          "name": "Mayvi",
+          "url": "https://open.spotify.com/artist/40OnC1gducPfu1ZvA0pwa8"
+        }
+      ],
+      "duration_ms": 156820,
+      "name": "Levels",
+      "url": "https://open.spotify.com/track/29BsuFQ6C0hhN5iibHItyI"
+    },
+    {
       "added_at": "2026-07-03 04:02:01",
       "album": {
         "name": "CINNA",
@@ -127,6 +143,58 @@
       "duration_ms": 147600,
       "name": "Dis-Moi",
       "url": "https://open.spotify.com/track/5GgRZOMxH4Uly3nZa3BPWA"
+    },
+    {
+      "added_at": "2026-12-11 05:01:06",
+      "album": {
+        "name": "marras",
+        "url": "https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst"
+      },
+      "artists": [
+        {
+          "name": "finnj\u00e4vel",
+          "url": "https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT"
+        }
+      ],
+      "duration_ms": 207718,
+      "name": "summer's over",
+      "url": "https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI"
+    },
+    {
+      "added_at": "2026-11-13 05:01:43",
+      "album": {
+        "name": "Pirouette",
+        "url": "https://open.spotify.com/album/6TnYUZpDRbl6GiREL8Md4F"
+      },
+      "artists": [
+        {
+          "name": "2hollis",
+          "url": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG"
+        }
+      ],
+      "duration_ms": 247777,
+      "name": "The Lady In Red",
+      "url": "https://open.spotify.com/track/6YdVeCkRgNuVkrAf7ZDMdW"
+    },
+    {
+      "added_at": "2026-11-13 05:01:43",
+      "album": {
+        "name": "SMILE! :D plus+",
+        "url": "https://open.spotify.com/album/7aPEoTeFJSI5TrMqlPRmUK"
+      },
+      "artists": [
+        {
+          "name": "Porter Robinson",
+          "url": "https://open.spotify.com/artist/3dz0NnIZhtKKeXZxLOxCam"
+        },
+        {
+          "name": "Frost Children",
+          "url": "https://open.spotify.com/artist/6R1kfr0GIWnwxY4zW11Vag"
+        }
+      ],
+      "duration_ms": 376615,
+      "name": "Is There Really No Happiness? - Frost Children Remix",
+      "url": "https://open.spotify.com/track/6iXAhlrnNaDDtlSTYDknex"
     },
     {
       "added_at": "2026-12-04 05:01:35",
@@ -161,24 +229,20 @@
       "url": "https://open.spotify.com/track/0vEspY0f3gBrbrKHfDpeBF"
     },
     {
-      "added_at": "2026-11-06 05:01:15",
+      "added_at": "2026-12-11 05:01:06",
       "album": {
-        "name": "iD",
-        "url": "https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83"
+        "name": "the plushies, they love you bro (deluxe edition)",
+        "url": "https://open.spotify.com/album/6Q0Fjh8cFDgjIl5a7kiG2J"
       },
       "artists": [
         {
-          "name": "Evar",
-          "url": "https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la"
-        },
-        {
-          "name": "EQ",
-          "url": "https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD"
+          "name": "Clara Kimera",
+          "url": "https://open.spotify.com/artist/4sQzCc8XZTTmnuSH770IBr"
         }
       ],
-      "duration_ms": 125373,
-      "name": "PLAY ME",
-      "url": "https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF"
+      "duration_ms": 147692,
+      "name": "ghost in sofia",
+      "url": "https://open.spotify.com/track/014uVRm6CkBM8hyh4rTFAY"
     },
     {
       "added_at": "2026-10-30 04:01:20",
@@ -253,6 +317,86 @@
       "url": "https://open.spotify.com/track/6Y98b7FYCZkd3JX3diPzd0"
     },
     {
+      "added_at": "2026-12-11 05:01:06",
+      "album": {
+        "name": "Dead Drop",
+        "url": "https://open.spotify.com/album/4MtXtEMkeE36EqT1l9RmiZ"
+      },
+      "artists": [
+        {
+          "name": "Muki",
+          "url": "https://open.spotify.com/artist/6D8m8pBw3RkQ1TAi1bF2e1"
+        },
+        {
+          "name": "Wolf Cutt",
+          "url": "https://open.spotify.com/artist/2tLDyyJUExjosjJrNoTqLA"
+        },
+        {
+          "name": "Switch Angel",
+          "url": "https://open.spotify.com/artist/1cEgg3zg0YIwPn8Us2Uxmj"
+        }
+      ],
+      "duration_ms": 144590,
+      "name": "Dead Drop",
+      "url": "https://open.spotify.com/track/6tqlrPxVFyrWd3RGNY6wqc"
+    },
+    {
+      "added_at": "2026-11-27 05:01:36",
+      "album": {
+        "name": "BLOND (Deluxe)",
+        "url": "https://open.spotify.com/album/1yYr4zlLZdGb0vDrHcP2bL"
+      },
+      "artists": [
+        {
+          "name": "jalda",
+          "url": "https://open.spotify.com/artist/5qSesMOFsys9kvpVVOJnHa"
+        },
+        {
+          "name": "franz1",
+          "url": "https://open.spotify.com/artist/0puAw4gZrgsGHsRUfcC4kp"
+        }
+      ],
+      "duration_ms": 164500,
+      "name": "BLOND - Remix",
+      "url": "https://open.spotify.com/track/0zd4IbnTonoUzdIY5MQtpT"
+    },
+    {
+      "added_at": "2026-11-06 05:01:15",
+      "album": {
+        "name": "iD",
+        "url": "https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83"
+      },
+      "artists": [
+        {
+          "name": "Evar",
+          "url": "https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la"
+        },
+        {
+          "name": "EQ",
+          "url": "https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD"
+        }
+      ],
+      "duration_ms": 125373,
+      "name": "PLAY ME",
+      "url": "https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF"
+    },
+    {
+      "added_at": "2026-12-11 05:01:06",
+      "album": {
+        "name": "FAMOSA",
+        "url": "https://open.spotify.com/album/4YkHp0GyzUYOavPSOxD71t"
+      },
+      "artists": [
+        {
+          "name": "Cris Lora",
+          "url": "https://open.spotify.com/artist/6qksD3IxPOFl23vSKcwmvi"
+        }
+      ],
+      "duration_ms": 153996,
+      "name": "FAMOSA",
+      "url": "https://open.spotify.com/track/6cObzzObr9yJZgN5aGTmqU"
+    },
+    {
       "added_at": "2026-12-04 05:01:35",
       "album": {
         "name": "DISTRACTED",
@@ -293,24 +437,28 @@
       "url": "https://open.spotify.com/track/7zJxlGeNQU0ABxIifFTStj"
     },
     {
-      "added_at": "2026-11-27 05:01:36",
+      "added_at": "2026-12-11 05:01:06",
       "album": {
-        "name": "BLOND (Deluxe)",
-        "url": "https://open.spotify.com/album/1yYr4zlLZdGb0vDrHcP2bL"
+        "name": "GOODAYS",
+        "url": "https://open.spotify.com/album/5bs4esZJcVzDAwA3lANCFS"
       },
       "artists": [
         {
-          "name": "jalda",
-          "url": "https://open.spotify.com/artist/5qSesMOFsys9kvpVVOJnHa"
+          "name": "ACHEL",
+          "url": "https://open.spotify.com/artist/6in022Z3USh3c6g4gTaljW"
         },
         {
-          "name": "franz1",
-          "url": "https://open.spotify.com/artist/0puAw4gZrgsGHsRUfcC4kp"
+          "name": "lb66",
+          "url": "https://open.spotify.com/artist/0eGp44DBSa5def9WREuZ8A"
+        },
+        {
+          "name": ".ape",
+          "url": "https://open.spotify.com/artist/5JV3xObYYjVkzqttWPv3ju"
         }
       ],
-      "duration_ms": 164500,
-      "name": "BLOND - Remix",
-      "url": "https://open.spotify.com/track/0zd4IbnTonoUzdIY5MQtpT"
+      "duration_ms": 152924,
+      "name": "GOODAYS",
+      "url": "https://open.spotify.com/track/6BwkgKLIUVbZf1IPo2GWwR"
     },
     {
       "added_at": "2026-11-13 05:01:43",
@@ -343,22 +491,6 @@
       "duration_ms": 220352,
       "name": "strong emotion",
       "url": "https://open.spotify.com/track/35Hil9E7BcaP4Xql6SjzLn"
-    },
-    {
-      "added_at": "2026-11-06 05:01:15",
-      "album": {
-        "name": "PROFUNDA",
-        "url": "https://open.spotify.com/album/1Qv9lTTgkmIsULoYmjkAyJ"
-      },
-      "artists": [
-        {
-          "name": "judith",
-          "url": "https://open.spotify.com/artist/6ea8jIWef4eoHXp34vCBkz"
-        }
-      ],
-      "duration_ms": 154449,
-      "name": "PROFUNDA",
-      "url": "https://open.spotify.com/track/3UKgWOKAZYro19H670Yt7T"
     },
     {
       "added_at": "2026-11-13 05:01:43",
@@ -423,6 +555,26 @@
       "duration_ms": 171172,
       "name": "Pop Sound",
       "url": "https://open.spotify.com/track/2Vr416wqRU1gyfMfRjCeDf"
+    },
+    {
+      "added_at": "2026-12-11 05:01:06",
+      "album": {
+        "name": "mir.sound",
+        "url": "https://open.spotify.com/album/0j9DWVyM83G9Ff54LtJPYq"
+      },
+      "artists": [
+        {
+          "name": "Kill Eva",
+          "url": "https://open.spotify.com/artist/6hKH8NJ9tDDqDEOWtiUntb"
+        },
+        {
+          "name": "\u00bf\u00bf\u00bf",
+          "url": "https://open.spotify.com/artist/4NGbyLLnXiqhCUBaB2zP2t"
+        }
+      ],
+      "duration_ms": 162000,
+      "name": "rage is love",
+      "url": "https://open.spotify.com/track/0j3PIcbsLPNfc4cssh99H3"
     },
     {
       "added_at": "2026-09-25 04:01:59",
@@ -755,22 +907,6 @@
     {
       "added_at": "2026-11-13 05:01:43",
       "album": {
-        "name": "The Pursuit of Pleasure",
-        "url": "https://open.spotify.com/album/0tNBGI5xTcJ6FSC1h12uv3"
-      },
-      "artists": [
-        {
-          "name": "Cherry Bomb",
-          "url": "https://open.spotify.com/artist/2MpXbvJeuKYA2qyxdB0eCM"
-        }
-      ],
-      "duration_ms": 203440,
-      "name": "Oxymoronic",
-      "url": "https://open.spotify.com/track/5h7cDSDXfZMEL2yPiz8LW4"
-    },
-    {
-      "added_at": "2026-11-13 05:01:43",
-      "album": {
         "name": "messedup",
         "url": "https://open.spotify.com/album/16P13LnceLzaSvBqk4WCvG"
       },
@@ -783,22 +919,6 @@
       "duration_ms": 200526,
       "name": "messedup",
       "url": "https://open.spotify.com/track/1lVY3nTvPutctmBLziNxEk"
-    },
-    {
-      "added_at": "2026-10-30 04:01:20",
-      "album": {
-        "name": "N5ON",
-        "url": "https://open.spotify.com/album/5tUymTDVSwVGC1fV8sPo04"
-      },
-      "artists": [
-        {
-          "name": "BKTHERULA",
-          "url": "https://open.spotify.com/artist/6OjtkJDlAZzlzAydEn78cK"
-        }
-      ],
-      "duration_ms": 172079,
-      "name": "2002",
-      "url": "https://open.spotify.com/track/2J2WCxTJqGCWo8huHHnXUf"
     },
     {
       "added_at": "2026-10-02 04:02:13",
@@ -857,34 +977,6 @@
       "url": "https://open.spotify.com/track/0Oi7yCNUF7meXnoOzIA7ds"
     },
     {
-      "added_at": "2026-10-16 04:01:43",
-      "album": {
-        "name": "removed",
-        "url": "https://open.spotify.com/album/0OddpyBuxZ0Cq34SA6MCl8"
-      },
-      "artists": [
-        {
-          "name": "Bayymack",
-          "url": "https://open.spotify.com/artist/1scrvreYQVFmaZTPUGUxdG"
-        },
-        {
-          "name": "9aradox",
-          "url": "https://open.spotify.com/artist/6NZiiz3uZoa3URpHapoFsD"
-        },
-        {
-          "name": "hubithekid",
-          "url": "https://open.spotify.com/artist/7LYblPlk3VgtAKXzUlEhAd"
-        },
-        {
-          "name": "glasstone.",
-          "url": "https://open.spotify.com/artist/2CaLcid65U5zXPWdq2DryB"
-        }
-      ],
-      "duration_ms": 187203,
-      "name": "removed",
-      "url": "https://open.spotify.com/track/6ZeHHTZ0HY407dPdYYIdIu"
-    },
-    {
       "added_at": "2026-10-30 04:01:20",
       "album": {
         "name": "For Me / The Principle",
@@ -919,30 +1011,6 @@
       "duration_ms": 187384,
       "name": ".com",
       "url": "https://open.spotify.com/track/7IPGqUPDZwO2XvlwnKTBcC"
-    },
-    {
-      "added_at": "2026-10-16 04:01:43",
-      "album": {
-        "name": "NOSTALGIA",
-        "url": "https://open.spotify.com/album/4RaMBl9j6UBnDUM14oHTrv"
-      },
-      "artists": [
-        {
-          "name": "VNESSA",
-          "url": "https://open.spotify.com/artist/3KdGbRHItmkWPmcfPbASWJ"
-        },
-        {
-          "name": "rouri404",
-          "url": "https://open.spotify.com/artist/6lQsMKSDG7XdirlE6YImHa"
-        },
-        {
-          "name": "Bryn",
-          "url": "https://open.spotify.com/artist/74r4YBm6qWOBKKF6MhVXVq"
-        }
-      ],
-      "duration_ms": 229714,
-      "name": "NOSTALGIA",
-      "url": "https://open.spotify.com/track/4jRCHwLDVuHguDMODWwIF7"
     },
     {
       "added_at": "2026-07-03 04:02:01",
@@ -993,22 +1061,6 @@
       "url": "https://open.spotify.com/track/1qYdEL0ske7wieombhZPbA"
     },
     {
-      "added_at": "2026-10-30 04:01:20",
-      "album": {
-        "name": "Ypsilanti",
-        "url": "https://open.spotify.com/album/0bS64cH87A4vrTSPBO9eC7"
-      },
-      "artists": [
-        {
-          "name": "Nares",
-          "url": "https://open.spotify.com/artist/7yyh1F6YwLXV2wa7xYdcoP"
-        }
-      ],
-      "duration_ms": 172906,
-      "name": "Ypsilanti",
-      "url": "https://open.spotify.com/track/4tEP8ZsPLXWqEwg0qag16R"
-    },
-    {
       "added_at": "2026-10-16 04:01:43",
       "album": {
         "name": "Last Ride",
@@ -1045,22 +1097,6 @@
       "url": "https://open.spotify.com/track/50QMaE7Q4AyadQkN8C5bYD"
     },
     {
-      "added_at": "2026-10-30 04:01:20",
-      "album": {
-        "name": "BULLIES",
-        "url": "https://open.spotify.com/album/4FUh0X1pHqWMnHtI25PNl9"
-      },
-      "artists": [
-        {
-          "name": "Sorana",
-          "url": "https://open.spotify.com/artist/1PnnRNGfichOAfPOn5mVyx"
-        }
-      ],
-      "duration_ms": 147172,
-      "name": "BULLIES",
-      "url": "https://open.spotify.com/track/1aEGO4wZSK6zgESQiPjmAO"
-    },
-    {
       "added_at": "2026-09-11 04:02:10",
       "album": {
         "name": "gao dan dan",
@@ -1075,22 +1111,6 @@
       "duration_ms": 132696,
       "name": "nan peng you",
       "url": "https://open.spotify.com/track/3K7wEeOTaJR5IS2LuDzvuY"
-    },
-    {
-      "added_at": "2026-10-02 04:02:13",
-      "album": {
-        "name": "scared",
-        "url": "https://open.spotify.com/album/5BgmluiUAFyzFG0DsuiIt7"
-      },
-      "artists": [
-        {
-          "name": "Bad Computer",
-          "url": "https://open.spotify.com/artist/7uGeDBa1LJ7T1X4fpl8mwk"
-        }
-      ],
-      "duration_ms": 126547,
-      "name": "scared",
-      "url": "https://open.spotify.com/track/29K9tHQPMa1MwpW3fi93iG"
     },
     {
       "added_at": "2026-09-18 04:02:52",
@@ -1271,26 +1291,6 @@
       "duration_ms": 188294,
       "name": "WHOLE WORLD",
       "url": "https://open.spotify.com/track/5V0MbUqdi6rSRbJMn8Crrv"
-    },
-    {
-      "added_at": "2026-09-18 04:02:52",
-      "album": {
-        "name": "fin.",
-        "url": "https://open.spotify.com/album/7wBRZ0dLEjSYlLyio0PfhP"
-      },
-      "artists": [
-        {
-          "name": "Kamui",
-          "url": "https://open.spotify.com/artist/39PBUM5S4D2fVPFbzMUr6C"
-        },
-        {
-          "name": "lilbesh ramko",
-          "url": "https://open.spotify.com/artist/5bdiD2ANkGjawGUiBFYmRu"
-        }
-      ],
-      "duration_ms": 132923,
-      "name": "fin.",
-      "url": "https://open.spotify.com/track/5wOnKFwoGtRfdaNXb3IC97"
     },
     {
       "added_at": "2026-08-21 04:01:32",

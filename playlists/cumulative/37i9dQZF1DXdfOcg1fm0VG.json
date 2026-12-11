@@ -3105,6 +3105,24 @@
     },
     {
       "album": {
+        "name": "Six Queens",
+        "url": "https://open.spotify.com/album/1Ks5Me7tFDFDUuvfnrVvyu"
+      },
+      "artists": [
+        {
+          "name": "Kate Havnevik",
+          "url": "https://open.spotify.com/artist/6lb32Pf1I52GnEfnDlu9FR"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212000,
+      "name": "Six Queens",
+      "url": "https://open.spotify.com/track/1jLsbqEAuUfem7tOD1J9UJ"
+    },
+    {
+      "album": {
         "name": "Kingdom Come: Deliverance (Original Soundtrack Essentials)",
         "url": "https://open.spotify.com/album/0XvTyYwQQhNXYFPbsCzmrg"
       },

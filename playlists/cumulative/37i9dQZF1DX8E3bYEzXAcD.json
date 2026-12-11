@@ -859,6 +859,24 @@
     },
     {
       "album": {
+        "name": "HIM",
+        "url": "https://open.spotify.com/album/020TjvXnBbxagFg6Ifir01"
+      },
+      "artists": [
+        {
+          "name": "Djaga Djaga",
+          "url": "https://open.spotify.com/artist/4mg1S6eUvRL9IZKzEShYB8"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152748,
+      "name": "HIM",
+      "url": "https://open.spotify.com/track/627sj6Bfg5Rj7FJ4adNbiP"
+    },
+    {
+      "album": {
         "name": "ILLIEGALITEIT",
         "url": "https://open.spotify.com/album/3i3Tfr42wK3GZ3x8A8AeKF"
       },
@@ -1900,7 +1918,7 @@
       ],
       "date_added": "2025-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200794,
       "name": "Terug Naar Toen (feat. Lijpe)",
       "url": "https://open.spotify.com/track/78MjdEavkSKQCungaxkd7V"

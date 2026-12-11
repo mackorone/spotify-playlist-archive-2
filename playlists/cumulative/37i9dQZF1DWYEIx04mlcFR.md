@@ -4,7 +4,7 @@
 
 > la nueva ola de artistas con Rusherking en portada\. 🌊✨
 
-941 songs - 1 day 23 hr 56 min
+944 songs - 2 day 0 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -128,6 +128,7 @@
 | [Bonita](https://open.spotify.com/track/4RfbO5R23JI33EEyjWqHHU) | [Pønce](https://open.spotify.com/artist/0jlj70oquwYB21vxF107KT) | [Bonita](https://open.spotify.com/album/2FhnygvGvRWuE4RueywWyg) | 2:32 | 2023-03-10 | 2023-06-17 |
 | [Brillantina](https://open.spotify.com/track/6jdmBiyGFqqSmShFLoNkkL) | [Urbøi](https://open.spotify.com/artist/4THv7qQa82UNW5DTtEqNOy) | [Brillantina](https://open.spotify.com/album/6xJf96sSXhVYsAlNJ4WWUl) | 3:27 | 2023-08-04 | 2024-01-27 |
 | [bruce willisss](https://open.spotify.com/track/3ktkqlpsYxos7nF2CqGPh6) | [Girl Ultra](https://open.spotify.com/artist/7i1CyQ1fogh4bkj3EPj3ls) | [blush](https://open.spotify.com/album/6XFmWkqa5i9L4iKQSFZOHK) | 1:46 | 2024-07-20 | 2024-09-14 |
+| [Buena Suerte](https://open.spotify.com/track/5mFhtA76jRmMgruoKlkQkv) | [ALMAS](https://open.spotify.com/artist/4CB2DwqLVhw2YENG9hyjGC) | [Buena Suerte](https://open.spotify.com/album/6dwuC30rOqzj7dIIZpMENi) | 2:43 | 2026-12-11 |  |
 | [Buenos Aires](https://open.spotify.com/track/0rpDCKxlhQYbUbGVPi6JZL) | [Tony Mils](https://open.spotify.com/artist/0CW3w1hfNiUhS5gnHN7twt) | [Buenos Aires](https://open.spotify.com/album/2yVinEvqFnj39CdY8oRDl7) | 2:48 | 2025-03-21 | 2025-05-24 |
 | [Butterfly](https://open.spotify.com/track/2ZpTwWC6cUtz5oHcGQexwp) | [Delilah](https://open.spotify.com/artist/5O2rJN2gJncIfM5iNSNiYR) | [Butterfly](https://open.spotify.com/album/2cQZ4nIW2huzsxChtie6QV) | 3:13 | 2024-07-26 | 2025-02-01 |
 | [Bájale \(Suceso 5\)](https://open.spotify.com/track/2vAjXgBr5VlIJ50E6OqDNu) | [Sofia Thompson](https://open.spotify.com/artist/20OEbPt9V1o5T7jo1ZLGdK) | [Bájale \(Suceso 5\)](https://open.spotify.com/album/6IXzvNBhmqp18vz1f5ekOq) | 2:47 | 2021-12-10 | 2022-02-12 |
@@ -333,6 +334,7 @@
 | [Formas de volver a casa](https://open.spotify.com/track/04LJr1Uj5aqFUPtkgCwDfI) | [Planeta No](https://open.spotify.com/artist/47hetBUhKhfBmk8nXeriqN), [Proux](https://open.spotify.com/artist/7AKW9JOP3AkZzGDqwtbUvu), [JKRNDA](https://open.spotify.com/artist/3HaNVNrs7ScUtOpBnxuxSU) | [Formas de volver a casa](https://open.spotify.com/album/2CJUjSqExTebXkabWOP5oD) | 3:11 | 2025-11-07 | 2026-01-17 |
 | [Fortuna y Maldición](https://open.spotify.com/track/2eUN0JaW9jGln2Y7ND8kRy) | [Daniel Quién](https://open.spotify.com/artist/3zxodnZ10PEbv27ixLeQdQ) | [Fortuna y Maldición](https://open.spotify.com/album/5pevKZr0dFpIxFGmUwXoKx) | 3:19 | 2024-05-31 | 2024-09-07 |
 | [Friends and Lovers](https://open.spotify.com/track/0QRbb9XrIYZECU7mutfpV0) | [Rusherking](https://open.spotify.com/artist/3Apb2lGmGJaBmr0TTBJvIZ) | [Friends and Lovers](https://open.spotify.com/album/4heYMcNSKGlBmnm6kYLhyx) | 2:38 | 2026-12-04 |  |
+| [FRIKIAO](https://open.spotify.com/track/3DzxH2jgy4SkVnHqer5Zno) | [AQROSS](https://open.spotify.com/artist/1tg6SNEx6wOz4muQiXLBwI), [Pablito Pesadilla](https://open.spotify.com/artist/41vcoPejPG3vv8emJ2R5Ox) | [FRIKIAO](https://open.spotify.com/album/0lc9d2ziLDfM4dLkeb0ypn) | 3:01 | 2026-12-11 |  |
 | [Frágil \(3:03 PM\)](https://open.spotify.com/track/6VivoDUg05X5dhQXQ234HN) | [Dan García](https://open.spotify.com/artist/2yqTf1WKahF4ViLmvnX6Fy), [MiSHNRZ](https://open.spotify.com/artist/3tbJ4v64S8EcwVSkoFIwvl) | [DREAMBOY](https://open.spotify.com/album/1kFKkjCpSsy5y2FO0oBRPe) | 2:32 | 2026-05-15 | 2026-09-26 |
 | [Fue un adiós](https://open.spotify.com/track/0VgAyCkQ7nJsSj5sIJvOh9) | [Cancamusa](https://open.spotify.com/artist/6GSnSFc0O2JMkPkGcBFsNc) | [Fue un adiós](https://open.spotify.com/album/152wVzzQqVbUHsmnye2wQx) | 3:16 | 2024-12-04 | 2025-04-05 |
 | [Fuera de Lugar](https://open.spotify.com/track/2mrgI05Xvxm8QG5RxFMHSC) | [Arroba Nat](https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4) | [Fuera de Lugar](https://open.spotify.com/album/2OHUQeAUQzD7XJV4brIs1A) | 2:43 | 2025-10-03 | 2025-11-08 |
@@ -365,7 +367,7 @@
 | [hoy no me encuentro para nadie](https://open.spotify.com/track/3QUpCA4ibwwf7B5xVIXd3t) | [Caztro](https://open.spotify.com/artist/1YvkzmaJLVRHSJ8J5YzoaW) | [Bambú](https://open.spotify.com/album/1ZSczNCwD6RB33ORwaRoD1) | 2:44 | 2024-12-04 | 2025-03-22 |
 | [Hoy te Dejo de Soñar](https://open.spotify.com/track/6xaPt9l6Uk6i72f10GezEM) | [Pau Laggies](https://open.spotify.com/artist/4yxXxMpC0bNGbc1LePew2t) | [Hoy te Dejo de Soñar](https://open.spotify.com/album/2H7dZJggkMv3MXH7ZKSzQm) | 3:11 | 2021-12-10 | 2022-03-26 |
 | [Huella](https://open.spotify.com/track/1jGPestjbACKCQzvNL8eJg) | [Abraham GÜ](https://open.spotify.com/artist/1nlD2cwx9JW48o2obtOvVc), [Amori](https://open.spotify.com/artist/0DqJKNdYD842qcWpmHkw0m) | [Huella](https://open.spotify.com/album/2RmGhu8m9fSbPuiUKeCNT0) | 3:00 | 2025-08-29 | 2025-10-11 |
-| [Háblame Bonito \- Spotify Sessions](https://open.spotify.com/track/6ZRTzseik9o5DkxOslogUJ) | [Blnko](https://open.spotify.com/artist/1nHfLPLJrZ7mF3vyerDg4d) | [Blnko \- Spotify Sessions](https://open.spotify.com/album/6V6HtJXX8gJ581hynR0Q3H) | 3:29 | 2026-07-03 |  |
+| [Háblame Bonito \- Spotify Sessions](https://open.spotify.com/track/6ZRTzseik9o5DkxOslogUJ) | [Blnko](https://open.spotify.com/artist/1nHfLPLJrZ7mF3vyerDg4d) | [Blnko \- Spotify Sessions](https://open.spotify.com/album/6V6HtJXX8gJ581hynR0Q3H) | 3:29 | 2026-07-03 | 2026-12-11 |
 | [I Like 2 Be](https://open.spotify.com/track/1KtTsGHdFznXFNqGIPovLA) | [Bruses](https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y) | [I Like 2 Be](https://open.spotify.com/album/1cTR5iyuSGvU9kP0rZNIX8) | 2:54 | 2022-02-18 | 2022-07-23 |
 | [I Like 2 Be](https://open.spotify.com/track/7ilN3oN8goL5nJF6aA48zc) | [Bruses](https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y) | [Monstruos](https://open.spotify.com/album/5eBqDH63grduGAMyVGiYRe) | 2:54 | 2022-11-30 | 2023-07-08 |
 | [Idiota](https://open.spotify.com/track/3bHZsUnYWWjDgAbBK9KuKa) | [Manu Beker](https://open.spotify.com/artist/2MrcyIp9eo5ksKDkyeX6KH) | [Idiota](https://open.spotify.com/album/3LCaWH5lNjftW6IHgxV4sT) | 2:59 | 2022-07-11 | 2023-02-25 |
@@ -398,8 +400,8 @@
 | [la calle](https://open.spotify.com/track/1Z46DKkcu0ZVpp5MQSSdi1) | [Nicole Horts](https://open.spotify.com/artist/1PdyY069YiAkmKdnx6odux) | [NICA](https://open.spotify.com/album/7too2QxN1q5XHa9gogI3N3) | 4:03 | 2024-12-04 | 2025-02-22 |
 | [la calle](https://open.spotify.com/track/4N79H59o04RsI9h6bA9Pyc) | [Nicole Horts](https://open.spotify.com/artist/1PdyY069YiAkmKdnx6odux) | [la calle](https://open.spotify.com/album/22RusztdLcbxk5gtijfJfq) | 4:03 | 2024-01-26 | 2024-11-30 |
 | [La Ciudad](https://open.spotify.com/track/2WkdQRVKSpQR7m8ADRgen5) | [Arroba Nat](https://open.spotify.com/artist/4Srl3qf5e1RfnXi5wBlIL4) | [La Ciudad](https://open.spotify.com/album/6Kg0WYwrz6on4qEPJLGuWO) | 3:33 | 2025-06-20 | 2025-09-13 |
-| [LA CIUDAD](https://open.spotify.com/track/6HMqeEzsBegQ1LVckoVtP0) | [PEPU](https://open.spotify.com/artist/2uHt84x3H1VLR7xFBAuNS8), [almeja](https://open.spotify.com/artist/71gzy96nNKcRdymNSLp5Rh) | [LA CIUDAD](https://open.spotify.com/album/3jvqSbtXZ1WwqD5tyYfiJH) | 3:04 | 2026-05-29 |  |
-| [LA CONOCÍ EN UN pERREO](https://open.spotify.com/track/5uS0SFEc5fGcHAfqqXCWCE) | [Neisan](https://open.spotify.com/artist/0WwYuArR76kC6JxhmwzRNG) | [LA CONOCÍ EN UN pERREO](https://open.spotify.com/album/2gp9sDhMjTK2zZiWnga0zE) | 2:48 | 2026-06-26 |  |
+| [LA CIUDAD](https://open.spotify.com/track/6HMqeEzsBegQ1LVckoVtP0) | [PEPU](https://open.spotify.com/artist/2uHt84x3H1VLR7xFBAuNS8), [almeja](https://open.spotify.com/artist/71gzy96nNKcRdymNSLp5Rh) | [LA CIUDAD](https://open.spotify.com/album/3jvqSbtXZ1WwqD5tyYfiJH) | 3:04 | 2026-05-29 | 2026-12-11 |
+| [LA CONOCÍ EN UN pERREO](https://open.spotify.com/track/5uS0SFEc5fGcHAfqqXCWCE) | [Neisan](https://open.spotify.com/artist/0WwYuArR76kC6JxhmwzRNG) | [LA CONOCÍ EN UN pERREO](https://open.spotify.com/album/2gp9sDhMjTK2zZiWnga0zE) | 2:48 | 2026-06-26 | 2026-12-11 |
 | [La Del Campo De Fresas](https://open.spotify.com/track/21xwVpmT4Jp9DcJHsm5AoG) | [ALONG](https://open.spotify.com/artist/1tbJON658Utp3LCByyGz6v) | [Navegando](https://open.spotify.com/album/1dExVI7g7HBba3243F7XRy) | 3:56 | 2022-06-17 | 2022-10-08 |
 | [la desconocida](https://open.spotify.com/track/4w97gjfNj6BXZmpq85NKTU) | [Roby Damian](https://open.spotify.com/artist/1ZZuCXECSRpnxKceMooLk5) | [la desconocida](https://open.spotify.com/album/2XHpP4TOyMrWiqNwY7Ib6C) | 3:00 | 2026-12-04 |  |
 | [la estrella que quería brillar](https://open.spotify.com/track/2gTOLXAJl7RqVJwFvlQWQU) | [Bratty](https://open.spotify.com/artist/0UTzLuwz9RvFOCnwAZjUxn) | [HOSHI](https://open.spotify.com/album/3ZryHVPBurDqxS84K7QXaT) | 2:58 | 2026-04-17 | 2026-05-16 |
@@ -846,6 +848,7 @@
 | [tquiero](https://open.spotify.com/track/1qrVVl2xV3gBkMzNtEOIRW) | [bpuntito](https://open.spotify.com/artist/7hpawMsfyoRG0gF7VAwv9u) | [tquiero](https://open.spotify.com/album/7jHQGXyamGThrpeUlhlBzk) | 2:33 | 2026-02-20 | 2026-07-11 |
 | [Tra](https://open.spotify.com/track/443PZH5mjxvjZe2E06fbg6) | [Sofi Mata](https://open.spotify.com/artist/3k49gtP15SIgPmlKMSiD1V) | [Tra](https://open.spotify.com/album/4wfQvS4UCW5pEDtUh97Wpi) | 2:02 | 2022-08-05 | 2022-10-08 |
 | [TRAIC¡ÓN](https://open.spotify.com/track/69stWMjnuV1xvtRK6VsgdW) | [MI$HA](https://open.spotify.com/artist/7jojyXUh1Yl4Sw2Y5KfGYQ) | [TRAIC¡ÓN](https://open.spotify.com/album/0rUKxY6MywzJCAae9AArdi) | 2:27 | 2026-03-27 | 2026-05-23 |
+| [Tras el arcoíris](https://open.spotify.com/track/4nXa2CvC8JgXaIx66cSyKM) | [Rebe](https://open.spotify.com/artist/09JzopXDnVeP5YvaNh7VhF) | [Tras el arcoíris](https://open.spotify.com/album/1tbDXZQeaIyMsuahiphlne) | 3:09 | 2026-12-11 |  |
 | [TRASCENDER](https://open.spotify.com/track/4vqZefmXZYfnLM03gJQtPu) | [Vanessa Zamora](https://open.spotify.com/artist/3IZxs4ZukiitIk8vkAPAxC) | [DAMALEONA, VOL\. 1](https://open.spotify.com/album/2oObvntvGhOHUcLr6JCQFi) | 4:15 | 2022-07-13 | 2023-03-02 |
 | [TRASCENDER](https://open.spotify.com/track/5xZq4873FHfXsT3gGhYY6K) | [Vanessa Zamora](https://open.spotify.com/artist/3IZxs4ZukiitIk8vkAPAxC) | [DAMALEONA](https://open.spotify.com/album/4CtZOAq6nHz4nw6vKqeSkL) | 4:15 | 2023-02-24 | 2023-04-01 |
 | [Trasplante de Corazón](https://open.spotify.com/track/3VqKXI13KCXegeHhcSX0DS) | [Bruses](https://open.spotify.com/artist/5bRLeMl4Tnozmg9wR1pY7y) | [Trasplante de Corazón](https://open.spotify.com/album/0Se6CCfIxUEK55p3v4vTC7) | 3:25 | 2023-08-12 | 2023-10-21 |

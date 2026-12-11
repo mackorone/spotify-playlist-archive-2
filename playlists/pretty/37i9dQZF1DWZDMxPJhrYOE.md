@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZDMxPJhrYOE.md) - [plain]
 
 > De stærkeste nye sange fra de seneste par måneder\. Så er du opdateret! Tobias Rahim på forsiden
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,424 likes - 80 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,422 likes - 80 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,9 +84,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZDMxPJhrYOE.md) - [plain]
 | 74 | [se på mig](https://open.spotify.com/track/0t2J4HDNDKgSy57JufNZQ3) | [Lea Romea](https://open.spotify.com/artist/6wmoRZXV3XJDZkZryNV8Yb), [Lamin](https://open.spotify.com/artist/4ZwOlDVAGXQo66ykbLQ8dP) | [se på mig](https://open.spotify.com/album/5uakZTtEb8o1QsZSFKYCQQ) | 2:20 |
 | 75 | [Party](https://open.spotify.com/track/0zbf6dj8GkCdYRRRph7ELk) | [Troye Sivan](https://open.spotify.com/artist/3WGpXCj9YhhfX11TToZcXP) | [Party](https://open.spotify.com/album/674Qcc5Gc2YpyGE7oDMpiQ) | 3:21 |
 | 76 | [Hvem er det der græder nu?](https://open.spotify.com/track/6UngwLrGYSueVi0PPIUZpt) | [Berg](https://open.spotify.com/artist/4DZ5VR6bUEFtiXoi6IsfcD) | [Hvem er det der græder nu?](https://open.spotify.com/album/62Cgb8b3rKVaTFnok5oogd) | 2:48 |
-| 77 | [SAVNER ET MENNESKE](https://open.spotify.com/track/7E7WgbepTMLByxdDZ6Vxgu) | [Marstein](https://open.spotify.com/artist/7KjsjftPKKarTvZlawniPi), [Tobias Rahim](https://open.spotify.com/artist/1w2fVGZN37TieWhlqS8UwB) | [SAVNER ET MENNESKE](https://open.spotify.com/album/0CxsyiE3UeAWMqfdxc4FlF) | 3:25 |
-| 78 | [If you wanna come down](https://open.spotify.com/track/3ga7J4qgOlL0YcSgmQ371w) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 3:38 |
+| 77 | [If you wanna come down](https://open.spotify.com/track/3ga7J4qgOlL0YcSgmQ371w) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 3:38 |
+| 78 | [SAVNER ET MENNESKE](https://open.spotify.com/track/7E7WgbepTMLByxdDZ6Vxgu) | [Marstein](https://open.spotify.com/artist/7KjsjftPKKarTvZlawniPi), [Tobias Rahim](https://open.spotify.com/artist/1w2fVGZN37TieWhlqS8UwB) | [SAVNER ET MENNESKE](https://open.spotify.com/album/0CxsyiE3UeAWMqfdxc4FlF) | 3:25 |
 | 79 | [He Likes Boys](https://open.spotify.com/track/5FvbcPcVuIp7kmQV7qTpTo) | [Chloe Qisha](https://open.spotify.com/artist/1WNmfSqydnt1FDJKg3l6lw) | [Fantasize](https://open.spotify.com/album/4iimDF0uw3Y6oS1BDpKggD) | 3:34 |
 | 80 | [Lad Det Brænde](https://open.spotify.com/track/4tCRLYfh6l9ZO8uW0LWwy8) | [MAS](https://open.spotify.com/artist/3Tg0bQKDqc4ONwmKywDq72) | [Lad Det Brænde](https://open.spotify.com/album/2uLAGT444QyqYy2TNsiYvE) | 2:30 |
 
-Snapshot ID: `AAAAAPQ85+FIWrM95nBdIkQyfl5fzX46`
+Snapshot ID: `AAAAAD83eGePHbQX7F1CiqTOFNBZL3Vn`

@@ -1520,7 +1520,7 @@
       ],
       "date_added": "2025-12-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 209333,
       "name": "Babylon",
       "url": "https://open.spotify.com/track/23kUX7OdiPbl2r1Fkd7lMN"
@@ -7267,6 +7267,24 @@
     },
     {
       "album": {
+        "name": "Haunt Me",
+        "url": "https://open.spotify.com/album/12GXuqoC20nNmlpt7VzFNJ"
+      },
+      "artists": [
+        {
+          "name": "TDJ",
+          "url": "https://open.spotify.com/artist/540RtWfpQokIlaRgMDjU9v"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236046,
+      "name": "Haunt Me",
+      "url": "https://open.spotify.com/track/6ckPCerqHpfN5zmLJBaHUd"
+    },
+    {
+      "album": {
         "name": "Have Fun Forgetting About Me",
         "url": "https://open.spotify.com/album/0E0xCpOd2zUwQzNc6bmClu"
       },
@@ -8528,7 +8546,7 @@
       ],
       "date_added": "2026-01-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 223384,
       "name": "H\u00e4mta mer - Sonar Remix",
       "url": "https://open.spotify.com/track/6W9Xqp0K1noBNc2E5b4MY2"
@@ -14165,6 +14183,24 @@
     },
     {
       "album": {
+        "name": "nowuknow",
+        "url": "https://open.spotify.com/album/64bx0wcoGFBzK5MbmLnVpF"
+      },
+      "artists": [
+        {
+          "name": "Dj Cin\u00e9ma Quartier Latin",
+          "url": "https://open.spotify.com/artist/3nI698C0lc7EpVCIDShUgD"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229877,
+      "name": "nowuknow",
+      "url": "https://open.spotify.com/track/1AXGN9u8GOLRKH70ssaoka"
+    },
+    {
+      "album": {
         "name": "Numb",
         "url": "https://open.spotify.com/album/0xERxpIUDnAJNQeBOvYxH2"
       },
@@ -17100,7 +17136,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185373,
       "name": "SCARS",
       "url": "https://open.spotify.com/track/4pWItRY6QLzAHRc4vdC0Cg"
@@ -20272,6 +20308,24 @@
       "duration_ms": 205764,
       "name": "Time For My Soul",
       "url": "https://open.spotify.com/track/1x3Ulc3uBNEfqcDSLFOy9z"
+    },
+    {
+      "album": {
+        "name": "Time to give up",
+        "url": "https://open.spotify.com/album/30OvLklDS3qnOXNluiKjLN"
+      },
+      "artists": [
+        {
+          "name": "Ourson",
+          "url": "https://open.spotify.com/artist/66MHOWX8McW33r6RTu49ZY"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227500,
+      "name": "Time to give up",
+      "url": "https://open.spotify.com/track/42AHYih7W1HDbLKxcRXYcg"
     },
     {
       "album": {

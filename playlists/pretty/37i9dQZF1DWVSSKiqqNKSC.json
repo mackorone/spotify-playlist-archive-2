@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Lo mejor de la Salsa Cubana! Celia Cruz en portada.",
-  "num_followers": 537903,
+  "num_followers": 537929,
   "original_name": "Salsa Cubana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACCIagjN9kmBsBcEFjYmCobP7r1w",
+  "snapshot_id": "AAAAAGY700u+Yy3UwNWvSdpz0/H5/bsZ",
   "tracks": [
     {
       "added_at": "2025-03-07 06:00:25",
@@ -59,8 +59,8 @@
     {
       "added_at": "2025-03-07 06:00:25",
       "album": {
-        "name": "Grandes \u00c9xitos",
-        "url": "https://open.spotify.com/album/0jydiznOtgqLLEj6ZBJQA3"
+        "name": "Marcando la Distancia (La Nueva Generaci\u00f3n de la musica Cubana)",
+        "url": "https://open.spotify.com/album/1atq4NCh5u5kzxbRVN5Uyo"
       },
       "artists": [
         {
@@ -68,9 +68,9 @@
           "url": "https://open.spotify.com/artist/2UKgoW1uMnooKQtjLjnAWW"
         }
       ],
-      "duration_ms": 326720,
-      "name": "La Boda de Bel\u00e9n",
-      "url": "https://open.spotify.com/track/5M7SeoXBCxjNdP6R7Rb6y1"
+      "duration_ms": 392106,
+      "name": "Tu Me Recordar\u00e1s",
+      "url": "https://open.spotify.com/track/1FWsQmSjs8www0PjwXDb2f"
     },
     {
       "added_at": "2025-03-07 06:00:25",
@@ -127,38 +127,6 @@
     {
       "added_at": "2025-03-07 06:00:25",
       "album": {
-        "name": "Pa'lante",
-        "url": "https://open.spotify.com/album/5iphNcNTNLbwxGKmEnlVu3"
-      },
-      "artists": [
-        {
-          "name": "Willy Chirino",
-          "url": "https://open.spotify.com/artist/4dvonCK12HCv1UUryzRppO"
-        }
-      ],
-      "duration_ms": 258933,
-      "name": "Los Campeones De La Salsa",
-      "url": "https://open.spotify.com/track/4Ii4Fk8ylnGcPn0zQ8WIdB"
-    },
-    {
-      "added_at": "2025-03-07 06:00:25",
-      "album": {
-        "name": "Marcando la Distancia (La Nueva Generaci\u00f3n de la musica Cubana)",
-        "url": "https://open.spotify.com/album/1atq4NCh5u5kzxbRVN5Uyo"
-      },
-      "artists": [
-        {
-          "name": "Manolito y Su Trabuco",
-          "url": "https://open.spotify.com/artist/2UKgoW1uMnooKQtjLjnAWW"
-        }
-      ],
-      "duration_ms": 392106,
-      "name": "Tu Me Recordar\u00e1s",
-      "url": "https://open.spotify.com/track/1FWsQmSjs8www0PjwXDb2f"
-    },
-    {
-      "added_at": "2025-03-07 06:00:25",
-      "album": {
         "name": "GUACHINEO",
         "url": "https://open.spotify.com/album/4Be7kxk3DvOv7rqiEoliSc"
       },
@@ -175,6 +143,38 @@
       "duration_ms": 221538,
       "name": "GuaChiNeo \u2013 Con La Punta del Pie - Reparto / Repaton Edit",
       "url": "https://open.spotify.com/track/6Xwg7H3TScBF6Jy6RRG6on"
+    },
+    {
+      "added_at": "2025-03-07 06:00:25",
+      "album": {
+        "name": "Grandes \u00c9xitos",
+        "url": "https://open.spotify.com/album/0jydiznOtgqLLEj6ZBJQA3"
+      },
+      "artists": [
+        {
+          "name": "Manolito y Su Trabuco",
+          "url": "https://open.spotify.com/artist/2UKgoW1uMnooKQtjLjnAWW"
+        }
+      ],
+      "duration_ms": 326720,
+      "name": "La Boda de Bel\u00e9n",
+      "url": "https://open.spotify.com/track/5M7SeoXBCxjNdP6R7Rb6y1"
+    },
+    {
+      "added_at": "2025-03-07 06:00:25",
+      "album": {
+        "name": "Pa'lante",
+        "url": "https://open.spotify.com/album/5iphNcNTNLbwxGKmEnlVu3"
+      },
+      "artists": [
+        {
+          "name": "Willy Chirino",
+          "url": "https://open.spotify.com/artist/4dvonCK12HCv1UUryzRppO"
+        }
+      ],
+      "duration_ms": 258933,
+      "name": "Los Campeones De La Salsa",
+      "url": "https://open.spotify.com/track/4Ii4Fk8ylnGcPn0zQ8WIdB"
     },
     {
       "added_at": "2025-03-07 06:00:25",
@@ -647,18 +647,18 @@
     {
       "added_at": "2025-03-07 06:00:25",
       "album": {
-        "name": "Laberinto de Pasiones",
-        "url": "https://open.spotify.com/album/2A99uuzdqdWZg9wZh12Nyv"
+        "name": "Lo Mejor de la Charanga",
+        "url": "https://open.spotify.com/album/17BU5qXTnzlNo6ETqkBY2S"
       },
       "artists": [
         {
-          "name": "La Lupe",
-          "url": "https://open.spotify.com/artist/5YR49Hzg7h990JxfXuxm3a"
+          "name": "David Calzado y su Charanga Habanera",
+          "url": "https://open.spotify.com/artist/1AqDIElf5SS51c2fpG6WQw"
         }
       ],
-      "duration_ms": 177160,
-      "name": "Puro Teatro",
-      "url": "https://open.spotify.com/track/0DzEFFdQvaL47DD1B8bJ5C"
+      "duration_ms": 324493,
+      "name": "\u00a1Ay! Ay Amor",
+      "url": "https://open.spotify.com/track/5FxtsZEiJqNn9mCl4lAJKp"
     },
     {
       "added_at": "2025-03-07 06:00:25",
@@ -679,18 +679,18 @@
     {
       "added_at": "2025-03-07 06:00:25",
       "album": {
-        "name": "Lo Mejor de la Charanga",
-        "url": "https://open.spotify.com/album/17BU5qXTnzlNo6ETqkBY2S"
+        "name": "Laberinto de Pasiones",
+        "url": "https://open.spotify.com/album/2A99uuzdqdWZg9wZh12Nyv"
       },
       "artists": [
         {
-          "name": "David Calzado y su Charanga Habanera",
-          "url": "https://open.spotify.com/artist/1AqDIElf5SS51c2fpG6WQw"
+          "name": "La Lupe",
+          "url": "https://open.spotify.com/artist/5YR49Hzg7h990JxfXuxm3a"
         }
       ],
-      "duration_ms": 324493,
-      "name": "\u00a1Ay! Ay Amor",
-      "url": "https://open.spotify.com/track/5FxtsZEiJqNn9mCl4lAJKp"
+      "duration_ms": 177160,
+      "name": "Puro Teatro",
+      "url": "https://open.spotify.com/track/0DzEFFdQvaL47DD1B8bJ5C"
     },
     {
       "added_at": "2025-03-07 06:00:25",
@@ -731,6 +731,22 @@
     {
       "added_at": "2025-03-07 06:00:25",
       "album": {
+        "name": "Olvida Que Te Olvide",
+        "url": "https://open.spotify.com/album/6EwixuIBcRFYSZPoxeS0ng"
+      },
+      "artists": [
+        {
+          "name": "David Calzado y su Charanga Habanera",
+          "url": "https://open.spotify.com/artist/1AqDIElf5SS51c2fpG6WQw"
+        }
+      ],
+      "duration_ms": 226000,
+      "name": "Olvida Que Te Olvide",
+      "url": "https://open.spotify.com/track/7f9kaG29f9CfyIwHpNJGOH"
+    },
+    {
+      "added_at": "2025-03-07 06:00:25",
+      "album": {
         "name": "Camino al Cielo",
         "url": "https://open.spotify.com/album/72Tes06RKTTqOuImJivudD"
       },
@@ -759,22 +775,6 @@
       "duration_ms": 413080,
       "name": "Nube Pasajera",
       "url": "https://open.spotify.com/track/1vqojH8o4mxfyP2qJF0vyb"
-    },
-    {
-      "added_at": "2025-03-07 06:00:25",
-      "album": {
-        "name": "Olvida Que Te Olvide",
-        "url": "https://open.spotify.com/album/6EwixuIBcRFYSZPoxeS0ng"
-      },
-      "artists": [
-        {
-          "name": "David Calzado y su Charanga Habanera",
-          "url": "https://open.spotify.com/artist/1AqDIElf5SS51c2fpG6WQw"
-        }
-      ],
-      "duration_ms": 226000,
-      "name": "Olvida Que Te Olvide",
-      "url": "https://open.spotify.com/track/7f9kaG29f9CfyIwHpNJGOH"
     },
     {
       "added_at": "2025-03-07 06:00:25",

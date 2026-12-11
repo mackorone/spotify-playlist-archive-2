@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Les meilleures nouveaut\u00e9s de la vari\u00e9t\u00e9 fran\u00e7aise avec Ambre.\n\n",
+  "description": "Les meilleures nouveaut\u00e9s de la vari\u00e9t\u00e9 fran\u00e7aise avec Carbonne.\n\n",
   "name": "Fresh Vari\u00e9t\u00e9",
   "tracks": [
     {
@@ -272,7 +272,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 175893,
       "name": "Ailleurs",
       "url": "https://open.spotify.com/track/3RTQFIpITuWmeh0N4DpcFc"
@@ -424,6 +424,24 @@
       "duration_ms": 209272,
       "name": "Amour Propre",
       "url": "https://open.spotify.com/track/2tJwgIuMmG0XsuJ9LOl732"
+    },
+    {
+      "album": {
+        "name": "Amour Rod\u00e9o",
+        "url": "https://open.spotify.com/album/1g0Nr5ryY32wmanZEy56CY"
+      },
+      "artists": [
+        {
+          "name": "Elo\u00efz",
+          "url": "https://open.spotify.com/artist/1J7b2Snol73xTmYILnCk1t"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220866,
+      "name": "Amour Rod\u00e9o",
+      "url": "https://open.spotify.com/track/3MvpEJmsN7rbiIsoAw5iAm"
     },
     {
       "album": {
@@ -1088,7 +1106,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 149733,
       "name": "C'est tout moi",
       "url": "https://open.spotify.com/track/1gY9cOzRGtNwRmvDGGfEun"
@@ -1972,7 +1990,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147702,
       "name": "crash",
       "url": "https://open.spotify.com/track/31pVIAzSraGD26uL4bhj3H"
@@ -2590,6 +2608,28 @@
       "duration_ms": 174000,
       "name": "Dsl pas dsl",
       "url": "https://open.spotify.com/track/6gEw1z1oPFWocgk2ysI9xR"
+    },
+    {
+      "album": {
+        "name": "Du pareil au pire",
+        "url": "https://open.spotify.com/album/4nVhwMnTHSjwvT9BfN26r9"
+      },
+      "artists": [
+        {
+          "name": "Carbonne",
+          "url": "https://open.spotify.com/artist/2t0frJEIdex2PTwuLlGxDD"
+        },
+        {
+          "name": "Manu Chao",
+          "url": "https://open.spotify.com/artist/6wH6iStAh4KIaWfuhf0NYM"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153840,
+      "name": "Du pareil au pire",
+      "url": "https://open.spotify.com/track/7cwvN5QR7CPA2u67jTKBoj"
     },
     {
       "album": {
@@ -3678,6 +3718,24 @@
       "duration_ms": 173224,
       "name": "Hypersensible",
       "url": "https://open.spotify.com/track/16mqPjC4RwFPnH0UoDn7lA"
+    },
+    {
+      "album": {
+        "name": "H\u00f4tel Artemisia",
+        "url": "https://open.spotify.com/album/7FiJn7wV6AnHWUWONYRnMZ"
+      },
+      "artists": [
+        {
+          "name": "lowey",
+          "url": "https://open.spotify.com/artist/0bHn6CXor3W20fGzNqUe8P"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163091,
+      "name": "H\u00f4tel Artemisia",
+      "url": "https://open.spotify.com/track/0PIO2WjTdSbPdUORoAvFsd"
     },
     {
       "album": {
@@ -6480,7 +6538,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185146,
       "name": "L\u00e0-bas c'est mieux",
       "url": "https://open.spotify.com/track/7GgbK0tU5ikCwtlbKpX4WI"
@@ -7368,6 +7426,24 @@
       "duration_ms": 156655,
       "name": "M\u00eame bois",
       "url": "https://open.spotify.com/track/4EHRdbCLmRnW2jTvaoozh5"
+    },
+    {
+      "album": {
+        "name": "M\u00eame si",
+        "url": "https://open.spotify.com/album/54uXdabUOMD3Q5phVyv8Qj"
+      },
+      "artists": [
+        {
+          "name": "Alien",
+          "url": "https://open.spotify.com/artist/5Y80Kn16d4undgMzx4SaYS"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198533,
+      "name": "M\u00eame si",
+      "url": "https://open.spotify.com/track/7EQLMcYlD81hgh3NqeiMMw"
     },
     {
       "album": {
@@ -9232,7 +9308,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151133,
       "name": "Rends-moi mes secondes",
       "url": "https://open.spotify.com/track/7Fib92j6rWWhyIkN8goIxg"
@@ -9326,6 +9402,24 @@
       "duration_ms": 168813,
       "name": "Rien \u00e0 carrer",
       "url": "https://open.spotify.com/track/2Z6pOBVtqEktMXd4jyLvHi"
+    },
+    {
+      "album": {
+        "name": "Rien \u00e0 faire",
+        "url": "https://open.spotify.com/album/4dH55M6d0bH7C4vNWtQl6a"
+      },
+      "artists": [
+        {
+          "name": "Ad\u00e8le & Robin",
+          "url": "https://open.spotify.com/artist/1C04qPsvqhYBJhpWGCIFo8"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149626,
+      "name": "Rien \u00e0 faire",
+      "url": "https://open.spotify.com/track/3hs1j2nCtT0z7wIcm2nIzS"
     },
     {
       "album": {
@@ -9640,6 +9734,24 @@
       "duration_ms": 171773,
       "name": "Sant\u00e9 mentale",
       "url": "https://open.spotify.com/track/7igfJ7OJ0Y7BFs80ilvfsD"
+    },
+    {
+      "album": {
+        "name": "(Re)belle",
+        "url": "https://open.spotify.com/album/3aAOQOzk2Iso145hyJ65Nu"
+      },
+      "artists": [
+        {
+          "name": "Ad\u00e8le Castillon",
+          "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194093,
+      "name": "Sdk",
+      "url": "https://open.spotify.com/track/0XkNrYM8C6wVIaHmictwQI"
     },
     {
       "album": {
@@ -11992,7 +12104,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 189000,
       "name": "\u00catre moi (d\u00e9guis\u00e9\u00b7e en fleur)",
       "url": "https://open.spotify.com/track/2ctJxIV3dpToTzoJvgPiNW"

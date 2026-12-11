@@ -1,12 +1,12 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167603,
+  "num_followers": 167604,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAkkis4seIhi4qgRp28aYXSZLNsT",
+  "snapshot_id": "AAAAAPCW8Az8kqJH7pNZNgoUx+ihlEkk",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:23",
@@ -391,6 +391,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Godzilla",
+        "url": "https://open.spotify.com/album/2E2jt5kAro9LBfauaoynM6"
+      },
+      "artists": [
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        }
+      ],
+      "duration_ms": 223912,
+      "name": "Godzilla",
+      "url": "https://open.spotify.com/track/1pUBYFaXLMURNA6Slof9Mm"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Messed Up",
         "url": "https://open.spotify.com/album/5lnTtWSd9nFA6eCjWy7zal"
       },
@@ -411,22 +427,6 @@
       "duration_ms": 156342,
       "name": "Messed Up",
       "url": "https://open.spotify.com/track/5B7tYgOD3Fuf9ld9WKdqzX"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Godzilla",
-        "url": "https://open.spotify.com/album/2E2jt5kAro9LBfauaoynM6"
-      },
-      "artists": [
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        }
-      ],
-      "duration_ms": 223912,
-      "name": "Godzilla",
-      "url": "https://open.spotify.com/track/1pUBYFaXLMURNA6Slof9Mm"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -531,6 +531,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Walk Me Home",
+        "url": "https://open.spotify.com/album/1ZFIY00uezLMwQ6onJgQfj"
+      },
+      "artists": [
+        {
+          "name": "Buunshin",
+          "url": "https://open.spotify.com/artist/5ucX3eT8wlEQGRVwUyeqBj"
+        },
+        {
+          "name": "Taiki Nulight",
+          "url": "https://open.spotify.com/artist/4QWmN97HRZya55JvxN3I5a"
+        }
+      ],
+      "duration_ms": 185142,
+      "name": "Walk Me Home",
+      "url": "https://open.spotify.com/track/2NvheXcCYF4UokbKoOiHOE"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Golden Hour",
         "url": "https://open.spotify.com/album/1v7qNQqm5gCsn0jMKMAPEF"
       },
@@ -551,26 +571,6 @@
       "duration_ms": 231724,
       "name": "Golden Hour",
       "url": "https://open.spotify.com/track/4rkyb6hRKzSo2LYqqFheQG"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Walk Me Home",
-        "url": "https://open.spotify.com/album/1ZFIY00uezLMwQ6onJgQfj"
-      },
-      "artists": [
-        {
-          "name": "Buunshin",
-          "url": "https://open.spotify.com/artist/5ucX3eT8wlEQGRVwUyeqBj"
-        },
-        {
-          "name": "Taiki Nulight",
-          "url": "https://open.spotify.com/artist/4QWmN97HRZya55JvxN3I5a"
-        }
-      ],
-      "duration_ms": 185142,
-      "name": "Walk Me Home",
-      "url": "https://open.spotify.com/track/2NvheXcCYF4UokbKoOiHOE"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -603,18 +603,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Piano Shadow",
-        "url": "https://open.spotify.com/album/3HsOsRulDvmrFKRBY7etCo"
+        "name": "IDENTITY",
+        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
       },
       "artists": [
         {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+          "name": "Skepsis",
+          "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
+        },
+        {
+          "name": "Window Kid",
+          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
         }
       ],
-      "duration_ms": 184827,
-      "name": "Piano Shadow",
-      "url": "https://open.spotify.com/track/4umfqOB9sLSJmk1o2fizFQ"
+      "duration_ms": 138857,
+      "name": "Stepped Out",
+      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -639,22 +643,18 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "IDENTITY",
-        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
+        "name": "Piano Shadow",
+        "url": "https://open.spotify.com/album/3HsOsRulDvmrFKRBY7etCo"
       },
       "artists": [
         {
-          "name": "Skepsis",
-          "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
-        },
-        {
-          "name": "Window Kid",
-          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
         }
       ],
-      "duration_ms": 138857,
-      "name": "Stepped Out",
-      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
+      "duration_ms": 184827,
+      "name": "Piano Shadow",
+      "url": "https://open.spotify.com/track/4umfqOB9sLSJmk1o2fizFQ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -707,22 +707,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Shadow Reign",
-        "url": "https://open.spotify.com/album/7mZ8hnwE151WQ2QHqdWJkL"
-      },
-      "artists": [
-        {
-          "name": "A.M.C",
-          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
-        }
-      ],
-      "duration_ms": 159085,
-      "name": "Shadow Reign",
-      "url": "https://open.spotify.com/track/17l0gx7CDNlExrTIZh1xmJ"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Genesis",
         "url": "https://open.spotify.com/album/148Q7hPB952pZtT5zoid5T"
       },
@@ -743,6 +727,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Shadow Reign",
+        "url": "https://open.spotify.com/album/7mZ8hnwE151WQ2QHqdWJkL"
+      },
+      "artists": [
+        {
+          "name": "A.M.C",
+          "url": "https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ"
+        }
+      ],
+      "duration_ms": 159085,
+      "name": "Shadow Reign",
+      "url": "https://open.spotify.com/track/17l0gx7CDNlExrTIZh1xmJ"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Genesis II",
         "url": "https://open.spotify.com/album/3mkvfsafNXE0Yh0sJE7znC"
       },
@@ -755,6 +755,22 @@
       "duration_ms": 222068,
       "name": "Genesis II",
       "url": "https://open.spotify.com/track/6jkFiUGy2bKFREJ7nJcwtl"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Cash4Gold / Close2Mine",
+        "url": "https://open.spotify.com/album/5cdjwCb7EPCiLG9RtfnjBX"
+      },
+      "artists": [
+        {
+          "name": "Nectax",
+          "url": "https://open.spotify.com/artist/1UV1OG68pz1eNhIS2J0UOf"
+        }
+      ],
+      "duration_ms": 192861,
+      "name": "Cash4Gold",
+      "url": "https://open.spotify.com/track/1Fr6RsdLxupOXUVno8KWmW"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -783,18 +799,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Cash4Gold / Close2Mine",
-        "url": "https://open.spotify.com/album/5cdjwCb7EPCiLG9RtfnjBX"
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
       },
       "artists": [
         {
-          "name": "Nectax",
-          "url": "https://open.spotify.com/artist/1UV1OG68pz1eNhIS2J0UOf"
+          "name": "Mefjus",
+          "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
+        },
+        {
+          "name": "Kate McGill",
+          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
         }
       ],
-      "duration_ms": 192861,
-      "name": "Cash4Gold",
-      "url": "https://open.spotify.com/track/1Fr6RsdLxupOXUVno8KWmW"
+      "duration_ms": 251162,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -823,22 +843,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Weightless",
-        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
+        "name": "Nakal (ft. Eka)",
+        "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
       },
       "artists": [
         {
-          "name": "Mefjus",
-          "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
+          "name": "Halogenix",
+          "url": "https://open.spotify.com/artist/24eQxPRLv3UMwEIo6mawVW"
         },
         {
-          "name": "Kate McGill",
-          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
+          "name": "JD. REID",
+          "url": "https://open.spotify.com/artist/7qKjoXJornKJBClL7kucsZ"
         }
       ],
-      "duration_ms": 251162,
-      "name": "Weightless",
-      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
+      "duration_ms": 183506,
+      "name": "Nakal (ft. Eka)",
+      "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -863,22 +883,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Nakal (ft. Eka)",
-        "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
+        "name": "Blackout (Voltage Remix)",
+        "url": "https://open.spotify.com/album/62Z9u48jMTlz43VdCpEwY0"
       },
       "artists": [
         {
-          "name": "Halogenix",
-          "url": "https://open.spotify.com/artist/24eQxPRLv3UMwEIo6mawVW"
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
         },
         {
-          "name": "JD. REID",
-          "url": "https://open.spotify.com/artist/7qKjoXJornKJBClL7kucsZ"
+          "name": "Todd Terry",
+          "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu"
         }
       ],
-      "duration_ms": 183506,
-      "name": "Nakal (ft. Eka)",
-      "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
+      "duration_ms": 312938,
+      "name": "Blackout (Voltage Remix)",
+      "url": "https://open.spotify.com/track/0okNpqqpwhuNLzYCKUJTQB"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -903,42 +923,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Blackout (Voltage Remix)",
-        "url": "https://open.spotify.com/album/62Z9u48jMTlz43VdCpEwY0"
-      },
-      "artists": [
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        },
-        {
-          "name": "Todd Terry",
-          "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu"
-        }
-      ],
-      "duration_ms": 312938,
-      "name": "Blackout (Voltage Remix)",
-      "url": "https://open.spotify.com/track/0okNpqqpwhuNLzYCKUJTQB"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Top Of My Game",
-        "url": "https://open.spotify.com/album/7kC0H6RKxFX9VaDlIOrgKX"
-      },
-      "artists": [
-        {
-          "name": "Control Alt Delete",
-          "url": "https://open.spotify.com/artist/67vd9gNF4DOLk91mqL6Jkd"
-        }
-      ],
-      "duration_ms": 192514,
-      "name": "Top Of My Game",
-      "url": "https://open.spotify.com/track/5b5D3Bjd9eyx4rLH39WyHT"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Winner",
         "url": "https://open.spotify.com/album/6zyPEuxwgovdnQQAAhv5SQ"
       },
@@ -959,6 +943,22 @@
       "duration_ms": 209655,
       "name": "Winner",
       "url": "https://open.spotify.com/track/3kB3o4vzt1NxMbKKv5VHaJ"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Top Of My Game",
+        "url": "https://open.spotify.com/album/7kC0H6RKxFX9VaDlIOrgKX"
+      },
+      "artists": [
+        {
+          "name": "Control Alt Delete",
+          "url": "https://open.spotify.com/artist/67vd9gNF4DOLk91mqL6Jkd"
+        }
+      ],
+      "duration_ms": 192514,
+      "name": "Top Of My Game",
+      "url": "https://open.spotify.com/track/5b5D3Bjd9eyx4rLH39WyHT"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1163,6 +1163,42 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Explorer",
+        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
+      },
+      "artists": [
+        {
+          "name": "TJB",
+          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
+        },
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        }
+      ],
+      "duration_ms": 248060,
+      "name": "Explorer",
+      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Sensation",
+        "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
+      },
+      "artists": [
+        {
+          "name": "T-Lex",
+          "url": "https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL"
+        }
+      ],
+      "duration_ms": 224914,
+      "name": "Sensation",
+      "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Diamonds",
         "url": "https://open.spotify.com/album/2eZH1iX2yegT5rtfqf8mIc"
       },
@@ -1219,42 +1255,6 @@
       "duration_ms": 166285,
       "name": "Area Farda",
       "url": "https://open.spotify.com/track/3AHONzAiXQFewWxI96vYi1"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Sensation",
-        "url": "https://open.spotify.com/album/0wJXjMUsEP6Tj7g9j5P2mZ"
-      },
-      "artists": [
-        {
-          "name": "T-Lex",
-          "url": "https://open.spotify.com/artist/3diWJAdGxsO9OT4cRe0khL"
-        }
-      ],
-      "duration_ms": 224914,
-      "name": "Sensation",
-      "url": "https://open.spotify.com/track/0jReKZtVcTUxDPXMbuD7aF"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Explorer",
-        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
-      },
-      "artists": [
-        {
-          "name": "TJB",
-          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
-        },
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        }
-      ],
-      "duration_ms": 248060,
-      "name": "Explorer",
-      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1495,6 +1495,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Junt / This Or That",
+        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
+      },
+      "artists": [
+        {
+          "name": "skantia",
+          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
+        }
+      ],
+      "duration_ms": 204943,
+      "name": "Junt",
+      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Forever",
         "url": "https://open.spotify.com/album/6kuPjoX0uIkkoUKTt51ScD"
       },
@@ -1527,22 +1543,6 @@
       "duration_ms": 213793,
       "name": "Told Em - VIP",
       "url": "https://open.spotify.com/track/0Xx8pbfMv4OOoMQzNpjUkL"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Junt / This Or That",
-        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
-      },
-      "artists": [
-        {
-          "name": "skantia",
-          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
-        }
-      ],
-      "duration_ms": 204943,
-      "name": "Junt",
-      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1695,26 +1695,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "WAR",
-        "url": "https://open.spotify.com/album/0aDqiRhqWa21aHWEVqqKv8"
-      },
-      "artists": [
-        {
-          "name": "SEMPA",
-          "url": "https://open.spotify.com/artist/3zB3FoF3rsKoqa1ZlXJMbQ"
-        },
-        {
-          "name": "Killa P",
-          "url": "https://open.spotify.com/artist/0yZqTQF0ULKX2gFE6fBHXZ"
-        }
-      ],
-      "duration_ms": 171639,
-      "name": "WAR",
-      "url": "https://open.spotify.com/track/5UTZGfQgbDmJvyL4LxnCQc"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Hot (Niall T Remix)",
         "url": "https://open.spotify.com/album/5283nItqUmYJJRompTzyzh"
       },
@@ -1731,6 +1711,26 @@
       "duration_ms": 139142,
       "name": "Hot - Niall T Remix",
       "url": "https://open.spotify.com/track/7A1Ordhe6P9MARHxG5S8Cb"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "WAR",
+        "url": "https://open.spotify.com/album/0aDqiRhqWa21aHWEVqqKv8"
+      },
+      "artists": [
+        {
+          "name": "SEMPA",
+          "url": "https://open.spotify.com/artist/3zB3FoF3rsKoqa1ZlXJMbQ"
+        },
+        {
+          "name": "Killa P",
+          "url": "https://open.spotify.com/artist/0yZqTQF0ULKX2gFE6fBHXZ"
+        }
+      ],
+      "duration_ms": 171639,
+      "name": "WAR",
+      "url": "https://open.spotify.com/track/5UTZGfQgbDmJvyL4LxnCQc"
     },
     {
       "added_at": "2026-12-04 00:00:23",

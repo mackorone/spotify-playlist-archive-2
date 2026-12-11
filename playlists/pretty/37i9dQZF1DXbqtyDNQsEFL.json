@@ -1,13 +1,33 @@
 {
   "description": "Gospel songs to get you in the spirit. Whether you are happy or need company to feel better, this is the right one! Cover:  Pastor Courage",
-  "num_followers": 122443,
+  "num_followers": 122460,
   "original_name": "Be Lifted ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAA3DwSqEyH/7YpHAv49m571cOuDv",
+  "snapshot_id": "AAAAAF9UzoR8+400NdXHd1H9FXcIpPaW",
   "tracks": [
+    {
+      "added_at": "2026-12-11 00:01:57",
+      "album": {
+        "name": "Rise Again",
+        "url": "https://open.spotify.com/album/5FrJflz2EWkq9f03XQEx5D"
+      },
+      "artists": [
+        {
+          "name": "yoyo michael",
+          "url": "https://open.spotify.com/artist/2UJIApZoVW4enFYjW39Tfv"
+        },
+        {
+          "name": "nedrich",
+          "url": "https://open.spotify.com/artist/4sB1pk30amMaMVQhAkxACL"
+        }
+      ],
+      "duration_ms": 223448,
+      "name": "Rise Again",
+      "url": "https://open.spotify.com/track/22hwQsNi8ZXbldgBnRGdXm"
+    },
     {
       "added_at": "2025-09-05 00:01:24",
       "album": {
@@ -33,6 +53,22 @@
       "url": "https://open.spotify.com/track/5O306r2a9Nl7rm5ZlaTqka"
     },
     {
+      "added_at": "2026-11-27 00:01:30",
+      "album": {
+        "name": "Dis One",
+        "url": "https://open.spotify.com/album/6XoztUqwQmWcBYnzuoKRFH"
+      },
+      "artists": [
+        {
+          "name": "Sinach",
+          "url": "https://open.spotify.com/artist/6hKHFC67DZJNw9tg1l0lIe"
+        }
+      ],
+      "duration_ms": 350000,
+      "name": "Dis One",
+      "url": "https://open.spotify.com/track/3tmXmtN7u95t9aml3jh4oq"
+    },
+    {
       "added_at": "2025-02-21 00:01:30",
       "album": {
         "name": "Mighty Name of Jesus & This Place (Live)",
@@ -51,22 +87,6 @@
       "duration_ms": 482500,
       "name": "Mighty Name of Jesus - Live",
       "url": "https://open.spotify.com/track/1ysuxhzGyjJPpqPQQyK8Uw"
-    },
-    {
-      "added_at": "2026-11-27 00:01:30",
-      "album": {
-        "name": "Dis One",
-        "url": "https://open.spotify.com/album/6XoztUqwQmWcBYnzuoKRFH"
-      },
-      "artists": [
-        {
-          "name": "Sinach",
-          "url": "https://open.spotify.com/artist/6hKHFC67DZJNw9tg1l0lIe"
-        }
-      ],
-      "duration_ms": 350000,
-      "name": "Dis One",
-      "url": "https://open.spotify.com/track/3tmXmtN7u95t9aml3jh4oq"
     },
     {
       "added_at": "2023-12-15 00:01:00",
@@ -95,6 +115,26 @@
       "duration_ms": 597481,
       "name": "In The Room (feat. Tasha Cobbs Leonard, Chandler Moore, Naomi Raine)",
       "url": "https://open.spotify.com/track/6CDRgl9dpXRV8yaUPi931k"
+    },
+    {
+      "added_at": "2026-12-11 00:01:57",
+      "album": {
+        "name": "No Limit",
+        "url": "https://open.spotify.com/album/3CxzvzflNL1bqFDI7PZs4h"
+      },
+      "artists": [
+        {
+          "name": "Tomi Favored",
+          "url": "https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ"
+        },
+        {
+          "name": "Spirit of Prophecy",
+          "url": "https://open.spotify.com/artist/47QqOqn5ySXFRyTezxJRBF"
+        }
+      ],
+      "duration_ms": 221098,
+      "name": "No Limit",
+      "url": "https://open.spotify.com/track/7mPQUotuockXEOjRel1j7R"
     },
     {
       "added_at": "2025-06-06 00:01:28",
@@ -157,6 +197,26 @@
       "url": "https://open.spotify.com/track/2TfDq6YUBAiX09xTlH2bhX"
     },
     {
+      "added_at": "2026-09-04 00:01:09",
+      "album": {
+        "name": "Gimme That",
+        "url": "https://open.spotify.com/album/4ZvUCGzodC3vReNYMwieBF"
+      },
+      "artists": [
+        {
+          "name": "Malcolm Rue",
+          "url": "https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H"
+        },
+        {
+          "name": "A Tribe Apart",
+          "url": "https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21"
+        }
+      ],
+      "duration_ms": 175542,
+      "name": "Gimme That",
+      "url": "https://open.spotify.com/track/0VXBzkmEvAdPkd1NwogcK5"
+    },
+    {
       "added_at": "2023-12-15 00:01:00",
       "album": {
         "name": "Too Faithful",
@@ -171,6 +231,26 @@
       "duration_ms": 370964,
       "name": "Too Faithful",
       "url": "https://open.spotify.com/track/0XmK2zPgY1t1msdf1jyhHw"
+    },
+    {
+      "added_at": "2026-11-20 00:01:47",
+      "album": {
+        "name": "GIVE ME",
+        "url": "https://open.spotify.com/album/3paOK3wNEQk0sUceaOsDTZ"
+      },
+      "artists": [
+        {
+          "name": "Dj Fetty",
+          "url": "https://open.spotify.com/artist/2ZluNFnnyxXaXTJZKxxq04"
+        },
+        {
+          "name": "Nicole Muwanguzi",
+          "url": "https://open.spotify.com/artist/4VxJ2U3lwbVzELpy79S03b"
+        }
+      ],
+      "duration_ms": 215555,
+      "name": "GIVE ME",
+      "url": "https://open.spotify.com/track/5TuvI3D3vRXYYeucdaIRxt"
     },
     {
       "added_at": "2025-12-26 00:01:39",
@@ -191,26 +271,6 @@
       "duration_ms": 607129,
       "name": "Amioluwa",
       "url": "https://open.spotify.com/track/2taXjxwpS0Mrl3PqdwWHPu"
-    },
-    {
-      "added_at": "2026-09-04 00:01:09",
-      "album": {
-        "name": "Gimme That",
-        "url": "https://open.spotify.com/album/4ZvUCGzodC3vReNYMwieBF"
-      },
-      "artists": [
-        {
-          "name": "Malcolm Rue",
-          "url": "https://open.spotify.com/artist/22eqNziE8ta7JfDrEkUx8H"
-        },
-        {
-          "name": "A Tribe Apart",
-          "url": "https://open.spotify.com/artist/340V5J1uTrpMO40hEHmN21"
-        }
-      ],
-      "duration_ms": 175542,
-      "name": "Gimme That",
-      "url": "https://open.spotify.com/track/0VXBzkmEvAdPkd1NwogcK5"
     },
     {
       "added_at": "2023-12-15 00:01:00",
@@ -237,24 +297,24 @@
       "url": "https://open.spotify.com/track/4vH0rypLr1NgyymAXehhgG"
     },
     {
-      "added_at": "2026-11-20 00:01:47",
+      "added_at": "2026-12-11 00:01:57",
       "album": {
-        "name": "GIVE ME",
-        "url": "https://open.spotify.com/album/3paOK3wNEQk0sUceaOsDTZ"
+        "name": "Help me Lord",
+        "url": "https://open.spotify.com/album/0u0ibfcRHFTQPVZgUXSwEN"
       },
       "artists": [
         {
-          "name": "Dj Fetty",
-          "url": "https://open.spotify.com/artist/2ZluNFnnyxXaXTJZKxxq04"
+          "name": "ToLmusic",
+          "url": "https://open.spotify.com/artist/4cCnxbnfiFhwZQnEmQf5Dt"
         },
         {
-          "name": "Nicole Muwanguzi",
-          "url": "https://open.spotify.com/artist/4VxJ2U3lwbVzELpy79S03b"
+          "name": "Enoch Oniyide",
+          "url": "https://open.spotify.com/artist/5s8UuEADdzsVc9vP3Y92ST"
         }
       ],
-      "duration_ms": 215555,
-      "name": "GIVE ME",
-      "url": "https://open.spotify.com/track/5TuvI3D3vRXYYeucdaIRxt"
+      "duration_ms": 302751,
+      "name": "Help me Lord",
+      "url": "https://open.spotify.com/track/0YZLgz90ERrWefRyTbUIXE"
     },
     {
       "added_at": "2025-05-16 00:01:33",
@@ -275,6 +335,38 @@
       "duration_ms": 299468,
       "name": "No Turning Back II",
       "url": "https://open.spotify.com/track/5VKXfM7SWob2onq118RjYJ"
+    },
+    {
+      "added_at": "2026-10-23 00:01:13",
+      "album": {
+        "name": "MY TIME",
+        "url": "https://open.spotify.com/album/5dNwbBQ8QaFlbB1M0U1hJt"
+      },
+      "artists": [
+        {
+          "name": "Macjosh",
+          "url": "https://open.spotify.com/artist/4BqqI6vV1XdB5UbH2qhXak"
+        }
+      ],
+      "duration_ms": 183673,
+      "name": "MY TIME",
+      "url": "https://open.spotify.com/track/6WWAm7CghPd9tUVrGrZNt3"
+    },
+    {
+      "added_at": "2026-10-30 00:01:15",
+      "album": {
+        "name": "Blow My Mind Pro Max",
+        "url": "https://open.spotify.com/album/0dh6LqcVjnbXpxd070Almj"
+      },
+      "artists": [
+        {
+          "name": "Delight Munachy",
+          "url": "https://open.spotify.com/artist/4HHLYB6bM6IuVvr2uOKj3P"
+        }
+      ],
+      "duration_ms": 210576,
+      "name": "Blow My Mind Pro Max",
+      "url": "https://open.spotify.com/track/5QjjIdM4FokCzT7tnIJTDq"
     },
     {
       "added_at": "2025-09-05 00:01:24",
@@ -335,38 +427,6 @@
       "duration_ms": 168000,
       "name": "Jireh (My Provider)",
       "url": "https://open.spotify.com/track/4pR4oQJULf7FDB54TleMyH"
-    },
-    {
-      "added_at": "2026-10-23 00:01:13",
-      "album": {
-        "name": "MY TIME",
-        "url": "https://open.spotify.com/album/5dNwbBQ8QaFlbB1M0U1hJt"
-      },
-      "artists": [
-        {
-          "name": "Macjosh",
-          "url": "https://open.spotify.com/artist/4BqqI6vV1XdB5UbH2qhXak"
-        }
-      ],
-      "duration_ms": 183673,
-      "name": "MY TIME",
-      "url": "https://open.spotify.com/track/6WWAm7CghPd9tUVrGrZNt3"
-    },
-    {
-      "added_at": "2026-10-30 00:01:15",
-      "album": {
-        "name": "Blow My Mind Pro Max",
-        "url": "https://open.spotify.com/album/0dh6LqcVjnbXpxd070Almj"
-      },
-      "artists": [
-        {
-          "name": "Delight Munachy",
-          "url": "https://open.spotify.com/artist/4HHLYB6bM6IuVvr2uOKj3P"
-        }
-      ],
-      "duration_ms": 210576,
-      "name": "Blow My Mind Pro Max",
-      "url": "https://open.spotify.com/track/5QjjIdM4FokCzT7tnIJTDq"
     },
     {
       "added_at": "2024-06-28 00:01:00",
@@ -741,6 +801,26 @@
       "url": "https://open.spotify.com/track/6lrhr9KAExOwMopLB7WBgV"
     },
     {
+      "added_at": "2026-07-17 00:01:13",
+      "album": {
+        "name": "Good Day",
+        "url": "https://open.spotify.com/album/3kVJzvm2tmOFNejHVF9lAc"
+      },
+      "artists": [
+        {
+          "name": "Rotimikeys",
+          "url": "https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR"
+        },
+        {
+          "name": "Greatman Takit",
+          "url": "https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH"
+        }
+      ],
+      "duration_ms": 173637,
+      "name": "Good Day",
+      "url": "https://open.spotify.com/track/4E16BzgoGUXLPbRQGPuBZx"
+    },
+    {
       "added_at": "2026-01-09 00:01:28",
       "album": {
         "name": "SATISFIED",
@@ -765,24 +845,20 @@
       "url": "https://open.spotify.com/track/02UAAdtYBua2p4Rj7qHjer"
     },
     {
-      "added_at": "2026-07-17 00:01:13",
+      "added_at": "2023-12-15 00:01:00",
       "album": {
-        "name": "Good Day",
-        "url": "https://open.spotify.com/album/3kVJzvm2tmOFNejHVF9lAc"
+        "name": "Victory",
+        "url": "https://open.spotify.com/album/5Ey8poQmq9WAuTlHBwHPZ6"
       },
       "artists": [
         {
-          "name": "Rotimikeys",
-          "url": "https://open.spotify.com/artist/6kMfCacgijUReCAskGVQwR"
-        },
-        {
-          "name": "Greatman Takit",
-          "url": "https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH"
+          "name": "Eben",
+          "url": "https://open.spotify.com/artist/5vJ3Jo3CZKmiYSUDdm6lpm"
         }
       ],
-      "duration_ms": 173637,
-      "name": "Good Day",
-      "url": "https://open.spotify.com/track/4E16BzgoGUXLPbRQGPuBZx"
+      "duration_ms": 369529,
+      "name": "Jesus at the Centre",
+      "url": "https://open.spotify.com/track/6vxVWANYDzpoWJcF4vVbr2"
     },
     {
       "added_at": "2025-10-10 00:01:08",
@@ -803,22 +879,6 @@
       "duration_ms": 426655,
       "name": "Anointed",
       "url": "https://open.spotify.com/track/0DOc9cCC5j07CXIAC02onH"
-    },
-    {
-      "added_at": "2023-12-15 00:01:00",
-      "album": {
-        "name": "Victory",
-        "url": "https://open.spotify.com/album/5Ey8poQmq9WAuTlHBwHPZ6"
-      },
-      "artists": [
-        {
-          "name": "Eben",
-          "url": "https://open.spotify.com/artist/5vJ3Jo3CZKmiYSUDdm6lpm"
-        }
-      ],
-      "duration_ms": 369529,
-      "name": "Jesus at the Centre",
-      "url": "https://open.spotify.com/track/6vxVWANYDzpoWJcF4vVbr2"
     },
     {
       "added_at": "2026-10-30 00:01:15",
@@ -853,26 +913,6 @@
       "url": "https://open.spotify.com/track/5WDbJHOq4PksAQVxQbWEQV"
     },
     {
-      "added_at": "2023-12-15 00:01:00",
-      "album": {
-        "name": "TOBECHUKWU",
-        "url": "https://open.spotify.com/album/47LudPhVqHz7bEEuM4LUcr"
-      },
-      "artists": [
-        {
-          "name": "Nathaniel Bassey",
-          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
-        },
-        {
-          "name": "MERCY CHINWO BLESSED",
-          "url": "https://open.spotify.com/artist/1wo9fKt92KBDi8UxJyGFJI"
-        }
-      ],
-      "duration_ms": 487711,
-      "name": "TOBECHUKWU",
-      "url": "https://open.spotify.com/track/0gsd7GzrNK9f1sDCWp6TUh"
-    },
-    {
       "added_at": "2026-10-02 00:01:21",
       "album": {
         "name": "NO WEAPON",
@@ -891,6 +931,26 @@
       "duration_ms": 611560,
       "name": "NO WEAPON",
       "url": "https://open.spotify.com/track/6N6HfrP1uSQUKrRDbKr8eF"
+    },
+    {
+      "added_at": "2023-12-15 00:01:00",
+      "album": {
+        "name": "TOBECHUKWU",
+        "url": "https://open.spotify.com/album/47LudPhVqHz7bEEuM4LUcr"
+      },
+      "artists": [
+        {
+          "name": "Nathaniel Bassey",
+          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
+        },
+        {
+          "name": "MERCY CHINWO BLESSED",
+          "url": "https://open.spotify.com/artist/1wo9fKt92KBDi8UxJyGFJI"
+        }
+      ],
+      "duration_ms": 487711,
+      "name": "TOBECHUKWU",
+      "url": "https://open.spotify.com/track/0gsd7GzrNK9f1sDCWp6TUh"
     },
     {
       "added_at": "2024-06-10 13:52:15",
@@ -953,6 +1013,22 @@
       "url": "https://open.spotify.com/track/6PG6ax7e9yKzZ7whHsfWHJ"
     },
     {
+      "added_at": "2025-10-31 00:01:29",
+      "album": {
+        "name": "Clarity",
+        "url": "https://open.spotify.com/album/7d3NnGMjzV8ZSFiveyTNGY"
+      },
+      "artists": [
+        {
+          "name": "No\u00ebl Mio",
+          "url": "https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta"
+        }
+      ],
+      "duration_ms": 140769,
+      "name": "Me & My Jesus",
+      "url": "https://open.spotify.com/track/4JWi6Q3LSBu8r3hBaWnIKI"
+    },
+    {
       "added_at": "2023-12-15 00:01:00",
       "album": {
         "name": "Olorun Agbaye - You Are Mighty",
@@ -975,22 +1051,6 @@
       "duration_ms": 438744,
       "name": "Olorun Agbaye - You Are Mighty",
       "url": "https://open.spotify.com/track/05o0RoSQ1pQFvHe54uFUZf"
-    },
-    {
-      "added_at": "2025-10-31 00:01:29",
-      "album": {
-        "name": "Clarity",
-        "url": "https://open.spotify.com/album/7d3NnGMjzV8ZSFiveyTNGY"
-      },
-      "artists": [
-        {
-          "name": "No\u00ebl Mio",
-          "url": "https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta"
-        }
-      ],
-      "duration_ms": 140769,
-      "name": "Me & My Jesus",
-      "url": "https://open.spotify.com/track/4JWi6Q3LSBu8r3hBaWnIKI"
     },
     {
       "added_at": "2024-09-13 00:01:00",
@@ -1125,22 +1185,6 @@
       "url": "https://open.spotify.com/track/0mdAgU0AmtvFkQAwnpEpKz"
     },
     {
-      "added_at": "2026-10-23 00:01:13",
-      "album": {
-        "name": "Locked In",
-        "url": "https://open.spotify.com/album/48nM78Gx7RxQHOPx0prot4"
-      },
-      "artists": [
-        {
-          "name": "Saelem",
-          "url": "https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb"
-        }
-      ],
-      "duration_ms": 180923,
-      "name": "Locked In",
-      "url": "https://open.spotify.com/track/4CLnVtnk9008KqvBUnsyuE"
-    },
-    {
       "added_at": "2025-07-25 00:01:13",
       "album": {
         "name": "Generation Intimacy (Live)",
@@ -1159,6 +1203,22 @@
       "duration_ms": 817168,
       "name": "Jesu - Live",
       "url": "https://open.spotify.com/track/4RyKKCSQOyuiiIY2t5dEgN"
+    },
+    {
+      "added_at": "2026-10-23 00:01:13",
+      "album": {
+        "name": "Locked In",
+        "url": "https://open.spotify.com/album/48nM78Gx7RxQHOPx0prot4"
+      },
+      "artists": [
+        {
+          "name": "Saelem",
+          "url": "https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb"
+        }
+      ],
+      "duration_ms": 180923,
+      "name": "Locked In",
+      "url": "https://open.spotify.com/track/4CLnVtnk9008KqvBUnsyuE"
     },
     {
       "added_at": "2023-12-15 00:01:00",
@@ -1217,6 +1277,22 @@
       "url": "https://open.spotify.com/track/46bcoIj9BhA7395s5tlZMN"
     },
     {
+      "added_at": "2026-01-30 00:01:24",
+      "album": {
+        "name": "Walk On Water (Live)",
+        "url": "https://open.spotify.com/album/1G24vc9iGCGr77IELGJnGW"
+      },
+      "artists": [
+        {
+          "name": "kaestrings",
+          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
+        }
+      ],
+      "duration_ms": 538235,
+      "name": "Walk On Water - Live",
+      "url": "https://open.spotify.com/track/7fZfxFBVBko3TfSSQvgFTX"
+    },
+    {
       "added_at": "2026-07-17 00:01:13",
       "album": {
         "name": "Yours Truly",
@@ -1235,22 +1311,6 @@
       "duration_ms": 173153,
       "name": "Yours Truly",
       "url": "https://open.spotify.com/track/47EuJYd1DTp6osZcwsTT13"
-    },
-    {
-      "added_at": "2026-01-30 00:01:24",
-      "album": {
-        "name": "Walk On Water (Live)",
-        "url": "https://open.spotify.com/album/1G24vc9iGCGr77IELGJnGW"
-      },
-      "artists": [
-        {
-          "name": "kaestrings",
-          "url": "https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC"
-        }
-      ],
-      "duration_ms": 538235,
-      "name": "Walk On Water - Live",
-      "url": "https://open.spotify.com/track/7fZfxFBVBko3TfSSQvgFTX"
     },
     {
       "added_at": "2023-12-15 00:01:00",
@@ -1327,18 +1387,18 @@
     {
       "added_at": "2026-02-27 00:01:20",
       "album": {
-        "name": "NEVER BOW TO BAAL",
-        "url": "https://open.spotify.com/album/35OUrFXfiL2PvgTnYTaS1H"
+        "name": "I CAN NOT BE STRANDED",
+        "url": "https://open.spotify.com/album/0jmOfuQSTrgrwKhlEn8C1a"
       },
       "artists": [
         {
-          "name": "Minister GUC",
-          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
+          "name": "Henrisoul",
+          "url": "https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL"
         }
       ],
-      "duration_ms": 538000,
-      "name": "NEVER BOW TO BAAL",
-      "url": "https://open.spotify.com/track/4bL7qOqEwsqhQsDZzah3Yd"
+      "duration_ms": 505865,
+      "name": "I CAN NOT BE STRANDED",
+      "url": "https://open.spotify.com/track/1Bht3V5sKOb11mUdSX8KEl"
     },
     {
       "added_at": "2024-08-30 00:01:00",
@@ -1357,24 +1417,20 @@
       "url": "https://open.spotify.com/track/6OJooIGQRv2xjNr2AEvckI"
     },
     {
-      "added_at": "2026-11-27 00:01:30",
+      "added_at": "2026-02-27 00:01:20",
       "album": {
-        "name": "On My Way",
-        "url": "https://open.spotify.com/album/1cAFsNjV7hi3fm3slBgIy3"
+        "name": "NEVER BOW TO BAAL",
+        "url": "https://open.spotify.com/album/35OUrFXfiL2PvgTnYTaS1H"
       },
       "artists": [
         {
-          "name": "Susu",
-          "url": "https://open.spotify.com/artist/0jJj2J4mhDh5mH0bWRa82t"
-        },
-        {
-          "name": "Banky W.",
-          "url": "https://open.spotify.com/artist/1c61yiH4iYE7cHtjAYSUu3"
+          "name": "Minister GUC",
+          "url": "https://open.spotify.com/artist/5F9NFQsix9CwLRFKUbyCEL"
         }
       ],
-      "duration_ms": 173157,
-      "name": "On My Way",
-      "url": "https://open.spotify.com/track/6YeB6UNPIiNS0ohQ21tT8y"
+      "duration_ms": 538000,
+      "name": "NEVER BOW TO BAAL",
+      "url": "https://open.spotify.com/track/4bL7qOqEwsqhQsDZzah3Yd"
     },
     {
       "added_at": "2026-09-25 00:01:23",
@@ -1401,6 +1457,26 @@
       "url": "https://open.spotify.com/track/6UapcI8lcu4dINFvlhjzEq"
     },
     {
+      "added_at": "2026-11-27 00:01:30",
+      "album": {
+        "name": "On My Way",
+        "url": "https://open.spotify.com/album/1cAFsNjV7hi3fm3slBgIy3"
+      },
+      "artists": [
+        {
+          "name": "Susu",
+          "url": "https://open.spotify.com/artist/0jJj2J4mhDh5mH0bWRa82t"
+        },
+        {
+          "name": "Banky W.",
+          "url": "https://open.spotify.com/artist/1c61yiH4iYE7cHtjAYSUu3"
+        }
+      ],
+      "duration_ms": 173157,
+      "name": "On My Way",
+      "url": "https://open.spotify.com/track/6YeB6UNPIiNS0ohQ21tT8y"
+    },
+    {
       "added_at": "2025-02-07 00:01:01",
       "album": {
         "name": "Armour Of God (Live)",
@@ -1415,22 +1491,6 @@
       "duration_ms": 745760,
       "name": "Armour Of God - Live",
       "url": "https://open.spotify.com/track/5SInR2Eowv5QAygBhBR2Um"
-    },
-    {
-      "added_at": "2026-02-27 00:01:20",
-      "album": {
-        "name": "I CAN NOT BE STRANDED",
-        "url": "https://open.spotify.com/album/0jmOfuQSTrgrwKhlEn8C1a"
-      },
-      "artists": [
-        {
-          "name": "Henrisoul",
-          "url": "https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL"
-        }
-      ],
-      "duration_ms": 505865,
-      "name": "I CAN NOT BE STRANDED",
-      "url": "https://open.spotify.com/track/1Bht3V5sKOb11mUdSX8KEl"
     },
     {
       "added_at": "2023-12-15 00:01:00",
@@ -1449,24 +1509,24 @@
       "url": "https://open.spotify.com/track/1Ttb0Ex4Tyt8fPwWyCvAAi"
     },
     {
-      "added_at": "2026-10-30 00:01:15",
+      "added_at": "2026-11-20 00:01:47",
       "album": {
-        "name": "Broken Me",
-        "url": "https://open.spotify.com/album/6YNUVX1iuhuWQSijndoXV7"
+        "name": "Miracles (Live)",
+        "url": "https://open.spotify.com/album/5ot55zEgaTcXoVGF5Rn7Tc"
       },
       "artists": [
         {
-          "name": "Blessing Offor",
-          "url": "https://open.spotify.com/artist/55qfDfgj4Qi3JGe6KpqGtC"
+          "name": "Kingdmusic",
+          "url": "https://open.spotify.com/artist/3BJmyFO1PAwy3kW5YzdvQL"
         },
         {
-          "name": "The Chosen",
-          "url": "https://open.spotify.com/artist/4zaS9mItqCC5OQpML2VDu2"
+          "name": "Yanga",
+          "url": "https://open.spotify.com/artist/6hYAMcoLpV4o9xxjXrPfsr"
         }
       ],
-      "duration_ms": 198927,
-      "name": "Broken Me",
-      "url": "https://open.spotify.com/track/52SrruoZ781WqSlA1Gc3n6"
+      "duration_ms": 655207,
+      "name": "Miracles - Live",
+      "url": "https://open.spotify.com/track/3Q5qMXzeGQLF8yBYORBBEC"
     },
     {
       "added_at": "2025-10-03 00:01:16",
@@ -1507,62 +1567,6 @@
       "duration_ms": 162782,
       "name": "This Year - Remix",
       "url": "https://open.spotify.com/track/4ZQv2Qt7VP2Phbuh7Mzae7"
-    },
-    {
-      "added_at": "2026-11-20 00:01:47",
-      "album": {
-        "name": "Miracles (Live)",
-        "url": "https://open.spotify.com/album/5ot55zEgaTcXoVGF5Rn7Tc"
-      },
-      "artists": [
-        {
-          "name": "Kingdmusic",
-          "url": "https://open.spotify.com/artist/3BJmyFO1PAwy3kW5YzdvQL"
-        },
-        {
-          "name": "Yanga",
-          "url": "https://open.spotify.com/artist/6hYAMcoLpV4o9xxjXrPfsr"
-        }
-      ],
-      "duration_ms": 655207,
-      "name": "Miracles - Live",
-      "url": "https://open.spotify.com/track/3Q5qMXzeGQLF8yBYORBBEC"
-    },
-    {
-      "added_at": "2023-12-15 00:01:00",
-      "album": {
-        "name": "No One Like You",
-        "url": "https://open.spotify.com/album/2319omaa3ftdBNLmmQmGuf"
-      },
-      "artists": [
-        {
-          "name": "Eben",
-          "url": "https://open.spotify.com/artist/5vJ3Jo3CZKmiYSUDdm6lpm"
-        },
-        {
-          "name": "Nathaniel Bassey",
-          "url": "https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn"
-        }
-      ],
-      "duration_ms": 317675,
-      "name": "No One Like You",
-      "url": "https://open.spotify.com/track/1B6d6tSoQTZyYalEFVu86p"
-    },
-    {
-      "added_at": "2026-05-22 00:01:30",
-      "album": {
-        "name": "Want to Grow",
-        "url": "https://open.spotify.com/album/7znFZ68eRO9ACn3uxkUQEo"
-      },
-      "artists": [
-        {
-          "name": "Gaise Baba",
-          "url": "https://open.spotify.com/artist/5pFY8yo0PDefGs7laYnNwo"
-        }
-      ],
-      "duration_ms": 189557,
-      "name": "Want to Grow",
-      "url": "https://open.spotify.com/track/53y4ULVul9iY3XnUx5720J"
     }
   ],
   "unique_name": "Be Lifted ",

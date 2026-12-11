@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 64443,
+  "num_followers": 64449,
   "original_name": "This Is Jo\u00e3o Gilberto",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAADnfZifnMmIMlRrLTakrnkb",
+  "snapshot_id": "axiaAAAAAAAfsijjJovw+Zobxbbo3Vww",
   "tracks": [
     {
       "added_at": null,
@@ -535,6 +535,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Relic\u00e1rio: Jo\u00e3o Gilberto (Ao Vivo no Sesc 1998)",
+        "url": "https://open.spotify.com/album/1R7yz8QjyklFlMcbJtqldt"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 166479,
+      "name": "Rei sem coroa (ao vivo no Sesc)",
+      "url": "https://open.spotify.com/track/5CD3QaGXZElKiGUIVwMxo6"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Joao",
         "url": "https://open.spotify.com/album/64nNH3zUc8rmxLu7235fSK"
       },
@@ -563,22 +579,6 @@
       "duration_ms": 97359,
       "name": "Samba de uma Nota S\u00f3 - Ultimate Mix",
       "url": "https://open.spotify.com/track/7joZ2HZJxMLeT5Gpz3YYsR"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Relic\u00e1rio: Jo\u00e3o Gilberto (Ao Vivo no Sesc 1998)",
-        "url": "https://open.spotify.com/album/1R7yz8QjyklFlMcbJtqldt"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 166479,
-      "name": "Rei sem coroa (ao vivo no Sesc)",
-      "url": "https://open.spotify.com/track/5CD3QaGXZElKiGUIVwMxo6"
     },
     {
       "added_at": null,
@@ -671,30 +671,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Brasil",
-        "url": "https://open.spotify.com/album/0pdWsGdNle9mGuE8KsEyWQ"
+        "name": "Jo\u00e3o Gilberto: A Summer Night",
+        "url": "https://open.spotify.com/album/0kuIRsKvYj2GUTufyn5LUc"
       },
       "artists": [
         {
-          "name": "Mateus E. Dadinho",
-          "url": "https://open.spotify.com/artist/0igVZtU2s9UKcYA3lH7Or5"
-        },
-        {
           "name": "Jo\u00e3o Gilberto",
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        },
-        {
-          "name": "Caetano Veloso",
-          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
-        },
-        {
-          "name": "Gilberto Gil",
-          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
         }
       ],
-      "duration_ms": 76946,
-      "name": "Cordeiro De Nana",
-      "url": "https://open.spotify.com/track/5kt5alVboZoGHzyYbqEE3Z"
+      "duration_ms": 243266,
+      "name": "Meditation",
+      "url": "https://open.spotify.com/track/5Hgljjx1vP5nwpoXlV5yvj"
     },
     {
       "added_at": null,
@@ -715,8 +703,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Jo\u00e3o Gilberto: A Summer Night",
-        "url": "https://open.spotify.com/album/0kuIRsKvYj2GUTufyn5LUc"
+        "name": "Chega de saudade by Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
       },
       "artists": [
         {
@@ -724,9 +712,9 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 243266,
-      "name": "Meditation",
-      "url": "https://open.spotify.com/track/5Hgljjx1vP5nwpoXlV5yvj"
+      "duration_ms": 107560,
+      "name": "Saudade F\u00eaz Um Samba",
+      "url": "https://open.spotify.com/track/2HB65gfPOVg8Nh2xD4hpIV"
     },
     {
       "added_at": null,
@@ -747,8 +735,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Chega de saudade by Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/0qiXOkJRFqDLFppLNobKPG"
+        "name": "Jo\u00e3o Voz E Viol\u00e3o",
+        "url": "https://open.spotify.com/album/19cy0SZ66hIGL7Ko5UaURX"
       },
       "artists": [
         {
@@ -756,9 +744,33 @@
           "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
         }
       ],
-      "duration_ms": 107560,
-      "name": "Saudade F\u00eaz Um Samba",
-      "url": "https://open.spotify.com/track/2HB65gfPOVg8Nh2xD4hpIV"
+      "duration_ms": 176360,
+      "name": "Voc\u00ea Vai Ver",
+      "url": "https://open.spotify.com/track/4qUeWZKSawVPEQpgh1sZvT"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Brazil",
+        "url": "https://open.spotify.com/album/1glghqZ5sKn4ByRkcvRMN3"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        },
+        {
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
+        },
+        {
+          "name": "Gilberto Gil",
+          "url": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr"
+        }
+      ],
+      "duration_ms": 76293,
+      "name": "Cordeiro de Nan\u00e3",
+      "url": "https://open.spotify.com/track/29f0XkKhDlKSfRtzl48JO3"
     },
     {
       "added_at": null,
@@ -775,6 +787,22 @@
       "duration_ms": 171546,
       "name": "Coisa Mais Linda",
       "url": "https://open.spotify.com/track/2EQXKBGTaFU29HLIiL7FCj"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Jo\u00e3o Gilberto",
+        "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
+      },
+      "artists": [
+        {
+          "name": "Jo\u00e3o Gilberto",
+          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
+        }
+      ],
+      "duration_ms": 308166,
+      "name": "\u00c9 preciso Perdoar",
+      "url": "https://open.spotify.com/track/2O6G533UXYJmbkrhzmt7OC"
     },
     {
       "added_at": null,
@@ -799,38 +827,6 @@
       "duration_ms": 258733,
       "name": "Deve Ser Amor (It Must Be Love)",
       "url": "https://open.spotify.com/track/69QK0UBbAX20uVhjXMX5t4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Jo\u00e3o Gilberto",
-        "url": "https://open.spotify.com/album/5rFhRJLR6CDPSxwSPTONA4"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 308166,
-      "name": "\u00c9 preciso Perdoar",
-      "url": "https://open.spotify.com/track/2O6G533UXYJmbkrhzmt7OC"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Jo\u00e3o Voz E Viol\u00e3o",
-        "url": "https://open.spotify.com/album/19cy0SZ66hIGL7Ko5UaURX"
-      },
-      "artists": [
-        {
-          "name": "Jo\u00e3o Gilberto",
-          "url": "https://open.spotify.com/artist/77ZUbcdoU5KCPHNUl8bgQy"
-        }
-      ],
-      "duration_ms": 176360,
-      "name": "Voc\u00ea Vai Ver",
-      "url": "https://open.spotify.com/track/4qUeWZKSawVPEQpgh1sZvT"
     },
     {
       "added_at": null,

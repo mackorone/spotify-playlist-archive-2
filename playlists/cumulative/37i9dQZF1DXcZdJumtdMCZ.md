@@ -4,7 +4,7 @@
 
 > Best of Tamil Hip\-Hop!<br/>Cover : Hiphop Tamizha
 
-424 songs - 21 hr 51 min
+426 songs - 21 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -236,6 +236,7 @@
 | [New Beginning](https://open.spotify.com/track/6gaan240UVb7yUakqUvhdu) | [Rapkid 02](https://open.spotify.com/artist/3ofhK23vIRn61FSQvP4TJA), [Treple A](https://open.spotify.com/artist/0y1kNEwY0TQP6Nt9U5g0Qr), [ScrewRulingDaBeat](https://open.spotify.com/artist/55U4f9bq7GOiPLERurATeV) | [New Beginning](https://open.spotify.com/album/364JXimza8PeLwuc2Mz3Sx) | 2:35 | 2026-01-16 | 2026-09-16 |
 | [New New](https://open.spotify.com/track/66CpgrXpLtDP1wbjeORSiR) | [Blaaze](https://open.spotify.com/artist/4DqSAnlpn10M4pHUFPEt4E), [Karthik](https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD), [Vijay Prakash](https://open.spotify.com/artist/4iA6bUhiZyvRKJf4FNVX39), [Sunitha Sarathy](https://open.spotify.com/artist/5UqyE5tsMWcrOAjOtROW6B), [Tanvi Shah](https://open.spotify.com/artist/11PIHAhH0HI8SCdjhJ5zyA) | [New \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/2lSHxgW0lRa31h5tQINBik) | 4:32 | 2022-02-08 | 2025-02-18 |
 | [Nipple Kuppi](https://open.spotify.com/track/3v0U648OME3FpR97o9SJSW) | [Sai Zakaz](https://open.spotify.com/artist/0iDiNLePBx5RaqE9RtBnPm), [D Vink](https://open.spotify.com/artist/7d0pLabCoe50EPQuQLAbiv) | [Nipple Kuppi](https://open.spotify.com/album/3M1H6shCRWR2pEDN8gT6CZ) | 2:11 | 2026-06-11 |  |
+| [Nirbhaya \- From "Thee Kural \- Episode 6"](https://open.spotify.com/track/7vJE6SQH79OcXEYdLg30sq) | [Bala D Thala](https://open.spotify.com/artist/3CFRLXRbbMaNDSUNs1oohV), [Nigavithran](https://open.spotify.com/artist/0X5Mf1r1cNX4UwSTf0vnSf) | [Thee Kural \- Episode 6](https://open.spotify.com/album/7eKrInvVCApaQOapMFfSBw) | 3:47 | 2026-12-11 |  |
 | [NK](https://open.spotify.com/track/2pYul2HnwAZLgjRD0rmtJS) | [San T](https://open.spotify.com/artist/6ATsGtHUNuw82AxZC3I8Bb), [Rx](https://open.spotify.com/artist/7GW6TXNoQdvoFcN9FzfpfS) | [NK](https://open.spotify.com/album/4scyHm1YEzMKZZuMMaswdG) | 2:20 | 2025-11-03 | 2026-07-28 |
 | [No Love](https://open.spotify.com/track/7FnnAMv1qnfq1YHWNRv1fA) | [Mr Sarchai](https://open.spotify.com/artist/0KENmnE5eGEaWPrRotphvs) | [No Love](https://open.spotify.com/album/7mBTVJAJvizKnkE1GLAIHM) | 2:00 | 2026-04-16 | 2026-05-16 |
 | [NUMBER ONE](https://open.spotify.com/track/6iWQenGWiDF0QVoNRkZ6rK) | [MC Sanna](https://open.spotify.com/artist/79U8u5jWzt6NFUlwgMMGT0) | [NUMBER ONE](https://open.spotify.com/album/42ddGW74E6sm0QVjUyxOs0) | 3:35 | 2025-05-09 | 2025-07-29 |
@@ -328,6 +329,7 @@
 | [Shu Shu](https://open.spotify.com/track/4xQhNOzQpUKhIpaMVrUftv) | [Sri Sudharsun](https://open.spotify.com/artist/3rEvzXb6i6OZsX184y3lY8), [Vangal Pulla Vicky](https://open.spotify.com/artist/5eJHTflIBLyKN3EvU1rDAu) | [Shu Shu](https://open.spotify.com/album/0fqsRmdMAMKA5nWnzbtoOK) | 3:17 | 2026-10-29 |  |
 | [Sigma Paiyan \- From "Think Indie"](https://open.spotify.com/track/6XKlfesXLwVbzumSS7XN4o) | [Asal Kolaar](https://open.spotify.com/artist/4b1WCDqAVVgxK7KozLkOqc) | [Sigma Paiyan \(From "Think Indie"\)](https://open.spotify.com/album/4sTHhxgBEZifnSNjbmkyg6) | 2:29 | 2025-07-21 | 2026-04-11 |
 | [Sigma Style \(From "Sigma"\) \(Tamil\)](https://open.spotify.com/track/6Tzzr0w0qEUIYMXZctQLwr) | [Thaman S](https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN), [Smile Tupakeys](https://open.spotify.com/artist/43iTqp8IQG4uu2AurZiVbA), [Mc Rude](https://open.spotify.com/artist/6xS34wH493ApP7EgV76461) | [Sigma Style \(From "Sigma"\) \(Tamil\)](https://open.spotify.com/album/1C1AKtI8HRr75WEshOCDsG) | 3:26 | 2026-06-04 |  |
+| [Sikkal \- From "Thee Kural \- Episode 6"](https://open.spotify.com/track/26JTY6S64hstPJ9jvqs1zA) | [Siva G](https://open.spotify.com/artist/0yP11NiPRUSj7BRjdMwPKa), [Sai Sundar B](https://open.spotify.com/artist/4hH1NNQw44I0YYcsNXHlO0) | [Thee Kural \- Episode 6](https://open.spotify.com/album/7eKrInvVCApaQOapMFfSBw) | 4:13 | 2026-12-11 |  |
 | [Sikko Mode](https://open.spotify.com/track/3ku0mjWH9dTwAye983lMEQ) | [Dacalty](https://open.spotify.com/artist/7n15OEL121OCN7hOZnhZEd), [Silvan](https://open.spotify.com/artist/7uSsNLC3lGZtL4mhFEPUgw) | [Sikko Mode](https://open.spotify.com/album/6iWNhfwx401EJwuiH7zlr9) | 2:39 | 2025-02-17 | 2026-03-20 |
 | [Siruvani Siruvan](https://open.spotify.com/track/4ccdyHi5wvlMlRK1gOcprH) | [Hiphop Tamizha](https://open.spotify.com/artist/7zFBW2JxM4bgTTKxCRcS8Q), [ERA](https://open.spotify.com/artist/2CRQKvuqKw8euASgmEJE6p) | [UNO](https://open.spotify.com/album/5jCWwNIkjqZAw1jocQt0sA) | 3:31 | 2025-01-06 | 2025-08-13 |
 | [Slim Intro](https://open.spotify.com/track/2qR3dyYaE4DROVUmzNmZZR) | [Slim KD](https://open.spotify.com/artist/09WwWdZUQKu1HHMfyYdLWI), [Stowe Francis](https://open.spotify.com/artist/7FvjLuuGbaJPo0S6KJFmBQ) | [Lost Files \(Unmastered\)](https://open.spotify.com/album/3Oh7PAYka9H3DaN3SOTTrx) | 1:59 | 2026-06-15 | 2026-08-25 |

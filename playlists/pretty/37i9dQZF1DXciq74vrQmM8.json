@@ -1,15 +1,39 @@
 {
   "description": "welcome to our universe ft. yeule\n",
-  "num_followers": 1091444,
+  "num_followers": 1091441,
   "original_name": "misfits 2.0",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHtEXDURO4+n+Zbc+R6KjS8Bnv37",
+  "snapshot_id": "AAAAAGOnQ/+mki5AkjMiCUhDm6fisNQA",
   "tracks": [
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
+      "album": {
+        "name": "PROTOTYPE",
+        "url": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz"
+      },
+      "artists": [
+        {
+          "name": "Bring Me The Horizon",
+          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
+        },
+        {
+          "name": "Sega Bodega",
+          "url": "https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077"
+        },
+        {
+          "name": "Sonic 4 Soundtrack",
+          "url": "https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3"
+        }
+      ],
+      "duration_ms": 228888,
+      "name": "PROTOTYPE",
+      "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
+    },
+    {
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "\u7231",
         "url": "https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj"
@@ -25,7 +49,23 @@
       "url": "https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
+      "album": {
+        "name": "Metamorphosis",
+        "url": "https://open.spotify.com/album/4hFnBTYuyrZq6iMkDlNIAZ"
+      },
+      "artists": [
+        {
+          "name": "Cassyette",
+          "url": "https://open.spotify.com/artist/3X8VK5wNpLQCVEo4sWBH2A"
+        }
+      ],
+      "duration_ms": 224373,
+      "name": "Metamorphosis",
+      "url": "https://open.spotify.com/track/6zfHe1LOvawYgPB4r1Laqe"
+    },
+    {
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
         "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
@@ -41,7 +81,7 @@
       "url": "https://open.spotify.com/track/4FpLff83bi7Aqi5j8COzQ5"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "EPITAPH",
         "url": "https://open.spotify.com/album/5OodKM4uld9oWTq1ZI28uj"
@@ -57,7 +97,7 @@
       "url": "https://open.spotify.com/track/0PU4ouHMxR2mvPLIh3rkTD"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Hyst\u00e9rique",
         "url": "https://open.spotify.com/album/5AkgK92mW3dC9RH5cXwThx"
@@ -73,7 +113,7 @@
       "url": "https://open.spotify.com/track/4CKWUf6UfYvMsR3m0RRhHO"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Plastic Poppies",
         "url": "https://open.spotify.com/album/08aZMWUCMu5LicDhYVMPfG"
@@ -89,7 +129,7 @@
       "url": "https://open.spotify.com/track/7ftlivV4XZp4NKF1s9hAhr"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Show Me The Way",
         "url": "https://open.spotify.com/album/1TpkbnwdMQaaXXYCeyBUSx"
@@ -105,7 +145,7 @@
       "url": "https://open.spotify.com/track/22pF4rSu9WLR0yZu6QAFde"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "NEVER ENOUGH: VERSIONS",
         "url": "https://open.spotify.com/album/1KR1VedU3v1ZeVz0S1HPDL"
@@ -125,7 +165,7 @@
       "url": "https://open.spotify.com/track/45vsoreF31oxkbKL9V7d3R"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Breakdown",
         "url": "https://open.spotify.com/album/0vk6CcqcOn6iXwxBO9sf0B"
@@ -141,7 +181,7 @@
       "url": "https://open.spotify.com/track/0OVrRyAYoBD1vH3fpXuh2L"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "COME SAY SUM",
         "url": "https://open.spotify.com/album/05quqi2QPlESRpPPcMShfQ"
@@ -157,7 +197,7 @@
       "url": "https://open.spotify.com/track/4s0xKRDzWDrTGjGpJg6xvR"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Batshit Crazy",
         "url": "https://open.spotify.com/album/3rIJ6DZUnMBYB6e6It7x6n"
@@ -173,7 +213,7 @@
       "url": "https://open.spotify.com/track/1ijsDLDrQuGaeEbcM4f7FK"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Mantra",
         "url": "https://open.spotify.com/album/3y2isq1rsZQLsjXSjIwFBL"
@@ -189,7 +229,7 @@
       "url": "https://open.spotify.com/track/6FRKbLeBePLS0KTZqhVMgR"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Killer",
         "url": "https://open.spotify.com/album/73Us7css2HCl12m0c2PeJo"
@@ -205,7 +245,7 @@
       "url": "https://open.spotify.com/track/0ltj6EMgbgTXspFIVw6imI"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "ACCELERANDO",
         "url": "https://open.spotify.com/album/05fB9r7Z6fMkGxLRufTXJv"
@@ -225,7 +265,7 @@
       "url": "https://open.spotify.com/track/3Vv6jWPmzKXlaoKsVwNM0O"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Somewhere In Between",
         "url": "https://open.spotify.com/album/5KJPUWvsYR8QKCITHAY9zG"
@@ -241,7 +281,7 @@
       "url": "https://open.spotify.com/track/0PAQ2onMF2K69b2IYtK8yX"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "\u30ba\u30fc\u30ad\u30c3\u30c9\uff5cZookid",
         "url": "https://open.spotify.com/album/0maaspUDFaviSfLXawwMrS"
@@ -257,7 +297,7 @@
       "url": "https://open.spotify.com/track/2MMFKAKnmYQL8KwGbcuidD"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "a+e",
         "url": "https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT"
@@ -273,7 +313,7 @@
       "url": "https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "CYKA",
         "url": "https://open.spotify.com/album/1euIZzjPzukDjGM63Oal9Q"
@@ -289,7 +329,7 @@
       "url": "https://open.spotify.com/track/1fPpjfV2kdKcxcIOa6djCt"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Miss Anthropocene (Deluxe Edition)",
         "url": "https://open.spotify.com/album/4zyqNfmTrnvUejh8M1IEh9"
@@ -309,7 +349,7 @@
       "url": "https://open.spotify.com/track/46cWr45cjDcXEQpkYp9jFT"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Twist My Neck",
         "url": "https://open.spotify.com/album/3kvGj3H9be5wFZAQ0ITwNQ"
@@ -329,7 +369,7 @@
       "url": "https://open.spotify.com/track/2VNPke6MRmTIYhW2mXwVlt"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Violence",
         "url": "https://open.spotify.com/album/0T93EZqCxsaFIIxiGl4X8B"
@@ -345,7 +385,7 @@
       "url": "https://open.spotify.com/track/4hK8AMjje2sYXFFxrxD7a6"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Bleeding Heart",
         "url": "https://open.spotify.com/album/02TN5COA7e3uh96dRwLPBr"
@@ -361,7 +401,7 @@
       "url": "https://open.spotify.com/track/1WXuljOQWtK6rKRNM4SlEk"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Heaven / Hell",
         "url": "https://open.spotify.com/album/2NhwgbsbjIm20Jrk8fY2K3"
@@ -385,7 +425,7 @@
       "url": "https://open.spotify.com/track/78YbpssJJLdWrG4zyYEKME"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "untitled (halo)",
         "url": "https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh"
@@ -401,7 +441,7 @@
       "url": "https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Red 40",
         "url": "https://open.spotify.com/album/277rUTb5fCaZ6425H0yJnb"
@@ -417,7 +457,7 @@
       "url": "https://open.spotify.com/track/5gjO0SnTZWOoN0Q3A206o9"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "DUMB BRUDDAH",
         "url": "https://open.spotify.com/album/1WRs1pAdidEtqJXRKZCQOe"
@@ -433,7 +473,7 @@
       "url": "https://open.spotify.com/track/0hpN7MKtpDNcqilOFD71Cf"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "In My Room",
         "url": "https://open.spotify.com/album/6NOGTCUjEgYcF3UZsaFEpB"
@@ -449,7 +489,7 @@
       "url": "https://open.spotify.com/track/79IgD1wf3xltQdDK3l5Why"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Above the Neck",
         "url": "https://open.spotify.com/album/6BWdPb06mk9wATgUUaUDrf"
@@ -465,7 +505,7 @@
       "url": "https://open.spotify.com/track/1QOjSg4LVUTFtLJba1SWha"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Bass Persuades",
         "url": "https://open.spotify.com/album/6x7zk5GeCgqRn0Yujq135L"
@@ -485,7 +525,7 @@
       "url": "https://open.spotify.com/track/63QxVCDUG65xSAX9xqD0dV"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Aphrodite",
         "url": "https://open.spotify.com/album/4dutZfz648tDtFCmObZ72Q"
@@ -501,7 +541,7 @@
       "url": "https://open.spotify.com/track/4uMc8sx5M9XH5yhnpWoKwC"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Silvering Blade",
         "url": "https://open.spotify.com/album/57CgVtSaVRPX3nHZ37IMWn"
@@ -517,7 +557,7 @@
       "url": "https://open.spotify.com/track/6DLGneuo55lvn0l0rEuDZm"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Get Fucked",
         "url": "https://open.spotify.com/album/0wii5098i1s7iTiCwFFALk"
@@ -533,7 +573,7 @@
       "url": "https://open.spotify.com/track/6kMX0d6mvaKuN1t3v98LhQ"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Evangelic Girl is a Gun",
         "url": "https://open.spotify.com/album/0YYPOxN7WrWD3ygAP5KB50"
@@ -549,7 +589,7 @@
       "url": "https://open.spotify.com/track/2jjLiYXjmDzfyul2IJ6EVa"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "You are what you fear in me. (Fairy Metal Version)",
         "url": "https://open.spotify.com/album/4LhidMVMPt03Hnky1FFLzC"
@@ -565,7 +605,7 @@
       "url": "https://open.spotify.com/track/4JJpaeww6XpLtm4UtojgmQ"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Violence",
         "url": "https://open.spotify.com/album/76lXtTT7AbrLZoXhF8Ib2u"
@@ -581,7 +621,7 @@
       "url": "https://open.spotify.com/track/3kPcn17r37WKNPDddIxTSn"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "FANGS",
         "url": "https://open.spotify.com/album/5wkVUK1l05V4kXvVcWwNS7"
@@ -597,7 +637,7 @@
       "url": "https://open.spotify.com/track/54K5cvJHbiKR1wu4WjYzrE"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Get Down",
         "url": "https://open.spotify.com/album/7Jjy5cMMezoI3o6vEKzrTe"
@@ -613,7 +653,7 @@
       "url": "https://open.spotify.com/track/1qpquDXIG03HvhHrnBiY1G"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Tough",
         "url": "https://open.spotify.com/album/0VL8TAjkk762506sV3DrqD"
@@ -629,7 +669,7 @@
       "url": "https://open.spotify.com/track/5lOpq5VJX1UrXYWLu59ONv"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "my fault",
         "url": "https://open.spotify.com/album/43CIrRP4irzg9ZjVycZYxB"
@@ -645,7 +685,7 @@
       "url": "https://open.spotify.com/track/24eQRcoZRDT7UG3YZ7nIwg"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Leviathan",
         "url": "https://open.spotify.com/album/41f1PgklBN9dmuc3FHfobl"
@@ -661,7 +701,7 @@
       "url": "https://open.spotify.com/track/5aszFyUeoKHAI4FxaQ7lPy"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "WANT",
         "url": "https://open.spotify.com/album/6ImD6RfkmxfKRetuhfqjyI"
@@ -677,7 +717,7 @@
       "url": "https://open.spotify.com/track/2tUG60GZjYMbZTYFBBSvw7"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Jeffrey's Son",
         "url": "https://open.spotify.com/album/7mrAbnESZTPGefHcHbLETf"
@@ -693,7 +733,7 @@
       "url": "https://open.spotify.com/track/0uWDR6hzMrPWhgBiT6J9Zs"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Pylon",
         "url": "https://open.spotify.com/album/310lmJwtNvQv6SERdmD34Z"
@@ -713,7 +753,7 @@
       "url": "https://open.spotify.com/track/7uvsxYvJwAGTdxMNJrgtbQ"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Freedom of Me",
         "url": "https://open.spotify.com/album/0uxgo6aUSnjvUt7y8NgdhG"
@@ -729,7 +769,7 @@
       "url": "https://open.spotify.com/track/1r0uIjzNWhD0zDpBtzQV8H"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "STAMPEDE",
         "url": "https://open.spotify.com/album/7A2scjvl1X6PS9TBZ6BzFj"
@@ -745,7 +785,7 @@
       "url": "https://open.spotify.com/track/6gxGg4j7i3Ba7F2x0yi8br"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "HYDRA",
         "url": "https://open.spotify.com/album/42cLjW0NxQ0ut0f7Z1FAqd"
@@ -761,7 +801,7 @@
       "url": "https://open.spotify.com/track/1N5BdyHqWlFjVjZwdLHd9e"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Oops (it's a bad idea)",
         "url": "https://open.spotify.com/album/5g1uxRDXBGvrzAruK4OXxa"
@@ -777,7 +817,7 @@
       "url": "https://open.spotify.com/track/2hsilQOlgcV5QtlBFuhhDK"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Silhouettes In the Mirror",
         "url": "https://open.spotify.com/album/5RlTEYM0lNLyzAN3TKbZXy"
@@ -793,7 +833,7 @@
       "url": "https://open.spotify.com/track/5sp4et2tPqKIzsSZanhwN5"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "KIDS THESE DAYS",
         "url": "https://open.spotify.com/album/6gMPmjCfM0RlymPPWCmvqf"
@@ -809,7 +849,7 @@
       "url": "https://open.spotify.com/track/27EYzBA2Gsd5TsvKyLJQBu"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "from me to u (feat. Poppy) [Jordan Fish Remix]",
         "url": "https://open.spotify.com/album/7Hv0AkjrA5hbRzpjiJ4KDh"
@@ -833,7 +873,7 @@
       "url": "https://open.spotify.com/track/1krMOXBD0xI8kgc9uZkrSw"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "LIFE KEEPS GOING",
         "url": "https://open.spotify.com/album/25ck4PVSVUW7h54ZHGX34m"
@@ -849,7 +889,7 @@
       "url": "https://open.spotify.com/track/7bUGV0iRkAlZ4qeGix6O9H"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "If Not Winter",
         "url": "https://open.spotify.com/album/6R21I5E805CLZmDn8vESQM"
@@ -865,7 +905,7 @@
       "url": "https://open.spotify.com/track/2YSfa9vWfcKyz8VTexRThM"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Hyper Independence",
         "url": "https://open.spotify.com/album/4D22F5NOZ8rgmLYKfAJ2HX"
@@ -881,7 +921,7 @@
       "url": "https://open.spotify.com/track/0sW0m4QcO3cLyeG2xDueOq"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Angel Wings",
         "url": "https://open.spotify.com/album/4iWYLfamJp7XGKbmUWam1H"
@@ -897,7 +937,7 @@
       "url": "https://open.spotify.com/track/156gjKaMoJgvTRhhD2w5qp"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "fever dream",
         "url": "https://open.spotify.com/album/26oZIiwP7d2HTvhFfmBC4r"
@@ -913,7 +953,7 @@
       "url": "https://open.spotify.com/track/0RkGXPK7gU68W5buwhag6Y"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Zombie",
         "url": "https://open.spotify.com/album/3VddMbNgo0HnMehO6PjQer"
@@ -929,7 +969,7 @@
       "url": "https://open.spotify.com/track/5BiwgI8EvARjyeYrl0TTwa"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "castle walls",
         "url": "https://open.spotify.com/album/2sELKsBSxNUHrccpO5D7Hv"
@@ -945,7 +985,7 @@
       "url": "https://open.spotify.com/track/4mjB1YEH4eyo7oSQYaEVSj"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "The Ghost",
         "url": "https://open.spotify.com/album/3xXT57rurFzOZLz6AXCjyv"
@@ -961,7 +1001,7 @@
       "url": "https://open.spotify.com/track/2j3BsACN13jvgNviBN0lGA"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "tell your friends i'm weird",
         "url": "https://open.spotify.com/album/3RhJEAoSVMZ2ezK7rTvC1W"
@@ -977,7 +1017,7 @@
       "url": "https://open.spotify.com/track/1wfV5wSMrzgdTkdJXQ06rG"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Swallow",
         "url": "https://open.spotify.com/album/4ev1XrakdReSGteV9QTFx8"
@@ -993,7 +1033,7 @@
       "url": "https://open.spotify.com/track/13T5HtRAEi0WufzsLOXm1Q"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Here to Stay",
         "url": "https://open.spotify.com/album/6HX7jDHeczKqfw8bIjUI87"
@@ -1009,7 +1049,7 @@
       "url": "https://open.spotify.com/track/3bbJzhw9jz6Fbjq7Rtabk9"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "BLOODLETTING",
         "url": "https://open.spotify.com/album/1A0ggLaki9qLKWqBvss54a"
@@ -1025,7 +1065,7 @@
       "url": "https://open.spotify.com/track/6hRWQS48H0n7MIaOoxVe33"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Live My Life",
         "url": "https://open.spotify.com/album/3PmtDsN8iWTRn07GthlZXx"
@@ -1041,7 +1081,7 @@
       "url": "https://open.spotify.com/track/4RvaGqKiyfJW4ZtDW1h2Cd"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Lullaby",
         "url": "https://open.spotify.com/album/46vINRMIj4B4NGtggNtTcX"
@@ -1057,7 +1097,7 @@
       "url": "https://open.spotify.com/track/6dC4zG0Tgl54OIz3WN3WPN"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Angels",
         "url": "https://open.spotify.com/album/2GHMzfCk48x9pOHWqKM1uz"
@@ -1073,7 +1113,7 @@
       "url": "https://open.spotify.com/track/3XKZMl0boRzOQGtFLn3zPg"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Drop Dead Gorgeous (feat. TX2)",
         "url": "https://open.spotify.com/album/265to6mkmBL7nhTav1Kvqd"
@@ -1093,7 +1133,7 @@
       "url": "https://open.spotify.com/track/3D4ItrtxpWCVlZFmcpyelp"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Deep End",
         "url": "https://open.spotify.com/album/7szpMHMU4ZOz5bkttY9spE"
@@ -1109,7 +1149,7 @@
       "url": "https://open.spotify.com/track/2IcSuogCYSlvO7S9gG4eBo"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "BLOODLETTING",
         "url": "https://open.spotify.com/album/1A0ggLaki9qLKWqBvss54a"
@@ -1125,7 +1165,7 @@
       "url": "https://open.spotify.com/track/36ai7FHxUrgakt6DkcUrTT"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "crucify",
         "url": "https://open.spotify.com/album/4dvnmpF9WoEOU50DWFZ5pH"
@@ -1141,7 +1181,7 @@
       "url": "https://open.spotify.com/track/32P5V0Pkgn4NAGdAEm0UNf"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "I Feel Like Shit And It's All Your Fault",
         "url": "https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn"
@@ -1157,7 +1197,7 @@
       "url": "https://open.spotify.com/track/1IeLyvjv9fwB8HalE2Fr4O"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "evidence of you",
         "url": "https://open.spotify.com/album/3hGF9Zgo9RutDoV4pGsz0c"
@@ -1173,7 +1213,7 @@
       "url": "https://open.spotify.com/track/2thAXesjKk0g4UQHZTaBdA"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Sore Loser",
         "url": "https://open.spotify.com/album/2U9OXhqybnI2SmSuh0pBRd"
@@ -1189,7 +1229,7 @@
       "url": "https://open.spotify.com/track/08VVTuoDDSLUrKFKbsZXQT"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "rly ok",
         "url": "https://open.spotify.com/album/1sPjo4vrXpMzfq5wbIp0aY"
@@ -1205,7 +1245,7 @@
       "url": "https://open.spotify.com/track/1XPzvauZvwfBXFXXRBQc9T"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Heyday",
         "url": "https://open.spotify.com/album/7stocfm6A03oVlsFdC2xLq"
@@ -1225,7 +1265,7 @@
       "url": "https://open.spotify.com/track/1jdKjxSASbIaOihFvK5z1L"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Umami",
         "url": "https://open.spotify.com/album/6YQB8O6PJdmQgrupMayy6l"
@@ -1241,7 +1281,7 @@
       "url": "https://open.spotify.com/track/0Ah0SFYWvEU9yYEJmbQNX7"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Armor",
         "url": "https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX"
@@ -1261,7 +1301,7 @@
       "url": "https://open.spotify.com/track/0WzxYGZi9lr3UQLMjbVUdI"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Our World - EP",
         "url": "https://open.spotify.com/album/36ZmpjjPDtSJkkxlsh3AiI"
@@ -1277,7 +1317,7 @@
       "url": "https://open.spotify.com/track/1tmMaJNVjGwAA0EhrfRKQ0"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "ADDENDUM",
         "url": "https://open.spotify.com/album/1UaramdOq4gCYt4PW3mQgB"
@@ -1293,7 +1333,7 @@
       "url": "https://open.spotify.com/track/2st4vlXAwO2CkbselM90Hw"
     },
     {
-      "added_at": "2026-12-04 00:00:32",
+      "added_at": "2026-12-11 00:00:09",
       "album": {
         "name": "Drag Path",
         "url": "https://open.spotify.com/album/27KwvdCscr3IQtSbnyAZpo"
@@ -1307,38 +1347,6 @@
       "duration_ms": 224000,
       "name": "Drag Path",
       "url": "https://open.spotify.com/track/0TlcczkVTGpinpkGJpT81L"
-    },
-    {
-      "added_at": "2026-12-04 00:00:32",
-      "album": {
-        "name": "Bad Dog",
-        "url": "https://open.spotify.com/album/0EnU1PTVHSsqVyCfkGpPyE"
-      },
-      "artists": [
-        {
-          "name": "Westislonely",
-          "url": "https://open.spotify.com/artist/4aLDZqT6rZaIMWRtXaCH69"
-        }
-      ],
-      "duration_ms": 205903,
-      "name": "Bad Dog",
-      "url": "https://open.spotify.com/track/0OiIkiaS11BG7LAns0IHgl"
-    },
-    {
-      "added_at": "2026-12-04 00:00:32",
-      "album": {
-        "name": "And You Who Drowned in the Grief of a Golden Thing (The Director's Cut)",
-        "url": "https://open.spotify.com/album/14boQaEdORXEpj4CJNvepV"
-      },
-      "artists": [
-        {
-          "name": "KiNG MALA",
-          "url": "https://open.spotify.com/artist/5Lz5CnywFeg4Rs4l76OtG2"
-        }
-      ],
-      "duration_ms": 234434,
-      "name": "I STILL KNOW YOU",
-      "url": "https://open.spotify.com/track/73G7FMzRimBDLnuZ9v72M1"
     }
   ],
   "unique_name": "misfits 2.0",

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-20",
-  "description": "Marous, Massin, Blacka, 247Loosey en meer..",
+  "description": "Highguest, Marou & Massin, Burleson en meer..",
   "name": "Fresh Flows",
   "tracks": [
     {
@@ -3597,6 +3597,28 @@
     },
     {
       "album": {
+        "name": "COMMANDANT",
+        "url": "https://open.spotify.com/album/0m1QXR96Fu96jVgQJl4LPQ"
+      },
+      "artists": [
+        {
+          "name": "Trxnz",
+          "url": "https://open.spotify.com/artist/1u2RwK9C55BTgbGB0LARNm"
+        },
+        {
+          "name": "Loopey",
+          "url": "https://open.spotify.com/artist/0PFINMN0H4OMUvsQuFGFay"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182857,
+      "name": "COMMANDANT",
+      "url": "https://open.spotify.com/track/1N6pyh28eXw8UdQOm9mAeI"
+    },
+    {
+      "album": {
         "name": "COMMUNICEREN",
         "url": "https://open.spotify.com/album/1meJ2pMBqjJIX5ClGJr2sF"
       },
@@ -5677,6 +5699,28 @@
     },
     {
       "album": {
+        "name": "Moro Moro",
+        "url": "https://open.spotify.com/album/5IPAqoqXgdbfpvALVkD8sB"
+      },
+      "artists": [
+        {
+          "name": "Marou",
+          "url": "https://open.spotify.com/artist/787K0Q2xGqiAL0jcoo5kb5"
+        },
+        {
+          "name": "Massin",
+          "url": "https://open.spotify.com/artist/7g8HFGXym7WNVPMsuAINQE"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125026,
+      "name": "Fuhgeddaboudit",
+      "url": "https://open.spotify.com/track/2rVqOBiPX4spquUHDRBzxF"
+    },
+    {
+      "album": {
         "name": "Gaan Naar",
         "url": "https://open.spotify.com/album/5XyQHJpWboYhuVlGO3okZn"
       },
@@ -6224,6 +6268,32 @@
       "duration_ms": 162820,
       "name": "Gnumes Gna",
       "url": "https://open.spotify.com/track/7rBkFjCLrbbXzm4D2dy4Ym"
+    },
+    {
+      "album": {
+        "name": "Gnumes Gna (Remix)",
+        "url": "https://open.spotify.com/album/3k3bISgerxzKCG77EB30dz"
+      },
+      "artists": [
+        {
+          "name": "AB7",
+          "url": "https://open.spotify.com/artist/6n6tlB44JuXjIevREM1HqG"
+        },
+        {
+          "name": "Jack",
+          "url": "https://open.spotify.com/artist/7CIYYEGtuTl0sjwEY8ihGh"
+        },
+        {
+          "name": "D.SEL",
+          "url": "https://open.spotify.com/artist/4lQRNhAKqn4S8pbHvJykKh"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187115,
+      "name": "Gnumes Gna - (Remix)",
+      "url": "https://open.spotify.com/track/11nSrxA2tcOttivb3v5tvg"
     },
     {
       "album": {
@@ -8925,6 +8995,32 @@
     },
     {
       "album": {
+        "name": "LAATSTE KUS",
+        "url": "https://open.spotify.com/album/7fnV2ZR6Bwhjw7GAGC7b4v"
+      },
+      "artists": [
+        {
+          "name": "JLYONN",
+          "url": "https://open.spotify.com/artist/3Sr8yFID3x8uvwq89Hg0z5"
+        },
+        {
+          "name": "SKO",
+          "url": "https://open.spotify.com/artist/4dh374pyaeKLOTy5jnUcAS"
+        },
+        {
+          "name": "Ralla",
+          "url": "https://open.spotify.com/artist/4mLMkl774zwxOVGWfCUxj6"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155200,
+      "name": "LAATSTE KUS",
+      "url": "https://open.spotify.com/track/1HcpnZYpYysNAbcjaZlMbk"
+    },
+    {
+      "album": {
         "name": "Laatste Sigaret",
         "url": "https://open.spotify.com/album/5wj714e1xjytm3zRo1rNPY"
       },
@@ -11479,6 +11575,24 @@
     },
     {
       "album": {
+        "name": "Nada Riba Mi",
+        "url": "https://open.spotify.com/album/7ukTv0tM4ttS15sivt33Fg"
+      },
+      "artists": [
+        {
+          "name": "Highguest",
+          "url": "https://open.spotify.com/artist/5Wmp0SPkZCGuTNHHa3jJdj"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128800,
+      "name": "Nada Riba Mi",
+      "url": "https://open.spotify.com/track/5BxSiuCKf3APOW2bH6WSJn"
+    },
+    {
+      "album": {
         "name": "Narcist",
         "url": "https://open.spotify.com/album/6zG0EOzUel83kH3h7RvTzb"
       },
@@ -12633,6 +12747,36 @@
     },
     {
       "album": {
+        "name": "ON MY MIND",
+        "url": "https://open.spotify.com/album/7nPxG2TQvbpJwHVByf5yzq"
+      },
+      "artists": [
+        {
+          "name": "Burleson",
+          "url": "https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8"
+        },
+        {
+          "name": "MeoKidd",
+          "url": "https://open.spotify.com/artist/4ZZaPbicmQeuSRcPlbv4o6"
+        },
+        {
+          "name": "Bailey KBC",
+          "url": "https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4"
+        },
+        {
+          "name": "Omachh",
+          "url": "https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147692,
+      "name": "ON MY MIND",
+      "url": "https://open.spotify.com/track/6u10JAZUf3iSmLqVML1xvp"
+    },
+    {
+      "album": {
         "name": "On This Side",
         "url": "https://open.spotify.com/album/3vBCVNA2onuYFBeizByDXc"
       },
@@ -12960,6 +13104,24 @@
       "duration_ms": 164266,
       "name": "Oude medailles",
       "url": "https://open.spotify.com/track/15bJbzLsRmwC4xrZsAySd4"
+    },
+    {
+      "album": {
+        "name": "Overleven",
+        "url": "https://open.spotify.com/album/1jYuxeDNvJw2uxXh2vzE3q"
+      },
+      "artists": [
+        {
+          "name": "Dpomerta",
+          "url": "https://open.spotify.com/artist/7mB5bLUHOGUSQ9oE1SVFJj"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129795,
+      "name": "Overleven",
+      "url": "https://open.spotify.com/track/0n1Oh3DnpEZRc6vPxVEj50"
     },
     {
       "album": {
@@ -14094,6 +14256,24 @@
       "duration_ms": 199518,
       "name": "Ren & Stimpy",
       "url": "https://open.spotify.com/track/0f4ebxJoebCa0CUfSB8UJ0"
+    },
+    {
+      "album": {
+        "name": "Rendement",
+        "url": "https://open.spotify.com/album/7j82Aa6C8JNTQAY6pw6aHa"
+      },
+      "artists": [
+        {
+          "name": "A3",
+          "url": "https://open.spotify.com/artist/2vqe7PjQMa8qluZUGfWUML"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166611,
+      "name": "Rendement",
+      "url": "https://open.spotify.com/track/0zVJ3TgiDcghmQBBsadh4h"
     },
     {
       "album": {
@@ -15262,6 +15442,24 @@
       "duration_ms": 172554,
       "name": "STRAAT RATJE - REMIX",
       "url": "https://open.spotify.com/track/5fJa3gonjXSLAT6sPrtBsA"
+    },
+    {
+      "album": {
+        "name": "STRAATWAARDE",
+        "url": "https://open.spotify.com/album/0uLrZiIFYDRdxgEqEcruxX"
+      },
+      "artists": [
+        {
+          "name": "FOCUS",
+          "url": "https://open.spotify.com/artist/4LPnjKJNGs4iU3gVbP2fUn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 68085,
+      "name": "STRAATWAARDE",
+      "url": "https://open.spotify.com/track/75X5PqcWnGpVgI8pmVhX2d"
     },
     {
       "album": {
@@ -16716,6 +16914,24 @@
       "duration_ms": 240000,
       "name": "Verliezen om te Winnen",
       "url": "https://open.spotify.com/track/4sakVtbZaqpPue29CBQoJJ"
+    },
+    {
+      "album": {
+        "name": "Verslavingszorg",
+        "url": "https://open.spotify.com/album/727dntXydkugzsdK8ubOZj"
+      },
+      "artists": [
+        {
+          "name": "Rio",
+          "url": "https://open.spotify.com/artist/4A8VE333gb6WphLTzWhw4e"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190099,
+      "name": "Verslavingszorg",
+      "url": "https://open.spotify.com/track/0yOQ2gU99cDZ47P9Pi3tN0"
     },
     {
       "album": {
@@ -18552,6 +18768,24 @@
       "duration_ms": 212835,
       "name": "\u00dcBER DIE GRENZE",
       "url": "https://open.spotify.com/track/11eEwahIOB5hLz8gyYLPUg"
+    },
+    {
+      "album": {
+        "name": "Punta Cana",
+        "url": "https://open.spotify.com/album/5wNo7VJpEUJaA3JIBpQu5o"
+      },
+      "artists": [
+        {
+          "name": "Getit",
+          "url": "https://open.spotify.com/artist/5Yc3rkj4Fs4slH5uGZaG8I"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140000,
+      "name": "\u2060 \u2060Is er iets ?",
+      "url": "https://open.spotify.com/track/0oWnzo5Vlzi01dzVYBYYyZ"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DX3TZP21TXsN6"

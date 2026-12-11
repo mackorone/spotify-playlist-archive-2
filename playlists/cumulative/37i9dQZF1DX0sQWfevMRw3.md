@@ -4,7 +4,7 @@
 
 > 🇳🇴🤝🇸🇪
 
-1,738 songs - 3 day 0 hr 1 min
+1,740 songs - 3 day 0 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -90,6 +90,7 @@
 | [Another Level \(ft\. Lovespeake\)](https://open.spotify.com/track/2jSVBVxFFQY15Ce0V8HUH9) | [Timmy Trumpet](https://open.spotify.com/artist/0CbeG1224FS58EUx4tPevZ), [Lovespeake](https://open.spotify.com/artist/0svmVqwlzmbBfwofH6uGbk) | [Another Level \(ft\. Lovespeake\)](https://open.spotify.com/album/2xeEcUG4blN1kzZYfid0Wd) | 2:25 | 2021-12-16 | 2022-08-26 |
 | [Apotek](https://open.spotify.com/track/1S034rVtbrUceA5jGqc6iU) | [Kapten Krök](https://open.spotify.com/artist/2DBnFhrmrDXZdcLllncAUc) | [Apotek](https://open.spotify.com/album/1168b7nxYTIJXDAPDzEFvn) | 2:07 | 2023-04-20 | 2023-06-16 |
 | [ASTRONAUT](https://open.spotify.com/track/5VL30JXRmzjOaDxk5rQqBZ) | [DJ Hellan](https://open.spotify.com/artist/65uIRTMznTeapqZ6SBy52z), [Ringnes\-Ronja](https://open.spotify.com/artist/4UreQm83zKgphhXRToZs9r) | [ASTRONAUT](https://open.spotify.com/album/2aazrz2gsf0Y66LFS9gRQv) | 2:08 | 2026-03-05 |  |
+| [ATLANTA](https://open.spotify.com/track/6fgXXU9dz7tOKNtzcqFTwf) | [barna](https://open.spotify.com/artist/23eoqVWpg8GbZEYxzriMdc), [Captain Sam](https://open.spotify.com/artist/2koVfUI1qrEgbNcRLKnEUN), [MIKEY](https://open.spotify.com/artist/5HdvbU9TmS1UHrSYHLi8vo) | [ATLANTA](https://open.spotify.com/album/28CEFOZKwFa3HiLFAua5Id) | 2:40 | 2026-12-10 |  |
 | [Autobahn](https://open.spotify.com/track/69omUBf5OpVyjhXKcPevoF) | [Albatraoz](https://open.spotify.com/artist/5wOlRsRt9ggoBDjjmhaF7x) | [Autobahn](https://open.spotify.com/album/3sUdzCjeHR5mI5nuHtfQKm) | 2:33 | 2026-04-16 | 2026-12-03 |
 | [Ayia Napa 2024](https://open.spotify.com/track/58vENLCxezWIAANBgyjEsG) | [Ringnes\-Ronny](https://open.spotify.com/artist/4TNb6OInXahdseLnzAY1eL) | [Ayia Napa 2024](https://open.spotify.com/album/6VjOZApRj8SshfhTx82HYQ) | 2:04 | 2024-05-23 | 2024-11-22 |
 | [AYT](https://open.spotify.com/track/6XkqKHyHdIKBZC8qeMHsPv) | [Ballinciaga](https://open.spotify.com/artist/7GgWpPrcNYH90st7I3nJtv) | [AYT](https://open.spotify.com/album/7gtvQgvvC8JrSC9mSpbvfP) | 2:39 | 2026-01-26 | 2026-02-02 |
@@ -609,6 +610,7 @@
 | [Gin och glögg \- Mozby Remix](https://open.spotify.com/track/3S4yXniNqhkSOF1SEW8Tf1) | [JulleMeck](https://open.spotify.com/artist/5gBVgnVRYya7YzZSvHqy32), [Mozby](https://open.spotify.com/artist/6kxzjvqTwQHtqzObBTJHh6) | [Gin och glögg \(Mozby Remix\)](https://open.spotify.com/album/46A9HIxC5c0iYUucJZkkfD) | 1:32 | 2023-12-14 | 2024-01-02 |
 | [Girls](https://open.spotify.com/track/3bT1QiVx8FcObFcDuBArth) | [BROHUG](https://open.spotify.com/artist/3IHsD0sttucHrX8b32Vcab) | [Girls](https://open.spotify.com/album/6dGns7nbpxDipRomnj6mgC) | 3:06 | 2022-03-24 | 2022-04-18 |
 | [GITTI](https://open.spotify.com/track/5lsScqnMOsS8e5qghQVz3c) | [BR0D3R](https://open.spotify.com/artist/0NSC3dpFINJlCOdJLSz2Ow) | [GITTI](https://open.spotify.com/album/7dml03DZSuSHsrQG6lknwY) | 2:15 | 2024-03-14 | 2024-04-05 |
+| [GLASSIGT](https://open.spotify.com/track/2ORyT8pZSNzmWk66jUtg3V) | [Emil Assergård](https://open.spotify.com/artist/3fpHdW8mp95bOCzRLcauZm) | [GLASSIGT](https://open.spotify.com/album/3T8wToh5N3hEXx1fVKTFzI) | 3:01 | 2026-12-10 |  |
 | [GLENN](https://open.spotify.com/track/0ozVa6doRY9eb5mXfNwdiP) | [Elov & Beny](https://open.spotify.com/artist/4uAXlCewJdAu44uAHehKfd) | [GLENN](https://open.spotify.com/album/2r6bJjstb4VhOMHsXfaGDW) | 2:27 | 2023-07-27 | 2023-08-25 |
 | [Glowing Up \(feat\. Tudor & TUSO\)](https://open.spotify.com/track/4JR7hMybbPl8jjJxXDxRXd) | [Milwin](https://open.spotify.com/artist/4weeCf9AotK7ovljqidJnG), [Discrete](https://open.spotify.com/artist/7arwEayqcKWkzDmGEB7xov), [Sofia Karlberg](https://open.spotify.com/artist/2msPoIYdnKVeuOOM960FC2), [Tudor](https://open.spotify.com/artist/6YPmhC6xckfcUiw4undxAb), [TUSO](https://open.spotify.com/artist/5qjGDxraw3yFjg9AwiW9OH) | [Glowing Up \(feat\. Tudor & TUSO\)](https://open.spotify.com/album/0XvmM4PIFj3iQc3C06hVWd) | 2:54 | 2021-12-16 | 2022-07-15 |
 | [GLÖGG OCH KABANOSS](https://open.spotify.com/track/2obQHaNMnII5WVpUavNBZq) | [Raggarligan](https://open.spotify.com/artist/6uljULAp34CZrrwTVhImVH), [NESS](https://open.spotify.com/artist/6oFrMdEZ9S3vGF7Cl83qE3) | [GLÖGG OCH KABANOSS](https://open.spotify.com/album/2k9Uu0KKi8RXN1KPL9QBi2) | 2:37 | 2023-12-14 | 2024-01-02 |

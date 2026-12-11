@@ -16597,6 +16597,28 @@
     },
     {
       "album": {
+        "name": "Sonic Identities",
+        "url": "https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh"
+      },
+      "artists": [
+        {
+          "name": "Adiel",
+          "url": "https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw"
+        },
+        {
+          "name": "Elle Shimada",
+          "url": "https://open.spotify.com/artist/6aHjJRep1QzwphdY2XGF4s"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 314717,
+      "name": "Irrational",
+      "url": "https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96"
+    },
+    {
+      "album": {
         "name": "Isola",
         "url": "https://open.spotify.com/album/4UTMUs6aP3912aip2DqSn7"
       },
@@ -31008,7 +31030,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 300000,
       "name": "Set Me Free",
       "url": "https://open.spotify.com/track/4GjIE0VYM6rBtBIJemRzww"

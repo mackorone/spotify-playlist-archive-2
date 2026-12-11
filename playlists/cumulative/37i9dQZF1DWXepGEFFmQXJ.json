@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-02",
-  "description": "The cream of today's country crop. Cover: Tyler Hubbard",
+  "description": "The cream of today's country crop. Cover: Kameron Marlowe",
   "name": "Fresh Country",
   "tracks": [
     {
@@ -3628,7 +3628,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 254319,
       "name": "Can of Worms",
       "url": "https://open.spotify.com/track/18m5aSDgzYu18fWAGdQIRD"
@@ -12994,7 +12994,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 208680,
       "name": "Little Red Number",
       "url": "https://open.spotify.com/track/2kdc0dTPGGhfOrdznE9hpB"
@@ -13714,6 +13714,28 @@
       "duration_ms": 171306,
       "name": "Made In A Bottle",
       "url": "https://open.spotify.com/track/3XxVB46IAWBOq4d4mjKFOQ"
+    },
+    {
+      "album": {
+        "name": "Made You Cry",
+        "url": "https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF"
+      },
+      "artists": [
+        {
+          "name": "Charles Wesley Godwin",
+          "url": "https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC"
+        },
+        {
+          "name": "Bebe Stockwell",
+          "url": "https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221032,
+      "name": "Made You Cry (feat. Bebe Stockwell)",
+      "url": "https://open.spotify.com/track/50H938wW4ngRykPuacsj7I"
     },
     {
       "album": {
@@ -15145,6 +15167,24 @@
     },
     {
       "album": {
+        "name": "Never Said Goodbye",
+        "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht"
+      },
+      "artists": [
+        {
+          "name": "Kameron Marlowe",
+          "url": "https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199266,
+      "name": "Never Said Goodbye",
+      "url": "https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w"
+    },
+    {
+      "album": {
         "name": "Never Wanted To Be That Girl",
         "url": "https://open.spotify.com/album/3dmVohUADaRH81z0AETGev"
       },
@@ -16514,6 +16554,24 @@
       "duration_ms": 192007,
       "name": "Paid for Drinking Beer",
       "url": "https://open.spotify.com/track/11oJonCsKfg0OCguWx66kf"
+    },
+    {
+      "album": {
+        "name": "Ballerina",
+        "url": "https://open.spotify.com/album/0I8PDrCeIMfAuk6TkM5bvz"
+      },
+      "artists": [
+        {
+          "name": "Dear Tommie",
+          "url": "https://open.spotify.com/artist/4kgQh9U3U38xNiLQ2DK3tP"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192328,
+      "name": "Palomino",
+      "url": "https://open.spotify.com/track/1gjsY4zCcsEtbwbdCTsZZ6"
     },
     {
       "album": {
@@ -21056,7 +21114,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 226693,
       "name": "Tell By Now",
       "url": "https://open.spotify.com/track/2w0OKrLtcYiNnlWTyclS2c"

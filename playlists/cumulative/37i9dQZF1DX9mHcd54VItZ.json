@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-29",
-  "description": "The best new and classic South African Rock. Cover: Coasters",
+  "description": "The best new and classic South African Rock. Cover: Vreemd",
   "name": "SA Rock ",
   "tracks": [
     {
@@ -185,6 +185,28 @@
     },
     {
       "album": {
+        "name": "Blood Orange - 6 Irritating variations in Psychedelic Blues",
+        "url": "https://open.spotify.com/album/2lJmjsUuI60XJzR35aRObq"
+      },
+      "artists": [
+        {
+          "name": "Reverend Beat-Man",
+          "url": "https://open.spotify.com/artist/0QadvhbAld0b6jk5ei3b5S"
+        },
+        {
+          "name": "Bye Beneco",
+          "url": "https://open.spotify.com/artist/3kMHWNlRYrb3c6NpmP8EQh"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247080,
+      "name": "A Date With Myself",
+      "url": "https://open.spotify.com/track/4pGeeJPxrPNDAcZqp5FAKk"
+    },
+    {
+      "album": {
         "name": "The Speed of Dark",
         "url": "https://open.spotify.com/album/2GBVph9qI2IgjdC2wV09Tk"
       },
@@ -232,7 +254,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 170730,
       "name": "A Million Miles",
       "url": "https://open.spotify.com/track/340TJEiepLvM5otCpibWiI"
@@ -1018,6 +1040,24 @@
       "duration_ms": 230506,
       "name": "Artist - Remastered",
       "url": "https://open.spotify.com/track/4Z2OPcRXYRo9Xc5iA4ZJ60"
+    },
+    {
+      "album": {
+        "name": "As Ek Dink Aan Jou",
+        "url": "https://open.spotify.com/album/4s5SDILFjefqjkBxy9rw0o"
+      },
+      "artists": [
+        {
+          "name": "Vreemd",
+          "url": "https://open.spotify.com/artist/7gt2Aq05d6WndIlXkMUzh9"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190122,
+      "name": "As Ek Dink Aan Jou",
+      "url": "https://open.spotify.com/track/4FlJ0LRRJrtDG4Fs2ifYMc"
     },
     {
       "album": {
@@ -2876,7 +2916,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 202285,
       "name": "Cherry Pit",
       "url": "https://open.spotify.com/track/6XmYgfEbp790XzR5SUociG"
@@ -3754,7 +3794,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 225038,
       "name": "Dead in LA",
       "url": "https://open.spotify.com/track/3bFklBWv7RzbUPPMPDKZYV"
@@ -4642,6 +4682,24 @@
       "duration_ms": 240000,
       "name": "Doomsday Clock",
       "url": "https://open.spotify.com/track/49zvyx4iOb0l18rPXkfC8a"
+    },
+    {
+      "album": {
+        "name": "DORP OPFOK",
+        "url": "https://open.spotify.com/album/1SxAhHPUSuPMbVwsCVeb7T"
+      },
+      "artists": [
+        {
+          "name": "Bloumoord",
+          "url": "https://open.spotify.com/artist/0BKNk93PhvcdLj5Jgtttaa"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159704,
+      "name": "DORP OPFOK",
+      "url": "https://open.spotify.com/track/4LjLQRfvGD5PP4RDOuKHdw"
     },
     {
       "album": {
@@ -6712,6 +6770,24 @@
       "duration_ms": 208843,
       "name": "Good Behaviour",
       "url": "https://open.spotify.com/track/3E1dODn9dYGLkpb7y3zeep"
+    },
+    {
+      "album": {
+        "name": "Good Girl",
+        "url": "https://open.spotify.com/album/4RCsFe2BxmHZ2BBWzXi8Lu"
+      },
+      "artists": [
+        {
+          "name": "Simeon Kriel",
+          "url": "https://open.spotify.com/artist/6gMmN8h1L9X9H6dVllgltp"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208284,
+      "name": "Good Girl",
+      "url": "https://open.spotify.com/track/7ESuyxsFi0sdGMBrNZbKdL"
     },
     {
       "album": {
@@ -13726,7 +13802,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215980,
       "name": "Robot Girlfriend (Unplugged)",
       "url": "https://open.spotify.com/track/0PsZ3C0d5LMq3SazB4qMza"
@@ -14102,7 +14178,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 247000,
       "name": "SCARS",
       "url": "https://open.spotify.com/track/1TFwkfnZTOW2GnuxbYBG5R"
@@ -17316,6 +17392,24 @@
       "duration_ms": 225160,
       "name": "Toe Roep Ek Jou Naam",
       "url": "https://open.spotify.com/track/2ZYbvsHY9vG3pqI8qYTgN6"
+    },
+    {
+      "album": {
+        "name": "Tokyo Coast",
+        "url": "https://open.spotify.com/album/4qsWlAa1vj0tMvCbdITK3p"
+      },
+      "artists": [
+        {
+          "name": "The Govt.",
+          "url": "https://open.spotify.com/artist/2UJWWvf4gRNfPzfrvO1VU9"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256000,
+      "name": "Tokyo Coast",
+      "url": "https://open.spotify.com/track/43RwaU1fb4fKVb7U2Iz5K8"
     },
     {
       "album": {

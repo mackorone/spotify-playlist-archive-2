@@ -143,6 +143,24 @@
     },
     {
       "album": {
+        "name": "Two Hearts",
+        "url": "https://open.spotify.com/album/2yW9R8thCGggFCES6YVfRq"
+      },
+      "artists": [
+        {
+          "name": "Zander Rodriguez",
+          "url": "https://open.spotify.com/artist/4P1RIFPsoe7xxpc84PZFXC"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229836,
+      "name": "8 Ball",
+      "url": "https://open.spotify.com/track/5e9LLoqmmQgZVEtiorYeyI"
+    },
+    {
+      "album": {
         "name": "A Few Good Reasons",
         "url": "https://open.spotify.com/album/2BKJWFJU0VgmXrGDLwHyGG"
       },
@@ -1700,6 +1718,24 @@
       "duration_ms": 164086,
       "name": "Anchor",
       "url": "https://open.spotify.com/track/4kbarftzx2pZm0zQi4jqW2"
+    },
+    {
+      "album": {
+        "name": "Anchor",
+        "url": "https://open.spotify.com/album/5nXltsxYkzezIp4GvFQBz6"
+      },
+      "artists": [
+        {
+          "name": "TEMP!E",
+          "url": "https://open.spotify.com/artist/75TTHqbTvMOttu5BC9dare"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226666,
+      "name": "Anchor",
+      "url": "https://open.spotify.com/track/3UYwayqgUBQjIpNTqQk5n6"
     },
     {
       "album": {
@@ -4639,6 +4675,24 @@
     },
     {
       "album": {
+        "name": "Bridges",
+        "url": "https://open.spotify.com/album/76Qjj9ih6ZiZ8HFFZDGeHH"
+      },
+      "artists": [
+        {
+          "name": "PLVTO",
+          "url": "https://open.spotify.com/artist/2bFnCC8oPXbNJJ6V8e32XH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153070,
+      "name": "Bridges",
+      "url": "https://open.spotify.com/track/0amnJ6m0Db2o5FmlYdXmyX"
+    },
+    {
+      "album": {
         "name": "Brighter Days",
         "url": "https://open.spotify.com/album/4hEqKGvOCtBQN2pep4AtvE"
       },
@@ -7138,7 +7192,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 217500,
       "name": "Come Into The Light",
       "url": "https://open.spotify.com/track/3J5T7RWKmjUQiyqWD3f1b0"
@@ -7222,6 +7276,24 @@
       "duration_ms": 163642,
       "name": "Coming Over",
       "url": "https://open.spotify.com/track/0HcG8yZiw7loDmAVT3oUSN"
+    },
+    {
+      "album": {
+        "name": "Bernd Bridges Season 1 Soundtrack",
+        "url": "https://open.spotify.com/album/7oI54LH2q3B2reJG7w7NtX"
+      },
+      "artists": [
+        {
+          "name": "Kesselhaut",
+          "url": "https://open.spotify.com/artist/2JYOPCZLFK91vZpJGWrFkC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184659,
+      "name": "Complications and Consequences",
+      "url": "https://open.spotify.com/track/7CSyLn4gBAsfzLsywblDE9"
     },
     {
       "album": {
@@ -7702,6 +7774,28 @@
       "duration_ms": 140347,
       "name": "Crush",
       "url": "https://open.spotify.com/track/3GWrcStIl2tnnBVnwm0GUX"
+    },
+    {
+      "album": {
+        "name": "Crushin",
+        "url": "https://open.spotify.com/album/7fMoKsQa829lMILARQDSHD"
+      },
+      "artists": [
+        {
+          "name": "Marcus Samey",
+          "url": "https://open.spotify.com/artist/1CDeoqnIdiK79e2j7BhyFY"
+        },
+        {
+          "name": "Wesh Anderson",
+          "url": "https://open.spotify.com/artist/2QUjahxcM3pgTafYj2k0c7"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178347,
+      "name": "Crushin",
+      "url": "https://open.spotify.com/track/0qq8G61KsdorKjGflXYFgm"
     },
     {
       "album": {
@@ -11062,7 +11156,7 @@
       ],
       "date_added": "2026-10-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210360,
       "name": "Everybody Likes Red",
       "url": "https://open.spotify.com/track/7gpkRDBxFPnf7YNsNnviql"
@@ -16832,7 +16926,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 181355,
       "name": "Home 2.0",
       "url": "https://open.spotify.com/track/7MlqyhHPpoCcCEbhowJSUv"
@@ -18179,6 +18273,28 @@
     },
     {
       "album": {
+        "name": "I Used to Hate Christmas (Acoustic)",
+        "url": "https://open.spotify.com/album/2rlBgKmp6v9QoXmXvPZhE3"
+      },
+      "artists": [
+        {
+          "name": "A\u0178A",
+          "url": "https://open.spotify.com/artist/2AIA3IcIw6yGUoXd6cuaAr"
+        },
+        {
+          "name": "SCOTT & LILA",
+          "url": "https://open.spotify.com/artist/34GRbkjfZKh7NZJpF50oCH"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177830,
+      "name": "I Used to Hate Christmas - Acoustic",
+      "url": "https://open.spotify.com/track/49xS9As8JFZjMDlyiXG4r3"
+    },
+    {
+      "album": {
         "name": "I Wanna Fall For You (With No Parachute)",
         "url": "https://open.spotify.com/album/74u6ly4nUgDd1iNURruzsT"
       },
@@ -19458,7 +19574,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 161658,
       "name": "INFECT",
       "url": "https://open.spotify.com/track/4N9VoboPHxxzLWCH9vD1dO"
@@ -22896,7 +23012,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 244250,
       "name": "lost track",
       "url": "https://open.spotify.com/track/3AwGjteELIjSuFDKPwJxoX"
@@ -24808,6 +24924,28 @@
     {
       "album": {
         "name": "Missing You",
+        "url": "https://open.spotify.com/album/4b3VkuDEa0yIP0wYlkaOLS"
+      },
+      "artists": [
+        {
+          "name": "23 Years Later",
+          "url": "https://open.spotify.com/artist/5l2UTvjYVO34KGQqb59Ft8"
+        },
+        {
+          "name": "Doppe & Kokke",
+          "url": "https://open.spotify.com/artist/7hFvKdRcluwievforOsBqZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173793,
+      "name": "Missing You",
+      "url": "https://open.spotify.com/track/1OLMgSXjCnKrJazUiXhCeW"
+    },
+    {
+      "album": {
+        "name": "Missing You",
         "url": "https://open.spotify.com/album/4vLpOQGZ4QSZpwYqge4yfb"
       },
       "artists": [
@@ -24900,6 +25038,28 @@
       "duration_ms": 129714,
       "name": "Mistakes",
       "url": "https://open.spotify.com/track/4VqRKUExsi2xQiAq7f6PBm"
+    },
+    {
+      "album": {
+        "name": "Miyan Ki Malhaar",
+        "url": "https://open.spotify.com/album/7oyHWsJjJpqcESc7Mob7ov"
+      },
+      "artists": [
+        {
+          "name": "Analine",
+          "url": "https://open.spotify.com/artist/448pBKNLFue6Fzceczlp4w"
+        },
+        {
+          "name": "Ramya Pothuri",
+          "url": "https://open.spotify.com/artist/0JgLc59DdeDlgyZtnvAJQ6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194307,
+      "name": "Miyan Ki Malhaar",
+      "url": "https://open.spotify.com/track/4Fc4LtE1SGnzFAHVBs3oAU"
     },
     {
       "album": {
@@ -29737,6 +29897,24 @@
     },
     {
       "album": {
+        "name": "Primadonna",
+        "url": "https://open.spotify.com/album/5BMwVk2xJWPMpOxZqxTPLJ"
+      },
+      "artists": [
+        {
+          "name": "Duskory",
+          "url": "https://open.spotify.com/artist/6WB642a64a3JI4x3BVNAY8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146666,
+      "name": "Primadonna",
+      "url": "https://open.spotify.com/track/5kzmnoRCEijS2XmQoz0fDG"
+    },
+    {
+      "album": {
         "name": "Problem Of Life",
         "url": "https://open.spotify.com/album/21AhTovWI7wyCnQt91yFCz"
       },
@@ -31326,7 +31504,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 247934,
       "name": "Route 66",
       "url": "https://open.spotify.com/track/0KUo0mVmpxmQdzGLdxSsdc"
@@ -36608,6 +36786,24 @@
       "duration_ms": 152187,
       "name": "Take Me on a Date",
       "url": "https://open.spotify.com/track/5ZSZZJr8Iwd66jZgryVAVH"
+    },
+    {
+      "album": {
+        "name": "Take Me So Far",
+        "url": "https://open.spotify.com/album/2k0Px0tnk2wAsWPYtpumcd"
+      },
+      "artists": [
+        {
+          "name": "Paul Edwards",
+          "url": "https://open.spotify.com/artist/1u5wl5DbvCPM0V5lTOmKYd"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141562,
+      "name": "Take Me So Far",
+      "url": "https://open.spotify.com/track/00t2AzpccA1Wy6yqlndsf2"
     },
     {
       "album": {

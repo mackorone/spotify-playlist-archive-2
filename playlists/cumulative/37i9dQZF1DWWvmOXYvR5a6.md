@@ -4,7 +4,7 @@
 
 > Trendy x Chill K\-Hip Hop\.  \(Cover: RAKUNELAMA\) \(트렌디 x 칠! 세련되고 듣기 편한 힙합음악들을 즐겨보세요.\)
 
-873 songs - 1 day 22 hr 20 min
+874 songs - 1 day 22 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -218,6 +218,7 @@
 | [Earphone](https://open.spotify.com/track/3Z32X2KetQtfp40lMU90CN) | [Sik\-K](https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn) | [BOYCOLD](https://open.spotify.com/album/5ymwUauRI4kY2omHdBkGUt) | 3:18 | 2022-04-21 | 2022-07-29 |
 | [EASY \(Feat\. THAMA\)](https://open.spotify.com/track/2N4XsISPAYbi37LlxhfIT7) | [pH\-1](https://open.spotify.com/artist/2u7CP5T30c8ctenzXgEV1W), [THAMA](https://open.spotify.com/artist/1Ktiv08TbBy195pQUH8Qld) | [WHAT HAVE WE DONE](https://open.spotify.com/album/4zZWJyAbApju1SeHQrCLnT) | 3:54 | 2025-12-11 |  |
 | [EGG RICE](https://open.spotify.com/track/4pen9dLfeSHfI3uuXibiYU) | [Los](https://open.spotify.com/artist/396SgLoc5TB6oqatyTy2HD), [Paul Blanco](https://open.spotify.com/artist/2fiGm496AG7ePURQiSSJIw) | [EGG RICE](https://open.spotify.com/album/2iiHvjADaBZPSqt91XTb2z) | 2:51 | 2022-05-28 | 2022-07-15 |
+| [empty](https://open.spotify.com/track/5lb3dtX5ewbyEvDaBr7bLX) | [nafla](https://open.spotify.com/artist/3Zn6C68VCosoQrxu4D2Btr) | [empty](https://open.spotify.com/album/5GVGYvxH32r4o5joFOFBW8) | 3:31 | 2026-12-10 |  |
 | [EMPTY GLASS \(Feat\. Bona Zoe\) \(Prod\. TOIL\)](https://open.spotify.com/track/2YOybbhiuvqlJhVi1FpjhK) | [SINCE](https://open.spotify.com/artist/0seDu6vvqbUnPUk6s6a616), [Bona Zoe](https://open.spotify.com/artist/1Y0vVGBkBNCcR0swcfXR1z) | [HIGH RISK HIGH RETURN](https://open.spotify.com/album/340j9Dgw9Nuy772bHowbih) | 3:43 | 2022-08-17 | 2022-09-29 |
 | [Empty Head](https://open.spotify.com/track/2mPR6yNoDn0IN8vqtz1Yrx) | [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE) | [Empty Head](https://open.spotify.com/album/7MonuyQ2VRF1qGQXnzKwUF) | 3:05 | 2022-08-31 | 2024-04-19 |
 | [Empty Head](https://open.spotify.com/track/6qdtmJKEOmmDxt3AEbOPfd) | [ASH ISLAND](https://open.spotify.com/artist/7IEhlwWQA7pCkEvzwwHehE) | [Empty Head](https://open.spotify.com/album/5C1m57Tts5Tc94UBeSLrYC) | 3:05 | 2022-04-21 | 2022-06-20 |
@@ -373,7 +374,7 @@
 | [Infrared Camera](https://open.spotify.com/track/0YRuXgAFpfsIx8GgsJBJu3) | [Wonstein](https://open.spotify.com/artist/5o615XColiSVMPDWlslKSk) | [Show Me The Money 9 Episode 3](https://open.spotify.com/album/1FFLLpkDzRG59I1S6s7vGt) | 3:25 | 2022-04-01 |  |
 | [Insomnia](https://open.spotify.com/track/5CCvCaKl8xU8RhVdRzV9CP) | [PENOMECO](https://open.spotify.com/artist/1MAUqH0haKBYbjpknTfreY) | [Dry Flower](https://open.spotify.com/album/68Dq3HMqFPoTX1gNqSDDII) | 3:46 | 2022-04-01 | 2022-07-29 |
 | [Insta Crush](https://open.spotify.com/track/2l5FvesT4vjxSPNrBXQ2nE) | [Snacky Chan](https://open.spotify.com/artist/4UTKdKB32XqCsQGLjZEfmw), [NASON](https://open.spotify.com/artist/1vh78yjQeZmPN9a5qLlBpi) | [Insta Crush](https://open.spotify.com/album/2o0TAVFnEMUUHFlWHhPV83) | 3:43 | 2022-04-01 | 2022-04-21 |
-| [INSTAGRAM](https://open.spotify.com/track/7FLQ0h6DKO9s29WLzzHnVe) | [MilliMax](https://open.spotify.com/artist/0K0c0hoeO1VO7NnOcQnvYq) | [milli](https://open.spotify.com/album/3RZG9BV5a2GCxOe9OLjM8K) | 2:30 | 2026-05-06 |  |
+| [INSTAGRAM](https://open.spotify.com/track/7FLQ0h6DKO9s29WLzzHnVe) | [MilliMax](https://open.spotify.com/artist/0K0c0hoeO1VO7NnOcQnvYq) | [milli](https://open.spotify.com/album/3RZG9BV5a2GCxOe9OLjM8K) | 2:30 | 2026-05-06 | 2026-12-11 |
 | [INTRO \(Feat\. Jay Park\)](https://open.spotify.com/track/7tk4qEuY7cWeso5WyXgvqN) | [PARKHYUNJIN](https://open.spotify.com/artist/3xaGsC8Wew467UpEKhjXNZ), [Jay Park](https://open.spotify.com/artist/4XDi67ZENZcbfKnvMnTYsI) | [School Rapper4 Final](https://open.spotify.com/album/6Zw6ERPKHSEKN8PQafruGR) | 3:33 | 2022-05-11 | 2022-07-19 |
 | [iPod NANO \(feat\. Ji Chanel\)](https://open.spotify.com/track/19RFI7k27iXe4Eitec1nX2) | [Sasha](https://open.spotify.com/artist/6avsZQ2pnMpzZimJAn5dFN), [Ji Chanel](https://open.spotify.com/artist/48iTyl4MallIyN0R89N8u3) | [iPod NANO \(feat\. Ji Chanel\)](https://open.spotify.com/album/4NSTsq0YEPuM0oA5HXSiiQ) | 2:51 | 2023-07-18 | 2023-08-17 |
 | [ishhogirl \(Feat\. Rei\)](https://open.spotify.com/track/74uJUCtMa4tRqhtI4PnQcn) | [Kim Mi Jeong](https://open.spotify.com/artist/62i8ukH7NagOk7lZE6B3xA), [Rei](https://open.spotify.com/artist/3pyrfwmUGt2MIRbhMY8iar) | [ishhogirl \(Feat\. Rei\)](https://open.spotify.com/album/0QVhGzc6zfAceKfVoBRrma) | 2:34 | 2022-05-05 | 2022-07-27 |

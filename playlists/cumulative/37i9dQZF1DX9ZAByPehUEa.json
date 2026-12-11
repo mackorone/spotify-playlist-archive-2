@@ -42,7 +42,7 @@
       ],
       "date_added": "2025-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 195254,
       "name": "24h In A Disco",
       "url": "https://open.spotify.com/track/1W56N5mZJxIzbPqrrcv452"
@@ -372,7 +372,7 @@
       ],
       "date_added": "2024-01-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 213095,
       "name": "All For You",
       "url": "https://open.spotify.com/track/0HMCP4nAPkUan3NQr6hSuT"
@@ -1929,6 +1929,32 @@
     },
     {
       "album": {
+        "name": "Brixton",
+        "url": "https://open.spotify.com/album/08vpwGavj64lFimB3UeMcz"
+      },
+      "artists": [
+        {
+          "name": "760 Dreams",
+          "url": "https://open.spotify.com/artist/0TZgnnjVGxFJCpd6jdUCaI"
+        },
+        {
+          "name": "Cristian Comes",
+          "url": "https://open.spotify.com/artist/3UhSD7E0vEIVO0fR7Ob8Uq"
+        },
+        {
+          "name": "Dogs I Know",
+          "url": "https://open.spotify.com/artist/659NKYZdNCCOnkKwedxXcQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231111,
+      "name": "Brixton",
+      "url": "https://open.spotify.com/track/5uAEXLSTFj6FmLdbLYsHkW"
+    },
+    {
+      "album": {
         "name": "BRONX",
         "url": "https://open.spotify.com/album/5KqjKYQf5vF9psAOVOGmXq"
       },
@@ -2729,6 +2755,28 @@
     },
     {
       "album": {
+        "name": "Come Get My Lovin",
+        "url": "https://open.spotify.com/album/5t6p68bT3SJuVX0wi04mNT"
+      },
+      "artists": [
+        {
+          "name": "James Hurr",
+          "url": "https://open.spotify.com/artist/2g9i2kA0jUr6sfAT28l2vL"
+        },
+        {
+          "name": "DJ Rae",
+          "url": "https://open.spotify.com/artist/746LyYgFU6Gni4CMVPlFNa"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202380,
+      "name": "Come Get My Lovin",
+      "url": "https://open.spotify.com/track/3UV2n3Qy3V0n6Y5yGPv5Vi"
+    },
+    {
+      "album": {
         "name": "Coming Up Roses",
         "url": "https://open.spotify.com/album/4kNmVBJ5VFP0ZXifQn1vfq"
       },
@@ -2766,6 +2814,24 @@
       "duration_ms": 319891,
       "name": "Confrontations",
       "url": "https://open.spotify.com/track/0p1ijCxJxAmEUm9OfTM4mX"
+    },
+    {
+      "album": {
+        "name": "Cosmic Stardust Disco",
+        "url": "https://open.spotify.com/album/0lWWAKcsXbljgE3agQ8OoG"
+      },
+      "artists": [
+        {
+          "name": "Purple Disco Machine",
+          "url": "https://open.spotify.com/artist/2WBJQGf1bT1kxuoqziH5g4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245205,
+      "name": "Cosmic Stardust Disco",
+      "url": "https://open.spotify.com/track/31X8qgmoxhJKbWSPr6kbg1"
     },
     {
       "album": {
@@ -3158,7 +3224,7 @@
       ],
       "date_added": "2025-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215714,
       "name": "Deeper Love",
       "url": "https://open.spotify.com/track/1Q9ozUhiBdpxDznK0azJqZ"
@@ -3929,6 +3995,24 @@
     },
     {
       "album": {
+        "name": "Don\u2019t Let The Music",
+        "url": "https://open.spotify.com/album/6Tpq4dIunHHdvH1vgwI8R5"
+      },
+      "artists": [
+        {
+          "name": "Capri",
+          "url": "https://open.spotify.com/artist/4eHpewi8qb1L05TZvgKn7Z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 176250,
+      "name": "Don\u2019t Let The Music",
+      "url": "https://open.spotify.com/track/0khDw2ii7AzAojy4H7aTcV"
+    },
+    {
+      "album": {
         "name": "Don\u2019t You Want Some More",
         "url": "https://open.spotify.com/album/3xuPw3jYk60AaIm6ERx4ml"
       },
@@ -4488,7 +4572,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 200158,
       "name": "Every Woman Needs Love",
       "url": "https://open.spotify.com/track/4XWbfU1hW5f1bw2E4D7iZQ"
@@ -7526,7 +7610,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 190496,
       "name": "I Wanna Thank You",
       "url": "https://open.spotify.com/track/3m1GKf1SL54xmMti9kVN2h"
@@ -8940,6 +9024,24 @@
       "duration_ms": 189506,
       "name": "Let Me Love U",
       "url": "https://open.spotify.com/track/2BoPkeahovHxCSfmmlEl26"
+    },
+    {
+      "album": {
+        "name": "Let Me Tell You Something",
+        "url": "https://open.spotify.com/album/6cYZzqM9SlLjZkV3Ls9Yek"
+      },
+      "artists": [
+        {
+          "name": "Never Dull",
+          "url": "https://open.spotify.com/artist/2u3rmzZC0psTER2sDfUebm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144140,
+      "name": "Let Me Tell You Something",
+      "url": "https://open.spotify.com/track/3yjFsM4nxIbHpfhsiy0iQg"
     },
     {
       "album": {
@@ -10940,7 +11042,7 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 226038,
       "name": "MY BABY",
       "url": "https://open.spotify.com/track/0EoUZPsxONyXTUZ6HUSqeC"
@@ -11362,6 +11464,24 @@
       "duration_ms": 181500,
       "name": "New Way",
       "url": "https://open.spotify.com/track/11H4y3J3uZiTRMKLQCcmSD"
+    },
+    {
+      "album": {
+        "name": "Nicole Kidman",
+        "url": "https://open.spotify.com/album/2IRmDPuHCSXKAzDIEiSDRs"
+      },
+      "artists": [
+        {
+          "name": "WILL K",
+          "url": "https://open.spotify.com/artist/7m3cYjDlffT2RvkaRrJksn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172025,
+      "name": "Nicole Kidman",
+      "url": "https://open.spotify.com/track/0a48542wdfBi2aiI4RuEQh"
     },
     {
       "album": {

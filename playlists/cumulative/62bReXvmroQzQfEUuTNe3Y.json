@@ -7381,6 +7381,24 @@
     },
     {
       "album": {
+        "name": "Move On",
+        "url": "https://open.spotify.com/album/1qpy6SU1QkkM3DgqGykvZA"
+      },
+      "artists": [
+        {
+          "name": "Lua Sola",
+          "url": "https://open.spotify.com/artist/66uLLued7K4dTOOnUQ3Knl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 128497,
+      "name": "Move On",
+      "url": "https://open.spotify.com/track/69jVYq8xUz5He9igAg4GI1"
+    },
+    {
+      "album": {
         "name": "moving on",
         "url": "https://open.spotify.com/album/5GWQUzurAtSwpYwsdXJAYJ"
       },

@@ -1,10 +1,10 @@
 pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVQfeA9N7Q0g.md) - [plain](/playlists/plain/37i9dQZF1DWVQfeA9N7Q0g) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DWVQfeA9N7Q0g)
 
-### [Sanremo 2026](https://open.spotify.com/playlist/37i9dQZF1DWVQfeA9N7Q0g)
+### [Sanremo 2027](https://open.spotify.com/playlist/37i9dQZF1DWVQfeA9N7Q0g)
 
-> Sal Da Vinci ha vinto il festival di Sanremo 💐
+> Settimana Santa loading ⏳💐
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,213,151 likes - 58 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,213,009 likes - 58 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -67,4 +67,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVQfeA9N7Q0g.md) - [plain]
 | 57 | [Nei miei DM](https://open.spotify.com/track/2CvhzdXKzJ90JQj6iLg5qI) | [Blind](https://open.spotify.com/artist/5OHbkBRl9kGeloz8JjAwDP), [EL MA](https://open.spotify.com/artist/3UNrwyIzyGeIc8xXFYInEM), [SONIKO](https://open.spotify.com/artist/73DHfRZvWObprsw4AJV2bS) | [Nei miei DM](https://open.spotify.com/album/1Wp7sg5ihwxmd0DTVU9k9n) | 3:03 |
 | 58 | [MANIFESTAZIONE D'AMORE](https://open.spotify.com/track/4CVzKDQSP7dZOzca7vQvsH) | [Mazzariello](https://open.spotify.com/artist/2EvBrGxfXTPDSZLkYAeiO1) | [MANIFESTAZIONE D'AMORE](https://open.spotify.com/album/15FtREzDJ4JZLRFxMMmeY3) | 3:04 |
 
-Snapshot ID: `AAAAANIZswTgf1tTwCKVjPylooo2IfTR`
+Snapshot ID: `AAAAAMKKF4uql/CTmk0U1rFkag63TERm`

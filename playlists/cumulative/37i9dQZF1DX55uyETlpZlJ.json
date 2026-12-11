@@ -10364,7 +10364,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172624,
       "name": "Nasheya Gungale",
       "url": "https://open.spotify.com/track/6EoyeB26hc06ENfKlCWv8C"
@@ -11382,6 +11382,28 @@
       "duration_ms": 192500,
       "name": "Ninagaagi",
       "url": "https://open.spotify.com/track/4pEyj2beXCpZrSoxfeu6nj"
+    },
+    {
+      "album": {
+        "name": "Dhana Dhanya Kalyana (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/5uiS3flM235fVadAIOrhZe"
+      },
+      "artists": [
+        {
+          "name": "Dossmode",
+          "url": "https://open.spotify.com/artist/1A7mR5Rc1i25LIVp8hIz4b"
+        },
+        {
+          "name": "Sucheth Ramprasad",
+          "url": "https://open.spotify.com/artist/2sOvHzGW6IrBtvYwlFdEMm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212408,
+      "name": "Ninna Balige (From \"Dhana Dhanya Kalyana\")",
+      "url": "https://open.spotify.com/track/3OtaMtXthHyUWGX3QAwdmI"
     },
     {
       "album": {

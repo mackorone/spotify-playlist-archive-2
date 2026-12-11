@@ -4,7 +4,7 @@
 
 > Your weekly dose of new dance\. Cover: X CLUB., KETTAMA
 
-4,425 songs - 10 day 1 hr 36 min
+4,425 songs - 10 day 1 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1250,6 +1250,7 @@
 | [Fade Out \(with MKLA\)](https://open.spotify.com/track/6gs5VDiNpbBfXHsAj2c9SB) | [John Summit](https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205), [MKLA](https://open.spotify.com/artist/57Vnemieu10x71jR2UWc4o) | [Fade Out \(with MKLA\)](https://open.spotify.com/album/5TEJE30uV9JsEqO5oJGRtE) | 3:50 | 2023-08-24 | 2023-09-15 |
 | [Fade to Black](https://open.spotify.com/track/3DS6zUDAm3X8F6kiGaFfWL) | [Benny Benassi](https://open.spotify.com/artist/4Ws2otunReOa6BbwxxpCt6), [Astrality](https://open.spotify.com/artist/6KGv020mJkIjQH5YPDSBcZ) | [Fade to Black](https://open.spotify.com/album/2Yu80Mqn0x1Y5F6X1rTqwv) | 2:56 | 2022-12-29 | 2023-01-27 |
 | [FADED](https://open.spotify.com/track/0OSKN4D9kXEunDf89augTt) | [HAYLA](https://open.spotify.com/artist/4yX6mpMyBGf9UfvBB8JJrc), [Nelly Furtado](https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc) | [FADED](https://open.spotify.com/album/2MUwWCMAyqzlf0xn3LyH4s) | 3:35 | 2025-11-14 | 2026-01-15 |
+| [Faded](https://open.spotify.com/track/3sEbwLeq5A4tFjLF3xI7Qy) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [A Boogie Wit da Hoodie](https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I), [Gatano](https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd) | [Twenty One \(Deluxe Edition\)](https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV) | 2:25 | 2026-12-10 |  |
 | [Faded](https://open.spotify.com/track/3CtqBiTvoTnWD8Kaaameuw) | [Joel Fletcher](https://open.spotify.com/artist/2Z4QqhmV5Xw5vX2ZI70HOR), [Open Till L8](https://open.spotify.com/artist/6niasBrBbbzrUe7iWT6swJ) | [Faded](https://open.spotify.com/album/6IQP1dPdqcqrjANBdiK33y) | 3:26 | 2025-11-14 | 2025-12-19 |
 | [Faded Eyes](https://open.spotify.com/track/6xO2IVnHMQ8szZq67ctTSM) | [Zerb](https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy), [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny) | [Faded Eyes](https://open.spotify.com/album/7unDB3yK0Z2tlam1P4MzwE) | 2:57 | 2026-08-13 | 2026-09-18 |
 | [Fading Like A Flower](https://open.spotify.com/track/1kDRBT7cfAJ3u1hNPyGqvL) | [Feenixpawl](https://open.spotify.com/artist/5FvlJcXnFIm72pgQtW3Dct) | [Fading Like A Flower](https://open.spotify.com/album/136wB6X9wv7TcF3AwNZ7kd) | 2:23 | 2024-11-14 | 2024-12-20 |
@@ -3991,7 +3992,6 @@
 | [Toxic](https://open.spotify.com/track/6bavRPbVF9voNZ4r6hTgVO) | [Chris Lake](https://open.spotify.com/artist/5Igpc9iLZ3YGtKeYfSrrOE), [Ragie Ban](https://open.spotify.com/artist/7lz52Oe1rAo5DwfSRwFsQL) | [Toxic](https://open.spotify.com/album/1dHYU7DWo9jAW6gphowkRn) | 2:44 | 2025-03-27 | 2025-05-02 |
 | [Toxic](https://open.spotify.com/track/0ZEI0seiT4dTdaeAG0Elpm) | [Sunset Bros](https://open.spotify.com/artist/2LNuTYPmlmFYnti5EJQoKQ), [Kormak](https://open.spotify.com/artist/2bPjd3e5EW7GfP6shz0Py5) | [Toxic](https://open.spotify.com/album/2IQ0X4YEGvqn9WPddpOxQp) | 2:48 | 2023-12-01 | 2024-01-12 |
 | [Toys](https://open.spotify.com/track/4kvlc8CUlIxiqZP3Z2TSUG) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Rafael](https://open.spotify.com/artist/3DHC2ZUVADRKLSmqPcqvc6) | [Toys](https://open.spotify.com/album/1fbMRUAFSSUb3my9yo78cN) | 4:20 | 2024-04-11 | 2024-05-10 |
-| [Track 5](https://open.spotify.com/track/3sEbwLeq5A4tFjLF3xI7Qy) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By) | [Twenty One \(Deluxe Edition\)](https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV) | 0:00 | 2026-12-10 |  |
 | [Traga ft\. STO Cultr](https://open.spotify.com/track/6RZ4uwBqEF0o9R0htuTCZ7) | [Wax Motif](https://open.spotify.com/artist/7zm3aSdmGiOkTt0aZFSO8R), [STO CULTR](https://open.spotify.com/artist/3rxaya7knZ0iL2myO6CX6G) | [Traga ft\. STO Cultr](https://open.spotify.com/album/5nthDQNJm6U72odQxQLH5v) | 3:59 | 2023-02-09 | 2023-03-10 |
 | [Transport God](https://open.spotify.com/track/7mMZlq2vNjjpBVYkMoaNjp) | [Whyte Fang](https://open.spotify.com/artist/6ziQKWMuCe0unfDXoqyVdt) | [Transport God](https://open.spotify.com/album/5IGurSLvJs2ZOPBqdZtuUF) | 2:12 | 2023-01-12 | 2023-02-17 |
 | [Trapped](https://open.spotify.com/track/28byfmQCZ3hJggUIFuaPiK) | [Tina Says](https://open.spotify.com/artist/4NStEEdNYCLBx2jwKGQhju) | [Trapped / Unreal](https://open.spotify.com/album/7uJvuYmxYopKjIDbO3TFKZ) | 3:29 | 2024-03-07 | 2024-04-05 |

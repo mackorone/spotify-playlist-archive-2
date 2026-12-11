@@ -5011,6 +5011,24 @@
     },
     {
       "album": {
+        "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+        "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ"
+      },
+      "artists": [
+        {
+          "name": "The Kid LAROI",
+          "url": "https://open.spotify.com/artist/2tIP7SsRs7vjIcLrU85W8J"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184040,
+      "name": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+      "url": "https://open.spotify.com/track/2nRr84tbRCJuEIVgG0EHvx"
+    },
+    {
+      "album": {
         "name": "Thank You Note",
         "url": "https://open.spotify.com/album/3rRIBVqBytXrBgtfsNpBe9"
       },
@@ -5936,7 +5954,7 @@
       ],
       "date_added": "2024-09-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 174004,
       "name": "You For Christmas",
       "url": "https://open.spotify.com/track/0JnT4HGgwKZspTP55W7EaN"

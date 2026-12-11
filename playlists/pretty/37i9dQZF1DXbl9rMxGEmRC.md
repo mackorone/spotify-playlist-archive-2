@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbl9rMxGEmRC.md) - [plain]
 
 > Black, death, thrash and beyond\. Recent tracks only\. Updated monthly\. Cover: The Halo Effect
 
-[Spotify](https://open.spotify.com/user/spotify) - 460,318 likes - 95 songs - 8 hr 15 min
+[Spotify](https://open.spotify.com/user/spotify) - 460,291 likes - 95 songs - 8 hr 15 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -104,4 +104,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbl9rMxGEmRC.md) - [plain]
 | 94 | [The Dukun's Hand](https://open.spotify.com/track/0jGhnrzClY5j8L8IJdt1ik) | [Untu](https://open.spotify.com/artist/0qBRqUyB4hQg1lDuHJUg90) | [The Dukun's Hand](https://open.spotify.com/album/1VwdWesFssIgxLwRATjStI) | 8:12 |
 | 95 | [TORTURE PORN](https://open.spotify.com/track/4w5srfAVP0AVRrdQ1j1MNB) | [To The Grave](https://open.spotify.com/artist/3jr9qsKWQjf3iMNQ3rWVDQ) | [TORTURE PORN](https://open.spotify.com/album/6n9WBiLJFEFBviJIKNCUWF) | 3:20 |
 
-Snapshot ID: `AAAAAACBHv+b+sPtS4rmVGGvLvlQCrlz`
+Snapshot ID: `AAAAAHnnbhW36CX9WJf99cjUkvtVWnBX`

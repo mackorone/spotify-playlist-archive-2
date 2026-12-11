@@ -4,7 +4,7 @@
 
 > Artiste italiane da ascoltare a tutto volume 💚 Cover: Adiel
 
-2,071 songs - 4 day 7 hr 25 min
+2,072 songs - 4 day 7 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -908,6 +908,7 @@
 | [ioeio](https://open.spotify.com/track/1rOcxaBilVIV0Nigg1YKKS) | [Angelina Mango](https://open.spotify.com/artist/1A6HBLulvBFzNtlMb7b08f), [Madame](https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3) | [caramé](https://open.spotify.com/album/2quUnR742DXfpRAEUiq6le) | 3:24 | 2025-12-03 | 2026-06-03 |
 | [Iridi](https://open.spotify.com/track/4eemBljxJ2F2wj4U2Af7R8) | [Hanami](https://open.spotify.com/artist/7EQFBKivi3POpo2NLiEEOe), [kOkeshi](https://open.spotify.com/artist/1kbU8ryKGu6DDvcI0Hy8uj) | [Iridi](https://open.spotify.com/album/2opM3eDChbsegJt6DkiDo4) | 2:41 | 2024-02-07 | 2024-03-08 |
 | [Irraggiungibile](https://open.spotify.com/track/64o1wgfWl2WrXufC8mEKRs) | [Asiabel](https://open.spotify.com/artist/491HAKV720PSqmM2Cii1F7) | [Irraggiungibile](https://open.spotify.com/album/31Gm7LTRWVCF2nkNzZH6tU) | 2:53 | 2024-02-07 | 2024-03-06 |
+| [Irrational](https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw), [Elle Shimada](https://open.spotify.com/artist/6aHjJRep1QzwphdY2XGF4s) | [Sonic Identities](https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh) | 5:14 | 2026-12-10 |  |
 | [Isola](https://open.spotify.com/track/5Yws33fedXqCtdS8brujQM) | [Paola Pizzino](https://open.spotify.com/artist/6qZnOElnoaba63XsIts7ug) | [Isola](https://open.spotify.com/album/4UTMUs6aP3912aip2DqSn7) | 2:06 | 2026-10-07 | 2026-11-05 |
 | [ITALIANA](https://open.spotify.com/track/18KiUc10eXQbUlmNRE8Vlc) | [Fata](https://open.spotify.com/artist/2e0HLVyPlF5jP9khNWfV3m) | [ITALIANA](https://open.spotify.com/album/0vlZMA4v2b4a0g1MjeMj2d) | 2:18 | 2025-01-07 | 2025-02-05 |
 | [J'Adore](https://open.spotify.com/track/3f0B5PdjcRhTLYeVIRXm3q) | [Arianna Rozzo](https://open.spotify.com/artist/3ZGslR0ecEgW8SA62gtfqS) | [J'Adore](https://open.spotify.com/album/6xghFeXH5eGTocNBwOIamM) | 2:28 | 2024-12-04 | 2025-01-08 |
@@ -1690,7 +1691,7 @@
 | [serie TV](https://open.spotify.com/track/02j3ptVqdbOscaKxHTp0wL) | [Ilaria Kappler](https://open.spotify.com/artist/03s1E1AnbOI5jsZ8CywUBh) | [serie TV](https://open.spotify.com/album/3RF7zl9xjWCHGugy3NqyDm) | 3:02 | 2026-12-01 |  |
 | [SERRATURA](https://open.spotify.com/track/5nxhW2cQ3vvX0LUrmGMSKm) | [Lucrezia](https://open.spotify.com/artist/2aJKv3evpIuadnARe0UPbl) | [SERRATURA](https://open.spotify.com/album/3oXFXNfP7yAMrOU6G9f18d) | 3:28 | 2023-04-04 | 2023-05-03 |
 | [Sesso debole](https://open.spotify.com/track/1CBFC74w4ePcv2qFQuHbea) | [Elisa](https://open.spotify.com/artist/2ARH58Hit3yC6ziGdhma23) | [Sesso debole](https://open.spotify.com/album/4BYcXoyTgkXKkB9ihVznMF) | 3:15 | 2025-07-01 | 2025-09-03 |
-| [Set Me Free](https://open.spotify.com/track/4GjIE0VYM6rBtBIJemRzww) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw) | [Set Me Free](https://open.spotify.com/album/6H69i1PwbYdTsX31bGgq7f) | 5:00 | 2026-12-01 |  |
+| [Set Me Free](https://open.spotify.com/track/4GjIE0VYM6rBtBIJemRzww) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw) | [Set Me Free](https://open.spotify.com/album/6H69i1PwbYdTsX31bGgq7f) | 5:00 | 2026-12-01 | 2026-12-11 |
 | [Settembre](https://open.spotify.com/track/2EOb6rY5V6AUgpmQjgN5qX) | [Arianna Pasini](https://open.spotify.com/artist/0PvxzN9MSvVMYj0b0fuwzA) | [Verso una casa](https://open.spotify.com/album/7BL6JI1RpKtmysgBxtxuDV) | 2:34 | 2024-04-02 | 2024-05-09 |
 | [Settembre](https://open.spotify.com/track/0sld7QsrvqUlIUyJuI06Ki) | [Giuze](https://open.spotify.com/artist/2drbYqHcAqNoLoEhrzaZ5B) | [Settembre](https://open.spotify.com/album/0orVvpMLZdKnHeitZwp7pK) | 3:48 | 2022-09-08 | 2022-11-02 |
 | [Settembre ti perdonerò anche se](https://open.spotify.com/track/3yJSb76nbOlK3iZKMxzQR7) | [Nuvola](https://open.spotify.com/artist/1DxW7i7SZhmYiNxXIYbV79) | [Settembre ti perdonerò anche se](https://open.spotify.com/album/7LtrScZDATq4zXff91Mog4) | 3:20 | 2025-09-30 | 2025-12-04 |

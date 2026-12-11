@@ -4,7 +4,7 @@
 
 > Calm your mind from anxiety with gentle piano and ambient music.
 
-846 songs - 1 day 15 hr 52 min
+852 songs - 1 day 16 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@
 | [Along the Way](https://open.spotify.com/track/6vNFvvF0dg4LVW6LeUmcbN) | [Koma](https://open.spotify.com/artist/74UZVMMnRA5yLeGJarnV49) | [Along the Way](https://open.spotify.com/album/0xauq0fJIvU1zLt4V9c4bD) | 2:47 | 2025-02-07 | 2026-11-13 |
 | [Altered Planes](https://open.spotify.com/track/195PPZNLpw1gkCyBuh6kkY) | [Labyrinthines](https://open.spotify.com/artist/3DWANz0CtvzLItCcONSdQQ) | [Altered Planes](https://open.spotify.com/album/6Ub6XP12MRvEU6fqikhEmZ) | 2:44 | 2025-09-30 | 2026-03-21 |
 | [Amanter](https://open.spotify.com/track/0PeJF80wL3d6Z3GF6qaTDs) | [Luno Velle](https://open.spotify.com/artist/4LjlpKaT0boJbzR6kKeQuD) | [Amanter](https://open.spotify.com/album/4Qk59RH06xeMugc24b9vb9) | 2:24 | 2026-01-14 | 2026-03-21 |
-| [Amberine](https://open.spotify.com/track/7fwk43eNlb4uWiXzQK6M03) | [Astral Tides](https://open.spotify.com/artist/1cdgWAGKwSdNvftvPz273S) | [Amberine](https://open.spotify.com/album/4ejtlebLgwKzesNCLMdy3e) | 2:28 | 2026-03-20 |  |
+| [Amberine](https://open.spotify.com/track/7fwk43eNlb4uWiXzQK6M03) | [Astral Tides](https://open.spotify.com/artist/1cdgWAGKwSdNvftvPz273S) | [Amberine](https://open.spotify.com/album/4ejtlebLgwKzesNCLMdy3e) | 2:28 | 2026-03-20 | 2026-12-11 |
 | [Amethyst](https://open.spotify.com/track/3d1399HgDr0DSrnmd2EUIx) | [Spirit Minds](https://open.spotify.com/artist/3GrOqlDYHDtloOS3v1cnvD) | [Amethyst](https://open.spotify.com/album/1yXjEkY9ngLsAW8Fc1Hur5) | 3:02 | 2022-09-23 | 2025-05-07 |
 | [An Eternity With You](https://open.spotify.com/track/26lMzRXcIvEZZocZwGtu7e) | [Manny Chu](https://open.spotify.com/artist/5cqGSR5Eyh5XSYtlSStmmF) | [An Eternity With You](https://open.spotify.com/album/4OGr79gLRl9GuZM6e0gUfL) | 2:16 | 2021-12-17 | 2024-09-06 |
 | [Anchor](https://open.spotify.com/track/5PByK88P0mNCJqPnS3Yxml) | [Lulu Helensworth](https://open.spotify.com/artist/43qsbkyR2EgZ14k6eJXd3j) | [Haven](https://open.spotify.com/album/0O6MiQUPJwtZaw9Eaa1oeF) | 2:36 | 2023-03-10 | 2024-10-19 |
@@ -137,6 +137,7 @@
 | [Cinta](https://open.spotify.com/track/7icjqQq16HoJ00MDrkoeMg) | [Dalkhan Panova](https://open.spotify.com/artist/6KMc22ewdnaUlXvuijYVaV) | [Cinta](https://open.spotify.com/album/21BnnBlD0ssE2TzFwS87Pq) | 2:59 | 2023-04-13 | 2026-02-12 |
 | [Circadian](https://open.spotify.com/track/3bb6awuqz2ZJggqGtvPVYE) | [Alan Ellis](https://open.spotify.com/artist/624bnI8CyQTzYDFICtmHTN) | [Phases](https://open.spotify.com/album/7sJJum4P8SaEmJI6Ud1rpk) | 2:52 | 2021-12-17 | 2022-04-22 |
 | [Clarity](https://open.spotify.com/track/7mgX4lCdmvSN2lacmXAlSK) | [Blue is Blue](https://open.spotify.com/artist/1AjRe7I3aEcgXocpQuDUK0) | [Clarity](https://open.spotify.com/album/5uyfMS2E2lulhGql8Zp7kV) | 4:29 | 2021-12-17 | 2022-04-22 |
+| [Cliffs of Light](https://open.spotify.com/track/2ciheNZexTDOieBkT0r4YT) | [Planetone](https://open.spotify.com/artist/4epLhV6jzBnism1loSlMcD) | [Cliffs of Light](https://open.spotify.com/album/62XBBS6BNMRy9WAWxLsy5I) | 2:56 | 2026-12-10 |  |
 | [Close Sustain](https://open.spotify.com/track/60s781f3SdZCW5ExEmjZjG) | [Eline Moss](https://open.spotify.com/artist/5oLYsGYb1G271Z6wtiYVpA) | [Close Sustain](https://open.spotify.com/album/3g7xjq8wKw2lGDTBBrezoN) | 2:41 | 2026-02-11 |  |
 | [Cohesion](https://open.spotify.com/track/4tX0TK8klpx4iRXB47pOFv) | [Boris Rosenbaum](https://open.spotify.com/artist/41hz9dfBrQt1zteqqTUrYd) | [Cohesion](https://open.spotify.com/album/5yAML82E28lWUo9LFWaaAN) | 2:01 | 2022-05-05 | 2025-03-01 |
 | [Come Sei](https://open.spotify.com/track/1AX8VYV5Csn91n0a9R7tV0) | [Giulia De Luca](https://open.spotify.com/artist/7cEydhNzXHxSFYYZEB6Fmk) | [Come Sei](https://open.spotify.com/album/3hiy6R3RBznXqIGEr2Ghs2) | 2:56 | 2023-05-19 | 2025-05-07 |
@@ -271,6 +272,7 @@
 | [Extensively](https://open.spotify.com/track/4Qha9RxNLLahCEDGJ6SVDn) | [Noah Florence](https://open.spotify.com/artist/6jzQUeRZexHKG2fjsCpmi6) | [Extensively](https://open.spotify.com/album/4yRZiTgskgwTeQNRUozKBd) | 2:52 | 2024-02-15 | 2025-04-25 |
 | [Fadeing Lights](https://open.spotify.com/track/4PFi1in8soBuRPUdV2oXVt) | [Lasant](https://open.spotify.com/artist/2lScaQUr3aLAdDv8aQ73bD) | [Fadeing Lights](https://open.spotify.com/album/1vhanLTZRaLXGbdP6KwS3f) | 3:01 | 2025-02-12 | 2026-02-12 |
 | [Fading Into Dreams](https://open.spotify.com/track/7oGd6fxsrIDOP3Z6Wm6xm0) | [Oblivionis](https://open.spotify.com/artist/15iUgjfevdKD9hVKqnq6MO) | [Fading Into Dreams](https://open.spotify.com/album/0JRdveX8Mt0DBBx4LJmr1A) | 2:23 | 2025-05-06 | 2026-06-05 |
+| [Fading Lights](https://open.spotify.com/track/6yK7I0md4HbXL6nr3pgw1Z) | [Leon White](https://open.spotify.com/artist/72ScelHE6WamhCvVXl9lp2) | [Fading Lights](https://open.spotify.com/album/3f2S9tuBDEtYBnM7APmvkM) | 2:27 | 2026-12-10 |  |
 | [Fading Moon](https://open.spotify.com/track/5XSXa2Cl8LrQDwTSc3oUvi) | [Etherielle](https://open.spotify.com/artist/7JtsidGU22mCGPEkShvwrK) | [Fading Moon](https://open.spotify.com/album/62ahQ3qAcNbLgDt03SiZTU) | 2:32 | 2026-06-12 |  |
 | [Fading Sun](https://open.spotify.com/track/6Xx1PixvZ1lutaQaRiTjmq) | [Faye Brinkmann](https://open.spotify.com/artist/34THtJSLQbUmVxt5BxcmpC) | [Fading Sun](https://open.spotify.com/album/5rOcSfB1HEbEYhsRdiaQcv) | 2:33 | 2023-05-05 | 2026-02-12 |
 | [Faith In Motion](https://open.spotify.com/track/3zufI80Fem22S4bBiEUqNH) | [Pitouu](https://open.spotify.com/artist/2w475xthfIP9cwGqBUqfSG) | [Faith In Motion](https://open.spotify.com/album/5NmySvCX4YlxuHKAa9GY63) | 2:34 | 2025-12-02 |  |
@@ -430,6 +432,7 @@
 | [Liminal](https://open.spotify.com/track/6G6EAmGXX7T52zOWj2GWPE) | [EMIKO](https://open.spotify.com/artist/6ucAqkMiK3gtdXjcBjwZNx) | [Liminal](https://open.spotify.com/album/3qg28PT0VtCdWiWHkQAvz5) | 2:25 | 2025-03-26 |  |
 | [Lindo](https://open.spotify.com/track/5mQiIVDbSB9kps6DDU9wZN) | [Nicoló Lorenzo](https://open.spotify.com/artist/01xttXNtYB50iJNkglJgXt) | [Pluma](https://open.spotify.com/album/6kHqqHaFNvBO40HUSyVyba) | 2:53 | 2023-05-26 | 2024-08-03 |
 | [Linea Degli Alberi](https://open.spotify.com/track/7pSiVCrdIbpIvn8oNH3XPY) | [Giulia De Serio](https://open.spotify.com/artist/51lfmojViPJ0XrAghn70IC) | [Linea Degli Alberi](https://open.spotify.com/album/4fFXVfJEGlld0nASf5kGHr) | 3:56 | 2021-12-17 | 2024-05-12 |
+| [Lingerer](https://open.spotify.com/track/1D7lDrObnXPwNm1FcupysW) | [Solitudine Sono](https://open.spotify.com/artist/6QYh2EMjHTxtBCOxhBIRnZ) | [Lingerer](https://open.spotify.com/album/05Q7ZIAqEqdNztiPeO2Ftu) | 2:48 | 2026-12-10 |  |
 | [Lioraen](https://open.spotify.com/track/67I1gdIUPs3YhUzS5o6OcK) | [Embershine Air](https://open.spotify.com/artist/0t0Tr9gZYNykV3EIFHSkUt) | [Lioraen](https://open.spotify.com/album/51gKqYfluVLF9ge5xHBM6F) | 2:48 | 2026-07-03 |  |
 | [Ljung](https://open.spotify.com/track/4S3rgz60bvE155xKGyCaZe) | [Fjellet](https://open.spotify.com/artist/4S0x628hBw2YQyh0hCQAf8) | [Ljung](https://open.spotify.com/album/6xKGBiSNUOB37r84vLhPWJ) | 2:00 | 2021-12-17 | 2023-07-29 |
 | [Logi Calm](https://open.spotify.com/track/1USmlL8Lc4jSClVdvmxQsk) | [Sara Kisha](https://open.spotify.com/artist/77qANxC0CCaFtLxLCJfCEM) | [Forever](https://open.spotify.com/album/7dER2Jv0qJM5GRaDbabCl4) | 3:14 | 2023-04-21 | 2025-10-24 |
@@ -522,6 +525,7 @@
 | [Nocturnal](https://open.spotify.com/track/6LCYzaAK7Pn0kF8mL0fFXA) | [Forsintha](https://open.spotify.com/artist/3YPvZWXdCmGaEVkMoCFYML) | [Nocturnal](https://open.spotify.com/album/4X94J14vUqtA0ID229DdFP) | 2:29 | 2025-10-23 |  |
 | [Nocturnal Glow](https://open.spotify.com/track/5HepyasUWkTg0n9RrIrGEy) | [Galaxarastra](https://open.spotify.com/artist/4dLb1ptXOGo5ibde68Jy2b) | [Nocturnal Glow](https://open.spotify.com/album/7k9pnPw6vr1lXZsG5LukSu) | 2:38 | 2025-05-13 | 2026-03-21 |
 | [Nocturnal Vibes](https://open.spotify.com/track/5OhMr3bntCGijbYyib6rJp) | [Aron Joyce](https://open.spotify.com/artist/6KY3gZWJmTe3qIPaVoISYq) | [Nocturnal Vibes](https://open.spotify.com/album/4fFKwFxQkJ0uG3SzV5lkvt) | 3:18 | 2021-12-17 | 2024-09-19 |
+| [North of Sleep](https://open.spotify.com/track/0SLvBuoANtQnc7QqMr6zej) | [Ekoha](https://open.spotify.com/artist/6g6mFGyvQcunLY0Bfef1B4) | [North of Sleep](https://open.spotify.com/album/7zQrkHjIjXmCoGTVuIXC1w) | 2:14 | 2026-12-10 |  |
 | [Northern Sirenes](https://open.spotify.com/track/6wELTXkMA16b4sOgFl7011) | [Malie Aolani](https://open.spotify.com/artist/0MHLh3lEKY42exyifjlDbf) | [Northern Sirenes](https://open.spotify.com/album/02yNGBTR9KMkk6iBlbsuxZ) | 2:09 | 2021-12-17 | 2024-09-19 |
 | [Northern Treasure](https://open.spotify.com/track/6hdCo4ZFJ6RC76pNttY4ah) | [Lush Lotus](https://open.spotify.com/artist/4Ho8lnnZWQ6ldapSazUAbq) | [Northern Treasure](https://open.spotify.com/album/49CVmkuUfg4ZGN88sYXxWB) | 2:49 | 2026-05-08 | 2026-08-22 |
 | [Nostalgic](https://open.spotify.com/track/4vOnlLWIGRfxBDEWr4vICC) | [Magnolia Dreams](https://open.spotify.com/artist/2uLfUntzbfHRmPO51ofZtt) | [Nostalgic](https://open.spotify.com/album/5TaRLHhBUoSw8CbrgI9X5a) | 2:59 | 2025-03-26 | 2025-09-02 |
@@ -768,6 +772,8 @@
 | [Through Stillness Alone](https://open.spotify.com/track/0nXbtfD3RNG87m4H2s3Cxd) | [Kharma Initiative](https://open.spotify.com/artist/7BKXObCKvCeZw5tWOFYWe7) | [Through Stillness Alone](https://open.spotify.com/album/6I6jqHblhUSQOGBX8PwAx6) | 3:07 | 2026-02-04 | 2026-06-05 |
 | [Through The Shadows](https://open.spotify.com/track/6YBTriyGUNyHcF91TQ1BmS) | [Iota Psi](https://open.spotify.com/artist/6mkoUM994JIaNGMTix01yW) | [Through The Shadows](https://open.spotify.com/album/0rqtsqfSMgTMZfs7OhYBKa) | 2:48 | 2025-06-04 | 2026-03-21 |
 | [Through Your Eyes](https://open.spotify.com/track/1DERFIlUdiUtFCoLQIGdLj) | [Don Mazuck](https://open.spotify.com/artist/45zt0raIfZd0fb6yzSneno) | [Through Your Eyes](https://open.spotify.com/album/5yaMmCGAb7Auv5ZbX0flBQ) | 2:49 | 2021-12-17 | 2024-05-12 |
+| [Tidal Lock](https://open.spotify.com/track/7ivmOgAeBd2d7Q67qdcz77) | [hue spell](https://open.spotify.com/artist/2SlGjkq4is7FWe9pcI80a6) | [Tidal Lock](https://open.spotify.com/album/5CyzZjVCXriJQrIr7ZmyrH) | 2:32 | 2026-12-10 |  |
+| [Time Reimagined](https://open.spotify.com/track/35GOq4mXR5Q9VABfTiRqWE) | [Claddagh Glas](https://open.spotify.com/artist/5bN4xLWNDmClCk5kO9tPfi) | [Time Reimagined](https://open.spotify.com/album/7DW3HUZvUr692dQGUepEni) | 2:36 | 2026-12-10 |  |
 | [Timeless](https://open.spotify.com/track/0IPrRmJtfhKFMSzPfKIO0z) | [EMIKO](https://open.spotify.com/artist/6ucAqkMiK3gtdXjcBjwZNx) | [Timeless](https://open.spotify.com/album/0lWxos5ZtTRtg8W1iKD6kb) | 2:22 | 2025-05-06 |  |
 | [Tiniebla](https://open.spotify.com/track/1uGy4uNI3SeVUien40Dtzo) | [Pearl Melendez](https://open.spotify.com/artist/6UGfKivLtHEJnrNdPcZHZh) | [Tiniebla](https://open.spotify.com/album/658s4v4gvYkydLyeuaMhsd) | 3:29 | 2021-12-17 | 2025-05-07 |
 | [To the Moment](https://open.spotify.com/track/5A0021J1LLZY3Ke69biERy) | [Lonely Silence](https://open.spotify.com/artist/7gSagKJvBryze8PAs5jJuQ) | [To the Moment](https://open.spotify.com/album/5PxKcJxA30FvyijCv08lN5) | 2:12 | 2026-02-04 |  |

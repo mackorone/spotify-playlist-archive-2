@@ -2,9 +2,9 @@
 
 ### [Lo + del Vallenato](https://open.spotify.com/playlist/37i9dQZF1DXdzp8aTdsnVq)
 
-> Novedades y clásicos del popular género colombiano\. Foto: Binomio de Oro de América
+> Novedades y clásicos del popular género colombiano\. Foto: Silvestre Dangond y Feid
 
-219 songs - 15 hr 5 min
+220 songs - 15 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@
 | [Difícil de Igualar](https://open.spotify.com/track/3vD0lvTizLj1jr8QE75Y9x) | [Binomio de Oro de América](https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ) | [Grandes Hits](https://open.spotify.com/album/29Jat1EcKzilBPkmmd1d3R) | 5:03 | 2024-01-26 |  |
 | [Dios No Me Deja](https://open.spotify.com/track/6jvPlU4XWAAFukpJwDKMr9) | [Ana del Castillo](https://open.spotify.com/artist/7uxS8IKq7xAVrLcpGPrdR7) | [Dios No Me Deja](https://open.spotify.com/album/36F3pG39ApiLimW06f9ssR) | 4:16 | 2026-02-20 | 2026-05-16 |
 | [Dos Horas](https://open.spotify.com/track/4lx3Sz9AXMNGfRTwMt6CbE) | [Daniel Calderón](https://open.spotify.com/artist/2O76CmUXGThMPPImBOnbUA), [Los Gigantes Del Vallenato](https://open.spotify.com/artist/0P8EpsSMekkWtsX331Iebt) | [Dos Horas](https://open.spotify.com/album/7GoM4womlWrvCIgiRVdTAq) | 3:37 | 2025-03-28 | 2025-11-22 |
-| [Dos Inviernos](https://open.spotify.com/track/6dxiz1eCk52U62Yo69G0YJ) | [Binomio de Oro de América](https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ) | [Vamos Que Vamos](https://open.spotify.com/album/3ZJFqdKzU6RJvqpRzR5CHf) | 3:34 | 2026-10-02 |  |
+| [Dos Inviernos](https://open.spotify.com/track/6dxiz1eCk52U62Yo69G0YJ) | [Binomio de Oro de América](https://open.spotify.com/artist/3yHLsTJ9OZ19qwY1Q5BEQJ) | [Vamos Que Vamos](https://open.spotify.com/album/3ZJFqdKzU6RJvqpRzR5CHf) | 3:34 | 2026-10-02 | 2026-12-11 |
 | [Duele](https://open.spotify.com/track/1JXwK9X4c2hD4x52a7csqk) | [Daniel Calderón](https://open.spotify.com/artist/2O76CmUXGThMPPImBOnbUA), [Los Gigantes Del Vallenato](https://open.spotify.com/artist/0P8EpsSMekkWtsX331Iebt) | [Vía Libre](https://open.spotify.com/album/26hzx6GzNQQWqM4NbERu86) | 4:02 | 2024-05-22 | 2024-08-31 |
 | [Déjame Ir](https://open.spotify.com/track/1Nmmd2LhObZ1XMN9ZzAfWn) | [Daniel Calderón](https://open.spotify.com/artist/2O76CmUXGThMPPImBOnbUA), [Los Gigantes Del Vallenato](https://open.spotify.com/artist/0P8EpsSMekkWtsX331Iebt) | [Déjame Ir](https://open.spotify.com/album/6oPsiM8MxuyfO86jVClZHl) | 3:31 | 2022-09-02 | 2022-12-03 |
 | [El Altavoz](https://open.spotify.com/track/1h3zCW4S1sgUowclodpIIK) | [Diego Daza](https://open.spotify.com/artist/6Rx5xY11vfnmOp312VzXMc), [Rolando Ochoa](https://open.spotify.com/artist/0VWoer2RDTKY4Sr9U93QTJ) | [El Altavoz](https://open.spotify.com/album/4xLctyVjT2Syz5xCRZwazX) | 3:38 | 2025-09-26 |  |
@@ -94,6 +94,7 @@
 | [Estoy Como un Quiquí](https://open.spotify.com/track/3mMEqtvJBjjaeDFefTgUgA) | [Jorge Oñate](https://open.spotify.com/artist/36nvA2snEFUkDbg5qI0ZiG) | [Estoy Como un Quiquí](https://open.spotify.com/album/1un0c85dgcDajCPIAD9rwm) | 4:40 | 2023-04-05 | 2023-04-15 |
 | [Fanático](https://open.spotify.com/track/4FYukPeQ6S9IxNaWXS9BRm) | [Cayito Dangond](https://open.spotify.com/artist/2MxGUuafZLk4Hgrlk88wbC), [chide garcia](https://open.spotify.com/artist/1QWdrs9RSQ2VapbV6Qf8Mh) | [Fanático](https://open.spotify.com/album/71Ve79IkSzUSXtbTWDVSFR) | 3:25 | 2023-04-05 | 2023-06-03 |
 | [Feliz Aniversario](https://open.spotify.com/track/5OTmOskSgLB3ZfH6mBL9gE) | [Jean Carlos Centeno](https://open.spotify.com/artist/2w1UJL5kYJJkvjo71fQjOB), [Ronal Urbina](https://open.spotify.com/artist/75YwXrUh0D6hDWh5xFpZEK) | [Feliz Aniversario](https://open.spotify.com/album/0fNd8Ovv5AUxan1p6rgs12) | 4:20 | 2022-09-02 | 2022-12-17 |
+| [FLOREXER](https://open.spotify.com/track/3QF6MUJNpswKBkGtipsG2g) | [Feid](https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [FLOREXER](https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo) | 3:22 | 2026-12-11 |  |
 | [Ganas De Tenerla](https://open.spotify.com/track/4IiZh49rYj1hJgBZRlCCXQ) | [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [Ganas De Tenerla](https://open.spotify.com/album/76GQ6FedYkpmjjZgM9fsML) | 3:06 | 2026-02-06 |  |
 | [Ganas Locas](https://open.spotify.com/track/5bqpj6yxZ9OZepBkml8QGP) | [Karen Lizarazo](https://open.spotify.com/artist/6Xiry0W18NKRSiFwXi4zjV) | [Ganas Locas](https://open.spotify.com/album/4ajpy9aMHgw26P5E0AYpWf) | 3:55 | 2022-09-02 | 2025-03-08 |
 | [Hay Amores](https://open.spotify.com/track/6esW9v3oXe41QxiWl0Ydeo) | [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [Hay Amores](https://open.spotify.com/album/6iaXzhvalK3rmFvcu0Ftof) | 3:40 | 2026-10-30 |  |

@@ -42,7 +42,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171776,
       "name": "1%",
       "url": "https://open.spotify.com/track/6QYmWKcEzwfcZ6zegbeIa4"
@@ -1839,6 +1839,28 @@
     },
     {
       "album": {
+        "name": "BRASIL",
+        "url": "https://open.spotify.com/album/5iGu3GN11sBE0ilqtj20bc"
+      },
+      "artists": [
+        {
+          "name": "Paige",
+          "url": "https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9"
+        },
+        {
+          "name": "Pabllo Vittar",
+          "url": "https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163274,
+      "name": "BRASIL",
+      "url": "https://open.spotify.com/track/04uTNUYEqaKRQVsf4Fo3u8"
+    },
+    {
+      "album": {
         "name": "DISCO VOADOR",
         "url": "https://open.spotify.com/album/6E7umGd3vPXjMnqZVSjKRd"
       },
@@ -2216,7 +2238,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163897,
       "name": "Candidato",
       "url": "https://open.spotify.com/track/2ZHoXrDBfOdt3SU0IM7VIW"
@@ -2492,7 +2514,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 213504,
       "name": "Coisa De Pele - Ao Vivo",
       "url": "https://open.spotify.com/track/3jiiKkspnb3OVLKPxocjwE"
@@ -5333,6 +5355,24 @@
     },
     {
       "album": {
+        "name": "L\u00edngua Particular",
+        "url": "https://open.spotify.com/album/6pgu4edJDA41eE9OobFwT4"
+      },
+      "artists": [
+        {
+          "name": "J\u00e3o",
+          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172025,
+      "name": "L\u00edngua Particular",
+      "url": "https://open.spotify.com/track/6PCe1vxHNosWwo0VKNv6SM"
+    },
+    {
+      "album": {
         "name": "PITAYAS",
         "url": "https://open.spotify.com/album/0YsItDdtGBBHzROpoKYajk"
       },
@@ -7268,7 +7308,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 181029,
       "name": "ODEIO TE AMAR",
       "url": "https://open.spotify.com/track/5WpCFucdbhRgJZop3NxTVQ"
@@ -7872,6 +7912,32 @@
       "duration_ms": 164170,
       "name": "pessoa certa hora errada",
       "url": "https://open.spotify.com/track/0Rq7EzwIvsVqPPUNM3M4as"
+    },
+    {
+      "album": {
+        "name": "Picol\u00e9",
+        "url": "https://open.spotify.com/album/2VsUOvQDhTQXp1hWwINXkZ"
+      },
+      "artists": [
+        {
+          "name": "DENNIS",
+          "url": "https://open.spotify.com/artist/6xlRSRMLgZbsSNd0BMobwy"
+        },
+        {
+          "name": "Lu\u00edsa Sonza",
+          "url": "https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d"
+        },
+        {
+          "name": "Melody",
+          "url": "https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137499,
+      "name": "Picol\u00e9",
+      "url": "https://open.spotify.com/track/62HbswBgbo3paGalHSUIOy"
     },
     {
       "album": {
@@ -9248,6 +9314,40 @@
       "duration_ms": 150187,
       "name": "Sacode",
       "url": "https://open.spotify.com/track/2p2StS2NPYe7T5oTPbXf1Z"
+    },
+    {
+      "album": {
+        "name": "SAFADINHA",
+        "url": "https://open.spotify.com/album/2DfEis3RFIoPuf99my8jW5"
+      },
+      "artists": [
+        {
+          "name": "DJ TOPO",
+          "url": "https://open.spotify.com/artist/0xj9MJx9r0wO2o4aqdergP"
+        },
+        {
+          "name": "MC LUUKY",
+          "url": "https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7"
+        },
+        {
+          "name": "MC Meno K",
+          "url": "https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK"
+        },
+        {
+          "name": "MC Kevin o Chris",
+          "url": "https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ"
+        },
+        {
+          "name": "Mc Gw",
+          "url": "https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145846,
+      "name": "SAFADINHA",
+      "url": "https://open.spotify.com/track/7aglJSRx0urVMXE9IIUffp"
     },
     {
       "album": {

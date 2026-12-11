@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-02-20",
-  "description": "\u207a\u2027\u208a\u02da\u22c6a curated space for all the hidden gems\u22c6\u02da\u208a\u2027\u207a cover: HALO",
+  "description": "\u207a\u2027\u208a\u02da\u22c6a curated space for all the hidden gems\u22c6\u02da\u208a\u2027\u207a cover: Dj Cin\u00e9ma Quartier Latin",
   "name": "Proto-",
   "tracks": [
     {
@@ -408,7 +408,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215481,
       "name": "2late",
       "url": "https://open.spotify.com/track/72uQrCNSvA8TViHajPbMH9"
@@ -583,6 +583,24 @@
     },
     {
       "album": {
+        "name": "4glock",
+        "url": "https://open.spotify.com/album/7oRNlDl6SwdBjHLA09Ar0L"
+      },
+      "artists": [
+        {
+          "name": "NoSnow",
+          "url": "https://open.spotify.com/artist/27dfsOuMYOo8FEC5bFVT2v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202173,
+      "name": "4glock",
+      "url": "https://open.spotify.com/track/3pZ31PCuPexiKitD3WaNOK"
+    },
+    {
+      "album": {
         "name": "softscars",
         "url": "https://open.spotify.com/album/7t01lwQRDjtEvwiAm88ACH"
       },
@@ -750,7 +768,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 249493,
       "name": "7ilween",
       "url": "https://open.spotify.com/track/2iPdSlshxiljR70f6lwNBg"
@@ -2175,6 +2193,24 @@
     },
     {
       "album": {
+        "name": "you_will_never_be_alone",
+        "url": "https://open.spotify.com/album/5zR3hATiRzlcAtmCzbGYBc"
+      },
+      "artists": [
+        {
+          "name": "Wedding",
+          "url": "https://open.spotify.com/artist/5Y4uYEBbkrwtlI3K4CLqBB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155187,
+      "name": "All_you_young_ppl_are_so_old",
+      "url": "https://open.spotify.com/track/0ezKg2npTkGxGOkKkUlaV4"
+    },
+    {
+      "album": {
         "name": "Alone",
         "url": "https://open.spotify.com/album/4jJbffKcrNxEqpruOmOKcJ"
       },
@@ -2958,7 +2994,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 384040,
       "name": "Ascension",
       "url": "https://open.spotify.com/track/6KV2gnAdcLD59u7hJoc8bZ"
@@ -6020,7 +6056,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 195018,
       "name": "C'mon Caroline",
       "url": "https://open.spotify.com/track/04KeNT4krk7FCBoGV1j1jh"
@@ -8948,7 +8984,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 252972,
       "name": "Daisy",
       "url": "https://open.spotify.com/track/6Y98b7FYCZkd3JX3diPzd0"
@@ -14978,7 +15014,7 @@
       ],
       "date_added": "2025-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 174243,
       "name": "God",
       "url": "https://open.spotify.com/track/678p2xQ2SXuCunDfp9KiPB"
@@ -19038,7 +19074,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 198580,
       "name": "individuation",
       "url": "https://open.spotify.com/track/4Gn05i1Wi2ZvBFA4glukg7"
@@ -21980,6 +22016,28 @@
       "duration_ms": 210531,
       "name": "Losing Touch",
       "url": "https://open.spotify.com/track/6L2SG3kZwT61N1IhYrTKRa"
+    },
+    {
+      "album": {
+        "name": "Lost",
+        "url": "https://open.spotify.com/album/4X5X7XC5TxKtyrxB4pa7hv"
+      },
+      "artists": [
+        {
+          "name": "Sterling Grove",
+          "url": "https://open.spotify.com/artist/1O7R4iOxefdwFUaWb7kNLJ"
+        },
+        {
+          "name": "Stabbed by Angels",
+          "url": "https://open.spotify.com/artist/3MkLYAjuS3QuMCXISrztXH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 294371,
+      "name": "Lost",
+      "url": "https://open.spotify.com/track/0lqTRSV42tOmT8OiEwtzYF"
     },
     {
       "album": {
@@ -25987,6 +26045,24 @@
     },
     {
       "album": {
+        "name": "nowuknow",
+        "url": "https://open.spotify.com/album/64bx0wcoGFBzK5MbmLnVpF"
+      },
+      "artists": [
+        {
+          "name": "Dj Cin\u00e9ma Quartier Latin",
+          "url": "https://open.spotify.com/artist/3nI698C0lc7EpVCIDShUgD"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229877,
+      "name": "nowuknow",
+      "url": "https://open.spotify.com/track/1AXGN9u8GOLRKH70ssaoka"
+    },
+    {
+      "album": {
         "name": "NSYNC (feat. BEAM)",
         "url": "https://open.spotify.com/album/2kXJciD20GygzPzqAWAaeA"
       },
@@ -27972,6 +28048,28 @@
       "duration_ms": 149230,
       "name": "Pay Day",
       "url": "https://open.spotify.com/track/198mPHLJy67JzWLTMhyZtX"
+    },
+    {
+      "album": {
+        "name": "Tears",
+        "url": "https://open.spotify.com/album/1x8pZJHscnP9y3HyhCYbCw"
+      },
+      "artists": [
+        {
+          "name": "cry b\u00e9b\u00e9",
+          "url": "https://open.spotify.com/artist/20TEtkiSv6oo8d5M7bHd7t"
+        },
+        {
+          "name": "theo feels",
+          "url": "https://open.spotify.com/artist/1pZ18vpUT304R5XHa2CLXo"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 108444,
+      "name": "PAY ME",
+      "url": "https://open.spotify.com/track/6oukBAbFUOZ2L3KVOPVpcJ"
     },
     {
       "album": {
@@ -30219,6 +30317,24 @@
     },
     {
       "album": {
+        "name": "7073",
+        "url": "https://open.spotify.com/album/25RqMveczka4jzyekZnxCV"
+      },
+      "artists": [
+        {
+          "name": "poc",
+          "url": "https://open.spotify.com/artist/0hInzUWiZW1vvDjapyjk9c"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121621,
+      "name": "Rest Assured (They not for U fr)",
+      "url": "https://open.spotify.com/track/2Qnpwl7jCZgBHIjsL1PF4B"
+    },
+    {
+      "album": {
         "name": "Rest of Your Life",
         "url": "https://open.spotify.com/album/1kqqUsAXIPd4gHNQnus7AY"
       },
@@ -31050,7 +31166,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184186,
       "name": "R\u016baumoko",
       "url": "https://open.spotify.com/track/3aqyBMVAifSBZax1aZcqyl"
@@ -31630,7 +31746,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 156631,
       "name": "selfish",
       "url": "https://open.spotify.com/track/1sCsAp33kUlnoMPoH6IJoi"
@@ -32420,7 +32536,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 113457,
       "name": "short & sweet",
       "url": "https://open.spotify.com/track/4QndL7xIilZzHt3FEnHwN9"
@@ -34910,7 +35026,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165539,
       "name": "STROBE CITY",
       "url": "https://open.spotify.com/track/51TdQkqoKXtemWI2FTCFDK"
@@ -37345,6 +37461,24 @@
     },
     {
       "album": {
+        "name": "Time to give up",
+        "url": "https://open.spotify.com/album/30OvLklDS3qnOXNluiKjLN"
+      },
+      "artists": [
+        {
+          "name": "Ourson",
+          "url": "https://open.spotify.com/artist/66MHOWX8McW33r6RTu49ZY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227500,
+      "name": "Time to give up",
+      "url": "https://open.spotify.com/track/42AHYih7W1HDbLKxcRXYcg"
+    },
+    {
+      "album": {
         "name": "Tinted",
         "url": "https://open.spotify.com/album/1DxF8rtW3YLMsKniifJ0mG"
       },
@@ -37706,7 +37840,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 166015,
       "name": "TOUR GUIDE x INVISIBLE - Fakear Remix",
       "url": "https://open.spotify.com/track/1dPACDj2zU2T3h3WMvAemc"
@@ -41502,7 +41636,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 150052,
       "name": "YUL//LGA",
       "url": "https://open.spotify.com/track/4xiIXXnCgenNIesVT9UJeT"

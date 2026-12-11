@@ -4,7 +4,7 @@
 
 > Chill tracks to vibe or relax to in 2027\. Updated weekly!
 
-616 songs - 1 day 9 hr 32 min
+617 songs - 1 day 9 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -356,6 +356,7 @@
 | [Mother](https://open.spotify.com/track/0t2j4TWXOB9aPfquUgC1hu) | [Revelle27](https://open.spotify.com/artist/3MtB9LTUuqKNrlIx4n7wG5) | [Mother](https://open.spotify.com/album/1Fw1yHZlDSiF5EitTIAJ2h) | 2:38 | 2024-05-03 | 2026-08-22 |
 | [Move](https://open.spotify.com/track/1BJJbSX6muJVF2AK7uH1x4) | [Adam Port](https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk), [Stryv](https://open.spotify.com/artist/6XjgqvaVLUib6lCerbZrYD), [Keinemusik](https://open.spotify.com/artist/26WKgv73kRHD0gEDKD1i8j), [Orso](https://open.spotify.com/artist/2yyaNPcdxZcn4iutCcLMaC), [Malachiii](https://open.spotify.com/artist/37lTKHi901VnwngQ7C8noT) | [Move](https://open.spotify.com/album/4M8ThNHbNjda2cPwL8XZHS) | 2:57 | 2024-06-28 | 2025-08-02 |
 | [Move](https://open.spotify.com/track/6NIJqFHB5cHAn064JCP7Li) | [Adam Port](https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk), [Stryv](https://open.spotify.com/artist/6XjgqvaVLUib6lCerbZrYD), [Keinemusik](https://open.spotify.com/artist/26WKgv73kRHD0gEDKD1i8j), [Orso](https://open.spotify.com/artist/2yyaNPcdxZcn4iutCcLMaC), [Malachiii](https://open.spotify.com/artist/37lTKHi901VnwngQ7C8noT) | [Move](https://open.spotify.com/album/532L1zk5VJqGtRQLRFiVod) | 2:57 | 2025-07-30 | 2026-01-06 |
+| [Move On](https://open.spotify.com/track/69jVYq8xUz5He9igAg4GI1) | [Lua Sola](https://open.spotify.com/artist/66uLLued7K4dTOOnUQ3Knl) | [Move On](https://open.spotify.com/album/1qpy6SU1QkkM3DgqGykvZA) | 2:08 | 2026-12-11 |  |
 | [moving on](https://open.spotify.com/track/3qj349zyG0sDNwowKBzVmD) | [kalm](https://open.spotify.com/artist/0caSrZsazREwoaF8jFj1XM) | [moving on](https://open.spotify.com/album/5GWQUzurAtSwpYwsdXJAYJ) | 3:07 | 2026-08-14 |  |
 | [Muhuuuuu](https://open.spotify.com/track/7qrnsZLQIjYljtyWUkmZNa) | [Lazare](https://open.spotify.com/artist/2wNX0cC5R3fT5crh35dOFd), [ADDAM \(BE\)](https://open.spotify.com/artist/3pf0506idhclBF4UAL8z4Q) | [Muhuuuuu](https://open.spotify.com/album/0nWYLT5yww5UYzyAOk8bsB) | 2:43 | 2025-02-07 | 2025-07-31 |
 | [Music is Better](https://open.spotify.com/track/4NlxBNd38G9nXjCVrbBYre) | [RÜFÜS DU SOL](https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj) | [Inhale / Exhale](https://open.spotify.com/album/3Fda4vhPP0Clk3EQNVipUP) | 3:56 | 2025-07-30 |  |

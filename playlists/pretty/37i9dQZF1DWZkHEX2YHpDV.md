@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZkHEX2YHpDV.md) - [plain]
 
 > a new generation of emo, screamo, post\-hardcore and more\. Cover: Static Dress
 
-[Spotify](https://open.spotify.com/user/spotify) - 439,702 likes - 75 songs - 4 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 439,686 likes - 75 songs - 4 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZkHEX2YHpDV.md) - [plain]
 | 74 | [Blurry](https://open.spotify.com/track/36drGJDPraTRDpcySZ9qOj) | [FILM](https://open.spotify.com/artist/3Vi9lkZnUEk7CWDxq448Ne) | [Permanence](https://open.spotify.com/album/6aESxfkQvOIt4KDyO74YvA) | 2:00 |
 | 75 | [Woolgathering](https://open.spotify.com/track/2ao4faVsvXOmkiFaAUxu31) | [New Forms](https://open.spotify.com/artist/1HrPMPiuiBCBUIlCUvLZgu) | [Nothing's Sacred Anymore](https://open.spotify.com/album/19weiFG8uCUDh9Nmcldioy) | 1:58 |
 
-Snapshot ID: `AAAAAJLr7J9tfWltVwMbAhiWDWbv6+pz`
+Snapshot ID: `AAAAAErUSqPG/tAvj+qzCfOk2+8gJdrQ`

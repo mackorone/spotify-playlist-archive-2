@@ -537,6 +537,24 @@
     },
     {
       "album": {
+        "name": "Chamame Session #1",
+        "url": "https://open.spotify.com/album/0jwJ3OlTXrGohMVlTgr59O"
+      },
+      "artists": [
+        {
+          "name": "Santiago Ca\u00f1ete",
+          "url": "https://open.spotify.com/artist/3t9iUHXTw9NmuEvmtUWEl2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246509,
+      "name": "Chamame Session #1",
+      "url": "https://open.spotify.com/track/0abM8jBmIjNy0NlyGaVIYl"
+    },
+    {
+      "album": {
         "name": "Cholita",
         "url": "https://open.spotify.com/album/70gUHAQL7yLXM9fBuTXLbD"
       },
@@ -2934,6 +2952,28 @@
       "duration_ms": 222392,
       "name": "Mundo",
       "url": "https://open.spotify.com/track/2jL5pH60kWWSNEyoxENRol"
+    },
+    {
+      "album": {
+        "name": "M\u00e1s All\u00e1 del Amor",
+        "url": "https://open.spotify.com/album/6P3iwjL9Y4PyTSwfBrtMbQ"
+      },
+      "artists": [
+        {
+          "name": "Yoel Hern\u00e1ndez",
+          "url": "https://open.spotify.com/artist/71qS8a5DwnQL3b8LtqhgR7"
+        },
+        {
+          "name": "Yuli Urse",
+          "url": "https://open.spotify.com/artist/182oAQ8zBucI6VV97Fnriu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181000,
+      "name": "M\u00e1s All\u00e1 del Amor",
+      "url": "https://open.spotify.com/track/5CJbxcIJAaWeqAQy7LejAM"
     },
     {
       "album": {

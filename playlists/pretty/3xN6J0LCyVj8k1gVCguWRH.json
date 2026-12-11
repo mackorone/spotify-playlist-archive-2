@@ -1,12 +1,12 @@
 {
   "description": "Obama&#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list. (2026, 2024 &amp; 2023 + bonus tracks) Enjoy! ",
-  "num_followers": 143092,
+  "num_followers": 143141,
   "original_name": "Obama\u2019s Summer Playlist 26 | Favorite Songs  of 2026 & Summer Playlist",
   "owner": {
     "name": "SoundsDeli",
     "url": "https://open.spotify.com/user/soundsdeli"
   },
-  "snapshot_id": "AABBQiJ199oWmEwWVCBL3HaG3nTWsvtE",
+  "snapshot_id": "AABBRzDz05lQqChFXcbBaeojyrw84VEI",
   "tracks": [
     {
       "added_at": "2026-12-09 03:37:32",
@@ -1857,6 +1857,22 @@
       "url": "https://open.spotify.com/track/1HMRm5TwO7uVRkO00U8MPb"
     },
     {
+      "added_at": "2026-12-10 16:29:04",
+      "album": {
+        "name": "Christmas on the Mountain",
+        "url": "https://open.spotify.com/album/2n8xrKdLSp2MGuvmaCXmPK"
+      },
+      "artists": [
+        {
+          "name": "Winterfield",
+          "url": "https://open.spotify.com/artist/1XoJNJGbuVqSbHIZDqr072"
+        }
+      ],
+      "duration_ms": 184500,
+      "name": "Follow the Star",
+      "url": "https://open.spotify.com/track/0yZYzy95h3n7ysRyPBttZv"
+    },
+    {
       "added_at": "2026-11-30 15:43:51",
       "album": {
         "name": "Christmas Time",
@@ -2507,22 +2523,6 @@
       "duration_ms": 127894,
       "name": "BIG PLAYZ",
       "url": "https://open.spotify.com/track/6oijradG0FlLSRlhbux0Qn"
-    },
-    {
-      "added_at": "2026-11-10 16:05:53",
-      "album": {
-        "name": "Say hii",
-        "url": "https://open.spotify.com/album/6WEh5mDh8nf8e9Py8o5icm"
-      },
-      "artists": [
-        {
-          "name": "Say hii",
-          "url": "https://open.spotify.com/artist/2j7Azdf23ill53aTpGMDVY"
-        }
-      ],
-      "duration_ms": 189310,
-      "name": "Why don't you love me?",
-      "url": "https://open.spotify.com/track/7j9gBMcOf7BZAPqMhuX7JC"
     },
     {
       "added_at": "2026-11-14 16:08:03",
@@ -4199,6 +4199,38 @@
       "duration_ms": 427093,
       "name": "Love & Hate",
       "url": "https://open.spotify.com/track/7oOEFDLSQscl0uGulnIEmG"
+    },
+    {
+      "added_at": "2026-12-11 08:38:17",
+      "album": {
+        "name": "Eden for a Week",
+        "url": "https://open.spotify.com/album/5hhEE9G9YahPogcOWXkkhF"
+      },
+      "artists": [
+        {
+          "name": "Venkiah",
+          "url": "https://open.spotify.com/artist/16ngms2clMmnM7cFrbfTid"
+        }
+      ],
+      "duration_ms": 185365,
+      "name": "Eden for a Week",
+      "url": "https://open.spotify.com/track/61dcdDikifeS5Yuhi2XrQa"
+    },
+    {
+      "added_at": "2026-12-11 07:03:12",
+      "album": {
+        "name": "Palm of My Hand",
+        "url": "https://open.spotify.com/album/3jFQ6jCvtVYq6ejqiD90E7"
+      },
+      "artists": [
+        {
+          "name": "Ivan Hartle",
+          "url": "https://open.spotify.com/artist/3JVVGMRtCA1lsynAOn8AU6"
+        }
+      ],
+      "duration_ms": 250009,
+      "name": "Heartbeats",
+      "url": "https://open.spotify.com/track/4lMv7jl4ADADZjYGG8fIUL"
     },
     {
       "added_at": "2026-12-10 06:04:30",

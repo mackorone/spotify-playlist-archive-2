@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5R53BjnKBjk.md) - [plain]
 
 > Uma seleção de novos artistas da cena brasileira que você precisa conhecer\.  Foto: Augusta Barna
 
-[Spotify](https://open.spotify.com/user/spotify) - 26,908 likes - 50 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 26,938 likes - 50 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5R53BjnKBjk.md) - [plain]
 | 49 | [Tempo \- Ao Vivo](https://open.spotify.com/track/6WrB7JSWK2xEMSLDjRy3W0) | [Pitiko](https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn) | [Pitiko Acústico \(Ao Vivo\)](https://open.spotify.com/album/1oeU3KCAFE8M6nEGtEcWAv) | 3:05 |
 | 50 | [VIVO](https://open.spotify.com/track/0WOpcIZmGnUG9xADUGNnme) | [FERMI](https://open.spotify.com/artist/6JZ3QLbC4COuCxfIecHyck) | [VIVO](https://open.spotify.com/album/0hxeZwSE8SzjMisVmB8iOo) | 2:55 |
 
-Snapshot ID: `AAAAABs5XbEr0iO3IAWaYbTb08c7wGl4`
+Snapshot ID: `AAAAAPi+OhfJenDX8BMndIh6xNqmhP0O`

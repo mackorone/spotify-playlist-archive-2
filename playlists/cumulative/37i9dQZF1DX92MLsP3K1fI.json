@@ -675,6 +675,24 @@
     },
     {
       "album": {
+        "name": "Algo Bueno",
+        "url": "https://open.spotify.com/album/6GAS63FekGynG45OM4IJZB"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00eda Le\u00f3n",
+          "url": "https://open.spotify.com/artist/132xFnGXTZoDfZWuMDE4tc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148738,
+      "name": "Algo Bueno",
+      "url": "https://open.spotify.com/track/1pc5dn5G4KH2ik9KKW9dxs"
+    },
+    {
+      "album": {
         "name": "Algo Como Lo Nuestro No Existe",
         "url": "https://open.spotify.com/album/2eO3vmz8Kz0KGWGa0YjgRD"
       },
@@ -886,6 +904,24 @@
       "duration_ms": 180000,
       "name": "Ansiedad",
       "url": "https://open.spotify.com/track/5XUUXpPgnar72nujg3wm3E"
+    },
+    {
+      "album": {
+        "name": "antes",
+        "url": "https://open.spotify.com/album/39PivmjH23pUi5z5H9wEB2"
+      },
+      "artists": [
+        {
+          "name": "BrunOG",
+          "url": "https://open.spotify.com/artist/4LDBZLf3EgeL87J9ZVSmRL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188461,
+      "name": "antes",
+      "url": "https://open.spotify.com/track/0BDmPtaZ37Tk7EL1Q2MMvU"
     },
     {
       "album": {
@@ -1900,6 +1936,24 @@
     {
       "album": {
         "name": "Buena Suerte",
+        "url": "https://open.spotify.com/album/6dwuC30rOqzj7dIIZpMENi"
+      },
+      "artists": [
+        {
+          "name": "ALMAS",
+          "url": "https://open.spotify.com/artist/4CB2DwqLVhw2YENG9hyjGC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163676,
+      "name": "Buena Suerte",
+      "url": "https://open.spotify.com/track/5mFhtA76jRmMgruoKlkQkv"
+    },
+    {
+      "album": {
+        "name": "Buena Suerte",
         "url": "https://open.spotify.com/album/74fYwjYPrKgQwMZxQzFuTZ"
       },
       "artists": [
@@ -2070,7 +2124,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 203043,
       "name": "CAMPOS MAGN\u00c9TICOS (estrella simple)",
       "url": "https://open.spotify.com/track/7pyK6YwQgCEmYatW1f93GG"
@@ -2222,6 +2276,24 @@
       "duration_ms": 187640,
       "name": "Cartagena",
       "url": "https://open.spotify.com/track/3CBc589syKaYJd0VYgxjka"
+    },
+    {
+      "album": {
+        "name": "casi . -",
+        "url": "https://open.spotify.com/album/6FtC8WhAumbCA5U4zEmL7N"
+      },
+      "artists": [
+        {
+          "name": "Alex Ponce",
+          "url": "https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170000,
+      "name": "casi . -",
+      "url": "https://open.spotify.com/track/2h8NCBJVOJLtR8I1Z4SJHU"
     },
     {
       "album": {
@@ -3030,7 +3102,7 @@
       ],
       "date_added": "2024-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 160322,
       "name": "Cuando Estamos Solas",
       "url": "https://open.spotify.com/track/36E5cnvLlDtNJTvfhDi5ZX"
@@ -5123,6 +5195,28 @@
     },
     {
       "album": {
+        "name": "Foto",
+        "url": "https://open.spotify.com/album/2rZd758bDpou74Yp3kpDTM"
+      },
+      "artists": [
+        {
+          "name": "AQUIHAYAQUIHAY",
+          "url": "https://open.spotify.com/artist/3zMBw1jxFritUP7Mpce68i"
+        },
+        {
+          "name": "Young Cister",
+          "url": "https://open.spotify.com/artist/0Yg29FX1M4ayqjXs0ttZFq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187900,
+      "name": "Foto",
+      "url": "https://open.spotify.com/track/6ZQsGCCmLN7mMdxvuDkVg4"
+    },
+    {
+      "album": {
         "name": "Fotonovela",
         "url": "https://open.spotify.com/album/04vG2wy1arlZRS1QmhIxUQ"
       },
@@ -5604,7 +5698,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 173112,
       "name": "HAGAMOS QUE PASE",
       "url": "https://open.spotify.com/track/34CbFmtuNcm7e3xZRUKLbw"
@@ -6058,7 +6152,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 209733,
       "name": "Intensamente",
       "url": "https://open.spotify.com/track/5OaP93ux2WhLGR2ElP6ga8"
@@ -7652,7 +7746,7 @@
       ],
       "date_added": "2024-08-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210181,
       "name": "Mantra",
       "url": "https://open.spotify.com/track/4NoDlGcDYyRuAWdZPR9COL"
@@ -7896,6 +7990,24 @@
       "duration_ms": 195918,
       "name": "Me Gustas",
       "url": "https://open.spotify.com/track/3SlUJrM7v1hzfibzbu0eM7"
+    },
+    {
+      "album": {
+        "name": "Me Gustas T\u00fa",
+        "url": "https://open.spotify.com/album/2BEwT4fc5s8tv7pkwuZbOZ"
+      },
+      "artists": [
+        {
+          "name": "Tony Aguirre",
+          "url": "https://open.spotify.com/artist/6twEaJ9RPRYiCmWapjG8xh"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173812,
+      "name": "Me Gustas T\u00fa",
+      "url": "https://open.spotify.com/track/19EYGI7tNhLwD6l6APT8f6"
     },
     {
       "album": {
@@ -12830,7 +12942,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180579,
       "name": "Te Quise Olvidar",
       "url": "https://open.spotify.com/track/3NbPrMf270QCOadEcrQCeJ"
@@ -12848,7 +12960,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 264610,
       "name": "Te Quise Olvidar",
       "url": "https://open.spotify.com/track/0OdyVzNHEOyy61CqzucbEo"
@@ -14496,6 +14608,28 @@
       "duration_ms": 166586,
       "name": "\u00bfQu\u00e9 M\u00e1s Quieres De M\u00ed?",
       "url": "https://open.spotify.com/track/4PWIY4NKlOU618loEsD41O"
+    },
+    {
+      "album": {
+        "name": "\u00c0NGELA",
+        "url": "https://open.spotify.com/album/3M5mJMVxjtePOkBHgQ8YEd"
+      },
+      "artists": [
+        {
+          "name": "Maig",
+          "url": "https://open.spotify.com/artist/4oeSQBgx78jrlG6bGZrdgD"
+        },
+        {
+          "name": "Leo Rizzi",
+          "url": "https://open.spotify.com/artist/2281RSmb2cN6knnt0Iarb2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208581,
+      "name": "\u00c0NGELA",
+      "url": "https://open.spotify.com/track/0ysR3nl5KkIwAej6c8qB2l"
     },
     {
       "album": {

@@ -4,15 +4,16 @@
 
 > The essential tracks, all in one playlist.
 
-55 songs - 3 hr 1 min
+56 songs - 3 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [24 Horas](https://open.spotify.com/track/6dOZaQaueSGM05NdOczDFE) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [24 Horas](https://open.spotify.com/album/4SHVF6pqNpYoWjYeROe5le) | 3:38 | 2026-03-20 |  |
-| [A La Medida \(2:20am\)](https://open.spotify.com/track/7EQKXlAb6jFOld9IPODbn8) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [Juliana](https://open.spotify.com/album/6REdS1fIBEUTa0hkCEFX0x) | 3:18 | 2026-03-20 |  |
+| [A La Medida \(2:20am\)](https://open.spotify.com/track/7EQKXlAb6jFOld9IPODbn8) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [Juliana](https://open.spotify.com/album/6REdS1fIBEUTa0hkCEFX0x) | 3:18 | 2026-03-20 | 2026-12-11 |
 | [A Tiempo](https://open.spotify.com/track/0l7o1qoJ754BKRlH7uBf2q) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [DOS DOS DOS](https://open.spotify.com/album/0mND2TIOaPmbkchdyu59TP) | 3:47 | 2026-03-20 |  |
 | [Aquí Seguiré](https://open.spotify.com/track/5WD8Qs7IRj4gxXdeU0jpkR) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY), [Carlos Vives](https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr), [Nidia Gongora](https://open.spotify.com/artist/5Ln6VxkwRDdAH40Lel6Yj8), [Herencia de Timbiqui](https://open.spotify.com/artist/3aeY1LxKK63GRg7tmI8UVa) | [Aquí Seguiré](https://open.spotify.com/album/038lsrWVpmcYnC5mXb09fz) | 4:08 | 2026-10-10 |  |
 | [Así de Rico \(Va uno a ver y ve Remizzz\)](https://open.spotify.com/track/5Vv1JUpzsQYBQdRiRdi9EE) | [Emyl Rusev](https://open.spotify.com/artist/6nlEU8dj964UFSPfojvK5L), [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY), [Juan Duque](https://open.spotify.com/artist/49ggXUsjVHl7BwwaiPUCn6) | [ASÍ DE RICO \(Va uno a ver y ve Remizzz\)](https://open.spotify.com/album/3ffqJRB3AqcyRw3GrgYXys) | 2:20 | 2026-06-13 |  |
+| [asómate \(ISA\) \[feat\. Juliana\]](https://open.spotify.com/track/3cwSHqCw3B6AgeboiDjews) | [Criss & Ronny](https://open.spotify.com/artist/04byNS8WxNRTr1Fy2oQPrq), [Yera](https://open.spotify.com/artist/1vrahybrKylgwkjhbmOz94), [Komadre Bullerengue](https://open.spotify.com/artist/7jbaxd7Tws7sew21pe7aqs), [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [asómate \(ISA\) \[feat\. Juliana\]](https://open.spotify.com/album/14UCzrcW0a0TZYezzYGh72) | 2:29 | 2026-12-11 |  |
 | [Aurora](https://open.spotify.com/track/5ruXmcIszTA8a5GWfloGWV) | [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY), [Piso 21](https://open.spotify.com/artist/4bw2Am3p9ji3mYsXNXtQcd) | [La Pista](https://open.spotify.com/album/0vXg9Gnv5HPXLAKBF9ajil) | 2:57 | 2026-03-20 |  |
 | [Ausencia](https://open.spotify.com/track/4in1mmGO097Q3IYNaTZApa) | [Karol Sevilla](https://open.spotify.com/artist/6aBoKzSTjuIi0sY69XHLk3), [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [Siempre Fui Yo 2 \(Banda Sonora Original\)](https://open.spotify.com/album/4KAbxF4x33ZrI1PnRTZ6Lw) | 2:59 | 2026-03-20 |  |
 | [Bendito](https://open.spotify.com/track/1MvzjfVnm4GkLZ8rZWNnfU) | [Jerry Di](https://open.spotify.com/artist/7f02bxFbZIOVdSbYRNYvLT), [Juliana](https://open.spotify.com/artist/5Mc6124m8waYCvdYLyM8CY) | [Bendito](https://open.spotify.com/album/3SdyThKHergmdgs5vH8WS4) | 2:33 | 2026-11-08 |  |

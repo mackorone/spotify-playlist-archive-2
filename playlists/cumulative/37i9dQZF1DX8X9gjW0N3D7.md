@@ -2,9 +2,9 @@
 
 ### [Québécois Contemporain](https://open.spotify.com/playlist/37i9dQZF1DX8X9gjW0N3D7)
 
-> De la musique québécoise pour tous les goûts\.  Photo: Avril Jensen
+> De la musique québécoise pour tous les goûts\.  Photo: dee holt
 
-671 songs - 1 day 13 hr 28 min
+674 songs - 1 day 13 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -127,7 +127,7 @@
 | [Dans mes poches](https://open.spotify.com/track/5Zl6AP7Ag2nSqD1eddGS31) | [Bønanza](https://open.spotify.com/artist/1gfTnzN2xB9VkU72PkBB30), [Marco Ema](https://open.spotify.com/artist/5pyRXeeFhE3qPzioZRg5HJ) | [Y fait froid tout l'tour de la lune](https://open.spotify.com/album/5HqFB4TW4PHH0ESuqgQSWl) | 3:12 | 2026-01-09 | 2026-04-23 |
 | [Dans mon sang](https://open.spotify.com/track/1ph5JAU5YiAtZQuClSBVec) | [Loïc Lafrance](https://open.spotify.com/artist/68zsBMMCbmXplV5pBArgwI) | [Dans mon sang](https://open.spotify.com/album/3XTWYuUSlmVNAEpbte9wGY) | 2:25 | 2024-08-16 | 2025-09-13 |
 | [Dans une autre cour](https://open.spotify.com/track/4bogJtkAPlJ8C6kE3IJ0v8) | [Justin Roy](https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc) | [Dans une autre cour](https://open.spotify.com/album/2pbm1dBkHpVlIn6jxKU0iN) | 2:24 | 2026-03-27 | 2026-04-23 |
-| [Dans une autre vie](https://open.spotify.com/track/1VJdtTZWeTouSi3y6ik8zR) | [maudit vincent](https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ) | [Dans une autre vie](https://open.spotify.com/album/7eBxs9932wKP0HmVMtpuE0) | 3:59 | 2026-09-18 |  |
+| [Dans une autre vie](https://open.spotify.com/track/1VJdtTZWeTouSi3y6ik8zR) | [maudit vincent](https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ) | [Dans une autre vie](https://open.spotify.com/album/7eBxs9932wKP0HmVMtpuE0) | 3:59 | 2026-09-18 | 2026-12-11 |
 | [Danser la nuit](https://open.spotify.com/track/1VID3HWSIYV3y5v87ESX1K) | [Marc Dupré](https://open.spotify.com/artist/6JhWoD4lxBqIkSYfhrWMDx) | [Danser la nuit](https://open.spotify.com/album/2Isdr3D3UD0Bj97Z6QcLHB) | 2:12 | 2024-06-28 | 2025-02-01 |
 | [De l’Abitibi à la Gaspésie](https://open.spotify.com/track/0wiTImzk8GbAM2a8MJHdSX) | [Mc12](https://open.spotify.com/artist/0OOebPIB8ejer3GJlLskoN), [Classe Moyenne](https://open.spotify.com/artist/4MStgkjCDOLFVmyMMmUo9v), [Justin Roy](https://open.spotify.com/artist/0fQlhpsdr8Qg3w1PDQ7xIc), [Gabriel Fredette](https://open.spotify.com/artist/11PwmjAI0MyeST8BA7ipB4), [Phil Rxcket](https://open.spotify.com/artist/6WvhHcxi6ddlrEoaeYrRVt) | [De l’Abitibi à la Gaspésie](https://open.spotify.com/album/4k56RJmeTnZmKTT9ZKxFSB) | 2:05 | 2025-09-12 | 2025-12-13 |
 | [Debouya \- Acoustique](https://open.spotify.com/track/5lpqhJfimojbxGrQkLeshK) | [Papi Jay](https://open.spotify.com/artist/3SpjGd9DMEmcncWWja6UlI) | [Debouya \(Deluxe\)](https://open.spotify.com/album/48m9yOXmp3QTvWfcjdU4ZA) | 3:43 | 2025-11-14 | 2026-01-24 |
@@ -176,6 +176,7 @@
 | [Fake Friends](https://open.spotify.com/track/6uMWNX0hKdWr1hJckauIub) | [Billie du Page](https://open.spotify.com/artist/0FtpMrRAPhbGpC34OMSUbX) | [Fake Friends](https://open.spotify.com/album/4PCTm05PE1ULKyzKJGiNfO) | 3:00 | 2024-07-26 | 2025-10-25 |
 | [Fame and Fortune](https://open.spotify.com/track/4Dc2wdGDO4qFwxzWYV0DkP) | [Eman Alali](https://open.spotify.com/artist/6lV73BGgSYasE0ikD3Bs1W) | [Fame and Fortune](https://open.spotify.com/album/7kbAqv24wUpbzc3bJmAUH7) | 2:56 | 2026-03-13 | 2026-05-02 |
 | [Feel '26](https://open.spotify.com/track/0gF9UtSCMLFv4dK8clGuUx) | [Hansom Ēli](https://open.spotify.com/artist/6NwI5CAoRbYCTWCiCiQ7Dh) | [Feel '26](https://open.spotify.com/album/6qixCjKO41JgVM6NJ5RVrw) | 5:43 | 2026-06-26 | 2026-08-31 |
+| [feels like home](https://open.spotify.com/track/3RWEjAGowcKMZXFiaaQLgN) | [dee holt](https://open.spotify.com/artist/4PGmuxahHxpeLAGrR6ygKL) | [makes me wonder](https://open.spotify.com/album/45olCtUS1XrDYfFQZ7kJib) | 3:11 | 2026-12-11 |  |
 | [Ferrari](https://open.spotify.com/track/0rN69yHaCkPKCPAC1B7oy4) | [Thalia Rosaura](https://open.spotify.com/artist/5vuMOoIQLqoyIr4Mr8VeJZ) | [Para Ella](https://open.spotify.com/album/3e66JaKNGXyiLTFWNiwUS9) | 3:11 | 2026-09-04 | 2026-09-12 |
 | [Feu de paille](https://open.spotify.com/track/0Uryfi1AWwgD4eNhKmTVRo) | [Aliocha Schneider](https://open.spotify.com/artist/186IEnMYqWBPOAFn78wTPB) | [Feu de paille](https://open.spotify.com/album/6BRYJkvN7L16RK79er9TPL) | 3:15 | 2024-10-18 | 2024-11-09 |
 | [Feu de paille](https://open.spotify.com/track/70eqsLa9wNGGibwSx8ox04) | [Marco Ema](https://open.spotify.com/artist/5pyRXeeFhE3qPzioZRg5HJ) | [Feu de paille](https://open.spotify.com/album/1t7UVGseExVHbuOOtyMehW) | 3:22 | 2025-09-12 | 2026-01-17 |
@@ -393,13 +394,15 @@
 | [Merry Go Round](https://open.spotify.com/track/243NHDpKPqm0VqS1cxctbl) | [Alicia Creti](https://open.spotify.com/artist/0V0XsSn8lNPXAEEFG292iX) | [Merry Go Round](https://open.spotify.com/album/2XAnvwXanYt2hCQYVPMcfN) | 3:34 | 2025-10-17 | 2025-12-06 |
 | [Mes joues](https://open.spotify.com/track/4cUN9JWxHrJeLdkywDGefx) | [Hauterive](https://open.spotify.com/artist/1FjP1PNg8eZOJ5uuRe6UWj) | [Aire de repos](https://open.spotify.com/album/2krPC4xlh6YjTXgimhqbMg) | 2:57 | 2026-06-05 | 2026-07-25 |
 | [Mes secrets](https://open.spotify.com/track/7FCRbMKICwFrdkv0xbfyrU) | [Maude Audet](https://open.spotify.com/artist/4cevhLjv2nMVIOpUnS23n5) | [Mes secrets](https://open.spotify.com/album/3JFLbwf4FVFSL7HsKu97MU) | 3:02 | 2024-06-28 | 2025-06-21 |
+| [Mile End](https://open.spotify.com/track/0tgvM5vOIPsOWnqNp9hYmT) | [ZEHD](https://open.spotify.com/artist/5NLjMu7RaXfk1Um3BHWOnS) | [Mile End](https://open.spotify.com/album/3NogJrb5pivb1BmTsU6MY3) | 2:06 | 2026-12-11 |  |
 | [minable](https://open.spotify.com/track/5OQfQjHdIyAcgQNnC8YQnR) | [Katrine Sansregret](https://open.spotify.com/artist/23l9JLbR4HKMyJLY2WuiNw) | [minable](https://open.spotify.com/album/3UlDYwWkphGpLlyfmGxSsh) | 2:30 | 2024-10-25 | 2025-12-27 |
 | [Mirador](https://open.spotify.com/track/7cMkIWm71yKBsZBiCXwWhJ) | [Nick Patterson](https://open.spotify.com/artist/1Uf4zqOesqw439cc4QJNeG) | [590, rue de l'église](https://open.spotify.com/album/6CdAjAf0DlHDg9CvtMy23j) | 3:51 | 2025-10-17 | 2026-01-31 |
 | [Moi je t'aime](https://open.spotify.com/track/56KQ2AgzaOH2QYroQ6d3Rg) | [Dominique Fils\-Aimé](https://open.spotify.com/artist/10tvYvaoSO32hlvu3NrrPC) | [Moi je t'aime](https://open.spotify.com/album/4vQiDQH8Cit8Sh6YKXfdNx) | 2:57 | 2024-06-28 | 2025-11-01 |
 | [Mon amour](https://open.spotify.com/track/11r38rBuSbkj0M51YLDBh8) | [Clara Roy\-Jensen](https://open.spotify.com/artist/1JZu5DVhnKHHPWa9q4IJbZ) | [Mon amour](https://open.spotify.com/album/7CIx0b1ScA7XrRLTmbwJLk) | 4:29 | 2026-01-16 | 2026-03-21 |
 | [Monnaie](https://open.spotify.com/track/5SQMb560m9tf4ocbCQlZU7) | [Aswell](https://open.spotify.com/artist/7ircrxU9ilF88T3dfIP6yc) | [Monnaie](https://open.spotify.com/album/7sLIbhxsS3mFjE3nnqQYhZ) | 2:25 | 2025-09-12 | 2025-10-18 |
 | [monsieur Quan](https://open.spotify.com/track/5JvgShGpd6azGj7JO9XpxY) | [Alphonse Bisaillon](https://open.spotify.com/artist/2D6FbkaHZ4AYvKzp2E2Plt) | [monsieur Quan](https://open.spotify.com/album/0qiMtfdSUDzTDOkwgn6ZSM) | 5:17 | 2026-01-23 | 2026-03-07 |
-| [Mood Ring](https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT) | [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [Mood Ring](https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf) | 3:22 | 2026-08-21 |  |
+| [Mood Ring](https://open.spotify.com/track/7rDj3Mst01U7U6GmfHImZT) | [Sophia Bel](https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6) | [Mood Ring](https://open.spotify.com/album/32egrBNmQPGPRSYWdkn9Xf) | 3:22 | 2026-08-21 | 2026-12-11 |
+| [Mort\-vivant](https://open.spotify.com/track/6iGHl7QSnRHK8LENYeBvfY) | [Alex Cody](https://open.spotify.com/artist/2nW0p4cWUvmo5rYJYW7yLP) | [Mort\-vivant](https://open.spotify.com/album/0JaX2cd9aeD5sA4hJBas4i) | 4:11 | 2026-12-11 |  |
 | [Mosaic in the Sun](https://open.spotify.com/track/2iitUrUOfO8Mj5fdLUNGj1) | [Edwin Raphael](https://open.spotify.com/artist/44DUgsrbRUlhwfLyj4ySUB) | [I Know A Garden](https://open.spotify.com/album/5m48ZpXDMCaEYBIUlkEkmb) | 3:10 | 2026-07-17 |  |
 | [Moucherons](https://open.spotify.com/track/7MKcEo1tspRup4Ci2uDK2k) | [Grégoire Lemån](https://open.spotify.com/artist/3XvUHowr5b2j7xekM989Qi) | [Moucherons](https://open.spotify.com/album/0k5sogOb9BX47fxCTsMhpF) | 4:03 | 2025-10-17 | 2026-02-14 |
 | [Mourir ensemble](https://open.spotify.com/track/5cnFw5edGRri2cmWysHkuG) | [Mantisse](https://open.spotify.com/artist/20iPdUZMRpNULtRfv9mJP7) | [Mourir ensemble](https://open.spotify.com/album/0nH1KOHq6HogQGhIlNn3Lz) | 1:38 | 2026-02-20 | 2026-05-16 |
@@ -600,7 +603,7 @@
 | [The Mess in My Room](https://open.spotify.com/track/1brN9v4sw2zEyEGwqf3WyA) | [Charlotte Renaud](https://open.spotify.com/artist/0RAZSu2Pz3bkrEwfMDiiP7) | [The Mess in My Room](https://open.spotify.com/album/09spv4dYO2NbYd5ivmEECQ) | 3:35 | 2026-06-05 | 2026-06-27 |
 | [The River](https://open.spotify.com/track/6Wr8n9KkQgJtlY26IypHvX) | [Dominique Fils\-Aimé](https://open.spotify.com/artist/10tvYvaoSO32hlvu3NrrPC) | [The River](https://open.spotify.com/album/0R8av0tTQptVgkuB69M7Gu) | 4:53 | 2026-01-16 | 2026-03-21 |
 | [There's A Fire](https://open.spotify.com/track/3H9oqxaMJYeGzfRgfq6Y1C) | [The Franklin Electric](https://open.spotify.com/artist/6LLYwvo2N1nDcUvyw9XPGN) | [There's A Fire](https://open.spotify.com/album/4ae2wNZHG00VSa5nz7ZKv1) | 3:58 | 2026-01-16 | 2026-03-21 |
-| [Thérapie familiale](https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9) | [Philippe Tremblay](https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0) | [Thérapie familiale](https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx) | 2:51 | 2026-12-04 |  |
+| [Thérapie familiale](https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9) | [Philippe Tremblay](https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0) | [Thérapie familiale](https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx) | 2:51 | 2026-12-04 | 2026-12-11 |
 | [Tigers](https://open.spotify.com/track/6kzUpCvFPRrJ3HRhV37Nfb) | [Drucker](https://open.spotify.com/artist/5Zl9VaZUCcLF64614o1Zks) | [Tigers](https://open.spotify.com/album/4RLnM0JcRFgb6yYKeHmLWT) | 2:29 | 2025-11-14 | 2026-01-15 |
 | [Timid](https://open.spotify.com/track/7KIk6TtenbaYf0OUJQqIui) | [Shaina Hayes](https://open.spotify.com/artist/07BSJfATf49EmPNOzM01cZ) | [Timid](https://open.spotify.com/album/5CGOzYGviWoPJ6NYpScd8S) | 2:44 | 2026-05-29 | 2026-08-15 |
 | [Tip of My Tongue](https://open.spotify.com/track/4ssOWRV4Gw113pkNQLbaUY) | [Helena Deland](https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0) | [Tip of My Tongue](https://open.spotify.com/album/1VOo0nzHIxtCc5vzFRjAf6) | 3:08 | 2026-10-23 |  |

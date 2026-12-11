@@ -4,7 +4,7 @@
 
 > Music from "Aikatsu!", a story of young girls dreaming of becoming a top idol\. \(C\)BNP/BANDAI, DENTSU, TV TOKYO
 
-154 songs - 11 hr 19 min
+155 songs - 11 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,8 +31,9 @@
 | [Girls be ambitious!](https://open.spotify.com/track/0NlDKIKa3IkAGb2Rx9Xpbd) | [舞花 from BEST FRIENDS!](https://open.spotify.com/artist/4GgIThVReDqg1CV6CveoXA) | [アイカツ!シリーズ 10th Anniversary Album Vol.02「Pure Sweet Harmony」](https://open.spotify.com/album/0s4s4OoWbvfLgiCnp07JAZ) | 4:36 | 2022-07-26 | 2023-03-02 |
 | [Good morning my dream](https://open.spotify.com/track/1JLuoOB62CtEY5GFyE8VyA) | [るか・もな・みき from AIKATSU☆STARS!](https://open.spotify.com/artist/6SlV2XvL2mIbMC3AQKAvU6) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS12](https://open.spotify.com/album/6oGCfLrXyvdxGPqE16cqgk) | 4:17 | 2022-07-26 | 2024-04-19 |
 | [Good morning my dream](https://open.spotify.com/track/0e44q8PfRLKjPyIMWbmxYC) | [るか・もな・みき from AIKATSU☆STARS!](https://open.spotify.com/artist/6SlV2XvL2mIbMC3AQKAvU6) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 3年目1](https://open.spotify.com/album/3dbKvUmC2KAWgTWkVPDQ7Y) | 4:18 | 2022-07-26 |  |
+| [Growing for a dream](https://open.spotify.com/track/3KcA8CyQeJxZD1sJA6fVQE) | [わか](https://open.spotify.com/artist/0BLxMRkaiGWM51JVDT3whG), [STAR☆ANIS](https://open.spotify.com/artist/6AoELdE5lI3gQXrF1HOegI) | [Calendar Girls](https://open.spotify.com/album/2IIP8D9IjBiwJOWXyqkTS3) | 3:20 | 2026-11-19 |  |
 | [Growing for a dream](https://open.spotify.com/track/06DjATSo7mVXy3fSxzct1e) | [わか from STAR☆ANIS](https://open.spotify.com/artist/1NaE2Fjd4zGS4locbVUAAq) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS6](https://open.spotify.com/album/3A3hNMSWlGtOWnN5OeAyYw) | 3:21 | 2022-07-26 | 2024-04-19 |
-| [Growing for a dream](https://open.spotify.com/track/5TlBBszrXJCUmMKGQxvQzm) | [わかfrom STAR☆ANIS](https://open.spotify.com/artist/3OJmzShbWK77VWMFFd2UnB) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目①](https://open.spotify.com/album/4m4sqRHHpPhSXtocfoCWvM) | 3:20 | 2022-07-26 |  |
+| [Growing for a dream](https://open.spotify.com/track/5TlBBszrXJCUmMKGQxvQzm) | [わかfrom STAR☆ANIS](https://open.spotify.com/artist/3OJmzShbWK77VWMFFd2UnB) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目①](https://open.spotify.com/album/4m4sqRHHpPhSXtocfoCWvM) | 3:20 | 2022-07-26 | 2026-12-11 |
 | [G線上のShining Sky](https://open.spotify.com/track/4u90neOmnIf2dYHqSh5NV0) | [れみ・わか from STAR☆ANIS](https://open.spotify.com/artist/00xJMFXojHoKnLRaLGcn3W) | [TVアニメ/データカードダス『アイカツ!』主題歌/挿入歌 1年目②](https://open.spotify.com/album/1i7eKjaA0dNEBcKz3nisHZ) | 5:10 | 2022-07-26 | 2026-12-03 |
 | [G線上のShining Sky](https://open.spotify.com/track/44fD8wJpSM0yRpOxtS23wp) | [れみ・わか from STAR☆ANIS](https://open.spotify.com/artist/00xJMFXojHoKnLRaLGcn3W) | [TVアニメ/データカードダス『アイカツ!』COMPLETE SONGS7](https://open.spotify.com/album/2Sem3JWBAq2Mj07a7WMQD2) | 5:10 | 2022-07-26 | 2024-04-19 |
 | [HAPPY∞アイカツ! \- Short Size](https://open.spotify.com/track/4fyHvSsV3ZOUK0fFdTuyPs) | [STARRY PLANET](https://open.spotify.com/artist/690O3fK4s8hR73DJHBBJju) | [データカードダス「アイカツプラネット!」1弾楽曲](https://open.spotify.com/album/2uaNgkJCd5v97SxB0b8OA1) | 2:10 | 2022-07-26 | 2022-07-29 |

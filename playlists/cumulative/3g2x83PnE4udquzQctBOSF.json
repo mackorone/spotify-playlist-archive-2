@@ -13031,6 +13031,24 @@
     },
     {
       "album": {
+        "name": "STRIPPED",
+        "url": "https://open.spotify.com/album/5a6LMfGZ7Khjh3lC7AtpNM"
+      },
+      "artists": [
+        {
+          "name": "angi\u016b",
+          "url": "https://open.spotify.com/artist/2F3fmYRjAAp3mRIHYkLNwn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194774,
+      "name": "STRIPPED",
+      "url": "https://open.spotify.com/track/7rQYqwW7jWeUv691OZmd4Y"
+    },
+    {
+      "album": {
         "name": "Stronger",
         "url": "https://open.spotify.com/album/5IqP9C9cQdux5zJpGUOdPI"
       },

@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-165 songs - 10 hr 13 min
+166 songs - 10 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -88,6 +88,7 @@
 | [Nuvens](https://open.spotify.com/track/2wn7DPTTHKgleHUFuuBlZQ) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Faça a Coisa Certa](https://open.spotify.com/album/6ms88BvhR93ah7DkQghQn3) | 2:48 | 2023-09-18 | 2025-09-06 |
 | [Nuvens](https://open.spotify.com/track/7uO9qHPMCClOTgJv57Im6A) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Faça a Coisa Certa](https://open.spotify.com/album/2yyNCMvY5GomcWRWvUg9JA) | 2:48 | 2025-10-17 |  |
 | [Nuvens](https://open.spotify.com/track/2v48wPXVG9PdrW0XVDwxMH) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Kiai](https://open.spotify.com/artist/7JbQIFP81I6g4g6zXzvnB3) | [JazzKilla](https://open.spotify.com/album/1JG58zniDWU7PwOztVNu3S) | 3:13 | 2025-09-06 | 2025-11-14 |
+| [Não](https://open.spotify.com/track/1GuRgydUrTEiNqbXoRH7RO) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Não](https://open.spotify.com/album/1o4d0teebCvzD4kLWeKgYK) | 4:27 | 2026-12-11 |  |
 | [Não](https://open.spotify.com/track/1thKrfS5jqJbN9h4E2DGUU) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Não](https://open.spotify.com/album/2GM5jnRyzUeMAgxxMDkcvp) | 4:27 | 2025-11-27 | 2026-12-06 |
 | [Não](https://open.spotify.com/track/65OsMzU0QJiTzo3Fu2uq9q) | [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6) | [Não](https://open.spotify.com/album/1HPEDSjxNNaatBaNbdNoM4) | 4:27 | 2023-11-10 | 2025-11-27 |
 | [Não Rimo Por Grammys](https://open.spotify.com/track/57BVnuRIEXZj4QbhDv26q6) | [Malcolm VL](https://open.spotify.com/artist/6pJi8PaFlp6aNvOw3e0ONm), [Zudizilla](https://open.spotify.com/artist/3QyfatVntfbVCZDKYFyim6), [Ecologyk](https://open.spotify.com/artist/1mohmQWtxDNZcBGkfxG4eW), [Yangprj](https://open.spotify.com/artist/2XGt0uPGSSQ0ySEj1cPpwv) | [Não Rimo Por Grammys](https://open.spotify.com/album/4htJju9wpP413iOJHuOix1) | 2:05 | 2024-08-25 |  |

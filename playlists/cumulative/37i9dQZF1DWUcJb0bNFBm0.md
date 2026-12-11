@@ -2,9 +2,9 @@
 
 ### [Haze ](https://open.spotify.com/playlist/37i9dQZF1DWUcJb0bNFBm0)
 
-> Noise distortion amongst the hazy clouds ☁️  Cover: Shye \(Singapore\)
+> Noise distortion amongst the hazy clouds ☁️  Cover: Death Of Heather \(Thailand\)
 
-344 songs - 23 hr 47 min
+345 songs - 23 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -145,6 +145,7 @@
 | [Jason](https://open.spotify.com/track/0muSzxcpLf9pLLydlTPwyV) | [yuragi](https://open.spotify.com/artist/1Ksf2sRoSTPdLYbGxJ9oms) | [Here I Stand](https://open.spotify.com/album/2yqdCAB3sTekwkJ3mmHjLh) | 2:00 | 2024-12-04 | 2025-02-08 |
 | [Jester crimes](https://open.spotify.com/track/1ymHrpaFt99ukvYzl3jpn2) | [Lyre Still](https://open.spotify.com/artist/3Qte7FNZfil50xdgCs0ajZ) | [Grace](https://open.spotify.com/album/2QGyIkvXy85oWcgQm7X4xU) | 3:27 | 2024-06-27 | 2025-03-07 |
 | [jitensha](https://open.spotify.com/track/6v4169idGWlzblAiw2dB67) | [kurayamisaka](https://open.spotify.com/artist/5kJvtFkFAXSgbz05ZZ4mVL) | [jitensha](https://open.spotify.com/album/6pFZUsvreZ5qcY8ksvOlHH) | 6:26 | 2024-06-27 | 2024-12-05 |
+| [joyride](https://open.spotify.com/track/7ciarX9Eo08EKapS8r2GlG) | [Death Of Heather](https://open.spotify.com/artist/3O2fulTH5rTS4ttjPPI4rS) | [joyride](https://open.spotify.com/album/2Svoypf8ydrTAAJemeyz7a) | 4:32 | 2026-12-10 |  |
 | [Just.](https://open.spotify.com/track/3Yaajfj3UQmyjzqwKm8uge) | [Meg Bonus](https://open.spotify.com/artist/0BEEpuk86319ft7cb4jxei) | [18PERSONAL](https://open.spotify.com/album/6oICItoCzy52AKxGR0Kw9i) | 1:05 | 2024-10-10 | 2024-11-08 |
 | [Kapsel](https://open.spotify.com/track/0wU1RtsN5U47OPyTqrA2LJ) | [Water Maze](https://open.spotify.com/artist/3zhwvRqbuq521wzKHHsQSR) | [Submarine Conductor](https://open.spotify.com/album/6ptDAuBp540ZsBcSOcXAav) | 3:10 | 2025-10-09 | 2026-04-24 |
 | [Kerat Timur 1](https://open.spotify.com/track/0vPTDcCeINEM6ziGmSavFI) | [Cigarettes Wedding](https://open.spotify.com/artist/4QGjxmeTxzV2mp5hfvCk5P), [Cholil Mahmud](https://open.spotify.com/artist/0xuJCV7Ce4Pp6eU4k5TAxQ) | [Kerat Timur 1](https://open.spotify.com/album/3YoWCTVGUOiOcqXTa4oaGd) | 3:52 | 2024-06-27 | 2025-08-01 |
@@ -245,7 +246,7 @@
 | [search](https://open.spotify.com/track/5Te9aHJTkpiKwa34WWbeLE) | [daystar](https://open.spotify.com/artist/3ILIaSsV4kXXvqqFcvyeCC) | [lightbringer](https://open.spotify.com/album/6eO4PXGE23svRI186EEEUC) | 2:55 | 2025-07-10 | 2026-11-16 |
 | [Sebak](https://open.spotify.com/track/1xbtv9yLOLAWxI7x4OolWL) | [The People of the Sun](https://open.spotify.com/artist/66nHTHCYPKmWPT2n8sDTpP) | [Sebak](https://open.spotify.com/album/4HyeazBPOhfEp8dHQ5CNGm) | 2:58 | 2026-08-13 |  |
 | [Secrets](https://open.spotify.com/track/6hawTk0rC1XZ3Q85VPxNdz) | [chokecherry](https://open.spotify.com/artist/6FO0bkcJ4D8MJ1REvBRhNT) | [Secrets](https://open.spotify.com/album/5Haih9CAPJC4F79wF9ubwo) | 4:41 | 2025-10-09 | 2026-04-24 |
-| [See you](https://open.spotify.com/track/3mnV82oFMN5aiPtk724PLP) | [Luby Sparks](https://open.spotify.com/artist/7qEdobpYOByvjiT4ux4vEq) | [See you](https://open.spotify.com/album/0QQoK8TmuWtIhks9ARvVQA) | 3:56 | 2026-09-24 |  |
+| [See you](https://open.spotify.com/track/3mnV82oFMN5aiPtk724PLP) | [Luby Sparks](https://open.spotify.com/artist/7qEdobpYOByvjiT4ux4vEq) | [See you](https://open.spotify.com/album/0QQoK8TmuWtIhks9ARvVQA) | 3:56 | 2026-09-24 | 2026-12-11 |
 | [Self Bondage](https://open.spotify.com/track/4xYYiEkuaDuoFqw5NFZSlQ) | [Sunlotus](https://open.spotify.com/artist/27aLaxfy7huYKyQuLTlHzn) | [Self Bondage](https://open.spotify.com/album/4WKZHnxrsCCGUBS5Z1jXqN) | 5:05 | 2025-08-07 | 2025-10-10 |
 | [Self Destruct & Scott Emotion \(You Watched Myself Getting Destructed\)](https://open.spotify.com/track/4bXdndlfAgNPbbtMjspH1G) | [Milledenials](https://open.spotify.com/artist/0Mh5wMruCzJIMbeospsjyB) | [It's Terrifying and It's a Shame](https://open.spotify.com/album/5n9ErslFIqyWYS2zzKA2Bo) | 2:38 | 2025-02-20 | 2026-09-26 |
 | [Selfless Love](https://open.spotify.com/track/5cNKS6aFCnHinqC0nuz0f7) | [dansa med dig](https://open.spotify.com/artist/2wassa3NRZvCqj8d5JeJG1) | [Selfless Love](https://open.spotify.com/album/0QmA8v23gbzewo6rs3FWQM) | 3:46 | 2024-10-10 | 2024-12-05 |
@@ -263,7 +264,7 @@
 | [Somebody Else](https://open.spotify.com/track/6vo7lsIDO64i9a4wgh5TbC) | [Luby Sparks](https://open.spotify.com/artist/7qEdobpYOByvjiT4ux4vEq) | [Somebody Else](https://open.spotify.com/album/2f0EYXEOVj2PYJcWK6XmsS) | 4:36 | 2024-06-27 | 2025-02-08 |
 | [Someday](https://open.spotify.com/track/3jchCGbzTNDXYa6qjkESBz) | [reika](https://open.spotify.com/artist/6LIKgENy8yhUCxPntuKCYV) | [Someday](https://open.spotify.com/album/5tfUvcfoAHbQsRGMPi8eZT) | 2:59 | 2025-06-06 |  |
 | [someday we'll live in the sky](https://open.spotify.com/track/3mOFyiRlgcaxMyEdJfQLNO) | [daystar](https://open.spotify.com/artist/3ILIaSsV4kXXvqqFcvyeCC) | [someday we'll live in the sky](https://open.spotify.com/album/5la6f9KZoB8XRn8BYO49FN) | 2:17 | 2025-02-20 | 2025-10-10 |
-| [Something Blue](https://open.spotify.com/track/0eC5DI6DHdKNl6gCZR1HEO) | [Lucid Express](https://open.spotify.com/artist/0WwjT0WO2JQSXIq7EeDxXf) | [Instant Comfort](https://open.spotify.com/album/6KBQf0GFYaF9TvulppGidz) | 5:44 | 2025-11-20 |  |
+| [Something Blue](https://open.spotify.com/track/0eC5DI6DHdKNl6gCZR1HEO) | [Lucid Express](https://open.spotify.com/artist/0WwjT0WO2JQSXIq7EeDxXf) | [Instant Comfort](https://open.spotify.com/album/6KBQf0GFYaF9TvulppGidz) | 5:44 | 2025-11-20 | 2026-12-11 |
 | [Sometimes](https://open.spotify.com/track/5cTPib9wffQwW6KEgldFBI) | [Social Order](https://open.spotify.com/artist/7J3iqTNIMXafmNKtwfRQ48) | [Sometimes](https://open.spotify.com/album/6z1B90KXtwR4iG1JgjQ3KS) | 3:11 | 2024-06-27 | 2025-08-01 |
 | [Soul](https://open.spotify.com/track/3rVfB9e594HMyM6IRE9oui) | [AVYSS](https://open.spotify.com/artist/1MEnxfHdi3YHVkfOKjEUaC), [Kuyuru](https://open.spotify.com/artist/0r0X62o6j7jbo5ZU4qZf52) | [INNER SYNC](https://open.spotify.com/album/5eTI6gucXOgrnMjbBMgUm2) | 5:17 | 2026-06-30 |  |
 | [Stay](https://open.spotify.com/track/0onnIuRhQPgxXU2gAJUYV1) | [Motte](https://open.spotify.com/artist/4bh77HBBwCekmEPcbXAljy) | [Stay](https://open.spotify.com/album/4k2TJVKStJh7yD7sRxts2A) | 4:06 | 2026-11-16 |  |

@@ -4,7 +4,7 @@
 
 > Tu táta tu tatá..\. el beat del funk de Brasil para el mundo\. Cover: Pedro Sampaio, Kenia Os
 
-263 songs - 11 hr 27 min
+264 songs - 11 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -173,6 +173,7 @@
 | [Novela](https://open.spotify.com/track/37tXaBDUaXH9MXHN0LRzhG) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [VINNE](https://open.spotify.com/artist/1FGLT6mEhIrPhgqYiU57ro), [MC Lan](https://open.spotify.com/artist/4mb1xtQVGSK5dh8AbtwBiR) | [Novela](https://open.spotify.com/album/7KQdgdXYqfjqnTNsyaVWHd) | 1:53 | 2023-12-15 | 2025-04-19 |
 | [Nunca Estoy](https://open.spotify.com/track/5XPOltQwrzK8BNkdFA7msN) | [C\. Tangana](https://open.spotify.com/artist/5TYxZTjIPqKM8K8NuP9woO) | [Bien:\(](https://open.spotify.com/album/3Sat3hmUbXJdivRd9PIhrX) | 2:42 | 2023-11-29 | 2024-08-31 |
 | [OLD SKOOL](https://open.spotify.com/track/2oSLFgyPzc5TgMAQoqCHsc) | [Nonô](https://open.spotify.com/artist/2izgj6WOKJsuCRCQUKOoVO) | [OLD SKOOL](https://open.spotify.com/album/1SBP1vpPmYwhEndwxHC9Dg) | 1:57 | 2025-05-16 | 2026-10-16 |
+| [Pa que Hablen](https://open.spotify.com/track/5qk8tnpuiGABagE2bbxbkx) | [Tropa do Bruxo](https://open.spotify.com/artist/4s3lxX76LwxzMdQEAFYdzv), [Raíssa Real](https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk), [Neomai](https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz), [New Religion Lab](https://open.spotify.com/artist/3MlMygM5FWRuDjw6r8rD9v), [Ronny Leon](https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt) | [Pa que Hablen](https://open.spotify.com/album/67J1SFF5SHzKXuM8cvZHbh) | 3:39 | 2026-12-11 |  |
 | [PA QUE LA VEAN](https://open.spotify.com/track/4SvpbPbHBIhC1hasTuunzA) | [Suzete](https://open.spotify.com/artist/2JXeQeL8WjIbo6GIiCJjea), [Lua de Santana](https://open.spotify.com/artist/1SCoi5U37R1KbEQHuKKgam) | [PA QUE LA VEAN](https://open.spotify.com/album/1suxbHFVPtiTwhi3dvV9sU) | 2:24 | 2025-09-12 | 2026-02-27 |
 | [PANAMERA \(feat\. Djay W\)](https://open.spotify.com/track/4oz9vFuQjXdqaDVcdZ2ZHY) | [Chiko Alfa](https://open.spotify.com/artist/6fDFw5ZF2hKa52oH1enbks), [Jairo Vera](https://open.spotify.com/artist/5CAruGjgds3QlF5ICtEnnc), [Giuliano Yankees](https://open.spotify.com/artist/6VdKWqDRPlHKELlhQbTfqG), [Djay W](https://open.spotify.com/artist/5nkzLizeD93QtabjeK4oyl) | [PANAMERA \(feat\. Djay W\)](https://open.spotify.com/album/5hzMoEOPyyLQXUvwr2VGNQ) | 3:28 | 2023-11-29 | 2026-06-11 |
 | [Paqueta](https://open.spotify.com/track/1EXYDolm4Q74aoGv2qcjxZ) | [Merveille](https://open.spotify.com/artist/6a4YQ8ebVHffAYNkHn9nc8) | [Paqueta](https://open.spotify.com/album/7z0iznP5UOTtityREHUvX0) | 2:40 | 2024-06-28 | 2025-02-08 |

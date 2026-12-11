@@ -4,7 +4,7 @@
 
 > Se ha vinto il festival ed è su Spotify, è in questa playlist 🌴
 
-73 songs - 4 hr 25 min
+74 songs - 4 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -32,7 +32,8 @@
 | [Due Vite](https://open.spotify.com/track/5htUUUBlgHZ9fztWTTDEFm) | [Marco Mengoni](https://open.spotify.com/artist/3xGlLcG9CUrs5MvFkSLOS5) | [Due Vite](https://open.spotify.com/album/5rLrnpQAVeBYEw6tH6PUKj) | 3:45 | 2025-02-18 |  |
 | [E Dirsi Ciao \- 1996 Digital Remaster](https://open.spotify.com/track/4ZibZyu0s4Oi44QvUWXw9h) | [Matia Bazar](https://open.spotify.com/artist/449mAbddAC2PAgNM3TLyc5) | [Tutto Il Meglio Dei Matia Bazar](https://open.spotify.com/album/5lpqM7FoBl9NiaGBJx60vU) | 4:48 | 2025-02-18 |  |
 | [Fai rumore](https://open.spotify.com/track/5fQdJRMCHmIlYRC7s3y5GR) | [Diodato](https://open.spotify.com/artist/2QWrpLRDeBD1NwWAsytBRi) | [Che vita meravigliosa](https://open.spotify.com/album/0ShTOXzyK7Iih4jKOZz5aQ) | 3:36 | 2025-02-18 |  |
-| [Fiumi Di Parole](https://open.spotify.com/track/5ZS9fcqcYtfL80rj1bf7Lb) | [Jalisse](https://open.spotify.com/artist/054JyPM8Bn73hEcZVkqNAH) | [Siedi E Ascolta](https://open.spotify.com/album/51lk58x96GO3G1EH0ddoYe) | 3:51 | 2025-02-18 |  |
+| [Fiumi Di Parole](https://open.spotify.com/track/6WGK99Ae7pdJcIZnraYD0i) | [Jalisse](https://open.spotify.com/artist/054JyPM8Bn73hEcZVkqNAH) | [The Best of Jalisse](https://open.spotify.com/album/5dqSeIV5b3lX4PpIhkGytF) | 3:51 | 2026-12-11 |  |
+| [Fiumi Di Parole](https://open.spotify.com/track/5ZS9fcqcYtfL80rj1bf7Lb) | [Jalisse](https://open.spotify.com/artist/054JyPM8Bn73hEcZVkqNAH) | [Siedi E Ascolta](https://open.spotify.com/album/51lk58x96GO3G1EH0ddoYe) | 3:51 | 2025-02-18 | 2026-12-11 |
 | [Grande amore](https://open.spotify.com/track/4hWQaCHO3k3bTYi8AozKTE) | [Il Volo](https://open.spotify.com/artist/0dE9ooTNz8iEKIKItRI66t) | [Sanremo grande amore](https://open.spotify.com/album/3Ugt1E8Ft5I0Ry1cLUdMIi) | 3:44 | 2025-02-18 |  |
 | [Grazie dei fiori](https://open.spotify.com/track/06vLUEqkJ4AIG3bKKtSi0M) | [Nilla Pizzi](https://open.spotify.com/artist/0Aa0gR6RQfMmo529QX1Gbh) | [Grazie Dei Fiori](https://open.spotify.com/album/6gO2RnWmTJpFsWVvOT8Q8s) | 2:48 | 2025-02-18 |  |
 | [Il Cuore E' Uno Zingaro \(El Corazon Es Un Gitano\)](https://open.spotify.com/track/5DRD6ORAoilGd5bTuzOG8D) | [Nicola Di Bari](https://open.spotify.com/artist/31Pfw9p5mZPeKqZSaiXzqk) | [Serie Platino](https://open.spotify.com/album/2M4lcTFQ4RL1OImMKMhMAW) | 3:12 | 2025-02-18 |  |

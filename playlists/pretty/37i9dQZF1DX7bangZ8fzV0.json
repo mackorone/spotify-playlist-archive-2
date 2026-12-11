@@ -1,28 +1,28 @@
 {
-  "description": "Net die beste Afrikaanse musiek! Omslag: Tasch\u00e9",
-  "num_followers": 154334,
+  "description": "Net die beste Afrikaanse musiek! Omslag: Karlien Van Jaarsveld",
+  "num_followers": 154391,
   "original_name": "Afrikaanse Hits",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACA4bBAvj8M55K3Zp4PSFMESZAvZ",
+  "snapshot_id": "AAAAAG6DgaDAa3Wj2E5adHlBd5++zILa",
   "tracks": [
     {
-      "added_at": "2026-12-03 22:00:15",
+      "added_at": "2026-12-10 22:00:13",
       "album": {
-        "name": "Lente",
-        "url": "https://open.spotify.com/album/7f26wQCrMVxkgPUxZooOzx"
+        "name": "Somersgeel",
+        "url": "https://open.spotify.com/album/1TsrnPlIRm21lUxkJ2P5aW"
       },
       "artists": [
         {
-          "name": "Tasch\u00e9",
-          "url": "https://open.spotify.com/artist/0wRKymJElTHOM1zCZuGspN"
+          "name": "Karlien Van Jaarsveld",
+          "url": "https://open.spotify.com/artist/25SUuR1e32ukcdYldmAyp5"
         }
       ],
-      "duration_ms": 210454,
-      "name": "Lente",
-      "url": "https://open.spotify.com/track/5jHltqn7NAbz3g1IXDa99O"
+      "duration_ms": 182628,
+      "name": "Somersgeel",
+      "url": "https://open.spotify.com/track/0kfMeY4OLfae4dcUQ16unJ"
     },
     {
       "added_at": "2026-12-03 22:00:15",
@@ -155,6 +155,22 @@
       "duration_ms": 136045,
       "name": "Heupe",
       "url": "https://open.spotify.com/track/5UhybGE85NzDTmrXz1gcQ0"
+    },
+    {
+      "added_at": "2026-12-03 22:00:15",
+      "album": {
+        "name": "Lente",
+        "url": "https://open.spotify.com/album/7f26wQCrMVxkgPUxZooOzx"
+      },
+      "artists": [
+        {
+          "name": "Tasch\u00e9",
+          "url": "https://open.spotify.com/artist/0wRKymJElTHOM1zCZuGspN"
+        }
+      ],
+      "duration_ms": 210454,
+      "name": "Lente",
+      "url": "https://open.spotify.com/track/5jHltqn7NAbz3g1IXDa99O"
     },
     {
       "added_at": "2026-12-03 22:00:15",
@@ -1195,22 +1211,6 @@
       "duration_ms": 191562,
       "name": "Insecure Meisies",
       "url": "https://open.spotify.com/track/3DKD5cBeHWnLgXh60317vS"
-    },
-    {
-      "added_at": "2026-12-03 22:00:15",
-      "album": {
-        "name": "Memories Maak",
-        "url": "https://open.spotify.com/album/28qOth6mq7ANU4Pgrb5KK9"
-      },
-      "artists": [
-        {
-          "name": "Ariana Venus",
-          "url": "https://open.spotify.com/artist/2NxHVU4CsjrwS2MIA0dupe"
-        }
-      ],
-      "duration_ms": 216562,
-      "name": "Memories Maak",
-      "url": "https://open.spotify.com/track/3Iue15EbnjaD5dfgYCw7mf"
     },
     {
       "added_at": "2026-12-03 22:00:15",

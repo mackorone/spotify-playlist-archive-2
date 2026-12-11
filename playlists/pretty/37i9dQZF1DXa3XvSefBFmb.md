@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa3XvSefBFmb.md) - [plain]
 
 > Ouve estas extraordinárias artistas, como Chelsea Dinorath, e explora as músicas escolhidas pelos nossos editores.
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,612 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,613 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa3XvSefBFmb.md) - [plain]
 | 49 | [Estás Com Quem?](https://open.spotify.com/track/4aXxiSClwJLhIalFM3zeZM) | [Margarida Vasconcelos](https://open.spotify.com/artist/6R5cBF5xIxveaGIefYV2C9) | [Estás Com Quem?](https://open.spotify.com/album/3hqiTeFRz5uI6AZdRbQExe) | 2:59 |
 | 50 | [Renascer](https://open.spotify.com/track/6NPFYoThf0EO0odufxQJMa) | [Sandra Fidalgo](https://open.spotify.com/artist/2kIclod4gy37G6kfMlYUIx), [Mônica Salmaso](https://open.spotify.com/artist/6m9OlwfRBWVyiazPouhBGx) | [Renascer](https://open.spotify.com/album/5pf8ACxjInOvi1wMpcGF9I) | 3:20 |
 
-Snapshot ID: `AAAAALbZTAvRXUCTEiwy/2e6Bd1gsdCT`
+Snapshot ID: `AAAAAKyzKJu/Vvg48hH9JAWEu/mp4XvW`

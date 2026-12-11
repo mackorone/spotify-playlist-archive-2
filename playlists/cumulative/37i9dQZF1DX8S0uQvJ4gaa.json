@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-05-26",
-  "description": "Break them in, wear them out. Cover: The Jack Wharff Band",
+  "description": "Join Spotify and St. Jude in the fight against childhood cancer at MusicGives.org \u2764\ufe0f Cover: Avery Anna",
   "name": "New Boots",
   "tracks": [
     {
@@ -22360,7 +22360,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 241253,
       "name": "Heartstrings",
       "url": "https://open.spotify.com/track/5yzRGVeirNYC24dYkT3Yjq"
@@ -28929,6 +28929,28 @@
     },
     {
       "album": {
+        "name": "January",
+        "url": "https://open.spotify.com/album/1Ht2MxZhdX7DDprkwTuTsS"
+      },
+      "artists": [
+        {
+          "name": "Slater Nalley",
+          "url": "https://open.spotify.com/artist/6SfwiYuAPofYYNOjfj8Nxz"
+        },
+        {
+          "name": "The Castellows",
+          "url": "https://open.spotify.com/artist/18RWefCHpRm4ccmNgKSHvG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228204,
+      "name": "January",
+      "url": "https://open.spotify.com/track/6m1lOFUOadqEgmFNlwNfA1"
+    },
+    {
+      "album": {
         "name": "Jealous of Myself",
         "url": "https://open.spotify.com/album/4qTbDUZJukcxWaf120N5i2"
       },
@@ -33425,6 +33447,28 @@
     },
     {
       "album": {
+        "name": "Made You Cry",
+        "url": "https://open.spotify.com/album/2a4TIlmqiUyXTV5D1T5cFF"
+      },
+      "artists": [
+        {
+          "name": "Charles Wesley Godwin",
+          "url": "https://open.spotify.com/artist/2ErsJAz6qJ5cqjoVAvfvaC"
+        },
+        {
+          "name": "Bebe Stockwell",
+          "url": "https://open.spotify.com/artist/2KPSR6XA83w8XYrwWekhA9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221032,
+      "name": "Made You Cry (feat. Bebe Stockwell)",
+      "url": "https://open.spotify.com/track/50H938wW4ngRykPuacsj7I"
+    },
+    {
+      "album": {
         "name": "Made You Look",
         "url": "https://open.spotify.com/album/5jz9JF2g8WpsGqfc36R48A"
       },
@@ -33692,7 +33736,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 212333,
       "name": "Make Trouble",
       "url": "https://open.spotify.com/track/6l8JlOPCBGKWJs3XOs44u0"
@@ -37521,6 +37565,24 @@
     },
     {
       "album": {
+        "name": "Never Said Goodbye",
+        "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht"
+      },
+      "artists": [
+        {
+          "name": "Kameron Marlowe",
+          "url": "https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199266,
+      "name": "Never Said Goodbye",
+      "url": "https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w"
+    },
+    {
+      "album": {
         "name": "Never Say Never (with Lainey Wilson)",
         "url": "https://open.spotify.com/album/1aW42KGi7ll4z6ALSwfv70"
       },
@@ -38240,7 +38302,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158859,
       "name": "No Smoking",
       "url": "https://open.spotify.com/track/4D2TmDPD7eUKCaDM1eENM3"
@@ -41810,6 +41872,24 @@
       "duration_ms": 144173,
       "name": "Pray All The Way Home",
       "url": "https://open.spotify.com/track/7mhe8marcC1uyu17L5oxyF"
+    },
+    {
+      "album": {
+        "name": "Prayers",
+        "url": "https://open.spotify.com/album/35FrcN2eNmCpszpS1HTkQq"
+      },
+      "artists": [
+        {
+          "name": "Bayker Blankenship",
+          "url": "https://open.spotify.com/artist/1iP8yKbscxGv4Yzysz7XLr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158582,
+      "name": "Prayers",
+      "url": "https://open.spotify.com/track/7h7ZMq4oXBx0Qiuu834aQ3"
     },
     {
       "album": {
@@ -58800,7 +58880,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184186,
       "name": "Who Gets to Be Happy",
       "url": "https://open.spotify.com/track/1aCqudF5zYMTnOpQcL0KR0"

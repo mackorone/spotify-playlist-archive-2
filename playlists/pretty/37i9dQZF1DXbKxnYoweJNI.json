@@ -1,13 +1,49 @@
 {
-  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5275\u4f5c\u5c31\u662f\u97f3\u6a02\u81ea\u4e3b\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: \u4e94\u6708\u5929 \u963f\u4fe1",
-  "num_followers": 62380,
-  "original_name": "\u5531\u4f5c\u6700\u524d\u7dda",
+  "description": "\u7121\u8ad6\u98a8\u683c\u6c23\u5473\u5ee0\u724c\u51fa\u8eab\uff0c\u5531\u4f5c\u8868\u73fe\u6e05\u6e05\u695a\u695a\uff01Cover: \u5e15\u5d0e\u62c9PACHILA",
+  "num_followers": 62381,
+  "original_name": "\u8072\u6027\u4e0d\u7f88",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAOS1TpJLba/0dYLYpvfVCB5VwX9e",
+  "snapshot_id": "AAAAAIHjn0vcGpENGny3owrI1NDp8L0a",
   "tracks": [
+    {
+      "added_at": "2026-12-11 08:00:23",
+      "album": {
+        "name": "\u8207\u4f60\u540c\u5728",
+        "url": "https://open.spotify.com/album/0735lfx1NwH5IokWmohvkF"
+      },
+      "artists": [
+        {
+          "name": "\u5e15\u5d0e\u62c9PACHILA",
+          "url": "https://open.spotify.com/artist/5nXlEFPq9PX2TJjNA6ZgbW"
+        }
+      ],
+      "duration_ms": 189405,
+      "name": "F419",
+      "url": "https://open.spotify.com/track/3yguT077toiVx3W4CKZvIV"
+    },
+    {
+      "added_at": "2026-12-04 08:00:22",
+      "album": {
+        "name": "All I Need Is Your Love",
+        "url": "https://open.spotify.com/album/6bLmjC723Ho8GPRg6QZVFY"
+      },
+      "artists": [
+        {
+          "name": "GX (\u9f13\u9f13 \u5442\u601d\u7def\u3001\u856d\u79c9\u6cbb)",
+          "url": "https://open.spotify.com/artist/288ePKcM3N0VLXFIGuv4LV"
+        },
+        {
+          "name": "Tilly Birds",
+          "url": "https://open.spotify.com/artist/4esoPgrgPKbWa6gwU8EGmH"
+        }
+      ],
+      "duration_ms": 179203,
+      "name": "All I Need Is Your Love",
+      "url": "https://open.spotify.com/track/11kXCqe1JJzDtExxxEEyl1"
+    },
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
@@ -43,22 +79,34 @@
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
-        "name": "All I Need Is Your Love",
-        "url": "https://open.spotify.com/album/6bLmjC723Ho8GPRg6QZVFY"
+        "name": "\u7b49\u7121",
+        "url": "https://open.spotify.com/album/7Kp8xa4yzQ9g8tcWrx50Ro"
       },
       "artists": [
         {
-          "name": "GX (\u9f13\u9f13 \u5442\u601d\u7def\u3001\u856d\u79c9\u6cbb)",
-          "url": "https://open.spotify.com/artist/288ePKcM3N0VLXFIGuv4LV"
-        },
-        {
-          "name": "Tilly Birds",
-          "url": "https://open.spotify.com/artist/4esoPgrgPKbWa6gwU8EGmH"
+          "name": "Amazing Show",
+          "url": "https://open.spotify.com/artist/3n16EAnJtz6SZGx2zJssrI"
         }
       ],
-      "duration_ms": 179203,
-      "name": "All I Need Is Your Love",
-      "url": "https://open.spotify.com/track/11kXCqe1JJzDtExxxEEyl1"
+      "duration_ms": 213119,
+      "name": "\u5927\u706b\u8eca",
+      "url": "https://open.spotify.com/track/1QmXzS0C1HGwXManvC6EzB"
+    },
+    {
+      "added_at": "2026-12-04 08:00:22",
+      "album": {
+        "name": "Rock Star 1 \u6f14\u5531\u6703\u7cbe\u9078\u5be6\u9304 (Live)",
+        "url": "https://open.spotify.com/album/6DRe9NIGQMS5WQtNh84EEp"
+      },
+      "artists": [
+        {
+          "name": "Wu Bai",
+          "url": "https://open.spotify.com/artist/5H8TJITZE1sPjVR2ACzXNS"
+        }
+      ],
+      "duration_ms": 289773,
+      "name": "\u5144\u5f1f",
+      "url": "https://open.spotify.com/track/2sxxSaTiEDZsM9SdABUJdo"
     },
     {
       "added_at": "2026-12-04 08:00:22",
@@ -91,70 +139,6 @@
       "duration_ms": 205750,
       "name": "\u62b1\u6b49\u6211\u4e0d\u662f\u90a3\u9ebc\u5b8c\u7f8e",
       "url": "https://open.spotify.com/track/3v2wCce3hy4twljuA7oBHj"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
-        "name": "Stars and Sunshine",
-        "url": "https://open.spotify.com/album/7oM0Xefh3tmPJOgH7soUVM"
-      },
-      "artists": [
-        {
-          "name": "BUTTER RIOT",
-          "url": "https://open.spotify.com/artist/25Y2nEOfYkJ8OCSHf36nuX"
-        }
-      ],
-      "duration_ms": 186418,
-      "name": "Stars and Sunshine",
-      "url": "https://open.spotify.com/track/0YfSZLqh9dCLk40dpo10nf"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
-        "name": "This is fine.",
-        "url": "https://open.spotify.com/album/7eDZnZsBpxAYHFptApNenM"
-      },
-      "artists": [
-        {
-          "name": "Destroyers",
-          "url": "https://open.spotify.com/artist/0n2SzMMLz0dcLCTFvKkxO7"
-        }
-      ],
-      "duration_ms": 147280,
-      "name": "I Got You",
-      "url": "https://open.spotify.com/track/5viCJwlCBpQMlW5h8KSZs3"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
-        "name": "\u7b49\u7121",
-        "url": "https://open.spotify.com/album/7Kp8xa4yzQ9g8tcWrx50Ro"
-      },
-      "artists": [
-        {
-          "name": "Amazing Show",
-          "url": "https://open.spotify.com/artist/3n16EAnJtz6SZGx2zJssrI"
-        }
-      ],
-      "duration_ms": 213119,
-      "name": "\u5927\u706b\u8eca",
-      "url": "https://open.spotify.com/track/1QmXzS0C1HGwXManvC6EzB"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
-        "name": "Rock Star 1 \u6f14\u5531\u6703\u7cbe\u9078\u5be6\u9304 (Live)",
-        "url": "https://open.spotify.com/album/6DRe9NIGQMS5WQtNh84EEp"
-      },
-      "artists": [
-        {
-          "name": "Wu Bai",
-          "url": "https://open.spotify.com/artist/5H8TJITZE1sPjVR2ACzXNS"
-        }
-      ],
-      "duration_ms": 289773,
-      "name": "\u5144\u5f1f",
-      "url": "https://open.spotify.com/track/2sxxSaTiEDZsM9SdABUJdo"
     },
     {
       "added_at": "2026-12-04 08:00:22",
@@ -223,6 +207,22 @@
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
+        "name": "Stars and Sunshine",
+        "url": "https://open.spotify.com/album/7oM0Xefh3tmPJOgH7soUVM"
+      },
+      "artists": [
+        {
+          "name": "BUTTER RIOT",
+          "url": "https://open.spotify.com/artist/25Y2nEOfYkJ8OCSHf36nuX"
+        }
+      ],
+      "duration_ms": 186418,
+      "name": "Stars and Sunshine",
+      "url": "https://open.spotify.com/track/0YfSZLqh9dCLk40dpo10nf"
+    },
+    {
+      "added_at": "2026-12-04 08:00:22",
+      "album": {
         "name": "\u505a\u4f19\u62da",
         "url": "https://open.spotify.com/album/66tL6rldCcYl4Rat46iDGV"
       },
@@ -255,6 +255,22 @@
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
+        "name": "This is fine.",
+        "url": "https://open.spotify.com/album/7eDZnZsBpxAYHFptApNenM"
+      },
+      "artists": [
+        {
+          "name": "Destroyers",
+          "url": "https://open.spotify.com/artist/0n2SzMMLz0dcLCTFvKkxO7"
+        }
+      ],
+      "duration_ms": 147280,
+      "name": "I Got You",
+      "url": "https://open.spotify.com/track/5viCJwlCBpQMlW5h8KSZs3"
+    },
+    {
+      "added_at": "2026-12-04 08:00:22",
+      "album": {
         "name": "\u5076\u723e",
         "url": "https://open.spotify.com/album/1Rk4FULqlsEemyPWb7gvSy"
       },
@@ -283,6 +299,38 @@
       "duration_ms": 240000,
       "name": "Rebirth",
       "url": "https://open.spotify.com/track/4H01BTePpg4ttAjnqj2ElL"
+    },
+    {
+      "added_at": "2026-12-11 08:00:23",
+      "album": {
+        "name": "again & a gain",
+        "url": "https://open.spotify.com/album/4Gw0TRIio81n2d5x09UEFN"
+      },
+      "artists": [
+        {
+          "name": "ZUMI",
+          "url": "https://open.spotify.com/artist/2Pm3gCRNSgOkuhBhwA6VRF"
+        }
+      ],
+      "duration_ms": 153600,
+      "name": "Ocean in your eyes",
+      "url": "https://open.spotify.com/track/2X3QOYCsy4W7BF8AuQTdxk"
+    },
+    {
+      "added_at": "2026-12-11 08:00:23",
+      "album": {
+        "name": "\u6d3b\u53d7\u7f6a",
+        "url": "https://open.spotify.com/album/3OOIhPwIOLjRwj9LX3tLWb"
+      },
+      "artists": [
+        {
+          "name": "BZARCO",
+          "url": "https://open.spotify.com/artist/1sepm0Y2MfJYFy4lArI1Wl"
+        }
+      ],
+      "duration_ms": 217915,
+      "name": "\u6d3b\u53d7\u7f6a",
+      "url": "https://open.spotify.com/track/0TxqYbSsaLCuiAYXMaAv7h"
     },
     {
       "added_at": "2026-12-04 08:00:22",
@@ -347,6 +395,26 @@
       "duration_ms": 132052,
       "name": "seoulcity",
       "url": "https://open.spotify.com/track/75y4WYVLXHJG0nhVNLSA3z"
+    },
+    {
+      "added_at": "2026-12-11 08:00:23",
+      "album": {
+        "name": "SOS",
+        "url": "https://open.spotify.com/album/5qAIca4TgOq4hgGqHLtxGA"
+      },
+      "artists": [
+        {
+          "name": "Jasmine Sokko",
+          "url": "https://open.spotify.com/artist/3risOBDAx6GGVaCcBuhswz"
+        },
+        {
+          "name": "Belle Sisoski",
+          "url": "https://open.spotify.com/artist/1bNd6DQP6ZstuJ2FsFQO6a"
+        }
+      ],
+      "duration_ms": 174539,
+      "name": "SOS",
+      "url": "https://open.spotify.com/track/6RqzxbvEm0p7fceiAr0JDH"
     },
     {
       "added_at": "2026-12-04 08:00:22",
@@ -551,26 +619,6 @@
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
-        "name": "Outta My Way",
-        "url": "https://open.spotify.com/album/4RE5Q8YYPCVACMJh68Go6N"
-      },
-      "artists": [
-        {
-          "name": "Sorry Youth",
-          "url": "https://open.spotify.com/artist/6c4IBMTcnFDhsKHXNSBBvp"
-        },
-        {
-          "name": "PEDRO",
-          "url": "https://open.spotify.com/artist/3lIKnWNb3Z1Q71eZszY3p0"
-        }
-      ],
-      "duration_ms": 247944,
-      "name": "Outta My Way",
-      "url": "https://open.spotify.com/track/2Rle8nZeL1JWheyeTCBkA3"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
         "name": "\u602a\u7269",
         "url": "https://open.spotify.com/album/4dbUEoSQDhLX0HXhPExSda"
       },
@@ -599,6 +647,22 @@
       "duration_ms": 223369,
       "name": "Leave Me Alone",
       "url": "https://open.spotify.com/track/3M8Ug4bbHuyEnM9BSmfAN6"
+    },
+    {
+      "added_at": "2026-12-11 08:00:23",
+      "album": {
+        "name": "Far Motor Luminescence",
+        "url": "https://open.spotify.com/album/0tRTJvW0i72fVWatAUaekd"
+      },
+      "artists": [
+        {
+          "name": "\u6211\u5922\u898b\u9577\u9838\u9e7f\u5c0d\u6211\u8aaa",
+          "url": "https://open.spotify.com/artist/5QfFcgiiDqsrl6CUPOYkvn"
+        }
+      ],
+      "duration_ms": 292875,
+      "name": "In My Mind",
+      "url": "https://open.spotify.com/track/6M1rdMgZjNNC1WfV0394Bu"
     },
     {
       "added_at": "2026-12-04 08:00:22",
@@ -703,38 +767,6 @@
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
-        "name": "Aray ko Salikaka",
-        "url": "https://open.spotify.com/album/40B63bA8qzo6lrmQ29rEjg"
-      },
-      "artists": [
-        {
-          "name": "Usay Panan",
-          "url": "https://open.spotify.com/artist/5m9BR9opWunqBhvL7j3Bg9"
-        }
-      ],
-      "duration_ms": 181224,
-      "name": "Aray ko Salikaka",
-      "url": "https://open.spotify.com/track/0InYOQQHeBIIMySjQJbxCv"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
-        "name": "Take 5",
-        "url": "https://open.spotify.com/album/6kCdu1k2RzrIYUtN6cYpKq"
-      },
-      "artists": [
-        {
-          "name": "Julia Wu",
-          "url": "https://open.spotify.com/artist/7pSH4sO2lXAxFKF6MkwORv"
-        }
-      ],
-      "duration_ms": 205001,
-      "name": "Take 5",
-      "url": "https://open.spotify.com/track/42Ad4zF3fCUgQz2bkQcX1W"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
         "name": "\u6c38\u6046\u5c11\u5e74\u5c11\u5973",
         "url": "https://open.spotify.com/album/5qfTuiKKQwMEnZvbyFyyrU"
       },
@@ -795,38 +827,6 @@
     {
       "added_at": "2026-12-04 08:00:22",
       "album": {
-        "name": "EXTACISE",
-        "url": "https://open.spotify.com/album/0COjDu2RWafmE6768aJIWn"
-      },
-      "artists": [
-        {
-          "name": "Kitsch",
-          "url": "https://open.spotify.com/artist/3za2PmbSurOcnCRMzxj31M"
-        }
-      ],
-      "duration_ms": 191818,
-      "name": "E\u592b\u4eba",
-      "url": "https://open.spotify.com/track/3gtAtfeojWasYuovQA6mkb"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
-        "name": "\u751f\u5b58\u5c08\u5bb6",
-        "url": "https://open.spotify.com/album/05yDYyQ81Wu46lI99Fcxve"
-      },
-      "artists": [
-        {
-          "name": "OBSESS",
-          "url": "https://open.spotify.com/artist/1CnX88uQKiTPRNeFInBey9"
-        }
-      ],
-      "duration_ms": 232000,
-      "name": "\u751f\u5b58\u5c08\u5bb6",
-      "url": "https://open.spotify.com/track/4uAMMY9P6M1i0P9o0PRzGT"
-    },
-    {
-      "added_at": "2026-12-04 08:00:22",
-      "album": {
         "name": "\u74e6\u5408",
         "url": "https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8"
       },
@@ -841,6 +841,6 @@
       "url": "https://open.spotify.com/track/54hpc7UxPBdpcsC7xFKEWB"
     }
   ],
-  "unique_name": "\u5531\u4f5c\u6700\u524d\u7dda",
+  "unique_name": "\u8072\u6027\u4e0d\u7f88",
   "url": "https://open.spotify.com/playlist/37i9dQZF1DXbKxnYoweJNI"
 }

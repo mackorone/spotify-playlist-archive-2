@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "\u03a4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae\u03c2 \u03c0\u03bf\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Akylas",
+  "description": "\u03a4\u03b1 \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b1 \u03c4\u03b7\u03c2 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae\u03c2 \u03c0\u03bf\u03c0 \u03c3\u03ba\u03b7\u03bd\u03ae\u03c2 \u03b1\u03c5\u03c4\u03ae \u03c4\u03b7 \u03c3\u03c4\u03b9\u03b3\u03bc\u03ae. \u0395\u03be\u03ce\u03c6\u03c5\u03bb\u03bb\u03bf: Elli Kokkinou",
   "name": "Greek Pop",
   "tracks": [
     {
@@ -542,6 +542,24 @@
       "duration_ms": 67419,
       "name": "An Apopse Figo - Night Rider Edit",
       "url": "https://open.spotify.com/track/72jtB2gdVoUhvSWrqfpP27"
+    },
+    {
+      "album": {
+        "name": "An De Theleis Mia",
+        "url": "https://open.spotify.com/album/1YEIk6LRqhc0xMWhKB6CQ9"
+      },
+      "artists": [
+        {
+          "name": "Giorgos Sabanis",
+          "url": "https://open.spotify.com/artist/6ZGwdAmu91r8mpA6SXodzd"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256868,
+      "name": "An De Theleis Mia",
+      "url": "https://open.spotify.com/track/6wKUMBZtMOkSHB92Ow2Att"
     },
     {
       "album": {
@@ -2119,6 +2137,28 @@
     },
     {
       "album": {
+        "name": "Ektos Apo Esena",
+        "url": "https://open.spotify.com/album/7Ilv1A5HhBMEkvSZGdaxY7"
+      },
+      "artists": [
+        {
+          "name": "Mariz",
+          "url": "https://open.spotify.com/artist/34YHmuvHC9zd9gkZ9FhJoB"
+        },
+        {
+          "name": "Evan Spikes",
+          "url": "https://open.spotify.com/artist/6p5qNRLXkVrmKVRPMaL6qP"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145932,
+      "name": "Ektos Apo Esena",
+      "url": "https://open.spotify.com/track/1WupJoCa213yQMbvZtwB2m"
+    },
+    {
+      "album": {
         "name": "Ela Ela",
         "url": "https://open.spotify.com/album/1vUeRdWJUti83IytzQlExw"
       },
@@ -2296,6 +2336,28 @@
       "duration_ms": 138387,
       "name": "Esena Mono - Malik Remix",
       "url": "https://open.spotify.com/track/5KNLxa9luSww08keMA65T0"
+    },
+    {
+      "album": {
+        "name": "Eskimoos",
+        "url": "https://open.spotify.com/album/0GIjCzm8WdXIR5DUDSBwvk"
+      },
+      "artists": [
+        {
+          "name": "Elli Kokkinou",
+          "url": "https://open.spotify.com/artist/3dHMnH9LXTSuhfdcWfjnoc"
+        },
+        {
+          "name": "Foivos",
+          "url": "https://open.spotify.com/artist/3ppjSilJ2mCYvCq2iiU1Vn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218701,
+      "name": "Eskimoos",
+      "url": "https://open.spotify.com/track/5c7PUTXVxyF3pI2oq8Ev4i"
     },
     {
       "album": {
@@ -3546,7 +3608,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 176750,
       "name": "KALSON SKISMENA",
       "url": "https://open.spotify.com/track/5JF1lgvgGvO4XtOJrBEHOb"
@@ -3572,7 +3634,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151000,
       "name": "Kapou Allou",
       "url": "https://open.spotify.com/track/0ql9ryQ4mVeUkZgX1vPcU7"
@@ -3843,7 +3905,7 @@
     },
     {
       "album": {
-        "name": "Kragion",
+        "name": "Kragion (Non Stop)",
         "url": "https://open.spotify.com/album/654qyOBs4GUpjcbX6vC1U8"
       },
       "artists": [
@@ -3856,7 +3918,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 210000,
-      "name": "Kragion",
+      "name": "Kragion - Non Stop",
       "url": "https://open.spotify.com/track/3gU1uRuFRxwBjbeBXj9AnV"
     },
     {
@@ -4371,6 +4433,28 @@
     },
     {
       "album": {
+        "name": "CKND III: Millennium",
+        "url": "https://open.spotify.com/album/58ItNEvdZvCwnwUwo1kSEs"
+      },
+      "artists": [
+        {
+          "name": "Solmeister",
+          "url": "https://open.spotify.com/artist/24Dj1piBfpK6bL3WwIFq48"
+        },
+        {
+          "name": "_sunset",
+          "url": "https://open.spotify.com/artist/7wW1i3pFTsdxc7yqYAH2Vu"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300266,
+      "name": "Millennial Rhapsody",
+      "url": "https://open.spotify.com/track/1Swb3wyQljTeVwnnYxKo0x"
+    },
+    {
+      "album": {
         "name": "Misi Kardia",
         "url": "https://open.spotify.com/album/27vjoREultOZefvf0GwvHD"
       },
@@ -4412,6 +4496,28 @@
       "duration_ms": 174857,
       "name": "Moiraia Sxesi",
       "url": "https://open.spotify.com/track/6EVzux5bgLYbYQX5ge4vIO"
+    },
+    {
+      "album": {
+        "name": "Mona Zyga",
+        "url": "https://open.spotify.com/album/7f36ILToXOtfa9FroSYIHc"
+      },
+      "artists": [
+        {
+          "name": "Ivi Adamou",
+          "url": "https://open.spotify.com/artist/2arQ0lfcNGLrJOHoJksWOw"
+        },
+        {
+          "name": "Stavento",
+          "url": "https://open.spotify.com/artist/43LNzVQi3AUDm6NGSlg4BK"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183750,
+      "name": "Mona Zyga",
+      "url": "https://open.spotify.com/track/2BKianLXOG9WSuPQ5Mm2Wc"
     },
     {
       "album": {
@@ -6062,7 +6168,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 145920,
       "name": "Supernova",
       "url": "https://open.spotify.com/track/5Ckz17CNg3qUMWEXy3QWdC"
@@ -6388,7 +6494,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 175747,
       "name": "Ti Thelo Ego Me Sena",
       "url": "https://open.spotify.com/track/7gLT8aVOkQkXQk2yTkZzhF"
@@ -6814,7 +6920,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 140274,
       "name": "Tulum",
       "url": "https://open.spotify.com/track/3DsJyeULgdBuBYGqw6AIhn"

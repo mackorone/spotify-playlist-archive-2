@@ -1,12 +1,12 @@
 {
   "description": "Get cozy and relax to these laid-back festive sounds.",
-  "num_followers": 145200,
+  "num_followers": 145226,
   "original_name": "Easy Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFzyJ2ifNSFCY0u214LO0Ewyuo0V",
+  "snapshot_id": "AAAAABOBKnVTWsi4lQaofmq+w7De4hAX",
   "tracks": [
     {
       "added_at": "2025-12-22 16:18:07",
@@ -623,22 +623,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Home Alone, Too",
-        "url": "https://open.spotify.com/album/4y57bVmY8Jj0BK0RxcLRXb"
-      },
-      "artists": [
-        {
-          "name": "The Staves",
-          "url": "https://open.spotify.com/artist/5G49Sq5mMzAkGL4ZP6eVPY"
-        }
-      ],
-      "duration_ms": 240233,
-      "name": "Home Alone, Too",
-      "url": "https://open.spotify.com/track/0DspUQUTwLtKeUO3Bb7LKK"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "This Christmas Day",
         "url": "https://open.spotify.com/album/5FVQjSLBVMdWaZYD4vf3gS"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 225040,
       "name": "This Christmas Day",
       "url": "https://open.spotify.com/track/4MVu2AqiA4eiZGoLZLwF8t"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "Home Alone, Too",
+        "url": "https://open.spotify.com/album/4y57bVmY8Jj0BK0RxcLRXb"
+      },
+      "artists": [
+        {
+          "name": "The Staves",
+          "url": "https://open.spotify.com/artist/5G49Sq5mMzAkGL4ZP6eVPY"
+        }
+      ],
+      "duration_ms": 240233,
+      "name": "Home Alone, Too",
+      "url": "https://open.spotify.com/track/0DspUQUTwLtKeUO3Bb7LKK"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -719,22 +719,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Winter Song",
-        "url": "https://open.spotify.com/album/7obocQT5bd9ObWl2GiMrBT"
-      },
-      "artists": [
-        {
-          "name": "Sam Fender",
-          "url": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
-        }
-      ],
-      "duration_ms": 254437,
-      "name": "Winter Song",
-      "url": "https://open.spotify.com/track/6bVIzKJOhSTD2Pw1cbLhBr"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "The Collection",
         "url": "https://open.spotify.com/album/7cembgX5mpEafu9m36iw6G"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 250826,
       "name": "A Winter's Tale",
       "url": "https://open.spotify.com/track/0KIxURk1JUhsf0UC7OgTbA"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "Winter Song",
+        "url": "https://open.spotify.com/album/7obocQT5bd9ObWl2GiMrBT"
+      },
+      "artists": [
+        {
+          "name": "Sam Fender",
+          "url": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
+        }
+      ],
+      "duration_ms": 254437,
+      "name": "Winter Song",
+      "url": "https://open.spotify.com/track/6bVIzKJOhSTD2Pw1cbLhBr"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -1019,22 +1019,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Last December (Mountain Music version)",
-        "url": "https://open.spotify.com/album/3iTxeyS0edd2PsD0hruWZi"
-      },
-      "artists": [
-        {
-          "name": "Nina Nesbitt",
-          "url": "https://open.spotify.com/artist/7AzjETXRUKNRSJHMW9GIqd"
-        }
-      ],
-      "duration_ms": 335555,
-      "name": "Last December (Mountain Music version)",
-      "url": "https://open.spotify.com/track/0tdpnqesuLkETArM451kAP"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "2000 Miles",
         "url": "https://open.spotify.com/album/1jSTa8MOmxE82tnRgyptV4"
       },
@@ -1047,6 +1031,22 @@
       "duration_ms": 166801,
       "name": "2000 Miles",
       "url": "https://open.spotify.com/track/2wFwLE6yefjVZzUQSGGKM1"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "Last December (Mountain Music version)",
+        "url": "https://open.spotify.com/album/3iTxeyS0edd2PsD0hruWZi"
+      },
+      "artists": [
+        {
+          "name": "Nina Nesbitt",
+          "url": "https://open.spotify.com/artist/7AzjETXRUKNRSJHMW9GIqd"
+        }
+      ],
+      "duration_ms": 335555,
+      "name": "Last December (Mountain Music version)",
+      "url": "https://open.spotify.com/track/0tdpnqesuLkETArM451kAP"
     },
     {
       "added_at": "2025-12-22 16:18:07",
@@ -1131,22 +1131,6 @@
     {
       "added_at": "2025-12-22 16:18:07",
       "album": {
-        "name": "Day After Tomorrow",
-        "url": "https://open.spotify.com/album/0nLUl1qxZ1CTd1fRGUg0G4"
-      },
-      "artists": [
-        {
-          "name": "Phoebe Bridgers",
-          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
-        }
-      ],
-      "duration_ms": 221906,
-      "name": "Christmas Song",
-      "url": "https://open.spotify.com/track/2LZ1OMHCc5eFOmJh0RA3la"
-    },
-    {
-      "added_at": "2025-12-22 16:18:07",
-      "album": {
         "name": "Missing You",
         "url": "https://open.spotify.com/album/79UhVQyX9bJSasD8bGUw1f"
       },
@@ -1159,6 +1143,22 @@
       "duration_ms": 266922,
       "name": "Missing You",
       "url": "https://open.spotify.com/track/4OycJbuzBOCAl7SDH0U2MO"
+    },
+    {
+      "added_at": "2025-12-22 16:18:07",
+      "album": {
+        "name": "Day After Tomorrow",
+        "url": "https://open.spotify.com/album/0nLUl1qxZ1CTd1fRGUg0G4"
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "url": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+        }
+      ],
+      "duration_ms": 221906,
+      "name": "Christmas Song",
+      "url": "https://open.spotify.com/track/2LZ1OMHCc5eFOmJh0RA3la"
     },
     {
       "added_at": "2025-12-22 16:18:07",

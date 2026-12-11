@@ -1,13 +1,57 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1293,
+  "num_followers": 1294,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGXMJ+dYGDeZ8ykDJwyWJbhdMWGmED",
+  "snapshot_id": "AAAGZHlyAAFK8DR02o5IalAbCTRdiyZ3",
   "tracks": [
+    {
+      "added_at": "2026-12-11 14:05:52",
+      "album": {
+        "name": "the rack",
+        "url": "https://open.spotify.com/album/5iClJh2aMPQprlXwULy8xA"
+      },
+      "artists": [
+        {
+          "name": "sharkbarksss",
+          "url": "https://open.spotify.com/artist/7wrGMUFl9bK7T4st7GG1wS"
+        }
+      ],
+      "duration_ms": 130741,
+      "name": "the rack",
+      "url": "https://open.spotify.com/track/1xV0AHjOpF7IvrX09FsOyF"
+    },
+    {
+      "added_at": "2026-12-11 05:24:02",
+      "album": {
+        "name": "No Matter What (2025)",
+        "url": "https://open.spotify.com/album/5kuokGFStYashK9T9eFzAZ"
+      },
+      "artists": [
+        {
+          "name": "Vylet Pony",
+          "url": "https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j"
+        },
+        {
+          "name": "Feather",
+          "url": "https://open.spotify.com/artist/4oBxAkNjmwRxBLNV3pU7OD"
+        },
+        {
+          "name": "Namii",
+          "url": "https://open.spotify.com/artist/1tC9tzzTRbx0gDMaNmxUZ6"
+        },
+        {
+          "name": "NekoSnicker",
+          "url": "https://open.spotify.com/artist/0u5lrFG404zDUFTmcBmijo"
+        }
+      ],
+      "duration_ms": 213000,
+      "name": "No Matter What - 2025",
+      "url": "https://open.spotify.com/track/2nttEafE6enCe92fHAzB4l"
+    },
     {
       "added_at": "2026-12-08 23:06:32",
       "album": {

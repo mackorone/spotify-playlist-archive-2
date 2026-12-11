@@ -2,7 +2,7 @@
 
 ### [Hot Hits UK & Ireland](https://open.spotify.com/playlist/37i9dQZF1DWY4lFlS4Pnso)
 
-> The UK and Ireland's biggest playlist\. Cover: Kingfishr
+> The UK and Ireland's biggest playlist\. Cover: Don Toliver
 
 533 songs - 1 day 4 hr 26 min
 

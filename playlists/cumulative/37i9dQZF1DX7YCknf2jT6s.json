@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-01-01",
-  "description": "New jazz for open minds. Cover: Robert Glasper",
+  "description": "New jazz for open minds. Cover: Butcher Brown",
   "name": "State of Jazz",
   "tracks": [
     {
@@ -5193,6 +5193,24 @@
     },
     {
       "album": {
+        "name": "Black Lexus",
+        "url": "https://open.spotify.com/album/4qVsMCWIODfNFMHWMYjQXK"
+      },
+      "artists": [
+        {
+          "name": "Butcher Brown",
+          "url": "https://open.spotify.com/artist/2jQ6wRQ7yP1UrctodeuYQP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200443,
+      "name": "Black Lexus",
+      "url": "https://open.spotify.com/track/60K404bUWdLVUTvdEehKw7"
+    },
+    {
+      "album": {
         "name": "Jean Carne JID012",
         "url": "https://open.spotify.com/album/4LnwmwZBGpxR7pY55udol1"
       },
@@ -7858,7 +7876,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 185724,
       "name": "Chorinho Pra Ele",
       "url": "https://open.spotify.com/track/2N4sN4aolOMQqbMgcog1tj"
@@ -12153,6 +12171,24 @@
     },
     {
       "album": {
+        "name": "ELEFANT",
+        "url": "https://open.spotify.com/album/27fobpi9CACa1s27XLxcy1"
+      },
+      "artists": [
+        {
+          "name": "DARGZ",
+          "url": "https://open.spotify.com/artist/0AggcZhPMyJglaaruoxJpN"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136874,
+      "name": "ELEFANT",
+      "url": "https://open.spotify.com/track/6O7TabaPh5g6MQ6dEa9LrN"
+    },
+    {
+      "album": {
         "name": "Elegua",
         "url": "https://open.spotify.com/album/3ewE7SWKWZsinOOCMqrgLA"
       },
@@ -14000,7 +14036,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 412746,
       "name": "Flamenco Sketches",
       "url": "https://open.spotify.com/track/41h01PjIJlf7KlZcxsHcN0"
@@ -17495,6 +17531,32 @@
     },
     {
       "album": {
+        "name": "Household Gods",
+        "url": "https://open.spotify.com/album/3gUre6lwl7zsUNUMbfiMeV"
+      },
+      "artists": [
+        {
+          "name": "Ethan Iverson",
+          "url": "https://open.spotify.com/artist/1S4iuO3CO7qD8l4wTetMQH"
+        },
+        {
+          "name": "Buster Williams",
+          "url": "https://open.spotify.com/artist/0pSoLnWrkv4lvm0CBl526G"
+        },
+        {
+          "name": "Billy Hart",
+          "url": "https://open.spotify.com/artist/5DFipPOMNcZT3XMGx59s5I"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 334160,
+      "name": "Household Gods",
+      "url": "https://open.spotify.com/track/0kXlIqNY6fNuLlZwNEckQi"
+    },
+    {
+      "album": {
         "name": "How I Became a Madman",
         "url": "https://open.spotify.com/album/5EViAeAyM4Mry14Sb9u7Zw"
       },
@@ -17990,6 +18052,28 @@
       "duration_ms": 216774,
       "name": "I Just Want You",
       "url": "https://open.spotify.com/track/06LGJKqpFUcIGDtS5ITAU6"
+    },
+    {
+      "album": {
+        "name": "I Know You Know (Karriem Riggins Version)",
+        "url": "https://open.spotify.com/album/0nw7Gae66VW5CdQ5aOvKZf"
+      },
+      "artists": [
+        {
+          "name": "Esperanza Spalding",
+          "url": "https://open.spotify.com/artist/5bepW5vcdRzheNc0F8lHJ5"
+        },
+        {
+          "name": "Karriem Riggins",
+          "url": "https://open.spotify.com/artist/6e7BQ0gM6o8ecMXRZkXxlZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201778,
+      "name": "I Know You Know - Karriem Riggins Version",
+      "url": "https://open.spotify.com/track/2ne11Ag6tcX99FSq64AOCK"
     },
     {
       "album": {
@@ -25898,7 +25982,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 270906,
       "name": "Mount Analogue",
       "url": "https://open.spotify.com/track/0l9x68utG0aj2xZsXMPILT"
@@ -39728,7 +39812,7 @@
       ],
       "date_added": "2026-05-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 476360,
       "name": "The Heavens In Scarlet",
       "url": "https://open.spotify.com/track/6nPLUM3kANBVz1KIBcjlOs"

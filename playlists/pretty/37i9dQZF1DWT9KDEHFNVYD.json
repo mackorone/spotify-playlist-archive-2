@@ -1,12 +1,12 @@
 {
   "description": "Endless miles of Krautrock, Motorik Beats, Kosmische Musik, and all infinite deviations. CAN on cover.",
-  "num_followers": 17547,
+  "num_followers": 17546,
   "original_name": "Krautrock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPYWB0fuyhPPO1ooGjStClQeh9sS",
+  "snapshot_id": "AAAAABh36SOAqMm4ph24H+Ubxm4aBAtk",
   "tracks": [
     {
       "added_at": "2021-07-30 14:56:06",
@@ -1245,6 +1245,22 @@
       "url": "https://open.spotify.com/track/1k0bcubiJMGPcHL7d4vmLc"
     },
     {
+      "added_at": "2023-01-25 02:05:47",
+      "album": {
+        "name": "Nieve Afuera",
+        "url": "https://open.spotify.com/album/3McBi4ulUbSELV3e3S3JQo"
+      },
+      "artists": [
+        {
+          "name": "Aliage",
+          "url": "https://open.spotify.com/artist/2rsoCjZsneCZ25MC2os3Dt"
+        }
+      ],
+      "duration_ms": 277845,
+      "name": "Nieve Afuera",
+      "url": "https://open.spotify.com/track/2uODWJ6wW0PKoJVVfcY2XQ"
+    },
+    {
       "added_at": "2021-07-30 14:56:06",
       "album": {
         "name": "Wunderbar",
@@ -1295,22 +1311,6 @@
       "duration_ms": 223066,
       "name": "Magic Kraut",
       "url": "https://open.spotify.com/track/42npfZAXXYEQYkstf3KnWk"
-    },
-    {
-      "added_at": "2023-01-25 02:05:47",
-      "album": {
-        "name": "Nieve Afuera",
-        "url": "https://open.spotify.com/album/3McBi4ulUbSELV3e3S3JQo"
-      },
-      "artists": [
-        {
-          "name": "Aliage",
-          "url": "https://open.spotify.com/artist/2rsoCjZsneCZ25MC2os3Dt"
-        }
-      ],
-      "duration_ms": 277845,
-      "name": "Nieve Afuera",
-      "url": "https://open.spotify.com/track/2uODWJ6wW0PKoJVVfcY2XQ"
     },
     {
       "added_at": "2021-07-30 14:56:06",

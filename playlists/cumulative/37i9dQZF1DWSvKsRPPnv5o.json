@@ -4060,7 +4060,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155460,
       "name": "Better Decisions",
       "url": "https://open.spotify.com/track/77ygXE90XoyZSWgIb8CokQ"
@@ -12419,6 +12419,24 @@
     },
     {
       "album": {
+        "name": "For The Night",
+        "url": "https://open.spotify.com/album/3Exth3DFMOUUvlVrQoUdnE"
+      },
+      "artists": [
+        {
+          "name": "Compton Av",
+          "url": "https://open.spotify.com/artist/4ifWa8uYjvbxB4ouf9XbW5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142268,
+      "name": "For The Night",
+      "url": "https://open.spotify.com/track/65yPDXMp4y10h03H8oplkn"
+    },
+    {
+      "album": {
         "name": "I AM SUMMER",
         "url": "https://open.spotify.com/album/1SxxyrLBJGDo5BZiIbr6Cg"
       },
@@ -14890,6 +14908,32 @@
       "duration_ms": 134478,
       "name": "Got It on Me",
       "url": "https://open.spotify.com/track/0yvu1rKHRw7r4zaW73P24K"
+    },
+    {
+      "album": {
+        "name": "A Morning Walk",
+        "url": "https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm"
+      },
+      "artists": [
+        {
+          "name": "Larry June",
+          "url": "https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl"
+        },
+        {
+          "name": "Jake One",
+          "url": "https://open.spotify.com/artist/3uKU7PMJ1n14NcZ131I6wd"
+        },
+        {
+          "name": "Monroe Flow",
+          "url": "https://open.spotify.com/artist/3k1r4MyxGh3oVE906HXt9s"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203933,
+      "name": "Got Me Singing",
+      "url": "https://open.spotify.com/track/2yknGupcGWT8OCEiF1j7Di"
     },
     {
       "album": {
@@ -17562,7 +17606,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 166224,
       "name": "Ice Pole",
       "url": "https://open.spotify.com/track/6njI3vWSaKUTvpvlysgFig"
@@ -19112,6 +19156,36 @@
       "duration_ms": 131160,
       "name": "King Of Ratchet",
       "url": "https://open.spotify.com/track/7Jx3dC5yNjgnJ8luFo3V3c"
+    },
+    {
+      "album": {
+        "name": "Kingpins Theory",
+        "url": "https://open.spotify.com/album/5gVWraEsvUXjAWStSuIstU"
+      },
+      "artists": [
+        {
+          "name": "Kurupt",
+          "url": "https://open.spotify.com/artist/6NyJIFHAePjHR1pFxwisqz"
+        },
+        {
+          "name": "Hus KingPin",
+          "url": "https://open.spotify.com/artist/4IBACd17ekILQx6xdtKxyI"
+        },
+        {
+          "name": "Rakim",
+          "url": "https://open.spotify.com/artist/3PyWEKLWI0vHPmoNrIX0QE"
+        },
+        {
+          "name": "Xzibit",
+          "url": "https://open.spotify.com/artist/4tujQJicOnuZRLiBFdp3Ou"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 298670,
+      "name": "Kingpins Theory",
+      "url": "https://open.spotify.com/track/0JiAn6K4rCO5OvMoFe6MG0"
     },
     {
       "album": {
@@ -38070,6 +38144,24 @@
       "duration_ms": 161808,
       "name": "White Papers",
       "url": "https://open.spotify.com/track/3FramRdzvBgTuF9W0CACwS"
+    },
+    {
+      "album": {
+        "name": "Who Are You",
+        "url": "https://open.spotify.com/album/2p5MB7XfH8vnit6RR7QZPn"
+      },
+      "artists": [
+        {
+          "name": "Ray Vaughn",
+          "url": "https://open.spotify.com/artist/4yYYCSCDUTypErQMZv5iSg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204943,
+      "name": "Who Are You",
+      "url": "https://open.spotify.com/track/38jnuYNajWJ2xvmanTxb3M"
     },
     {
       "album": {

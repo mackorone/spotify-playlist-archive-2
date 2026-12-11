@@ -747,6 +747,24 @@
     },
     {
       "album": {
+        "name": "Algo Que Sirva Como Luz",
+        "url": "https://open.spotify.com/album/6rLQAjWXwwRPeTJEFToIJh"
+      },
+      "artists": [
+        {
+          "name": "Viva Suecia",
+          "url": "https://open.spotify.com/artist/57s0ep3eNSg81D7ZxiuHbC"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233125,
+      "name": "Algo Que Sirva Como Luz",
+      "url": "https://open.spotify.com/track/6oAdCYQ6X8WV3pUAcjiXiV"
+    },
+    {
+      "album": {
         "name": "Alguien pa ti",
         "url": "https://open.spotify.com/album/5r3J7nLgMa9lX3xrX5vXGM"
       },
@@ -2002,7 +2020,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 176747,
       "name": "Cambiando mi forma de ser",
       "url": "https://open.spotify.com/track/6fV0FTy7LvAXDKjVvfijje"
@@ -2042,7 +2060,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 197266,
       "name": "Caminos habituales",
       "url": "https://open.spotify.com/track/1twpRMpEbfhVd5KUQPx9Z0"
@@ -3403,6 +3421,24 @@
     },
     {
       "album": {
+        "name": "De Butrones y Besos",
+        "url": "https://open.spotify.com/album/4fPHWDbK0MeYFhSk0g10zz"
+      },
+      "artists": [
+        {
+          "name": "Rupatrupa",
+          "url": "https://open.spotify.com/artist/4NMzrymQlZzpXs0LT3Arei"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 381999,
+      "name": "De Butrones y Besos",
+      "url": "https://open.spotify.com/track/2IZD1qNRhZbgJWMDuWjBT5"
+    },
+    {
+      "album": {
         "name": "A primera sangre",
         "url": "https://open.spotify.com/album/1aNwDBOJSEOILJ26OyN8t5"
       },
@@ -4052,6 +4088,24 @@
       "duration_ms": 285968,
       "name": "Dos clavos a mis alas - Versi\u00f3n Molinos",
       "url": "https://open.spotify.com/track/0iPW5ZPxZhqPk9K1Z8VAxk"
+    },
+    {
+      "album": {
+        "name": "Dos cruces",
+        "url": "https://open.spotify.com/album/77lPl7a7PG2zfcSWfxmANl"
+      },
+      "artists": [
+        {
+          "name": "Los Planetas",
+          "url": "https://open.spotify.com/artist/0N1TIXCk9Q9JbEPXQDclEL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182720,
+      "name": "Dos cruces",
+      "url": "https://open.spotify.com/track/2hrRwMxhfAc8ngczjHzjTN"
     },
     {
       "album": {
@@ -5971,6 +6025,28 @@
     },
     {
       "album": {
+        "name": "Eso que te Vuela la Cabeza",
+        "url": "https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr"
+      },
+      "artists": [
+        {
+          "name": "Amaral",
+          "url": "https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi"
+        },
+        {
+          "name": "Repion",
+          "url": "https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199510,
+      "name": "Eso que te Vuela la Cabeza",
+      "url": "https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz"
+    },
+    {
+      "album": {
         "name": "Tragas o Escupes",
         "url": "https://open.spotify.com/album/654eDsgy2UItWWpSOly0U7"
       },
@@ -6708,7 +6784,7 @@
       ],
       "date_added": "2024-10-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 252874,
       "name": "Gigante",
       "url": "https://open.spotify.com/track/2utHyBwLp3ONsYUkGoWoPw"
@@ -7375,6 +7451,28 @@
     },
     {
       "album": {
+        "name": "Irracional",
+        "url": "https://open.spotify.com/album/6WtlfkC8UAhSNIZFIw8DpN"
+      },
+      "artists": [
+        {
+          "name": "Bulo",
+          "url": "https://open.spotify.com/artist/0NhWrefsKunWHfuz7KkJ47"
+        },
+        {
+          "name": "Dani Mart\u00edn",
+          "url": "https://open.spotify.com/artist/3AIPhNgeF9S1Kyg9Yy3UQW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284098,
+      "name": "Irracional",
+      "url": "https://open.spotify.com/track/1jJ2at9Y5r3mjiVoFw0mWY"
+    },
+    {
+      "album": {
         "name": "Jaula de Oro",
         "url": "https://open.spotify.com/album/7o5gng8f0q586Laakp4Ilv"
       },
@@ -7686,7 +7784,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 190838,
       "name": "La Ciudad de Nadie",
       "url": "https://open.spotify.com/track/5Pv2siPCpm4c9W8p3EF0JR"
@@ -9083,6 +9181,24 @@
     },
     {
       "album": {
+        "name": "10 motivos para seguir cantando (Directo Gira 10\u00ba Aniversario)",
+        "url": "https://open.spotify.com/album/3hbpYrON33fpiEoSVrYX4r"
+      },
+      "artists": [
+        {
+          "name": "Arco",
+          "url": "https://open.spotify.com/artist/3HdW1zs4IHQSFa3gebmlGY"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216084,
+      "name": "Lo dif\u00edcil - Directo Gira 10 Aniversario",
+      "url": "https://open.spotify.com/track/3bbZJFYDldoVlXyvHuSw72"
+    },
+    {
+      "album": {
         "name": "Lo mejor de m\u00ed",
         "url": "https://open.spotify.com/album/05QC4Jnu9NwhesWYlvtamJ"
       },
@@ -9670,7 +9786,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 195054,
       "name": "Mala Prensa (Con M-Clan)",
       "url": "https://open.spotify.com/track/15wn8XLTP35SqoSRkGrxAa"
@@ -10288,7 +10404,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 248292,
       "name": "Memoria",
       "url": "https://open.spotify.com/track/10K0kDK6vrxIfaButo3K2s"
@@ -10632,7 +10748,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220706,
       "name": "MOSQUITO",
       "url": "https://open.spotify.com/track/1so0w64iWBDvUDqjinTXAl"
@@ -10726,7 +10842,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-16",
+      "date_removed": null,
       "duration_ms": 188893,
       "name": "Mundo imperfecto",
       "url": "https://open.spotify.com/track/7hlytak131AgmPYe8JsYws"
@@ -11874,7 +11990,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 278700,
       "name": "Once D\u00edas de Luna Llena",
       "url": "https://open.spotify.com/track/4vabTyuUJj7EclbKcOtzub"
@@ -12377,6 +12493,24 @@
     },
     {
       "album": {
+        "name": "Piel con piel",
+        "url": "https://open.spotify.com/album/2mkCX2Kx8jitVxNNjZathC"
+      },
+      "artists": [
+        {
+          "name": "Rulo y la contrabanda",
+          "url": "https://open.spotify.com/artist/0ewtf5KcA50GVkF6FBXOcs"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225509,
+      "name": "Piel con piel",
+      "url": "https://open.spotify.com/track/7JMo9NFn9bsoMQ70qUTjHi"
+    },
+    {
+      "album": {
         "name": "Rock en Espa\u00f1ol",
         "url": "https://open.spotify.com/album/0ynW2QsMEAOTnJKolbSWSV"
       },
@@ -12388,7 +12522,7 @@
       ],
       "date_added": "2022-05-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 173226,
       "name": "Pienso en Aquella Tarde",
       "url": "https://open.spotify.com/track/0O3pXUg9rgLYgBJcO91b37"
@@ -12670,7 +12804,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 205050,
       "name": "PROMESA ROTA",
       "url": "https://open.spotify.com/track/6u2ksFNvTztL9d6A1XDNRH"
@@ -13122,7 +13256,7 @@
       ],
       "date_added": "2022-05-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-06",
+      "date_removed": null,
       "duration_ms": 220626,
       "name": "Quiero tener tu presencia",
       "url": "https://open.spotify.com/track/4oTpt5F428jN5vlCs4o5Yr"
@@ -13314,7 +13448,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 250807,
       "name": "Relicario",
       "url": "https://open.spotify.com/track/0REvOionLxkTE4LDyZloMI"
@@ -13776,7 +13910,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 190013,
       "name": "Salta!!!",
       "url": "https://open.spotify.com/track/4lpA2O8BwukysKGtUyMVtn"
@@ -13906,7 +14040,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191426,
       "name": "Se\u00f1or Herrero",
       "url": "https://open.spotify.com/track/0TS2TkAsa3iFSoU5tp2SZc"
@@ -14457,6 +14591,32 @@
     },
     {
       "album": {
+        "name": "Soy Como Dios",
+        "url": "https://open.spotify.com/album/7sBu7mNWWutovbErFlBsvp"
+      },
+      "artists": [
+        {
+          "name": "Poncho K",
+          "url": "https://open.spotify.com/artist/4fi2id2V1djZTVkPBLwaUz"
+        },
+        {
+          "name": "Marea",
+          "url": "https://open.spotify.com/artist/5EBH204cwRkvAWknwTAjCQ"
+        },
+        {
+          "name": "Kutxi Romero",
+          "url": "https://open.spotify.com/artist/3nFnQg8Kav6UMFFjQ1dspY"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237096,
+      "name": "Soy Como Dios",
+      "url": "https://open.spotify.com/track/2fAq9b94zNFSkxvCEHx6YD"
+    },
+    {
+      "album": {
         "name": "Soy Famoso (Pero No Lo Sabes)",
         "url": "https://open.spotify.com/album/7q39uKSJfuUfIMC4cj43q1"
       },
@@ -14788,7 +14948,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210144,
       "name": "Te Entiendo",
       "url": "https://open.spotify.com/track/71ZJUlXLUZMhQX7s9dk8IU"
@@ -14958,7 +15118,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 238703,
       "name": "Terence Hill",
       "url": "https://open.spotify.com/track/7m0bjl5R7aqOrvSnNCmwvn"
@@ -16624,7 +16784,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 222458,
       "name": "Yo no era nadie",
       "url": "https://open.spotify.com/track/2KdWGLNkbAeNqTfLf45V5V"

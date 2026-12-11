@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-18",
-  "description": "aqu\u00ed est\u00e1 la nueva ola \ud83c\udf0a  Mugshot en cover ",
+  "description": "aqu\u00ed est\u00e1 la nueva ola \ud83c\udf0a  Sofish en cover ",
   "name": "neo m\u00e9xico ",
   "tracks": [
     {
@@ -1160,6 +1160,24 @@
       "duration_ms": 133421,
       "name": "Au",
       "url": "https://open.spotify.com/track/5KSaFynbMoGkXfCQ6Fbp3f"
+    },
+    {
+      "album": {
+        "name": "AURORA",
+        "url": "https://open.spotify.com/album/69hDMmOC2wZboWBjqy3B3M"
+      },
+      "artists": [
+        {
+          "name": "Angel Alvarado",
+          "url": "https://open.spotify.com/artist/1IWuVsOaKOUpNwXOSJmwLQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224778,
+      "name": "Aurora",
+      "url": "https://open.spotify.com/track/5X5N8m0pkFyloim5KC5tXP"
     },
     {
       "album": {
@@ -2882,10 +2900,32 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191943,
       "name": "Dame un besito",
       "url": "https://open.spotify.com/track/0aAuTTkAXh4n7Nux7GBetm"
+    },
+    {
+      "album": {
+        "name": "Dandelion (Femme Illustr\u00e9e Rework)",
+        "url": "https://open.spotify.com/album/5DYqBrdpX8pmXigS23dZnp"
+      },
+      "artists": [
+        {
+          "name": "New Constellations",
+          "url": "https://open.spotify.com/artist/5WF5jtgP0H31QTl5g4WxW9"
+        },
+        {
+          "name": "Sofish",
+          "url": "https://open.spotify.com/artist/2RDGc14pPXYlnN55kzJYeB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180598,
+      "name": "Dandelion - Femme Illustr\u00e9e Rework",
+      "url": "https://open.spotify.com/track/55NASKdmkb1Jd6oIuINVtg"
     },
     {
       "album": {
@@ -3414,6 +3454,28 @@
       "duration_ms": 127500,
       "name": "DizEN",
       "url": "https://open.spotify.com/track/1WG6o5c2OkYSchH4EoTH4v"
+    },
+    {
+      "album": {
+        "name": "DMORA!",
+        "url": "https://open.spotify.com/album/0aoaWpYhq7xLZ88FzfTRkW"
+      },
+      "artists": [
+        {
+          "name": "RON",
+          "url": "https://open.spotify.com/artist/2O8Zh7UIP0lZXq363KSN7c"
+        },
+        {
+          "name": "MAPACHE",
+          "url": "https://open.spotify.com/artist/6i5UJieLqXIrhN98saCMzG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143703,
+      "name": "DMORA!",
+      "url": "https://open.spotify.com/track/5weIxXIzy4t7QBa2yIJaHh"
     },
     {
       "album": {
@@ -5420,7 +5482,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 133787,
       "name": "I miss U tantoo",
       "url": "https://open.spotify.com/track/1TtPsWPJHv2vkA6vxzrkQo"
@@ -7842,7 +7904,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163500,
       "name": "modo avi\u00f3n",
       "url": "https://open.spotify.com/track/69pSiwDPhES4RkVIloawsj"

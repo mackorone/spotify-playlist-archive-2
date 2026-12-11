@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdhDukKQ88Cc.md) - [plain]
 
 > kun det nyeste danske rap øverst 👀  ICEKIID & Cizzo på cover!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 185,788 likes - 111 songs - 4 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 185,777 likes - 111 songs - 4 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -120,4 +120,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdhDukKQ88Cc.md) - [plain]
 | 110 | [Rammer Mig Ik'](https://open.spotify.com/track/63QZYodrrUlRIxQcuY7mhR) | [MANI](https://open.spotify.com/artist/1uQwp8AYTIontS6qgSiZYX), [Carmon](https://open.spotify.com/artist/4Bu9ocyPQWQRyk3kXDSNlv) | [Rammer Mig Ik'](https://open.spotify.com/album/0TMAEUPkKoCn3JqrrFTcvg) | 3:04 |
 | 111 | [Stresser ik](https://open.spotify.com/track/2XgnIqokLVOTlBDXebYBTI) | [LAY](https://open.spotify.com/artist/1n8Fd2279g0K5EPnxPc7J0) | [Stresser ik](https://open.spotify.com/album/1Q3gS6HIUL9THhgfeNXa8i) | 1:56 |
 
-Snapshot ID: `AAAAAPWSqoBE53Jl4gnrNNLK+v7XtkKZ`
+Snapshot ID: `AAAAAKk30fGGBVlDLtShQjO2iI5bYleX`

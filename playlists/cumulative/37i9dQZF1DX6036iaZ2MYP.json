@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-07-19",
-  "description": "Tracks popping off in the Afro scene. Cover: Lil Kesh",
+  "description": "Tracks popping off in the Afro scene. Cover: Blaqbonez",
   "name": "Afro Station",
   "tracks": [
     {
@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 158181,
       "name": "0pay",
       "url": "https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A"
@@ -1220,7 +1220,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 158372,
       "name": "Alov",
       "url": "https://open.spotify.com/track/2IcYyyyn0RbB36N5Pglgmd"
@@ -2226,6 +2226,28 @@
       "duration_ms": 184653,
       "name": "Aye Kan (Are You Coming Back?) [feat. Ayra Starr]",
       "url": "https://open.spotify.com/track/25jdAC3wA5yiwKkGD1n7t2"
+    },
+    {
+      "album": {
+        "name": "Ayo",
+        "url": "https://open.spotify.com/album/1F1a196FmPXI6z217DwCkZ"
+      },
+      "artists": [
+        {
+          "name": "Emma'a",
+          "url": "https://open.spotify.com/artist/45icwBBgjnEtg9ETR1Nipx"
+        },
+        {
+          "name": "L'Oiseau Rare",
+          "url": "https://open.spotify.com/artist/4IAlTRWiKoAqAQLgyupL0U"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139534,
+      "name": "Ayo",
+      "url": "https://open.spotify.com/track/0ElHIrzQirE6mK1uyxP6ae"
     },
     {
       "album": {
@@ -3808,7 +3830,7 @@
       ],
       "date_added": "2026-09-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 187441,
       "name": "Biberon",
       "url": "https://open.spotify.com/track/5R8Aq8FMvOpwYfJM7m2QJ2"
@@ -4240,6 +4262,24 @@
       "duration_ms": 107625,
       "name": "BLOQU\u00c9",
       "url": "https://open.spotify.com/track/3mhQMxC8kOuANTjHMBUnXZ"
+    },
+    {
+      "album": {
+        "name": "Bloqu\u00e9",
+        "url": "https://open.spotify.com/album/7eybhrUDaeqYWDAVZaHRy8"
+      },
+      "artists": [
+        {
+          "name": "Louzio",
+          "url": "https://open.spotify.com/artist/1RpZELzUnXRdGMTrKB72WU"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165837,
+      "name": "Bloqu\u00e9",
+      "url": "https://open.spotify.com/track/04zE0DSL680DpNO19FCRUD"
     },
     {
       "album": {
@@ -6799,6 +6839,24 @@
     },
     {
       "album": {
+        "name": "connection",
+        "url": "https://open.spotify.com/album/6yEB7ZcE2pMjoOlxtTHzuR"
+      },
+      "artists": [
+        {
+          "name": "PapaRaZzle",
+          "url": "https://open.spotify.com/artist/4hfjJtqZRM6khacMfYHwTL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158260,
+      "name": "connection",
+      "url": "https://open.spotify.com/track/2oudSMdj4RbEtQ2Wd5SPbz"
+    },
+    {
+      "album": {
         "name": "Constantly",
         "url": "https://open.spotify.com/album/6tqG51134jDxxuWMaEgn8O"
       },
@@ -6822,6 +6880,24 @@
       "duration_ms": 193567,
       "name": "Constantly",
       "url": "https://open.spotify.com/track/3MldGIMtPcupNBI4Dnxolr"
+    },
+    {
+      "album": {
+        "name": "Zaga, Vol. 1",
+        "url": "https://open.spotify.com/album/2URzPqH9jo90AWmsThsh5H"
+      },
+      "artists": [
+        {
+          "name": "Ya Levis",
+          "url": "https://open.spotify.com/artist/45oFvHE9QZYC1vn5pVCDlu"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152244,
+      "name": "Cons\u00e9quences",
+      "url": "https://open.spotify.com/track/5eKmAFp6B6Zw83qxSoIKS0"
     },
     {
       "album": {
@@ -9699,6 +9775,24 @@
     },
     {
       "album": {
+        "name": "Esprits",
+        "url": "https://open.spotify.com/album/4JoOshF1UavvrxRiTtrfhq"
+      },
+      "artists": [
+        {
+          "name": "Kurtys",
+          "url": "https://open.spotify.com/artist/732YXWHf1cGFf2CufOIHsU"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154838,
+      "name": "Esprits",
+      "url": "https://open.spotify.com/track/6Nz2CCURtjiC0CEwNbHZmv"
+    },
+    {
+      "album": {
         "name": "Etema",
         "url": "https://open.spotify.com/album/15QxdFuEEcoN0j1RtRYGPb"
       },
@@ -11197,6 +11291,24 @@
     },
     {
       "album": {
+        "name": "Fuck Up",
+        "url": "https://open.spotify.com/album/1s2lfiaIshtOpr1hixtbbJ"
+      },
+      "artists": [
+        {
+          "name": "Pa Salieu",
+          "url": "https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172989,
+      "name": "Fuck Up",
+      "url": "https://open.spotify.com/track/2fYbPbWNHFQSFNlTgKzj4Q"
+    },
+    {
+      "album": {
         "name": "Fuegopiano 1 : Pas ton b\u00e9b\u00e9",
         "url": "https://open.spotify.com/album/6UTvLhYhL3fVvxo7ePD6CL"
       },
@@ -11632,7 +11744,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179100,
       "name": "Girls Love to Party",
       "url": "https://open.spotify.com/track/3szWs7czmYSk6Ky6OTCIDH"
@@ -11796,7 +11908,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151266,
       "name": "Go Bad Girl",
       "url": "https://open.spotify.com/track/1dKY1wHQwfJvhjOXPlYxzD"
@@ -15472,7 +15584,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 115294,
       "name": "La Vie d\u2019un Nouchi",
       "url": "https://open.spotify.com/track/5ZsrlKQ563rORGgiySbnnP"
@@ -16209,6 +16321,32 @@
     },
     {
       "album": {
+        "name": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+        "url": "https://open.spotify.com/album/6ecQBe2kLkPzBgLeb4UBlW"
+      },
+      "artists": [
+        {
+          "name": "Tempoe",
+          "url": "https://open.spotify.com/artist/1X7glgDhqNq1qn0Qv9g3K4"
+        },
+        {
+          "name": "OMAH LAY",
+          "url": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
+        },
+        {
+          "name": "Victony",
+          "url": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165848,
+      "name": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+      "url": "https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ"
+    },
+    {
+      "album": {
         "name": "Loaded",
         "url": "https://open.spotify.com/album/1bz4MGZBxnYFjmCXf9lm0g"
       },
@@ -16592,7 +16730,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 127476,
       "name": "LOSE SLEEP",
       "url": "https://open.spotify.com/track/25oP7i8yQ0fu2gwMLiy9Fd"
@@ -18412,7 +18550,7 @@
       ],
       "date_added": "2026-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180000,
       "name": "Mokonzi",
       "url": "https://open.spotify.com/track/33ly2ow7uDQNZDsdAZ4vdJ"
@@ -19400,7 +19538,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 202758,
       "name": "Na Money",
       "url": "https://open.spotify.com/track/3t1pZTZDedrrHRbxlXeVA1"
@@ -23151,6 +23289,28 @@
     },
     {
       "album": {
+        "name": "PRESSURE $$$",
+        "url": "https://open.spotify.com/album/2Vld9Ljx03xCOaGxh5ndhE"
+      },
+      "artists": [
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+        },
+        {
+          "name": "JAE5",
+          "url": "https://open.spotify.com/artist/3NbqBIc16CNAe5nYSmHR3p"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189675,
+      "name": "PRESSURE $$$",
+      "url": "https://open.spotify.com/track/4O3Z7v8y4OF3Zsk54kUV4i"
+    },
+    {
+      "album": {
         "name": "Prettiest Problem",
         "url": "https://open.spotify.com/album/0HrZA9VzyAIBSyWhKDSJNm"
       },
@@ -25294,7 +25454,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147610,
       "name": "Skoskola",
       "url": "https://open.spotify.com/track/7wT93fcw6XSim76fnj5PBm"
@@ -26277,6 +26437,24 @@
     },
     {
       "album": {
+        "name": "Sugar Daddy",
+        "url": "https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl"
+      },
+      "artists": [
+        {
+          "name": "Mr Eazi",
+          "url": "https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141176,
+      "name": "Sugar Daddy",
+      "url": "https://open.spotify.com/track/6vikwtSo8Jz8yBfMVjXr69"
+    },
+    {
+      "album": {
         "name": "Sugarcane",
         "url": "https://open.spotify.com/album/4TBJjgBalFgE5fqiof8mWh"
       },
@@ -26822,6 +27000,28 @@
       "duration_ms": 157727,
       "name": "TEMPERATURE",
       "url": "https://open.spotify.com/track/4IorLTuFO12aXjTGAXVsM6"
+    },
+    {
+      "album": {
+        "name": "Temporiser",
+        "url": "https://open.spotify.com/album/51kyOiIJbYWUzugBU08e6q"
+      },
+      "artists": [
+        {
+          "name": "Lossa",
+          "url": "https://open.spotify.com/artist/5ZlyVrDhzKVvaZNj3b58fE"
+        },
+        {
+          "name": "THEODORT",
+          "url": "https://open.spotify.com/artist/6q87j1F6EtUxjlvkJNknFp"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175045,
+      "name": "Temporiser",
+      "url": "https://open.spotify.com/track/1I8DhxVYpjsMAlpRRpToJZ"
     },
     {
       "album": {
@@ -29013,6 +29213,28 @@
     },
     {
       "album": {
+        "name": "Week-end",
+        "url": "https://open.spotify.com/album/7u0t6yU5fKiQGCwEk7lHtx"
+      },
+      "artists": [
+        {
+          "name": "Paulo Chakal",
+          "url": "https://open.spotify.com/artist/0RmMqOdyj5lvgDY2GU2R8q"
+        },
+        {
+          "name": "Saszy Afroshii",
+          "url": "https://open.spotify.com/artist/3GCGKZBN2CYCrkyuXAIgHx"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146734,
+      "name": "Week-end",
+      "url": "https://open.spotify.com/track/5Rlw2V7CpUzuDQqnXwIqYe"
+    },
+    {
+      "album": {
         "name": "Weekend",
         "url": "https://open.spotify.com/album/0SF9gASNP6MBckLTkqkP8T"
       },
@@ -29058,7 +29280,7 @@
       ],
       "date_added": "2026-10-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 155840,
       "name": "What A Feeling",
       "url": "https://open.spotify.com/track/0zUzki4TULK7JUbWf2ILwV"
@@ -29684,7 +29906,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 192902,
       "name": "YOLO",
       "url": "https://open.spotify.com/track/2RbNzsg0AsfjHegj2ezkaw"

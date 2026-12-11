@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "M\u00fasica independente. A tua alternativa ao mainstream. Foto: TOTA",
+  "description": "M\u00fasica independente. A tua alternativa ao mainstream. Foto: \u00c3o",
   "name": "Cena Indie",
   "tracks": [
     {
@@ -226,7 +226,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 156218,
       "name": "A Cada Passo Que Dou",
       "url": "https://open.spotify.com/track/4lAMCFyVfuswxDCsU7lOza"
@@ -266,7 +266,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 331741,
       "name": "A Faca e o Queijo na M\u00e3o",
       "url": "https://open.spotify.com/track/52bGNZHx5W9wfVfhCn968A"
@@ -475,6 +475,24 @@
     },
     {
       "album": {
+        "name": "AI (Ao Vivo)",
+        "url": "https://open.spotify.com/album/4QKzdfv6Eh5OS0apsPYiZJ"
+      },
+      "artists": [
+        {
+          "name": "Cara de Espelho",
+          "url": "https://open.spotify.com/artist/7LsBb6YXqYf3UJvsjpRHxF"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169965,
+      "name": "AI (Ao Vivo)",
+      "url": "https://open.spotify.com/track/1KIjKG6hk8x2YXG3ktVqFm"
+    },
+    {
+      "album": {
         "name": "Ainda Bem",
         "url": "https://open.spotify.com/album/6dH3CWbsdLBANyDB0uFUJ4"
       },
@@ -598,6 +616,24 @@
       "duration_ms": 202626,
       "name": "All over me",
       "url": "https://open.spotify.com/track/4DHDIHlWldxXFqCugQCq8m"
+    },
+    {
+      "album": {
+        "name": "Allis-Ubbo",
+        "url": "https://open.spotify.com/album/7o7f3ldxpKfh3rdndSEvDs"
+      },
+      "artists": [
+        {
+          "name": "Rossana",
+          "url": "https://open.spotify.com/artist/372srPZ3LinDUNQlKetVFL"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 309500,
+      "name": "Allis-Ubbo",
+      "url": "https://open.spotify.com/track/42KkSnKXo6ZWSYIvcuqrNN"
     },
     {
       "album": {
@@ -1190,7 +1226,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 242853,
       "name": "beb\u00e9s e b\u00eabedos",
       "url": "https://open.spotify.com/track/6XUox5CmFkeC9x0tZkvceg"
@@ -2202,7 +2238,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 157647,
       "name": "CMG (REFLEXO)",
       "url": "https://open.spotify.com/track/38ASJnse7bVaN5lJHSk0O1"
@@ -2332,7 +2368,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210666,
       "name": "Como Seria",
       "url": "https://open.spotify.com/track/1jw3AsUVbznbDrazpN5Lr0"
@@ -2430,7 +2466,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 199285,
       "name": "Corta, Uma Palavra",
       "url": "https://open.spotify.com/track/3x62BE6StESp6x2MVGsBVc"
@@ -3348,7 +3384,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 191000,
       "name": "Elvis (feat. Brendan Yates)",
       "url": "https://open.spotify.com/track/3K9BQAQcMQRClXvuHsuuwO"
@@ -4194,6 +4230,24 @@
       "duration_ms": 267866,
       "name": "Goddess",
       "url": "https://open.spotify.com/track/4R3AU2pjv8ge2siX1fVbZs"
+    },
+    {
+      "album": {
+        "name": "Going Nowhere",
+        "url": "https://open.spotify.com/album/42rcpVnBBFKAwUFNs38oRO"
+      },
+      "artists": [
+        {
+          "name": "Babitha",
+          "url": "https://open.spotify.com/artist/2I2YUGgtWpuhyI1mUzom4y"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261540,
+      "name": "Going Nowhere",
+      "url": "https://open.spotify.com/track/4wTTx5fx6pJCsGreDGcw3H"
     },
     {
       "album": {
@@ -5466,6 +5520,24 @@
       "duration_ms": 237744,
       "name": "labour",
       "url": "https://open.spotify.com/track/2Ggr9IfS70wYQacW8nZKPG"
+    },
+    {
+      "album": {
+        "name": "Lagartinha",
+        "url": "https://open.spotify.com/album/77B795YfTfFU2gp5m17BSf"
+      },
+      "artists": [
+        {
+          "name": "\u00c3o",
+          "url": "https://open.spotify.com/artist/2FnhKB01CBc0KBjcTDDOod"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185744,
+      "name": "Lagartinha",
+      "url": "https://open.spotify.com/track/50vt8p6twquksQjWLY4Mw4"
     },
     {
       "album": {
@@ -8396,7 +8468,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 226552,
       "name": "Red 40",
       "url": "https://open.spotify.com/track/5gjO0SnTZWOoN0Q3A206o9"
@@ -8942,7 +9014,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 193646,
       "name": "Se A Cabe\u00e7a Anda Manca",
       "url": "https://open.spotify.com/track/6bzKtI6Ga1DrmWTEX45G50"
@@ -10225,6 +10297,32 @@
     },
     {
       "album": {
+        "name": "The Night's Coming (feat. Djo) [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "Djo",
+          "url": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258700,
+      "name": "The Night's Coming (feat. Djo) [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN"
+    },
+    {
+      "album": {
         "name": "The Old Law",
         "url": "https://open.spotify.com/album/0mLjKw7vC6pyyV1Fy2C8Na"
       },
@@ -11275,6 +11373,24 @@
     },
     {
       "album": {
+        "name": "Vida T\u00e3o Estranha",
+        "url": "https://open.spotify.com/album/7aVeZdh1mvYS7fos2TPduo"
+      },
+      "artists": [
+        {
+          "name": "Resistencia",
+          "url": "https://open.spotify.com/artist/4irQFOvJpHzEz71jyEpJ7I"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275600,
+      "name": "Vida T\u00e3o Estranha",
+      "url": "https://open.spotify.com/track/3NvZphyPKq6IV0k8uIAqaw"
+    },
+    {
+      "album": {
         "name": "virem-me ao contr\u00e1rio",
         "url": "https://open.spotify.com/album/0Ctamxdsfd8vBl9FtxXAKg"
       },
@@ -11384,6 +11500,24 @@
       "duration_ms": 236280,
       "name": "Vou p\u00f3 Baile",
       "url": "https://open.spotify.com/track/0tiAq775EGtjPT7ewMYPfi"
+    },
+    {
+      "album": {
+        "name": "Wake Up",
+        "url": "https://open.spotify.com/album/1zRn4gpNUsycfwxZwWaTOt"
+      },
+      "artists": [
+        {
+          "name": "Frankie Chavez",
+          "url": "https://open.spotify.com/artist/2SimumpNlpWFv6NTGRKDtE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251400,
+      "name": "Wake Up",
+      "url": "https://open.spotify.com/track/4yeQC0zROVuAEaZAY7xObb"
     },
     {
       "album": {

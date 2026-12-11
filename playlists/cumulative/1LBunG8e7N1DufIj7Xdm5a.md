@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,560 songs - 12 day 22 hr 58 min
+5,563 songs - 12 day 23 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2040,6 +2040,7 @@
 | [Golden Leaves](https://open.spotify.com/track/5yGudXRnJemdHQKuIksZM0) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Autumn Sweet Music](https://open.spotify.com/album/7s7aLLFz83nSCg8JQpFSrD) | 2:24 | 2025-06-09 |  |
 | [Golden Leaves \(another\)](https://open.spotify.com/track/7GWsscpXdIIPf5dvWge6vF) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Autumn Sweet Music](https://open.spotify.com/album/7s7aLLFz83nSCg8JQpFSrD) | 2:37 | 2025-09-18 |  |
 | [Golden Summer Wave](https://open.spotify.com/track/70GJMcoOV4yA1uJ5AVqaAS) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Golden Summer Wave](https://open.spotify.com/album/72swxV7f8P4hJNuCN1p9Ei) | 2:49 | 2026-04-30 |  |
+| [Golden Wings](https://open.spotify.com/track/6F2OzrhzV5yUniBxOL6GJj) | [Dark Shadow](https://open.spotify.com/artist/0u3gMOjFMW2GYVNlZjG09q) | [Golden Wings](https://open.spotify.com/album/1r85ab7mP8d7TQoGtbjyKb) | 5:39 | 2026-12-10 |  |
 | [Gone Wrong \- Original Mix](https://open.spotify.com/track/5MHhsB71E7mYrqyDcsYtCw) | [Vellkhan](https://open.spotify.com/artist/4IkkkRiHwKB0fnXWcFjLEp) | [A Tale of Regret EP](https://open.spotify.com/album/2sgPwOIBIEVwyiBsrccADL) | 3:52 | 2025-06-22 |  |
 | [Good For Nothing](https://open.spotify.com/track/2mKPXM9eDcyjApptMjz207) | [Her Outfit](https://open.spotify.com/artist/22wCM6AMmkAyI2pFUsdFRU) | [Good For Nothing](https://open.spotify.com/album/2tahU7aUA0wuyQRQ5ckf8q) | 4:52 | 2025-06-24 |  |
 | [Good Listening \(another\)](https://open.spotify.com/track/2FTfZXxZO3mAeMcERk8rBU) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Good Listening Music](https://open.spotify.com/album/5mpEQ45XDec4XcJyjDf5s8) | 2:42 | 2025-06-13 |  |
@@ -3657,6 +3658,7 @@
 | [People Crowd the Streets \(another\)](https://open.spotify.com/track/1LBm9fEq1hE8BDEpSylCav) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Super Super](https://open.spotify.com/album/6nCFTmz29k90pleVZVW3sW) | 2:20 | 2025-09-19 |  |
 | [People Gathered 'round the Fire](https://open.spotify.com/track/1RS4svIzaoMeBKQgOpI9TL) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Super Super](https://open.spotify.com/album/6nCFTmz29k90pleVZVW3sW) | 3:26 | 2025-09-19 |  |
 | [People Gathered 'round the Fire \(another\)](https://open.spotify.com/track/6MfWcDeNNDI1OWCEPH5BYo) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Super Super](https://open.spotify.com/album/6nCFTmz29k90pleVZVW3sW) | 3:19 | 2025-09-19 |  |
+| [People Like The Fools](https://open.spotify.com/track/4xvB5FhCHHIjw8a5cnBWSg) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9) | [People Like The Fools](https://open.spotify.com/album/3cPcEMRcmvdk9cIDoLUwxm) | 1:54 | 2026-12-11 |  |
 | [Peppermint Dreams](https://open.spotify.com/track/7ibiMrXnvQ8Wn0Z9VklwsF) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Music for Christmas 2024](https://open.spotify.com/album/2MwuASrFOvLC9vJ7MTc8Yw) | 2:07 | 2025-09-17 |  |
 | [Peppermint Dreams \(another\)](https://open.spotify.com/track/0HdJNoZjrPK5FfpNXu2Ahi) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Music for Christmas 2024](https://open.spotify.com/album/2MwuASrFOvLC9vJ7MTc8Yw) | 4:00 | 2025-09-17 |  |
 | [Per Amor Della Musica](https://open.spotify.com/track/1mo4kgONl8VYwV1L5GOvBS) | [Carducci](https://open.spotify.com/artist/2THb3si9v6rQ2uqBAp8ZMf) | [Le vie del Cercatore](https://open.spotify.com/album/2RprCD6Thm9yNUx86vWxeC) | 4:12 | 2025-06-15 |  |
@@ -5537,6 +5539,7 @@
 | [Рыжая девочка\-осень](https://open.spotify.com/track/4H7o6gTT8S1PoK5xsHAWCR) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Рыжая девочка\-осень](https://open.spotify.com/album/4K91LPYMgFjWnGBalCGnRO) | 2:23 | 2026-01-15 |  |
 | [Сказка, милая сказка](https://open.spotify.com/track/43bdnp7HlUWMWZRg6j0A4s) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Сказка, милая сказка](https://open.spotify.com/album/1hbYA2nWzZL8IgiqE9uVpv) | 4:31 | 2025-11-22 |  |
 | [Стихи усыпаны золой](https://open.spotify.com/track/5lKLESXe57MOnrruGp509e) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Стихи усыпаны золой](https://open.spotify.com/album/5R6LA8nzq4jZsMsWAK53TG) | 2:37 | 2025-07-01 |  |
+| [Ти і Стіч](https://open.spotify.com/track/3BxPuwajMsK8hpbzUKjEJP) | [SeAli](https://open.spotify.com/artist/4ZDbONS6qfJIdWwOss3zhq) | [Ти і Стіч](https://open.spotify.com/album/52OteUe0NjHQXCIKUeOplP) | 2:39 | 2026-12-11 |  |
 | [Хрипят моторы](https://open.spotify.com/track/2V9Vb562pyNLwQJiyGny55) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Космос](https://open.spotify.com/album/2jcE7I4Mqs4iGeY9PL3yRZ) | 4:00 | 2025-05-22 |  |
 | [Хрипят моторы](https://open.spotify.com/track/5CLiAHP2rO6hw51bcVlC3p) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Хрипят моторы](https://open.spotify.com/album/6LzimdsEpE5npBxe7xDm63) | 4:00 | 2025-09-30 |  |
 | [Чн](https://open.spotify.com/track/1k4hUObaHc5pCGD0ZvrhsC) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Чн](https://open.spotify.com/album/70f1wT4l5S7lN9wp2G9uJ0) | 3:10 | 2025-07-01 |  |

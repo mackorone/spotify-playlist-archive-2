@@ -1,12 +1,12 @@
 {
   "description": "Where nature and white noise meet.",
-  "num_followers": 901552,
+  "num_followers": 901521,
   "original_name": "Nature Noise",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD+dUmjaB/0Br5GLAD6jUo83K1Ax",
+  "snapshot_id": "AAAAALruCUDUW4VwDZtS1EqUMs+f1/h5",
   "tracks": [
     {
       "added_at": "2026-04-02 10:07:29",
@@ -395,22 +395,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Songbirds at Dawn",
-        "url": "https://open.spotify.com/album/6Lx76KJ6upyFHgFGgumCgq"
-      },
-      "artists": [
-        {
-          "name": "Brontology",
-          "url": "https://open.spotify.com/artist/2wV6tmD1aCH03G6uBqVOMp"
-        }
-      ],
-      "duration_ms": 169242,
-      "name": "Songbirds at Dawn",
-      "url": "https://open.spotify.com/track/6fdR2xhj9S7xZ46U8cw9H1"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Flying South (Nature)",
         "url": "https://open.spotify.com/album/1vhivmFoFcs1WRHLwWA70R"
       },
@@ -423,6 +407,22 @@
       "duration_ms": 180000,
       "name": "Flying South (Nature)",
       "url": "https://open.spotify.com/track/5j49xdRfVVXfrH0oi6UkKv"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Songbirds at Dawn",
+        "url": "https://open.spotify.com/album/6Lx76KJ6upyFHgFGgumCgq"
+      },
+      "artists": [
+        {
+          "name": "Brontology",
+          "url": "https://open.spotify.com/artist/2wV6tmD1aCH03G6uBqVOMp"
+        }
+      ],
+      "duration_ms": 169242,
+      "name": "Songbirds at Dawn",
+      "url": "https://open.spotify.com/track/6fdR2xhj9S7xZ46U8cw9H1"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -651,22 +651,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Emerald Meadows (Green Noise)",
-        "url": "https://open.spotify.com/album/3pTilGKTKB5Dmw0e86HxEO"
-      },
-      "artists": [
-        {
-          "name": "Inlet Noise",
-          "url": "https://open.spotify.com/artist/5dWOqC79FiRtKwb0FEQAvf"
-        }
-      ],
-      "duration_ms": 204000,
-      "name": "Enigmatic Calm - Green Noise",
-      "url": "https://open.spotify.com/track/6Cuk8wnlzCQgaTW0RLqRtg"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Rainforest Soundscapes",
         "url": "https://open.spotify.com/album/4eohimUm2km4KEQAMLNs2w"
       },
@@ -679,6 +663,22 @@
       "duration_ms": 162679,
       "name": "Rainforest",
       "url": "https://open.spotify.com/track/50wosj4pWpL1QHCB49mbSF"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Emerald Meadows (Green Noise)",
+        "url": "https://open.spotify.com/album/3pTilGKTKB5Dmw0e86HxEO"
+      },
+      "artists": [
+        {
+          "name": "Inlet Noise",
+          "url": "https://open.spotify.com/artist/5dWOqC79FiRtKwb0FEQAvf"
+        }
+      ],
+      "duration_ms": 204000,
+      "name": "Enigmatic Calm - Green Noise",
+      "url": "https://open.spotify.com/track/6Cuk8wnlzCQgaTW0RLqRtg"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -811,22 +811,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Nature's Peaceful Sounds",
-        "url": "https://open.spotify.com/album/3OmH5IoMCLOK4ehfVhc21y"
-      },
-      "artists": [
-        {
-          "name": "The Nature Soundscapes",
-          "url": "https://open.spotify.com/artist/02EkiP3hYgkSISBAS0nfjG"
-        }
-      ],
-      "duration_ms": 134000,
-      "name": "Peninsula Rain",
-      "url": "https://open.spotify.com/track/3I07DM1i1NtRP3F458yQgs"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Nighttime Waves",
         "url": "https://open.spotify.com/album/6Ya4idfkceVw1AmzjXeqeW"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 191600,
       "name": "Soothing Lake Waves",
       "url": "https://open.spotify.com/track/2FFkQBFoPY14EbwDijOOnG"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Nature's Peaceful Sounds",
+        "url": "https://open.spotify.com/album/3OmH5IoMCLOK4ehfVhc21y"
+      },
+      "artists": [
+        {
+          "name": "The Nature Soundscapes",
+          "url": "https://open.spotify.com/artist/02EkiP3hYgkSISBAS0nfjG"
+        }
+      ],
+      "duration_ms": 134000,
+      "name": "Peninsula Rain",
+      "url": "https://open.spotify.com/track/3I07DM1i1NtRP3F458yQgs"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -875,22 +875,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Serene Rain Soundscapes",
-        "url": "https://open.spotify.com/album/0o9THNf7bfyxQy5KwYMeMS"
-      },
-      "artists": [
-        {
-          "name": "Nature Field Recordings",
-          "url": "https://open.spotify.com/artist/3DTgZfug2RpZinxGiFR5FD"
-        }
-      ],
-      "duration_ms": 181000,
-      "name": "Lurok (Rain)",
-      "url": "https://open.spotify.com/track/208tRWGdIAIXY2OiPgKqdl"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Nature's Green Noise",
         "url": "https://open.spotify.com/album/2nsVqm029i0ZfJlYeTnqq6"
       },
@@ -903,6 +887,22 @@
       "duration_ms": 162596,
       "name": "A Moment Of Peace (Rainy Green Noise)",
       "url": "https://open.spotify.com/track/6fFR0PmP2feAJubtu2iG0s"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Serene Rain Soundscapes",
+        "url": "https://open.spotify.com/album/0o9THNf7bfyxQy5KwYMeMS"
+      },
+      "artists": [
+        {
+          "name": "Nature Field Recordings",
+          "url": "https://open.spotify.com/artist/3DTgZfug2RpZinxGiFR5FD"
+        }
+      ],
+      "duration_ms": 181000,
+      "name": "Lurok (Rain)",
+      "url": "https://open.spotify.com/track/208tRWGdIAIXY2OiPgKqdl"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1195,22 +1195,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Hawaiian Rainforest",
-        "url": "https://open.spotify.com/album/7pIUkWpdvBoW5iMipGnmy1"
-      },
-      "artists": [
-        {
-          "name": "The Earth Song",
-          "url": "https://open.spotify.com/artist/03MbnQnCTCSiRWUbmEgo2r"
-        }
-      ],
-      "duration_ms": 150883,
-      "name": "Relaxing Afternoon Rain",
-      "url": "https://open.spotify.com/track/6gfzHvzslUJYs1dVMMhyaF"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Rain Sounds Vol. 3",
         "url": "https://open.spotify.com/album/2abBIAGnbK4LEppbtAB3KL"
       },
@@ -1223,6 +1207,22 @@
       "duration_ms": 208619,
       "name": "Forest Rain",
       "url": "https://open.spotify.com/track/1gDhRTrbT942IknQqleVqB"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Hawaiian Rainforest",
+        "url": "https://open.spotify.com/album/7pIUkWpdvBoW5iMipGnmy1"
+      },
+      "artists": [
+        {
+          "name": "The Earth Song",
+          "url": "https://open.spotify.com/artist/03MbnQnCTCSiRWUbmEgo2r"
+        }
+      ],
+      "duration_ms": 150883,
+      "name": "Relaxing Afternoon Rain",
+      "url": "https://open.spotify.com/track/6gfzHvzslUJYs1dVMMhyaF"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1259,18 +1259,18 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Soothing Brown Noise",
-        "url": "https://open.spotify.com/album/1j4qliLzKjaHa5S1ITgTNb"
+        "name": "Hillside Song",
+        "url": "https://open.spotify.com/album/6u8FZgFYrABTL7zhC8Vk4E"
       },
       "artists": [
         {
-          "name": "Celestial Elements",
-          "url": "https://open.spotify.com/artist/4B3XxiV12KMgcJgh0uo9I4"
+          "name": "Brightlo",
+          "url": "https://open.spotify.com/artist/7LrJzvIirmst73Ic48s97g"
         }
       ],
-      "duration_ms": 194714,
-      "name": "Soothing Brown Noise",
-      "url": "https://open.spotify.com/track/1WAq3phixiSU6hoEcivZwn"
+      "duration_ms": 306366,
+      "name": "Hillside Song",
+      "url": "https://open.spotify.com/track/5jyg8WhfWLqLSp0dGwiMeY"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1291,18 +1291,18 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Hillside Song",
-        "url": "https://open.spotify.com/album/6u8FZgFYrABTL7zhC8Vk4E"
+        "name": "Soothing Brown Noise",
+        "url": "https://open.spotify.com/album/1j4qliLzKjaHa5S1ITgTNb"
       },
       "artists": [
         {
-          "name": "Brightlo",
-          "url": "https://open.spotify.com/artist/7LrJzvIirmst73Ic48s97g"
+          "name": "Celestial Elements",
+          "url": "https://open.spotify.com/artist/4B3XxiV12KMgcJgh0uo9I4"
         }
       ],
-      "duration_ms": 306366,
-      "name": "Hillside Song",
-      "url": "https://open.spotify.com/track/5jyg8WhfWLqLSp0dGwiMeY"
+      "duration_ms": 194714,
+      "name": "Soothing Brown Noise",
+      "url": "https://open.spotify.com/track/1WAq3phixiSU6hoEcivZwn"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1371,6 +1371,22 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
+        "name": "Blooming Rain",
+        "url": "https://open.spotify.com/album/4qJDj1Mapk2toRUsB7TT1O"
+      },
+      "artists": [
+        {
+          "name": "Wetlag",
+          "url": "https://open.spotify.com/artist/0waTOD6nCf62EnRAC2g5rS"
+        }
+      ],
+      "duration_ms": 135233,
+      "name": "Rain Falling On A Field",
+      "url": "https://open.spotify.com/track/7Ilr4n8plnhRaLS4qRswxh"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
         "name": "Sunday Night Waves",
         "url": "https://open.spotify.com/album/5Lu8V4pKtLpaS8Q6OwABjs"
       },
@@ -1415,22 +1431,6 @@
       "duration_ms": 142663,
       "name": "Sleep Well Rain",
       "url": "https://open.spotify.com/track/1uf2Q4KhwuhWJ7DFBDrGvZ"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
-        "name": "Blooming Rain",
-        "url": "https://open.spotify.com/album/4qJDj1Mapk2toRUsB7TT1O"
-      },
-      "artists": [
-        {
-          "name": "Wetlag",
-          "url": "https://open.spotify.com/artist/0waTOD6nCf62EnRAC2g5rS"
-        }
-      ],
-      "duration_ms": 135233,
-      "name": "Rain Falling On A Field",
-      "url": "https://open.spotify.com/track/7Ilr4n8plnhRaLS4qRswxh"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1515,22 +1515,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Gentle Waters",
-        "url": "https://open.spotify.com/album/2JDyyTD89nIEtUddaUuawD"
-      },
-      "artists": [
-        {
-          "name": "NatuREM",
-          "url": "https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99"
-        }
-      ],
-      "duration_ms": 136000,
-      "name": "Gentle Waters (Rain)",
-      "url": "https://open.spotify.com/track/5DKlfLW5p13tBiuetBLWNX"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Rain Sound Slumber",
         "url": "https://open.spotify.com/album/7ktz4HHOtMOR2g5IBUoxtS"
       },
@@ -1543,6 +1527,22 @@
       "duration_ms": 186000,
       "name": "Rain Sound Slumber",
       "url": "https://open.spotify.com/track/3LPc8JM5dHi7JyAm4I62t6"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Gentle Waters",
+        "url": "https://open.spotify.com/album/2JDyyTD89nIEtUddaUuawD"
+      },
+      "artists": [
+        {
+          "name": "NatuREM",
+          "url": "https://open.spotify.com/artist/03eX3RX46RbMeY7FA8xF99"
+        }
+      ],
+      "duration_ms": 136000,
+      "name": "Gentle Waters (Rain)",
+      "url": "https://open.spotify.com/track/5DKlfLW5p13tBiuetBLWNX"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1675,22 +1675,6 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Ocean HD Vol. 2",
-        "url": "https://open.spotify.com/album/43VltFaOtQmwos3qwZxJsU"
-      },
-      "artists": [
-        {
-          "name": "Worldwide Nature Studios",
-          "url": "https://open.spotify.com/artist/2SIcjOzNioSRtl2lQVEQyx"
-        }
-      ],
-      "duration_ms": 188374,
-      "name": "Morning By The Ocean",
-      "url": "https://open.spotify.com/track/42rgtZOk6UoK0T7K4DV2Ju"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
         "name": "Sleep Rain",
         "url": "https://open.spotify.com/album/3oRN8iIXisYNaL5p9qbgaV"
       },
@@ -1703,6 +1687,22 @@
       "duration_ms": 218500,
       "name": "Fall Asleep In The Rainforest",
       "url": "https://open.spotify.com/track/6laELth2IuDYyBx5hm4epM"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
+        "name": "Ocean HD Vol. 2",
+        "url": "https://open.spotify.com/album/43VltFaOtQmwos3qwZxJsU"
+      },
+      "artists": [
+        {
+          "name": "Worldwide Nature Studios",
+          "url": "https://open.spotify.com/artist/2SIcjOzNioSRtl2lQVEQyx"
+        }
+      ],
+      "duration_ms": 188374,
+      "name": "Morning By The Ocean",
+      "url": "https://open.spotify.com/track/42rgtZOk6UoK0T7K4DV2Ju"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1755,6 +1755,22 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
+        "name": "Emerald Equilibrium (Green Noise)",
+        "url": "https://open.spotify.com/album/34POhvSxWfrBsKXbIzdtYA"
+      },
+      "artists": [
+        {
+          "name": "Natsound",
+          "url": "https://open.spotify.com/artist/1GJH8huKOcDNdAdgwExXnw"
+        }
+      ],
+      "duration_ms": 164000,
+      "name": "Emerald Equilibrium - Green Noise",
+      "url": "https://open.spotify.com/track/7DdAxIRZq2r2oZ5LpGzS7g"
+    },
+    {
+      "added_at": "2026-04-02 10:07:29",
+      "album": {
         "name": "Rain Temperature",
         "url": "https://open.spotify.com/album/1u5TyUwxUZCDh7ioaiLFzS"
       },
@@ -1803,18 +1819,18 @@
     {
       "added_at": "2026-04-02 10:07:29",
       "album": {
-        "name": "Emerald Equilibrium (Green Noise)",
-        "url": "https://open.spotify.com/album/34POhvSxWfrBsKXbIzdtYA"
+        "name": "Chill Day by the River",
+        "url": "https://open.spotify.com/album/59E3mxZ1mPRpAPYONamokv"
       },
       "artists": [
         {
-          "name": "Natsound",
-          "url": "https://open.spotify.com/artist/1GJH8huKOcDNdAdgwExXnw"
+          "name": "Calming Water Sounds",
+          "url": "https://open.spotify.com/artist/5RT5ovF1ZR1z3lhqAtXMZp"
         }
       ],
-      "duration_ms": 164000,
-      "name": "Emerald Equilibrium - Green Noise",
-      "url": "https://open.spotify.com/track/7DdAxIRZq2r2oZ5LpGzS7g"
+      "duration_ms": 147586,
+      "name": "Beruhigender Bach",
+      "url": "https://open.spotify.com/track/4O2wSXouI7mosBQGx4tZ0N"
     },
     {
       "added_at": "2026-04-02 10:07:29",
@@ -1831,22 +1847,6 @@
       "duration_ms": 134741,
       "name": "The Windy Sea and the Magic Black Clow",
       "url": "https://open.spotify.com/track/0tFbty1a2beobzgmV5Cwlf"
-    },
-    {
-      "added_at": "2026-04-02 10:07:29",
-      "album": {
-        "name": "Chill Day by the River",
-        "url": "https://open.spotify.com/album/59E3mxZ1mPRpAPYONamokv"
-      },
-      "artists": [
-        {
-          "name": "Calming Water Sounds",
-          "url": "https://open.spotify.com/artist/5RT5ovF1ZR1z3lhqAtXMZp"
-        }
-      ],
-      "duration_ms": 147586,
-      "name": "Beruhigender Bach",
-      "url": "https://open.spotify.com/track/4O2wSXouI7mosBQGx4tZ0N"
     },
     {
       "added_at": "2026-04-02 10:07:29",

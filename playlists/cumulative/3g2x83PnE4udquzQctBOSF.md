@@ -4,7 +4,7 @@
 
 > 
 
-815 songs - 2 day 3 hr 23 min
+816 songs - 2 day 3 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -681,6 +681,7 @@
 | [Stop The Grains](https://open.spotify.com/track/6AoSReioPk372vr9EDshOn) | [Federico Ambrosi](https://open.spotify.com/artist/5Q9fyaoh5FFG2EtEJtsHK1) | [Welcome to Hell II](https://open.spotify.com/album/3CTcKWxnFO7AZtadH6rofz) | 2:31 | 2023-03-19 | 2023-04-10 |
 | [Stop Time](https://open.spotify.com/track/4ulSZ1XjQ9mKnybMF987AZ) | [Walker & Royce](https://open.spotify.com/artist/1lAwVq9MxNJkB0dEY6xNoV), [Glass Petals](https://open.spotify.com/artist/0O8f8ea4d3UvxzrJxkYIb0), [Elohim](https://open.spotify.com/artist/6wKxOKEA3K6R2UZ3COLXEY) | [Stop Time](https://open.spotify.com/album/2R0m33i4wSKTVCJAysYNT4) | 3:13 | 2023-07-30 | 2023-08-28 |
 | [Stretching Sideways](https://open.spotify.com/track/0t8eqT0CZlJswbYz59xqhy) | [Audio Horizon](https://open.spotify.com/artist/47qNLH4a0GEX5etLDPPCyz) | [Ethereal Escape: Dreamy & Atmospheric \(Vol\. 1\)](https://open.spotify.com/album/1ybO61ut249vWI2ti1CH3A) | 3:39 | 2026-03-22 | 2026-05-03 |
+| [STRIPPED](https://open.spotify.com/track/7rQYqwW7jWeUv691OZmd4Y) | [angiū](https://open.spotify.com/artist/2F3fmYRjAAp3mRIHYkLNwn) | [STRIPPED](https://open.spotify.com/album/5a6LMfGZ7Khjh3lC7AtpNM) | 3:14 | 2026-12-10 |  |
 | [Stronger](https://open.spotify.com/track/1gqRLGe1HWXqwaRw4NOMyp) | [BURNR](https://open.spotify.com/artist/7bi8ABpXgK2DpE5nRaWdZ5) | [Stronger](https://open.spotify.com/album/5IqP9C9cQdux5zJpGUOdPI) | 2:32 | 2023-04-09 | 2023-05-01 |
 | [Stuck In This Groove \- Radio Mix](https://open.spotify.com/track/28LUlmUub0GfnP294ELZZ6) | [Lumiere](https://open.spotify.com/artist/3Yty2Yiw88iHcVEyzZSWhj) | [Stuck In My Groove EP](https://open.spotify.com/album/6bLzCIiBkAnyRVjdlfZ5QS) | 2:57 | 2026-02-20 | 2026-02-23 |
 | [STUPID](https://open.spotify.com/track/3yW4OUmhCGjgj7hb11hMMP) | [Detlef](https://open.spotify.com/artist/5lZ8HC92jRDlyeq0vSxGeI) | [STUPID](https://open.spotify.com/album/3TeajY9TawyGrr0r3Gfvwg) | 5:27 | 2023-07-02 | 2023-07-31 |

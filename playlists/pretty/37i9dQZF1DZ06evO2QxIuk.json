@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 376811,
+  "num_followers": 376818,
   "original_name": "This Is Earth, Wind & Fire",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAABGvlo1Mc3vjZGeKYuqwEhZ",
+  "snapshot_id": "axiaAAAAAACsuML5p3KEGPQUPwJaxqCT",
   "tracks": [
     {
       "added_at": null,
@@ -215,8 +215,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Gratitude",
-        "url": "https://open.spotify.com/album/7AqOsJkpKZdkiap6CmIJ3Z"
+        "name": "All 'N All",
+        "url": "https://open.spotify.com/album/0w0eT42Gyq6G9yXB0RirWh"
       },
       "artists": [
         {
@@ -224,9 +224,9 @@
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
         }
       ],
-      "duration_ms": 206390,
-      "name": "Gratitude",
-      "url": "https://open.spotify.com/track/3u6RUwssIdqbeXSjU8bX8F"
+      "duration_ms": 262748,
+      "name": "Love's Holiday",
+      "url": "https://open.spotify.com/track/2Am4TMJcqfQtr79278nZjj"
     },
     {
       "added_at": null,
@@ -263,22 +263,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "All 'N All",
-        "url": "https://open.spotify.com/album/0w0eT42Gyq6G9yXB0RirWh"
-      },
-      "artists": [
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        }
-      ],
-      "duration_ms": 262748,
-      "name": "Love's Holiday",
-      "url": "https://open.spotify.com/track/2Am4TMJcqfQtr79278nZjj"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gratitude",
         "url": "https://open.spotify.com/album/7AqOsJkpKZdkiap6CmIJ3Z"
       },
@@ -288,9 +272,25 @@
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
         }
       ],
-      "duration_ms": 249983,
-      "name": "Can't Hide Love",
-      "url": "https://open.spotify.com/track/6hsQO3hz648zS7t2QyUpfz"
+      "duration_ms": 206390,
+      "name": "Gratitude",
+      "url": "https://open.spotify.com/track/3u6RUwssIdqbeXSjU8bX8F"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All 'N All",
+        "url": "https://open.spotify.com/album/0w0eT42Gyq6G9yXB0RirWh"
+      },
+      "artists": [
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 80760,
+      "name": "Beijo (Interlude)",
+      "url": "https://open.spotify.com/track/2RaN7kGPxuT3wvpdw9dyND"
     },
     {
       "added_at": null,
@@ -327,6 +327,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Gratitude",
+        "url": "https://open.spotify.com/album/7AqOsJkpKZdkiap6CmIJ3Z"
+      },
+      "artists": [
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 249983,
+      "name": "Can't Hide Love",
+      "url": "https://open.spotify.com/track/6hsQO3hz648zS7t2QyUpfz"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "All 'N All",
         "url": "https://open.spotify.com/album/0w0eT42Gyq6G9yXB0RirWh"
       },
@@ -336,9 +352,9 @@
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
         }
       ],
-      "duration_ms": 80760,
-      "name": "Beijo (Interlude)",
-      "url": "https://open.spotify.com/track/2RaN7kGPxuT3wvpdw9dyND"
+      "duration_ms": 230674,
+      "name": "Serpentine Fire",
+      "url": "https://open.spotify.com/track/0KDc8l4VNTu6OkMYK9D7HC"
     },
     {
       "added_at": null,
@@ -387,22 +403,6 @@
       "duration_ms": 311002,
       "name": "Keep Your Head to the Sky",
       "url": "https://open.spotify.com/track/0iPy1MWCrOT7SjGs14zSSv"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "All 'N All",
-        "url": "https://open.spotify.com/album/0w0eT42Gyq6G9yXB0RirWh"
-      },
-      "artists": [
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        }
-      ],
-      "duration_ms": 230674,
-      "name": "Serpentine Fire",
-      "url": "https://open.spotify.com/track/0KDc8l4VNTu6OkMYK9D7HC"
     },
     {
       "added_at": null,
@@ -531,18 +531,30 @@
     {
       "added_at": null,
       "album": {
-        "name": "Faces",
-        "url": "https://open.spotify.com/album/6LapfqQYqVWO1kDb6GDXr6"
+        "name": "Let's Go Dumb Crasy",
+        "url": "https://open.spotify.com/album/3nmPYcTH2TvFFnxgeCB0MF"
       },
       "artists": [
         {
+          "name": "Big Boogie",
+          "url": "https://open.spotify.com/artist/372IgXgnCt4wlfumrMTIOs"
+        },
+        {
+          "name": "Big Money Blitz",
+          "url": "https://open.spotify.com/artist/5u7vwAzFX2vW9KdLwpGOr9"
+        },
+        {
           "name": "Earth, Wind & Fire",
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        },
+        {
+          "name": "So Supa",
+          "url": "https://open.spotify.com/artist/6D6Uf2RTnvHkD64pUapryP"
         }
       ],
-      "duration_ms": 245390,
-      "name": "And Love Goes On",
-      "url": "https://open.spotify.com/track/4fLyo0TfSm6eZuYpK33Wye"
+      "duration_ms": 132454,
+      "name": "Let's Go Dumb Crasy",
+      "url": "https://open.spotify.com/track/44xXX5Z6CiaAjx4Yd4EZh6"
     },
     {
       "added_at": null,
@@ -559,6 +571,22 @@
       "duration_ms": 324635,
       "name": "I'll Write a Song for You",
       "url": "https://open.spotify.com/track/5RMTMx6CQ5g8ZoYTnh9dkB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Faces",
+        "url": "https://open.spotify.com/album/6LapfqQYqVWO1kDb6GDXr6"
+      },
+      "artists": [
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 245390,
+      "name": "And Love Goes On",
+      "url": "https://open.spotify.com/track/4fLyo0TfSm6eZuYpK33Wye"
     },
     {
       "added_at": null,
@@ -611,34 +639,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Let's Go Dumb Crasy",
-        "url": "https://open.spotify.com/album/3nmPYcTH2TvFFnxgeCB0MF"
-      },
-      "artists": [
-        {
-          "name": "Big Boogie",
-          "url": "https://open.spotify.com/artist/372IgXgnCt4wlfumrMTIOs"
-        },
-        {
-          "name": "Big Money Blitz",
-          "url": "https://open.spotify.com/artist/5u7vwAzFX2vW9KdLwpGOr9"
-        },
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        },
-        {
-          "name": "So Supa",
-          "url": "https://open.spotify.com/artist/6D6Uf2RTnvHkD64pUapryP"
-        }
-      ],
-      "duration_ms": 132454,
-      "name": "Let's Go Dumb Crasy",
-      "url": "https://open.spotify.com/track/44xXX5Z6CiaAjx4Yd4EZh6"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Powerlight",
         "url": "https://open.spotify.com/album/3hZjcwZDDQOYB9PiGzEKSa"
       },
@@ -671,22 +671,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Spirit",
-        "url": "https://open.spotify.com/album/4p7Fp1dbgVOT4WVxKPpKHM"
-      },
-      "artists": [
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        }
-      ],
-      "duration_ms": 316304,
-      "name": "Imagination",
-      "url": "https://open.spotify.com/track/1TtWRtu117MTLAxM0LR7PY"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Sun Goddess",
         "url": "https://open.spotify.com/album/7F4lzjaoC7ghF162g0iGh5"
       },
@@ -703,6 +687,22 @@
       "duration_ms": 509524,
       "name": "Sun Goddess (feat. Ramsey Lewis)",
       "url": "https://open.spotify.com/track/6NzOdf2JKluJVXEKjGDAMA"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Spirit",
+        "url": "https://open.spotify.com/album/4p7Fp1dbgVOT4WVxKPpKHM"
+      },
+      "artists": [
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 316304,
+      "name": "Imagination",
+      "url": "https://open.spotify.com/track/1TtWRtu117MTLAxM0LR7PY"
     },
     {
       "added_at": null,
@@ -775,22 +775,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "That's The Way Of The World",
-        "url": "https://open.spotify.com/album/5tXZfxvr2VaWibD74nw8VL"
-      },
-      "artists": [
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        }
-      ],
-      "duration_ms": 215298,
-      "name": "Happy Feelin'",
-      "url": "https://open.spotify.com/track/4X7hACjMfokfcgfNWPasdZ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Powerlight",
         "url": "https://open.spotify.com/album/3hZjcwZDDQOYB9PiGzEKSa"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 356373,
       "name": "Side by Side",
       "url": "https://open.spotify.com/track/1nv7USeo1Y4gqQRqD7PsPI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "That's The Way Of The World",
+        "url": "https://open.spotify.com/album/5tXZfxvr2VaWibD74nw8VL"
+      },
+      "artists": [
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 215298,
+      "name": "Happy Feelin'",
+      "url": "https://open.spotify.com/track/4X7hACjMfokfcgfNWPasdZ"
     },
     {
       "added_at": null,

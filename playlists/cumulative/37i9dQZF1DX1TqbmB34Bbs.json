@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-05-30",
-  "description": "Illest hardcore K-hip hop tracks are here. (Cover: HOMIES) (\uacf5\uaca9\ub825 \uc0c1\uc2b9 \uad6d\ub0b4 \ud799\ud569\uc744 \uc990\uaca8\ubcf4\uc138\uc694!",
+  "description": "Illest hardcore K-hip hop tracks are here. (Cover: MODO) (\uacf5\uaca9\ub825 \uc0c1\uc2b9 \uad6d\ub0b4 \ud799\ud569\uc744 \uc990\uaca8\ubcf4\uc138\uc694!",
   "name": "K`illin'",
   "tracks": [
     {
@@ -3058,6 +3058,24 @@
       "duration_ms": 146626,
       "name": "BACKSPACE",
       "url": "https://open.spotify.com/track/6iQgCeBCrVzq9SY4FH3NVb"
+    },
+    {
+      "album": {
+        "name": "BAD BITCH",
+        "url": "https://open.spotify.com/album/59bOUrd3yEh8dEmk54GljY"
+      },
+      "artists": [
+        {
+          "name": "BIG 9ULPO",
+          "url": "https://open.spotify.com/artist/35jQ9ZSw7X4yzyB1TFWDlm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "BAD BITCH",
+      "url": "https://open.spotify.com/track/0efAfuOXsbJIbpGXv2Pp2X"
     },
     {
       "album": {
@@ -19206,7 +19224,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130306,
       "name": "No clothes",
       "url": "https://open.spotify.com/track/68i5W4yx6p89zZHdNxZ0LI"
@@ -28775,6 +28793,24 @@
     },
     {
       "album": {
+        "name": "1001 Nights",
+        "url": "https://open.spotify.com/album/0NyZwONNgBHrp9ojOGNb8v"
+      },
+      "artists": [
+        {
+          "name": "MODO",
+          "url": "https://open.spotify.com/artist/2IubTH4G0npISFP7DCualO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "TT",
+      "url": "https://open.spotify.com/track/5oxUuzyQTd7F65kJsaIhmi"
+    },
+    {
+      "album": {
         "name": "TTFU",
         "url": "https://open.spotify.com/album/5K6d8lB7dP9CNXv9LPR1nN"
       },
@@ -30392,7 +30428,7 @@
       ],
       "date_added": "2022-06-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 133579,
       "name": "Wayne Remix (feat. G2, Huckleberry P & P-type)",
       "url": "https://open.spotify.com/track/5lkfbjnPG9saTAbN2QEL3x"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUQGcZi2K0LO.md) - [plain]
 
 > Editors pick the best songs from Indie India in 2026\. Cover: Navjot Ahuja
 
-[Spotify](https://open.spotify.com/user/spotify) - 36,662 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 36,713 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUQGcZi2K0LO.md) - [plain]
 | 49 | [Khwab](https://open.spotify.com/track/59alvnjzlbX6LaHhXGDZYv) | [Iqlipse Nova](https://open.spotify.com/artist/5tVEtYVMATyQ6OVOetuZlk), [Aditya A](https://open.spotify.com/artist/4wwYGgSpeBtvk5WX6HBqzw) | [Khwab](https://open.spotify.com/album/0ICe966bo3oNsHRIBp4aQ7) | 2:38 |
 | 50 | [Yamuna Theera Vihari](https://open.spotify.com/track/0qkgjU4Z6mxv4tKzZ4Phon) | [Krishna Tejasvi](https://open.spotify.com/artist/1Eg5wFfEYY6DsiGelBYi4q), [Priyadarshan Balasubramanian](https://open.spotify.com/artist/3h6fcAII4NEJ5oPu3VUEdH), [Balavardhan](https://open.spotify.com/artist/0S6O8iZc26eN5fnqtXJe2A) | [Yamuna Theera Vihari](https://open.spotify.com/album/6vM6PtMDaEMOf5d1oT9zQJ) | 3:01 |
 
-Snapshot ID: `AAAAANYUV6QQdLINAGBzfwOaISuwAiJz`
+Snapshot ID: `AAAAABWAuOXfs/IfwKJQB7q273oiZJkH`

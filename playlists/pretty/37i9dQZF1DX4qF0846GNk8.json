@@ -1,13 +1,29 @@
 {
-  "description": " \u0623\u062c\u0645\u062f \u0627\u0644\u0645\u0647\u0631\u062c\u0627\u0646\u0627\u062a \u0641\u064a \u0645\u0635\u0631! \u0627\u0644\u063a\u0644\u0627\u0641: \u0639\u0635\u0627\u0645 \u0635\u0627\u0635\u0627  ",
-  "num_followers": 715142,
+  "description": " \u0623\u062c\u0645\u062f \u0627\u0644\u0645\u0647\u0631\u062c\u0627\u0646\u0627\u062a \u0641\u064a \u0645\u0635\u0631! \u0627\u0644\u063a\u0644\u0627\u0641: \u062d\u0645\u0648 \u0627\u0644\u0645\u0631\u0634\u062f\u064a  ",
+  "num_followers": 715344,
   "original_name": "\u0623\u0642\u0648\u0649 \u0627\u0644\u0645\u0647\u0631\u062c\u0627\u0646\u0627\u062a",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAK9u9SPMTDCfLGtxVbDoq9aEzd0R",
+  "snapshot_id": "AAAAADQU+/mZIwmvOrJw/cvA0cJP2wP5",
   "tracks": [
+    {
+      "added_at": "2026-12-10 17:52:36",
+      "album": {
+        "name": "\u200e\u2068\u0647\u064a\u0641\u0631\u062f \u062c\u0646\u0627\u062d\u0647 \u0647\u0642\u0635\u0642\u0635\u0647",
+        "url": "https://open.spotify.com/album/3jDl0x0avIFWEyuyNToDgA"
+      },
+      "artists": [
+        {
+          "name": "\u062d\u0645\u0648 \u0627\u0644\u0645\u0631\u0634\u062f\u064a",
+          "url": "https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY"
+        }
+      ],
+      "duration_ms": 203972,
+      "name": "\u200e\u2068\u0647\u064a\u0641\u0631\u062f \u062c\u0646\u0627\u062d\u0647 \u0647\u0642\u0635\u0642\u0635\u0647",
+      "url": "https://open.spotify.com/track/7Ha9WnOKJygtuQ6Ge9KA2T"
+    },
     {
       "added_at": "2026-11-25 11:17:37",
       "album": {
@@ -171,26 +187,6 @@
       "duration_ms": 123010,
       "name": "\u0627\u062e\u0648\u0643 \u062c\u0627\u064a\u0628\u0647\u0627 \u0645 \u0627\u0644\u0635\u0641\u0631",
       "url": "https://open.spotify.com/track/1Zmrw5oVwBk8JSMols6Ihw"
-    },
-    {
-      "added_at": "2026-11-17 07:39:17",
-      "album": {
-        "name": "\u062a\u0648\u0628\u0647 \u0646\u0635\u0648\u062d\u0647",
-        "url": "https://open.spotify.com/album/6KtFQkJfyyPtcD1wHDAQ4R"
-      },
-      "artists": [
-        {
-          "name": "Resha Costa",
-          "url": "https://open.spotify.com/artist/5VXbENspI2Q0cRiVZ828U8"
-        },
-        {
-          "name": "Samara Now",
-          "url": "https://open.spotify.com/artist/33C02CFofpaWCgYTPD1au0"
-        }
-      ],
-      "duration_ms": 134211,
-      "name": "\u062a\u0648\u0628\u0647 \u0646\u0635\u0648\u062d\u0647",
-      "url": "https://open.spotify.com/track/50VU8XBZLUdTwLjY1SWrNd"
     },
     {
       "added_at": "2026-11-17 07:39:17",

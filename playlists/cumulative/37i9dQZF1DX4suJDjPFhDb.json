@@ -453,6 +453,24 @@
     },
     {
       "album": {
+        "name": "The Best of Jalisse",
+        "url": "https://open.spotify.com/album/5dqSeIV5b3lX4PpIhkGytF"
+      },
+      "artists": [
+        {
+          "name": "Jalisse",
+          "url": "https://open.spotify.com/artist/054JyPM8Bn73hEcZVkqNAH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231496,
+      "name": "Fiumi Di Parole",
+      "url": "https://open.spotify.com/track/6WGK99Ae7pdJcIZnraYD0i"
+    },
+    {
+      "album": {
         "name": "Siedi E Ascolta",
         "url": "https://open.spotify.com/album/51lk58x96GO3G1EH0ddoYe"
       },
@@ -464,7 +482,7 @@
       ],
       "date_added": "2025-02-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 231733,
       "name": "Fiumi Di Parole",
       "url": "https://open.spotify.com/track/5ZS9fcqcYtfL80rj1bf7Lb"

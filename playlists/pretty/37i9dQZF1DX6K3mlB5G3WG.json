@@ -1,15 +1,99 @@
 {
-  "description": "PTN in cover  + le migliori nuove uscite \ud83c\uddee\ud83c\uddf9 e \ud83c\udf0e!\n",
-  "num_followers": 65280,
+  "description": "Marco Mengoni in cover  + le migliori nuove uscite \ud83c\uddee\ud83c\uddf9 e \ud83c\udf0e!\n",
+  "num_followers": 65289,
   "original_name": "Novit\u00e0 Pop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABghv47LWC2mCljpdLUsolMCAaHM",
+  "snapshot_id": "AAAAAJkK7RlCMtA2Oq/aH0qoAjygPtSP",
   "tracks": [
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "felice s\u00ec, ma tutto sbagliato",
+        "url": "https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6"
+      },
+      "artists": [
+        {
+          "name": "Marco Mengoni",
+          "url": "https://open.spotify.com/artist/3xGlLcG9CUrs5MvFkSLOS5"
+        }
+      ],
+      "duration_ms": 229509,
+      "name": "Fammi sapere",
+      "url": "https://open.spotify.com/track/0kfBoZH0AIQsIx20YWJ1qr"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Se hai paura dammi un bacio",
+        "url": "https://open.spotify.com/album/1KxrbKqLXXu0EWLaFIaShr"
+      },
+      "artists": [
+        {
+          "name": "Sissi",
+          "url": "https://open.spotify.com/artist/6P7jNZ4DCs766yu5td601i"
+        }
+      ],
+      "duration_ms": 185735,
+      "name": "Se hai paura dammi un bacio",
+      "url": "https://open.spotify.com/track/6K4VV9lI2gWoJb5NKc7LAJ"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "NOTTE",
+        "url": "https://open.spotify.com/album/2B2zCarEs5HTU9SeUJqaN1"
+      },
+      "artists": [
+        {
+          "name": "TOMASI",
+          "url": "https://open.spotify.com/artist/5YuDBIvOZmgg9NzJuNjJMr"
+        }
+      ],
+      "duration_ms": 168186,
+      "name": "NOTTE",
+      "url": "https://open.spotify.com/track/64IXPFKWEeboolVDm0veEr"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Acqua tonica",
+        "url": "https://open.spotify.com/album/1wJTBtmtaPn14AKAyCl7Pk"
+      },
+      "artists": [
+        {
+          "name": "FRERO",
+          "url": "https://open.spotify.com/artist/0bAPSQOMp1MhjF47XhXrox"
+        }
+      ],
+      "duration_ms": 136442,
+      "name": "Acqua tonica",
+      "url": "https://open.spotify.com/track/4V6FP15ndynvToYy2ESokc"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Non vale (feat. Bresh)",
+        "url": "https://open.spotify.com/album/0xLPLFsNQkQHpBxr7YQtdw"
+      },
+      "artists": [
+        {
+          "name": "Marco Mengoni",
+          "url": "https://open.spotify.com/artist/3xGlLcG9CUrs5MvFkSLOS5"
+        },
+        {
+          "name": "Bresh",
+          "url": "https://open.spotify.com/artist/7FeObngbQ0GY3SojNwKdKn"
+        }
+      ],
+      "duration_ms": 224420,
+      "name": "Non vale (feat. Bresh)",
+      "url": "https://open.spotify.com/track/6U23GPLIWoeOvZb7tmepvu"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Replay",
         "url": "https://open.spotify.com/album/4laOetg1u38o933USAziuB"
@@ -25,7 +109,7 @@
       "url": "https://open.spotify.com/track/1wxJcTZML0eiQskhUJUErJ"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
         "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
@@ -41,7 +125,467 @@
       "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "password",
+        "url": "https://open.spotify.com/album/2BmtA3SQNocQrbR48ZiSMy"
+      },
+      "artists": [
+        {
+          "name": "iako",
+          "url": "https://open.spotify.com/artist/5vb5OxjAG4MT01pnXSzOoX"
+        }
+      ],
+      "duration_ms": 177429,
+      "name": "password",
+      "url": "https://open.spotify.com/track/2IWtgjD6DlCRZ2IgEARybF"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "DIRTY BLONDE: CHEMICAL CUT",
+        "url": "https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90"
+      },
+      "artists": [
+        {
+          "name": "Bebe Rexha",
+          "url": "https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb"
+        }
+      ],
+      "duration_ms": 197752,
+      "name": "Summer Is A State of Mind",
+      "url": "https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "In Waves (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO"
+      },
+      "artists": [
+        {
+          "name": "Oklou",
+          "url": "https://open.spotify.com/artist/6fFcUOFcbjeIuEomuUthkw"
+        },
+        {
+          "name": "Rob",
+          "url": "https://open.spotify.com/artist/08MbVpIfR68DibfHcDYaUe"
+        }
+      ],
+      "duration_ms": 240546,
+      "name": "lilac",
+      "url": "https://open.spotify.com/track/2PYVsk7e1l7WT4Ei1B4EB3"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Body",
+        "url": "https://open.spotify.com/album/5Qn0lVNrFuR0oEWhcFT5gJ"
+      },
+      "artists": [
+        {
+          "name": "Epoque",
+          "url": "https://open.spotify.com/artist/5xNhapdkr2QQJoAkK9h67k"
+        }
+      ],
+      "duration_ms": 130909,
+      "name": "Body",
+      "url": "https://open.spotify.com/track/2FKmClmLP57HaPjwPXQIno"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "BOLLE",
+        "url": "https://open.spotify.com/album/3hItoj9MXS3uienmflxk9W"
+      },
+      "artists": [
+        {
+          "name": "novepercento",
+          "url": "https://open.spotify.com/artist/5hNOf8SMa77O8B0EEt2O9o"
+        }
+      ],
+      "duration_ms": 181181,
+      "name": "BOLLE",
+      "url": "https://open.spotify.com/track/1Oa0F3Ict47JjIyG4vJEbc"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "10 GIN TONIC",
+        "url": "https://open.spotify.com/album/6b9V459cJBLeWzpUPflNAO"
+      },
+      "artists": [
+        {
+          "name": "Stunk",
+          "url": "https://open.spotify.com/artist/6eHbpr6dxKAYDUvL0kCU0t"
+        },
+        {
+          "name": "Itten",
+          "url": "https://open.spotify.com/artist/7ftv1LdGLxFqfjoWiaFyby"
+        }
+      ],
+      "duration_ms": 116967,
+      "name": "10 GIN TONIC",
+      "url": "https://open.spotify.com/track/4H2kNi1NuiJF6tgY7aiEuG"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+        "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx"
+      },
+      "artists": [
+        {
+          "name": "Imagine Dragons",
+          "url": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
+        },
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "duration_ms": 194395,
+      "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+      "url": "https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "U Got Me",
+        "url": "https://open.spotify.com/album/4MiRfpLu4OWu28SGiMzTJp"
+      },
+      "artists": [
+        {
+          "name": "camillewhy?",
+          "url": "https://open.spotify.com/artist/2V5hPlElFF3NE02WYbnqT7"
+        },
+        {
+          "name": "Goss Vinyard",
+          "url": "https://open.spotify.com/artist/2w3jmxjfaLRyLhJ8GfqyiV"
+        }
+      ],
+      "duration_ms": 152509,
+      "name": "U Got Me",
+      "url": "https://open.spotify.com/track/3va64vj9kI8X6z2BzKeAqP"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Il seme nell'arancia",
+        "url": "https://open.spotify.com/album/6VkHF8BkqIbdNNklyZa1Np"
+      },
+      "artists": [
+        {
+          "name": "OCCHI",
+          "url": "https://open.spotify.com/artist/1gxSzslBaKRwyT69Q8PJKU"
+        }
+      ],
+      "duration_ms": 194125,
+      "name": "La strada sbagliata",
+      "url": "https://open.spotify.com/track/6CgmbaQlJ9OIa9CSCmY6MQ"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Spazzatura",
+        "url": "https://open.spotify.com/album/1jgU0QjoLZeEG6Vv5yXZnz"
+      },
+      "artists": [
+        {
+          "name": "dile",
+          "url": "https://open.spotify.com/artist/0dT9auvD1fYqJgta100xHK"
+        }
+      ],
+      "duration_ms": 146624,
+      "name": "Spazzatura",
+      "url": "https://open.spotify.com/track/73IsXIHJeGN6jhbv5Iiv98"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "NON \u00c8 AMORE",
+        "url": "https://open.spotify.com/album/7s39SBsdo5VUvo8lmol8qj"
+      },
+      "artists": [
+        {
+          "name": "Poli Ok",
+          "url": "https://open.spotify.com/artist/0xgcFVaTrkdF6zEqV33f4E"
+        }
+      ],
+      "duration_ms": 221509,
+      "name": "NON \u00c8 AMORE",
+      "url": "https://open.spotify.com/track/7hoxjJhhtYVqBVo1jc81bm"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "SERPENTI",
+        "url": "https://open.spotify.com/album/1isijaLShPADo48KBJPVJQ"
+      },
+      "artists": [
+        {
+          "name": "Welo",
+          "url": "https://open.spotify.com/artist/0dzIqD49huTggBCvkduz72"
+        }
+      ],
+      "duration_ms": 148000,
+      "name": "SERPENTI",
+      "url": "https://open.spotify.com/track/1gipf0YVaCEhEd1x9RARBp"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Eri solo da incontrare",
+        "url": "https://open.spotify.com/album/3nmxVghAmY7ZKFL6QQWVdg"
+      },
+      "artists": [
+        {
+          "name": "Alfa",
+          "url": "https://open.spotify.com/artist/7GacyaFUp0qkEJglERX9N7"
+        }
+      ],
+      "duration_ms": 178859,
+      "name": "Eri solo da incontrare",
+      "url": "https://open.spotify.com/track/1G7rRciOGpVMJojr6ROuKv"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Vita da adulti",
+        "url": "https://open.spotify.com/album/4SED6aKzCAhtVIyswgG4ia"
+      },
+      "artists": [
+        {
+          "name": "Angelina Mango",
+          "url": "https://open.spotify.com/artist/1A6HBLulvBFzNtlMb7b08f"
+        }
+      ],
+      "duration_ms": 213790,
+      "name": "Vita da adulti",
+      "url": "https://open.spotify.com/track/14c2UO4kudqpUxvDIbP8Ro"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Stracci",
+        "url": "https://open.spotify.com/album/76HPBXB7lRzoyocvjVJDJJ"
+      },
+      "artists": [
+        {
+          "name": "Angelica Bove",
+          "url": "https://open.spotify.com/artist/0T2LdB8gO5vgY4Ku8bYYx8"
+        }
+      ],
+      "duration_ms": 209347,
+      "name": "Stracci",
+      "url": "https://open.spotify.com/track/7e2XK5iHWrS4ZKtxApQwtj"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "MDMA",
+        "url": "https://open.spotify.com/album/5CGnFM04nKBlAWbSKDF38B"
+      },
+      "artists": [
+        {
+          "name": "Giuse The Lizia",
+          "url": "https://open.spotify.com/artist/5RUZs42sw44u16SpQQvubK"
+        }
+      ],
+      "duration_ms": 193824,
+      "name": "Vorrei essere un po\u2019 pi\u00f9 alto",
+      "url": "https://open.spotify.com/track/6rjtyTMW02B0eIoaFGdw4l"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Rossetto 2",
+        "url": "https://open.spotify.com/album/1s3K6amGyjYluDfVv8orxx"
+      },
+      "artists": [
+        {
+          "name": "Random",
+          "url": "https://open.spotify.com/artist/05kigUQCchmbJDmhDiYiS0"
+        }
+      ],
+      "duration_ms": 190698,
+      "name": "Rossetto 2",
+      "url": "https://open.spotify.com/track/0D7ZDGawLbQlKqFtKHyuZs"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Mercurocromo",
+        "url": "https://open.spotify.com/album/2VcMMbwT9E8f9snnkUok4J"
+      },
+      "artists": [
+        {
+          "name": "Francesco Renga",
+          "url": "https://open.spotify.com/artist/3TAYxk5QBcHunmb0qkeTn2"
+        }
+      ],
+      "duration_ms": 156768,
+      "name": "Mercurocromo",
+      "url": "https://open.spotify.com/track/60G71QklX0reVphF7AWBYF"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Dicembre",
+        "url": "https://open.spotify.com/album/4u7snTtH5sgN84ZU4JyCU9"
+      },
+      "artists": [
+        {
+          "name": "Nesli",
+          "url": "https://open.spotify.com/artist/64J8DKMWjl0AxL30tawsLh"
+        }
+      ],
+      "duration_ms": 202931,
+      "name": "Dicembre",
+      "url": "https://open.spotify.com/track/1znaFHhDuCxadC0xXF6PDL"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "NAVI DISTRUTTE",
+        "url": "https://open.spotify.com/album/0JoCJV6PCzZKj4azSqSV3w"
+      },
+      "artists": [
+        {
+          "name": "Luigi Strangis",
+          "url": "https://open.spotify.com/artist/7kuB7tieHx2PaQwRTNFcnZ"
+        }
+      ],
+      "duration_ms": 150882,
+      "name": "NAVI DISTRUTTE",
+      "url": "https://open.spotify.com/track/5zgo0x5YMHvgUECNiKm2Mi"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "GRWM",
+        "url": "https://open.spotify.com/album/3UpSWIoVcf1Q7qAW901NuL"
+      },
+      "artists": [
+        {
+          "name": "Nahaze",
+          "url": "https://open.spotify.com/artist/4lH0PRAS3yV8O05E5lTqwk"
+        }
+      ],
+      "duration_ms": 173762,
+      "name": "PRIMAVERA",
+      "url": "https://open.spotify.com/track/4Ke6ZS885IeN8z8ptLFxJ7"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "Energia Meccanica",
+        "url": "https://open.spotify.com/album/5DOBr1UEXLMVixaV8Xe9R0"
+      },
+      "artists": [
+        {
+          "name": "Plasma",
+          "url": "https://open.spotify.com/artist/4ct6fFxYrQCgyveC8ILww4"
+        }
+      ],
+      "duration_ms": 191750,
+      "name": "Energia Meccanica",
+      "url": "https://open.spotify.com/track/6uJm44C1xqpCSd2Lbwo48V"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "IL MALE \u00c8 FEMMINA",
+        "url": "https://open.spotify.com/album/0ASgjMOBaR40oeuN7q8pdo"
+      },
+      "artists": [
+        {
+          "name": "Dea Culpa",
+          "url": "https://open.spotify.com/artist/6X4wWxYIAoGnnNN6jh5jPI"
+        },
+        {
+          "name": "Ciao sono Vale",
+          "url": "https://open.spotify.com/artist/4F9QCOBWpH7P6zZwF6kKOc"
+        }
+      ],
+      "duration_ms": 142372,
+      "name": "ORA CHE STO GUARENDO",
+      "url": "https://open.spotify.com/track/38R5ZIj5VGkXoV96DBEhqp"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "TRISTE STORIA ITALIANA 2",
+        "url": "https://open.spotify.com/album/2XsvlCN4rYod8CNSSg5WQp"
+      },
+      "artists": [
+        {
+          "name": "Ticky B",
+          "url": "https://open.spotify.com/artist/46hvAixyF8ZVEssLifxnHd"
+        },
+        {
+          "name": "Keynoise",
+          "url": "https://open.spotify.com/artist/6gXD6pjT4eFa8sdYOISCXL"
+        },
+        {
+          "name": "Gioia Lucia",
+          "url": "https://open.spotify.com/artist/33ZiBbteOVAAXrZ6HgB3aU"
+        }
+      ],
+      "duration_ms": 185000,
+      "name": "LEGGERO",
+      "url": "https://open.spotify.com/track/47dXg6151XzMmmE7d20ofd"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "primo amore",
+        "url": "https://open.spotify.com/album/7BIRq1gWfW2fTXeQiUr2YV"
+      },
+      "artists": [
+        {
+          "name": "Sofia Sole",
+          "url": "https://open.spotify.com/artist/7l4Os2z0JD7Lz8lKcBDdRO"
+        }
+      ],
+      "duration_ms": 204625,
+      "name": "primo amore",
+      "url": "https://open.spotify.com/track/2k0pa66jRE0zxZHXlxp86p"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "ragazza veleno",
+        "url": "https://open.spotify.com/album/7sp3tHdpN7fP5knAkbPvzP"
+      },
+      "artists": [
+        {
+          "name": "Saphe",
+          "url": "https://open.spotify.com/artist/0PfwY5WJuVYmUc6PJzQ9TO"
+        }
+      ],
+      "duration_ms": 247384,
+      "name": "ragazza veleno",
+      "url": "https://open.spotify.com/track/0xVER2HLPzC6KbWIbnapAC"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
+      "album": {
+        "name": "NON SVEGLIARMI",
+        "url": "https://open.spotify.com/album/0DBkMX1SjgOd3ss1uU9YTz"
+      },
+      "artists": [
+        {
+          "name": "SHABEL",
+          "url": "https://open.spotify.com/artist/4Q4BEdwEWr8B3f0hAilc9n"
+        }
+      ],
+      "duration_ms": 190769,
+      "name": "NON SVEGLIARMI",
+      "url": "https://open.spotify.com/track/4CVUoYRf4Q534FHrYvwsk1"
+    },
+    {
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "altafarra_remix",
         "url": "https://open.spotify.com/album/24vAnnyP9sR1ZO4DW1PzhX"
@@ -61,7 +605,7 @@
       "url": "https://open.spotify.com/track/1XHlSEOny2yOhMzhwsZVCb"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "CANDELA",
         "url": "https://open.spotify.com/album/1ydx8dgUaHteMYSrQbZbvR"
@@ -81,7 +625,7 @@
       "url": "https://open.spotify.com/track/3Ax3SHv0xfaaB2pcwDxiVD"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "T\u00da Y YOoO",
         "url": "https://open.spotify.com/album/5nBy7VEuJkfTyBjYN5xCDl"
@@ -97,7 +641,7 @@
       "url": "https://open.spotify.com/track/4hREs7QZ10jXMzDlhfgEb0"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Replay",
         "url": "https://open.spotify.com/album/4laOetg1u38o933USAziuB"
@@ -113,7 +657,7 @@
       "url": "https://open.spotify.com/track/6bFySoqjgFElk6r5tsznRZ"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "CUANDO SEA GRANDE",
         "url": "https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK"
@@ -129,7 +673,7 @@
       "url": "https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Not Giving Up On Us",
         "url": "https://open.spotify.com/album/72HWLg50GDyo1xEBYxYajK"
@@ -149,7 +693,7 @@
       "url": "https://open.spotify.com/track/0qGaIVgJ1dzxyu03EEHv2a"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "WOR$T GIRL IN AMERICA / wor$t man in america",
         "url": "https://open.spotify.com/album/7u2puM5UcBisapXsAMG5jA"
@@ -165,23 +709,7 @@
       "url": "https://open.spotify.com/track/0k3ApX3VF03NJgxN0K5JfW"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "password",
-        "url": "https://open.spotify.com/album/2BmtA3SQNocQrbR48ZiSMy"
-      },
-      "artists": [
-        {
-          "name": "iako",
-          "url": "https://open.spotify.com/artist/5vb5OxjAG4MT01pnXSzOoX"
-        }
-      ],
-      "duration_ms": 177429,
-      "name": "password",
-      "url": "https://open.spotify.com/track/2IWtgjD6DlCRZ2IgEARybF"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "La guerra dei bottoni",
         "url": "https://open.spotify.com/album/0AUtXRHaDOfpI0WhbT460D"
@@ -197,7 +725,7 @@
       "url": "https://open.spotify.com/track/796MqTmUoYFeAVeSHTrUgg"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Replay",
         "url": "https://open.spotify.com/album/4laOetg1u38o933USAziuB"
@@ -213,55 +741,7 @@
       "url": "https://open.spotify.com/track/6IX3dEZdrO9kfnQk5lNB9d"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Cosa mi fai",
-        "url": "https://open.spotify.com/album/6DqSrBR8XZkbKbJVzpTx5W"
-      },
-      "artists": [
-        {
-          "name": "Will",
-          "url": "https://open.spotify.com/artist/7qIrqNF6i1kRLkGLgGXuZq"
-        }
-      ],
-      "duration_ms": 165600,
-      "name": "Cosa mi fai",
-      "url": "https://open.spotify.com/track/5KrBQxU4c768qoQp8sUbmp"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Eri solo da incontrare",
-        "url": "https://open.spotify.com/album/3nmxVghAmY7ZKFL6QQWVdg"
-      },
-      "artists": [
-        {
-          "name": "Alfa",
-          "url": "https://open.spotify.com/artist/7GacyaFUp0qkEJglERX9N7"
-        }
-      ],
-      "duration_ms": 178859,
-      "name": "Eri solo da incontrare",
-      "url": "https://open.spotify.com/track/1G7rRciOGpVMJojr6ROuKv"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Vita da adulti",
-        "url": "https://open.spotify.com/album/4SED6aKzCAhtVIyswgG4ia"
-      },
-      "artists": [
-        {
-          "name": "Angelina Mango",
-          "url": "https://open.spotify.com/artist/1A6HBLulvBFzNtlMb7b08f"
-        }
-      ],
-      "duration_ms": 213790,
-      "name": "Vita da adulti",
-      "url": "https://open.spotify.com/track/14c2UO4kudqpUxvDIbP8Ro"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "AMORE X6",
         "url": "https://open.spotify.com/album/1tI7uBpFQZyMdDsUOzGJpR"
@@ -277,7 +757,7 @@
       "url": "https://open.spotify.com/track/4knZSsiy9uZndkT3xKTdLk"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "RELAX",
         "url": "https://open.spotify.com/album/4agJKIczx5kND1ND35H1oj"
@@ -293,7 +773,7 @@
       "url": "https://open.spotify.com/track/10R4kDe645RcHFCvgkFt98"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Quanno Nascette Ninno",
         "url": "https://open.spotify.com/album/71DkdG1TZOGrZUCWQ6uIyk"
@@ -309,7 +789,7 @@
       "url": "https://open.spotify.com/track/4CKtOk1gpKvKgdbrxxLLcX"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "KER\u00cdA IR AL CONSERVATORIO",
         "url": "https://open.spotify.com/album/2QkrbfFzDKhgwZb0xGlQF1"
@@ -325,7 +805,7 @@
       "url": "https://open.spotify.com/track/1qwrE9rWt5dOHGXyGUXlUI"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Nel buio della citt\u00e0",
         "url": "https://open.spotify.com/album/5CfZaw4hQqdAZxBKGUPTdM"
@@ -341,7 +821,7 @@
       "url": "https://open.spotify.com/track/15bAV1UE8ol2tcTOQ8ZGSy"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Direzione Napoli",
         "url": "https://open.spotify.com/album/2l67yWH157Rq8WaPaYRzLW"
@@ -357,7 +837,7 @@
       "url": "https://open.spotify.com/track/6q7RdlXFM5jevY6E5TwfoA"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Un viaggio nuovo",
         "url": "https://open.spotify.com/album/5mykE7P8tIwf4Z2pYEzLGL"
@@ -373,7 +853,7 @@
       "url": "https://open.spotify.com/track/05Tg3dw81ky1iMVB21VJEN"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Ci Pensi Mai?",
         "url": "https://open.spotify.com/album/5KBRD8WiZQLTBpI2cw58de"
@@ -389,39 +869,7 @@
       "url": "https://open.spotify.com/track/3W1yaTZDNWWUFNm8MqPbdC"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Stracci",
-        "url": "https://open.spotify.com/album/76HPBXB7lRzoyocvjVJDJJ"
-      },
-      "artists": [
-        {
-          "name": "Angelica Bove",
-          "url": "https://open.spotify.com/artist/0T2LdB8gO5vgY4Ku8bYYx8"
-        }
-      ],
-      "duration_ms": 209347,
-      "name": "Stracci",
-      "url": "https://open.spotify.com/track/7e2XK5iHWrS4ZKtxApQwtj"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "LA FORMA DELL'ACQUA",
-        "url": "https://open.spotify.com/album/1re4kYwtbTE3LYX96xNqxL"
-      },
-      "artists": [
-        {
-          "name": "Mida",
-          "url": "https://open.spotify.com/artist/2Pr26KMbfrX8zb8Vk6jFHe"
-        }
-      ],
-      "duration_ms": 156038,
-      "name": "LA FORMA DELL'ACQUA",
-      "url": "https://open.spotify.com/track/3Xqqjxe7XSdhdN3eEQ51RN"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "TUTTO BENE GRAZIE",
         "url": "https://open.spotify.com/album/2epZi9msVLcyAaoVVzexzv"
@@ -441,23 +889,7 @@
       "url": "https://open.spotify.com/track/6LxK7gHUo3z4tG5Lm9QV4Y"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "MDMA",
-        "url": "https://open.spotify.com/album/5CGnFM04nKBlAWbSKDF38B"
-      },
-      "artists": [
-        {
-          "name": "Giuse The Lizia",
-          "url": "https://open.spotify.com/artist/5RUZs42sw44u16SpQQvubK"
-        }
-      ],
-      "duration_ms": 193824,
-      "name": "Vorrei essere un po\u2019 pi\u00f9 alto",
-      "url": "https://open.spotify.com/track/6rjtyTMW02B0eIoaFGdw4l"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Cambier\u00f2 il finale",
         "url": "https://open.spotify.com/album/10OwlVfcwotphzEdcbQTzx"
@@ -473,7 +905,7 @@
       "url": "https://open.spotify.com/track/5Wt0MC82FQNYlkPbSsumWy"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Vuoi o non vuoi",
         "url": "https://open.spotify.com/album/34qIpAByolQ4c1la1DbA5G"
@@ -489,7 +921,7 @@
       "url": "https://open.spotify.com/track/38MyypRuBHJO6yzSjgZCyZ"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "CUORE ZINGARO",
         "url": "https://open.spotify.com/album/51TGjqu4RV4FJXqwgzhhfK"
@@ -505,7 +937,7 @@
       "url": "https://open.spotify.com/track/1JG66GMRrfoeNNcuclH2d0"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "sfasciacarrozze",
         "url": "https://open.spotify.com/album/2akIF98k5iIAURQDUz61HL"
@@ -521,7 +953,7 @@
       "url": "https://open.spotify.com/track/3LVXHqjJYpvNqN85Fa1xdr"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "NON IMPARO MAI",
         "url": "https://open.spotify.com/album/5O1BzMJe2DNPzOYsZLs7D5"
@@ -537,7 +969,7 @@
       "url": "https://open.spotify.com/track/1uF5FgExGMVIN0P25zMRsV"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Cecce e Milly",
         "url": "https://open.spotify.com/album/0jdx0KgzITlCcqXzE87nmT"
@@ -553,7 +985,7 @@
       "url": "https://open.spotify.com/track/5h4P9x8IcpCoaAOo9BJt1c"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "AURICOLARI",
         "url": "https://open.spotify.com/album/2lB3UIRhjkRw28CBZseN5j"
@@ -569,7 +1001,7 @@
       "url": "https://open.spotify.com/track/7xa5imoHPPhfdbj1QI1ODb"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Tutto questo mare dentro",
         "url": "https://open.spotify.com/album/1xj7eJ8zx3bAp7EWffiiDo"
@@ -585,7 +1017,7 @@
       "url": "https://open.spotify.com/track/677ovZmFjXOQpAMHLniuJn"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Kintsugi",
         "url": "https://open.spotify.com/album/61132QDUeWwZMUFcFqyMqc"
@@ -601,31 +1033,7 @@
       "url": "https://open.spotify.com/track/61tVNN5lRIPeG3JHykz11v"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-        "url": "https://open.spotify.com/album/5TZmF4xF98fss6CqT3oCSh"
-      },
-      "artists": [
-        {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "Michael McDonald",
-          "url": "https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 190538,
-      "name": "Starting From Zero (feat. Michael McDonald) [From GTAVI: Original Score]",
-      "url": "https://open.spotify.com/track/1akuT1qSIAoOhpPhUxGpyR"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Senza 'E Te",
         "url": "https://open.spotify.com/album/0ksvctaJp61AIpcfAj8TJt"
@@ -641,7 +1049,7 @@
       "url": "https://open.spotify.com/track/2Z7SxixzWq0npvVDKtUFPQ"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Se Verr\u00e0 La Pioggia",
         "url": "https://open.spotify.com/album/433ccOAjE3iHaH7JS67ZGm"
@@ -657,7 +1065,7 @@
       "url": "https://open.spotify.com/track/4AswMZn64xRgDKs2lMPUnn"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Finta di niente",
         "url": "https://open.spotify.com/album/4N1GIPJvlcJCCiG1GDyZ97"
@@ -673,7 +1081,7 @@
       "url": "https://open.spotify.com/track/66JrNvscX5omlEGLnM3rCv"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "In un'altra vita",
         "url": "https://open.spotify.com/album/6Z3PRNEreybSfpHzsLp1pb"
@@ -697,7 +1105,7 @@
       "url": "https://open.spotify.com/track/1OdPmxGYHuhr0qroNdP5tV"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Touch & Go (from GTAVI: The Album)",
         "url": "https://open.spotify.com/album/0KxQQvDctOIi1NbRPRPhe7"
@@ -717,27 +1125,7 @@
       "url": "https://open.spotify.com/track/1yLETwdfTloiwt0bSMb00T"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "PUROSANGUE",
-        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
-      },
-      "artists": [
-        {
-          "name": "Sfera Ebbasta",
-          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
-        },
-        {
-          "name": "Tony Boy",
-          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
-        }
-      ],
-      "duration_ms": 193040,
-      "name": "Moonlight (feat. Tony Boy)",
-      "url": "https://open.spotify.com/track/3QiRgLsRUWrErKPrWiD3NS"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "coming of age",
         "url": "https://open.spotify.com/album/3jRmvBYzoASoB1r80uxXus"
@@ -753,7 +1141,7 @@
       "url": "https://open.spotify.com/track/0M0HKuy0M53iAuiI5eja6B"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "A fuoco spento",
         "url": "https://open.spotify.com/album/74M6dRRJeWKfUsKpWrAna6"
@@ -769,7 +1157,7 @@
       "url": "https://open.spotify.com/track/2mWuhUgquhPf8GPn86eT9X"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "MDMA",
         "url": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua"
@@ -785,7 +1173,7 @@
       "url": "https://open.spotify.com/track/6PeMXrQ2PluHlHQYmdvf0i"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Set Me Free (Hangin\u2019 On)",
         "url": "https://open.spotify.com/album/1twfdonAF1DI9JgJNBzkQH"
@@ -805,7 +1193,7 @@
       "url": "https://open.spotify.com/track/2WdHjnrOlz8abkjlSEjMgC"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Che Guaio L'Amore",
         "url": "https://open.spotify.com/album/3594ZjucWzRCRI0KvCzr84"
@@ -821,7 +1209,7 @@
       "url": "https://open.spotify.com/track/0qxCH8bvmM3Po1k9hgIwAO"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Casa Mia",
         "url": "https://open.spotify.com/album/3UwbM1JjautmnxGCXGYTkz"
@@ -837,7 +1225,7 @@
       "url": "https://open.spotify.com/track/4pVz87842VJOEAO6TG32w8"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Tutte le ragazze hanno bisogno d'amore",
         "url": "https://open.spotify.com/album/1jrI9y8w7oIzf0ItGrTEYN"
@@ -853,7 +1241,7 @@
       "url": "https://open.spotify.com/track/2Bi3Ch7rpX1uQjjAI6LkA9"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "CONTROCIELO",
         "url": "https://open.spotify.com/album/48CQHXETpbCXCp4BzMakdr"
@@ -877,7 +1265,7 @@
       "url": "https://open.spotify.com/track/2wzKI79hs4eMQ3WxEFUEO4"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "TUTTO OKAY",
         "url": "https://open.spotify.com/album/75a1mZO8qGW8ZfaQA8imMH"
@@ -905,7 +1293,7 @@
       "url": "https://open.spotify.com/track/475j8MWaFLT9fasuB52U8u"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "SAL DA CLAUS (THE CHRISTMAS ALBUM)",
         "url": "https://open.spotify.com/album/2MY4BnaEjOIGQQDPAtyVmr"
@@ -921,7 +1309,7 @@
       "url": "https://open.spotify.com/track/49jdnVf2ThuZO8IIh2QQDU"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "INCOMMENTABILE",
         "url": "https://open.spotify.com/album/6KxhgYk1lf9KKGAnuTE3XY"
@@ -937,7 +1325,7 @@
       "url": "https://open.spotify.com/track/61a7t0M6n225fWPruuMzEn"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Doppia Mozzarella",
         "url": "https://open.spotify.com/album/1FEfkSR8t7b20QvHm1Ua58"
@@ -953,7 +1341,7 @@
       "url": "https://open.spotify.com/track/6U4xAKCxd5jBB5h73rhdu8"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "ANIME SALVE (Fiorella canta Fabrizio De Andr\u00e9 e Ivano Fossati)",
         "url": "https://open.spotify.com/album/7mlA9sH4NsHerkqMYOg4SY"
@@ -969,7 +1357,7 @@
       "url": "https://open.spotify.com/track/4asTVnbcXTY3qkvF8D79Jy"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Paura del buio",
         "url": "https://open.spotify.com/album/2aB1GGNNYg2rD3djwOMAtp"
@@ -985,7 +1373,7 @@
       "url": "https://open.spotify.com/track/7LxxMsZUi8T9FQ6XW47wtJ"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "SEI TU",
         "url": "https://open.spotify.com/album/7Mcv2oghkY1adgZ9oo0729"
@@ -1001,7 +1389,7 @@
       "url": "https://open.spotify.com/track/6HQP0CevmNPEjTr3py6Krn"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Musica da Apr\u00e8s-Ski Vol. 3 (Le Origini)",
         "url": "https://open.spotify.com/album/2FFi3frBPR5i2w8nEZVdWG"
@@ -1025,7 +1413,7 @@
       "url": "https://open.spotify.com/track/5N7qzIzf6GuGKBQl6OCwxL"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Romanticamente",
         "url": "https://open.spotify.com/album/1BVM2Xd2KsqHl67XREAyCG"
@@ -1041,7 +1429,7 @@
       "url": "https://open.spotify.com/track/3xrh1Xbu42yEtVtnhNwacW"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "sanguisuga",
         "url": "https://open.spotify.com/album/6x7BfXSt8Q2dH9HTaOtgQB"
@@ -1057,7 +1445,7 @@
       "url": "https://open.spotify.com/track/3FqG8XzEhYl6DQjAVywH1A"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Volevo Solo Dirti",
         "url": "https://open.spotify.com/album/1r212oIN1os8R4FTio7fQd"
@@ -1077,7 +1465,7 @@
       "url": "https://open.spotify.com/track/3B5BPEiuv1Ijx1MrUQ9P8U"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Vorrei, vorrei",
         "url": "https://open.spotify.com/album/3rJtgEHH8Mb46Km7T6LiOq"
@@ -1093,7 +1481,7 @@
       "url": "https://open.spotify.com/track/0l5fs0HcKf74Sc4uPMLE9y"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "L'Arte di Scomparire",
         "url": "https://open.spotify.com/album/5u9uiQEVPGMrS7rUByU5QG"
@@ -1109,7 +1497,7 @@
       "url": "https://open.spotify.com/track/17Pm0Wg82T7D3hAnZNx28x"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Musica Animale",
         "url": "https://open.spotify.com/album/3MYOkXLhryJWGBR1QeoFqf"
@@ -1125,7 +1513,7 @@
       "url": "https://open.spotify.com/track/5XoKEh6B1KXBrPo94huNPH"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "poli opposti",
         "url": "https://open.spotify.com/album/7GuEJwDDSFcAesxQGkY8gP"
@@ -1141,7 +1529,7 @@
       "url": "https://open.spotify.com/track/4SNZPYJlAL761wRWVFCp96"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Il mondo orizzontale",
         "url": "https://open.spotify.com/album/6AOeZNkXE8Fu9Oiwyqgl8D"
@@ -1157,7 +1545,7 @@
       "url": "https://open.spotify.com/track/33J3NNojEyGeMF69VnbPmX"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "LA VOLTA GIUSTA",
         "url": "https://open.spotify.com/album/4qpksGWI5OsvtJdk3xbq7C"
@@ -1181,7 +1569,7 @@
       "url": "https://open.spotify.com/track/69xll6PohvJH5BPFs8Z70c"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Le porte delle metropolitane",
         "url": "https://open.spotify.com/album/2rNWNlGf99vlbAZPxsjSN6"
@@ -1197,7 +1585,7 @@
       "url": "https://open.spotify.com/track/11DbLUWcXLjhLcZQcsuINj"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Giorni Normali",
         "url": "https://open.spotify.com/album/5Cg8O63OIFlJ6zHMGzjfcY"
@@ -1213,7 +1601,7 @@
       "url": "https://open.spotify.com/track/0jk75ZxXHpUx2mqdt2qXZo"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "serie TV",
         "url": "https://open.spotify.com/album/3RF7zl9xjWCHGugy3NqyDm"
@@ -1229,7 +1617,7 @@
       "url": "https://open.spotify.com/track/02j3ptVqdbOscaKxHTp0wL"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Solite Solite",
         "url": "https://open.spotify.com/album/7y80L3oDglkYkMhP9zXTWd"
@@ -1245,7 +1633,7 @@
       "url": "https://open.spotify.com/track/6mHjqc0no2Q7GESwZGDeoH"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Stratopazza",
         "url": "https://open.spotify.com/album/0ClaaiS5dqFLgDsIHS9Dv4"
@@ -1261,7 +1649,7 @@
       "url": "https://open.spotify.com/track/2HG2nMxZLSnyZUA57r9yqD"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Crimine",
         "url": "https://open.spotify.com/album/444KLS5y9NDArxxXBq5HQy"
@@ -1277,7 +1665,7 @@
       "url": "https://open.spotify.com/track/7BmPCRm52gnhVmbRd61qc0"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Indagine",
         "url": "https://open.spotify.com/album/4wjmyfwMznndVOXuobWJRP"
@@ -1293,7 +1681,7 @@
       "url": "https://open.spotify.com/track/32EpmFzVQmjLaD2bs8SOLL"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Un Altro Ancora",
         "url": "https://open.spotify.com/album/6STggNDUkIEVVZAT2oSlnD"
@@ -1309,7 +1697,7 @@
       "url": "https://open.spotify.com/track/5LECAfaYm9YrT0JDlMM9u0"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "ANANKE",
         "url": "https://open.spotify.com/album/7rltsYDr7DgTgWYTWWZ7eI"
@@ -1325,7 +1713,7 @@
       "url": "https://open.spotify.com/track/6E8su60m0v3jP3cdQYPHMD"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "vedrai",
         "url": "https://open.spotify.com/album/30JgNZzBwLFG4zOcJdmnK5"
@@ -1341,7 +1729,7 @@
       "url": "https://open.spotify.com/track/7wEiDG3AGikS08TXSxmtSq"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "CLASSE '99",
         "url": "https://open.spotify.com/album/4G5vtBEEKPRV3ho0QDw7VO"
@@ -1357,175 +1745,7 @@
       "url": "https://open.spotify.com/track/0zWdI8zvYvBOooxnM0iHmu"
     },
     {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Le cose che non dico",
-        "url": "https://open.spotify.com/album/0U2sxdDf38JHGdGKUqs9m0"
-      },
-      "artists": [
-        {
-          "name": "Noemi",
-          "url": "https://open.spotify.com/artist/62C5P1caRIK12ndTkzNJjA"
-        }
-      ],
-      "duration_ms": 174782,
-      "name": "Le cose che non dico",
-      "url": "https://open.spotify.com/track/4TuXgkr8vhkGwRoTwMlV4r"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "COME GLI ASTRONAUTI",
-        "url": "https://open.spotify.com/album/0GzQtceT3NSuW23ZgfrSgf"
-      },
-      "artists": [
-        {
-          "name": "Mr.Rain",
-          "url": "https://open.spotify.com/artist/59MLbXG0jLVwJup3KAd6m1"
-        }
-      ],
-      "duration_ms": 184758,
-      "name": "COME GLI ASTRONAUTI",
-      "url": "https://open.spotify.com/track/1EDbTFgr5rJJveb2QUYquw"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Go Easy (from GTAVI: The Album)",
-        "url": "https://open.spotify.com/album/7o1zyOQAQwAcseaLOHRpHe"
-      },
-      "artists": [
-        {
-          "name": "Dua Lipa",
-          "url": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 191500,
-      "name": "Go Easy (from GTAVI: The Album)",
-      "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "CONTIGO",
-        "url": "https://open.spotify.com/album/0fWikJKxAToxzadikrTHzg"
-      },
-      "artists": [
-        {
-          "name": "STE",
-          "url": "https://open.spotify.com/artist/16i7FBlZiqIoL0E5NzzLWz"
-        }
-      ],
-      "duration_ms": 170163,
-      "name": "CONTIGO",
-      "url": "https://open.spotify.com/track/2uGwUdGJ0FDOuScyEhyFcw"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "TLRHBDA (amami)",
-        "url": "https://open.spotify.com/album/009ZdFUk8W2z6OftjHlEQP"
-      },
-      "artists": [
-        {
-          "name": "Rizzo",
-          "url": "https://open.spotify.com/artist/2ALJBMyhbGODOEpstHfEqN"
-        }
-      ],
-      "duration_ms": 155385,
-      "name": "TLRHBDA (amami)",
-      "url": "https://open.spotify.com/track/43hLJ052uhwZ6wZNhFxlcq"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Tremendo Desastre",
-        "url": "https://open.spotify.com/album/6SO08tJ1GFnMqzXLzA9E3t"
-      },
-      "artists": [
-        {
-          "name": "Myke Towers",
-          "url": "https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W"
-        },
-        {
-          "name": "Rauw Alejandro",
-          "url": "https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq"
-        }
-      ],
-      "duration_ms": 202573,
-      "name": "Tremendo Desastre",
-      "url": "https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "HO VISTO UN UOMO (il male)",
-        "url": "https://open.spotify.com/album/6uqTFpX49er3aX4s8AdaSy"
-      },
-      "artists": [
-        {
-          "name": "Tancredi",
-          "url": "https://open.spotify.com/artist/6BeaPpdgW7R4Q1ZGqENbV0"
-        }
-      ],
-      "duration_ms": 157617,
-      "name": "HO VISTO UN UOMO (il male)",
-      "url": "https://open.spotify.com/track/0gjJlZbheBk89KeDqjGzxZ"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "La Cattiva Notizia",
-        "url": "https://open.spotify.com/album/3LXb2Bu4aaCp0V0uN403Uv"
-      },
-      "artists": [
-        {
-          "name": "Trigno",
-          "url": "https://open.spotify.com/artist/0SBg7WdbOCGPBJesT19A4R"
-        }
-      ],
-      "duration_ms": 188863,
-      "name": "La Cattiva Notizia",
-      "url": "https://open.spotify.com/track/0GV60HPkVtZZpIcpwOUiZE"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Pelle sensibile",
-        "url": "https://open.spotify.com/album/7KqW6BA6yThGVApwhp1NFc"
-      },
-      "artists": [
-        {
-          "name": "CHANDIE",
-          "url": "https://open.spotify.com/artist/7x7GichhdGuPorBJYghR5S"
-        }
-      ],
-      "duration_ms": 200378,
-      "name": "Pelle sensibile",
-      "url": "https://open.spotify.com/track/0zMMiy5xAj4oSKQIOX6nqC"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Godzilla",
-        "url": "https://open.spotify.com/album/5hubvbgPlz20j4sOSJDLlf"
-      },
-      "artists": [
-        {
-          "name": "Camilla PNK",
-          "url": "https://open.spotify.com/artist/27Uqdev5esWGfrnqmUuPdd"
-        }
-      ],
-      "duration_ms": 182000,
-      "name": "Godzilla",
-      "url": "https://open.spotify.com/track/0FGuBvIqcYBLFMVhQdOMQK"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
+      "added_at": "2026-12-10 23:02:10",
       "album": {
         "name": "Scivoli",
         "url": "https://open.spotify.com/album/6soJsYXi5F83OLgOVaWczb"
@@ -1539,186 +1759,6 @@
       "duration_ms": 155743,
       "name": "Scivoli",
       "url": "https://open.spotify.com/track/0EDdvUUGMVah70HPQm2Has"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Il mio lato peggiore",
-        "url": "https://open.spotify.com/album/1LE5roin33obaW2KzeBtvT"
-      },
-      "artists": [
-        {
-          "name": "opi",
-          "url": "https://open.spotify.com/artist/2dApd5nlMJKpHGNUqWT1L2"
-        }
-      ],
-      "duration_ms": 154333,
-      "name": "Il mio lato peggiore",
-      "url": "https://open.spotify.com/track/3I4kyMwFw9XeipoJtyX7iN"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Fase rem",
-        "url": "https://open.spotify.com/album/3XhnzTW7RtH3HEYdVD7lDs"
-      },
-      "artists": [
-        {
-          "name": "Sofia Gaudenzio",
-          "url": "https://open.spotify.com/artist/5KT3mKJkZ8jG4z7EoJ2YtY"
-        }
-      ],
-      "duration_ms": 211822,
-      "name": "Fase rem",
-      "url": "https://open.spotify.com/track/5s2uRhe2LAY1pL79C6KZXX"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "supermalinconica",
-        "url": "https://open.spotify.com/album/3w8fCEf6E00orxYRtjFHua"
-      },
-      "artists": [
-        {
-          "name": "traparentesi",
-          "url": "https://open.spotify.com/artist/1NBMY4ez12zXYBIHApfrcX"
-        }
-      ],
-      "duration_ms": 145856,
-      "name": "supermalinconica",
-      "url": "https://open.spotify.com/track/2Y3tvbKOOrYxzLzZZf40it"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Furore",
-        "url": "https://open.spotify.com/album/40EsydVC7Y9okL0zkgDNDJ"
-      },
-      "artists": [
-        {
-          "name": "Alessandro Ragazzo",
-          "url": "https://open.spotify.com/artist/5zcXt8JnA4jK1xjSd67aq2"
-        }
-      ],
-      "duration_ms": 192571,
-      "name": "Furore",
-      "url": "https://open.spotify.com/track/2s38Xm9G1uFyt2x3cP7bU7"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Nobody Can Know Me Like You Do",
-        "url": "https://open.spotify.com/album/2yEwVF5gabrSZFZ473Syr6"
-      },
-      "artists": [
-        {
-          "name": "Mura Masa",
-          "url": "https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "Nobody Can Know Me Like You Do",
-      "url": "https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "A un passo da",
-        "url": "https://open.spotify.com/album/3K8gyXm29XGAKykqRD9GvJ"
-      },
-      "artists": [
-        {
-          "name": "Giacomo Cal\u00f2",
-          "url": "https://open.spotify.com/artist/4HDk1xCW2Z6900tCUSR0HG"
-        }
-      ],
-      "duration_ms": 169928,
-      "name": "A un passo da",
-      "url": "https://open.spotify.com/track/3NjZE5RYPpbOvluINAUQDK"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "RIMAN",
-        "url": "https://open.spotify.com/album/2pmSGkYKAZ9OgCCO6awI93"
-      },
-      "artists": [
-        {
-          "name": "Patrizia",
-          "url": "https://open.spotify.com/artist/6oRl42XGxgfXGWyN6dLcWg"
-        }
-      ],
-      "duration_ms": 177500,
-      "name": "RIMAN",
-      "url": "https://open.spotify.com/track/7qdTVfdWSVYykJnwXq1J59"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Missione di soccorso",
-        "url": "https://open.spotify.com/album/50J0DwoqkyyLGLw6OSbJXl"
-      },
-      "artists": [
-        {
-          "name": "Le Distanze",
-          "url": "https://open.spotify.com/artist/0Lro98O0nmZJClV4gHZQ0F"
-        }
-      ],
-      "duration_ms": 203000,
-      "name": "Missione di soccorso",
-      "url": "https://open.spotify.com/track/4ppxmH7FeDbglld8XCaz37"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Clash",
-        "url": "https://open.spotify.com/album/1E9NOme73mk7CW1EVItHg0"
-      },
-      "artists": [
-        {
-          "name": "MOBRICI",
-          "url": "https://open.spotify.com/artist/3BV0pd7wPcsLQzO2rNiupd"
-        }
-      ],
-      "duration_ms": 187812,
-      "name": "Clash",
-      "url": "https://open.spotify.com/track/5IuiGCXiw8ITH3NV7bYB52"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "Feel Alright",
-        "url": "https://open.spotify.com/album/2tkpoFs09vZRoSEhtwzeqF"
-      },
-      "artists": [
-        {
-          "name": "Rema",
-          "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
-        },
-        {
-          "name": "Wizkid",
-          "url": "https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp"
-        }
-      ],
-      "duration_ms": 229757,
-      "name": "Feel Alright",
-      "url": "https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW"
-    },
-    {
-      "added_at": "2026-12-03 23:02:42",
-      "album": {
-        "name": "OWA",
-        "url": "https://open.spotify.com/album/66l5AkzI0KXG12dbb6YVDo"
-      },
-      "artists": [
-        {
-          "name": "Kapo",
-          "url": "https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i"
-        }
-      ],
-      "duration_ms": 155088,
-      "name": "OWA",
-      "url": "https://open.spotify.com/track/1iRyyVcMKJ5n7Dkw5bP7wq"
     }
   ],
   "unique_name": "Novit\u00e0 Pop",

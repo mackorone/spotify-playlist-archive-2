@@ -4,7 +4,7 @@
 
 > Soft and cozy piano versions of all your favourite Christmas songs.
 
-62 songs - 2 hr 47 min
+63 songs - 2 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Happy Holidays](https://open.spotify.com/track/4MbiA7FcHLv7Ag65FD1S0K) | [Trilune](https://open.spotify.com/artist/4JOH4Mu3hWTstqu7ESRJm4) | [Happy Holidays](https://open.spotify.com/album/5TmzO6sqC7TgII0LkIHyDQ) | 2:34 | 2026-11-06 |  |
 | [Hark! The Herald Angels Sing](https://open.spotify.com/track/1dnGfAHKObTGRL6FFXI5I2) | [Irvin Smith](https://open.spotify.com/artist/72epe9asXn1RtuXkKrtBcE) | [Frosty The Snowman](https://open.spotify.com/album/1I9rcVH3yBxsNGUHb8X5Wk) | 2:24 | 2023-11-17 |  |
 | [Have Yourself A Merry Little Christmas](https://open.spotify.com/track/6boYat9zHcJseJJKBCKRS6) | [Charles Snyder](https://open.spotify.com/artist/29L67ywhlU9XACCtmJQMSr) | [Christmas Songs](https://open.spotify.com/album/5HbLO8vIITOIGpNGc5q8My) | 3:42 | 2023-11-17 |  |
+| [He is Born the Divine Christ Child](https://open.spotify.com/track/3pOCUWLhZNsBCOvUsWitdE) | [Jerome Louis](https://open.spotify.com/artist/0PZxdzq1JhF2EQDjtvO5uJ) | [When December Comes](https://open.spotify.com/album/2sTEniHwZIyXGsCf7PlOg2) | 1:30 | 2026-12-11 |  |
 | [Here Comes Santa](https://open.spotify.com/track/7dXYFKVoQhAkrY9U2qQzpA) | [Ruth Malton](https://open.spotify.com/artist/2mm0psmPDIsQH3XtQGsl25) | [Here Comes Santa](https://open.spotify.com/album/6ZLd0vpnu2UBLUN7gGUeQk) | 3:28 | 2023-11-17 |  |
 | [Holly Jolly Christmas](https://open.spotify.com/track/0quJINxC2EJafaaAFYA2sE) | [Mauro Meira](https://open.spotify.com/artist/5P3e6ZdtW6wdkTG7Fu7WBr) | [Holly Jolly Christmas](https://open.spotify.com/album/0AdbsAnET4JV9zsd9LTHDd) | 2:03 | 2025-12-01 |  |
 | [Home for the Holidays](https://open.spotify.com/track/6M2ZatEcMJNWrhm7dF8h6M) | [Vlad Kotsky](https://open.spotify.com/artist/4dXJTtjTNvhUGdt2j7CU2M) | [Home for the Holidays](https://open.spotify.com/album/3mcRjaxQEF83X8u7PWHqba) | 3:46 | 2023-11-17 |  |

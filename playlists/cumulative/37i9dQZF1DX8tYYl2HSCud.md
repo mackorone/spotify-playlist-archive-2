@@ -4,7 +4,7 @@
 
 > Gentle ambient for a calm baby during bath time, playtime or baby massage.
 
-454 songs - 21 hr 22 min
+458 songs - 21 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@
 | [Beyond Time](https://open.spotify.com/track/2Kx2vB5AUE9Eca4UYaroFt) | [Hypnosis Nun](https://open.spotify.com/artist/7bVvQ7jUGFqBaMZYXN3MvG) | [Beyond Time](https://open.spotify.com/album/1xjwpRDkIUtRZmAaCNlnIR) | 3:14 | 2023-03-31 | 2024-05-07 |
 | [Black Hole Wisdom](https://open.spotify.com/track/0HECr43eGBrmcWaSMTghsq) | [Harmony of Zither](https://open.spotify.com/artist/0HuH3ibculvSvybbJWkCfe) | [Black Hole Wisdom](https://open.spotify.com/album/0GQeAcGDJI6ulMc6vbBFND) | 3:27 | 2025-05-06 |  |
 | [Blank Page](https://open.spotify.com/track/4CE7Fygc6DSOeC4Uw8cKxI) | [Evie Belcher](https://open.spotify.com/artist/502tjyEpMzN9vPl8nFYAmf) | [Blank Page](https://open.spotify.com/album/53jWtt7iHYe1CyVIcwk5Em) | 3:30 | 2023-03-10 | 2024-06-11 |
+| [Blessings](https://open.spotify.com/track/0M1ry5DDfzhlSvv1wqXGCQ) | [Jasper Oaks](https://open.spotify.com/artist/73JsvU8g0A36N6Kfptpd2B) | [Blessings](https://open.spotify.com/album/0kj1eYW7Of1jb8X7cJhPbj) | 2:39 | 2026-12-10 |  |
 | [Bloom](https://open.spotify.com/track/02jk5HBgunFBo9aUadlRHu) | [Arresø](https://open.spotify.com/artist/0BmJFwqURRCKIFX8hH0gV1) | [Bloom](https://open.spotify.com/album/0BLA0fY1p84dCuwXXagVxv) | 3:07 | 2024-09-13 | 2026-06-16 |
 | [Breath of Two](https://open.spotify.com/track/3IpULMAjxzyfSurkLaIDPU) | [Ventura Lumi](https://open.spotify.com/artist/0jQvAwzpHfMQhQc76iWBa4) | [Breath of Two](https://open.spotify.com/album/4cr9rnHidoVOKcPMOGcXlK) | 3:05 | 2025-02-13 |  |
 | [By the Seaside](https://open.spotify.com/track/7KAQD0hOEik8MhNdrsbkTM) | [Wolfgang Snow](https://open.spotify.com/artist/6FDOmi6UcqTevNjdwQfpsD) | [By the Seaside](https://open.spotify.com/album/02RgacYRMWFmUhJdLTG6sq) | 2:45 | 2024-03-15 | 2026-02-17 |
@@ -79,6 +80,7 @@
 | [Cinta](https://open.spotify.com/track/7icjqQq16HoJ00MDrkoeMg) | [Dalkhan Panova](https://open.spotify.com/artist/6KMc22ewdnaUlXvuijYVaV) | [Cinta](https://open.spotify.com/album/21BnnBlD0ssE2TzFwS87Pq) | 2:59 | 2023-04-18 | 2024-01-24 |
 | [Clear Path](https://open.spotify.com/track/2tCmr9BYhSjQilIomSM8EI) | [William Francisco](https://open.spotify.com/artist/2jQwLGGaI5zOgqc5SiMp7V) | [Clear Path](https://open.spotify.com/album/10tajn5McEnxj6z3B5KOqN) | 3:02 | 2023-03-10 | 2023-11-25 |
 | [Clearing the Sky](https://open.spotify.com/track/0ZUK6H840sAcIxsP6fyDrk) | [Morgondimma](https://open.spotify.com/artist/0mQskyOm143f9LT371ux2U) | [Clearing the Sky](https://open.spotify.com/album/52xq0AGgtQdbpbZs6Au2eF) | 2:59 | 2024-11-07 | 2026-06-16 |
+| [Cloud Drifting](https://open.spotify.com/track/3itrAS8LgQ3dU5X2O5vjs8) | [Gløwlight](https://open.spotify.com/artist/2yDoxETP17TJozaloeq5kW) | [Cloud Drifting](https://open.spotify.com/album/36XEP7x6kpl7wC3bNd0DC7) | 2:40 | 2026-12-10 |  |
 | [Cloud Jumping](https://open.spotify.com/track/00bauDnMAMynuMfOA9nGiq) | [Jasper van Dijk](https://open.spotify.com/artist/2tJxOuAdJASebFV6lgUBud) | [Cloud Jumping](https://open.spotify.com/album/3uNISiwQRief8WXrJt4qXd) | 3:11 | 2025-03-19 |  |
 | [Clouds](https://open.spotify.com/track/33l1uEq5p0vVp1cKuXJFg2) | [Allowe](https://open.spotify.com/artist/5Ny0uNpaaAVZb4ciJUuwH0) | [Clouds](https://open.spotify.com/album/4izO5batqa64VlIg9l1R9D) | 2:42 | 2026-01-20 |  |
 | [Colors Of Tomorrow](https://open.spotify.com/track/5UkYo3mcGKkkkp9aZmPW5b) | [Camilento](https://open.spotify.com/artist/4BekYfsPtsGwVk7Jda3NqR) | [Tranquilidad](https://open.spotify.com/album/06JP68CfOlaRpwdAoSpTXG) | 3:30 | 2023-05-29 | 2025-10-02 |
@@ -117,7 +119,7 @@
 | [Earlier](https://open.spotify.com/track/1dmEoll4KchskWuXqY9dNB) | [Avieone](https://open.spotify.com/artist/1xCASyEEWKBXSyHdRq9JOJ) | [Earlier](https://open.spotify.com/album/469ZLC0tiBBUMnfUfHpt0X) | 2:51 | 2024-05-06 | 2025-06-18 |
 | [Ease](https://open.spotify.com/track/1VdkBmlS8G3I3Gd3U8hvqz) | [Nocturne Sky](https://open.spotify.com/artist/30MbBEUSCsD7Na1UHEXTge) | [Ease](https://open.spotify.com/album/7f2N7tvzMta1ebMuuEIgJO) | 2:35 | 2026-06-15 |  |
 | [Ease](https://open.spotify.com/track/2m6zb3XrNa0PXSzeOhJwCm) | [Savannah De Lucia](https://open.spotify.com/artist/34RbwsKOFiGKnE7BE8zhQS) | [Ease](https://open.spotify.com/album/5MGZFRyxbDaBb0rMhMrGU7) | 3:12 | 2023-03-31 | 2024-06-11 |
-| [Echoes in the Still](https://open.spotify.com/track/5o3tMhWtKjuF3SwZMpKVwO) | [Aiden Solace](https://open.spotify.com/artist/0VSzQbYEIJV55G8q82YVBo) | [Echoes in the Still](https://open.spotify.com/album/1tbAyeHHboIouIzdWJa2Gy) | 2:23 | 2025-11-27 |  |
+| [Echoes in the Still](https://open.spotify.com/track/5o3tMhWtKjuF3SwZMpKVwO) | [Aiden Solace](https://open.spotify.com/artist/0VSzQbYEIJV55G8q82YVBo) | [Echoes in the Still](https://open.spotify.com/album/1tbAyeHHboIouIzdWJa2Gy) | 2:23 | 2025-11-27 | 2026-12-11 |
 | [Echoes of the Cosmos](https://open.spotify.com/track/27yFNUPLgwmWc9xljOi6Yl) | [Veda Orion](https://open.spotify.com/artist/4xQUbdmlGZNPkhWps7MDin) | [Echoes of the Cosmos](https://open.spotify.com/album/2Y2C9wlUku2lOv1YBPCYun) | 2:57 | 2025-01-09 |  |
 | [echoes of the gentle](https://open.spotify.com/track/12pC4ZLMCnU9Q0vBI7PwKn) | [spaceboy](https://open.spotify.com/artist/3lfl9i50OmqAoxWPNcZOTn) | [echoes of the gentle](https://open.spotify.com/album/2RMCIO1x4op733luakyOes) | 2:36 | 2025-11-27 |  |
 | [Embrace The Dream](https://open.spotify.com/track/7uaIKej96SpLAqJqWI0lsY) | [Magnetic Sky](https://open.spotify.com/artist/2YiNWdSsFnrHWK9uMKbRoY) | [Embrace The Dream](https://open.spotify.com/album/6FbMy7PSHoy2kGfPWvPvVl) | 2:33 | 2023-03-10 | 2023-09-09 |
@@ -147,6 +149,7 @@
 | [Experiences](https://open.spotify.com/track/2L3mMgKksOOmDjmNYVSGzt) | [Matheo Lyon](https://open.spotify.com/artist/5yBqlv8zkkzTmWN0TtjMf4) | [Experiences](https://open.spotify.com/album/02Zl4uHsDSYhZwOJNayz7J) | 2:39 | 2023-11-24 | 2025-06-18 |
 | [Exploring Eternity](https://open.spotify.com/track/2uL83umNBoXsuFjVtD6iOK) | [Tone Jacobs](https://open.spotify.com/artist/3uDLX7j7thpPkEANovcmlT) | [Exploring Eternity](https://open.spotify.com/album/7MVOhDlxQcLo3ex8LF1UN2) | 2:59 | 2024-03-15 | 2025-06-18 |
 | [Extensively](https://open.spotify.com/track/4Qha9RxNLLahCEDGJ6SVDn) | [Noah Florence](https://open.spotify.com/artist/6jzQUeRZexHKG2fjsCpmi6) | [Extensively](https://open.spotify.com/album/4yRZiTgskgwTeQNRUozKBd) | 2:52 | 2024-02-14 | 2025-06-18 |
+| [Eyes Closed](https://open.spotify.com/track/4U4QcClEwdbL7jft6ya45x) | [Beatrix Giqueaux](https://open.spotify.com/artist/3UEtEXDx8OGY1uVeguhgPg) | [Eyes Closed](https://open.spotify.com/album/71JfJM0dTpWUmLFSfYTmeZ) | 3:07 | 2026-12-10 |  |
 | [éternité](https://open.spotify.com/track/1UH0Sxy2Ahx7T8XQ6csGku) | [Eric Ardouin](https://open.spotify.com/artist/6OgJnPHALT6sZtk9En6QHj) | [éternité](https://open.spotify.com/album/4X3h5iylTfBFKTpjpsEWLc) | 3:19 | 2023-03-10 | 2024-03-16 |
 | [Faithful](https://open.spotify.com/track/2epHEGzdynPsNt6AXiBnC7) | [Ozo Nakuru](https://open.spotify.com/artist/2HhQt5oH01WtYFmwM2yVo7) | [Faithful](https://open.spotify.com/album/0DtDk3ENvhd5iZsTOqgAF2) | 2:47 | 2023-08-11 | 2024-07-18 |
 | [Feelings](https://open.spotify.com/track/0q4QzVVYRP2NGirmy1z9zK) | [Aëos](https://open.spotify.com/artist/7JJ61gTcUILWlF1uoRRZEV) | [A Process](https://open.spotify.com/album/4craptusdZEmwFbH3jpReC) | 2:39 | 2023-10-10 | 2024-03-16 |
@@ -172,6 +175,7 @@
 | [Gleam](https://open.spotify.com/track/0HRXHXtX7IWwX9tY3cZbEl) | [Centauri](https://open.spotify.com/artist/1Ao8elb7po99VD1sSNZqou) | [Gleam](https://open.spotify.com/album/50dwXWz00hl1zn3DAQ0EAU) | 2:32 | 2025-11-27 |  |
 | [Glowing](https://open.spotify.com/track/6CRq7TNq6nSv9YeLhdB7Ng) | [Nicoló Lorenzo](https://open.spotify.com/artist/01xttXNtYB50iJNkglJgXt) | [Glowing](https://open.spotify.com/album/64h97nR2BnK8OfCEJNjipy) | 3:13 | 2023-11-24 | 2025-01-10 |
 | [Goawave](https://open.spotify.com/track/0IFOX1ZCAZuDvKTcSCxBOa) | [Janinan.](https://open.spotify.com/artist/7tj72nDddYtKjWHdQ7YadH) | [Pantrana Calm](https://open.spotify.com/album/2wc8UqKag2QJgjtENEcCMW) | 3:16 | 2023-03-31 | 2024-05-07 |
+| [Gradient](https://open.spotify.com/track/1Xf0TWiWLeM2im9PnCKLVM) | [Andromeda Mist](https://open.spotify.com/artist/6sejPEipQ92HZ53LDbAjgy) | [Gradient](https://open.spotify.com/album/4r0RiiEOd9KgpliFX8C546) | 2:55 | 2026-12-10 |  |
 | [Growing Stronger](https://open.spotify.com/track/5Wamnt7wlwXHVtV89JRdLy) | [Phiala](https://open.spotify.com/artist/6Ix7ocKRGZU8XnVX9FiXuL) | [In The Light Of Hope](https://open.spotify.com/album/3pHnYILBlmIHv7MNOXw5iq) | 2:48 | 2023-03-31 | 2023-10-11 |
 | [Gruis Silentium](https://open.spotify.com/track/30XdBC7802TJIsTurWWI7T) | [Lukasti](https://open.spotify.com/artist/44iToUPW0yX9V7edv2ZgWd) | [Gruis Silentium](https://open.spotify.com/album/2ZzhFG4xH98UysJqdfuUUz) | 2:38 | 2024-01-23 |  |
 | [Guiding you home](https://open.spotify.com/track/4huwJgphs4FrI3GZC8KtoC) | [Ljusnan](https://open.spotify.com/artist/6kprss883ebiMmbGqz4ZMe) | [Guiding you home](https://open.spotify.com/album/5enmq1CDENGCWIbGBpfUIH) | 2:43 | 2025-05-06 |  |

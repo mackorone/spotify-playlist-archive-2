@@ -1,51 +1,15 @@
 {
-  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : KOMMANDER SAMO",
-  "num_followers": 144425,
+  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : R\u00e9my Adan",
+  "num_followers": 144492,
   "original_name": "Coup\u00e9 D\u00e9cal\u00e9",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIAJ+qmN+ObpohAAg1f+HGGdtj94",
+  "snapshot_id": "AAAAAAGgdrQ5xq20fv6jqe63HRwtAIIy",
   "tracks": [
     {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "PEHISAIR",
-        "url": "https://open.spotify.com/album/2crde7cMJSJFzuorwTYwow"
-      },
-      "artists": [
-        {
-          "name": "KOMMANDER SAMO",
-          "url": "https://open.spotify.com/artist/6ISXvRgrIwGbdIBahSp3iV"
-        },
-        {
-          "name": "Maa Bio",
-          "url": "https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb"
-        }
-      ],
-      "duration_ms": 100182,
-      "name": "PEHISAIR",
-      "url": "https://open.spotify.com/track/3KXEpfUgDz7wJKqZf8SV5Y"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "FAIS OH FAIS (1 COUP KO)",
-        "url": "https://open.spotify.com/album/3j4tdBgUxLNwYJVw0KYfOW"
-      },
-      "artists": [
-        {
-          "name": "Ste Milano",
-          "url": "https://open.spotify.com/artist/3z0zOzORjgGBn9NdYfgRYd"
-        }
-      ],
-      "duration_ms": 150504,
-      "name": "FAIS OH FAIS (1 COUP KO)",
-      "url": "https://open.spotify.com/track/6myxZn56qXV2JBDWZkCqJe"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "CASSE TES REINS",
         "url": "https://open.spotify.com/album/1Kcy09lwfBd5SRzP427GvQ"
@@ -61,7 +25,27 @@
       "url": "https://open.spotify.com/track/0cugMiKuEQqHj4faaNMR8h"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "\u00c7a Va Chauffer",
+        "url": "https://open.spotify.com/album/5xKaOcdKFw8CEwQKGVOKgF"
+      },
+      "artists": [
+        {
+          "name": "MNK OYEBI",
+          "url": "https://open.spotify.com/artist/3KDz3PsFWd87NRPtvOmlky"
+        },
+        {
+          "name": "JD LSK",
+          "url": "https://open.spotify.com/artist/6sYvVtA9vuxirfgrRZZxgJ"
+        }
+      ],
+      "duration_ms": 154366,
+      "name": "\u00c7a Va Chauffer",
+      "url": "https://open.spotify.com/track/1yWnkDKdzmvnIFxP86IVxa"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Supr\u00e9matie",
         "url": "https://open.spotify.com/album/74D1F1QzgjUiiMnWuyjLfq"
@@ -81,7 +65,7 @@
       "url": "https://open.spotify.com/track/5DzMfqbMkY4L20VvZMXWEl"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "YESSOU\u00c9",
         "url": "https://open.spotify.com/album/5Byd6Vob8suZ49j47Naag8"
@@ -97,7 +81,75 @@
       "url": "https://open.spotify.com/track/4xdFh8mBgHIV2vgdkTc1Lx"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "PEHISAIR",
+        "url": "https://open.spotify.com/album/2crde7cMJSJFzuorwTYwow"
+      },
+      "artists": [
+        {
+          "name": "KOMMANDER SAMO",
+          "url": "https://open.spotify.com/artist/6ISXvRgrIwGbdIBahSp3iV"
+        },
+        {
+          "name": "Maa Bio",
+          "url": "https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb"
+        }
+      ],
+      "duration_ms": 100182,
+      "name": "PEHISAIR",
+      "url": "https://open.spotify.com/track/3KXEpfUgDz7wJKqZf8SV5Y"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "1,2,3",
+        "url": "https://open.spotify.com/album/5njqGM1k9rh0z7B3JwYtKR"
+      },
+      "artists": [
+        {
+          "name": "Chouchou Salvador",
+          "url": "https://open.spotify.com/artist/44kNwZgajzrqZ2x1qKYohI"
+        }
+      ],
+      "duration_ms": 181620,
+      "name": "1,2,3",
+      "url": "https://open.spotify.com/track/6txbsYVebObIzfd26oFFfj"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "FAIS OH FAIS (1 COUP KO)",
+        "url": "https://open.spotify.com/album/3j4tdBgUxLNwYJVw0KYfOW"
+      },
+      "artists": [
+        {
+          "name": "Ste Milano",
+          "url": "https://open.spotify.com/artist/3z0zOzORjgGBn9NdYfgRYd"
+        }
+      ],
+      "duration_ms": 150504,
+      "name": "FAIS OH FAIS (1 COUP KO)",
+      "url": "https://open.spotify.com/track/6myxZn56qXV2JBDWZkCqJe"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Best Of DJ Arafat",
+        "url": "https://open.spotify.com/album/36E4Ue8a0lAO0jHMDmiqNK"
+      },
+      "artists": [
+        {
+          "name": "DJ Arafat",
+          "url": "https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8"
+        }
+      ],
+      "duration_ms": 276900,
+      "name": "Jonathan",
+      "url": "https://open.spotify.com/track/11JSSg1ZbE0BXKlEj5qEfO"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "MAISON B",
         "url": "https://open.spotify.com/album/1IP3m7sFLwnEZrlYQlEODo"
@@ -121,23 +173,23 @@
       "url": "https://open.spotify.com/track/2oKg3xtRJGNhFqpUux1u8G"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
-        "name": "1,2,3",
-        "url": "https://open.spotify.com/album/5njqGM1k9rh0z7B3JwYtKR"
+        "name": "Passer \u00e0 cot\u00e9",
+        "url": "https://open.spotify.com/album/6O8hSo39PIBT9LrEdQJ80F"
       },
       "artists": [
         {
-          "name": "Chouchou Salvador",
-          "url": "https://open.spotify.com/artist/44kNwZgajzrqZ2x1qKYohI"
+          "name": "Taf La R\u00e9f\u00e9rence",
+          "url": "https://open.spotify.com/artist/5CtDNucB5geU4uqT0SuqZv"
         }
       ],
-      "duration_ms": 181620,
-      "name": "1,2,3",
-      "url": "https://open.spotify.com/track/6txbsYVebObIzfd26oFFfj"
+      "duration_ms": 137142,
+      "name": "Passer \u00e0 cot\u00e9",
+      "url": "https://open.spotify.com/track/4L1HVDYcQdB30NwIjHWJhy"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "OMPUP",
         "url": "https://open.spotify.com/album/7tEDFdqTJTVI1fZi9x54rM"
@@ -157,10 +209,10 @@
       "url": "https://open.spotify.com/track/4hpJebPFK6wogLTC4MzJQT"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
-        "name": "Kedjevaratitude (Deluxe)",
-        "url": "https://open.spotify.com/album/3zg7GD5ljii4Dxrde910mH"
+        "name": "Kedjevaratitude",
+        "url": "https://open.spotify.com/album/6EqhI5aGnP7SdKzljcjDBJ"
       },
       "artists": [
         {
@@ -168,12 +220,32 @@
           "url": "https://open.spotify.com/artist/0aP3R0xostpYHSxtLFmny6"
         }
       ],
-      "duration_ms": 255614,
-      "name": "Buvez Doucement",
-      "url": "https://open.spotify.com/track/1JClBCHVPbFmlrJhS7oZ6X"
+      "duration_ms": 225985,
+      "name": "D\u00c9CAPSULEUR",
+      "url": "https://open.spotify.com/track/6SDUCSyKIkXlm4uNwZ1elB"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "PAPA HONOR\u00c9",
+        "url": "https://open.spotify.com/album/3oeVZbaxJgphr0mVeDId2k"
+      },
+      "artists": [
+        {
+          "name": "DRE-A",
+          "url": "https://open.spotify.com/artist/7fgp0tqyX3Rccl9P9042mE"
+        },
+        {
+          "name": "Maa Bio",
+          "url": "https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb"
+        }
+      ],
+      "duration_ms": 169714,
+      "name": "PAPA HONOR\u00c9",
+      "url": "https://open.spotify.com/track/3RdpwOu5Rk5hZCyq9LJwnb"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "SOUKINI",
         "url": "https://open.spotify.com/album/2WxaUTtxDmO0HBLVKScQTf"
@@ -193,119 +265,39 @@
       "url": "https://open.spotify.com/track/1O3wYYcOkLFH4HFCF7A02r"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
-        "name": "Ma derni\u00e8re relation",
-        "url": "https://open.spotify.com/album/754eLu0PvJWfP0vjma4Gai"
+        "name": "C'est Biama Qui Coordonne",
+        "url": "https://open.spotify.com/album/5zOLgXEs8SSMtt1K88ksM6"
       },
       "artists": [
-        {
-          "name": "Roseline Layo",
-          "url": "https://open.spotify.com/artist/3vrK28yYXzDOifqaD3YyEI"
-        }
-      ],
-      "duration_ms": 203211,
-      "name": "Ma derni\u00e8re relation",
-      "url": "https://open.spotify.com/track/4tUiQ4jkM3lPLzHeDI1nSC"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "\u00c7a Va Chauffer",
-        "url": "https://open.spotify.com/album/5xKaOcdKFw8CEwQKGVOKgF"
-      },
-      "artists": [
-        {
-          "name": "MNK OYEBI",
-          "url": "https://open.spotify.com/artist/3KDz3PsFWd87NRPtvOmlky"
-        },
-        {
-          "name": "JD LSK",
-          "url": "https://open.spotify.com/artist/6sYvVtA9vuxirfgrRZZxgJ"
-        }
-      ],
-      "duration_ms": 154366,
-      "name": "\u00c7a Va Chauffer",
-      "url": "https://open.spotify.com/track/1yWnkDKdzmvnIFxP86IVxa"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Tu as raison",
-        "url": "https://open.spotify.com/album/74tdSKOAqpi2PCR9flkUC0"
-      },
-      "artists": [
-        {
-          "name": "Dydy Yeman",
-          "url": "https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp"
-        }
-      ],
-      "duration_ms": 151168,
-      "name": "Tu as raison",
-      "url": "https://open.spotify.com/track/7sBCu0ZVvNWKC0AHivBGGE"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Vedette",
-        "url": "https://open.spotify.com/album/2ynPmfUjQAOPhKEv8BmJgt"
-      },
-      "artists": [
-        {
-          "name": "Azazou Satelite",
-          "url": "https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV"
-        }
-      ],
-      "duration_ms": 197562,
-      "name": "Vedette",
-      "url": "https://open.spotify.com/track/7sxebUxhdt4Rl5S43x4rkn"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Ou est Dos la",
-        "url": "https://open.spotify.com/album/2WKRypsch6ggIVQzjtVO6q"
-      },
-      "artists": [
-        {
-          "name": "Puissance 225",
-          "url": "https://open.spotify.com/artist/39MKS7R6rFb0JwY0Nglq7t"
-        },
         {
           "name": "Renard Barakissa",
           "url": "https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj"
-        },
-        {
-          "name": "Team2poy",
-          "url": "https://open.spotify.com/artist/29PYWKj290o1Mowz6cmuht"
-        },
-        {
-          "name": "Kadirov Mania",
-          "url": "https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK"
         }
       ],
-      "duration_ms": 225189,
-      "name": "Ou est Dos la",
-      "url": "https://open.spotify.com/track/68eS9kZwmS9LM8pc1c7wa6"
+      "duration_ms": 180018,
+      "name": "COUPER-COUPER",
+      "url": "https://open.spotify.com/track/6IC40SlghyZK2fI7D25B5V"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
-        "name": "Best Of DJ Arafat",
-        "url": "https://open.spotify.com/album/36E4Ue8a0lAO0jHMDmiqNK"
+        "name": "Biama Yacouba",
+        "url": "https://open.spotify.com/album/2LezrIZ0etl4wgUorwYExu"
       },
       "artists": [
         {
-          "name": "DJ Arafat",
-          "url": "https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8"
+          "name": "Daoudi le Kirikou",
+          "url": "https://open.spotify.com/artist/1GVBIJDTEKCVfHLwbcevz7"
         }
       ],
-      "duration_ms": 276900,
-      "name": "Jonathan",
-      "url": "https://open.spotify.com/track/11JSSg1ZbE0BXKlEj5qEfO"
+      "duration_ms": 137081,
+      "name": "Biama Yacouba",
+      "url": "https://open.spotify.com/track/5IsiQqDyhpvqIDuehfKpfl"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "TAPER LES PIEDS",
         "url": "https://open.spotify.com/album/15dg1FXD5FeDqLyrE0Bj2V"
@@ -333,43 +325,7 @@
       "url": "https://open.spotify.com/track/45ZUiFLGIZdGiK9dgg4mEs"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "PAPA HONOR\u00c9",
-        "url": "https://open.spotify.com/album/3oeVZbaxJgphr0mVeDId2k"
-      },
-      "artists": [
-        {
-          "name": "DRE-A",
-          "url": "https://open.spotify.com/artist/7fgp0tqyX3Rccl9P9042mE"
-        },
-        {
-          "name": "Maa Bio",
-          "url": "https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb"
-        }
-      ],
-      "duration_ms": 169714,
-      "name": "PAPA HONOR\u00c9",
-      "url": "https://open.spotify.com/track/3RdpwOu5Rk5hZCyq9LJwnb"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Biama Yacouba",
-        "url": "https://open.spotify.com/album/2LezrIZ0etl4wgUorwYExu"
-      },
-      "artists": [
-        {
-          "name": "Daoudi le Kirikou",
-          "url": "https://open.spotify.com/artist/1GVBIJDTEKCVfHLwbcevz7"
-        }
-      ],
-      "duration_ms": 137081,
-      "name": "Biama Yacouba",
-      "url": "https://open.spotify.com/track/5IsiQqDyhpvqIDuehfKpfl"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Djeneba Djaba",
         "url": "https://open.spotify.com/album/4y5SQcEOQN25EhFMYt3XpD"
@@ -385,71 +341,35 @@
       "url": "https://open.spotify.com/track/6Pt5lnHwIUAfnEXItAjmfp"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
-        "name": "Kedjevaratitude",
-        "url": "https://open.spotify.com/album/6EqhI5aGnP7SdKzljcjDBJ"
+        "name": "Ou est Dos la",
+        "url": "https://open.spotify.com/album/2WKRypsch6ggIVQzjtVO6q"
       },
       "artists": [
         {
-          "name": "Kedjevara",
-          "url": "https://open.spotify.com/artist/0aP3R0xostpYHSxtLFmny6"
-        }
-      ],
-      "duration_ms": 225985,
-      "name": "D\u00c9CAPSULEUR",
-      "url": "https://open.spotify.com/track/6SDUCSyKIkXlm4uNwZ1elB"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Taper Dedans",
-        "url": "https://open.spotify.com/album/5LDXH3W3AhhePbIBFTUmbN"
-      },
-      "artists": [
-        {
-          "name": "Bebi Philip",
-          "url": "https://open.spotify.com/artist/4DPAkF8h2JInYO0wOLQhRt"
-        }
-      ],
-      "duration_ms": 188571,
-      "name": "Taper Dedans",
-      "url": "https://open.spotify.com/track/5ZL0TuUEiQAxOXmQOe2VX3"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "C'est Biama Qui Coordonne",
-        "url": "https://open.spotify.com/album/5zOLgXEs8SSMtt1K88ksM6"
-      },
-      "artists": [
+          "name": "Puissance 225",
+          "url": "https://open.spotify.com/artist/39MKS7R6rFb0JwY0Nglq7t"
+        },
         {
           "name": "Renard Barakissa",
           "url": "https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj"
-        }
-      ],
-      "duration_ms": 180018,
-      "name": "COUPER-COUPER",
-      "url": "https://open.spotify.com/track/6IC40SlghyZK2fI7D25B5V"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Passer \u00e0 cot\u00e9",
-        "url": "https://open.spotify.com/album/6O8hSo39PIBT9LrEdQJ80F"
-      },
-      "artists": [
+        },
         {
-          "name": "Taf La R\u00e9f\u00e9rence",
-          "url": "https://open.spotify.com/artist/5CtDNucB5geU4uqT0SuqZv"
+          "name": "Team2poy",
+          "url": "https://open.spotify.com/artist/29PYWKj290o1Mowz6cmuht"
+        },
+        {
+          "name": "Kadirov Mania",
+          "url": "https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK"
         }
       ],
-      "duration_ms": 137142,
-      "name": "Passer \u00e0 cot\u00e9",
-      "url": "https://open.spotify.com/track/4L1HVDYcQdB30NwIjHWJhy"
+      "duration_ms": 225189,
+      "name": "Ou est Dos la",
+      "url": "https://open.spotify.com/track/68eS9kZwmS9LM8pc1c7wa6"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Hey Hey Hey",
         "url": "https://open.spotify.com/album/3I9uKzwAyjUVuS1FeC1E3i"
@@ -469,7 +389,91 @@
       "url": "https://open.spotify.com/track/2Tg6Wu10aa7m8q5TpgMFkX"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Kedjevaratitude (Deluxe)",
+        "url": "https://open.spotify.com/album/3zg7GD5ljii4Dxrde910mH"
+      },
+      "artists": [
+        {
+          "name": "Kedjevara",
+          "url": "https://open.spotify.com/artist/0aP3R0xostpYHSxtLFmny6"
+        }
+      ],
+      "duration_ms": 255614,
+      "name": "Buvez Doucement",
+      "url": "https://open.spotify.com/track/1JClBCHVPbFmlrJhS7oZ6X"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Changer de c\u00f4t\u00e9",
+        "url": "https://open.spotify.com/album/78hiKUxmKL9yefF86CBx3F"
+      },
+      "artists": [
+        {
+          "name": "Serge Beynaud",
+          "url": "https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1"
+        }
+      ],
+      "duration_ms": 148444,
+      "name": "Changer de c\u00f4t\u00e9",
+      "url": "https://open.spotify.com/track/3CiJTm2KpuIi9SCA4pzsw6"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Tu as raison",
+        "url": "https://open.spotify.com/album/74tdSKOAqpi2PCR9flkUC0"
+      },
+      "artists": [
+        {
+          "name": "Dydy Yeman",
+          "url": "https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp"
+        }
+      ],
+      "duration_ms": 151168,
+      "name": "Tu as raison",
+      "url": "https://open.spotify.com/track/7sBCu0ZVvNWKC0AHivBGGE"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Vedette",
+        "url": "https://open.spotify.com/album/2ynPmfUjQAOPhKEv8BmJgt"
+      },
+      "artists": [
+        {
+          "name": "Azazou Satelite",
+          "url": "https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV"
+        }
+      ],
+      "duration_ms": 197562,
+      "name": "Vedette",
+      "url": "https://open.spotify.com/track/7sxebUxhdt4Rl5S43x4rkn"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Tout G\u00e2ter",
+        "url": "https://open.spotify.com/album/6CtOfC85KPHTrjQnFdOAHj"
+      },
+      "artists": [
+        {
+          "name": "Agato",
+          "url": "https://open.spotify.com/artist/7sDqcdPnwu8MAy5zulMiNz"
+        },
+        {
+          "name": "Kadirov Mania",
+          "url": "https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK"
+        }
+      ],
+      "duration_ms": 133987,
+      "name": "Tout G\u00e2ter",
+      "url": "https://open.spotify.com/track/0QmQ5s3lDH9BA1GiXqW8aW"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Manger la vie",
         "url": "https://open.spotify.com/album/3BNjYbqQZAE8XlVyrE0hhm"
@@ -493,7 +497,55 @@
       "url": "https://open.spotify.com/track/6qn92Gi1AjfrCNdquj4zJn"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Petit Mapouka",
+        "url": "https://open.spotify.com/album/2wrbK7ii7ZQ4RsfrmQMXE8"
+      },
+      "artists": [
+        {
+          "name": "Taf La R\u00e9f\u00e9rence",
+          "url": "https://open.spotify.com/artist/5CtDNucB5geU4uqT0SuqZv"
+        }
+      ],
+      "duration_ms": 126708,
+      "name": "Petit Mapouka",
+      "url": "https://open.spotify.com/track/0STTtdPLNdi1NhrGNFHOk9"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Taper Dedans",
+        "url": "https://open.spotify.com/album/5LDXH3W3AhhePbIBFTUmbN"
+      },
+      "artists": [
+        {
+          "name": "Bebi Philip",
+          "url": "https://open.spotify.com/artist/4DPAkF8h2JInYO0wOLQhRt"
+        }
+      ],
+      "duration_ms": 188571,
+      "name": "Taper Dedans",
+      "url": "https://open.spotify.com/track/5ZL0TuUEiQAxOXmQOe2VX3"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Ma derni\u00e8re relation",
+        "url": "https://open.spotify.com/album/754eLu0PvJWfP0vjma4Gai"
+      },
+      "artists": [
+        {
+          "name": "Roseline Layo",
+          "url": "https://open.spotify.com/artist/3vrK28yYXzDOifqaD3YyEI"
+        }
+      ],
+      "duration_ms": 203211,
+      "name": "Ma derni\u00e8re relation",
+      "url": "https://open.spotify.com/track/4tUiQ4jkM3lPLzHeDI1nSC"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Biama Brut Reverse",
         "url": "https://open.spotify.com/album/3xoYfNYq0K6abXFOyAIhIO"
@@ -517,7 +569,27 @@
       "url": "https://open.spotify.com/track/2cql6AVi8ktgedXr4RAFR0"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "C'est pas wozo",
+        "url": "https://open.spotify.com/album/1IujIjez06l2xNaUXVZ8a1"
+      },
+      "artists": [
+        {
+          "name": "OROCHIMAROU LE P1",
+          "url": "https://open.spotify.com/artist/3z5knTH2dm5laoiLE82lw2"
+        },
+        {
+          "name": "Chouchou Salvador",
+          "url": "https://open.spotify.com/artist/44kNwZgajzrqZ2x1qKYohI"
+        }
+      ],
+      "duration_ms": 499200,
+      "name": "C'est pas wozo",
+      "url": "https://open.spotify.com/track/1XictgyMjLVMAPk7XtjcIj"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Tourbillon (feat. Serge Beynaud)",
         "url": "https://open.spotify.com/album/4v67MEPOSosqao8IdgQKfK"
@@ -537,23 +609,7 @@
       "url": "https://open.spotify.com/track/2cfMRPnLYhnshvaGqMpAF3"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Unique",
-        "url": "https://open.spotify.com/album/4wsS0vbxRyaG7AR5pIluwe"
-      },
-      "artists": [
-        {
-          "name": "DJ Arafat",
-          "url": "https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8"
-        }
-      ],
-      "duration_ms": 228760,
-      "name": "Gbachina",
-      "url": "https://open.spotify.com/track/3Pqqojb8FEEjNAs5lGmZfU"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "L'argent (\u00e9dit radio)",
         "url": "https://open.spotify.com/album/3KAtQJJwGXNyfaLTlfy1kd"
@@ -573,23 +629,55 @@
       "url": "https://open.spotify.com/track/2H9VxV7TLn6QxFQWJ6Mbpl"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
-        "name": "Petit Mapouka",
-        "url": "https://open.spotify.com/album/2wrbK7ii7ZQ4RsfrmQMXE8"
+        "name": "VISION 360",
+        "url": "https://open.spotify.com/album/74mTVUcNRjWV2DMi7ZwQmC"
       },
       "artists": [
         {
-          "name": "Taf La R\u00e9f\u00e9rence",
-          "url": "https://open.spotify.com/artist/5CtDNucB5geU4uqT0SuqZv"
+          "name": "Safarel Obiang",
+          "url": "https://open.spotify.com/artist/6AmjB7L0xr4B5iriGwHjxK"
         }
       ],
-      "duration_ms": 126708,
-      "name": "Petit Mapouka",
-      "url": "https://open.spotify.com/track/0STTtdPLNdi1NhrGNFHOk9"
+      "duration_ms": 189780,
+      "name": "LA MADRE",
+      "url": "https://open.spotify.com/track/0lE6JyAQg2Ydfv8XxUGcAY"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "Unique",
+        "url": "https://open.spotify.com/album/4wsS0vbxRyaG7AR5pIluwe"
+      },
+      "artists": [
+        {
+          "name": "DJ Arafat",
+          "url": "https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8"
+        }
+      ],
+      "duration_ms": 228760,
+      "name": "Gbachina",
+      "url": "https://open.spotify.com/track/3Pqqojb8FEEjNAs5lGmZfU"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "David Fofana",
+        "url": "https://open.spotify.com/album/4hICyNZfHx1LgA1QmRbdsp"
+      },
+      "artists": [
+        {
+          "name": "Debordo Leekunfa",
+          "url": "https://open.spotify.com/artist/5FifERNGZjGW4axWwm0Q8f"
+        }
+      ],
+      "duration_ms": 197209,
+      "name": "David Fofana",
+      "url": "https://open.spotify.com/track/1sYgGGP9aOTpoWjZOJAeyC"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Joie de vivre",
         "url": "https://open.spotify.com/album/1MoRrKBL21mPAadwg176uj"
@@ -613,135 +701,7 @@
       "url": "https://open.spotify.com/track/3InJx4AQ1fyI67sGLWNapb"
     },
     {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Tout G\u00e2ter",
-        "url": "https://open.spotify.com/album/6CtOfC85KPHTrjQnFdOAHj"
-      },
-      "artists": [
-        {
-          "name": "Agato",
-          "url": "https://open.spotify.com/artist/7sDqcdPnwu8MAy5zulMiNz"
-        },
-        {
-          "name": "Kadirov Mania",
-          "url": "https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK"
-        }
-      ],
-      "duration_ms": 133987,
-      "name": "Tout G\u00e2ter",
-      "url": "https://open.spotify.com/track/0QmQ5s3lDH9BA1GiXqW8aW"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "Changer de c\u00f4t\u00e9",
-        "url": "https://open.spotify.com/album/78hiKUxmKL9yefF86CBx3F"
-      },
-      "artists": [
-        {
-          "name": "Serge Beynaud",
-          "url": "https://open.spotify.com/artist/5ec33wcEQ79fGKDP3SK6D1"
-        }
-      ],
-      "duration_ms": 148444,
-      "name": "Changer de c\u00f4t\u00e9",
-      "url": "https://open.spotify.com/track/3CiJTm2KpuIi9SCA4pzsw6"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "VISION 360",
-        "url": "https://open.spotify.com/album/74mTVUcNRjWV2DMi7ZwQmC"
-      },
-      "artists": [
-        {
-          "name": "Safarel Obiang",
-          "url": "https://open.spotify.com/artist/6AmjB7L0xr4B5iriGwHjxK"
-        }
-      ],
-      "duration_ms": 189780,
-      "name": "LA MADRE",
-      "url": "https://open.spotify.com/track/0lE6JyAQg2Ydfv8XxUGcAY"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "C'est pas wozo",
-        "url": "https://open.spotify.com/album/1IujIjez06l2xNaUXVZ8a1"
-      },
-      "artists": [
-        {
-          "name": "OROCHIMAROU LE P1",
-          "url": "https://open.spotify.com/artist/3z5knTH2dm5laoiLE82lw2"
-        },
-        {
-          "name": "Chouchou Salvador",
-          "url": "https://open.spotify.com/artist/44kNwZgajzrqZ2x1qKYohI"
-        }
-      ],
-      "duration_ms": 499200,
-      "name": "C'est pas wozo",
-      "url": "https://open.spotify.com/track/1XictgyMjLVMAPk7XtjcIj"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "On cherche",
-        "url": "https://open.spotify.com/album/66ZRr2721oUC72HVNvIzIR"
-      },
-      "artists": [
-        {
-          "name": "Momo Hayek",
-          "url": "https://open.spotify.com/artist/1oP2Sl67EVqRA4Khgriski"
-        },
-        {
-          "name": "Azazou Satelite",
-          "url": "https://open.spotify.com/artist/4IvJKBoOsYWf433rkicglV"
-        },
-        {
-          "name": "La Team Gbozon",
-          "url": "https://open.spotify.com/artist/35mGvtGQqhlBOQV0UlvgrC"
-        }
-      ],
-      "duration_ms": 174837,
-      "name": "On cherche",
-      "url": "https://open.spotify.com/track/3JbKyQ1ebDGbl4drpUiR33"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "BOULER",
-        "url": "https://open.spotify.com/album/61YV66IXOaMUnlhoTxx15D"
-      },
-      "artists": [
-        {
-          "name": "Dydy Yeman",
-          "url": "https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp"
-        }
-      ],
-      "duration_ms": 144000,
-      "name": "BOULER",
-      "url": "https://open.spotify.com/track/5TXQdQ1GqzgVcJ9AcRwWX6"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
-      "album": {
-        "name": "David Fofana",
-        "url": "https://open.spotify.com/album/4hICyNZfHx1LgA1QmRbdsp"
-      },
-      "artists": [
-        {
-          "name": "Debordo Leekunfa",
-          "url": "https://open.spotify.com/artist/5FifERNGZjGW4axWwm0Q8f"
-        }
-      ],
-      "duration_ms": 197209,
-      "name": "David Fofana",
-      "url": "https://open.spotify.com/track/1sYgGGP9aOTpoWjZOJAeyC"
-    },
-    {
-      "added_at": "2026-12-03 23:00:24",
+      "added_at": "2026-12-10 23:00:19",
       "album": {
         "name": "Eh pardon (kpelouai)",
         "url": "https://open.spotify.com/album/728O99oW2IRGrcSrseUzP8"
@@ -763,6 +723,22 @@
       "duration_ms": 164363,
       "name": "Eh pardon (kpelouai)",
       "url": "https://open.spotify.com/track/1ehudC9bv5lxFm4rfyW9Te"
+    },
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "BOULER",
+        "url": "https://open.spotify.com/album/61YV66IXOaMUnlhoTxx15D"
+      },
+      "artists": [
+        {
+          "name": "Dydy Yeman",
+          "url": "https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp"
+        }
+      ],
+      "duration_ms": 144000,
+      "name": "BOULER",
+      "url": "https://open.spotify.com/track/5TXQdQ1GqzgVcJ9AcRwWX6"
     }
   ],
   "unique_name": "Coup\u00e9 D\u00e9cal\u00e9",

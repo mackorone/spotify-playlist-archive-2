@@ -4,7 +4,7 @@
 
 > ¡Trópico y vanguardia! Deja que la brisa impulse tu espíritu.
 
-214 songs - 11 hr 45 min
+215 songs - 11 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -118,6 +118,7 @@
 | [La Profecía](https://open.spotify.com/track/0F9ZlOWNY2XqRwiWdQp31M) | [Dimeloking](https://open.spotify.com/artist/4LVVm4QddeluNJAUuiCqRz), [Luister La Voz](https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII), [Jesda](https://open.spotify.com/artist/3k8RZeW0DvMe6jupiIJXsz) | [La Profecía](https://open.spotify.com/album/6jPar1LGHn0S3WD6WDQskG) | 3:12 | 2025-05-30 | 2026-06-20 |
 | [La Samaria](https://open.spotify.com/track/7ieuslYMSCaz2xTqq8jIPL) | [Bomba Estéreo](https://open.spotify.com/artist/5n9bMYfz9qss2VOW89EVs2), [Carlos Vives](https://open.spotify.com/artist/4vhNDa5ycK0ST968ek7kRr) | [La Samaria](https://open.spotify.com/album/3z05HWXEIBe1YJhLS0K6bd) | 3:33 | 2025-10-10 |  |
 | [La Tormenta](https://open.spotify.com/track/5DLVjkvxxLJprV4CcXkG02) | [Rawayana](https://open.spotify.com/artist/2AbQwU2cuEGfD465wCXlg2), [Servando](https://open.spotify.com/artist/4dUTDxayFeWfiZzxJNQfDS) | [La Tormenta](https://open.spotify.com/album/0UZCLEQ1PqcpUKg2n2hh8w) | 2:26 | 2024-06-28 | 2026-02-21 |
+| [Lily](https://open.spotify.com/track/0lXlzEcn29QmEMxlVgNwA7) | [Zaider](https://open.spotify.com/artist/5Wuz885csKSCJoBNsOSCxz), [DJ Maff](https://open.spotify.com/artist/5CKb0P2vvpC9JD7wjB80gu) | [Este es Zaider](https://open.spotify.com/album/2YSnx0trq7Fcb6EnJIaWEw) | 2:13 | 2026-12-11 |  |
 | [Linda](https://open.spotify.com/track/77KDRAKMs1dRirOgKOKM9j) | [Barboza](https://open.spotify.com/artist/0HN3uHZSS2Bosw1cFImLVG) | [AFRO RED 2](https://open.spotify.com/album/2hbLXNfQdvgStp3QJN9HNg) | 2:23 | 2026-05-22 |  |
 | [Lluvia](https://open.spotify.com/track/51nUeUiBWGoCrsWIMM6qBC) | [Reyna Tropical](https://open.spotify.com/artist/7i6bx5ASeX99tjQYqahDXL) | [Sol Y Lluvia](https://open.spotify.com/album/7dvh8EBJFZLom05NRjmiH7) | 3:38 | 2025-05-30 | 2026-09-19 |
 | [Loco Playa](https://open.spotify.com/track/3xLMxECVQRoP91T0XJHgtw) | [El General Villamil](https://open.spotify.com/artist/4GxlWANYiVFKSVePnKnDWH) | [Los Playa Vol\. 1](https://open.spotify.com/album/61vafBpcTWyrolKZCND8lq) | 3:37 | 2023-04-28 | 2026-09-19 |

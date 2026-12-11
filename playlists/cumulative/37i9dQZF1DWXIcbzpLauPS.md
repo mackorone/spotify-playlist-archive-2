@@ -4,7 +4,7 @@
 
 > the best new metalcore\. where brutality and technicality collide\. Cover: Bullet For My Valentine
 
-1,776 songs - 4 day 11 hr 51 min
+1,777 songs - 4 day 11 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -184,7 +184,7 @@
 | [Birth of the Butcher](https://open.spotify.com/track/7vsIRXXqtHBFbEhcd9lwtB) | [The Last Ten Seconds of Life](https://open.spotify.com/artist/3AESf0xMv9HSc3svVqypnY) | [Birth of the Butcher](https://open.spotify.com/album/4Zvc0dmE82sOd9sg4RDZc7) | 4:46 | 2022-07-13 | 2022-07-23 |
 | [Bite](https://open.spotify.com/track/365grxI8WwDhxJjATgww6x) | [Releasing the Waves](https://open.spotify.com/artist/5A4v8rwF0FJ63WN6qYZb0W) | [Bite](https://open.spotify.com/album/1VMN2NrnFunYKfBPDBFg75) | 3:11 | 2024-03-27 | 2024-05-11 |
 | [BITE BACK](https://open.spotify.com/track/2y7sX1o0HqC3OBgIcLjFZM) | [Wake Up Hate](https://open.spotify.com/artist/6ifZyHLaUfu3ViOaGfz8fk) | [BITE BACK](https://open.spotify.com/album/3BScXuhIsMKsP7cWzIwvIZ) | 2:04 | 2022-04-22 | 2022-06-24 |
-| [Bite My Tongue](https://open.spotify.com/track/1lVVrp2i3VJtqalIxDHcwh) | [Halocene](https://open.spotify.com/artist/1S4xN9nvW5vlFoRBisdxUL), [Holding Absence](https://open.spotify.com/artist/2tl280wIokrLjabzrSKTgU) | [Bite My Tongue](https://open.spotify.com/album/1yECpaWjbl5Msiip8xPMKs) | 3:29 | 2025-06-20 |  |
+| [Bite My Tongue](https://open.spotify.com/track/1lVVrp2i3VJtqalIxDHcwh) | [Halocene](https://open.spotify.com/artist/1S4xN9nvW5vlFoRBisdxUL), [Holding Absence](https://open.spotify.com/artist/2tl280wIokrLjabzrSKTgU) | [Bite My Tongue](https://open.spotify.com/album/1yECpaWjbl5Msiip8xPMKs) | 3:29 | 2025-06-20 | 2026-12-11 |
 | [Bite Your Tongue](https://open.spotify.com/track/1lnW6hdkIDZU6JA53R0emi) | [Attila](https://open.spotify.com/artist/4Uv5bceTJ2h3tLlssUNDNP) | [Bite Your Tongue](https://open.spotify.com/album/0nlj4yiTOT5UrrvIHX19MM) | 3:18 | 2023-05-05 | 2024-04-13 |
 | [Bitter Dose](https://open.spotify.com/track/7mQ0mI6nXerXqEJgR2LH0x) | [Secrets](https://open.spotify.com/artist/1TRVqozKc5Qk1cjwRdWBSl) | [SEARCHING FOR THE THINGS WE DON’T WISH TO FIND](https://open.spotify.com/album/5M7MNHzm2FsygfmYYiAsuT) | 3:23 | 2026-11-06 |  |
 | [bitter friend](https://open.spotify.com/track/3qvwWDx9xOH4PmPaTXOj0d) | [thrown](https://open.spotify.com/artist/5eBCPtU2iPbzuMRre9BePt) | [EXCESSIVE GUILT](https://open.spotify.com/album/7KeaMmH9Y4ebUiO3dYvhvd) | 1:54 | 2024-08-30 | 2026-01-31 |
@@ -224,6 +224,7 @@
 | [Blood Pact](https://open.spotify.com/track/5aS14v4x5nkDvks91OhuoI) | [Fit For A King](https://open.spotify.com/artist/0OgdRTPItr9dw4XYp4JJUx) | [Blood Pact](https://open.spotify.com/album/41HtOA4cWgCaIj4BWgb3zU) | 2:52 | 2026-06-16 |  |
 | [Blood Spiller](https://open.spotify.com/track/4U0ZkhJ5q8JOFzDhRrCsVI) | [Cave In](https://open.spotify.com/artist/5m2NwwPj4pzGQC0PQwMBWi) | [Blood Spiller](https://open.spotify.com/album/4INTfLLX0IkZALmFceJKuZ) | 4:01 | 2022-04-29 | 2022-06-11 |
 | [Blood Upon The Ashes](https://open.spotify.com/track/6gj0BlbkoBTW4ZVmHCciLd) | [Killswitch Engage](https://open.spotify.com/artist/37394IP6uhnjIpsawpMu4l) | [Blood Upon The Ashes](https://open.spotify.com/album/24BF7eMmRX9P6ngEmMltZx) | 3:44 | 2025-06-06 | 2026-01-31 |
+| [Bloodline](https://open.spotify.com/track/7wlRF5vHF6xrAyIGddqEMW) | [BRACES](https://open.spotify.com/artist/1oZBET0PBRusndmvbnlz9W), [Sugar Spine](https://open.spotify.com/artist/2xevVC5j2Ink2VeA2wnwkR) | [Bloodline](https://open.spotify.com/album/1jwZWjk9mttXveDUoXKpNA) | 3:38 | 2026-11-20 |  |
 | [Bloodlust](https://open.spotify.com/track/6T7preBNlVqzcA8NQmVFKl) | [Acres](https://open.spotify.com/artist/3y43zXffnLmhyQD1K4QCmD) | [Bloodlust](https://open.spotify.com/album/5ePWD5FNq6tUb5DwOPHPMm) | 3:12 | 2025-03-14 | 2025-03-31 |
 | [Bloodlust](https://open.spotify.com/track/0EJ9cdzNwraAU0yzwGL2ZE) | [Dayseeker](https://open.spotify.com/artist/5FjQVp1Lb0kltmwIuu5kfj) | [Bloodlust](https://open.spotify.com/album/0bgNfjHXv1wHZjvoRlLA0D) | 3:29 | 2025-09-26 | 2026-06-16 |
 | [Bloodworm](https://open.spotify.com/track/5Pjh6ASGIGPUBPHUBVkx3V) | [Kingdom Of Giants](https://open.spotify.com/artist/77rcxvpDqP78d90dL3DNNe) | [Bloodworm](https://open.spotify.com/album/3FhzcYTV0wpJjVlw7mf3D4) | 3:14 | 2024-08-25 | 2024-09-21 |

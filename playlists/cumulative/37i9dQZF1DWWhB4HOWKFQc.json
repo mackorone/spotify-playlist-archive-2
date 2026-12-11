@@ -775,6 +775,24 @@
     },
     {
       "album": {
+        "name": "Being Funny In A Foreign Language",
+        "url": "https://open.spotify.com/album/0kvoCDiWdZ7eHPW7xvdg3z"
+      },
+      "artists": [
+        {
+          "name": "The 1975",
+          "url": "https://open.spotify.com/artist/3mIj9lX2MWuHmhNCA7LSCW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 326490,
+      "name": "About You",
+      "url": "https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg"
+    },
+    {
+      "album": {
         "name": "Abracadabra",
         "url": "https://open.spotify.com/album/2I6LyArz82waG94e9V5B9d"
       },
@@ -3737,6 +3755,24 @@
     },
     {
       "album": {
+        "name": "Say Hello",
+        "url": "https://open.spotify.com/album/2FErGv1XEA6AvWRHKshaiq"
+      },
+      "artists": [
+        {
+          "name": "Hello",
+          "url": "https://open.spotify.com/artist/331FgHQY4UqD04DAW7lG08"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 284005,
+      "name": "Biarkan Berlalu",
+      "url": "https://open.spotify.com/track/1kSZWttv6dzvR0dy2mOrb8"
+    },
+    {
+      "album": {
         "name": "Madagascar: Escape 2 Africa (Music From The Motion Picture)",
         "url": "https://open.spotify.com/album/0a6NsOaOzlrubGl3htyVWG"
       },
@@ -3828,6 +3864,24 @@
       "duration_ms": 231093,
       "name": "Bila Memang Kamu",
       "url": "https://open.spotify.com/track/3LQDUCmBfo12tYCbr6Acyr"
+    },
+    {
+      "album": {
+        "name": "This Is Souljah",
+        "url": "https://open.spotify.com/album/4Jaic9gFyuDSr9cEEJ6Owf"
+      },
+      "artists": [
+        {
+          "name": "Souljah",
+          "url": "https://open.spotify.com/artist/2OUT0ugpzUB1AD5PhKeztB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237600,
+      "name": "Bilang I Love You",
+      "url": "https://open.spotify.com/track/7b21tasYflHApqfgpzz3hy"
     },
     {
       "album": {
@@ -5186,7 +5240,7 @@
       ],
       "date_added": "2026-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 194833,
       "name": "Celah Hati",
       "url": "https://open.spotify.com/track/5gvSgp1iKPkdTq6kNzvKv2"
@@ -5450,7 +5504,7 @@
       ],
       "date_added": "2026-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 480186,
       "name": "Cinderella (feat. Ty Dolla $ign)",
       "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb"
@@ -5680,7 +5734,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182626,
       "name": "Close To Me",
       "url": "https://open.spotify.com/track/2GjMaJ7DacMIkgoe8oMXGg"
@@ -6574,6 +6628,24 @@
       "duration_ms": 264836,
       "name": "Damocles",
       "url": "https://open.spotify.com/track/3enIFKYJKSVyjXVzmup28I"
+    },
+    {
+      "album": {
+        "name": "Andra & The Backbone",
+        "url": "https://open.spotify.com/album/2puZQ79KT5q5RPae7khveD"
+      },
+      "artists": [
+        {
+          "name": "Andra & The Backbone",
+          "url": "https://open.spotify.com/artist/4ucwey7FxkHXkLK7jSfevU"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219614,
+      "name": "Dan Tidurlah",
+      "url": "https://open.spotify.com/track/5gACWKaHuUHPoEkB2oFwUC"
     },
     {
       "album": {
@@ -8300,7 +8372,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 151500,
       "name": "Earrings",
       "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ"
@@ -11403,6 +11475,28 @@
     },
     {
       "album": {
+        "name": "Blood, Sweat & 3 Years",
+        "url": "https://open.spotify.com/album/0KQDN58Lz8CXOsfIG6tQ7X"
+      },
+      "artists": [
+        {
+          "name": "Cash Cash",
+          "url": "https://open.spotify.com/artist/1LOB7jTeEV14pHai6EXSzF"
+        },
+        {
+          "name": "Christina Perri",
+          "url": "https://open.spotify.com/artist/7H55rcKCfwqkyDFH9wpKM6"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197840,
+      "name": "Hero (feat. Christina Perri)",
+      "url": "https://open.spotify.com/track/5g1BARk25uUJtEPSUwcjnU"
+    },
+    {
+      "album": {
         "name": "Raymond v Raymond (Expanded Edition)",
         "url": "https://open.spotify.com/album/6A1F3Fkq5dYeYYNkXflcTX"
       },
@@ -13980,7 +14074,7 @@
       ],
       "date_added": "2024-06-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 242721,
       "name": "Just Give Me a Reason (feat. Nate Ruess)",
       "url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e"
@@ -14225,6 +14319,28 @@
     },
     {
       "album": {
+        "name": "DEKADE",
+        "url": "https://open.spotify.com/album/3u9tjjOT8BMthxEWTHEKnd"
+      },
+      "artists": [
+        {
+          "name": "Rossa",
+          "url": "https://open.spotify.com/artist/0ygQsC5td2maGmglpzd7tp"
+        },
+        {
+          "name": "Afgan",
+          "url": "https://open.spotify.com/artist/4cgBCGxtlfap2g6jveB7du"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254013,
+      "name": "Kamu Yang Kutunggu",
+      "url": "https://open.spotify.com/track/74BiaL9yVAymu3BTPTaBnj"
+    },
+    {
+      "album": {
         "name": "Meraih Bintang",
         "url": "https://open.spotify.com/album/4PO8qNb2v8Xef5ixuWZTRL"
       },
@@ -14404,6 +14520,24 @@
       "duration_ms": 251091,
       "name": "Kau Selalu Di Hati",
       "url": "https://open.spotify.com/track/0rWP5ruLWqfARc6lOr0XXv"
+    },
+    {
+      "album": {
+        "name": "Kau Yang Memilih Aku",
+        "url": "https://open.spotify.com/album/4wZohsQVTFQAU7xCbkQgyp"
+      },
+      "artists": [
+        {
+          "name": "Syahrini",
+          "url": "https://open.spotify.com/artist/1m4Yv3TVgz8GZG7OAMK7mA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265533,
+      "name": "Kau Yang Memilih Aku",
+      "url": "https://open.spotify.com/track/11pHfMjhABy0jBZYdQORuX"
     },
     {
       "album": {
@@ -16915,6 +17049,24 @@
     },
     {
       "album": {
+        "name": "Love, Youth, You, Ch. 1",
+        "url": "https://open.spotify.com/album/7j9m5lJCGc6PTyFH9KimAz"
+      },
+      "artists": [
+        {
+          "name": "Celine & Nadya",
+          "url": "https://open.spotify.com/artist/4OGf00YGOzQiuIjQdhiYTy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197000,
+      "name": "Lugu",
+      "url": "https://open.spotify.com/track/0VpYj9jndkaPDthq4edPyE"
+    },
+    {
+      "album": {
         "name": "So Good",
         "url": "https://open.spotify.com/album/5YLRVHDVRw3QqWbeTGpC5B"
       },
@@ -17136,6 +17288,28 @@
       "duration_ms": 128920,
       "name": "main-main!",
       "url": "https://open.spotify.com/track/40tAi41702KbnQcWQjSPwZ"
+    },
+    {
+      "album": {
+        "name": "LIGA BESAR",
+        "url": "https://open.spotify.com/album/5681nFmaVbRtrj66f7xnbS"
+      },
+      "artists": [
+        {
+          "name": "Tenxi",
+          "url": "https://open.spotify.com/artist/6vP4azTCk053nGL0xAYnVH"
+        },
+        {
+          "name": "dia",
+          "url": "https://open.spotify.com/artist/6WgjNWwGACXaBy7NZripBu"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175522,
+      "name": "Makasih Tuhan",
+      "url": "https://open.spotify.com/track/5LaIWHtl9M5clEMDZjvQuT"
     },
     {
       "album": {
@@ -17851,6 +18025,28 @@
     },
     {
       "album": {
+        "name": "Maukah Kau Menikah Denganku?",
+        "url": "https://open.spotify.com/album/0sTN6uIgTfg5foiUDXAcOJ"
+      },
+      "artists": [
+        {
+          "name": "Judika",
+          "url": "https://open.spotify.com/artist/5fS7aONqrIhiw6YzgKVOsd"
+        },
+        {
+          "name": "Tiroy Sihotang",
+          "url": "https://open.spotify.com/artist/4j3ddH7rNFJtEGOPu9XCPj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252200,
+      "name": "Maukah Kau Menikah Denganku?",
+      "url": "https://open.spotify.com/track/003fbsliPwJfMgylqwcoyV"
+    },
+    {
+      "album": {
         "name": "When The Phone Rings, Pt. 4 (Original Soundtrack)",
         "url": "https://open.spotify.com/album/5AWmbhkgfUQIoNSxcwIVYi"
       },
@@ -18180,7 +18376,7 @@
       ],
       "date_added": "2023-11-09",
       "date_added_asterisk": false,
-      "date_removed": "2024-04-19",
+      "date_removed": null,
       "duration_ms": 263800,
       "name": "Mengapa",
       "url": "https://open.spotify.com/track/1QgYZyDzY22JkXbAuoYZBe"
@@ -21382,7 +21578,7 @@
       ],
       "date_added": "2026-07-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 215834,
       "name": "past life",
       "url": "https://open.spotify.com/track/2MIpkAQVJqQIDf9k4YWoHR"
@@ -22759,6 +22955,24 @@
     },
     {
       "album": {
+        "name": "Pundhutna Rembulan",
+        "url": "https://open.spotify.com/album/4DjSfv06jyJJBAK3izQUbW"
+      },
+      "artists": [
+        {
+          "name": "Denny Caknan",
+          "url": "https://open.spotify.com/artist/3Gr3opnAGpJiTowsTyJFWG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304654,
+      "name": "Pundhutna Rembulan",
+      "url": "https://open.spotify.com/track/0YM0uIwhK4CLCnYYX3LqCC"
+    },
+    {
+      "album": {
         "name": "Soft Machine",
         "url": "https://open.spotify.com/album/4MHVx1PFPrYUzO0zbh95Q0"
       },
@@ -23982,7 +24196,7 @@
       ],
       "date_added": "2026-10-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 547733,
       "name": "Runaway",
       "url": "https://open.spotify.com/track/3DK6m7It6Pw857FcQftMds"
@@ -24320,7 +24534,7 @@
       ],
       "date_added": "2026-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 302302,
       "name": "Sambutlah",
       "url": "https://open.spotify.com/track/1HXDsL2BV8n8O8PkQVZGbn"
@@ -29815,6 +30029,24 @@
     },
     {
       "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
+    },
+    {
+      "album": {
         "name": "The Life of a Showgirl",
         "url": "https://open.spotify.com/album/1W57oNaAkGObOQKBTxg4e9"
       },
@@ -29970,7 +30202,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 228908,
       "name": "The Visitor",
       "url": "https://open.spotify.com/track/36OpC3NK7kQzcOo8qiCHaA"
@@ -30640,7 +30872,7 @@
       ],
       "date_added": "2026-08-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 209487,
       "name": "Training Season",
       "url": "https://open.spotify.com/track/6Qb7YsAqH4wWFUMbGsCpap"
@@ -31382,6 +31614,24 @@
       "duration_ms": 173640,
       "name": "Virtual Angel",
       "url": "https://open.spotify.com/track/1iGNZerzZHm2GLu7k1OS3J"
+    },
+    {
+      "album": {
+        "name": "Virus",
+        "url": "https://open.spotify.com/album/6crLYGknKW7mSV2vSGkO5G"
+      },
+      "artists": [
+        {
+          "name": "Slank",
+          "url": "https://open.spotify.com/artist/7FD5lGpmOvZeKY0Ziw0hf9"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257828,
+      "name": "Virus",
+      "url": "https://open.spotify.com/track/0NBJqji0UphBMxLcoWjVc2"
     },
     {
       "album": {

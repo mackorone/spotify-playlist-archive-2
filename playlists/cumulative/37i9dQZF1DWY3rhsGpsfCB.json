@@ -4828,7 +4828,7 @@
       ],
       "date_added": "2025-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 147326,
       "name": "Easy",
       "url": "https://open.spotify.com/track/0y97dz8upW8GtUMzRACY5o"
@@ -5598,7 +5598,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 184299,
       "name": "Feedback",
       "url": "https://open.spotify.com/track/5LpR9m05PvJreI3Ze70Rqf"
@@ -11727,6 +11727,24 @@
     },
     {
       "album": {
+        "name": "One Must Imagine Sisyphus Happy",
+        "url": "https://open.spotify.com/album/3iu0SMm8SQHLfPlAkhyin3"
+      },
+      "artists": [
+        {
+          "name": "IkeN",
+          "url": "https://open.spotify.com/artist/7CaVQkC4udPIDQmSUrr4t0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273861,
+      "name": "More Than Enough",
+      "url": "https://open.spotify.com/track/7KP6EQxqEGB7mPCxjc2wZK"
+    },
+    {
+      "album": {
         "name": "Most Beautiful Design",
         "url": "https://open.spotify.com/album/0eaTNeeKhIEHA1SQ0nJjby"
       },
@@ -14456,6 +14474,24 @@
       "duration_ms": 167368,
       "name": "Promise",
       "url": "https://open.spotify.com/track/0XiqUgSUvwPCyi6iyEES6N"
+    },
+    {
+      "album": {
+        "name": "Promise",
+        "url": "https://open.spotify.com/album/1a0gvb9iTUTmdC4RJFYRtu"
+      },
+      "artists": [
+        {
+          "name": "Nana Fofie",
+          "url": "https://open.spotify.com/artist/4VUZyzya1v8H9StAeuKYXW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160640,
+      "name": "Promise",
+      "url": "https://open.spotify.com/track/4NkD5MYb4pJSqpdIrgUNBS"
     },
     {
       "album": {

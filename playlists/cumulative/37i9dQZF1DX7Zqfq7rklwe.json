@@ -424,7 +424,7 @@
       ],
       "date_added": "2025-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 230671,
       "name": "Automata",
       "url": "https://open.spotify.com/track/5RZ2lJbeD0RH3AADk3pKf1"
@@ -857,6 +857,24 @@
     },
     {
       "album": {
+        "name": "Breathe",
+        "url": "https://open.spotify.com/album/0nHH9fTAJZXafuZi9gassW"
+      },
+      "artists": [
+        {
+          "name": "Annabelle",
+          "url": "https://open.spotify.com/artist/4Pgp5xCiNPbGLY415VBPLd"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 357816,
+      "name": "Breathe",
+      "url": "https://open.spotify.com/track/1hZ8Yb3RW027l7oAaI9cA1"
+    },
+    {
+      "album": {
         "name": "Fallen",
         "url": "https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm"
       },
@@ -904,7 +922,7 @@
       ],
       "date_added": "2025-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 220837,
       "name": "Bruised Sky",
       "url": "https://open.spotify.com/track/3Xf7Njd3lTqZbNkeLPGoFH"
@@ -1240,7 +1258,7 @@
       ],
       "date_added": "2025-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 201290,
       "name": "Creatures of Chaos (feat. Tyler Connolly of Theory of a Deadman)",
       "url": "https://open.spotify.com/track/6qfhEaDclQ4LY2njxWQ3pv"
@@ -1432,7 +1450,7 @@
       ],
       "date_added": "2025-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 290309,
       "name": "Darkness Always Wins",
       "url": "https://open.spotify.com/track/7wBKXbleeJQuQDnfKlOOGe"
@@ -2226,7 +2244,7 @@
       ],
       "date_added": "2025-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 219395,
       "name": "For I Am Death",
       "url": "https://open.spotify.com/track/3K85nEutdOPbJuAJgoe2O4"
@@ -2367,6 +2385,24 @@
     },
     {
       "album": {
+        "name": "Gone For Good",
+        "url": "https://open.spotify.com/album/6I7XzyAjRdZgjriKm7JHyy"
+      },
+      "artists": [
+        {
+          "name": "WOLFRAM",
+          "url": "https://open.spotify.com/artist/5xC0HI5b5LG3eEq3UKvJl6"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218248,
+      "name": "Gone for Good",
+      "url": "https://open.spotify.com/track/6E6ItgxBq0hvTHKEslsj8n"
+    },
+    {
+      "album": {
         "name": "Afterglow",
         "url": "https://open.spotify.com/album/5VFCZaivqUDRJq34ylEbt5"
       },
@@ -2414,7 +2450,7 @@
       ],
       "date_added": "2025-06-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 281124,
       "name": "GUTSY",
       "url": "https://open.spotify.com/track/2oK6zOlRBu3zYqS62LLc0i"
@@ -2537,6 +2573,24 @@
     },
     {
       "album": {
+        "name": "Hate On Me",
+        "url": "https://open.spotify.com/album/2Mszt2oKNCjZ6KE9OaOhLE"
+      },
+      "artists": [
+        {
+          "name": "HOKKA",
+          "url": "https://open.spotify.com/artist/20deUhMmlPFzvedllxLU97"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210280,
+      "name": "Hate On Me",
+      "url": "https://open.spotify.com/track/5EZiD1nDCelnB5AH6RWLbX"
+    },
+    {
+      "album": {
         "name": "Heart Said No",
         "url": "https://open.spotify.com/album/0Sz6p8iL9KrcTeYUrQthpG"
       },
@@ -2606,6 +2660,28 @@
       "duration_ms": 167012,
       "name": "Heavy Is the Crown",
       "url": "https://open.spotify.com/track/3fgehc497TFqKH1zBL2YNK"
+    },
+    {
+      "album": {
+        "name": "Helium",
+        "url": "https://open.spotify.com/album/1HXJU1lDiZ2N87gpQzkxJ3"
+      },
+      "artists": [
+        {
+          "name": "Mansesteri",
+          "url": "https://open.spotify.com/artist/11OHTUETXL6VR3cnv9KNF1"
+        },
+        {
+          "name": "Zankie",
+          "url": "https://open.spotify.com/artist/3bgDL6i3SzQr6z8usCovWa"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174213,
+      "name": "Helium",
+      "url": "https://open.spotify.com/track/0RXVbLV6Wfo3fXuavhKRxr"
     },
     {
       "album": {
@@ -3461,6 +3537,24 @@
     },
     {
       "album": {
+        "name": "Kuutamolla",
+        "url": "https://open.spotify.com/album/1TRMft0YO6oil5nfIun5Wj"
+      },
+      "artists": [
+        {
+          "name": "Tomi Nordlund & Syv\u00e4 Joki",
+          "url": "https://open.spotify.com/artist/4AwIOFa6wK3ViD6qNdSPBU"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 384789,
+      "name": "Kuutamolla",
+      "url": "https://open.spotify.com/track/4mZQeM8c70angGTFVRWFCU"
+    },
+    {
+      "album": {
         "name": "Kylie",
         "url": "https://open.spotify.com/album/0B42NGSmFbRlxb6RCvtvsk"
       },
@@ -4019,6 +4113,24 @@
     },
     {
       "album": {
+        "name": "Jatkoaika",
+        "url": "https://open.spotify.com/album/3LmhlghLjxLrzHmaQMsUb5"
+      },
+      "artists": [
+        {
+          "name": "Antavat K\u00e4det",
+          "url": "https://open.spotify.com/artist/1QnMwRB6kwv37VXBiKusQN"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197172,
+      "name": "Matalalla",
+      "url": "https://open.spotify.com/track/3Nk1l3T4PHaKtZlm3CSkdL"
+    },
+    {
+      "album": {
         "name": "Mea Culpa (Ah! \u00c7a ira!)",
         "url": "https://open.spotify.com/album/4k6UKb3mWQcQ5yEiyi43DT"
       },
@@ -4424,7 +4536,7 @@
       ],
       "date_added": "2025-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 180497,
       "name": "Never Give Up",
       "url": "https://open.spotify.com/track/5qQhb7PNKCOb0yf6rDRQhL"
@@ -5651,6 +5763,24 @@
     },
     {
       "album": {
+        "name": "Sleepwalkers",
+        "url": "https://open.spotify.com/album/5Xbscbr4K6LaA6qZPL6NYE"
+      },
+      "artists": [
+        {
+          "name": "Heathen Hearts",
+          "url": "https://open.spotify.com/artist/0ZvPfiH2Nz9GQOOq5xXgxF"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205560,
+      "name": "Sleepwalkers",
+      "url": "https://open.spotify.com/track/2bATSioj0A18ukHkbLk1sF"
+    },
+    {
+      "album": {
         "name": "Smash It Like Belushi",
         "url": "https://open.spotify.com/album/6UsVWmVhrnbaeHxeZKZhoU"
       },
@@ -6495,6 +6625,24 @@
     },
     {
       "album": {
+        "name": "The One That Got Away",
+        "url": "https://open.spotify.com/album/7LDdjMU5e8p7lROt1FJ5Ji"
+      },
+      "artists": [
+        {
+          "name": "Haavat",
+          "url": "https://open.spotify.com/artist/5kkqhzRK0Iq7REjdlz2Swo"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199771,
+      "name": "The One That Got Away",
+      "url": "https://open.spotify.com/track/3aEeh7DEkHdJFkjH2DZcLy"
+    },
+    {
+      "album": {
         "name": "THE RECKONING",
         "url": "https://open.spotify.com/album/17ZT5G9PwwvoVCe9N5pzh2"
       },
@@ -7044,7 +7192,7 @@
       ],
       "date_added": "2025-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 484779,
       "name": "War Pigs - Charity Version",
       "url": "https://open.spotify.com/track/14M0JWFCnsKNGSvzDn0j6q"

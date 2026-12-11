@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 
 > The best new songs of the month, handpicked by Spotify editors\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 125,216 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 125,314 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 4 | [Tremendo Desastre](https://open.spotify.com/track/55iSVA6k6fDtFMK98XKy7w) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W), [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [Tremendo Desastre](https://open.spotify.com/album/6SO08tJ1GFnMqzXLzA9E3t) | 3:22 |
 | 5 | [hey boyyy](https://open.spotify.com/track/02q72hZq4Ds2pWiBrK8HZo) | [Slayyyter](https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC) | [hey boyyy](https://open.spotify.com/album/7K9T4t0Oj0Ho8CR6Rq7hga) | 4:38 |
 | 6 | [COUNT UP \(from GTAVI: The Album\)](https://open.spotify.com/track/2S6rUArYztXWqZrdEFnAGU) | [Gunna](https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [COUNT UP \(from GTAVI: The Album\)](https://open.spotify.com/album/0xjLEx17uTXmubtcLtbF9n) | 3:01 |
-| 7 | [Departamento](https://open.spotify.com/track/7bFKJ91RTq6wcZJMK1LQRa) | [LATIN MAFIA](https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF) | [Departamento](https://open.spotify.com/album/540pquD3B2fmai9xx25RII) | 4:44 |
-| 8 | [Subliminals](https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX) | [Pz'](https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [Subliminals](https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd) | 3:02 |
+| 7 | [Subliminals](https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX) | [Pz'](https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [Subliminals](https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd) | 3:02 |
+| 8 | [Departamento](https://open.spotify.com/track/7bFKJ91RTq6wcZJMK1LQRa) | [LATIN MAFIA](https://open.spotify.com/artist/6XTGKOV9jceQ6f67lnhpbF) | [Departamento](https://open.spotify.com/album/540pquD3B2fmai9xx25RII) | 4:44 |
 | 9 | [ACES](https://open.spotify.com/track/2sCwIkIPsvrZXbHNQWkvo8) | [Fall Out Boy](https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX) | [ACES](https://open.spotify.com/album/6T9ZMACdVbFDmk22nZLpzH) | 3:31 |
 | 10 | [Anything](https://open.spotify.com/track/3htz0sRGLYHbbAS9QeEqpy) | [Phoebe Bridgers](https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG) | [Anything](https://open.spotify.com/album/0ULXa77Rw81AiaU4xymLiW) | 3:35 |
 | 11 | [Tell By Now](https://open.spotify.com/track/2w0OKrLtcYiNnlWTyclS2c) | [Kameron Marlowe](https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI) | [Tell By Now](https://open.spotify.com/album/5oKOibgo73GCh3VlOjy7cw) | 3:46 |
@@ -38,15 +38,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 28 | [HERE NOW](https://open.spotify.com/track/2DKudvFN7v0ppq0nFPZb8i) | [KatzPascale](https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H) | [HERE NOW / FRANK](https://open.spotify.com/album/1VHLQVhoFUUT8b8nRF1RG5) | 2:47 |
 | 29 | [Mess](https://open.spotify.com/track/434zOIC7NUw4fBlRl8WIaD) | [mercury](https://open.spotify.com/artist/0MaDtBu4Hw0qLH95poDSCk) | [Mess](https://open.spotify.com/album/3y5tcA5iWOW2EKnQVTH1dO) | 3:13 |
 | 30 | [Nobody Can Know Me Like You Do](https://open.spotify.com/track/0drT8Zlv5uzrQMAKNzDq2u) | [Mura Masa](https://open.spotify.com/artist/5Q81rlcTFh3k6DQJXPdsot) | [Nobody Can Know Me Like You Do](https://open.spotify.com/album/2yEwVF5gabrSZFZ473Syr6) | 3:00 |
-| 31 | [Olivia Newton\-John](https://open.spotify.com/track/7jbYrvGxNKl5F4UgQCSNiq) | [Sydney Ross Mitchell](https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr) | [Olivia Newton\-John](https://open.spotify.com/album/7rDD2fn53NRhcBax5utsUy) | 2:54 |
-| 32 | [Do Right By Me \(with Trouble\)](https://open.spotify.com/track/1gkVuPJcxSix7YYc9JBnbr) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83), [Trouble](https://open.spotify.com/artist/0701LAQrkY5Il5vt06uNnC) | [Vault 6](https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo) | 2:47 |
-| 33 | [California Hills](https://open.spotify.com/track/79Yf8Z0lLWKFs4lUI3oA9Q) | [Sylvie](https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ), [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [New Season](https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU) | 3:53 |
-| 34 | [Lipstick](https://open.spotify.com/track/6M5RWnOZZLzO9zQIIXWhxg) | [Appleseed](https://open.spotify.com/artist/5M5tZKYazaZLsl9HZouMoj) | [Morning Blue](https://open.spotify.com/album/3UNColIC41CYMlTXK3qGl8) | 3:27 |
+| 31 | [Do Right By Me \(with Trouble\)](https://open.spotify.com/track/1gkVuPJcxSix7YYc9JBnbr) | [6LACK](https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83), [Trouble](https://open.spotify.com/artist/0701LAQrkY5Il5vt06uNnC) | [Vault 6](https://open.spotify.com/album/55x70IxJx3dtwgUDpAF1Fo) | 2:47 |
+| 32 | [Olivia Newton\-John](https://open.spotify.com/track/7jbYrvGxNKl5F4UgQCSNiq) | [Sydney Ross Mitchell](https://open.spotify.com/artist/6ehbjKYJwaDdHpiw52vdGr) | [Olivia Newton\-John](https://open.spotify.com/album/7rDD2fn53NRhcBax5utsUy) | 2:54 |
+| 33 | [Lipstick](https://open.spotify.com/track/6M5RWnOZZLzO9zQIIXWhxg) | [Appleseed](https://open.spotify.com/artist/5M5tZKYazaZLsl9HZouMoj) | [Morning Blue](https://open.spotify.com/album/3UNColIC41CYMlTXK3qGl8) | 3:27 |
+| 34 | [California Hills](https://open.spotify.com/track/79Yf8Z0lLWKFs4lUI3oA9Q) | [Sylvie](https://open.spotify.com/artist/027ntpFbzyT1mGw71h1OaZ), [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [New Season](https://open.spotify.com/album/0Hci3QTWU3ErP8pXyDq7SU) | 3:53 |
 | 35 | [I Spend My Time Crying](https://open.spotify.com/track/6bvcSEgoD9I42gqqi0UjyM) | [Twisted Teens](https://open.spotify.com/artist/40Hgbyjt4LQmrZYecbXebv) | [The Holy Cross Tigers](https://open.spotify.com/album/34rN1EeWCYWzPCwIaUXqQr) | 2:57 |
 | 36 | [Perfect](https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD) | [Emelie Trahan](https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq) | [Perfect](https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs) | 3:49 |
 | 37 | [River Of Dust](https://open.spotify.com/track/6XkDXZgP5X44aTnlqpZc7h) | [Dermot Henry](https://open.spotify.com/artist/0RhsllRA8vVKWSiBxuF77H) | [Bad Throw, Good Catch](https://open.spotify.com/album/70fJvZsO9wMxqcHzhgzVBX) | 3:35 |
-| 38 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 |
-| 39 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
+| 38 | [Amen](https://open.spotify.com/track/4BbYT91rlp5nfVJsFhaTe5) | [Kitty Ca$h](https://open.spotify.com/artist/1WcZXhILKBJktTKnqfjWMT) | [Amen](https://open.spotify.com/album/2JYPeLjZU8OSckGI3bmIlJ) | 4:40 |
+| 39 | [how to make your love \(stay\)](https://open.spotify.com/track/0k66KVUV7hzKPsemb6Wmf5) | [untitled \(halo\)](https://open.spotify.com/artist/3r9Q5Yy2TA8QG4CtJlvhIn) | [untitled \(halo\)](https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh) | 2:24 |
 | 40 | [All These Dreams](https://open.spotify.com/track/1g0Rrc2FjsyhEDGQIKO0Va) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:07 |
 | 41 | [Circles](https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf) | [sunandmoon](https://open.spotify.com/artist/3ikGms7GwFvw8noOZqgo0e), [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu), [Anoop](https://open.spotify.com/artist/3996HCdpgDyZ3UewAm5IZy) | [Circles](https://open.spotify.com/album/0cYnmsIOUzTu8ooIHdjQwg) | 3:40 |
 | 42 | [Grace](https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge) | [Ranger Trucco](https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3) | [Grace EP](https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T) | 3:17 |
@@ -60,4 +60,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 50 | [One Thing \(Promise Me\)](https://open.spotify.com/track/31ZkPP2g1v2ZxIRFh0jbYx) | [Simone Ayers](https://open.spotify.com/artist/5jAWj0flMZexzp2nTuZchV) | [However Perceived](https://open.spotify.com/album/4JCI5siJmDrb8yXrhddjMg) | 2:38 |
 | 51 | [The Wheel](https://open.spotify.com/track/6aBeFc8vZxFDd1ZCPyfIX6) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L) | 3:07 |
 
-Snapshot ID: `AAAAABRFwy3l1V50u/GjmSKxXsqx8CuS`
+Snapshot ID: `AAAAANGcOUuTFompFG+RUIB/bPq6Wg63`

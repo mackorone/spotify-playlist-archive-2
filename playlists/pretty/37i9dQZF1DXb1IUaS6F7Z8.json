@@ -1,12 +1,12 @@
 {
   "description": "All of the Celtic punk essentials.. Cover: Dropkick Murphys",
-  "num_followers": 516829,
+  "num_followers": 516887,
   "original_name": "Celtic Punk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPD3Ekg5TwAQW0sKRZUmi7oHKVtM",
+  "snapshot_id": "AAAAAE58IDAMQjSkG/Lsa7q6cq/6TsqM",
   "tracks": [
     {
       "added_at": "2022-03-18 14:59:31",
@@ -491,22 +491,6 @@
     {
       "added_at": "2024-02-06 19:54:12",
       "album": {
-        "name": "Devil's Dozen",
-        "url": "https://open.spotify.com/album/0HAn7KPVICSQy36HHeqWVo"
-      },
-      "artists": [
-        {
-          "name": "Fiddler's Green",
-          "url": "https://open.spotify.com/artist/3EDllPZzA7Ipj53OWeArLe"
-        }
-      ],
-      "duration_ms": 181120,
-      "name": "Bottoms Up",
-      "url": "https://open.spotify.com/track/0PVMlDrq7OTZPUyve5Of0D"
-    },
-    {
-      "added_at": "2024-02-06 19:54:12",
-      "album": {
         "name": "Grace O'malley",
         "url": "https://open.spotify.com/album/0THa8d7RB60G34bP8BfqmY"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 216736,
       "name": "Grace O'malley",
       "url": "https://open.spotify.com/track/1o6b2EJpJ97J3UW6EWI3y5"
+    },
+    {
+      "added_at": "2024-02-06 19:54:12",
+      "album": {
+        "name": "Devil's Dozen",
+        "url": "https://open.spotify.com/album/0HAn7KPVICSQy36HHeqWVo"
+      },
+      "artists": [
+        {
+          "name": "Fiddler's Green",
+          "url": "https://open.spotify.com/artist/3EDllPZzA7Ipj53OWeArLe"
+        }
+      ],
+      "duration_ms": 181120,
+      "name": "Bottoms Up",
+      "url": "https://open.spotify.com/track/0PVMlDrq7OTZPUyve5Of0D"
     },
     {
       "added_at": "2024-02-06 19:54:12",
@@ -569,22 +569,6 @@
       "url": "https://open.spotify.com/track/1TJG4k1Lilg05p9fix52wM"
     },
     {
-      "added_at": "2024-02-06 19:54:12",
-      "album": {
-        "name": "Legends Never Die",
-        "url": "https://open.spotify.com/album/0S7hl9NtRXGbHq9TWUVRAU"
-      },
-      "artists": [
-        {
-          "name": "The Dreadnoughts",
-          "url": "https://open.spotify.com/artist/0tfnDOJ5a2ib3mHAI4qGyD"
-        }
-      ],
-      "duration_ms": 333440,
-      "name": "A Rambler\\'s Life",
-      "url": "https://open.spotify.com/track/5WyZKzskByzPGc2ZvMXMvs"
-    },
-    {
       "added_at": "2022-03-18 14:59:31",
       "album": {
         "name": "You've Got a Friend",
@@ -599,6 +583,22 @@
       "duration_ms": 223583,
       "name": "You've Got a Friend",
       "url": "https://open.spotify.com/track/7GbGrWKrO2VKrz27sCjGAM"
+    },
+    {
+      "added_at": "2024-02-06 19:54:12",
+      "album": {
+        "name": "Legends Never Die",
+        "url": "https://open.spotify.com/album/0S7hl9NtRXGbHq9TWUVRAU"
+      },
+      "artists": [
+        {
+          "name": "The Dreadnoughts",
+          "url": "https://open.spotify.com/artist/0tfnDOJ5a2ib3mHAI4qGyD"
+        }
+      ],
+      "duration_ms": 333440,
+      "name": "A Rambler\\'s Life",
+      "url": "https://open.spotify.com/track/5WyZKzskByzPGc2ZvMXMvs"
     },
     {
       "added_at": "2022-03-18 14:59:31",
@@ -649,22 +649,6 @@
       "url": "https://open.spotify.com/track/7h0ua2NID4KBYNjs401sxT"
     },
     {
-      "added_at": "2022-03-18 14:59:31",
-      "album": {
-        "name": "Sobriety",
-        "url": "https://open.spotify.com/album/0cprCmWUMO5iMHIH3vrBPs"
-      },
-      "artists": [
-        {
-          "name": "Jolly Jackers",
-          "url": "https://open.spotify.com/artist/3YroMUvRA81dwHWEU0bbDy"
-        }
-      ],
-      "duration_ms": 151634,
-      "name": "Sobriety",
-      "url": "https://open.spotify.com/track/4zp0UU8f8INeMz7r61q1zj"
-    },
-    {
       "added_at": "2024-02-06 19:54:12",
       "album": {
         "name": "Life Is Good",
@@ -679,6 +663,22 @@
       "duration_ms": 262386,
       "name": "Crushed (Hostile Nations)",
       "url": "https://open.spotify.com/track/1gseBRxHWAAx6lckoGZeEt"
+    },
+    {
+      "added_at": "2022-03-18 14:59:31",
+      "album": {
+        "name": "Sobriety",
+        "url": "https://open.spotify.com/album/0cprCmWUMO5iMHIH3vrBPs"
+      },
+      "artists": [
+        {
+          "name": "Jolly Jackers",
+          "url": "https://open.spotify.com/artist/3YroMUvRA81dwHWEU0bbDy"
+        }
+      ],
+      "duration_ms": 151634,
+      "name": "Sobriety",
+      "url": "https://open.spotify.com/track/4zp0UU8f8INeMz7r61q1zj"
     },
     {
       "added_at": "2024-02-06 19:54:12",
@@ -731,22 +731,6 @@
     {
       "added_at": "2024-02-06 19:54:12",
       "album": {
-        "name": "Standards",
-        "url": "https://open.spotify.com/album/54rl8J9TynN3Qah4u9Eph4"
-      },
-      "artists": [
-        {
-          "name": "Blaggards",
-          "url": "https://open.spotify.com/artist/0IlUKxz8kZ4EpKrZjlvFr1"
-        }
-      ],
-      "duration_ms": 266466,
-      "name": "Foggy Dew",
-      "url": "https://open.spotify.com/track/27Pu3Gp0lG0v2qRk8NHjWX"
-    },
-    {
-      "added_at": "2024-02-06 19:54:12",
-      "album": {
         "name": "Waiting for Herb (Expanded)",
         "url": "https://open.spotify.com/album/69vD0HK1U0jJ5ytmYFgO76"
       },
@@ -759,6 +743,22 @@
       "duration_ms": 397239,
       "name": "Drunken Boat",
       "url": "https://open.spotify.com/track/1k2BRKal1XTyPGjt3osyGG"
+    },
+    {
+      "added_at": "2024-02-06 19:54:12",
+      "album": {
+        "name": "Standards",
+        "url": "https://open.spotify.com/album/54rl8J9TynN3Qah4u9Eph4"
+      },
+      "artists": [
+        {
+          "name": "Blaggards",
+          "url": "https://open.spotify.com/artist/0IlUKxz8kZ4EpKrZjlvFr1"
+        }
+      ],
+      "duration_ms": 266466,
+      "name": "Foggy Dew",
+      "url": "https://open.spotify.com/track/27Pu3Gp0lG0v2qRk8NHjWX"
     },
     {
       "added_at": "2024-02-06 19:54:12",

@@ -7001,6 +7001,24 @@
     },
     {
       "album": {
+        "name": "Don't Leave Me",
+        "url": "https://open.spotify.com/album/4dse2X0CAV05TL80mIGzmS"
+      },
+      "artists": [
+        {
+          "name": "Palmero",
+          "url": "https://open.spotify.com/artist/5hV5GLJ6kmWccJriPOPsOn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159360,
+      "name": "Don't Leave Me",
+      "url": "https://open.spotify.com/track/5xqgFKlw920XcZMC2cRjpx"
+    },
+    {
+      "album": {
         "name": "Don't Let Go",
         "url": "https://open.spotify.com/album/6IVnQBemIhUAbFT7xz6L5n"
       },
@@ -27951,6 +27969,24 @@
     },
     {
       "album": {
+        "name": "Still Want More",
+        "url": "https://open.spotify.com/album/6yC55RyATTPn0KstPQ7hDN"
+      },
+      "artists": [
+        {
+          "name": "Lavender Shore",
+          "url": "https://open.spotify.com/artist/2s8rz2Ode8wGoAWIUBdoSB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132743,
+      "name": "Still Want More",
+      "url": "https://open.spotify.com/track/4dueaQdb9ETdnzJQDuT3aw"
+    },
+    {
+      "album": {
         "name": "Stop Playing With My Heart",
         "url": "https://open.spotify.com/album/0TOmU57oHqUBDBTnCnjFnr"
       },
@@ -28594,6 +28630,24 @@
       "duration_ms": 112363,
       "name": "Summer Nights",
       "url": "https://open.spotify.com/track/4x0qdMtNn1ntpUmbNcC6iA"
+    },
+    {
+      "album": {
+        "name": "Summer Now",
+        "url": "https://open.spotify.com/album/6tIOriDXOQerUn6sc154Hv"
+      },
+      "artists": [
+        {
+          "name": "VLX",
+          "url": "https://open.spotify.com/artist/5oBC97ajnMULQn5N81Y0kA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146341,
+      "name": "Summer Now",
+      "url": "https://open.spotify.com/track/12YJgdmf3xcF0vZpkZjK7p"
     },
     {
       "album": {
@@ -29678,7 +29732,7 @@
       ],
       "date_added": "2026-06-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154434,
       "name": "Take On Me",
       "url": "https://open.spotify.com/track/44FfFbdXaslXyZZq0INmlj"

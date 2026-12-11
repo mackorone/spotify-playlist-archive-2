@@ -2,23 +2,23 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4qF0846GNk8.md) - [plain]
 
 ### [أقوى المهرجانات](https://open.spotify.com/playlist/37i9dQZF1DX4qF0846GNk8)
 
-> أجمد المهرجانات في مصر! الغلاف: عصام صاصا
+> أجمد المهرجانات في مصر! الغلاف: حمو المرشدي
 
-[Spotify](https://open.spotify.com/user/spotify) - 715,142 likes - 50 songs - 3 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 715,344 likes - 50 songs - 3 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [لما كانت كدابة \(يوم رجوعك عيد\)](https://open.spotify.com/track/1WOh8BNLuFyHaqxNhgg4mO) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [لما كانت كدابة \(يوم رجوعك عيد\)](https://open.spotify.com/album/5ecJM69u45S5nE8kYsPFB1) | 3:30 |
-| 2 | [بخ انا جيتلك فينك بقا](https://open.spotify.com/track/4ZNsvj3jkrTrXNB4F5OI4U) | [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [بخ انا جيتلك فينك بقا](https://open.spotify.com/album/3smTPPUUvNXOghNiGNovBV) | 5:38 |
-| 3 | [طب دا كلام ياطيري](https://open.spotify.com/track/0VUbQwTUNShOmpcidJclhq) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [طب دا كلام ياطيري](https://open.spotify.com/album/1bB9QnoUVb4M0MLcs3AQI6) | 2:43 |
-| 4 | [استفدت ايه بكبريائك](https://open.spotify.com/track/53iDi4N6iDqVoeT76A2r4e) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [استفدت ايه بكبريائك](https://open.spotify.com/album/2bF1ZF2tRJgHEZ7Tpjk2nv) | 3:21 |
-| 5 | [حبيبى امستمع](https://open.spotify.com/track/6QtKXncn0ryWEea5JxoaJb) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [حبيبى امستمع](https://open.spotify.com/album/4ZR6gRE3AaiDw4VshqFXrB) | 2:16 |
-| 6 | [العركة بدأت تاك تاك](https://open.spotify.com/track/5PXjcBjSOGdjkGFEqgcqfK) | [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [العركة بدأت تاك تاك](https://open.spotify.com/album/22fB0htKOOfulV1k5o6vi1) | 4:10 |
-| 7 | [يا صباح عنابي](https://open.spotify.com/track/0DpMteh0VG4AxPAlqTir8z) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [يا صباح عنابي](https://open.spotify.com/album/0Wocf6qjqfOuZArDBKJ0xh) | 3:38 |
-| 8 | [اوعي الجبيماشو يزوقك](https://open.spotify.com/track/796xjgU3ij3zZURMF1FgPH) | [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [اوعي الجبيماشو يزوقك](https://open.spotify.com/album/304FbGrqGCWbRrX2maFLXx) | 4:39 |
-| 9 | [لساني بلعب وانا فرداني \( عمها مين فيكو قال انتهي \)](https://open.spotify.com/track/4o1WoOrn31vvT5WKsvJd8p) | [مصطفي الجن و هادي الصغير \- تيم الابداع](https://open.spotify.com/artist/5ocZbmWp3jlpBeLOEgsFcc), [Karim Cristiano](https://open.spotify.com/artist/6Ss3HQTUk6PeyD1a0IV6RB) | [لساني بلعب وانا فرداني \( عمها مين فيكو قال انتهي \)](https://open.spotify.com/album/2HJR9YWxsXiSIh40KW5Mhp) | 3:21 |
-| 10 | [اخوك جايبها م الصفر](https://open.spotify.com/track/1Zmrw5oVwBk8JSMols6Ihw) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [اخوك جايبها م الصفر](https://open.spotify.com/album/2ucJSPN9Ol6CvLdILtmaa8) | 2:03 |
-| 11 | [توبه نصوحه](https://open.spotify.com/track/50VU8XBZLUdTwLjY1SWrNd) | [Resha Costa](https://open.spotify.com/artist/5VXbENspI2Q0cRiVZ828U8), [Samara Now](https://open.spotify.com/artist/33C02CFofpaWCgYTPD1au0) | [توبه نصوحه](https://open.spotify.com/album/6KtFQkJfyyPtcD1wHDAQ4R) | 2:14 |
+| 1 | [‎⁨هيفرد جناحه هقصقصه](https://open.spotify.com/track/7Ha9WnOKJygtuQ6Ge9KA2T) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [‎⁨هيفرد جناحه هقصقصه](https://open.spotify.com/album/3jDl0x0avIFWEyuyNToDgA) | 3:23 |
+| 2 | [لما كانت كدابة \(يوم رجوعك عيد\)](https://open.spotify.com/track/1WOh8BNLuFyHaqxNhgg4mO) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [لما كانت كدابة \(يوم رجوعك عيد\)](https://open.spotify.com/album/5ecJM69u45S5nE8kYsPFB1) | 3:30 |
+| 3 | [بخ انا جيتلك فينك بقا](https://open.spotify.com/track/4ZNsvj3jkrTrXNB4F5OI4U) | [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [بخ انا جيتلك فينك بقا](https://open.spotify.com/album/3smTPPUUvNXOghNiGNovBV) | 5:38 |
+| 4 | [طب دا كلام ياطيري](https://open.spotify.com/track/0VUbQwTUNShOmpcidJclhq) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [طب دا كلام ياطيري](https://open.spotify.com/album/1bB9QnoUVb4M0MLcs3AQI6) | 2:43 |
+| 5 | [استفدت ايه بكبريائك](https://open.spotify.com/track/53iDi4N6iDqVoeT76A2r4e) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [استفدت ايه بكبريائك](https://open.spotify.com/album/2bF1ZF2tRJgHEZ7Tpjk2nv) | 3:21 |
+| 6 | [حبيبى امستمع](https://open.spotify.com/track/6QtKXncn0ryWEea5JxoaJb) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [حبيبى امستمع](https://open.spotify.com/album/4ZR6gRE3AaiDw4VshqFXrB) | 2:16 |
+| 7 | [العركة بدأت تاك تاك](https://open.spotify.com/track/5PXjcBjSOGdjkGFEqgcqfK) | [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [العركة بدأت تاك تاك](https://open.spotify.com/album/22fB0htKOOfulV1k5o6vi1) | 4:10 |
+| 8 | [يا صباح عنابي](https://open.spotify.com/track/0DpMteh0VG4AxPAlqTir8z) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [يا صباح عنابي](https://open.spotify.com/album/0Wocf6qjqfOuZArDBKJ0xh) | 3:38 |
+| 9 | [اوعي الجبيماشو يزوقك](https://open.spotify.com/track/796xjgU3ij3zZURMF1FgPH) | [Eslam Kabonga](https://open.spotify.com/artist/25P1GMgHepq6rkzRwg2DcB) | [اوعي الجبيماشو يزوقك](https://open.spotify.com/album/304FbGrqGCWbRrX2maFLXx) | 4:39 |
+| 10 | [لساني بلعب وانا فرداني \( عمها مين فيكو قال انتهي \)](https://open.spotify.com/track/4o1WoOrn31vvT5WKsvJd8p) | [مصطفي الجن و هادي الصغير \- تيم الابداع](https://open.spotify.com/artist/5ocZbmWp3jlpBeLOEgsFcc), [Karim Cristiano](https://open.spotify.com/artist/6Ss3HQTUk6PeyD1a0IV6RB) | [لساني بلعب وانا فرداني \( عمها مين فيكو قال انتهي \)](https://open.spotify.com/album/2HJR9YWxsXiSIh40KW5Mhp) | 3:21 |
+| 11 | [اخوك جايبها م الصفر](https://open.spotify.com/track/1Zmrw5oVwBk8JSMols6Ihw) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [اخوك جايبها م الصفر](https://open.spotify.com/album/2ucJSPN9Ol6CvLdILtmaa8) | 2:03 |
 | 12 | [الغابة ليها بابا \( هو الديب لما يغيب \)](https://open.spotify.com/track/0EkXpiZTDd9EBb1BOCtjwF) | [مصطفي الجن و هادي الصغير \- تيم الابداع](https://open.spotify.com/artist/5ocZbmWp3jlpBeLOEgsFcc) | [الغابة ليها بابا \( هو الديب لما يغيب \)](https://open.spotify.com/album/22u0oYA3g04ts1Deuku5ae) | 3:12 |
 | 13 | [اركب الدبابه](https://open.spotify.com/track/6SB8UDaW6ieaNNjRY7iPn5) | [حمو المرشدي](https://open.spotify.com/artist/42bLvjMTikom8zqIxOgUEY) | [اركب الدبابه](https://open.spotify.com/album/2wKNJKE2KlBQl1WiEg7vN2) | 2:47 |
 | 14 | [كلها مستنظره عيزني ارجع ورا](https://open.spotify.com/track/0ytTMGsxwuse60V0dk8PIX) | [Essam Sasa](https://open.spotify.com/artist/2KjiHtx0h8tyJXbg8aYRgu) | [كلها مستنظره عيزني ارجع ورا](https://open.spotify.com/album/6p9ieBIjSX9GCVZElCjNe0) | 3:03 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4qF0846GNk8.md) - [plain]
 | 49 | [العودة من بعد الغياب](https://open.spotify.com/track/4NRlZae2zcdVHGauLgJpHX) | [Felo](https://open.spotify.com/artist/4JhWEqWfwTQywn7lKkNWt5) | [العودة من بعد الغياب](https://open.spotify.com/album/1dDpWoqT9YSFfkXzeLzX5Y) | 3:55 |
 | 50 | [قاعد وبتفرج](https://open.spotify.com/track/45UhzjLtR3VMPgx7xO2plv) | [Ahmed Amer](https://open.spotify.com/artist/30rRZEkK9ZECZDSV8bIkV0) | [قاعد وبتفرج](https://open.spotify.com/album/0R5x0p6thoiMolIIHWhxKw) | 3:18 |
 
-Snapshot ID: `AAAAAK9u9SPMTDCfLGtxVbDoq9aEzd0R`
+Snapshot ID: `AAAAADQU+/mZIwmvOrJw/cvA0cJP2wP5`

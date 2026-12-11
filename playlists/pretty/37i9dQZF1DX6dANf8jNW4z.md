@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6dANf8jNW4z.md) - [plain]
 
 > Escucha mujeres a todo volumen\. Foto: Chenoa.
 
-[Spotify](https://open.spotify.com/user/spotify) - 59,429 likes - 75 songs - 3 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 59,426 likes - 75 songs - 3 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6dANf8jNW4z.md) - [plain]
 | 74 | [Amigos](https://open.spotify.com/track/1csIB6Nb9dV5a0OXVMaGtV) | [lola eme](https://open.spotify.com/artist/0qqMozry1YMpKz8fVgozBe) | [Amigos](https://open.spotify.com/album/29FFknuLvkha8ac7UtiGK1) | 2:51 |
 | 75 | [no tot va de tu](https://open.spotify.com/track/6TFkVwcilCITkuO9I67CnN) | [Tura Sala](https://open.spotify.com/artist/6ToRxr9Rri0tJpgKO2a3Kc) | [Pilot \(o\) Automàtic \(o\)](https://open.spotify.com/album/4CZ4fSX2PbBKWFdyUJMFtY) | 3:22 |
 
-Snapshot ID: `AAAAAFyT+gWaWBiZsiQM4NNlUdUcoIfC`
+Snapshot ID: `AAAAAOyLxY4w094LwWebJ94f0OBtB0xj`

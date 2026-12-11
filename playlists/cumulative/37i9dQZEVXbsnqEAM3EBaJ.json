@@ -10887,6 +10887,24 @@
     },
     {
       "album": {
+        "name": "Blut und Gold",
+        "url": "https://open.spotify.com/album/6jNgZmrmaqhUTYOlPKc97u"
+      },
+      "artists": [
+        {
+          "name": "Blutengel",
+          "url": "https://open.spotify.com/artist/2SRu9oxCg91Omb2yMFzttR"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 276853,
+      "name": "Blut und Gold",
+      "url": "https://open.spotify.com/track/2PBiwVC2DmsULYhT6nPU3a"
+    },
+    {
+      "album": {
         "name": "Saviors",
         "url": "https://open.spotify.com/album/4AIeqAMDyIT884A9uA2A0i"
       },
@@ -12368,6 +12386,24 @@
       "duration_ms": 168266,
       "name": "Calaveritas",
       "url": "https://open.spotify.com/track/1WKIsUymLly0NEGSJgFBoI"
+    },
+    {
+      "album": {
+        "name": "Calico Christmas",
+        "url": "https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257896,
+      "name": "Calico Christmas",
+      "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
     },
     {
       "album": {
@@ -14434,10 +14470,28 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 322820,
       "name": "Christmas Truce",
       "url": "https://open.spotify.com/track/2mu599zOGMobhxm0xahpJT"
+    },
+    {
+      "album": {
+        "name": "Chrysalis (2026 Remixed and Remastered)",
+        "url": "https://open.spotify.com/album/3gvcwPnC1UuPa8Y7KrydnR"
+      },
+      "artists": [
+        {
+          "name": "Opeth",
+          "url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 435760,
+      "name": "Chrysalis - 2026 Remixed and Remastered",
+      "url": "https://open.spotify.com/track/0U74INleS9K6OQkeGH75Ym"
     },
     {
       "album": {
@@ -15624,7 +15678,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 354000,
       "name": "Concerto No. 1 in F Major, K37 - II. Andante",
       "url": "https://open.spotify.com/track/43Wq639EaF0AO4mS3WL4Gr"
@@ -16208,7 +16262,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 223683,
       "name": "Crazy For You",
       "url": "https://open.spotify.com/track/7atOpwxr1aIeRlyGEPNn0C"
@@ -19118,6 +19172,28 @@
       "duration_ms": 171493,
       "name": "Dimples",
       "url": "https://open.spotify.com/track/3McLaUzQM3Y87GQuHQfUuD"
+    },
+    {
+      "album": {
+        "name": "Dirty Keys (The Sea Cures Everything)",
+        "url": "https://open.spotify.com/album/2MSa7RIq8G21X8nMuQaOqZ"
+      },
+      "artists": [
+        {
+          "name": "Page McConnell",
+          "url": "https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE"
+        },
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301682,
+      "name": "Dirty Keys (The Sea Cures Everything)",
+      "url": "https://open.spotify.com/track/2CLaqzzA162G1INPakxi1J"
     },
     {
       "album": {
@@ -22860,7 +22936,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 277306,
       "name": "Elysium",
       "url": "https://open.spotify.com/track/6xLRubndwhUQ6sXGCQWqsn"
@@ -26089,6 +26165,24 @@
     },
     {
       "album": {
+        "name": "Wild at Heart",
+        "url": "https://open.spotify.com/album/0kIH1v0HDJkGWJpNsCX1oe"
+      },
+      "artists": [
+        {
+          "name": "Doro",
+          "url": "https://open.spotify.com/artist/5GLeyUhj8B8f5pJxqZllKl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231000,
+      "name": "Fight Like a Lion",
+      "url": "https://open.spotify.com/track/56d7pKqDbyBX4U37KueSun"
+    },
+    {
+      "album": {
         "name": "Decades",
         "url": "https://open.spotify.com/album/0oYgcnk2w6uloDSYJO0XBk"
       },
@@ -26661,6 +26755,32 @@
     },
     {
       "album": {
+        "name": "J.S. Bach: Flute Sonata in E Minor, BWV 1034: III. Andante (Arr. Sowicz for Flute & Guitar)",
+        "url": "https://open.spotify.com/album/7eGCj3xnoCszLzX7TphfsN"
+      },
+      "artists": [
+        {
+          "name": "Johann Sebastian Bach",
+          "url": "https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408"
+        },
+        {
+          "name": "Jeehee Han",
+          "url": "https://open.spotify.com/artist/1GE8P7UNvyPVBhAO1PtCXJ"
+        },
+        {
+          "name": "Pl\u00ednio Fernandes",
+          "url": "https://open.spotify.com/artist/0FK16dJDaoLTqNO9YhawG8"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209444,
+      "name": "Flute Sonata in E Minor, BWV 1034: III. Andante (Arr. Sowicz for Flute & Guitar)",
+      "url": "https://open.spotify.com/track/60UdVlGMg2f20heeJHR4IG"
+    },
+    {
+      "album": {
         "name": "4th Liners",
         "url": "https://open.spotify.com/album/2GEg05aEySgUWtDoGtUYso"
       },
@@ -27140,6 +27260,32 @@
       "duration_ms": 615966,
       "name": "Formentera Lady - Elemental Mix",
       "url": "https://open.spotify.com/track/6C8FQHVNGUJxXGahSGRydQ"
+    },
+    {
+      "album": {
+        "name": "Forsaken Flame",
+        "url": "https://open.spotify.com/album/1xlhPIJ3jRffzDio9oFzXO"
+      },
+      "artists": [
+        {
+          "name": "Delain",
+          "url": "https://open.spotify.com/artist/6pIRdCtSE5hLFfIfcTAicI"
+        },
+        {
+          "name": "Fabienne Erni",
+          "url": "https://open.spotify.com/artist/0q3kTmmx7D54or2e8HnluR"
+        },
+        {
+          "name": "Johanna Kurkela",
+          "url": "https://open.spotify.com/artist/7fsO7iJz8gv776THRffk0A"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211602,
+      "name": "Forsaken Flame",
+      "url": "https://open.spotify.com/track/31gR7k5Hal83cJ8F6xqZuR"
     },
     {
       "album": {
@@ -29351,6 +29497,24 @@
     },
     {
       "album": {
+        "name": "KISS: End of The Road (Songs from the Documentary)",
+        "url": "https://open.spotify.com/album/4o0OYHDFMeiaDukDsegERn"
+      },
+      "artists": [
+        {
+          "name": "KISS",
+          "url": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250636,
+      "name": "God Of Thunder",
+      "url": "https://open.spotify.com/track/2T2evvAfo6zhoaRLvAsFyN"
+    },
+    {
+      "album": {
         "name": "God\u2019s Lonely Man",
         "url": "https://open.spotify.com/album/0QYw1Mqw3tJgdiIfnPTIt7"
       },
@@ -31000,6 +31164,44 @@
       "duration_ms": 214000,
       "name": "Happy When We're Bleeding",
       "url": "https://open.spotify.com/track/51os4ElOTnn3JFWaojBLSQ"
+    },
+    {
+      "album": {
+        "name": "A Great Big Holiday Jam '26",
+        "url": "https://open.spotify.com/album/01GF12876WzZee9F8IMTRE"
+      },
+      "artists": [
+        {
+          "name": "Bryan Adams",
+          "url": "https://open.spotify.com/artist/3Z02hBLubJxuFJfhacLSDc"
+        },
+        {
+          "name": "Sarah McLachlan",
+          "url": "https://open.spotify.com/artist/4NgNsOXSwIzXlUIJcpnNUp"
+        },
+        {
+          "name": "Blue Rodeo",
+          "url": "https://open.spotify.com/artist/4M1fxLs3K8DkyCaTEpdfo0"
+        },
+        {
+          "name": "Lindsay Ell",
+          "url": "https://open.spotify.com/artist/4lpA7MWpQpY7hKkwfLxw2Q"
+        },
+        {
+          "name": "The East Pointers",
+          "url": "https://open.spotify.com/artist/0YAZ2nVxNnOeiGmNOxe8U3"
+        },
+        {
+          "name": "The Trews",
+          "url": "https://open.spotify.com/artist/2mCd5QO8EUB5rmbGUbCrTJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238719,
+      "name": "Happy Xmas (War is Over)",
+      "url": "https://open.spotify.com/track/7s8UlLZcbSLUH5a1oz6o5D"
     },
     {
       "album": {
@@ -34424,7 +34626,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210214,
       "name": "I Believe in Love",
       "url": "https://open.spotify.com/track/7gBRQF4eSyaWcfNE2A4FE7"
@@ -38261,6 +38463,24 @@
     },
     {
       "album": {
+        "name": "The Greatest 30 Years On Earth (Live)",
+        "url": "https://open.spotify.com/album/2S7qPcX4ZJqTS8Y5mfT4GC"
+      },
+      "artists": [
+        {
+          "name": "Nightwish",
+          "url": "https://open.spotify.com/artist/2NPduAUeLVsfIauhRwuft1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 76480,
+      "name": "Intro - Live in Amsterdam 2022",
+      "url": "https://open.spotify.com/track/7MD9nc5cr55Z7lbdkqPRNK"
+    },
+    {
+      "album": {
         "name": "Chopin: The Great Works",
         "url": "https://open.spotify.com/album/2ltyXuaKAKOSTzfZNKDf5Y"
       },
@@ -41132,6 +41352,28 @@
       "duration_ms": 148800,
       "name": "La fete sauvage (Part 1)",
       "url": "https://open.spotify.com/track/06WFGcUiYQCctdEa19pNqY"
+    },
+    {
+      "album": {
+        "name": "La f\u00eate sauvage",
+        "url": "https://open.spotify.com/album/3KgIDMOq6dnwccP6VfL6av"
+      },
+      "artists": [
+        {
+          "name": "Vangelis",
+          "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
+        },
+        {
+          "name": "Piano in a Living Room",
+          "url": "https://open.spotify.com/artist/2WmuRVbJhmg5fB6bM668tZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141498,
+      "name": "La f\u00eate sauvage",
+      "url": "https://open.spotify.com/track/4uRqwB35HOaWyNy2QKh2jh"
     },
     {
       "album": {
@@ -44506,6 +44748,28 @@
       "duration_ms": 143486,
       "name": "London Dungeon - Live 1983",
       "url": "https://open.spotify.com/track/2TV40ctMuogPRfmNZaMxho"
+    },
+    {
+      "album": {
+        "name": "Lone Whitethorn / Heave",
+        "url": "https://open.spotify.com/album/5IiWx5VSgAH6jrURhpopoO"
+      },
+      "artists": [
+        {
+          "name": "Orbital",
+          "url": "https://open.spotify.com/artist/3csPCeXsj2wezyvkRFzvmV"
+        },
+        {
+          "name": "Anna B Savage",
+          "url": "https://open.spotify.com/artist/6nbtlXRy0S6adYpDVoRdNi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215271,
+      "name": "Lone Whitethorn (feat. Anna B Savage) - Edit",
+      "url": "https://open.spotify.com/track/6Yq8qCcEgzOH7ElzA5vEu0"
     },
     {
       "album": {
@@ -48034,7 +48298,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 196678,
       "name": "Merry Xmas Everybody",
       "url": "https://open.spotify.com/track/2TLroOUL2iHirKjMnKQXur"
@@ -53489,6 +53753,28 @@
     },
     {
       "album": {
+        "name": "Beethoven: Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
+        "url": "https://open.spotify.com/album/3gbLiCettRgbulolEfDPO0"
+      },
+      "artists": [
+        {
+          "name": "Ludwig van Beethoven",
+          "url": "https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS"
+        },
+        {
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173053,
+      "name": "Ode to Joy (Arr. Peter Schindler for Piano from Symphony No. 9)",
+      "url": "https://open.spotify.com/track/0e2a4267bzZpIIjXYq0Vdu"
+    },
+    {
+      "album": {
         "name": "Oh la joie",
         "url": "https://open.spotify.com/album/1CUePrPDG5jW4dPr2YbGW3"
       },
@@ -55079,6 +55365,46 @@
     },
     {
       "album": {
+        "name": "Our Last Torn-versation",
+        "url": "https://open.spotify.com/album/0uBp0uIq38o86yFdVmH4RU"
+      },
+      "artists": [
+        {
+          "name": "Khalil Ghadri",
+          "url": "https://open.spotify.com/artist/4jCLV4PpWwGu1Sf9HNieIp"
+        },
+        {
+          "name": "Tina Guo",
+          "url": "https://open.spotify.com/artist/46T4yCHjQfVxokuATj1SiV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227663,
+      "name": "Our Last Torn-versation",
+      "url": "https://open.spotify.com/track/1RNVrggVhrwdCnp8cPFo4O"
+    },
+    {
+      "album": {
+        "name": "Our Secrets Are the Same",
+        "url": "https://open.spotify.com/album/4o6hszY6wUiutyKcpjC8hl"
+      },
+      "artists": [
+        {
+          "name": "Simple Minds",
+          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206973,
+      "name": "Our Secrets Are the Same",
+      "url": "https://open.spotify.com/track/0T1xmhqLl2me9D6lR9pORI"
+    },
+    {
+      "album": {
         "name": "Our Time",
         "url": "https://open.spotify.com/album/1R0CAZwCU6rRvMsmaerCjz"
       },
@@ -55628,6 +55954,24 @@
       "duration_ms": 233000,
       "name": "Oyeloh",
       "url": "https://open.spotify.com/track/6kqxIuiUZ0UTAFg1PWqypl"
+    },
+    {
+      "album": {
+        "name": "Back To The Beginning (Live)",
+        "url": "https://open.spotify.com/album/0LGbZSBpDKm80Uv6gCA3n0"
+      },
+      "artists": [
+        {
+          "name": "Ozzy Osbourne",
+          "url": "https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 49946,
+      "name": "Ozzy's Thanks - Live From Back To The Beginning",
+      "url": "https://open.spotify.com/track/01f90dCD4tLEe3Xx6XI5AG"
     },
     {
       "album": {
@@ -57470,7 +57814,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 924540,
       "name": "Piano Sonata No. 32 in C Minor, Op. 111: II. Arietta. Adagio molto semplice e cantabile",
       "url": "https://open.spotify.com/track/098QYouiDNkW0J2y4FGhcO"
@@ -58968,6 +59312,32 @@
       "duration_ms": 212585,
       "name": "Protect the Light (Hi wo Mamoru) [from \"SPY x FAMILY\"] - Spanish Version",
       "url": "https://open.spotify.com/track/70S5LMzmI1vLyYuhdBpkSA"
+    },
+    {
+      "album": {
+        "name": "PROTOTYPE",
+        "url": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz"
+      },
+      "artists": [
+        {
+          "name": "Bring Me The Horizon",
+          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
+        },
+        {
+          "name": "Sega Bodega",
+          "url": "https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077"
+        },
+        {
+          "name": "Sonic 4 Soundtrack",
+          "url": "https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228888,
+      "name": "PROTOTYPE",
+      "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
     },
     {
       "album": {
@@ -60940,6 +61310,28 @@
       "duration_ms": 304001,
       "name": "Recollection No 5",
       "url": "https://open.spotify.com/track/3dV7QNt9TtJNbLWLFbJoMY"
+    },
+    {
+      "album": {
+        "name": "Recompensa",
+        "url": "https://open.spotify.com/album/1tArNnQdHjcLDL4I6OJajL"
+      },
+      "artists": [
+        {
+          "name": "LPC",
+          "url": "https://open.spotify.com/artist/26ZyZfHEwAKy6zgzUeL88m"
+        },
+        {
+          "name": "PelySayon",
+          "url": "https://open.spotify.com/artist/5bjc7tpB5IoqzWVy3ZV93T"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164000,
+      "name": "Recompensa",
+      "url": "https://open.spotify.com/track/2SwqizYQJgoNryaRRxDR96"
     },
     {
       "album": {
@@ -72845,6 +73237,24 @@
     },
     {
       "album": {
+        "name": "Take The World Back Again",
+        "url": "https://open.spotify.com/album/6A4JziPXbeZtRSdhI6TWse"
+      },
+      "artists": [
+        {
+          "name": "ASIAN KUNG-FU GENERATION",
+          "url": "https://open.spotify.com/artist/0MK8l3nURwwQIjafvXoJJt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215160,
+      "name": "Take The World Back Again",
+      "url": "https://open.spotify.com/track/4u2VYGUuWoMoQChja4UvsD"
+    },
+    {
+      "album": {
         "name": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
         "url": "https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9"
       },
@@ -73769,6 +74179,24 @@
     },
     {
       "album": {
+        "name": "CODE (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2zCxv51BEEZaunVZARkZIQ"
+      },
+      "artists": [
+        {
+          "name": "Cabaret Voltaire",
+          "url": "https://open.spotify.com/artist/2kS4yz85MaZlxp2VaS3BEe"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223733,
+      "name": "Thank You America (Alternate Mix 2, 2026 Remaster)",
+      "url": "https://open.spotify.com/track/161XomLHJK6Ki13fArVLyr"
+    },
+    {
+      "album": {
         "name": "Thank You America (John Robie Dub Mix)",
         "url": "https://open.spotify.com/album/0TXvkWHnXpqGqljPIK7Kbc"
       },
@@ -73802,7 +74230,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 150360,
       "name": "Thank You America - Short Single Mix, 2026 Remaster",
       "url": "https://open.spotify.com/track/1yXFET8sAwDHKZVf20YLZr"
@@ -83970,7 +84398,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 238270,
       "name": "Voices: Waves",
       "url": "https://open.spotify.com/track/5nZtMGqPQkrNUCjzwAqKJE"

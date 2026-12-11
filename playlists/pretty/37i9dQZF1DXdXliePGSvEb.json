@@ -1,12 +1,12 @@
 {
   "description": "Our favourite electronic songs from around the world this year. Cover: KI/KI",
-  "num_followers": 78775,
+  "num_followers": 78773,
   "original_name": "Editors' picks: Best Electronic Songs of 2025",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJhc5pDSVf0xU8yTUolNebvJ6RsT",
+  "snapshot_id": "AAAAAJaLpk366qE9mLJnrxvFYL8+7/Td",
   "tracks": [
     {
       "added_at": "2025-12-03 12:15:55",
@@ -623,6 +623,22 @@
     {
       "added_at": "2025-12-03 12:15:55",
       "album": {
+        "name": "Under Tangled Silence",
+        "url": "https://open.spotify.com/album/1bMzS9D1chZ57onK5mU8ea"
+      },
+      "artists": [
+        {
+          "name": "DjRUM",
+          "url": "https://open.spotify.com/artist/4HwlolvniI44ETSg5tajeZ"
+        }
+      ],
+      "duration_ms": 310814,
+      "name": "Waxcap",
+      "url": "https://open.spotify.com/track/4EqJGKB8ptzxBbbwFimdI3"
+    },
+    {
+      "added_at": "2025-12-03 12:15:55",
+      "album": {
         "name": "Roll the Dice (Konstantin Sibold Remix)",
         "url": "https://open.spotify.com/album/3WOPS1tdtkUaZ9fU9Rm1J0"
       },
@@ -639,22 +655,6 @@
       "duration_ms": 285235,
       "name": "Roll the Dice - Konstantin Sibold Remix",
       "url": "https://open.spotify.com/track/6Sut2jMsmtx3ZFeJQP6jV4"
-    },
-    {
-      "added_at": "2025-12-03 12:15:55",
-      "album": {
-        "name": "Under Tangled Silence",
-        "url": "https://open.spotify.com/album/1bMzS9D1chZ57onK5mU8ea"
-      },
-      "artists": [
-        {
-          "name": "DjRUM",
-          "url": "https://open.spotify.com/artist/4HwlolvniI44ETSg5tajeZ"
-        }
-      ],
-      "duration_ms": 310814,
-      "name": "Waxcap",
-      "url": "https://open.spotify.com/track/4EqJGKB8ptzxBbbwFimdI3"
     },
     {
       "added_at": "2025-12-03 12:15:55",

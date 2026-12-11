@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1dd5WKvvHTC.md) - [plain]
 
 > Highlighting key releases from this month's most exciting songwriters from around the globe\. Cover: <a href="spotify:playlist:37i9dQZF1EFyBTYG9FRxrW">Noah Conrad</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 57,196 likes - 40 songs - 2 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 57,229 likes - 40 songs - 2 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -49,4 +49,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1dd5WKvvHTC.md) - [plain]
 | 39 | [HONEYLOVE](https://open.spotify.com/track/3uQ8p120IPeO2n0h36IAcY) | [Dominic Fike](https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs), [Grace Ives](https://open.spotify.com/artist/4TZieE5978SbTInJswaay2) | [HOW TO QUIT SMOKING](https://open.spotify.com/album/4JxUxYheA8Xs2dvEZTWsyg) | 2:13 |
 | 40 | [Lately](https://open.spotify.com/track/1x1l9qZ8e9Or1Rg25LvLEv) | [Sons of Habit](https://open.spotify.com/artist/6EsM0fBuu5p6VelTICKGcp) | [Lately](https://open.spotify.com/album/6exJR0csoFRScEqZh0MWnv) | 3:44 |
 
-Snapshot ID: `AAAAADpmUB69A3efJxYa61lBnvrdJq/D`
+Snapshot ID: `AAAAABWSKLULVKkJ6dAM56ndlQrvxOB4`

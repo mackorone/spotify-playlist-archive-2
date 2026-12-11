@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2K2376Q0zTJ.md) - [plain]
 
 > Spotifyエディターが選んだ、2026年のEQUAL Japanベストソング。cover: ちゃんみな
 
-[Spotify](https://open.spotify.com/user/spotify) - 19,373 likes - 50 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 19,376 likes - 50 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2K2376Q0zTJ.md) - [plain]
 | 49 | [Mollyfantasy](https://open.spotify.com/track/6KTyaTAo4SZqaHKHiPbZx0) | [valknee](https://open.spotify.com/artist/5XOjyFVFORvz5wwievXJNn) | [Le Tombeau de valknee](https://open.spotify.com/album/3jEd5ad9Jb1NpZQf6OHubw) | 3:24 |
 | 50 | [ヒート](https://open.spotify.com/track/5KetBmXVgZzElVXPHY4iOC) | [NENE](https://open.spotify.com/artist/1uNnKxEFiPfhNAIPCvGRhG) | [激アツ](https://open.spotify.com/album/4V4YY3zjHSS8XRfre6x1Vl) | 2:18 |
 
-Snapshot ID: `AAAAAOjLnjVu6j4vvn3vQb4OV7nivauD`
+Snapshot ID: `AAAAAALJ050JGKsL1VVdQ1PCUdon9mW4`

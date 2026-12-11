@@ -4,7 +4,7 @@
 
 > Country rap hits of today and tomorrow\. Cover: Graham Barham and Wiz Khalifa
 
-185 songs - 9 hr 43 min
+186 songs - 9 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [Bottoms Up \- Remix](https://open.spotify.com/track/6hbwFerDj55bMGZZvcInze) | [Brantley Gilbert](https://open.spotify.com/artist/5q8HGNo0BjLWaTAhRtbwxa), [T.I.](https://open.spotify.com/artist/4OBJLual30L7gRl5UkeRcT) | [Just As I Am \(Platinum Edition\)](https://open.spotify.com/album/5kdGRd8zK6m135zrjwG6il) | 3:41 | 2023-03-17 |  |
 | [Broken Man](https://open.spotify.com/track/2jUDn3jZB1WVY2NlM6Ei6W) | [Seth Anthony](https://open.spotify.com/artist/69fyBUeaP6u5zUKxhJi2wo), [Hard Target](https://open.spotify.com/artist/2YqvF0mZUjjtRyMP4vyGUf) | [Broken Man](https://open.spotify.com/album/4ak7jsBetqx6PmFdC7pvzU) | 2:45 | 2023-12-08 | 2025-05-03 |
 | [Brunette](https://open.spotify.com/track/4bAF0unJk6N9oeBhhRinJX) | [cieratherapper](https://open.spotify.com/artist/7kFzZsHkdwMd3lUUy5K9RD) | [Brunette](https://open.spotify.com/album/4j0cfz5h3Duqjumo0DJj6I) | 2:48 | 2025-03-28 |  |
+| [Buck 30](https://open.spotify.com/track/5SjpcfSbXMk596rcoHnzLm) | [Big Mo](https://open.spotify.com/artist/6p0IWgx77UVIe3OBcaSgdA), [Graham Barham](https://open.spotify.com/artist/3WHWgx8Dh0IqQT1BMDTeE3) | [Buck 30](https://open.spotify.com/album/71ay50z4LDcXVZ1XgV9ebf) | 2:20 | 2026-12-11 |  |
 | [Buckle Bunny](https://open.spotify.com/track/17KfodDyg0yKQYmjGGGnlA) | [Tanner Adell](https://open.spotify.com/artist/5xKVALj2MSqOHmQhburCM8) | [BUCKLE BUNNY](https://open.spotify.com/album/0s3PLrYRp1PojvP8W9g1qS) | 3:12 | 2023-07-21 |  |
 | [Bury Me With Bourbon](https://open.spotify.com/track/0wBLVgwVRCRUr4YKf126Ou) | [Jay Webb](https://open.spotify.com/artist/74a1KhMBkw4iweAtpbjuHk) | [Bury Me With Bourbon](https://open.spotify.com/album/0C3r7rvvipfjt7wS29BTvk) | 2:48 | 2023-08-18 |  |
 | [But I Got a Bottle](https://open.spotify.com/track/6MRqaFftkFHSEMnayJp9kx) | [Conor Matthews](https://open.spotify.com/artist/5iWU68xnsNiacwbt1fYEcq), [Doobie](https://open.spotify.com/artist/1p68N0GuFAjR2IusIJWFk7) | [But I Got a Bottle](https://open.spotify.com/album/1gGpdMoaInv89pw9sjfpNN) | 2:21 | 2025-11-07 |  |

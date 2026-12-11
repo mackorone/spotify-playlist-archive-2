@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5FZ0gGkvIRf.md) - [plain]
 
 > Our editors' picks for the best heavy songs of the year\.  Cover: Loathe
 
-[Spotify](https://open.spotify.com/user/spotify) - 224,425 likes - 100 songs - 7 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 224,799 likes - 100 songs - 7 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5FZ0gGkvIRf.md) - [plain]
 | 99 | [THE RISING TIDE](https://open.spotify.com/track/3JDqHduzsN6uxm0pkM6GK2) | [ILLAN KAAPAN](https://open.spotify.com/artist/1pMwGxFxWKzqkHHgaYrpZ4) | [THE RISING TIDE / KEEPS ME ALIVE](https://open.spotify.com/album/5jfY4l1ZadvvYneqsQA38T) | 2:23 |
 | 100 | [GARONG](https://open.spotify.com/track/2CLGW5BVce2TCGaymFx8g1) | [Voice of Baceprot](https://open.spotify.com/artist/32rI2a65NqHEnTAewmPNEC) | [GARONG](https://open.spotify.com/album/2y446GDXDwXO9P0ZZQqZu5) | 3:54 |
 
-Snapshot ID: `AAAAAH2JT9sag4sPtMB5EMA3pEWHzUxF`
+Snapshot ID: `AAAAAP5qgjDDp390+/2rhd0nhH1e5hsF`

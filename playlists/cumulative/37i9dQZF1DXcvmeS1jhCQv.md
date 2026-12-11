@@ -2,9 +2,9 @@
 
 ### [Today's Ireland](https://open.spotify.com/playlist/37i9dQZF1DXcvmeS1jhCQv)
 
-> The best new Irish music in one place\. Cover: SOAK
+> The best new Irish music in one place\. Cover: Aaron Rowe
 
-680 songs - 1 day 13 hr 50 min
+684 songs - 1 day 14 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -121,7 +121,7 @@
 | [cigarette chokehold](https://open.spotify.com/track/6VR11ug53Ni5IO8iyFFWZI) | [Dylan Flynn and the Dead Poets](https://open.spotify.com/artist/38RdXLqHcghUbaMAM1EPka) | [the story after they're gone](https://open.spotify.com/album/1pFN6A3Rx1tMgF3TQGaBuj) | 3:53 | 2024-10-10 | 2025-05-31 |
 | [Clay Pigeons](https://open.spotify.com/track/4DaMcMLXVzMsOVznW9R6Kl) | [Muireann Bradley](https://open.spotify.com/artist/4kuuvvwzgrAZYE67WPrbYl) | [Clay Pigeons](https://open.spotify.com/album/4TQJvGY0IVCuUltUFlclPX) | 3:44 | 2025-10-10 | 2026-03-18 |
 | [Clementine](https://open.spotify.com/track/0clyc1dGoaP5A9D9gOCxO1) | [Muireann Bradley](https://open.spotify.com/artist/4kuuvvwzgrAZYE67WPrbYl) | [Blackwood Pew](https://open.spotify.com/album/3GKeiffHVc0kIEKRcrm5Mc) | 3:47 | 2026-10-22 |  |
-| [Clouds](https://open.spotify.com/track/37s8XEmnZaCjt6KxkYGhnU) | [THEATRE](https://open.spotify.com/artist/3bkMM2QzmYCMgXvVGEzVTc) | [Clouds](https://open.spotify.com/album/2VjsIVJ5AH4NOuwLLtlcQW) | 3:10 | 2026-11-20 |  |
+| [Clouds](https://open.spotify.com/track/37s8XEmnZaCjt6KxkYGhnU) | [THEATRE](https://open.spotify.com/artist/3bkMM2QzmYCMgXvVGEzVTc) | [Clouds](https://open.spotify.com/album/2VjsIVJ5AH4NOuwLLtlcQW) | 3:10 | 2026-11-20 | 2026-12-11 |
 | [Cold](https://open.spotify.com/track/20d5r7dJunyrLNXZlv7jP5) | [Enola Gay](https://open.spotify.com/artist/1CT7BjCVYK5vr9SNr7WlEP) | [Cold](https://open.spotify.com/album/6Xq14tixwMMTX84gTGuyIP) | 4:08 | 2024-06-13 | 2024-12-07 |
 | [Come & See](https://open.spotify.com/track/2cnvQj0VrdbjQnDbj3tF3D) | [Kayleigh Noble](https://open.spotify.com/artist/5t5cteO6lFQ506pSuFXARH), [Solocoan](https://open.spotify.com/artist/6mXsXWRSwL3TDPk5sxNuXX) | [Come & See](https://open.spotify.com/album/0DuP3lkParVjOhuhBiGuV9) | 3:42 | 2026-05-14 | 2026-09-11 |
 | [Come And See](https://open.spotify.com/track/2XGRM9Z3mg71Gsq5saAtbP) | [Gurriers](https://open.spotify.com/artist/0bPAi2zCrxUrPBREWdetZ5) | [Come And See](https://open.spotify.com/album/4DHXkFCDz154lGUlAWvLPE) | 5:27 | 2024-09-12 | 2025-04-24 |
@@ -175,7 +175,7 @@
 | [dressing gown](https://open.spotify.com/track/519GxthZryPOXvAdL28iyr) | [earfzilla](https://open.spotify.com/artist/65SDZetBIC5qK27DoJUx0f), [Rejjie Snow](https://open.spotify.com/artist/3lLHpTOJ11tWiUNGYN14gt) | [the after glow](https://open.spotify.com/album/2OYqbmOlEATNjnA9OVC18F) | 2:41 | 2026-11-13 |  |
 | [Drive](https://open.spotify.com/track/4bxEDYpkyuKysuCf7N3l1J) | [Lilla Vargen](https://open.spotify.com/artist/1bYTiIHnxEdBncCHYCfE4j) | [Drive](https://open.spotify.com/album/4WAzFBvJ141jkLdRFexkpn) | 4:38 | 2024-05-09 | 2024-10-19 |
 | [Drive](https://open.spotify.com/track/3PNuir14XpWgxkqsiQBdKG) | [Maria Kelly](https://open.spotify.com/artist/15MkO1zSQcHtjObfkiEUaV) | [Drive](https://open.spotify.com/album/3jsynQWVNaEqVzA4TkulJY) | 4:02 | 2024-05-23 | 2024-11-16 |
-| [Easier](https://open.spotify.com/track/4AE6SCY54w8TphRcVG8E4Q) | [Jesse June](https://open.spotify.com/artist/1jTbHx4wIRpp5mbVc35lLu) | [Easier](https://open.spotify.com/album/3VdSM6FvZfM8cNTtmQh60w) | 3:04 | 2026-11-13 |  |
+| [Easier](https://open.spotify.com/track/4AE6SCY54w8TphRcVG8E4Q) | [Jesse June](https://open.spotify.com/artist/1jTbHx4wIRpp5mbVc35lLu) | [Easier](https://open.spotify.com/album/3VdSM6FvZfM8cNTtmQh60w) | 3:04 | 2026-11-13 | 2026-12-11 |
 | [Easy Does It](https://open.spotify.com/track/0Vu83oUXy0mRy9PBLaAYeg) | [KhakiKid](https://open.spotify.com/artist/6ERytyft8dcTGIVtiuNpxp), [chameleon](https://open.spotify.com/artist/46lv0U33sExwKvxwCwaDKK) | [Easy Does It](https://open.spotify.com/album/3GFs7Ptq8dohpYJxywo8Va) | 2:56 | 2026-07-22 | 2026-10-09 |
 | [eboy](https://open.spotify.com/track/5owzz83UlKSkN8QNtbtfLH) | [telekura](https://open.spotify.com/artist/4RVcjmP8ppJczQZCUn25NV) | [eboy](https://open.spotify.com/album/5moLqYeY8LkvcoR8hZ22Dr) | 3:44 | 2026-11-20 |  |
 | [Echoes](https://open.spotify.com/track/0AphxcBsDkEL93mPrupZ9m) | [Lenii](https://open.spotify.com/artist/63X5yxHWDkAl13ZIOWHV94) | [Echoes](https://open.spotify.com/album/5hCk7mV2b69885zsa3emGz) | 3:17 | 2026-12-04 |  |
@@ -233,6 +233,7 @@
 | [GOT HOPE](https://open.spotify.com/track/54Nvsw9uaiadlFYhBcT77q) | [Chubby Cat](https://open.spotify.com/artist/7BkztvqJQObg4NfzHxugrZ) | [GOT HOPE](https://open.spotify.com/album/5LkZsJeMdyTH0pgCxuCerM) | 2:17 | 2024-11-15 | 2025-05-31 |
 | [Graveyard](https://open.spotify.com/track/6mRUh0RVFqjUP75Fm5eic7) | [Lucy Blue](https://open.spotify.com/artist/2bhd3BPOa3430RfyyB6moo) | [Graveyard](https://open.spotify.com/album/0MlaMXFXlpdVChmsFajK31) | 3:04 | 2024-02-02 | 2024-03-08 |
 | [Grenadine](https://open.spotify.com/track/2mmRj1egR3rhLwfpUZazfv) | [Sorcha Richardson](https://open.spotify.com/artist/04Zh21lNHZb2MCCcRcN2pc) | [Grenadine](https://open.spotify.com/album/3MBqDqbQylcQWNGVkFcQvU) | 3:08 | 2026-05-08 | 2026-08-21 |
+| [Grown Ups](https://open.spotify.com/track/1JKUNlngdTq17tpFvqU6hj) | [Kojaque](https://open.spotify.com/artist/3ZHJIsD3uMwwjXlSpDzPtY) | [Grown Ups](https://open.spotify.com/album/3jwmxiR1FURsg3sTG2tTq2) | 4:26 | 2026-12-11 |  |
 | [Half Immune](https://open.spotify.com/track/201aHKnxkSNe2mYC2Z4KYU) | [Ellie O'Neill](https://open.spotify.com/artist/7FCg4FGsuJfM2o6aE83UHw) | [Half Immune](https://open.spotify.com/album/06DJ0AXtRznILSBuqr55Ym) | 3:29 | 2026-02-27 | 2026-07-23 |
 | [Hanging Out To Dry](https://open.spotify.com/track/1GZ5KqHOdkU0cZoz1JfQo8) | [Florence Road](https://open.spotify.com/artist/0zzKEeF2bAVKrWeKc9CyJV) | [Spring Forward](https://open.spotify.com/album/61NGKj9SdXHHxDWU8ZsnaS) | 3:32 | 2026-07-22 | 2026-10-09 |
 | [Hares on The Mountain](https://open.spotify.com/track/23XRxuggbBfTNEq1aheLzF) | [Radie Peat](https://open.spotify.com/artist/2HzXwEzn6g3waLTIufC1Ji) | [No Human Tongue Can Tell](https://open.spotify.com/album/6TxgYAxC0MRdjZ2HJ4eAWH) | 3:33 | 2026-11-27 |  |
@@ -293,6 +294,7 @@
 | [Ingrid Bergman](https://open.spotify.com/track/14BOO0aHNAlSHBA2qZbHer) | [All of Eden](https://open.spotify.com/artist/35SCef5OjAjpX89gpHuMRO) | [Ingrid Bergman](https://open.spotify.com/album/4xoqOw1eTKcjVnqu9M4HXd) | 4:03 | 2024-05-16 | 2024-11-16 |
 | [Insomnia](https://open.spotify.com/track/6JGrKJtW3CxLscWj7OJMYt) | [49th & Main](https://open.spotify.com/artist/0nnF48t4C8uqGS5HPnCN3F) | [Insomnia](https://open.spotify.com/album/3AKbeXvey1HmmyYEcWZRqq) | 2:45 | 2025-11-14 | 2026-04-17 |
 | [intertwined](https://open.spotify.com/track/4M4DHOpufNAUyZEQItTM5A) | [Layen\_](https://open.spotify.com/artist/2G4ZOA56VInkCSJ4q3D9ZY) | [intertwined](https://open.spotify.com/album/15gKDc6hSPIZ9Yx0AyzdeY) | 3:11 | 2024-02-02 | 2024-05-24 |
+| [Into The Morning](https://open.spotify.com/track/0RGTdrP5B2eN2tmDExMG9e) | [Amble](https://open.spotify.com/artist/5ZC7GPz5h9zkEfjZBUDNzI) | [Into The Morning](https://open.spotify.com/album/5RYu0lPy6Kp6BUaNAsBhnv) | 4:39 | 2026-12-11 |  |
 | [Into the Motion](https://open.spotify.com/track/2vJLpY6LLwoP4vEoXCUxjA) | [Buckshot](https://open.spotify.com/artist/0HPG2EIdGCP6gjXW0KzrJq) | [Into the Motion](https://open.spotify.com/album/10s7uPpUwPHph1ew13Rsol) | 2:29 | 2026-10-15 |  |
 | [Into You](https://open.spotify.com/track/32jlL8mVwPu53xYYDxpLS6) | [Zaska](https://open.spotify.com/artist/3gzJlKscDvfqlV0z1B5g8k), [shiv](https://open.spotify.com/artist/5rxxzsO9zojzg0FfWVmIv7) | [Into You](https://open.spotify.com/album/1hZ3bCY29MblTl9bsQkcRj) | 5:21 | 2026-01-23 | 2026-07-23 |
 | [Invisible](https://open.spotify.com/track/2dt5AmiiAA7dOhE1xws9qY) | [Jazzy](https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP), [Chris Lorenzo](https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj) | [Invisible](https://open.spotify.com/album/0y63Qrt20QcFwxq3M7B7SK) | 3:16 | 2026-06-18 | 2026-10-16 |
@@ -456,7 +458,7 @@
 | [Playground](https://open.spotify.com/track/4EVv0D7ShDlbU43FDNURFP) | [LARAbEL](https://open.spotify.com/artist/4NYyRftIFDSk9ZM975OoBM) | [Playground](https://open.spotify.com/album/1xlB4pdoiTU5CYGHBbmxMm) | 4:04 | 2025-05-30 | 2025-11-29 |
 | [Please Don't Hate Me](https://open.spotify.com/track/1yvgEFgtTMU5jz9m6GXj9t) | [Aaron Rowe](https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke) | [Please Don't Hate Me](https://open.spotify.com/album/14EBLrQbRhhzyCMQBSlhmn) | 3:21 | 2026-03-17 | 2026-07-23 |
 | [polaroids](https://open.spotify.com/track/2YuxwmOKSzhdmWb2KHXUUa) | [drifting.](https://open.spotify.com/artist/4VEAvjBB04pvTuBP06UeAV) | [polaroids // wishbone](https://open.spotify.com/album/6OIoelx5aXZaNroQQew2Ov) | 4:22 | 2026-06-18 | 2026-10-09 |
-| [Poor Advice](https://open.spotify.com/track/2TyulpJQppDMPYgUd9F8PO) | [Basht.](https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE) | [Poor Advice](https://open.spotify.com/album/3ThL2DprG4nlpYk1V10xxB) | 3:34 | 2026-10-08 |  |
+| [Poor Advice](https://open.spotify.com/track/2TyulpJQppDMPYgUd9F8PO) | [Basht.](https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE) | [Poor Advice](https://open.spotify.com/album/3ThL2DprG4nlpYk1V10xxB) | 3:34 | 2026-10-08 | 2026-12-11 |
 | [PORT NA H\-EALA](https://open.spotify.com/track/5334hvn7rdTSWZl48GULF7) | [RÓIS](https://open.spotify.com/artist/7KZTDCgSPSryWM7KOWjOKT) | [PORT NA H\-EALA](https://open.spotify.com/album/55H8SZVHkzDN10p2iwWSYY) | 5:52 | 2026-11-20 |  |
 | [POUNDIN POUNDIN](https://open.spotify.com/track/32fKhK96NA08eQKZnQCWXG) | [Melo Nada](https://open.spotify.com/artist/7axOBN2EOcKsN9mRnvTKmI), [invisible inc.](https://open.spotify.com/artist/4oRP6ceFFNj5uBWbncvYqW) | [POUNDIN POUNDIN](https://open.spotify.com/album/1n9f9E8DoWr6nJhA7pBJJY) | 2:50 | 2026-03-17 | 2026-08-07 |
 | [POWERPLAY](https://open.spotify.com/track/2UaUNUtIQ3bHW56GXdiJmt) | [Bobbi Arlo](https://open.spotify.com/artist/5cudb4Wjab9hm3JH34VzgB) | [POWERPLAY](https://open.spotify.com/album/3a06J2Qkcs3aFaAKzwzpxD) | 2:37 | 2025-01-31 | 2025-11-14 |
@@ -464,7 +466,7 @@
 | [Pretty](https://open.spotify.com/track/5BvulJDF5EpO5Yjs3bpjEd) | [NewDad](https://open.spotify.com/artist/1yz8XixOiIJJ9IxjbnfYV6) | [Pretty](https://open.spotify.com/album/5Zqf3BZV2oAUqF3qyzJxi3) | 3:23 | 2025-11-14 | 2026-07-23 |
 | [Pretty Happy Alone](https://open.spotify.com/track/1qwG5MyG0BnBDzAWOfLusM) | [The Love Buzz](https://open.spotify.com/artist/103TWTu6vxVZ9g6eqA1ntP) | [Pretty Happy Alone](https://open.spotify.com/album/4CflMNEveOX5PvgU1MHUXq) | 3:02 | 2024-03-22 | 2024-07-19 |
 | [Prince Of The Park](https://open.spotify.com/track/6Fh06IwS6hPWqoW35rd4JJ) | [Morgana](https://open.spotify.com/artist/2qYwadDTn22zMJ9Q26ke0d) | [The Whole Thing Was Very Very Emotional](https://open.spotify.com/album/6vyg9gvVq284SNBTMZtYj4) | 4:10 | 2026-10-08 |  |
-| [Probate](https://open.spotify.com/track/3084upu49uQBjy279UQRSC) | [Méav](https://open.spotify.com/artist/0nBRo87bTZegzYDnIiWkH7) | [Sweet Sorrow](https://open.spotify.com/album/5aFNN6UmXPhjE5lBRsiV2r) | 3:48 | 2026-10-22 |  |
+| [Probate](https://open.spotify.com/track/3084upu49uQBjy279UQRSC) | [Méav](https://open.spotify.com/artist/0nBRo87bTZegzYDnIiWkH7) | [Sweet Sorrow](https://open.spotify.com/album/5aFNN6UmXPhjE5lBRsiV2r) | 3:48 | 2026-10-22 | 2026-12-11 |
 | [PROJECT X](https://open.spotify.com/track/6bUDwiziH8FPZWse4qsZbM) | [Krystal Klear](https://open.spotify.com/artist/0jqr8aeeHSn5pMEVD4aTrI) | [PROJECT X](https://open.spotify.com/album/6NoHuyyFKP4bN80iQJ8s9E) | 3:48 | 2026-07-23 | 2026-11-06 |
 | [Puppy](https://open.spotify.com/track/02F70YYcqNe7jVKG3Ouc24) | [April](https://open.spotify.com/artist/4szhr7vkREIJ7DlW49pF5d) | [Puppy](https://open.spotify.com/album/5ZHcZ1NL9P0YIxuhc74hOC) | 3:32 | 2025-04-23 | 2025-11-14 |
 | [purple smoke](https://open.spotify.com/track/2YLDMfPxAgsZjHOL9Ts7Xu) | [earfzilla](https://open.spotify.com/artist/65SDZetBIC5qK27DoJUx0f) | [purple smoke](https://open.spotify.com/album/4xqMcmMcQQrZdTA1v6lTRw) | 2:15 | 2026-11-06 | 2026-12-03 |
@@ -644,9 +646,11 @@
 | [Waves](https://open.spotify.com/track/6l8jDnOuzV0se6Xqg04pk3) | [Niamh Regan](https://open.spotify.com/artist/5vQdYaBacVe00yHMbpnRVa) | [Come As You Are](https://open.spotify.com/album/3abhzkoogxncYsKSBwxhqT) | 4:25 | 2024-05-30 | 2024-11-16 |
 | [we fall](https://open.spotify.com/track/29tmBVWOnuKqLR4RlhKcgS) | [MOIO](https://open.spotify.com/artist/4D35LiRbeEHboAHa0bYUJb) | [we fall](https://open.spotify.com/album/2a9ZkB99tNx8XmWXjCegpM) | 4:01 | 2026-05-28 | 2026-08-07 |
 | [WE GOOD ?](https://open.spotify.com/track/7vqIJVpShC23VVNy1s4lJ4) | [Tnillz](https://open.spotify.com/artist/7yTJnhcEGPii2kwJKQfr9B) | [WE GOOD ?](https://open.spotify.com/album/5gUhM35mywuZIh4Uq79c4P) | 3:00 | 2024-05-02 | 2024-11-16 |
+| [We Used To Be Babies In A Manger](https://open.spotify.com/track/5BDpuPr24MrNe5E4GojWi7) | [Morgana](https://open.spotify.com/artist/2qYwadDTn22zMJ9Q26ke0d) | [We Used To Be Babies In A Manger](https://open.spotify.com/album/4StnPehLnNTQkk3is6u6NO) | 3:56 | 2026-12-11 |  |
 | [We Were Only Young](https://open.spotify.com/track/6SzPfJJegDfsltDble6ZSG) | [Kodaline](https://open.spotify.com/artist/4BxCuXFJrSWGi1KHcVqaU4) | [We Were Only Young](https://open.spotify.com/album/6HJ2sCLJeiGQEP4MHwpMnz) | 3:20 | 2026-04-16 | 2026-09-25 |
 | [Weight Of The Feather](https://open.spotify.com/track/2uGTpK30J70bJWI69P5ddK) | [Kingfishr](https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f) | [Weight Of The Feather](https://open.spotify.com/album/2Uu75DHRs4yiEleO5vt02o) | 2:33 | 2026-11-13 |  |
 | [WELL ENOUGH!](https://open.spotify.com/track/0v8itswFBG0nfiWvLQzjCW) | [fiiVVVEE!](https://open.spotify.com/artist/44yvXn4JmArldmKRaq6L6Q), [Joe Butler](https://open.spotify.com/artist/2KSi09E9Ll6vK9aUcbusFw) | [WELL ENOUGH!](https://open.spotify.com/album/5a2AjxUtgdtfWLhooKnF6q) | 3:13 | 2024-09-05 | 2025-03-08 |
+| [What A Life](https://open.spotify.com/track/5I7ZR8Nk04WGoDXEmeq68k) | [Aaron Rowe](https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke) | [What A Life](https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg) | 3:43 | 2026-12-11 |  |
 | [What About Love](https://open.spotify.com/track/4X363jPq3db7ODossYt3l7) | [Cian Ducrot](https://open.spotify.com/artist/49jTY62Cpw3RYo4dLuG43W) | [Little Dreaming](https://open.spotify.com/album/6eWcI671vlYco6sFjNGWJS) | 3:37 | 2025-11-14 | 2026-07-23 |
 | [What Can I Do](https://open.spotify.com/track/60fPbVgMVPyeupXThhwYsr) | [Seán Parnell](https://open.spotify.com/artist/4T2113mnfHPC18oWfR1n5u) | [What Can I Do](https://open.spotify.com/album/1gwzS5aSIiElQqOrjyY671) | 3:50 | 2024-02-02 | 2024-05-03 |
 | [WHAT I DO](https://open.spotify.com/track/3m6Jmlj2z9LUKaloDv8vrT) | [F3miii](https://open.spotify.com/artist/0gmx7cndNJbFM0DAO7fT0s) | [WHAT I DO](https://open.spotify.com/album/7mdKikROwLh4DrZz0DAn6B) | 2:40 | 2026-12-04 |  |

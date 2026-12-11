@@ -1227,6 +1227,24 @@
     },
     {
       "album": {
+        "name": "A Lover Like You",
+        "url": "https://open.spotify.com/album/71KYhbg0DcEw1uY1GEPRAS"
+      },
+      "artists": [
+        {
+          "name": "Citycreed",
+          "url": "https://open.spotify.com/artist/1t6HSm0c9XHmo2uM37JPCc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204484,
+      "name": "A Lover Like You",
+      "url": "https://open.spotify.com/track/2lDrBVeOjrvAg0iLmkMJBM"
+    },
+    {
+      "album": {
         "name": "A Man Could Pray For",
         "url": "https://open.spotify.com/album/6f9jPBESOZXEPgZ09ESWOe"
       },
@@ -16627,6 +16645,24 @@
     },
     {
       "album": {
+        "name": "Deer Jesus",
+        "url": "https://open.spotify.com/album/18wxaRoeafmWkOgpbkeAeB"
+      },
+      "artists": [
+        {
+          "name": "Micah Fletcher",
+          "url": "https://open.spotify.com/artist/6f78Kz0Wb1MGVk3rSIodth"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192857,
+      "name": "Deer Jesus",
+      "url": "https://open.spotify.com/track/7tqh2ggLwuAsHofrBZhjC9"
+    },
+    {
+      "album": {
         "name": "Definitely, Maybe",
         "url": "https://open.spotify.com/album/1v89tZEZGq1KyAoWMkJrEO"
       },
@@ -21278,6 +21314,24 @@
       "duration_ms": 226583,
       "name": "Enough Rope",
       "url": "https://open.spotify.com/track/42WcYXx9LPE4J1K33uUOfW"
+    },
+    {
+      "album": {
+        "name": "Entertained Yet?",
+        "url": "https://open.spotify.com/album/1phAROblUzBgGI907kGW2l"
+      },
+      "artists": [
+        {
+          "name": "Halle Kearns",
+          "url": "https://open.spotify.com/artist/1qhXfHiXKvDP2563X2uFpY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244063,
+      "name": "Entertained Yet?",
+      "url": "https://open.spotify.com/track/6YDNGuSxTTAhHih5t8Smoi"
     },
     {
       "album": {
@@ -42729,6 +42783,24 @@
     },
     {
       "album": {
+        "name": "Life\u2019ll Find a Way",
+        "url": "https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja"
+      },
+      "artists": [
+        {
+          "name": "Colin Lynch",
+          "url": "https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256271,
+      "name": "Life\u2019ll Find a Way",
+      "url": "https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm"
+    },
+    {
+      "album": {
         "name": "Light It Up",
         "url": "https://open.spotify.com/album/0JABLoNsVDlQaei1fdstSl"
       },
@@ -52502,6 +52574,28 @@
       "duration_ms": 166149,
       "name": "Not Meant to Be",
       "url": "https://open.spotify.com/track/0lhxcgI9o6oSHMuOYj4Y8Z"
+    },
+    {
+      "album": {
+        "name": "Not My Circus",
+        "url": "https://open.spotify.com/album/2V6I2TEkTkiFPRD6pfP5Q9"
+      },
+      "artists": [
+        {
+          "name": "Abbie Callahan",
+          "url": "https://open.spotify.com/artist/6XwNHIhBOIQCoD7zAR2Xhm"
+        },
+        {
+          "name": "Meels",
+          "url": "https://open.spotify.com/artist/5AH6zdOi1I9eHP2jlUHLnq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148199,
+      "name": "Not My Circus",
+      "url": "https://open.spotify.com/track/0ywoHRNt62uiiNCH7TpHel"
     },
     {
       "album": {

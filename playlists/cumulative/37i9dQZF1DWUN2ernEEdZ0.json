@@ -1154,6 +1154,10 @@
       },
       "artists": [
         {
+          "name": "Anton Bruckner",
+          "url": "https://open.spotify.com/artist/2bM3j1JQWBkmzuoZKu4zj2"
+        },
+        {
           "name": "Nathalie Stutzmann",
           "url": "https://open.spotify.com/artist/01nToDFj9swyFm6Pm3H2EL"
         },
@@ -1516,7 +1520,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 338813,
       "name": "Cello Concerto No. 1 in A Minor, Op. 33: I. Allegro non troppo",
       "url": "https://open.spotify.com/track/4fTgFNWkZ57N0Bwpw5fUaW"
@@ -3680,6 +3684,40 @@
       "duration_ms": 361000,
       "name": "Ilhas Concertantes: II. La Graciosa - Live",
       "url": "https://open.spotify.com/track/7BD1XExWODtk6VsmZkgUGd"
+    },
+    {
+      "album": {
+        "name": "Impromptu Variation (After 6 Impromptus, Op. 5: No. 5 in B Minor)",
+        "url": "https://open.spotify.com/album/1XZX9r6uex9Ii9RX2e91nT"
+      },
+      "artists": [
+        {
+          "name": "Jean Sibelius",
+          "url": "https://open.spotify.com/artist/7jzR5qj8vFnSu5JHaXgFEr"
+        },
+        {
+          "name": "Jan-Peter Kl\u00f6pfel",
+          "url": "https://open.spotify.com/artist/7fpQh1lgdWnKPcAVJHsl4h"
+        },
+        {
+          "name": "Eldbj\u00f8rg Hemsing",
+          "url": "https://open.spotify.com/artist/4M2W6hcJWi6Nrd3XelpO3F"
+        },
+        {
+          "name": "Oslo Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/5cp6B8bMNsXdQKgE6exdzx"
+        },
+        {
+          "name": "Gergely Madaras",
+          "url": "https://open.spotify.com/artist/3jiXjdEZDytG3lzR7HZYKc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192453,
+      "name": "Impromptu Variation (After 6 Impromptus, Op. 5: No. 5 in B Minor)",
+      "url": "https://open.spotify.com/track/4EDwoOFsvJJReHJn1Aeu4x"
     },
     {
       "album": {
@@ -6990,7 +7028,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 236000,
       "name": "Sarabande Sketches IV",
       "url": "https://open.spotify.com/track/5hq0UBNQZFNDrSGl7uw6qN"
@@ -7596,7 +7634,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 448000,
       "name": "String Quintet in C Major, K. 515: IV. Allegro",
       "url": "https://open.spotify.com/track/68EIAjk7RcTtr5OevVjGc0"
@@ -7974,7 +8012,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 327120,
       "name": "Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\" (Transcr. for Piano by Franz Liszt, S. 464/3): III. Scherzo. Allegro vivace",
       "url": "https://open.spotify.com/track/1XOwujGoAY7fsanvhQKfRz"
@@ -7996,7 +8034,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 729266,
       "name": "Symphony No. 3 in E-Flat Major, Op. 55 \"Eroica\" (Transcr. for Piano by Franz Liszt, S. 464/3): IV. Finale. Allegro molto",
       "url": "https://open.spotify.com/track/3O1oBEoIeUx4U8la1AYaHG"
@@ -10252,6 +10290,28 @@
       "duration_ms": 215331,
       "name": "Wordless Farewell",
       "url": "https://open.spotify.com/track/65eEAIFRT8S13VrK4W3hNo"
+    },
+    {
+      "album": {
+        "name": "Not All Those Who Wander Are Lost",
+        "url": "https://open.spotify.com/album/71WOu6snrfKYskUeY2MfzO"
+      },
+      "artists": [
+        {
+          "name": "Howard Shore",
+          "url": "https://open.spotify.com/artist/0OcclcP5o8VKH2TRqSY2A7"
+        },
+        {
+          "name": "Anna Lapwood",
+          "url": "https://open.spotify.com/artist/0e2JUvil990IURjsq2PmqP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170026,
+      "name": "XIV. The Return of the King (The Lord of the Rings Organ Symphony)",
+      "url": "https://open.spotify.com/track/2VCvUfogIBsnzsB0UR2yZa"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DWUN2ernEEdZ0"

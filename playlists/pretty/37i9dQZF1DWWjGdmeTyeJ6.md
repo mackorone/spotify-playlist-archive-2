@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWjGdmeTyeJ6.md) - [plain]
 
 > The best new music from independent artists and labels\.  Featuring imzoo\. Curated with love by human Spotify editors.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,231,863 likes - 100 songs - 5 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,231,777 likes - 100 songs - 5 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWjGdmeTyeJ6.md) - [plain]
 | 99 | [Mine! Mine! Mine!](https://open.spotify.com/track/2iYDREZOOuXBrFkRimaRZ0) | [Surely Shirley](https://open.spotify.com/artist/1X6Wtc4LhhMVsG78I869pB) | [Mine! Mine! Mine!](https://open.spotify.com/album/53uCkkYON7O6tJsvvSfmfD) | 3:05 |
 | 100 | [Ragdoll](https://open.spotify.com/track/0iD0OGxoAOacG1Qb8YTOAT) | [West Gura](https://open.spotify.com/artist/2TOCJEnGdD4AkavOoxmZ2W) | [Ragdoll](https://open.spotify.com/album/5dL1z6edU8h5Rvz4U3wxkS) | 3:05 |
 
-Snapshot ID: `AAAAAPceJjERsa3VDZV9qfbm0aXQP2QD`
+Snapshot ID: `AAAAAHd4/cWbxtwmM/cS0yuGAI//wu8S`

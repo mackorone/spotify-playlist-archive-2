@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 9806,
+  "num_followers": 9808,
   "original_name": "This Is Bikini Kill",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axX3AAAAAADwqxSTUeAzFuUZAueFBJ8K",
+  "snapshot_id": "axiaAAAAAAChYky2G1YVhr5mBMu8wTwp",
   "tracks": [
     {
       "added_at": null,
@@ -379,8 +379,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Reject All American",
-        "url": "https://open.spotify.com/album/2FQqJCzYzA2Lmtb5XpEMon"
+        "name": "Revolution Girl Style Now",
+        "url": "https://open.spotify.com/album/1ovByadNR5ynugbrKlr1m3"
       },
       "artists": [
         {
@@ -388,9 +388,9 @@
           "url": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe"
         }
       ],
-      "duration_ms": 217226,
-      "name": "R.I.P.",
-      "url": "https://open.spotify.com/track/1Elf4v0lR2RTR0jyHBhjVQ"
+      "duration_ms": 108373,
+      "name": "This Is Not a Test",
+      "url": "https://open.spotify.com/track/2wtTxiBekNiST4pF0ODF1J"
     },
     {
       "added_at": null,
@@ -411,22 +411,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Revolution Girl Style Now",
-        "url": "https://open.spotify.com/album/1ovByadNR5ynugbrKlr1m3"
-      },
-      "artists": [
-        {
-          "name": "Bikini Kill",
-          "url": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe"
-        }
-      ],
-      "duration_ms": 108373,
-      "name": "This Is Not a Test",
-      "url": "https://open.spotify.com/track/2wtTxiBekNiST4pF0ODF1J"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Reject All American",
         "url": "https://open.spotify.com/album/2FQqJCzYzA2Lmtb5XpEMon"
       },
@@ -436,9 +420,9 @@
           "url": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe"
         }
       ],
-      "duration_ms": 85826,
-      "name": "Bloody Ice Cream",
-      "url": "https://open.spotify.com/track/7oFIVslwckI6BcJ0TQwl5D"
+      "duration_ms": 217226,
+      "name": "R.I.P.",
+      "url": "https://open.spotify.com/track/1Elf4v0lR2RTR0jyHBhjVQ"
     },
     {
       "added_at": null,
@@ -468,9 +452,9 @@
           "url": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe"
         }
       ],
-      "duration_ms": 154173,
-      "name": "Jet Ski",
-      "url": "https://open.spotify.com/track/1nIAfunQnMb64VPivMjstf"
+      "duration_ms": 85826,
+      "name": "Bloody Ice Cream",
+      "url": "https://open.spotify.com/track/7oFIVslwckI6BcJ0TQwl5D"
     },
     {
       "added_at": null,
@@ -491,8 +475,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Revolution Girl Style Now",
-        "url": "https://open.spotify.com/album/1ovByadNR5ynugbrKlr1m3"
+        "name": "Reject All American",
+        "url": "https://open.spotify.com/album/2FQqJCzYzA2Lmtb5XpEMon"
       },
       "artists": [
         {
@@ -500,9 +484,9 @@
           "url": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe"
         }
       ],
-      "duration_ms": 215546,
-      "name": "Just Once",
-      "url": "https://open.spotify.com/track/1sGHJSgeRVGlsWMW3H0bak"
+      "duration_ms": 154173,
+      "name": "Jet Ski",
+      "url": "https://open.spotify.com/track/1nIAfunQnMb64VPivMjstf"
     },
     {
       "added_at": null,
@@ -519,6 +503,22 @@
       "duration_ms": 209960,
       "name": "Ocean Song",
       "url": "https://open.spotify.com/track/2fM9MUueSFsILkptHaiE9N"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Revolution Girl Style Now",
+        "url": "https://open.spotify.com/album/1ovByadNR5ynugbrKlr1m3"
+      },
+      "artists": [
+        {
+          "name": "Bikini Kill",
+          "url": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe"
+        }
+      ],
+      "duration_ms": 215546,
+      "name": "Just Once",
+      "url": "https://open.spotify.com/track/1sGHJSgeRVGlsWMW3H0bak"
     }
   ],
   "unique_name": "This Is Bikini Kill",

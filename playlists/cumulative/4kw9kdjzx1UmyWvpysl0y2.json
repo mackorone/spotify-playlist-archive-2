@@ -3631,6 +3631,24 @@
     },
     {
       "album": {
+        "name": "Euphoria",
+        "url": "https://open.spotify.com/album/7HtsTshiBconrhTZi4vt0I"
+      },
+      "artists": [
+        {
+          "name": "Dillon Francis",
+          "url": "https://open.spotify.com/artist/5R3Hr2cnCCjt220Jmt2xLf"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150400,
+      "name": "Breaking My Heart",
+      "url": "https://open.spotify.com/track/7s6UogyQ8HI3GccollWxvO"
+    },
+    {
+      "album": {
         "name": "Breathe",
         "url": "https://open.spotify.com/album/3k0I7evLrcIRNdV1HbNfvW"
       },
@@ -27832,6 +27850,28 @@
       "duration_ms": 248000,
       "name": "Words Left Unsaid",
       "url": "https://open.spotify.com/track/56cuxHVeq2EtTpaRBZgrnX"
+    },
+    {
+      "album": {
+        "name": "World Gone Quiet",
+        "url": "https://open.spotify.com/album/5uPkVGc7dXHOXfi6b72lT5"
+      },
+      "artists": [
+        {
+          "name": "Macon",
+          "url": "https://open.spotify.com/artist/2Tubog1fy1Lw5OXVFOpgfJ"
+        },
+        {
+          "name": "Angie Robba",
+          "url": "https://open.spotify.com/artist/73NJzy1M0iOKvQkIL1qSW4"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 319465,
+      "name": "World Gone Quiet",
+      "url": "https://open.spotify.com/track/2wuhC4v9LZRSqL4YqKNjpo"
     },
     {
       "album": {

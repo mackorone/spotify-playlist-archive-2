@@ -2435,6 +2435,24 @@
     },
     {
       "album": {
+        "name": "Black Lexus",
+        "url": "https://open.spotify.com/album/4qVsMCWIODfNFMHWMYjQXK"
+      },
+      "artists": [
+        {
+          "name": "Butcher Brown",
+          "url": "https://open.spotify.com/artist/2jQ6wRQ7yP1UrctodeuYQP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200443,
+      "name": "Black Lexus",
+      "url": "https://open.spotify.com/track/60K404bUWdLVUTvdEehKw7"
+    },
+    {
+      "album": {
         "name": "Bloodline",
         "url": "https://open.spotify.com/album/6w9KqIfC7zIoKmdJgs9yBA"
       },
@@ -4584,6 +4602,28 @@
       "duration_ms": 210734,
       "name": "cozy you",
       "url": "https://open.spotify.com/track/2HwsleCXo5xW2wnX1j6G4b"
+    },
+    {
+      "album": {
+        "name": "Crudo",
+        "url": "https://open.spotify.com/album/124j1NzPilV7TckByrgoS2"
+      },
+      "artists": [
+        {
+          "name": "dublon",
+          "url": "https://open.spotify.com/artist/5Nzul0jB2OCPX7vmCFoJXD"
+        },
+        {
+          "name": "Nathan Haines",
+          "url": "https://open.spotify.com/artist/0nswuaAPTwnY9EBFPExHYy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 107000,
+      "name": "Crudo",
+      "url": "https://open.spotify.com/track/5tuZcMaoAL0AEbz9ncjwzl"
     },
     {
       "album": {
@@ -9812,7 +9852,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 182549,
       "name": "it's the most wonderful time of the year",
       "url": "https://open.spotify.com/track/6ozYsjpGOTCgsQg77xvHaX"
@@ -16385,6 +16425,24 @@
     },
     {
       "album": {
+        "name": "Raise The Voices",
+        "url": "https://open.spotify.com/album/1Qxxt0CwaSJoupWyMSGwNe"
+      },
+      "artists": [
+        {
+          "name": "Phi-Psonics",
+          "url": "https://open.spotify.com/artist/2fd1Ou8fG8CtsHLBDxM3l0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 361413,
+      "name": "Raise The Voices",
+      "url": "https://open.spotify.com/track/603UBIPXxdT2eJ3LUjAOpv"
+    },
+    {
+      "album": {
         "name": "Reach Out I'll Be There",
         "url": "https://open.spotify.com/album/2iAQxZSo3JEQ4Zqm3VeLrK"
       },
@@ -18840,7 +18898,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 235133,
       "name": "Summertime",
       "url": "https://open.spotify.com/track/249aZOusHlB6hTAYzULvqQ"
@@ -19128,7 +19186,7 @@
       ],
       "date_added": "2026-06-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 170753,
       "name": "Sweetest Season",
       "url": "https://open.spotify.com/track/2UKYhq5GAjhmFwBk7uwRGG"

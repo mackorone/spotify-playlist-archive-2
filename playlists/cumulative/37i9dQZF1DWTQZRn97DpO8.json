@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-09-29",
-  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Ocevne",
+  "description": "\ud83c\udf6f\ud83c\udf6f\ud83c\udf6f\nPhoto : Ruthee x Myra",
   "name": "le miel",
   "tracks": [
     {
@@ -3466,6 +3466,24 @@
       "duration_ms": 175124,
       "name": "EN ITALIQUE",
       "url": "https://open.spotify.com/track/3j7xrIlhCH26p0VDT7XGgl"
+    },
+    {
+      "album": {
+        "name": "en vie",
+        "url": "https://open.spotify.com/album/583TB3r1ML31fO1bZoY65n"
+      },
+      "artists": [
+        {
+          "name": "Malter",
+          "url": "https://open.spotify.com/artist/3FDn3vsowXE4E7NNQn4fqq"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120453,
+      "name": "en vie",
+      "url": "https://open.spotify.com/track/4m4GTQlqnIaEQcDqNgNJ77"
     },
     {
       "album": {
@@ -7679,6 +7697,28 @@
     },
     {
       "album": {
+        "name": "Messalaba",
+        "url": "https://open.spotify.com/album/3ehuND1yKYSMzhDfYIxe3I"
+      },
+      "artists": [
+        {
+          "name": "Myra",
+          "url": "https://open.spotify.com/artist/0CREEnqrPXZUTyHKATsUWE"
+        },
+        {
+          "name": "Ruthee",
+          "url": "https://open.spotify.com/artist/43Lkhar9oQ9sIpFXzwhe0T"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154278,
+      "name": "Messalaba",
+      "url": "https://open.spotify.com/track/0usyZPbhioo8aRwi7b9BbZ"
+    },
+    {
+      "album": {
         "name": "Mienne",
         "url": "https://open.spotify.com/album/0X0mA4fLAGZJLbTHFfu8Nb"
       },
@@ -9934,7 +9974,7 @@
       ],
       "date_added": "2026-10-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 247991,
       "name": "Qui",
       "url": "https://open.spotify.com/track/4sqwuUeNZGR8NTIUf1I8AB"
@@ -10476,7 +10516,7 @@
       ],
       "date_added": "2026-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 237209,
       "name": "S'\u00e9lever",
       "url": "https://open.spotify.com/track/2Iw0f6T6zZlk401JmKPyXt"
@@ -12669,6 +12709,24 @@
     },
     {
       "album": {
+        "name": "Une histoire qui finit mal",
+        "url": "https://open.spotify.com/album/6aAiBIUyXy8BtX00IwmnWw"
+      },
+      "artists": [
+        {
+          "name": "Linema",
+          "url": "https://open.spotify.com/artist/1JLLmatqNVWI9Ta5bIEvbl"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154736,
+      "name": "Une histoire qui finit mal",
+      "url": "https://open.spotify.com/track/58kcauzseqy6Hc2esge5Q0"
+    },
+    {
+      "album": {
         "name": "H\u00c9RITAGE",
         "url": "https://open.spotify.com/album/1iu85lxdKFTb98yP1Vxnfn"
       },
@@ -13030,7 +13088,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 179154,
       "name": "You and I",
       "url": "https://open.spotify.com/track/4rW5jL5eswan1e2hEEqVCg"

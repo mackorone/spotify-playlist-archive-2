@@ -2,9 +2,9 @@
 
 ### [RAP 91 Hindi](https://open.spotify.com/playlist/37i9dQZF1DX29WNJPsxILP)
 
-> Best of Hindi Hip\-Hop! Cover: Emiway Bantai
+> Best of Hindi Hip\-Hop! Cover: J Trix
 
-383 songs - 19 hr 31 min
+384 songs - 19 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -239,6 +239,7 @@
 | [Mona Lisa](https://open.spotify.com/track/0ZM4Sq2L0z6PTorf8ZNTUU) | [SickLot](https://open.spotify.com/artist/2NYWuAn8LPsebNkudbSLA6), [Aditya Pushkarna](https://open.spotify.com/artist/7vO600AV63IUH9QqHVAqJs) | [Hustle 5 \- Episode 12](https://open.spotify.com/album/05PJOGRq9bkrHVvNYhTdnX) | 2:32 | 2026-10-02 | 2026-10-17 |
 | [MOOSA](https://open.spotify.com/track/3FNHdfTPtmxlalX7NtNhoP) | [Harjas Harjaayi](https://open.spotify.com/artist/3ioOEaiQ1Zw6RMCesOOWfZ), [UZI](https://open.spotify.com/artist/7im09Cyz6yOSGGUWRVJ2uh) | [MOOSA](https://open.spotify.com/album/0HD6W00T91a8Hmm9Wok6wX) | 2:34 | 2023-03-10 | 2023-04-22 |
 | [MP3](https://open.spotify.com/track/3tw4ri5orliO3MgB16zhin) | [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo), [Hurricane](https://open.spotify.com/artist/6OvPeLnrLk4v7X7tmjnOiO), [DL91 Era](https://open.spotify.com/artist/3mWqCmX0xuzBJN648XSBrE) | [DL91 FM](https://open.spotify.com/album/2Jc0evKv7asNZMx32rQHrF) | 2:51 | 2025-05-16 | 2025-10-15 |
+| [Mr\. K City](https://open.spotify.com/track/422b8Fz7z2AhnBg5HU1ct8) | [J Trix](https://open.spotify.com/artist/3mOWS2HCVfTNCiPiRuDqdf), [KIYAN](https://open.spotify.com/artist/1L6igrIquPV8wAugobtAhh) | [Mr\. K City](https://open.spotify.com/album/6iJ8XMo6wuELbapW5xnfdQ) | 2:44 | 2026-12-11 |  |
 | [MR\. RAMBO](https://open.spotify.com/track/3YVxblHOR89srfFJ30liuz) | [YUNG SAMMY](https://open.spotify.com/artist/3N1efxORHI0hvpUGNr0QpW), [DESI TRILL](https://open.spotify.com/artist/22FwGMhBDU8drx91GTxkxJ), [Wamp](https://open.spotify.com/artist/6zpUQnCceOC1hkBQWLrZKk) | [MR\. RAMBO](https://open.spotify.com/album/03Mg1MxsoIbNZMeso2Zc3L) | 2:14 | 2025-04-15 |  |
 | [MUDDA \(feat\. Seedhe Maut\)](https://open.spotify.com/track/3usqexd5uUTl5SkLme0HKX) | [YUNG SAMMY](https://open.spotify.com/artist/3N1efxORHI0hvpUGNr0QpW), [Wamp](https://open.spotify.com/artist/6zpUQnCceOC1hkBQWLrZKk), [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo) | [MUDDA \(feat\. Seedhe Maut\)](https://open.spotify.com/album/0AqcoHygWykLi0IqNp95vn) | 2:51 | 2025-10-17 | 2026-07-04 |
 | [Mujhe Nahi Chahiye](https://open.spotify.com/track/25VT7JNSjaEM6rq2oV0M3i) | [Seedhe Maut](https://open.spotify.com/artist/2oBG74gAocPMFv6Ij9ykdo), [KR$NA](https://open.spotify.com/artist/5C1S9XwxMuuCciutwMhp5t) | [Don't Try This At Home](https://open.spotify.com/album/6gw6WWZBRNIwdhIX7xqKpW) | 4:41 | 2026-11-27 |  |
@@ -302,7 +303,7 @@
 | [Saath Ya Khilaaf](https://open.spotify.com/track/6t871hnKtXAqYjkRUjN7FY) | [KR$NA](https://open.spotify.com/artist/5C1S9XwxMuuCciutwMhp5t), [Raftaar](https://open.spotify.com/artist/5UdFr0GeO7jKIaNIJgwB36) | [Saath Ya Khilaaf](https://open.spotify.com/album/5nXrYjQPzsbdxWz8z8g0E5) | 3:34 | 2024-04-09 | 2024-06-29 |
 | [Sab Set Hai](https://open.spotify.com/track/4EY4BcpAYDfcTb2ljrDc14) | [Raga](https://open.spotify.com/artist/4MJZBb8KABfKw0gzfgacpO), [Panther](https://open.spotify.com/artist/1HnV8VaGdip3y1SpJPgft0) | [NO FORMULA](https://open.spotify.com/album/6fxTN7A3WenyJesBtcKnR7) | 2:39 | 2026-09-11 | 2026-10-03 |
 | [Sad Gaana](https://open.spotify.com/track/6JLbMP9MeGB7Odhw8PO1QB) | [Bali](https://open.spotify.com/artist/65pmgBULHr82D3llNlHtB8), [AN1K8T](https://open.spotify.com/artist/5l6xz8pt97llr2djkMdPc6) | [Kala Khatta](https://open.spotify.com/album/2Q8cshgnazmxzQbvBGv043) | 2:29 | 2025-05-23 |  |
-| [Sadabahar Flow](https://open.spotify.com/track/3iMMlSfIlRuSFBkmluqp8X) | [Ansh4sure](https://open.spotify.com/artist/50v8c6DzqnysN9InIun5MA), [Nived](https://open.spotify.com/artist/6roe90VX8VcnzmqpEknKPd) | [Sadabahar Flow](https://open.spotify.com/album/7m7ksz7a9RLzxVdUF1OBTx) | 2:28 | 2026-11-13 |  |
+| [Sadabahar Flow](https://open.spotify.com/track/3iMMlSfIlRuSFBkmluqp8X) | [Ansh4sure](https://open.spotify.com/artist/50v8c6DzqnysN9InIun5MA), [Nived](https://open.spotify.com/artist/6roe90VX8VcnzmqpEknKPd) | [Sadabahar Flow](https://open.spotify.com/album/7m7ksz7a9RLzxVdUF1OBTx) | 2:28 | 2026-11-13 | 2026-12-11 |
 | [SADAK 2.0](https://open.spotify.com/track/7jhPEKiDPU2hOhRJ7vv0Cg) | [Emiway Bantai](https://open.spotify.com/artist/008PpLcKUtVXle6JSwkq3I), [Token](https://open.spotify.com/artist/4cUfFbVZGSsJWdbfmkdxYq) | [SADAK 2.0](https://open.spotify.com/album/0f2a5J5q1CcDkPGarPL2q9) | 3:57 | 2026-05-22 | 2026-06-13 |
 | [SAFAL \- Red Bull 64 Bars](https://open.spotify.com/track/1Rc8HH8HNlclwmvobJD2WK) | [Emiway Bantai](https://open.spotify.com/artist/008PpLcKUtVXle6JSwkq3I), [MEMAX](https://open.spotify.com/artist/244S5iHPahvRSus18nJVxu) | [SAFAL \(Red Bull 64 Bars\)](https://open.spotify.com/album/2DuekyAhrZTZxAoGR1Z0RW) | 2:47 | 2026-09-03 | 2026-10-03 |
 | [Saggey](https://open.spotify.com/track/6RhZtqZruTWYlG8Fbjzn5X) | [Bhaktaaa](https://open.spotify.com/artist/1nmLWqLvFJKI9KczGIyjzv), [Lil Bhavi](https://open.spotify.com/artist/1IbSPJLkIqkDmIoyysS3Vn) | [Saggey](https://open.spotify.com/album/6r57AvtE6Xl3HrrFbPgZcI) | 2:02 | 2025-10-14 | 2025-10-25 |

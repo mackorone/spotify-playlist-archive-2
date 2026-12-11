@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "La playlist des artistes LGBTQIA+. Photo : Marius",
+  "description": "La playlist des artistes LGBTQIA+. Photo : AYMCE",
   "name": "PRIDE France",
   "tracks": [
     {
@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 230896,
       "name": "#BGP",
       "url": "https://open.spotify.com/track/7m2oXUvAtrsMxGarL62Hq1"
@@ -34,7 +34,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 193920,
       "name": "14 en plein \u00e9t\u00e9",
       "url": "https://open.spotify.com/track/2ZmDe8pJKAimfJ1zULlRj3"
@@ -146,7 +146,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130540,
       "name": "Adr\u00e9naline",
       "url": "https://open.spotify.com/track/2jhUjeVIfb3gDmHIoXffSZ"
@@ -341,6 +341,24 @@
     },
     {
       "album": {
+        "name": "BEAUX YEUX",
+        "url": "https://open.spotify.com/album/5bvH237hRemOaBDnJpw8Ry"
+      },
+      "artists": [
+        {
+          "name": "Yann",
+          "url": "https://open.spotify.com/artist/3AvpOfIrL6UyrMb5r4kIeh"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207789,
+      "name": "BEAUX YEUX",
+      "url": "https://open.spotify.com/track/4vDomwGbQvQowctHR2va4W"
+    },
+    {
+      "album": {
         "name": "Behind A Tree",
         "url": "https://open.spotify.com/album/35WEBguCyLhFI1czWxmSPn"
       },
@@ -465,6 +483,32 @@
     },
     {
       "album": {
+        "name": "Bobo",
+        "url": "https://open.spotify.com/album/2266x7U3u0WVTOsbbiCTgA"
+      },
+      "artists": [
+        {
+          "name": "Meryl",
+          "url": "https://open.spotify.com/artist/1AT8NKdQOU0EVPu6ehN4NA"
+        },
+        {
+          "name": "Natoxie",
+          "url": "https://open.spotify.com/artist/1Wqloe5S1i29Ff7YiWg0x5"
+        },
+        {
+          "name": "Lamasa",
+          "url": "https://open.spotify.com/artist/1uUK444FLjdUxGArP7aOgN"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139604,
+      "name": "Bobo",
+      "url": "https://open.spotify.com/track/4xfzyZozGFxFcClEoIxGVm"
+    },
+    {
+      "album": {
         "name": "Bonjour docteur",
         "url": "https://open.spotify.com/album/1ceUkJZZo7FYSOEVgd1upM"
       },
@@ -480,6 +524,24 @@
       "duration_ms": 205337,
       "name": "Bonjour docteur",
       "url": "https://open.spotify.com/track/5DCa18LuNfuTRwW78k4ocS"
+    },
+    {
+      "album": {
+        "name": "POPSTAR SPEEDRUN",
+        "url": "https://open.spotify.com/album/1EwKqpFKt6xXSWLKSGVgFB"
+      },
+      "artists": [
+        {
+          "name": "TH\u00c9A",
+          "url": "https://open.spotify.com/artist/6GGkEuZHoNpJsKYNZml2gL"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138626,
+      "name": "BRAINDEAD (Okay!)",
+      "url": "https://open.spotify.com/track/7nDUi9KJQcxOXQl4g7lW7a"
     },
     {
       "album": {
@@ -563,6 +625,24 @@
     },
     {
       "album": {
+        "name": "CDI",
+        "url": "https://open.spotify.com/album/2NMAT0F9SJlzJpIZ1wtRDT"
+      },
+      "artists": [
+        {
+          "name": "Christophe Willem",
+          "url": "https://open.spotify.com/artist/0wb3S587JG0riRtdPA6PQD"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177973,
+      "name": "CDI",
+      "url": "https://open.spotify.com/track/10UXXsfkgg3GTeMXl6cSVh"
+    },
+    {
+      "album": {
         "name": "Champagne k\u00e9 fraises",
         "url": "https://open.spotify.com/album/1EBbcU9zdWhLnziZVSyU4J"
       },
@@ -596,7 +676,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 130800,
       "name": "Coco Chanel",
       "url": "https://open.spotify.com/track/65lCFhOz5RyYH52JryAf10"
@@ -824,7 +904,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 213400,
       "name": "D\u00c9SIR",
       "url": "https://open.spotify.com/track/4MoJaVhA04WspUheA55r3e"
@@ -1117,6 +1197,24 @@
     },
     {
       "album": {
+        "name": "Hallucination",
+        "url": "https://open.spotify.com/album/7L23eyGbBT0HbruEuaKkTy"
+      },
+      "artists": [
+        {
+          "name": "St\u00e9phane",
+          "url": "https://open.spotify.com/artist/1ONaDILNtXKICFlrBdmgif"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168853,
+      "name": "Hallucination",
+      "url": "https://open.spotify.com/track/558TaD2ochs0w7JvbxMBao"
+    },
+    {
+      "album": {
         "name": "Hold Me Closer",
         "url": "https://open.spotify.com/album/4QQWpCEX4BxMXwRQmtkKY6"
       },
@@ -1298,7 +1396,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 172170,
       "name": "Je pense \u00e0 vous",
       "url": "https://open.spotify.com/track/0IBFKh0F3jumRYg5nIwsCa"
@@ -1406,7 +1504,7 @@
       ],
       "date_added": "2026-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 217813,
       "name": "le village",
       "url": "https://open.spotify.com/track/4BUkHw3lvnY8fuOgu9kRAN"
@@ -1424,7 +1522,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 207352,
       "name": "Les autres",
       "url": "https://open.spotify.com/track/0xR29IkRFljuRum44kSygJ"
@@ -1515,6 +1613,24 @@
     },
     {
       "album": {
+        "name": "Br\u00fbler encore",
+        "url": "https://open.spotify.com/album/0tC6za5ePJvMSlwOuurPdD"
+      },
+      "artists": [
+        {
+          "name": "Marius",
+          "url": "https://open.spotify.com/artist/2ovkVhnrSdDvpIvsVWgnMP"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200936,
+      "name": "Lonely",
+      "url": "https://open.spotify.com/track/3wRfLxiCOEAvdLt5bKYi2q"
+    },
+    {
+      "album": {
         "name": "SANS NUAGE",
         "url": "https://open.spotify.com/album/3eVC4NmN3o5zgmonK2wa6t"
       },
@@ -1584,7 +1700,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 171897,
       "name": "Love Noir",
       "url": "https://open.spotify.com/track/3QSfWyXeGEpEoMpufPPtot"
@@ -1610,7 +1726,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 224206,
       "name": "Love Triangle",
       "url": "https://open.spotify.com/track/5AdL0XU6R5bN6RweaQsCHr"
@@ -1632,6 +1748,24 @@
       "duration_ms": 225232,
       "name": "love4real",
       "url": "https://open.spotify.com/track/0INWdjE4CWPbsL7eXy0kGL"
+    },
+    {
+      "album": {
+        "name": "la forteresse",
+        "url": "https://open.spotify.com/album/2POSTbp0bu75bHYaJXkX6f"
+      },
+      "artists": [
+        {
+          "name": "Pomme",
+          "url": "https://open.spotify.com/artist/6e3pZKXUxrPfnUPJ960Hd9"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227760,
+      "name": "lumi\u00e8re bleue",
+      "url": "https://open.spotify.com/track/7JNYcxW2CXCInrrXaT6ABy"
     },
     {
       "album": {
@@ -1668,7 +1802,7 @@
       ],
       "date_added": "2026-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 165626,
       "name": "L\u00c9TAL",
       "url": "https://open.spotify.com/track/7dOi1Ewgw5nTOCE2NsB26c"
@@ -1947,6 +2081,24 @@
     },
     {
       "album": {
+        "name": "Instinct",
+        "url": "https://open.spotify.com/album/2VmBZ9e83yVxu4CFMpMOjq"
+      },
+      "artists": [
+        {
+          "name": "Ang\u00e8le",
+          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274315,
+      "name": "On verra",
+      "url": "https://open.spotify.com/track/6OU27Zn7lEdPvp9waORiTO"
+    },
+    {
+      "album": {
         "name": "Something To Give Each Other",
         "url": "https://open.spotify.com/album/5UcGyEltve5psjxSRsHx8E"
       },
@@ -1962,6 +2114,24 @@
       "duration_ms": 181481,
       "name": "One Of Your Girls",
       "url": "https://open.spotify.com/track/5Eh1nj7IjV9lwpcKAkidyY"
+    },
+    {
+      "album": {
+        "name": "Ave de Maere",
+        "url": "https://open.spotify.com/album/403FPHgGSbOkHrwHssVoBH"
+      },
+      "artists": [
+        {
+          "name": "Pierre de Maere",
+          "url": "https://open.spotify.com/artist/13mm5rU1jvWfWG6uQ46ypd"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202626,
+      "name": "Opinel",
+      "url": "https://open.spotify.com/track/4kBArruwgnJBQdAiwsetyM"
     },
     {
       "album": {
@@ -2020,7 +2190,7 @@
       ],
       "date_added": "2026-09-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-23",
+      "date_removed": null,
       "duration_ms": 205889,
       "name": "Pa",
       "url": "https://open.spotify.com/track/0eQjNtRungUNMAieeZOqGs"
@@ -2132,7 +2302,7 @@
       ],
       "date_added": "2026-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 210013,
       "name": "Pleurer en dansant",
       "url": "https://open.spotify.com/track/1TXTfBITlGjV3iObZitZs2"
@@ -2212,7 +2382,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 163693,
       "name": "Poup\u00e9e - Edit",
       "url": "https://open.spotify.com/track/6BQtKIDzProCDqQ1RIrUP5"
@@ -2270,6 +2440,24 @@
       "duration_ms": 167346,
       "name": "Que tu te mentes",
       "url": "https://open.spotify.com/track/246qLPvm2lY2lRl0QowN5g"
+    },
+    {
+      "album": {
+        "name": "1,2,3",
+        "url": "https://open.spotify.com/album/1EkutaiP4rkbVquS5zx42X"
+      },
+      "artists": [
+        {
+          "name": "Montemarco",
+          "url": "https://open.spotify.com/artist/3A86WsWLl8c2VVUhIKbQHq"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181733,
+      "name": "Qui je suis",
+      "url": "https://open.spotify.com/track/2URi2pPPoWqW61VczjmcF8"
     },
     {
       "album": {
@@ -2498,7 +2686,7 @@
       ],
       "date_added": "2026-06-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 154991,
       "name": "Systaime",
       "url": "https://open.spotify.com/track/03P7mOAnyLr6T8uIGGU9Pr"
@@ -2621,6 +2809,28 @@
     },
     {
       "album": {
+        "name": "DES PRESSIONS DE STAR #0",
+        "url": "https://open.spotify.com/album/0KTbruDImtgZ2pjGxERABb"
+      },
+      "artists": [
+        {
+          "name": "AYMCE",
+          "url": "https://open.spotify.com/artist/1ovoVBIGwzatbn4eJuyJcv"
+        },
+        {
+          "name": "PINKY",
+          "url": "https://open.spotify.com/artist/6TF8edpxRiFN2W8ohVzN3U"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209804,
+      "name": "TOMB\u00c9",
+      "url": "https://open.spotify.com/track/0b1nPA8ukVrE1SecPpaCu3"
+    },
+    {
+      "album": {
         "name": "DOING IT AGAIN BABY",
         "url": "https://open.spotify.com/album/1ER3PB0CgzxRprzl67AAhz"
       },
@@ -2694,6 +2904,24 @@
       "duration_ms": 156943,
       "name": "Unholy (feat. Kim Petras)",
       "url": "https://open.spotify.com/track/3nqQXoyQOWXiESFLlDF1hG"
+    },
+    {
+      "album": {
+        "name": "BIG BANG",
+        "url": "https://open.spotify.com/album/45bcDsN22ASzMXMZPAHHcE"
+      },
+      "artists": [
+        {
+          "name": "Loa Mercury",
+          "url": "https://open.spotify.com/artist/6Zb2vTrIhur77yejWgHN60"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241986,
+      "name": "VIOLENCE",
+      "url": "https://open.spotify.com/track/6GuKA4gES2v7CClToHqk9r"
     },
     {
       "album": {
@@ -2810,6 +3038,24 @@
       "duration_ms": 144683,
       "name": "XMEN",
       "url": "https://open.spotify.com/track/4ccnIgicxHsyWOrCf82bOo"
+    },
+    {
+      "album": {
+        "name": "Bonjour docteur",
+        "url": "https://open.spotify.com/album/0IxLtcnPchUl2nIelx9L9N"
+      },
+      "artists": [
+        {
+          "name": "Hoshi",
+          "url": "https://open.spotify.com/artist/7mPT6wrOjVC4visft9qpYQ"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194253,
+      "name": "\u00c0 ta sant\u00e9 consentement",
+      "url": "https://open.spotify.com/track/0MWEuXUAJhiv3cHIbenv7l"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DX2D4YSkCZ0rP"

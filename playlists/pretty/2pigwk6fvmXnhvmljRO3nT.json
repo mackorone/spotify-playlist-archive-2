@@ -6,7 +6,7 @@
     "name": "deet",
     "url": "https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh"
   },
-  "snapshot_id": "AAAOijTbM0egRcGZnSsQu6rOAdGi/vMk",
+  "snapshot_id": "AAAOj/O/JVM2LZKxoe7Af6bt2RzH+99W",
   "tracks": [
     {
       "added_at": "2024-12-05 07:59:22",
@@ -151363,6 +151363,94 @@
       "duration_ms": 218423,
       "name": "Good Luck, Babe!",
       "url": "https://open.spotify.com/track/0WbMK4wrZ1wFSty9F7FCgu"
+    },
+    {
+      "added_at": "2026-12-10 20:59:16",
+      "album": {
+        "name": "Shock Value II",
+        "url": "https://open.spotify.com/album/5FK6borHO8QcztXhXCPn5H"
+      },
+      "artists": [
+        {
+          "name": "Timbaland",
+          "url": "https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ"
+        },
+        {
+          "name": "Katy Perry",
+          "url": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+        }
+      ],
+      "duration_ms": 292706,
+      "name": "If We Ever Meet Again (Featuring Katy Perry)",
+      "url": "https://open.spotify.com/track/360UM2DaiHZPRu0EsrOvMp"
+    },
+    {
+      "added_at": "2026-12-11 00:27:21",
+      "album": {
+        "name": "BULLY",
+        "url": "https://open.spotify.com/album/5poA9SAx0Xiz1cf17fWBLS"
+      },
+      "artists": [
+        {
+          "name": "Kanye West",
+          "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+        },
+        {
+          "name": "Ye",
+          "url": "https://open.spotify.com/artist/3NlsBPwqJuDgtXZ2rv5Dmq"
+        }
+      ],
+      "duration_ms": 111157,
+      "name": "HIGHS AND LOWS",
+      "url": "https://open.spotify.com/track/565G1vHZu2xoxrnTyF06Qw"
+    },
+    {
+      "added_at": "2026-12-11 00:29:15",
+      "album": {
+        "name": "\u03bc's Complete BEST BOX Chapter.12",
+        "url": "https://open.spotify.com/album/37KAkBXg6g0welCu1gTTWc"
+      },
+      "artists": [
+        {
+          "name": "\u03bc's",
+          "url": "https://open.spotify.com/artist/2hYjPkmTry3LYVVSymws5i"
+        }
+      ],
+      "duration_ms": 296595,
+      "name": "Angelic Angel",
+      "url": "https://open.spotify.com/track/6JZgmogXQt3iGYflCznRek"
+    },
+    {
+      "added_at": "2026-12-11 07:53:37",
+      "album": {
+        "name": "Grey Butterfly",
+        "url": "https://open.spotify.com/album/0ZiyN68xvTAQ4wD3OpgLUD"
+      },
+      "artists": [
+        {
+          "name": "\u718a\u5ddd\u307f\u3086",
+          "url": "https://open.spotify.com/artist/7ivVCtwuf00c6Nk7CQG4X8"
+        }
+      ],
+      "duration_ms": 204062,
+      "name": "Grey Butterfly",
+      "url": "https://open.spotify.com/track/56EF0hREyvXscRJdTQSsAP"
+    },
+    {
+      "added_at": "2026-12-11 10:07:41",
+      "album": {
+        "name": "Go Champs Go!",
+        "url": "https://open.spotify.com/album/2v0WWwP02OsmQVFGKZE3fb"
+      },
+      "artists": [
+        {
+          "name": "The Champs",
+          "url": "https://open.spotify.com/artist/3yt4IVDHz0luREG9Uf9xrp"
+        }
+      ],
+      "duration_ms": 135026,
+      "name": "Tequila",
+      "url": "https://open.spotify.com/track/26SIoj7ZPRTAPgQte0r32o"
     }
   ],
   "unique_name": "Purge",

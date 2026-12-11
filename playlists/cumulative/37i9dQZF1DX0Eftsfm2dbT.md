@@ -4,7 +4,7 @@
 
 > ヒップホップの最新トレンドをここでチェック！ Cover: Charlu / 水曜更新。マイライブラリに保存して毎週チェックしよう
 
-3,245 songs - 6 day 17 hr 54 min
+3,246 songs - 6 day 17 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2506,6 +2506,7 @@
 | [Thanks to my fam](https://open.spotify.com/track/482VegL6ISDqwReXr5ExLq) | [日本猿](https://open.spotify.com/artist/2iSogZBel5MRLfXjfWhRrL) | [Thanks to my fam](https://open.spotify.com/album/6x6K9DfXFgm2yfzrRZSuLU) | 3:31 | 2026-10-06 | 2026-10-21 |
 | [That's Why](https://open.spotify.com/track/3ZKm0mht01RukwRnOnUOIB) | [tip jam](https://open.spotify.com/artist/2ZEpXsofiBwEhDv21FAqEe) | [That's Why](https://open.spotify.com/album/6zITx3KHsQcFz13wbF6f33) | 1:39 | 2025-04-01 | 2025-05-09 |
 | [THE CHRONIC](https://open.spotify.com/track/0XP2DAWHBbX7bK7NTFAUlH) | [O\-JEE](https://open.spotify.com/artist/4fzBl5DhLTw9NxvzuUeUzH) | [CHRONIC ILLNESS](https://open.spotify.com/album/5DeW9YTSQHilapRyhjlY2z) | 2:54 | 2024-09-03 | 2024-09-11 |
+| [The Corner \(feat\. lj & 27AM\) \- Remix](https://open.spotify.com/track/346oJGBWpl9cjLZVcK6P5K) | [Taiyoh](https://open.spotify.com/artist/6hT6jq5757GgRKLuPi2g4h), [lj](https://open.spotify.com/artist/7bf8nSozw4GvGHRSGJ74ez), [27AM](https://open.spotify.com/artist/2is0dsRjGdhfOeHUnFfJFm), [YGF BEATS](https://open.spotify.com/artist/1eA7g1NLo0JagLzECCSZ1I) | [The Corner \(feat\. lj & 27AM\) \[Remix\]](https://open.spotify.com/album/1DA2UYyQAeU0q43dzdwr73) | 3:21 | 2026-12-08 |  |
 | [The Corner \(feat\. lj\)](https://open.spotify.com/track/7BdDoA61XxqpiqnEvlaGvB) | [Taiyoh](https://open.spotify.com/artist/6hT6jq5757GgRKLuPi2g4h), [lj](https://open.spotify.com/artist/7bf8nSozw4GvGHRSGJ74ez) | [The Corner \(feat\. lj\)](https://open.spotify.com/album/3tQbZ5gU7A0MEANRgW0IDE) | 2:12 | 2026-07-08 | 2026-08-19 |
 | [The Enlightenment](https://open.spotify.com/track/3qG8WdoyCuHIBoIx1dflfH) | [AK\-69](https://open.spotify.com/artist/4Wet9Sqa5LrEjBeV4k6edh) | [The Enlightenment](https://open.spotify.com/album/2IHH1fN7RNnecN9qHYsS77) | 3:12 | 2026-05-28 | 2026-07-29 |
 | [The first snowfall](https://open.spotify.com/track/49XnF4NRLNMImT1qKAmH9o) | [ShowyVICTOR](https://open.spotify.com/artist/7wBFVrT9qEIi4FRjgqgPXA), [Tade Dust](https://open.spotify.com/artist/2pxHWQNVmLCr3HnSqFk5IH) | [The first snowfall](https://open.spotify.com/album/4B4pZcXibJxmeJiOICB0gK) | 2:57 | 2024-02-14 | 2024-03-21 |

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2021-12-21",
-  "description": "New & Hottest K-Hip Hop is here. (Cover: Kid Milli, OKASHII)",
+  "description": "New & Hottest K-Hip Hop is here. (Cover: Sik-K, Lil Moshpit)",
   "name": "KrOWN",
   "tracks": [
     {
@@ -17126,7 +17126,7 @@
       ],
       "date_added": "2026-05-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-11",
       "duration_ms": 164128,
       "name": "I Been Freestyle",
       "url": "https://open.spotify.com/track/6Jr7oKWtqJqs9TXcErdM4z"
@@ -27842,6 +27842,32 @@
       "duration_ms": 204877,
       "name": "Ok (with Jay Park)",
       "url": "https://open.spotify.com/track/7Ai5mckgwFyTKfD7BjJdTJ"
+    },
+    {
+      "album": {
+        "name": "ANTIHERO",
+        "url": "https://open.spotify.com/album/3EVeMrD8rrCiugNfIEKFV9"
+      },
+      "artists": [
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "Lil Moshpit",
+          "url": "https://open.spotify.com/artist/0tVSrjQ0NpDlecsJwGmrMy"
+        },
+        {
+          "name": "ZICO",
+          "url": "https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178000,
+      "name": "OK OK OK (Feat. ZICO)",
+      "url": "https://open.spotify.com/track/2fs8LHfmOg1hwkIMiU3Epw"
     },
     {
       "album": {

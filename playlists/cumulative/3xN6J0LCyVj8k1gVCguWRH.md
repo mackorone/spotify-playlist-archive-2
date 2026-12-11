@@ -4,7 +4,7 @@
 
 > Obama&\#x27;s actual playlist? Nope, just a fan who grouped all his summer song picks into one list\. \(2026, 2024 &amp; 2023 + bonus tracks\) Enjoy!
 
-6,812 songs - 15 day 21 hr 18 min
+6,815 songs - 15 day 21 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1739,6 +1739,7 @@
 | [Echo](https://open.spotify.com/track/45aFWypKufk1VnRCeWXMPi) | [Natalie 2V](https://open.spotify.com/artist/0ghm0rRKkdJiWF90XisZ2x) | [Echo](https://open.spotify.com/album/0YnR8And3GQKesjdB3v7J6) | 2:45 | 2021-12-04 | 2021-12-19 |
 | [Echoed Love](https://open.spotify.com/track/3UT9uaSYyExk6lyQ1rHroK) | [EXVCT](https://open.spotify.com/artist/0RTnIEzAVkgAvxAm5XFU9h) | [Echoed Love](https://open.spotify.com/album/5A6kdCHWC6hUUNA6axcvnJ) | 3:13 | 2023-08-18 | 2023-09-26 |
 | [Echoes of the Dawn](https://open.spotify.com/track/2v33HgMA1FR5lA0TbyVIP5) | [Rober Martin](https://open.spotify.com/artist/5YWqHGHd5iPazvbIkXfr3h) | [Echoes of the Dawn](https://open.spotify.com/album/4xoeIKevrs7VPjUTRRxaWq) | 9:26 | 2026-09-28 | 2026-10-09 |
+| [Eden for a Week](https://open.spotify.com/track/61dcdDikifeS5Yuhi2XrQa) | [Venkiah](https://open.spotify.com/artist/16ngms2clMmnM7cFrbfTid) | [Eden for a Week](https://open.spotify.com/album/5hhEE9G9YahPogcOWXkkhF) | 3:05 | 2026-12-11 |  |
 | [Edge of Reckoning](https://open.spotify.com/track/7r3t5kk79qZQI0SiM33NDZ) | [Alice Gold](https://open.spotify.com/artist/7npVHrVLcvH4TKywGNehPZ) | [Edge of Reckoning](https://open.spotify.com/album/4By3UunjUqua0F3clNnElN) | 4:25 | 2026-11-04 | 2026-12-06 |
 | [Edgewise](https://open.spotify.com/track/5zf9YGpjGrDdIkoAzHXC1M) | [FORAGER](https://open.spotify.com/artist/0DT51FXXTBgRb2YykneEyb) | [Pipedream Firewood](https://open.spotify.com/album/0ZY1WUyKnUB2rVeclIQwNj) | 3:31 | 2023-08-19 | 2023-09-26 |
 | [Ego](https://open.spotify.com/track/0Anq5EHV2VjF2Q8cOJIbRP) | [Ay Wing](https://open.spotify.com/artist/7cjLa6AQcbH9XWQYmPNpX4) | [Ego](https://open.spotify.com/album/4oj8UWEYEVEZrXTdZTRLrZ) | 3:18 | 2021-11-27 | 2021-12-12 |
@@ -2090,6 +2091,7 @@
 | [Follow](https://open.spotify.com/track/2KxBzLrANNeBJqqXyiAVWh) | [Steven Achikor](https://open.spotify.com/artist/13yoJIw04Z0rQE9c78bWnM) | [Follow](https://open.spotify.com/album/0JSHU9A1WLEHBbmIniICH9) | 2:45 | 2024-03-18 | 2024-03-26 |
 | [Follow Me](https://open.spotify.com/track/5PKMas83caguS2BiBFGkIl) | [The Mesa](https://open.spotify.com/artist/53O3yifspSCShXoE7H0qak) | [Follow Me](https://open.spotify.com/album/09hC5FTn24gHSq0zhi2jgs) | 4:00 | 2024-01-01 | 2024-01-09 |
 | [Follow Me To The Bathroom](https://open.spotify.com/track/5K9uKDr9FoFqX256NO1Spo) | [StopKaren](https://open.spotify.com/artist/1xaK3S0aooWWfQnxWYbkCz) | [Follow Me To The Bathroom](https://open.spotify.com/album/4NYcNjz2kMhq6OBrtGPG9V) | 2:36 | 2024-08-24 | 2024-09-05 |
+| [Follow the Star](https://open.spotify.com/track/0yZYzy95h3n7ysRyPBttZv) | [Winterfield](https://open.spotify.com/artist/1XoJNJGbuVqSbHIZDqr072) | [Christmas on the Mountain](https://open.spotify.com/album/2n8xrKdLSp2MGuvmaCXmPK) | 3:04 | 2026-12-10 |  |
 | [Follow You](https://open.spotify.com/track/5rp3zLyEAL3P6kqWK7QA0R) | [The Sultan](https://open.spotify.com/artist/5T41RBybGyziQJ8ImxjomX) | [Follow You](https://open.spotify.com/album/1dEqiCFtzaEVJpEK7xrwkM) | 2:21 | 2025-04-16 | 2025-04-28 |
 | [Followers and Likes](https://open.spotify.com/track/1BcEUQuygR1BdzUbSQCov7) | [jeffrey Stedman](https://open.spotify.com/artist/6XYheIXcQ9qwGHCOtX7YeO) | [Followers and Likes](https://open.spotify.com/album/41L27wlFeGviEAUl51UIx9) | 3:26 | 2026-06-13 | 2026-06-27 |
 | [Following the Coast](https://open.spotify.com/track/650jV9a7MH35zltIt2TQ3u) | [Daniel Levi](https://open.spotify.com/artist/0cA0C4yBNRaN2EZsE2wT3Y) | [Following the Coast](https://open.spotify.com/album/5gAxS16f6vLN1CX3ucHakg) | 3:13 | 2025-09-26 | 2025-10-31 |
@@ -2523,6 +2525,7 @@
 | [Heart of Gold](https://open.spotify.com/track/26QKxvjlCo2fSd3T4c8Zpb) | [Neil Young](https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm) | [Harvest \(50th Anniversary Edition\)](https://open.spotify.com/album/2LOpi63tYGh0Suy8eLJDVQ) | 3:07 | 2026-07-30 |  |
 | [Heart of Summer](https://open.spotify.com/track/2Wjq2cglhnwyOMKO0edAvC) | [James Nicol](https://open.spotify.com/artist/2Sv9Mp5i5QiaKl5BVOYZnd) | [Heart of Summer](https://open.spotify.com/album/0YZOFllCZupfKo9nbUpSJK) | 3:09 | 2024-08-30 | 2024-09-08 |
 | [Heart to Bone](https://open.spotify.com/track/2gbKV8shxDVy0BWHcbg6pP) | [MICALL](https://open.spotify.com/artist/2xrLmzMaMHtiTA0B5uh9yN) | [Heart to Bone](https://open.spotify.com/album/4lnibnMO8IO2VYoOgiiyug) | 3:36 | 2024-05-11 | 2024-05-25 |
+| [Heartbeats](https://open.spotify.com/track/4lMv7jl4ADADZjYGG8fIUL) | [Ivan Hartle](https://open.spotify.com/artist/3JVVGMRtCA1lsynAOn8AU6) | [Palm of My Hand](https://open.spotify.com/album/3jFQ6jCvtVYq6ejqiD90E7) | 4:10 | 2026-12-11 |  |
 | [Heartbreaker](https://open.spotify.com/track/2FMmxE2rUPBM5Hqkz9WzyV) | [Baby Chilli](https://open.spotify.com/artist/1rkRy77wLrsqlHlYN06PpM) | [Heartbreaker](https://open.spotify.com/album/1jxEB4Jtwdd12LKFUywh4R) | 2:30 | 2025-04-27 | 2025-05-16 |
 | [Heartbreaker](https://open.spotify.com/track/43obKV4FQuoDnahJA7M6V2) | [Tessa Rae](https://open.spotify.com/artist/1DdDuFwFjcX2NN5bYnqu5k) | [Heartbreaker](https://open.spotify.com/album/0EVPQwfqUhmckN7w6T4BON) | 2:48 | 2024-12-12 | 2024-12-25 |
 | [Hearts Glow](https://open.spotify.com/track/5WTMX9n4cVK7UUPFrn4Q2h) | [Paul Supreme](https://open.spotify.com/artist/19QnnpOzGSZaIPoFQ2rmVP) | [Hearts Glow](https://open.spotify.com/album/0BHPome5lPyvxfoUqavygd) | 2:54 | 2022-10-07 | 2022-10-29 |
@@ -6596,7 +6599,7 @@
 | [why do i ask for flowers?](https://open.spotify.com/track/1DFtnsF1eOF1atMkhVBswE) | [Lizzy Donzis](https://open.spotify.com/artist/4wnOUKXbPUzKexcafAVvw6) | [Obsessed](https://open.spotify.com/album/1jQl6S99BJ3DhTcYCXXVi0) | 3:09 | 2025-05-13 | 2025-05-25 |
 | [Why Do You Hurt Me?](https://open.spotify.com/track/0IT6p148h4AsqG6QVOesas) | [Tala Silva](https://open.spotify.com/artist/2WW3NQReKL2aFlel3xBL4J) | [Why Do You Hurt Me?](https://open.spotify.com/album/0SQaWCUvFlICApyRRYTwzG) | 3:38 | 2026-04-11 | 2026-05-21 |
 | [Why Don't You](https://open.spotify.com/track/6RQ0i7rApnnWSI8uEiGVVF) | [Cleo Sol](https://open.spotify.com/artist/3ETLPQkcEd7z4k3IbZmXMq) | [Rose in the Dark](https://open.spotify.com/album/4o5dzQHDzmBBc4Z3jSWVR9) | 3:48 | 2024-08-12 |  |
-| [Why don't you love me?](https://open.spotify.com/track/7j9gBMcOf7BZAPqMhuX7JC) | [Say hii](https://open.spotify.com/artist/2j7Azdf23ill53aTpGMDVY) | [Say hii](https://open.spotify.com/album/6WEh5mDh8nf8e9Py8o5icm) | 3:09 | 2026-11-10 |  |
+| [Why don't you love me?](https://open.spotify.com/track/7j9gBMcOf7BZAPqMhuX7JC) | [Say hii](https://open.spotify.com/artist/2j7Azdf23ill53aTpGMDVY) | [Say hii](https://open.spotify.com/album/6WEh5mDh8nf8e9Py8o5icm) | 3:09 | 2026-11-10 | 2026-12-11 |
 | [Why Try](https://open.spotify.com/track/4pWmqre0qCQ6K2eS0L0yfQ) | [Ashleyy Christina](https://open.spotify.com/artist/0Sd7AmhEpAQbTzRHyes29l) | [Why Try](https://open.spotify.com/album/35LIc23QOgxNroTasbj45p) | 2:37 | 2024-08-07 | 2024-08-19 |
 | [Why Wait](https://open.spotify.com/track/4pdzDOdu7f2DyVOztk5b4b) | [Man.You?](https://open.spotify.com/artist/26yxMLQtqaJ2DIHY7Gn929), [Rasneek](https://open.spotify.com/artist/1sN37BHcFAxk5O7r7vLqo4) | [Why Wait](https://open.spotify.com/album/59gQbC6zsACvkdl76SneoZ) | 2:07 | 2024-09-03 | 2024-09-12 |
 | [why you here](https://open.spotify.com/track/02r6uMK33I50YHaxdIObZE) | [Caylea](https://open.spotify.com/artist/7rFRcnh52T0pnVJ4e4JMWT) | [why you here](https://open.spotify.com/album/4bJNqpkJDUCzEyHKGkUj3k) | 3:39 | 2025-03-30 | 2025-04-19 |

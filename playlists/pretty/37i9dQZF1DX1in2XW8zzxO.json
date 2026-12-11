@@ -1,12 +1,12 @@
 {
   "description": "Amapiano tracks to fuel your beast mode!",
-  "num_followers": 109737,
+  "num_followers": 109804,
   "original_name": "Beast Mode Amapiano",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAFE1ay4xSn5DvX/9BFzuIQvScKsl",
+  "snapshot_id": "AAAAAGWuT+GgS7rPtX825BpoVMS3ULjw",
   "tracks": [
     {
       "added_at": "2026-12-04 09:19:24",
@@ -1023,34 +1023,6 @@
     {
       "added_at": "2026-12-04 09:19:24",
       "album": {
-        "name": "Hamba Kanje (feat. LeeMcKrazy)",
-        "url": "https://open.spotify.com/album/3hJTA361imvPpqRrWBLVHQ"
-      },
-      "artists": [
-        {
-          "name": "Royal MusiQ",
-          "url": "https://open.spotify.com/artist/0UDlBvCj6BwV8uYLf8zzKS"
-        },
-        {
-          "name": "Djy Biza",
-          "url": "https://open.spotify.com/artist/1YO25RWxpZ2Pvg82Bs4ING"
-        },
-        {
-          "name": "CowBoii",
-          "url": "https://open.spotify.com/artist/5n0o0t9wgg6uzHqfVd2Yr1"
-        },
-        {
-          "name": "LeeMcKrazy",
-          "url": "https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg"
-        }
-      ],
-      "duration_ms": 308789,
-      "name": "Hamba Kanje (feat. LeeMcKrazy)",
-      "url": "https://open.spotify.com/track/2GUCK9glnfH55qpmULt9w8"
-    },
-    {
-      "added_at": "2026-12-04 09:19:24",
-      "album": {
         "name": "Ka Lekeke (feat. Dj Motee, L4desh & Turnupkiid)",
         "url": "https://open.spotify.com/album/4uhLS9XeHi0EaziNMv8VHP"
       },
@@ -1083,6 +1055,34 @@
       "duration_ms": 347148,
       "name": "Ka Lekeke (feat. Dj Motee, L4desh & Turnupkiid)",
       "url": "https://open.spotify.com/track/597LY7HnUeb9n6EUFUF8uc"
+    },
+    {
+      "added_at": "2026-12-04 09:19:24",
+      "album": {
+        "name": "Hamba Kanje (feat. LeeMcKrazy)",
+        "url": "https://open.spotify.com/album/3hJTA361imvPpqRrWBLVHQ"
+      },
+      "artists": [
+        {
+          "name": "Royal MusiQ",
+          "url": "https://open.spotify.com/artist/0UDlBvCj6BwV8uYLf8zzKS"
+        },
+        {
+          "name": "Djy Biza",
+          "url": "https://open.spotify.com/artist/1YO25RWxpZ2Pvg82Bs4ING"
+        },
+        {
+          "name": "CowBoii",
+          "url": "https://open.spotify.com/artist/5n0o0t9wgg6uzHqfVd2Yr1"
+        },
+        {
+          "name": "LeeMcKrazy",
+          "url": "https://open.spotify.com/artist/5vFGtc23dtvt3f7FSK7vtg"
+        }
+      ],
+      "duration_ms": 308789,
+      "name": "Hamba Kanje (feat. LeeMcKrazy)",
+      "url": "https://open.spotify.com/track/2GUCK9glnfH55qpmULt9w8"
     },
     {
       "added_at": "2026-12-04 09:19:24",
@@ -1371,42 +1371,22 @@
     {
       "added_at": "2026-12-04 09:19:24",
       "album": {
-        "name": "Manzi Nte (feat. Masterpiece YVK, Ceeka RSA, M.J, Silas Africa & Al Xapo) [Edit]",
-        "url": "https://open.spotify.com/album/2cdf1yQGKMbpgOcKmRIIaI"
+        "name": "Drink-O-Pop",
+        "url": "https://open.spotify.com/album/2octQVXEdmlYa5K5FeTsSQ"
       },
       "artists": [
         {
-          "name": "Tyler ICU",
-          "url": "https://open.spotify.com/artist/2oIQCM7hRZI9tS5b9S8rj4"
+          "name": "Loony Q",
+          "url": "https://open.spotify.com/artist/63k6MOZctLy9IFJqdYgKDv"
         },
         {
-          "name": "DJ Maphorisa",
-          "url": "https://open.spotify.com/artist/0mMqD2uqwvCjFvlzo6ayGi"
-        },
-        {
-          "name": "Masterpiece YVK",
-          "url": "https://open.spotify.com/artist/5wVRDS1b9ZMXN6VKEl8f9b"
-        },
-        {
-          "name": "Ceeka RSA",
-          "url": "https://open.spotify.com/artist/5DuhT9Ix9p7qvE42w9liWY"
-        },
-        {
-          "name": "M.J",
-          "url": "https://open.spotify.com/artist/7bbakrxOYa3yL8DDzjU98P"
-        },
-        {
-          "name": "Silas Africa",
-          "url": "https://open.spotify.com/artist/6a4F8FONY3tD2Jidnm4bIG"
-        },
-        {
-          "name": "Al Xapo",
-          "url": "https://open.spotify.com/artist/6dmpoGpCKPEdy7R3XSEA7y"
+          "name": "Sos MusiQ",
+          "url": "https://open.spotify.com/artist/01IeD8XjPWkv8XZMi5HmXC"
         }
       ],
-      "duration_ms": 208152,
-      "name": "Manzi Nte (feat. Masterpiece YVK, Ceeka RSA, M.J, Silas Africa & Al Xapo) - Edit",
-      "url": "https://open.spotify.com/track/1eLmNFlt2oupiPivtzZyd7"
+      "duration_ms": 339850,
+      "name": "Drink-O-Pop",
+      "url": "https://open.spotify.com/track/7G50M27U1DQ9IJf4y4L61g"
     }
   ],
   "unique_name": "Beast Mode Amapiano",

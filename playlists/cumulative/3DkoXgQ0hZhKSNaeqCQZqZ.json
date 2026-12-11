@@ -11493,6 +11493,24 @@
     },
     {
       "album": {
+        "name": "the rack",
+        "url": "https://open.spotify.com/album/5iClJh2aMPQprlXwULy8xA"
+      },
+      "artists": [
+        {
+          "name": "sharkbarksss",
+          "url": "https://open.spotify.com/artist/7wrGMUFl9bK7T4st7GG1wS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130741,
+      "name": "the rack",
+      "url": "https://open.spotify.com/track/1xV0AHjOpF7IvrX09FsOyF"
+    },
+    {
+      "album": {
         "name": "THE RINGMASTER",
         "url": "https://open.spotify.com/album/0GEWu5SM7yfdnUjqwA3Tu1"
       },

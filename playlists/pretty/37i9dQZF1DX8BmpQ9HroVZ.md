@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8BmpQ9HroVZ.md) - [plain]
 
 > The hottest tracks trending in Pakistan 🔥 Cover: Samar Jafri
 
-[Spotify](https://open.spotify.com/user/spotify) - 210,945 likes - 100 songs - 6 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 211,045 likes - 100 songs - 6 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8BmpQ9HroVZ.md) - [plain]
 | 99 | [Sajde](https://open.spotify.com/track/4BGfzLrK6lgvKDjKSU7wrN) | [Faheem Abdullah](https://open.spotify.com/artist/05etL4pzWd6TSv1x5WrlG3), [Huzaif Nazar](https://open.spotify.com/artist/7bSCXFT0iT4kcgsAZ6h8Qy) | [Lost;Found](https://open.spotify.com/album/013jUXOfDFXnDMBetTdsiH) | 7:40 |
 | 100 | [Alfaaz \- Acoustic](https://open.spotify.com/track/3OyVrKvDdLQ0RmYTjZBYSt) | [Hamza Malik](https://open.spotify.com/artist/1GE8jiWTAhX18vP7Wqxig9), [Zain Zohaib](https://open.spotify.com/artist/0M4wzwZKh9SSHkOXYNvQlP), [Atif Khan](https://open.spotify.com/artist/3LvcJcr6BJ3ultuvOxDpQN) | [Alfaaz \- Acoustic](https://open.spotify.com/album/58WRLuwv8A5G5P6Keqzr6I) | 3:55 |
 
-Snapshot ID: `AAAAANijXzSfoKx/D/LXwHoNNZiU8bGe`
+Snapshot ID: `AAAAALHcMQwSGwFCFRelrV6ZqArReimG`

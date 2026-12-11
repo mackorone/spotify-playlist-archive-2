@@ -4,7 +4,7 @@
 
 > FurryRadio.com, furry music for furs, by furs.
 
-657 songs - 1 day 10 hr 44 min
+658 songs - 1 day 10 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -594,6 +594,7 @@
 | [the life im living](https://open.spotify.com/track/2iFM2U5yL9mjlCXp0zi4PS) | [snazzyvaka](https://open.spotify.com/artist/3hHniqLXSqhRZeR3xUvlr2) | [cheap guitar, cheap songs.](https://open.spotify.com/album/33Fzs7KelOKWDsxvYT9P8x) | 1:46 | 2025-10-27 |  |
 | [The Mix\-Stir Bar V2](https://open.spotify.com/track/6nd5Zai4IyFDXigvA6fzsD) | [Kamex](https://open.spotify.com/artist/2boudDTnAlzb00NFNXTkad) | [The Mix\-Stir Bar V2](https://open.spotify.com/album/4cDCAy44vGoS129GOO5ZBy) | 4:16 | 2026-01-26 |  |
 | [the power of manipulation](https://open.spotify.com/track/5kwdyWSTgvkyCvE2E1dp4t) | [When Snakes Sing](https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ) | [the power of manipulation](https://open.spotify.com/album/11Dc7hF7oPmH9ulwn8oIxL) | 3:34 | 2025-09-15 |  |
+| [the rack](https://open.spotify.com/track/1xV0AHjOpF7IvrX09FsOyF) | [sharkbarksss](https://open.spotify.com/artist/7wrGMUFl9bK7T4st7GG1wS) | [the rack](https://open.spotify.com/album/5iClJh2aMPQprlXwULy8xA) | 2:10 | 2026-12-11 |  |
 | [THE RINGMASTER](https://open.spotify.com/track/6j3GHqe8aOdXk2HjQ8BdOL) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [OodleZz](https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98) | [THE RINGMASTER](https://open.spotify.com/album/0GEWu5SM7yfdnUjqwA3Tu1) | 3:44 | 2025-06-13 |  |
 | [The Tail Song](https://open.spotify.com/track/6nijsxzA8n8oi9kq29Mvdb) | [OkayDonuts](https://open.spotify.com/artist/0Bhx3Xk2I9klcpopBSCcpc) | [The Tail Song](https://open.spotify.com/album/5s9BAlQaGBsonEJQ0B62Wi) | 1:36 | 2023-09-05 | 2025-12-18 |
 | [thembo](https://open.spotify.com/track/5mbwsXdg5Bdd2tyqqceOvZ) | [Werewing](https://open.spotify.com/artist/6msaXg2oHJLtyWD4PoZpkE) | [thembo](https://open.spotify.com/album/4GKLqydauHPJFHm6pnDYEz) | 1:58 | 2024-11-18 |  |

@@ -4,7 +4,7 @@
 
 > Double\-jump into these legendary video game soundtracks, featuring old favorites and new classics.
 
-212 songs - 12 hr 24 min
+213 songs - 12 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -162,6 +162,7 @@
 | [Shadows Main Theme](https://open.spotify.com/track/02NkRJE44Bsu22uGEmh72Q) | [The Flight](https://open.spotify.com/artist/633wBWQrbgm4Tugw7MmsgA), [Assassin's Creed](https://open.spotify.com/artist/5ct8AlcDgWMp4O25vbcjpC) | [Themes of Shadows \(From Assassin's Creed Shadows Soundtrack\)](https://open.spotify.com/album/36RuMmMYKZb2CK1APHnzL0) | 3:13 | 2025-05-14 |  |
 | [Shared Vision](https://open.spotify.com/track/66RFxA8iDSZmRqtMSsHmQq) | [Halo](https://open.spotify.com/artist/3AVA9bUTMNoJ9RrbmB0YfW), [Sean Callery](https://open.spotify.com/artist/1mSdzR53wTsiokwyE8BJkl), [Colin Stetson](https://open.spotify.com/artist/4G6HhUUQ1LgyYnA2WJppf8) | [Halo Season 1 Original Soundtrack](https://open.spotify.com/album/00PgOyChjOHvMIq2lLMnWI) | 4:45 | 2024-11-15 | 2025-05-15 |
 | [SIMPLE AND CLEAN \- KINGDOM Orchestra Instrumental Version\-](https://open.spotify.com/track/4WyvlOC3qntGmX64E7kWmF) | [Hikaru Utada](https://open.spotify.com/artist/7lbSsjYACZHn1MSDXPxNF2) | [KINGDOM HEARTS \-HD 1.5 ReMIX\- \(Original Soundtrack\)](https://open.spotify.com/album/59xa0duBH2doywRKohAqIY) | 3:41 | 2023-05-04 |  |
+| [Six Queens](https://open.spotify.com/track/1jLsbqEAuUfem7tOD1J9UJ) | [Kate Havnevik](https://open.spotify.com/artist/6lb32Pf1I52GnEfnDlu9FR) | [Six Queens](https://open.spotify.com/album/1Ks5Me7tFDFDUuvfnrVvyu) | 3:32 | 2026-12-11 |  |
 | [Skalitz 1403](https://open.spotify.com/track/1GraDYg4bSZYIV7AOqc1ls) | [Jan Valta](https://open.spotify.com/artist/3refNRo1fb7DLZi9rGUEo9), [Adam Sporka](https://open.spotify.com/artist/1tfJNGH0H6MudsgqCS7DS4) | [Kingdom Come: Deliverance \(Original Soundtrack Essentials\)](https://open.spotify.com/album/0XvTyYwQQhNXYFPbsCzmrg) | 2:21 | 2021-12-15 |  |
 | [Sogno di Volare \(“The Dream of Flight”\)](https://open.spotify.com/track/1miPwGI7xUKfHj6vIpMfP3) | [Christopher Tin](https://open.spotify.com/artist/60B2BBjn6yEQEl8XLYMZU2) | [Sogno di Volare \(Civilization VI Main Theme\)](https://open.spotify.com/album/3Mlu8nz19IlADr2IK85VJa) | 3:53 | 2021-12-15 |  |
 | [Star Guardian 2022 \- Official Orchestral Theme](https://open.spotify.com/track/0VNqKLUyplTxCPZbIaVKls) | [League of Legends](https://open.spotify.com/artist/47mIJdHORyRerp4os813jD) | [Star Guardian 2022 \(Official Orchestral Theme\)](https://open.spotify.com/album/3bxxma5xoyxqMaE3l4YHl5) | 5:09 | 2022-06-24 |  |

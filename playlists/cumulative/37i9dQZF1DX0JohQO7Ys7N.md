@@ -2,9 +2,9 @@
 
 ### [NairoBae](https://open.spotify.com/playlist/37i9dQZF1DX0JohQO7Ys7N)
 
-> Kickback, Relax to some smooth R&B from Nairobi \-The city under the Sun\. Cover: Xenia Manasseh
+> Kickback, Relax to some smooth R&B from Nairobi \-The city under the Sun\. Cover: Iken
 
-388 songs - 21 hr 53 min
+390 songs - 22 hr 1 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -142,6 +142,7 @@
 | [I Love the Way You](https://open.spotify.com/track/3U2Viddax0wa66Tk1ZG8t3) | [Basthma](https://open.spotify.com/artist/4jvSwAbO6ILO7FO7rZLztv) | [I Love the Way You](https://open.spotify.com/album/5fOaWBfgih3Exwl47hwsZ5) | 2:13 | 2022-02-04 | 2022-10-20 |
 | [I Love the Way You](https://open.spotify.com/track/5Eun2OrvZnSvzpPK5Wg5OD) | [Basthma](https://open.spotify.com/artist/4jvSwAbO6ILO7FO7rZLztv) | [I Love the Way You](https://open.spotify.com/album/2Knjxzw1OL1HuKuzJvFt72) | 2:13 | 2022-02-04 | 2023-03-31 |
 | [I Love You](https://open.spotify.com/track/6XQ2qFZL79owSqDCGTzi8s) | [Shad Mziki](https://open.spotify.com/artist/6PeImNdckdZZXtOo2VrhUO), [Ricky Wambui](https://open.spotify.com/artist/4gZDn70TqSfyGkSzlKp3H0) | [A Yearner's Tale](https://open.spotify.com/album/46OLWijr4t6JMoVfZgqRmG) | 3:32 | 2026-07-15 | 2026-07-31 |
+| [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef) | 3:19 | 2026-12-11 |  |
 | [I'LL BE YOUR FRIEND \(original Motion Picture Soundtrack\)](https://open.spotify.com/track/7e0umUGn7RmoZ3WW0ChD6Z) | [Billy Black](https://open.spotify.com/artist/6znLUPGYNDVG3VoMH5UXUU), [Njoki Karu](https://open.spotify.com/artist/0pGewSIX8FwwBqZLsbDk7F) | [I'LL BE YOUR FRIEND \(original Motion Picture Soundtrack\)](https://open.spotify.com/album/18hl9ma5j29D3FjMCrtP9U) | 3:58 | 2024-11-21 | 2025-07-04 |
 | [I'm Here](https://open.spotify.com/track/7joutRkcXCkujSPf9x5WB3) | [Bridget Blue](https://open.spotify.com/artist/5EbxOKB0wn1EdeBvwK7kxw) | [I'm Here](https://open.spotify.com/album/2Rj3tI88QYmUcSiC1Mqsp6) | 3:25 | 2024-03-07 | 2024-11-22 |
 | [If You Don't Know](https://open.spotify.com/track/1KWUfVKdBzUY3NAnfGHbRZ) | [V\-Be](https://open.spotify.com/artist/4J1fmBdd2R01ls06DjuccW), [Davy Waweru](https://open.spotify.com/artist/19Y9KysWDrkmZyMy8VRpOp) | [Nairobi in Love](https://open.spotify.com/album/7f1gWklPYCMk7yotmrn21y) | 3:20 | 2025-02-07 | 2025-12-16 |
@@ -206,7 +207,7 @@
 | [Maovu](https://open.spotify.com/track/5aBy7xqkQ7UzSXe9jLNmD3) | [Watendawili](https://open.spotify.com/artist/0q5lwUUiJEjoNVtHQv1jdn) | [En Route](https://open.spotify.com/album/14E0umxMJDrXssbQ1z7pNE) | 3:48 | 2024-11-07 | 2025-12-05 |
 | [Mapenzi](https://open.spotify.com/track/0VKokjztRSUUcukN6cRmkF) | [Bridget Blue](https://open.spotify.com/artist/5EbxOKB0wn1EdeBvwK7kxw), [Toxic Lyrikali](https://open.spotify.com/artist/53nMUZwbwGd2cdY8P8EsHD) | [Mapenzi](https://open.spotify.com/album/6Qh6nUBfyw30o9ejaqv5ok) | 3:53 | 2025-09-04 |  |
 | [Marry U Twice](https://open.spotify.com/track/7Fct3aClhWyZjF600Hz7Kw) | [Charisma](https://open.spotify.com/artist/34FqcraaOV85NJMLNb4JQu) | [With Love, Charisma](https://open.spotify.com/album/4j0s1s8NsDwqvCNxBoZLVa) | 3:37 | 2025-02-13 | 2025-02-21 |
-| [masala tea \(with Matt Ngesa\)](https://open.spotify.com/track/2AOoQZUFENNf5c663stU20) | [Muthaka](https://open.spotify.com/artist/1y2NzUCGrOaUPBZhhyUPcQ), [Matt Ngesa](https://open.spotify.com/artist/38jStfZwiNvdn1PKt9ma35) | [Off My Chest](https://open.spotify.com/album/3UkjFytj440El2a712oDX9) | 4:19 | 2026-02-05 |  |
+| [masala tea \(with Matt Ngesa\)](https://open.spotify.com/track/2AOoQZUFENNf5c663stU20) | [Muthaka](https://open.spotify.com/artist/1y2NzUCGrOaUPBZhhyUPcQ), [Matt Ngesa](https://open.spotify.com/artist/38jStfZwiNvdn1PKt9ma35) | [Off My Chest](https://open.spotify.com/album/3UkjFytj440El2a712oDX9) | 4:19 | 2026-02-05 | 2026-12-11 |
 | [Mbali \- Stripped Version](https://open.spotify.com/track/1XCI64DmbFXhxXKTWqILgG) | [Ethan Muziki](https://open.spotify.com/artist/0pwc18AOKnFRwTqHu50jbn) | [Mbali \(Stripped Version\)](https://open.spotify.com/album/6rVwUsa69ADOMkAH6ZOPx8) | 3:20 | 2023-02-23 | 2023-03-25 |
 | [Mbuzi](https://open.spotify.com/track/1SzKFZl29eYYOodwIQOtDO) | [Bridget Blue](https://open.spotify.com/artist/5EbxOKB0wn1EdeBvwK7kxw) | [RNB](https://open.spotify.com/album/6Kb33vOoFyLLondSliPPlp) | 3:09 | 2026-07-15 | 2026-07-31 |
 | [Mbuzi](https://open.spotify.com/track/6jmELmAu5xIfRAaaOsyDat) | [Bridget Blue](https://open.spotify.com/artist/5EbxOKB0wn1EdeBvwK7kxw) | [Mbuzi](https://open.spotify.com/album/0gNuPgiVwa6B0fWQqj8ELm) | 3:09 | 2025-04-25 | 2026-02-13 |
@@ -216,9 +217,10 @@
 | [Milele](https://open.spotify.com/track/4j46yRxfE9nGMwL1JSKNNc) | [Elani](https://open.spotify.com/artist/7v4v8ZiBQC6HHeCuA2lQ26) | [Barua ya Dunia](https://open.spotify.com/album/7fLPbISe7JY8c0O0huAL0Z) | 3:21 | 2021-12-28 | 2025-02-08 |
 | [Mine](https://open.spotify.com/track/74q47ATOyzDIN4K1zqVmuH) | [Ntinyari](https://open.spotify.com/artist/6mxky4PjUkwpCDOTdOeksC) | [Six](https://open.spotify.com/album/3ttVDeym0cWIGLtSvD2DDA) | 3:50 | 2026-07-15 | 2026-07-23 |
 | [MONEY OVER LOVE](https://open.spotify.com/track/1bRVuXgt09LS1QVUHO4MLT) | [Ywaya Tajiri](https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE) | [MONEY OVER LOVE](https://open.spotify.com/album/1b91cls5Jm2s4naoWKtMKp) | 2:26 | 2026-06-18 |  |
+| [More Than Enough](https://open.spotify.com/track/7KP6EQxqEGB7mPCxjc2wZK) | [IkeN](https://open.spotify.com/artist/7CaVQkC4udPIDQmSUrr4t0) | [One Must Imagine Sisyphus Happy](https://open.spotify.com/album/3iu0SMm8SQHLfPlAkhyin3) | 4:33 | 2026-12-11 |  |
 | [More Than Friends](https://open.spotify.com/track/7y8eCLYtwwp7zWRRLnan6Z) | [Hildah Watiri](https://open.spotify.com/artist/4XTUHZbb6KmJJKUrdBAKDM), [Kayrop](https://open.spotify.com/artist/73eai6o8NM4Sf0jnJiRwr2) | [More Than Friends](https://open.spotify.com/album/4ho264FYDgVnp1mnnSyDyg) | 3:14 | 2024-10-10 | 2026-01-24 |
 | [Moto](https://open.spotify.com/track/3GBPQ74aZ3YehMxOP6zWLq) | [Garvin Mungai](https://open.spotify.com/artist/1ySToM2gqZ2iLR89TBJX81) | [Leta Ngoma](https://open.spotify.com/album/1rX8TJwwfaEfhjp2v41emq) | 3:14 | 2026-07-15 | 2026-07-31 |
-| [Mtu Wangu](https://open.spotify.com/track/5S39kEDblIwK3jA7kRmOQf) | [Umoja Sounds](https://open.spotify.com/artist/6a8xnLQPDn7HANbZgT3tj9), [Emma Cheruto](https://open.spotify.com/artist/3vIVa24HAi5YMEWiyW4ve3) | [Mtu Wangu](https://open.spotify.com/album/009ubkOJUBR4dL5rXExUgc) | 4:00 | 2026-02-26 |  |
+| [Mtu Wangu](https://open.spotify.com/track/5S39kEDblIwK3jA7kRmOQf) | [Umoja Sounds](https://open.spotify.com/artist/6a8xnLQPDn7HANbZgT3tj9), [Emma Cheruto](https://open.spotify.com/artist/3vIVa24HAi5YMEWiyW4ve3) | [Mtu Wangu](https://open.spotify.com/album/009ubkOJUBR4dL5rXExUgc) | 4:00 | 2026-02-26 | 2026-12-11 |
 | [My Boo \(Got You\)](https://open.spotify.com/track/1KARBmwCTsQn42ys1Zoruo) | [Waithaka](https://open.spotify.com/artist/5Ro7QwcAlsSBGQuv5FWTs4), [Enjolee](https://open.spotify.com/artist/2hipSd3UmvN9XmJvoLhhl0), [JIVU](https://open.spotify.com/artist/55ifbQBufA4303tQjuWRKR) | [Soul'd Duets](https://open.spotify.com/album/0RWvz01vbIOwW5Oo3e3ky6) | 4:00 | 2024-05-16 | 2024-12-06 |
 | [My Everything](https://open.spotify.com/track/5OB9O4aHm8IlB1FOoQFRXm) | [Sauti Sol](https://open.spotify.com/artist/4Rj9lQm9oSiMlirgpsM6eo), [India.Arie](https://open.spotify.com/artist/7Gf3LSwa5hh8Cjo60WhVjC) | [Midnight Train](https://open.spotify.com/album/2R0nfEjaMFMb8qyPnQmDzK) | 3:51 | 2021-12-28 | 2025-02-21 |
 | [My Love Awaits](https://open.spotify.com/track/24hszCuRcxdPIfKf1tiD27) | [Meryl Paige](https://open.spotify.com/artist/7knPQF8DVvIzmfo7J5ihUg), [Colossal Music](https://open.spotify.com/artist/6jlzMtFLWK4oUNyAeYu520) | [DEDICATED](https://open.spotify.com/album/2INHWNycenPaECsaTPKnbJ) | 3:44 | 2023-03-23 | 2024-02-16 |

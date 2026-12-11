@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4suJDjPFhDb.md) - [plain]
 
 > Se ha vinto il festival ed è su Spotify, è in questa playlist 🌴
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,941 likes - 73 songs - 4 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,945 likes - 73 songs - 4 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4suJDjPFhDb.md) - [plain]
 | 27 | [Sentimento](https://open.spotify.com/track/64D5ZvgXIaW2bs2NvpO9Mx) | [Avion Travel](https://open.spotify.com/artist/3HjYvkEwDu1mFTFIitTchv) | [Selezione 1990\-2000](https://open.spotify.com/album/6QMKOvGS7QWX57GlpCzCHT) | 3:59 |
 | 28 | [Senza pietà](https://open.spotify.com/track/4u1ga0SwzDoq5Xu9oY4etk) | [Anna Oxa](https://open.spotify.com/artist/6iuybPv0Mii8x21mztjaUN) | [Senza Pieta'](https://open.spotify.com/album/7hkQeHmc05O0ciw288lCP4) | 4:42 |
 | 29 | [Senza te o con te \- Sanremo 1998](https://open.spotify.com/track/1kcg7eqSwfJddTTNfgyUAF) | [Annalisa Minetti](https://open.spotify.com/artist/28kySHszB7KnnorcvWcZo5) | [Questo piccolo grande amore](https://open.spotify.com/album/0Q0MMTqs9gWimCkc92d3BS) | 4:13 |
-| 30 | [Fiumi Di Parole](https://open.spotify.com/track/5ZS9fcqcYtfL80rj1bf7Lb) | [Jalisse](https://open.spotify.com/artist/054JyPM8Bn73hEcZVkqNAH) | [Siedi E Ascolta](https://open.spotify.com/album/51lk58x96GO3G1EH0ddoYe) | 3:51 |
+| 30 | [Fiumi Di Parole](https://open.spotify.com/track/6WGK99Ae7pdJcIZnraYD0i) | [Jalisse](https://open.spotify.com/artist/054JyPM8Bn73hEcZVkqNAH) | [The Best of Jalisse](https://open.spotify.com/album/5dqSeIV5b3lX4PpIhkGytF) | 3:51 |
 | 31 | [Vorrei incontrarti fra cent'anni \(feat\. Tosca\)](https://open.spotify.com/track/6Y2tQcPJaknHKY0RLH3jaf) | [Ron](https://open.spotify.com/artist/3vuKNU7lgoecqjnArUKom6), [Tosca](https://open.spotify.com/artist/0TYvluyvV1Es8lTHiBfnAn) | [Vorrei incontrarti fra cent'anni](https://open.spotify.com/album/1WOdMrMh0SxUThs0XM6WP5) | 3:56 |
 | 32 | [Come saprei](https://open.spotify.com/track/1mJQoOICr4UlV6nG3EI4NN) | [Giorgia](https://open.spotify.com/artist/0gm1lHoOXAdy5OB4AwFYRr) | [Come Thelma E Louise](https://open.spotify.com/album/3TkPJ0VZJnHBQ5jWk8Y0lj) | 5:00 |
 | 33 | [Mistero](https://open.spotify.com/track/3TJPi0I2OjWrmjWoXY51nH) | [Enrico Ruggeri](https://open.spotify.com/artist/74GAIbV9WqMEciQF9kgZYj) | [La giostra della memoria](https://open.spotify.com/album/1IFFDME3xtCHzKU3pJW2Bi) | 4:04 |
@@ -82,4 +82,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4suJDjPFhDb.md) - [plain]
 | 72 | [Vola colomba](https://open.spotify.com/track/2srhl7uP5M5uvtG9sQoLSe) | [Nilla Pizzi](https://open.spotify.com/artist/0Aa0gR6RQfMmo529QX1Gbh) | [Tutto Nilla Pizzi "La regina della canzone italiana"](https://open.spotify.com/album/4uZFPJ5DbADo6UJ2poWkek) | 3:26 |
 | 73 | [Grazie dei fiori](https://open.spotify.com/track/06vLUEqkJ4AIG3bKKtSi0M) | [Nilla Pizzi](https://open.spotify.com/artist/0Aa0gR6RQfMmo529QX1Gbh) | [Grazie Dei Fiori](https://open.spotify.com/album/6gO2RnWmTJpFsWVvOT8Q8s) | 2:48 |
 
-Snapshot ID: `AAAAANX6JZf0J3/GhXC3r6Ck5HksdG6J`
+Snapshot ID: `AAAAAB2nsO+fz6hsENM97hMdZ/hTwlk+`
