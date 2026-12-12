@@ -466,7 +466,7 @@
       ],
       "date_added": "2025-03-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 156129,
       "name": "Chicas Modernas",
       "url": "https://open.spotify.com/track/72ov6SCXGHtob2fZwg7o6M"
@@ -484,7 +484,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 157492,
       "name": "Chicas Modernas",
       "url": "https://open.spotify.com/track/19D00rbiTgUtcSr9VfcYhZ"
@@ -956,7 +956,7 @@
       ],
       "date_added": "2022-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 151458,
       "name": "El Gato Del Vecindario",
       "url": "https://open.spotify.com/track/2jo1sQtqrlESeZw95MOrlF"
@@ -2164,6 +2164,24 @@
       "duration_ms": 245005,
       "name": "Reeventon Unisex",
       "url": "https://open.spotify.com/track/59tw8kwcnl7McG6Pgt38EG"
+    },
+    {
+      "album": {
+        "name": "Technobanda & Quebradita Cl\u00e1sicos",
+        "url": "https://open.spotify.com/album/0Mz4dPIlpDa7XKCBUdVish"
+      },
+      "artists": [
+        {
+          "name": "Banda Zeta",
+          "url": "https://open.spotify.com/artist/6Vqqu9f1Xjq8qmYUYZr4uL"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242666,
+      "name": "Revent\u00f3n unisex",
+      "url": "https://open.spotify.com/track/6DGP2AJP63yul7ATV0ZgMp"
     },
     {
       "album": {

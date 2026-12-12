@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUHxBb0SYtLj.md) - [plain]
 
 > Artiste italiane da ascoltare a tutto volume 💚 Cover: Adiel
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,976 likes - 99 songs - 5 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,978 likes - 99 songs - 5 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Irrational](https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw), [Elle Shimada](https://open.spotify.com/artist/6aHjJRep1QzwphdY2XGF4s) | [Sonic Identities](https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh) | 5:14 |
+| 1 | [Irrational](https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw), [Elle Shimada](https://open.spotify.com/artist/6QCfENvTPwkHq4V6nTMOpk) | [Sonic Identities](https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh) | 5:14 |
 | 2 | [IHATEMYPHONE!](https://open.spotify.com/track/1Ur8fP2N2o0b07cNk0Enlq) | [Ele A](https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM) | [26+4](https://open.spotify.com/album/3FwOIcNd3WrS0jef0pkreH) | 2:20 |
 | 3 | [Stracci](https://open.spotify.com/track/7e2XK5iHWrS4ZKtxApQwtj) | [Angelica Bove](https://open.spotify.com/artist/0T2LdB8gO5vgY4Ku8bYYx8) | [Stracci](https://open.spotify.com/album/76HPBXB7lRzoyocvjVJDJJ) | 3:29 |
 | 4 | [Vita da adulti](https://open.spotify.com/track/14c2UO4kudqpUxvDIbP8Ro) | [Angelina Mango](https://open.spotify.com/artist/1A6HBLulvBFzNtlMb7b08f) | [Vita da adulti](https://open.spotify.com/album/4SED6aKzCAhtVIyswgG4ia) | 3:33 |

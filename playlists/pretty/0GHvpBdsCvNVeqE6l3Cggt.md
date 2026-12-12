@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0GHvpBdsCvNVeqE6l3Cggt.md) - [plain]
 
 > The Ultimate List of Banging Alternative Pop Tunes\. Covering Famous and Independent Acts From All Over The World \| Alternative Pop Artists \| Alternative Rock Indie Pop Artists \| Female Indie Pop Artists \| Best Indie Pop Artists \| Best Indie Pop Songs \| Indie Pop Bands With Female Singers \|
 
-[Chris](https://open.spotify.com/user/qd38drw5g9rgll0cnljr34tpg) - 2,287 likes - 46 songs - 2 hr 59 min
+[Chris](https://open.spotify.com/user/qd38drw5g9rgll0cnljr34tpg) - 2,287 likes - 47 songs - 3 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,5 +54,6 @@ pretty - [cumulative](/playlists/cumulative/0GHvpBdsCvNVeqE6l3Cggt.md) - [plain]
 | 44 | [Narcisos](https://open.spotify.com/track/3LSJOhY0BCCfPvwLBbKy3H) | [Kamy](https://open.spotify.com/artist/2i03xVEyzsYwm84ifehJUS) | [Narcisos](https://open.spotify.com/album/2FnbIvZBheqlp9hrrjeYcK) | 2:47 |
 | 45 | [Bad News Bear](https://open.spotify.com/track/06gijoAL4er9g0FWqWUrsL) | [Tanner Boyle](https://open.spotify.com/artist/0z56LGlbYts7mFcxurWIbt) | [Bad News Bear](https://open.spotify.com/album/6STKhZJUlBl6aKEyxXvlkq) | 4:16 |
 | 46 | [Himmel Dabei](https://open.spotify.com/track/52kFV36gOf7BK8jxaVF7ay) | [CLARASCHEIN](https://open.spotify.com/artist/3G6VR0fzmyjvNSxZx6480w) | [Himmel Dabei](https://open.spotify.com/album/3Wc6YLmrhnwgs13wXgAoOR) | 3:14 |
+| 47 | [notallskin&bones](https://open.spotify.com/track/6NcgeE0BNY1WOLKyq3ohKC) | [YDXX](https://open.spotify.com/artist/5HTGIsBvCg8NpbTZuXkmJQ) | [THE CARNIVAL](https://open.spotify.com/album/0b6DYOfI40Ph7B9dq1zjQY) | 3:18 |
 
-Snapshot ID: `AAAkdStRZRogLkzEOkX7KI/cVhpwSyyu`
+Snapshot ID: `AAAkdkaxWtVX6vHx6Q25Yntgsuqu5xfh`

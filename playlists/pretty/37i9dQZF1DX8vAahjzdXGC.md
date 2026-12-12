@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 
 > Rilisan baru pekan ini dari Budi Doremi, Warren Hue, NIKI, Justice, Djo, Post Malone, Leon Thomas dan masih banyak lagi dari dalam dan mancanegara.
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,931 likes - 85 songs - 5 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 254,958 likes - 85 songs - 5 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8vAahjzdXGC.md) - [plain]
 | 11 | [Love Me Back](https://open.spotify.com/track/5A52znKEQ7oL1jyQuljZ0b) | [Phuwin](https://open.spotify.com/artist/1dDqRhUNUraehCs3aoLks0) | [Love Me Back](https://open.spotify.com/album/2CVE6vtGeLhvdU4raKCyeq) | 3:19 |
 | 12 | [Nautical](https://open.spotify.com/track/03DEtpVHGZh2EXOUMMDFI7) | [Deb Fan](https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m) | [ACT III: Cocoon](https://open.spotify.com/album/1ggc5xQCIvhHrVqiEqWQjh) | 3:59 |
 | 13 | [pity problems](https://open.spotify.com/track/10n9VZXh8e9jMINxYQId6v) | [hongjoin](https://open.spotify.com/artist/2zDF6PeSxBlLKma4IMAlLu) | [pity problems](https://open.spotify.com/album/2hdZJ6KOGeQX0fzjZGVO7V) | 3:13 |
-| 14 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 14 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 15 | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3), [Lara Raj](https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:33 |
 | 16 | [Hello](https://open.spotify.com/track/6QFXeM42zjNSjwodtLRndq) | [No Limit](https://open.spotify.com/artist/2Ns3GuAU2LYllDr7z20d0e), [Tiakola](https://open.spotify.com/artist/3vUMXQ9kPnZAQkMkZZ7Hfh), [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa), [Skread](https://open.spotify.com/artist/6BbceEVcjow8mhQPYK3eBK) | [Hello](https://open.spotify.com/album/6gYV3JBdpOv1WAT92zGTfw) | 3:16 |
 | 17 | [Fly Away Pt\. 2 \(feat\. Summer Walker\)](https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6) | [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE), [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [Fly Away Pt\. 2 \(feat\. Summer Walker\)](https://open.spotify.com/album/0vjCjrezbR6MCymfzcs2pY) | 3:43 |

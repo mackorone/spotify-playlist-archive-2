@@ -1,13 +1,57 @@
 {
   "description": "Brand new music from Steve Aoki\u2019s Dim Mak Records, updated every week!",
-  "num_followers": 43133,
+  "num_followers": 43130,
   "original_name": "DIM MAK: IN ROTATION",
   "owner": {
     "name": "Dim Mak Records",
     "url": "https://open.spotify.com/user/dimmakrecords"
   },
-  "snapshot_id": "AAAa8zupFDIxItX3mSU5xK92IHHVtSBd",
+  "snapshot_id": "AAAa9odl0c9PCUaY6jd0Bd/cJg5XXrKY",
   "tracks": [
+    {
+      "added_at": "2026-12-12 01:08:18",
+      "album": {
+        "name": "Hands Up (Deorro & Dave Mak Hard Remix)",
+        "url": "https://open.spotify.com/album/0DPuaLpBB1YgNID3NudibS"
+      },
+      "artists": [
+        {
+          "name": "Deorro",
+          "url": "https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR"
+        },
+        {
+          "name": "Dave Mak",
+          "url": "https://open.spotify.com/artist/3L17EqHYfIfGDdsf9vc05U"
+        },
+        {
+          "name": "Nico La Nova",
+          "url": "https://open.spotify.com/artist/0lTU6uFgbYZ37bZDNy0pbK"
+        }
+      ],
+      "duration_ms": 125466,
+      "name": "Hands Up - Deorro & Dave Mak Hard Remix",
+      "url": "https://open.spotify.com/track/1fS7PVx6GVd20vub4RhGVZ"
+    },
+    {
+      "added_at": "2026-12-12 01:08:33",
+      "album": {
+        "name": "R.A.M.E.N.",
+        "url": "https://open.spotify.com/album/5pdqPF0QHvbnaCfzYxoOcY"
+      },
+      "artists": [
+        {
+          "name": "tamanaramen",
+          "url": "https://open.spotify.com/artist/06rauF4YCx0U1NALbqdlE3"
+        },
+        {
+          "name": "MIYACHI",
+          "url": "https://open.spotify.com/artist/04mGcrL09AEKdlGVrjpf1P"
+        }
+      ],
+      "duration_ms": 184060,
+      "name": "R.A.M.E.N.",
+      "url": "https://open.spotify.com/track/5liBmBZtI78VyafYQtpY1Q"
+    },
     {
       "added_at": "2026-12-04 05:29:51",
       "album": {

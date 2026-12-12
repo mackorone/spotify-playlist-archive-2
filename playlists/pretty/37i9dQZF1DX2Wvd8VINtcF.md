@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2Wvd8VINtcF.md) - [plain]
 
 > pearl of the week ✨Don Toliver✨
 
-[Spotify](https://open.spotify.com/user/spotify) - 205,569 likes - 199 songs - 11 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 205,555 likes - 199 songs - 11 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

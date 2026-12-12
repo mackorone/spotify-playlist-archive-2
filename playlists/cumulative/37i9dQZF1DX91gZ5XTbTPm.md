@@ -2,7 +2,7 @@
 
 ### [CST](https://open.spotify.com/playlist/37i9dQZF1DX91gZ5XTbTPm)
 
-> The Midwest is always on time\. Cover: Smino
+> The Midwest is always on time\. Cover: Juice Wrld
 
 1,776 songs - 3 day 8 hr 16 min
 

@@ -1,6 +1,6 @@
 {
   "description": "Diggo e mais artistas da cultura preta brasileira, puxando o bonde pra geral ganhar o mund\u00e3o.",
-  "num_followers": 441509,
+  "num_followers": 441489,
   "original_name": "AMPLIFIKA",
   "owner": {
     "name": "Spotify",
@@ -407,6 +407,26 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
+        "name": "ZAZA",
+        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
+      },
+      "artists": [
+        {
+          "name": "IZA",
+          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
+        },
+        {
+          "name": "Duquesa",
+          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "Postura",
+      "url": "https://open.spotify.com/track/0MFPSiMpPXv0KSvA1bMqiZ"
+    },
+    {
+      "added_at": "2026-12-11 03:01:36",
+      "album": {
         "name": "FUNK DE CANALHA II",
         "url": "https://open.spotify.com/album/3TOJ3mtbafW8BOYLz8iklc"
       },
@@ -431,26 +451,6 @@
       "duration_ms": 221538,
       "name": "s\u00f3 penso em tu garota",
       "url": "https://open.spotify.com/track/3uLf4claXiAxMOy1w2cgvW"
-    },
-    {
-      "added_at": "2026-12-11 03:01:36",
-      "album": {
-        "name": "ZAZA",
-        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
-      },
-      "artists": [
-        {
-          "name": "IZA",
-          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
-        },
-        {
-          "name": "Duquesa",
-          "url": "https://open.spotify.com/artist/1JlC6XG7lkwT6GzgQB9xOx"
-        }
-      ],
-      "duration_ms": 264000,
-      "name": "Postura",
-      "url": "https://open.spotify.com/track/0MFPSiMpPXv0KSvA1bMqiZ"
     },
     {
       "added_at": "2026-12-11 03:01:36",
@@ -539,6 +539,22 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
+        "name": "ZAZA",
+        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
+      },
+      "artists": [
+        {
+          "name": "IZA",
+          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
+        }
+      ],
+      "duration_ms": 198175,
+      "name": "Zaza",
+      "url": "https://open.spotify.com/track/4DsxUkkPv7SPXTxMuVUW1A"
+    },
+    {
+      "added_at": "2026-12-11 03:01:36",
+      "album": {
         "name": "SIX.",
         "url": "https://open.spotify.com/album/0ulBRtM6uEMBKFbq1NI9mr"
       },
@@ -559,22 +575,6 @@
       "duration_ms": 152158,
       "name": "Number One",
       "url": "https://open.spotify.com/track/72han37EfWVjoOVJbHKdfe"
-    },
-    {
-      "added_at": "2026-12-11 03:01:36",
-      "album": {
-        "name": "ZAZA",
-        "url": "https://open.spotify.com/album/4wUsPVUyVmpw52IqkWfClM"
-      },
-      "artists": [
-        {
-          "name": "IZA",
-          "url": "https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes"
-        }
-      ],
-      "duration_ms": 198175,
-      "name": "Zaza",
-      "url": "https://open.spotify.com/track/4DsxUkkPv7SPXTxMuVUW1A"
     },
     {
       "added_at": "2026-12-11 03:01:36",
@@ -999,26 +999,6 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
-        "name": "Resposta - Spotify Singles",
-        "url": "https://open.spotify.com/album/3FuB4A3sDbyTgzTOtBgEPQ"
-      },
-      "artists": [
-        {
-          "name": "Ryan Fidelis",
-          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
-        },
-        {
-          "name": "Nave",
-          "url": "https://open.spotify.com/artist/2Xpiwporhsl8LXdC96Xs8J"
-        }
-      ],
-      "duration_ms": 191307,
-      "name": "Resposta - Spotify Singles",
-      "url": "https://open.spotify.com/track/1JGys240AjaUdd1aoXU64R"
-    },
-    {
-      "added_at": "2026-12-11 03:01:36",
-      "album": {
         "name": "MINA QUENTE",
         "url": "https://open.spotify.com/album/5pBQJ5z4tz9sjBAjOOTVvE"
       },
@@ -1039,6 +1019,26 @@
     {
       "added_at": "2026-12-11 03:01:36",
       "album": {
+        "name": "Resposta - Spotify Singles",
+        "url": "https://open.spotify.com/album/3FuB4A3sDbyTgzTOtBgEPQ"
+      },
+      "artists": [
+        {
+          "name": "Ryan Fidelis",
+          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
+        },
+        {
+          "name": "Nave",
+          "url": "https://open.spotify.com/artist/2Xpiwporhsl8LXdC96Xs8J"
+        }
+      ],
+      "duration_ms": 191307,
+      "name": "Resposta - Spotify Singles",
+      "url": "https://open.spotify.com/track/1JGys240AjaUdd1aoXU64R"
+    },
+    {
+      "added_at": "2026-12-11 03:01:36",
+      "album": {
         "name": "FREQU\u00caNCIA LUNAR",
         "url": "https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR"
       },
@@ -1055,34 +1055,6 @@
       "duration_ms": 169137,
       "name": "SALTO 15",
       "url": "https://open.spotify.com/track/1CKmBQZ078Lup2kKAKVC14"
-    },
-    {
-      "added_at": "2026-12-11 03:01:36",
-      "album": {
-        "name": "Rugal & Bomfino",
-        "url": "https://open.spotify.com/album/1HRUTHTACSZ3IH7uTvc0Lf"
-      },
-      "artists": [
-        {
-          "name": "MC Vinny",
-          "url": "https://open.spotify.com/artist/0dNyaMJp0r9zBYG86JgRDI"
-        },
-        {
-          "name": "Bomfino",
-          "url": "https://open.spotify.com/artist/4husm50pr6Alqw34LaHzGl"
-        },
-        {
-          "name": "MC Leozinho ZS",
-          "url": "https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8"
-        },
-        {
-          "name": "Ryu, The Runner",
-          "url": "https://open.spotify.com/artist/1ZzJx2AgPmbnOE6OXhnn5K"
-        }
-      ],
-      "duration_ms": 204562,
-      "name": "Pique B.I.G",
-      "url": "https://open.spotify.com/track/6qIpf3Z88KXtczMiQc7zfY"
     },
     {
       "added_at": "2026-12-11 03:01:36",
@@ -1111,6 +1083,34 @@
       "duration_ms": 140782,
       "name": "Me Deixa Dan\u00e7ar",
       "url": "https://open.spotify.com/track/10b5KxX4KZ8ghA2Fp9csCL"
+    },
+    {
+      "added_at": "2026-12-11 03:01:36",
+      "album": {
+        "name": "Rugal & Bomfino",
+        "url": "https://open.spotify.com/album/1HRUTHTACSZ3IH7uTvc0Lf"
+      },
+      "artists": [
+        {
+          "name": "MC Vinny",
+          "url": "https://open.spotify.com/artist/0dNyaMJp0r9zBYG86JgRDI"
+        },
+        {
+          "name": "Bomfino",
+          "url": "https://open.spotify.com/artist/4husm50pr6Alqw34LaHzGl"
+        },
+        {
+          "name": "MC Leozinho ZS",
+          "url": "https://open.spotify.com/artist/6VyttZwyEMGBl90oGdKCB8"
+        },
+        {
+          "name": "Ryu, The Runner",
+          "url": "https://open.spotify.com/artist/1ZzJx2AgPmbnOE6OXhnn5K"
+        }
+      ],
+      "duration_ms": 204562,
+      "name": "Pique B.I.G",
+      "url": "https://open.spotify.com/track/6qIpf3Z88KXtczMiQc7zfY"
     },
     {
       "added_at": "2026-12-11 03:01:36",

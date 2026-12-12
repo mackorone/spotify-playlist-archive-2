@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KJJSIYaNvs.md) - [plain]
 
 > Best tracks from EQUAL India in 2026\. Cover \- Jasmine Sandlas
 
-[Spotify](https://open.spotify.com/user/spotify) - 111,594 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 111,598 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5KJJSIYaNvs.md) - [plain]
 | 49 | [Raina Jaage](https://open.spotify.com/track/3iXBl2sXTdSMJG4t0xioY6) | [Shreya Jain](https://open.spotify.com/artist/4kf4NJ3U6oSZ423DycBpMD), [Shubham Shirule](https://open.spotify.com/artist/6beOaVvPVwBvJMHZZox3p1), [Nakul Chugh](https://open.spotify.com/artist/1xYJFWslO6jDXRaIC3Q20V) | [Raina Jaage](https://open.spotify.com/album/75LdExLfyyKD2Ghm0TnVQK) | 2:08 |
 | 50 | [Vaari Jaavan](https://open.spotify.com/track/1I7yw0J5KpUaWhdBviGlON) | [Shashwat Sachdev](https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9), [Jyoti Nooran](https://open.spotify.com/artist/7ezZ4ix4QBrKkvxanGClFB), [Jasmine Sandlas](https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c), [Reble](https://open.spotify.com/artist/3MsxNLVtDVGxjEaxgKAoi0) | [Dhurandhar The Revenge](https://open.spotify.com/album/4jlyYLklV3kTBA6trX3bpj) | 4:10 |
 
-Snapshot ID: `AAAAAL8xua+Fn1+Jzrs7YhC8KIlEzW5T`
+Snapshot ID: `AAAAAEK/v+wtK/dV3BRh9wIwl0ELs9l2`

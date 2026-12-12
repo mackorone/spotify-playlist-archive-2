@@ -491,26 +491,6 @@
     {
       "added_at": "2026-12-02 12:18:03",
       "album": {
-        "name": "BANDIDONA BB LINDA",
-        "url": "https://open.spotify.com/album/6zl7j5YXQlcjiofKnDw1e3"
-      },
-      "artists": [
-        {
-          "name": "Ra\u00edssa Real",
-          "url": "https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk"
-        },
-        {
-          "name": "Chris Beats Zn",
-          "url": "https://open.spotify.com/artist/0YOr5sV4zMMyj5xviWiFjW"
-        }
-      ],
-      "duration_ms": 132000,
-      "name": "BANDIDONA BB LINDA",
-      "url": "https://open.spotify.com/track/0y1TC0lz0ANIA1bOh9WIvN"
-    },
-    {
-      "added_at": "2026-12-02 12:18:03",
-      "album": {
         "name": "Nunca (Ao Vivo)",
         "url": "https://open.spotify.com/album/1Hu9FD0vAoKNhlCifNYl3S"
       },
@@ -527,6 +507,26 @@
       "duration_ms": 142699,
       "name": "Nunca - Ao Vivo",
       "url": "https://open.spotify.com/track/1VS0p774MhhcDUdNqrqVUI"
+    },
+    {
+      "added_at": "2026-12-02 12:18:03",
+      "album": {
+        "name": "BANDIDONA BB LINDA",
+        "url": "https://open.spotify.com/album/6zl7j5YXQlcjiofKnDw1e3"
+      },
+      "artists": [
+        {
+          "name": "Ra\u00edssa Real",
+          "url": "https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk"
+        },
+        {
+          "name": "Chris Beats Zn",
+          "url": "https://open.spotify.com/artist/0YOr5sV4zMMyj5xviWiFjW"
+        }
+      ],
+      "duration_ms": 132000,
+      "name": "BANDIDONA BB LINDA",
+      "url": "https://open.spotify.com/track/0y1TC0lz0ANIA1bOh9WIvN"
     },
     {
       "added_at": "2026-12-02 12:18:03",
@@ -755,22 +755,6 @@
     {
       "added_at": "2026-12-02 12:18:03",
       "album": {
-        "name": "\u00c9 Falta Sua (Ao Vivo)",
-        "url": "https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip"
-      },
-      "artists": [
-        {
-          "name": "Bruna Lipiani",
-          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
-        }
-      ],
-      "duration_ms": 132399,
-      "name": "\u00c9 Falta Sua - Ao Vivo",
-      "url": "https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc"
-    },
-    {
-      "added_at": "2026-12-02 12:18:03",
-      "album": {
         "name": "Copacabana",
         "url": "https://open.spotify.com/album/6ylV7GsWXQUvPRa8rbYfic"
       },
@@ -791,6 +775,22 @@
       "duration_ms": 202477,
       "name": "Copacabana",
       "url": "https://open.spotify.com/track/04gUXiclg2dWKTWI2cUb71"
+    },
+    {
+      "added_at": "2026-12-02 12:18:03",
+      "album": {
+        "name": "\u00c9 Falta Sua (Ao Vivo)",
+        "url": "https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip"
+      },
+      "artists": [
+        {
+          "name": "Bruna Lipiani",
+          "url": "https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK"
+        }
+      ],
+      "duration_ms": 132399,
+      "name": "\u00c9 Falta Sua - Ao Vivo",
+      "url": "https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc"
     },
     {
       "added_at": "2026-12-02 12:18:03",

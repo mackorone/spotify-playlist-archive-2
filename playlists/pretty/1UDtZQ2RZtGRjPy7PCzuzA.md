@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1UDtZQ2RZtGRjPy7PCzuzA.md) - [plain]
 
 > 
 
-[𝒿𝓊𝓁𝒾𝒶ִֶָ𓂃 ࣪ ִֶ࿐](https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu) - 3 likes - 1,233 songs - 3 day 1 hr 36 min
+[𝒿𝓊𝓁𝒾𝒶ִֶָ𓂃 ࣪ ִֶ࿐](https://open.spotify.com/user/312yejiy4j6if5jxguepsue756fu) - 3 likes - 1,240 songs - 3 day 1 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1241,5 +1241,12 @@ pretty - [cumulative](/playlists/cumulative/1UDtZQ2RZtGRjPy7PCzuzA.md) - [plain]
 | 1231 | [You Make Me Happy in My Sorrow](https://open.spotify.com/track/32YH3WUSJQFTdrQgecHB0U) | [Rocketship](https://open.spotify.com/artist/2dLzeuFyFPAYdWKU3UuYTA) | [Early and Unreleased Songs](https://open.spotify.com/album/4m3bYnlM1kHWxrFcEgJzwQ) | 2:45 |
 | 1232 | [Shallow Smile](https://open.spotify.com/track/78fuX7TvBOwdbKOZgZs6q6) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Falling Out of Love](https://open.spotify.com/album/0dQ7pU299I7eae3ts2hSV4) | 1:57 |
 | 1233 | [This and That](https://open.spotify.com/track/2be4e2JQH0O2JdGdfuOsuA) | [The Maybellines](https://open.spotify.com/artist/1JvhzOsfMYwQHRB9cSYaBu) | [You’re Still Young At Heart](https://open.spotify.com/album/4khidwLMn0qGScYDSpM8J7) | 2:34 |
+| 1234 | [Video Killed The Radio Star](https://open.spotify.com/track/7o7E1nrHWncYY7PY94gCiX) | [The Buggles](https://open.spotify.com/artist/057gc1fxmJ2vkctjQJ7Tal) | [The Age Of Plastic](https://open.spotify.com/album/2fgCz9kQCDy0miERCy0sCJ) | 4:12 |
+| 1235 | [Little Millie](https://open.spotify.com/track/1QHifjneWE83RgDDYNv9ns) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Falling Out of Love](https://open.spotify.com/album/0dQ7pU299I7eae3ts2hSV4) | 2:38 |
+| 1236 | [Lousy Judge of Character](https://open.spotify.com/track/3JSxXrzMvSuAR8o2H2QXqd) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Happiness Is Toy Shaped](https://open.spotify.com/album/6GwF4YxPAKGaxKpKELs36H) | 2:34 |
+| 1237 | [My Baby](https://open.spotify.com/track/6zHpwqbGLSZCDcuAMu8XeB) | [The Shermans](https://open.spotify.com/artist/1ijBXnXG7DX8hUI35tuuT8) | [Falling Out of Love](https://open.spotify.com/album/0dQ7pU299I7eae3ts2hSV4) | 2:29 |
+| 1238 | [I Hope You Like Me Too](https://open.spotify.com/track/3tx60M0Bvhzlk2y4bqoZew) | [The Maybellines](https://open.spotify.com/artist/1JvhzOsfMYwQHRB9cSYaBu) | [The Maybellines](https://open.spotify.com/album/43KuGKCsf99Oq5G8WtJEOA) | 1:43 |
+| 1239 | [You're Sleeping](https://open.spotify.com/track/2Qx06bf3RfUfpRF60aOQsI) | [Tiger Trap](https://open.spotify.com/artist/0hTUZPp1ELWpYFuSYoNPgB) | [Tiger Trap](https://open.spotify.com/album/5iSD3c3dhnsGdgKu0cPhQX) | 2:29 |
+| 1240 | [Basket Case](https://open.spotify.com/track/6L89mwZXSOwYl76YXfX13s) | [Green Day](https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY) | [Dookie](https://open.spotify.com/album/4uG8q3GPuWHQlRbswMIRS6) | 3:01 |
 
-Snapshot ID: `AAAQ9DNTTXTZVTwolzSuHtBciSTfRtnZ`
+Snapshot ID: `AAAQ+xkUWeaVcGJ8ScL8h9qIDz7jdcxu`

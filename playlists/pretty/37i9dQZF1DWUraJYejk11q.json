@@ -1,6 +1,6 @@
 {
   "description": "Instrumental bliss beyond genre classification.",
-  "num_followers": 469627,
+  "num_followers": 469617,
   "original_name": "Genre Glitch",
   "owner": {
     "name": "Spotify",
@@ -211,22 +211,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "DATA (Instrumental)",
-        "url": "https://open.spotify.com/album/1PueylpRcNPGRgr8i8tbXR"
-      },
-      "artists": [
-        {
-          "name": "Tainy",
-          "url": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
-        }
-      ],
-      "duration_ms": 180103,
-      "name": "VOLVER - instrumental",
-      "url": "https://open.spotify.com/track/7yXlGX1tlIYn5wZcJbJB6f"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "CHROMA 004",
         "url": "https://open.spotify.com/album/7cUJWzpsqr0derOqCfJxol"
       },
@@ -239,6 +223,22 @@
       "duration_ms": 289054,
       "name": "CHROMA 004 ROLA",
       "url": "https://open.spotify.com/track/3YTLL48dJGvXU7NrtiXDFQ"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
+        "name": "DATA (Instrumental)",
+        "url": "https://open.spotify.com/album/1PueylpRcNPGRgr8i8tbXR"
+      },
+      "artists": [
+        {
+          "name": "Tainy",
+          "url": "https://open.spotify.com/artist/0GM7qgcRCORpGnfcN2tCiB"
+        }
+      ],
+      "duration_ms": 180103,
+      "name": "VOLVER - instrumental",
+      "url": "https://open.spotify.com/track/7yXlGX1tlIYn5wZcJbJB6f"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -443,22 +443,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Forest Theory",
-        "url": "https://open.spotify.com/album/6tEb4MSz9C8l72Gk681cZ9"
-      },
-      "artists": [
-        {
-          "name": "Ricky Bamboo",
-          "url": "https://open.spotify.com/artist/5NM4Yut39GINagUVOswMzD"
-        }
-      ],
-      "duration_ms": 231648,
-      "name": "Universal Sound",
-      "url": "https://open.spotify.com/track/4CR6C67Fe6JqIqs8TvITf6"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "Worms on Acid",
         "url": "https://open.spotify.com/album/5zM9uniBVZQHqlijpyhpMh"
       },
@@ -475,22 +459,18 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Sons Of",
-        "url": "https://open.spotify.com/album/5Zb3em703R0GO9k6LXh33a"
+        "name": "Forest Theory",
+        "url": "https://open.spotify.com/album/6tEb4MSz9C8l72Gk681cZ9"
       },
       "artists": [
         {
-          "name": "Sam Prekop",
-          "url": "https://open.spotify.com/artist/4Vtlz5IfA9y4EBwmp20wwk"
-        },
-        {
-          "name": "John McEntire",
-          "url": "https://open.spotify.com/artist/39xjP2biuKg7i0U6DwoRHg"
+          "name": "Ricky Bamboo",
+          "url": "https://open.spotify.com/artist/5NM4Yut39GINagUVOswMzD"
         }
       ],
-      "duration_ms": 471786,
-      "name": "A Ghost At Noon",
-      "url": "https://open.spotify.com/track/5o4IyOYeFXEQ8NZuKuPHOQ"
+      "duration_ms": 231648,
+      "name": "Universal Sound",
+      "url": "https://open.spotify.com/track/4CR6C67Fe6JqIqs8TvITf6"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -523,6 +503,26 @@
       "duration_ms": 101931,
       "name": "The Visit",
       "url": "https://open.spotify.com/track/7vxcfLlxX6Z9f7q6ZC63M9"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
+        "name": "Sons Of",
+        "url": "https://open.spotify.com/album/5Zb3em703R0GO9k6LXh33a"
+      },
+      "artists": [
+        {
+          "name": "Sam Prekop",
+          "url": "https://open.spotify.com/artist/4Vtlz5IfA9y4EBwmp20wwk"
+        },
+        {
+          "name": "John McEntire",
+          "url": "https://open.spotify.com/artist/39xjP2biuKg7i0U6DwoRHg"
+        }
+      ],
+      "duration_ms": 471786,
+      "name": "A Ghost At Noon",
+      "url": "https://open.spotify.com/track/5o4IyOYeFXEQ8NZuKuPHOQ"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -655,6 +655,22 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
+        "name": "As Fallen Leaves",
+        "url": "https://open.spotify.com/album/3j57qjUjjPTUhA0MGI1hE3"
+      },
+      "artists": [
+        {
+          "name": "Serge Geyzel",
+          "url": "https://open.spotify.com/artist/3cuKKSsrO12TKYfvBAKjiy"
+        }
+      ],
+      "duration_ms": 299558,
+      "name": "Don't Know What You Are Thinking",
+      "url": "https://open.spotify.com/track/6uYxN95ivhYSyNHQXwayCa"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
         "name": "drames rurals",
         "url": "https://open.spotify.com/album/3yC35q63Eg6ctGi3CXFUDD"
       },
@@ -683,22 +699,6 @@
       "duration_ms": 283200,
       "name": "l'empelt",
       "url": "https://open.spotify.com/track/19xIHqQ06u9gzxbbmeNvx4"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
-        "name": "As Fallen Leaves",
-        "url": "https://open.spotify.com/album/3j57qjUjjPTUhA0MGI1hE3"
-      },
-      "artists": [
-        {
-          "name": "Serge Geyzel",
-          "url": "https://open.spotify.com/artist/3cuKKSsrO12TKYfvBAKjiy"
-        }
-      ],
-      "duration_ms": 299558,
-      "name": "Don't Know What You Are Thinking",
-      "url": "https://open.spotify.com/track/6uYxN95ivhYSyNHQXwayCa"
     },
     {
       "added_at": "2026-11-06 06:00:11",
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Cruda",
-        "url": "https://open.spotify.com/album/2Ia0Ig2JkLx3NNpdxuICeH"
-      },
-      "artists": [
-        {
-          "name": "Siete Catorce",
-          "url": "https://open.spotify.com/artist/3MVzVLPSlOV0s6mGQ2YZHr"
-        }
-      ],
-      "duration_ms": 329596,
-      "name": "Cheve",
-      "url": "https://open.spotify.com/track/16f4s3WLYMbCtIVlyaqO89"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "Yesterday Faded (Edit)",
         "url": "https://open.spotify.com/album/2lBEcttfPvSH71VyBfIqSf"
       },
@@ -823,6 +807,22 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
+        "name": "Cruda",
+        "url": "https://open.spotify.com/album/2Ia0Ig2JkLx3NNpdxuICeH"
+      },
+      "artists": [
+        {
+          "name": "Siete Catorce",
+          "url": "https://open.spotify.com/artist/3MVzVLPSlOV0s6mGQ2YZHr"
+        }
+      ],
+      "duration_ms": 329596,
+      "name": "Cheve",
+      "url": "https://open.spotify.com/track/16f4s3WLYMbCtIVlyaqO89"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
         "name": "Fwd: Re: late (Ref.: karoshi)",
         "url": "https://open.spotify.com/album/73UuLb3FaidlmvkZLe8z2s"
       },
@@ -839,22 +839,6 @@
     {
       "added_at": "2026-11-06 06:00:11",
       "album": {
-        "name": "Ingenting Forblir",
-        "url": "https://open.spotify.com/album/1898t6IRJVcR5mxx3mfDuJ"
-      },
-      "artists": [
-        {
-          "name": "ROSA FAENSKAP",
-          "url": "https://open.spotify.com/artist/0VwAXdA6SAH89PAF4ZSFTX"
-        }
-      ],
-      "duration_ms": 277140,
-      "name": "La barna leve",
-      "url": "https://open.spotify.com/track/2DQQe15WZLelM2exoYLC1n"
-    },
-    {
-      "added_at": "2026-11-06 06:00:11",
-      "album": {
         "name": "Jump & Shuffle (Live at the Hardware Store)",
         "url": "https://open.spotify.com/album/1uqxjNEEo4BqGcohTJ1uKb"
       },
@@ -867,6 +851,22 @@
       "duration_ms": 202866,
       "name": "Jump & Shuffle - Live at the Hardware Store",
       "url": "https://open.spotify.com/track/2rL3vSTQbqpHnC5poWweIL"
+    },
+    {
+      "added_at": "2026-11-06 06:00:11",
+      "album": {
+        "name": "Ingenting Forblir",
+        "url": "https://open.spotify.com/album/1898t6IRJVcR5mxx3mfDuJ"
+      },
+      "artists": [
+        {
+          "name": "ROSA FAENSKAP",
+          "url": "https://open.spotify.com/artist/0VwAXdA6SAH89PAF4ZSFTX"
+        }
+      ],
+      "duration_ms": 277140,
+      "name": "La barna leve",
+      "url": "https://open.spotify.com/track/2DQQe15WZLelM2exoYLC1n"
     },
     {
       "added_at": "2026-11-06 06:00:11",

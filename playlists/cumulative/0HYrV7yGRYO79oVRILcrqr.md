@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,000 songs - 2 day 14 hr 22 min
+1,002 songs - 2 day 14 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -303,6 +303,7 @@
 | [Former Familiars](https://open.spotify.com/track/42nPI8i0ytjsI9s8qaBZ1Q) | [Nicolust](https://open.spotify.com/artist/0uZVCERmBAm9C9PWvbIwlb) | [Former Familiars](https://open.spotify.com/album/2oR5fZvdLWdJndK28PdXv4) | 4:21 | 2026-03-16 | 2026-04-21 |
 | [Frange](https://open.spotify.com/track/0GJiPCIUEyl5tqbjo53Qbk) | [Maldimarte](https://open.spotify.com/artist/1B7WanK5AVSJp64eXruATD) | [Frange](https://open.spotify.com/album/3n1xVpqvWtn31Ju321fY2U) | 3:23 | 2026-05-08 | 2026-05-26 |
 | [Free Way Out](https://open.spotify.com/track/7gSjuNcfiqLaUDYS5jEBPD) | [Voodoo Queen](https://open.spotify.com/artist/4TCJrwz91dvytiaX8RZhi6) | [Free Way Out](https://open.spotify.com/album/0KppBhyakdpAXmc9HAi6hM) | 4:11 | 2025-09-22 | 2025-12-17 |
+| [Freedom](https://open.spotify.com/track/6rXdisANh6iC5PLszIASBp) | [Flamingo](https://open.spotify.com/artist/7CpInRAQmB9pkakN7sorYL) | [HALF LIFE](https://open.spotify.com/album/4r5UVg8Xc6hYK83Z1LIFgu) | 3:04 | 2026-12-12 |  |
 | [FRESCO & SOLEADO](https://open.spotify.com/track/5o5zcdtReTum1l1qjWeS1S) | [Garage 21](https://open.spotify.com/artist/1vhJgSGrEaNhIEnFkBsu6j) | [FRESCO & SOLEADO](https://open.spotify.com/album/0Mx2NkaeSpuF9HCsocNagz) | 3:14 | 2026-12-01 |  |
 | [Fria Pero Quema](https://open.spotify.com/track/3QlVCOzSv1eMq99lhTxFP0) | [Mr Brey](https://open.spotify.com/artist/6oOAP9o5Hqmtzffr6OyQ9y) | [Fria Pero Quema](https://open.spotify.com/album/4NuiGgK6hMFLDeF6AraUM3) | 2:56 | 2026-09-03 | 2026-09-20 |
 | [Fuiste tú](https://open.spotify.com/track/4MDNiQSfuDW61sZZWybM45) | [Raúl Cabo](https://open.spotify.com/artist/5A0xF7wdd6jdeirVtqjvF2) | [Fuiste tú](https://open.spotify.com/album/4VD4xgeA2A4IyVc3zoHzun) | 3:23 | 2026-03-22 | 2026-04-21 |
@@ -509,6 +510,7 @@
 | [Make Love](https://open.spotify.com/track/3ijoP1G48nhRcBY2QB2y4o) | [CLARASCHEIN](https://open.spotify.com/artist/3G6VR0fzmyjvNSxZx6480w), [Vittorio Longobardi](https://open.spotify.com/artist/06qOVeNb3n8mq1UhbWG3TE) | [Make Love](https://open.spotify.com/album/0kJwIehJg21K07TgHVzCcS) | 2:37 | 2026-01-28 | 2026-03-18 |
 | [Maldito Antro](https://open.spotify.com/track/78KBfIKs7GKPRPv4j35xyX) | [Puerto Mariel](https://open.spotify.com/artist/4RYkqvK3dICXDfPhGaQa1C) | [Maldito Antro](https://open.spotify.com/album/0ehJgzhkbrUz1EBt13KaV4) | 3:31 | 2026-02-25 | 2026-03-18 |
 | [Mama im back again](https://open.spotify.com/track/35c0JZOp0565wa2265Boqk) | [J addy 360 degrees](https://open.spotify.com/artist/2U4dxYLYrPCJ0hwF7C6PyF) | [Mama im back again](https://open.spotify.com/album/5mVYSJmXZT894IYqBe2qeA) | 3:02 | 2026-09-30 | 2026-12-02 |
+| [Man's Hat](https://open.spotify.com/track/0ttIHSFLbOaKWhOB3Pt7DG) | [Novoid](https://open.spotify.com/artist/2UhsJCAlmZWoyULDHYCfXz) | [Man's Hat](https://open.spotify.com/album/6Kh2ermICrggi0VSm9mFQw) | 3:17 | 2026-12-12 |  |
 | [Mania](https://open.spotify.com/track/3Dv0QbRMjgZB7Rh9xmmv7F) | [GLIZZYMO GLEN](https://open.spotify.com/artist/1FZPYphRrS6eeXveD2pzGQ) | [Mania](https://open.spotify.com/album/1QZm3P0Hfr5rtx7bYA6JYs) | 2:09 | 2026-09-26 | 2026-12-02 |
 | [Marginal](https://open.spotify.com/track/4Nv0Bzom36kPiFXJt85HTT) | [Orecchio Sordo](https://open.spotify.com/artist/0f4qCSAE3bqGntDnL6gRyE) | [Marginal](https://open.spotify.com/album/28lICaZjyM3VNqjMVNHIB5) | 4:50 | 2025-09-29 | 2025-12-17 |
 | [Marijuana](https://open.spotify.com/track/5pDVvTglDQQl2L20O8aX8l) | [Plastic Madmen](https://open.spotify.com/artist/5VLgQK5WAN6jPdhgQ3y2sA) | [Marijuana](https://open.spotify.com/album/4kszJUeS7W1gR1LK3AHlnH) | 4:37 | 2025-11-26 | 2025-12-17 |

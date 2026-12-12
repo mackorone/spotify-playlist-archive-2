@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 158084,
+  "num_followers": 158105,
   "original_name": "This Is Bj\u00f6rk",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAADFFkjUmAT/kv1dTn/7egVe",
+  "snapshot_id": "axnrgAAAAADW4MWzuoJ9mf4pSCbVQr1v",
   "tracks": [
     {
       "added_at": null,
@@ -628,9 +628,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 218129,
-      "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
+      "duration_ms": 291798,
+      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
     },
     {
       "added_at": null,
@@ -696,9 +696,9 @@
           "url": "https://open.spotify.com/artist/53QgomaEfJ9WBDegxyzPYS"
         }
       ],
-      "duration_ms": 291798,
-      "name": "Cosmogony - Live at Harpa Hall, Reykjav\u00edk",
-      "url": "https://open.spotify.com/track/2YOBKsuI9BgY8muGQNP5rY"
+      "duration_ms": 218129,
+      "name": "Who Is It - Live at Harpa Hall, Reykjav\u00edk",
+      "url": "https://open.spotify.com/track/17SI7hS6Tm7hFdUBfN5HVI"
     },
     {
       "added_at": null,
@@ -735,8 +735,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Vulnicura",
-        "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
+        "name": "Pagan Poetry",
+        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
       },
       "artists": [
         {
@@ -744,9 +744,9 @@
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
         }
       ],
-      "duration_ms": 368688,
-      "name": "Lionsong",
-      "url": "https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL"
+      "duration_ms": 146200,
+      "name": "Batabid",
+      "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
     },
     {
       "added_at": null,
@@ -771,8 +771,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Pagan Poetry",
-        "url": "https://open.spotify.com/album/4t4iAqOiWQpjxiKDHb56eZ"
+        "name": "Vulnicura",
+        "url": "https://open.spotify.com/album/3OEeigyzeq8B1KexshYRwC"
       },
       "artists": [
         {
@@ -780,9 +780,9 @@
           "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
         }
       ],
-      "duration_ms": 146200,
-      "name": "Batabid",
-      "url": "https://open.spotify.com/track/4mMqCZWbXNqY3xkJfjta0g"
+      "duration_ms": 368688,
+      "name": "Lionsong",
+      "url": "https://open.spotify.com/track/4R6JvOtTKJ1WZURbedVknL"
     },
     {
       "added_at": null,

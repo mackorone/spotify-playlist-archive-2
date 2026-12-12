@@ -4,22 +4,22 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Sj9ssQzfHx.md) - [plain]
 
 > Take a step\-back and listen to Heat Check
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,265 likes - 50 songs - 2 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,370 likes - 50 songs - 2 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [TOUCHDOWN](https://open.spotify.com/track/19WYbZzxaTtvpaS3GjWuFK) | [Redh1ll](https://open.spotify.com/artist/0xHVMqj7pRA4XlQmmxjd6K) | [TOUCHDOWN](https://open.spotify.com/album/5pwtsmzSGI8y0Jf92tIWow) | 1:34 |
-| 2 | [Angel's Sonata](https://open.spotify.com/track/1A1vnTEVVHxkBmwMwAVaRq) | [Redh1ll](https://open.spotify.com/artist/0xHVMqj7pRA4XlQmmxjd6K) | [Angel's Sonata](https://open.spotify.com/album/1J149pV9KD67nEEuszRQMw) | 2:12 |
-| 3 | [Silent Hill](https://open.spotify.com/track/7DPj1RtMFQa36rmeD52Fn8) | [Redh1ll](https://open.spotify.com/artist/0xHVMqj7pRA4XlQmmxjd6K), [7XLUVSTARS](https://open.spotify.com/artist/5k6FvIenc0jQdYnBscki7d) | [Silent Hill](https://open.spotify.com/album/2dE9V97MOyx07kQfBFucaC) | 2:29 |
-| 4 | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN) | 4:20 |
-| 5 | [Be Mine](https://open.spotify.com/track/3dSZcr7SWwFdOmY0r3Ryih) | [Qendresa](https://open.spotify.com/artist/6FnMmUQSUGpOE3P9QePPqI) | [Midnight Request Line](https://open.spotify.com/album/6EjS2SQlbFfvqL0MGVNHbD) | 3:42 |
-| 6 | [How Low](https://open.spotify.com/track/5sAdGDBRAa9NXMQ3EywCUV) | [Kashcoming](https://open.spotify.com/artist/5yJLqKU6LRfzliSQIVnJMI) | [On A Low](https://open.spotify.com/album/185tl7AinKuV8ZhJdTjIOq) | 2:47 |
-| 7 | [Chanel \(feat\. Asake\)](https://open.spotify.com/track/63FCxzfWszSmmVT8ZSLBpu) | [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [NOMADINHO: 4TH PRIME](https://open.spotify.com/album/4S0TXxId60knMPsHNHgUt3) | 2:30 |
+| 1 | [Party With The Boys](https://open.spotify.com/track/6tNBKI8Bw6VQcraQ5x1Hcb) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:35 |
+| 2 | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb) | [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Burn This Shit Down \(from GTAVI: The Album\)](https://open.spotify.com/album/0jgRjaxbK29djrWFc8qcTN) | 4:20 |
+| 3 | [TOUCHDOWN](https://open.spotify.com/track/19WYbZzxaTtvpaS3GjWuFK) | [Redh1ll](https://open.spotify.com/artist/0xHVMqj7pRA4XlQmmxjd6K) | [TOUCHDOWN](https://open.spotify.com/album/5pwtsmzSGI8y0Jf92tIWow) | 1:34 |
+| 4 | [Be Mine](https://open.spotify.com/track/3dSZcr7SWwFdOmY0r3Ryih) | [Qendresa](https://open.spotify.com/artist/6FnMmUQSUGpOE3P9QePPqI) | [Midnight Request Line](https://open.spotify.com/album/6EjS2SQlbFfvqL0MGVNHbD) | 3:42 |
+| 5 | [How Low](https://open.spotify.com/track/5sAdGDBRAa9NXMQ3EywCUV) | [Kashcoming](https://open.spotify.com/artist/5yJLqKU6LRfzliSQIVnJMI) | [On A Low](https://open.spotify.com/album/185tl7AinKuV8ZhJdTjIOq) | 2:47 |
+| 6 | [Chanel \(feat\. Asake\)](https://open.spotify.com/track/63FCxzfWszSmmVT8ZSLBpu) | [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W), [Asake](https://open.spotify.com/artist/3a1tBryiczPAZpgoZN9Rzg) | [NOMADINHO: 4TH PRIME](https://open.spotify.com/album/4S0TXxId60knMPsHNHgUt3) | 2:30 |
+| 7 | [Angel's Sonata](https://open.spotify.com/track/1A1vnTEVVHxkBmwMwAVaRq) | [Redh1ll](https://open.spotify.com/artist/0xHVMqj7pRA4XlQmmxjd6K) | [Angel's Sonata](https://open.spotify.com/album/1J149pV9KD67nEEuszRQMw) | 2:12 |
 | 8 | [TUNDRA](https://open.spotify.com/track/4zvdL96UKRKyYUzVSg4wMR) | [Icez](https://open.spotify.com/artist/6UsvRinw7LvjwYypkmsYJ4) | [OSO CRUELER](https://open.spotify.com/album/4qsFxEmW3dOMGJd7JRP9wm) | 2:03 |
 | 9 | [HUNNITS](https://open.spotify.com/track/1DiDl1wWMIH9gNxc01ImYY) | [rexv2](https://open.spotify.com/artist/1zYtGI84oTXVPEuT39M1IC) | [Winners Circle](https://open.spotify.com/album/5vUSDrTKzuAmrW5fB8ZPy1) | 1:57 |
 | 10 | [Bye Bye](https://open.spotify.com/track/0ZxyI2Za4I4DfzimcWXeWQ) | [Izaya Tiji](https://open.spotify.com/artist/7mJfqlklKtA6sHkavWth09) | [Bye Bye](https://open.spotify.com/album/2ZtgXASUYD30EwNQQTwMWb) | 3:18 |
-| 11 | [ready or noT](https://open.spotify.com/track/02HhWWBrEkvyp2D8tXvmux) | [brakence](https://open.spotify.com/artist/4kqFrZkeqDfOIEqTWqbOOV) | [marroW](https://open.spotify.com/album/1XJET4J6WgkMkalolZojgR) | 4:02 |
-| 12 | [Party With The Boys](https://open.spotify.com/track/6tNBKI8Bw6VQcraQ5x1Hcb) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:35 |
+| 11 | [Silent Hill](https://open.spotify.com/track/7DPj1RtMFQa36rmeD52Fn8) | [Redh1ll](https://open.spotify.com/artist/0xHVMqj7pRA4XlQmmxjd6K), [7XLUVSTARS](https://open.spotify.com/artist/5k6FvIenc0jQdYnBscki7d) | [Silent Hill](https://open.spotify.com/album/2dE9V97MOyx07kQfBFucaC) | 2:29 |
+| 12 | [ready or noT](https://open.spotify.com/track/02HhWWBrEkvyp2D8tXvmux) | [brakence](https://open.spotify.com/artist/4kqFrZkeqDfOIEqTWqbOOV) | [marroW](https://open.spotify.com/album/1XJET4J6WgkMkalolZojgR) | 4:02 |
 | 13 | [Fast Asleep](https://open.spotify.com/track/4EMW9BdGJ8avDfuab1ostA) | [GIVĒON](https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP) | [Fast Asleep](https://open.spotify.com/album/3W4zbFnTRn0dUvkzm8HjLd) | 3:00 |
 | 14 | [Subliminals](https://open.spotify.com/track/2u3kLqyJuBpiKjeguKOskX) | [Pz'](https://open.spotify.com/artist/1lLUEzsrrtS8LRMtg5xTGT), [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [Subliminals](https://open.spotify.com/album/1DqLBriOvyyDpCSLE9jRWd) | 3:02 |
 | 15 | [after me](https://open.spotify.com/track/51jPGIcCWnKWAfktsSuMbM) | [Kankan](https://open.spotify.com/artist/7tFehEdzjjoeiwUExR89qs) | [\#\#B4W2G](https://open.spotify.com/album/6yP1RHK4nruSXTlQspwRrP) | 1:41 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0Sj9ssQzfHx.md) - [plain]
 | 49 | [Wish](https://open.spotify.com/track/4pACtAVffmWj3KHWb2MXvM) | [Cash Cobain](https://open.spotify.com/artist/2R0CFyeMDiRbfkhkIMbyl1) | [Wish](https://open.spotify.com/album/5pIYTTC1eZTlaOBIirQha6) | 2:45 |
 | 50 | [Trevon O'Ryan Echols](https://open.spotify.com/track/7wkqBIb3TzcrRNJEetu8rM) | [Nine Vicious](https://open.spotify.com/artist/6Rs7Ufqb4h0FTuVg6wlqOy) | [EMOTIONS](https://open.spotify.com/album/0JOapIHLzCzmqCAZf8OYy1) | 3:22 |
 
-Snapshot ID: `AAAAABk5LL1wq+ARfp9rlVRM0Ma9t8qf`
+Snapshot ID: `AAAAAPXghAduaET8STusHo/31W5/Xizr`

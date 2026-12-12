@@ -1,6 +1,6 @@
 {
   "description": "50% techno, 50% house \ud83c\udf51 Tech house operators, featuring Vintage Culture + Nariman",
-  "num_followers": 722589,
+  "num_followers": 722737,
   "original_name": "Tech House Operator",
   "owner": {
     "name": "Spotify",
@@ -468,16 +468,16 @@
       },
       "artists": [
         {
-          "name": "Tair Haim",
-          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
-        },
-        {
           "name": "Adam Ten",
           "url": "https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S"
         },
         {
           "name": "Kino Todo",
           "url": "https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol"
+        },
+        {
+          "name": "Tair Haim",
+          "url": "https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN"
         }
       ],
       "duration_ms": 225468,
@@ -911,7 +911,7 @@
     {
       "added_at": "2026-11-20 05:00:43",
       "album": {
-        "name": "Acid All Night / Superfreak",
+        "name": "Acid All Night/Superfreak",
         "url": "https://open.spotify.com/album/6xzbvEOCFrG8zHuDymnju4"
       },
       "artists": [

@@ -2,9 +2,9 @@
 
 ### [Swahili Love ](https://open.spotify.com/playlist/37i9dQZF1DX1YGbV4eeC1J)
 
-> What is your love language? Say it in Swahili\.  Cover: Nandy
+> What is your love language? Say it in Swahili\.  Cover: Yammi
 
-405 songs - 22 hr 34 min
+407 songs - 22 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Away](https://open.spotify.com/track/6l8LEBdIrPF57T4VZkQs3i) | [Marioo](https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Away](https://open.spotify.com/album/6yhc9dAFjeeyL5RLXDjQVW) | 3:40 | 2024-01-18 | 2024-11-22 |
 | [Bado](https://open.spotify.com/track/74buPdQW7Xy39ryorpOaWC) | [killy](https://open.spotify.com/artist/6YXrbHy6Fah1970m8C8BXK) | [Bado](https://open.spotify.com/album/2L9Ap65owutg0v7TKoOhIV) | 3:34 | 2024-02-01 | 2024-05-17 |
 | [Bailando](https://open.spotify.com/track/2SG4Yp9xZy7FnNneLm8buk) | [Platform](https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md) | [Bailando](https://open.spotify.com/album/36WhjtxwyBS4iBCnS91bKo) | 3:35 | 2025-05-16 | 2026-01-24 |
+| [Balaa](https://open.spotify.com/track/0SjZ0uDZmQ6GEN3ME0urgw) | [Chege](https://open.spotify.com/artist/09ePfLAl1VPyN0NGPiZdCB), [Yammi](https://open.spotify.com/artist/6yV5HfoLnS2Yn7qKtS2fIK) | [Balaa](https://open.spotify.com/album/3nPFj45oUhS2lnIj0RcZGD) | 3:30 | 2026-12-11 |  |
 | [BamBam](https://open.spotify.com/track/7qMekh8B1OLLtdVKMUi9Wc) | [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm), [Zuchu](https://open.spotify.com/artist/6LzSS8yBk2YQpAvQxzOu0M) | [Swahili Kid](https://open.spotify.com/album/5GnGRXPzXC6DuzDuUzKtxr) | 3:30 | 2024-03-14 | 2024-03-22 |
 | [Banana](https://open.spotify.com/track/2hCOa9I7qRTPTbt5bpZLhb) | [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm), [Jay Melody](https://open.spotify.com/artist/58JfjeSwt2vRDspRRp1b70) | [Banana](https://open.spotify.com/album/5ETj4zboxainPuaePMm592) | 2:53 | 2026-09-24 |  |
 | [Baridi](https://open.spotify.com/track/72xGE8uQLhCEtL0EujBlMY) | [Jay Melody](https://open.spotify.com/artist/58JfjeSwt2vRDspRRp1b70) | [Baridi](https://open.spotify.com/album/2w05Yz5dVlP41KH81ZGkDX) | 3:15 | 2024-01-11 | 2026-02-27 |
@@ -210,7 +211,7 @@
 | [Mwambieni](https://open.spotify.com/track/0RHpqRNqC51Jb3BFvRjhB9) | [Zuchu](https://open.spotify.com/artist/6LzSS8yBk2YQpAvQxzOu0M) | [Mwambieni](https://open.spotify.com/album/5KWJSzOB7rysi3VT90lTAJ) | 3:00 | 2022-05-26 | 2023-03-10 |
 | [My Babe](https://open.spotify.com/track/29qNcVV0QERBR5c6TSBEvv) | [Rayvanny](https://open.spotify.com/artist/7G9dCn1mqomAa0ucJoBm6J) | [Flowers III](https://open.spotify.com/album/4d2U5waYnl1NwFs0aQ5fhL) | 4:13 | 2023-05-11 | 2024-01-26 |
 | [My Baby](https://open.spotify.com/track/3m9WNPWRYShDu975I5dYtH) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod) | [My Baby](https://open.spotify.com/album/3hMzqCdDnvkt4yPpqzZ4NW) | 2:48 | 2023-02-03 | 2024-12-14 |
-| [My Baby](https://open.spotify.com/track/1XhVA2goJwKSfUYN8k8AoF) | [Phany Love](https://open.spotify.com/artist/1lmt7WTILm10srwXjf4F0M) | [My Baby](https://open.spotify.com/album/496cKX0aoovWWXdZlTdO9Q) | 2:43 | 2026-06-18 |  |
+| [My Baby](https://open.spotify.com/track/1XhVA2goJwKSfUYN8k8AoF) | [Phany Love](https://open.spotify.com/artist/1lmt7WTILm10srwXjf4F0M) | [My Baby](https://open.spotify.com/album/496cKX0aoovWWXdZlTdO9Q) | 2:43 | 2026-06-18 | 2026-12-12 |
 | [My Baby \(feat\. Chike\)](https://open.spotify.com/track/6bicSRBtEUReuqCpZQrsbi) | [Diamond Platnumz](https://open.spotify.com/artist/3cAisWS37sGCCtRgWfvrod), [Chike](https://open.spotify.com/artist/6zK1M4TcabpLQMNmmG2P0Q) | [My Baby \(feat\. Chike\)](https://open.spotify.com/album/6cZI2v0HjkvMZ2R12M14go) | 3:32 | 2024-03-14 | 2024-03-22 |
 | [My Boo](https://open.spotify.com/track/7MR6B14XLBuEt167xbdWB5) | [Bensoul](https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE), [Savara](https://open.spotify.com/artist/4FjLrdzDbqrP9E9FzERGap), [Fancy Fingers](https://open.spotify.com/artist/1xdz3e3xkRKYMS9TqgIbi5) | [The Lion of Sudah](https://open.spotify.com/album/4sx5OcEfV3O6BLmKF3FV1h) | 4:02 | 2023-04-20 | 2023-09-01 |
 | [My Chunun](https://open.spotify.com/track/037gbzOGoBdc1ghXlsuHev) | [GENIUSJINI X66](https://open.spotify.com/artist/2yw2or4Ekg7zdSDHtyGXhW), [Cliv](https://open.spotify.com/artist/0C07Qgst3VI7IdbyjYg8xL) | [My Chunun](https://open.spotify.com/album/6RYbxaMWtH59GPzIDzxAPy) | 3:49 | 2025-02-20 | 2025-11-07 |
@@ -338,7 +339,7 @@
 | [Siwezi](https://open.spotify.com/track/71dAnBhTrNKhsUfL7IJ8ht) | [RICH MAVOKO](https://open.spotify.com/artist/4aeCyyHNM1iZbxz48788cd) | [Siwezi](https://open.spotify.com/album/6kqYOHMLPw6yERhUiQ7QFP) | 2:33 | 2025-10-30 | 2026-04-17 |
 | [Somebody](https://open.spotify.com/track/3CFCxKoA91XYhTh452SAJj) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3), [Marioo](https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe) | [Somebody](https://open.spotify.com/album/6Lbkqp4MmahYVWmBq6LUWR) | 3:51 | 2026-08-06 |  |
 | [Somebody's Daughter](https://open.spotify.com/track/2Wx7nu8Bz9Aw5IvoRGXAuX) | [Ywaya Tajiri](https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE) | [Somebody's Daughter](https://open.spotify.com/album/4j7sVVrEg5X31to9IxWDIC) | 2:30 | 2026-10-16 |  |
-| [Subira](https://open.spotify.com/track/2utgOHRwphmYpiSP3CHN5p) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Subira](https://open.spotify.com/album/1v0fPa8B379OhGZg2dMW2D) | 4:05 | 2026-07-30 |  |
+| [Subira](https://open.spotify.com/track/2utgOHRwphmYpiSP3CHN5p) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Subira](https://open.spotify.com/album/1v0fPa8B379OhGZg2dMW2D) | 4:05 | 2026-07-30 | 2026-12-12 |
 | [SUGAR](https://open.spotify.com/track/46P7l0UD1ZvNj24PHMY4wB) | [Marioo](https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe) | [SUGAR](https://open.spotify.com/album/3t54foBHypQsPElET1ls6c) | 2:22 | 2026-05-28 |  |
 | [Sugar](https://open.spotify.com/track/7geOX315j041sZXu7B1Kpf) | [Nandy](https://open.spotify.com/artist/2YfO4GV7JrFSXyfEoa5id3) | [Sugar](https://open.spotify.com/album/0ala3wvsS9xR8wVcUyvfOh) | 3:25 | 2025-01-16 | 2026-06-12 |
 | [Sunina](https://open.spotify.com/track/5CBvhD0E4XClAsdpug6KWK) | [Otile Brown](https://open.spotify.com/artist/25txWhgJAzekbAaHuDzmwj) | [Sunina](https://open.spotify.com/album/5t77HSTbhdvM1n7KEh9urC) | 3:04 | 2023-06-08 | 2023-09-15 |
@@ -350,6 +351,7 @@
 | [Tamu](https://open.spotify.com/track/7bJA74cBQZ3Chx6MzZ5aoW) | [GENIUSJINI X66](https://open.spotify.com/artist/2yw2or4Ekg7zdSDHtyGXhW), [DJ Milva](https://open.spotify.com/artist/7JM5XqnpDyRcE4SbndcIDq) | [Tamu](https://open.spotify.com/album/7nKpi7fJXplk551KdOE213) | 3:29 | 2024-10-31 | 2025-01-31 |
 | [Tamu](https://open.spotify.com/track/0b4PfGB3CWfrE5DQZt6P9g) | [Mac Voice](https://open.spotify.com/artist/0gqdLMf9kqVNiUXaM5Dg1s), [Rayvanny](https://open.spotify.com/artist/7G9dCn1mqomAa0ucJoBm6J) | [My Voice](https://open.spotify.com/album/3rIFLWukhzKyepIqtohd28) | 3:36 | 2022-05-26 | 2023-06-16 |
 | [Tamu Chungu](https://open.spotify.com/track/5qBPJlncdq7swIjYcaBm2G) | [Vanillah](https://open.spotify.com/artist/2KFj5D3aDGmnAyHrvLegtI), [Alikiba](https://open.spotify.com/artist/2nGoKcLdXktxEXvMdTDsIT) | [Tamu Chungu](https://open.spotify.com/album/5hXDmk0ecC2SOXi1PFRh0e) | 3:37 | 2026-01-23 |  |
+| [Tena](https://open.spotify.com/track/6EUuuSXbWg7BSsciqvWb8G) | [Darassa](https://open.spotify.com/artist/34iDTihXiyRsnPa8dCF05a), [Marioo](https://open.spotify.com/artist/4ZTqTkO2kj1doQrbqQ5KEe), [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL) | [Tena](https://open.spotify.com/album/6pC8QP6fIGb0kQozpK6qKT) | 2:35 | 2026-12-11 |  |
 | [This Love](https://open.spotify.com/track/2qMwrsE1QFVCHlKGgs49Y0) | [Kusah](https://open.spotify.com/artist/260q55nLIeMDgpXiUJYTRK) | [This Love](https://open.spotify.com/album/5QBvP8LsJEAVTp4dohusx2) | 3:09 | 2023-12-22 | 2024-07-27 |
 | [Till I Die](https://open.spotify.com/track/5q5kRdpB5sNYXuvTbCZUZR) | [Mimi Mars](https://open.spotify.com/artist/0EvB9GVXaLmhGROh8ZIAKi) | [Till I Die](https://open.spotify.com/album/5gPQrFRHCI19mzvfzCJlYL) | 1:58 | 2024-04-04 | 2024-07-05 |
 | [Tina](https://open.spotify.com/track/2XgoqCgvCYzOZDw7HvSoxn) | [Masauti](https://open.spotify.com/artist/7IP0gLYelgi6FYU9mkzyAn) | [Tina](https://open.spotify.com/album/0PenAHs174BfKImPfisGti) | 3:06 | 2024-09-20 | 2025-01-17 |

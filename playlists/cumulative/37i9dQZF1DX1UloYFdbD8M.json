@@ -7603,6 +7603,24 @@
     },
     {
       "album": {
+        "name": "Nee Njaan",
+        "url": "https://open.spotify.com/album/49sottIuv9sRckjUJfa9Ly"
+      },
+      "artists": [
+        {
+          "name": "Niranj Suresh",
+          "url": "https://open.spotify.com/artist/29sPAq2xKxzxPXG6NEEfdV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181772,
+      "name": "Nee Njaan",
+      "url": "https://open.spotify.com/track/43L85kysTNTQEDmPAdMZ4B"
+    },
+    {
+      "album": {
         "name": "Nee Thanne",
         "url": "https://open.spotify.com/album/02isoYU4YjCm1SpBhuZq8J"
       },
@@ -12072,6 +12090,32 @@
       "duration_ms": 197720,
       "name": "Vaa Nee Vaa",
       "url": "https://open.spotify.com/track/4vQefItF5lcMJhRBjTmICk"
+    },
+    {
+      "album": {
+        "name": "Vaanaville",
+        "url": "https://open.spotify.com/album/1nenuAcmfQ73gNDHYQ7fX0"
+      },
+      "artists": [
+        {
+          "name": "Sradha Dinesh",
+          "url": "https://open.spotify.com/artist/2evUO8LYeZxp5rXfHsbucE"
+        },
+        {
+          "name": "M. Jayachandran",
+          "url": "https://open.spotify.com/artist/67ra8R8hw9NkDyBaJBS2j6"
+        },
+        {
+          "name": "Rafeeq Ahamed",
+          "url": "https://open.spotify.com/artist/0XeydqmCIhwtjgY4NA8821"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174461,
+      "name": "Vaanaville",
+      "url": "https://open.spotify.com/track/71PPfteAiTzbuRKC8BdLJs"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 
 > Khuphuka lapho… seku\-late! Cover: IZINGANE ZOMA
 
-[Spotify](https://open.spotify.com/user/spotify) - 271,665 likes - 100 songs - 7 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 271,741 likes - 100 songs - 7 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2xhOTSp6PjQ.md) - [plain]
 | 14 | [Pain](https://open.spotify.com/track/4fUNP6dtEkO408UPSy9a5I) | [Digital Maskandi](https://open.spotify.com/artist/65yZ3NmkReEd509wquNGJr), [JAIVA ZIMNIKE](https://open.spotify.com/artist/4ZlfxI1JT94psDrMWKiyxl), [Jesse Clegg](https://open.spotify.com/artist/4UDaVZj9eMOfZFEGrcrwqv) | [Pain](https://open.spotify.com/album/2A71SPMibbBEF8hg5rdsOD) | 3:55 |
 | 15 | [Limile Mpo \(feat\. Zanefa Ngidi\)](https://open.spotify.com/track/3YlNH2vcUZIF7to9ArHNvb) | [Bobomfanawepiki](https://open.spotify.com/artist/210gsQ0YmHauQyk6QrLr41), [Zanefa Ngidi](https://open.spotify.com/artist/481F0xNXjxlM6JwV3cwMqm) | [Limile Mpo \(feat\. Zanefa Ngidi\)](https://open.spotify.com/album/0B63U5wlSgPrVDeMQ3OTor) | 4:45 |
 | 16 | [Isesheli](https://open.spotify.com/track/2pekVGWhF5WqfqwLOOdqQ7) | [Mzukulu](https://open.spotify.com/artist/2cvAWNKeSNVAfSZqAQIIS3), [OmaThwala](https://open.spotify.com/artist/2ckRDcWI4kPdGiPZxEPJrx) | [Ubumina](https://open.spotify.com/album/21ed0N1On2ubTNR3cQTD5F) | 4:57 |
-| 17 | [UKUK'THANDA YEBO \(feat\. UMnotho & USDUH DLADLA\)](https://open.spotify.com/track/3uSZxqnUC2jcvdAgnZtiMu) | [MALIBONGWE](https://open.spotify.com/artist/17YfaoJ6a8qfUcYPvNg9jD), [UMnotho](https://open.spotify.com/artist/2h2oLC9oYSV4kYoAnHQHhd), [USduh Dladla](https://open.spotify.com/artist/4ByrLNabomBA9SoJKeA3Pr) | [NGIYABABA](https://open.spotify.com/album/2xgOJRD7jYdTIuOA067oKB) | 3:16 |
+| 17 | [UKUK'THANDA YEBO \(feat\. UMnotho & USduh Dladla\)](https://open.spotify.com/track/3uSZxqnUC2jcvdAgnZtiMu) | [MALIBONGWE](https://open.spotify.com/artist/17YfaoJ6a8qfUcYPvNg9jD), [UMnotho](https://open.spotify.com/artist/2h2oLC9oYSV4kYoAnHQHhd), [USduh Dladla](https://open.spotify.com/artist/4ByrLNabomBA9SoJKeA3Pr) | [NGIYABABA](https://open.spotify.com/album/2xgOJRD7jYdTIuOA067oKB) | 3:16 |
 | 18 | [Angisamfuni](https://open.spotify.com/track/6IPdNkZbW8HuIn3qYlWwS3) | [AMASINAMUVA AMASHA](https://open.spotify.com/artist/7iHW2UL99LBihXGg6iKfUV) | [Angisamfuni](https://open.spotify.com/album/2Cq73oPliCuA6lHbAQxIof) | 4:48 |
 | 19 | [Ngzomthatha](https://open.spotify.com/track/1fU3m1fWGQsKzm7tfDCjDs) | [JIKIJIKI](https://open.spotify.com/artist/4Bv7LRWfDAcI13VW6SNF94) | [Game On](https://open.spotify.com/album/2AfiWKREPtDThbX2XxAU5A) | 3:48 |
 | 20 | [AMABULAWO](https://open.spotify.com/track/47F1eJNUYIvzU3MwdWI7VS) | [Inkos'yamagcokama](https://open.spotify.com/artist/6wq5brCC7NSFUDJ8rL0fcF) | [TRUE COLOURS](https://open.spotify.com/album/7MVUr7a9jWPdH5EJJLGnJh) | 3:41 |

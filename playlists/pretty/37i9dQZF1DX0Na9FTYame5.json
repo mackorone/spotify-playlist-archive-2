@@ -1,12 +1,12 @@
 {
   "description": "Deutschrap f\u00fcr die emotions. Cover: Mucco",
-  "num_followers": 567850,
+  "num_followers": 567853,
   "original_name": "Rap in deep",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIeobYxC8vruLYA+ArJv5PKr1grs",
+  "snapshot_id": "AAAAAGoLFHJ3eT2+8h/q5xrPLSQ16cKX",
   "tracks": [
     {
       "added_at": "2026-12-03 23:00:39",
@@ -183,22 +183,6 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Ich w\u00fcnschte, es w\u00fcrd' mich k\u00fcmmern",
-        "url": "https://open.spotify.com/album/0N5tvHsq4LEOH7snMpeRbW"
-      },
-      "artists": [
-        {
-          "name": "Souly",
-          "url": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
-        }
-      ],
-      "duration_ms": 285925,
-      "name": "Schweden",
-      "url": "https://open.spotify.com/track/0xkmPYJQX9KDl4pTd7UvI5"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
         "name": "Toxische Frauen",
         "url": "https://open.spotify.com/album/7nThA7EyCuESobybgG7pdN"
       },
@@ -211,6 +195,22 @@
       "duration_ms": 171030,
       "name": "Toxische Frauen",
       "url": "https://open.spotify.com/track/4Ejy6IsMu6l33ONB0HzkDx"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "Ich w\u00fcnschte, es w\u00fcrd' mich k\u00fcmmern",
+        "url": "https://open.spotify.com/album/0N5tvHsq4LEOH7snMpeRbW"
+      },
+      "artists": [
+        {
+          "name": "Souly",
+          "url": "https://open.spotify.com/artist/1fImPZoBVjmYrBFzCHh0N3"
+        }
+      ],
+      "duration_ms": 285925,
+      "name": "Schweden",
+      "url": "https://open.spotify.com/track/0xkmPYJQX9KDl4pTd7UvI5"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -271,6 +271,26 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
+        "name": "Sch\u00f6n, dass du da warst",
+        "url": "https://open.spotify.com/album/2CvzWoK3kqqymwMHNL6A30"
+      },
+      "artists": [
+        {
+          "name": "Chapo102",
+          "url": "https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr"
+        },
+        {
+          "name": "102 Boyz",
+          "url": "https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR"
+        }
+      ],
+      "duration_ms": 167847,
+      "name": "Sch\u00f6n, dass du da warst",
+      "url": "https://open.spotify.com/track/4VeJoK6YHCecZTsJS1clMq"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
         "name": "Mein Song",
         "url": "https://open.spotify.com/album/7Ae3Yg5pLiQmrAMS9IQtvg"
       },
@@ -283,26 +303,6 @@
       "duration_ms": 137624,
       "name": "Mein Song",
       "url": "https://open.spotify.com/track/5nVTpAh53tpyXrrkmBoj0g"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
-        "name": "LOV",
-        "url": "https://open.spotify.com/album/3aOZ4sGXZapx6QYXauLOAr"
-      },
-      "artists": [
-        {
-          "name": "LACAZETTE",
-          "url": "https://open.spotify.com/artist/7rBed6Ya7Hwa2fXbh5btJE"
-        },
-        {
-          "name": "GWENDO",
-          "url": "https://open.spotify.com/artist/3jiUj8e5dI5ByS6v5Car7I"
-        }
-      ],
-      "duration_ms": 196000,
-      "name": "LOV",
-      "url": "https://open.spotify.com/track/3cjrqwPadzqCV7WgQ8oWep"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -327,22 +327,22 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Sch\u00f6n, dass du da warst",
-        "url": "https://open.spotify.com/album/2CvzWoK3kqqymwMHNL6A30"
+        "name": "LOV",
+        "url": "https://open.spotify.com/album/3aOZ4sGXZapx6QYXauLOAr"
       },
       "artists": [
         {
-          "name": "Chapo102",
-          "url": "https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr"
+          "name": "LACAZETTE",
+          "url": "https://open.spotify.com/artist/7rBed6Ya7Hwa2fXbh5btJE"
         },
         {
-          "name": "102 Boyz",
-          "url": "https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR"
+          "name": "GWENDO",
+          "url": "https://open.spotify.com/artist/3jiUj8e5dI5ByS6v5Car7I"
         }
       ],
-      "duration_ms": 167847,
-      "name": "Sch\u00f6n, dass du da warst",
-      "url": "https://open.spotify.com/track/4VeJoK6YHCecZTsJS1clMq"
+      "duration_ms": 196000,
+      "name": "LOV",
+      "url": "https://open.spotify.com/track/3cjrqwPadzqCV7WgQ8oWep"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -463,6 +463,22 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
+        "name": "Anderer Mann",
+        "url": "https://open.spotify.com/album/4gI2vFMDTWeR7awhqWIrMg"
+      },
+      "artists": [
+        {
+          "name": "Milano",
+          "url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm"
+        }
+      ],
+      "duration_ms": 135294,
+      "name": "Anderer Mann",
+      "url": "https://open.spotify.com/track/2aDAIq3vLuLFUUTOy1aZqY"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
         "name": "UNTERGRUND",
         "url": "https://open.spotify.com/album/5by8HvcFYfOzLC7mgFWxCO"
       },
@@ -483,18 +499,22 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Anderer Mann",
-        "url": "https://open.spotify.com/album/4gI2vFMDTWeR7awhqWIrMg"
+        "name": "Tilt !",
+        "url": "https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq"
       },
       "artists": [
         {
-          "name": "Milano",
-          "url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm"
+          "name": "Peter Fox",
+          "url": "https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI"
+        },
+        {
+          "name": "2nd Movement",
+          "url": "https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL"
         }
       ],
-      "duration_ms": 135294,
-      "name": "Anderer Mann",
-      "url": "https://open.spotify.com/track/2aDAIq3vLuLFUUTOy1aZqY"
+      "duration_ms": 199661,
+      "name": "Tilt !",
+      "url": "https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -515,6 +535,22 @@
       "duration_ms": 176492,
       "name": "Wunder",
       "url": "https://open.spotify.com/track/16f4ZN6XOfrIO8fJkm28HM"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "MELODIE",
+        "url": "https://open.spotify.com/album/7CC5pOmSKon1CiVqhrvpLQ"
+      },
+      "artists": [
+        {
+          "name": "Symba",
+          "url": "https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY"
+        }
+      ],
+      "duration_ms": 122903,
+      "name": "MELODIE",
+      "url": "https://open.spotify.com/track/7LK1wbwrB1nMR4BavYrBGQ"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -559,22 +595,6 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "MELODIE",
-        "url": "https://open.spotify.com/album/7CC5pOmSKon1CiVqhrvpLQ"
-      },
-      "artists": [
-        {
-          "name": "Symba",
-          "url": "https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY"
-        }
-      ],
-      "duration_ms": 122903,
-      "name": "MELODIE",
-      "url": "https://open.spotify.com/track/7LK1wbwrB1nMR4BavYrBGQ"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
         "name": "6 Kugeln",
         "url": "https://open.spotify.com/album/1oUIROs1hGFj45271O2h0T"
       },
@@ -587,22 +607,6 @@
       "duration_ms": 184877,
       "name": "6 Kugeln",
       "url": "https://open.spotify.com/track/7bFQISsrghalrVI3BbPXs2"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
-        "name": "Erinnerung",
-        "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
-      },
-      "artists": [
-        {
-          "name": "Dardan",
-          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
-        }
-      ],
-      "duration_ms": 184093,
-      "name": "Erinnerung",
-      "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -623,22 +627,18 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Tilt !",
-        "url": "https://open.spotify.com/album/23JX2gKkp8WFbAz3ZVtEoq"
+        "name": "Erinnerung",
+        "url": "https://open.spotify.com/album/6vsV5GUrK6qjQiLNQ3anfh"
       },
       "artists": [
         {
-          "name": "Peter Fox",
-          "url": "https://open.spotify.com/artist/6rqlONGmPuP2wJVSfliLBI"
-        },
-        {
-          "name": "2nd Movement",
-          "url": "https://open.spotify.com/artist/5DCgpyMu3ZltrfnFEvSqcL"
+          "name": "Dardan",
+          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
         }
       ],
-      "duration_ms": 199661,
-      "name": "Tilt !",
-      "url": "https://open.spotify.com/track/2MG43BjnZcOxPGmMq2W58C"
+      "duration_ms": 184093,
+      "name": "Erinnerung",
+      "url": "https://open.spotify.com/track/3ZytSzc7WgFeXLuGQjwuwr"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -655,6 +655,58 @@
       "duration_ms": 149061,
       "name": "Meine Welt",
       "url": "https://open.spotify.com/track/00m8Dz5zDd1joPYxkHGKEl"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "pass auf mein herz auf",
+        "url": "https://open.spotify.com/album/1Cyp8PDZmddPo100wHR09j"
+      },
+      "artists": [
+        {
+          "name": "Montez",
+          "url": "https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc"
+        }
+      ],
+      "duration_ms": 156143,
+      "name": "mit dir ist es anders",
+      "url": "https://open.spotify.com/track/5pYwlWa3wwKlTEyt4jvWvS"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "kein schlaf",
+        "url": "https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7"
+      },
+      "artists": [
+        {
+          "name": "BOJAN",
+          "url": "https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U"
+        },
+        {
+          "name": "Jamule",
+          "url": "https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN"
+        }
+      ],
+      "duration_ms": 153962,
+      "name": "kein schlaf",
+      "url": "https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "Lautlos",
+        "url": "https://open.spotify.com/album/1RufCOYft4nmhYXpYZQKmW"
+      },
+      "artists": [
+        {
+          "name": "Morpheuz",
+          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
+        }
+      ],
+      "duration_ms": 173000,
+      "name": "Lautlos",
+      "url": "https://open.spotify.com/track/2Y0jnnVN1KDg8On65Rw2Hk"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -683,54 +735,6 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "pass auf mein herz auf",
-        "url": "https://open.spotify.com/album/1Cyp8PDZmddPo100wHR09j"
-      },
-      "artists": [
-        {
-          "name": "Montez",
-          "url": "https://open.spotify.com/artist/5ZY4M2aGiTaZQEP6HfqeJc"
-        }
-      ],
-      "duration_ms": 156143,
-      "name": "mit dir ist es anders",
-      "url": "https://open.spotify.com/track/5pYwlWa3wwKlTEyt4jvWvS"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
-        "name": "Lautlos",
-        "url": "https://open.spotify.com/album/1RufCOYft4nmhYXpYZQKmW"
-      },
-      "artists": [
-        {
-          "name": "Morpheuz",
-          "url": "https://open.spotify.com/artist/6mFNhGWIA0SYoGMFXi2cgf"
-        }
-      ],
-      "duration_ms": 173000,
-      "name": "Lautlos",
-      "url": "https://open.spotify.com/track/2Y0jnnVN1KDg8On65Rw2Hk"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
-        "name": "Gift",
-        "url": "https://open.spotify.com/album/61jDWf2iogrNLVfIKVFbIP"
-      },
-      "artists": [
-        {
-          "name": "Dardan",
-          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
-        }
-      ],
-      "duration_ms": 167000,
-      "name": "Gift",
-      "url": "https://open.spotify.com/track/0hE2ICHThRdaBUJPRmjtdH"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
         "name": "Morgen",
         "url": "https://open.spotify.com/album/6QMDf5ey9ikjN7mabZb7ZY"
       },
@@ -747,38 +751,18 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Loser",
-        "url": "https://open.spotify.com/album/4q6XOYZLyDrLOexWA8wEWu"
+        "name": "Gift",
+        "url": "https://open.spotify.com/album/61jDWf2iogrNLVfIKVFbIP"
       },
       "artists": [
         {
-          "name": "Apache 207",
-          "url": "https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6"
+          "name": "Dardan",
+          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
         }
       ],
-      "duration_ms": 216201,
-      "name": "Loser",
-      "url": "https://open.spotify.com/track/5f3DCz8dOQdTLxzh8QQuvV"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
-        "name": "kein schlaf",
-        "url": "https://open.spotify.com/album/50B5EK0B2WfHZ7h0jVCGp7"
-      },
-      "artists": [
-        {
-          "name": "BOJAN",
-          "url": "https://open.spotify.com/artist/0oxWjDXa2iXcVB11n8RY3U"
-        },
-        {
-          "name": "Jamule",
-          "url": "https://open.spotify.com/artist/4sVieJlKgpZ2k9ESNS5IdN"
-        }
-      ],
-      "duration_ms": 153962,
-      "name": "kein schlaf",
-      "url": "https://open.spotify.com/track/0HVPRDJUIzB55GjvVzrwng"
+      "duration_ms": 167000,
+      "name": "Gift",
+      "url": "https://open.spotify.com/track/0hE2ICHThRdaBUJPRmjtdH"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -803,6 +787,22 @@
       "duration_ms": 164745,
       "name": "tempo",
       "url": "https://open.spotify.com/track/2sTXJinZQxl58tFCTYtEqa"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "Loser",
+        "url": "https://open.spotify.com/album/4q6XOYZLyDrLOexWA8wEWu"
+      },
+      "artists": [
+        {
+          "name": "Apache 207",
+          "url": "https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6"
+        }
+      ],
+      "duration_ms": 216201,
+      "name": "Loser",
+      "url": "https://open.spotify.com/track/5f3DCz8dOQdTLxzh8QQuvV"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -859,26 +859,6 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Proud",
-        "url": "https://open.spotify.com/album/0VFreRGO2Az7FnMXJqxaXt"
-      },
-      "artists": [
-        {
-          "name": "Dardan",
-          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
-        },
-        {
-          "name": "Starian",
-          "url": "https://open.spotify.com/artist/6RDpAm5XMUZqVZlBJ1UYQw"
-        }
-      ],
-      "duration_ms": 193413,
-      "name": "Proud",
-      "url": "https://open.spotify.com/track/7hfS6ygnmKp91mxXKIfblc"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
         "name": "Sera",
         "url": "https://open.spotify.com/album/2kWyLXF7bVqnbVGWGQBKha"
       },
@@ -919,6 +899,42 @@
       "duration_ms": 193906,
       "name": "Ich will",
       "url": "https://open.spotify.com/track/16HZAn6XX5XIzKMqcZYoIY"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "Proud",
+        "url": "https://open.spotify.com/album/0VFreRGO2Az7FnMXJqxaXt"
+      },
+      "artists": [
+        {
+          "name": "Dardan",
+          "url": "https://open.spotify.com/artist/3pjq2pDV9RR6VY55wBjVnp"
+        },
+        {
+          "name": "Starian",
+          "url": "https://open.spotify.com/artist/6RDpAm5XMUZqVZlBJ1UYQw"
+        }
+      ],
+      "duration_ms": 193413,
+      "name": "Proud",
+      "url": "https://open.spotify.com/track/7hfS6ygnmKp91mxXKIfblc"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "1995",
+        "url": "https://open.spotify.com/album/5BLwflc68gAR6cJG2tU6HK"
+      },
+      "artists": [
+        {
+          "name": "Samra",
+          "url": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
+        }
+      ],
+      "duration_ms": 166748,
+      "name": "1995",
+      "url": "https://open.spotify.com/track/4AdhQGPnOKrH0EJWXc2EEM"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -971,22 +987,6 @@
       "duration_ms": 213649,
       "name": "Kinder mit Kippen",
       "url": "https://open.spotify.com/track/5ZLf0LqfuH2CUe5smjNrB8"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
-        "name": "1995",
-        "url": "https://open.spotify.com/album/5BLwflc68gAR6cJG2tU6HK"
-      },
-      "artists": [
-        {
-          "name": "Samra",
-          "url": "https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0"
-        }
-      ],
-      "duration_ms": 166748,
-      "name": "1995",
-      "url": "https://open.spotify.com/track/4AdhQGPnOKrH0EJWXc2EEM"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -1079,18 +1079,18 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "21 Gramm",
-        "url": "https://open.spotify.com/album/0xRRqJIhWIU0WASStddsWK"
+        "name": "Alle Risse heilen",
+        "url": "https://open.spotify.com/album/6R9KVt9WZlG4GogbmYShTk"
       },
       "artists": [
         {
-          "name": "Apache 207",
-          "url": "https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6"
+          "name": "Olson",
+          "url": "https://open.spotify.com/artist/3JtuxOs4xRaE4r0S50WcSI"
         }
       ],
-      "duration_ms": 181778,
-      "name": "Ein Lied f\u00fcr dich",
-      "url": "https://open.spotify.com/track/3awCCyQfwNbQdf3lL5EL7C"
+      "duration_ms": 150640,
+      "name": "Alle Risse heilen",
+      "url": "https://open.spotify.com/track/3Q3Infgim4rgSUslJojSED"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -1115,18 +1115,18 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Alle Risse heilen",
-        "url": "https://open.spotify.com/album/6R9KVt9WZlG4GogbmYShTk"
+        "name": "21 Gramm",
+        "url": "https://open.spotify.com/album/0xRRqJIhWIU0WASStddsWK"
       },
       "artists": [
         {
-          "name": "Olson",
-          "url": "https://open.spotify.com/artist/3JtuxOs4xRaE4r0S50WcSI"
+          "name": "Apache 207",
+          "url": "https://open.spotify.com/artist/1qQLhymHXFPtP5U8KNKsm6"
         }
       ],
-      "duration_ms": 150640,
-      "name": "Alle Risse heilen",
-      "url": "https://open.spotify.com/track/3Q3Infgim4rgSUslJojSED"
+      "duration_ms": 181778,
+      "name": "Ein Lied f\u00fcr dich",
+      "url": "https://open.spotify.com/track/3awCCyQfwNbQdf3lL5EL7C"
     },
     {
       "added_at": "2026-12-03 23:00:39",
@@ -1407,22 +1407,6 @@
     {
       "added_at": "2026-12-03 23:00:39",
       "album": {
-        "name": "Bitte sei vorsichtig",
-        "url": "https://open.spotify.com/album/2kTU5wPrLFTHoVP7Q1zP0C"
-      },
-      "artists": [
-        {
-          "name": "Jassin",
-          "url": "https://open.spotify.com/artist/2hRKaY76bYHW5uCvHqbeMh"
-        }
-      ],
-      "duration_ms": 156786,
-      "name": "Bitte sei vorsichtig",
-      "url": "https://open.spotify.com/track/20B2I2t11yceg5v6CSdF2C"
-    },
-    {
-      "added_at": "2026-12-03 23:00:39",
-      "album": {
         "name": "Universum regelt",
         "url": "https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh"
       },
@@ -1435,6 +1419,22 @@
       "duration_ms": 147852,
       "name": "H\u00f6henangst",
       "url": "https://open.spotify.com/track/1esUHh1CO18DH1gZlrr4BO"
+    },
+    {
+      "added_at": "2026-12-03 23:00:39",
+      "album": {
+        "name": "Bitte sei vorsichtig",
+        "url": "https://open.spotify.com/album/2kTU5wPrLFTHoVP7Q1zP0C"
+      },
+      "artists": [
+        {
+          "name": "Jassin",
+          "url": "https://open.spotify.com/artist/2hRKaY76bYHW5uCvHqbeMh"
+        }
+      ],
+      "duration_ms": 156786,
+      "name": "Bitte sei vorsichtig",
+      "url": "https://open.spotify.com/track/20B2I2t11yceg5v6CSdF2C"
     },
     {
       "added_at": "2026-12-03 23:00:39",

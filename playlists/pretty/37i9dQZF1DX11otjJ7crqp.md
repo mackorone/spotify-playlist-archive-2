@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 
 > All this week's best new pop releases\. Cover: Hailey Picardi
 
-[Spotify](https://open.spotify.com/user/spotify) - 361,199 likes - 149 songs - 7 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 361,595 likes - 149 songs - 7 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX11otjJ7crqp.md) - [plain]
 | 10 | [Biggest Deal](https://open.spotify.com/track/1hy8zF9TgeKID4cqLP01j2) | [Ruby Plume](https://open.spotify.com/artist/1ng6C9TvJYFLHfyjBjRj84) | [Biggest Deal](https://open.spotify.com/album/0MXCfMkStRpQe74jJ4j1M5) | 3:43 |
 | 11 | [What A Life](https://open.spotify.com/track/5I7ZR8Nk04WGoDXEmeq68k) | [Aaron Rowe](https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke) | [What A Life](https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg) | 3:43 |
 | 12 | [LAST BREATH](https://open.spotify.com/track/0wszv49lTafwjHJmXSkNLF) | [Max Rickun](https://open.spotify.com/artist/5vYA9ABGrLzyBA0bk55VLl) | [LAST BREATH](https://open.spotify.com/album/711sfUnvJlkQssrSLrTnXh) | 3:31 |
-| 13 | [Eye on the Crown](https://open.spotify.com/track/6EVk2RKMxeGYyAAGnYBXJm) | [Abigail Barlow](https://open.spotify.com/artist/5rw6jWzcS6bQimR39VPBXu), [Barlow & Bear](https://open.spotify.com/artist/2JymsYVZ5c5prv9mOdPB3p), [Emily Bear](https://open.spotify.com/artist/0K1ilFOGrYhSKNZaDCYRvk), [To Die For Love](https://open.spotify.com/artist/6SBlBAOgwHSAaObqQ66N5u) | [Eye on the Crown](https://open.spotify.com/album/0u3xqpzgaiZWSV18xCkgVa) | 2:27 |
+| 13 | [Eye on the Crown](https://open.spotify.com/track/6EVk2RKMxeGYyAAGnYBXJm) | [Abigail Barlow](https://open.spotify.com/artist/5rw6jWzcS6bQimR39VPBXu), [Barlow & Bear](https://open.spotify.com/artist/2JymsYVZ5c5prv9mOdPB3p), [To Die For Love](https://open.spotify.com/artist/6SBlBAOgwHSAaObqQ66N5u) | [Eye on the Crown](https://open.spotify.com/album/0u3xqpzgaiZWSV18xCkgVa) | 2:27 |
 | 14 | [Empty Pages \(with Ingrid Michaelson\)](https://open.spotify.com/track/1L3oc2ztDicgd67I41XfKF) | [Ryan Nealon](https://open.spotify.com/artist/6eeu1cHi3LjiKnTxa7eJux), [Ingrid Michaelson](https://open.spotify.com/artist/2vm8GdHyrJh2O2MfbQFYG0) | [Empty Pages \(with Ingrid Michaelson\)](https://open.spotify.com/album/0A8UWOcxgb9h13evjbFqPU) | 2:47 |
 | 15 | [Monochrome](https://open.spotify.com/track/3XsSIaQMYMlTTBZKO3cO3d) | [Ella Red](https://open.spotify.com/artist/1hH4ajSTZKIBhwRymnZi5R) | [Monochrome](https://open.spotify.com/album/1eSRKqXL2sY3uv8dDDtoBk) | 3:08 |
 | 16 | [crushed](https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS) | [Freya Skye](https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn) | [crushed](https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN) | 3:07 |

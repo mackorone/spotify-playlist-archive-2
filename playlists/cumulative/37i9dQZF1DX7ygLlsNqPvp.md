@@ -2,9 +2,9 @@
 
 ### [Asakaa](https://open.spotify.com/playlist/37i9dQZF1DX7ygLlsNqPvp)
 
-> The most intense local drill music firing up the continent\. Cover:  O'Kenneth
+> The most intense local drill music firing up the continent\. Cover:  Kwesi Arthur
 
-322 songs - 15 hr 55 min
+323 songs - 16 hr 0 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -311,6 +311,7 @@
 | [We Outside](https://open.spotify.com/track/2dpRceExYaJlY1kiWJazgm) | [Thywill](https://open.spotify.com/artist/3HlsFrguj4THOUWbqGLbnV), [Kwaku DMC](https://open.spotify.com/artist/4gP93834jVbocef9R42gQz), [reggie](https://open.spotify.com/artist/08gM7TMuG3DTBmWUuH0w8T), [Braabenk](https://open.spotify.com/artist/0TUUFSxsiNUDliSybMOI7I), [Cityboy](https://open.spotify.com/artist/7nvcEfeWUdqDgE0SDvaULw), [Beeztrap KOTM](https://open.spotify.com/artist/39IXXExWT64CmkWwkO2ANn), [Jay Bahd](https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw), [Skyface SDW](https://open.spotify.com/artist/4R4KEZSjfEuuLyyqTiTVtG) | [We Outside](https://open.spotify.com/album/0bUBa3JTaOIJvjBWLbrzCT) | 3:45 | 2023-05-11 | 2023-06-10 |
 | [We Paid](https://open.spotify.com/track/0O3WLUlUFXFHaGBE95Phwo) | [Jay Bahd](https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw) | [We Paid](https://open.spotify.com/album/1mP5v4CE6UHQmNltPnhgA7) | 3:12 | 2024-03-08 | 2025-02-28 |
 | [Wiase Yɛ Spooky](https://open.spotify.com/track/4SUvMydkbVAjnaAhxzju1L) | [She Wyse](https://open.spotify.com/artist/03YynoWMMyKiLDbEVFBrrv), [Kwaku DMC](https://open.spotify.com/artist/4gP93834jVbocef9R42gQz) | [Wiase Yɛ Spooky](https://open.spotify.com/album/5rQBXQ7cMG6Lz9oeNiAwS7) | 2:37 | 2025-08-29 | 2025-09-05 |
+| [Wiggle](https://open.spotify.com/track/0kjtuRe35hZCDcjGXDQltE) | [Kwesi Arthur](https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY), [O'Kenneth](https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM), [reggie](https://open.spotify.com/artist/08gM7TMuG3DTBmWUuH0w8T), [Jay Bahd](https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw), [City Boy](https://open.spotify.com/artist/2ppps0iwSdww4cfepGnscr), [Dusha Billions](https://open.spotify.com/artist/0Dm3HTnQcnf1Vs9cFi2Uxl) | [DND](https://open.spotify.com/album/2iMUowFEppf5GFOMUMwpgz) | 5:36 | 2026-12-11 |  |
 | [Wish I Had a Girlfriend](https://open.spotify.com/track/7lONsH3aDoLHCBkAB3Pa4L) | [reggie](https://open.spotify.com/artist/08gM7TMuG3DTBmWUuH0w8T), [Lasmid](https://open.spotify.com/artist/3WDXKsCKcxJhvrvpdg5IGI), [Beeztrap KOTM](https://open.spotify.com/artist/39IXXExWT64CmkWwkO2ANn) | [Wish I Had a Girlfriend](https://open.spotify.com/album/5JwvAk323bdKjwnSNiAwJw) | 2:48 | 2026-04-20 |  |
 | [Wish Me Well](https://open.spotify.com/track/1ctQgHggWApZOZ9UBLFR4D) | [Kennyice](https://open.spotify.com/artist/36fj0UBiN4y4kx2H98ofdO), [Evado](https://open.spotify.com/artist/3Fxgn8HF9tsKFtHaOVBqIt) | [Wish Me Well](https://open.spotify.com/album/7uF5Wy6kAwg86624wzRpyt) | 4:14 | 2026-08-28 | 2026-09-11 |
 | [Work and Pray](https://open.spotify.com/track/02Avqgub3O1rSJvo6gEEDZ) | [Kwesi Thug](https://open.spotify.com/artist/24AKLKKuk7o6mGx9TRphbA), [Ypee](https://open.spotify.com/artist/73vIVPEHNYnSjvxwN5AX6P) | [Work and Pray](https://open.spotify.com/album/3ag1q2MYoYelIMTAEFpdVw) | 2:58 | 2026-12-11 |  |

@@ -3035,6 +3035,24 @@
     },
     {
       "album": {
+        "name": "Aurola",
+        "url": "https://open.spotify.com/album/5CQmUyGfDh3Y9b5vKoGlPC"
+      },
+      "artists": [
+        {
+          "name": "Luca Armone",
+          "url": "https://open.spotify.com/artist/10sVj1A1tQkzJ9VvQjaEF2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170805,
+      "name": "Aurola",
+      "url": "https://open.spotify.com/track/47bv1JBCJ3B57wfDGMxvNg"
+    },
+    {
+      "album": {
         "name": "Autumn Embrace",
         "url": "https://open.spotify.com/album/2DxBhqTHXlvOPiGGb4tB4k"
       },
@@ -10754,7 +10772,7 @@
       ],
       "date_added": "2025-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 201710,
       "name": "Heartfelt",
       "url": "https://open.spotify.com/track/69VCkEHbd1SCuSt2plx5Qz"
@@ -12772,6 +12790,24 @@
       "duration_ms": 232148,
       "name": "If I Knew You",
       "url": "https://open.spotify.com/track/5OClBgfVkx8S7S9xh8Gzkr"
+    },
+    {
+      "album": {
+        "name": "If Only Then",
+        "url": "https://open.spotify.com/album/217rJQOdmhUFVLwOih1sUf"
+      },
+      "artists": [
+        {
+          "name": "Bill Parker",
+          "url": "https://open.spotify.com/artist/58mMPpww20oJW8J0UZ3frj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207172,
+      "name": "If Only Then",
+      "url": "https://open.spotify.com/track/3l6xth1OauzDgDTxjHfJQi"
     },
     {
       "album": {
@@ -27129,6 +27165,24 @@
     },
     {
       "album": {
+        "name": "The bright side",
+        "url": "https://open.spotify.com/album/1IV7Am897RHN9UF3w2FnOR"
+      },
+      "artists": [
+        {
+          "name": "Halcyon Jazz Band",
+          "url": "https://open.spotify.com/artist/65v6vabYRS8eorJk8Heb6n"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179527,
+      "name": "The bright side",
+      "url": "https://open.spotify.com/track/6vX2QUPRcMB9zH5sCyFhfb"
+    },
+    {
+      "album": {
         "name": "The Cage",
         "url": "https://open.spotify.com/album/2N5dwzmK0uyhR9gTAFIZJk"
       },
@@ -30276,7 +30330,7 @@
       ],
       "date_added": "2025-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 261432,
       "name": "Velvet Corners",
       "url": "https://open.spotify.com/track/5TiaRaPZfvchcccYge8ldg"

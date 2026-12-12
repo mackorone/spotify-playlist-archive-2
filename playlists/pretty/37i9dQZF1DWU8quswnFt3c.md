@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 
 > Best EQUAL tracks from 2026 as determined by our editors\. Cover: ADÉLA
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,017,278 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,017,210 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWU8quswnFt3c.md) - [plain]
 | 20 | [Des mythos](https://open.spotify.com/track/2Gysuuhf0SEoIsEiRuLVcY) | [Theodora](https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2) | [Des mythos](https://open.spotify.com/album/1oEH5R9wEyBGUfutYhtv8I) | 2:57 |
 | 21 | [Lucky Again](https://open.spotify.com/track/2MdZ3S4bMOqBRPvY2hlGNZ) | [Lykke Li](https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in) | [The Afterparty](https://open.spotify.com/album/3eqH5aQKPKLKD1kFNBczwl) | 3:01 |
 | 22 | [Che fastidio!](https://open.spotify.com/track/1k3pzheXrbtHgvvOsQeMkU) | [Ditonellapiaga](https://open.spotify.com/artist/7HtzacrJpksCiS6qHypb8l) | [Che fastidio!](https://open.spotify.com/album/1sIUqfQsBmRIlSmhDnkB0u) | 3:14 |
-| 23 | [BH](https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [assumo os riscos](https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5) | 2:37 |
-| 24 | [linknb](https://open.spotify.com/track/1J3tjMAfIQFrSBHApTA3R4) | [Kelela](https://open.spotify.com/artist/1U0sIzpRtDkvu1hXXzxh60) | [new avatar](https://open.spotify.com/album/0t1I0Ic8IzTND3sesj9tDE) | 1:55 |
+| 23 | [linknb](https://open.spotify.com/track/1J3tjMAfIQFrSBHApTA3R4) | [Kelela](https://open.spotify.com/artist/1U0sIzpRtDkvu1hXXzxh60) | [new avatar](https://open.spotify.com/album/0t1I0Ic8IzTND3sesj9tDE) | 1:55 |
+| 24 | [BH](https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [assumo os riscos](https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5) | 2:37 |
 | 25 | [Pair of Dice](https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj) | [Sierra Ferrell](https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t) | [Pair of Dice](https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL) | 4:29 |
 | 26 | [Champagne](https://open.spotify.com/track/4sQRdcGkzlTL6zHGZH1RZt) | [Suzane](https://open.spotify.com/artist/00CTomLgA78xvwEwL0woWx) | [Millénium](https://open.spotify.com/album/2ouSVI0YALXE1GjD1pHoot) | 3:09 |
 | 27 | [Talk To Me, Zara](https://open.spotify.com/track/58bQU5JRk0sBMUMdRy7sjk) | [Robyn](https://open.spotify.com/artist/6UE7nl9mha6s8z0wFQFIZ2), [Zara Larsson](https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg) | [Talk To Me, Zara](https://open.spotify.com/album/5geHXgOaOjbB15V5Yx1bqM) | 3:13 |

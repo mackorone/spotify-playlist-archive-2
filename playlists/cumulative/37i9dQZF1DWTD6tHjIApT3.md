@@ -4,7 +4,7 @@
 
 > 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: Sagiri Sól
 
-3,962 songs - 10 day 11 hr 59 min
+3,963 songs - 10 day 12 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2927,6 +2927,7 @@
 | [プレミアム](https://open.spotify.com/track/1VjBjIurnw7b4N5QI5Td8x) | [路地](https://open.spotify.com/artist/3oG3nGNqpuRlrqBKdigaXv) | [わかりあえないことから](https://open.spotify.com/album/5K4clS7mfedD25a6w615VG) | 3:54 | 2024-08-06 | 2024-09-04 |
 | [プレロマンス](https://open.spotify.com/track/7zwBsjM35nm1k44paHHJym) | [eill](https://open.spotify.com/artist/3AiES4wyTOfJvNgqz9baDn), [☆Taku Takahashi](https://open.spotify.com/artist/13FGWDOwAoQyIBuZLtCjN9) | [プレロマンス](https://open.spotify.com/album/2CH1T0Or6qnBXy37xr8CnN) | 3:12 | 2022-08-23 | 2024-10-09 |
 | [プロポーズ](https://open.spotify.com/track/1qODHv6fuFFDtozc05hoN6) | [9Lana](https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ) | [プロポーズ](https://open.spotify.com/album/7jtMWkpwjDlUJPlcJib23P) | 3:54 | 2024-08-28 | 2024-12-04 |
+| [ヘイセイレトロ](https://open.spotify.com/track/34hV0rTfmcz8dA7q42HxK3) | [tuki.](https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o) | [ヘイセイレトロ](https://open.spotify.com/album/1KRUIQTo353JqdbP554Va1) | 3:53 | 2026-12-08 |  |
 | [ベラドンナ](https://open.spotify.com/track/0R6t2LvRIluy7YiYiRR8FH) | [Mitsuki Takahata](https://open.spotify.com/artist/6n21y1MVxkEBZnezjLGiXk) | [ベラドンナ](https://open.spotify.com/album/7qcdYJ6sU3xmxG8QiVVH2z) | 3:33 | 2026-10-14 | 2026-10-21 |
 | [ペルソナの記憶](https://open.spotify.com/track/3RxXuOv8Ek9ugFFRxxNc5J) | [Aimyon](https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6) | [瞳へ落ちるよレコード](https://open.spotify.com/album/7yqN9LY6txINrErO79WNge) | 3:20 | 2022-08-18 | 2022-08-20 |
 | [ペーパードライバー](https://open.spotify.com/track/6YpYRWZCGjdhxKM1txkfmK) | [Aco Kawai](https://open.spotify.com/artist/10xDsE7RRrKil5bVXk2hsJ) | [ペーパードライバー](https://open.spotify.com/album/1xJSe3DIBkewet7dXPSV19) | 2:59 | 2022-10-25 | 2022-12-21 |
@@ -3547,7 +3548,7 @@
 | [未来島](https://open.spotify.com/track/0QZXP7ZS064QBr1ZgHUblt) | [Mori Calliope](https://open.spotify.com/artist/1PhE6rv0146ZTQosoPDjk8) | [未来島](https://open.spotify.com/album/4OmrYp8Zr0rsgXN6J4Rcej) | 3:21 | 2023-07-18 | 2023-10-11 |
 | [本日、柚子湯](https://open.spotify.com/track/3PfzkGBV1M6EmM1vuToobP) | [heimrecord](https://open.spotify.com/artist/2JgVdTFw8AOfFAQEmb4NYC) | [Gururi](https://open.spotify.com/album/5YtIShhocfNONhr3n06HsD) | 4:32 | 2025-11-18 | 2025-11-26 |
 | [来世はどうせ](https://open.spotify.com/track/4TSwjM55mVyZQ4Cwhi3F8v) | [金子みゆ](https://open.spotify.com/artist/0Iab9IqgQQIZab2HPPQuc1) | [来世はどうせ](https://open.spotify.com/album/0ElIOZL0L423BuXmBnlfVz) | 3:12 | 2026-02-11 | 2026-04-24 |
-| [東京](https://open.spotify.com/track/6Tn7NuAV0n4oFoyyoHv6EG) | [ふみの](https://open.spotify.com/artist/5aCs1cmbReUSJ4K9SuOYCx) | [東京](https://open.spotify.com/album/22uUjNDqFYV6lcBH5JPyE0) | 4:36 | 2026-07-28 |  |
+| [東京](https://open.spotify.com/track/6Tn7NuAV0n4oFoyyoHv6EG) | [ふみの](https://open.spotify.com/artist/5aCs1cmbReUSJ4K9SuOYCx) | [東京](https://open.spotify.com/album/22uUjNDqFYV6lcBH5JPyE0) | 4:36 | 2026-07-28 | 2026-12-12 |
 | [東京](https://open.spotify.com/track/0nvWJDcGMkPjVMNWPy0izH) | [中津マオ](https://open.spotify.com/artist/1C6xYZoXgvrFCZbUW2UkpO) | [room](https://open.spotify.com/album/3lEQEf7atjrdMwpFI14e0g) | 4:51 | 2022-09-13 | 2022-09-21 |
 | [東京Longing](https://open.spotify.com/track/2C2soCcOq3MHkhbdqh3vHR) | [krage](https://open.spotify.com/artist/35jRIUtWCUITFLfjhYwkFx) | [東京Longing](https://open.spotify.com/album/02cldtQCAmMVNjFhUhlW9A) | 2:55 | 2023-04-18 | 2023-04-26 |
 | [東京の夜](https://open.spotify.com/track/78NozSBr0IBcXBWnYwbIPN) | [asmi](https://open.spotify.com/artist/3UY1KK0iXeC0mpaK0ltFza) | [東京の夜](https://open.spotify.com/album/2KuwfPB9Q0qA5YPktDyu04) | 3:39 | 2025-06-17 | 2025-07-16 |

@@ -49413,6 +49413,24 @@
     },
     {
       "album": {
+        "name": "Crazy",
+        "url": "https://open.spotify.com/album/2H3Efn6rgUyq10UxEoYc6t"
+      },
+      "artists": [
+        {
+          "name": "Sofie & The New Relics",
+          "url": "https://open.spotify.com/artist/0hUXCETC2TfWxUCr4zkgyT"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 252440,
+      "name": "Crazy",
+      "url": "https://open.spotify.com/track/3X3BEBwWVagZ6pPH0H78S0"
+    },
+    {
+      "album": {
         "name": "Crazy 'Bout Her",
         "url": "https://open.spotify.com/album/66HsMcXW2mnmnltxXBZC2q"
       },
@@ -137116,10 +137134,28 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 256271,
       "name": "Life\u2019ll Find a Way",
       "url": "https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm"
+    },
+    {
+      "album": {
+        "name": "Life\u2019ll Find a Way",
+        "url": "https://open.spotify.com/album/3tPYt5DXXaMexotW33Y23n"
+      },
+      "artists": [
+        {
+          "name": "Colin Lynch",
+          "url": "https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 256271,
+      "name": "Life\u2019ll Find a Way",
+      "url": "https://open.spotify.com/track/5efaqsDebkN6nfXzK28HRj"
     },
     {
       "album": {

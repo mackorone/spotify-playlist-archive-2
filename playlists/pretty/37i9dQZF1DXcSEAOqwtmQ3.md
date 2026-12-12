@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 
 > The songs soundtracking the best years
 
-[Spotify](https://open.spotify.com/user/spotify) - 89,060 likes - 50 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 89,137 likes - 50 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,18 +36,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcSEAOqwtmQ3.md) - [plain]
 | 26 | [Joromi](https://open.spotify.com/track/6NvUNJefj3U5ANRwFBCQXE) | [Simi](https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0) | [Simisola](https://open.spotify.com/album/4FFft6oVCqgbcIaD9CxZiR) | 3:55 |
 | 27 | [Bolanle](https://open.spotify.com/track/7gSlSNvxiHC9HrKKbgKzYd) | [IVD](https://open.spotify.com/artist/5hZ6eJ8DdyM7no1KDrfe8m), [Zlatan](https://open.spotify.com/artist/4mSWNal2Ixxf1zrXSTLoep) | [Bolanle](https://open.spotify.com/album/4hLok7Z2jx1zBCVIy35LiL) | 2:53 |
 | 28 | [Chemistry](https://open.spotify.com/track/2oMerdOdPAEpv67uVjtTUJ) | [Falz](https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl), [Simi](https://open.spotify.com/artist/4Ns55iOSe1Im2WU2e1Eym0) | [Chemistry](https://open.spotify.com/album/7fIrtqz9L6ilRL6vXuKR0D) | 3:48 |
-| 29 | [Motigbana](https://open.spotify.com/track/6AYPyB4mgQIGeU0Xab4ONQ) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Motigbana](https://open.spotify.com/album/7yXxe2Zkyf2E3sMDEVaDK6) | 3:57 |
-| 30 | [Problem](https://open.spotify.com/track/1x9iAQOjMEHWZX7UeqiyWV) | [Reekado Banks](https://open.spotify.com/artist/3bxZkzk0PLHcetO9o4oxXn) | [SPOTLIGHT](https://open.spotify.com/album/1HvZC18RODcUSqng5Q9KJ9) | 3:05 |
+| 29 | [Problem](https://open.spotify.com/track/1x9iAQOjMEHWZX7UeqiyWV) | [Reekado Banks](https://open.spotify.com/artist/3bxZkzk0PLHcetO9o4oxXn) | [SPOTLIGHT](https://open.spotify.com/album/1HvZC18RODcUSqng5Q9KJ9) | 3:05 |
+| 30 | [Motigbana](https://open.spotify.com/track/6AYPyB4mgQIGeU0Xab4ONQ) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Motigbana](https://open.spotify.com/album/7yXxe2Zkyf2E3sMDEVaDK6) | 3:57 |
 | 31 | [Fela In Versace](https://open.spotify.com/track/4VmIqdbPsBUMAxCf2nnLD3) | [AKA](https://open.spotify.com/artist/1QIghPIrXQQ22G1yNtAKFX) | [Touch My Blood](https://open.spotify.com/album/1cCpD6ImDJDP1nrsZVhV7O) | 5:28 |
 | 32 | [Ohema \(feat\. Mr Eazi\)](https://open.spotify.com/track/2x09oCozS8uk8PHZwPInNH) | [SPINALL](https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP), [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [TEN](https://open.spotify.com/album/4FiD8U5S4AEIUS1fev5cKT) | 3:26 |
 | 33 | [Ello Baby](https://open.spotify.com/track/5zN3hyqfKLYMZ0VGnBvahT) | [Tiwa Savage](https://open.spotify.com/artist/1hNaHKp2Za5YdOAG0WnRbc), [Kizz Daniel](https://open.spotify.com/artist/1X6cBGnXpEpN7CmflLKmLV), [Young John](https://open.spotify.com/artist/0qfFZU0MyOgRZyZL39YVGF) | [Ello Baby](https://open.spotify.com/album/4ReAUEHOS4yJSnTjiYQdyf) | 2:46 |
-| 34 | [Science Student](https://open.spotify.com/track/3nlHlYHEvLxkwCiiqbjCKI) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Science Student](https://open.spotify.com/album/79XGlgrg9qYDI4Rm7O3Hn8) | 3:23 |
-| 35 | [MAD](https://open.spotify.com/track/6mGUY6CaFbnK9a6YxV5lpJ) | [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ), [WurlD](https://open.spotify.com/artist/5x2vmU3Hj2Y66luW7c7vIn) | [MAD](https://open.spotify.com/album/0zlsKxFVoZdXOJKtfx6Qwa) | 3:58 |
+| 34 | [MAD](https://open.spotify.com/track/6mGUY6CaFbnK9a6YxV5lpJ) | [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ), [WurlD](https://open.spotify.com/artist/5x2vmU3Hj2Y66luW7c7vIn) | [MAD](https://open.spotify.com/album/0zlsKxFVoZdXOJKtfx6Qwa) | 3:58 |
+| 35 | [Science Student](https://open.spotify.com/track/3nlHlYHEvLxkwCiiqbjCKI) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Science Student](https://open.spotify.com/album/79XGlgrg9qYDI4Rm7O3Hn8) | 3:23 |
 | 36 | [Coolest Kid in Africa \(feat\. Nasty C\)](https://open.spotify.com/track/6A7oGoKJDwL0l0FBwREQJP) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Nasty C](https://open.spotify.com/artist/2gzWmhOZhDN6gXL49JW9qj) | [Son of Mercy \- EP](https://open.spotify.com/album/33te65RWNpXJCwL2cFDRTP) | 3:48 |
 | 37 | [Money](https://open.spotify.com/track/6kiPKAH8bHNiHAkIsxYcnZ) | [Adekunle Gold](https://open.spotify.com/artist/2IK173RXLiCSQ8fhDlAb3s) | [About 30](https://open.spotify.com/album/3ssy7tJKSX4ohRxWvfqsJo) | 3:05 |
 | 38 | [Sample You](https://open.spotify.com/track/5QADSCCiRaRlDFyJc53Ay8) | [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW) | [Sample You](https://open.spotify.com/album/2Ex8kmPlBCTu8HelDgIsfe) | 3:33 |
-| 39 | [Totori](https://open.spotify.com/track/1yTWPSRe64KqojEYHRjxnc) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Id Cabasa](https://open.spotify.com/artist/3UEwKs997VRicCpjEYTprR) | [Totori](https://open.spotify.com/album/36VLr78k31cN2mq0bFBrFP) | 3:24 |
-| 40 | [Good Morning Riddim](https://open.spotify.com/track/3H2yJkmKQXfjOtIKlPm300) | [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ) | [Sinym \(Sarz Is Not Your Mate\)](https://open.spotify.com/album/3ZPMvMpc49XwdxVMZZsjRy) | 3:35 |
+| 39 | [Good Morning Riddim](https://open.spotify.com/track/3H2yJkmKQXfjOtIKlPm300) | [Sarz](https://open.spotify.com/artist/408vMm7y1227ASq7GmWygZ) | [Sinym \(Sarz Is Not Your Mate\)](https://open.spotify.com/album/3ZPMvMpc49XwdxVMZZsjRy) | 3:35 |
+| 40 | [Totori](https://open.spotify.com/track/1yTWPSRe64KqojEYHRjxnc) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp), [Id Cabasa](https://open.spotify.com/artist/3UEwKs997VRicCpjEYTprR) | [Totori](https://open.spotify.com/album/36VLr78k31cN2mq0bFBrFP) | 3:24 |
 | 41 | [Otedola](https://open.spotify.com/track/1hQyklmtL6RqaxAN19UkFL) | [Dice Ailes](https://open.spotify.com/artist/6k96FH3t0HYJRLaMi3TNXa) | [Money Symphony](https://open.spotify.com/album/6Y09q1ChXcorX4V97153QS) | 3:05 |
 | 42 | [Bend Down Pause](https://open.spotify.com/track/4GlmmPb6uYFxw92xDRzdvL) | [Runtown](https://open.spotify.com/artist/6mMtnxEQkYoY5FfJIQ9Rhb), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [Soundgod Fest Vol.1](https://open.spotify.com/album/6m2ccnWsYoPtpVHgeSx249) | 3:17 |
 | 43 | [Available](https://open.spotify.com/track/5m6aJAmW3ZJ50eK0Gg0HgL) | [Patoranking](https://open.spotify.com/artist/2hKQc001G7ggs3ZyxMdkGq) | [Available](https://open.spotify.com/album/52Av15Tg6Sx7Ye0Rn20ONE) | 3:34 |

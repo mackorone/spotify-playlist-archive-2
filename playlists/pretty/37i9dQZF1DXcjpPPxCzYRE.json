@@ -1,12 +1,12 @@
 {
   "description": "M\u00fasica tranquila para evadirse.",
-  "num_followers": 449273,
+  "num_followers": 449295,
   "original_name": "Relax en casa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPrHrFTxsoRAdACX/k+/WJp/Z3ha",
+  "snapshot_id": "AAAAAIrP1A7ny5cbymg0CBYnzjje5QmV",
   "tracks": [
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1271,22 +1271,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Antes de Caer",
-        "url": "https://open.spotify.com/album/0j7RecAyv3RRg1QZeLiT1r"
-      },
-      "artists": [
-        {
-          "name": "Lucyid",
-          "url": "https://open.spotify.com/artist/1wxjc06h0Wj2VYeJAgjRsU"
-        }
-      ],
-      "duration_ms": 187870,
-      "name": "Nostradamus",
-      "url": "https://open.spotify.com/track/1lL3eqUOJr0LQ79IMRrT4v"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Hold Your Head Up High",
         "url": "https://open.spotify.com/album/1utqu0XGDOsrDL4TWXhf8J"
       },
@@ -1351,6 +1335,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "Antes de Caer",
+        "url": "https://open.spotify.com/album/0j7RecAyv3RRg1QZeLiT1r"
+      },
+      "artists": [
+        {
+          "name": "Lucyid",
+          "url": "https://open.spotify.com/artist/1wxjc06h0Wj2VYeJAgjRsU"
+        }
+      ],
+      "duration_ms": 187870,
+      "name": "Nostradamus",
+      "url": "https://open.spotify.com/track/1lL3eqUOJr0LQ79IMRrT4v"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Endlings",
         "url": "https://open.spotify.com/album/5v6P6f9bt9tBOUXzuMoVEC"
       },
@@ -1399,22 +1399,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "ni bien ni mal",
-        "url": "https://open.spotify.com/album/7LELxHSO8uIZ5VxmpiyMvg"
+        "name": "Camila",
+        "url": "https://open.spotify.com/album/2tQFs7w7GqTfGFS8uT1Ev8"
       },
       "artists": [
         {
-          "name": "Gozzo",
-          "url": "https://open.spotify.com/artist/6HDR2lQmTURDW8wfd7Gbz4"
-        },
-        {
-          "name": "JNull",
-          "url": "https://open.spotify.com/artist/6n4XUJWTCbESSDDmeomYDn"
+          "name": "Teo Planell",
+          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
         }
       ],
-      "duration_ms": 146086,
-      "name": "ni bien ni mal",
-      "url": "https://open.spotify.com/track/3fDKcU0kqpomv2sD6yyIef"
+      "duration_ms": 123375,
+      "name": "Camila",
+      "url": "https://open.spotify.com/track/2C4GuNW7SzpQth4I17xUgY"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1439,22 +1435,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Camila",
-        "url": "https://open.spotify.com/album/2tQFs7w7GqTfGFS8uT1Ev8"
-      },
-      "artists": [
-        {
-          "name": "Teo Planell",
-          "url": "https://open.spotify.com/artist/3Mhaefda5u1LJlRWdJgqz4"
-        }
-      ],
-      "duration_ms": 123375,
-      "name": "Camila",
-      "url": "https://open.spotify.com/track/2C4GuNW7SzpQth4I17xUgY"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "mai adeu",
         "url": "https://open.spotify.com/album/584S9p8PaecDYYRpbP6uZY"
       },
@@ -1475,6 +1455,26 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "ni bien ni mal",
+        "url": "https://open.spotify.com/album/7LELxHSO8uIZ5VxmpiyMvg"
+      },
+      "artists": [
+        {
+          "name": "Gozzo",
+          "url": "https://open.spotify.com/artist/6HDR2lQmTURDW8wfd7Gbz4"
+        },
+        {
+          "name": "JNull",
+          "url": "https://open.spotify.com/artist/6n4XUJWTCbESSDDmeomYDn"
+        }
+      ],
+      "duration_ms": 146086,
+      "name": "ni bien ni mal",
+      "url": "https://open.spotify.com/track/3fDKcU0kqpomv2sD6yyIef"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "El silencio de las 4",
         "url": "https://open.spotify.com/album/2zgi1EjerU31CEvrbqwbk1"
       },
@@ -1487,6 +1487,26 @@
       "duration_ms": 173684,
       "name": "El silencio de las 4",
       "url": "https://open.spotify.com/track/5NZYEqdjELe1GuPT2IlSgT"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "dondenoquedanada",
+        "url": "https://open.spotify.com/album/5TSnTnimnT52TXVheC8rgn"
+      },
+      "artists": [
+        {
+          "name": "Lua Lacruz",
+          "url": "https://open.spotify.com/artist/6UwX82C61vmictoQeSRozK"
+        },
+        {
+          "name": "Abrildefresa",
+          "url": "https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk"
+        }
+      ],
+      "duration_ms": 213226,
+      "name": "dondenoquedanada",
+      "url": "https://open.spotify.com/track/4RqlSyTxXJUHLbHGrAVynk"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1523,26 +1543,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "dondenoquedanada",
-        "url": "https://open.spotify.com/album/5TSnTnimnT52TXVheC8rgn"
-      },
-      "artists": [
-        {
-          "name": "Lua Lacruz",
-          "url": "https://open.spotify.com/artist/6UwX82C61vmictoQeSRozK"
-        },
-        {
-          "name": "Abrildefresa",
-          "url": "https://open.spotify.com/artist/1LcrE5dBGGhQpJszNw75xk"
-        }
-      ],
-      "duration_ms": 213226,
-      "name": "dondenoquedanada",
-      "url": "https://open.spotify.com/track/4RqlSyTxXJUHLbHGrAVynk"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Te perd\u00ed",
         "url": "https://open.spotify.com/album/7fqTQxT1emn8Dgz8R1dVwG"
       },
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "surub\u00ed",
-        "url": "https://open.spotify.com/album/3RYRZMMe98SfBYzYvJN1eq"
-      },
-      "artists": [
-        {
-          "name": "Daniel Boudzali",
-          "url": "https://open.spotify.com/artist/4eaFfMoSIsblL3UN33ucQq"
-        }
-      ],
-      "duration_ms": 161680,
-      "name": "surub\u00ed",
-      "url": "https://open.spotify.com/track/5U4P3PbG2SUazQgoEneybe"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "La Chica del Norte",
         "url": "https://open.spotify.com/album/5AJzvTY9oumtaFOR36pxdd"
       },
@@ -1607,18 +1591,18 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "201 - Directo en Casa Grito",
-        "url": "https://open.spotify.com/album/1cXNOx12JrvNBNczLLq4Y0"
+        "name": "surub\u00ed",
+        "url": "https://open.spotify.com/album/3RYRZMMe98SfBYzYvJN1eq"
       },
       "artists": [
         {
-          "name": "Repion",
-          "url": "https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24"
+          "name": "Daniel Boudzali",
+          "url": "https://open.spotify.com/artist/4eaFfMoSIsblL3UN33ucQq"
         }
       ],
-      "duration_ms": 236494,
-      "name": "Cerrar los ojos - Directo en Casa Grito",
-      "url": "https://open.spotify.com/track/6ieYVrQHg9GCobjcCVE021"
+      "duration_ms": 161680,
+      "name": "surub\u00ed",
+      "url": "https://open.spotify.com/track/5U4P3PbG2SUazQgoEneybe"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1643,6 +1627,22 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
+        "name": "201 - Directo en Casa Grito",
+        "url": "https://open.spotify.com/album/1cXNOx12JrvNBNczLLq4Y0"
+      },
+      "artists": [
+        {
+          "name": "Repion",
+          "url": "https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24"
+        }
+      ],
+      "duration_ms": 236494,
+      "name": "Cerrar los ojos - Directo en Casa Grito",
+      "url": "https://open.spotify.com/track/6ieYVrQHg9GCobjcCVE021"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
         "name": "Pladur",
         "url": "https://open.spotify.com/album/26IiZG99hRsi2Ut7jexoNm"
       },
@@ -1655,6 +1655,22 @@
       "duration_ms": 162750,
       "name": "Pladur",
       "url": "https://open.spotify.com/track/4NZwZYP1ZLdyenCTO7UFsI"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Consid\u00e9rame",
+        "url": "https://open.spotify.com/album/1lJgGaY7TGhn8eEJ1ofH5E"
+      },
+      "artists": [
+        {
+          "name": "Roy Borland",
+          "url": "https://open.spotify.com/artist/5Vr2AKX7BHkLTslxmuSMF7"
+        }
+      ],
+      "duration_ms": 154500,
+      "name": "Consid\u00e9rame",
+      "url": "https://open.spotify.com/track/4twnCu8bEEX5Z0zmtnBFwm"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1675,22 +1691,6 @@
       "duration_ms": 195524,
       "name": "Oasis",
       "url": "https://open.spotify.com/track/3uCaj0MSjd7Z90xCQ0jalj"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "Consid\u00e9rame",
-        "url": "https://open.spotify.com/album/1lJgGaY7TGhn8eEJ1ofH5E"
-      },
-      "artists": [
-        {
-          "name": "Roy Borland",
-          "url": "https://open.spotify.com/artist/5Vr2AKX7BHkLTslxmuSMF7"
-        }
-      ],
-      "duration_ms": 154500,
-      "name": "Consid\u00e9rame",
-      "url": "https://open.spotify.com/track/4twnCu8bEEX5Z0zmtnBFwm"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1743,22 +1743,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Kevin",
-        "url": "https://open.spotify.com/album/3EOPENikNPh26ZofamfSTT"
-      },
-      "artists": [
-        {
-          "name": "Ferran Palau",
-          "url": "https://open.spotify.com/artist/7h0Xj4rDQMndEq2JsZZVzM"
-        }
-      ],
-      "duration_ms": 203003,
-      "name": "Kevin",
-      "url": "https://open.spotify.com/track/1CWVTz4v0IHU3mPouSuZKZ"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "C\u00edrculo de Luz / Un Hogar Acogedor",
         "url": "https://open.spotify.com/album/2EdM84zZvTBx6UoOZTV3qD"
       },
@@ -1771,6 +1755,22 @@
       "duration_ms": 162774,
       "name": "C\u00edrculo de Luz / Un Hogar Acogedor",
       "url": "https://open.spotify.com/track/0eQHNYQuheNBqIZ2i9qMuP"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Kevin",
+        "url": "https://open.spotify.com/album/3EOPENikNPh26ZofamfSTT"
+      },
+      "artists": [
+        {
+          "name": "Ferran Palau",
+          "url": "https://open.spotify.com/artist/7h0Xj4rDQMndEq2JsZZVzM"
+        }
+      ],
+      "duration_ms": 203003,
+      "name": "Kevin",
+      "url": "https://open.spotify.com/track/1CWVTz4v0IHU3mPouSuZKZ"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1791,22 +1791,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "Happiness Anytime: Part 2",
-        "url": "https://open.spotify.com/album/7dn6XRgEhJV7DRnupARxs9"
-      },
-      "artists": [
-        {
-          "name": "Leon Bridges",
-          "url": "https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x"
-        }
-      ],
-      "duration_ms": 158331,
-      "name": "Happiness Anytime",
-      "url": "https://open.spotify.com/track/06CdB50OBa7Y3MjNLmX63q"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "Algo Fugaz",
         "url": "https://open.spotify.com/album/08Oh3egGg0Rx2Ayu6OTtWe"
       },
@@ -1823,6 +1807,22 @@
       "duration_ms": 137101,
       "name": "Algo Fugaz",
       "url": "https://open.spotify.com/track/3Ht8aYtgpiAHqpKCzX5G12"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "Happiness Anytime: Part 2",
+        "url": "https://open.spotify.com/album/7dn6XRgEhJV7DRnupARxs9"
+      },
+      "artists": [
+        {
+          "name": "Leon Bridges",
+          "url": "https://open.spotify.com/artist/3qnGvpP8Yth1AqSBMqON5x"
+        }
+      ],
+      "duration_ms": 158331,
+      "name": "Happiness Anytime",
+      "url": "https://open.spotify.com/track/06CdB50OBa7Y3MjNLmX63q"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -1963,22 +1963,6 @@
     {
       "added_at": "2026-12-03 23:01:51",
       "album": {
-        "name": "La Luna",
-        "url": "https://open.spotify.com/album/2bkUl9ScRn7YCxBAkZqLnc"
-      },
-      "artists": [
-        {
-          "name": "Tristicis",
-          "url": "https://open.spotify.com/artist/3ZEgN3zPoACzAarGKxjla9"
-        }
-      ],
-      "duration_ms": 159250,
-      "name": "La Luna",
-      "url": "https://open.spotify.com/track/5NSpRip4DDLC2i76NEAmSS"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
         "name": "El Noi de la Mare",
         "url": "https://open.spotify.com/album/1GyYr7au04PcBI5x3FgLtG"
       },
@@ -1995,6 +1979,38 @@
       "duration_ms": 243020,
       "name": "El Noi de la Mare",
       "url": "https://open.spotify.com/track/66g8zLOa9PaF5bXQ6ubktQ"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "La Luna",
+        "url": "https://open.spotify.com/album/2bkUl9ScRn7YCxBAkZqLnc"
+      },
+      "artists": [
+        {
+          "name": "Tristicis",
+          "url": "https://open.spotify.com/artist/3ZEgN3zPoACzAarGKxjla9"
+        }
+      ],
+      "duration_ms": 159250,
+      "name": "La Luna",
+      "url": "https://open.spotify.com/track/5NSpRip4DDLC2i76NEAmSS"
+    },
+    {
+      "added_at": "2026-12-03 23:01:51",
+      "album": {
+        "name": "The Skinny Horse",
+        "url": "https://open.spotify.com/album/6DZl3IA9JokRKbzGz4gzG0"
+      },
+      "artists": [
+        {
+          "name": "Adam Guerrero",
+          "url": "https://open.spotify.com/artist/3GJmCYBp0vJTVDDi5Vd9wn"
+        }
+      ],
+      "duration_ms": 106353,
+      "name": "The Skinny Horse",
+      "url": "https://open.spotify.com/track/5kx4SgkrPuXauaiFetQMSh"
     },
     {
       "added_at": "2026-12-03 23:01:51",
@@ -2027,22 +2043,6 @@
       "duration_ms": 270421,
       "name": "AQU\u00cd CERCA DE TI",
       "url": "https://open.spotify.com/track/49XlozRIyT0oWxIzRrI0aD"
-    },
-    {
-      "added_at": "2026-12-03 23:01:51",
-      "album": {
-        "name": "The Skinny Horse",
-        "url": "https://open.spotify.com/album/6DZl3IA9JokRKbzGz4gzG0"
-      },
-      "artists": [
-        {
-          "name": "Adam Guerrero",
-          "url": "https://open.spotify.com/artist/3GJmCYBp0vJTVDDi5Vd9wn"
-        }
-      ],
-      "duration_ms": 106353,
-      "name": "The Skinny Horse",
-      "url": "https://open.spotify.com/track/5kx4SgkrPuXauaiFetQMSh"
     },
     {
       "added_at": "2026-12-03 23:01:51",

@@ -2,7 +2,7 @@
 
 ### [Sanremo 2027](https://open.spotify.com/playlist/37i9dQZF1DWVQfeA9N7Q0g)
 
-> Settimana Santa loading ⏳💐
+> I nomi di quest'anno sono fuori e non ci resta altro che aspettare la Settimana Santa 🙂‍↕️💐
 
 91 songs - 4 hr 56 min
 

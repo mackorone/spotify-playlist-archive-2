@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSujWHEEwoTJ.md) - [plain]
 
 > rolitas chilas para chirotear y pegar un bailadón con Grupo Laberinto.
 
-[Spotify](https://open.spotify.com/user/spotify) - 117,374 likes - 80 songs - 4 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 117,404 likes - 80 songs - 4 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Coqueta](https://open.spotify.com/track/0uJ9FdfzAowJaZfIHvMycc) | [Grupo Laberinto](https://open.spotify.com/artist/24z2EWgF5nVUKnbJHd9ku2) | [Coqueta](https://open.spotify.com/album/0efXCUj77m5ZsBxJhSaXWV) | 2:36 |
-| 2 | [El Rock Del Sapo](https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:02 |
+| 2 | [El Rock del Sapo](https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:02 |
 | 3 | [Bombon](https://open.spotify.com/track/3zD6xoQSbC0ILyy4cR4Bgw) | [Grupo La Kaña](https://open.spotify.com/artist/5HKItBjlIq7386wdY2gd9s) | [Bombon](https://open.spotify.com/album/5nAxq1JvXu0FqrbJoEW09R) | 2:47 |
 | 4 | [Para no verte más](https://open.spotify.com/track/4tXu0v34Yo7tBbUIFaExch) | [Su Majestad La Brissa](https://open.spotify.com/artist/7a3iMWZsFMqrVItxwFVo5L), [Adriel Favela](https://open.spotify.com/artist/0PrhwIWbqYFYyY2ZrkIWgI) | [Para no verte más](https://open.spotify.com/album/3SmOhI7jMLRNHF5XDmHwot) | 2:38 |
 | 5 | [La Ingenua](https://open.spotify.com/track/5ZNfU0B1FbXHxNCC2X7b10) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:04 |

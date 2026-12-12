@@ -1,6 +1,6 @@
 {
   "description": "Real nasty house \ud83d\udd25\ud83d\udd25 featuring VENGA",
-  "num_followers": 1309482,
+  "num_followers": 1309478,
   "original_name": "Nasty Bits",
   "owner": {
     "name": "Spotify",
@@ -360,7 +360,7 @@
           "url": "https://open.spotify.com/artist/1Zz5UxfKSSqc6hpa3xJPCw"
         }
       ],
-      "duration_ms": 187245,
+      "duration_ms": 180702,
       "name": "Tipsy",
       "url": "https://open.spotify.com/track/7b6SQ8RHaZChOxvdowgHpx"
     },
@@ -1003,22 +1003,22 @@
     {
       "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Deeper Underground",
-        "url": "https://open.spotify.com/album/7FAxa5LoYrhF0WG900qKVO"
+        "name": "Better Place",
+        "url": "https://open.spotify.com/album/3B2VzWQGV32CbRitgZo4lq"
       },
       "artists": [
         {
-          "name": "Jamiroquai",
-          "url": "https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid"
+          "name": "Twin Diplomacy",
+          "url": "https://open.spotify.com/artist/5rweLVovWSRNfeuVvzPcCq"
         },
         {
-          "name": "Don Diablo",
-          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
+          "name": "Jack August",
+          "url": "https://open.spotify.com/artist/2qAHim7arWxVIhri5JpBry"
         }
       ],
-      "duration_ms": 190476,
-      "name": "Deeper Underground",
-      "url": "https://open.spotify.com/track/4wfrI5vr5YpNY23VTcoXJS"
+      "duration_ms": 200353,
+      "name": "Better Place",
+      "url": "https://open.spotify.com/track/7klsdxLeKIkIE9RG49mDpD"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1043,6 +1043,26 @@
     {
       "added_at": "2026-01-09 16:39:37",
       "album": {
+        "name": "Deeper Underground",
+        "url": "https://open.spotify.com/album/7FAxa5LoYrhF0WG900qKVO"
+      },
+      "artists": [
+        {
+          "name": "Jamiroquai",
+          "url": "https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid"
+        },
+        {
+          "name": "Don Diablo",
+          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
+        }
+      ],
+      "duration_ms": 190476,
+      "name": "Deeper Underground",
+      "url": "https://open.spotify.com/track/4wfrI5vr5YpNY23VTcoXJS"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
         "name": "LA NOCHE",
         "url": "https://open.spotify.com/album/3iBDg8qZiUWJy0kiZHI3Cv"
       },
@@ -1063,26 +1083,6 @@
       "duration_ms": 212244,
       "name": "LA NOCHE",
       "url": "https://open.spotify.com/track/5vu69csqeUJheoQWPd2MoM"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Better Place",
-        "url": "https://open.spotify.com/album/3B2VzWQGV32CbRitgZo4lq"
-      },
-      "artists": [
-        {
-          "name": "Twin Diplomacy",
-          "url": "https://open.spotify.com/artist/5rweLVovWSRNfeuVvzPcCq"
-        },
-        {
-          "name": "Jack August",
-          "url": "https://open.spotify.com/artist/2qAHim7arWxVIhri5JpBry"
-        }
-      ],
-      "duration_ms": 200353,
-      "name": "Better Place",
-      "url": "https://open.spotify.com/track/7klsdxLeKIkIE9RG49mDpD"
     },
     {
       "added_at": "2026-09-18 04:02:27",
@@ -1255,22 +1255,6 @@
     {
       "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Louis V",
-        "url": "https://open.spotify.com/album/0Uivh5n2bxgzgqoqPkY0B1"
-      },
-      "artists": [
-        {
-          "name": "Chapter & Verse",
-          "url": "https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t"
-        }
-      ],
-      "duration_ms": 194687,
-      "name": "Louis V",
-      "url": "https://open.spotify.com/track/3FLfgXWxlpvBJY46PbKIud"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
         "name": "4U",
         "url": "https://open.spotify.com/album/5p6wULtzOrjrTlMUtrDnVr"
       },
@@ -1291,6 +1275,38 @@
       "duration_ms": 180703,
       "name": "4U",
       "url": "https://open.spotify.com/track/00GvqqIkMdHaxChyhZf9Nx"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Louis V",
+        "url": "https://open.spotify.com/album/0Uivh5n2bxgzgqoqPkY0B1"
+      },
+      "artists": [
+        {
+          "name": "Chapter & Verse",
+          "url": "https://open.spotify.com/artist/5yPVuutf3WAXUt1VqDaN1t"
+        }
+      ],
+      "duration_ms": 194687,
+      "name": "Louis V",
+      "url": "https://open.spotify.com/track/3FLfgXWxlpvBJY46PbKIud"
+    },
+    {
+      "added_at": "2026-04-24 04:01:50",
+      "album": {
+        "name": "Caramel",
+        "url": "https://open.spotify.com/album/0EhasB8Djp57AFFS3khQL5"
+      },
+      "artists": [
+        {
+          "name": "Austin Ashtin",
+          "url": "https://open.spotify.com/artist/5K3fRKSyzi4u7vEwgubeA3"
+        }
+      ],
+      "duration_ms": 190153,
+      "name": "Caramel",
+      "url": "https://open.spotify.com/track/117jjc0cq3aoUHXkK8wwzp"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1317,6 +1333,22 @@
       "url": "https://open.spotify.com/track/0bqk4OO4XN7nqW44PTMbdB"
     },
     {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "At The Disco",
+        "url": "https://open.spotify.com/album/5w3BNfdlLz339pUpattTTl"
+      },
+      "artists": [
+        {
+          "name": "Twin Diplomacy",
+          "url": "https://open.spotify.com/artist/5rweLVovWSRNfeuVvzPcCq"
+        }
+      ],
+      "duration_ms": 165146,
+      "name": "At The Disco",
+      "url": "https://open.spotify.com/track/2PLAhK85fxXzy64KoIKQqg"
+    },
+    {
       "added_at": "2026-10-30 04:00:32",
       "album": {
         "name": "Off Your Mind (feat. Last Lights)",
@@ -1341,22 +1373,6 @@
       "url": "https://open.spotify.com/track/35TcttWngjTFpUCO2VuTWX"
     },
     {
-      "added_at": "2026-04-24 04:01:50",
-      "album": {
-        "name": "Caramel",
-        "url": "https://open.spotify.com/album/0EhasB8Djp57AFFS3khQL5"
-      },
-      "artists": [
-        {
-          "name": "Austin Ashtin",
-          "url": "https://open.spotify.com/artist/5K3fRKSyzi4u7vEwgubeA3"
-        }
-      ],
-      "duration_ms": 190153,
-      "name": "Caramel",
-      "url": "https://open.spotify.com/track/117jjc0cq3aoUHXkK8wwzp"
-    },
-    {
       "added_at": "2026-08-28 04:01:56",
       "album": {
         "name": "Plain Jane",
@@ -1375,22 +1391,6 @@
       "duration_ms": 179074,
       "name": "Plain Jane",
       "url": "https://open.spotify.com/track/6qHO2D1ZEvpSiHNnfclRAa"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "At The Disco",
-        "url": "https://open.spotify.com/album/5w3BNfdlLz339pUpattTTl"
-      },
-      "artists": [
-        {
-          "name": "Twin Diplomacy",
-          "url": "https://open.spotify.com/artist/5rweLVovWSRNfeuVvzPcCq"
-        }
-      ],
-      "duration_ms": 165146,
-      "name": "At The Disco",
-      "url": "https://open.spotify.com/track/2PLAhK85fxXzy64KoIKQqg"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1437,22 +1437,6 @@
       "url": "https://open.spotify.com/track/0PBQS0GycsYJ4yJJRjAIXU"
     },
     {
-      "added_at": "2026-09-11 04:01:44",
-      "album": {
-        "name": "BADDIE",
-        "url": "https://open.spotify.com/album/0g1RE8cvHgGNfeOHxXGe2D"
-      },
-      "artists": [
-        {
-          "name": "Matt Faulk",
-          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
-        }
-      ],
-      "duration_ms": 190170,
-      "name": "BADDIE",
-      "url": "https://open.spotify.com/track/5aCfSFFmhyaKASq13OPlaA"
-    },
-    {
       "added_at": "2026-01-09 16:39:37",
       "album": {
         "name": "TWINKLE",
@@ -1495,6 +1479,22 @@
       "duration_ms": 152288,
       "name": "Searching",
       "url": "https://open.spotify.com/track/5NWRdre3LrjUqu219gGspZ"
+    },
+    {
+      "added_at": "2026-09-11 04:01:44",
+      "album": {
+        "name": "BADDIE",
+        "url": "https://open.spotify.com/album/0g1RE8cvHgGNfeOHxXGe2D"
+      },
+      "artists": [
+        {
+          "name": "Matt Faulk",
+          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
+        }
+      ],
+      "duration_ms": 190170,
+      "name": "BADDIE",
+      "url": "https://open.spotify.com/track/5aCfSFFmhyaKASq13OPlaA"
     },
     {
       "added_at": "2026-09-11 04:01:44",
@@ -1653,30 +1653,6 @@
       "url": "https://open.spotify.com/track/1M7Sq0l10P9H4aJ7vaqorv"
     },
     {
-      "added_at": "2026-11-13 05:01:00",
-      "album": {
-        "name": "Why You Call",
-        "url": "https://open.spotify.com/album/6dgZGdSomi8n0YCX4CSPzt"
-      },
-      "artists": [
-        {
-          "name": "N2N",
-          "url": "https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5"
-        },
-        {
-          "name": "Taylr Renee",
-          "url": "https://open.spotify.com/artist/27feHJH3VKyk8FgOndiWU8"
-        },
-        {
-          "name": "Rob Marion",
-          "url": "https://open.spotify.com/artist/2B1oIKQTFQn04kCW6chegm"
-        }
-      ],
-      "duration_ms": 169687,
-      "name": "Why You Call",
-      "url": "https://open.spotify.com/track/4Wxi3LCqhnGeyJfNq3Kk2f"
-    },
-    {
       "added_at": "2026-03-06 05:00:10",
       "album": {
         "name": "Rich & Handsome",
@@ -1703,6 +1679,30 @@
       "duration_ms": 147692,
       "name": "Rich & Handsome",
       "url": "https://open.spotify.com/track/1oeljccOyFQGPOY8gaVnnH"
+    },
+    {
+      "added_at": "2026-11-13 05:01:00",
+      "album": {
+        "name": "Why You Call",
+        "url": "https://open.spotify.com/album/6dgZGdSomi8n0YCX4CSPzt"
+      },
+      "artists": [
+        {
+          "name": "N2N",
+          "url": "https://open.spotify.com/artist/3ZnVC33s8MBcF0KmAC4rj5"
+        },
+        {
+          "name": "Taylr Renee",
+          "url": "https://open.spotify.com/artist/27feHJH3VKyk8FgOndiWU8"
+        },
+        {
+          "name": "Rob Marion",
+          "url": "https://open.spotify.com/artist/2B1oIKQTFQn04kCW6chegm"
+        }
+      ],
+      "duration_ms": 169687,
+      "name": "Why You Call",
+      "url": "https://open.spotify.com/track/4Wxi3LCqhnGeyJfNq3Kk2f"
     },
     {
       "added_at": "2026-08-14 04:01:19",
@@ -1739,6 +1739,22 @@
       "duration_ms": 177458,
       "name": "Paradise",
       "url": "https://open.spotify.com/track/6HuYuY6eUIVaTZWpTDpNbq"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Earthquake",
+        "url": "https://open.spotify.com/album/0NksrZrnQcFMSxiRnu6den"
+      },
+      "artists": [
+        {
+          "name": "SKILAH",
+          "url": "https://open.spotify.com/artist/0ILzznvRwQsrGX7BsaDer0"
+        }
+      ],
+      "duration_ms": 182272,
+      "name": "Earthquake",
+      "url": "https://open.spotify.com/track/4XzOmCCiAeu0XaH8XVrU1l"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1795,22 +1811,6 @@
       "duration_ms": 195000,
       "name": "CODEINE",
       "url": "https://open.spotify.com/track/2G0g0aPbH53A0FNvmaNUEN"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Earthquake",
-        "url": "https://open.spotify.com/album/0NksrZrnQcFMSxiRnu6den"
-      },
-      "artists": [
-        {
-          "name": "SKILAH",
-          "url": "https://open.spotify.com/artist/0ILzznvRwQsrGX7BsaDer0"
-        }
-      ],
-      "duration_ms": 182272,
-      "name": "Earthquake",
-      "url": "https://open.spotify.com/track/4XzOmCCiAeu0XaH8XVrU1l"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1897,6 +1897,38 @@
       "url": "https://open.spotify.com/track/1kzO3wvwDS9faw9oWzuuSl"
     },
     {
+      "added_at": "2026-12-04 05:01:01",
+      "album": {
+        "name": "F#ck it",
+        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
+      },
+      "artists": [
+        {
+          "name": "Malaa",
+          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+        }
+      ],
+      "duration_ms": 179527,
+      "name": "F#ck it",
+      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
+    },
+    {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "That Girl",
+        "url": "https://open.spotify.com/album/2GrHl0zWCoffhmjGsVM90k"
+      },
+      "artists": [
+        {
+          "name": "Matt Faulk",
+          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
+        }
+      ],
+      "duration_ms": 229384,
+      "name": "That Girl",
+      "url": "https://open.spotify.com/track/60LibrnKG7kJfXOKnJGaxm"
+    },
+    {
       "added_at": "2026-10-02 04:01:32",
       "album": {
         "name": "3D",
@@ -1917,36 +1949,24 @@
       "url": "https://open.spotify.com/track/6ep0hLz1DJS78kdWDWtgLT"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
+      "added_at": "2026-01-23 05:00:24",
       "album": {
-        "name": "That Girl",
-        "url": "https://open.spotify.com/album/2GrHl0zWCoffhmjGsVM90k"
+        "name": "GO GO GO",
+        "url": "https://open.spotify.com/album/3Hc7jNzHjNI3YbyLXfx3Jm"
       },
       "artists": [
         {
-          "name": "Matt Faulk",
-          "url": "https://open.spotify.com/artist/3HHRdsa1Tn7cl2cfJc0O7x"
-        }
-      ],
-      "duration_ms": 229384,
-      "name": "That Girl",
-      "url": "https://open.spotify.com/track/60LibrnKG7kJfXOKnJGaxm"
-    },
-    {
-      "added_at": "2026-12-04 05:01:01",
-      "album": {
-        "name": "F#ck it",
-        "url": "https://open.spotify.com/album/76G1hpJejGfRmTvSAJtaMb"
-      },
-      "artists": [
+          "name": "BIJOU",
+          "url": "https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA"
+        },
         {
-          "name": "Malaa",
-          "url": "https://open.spotify.com/artist/7w1eTNePApzDk8XtgykCPS"
+          "name": "WIN WIN",
+          "url": "https://open.spotify.com/artist/7iBrlNg54cJghrZBVrq3Yt"
         }
       ],
-      "duration_ms": 179527,
-      "name": "F#ck it",
-      "url": "https://open.spotify.com/track/5ke7cXQU3hHBAc24TOL2CI"
+      "duration_ms": 212307,
+      "name": "GO GO GO",
+      "url": "https://open.spotify.com/track/7IoMy7XoHP5w2TR9xUi8Ts"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -1967,26 +1987,6 @@
       "duration_ms": 183014,
       "name": "Bass Face",
       "url": "https://open.spotify.com/track/4ati0obORrjjYFtYWqKTQY"
-    },
-    {
-      "added_at": "2026-01-23 05:00:24",
-      "album": {
-        "name": "GO GO GO",
-        "url": "https://open.spotify.com/album/3Hc7jNzHjNI3YbyLXfx3Jm"
-      },
-      "artists": [
-        {
-          "name": "BIJOU",
-          "url": "https://open.spotify.com/artist/3abRKajGbb3kLMy9AWzfMA"
-        },
-        {
-          "name": "WIN WIN",
-          "url": "https://open.spotify.com/artist/7iBrlNg54cJghrZBVrq3Yt"
-        }
-      ],
-      "duration_ms": 212307,
-      "name": "GO GO GO",
-      "url": "https://open.spotify.com/track/7IoMy7XoHP5w2TR9xUi8Ts"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2173,6 +2173,22 @@
       "url": "https://open.spotify.com/track/62yNypLpqka98xwxh0zZ3J"
     },
     {
+      "added_at": "2026-01-09 16:39:37",
+      "album": {
+        "name": "Circus",
+        "url": "https://open.spotify.com/album/4Ig0xFqy8hAXWE9nRMBr8H"
+      },
+      "artists": [
+        {
+          "name": "LUKE ALEXANDER",
+          "url": "https://open.spotify.com/artist/7x19vko80gBo5wK1kwn542"
+        }
+      ],
+      "duration_ms": 129461,
+      "name": "Circus",
+      "url": "https://open.spotify.com/track/0vswyChRwvb8oSsevapdZd"
+    },
+    {
       "added_at": "2026-09-18 04:02:27",
       "album": {
         "name": "Astronaught",
@@ -2193,20 +2209,20 @@
       "url": "https://open.spotify.com/track/1pnkha1hAbEinnneiO6ICF"
     },
     {
-      "added_at": "2026-01-09 16:39:37",
+      "added_at": "2026-11-06 21:33:56",
       "album": {
-        "name": "Circus",
-        "url": "https://open.spotify.com/album/4Ig0xFqy8hAXWE9nRMBr8H"
+        "name": "Trippin",
+        "url": "https://open.spotify.com/album/5JHDX5z4UqWW4Tqf2dyydV"
       },
       "artists": [
         {
-          "name": "LUKE ALEXANDER",
-          "url": "https://open.spotify.com/artist/7x19vko80gBo5wK1kwn542"
+          "name": "Valentina Soto",
+          "url": "https://open.spotify.com/artist/41TOOGX3nHghrVvmDJDHhQ"
         }
       ],
-      "duration_ms": 129461,
-      "name": "Circus",
-      "url": "https://open.spotify.com/track/0vswyChRwvb8oSsevapdZd"
+      "duration_ms": 191818,
+      "name": "Trippin",
+      "url": "https://open.spotify.com/track/2yRkOH3pZCCRucPaDrOrBc"
     },
     {
       "added_at": "2026-08-28 04:01:56",
@@ -2229,36 +2245,24 @@
       "url": "https://open.spotify.com/track/5DEvDR22e6iJuKWhNSxTRP"
     },
     {
-      "added_at": "2026-07-17 04:01:08",
+      "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Bad B*tch",
-        "url": "https://open.spotify.com/album/70KKAQniI6NPQi7ZMMemFv"
+        "name": "Grind It",
+        "url": "https://open.spotify.com/album/08uu6Hm0wKc8mJX95nwhu1"
       },
       "artists": [
         {
           "name": "Julian Jordan",
           "url": "https://open.spotify.com/artist/2vUCVkeZjzDcaoX4gagHdV"
-        }
-      ],
-      "duration_ms": 162002,
-      "name": "Bad B*tch",
-      "url": "https://open.spotify.com/track/70uaBDprZurGxVSwaLmvvZ"
-    },
-    {
-      "added_at": "2026-11-06 21:33:56",
-      "album": {
-        "name": "Trippin",
-        "url": "https://open.spotify.com/album/5JHDX5z4UqWW4Tqf2dyydV"
-      },
-      "artists": [
+        },
         {
-          "name": "Valentina Soto",
-          "url": "https://open.spotify.com/artist/41TOOGX3nHghrVvmDJDHhQ"
+          "name": "EJ3000",
+          "url": "https://open.spotify.com/artist/6dpX7szxr75uXCxiqhp7Cu"
         }
       ],
-      "duration_ms": 191818,
-      "name": "Trippin",
-      "url": "https://open.spotify.com/track/2yRkOH3pZCCRucPaDrOrBc"
+      "duration_ms": 185033,
+      "name": "Grind It",
+      "url": "https://open.spotify.com/track/59oNw10kWdQbWaYl2mYUVM"
     },
     {
       "added_at": "2026-07-17 04:01:08",
@@ -2275,26 +2279,6 @@
       "duration_ms": 219534,
       "name": "Salt on my lips",
       "url": "https://open.spotify.com/track/29qf4tjIsZbpjXCfLa6UWf"
-    },
-    {
-      "added_at": "2026-01-09 16:39:37",
-      "album": {
-        "name": "Renegade Master (Don Diablo Edit)",
-        "url": "https://open.spotify.com/album/0NRlW0uReoU6nZN5Rc3xlj"
-      },
-      "artists": [
-        {
-          "name": "G-POL",
-          "url": "https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM"
-        },
-        {
-          "name": "Don Diablo",
-          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
-        }
-      ],
-      "duration_ms": 217846,
-      "name": "Renegade Master - Don Diablo Edit",
-      "url": "https://open.spotify.com/track/4lNAIalHgxfJGztrrxVFom"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2319,22 +2303,22 @@
     {
       "added_at": "2026-01-09 16:39:37",
       "album": {
-        "name": "Grind It",
-        "url": "https://open.spotify.com/album/08uu6Hm0wKc8mJX95nwhu1"
+        "name": "Renegade Master (Don Diablo Edit)",
+        "url": "https://open.spotify.com/album/0NRlW0uReoU6nZN5Rc3xlj"
       },
       "artists": [
         {
-          "name": "Julian Jordan",
-          "url": "https://open.spotify.com/artist/2vUCVkeZjzDcaoX4gagHdV"
+          "name": "G-POL",
+          "url": "https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM"
         },
         {
-          "name": "EJ3000",
-          "url": "https://open.spotify.com/artist/6dpX7szxr75uXCxiqhp7Cu"
+          "name": "Don Diablo",
+          "url": "https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1"
         }
       ],
-      "duration_ms": 185033,
-      "name": "Grind It",
-      "url": "https://open.spotify.com/track/59oNw10kWdQbWaYl2mYUVM"
+      "duration_ms": 217846,
+      "name": "Renegade Master - Don Diablo Edit",
+      "url": "https://open.spotify.com/track/4lNAIalHgxfJGztrrxVFom"
     },
     {
       "added_at": "2026-01-09 16:39:37",
@@ -2355,6 +2339,22 @@
       "duration_ms": 165923,
       "name": "Count On You",
       "url": "https://open.spotify.com/track/7v9mYX2KjcQQtunwVbaKx4"
+    },
+    {
+      "added_at": "2026-07-17 04:01:08",
+      "album": {
+        "name": "Bad B*tch",
+        "url": "https://open.spotify.com/album/70KKAQniI6NPQi7ZMMemFv"
+      },
+      "artists": [
+        {
+          "name": "Julian Jordan",
+          "url": "https://open.spotify.com/artist/2vUCVkeZjzDcaoX4gagHdV"
+        }
+      ],
+      "duration_ms": 162002,
+      "name": "Bad B*tch",
+      "url": "https://open.spotify.com/track/70uaBDprZurGxVSwaLmvvZ"
     },
     {
       "added_at": "2026-08-21 04:01:29",

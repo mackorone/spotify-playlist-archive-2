@@ -4,7 +4,7 @@
 
 > Calm jazz instrumentals for working, reading, focusing, or simply winding down.
 
-1,861 songs - 4 day 14 hr 29 min
+1,864 songs - 4 day 14 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -175,6 +175,7 @@
 | [At your place](https://open.spotify.com/track/77JtSFO9b4BXKXIBGRng1U) | [Dave Oakley trio](https://open.spotify.com/artist/6HOLnnkgNpWVVjZRELl9lc) | [At your place](https://open.spotify.com/album/2wLyO0bm1UmYBmvF5C0JcU) | 3:18 | 2025-03-18 | 2026-07-18 |
 | [At your service](https://open.spotify.com/track/4i8GnuKFAScEViyBlFenr6) | [Soft Brush Touches](https://open.spotify.com/artist/7LMuoHwZv9P0PPSO1DWaLZ) | [At your service](https://open.spotify.com/album/4x0VG32YstHhjTWuMZz6wE) | 2:29 | 2024-08-06 | 2026-01-27 |
 | [Audrey and Jack](https://open.spotify.com/track/6Zxx0HOw0vDjvO5URV6C4b) | [Mabon Clarke Quartet](https://open.spotify.com/artist/1PxVNcTPbAGfnt4i21wDzc) | [Audrey and Jack](https://open.spotify.com/album/6bRuZkAUye4yQB0kaymNcO) | 3:23 | 2023-08-10 | 2024-07-23 |
+| [Aurola](https://open.spotify.com/track/47bv1JBCJ3B57wfDGMxvNg) | [Luca Armone](https://open.spotify.com/artist/10sVj1A1tQkzJ9VvQjaEF2) | [Aurola](https://open.spotify.com/album/5CQmUyGfDh3Y9b5vKoGlPC) | 2:50 | 2026-12-11 |  |
 | [Autumn Embrace](https://open.spotify.com/track/3a2EtryAoijDMEAOaFSxqH) | [Novo Stella](https://open.spotify.com/artist/1YrNSfkC8jWJm1rfvOKN32) | [Autumn Embrace](https://open.spotify.com/album/2DxBhqTHXlvOPiGGb4tB4k) | 2:33 | 2023-08-10 | 2024-05-24 |
 | [Autumn In New York](https://open.spotify.com/track/62FrtiVepyS9UGfcTPhu7W) | [Mayfare Trio](https://open.spotify.com/artist/3tUSGipRrxvpmZgUc13rd4) | [Autumn In New York](https://open.spotify.com/album/1bfAtOefGFjr2k6eQicSzJ) | 4:19 | 2022-09-29 | 2025-12-03 |
 | [Autumn Lake](https://open.spotify.com/track/3iQ8NiCjIU4ESKeluIanyw) | [Jules Moreau](https://open.spotify.com/artist/4EgOpuGf3Qe7DYYol4AJCz) | [Autumn Lake](https://open.spotify.com/album/4zlsF62mS9doovjdQI6oj1) | 4:05 | 2024-08-26 | 2025-02-11 |
@@ -601,7 +602,7 @@
 | [He Knows I'm Sophisticated](https://open.spotify.com/track/7FoREcrEypkMF3bdA1auQF) | [Erik Moreau](https://open.spotify.com/artist/1S08oiBCDKPErHKaJ42YAG) | [He Knows I'm Sophisticated](https://open.spotify.com/album/4w9qBQ0YSTsrDXmXmZoNBf) | 2:47 | 2022-12-22 | 2025-07-16 |
 | [Hear Hear](https://open.spotify.com/track/6GFJjH5HjMJYPotMuHVN32) | [Geeder](https://open.spotify.com/artist/65SoHM1qvoOmpiIBxWGAk1) | [Hear Hear](https://open.spotify.com/album/6WAila18C1NidEzseKeNee) | 3:58 | 2024-05-23 | 2024-11-19 |
 | [Heartbreak Avenue](https://open.spotify.com/track/6LeUGbjrPif0UyaPYzKxdG) | [James Elias](https://open.spotify.com/artist/1uOGdY4LAe4Bc2YLhjsPGr) | [Heartbreak Avenue](https://open.spotify.com/album/3RrW88TLHIjgNehr6KG4sk) | 3:08 | 2023-03-24 | 2025-12-03 |
-| [Heartfelt](https://open.spotify.com/track/69VCkEHbd1SCuSt2plx5Qz) | [Mill Basin](https://open.spotify.com/artist/2JJLo6OchMfh5VgpVZmVTw) | [Heartfelt](https://open.spotify.com/album/3XTiTAYczwLRSRM5zxLXba) | 3:21 | 2025-11-25 |  |
+| [Heartfelt](https://open.spotify.com/track/69VCkEHbd1SCuSt2plx5Qz) | [Mill Basin](https://open.spotify.com/artist/2JJLo6OchMfh5VgpVZmVTw) | [Heartfelt](https://open.spotify.com/album/3XTiTAYczwLRSRM5zxLXba) | 3:21 | 2025-11-25 | 2026-12-12 |
 | [Heartstrings](https://open.spotify.com/track/6DWlgYRquRmphcMPBCL6NF) | [Emily Green Trio](https://open.spotify.com/artist/1x15bUK0BRnIevwSpYxMjg) | [Heartstrings](https://open.spotify.com/album/1rmP7N7m9ZyLGnN2R2bVSx) | 2:41 | 2023-08-17 | 2024-08-07 |
 | [Heaven here](https://open.spotify.com/track/2J0A1Z7djWS3n0vSiyvgwQ) | [Greydon Park Band](https://open.spotify.com/artist/6pZIC4vzuNxdwy8hJSq29S) | [Heaven here](https://open.spotify.com/album/5QtsXrImWEImIVTEV3NIai) | 3:32 | 2023-08-10 | 2024-08-27 |
 | [Hector's Plan](https://open.spotify.com/track/5eWLDX4KoC24EYgrZl8Rta) | [Norwood Macdonald Group](https://open.spotify.com/artist/6HhfFG1K5tRpfzuCzGKQfL) | [Hector's Plan](https://open.spotify.com/album/1E1vK9IaJTTMEYSgAKq7SF) | 2:24 | 2022-06-21 | 2025-03-25 |
@@ -713,6 +714,7 @@
 | [If I Ask You Now?](https://open.spotify.com/track/3yyVqUxOKGgH47iUGNEyVB) | [Ellie Manne](https://open.spotify.com/artist/64pmY5ar3DraFZpBJcrvZf) | [If I Ask You Now?](https://open.spotify.com/album/6ntxSpTO4JPirtRAZ0SFQH) | 3:26 | 2023-09-29 | 2025-12-03 |
 | [If I could just go back](https://open.spotify.com/track/6GqR4kbLTMfwJ2hFDZclMv) | [Louie Hobbs Trio](https://open.spotify.com/artist/5tAr3Ha3HSyUQfRp4vVa1U) | [If I could just go back](https://open.spotify.com/album/6pt2EdumSP5OK6gyUEXnaH) | 2:59 | 2023-01-19 | 2025-07-11 |
 | [If I Knew You](https://open.spotify.com/track/5OClBgfVkx8S7S9xh8Gzkr) | [Benjamine Leroy Quartet](https://open.spotify.com/artist/0HsfmmG8LqKOxS2LBIO9bM) | [If I Knew You](https://open.spotify.com/album/0rPJDWhwwWPa8EolWOgXDK) | 3:52 | 2026-02-13 | 2026-03-21 |
+| [If Only Then](https://open.spotify.com/track/3l6xth1OauzDgDTxjHfJQi) | [Bill Parker](https://open.spotify.com/artist/58mMPpww20oJW8J0UZ3frj) | [If Only Then](https://open.spotify.com/album/217rJQOdmhUFVLwOih1sUf) | 3:27 | 2026-12-11 |  |
 | [If we don't meet again](https://open.spotify.com/track/5QSXWwxMRtDDdiSiH5CcWB) | [Trio in Transit](https://open.spotify.com/artist/5N4Y1kGWdM70gOzO41lvk1) | [If we don't meet again](https://open.spotify.com/album/5RUKXQ3Z5KIeWu6gZxCjGV) | 3:28 | 2025-08-01 | 2026-10-17 |
 | [If You & I](https://open.spotify.com/track/4if0PZ2yt6r8PTOHHy9bZP) | [Downtown Café](https://open.spotify.com/artist/32Qgwa0ZakrDp749u5Gxjn) | [If You & I](https://open.spotify.com/album/5hdgLxWOdgZGJaqTPOLiku) | 2:49 | 2025-11-03 | 2026-03-28 |
 | [If You Could See Me Now](https://open.spotify.com/track/5ig6zG9Mpf9Y6PT9pRfSJA) | [Cedar Wright](https://open.spotify.com/artist/40men95XZW3jNTv2l0aXFj) | [If You Could See Me Now](https://open.spotify.com/album/2pNS32INlB1N89pSd0VeLm) | 4:15 | 2022-08-09 | 2025-05-06 |
@@ -1508,6 +1510,7 @@
 | [The Beat Of A Different Drum](https://open.spotify.com/track/67ljrdF7u8X2xbj4zgkPDQ) | [Billy Hicks Quartet](https://open.spotify.com/artist/4ICOVaHa5cPigwgMb9opB5) | [The Beat Of A Different Drum](https://open.spotify.com/album/1NSbnYV7dQaSqSeodWJHxA) | 3:23 | 2023-05-11 | 2023-06-23 |
 | [The Beauty of Everyday Things](https://open.spotify.com/track/3jiTehDiPwfIxr9MHfPUvb) | [Hara Noda](https://open.spotify.com/artist/6ezFSYpcIHmJfQ0ZrGQmyh) | [The Beauty of Everyday Things](https://open.spotify.com/album/608J2I94u2wUhinJT3Aihk) | 3:23 | 2022-01-17 | 2025-12-03 |
 | [The Boy Next Door](https://open.spotify.com/track/0A3gD0jTXt9p3Nnc8cCUsI) | [Felix McCoy Quartet](https://open.spotify.com/artist/2UIgtE5XCEu7BYtjaY8wsh) | [The Boy Next Door](https://open.spotify.com/album/4HfzExis74eBJwbxyX7QHD) | 3:10 | 2022-10-27 | 2024-05-24 |
+| [The bright side](https://open.spotify.com/track/6vX2QUPRcMB9zH5sCyFhfb) | [Halcyon Jazz Band](https://open.spotify.com/artist/65v6vabYRS8eorJk8Heb6n) | [The bright side](https://open.spotify.com/album/1IV7Am897RHN9UF3w2FnOR) | 2:59 | 2026-12-11 |  |
 | [The Cage](https://open.spotify.com/track/0nshd6vK1OcwIeUFyniwes) | [Arta Porting](https://open.spotify.com/artist/6e2ZpZDumV9AabK9rxpIUg) | [The Cage](https://open.spotify.com/album/2N5dwzmK0uyhR9gTAFIZJk) | 4:59 | 2024-10-21 | 2025-02-25 |
 | [The Dance He Can't Forget](https://open.spotify.com/track/2sdDUTVdVsE0n6iSfbu1V5) | [Felix McCoy Quartet](https://open.spotify.com/artist/2UIgtE5XCEu7BYtjaY8wsh) | [The Dance He Can't Forget](https://open.spotify.com/album/3hz5TPSk8VzBtuH3DUnA5H) | 3:18 | 2024-04-10 | 2024-09-10 |
 | [The Day that I Felt](https://open.spotify.com/track/7IVkAhHfWNsc7HUxKddN1x) | [Arta Porting](https://open.spotify.com/artist/6e2ZpZDumV9AabK9rxpIUg) | [Beautiful Sunrise](https://open.spotify.com/album/5uyJnjft5UrYelzlatQxJH) | 5:18 | 2023-02-02 | 2023-05-26 |
@@ -1682,7 +1685,7 @@
 | [Urban Journey](https://open.spotify.com/track/2il8vb5Pg88YLvTBKWWcGy) | [Diminished Fusion](https://open.spotify.com/artist/13Anjo6ZdAzx6h71JaMYso) | [Urban Journey](https://open.spotify.com/album/5koJx3NLRbTFaXuBonsY2R) | 2:51 | 2024-11-18 | 2026-01-15 |
 | [Urban Oasis](https://open.spotify.com/track/4BRXgtVDgAjdozWkzUoNtL) | [Nighthawks Revisited](https://open.spotify.com/artist/2sgwN8aKPOcrVSAdVil6R1) | [Urban Oasis](https://open.spotify.com/album/6kB2PhaCo9X7BIZaHH9b8P) | 3:03 | 2025-10-07 | 2026-10-24 |
 | [Varenne](https://open.spotify.com/track/3KPiGdRDaJHCQcuv3m7PG8) | [Bladverk Band](https://open.spotify.com/artist/3XGVKlRSkuGWbqonldnI65) | [Varenne](https://open.spotify.com/album/0JPktB7VKfmNZsZ1LrwBho) | 3:44 | 2022-08-09 | 2025-05-20 |
-| [Velvet Corners](https://open.spotify.com/track/5TiaRaPZfvchcccYge8ldg) | [Trio in Transit](https://open.spotify.com/artist/5N4Y1kGWdM70gOzO41lvk1) | [Velvet Corners](https://open.spotify.com/album/61FzWH8KMdtFBp1zi0PKQC) | 4:21 | 2025-12-02 |  |
+| [Velvet Corners](https://open.spotify.com/track/5TiaRaPZfvchcccYge8ldg) | [Trio in Transit](https://open.spotify.com/artist/5N4Y1kGWdM70gOzO41lvk1) | [Velvet Corners](https://open.spotify.com/album/61FzWH8KMdtFBp1zi0PKQC) | 4:21 | 2025-12-02 | 2026-12-12 |
 | [Velvet ends](https://open.spotify.com/track/7p1fU03vJS9qsb2WdgmRtp) | [Third Rail Trio](https://open.spotify.com/artist/6xUJ9flk0CNfQHWGO4wt6X) | [Velvet ends](https://open.spotify.com/album/1e6DPDmgncVYksrrNgNci7) | 2:54 | 2025-09-30 | 2025-11-04 |
 | [Velvet Rainfall](https://open.spotify.com/track/3qWqFyXEJTa8fATKrwZeCv) | [Joe Wilson Trio](https://open.spotify.com/artist/3K1jFkuCruS7nx1GbWvH8E) | [Velvet Rainfall](https://open.spotify.com/album/2QU5r9BRohKWChdY76oaNr) | 3:39 | 2026-01-09 |  |
 | [Verdi](https://open.spotify.com/track/1PkzwTamcxLX4xILLLPe2X) | [Vendla](https://open.spotify.com/artist/4uWu7kqFidRgiqrLM5x1Vu) | [Verdi](https://open.spotify.com/album/1m2JnLJjMzWERe2uVhcR1y) | 3:45 | 2022-08-09 | 2025-03-25 |

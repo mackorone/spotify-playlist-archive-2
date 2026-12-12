@@ -1,13 +1,29 @@
 {
   "description": "Brand new music from Monstercat, all in one place.",
-  "num_followers": 121756,
+  "num_followers": 121742,
   "original_name": "New Music Weekly | Monstercat",
   "owner": {
     "name": "Monstercat",
     "url": "https://open.spotify.com/user/monstercatmedia"
   },
-  "snapshot_id": "AAAV+4x9018lKz+rYxVh9A5TvljYi4Im",
+  "snapshot_id": "AAAV/JShIBn7X5qlPocrp91gRVgh0SZL",
   "tracks": [
+    {
+      "added_at": "2026-12-11 20:30:52",
+      "album": {
+        "name": "Wherever I May Roam Dub",
+        "url": "https://open.spotify.com/album/32NlqzGkfLJRmfyd8LQmBr"
+      },
+      "artists": [
+        {
+          "name": "Mary Droppinz",
+          "url": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS"
+        }
+      ],
+      "duration_ms": 102000,
+      "name": "Wherever I May Roam Dub",
+      "url": "https://open.spotify.com/track/7uN0A5WH32KBeoj6NPM56Z"
+    },
     {
       "added_at": "2026-12-10 15:44:46",
       "album": {

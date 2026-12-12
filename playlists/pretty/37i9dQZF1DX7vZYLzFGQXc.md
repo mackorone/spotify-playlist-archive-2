@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7vZYLzFGQXc.md) - [plain]
 
 > 스포티파이 에디터가 선정한 Fresh Finds Korea 2026 베스트 트랙을 만나보세요\. \(Cover: Yeonwoo\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,788 likes - 100 songs - 5 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,787 likes - 100 songs - 5 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

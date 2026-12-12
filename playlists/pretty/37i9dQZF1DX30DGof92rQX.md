@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 
 > Latest Pakistani pop releases\. Like this? Listen to the Pop hits in <a href="https://open.spotify.com/playlist/37i9dQZF1DWZj47aylvVUN?si=3569b01a867d4b2b"> Pakistani Pop</a>\. Cover \- Ali Zafar
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,050 likes - 109 songs - 5 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,079 likes - 109 songs - 5 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX30DGof92rQX.md) - [plain]
 | 5 | [NAIN AWERE](https://open.spotify.com/track/32vgP6RviQcpGE9Sf7pEpr) | [Zeeshan Ali](https://open.spotify.com/artist/1Bz46nDCMO1UOKp9GJjL92), [Kabeer Khan](https://open.spotify.com/artist/0IdnVmNY5znWCoM5xM9ibt) | [NAIN AWERE](https://open.spotify.com/album/3lRZr5hIPC3OEw6KspZeHB) | 4:01 |
 | 6 | [Beparwah](https://open.spotify.com/track/3ylSJV4y9dHqargD6lhghz) | [Ghayas Haider](https://open.spotify.com/artist/2tkZLbhG41sN7Kf4MsiNrw), [Hadiqa Kiani](https://open.spotify.com/artist/24X1z32aFn59XU4P9Vh9gP) | [Beparwah](https://open.spotify.com/album/3Lf9PRntF8CFNXRDOwrytc) | 4:49 |
 | 7 | [adakaari](https://open.spotify.com/track/35NRlKRZQ9nEIOxd2BH8Ok) | [Arshman Khan](https://open.spotify.com/artist/7Gg4O0kIXEu2DYgycQrz8x), [Arbaz Khan](https://open.spotify.com/artist/3v11KxRGgmPimlyBeiajTJ) | [adakaari](https://open.spotify.com/album/35iTbO3tYHMofey8eKA1QM) | 2:31 |
-| 8 | [Kabootra](https://open.spotify.com/track/5YIER8xIOMKaOpzQQaRPXU) | [Umair Butt](https://open.spotify.com/artist/4E2wX4DFQFhlLyVzRw0C1P), [William Gamborg](https://open.spotify.com/artist/4ODEL6BNYKlXrfMUsHMK5P), [Shanzy Sial](https://open.spotify.com/artist/5BrYcI3gTlYaQi2D0ub6lo), [Xulfi](https://open.spotify.com/artist/1xfGMYK8s87EUP3aRQoehr) | [Kabootra](https://open.spotify.com/album/31vrUyFb3qdAcSpQlpRxLJ) | 4:19 |
+| 8 | [Kabootra](https://open.spotify.com/track/5YIER8xIOMKaOpzQQaRPXU) | [Umair Butt](https://open.spotify.com/artist/4E2wX4DFQFhlLyVzRw0C1P), [William Gamborg](https://open.spotify.com/artist/4ODEL6BNYKlXrfMUsHMK5P), [Shanzy Sial](https://open.spotify.com/artist/5BrYcI3gTlYaQi2D0ub6lo), [Xulfi](https://open.spotify.com/artist/0z1qlexFKrG5zdYHAj30BP) | [Kabootra](https://open.spotify.com/album/31vrUyFb3qdAcSpQlpRxLJ) | 4:19 |
 | 9 | [Qaatil](https://open.spotify.com/track/3bIOGZmsHqJDKYy1NDgRil) | [Giraah](https://open.spotify.com/artist/60sR5bhFb8IBO0shn0mnmw) | [Qaatil](https://open.spotify.com/album/1VhuxtGs6vRmHAnQ9QahO3) | 3:01 |
 | 10 | [You And I](https://open.spotify.com/track/5zIuXGK1BmDoG2qJOnyMq9) | [Hamzay](https://open.spotify.com/artist/3jZgv3hijK101spub7clyS) | [You And I](https://open.spotify.com/album/18Rl8jBaHwYhV6GNenrUla) | 3:18 |
 | 11 | [Akelay Tum Nahin](https://open.spotify.com/track/4cQVz5sxpRPHNKqjqEb1Vk) | [Saif Altaf](https://open.spotify.com/artist/2dIHcU5M4hH1kv6xthhqnV) | [Akelay Tum Nahin](https://open.spotify.com/album/7KmhdgzDe3lwcl9d1c4Y7n) | 3:05 |

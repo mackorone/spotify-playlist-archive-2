@@ -140727,6 +140727,36 @@
     },
     {
       "album": {
+        "name": "Notes of Connections",
+        "url": "https://open.spotify.com/album/1rxkcx4ny2zQmY2vsr5qPF"
+      },
+      "artists": [
+        {
+          "name": "Nobuhito Sato",
+          "url": "https://open.spotify.com/artist/2Rt5uLnnoQQppIz0u9D3zs"
+        },
+        {
+          "name": "Nathan Mertens",
+          "url": "https://open.spotify.com/artist/7hC1FqycrisZz1QsN4ZPd8"
+        },
+        {
+          "name": "Christina Jennings",
+          "url": "https://open.spotify.com/artist/5QNPYt1dP9mvaNQvjVl9Ge"
+        },
+        {
+          "name": "Margaret McDonald",
+          "url": "https://open.spotify.com/artist/1JB0GS3qsvqt4qEJgu8tfB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245891,
+      "name": "Fragrance I Loved: I. Scent of Sakura",
+      "url": "https://open.spotify.com/track/3rrGWY1ZtGhQ0vwytitTf5"
+    },
+    {
+      "album": {
         "name": "Tchaikovsky: Francesca da Rimini, Op. 32: II. Allegro vivo",
         "url": "https://open.spotify.com/album/4sKBdXevSOdDj4HVpqiUDl"
       },
@@ -234518,36 +234548,6 @@
       "duration_ms": 337413,
       "name": "My Fatherland",
       "url": "https://open.spotify.com/track/1SZmCwyjY8sEd7jYXke9gn"
-    },
-    {
-      "album": {
-        "name": "Notes of Connections",
-        "url": "https://open.spotify.com/album/1rxkcx4ny2zQmY2vsr5qPF"
-      },
-      "artists": [
-        {
-          "name": "Nobuhito Sato",
-          "url": "https://open.spotify.com/artist/2Rt5uLnnoQQppIz0u9D3zs"
-        },
-        {
-          "name": "Nathan Mertens",
-          "url": "https://open.spotify.com/artist/7hC1FqycrisZz1QsN4ZPd8"
-        },
-        {
-          "name": "Christina Jennings",
-          "url": "https://open.spotify.com/artist/5QNPYt1dP9mvaNQvjVl9Ge"
-        },
-        {
-          "name": "Margaret McDonald",
-          "url": "https://open.spotify.com/artist/1JB0GS3qsvqt4qEJgu8tfB"
-        }
-      ],
-      "date_added": "2026-12-11",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 245891,
-      "name": "My Favorite Scent: I. Scent of Sakura",
-      "url": "https://open.spotify.com/track/3rrGWY1ZtGhQ0vwytitTf5"
     },
     {
       "album": {

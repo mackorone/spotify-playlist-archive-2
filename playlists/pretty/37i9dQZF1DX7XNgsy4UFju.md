@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7XNgsy4UFju.md) - [plain]
 
 > The Best Indie Tracks of the Moment w/ nowhere else to be
 
-[Spotify](https://open.spotify.com/user/spotify) - 161,295 likes - 101 songs - 5 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 161,290 likes - 101 songs - 5 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7XNgsy4UFju.md) - [plain]
 | 14 | [California](https://open.spotify.com/track/58XgSbmVgd22cDoCWkHpQk) | [no good](https://open.spotify.com/artist/4TQBssOnDLpMnLN8hdeLKF) | [California](https://open.spotify.com/album/1X6LioS55GQupzO4KYKsOG) | 3:10 |
 | 15 | [The Fear](https://open.spotify.com/track/5zjzkS3RtA3G5G4LyEpe5g) | [Social Creatures](https://open.spotify.com/artist/0Adb8zoz7BJ9T37gicl8oC) | [The Fear](https://open.spotify.com/album/7BXl2vrsgmT8gb1jBjY3eW) | 3:38 |
 | 16 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/7cIQ25VGsRz0R8mMPJlTX5) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2TvymMflJX5hNrLGnah8sj) | 4:18 |
-| 17 | [New york baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
+| 17 | [New York baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
 | 18 | [SOFT BELLY](https://open.spotify.com/track/38K0WObLlPK7eIpKpD29xG) | [Pompey](https://open.spotify.com/artist/2nWS0foFZts25bZ6sxfP9x) | [SOFT BELLY // BEST FRIEND](https://open.spotify.com/album/1wyzRtcNPmJILlM14Z0I0R) | 2:01 |
 | 19 | [Oxygen \- North Shore Rework](https://open.spotify.com/track/3gxcfAuhbj3CYAXREZfstB) | [Bayonne](https://open.spotify.com/artist/6BbqU3r1G2mwkRIfIbkCek), [Meltt](https://open.spotify.com/artist/2iHrc69sZgyWFBAhLpS3oH) | [Oxygen \(North Shore Rework\)](https://open.spotify.com/album/1Sx2xWIaVPhUTkRw2WrAnz) | 4:07 |
 | 20 | [Klouds Will Carry Me To Sleep \- Peaches Remix](https://open.spotify.com/track/05d30WbI7PeWxGOTaicQDd) | [Gelli Haha](https://open.spotify.com/artist/4O0acxqHYUQGGMqOICiSeI), [Peaches](https://open.spotify.com/artist/1gkSl4XpHIHI4I1WQbfXOE) | [Klouds Will Carry Me To Sleep \(Peaches Remix\)](https://open.spotify.com/album/19EfzP2kcNpSglAcU59WOh) | 4:05 |

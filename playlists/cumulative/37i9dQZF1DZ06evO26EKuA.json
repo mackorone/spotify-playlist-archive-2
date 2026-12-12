@@ -352,10 +352,28 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 165533,
       "name": "Ebrio De Amor",
       "url": "https://open.spotify.com/track/4yDTg9PkshhDpmUIVFoYI5"
+    },
+    {
+      "album": {
+        "name": "20 Exitos Con Banda y Norte\u00f1o",
+        "url": "https://open.spotify.com/album/1IZT61alXYOOW7LeWUpH8N"
+      },
+      "artists": [
+        {
+          "name": "Valent\u00edn Elizalde",
+          "url": "https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165986,
+      "name": "Ebrio De Amor",
+      "url": "https://open.spotify.com/track/0u647pi2XZblUKXKth6opr"
     },
     {
       "album": {

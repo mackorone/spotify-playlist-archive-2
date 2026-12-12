@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: KOBOSIL
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,327 likes - 69 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,532 likes - 69 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -72,10 +72,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 62 | [Let Me Drive](https://open.spotify.com/track/1insRESoT56MebemKYc2JG) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [SEGA ofc](https://open.spotify.com/artist/40lN354OUw3FGMwmCNMQzU) | [Let Me Drive](https://open.spotify.com/album/10GOl9sN49LV4I7PFhha2b) | 2:11 |
 | 63 | [Halo](https://open.spotify.com/track/1ri36Eh5hJTQopqT6akr41) | [ELAKTO](https://open.spotify.com/artist/1gkYnpnX46vMIbO3iulN7q), [Sarah de Warren](https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur) | [Halo](https://open.spotify.com/album/7iX8m1qKHLHXj50hy6iEND) | 2:19 |
 | 64 | [So verdammt kaputt](https://open.spotify.com/track/00gbdxkWIuXEBlGqXV5ouw) | [Tiscore](https://open.spotify.com/artist/2tOS3f6iaWspDI0WUowsZI) | [So verdammt kaputt](https://open.spotify.com/album/0tvNzyBRF1XR4sZLrXwYLf) | 2:03 |
-| 65 | [Bass Down Low](https://open.spotify.com/track/2M5GCI2AoCClZrBBjRISzA) | [TARIA](https://open.spotify.com/artist/7wFgUwHfXsRgNtLrKkRdpE) | [Bass Down Low](https://open.spotify.com/album/6oGqyOPUl1X61NBepbnBnt) | 1:46 |
+| 65 | [Bass Down Low](https://open.spotify.com/track/1N590q13cjZ61GOHiwtXTD) | [TARIA](https://open.spotify.com/artist/7wFgUwHfXsRgNtLrKkRdpE) | [Bass Down Low](https://open.spotify.com/album/4Tu2H7Fah8d4jeljl3msIc) | 1:46 |
 | 66 | [Flexion](https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5) | [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8), [Samm](https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0), [AN21](https://open.spotify.com/artist/3wPBMtzFP84b7UN786Sxhn) | [Flexion](https://open.spotify.com/album/4CI9vOqg6i7PXi7XvHdwpi) | 4:43 |
 | 67 | [Back Again](https://open.spotify.com/track/3fs7jjd1vPFdWg1AW8gacu) | [Mike Candys](https://open.spotify.com/artist/24Sxfn1uAoJmuR9N72drt9) | [Back Again](https://open.spotify.com/album/3LPE78WQjT8uMO7tohA7Zg) | 2:15 |
 | 68 | [The Portal](https://open.spotify.com/track/5jQJndGHgUi5HcbTi3gOjs) | [Charlotte de Witte](https://open.spotify.com/artist/1lJhME1ZpzsEa5M0wW6Mso), [Avalon](https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo), [GMS](https://open.spotify.com/artist/1jLsr1sNO2WshuzmSibSIt), [Age of Acid](https://open.spotify.com/artist/0YogsXKqBux48FK5lqYY9F) | [The Portal EP](https://open.spotify.com/album/1I1YX0pkJIFLYUF5JcEmph) | 10:42 |
 | 69 | [Born To Rave](https://open.spotify.com/track/2F8Ekz8EJfyxfFQ2s7slid) | [T78](https://open.spotify.com/artist/5FgLkieOqGXPn01dnbJp9Z) | [Born To Rave](https://open.spotify.com/album/3sOMvhuTSwfotlbfsS6R8j) | 3:21 |
 
-Snapshot ID: `AAAAAHAej+DgP4WBt8Axop8rz6rA2R78`
+Snapshot ID: `AAAAAJCPKquYkiH6zw9BXzBqvH2FIxuK`

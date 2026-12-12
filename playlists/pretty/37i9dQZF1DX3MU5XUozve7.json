@@ -1,6 +1,6 @@
 {
   "description": "A mix of new and classic melodic punk songs.",
-  "num_followers": 1118807,
+  "num_followers": 1118881,
   "original_name": "Skatepark Punks",
   "owner": {
     "name": "Spotify",
@@ -43,22 +43,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "The Young and The Hopeless",
-        "url": "https://open.spotify.com/album/5CTygC3aONv7l0klY4k3hc"
-      },
-      "artists": [
-        {
-          "name": "Good Charlotte",
-          "url": "https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS"
-        }
-      ],
-      "duration_ms": 175093,
-      "name": "The Anthem",
-      "url": "https://open.spotify.com/track/0BRHnOFm6sjxN1i9LJrUDu"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Riot!",
         "url": "https://open.spotify.com/album/71rziY9eLo1tA2dBMxrwhc"
       },
@@ -71,6 +55,22 @@
       "duration_ms": 211520,
       "name": "Misery Business",
       "url": "https://open.spotify.com/track/6SpLc7EXZIPpy0sVko0aoU"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "The Young and The Hopeless",
+        "url": "https://open.spotify.com/album/5CTygC3aONv7l0klY4k3hc"
+      },
+      "artists": [
+        {
+          "name": "Good Charlotte",
+          "url": "https://open.spotify.com/artist/5aYyPjAsLj7UzANzdupwnS"
+        }
+      ],
+      "duration_ms": 175093,
+      "name": "The Anthem",
+      "url": "https://open.spotify.com/track/0BRHnOFm6sjxN1i9LJrUDu"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -155,22 +155,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Danger Days: The True Lives of the Fabulous Killjoys",
-        "url": "https://open.spotify.com/album/2wPnKggTK3QhYAKL7Q0vvr"
-      },
-      "artists": [
-        {
-          "name": "My Chemical Romance",
-          "url": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
-        }
-      ],
-      "duration_ms": 205960,
-      "name": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
-      "url": "https://open.spotify.com/track/5BB0Jzw60KyfSTyjJqtely"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Riot!",
         "url": "https://open.spotify.com/album/71rziY9eLo1tA2dBMxrwhc"
       },
@@ -183,6 +167,22 @@
       "duration_ms": 220480,
       "name": "That's What You Get",
       "url": "https://open.spotify.com/track/1JdKrFyoU05abww0Zv0ayQ"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Danger Days: The True Lives of the Fabulous Killjoys",
+        "url": "https://open.spotify.com/album/2wPnKggTK3QhYAKL7Q0vvr"
+      },
+      "artists": [
+        {
+          "name": "My Chemical Romance",
+          "url": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb"
+        }
+      ],
+      "duration_ms": 205960,
+      "name": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
+      "url": "https://open.spotify.com/track/5BB0Jzw60KyfSTyjJqtely"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -491,22 +491,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Freedumb",
-        "url": "https://open.spotify.com/album/272uyFl2Z35T3MPtHTg92C"
-      },
-      "artists": [
-        {
-          "name": "Suicidal Tendencies",
-          "url": "https://open.spotify.com/artist/3WPKDlucMsXH6FC1XaclZC"
-        }
-      ],
-      "duration_ms": 109306,
-      "name": "Cyco Vision",
-      "url": "https://open.spotify.com/track/3I9K8tSZRsAw7bRYfbhJEA"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "What It Is To Burn",
         "url": "https://open.spotify.com/album/28DROCResQvsdO6Hjmb32x"
       },
@@ -519,6 +503,22 @@
       "duration_ms": 269026,
       "name": "What It Is To Burn - New Version",
       "url": "https://open.spotify.com/track/2DGFNAg4pTPLFKPeQRbGDZ"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Freedumb",
+        "url": "https://open.spotify.com/album/272uyFl2Z35T3MPtHTg92C"
+      },
+      "artists": [
+        {
+          "name": "Suicidal Tendencies",
+          "url": "https://open.spotify.com/artist/3WPKDlucMsXH6FC1XaclZC"
+        }
+      ],
+      "duration_ms": 109306,
+      "name": "Cyco Vision",
+      "url": "https://open.spotify.com/track/3I9K8tSZRsAw7bRYfbhJEA"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -603,22 +603,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Still Not Getting Any...",
-        "url": "https://open.spotify.com/album/7l3v1MPa9GlbxbVJmaVrVd"
-      },
-      "artists": [
-        {
-          "name": "Simple Plan",
-          "url": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ"
-        }
-      ],
-      "duration_ms": 182986,
-      "name": "Shut Up!",
-      "url": "https://open.spotify.com/track/2SMYQhVrLA7NRjUxAVghSH"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Proper Dose",
         "url": "https://open.spotify.com/album/2go3nVQ6oxBB5UERsGUUz0"
       },
@@ -631,6 +615,22 @@
       "duration_ms": 146622,
       "name": "Keep This Up",
       "url": "https://open.spotify.com/track/0hsCfXTwB1QhJDpLmf1Q8U"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Still Not Getting Any...",
+        "url": "https://open.spotify.com/album/7l3v1MPa9GlbxbVJmaVrVd"
+      },
+      "artists": [
+        {
+          "name": "Simple Plan",
+          "url": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ"
+        }
+      ],
+      "duration_ms": 182986,
+      "name": "Shut Up!",
+      "url": "https://open.spotify.com/track/2SMYQhVrLA7NRjUxAVghSH"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -811,22 +811,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Does This Look Infected?",
-        "url": "https://open.spotify.com/album/7yhuYfoxQIer3OcxPLfebA"
-      },
-      "artists": [
-        {
-          "name": "Sum 41",
-          "url": "https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT"
-        }
-      ],
-      "duration_ms": 160866,
-      "name": "Still Waiting",
-      "url": "https://open.spotify.com/track/4rLKjYqJjLU0Odg52kGL2O"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "The Perfect Crime",
         "url": "https://open.spotify.com/album/2ZWhDKzgWckMPzdKzbh4bf"
       },
@@ -839,6 +823,22 @@
       "duration_ms": 206826,
       "name": "The Perfect Crime",
       "url": "https://open.spotify.com/track/5rRwE8PjHsBXfvQ2toLAA9"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Does This Look Infected?",
+        "url": "https://open.spotify.com/album/7yhuYfoxQIer3OcxPLfebA"
+      },
+      "artists": [
+        {
+          "name": "Sum 41",
+          "url": "https://open.spotify.com/artist/0qT79UgT5tY4yudH9VfsdT"
+        }
+      ],
+      "duration_ms": 160866,
+      "name": "Still Waiting",
+      "url": "https://open.spotify.com/track/4rLKjYqJjLU0Odg52kGL2O"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -975,22 +975,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Good For Me",
-        "url": "https://open.spotify.com/album/0PWYiujWx6nKNDXAcBQwaA"
-      },
-      "artists": [
-        {
-          "name": "The Swellers",
-          "url": "https://open.spotify.com/artist/1xpkFcz84H5OVOgbDGcYxw"
-        }
-      ],
-      "duration_ms": 239560,
-      "name": "The Best I Ever Had",
-      "url": "https://open.spotify.com/track/1FTBGFF2CJIEsMdkRMHo6z"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Andiamo (Explicit Content U.S. Version)",
         "url": "https://open.spotify.com/album/26DSJ5UgCat5UB3CPX7DlK"
       },
@@ -1003,6 +987,22 @@
       "duration_ms": 144666,
       "name": "Revolution",
       "url": "https://open.spotify.com/track/3Aj9YBpLwMSqe55JNLhNQM"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Good For Me",
+        "url": "https://open.spotify.com/album/0PWYiujWx6nKNDXAcBQwaA"
+      },
+      "artists": [
+        {
+          "name": "The Swellers",
+          "url": "https://open.spotify.com/artist/1xpkFcz84H5OVOgbDGcYxw"
+        }
+      ],
+      "duration_ms": 239560,
+      "name": "The Best I Ever Had",
+      "url": "https://open.spotify.com/track/1FTBGFF2CJIEsMdkRMHo6z"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -1055,22 +1055,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "A Place Called Home",
-        "url": "https://open.spotify.com/album/5OgANHFRphRUPUHzMn49Wi"
-      },
-      "artists": [
-        {
-          "name": "Ignite",
-          "url": "https://open.spotify.com/artist/48ErVeccMDF5UiHA4TdGWr"
-        }
-      ],
-      "duration_ms": 165800,
-      "name": "Veteran",
-      "url": "https://open.spotify.com/track/5H563lLtO41rxzmPxEgj1B"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "The Bronx (I)",
         "url": "https://open.spotify.com/album/2lw3G0wkNGiKASHDAZp2s4"
       },
@@ -1083,6 +1067,22 @@
       "duration_ms": 171093,
       "name": "Heart Attack American",
       "url": "https://open.spotify.com/track/0k483dcMGE6ylstRbUss1p"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "A Place Called Home",
+        "url": "https://open.spotify.com/album/5OgANHFRphRUPUHzMn49Wi"
+      },
+      "artists": [
+        {
+          "name": "Ignite",
+          "url": "https://open.spotify.com/artist/48ErVeccMDF5UiHA4TdGWr"
+        }
+      ],
+      "duration_ms": 165800,
+      "name": "Veteran",
+      "url": "https://open.spotify.com/track/5H563lLtO41rxzmPxEgj1B"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -1231,22 +1231,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Haunted Cities",
-        "url": "https://open.spotify.com/album/10mexDSzBb2FQtuWTJs5l8"
-      },
-      "artists": [
-        {
-          "name": "Transplants",
-          "url": "https://open.spotify.com/artist/6f9zLIMqyEu7abKhGMFr5q"
-        }
-      ],
-      "duration_ms": 234807,
-      "name": "Gangsters and Thugs",
-      "url": "https://open.spotify.com/track/77LJcGtVHqhMssgqJgzpRi"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Firme",
         "url": "https://open.spotify.com/album/4x1jK4f9XAu4dhFk3NCqsD"
       },
@@ -1259,6 +1243,22 @@
       "duration_ms": 193146,
       "name": "Shoot the Moon",
       "url": "https://open.spotify.com/track/74Y2eYNC5SFEaekY8epIKR"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Haunted Cities",
+        "url": "https://open.spotify.com/album/10mexDSzBb2FQtuWTJs5l8"
+      },
+      "artists": [
+        {
+          "name": "Transplants",
+          "url": "https://open.spotify.com/artist/6f9zLIMqyEu7abKhGMFr5q"
+        }
+      ],
+      "duration_ms": 234807,
+      "name": "Gangsters and Thugs",
+      "url": "https://open.spotify.com/track/77LJcGtVHqhMssgqJgzpRi"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -1379,22 +1379,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Death By Television",
-        "url": "https://open.spotify.com/album/2T1lerPY9FutFgOdbJpA5r"
-      },
-      "artists": [
-        {
-          "name": "The Lillingtons",
-          "url": "https://open.spotify.com/artist/3DRyYmaDKNmiTVzvMtAmhX"
-        }
-      ],
-      "duration_ms": 196160,
-      "name": "Black Hole In My Mind",
-      "url": "https://open.spotify.com/track/1pxdFGV2kO8oBmM8vys3F4"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "Sublime",
         "url": "https://open.spotify.com/album/4R3tXoorBpHji6Jdms8a4Q"
       },
@@ -1407,6 +1391,22 @@
       "duration_ms": 136400,
       "name": "Wrong Way",
       "url": "https://open.spotify.com/track/5cPfmNMC3AENizySC5oPu2"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Death By Television",
+        "url": "https://open.spotify.com/album/2T1lerPY9FutFgOdbJpA5r"
+      },
+      "artists": [
+        {
+          "name": "The Lillingtons",
+          "url": "https://open.spotify.com/artist/3DRyYmaDKNmiTVzvMtAmhX"
+        }
+      ],
+      "duration_ms": 196160,
+      "name": "Black Hole In My Mind",
+      "url": "https://open.spotify.com/track/1pxdFGV2kO8oBmM8vys3F4"
     },
     {
       "added_at": "2022-07-26 16:46:12",
@@ -1507,22 +1507,6 @@
     {
       "added_at": "2022-07-26 16:46:12",
       "album": {
-        "name": "Titles",
-        "url": "https://open.spotify.com/album/4t1fwxHgEA522MOCujyzrq"
-      },
-      "artists": [
-        {
-          "name": "Red City Radio",
-          "url": "https://open.spotify.com/artist/6SSXfZGnJaNajWRPGHq4JL"
-        }
-      ],
-      "duration_ms": 183504,
-      "name": "Two Notes Shy of an Octave",
-      "url": "https://open.spotify.com/track/5YItelunJdgQncp9TOZiCH"
-    },
-    {
-      "added_at": "2022-07-26 16:46:12",
-      "album": {
         "name": "SURVIVORS GUILT: THE MIXTAPE//",
         "url": "https://open.spotify.com/album/2NHwRObEyab5p4DA6tScNY"
       },
@@ -1539,6 +1523,22 @@
       "duration_ms": 182866,
       "name": "smoke break//",
       "url": "https://open.spotify.com/track/1P9VGEZN9L7YbIlsENOtJW"
+    },
+    {
+      "added_at": "2022-07-26 16:46:12",
+      "album": {
+        "name": "Titles",
+        "url": "https://open.spotify.com/album/4t1fwxHgEA522MOCujyzrq"
+      },
+      "artists": [
+        {
+          "name": "Red City Radio",
+          "url": "https://open.spotify.com/artist/6SSXfZGnJaNajWRPGHq4JL"
+        }
+      ],
+      "duration_ms": 183504,
+      "name": "Two Notes Shy of an Octave",
+      "url": "https://open.spotify.com/track/5YItelunJdgQncp9TOZiCH"
     },
     {
       "added_at": "2022-07-26 16:46:12",

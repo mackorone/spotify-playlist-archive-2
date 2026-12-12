@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "Die Playlist, die dich f\u00fchlt. Cover: makko, Farin Urlaub",
+  "description": "Die Playlist, die dich f\u00fchlt. Cover: ZAH1DE",
   "name": "me right now",
   "tracks": [
     {
@@ -3709,6 +3709,24 @@
     },
     {
       "album": {
+        "name": "Alles bindet mich an dich",
+        "url": "https://open.spotify.com/album/2A3XZA5RhcwuhboPobiGzr"
+      },
+      "artists": [
+        {
+          "name": "Bekkaa",
+          "url": "https://open.spotify.com/artist/7k37c7AypimVqHqmAUR1aZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163043,
+      "name": "Alles bindet mich an dich",
+      "url": "https://open.spotify.com/track/3SdYU7xfZboWqH3dAcckG8"
+    },
+    {
+      "album": {
         "name": "Alles brennt",
         "url": "https://open.spotify.com/album/6rQwhmHYFqfvsPf7HmCgU0"
       },
@@ -7392,6 +7410,36 @@
       "duration_ms": 129412,
       "name": "Bagchaser Can",
       "url": "https://open.spotify.com/track/5QVOfXj8466NDNQRAqfWaA"
+    },
+    {
+      "album": {
+        "name": "Baggersee",
+        "url": "https://open.spotify.com/album/4vYuO5XHWsbw1thBMENWXb"
+      },
+      "artists": [
+        {
+          "name": "102 Boyz",
+          "url": "https://open.spotify.com/artist/78TTCmh2koperK5NBn7DgR"
+        },
+        {
+          "name": "Stacks102",
+          "url": "https://open.spotify.com/artist/32AAxPlW6sOK0nopTJM7sv"
+        },
+        {
+          "name": "Chapo102",
+          "url": "https://open.spotify.com/artist/36caCzfSrrL7a8Mvd1SuRr"
+        },
+        {
+          "name": "Duke102",
+          "url": "https://open.spotify.com/artist/0xsJ8Ai6YxQyu67QZhSQhz"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195789,
+      "name": "Baggersee",
+      "url": "https://open.spotify.com/track/2THbzdCW2e3ZUTEhOUNnII"
     },
     {
       "album": {
@@ -14894,7 +14942,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 197694,
       "name": "Deppata Bua",
       "url": "https://open.spotify.com/track/76hre90HwBjsFgmJXw4iWa"
@@ -28502,7 +28550,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 143666,
       "name": "heaven sent",
       "url": "https://open.spotify.com/track/568uHB7e0HIt9k4h9VTtO3"
@@ -48741,6 +48789,28 @@
     },
     {
       "album": {
+        "name": "Nur Dich",
+        "url": "https://open.spotify.com/album/15WqAJKzOnb5qo5VrK55Hg"
+      },
+      "artists": [
+        {
+          "name": "KOBOSIL",
+          "url": "https://open.spotify.com/artist/2ZvIFwl0BuQgHqWvDE80hC"
+        },
+        {
+          "name": "LoSin",
+          "url": "https://open.spotify.com/artist/2V2TjlO4cIpjrPqCHoKurj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175500,
+      "name": "Nur Dich",
+      "url": "https://open.spotify.com/track/0HADhMmMkB2BMPV0K2Hazp"
+    },
+    {
+      "album": {
         "name": "NUR DICH/SONST NICHTS",
         "url": "https://open.spotify.com/album/6a66shzhFfpOYzNsyg1edB"
       },
@@ -49282,7 +49352,7 @@
       ],
       "date_added": "2026-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 202160,
       "name": "Offensive",
       "url": "https://open.spotify.com/track/5mdyon1c8wQxEjb0tW5Wtb"
@@ -49922,7 +49992,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 163555,
       "name": "OMGott",
       "url": "https://open.spotify.com/track/4bLkgAJAirJLXfhK8nSDSJ"
@@ -75534,6 +75604,24 @@
       "duration_ms": 140202,
       "name": "Z0RNIG [2O24] \u2013 Niklas Dee & Berky Remix",
       "url": "https://open.spotify.com/track/78PEp6PRRLCCMlCVKjm7d9"
+    },
+    {
+      "album": {
+        "name": "Zahide Allein zu Haus",
+        "url": "https://open.spotify.com/album/7xbfFeNmQRgEovF4MPUZ12"
+      },
+      "artists": [
+        {
+          "name": "ZAH1DE",
+          "url": "https://open.spotify.com/artist/3efIR8hdrilpdBfWxVrxRd"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130920,
+      "name": "Zahide Allein zu Haus",
+      "url": "https://open.spotify.com/track/6pBp0n0YrQfrvvQdJ9S6S0"
     },
     {
       "album": {

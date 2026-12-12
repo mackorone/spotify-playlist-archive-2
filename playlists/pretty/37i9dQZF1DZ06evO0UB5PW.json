@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 65232,
+  "num_followers": 65244,
   "original_name": "This Is Mastodon",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAADRsP9TdYJAhM+StKMkBNHO",
+  "snapshot_id": "axnrgAAAAADax/68Hfb28Lik2xQVcPIt",
   "tracks": [
     {
       "added_at": null,
@@ -171,22 +171,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Crack the Skye",
-        "url": "https://open.spotify.com/album/2W2nqEKXWBorbq5yvm3jZg"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 346573,
-      "name": "Oblivion",
-      "url": "https://open.spotify.com/track/4Ynr1SPCeUI0W0YPeSFSIK"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Marrow Deep",
         "url": "https://open.spotify.com/album/0vg1J7pmgC1X7ZeGllEQGz"
       },
@@ -199,6 +183,22 @@
       "duration_ms": 337503,
       "name": "In the Ruins",
       "url": "https://open.spotify.com/track/0dM2ITdvGQT2yZUXQB1vUN"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Crack the Skye",
+        "url": "https://open.spotify.com/album/2W2nqEKXWBorbq5yvm3jZg"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 346573,
+      "name": "Oblivion",
+      "url": "https://open.spotify.com/track/4Ynr1SPCeUI0W0YPeSFSIK"
     },
     {
       "added_at": null,
@@ -767,6 +767,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Hunter",
+        "url": "https://open.spotify.com/album/1PadLnQYelMqqSlPbSEWZ1"
+      },
+      "artists": [
+        {
+          "name": "Mastodon",
+          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+        }
+      ],
+      "duration_ms": 207320,
+      "name": "Black Tongue",
+      "url": "https://open.spotify.com/track/0KdjtHI5Acg6SMoomxQaCb"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Cold Dark Place",
         "url": "https://open.spotify.com/album/6uSD9SU0j8xgQAIxzPg0Fv"
       },
@@ -779,22 +795,6 @@
       "duration_ms": 370160,
       "name": "North Side Star",
       "url": "https://open.spotify.com/track/5BLSVhMrtqVBjKREM6rY1z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Crack the Skye",
-        "url": "https://open.spotify.com/album/2W2nqEKXWBorbq5yvm3jZg"
-      },
-      "artists": [
-        {
-          "name": "Mastodon",
-          "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
-        }
-      ],
-      "duration_ms": 327480,
-      "name": "Quintessence",
-      "url": "https://open.spotify.com/track/7n2K9HW8OhwFpWEdzeYu79"
     },
     {
       "added_at": null,

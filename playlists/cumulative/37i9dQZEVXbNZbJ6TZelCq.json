@@ -1002,7 +1002,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 167578,
       "name": "7 din 7",
       "url": "https://open.spotify.com/track/0tFGvE5jMG4rl8e0gP71ti"
@@ -2620,7 +2620,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 182307,
       "name": "Am si haz",
       "url": "https://open.spotify.com/track/7L8qjpSEkDItxrcjoJrUlj"
@@ -3480,6 +3480,28 @@
       "duration_ms": 154668,
       "name": "Armasarul",
       "url": "https://open.spotify.com/track/1Gvn1rj3MMVE3wIkNRyJWa"
+    },
+    {
+      "album": {
+        "name": "Armasarul",
+        "url": "https://open.spotify.com/album/3S8YFmaqjys5NUhh6mVM5o"
+      },
+      "artists": [
+        {
+          "name": "TONI DE LA BRASOV",
+          "url": "https://open.spotify.com/artist/2xZQ4jYe1fZgPvxuQ8IyJp"
+        },
+        {
+          "name": "Roberto Bunea",
+          "url": "https://open.spotify.com/artist/6PNTQRRKYoEcbYa45TMMXl"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154668,
+      "name": "Armasarul",
+      "url": "https://open.spotify.com/track/3cqtI1spuRrSHPTmvJix6L"
     },
     {
       "album": {
@@ -11784,7 +11806,7 @@
       ],
       "date_added": "2025-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 161142,
       "name": "C\u00e2t vrei tu",
       "url": "https://open.spotify.com/track/1yEqRiWmIaETc2FRHn7Jnr"
@@ -16372,7 +16394,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 161843,
       "name": "Eu plec cu ea",
       "url": "https://open.spotify.com/track/6Kb5cFq5B3hGj5WPNSTg1T"
@@ -21796,7 +21818,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -32124,7 +32146,7 @@
       ],
       "date_added": "2026-02-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 189000,
       "name": "M\u0103 sun\u0103 nebunele",
       "url": "https://open.spotify.com/track/14WRFJcCJpyQnPAj4hv7O7"
@@ -46064,7 +46086,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 154453,
       "name": "SUPERSTAR",
       "url": "https://open.spotify.com/track/2wwfRK1GhLazSd54NVjR45"
@@ -50143,6 +50165,24 @@
     },
     {
       "album": {
+        "name": "Turbo tequila",
+        "url": "https://open.spotify.com/album/34cr0dou8laDyv2msPPVDN"
+      },
+      "artists": [
+        {
+          "name": "Costel Biju",
+          "url": "https://open.spotify.com/artist/1XDujSZXKFYhL3lb9HLHHY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168000,
+      "name": "Turbo tequila",
+      "url": "https://open.spotify.com/track/692n2Ux3uDN2cy1LrBqko8"
+    },
+    {
+      "album": {
         "name": "Most Wanted",
         "url": "https://open.spotify.com/album/42DkWsNfjrhOjSfiDPTBHK"
       },
@@ -51818,6 +51858,32 @@
     {
       "album": {
         "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
         "url": "https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x"
       },
       "artists": [
@@ -51836,7 +51902,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 187906,
       "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
       "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
@@ -54636,7 +54702,7 @@
       ],
       "date_added": "2026-07-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 139687,
       "name": "\u0218tiu ce vrea",
       "url": "https://open.spotify.com/track/45hU35nsO2MS8coV6qN4ns"

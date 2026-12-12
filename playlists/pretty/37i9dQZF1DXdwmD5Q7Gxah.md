@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdwmD5Q7Gxah.md) - [plain]
 
 > eilish constance 🤝 new york <a href="https://loremandfriends.substack.com/p/sincerely\-and\-always\-forever"> plus \~new substack ft Heathers & Sammie Pearson here\~</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,184,097 likes - 146 songs - 8 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,184,101 likes - 146 songs - 8 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [New york baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
+| 1 | [New York baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
 | 2 | [It Is What It Is](https://open.spotify.com/track/6c6t6DiEZweXRf7v0C8e6h) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE) | [Babylon](https://open.spotify.com/album/4L3rNOGiNwXAVy7q1drV8s) | 4:18 |
 | 3 | [mourning dove](https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs) | [smush](https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU) | [mourning dove](https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R) | 3:24 |
 | 4 | [Today \- 2011 Remaster](https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak) | [The Smashing Pumpkins](https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i) | [Siamese Dream \(Deluxe Edition\)](https://open.spotify.com/album/0bQglEvsHphrS19FGODEGo) | 3:21 |

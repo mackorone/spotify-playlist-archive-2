@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3H1QVmsldwybLKBNwpa8IA.md) - [plain]
 
 > All I Want For Christmas Is...this playlist! Listen to your fav holiday classics here\.  <a href="https://shop.sonymusic.ca/collections/holiday">Shop Here!</a>
 
-[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 35,742 likes - 180 songs - 9 hr 42 min
+[Filtr Canada	](https://open.spotify.com/user/filtr.ca) - 35,756 likes - 180 songs - 9 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

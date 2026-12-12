@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 
 > Äntligen fredag och ny musik från Joakim Berg, Korslagda och Terra med flera\. Happy New Music Friday!
 
-[Spotify](https://open.spotify.com/user/spotify) - 237,138 likes - 50 songs - 2 hr 45 min
+[Spotify](https://open.spotify.com/user/spotify) - 237,185 likes - 50 songs - 2 hr 45 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcecv7ESbOPu.md) - [plain]
 | 2 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 4:18 |
 | 3 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 |
 | 4 | [Dennis jag saknar dig](https://open.spotify.com/track/1Zz3d9vrP4BW8EFebHOiqm) | [Korslagda](https://open.spotify.com/artist/7uW0TRg4ie6mixKsuLEuAv) | [Dennis jag saknar dig](https://open.spotify.com/album/56gkINo3aP5VqYkl0cZM0R) | 4:22 |
-| 5 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 5 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 6 | [Dalal](https://open.spotify.com/track/6Ijsw2xPSFwkLJnMob5keq) | [Ricky Rich](https://open.spotify.com/artist/1gm1katIowFM22Ldqcw6DK) | [Dalal](https://open.spotify.com/album/4Ppq9t3vl5mCfjTizwxZHT) | 3:12 |
 | 7 | [Evighetsmaskin](https://open.spotify.com/track/2u0MoCvxYTD3PGzcWIqG3H) | [Terra ](https://open.spotify.com/artist/38KJOj7CCAHBDSLkjczak1) | [Evighetsmaskin](https://open.spotify.com/album/0U1fdauhba8m9wHvOxmkqF) | 3:25 |
 | 8 | [Surreal](https://open.spotify.com/track/15BFwNsXfRmJyLMdzMiZlu) | [Jasper Tygner](https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh), [Megra](https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok) | [Surreal](https://open.spotify.com/album/7xvpFo5XEShjQQsZGdav2o) | 3:34 |

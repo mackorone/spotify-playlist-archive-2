@@ -1,6 +1,6 @@
 {
   "description": "r\u00f8lp og s\u00e5nt",
-  "num_followers": 118444,
+  "num_followers": 118455,
   "original_name": "Livet p\u00e5 B\u00f8gda!",
   "owner": {
     "name": "Spotify",
@@ -551,6 +551,26 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
+        "name": "Naboen",
+        "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
+      },
+      "artists": [
+        {
+          "name": "Hagle",
+          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
+        },
+        {
+          "name": "Hver gang vi m\u00f8tes",
+          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+        }
+      ],
+      "duration_ms": 142295,
+      "name": "Naboen",
+      "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
+    },
+    {
+      "added_at": "2026-11-26 23:01:38",
+      "album": {
         "name": "Muggene Er Megasv\u00e6re (Elsker \u00d8l)",
         "url": "https://open.spotify.com/album/4wURA9nH08GrDdKEdw1pkw"
       },
@@ -575,22 +595,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Naboen",
-        "url": "https://open.spotify.com/album/0V83AYZQaHZLyc8Ej57Den"
+        "name": "Pakk m\u00e6 opp",
+        "url": "https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr"
       },
       "artists": [
         {
-          "name": "Hagle",
-          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
-        },
-        {
-          "name": "Hver gang vi m\u00f8tes",
-          "url": "https://open.spotify.com/artist/24Lqq3mnesl7IljSVFEBEO"
+          "name": "Ingrid V\u00e5rvik",
+          "url": "https://open.spotify.com/artist/0EZzUcdUUvHZbw77Cmy5uU"
         }
       ],
-      "duration_ms": 142295,
-      "name": "Naboen",
-      "url": "https://open.spotify.com/track/43Fe7HmRD4htXBxcRfBMzS"
+      "duration_ms": 164285,
+      "name": "Pakk m\u00e6 opp",
+      "url": "https://open.spotify.com/track/1ePTWidqjlndes66DLurmn"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -611,22 +627,6 @@
       "duration_ms": 227045,
       "name": "Bygdegut (her er eg)",
       "url": "https://open.spotify.com/track/5t4O0SahpSw7pavJBwGEC5"
-    },
-    {
-      "added_at": "2026-11-26 23:01:38",
-      "album": {
-        "name": "Pakk m\u00e6 opp",
-        "url": "https://open.spotify.com/album/2HhpzupuKkeUbaLo5XhqGr"
-      },
-      "artists": [
-        {
-          "name": "Ingrid V\u00e5rvik",
-          "url": "https://open.spotify.com/artist/0EZzUcdUUvHZbw77Cmy5uU"
-        }
-      ],
-      "duration_ms": 164285,
-      "name": "Pakk m\u00e6 opp",
-      "url": "https://open.spotify.com/track/1ePTWidqjlndes66DLurmn"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -787,18 +787,22 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Korr ska du g\u00e5",
-        "url": "https://open.spotify.com/album/3y9LzxIyZNrsTmdUgR7l89"
+        "name": "Dum i haue",
+        "url": "https://open.spotify.com/album/3OLp95GgOiPnnmiU0C5SFU"
       },
       "artists": [
         {
-          "name": "Harlekin",
-          "url": "https://open.spotify.com/artist/0GGmZz0VoDEve3it63Rtw1"
+          "name": "Sandra Lyng",
+          "url": "https://open.spotify.com/artist/6OS2jyNVjuVsvA63jsw3Rf"
+        },
+        {
+          "name": "Hagle",
+          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
         }
       ],
-      "duration_ms": 265121,
-      "name": "Korr ska du g\u00e5",
-      "url": "https://open.spotify.com/track/3HyN6W5BvRHxvs9DRAmo6C"
+      "duration_ms": 144808,
+      "name": "Dum i haue",
+      "url": "https://open.spotify.com/track/02V2PBxnk14EbrOaDmI0gU"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -823,22 +827,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Dum i haue",
-        "url": "https://open.spotify.com/album/3OLp95GgOiPnnmiU0C5SFU"
+        "name": "Korr ska du g\u00e5",
+        "url": "https://open.spotify.com/album/3y9LzxIyZNrsTmdUgR7l89"
       },
       "artists": [
         {
-          "name": "Sandra Lyng",
-          "url": "https://open.spotify.com/artist/6OS2jyNVjuVsvA63jsw3Rf"
-        },
-        {
-          "name": "Hagle",
-          "url": "https://open.spotify.com/artist/4gDfRB8znZzXih7iQ3pGeW"
+          "name": "Harlekin",
+          "url": "https://open.spotify.com/artist/0GGmZz0VoDEve3it63Rtw1"
         }
       ],
-      "duration_ms": 144808,
-      "name": "Dum i haue",
-      "url": "https://open.spotify.com/track/02V2PBxnk14EbrOaDmI0gU"
+      "duration_ms": 265121,
+      "name": "Korr ska du g\u00e5",
+      "url": "https://open.spotify.com/track/3HyN6W5BvRHxvs9DRAmo6C"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1007,18 +1007,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "F\u00f8r du g\u00e5r",
-        "url": "https://open.spotify.com/album/3ESeJbRLVfkCkQRCHo2Za2"
+        "name": "Bara vara med dig",
+        "url": "https://open.spotify.com/album/19crRDKzeSR2trs3X5DBXY"
       },
       "artists": [
         {
-          "name": "Odd Nordstoga",
-          "url": "https://open.spotify.com/artist/64zdCzD7lOFBTIpQBSH8Uv"
+          "name": "Kevin Boine",
+          "url": "https://open.spotify.com/artist/7vjysb7HY9cLyDyHCMEtZu"
         }
       ],
-      "duration_ms": 276493,
-      "name": "N\u00e5r t\u00e5rer fell",
-      "url": "https://open.spotify.com/track/3INwh9Vs7vPkqs5UVQFgBE"
+      "duration_ms": 161267,
+      "name": "Bara vara med dig",
+      "url": "https://open.spotify.com/track/6XyttiDC9XtzILqteIADau"
     },
     {
       "added_at": "2026-11-26 23:01:38",
@@ -1071,18 +1071,18 @@
     {
       "added_at": "2026-11-26 23:01:38",
       "album": {
-        "name": "Bara vara med dig",
-        "url": "https://open.spotify.com/album/19crRDKzeSR2trs3X5DBXY"
+        "name": "F\u00f8r du g\u00e5r",
+        "url": "https://open.spotify.com/album/3ESeJbRLVfkCkQRCHo2Za2"
       },
       "artists": [
         {
-          "name": "Kevin Boine",
-          "url": "https://open.spotify.com/artist/7vjysb7HY9cLyDyHCMEtZu"
+          "name": "Odd Nordstoga",
+          "url": "https://open.spotify.com/artist/64zdCzD7lOFBTIpQBSH8Uv"
         }
       ],
-      "duration_ms": 161267,
-      "name": "Bara vara med dig",
-      "url": "https://open.spotify.com/track/6XyttiDC9XtzILqteIADau"
+      "duration_ms": 276493,
+      "name": "N\u00e5r t\u00e5rer fell",
+      "url": "https://open.spotify.com/track/3INwh9Vs7vPkqs5UVQFgBE"
     },
     {
       "added_at": "2026-11-26 23:01:38",

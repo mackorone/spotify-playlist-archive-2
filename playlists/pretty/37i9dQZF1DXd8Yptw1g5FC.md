@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Semicenk ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 331,816 likes - 152 songs - 7 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 331,930 likes - 152 songs - 7 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 16 | [Blue Light](https://open.spotify.com/track/1ce6nybXxOc4uY8uh60l37) | [Dead Man's Bones](https://open.spotify.com/artist/66uU7VPJQ8eC06LAZyqYYk) | [Blue Light](https://open.spotify.com/album/3UaE6faHCkOnMiOozGjl7P) | 5:11 |
 | 17 | [Kalbin Mümkünleri](https://open.spotify.com/track/6KuZGwzlxVCxbPuhb24Pbf) | [Ayşegül Aldinç](https://open.spotify.com/artist/1pHd2SEhBRbA7RmMlaxT6v) | [Kalbin Mümkünleri](https://open.spotify.com/album/71DBAE0h4eXSyyWbfiA9nK) | 3:42 |
 | 18 | [Arkadaş \(feat\. Aylin Aslim\)](https://open.spotify.com/track/0PemtUrHowOIuXkSZjDlPH) | [Cem Adrian](https://open.spotify.com/artist/2AWUCT9xtcvkjpFq1ZgpPj), [Aylin Aslım](https://open.spotify.com/artist/17Ax2Mq0nn4I5PtBp4ieFW) | [Gökyüzümün Yıldızları 2](https://open.spotify.com/album/2mBsWYepYm80LtzQNsFJoi) | 2:42 |
-| 19 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 19 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 20 | [Al Ömrümü](https://open.spotify.com/track/5f2XTrvPHQ3X1xqWuycQev) | [Mahsun Kırmızıgül](https://open.spotify.com/artist/6MQG9Qgu1mfyG5AdqGWcnU) | [Gönlümdeki Şarkılar](https://open.spotify.com/album/0YxA1hamMWOzid8wTnOaGo) | 3:02 |
 | 21 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |
 | 22 | [Haddinden Fazla](https://open.spotify.com/track/0TLmb3WKUOftDNdjKWUXLD) | [Alişan](https://open.spotify.com/artist/321nPMiJ4ZY5ihxMz99R4J) | [Haddinden Fazla](https://open.spotify.com/album/1tGv8bt0B4uLYpzwGJ2KKu) | 3:10 |

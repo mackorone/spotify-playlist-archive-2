@@ -12678,7 +12678,7 @@
       ],
       "date_added": "2021-12-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 117146,
       "name": "Let It Snow! Let It Snow! Let It Snow!",
       "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
@@ -13258,7 +13258,7 @@
       ],
       "date_added": "2023-11-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 114437,
       "name": "Lost Angeles",
       "url": "https://open.spotify.com/track/11gTRcdz4wK32fghA2vrX7"
@@ -22048,7 +22048,7 @@
       ],
       "date_added": "2021-04-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 240400,
       "name": "Sweater Weather",
       "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"
@@ -26222,7 +26222,7 @@
       ],
       "date_added": "2025-08-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 202333,
       "name": "\u0410\u0444\u0438\u043d\u0438",
       "url": "https://open.spotify.com/track/0wcmkRMI8LXdwo33vu8onJ"
@@ -33024,7 +33024,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 201142,
       "name": "\u041a\u043e\u043b\u044c\u0454",
       "url": "https://open.spotify.com/track/6AH9lBlvDQprKRzzXjyCJ6"
@@ -35708,7 +35708,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 89665,
       "name": "\u043d\u0430\u0437\u0430\u0434 \u0432 \u043a\u0440\u0435\u0441\u0442\u044b",
       "url": "https://open.spotify.com/track/36zMpCNLEEpNWnFfVOzbt2"
@@ -36100,7 +36100,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 211480,
       "name": "\u041d\u0435 \u0441\u043a\u043b\u0430\u0434\u0430\u0454\u0442\u044c\u0441\u044f",
       "url": "https://open.spotify.com/track/0EgcN7UpBw1cxJhSmlQcQv"
@@ -37845,6 +37845,28 @@
     },
     {
       "album": {
+        "name": "\u041f\u0410\u0420\u0410\u041b\u0415\u041b\u042c\u041d\u0406",
+        "url": "https://open.spotify.com/album/02Uf9nWMIHN3ZTtRrHRf3H"
+      },
+      "artists": [
+        {
+          "name": "DOROFEEVA",
+          "url": "https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM"
+        },
+        {
+          "name": "Volodymyr Dantes",
+          "url": "https://open.spotify.com/artist/0eFAXtLIVxGHPJgUS8gI2E"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180468,
+      "name": "\u041f\u0410\u0420\u0410\u041b\u0415\u041b\u042c\u041d\u0406",
+      "url": "https://open.spotify.com/track/1DINY1ylW1Xv4cF88bOHXp"
+    },
+    {
+      "album": {
         "name": "\u041a\u0440\u0430\u0441\u043e\u0442\u0430 \u0438 \u0423\u0440\u043e\u0434\u0441\u0442\u0432\u043e",
         "url": "https://open.spotify.com/album/37GqOfeuzBtpj32ZG28SqH"
       },
@@ -38836,7 +38858,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 101538,
       "name": "\u041f\u043e\u0445\u0443\u0439",
       "url": "https://open.spotify.com/track/1QKOOGxybfFbr9CyIMACSD"
@@ -42688,7 +42710,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 117712,
       "name": "\u0442\u044b \u0432 \u043c\u043e\u0438\u0445 \u043c\u044b\u0441\u043b\u044f\u0445 \u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430",
       "url": "https://open.spotify.com/track/2U8v7jVPLiA3SgBdZ60wsH"
@@ -42710,7 +42732,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 117708,
       "name": "\u0442\u044b \u0432 \u043c\u043e\u0438\u0445 \u043c\u044b\u0441\u043b\u044f\u0445 \u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430",
       "url": "https://open.spotify.com/track/3wOM6MY3KmA5470mfYbH6K"
@@ -43302,7 +43324,7 @@
       ],
       "date_added": "2026-04-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 198774,
       "name": "\u0424\u0430\u043d\u0430\u0442",
       "url": "https://open.spotify.com/track/6WWFDQv2Fv4sVkvchrQPDu"
@@ -46036,7 +46058,7 @@
       ],
       "date_added": "2025-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 191815,
       "name": "\u044f\u043a\u0449\u043e \u0446\u0435 \u043d\u0435 \u043f\u043e-\u0441\u043f\u0440\u0430\u0432\u0436\u043d\u044c\u043e\u043c\u0443",
       "url": "https://open.spotify.com/track/5eCPcBBWHxkTJPJ92K2SoB"
@@ -46144,7 +46166,7 @@
       ],
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 188475,
       "name": "\u0406\u041a\u041e\u041d\u0410",
       "url": "https://open.spotify.com/track/69mUrTMQnNQlTcvFTTAwfA"

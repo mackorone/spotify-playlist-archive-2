@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXRzAsbxGrBZ.md) - [plain]
 
 > Get revived with some of the best Deep House South Africa has to offer\. Cover: Lady Deep SA
 
-[Spotify](https://open.spotify.com/user/spotify) - 123,148 likes - 74 songs - 8 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 123,201 likes - 74 songs - 8 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

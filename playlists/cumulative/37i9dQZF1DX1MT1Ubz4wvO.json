@@ -15317,6 +15317,24 @@
     },
     {
       "album": {
+        "name": "Ara\u00f1ado",
+        "url": "https://open.spotify.com/album/13SEnWmNZXwTUySrkkh2XO"
+      },
+      "artists": [
+        {
+          "name": "Yesan \u96ea\u5c71",
+          "url": "https://open.spotify.com/artist/6pJPxDgaE0H343SrASnY9J"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211105,
+      "name": "Carne, hueso & metal",
+      "url": "https://open.spotify.com/track/2DKc14tplEJfwrcjy12Kpm"
+    },
+    {
+      "album": {
         "name": "Caronte",
         "url": "https://open.spotify.com/album/5yo7CFgOvmnkr5jnhVW7wa"
       },
@@ -36723,7 +36741,7 @@
     },
     {
       "album": {
-        "name": "Eso que te Vuela la Cabeza",
+        "name": "Eso que te Vuela la Cabeza (Versi\u00f3n Extendida)",
         "url": "https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr"
       },
       "artists": [
@@ -36740,7 +36758,7 @@
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 199510,
-      "name": "Eso que te Vuela la Cabeza",
+      "name": "Eso que te Vuela la Cabeza - Versi\u00f3n Extendida",
       "url": "https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz"
     },
     {

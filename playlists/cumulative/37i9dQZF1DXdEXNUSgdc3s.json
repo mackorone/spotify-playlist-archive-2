@@ -239,6 +239,24 @@
     },
     {
       "album": {
+        "name": "Alpha Clarity 100 Hz - 108 Hz",
+        "url": "https://open.spotify.com/album/7dRhjbelIeepNT3lUt51TS"
+      },
+      "artists": [
+        {
+          "name": "Auvr\u0113",
+          "url": "https://open.spotify.com/artist/0W1xiJN2900ueri58uwQ7B"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163402,
+      "name": "Alpha Clarity 100 Hz - 108 Hz",
+      "url": "https://open.spotify.com/track/188G2aOJICaAHEv7sTt97Z"
+    },
+    {
+      "album": {
         "name": "Alpha Cognitive Drift 110 Hz - 118 Hz",
         "url": "https://open.spotify.com/album/5vBC7LtXMznXmbscdj3HzN"
       },
@@ -646,7 +664,7 @@
       ],
       "date_added": "2023-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 157785,
       "name": "Alpha Sinus - Ethereal Drift - 130 Hz -138 Hz",
       "url": "https://open.spotify.com/track/18dvsvmmW7E6VxiW4VxR97"
@@ -1006,7 +1024,7 @@
       ],
       "date_added": "2023-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 202583,
       "name": "Binaural Alpha Drone",
       "url": "https://open.spotify.com/track/57Ilh5Ja4DipqilIkfcYYW"
@@ -1060,7 +1078,7 @@
       ],
       "date_added": "2023-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 150093,
       "name": "Binaural Alpha Sinus 100 Hz - 108 Hz",
       "url": "https://open.spotify.com/track/5jybuYzW5AGQWMJNUh0URP"
@@ -1262,6 +1280,24 @@
       "duration_ms": 116657,
       "name": "Binaural Zone - Alpha 150",
       "url": "https://open.spotify.com/track/3RqXnLzRlFgWrVcIEYJ0sw"
+    },
+    {
+      "album": {
+        "name": "Bound by Fate Alpha 118Hz - 129Hz",
+        "url": "https://open.spotify.com/album/7HVeVLmsqHvnl7oOcrlxjO"
+      },
+      "artists": [
+        {
+          "name": "The Binaural Monk",
+          "url": "https://open.spotify.com/artist/5pvkT3ytMcvZhh1CqW2C6B"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142216,
+      "name": "Bound by Fate Alpha 118Hz - 129Hz",
+      "url": "https://open.spotify.com/track/5K27YUVuzdQnwIZEWeLtg5"
     },
     {
       "album": {
@@ -1586,6 +1622,24 @@
       "duration_ms": 160006,
       "name": "Fey Alpha 94 Hz - 102 Hz",
       "url": "https://open.spotify.com/track/1pCmjiamFyX6Wtk9dAirqA"
+    },
+    {
+      "album": {
+        "name": "Flourish Alpha 120 - 125 HZ",
+        "url": "https://open.spotify.com/album/7EkL0RBiZgrV6biUycf7vl"
+      },
+      "artists": [
+        {
+          "name": "No Mu",
+          "url": "https://open.spotify.com/artist/70BSj3w6zxGutR1twXq3UK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144500,
+      "name": "Flourish Alpha 120 - 125 HZ",
+      "url": "https://open.spotify.com/track/2ZX9AhB49Ri3543yH4Qxas"
     },
     {
       "album": {
@@ -2194,7 +2248,7 @@
       ],
       "date_added": "2023-08-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 130000,
       "name": "Moonlight",
       "url": "https://open.spotify.com/track/4IFiuqNlJQdkdd77b9OKUT"
@@ -2309,6 +2363,24 @@
     },
     {
       "album": {
+        "name": "Pale Light Alpha 104\u2013112hz (Binaural)",
+        "url": "https://open.spotify.com/album/6eQuAMUhdmLAVInnWWD0OV"
+      },
+      "artists": [
+        {
+          "name": "Mori Yume",
+          "url": "https://open.spotify.com/artist/1xvuRfFYi4NDXpoxY43kOm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172500,
+      "name": "Pale Light Alpha 104\u2013112hz (Binaural)",
+      "url": "https://open.spotify.com/track/6xzfvOjHak9bX9eobePjcI"
+    },
+    {
+      "album": {
         "name": "Pale Sky (Alpha 105hz - 115hz)",
         "url": "https://open.spotify.com/album/3alVl1qWPrVRjzmuNuXe2Y"
       },
@@ -2342,6 +2414,24 @@
       "duration_ms": 150000,
       "name": "Peace Dunes Alpha Sinus 60-70hz",
       "url": "https://open.spotify.com/track/1YOTfdj92R8NdcAOc7ra3n"
+    },
+    {
+      "album": {
+        "name": "Peaceful Passage Alpha 122Hz - 132Hz",
+        "url": "https://open.spotify.com/album/1LQJBIwruxqSbLnzTlOtVF"
+      },
+      "artists": [
+        {
+          "name": "The Binaural Monk",
+          "url": "https://open.spotify.com/artist/5pvkT3ytMcvZhh1CqW2C6B"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 147692,
+      "name": "Peaceful Passage Alpha 122Hz - 132Hz",
+      "url": "https://open.spotify.com/track/68Ie9WjuHxu23p6eXUDpSi"
     },
     {
       "album": {
@@ -2608,7 +2698,7 @@
       ],
       "date_added": "2023-04-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 140451,
       "name": "Sommernacht - Alpha Sinus 101Hz - 108Hz",
       "url": "https://open.spotify.com/track/6um6WVJVLw43yxPNtUlsPJ"

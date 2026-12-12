@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7HOk71GPfSw.md) - [plain]
 
 > dj, play your music in the club
 
-[Spotify](https://open.spotify.com/user/spotify) - 533,745 likes - 120 songs - 5 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 533,946 likes - 120 songs - 5 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -38,8 +38,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7HOk71GPfSw.md) - [plain]
 | 28 | [Myself](https://open.spotify.com/track/76m1kdZFiYnPA0JqyrcGZF) | [ericdoa](https://open.spotify.com/artist/4hR6Bm9YYtktXzjmKhb1Cn) | [Música Divino](https://open.spotify.com/album/6NqLdMLPJclg3oh5ele4al) | 2:40 |
 | 29 | [Through my teeth](https://open.spotify.com/track/5A6h3AGYtwRvP0zO8G0tN6) | [CMTEN](https://open.spotify.com/artist/3ReVTyprRfKmKquryr9UeA) | [I'm not dead yet](https://open.spotify.com/album/2lDAHANfuKJAu1w17E9Mhn) | 3:15 |
 | 30 | [backrooms](https://open.spotify.com/track/3ewmeCmzdzlJZH5OH7KIrw) | [dóttir.x](https://open.spotify.com/artist/7jq2vXolpLlHipMTPVeMR0) | [backrooms](https://open.spotify.com/album/6dJnYevBRoTbEoetqI8Aqy) | 3:29 |
-| 31 | [Pop Sound](https://open.spotify.com/track/2Vr416wqRU1gyfMfRjCeDf) | [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [Pop Sound](https://open.spotify.com/album/4HPptvfX1qbjvNQd9d20Ql) | 2:51 |
-| 32 | [rage is love](https://open.spotify.com/track/0j3PIcbsLPNfc4cssh99H3) | [Kill Eva](https://open.spotify.com/artist/6hKH8NJ9tDDqDEOWtiUntb), [¿¿¿](https://open.spotify.com/artist/4NGbyLLnXiqhCUBaB2zP2t) | [mir.sound](https://open.spotify.com/album/0j9DWVyM83G9Ff54LtJPYq) | 2:42 |
+| 31 | [rage is love](https://open.spotify.com/track/5yZE5a0wHO6X3zmvn2unVO) | [Kill Eva](https://open.spotify.com/artist/6hKH8NJ9tDDqDEOWtiUntb), [¿¿¿](https://open.spotify.com/artist/4NGbyLLnXiqhCUBaB2zP2t) | [mir.sound](https://open.spotify.com/album/42RWzwpF2YvHzKwHqU22sk) | 2:42 |
+| 32 | [Pop Sound](https://open.spotify.com/track/2Vr416wqRU1gyfMfRjCeDf) | [Kim Petras](https://open.spotify.com/artist/3Xt3RrJMFv5SZkCfUE8C1J) | [Pop Sound](https://open.spotify.com/album/4HPptvfX1qbjvNQd9d20Ql) | 2:51 |
 | 33 | [Warhorse](https://open.spotify.com/track/6QtdNJhSCP7XgTDJL2BlJ7) | [2hollis](https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG) | [Warhorse](https://open.spotify.com/album/1e8cp3UgVJORQmHWHjvRiq) | 4:00 |
 | 34 | [toi et moi](https://open.spotify.com/track/0sTzF7fBV9S2mtyPvT77Cg) | [HALO](https://open.spotify.com/artist/7xWSJDc5wUpKp4jxGEKNSk) | [forever](https://open.spotify.com/album/1pL88HlG08LipEgku7MIGg) | 0:58 |
 | 35 | [Crash](https://open.spotify.com/track/06P0eISbnaU1FOuuJAjAg2) | [aftrr!](https://open.spotify.com/artist/6Twj8lltC7kWfs3G8TMr1u) | [Crash](https://open.spotify.com/album/6iyZGJYs5Hcis6MkGrte6F) | 4:27 |
@@ -129,4 +129,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7HOk71GPfSw.md) - [plain]
 | 119 | [Starlight](https://open.spotify.com/track/0MyLQnZpkAVz73R8nCZyMn) | [Danny L Harle](https://open.spotify.com/artist/1PNvaesh1mkKZucGhBuqgD), [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [Starlight](https://open.spotify.com/album/1dQoYygKLSNNGvJuLwYMfI) | 3:39 |
 | 120 | [Hot Fun](https://open.spotify.com/track/2E3p2VCXYQMgxtwDt9dLDO) | [The Hellp](https://open.spotify.com/artist/5DslL3PUa3BcRlCCEP64A4) | [Hot Fun](https://open.spotify.com/album/4PzhTCrRTncrgOvGcOYpud) | 3:14 |
 
-Snapshot ID: `AAAAALrfmENASq9/VcSdn2UnFVVKIdel`
+Snapshot ID: `AAAAAIMMn3LKpY0M6Q4PAY6EySoQLTKJ`

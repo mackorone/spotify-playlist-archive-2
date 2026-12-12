@@ -1,13 +1,81 @@
 {
-  "description": "The newest and best Hip-Hop updated weekly! Cover: Lil Baby",
+  "description": "The newest and best Hip-Hop updated weekly! Cover: Wale",
   "num_followers": 22744,
   "original_name": "Hip-Hop Pulse",
   "owner": {
     "name": "uDiscover Canada",
     "url": "https://open.spotify.com/user/digsterca"
   },
-  "snapshot_id": "AAAlcLOhvuqmd6IHZWhQikeIh1FJOL9G",
+  "snapshot_id": "AAAldlSUmuuMpKBqp+gioPYQYZlb052c",
   "tracks": [
+    {
+      "added_at": "2026-12-11 15:22:24",
+      "album": {
+        "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+        "url": "https://open.spotify.com/album/0vjCjrezbR6MCymfzcs2pY"
+      },
+      "artists": [
+        {
+          "name": "Wale",
+          "url": "https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE"
+        },
+        {
+          "name": "Summer Walker",
+          "url": "https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS"
+        }
+      ],
+      "duration_ms": 223861,
+      "name": "Fly Away Pt. 2 (feat. Summer Walker)",
+      "url": "https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6"
+    },
+    {
+      "added_at": "2026-12-11 15:22:04",
+      "album": {
+        "name": "4 Your Eyez Only (10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/2oPJrl4fP3FV5hUuNw11Gy"
+      },
+      "artists": [
+        {
+          "name": "J. Cole",
+          "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+        }
+      ],
+      "duration_ms": 358800,
+      "name": "Javari",
+      "url": "https://open.spotify.com/track/3k9JIYED1f0N2VqLsfsume"
+    },
+    {
+      "added_at": "2026-12-11 15:22:24",
+      "album": {
+        "name": "K Like A Russian",
+        "url": "https://open.spotify.com/album/4m1WTE7Q8zlLNAJ63tX5zR"
+      },
+      "artists": [
+        {
+          "name": "Juice WRLD",
+          "url": "https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz"
+        }
+      ],
+      "duration_ms": 253376,
+      "name": "K Like A Russian",
+      "url": "https://open.spotify.com/track/2FeFbzOyLl8SBwcIsLAiHG"
+    },
+    {
+      "added_at": "2026-12-04 21:55:49",
+      "album": {
+        "name": "Draft Day",
+        "url": "https://open.spotify.com/album/2NVz064wIitXZaBqMUQvNP"
+      },
+      "artists": [
+        {
+          "name": "Casper TNG",
+          "url": "https://open.spotify.com/artist/2YqKOT955onYp7NLWySVZ6"
+        }
+      ],
+      "duration_ms": 155520,
+      "name": "Trap 4 a Year II",
+      "url": "https://open.spotify.com/track/67IaxrIoCn7GbcNF2E57f6"
+    },
     {
       "added_at": "2026-12-04 21:55:49",
       "album": {
@@ -47,22 +115,6 @@
       "duration_ms": 169759,
       "name": "Why Not? (feat. Quavo & Loe Shimmy)",
       "url": "https://open.spotify.com/track/3ag3REuwHRHF8kYQffQ8pn"
-    },
-    {
-      "added_at": "2026-12-04 21:55:49",
-      "album": {
-        "name": "Draft Day",
-        "url": "https://open.spotify.com/album/2NVz064wIitXZaBqMUQvNP"
-      },
-      "artists": [
-        {
-          "name": "Casper TNG",
-          "url": "https://open.spotify.com/artist/2YqKOT955onYp7NLWySVZ6"
-        }
-      ],
-      "duration_ms": 155520,
-      "name": "Trap 4 a Year II",
-      "url": "https://open.spotify.com/track/67IaxrIoCn7GbcNF2E57f6"
     },
     {
       "added_at": "2026-12-04 21:55:49",

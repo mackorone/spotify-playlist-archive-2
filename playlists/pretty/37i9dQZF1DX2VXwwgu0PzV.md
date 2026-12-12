@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 
 > Music for when you've got your Jesus on and your swag up \. Cover: yoyo michael
 
-[Spotify](https://open.spotify.com/user/spotify) - 89,819 likes - 100 songs - 5 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 89,830 likes - 100 songs - 5 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2VXwwgu0PzV.md) - [plain]
 | 26 | [THIS TIME](https://open.spotify.com/track/4qQnE3h0MFG4jVK9suAXQZ) | [Jennifer Ahonen](https://open.spotify.com/artist/2qDngxRoJC05fBkcOhDyq9), [Lapel J Datpastorboi](https://open.spotify.com/artist/1XAFWrXyu7iWY0ZixxUYL6) | [THIS TIME](https://open.spotify.com/album/2t4DXIFaMmY3bPnZmON1Uz) | 3:02 |
 | 27 | [Big God](https://open.spotify.com/track/7FaY3yB1xxFMl2EFQ6D9FP) | [Tim Godfrey](https://open.spotify.com/artist/509E47UmbRPKWPXOMaieh2), [Fearless Community](https://open.spotify.com/artist/6E4YUnHFOOfL57krwBfgYl), [Anderson](https://open.spotify.com/artist/02wBwVMJJNtSrBn4cPAFoL) | [Chapter Two](https://open.spotify.com/album/2p4X4NeE0njaWyPARWA53P) | 10:57 |
 | 28 | [11TH HOUR](https://open.spotify.com/track/1OKwEVnZegyGtxgkmp62xB) | [Kwate](https://open.spotify.com/artist/7uoZ9vBWtmWNKqObQO5DuA), [Timaya](https://open.spotify.com/artist/7gEgjd9W1P1iAD9FbubrqC) | [11TH HOUR](https://open.spotify.com/album/5N1dQ8pWRPurwQ42Q68hZy) | 2:52 |
-| 29 | [Greatful](https://open.spotify.com/track/4caK0DAF5by2I7ZZwbsJnM) | [Steady Okurame](https://open.spotify.com/artist/64Wsmm4lbVQA1rGHfnpe8E) | [Grateful](https://open.spotify.com/album/68MS3x7no8zt1QvbT8A3Gv) | 3:01 |
+| 29 | [Grateful](https://open.spotify.com/track/4caK0DAF5by2I7ZZwbsJnM) | [Steady Okurame](https://open.spotify.com/artist/64Wsmm4lbVQA1rGHfnpe8E) | [Grateful](https://open.spotify.com/album/68MS3x7no8zt1QvbT8A3Gv) | 3:01 |
 | 30 | [Unending Joy](https://open.spotify.com/track/5Ze3zGf8vy3KNI64MAyOXa) | [Moses Bliss](https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [Unending Joy](https://open.spotify.com/album/1JlSlgPAX5ES1G05LZJESr) | 9:45 |
 | 31 | [NO WEAPON](https://open.spotify.com/track/6N6HfrP1uSQUKrRDbKr8eF) | [Ko'rale](https://open.spotify.com/artist/4Fvr1wBzDl0Qy3QwcbAVnS), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [NO WEAPON](https://open.spotify.com/album/4AL9RAMDeyI71r8D09jOlj) | 10:11 |
 | 32 | [Niwe](https://open.spotify.com/track/6nDaMbeanrAJHZyjUy1TGZ) | [Thomas Deril](https://open.spotify.com/artist/6h3IDfwIKBMPyEcRYL2aOm), [Min Favour](https://open.spotify.com/artist/6pVEZiEgSDOjJv8WKaSRUl) | [Hello Tomorrow](https://open.spotify.com/album/64evbAiFpQwYeodpvIiZp3) | 4:32 |

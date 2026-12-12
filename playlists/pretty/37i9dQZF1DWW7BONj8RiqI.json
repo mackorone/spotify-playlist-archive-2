@@ -1,6 +1,6 @@
 {
   "description": "The Soca hits we all love from back then til right now. Cover: V'ghn, for <a href=spotify:playlist:37i9dQZF1DX0rM1NjYKMJa> Carnival Sounds Live 2026.</a>",
-  "num_followers": 252011,
+  "num_followers": 252042,
   "original_name": "Massive Soca Hits",
   "owner": {
     "name": "Spotify",
@@ -835,26 +835,6 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "CAPITAL",
-        "url": "https://open.spotify.com/album/7fYU36Z3zAiDrhWsDlObyw"
-      },
-      "artists": [
-        {
-          "name": "Mical Teja",
-          "url": "https://open.spotify.com/artist/3hAEV7AsItFtYdftNNxSMu"
-        },
-        {
-          "name": "Patrice Roberts",
-          "url": "https://open.spotify.com/artist/0crMctn4iXaE3XCHpeBkOt"
-        }
-      ],
-      "duration_ms": 196500,
-      "name": "CAPITAL",
-      "url": "https://open.spotify.com/track/2nxS7kXeWZmbYltXuIV14k"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
         "name": "Down Dey",
         "url": "https://open.spotify.com/album/246WFT6xDiyEoqaAy7YH8F"
       },
@@ -871,6 +851,26 @@
       "duration_ms": 133141,
       "name": "Down Dey",
       "url": "https://open.spotify.com/track/7AGm3aWTaC7LRni0xcrhMw"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
+        "name": "CAPITAL",
+        "url": "https://open.spotify.com/album/7fYU36Z3zAiDrhWsDlObyw"
+      },
+      "artists": [
+        {
+          "name": "Mical Teja",
+          "url": "https://open.spotify.com/artist/3hAEV7AsItFtYdftNNxSMu"
+        },
+        {
+          "name": "Patrice Roberts",
+          "url": "https://open.spotify.com/artist/0crMctn4iXaE3XCHpeBkOt"
+        }
+      ],
+      "duration_ms": 196500,
+      "name": "CAPITAL",
+      "url": "https://open.spotify.com/track/2nxS7kXeWZmbYltXuIV14k"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1195,18 +1195,22 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "Anxiety",
-        "url": "https://open.spotify.com/album/6W7sCrkEdeoBuiZOdL0Fzq"
+        "name": "Blockbuster Riddim",
+        "url": "https://open.spotify.com/album/4SJV6OFqadRJCroiyZJ2Rr"
       },
       "artists": [
         {
-          "name": "Patrice Roberts",
-          "url": "https://open.spotify.com/artist/0crMctn4iXaE3XCHpeBkOt"
+          "name": "Full Blown",
+          "url": "https://open.spotify.com/artist/3zbOZ8HVaeogc99IuaBinC"
+        },
+        {
+          "name": "Tano",
+          "url": "https://open.spotify.com/artist/0e4gZp0pGSUYifNYGse8U1"
         }
       ],
-      "duration_ms": 220500,
-      "name": "Anxiety",
-      "url": "https://open.spotify.com/track/1u2lFfwvfAeqsxIsB5AEeX"
+      "duration_ms": 197607,
+      "name": "One For The Team",
+      "url": "https://open.spotify.com/track/1hEcR23cJ3K9GRlEPsvavJ"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1243,22 +1247,18 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "Blockbuster Riddim",
-        "url": "https://open.spotify.com/album/4SJV6OFqadRJCroiyZJ2Rr"
+        "name": "Anxiety",
+        "url": "https://open.spotify.com/album/6W7sCrkEdeoBuiZOdL0Fzq"
       },
       "artists": [
         {
-          "name": "Full Blown",
-          "url": "https://open.spotify.com/artist/3zbOZ8HVaeogc99IuaBinC"
-        },
-        {
-          "name": "Tano",
-          "url": "https://open.spotify.com/artist/0e4gZp0pGSUYifNYGse8U1"
+          "name": "Patrice Roberts",
+          "url": "https://open.spotify.com/artist/0crMctn4iXaE3XCHpeBkOt"
         }
       ],
-      "duration_ms": 197607,
-      "name": "One For The Team",
-      "url": "https://open.spotify.com/track/1hEcR23cJ3K9GRlEPsvavJ"
+      "duration_ms": 220500,
+      "name": "Anxiety",
+      "url": "https://open.spotify.com/track/1u2lFfwvfAeqsxIsB5AEeX"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1583,18 +1583,18 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "Search Party",
-        "url": "https://open.spotify.com/album/5u8anZBLJ122fh1jpVnt3g"
+        "name": "Spoil You",
+        "url": "https://open.spotify.com/album/05O8Va1zg6YGzpSv6jHBsb"
       },
       "artists": [
         {
-          "name": "Preedy",
-          "url": "https://open.spotify.com/artist/5WYAHpwcYoSdCz5nXebrKn"
+          "name": "Shemmy J",
+          "url": "https://open.spotify.com/artist/4FqeF4EINBD7lE3ulmExh2"
         }
       ],
-      "duration_ms": 206609,
-      "name": "Search Party",
-      "url": "https://open.spotify.com/track/32vazc4u4mcNMIc9TBQguB"
+      "duration_ms": 188842,
+      "name": "Spoil You",
+      "url": "https://open.spotify.com/track/1PR6TnBCQncxQPtUC3o0ZE"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1615,18 +1615,18 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
-        "name": "Spoil You",
-        "url": "https://open.spotify.com/album/05O8Va1zg6YGzpSv6jHBsb"
+        "name": "Search Party",
+        "url": "https://open.spotify.com/album/5u8anZBLJ122fh1jpVnt3g"
       },
       "artists": [
         {
-          "name": "Shemmy J",
-          "url": "https://open.spotify.com/artist/4FqeF4EINBD7lE3ulmExh2"
+          "name": "Preedy",
+          "url": "https://open.spotify.com/artist/5WYAHpwcYoSdCz5nXebrKn"
         }
       ],
-      "duration_ms": 188842,
-      "name": "Spoil You",
-      "url": "https://open.spotify.com/track/1PR6TnBCQncxQPtUC3o0ZE"
+      "duration_ms": 206609,
+      "name": "Search Party",
+      "url": "https://open.spotify.com/track/32vazc4u4mcNMIc9TBQguB"
     },
     {
       "added_at": "2026-08-20 14:00:42",
@@ -1667,6 +1667,22 @@
     {
       "added_at": "2026-08-20 14:00:42",
       "album": {
+        "name": "Bam Bam",
+        "url": "https://open.spotify.com/album/5AdNVvhnCuLZgPbqfmZU2W"
+      },
+      "artists": [
+        {
+          "name": "Lil Rick",
+          "url": "https://open.spotify.com/artist/1qKzKUnuQsjB83hBZffoq0"
+        }
+      ],
+      "duration_ms": 167019,
+      "name": "Bam Bam",
+      "url": "https://open.spotify.com/track/3TP4bqNjBsCma8WJvkhYtP"
+    },
+    {
+      "added_at": "2026-08-20 14:00:42",
+      "album": {
         "name": "Rock It",
         "url": "https://open.spotify.com/album/34oWtMuSUjNjLaMvAjL2tP"
       },
@@ -1691,22 +1707,6 @@
       "duration_ms": 164409,
       "name": "Rock It",
       "url": "https://open.spotify.com/track/2VZlQCR2NlWD7NWEUjIQMA"
-    },
-    {
-      "added_at": "2026-08-20 14:00:42",
-      "album": {
-        "name": "Bam Bam",
-        "url": "https://open.spotify.com/album/5AdNVvhnCuLZgPbqfmZU2W"
-      },
-      "artists": [
-        {
-          "name": "Lil Rick",
-          "url": "https://open.spotify.com/artist/1qKzKUnuQsjB83hBZffoq0"
-        }
-      ],
-      "duration_ms": 167019,
-      "name": "Bam Bam",
-      "url": "https://open.spotify.com/track/3TP4bqNjBsCma8WJvkhYtP"
     },
     {
       "added_at": "2026-08-20 14:00:42",

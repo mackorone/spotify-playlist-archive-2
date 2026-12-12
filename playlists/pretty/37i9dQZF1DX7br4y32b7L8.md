@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7br4y32b7L8.md) - [plain]
 
 > \#fyp songs voor je playlist: Dopebwoy 'Motion', Issah & Frenna, Shotta's, No Scrubs, Mi Chico en meer...
 
-[Spotify](https://open.spotify.com/user/spotify) - 52,548 likes - 60 songs - 2 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 52,557 likes - 60 songs - 2 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

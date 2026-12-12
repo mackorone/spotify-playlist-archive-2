@@ -4,7 +4,7 @@
 
 > Brand new music from Steve Aoki’s Dim Mak Records, updated every week!
 
-595 songs - 1 day 4 hr 21 min
+597 songs - 1 day 4 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -226,6 +226,7 @@
 | [Hachiroku](https://open.spotify.com/track/1i4abDsWpBNJZ0FIwxcwZi) | [CHYL](https://open.spotify.com/artist/15HOfHbNWedCAcJ3Cm1mbc), [R7CKY](https://open.spotify.com/artist/7nwTgB0QOv2yGprKxofyT8) | [Mini Motors](https://open.spotify.com/album/1wZ4JnsQ0Lfert1OwBrc2H) | 2:53 | 2023-07-24 | 2023-12-14 |
 | [Halfstep](https://open.spotify.com/track/2vVYYm1KgXXQ6QjKTTdiDl) | [TRICKSTAR](https://open.spotify.com/artist/6ZwAfJfUZZObHgUodhLBj5) | [Halfstep](https://open.spotify.com/album/45zfCS0r1tr0HyxcNFIXsA) | 2:31 | 2025-09-12 |  |
 | [Hands Up](https://open.spotify.com/track/3WCxK21BE4ar25o8hYUsWn) | [Deorro](https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR), [Dave Mak](https://open.spotify.com/artist/3L17EqHYfIfGDdsf9vc05U), [Scheffwell](https://open.spotify.com/artist/6jcN72tgLCU7POn5N2834e) | [Hands Up](https://open.spotify.com/album/0H0NrzTM22cyfL4jXEySzf) | 2:11 | 2023-11-22 | 2025-04-27 |
+| [Hands Up \- Deorro & Dave Mak Hard Remix](https://open.spotify.com/track/1fS7PVx6GVd20vub4RhGVZ) | [Deorro](https://open.spotify.com/artist/6VD4UEUPvtsemqD3mmTqCR), [Dave Mak](https://open.spotify.com/artist/3L17EqHYfIfGDdsf9vc05U), [Nico La Nova](https://open.spotify.com/artist/0lTU6uFgbYZ37bZDNy0pbK) | [Hands Up \(Deorro & Dave Mak Hard Remix\)](https://open.spotify.com/album/0DPuaLpBB1YgNID3NudibS) | 2:05 | 2026-12-12 |  |
 | [HARIKĒN](https://open.spotify.com/track/3rC44MszjGBcK7gYRHWFDh) | [shndō](https://open.spotify.com/artist/2AGKq9TDZ4m5cuSvFEShjH) | [HARIKĒN](https://open.spotify.com/album/1b7O6M1X2z1ZGv3KbwKw2e) | 2:40 | 2023-08-04 | 2025-04-27 |
 | [Haunted](https://open.spotify.com/track/6OhmXq1u2nB8Wrm5wuPrqs) | [4B](https://open.spotify.com/artist/0LIl9fjMPEZp8UDiL8Yuo4) | [Haunted](https://open.spotify.com/album/25az9xpMDxpmAzCTCwX7hf) | 2:35 | 2023-11-22 | 2025-04-27 |
 | [Head Rush](https://open.spotify.com/track/4DPekWzLEoCJdJErOexV84) | [Steve Aoki](https://open.spotify.com/artist/77AiFEVeAVj2ORpC85QVJs), [KAAZE](https://open.spotify.com/artist/6WGE3kO8ULME2ErBcOksSR), [Sarah de Warren](https://open.spotify.com/artist/2V431yZGG08uroH2CZAgur) | [Head Rush](https://open.spotify.com/album/208R9Hzer2ptU4r0dPrC2k) | 2:38 | 2025-12-19 |  |
@@ -450,6 +451,7 @@
 | [Pump It Up](https://open.spotify.com/track/3LBjEgzayDLlB72ItAfFMP) | [Saint Punk](https://open.spotify.com/artist/0oad1RRAiN1UpaOWbIB0EW) | [Pump It Up](https://open.spotify.com/album/4JG7RhBm4wxPCPG3ZUBl3T) | 2:24 | 2023-07-14 | 2025-04-27 |
 | [Push It](https://open.spotify.com/track/2K1613LBzxXXXlJGunZcLd) | [Slushii](https://open.spotify.com/artist/41rVuRHYAiH7ltBTHVR9We), [Nitro Fun](https://open.spotify.com/artist/4XU5f8nGiPMr6eetud6epC), [Bok Nero](https://open.spotify.com/artist/7rnzdGq1qPizursGNI1P0V) | [Push It](https://open.spotify.com/album/7uulMJZsnWA6PS32T4tGpO) | 2:50 | 2022-07-29 | 2023-12-14 |
 | [Push Me](https://open.spotify.com/track/6IEEEHLFO50U9gs9hDj1Tk) | [Dannic](https://open.spotify.com/artist/1PFc84GHTYPL0G12JHh9Mc) | [Push Me](https://open.spotify.com/album/2jR3DoAR0UECP35xwdxJGt) | 2:51 | 2025-02-21 |  |
+| [R.A.M.E.N.](https://open.spotify.com/track/5liBmBZtI78VyafYQtpY1Q) | [tamanaramen](https://open.spotify.com/artist/06rauF4YCx0U1NALbqdlE3), [MIYACHI](https://open.spotify.com/artist/04mGcrL09AEKdlGVrjpf1P) | [R.A.M.E.N.](https://open.spotify.com/album/5pdqPF0QHvbnaCfzYxoOcY) | 3:04 | 2026-12-12 |  |
 | [RAGE](https://open.spotify.com/track/37Q1w8I8QEfBT9FBfnkHV0) | [MOGUAI](https://open.spotify.com/artist/4xgFgBZ7CRtgtHcziClOwQ) | [RAGE](https://open.spotify.com/album/0dZNT6EBkDwihQ0TcK3Zpd) | 2:50 | 2026-03-06 |  |
 | [Reasonable \(feat\. Reo Cragun\)](https://open.spotify.com/track/1odOduCxOZNip4JgVPUO53) | [4B](https://open.spotify.com/artist/0LIl9fjMPEZp8UDiL8Yuo4), [Shotgun Knights](https://open.spotify.com/artist/1TyxDj5u85Ur5LwVN2qalm), [Reo Cragun](https://open.spotify.com/artist/08v1r0jqDyvSo2LtSqHxcy) | [Reasonable \(feat\. Reo Cragun\)](https://open.spotify.com/album/3MoMFWL1rvsgijVlxzN9cA) | 2:25 | 2024-11-22 | 2025-04-27 |
 | [Rebel](https://open.spotify.com/track/2Iy9lNbtDPhHn6mmk9EGRS) | [Thomas Gold](https://open.spotify.com/artist/1XLjkBxFokuDTlHt0mQkRe), [Barmuda](https://open.spotify.com/artist/5SoTfJZxWxfm9TkVEkvcLM) | [Rebel](https://open.spotify.com/album/6ShMX20b0dAz1eymNXGfz8) | 2:45 | 2025-10-17 |  |

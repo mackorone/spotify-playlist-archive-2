@@ -12890,6 +12890,24 @@
     {
       "album": {
         "name": "Bass Down Low",
+        "url": "https://open.spotify.com/album/4Tu2H7Fah8d4jeljl3msIc"
+      },
+      "artists": [
+        {
+          "name": "TARIA",
+          "url": "https://open.spotify.com/artist/7wFgUwHfXsRgNtLrKkRdpE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 106451,
+      "name": "Bass Down Low",
+      "url": "https://open.spotify.com/track/1N590q13cjZ61GOHiwtXTD"
+    },
+    {
+      "album": {
+        "name": "Bass Down Low",
         "url": "https://open.spotify.com/album/6oGqyOPUl1X61NBepbnBnt"
       },
       "artists": [
@@ -12900,7 +12918,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 106451,
       "name": "Bass Down Low",
       "url": "https://open.spotify.com/track/2M5GCI2AoCClZrBBjRISzA"

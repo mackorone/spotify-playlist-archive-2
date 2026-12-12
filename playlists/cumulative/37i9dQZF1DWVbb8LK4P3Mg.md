@@ -2,9 +2,9 @@
 
 ### [Christmas K\-Pop \(크리스마스 케이팝\)](https://open.spotify.com/playlist/37i9dQZF1DWVbb8LK4P3Mg)
 
-> Enjoy the wonderful holiday season with K\-Pop! \(Cover: Junggigo\)
+> Enjoy the wonderful holiday season with K\-Pop! \(Cover: Chuu\)
 
-269 songs - 15 hr 33 min
+270 songs - 15 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | [Dear My Winter](https://open.spotify.com/track/7sqtyHfTHtkLtnxuQ3ttvo) | [죠지](https://open.spotify.com/artist/0MoN0PUslF5GIOPK5f7bfr), [츄\(Chuu\)](https://open.spotify.com/artist/2rEkanqYeFOVdPNUhNCkDL) | [Dear My Winter](https://open.spotify.com/album/5SxFwvCLUU5zXwHdNSlFnN) | 3:20 | 2022-12-07 | 2024-12-30 |
 | [Dear Santa](https://open.spotify.com/track/7Do5qY5GCZr0T2wk3eKzmi) | [Girls' Generation\-TTS](https://open.spotify.com/artist/7AKHnZVqwXYuUwWJ8UGL5q) | [Dear Santa \- X\-Mas Special](https://open.spotify.com/album/2nFsRoEaoFtISD0Czsvx2x) | 3:58 | 2021-12-21 | 2022-07-29 |
 | [Dear Santa](https://open.spotify.com/track/7khMBZeWJMPIyHehQ5aXuf) | [Girls' Generation\-TTS](https://open.spotify.com/artist/7AKHnZVqwXYuUwWJ8UGL5q) | [Dear Santa \- X\-Mas Special](https://open.spotify.com/album/0OES8nSgtEOXl1RgmXMkrj) | 3:58 | 2021-12-21 | 2024-04-19 |
+| [Deep White](https://open.spotify.com/track/0OF4hICCtk3DJDKldqxnDY) | [JINYOUNG](https://open.spotify.com/artist/0GsGBWIkeFJxFllGUemX5i) | [Deep White](https://open.spotify.com/album/5ZNWN9mFs5KhPUctDTSW9Y) | 3:28 | 2026-12-12 |  |
 | [Ditto \(250 Remix\)](https://open.spotify.com/track/6JVXVLqCPaodBSEwRFUN8w) | [NewJeans](https://open.spotify.com/artist/6HvZYsbFfjnjFrWF950C9d) | [NJWMX](https://open.spotify.com/album/6XRGc3GNodkhSrPwHnx1KX) | 3:21 | 2025-11-06 |  |
 | [Dynamite \(Holiday Remix\)](https://open.spotify.com/track/71g5YNZv9ysuAZVPuxOmiC) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [Dynamite \(Holiday Remix\)](https://open.spotify.com/album/2JBcpvNYviZ9VYva3jRPsd) | 3:33 | 2021-12-21 | 2024-04-19 |
 | [Dynamite \- Holiday Remix](https://open.spotify.com/track/6SM3TJaWkmT8Iq8l9J0BIS) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [Dynamite \(Holiday Remix\)](https://open.spotify.com/album/3HVNK5OxW9qfkySXjHWehH) | 3:33 | 2021-12-21 | 2022-07-29 |
@@ -80,7 +81,7 @@
 | [Falling](https://open.spotify.com/track/0KFQoeuppOmhNDcJzoqZyr) | [Seo In Guk](https://open.spotify.com/artist/433F0GjVZRnsjP8ztGEso1), [VIXX](https://open.spotify.com/artist/5BkB3rXc0qIdUtuEnhbK0A), [gugudan](https://open.spotify.com/artist/0h7XZWgoxlY49uSUj7MVRY), [Park Yunha](https://open.spotify.com/artist/34nTe3ixEmbYyzsiLJeEUq), [Park JungA](https://open.spotify.com/artist/4aqjsIDcJwUVjq9vQbjlll), [Kim Gyu Sun](https://open.spotify.com/artist/1HvRGOiUGvQUxCLwgcx4O8), [Kim Ye\-Won](https://open.spotify.com/artist/5W20UGfzUOyZyAnq5VAuqJ), [Ji Yul](https://open.spotify.com/artist/67N0u1LXlfqz51c7a78qPm) | [Jelly Box Jelly Christmas 2016](https://open.spotify.com/album/5c4RIUO2CA2P0gUopDP3na) | 4:09 | 2021-12-21 | 2024-03-08 |
 | [Fallin’ in the Christmas love](https://open.spotify.com/track/6p28cXqSTBxaXKTtIKv9PF) | [NTX](https://open.spotify.com/artist/49DJRZw2T9mtMBpXkdQPCL) | [X\-Present](https://open.spotify.com/album/6g8ILyk6RmulQbdosbetPg) | 4:06 | 2024-01-08 | 2025-08-01 |
 | [Feeling You](https://open.spotify.com/track/5wvADQcJzUbNE1s1SnKTC3) | [muhpy](https://open.spotify.com/artist/1Frp4xDTDbK5zPvabWGah4) | [Feeling You](https://open.spotify.com/album/0l1XFnHjuGUgWQd3ELfi6c) | 2:45 | 2025-01-18 | 2026-02-10 |
-| [FIRST SNOW](https://open.spotify.com/track/2gAeC9cZY154LvRWhCck04) | [XODIAC](https://open.spotify.com/artist/1Yhs3H3tkZhk4mSQgzECWb) | [FIRST SNOW](https://open.spotify.com/album/7bCjHljEwZCOnIxd9ivIJK) | 3:15 | 2023-12-11 |  |
+| [FIRST SNOW](https://open.spotify.com/track/2gAeC9cZY154LvRWhCck04) | [XODIAC](https://open.spotify.com/artist/1Yhs3H3tkZhk4mSQgzECWb) | [FIRST SNOW](https://open.spotify.com/album/7bCjHljEwZCOnIxd9ivIJK) | 3:15 | 2023-12-11 | 2026-12-12 |
 | [First Snow](https://open.spotify.com/track/6pSkZpm2o1n7UEKivekdkn) | [Xydo](https://open.spotify.com/artist/0vcbn6MqAvgM8Gh6wh8d6X), [BUMKEY](https://open.spotify.com/artist/3vhZuZdMksbnJwoE3AwpXq) | [First Snow](https://open.spotify.com/album/2JuP76Opbf43B50FPS6qbb) | 3:07 | 2021-12-21 | 2026-12-02 |
 | [FOCUS](https://open.spotify.com/track/0Nh6t7DEzAARTHHufhPc1Q) | [DAHEE](https://open.spotify.com/artist/3esENfTnYy40Cs650mMtyT) | [FOCUS](https://open.spotify.com/album/2HYomfaNdOTYlOftTbE7Af) | 2:26 | 2021-12-21 | 2026-12-02 |
 | [For Sentimental Reasons](https://open.spotify.com/track/1PnnkvCYq5EVnltifNmny7) | [Junggigo](https://open.spotify.com/artist/6zTIxEXFWjoNu2VXauDITb) | [For Sentimental Reasons](https://open.spotify.com/album/6Y9QuBzXGc5hn0zzkl8Le9) | 4:40 | 2024-12-11 |  |
@@ -216,7 +217,7 @@
 | [THE CHRISTMAS SONG](https://open.spotify.com/track/3uelQTzMtqO2wP8CALVYGS) | [Wooseok Byeon](https://open.spotify.com/artist/73XnhTLe7F55vqqCr0qL7a) | [Shin Wooseok's Urban Fairy Tale EP.1 'The Christmas Song'](https://open.spotify.com/album/7MJZs2gPJpAkFdtXQRszOI) | 4:56 | 2025-12-16 |  |
 | [The First Noel + Oh Holy Night](https://open.spotify.com/track/0ZZk4Jkdp1Zb98dZ1fyQKQ) | [The Barberettes](https://open.spotify.com/artist/6dZBjKEpZkglz4Xq5ni0eZ) | [Season](https://open.spotify.com/album/1dK8iMaUFTMEHmRfcwb2zi) | 3:27 | 2021-12-21 | 2022-11-11 |
 | [The First Noel + Oh Holy Night](https://open.spotify.com/track/5dy4boImHwApBOQQxdO5QJ) | [The Barberettes](https://open.spotify.com/artist/6dZBjKEpZkglz4Xq5ni0eZ) | [Winter](https://open.spotify.com/album/3Sv9Di6p9mZbJAuYFt8Ado) | 3:27 | 2021-12-21 | 2022-07-29 |
-| [The First Snow](https://open.spotify.com/track/2VNpT9fRk1kyksT0S4coZR) | [EXO](https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O) | [Miracles in December](https://open.spotify.com/album/7xKAWXGHTlXovWpEVu1csM) | 3:27 | 2021-12-21 | 2026-12-04 |
+| [The First Snow](https://open.spotify.com/track/2VNpT9fRk1kyksT0S4coZR) | [EXO](https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O) | [Miracles in December](https://open.spotify.com/album/7xKAWXGHTlXovWpEVu1csM) | 3:27 | 2021-12-21 |  |
 | [The First Snow 첫눈](https://open.spotify.com/track/6kK5mwDeNf2VjcXVKri2qI) | [Park Bom](https://open.spotify.com/artist/3uHb6dRazmcaT15bMexUtt), [Sandara Park](https://open.spotify.com/artist/3LKVw6XQYcot0OZMFmf4IP) | [The First Snow 첫눈](https://open.spotify.com/album/6jq5BOn5PMKvBMA34cDV7t) | 3:52 | 2021-12-21 | 2022-07-29 |
 | [The Guest](https://open.spotify.com/track/3lwjZ4yjJ5sxN50J0LtQwi) | [AKMU](https://open.spotify.com/artist/6OwKE9Ez6ALxpTaKcT5ayv) | [The Guest](https://open.spotify.com/album/3gDByEehSHvWgCty03mraC) | 3:35 | 2026-12-02 |  |
 | [The Last Christmas](https://open.spotify.com/track/02gRcacKOFBBBIGVwnY1tR) | [Lee Seung Gi](https://open.spotify.com/artist/12AUp9oqeJDhNfO6IhQiNi), [TAEMIN](https://open.spotify.com/artist/13rF01aOogvnkuQXOlgTW8), [BAEKHYUN](https://open.spotify.com/artist/4ufh0WuMZh6y4Dmdnklvdl), [CHEN](https://open.spotify.com/artist/0UEP2XBR9aC5NBKcAKnBIq), [XIUMIN](https://open.spotify.com/artist/5t0Js3X9t4wpgXGlaiTFe6), [HA SUNG WOON](https://open.spotify.com/artist/3OBkZ9NG8F0Fn4oNpg0yuU), [VIVIZ](https://open.spotify.com/artist/7Lq3yAtwi0Z7zpxEwbQQNZ), [LEE MU JIN](https://open.spotify.com/artist/4Xj0peBt3EZHbdF20JmdWC), [BE'O](https://open.spotify.com/artist/5NUVwRESNqYBUTRbiATjy7), [BADVILLAIN](https://open.spotify.com/artist/2Y7fY3aflbCTxp6h5hw0CV) | [100RED Winter Special Single ‘The Last Christmas'](https://open.spotify.com/album/5AXtX7vSUDkQdKo0WxO4Pi) | 4:11 | 2024-12-10 |  |
@@ -275,7 +276,7 @@
 | [세가지 소원 Wish Tree](https://open.spotify.com/track/3wtDVPGUMTHgsVdpr9uYin) | [Red Velvet](https://open.spotify.com/artist/1z4g3DjTBBZKhvAroFlhOM) | [세가지 소원 Wish Tree \- WINTER GARDEN](https://open.spotify.com/album/69a7YNzhApHfLFwHvPkCso) | 3:58 | 2021-12-21 | 2024-04-19 |
 | [세가지 소원 Wish Tree](https://open.spotify.com/track/5JqaJ6IfmkTygxwbOD1n3S) | [Red Velvet](https://open.spotify.com/artist/1z4g3DjTBBZKhvAroFlhOM) | [세가지 소원 Wish Tree \- WINTER GARDEN](https://open.spotify.com/album/1A2o31zgpbwqDfDLFTGxyz) | 3:58 | 2021-12-21 | 2022-07-29 |
 | [예쁨 가득한 Eve \(prod\. Minit\)](https://open.spotify.com/track/0PxRwVf71nxGKSTSWHjp9H) | [Han Yo Han](https://open.spotify.com/artist/0yHrFzi7dWriMWhB5XA99P), [Kim Seungmin](https://open.spotify.com/artist/31VffPWiL2AAwNIMODB9qZ) | [예쁨 가득한 Eve](https://open.spotify.com/album/1TPvE61epVsbkvDYACjXXo) | 2:50 | 2023-01-10 | 2026-11-02 |
-| [첫 눈](https://open.spotify.com/track/346FC1ldeWhpnXUTkY2k6I) | [EXO](https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O) | [12월의 기적 Miracles in December](https://open.spotify.com/album/7taKyOK4LYB8uEDoR0x2NQ) | 3:27 | 2021-12-21 |  |
+| [첫 눈](https://open.spotify.com/track/346FC1ldeWhpnXUTkY2k6I) | [EXO](https://open.spotify.com/artist/3cjEqqelV9zb4BYE3qDQ4O) | [12월의 기적 Miracles in December](https://open.spotify.com/album/7taKyOK4LYB8uEDoR0x2NQ) | 3:27 | 2021-12-21 | 2026-12-12 |
 | [화이트 \(White\)](https://open.spotify.com/track/7mM9TUk0UaqMegqgc3H4y9) | [ISEGYE IDOL](https://open.spotify.com/artist/08OoIISROuIG0Hw8pVhYE6) | [화이트 \(White\)](https://open.spotify.com/album/6XC2Ye4NSWrU3jD78gle0g) | 3:15 | 2025-12-22 |  |
 
 \*This playlist was first scraped on 2021-12-28. Prior content cannot be recovered.

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6J1r02xyO2qkMA9dDNZytJ.md) - [plain]
 
 > All the biggest House &amp; Tech House anthems of right now! Follow us on <a href="https://www.instagram.com/toolroomrecords/">Instagram</a>
 
-[Toolroom Records](https://open.spotify.com/user/1135439236) - 63,522 likes - 101 songs - 5 hr 12 min
+[Toolroom Records](https://open.spotify.com/user/1135439236) - 63,523 likes - 101 songs - 5 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ pretty - [cumulative](/playlists/cumulative/6J1r02xyO2qkMA9dDNZytJ.md) - [plain]
 | 19 | [Maya Maya](https://open.spotify.com/track/4ahy1fH6Wlcn3PIm2nMQNd) | [Tony Cortez](https://open.spotify.com/artist/0vJ1pIGHRduH7om9qJG73s) | [Maya Maya](https://open.spotify.com/album/08QaYLvssFrTSsMR0lGHId) | 3:14 |
 | 20 | [Signs \- Us Two Remix](https://open.spotify.com/track/1GCALTvlkERy2j5ljGKJ8s) | [Paul Woolford](https://open.spotify.com/artist/4CA8PTrbq1l5IgyvBA2JSV), [Secondcity](https://open.spotify.com/artist/2ew9JvyyuOGkhahuwdovDq), [RAHH](https://open.spotify.com/artist/1WR2sls6n0N1usqywvysnX), [Us Two](https://open.spotify.com/artist/4zTMBc60g05ykRN18LqIlN) | [Signs \(Us Two Remix\)](https://open.spotify.com/album/5VnoC9O0vcYimGXTzVPCWk) | 3:24 |
 | 21 | [Say What?](https://open.spotify.com/track/4oB5UYIYHhVHchxQLO0fPv) | [ESSEL](https://open.spotify.com/artist/2ucdZN7GyBGxIKHIzksnXc), [SHERA](https://open.spotify.com/artist/1qy8GNvgsJVfexemiipfOf) | [Say What?](https://open.spotify.com/album/7x7Xqk7a9bCNnVMju3zXtZ) | 3:11 |
-| 22 | [Acid All Night](https://open.spotify.com/track/1u44zorhtLVHDGzgl7XT2m) | [Fancy Inc](https://open.spotify.com/artist/4Eoddnw0pOewmCHQYofuwh), [Knorst](https://open.spotify.com/artist/72VmJeabwbXWiHrJzZ5Htg) | [Acid All Night / Superfreak](https://open.spotify.com/album/6xzbvEOCFrG8zHuDymnju4) | 3:05 |
+| 22 | [Acid All Night](https://open.spotify.com/track/1u44zorhtLVHDGzgl7XT2m) | [Fancy Inc](https://open.spotify.com/artist/4Eoddnw0pOewmCHQYofuwh), [Knorst](https://open.spotify.com/artist/72VmJeabwbXWiHrJzZ5Htg) | [Acid All Night/Superfreak](https://open.spotify.com/album/6xzbvEOCFrG8zHuDymnju4) | 3:05 |
 | 23 | [How Ya Feelin’ \- Traumer's Tribute Remix](https://open.spotify.com/track/6rfPkNSiytKaJugxN9y0JH) | [L.P\. Rhythm](https://open.spotify.com/artist/3K5qBiy5EHwb270817Cy6e), [Traumer](https://open.spotify.com/artist/55qp3isnfx4ZKPHw5oP4eh) | [How Ya Feelin’ \(Traumer Remix\)](https://open.spotify.com/album/5lPZmmiIqc7XAi2aYnOSyI) | 5:01 |
 | 24 | [Girls Are Dancin'](https://open.spotify.com/track/6Gs4G9karDw8JOVVuqRXbI) | [Don Diablo](https://open.spotify.com/artist/1l2ekx5skC4gJH8djERwh1) | [Girls Are Dancin'](https://open.spotify.com/album/26cLblybPjmxg0kUTgjxHZ) | 2:44 |
 | 25 | [House Music Freak](https://open.spotify.com/track/1HCmvNW5Y6a74sm9Lv8Aep) | [Solardo](https://open.spotify.com/artist/0oO1IaDOBSeI96HbnCa5pZ) | [House Music Freak](https://open.spotify.com/album/0uIktnuwgTsUQ2uf7TRyxq) | 3:10 |

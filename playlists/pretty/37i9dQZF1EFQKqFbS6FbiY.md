@@ -244,8 +244,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 234 | [Logo Agora](https://open.spotify.com/track/27IEL0ePPW3MTGGFRrH6Au) | [Fátima Leão](https://open.spotify.com/artist/2d7EIdqRpKN43NEeyDzN83) | [Minha Loucura de Amor](https://open.spotify.com/album/4wTpCdqGoBIg8TlvFcZCh5) | 2:35 |
 | 235 | [Laudo \- Ao Vivo](https://open.spotify.com/track/06Ne37N1tmN256lUSwVPlR) | [Edson & Hudson](https://open.spotify.com/artist/6zpNfYJcPavd1pqLXKiSvl) | [Foi Deus \(Ao Vivo\)](https://open.spotify.com/album/28UTRNOqAZr7QrowFlqQAA) | 2:20 |
 | 236 | [Seu Fã](https://open.spotify.com/track/2CDJmsUEuKdILRxi2B5P2s) | [Luciano](https://open.spotify.com/artist/393U4fED3zDAdZRXZ1IWWT) | [Dois Tempos, Pt\. 2](https://open.spotify.com/album/4qsjL0Fi1XFyW9ag7Mmdmk) | 3:18 |
-| 237 | [Só Isso Que Nóis Quer](https://open.spotify.com/track/33qNGYgfKEerjLJOokKbf9) | [Fernando Souza e Matheus](https://open.spotify.com/artist/2weq76M4O67H31FgYGf20v) | [Modão](https://open.spotify.com/album/3pVSqLrf4ARCCvFNDKCiJI) | 2:32 |
-| 238 | [Enquanto Ele Dorme](https://open.spotify.com/track/68wAihrDvEPukfpO02f1jp) | [Allanzinho](https://open.spotify.com/artist/73qBqoOL5FnxUSdtTl5JQ0) | [O Repertório Que Você Confia!](https://open.spotify.com/album/3F1W8aNkBgOVkjHZFiDwUr) | 2:22 |
+| 237 | [Enquanto Ele Dorme](https://open.spotify.com/track/68wAihrDvEPukfpO02f1jp) | [Allanzinho](https://open.spotify.com/artist/73qBqoOL5FnxUSdtTl5JQ0) | [O Repertório Que Você Confia!](https://open.spotify.com/album/3F1W8aNkBgOVkjHZFiDwUr) | 2:22 |
+| 238 | [Só Isso Que Nóis Quer](https://open.spotify.com/track/33qNGYgfKEerjLJOokKbf9) | [Fernando Souza e Matheus](https://open.spotify.com/artist/2weq76M4O67H31FgYGf20v) | [Modão](https://open.spotify.com/album/3pVSqLrf4ARCCvFNDKCiJI) | 2:32 |
 | 239 | [Quem Foi Que Disse](https://open.spotify.com/track/5daiKEwn3MEKjfW4GbERuU) | [Rionegro & Solimões](https://open.spotify.com/artist/33NrinbbEctw1wsdKNgZeZ) | [O Cowboy Vai Te Pegar](https://open.spotify.com/album/0vi1Ub7UuFJppxd27Dy4df) | 2:50 |
 | 240 | [Porta\-Retrato \- Ao Vivo](https://open.spotify.com/track/59htmpSHhAFNPAzb8ozGeF) | [Edson & Hudson](https://open.spotify.com/artist/6zpNfYJcPavd1pqLXKiSvl) | [Faço um Circo pra Você \(Ao Vivo\)](https://open.spotify.com/album/1OpUEFDbMYs9hVizdVtQfy) | 3:31 |
 | 241 | [Algo Mais](https://open.spotify.com/track/5RQq5p7mPM1o0ZogDqp6zE) | [Raquel dos Teclados](https://open.spotify.com/artist/6AZMMl0OWhhybvX6q8FXhq) | [Sofrência](https://open.spotify.com/album/7phdWem7cPNiHf8qFv8MAO) | 3:44 |
@@ -494,4 +494,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQKqFbS6FbiY.md) - [plain]
 | 484 | [Atriz](https://open.spotify.com/track/1MQpRk7UufrJcbGaZz0bAO) | [Raffaow](https://open.spotify.com/artist/0sKN6JacROezQegp6odXKB), [DJ mussa](https://open.spotify.com/artist/2pCvidAw5BIyIdpaYJose1) | [Atriz](https://open.spotify.com/album/2nhQW4WrGNgKN9XIhbLEY4) | 2:16 |
 | 485 | [Empatado](https://open.spotify.com/track/2R2VmRrz86KaWp8bfXFXVQ) | [João Barreto Oficial](https://open.spotify.com/artist/7bTjPVV03uXGSwNaumEmtY) | [Arrochando no São João](https://open.spotify.com/album/21yJnJ6IuFwiDLSD10CiAX) | 2:27 |
 
-Snapshot ID: `AckAEgAAAACl4JyodsNWpHhhI/iYFg4T`
+Snapshot ID: `AckF0AAAAACrKCmWUjLFovaGZj/kFnG2`

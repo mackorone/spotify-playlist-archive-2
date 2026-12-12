@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO01ZMJO.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,059 likes - 50 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,074 likes - 50 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO01ZMJO.md) - [plain]
 | 49 | [Das Armas](https://open.spotify.com/track/4uQsTQZng8i9YcHUbNjEjC) | [Quintino](https://open.spotify.com/artist/1V3VTM7VspiQjcmRhC010n), [Outsiders](https://open.spotify.com/artist/0aKXalHKVzkLJ6aeUY3HMf) | [Das Armas](https://open.spotify.com/album/5CMZOf6H2qTRv8HBN6Bxwc) | 3:02 |
 | 50 | [HUTS \(feat\. Esko, Mouad Locos, JoeyAK, Young Ellens, Chivv, Outsiders and The Darkraver\) \- Outsiders & The Darkraver Remix](https://open.spotify.com/track/31IskTFrqKkwNsfABASj4Q) | [The Blockparty](https://open.spotify.com/artist/1zmmIiBBODh2QxbdUqYbdU), [Chivv](https://open.spotify.com/artist/2hBfmHHnM4dS4pJgEJENCg), [Esko](https://open.spotify.com/artist/0rQ69yrbz7CeUmXUn1beIj), [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0), [Mouad Locos](https://open.spotify.com/artist/0FwFGRp5bp9KWyPiCI1CYX), [Outsiders](https://open.spotify.com/artist/0aKXalHKVzkLJ6aeUY3HMf), [The Darkraver](https://open.spotify.com/artist/60TVEmoDz6TGnmT1LL7hNw), [Young Ellens](https://open.spotify.com/artist/0SuC1Z51R9kleDO1pj3Gub) | [HUTS \(feat\. Esko, Mouad Locos, JoeyAK, Young Ellens and Chivv\) \[Remixpack\]](https://open.spotify.com/album/3YAWbZm6tbnyhGAn3dq4N3) | 2:26 |
 
-Snapshot ID: `axiaAAAAAADtXQAE1MKvPJi+coh70ud5`
+Snapshot ID: `axnrgAAAAAAiKeoNQguE39y/dL0/9qUX`

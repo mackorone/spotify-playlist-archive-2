@@ -484,7 +484,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 292906,
       "name": "Crazy Little Thing Called Love - Live in Budapest",
       "url": "https://open.spotify.com/track/1C96D0D01TZiQ6TpY23DvH"
@@ -1550,6 +1550,24 @@
       "duration_ms": 246973,
       "name": "It's A Hard Life - Remastered 2011",
       "url": "https://open.spotify.com/track/5PTvZMe9mIL0GrRvPBRu6S"
+    },
+    {
+      "album": {
+        "name": "Queen",
+        "url": "https://open.spotify.com/album/28VpCXV4h5EgAAWGAnGu6x"
+      },
+      "artists": [
+        {
+          "name": "Queen",
+          "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226639,
+      "name": "Keep Yourself Alive",
+      "url": "https://open.spotify.com/track/7yr4MWSSCDew4sXMDNBNwR"
     },
     {
       "album": {

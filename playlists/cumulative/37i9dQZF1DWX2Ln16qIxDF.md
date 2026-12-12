@@ -4,7 +4,7 @@
 
 > Canciones que tenés que escuchar  📸 Maria Becerra
 
-1,371 songs - 2 day 22 hr 33 min
+1,372 songs - 2 day 22 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -223,6 +223,7 @@
 | [CARAMELO](https://open.spotify.com/track/0N31gZC7P50F8TZ0Q2nUQS) | [FMK](https://open.spotify.com/artist/0dUyjgCyjfj5eMx6bX2TWf) | [CARAMELO](https://open.spotify.com/album/4Ob7PLHJj36m6Vq9VZlfSc) | 2:22 | 2025-11-28 | 2026-04-04 |
 | [Carita Linda](https://open.spotify.com/track/5u5gkOBTv48cpXVMqkPkpK) | [Rauw Alejandro](https://open.spotify.com/artist/1mcTU81TzQhprhouKaTkpq) | [Carita Linda](https://open.spotify.com/album/7qULx9UqZbMt1jggUMYaWD) | 3:23 | 2025-04-11 | 2025-05-24 |
 | [CARNE VIVA \(feat\. Dillom\)](https://open.spotify.com/track/27RpM9XsnJw9lFrURwRLly) | [BLAIR](https://open.spotify.com/artist/5sSn8vGaBxIKeCclAk67TJ), [Dillom](https://open.spotify.com/artist/4cJD9t5QBFTUQcd3xfbOb2) | [CARNE VIVA \(feat\. Dillom\)](https://open.spotify.com/album/0xRgeiCNsf09WjJ7H5rT95) | 2:49 | 2025-03-28 | 2025-05-31 |
+| [Carne, hueso & metal](https://open.spotify.com/track/2DKc14tplEJfwrcjy12Kpm) | [Yesan 雪山](https://open.spotify.com/artist/6pJPxDgaE0H343SrASnY9J) | [Arañado](https://open.spotify.com/album/13SEnWmNZXwTUySrkkh2XO) | 3:31 | 2026-12-11 |  |
 | [Carta de Despedida](https://open.spotify.com/track/7In4Lnz4mpkFkG5zOAzLuE) | [LIT killah](https://open.spotify.com/artist/1vqR17Iv8VFdzure1TAXEq), [Milo j](https://open.spotify.com/artist/19HM5j0ULGSmEoRcrSe5x3), [RONNY J](https://open.spotify.com/artist/3TKCdsX8yNNoiC1gesn6or) | [Carta de Despedida](https://open.spotify.com/album/1BQAi9dnZNj2102wIIcDzd) | 3:04 | 2024-03-29 | 2024-06-22 |
 | [Casablanca](https://open.spotify.com/track/2N8kAHdidqn9oXgucjltl6) | [Lucho SSJ](https://open.spotify.com/artist/1OBizG9nrnHJkrL9NjnWYN), [Duki](https://open.spotify.com/artist/1bAftSH8umNcGZ0uyV7LMg), [Awesome Pierre](https://open.spotify.com/artist/7FWtti4FgQOvxvoB2Ycmmh) | [Casablanca](https://open.spotify.com/album/1gnIIZdFJVklWscOqe1qTs) | 3:07 | 2024-06-14 | 2024-08-10 |
 | [Celosa](https://open.spotify.com/track/4aEyI7nU1uCm4G0YpR7NvQ) | [Ke Personajes](https://open.spotify.com/artist/06Q5VlSAku57lFzyME3HrM), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [Celosa](https://open.spotify.com/album/4U98hPFmBA89MrkxPgaa23) | 3:22 | 2025-09-12 | 2025-12-20 |

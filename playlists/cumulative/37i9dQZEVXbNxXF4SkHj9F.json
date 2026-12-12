@@ -14523,6 +14523,32 @@
     },
     {
       "album": {
+        "name": "ANTIHERO",
+        "url": "https://open.spotify.com/album/3EVeMrD8rrCiugNfIEKFV9"
+      },
+      "artists": [
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "Lil Moshpit",
+          "url": "https://open.spotify.com/artist/0tVSrjQ0NpDlecsJwGmrMy"
+        },
+        {
+          "name": "BewhY",
+          "url": "https://open.spotify.com/artist/1wsoV3RXPkxVz3PwsNRI5K"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184000,
+      "name": "GO WITH THE FLOW (Feat. BewhY)",
+      "url": "https://open.spotify.com/track/1kY4Mlevnp4mryWSi4GhMG"
+    },
+    {
+      "album": {
         "name": "COLOR OUTSIDE THE LINES",
         "url": "https://open.spotify.com/album/2yMfaynthtWVAkJ5A3Kwrf"
       },
@@ -26811,6 +26837,36 @@
     },
     {
       "album": {
+        "name": "ANTIHERO",
+        "url": "https://open.spotify.com/album/3EVeMrD8rrCiugNfIEKFV9"
+      },
+      "artists": [
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "Lil Moshpit",
+          "url": "https://open.spotify.com/artist/0tVSrjQ0NpDlecsJwGmrMy"
+        },
+        {
+          "name": "YANGHONGWON",
+          "url": "https://open.spotify.com/artist/1SsVqqC31h54Hg08g7uQhM"
+        },
+        {
+          "name": "ARAHEUN",
+          "url": "https://open.spotify.com/artist/00etYT08qdBpijhMUmzNdm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 280000,
+      "name": "NO FUCKERY (Feat. YANGHONGWON, ARAHEUN)",
+      "url": "https://open.spotify.com/track/3kMSoC54YsDrFnGq9DyUPW"
+    },
+    {
+      "album": {
         "name": "INVU - The 3rd Album",
         "url": "https://open.spotify.com/album/7i2YLTVQ0dyngRuUqtGmr9"
       },
@@ -27716,6 +27772,32 @@
       "duration_ms": 204629,
       "name": "Ok Ok",
       "url": "https://open.spotify.com/track/4VYEnxm7lmtG5sEEbcmORB"
+    },
+    {
+      "album": {
+        "name": "ANTIHERO",
+        "url": "https://open.spotify.com/album/3EVeMrD8rrCiugNfIEKFV9"
+      },
+      "artists": [
+        {
+          "name": "Sik-K",
+          "url": "https://open.spotify.com/artist/5DIi2JWfQPTKffaVBlIYRn"
+        },
+        {
+          "name": "Lil Moshpit",
+          "url": "https://open.spotify.com/artist/0tVSrjQ0NpDlecsJwGmrMy"
+        },
+        {
+          "name": "ZICO",
+          "url": "https://open.spotify.com/artist/4XpUIb8uuNlIWVKmgKZXC0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178000,
+      "name": "OK OK OK (Feat. ZICO)",
+      "url": "https://open.spotify.com/track/2fs8LHfmOg1hwkIMiU3Epw"
     },
     {
       "album": {
@@ -29374,7 +29456,7 @@
       ],
       "date_added": "2026-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 141285,
       "name": "Pop Off Pop Off",
       "url": "https://open.spotify.com/track/3iHzvU39BS03PD0zpNa19b"
@@ -29726,7 +29808,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 238000,
       "name": "Prankstar (Feat. DPR IAN)",
       "url": "https://open.spotify.com/track/5zj7K5LxPfxBcbtag0rOzP"
@@ -32094,7 +32176,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 204093,
       "name": "Santa Tell Me",
       "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"

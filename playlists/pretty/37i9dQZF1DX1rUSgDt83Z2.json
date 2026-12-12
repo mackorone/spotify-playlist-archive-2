@@ -1,6 +1,6 @@
 {
   "description": "Fijn voor thuis of op werk. Helemaal van eigen bodem \ud83c\uddf3\ud83c\uddf1",
-  "num_followers": 82265,
+  "num_followers": 82275,
   "original_name": "Helemaal NL",
   "owner": {
     "name": "Spotify",
@@ -103,26 +103,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Ik Ben Niet Meer Bang",
-        "url": "https://open.spotify.com/album/189EqxKsLbH39r47N0VMbi"
-      },
-      "artists": [
-        {
-          "name": "Hannah Mae",
-          "url": "https://open.spotify.com/artist/5oNWzcU0mYK1zDUxBGHIaG"
-        },
-        {
-          "name": "BL\u00d8F",
-          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
-        }
-      ],
-      "duration_ms": 181326,
-      "name": "Ik Ben Niet Meer Bang",
-      "url": "https://open.spotify.com/track/6nZo4DQDz3UMqKCXi6UvYY"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Hoe hou ik dit vast",
         "url": "https://open.spotify.com/album/3qXuDOAngn1VBoXcPYf3jh"
       },
@@ -139,6 +119,26 @@
       "duration_ms": 218898,
       "name": "Hoe hou ik dit vast",
       "url": "https://open.spotify.com/track/4ELJFskubTyiQQJeWfFUvq"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Ik Ben Niet Meer Bang",
+        "url": "https://open.spotify.com/album/189EqxKsLbH39r47N0VMbi"
+      },
+      "artists": [
+        {
+          "name": "Hannah Mae",
+          "url": "https://open.spotify.com/artist/5oNWzcU0mYK1zDUxBGHIaG"
+        },
+        {
+          "name": "BL\u00d8F",
+          "url": "https://open.spotify.com/artist/0KQX2wRHV2VLjuscfJFNxB"
+        }
+      ],
+      "duration_ms": 181326,
+      "name": "Ik Ben Niet Meer Bang",
+      "url": "https://open.spotify.com/track/6nZo4DQDz3UMqKCXi6UvYY"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -195,6 +195,22 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
+        "name": "DWARS",
+        "url": "https://open.spotify.com/album/3D89VeRqTfJzaFXRxnNT3S"
+      },
+      "artists": [
+        {
+          "name": "Bente",
+          "url": "https://open.spotify.com/artist/4U9nsRTH2mr9L4UXEWqG5e"
+        }
+      ],
+      "duration_ms": 239333,
+      "name": "Helikopterpiloot",
+      "url": "https://open.spotify.com/track/1ZZztoTXn9uU4fQyKSJ7kU"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
         "name": "(Die Man Is) Verliefd",
         "url": "https://open.spotify.com/album/6MYXtFqWqatgAk5U91a3J2"
       },
@@ -211,22 +227,6 @@
       "duration_ms": 186799,
       "name": "(Die Man Is) Verliefd",
       "url": "https://open.spotify.com/track/3Sk76R83fWHlAO89n1IXgs"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
-        "name": "DWARS",
-        "url": "https://open.spotify.com/album/3D89VeRqTfJzaFXRxnNT3S"
-      },
-      "artists": [
-        {
-          "name": "Bente",
-          "url": "https://open.spotify.com/artist/4U9nsRTH2mr9L4UXEWqG5e"
-        }
-      ],
-      "duration_ms": 239333,
-      "name": "Helikopterpiloot",
-      "url": "https://open.spotify.com/track/1ZZztoTXn9uU4fQyKSJ7kU"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -351,22 +351,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Ik doe het weer",
-        "url": "https://open.spotify.com/album/3tgYZD8sQAi7FMtIcuOuMN"
-      },
-      "artists": [
-        {
-          "name": "Bente",
-          "url": "https://open.spotify.com/artist/4U9nsRTH2mr9L4UXEWqG5e"
-        }
-      ],
-      "duration_ms": 205973,
-      "name": "Ik doe het weer",
-      "url": "https://open.spotify.com/track/5kfer9g13z90S33DUd6DU2"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Op Jou Heb Ik Gewacht",
         "url": "https://open.spotify.com/album/2FNg6ZrAoDT0KxI1sy97b2"
       },
@@ -395,6 +379,22 @@
       "duration_ms": 175979,
       "name": "Op Jou Heb Ik Gewacht",
       "url": "https://open.spotify.com/track/0uOc3SO3ZkrNeL5khr4GUn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Ik doe het weer",
+        "url": "https://open.spotify.com/album/3tgYZD8sQAi7FMtIcuOuMN"
+      },
+      "artists": [
+        {
+          "name": "Bente",
+          "url": "https://open.spotify.com/artist/4U9nsRTH2mr9L4UXEWqG5e"
+        }
+      ],
+      "duration_ms": 205973,
+      "name": "Ik doe het weer",
+      "url": "https://open.spotify.com/track/5kfer9g13z90S33DUd6DU2"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -591,30 +591,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Zeg Me / Dime",
-        "url": "https://open.spotify.com/album/1u5uvEXJEhGQWYsiqT6QAp"
-      },
-      "artists": [
-        {
-          "name": "Paul de Leeuw",
-          "url": "https://open.spotify.com/artist/2UWFwMXUXbEs79qbI4NdTT"
-        },
-        {
-          "name": "Jan Smit",
-          "url": "https://open.spotify.com/artist/7iR5h6yGnTiswjsmj624Rq"
-        },
-        {
-          "name": "Beste Zangers",
-          "url": "https://open.spotify.com/artist/5tOJq6eS9TQEya6rxFvfEa"
-        }
-      ],
-      "duration_ms": 205226,
-      "name": "Zeg Me / Dime",
-      "url": "https://open.spotify.com/track/6L5bROkrSJaTmy1bbv18YY"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Weleens Aan Mij",
         "url": "https://open.spotify.com/album/563EsY2m0i1OQsAsUiop1M"
       },
@@ -643,6 +619,30 @@
       "duration_ms": 250269,
       "name": "Nu Jij Hier Niet Meer Bent",
       "url": "https://open.spotify.com/track/2kDciEprIhpMKgJxsCMXpn"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Zeg Me / Dime",
+        "url": "https://open.spotify.com/album/1u5uvEXJEhGQWYsiqT6QAp"
+      },
+      "artists": [
+        {
+          "name": "Paul de Leeuw",
+          "url": "https://open.spotify.com/artist/2UWFwMXUXbEs79qbI4NdTT"
+        },
+        {
+          "name": "Jan Smit",
+          "url": "https://open.spotify.com/artist/7iR5h6yGnTiswjsmj624Rq"
+        },
+        {
+          "name": "Beste Zangers",
+          "url": "https://open.spotify.com/artist/5tOJq6eS9TQEya6rxFvfEa"
+        }
+      ],
+      "duration_ms": 205226,
+      "name": "Zeg Me / Dime",
+      "url": "https://open.spotify.com/track/6L5bROkrSJaTmy1bbv18YY"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -679,22 +679,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "We Leven Nu",
-        "url": "https://open.spotify.com/album/5C3EV0dEs7nycg5r0zTxhS"
-      },
-      "artists": [
-        {
-          "name": "Guus Meeuwis",
-          "url": "https://open.spotify.com/artist/72qVrKXRp9GeFQOesj0Pmv"
-        }
-      ],
-      "duration_ms": 190910,
-      "name": "We Leven Nu",
-      "url": "https://open.spotify.com/track/6iwZINFNsfDcfKZFarAsTn"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Achterbank",
         "url": "https://open.spotify.com/album/0dUbHeTKK4QUnzuwShg4y0"
       },
@@ -711,18 +695,18 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Wat Is Dan Liefde",
-        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+        "name": "We Leven Nu",
+        "url": "https://open.spotify.com/album/5C3EV0dEs7nycg5r0zTxhS"
       },
       "artists": [
         {
-          "name": "Silver Metz",
-          "url": "https://open.spotify.com/artist/3w4VjT1j3QVUuc63Aq9Nyt"
+          "name": "Guus Meeuwis",
+          "url": "https://open.spotify.com/artist/72qVrKXRp9GeFQOesj0Pmv"
         }
       ],
-      "duration_ms": 156813,
-      "name": "Wat Is Dan Liefde - Hazes Is De Basis",
-      "url": "https://open.spotify.com/track/07jhRADuYVbpnmanPyoNQ2"
+      "duration_ms": 190910,
+      "name": "We Leven Nu",
+      "url": "https://open.spotify.com/track/6iwZINFNsfDcfKZFarAsTn"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -739,6 +723,22 @@
       "duration_ms": 191040,
       "name": "Onzeker Van Liefde",
       "url": "https://open.spotify.com/track/3zCjfxeF8o3D6tEEcnnDsJ"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Wat Is Dan Liefde",
+        "url": "https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl"
+      },
+      "artists": [
+        {
+          "name": "Silver Metz",
+          "url": "https://open.spotify.com/artist/3w4VjT1j3QVUuc63Aq9Nyt"
+        }
+      ],
+      "duration_ms": 156813,
+      "name": "Wat Is Dan Liefde - Hazes Is De Basis",
+      "url": "https://open.spotify.com/track/07jhRADuYVbpnmanPyoNQ2"
     },
     {
       "added_at": "2026-11-26 23:01:49",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-11-26 23:01:49",
       "album": {
-        "name": "Meisje",
-        "url": "https://open.spotify.com/album/3uYtgXu8U7HUxhXzrgnvZi"
-      },
-      "artists": [
-        {
-          "name": "Trijntje Oosterhuis",
-          "url": "https://open.spotify.com/artist/7nJtdgCxkhZFvFMPTsHavb"
-        }
-      ],
-      "duration_ms": 203559,
-      "name": "Meisje",
-      "url": "https://open.spotify.com/track/5CqUZRlI77svQlTHewLwQP"
-    },
-    {
-      "added_at": "2026-11-26 23:01:49",
-      "album": {
         "name": "Noem Mij Bij Jouw Naam",
         "url": "https://open.spotify.com/album/3Gxm8zzoZqGvr94wgbL7CA"
       },
@@ -1215,6 +1199,22 @@
       "duration_ms": 187580,
       "name": "Noem Mij Bij Jouw Naam",
       "url": "https://open.spotify.com/track/5UymQJVIxkBRKEod5Hpltf"
+    },
+    {
+      "added_at": "2026-11-26 23:01:49",
+      "album": {
+        "name": "Meisje",
+        "url": "https://open.spotify.com/album/3uYtgXu8U7HUxhXzrgnvZi"
+      },
+      "artists": [
+        {
+          "name": "Trijntje Oosterhuis",
+          "url": "https://open.spotify.com/artist/7nJtdgCxkhZFvFMPTsHavb"
+        }
+      ],
+      "duration_ms": 203559,
+      "name": "Meisje",
+      "url": "https://open.spotify.com/track/5CqUZRlI77svQlTHewLwQP"
     },
     {
       "added_at": "2026-11-26 23:01:49",

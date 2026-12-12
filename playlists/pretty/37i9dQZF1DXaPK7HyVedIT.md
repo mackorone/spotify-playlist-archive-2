@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 
 > Eletrônico do momento para curtir onde estiver\. Foto: Vintage Culture, Nariman
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,159,839 likes - 85 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,159,892 likes - 85 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 | 27 | [Ritmo](https://open.spotify.com/track/7uRyOC4juoLwmXjKmzvZG9) | [Bruno Furlan](https://open.spotify.com/artist/6gssIbF04dCX3COZvyr0JF) | [Ritmo](https://open.spotify.com/album/38LLENeVs9GB9B81WBwWDz) | 2:52 |
 | 28 | [SuperStar](https://open.spotify.com/track/0XCYzwF3DXOEajMhmtqq66) | [illusionize](https://open.spotify.com/artist/3RloA7E4XMItSP4FjMBv3L), [DJ Glen](https://open.spotify.com/artist/7FhUEuhPe1odyNav1iHfvd), [Kyozo](https://open.spotify.com/artist/6RvOjSdkA47bpr5qejYm1v) | [SuperStar EP](https://open.spotify.com/album/7ifnfKBzz0xzJWmO4aG1X9) | 3:45 |
 | 29 | [Burn](https://open.spotify.com/track/1kYoPatTvba7wf81ffgbTJ) | [VXSION](https://open.spotify.com/artist/1mhfrC0qmYcAcAX6yM1tXJ) | [Burn](https://open.spotify.com/album/0F8WsuII4bjNodNHxhwuNT) | 4:01 |
-| 30 | [Acid All Night](https://open.spotify.com/track/1u44zorhtLVHDGzgl7XT2m) | [Fancy Inc](https://open.spotify.com/artist/4Eoddnw0pOewmCHQYofuwh), [Knorst](https://open.spotify.com/artist/72VmJeabwbXWiHrJzZ5Htg) | [Acid All Night / Superfreak](https://open.spotify.com/album/6xzbvEOCFrG8zHuDymnju4) | 3:05 |
+| 30 | [Acid All Night](https://open.spotify.com/track/1u44zorhtLVHDGzgl7XT2m) | [Fancy Inc](https://open.spotify.com/artist/4Eoddnw0pOewmCHQYofuwh), [Knorst](https://open.spotify.com/artist/72VmJeabwbXWiHrJzZ5Htg) | [Acid All Night/Superfreak](https://open.spotify.com/album/6xzbvEOCFrG8zHuDymnju4) | 3:05 |
 | 31 | [Hey DJ](https://open.spotify.com/track/136y5DU5elZFuWCfNtTtoF) | [Greggio](https://open.spotify.com/artist/5q0CEw8Nj1l5fR83EHRLR3) | [Hey DJ EP](https://open.spotify.com/album/0SshU3fe21b28iS4eRoH28) | 3:26 |
 | 32 | [No Rush](https://open.spotify.com/track/51X2bZdwxtdf9drFp9xZZ8) | [WELKER](https://open.spotify.com/artist/2cKII1nypeEZZ1JsRSPs3t), [Voltech](https://open.spotify.com/artist/66DRc0RcwzeQcm1wKdDQ4o) | [No Rush](https://open.spotify.com/album/7f5YQZGN3AbMeiY79WQg1G) | 3:22 |
 | 33 | [Weekend Warriors](https://open.spotify.com/track/2NjrYeiraBAwe6MSH4x6na) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [DJ Glen](https://open.spotify.com/artist/7FhUEuhPe1odyNav1iHfvd), [ICARUZ](https://open.spotify.com/artist/4wjJNn8praUyGWRsp8LJqe) | [Weekend Warriors](https://open.spotify.com/album/2ucdscWTmU5sKCnPdDRhvE) | 3:44 |

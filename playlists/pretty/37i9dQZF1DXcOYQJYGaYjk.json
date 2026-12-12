@@ -1,6 +1,6 @@
 {
   "description": "For those that like it hard and heavy. Cover: Motionless In White",
-  "num_followers": 214694,
+  "num_followers": 214690,
   "original_name": "Heavy Gamers",
   "owner": {
     "name": "Spotify",
@@ -767,6 +767,22 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
+        "name": "The Death of Me",
+        "url": "https://open.spotify.com/album/415LpbInk4LGm9q9ILX1s1"
+      },
+      "artists": [
+        {
+          "name": "Polaris",
+          "url": "https://open.spotify.com/artist/0v2e0oznnTaIXKLGKHphfX"
+        }
+      ],
+      "duration_ms": 247924,
+      "name": "Masochist",
+      "url": "https://open.spotify.com/track/2a05MFdR1vtm8QVKFs1SGn"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
         "name": "DArkSide",
         "url": "https://open.spotify.com/album/3E21iYJYv6lSkBkHBv3SKq"
       },
@@ -795,22 +811,6 @@
       "duration_ms": 227093,
       "name": "Low",
       "url": "https://open.spotify.com/track/3gRwYAsiX4e50J43BkmZxI"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
-        "name": "The Death of Me",
-        "url": "https://open.spotify.com/album/415LpbInk4LGm9q9ILX1s1"
-      },
-      "artists": [
-        {
-          "name": "Polaris",
-          "url": "https://open.spotify.com/artist/0v2e0oznnTaIXKLGKHphfX"
-        }
-      ],
-      "duration_ms": 247924,
-      "name": "Masochist",
-      "url": "https://open.spotify.com/track/2a05MFdR1vtm8QVKFs1SGn"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
-        "name": "Kool-Aid",
-        "url": "https://open.spotify.com/album/1JYAxspYlODs9LjYO8Okut"
-      },
-      "artists": [
-        {
-          "name": "Bring Me The Horizon",
-          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
-        }
-      ],
-      "duration_ms": 228470,
-      "name": "Kool-Aid",
-      "url": "https://open.spotify.com/track/1rBiNR61IhvbzeKwfs3AwE"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
         "name": "Crown In The Grave",
         "url": "https://open.spotify.com/album/0jOdCEw4os9y6W5ciRsyhQ"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 345106,
       "name": "Serpent in The Flame",
       "url": "https://open.spotify.com/track/0sEkqqYXhA3QNzyibUYcmg"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
+        "name": "Kool-Aid",
+        "url": "https://open.spotify.com/album/1JYAxspYlODs9LjYO8Okut"
+      },
+      "artists": [
+        {
+          "name": "Bring Me The Horizon",
+          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
+        }
+      ],
+      "duration_ms": 228470,
+      "name": "Kool-Aid",
+      "url": "https://open.spotify.com/track/1rBiNR61IhvbzeKwfs3AwE"
     },
     {
       "added_at": "2026-11-30 03:29:00",
@@ -1231,6 +1231,22 @@
     {
       "added_at": "2026-11-30 03:29:00",
       "album": {
+        "name": "Where Do We Go From Here?",
+        "url": "https://open.spotify.com/album/0KxKNeKIuo4QUcsNVNge5M"
+      },
+      "artists": [
+        {
+          "name": "Asking Alexandria",
+          "url": "https://open.spotify.com/artist/1caBfBEapzw8z2Qz9q0OaQ"
+        }
+      ],
+      "duration_ms": 236953,
+      "name": "Psycho",
+      "url": "https://open.spotify.com/track/2oeD1y0HnIBhHW5pPtyE0w"
+    },
+    {
+      "added_at": "2026-11-30 03:29:00",
+      "album": {
         "name": "Magic",
         "url": "https://open.spotify.com/album/4m0Ki8UBZSIhxz0VoRrq2U"
       },
@@ -1259,22 +1275,6 @@
       "duration_ms": 215924,
       "name": "The Past Is Dead",
       "url": "https://open.spotify.com/track/7M7AFtWYg73Kvj5cTZUjiZ"
-    },
-    {
-      "added_at": "2026-11-30 03:29:00",
-      "album": {
-        "name": "Where Do We Go From Here?",
-        "url": "https://open.spotify.com/album/0KxKNeKIuo4QUcsNVNge5M"
-      },
-      "artists": [
-        {
-          "name": "Asking Alexandria",
-          "url": "https://open.spotify.com/artist/1caBfBEapzw8z2Qz9q0OaQ"
-        }
-      ],
-      "duration_ms": 236953,
-      "name": "Psycho",
-      "url": "https://open.spotify.com/track/2oeD1y0HnIBhHW5pPtyE0w"
     }
   ],
   "unique_name": "Heavy Gamers",

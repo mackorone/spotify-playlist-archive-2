@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 
 > The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,675 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,674 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,8 +31,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 21 | [Flow](https://open.spotify.com/track/1cVEbVHKp5SiwwDKJOpbuZ) | [Marizu](https://open.spotify.com/artist/4rwolwLHj97rPwbhyNSeU9) | [Flow](https://open.spotify.com/album/0hdkyEne6WIVmQRKXtQ0Kc) | 2:29 |
 | 22 | [Without You](https://open.spotify.com/track/5s8sOdSoJFcahdaqPjAsD1) | [Aodhán King](https://open.spotify.com/artist/2EpEo5cgrVpjbLIVlwyyQf) | [Without You & Pray You Never Leave](https://open.spotify.com/album/6wwnMCgf9B8Y3DxqKONZsi) | 3:47 |
 | 23 | [Dust \(Daleth\)](https://open.spotify.com/track/7LOuRHpnVbYGR9BQcThUKI) | [Stillcreek](https://open.spotify.com/artist/11gEoW9B8Wb6GjflubNjOW), [Bryan Fowler](https://open.spotify.com/artist/73tMHfGoCsakZYN5lMUWSc) | [Dust \(Daleth\)](https://open.spotify.com/album/4SVvx68KEWCbT4qwf2c8mL) | 3:50 |
-| 24 | [Fall Back](https://open.spotify.com/track/2gdhk8NxdVHETlleYlERZX) | [Austin Koukal](https://open.spotify.com/artist/47e5G9UHhlQ2O39lG7aBJy), [Jimmy Clifton](https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t) | [Fall Back](https://open.spotify.com/album/0fUS3GFhw8Fc2zi94hbOlG) | 4:11 |
-| 25 | [You Deserve The Applause](https://open.spotify.com/track/1JCE6GNthAUNxQMCpzMN6h) | [Martin Smith](https://open.spotify.com/artist/7ISMNhe95QNLqHgsCHAVeu) | [You Deserve The Applause](https://open.spotify.com/album/2ZWEoYNVwMqoFUswtbIUSl) | 9:46 |
+| 24 | [You Deserve The Applause](https://open.spotify.com/track/1JCE6GNthAUNxQMCpzMN6h) | [Martin Smith](https://open.spotify.com/artist/7ISMNhe95QNLqHgsCHAVeu) | [You Deserve The Applause](https://open.spotify.com/album/2ZWEoYNVwMqoFUswtbIUSl) | 9:46 |
+| 25 | [Fall Back](https://open.spotify.com/track/2gdhk8NxdVHETlleYlERZX) | [Austin Koukal](https://open.spotify.com/artist/47e5G9UHhlQ2O39lG7aBJy), [Jimmy Clifton](https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t) | [Fall Back](https://open.spotify.com/album/0fUS3GFhw8Fc2zi94hbOlG) | 4:11 |
 | 26 | [Between Garden and Glory](https://open.spotify.com/track/5SS74lv4c1dHRDv7J1Mj8g) | [The Dodds](https://open.spotify.com/artist/19PhCtCPPzv4CCepliG4hl) | [Between Garden and Glory](https://open.spotify.com/album/1DQrVH9FevzD9EkqDDYM6B) | 4:59 |
 | 27 | [Glory of God](https://open.spotify.com/track/2k8LYHKEL005WIyXsH1UUY) | [Vian Izak](https://open.spotify.com/artist/46U5WmejGzsPqUiw3Uw0Xq), [Juniper Vale](https://open.spotify.com/artist/5ektKXWvSR9FjUExrpg1xK) | [The Friend & True King](https://open.spotify.com/album/0hqrxcUdCzjZH6vu9iOd3a) | 2:02 |
 | 28 | [peacefully](https://open.spotify.com/track/0ElI3XRqlLozGrHzMhTkAM) | [Ryce](https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v) | [peacefully](https://open.spotify.com/album/5RMyEOB40hzPZqRSXi5aZI) | 2:01 |
@@ -43,8 +43,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 33 | [Find a Way](https://open.spotify.com/track/0yBWf8P9yWyo5VLQk6cy6R) | [Ivan Theva](https://open.spotify.com/artist/5DXiy58vu9lP6cW5eKDeBg) | [Find a Way](https://open.spotify.com/album/6BzztXgD78cSb7ErNgl7mt) | 3:35 |
 | 34 | [Hiding](https://open.spotify.com/track/0QpGLHJ8BL9MUgRwLiZqPX) | [Michael Gabriel Monroe](https://open.spotify.com/artist/63ox6qPSxB4PsktUu1Qu75) | [Hiding](https://open.spotify.com/album/1Xxhvik8PgVkopZMehSHjN) | 4:48 |
 | 35 | [A Home](https://open.spotify.com/track/1bW42PUDpXYDlNclguRfoX) | [Stephen Willo](https://open.spotify.com/artist/34uEJg0k0siI2NxKK2TeHa) | [A Home](https://open.spotify.com/album/4lVWKD4da9U9rfcYT6g0HZ) | 3:01 |
-| 36 | [Take Care](https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc) | [Emilie Weiss](https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg) | [Resonance](https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n) | 5:56 |
-| 37 | [I Love You Lord \(Because you Loved me\)](https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy) | [Nick Herbert](https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS) | [The Writing Room](https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng) | 3:22 |
+| 36 | [I Love You Lord \(Because you Loved me\)](https://open.spotify.com/track/1N5cNSKcWKwhLnMytJvjZy) | [Nick Herbert](https://open.spotify.com/artist/2d1xKAOMjV142Pf9cEmYeS) | [The Writing Room](https://open.spotify.com/album/7gRUJE7gHgwdWYaAMlh1Ng) | 3:22 |
+| 37 | [Take Care](https://open.spotify.com/track/4WYduAQZo11fd28KLhiRCc) | [Emilie Weiss](https://open.spotify.com/artist/58aCPqTdL2wim0FOUm2txg) | [Resonance](https://open.spotify.com/album/2QFb7a2l0xoa0guWTeki0n) | 5:56 |
 | 38 | [Great Is Thy Faithfulness](https://open.spotify.com/track/7EuppaeW5v6xwUAq3icHFs) | [Chad Graham](https://open.spotify.com/artist/4Pxdl89t4lmaURMT1Yakep), [Fallon Graham](https://open.spotify.com/artist/5j3s0l1jY44TmPB6jwKvOg) | [Great Is Thy Faithfulness](https://open.spotify.com/album/5vIRIwiKd64x47y8PoLU9G) | 2:50 |
 | 39 | [This Little Light](https://open.spotify.com/track/4QPw5vMjdmmTbyLGxUOOI4) | [Carsen Gray](https://open.spotify.com/artist/2Rghdsv4GA0dvKqLAnAWZs) | [This Little Light](https://open.spotify.com/album/0uwNyqu5fmJNpWc9oq1T9L) | 3:57 |
 | 40 | [All The Time \(He's There\)](https://open.spotify.com/track/1vqZ0t9lzE0RhoIi0R8Eao) | [Poetics](https://open.spotify.com/artist/6sdgbah9YMIS5jSYdyzpBP) | [All The Time \(He's There\)](https://open.spotify.com/album/6DWRWR594BTB9KUWAdR1mS) | 1:36 |

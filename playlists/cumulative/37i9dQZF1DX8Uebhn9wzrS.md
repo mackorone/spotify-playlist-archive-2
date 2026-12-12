@@ -4,7 +4,7 @@
 
 > 🎧 hit play, lock in, get stuff done 📚
 
-2,555 songs - 4 day 1 hr 11 min
+2,558 songs - 4 day 1 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -105,6 +105,7 @@
 | [Almost there](https://open.spotify.com/track/0RnzyFuEQzW11TgQAgZDjS) | [LOFI LAND](https://open.spotify.com/artist/1pFOASn4amyKQUJm4SjeXe) | [Long nights](https://open.spotify.com/album/7rUoTdbIc3AwmKIZbjYlIc) | 2:00 | 2023-07-13 | 2023-10-06 |
 | [Alone In Town](https://open.spotify.com/track/3YSMxn9PMuLn25EXyBplpd) | [Gereoux](https://open.spotify.com/artist/1Euv0945nayOdRB6RTLDZz) | [Alone In Town](https://open.spotify.com/album/1cXiG685Ny0feXVwplO4XI) | 2:33 | 2022-04-15 | 2023-08-18 |
 | [alone with the moon.](https://open.spotify.com/track/2BA6LBNb0PWq6rb6Kn2TqW) | [yeyts.](https://open.spotify.com/artist/4fawpeTlkJtDMXDzJmBYSR) | [alone with the moon.](https://open.spotify.com/album/3lBc2wGCbhf0SY5pI6iI4F) | 2:09 | 2026-04-03 |  |
+| [alpenglow](https://open.spotify.com/track/3y4vE7bNfGDz8siNOAQdYt) | [aliozzo](https://open.spotify.com/artist/5ehdZzjCjL6JtdnDfzsb67) | [alpenglow](https://open.spotify.com/album/5xhHp3WBSsZ9toCRG6mQXq) | 2:29 | 2026-12-11 |  |
 | [Alter Time](https://open.spotify.com/track/2uqowBnUT4KrCszpKiOLCH) | [Ensidya](https://open.spotify.com/artist/2lenoWzSFNMSFJU05uqIrj) | [Alter Time](https://open.spotify.com/album/6vKh9udH7E3c4tqSJN9YUn) | 1:37 | 2022-04-15 | 2022-05-13 |
 | [Always be mine](https://open.spotify.com/track/3Llf4MEMJvO99Hv8yBJtVu) | [submarine](https://open.spotify.com/artist/5Z939ZaWYTA9rJyHq1jzKv) | [Minecraft Thong](https://open.spotify.com/album/6I4a6SNWmypJbB7x74i0Hq) | 1:44 | 2022-04-15 | 2023-08-18 |
 | [Always June](https://open.spotify.com/track/56CgYH9CRH62m5qLC3qbB0) | [Reeve](https://open.spotify.com/artist/0OX3FCZUygSczPyekt9Ne3) | [Always June](https://open.spotify.com/album/6ddQFl7CIOw5FIFe6RT1Jg) | 2:18 | 2022-04-15 | 2022-07-15 |
@@ -496,6 +497,7 @@
 | [Cornerstone](https://open.spotify.com/track/7AhuBIZcgICxPKWHGWPvRU) | [RINZ.](https://open.spotify.com/artist/1qc48l4N7tBU8sMOuIAa82) | [Cornerstone](https://open.spotify.com/album/63uMc211thP27HfNYHzXtP) | 2:32 | 2023-02-06 | 2023-09-29 |
 | [Cosiness](https://open.spotify.com/track/271aCriufcy9de7q9J0vMD) | [KLIM](https://open.spotify.com/artist/2mI6A1by7u32RZH8Kf61Kw) | [Cosiness](https://open.spotify.com/album/2xyUPtl6EUBTLMEtWacEUC) | 2:12 | 2023-04-20 | 2025-07-18 |
 | [Cosmetics](https://open.spotify.com/track/57JRVNAO9gTmmLVIlkqibb) | [Mr Zakky](https://open.spotify.com/artist/7JHrK8hjsA4ndEFOU8hN9O) | [Cosmetics](https://open.spotify.com/album/3iv3djrrxI7UnqO7J2OrVT) | 1:44 | 2022-09-16 | 2024-05-14 |
+| [cosmosis](https://open.spotify.com/track/3V2ARdrVwb2dihRH3VzcFC) | [heirloom](https://open.spotify.com/artist/3Q6Jurd5PQMm7Q52Xk6yuW) | [cosmosis](https://open.spotify.com/album/44Mfd7o6zAjNxpEiRAcUCa) | 2:21 | 2026-12-11 |  |
 | [Costa Calma](https://open.spotify.com/track/24NZxpbfzt63NTDghVS43j) | [Rudy Raw](https://open.spotify.com/artist/4ZITuhWAaVoUTge2JwIton) | [Costa Calma](https://open.spotify.com/album/2J4NHehoXZvV1fgPNFnL7H) | 2:20 | 2022-05-27 | 2022-11-12 |
 | [Couch Surfin](https://open.spotify.com/track/7cdtk7HnMhII62dQiNURWU) | [Shayla Sereno](https://open.spotify.com/artist/0d2oMUkzD4I5It0MFXNVpb) | [Couch Surfin](https://open.spotify.com/album/04TMjkWAztNDmVSgqSh7no) | 1:55 | 2024-12-20 | 2025-02-01 |
 | [Couch Vibes](https://open.spotify.com/track/2xJKFoxhnWsG2vPxqZJxFL) | [Tune in with Chewie](https://open.spotify.com/artist/4M4gexhCyv12RmbowD8xjS) | [Couch Vibes](https://open.spotify.com/album/2ybbG29HdBzYcwnzcf6xP5) | 2:34 | 2024-03-01 | 2024-07-27 |
@@ -1866,6 +1868,7 @@
 | [Roosevelt Hotel](https://open.spotify.com/track/2BhVxXIkQ5mAZ5yewY62MY) | [Mr Clyde](https://open.spotify.com/artist/1opBFPwxKU6AtV79qj6wby) | [Roosevelt Hotel](https://open.spotify.com/album/4tmbiEVsGPSUCnPjePHVAQ) | 2:20 | 2026-09-25 | 2026-11-13 |
 | [Roots of the Green](https://open.spotify.com/track/1b8U66FM9AsyPEc3fX7sai) | [Variantations](https://open.spotify.com/artist/0T9rN6QQTpCjTgS0lnxjp4) | [Nothing Nothing Nothing](https://open.spotify.com/album/1G8bOuwfnLfVelPOCCz2Mv) | 3:13 | 2022-04-15 | 2022-08-19 |
 | [rose quartz](https://open.spotify.com/track/6QCZUHBxTk7Fa05l0RFhMn) | [Cyan\_95](https://open.spotify.com/artist/2F0ArRuBoD4jl4bM8fNyiU) | [rose quartz](https://open.spotify.com/album/6Vzlg6lBDOAUBXUARsv4ky) | 2:04 | 2024-01-12 |  |
+| [Rosemary](https://open.spotify.com/track/1Nby6SuZhdrkbox1qWIcXD) | [softwaves](https://open.spotify.com/artist/5UWSsLXDLer8oYBYF5EtNz), [Blocktane](https://open.spotify.com/artist/2DL1LxN8dHBG1tI3Q3TlK7) | [Rosemary](https://open.spotify.com/album/5QnMVFz0lBYbE660QkzvVk) | 2:00 | 2026-12-11 |  |
 | [Roses](https://open.spotify.com/track/1jcxxkEpDOMdVUxgetuxPC) | [Jk Beatbook](https://open.spotify.com/artist/1MKTpWgmy1GOLELKgYsSBz) | [Roses](https://open.spotify.com/album/55goHQ2i5lKMDGiC7IDCLr) | 2:57 | 2023-07-13 | 2025-11-21 |
 | [Rosé For Breakfast](https://open.spotify.com/track/7cO2sDDjsSG6altNBcy8h6) | [PIÑA PINK](https://open.spotify.com/artist/7L2I1AuvyRXd2ysLSTeKZX) | [Rosé For Breakfast](https://open.spotify.com/album/0afijbIAtcutNiEJZRwinE) | 2:44 | 2022-07-22 | 2025-07-11 |
 | [Rouge](https://open.spotify.com/track/22bYbDsgnaER8slX9gY3Zl) | [Glader](https://open.spotify.com/artist/0yyL8zG1tfZVT8ID1syuNH) | [Rouge](https://open.spotify.com/album/1g5mZLj0mIyQ4uC5LhdqON) | 1:17 | 2022-04-15 | 2022-05-27 |
@@ -1953,7 +1956,7 @@
 | [sherbert lemon](https://open.spotify.com/track/6oPALt4XihU2L0aT8uuuXT) | [May\-Flowa](https://open.spotify.com/artist/3nYAsFmuTO2M6A9Gpb8CCr) | [sherbert lemon](https://open.spotify.com/album/3bE3RjpZubC98DPrmOSlco) | 2:15 | 2024-07-26 | 2025-12-05 |
 | [Shifting Sands](https://open.spotify.com/track/4oikNLzA8VDnsEXrsiHQA9) | [G:sson](https://open.spotify.com/artist/6CrxpBxPlsZeW6Ss9mgoU8) | [Shifting Sands](https://open.spotify.com/album/3gEyvquozZ9YafoVW5Xlq2) | 2:27 | 2023-10-06 |  |
 | [Shimmer](https://open.spotify.com/track/22wNJY4P4mwQJh0TupVykW) | [lukayo](https://open.spotify.com/artist/3AhFxqxCwraIIUrUiVx4d1), [LW Beats](https://open.spotify.com/artist/2pZgcPhuBA3i0OVDj9Aog3) | [Shimmer](https://open.spotify.com/album/52x2AVmjbEPTXxZ3l7jUOr) | 2:21 | 2024-11-29 | 2025-11-26 |
-| [Shimmer](https://open.spotify.com/track/1jzsy7WuphqkkNQCYO0oQT) | [Velvet Static](https://open.spotify.com/artist/0gvY5ddNmoAw3UdKk4pUE1) | [Shimmer](https://open.spotify.com/album/5vdZfU54ttldYpVRufsYLJ) | 2:15 | 2025-07-02 |  |
+| [Shimmer](https://open.spotify.com/track/1jzsy7WuphqkkNQCYO0oQT) | [Velvet Static](https://open.spotify.com/artist/0gvY5ddNmoAw3UdKk4pUE1) | [Shimmer](https://open.spotify.com/album/5vdZfU54ttldYpVRufsYLJ) | 2:15 | 2025-07-02 | 2026-12-12 |
 | [Shine](https://open.spotify.com/track/2iy5zw1TcG78KODuv9hG1P) | [Ah\. BLOOM](https://open.spotify.com/artist/1WCbF1wd3vJOgwlBy4csXn), [Ben Laver](https://open.spotify.com/artist/3lTGvG2QAIoGMp7BKeH4C0) | [Shine](https://open.spotify.com/album/3TE8nSmg9B4WkCbkJXhHRW) | 3:53 | 2022-12-16 | 2023-09-16 |
 | [Shiny Cement \- Garden](https://open.spotify.com/track/4Z5iuqme7UL1ihly12mbZr) | [H I K E](https://open.spotify.com/artist/2dPdr5fuXY0sCOImew2UjM) | [Shiny Cement](https://open.spotify.com/album/5BQNNaVQL1pKqyBZtOFj4E) | 2:20 | 2022-06-17 | 2023-09-29 |
 | [Shoreditch](https://open.spotify.com/track/0CQq9NEFcGNi3FMxpMKwj4) | [Clint Is Quinn](https://open.spotify.com/artist/1utD3S9jRGZPWdNeLuoaOx) | [Shoreditch](https://open.spotify.com/album/0swV7ZNwhh78Q6bqHVKJRc) | 2:33 | 2022-04-15 | 2022-12-17 |

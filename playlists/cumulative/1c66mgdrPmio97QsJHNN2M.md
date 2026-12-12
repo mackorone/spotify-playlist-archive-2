@@ -4,7 +4,7 @@
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-3,428 songs - 7 day 11 hr 57 min
+3,432 songs - 7 day 12 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -79,6 +79,7 @@
 | [Adrenaline](https://open.spotify.com/track/6EKdchL5piEGBaBxeUrAaT) | [MindMaverik](https://open.spotify.com/artist/5knE8keQDt70TecXYDZUtx), [Niamh Lauren](https://open.spotify.com/artist/7GWFziOO4YjsRNoul6fgT0) | [Adrenaline](https://open.spotify.com/album/4KbHhSgvq90VNBVz6KAWph) | 3:25 | 2025-12-02 | 2026-01-04 |
 | [Adrenaline](https://open.spotify.com/track/50RQjG7miFoLtAyS8Jga1n) | [Sydney Mira](https://open.spotify.com/artist/5XwFYCv86rU6frthHUp9JS) | [Adrenaline](https://open.spotify.com/album/75ybgqO4jcR5wVBqJjhOty) | 2:54 | 2026-06-25 | 2026-07-26 |
 | [Adulterated LV song](https://open.spotify.com/track/23bpUrDCy4zrh2maf1cUiS) | [Rui Estevão](https://open.spotify.com/artist/4G6lB4mjPBlVzroQszmRDX) | [Adulterated LV song](https://open.spotify.com/album/18Czjwd1XWSW2Hvx29631x) | 3:45 | 2025-12-27 | 2026-01-28 |
+| [aether](https://open.spotify.com/track/6NT61rT6sPQUElSxlU9sN2) | [dee](https://open.spotify.com/artist/3OMiHcMmeIg0IPkiAPMuKL) | [found](https://open.spotify.com/album/3gWbx9o6GRm4sm10vnsNgc) | 3:04 | 2026-12-11 |  |
 | [After Hour \(Still Lit\)](https://open.spotify.com/track/2386wldclBm6n61BXlrU4K) | [Loudpack Palmz](https://open.spotify.com/artist/2BOWZqAzl5nR2jM3Dtvnpc) | [After Hour \(Still Lit\)](https://open.spotify.com/album/6t5dvDF5Qx9l28t2UQsIcd) | 1:58 | 2026-10-04 | 2026-11-08 |
 | [After Midnight](https://open.spotify.com/track/0YmKGqy2SZZS6SNIVdUvTK) | [Chris Ceee](https://open.spotify.com/artist/3xvbsexUenyFLSigMZ42fq) | [After Midnight](https://open.spotify.com/album/03qwOgeCy28NyQQaN4jSkV) | 3:07 | 2026-02-06 | 2026-03-10 |
 | [After The Fire](https://open.spotify.com/track/5rs0bqfMQKxJbizYiDHeRh) | [luizday](https://open.spotify.com/artist/1Pp6JUjIdcuyy49ZMUGJh5) | [After The Fire](https://open.spotify.com/album/1Pr3PW22wuuDXFY30vx5h4) | 2:59 | 2026-06-17 | 2026-07-19 |
@@ -775,6 +776,7 @@
 | [DRIFT](https://open.spotify.com/track/0cWibxAEnrCKCezTh9O3mK) | [Allen Condes](https://open.spotify.com/artist/0oHTxPD5LH7EmDoEK5QzcM) | [THE WORLD IS ALWAYS ENDING SOMETIMES](https://open.spotify.com/album/1MhA2wzFuGI0EZ5HUsLSHM) | 2:28 | 2025-12-30 | 2026-02-03 |
 | [Drift](https://open.spotify.com/track/604ATi1YGTS8mgLHU1GjO5) | [MadoriX](https://open.spotify.com/artist/39E1TB6INsfIaUoav8BHYz) | [Drift](https://open.spotify.com/album/4tUewsg7zFjeyW6zc8xA2A) | 3:03 | 2026-05-07 | 2026-06-08 |
 | [Drifting Out of Touch](https://open.spotify.com/track/6wMEcwJ5YulWGVrxa3ZbCD) | [Reyzalla](https://open.spotify.com/artist/1GDg9eSEuaf2DR4zwuAQZE) | [Drifting Out of Touch](https://open.spotify.com/album/07sikZDRxGvEuvHefngdT7) | 2:45 | 2026-05-09 | 2026-06-10 |
+| [Driftline](https://open.spotify.com/track/4FHeCPvEtthldBryDpn1na) | [Nelida Oyma](https://open.spotify.com/artist/0Lz7pU7JVdR7ZA8K4m264J) | [Driftline](https://open.spotify.com/album/5gI1wt7cOi3jNWFDopSi3k) | 3:37 | 2026-12-11 |  |
 | [Drive](https://open.spotify.com/track/20LurhMInLaXedlFiEpZBi) | [Relić](https://open.spotify.com/artist/6DGxcMUUBanvPAmGG7NJig), [renfri](https://open.spotify.com/artist/6DQbVUZzKJPtI8IrMeZQ96) | [The Three Body Problem \(Collectors Edition\)](https://open.spotify.com/album/7KI55uYViiqHZvj79gu6PV) | 2:31 | 2025-12-04 | 2026-01-05 |
 | [Driven by the Echoes](https://open.spotify.com/track/4xpSeB7na4ONybnW7GMexM) | [jesse...](https://open.spotify.com/artist/1oUY7VlfjBrtJbCx7LPBD2) | [Driven by the Echoes](https://open.spotify.com/album/74TdRKYucnKXjDzIg9Isqg) | 2:55 | 2026-09-11 | 2026-10-12 |
 | [Drone Drive\-By](https://open.spotify.com/track/5HNXhetCAwX7Ekykan0sr0) | [Metal Fog](https://open.spotify.com/artist/1zx9gh6Cn7VJ9YaWc4sCH2) | [Drone Drive\-By](https://open.spotify.com/album/71chZUBMuBKqyNyVYRS2xb) | 3:30 | 2026-04-05 | 2026-05-07 |
@@ -977,6 +979,7 @@
 | [Find Yourself](https://open.spotify.com/track/2tEoV8rKRJXvo5evGM3Rcm) | [dubosk](https://open.spotify.com/artist/7naxlBLVDrpX1rZ6AOVbL5) | [Find Yourself](https://open.spotify.com/album/5yQl9eocph6FHb7W2jmpVD) | 3:08 | 2026-12-08 |  |
 | [Fine](https://open.spotify.com/track/6sOAG3OgB3YqPc35nJ9huM) | [CR33PIA](https://open.spotify.com/artist/0qyYZ1jH3kYBdWUpJNGukG) | [Fine](https://open.spotify.com/album/19iIit9dUd3hKf45HAVjJ0) | 2:52 | 2026-01-02 | 2026-02-03 |
 | [Fingertips](https://open.spotify.com/track/2dgWPDkKgTl7po9V9VjS3x) | [Twilson](https://open.spotify.com/artist/5v1RcPb9SdjfYYheQDxftF), [Diva Bhatia](https://open.spotify.com/artist/0mmB0Mg1FLVSuttqwykBZw) | [Fingertips](https://open.spotify.com/album/69pUgZqvpQFRCKsRfKTKvg) | 3:02 | 2025-11-28 | 2025-12-31 |
+| [Fique Por Aqui](https://open.spotify.com/track/3FYc5ApgX0PssUTpq1GqH7) | [It's Med](https://open.spotify.com/artist/64Ddv8RnlRKoyjLWu0Y87c) | [Fique Por Aqui](https://open.spotify.com/album/1M9y8KC0RyDEA9FymMqX6H) | 2:41 | 2026-12-11 |  |
 | [Fire Inside](https://open.spotify.com/track/4rOzMbhW8Z8Ta4TE0HkZGg) | [SynchroStar](https://open.spotify.com/artist/14IBroICIBkXGCcqIrP1Xn), [Brian Elford](https://open.spotify.com/artist/225v8u5vASIyZisKpuSrGt) | [Fire Inside](https://open.spotify.com/album/2d62xSD7rGcTHlUe4X067v) | 3:12 | 2026-10-05 | 2026-11-08 |
 | [Firefly](https://open.spotify.com/track/4l0d56ufLXArLf4x6dZQBN) | [DrMz\*](https://open.spotify.com/artist/7JWZHEwvEhiuvq9dpy53vj) | [Firefly](https://open.spotify.com/album/21PrkYhBVvw3PIVXGKOhoj) | 2:49 | 2026-09-21 | 2026-10-23 |
 | [Firefly](https://open.spotify.com/track/5UjAAYW8TIFU2AkeTdoaZh) | [Noxaerin](https://open.spotify.com/artist/5kzkJzCLHYzDnWjv2pgmKx) | [Firefly](https://open.spotify.com/album/5T1HKm95LOVLQE1JBcfR9i) | 3:22 | 2026-10-20 | 2026-11-21 |
@@ -3331,6 +3334,7 @@
 | [Won't Let go](https://open.spotify.com/track/1MS83OYMIGFRDIE63l48BJ) | [Satya](https://open.spotify.com/artist/3AuLKYl8ryJkeclCUJDniJ) | [Won't Let go](https://open.spotify.com/album/3yvNA2BsiyzbViJH3eC01K) | 2:55 | 2026-04-15 | 2026-05-16 |
 | [Won't Make It](https://open.spotify.com/track/496DjQ0DJYQY7ELT8rJKRb) | [Robin Cisek](https://open.spotify.com/artist/4Cp6t5v4rW3npzfjbYzxFE) | [Won't Make It](https://open.spotify.com/album/5fLAXWAuOWm6PPrzGYVo3u) | 2:31 | 2026-05-13 | 2026-06-15 |
 | [wonders](https://open.spotify.com/track/34uKFRh02q5fvoGrBFoX1o) | [Kashxsoul](https://open.spotify.com/artist/4VCgxk9tkWML9L2iqCorm9) | [wonders](https://open.spotify.com/album/6AZpxG1JLYNkvJEE3y3Eho) | 3:10 | 2026-09-29 | 2026-10-30 |
+| [Wonferful Surprise](https://open.spotify.com/track/2SeKv4Wkv1DrZZJWo8FY2k) | [Jeff Hodges](https://open.spotify.com/artist/3SCHhsM28MJlBwXHmtvgJN) | [Wonferful Surprise](https://open.spotify.com/album/0fZDT1NB7R1fDeZ6mdIgu4) | 2:46 | 2026-12-11 |  |
 | [Work At Night](https://open.spotify.com/track/5z7T0ec9POH9aMAPNAsgUI) | [Lara Liqueur](https://open.spotify.com/artist/4nMmHLx5uusLFbjqA4WGTD) | [Work At Night](https://open.spotify.com/album/7fdrdcXAGBSwE1V11ShrYU) | 2:51 | 2026-03-30 | 2026-05-02 |
 | [Work From Anywhere](https://open.spotify.com/track/5PMJ3V5KlIDnSBUawpejTa) | [George Pelham](https://open.spotify.com/artist/76Vy0VBFDdQSJT4pQxLDjT) | [Work From Anywhere](https://open.spotify.com/album/5P6h9zYPieQW4B0JM4lsf1) | 2:17 | 2026-02-28 | 2026-04-01 |
 | [Worked Out For Good](https://open.spotify.com/track/0MBHHWnDXQks5W4mDYyE3e) | [Fola Kotun](https://open.spotify.com/artist/7obFZub7Cc0H41Xa2eq7aI), [TVL Back Up Singers](https://open.spotify.com/artist/0j1cThGO8XQRWUE1RYkIAR) | [Worked Out For Good](https://open.spotify.com/album/5IDO6CVoljKhyUyUpBoOfM) | 3:54 | 2026-03-26 | 2026-04-27 |

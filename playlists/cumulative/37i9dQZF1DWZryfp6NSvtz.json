@@ -147761,6 +147761,24 @@
     },
     {
       "album": {
+        "name": "Turnstiles (50th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/1Q162t1eYPTGNMMeIlPLKg"
+      },
+      "artists": [
+        {
+          "name": "Billy Joel",
+          "url": "https://open.spotify.com/artist/6zFYqv1mOsgBRQbae3JJ9e"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152245,
+      "name": "Oklahoma",
+      "url": "https://open.spotify.com/track/5VGPmilSP6Bm22JJ9kK5YM"
+    },
+    {
+      "album": {
         "name": "old band",
         "url": "https://open.spotify.com/album/6JRBwySa0TfNrR04NmWLKK"
       },

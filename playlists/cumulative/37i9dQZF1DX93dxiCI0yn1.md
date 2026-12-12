@@ -2,7 +2,7 @@
 
 ### [RAPSTAR 2026](https://open.spotify.com/playlist/37i9dQZF1DX93dxiCI0yn1)
 
-> 【ROOTSステージ楽曲を公開！】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
+> 【FINALS進出をかけた視聴者投票は12/20\(日\)から】ABEMA「RAPSTAR 2026」公式プレイリスト。番組内で活躍しているアーティストの楽曲を毎週更新。 マイライブラリに保存して毎週チェックしよう。
 
 497 songs - 23 hr 50 min
 

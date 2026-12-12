@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSTzzP5k4u3n.md) - [plain]
 
 > Tällä listalla parasta tuoretta suomirockia\. Kannessa Jaakko Kulta.
 
-[Spotify](https://open.spotify.com/user/spotify) - 219 likes - 80 songs - 4 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 225 likes - 80 songs - 4 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSTzzP5k4u3n.md) - [plain]
 | 9 | [Unohda mut](https://open.spotify.com/track/5NEGDVHNhQBDOLa1bunLuG) | [Uniklubi](https://open.spotify.com/artist/6CFUvBnAcbb5MvaDE8bwou) | [Unohda mut](https://open.spotify.com/album/0j0WltGVfzrl5UOStHYaY8) | 3:34 |
 | 10 | [Loppuaikana](https://open.spotify.com/track/5lGpLp2RPTGIAuT835JbrK) | [Ismo Alanko](https://open.spotify.com/artist/6h03SuifBwUlydEkwrXVXF) | [Loppuaikana](https://open.spotify.com/album/4Wbjl6LuNdqroP97Nadsyx) | 3:14 |
 | 11 | [Jumalan hiljaisuus](https://open.spotify.com/track/4ln7rd2xQeLOoUpoTqwrQ8) | [Ursus Factory](https://open.spotify.com/artist/0Od2brltKfcyVsFOLmJqGA) | [Jumalan hiljaisuus](https://open.spotify.com/album/7D9p5fbuKnyakLWLl0V04A) | 3:17 |
-| 12 | [Romanssi](https://open.spotify.com/track/6nb2FSfXsVLdhWErcBX2ea) | [Aaro630](https://open.spotify.com/artist/10VlMu7CdFYteROQQFbIBV) | [Romanssi](https://open.spotify.com/album/1MhBEolokjsYzsm5nk0kH1) | 2:45 |
+| 12 | [Romanssi](https://open.spotify.com/track/6nb2FSfXsVLdhWErcBX2ea) | [aaro630](https://open.spotify.com/artist/10VlMu7CdFYteROQQFbIBV) | [Romanssi](https://open.spotify.com/album/1MhBEolokjsYzsm5nk0kH1) | 2:45 |
 | 13 | [Ei vielä](https://open.spotify.com/track/1xyVk2IqrvRmSrnf44NEoQ) | [Pate Mustajärvi](https://open.spotify.com/artist/75Htm8Ro1hTU0sPemNONp1) | [Ei vielä](https://open.spotify.com/album/5vcZIYiuiHY8zoOIL0r8bi) | 3:15 |
 | 14 | [Jussi](https://open.spotify.com/track/2g1Ta75ljBv6bKdmzvosap) | [Mika Rämä](https://open.spotify.com/artist/5mkvW9yhZF8bGFrok0OXJr) | [Jussi](https://open.spotify.com/album/6WY14FHyRBvuDqWkSzjKG0) | 3:49 |
 | 15 | [Matkalla aamuun](https://open.spotify.com/track/5FDeBW7mD9mtikKskVBsCw) | [Kormus](https://open.spotify.com/artist/7MHJXNM1lJMAv3Vqo6b8UD) | [Matkalla aamuun](https://open.spotify.com/album/5UpIRyLz5pf7bK18u47G1j) | 4:14 |

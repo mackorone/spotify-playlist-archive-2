@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7V3ptrxki0a.md) - [plain]
 
 > Agarren su pareja que es momento de mover ese botecito\. Roberto Luna portada 🤠
 
-[Spotify](https://open.spotify.com/user/spotify) - 243,641 likes - 80 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 243,670 likes - 80 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [DON](https://open.spotify.com/track/6aFdBSeV95UEELRfLTnh5k) | [Roberto Luna](https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP) | [Desde El Patio Western Club Sesión 3](https://open.spotify.com/album/1wUTw7zZx4sNQ12NfH7Dux) | 2:53 |
 | 2 | [La Fórmula](https://open.spotify.com/track/6gjF24W8PzA2tbc2ga72CR) | [Grupo Tropical Los Gorriones](https://open.spotify.com/artist/6wvFzCADgRjzoPoXcC0ucM) | [La Fórmula](https://open.spotify.com/album/1kRg7oaG7HzwexbEVZsxLX) | 3:23 |
-| 3 | [Gracias a Dios](https://open.spotify.com/track/04C7g2d8YliSMrNaeE3vnQ) | [Sangre X Sangre](https://open.spotify.com/artist/4vsYsjLDww5ulHaAH5vrew) | [Desde El Patio Western Club Vol.6](https://open.spotify.com/album/5eSJn6ibIONTWqSULstzKE) | 2:33 |
+| 3 | [Gracias a Dios](https://open.spotify.com/track/04C7g2d8YliSMrNaeE3vnQ) | [Sangre X Sangre](https://open.spotify.com/artist/4vsYsjLDww5ulHaAH5vrew) | [Desde El Patio Western Club, Vol\. 6](https://open.spotify.com/album/5eSJn6ibIONTWqSULstzKE) | 2:33 |
 | 4 | [Triplico](https://open.spotify.com/track/6TXyeFGirVUB134vuYlERn) | [DobleFilo](https://open.spotify.com/artist/7GngFO995uQKPXfSdyLyPF), [Mando](https://open.spotify.com/artist/5je9bD2UleIqUBGMNnFyPc) | [Triplico](https://open.spotify.com/album/0lYTjc4nF6RhHj1frW9xA5) | 2:33 |
 | 5 | [Quédate](https://open.spotify.com/track/3XmQ5UDFjRH75DK6Wx5bl4) | [Roberto Luna](https://open.spotify.com/artist/6kZjHPAvakMaTGRK1w5pZP) | [Es Parte De](https://open.spotify.com/album/0xMU4DZ23QrDBd5BPOiWH3) | 3:49 |
 | 6 | [Chiquilla](https://open.spotify.com/track/1nyr1tJQDpyneiznnzfhSh) | [Grupo Poderoso](https://open.spotify.com/artist/2zx5bY1D24Gse0B3iAeFmB) | [Con Más Poder](https://open.spotify.com/album/7kWBNrqZSS5zgcZDuDIxIy) | 2:55 |

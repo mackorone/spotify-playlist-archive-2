@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 5652,
+  "num_followers": 5657,
   "original_name": "This Is Ola Gjeilo",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAAC3AEPWolD8bmooCqMuBqUR",
+  "snapshot_id": "axnrgAAAAAD7i3UiUaNzYLqXtoo2KpGA",
   "tracks": [
     {
       "added_at": null,
@@ -764,9 +764,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 163440,
-      "name": "chapter one",
-      "url": "https://open.spotify.com/track/02nba6KkykOXkfX5v4As0m"
+      "duration_ms": 157200,
+      "name": "nostalgia",
+      "url": "https://open.spotify.com/track/4c1ornZEyV1uVwt2TSl6V3"
     },
     {
       "added_at": null,
@@ -815,8 +815,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "DAWN",
-        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
+        "name": "Seasons",
+        "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
       },
       "artists": [
         {
@@ -824,9 +824,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 135106,
-      "name": "Orange Sound",
-      "url": "https://open.spotify.com/track/34R6h5YK15c0VS2eJaq6NC"
+      "duration_ms": 154560,
+      "name": "Autumn",
+      "url": "https://open.spotify.com/track/0ODrG7eX5xM2NuKfihPpmD"
     },
     {
       "added_at": null,
@@ -840,9 +840,9 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 157200,
-      "name": "nostalgia",
-      "url": "https://open.spotify.com/track/4c1ornZEyV1uVwt2TSl6V3"
+      "duration_ms": 163440,
+      "name": "chapter one",
+      "url": "https://open.spotify.com/track/02nba6KkykOXkfX5v4As0m"
     },
     {
       "added_at": null,
@@ -863,22 +863,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Seasons",
-        "url": "https://open.spotify.com/album/5wXv0fuobRh6ZzrJvuHveh"
-      },
-      "artists": [
-        {
-          "name": "Ola Gjeilo",
-          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        }
-      ],
-      "duration_ms": 154560,
-      "name": "Autumn",
-      "url": "https://open.spotify.com/track/0ODrG7eX5xM2NuKfihPpmD"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "DAWN",
         "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
@@ -888,9 +872,33 @@
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
         }
       ],
-      "duration_ms": 105066,
-      "name": "Eternity",
-      "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
+      "duration_ms": 135106,
+      "name": "Orange Sound",
+      "url": "https://open.spotify.com/track/34R6h5YK15c0VS2eJaq6NC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Dreamweaver",
+        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "Royal Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
+        },
+        {
+          "name": "Rupert Gough",
+          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
+        }
+      ],
+      "duration_ms": 80866,
+      "name": "Dreamweaver: 4. Intermezzo",
+      "url": "https://open.spotify.com/track/4lloPQZSSEJmYQwINQ1MgF"
     },
     {
       "added_at": null,
@@ -927,26 +935,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dreamweaver",
-        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+        "name": "DAWN",
+        "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
       "artists": [
         {
           "name": "Ola Gjeilo",
           "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
-        },
-        {
-          "name": "Royal Philharmonic Orchestra",
-          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
-        },
-        {
-          "name": "Rupert Gough",
-          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
         }
       ],
-      "duration_ms": 80866,
-      "name": "Dreamweaver: 4. Intermezzo",
-      "url": "https://open.spotify.com/track/4lloPQZSSEJmYQwINQ1MgF"
+      "duration_ms": 105066,
+      "name": "Eternity",
+      "url": "https://open.spotify.com/track/4pKubmh1HlmJByL5OeBmz1"
     },
     {
       "added_at": null,

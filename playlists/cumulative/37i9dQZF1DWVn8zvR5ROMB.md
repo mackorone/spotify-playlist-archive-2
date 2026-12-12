@@ -4,7 +4,7 @@
 
 > Country music's latest offerings featuring Kameron Marlowe, Charles Wesley Godwin with Bebe Stockwell, Abbie Callahan with Meels and more.
 
-14,524 songs - 33 day 2 hr 57 min
+14,526 songs - 33 day 3 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2678,6 +2678,7 @@
 | [Craving You](https://open.spotify.com/track/1XunthJTG5Wg1BqXONGN5Y) | [Timmy McKeever](https://open.spotify.com/artist/1eSQKNKjXVIKIcNXZL7x5N) | [Craving You](https://open.spotify.com/album/10ssYDIqVehCGWUB9z7oMd) | 2:45 | 2024-08-23 | 2024-08-31 |
 | [Crazy](https://open.spotify.com/track/2MQy439RNgyw1gudDJ5nuz) | [Eddie And The Getaway](https://open.spotify.com/artist/7oTkfyZOcKQuCUFnSVLB3j) | [Crazy](https://open.spotify.com/album/3JqtJjseudOGcIynjLgx2n) | 2:24 | 2025-10-17 | 2025-10-25 |
 | [Crazy](https://open.spotify.com/track/3e98KFohMydiffbocGQgbH) | [Redferrin](https://open.spotify.com/artist/4oCk0xbmAtqXZFzXtH3AgF) | [Been There Done That](https://open.spotify.com/album/7DctejlgEzk5lMv8H34l0B) | 2:59 | 2026-06-12 | 2026-06-20 |
+| [Crazy](https://open.spotify.com/track/3X3BEBwWVagZ6pPH0H78S0) | [Sofie & The New Relics](https://open.spotify.com/artist/0hUXCETC2TfWxUCr4zkgyT) | [Crazy](https://open.spotify.com/album/2H3Efn6rgUyq10UxEoYc6t) | 4:12 | 2026-12-11 |  |
 | [Crazy 'Bout Her](https://open.spotify.com/track/0GPHbbttjfsfjBPkbsbmg6) | [Payton Howie](https://open.spotify.com/artist/4jkH4JituXJ9PS9Xu18WtV) | [Crazy 'Bout Her](https://open.spotify.com/album/66HsMcXW2mnmnltxXBZC2q) | 3:07 | 2023-02-10 | 2023-02-18 |
 | [Crazy 'Cause of You](https://open.spotify.com/track/2lMXTIFKhGznFLZJJwIwHA) | [Emmy Moyen](https://open.spotify.com/artist/3ehW5Ap1mJw5SV8YiHonRZ) | [Crazy 'Cause of You](https://open.spotify.com/album/4p4imnft8LDzVSWukJOq88) | 3:17 | 2024-07-26 | 2024-08-03 |
 | [Crazy Angels](https://open.spotify.com/track/0ZOTahGHXAJjKZXtW8aDT6) | [Carrie Underwood](https://open.spotify.com/artist/4xFUf1FHVy696Q1JQZMTRj) | [Crazy Angels](https://open.spotify.com/album/1LWYFA4ZIyQxM4nX5Cx9EU) | 2:36 | 2022-04-22 | 2022-04-29 |
@@ -7412,7 +7413,8 @@
 | [Life, Love and War](https://open.spotify.com/track/1bUkwyYBREeC1wg3UxSLyt) | [Drake White](https://open.spotify.com/artist/29ijED2bnnprp2TciAK1aO) | [Life, Love and War](https://open.spotify.com/album/1ntp5rtGHBKDXuEHGtE0r7) | 3:06 | 2024-06-14 | 2024-06-22 |
 | [Life/Love](https://open.spotify.com/track/3yKNeATTSx2nwgk7ZKFE9b) | [Nolan Taylor](https://open.spotify.com/artist/3AvHLKVKOBsr66Jo67MTMo) | [Life/Love](https://open.spotify.com/album/7tjL7JSeFnz3Qb05xpT7uU) | 3:23 | 2023-10-27 | 2023-11-04 |
 | [Lifeboat](https://open.spotify.com/track/3VWFpxkG9LYJ1HoYmCee7I) | [Sophia Scott](https://open.spotify.com/artist/3lNLsfeVJSiSyjk2tXnPAp) | [Lifeboat](https://open.spotify.com/album/5a81dI84BLkQ1Lcg405n2k) | 4:10 | 2025-10-24 | 2025-11-01 |
-| [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 | 2026-12-11 |  |
+| [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 | 2026-12-11 | 2026-12-12 |
+| [Life’ll Find a Way](https://open.spotify.com/track/5efaqsDebkN6nfXzK28HRj) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/3tPYt5DXXaMexotW33Y23n) | 4:16 | 2026-12-11 |  |
 | [Lift Me Higher](https://open.spotify.com/track/24lN499vSiAoGK024YQtNy) | [SMO](https://open.spotify.com/artist/06zS0fTnfMX9Bg3UTfKbD9) | [SMOZUS](https://open.spotify.com/album/008mQ9ukyP0tBikS8NW6bh) | 3:03 | 2026-02-13 | 2026-02-21 |
 | [Lift Me Up](https://open.spotify.com/track/0rYXSQ5SztqtP3DfBAHoA6) | [Darius Rucker](https://open.spotify.com/artist/7FY5V3XMwlNBPitEjXowHQ) | [Lift Me Up](https://open.spotify.com/album/5ADQNJnzQw34bJAEL3bjWL) | 3:09 | 2023-02-10 | 2023-02-18 |
 | [Lift Me Up](https://open.spotify.com/track/3H4PuU5eRhgU8AYzBcHh6B) | [Willie Jones](https://open.spotify.com/artist/5OCZWZ399lBKgxBxE8cjRM) | [Lift Me Up](https://open.spotify.com/album/1UEwWNGnxb8TIuCQph96A1) | 2:03 | 2025-06-27 | 2025-07-12 |

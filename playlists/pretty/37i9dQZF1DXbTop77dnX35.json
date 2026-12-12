@@ -1,12 +1,12 @@
 {
   "description": "New Music from Flavour, Teni, Blaqbonez,   Bien, Mr Eazi, Rich the Kid and more ",
-  "num_followers": 234699,
+  "num_followers": 235099,
   "original_name": "New Music Friday Naija",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGMEGmf/2pX/rRt//zJtVddmQ1aJ",
+  "snapshot_id": "AAAAALLcNCmWfgx5OaowV3HAETh/MnPi",
   "tracks": [
     {
       "added_at": "2026-12-11 00:01:31",
@@ -96,7 +96,7 @@
           "url": "https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS"
         }
       ],
-      "duration_ms": 168502,
+      "duration_ms": 168501,
       "name": "When I Go",
       "url": "https://open.spotify.com/track/1ls285svZgWViFqmN7YBvi"
     },
@@ -641,6 +641,22 @@
       "url": "https://open.spotify.com/track/3sheOIS19VUFC5CxP6jpse"
     },
     {
+      "added_at": "2026-12-11 14:42:39",
+      "album": {
+        "name": "Come Back",
+        "url": "https://open.spotify.com/album/6Gm50nebSIF4n16ya3wY6n"
+      },
+      "artists": [
+        {
+          "name": "siinaye",
+          "url": "https://open.spotify.com/artist/4iCyRYyLMg9tzqpWRFbQhm"
+        }
+      ],
+      "duration_ms": 189913,
+      "name": "Come Back",
+      "url": "https://open.spotify.com/track/2zVCEUwHC3hdjLFlkBtQbN"
+    },
+    {
       "added_at": "2026-12-11 00:01:31",
       "album": {
         "name": "One Must Imagine Sisyphus Happy",
@@ -711,22 +727,6 @@
       "duration_ms": 186857,
       "name": "\u0190NIMAAAA",
       "url": "https://open.spotify.com/track/0hk6tguxDa3uwTgl0R5cMK"
-    },
-    {
-      "added_at": "2026-12-11 00:01:31",
-      "album": {
-        "name": "Antidote",
-        "url": "https://open.spotify.com/album/6hGir7mWxcywMxT11xtoJW"
-      },
-      "artists": [
-        {
-          "name": "PBee",
-          "url": "https://open.spotify.com/artist/2ltl5IUN4CbKKt58lWycXT"
-        }
-      ],
-      "duration_ms": 170809,
-      "name": "Antidote",
-      "url": "https://open.spotify.com/track/790xBgd41Y9n0BjOxfBkbf"
     },
     {
       "added_at": "2026-12-11 00:01:31",
@@ -985,7 +985,7 @@
         },
         {
           "name": "Leon Thomas",
-          "url": "https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce"
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
         }
       ],
       "duration_ms": 185125,

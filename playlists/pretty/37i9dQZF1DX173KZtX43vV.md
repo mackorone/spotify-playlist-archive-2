@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 
 > The newest arrivals\. Cover: Mr Eazi
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,653 likes - 44 songs - 2 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,661 likes - 44 songs - 2 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 | 6 | [LIFETIME](https://open.spotify.com/track/2yYxn5L2D4L7FrPTAdDvy4) | [M Huncho](https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r) | [LIFETIME](https://open.spotify.com/album/76gBx5vYxMTw89AsHGkon5) | 3:30 |
 | 7 | [NOT DONE YET](https://open.spotify.com/track/4KennPL81X3O5OM0HyL9Eh) | [Tkandz](https://open.spotify.com/artist/4Uwx6qzRn0kA9sz6cCDpBO) | [NOT DONE YET](https://open.spotify.com/album/5JBeoAwfsMCOlBvb8VWyhY) | 2:25 |
 | 8 | [On Me](https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86) | [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [On Me](https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM) | 3:56 |
-| 9 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 9 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 10 | [Motion \(with Jack Harlow\)](https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6) | [BNYX®](https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG), [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Motion \(with Jack Harlow\)](https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj) | 2:04 |
 | 11 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 1:56 |
 | 12 | [Risk Assessment](https://open.spotify.com/track/6wPtAa1cum2KSj6Xfx8Vkl) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [HBK](https://open.spotify.com/album/0b66mplmDXBoOsmFLVEaq6) | 2:53 |
@@ -27,7 +27,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 | 17 | [rain](https://open.spotify.com/track/1rs9xPqwl7sD9EMdtiOWWj) | [Chase Shakur](https://open.spotify.com/artist/1gW1Q6W7d3a9dDXk1KlbG8) | [katerpillaaa](https://open.spotify.com/album/3SWZB9PJRpvPsKuFrv08ft) | 2:27 |
 | 18 | [Don't Latch](https://open.spotify.com/track/5XfnwGkjonWkFyIIokY4Sp) | [BXKS](https://open.spotify.com/artist/2YEOMpI5fq8pz4BeJjoAsQ) | [Don't Latch](https://open.spotify.com/album/4sQxu6oK7f8i6c30lmWiVe) | 1:27 |
 | 19 | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef) | 3:19 |
-| 20 | [Dog Eat Dog](https://open.spotify.com/track/6nwSeFYMdj3Apz6Wmt3tLT) | [Jacob Banks](https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV) | [Dog Eat Dog](https://open.spotify.com/album/78Z1ppMVKQ3nWxjB0tm5Qz) | 1:57 |
+| 20 | [Dog Eat Dog](https://open.spotify.com/track/6nwSeFYMdj3Apz6Wmt3tLT) | [Jacob Banks](https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV) | [Dog Eat Dog](https://open.spotify.com/album/78Z1ppMVKQ3nWxjB0tm5Qz) | 1:56 |
 | 21 | [FANTASISE](https://open.spotify.com/track/3qCYlvQiKVDT5joqrElkAK) | [H33RA](https://open.spotify.com/artist/1NHGoS1F3ejgcKg5sE95LM) | [FANTASISE](https://open.spotify.com/album/0ITc0qF20jyjF9KyHzWbfL) | 1:57 |
 | 22 | [mwuah](https://open.spotify.com/track/3x4WlZKfhdRoZWq4jPm1Az) | [RADA](https://open.spotify.com/artist/4Mt29F9smgR7ghycaf5fI5) | [mwuah](https://open.spotify.com/album/1MhVbT7v5u86hqgFmbknTB) | 2:05 |
 | 23 | [Crushin'](https://open.spotify.com/track/0cyxXcgyyAt3QHDMQPCzed) | [Azekel](https://open.spotify.com/artist/446nYwuXzCKnDwZUu4kGQA), [The New Masquerade](https://open.spotify.com/artist/342q62p8UeIZaLKSFl8Fqs) | [Crushin'](https://open.spotify.com/album/1x0xiV502Oc7POLtTb0DMr) | 3:06 |

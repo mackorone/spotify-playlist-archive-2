@@ -4,7 +4,7 @@
 
 > Najlepsza świeża polska alternatywa\. Cover: Wojciech Baranowski
 
-2,102 songs - 4 day 22 hr 44 min
+2,103 songs - 4 day 22 hr 48 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1618,7 +1618,7 @@
 | [sztorm](https://open.spotify.com/track/6IIdsOHntreyRBzH3vkDIN) | [Ada Tril](https://open.spotify.com/artist/3DQx3yjlyAzqmtbKgBHUEY) | [Zmiany Klimatu](https://open.spotify.com/album/2RXtXrtsBWsGKqoXyrMNrd) | 3:01 | 2025-11-13 | 2025-12-05 |
 | [Sztućce](https://open.spotify.com/track/6WLk1lPLJhGqEJqhrUq4mx) | [Fear of Eating Rabbits](https://open.spotify.com/artist/33mEy7GdJPgrNlk59mMSpB) | [Sztućce](https://open.spotify.com/album/1W9qBQGufwPzVvggBV8A8g) | 4:06 | 2024-08-29 | 2024-09-20 |
 | [Sztylet](https://open.spotify.com/track/6iqMhHCqCz2m028rEBF780) | [SUPERNOVA](https://open.spotify.com/artist/13pID0NGBQTVDqblbBcSNO), [SNLGHT](https://open.spotify.com/artist/1Ybm8Ze0H3meOe4GP6OWCi) | [Uciekaj Stąd](https://open.spotify.com/album/0SBRRZaUZIPybtjuIQI18Y) | 3:02 | 2026-07-09 | 2026-07-17 |
-| [SZUBIENICAPESTYCYDYBROŃ](https://open.spotify.com/track/3phaYOIBQFYr4cwAxSYNKW) | [Albo Inaczej](https://open.spotify.com/artist/0F1DvSOKRaSA6XKSwDNs40), [Wojciech Baranowski](https://open.spotify.com/artist/0VpXPTuw4wRvor9ZZq1hbB) | [SZUBIENICAPESTYCYDYBROŃ](https://open.spotify.com/album/0pf24VsFnAfBdCPS4JUgn0) | 4:36 | 2026-10-22 |  |
+| [SZUBIENICAPESTYCYDYBROŃ](https://open.spotify.com/track/3phaYOIBQFYr4cwAxSYNKW) | [Albo Inaczej](https://open.spotify.com/artist/0F1DvSOKRaSA6XKSwDNs40), [Wojciech Baranowski](https://open.spotify.com/artist/0VpXPTuw4wRvor9ZZq1hbB) | [SZUBIENICAPESTYCYDYBROŃ](https://open.spotify.com/album/0pf24VsFnAfBdCPS4JUgn0) | 4:36 | 2026-10-22 | 2026-12-12 |
 | [Szum](https://open.spotify.com/track/4dbp2q4IPbDvmDlECn3Xii) | [Kaśka Sochacka](https://open.spotify.com/artist/3ClL18AtCAPwXVT6mUkBDN) | [Szum](https://open.spotify.com/album/2S6yeWf41bXsVaVnQ8AskE) | 3:53 | 2024-06-27 | 2024-09-06 |
 | [Szum](https://open.spotify.com/track/3wlSDEpTLE2s7QtvEZrovH) | [kilka czułości](https://open.spotify.com/artist/5ePKwdz8bcYGy0m2W3Dibo), [Agnieszka Musiał](https://open.spotify.com/artist/4uOBCZk1MpMzmpOnAtN8qc), [Hanna Wojtkowiak](https://open.spotify.com/artist/2fYuQ40ebqbFBcUVxIDf3s) | [Szum](https://open.spotify.com/album/2nd2FL2v81UzKmdrdY4rsE) | 4:38 | 2026-06-05 | 2026-07-10 |
 | [szybko minęło](https://open.spotify.com/track/6LF5vinFe1PmvSQ6LGxJUL) | [Runia](https://open.spotify.com/artist/2H7QeqEBPdqQlJndh3s4sv) | [szybko minęło](https://open.spotify.com/album/2o9d5xkaQjT8Sw3fiBgs45) | 3:29 | 2026-10-29 | 2026-11-13 |
@@ -1847,6 +1847,7 @@
 | [We Gonna Make It](https://open.spotify.com/track/2zCFZsrwN2cMj2ZJ8CXUjP) | [Omasta](https://open.spotify.com/artist/1pKSKHYzswJjPo6qLjx1qO) | [Jazz Report from the Hood](https://open.spotify.com/album/2ys0XCprUDcTOQ0xM2I0mU) | 4:14 | 2025-10-16 | 2025-10-24 |
 | [Weather](https://open.spotify.com/track/3RHz375bDU8hYCvk6NMByy) | [babyhats](https://open.spotify.com/artist/5cqRWXSEk4JOG5hUhQpgON) | [Weather](https://open.spotify.com/album/4WnN67ysS7Z3ul08iceUWx) | 4:14 | 2025-10-23 | 2025-11-14 |
 | [Wendy Darling](https://open.spotify.com/track/0ao0PPtXOy5kJd5NsdFhuu) | [Pezet](https://open.spotify.com/artist/4z93wkjfGntA0XFqnv4wj7), [Faustyna Maciejczuk](https://open.spotify.com/artist/3CIcRH4j4mWpUv8n2UrImj), [Favst](https://open.spotify.com/artist/16TsNPlesuA1R9kPLS6nta) | [Muzyka Popularna](https://open.spotify.com/album/4gkNKj0RfEpaiT7D9tAvEU) | 3:32 | 2025-10-30 | 2026-03-06 |
+| [Wenus\_Mars](https://open.spotify.com/track/2DnAfHQQiATK35nlHAErXc) | [Gypsy and the Acid Queen](https://open.spotify.com/artist/2yUrmSd5W9lNHIIEFauKlw) | [Wenus\_Mars](https://open.spotify.com/album/5acytaF3i5hgOc7liWKdME) | 3:45 | 2026-12-11 |  |
 | [Werewolf](https://open.spotify.com/track/7LSwmskips5V8unfq4zDoB) | [LULU Suicide](https://open.spotify.com/artist/06jfYdAKhLjZiFl6do9jdc) | [Werewolf](https://open.spotify.com/album/4Iw1puo5JdIehKQdsj9AE1) | 4:06 | 2026-03-19 | 2026-04-10 |
 | [Werona](https://open.spotify.com/track/2y6pjWdXb4wAH3qceYDHtu) | [Arek Jakubik](https://open.spotify.com/artist/2LYq9SQ6sfDsHl2PwN1PFh) | [Werona](https://open.spotify.com/album/3codQTDmgp1JesNJgGcsky) | 3:26 | 2025-02-27 | 2025-04-25 |
 | [Wesoło jest bezsilnym być](https://open.spotify.com/track/5g1CE1dovnsW6vfh9I8dtl) | [Wojtek Szumański](https://open.spotify.com/artist/6CoX6j5AX2rK7bRawkDqEI) | [Wesoło jest bezsilnym być](https://open.spotify.com/album/55X5GYwb0mJ8iYD493K73A) | 1:55 | 2026-08-20 | 2026-10-09 |

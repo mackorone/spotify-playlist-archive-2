@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT8aqnwgRt92.md) - [plain]
 
 > Hottest Anime hits & best new tracks for all Anime fans! 最新アニメシーンの話題曲をまとめてお届け！Illustration by <a href="https://www.instagram.com/nostalook7090/">NOSTALOOK</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,535,663 likes - 100 songs - 6 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,535,604 likes - 100 songs - 6 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT8aqnwgRt92.md) - [plain]
 | 64 | [Sorrow](https://open.spotify.com/track/7pYknrWaihratiLnnlLhJx) | [FLOW](https://open.spotify.com/artist/3w2HqkKa6upwuXEULtGvnY) | [Sorrow](https://open.spotify.com/album/1QwU4tpiSCVYS6wTR2uHv3) | 4:29 |
 | 65 | [Sugar](https://open.spotify.com/track/6dUGOqORyEd1qv3h3XsKRf) | [Hitsujibungaku](https://open.spotify.com/artist/6S8w5rLsEwjN21jQeRES0n) | [Sugar](https://open.spotify.com/album/4IusailOZxQhm1g8GXj6kc) | 3:41 |
 | 66 | [無垢](https://open.spotify.com/track/72yhUDCkFBQz08gZJeEhhX) | [五十嵐ハル](https://open.spotify.com/artist/28a4P2rmW853MTC4pOlCv0) | [無垢](https://open.spotify.com/album/17dxysEvaGC8MSipko2xdm) | 3:22 |
-| 67 | [UNTAMED](https://open.spotify.com/track/3JZWXljt45S2NLYRt5nMle) | [I.ADORE](https://open.spotify.com/artist/4oubAjl8GhDm4G8vLqmzXx), [R01](https://open.spotify.com/artist/1MPomO2r21x5Adhn9TGfH5), [生月学斗](https://open.spotify.com/artist/1SPgj5xYN6GQIiErfLtBfp), [詠見野メクル](https://open.spotify.com/artist/6dsqsVXzM4hMDSXd6aNuso), [干二支合九](https://open.spotify.com/artist/30FthdU1FJGqaMBzT0osE2) | [UNTAMED](https://open.spotify.com/album/5PBhaw7bbWiU3wb07O9blY) | 4:03 |
+| 67 | [UNTAMED](https://open.spotify.com/track/3JZWXljt45S2NLYRt5nMle) | [I.ADORE](https://open.spotify.com/artist/4oubAjl8GhDm4G8vLqmzXx), [R01](https://open.spotify.com/artist/7Fj3gc8l3M2ZiI9dRRpocw), [生月学斗](https://open.spotify.com/artist/1SPgj5xYN6GQIiErfLtBfp), [詠見野メクル](https://open.spotify.com/artist/6dsqsVXzM4hMDSXd6aNuso), [干二支合九](https://open.spotify.com/artist/30FthdU1FJGqaMBzT0osE2) | [UNTAMED](https://open.spotify.com/album/5PBhaw7bbWiU3wb07O9blY) | 4:03 |
 | 68 | [フォーエバーソング](https://open.spotify.com/track/0Y6OVdpYzC3ratVn23bI8w) | [Humbreaders](https://open.spotify.com/artist/32k7rSC70F3C7qif9Pgavi) | [フォーエバーソング](https://open.spotify.com/album/5tN9KZ4ItxP52NjAYhY3sW) | 3:37 |
 | 69 | [movin'on](https://open.spotify.com/track/058P0KMmnFS9IbYBWtHCke) | [Faulieu.](https://open.spotify.com/artist/0eC5rngTtu3yytFVddxGpI) | [movin'on](https://open.spotify.com/album/6Cknq3ble7G8crKbz8sb9B) | 2:25 |
 | 70 | [Fearless](https://open.spotify.com/track/678sads3sdt8tInJEM6AYv) | [&TEAM](https://open.spotify.com/artist/2xfxRiKxoHl5tI0MKyvqV7) | [Fearless](https://open.spotify.com/album/3VVF6lIpwTZ8iEYcN0PF5u) | 2:53 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTAtTdFMiJYK.md) - [plain]
 
 > Editors pick the best songs from RADAR India in 2026\. Cover: Garvit\-Priyansh
 
-[Spotify](https://open.spotify.com/user/spotify) - 209,750 likes - 50 songs - 2 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 210,023 likes - 50 songs - 2 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTAtTdFMiJYK.md) - [plain]
 | 49 | [Ye SUBAH](https://open.spotify.com/track/6IS2Xi1JvpvnRYs9r7T80a) | [Sameer Rahat](https://open.spotify.com/artist/0GjCAhxXdNW2Cje8YIHxp0) | [Rozmarra](https://open.spotify.com/album/5RCyykGywPbuIzlaRYixdK) | 3:49 |
 | 50 | [Jaan](https://open.spotify.com/track/4qPq4odsmOq9OCRqDXVT8h) | [Minaxi](https://open.spotify.com/artist/3gvZuaA1lMGmQoQNl9UmaC) | [Darbar\-e\-Ishq](https://open.spotify.com/album/4CbDohgMrj46xZU1dqJU41) | 4:14 |
 
-Snapshot ID: `AAAAAJTIgqeLdKhMxxM29L4gTJhy3qL+`
+Snapshot ID: `AAAAAHfVSwbpLdZ/2wXHGncGkNJj9xmK`

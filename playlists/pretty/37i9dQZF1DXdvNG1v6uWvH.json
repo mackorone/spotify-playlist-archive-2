@@ -1,6 +1,6 @@
 {
   "description": "Loksins New Music Friday! N\u00fd t\u00f3nlist fr\u00e1 Post Malone, Djo og m\u00f6rgum fleirum!",
-  "num_followers": 9745,
+  "num_followers": 9741,
   "original_name": "New Music Friday Iceland",
   "owner": {
     "name": "Spotify",
@@ -21,7 +21,7 @@
         },
         {
           "name": "Leon Thomas",
-          "url": "https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce"
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
         }
       ],
       "duration_ms": 185125,
@@ -171,18 +171,22 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Tell Me Why It Hurts",
-        "url": "https://open.spotify.com/album/0aokLgd2mZIWPyksPOXcx6"
+        "name": "Heaven Knows",
+        "url": "https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB"
       },
       "artists": [
         {
-          "name": "Bligh Walter",
-          "url": "https://open.spotify.com/artist/4cIaJQvkwbHH3apPJAsUBW"
+          "name": "X CLUB.",
+          "url": "https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ"
+        },
+        {
+          "name": "KETTAMA",
+          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
         }
       ],
-      "duration_ms": 161522,
-      "name": "Tell Me Why It Hurts",
-      "url": "https://open.spotify.com/track/7yfKBz2asiOcTkDQfG7Jp4"
+      "duration_ms": 238782,
+      "name": "Heaven Knows",
+      "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -207,6 +211,22 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
+        "name": "Tell Me Why It Hurts",
+        "url": "https://open.spotify.com/album/0aokLgd2mZIWPyksPOXcx6"
+      },
+      "artists": [
+        {
+          "name": "Bligh Walter",
+          "url": "https://open.spotify.com/artist/4cIaJQvkwbHH3apPJAsUBW"
+        }
+      ],
+      "duration_ms": 161522,
+      "name": "Tell Me Why It Hurts",
+      "url": "https://open.spotify.com/track/7yfKBz2asiOcTkDQfG7Jp4"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
         "name": "C'mon be yourself",
         "url": "https://open.spotify.com/album/6ecp2YHACPwPDjeP56kLl3"
       },
@@ -223,22 +243,6 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Out of Time",
-        "url": "https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp"
-      },
-      "artists": [
-        {
-          "name": "Roosevelt",
-          "url": "https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7"
-        }
-      ],
-      "duration_ms": 253204,
-      "name": "Out of Time",
-      "url": "https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
         "name": "Relate / Hide",
         "url": "https://open.spotify.com/album/6YSa6AWiWDepc9c7QlaoHG"
       },
@@ -251,142 +255,6 @@
       "duration_ms": 163146,
       "name": "Hide",
       "url": "https://open.spotify.com/track/0imtQnYkiPAEioGjTBvSyI"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Heaven Knows",
-        "url": "https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB"
-      },
-      "artists": [
-        {
-          "name": "X CLUB.",
-          "url": "https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ"
-        },
-        {
-          "name": "KETTAMA",
-          "url": "https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4"
-        }
-      ],
-      "duration_ms": 238782,
-      "name": "Heaven Knows",
-      "url": "https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Surreal",
-        "url": "https://open.spotify.com/album/7xvpFo5XEShjQQsZGdav2o"
-      },
-      "artists": [
-        {
-          "name": "Jasper Tygner",
-          "url": "https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh"
-        },
-        {
-          "name": "Megra",
-          "url": "https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok"
-        }
-      ],
-      "duration_ms": 214285,
-      "name": "Surreal",
-      "url": "https://open.spotify.com/track/15BFwNsXfRmJyLMdzMiZlu"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Girl at the Door",
-        "url": "https://open.spotify.com/album/04583VDWYfpJrEblf5wjbt"
-      },
-      "artists": [
-        {
-          "name": "Brimheim",
-          "url": "https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J"
-        }
-      ],
-      "duration_ms": 199360,
-      "name": "Girl at the Door",
-      "url": "https://open.spotify.com/track/5Qci7HqkXebRXR3VMVOff2"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Downtown",
-        "url": "https://open.spotify.com/album/6Oz9riPZdtWtbIIOucHRMT"
-      },
-      "artists": [
-        {
-          "name": "Shout Out Louds",
-          "url": "https://open.spotify.com/artist/0UOrN3LNaKApiOSdvJiETl"
-        }
-      ],
-      "duration_ms": 269203,
-      "name": "Downtown",
-      "url": "https://open.spotify.com/track/01ej6xaT3u4rlOKelJg5xq"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "HEY ITS ME AGAIN",
-        "url": "https://open.spotify.com/album/7Iqj25ypgbumSgRYx59os7"
-      },
-      "artists": [
-        {
-          "name": "Claar",
-          "url": "https://open.spotify.com/artist/2GTZtqW1zQ1KGf4KvRPBXa"
-        }
-      ],
-      "duration_ms": 148124,
-      "name": "HEY ITS ME AGAIN",
-      "url": "https://open.spotify.com/track/4r1QXXwk9rUqN74d13srVV"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "california",
-        "url": "https://open.spotify.com/album/3E9DzAGMp04Ymf1AyZQahW"
-      },
-      "artists": [
-        {
-          "name": "ISSA ODYSSEA",
-          "url": "https://open.spotify.com/artist/4u6YIdpozMioHPfP00QJDc"
-        }
-      ],
-      "duration_ms": 254531,
-      "name": "california",
-      "url": "https://open.spotify.com/track/6svRIrRlXhAqpnGScYVu6A"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Out of pocket (Everything a lot)",
-        "url": "https://open.spotify.com/album/5budb8O2ZsHSpdwOCf5i0B"
-      },
-      "artists": [
-        {
-          "name": "Borges",
-          "url": "https://open.spotify.com/artist/6ZgRbTYShay2xD3hae3AMH"
-        }
-      ],
-      "duration_ms": 212911,
-      "name": "Out of pocket (Everything a lot)",
-      "url": "https://open.spotify.com/track/19Umb4UN7aooYvtwGv1Zrh"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Table For One",
-        "url": "https://open.spotify.com/album/4WUQelo8eKzHgu3il6VMDn"
-      },
-      "artists": [
-        {
-          "name": "Theresa Rex",
-          "url": "https://open.spotify.com/artist/6t9tbRO9Lv6Oq6xtVwfdrn"
-        }
-      ],
-      "duration_ms": 166322,
-      "name": "Table For One",
-      "url": "https://open.spotify.com/track/5GryvKl4fmYCMRer3zrcCw"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -419,62 +287,18 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "In Aikulla",
-        "url": "https://open.spotify.com/album/3HKcU3d6L8z9OWIj53Zews"
+        "name": "Out of Time",
+        "url": "https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp"
       },
       "artists": [
         {
-          "name": "Croatian Amor",
-          "url": "https://open.spotify.com/artist/67QjO1hSxmYnra5p51qjig"
+          "name": "Roosevelt",
+          "url": "https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7"
         }
       ],
-      "duration_ms": 218536,
-      "name": "In Aikulla",
-      "url": "https://open.spotify.com/track/33x7po53G7YLUM9mrMkeSo"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-        "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
-      },
-      "artists": [
-        {
-          "name": "JADE",
-          "url": "https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3"
-        },
-        {
-          "name": "Lara Raj",
-          "url": "https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG"
-        }
-      ],
-      "duration_ms": 213000,
-      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-      "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Faded",
-        "url": "https://open.spotify.com/album/7dvZCUVYcumzU7O6wcQenC"
-      },
-      "artists": [
-        {
-          "name": "HUGEL",
-          "url": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
-        },
-        {
-          "name": "A Boogie Wit da Hoodie",
-          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
-        },
-        {
-          "name": "Gatano",
-          "url": "https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd"
-        }
-      ],
-      "duration_ms": 145238,
-      "name": "Faded",
-      "url": "https://open.spotify.com/track/6Ne1vCVbZO0DhlJXurDTic"
+      "duration_ms": 253204,
+      "name": "Out of Time",
+      "url": "https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -519,70 +343,66 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Alcatraz",
-        "url": "https://open.spotify.com/album/01QN0yTyDzaurzAMxEsRl7"
+        "name": "I'll Be Okay (Pt. 2)",
+        "url": "https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef"
       },
       "artists": [
         {
-          "name": "Orions Belte",
-          "url": "https://open.spotify.com/artist/3Kzo2BzQIPQW0397gx9rRp"
-        }
-      ],
-      "duration_ms": 167333,
-      "name": "Alcatraz",
-      "url": "https://open.spotify.com/track/5XmWnYcFZBr8t6lnefUo1l"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "the 5 stages of heartbreak (Live)",
-        "url": "https://open.spotify.com/album/5FtPvjbFiWOMLMXOmfWqFo"
-      },
-      "artists": [
-        {
-          "name": "Mahalia",
-          "url": "https://open.spotify.com/artist/16rCzZOMQX7P8Kmn5YKexI"
-        }
-      ],
-      "duration_ms": 181769,
-      "name": "the 5 stages of heartbreak",
-      "url": "https://open.spotify.com/track/5mUc5AqXkGH611VTV32spu"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "Lift Off",
-        "url": "https://open.spotify.com/album/73J8bVtB3otkM3Xg8HMFYw"
-      },
-      "artists": [
-        {
-          "name": "Mat Eclair",
-          "url": "https://open.spotify.com/artist/42lEg1ppWhuHrBKLKdVdSa"
-        }
-      ],
-      "duration_ms": 173731,
-      "name": "Lift Off",
-      "url": "https://open.spotify.com/track/5mU3UVMdYVkVp0BMKro18Z"
-    },
-    {
-      "added_at": "2026-12-11 00:00:04",
-      "album": {
-        "name": "We Don't Need",
-        "url": "https://open.spotify.com/album/1KKeJaVCAUeYcl93bGwezz"
-      },
-      "artists": [
-        {
-          "name": "G-POL",
-          "url": "https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM"
+          "name": "Bien",
+          "url": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
         },
         {
-          "name": "MORTEN",
-          "url": "https://open.spotify.com/artist/19HFRWmRCl27kTk6LeqAO8"
+          "name": "Muni Long",
+          "url": "https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6"
         }
       ],
-      "duration_ms": 143040,
-      "name": "We Don't Need",
-      "url": "https://open.spotify.com/track/1EavPpxS3x2etIR04iVObM"
+      "duration_ms": 199591,
+      "name": "I'll Be Okay (Pt. 2)",
+      "url": "https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Surreal",
+        "url": "https://open.spotify.com/album/7xvpFo5XEShjQQsZGdav2o"
+      },
+      "artists": [
+        {
+          "name": "Jasper Tygner",
+          "url": "https://open.spotify.com/artist/2D7akgJBXcsp8Y2FKdPJCh"
+        },
+        {
+          "name": "Megra",
+          "url": "https://open.spotify.com/artist/75JMPNQ1B2A6WZydvs06Ok"
+        }
+      ],
+      "duration_ms": 214285,
+      "name": "Surreal",
+      "url": "https://open.spotify.com/track/15BFwNsXfRmJyLMdzMiZlu"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Faded",
+        "url": "https://open.spotify.com/album/7dvZCUVYcumzU7O6wcQenC"
+      },
+      "artists": [
+        {
+          "name": "HUGEL",
+          "url": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+        },
+        {
+          "name": "A Boogie Wit da Hoodie",
+          "url": "https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I"
+        },
+        {
+          "name": "Gatano",
+          "url": "https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd"
+        }
+      ],
+      "duration_ms": 145238,
+      "name": "Faded",
+      "url": "https://open.spotify.com/track/6Ne1vCVbZO0DhlJXurDTic"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -603,18 +423,18 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "SEE YOU AGAIN",
-        "url": "https://open.spotify.com/album/7i8JhLwoBFg9OiNZuz6i3a"
+        "name": "Downtown",
+        "url": "https://open.spotify.com/album/6Oz9riPZdtWtbIIOucHRMT"
       },
       "artists": [
         {
-          "name": "DREAMDNVR",
-          "url": "https://open.spotify.com/artist/3ZyMt4ZzT5TWAFKvm0UxYb"
+          "name": "Shout Out Louds",
+          "url": "https://open.spotify.com/artist/0UOrN3LNaKApiOSdvJiETl"
         }
       ],
-      "duration_ms": 171875,
-      "name": "SEE YOU AGAIN",
-      "url": "https://open.spotify.com/track/7e4qQkam1hhGYLnldL4WLS"
+      "duration_ms": 269203,
+      "name": "Downtown",
+      "url": "https://open.spotify.com/track/01ej6xaT3u4rlOKelJg5xq"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -635,54 +455,54 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Lightbulb",
-        "url": "https://open.spotify.com/album/18smaiMlzB8EoUZ761PSyS"
+        "name": "Girl at the Door",
+        "url": "https://open.spotify.com/album/04583VDWYfpJrEblf5wjbt"
       },
       "artists": [
         {
-          "name": "R\u00e9mi Mannent",
-          "url": "https://open.spotify.com/artist/4xrQtDtLurrdw364l151mB"
+          "name": "Brimheim",
+          "url": "https://open.spotify.com/artist/2ROf9t2bzHTnVuf8btRd5J"
         }
       ],
-      "duration_ms": 195560,
-      "name": "Everything I Ever Say",
-      "url": "https://open.spotify.com/track/45cBsV16IaUFc1OgllUAd5"
+      "duration_ms": 199360,
+      "name": "Girl at the Door",
+      "url": "https://open.spotify.com/track/5Qci7HqkXebRXR3VMVOff2"
     },
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "GENIE LOVE",
-        "url": "https://open.spotify.com/album/2nl1BGSqQNf3BmxpF52IMa"
+        "name": "What A Life",
+        "url": "https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg"
       },
       "artists": [
         {
-          "name": "Emmy Meli",
-          "url": "https://open.spotify.com/artist/71szvmFWd7TUa7b6XmXj9k"
+          "name": "Aaron Rowe",
+          "url": "https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke"
         }
       ],
-      "duration_ms": 137776,
-      "name": "GENIE LOVE",
-      "url": "https://open.spotify.com/track/1v4D6kGOXCV3cRlJFNX3ra"
+      "duration_ms": 223908,
+      "name": "What A Life",
+      "url": "https://open.spotify.com/track/5I7ZR8Nk04WGoDXEmeq68k"
     },
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Tracks (Back On Track)",
-        "url": "https://open.spotify.com/album/2VhnGGHAPteQZ52OLWw1O9"
+        "name": "We Don't Need",
+        "url": "https://open.spotify.com/album/1KKeJaVCAUeYcl93bGwezz"
       },
       "artists": [
         {
-          "name": "Yttling Jazz",
-          "url": "https://open.spotify.com/artist/0sHY32geV56IzTbEEomMFG"
+          "name": "G-POL",
+          "url": "https://open.spotify.com/artist/3O5mszIMh6g6Dt7YlhCIPM"
         },
         {
-          "name": "Joshua Idehen",
-          "url": "https://open.spotify.com/artist/3PubLnxnO5N2Avr3UvG1Vc"
+          "name": "MORTEN",
+          "url": "https://open.spotify.com/artist/19HFRWmRCl27kTk6LeqAO8"
         }
       ],
-      "duration_ms": 207312,
-      "name": "Tracks (Back On Track)",
-      "url": "https://open.spotify.com/track/6ugVarXI6WFrKHNCCFPF2C"
+      "duration_ms": 143040,
+      "name": "We Don't Need",
+      "url": "https://open.spotify.com/track/1EavPpxS3x2etIR04iVObM"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -727,70 +547,98 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Did You Ever Know",
-        "url": "https://open.spotify.com/album/4o8oTTOMEnrbuDG6SnHdfV"
+        "name": "california",
+        "url": "https://open.spotify.com/album/3E9DzAGMp04Ymf1AyZQahW"
       },
       "artists": [
         {
-          "name": "SMIDVIK",
-          "url": "https://open.spotify.com/artist/7Ab73TvaMCZtvIX0lOzlMS"
+          "name": "ISSA ODYSSEA",
+          "url": "https://open.spotify.com/artist/4u6YIdpozMioHPfP00QJDc"
         }
       ],
-      "duration_ms": 128500,
-      "name": "Did You Ever Know",
-      "url": "https://open.spotify.com/track/2o4ZligUtLXuDIVDdellqV"
+      "duration_ms": 254531,
+      "name": "california",
+      "url": "https://open.spotify.com/track/6svRIrRlXhAqpnGScYVu6A"
     },
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "What A Life",
-        "url": "https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg"
+        "name": "Lift Off",
+        "url": "https://open.spotify.com/album/73J8bVtB3otkM3Xg8HMFYw"
       },
       "artists": [
         {
-          "name": "Aaron Rowe",
-          "url": "https://open.spotify.com/artist/1wskVZXoUsbxB5mBhR9Oke"
+          "name": "Mat Eclair",
+          "url": "https://open.spotify.com/artist/42lEg1ppWhuHrBKLKdVdSa"
         }
       ],
-      "duration_ms": 223908,
-      "name": "What A Life",
-      "url": "https://open.spotify.com/track/5I7ZR8Nk04WGoDXEmeq68k"
+      "duration_ms": 173731,
+      "name": "Lift Off",
+      "url": "https://open.spotify.com/track/5mU3UVMdYVkVp0BMKro18Z"
     },
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "I'll Be Okay (Pt. 2)",
-        "url": "https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef"
+        "name": "HEY ITS ME AGAIN",
+        "url": "https://open.spotify.com/album/7Iqj25ypgbumSgRYx59os7"
       },
       "artists": [
         {
-          "name": "Bien",
-          "url": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
-        },
-        {
-          "name": "Muni Long",
-          "url": "https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6"
+          "name": "Claar",
+          "url": "https://open.spotify.com/artist/2GTZtqW1zQ1KGf4KvRPBXa"
         }
       ],
-      "duration_ms": 199591,
-      "name": "I'll Be Okay (Pt. 2)",
-      "url": "https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy"
+      "duration_ms": 148124,
+      "name": "HEY ITS ME AGAIN",
+      "url": "https://open.spotify.com/track/4r1QXXwk9rUqN74d13srVV"
     },
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "prettiest girl in the morgue",
-        "url": "https://open.spotify.com/album/6THTs33ubXsKUlRdNKMaAH"
+        "name": "SEE YOU AGAIN",
+        "url": "https://open.spotify.com/album/7i8JhLwoBFg9OiNZuz6i3a"
       },
       "artists": [
         {
-          "name": "Ariana Celaeno",
-          "url": "https://open.spotify.com/artist/3Igpr26HgdrjS1nf4ePyPX"
+          "name": "DREAMDNVR",
+          "url": "https://open.spotify.com/artist/3ZyMt4ZzT5TWAFKvm0UxYb"
         }
       ],
-      "duration_ms": 185250,
-      "name": "prettiest girl in the morgue",
-      "url": "https://open.spotify.com/track/0Fgqd8hJAOnoz1QDEAFGjZ"
+      "duration_ms": 171875,
+      "name": "SEE YOU AGAIN",
+      "url": "https://open.spotify.com/track/7e4qQkam1hhGYLnldL4WLS"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "In Aikulla",
+        "url": "https://open.spotify.com/album/3HKcU3d6L8z9OWIj53Zews"
+      },
+      "artists": [
+        {
+          "name": "Croatian Amor",
+          "url": "https://open.spotify.com/artist/67QjO1hSxmYnra5p51qjig"
+        }
+      ],
+      "duration_ms": 218536,
+      "name": "In Aikulla",
+      "url": "https://open.spotify.com/track/33x7po53G7YLUM9mrMkeSo"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "the 5 stages of heartbreak (Live)",
+        "url": "https://open.spotify.com/album/5FtPvjbFiWOMLMXOmfWqFo"
+      },
+      "artists": [
+        {
+          "name": "Mahalia",
+          "url": "https://open.spotify.com/artist/16rCzZOMQX7P8Kmn5YKexI"
+        }
+      ],
+      "duration_ms": 181769,
+      "name": "the 5 stages of heartbreak",
+      "url": "https://open.spotify.com/track/5mUc5AqXkGH611VTV32spu"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -811,18 +659,86 @@
     {
       "added_at": "2026-12-11 00:00:04",
       "album": {
-        "name": "Swan Crash #1 / Swan Crash #2",
-        "url": "https://open.spotify.com/album/1b48aFfUOJWC2qZFvkYsYa"
+        "name": "Alcatraz",
+        "url": "https://open.spotify.com/album/01QN0yTyDzaurzAMxEsRl7"
       },
       "artists": [
         {
-          "name": "Martin Hviid",
-          "url": "https://open.spotify.com/artist/2M5i1CKkJKsZHFMYlQeMe5"
+          "name": "Orions Belte",
+          "url": "https://open.spotify.com/artist/3Kzo2BzQIPQW0397gx9rRp"
         }
       ],
-      "duration_ms": 238218,
-      "name": "Swan Crash #2",
-      "url": "https://open.spotify.com/track/3TnZSuqu0lHVHeTTuIsS8h"
+      "duration_ms": 167333,
+      "name": "Alcatraz",
+      "url": "https://open.spotify.com/track/5XmWnYcFZBr8t6lnefUo1l"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Tracks (Back On Track)",
+        "url": "https://open.spotify.com/album/2VhnGGHAPteQZ52OLWw1O9"
+      },
+      "artists": [
+        {
+          "name": "Yttling Jazz",
+          "url": "https://open.spotify.com/artist/0sHY32geV56IzTbEEomMFG"
+        },
+        {
+          "name": "Joshua Idehen",
+          "url": "https://open.spotify.com/artist/3PubLnxnO5N2Avr3UvG1Vc"
+        }
+      ],
+      "duration_ms": 207312,
+      "name": "Tracks (Back On Track)",
+      "url": "https://open.spotify.com/track/6ugVarXI6WFrKHNCCFPF2C"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Did You Ever Know",
+        "url": "https://open.spotify.com/album/4o8oTTOMEnrbuDG6SnHdfV"
+      },
+      "artists": [
+        {
+          "name": "SMIDVIK",
+          "url": "https://open.spotify.com/artist/7Ab73TvaMCZtvIX0lOzlMS"
+        }
+      ],
+      "duration_ms": 128500,
+      "name": "Did You Ever Know",
+      "url": "https://open.spotify.com/track/2o4ZligUtLXuDIVDdellqV"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Table For One",
+        "url": "https://open.spotify.com/album/4WUQelo8eKzHgu3il6VMDn"
+      },
+      "artists": [
+        {
+          "name": "Theresa Rex",
+          "url": "https://open.spotify.com/artist/6t9tbRO9Lv6Oq6xtVwfdrn"
+        }
+      ],
+      "duration_ms": 166322,
+      "name": "Table For One",
+      "url": "https://open.spotify.com/track/5GryvKl4fmYCMRer3zrcCw"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Lightbulb",
+        "url": "https://open.spotify.com/album/18smaiMlzB8EoUZ761PSyS"
+      },
+      "artists": [
+        {
+          "name": "R\u00e9mi Mannent",
+          "url": "https://open.spotify.com/artist/4xrQtDtLurrdw364l151mB"
+        }
+      ],
+      "duration_ms": 195560,
+      "name": "Everything I Ever Say",
+      "url": "https://open.spotify.com/track/45cBsV16IaUFc1OgllUAd5"
     },
     {
       "added_at": "2026-12-11 00:00:04",
@@ -839,6 +755,90 @@
       "duration_ms": 239130,
       "name": "Morning",
       "url": "https://open.spotify.com/track/70AXbr0E4aLf6zYYHLEeS1"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "prettiest girl in the morgue",
+        "url": "https://open.spotify.com/album/6THTs33ubXsKUlRdNKMaAH"
+      },
+      "artists": [
+        {
+          "name": "Ariana Celaeno",
+          "url": "https://open.spotify.com/artist/3Igpr26HgdrjS1nf4ePyPX"
+        }
+      ],
+      "duration_ms": 185250,
+      "name": "prettiest girl in the morgue",
+      "url": "https://open.spotify.com/track/0Fgqd8hJAOnoz1QDEAFGjZ"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Out of pocket (Everything a lot)",
+        "url": "https://open.spotify.com/album/5budb8O2ZsHSpdwOCf5i0B"
+      },
+      "artists": [
+        {
+          "name": "Borges",
+          "url": "https://open.spotify.com/artist/6ZgRbTYShay2xD3hae3AMH"
+        }
+      ],
+      "duration_ms": 212911,
+      "name": "Out of pocket (Everything a lot)",
+      "url": "https://open.spotify.com/track/19Umb4UN7aooYvtwGv1Zrh"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1"
+      },
+      "artists": [
+        {
+          "name": "JADE",
+          "url": "https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3"
+        },
+        {
+          "name": "Lara Raj",
+          "url": "https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG"
+        }
+      ],
+      "duration_ms": 213000,
+      "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+      "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "GENIE LOVE",
+        "url": "https://open.spotify.com/album/2nl1BGSqQNf3BmxpF52IMa"
+      },
+      "artists": [
+        {
+          "name": "Emmy Meli",
+          "url": "https://open.spotify.com/artist/71szvmFWd7TUa7b6XmXj9k"
+        }
+      ],
+      "duration_ms": 137776,
+      "name": "GENIE LOVE",
+      "url": "https://open.spotify.com/track/1v4D6kGOXCV3cRlJFNX3ra"
+    },
+    {
+      "added_at": "2026-12-11 00:00:04",
+      "album": {
+        "name": "Swan Crash #1 / Swan Crash #2",
+        "url": "https://open.spotify.com/album/1b48aFfUOJWC2qZFvkYsYa"
+      },
+      "artists": [
+        {
+          "name": "Martin Hviid",
+          "url": "https://open.spotify.com/artist/2M5i1CKkJKsZHFMYlQeMe5"
+        }
+      ],
+      "duration_ms": 238218,
+      "name": "Swan Crash #2",
+      "url": "https://open.spotify.com/track/3TnZSuqu0lHVHeTTuIsS8h"
     }
   ],
   "unique_name": "New Music Friday Iceland",

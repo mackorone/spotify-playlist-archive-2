@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1017278,
+  "num_followers": 1017210,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -387,22 +387,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "assumo os riscos",
-        "url": "https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5"
-      },
-      "artists": [
-        {
-          "name": "Carol Biazin",
-          "url": "https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN"
-        }
-      ],
-      "duration_ms": 157445,
-      "name": "BH",
-      "url": "https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "new avatar",
         "url": "https://open.spotify.com/album/0t1I0Ic8IzTND3sesj9tDE"
       },
@@ -415,6 +399,22 @@
       "duration_ms": 115160,
       "name": "linknb",
       "url": "https://open.spotify.com/track/1J3tjMAfIQFrSBHApTA3R4"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "assumo os riscos",
+        "url": "https://open.spotify.com/album/6LuhPSCEVkeFXgT1GJocC5"
+      },
+      "artists": [
+        {
+          "name": "Carol Biazin",
+          "url": "https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN"
+        }
+      ],
+      "duration_ms": 157445,
+      "name": "BH",
+      "url": "https://open.spotify.com/track/5Kmc7UYkX9huP00mmrUI8c"
     },
     {
       "added_at": "2026-12-02 12:15:35",

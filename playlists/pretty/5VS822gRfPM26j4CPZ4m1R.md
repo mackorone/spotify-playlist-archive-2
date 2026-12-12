@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5VS822gRfPM26j4CPZ4m1R.md) - [plain]
 
 > Playlist
 
-[Nice Guys](https://open.spotify.com/user/vns8t2j9vmjlada5b8ximt9jc) - 18,160 likes - 676 songs - 1 day 16 hr 9 min
+[Nice Guys](https://open.spotify.com/user/vns8t2j9vmjlada5b8ximt9jc) - 18,162 likes - 677 songs - 1 day 16 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -684,5 +684,6 @@ pretty - [cumulative](/playlists/cumulative/5VS822gRfPM26j4CPZ4m1R.md) - [plain]
 | 674 | [This is a Poem](https://open.spotify.com/track/5JLlk8QoH8jlzdUXRvYFPZ) | [Worries And Other Plants](https://open.spotify.com/artist/4OSvbuo6zLLwKdf0Rp9nRc) | [This is a Poem](https://open.spotify.com/album/0AS4354AoY7EWpJIVxz8iv) | 3:31 |
 | 675 | [Flowers](https://open.spotify.com/track/1nU7euE2UtifL8LvwjyCm0) | [j.paul](https://open.spotify.com/artist/0klHZ1ixAXRq6KIJIMYtXO), [Lazy Trail](https://open.spotify.com/artist/5WHVS2qeych1JQDD4qQPjg) | [Flowers](https://open.spotify.com/album/67xHJ0x5tX4E5ADqix2RF0) | 2:30 |
 | 676 | [Blue Algae](https://open.spotify.com/track/2AVzV0lNIBIoB7XJvFWZ6Y) | [Sandy's](https://open.spotify.com/artist/25uk210UmVGsLFuHXu4Tk4) | [Sound of the Bay](https://open.spotify.com/album/5cPfZ4O888UhPcH8htCEFk) | 2:22 |
+| 677 | [Left Off](https://open.spotify.com/track/7JaXz1XcLDX5prOKWgVKP4) | [Chuck Suave](https://open.spotify.com/artist/3AsoN7oDEpiTlHy9cJHz6A) | [Sweet Milk](https://open.spotify.com/album/5hfEc3wFj7tl0CAfc48BFi) | 2:52 |
 
-Snapshot ID: `AAAMqttM4ugcHv16J0HY7jxvd8ZjS/WN`
+Snapshot ID: `AAAMqw+RE5i+j05zC1dyVB9B0I8AITX6`

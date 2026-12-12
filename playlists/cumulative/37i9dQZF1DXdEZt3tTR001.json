@@ -964,7 +964,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 235000,
       "name": "boys don't cry!",
       "url": "https://open.spotify.com/track/4EXVXNbKOEAVQ6r4FNVFgq"
@@ -1602,7 +1602,7 @@
       ],
       "date_added": "2024-04-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-25",
+      "date_removed": null,
       "duration_ms": 186900,
       "name": "Comin\u2019 Around Again",
       "url": "https://open.spotify.com/track/6If1Aw9BpAtmnP1GByGjfr"
@@ -3674,7 +3674,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 188280,
       "name": "I Only Look to You",
       "url": "https://open.spotify.com/track/1SaAALroo66fEAcSMwxdxC"
@@ -3826,6 +3826,48 @@
       "duration_ms": 255880,
       "name": "If",
       "url": "https://open.spotify.com/track/2tOvXXicPq04q6Pk28O47m"
+    },
+    {
+      "album": {
+        "name": "Whatchu Bringing? - A COLORS JAM",
+        "url": "https://open.spotify.com/album/5DJC65T3GhXWrTvgSnSj1p"
+      },
+      "artists": [
+        {
+          "name": "Terrace Martin",
+          "url": "https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz"
+        },
+        {
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Kamasi Washington",
+          "url": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU"
+        },
+        {
+          "name": "Pheolix",
+          "url": "https://open.spotify.com/artist/3Wr18VmfpcHZIUWWczFVxP"
+        },
+        {
+          "name": "9thWonder",
+          "url": "https://open.spotify.com/artist/7qpn7YQymNwFUF7c2DSurH"
+        },
+        {
+          "name": "Dinner Party",
+          "url": "https://open.spotify.com/artist/6p70iKebfMSl8zbkiEwOtS"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125966,
+      "name": "If It Ain\u2019t Broke (Love Wins) - A COLORS JAM",
+      "url": "https://open.spotify.com/track/6NOF0lGaPv4j56amx8Ns4c"
     },
     {
       "album": {
@@ -4778,7 +4820,7 @@
       ],
       "date_added": "2026-11-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 238648,
       "name": "Lullaby For Your Troubles",
       "url": "https://open.spotify.com/track/3FPPkANBTWvDXAx5nUUG2i"
@@ -6150,7 +6192,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 172984,
       "name": "Reality Check",
       "url": "https://open.spotify.com/track/135eBra65a6z15jRlAbvMd"
@@ -7024,6 +7066,24 @@
       "duration_ms": 173023,
       "name": "Somebody Like You",
       "url": "https://open.spotify.com/track/0dEnWro42n8g51OVojqFSX"
+    },
+    {
+      "album": {
+        "name": "Somebody Waits",
+        "url": "https://open.spotify.com/album/5sHRMBajbVfaiIzdBqPVJF"
+      },
+      "artists": [
+        {
+          "name": "Serebii",
+          "url": "https://open.spotify.com/artist/7JKAIlZcxCK8hSIHiSp4ms"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134977,
+      "name": "Somebody Waits",
+      "url": "https://open.spotify.com/track/2AMAkJDNTnjnybeURXShEo"
     },
     {
       "album": {
@@ -8948,6 +9008,24 @@
       "duration_ms": 95000,
       "name": "Your Heart",
       "url": "https://open.spotify.com/track/5sOiVRzdxwJFydo2tKnMP3"
+    },
+    {
+      "album": {
+        "name": "Your Love",
+        "url": "https://open.spotify.com/album/3l8UoycSuvx9H6IwXVEEKA"
+      },
+      "artists": [
+        {
+          "name": "The Stylistics",
+          "url": "https://open.spotify.com/artist/2O0Hw1WSMbskB5tD9aWah3"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169317,
+      "name": "Your Love",
+      "url": "https://open.spotify.com/track/5d0rbinXqeWu1ngwBfveLJ"
     },
     {
       "album": {

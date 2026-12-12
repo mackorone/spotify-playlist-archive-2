@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVs8I62NcHks.md) - [plain]
 
 > Listen to all your favorite Disney tunes, including "You've Got a Friend in Me" from Toy Story, now available on Disney+.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,082,798 likes - 103 songs - 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,082,825 likes - 103 songs - 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

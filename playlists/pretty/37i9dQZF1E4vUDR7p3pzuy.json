@@ -1,5 +1,5 @@
 {
-  "description": "With Charlotte Franklin, The Empty Page, Fucked Up and more",
+  "description": "With The Empty Page, Evil Level Live, Fucked Up and more",
   "num_followers": 0,
   "original_name": "DePitcha Radio",
   "owner": {
@@ -35,22 +35,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Truth",
-        "url": "https://open.spotify.com/album/08IxecS1QIVjJKUEFZexKF"
-      },
-      "artists": [
-        {
-          "name": "The Needful",
-          "url": "https://open.spotify.com/artist/0sLCpmSQYbeNmlbiODBk75"
-        }
-      ],
-      "duration_ms": 193188,
-      "name": "The Truth",
-      "url": "https://open.spotify.com/track/73YBUNVnnP8SgOGn2RvkxP"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Swing and a Miss",
         "url": "https://open.spotify.com/album/1DGDRr5nIOGZtquYMBM4Ow"
       },
@@ -71,18 +55,34 @@
     {
       "added_at": null,
       "album": {
-        "name": "Everything",
-        "url": "https://open.spotify.com/album/37sEDnXaSMxyrWKEP9yR1a"
+        "name": "The Truth",
+        "url": "https://open.spotify.com/album/08IxecS1QIVjJKUEFZexKF"
       },
       "artists": [
         {
-          "name": "Hello June",
-          "url": "https://open.spotify.com/artist/72GZkO3aV1mB6CDx9uVjhc"
+          "name": "The Needful",
+          "url": "https://open.spotify.com/artist/0sLCpmSQYbeNmlbiODBk75"
         }
       ],
-      "duration_ms": 311986,
-      "name": "Everything",
-      "url": "https://open.spotify.com/track/11MRkAQtMP9nf6muPp149p"
+      "duration_ms": 193188,
+      "name": "The Truth",
+      "url": "https://open.spotify.com/track/73YBUNVnnP8SgOGn2RvkxP"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Year of the Rooster",
+        "url": "https://open.spotify.com/album/5ERz461XhwIiB36rmSkXoN"
+      },
+      "artists": [
+        {
+          "name": "Fucked Up",
+          "url": "https://open.spotify.com/artist/05C3EDw4Rf0qMhrdjFKncL"
+        }
+      ],
+      "duration_ms": 238374,
+      "name": "Havoc in Heaven",
+      "url": "https://open.spotify.com/track/5iHbbQdRIUvrz4fCMrFmsc"
     },
     {
       "added_at": null,
@@ -139,18 +139,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "What Was There Before?",
-        "url": "https://open.spotify.com/album/5RkSrCf7cixD12ZUOd5uop"
+        "name": "Arythmia",
+        "url": "https://open.spotify.com/album/3zo4KmXsf4ydgUxKXnO7jK"
       },
       "artists": [
         {
-          "name": "Personal Trainer",
-          "url": "https://open.spotify.com/artist/5QNVJpp7OmbtHxhq3zoYTi"
+          "name": "Paleseed",
+          "url": "https://open.spotify.com/artist/0ATuBqpUlB3d1UuOOGnIwd"
         }
       ],
-      "duration_ms": 255698,
-      "name": "Gills",
-      "url": "https://open.spotify.com/track/6Yb61vZ6nvggcv3d2Zgrzj"
+      "duration_ms": 229116,
+      "name": "Arythmia",
+      "url": "https://open.spotify.com/track/56nNiFaTLAPmTPzG52nGZq"
     },
     {
       "added_at": null,
@@ -171,18 +171,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Year of the Rooster",
-        "url": "https://open.spotify.com/album/5ERz461XhwIiB36rmSkXoN"
+        "name": "What Was There Before?",
+        "url": "https://open.spotify.com/album/5RkSrCf7cixD12ZUOd5uop"
       },
       "artists": [
         {
-          "name": "Fucked Up",
-          "url": "https://open.spotify.com/artist/05C3EDw4Rf0qMhrdjFKncL"
+          "name": "Personal Trainer",
+          "url": "https://open.spotify.com/artist/5QNVJpp7OmbtHxhq3zoYTi"
         }
       ],
-      "duration_ms": 238374,
-      "name": "Havoc in Heaven",
-      "url": "https://open.spotify.com/track/5iHbbQdRIUvrz4fCMrFmsc"
+      "duration_ms": 255698,
+      "name": "Gills",
+      "url": "https://open.spotify.com/track/6Yb61vZ6nvggcv3d2Zgrzj"
     },
     {
       "added_at": null,
@@ -207,18 +207,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Permanence",
-        "url": "https://open.spotify.com/album/3a48pD77iwJI3iE5vhSZt2"
+        "name": "For Now",
+        "url": "https://open.spotify.com/album/7xbxspxZZYBBdRvrum6rVx"
       },
       "artists": [
         {
-          "name": "Theater",
-          "url": "https://open.spotify.com/artist/3vabQV1Vk6G2vW9jsdNKh4"
+          "name": "Mercury Teardrop",
+          "url": "https://open.spotify.com/artist/3TFtEAflkXJNfG0i30inxr"
+        },
+        {
+          "name": "Emily Gray",
+          "url": "https://open.spotify.com/artist/02s2pHJ0TIns6EsWRw2YM3"
         }
       ],
-      "duration_ms": 260000,
-      "name": "Permanence",
-      "url": "https://open.spotify.com/track/4FpKS1315XfTFqBsDfe5MH"
+      "duration_ms": 282551,
+      "name": "For Now",
+      "url": "https://open.spotify.com/track/1oM2pOdX6TNoMeNcm5u1H5"
     },
     {
       "added_at": null,
@@ -239,34 +243,34 @@
     {
       "added_at": null,
       "album": {
-        "name": "Never Forever",
-        "url": "https://open.spotify.com/album/5gHWtcwTUs3UZrYd55yxFk"
+        "name": "The Apocalypse Didn't Happen",
+        "url": "https://open.spotify.com/album/3kSRmwVrve8SOEuXDhnDDV"
       },
       "artists": [
         {
-          "name": "fading pacific",
-          "url": "https://open.spotify.com/artist/3QZ9v3ovVuK99rmRQKbyxn"
+          "name": "Third Sign",
+          "url": "https://open.spotify.com/artist/0edwWWH0AWVIGSy4UlTYc4"
         }
       ],
-      "duration_ms": 258018,
-      "name": "Never Forever",
-      "url": "https://open.spotify.com/track/5sYFVlCzUjhWzCzJmaJXI9"
+      "duration_ms": 347000,
+      "name": "What Do You See?",
+      "url": "https://open.spotify.com/track/15oetushp1flIyQ6ctHzVE"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Alfie-James",
-        "url": "https://open.spotify.com/album/2icfm8SR77rvQbk6GHRAZS"
+        "name": "Everything",
+        "url": "https://open.spotify.com/album/37sEDnXaSMxyrWKEP9yR1a"
       },
       "artists": [
         {
-          "name": "bayleaf.",
-          "url": "https://open.spotify.com/artist/4vQ8F7emBQM637wKzFsyUM"
+          "name": "Hello June",
+          "url": "https://open.spotify.com/artist/72GZkO3aV1mB6CDx9uVjhc"
         }
       ],
-      "duration_ms": 324120,
-      "name": "Alfie-James",
-      "url": "https://open.spotify.com/track/3RJv8WCYDKTHt4eNhYcOK9"
+      "duration_ms": 311986,
+      "name": "Everything",
+      "url": "https://open.spotify.com/track/11MRkAQtMP9nf6muPp149p"
     },
     {
       "added_at": null,
@@ -291,6 +295,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Never Forever",
+        "url": "https://open.spotify.com/album/5gHWtcwTUs3UZrYd55yxFk"
+      },
+      "artists": [
+        {
+          "name": "fading pacific",
+          "url": "https://open.spotify.com/artist/3QZ9v3ovVuK99rmRQKbyxn"
+        }
+      ],
+      "duration_ms": 258018,
+      "name": "Never Forever",
+      "url": "https://open.spotify.com/track/5sYFVlCzUjhWzCzJmaJXI9"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Screw It",
         "url": "https://open.spotify.com/album/1w2B7LTx08upaCCUtb7RIj"
       },
@@ -307,50 +327,34 @@
     {
       "added_at": null,
       "album": {
-        "name": "Arythmia",
-        "url": "https://open.spotify.com/album/3zo4KmXsf4ydgUxKXnO7jK"
+        "name": "d.e.v.i.l.",
+        "url": "https://open.spotify.com/album/3F6VEx7PSYWEPxBdIv7s7W"
       },
       "artists": [
         {
-          "name": "Paleseed",
-          "url": "https://open.spotify.com/artist/0ATuBqpUlB3d1UuOOGnIwd"
+          "name": "becca kate",
+          "url": "https://open.spotify.com/artist/4k11Fgj5xMaWa4GF1a06e5"
         }
       ],
-      "duration_ms": 229116,
-      "name": "Arythmia",
-      "url": "https://open.spotify.com/track/56nNiFaTLAPmTPzG52nGZq"
+      "duration_ms": 192500,
+      "name": "d.e.v.i.l.",
+      "url": "https://open.spotify.com/track/5PRxkm0gd73d329Qd5b77f"
     },
     {
       "added_at": null,
       "album": {
-        "name": "this house is on fire",
-        "url": "https://open.spotify.com/album/1a2MIMkER5Q6ggJ0LtomLo"
+        "name": "Ghost Talk Show",
+        "url": "https://open.spotify.com/album/43tmU4MeqU9aYjdKrKDPeT"
       },
       "artists": [
         {
-          "name": "Emma Yue",
-          "url": "https://open.spotify.com/artist/3cc1hCCUelDAL7Dn5Bj06r"
+          "name": "Mark Cee",
+          "url": "https://open.spotify.com/artist/6Q7xRzQLHqNwnAQKpk2Tf0"
         }
       ],
-      "duration_ms": 177374,
-      "name": "come on, do your worst",
-      "url": "https://open.spotify.com/track/2STeeDUrPgWd4gsuI9LlJK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dead Reckoning",
-        "url": "https://open.spotify.com/album/1Plhyc2hpRZzI1SG06ApvF"
-      },
-      "artists": [
-        {
-          "name": "In Athens",
-          "url": "https://open.spotify.com/artist/04avyjDjlOjSglh5S6McP5"
-        }
-      ],
-      "duration_ms": 303416,
-      "name": "Dead Reckoning",
-      "url": "https://open.spotify.com/track/2g3AY945X3p4BGANJVW3EQ"
+      "duration_ms": 187193,
+      "name": "Thought I Saw You Yesterday",
+      "url": "https://open.spotify.com/track/0edoWf1oN8nihbLs0t5cgf"
     },
     {
       "added_at": null,
@@ -375,50 +379,50 @@
     {
       "added_at": null,
       "album": {
-        "name": "How You Get To Know Yourself",
-        "url": "https://open.spotify.com/album/3LKNSrpF9rklilZYQwJbW0"
+        "name": "Nicky's Song",
+        "url": "https://open.spotify.com/album/61vxa1l6qDReHKZjzYPIjF"
       },
       "artists": [
         {
-          "name": "NO time for PAIN",
-          "url": "https://open.spotify.com/artist/5OeQyTNzuQOjNiVEsEoYAA"
+          "name": "Final Thirteen",
+          "url": "https://open.spotify.com/artist/5SAbCJizZZWk8cvkYLiKdx"
         }
       ],
-      "duration_ms": 175682,
-      "name": "Black Or White But Not Grey",
-      "url": "https://open.spotify.com/track/5eXxnhzZg4POY5zPHOFuxI"
+      "duration_ms": 241815,
+      "name": "Nicky's Song",
+      "url": "https://open.spotify.com/track/1UCEoj35moUV5H7DFcLc4f"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Permanence",
-        "url": "https://open.spotify.com/album/3a48pD77iwJI3iE5vhSZt2"
+        "name": "Memory",
+        "url": "https://open.spotify.com/album/4XmM91FqSbPb18FHdqGaW1"
       },
       "artists": [
         {
-          "name": "Theater",
-          "url": "https://open.spotify.com/artist/3vabQV1Vk6G2vW9jsdNKh4"
+          "name": "Jreamin",
+          "url": "https://open.spotify.com/artist/7GTVvjdi7kU1gjYQY6ziOt"
         }
       ],
-      "duration_ms": 194750,
-      "name": "Kit Pintura",
-      "url": "https://open.spotify.com/track/6ceYYmuY9ReyHrdxxrX2Cl"
+      "duration_ms": 217841,
+      "name": "Memory",
+      "url": "https://open.spotify.com/track/3xZkS0vRXOi7tTq6sjklh3"
     },
     {
       "added_at": null,
       "album": {
-        "name": "White Silver",
-        "url": "https://open.spotify.com/album/5p3duN3ouus2P1gsrNfGPj"
+        "name": "Alfie-James",
+        "url": "https://open.spotify.com/album/2icfm8SR77rvQbk6GHRAZS"
       },
       "artists": [
         {
-          "name": "Mannequin Flowers",
-          "url": "https://open.spotify.com/artist/2hBhRzndh7KcluoCOCMtUq"
+          "name": "bayleaf.",
+          "url": "https://open.spotify.com/artist/4vQ8F7emBQM637wKzFsyUM"
         }
       ],
-      "duration_ms": 228973,
-      "name": "White Silver",
-      "url": "https://open.spotify.com/track/5GUCUqv56PAsE3H633IRfV"
+      "duration_ms": 324120,
+      "name": "Alfie-James",
+      "url": "https://open.spotify.com/track/3RJv8WCYDKTHt4eNhYcOK9"
     },
     {
       "added_at": null,
@@ -435,94 +439,6 @@
       "duration_ms": 238000,
       "name": "Queen",
       "url": "https://open.spotify.com/track/7ML4ZhxXx54PcYdVYujMiK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Layers",
-        "url": "https://open.spotify.com/album/6J2Dd9JmEMsXdnqQHh5VnJ"
-      },
-      "artists": [
-        {
-          "name": "DePitcha",
-          "url": "https://open.spotify.com/artist/3hpbeTr7Si1QSiuedag8Hz"
-        },
-        {
-          "name": "JUST LIZZY",
-          "url": "https://open.spotify.com/artist/6tYGjj89ayCTVopRtNF9ST"
-        }
-      ],
-      "duration_ms": 172500,
-      "name": "Layers",
-      "url": "https://open.spotify.com/track/2w68LiCEisB0exE4UxEer2"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Rise",
-        "url": "https://open.spotify.com/album/2XUXmKlmr9dmXyvsFQ8WHf"
-      },
-      "artists": [
-        {
-          "name": "Lana Crow",
-          "url": "https://open.spotify.com/artist/6ZJTAGvYaDQjg9teB05ZFe"
-        }
-      ],
-      "duration_ms": 158769,
-      "name": "Ten Days To Lose A Guy",
-      "url": "https://open.spotify.com/track/70UgqfQ1Di3xFqV3JTB6eo"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "We Were Young / The Deceiver",
-        "url": "https://open.spotify.com/album/5iTsLAKZlNxlKOR3M3ORuy"
-      },
-      "artists": [
-        {
-          "name": "Fields of Dawn",
-          "url": "https://open.spotify.com/artist/0PRsN9grNl7YXFuohUQlHM"
-        },
-        {
-          "name": "Kathleen Turner Overdrive",
-          "url": "https://open.spotify.com/artist/3AIRjVDNZeo7rxYwiWSzhd"
-        }
-      ],
-      "duration_ms": 259813,
-      "name": "We Were Young",
-      "url": "https://open.spotify.com/track/5i2R6mynkMNZncrwishbGJ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Backwards Crawling Speaking Stalling",
-        "url": "https://open.spotify.com/album/3aEbwpzQEP6sb5oMHiVsWu"
-      },
-      "artists": [
-        {
-          "name": "Honeycrush",
-          "url": "https://open.spotify.com/artist/56DtGF4pfkiBM4UxrGD7lt"
-        }
-      ],
-      "duration_ms": 186600,
-      "name": "E V E",
-      "url": "https://open.spotify.com/track/7GKd6yoUxLoUBxFIMGRYHK"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Good News Only",
-        "url": "https://open.spotify.com/album/0SHX85Rc8FQ4br0Ped0eUJ"
-      },
-      "artists": [
-        {
-          "name": "Stonefruit",
-          "url": "https://open.spotify.com/artist/19N4CcSehiPfmwW6u90fPp"
-        }
-      ],
-      "duration_ms": 313559,
-      "name": "I Can't Dive",
-      "url": "https://open.spotify.com/track/1IrNc2kEFQIqp3a6w7o29N"
     },
     {
       "added_at": null,
@@ -551,66 +467,66 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nightmares",
-        "url": "https://open.spotify.com/album/0HCEFRBgdslGCzfDZ1Cmq6"
+        "name": "White Silver",
+        "url": "https://open.spotify.com/album/5p3duN3ouus2P1gsrNfGPj"
       },
       "artists": [
         {
-          "name": "Ruby & Lena",
-          "url": "https://open.spotify.com/artist/6ZXefYrxr9Mm109OVD4E6W"
+          "name": "Mannequin Flowers",
+          "url": "https://open.spotify.com/artist/2hBhRzndh7KcluoCOCMtUq"
         }
       ],
-      "duration_ms": 207500,
-      "name": "Nightmares",
-      "url": "https://open.spotify.com/track/0GKROdulBKIlE9rJTiKXlH"
+      "duration_ms": 228973,
+      "name": "White Silver",
+      "url": "https://open.spotify.com/track/5GUCUqv56PAsE3H633IRfV"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Memory",
-        "url": "https://open.spotify.com/album/4XmM91FqSbPb18FHdqGaW1"
+        "name": "Echoes",
+        "url": "https://open.spotify.com/album/5YdpcND4NoMqTpctWCKdBy"
       },
       "artists": [
         {
-          "name": "Jreamin",
-          "url": "https://open.spotify.com/artist/7GTVvjdi7kU1gjYQY6ziOt"
+          "name": "Aethereals",
+          "url": "https://open.spotify.com/artist/1GIWeDN7NIyj8cn9NwB641"
         }
       ],
-      "duration_ms": 217841,
-      "name": "Memory",
-      "url": "https://open.spotify.com/track/3xZkS0vRXOi7tTq6sjklh3"
+      "duration_ms": 280142,
+      "name": "Sleep",
+      "url": "https://open.spotify.com/track/4dfDCoMMgtBT7HnQvI8n7t"
     },
     {
       "added_at": null,
       "album": {
-        "name": "The Apocalypse Didn't Happen",
-        "url": "https://open.spotify.com/album/3kSRmwVrve8SOEuXDhnDDV"
+        "name": "this house is on fire",
+        "url": "https://open.spotify.com/album/1a2MIMkER5Q6ggJ0LtomLo"
       },
       "artists": [
         {
-          "name": "Third Sign",
-          "url": "https://open.spotify.com/artist/0edwWWH0AWVIGSy4UlTYc4"
+          "name": "Emma Yue",
+          "url": "https://open.spotify.com/artist/3cc1hCCUelDAL7Dn5Bj06r"
         }
       ],
-      "duration_ms": 347000,
-      "name": "What Do You See?",
-      "url": "https://open.spotify.com/track/15oetushp1flIyQ6ctHzVE"
+      "duration_ms": 177374,
+      "name": "come on, do your worst",
+      "url": "https://open.spotify.com/track/2STeeDUrPgWd4gsuI9LlJK"
     },
     {
       "added_at": null,
       "album": {
-        "name": "i'd like to think you saved me",
-        "url": "https://open.spotify.com/album/7ssqP6Ij7bIxGPP7Lxylbi"
+        "name": "LifeLove&Light",
+        "url": "https://open.spotify.com/album/0QNA29YyGWzJNJAF5EBx5M"
       },
       "artists": [
         {
-          "name": "Nathalie Miller",
-          "url": "https://open.spotify.com/artist/07Z35AYnYpCh0xfY97SsE6"
+          "name": "Cozmicsoulfire",
+          "url": "https://open.spotify.com/artist/4j8dYpGIgGJYWmstb2Ek0M"
         }
       ],
-      "duration_ms": 152539,
-      "name": "take it on the chin",
-      "url": "https://open.spotify.com/track/5IQgRfNcG73W0znBVzUD4Q"
+      "duration_ms": 269400,
+      "name": "LifeLove&Light",
+      "url": "https://open.spotify.com/track/3gpGtBYHEQ2veiecUAQJaf"
     },
     {
       "added_at": null,
@@ -631,66 +547,66 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tales from the Rookery",
-        "url": "https://open.spotify.com/album/2Yhu3UB3lxp8so5xuITi6x"
+        "name": "Permanence",
+        "url": "https://open.spotify.com/album/3a48pD77iwJI3iE5vhSZt2"
       },
       "artists": [
         {
-          "name": "Charlotte Franklin",
-          "url": "https://open.spotify.com/artist/3EhcVsxBwoCBbXoIi1AYus"
+          "name": "Theater",
+          "url": "https://open.spotify.com/artist/3vabQV1Vk6G2vW9jsdNKh4"
         }
       ],
-      "duration_ms": 242000,
-      "name": "Die for You",
-      "url": "https://open.spotify.com/track/3SPbnIhq61uRJ1vKnd7TAC"
+      "duration_ms": 260000,
+      "name": "Permanence",
+      "url": "https://open.spotify.com/track/4FpKS1315XfTFqBsDfe5MH"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Geez Louise",
-        "url": "https://open.spotify.com/album/5o4Y1myLa2VQmSplC2QAAI"
+        "name": "All the Things I Could've Done",
+        "url": "https://open.spotify.com/album/0ulryHFrXbkPd4ylxpRwcu"
       },
       "artists": [
         {
-          "name": "Bikelane",
-          "url": "https://open.spotify.com/artist/2kjgyIvW8lPWwPDSbuMAsn"
+          "name": "Heimat",
+          "url": "https://open.spotify.com/artist/1f9uuF63zEZmi10CdWq5sj"
         }
       ],
-      "duration_ms": 227784,
-      "name": "Geez Louise",
-      "url": "https://open.spotify.com/track/2EDwO5vDLmQltn8RL5doH9"
+      "duration_ms": 264441,
+      "name": "All the Things I Could've Done",
+      "url": "https://open.spotify.com/track/3lBB3QBBf8Sv0EJ3hBLYqv"
     },
     {
       "added_at": null,
       "album": {
-        "name": "You'd Think We'd Be Used To Change By Now",
-        "url": "https://open.spotify.com/album/7AcfJntxyPMyWnLBfi91n6"
+        "name": "Nightmares",
+        "url": "https://open.spotify.com/album/0HCEFRBgdslGCzfDZ1Cmq6"
       },
       "artists": [
         {
-          "name": "Eliza Hull",
-          "url": "https://open.spotify.com/artist/1zccMq9Jsy1X4Cs6uQ1T4M"
+          "name": "Ruby & Lena",
+          "url": "https://open.spotify.com/artist/6ZXefYrxr9Mm109OVD4E6W"
         }
       ],
-      "duration_ms": 216640,
-      "name": "Words Got Louder",
-      "url": "https://open.spotify.com/track/3jyQbvoFwlDNG6Q1jZPtam"
+      "duration_ms": 207500,
+      "name": "Nightmares",
+      "url": "https://open.spotify.com/track/0GKROdulBKIlE9rJTiKXlH"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Separating",
-        "url": "https://open.spotify.com/album/6GG9NnhEliV2RJD2TKGOIo"
+        "name": "Rise",
+        "url": "https://open.spotify.com/album/2XUXmKlmr9dmXyvsFQ8WHf"
       },
       "artists": [
         {
-          "name": "shattered figures",
-          "url": "https://open.spotify.com/artist/0YfMaaL8UJBFPMgnziUchA"
+          "name": "Lana Crow",
+          "url": "https://open.spotify.com/artist/6ZJTAGvYaDQjg9teB05ZFe"
         }
       ],
-      "duration_ms": 179921,
-      "name": "Concussed",
-      "url": "https://open.spotify.com/track/0HOCYYhHnGhiMNNM0zpsYg"
+      "duration_ms": 158769,
+      "name": "Ten Days To Lose A Guy",
+      "url": "https://open.spotify.com/track/70UgqfQ1Di3xFqV3JTB6eo"
     },
     {
       "added_at": null,
@@ -715,40 +631,24 @@
     {
       "added_at": null,
       "album": {
-        "name": "Year of the Goat",
-        "url": "https://open.spotify.com/album/7591F2lYtcGa6FiybaonsK"
+        "name": "Tales from the Rookery",
+        "url": "https://open.spotify.com/album/2Yhu3UB3lxp8so5xuITi6x"
       },
       "artists": [
         {
-          "name": "Fucked Up",
-          "url": "https://open.spotify.com/artist/05C3EDw4Rf0qMhrdjFKncL"
+          "name": "Charlotte Franklin",
+          "url": "https://open.spotify.com/artist/3EhcVsxBwoCBbXoIi1AYus"
         }
       ],
-      "duration_ms": 460294,
-      "name": "Empty Is the Hand That Clings to Hope",
-      "url": "https://open.spotify.com/track/0CUtVaZYrgVAVmALXwjqLF"
+      "duration_ms": 242000,
+      "name": "Die for You",
+      "url": "https://open.spotify.com/track/3SPbnIhq61uRJ1vKnd7TAC"
     },
     {
       "added_at": null,
       "album": {
-        "name": "All the Things I Could've Done",
-        "url": "https://open.spotify.com/album/0ulryHFrXbkPd4ylxpRwcu"
-      },
-      "artists": [
-        {
-          "name": "Heimat",
-          "url": "https://open.spotify.com/artist/1f9uuF63zEZmi10CdWq5sj"
-        }
-      ],
-      "duration_ms": 264441,
-      "name": "All the Things I Could've Done",
-      "url": "https://open.spotify.com/track/3lBB3QBBf8Sv0EJ3hBLYqv"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Imploding",
-        "url": "https://open.spotify.com/album/6t0zoxmXiYgqfkANuMwLeN"
+        "name": "Death On Our Side",
+        "url": "https://open.spotify.com/album/5DilG2wYSC3eWbNvFlSui3"
       },
       "artists": [
         {
@@ -756,25 +656,45 @@
           "url": "https://open.spotify.com/artist/1qWwVAQahrqNPgG8pEkcwM"
         }
       ],
-      "duration_ms": 202965,
-      "name": "Big Nasty Palpitations",
-      "url": "https://open.spotify.com/track/6bRf91juPms0yygg7OSdD0"
+      "duration_ms": 269890,
+      "name": "Death On Our Side",
+      "url": "https://open.spotify.com/track/1Ssg2WUo8dEzTWLVzxGieF"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Cup Runneth",
-        "url": "https://open.spotify.com/album/5bksCns3MmVLQWap0Y0m0b"
+        "name": "We Were Young / The Deceiver",
+        "url": "https://open.spotify.com/album/5iTsLAKZlNxlKOR3M3ORuy"
       },
       "artists": [
         {
-          "name": "TRASHCLUB",
-          "url": "https://open.spotify.com/artist/3E7bfiKmk17RpdwJD9Ae24"
+          "name": "Fields of Dawn",
+          "url": "https://open.spotify.com/artist/0PRsN9grNl7YXFuohUQlHM"
+        },
+        {
+          "name": "Kathleen Turner Overdrive",
+          "url": "https://open.spotify.com/artist/3AIRjVDNZeo7rxYwiWSzhd"
         }
       ],
-      "duration_ms": 185723,
-      "name": "Cup Runneth",
-      "url": "https://open.spotify.com/track/6HRpDuw0hiO1EN2PmnCZks"
+      "duration_ms": 259813,
+      "name": "We Were Young",
+      "url": "https://open.spotify.com/track/5i2R6mynkMNZncrwishbGJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Inevitable",
+        "url": "https://open.spotify.com/album/4A5eBAm2MUKwVNzWqDX0LA"
+      },
+      "artists": [
+        {
+          "name": "Awake & Dreaming",
+          "url": "https://open.spotify.com/artist/69l0PZ2GVnFBrLRmtaZMGc"
+        }
+      ],
+      "duration_ms": 225799,
+      "name": "Rewire",
+      "url": "https://open.spotify.com/track/47dpTGOlAEbGDWW7bcqws0"
     },
     {
       "added_at": null,
@@ -799,66 +719,150 @@
     {
       "added_at": null,
       "album": {
-        "name": "Nicky's Song",
-        "url": "https://open.spotify.com/album/61vxa1l6qDReHKZjzYPIjF"
+        "name": "How You Get To Know Yourself",
+        "url": "https://open.spotify.com/album/3LKNSrpF9rklilZYQwJbW0"
       },
       "artists": [
         {
-          "name": "Final Thirteen",
-          "url": "https://open.spotify.com/artist/5SAbCJizZZWk8cvkYLiKdx"
+          "name": "NO time for PAIN",
+          "url": "https://open.spotify.com/artist/5OeQyTNzuQOjNiVEsEoYAA"
         }
       ],
-      "duration_ms": 241815,
-      "name": "Nicky's Song",
-      "url": "https://open.spotify.com/track/1UCEoj35moUV5H7DFcLc4f"
+      "duration_ms": 175682,
+      "name": "Black Or White But Not Grey",
+      "url": "https://open.spotify.com/track/5eXxnhzZg4POY5zPHOFuxI"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Tales from the Rookery",
-        "url": "https://open.spotify.com/album/2Yhu3UB3lxp8so5xuITi6x"
+        "name": "Dead Reckoning",
+        "url": "https://open.spotify.com/album/1Plhyc2hpRZzI1SG06ApvF"
       },
       "artists": [
         {
-          "name": "Charlotte Franklin",
-          "url": "https://open.spotify.com/artist/3EhcVsxBwoCBbXoIi1AYus"
+          "name": "In Athens",
+          "url": "https://open.spotify.com/artist/04avyjDjlOjSglh5S6McP5"
         }
       ],
-      "duration_ms": 166000,
-      "name": "As the Crow Flies",
-      "url": "https://open.spotify.com/track/3K0KZrXYJbtybKoZ5msr0C"
+      "duration_ms": 303416,
+      "name": "Dead Reckoning",
+      "url": "https://open.spotify.com/track/2g3AY945X3p4BGANJVW3EQ"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Bad Habits",
-        "url": "https://open.spotify.com/album/22mEcxVvAWTluIROtvgTAt"
+        "name": "Mustard",
+        "url": "https://open.spotify.com/album/21oPP40UL2cWn07rOio7wa"
       },
       "artists": [
         {
-          "name": "Peace Cult",
-          "url": "https://open.spotify.com/artist/0mdRoP26l8GkNH2dsce0pg"
+          "name": "Heimat",
+          "url": "https://open.spotify.com/artist/1f9uuF63zEZmi10CdWq5sj"
         }
       ],
-      "duration_ms": 235776,
-      "name": "Bad Habits",
-      "url": "https://open.spotify.com/track/6RBC8T2YIBmxrVeOYLiu4b"
+      "duration_ms": 176860,
+      "name": "Mustard",
+      "url": "https://open.spotify.com/track/5anD4E5O74aMC6fYKZEZaD"
     },
     {
       "added_at": null,
       "album": {
-        "name": "LifeLove&Light",
-        "url": "https://open.spotify.com/album/0QNA29YyGWzJNJAF5EBx5M"
+        "name": "Separating",
+        "url": "https://open.spotify.com/album/6GG9NnhEliV2RJD2TKGOIo"
       },
       "artists": [
         {
-          "name": "Cozmicsoulfire",
-          "url": "https://open.spotify.com/artist/4j8dYpGIgGJYWmstb2Ek0M"
+          "name": "shattered figures",
+          "url": "https://open.spotify.com/artist/0YfMaaL8UJBFPMgnziUchA"
         }
       ],
-      "duration_ms": 269400,
-      "name": "LifeLove&Light",
-      "url": "https://open.spotify.com/track/3gpGtBYHEQ2veiecUAQJaf"
+      "duration_ms": 179921,
+      "name": "Concussed",
+      "url": "https://open.spotify.com/track/0HOCYYhHnGhiMNNM0zpsYg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Layers",
+        "url": "https://open.spotify.com/album/6J2Dd9JmEMsXdnqQHh5VnJ"
+      },
+      "artists": [
+        {
+          "name": "DePitcha",
+          "url": "https://open.spotify.com/artist/3hpbeTr7Si1QSiuedag8Hz"
+        },
+        {
+          "name": "JUST LIZZY",
+          "url": "https://open.spotify.com/artist/6tYGjj89ayCTVopRtNF9ST"
+        }
+      ],
+      "duration_ms": 172500,
+      "name": "Layers",
+      "url": "https://open.spotify.com/track/2w68LiCEisB0exE4UxEer2"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Permanence",
+        "url": "https://open.spotify.com/album/3a48pD77iwJI3iE5vhSZt2"
+      },
+      "artists": [
+        {
+          "name": "Theater",
+          "url": "https://open.spotify.com/artist/3vabQV1Vk6G2vW9jsdNKh4"
+        }
+      ],
+      "duration_ms": 194750,
+      "name": "Kit Pintura",
+      "url": "https://open.spotify.com/track/6ceYYmuY9ReyHrdxxrX2Cl"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Good News Only",
+        "url": "https://open.spotify.com/album/0SHX85Rc8FQ4br0Ped0eUJ"
+      },
+      "artists": [
+        {
+          "name": "Stonefruit",
+          "url": "https://open.spotify.com/artist/19N4CcSehiPfmwW6u90fPp"
+        }
+      ],
+      "duration_ms": 313559,
+      "name": "I Can't Dive",
+      "url": "https://open.spotify.com/track/1IrNc2kEFQIqp3a6w7o29N"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Imploding",
+        "url": "https://open.spotify.com/album/6t0zoxmXiYgqfkANuMwLeN"
+      },
+      "artists": [
+        {
+          "name": "The Empty Page",
+          "url": "https://open.spotify.com/artist/1qWwVAQahrqNPgG8pEkcwM"
+        }
+      ],
+      "duration_ms": 202965,
+      "name": "Big Nasty Palpitations",
+      "url": "https://open.spotify.com/track/6bRf91juPms0yygg7OSdD0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "You'd Think We'd Be Used To Change By Now",
+        "url": "https://open.spotify.com/album/7AcfJntxyPMyWnLBfi91n6"
+      },
+      "artists": [
+        {
+          "name": "Eliza Hull",
+          "url": "https://open.spotify.com/artist/1zccMq9Jsy1X4Cs6uQ1T4M"
+        }
+      ],
+      "duration_ms": 216640,
+      "name": "Words Got Louder",
+      "url": "https://open.spotify.com/track/3jyQbvoFwlDNG6Q1jZPtam"
     }
   ],
   "unique_name": "DePitcha Radio",

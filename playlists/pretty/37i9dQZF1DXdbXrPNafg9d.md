@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Racing Mount Pleasant
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,285,633 likes - 200 songs - 11 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,285,591 likes - 200 songs - 11 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 | 10 | [Sawfish \(Flip\)](https://open.spotify.com/track/3V7w0wuHTcTXJtMvC3Nq9e) | [Oxis](https://open.spotify.com/artist/3b3mTvNu2TQcbJSKrvsOYb), [torr](https://open.spotify.com/artist/6fq8lpmabNBMPao92rMw3m) | [Dance Fish 1 \(Deluxe\)](https://open.spotify.com/album/5PnpzrDrNdfdsv1sZ0z2j5) | 2:23 |
 | 11 | [Every Teardrop Cried](https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1) | [The Flaming Lips](https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB) | [Every Teardrop Cried](https://open.spotify.com/album/5XmDUegwL4LKc3rM4s9ZZW) | 3:53 |
 | 12 | [Biggest Deal](https://open.spotify.com/track/1hy8zF9TgeKID4cqLP01j2) | [Ruby Plume](https://open.spotify.com/artist/1ng6C9TvJYFLHfyjBjRj84) | [Biggest Deal](https://open.spotify.com/album/0MXCfMkStRpQe74jJ4j1M5) | 3:43 |
-| 13 | [New york baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
+| 13 | [New York baby](https://open.spotify.com/track/4TcagcYHZvgTdXdvpSRU84) | [Eilish Constance](https://open.spotify.com/artist/3L0ONIEAyJfEd0uwhR94gj) | [New York baby](https://open.spotify.com/album/7Gl5YcBu20g2ZS0Qkl1RQP) | 2:22 |
 | 14 | [Cave](https://open.spotify.com/track/1UcTJRk7CysRKZkGbRA3Z6) | [She Keeps Bees](https://open.spotify.com/artist/1dhUEswrKf1aUf6375EPSx) | [Cave](https://open.spotify.com/album/4iUGRbWooDA2wnAnHwQrKv) | 3:17 |
 | 15 | [Big Ideas](https://open.spotify.com/track/2RtBuwRZCLyTsYdMHBb58C) | [After Louise](https://open.spotify.com/artist/6tjPtIeNLFkHlDQG2mRy3W) | [Big Ideas](https://open.spotify.com/album/1kjXsTcOBBsFMd0fP1h3dp) | 2:59 |
 | 16 | [Brainglow Nights](https://open.spotify.com/track/1H8R0IiVnfhidEmkd9Z94x) | [R\. Missing](https://open.spotify.com/artist/4EVSMYb2zBDoSHSGEqeztu) | [Brainglow Nights](https://open.spotify.com/album/5IwKMfVrxjaYtE9PKd0DU2) | 2:26 |

@@ -1,6 +1,6 @@
 {
   "description": "The best Canadian songs of the year, handpicked by Spotify Canada editors. Cover: Angine de Poitrine",
-  "num_followers": 3563,
+  "num_followers": 3603,
   "original_name": "Editors' Picks: Best Canadian Songs of 2026",
   "owner": {
     "name": "Spotify",
@@ -595,22 +595,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Mule",
-        "url": "https://open.spotify.com/album/7u120MsUxCkPcyQg9LJnmo"
-      },
-      "artists": [
-        {
-          "name": "Orville Peck",
-          "url": "https://open.spotify.com/artist/46auOkH1pk28rWrSoUNhLo"
-        }
-      ],
-      "duration_ms": 169351,
-      "name": "Already Gone",
-      "url": "https://open.spotify.com/track/44fQFET47zSjBoecrEZyAk"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "we fly for the ones we love",
         "url": "https://open.spotify.com/album/3jl8hPTGLX9Jc5dYfGeLa2"
       },
@@ -623,6 +607,22 @@
       "duration_ms": 229118,
       "name": "we fly for the ones we love",
       "url": "https://open.spotify.com/track/4XNFLgJF5RUffH6vWUwBho"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "Mule",
+        "url": "https://open.spotify.com/album/7u120MsUxCkPcyQg9LJnmo"
+      },
+      "artists": [
+        {
+          "name": "Orville Peck",
+          "url": "https://open.spotify.com/artist/46auOkH1pk28rWrSoUNhLo"
+        }
+      ],
+      "duration_ms": 169351,
+      "name": "Already Gone",
+      "url": "https://open.spotify.com/track/44fQFET47zSjBoecrEZyAk"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1095,30 +1095,6 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "The 4",
-        "url": "https://open.spotify.com/album/7s9yJdZXLzJ2GcVNG1yk6s"
-      },
-      "artists": [
-        {
-          "name": "Rosado",
-          "url": "https://open.spotify.com/artist/09I1DVqDIIWMfy9wGUe6gj"
-        },
-        {
-          "name": "who's lara?",
-          "url": "https://open.spotify.com/artist/0coM5ZXKtWld0nP8nIifbq"
-        },
-        {
-          "name": "$anteria",
-          "url": "https://open.spotify.com/artist/30KpA4NugE4H0PLXjC8AU7"
-        }
-      ],
-      "duration_ms": 204504,
-      "name": "The 4",
-      "url": "https://open.spotify.com/track/5qdJdovmMW639cxGDXs9X9"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
         "name": "Best of Our Possible Lives",
         "url": "https://open.spotify.com/album/7sMzhU19W3Kmjj8SAm3lVC"
       },
@@ -1151,6 +1127,30 @@
       "duration_ms": 149786,
       "name": "Charlotte",
       "url": "https://open.spotify.com/track/2tUyNJHCz9R8h8wAg34ZG3"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
+        "name": "The 4",
+        "url": "https://open.spotify.com/album/7s9yJdZXLzJ2GcVNG1yk6s"
+      },
+      "artists": [
+        {
+          "name": "Rosado",
+          "url": "https://open.spotify.com/artist/09I1DVqDIIWMfy9wGUe6gj"
+        },
+        {
+          "name": "who's lara?",
+          "url": "https://open.spotify.com/artist/0coM5ZXKtWld0nP8nIifbq"
+        },
+        {
+          "name": "$anteria",
+          "url": "https://open.spotify.com/artist/30KpA4NugE4H0PLXjC8AU7"
+        }
+      ],
+      "duration_ms": 204504,
+      "name": "The 4",
+      "url": "https://open.spotify.com/track/5qdJdovmMW639cxGDXs9X9"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1343,6 +1343,22 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
+        "name": "Unstoppable",
+        "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
+      },
+      "artists": [
+        {
+          "name": "Kalisway",
+          "url": "https://open.spotify.com/artist/36w05i5hz4ktQ9sWnmKgtK"
+        }
+      ],
+      "duration_ms": 235088,
+      "name": "Not So Sweet",
+      "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
+    },
+    {
+      "added_at": "2026-12-02 12:18:43",
+      "album": {
         "name": "transmutations",
         "url": "https://open.spotify.com/album/3Fig23wl4QG9f6mXGlSWmi"
       },
@@ -1375,18 +1391,18 @@
     {
       "added_at": "2026-12-02 12:18:43",
       "album": {
-        "name": "Unstoppable",
-        "url": "https://open.spotify.com/album/0QkTFRB3Osbp0u1zfHcMY9"
+        "name": "Deux places au cimeti\u00e8re",
+        "url": "https://open.spotify.com/album/2Gar69x6vCCYKUfuTLvVUf"
       },
       "artists": [
         {
-          "name": "Kalisway",
-          "url": "https://open.spotify.com/artist/36w05i5hz4ktQ9sWnmKgtK"
+          "name": "Grand Eug\u00e8ne",
+          "url": "https://open.spotify.com/artist/15HoDsauDCgOxvCFijHxdT"
         }
       ],
-      "duration_ms": 235088,
-      "name": "Not So Sweet",
-      "url": "https://open.spotify.com/track/66vJAQwClGJXQsBzRUYPKE"
+      "duration_ms": 213064,
+      "name": "Cimeti\u00e8re",
+      "url": "https://open.spotify.com/track/4ATBchsxcAjYF9fd8cNfIr"
     },
     {
       "added_at": "2026-12-02 12:18:43",
@@ -1403,22 +1419,6 @@
       "duration_ms": 167999,
       "name": "Otis",
       "url": "https://open.spotify.com/track/15UBUtrFnpS9fcPbil0xzv"
-    },
-    {
-      "added_at": "2026-12-02 12:18:43",
-      "album": {
-        "name": "Deux places au cimeti\u00e8re",
-        "url": "https://open.spotify.com/album/2Gar69x6vCCYKUfuTLvVUf"
-      },
-      "artists": [
-        {
-          "name": "Grand Eug\u00e8ne",
-          "url": "https://open.spotify.com/artist/15HoDsauDCgOxvCFijHxdT"
-        }
-      ],
-      "duration_ms": 213064,
-      "name": "Cimeti\u00e8re",
-      "url": "https://open.spotify.com/track/4ATBchsxcAjYF9fd8cNfIr"
     },
     {
       "added_at": "2026-12-02 12:18:43",

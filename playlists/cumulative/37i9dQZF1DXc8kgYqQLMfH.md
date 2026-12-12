@@ -4,7 +4,7 @@
 
 > in your lush & lazy era 🪷 cozy beats, comfy self\-care vibes
 
-1,353 songs - 2 day 3 hr 46 min
+1,355 songs - 2 day 3 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -199,7 +199,7 @@
 | [Chin Up](https://open.spotify.com/track/73OzFFh7XcY1okTKqVopXS) | [Plaxon](https://open.spotify.com/artist/5rRInZb0tVQj0SuiTC5tIM) | [Chin Up](https://open.spotify.com/album/3MlBKLOvLgdc3cfjAoWlhu) | 2:03 | 2026-08-28 | 2026-11-06 |
 | [chromatico](https://open.spotify.com/track/1DIrNCgJci5gRZnltnABJA) | [reviie](https://open.spotify.com/artist/0NhZ9c4X8i2SHZP0sHBo8J) | [chromatico](https://open.spotify.com/album/6S8qHXw7l9QROYNkzUClOb) | 2:04 | 2021-11-10 | 2022-10-01 |
 | [Chuches](https://open.spotify.com/track/0kl29DEUHvkEUgQ2ICZNKg) | [Tino Tapes](https://open.spotify.com/artist/6317TasPoXGpLcmnwqwB6y) | [Chuches](https://open.spotify.com/album/24lYsA8QnTNiGJe32ROCY1) | 1:48 | 2022-11-11 | 2025-07-16 |
-| [cicada](https://open.spotify.com/track/2oUg0uJXtNDownLGl6ElWk) | [Cyan\_95](https://open.spotify.com/artist/2F0ArRuBoD4jl4bM8fNyiU) | [cicada](https://open.spotify.com/album/4OJbgFW3kP1feBf35xOK2I) | 2:07 | 2023-11-17 |  |
+| [cicada](https://open.spotify.com/track/2oUg0uJXtNDownLGl6ElWk) | [Cyan\_95](https://open.spotify.com/artist/2F0ArRuBoD4jl4bM8fNyiU) | [cicada](https://open.spotify.com/album/4OJbgFW3kP1feBf35xOK2I) | 2:07 | 2023-11-17 | 2026-12-12 |
 | [Cinematic](https://open.spotify.com/track/1VY8ZZN6iSdKqcP6faWMsS) | [Zauvage](https://open.spotify.com/artist/68PKk1kwlU32sq0WuTTf0s) | [Cinematic](https://open.spotify.com/album/5yBSc0JxyghVBGMvoZmkhM) | 1:35 | 2023-04-20 | 2025-07-16 |
 | [Circles](https://open.spotify.com/track/1UmaKp0op9x7VsP4yIe5Ur) | [Iassu](https://open.spotify.com/artist/2ojxL6kb0AB5KaHAYoXUDe) | [Circles](https://open.spotify.com/album/5BsLieguZSHhwbb20fynci) | 2:00 | 2023-02-07 | 2023-04-12 |
 | [City](https://open.spotify.com/track/0C5XacP9YqV9jcINk0Acan) | [Vincent Rayn](https://open.spotify.com/artist/3zWwvS0OdQwTploEQjT1VG) | [City](https://open.spotify.com/album/1SPaiQQtYS04ViMtJKOjze) | 2:05 | 2023-07-13 | 2023-09-29 |
@@ -284,6 +284,7 @@
 | [Deep Blue](https://open.spotify.com/track/4N7vzUz5kg4emuU8py5PvZ) | [whiteglass](https://open.spotify.com/artist/6FrISpMCXqXSsCsqhTxnL2) | [Deep Blue](https://open.spotify.com/album/1dx8RWnHxRTuTa9LE3vROE) | 2:27 | 2023-03-16 | 2023-11-11 |
 | [Deep Breaths](https://open.spotify.com/track/24tCFs2DAT3Js3kBBalhb0) | [cxlt.](https://open.spotify.com/artist/1TFqjcoVis5TzVQxrHMSfA), [amies](https://open.spotify.com/artist/2zNmlxTlRfyMAAifd2f71Q) | [Deep Breaths](https://open.spotify.com/album/1tDzraOZEOGevw4RcTLrS0) | 3:02 | 2024-10-04 | 2025-01-11 |
 | [desert lake](https://open.spotify.com/track/2CNhdFBEzpNIDqkjBew6kN) | [lilibu](https://open.spotify.com/artist/2GAEdgtVHrKsjcHqwUFjpI) | [desert lake](https://open.spotify.com/album/3OAgQupxAFu4mj82cmUUWe) | 2:18 | 2026-05-07 |  |
+| [desolate thoughts](https://open.spotify.com/track/5UTA2RsJzamlzcQ2D31tot) | [haywrd](https://open.spotify.com/artist/4jiNvORz8mylbBeFZqVGVT) | [desolate thoughts](https://open.spotify.com/album/7edKGHSJt3xjbFudBJ3yYA) | 2:44 | 2026-12-11 |  |
 | [Dew](https://open.spotify.com/track/6gbLL8NhpJ4PVTvII1MWp7) | [Indigo Songs](https://open.spotify.com/artist/2BWhKXeKs6nnuRF8Z7v7Mj) | [Dew](https://open.spotify.com/album/5KpuEUwL4XynImLdxGg8c4) | 2:19 | 2026-01-30 |  |
 | [Dewdrop Lemonade](https://open.spotify.com/track/4SKRNfT7WI73MJho3suqYl) | [Blackburri](https://open.spotify.com/artist/5FcsuAQwO56qMIZTFei6x1) | [Dewdrop Lemonade](https://open.spotify.com/album/1sn5fGZMA3XAEp7rSv9GMY) | 3:26 | 2021-11-10 | 2023-01-20 |
 | [Di Vibes](https://open.spotify.com/track/6IJnra0kE1vmJACs3i6ndb) | [Mixtus](https://open.spotify.com/artist/2iAb3BfKnswIVev8Z9BpR3) | [Di Vibes](https://open.spotify.com/album/1DBVUgN89KxsMi9bJ7qMFT) | 2:21 | 2021-11-10 | 2022-10-29 |
@@ -898,7 +899,7 @@
 | [Over The Clouds](https://open.spotify.com/track/16mGxU0Avc1OvMcDQ7INMu) | [Iamcloud](https://open.spotify.com/artist/6bzWspcEBMECSYiZ4ynQCK), [Ahry](https://open.spotify.com/artist/4SgdAE8AfwdaRBwdf3haRt) | [Over The Clouds](https://open.spotify.com/album/3QqhweDChsviBl4mLHhMcM) | 2:25 | 2022-09-02 | 2023-10-06 |
 | [overcast](https://open.spotify.com/track/5HhaJtn3ilA7rjQHctEI1y) | [Sophia Lopez](https://open.spotify.com/artist/6cgDJHmQSZ3o3jVAQA7lKp) | [overcast](https://open.spotify.com/album/65JKVp9Jb7pc9ickxQoEdF) | 2:00 | 2021-11-10 | 2023-05-20 |
 | [overnight](https://open.spotify.com/track/4dkKaOUNutqcXcfajmFFc0) | [lost.mindd](https://open.spotify.com/artist/6MzDAmtVfhn4nnlAhE4Ewa), [Mariniwa](https://open.spotify.com/artist/5ggoqTsmvRkOrmqtCSjMPE) | [overnight](https://open.spotify.com/album/7jQ57TntZfYgmcrpz6F2bd) | 2:09 | 2022-09-23 | 2023-10-06 |
-| [oxnard village](https://open.spotify.com/track/30IZjGcc7u67oUoyXnjFgp) | [moodsinger](https://open.spotify.com/artist/5Sb19EofLxyxtjsQH7BDjn) | [oxnard village](https://open.spotify.com/album/6d5FWl7uVJszLxZIJk4Q6C) | 1:44 | 2023-03-16 |  |
+| [oxnard village](https://open.spotify.com/track/30IZjGcc7u67oUoyXnjFgp) | [moodsinger](https://open.spotify.com/artist/5Sb19EofLxyxtjsQH7BDjn) | [oxnard village](https://open.spotify.com/album/6d5FWl7uVJszLxZIJk4Q6C) | 1:44 | 2023-03-16 | 2026-12-12 |
 | [Oxygen](https://open.spotify.com/track/3bDCUHr8qaergwjn3jGKfu) | [iasilma](https://open.spotify.com/artist/3pDdMkuOaBgEfSrzpFmWcu) | [Oxygen](https://open.spotify.com/album/5laVyV6X8ZCnOC5jRmM6rh) | 2:54 | 2022-10-01 | 2025-07-16 |
 | [Palace in The Sky](https://open.spotify.com/track/4pzMiVfo8eUDYILNcrMKmx) | [Kainbeats](https://open.spotify.com/artist/4n9z9czt00gzw36hdoVU3G), [cxlt.](https://open.spotify.com/artist/1TFqjcoVis5TzVQxrHMSfA) | [Finding Beauty](https://open.spotify.com/album/4tyVFwW3TMK03VlD5Gl7uf) | 2:33 | 2021-11-10 | 2022-07-22 |
 | [Palm Beach](https://open.spotify.com/track/7HSwYc1zmjCeQjmzgp6YtB) | [Olivier Abeille](https://open.spotify.com/artist/43d1D4ncfmUYZCkZsxvfEy) | [Embrasser](https://open.spotify.com/album/6VcrwQODoxJbkotX3DFJOk) | 1:52 | 2021-11-10 | 2023-03-18 |
@@ -1296,6 +1297,7 @@
 | [Warm Breeze](https://open.spotify.com/track/1weQYfRCaDf2qdjw93N3RV) | [Worldtraveller](https://open.spotify.com/artist/5bD3IY6lj5iEqasOqqnllb), [Akīn](https://open.spotify.com/artist/1KIGjwZj1Iojrjpf9FPrfS), [Tibeauthetraveler](https://open.spotify.com/artist/1csp9v9FfSxU0LcBtfWFCb) | [Warm Breeze](https://open.spotify.com/album/2tCTpJojdYxzwjcN5IDnnO) | 1:55 | 2022-10-01 | 2023-10-06 |
 | [Warm Mug](https://open.spotify.com/track/0wU1dFdc0yZkJUMxwZoWuv) | [Lawrence Dor](https://open.spotify.com/artist/4jDRoLRaGCgYu9XplUNEMC) | [Warm Mug](https://open.spotify.com/album/4KFuIhOeomePZyJW2wmyBX) | 3:14 | 2025-07-15 |  |
 | [warm nights](https://open.spotify.com/track/5m8EKrdHcavp3BqVkXsEkb) | [leen one](https://open.spotify.com/artist/5lSzpJCuIliYUiRNRcV9PS) | [warm nights](https://open.spotify.com/album/1zAwXsbHYB5v7R1032Dl2V) | 2:13 | 2022-10-15 | 2023-10-06 |
+| [warmth](https://open.spotify.com/track/3T7iKM1esOI6jjjKAMcJIw) | [Peppermint Tea](https://open.spotify.com/artist/4CLhJRSn847LtAzwxBemmp) | [warmth](https://open.spotify.com/album/0Y83fTZ9oPB9lmO2gEHTCx) | 2:18 | 2026-12-11 |  |
 | [Warpath](https://open.spotify.com/track/0rnvcnWt3NNFktYBUXM8CN) | [Kuttrey](https://open.spotify.com/artist/29odQFU45sbl448kuIgMa5) | [Warpath](https://open.spotify.com/album/5VY3RaD5Yq2w6sroUrmNgh) | 2:01 | 2023-09-29 | 2025-07-16 |
 | [Watashi](https://open.spotify.com/track/1SHbHqlxbOZGXgABxkzykz) | [Oui Lele](https://open.spotify.com/artist/3tbv8PcwIqfWdsgdGcWgdY), [Ondi Vil](https://open.spotify.com/artist/4ZguwlmrdElUZaO36dRTbn) | [Watashi](https://open.spotify.com/album/3WBtKvQ9PHTxaQueo8s53K) | 2:24 | 2022-04-08 | 2022-12-10 |
 | [water lilies](https://open.spotify.com/track/5TFof48dUyUk0BqpxWO6uw) | [soro](https://open.spotify.com/artist/27MmzjJ78u6DBhVIW3ZNpV) | [water lilies](https://open.spotify.com/album/41XOp27eS7fKll2GmovmwO) | 2:17 | 2025-11-20 |  |

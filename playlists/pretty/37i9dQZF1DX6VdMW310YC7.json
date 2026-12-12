@@ -1,6 +1,6 @@
 {
   "description": "Softer kinda <a href=\"spotify:genre:edm_dance\">dance</a>.",
-  "num_followers": 4007054,
+  "num_followers": 4006854,
   "original_name": "Chill Tracks",
   "owner": {
     "name": "Spotify",
@@ -219,22 +219,6 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "Cruise",
-        "url": "https://open.spotify.com/album/2SalYuSmYNeLhZ4Eu70v7U"
-      },
-      "artists": [
-        {
-          "name": "ROYA",
-          "url": "https://open.spotify.com/artist/6OxEmD1kV3B1OhVjqWO9Zh"
-        }
-      ],
-      "duration_ms": 175708,
-      "name": "Cruise",
-      "url": "https://open.spotify.com/track/6wmR2TU2ke8vQP5Hv8TsVq"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
         "name": "Sweet Release",
         "url": "https://open.spotify.com/album/4zTXYBo17dUAANAVmiJLtO"
       },
@@ -247,6 +231,22 @@
       "duration_ms": 226101,
       "name": "Sweet Release",
       "url": "https://open.spotify.com/track/0C6Sbwuo42ebcvGWeWCSEq"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "Cruise",
+        "url": "https://open.spotify.com/album/2SalYuSmYNeLhZ4Eu70v7U"
+      },
+      "artists": [
+        {
+          "name": "ROYA",
+          "url": "https://open.spotify.com/artist/6OxEmD1kV3B1OhVjqWO9Zh"
+        }
+      ],
+      "duration_ms": 175708,
+      "name": "Cruise",
+      "url": "https://open.spotify.com/track/6wmR2TU2ke8vQP5Hv8TsVq"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -479,26 +479,6 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "Aether",
-        "url": "https://open.spotify.com/album/24jwW4VYmuqawdcBOG6qY4"
-      },
-      "artists": [
-        {
-          "name": "Gorgon City",
-          "url": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx"
-        },
-        {
-          "name": "CLOVES",
-          "url": "https://open.spotify.com/artist/355SqtHY4qKt2wIXrWku0c"
-        }
-      ],
-      "duration_ms": 252574,
-      "name": "Everything Started Changing (feat. CLOVES)",
-      "url": "https://open.spotify.com/track/4ZRvdi2lE8YHtkOuIL9doO"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
         "name": "Coming Home",
         "url": "https://open.spotify.com/album/79BvQiisRxhMJd80E0KhbC"
       },
@@ -515,6 +495,26 @@
       "duration_ms": 188595,
       "name": "Coming Home",
       "url": "https://open.spotify.com/track/7cNlP8j97DxWC6rG9ZCSCj"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "Aether",
+        "url": "https://open.spotify.com/album/24jwW4VYmuqawdcBOG6qY4"
+      },
+      "artists": [
+        {
+          "name": "Gorgon City",
+          "url": "https://open.spotify.com/artist/4VNQWV2y1E97Eqo2D5UTjx"
+        },
+        {
+          "name": "CLOVES",
+          "url": "https://open.spotify.com/artist/355SqtHY4qKt2wIXrWku0c"
+        }
+      ],
+      "duration_ms": 252574,
+      "name": "Everything Started Changing (feat. CLOVES)",
+      "url": "https://open.spotify.com/track/4ZRvdi2lE8YHtkOuIL9doO"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -679,6 +679,26 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
+        "name": "Caught Up In The Fire",
+        "url": "https://open.spotify.com/album/6stjuO04Rw5O2xqog9u8dA"
+      },
+      "artists": [
+        {
+          "name": "Ben B\u00f6hmer",
+          "url": "https://open.spotify.com/artist/5tDjiBYUsTqzd0RkTZxK7u"
+        },
+        {
+          "name": "JONAH",
+          "url": "https://open.spotify.com/artist/3Rmw0IldYoch0L6XmTjQO4"
+        }
+      ],
+      "duration_ms": 223538,
+      "name": "Caught Up In The Fire",
+      "url": "https://open.spotify.com/track/1cskXAWztObojI6r2j60Al"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
         "name": "Slow Motion",
         "url": "https://open.spotify.com/album/7b2xbeiyfj5UsT4G06ac8G"
       },
@@ -699,26 +719,6 @@
       "duration_ms": 166666,
       "name": "Slow Motion",
       "url": "https://open.spotify.com/track/1wF9Iw4lkksoUg55kCsiPm"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
-        "name": "Caught Up In The Fire",
-        "url": "https://open.spotify.com/album/6stjuO04Rw5O2xqog9u8dA"
-      },
-      "artists": [
-        {
-          "name": "Ben B\u00f6hmer",
-          "url": "https://open.spotify.com/artist/5tDjiBYUsTqzd0RkTZxK7u"
-        },
-        {
-          "name": "JONAH",
-          "url": "https://open.spotify.com/artist/3Rmw0IldYoch0L6XmTjQO4"
-        }
-      ],
-      "duration_ms": 223538,
-      "name": "Caught Up In The Fire",
-      "url": "https://open.spotify.com/track/1cskXAWztObojI6r2j60Al"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -779,6 +779,22 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
+        "name": "ABOUT YOU",
+        "url": "https://open.spotify.com/album/4EisehMLZwMwc8lgLU3mWE"
+      },
+      "artists": [
+        {
+          "name": "AVAION",
+          "url": "https://open.spotify.com/artist/5oJvmyeWzyeahRtjup3Oys"
+        }
+      ],
+      "duration_ms": 211875,
+      "name": "ABOUT YOU",
+      "url": "https://open.spotify.com/track/3WtsCUlsCUhmhHRY7gh97V"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
         "name": "See My Soul",
         "url": "https://open.spotify.com/album/6pCdAFYi2NujUtttD0fPQJ"
       },
@@ -799,22 +815,6 @@
       "duration_ms": 221250,
       "name": "See My Soul",
       "url": "https://open.spotify.com/track/5IDYlNp75toRLVVdaZL8W6"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
-        "name": "ABOUT YOU",
-        "url": "https://open.spotify.com/album/4EisehMLZwMwc8lgLU3mWE"
-      },
-      "artists": [
-        {
-          "name": "AVAION",
-          "url": "https://open.spotify.com/artist/5oJvmyeWzyeahRtjup3Oys"
-        }
-      ],
-      "duration_ms": 211875,
-      "name": "ABOUT YOU",
-      "url": "https://open.spotify.com/track/3WtsCUlsCUhmhHRY7gh97V"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -855,22 +855,6 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "Beside",
-        "url": "https://open.spotify.com/album/07na3RrGfdLvYmwUfZ0AFb"
-      },
-      "artists": [
-        {
-          "name": "Marsh",
-          "url": "https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp"
-        }
-      ],
-      "duration_ms": 258466,
-      "name": "Beside",
-      "url": "https://open.spotify.com/track/41T4Os1PgIAAWWGYS9FziQ"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
         "name": "Change of Driver",
         "url": "https://open.spotify.com/album/1eOiRwEPNOmeENq1PEy5ia"
       },
@@ -887,6 +871,22 @@
       "duration_ms": 231024,
       "name": "Change of Driver",
       "url": "https://open.spotify.com/track/61J1SikiocG2bFnyQDWM9x"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "Beside",
+        "url": "https://open.spotify.com/album/07na3RrGfdLvYmwUfZ0AFb"
+      },
+      "artists": [
+        {
+          "name": "Marsh",
+          "url": "https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp"
+        }
+      ],
+      "duration_ms": 258466,
+      "name": "Beside",
+      "url": "https://open.spotify.com/track/41T4Os1PgIAAWWGYS9FziQ"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -947,6 +947,22 @@
       "duration_ms": 200637,
       "name": "When You're Gone",
       "url": "https://open.spotify.com/track/1CfsBC96b0vxey9aVAkQlg"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "Gladiator",
+        "url": "https://open.spotify.com/album/4bp7U9aZLVb1ApKn0kzMdH"
+      },
+      "artists": [
+        {
+          "name": "Sultan + Shepard",
+          "url": "https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau"
+        }
+      ],
+      "duration_ms": 510362,
+      "name": "Gladiator",
+      "url": "https://open.spotify.com/track/7a4csxPgrIegnWeoos9IAc"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1063,22 +1079,6 @@
       "duration_ms": 228880,
       "name": "Fever",
       "url": "https://open.spotify.com/track/0v5cEbbd2EYqE9XPlTUZ2Y"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
-        "name": "Gladiator",
-        "url": "https://open.spotify.com/album/4bp7U9aZLVb1ApKn0kzMdH"
-      },
-      "artists": [
-        {
-          "name": "Sultan + Shepard",
-          "url": "https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau"
-        }
-      ],
-      "duration_ms": 510362,
-      "name": "Gladiator",
-      "url": "https://open.spotify.com/track/7a4csxPgrIegnWeoos9IAc"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1239,6 +1239,22 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
+        "name": "A Part of Us",
+        "url": "https://open.spotify.com/album/0NlBCUU1q2mhrbgIWcGbB1"
+      },
+      "artists": [
+        {
+          "name": "TWO LANES",
+          "url": "https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k"
+        }
+      ],
+      "duration_ms": 311959,
+      "name": "Always",
+      "url": "https://open.spotify.com/track/6LQzoNQYyBW1snrXOo0JCD"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
         "name": "Make Up Your Mind",
         "url": "https://open.spotify.com/album/6uy8u3YKF3G59YUAchThKI"
       },
@@ -1259,22 +1275,6 @@
       "duration_ms": 249706,
       "name": "Make Up Your Mind",
       "url": "https://open.spotify.com/track/51omETVxk3DatFb1Jg6x8W"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
-        "name": "A Part of Us",
-        "url": "https://open.spotify.com/album/0NlBCUU1q2mhrbgIWcGbB1"
-      },
-      "artists": [
-        {
-          "name": "TWO LANES",
-          "url": "https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k"
-        }
-      ],
-      "duration_ms": 311959,
-      "name": "Always",
-      "url": "https://open.spotify.com/track/6LQzoNQYyBW1snrXOo0JCD"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1359,26 +1359,6 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "NAKED",
-        "url": "https://open.spotify.com/album/70Hbe2Xp1PgnfkPEkK07L5"
-      },
-      "artists": [
-        {
-          "name": "NTO",
-          "url": "https://open.spotify.com/artist/7ry8L53T4oJtSIogGYuioq"
-        },
-        {
-          "name": "Sinego",
-          "url": "https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb"
-        }
-      ],
-      "duration_ms": 185714,
-      "name": "Viento",
-      "url": "https://open.spotify.com/track/6ARNHLoAsHe4Xv1TTKQaYG"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
         "name": "Bittersweet",
         "url": "https://open.spotify.com/album/2YBVdVWIfh2qMHIwczlmdE"
       },
@@ -1399,6 +1379,26 @@
       "duration_ms": 212000,
       "name": "Bittersweet",
       "url": "https://open.spotify.com/track/33Q6yV1CVOkgeqKmtjnWUE"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "NAKED",
+        "url": "https://open.spotify.com/album/70Hbe2Xp1PgnfkPEkK07L5"
+      },
+      "artists": [
+        {
+          "name": "NTO",
+          "url": "https://open.spotify.com/artist/7ry8L53T4oJtSIogGYuioq"
+        },
+        {
+          "name": "Sinego",
+          "url": "https://open.spotify.com/artist/3UlAQex8nw3vquHcmY8fpb"
+        }
+      ],
+      "duration_ms": 185714,
+      "name": "Viento",
+      "url": "https://open.spotify.com/track/6ARNHLoAsHe4Xv1TTKQaYG"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1495,26 +1495,6 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "If You Wait",
-        "url": "https://open.spotify.com/album/579DycpcdiWLPAPJp6HaTo"
-      },
-      "artists": [
-        {
-          "name": "George FitzGerald",
-          "url": "https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t"
-        },
-        {
-          "name": "Lil Silva",
-          "url": "https://open.spotify.com/artist/2Kv0ApBohrL213X9avMrEn"
-        }
-      ],
-      "duration_ms": 211249,
-      "name": "If You Wait",
-      "url": "https://open.spotify.com/track/7h3EvRbj33NM41bSvQtm4B"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
         "name": "I Cared For You",
         "url": "https://open.spotify.com/album/6PoJhDNqk7LRys76iIwhDu"
       },
@@ -1535,6 +1515,26 @@
       "duration_ms": 270476,
       "name": "I Cared For You",
       "url": "https://open.spotify.com/track/66POHEgKYBNW5cpocQvSfC"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "If You Wait",
+        "url": "https://open.spotify.com/album/579DycpcdiWLPAPJp6HaTo"
+      },
+      "artists": [
+        {
+          "name": "George FitzGerald",
+          "url": "https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t"
+        },
+        {
+          "name": "Lil Silva",
+          "url": "https://open.spotify.com/artist/2Kv0ApBohrL213X9avMrEn"
+        }
+      ],
+      "duration_ms": 211249,
+      "name": "If You Wait",
+      "url": "https://open.spotify.com/track/7h3EvRbj33NM41bSvQtm4B"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1775,22 +1775,22 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "Just Noise Pt. II",
-        "url": "https://open.spotify.com/album/6NL7SkrK3auwVEvuISvSaV"
+        "name": "Higher Note",
+        "url": "https://open.spotify.com/album/0Jlm4EJqBKBUtm9sNtTwFe"
       },
       "artists": [
         {
-          "name": "Rinzen",
-          "url": "https://open.spotify.com/artist/0kYFb6blNbeBAHaQqyURgI"
+          "name": "Sound Quelle",
+          "url": "https://open.spotify.com/artist/5mdTuNl23tON1WlsVbvD18"
         },
         {
-          "name": "Ae:ther",
-          "url": "https://open.spotify.com/artist/2Va4TMOAXwdFAcakAUNSsV"
+          "name": "Lily Denning",
+          "url": "https://open.spotify.com/artist/3gY5phLoPwEPBcHXck53XX"
         }
       ],
-      "duration_ms": 266189,
-      "name": "Pangea",
-      "url": "https://open.spotify.com/track/3zeST3OUSGo90oZBQzIuNm"
+      "duration_ms": 251100,
+      "name": "With You",
+      "url": "https://open.spotify.com/track/23NsaeC0oKF5ki7gDXIMmb"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1815,22 +1815,22 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "Higher Note",
-        "url": "https://open.spotify.com/album/0Jlm4EJqBKBUtm9sNtTwFe"
+        "name": "Just Noise Pt. II",
+        "url": "https://open.spotify.com/album/6NL7SkrK3auwVEvuISvSaV"
       },
       "artists": [
         {
-          "name": "Sound Quelle",
-          "url": "https://open.spotify.com/artist/5mdTuNl23tON1WlsVbvD18"
+          "name": "Rinzen",
+          "url": "https://open.spotify.com/artist/0kYFb6blNbeBAHaQqyURgI"
         },
         {
-          "name": "Lily Denning",
-          "url": "https://open.spotify.com/artist/3gY5phLoPwEPBcHXck53XX"
+          "name": "Ae:ther",
+          "url": "https://open.spotify.com/artist/2Va4TMOAXwdFAcakAUNSsV"
         }
       ],
-      "duration_ms": 251100,
-      "name": "With You",
-      "url": "https://open.spotify.com/track/23NsaeC0oKF5ki7gDXIMmb"
+      "duration_ms": 266189,
+      "name": "Pangea",
+      "url": "https://open.spotify.com/track/3zeST3OUSGo90oZBQzIuNm"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1867,22 +1867,6 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "The Ladder",
-        "url": "https://open.spotify.com/album/0BnvRhQDmp6pPITNv9jqAs"
-      },
-      "artists": [
-        {
-          "name": "George FitzGerald",
-          "url": "https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t"
-        }
-      ],
-      "duration_ms": 249846,
-      "name": "The Ladder",
-      "url": "https://open.spotify.com/track/1nZu07VvySocuOdQ1jQuUg"
-    },
-    {
-      "added_at": "2026-12-11 05:00:38",
-      "album": {
         "name": "alone",
         "url": "https://open.spotify.com/album/2dbqZ73x35PhZrEGiDgCXL"
       },
@@ -1903,6 +1887,22 @@
       "duration_ms": 265408,
       "name": "alone",
       "url": "https://open.spotify.com/track/53xTITGQAR4vklxEoP6qwZ"
+    },
+    {
+      "added_at": "2026-12-11 05:00:38",
+      "album": {
+        "name": "The Ladder",
+        "url": "https://open.spotify.com/album/0BnvRhQDmp6pPITNv9jqAs"
+      },
+      "artists": [
+        {
+          "name": "George FitzGerald",
+          "url": "https://open.spotify.com/artist/3KOHpygRuo1ruQAbEneR3t"
+        }
+      ],
+      "duration_ms": 249846,
+      "name": "The Ladder",
+      "url": "https://open.spotify.com/track/1nZu07VvySocuOdQ1jQuUg"
     },
     {
       "added_at": "2026-12-11 05:00:38",
@@ -1931,26 +1931,18 @@
     {
       "added_at": "2026-12-11 05:00:38",
       "album": {
-        "name": "HARMONY",
-        "url": "https://open.spotify.com/album/1A9nBNZ1kAiRCLPJc9Vtb4"
+        "name": "Rekt (pt II)",
+        "url": "https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH"
       },
       "artists": [
         {
-          "name": "UN Chamber Music Society",
-          "url": "https://open.spotify.com/artist/0XQ5BQl5Flub2d1xLAPj41"
-        },
-        {
-          "name": "Brenda Vongova",
-          "url": "https://open.spotify.com/artist/4rLrQtQ3P20peYEv005X6r"
-        },
-        {
-          "name": "Sultan + Shepard",
-          "url": "https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau"
+          "name": "TEED",
+          "url": "https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN"
         }
       ],
-      "duration_ms": 303542,
-      "name": "RnR (UN Chamber Music Society arrangement) - Remix",
-      "url": "https://open.spotify.com/track/0rkKla01DvtHeJSdSbqqjP"
+      "duration_ms": 278219,
+      "name": "Rekt (pt II)",
+      "url": "https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI"
     }
   ],
   "unique_name": "Chill Tracks",

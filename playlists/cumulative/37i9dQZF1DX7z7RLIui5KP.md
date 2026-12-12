@@ -2,9 +2,9 @@
 
 ### [Made In Kenya](https://open.spotify.com/playlist/37i9dQZF1DX7z7RLIui5KP)
 
-> Proudly Kenyan gems made for the entire family\. Cover: H\_art the Band
+> Proudly Kenyan gems made for the entire family\. Cover: Ywaya Tajiri
 
-385 songs - 22 hr 12 min
+386 songs - 22 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -163,6 +163,7 @@
 | [kipepeo](https://open.spotify.com/track/2DW6Sje4Xm2mSMhaTjycVS) | [Kinoti](https://open.spotify.com/artist/45KLKfGTZLK4BUZAv2l5sm), [Kethan](https://open.spotify.com/artist/5xpwtUlXeMP8sywThx4tMh) | [kipepeo](https://open.spotify.com/album/6CVdyJVhGrDHjl5WMVSyzI) | 3:25 | 2026-07-25 | 2026-07-26 |
 | [Kiss Me](https://open.spotify.com/track/5LWTJHfQHxFlQJzWRSnEgh) | [Sauti Sol](https://open.spotify.com/artist/4Rj9lQm9oSiMlirgpsM6eo) | [Live and Die in Afrika](https://open.spotify.com/album/0VHxZXfjGP0KuIBFxsWTTZ) | 3:57 | 2025-11-21 | 2025-11-28 |
 | [Kona](https://open.spotify.com/track/4BWeYkFb15yUaBON3Mx6bJ) | [SHLM](https://open.spotify.com/artist/7zG9V7FPRowfauISu9Dy2U), [Nkatha Muthoni](https://open.spotify.com/artist/6GsjoCCj2BMdqDSjbl6B2P) | [Kona](https://open.spotify.com/album/3kvb5vgKjEtJpIEyuQBlBP) | 3:08 | 2026-07-25 | 2026-07-31 |
+| [Kong'o na Nyasore](https://open.spotify.com/track/6bCJcA5JXPkq8pqsppS91j) | [Ywaya Tajiri](https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE) | [Wingu La Mapenzi \(Deluxe\)](https://open.spotify.com/album/36BmoHIKbqaisF36z4ZbzS) | 2:49 | 2026-12-11 |  |
 | [Korazon](https://open.spotify.com/track/3ryaMwDkG6qP1OvEOrOmqV) | [Modest Chabari](https://open.spotify.com/artist/6lIgY6GFEW514NQ6bqafIm) | [Korazon](https://open.spotify.com/album/0oPcfA4s84CKAk8ruxCIr4) | 2:52 | 2026-06-19 | 2026-10-23 |
 | [Kuliko Jana](https://open.spotify.com/track/5qZDTplsr0hJFZ3Vcabzcf) | [Sauti Sol](https://open.spotify.com/artist/4Rj9lQm9oSiMlirgpsM6eo), [Aaron Rimbui](https://open.spotify.com/artist/4loRXsKXjBAMpJY0MBDq7H) | [Live and Die in Afrika](https://open.spotify.com/album/0VHxZXfjGP0KuIBFxsWTTZ) | 5:29 | 2025-11-21 | 2025-11-28 |
 | [Kuliko Jana](https://open.spotify.com/track/77RDFcRkZwkeo0szQymQ0l) | [Sauti Sol](https://open.spotify.com/artist/4Rj9lQm9oSiMlirgpsM6eo), [RedFourth Chorus](https://open.spotify.com/artist/4yPKgjg5Mz0GEqaT387cRd) | [Kuliko Jana](https://open.spotify.com/album/1bs789C7lgI9v0pOuaumy9) | 5:10 | 2025-11-21 | 2025-11-28 |
@@ -194,7 +195,7 @@
 | [ManyoPesa](https://open.spotify.com/track/0CE53lBoWtLoHkn5v0hSTK) | [Coster Ojwang](https://open.spotify.com/artist/5Enu81gcqNqHxFEYOOae1J), [Watendawili](https://open.spotify.com/artist/0q5lwUUiJEjoNVtHQv1jdn) | [Fweny \(Revelations\)](https://open.spotify.com/album/0S847GxnhGNoxKa7rhGHyf) | 3:40 | 2026-07-15 | 2026-07-26 |
 | [Manzi Wa Nairobi](https://open.spotify.com/track/1THbI0R5FPrSVLHz90gfX0) | [Miss Kamweru](https://open.spotify.com/artist/7bhv4dzPZ4ukV1fCBJNeUQ), [Maandy](https://open.spotify.com/artist/3AaXIAk5OkIRmHnoEP4XmP) | [Manzi Wa Nairobi](https://open.spotify.com/album/4Ebrr6731XWQ39jutNitaB) | 2:30 | 2026-11-06 |  |
 | [Mapenzi Yananiua](https://open.spotify.com/track/7kpOMtciPq0LqImbFnBWeN) | [Willy Paul](https://open.spotify.com/artist/3CCHaNvCKYNWWrAYo5C8TL) | [Mapenzi Yananiua](https://open.spotify.com/album/4JfEwxBa6a0XF1TugUSXMw) | 2:19 | 2026-04-09 | 2026-08-01 |
-| [Mariwana](https://open.spotify.com/track/7JMCJErV8qBEuBCLtEbnE6) | [Bensoul](https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE), [Ywaya Tajiri](https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE) | [Mariwana](https://open.spotify.com/album/3FZfBxvfWuGrCDdMtSpHvU) | 3:12 | 2026-10-09 |  |
+| [Mariwana](https://open.spotify.com/track/7JMCJErV8qBEuBCLtEbnE6) | [Bensoul](https://open.spotify.com/artist/09vo12hHajgG2cZzq0rGmE), [Ywaya Tajiri](https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE) | [Mariwana](https://open.spotify.com/album/3FZfBxvfWuGrCDdMtSpHvU) | 3:12 | 2026-10-09 | 2026-12-12 |
 | [Massage](https://open.spotify.com/track/21TYyo4SkqMcBMdGwRd2JE) | [Savara](https://open.spotify.com/artist/4FjLrdzDbqrP9E9FzERGap) | [Massage](https://open.spotify.com/album/2WKXzYoy2LgVc0IKi1wwxR) | 3:01 | 2025-10-30 | 2026-03-20 |
 | [Matamu](https://open.spotify.com/track/1lT4qy0PMeNyKmVjvXVdzj) | [Bahati](https://open.spotify.com/artist/6UkxHaSUX7ZGKZ8YoDuj6Z) | [Matamu](https://open.spotify.com/album/0gWDq2SPuK9Ta3jU6o8dzB) | 3:05 | 2026-02-19 | 2026-05-29 |
 | [Mayolo](https://open.spotify.com/track/2CzTX23Em1EsdS2d9gdJaF) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [FEMI ONE](https://open.spotify.com/artist/1Kg4nxeTD9wP3082jp1nkH), [Papaa Maasai](https://open.spotify.com/artist/26eSHEj82aXbP6H5Z7ms87) | [Alusa Continua](https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K) | 3:11 | 2026-11-26 |  |

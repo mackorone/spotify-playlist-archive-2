@@ -4,7 +4,7 @@
 
 > Made pa' perrear, pa' cantar y pa' brindar\. Made pa' acá y pa' allá\. Made in Colombia\. Foto: Køddy G, Ryan Castro
 
-644 songs - 1 day 11 hr 42 min
+645 songs - 1 day 11 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -311,7 +311,7 @@
 | [Limoncito Con Ron](https://open.spotify.com/track/1zuYAoErXNMglROSHkY50S) | [Rodolfo Aicardi](https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414) | [De Regreso \- Tropical y Original](https://open.spotify.com/album/16UOHeOPrpAQ9rwoY8hHFH) | 4:20 | 2025-12-15 | 2026-01-15 |
 | [Llamada Perdida](https://open.spotify.com/track/1f6PB9enEpg3o07aHu0Cl4) | [Morat](https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD) | [Llamada Perdida](https://open.spotify.com/album/51D2HpSpX5cD0sSXcl6Nm1) | 2:46 | 2022-03-04 | 2023-04-29 |
 | [Llámame](https://open.spotify.com/track/7actmxrgaVflvfflEKSGZm) | [Karen Lizarazo](https://open.spotify.com/artist/6Xiry0W18NKRSiFwXi4zjV) | [Sin Miedo Al Éxito](https://open.spotify.com/album/0H7htUNPhsSLGI1HZgtkGv) | 3:00 | 2022-05-27 | 2022-10-12 |
-| [Lo Poco Que Yo Quiero](https://open.spotify.com/track/73Rn7hh9wSpg6xssYXIh7d) | [Morat](https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [Lo Poco Que Yo Quiero](https://open.spotify.com/album/4BtWP9Q8OR8ZODen0KlTr8) | 2:58 | 2026-05-15 |  |
+| [Lo Poco Que Yo Quiero](https://open.spotify.com/track/73Rn7hh9wSpg6xssYXIh7d) | [Morat](https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD), [Silvestre Dangond](https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e) | [Lo Poco Que Yo Quiero](https://open.spotify.com/album/4BtWP9Q8OR8ZODen0KlTr8) | 2:58 | 2026-05-15 | 2026-12-12 |
 | [Lo Que Había Olvidado](https://open.spotify.com/track/4I6XQsgfGKBxyadO7JLjQL) | [Andrés Cepeda](https://open.spotify.com/artist/49Z1AvGeUaBSanPaOmplK6) | [Lo Que Había Olvidado](https://open.spotify.com/album/4zwvvp5T1ecV8lyFQIIz23) | 2:58 | 2022-05-28 | 2022-10-29 |
 | [Lo Que Me Harías En Otra Parte](https://open.spotify.com/track/1gCTNc0Jrk78CHiHbuT63w) | [Vale](https://open.spotify.com/artist/22p8vOZwMABvl5qt2nZHWD) | [A Contraluz](https://open.spotify.com/album/0fHMjHobSboBcY2NQ4JfAN) | 2:40 | 2023-05-19 | 2023-06-30 |
 | [Loco](https://open.spotify.com/track/2J9B63FawlTaPdg4eH5X03) | [Beéle](https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7) | [Loco](https://open.spotify.com/album/1uFr2PCsnDVZ71AiJnZYrb) | 3:24 | 2022-07-08 | 2024-04-05 |
@@ -435,6 +435,7 @@
 | [Orgullo](https://open.spotify.com/track/6VyecylqfNDlKQGCLYA7TK) | [COQE](https://open.spotify.com/artist/7GAYtrIoXkEFFsSP2nhG0E), [Ryan Castro](https://open.spotify.com/artist/7j6DKwmjbxvpQO8h914uEz), [El Clooy](https://open.spotify.com/artist/2iBSDwlk9bvp1aKT4ubGoC) | [Orgullo](https://open.spotify.com/album/3w3CWE6op6O3h7rgmNN1gC) | 2:42 | 2025-03-14 | 2025-07-18 |
 | [Otra Cosa \(Remix\)](https://open.spotify.com/track/6bG8Rto6vnPSxUp9oWVDT7) | [LEGEND EFFECT](https://open.spotify.com/artist/4UwTGzfPpfbiuwwhsnqgCj), [Chris Lujan](https://open.spotify.com/artist/07IIRFblModvV0YlU9rax8), [Luister La Voz](https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII), [Roblez](https://open.spotify.com/artist/6GNIFIusjGWw7g3OQoLDTK), [Hamilton](https://open.spotify.com/artist/2Gke7HMz6MgNWSX71pBMyX), [El Gerard](https://open.spotify.com/artist/6xGOuZE1ShpnIkO2JwHK0P) | [Otra Cosa \(Remix\)](https://open.spotify.com/album/3mLuFHAFjECnH6HHh3NPLl) | 3:56 | 2025-08-12 | 2025-10-23 |
 | [Otra Noche Sin Ti](https://open.spotify.com/track/2CdTLdDjwZdVcm0bresVWx) | [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5), [Khalid](https://open.spotify.com/artist/6LuN9FCkKOj5PcnpouEgny) | [Otra Noche Sin Ti](https://open.spotify.com/album/0Q7L1MC5jSE0srnjEWCifV) | 3:48 | 2022-01-12 | 2023-08-03 |
+| [OWA](https://open.spotify.com/track/1iRyyVcMKJ5n7Dkw5bP7wq) | [Kapo](https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i) | [OWA](https://open.spotify.com/album/66l5AkzI0KXG12dbb6YVDo) | 2:35 | 2026-12-11 |  |
 | [Ozono](https://open.spotify.com/track/4acvrfbXrDPFQNNDnFZnpC) | [Luister La Voz](https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII), [maikol el insoportable](https://open.spotify.com/artist/3VM367sQBq9n6bsyu5OWQr) | [Ozono](https://open.spotify.com/album/0Yh9K0Fo5hLl92tEmP0g7y) | 4:04 | 2026-02-13 | 2026-05-30 |
 | [Pa Olvidarte](https://open.spotify.com/track/0NCMHQFpWVDK199pKR2Y7V) | [ChocQuibTown](https://open.spotify.com/artist/6tkyhGe9hGI3Lcfo4gVh6Z) | [Pa Olvidarte](https://open.spotify.com/album/1n9WPaEZsaj7QmLAnC9HWl) | 2:46 | 2022-01-12 | 2024-02-27 |
 | [Pa Olvidarte \(feat\. Manuel Turizo\) \- Remix](https://open.spotify.com/track/2ktoFujjJtantyMoVdBJlX) | [ChocQuibTown](https://open.spotify.com/artist/6tkyhGe9hGI3Lcfo4gVh6Z), [Zion & Lennox](https://open.spotify.com/artist/21451j1KhjAiaYKflxBjr1), [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO), [Manuel Turizo](https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B) | [Pa Olvidarte \(feat\. Manuel Turizo\) \[Remix\]](https://open.spotify.com/album/3ekwMnFlP79fwylU0W98m0) | 4:16 | 2022-01-12 | 2025-03-15 |

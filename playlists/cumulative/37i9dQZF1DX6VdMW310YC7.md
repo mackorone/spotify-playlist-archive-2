@@ -4,7 +4,7 @@
 
 > Softer kinda <a href="spotify:genre:edm\_dance">dance</a>.
 
-1,950 songs - 5 day 12 hr 20 min
+1,951 songs - 5 day 12 hr 25 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1392,6 +1392,7 @@
 | [Reflections \- il:lo Remix](https://open.spotify.com/track/2CRstAyBVOOD1nQKOt7kox) | [TWO LANES](https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k), [il:lo](https://open.spotify.com/artist/0Upbj4hHk4d4UJ0HhnVs4F) | [Reflections \(il:lo Remix\)](https://open.spotify.com/album/3laEe6ZobS5JDM95kfP7GV) | 6:00 | 2022-01-14 | 2022-09-24 |
 | [Reflections \- Remix](https://open.spotify.com/track/7vQIsKOc00SI0iMcBHXTLx) | [Eamonn Watt](https://open.spotify.com/artist/2T4ifP8x0qzmkB2iY1LRZ7), [Model Man](https://open.spotify.com/artist/2T5NLCuN31j79zbxZ2XCSA) | [Reflections \(Remix\)](https://open.spotify.com/album/5cCo5LJLMOmXXuzP3l6I2d) | 3:26 | 2020-11-13 | 2022-06-30 |
 | [Regulate \- Le Boeuf Remix](https://open.spotify.com/track/6RBsFW2PBiJtCYZmNpia5G) | [Warren G](https://open.spotify.com/artist/2B4ZHz4QDWJTXPFPgO5peE), [Nate Dogg](https://open.spotify.com/artist/1Oa0bMld0A3u5OTYfMzp5h), [Le Boeuf](https://open.spotify.com/artist/6yTeWbdwQqIVfU1jGk2aeH) | [Remix The Classics \(Vol\. 4\)](https://open.spotify.com/album/5HE2LhFUMTw1KhwY2x0O5y) | 3:38 | 2020-05-18 | 2020-07-03 |
+| [Rekt \(pt II\)](https://open.spotify.com/track/4sD7fsY8PnlHr9UZPSltxI) | [TEED](https://open.spotify.com/artist/0g3NiCRhEv7M4SEDMrpItN) | [Rekt \(pt II\)](https://open.spotify.com/album/0KkWFqxwCP3ojP1cfEuFvH) | 4:38 | 2026-12-11 |  |
 | [Release Me](https://open.spotify.com/track/2m9qRdqlX38yroyuxGGMO1) | [Sons Of Maria](https://open.spotify.com/artist/2SfhiNVhk8w8xCQ89P3NPU) | [Release Me](https://open.spotify.com/album/0zHIyoBJzQB660qQH56vvF) | 3:21 | 2020-03-17 | 2021-01-11 |
 | [Remedy](https://open.spotify.com/track/11CnwxdRxrHNYDCVT6npaz) | [Durante](https://open.spotify.com/artist/1BqIPGrEhdjdLFpUzce2dh), [Running Touch](https://open.spotify.com/artist/5bdwzvp6eirvqh0TwOwjgE) | [Remedy](https://open.spotify.com/album/0kTUETKwjoj5x8iHJaOb4Y) | 3:45 | 2023-12-26 | 2024-04-06 |
 | [Remember](https://open.spotify.com/track/6t5lCWTxrhsoywm036wSnh) | [Chris Reece](https://open.spotify.com/artist/20W9qrrJck1qZCsAhiaiuG) | [Remember](https://open.spotify.com/album/53rOKnrWWQPczovOPrt4E5) | 3:22 | 2022-12-28 | 2023-01-06 |
@@ -1409,7 +1410,7 @@
 | [Rise Above](https://open.spotify.com/track/30qiELbAZ83xKkj23MhdhH) | [Jones Meadow](https://open.spotify.com/artist/3MK71khOrqZwGpyfYzwKXR), [Nina Carr](https://open.spotify.com/artist/776UugG4CdQlYfsEUVCRqb) | [Rise Above](https://open.spotify.com/album/19EPuUvxNIptO3sEJRhJAm) | 3:19 | 2024-07-12 | 2024-09-14 |
 | [Rise Up](https://open.spotify.com/track/2sTe3y5xjQvVb9tDTVaI35) | [Thomas Jack](https://open.spotify.com/artist/6JmzdIDSQdeHg0pocIascm), [Jasmine Thompson](https://open.spotify.com/artist/2TL8gYTNgD6nXkyuUdDrMg) | [Rise Up](https://open.spotify.com/album/71OvAYyGpaspUbSFoKw1Tn) | 3:01 | 2020-05-22 | 2020-07-03 |
 | [Riverwards Stream](https://open.spotify.com/track/4HunXDbm6cFDmsH3pFOg7h) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Polynesia EP](https://open.spotify.com/album/0sieH424WlEgU2u6Z7YyfS) | 3:07 | 2020-03-16 | 2022-01-14 |
-| [RnR \(UN Chamber Music Society arrangement\) \- Remix](https://open.spotify.com/track/0rkKla01DvtHeJSdSbqqjP) | [UN Chamber Music Society](https://open.spotify.com/artist/0XQ5BQl5Flub2d1xLAPj41), [Brenda Vongova](https://open.spotify.com/artist/4rLrQtQ3P20peYEv005X6r), [Sultan + Shepard](https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau) | [HARMONY](https://open.spotify.com/album/1A9nBNZ1kAiRCLPJc9Vtb4) | 5:03 | 2026-01-16 |  |
+| [RnR \(UN Chamber Music Society arrangement\) \- Remix](https://open.spotify.com/track/0rkKla01DvtHeJSdSbqqjP) | [UN Chamber Music Society](https://open.spotify.com/artist/0XQ5BQl5Flub2d1xLAPj41), [Brenda Vongova](https://open.spotify.com/artist/4rLrQtQ3P20peYEv005X6r), [Sultan + Shepard](https://open.spotify.com/artist/14Tg9FvbNismPR1PJHxRau) | [HARMONY](https://open.spotify.com/album/1A9nBNZ1kAiRCLPJc9Vtb4) | 5:03 | 2026-01-16 | 2026-12-12 |
 | [Road](https://open.spotify.com/track/6kckNpuM5oXZrObLExRg6d) | [Lane 8](https://open.spotify.com/artist/27gtK7m9vYwCyJ04zz0kIb), [Arctic Lake](https://open.spotify.com/artist/0IEPb9ily3E5IAYMSkwtQ6) | [Brightest Lights](https://open.spotify.com/album/6EdbqQvOCialJuOjEEUlsL) | 3:58 | 2020-02-29\* | 2022-09-24 |
 | [Roadkill \- EDX Radio Mix](https://open.spotify.com/track/74DCZkyPij6E5MDF8oTMen) | [EDX](https://open.spotify.com/artist/7GMot9WvBYqhhJz92vhBp6) | [Roadkill \(EDX's Ibiza Sunrise Remix\)](https://open.spotify.com/album/13XCSbkgM0VwWINERGIYVA) | 3:25 | 2020-05-22 | 2020-07-03 |
 | [Rock Paper Scissors](https://open.spotify.com/track/4ODbtbeIRdD7GCoaAAHaO8) | [Prince Fox](https://open.spotify.com/artist/1nf5yEVCfMbqm1OCYpntBT) | [Rock Paper Scissors](https://open.spotify.com/album/6G0i9lrEKq51xClK0jbaJk) | 3:06 | 2020-03-17 | 2022-04-19 |

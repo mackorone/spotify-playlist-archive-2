@@ -5475,6 +5475,24 @@
     },
     {
       "album": {
+        "name": "HALF LIFE",
+        "url": "https://open.spotify.com/album/4r5UVg8Xc6hYK83Z1LIFgu"
+      },
+      "artists": [
+        {
+          "name": "Flamingo",
+          "url": "https://open.spotify.com/artist/7CpInRAQmB9pkakN7sorYL"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184736,
+      "name": "Freedom",
+      "url": "https://open.spotify.com/track/6rXdisANh6iC5PLszIASBp"
+    },
+    {
+      "album": {
         "name": "FRESCO & SOLEADO",
         "url": "https://open.spotify.com/album/0Mx2NkaeSpuF9HCsocNagz"
       },
@@ -9288,6 +9306,24 @@
       "duration_ms": 182319,
       "name": "Mama im back again",
       "url": "https://open.spotify.com/track/35c0JZOp0565wa2265Boqk"
+    },
+    {
+      "album": {
+        "name": "Man's Hat",
+        "url": "https://open.spotify.com/album/6Kh2ermICrggi0VSm9mFQw"
+      },
+      "artists": [
+        {
+          "name": "Novoid",
+          "url": "https://open.spotify.com/artist/2UhsJCAlmZWoyULDHYCfXz"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197629,
+      "name": "Man's Hat",
+      "url": "https://open.spotify.com/track/0ttIHSFLbOaKWhOB3Pt7DG"
     },
     {
       "album": {

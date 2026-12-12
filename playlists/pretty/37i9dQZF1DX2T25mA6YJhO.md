@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 
 > Súbete a la nueva ola del rock español\. Foto: Interferencias.
 
-[Spotify](https://open.spotify.com/user/spotify) - 37,036 likes - 100 songs - 5 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 37,069 likes - 100 songs - 5 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2T25mA6YJhO.md) - [plain]
 | 2 | [Si Antes Te Hubiera Conocido](https://open.spotify.com/track/4Cm7RD603oQOB9vPZm92xx) | [Anabel Lee](https://open.spotify.com/artist/5RUY9JzWtxRY6oRqH3xTIW) | [Si Antes Te Hubiera Conocido](https://open.spotify.com/album/0ysQ9rMzgChnl3Qn2Ofmbu) | 3:15 |
 | 3 | [Tonto](https://open.spotify.com/track/5vXJemrliIRxcRw6iKfMEs) | [Parquesvr](https://open.spotify.com/artist/1PpnPBZxWGm65wR6oS5Phy) | [Tonto](https://open.spotify.com/album/639kL76DOwt3RFTK4nFAss) | 3:16 |
 | 4 | [Walking](https://open.spotify.com/track/3t7Mv4p7c4S7gXFxFJa7lp) | [Amygdala](https://open.spotify.com/artist/7BGTl5Swxc7pcXnSgqzSSM) | [Walking](https://open.spotify.com/album/7iXDXvjMc3IXvQhMnLVU0N) | 3:38 |
-| 5 | [Eso que te Vuela la Cabeza](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
+| 5 | [Eso que te Vuela la Cabeza \- Versión Extendida](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(Versión Extendida\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
 | 6 | [Volvió la luz](https://open.spotify.com/track/3Jxhx8vnQ3PbCS73A5CBmx) | [Sanguijuelas del Guadiana](https://open.spotify.com/artist/1myJQ6hUJMP6cfvwSdjw01) | [Volvió la luz](https://open.spotify.com/album/30Rzf5Lf0UMLgK4UnNO3Pb) | 3:30 |
 | 7 | [No te necesito para ser feliz](https://open.spotify.com/track/3X2sHFaJlakwX31ngq88d6) | [La Maravillosa Orquesta del Alcohol](https://open.spotify.com/artist/1vBn5Puz4mdZopZEHq1QDq), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [No te necesito para ser feliz](https://open.spotify.com/album/2bXPANmjU7Hkse3hz5Csap) | 3:52 |
 | 8 | [Un beso y una flor](https://open.spotify.com/track/5W31WXmdZiFUzKcBmspJdG) | [Niños](https://open.spotify.com/artist/5yJc14614Bzi1g5WLSNO3U) | [Un beso y una flor](https://open.spotify.com/album/4Qu1tWIqp9wzL18E5xfiRx) | 2:50 |

@@ -4,7 +4,7 @@
 
 > 🎧 Focus Pop Study Grooves 🧠\. Unlock peak focus &amp; mental clarity with Chill Pop\. Perfect for ADHD, studying, exams &amp; deep work, providing sustained concentration\. Feat\. Miley, Olivia Rodrigo, beabadoobee &amp; rising indie pop\. Updated weekly\. Follow for a steady stream of focus\-boosting tunes
 
-439 songs - 1 day 0 hr 10 min
+441 songs - 1 day 0 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -116,6 +116,7 @@
 | [Electric Feel](https://open.spotify.com/track/4VB66fjenkvNRSAEKs5uLi) | [Holiday87](https://open.spotify.com/artist/6J1tQCbBjDrdDqBYptHqX3), [The Knocks](https://open.spotify.com/artist/2x7EATekOPhFGRx3syMGEC) | [Electric Feel](https://open.spotify.com/album/4OQYt1SWEwXmdSSuU20QGe) | 2:56 | 2026-04-02 | 2026-07-11 |
 | [Elevation](https://open.spotify.com/track/5uwE7RLzB2mbSE3z5GDEA9) | [Saib](https://open.spotify.com/artist/6N4HlHINMvoTyAL0yhBUCk), [Atlantic Chill](https://open.spotify.com/artist/0IgHIEE4S1p89l6xs28SlP) | [Elevation](https://open.spotify.com/album/5b0CljUZdKO42HODyZeWhE) | 3:57 | 2021-12-06 | 2023-08-16 |
 | [End Of Your Love](https://open.spotify.com/track/5pXwBJIXdskly7dogEQUKw) | [Cassandra Coleman](https://open.spotify.com/artist/1O6GvgnaHzgcFlCX6RlhYV) | [End Of Your Love](https://open.spotify.com/album/0boQbM2Y1UuPVNyhDTRvjD) | 4:10 | 2026-09-18 |  |
+| [End Of Your Love \- live at the lake](https://open.spotify.com/track/2HnUyxxIjUy2Sm3q9fVTKv) | [Cassandra Coleman](https://open.spotify.com/artist/1O6GvgnaHzgcFlCX6RlhYV) | [End Of Your Love \(live at the lake\)](https://open.spotify.com/album/4zjZrP1hKAEb0MlGZ5wjHw) | 4:23 | 2026-12-11 |  |
 | [Enough Is Enough](https://open.spotify.com/track/3BHFResGQiUvbYToUdaDQz) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60) | [AUSTIN](https://open.spotify.com/album/6r1lh7fHMB499vGKtIyJLy) | 2:45 | 2023-08-15 | 2023-08-29 |
 | [epiphany](https://open.spotify.com/track/08fa9LFcFBTcilB3iq2e2A) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [folklore](https://open.spotify.com/album/2fenSS68JI1h4Fo296JfGr) | 4:49 | 2023-08-28 | 2024-12-14 |
 | [Eraser](https://open.spotify.com/track/1JNVs1DgzDKcL83wiXjQMv) | [Ricky Montgomery](https://open.spotify.com/artist/0ZUvK7zGdXLd78mQr3t1Tw) | [Eraser](https://open.spotify.com/album/38zJIoiflwVxYFpQX1II64) | 3:03 | 2023-08-15 | 2024-06-15 |
@@ -394,6 +395,7 @@
 | [The Present Moment](https://open.spotify.com/track/1H8Z4zRME4JMr0YOId9Wrg) | [WILLOW](https://open.spotify.com/artist/3rWZHrfrsPBxVy692yAIxF) | [The Thread](https://open.spotify.com/album/6x9IdAz7Br6NnlK7BBJubL) | 3:45 | 2026-07-24 |  |
 | [The scientist](https://open.spotify.com/track/45G5DwgpBq8Sr6o1dFuO2I) | [Bea](https://open.spotify.com/artist/6Jl6Xw5FnzQqmKNodwbKym) | [The scientist](https://open.spotify.com/album/6sZtwWiBa5s3c4ypElSEkN) | 4:27 | 2025-01-31 |  |
 | [The Scientist \- Spotify Singles](https://open.spotify.com/track/3yDvl8B6st6XZ67gL9nLNK) | [Rachel Chinouriri](https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP) | [Spotify Singles](https://open.spotify.com/album/0G9aTAmGvg1q1ZWELfLwSQ) | 4:46 | 2024-06-28 | 2024-10-12 |
+| [The Skies Cried For You \- Live In New York](https://open.spotify.com/track/1C6UJTSEZZJSzg77mLP4jt) | [Aaryan Shah](https://open.spotify.com/artist/4RzbexUO843fc5SLqKEQCr) | [Intro \(Live In Sydney\)](https://open.spotify.com/album/1MkseBN7ZlJAWLPrXhAOcN) | 2:09 | 2026-12-11 |  |
 | [There It Goes](https://open.spotify.com/track/7cqlE9HPKAPpszcj5qlsqc) | [Maisie Peters](https://open.spotify.com/artist/2RVvqRBon9NgaGXKfywDSs) | [The Good Witch](https://open.spotify.com/album/7HCjmINu53BcKbTetdgERo) | 3:45 | 2023-09-15 | 2023-09-30 |
 | [There It Goes \- Acoustic](https://open.spotify.com/track/0mRM8KuaZ62AKyNS00MRBn) | [Maisie Peters](https://open.spotify.com/artist/2RVvqRBon9NgaGXKfywDSs) | [There It Goes \(Acoustic\)](https://open.spotify.com/album/3seUdV947SymGb26zyRt3k) | 3:37 | 2023-09-29 | 2024-01-11 |
 | [Things That Fall](https://open.spotify.com/track/44gcQBCYmUk2c3LU37SYHM) | [Lily Williams](https://open.spotify.com/artist/1f2q4venkA2pATVTmWhS6Z) | [Things That Fall](https://open.spotify.com/album/0wvEMYuE2QyCP2oWPiRsEf) | 2:55 | 2023-09-01 | 2024-06-15 |

@@ -4695,6 +4695,24 @@
     },
     {
       "album": {
+        "name": "Ara\u00f1ado",
+        "url": "https://open.spotify.com/album/13SEnWmNZXwTUySrkkh2XO"
+      },
+      "artists": [
+        {
+          "name": "Yesan \u96ea\u5c71",
+          "url": "https://open.spotify.com/artist/6pJPxDgaE0H343SrASnY9J"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211105,
+      "name": "Carne, hueso & metal",
+      "url": "https://open.spotify.com/track/2DKc14tplEJfwrcjy12Kpm"
+    },
+    {
+      "album": {
         "name": "Carta de Despedida",
         "url": "https://open.spotify.com/album/1BQAi9dnZNj2102wIIcDzd"
       },

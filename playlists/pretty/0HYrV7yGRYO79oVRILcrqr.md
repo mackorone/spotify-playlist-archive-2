@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,073 likes - 152 songs - 9 hr 47 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,074 likes - 154 songs - 9 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -160,5 +160,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 150 | [No Goodbye](https://open.spotify.com/track/0GOXnhlpakSI2VzKA2ePdb) | [Eonian](https://open.spotify.com/artist/61g2RsnmL6tG7piljTiZqi) | [No Goodbye](https://open.spotify.com/album/0jchbpYLL0fEZmWdyrUtR9) | 4:07 |
 | 151 | [La Cruz De Los Malditos](https://open.spotify.com/track/3CtWVeZMgOS4tY32IklAo9) | [Demonios Del Cielo](https://open.spotify.com/artist/3b2hIDjJn9MhCussAdvBkm) | [La Cruz De Los Malditos](https://open.spotify.com/album/3dzbcffoR6js7Ka1F4YCCK) | 5:44 |
 | 152 | [Disso Eu Tenho Certeza](https://open.spotify.com/track/3auO8dXT7kfBZd6HD4RiVF) | [Old Crow](https://open.spotify.com/artist/1pRtZmdNN5EkXAn1bVDRrI) | [Disso Eu Tenho Certeza](https://open.spotify.com/album/67W4r3croWQaoAy9DI42R7) | 3:13 |
+| 153 | [Man's Hat](https://open.spotify.com/track/0ttIHSFLbOaKWhOB3Pt7DG) | [Novoid](https://open.spotify.com/artist/2UhsJCAlmZWoyULDHYCfXz) | [Man's Hat](https://open.spotify.com/album/6Kh2ermICrggi0VSm9mFQw) | 3:17 |
+| 154 | [Freedom](https://open.spotify.com/track/6rXdisANh6iC5PLszIASBp) | [Flamingo](https://open.spotify.com/artist/7CpInRAQmB9pkakN7sorYL) | [HALF LIFE](https://open.spotify.com/album/4r5UVg8Xc6hYK83Z1LIFgu) | 3:04 |
 
-Snapshot ID: `AAANuY7Cm0+FMgHOY52yl4TEJft0Oiyo`
+Snapshot ID: `AAANu3uh2Sh/tCv21jXpkCRSSY23wYdd`

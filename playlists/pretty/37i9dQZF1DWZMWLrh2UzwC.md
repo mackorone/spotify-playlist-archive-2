@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Hael Husaini, Justice, Djo, Marsha Milan, JIHYO, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,466 likes - 81 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,477 likes - 81 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 | 29 | [gift store](https://open.spotify.com/track/3Wz1q55ELvkQGdPJuQoveI) | [teem](https://open.spotify.com/artist/0unwNwqhc1Mvt46XAUbukd), [lovlaine](https://open.spotify.com/artist/4vQImXwkGScLSMJGLdFaXx) | [gift store](https://open.spotify.com/album/4LCxxfZWaVRSjGFlD7jeJt) | 3:09 |
 | 30 | [moon & me](https://open.spotify.com/track/1QpNtlVSttPp3MjmZTRh3N) | [DAINASAURS](https://open.spotify.com/artist/0zahECcaw4ZSw8flJ0CTmk) | [moon & me](https://open.spotify.com/album/69Bu4ukcWwGkJFoldOzrk7) | 2:35 |
 | 31 | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3), [Lara Raj](https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:33 |
-| 32 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 32 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 33 | [Tamil Andavaney](https://open.spotify.com/track/7buc8cCFO04gOPfpaRHhOY) | [Santesh](https://open.spotify.com/artist/7DWSfLX0stZ7Fm4JssbiN6) | [Tamil Andavaney](https://open.spotify.com/album/5y0PY3OAEbwx8Z9r7FrWmv) | 5:06 |
 | 34 | [BODY](https://open.spotify.com/track/2j4Eld7C1gx49g8pafLXzE) | [MunKit](https://open.spotify.com/artist/191uFgI51EP6ohE3tzgLjA), [wern](https://open.spotify.com/artist/35fiFrWT23K6XM4l1i1sJ4) | [BODY](https://open.spotify.com/album/3MKn34PP0rRWk3ryfru3hv) | 3:31 |
 | 35 | [Tiada Jawapan](https://open.spotify.com/track/6bJqLDuCnTOwiWa6mh2kKf) | [Fairuz Syazwan](https://open.spotify.com/artist/10FOQY6tUzPRMaO2Z5ZtzA) | [Tiada Jawapan](https://open.spotify.com/album/6tHkkB59TXWO7KNer4wEvx) | 3:33 |

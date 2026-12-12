@@ -1,6 +1,6 @@
 {
   "description": "sad songs 4 sad days.",
-  "num_followers": 1610388,
+  "num_followers": 1610157,
   "original_name": "canciones tristes que me recuerdan a ti",
   "owner": {
     "name": "Spotify",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-11-18 23:35:18",
       "album": {
-        "name": "El Triste",
-        "url": "https://open.spotify.com/album/6ZvocIvlt006fUlDF1d7Nq"
-      },
-      "artists": [
-        {
-          "name": "Kevin Kaarl",
-          "url": "https://open.spotify.com/artist/6OBGbSaBUvQtk9wpQfDbOE"
-        }
-      ],
-      "duration_ms": 285226,
-      "name": "El Triste",
-      "url": "https://open.spotify.com/track/0u7u1vVxQHagcqOK1lANhL"
-    },
-    {
-      "added_at": "2026-11-18 23:35:18",
-      "album": {
         "name": "DAISY",
         "url": "https://open.spotify.com/album/0o1RGF3A02UN1aVAX1SLuQ"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 206184,
       "name": "(ecco)",
       "url": "https://open.spotify.com/track/6MNpKQBu98xOz5LpPQjyrU"
+    },
+    {
+      "added_at": "2026-11-18 23:35:18",
+      "album": {
+        "name": "El Triste",
+        "url": "https://open.spotify.com/album/6ZvocIvlt006fUlDF1d7Nq"
+      },
+      "artists": [
+        {
+          "name": "Kevin Kaarl",
+          "url": "https://open.spotify.com/artist/6OBGbSaBUvQtk9wpQfDbOE"
+        }
+      ],
+      "duration_ms": 285226,
+      "name": "El Triste",
+      "url": "https://open.spotify.com/track/0u7u1vVxQHagcqOK1lANhL"
     },
     {
       "added_at": "2026-11-18 23:35:18",
@@ -791,22 +791,6 @@
     {
       "added_at": "2026-11-18 23:35:18",
       "album": {
-        "name": "mi momento",
-        "url": "https://open.spotify.com/album/35AJvGtijtlB8DlJSeipjo"
-      },
-      "artists": [
-        {
-          "name": "c\u00e9ro",
-          "url": "https://open.spotify.com/artist/5AiFFE0KopBkOzEZeDbSaH"
-        }
-      ],
-      "duration_ms": 130212,
-      "name": "mi momento",
-      "url": "https://open.spotify.com/track/5P9a5jGMKjVU2rixgF5C3o"
-    },
-    {
-      "added_at": "2026-11-18 23:35:18",
-      "album": {
         "name": "Estemos Donde Estemos",
         "url": "https://open.spotify.com/album/4OwqjmfmyHgkGXFY88ef9C"
       },
@@ -819,6 +803,22 @@
       "duration_ms": 107320,
       "name": "50/50",
       "url": "https://open.spotify.com/track/464aJm0nr5hDzFEoYyqnNk"
+    },
+    {
+      "added_at": "2026-11-18 23:35:18",
+      "album": {
+        "name": "mi momento",
+        "url": "https://open.spotify.com/album/35AJvGtijtlB8DlJSeipjo"
+      },
+      "artists": [
+        {
+          "name": "c\u00e9ro",
+          "url": "https://open.spotify.com/artist/5AiFFE0KopBkOzEZeDbSaH"
+        }
+      ],
+      "duration_ms": 130212,
+      "name": "mi momento",
+      "url": "https://open.spotify.com/track/5P9a5jGMKjVU2rixgF5C3o"
     },
     {
       "added_at": "2026-11-18 23:35:18",

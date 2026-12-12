@@ -4,7 +4,7 @@
 
 > Hottest bars coming live from the 233\.  Cover: Yaw Tog
 
-1,084 songs - 2 day 6 hr 3 min
+1,085 songs - 2 day 6 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -381,7 +381,7 @@
 | [From Far](https://open.spotify.com/track/203RUz4pnlsKiefaRFPnyy) | [Alorman](https://open.spotify.com/artist/3OelS3yY60GFusvCkaFJv8), [Global boga](https://open.spotify.com/artist/3BRuJOY9IHkCagNPOjEvVV) | [From Far](https://open.spotify.com/album/2Ah3LuqCLuFZzBVrY60wGr) | 2:22 | 2026-08-28 | 2026-09-04 |
 | [From Osu](https://open.spotify.com/track/6V6uaUFRJD73rWx5bjujan) | [Gasmilla](https://open.spotify.com/artist/1Wtzdgd5YfWe0WWm9WN3l3) | [From Osu](https://open.spotify.com/album/1qEx9aEwX3lrz0EX3Oro8z) | 3:24 | 2023-02-10 | 2023-03-03 |
 | [Frontline](https://open.spotify.com/track/2z4BvfN4Ce4kwnAFLvq9EV) | [Black Sherif](https://open.spotify.com/artist/2LiqbH7OhqP0yuaG8VL1wJ) | [SUN SHERIF](https://open.spotify.com/album/4P9orjsOtA6EMnQHomKhpY) | 2:56 | 2026-09-04 |  |
-| [Fry](https://open.spotify.com/track/6g6b2UdxPOMimrxFQf4aud) | [Juuski](https://open.spotify.com/artist/6FBbugu1ZgroICvzCHcQC1), [Kwelit](https://open.spotify.com/artist/3H0hY5Y8gwHixRK5QoQ0wZ) | [Fry](https://open.spotify.com/album/0K3xR0oBbF52WTPueruIlh) | 2:05 | 2026-12-11 |  |
+| [Fry](https://open.spotify.com/track/6g6b2UdxPOMimrxFQf4aud) | [Juuski](https://open.spotify.com/artist/6FBbugu1ZgroICvzCHcQC1), [Kwelit](https://open.spotify.com/artist/3H0hY5Y8gwHixRK5QoQ0wZ) | [Fry](https://open.spotify.com/album/0K3xR0oBbF52WTPueruIlh) | 2:10 | 2026-12-11 |  |
 | [G\-Story](https://open.spotify.com/track/1hpWizyPRVLB0TkuGY8DD8) | [Kofi Mole](https://open.spotify.com/artist/7zB3I7PBh39rcwg2haB5Ac), [Fameye](https://open.spotify.com/artist/3qzyWumjTf8agsBgNTkx7L) | [G\-Story](https://open.spotify.com/album/15Q01N2ssH6U5cMABEOquf) | 2:50 | 2023-07-14 | 2023-09-29 |
 | [Gabba](https://open.spotify.com/track/3NRelBByiCm3PkDyyzKuvo) | [Braabenk](https://open.spotify.com/artist/0TUUFSxsiNUDliSybMOI7I), [Kweku Smoke](https://open.spotify.com/artist/7AP5AMBQvTzTBB7IUSVLzO) | [Gabba](https://open.spotify.com/album/6UpnvQ4Qbj2OtHbeuE2Wh7) | 2:55 | 2023-08-24 | 2023-09-29 |
 | [Gaga](https://open.spotify.com/track/3QPqrEOt48V8NHDt7rJkRp) | [Kwaku DMC](https://open.spotify.com/artist/4gP93834jVbocef9R42gQz) | [PITJ](https://open.spotify.com/album/2YLTD3ctvprBZqF3nBspik) | 3:41 | 2023-08-10 | 2023-09-29 |
@@ -1032,6 +1032,7 @@
 | [Who Say](https://open.spotify.com/track/6AKrORRZr4zljkdZiZx8gn) | [E.L](https://open.spotify.com/artist/3mUnqlNBdoohi6s287lxel) | [The Teacher](https://open.spotify.com/album/1dknPUgY31fr6w71ZFSWiY) | 3:12 | 2023-09-09 | 2024-04-19 |
 | [Who Send You](https://open.spotify.com/track/0eiLbJ7utDTWd4XF3LCXWd) | [Shatta Wale](https://open.spotify.com/artist/42q0rYXtR561ypg1Fcw1PI) | [Who Send You](https://open.spotify.com/album/0lNgfoTc05m7JkI2PLotJj) | 2:25 | 2025-11-28 | 2026-03-20 |
 | [Wicked](https://open.spotify.com/track/5Gf30Ezykm4MhgzvaPL2Ei) | [Juls](https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic), [kadiata](https://open.spotify.com/artist/3fRPt5kKn2lETY48z6kigv), [Knucks](https://open.spotify.com/artist/6W4vm8P3JFQboO4cvHeqaa), [Sam Wise](https://open.spotify.com/artist/4CCjWYtowoZyWAl03Iih5P) | [Wicked](https://open.spotify.com/album/2EXy6Vv8aigcAIt9Tmy04V) | 3:09 | 2025-03-06 | 2025-03-14 |
+| [Wiggle](https://open.spotify.com/track/0kjtuRe35hZCDcjGXDQltE) | [Kwesi Arthur](https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY), [O'Kenneth](https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM), [reggie](https://open.spotify.com/artist/08gM7TMuG3DTBmWUuH0w8T), [Jay Bahd](https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw), [City Boy](https://open.spotify.com/artist/2ppps0iwSdww4cfepGnscr), [Dusha Billions](https://open.spotify.com/artist/0Dm3HTnQcnf1Vs9cFi2Uxl) | [DND](https://open.spotify.com/album/2iMUowFEppf5GFOMUMwpgz) | 5:36 | 2026-12-11 |  |
 | [Win](https://open.spotify.com/track/3Zcdo6A7uBR6FVecNON4SB) | [Kofi Mole](https://open.spotify.com/artist/7zB3I7PBh39rcwg2haB5Ac), [Kwesi Arthur](https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY) | [Win](https://open.spotify.com/album/6ovQUMpjUj1ZzLaCU2PVLB) | 2:37 | 2023-02-23 | 2023-04-15 |
 | [Win](https://open.spotify.com/track/6MXFJ3e7WUvuUsFgpSXvCY) | [Kwaw Kese](https://open.spotify.com/artist/5orboL2SUTJGDKfMVgCCBt), [Sarkodie](https://open.spotify.com/artist/01DTVE3KmoPogPZaOvMqO8) | [Win](https://open.spotify.com/album/2od5gvTOvH1SR7en3ns93x) | 4:12 | 2022-06-24 | 2023-09-29 |
 | [Wings](https://open.spotify.com/track/4OLg97i6GF3qN6RbjsA2vi) | [AratheJay](https://open.spotify.com/artist/2d8z61cS6XfaDDv5tbDOWN) | [Wings](https://open.spotify.com/album/0BGYDElNNZBTxdp2FZflOF) | 2:40 | 2026-10-23 |  |

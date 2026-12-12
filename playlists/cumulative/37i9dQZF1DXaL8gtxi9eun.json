@@ -9857,6 +9857,28 @@
     },
     {
       "album": {
+        "name": "\u0642\u0644\u0628\u064a \u0642\u0644\u0628\u064a \u0642\u0644\u0628\u064a",
+        "url": "https://open.spotify.com/album/2WaTRdm1JyNQmXIYhQr4kE"
+      },
+      "artists": [
+        {
+          "name": "Mohamed Ramadan",
+          "url": "https://open.spotify.com/artist/4CflzQprp6nZxKiv0t78tH"
+        },
+        {
+          "name": "Amr Mostafa",
+          "url": "https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219375,
+      "name": "\u0642\u0644\u0628\u064a \u0642\u0644\u0628\u064a \u0642\u0644\u0628\u064a",
+      "url": "https://open.spotify.com/track/5P2ejuN6F3Y4ReO7vBJtjg"
+    },
+    {
+      "album": {
         "name": "\u0625\u0628\u0646 \u0627\u0644\u0646\u0627\u0633",
         "url": "https://open.spotify.com/album/4DBBNMMZW2Ogo66XYA6qBM"
       },

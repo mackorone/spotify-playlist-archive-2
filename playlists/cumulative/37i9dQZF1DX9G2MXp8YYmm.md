@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: Irmak Arıcı
 
-834 songs - 1 day 18 hr 35 min
+835 songs - 1 day 18 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -162,6 +162,7 @@
 | [Bir](https://open.spotify.com/track/5n5UzQrxMYAbbnz5kDO9fp) | [Murat Dalkılıç](https://open.spotify.com/artist/6dDaXbE1caD65TONToYXYx), [Afra](https://open.spotify.com/artist/4TofTRvEUQsznrSPnYnHx9), [Can Atayılmaz](https://open.spotify.com/artist/1qkPyuqp2GFBWcRK1HT4rp) | [Bir](https://open.spotify.com/album/7IoECfCapBFFhbtfRYz4Ub) | 3:14 | 2026-05-22 | 2026-07-04 |
 | [Bir Başıma](https://open.spotify.com/track/591vD59s3EeTxLFH9K5OWk) | [Gökhan Türkmen](https://open.spotify.com/artist/4uGB0nZ5d1iCXS3sHR3pzm) | [Bir Başıma](https://open.spotify.com/album/3eW6cRPWUdzifoxcHAar8g) | 6:13 | 2025-11-20 | 2026-04-23 |
 | [Bir Dakika Dur](https://open.spotify.com/track/0IvwU5QR2fM3lXlVPuzM1r) | [Sinan Akçıl](https://open.spotify.com/artist/31czVneIywpUwJTNOVviJx), [Sevgim Yılmaz](https://open.spotify.com/artist/1oh1jFXcJYVg7g1E2Yb3PO), [Büken](https://open.spotify.com/artist/5xvFmfo6COwVZoN8GHaBLs) | [Bir Dakika Dur](https://open.spotify.com/album/2FuYCiAeXZTTVTSGpZdOol) | 2:40 | 2026-10-06 | 2026-12-01 |
+| [Bir Derdi Var](https://open.spotify.com/track/7qrhagyPGPoJLkXgibUfP3) | [VIBE](https://open.spotify.com/artist/4eZlWM5DfDqRqKWYl0AHrL) | [Bir Derdi Var](https://open.spotify.com/album/5kbapXRrIIY7JCuXJU58uO) | 2:57 | 2026-12-08 |  |
 | [Bir Ev Vardı](https://open.spotify.com/track/0FH7zgmFuF8hgndYl0Jb8l) | [Çağan Şengül](https://open.spotify.com/artist/3W0gwNZqdtkleuMYlKElaw) | [Bir Ev Vardı](https://open.spotify.com/album/2ujewzFJr8bycfOSvSSoqh) | 2:39 | 2026-03-05 | 2026-03-13 |
 | [Bir Gün Gideceğim Buradan](https://open.spotify.com/track/6xkSI48AJlIRQwffd0and4) | [Demet Sağıroğlu](https://open.spotify.com/artist/1JezmRKWjau6fQtfotfhZY), [Cem Adrian](https://open.spotify.com/artist/2AWUCT9xtcvkjpFq1ZgpPj) | [Bir Gün Gideceğim Buradan](https://open.spotify.com/album/2xtEDraGpjQwsGv6rqGSwX) | 5:12 | 2026-01-01 | 2026-02-03 |
 | [Bir Gün Ol Yerimde](https://open.spotify.com/track/4NYYwPTLIgoyPNG2iu3OrG) | [Doğu Swag](https://open.spotify.com/artist/0uHvlWnhRpaomF4e9IZHLy), [Aleyna Tilki](https://open.spotify.com/artist/4ckLjJztj53Ifid7WHweBn) | [Bir Gün Ol Yerimde](https://open.spotify.com/album/2GnkPSkkWAE1tmdHwSLa0b) | 2:49 | 2024-06-27 | 2025-07-18 |
@@ -810,7 +811,7 @@
 | [Çukur](https://open.spotify.com/track/4kgGyOa4xEpUl2sJIYDWXY) | [Eftalya Yağcı](https://open.spotify.com/artist/27JkefjyyNpoRTWGDIt6Tc), [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D) | [Çukur](https://open.spotify.com/album/6OupKBvHaKBYZQ9URTUxZR) | 3:24 | 2026-01-29 | 2026-02-13 |
 | [Çık Artık Aklımdan](https://open.spotify.com/track/5Q9eu9rQJd9tOGszZqqsQf) | [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Çık Artık Aklımdan](https://open.spotify.com/album/1L3Ug4NGRpZyRvDoxXDPrt) | 3:44 | 2025-06-26 | 2026-07-03 |
 | [Çıkmaz Bir Sokakta](https://open.spotify.com/track/4SJjMPowhsrYSWgxM61yxm) | [Semicenk](https://open.spotify.com/artist/1CcZoULzFHa8Uhwo6OlQcp), [Büken](https://open.spotify.com/artist/5xvFmfo6COwVZoN8GHaBLs) | [Çıkmaz Bir Sokakta](https://open.spotify.com/album/7GlV9sM06u3Of5RROelFtC) | 2:42 | 2025-10-23 |  |
-| [Çıktı Yangınlar](https://open.spotify.com/track/4kjQ47cziTQ17YIA62KcgX) | [Ayse Hatun Onal](https://open.spotify.com/artist/25yeRs08qswXKKtq0HYTMS), [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg), [Ozan Bayraşa](https://open.spotify.com/artist/7uvZiKlqJAqWz1ldB1iZ1X) | [Çıktı Yangınlar](https://open.spotify.com/album/25KF6IYYRYUGbPBcIOKCY8) | 2:49 | 2026-08-06 |  |
+| [Çıktı Yangınlar](https://open.spotify.com/track/4kjQ47cziTQ17YIA62KcgX) | [Ayse Hatun Onal](https://open.spotify.com/artist/25yeRs08qswXKKtq0HYTMS), [Mert Çodur](https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg), [Ozan Bayraşa](https://open.spotify.com/artist/7uvZiKlqJAqWz1ldB1iZ1X) | [Çıktı Yangınlar](https://open.spotify.com/album/25KF6IYYRYUGbPBcIOKCY8) | 2:49 | 2026-08-06 | 2026-12-12 |
 | [Çırılçıplak](https://open.spotify.com/track/2SAuyc1fKX1w0u7UGs5CVl) | [Mert Demir](https://open.spotify.com/artist/1Zj4GtouAnxHq4qw7ooLfm) | [Çırılçıplak](https://open.spotify.com/album/22ORu1C2k0x0e6nuzoS6y9) | 3:50 | 2025-12-18 | 2026-02-21 |
 | [Öleceğim Bir Gün](https://open.spotify.com/track/4S20IbATKFmRYTCJW5d0nC) | [Sema Moritz](https://open.spotify.com/artist/5X7IM4oqPtd9PPnR62zz6t) | [Öleceğim Bir Gün](https://open.spotify.com/album/0DTxWPH3Le6Cz2A4xxcxT2) | 3:10 | 2026-03-03 | 2026-03-20 |
 | [Ölmem Ölemem](https://open.spotify.com/track/1mSZ4fTnzsufo1CSImKXqL) | [Melike Şahin](https://open.spotify.com/artist/16GyR4WfCnIT2XST4ZLl2B) | [Ölmem Ölemem](https://open.spotify.com/album/5ihLpjdr6kXkdb7GpbCjGB) | 3:44 | 2026-09-03 |  |

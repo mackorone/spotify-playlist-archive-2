@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9lAYMw7KoAO.md) - [plain]
 
 > The Hottest Christian and Gospel music across the African continent in 2026\.   Cover: <a href=https://open.spotify.com/artist/0Amnqd5gvxgxmuRx1cPzAO?si=fSDP\-KfUQWy8jfRXcf\-DaA>BisiManuel</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 355,068 likes - 50 songs - 6 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 355,226 likes - 50 songs - 6 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

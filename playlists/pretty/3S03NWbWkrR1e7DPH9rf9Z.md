@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3S03NWbWkrR1e7DPH9rf9Z.md) - [plain]
 
 > BIG ROOM NEVER DIES \- big room \- bigroom \- bigroom songs \- big room music \- festival music \- future rave songs \- big room dance \- party music \- mainstage songs \- mainstage music \- rave songs \- new edm \- edm songs
 
-[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 210,970 likes - 202 songs - 9 hr 34 min
+[Revealed Recordings](https://open.spotify.com/user/revealedrec) - 210,956 likes - 202 songs - 9 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -211,4 +211,4 @@ pretty - [cumulative](/playlists/cumulative/3S03NWbWkrR1e7DPH9rf9Z.md) - [plain]
 | 201 | [I Feel Whole](https://open.spotify.com/track/3JYeqQ9Gmruj26KRfp5PhH) | [Retrika](https://open.spotify.com/artist/6SLVPua1BJCUt85y4bug2Z), [Alvi](https://open.spotify.com/artist/5NiZEpj3XzblvgCLwxurbg) | [I Feel Whole](https://open.spotify.com/album/7zSt2XDCPGfvZyg4t7931W) | 2:34 |
 | 202 | [Beauty of Silence \- VIP Mix](https://open.spotify.com/track/3liSV859pCLM7WN1ZPqCOq) | [MR.BLACK](https://open.spotify.com/artist/7tGP2lCt2Xkoc3BCN13NWU), [Svenson & Gielen](https://open.spotify.com/artist/0u3QU5dRkT3Xeioo16EUtV), [Johan Gielen](https://open.spotify.com/artist/2eSSc4YqhlEw0e11E9oQhP) | [Beauty of Silence \(VIP Mix\)](https://open.spotify.com/album/74qJBuViaaymDTFxi0LfkH) | 3:15 |
 
-Snapshot ID: `AAAW0GIPBTVTpTA1/B4q0e6tVjXvdsb5`
+Snapshot ID: `AAAW0h0AbUQAtKbyKPPvvP0/bvZHdK3e`

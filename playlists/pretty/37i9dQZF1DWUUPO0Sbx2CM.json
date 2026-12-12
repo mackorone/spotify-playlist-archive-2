@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242495,
+  "num_followers": 242525,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -267,6 +267,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "GRACE!",
+        "url": "https://open.spotify.com/album/1sKNlt0ATgaUIlxfh9k5ND"
+      },
+      "artists": [
+        {
+          "name": "ZOE Music",
+          "url": "https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q"
+        }
+      ],
+      "duration_ms": 208845,
+      "name": "GRACE!",
+      "url": "https://open.spotify.com/track/1f89q0MxUcKom3ACcbSfFR"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "You Say",
         "url": "https://open.spotify.com/album/5VIlrqMHyurkTbLFzSWRlz"
       },
@@ -291,22 +307,6 @@
       "duration_ms": 162531,
       "name": "You Say",
       "url": "https://open.spotify.com/track/0pjEw5bZaLpDNyVq8QOoKa"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "GRACE!",
-        "url": "https://open.spotify.com/album/1sKNlt0ATgaUIlxfh9k5ND"
-      },
-      "artists": [
-        {
-          "name": "ZOE Music",
-          "url": "https://open.spotify.com/artist/468p12FvjFTfWvyxLbIL3q"
-        }
-      ],
-      "duration_ms": 208845,
-      "name": "GRACE!",
-      "url": "https://open.spotify.com/track/1f89q0MxUcKom3ACcbSfFR"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -723,26 +723,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "all i need is God",
-        "url": "https://open.spotify.com/album/3OKM1CeCwQY1aeqmLeuh0K"
-      },
-      "artists": [
-        {
-          "name": "BVSSL7ON",
-          "url": "https://open.spotify.com/artist/68eoJvGNNchU2mUZaE8f3X"
-        },
-        {
-          "name": "Dom Livez",
-          "url": "https://open.spotify.com/artist/1ON8OYB3qf2Yafnqt1ZStP"
-        }
-      ],
-      "duration_ms": 127877,
-      "name": "all i need is God",
-      "url": "https://open.spotify.com/track/0lEw9va6qgMmLazeGWnbFK"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Can't Stop Me Now (Gregatron Remix)",
         "url": "https://open.spotify.com/album/3K2wuCt4XibD9h49gkbKPn"
       },
@@ -759,6 +739,26 @@
       "duration_ms": 142588,
       "name": "Can't Stop Me Now - Gregatron Remix",
       "url": "https://open.spotify.com/track/3UMrk48HddibQGSFS9Q6T8"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "all i need is God",
+        "url": "https://open.spotify.com/album/3OKM1CeCwQY1aeqmLeuh0K"
+      },
+      "artists": [
+        {
+          "name": "BVSSL7ON",
+          "url": "https://open.spotify.com/artist/68eoJvGNNchU2mUZaE8f3X"
+        },
+        {
+          "name": "Dom Livez",
+          "url": "https://open.spotify.com/artist/1ON8OYB3qf2Yafnqt1ZStP"
+        }
+      ],
+      "duration_ms": 127877,
+      "name": "all i need is God",
+      "url": "https://open.spotify.com/track/0lEw9va6qgMmLazeGWnbFK"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1239,22 +1239,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Better Than My Life (Son Remix)",
-        "url": "https://open.spotify.com/album/6UUULf4mWFQUBkL1zx4HQC"
-      },
-      "artists": [
-        {
-          "name": "Sarah Juers",
-          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
-        }
-      ],
-      "duration_ms": 194388,
-      "name": "Better Than My Life - Son Remix",
-      "url": "https://open.spotify.com/track/2gVpnFafalanRH37ZttZSt"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "ELIJAH LEVEL EP",
         "url": "https://open.spotify.com/album/42HqbTzC7Rw2L05IBUnJPy"
       },
@@ -1271,6 +1255,22 @@
       "duration_ms": 175238,
       "name": "Elijah Level EDM",
       "url": "https://open.spotify.com/track/4ea0T3YrxaKA7q15n6JrCH"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Better Than My Life (Son Remix)",
+        "url": "https://open.spotify.com/album/6UUULf4mWFQUBkL1zx4HQC"
+      },
+      "artists": [
+        {
+          "name": "Sarah Juers",
+          "url": "https://open.spotify.com/artist/39mgk0y3gWDfKqHTAcc2LG"
+        }
+      ],
+      "duration_ms": 194388,
+      "name": "Better Than My Life - Son Remix",
+      "url": "https://open.spotify.com/track/2gVpnFafalanRH37ZttZSt"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1571,26 +1571,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Fall on Me (House Remix)",
-        "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
-      },
-      "artists": [
-        {
-          "name": "Terry Hunter",
-          "url": "https://open.spotify.com/artist/7BFWNTcqqibf1TP0hAHSdu"
-        },
-        {
-          "name": "Shekinah Glory Ministry",
-          "url": "https://open.spotify.com/artist/50DI0MpQBOtBO0PFtKVQRx"
-        }
-      ],
-      "duration_ms": 394371,
-      "name": "Fall on Me - House Remix",
-      "url": "https://open.spotify.com/track/1YIqGBIku5uVh8SsnpuaAW"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "GRACE OF GOD",
         "url": "https://open.spotify.com/album/49ckozfEQnoxWzqcYvZMKc"
       },
@@ -1611,6 +1591,26 @@
       "duration_ms": 164000,
       "name": "GRACE OF GOD - GOSPEL AMAPIANO",
       "url": "https://open.spotify.com/track/6wWkqH634OUM6Hm2bwDtli"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Fall on Me (House Remix)",
+        "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
+      },
+      "artists": [
+        {
+          "name": "Terry Hunter",
+          "url": "https://open.spotify.com/artist/7BFWNTcqqibf1TP0hAHSdu"
+        },
+        {
+          "name": "Shekinah Glory Ministry",
+          "url": "https://open.spotify.com/artist/50DI0MpQBOtBO0PFtKVQRx"
+        }
+      ],
+      "duration_ms": 394371,
+      "name": "Fall on Me - House Remix",
+      "url": "https://open.spotify.com/track/1YIqGBIku5uVh8SsnpuaAW"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1667,6 +1667,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Seen",
+        "url": "https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn"
+      },
+      "artists": [
+        {
+          "name": "WE ARE ONE",
+          "url": "https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd"
+        }
+      ],
+      "duration_ms": 216513,
+      "name": "Seen",
+      "url": "https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Medicine",
         "url": "https://open.spotify.com/album/1N1WyvdhOBKsKgqwPGBMRk"
       },
@@ -1683,22 +1699,6 @@
       "duration_ms": 178764,
       "name": "Medicine",
       "url": "https://open.spotify.com/track/55kS26xTTdBhQyMVbIlOHW"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Seen",
-        "url": "https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn"
-      },
-      "artists": [
-        {
-          "name": "WE ARE ONE",
-          "url": "https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd"
-        }
-      ],
-      "duration_ms": 216513,
-      "name": "Seen",
-      "url": "https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1751,26 +1751,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "S150",
-        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
-      },
-      "artists": [
-        {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
-        },
-        {
-          "name": "Lairos",
-          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
-        }
-      ],
-      "duration_ms": 194296,
-      "name": "Correr\u00e9 - Remix",
-      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Praise His Holy Name (House Remix)",
         "url": "https://open.spotify.com/album/0dDoWCItCHVkXts89g2QOf"
       },
@@ -1787,6 +1767,26 @@
       "duration_ms": 245118,
       "name": "Praise His Holy Name - House Remix",
       "url": "https://open.spotify.com/track/6jnlYWmuU2c3jvN0J0bIZV"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "S150",
+        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
+      },
+      "artists": [
+        {
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
+        },
+        {
+          "name": "Lairos",
+          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
+        }
+      ],
+      "duration_ms": 194296,
+      "name": "Correr\u00e9 - Remix",
+      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
     },
     {
       "added_at": "2026-11-27 05:01:54",

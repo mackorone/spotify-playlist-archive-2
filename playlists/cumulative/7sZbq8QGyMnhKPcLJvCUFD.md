@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,496 songs - 5 day 12 hr 15 min
+2,497 songs - 5 day 12 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2426,6 +2426,7 @@
 | [whole](https://open.spotify.com/track/06rm9eTLNGv1a8AgKszcAh) | [yanvince](https://open.spotify.com/artist/5WAjBWhp1RaOUP7TxxvfOl), [just alex](https://open.spotify.com/artist/5uSqBdEd1pGLkqnqdSEKVu) | [whole](https://open.spotify.com/album/3AB9SGBNNZqSYrcUdzU4oX) | 2:13 | 2023-12-13 | 2024-04-03 |
 | [Whole](https://open.spotify.com/track/2ubytmJITrNo19VZPrO7qI) | [yanvince](https://open.spotify.com/artist/5WAjBWhp1RaOUP7TxxvfOl), [just alex](https://open.spotify.com/artist/5uSqBdEd1pGLkqnqdSEKVu) | [Whole](https://open.spotify.com/album/2TkjYH81HwgvMA44rHG1p2) | 2:13 | 2026-11-22 |  |
 | [Whole \- Rob Gasser Remix](https://open.spotify.com/track/4CODK4QFKStHBlj8COyX22) | [Rob Gasser](https://open.spotify.com/artist/1WlxlG9IzXsq9MkneOPkxc) | [Whole \(Rob Gasser Remix\)](https://open.spotify.com/album/6JcmXhhWkK1OOc9oQZQLni) | 3:07 | 2026-11-22 |  |
+| [why couldn't you stay](https://open.spotify.com/track/44DzufMsKzqhcL0mXngBT7) | [vinter](https://open.spotify.com/artist/6t2jsqfuSymmmvx1cQfKGs) | [why couldn't you stay](https://open.spotify.com/album/62WHyeUxoyD7NzoU5loa0D) | 2:53 | 2026-12-11 |  |
 | [Why Do I?](https://open.spotify.com/track/0EB9I85mW2YnjfZmvT8CAc) | [Bri Tolani](https://open.spotify.com/artist/1n3vQMwMRpRdCo5zq8huw0), [Unknown Brain](https://open.spotify.com/artist/0okpgBQamDqOZazBeH0J3I) | [Why Do I?](https://open.spotify.com/album/79LE1lQRTZJwxlc9LFzLdH) | 3:43 | 2023-08-08 | 2023-12-14 |
 | [Why Do I?](https://open.spotify.com/track/1Gu59x6e4HxdKPbsQmad4p) | [Unknown Brain](https://open.spotify.com/artist/0okpgBQamDqOZazBeH0J3I), [Bri Tolani](https://open.spotify.com/artist/1n3vQMwMRpRdCo5zq8huw0) | [Why Do I?](https://open.spotify.com/album/1izaNybcqFIB7w3V5Gu3bG) | 3:43 | 2026-11-22 |  |
 | [Why So Serious](https://open.spotify.com/track/5DJlIx8QA0f8zVY4HxuyYt) | [Sync](https://open.spotify.com/artist/6h2Ljt4yaJzSN5IGJusE13), [Roby Fayer](https://open.spotify.com/artist/4jGepMIeeVxeLrikEinXMs), [Eytan Peled](https://open.spotify.com/artist/2l5HhbsV4oSidBDY8hrmoj) | [Why So Serious](https://open.spotify.com/album/2yrPY9ZmslJ8oz3n3DjAHZ) | 2:15 | 2024-08-29 |  |

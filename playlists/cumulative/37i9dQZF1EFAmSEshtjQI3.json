@@ -287,6 +287,24 @@
     },
     {
       "album": {
+        "name": "Otra Que Arde",
+        "url": "https://open.spotify.com/album/3BI8faWtulqixNf6JaGhGj"
+      },
+      "artists": [
+        {
+          "name": "Olivia Wald",
+          "url": "https://open.spotify.com/artist/2NprLCmdQotBBAaeXrjSU0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194400,
+      "name": "El Secreto Peor Guardado De la Humanidad",
+      "url": "https://open.spotify.com/track/4RRmpOpIudlt2z4dAffUGe"
+    },
+    {
+      "album": {
         "name": "\u00bfQu\u00e9 Significa El Amor?",
         "url": "https://open.spotify.com/album/1tRHRbIHP3vNA6M6h598xe"
       },

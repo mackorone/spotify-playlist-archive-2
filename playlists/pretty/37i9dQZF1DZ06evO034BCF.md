@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO034BCF.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,450 likes - 32 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,451 likes - 32 songs - 3 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,4 +41,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO034BCF.md) - [plain]
 | 31 | [Tritsch\-Tratsch\-Polka, Op\. 214 "Triqui Traqui" \- Arr\. by Paul Desenne](https://open.spotify.com/track/5Zn1qOBVyzL0DSD57sQ80G) | [Johann Strauss II](https://open.spotify.com/artist/5goS0v24Fc1ydjCKQRwtjM), [Simón Bolívar Symphony Orchestra of Venezuela](https://open.spotify.com/artist/5p6H6NoqsMesY9ZvMBg1tu), [Gustavo Dudamel](https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY) | [Tritsch\-Tratsch\-Polka, Op\. 214 "Triqui Traqui"](https://open.spotify.com/album/6bxVKiT5GkchJ8sb3xzRE6) | 4:34 |
 | 32 | [Symphony No\. 7 in D Minor, Op\. 70, B\. 141: III\. Scherzo\. Vivace](https://open.spotify.com/track/5SNUNIE3AsANf6wBF4gcmg) | [Antonín Dvořák](https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF), [Los Angeles Philharmonic](https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU), [Gustavo Dudamel](https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY) | [Dvořák: Symphonies Nos\. 7\-9](https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt) | 7:34 |
 
-Snapshot ID: `axiaAAAAAADwHYtBCMMmtESsRjEnB8g/`
+Snapshot ID: `axnrgAAAAAAc1yG0/w4CA2Z3HFaLBpQs`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Nust B
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,103 likes - 120 songs - 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,106 likes - 120 songs - 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -50885,6 +50885,24 @@
     },
     {
       "album": {
+        "name": "why couldn't you stay",
+        "url": "https://open.spotify.com/album/62WHyeUxoyD7NzoU5loa0D"
+      },
+      "artists": [
+        {
+          "name": "vinter",
+          "url": "https://open.spotify.com/artist/6t2jsqfuSymmmvx1cQfKGs"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173793,
+      "name": "why couldn't you stay",
+      "url": "https://open.spotify.com/track/44DzufMsKzqhcL0mXngBT7"
+    },
+    {
+      "album": {
         "name": "Why Do I?",
         "url": "https://open.spotify.com/album/79LE1lQRTZJwxlc9LFzLdH"
       },

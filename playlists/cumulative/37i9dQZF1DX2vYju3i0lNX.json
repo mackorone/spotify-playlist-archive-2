@@ -391,6 +391,24 @@
     },
     {
       "album": {
+        "name": "A Good Rhythm Going",
+        "url": "https://open.spotify.com/album/6XpTqfwlGbRytuknhSymUk"
+      },
+      "artists": [
+        {
+          "name": "The Sweetgreens",
+          "url": "https://open.spotify.com/artist/106pccUBSkmw5RR27vUT2N"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182626,
+      "name": "A Good Rhythm Going",
+      "url": "https://open.spotify.com/track/40z9SnnqKChDUpFNc3JEJA"
+    },
+    {
+      "album": {
         "name": "A guests of honor",
         "url": "https://open.spotify.com/album/6cXFmrlS5peHNNzYIcdaOm"
       },
@@ -2732,7 +2750,7 @@
       ],
       "date_added": "2026-01-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 236333,
       "name": "Autumnal Ashes",
       "url": "https://open.spotify.com/track/7ehKsGUV1lmTQRFwLSHrrI"
@@ -4550,7 +4568,7 @@
       ],
       "date_added": "2025-05-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 173803,
       "name": "Cinderella",
       "url": "https://open.spotify.com/track/0V9MVTYjOPjzIrbjU8XrVd"
@@ -6186,6 +6204,24 @@
       "duration_ms": 233076,
       "name": "Eftertext",
       "url": "https://open.spotify.com/track/4PwiXHg8wJX9jbkWu8MhMu"
+    },
+    {
+      "album": {
+        "name": "Elaine",
+        "url": "https://open.spotify.com/album/2btdKVQ2kxZScEAgCxdMmS"
+      },
+      "artists": [
+        {
+          "name": "UWS Jazz Trio",
+          "url": "https://open.spotify.com/artist/2hWsHcobGML6Rr9HAdY44K"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146623,
+      "name": "Elaine",
+      "url": "https://open.spotify.com/track/1DazSEZLPzEdmGa4TGfYyl"
     },
     {
       "album": {
@@ -10258,7 +10294,7 @@
       ],
       "date_added": "2026-01-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 299732,
       "name": "If Love Were True",
       "url": "https://open.spotify.com/track/4avAhF6hI8GUB6PAUlgHJc"
@@ -12076,7 +12112,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 227239,
       "name": "Last call",
       "url": "https://open.spotify.com/track/2a8Eax7se6Eky6XAgvudBQ"
@@ -17501,6 +17537,24 @@
     },
     {
       "album": {
+        "name": "Rain Check",
+        "url": "https://open.spotify.com/album/26Ov1Fw73QHAtoRhhW5o1T"
+      },
+      "artists": [
+        {
+          "name": "Noble Trio",
+          "url": "https://open.spotify.com/artist/5pwZHh1nggK5vr1ymspJjJ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189265,
+      "name": "Rain Check",
+      "url": "https://open.spotify.com/track/3N46J32Z6UEkH6ZHZAdtRi"
+    },
+    {
+      "album": {
         "name": "Rain-drenched",
         "url": "https://open.spotify.com/album/25DQxWoEwgcctdlW9wci4C"
       },
@@ -18182,7 +18236,7 @@
       ],
       "date_added": "2025-04-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 205306,
       "name": "Serenity",
       "url": "https://open.spotify.com/track/6ukgOZB9sjr74fkZU051Ge"
@@ -21746,7 +21800,7 @@
       ],
       "date_added": "2025-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 179543,
       "name": "The Still Sea",
       "url": "https://open.spotify.com/track/4uPFUk6X8UtLgzMO3NknL2"
@@ -24432,7 +24486,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 189910,
       "name": "When We Used to Dance",
       "url": "https://open.spotify.com/track/5Id5aycj6xfkbsFnPPkGpM"

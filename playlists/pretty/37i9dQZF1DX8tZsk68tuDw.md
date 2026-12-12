@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8tZsk68tuDw.md) - [plain]
 
 > Tomorrow's <a href="spotify:playlist:37i9dQZF1DX4dyzvuaRJ0n">dance hits</a>, featuring X Club and KETTAMA
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,798,359 likes - 69 songs - 3 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,798,233 likes - 69 songs - 3 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8tZsk68tuDw.md) - [plain]
 | 9 | [Keep Me Up](https://open.spotify.com/track/4U8HGyQPnClspBlkHBYQbv) | [KREAM](https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5), [BJOERN](https://open.spotify.com/artist/7fNc8ClzpuYFYVhBOmD6aN) | [Keep Me Up](https://open.spotify.com/album/7BFK1xjZqGecYVt7Cgu8xp) | 3:51 |
 | 10 | [Flexion](https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5) | [Rampa](https://open.spotify.com/artist/08jywfUS0hp8XYlYs0cvz8), [Samm](https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0), [AN21](https://open.spotify.com/artist/3wPBMtzFP84b7UN786Sxhn) | [Flexion](https://open.spotify.com/album/4CI9vOqg6i7PXi7XvHdwpi) | 4:43 |
 | 11 | [Feel The Power](https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2) | [IDEMI](https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT) | [Feel The Power](https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU) | 2:50 |
-| 12 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN), [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
+| 12 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol), [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
 | 13 | [Move](https://open.spotify.com/track/481nqkWWBqfcgUhjthKs7Z) | [Emily Nash](https://open.spotify.com/artist/6OaDL8ICMweuCQZfgYIKup) | [Kinda Like That](https://open.spotify.com/album/4z9ze3d5ZuyFVbLHCBfTZX) | 3:06 |
 | 14 | [Do It Again](https://open.spotify.com/track/1d9Cd2ZDTo1YWrWrjzoFCc) | [Eli Brown](https://open.spotify.com/artist/5lVNSw2GPci8kebrAQpZqU) | [Panic Attack](https://open.spotify.com/album/2XDRwEY4n0kUx2tZA2bro7) | 2:52 |
 | 15 | [Now We Are Strangers](https://open.spotify.com/track/1Uda389AsyXdaWZx9GdBi8) | [DJ HEARTSTRING](https://open.spotify.com/artist/5tcwaJBUyEdxQxvieuQxU7), [secret act](https://open.spotify.com/artist/7jIHu08WUlCeiRBWOS6USU) | [Sentimental Ultra](https://open.spotify.com/album/7tUzKKPjySar5eIOUoounQ) | 4:26 |

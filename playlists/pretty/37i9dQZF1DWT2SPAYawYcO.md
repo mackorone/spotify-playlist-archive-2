@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 
 > Brand new music from L.A.B., Justice, Djo,  X CLUB, KETTAMA, Te Wehi + more
 
-[Spotify](https://open.spotify.com/user/spotify) - 464,086 likes - 70 songs - 3 hr 43 min
+[Spotify](https://open.spotify.com/user/spotify) - 464,067 likes - 70 songs - 3 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWT2SPAYawYcO.md) - [plain]
 | 2 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 4:18 |
 | 3 | [Heaven Knows](https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz) | [X CLUB.](https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4) | [Heaven Knows](https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB) | 3:58 |
 | 4 | [D'Evils](https://open.spotify.com/track/6ExFPihT0BVT9vuGYltkOC) | [Te Wehi](https://open.spotify.com/artist/2DkCh3TikVqqOAKrbMNIVc) | [D'Evils](https://open.spotify.com/album/670RtyqaUpTSBuT2M2RgiQ) | 3:06 |
-| 5 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 5 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 6 | [PROTOTYPE](https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF), [Sega Bodega](https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077), [Sonic 4 Soundtrack](https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3) | [PROTOTYPE](https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz) | 3:48 |
 | 7 | [Magnolia](https://open.spotify.com/track/2GhcVXY8nBBmodc377z3Wv) | [Jack River](https://open.spotify.com/artist/4xrDCETyApzUQ6xzcc6QtS) | [Magnolia](https://open.spotify.com/album/20y81lDrb3DepjToFGvbJ3) | 2:53 |
 | 8 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |

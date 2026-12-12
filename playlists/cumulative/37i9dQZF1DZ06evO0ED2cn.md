@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-65 songs - 4 hr 31 min
+66 songs - 4 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -19,7 +19,8 @@
 | [Girls in Wonderland](https://open.spotify.com/track/0a3Q8MysSG7TiC8awyMoPo) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [No, Thank You ! \(From "K\-ON!!"\) \[Standard Edition\]](https://open.spotify.com/album/5Ffh9g3HHuFz7FVJSU8db1) | 3:34 | 2026-11-17 |  |
 | [Girls in Wonderland](https://open.spotify.com/track/2V69C3QpJcYOjxG7s9NMGy) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [No, Thank You! \(From "K\-On!!"\)](https://open.spotify.com/album/7wKX3P7DuEXguwsxq5B2ab) | 3:34 | 2025-05-30 | 2026-11-09 |
 | [Girls in Wonderland](https://open.spotify.com/track/7HUSmw2mmJO248tfV3kRgC) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [NO, Thank You!](https://open.spotify.com/album/3rPg0BGnBY0duoXkWlOUz0) | 3:34 | 2026-11-09 | 2026-11-17 |
-| [GO! GO! MANIAC](https://open.spotify.com/track/1wstHd1OmAsH1Sy9qcPhrk) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [GO! GO! MANIAC](https://open.spotify.com/album/0t5SvO8PbUct9yZLE38Fbl) | 4:11 | 2025-05-30 |  |
+| [Go ! Go ! Maniac \- From "K \- On !!](https://open.spotify.com/track/3rRkxwpRyCXMBVycFCnzET) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Go! Go! Maniac \(From "K\-ON!!\) \[Standard Edition\]](https://open.spotify.com/album/5maHQuODMLzWj5rduyZjjR) | 4:11 | 2026-12-12 |  |
+| [GO! GO! MANIAC](https://open.spotify.com/track/1wstHd1OmAsH1Sy9qcPhrk) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [GO! GO! MANIAC](https://open.spotify.com/album/0t5SvO8PbUct9yZLE38Fbl) | 4:11 | 2025-05-30 | 2026-12-12 |
 | [Gohan Wa Okazu](https://open.spotify.com/track/1i8sVUbbbSaFqRDDb7GRSN) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 3:11 | 2025-05-30 |  |
 | [Honey Sweet Tea Time](https://open.spotify.com/track/3QorgDH1Ki58nQi2Y5trem) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:12 | 2026-01-24 | 2026-02-03 |
 | [Ichiban Ippai](https://open.spotify.com/track/10Uf2SzhDSvGqrlZXAFV9s) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Unmei wa Endless ! \(Standard Edition\)](https://open.spotify.com/album/03p8Ie6s6YpabTablotOS5) | 4:10 | 2026-11-20 |  |

@@ -4,7 +4,7 @@
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-4,655 songs - 10 day 10 hr 25 min
+4,656 songs - 10 day 10 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2337,7 +2337,8 @@
 | [Life Without You](https://open.spotify.com/track/1YbJ36vb1NI1wKPrylkrRu) | [The Tuten Brothers](https://open.spotify.com/artist/1SKdnfGF5KypZsRJCb7M7h) | [Life Without You](https://open.spotify.com/album/1XTExLYIaQv489gT98KCfP) | 2:51 | 2023-08-11 | 2023-11-04 |
 | [Life's Too Short](https://open.spotify.com/track/3xISh7wbRG20bjyI2pF9tZ) | [Brandon Davis](https://open.spotify.com/artist/4qdsGbPO1JC8iXFo62qcNV) | [Life's Too Short](https://open.spotify.com/album/07EUFkOFwT5YpKhhIYou2G) | 3:17 | 2023-09-01 | 2024-01-13 |
 | [Lifeboat](https://open.spotify.com/track/3VWFpxkG9LYJ1HoYmCee7I) | [Sophia Scott](https://open.spotify.com/artist/3lNLsfeVJSiSyjk2tXnPAp) | [Lifeboat](https://open.spotify.com/album/5a81dI84BLkQ1Lcg405n2k) | 4:10 | 2025-10-24 | 2026-03-14 |
-| [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 | 2026-12-11 |  |
+| [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 | 2026-12-11 | 2026-12-12 |
+| [Life’ll Find a Way](https://open.spotify.com/track/5efaqsDebkN6nfXzK28HRj) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/3tPYt5DXXaMexotW33Y23n) | 4:16 | 2026-12-11 |  |
 | [Light It Up](https://open.spotify.com/track/18gaAyaakCBj8YaHVDV3oz) | [Todd Cameron](https://open.spotify.com/artist/1GDTrfwX4qatgMsAdV5WiL) | [Light It Up](https://open.spotify.com/album/0JABLoNsVDlQaei1fdstSl) | 2:56 | 2025-07-04 | 2025-09-14 |
 | [Light of Day](https://open.spotify.com/track/5ptaewKJSljHPLaR91tU7c) | [Carson Wallace](https://open.spotify.com/artist/7a8gQGuEPK8XmHhK8tWkFF) | [Light of Day](https://open.spotify.com/album/39eYjNdVxmxoCX4tvjIl5K) | 3:28 | 2024-02-16 | 2024-08-10 |
 | [Lightning In A Bottle](https://open.spotify.com/track/67QO8DV0Zq2Anl8AKkup35) | [Nate Haller](https://open.spotify.com/artist/5nAWMdNNuSpUNxzwqaBQQr) | [Lightning In A Bottle](https://open.spotify.com/album/0cpBj2fBJO1DoD0xXfhLGe) | 2:46 | 2022-02-11 | 2022-04-29 |

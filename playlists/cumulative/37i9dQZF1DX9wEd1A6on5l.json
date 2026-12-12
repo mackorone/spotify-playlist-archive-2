@@ -2105,6 +2105,28 @@
     },
     {
       "album": {
+        "name": "BALI",
+        "url": "https://open.spotify.com/album/69sWPePuP7tVOn0v3AxpPB"
+      },
+      "artists": [
+        {
+          "name": "DJ Mali",
+          "url": "https://open.spotify.com/artist/4v7u0wO71lCQ84GnhhZ2qN"
+        },
+        {
+          "name": "T.I BLAZE",
+          "url": "https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170443,
+      "name": "BALI",
+      "url": "https://open.spotify.com/track/3eCf1ByxtodjzECogoytnK"
+    },
+    {
+      "album": {
         "name": "Ball",
         "url": "https://open.spotify.com/album/46AbMXJHKRj8UfFIzPOUOn"
       },
@@ -10704,7 +10726,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 145131,
       "name": "Kiss",
       "url": "https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk"

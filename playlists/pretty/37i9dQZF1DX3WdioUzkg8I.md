@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3WdioUzkg8I.md) - [plain]
 
 > Relaxing ambient piano music to help you fall asleep fast.
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,539 likes - 101 songs - 4 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 353,427 likes - 101 songs - 4 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

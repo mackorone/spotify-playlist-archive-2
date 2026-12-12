@@ -1867,6 +1867,24 @@
     },
     {
       "album": {
+        "name": "alpenglow",
+        "url": "https://open.spotify.com/album/5xhHp3WBSsZ9toCRG6mQXq"
+      },
+      "artists": [
+        {
+          "name": "aliozzo",
+          "url": "https://open.spotify.com/artist/5ehdZzjCjL6JtdnDfzsb67"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 149552,
+      "name": "alpenglow",
+      "url": "https://open.spotify.com/track/3y4vE7bNfGDz8siNOAQdYt"
+    },
+    {
+      "album": {
         "name": "Alter Time",
         "url": "https://open.spotify.com/album/6vKh9udH7E3c4tqSJN9YUn"
       },
@@ -9238,6 +9256,24 @@
       "duration_ms": 104594,
       "name": "Cosmetics",
       "url": "https://open.spotify.com/track/57JRVNAO9gTmmLVIlkqibb"
+    },
+    {
+      "album": {
+        "name": "cosmosis",
+        "url": "https://open.spotify.com/album/44Mfd7o6zAjNxpEiRAcUCa"
+      },
+      "artists": [
+        {
+          "name": "heirloom",
+          "url": "https://open.spotify.com/artist/3Q6Jurd5PQMm7Q52Xk6yuW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141639,
+      "name": "cosmosis",
+      "url": "https://open.spotify.com/track/3V2ARdrVwb2dihRH3VzcFC"
     },
     {
       "album": {
@@ -34921,6 +34957,28 @@
     },
     {
       "album": {
+        "name": "Rosemary",
+        "url": "https://open.spotify.com/album/5QnMVFz0lBYbE660QkzvVk"
+      },
+      "artists": [
+        {
+          "name": "softwaves",
+          "url": "https://open.spotify.com/artist/5UWSsLXDLer8oYBYF5EtNz"
+        },
+        {
+          "name": "Blocktane",
+          "url": "https://open.spotify.com/artist/2DL1LxN8dHBG1tI3Q3TlK7"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120000,
+      "name": "Rosemary",
+      "url": "https://open.spotify.com/track/1Nby6SuZhdrkbox1qWIcXD"
+    },
+    {
+      "album": {
         "name": "Roses",
         "url": "https://open.spotify.com/album/55goHQ2i5lKMDGiC7IDCLr"
       },
@@ -36582,7 +36640,7 @@
       ],
       "date_added": "2025-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 135882,
       "name": "Shimmer",
       "url": "https://open.spotify.com/track/1jzsy7WuphqkkNQCYO0oQT"

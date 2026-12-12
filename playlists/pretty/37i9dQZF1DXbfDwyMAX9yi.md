@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbfDwyMAX9yi.md) - [plain]
 
 > The final chapter of Ruby and James\. Listen to the music from all three seasons of Maxton Hall: The World Between Us, now streaming on Prime Video.
 
-[Spotify](https://open.spotify.com/user/spotify) - 106,398 likes - 98 songs - 4 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 106,654 likes - 98 songs - 4 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

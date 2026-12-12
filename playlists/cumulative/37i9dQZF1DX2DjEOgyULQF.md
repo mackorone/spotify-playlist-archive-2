@@ -4,7 +4,7 @@
 
 > Ambient with the soothing sounds of water, rain and birds.
 
-557 songs - 1 day 2 hr 17 min
+558 songs - 1 day 2 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -353,6 +353,7 @@
 | [Overflow](https://open.spotify.com/track/7z32OO2hpcUCP0rMdcFI48) | [Sous la vague](https://open.spotify.com/artist/0OozwIRMLcU0nCpyANNLBG) | [Overflow](https://open.spotify.com/album/7DTOJ3s4IVnCZcQVOXtQ9E) | 2:49 | 2026-06-26 | 2026-11-04 |
 | [Painted River](https://open.spotify.com/track/2lNgLRFY27jNay8yK2IMCa) | [Armonía Astral](https://open.spotify.com/artist/4SFy2zTDkBKrQ8vzuINBVf) | [Painted River](https://open.spotify.com/album/2crvRMhXARBm1jEc7zKLAB) | 2:25 | 2025-12-17 | 2026-06-13 |
 | [Paladin Diversum](https://open.spotify.com/track/60r8LX6fGaLQYjYCdBB2Kp) | [Los Sobriles](https://open.spotify.com/artist/3JST5hIfjYPRqhKMJXqku2) | [Paladin Diversum](https://open.spotify.com/album/2S05YvCq7NM8x57DIb73ur) | 3:16 | 2026-04-03 |  |
+| [Passing Landscapes](https://open.spotify.com/track/3rR1OWiX1rRf0iBmYNP5iX) | [Metric System 1981](https://open.spotify.com/artist/1KAaw0tLgPuIU9e0MB74Su) | [Quietness](https://open.spotify.com/album/4y60HWhCkoGRfZXs143fYy) | 3:05 | 2026-12-07 |  |
 | [Patagonia](https://open.spotify.com/track/6sE6j0OVmzcCJcZwpw8q0S) | [Moments of Clarity](https://open.spotify.com/artist/752MndEnUavC68pPM6NtxB) | [Patagonia](https://open.spotify.com/album/6jLVKuvK1j8BwXFahWnjQR) | 3:02 | 2026-09-21 | 2026-11-04 |
 | [Peace of Rain](https://open.spotify.com/track/6HXjoSKqIGjTGPMXj2oj6I) | [Pouring Voices](https://open.spotify.com/artist/30L9uyNQWZupRq65bHZfSF) | [Peace of Rain](https://open.spotify.com/album/2UzKVDUabqDDcOVRptDfpe) | 2:31 | 2025-05-06 | 2026-05-28 |
 | [Peaceful Calmness](https://open.spotify.com/track/6RutZE4FLbhhYQEMcgDhwI) | [Matusi](https://open.spotify.com/artist/12flZad77ham3NKTUXIIXL) | [Peaceful Calmness](https://open.spotify.com/album/6rfgkrOyjd4LoSfSgchwrm) | 3:09 | 2023-04-28 | 2025-05-22 |
@@ -431,7 +432,7 @@
 | [Skylit Plains](https://open.spotify.com/track/0OjJS4XbfIoinFh4s9VkQr) | [Gleework](https://open.spotify.com/artist/7mpVI32uln65a45ny7L1Pc) | [Skylit Plains](https://open.spotify.com/album/1eJKDiaX0plhT0hwhOEtTy) | 2:52 | 2026-04-03 | 2026-09-22 |
 | [Sleep Shine](https://open.spotify.com/track/1NSpVywHEnNOG53Nkz3jV5) | [Hwardo Ineso](https://open.spotify.com/artist/462RWWtGvZzX3dhgZmoXgg) | [Sleep Shine](https://open.spotify.com/album/3gwXQ7jSpRBFM5qO1fqCWT) | 2:34 | 2025-07-09 | 2026-07-09 |
 | [Sleeping River](https://open.spotify.com/track/0jUkeJJ0qLv80pu0LYH0uY) | [Richome](https://open.spotify.com/artist/7wT96tCUu2nwZ056pObwZS) | [Sleeping River](https://open.spotify.com/album/3k7PkSmV58VpBU560GKLpu) | 2:37 | 2026-08-19 |  |
-| [Slow Down](https://open.spotify.com/track/43aYTOwr969MvdR9fsp3tj) | [slowerlane](https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h) | [Slow Down](https://open.spotify.com/album/3qQGmYmXKFDH3wWRTgzwLA) | 2:34 | 2026-11-12 |  |
+| [Slow Down](https://open.spotify.com/track/43aYTOwr969MvdR9fsp3tj) | [slowerlane](https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h) | [Slow Down](https://open.spotify.com/album/3qQGmYmXKFDH3wWRTgzwLA) | 2:34 | 2026-11-12 | 2026-12-12 |
 | [Slow River](https://open.spotify.com/track/6Pepcvh8x9js9gD4Xq4Rh7) | [Elaifas](https://open.spotify.com/artist/4y8E0sPmztHzvNUnVIQVot) | [Slow River](https://open.spotify.com/album/774opILeSkptANsD6z00tS) | 2:51 | 2026-04-03 |  |
 | [Slowly Stream](https://open.spotify.com/track/3K5TE2OlvFLnXbRLarLlBd) | [Mystisse](https://open.spotify.com/artist/6IpbJpzWfnVDsdJG9fJHWp) | [Slowly](https://open.spotify.com/album/2zKxxUDZeLSpm6whXgcnGo) | 3:11 | 2023-11-24 | 2026-08-20 |
 | [Slumber](https://open.spotify.com/track/4zE3EZNDuoLabKLlvWcuBw) | [Nebuu](https://open.spotify.com/artist/4OHXOR1h0JhQBarufXpOtP) | [Slumber](https://open.spotify.com/album/6HwXGFUGqfDeaisYykNZGw) | 2:17 | 2024-08-23 | 2026-07-05 |

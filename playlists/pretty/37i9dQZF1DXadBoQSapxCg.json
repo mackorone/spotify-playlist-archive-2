@@ -455,26 +455,6 @@
     {
       "added_at": "2026-09-10 03:01:30",
       "album": {
-        "name": "Tamb\u00e9m Quero",
-        "url": "https://open.spotify.com/album/6kW0t87Zimh1JKs91xnc2J"
-      },
-      "artists": [
-        {
-          "name": "Clau",
-          "url": "https://open.spotify.com/artist/13A9x5VINTOaVnYxK4rbNQ"
-        },
-        {
-          "name": "Pk",
-          "url": "https://open.spotify.com/artist/5xYkM2vMrE23taj6tl7qkm"
-        }
-      ],
-      "duration_ms": 216935,
-      "name": "Tamb\u00e9m Quero",
-      "url": "https://open.spotify.com/track/3bIVh3GF7hNqPpJYxzCcxU"
-    },
-    {
-      "added_at": "2026-09-10 03:01:30",
-      "album": {
         "name": "S",
         "url": "https://open.spotify.com/album/4d4AHMB5JSbeYRfRSd2AO8"
       },
@@ -491,6 +471,26 @@
       "duration_ms": 211451,
       "name": "Ser",
       "url": "https://open.spotify.com/track/5fPop0vfmloMnDXZuYltB9"
+    },
+    {
+      "added_at": "2026-09-10 03:01:30",
+      "album": {
+        "name": "Tamb\u00e9m Quero",
+        "url": "https://open.spotify.com/album/6kW0t87Zimh1JKs91xnc2J"
+      },
+      "artists": [
+        {
+          "name": "Clau",
+          "url": "https://open.spotify.com/artist/13A9x5VINTOaVnYxK4rbNQ"
+        },
+        {
+          "name": "Pk",
+          "url": "https://open.spotify.com/artist/5xYkM2vMrE23taj6tl7qkm"
+        }
+      ],
+      "duration_ms": 216935,
+      "name": "Tamb\u00e9m Quero",
+      "url": "https://open.spotify.com/track/3bIVh3GF7hNqPpJYxzCcxU"
     },
     {
       "added_at": "2026-09-10 03:01:30",
@@ -955,26 +955,6 @@
     {
       "added_at": "2026-09-10 03:01:30",
       "album": {
-        "name": "Cupido",
-        "url": "https://open.spotify.com/album/4ikm2H16e81LGmGL1VykAw"
-      },
-      "artists": [
-        {
-          "name": "DJ Zullu",
-          "url": "https://open.spotify.com/artist/6EQ2GT80A1oXZarAalUWNE"
-        },
-        {
-          "name": "Rebecca",
-          "url": "https://open.spotify.com/artist/5MS6HieNmKxzkAM8amE8sr"
-        }
-      ],
-      "duration_ms": 165350,
-      "name": "Cupido",
-      "url": "https://open.spotify.com/track/5bfimwK5FYHMlaa93448w5"
-    },
-    {
-      "added_at": "2026-09-10 03:01:30",
-      "album": {
         "name": "Faz A Posi\u00e7\u00e3o",
         "url": "https://open.spotify.com/album/32zF9qSlirBVY5xVFrkFiG"
       },
@@ -991,6 +971,26 @@
       "duration_ms": 179877,
       "name": "Faz A Posi\u00e7\u00e3o",
       "url": "https://open.spotify.com/track/7qrJE9fDTN9atii8gnhLxg"
+    },
+    {
+      "added_at": "2026-09-10 03:01:30",
+      "album": {
+        "name": "Cupido",
+        "url": "https://open.spotify.com/album/4ikm2H16e81LGmGL1VykAw"
+      },
+      "artists": [
+        {
+          "name": "DJ Zullu",
+          "url": "https://open.spotify.com/artist/6EQ2GT80A1oXZarAalUWNE"
+        },
+        {
+          "name": "Rebecca",
+          "url": "https://open.spotify.com/artist/5MS6HieNmKxzkAM8amE8sr"
+        }
+      ],
+      "duration_ms": 165350,
+      "name": "Cupido",
+      "url": "https://open.spotify.com/track/5bfimwK5FYHMlaa93448w5"
     },
     {
       "added_at": "2026-09-10 03:01:30",

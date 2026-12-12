@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 821 songs - 2 day 5 hr 10 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 822 songs - 2 day 5 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -829,5 +829,6 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 819 | [苦難精算師](https://open.spotify.com/track/6eGUJXdHOrlprCeqohtlW3) | [No Party For Cao Dong](https://open.spotify.com/artist/3HXSUfI76zVZk71UMAeVfp) | [瓦合](https://open.spotify.com/album/4jG9BnjtTMttg9E3sfg1B8) | 4:05 |
 | 820 | [The End](https://open.spotify.com/track/7vt4XrqYjI7v8PSEWrhuPp) | [Star Moles](https://open.spotify.com/artist/2E5hF0ef37SEkbFT7JItSf) | [Highway to Hell](https://open.spotify.com/album/1zRzmOFaTP1xz8HuYFQPwY) | 2:28 |
 | 821 | [Godspeed!](https://open.spotify.com/track/4OhFetTqEf8haq1x7Vj1p0) | [HYUKOH](https://open.spotify.com/artist/57okaLdCtv3nVBSn5otJkp) | [33](https://open.spotify.com/album/0cUaE4tfNSCtDpYLvmwjwx) | 4:47 |
+| 822 | [Marathon](https://open.spotify.com/track/6puUGAjOIgcyfrHsXX7KcE) | [Brittle Brian](https://open.spotify.com/artist/4CfYfkJD8Q8ct0nAi0S83z) | [Biodiesel](https://open.spotify.com/album/2pcbZi4lBGfNGhkCbiqnY3) | 2:58 |
 
-Snapshot ID: `AAAKHw9HbCxn8qYEiienxeHaUwa9qqqF`
+Snapshot ID: `AAAKIP8h6xId/sBLNn4fayJ/5fRyZO+9`

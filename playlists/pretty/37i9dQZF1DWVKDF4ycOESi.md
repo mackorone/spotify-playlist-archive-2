@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 
 > Nuovi brani di Marco Mengoni, Night Skinny, Imagine Dragons con Lil Baby, okgiorgio con i PARISI e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 372,167 likes - 86 songs - 4 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 372,257 likes - 86 songs - 4 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 13 | [gino paoli \(feat\. Tredici Pietro\)](https://open.spotify.com/track/2oblsDT5Mb9SMA5EOEJFBz) | [Quest](https://open.spotify.com/artist/6YcGvxHA0U5ILR7jN00ePw), [Tredici Pietro](https://open.spotify.com/artist/0RENwV6Phsp2y8nnFJ54UC) | [Romance](https://open.spotify.com/album/0I45TkRdBbaLzZaictRQ13) | 3:06 |
 | 14 | [STORTA](https://open.spotify.com/track/6W0dxF3aWSeXpzyeLx5qmK) | [IRBIS37](https://open.spotify.com/artist/2u9Wpl7T6gCu1t3ymd6aXL) | [STORTA](https://open.spotify.com/album/5Af4CyUGzBhfhze4MfeUFu) | 3:34 |
 | 15 | [This One Is For All The Ravers](https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [This One Is For All The Ravers](https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR) | 3:11 |
-| 16 | [Irrational](https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw), [Elle Shimada](https://open.spotify.com/artist/6aHjJRep1QzwphdY2XGF4s) | [Sonic Identities](https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh) | 5:14 |
+| 16 | [Irrational](https://open.spotify.com/track/3fcRXlxIVDgkhojeiPEt96) | [Adiel](https://open.spotify.com/artist/1yetl1fEx0mE16k164jXvw), [Elle Shimada](https://open.spotify.com/artist/6QCfENvTPwkHq4V6nTMOpk) | [Sonic Identities](https://open.spotify.com/album/3rcHJlmCThiYKS6UHzeAIh) | 5:14 |
 | 17 | [LA CURA \(con Salmo\)](https://open.spotify.com/track/3Hdjfw2BGiS7TfrZ2KJSfI) | [Pitta](https://open.spotify.com/artist/33KV7opyVMdhw1rHHckMDT), [Salmo](https://open.spotify.com/artist/3hBQ4zniNdQf1cqqo6hzuW) | [LA CURA \(con Salmo\)](https://open.spotify.com/album/5aQT9mSDBsk7Pu3FbzrZ53) | 3:14 |
 | 18 | [LUPO SOLITARIO](https://open.spotify.com/track/6G92KayKzj2Xoojclo4fX0) | [LILCR](https://open.spotify.com/artist/44pyDZDAHZP2Tt0kcPHK1S), [Ay Mazza](https://open.spotify.com/artist/00HqND5HJtFy37gOP03f4A) | [LUPO SOLITARIO](https://open.spotify.com/album/7oyCZ0h1o2TesFYaTxWEUy) | 1:44 |
 | 19 | [lilac](https://open.spotify.com/track/2PYVsk7e1l7WT4Ei1B4EB3) | [Oklou](https://open.spotify.com/artist/6fFcUOFcbjeIuEomuUthkw), [Rob](https://open.spotify.com/artist/08MbVpIfR68DibfHcDYaUe) | [In Waves \(Original Soundtrack\)](https://open.spotify.com/album/2GIrthQ8FcBeNKLrXpwayO) | 4:00 |
@@ -73,7 +73,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVKDF4ycOESi.md) - [plain]
 | 63 | [Energia Meccanica](https://open.spotify.com/track/6uJm44C1xqpCSd2Lbwo48V) | [Plasma](https://open.spotify.com/artist/4ct6fFxYrQCgyveC8ILww4) | [Energia Meccanica](https://open.spotify.com/album/5DOBr1UEXLMVixaV8Xe9R0) | 3:11 |
 | 64 | [C’ERA UNA VOLTA \(feat\. Vale Pain\)](https://open.spotify.com/track/1a2ueZGLLbV1UHLqQwLCzC) | [Korbe](https://open.spotify.com/artist/4UpISNZSBbdGOIXWBwhfL7), [Vale Pain](https://open.spotify.com/artist/1ZDu0fOcpCIjDwyl2cvk08) | [C’ERA UNA VOLTA \(feat\. Vale Pain\)](https://open.spotify.com/album/3VKbRFk31QjBVPOBMVKMFJ) | 2:35 |
 | 65 | [Pop It](https://open.spotify.com/track/0fsyGoCl8WG8Xok27jRYm0) | [Blackmill](https://open.spotify.com/artist/5SeYas0LiuReImA5tTojc0), [Joejoe](https://open.spotify.com/artist/2SGdTSyPqPFhyv74y6WEiD), [GELATO DREAMS](https://open.spotify.com/artist/3hewBZcil6DDecrMErOzYi) | [COPPIA D'ATTACCO](https://open.spotify.com/album/63qz7jKV1Wxv7xlRaGCdt6) | 2:33 |
-| 66 | [TU](https://open.spotify.com/track/1qkRJSHRgkYRodXPiiHV3G) | [GELO](https://open.spotify.com/artist/7s4IAtCfcA31LaTyEHUfjn) | [TU](https://open.spotify.com/album/1vOwO3pb8OdmobLh05rRqQ) | 3:03 |
+| 66 | [TU](https://open.spotify.com/track/1qkRJSHRgkYRodXPiiHV3G) | [GELO](https://open.spotify.com/artist/7s4IAtCfcA31LaTyEHUfjn), [Emi Wave](https://open.spotify.com/artist/4QZEYYesHopjtHYiZbcVK8) | [TU](https://open.spotify.com/album/1vOwO3pb8OdmobLh05rRqQ) | 3:03 |
 | 67 | [Rain Check](https://open.spotify.com/track/35UA2L6zQZvpYUZZdJnfpe) | [Neyman](https://open.spotify.com/artist/6YsSngR29UxtNlCDwqbx24), [ProdSB](https://open.spotify.com/artist/6dxHpjf621VAXx8FqBuIZS) | [Rain Check](https://open.spotify.com/album/2Xx09apf4At9AXAZLWlS7B) | 2:50 |
 | 68 | [A\-TEAM](https://open.spotify.com/track/53v4W8crh40yTwyT1qNY2t) | [29giulio](https://open.spotify.com/artist/58rXDdI5AZmDWPB1CJALzD), [Affanno](https://open.spotify.com/artist/7fsb3rxBqJ8yOfQPkR9k1s), [2Rari](https://open.spotify.com/artist/70WMQrrPQeYY9JaPVx1nWf) | [IL PREZZO DEL VELLUTO](https://open.spotify.com/album/2Qo495hphv4a0vWrO3bBtN) | 2:44 |
 | 69 | [Mi Passa La Fame](https://open.spotify.com/track/5BCPqi6kKQlvt7hF2PEDrg) | [Passa Lzn](https://open.spotify.com/artist/6xMSpxOkrzrQgWu3fOSKBB) | [Mi Passa La Fame](https://open.spotify.com/album/2NKuuZLGcNZxMHFoYfDFUu) | 1:53 |

@@ -1054,7 +1054,7 @@
       ],
       "date_added": "2026-09-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 184927,
       "name": "Ain't In LA",
       "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9"
@@ -16750,7 +16750,7 @@
       ],
       "date_added": "2025-06-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 299560,
       "name": "Let Down",
       "url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr"
@@ -23062,7 +23062,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 208306,
       "name": "Paparazzi",
       "url": "https://open.spotify.com/track/02XnQdf7sipaKBBHixz3Zp"
@@ -25284,7 +25284,7 @@
       ],
       "date_added": "2025-12-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 225959,
       "name": "Rouh W Nsani",
       "url": "https://open.spotify.com/track/3EmlkQjuUaAwo7BjwqHNba"
@@ -26362,7 +26362,7 @@
       ],
       "date_added": "2023-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 183550,
       "name": "Seven (feat. Latto) (Explicit Ver.)",
       "url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN"
@@ -28496,7 +28496,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 205714,
       "name": "Stress Relief",
       "url": "https://open.spotify.com/track/7xLfmCx9jcZNgzlIK7NupN"
@@ -31162,7 +31162,7 @@
       ],
       "date_added": "2022-05-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 187973,
       "name": "Treat You Better",
       "url": "https://open.spotify.com/track/3QGsuHI8jO1Rx4JWLUh9jd"
@@ -37370,7 +37370,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 126172,
       "name": "\u0634\u064a\u0644\u0629 - \u0631\u063a\u0628\u0629 \u0648\u0644\u064a \u0642\u0627\u0628\u0644\u064a\u0629",
       "url": "https://open.spotify.com/track/4R14R2sFtanCdAHP5f7ugQ"
@@ -37566,6 +37566,24 @@
       "duration_ms": 256987,
       "name": "\u0639\u0627\u0634 \u0633\u0644\u0645\u0627\u0646",
       "url": "https://open.spotify.com/track/1m0Wr5lzJDs801vsUFvZvH"
+    },
+    {
+      "album": {
+        "name": "\u0639\u0631\u0627\u0642\u064a - \u0634\u0644\u0648\u0646 \u0628\u064a\u0647 (\u0627\u0644\u0628\u0627\u0631\u062a \u0627\u0644\u0645\u062d\u0630\u0648\u0641)",
+        "url": "https://open.spotify.com/album/6zPzqvJ0tPiB2lTR2vlqOQ"
+      },
+      "artists": [
+        {
+          "name": "Abu hayaa",
+          "url": "https://open.spotify.com/artist/5XnmAVbRL5AespaIPOuljM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140232,
+      "name": "\u0639\u0631\u0627\u0642\u064a - \u0634\u0644\u0648\u0646 \u0628\u064a\u0647 (\u0627\u0644\u0628\u0627\u0631\u062a \u0627\u0644\u0645\u062d\u0630\u0648\u0641)",
+      "url": "https://open.spotify.com/track/0itlg7LpZUGL6gwKxOr2Gh"
     },
     {
       "album": {
@@ -38096,6 +38114,28 @@
       "duration_ms": 216944,
       "name": "\u0642\u0644\u0648 \u0646\u0648\u0632 - Gole naz",
       "url": "https://open.spotify.com/track/64bLrZFkl9wQ4sbvuXdzTg"
+    },
+    {
+      "album": {
+        "name": "\u0643\u0627\u0628\u0648\u0633",
+        "url": "https://open.spotify.com/album/1hIixRejUQz70loxW9MRvX"
+      },
+      "artists": [
+        {
+          "name": "\u0646\u0633\u0631\u064a\u0646 \u0627\u064a\u0645\u0646",
+          "url": "https://open.spotify.com/artist/373Is8nQySvoIWR30Mtz0e"
+        },
+        {
+          "name": "\u062d\u0645\u062f\u064a\u0646",
+          "url": "https://open.spotify.com/artist/6JMwt3cK9zFdosh3Fr0aQs"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 235246,
+      "name": "\u0643\u0627\u0628\u0648\u0633",
+      "url": "https://open.spotify.com/track/6xzC4Zbr9TpUJ1OxUxA9oK"
     },
     {
       "album": {

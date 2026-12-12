@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 
 > Sempre aggiornata 😈 Con nuovi brani di Night Skinny, Nabi, Pitta con Salmo, e tanti altri.
 
-[Spotify](https://open.spotify.com/user/spotify) - 56,441 likes - 119 songs - 5 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 56,444 likes - 119 songs - 5 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1OQlaot30zi.md) - [plain]
 | 24 | [C’ERA UNA VOLTA \(feat\. Vale Pain\)](https://open.spotify.com/track/1a2ueZGLLbV1UHLqQwLCzC) | [Korbe](https://open.spotify.com/artist/4UpISNZSBbdGOIXWBwhfL7), [Vale Pain](https://open.spotify.com/artist/1ZDu0fOcpCIjDwyl2cvk08) | [C’ERA UNA VOLTA \(feat\. Vale Pain\)](https://open.spotify.com/album/3VKbRFk31QjBVPOBMVKMFJ) | 2:35 |
 | 25 | [CAPA](https://open.spotify.com/track/4p7SQ6p5IML6yKnJ3cRaCT) | [Lina Simons](https://open.spotify.com/artist/3yhkGoGV96W6E2pLU3ymjJ), [Bawrut](https://open.spotify.com/artist/15naE0RS2asDfn93USLJqV) | [CAPA](https://open.spotify.com/album/68C3oKUxk2nBk6oB5MUDDy) | 3:20 |
 | 26 | [LUPO SOLITARIO](https://open.spotify.com/track/6G92KayKzj2Xoojclo4fX0) | [LILCR](https://open.spotify.com/artist/44pyDZDAHZP2Tt0kcPHK1S), [Ay Mazza](https://open.spotify.com/artist/00HqND5HJtFy37gOP03f4A) | [LUPO SOLITARIO](https://open.spotify.com/album/7oyCZ0h1o2TesFYaTxWEUy) | 1:44 |
-| 27 | [TU](https://open.spotify.com/track/1qkRJSHRgkYRodXPiiHV3G) | [GELO](https://open.spotify.com/artist/7s4IAtCfcA31LaTyEHUfjn) | [TU](https://open.spotify.com/album/1vOwO3pb8OdmobLh05rRqQ) | 3:03 |
+| 27 | [TU](https://open.spotify.com/track/1qkRJSHRgkYRodXPiiHV3G) | [GELO](https://open.spotify.com/artist/7s4IAtCfcA31LaTyEHUfjn), [Emi Wave](https://open.spotify.com/artist/4QZEYYesHopjtHYiZbcVK8) | [TU](https://open.spotify.com/album/1vOwO3pb8OdmobLh05rRqQ) | 3:03 |
 | 28 | [VESTITONELLADOCCIA](https://open.spotify.com/track/2XpLBntruYtl9dVhqlb873) | [elliot](https://open.spotify.com/artist/3qeFjeE8OEYCyQFZtKOoDb) | [VESTITONELLADOCCIA](https://open.spotify.com/album/6Z9NF2WGisqtmBPCRiZ2Cq) | 2:37 |
 | 29 | [PILLOLE](https://open.spotify.com/track/3HvgQKWyXg7zqMGYm37NHj) | [Taxi B](https://open.spotify.com/artist/5FkcU4BVzPptuB6AjobZIL) | [PILLOLE](https://open.spotify.com/album/5qgXiWaY7tgQ6zFPQvOrwq) | 2:35 |
 | 30 | [DUEMILA](https://open.spotify.com/track/6GeCoG89TkDgskdGMRNWeQ) | [BABY SIL](https://open.spotify.com/artist/66GLAP3Rd1lZP6qrzuC5Gq) | [DUEMILA](https://open.spotify.com/album/1i0DiiVWEqndZphMDg3X5F) | 2:06 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXawR86Jfwxln.md) - [plain]
 
 > Our editors' picks for the best folk & Americana songs this year\. Cover: This Is Lorelei
 
-[Spotify](https://open.spotify.com/user/spotify) - 26,983 likes - 75 songs - 4 hr 51 min
+[Spotify](https://open.spotify.com/user/spotify) - 26,997 likes - 75 songs - 4 hr 51 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXawR86Jfwxln.md) - [plain]
 | 74 | [Big Solo](https://open.spotify.com/track/6hXZ1dD9oNhJ0ircyjsrjR) | [Alba Akvama](https://open.spotify.com/artist/0aOHcQWEx7wsZg277ZOcGe) | [Minute Nothing](https://open.spotify.com/album/6vSqgWESqtKe3zTatouCUz) | 3:38 |
 | 75 | [If You Change](https://open.spotify.com/track/25JwuQuID6TFelmbUr9vgy) | [Widowspeak](https://open.spotify.com/artist/5ZW7HlSuZz8ng2X21cXbdP) | [If You Change](https://open.spotify.com/album/6mom0BjN9nyY1aQaCDgNtk) | 4:41 |
 
-Snapshot ID: `AAAAAEXLiC6Hgoxkaw2FAloAyFyVQbg0`
+Snapshot ID: `AAAAAIt0d1DeUCSyThl88QSWBdtkF3mt`

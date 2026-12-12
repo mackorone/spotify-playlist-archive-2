@@ -78,7 +78,7 @@
       ],
       "date_added": "2025-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 206815,
       "name": "1DayTheOnlyButterfliesLeftWillBInurChestAsuMarchTowards UrDeath.finx",
       "url": "https://open.spotify.com/track/7KcdOYD9TFhDCuB60Tif7g"
@@ -198,7 +198,7 @@
       ],
       "date_added": "2026-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 131940,
       "name": "A Lot Like Vegas - 2026 Repented",
       "url": "https://open.spotify.com/track/2eVe1iElkSZB34FmsiHT9V"
@@ -1260,7 +1260,7 @@
       ],
       "date_added": "2025-07-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-28",
+      "date_removed": null,
       "duration_ms": 207982,
       "name": "losT_404.nll",
       "url": "https://open.spotify.com/track/1GMmWuNnaRNIZ396WyXxUB"
@@ -1536,6 +1536,32 @@
       "duration_ms": 266369,
       "name": "Pray for Plagues - 2026 Repented",
       "url": "https://open.spotify.com/track/2h2z6VlYWtw5jUZ1GRSrg8"
+    },
+    {
+      "album": {
+        "name": "PROTOTYPE",
+        "url": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz"
+      },
+      "artists": [
+        {
+          "name": "Bring Me The Horizon",
+          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
+        },
+        {
+          "name": "Sega Bodega",
+          "url": "https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077"
+        },
+        {
+          "name": "Sonic 4 Soundtrack",
+          "url": "https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228888,
+      "name": "PROTOTYPE",
+      "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
     },
     {
       "album": {

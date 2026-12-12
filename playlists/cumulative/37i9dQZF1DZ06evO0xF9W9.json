@@ -394,7 +394,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 194429,
       "name": "Cemento y Madrugada",
       "url": "https://open.spotify.com/track/4q019SxyXdA9s9xl7H6LDt"
@@ -832,7 +832,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 193763,
       "name": "Despu\u00e9s de la Tormenta",
       "url": "https://open.spotify.com/track/12SQpnN1B37begYT3P3XDk"
@@ -1846,6 +1846,24 @@
           "url": "https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X"
         }
       ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141138,
+      "name": "Monedas en la Secadora",
+      "url": "https://open.spotify.com/track/3bIjw3vaa3597oCMdfX4Ev"
+    },
+    {
+      "album": {
+        "name": "Plata Por Pila",
+        "url": "https://open.spotify.com/album/6gl9WZY8XyIhjZmSD4fuVA"
+      },
+      "artists": [
+        {
+          "name": "Engel Montaz",
+          "url": "https://open.spotify.com/artist/11oaKJc8rsz6x8YPVjca4X"
+        }
+      ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
       "date_removed": null,
@@ -2090,7 +2108,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 192461,
       "name": "Parabrisas con Polvo",
       "url": "https://open.spotify.com/track/4nAZD5U4CTJyKgP2nN7Zrb"

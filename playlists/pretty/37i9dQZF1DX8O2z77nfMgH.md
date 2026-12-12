@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Maluma, Grupo Niche.
 
-[Spotify](https://open.spotify.com/user/spotify) - 823,179 likes - 49 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 823,281 likes - 49 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 12 | [Fuiste Mala](https://open.spotify.com/track/7tLTolF26Enx6PVdhvnUZm) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:34 |
 | 13 | [Ahora Soy Patrón](https://open.spotify.com/track/3VzmUYzE98gALkyDWYa99U) | [Alemán](https://open.spotify.com/artist/4QFG9KrGWEbr6hNA58CAqE), [Cookin Soul](https://open.spotify.com/artist/06s35sbFfZJUEwFjAaZfiW), [Freddie Gibbs](https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb) | [Ahora Soy Patrón](https://open.spotify.com/album/0FLGg7qcbFgpjjH0siezKy) | 4:18 |
 | 14 | [Vuelve \- Remix](https://open.spotify.com/track/2xZbR9IGwJ0s07mIJA3MhE) | [Emmanuel Cortes](https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox), [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS) | [Vuelve \(Remix\)](https://open.spotify.com/album/3QVxBhdz0c6MAaurRdOwbm) | 3:09 |
-| 15 | [LOS ANORMALES \(feat\. Yomo\) \- Remix](https://open.spotify.com/track/5E4HAOl4xhu1tfJLGnMaQ5) | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO), [Wisin](https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz), [Hanzel La H](https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o), [Yomo](https://open.spotify.com/artist/4myAXQmMuS1lZe8T6Y7eBg) | [LOS ANORMALES \(feat\. Yomo\) \[Remix\]](https://open.spotify.com/album/0iVKqILnsBvzS78geHKa6B) | 4:34 |
+| 15 | [LOS ANORMALES \- Remix](https://open.spotify.com/track/5E4HAOl4xhu1tfJLGnMaQ5) | [Farruko](https://open.spotify.com/artist/329e4yvIujISKGKz1BZZbO), [Wisin](https://open.spotify.com/artist/3E6xrwgnVfYCrCs0ePERDz), [Hanzel La H](https://open.spotify.com/artist/5VKY4vo0U20tbsQi6OdH9o), [Yomo](https://open.spotify.com/artist/4myAXQmMuS1lZe8T6Y7eBg) | [LOS ANORMALES \(Remix\)](https://open.spotify.com/album/0iVKqILnsBvzS78geHKa6B) | 4:34 |
 | 16 | [Prisma](https://open.spotify.com/track/2zQnPefQmwrR1Lkov57Ckj) | [CLUBZ](https://open.spotify.com/artist/6MoZZABXeQwEmzmcwICxwK) | [Prisma](https://open.spotify.com/album/3evMiFc1Z3BezuOoWLHu1N) | 2:39 |
 | 17 | [FRIKIAO](https://open.spotify.com/track/3DzxH2jgy4SkVnHqer5Zno) | [AQROSS](https://open.spotify.com/artist/1tg6SNEx6wOz4muQiXLBwI), [Pablito Pesadilla](https://open.spotify.com/artist/41vcoPejPG3vv8emJ2R5Ox) | [FRIKIAO](https://open.spotify.com/album/0lc9d2ziLDfM4dLkeb0ypn) | 3:01 |
 | 18 | [Buena Suerte](https://open.spotify.com/track/5mFhtA76jRmMgruoKlkQkv) | [ALMAS](https://open.spotify.com/artist/4CB2DwqLVhw2YENG9hyjGC) | [Buena Suerte](https://open.spotify.com/album/6dwuC30rOqzj7dIIZpMENi) | 2:43 |

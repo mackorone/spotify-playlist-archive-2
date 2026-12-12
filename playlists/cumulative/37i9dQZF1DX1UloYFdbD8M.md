@@ -4,7 +4,7 @@
 
 > Super Cool Indie Tracks from Gods Own Country<br/>Cover: Eechuu
 
-580 songs - 1 day 11 hr 46 min
+582 songs - 1 day 11 hr 52 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -355,6 +355,7 @@
 | [Nee Aara](https://open.spotify.com/track/5bmr1bA6jmwPyWIoZVcgSa) | [When Chai Met Toast](https://open.spotify.com/artist/04hYGGSjYtLekuuJXEGrIl) | [Nee Aara](https://open.spotify.com/album/30y65kQtOzKiEbn7qfbOsA) | 3:44 | 2023-07-27 | 2025-03-21 |
 | [Nee Arike](https://open.spotify.com/track/2QFyg6VF0KPeKvKnkipR0V) | [JRK](https://open.spotify.com/artist/3G8Twa1Lz8Bm9uQ8hDJpGQ), [Lasya](https://open.spotify.com/artist/2q1XwWi1HV7GVhGyrmSYN5), [L4TERN](https://open.spotify.com/artist/3ocwwpzYk8POOMqGiPP6N4) | [Nee Arike](https://open.spotify.com/album/6X3cDkGtZibWUj39YGHb19) | 2:29 | 2025-06-29 | 2026-06-17 |
 | [Nee Mazhayai](https://open.spotify.com/track/7piia8DolCCJHqcdWuRian) | [Shakir Koppam](https://open.spotify.com/artist/1WI2cWpJ8NJcpmxpDRt8aB), [Nowfila Sherin](https://open.spotify.com/artist/3BjqfcjcD2txogewsXe7x5) | [Nee Mazhayai](https://open.spotify.com/album/4Q51vYrkfKvr2lqQiJ1Ymz) | 2:54 | 2025-02-18 | 2025-06-03 |
+| [Nee Njaan](https://open.spotify.com/track/43L85kysTNTQEDmPAdMZ4B) | [Niranj Suresh](https://open.spotify.com/artist/29sPAq2xKxzxPXG6NEEfdV) | [Nee Njaan](https://open.spotify.com/album/49sottIuv9sRckjUJfa9Ly) | 3:01 | 2026-12-11 |  |
 | [Nee Thanne](https://open.spotify.com/track/5SqQHpiH5GR5O7M6jtQiL7) | [Jubair Muhammed](https://open.spotify.com/artist/0oPKTL05sIUJh7pyV723J0), [Hanan Shaah](https://open.spotify.com/artist/5WGX9SJLY7TCqRUJcfcaYi), [Dinu Mohan](https://open.spotify.com/artist/4jC5bZIZrdnyb6JgZ4Ssye) | [Nee Thanne](https://open.spotify.com/album/02isoYU4YjCm1SpBhuZq8J) | 3:12 | 2026-10-26 |  |
 | [Neeharam](https://open.spotify.com/track/1ryRbjOvpNCKHQrmhH5Ha5) | [Anurag Vinod](https://open.spotify.com/artist/1A6anyCbedTpsecKOWxPgy), [Hafam izml](https://open.spotify.com/artist/12q1fQUPRNEwZjj8pardlq) | [Neeharam](https://open.spotify.com/album/2e7iu57pGiNdfu4YSPKe4x) | 2:30 | 2024-08-28 | 2025-04-22 |
 | [Neela Kavarey](https://open.spotify.com/track/0itVbkKH8mWv7Oxk3Zurqx) | [Toby Ignatious](https://open.spotify.com/artist/6VU3YKjIkdGNVBqHnbvEfC), [Indulekha Warrier](https://open.spotify.com/artist/3xWYC9Ongag29dyWUaaiAl), [Rap Kid India](https://open.spotify.com/artist/40KXGueq8yPOb6dtZD6QmA) | [Neela Kavarey](https://open.spotify.com/album/66WsMnChreMEN2x0FbVWZW) | 3:47 | 2022-06-23 | 2023-07-28 |
@@ -561,6 +562,7 @@
 | [Uyire](https://open.spotify.com/track/3ZyDq4gEu7MVDFyoEXwq9X) | [Zeusheelan](https://open.spotify.com/artist/1qfr8yoyXA3bnan7cexvSN), [Abhi Sulaimani](https://open.spotify.com/artist/6OCXNGT9pE7hOScBz8RSOp) | [Uyire](https://open.spotify.com/album/4Tg0keyVKad01TmwNVQSXH) | 3:17 | 2024-08-16 | 2024-12-13 |
 | [Uyire Unarve](https://open.spotify.com/track/5J0tFhL40iZja1lANvwtx1) | [Anantha K Radhakrishnan](https://open.spotify.com/artist/7M6xS5d9xOeSXqT0MSa1eO), [Philip John](https://open.spotify.com/artist/3KJlnaqGQYbxDGONy1yR1S), [Viswanath Balakrishnan](https://open.spotify.com/artist/1efU7D8NwlepsDkC3SDwm7) | [Uyire Unarve](https://open.spotify.com/album/5fLw9TRhj8eTSHLxwLOCXP) | 3:43 | 2025-06-30 | 2025-08-02 |
 | [Vaa Nee Vaa](https://open.spotify.com/track/4vQefItF5lcMJhRBjTmICk) | [Kishawn](https://open.spotify.com/artist/7apJKSnsatIWY5brBenbA0), [Cozzy](https://open.spotify.com/artist/5wbotL8r54GNzca15JjKa5) | [Vaa Nee Vaa](https://open.spotify.com/album/4oBGVlbfcJ2x6r4ZQBC2Ey) | 3:17 | 2024-05-13 | 2024-06-01 |
+| [Vaanaville](https://open.spotify.com/track/71PPfteAiTzbuRKC8BdLJs) | [Sradha Dinesh](https://open.spotify.com/artist/2evUO8LYeZxp5rXfHsbucE), [M\. Jayachandran](https://open.spotify.com/artist/67ra8R8hw9NkDyBaJBS2j6), [Rafeeq Ahamed](https://open.spotify.com/artist/0XeydqmCIhwtjgY4NA8821) | [Vaanaville](https://open.spotify.com/album/1nenuAcmfQ73gNDHYQ7fX0) | 2:54 | 2026-12-11 |  |
 | [Vaanil Nila](https://open.spotify.com/track/2RaJo1HIKjyMjxZYJ2HdME) | [Anusree Deepak](https://open.spotify.com/artist/25iCaIN4jpNT7K37yeSTPa) | [Vaanil Nila](https://open.spotify.com/album/1dnXlWoQzKtze8d9Uj6zcJ) | 3:56 | 2024-03-28 | 2024-07-23 |
 | [Vaanolam](https://open.spotify.com/track/6w5luOuo8Ru43oYE7doKc6) | [43 Miles](https://open.spotify.com/artist/6ohJQGbY9OlGq7wC13gZZT), [Bhagta Singh](https://open.spotify.com/artist/1nt2kew8JwGbZ8dz3Ze8KR) | [Vaanolam](https://open.spotify.com/album/2ddNzpIsqsYbsxV0ffeSNc) | 4:14 | 2026-04-20 | 2026-08-20 |
 | [Vaarkadal](https://open.spotify.com/track/457AZM8fq9yR2yRfRRrD9N) | [The Non Violinist Project](https://open.spotify.com/artist/0yWjRJpQnQb3oANLj2QhKb), [K\. S\. Harisankar](https://open.spotify.com/artist/4JXqxFqi9dxlsiXKZhKvzB) | [Vaarkadal](https://open.spotify.com/album/2TYy2MAcm8czR5fXD1Ayxp) | 4:25 | 2023-10-10 | 2025-10-11 |

@@ -733,6 +733,36 @@
     },
     {
       "album": {
+        "name": "BATE COXA",
+        "url": "https://open.spotify.com/album/6I4RYv1K4D9lgbVxHvhipa"
+      },
+      "artists": [
+        {
+          "name": "PEDRO SAMPAIO",
+          "url": "https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1"
+        },
+        {
+          "name": "Mc Iguinho Ct",
+          "url": "https://open.spotify.com/artist/3oAVbOfRvgOoCAEKnpohSo"
+        },
+        {
+          "name": "Gordinho Bolado",
+          "url": "https://open.spotify.com/artist/6yiZkjeldEjFFhIaXj3w77"
+        },
+        {
+          "name": "MC Marsha",
+          "url": "https://open.spotify.com/artist/6jlX5Md4XM8Qpz86CRnwxP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126911,
+      "name": "BATE COXA",
+      "url": "https://open.spotify.com/track/6GhMk1USRZ7O6zBbNQRweX"
+    },
+    {
+      "album": {
         "name": "BbY WOW",
         "url": "https://open.spotify.com/album/5nxte76LzyziSGXcU7qwq8"
       },
@@ -1306,7 +1336,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 421269,
       "name": "Choosin' Texas",
       "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
@@ -1642,7 +1672,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 219200,
       "name": "Cuando El Agua Hirviendo - En Vivo desde Colombia",
       "url": "https://open.spotify.com/track/7vqgovQZfgD6po0vU2uwCv"
@@ -1880,7 +1910,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 252302,
       "name": "Die With A Smile",
       "url": "https://open.spotify.com/track/1Ywk7HecwsfJWy2pxaaQZM"
@@ -2000,6 +2030,28 @@
       "duration_ms": 228152,
       "name": "Doors - Live | Presented by Spotify",
       "url": "https://open.spotify.com/track/58IPn4pi5Rlypi69p3Oica"
+    },
+    {
+      "album": {
+        "name": "Dracula (with JENNIE) [Live from Boston]",
+        "url": "https://open.spotify.com/album/6fGtfYZgNZnGz9Mg1gBE1j"
+      },
+      "artists": [
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "JENNIE",
+          "url": "https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215296,
+      "name": "Dracula (with JENNIE) - Live from Boston",
+      "url": "https://open.spotify.com/track/61Hlh57AXXnJkbkxuCopMG"
     },
     {
       "album": {
@@ -3124,7 +3176,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 273207,
       "name": "Hell Nah",
       "url": "https://open.spotify.com/track/0SnwV3ybEI5G93zD8OyYJo"
@@ -5024,7 +5076,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 222485,
       "name": "NEON",
       "url": "https://open.spotify.com/track/7jxvTuayRsXvlmh2U0L7yf"
@@ -5774,7 +5826,7 @@
       ],
       "date_added": "2026-09-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 149418,
       "name": "Postinho de Gasolina",
       "url": "https://open.spotify.com/track/6UZq14fcGEzuMvnryb02He"
@@ -6132,7 +6184,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 177383,
       "name": "Run Rudolph Run",
       "url": "https://open.spotify.com/track/0uhkvR6x5bCtRGaKRwH8t9"
@@ -7764,7 +7816,7 @@
       ],
       "date_added": "2026-10-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 290718,
       "name": "Vuelve",
       "url": "https://open.spotify.com/track/55JGFPfzflPicYMXvpKeig"

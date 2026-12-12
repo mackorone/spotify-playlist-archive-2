@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAACPwBPZIAZOrQkY0byDfSX3",
+  "snapshot_id": "axnrgAAAAACPbh4fmkoEpSTPDURDy+oi",
   "tracks": [
     {
       "added_at": null,
@@ -282,15 +282,11 @@
         {
           "name": "Sofie Birch",
           "url": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
-        },
-        {
-          "name": "Alfred Bundgaard",
-          "url": "https://open.spotify.com/artist/3HhLZ0jfYi0Og65mYA2tKs"
         }
       ],
-      "duration_ms": 56473,
-      "name": "Kyakalia",
-      "url": "https://open.spotify.com/track/5jsSQZEUgzOmiMyI1JFnEx"
+      "duration_ms": 247629,
+      "name": "Juaduddanya",
+      "url": "https://open.spotify.com/track/7k4PPInBDLOfPUvuQx6CKK"
     },
     {
       "added_at": null,
@@ -358,11 +354,15 @@
         {
           "name": "Sofie Birch",
           "url": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
+        },
+        {
+          "name": "Alfred Bundgaard",
+          "url": "https://open.spotify.com/artist/3HhLZ0jfYi0Og65mYA2tKs"
         }
       ],
-      "duration_ms": 247629,
-      "name": "Juaduddanya",
-      "url": "https://open.spotify.com/track/7k4PPInBDLOfPUvuQx6CKK"
+      "duration_ms": 56473,
+      "name": "Kyakalia",
+      "url": "https://open.spotify.com/track/5jsSQZEUgzOmiMyI1JFnEx"
     },
     {
       "added_at": null,
@@ -720,9 +720,9 @@
           "url": "https://open.spotify.com/artist/2xV4z30ITk9LqUk1GKYlrR"
         }
       ],
-      "duration_ms": 270004,
-      "name": "Geor Lu",
-      "url": "https://open.spotify.com/track/1nYNVpBxfslusoIZHJyvXR"
+      "duration_ms": 295789,
+      "name": "The Journey",
+      "url": "https://open.spotify.com/track/7ncpJdSRl6DYSA6vw4vhbg"
     }
   ],
   "unique_name": "This Is Sofie Birch",

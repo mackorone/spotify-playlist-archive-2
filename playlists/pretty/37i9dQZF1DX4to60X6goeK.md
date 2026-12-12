@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4to60X6goeK.md) - [plain]
 
 > Go hard or go home\. Cover: SOTA
 
-[Spotify](https://open.spotify.com/user/spotify) - 77,475 likes - 55 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 77,481 likes - 55 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,8 +34,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4to60X6goeK.md) - [plain]
 | 24 | [Energy In Motion \- A.M.C Remix](https://open.spotify.com/track/2p0La37C82W5Nsfarwx2xe) | [Circadian](https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE), [A.M.C](https://open.spotify.com/artist/5DygptUY6coQHpmgFfISzQ) | [Energy In Motion \(A.M.C Remix\)](https://open.spotify.com/album/5iMr6Uas4a1sL2PZjJDpDB) | 3:03 |
 | 25 | [Sientelo \- Sota & Circadian Remix](https://open.spotify.com/track/2G1ePysdwwjtoxB0qSacjd) | [Mefjus](https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj), [Camo & Krooked](https://open.spotify.com/artist/2N8IPNZTiNo3nj4mreOlHU), [SOTA](https://open.spotify.com/artist/78UYwUXnotbqcp2NTxjujP), [Circadian](https://open.spotify.com/artist/1YrGu3E2y8jG5JJFlDEWFE) | [Sientelo \(Sota & Circadian Remix\)](https://open.spotify.com/album/3nRCHcfRdwHgKkYyYYYj4h) | 3:57 |
 | 26 | [Here For You](https://open.spotify.com/track/11OMHCCxjfjbdiP5EXRvsY) | [Macky Gee](https://open.spotify.com/artist/5EDztvTkyoKtK0ZdEdhOFx), [KRITIKAL](https://open.spotify.com/artist/10feVbXaLX6SFyu8sCMi5S) | [Here For You](https://open.spotify.com/album/16rUalTYqLriazFBIgM6EE) | 3:22 |
-| 27 | [Planet Dust \- Latte Remix](https://open.spotify.com/track/2mWKhxXzTebK51PqWoDsVv) | [Bad Company UK](https://open.spotify.com/artist/4AAf6BI1IJxvkqv98mDHin), [Latte](https://open.spotify.com/artist/63RlEaEuJxvoGSoO7nBQK3) | [Planet Dust \(Latte Remix\)](https://open.spotify.com/album/6lveuYxSFFgdgL1VMOGiJT) | 5:58 |
-| 28 | [Feel The Pulse](https://open.spotify.com/track/6l0VAs8qEzsGh1mqusoQQx) | [Mozey](https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0) | [Feel The Pulse](https://open.spotify.com/album/11EmKfSdfbhFslAWgr9EAQ) | 3:20 |
+| 27 | [Feel The Pulse](https://open.spotify.com/track/6l0VAs8qEzsGh1mqusoQQx) | [Mozey](https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0) | [Feel The Pulse](https://open.spotify.com/album/11EmKfSdfbhFslAWgr9EAQ) | 3:20 |
+| 28 | [Planet Dust \- Latte Remix](https://open.spotify.com/track/2mWKhxXzTebK51PqWoDsVv) | [Bad Company UK](https://open.spotify.com/artist/4AAf6BI1IJxvkqv98mDHin), [Latte](https://open.spotify.com/artist/63RlEaEuJxvoGSoO7nBQK3) | [Planet Dust \(Latte Remix\)](https://open.spotify.com/album/6lveuYxSFFgdgL1VMOGiJT) | 5:58 |
 | 29 | [Outlaw](https://open.spotify.com/track/1dgTcXVMLvp0aeiBFPtW9a) | [Flowidus](https://open.spotify.com/artist/410Yzyq0DmhJImIxqy5wOC), [Frisco](https://open.spotify.com/artist/1AKNroq6zJX4DlJaA0dcKw) | [Outlaw](https://open.spotify.com/album/1CmpfvkAdZF2M3X25bwsWQ) | 2:57 |
 | 30 | [Terminal](https://open.spotify.com/track/2XvCUARbXSwjGRcnZcae8n) | [Sudley](https://open.spotify.com/artist/56BZYfbCbGZfo1EZt3XYqn), [Loboski](https://open.spotify.com/artist/6GzqzmyvgpTUPzIOpJfVeS), [ShockOne](https://open.spotify.com/artist/1yShtQaHjChbToQboKRzgH), [Hanne Mjøen](https://open.spotify.com/artist/2xDZ8qyyE2Ti4wL1Ob1T7V) | [Terminal](https://open.spotify.com/album/1HbxyMY0nIc5irTOpPXYU2) | 3:46 |
 | 31 | [USB](https://open.spotify.com/track/3GfLEp6Cj3al4Zjk1t2EXN) | [Born On Road](https://open.spotify.com/artist/7HEalvJ7jjJXVRTy3dSI5z), [Disrupta](https://open.spotify.com/artist/6VJ0MDdr6OO6ih2TKP5g2G), [Carasel](https://open.spotify.com/artist/4tKJAusQAI9xHrHyDUTf0f) | [USB](https://open.spotify.com/album/6p8Sc2FVKeIYUHUuEdp6cA) | 3:35 |

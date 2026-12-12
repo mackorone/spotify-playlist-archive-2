@@ -4303,6 +4303,32 @@
     },
     {
       "album": {
+        "name": "CHECK AM",
+        "url": "https://open.spotify.com/album/5wKWzih2rHgBJnqEBXVKkW"
+      },
+      "artists": [
+        {
+          "name": "Underdawgbuju",
+          "url": "https://open.spotify.com/artist/7AnhbFWPi3VF898FmfBrNu"
+        },
+        {
+          "name": "ARTSALGHUL",
+          "url": "https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf"
+        },
+        {
+          "name": "CantStopFiends",
+          "url": "https://open.spotify.com/artist/5VDuna2LcvzremnKJzU45r"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175921,
+      "name": "CHECK AM",
+      "url": "https://open.spotify.com/track/6BUtPd1sLRb50AmsCgIpX1"
+    },
+    {
+      "album": {
         "name": "Check It",
         "url": "https://open.spotify.com/album/2kUbBBPDfAzMMpAFIeL9eK"
       },
@@ -18792,7 +18818,7 @@
       ],
       "date_added": "2025-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 158537,
       "name": "ROCK & SLIDE",
       "url": "https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc"

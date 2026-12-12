@@ -376,7 +376,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 145655,
       "name": "AHORA",
       "url": "https://open.spotify.com/track/1Re81w8xdZjUNuRu1AUSoL"
@@ -6562,7 +6562,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 251718,
       "name": "FUCKOUTMYFACE!",
       "url": "https://open.spotify.com/track/4rLMKhSiVqAlyvcOCiiJrB"
@@ -8255,6 +8255,28 @@
     },
     {
       "album": {
+        "name": "Holy",
+        "url": "https://open.spotify.com/album/1AyQEeAOlP2dYXyxcogrJd"
+      },
+      "artists": [
+        {
+          "name": "St. Mary",
+          "url": "https://open.spotify.com/artist/053q2D9p8VzxaIzwGZhCUM"
+        },
+        {
+          "name": "Brieanna Grace",
+          "url": "https://open.spotify.com/artist/5tpQ8DM8YGZRtBI0zyxTwg"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217600,
+      "name": "Holy",
+      "url": "https://open.spotify.com/track/46PQfChsuZZdk4I4BVtUQB"
+    },
+    {
+      "album": {
         "name": "holy ghost",
         "url": "https://open.spotify.com/album/0H9k8NduBG5dcan4V1FJ6m"
       },
@@ -8412,6 +8434,32 @@
       "duration_ms": 192000,
       "name": "HOT MESS",
       "url": "https://open.spotify.com/track/33BwCfvKWzQR3J7m5mLfYH"
+    },
+    {
+      "album": {
+        "name": "HOV",
+        "url": "https://open.spotify.com/album/2jN23D6JluRblgJCAbpuIZ"
+      },
+      "artists": [
+        {
+          "name": "Acyan",
+          "url": "https://open.spotify.com/artist/0o70ZPcBroPuIcUOOLWDI4"
+        },
+        {
+          "name": "Synova",
+          "url": "https://open.spotify.com/artist/0nZkBPxczfHoKnG6SKOHFd"
+        },
+        {
+          "name": "Crumb Pit",
+          "url": "https://open.spotify.com/artist/7FB7TG2lBUfqoNQlWz7z1I"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212571,
+      "name": "HOV",
+      "url": "https://open.spotify.com/track/6e96ziJlVASp9zKcwIcETm"
     },
     {
       "album": {
@@ -9784,6 +9832,28 @@
       "duration_ms": 211875,
       "name": "Kaleidoscope (Feat. Crystalline)",
       "url": "https://open.spotify.com/track/10dLRZ7GCIXEuUuONkNcxI"
+    },
+    {
+      "album": {
+        "name": "KAMIKAZE",
+        "url": "https://open.spotify.com/album/6NgxvCz3BahT1oRfJDSddE"
+      },
+      "artists": [
+        {
+          "name": "Yellow Claw",
+          "url": "https://open.spotify.com/artist/47z7ZrgFoBvVpCnElCE3Zh"
+        },
+        {
+          "name": "REXY=DEXY",
+          "url": "https://open.spotify.com/artist/2dDxUopU3lpeumfdSzsICh"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142454,
+      "name": "KAMIKAZE",
+      "url": "https://open.spotify.com/track/5PrqlvHvwHORhEv4upFwmO"
     },
     {
       "album": {
@@ -14098,7 +14168,7 @@
       ],
       "date_added": "2025-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 144545,
       "name": "POWER",
       "url": "https://open.spotify.com/track/0P5KTcGLQludTZtkKoUOjK"
@@ -14954,6 +15024,24 @@
       "duration_ms": 133150,
       "name": "Rise",
       "url": "https://open.spotify.com/track/2EfDJpX1h3fB2MLc2Uos4k"
+    },
+    {
+      "album": {
+        "name": "ROCK THE SHOW",
+        "url": "https://open.spotify.com/album/2oqFlG2gnv8jQor9sS0Iz9"
+      },
+      "artists": [
+        {
+          "name": "Smiles Only",
+          "url": "https://open.spotify.com/artist/2GD3xojMjzhl9u3WoVmMgn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178302,
+      "name": "ROCK THE SHOW",
+      "url": "https://open.spotify.com/track/2b8Z5ybMgXz2PoECI6Tmw5"
     },
     {
       "album": {
@@ -18288,7 +18376,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 171428,
       "name": "Throw Ya Body",
       "url": "https://open.spotify.com/track/5f3KMJbhhUJl1S3deq0P6C"
@@ -18977,6 +19065,28 @@
     },
     {
       "album": {
+        "name": "Trunk Talk",
+        "url": "https://open.spotify.com/album/1gd604oowi4iGAA88qxBT5"
+      },
+      "artists": [
+        {
+          "name": "Fabian Mazur",
+          "url": "https://open.spotify.com/artist/5BBBDm18Y0TCRXZggaOnZG"
+        },
+        {
+          "name": "BLVZE",
+          "url": "https://open.spotify.com/artist/2FAwXIzmUIwtmYsUb5V1i2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140869,
+      "name": "Trunk Talk",
+      "url": "https://open.spotify.com/track/2BtPacL6Km4W6anpIm8eON"
+    },
+    {
+      "album": {
         "name": "Trust",
         "url": "https://open.spotify.com/album/3EhdaJvRBADR4RKhY7jpsg"
       },
@@ -19348,7 +19458,7 @@
       ],
       "date_added": "2024-08-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 238344,
       "name": "UH OH!",
       "url": "https://open.spotify.com/track/4hd3nmmHJ53ztZllQG6CQl"

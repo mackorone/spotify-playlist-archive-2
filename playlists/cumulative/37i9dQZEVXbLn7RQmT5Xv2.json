@@ -5386,7 +5386,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-30",
+      "date_removed": null,
       "duration_ms": 212155,
       "name": "Estanna,",
       "url": "https://open.spotify.com/track/1SIUMgwbaOVdSi5CZ4zOc6"
@@ -7310,6 +7310,24 @@
       "duration_ms": 195048,
       "name": "Hayaty Msh Tamam",
       "url": "https://open.spotify.com/track/5P1lXXSESjRau7dg9l6egg"
+    },
+    {
+      "album": {
+        "name": "Hayrgaaly",
+        "url": "https://open.spotify.com/album/0lgmOqDGkzl2UpihGKLnlG"
+      },
+      "artists": [
+        {
+          "name": "Houda",
+          "url": "https://open.spotify.com/artist/3fyqTnSY7KwpOnO6zdHPVH"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 175485,
+      "name": "Hayrgaaly",
+      "url": "https://open.spotify.com/track/0wfov9xTSmfPuMod6yer54"
     },
     {
       "album": {
@@ -10784,7 +10802,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 217222,
       "name": "Men Gheir Kalam",
       "url": "https://open.spotify.com/track/55edd3SDyaoCC8pZ9xhwFz"
@@ -11626,7 +11644,7 @@
       ],
       "date_added": "2026-07-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 224341,
       "name": "Msh Fare2ly",
       "url": "https://open.spotify.com/track/1ioPKsnpJvlHtqwENYKL3m"
@@ -14478,7 +14496,7 @@
       ],
       "date_added": "2023-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 183550,
       "name": "Seven (feat. Latto) (Explicit Ver.)",
       "url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN"
@@ -18738,7 +18756,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 146546,
       "name": "\u0627\u0644\u0634\u0628\u0627\u0628 \u0646\u0628\u0627\u0631\u0647",
       "url": "https://open.spotify.com/track/19nPJug5eehrQp5SyoAu0k"
@@ -19830,7 +19848,7 @@
       ],
       "date_added": "2025-04-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 292097,
       "name": "\u0628\u062e\u0627\u0641 \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0633\u064a\u062f \u0627\u0644\u0646\u0627\u0633",
       "url": "https://open.spotify.com/track/0fHBJnmzWkOhfkbKGBTVlW"
@@ -22038,7 +22056,7 @@
       ],
       "date_added": "2026-03-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-23",
+      "date_removed": null,
       "duration_ms": 292577,
       "name": "\u0637\u0648\u0644 \u0645\u0646\u0627 \u0639\u0627\u0644\u064a \u0637\u0648\u0644 \u0645\u0646\u0627 \u0646\u0627\u062c\u062d",
       "url": "https://open.spotify.com/track/2lLBXnu9xIPx2JIsiRqon1"

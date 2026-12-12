@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X5WuBxE8Iy.md) - [plain]
 
 > Las mejores canciones de Princesas de Disney.
 
-[Spotify](https://open.spotify.com/user/spotify) - 209,342 likes - 59 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 209,379 likes - 59 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1X5WuBxE8Iy.md) - [plain]
 | 15 | [Veo en ti la luz](https://open.spotify.com/track/199LDzwbUTc2wEroyRxhBM) | [Chayanne](https://open.spotify.com/artist/1JbemQ1fPt2YmSLjAFhPBv), [DANNA](https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc) | [Enredados](https://open.spotify.com/album/22WkSpR8xE9VIwYutklC6Q) | 3:37 |
 | 16 | [Muéstrate](https://open.spotify.com/track/043l1DXTiAQYsixo3AUljB) | [Carmen Sarahi](https://open.spotify.com/artist/2q8I4WTdPTd07a0IsKLch7), [Leslie Gil](https://open.spotify.com/artist/49ZuYrgwwXclwGvNpQshlI) | [Frozen 2 \(Banda Sonora Original en Español/Edición Deluxe\)](https://open.spotify.com/album/1ltVI90usp38HOd7QmSSD2) | 4:20 |
 | 17 | [¿Y Si Hacemos Un Muñeco?](https://open.spotify.com/track/3vAkxLPdOML7BEl0tUaB5z) | [Romina Marroquín Payró](https://open.spotify.com/artist/5f0gcyyPRCUTePOs4YRT5Y), [Sara Paula Gómez Arias](https://open.spotify.com/artist/2eR6JJZdUg8R3TB8LLdaxT), [Andrea Rebeca Gómez Arias](https://open.spotify.com/artist/2lIwN9VYopnWydLL1Gz4z0) | [Frozen: Una Aventura Congelada \(Banda Sonora Original\)](https://open.spotify.com/album/5lTQwTqH8ItAw7zhuQiNvO) | 3:26 |
-| 18 | [Hasta vencer](https://open.spotify.com/track/7BdR0he8VuKnBK94I8FlWf) | [Danna Paola](https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB) | [Raya y el Último Dragón \(Banda Sonora Original en Español\)](https://open.spotify.com/album/2oZQAdZR7MN3FAqyjamR0B) | 3:44 |
+| 18 | [Hasta vencer](https://open.spotify.com/track/7BdR0he8VuKnBK94I8FlWf) | [DANNA](https://open.spotify.com/artist/3Lk8ifX8dLKXls1ZCZAHgc) | [Raya y el Último Dragón \(Banda Sonora Original en Español\)](https://open.spotify.com/album/2oZQAdZR7MN3FAqyjamR0B) | 3:44 |
 | 19 | [Un Deseo en Mí](https://open.spotify.com/track/76pSjb8dSV1ZQ05mGWGDvV) | [Mariana Dávila](https://open.spotify.com/artist/2KdBD7KTyXqgxu5klRWJbL) | [Blanca Nieves \(Banda Sonora Original\)](https://open.spotify.com/album/5P0ab0UkCa07CU0LNXdCSc) | 4:51 |
 | 20 | [Soñar es Desear](https://open.spotify.com/track/1eTquW56GSXv7UOvv0hLFl) | [Nathalia Sosa](https://open.spotify.com/artist/1XfewjoYSCvCrLBXRsqM8I) | [La Cenicienta \(Banda Sonora Original en Español\)](https://open.spotify.com/album/3T3oHdX6EzhQ3YTOjpsnek) | 4:34 |
 | 21 | [La Bella](https://open.spotify.com/track/6z0687KHfVEvwLDgiGqn3Q) | [Armando Gama](https://open.spotify.com/artist/7sHSKikLuN6YhREK9wzeRa), [Lourdes Ambriz](https://open.spotify.com/artist/1VtDgBFZJtPND0gzAqP1aQ) | [La Bella y la Bestia](https://open.spotify.com/album/1gvcOpncxT71bZSKllfOvF) | 5:09 |

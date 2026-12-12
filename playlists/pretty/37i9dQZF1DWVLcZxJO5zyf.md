@@ -2,14 +2,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVLcZxJO5zyf.md) - [plain]
 
 ### [Pop Brasil](https://open.spotify.com/playlist/37i9dQZF1DWVLcZxJO5zyf)
 
-> Ouça todas as novidades e hits do pop br aqui e agora! Foto: LUDMILLA
+> Ouça todas as novidades e hits do pop br aqui e agora! Foto: Paige, Pabllo Vittar
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,224,545 likes - 50 songs - 2 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,224,248 likes - 50 songs - 2 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Bi Festinha](https://open.spotify.com/track/4TODvJGQ6l1HmtpgyPrGbl) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi), [HITMAKER](https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg), [Puterrier](https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB) | [Bi Festinha](https://open.spotify.com/album/6ux1QRc7s8cSkHIdZdMoUN) | 2:28 |
-| 2 | [BRASIL](https://open.spotify.com/track/04uTNUYEqaKRQVsf4Fo3u8) | [Paige](https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9), [Pabllo Vittar](https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV) | [BRASIL](https://open.spotify.com/album/5iGu3GN11sBE0ilqtj20bc) | 2:43 |
+| 1 | [BRASIL](https://open.spotify.com/track/04uTNUYEqaKRQVsf4Fo3u8) | [Paige](https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9), [Pabllo Vittar](https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV), [PS](https://open.spotify.com/artist/5iktjCeO7xYp63JGwmxP68) | [BRASIL](https://open.spotify.com/album/5iGu3GN11sBE0ilqtj20bc) | 2:43 |
+| 2 | [Bi Festinha](https://open.spotify.com/track/4TODvJGQ6l1HmtpgyPrGbl) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi), [HITMAKER](https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg), [Puterrier](https://open.spotify.com/artist/0zbO4WWM2wJM3ulFmCbMwB) | [Bi Festinha](https://open.spotify.com/album/6ux1QRc7s8cSkHIdZdMoUN) | 2:28 |
 | 3 | [Língua Particular](https://open.spotify.com/track/6PCe1vxHNosWwo0VKNv6SM) | [Jão](https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2) | [Língua Particular](https://open.spotify.com/album/6pgu4edJDA41eE9OobFwT4) | 2:52 |
 | 4 | [Mon Amour](https://open.spotify.com/track/69lnNVsVKJs3yrfv06UZtI) | [Baco Exu do Blues](https://open.spotify.com/artist/78nr1pVnDR7qZH6QbVMYZf), [Marina Sena](https://open.spotify.com/artist/0nFdWpwl7h6fp3ADRyG14L) | [Mon Amour](https://open.spotify.com/album/7CGVeBieYqzryYS7HIUwQB) | 4:29 |
 | 5 | [SAFADINHA](https://open.spotify.com/track/7aglJSRx0urVMXE9IIUffp) | [DJ TOPO](https://open.spotify.com/artist/0xj9MJx9r0wO2o4aqdergP), [MC LUUKY](https://open.spotify.com/artist/70jpkgy5oGT4YjaGFpCpk7), [MC Meno K](https://open.spotify.com/artist/1CbQrKvCpEnekM3QMGJtXK), [MC Kevin o Chris](https://open.spotify.com/artist/2UMj7NCbuqy1yUZmiSYGjJ), [Mc Gw](https://open.spotify.com/artist/0f1IECbrVV952unZkzrsg2) | [SAFADINHA](https://open.spotify.com/album/2DfEis3RFIoPuf99my8jW5) | 2:25 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVLcZxJO5zyf.md) - [plain]
 | 49 | [CAJU](https://open.spotify.com/track/7tmvvRmUqzCRjRx9ub8K7i) | [Liniker](https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C) | [CAJU](https://open.spotify.com/album/1HRONdLhKvok05NgMKtKpj) | 4:26 |
 | 50 | [Amor Traumatizado](https://open.spotify.com/track/6Tlsi4Nx5kVBkjKnAwxZVH) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [Amor Traumatizado](https://open.spotify.com/album/1mn2Kwp5yl0ztp2JkPGnKB) | 3:10 |
 
-Snapshot ID: `AAAAAAMqRhV61ugM6Ejl9WSDpw7KoB0r`
+Snapshot ID: `AAAAALo5OHSJjY7PN7j/wKfStfexpXsQ`

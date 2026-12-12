@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ifvbzG8ryV.md) - [plain]
 
 > From the LGBTQIA+ songwriters that make the music happen\. This month's cover: <a href="spotify:artist:6kpQQUxQqxZEXaaWEoFdhY">Chris Housman</a>
 
-[Spotify](https://open.spotify.com/user/spotify) - 6,191 likes - 50 songs - 2 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 6,193 likes - 50 songs - 2 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ifvbzG8ryV.md) - [plain]
 | 49 | [The Fight](https://open.spotify.com/track/5UQJYPk5sDzQMlKP1Muf1e) | [MARIS](https://open.spotify.com/artist/4s4sHVaj6CRcClZ7SFSKzE) | [The Fight](https://open.spotify.com/album/2TWeSO79Hf1fBTX6gDWdvl) | 2:22 |
 | 50 | [Salt Water Taffy](https://open.spotify.com/track/2MuY7Djj8hqZeQFic3dY9a) | [MARIS](https://open.spotify.com/artist/4s4sHVaj6CRcClZ7SFSKzE) | [Salt Water Taffy](https://open.spotify.com/album/7z9LxFMfUtFV6YGyZHhdHR) | 3:26 |
 
-Snapshot ID: `AAAAAP2OM3d8bcWu3rY0xwRKYCxf49iW`
+Snapshot ID: `AAAAAHE+2jcuoo9WKgac0uyqeqRuuv7O`

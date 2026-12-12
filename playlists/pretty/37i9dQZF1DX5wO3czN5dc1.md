@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5wO3czN5dc1.md) - [plain]
 
 > The heartbeat of Afro House from Africa and around the globe\. Cover: Karyendasoul
 
-[Spotify](https://open.spotify.com/user/spotify) - 16,653 likes - 95 songs - 7 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 16,683 likes - 95 songs - 7 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

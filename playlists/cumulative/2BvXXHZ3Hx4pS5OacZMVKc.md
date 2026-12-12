@@ -4,7 +4,7 @@
 
 > Level up your gaming with the best copyright\-free music from NCS \(NoCopyrightSounds\)\. Epic EDM, electronic anthems, bass and high\-energy tracks for gaming videos, YouTube, Twitch streams and more\. Updated regularly with fresh releases and fan favourites\. 🎮
 
-617 songs - 1 day 7 hr 56 min
+618 songs - 1 day 7 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -605,6 +605,7 @@
 | [Whiplash](https://open.spotify.com/track/64spXyGyh0oONfSnNvuz12) | [Cartoon](https://open.spotify.com/artist/2sf28o6euxEDpYkG9dMtuM), [AC13](https://open.spotify.com/artist/2JckSanHaR24IYLgQv60zn), [Emily J](https://open.spotify.com/artist/5ChprbFpHquoq5pkUUdY0v), [Blooom](https://open.spotify.com/artist/3Xtaqhj8MygkfndSArQOOS) | [Cartoon & Friends](https://open.spotify.com/album/2V7zOBOVXHNo3gMx2zLTPC) | 3:31 | 2025-07-25 |  |
 | [Whole](https://open.spotify.com/track/6v7RCySsjhaWD3DZkJVrDg) | [Chime](https://open.spotify.com/artist/3hMTYaexWgGkXqvbkt6EIS), [Adam Tell](https://open.spotify.com/artist/1t8LijuXy59r0O5qlLkENl) | [Whole](https://open.spotify.com/album/0TJXxHF8PWFGmNAYcHrRiZ) | 3:34 | 2023-08-10 | 2026-11-23 |
 | [Whole](https://open.spotify.com/track/73DmcSaBplWoWpbhqyXJss) | [Chime](https://open.spotify.com/artist/3hMTYaexWgGkXqvbkt6EIS), [Adam Tell](https://open.spotify.com/artist/1t8LijuXy59r0O5qlLkENl) | [Whole](https://open.spotify.com/album/55d8NOpxpXGCxMkWJEpxrh) | 3:34 | 2026-11-22 |  |
+| [why couldn't you stay](https://open.spotify.com/track/44DzufMsKzqhcL0mXngBT7) | [vinter](https://open.spotify.com/artist/6t2jsqfuSymmmvx1cQfKGs) | [why couldn't you stay](https://open.spotify.com/album/62WHyeUxoyD7NzoU5loa0D) | 2:53 | 2026-12-11 |  |
 | [Why Do I?](https://open.spotify.com/track/1Gu59x6e4HxdKPbsQmad4p) | [Unknown Brain](https://open.spotify.com/artist/0okpgBQamDqOZazBeH0J3I), [Bri Tolani](https://open.spotify.com/artist/1n3vQMwMRpRdCo5zq8huw0) | [Why Do I?](https://open.spotify.com/album/1izaNybcqFIB7w3V5Gu3bG) | 3:43 | 2026-11-22 |  |
 | [Why We Lose](https://open.spotify.com/track/3uS7A81hjNbb17bbRlqhYi) | [Cartoon](https://open.spotify.com/artist/2sf28o6euxEDpYkG9dMtuM), [Jéja](https://open.spotify.com/artist/7BOIhtXWB8DCWOykIHF2dh), [Coleman Trapp](https://open.spotify.com/artist/3GI8jWO0jwqs0qX3OtlbqY) | [Why We Lose](https://open.spotify.com/album/4NOpJmOAWCEWqv9ZOROhrj) | 3:17 | 2026-11-22 |  |
 | [Wicked](https://open.spotify.com/track/2ary01sZJ48GEh4M1hIMGU) | [John Kenza](https://open.spotify.com/artist/30CrUB8HTf4VUxhVQZkgHt) | [Wicked](https://open.spotify.com/album/2ri74chigaY5P7sL4APAtX) | 2:52 | 2026-11-22 |  |

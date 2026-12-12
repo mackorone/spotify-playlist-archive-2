@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUofLlXqRWZz.md) - [plain]
 
 > This is Ludovico Einaudi\. The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 785,130 likes - 86 songs - 7 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 785,232 likes - 86 songs - 7 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUofLlXqRWZz.md) - [plain]
 | 32 | [Confesión \- From "A Cielo Abierto" Soundtrack](https://open.spotify.com/track/04NpG3JzX18W94sxDMAt7L) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Confesión \(From "A Cielo Abierto" Soundtrack\)](https://open.spotify.com/album/4Ao1IzLNfYnh9so8pC8jQ1) | 1:34 |
 | 33 | [Four Dimensions](https://open.spotify.com/track/7pbMkDgFy2c2qwiu8iMzNp) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj), [Amsterdam Sinfonietta](https://open.spotify.com/artist/2qx7K1T3gw9J0JTQnaGnBD), [PMCE Parco Della Musica Contempornea Ensemble](https://open.spotify.com/artist/1UFmOYPOSfBvvAylO0zDZb) | [Elements \(Deluxe\)](https://open.spotify.com/album/5jzohQ50TA36qTumAG1rEA) | 4:42 |
 | 34 | [Underwater](https://open.spotify.com/track/1V8aPypxFrIk5TSa8E3qM0) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Underwater](https://open.spotify.com/album/3DT821mYJb7Ore88vA8IOO) | 3:54 |
-| 35 | [The Braid \- From "La Tresse" Soundtrack](https://open.spotify.com/track/0iCbsc00Kx7zgwVT7z9fA5) | [Ludovico Einaudi](https://open.spotify.com/artist/4eE1pndp9eq1epaeDM9ICV) | [Stillness](https://open.spotify.com/album/0KLetudRn0ztkmc6gwJkJu) | 6:04 |
+| 35 | [The Braid \- From "La Tresse" Soundtrack](https://open.spotify.com/track/0iCbsc00Kx7zgwVT7z9fA5) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Stillness](https://open.spotify.com/album/0KLetudRn0ztkmc6gwJkJu) | 6:04 |
 | 36 | [Elegy For The Arctic \- Remastered 2020](https://open.spotify.com/track/6rodOIyxUXZrRfzoNL2vXx) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Undiscovered](https://open.spotify.com/album/13N7JjBSjtRhNZwf6FpsLn) | 2:40 |
 | 37 | [Seven Days Walking / Day 1: Ascent](https://open.spotify.com/track/1Bdgn4nmMlADRQ6DPJh7UM) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj) | [Seven Days Walking \(Day 1\)](https://open.spotify.com/album/1m4GKm4lVNZdA4dHwcr8of) | 5:37 |
 | 38 | [Fuori Dal Mondo \- Remastered 2020](https://open.spotify.com/track/3UzhPHPHbQidgxE8oScTxU) | [Ludovico Einaudi](https://open.spotify.com/artist/2uFUBdaVGtyMqckSeCl0Qj), [Franco Feruglio](https://open.spotify.com/artist/3e1kd1A7mKQmTs7fqX3GPI), [Mauro Loguercio](https://open.spotify.com/artist/21oSJUaw7ESADBnS8I93yK), [Gabriele Baffero](https://open.spotify.com/artist/7eqjIlpFqiZ9iPfIz9LmgX), [Antonello Leofreddi](https://open.spotify.com/artist/1FuRHwvPUBrBnCHF3hzm8y), [Marco Decimo](https://open.spotify.com/artist/11IgISNFApjwaLP6Y64tEz) | [Undiscovered](https://open.spotify.com/album/13N7JjBSjtRhNZwf6FpsLn) | 4:59 |

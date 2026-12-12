@@ -2854,7 +2854,7 @@
       ],
       "date_added": "2022-01-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 208695,
       "name": "A\u017e na m\u011bs\u00edc",
       "url": "https://open.spotify.com/track/3rxHQ7HeJCpiei1d6ANDPW"
@@ -11340,7 +11340,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 223000,
       "name": "d\u0159\u00edv bylo l\u00edp",
       "url": "https://open.spotify.com/track/35qdYRxaMDIvgnKxjwY14c"
@@ -13790,7 +13790,7 @@
       ],
       "date_added": "2026-06-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-05",
+      "date_removed": null,
       "duration_ms": 158000,
       "name": "french tip nails",
       "url": "https://open.spotify.com/track/0Y3KRjSVxpIDz77eRsWbGi"
@@ -16728,7 +16728,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 100377,
       "name": "HIP THRUST",
       "url": "https://open.spotify.com/track/3kjReKinqmvImzc9CAXDGk"
@@ -17108,7 +17108,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -19098,7 +19098,7 @@
       ],
       "date_added": "2025-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 207199,
       "name": "It's Beginning to Look a Lot like Christmas",
       "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
@@ -19416,7 +19416,7 @@
       ],
       "date_added": "2026-07-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 187512,
       "name": "Jan Koller",
       "url": "https://open.spotify.com/track/7bAHmn4F4qOjXk53gWJx7m"
@@ -23142,7 +23142,7 @@
       ],
       "date_added": "2021-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 117146,
       "name": "Let It Snow! Let It Snow! Let It Snow!",
       "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
@@ -25673,6 +25673,24 @@
     },
     {
       "album": {
+        "name": "Metafory",
+        "url": "https://open.spotify.com/album/1T1u468OJ7xsIVnGzPSRHE"
+      },
+      "artists": [
+        {
+          "name": "krasotkin",
+          "url": "https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171789,
+      "name": "Metafory",
+      "url": "https://open.spotify.com/track/3s0oPeW4XBxjeNqxBslcVz"
+    },
+    {
+      "album": {
         "name": "METAMORPHOSIS",
         "url": "https://open.spotify.com/album/3apQZbgVql9mHJlp43jk5D"
       },
@@ -26332,6 +26350,28 @@
       "duration_ms": 252880,
       "name": "Modr\u00e1",
       "url": "https://open.spotify.com/track/6aJ0kNBOQWW4vYfEKyOFEj"
+    },
+    {
+      "album": {
+        "name": "moje superstar",
+        "url": "https://open.spotify.com/album/15xXpdFnJTuCYC0gPrn23k"
+      },
+      "artists": [
+        {
+          "name": "Christian Holler",
+          "url": "https://open.spotify.com/artist/547VyrS94Y7a3Sjq7Eg93u"
+        },
+        {
+          "name": "krasotkin",
+          "url": "https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154565,
+      "name": "moje superstar",
+      "url": "https://open.spotify.com/track/4oSV9NQNqdHkQdDduWqCmI"
     },
     {
       "album": {
@@ -34298,7 +34338,7 @@
       ],
       "date_added": "2022-03-12",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-06",
+      "date_removed": null,
       "duration_ms": 162461,
       "name": "Praha/V\u00edde\u0148",
       "url": "https://open.spotify.com/track/163UXyyrFlAIQapVN3DqIp"
@@ -41392,7 +41432,7 @@
       ],
       "date_added": "2024-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 165618,
       "name": "Svoboda",
       "url": "https://open.spotify.com/track/6QMXFOrO3SLcemX2lGRVP1"
@@ -41678,7 +41718,7 @@
       ],
       "date_added": "2024-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 166299,
       "name": "Syndrom",
       "url": "https://open.spotify.com/track/6gj6FXx7jZXOOdLX4aNaSK"
@@ -43714,7 +43754,7 @@
       ],
       "date_added": "2026-05-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 147428,
       "name": "TINTED WINDOWS",
       "url": "https://open.spotify.com/track/6POwIXzSrKPQvDRjR3buns"
@@ -45354,7 +45394,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 229638,
       "name": "Underneath the Tree",
       "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
@@ -49166,6 +49206,24 @@
       "duration_ms": 175000,
       "name": "YEBEK",
       "url": "https://open.spotify.com/track/64xytapuiEfRgXTY1TnA6C"
+    },
+    {
+      "album": {
+        "name": "yes man",
+        "url": "https://open.spotify.com/album/4FSKa7rfOxItFOl56NQtTb"
+      },
+      "artists": [
+        {
+          "name": "krasotkin",
+          "url": "https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202222,
+      "name": "yes man",
+      "url": "https://open.spotify.com/track/6aUEkJw8A0bfZsAGUj3kBq"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 147058,
+  "num_followers": 147062,
   "original_name": "This Is El Tri",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAACahfDWO3J3KcZ/hfJXaNjX",
+  "snapshot_id": "axnrgAAAAADn7cDzEBg5J1xJnbmcKLXE",
   "tracks": [
     {
       "added_at": null,
@@ -571,6 +571,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Simplemente",
+        "url": "https://open.spotify.com/album/0DEAl6Dhwr8bIITWGVQR2Y"
+      },
+      "artists": [
+        {
+          "name": "El Tri",
+          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
+        }
+      ],
+      "duration_ms": 325706,
+      "name": "San Juanico",
+      "url": "https://open.spotify.com/track/5yfAPz7Qac8QzSLRw4iIdL"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "20 Grandes Exitos",
         "url": "https://open.spotify.com/album/1IAzY9UInupGMgqlkroaPq"
       },
@@ -599,22 +615,6 @@
       "duration_ms": 250893,
       "name": "La raza m\u00e1s chida",
       "url": "https://open.spotify.com/track/0i2V6Z7OWEP7VvA1Dhk3ll"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Simplemente",
-        "url": "https://open.spotify.com/album/0DEAl6Dhwr8bIITWGVQR2Y"
-      },
-      "artists": [
-        {
-          "name": "El Tri",
-          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
-        }
-      ],
-      "duration_ms": 325706,
-      "name": "San Juanico",
-      "url": "https://open.spotify.com/track/5yfAPz7Qac8QzSLRw4iIdL"
     },
     {
       "added_at": null,
@@ -787,26 +787,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Miedo a Volar (Mexa\u00f1ol)",
-        "url": "https://open.spotify.com/album/60GwCZupj2Uq5MIzmBENXC"
-      },
-      "artists": [
-        {
-          "name": "Cirilo",
-          "url": "https://open.spotify.com/artist/3ahJLaOkU33XaaVaqRxpbh"
-        },
-        {
-          "name": "El Tri",
-          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
-        }
-      ],
-      "duration_ms": 241973,
-      "name": "Miedo a Volar - Mexa\u00f1ol",
-      "url": "https://open.spotify.com/track/1uAnNuuyfXZy2Di5y5ZaWU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Una rola para los minusv\u00e1lidos",
         "url": "https://open.spotify.com/album/1gk6tISd64foZA1eWwDnNg"
       },
@@ -819,38 +799,6 @@
       "duration_ms": 237973,
       "name": "Perdedor",
       "url": "https://open.spotify.com/track/6Vuzr2eTcUzHzsynYacaCE"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "El Tri Sinf\u00f3nico II",
-        "url": "https://open.spotify.com/album/23fQNeHs1eHG2nHqBZbshr"
-      },
-      "artists": [
-        {
-          "name": "El Tri",
-          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
-        }
-      ],
-      "duration_ms": 356880,
-      "name": "El blues de la llanta",
-      "url": "https://open.spotify.com/track/22SExSRBRXSD41VYCg71Hx"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Simplemente",
-        "url": "https://open.spotify.com/album/0DEAl6Dhwr8bIITWGVQR2Y"
-      },
-      "artists": [
-        {
-          "name": "El Tri",
-          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
-        }
-      ],
-      "duration_ms": 273400,
-      "name": "S\u00f3pleme usted primero",
-      "url": "https://open.spotify.com/track/1sdKHMIGRYs7FDZvha1wAp"
     },
     {
       "added_at": null,
@@ -875,30 +823,70 @@
     {
       "added_at": null,
       "album": {
-        "name": "De Tripas Corazon",
-        "url": "https://open.spotify.com/album/6Wmf35PuB45Hd0H3ab9Au6"
+        "name": "El Tri Sinf\u00f3nico II",
+        "url": "https://open.spotify.com/album/23fQNeHs1eHG2nHqBZbshr"
       },
       "artists": [
         {
-          "name": "Foco De Atelier",
-          "url": "https://open.spotify.com/artist/5GZzO9MK60ZEQ5iiErfs2A"
+          "name": "El Tri",
+          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
+        }
+      ],
+      "duration_ms": 356880,
+      "name": "El blues de la llanta",
+      "url": "https://open.spotify.com/track/22SExSRBRXSD41VYCg71Hx"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Miedo a Volar (Mexa\u00f1ol)",
+        "url": "https://open.spotify.com/album/60GwCZupj2Uq5MIzmBENXC"
+      },
+      "artists": [
+        {
+          "name": "Cirilo",
+          "url": "https://open.spotify.com/artist/3ahJLaOkU33XaaVaqRxpbh"
         },
         {
           "name": "El Tri",
           "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
-        },
-        {
-          "name": "Alex Lora",
-          "url": "https://open.spotify.com/artist/65jeNkVjlDdEUkPGSFyyNh"
-        },
-        {
-          "name": "Chela Lora",
-          "url": "https://open.spotify.com/artist/5qh2vmAPXtLgMQTq2t1vC7"
         }
       ],
-      "duration_ms": 181654,
-      "name": "De Tripas Corazon",
-      "url": "https://open.spotify.com/track/7IhxmLSsaeCBxhbPGcuNox"
+      "duration_ms": 241973,
+      "name": "Miedo a Volar - Mexa\u00f1ol",
+      "url": "https://open.spotify.com/track/1uAnNuuyfXZy2Di5y5ZaWU"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Simplemente",
+        "url": "https://open.spotify.com/album/0DEAl6Dhwr8bIITWGVQR2Y"
+      },
+      "artists": [
+        {
+          "name": "El Tri",
+          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
+        }
+      ],
+      "duration_ms": 273400,
+      "name": "S\u00f3pleme usted primero",
+      "url": "https://open.spotify.com/track/1sdKHMIGRYs7FDZvha1wAp"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Hoyos en la bolsa",
+        "url": "https://open.spotify.com/album/5te4gFxFj2FFs05PWzAnEw"
+      },
+      "artists": [
+        {
+          "name": "El Tri",
+          "url": "https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne"
+        }
+      ],
+      "duration_ms": 253173,
+      "name": "El enmascarado de l\u00e1tex",
+      "url": "https://open.spotify.com/track/7HyvbAo2u4mpPCc2qC8UtV"
     }
   ],
   "unique_name": "This Is El Tri",

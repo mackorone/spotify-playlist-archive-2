@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3zNBiWEyr4RRruBsymdMNq.md) - [plain]
 
 > Relaxing classical music to help you study, focus and relax.
 
-[Peaceful Classics](https://open.spotify.com/user/peacefulclassics) - 58,483 likes - 111 songs - 6 hr 16 min
+[Peaceful Classics](https://open.spotify.com/user/peacefulclassics) - 58,482 likes - 111 songs - 6 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ pretty - [cumulative](/playlists/cumulative/3zNBiWEyr4RRruBsymdMNq.md) - [plain]
 | 71 | [Porcelain](https://open.spotify.com/track/1oLJ9VtUnBYuc16GlKvAjw) | [Lambert](https://open.spotify.com/artist/6pSQcy8935ABNiK2qOpOlK) | [True](https://open.spotify.com/album/6U2xxftHI11KUGHckT6LE5) | 3:11 |
 | 72 | [Dawn \- From "Pride & Prejudice" Soundtrack](https://open.spotify.com/track/2k2MprlqkmDMKKOOWGREzW) | [Dario Marianelli](https://open.spotify.com/artist/0s1ec6aPpRZ4DCj15w1EFg), [Jean\-Yves Thibaudet](https://open.spotify.com/artist/1Dot4uMsJMx8n1Xi7gAdV6) | [Pride and Prejudice \- OST](https://open.spotify.com/album/5pV86WRRdbyIdK3YkS7rOI) | 2:38 |
 | 73 | [Für Elise, Bagatelle in A Minor, WoO 59](https://open.spotify.com/track/5xVoh2cUjYz6XVwfiZbdXA) | [Ludwig van Beethoven](https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [The Best Beethoven](https://open.spotify.com/album/2JWfQu1A1hLqHdn9pXPOFC) | 3:26 |
-| 74 | [6 Pieces for Piano, Vol\. 2: No\. 4, La Valse d'Amélie](https://open.spotify.com/track/2ReE2n90mxP5AlspuZ8HPZ) | [Yann Tiersen](https://open.spotify.com/artist/2McgsweE0cQY4KZyNjq0P1), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book \(Encore Edition\)](https://open.spotify.com/album/2lAoaPfFfBkOQPTcLBZ6pI) | 2:50 |
+| 74 | [6 Pieces for Piano, Vol\. 2: No\. 4, La Valse d'Amélie](https://open.spotify.com/track/2ReE2n90mxP5AlspuZ8HPZ) | [Yann Tiersen](https://open.spotify.com/artist/00sazWvoTLOqg5MFwC68Um), [Lang Lang](https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4) | [Piano Book \(Encore Edition\)](https://open.spotify.com/album/2lAoaPfFfBkOQPTcLBZ6pI) | 2:50 |
 | 75 | [The Truman Show: Truman Sleeps \- Short Version](https://open.spotify.com/track/29S6PLRccSCyKozzwIik0J) | [Philip Glass](https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC), [Valentina Lisitsa](https://open.spotify.com/artist/0gOrXuu1vCBXe3pwTyb5Ca) | [Valentina Lisitsa Plays Philip Glass](https://open.spotify.com/album/1DJldMHQQA7Fglm9dhMg8t) | 2:40 |
 | 76 | [Nocturne No\. 1 in E\-Flat Major, H\. 24](https://open.spotify.com/track/4h4py9AzEuUGBTJZO4ifnm) | [John Field](https://open.spotify.com/artist/7vDYlejWEU6Yuw4MxTiv56), [Elizabeth Joy Roe](https://open.spotify.com/artist/5vJAuQf7YI4bRYev7UfZDs) | [Field: Complete Nocturnes](https://open.spotify.com/album/0I3BvDSNoPQnI8Fsr60Cub) | 3:41 |
 | 77 | [Rain Drops](https://open.spotify.com/track/510H9hetYlxzg93VROgtpQ) | [Areni Agbabian](https://open.spotify.com/artist/3Md3TqrojN6GPhCGC9jGaU) | [Bloom](https://open.spotify.com/album/3vUYWOf2DBXnAXSgl7NYVC) | 0:33 |

@@ -6198,7 +6198,7 @@
       ],
       "date_added": "2026-12-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-06",
+      "date_removed": null,
       "duration_ms": 210281,
       "name": "carita linda ;)",
       "url": "https://open.spotify.com/track/3zbvljUN8GNsqgDWVXUpas"
@@ -11730,7 +11730,7 @@
       ],
       "date_added": "2025-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 188093,
       "name": "El Fin del Mundo",
       "url": "https://open.spotify.com/track/6XXQA6e8qXPJ1sZtRxvbws"
@@ -17948,7 +17948,7 @@
       ],
       "date_added": "2026-02-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 195146,
       "name": "KOKO",
       "url": "https://open.spotify.com/track/1tz7RZirwiuaJw2p0jbdHb"
@@ -26626,7 +26626,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 149647,
       "name": "Odio Cuando Te Vas",
       "url": "https://open.spotify.com/track/47MXyoq9LJivP6rZ3grgDQ"
@@ -27274,7 +27274,7 @@
       ],
       "date_added": "2026-06-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 213001,
       "name": "pa ti toa <3",
       "url": "https://open.spotify.com/track/54NQtnCL950bGIHlZUMMDH"
@@ -33906,7 +33906,7 @@
       ],
       "date_added": "2025-12-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 516666,
       "name": "Si te vas...",
       "url": "https://open.spotify.com/track/2x59pa3xDf8hHZ4N3f5fGQ"
@@ -37277,6 +37277,28 @@
     },
     {
       "album": {
+        "name": "TRAMBOLIKEO",
+        "url": "https://open.spotify.com/album/5vyzN4YUmTL7Mco9qrXeJO"
+      },
+      "artists": [
+        {
+          "name": "SHARAPOVA",
+          "url": "https://open.spotify.com/artist/40rmPaz7KHZKzTVjOqiV62"
+        },
+        {
+          "name": "Danny Mads",
+          "url": "https://open.spotify.com/artist/62WySLOsYr3NZKIi8SwOFX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162684,
+      "name": "TRAMBOLIKEO",
+      "url": "https://open.spotify.com/track/30omZUTD5sPxn8JN1izOsj"
+    },
+    {
+      "album": {
         "name": "COCOTEO FM",
         "url": "https://open.spotify.com/album/3aCr3jZe3ijCdkPBrs4YoT"
       },
@@ -37292,7 +37314,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 162684,
       "name": "TRAMBOLIKEO",
       "url": "https://open.spotify.com/track/63mExxqZcE5yYiWw0L1dbh"

@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0p23krMA4gKdZhFAApB41F">Diane Warren</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-719 songs - 2 day 1 hr 29 min
+720 songs - 2 day 1 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -240,7 +240,7 @@
 | [I Don't Know About That](https://open.spotify.com/track/0QVu6tcahV7XR25KY4gowA) | [Elan Lea](https://open.spotify.com/artist/0yaj6mNaPV5xeNn0wOyZlQ) | [My only excuse](https://open.spotify.com/album/6kl4ymNl4SRsvzBiLZBrkq) | 3:19 | 2024-01-24 |  |
 | [I Don't Know How I Got By](https://open.spotify.com/track/7xXlY5tR7PL7mgNF9SCfgf) | [Edwin McCain](https://open.spotify.com/artist/0L6Gwm0JDrgIQJfjarWSUR) | [Playlist: The Best of Edwin McCain](https://open.spotify.com/album/4uFXMAwIhO6y7zJ1gS4k2q) | 3:46 | 2023-12-30 |  |
 | [I Don't Need You To](https://open.spotify.com/track/4ueBIcziMpSFAPW6ulYK8M) | [Samantha Mumba](https://open.spotify.com/artist/7L12TqJ0fbwtFljTbwfwRI) | [Gotta Tell You](https://open.spotify.com/album/5hrhGEdZrxOjBe32cfIuwc) | 3:37 | 2024-07-04 |  |
-| [I Don't Wanna Live Without Your Love](https://open.spotify.com/track/1bQ6SZAR7xI0z6sIxK95KJ) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0) | [Chicago 19 \(Expanded Edition\)](https://open.spotify.com/album/1Z9Rlkd9LAYTZcU2TU7BZY) | 3:54 | 2023-12-30 | 2026-12-11 |
+| [I Don't Wanna Live Without Your Love](https://open.spotify.com/track/1bQ6SZAR7xI0z6sIxK95KJ) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0) | [Chicago 19 \(Expanded Edition\)](https://open.spotify.com/album/1Z9Rlkd9LAYTZcU2TU7BZY) | 3:54 | 2023-12-30 |  |
 | [I Don't Wanna Smile](https://open.spotify.com/track/4uPN4lISfBaXTDj4QIAgdm) | [Total](https://open.spotify.com/artist/1urjDGTd4iBze91Z1W1gu7) | [Kima, Keisha & Pam](https://open.spotify.com/album/33s3ptUTggk4QrMygA60or) | 4:43 | 2023-12-30 |  |
 | [I Don't Want to Be Your Friend](https://open.spotify.com/track/6XIgcKoXQbJEr6E8EikAyC) | [Cyndi Lauper](https://open.spotify.com/artist/2BTZIqw0ntH9MvilQ3ewNY) | [A Night To Remember](https://open.spotify.com/album/3wegC2LXYCQknfUuOYBwmz) | 4:21 | 2023-12-30 |  |
 | [I Don't Want to Miss a Thing](https://open.spotify.com/track/1cTATYMdB3N8Hq3TEwSZ0F) | [Aerosmith](https://open.spotify.com/artist/7Ey4PD4MYsKc5I2dolUwbH) | [I Don't Want To Miss A Thing \(Official HD Video\)](https://open.spotify.com/album/3osPdU4wgtinhHvwKtLHNP) | 4:52 | 2024-01-21 | 2024-02-01 |
@@ -277,7 +277,8 @@
 | [I Was Here](https://open.spotify.com/track/0gdzXKkOMuajNI0UJ1ki9t) | [Beyoncé](https://open.spotify.com/artist/6vWDO969PvNqNYHIOW5v0m) | [4](https://open.spotify.com/album/6sUoihv7EBflLLP4VriHUe) | 3:59 | 2023-12-30 |  |
 | [I Was Here](https://open.spotify.com/track/3FG4rxlmFJVzssS2NpQuZf) | [Shirley Bassey](https://open.spotify.com/artist/090VebphoycdEyH165iMqc) | [I Owe It All To You](https://open.spotify.com/album/6pwYoX2L9qT1YsiR08oeya) | 4:00 | 2023-12-30 |  |
 | [I Will Be Here For You](https://open.spotify.com/track/3CO19cTl5zzlWx9GWEpOhD) | [Michael W\. Smith](https://open.spotify.com/artist/5aBxFPaaGk9204ssHUvXWN) | [Change Your World](https://open.spotify.com/album/4e09Ygjp2WiHzqXqV1J1HR) | 4:33 | 2023-12-30 |  |
-| [I Will Be Right Here](https://open.spotify.com/track/76JprlRBaE43v9XjMgrY5h) | [Robinson Monteiro](https://open.spotify.com/artist/0k5FjshuSNVy3bSyPiEKex) | [Eu Olho A Ti](https://open.spotify.com/album/2Dhke3MAY6Xp9dmU2eYuIG) | 4:27 | 2025-09-10 |  |
+| [I Will Be Right Here](https://open.spotify.com/track/1eAYuUfL2o1937q2Fp3bHj) | [Robinson Monteiro](https://open.spotify.com/artist/0k5FjshuSNVy3bSyPiEKex) | [Eu Olho A Ti](https://open.spotify.com/album/2rapmMHDoXHR2fBNwEi9Kr) | 4:27 | 2026-12-11 |  |
+| [I Will Be Right Here](https://open.spotify.com/track/76JprlRBaE43v9XjMgrY5h) | [Robinson Monteiro](https://open.spotify.com/artist/0k5FjshuSNVy3bSyPiEKex) | [Eu Olho A Ti](https://open.spotify.com/album/2Dhke3MAY6Xp9dmU2eYuIG) | 4:27 | 2025-09-10 | 2026-12-12 |
 | [I Will Get There \- A Cappella](https://open.spotify.com/track/7kSnTetIKAJZpKV2kEBHsv) | [Boyz II Men](https://open.spotify.com/artist/6O74knDqdv3XaWtkII7Xjp) | [The Prince Of Egypt \(Music From The Original Motion Picture Soundtrack\)](https://open.spotify.com/album/5l7lj9nJbbTs0vCHhV0hVA) | 4:20 | 2023-12-30 |  |
 | [I Will Learn To Love Again \- from the motion picture The Perfect Man](https://open.spotify.com/track/7FMQwV6D6TX43G8tYbuss9) | [Kaci Battaglia](https://open.spotify.com/artist/7HCPm8AkZIqGjQdAJR2ltC) | [I Will Learn To Love Again \(Remixes\)](https://open.spotify.com/album/1vtNpKI2hkLH3zetRrlBRp) | 3:58 | 2023-12-30 |  |
 | [I Will Remember Your Smile](https://open.spotify.com/track/0ETeVhmVRNtuGDOYBEZ0kS) | [Jene](https://open.spotify.com/artist/6bbv5tV5sC980wjJvv3ha6) | [Empire](https://open.spotify.com/album/74sLXrx2UNRsY1ZRd8BHOI) | 4:33 | 2023-12-30 |  |

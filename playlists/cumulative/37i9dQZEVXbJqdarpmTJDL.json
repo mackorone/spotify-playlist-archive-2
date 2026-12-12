@@ -1295,6 +1295,28 @@
     },
     {
       "album": {
+        "name": "504",
+        "url": "https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD"
+      },
+      "artists": [
+        {
+          "name": "RICTA",
+          "url": "https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN"
+        },
+        {
+          "name": "Yanek",
+          "url": "https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198835,
+      "name": "504",
+      "url": "https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6"
+    },
+    {
+      "album": {
         "name": "50K",
         "url": "https://open.spotify.com/album/39e7WdJBg7X3eF8FBwi4qR"
       },
@@ -1680,7 +1702,7 @@
       ],
       "date_added": "2026-04-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 156871,
       "name": "90th FLOOR",
       "url": "https://open.spotify.com/track/13pIYmBwI2u61NcbfM7kBG"
@@ -2376,7 +2398,7 @@
       ],
       "date_added": "2026-01-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 172000,
       "name": "AGAINST ALL",
       "url": "https://open.spotify.com/track/3klqwu80XOZBszq7TS214C"
@@ -7202,7 +7224,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 163831,
       "name": "BACK",
       "url": "https://open.spotify.com/track/2Pfy1OZP2yuCTzkKAxSbeS"
@@ -8448,6 +8470,28 @@
       "duration_ms": 161666,
       "name": "BEKO",
       "url": "https://open.spotify.com/track/57p4wDILbaJAnhCFZjuEPo"
+    },
+    {
+      "album": {
+        "name": "BEKOFONIAS",
+        "url": "https://open.spotify.com/album/2ZpKYocXiL931dN7INDhYG"
+      },
+      "artists": [
+        {
+          "name": "DAIMA",
+          "url": "https://open.spotify.com/artist/7r4upKMzJSsSZUrSBSBrwN"
+        },
+        {
+          "name": "JACK",
+          "url": "https://open.spotify.com/artist/1lnEx1FwS23OzDhfsUnLAf"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143866,
+      "name": "BEKOFONIAS",
+      "url": "https://open.spotify.com/track/4pW4iNbH7Rj4H8wwZr1DNC"
     },
     {
       "album": {
@@ -27882,7 +27926,7 @@
       ],
       "date_added": "2026-06-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 156000,
       "name": "Idi Amin",
       "url": "https://open.spotify.com/track/2HxQy2utAbJHfS5xBXBvsD"
@@ -31646,7 +31690,7 @@
       ],
       "date_added": "2026-06-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 174065,
       "name": "KLEIDIA",
       "url": "https://open.spotify.com/track/5XM5BN2S3HLTaK4wvC7RZe"
@@ -47204,7 +47248,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 166168,
       "name": "Paris",
       "url": "https://open.spotify.com/track/6ZRoikFxCekpUFknCO0HFB"

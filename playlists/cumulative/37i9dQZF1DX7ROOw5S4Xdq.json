@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2023-07-10",
-  "description": "Ou\u00e7a os \u00faltimos lan\u00e7amentos da m\u00fasica Crist\u00e3. Foto: Julliany Souza, Ana Paula Valad\u00e3o, Isaque",
+  "description": "Ou\u00e7a os \u00faltimos lan\u00e7amentos da m\u00fasica Crist\u00e3. Foto: Julliany Souza",
   "name": "Novidades Religiosas",
   "tracks": [
     {
@@ -1568,7 +1568,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 311720,
       "name": "A Mensagem Mais Linda (Ao Vivo)",
       "url": "https://open.spotify.com/track/6r319Ys6z9eCkvsVkmpavY"
@@ -8148,7 +8148,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 216344,
       "name": "Bloco de Notas",
       "url": "https://open.spotify.com/track/0TwoBwJnkxhKXI6NiysJrW"
@@ -72484,6 +72484,32 @@
       "duration_ms": 209530,
       "name": "Tudo o Que Sou",
       "url": "https://open.spotify.com/track/1dqywAyR0E5xasRAq9BWdA"
+    },
+    {
+      "album": {
+        "name": "Encontros (Ao Vivo em Recife)",
+        "url": "https://open.spotify.com/album/51tmu8E8nKndx7Ny8AfmGv"
+      },
+      "artists": [
+        {
+          "name": "Marco Telles",
+          "url": "https://open.spotify.com/artist/1i2hM139lmyTdukYTJKHsJ"
+        },
+        {
+          "name": "Paloma Possi",
+          "url": "https://open.spotify.com/artist/322iN0WHlqAkxvgRrYpikS"
+        },
+        {
+          "name": "Coletivo Candiero",
+          "url": "https://open.spotify.com/artist/2WoLRZ8lSMvx4BWJGNblqV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 356027,
+      "name": "Tudo Ou Nada",
+      "url": "https://open.spotify.com/track/2r7jU8ynh9Q5VJkQnV3d4M"
     },
     {
       "album": {

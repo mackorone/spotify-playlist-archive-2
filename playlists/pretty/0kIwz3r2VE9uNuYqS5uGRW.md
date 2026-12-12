@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 
 > 
 
-[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 330 songs - 17 hr 25 min
+[CerVon Campbell](https://open.spotify.com/user/1275620579) - 523 likes - 337 songs - 17 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -338,5 +338,12 @@ pretty - [cumulative](/playlists/cumulative/0kIwz3r2VE9uNuYqS5uGRW.md) - [plain]
 | 328 | [Get Back Up](https://open.spotify.com/track/0GFDkQVmvmgFQnTAooIOLP) | [LeRoy Stoltzfus](https://open.spotify.com/artist/5Q7K5GJiNLRz7L056UpwYf) | [Get Back Up](https://open.spotify.com/album/1aR00e35yfsIZ3DIQDIWbv) | 2:33 |
 | 329 | [Fetiche](https://open.spotify.com/track/0kRiZvMuqaLQQ0xwziClHi) | [Mr Asiel](https://open.spotify.com/artist/09I3QnAZB37vG86YkblDQP) | [Fetiche](https://open.spotify.com/album/1MdcNfCaSKDAWX67voGvpH) | 2:45 |
 | 330 | [cara a cara](https://open.spotify.com/track/3byKbP5lFvzXDpPDWLNE2S) | [angeloo](https://open.spotify.com/artist/1uS0Q6RegE1F38wY7OtjQ7), [ceURR](https://open.spotify.com/artist/6Y0WoIjWZioX80GDPiAirt) | [cara a cara](https://open.spotify.com/album/1lxxj0QxVaerI5O4iOhKPZ) | 2:35 |
+| 331 | [No Pressure](https://open.spotify.com/track/0ZW0BsLYZ4culElaGv19l5) | [Laredo](https://open.spotify.com/artist/7LyrHyjIREYtnOKv3kjbpa) | [From Here To Everywhere](https://open.spotify.com/album/0umoSpRrl9SFPL2xiv4YkO) | 2:40 |
+| 332 | [Taste](https://open.spotify.com/track/6HtBeY5gB71OIp0voqgyVo) | [Laredo](https://open.spotify.com/artist/7LyrHyjIREYtnOKv3kjbpa) | [From Here To Everywhere](https://open.spotify.com/album/0umoSpRrl9SFPL2xiv4YkO) | 2:36 |
+| 333 | [Skin](https://open.spotify.com/track/5gdjHfhW2mam1a2zxGYIDX) | [Kelzhaunne](https://open.spotify.com/artist/060PGlqROBFO8iQFawWFFe), [Naomi The Supreme](https://open.spotify.com/artist/7yFiBcWoWQTI6fZ0sifKqY) | [Skin](https://open.spotify.com/album/0oXI2Ie7ARYKdbeFrP7oNG) | 3:16 |
+| 334 | [Dark eyes](https://open.spotify.com/track/27UsNsC8NRvcbyJTRnjLNO) | [Stedman Slim](https://open.spotify.com/artist/2FYCDjJAMkHKw4uUYFB2eO) | [Swinging with Stanley](https://open.spotify.com/album/6pVAJD8tbq3yWIellGO0lx) | 3:57 |
+| 335 | [I'm Going Down To The River](https://open.spotify.com/track/66brH3o97MZ3hA1VUCGae4) | [Machine Soul Collective](https://open.spotify.com/artist/0nBWvb4v45GYOo6FoQMU6X), [Lila James](https://open.spotify.com/artist/3YxjOQ4DoxaJ2dRtVcizJ4) | [I Won't Come Running](https://open.spotify.com/album/4h44PikXLjXcjgXzpVbTvO) | 3:12 |
+| 336 | [Love Find Me](https://open.spotify.com/track/4tTVOWm8ArAZPcSgErgPKy) | [Shena!](https://open.spotify.com/artist/0haLVvR1nJoe6wvxPIlOZZ) | [Love Find Me](https://open.spotify.com/album/0nvqIjrCdsMDX5P6doAOIc) | 3:44 |
+| 337 | [Sex](https://open.spotify.com/track/7bzuvvkqA1O2en4k4aMPbN) | [EwellicK](https://open.spotify.com/artist/50qdUpcfvZ0owzNabCPs9c), [SONETS DJS](https://open.spotify.com/artist/4GaAMlrdaBSXMm1dNRwU1b) | [Sex](https://open.spotify.com/album/3dJcUDn1ICvMK6J0Wd7G1r) | 2:22 |
 
-Snapshot ID: `AAAWUZ8YoMILYlXd/UdDSk8a+iEfZC+/`
+Snapshot ID: `AAAWWIDtT4T8kMIy0HkGzxOfBH3nioRo`

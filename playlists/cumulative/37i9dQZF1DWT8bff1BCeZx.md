@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,199 songs - 3 day 8 hr 20 min
+1,200 songs - 3 day 8 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -139,6 +139,7 @@
 | [Biggie Biggie](https://open.spotify.com/track/0y2gmHPJoGpUoBxv02vFrF) | [Canaan Nyathi](https://open.spotify.com/artist/0uHPS5R6XE3KH8PDliv333) | [Biggie Biggie](https://open.spotify.com/album/5KwaUp7BKBfpt2fYwsjKUv) | 3:01 | 2025-08-29 | 2025-10-03 |
 | [Blast \- tongues](https://open.spotify.com/track/1ePjErlDfOTAvsfdOCzsHa) | [Prinx Emmanuel](https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz) | [Blast \(tongues\)](https://open.spotify.com/album/1V35wxdkxrywDkMf8wMEp8) | 3:24 | 2024-01-26 | 2025-03-14 |
 | [BLESS ME](https://open.spotify.com/track/7EUUYhtpRLorHFzPqzkdsW) | [Jaderah](https://open.spotify.com/artist/5h0YEFbvd46PMori1xWBFM) | [BLESS ME](https://open.spotify.com/album/2XHD6EX55HJfkZXGqLOH2M) | 3:14 | 2023-09-15 | 2023-10-12 |
+| [Bless The Lord](https://open.spotify.com/track/483CvM2t7oxQJgqI0bYuEG) | [Dj Penny](https://open.spotify.com/artist/0m8Pugts84dRwQV3sYSJuY), [Sammy Sas](https://open.spotify.com/artist/6Kz5VJW0MekzAD8lHckzEv), [De Stanley Brothers](https://open.spotify.com/artist/5QcpMCOrA4nVxileunNZD3) | [Bless The Lord](https://open.spotify.com/album/2z7FVRU7HNHfbxPozU7cjW) | 2:36 | 2026-12-04 |  |
 | [BLESS YOU](https://open.spotify.com/track/5tvgRCvrR5nUXjETIoPUQ5) | [Joshua Eze](https://open.spotify.com/artist/1ll1KaY4tt8SZsLMouypuc) | [BLESS YOU](https://open.spotify.com/album/2PuCOtZBmlJyuA3yN8evFM) | 3:02 | 2026-04-17 | 2026-05-22 |
 | [Blessed](https://open.spotify.com/track/7BpGB2kuuSTuSX0vQUMe9u) | [GEMS](https://open.spotify.com/artist/5VwQwtATk6Op8e9NcdSHPF) | [Blessed](https://open.spotify.com/album/6uXUsYu5RfQYH8HYtJ59xY) | 5:37 | 2026-07-31 | 2026-10-09 |
 | [Blessed Year](https://open.spotify.com/track/24aC5jGBkjEDpAAtaS6o5H) | [Tim Godfrey](https://open.spotify.com/artist/509E47UmbRPKWPXOMaieh2), [Vin Mokay](https://open.spotify.com/artist/4H3x6M1mNufxM9SANBPTqz) | [Blessed Year](https://open.spotify.com/album/4UAyKYRIvD8Vj6BC4ZzxnW) | 3:04 | 2024-01-26 | 2025-02-28 |
@@ -1013,7 +1014,7 @@
 | [Thank Am For Me \(Hallelujah\)](https://open.spotify.com/track/6y4rV57uooQkC82OVZZrnr) | [Mista Xto](https://open.spotify.com/artist/31TwnKRuwCOI0rXSQRmt7a) | [Thank Am For Me \(Hallelujah\)](https://open.spotify.com/album/1ELgyttOpviX2Ho2J2Buta) | 4:03 | 2025-10-24 | 2025-11-14 |
 | [Thank God](https://open.spotify.com/track/5zSDNI0cZhZUtcZ2XudlhB) | [Mike Abdul](https://open.spotify.com/artist/2xsK8uSdgTzy65SicS3LzK) | [Ojoro](https://open.spotify.com/album/1hrPADcMzKDNC3EEGcGpsO) | 3:27 | 2024-11-22 | 2025-02-28 |
 | [Thank God](https://open.spotify.com/track/7tDU4d1hBem13ozQQqVGf4) | [SS City](https://open.spotify.com/artist/4OpSoBF444VaTHCWmhEzWn), [Precious Sunday](https://open.spotify.com/artist/3LY7w6Xq7kPeNUh7QCM3Uc), [Greala Wake](https://open.spotify.com/artist/5y5CKKzsdUzWNRmvOrP9Zr) | [Thank God](https://open.spotify.com/album/4jdHxh8D8PO7Zmi6eyQe76) | 2:22 | 2026-09-25 | 2026-10-09 |
-| [Thank You](https://open.spotify.com/track/0hNG58Y9aRpGW8ECtDEqu9) | [Ayiba](https://open.spotify.com/artist/4ZzlkDq3VrsPW4TYhgAJiY) | [Thank You](https://open.spotify.com/album/4kv1jaXLYy9OkBUv4UtKlX) | 3:16 | 2026-10-02 |  |
+| [Thank You](https://open.spotify.com/track/0hNG58Y9aRpGW8ECtDEqu9) | [Ayiba](https://open.spotify.com/artist/4ZzlkDq3VrsPW4TYhgAJiY) | [Thank You](https://open.spotify.com/album/4kv1jaXLYy9OkBUv4UtKlX) | 3:16 | 2026-10-02 | 2026-12-12 |
 | [Thank You](https://open.spotify.com/track/4QrcCtSGa3xaR1DpVfV2jB) | [yoyo michael](https://open.spotify.com/artist/2UJIApZoVW4enFYjW39Tfv) | [Sound From The South](https://open.spotify.com/album/3qhYnMrI5u6t7eZcL6eGQJ) | 3:05 | 2026-02-13 | 2026-04-03 |
 | [Thank You \(Psalm 7:17\)](https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY) | [Moses Joshua](https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8), [Daniel Ojo](https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r) | [Thank You \(Psalm 7:17\)](https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP) | 4:04 | 2026-11-20 |  |
 | [Thank You for Answering Me \- Live](https://open.spotify.com/track/5ohAamICIisi460hJ8dN29) | [Mr M & Revelation](https://open.spotify.com/artist/7Cj72Nr0p08Jibt7ADcEDa) | [Thank You for Answering Me \(Live\)](https://open.spotify.com/album/7hUyNuMIqJ3X7D8oOvjZl0) | 7:22 | 2026-06-19 | 2026-08-28 |

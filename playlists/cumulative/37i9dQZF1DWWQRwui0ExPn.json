@@ -7321,6 +7321,24 @@
     },
     {
       "album": {
+        "name": "Araku",
+        "url": "https://open.spotify.com/album/770px3Zx3ttCn7rbaiLIms"
+      },
+      "artists": [
+        {
+          "name": "Mondo Loops",
+          "url": "https://open.spotify.com/artist/1XFN3VcuKr4tsTtQlRiTgK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 127058,
+      "name": "Araku",
+      "url": "https://open.spotify.com/track/3h56rGHccK4TwUUMUwdhjC"
+    },
+    {
+      "album": {
         "name": "Arapaziada",
         "url": "https://open.spotify.com/album/1BfLrAaECMeiepoeAkoZTI"
       },
@@ -19529,6 +19547,24 @@
     },
     {
       "album": {
+        "name": "By Your Side",
+        "url": "https://open.spotify.com/album/3kntVlgj2nehDEc9rBIpHC"
+      },
+      "artists": [
+        {
+          "name": "so.tired",
+          "url": "https://open.spotify.com/artist/4ordIijwezMyR8fJkOaVNy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125322,
+      "name": "By Your Side",
+      "url": "https://open.spotify.com/track/58yG41IvOYnSs1iFnNz6zw"
+    },
+    {
+      "album": {
         "name": "Bye",
         "url": "https://open.spotify.com/album/6jJRG2v7YtMm7Gs1tEP1EZ"
       },
@@ -25040,6 +25076,24 @@
       "duration_ms": 146823,
       "name": "Closer",
       "url": "https://open.spotify.com/track/3proL9EgffwFElhMbt09Mv"
+    },
+    {
+      "album": {
+        "name": "Closer",
+        "url": "https://open.spotify.com/album/4lJ185I6Q33fLY8rzEqOU9"
+      },
+      "artists": [
+        {
+          "name": "Two Scents",
+          "url": "https://open.spotify.com/artist/7sRau6OFIdLc2jMdzZRt81"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117567,
+      "name": "Closer",
+      "url": "https://open.spotify.com/track/2CLKQAlgIxOPPuIUX2g4KJ"
     },
     {
       "album": {
@@ -41466,7 +41520,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 150766,
       "name": "evening walk",
       "url": "https://open.spotify.com/track/7LkVzAKTL1JiCVGvsttdat"
@@ -51261,6 +51315,24 @@
     },
     {
       "album": {
+        "name": "ginkgo trees",
+        "url": "https://open.spotify.com/album/0ptb5iyvi4d8tQmFZ50IOr"
+      },
+      "artists": [
+        {
+          "name": "Ramsey Road",
+          "url": "https://open.spotify.com/artist/6GdTXXdGQ99ZVTnTPkSwLm"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135175,
+      "name": "ginkgo trees",
+      "url": "https://open.spotify.com/track/5JiYytpa5izmtSTbRCSPH1"
+    },
+    {
+      "album": {
         "name": "GIRLFRIEND",
         "url": "https://open.spotify.com/album/4IEAriAXbUpFRdifhQX9Hu"
       },
@@ -55104,7 +55176,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 133333,
       "name": "halation",
       "url": "https://open.spotify.com/track/1Js9cTByK8nBEcAoJpnugM"
@@ -95732,7 +95804,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 105943,
       "name": "Old Friend",
       "url": "https://open.spotify.com/track/6LpsDrcyVsFHETVxy1YHRc"
@@ -95834,6 +95906,24 @@
       "duration_ms": 147200,
       "name": "Old Love",
       "url": "https://open.spotify.com/track/220hiaWN0HwORrVLOO0kX9"
+    },
+    {
+      "album": {
+        "name": "old movies",
+        "url": "https://open.spotify.com/album/79mrvfgFQyByUbCGOUU83Z"
+      },
+      "artists": [
+        {
+          "name": "cloudhaze",
+          "url": "https://open.spotify.com/artist/0N5JklIhaUYmhoFjiosVEB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132872,
+      "name": "old movies",
+      "url": "https://open.spotify.com/track/66qNRDyVwrf7QiEcMf6q7B"
     },
     {
       "album": {
@@ -125087,6 +125177,24 @@
     },
     {
       "album": {
+        "name": "step by step",
+        "url": "https://open.spotify.com/album/69yTWxzh5Pcx1zQTYuYuQJ"
+      },
+      "artists": [
+        {
+          "name": "morning stroll",
+          "url": "https://open.spotify.com/artist/25zYyZr1AOWXFDikwDf92c"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130169,
+      "name": "step by step",
+      "url": "https://open.spotify.com/track/4lW2NmPVta3ou3M0o7DnMy"
+    },
+    {
+      "album": {
         "name": "Step By Step",
         "url": "https://open.spotify.com/album/3pxUYntdM7Qy4d5UHd1ubn"
       },
@@ -139484,6 +139592,24 @@
       "duration_ms": 121519,
       "name": "Tulips",
       "url": "https://open.spotify.com/track/3IEve6hDT2DA95RrRiJS8g"
+    },
+    {
+      "album": {
+        "name": "tulips",
+        "url": "https://open.spotify.com/album/4DalB8wnDS4cZoaNdpZMqw"
+      },
+      "artists": [
+        {
+          "name": "Skywhirl",
+          "url": "https://open.spotify.com/artist/6LPkTVpOzCscagDFBicM1S"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121092,
+      "name": "tulips",
+      "url": "https://open.spotify.com/track/7nJDMcWZmF6KEgMwH9fLGh"
     },
     {
       "album": {

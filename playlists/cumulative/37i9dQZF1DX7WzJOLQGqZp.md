@@ -2,9 +2,9 @@
 
 ### [Frequency Music Videos](https://open.spotify.com/playlist/37i9dQZF1DX7WzJOLQGqZp)
 
-> The best music videos in Black music\. Cover: Chxrry
+> The best music videos in Black music\. Cover: Shenseea and Skillibeng
 
-53 songs - 2 hr 42 min
+54 songs - 2 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | [i deserve better.](https://open.spotify.com/track/243hKd6kjvVuFBWLzgK35P) | [Bella Kay](https://open.spotify.com/artist/4Z8MrrKMBHMPa8d04Ivur8) | [My Reckless Abandon](https://open.spotify.com/album/3Es4jQPv1emwM2zP1ZisIM) | 3:17 | 2026-10-23 |  |
 | [I Kinda Like That](https://open.spotify.com/track/0PRUObTnEluxW0lgkykCDw) | [The Paradox](https://open.spotify.com/artist/6GhcI55xfZf5vqmmNqYzxW) | [Proceed With Caution](https://open.spotify.com/album/468Onsk0BAN3KorH6PrBfR) | 2:39 | 2026-10-23 |  |
 | [IS IT](https://open.spotify.com/track/3JOEeE7J77XMV9rSGnO9kx) | [Tyla](https://open.spotify.com/artist/3SozjO3Lat463tQICI9LcE) | [A\*POP](https://open.spotify.com/album/09JgaY8X1pjMhllG2HSdiF) | 2:44 | 2026-10-23 |  |
+| [Lowkey \(with Skillibeng & Shenseea\)](https://open.spotify.com/track/4k30FYXVB3zXIr6oAJmam3) | [Silent Addy](https://open.spotify.com/artist/2myuqB0gKAo75dE2eSWgzt), [Skillibeng](https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst), [Shenseea](https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB), [Disco Neil](https://open.spotify.com/artist/1HSo2p6kMvBVyt5BZay3r0), [Bashment](https://open.spotify.com/artist/6q6II3boTwoBG0jP88smLb) | [Lowkey \(with Skillibeng & Shenseea\)](https://open.spotify.com/album/6VRIynUAbm7Qy2YjcZK9wy) | 2:09 | 2026-12-11 |  |
 | [Man I Need](https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U) | [Olivia Dean](https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW) | [Man I Need](https://open.spotify.com/album/4oAhKpfMVpiMDKqnMHha7Q) | 3:21 | 2026-10-23 |  |
 | [Mantra](https://open.spotify.com/track/6FRKbLeBePLS0KTZqhVMgR) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy) | [Mantra](https://open.spotify.com/album/3y2isq1rsZQLsjXSjIwFBL) | 3:05 | 2026-10-23 |  |
 | [Mi Yo De Antes](https://open.spotify.com/track/5JYGc8GO8v3He5zzzL8F6J) | [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY) | [Mi Yo De Antes](https://open.spotify.com/album/6fg1BYMy7ZcZ4uRJ728xno) | 3:04 | 2026-10-23 |  |
@@ -53,7 +54,7 @@
 | [Spend Dat](https://open.spotify.com/track/0LWIiBYFmOnkqysugp0VKo) | [Yung Miami](https://open.spotify.com/artist/5lbW0rNhFyCiSlClBMYbki) | [Spend Dat](https://open.spotify.com/album/4bHuSvx7cbXCmVj5Y4XzFC) | 3:01 | 2026-10-23 |  |
 | [Stateside](https://open.spotify.com/track/7rtdCHpgzfz5uAVmHE8bAz) | [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [Stateside](https://open.spotify.com/album/4gl5NtA40O5iTPY2jWLEmr) | 2:50 | 2026-10-23 |  |
 | [Te Imagino](https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4) | [Myke Towers](https://open.spotify.com/artist/7iK8PXO48WeuP03g8YR51W) | [Te Imagino](https://open.spotify.com/album/5wlpcIXWRQQ2IrpvKkGSzN) | 4:11 | 2026-10-23 | 2026-11-25 |
-| [Tell Everybody \(feat\. Leon Thomas\)](https://open.spotify.com/track/2BewxbxoGj2w6xIsz5CTn0) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Tell Everybody \(feat\. Leon Thomas\)](https://open.spotify.com/album/4TW0eYZ972UcDruzl7IZbk) | 2:28 | 2026-10-23 |  |
+| [Tell Everybody \(feat\. Leon Thomas\)](https://open.spotify.com/track/2BewxbxoGj2w6xIsz5CTn0) | [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Tell Everybody \(feat\. Leon Thomas\)](https://open.spotify.com/album/4TW0eYZ972UcDruzl7IZbk) | 2:28 | 2026-10-23 | 2026-12-12 |
 | [the bridge](https://open.spotify.com/track/3z0nNELGfWxjatVfmC6Vda) | [Kelela](https://open.spotify.com/artist/1U0sIzpRtDkvu1hXXzxh60), [PinkPantheress](https://open.spotify.com/artist/78rUTD7y6Cy67W1RVzYs7t) | [the bridge](https://open.spotify.com/album/3G8hKAn4uTQZ77ZjU5cIwi) | 4:33 | 2026-10-23 |  |
 | [the feeling](https://open.spotify.com/track/1OWBh1eVxUdA1Z6UA8r4nh) | [Steve Lacy](https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp) | [Oh yeah?](https://open.spotify.com/album/289GZwycrFReuNB706obBx) | 4:35 | 2026-10-23 |  |
 | [This Time \(with GloRilla\)](https://open.spotify.com/track/3eh1p3kv2cQa2vBWqLSiV5) | [Kirk Franklin](https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu), [GloRilla](https://open.spotify.com/artist/2qoQgPAilErOKCwE2Y8wOG) | [This Time](https://open.spotify.com/album/6fAX2TmUpd8O1JZigfprdS) | 2:46 | 2026-10-23 |  |

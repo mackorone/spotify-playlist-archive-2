@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/2OQUEjDiPXqgRWrUP6v3mU">Jozzy</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-124 songs - 6 hr 31 min
+125 songs - 6 hr 34 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [More Than A Lover](https://open.spotify.com/track/4q6s9yhqQRwJQAMCWjnB9K) | [Mary J\. Blige](https://open.spotify.com/artist/1XkoF8ryArs86LZvFOkbyr) | [More Than A Lover](https://open.spotify.com/album/2t7S3nHD6l7KQYvHTFAU9f) | 4:05 | 2026-02-19 |  |
 | [Mr\. Right Now \(feat\. Drake\)](https://open.spotify.com/track/4Q34FP1AT7GEl9oLgNtiWj) | [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft), [Metro Boomin](https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp), [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [SAVAGE MODE II](https://open.spotify.com/album/6wTyGUWGCilBFZ837k5aRi) | 3:13 | 2025-06-01 |  |
 | [Nasty \(Interlude\)](https://open.spotify.com/track/27DFNVHVPunYM8vOFuV92X) | [Diddy](https://open.spotify.com/artist/59wfkuBoNyhDMQGCljbUbA), [Jozzy](https://open.spotify.com/artist/6Ja6zFB5d7XRihhfMo6KzY) | [The Love Album: Off The Grid](https://open.spotify.com/album/1Z67w2JtLfO8D2dP0Mwpy1) | 1:40 | 2025-06-01 |  |
+| [Need I Say More](https://open.spotify.com/track/2UkRAahf0a1wvwxyfqbcLl) | [Austin Millz](https://open.spotify.com/artist/43UmVQp9qZILibJ5vHq21k), [Jozzy](https://open.spotify.com/artist/6Ja6zFB5d7XRihhfMo6KzY) | [Need I Say More](https://open.spotify.com/album/4s5r0xB87oOlLo9jEJ57vp) | 2:58 | 2026-12-11 |  |
 | [Never Lonely \(feat\. Jozzy\) \[from Insecure: Music From The HBO Original Series, Season 4\]](https://open.spotify.com/track/2DKngADmYRacJPTxEgysqR) | [Baby Tate](https://open.spotify.com/artist/3IJ21966TwNZI24MwZHMu4), [Raedio](https://open.spotify.com/artist/0txgDz2yNToARuN2vD7SWD), [Jozzy](https://open.spotify.com/artist/6Ja6zFB5d7XRihhfMo6KzY) | [Never Lonely \(feat\. Jozzy\) \[from Insecure: Music From The HBO Original Series, Season 4\]](https://open.spotify.com/album/1qL3Oe50xzWCWvBAjxibZu) | 2:13 | 2025-06-01 |  |
 | [No Odda](https://open.spotify.com/track/4p7iggZIyG97xOTy6jzDJ9) | [Kranium](https://open.spotify.com/artist/1LKo6ZA3RNvKtLa6zDu32S) | [No Odda](https://open.spotify.com/album/39KZYAJshmamLxlPohz2YW) | 3:11 | 2025-06-01 |  |
 | [North$ide](https://open.spotify.com/track/5xnfwfoi4zIUYGYs2K6kBa) | [Destiny Rogers](https://open.spotify.com/artist/6gezkje7GoJlQbHBgLXHuu) | [Tomboy](https://open.spotify.com/album/7goHUbhFSQZoee1jFdh5IT) | 2:41 | 2025-06-01 |  |

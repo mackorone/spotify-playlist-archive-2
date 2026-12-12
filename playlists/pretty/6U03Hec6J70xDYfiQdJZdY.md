@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/6U03Hec6J70xDYfiQdJZdY.md) - [plain]
 
 > Sit back &amp; relax to this peaceful list of restful classics\. Perfect for sleep, study, anti anxiety and anti stress &amp; mindfulness.
 
-[Topsify](https://open.spotify.com/user/topsify) - 21,161 likes - 99 songs - 5 hr 12 min
+[Topsify](https://open.spotify.com/user/topsify) - 21,160 likes - 99 songs - 5 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/6U03Hec6J70xDYfiQdJZdY.md) - [plain]
 | 98 | [Softly](https://open.spotify.com/track/2gPb7WvxnTlAWhYSrFo0xD) | [Claudio Constantini](https://open.spotify.com/artist/4qXRvJuWOfBFJWqCGmIuJQ) | [Softly](https://open.spotify.com/album/4V87c5AmGlHma109jbwk95) | 2:10 |
 | 99 | [Muse](https://open.spotify.com/track/7EX9F48g8x02wHoLXv84ig) | [Helder Boutens](https://open.spotify.com/artist/66kU70xhLdbz9P5PUKljUE) | [Muse](https://open.spotify.com/album/1PdozTVsnm6w5IHHDwGEyK) | 2:00 |
 
-Snapshot ID: `AAABWrVHYmhSDcXiZhMZ+C8Vyvh8njXW`
+Snapshot ID: `AAABXWEC14j7pkh3fl2w4aStHFVcLHfa`

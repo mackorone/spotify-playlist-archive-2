@@ -15979,6 +15979,24 @@
     },
     {
       "album": {
+        "name": "Grateful",
+        "url": "https://open.spotify.com/album/68MS3x7no8zt1QvbT8A3Gv"
+      },
+      "artists": [
+        {
+          "name": "Steady Okurame",
+          "url": "https://open.spotify.com/artist/64Wsmm4lbVQA1rGHfnpe8E"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 181734,
+      "name": "Grateful",
+      "url": "https://open.spotify.com/track/4caK0DAF5by2I7ZZwbsJnM"
+    },
+    {
+      "album": {
         "name": "Grateful (I Am Standing)",
         "url": "https://open.spotify.com/album/6VV3RsF32v6eXm1JwzBdmu"
       },
@@ -16140,24 +16158,6 @@
       "duration_ms": 188540,
       "name": "Greatest",
       "url": "https://open.spotify.com/track/4RGma6BvBMPUlES6oAVubZ"
-    },
-    {
-      "album": {
-        "name": "Grateful",
-        "url": "https://open.spotify.com/album/68MS3x7no8zt1QvbT8A3Gv"
-      },
-      "artists": [
-        {
-          "name": "Steady Okurame",
-          "url": "https://open.spotify.com/artist/64Wsmm4lbVQA1rGHfnpe8E"
-        }
-      ],
-      "date_added": "2026-12-11",
-      "date_added_asterisk": false,
-      "date_removed": null,
-      "duration_ms": 181734,
-      "name": "Greatful",
-      "url": "https://open.spotify.com/track/4caK0DAF5by2I7ZZwbsJnM"
     },
     {
       "album": {

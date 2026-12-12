@@ -4042,7 +4042,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 156521,
       "name": "How U Like It",
       "url": "https://open.spotify.com/track/2m5eQrQ360a64jfqE0Jfpk"
@@ -7758,6 +7758,28 @@
       "duration_ms": 205714,
       "name": "Share The House - Conducta Remix",
       "url": "https://open.spotify.com/track/0JLno0uWRm2DfquYbbOEUR"
+    },
+    {
+      "album": {
+        "name": "share your problems",
+        "url": "https://open.spotify.com/album/6eCuPWrlArY5WKr5pdDJaS"
+      },
+      "artists": [
+        {
+          "name": "Flourish",
+          "url": "https://open.spotify.com/artist/5FyEVZanhJH5rwTLxKrmJ7"
+        },
+        {
+          "name": "Gareth Donkin",
+          "url": "https://open.spotify.com/artist/05G52WX5mk1SgWBoMJDKbN"
+        }
+      ],
+      "date_added": "2026-11-27",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190000,
+      "name": "share your problems",
+      "url": "https://open.spotify.com/track/1KmSmtAu27oiJCK7okhMWt"
     },
     {
       "album": {

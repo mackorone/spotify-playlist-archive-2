@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Dani Gambino
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,714 likes - 59 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,715 likes - 59 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 5 | [ROULETA](https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf) | [Trannos](https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc) | [BECAUSE I ALWAYS WIN](https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz) | 2:21 |
 | 6 | [TO PAN](https://open.spotify.com/track/2q4mPMLnizqRYi6Adoq8jd) | [Negros Tou Moria](https://open.spotify.com/artist/0kw0RBxQ5PjqTePr8TrTI1), [SIDARTA](https://open.spotify.com/artist/3jPN2U65cMPzvozEBue5zp), [ODYDOZE](https://open.spotify.com/artist/3joZFtD641x3Iv1fJ74ybQ) | [TO PAN](https://open.spotify.com/album/5yr5QrctNn0CMpZCMIQLjF) | 2:24 |
 | 7 | [TO XEIS ME TA LOGIA](https://open.spotify.com/track/0cfPGas7ZMCwPv4syhadMj) | [Kidd](https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou), [Evangelia](https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK), [BLVD](https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR) | [TO XEIS ME TA LOGIA](https://open.spotify.com/album/4W0b4tMdqEXDLIoCruyvxD) | 2:36 |
-| 8 | [504](https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN), [Yanek](https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5) | [504](https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD) | 2:53 |
+| 8 | [504](https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN), [Yanek](https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5) | [504](https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD) | 3:18 |
 | 9 | [BEKOFONIAS](https://open.spotify.com/track/4pW4iNbH7Rj4H8wwZr1DNC) | [DAIMA](https://open.spotify.com/artist/7r4upKMzJSsSZUrSBSBrwN), [JACK](https://open.spotify.com/artist/1lnEx1FwS23OzDhfsUnLAf) | [BEKOFONIAS](https://open.spotify.com/album/2ZpKYocXiL931dN7INDhYG) | 2:23 |
 | 10 | [MASHALLAH](https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO) | [TOQUEL](https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG), [FLY LO](https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP) | [ILEGAL II](https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv) | 2:46 |
 | 11 | [SKONI STON XRONO](https://open.spotify.com/track/0KofZrJaRXXMLvsKbnvUPK) | [Dani Gambino](https://open.spotify.com/artist/0JDrljGBQpzIKFIcZ4R1H4), [Billie Kark](https://open.spotify.com/artist/6hDmweft2NBTVSnCPJ5pMc), [Th Mark](https://open.spotify.com/artist/3ll1Oo6EwG4s6xrAapzUVm) | [TERATA KAI ASPIRINES](https://open.spotify.com/album/3QiUQmUGJ3OibhJgyDVfIO) | 3:48 |

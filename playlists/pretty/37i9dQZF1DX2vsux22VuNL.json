@@ -1,6 +1,6 @@
 {
   "description": "Aquele som que \u00e9 pura brisa. \ud83c\udf43 Foto: Teto",
-  "num_followers": 288079,
+  "num_followers": 288530,
   "original_name": "brisa",
   "owner": {
     "name": "Spotify",
@@ -51,26 +51,6 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
-        "name": "Super Cr\u00f4nico",
-        "url": "https://open.spotify.com/album/6yCySIzI3Y6VUILLmck07D"
-      },
-      "artists": [
-        {
-          "name": "Cr\u00f4nicas de um Babaca",
-          "url": "https://open.spotify.com/artist/72ee6oTbXukPvwM6BOhVUV"
-        },
-        {
-          "name": "Patricio Sid",
-          "url": "https://open.spotify.com/artist/2A6L9Ua0JdmmELX1hz2HVu"
-        }
-      ],
-      "duration_ms": 193043,
-      "name": "Sangue no Meu Jeans",
-      "url": "https://open.spotify.com/track/3MB0m2jaeXa64pgWs6uW92"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
         "name": "DUTTY WINE",
         "url": "https://open.spotify.com/album/0kl3kVKjqyO1lKnO5siBCL"
       },
@@ -95,6 +75,26 @@
       "duration_ms": 221079,
       "name": "DUTTY WINE",
       "url": "https://open.spotify.com/track/0Di2ur4W6N5adSkxoKiCSM"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
+        "name": "Super Cr\u00f4nico",
+        "url": "https://open.spotify.com/album/6yCySIzI3Y6VUILLmck07D"
+      },
+      "artists": [
+        {
+          "name": "Cr\u00f4nicas de um Babaca",
+          "url": "https://open.spotify.com/artist/72ee6oTbXukPvwM6BOhVUV"
+        },
+        {
+          "name": "Patricio Sid",
+          "url": "https://open.spotify.com/artist/2A6L9Ua0JdmmELX1hz2HVu"
+        }
+      ],
+      "duration_ms": 193043,
+      "name": "Sangue no Meu Jeans",
+      "url": "https://open.spotify.com/track/3MB0m2jaeXa64pgWs6uW92"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -423,6 +423,30 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
+        "name": "N\u00e3o Sei Lidar",
+        "url": "https://open.spotify.com/album/5Qo8KTueq978fxx186j7wk"
+      },
+      "artists": [
+        {
+          "name": "R\u00f4 Rosa",
+          "url": "https://open.spotify.com/artist/5Et1UarIEfiHvErAJSer9B"
+        },
+        {
+          "name": "EME Lab",
+          "url": "https://open.spotify.com/artist/6TgbJAk2afcSDlDc212f48"
+        },
+        {
+          "name": "Rapha Ren\u00f3",
+          "url": "https://open.spotify.com/artist/3ppCUye5DRGnRwevs13CAh"
+        }
+      ],
+      "duration_ms": 159000,
+      "name": "N\u00e3o Sei Lidar",
+      "url": "https://open.spotify.com/track/7JCZoa3kdK7D5AJAYjiut8"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
         "name": "Duas Vezes",
         "url": "https://open.spotify.com/album/65zrJvV4qdmXSr18NeIEJ3"
       },
@@ -447,30 +471,6 @@
       "duration_ms": 160784,
       "name": "Duas Vezes",
       "url": "https://open.spotify.com/track/29jtks0Ub0Ngt5K9WuF8uz"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
-        "name": "N\u00e3o Sei Lidar",
-        "url": "https://open.spotify.com/album/5Qo8KTueq978fxx186j7wk"
-      },
-      "artists": [
-        {
-          "name": "R\u00f4 Rosa",
-          "url": "https://open.spotify.com/artist/5Et1UarIEfiHvErAJSer9B"
-        },
-        {
-          "name": "EME Lab",
-          "url": "https://open.spotify.com/artist/6TgbJAk2afcSDlDc212f48"
-        },
-        {
-          "name": "Rapha Ren\u00f3",
-          "url": "https://open.spotify.com/artist/3ppCUye5DRGnRwevs13CAh"
-        }
-      ],
-      "duration_ms": 159000,
-      "name": "N\u00e3o Sei Lidar",
-      "url": "https://open.spotify.com/track/7JCZoa3kdK7D5AJAYjiut8"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -747,6 +747,22 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
+        "name": "Avoad\u00e3o",
+        "url": "https://open.spotify.com/album/78e6OOFaxBaBfUFgXfNtV7"
+      },
+      "artists": [
+        {
+          "name": "B\u00ea Vieira",
+          "url": "https://open.spotify.com/artist/2XMYiJtz0qpZcPkfdOZKrj"
+        }
+      ],
+      "duration_ms": 219047,
+      "name": "Avoad\u00e3o",
+      "url": "https://open.spotify.com/track/5VTztuUlu65pn0ekooLio6"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
         "name": "Emocionado",
         "url": "https://open.spotify.com/album/0gzjsFtw1iMalskL6MssB0"
       },
@@ -767,22 +783,6 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
-        "name": "Avoad\u00e3o",
-        "url": "https://open.spotify.com/album/78e6OOFaxBaBfUFgXfNtV7"
-      },
-      "artists": [
-        {
-          "name": "B\u00ea Vieira",
-          "url": "https://open.spotify.com/artist/2XMYiJtz0qpZcPkfdOZKrj"
-        }
-      ],
-      "duration_ms": 219047,
-      "name": "Avoad\u00e3o",
-      "url": "https://open.spotify.com/track/5VTztuUlu65pn0ekooLio6"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
         "name": "Ib\u00e9rico (O Canto do Beija-Flor-de-Gravata-Verde)",
         "url": "https://open.spotify.com/album/138YzrA0SuuS8fwiBs9Lua"
       },
@@ -795,22 +795,6 @@
       "duration_ms": 123600,
       "name": "Ib\u00e9rico - O Canto do Beija-Flor-de-Gravata-Verde",
       "url": "https://open.spotify.com/track/1bbShYj2Vz5n9NZ4TtkfYj"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
-        "name": "MOSAICO",
-        "url": "https://open.spotify.com/album/2xSWNvj4tZLbpxMTBVDGhL"
-      },
-      "artists": [
-        {
-          "name": "Vit\u00e3o",
-          "url": "https://open.spotify.com/artist/06lnOkY99sXVW44Y0M4BDP"
-        }
-      ],
-      "duration_ms": 224800,
-      "name": "No Pain No Gain",
-      "url": "https://open.spotify.com/track/4eYz5VDkfpivxiMxt5739K"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -835,6 +819,22 @@
       "duration_ms": 191093,
       "name": "SAMBA DE CRIA",
       "url": "https://open.spotify.com/track/7sXea0Z2jwhTGlRXWe2znZ"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
+        "name": "MOSAICO",
+        "url": "https://open.spotify.com/album/2xSWNvj4tZLbpxMTBVDGhL"
+      },
+      "artists": [
+        {
+          "name": "Vit\u00e3o",
+          "url": "https://open.spotify.com/artist/06lnOkY99sXVW44Y0M4BDP"
+        }
+      ],
+      "duration_ms": 224800,
+      "name": "No Pain No Gain",
+      "url": "https://open.spotify.com/track/4eYz5VDkfpivxiMxt5739K"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -939,26 +939,6 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
-        "name": "LUMINOSA, ATO II: SOL",
-        "url": "https://open.spotify.com/album/0jjFw0lrAwiOvXgbnvOp2D"
-      },
-      "artists": [
-        {
-          "name": "Ana Cacimba",
-          "url": "https://open.spotify.com/artist/2VUDolPxpoiwL3oOXVst58"
-        },
-        {
-          "name": "Big Up",
-          "url": "https://open.spotify.com/artist/246xfnz80PngiO9sZubyy0"
-        }
-      ],
-      "duration_ms": 179259,
-      "name": "Sorte",
-      "url": "https://open.spotify.com/track/28xVmDFPHeRgYHo1Nfv27d"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
         "name": "Barulho Das Ondas",
         "url": "https://open.spotify.com/album/4dz9jnGDmEIzi9YaKXC6c6"
       },
@@ -979,6 +959,26 @@
       "duration_ms": 208365,
       "name": "Barulho Das Ondas",
       "url": "https://open.spotify.com/track/4gdlltsXloVZhtJhPYw1PN"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
+        "name": "LUMINOSA, ATO II: SOL",
+        "url": "https://open.spotify.com/album/0jjFw0lrAwiOvXgbnvOp2D"
+      },
+      "artists": [
+        {
+          "name": "Ana Cacimba",
+          "url": "https://open.spotify.com/artist/2VUDolPxpoiwL3oOXVst58"
+        },
+        {
+          "name": "Big Up",
+          "url": "https://open.spotify.com/artist/246xfnz80PngiO9sZubyy0"
+        }
+      ],
+      "duration_ms": 179259,
+      "name": "Sorte",
+      "url": "https://open.spotify.com/track/28xVmDFPHeRgYHo1Nfv27d"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -1039,26 +1039,6 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
-        "name": "Eles N\u00e3o Querem",
-        "url": "https://open.spotify.com/album/1ER0jvXi2w22WXbbmlx215"
-      },
-      "artists": [
-        {
-          "name": "Lourena",
-          "url": "https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh"
-        },
-        {
-          "name": "TerrorDosBeats",
-          "url": "https://open.spotify.com/artist/1NzstOcEoL35FZzYhJNtOo"
-        }
-      ],
-      "duration_ms": 226000,
-      "name": "Eles N\u00e3o Querem",
-      "url": "https://open.spotify.com/track/3SmLoXukiJkTD3fZGBb37V"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
         "name": "Banco De Tr\u00e1s",
         "url": "https://open.spotify.com/album/3jxAmtuA0KkQrJEl9WtqeB"
       },
@@ -1075,6 +1055,26 @@
       "duration_ms": 163205,
       "name": "Banco De Tr\u00e1s",
       "url": "https://open.spotify.com/track/3nXy8hXNDKFPqcoWmb6odS"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
+        "name": "Eles N\u00e3o Querem",
+        "url": "https://open.spotify.com/album/1ER0jvXi2w22WXbbmlx215"
+      },
+      "artists": [
+        {
+          "name": "Lourena",
+          "url": "https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh"
+        },
+        {
+          "name": "TerrorDosBeats",
+          "url": "https://open.spotify.com/artist/1NzstOcEoL35FZzYhJNtOo"
+        }
+      ],
+      "duration_ms": 226000,
+      "name": "Eles N\u00e3o Querem",
+      "url": "https://open.spotify.com/track/3SmLoXukiJkTD3fZGBb37V"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -1215,6 +1215,26 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
+        "name": "S\u00f3 n\u00f3s",
+        "url": "https://open.spotify.com/album/1oiXdgZMB6v1V8RSsy2l2I"
+      },
+      "artists": [
+        {
+          "name": "San Joe",
+          "url": "https://open.spotify.com/artist/4CtW1JCmaMN6PhgBBQHxpX"
+        },
+        {
+          "name": "Avera",
+          "url": "https://open.spotify.com/artist/5UMx3JCGoe6kjgfbVmQ7ik"
+        }
+      ],
+      "duration_ms": 237551,
+      "name": "S\u00f3 n\u00f3s",
+      "url": "https://open.spotify.com/track/1YQHMhvEn13QzmYz50JN5q"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
         "name": "Sonora Sessions: Niina",
         "url": "https://open.spotify.com/album/2LgFLe0apkVExtDlZEZO7P"
       },
@@ -1275,26 +1295,6 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
-        "name": "S\u00f3 n\u00f3s",
-        "url": "https://open.spotify.com/album/1oiXdgZMB6v1V8RSsy2l2I"
-      },
-      "artists": [
-        {
-          "name": "San Joe",
-          "url": "https://open.spotify.com/artist/4CtW1JCmaMN6PhgBBQHxpX"
-        },
-        {
-          "name": "Avera",
-          "url": "https://open.spotify.com/artist/5UMx3JCGoe6kjgfbVmQ7ik"
-        }
-      ],
-      "duration_ms": 237551,
-      "name": "S\u00f3 n\u00f3s",
-      "url": "https://open.spotify.com/track/1YQHMhvEn13QzmYz50JN5q"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
         "name": "AINDA T\u00d4 NO PROCESSO",
         "url": "https://open.spotify.com/album/44OZLqQGTBzaV9QLM5EeEN"
       },
@@ -1339,30 +1339,6 @@
     {
       "added_at": "2026-12-11 12:39:45",
       "album": {
-        "name": "Quem Vai Ser?",
-        "url": "https://open.spotify.com/album/2NP2vLsbMBD6fcFWkb3lsz"
-      },
-      "artists": [
-        {
-          "name": "Mar\u00edlia Lopes",
-          "url": "https://open.spotify.com/artist/2TGcXvWmLlIaFMuYWoys1U"
-        },
-        {
-          "name": "Rashid",
-          "url": "https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH"
-        },
-        {
-          "name": "CANETARIA",
-          "url": "https://open.spotify.com/artist/6P6uQzjvmHHsygCrGiEmBS"
-        }
-      ],
-      "duration_ms": 157918,
-      "name": "Quem Vai Ser?",
-      "url": "https://open.spotify.com/track/3b3TgmrEVvWEQ3VCTbz95m"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
         "name": "Naquele Pique",
         "url": "https://open.spotify.com/album/5SWzPdChH478hSmhsKbISn"
       },
@@ -1383,6 +1359,30 @@
       "duration_ms": 190735,
       "name": "Naquele Pique",
       "url": "https://open.spotify.com/track/08OcEw37xpmZJX1yhBvQmg"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
+        "name": "Quem Vai Ser?",
+        "url": "https://open.spotify.com/album/2NP2vLsbMBD6fcFWkb3lsz"
+      },
+      "artists": [
+        {
+          "name": "Mar\u00edlia Lopes",
+          "url": "https://open.spotify.com/artist/2TGcXvWmLlIaFMuYWoys1U"
+        },
+        {
+          "name": "Rashid",
+          "url": "https://open.spotify.com/artist/5WgRuO0mhM36NFoapzpWBH"
+        },
+        {
+          "name": "CANETARIA",
+          "url": "https://open.spotify.com/artist/6P6uQzjvmHHsygCrGiEmBS"
+        }
+      ],
+      "duration_ms": 157918,
+      "name": "Quem Vai Ser?",
+      "url": "https://open.spotify.com/track/3b3TgmrEVvWEQ3VCTbz95m"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -1443,6 +1443,34 @@
       "duration_ms": 125186,
       "name": "Acordo Cedo",
       "url": "https://open.spotify.com/track/3fp09hk7iBE338wH4vbP2n"
+    },
+    {
+      "added_at": "2026-12-11 12:39:45",
+      "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "Ryan Fidelis",
+          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
+        },
+        {
+          "name": "Paulo DK",
+          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        }
+      ],
+      "duration_ms": 177600,
+      "name": "Pra Qu\u00ea?",
+      "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
     },
     {
       "added_at": "2026-12-11 12:39:45",
@@ -1543,34 +1571,6 @@
       "duration_ms": 131252,
       "name": "Da Cabe\u00e7a Aos P\u00e9s",
       "url": "https://open.spotify.com/track/09LHATplvixVD0wBwqAERR"
-    },
-    {
-      "added_at": "2026-12-11 12:39:45",
-      "album": {
-        "name": "Permita-se",
-        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
-      },
-      "artists": [
-        {
-          "name": "Yan Cloud",
-          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
-        },
-        {
-          "name": "Ryan Fidelis",
-          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
-        },
-        {
-          "name": "Paulo DK",
-          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
-        },
-        {
-          "name": "JnrBeats",
-          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
-        }
-      ],
-      "duration_ms": 177600,
-      "name": "Pra Qu\u00ea?",
-      "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
     },
     {
       "added_at": "2026-12-11 12:39:45",

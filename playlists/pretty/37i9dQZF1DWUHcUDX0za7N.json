@@ -1,6 +1,6 @@
 {
   "description": "Hip hop and rap music from Nigeria. Cover: Blaqbonez",
-  "num_followers": 88018,
+  "num_followers": 88040,
   "original_name": "Naija Bars ",
   "owner": {
     "name": "Spotify",
@@ -523,38 +523,6 @@
     {
       "added_at": "2026-12-11 00:01:44",
       "album": {
-        "name": "Na Scra",
-        "url": "https://open.spotify.com/album/77fJOYGEHdfMzNhGDDxO3B"
-      },
-      "artists": [
-        {
-          "name": "Famous Pluto",
-          "url": "https://open.spotify.com/artist/2hg21aqtw66FhKSo3Uzbne"
-        }
-      ],
-      "duration_ms": 150000,
-      "name": "Na Scra",
-      "url": "https://open.spotify.com/track/4XHrQHvHWlE0RldeG8Nslq"
-    },
-    {
-      "added_at": "2026-12-11 00:01:44",
-      "album": {
-        "name": "Ore Agbako",
-        "url": "https://open.spotify.com/album/2FhHvlT5xp2K4imuLyuzge"
-      },
-      "artists": [
-        {
-          "name": "Double Gee2x",
-          "url": "https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C"
-        }
-      ],
-      "duration_ms": 155400,
-      "name": "Ore Agbako",
-      "url": "https://open.spotify.com/track/2hRN9AqC0Fugv7oHb0Cg1b"
-    },
-    {
-      "added_at": "2026-12-11 00:01:44",
-      "album": {
         "name": "ANGELS",
         "url": "https://open.spotify.com/album/66rFXjuBIQl029QAVfpSpM"
       },
@@ -579,18 +547,18 @@
     {
       "added_at": "2026-12-11 00:01:44",
       "album": {
-        "name": "Sound of Freedom",
-        "url": "https://open.spotify.com/album/22W4OvvrJEhCpa8yYkVrwZ"
+        "name": "Na Scra",
+        "url": "https://open.spotify.com/album/77fJOYGEHdfMzNhGDDxO3B"
       },
       "artists": [
         {
-          "name": "TUFF KING",
-          "url": "https://open.spotify.com/artist/6U6qcXdFyk0B5PxHM7JYmw"
+          "name": "Famous Pluto",
+          "url": "https://open.spotify.com/artist/2hg21aqtw66FhKSo3Uzbne"
         }
       ],
-      "duration_ms": 148741,
-      "name": "Sound of Freedom",
-      "url": "https://open.spotify.com/track/03SVC1mmVkDlUHr82tvygI"
+      "duration_ms": 150000,
+      "name": "Na Scra",
+      "url": "https://open.spotify.com/track/4XHrQHvHWlE0RldeG8Nslq"
     },
     {
       "added_at": "2026-12-11 00:01:44",
@@ -619,18 +587,34 @@
     {
       "added_at": "2026-12-11 00:01:44",
       "album": {
-        "name": "STREET THERAPIST",
-        "url": "https://open.spotify.com/album/6uFxGbJq6pxF7TUVufFC4i"
+        "name": "Sound of Freedom",
+        "url": "https://open.spotify.com/album/22W4OvvrJEhCpa8yYkVrwZ"
       },
       "artists": [
         {
-          "name": "Famous Pluto",
-          "url": "https://open.spotify.com/artist/2hg21aqtw66FhKSo3Uzbne"
+          "name": "TUFF KING",
+          "url": "https://open.spotify.com/artist/6U6qcXdFyk0B5PxHM7JYmw"
         }
       ],
-      "duration_ms": 139424,
-      "name": "Lakute",
-      "url": "https://open.spotify.com/track/4vihO3E0gnClPlL5g02yXr"
+      "duration_ms": 148741,
+      "name": "Sound of Freedom",
+      "url": "https://open.spotify.com/track/03SVC1mmVkDlUHr82tvygI"
+    },
+    {
+      "added_at": "2026-12-11 00:01:44",
+      "album": {
+        "name": "Ore Agbako",
+        "url": "https://open.spotify.com/album/2FhHvlT5xp2K4imuLyuzge"
+      },
+      "artists": [
+        {
+          "name": "Double Gee2x",
+          "url": "https://open.spotify.com/artist/1rHgBi9laQFZlR4hhjeU4C"
+        }
+      ],
+      "duration_ms": 155400,
+      "name": "Ore Agbako",
+      "url": "https://open.spotify.com/track/2hRN9AqC0Fugv7oHb0Cg1b"
     },
     {
       "added_at": "2026-12-11 00:01:44",
@@ -651,6 +635,38 @@
       "duration_ms": 144065,
       "name": "CTRL",
       "url": "https://open.spotify.com/track/72lmgehnF1PA34gXDqlFjD"
+    },
+    {
+      "added_at": "2026-12-11 00:01:44",
+      "album": {
+        "name": "STREET THERAPIST",
+        "url": "https://open.spotify.com/album/6uFxGbJq6pxF7TUVufFC4i"
+      },
+      "artists": [
+        {
+          "name": "Famous Pluto",
+          "url": "https://open.spotify.com/artist/2hg21aqtw66FhKSo3Uzbne"
+        }
+      ],
+      "duration_ms": 139424,
+      "name": "Lakute",
+      "url": "https://open.spotify.com/track/4vihO3E0gnClPlL5g02yXr"
+    },
+    {
+      "added_at": "2026-12-11 00:01:44",
+      "album": {
+        "name": "ROCKSTAR/RANGE ROVER",
+        "url": "https://open.spotify.com/album/1MLN8g8GoaLGy3jWXMypcc"
+      },
+      "artists": [
+        {
+          "name": "scottyolorin",
+          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
+        }
+      ],
+      "duration_ms": 130000,
+      "name": "ROCKSTAR/RANGE ROVER",
+      "url": "https://open.spotify.com/track/3TETMQQq4YICpp0pKzwrFa"
     },
     {
       "added_at": "2026-12-11 00:01:44",
@@ -695,22 +711,6 @@
       "duration_ms": 195963,
       "name": "Different Wave",
       "url": "https://open.spotify.com/track/09rEMK856dCFKa4Jg3XEkE"
-    },
-    {
-      "added_at": "2026-12-11 00:01:44",
-      "album": {
-        "name": "ROCKSTAR/RANGE ROVER",
-        "url": "https://open.spotify.com/album/1MLN8g8GoaLGy3jWXMypcc"
-      },
-      "artists": [
-        {
-          "name": "scottyolorin",
-          "url": "https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx"
-        }
-      ],
-      "duration_ms": 130000,
-      "name": "ROCKSTAR/RANGE ROVER",
-      "url": "https://open.spotify.com/track/3TETMQQq4YICpp0pKzwrFa"
     },
     {
       "added_at": "2026-12-11 00:01:44",
@@ -991,6 +991,26 @@
     {
       "added_at": "2026-12-11 00:01:44",
       "album": {
+        "name": "Life is Slo II",
+        "url": "https://open.spotify.com/album/0rCi3TpqhknIXahZYImAGy"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        },
+        {
+          "name": "Ayo Maff",
+          "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
+        }
+      ],
+      "duration_ms": 140000,
+      "name": "Life is Slo II",
+      "url": "https://open.spotify.com/track/3xCPXDqOccN4MtnXWX3qPy"
+    },
+    {
+      "added_at": "2026-12-11 00:01:44",
+      "album": {
         "name": "By Now",
         "url": "https://open.spotify.com/album/5Pd5gF3Icv4G5zj22bhPVT"
       },
@@ -1027,26 +1047,6 @@
       "duration_ms": 218181,
       "name": "Uzo Ano",
       "url": "https://open.spotify.com/track/70Y5c9SimCfgEiO4koOPIo"
-    },
-    {
-      "added_at": "2026-12-11 00:01:44",
-      "album": {
-        "name": "Life is Slo II",
-        "url": "https://open.spotify.com/album/0rCi3TpqhknIXahZYImAGy"
-      },
-      "artists": [
-        {
-          "name": "EF Moon",
-          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
-        },
-        {
-          "name": "Ayo Maff",
-          "url": "https://open.spotify.com/artist/4kuHnKdDObYPKYPcyJC4f6"
-        }
-      ],
-      "duration_ms": 140000,
-      "name": "Life is Slo II",
-      "url": "https://open.spotify.com/track/3xCPXDqOccN4MtnXWX3qPy"
     },
     {
       "added_at": "2026-12-11 00:01:44",
@@ -1275,6 +1275,26 @@
     {
       "added_at": "2026-12-11 00:01:44",
       "album": {
+        "name": "I Knoww II",
+        "url": "https://open.spotify.com/album/28pWV27QnlP2Mwe1nhEiN7"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        },
+        {
+          "name": "Blaqbonez",
+          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+        }
+      ],
+      "duration_ms": 135724,
+      "name": "I Knoww II",
+      "url": "https://open.spotify.com/track/0DlXEJiBF5RsnbiYqKndsV"
+    },
+    {
+      "added_at": "2026-12-11 00:01:44",
+      "album": {
         "name": "Gbewa",
         "url": "https://open.spotify.com/album/5LdDFKxukpwLfgEa8lwPU1"
       },
@@ -1287,22 +1307,6 @@
       "duration_ms": 169655,
       "name": "Gbewa",
       "url": "https://open.spotify.com/track/0ggGuP7BMjie28uyfb4phY"
-    },
-    {
-      "added_at": "2026-12-11 00:01:44",
-      "album": {
-        "name": "WayWard",
-        "url": "https://open.spotify.com/album/4Xqnwnf1KiSEot9peaO64C"
-      },
-      "artists": [
-        {
-          "name": "Shallipopi",
-          "url": "https://open.spotify.com/artist/4TKhxSkqClXrdtUWgKqHVU"
-        }
-      ],
-      "duration_ms": 217777,
-      "name": ".com",
-      "url": "https://open.spotify.com/track/0fRIOr5E0aol2co2LQWuBf"
     },
     {
       "added_at": "2026-12-11 00:01:44",
@@ -1327,22 +1331,18 @@
     {
       "added_at": "2026-12-11 00:01:44",
       "album": {
-        "name": "I Knoww II",
-        "url": "https://open.spotify.com/album/28pWV27QnlP2Mwe1nhEiN7"
+        "name": "WayWard",
+        "url": "https://open.spotify.com/album/4Xqnwnf1KiSEot9peaO64C"
       },
       "artists": [
         {
-          "name": "EF Moon",
-          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
-        },
-        {
-          "name": "Blaqbonez",
-          "url": "https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W"
+          "name": "Shallipopi",
+          "url": "https://open.spotify.com/artist/4TKhxSkqClXrdtUWgKqHVU"
         }
       ],
-      "duration_ms": 135724,
-      "name": "I Knoww II",
-      "url": "https://open.spotify.com/track/0DlXEJiBF5RsnbiYqKndsV"
+      "duration_ms": 217777,
+      "name": ".com",
+      "url": "https://open.spotify.com/track/0fRIOr5E0aol2co2LQWuBf"
     }
   ],
   "unique_name": "Naija Bars ",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0gcho56Immm.md) - [plain]
 
 > explore the alt\-sounds of Copenhagen and beyond 🌀 Cover: Erika de Casier
 
-[Spotify](https://open.spotify.com/user/spotify) - 102,882 likes - 115 songs - 6 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 102,916 likes - 115 songs - 6 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

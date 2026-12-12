@@ -4,7 +4,7 @@
 
 > La playlist à la cool pour accompagner votre dîner !
 
-305 songs - 17 hr 38 min
+306 songs - 17 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@
 | [enjoy the ride](https://open.spotify.com/track/7knEfWGJmJ7zgTNv3NA6cI) | [almost monday](https://open.spotify.com/artist/42FzVuyJH8YbkhzWSR2n8E) | [enjoy the ride](https://open.spotify.com/album/1EjxPT3Q4ONre5zZakmEhU) | 2:51 | 2025-08-07 | 2026-07-03 |
 | [Everybody's trying to figure me out](https://open.spotify.com/track/1CsGxcyExQn3vt4SNq91d1) | [HAIM](https://open.spotify.com/artist/4Ui2kfOqGujY81UcPrb5KE) | [Everybody's trying to figure me out](https://open.spotify.com/album/7GQN5bFkpE2a9RFknshXuF) | 3:53 | 2025-07-18 | 2025-08-09 |
 | [Everything \(Le feu dans ma tête\)](https://open.spotify.com/track/358wdV6Jk1Dj7TkVDt0w8n) | [Ashel](https://open.spotify.com/artist/0uQmXAc9TJ42Te5soOJvkT), [ELISA ERKA](https://open.spotify.com/artist/1EkqwqtzsjxMYJZH73RFVM) | [Everything \(Le feu dans ma tête\)](https://open.spotify.com/album/178FzEeyVs1gcSTTZzQBtB) | 2:21 | 2026-08-21 | 2026-09-15 |
-| [Everything All at Once](https://open.spotify.com/track/7fCG3RyG1Kn4Hyy7WvK0pU) | [Ashel](https://open.spotify.com/artist/0uQmXAc9TJ42Te5soOJvkT) | [Everything All at Once](https://open.spotify.com/album/47yvyiBxCBut9R8JFCRkBI) | 2:23 | 2026-07-23 | 2026-12-10 |
+| [Everything All at Once](https://open.spotify.com/track/7fCG3RyG1Kn4Hyy7WvK0pU) | [Ashel](https://open.spotify.com/artist/0uQmXAc9TJ42Te5soOJvkT) | [Everything All at Once](https://open.spotify.com/album/47yvyiBxCBut9R8JFCRkBI) | 2:23 | 2026-07-23 |  |
 | [Familiar Beat](https://open.spotify.com/track/19w2uyd9GJrTRMcJ5szPge) | [Dekker](https://open.spotify.com/artist/2Udd2jgFaz8tXG1w3PyMtN) | [Familiar Beat](https://open.spotify.com/album/49a5Qlsa5mEgjnbdW7tFjY) | 3:18 | 2025-07-18 | 2025-07-29 |
 | [Feels Like Summer](https://open.spotify.com/track/7p4vHnYXkxlzvfePJVpcTr) | [Childish Gambino](https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL) | [Summer Pack](https://open.spotify.com/album/15k99o4mZJ9mfpQGIOrZ45) | 4:57 | 2025-07-18 |  |
 | [Find Your Love](https://open.spotify.com/track/34yxhgQ7fIRnT6l6LmlUxD) | [54 Ultra](https://open.spotify.com/artist/6X5L6rmyvrWWu60Gx6exiZ) | [Find Your Love](https://open.spotify.com/album/7ffIGFj6wU4Z5CC56EmD5D) | 3:10 | 2025-11-20 | 2025-12-19 |
@@ -204,8 +204,8 @@
 | [Peur des filles](https://open.spotify.com/track/2PfPIIxUiH9Y7miXqiQdqv) | [L'Impératrice](https://open.spotify.com/artist/4PwlsrN0t5mLN0C827cbEU) | [Peur des filles](https://open.spotify.com/album/1t76mptgTSXtLPWL3Zj4xv) | 3:28 | 2025-07-18 | 2025-08-29 |
 | [Plan B](https://open.spotify.com/track/7vkjBiCn4arCILrpC2GOaJ) | [Johnny Jane](https://open.spotify.com/artist/5ZtagJrNULymltW3pEbfhr) | [Plan B](https://open.spotify.com/album/6lexnnivq2bjZyAQD6k0Tz) | 3:20 | 2026-06-26 |  |
 | [Please Don‘t Feed the Lions](https://open.spotify.com/track/0hUFW01KmgWe4IqYcNcga8) | [NoMBe](https://open.spotify.com/artist/5Lhxlge1CR1DrgDAje8Qaw) | [Please Don‘t Feed the Lions](https://open.spotify.com/album/4u6vUXnCBWaETCfba4FZCX) | 3:55 | 2025-07-18 | 2025-09-13 |
-| [Plume](https://open.spotify.com/track/1eWsvowSDRkghLQGvFL9nY) | [Simon Mény](https://open.spotify.com/artist/78v3xx2RmHBOjsamAW8utQ) | [Plume](https://open.spotify.com/album/3Xb4WgyJpOZiTSaSxUk3S7) | 3:17 | 2026-11-05 |  |
-| [Polaroïds](https://open.spotify.com/track/0ZJ2ZHD0KWc5lVGqwdg0rJ) | [Lescop](https://open.spotify.com/artist/2KlDlqEMf0YyYW8rBKUx6W), [Marie\-Flore](https://open.spotify.com/artist/3bM1MZ42q6lUJqHDaDwcKr) | [Polaroïds](https://open.spotify.com/album/68njeIGDJzBKotnUzAXBVl) | 3:13 | 2026-10-12 |  |
+| [Plume](https://open.spotify.com/track/1eWsvowSDRkghLQGvFL9nY) | [Simon Mény](https://open.spotify.com/artist/78v3xx2RmHBOjsamAW8utQ) | [Plume](https://open.spotify.com/album/3Xb4WgyJpOZiTSaSxUk3S7) | 3:17 | 2026-11-05 | 2026-12-12 |
+| [Polaroïds](https://open.spotify.com/track/0ZJ2ZHD0KWc5lVGqwdg0rJ) | [Lescop](https://open.spotify.com/artist/2KlDlqEMf0YyYW8rBKUx6W), [Marie\-Flore](https://open.spotify.com/artist/3bM1MZ42q6lUJqHDaDwcKr) | [Polaroïds](https://open.spotify.com/album/68njeIGDJzBKotnUzAXBVl) | 3:13 | 2026-10-12 | 2026-12-12 |
 | [pool party](https://open.spotify.com/track/0NGp0uHiKPWjnd5EKR9K58) | [Two Another](https://open.spotify.com/artist/35RvGPQ1OxbEZknWyiaAcs) | [SUBURBIA](https://open.spotify.com/album/2YKfRipSezmv6Um1UlcouE) | 2:53 | 2026-07-23 | 2026-09-11 |
 | [Potential](https://open.spotify.com/track/4cpHvqL4dvporE8JlQwkec) | [sombr](https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S) | [Potential](https://open.spotify.com/album/0qqZfp0bh8BpzRZ5jwBLY5) | 4:02 | 2026-04-17 | 2026-08-22 |
 | [Press Pause](https://open.spotify.com/track/68qGBPUqSLlxwbbkWrMIjZ) | [Kita Alexander](https://open.spotify.com/artist/3CGuwWgoCYSO5Z72H5G2Ec) | [Press Pause](https://open.spotify.com/album/05s3p7Iq338wtkqoeaPekD) | 3:19 | 2025-07-18 | 2026-01-31 |
@@ -223,6 +223,7 @@
 | [Same Old Game](https://open.spotify.com/track/5NWGBbsGm0NmWfB8ipByzA) | [Aaron Frazer](https://open.spotify.com/artist/4dwDVC6lrMINxVBxETE1AB) | [Same Old Game](https://open.spotify.com/album/4veOrtelXSE4JncGgA2FKK) | 2:44 | 2026-10-12 |  |
 | [San Francisco](https://open.spotify.com/track/4zVQlddW37DnjsycBBysgr) | [Claudia Isaki](https://open.spotify.com/artist/5Q8asiEUYLobc6DvKIsqOP) | [San Francisco](https://open.spotify.com/album/3mjRgtKH9XR8X4cJUkDpt4) | 3:51 | 2026-09-04 | 2026-11-30 |
 | [Save a Little Love for Me](https://open.spotify.com/track/6lqxlJWNaykLli5cIXMf7l) | [Club des Belugas](https://open.spotify.com/artist/3ea1ZpptTqS5pwYYpQQVCo), [Ester Rada](https://open.spotify.com/artist/7JTo5JZjCoBQ7CLUqnkw3g) | [Forward](https://open.spotify.com/album/2UCpwkWg7BuHe2bHD0MTfC) | 3:32 | 2025-07-18 |  |
+| [Senro](https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1) | [Mei Semones](https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR) | [Senro](https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH) | 5:08 | 2026-12-11 |  |
 | [Shala\-Lala\-La](https://open.spotify.com/track/3fv0dIDalzlgaLRAvaBobT) | [Waldeck](https://open.spotify.com/artist/6596yDTd94cIC3dlBptxDH), [la Heidi](https://open.spotify.com/artist/5uaGhmrko7vQ43FKH1V1KT) | [Gran Paradiso](https://open.spotify.com/album/4e8YIEAGQlDLpka8wkiZBM) | 3:15 | 2025-07-18 |  |
 | [She's My Religion](https://open.spotify.com/track/4Roi9Mr7xgXkdSjpbdgCl4) | [WILLOW](https://open.spotify.com/artist/3rWZHrfrsPBxVy692yAIxF) | [She's My Religion](https://open.spotify.com/album/17iEQhSfY6US3IGhzLoEVG) | 4:00 | 2026-06-26 | 2026-07-25 |
 | [Siesta Freestyle](https://open.spotify.com/track/6ZHKeoIOkvmYUIfxHLtE2Z) | [Lewis OfMan](https://open.spotify.com/artist/1hkRfKGoJisJDbo6eSf1pg), [Alicia te quiero](https://open.spotify.com/artist/36sT4wc9jtpjKsa4kXZhkS) | [Dancy Party](https://open.spotify.com/album/3hifRrzUOFSl3BJo2JUqBE) | 3:14 | 2025-07-18 |  |

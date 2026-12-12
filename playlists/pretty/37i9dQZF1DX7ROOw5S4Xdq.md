@@ -2,9 +2,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 
 ### [Novidades Religiosas](https://open.spotify.com/playlist/37i9dQZF1DX7ROOw5S4Xdq)
 
-> Ouça os últimos lançamentos da música Cristã\. Foto: Julliany Souza, Ana Paula Valadão, Isaque
+> Ouça os últimos lançamentos da música Cristã\. Foto: Julliany Souza
 
-[Spotify](https://open.spotify.com/user/spotify) - 386,755 likes - 50 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 386,923 likes - 49 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 | 8 | [Vai](https://open.spotify.com/track/6oJ93LmDdueiW6xaORoKcq) | [Isadora Pompeo](https://open.spotify.com/artist/0f59qYByNYzspwAr7huTSB) | [Vai](https://open.spotify.com/album/1R0qaMDQBWYZMFxPaWH5jk) | 3:40 |
 | 9 | [Castelo Forte](https://open.spotify.com/track/6w8YyaEjt3iFUbXL0zRlnF) | [Diante do Trono](https://open.spotify.com/artist/4AeWCU2yUgVFbqKmOezL75), [Ana Paula Valadão](https://open.spotify.com/artist/28rjo4eRvpmLW0EsCIy6FW) | [1976 \- Hinos](https://open.spotify.com/album/1ugPR4HrXZPU9C4NYtdUZq) | 5:22 |
 | 10 | [Tu és Deus / Ele é Exaltado \- Ao Vivo](https://open.spotify.com/track/1dqa6pyjsiDUV5XOu5zYgo) | [Rachel Novaes](https://open.spotify.com/artist/6gU3EmyD7Jzv8QZtiMwGRn), [Adhemar De Campos](https://open.spotify.com/artist/03TpTPLRclj2iknzWXAXjP) | [Tu és Deus / Ele é Exaltado \(Ao Vivo\)](https://open.spotify.com/album/0i2xmoidTeztnRTV7ulkD6) | 5:52 |
-| 11 | [A Mensagem Mais Linda \(Ao Vivo\)](https://open.spotify.com/track/6r319Ys6z9eCkvsVkmpavY) | [Anderson Freire](https://open.spotify.com/artist/1HxtfSGL8pWUwAyVgpbU5B) | [A Mensagem Mais Linda \(Ao Vivo\)](https://open.spotify.com/album/37gFCyfvS6gpYvMyD8fKLn) | 5:11 |
+| 11 | [Tudo Ou Nada](https://open.spotify.com/track/2r7jU8ynh9Q5VJkQnV3d4M) | [Marco Telles](https://open.spotify.com/artist/1i2hM139lmyTdukYTJKHsJ), [Paloma Possi](https://open.spotify.com/artist/322iN0WHlqAkxvgRrYpikS), [Coletivo Candiero](https://open.spotify.com/artist/2WoLRZ8lSMvx4BWJGNblqV) | [Encontros \(Ao Vivo em Recife\)](https://open.spotify.com/album/51tmu8E8nKndx7Ny8AfmGv) | 5:56 |
 | 12 | [Momento Certo \(Ao Vivo\)](https://open.spotify.com/track/5AeBotZ7vRPqeaqwiYVmX9) | [Gisele Nascimento](https://open.spotify.com/artist/5vXZDaOrGiU7bvoqJiDo0m) | [Momento Certo \(Ao Vivo\)](https://open.spotify.com/album/6sNwIT0m0Y8MB0GDN9Hj2e) | 5:02 |
 | 13 | [Vai Ficar Pra História \- Ao Vivo](https://open.spotify.com/track/2zGhcvIUlVyVJ24WBADgyz) | [Anderson Rangel](https://open.spotify.com/artist/45O7BGDpxycEUa8awv5rE0), [Paulo Neto](https://open.spotify.com/artist/24lc8iaQY0UHitOufmSGko) | [Vai Ficar Pra História \(Ao Vivo\)](https://open.spotify.com/album/5tUy9pd1MSPs9HxK4al81G) | 5:28 |
 | 14 | [Eu Vou Passar Pela Cruz \(Ao Vivo\)](https://open.spotify.com/track/0T12EfYLJ9jeJz0wsnipUu) | [Jonata Cabral](https://open.spotify.com/artist/0RwWKoLV3ZRPZP5ZuDV1Rp) | [Eu Vou Passar Pela Cruz \(Ao Vivo\)](https://open.spotify.com/album/6J8jJp18ZBI5nZ1m5FpDH8) | 4:28 |
@@ -53,10 +53,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7ROOw5S4Xdq.md) - [plain]
 | 43 | [Sobre As Águas / Senhor É Rei \- Ao Vivo](https://open.spotify.com/track/47Boq1eJ1lvo0ngqSjyiti) | [Chega mais pra Cristo](https://open.spotify.com/artist/59XtFGqpoB7ho92Dc5iikB) | [Sobre As Águas / Senhor É Rei \(Ao Vivo\)](https://open.spotify.com/album/2mfNjmt4eY9dLnAIYvrOMp) | 4:08 |
 | 44 | [O Tudo de Jó \(Ao Vivo\)](https://open.spotify.com/track/65KGbD34dBaIr13l590wyW) | [Samuel Sabinno](https://open.spotify.com/artist/1xDmNdivUY6qSQRMyRe5oZ), [Gersinho](https://open.spotify.com/artist/3uyoa3rI8IYrC9QqFHxExY) | [O Tudo de Jó \(Ao Vivo\)](https://open.spotify.com/album/2piXxuuCrZP6N9BSSvSmWo) | 4:20 |
 | 45 | [Banquete](https://open.spotify.com/track/05DY8rrrpfnmbCTaq0QD83) | [Fogo e Glória](https://open.spotify.com/artist/17x0xXuEpRx5TKH4IyiRp4), [Jessé Alcantara](https://open.spotify.com/artist/5T7DnnHhIPE3aaftSLRJ0X), [Todah Brasas](https://open.spotify.com/artist/5eq4jp28ufdc7Enttfa1Gc) | [Banquete](https://open.spotify.com/album/1DZHJned4gf5fo8zbZrzXt) | 2:47 |
-| 46 | [Bloco de Notas](https://open.spotify.com/track/0TwoBwJnkxhKXI6NiysJrW) | [Hadassa Mazarão](https://open.spotify.com/artist/3U4O5LQ0OGzMOgMKTktgPw) | [Bloco de Notas](https://open.spotify.com/album/1Gkq6ou8ZXVStbYPkZfHfn) | 3:36 |
-| 47 | [Coisa do Meu Deus \(Ao Vivo\)](https://open.spotify.com/track/5TAGh9H6C0H7uHzSDwaJhD) | [Família Cavalcanty](https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU) | [Coisa do Meu Deus \(Ao Vivo\)](https://open.spotify.com/album/6ahP7ncP1UeU6GZkdcRopW) | 4:06 |
-| 48 | [O que será, será](https://open.spotify.com/track/5URn37R9Gijcl3Wdmzyexi) | [Lorena Fadi](https://open.spotify.com/artist/22ar4P0skJmstiB0GPJ3TT) | [O que será, será](https://open.spotify.com/album/3EXqdlxAq7ezdtDKqPrHKn) | 2:57 |
-| 49 | [Evangelho de Fariseus](https://open.spotify.com/track/6Nqvhdv1gYfew3ty24Vuit) | [AYMEÊ](https://open.spotify.com/artist/2ab8aC5t1MroJyBCYV1FWD) | [Artista Estranha](https://open.spotify.com/album/2nHRFb6CqXmSjgP2GMPo98) | 5:09 |
-| 50 | [Jesus é Demais \(Ao Vivo\)](https://open.spotify.com/track/7vbNocLRdHoWa8jIxuIrBW) | [Família Cavalcanty](https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU) | [Jesus é Demais \(Ao Vivo\)](https://open.spotify.com/album/6YjKvktA01WrFrAwhbjNx2) | 3:29 |
+| 46 | [Coisa do Meu Deus \(Ao Vivo\)](https://open.spotify.com/track/5TAGh9H6C0H7uHzSDwaJhD) | [Família Cavalcanty](https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU) | [Coisa do Meu Deus \(Ao Vivo\)](https://open.spotify.com/album/6ahP7ncP1UeU6GZkdcRopW) | 4:06 |
+| 47 | [O que será, será](https://open.spotify.com/track/5URn37R9Gijcl3Wdmzyexi) | [Lorena Fadi](https://open.spotify.com/artist/22ar4P0skJmstiB0GPJ3TT) | [O que será, será](https://open.spotify.com/album/3EXqdlxAq7ezdtDKqPrHKn) | 2:57 |
+| 48 | [Evangelho de Fariseus](https://open.spotify.com/track/6Nqvhdv1gYfew3ty24Vuit) | [AYMEÊ](https://open.spotify.com/artist/2ab8aC5t1MroJyBCYV1FWD) | [Artista Estranha](https://open.spotify.com/album/2nHRFb6CqXmSjgP2GMPo98) | 5:09 |
+| 49 | [Jesus é Demais \(Ao Vivo\)](https://open.spotify.com/track/7vbNocLRdHoWa8jIxuIrBW) | [Família Cavalcanty](https://open.spotify.com/artist/68ClCwCtcofBZISAuAB5NU) | [Jesus é Demais \(Ao Vivo\)](https://open.spotify.com/album/6YjKvktA01WrFrAwhbjNx2) | 3:29 |
 
-Snapshot ID: `AAAAAP51RAx6WcrcmP5s0FiQ9VZRAzlr`
+Snapshot ID: `AAAAAMthw5LdRhlxKzgucxpvp+TBEImi`

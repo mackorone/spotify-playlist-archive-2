@@ -4,7 +4,7 @@
 
 > For those who like a little bit of coffee with their Jesus.
 
-637 songs - 1 day 15 hr 19 min
+638 songs - 1 day 15 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@
 | [Call on Your Name](https://open.spotify.com/track/11uopkJGlq3ur9GZIeI7qE) | [Elle Limebear](https://open.spotify.com/artist/7MCV4p3QmcYDMTfiE0ZWMD) | [Call on Your Name](https://open.spotify.com/album/1eW4OSXW82QK5ckhxZriYQ) | 5:09 | 2020-08-31 | 2024-06-24 |
 | [Called My Name](https://open.spotify.com/track/5Lf8ghjxSHI29R4LnlQqVa) | [Munn](https://open.spotify.com/artist/3cKS6z9VNfN9u5ZyNiph4l), [Dylan Stiles](https://open.spotify.com/artist/4qpXsbG051Mn4vXWHBcXij) | [Called My Name](https://open.spotify.com/album/37rU2RlGc5BwQ96dM4quFL) | 2:48 | 2026-07-29 |  |
 | [Calling Me Home](https://open.spotify.com/track/6M31tD9sFCe7Myvo3iQHJZ) | [Dâmares Gomes](https://open.spotify.com/artist/5vH1WRgVmc2mwF0iXgOibC) | [Calling Me Home](https://open.spotify.com/album/1Q8ZPBPyPK1Kz3jDVb04Ru) | 3:00 | 2025-08-06 | 2026-07-30 |
-| [can we go back?](https://open.spotify.com/track/1sFe6QY3NKZyithQsM8p34) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ), [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [can we go back?](https://open.spotify.com/album/5EVAsySKxqcy4FbJ2fnuDU) | 4:06 | 2026-12-07 |  |
+| [can we go back?](https://open.spotify.com/track/1sFe6QY3NKZyithQsM8p34) | [Shaylee Simeone](https://open.spotify.com/artist/0gp2s7j9MdVVkcu7UIfpHQ), [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [can we go back?](https://open.spotify.com/album/5EVAsySKxqcy4FbJ2fnuDU) | 4:06 | 2026-12-07 | 2026-12-12 |
 | [Can You Tell](https://open.spotify.com/track/3RUd4bwwIF0hZFFwC6O0su) | [Kaelob Mecum](https://open.spotify.com/artist/0Mz8GEgLhb3heEDpRTtnr4), [Caylie Bryant](https://open.spotify.com/artist/7kvngYXa2bVPZt0fOT2r7O) | [Can You Tell](https://open.spotify.com/album/4y4tKRrEJQwofQGhLW7K8H) | 3:16 | 2026-12-07 |  |
 | [Can't Break Me](https://open.spotify.com/track/5T3xgaE0nlt9Qsh9gYt6wi) | [Loyalty Is Timeless](https://open.spotify.com/artist/4nrLoDjMYktNRjtdGqfB9W) | [The Message](https://open.spotify.com/album/57Q66hQZ53YKKTiyB8bAKG) | 2:50 | 2026-07-29 | 2026-12-08 |
 | [Can’t Keep A Secret](https://open.spotify.com/track/6YiUHNjJDJaAJCBaBG0lBZ) | [Amanda Nolan](https://open.spotify.com/artist/1M62wAGkipCrvniBF6ZCa8) | [Can’t Keep A Secret](https://open.spotify.com/album/1aKlGxC90P7YDKJfYAat5Y) | 2:30 | 2026-03-23 | 2026-07-30 |
@@ -163,6 +163,7 @@
 | [Fascination](https://open.spotify.com/track/5Gw9pGxKswaBAe7NCzxJ1q) | [Colorvault](https://open.spotify.com/artist/15r1ip4y85i0oDNt03C4Er), [A.Bishai](https://open.spotify.com/artist/3OLnkIUoCzl7AiVY9WAEuM) | [24/3](https://open.spotify.com/album/1FIhgPfQqOvDhsy0NBar0T) | 3:48 | 2024-08-03 | 2026-03-24 |
 | [Fast](https://open.spotify.com/track/20ul3aAdt2mPvPZ9t4iPKz) | [Jordan Feliz](https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA) | [Fast](https://open.spotify.com/album/6zLW29hCIfExxihcDUX736) | 3:28 | 2026-12-07 |  |
 | [Favor](https://open.spotify.com/track/0tntGUsNhvCREVOWN43e5n) | [Reyne L.](https://open.spotify.com/artist/3HpGGXW3yN7H6t67UweHLe), [REYNE](https://open.spotify.com/artist/5Zb2vIUyfZbX15otYc072P) | [Favor](https://open.spotify.com/album/30DjzzCf0bQy1ih9Tax635) | 2:10 | 2026-12-07 |  |
+| [Fell in Love With Today](https://open.spotify.com/track/7wkw0OirdpHNF6vUSscS0k) | [James Paek](https://open.spotify.com/artist/2TSvKiWhpJaQ6m2zhhA7rz) | [You Started Fires](https://open.spotify.com/album/7mrpGPATvvqzjKFIIHA0Q0) | 3:01 | 2026-12-07 |  |
 | [Find My Home](https://open.spotify.com/track/2UXLovstwsvXw01s3GIOqK) | [Shiny Penny](https://open.spotify.com/artist/7IL4gxLGehk1CQJFkzKBUy) | [Find My Home](https://open.spotify.com/album/64CTIXrru4VpjjUQi2MWLy) | 4:20 | 2020-08-31 | 2024-07-10 |
 | [First Light](https://open.spotify.com/track/1mwVr4ixbRTPzsrYP4Di9g) | [Paul Zach](https://open.spotify.com/artist/6OXhFcIGqhYoum3CZBPF38), [Lowland Hum](https://open.spotify.com/artist/37YxyxKbCL7as3bH2adwQE), [Taylor Leonhardt](https://open.spotify.com/artist/1OUylyH2arsswxRe6dOz3i) | [Covers](https://open.spotify.com/album/68SxWy5mGyQz0Jn9Spx0Nu) | 3:48 | 2025-12-12 | 2026-03-24 |
 | [Fix Me](https://open.spotify.com/track/3ppt1sX2IaQwEYFiDYMBs2) | [Prinx Emmanuel](https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz) | [Fix Me](https://open.spotify.com/album/6uUo6pmWWGBTpBco286rE1) | 3:56 | 2026-12-07 |  |

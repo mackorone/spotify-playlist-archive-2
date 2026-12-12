@@ -1,13 +1,49 @@
 {
-  "description": "The most intense local drill music firing up the continent. Cover:  O'Kenneth",
-  "num_followers": 44147,
+  "description": "The most intense local drill music firing up the continent. Cover:  Kwesi Arthur",
+  "num_followers": 44165,
   "original_name": "Asakaa",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAIPLyEqP6uopG4V4eu2xk3moN6gH",
+  "snapshot_id": "AAAAAJil6JwLfE6EUchFZ7vfrnAl7x++",
   "tracks": [
+    {
+      "added_at": "2026-12-11 14:39:36",
+      "album": {
+        "name": "DND",
+        "url": "https://open.spotify.com/album/2iMUowFEppf5GFOMUMwpgz"
+      },
+      "artists": [
+        {
+          "name": "Kwesi Arthur",
+          "url": "https://open.spotify.com/artist/52iM1kP5BpnLypZ0VtrpyY"
+        },
+        {
+          "name": "O'Kenneth",
+          "url": "https://open.spotify.com/artist/3EyOT8FSuINDoWYHfm8TIM"
+        },
+        {
+          "name": "reggie",
+          "url": "https://open.spotify.com/artist/08gM7TMuG3DTBmWUuH0w8T"
+        },
+        {
+          "name": "Jay Bahd",
+          "url": "https://open.spotify.com/artist/0Q7yvULFrthrEzwtn5hRcw"
+        },
+        {
+          "name": "City Boy",
+          "url": "https://open.spotify.com/artist/2ppps0iwSdww4cfepGnscr"
+        },
+        {
+          "name": "Dusha Billions",
+          "url": "https://open.spotify.com/artist/0Dm3HTnQcnf1Vs9cFi2Uxl"
+        }
+      ],
+      "duration_ms": 336000,
+      "name": "Wiggle",
+      "url": "https://open.spotify.com/track/0kjtuRe35hZCDcjGXDQltE"
+    },
     {
       "added_at": "2026-12-11 00:01:46",
       "album": {

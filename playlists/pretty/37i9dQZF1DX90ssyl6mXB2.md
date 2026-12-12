@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX90ssyl6mXB2.md) - [plain]
 
 > late night vibes – notifications off\. cover: Chase Shakur
 
-[Spotify](https://open.spotify.com/user/spotify) - 186,368 likes - 164 songs - 7 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 186,371 likes - 164 songs - 7 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

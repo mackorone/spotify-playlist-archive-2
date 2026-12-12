@@ -4,7 +4,7 @@
 
 > The new wave of Latin pop 🌊 Cover: Ela Taubert & Zhamira
 
-1,377 songs - 2 day 20 hr 32 min
+1,378 songs - 2 day 20 hr 35 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -175,7 +175,7 @@
 | [Bombón](https://open.spotify.com/track/6QcufVgK2QrevhJyFSBKil) | [3AM](https://open.spotify.com/artist/1LU7BxbUvvuA4eNDdEO22D) | [Bombón](https://open.spotify.com/album/0GFImdl3NY6mK69oBH9J4g) | 2:40 | 2022-07-25 | 2022-10-29 |
 | [Bonito](https://open.spotify.com/track/6D0oLnRc8CqyFv4AiZMMOG) | [Zulia](https://open.spotify.com/artist/5m5MnSiB5nnLBZCU8Gcggp), [Mau y Ricky](https://open.spotify.com/artist/2wkoKEfS6dXwThbyTnZWFU) | [Bonito](https://open.spotify.com/album/0D4zEm1XB5OMiHClgor4Ba) | 3:38 | 2025-04-11 | 2025-06-07 |
 | [Bonito Día](https://open.spotify.com/track/2cxtPsAt7agoAXIIfNhnFm) | [Lara Project](https://open.spotify.com/artist/5FXxWnN3DpfSS4vbcoqvbs), [Gus](https://open.spotify.com/artist/3tQrRoZiGXR5uMkaCYf8S4) | [Bonito Día](https://open.spotify.com/album/17yWIu6isjc1cYuJtkicm4) | 2:23 | 2026-07-17 | 2026-09-19 |
-| [BONSAI](https://open.spotify.com/track/5UFIoYQw6P0qUVjz8zFele) | [Ingratax](https://open.spotify.com/artist/62YF0FglEltB3CnVIjoko8) | [BONSAI](https://open.spotify.com/album/3Iax81L8R4DIwP0EtkLNEi) | 2:54 | 2026-10-09 |  |
+| [BONSAI](https://open.spotify.com/track/5UFIoYQw6P0qUVjz8zFele) | [Ingratax](https://open.spotify.com/artist/62YF0FglEltB3CnVIjoko8) | [BONSAI](https://open.spotify.com/album/3Iax81L8R4DIwP0EtkLNEi) | 2:54 | 2026-10-09 | 2026-12-12 |
 | [Boom Boom](https://open.spotify.com/track/28E4ZbM3cBV8ehG1rXaz9g) | [Nanizzie](https://open.spotify.com/artist/0sw69zXt3PgxRXvo1Czg3j) | [Boom Boom](https://open.spotify.com/album/1vwysXgMnjbrgBEAJOLayN) | 2:34 | 2022-05-13 | 2022-07-26 |
 | [Bora Bora](https://open.spotify.com/track/0w49NuhCUPdJpzE3ClojSa) | [Abraham Mateo](https://open.spotify.com/artist/2bxxlINUlcMQQb39K7IopR), [Luis Fonsi](https://open.spotify.com/artist/4V8Sr092TqfHkfAA5fXXqG) | [Bora Bora](https://open.spotify.com/album/2PnRPLXqb7SHg141358iah) | 2:48 | 2023-02-10 | 2023-07-22 |
 | [Borracho Otra Vez](https://open.spotify.com/track/3AMpOnSdrXqi87gaKjPxcl) | [Lasso](https://open.spotify.com/artist/3SCOuAxngTC1yGjKMcIPEd), [Ana Mena](https://open.spotify.com/artist/6k8mwkKJKKjBILo7ypBspl) | [Objetos Frágiles en Ambientes Hostiles](https://open.spotify.com/album/1s6n31eAycpCSbA4J5UyHP) | 2:47 | 2026-11-06 |  |
@@ -748,7 +748,7 @@
 | [Me Conoces](https://open.spotify.com/track/3VZTeLP44cx4TIsMxVpi6W) | [Juan Rached](https://open.spotify.com/artist/7w9jqn7Maks8umHJEnEUsM) | [Me Conoces](https://open.spotify.com/album/5EjIchI75FHmoarIwPiaGM) | 2:51 | 2022-03-21 | 2022-07-09 |
 | [me cuesta hablar](https://open.spotify.com/track/7J2yiSiENs7Yexe08XW9h6) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt), [Marc Seguí](https://open.spotify.com/artist/5FQ8tBUtIamA2hRtatrYUF) | [me cuesta hablar](https://open.spotify.com/album/4spdgnGkbsTubgVbkhdKfa) | 3:00 | 2025-09-26 | 2025-12-06 |
 | [me cuidas!](https://open.spotify.com/track/4Qo3BGa95WkK0wEssoM15X) | [Nina](https://open.spotify.com/artist/1m2sKm6i2WIAvWxRrqunWt) | [me cuidas!](https://open.spotify.com/album/5clxHG7ty01B6ZS2Vdy0uH) | 3:12 | 2026-11-13 |  |
-| [me declaro ENAMORADA](https://open.spotify.com/track/6uO25AtfwzT3uSNIDEeLR5) | [Augusta](https://open.spotify.com/artist/3P3G72tivP1qj26XymKjLB), [ABRL](https://open.spotify.com/artist/34gZHRoHXDq8RR9p0koUbk) | [me declaro ENAMORADA](https://open.spotify.com/album/0cKnUfNPHretD3vCX1oMCd) | 3:27 | 2026-11-13 |  |
+| [me declaro ENAMORADA](https://open.spotify.com/track/6uO25AtfwzT3uSNIDEeLR5) | [AUGUSTA](https://open.spotify.com/artist/3P3G72tivP1qj26XymKjLB), [ABRL](https://open.spotify.com/artist/34gZHRoHXDq8RR9p0koUbk) | [me declaro ENAMORADA](https://open.spotify.com/album/0cKnUfNPHretD3vCX1oMCd) | 3:27 | 2026-11-13 |  |
 | [Me Encantaría](https://open.spotify.com/track/1APLK79zZo67ny370NLO4F) | [Abraham Mateo](https://open.spotify.com/artist/2bxxlINUlcMQQb39K7IopR), [Belinda](https://open.spotify.com/artist/5LeiVcEnsZcwc133TUhJNW) | [Me Encantaría](https://open.spotify.com/album/6fnWWfMSRAztQvuJTAfmlw) | 2:57 | 2022-10-28 | 2023-02-25 |
 | [Me Equivoqué](https://open.spotify.com/track/6QqJcOLFsdSLDuc4tcgSob) | [Yami Safdie](https://open.spotify.com/artist/4RWJOoYwgF978LOn8Fainp) | [Me Equivoqué](https://open.spotify.com/album/1FuHgxh8TQXF6EbmpR2Rbb) | 2:06 | 2023-03-10 | 2023-07-07 |
 | [Me Escapé](https://open.spotify.com/track/3jK3NH3y3uYjIMVyYdJtoF) | [Leal](https://open.spotify.com/artist/48swEQPOGdY8zNvE2ksqkc), [Sanluis](https://open.spotify.com/artist/3b2zi4PtiILG4Iyswyk4LW) | [Me Escapé](https://open.spotify.com/album/1ESdLYsLFLLG2Vuc67BbEm) | 2:36 | 2023-05-19 | 2023-07-30 |
@@ -1048,6 +1048,7 @@
 | [QUEREME](https://open.spotify.com/track/0bhWW1Bve1Ng6kEm8WjiQA) | [LOUTA](https://open.spotify.com/artist/5l4GdLELvdnXZVT5g947i3), [WOS](https://open.spotify.com/artist/5YCc6xS5Gpj3EkaYGdjyNK) | [QUEREME](https://open.spotify.com/album/5Z6Tv47n8WpXgNf8ZZLNw7) | 3:14 | 2022-07-25 | 2022-10-08 |
 | [Querida Yo](https://open.spotify.com/track/782nCYFr5YBTzE7lhFRHAE) | [Oriana](https://open.spotify.com/artist/25Q4MN2O9yy7qzIY6HTgO3) | [Querida Yo](https://open.spotify.com/album/5ZtxpX4GZk1voFF0j0bil4) | 2:39 | 2025-05-02 | 2025-05-31 |
 | [Querida Yo](https://open.spotify.com/track/1dXfyBNV1Dv6Qj73bCtdrk) | [Yami Safdie](https://open.spotify.com/artist/4RWJOoYwgF978LOn8Fainp), [Camilo](https://open.spotify.com/artist/28gNT5KBp7IjEOQoevXf9N) | [Querida Yo](https://open.spotify.com/album/2n3f9KNVpIQ1z3rnwtahB7) | 1:55 | 2025-01-17 | 2025-04-05 |
+| [Querido Diario](https://open.spotify.com/track/3y3rCuDUkBM5GUDGZn0JhD) | [América](https://open.spotify.com/artist/1t2pG2SILJIeGtJbLsKluI) | [Querido Diario](https://open.spotify.com/album/5XWo5RInGyuIOe7nIOOflA) | 2:38 | 2026-12-11 |  |
 | [Quieres](https://open.spotify.com/track/4iGnpp1h0i33lpoP42Y8Jt) | [Aitana](https://open.spotify.com/artist/7eLcDZDYHXZCebtQmVFL25), [Emilia](https://open.spotify.com/artist/0AqlFI0tz2DsEoJlKSIiT9), [Ptazeta](https://open.spotify.com/artist/5UN0rzL594mWY2RbOtZqIN) | [Quieres](https://open.spotify.com/album/6FYsivfijNDaQ1bpw8Kljc) | 3:33 | 2022-07-28 | 2022-10-29 |
 | [Quiero](https://open.spotify.com/track/2MX8KwSwCNyJtVTVYfSFNX) | [KURT](https://open.spotify.com/artist/4kcnsS1aAB40FMcLD01gmI) | [Quiero](https://open.spotify.com/album/69RB9Dn2ljGX8u92XV4Dap) | 3:24 | 2024-04-12 | 2024-06-22 |
 | [QUIERO OLVIDARTE \- Respuesta \#1](https://open.spotify.com/track/6XRf6qExxVGfMgrmzSuwUT) | [Ela Taubert](https://open.spotify.com/artist/5xS8cfsAaFyy188dNJGDbM) | [QUIERO OLVIDARTE \(Respuesta \#1\)](https://open.spotify.com/album/03nmaVWuIXQDmjKgY6Q1R0) | 2:42 | 2025-08-15 | 2025-10-25 |

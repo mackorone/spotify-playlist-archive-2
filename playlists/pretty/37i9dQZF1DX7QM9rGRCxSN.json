@@ -1,12 +1,12 @@
 {
   "description": "La  selecci\u00f3n  musical de la inconmensurable tristeza latina bajo la mirada de un simple editor de Spotify",
-  "num_followers": 39648,
+  "num_followers": 39655,
   "original_name": "Emo En Tu Idioma",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHm/vfwf5aWksN3dRGHudbWn4Qlr",
+  "snapshot_id": "AAAAAEesqSZ+cUDDv5QgwDAzMDHe4QW+",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:24",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "Sociedad De Socorro Mutuo",
-        "url": "https://open.spotify.com/album/2kJMFGORcX2UM7lEBx4WAC"
-      },
-      "artists": [
-        {
-          "name": "El Sue\u00f1o de Alicia",
-          "url": "https://open.spotify.com/artist/1Jdy7PQDJZPnCplQ3HxCbs"
-        }
-      ],
-      "duration_ms": 165992,
-      "name": "Miedo a Perder",
-      "url": "https://open.spotify.com/track/3X6apLf8f7fD7qDFdOCj13"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
         "name": "Parras",
         "url": "https://open.spotify.com/album/4nyIodEOBoNS05fp8rfG8l"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 214360,
       "name": "Parras",
       "url": "https://open.spotify.com/track/5PN7ynq0HnyrJ2ekMfQzeJ"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
+        "name": "Sociedad De Socorro Mutuo",
+        "url": "https://open.spotify.com/album/2kJMFGORcX2UM7lEBx4WAC"
+      },
+      "artists": [
+        {
+          "name": "El Sue\u00f1o de Alicia",
+          "url": "https://open.spotify.com/artist/1Jdy7PQDJZPnCplQ3HxCbs"
+        }
+      ],
+      "duration_ms": 165992,
+      "name": "Miedo a Perder",
+      "url": "https://open.spotify.com/track/3X6apLf8f7fD7qDFdOCj13"
     },
     {
       "added_at": "2026-12-04 06:00:24",

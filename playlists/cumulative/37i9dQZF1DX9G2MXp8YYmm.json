@@ -2957,6 +2957,24 @@
     },
     {
       "album": {
+        "name": "Bir Derdi Var",
+        "url": "https://open.spotify.com/album/5kbapXRrIIY7JCuXJU58uO"
+      },
+      "artists": [
+        {
+          "name": "VIBE",
+          "url": "https://open.spotify.com/artist/4eZlWM5DfDqRqKWYl0AHrL"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177087,
+      "name": "Bir Derdi Var",
+      "url": "https://open.spotify.com/track/7qrhagyPGPoJLkXgibUfP3"
+    },
+    {
+      "album": {
         "name": "Bir Ev Vard\u0131",
         "url": "https://open.spotify.com/album/2ujewzFJr8bycfOSvSSoqh"
       },
@@ -15464,7 +15482,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 169796,
       "name": "\u00c7\u0131kt\u0131 Yang\u0131nlar",
       "url": "https://open.spotify.com/track/4kjQ47cziTQ17YIA62KcgX"

@@ -1,6 +1,6 @@
 {
   "description": "mykonos season is here.",
-  "num_followers": 222210,
+  "num_followers": 222254,
   "original_name": "Mykonos Calling",
   "owner": {
     "name": "Spotify",
@@ -1255,6 +1255,26 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
+        "name": "Return to Oz (ARTBAT Remix)",
+        "url": "https://open.spotify.com/album/4gzaCyT20sk6Xu6WzBlkpd"
+      },
+      "artists": [
+        {
+          "name": "Monolink",
+          "url": "https://open.spotify.com/artist/2I4hRNCYkPKJQlkoEZKjYx"
+        },
+        {
+          "name": "ARTBAT",
+          "url": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1"
+        }
+      ],
+      "duration_ms": 480000,
+      "name": "Return to Oz - ARTBAT Remix",
+      "url": "https://open.spotify.com/track/0gwNGHcBRYtF7mvgUczVo1"
+    },
+    {
+      "added_at": "2026-08-27 21:01:11",
+      "album": {
         "name": "Ease My Mind",
         "url": "https://open.spotify.com/album/5tNyT64HOXFDppBvxj1S6h"
       },
@@ -1275,22 +1295,22 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
-        "name": "Return to Oz (ARTBAT Remix)",
-        "url": "https://open.spotify.com/album/4gzaCyT20sk6Xu6WzBlkpd"
+        "name": "The Reset",
+        "url": "https://open.spotify.com/album/3fML4TbrK7NADHtkf4RmTo"
       },
       "artists": [
         {
-          "name": "Monolink",
-          "url": "https://open.spotify.com/artist/2I4hRNCYkPKJQlkoEZKjYx"
+          "name": "ANOTR",
+          "url": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
         },
         {
-          "name": "ARTBAT",
-          "url": "https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1"
+          "name": "Abel Balder",
+          "url": "https://open.spotify.com/artist/0jqbEIAvdjUOi5Za48pzQG"
         }
       ],
-      "duration_ms": 480000,
-      "name": "Return to Oz - ARTBAT Remix",
-      "url": "https://open.spotify.com/track/0gwNGHcBRYtF7mvgUczVo1"
+      "duration_ms": 256488,
+      "name": "Vertigo",
+      "url": "https://open.spotify.com/track/0HB4odbGJbgR0ffA4rJoxS"
     },
     {
       "added_at": "2026-08-27 21:01:11",
@@ -1319,22 +1339,18 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
-        "name": "The Reset",
-        "url": "https://open.spotify.com/album/3fML4TbrK7NADHtkf4RmTo"
+        "name": "Body Language",
+        "url": "https://open.spotify.com/album/1PJEjRyI5FCOqFf6QbWnlf"
       },
       "artists": [
         {
-          "name": "ANOTR",
-          "url": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
-        },
-        {
-          "name": "Abel Balder",
-          "url": "https://open.spotify.com/artist/0jqbEIAvdjUOi5Za48pzQG"
+          "name": "Samm",
+          "url": "https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0"
         }
       ],
-      "duration_ms": 256488,
-      "name": "Vertigo",
-      "url": "https://open.spotify.com/track/0HB4odbGJbgR0ffA4rJoxS"
+      "duration_ms": 179016,
+      "name": "Body Language",
+      "url": "https://open.spotify.com/track/31yljlcH1pEm4Dz85D1KGC"
     },
     {
       "added_at": "2026-08-27 21:01:11",
@@ -1351,22 +1367,6 @@
       "duration_ms": 169302,
       "name": "Last Night",
       "url": "https://open.spotify.com/track/5mF7p5mwgaPZyIykUhO3PN"
-    },
-    {
-      "added_at": "2026-08-27 21:01:11",
-      "album": {
-        "name": "Body Language",
-        "url": "https://open.spotify.com/album/1PJEjRyI5FCOqFf6QbWnlf"
-      },
-      "artists": [
-        {
-          "name": "Samm",
-          "url": "https://open.spotify.com/artist/2IDtMW47SEAptw9RwNREm0"
-        }
-      ],
-      "duration_ms": 179016,
-      "name": "Body Language",
-      "url": "https://open.spotify.com/track/31yljlcH1pEm4Dz85D1KGC"
     },
     {
       "added_at": "2026-08-27 21:01:11",
@@ -1415,26 +1415,6 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
-        "name": "Invisible",
-        "url": "https://open.spotify.com/album/0y63Qrt20QcFwxq3M7B7SK"
-      },
-      "artists": [
-        {
-          "name": "Jazzy",
-          "url": "https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP"
-        },
-        {
-          "name": "Chris Lorenzo",
-          "url": "https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj"
-        }
-      ],
-      "duration_ms": 196622,
-      "name": "Invisible",
-      "url": "https://open.spotify.com/track/2dt5AmiiAA7dOhE1xws9qY"
-    },
-    {
-      "added_at": "2026-08-27 21:01:11",
-      "album": {
         "name": "Thandaza",
         "url": "https://open.spotify.com/album/6EJu5rECOfBSeHfVM3g6pm"
       },
@@ -1471,6 +1451,26 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
+        "name": "Invisible",
+        "url": "https://open.spotify.com/album/0y63Qrt20QcFwxq3M7B7SK"
+      },
+      "artists": [
+        {
+          "name": "Jazzy",
+          "url": "https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP"
+        },
+        {
+          "name": "Chris Lorenzo",
+          "url": "https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj"
+        }
+      ],
+      "duration_ms": 196622,
+      "name": "Invisible",
+      "url": "https://open.spotify.com/track/2dt5AmiiAA7dOhE1xws9qY"
+    },
+    {
+      "added_at": "2026-08-27 21:01:11",
+      "album": {
         "name": "Ethnica (Pasilda)",
         "url": "https://open.spotify.com/album/14nakBDMQy6PtbCT5eNX1q"
       },
@@ -1495,6 +1495,22 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
+        "name": "Spectral Bells",
+        "url": "https://open.spotify.com/album/6FCFFeBXGGIDxeREDbDKJP"
+      },
+      "artists": [
+        {
+          "name": "Pegassi",
+          "url": "https://open.spotify.com/artist/2A4uiWrfuBpVFugyvxAt4c"
+        }
+      ],
+      "duration_ms": 193907,
+      "name": "Spectral Bells",
+      "url": "https://open.spotify.com/track/0Yfb937yM0d5f6os0W9IWc"
+    },
+    {
+      "added_at": "2026-08-27 21:01:11",
+      "album": {
         "name": "Back To Life",
         "url": "https://open.spotify.com/album/4rTrhYf2Z7DZG91fQstCkW"
       },
@@ -1515,22 +1531,6 @@
       "duration_ms": 213250,
       "name": "Back To Life",
       "url": "https://open.spotify.com/track/1FA0Adwe8FnRNpja1KYyT5"
-    },
-    {
-      "added_at": "2026-08-27 21:01:11",
-      "album": {
-        "name": "Spectral Bells",
-        "url": "https://open.spotify.com/album/6FCFFeBXGGIDxeREDbDKJP"
-      },
-      "artists": [
-        {
-          "name": "Pegassi",
-          "url": "https://open.spotify.com/artist/2A4uiWrfuBpVFugyvxAt4c"
-        }
-      ],
-      "duration_ms": 193907,
-      "name": "Spectral Bells",
-      "url": "https://open.spotify.com/track/0Yfb937yM0d5f6os0W9IWc"
     },
     {
       "added_at": "2026-08-27 21:01:11",
@@ -1643,30 +1643,6 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
-        "name": "Like A Child",
-        "url": "https://open.spotify.com/album/21kP7foJu4VQRhlnkVgrgC"
-      },
-      "artists": [
-        {
-          "name": "Armin van Buuren",
-          "url": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
-        },
-        {
-          "name": "Argy",
-          "url": "https://open.spotify.com/artist/1NaQOKgddaJipUtmptb7GI"
-        },
-        {
-          "name": "Marlo Rex",
-          "url": "https://open.spotify.com/artist/3honvvPh3jtS2fTJEYKexS"
-        }
-      ],
-      "duration_ms": 183181,
-      "name": "Like A Child",
-      "url": "https://open.spotify.com/track/0wGlXAZU2OQlOiCghAOCqm"
-    },
-    {
-      "added_at": "2026-08-27 21:01:11",
-      "album": {
         "name": "Light Places",
         "url": "https://open.spotify.com/album/5k3OoQgNSIK8dt0WhRRKku"
       },
@@ -1687,6 +1663,30 @@
       "duration_ms": 230015,
       "name": "All In A Dream",
       "url": "https://open.spotify.com/track/03jQHo0HFj5onzoexiaMPI"
+    },
+    {
+      "added_at": "2026-08-27 21:01:11",
+      "album": {
+        "name": "Like A Child",
+        "url": "https://open.spotify.com/album/21kP7foJu4VQRhlnkVgrgC"
+      },
+      "artists": [
+        {
+          "name": "Armin van Buuren",
+          "url": "https://open.spotify.com/artist/0SfsnGyD8FpIN4U4WCkBZ5"
+        },
+        {
+          "name": "Argy",
+          "url": "https://open.spotify.com/artist/1NaQOKgddaJipUtmptb7GI"
+        },
+        {
+          "name": "Marlo Rex",
+          "url": "https://open.spotify.com/artist/3honvvPh3jtS2fTJEYKexS"
+        }
+      ],
+      "duration_ms": 183181,
+      "name": "Like A Child",
+      "url": "https://open.spotify.com/track/0wGlXAZU2OQlOiCghAOCqm"
     },
     {
       "added_at": "2026-08-27 21:01:11",
@@ -1767,26 +1767,6 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
-        "name": "Wana",
-        "url": "https://open.spotify.com/album/1eGaxjPeAZ9aJRJ3BhABPa"
-      },
-      "artists": [
-        {
-          "name": "Omiki",
-          "url": "https://open.spotify.com/artist/7pHwBqsYULdAdHgSwf1q9f"
-        },
-        {
-          "name": "Vegas (Brazil)",
-          "url": "https://open.spotify.com/artist/5xk7F7RlG0tk0rsGmjFB7z"
-        }
-      ],
-      "duration_ms": 239999,
-      "name": "Wana",
-      "url": "https://open.spotify.com/track/4V8gWHn9fu1NXXZKcQ0gnp"
-    },
-    {
-      "added_at": "2026-08-27 21:01:11",
-      "album": {
         "name": "Lo Que T\u00fa Sientes",
         "url": "https://open.spotify.com/album/0rOGG6s0sQBSvZETLEjihg"
       },
@@ -1803,6 +1783,26 @@
       "duration_ms": 206849,
       "name": "Lo Que T\u00fa Sientes",
       "url": "https://open.spotify.com/track/1h1ahCwofW0gBDHXrONOkY"
+    },
+    {
+      "added_at": "2026-08-27 21:01:11",
+      "album": {
+        "name": "Wana",
+        "url": "https://open.spotify.com/album/1eGaxjPeAZ9aJRJ3BhABPa"
+      },
+      "artists": [
+        {
+          "name": "Omiki",
+          "url": "https://open.spotify.com/artist/7pHwBqsYULdAdHgSwf1q9f"
+        },
+        {
+          "name": "Vegas (Brazil)",
+          "url": "https://open.spotify.com/artist/5xk7F7RlG0tk0rsGmjFB7z"
+        }
+      ],
+      "duration_ms": 239999,
+      "name": "Wana",
+      "url": "https://open.spotify.com/track/4V8gWHn9fu1NXXZKcQ0gnp"
     },
     {
       "added_at": "2026-08-27 21:01:11",
@@ -2155,30 +2155,22 @@
     {
       "added_at": "2026-08-27 21:01:11",
       "album": {
-        "name": "Give It To Me 2025",
-        "url": "https://open.spotify.com/album/0tPiQFFUeHaHJ2FPOcPHcS"
+        "name": "September 31st",
+        "url": "https://open.spotify.com/album/7ufC3doGHGTVT5CJSLDKVq"
       },
       "artists": [
         {
-          "name": "Adriatique",
-          "url": "https://open.spotify.com/artist/02DWGcShQivFepRvGJ7xhB"
+          "name": "Xinobi",
+          "url": "https://open.spotify.com/artist/1w7cucUEPR1Yq9g03g6T8m"
         },
         {
-          "name": "Notre Dame",
-          "url": "https://open.spotify.com/artist/6Q1Ps2F5LkdxLAM6S7KPpt"
-        },
-        {
-          "name": "Timbaland",
-          "url": "https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ"
-        },
-        {
-          "name": "Nelly Furtado",
-          "url": "https://open.spotify.com/artist/2jw70GZXlAI8QzWeY2bgRc"
+          "name": "M\u00e1ximo",
+          "url": "https://open.spotify.com/artist/6vBFZrcAJhzNdO3h4wdSgX"
         }
       ],
-      "duration_ms": 161863,
-      "name": "Give It To Me 2025",
-      "url": "https://open.spotify.com/track/2SXIxc92q42M6lMCfQ8hKL"
+      "duration_ms": 279344,
+      "name": "September 31st",
+      "url": "https://open.spotify.com/track/5r1cTCi0jtzJeiMPPDQLLM"
     }
   ],
   "unique_name": "Mykonos Calling",

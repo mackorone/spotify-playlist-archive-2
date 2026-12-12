@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5d3EV11r5Nz.md) - [plain]
 
 > Lord, have mercy\. ☦️
 
-[Spotify](https://open.spotify.com/user/spotify) - 4,507 likes - 85 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 4,605 likes - 85 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

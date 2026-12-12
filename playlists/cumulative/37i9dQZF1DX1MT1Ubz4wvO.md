@@ -4,7 +4,7 @@
 
 > Todas las semanas los nuevos lanzamientos de rock en español 📸 kor!
 
-6,011 songs - 14 day 9 hr 46 min
+6,012 songs - 14 day 9 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -814,6 +814,7 @@
 | [Carnaval](https://open.spotify.com/track/2A3btIndE0NZpOskCwVtR6) | [Estamos Perdidos](https://open.spotify.com/artist/3XSDbgXhPHMMAMAG8uj7YP) | [Carnaval](https://open.spotify.com/album/5xfhuPP7gVTWSXtiphadrd) | 3:53 | 2025-09-26 | 2025-10-11 |
 | [Carne de cañón \(feat\. Marlon\)](https://open.spotify.com/track/7vFuz6sDPJ8lIECqpi5F35) | [Sergio Rojas](https://open.spotify.com/artist/6neVdFsg6mjvNaQLI8K856), [Marlon](https://open.spotify.com/artist/1RTZXV2Txeij9hW1C88mfs) | [Carne de cañón \(feat\. Marlon\)](https://open.spotify.com/album/5mkfnjFemm7v6xMiX9jfxM) | 3:58 | 2022-09-30 | 2022-10-22 |
 | [Carne para Linda \(feat\. Tarque\)](https://open.spotify.com/track/2v9WnPOVpssjVjfUyd8rKe) | [Loquillo](https://open.spotify.com/artist/5Fv0DQ1ZBuc2DlidtOUCZr), [Tarque](https://open.spotify.com/artist/0bbgHE4QN1vDZhkGJw8n9p) | [Carne para Linda \(feat\. Tarque\)](https://open.spotify.com/album/7DD79U2rEKb67qZaCfH4nu) | 3:22 | 2025-09-12 | 2025-09-28 |
+| [Carne, hueso & metal](https://open.spotify.com/track/2DKc14tplEJfwrcjy12Kpm) | [Yesan 雪山](https://open.spotify.com/artist/6pJPxDgaE0H343SrASnY9J) | [Arañado](https://open.spotify.com/album/13SEnWmNZXwTUySrkkh2XO) | 3:31 | 2026-12-11 |  |
 | [Caronte](https://open.spotify.com/track/3opdLPICymznpaqQSzvZ9M) | [Todo Mal](https://open.spotify.com/artist/3jpWZ08DVKnL2nuzIBwxqe) | [Caronte](https://open.spotify.com/album/5yo7CFgOvmnkr5jnhVW7wa) | 3:21 | 2024-01-12 | 2024-01-27 |
 | [Carpenter](https://open.spotify.com/track/6Fk5CGztKbA3IZzdeS6JNj) | [Faraón](https://open.spotify.com/artist/5ElIUpPiI9xk5t0byDaGFs) | [Carpenter](https://open.spotify.com/album/5aHk3q0i7nvpcHGy07jyo0) | 3:18 | 2023-08-17 | 2023-08-26 |
 | [Carrera de Vainas](https://open.spotify.com/track/5sTzwcJPfAOI7neub04Gml) | [el diablo de shanghai](https://open.spotify.com/artist/6SOoncS0Wc2j36swbwzSWt) | [Testamento](https://open.spotify.com/album/1vqsaa4YCKdspZ0XvTmfut) | 3:07 | 2026-02-13 | 2026-02-28 |
@@ -1941,7 +1942,7 @@
 | [Eso no es Amor](https://open.spotify.com/track/3fG3Ds1rzPt5kScGIlocTH) | [Fonso](https://open.spotify.com/artist/7F0EJprm2nfF3OmKCa4Ox4) | [Día del Trabajador](https://open.spotify.com/album/2Zl1OvzHWSaztfZlLlEgNI) | 4:45 | 2023-09-15 | 2023-09-30 |
 | [Eso No Fue Una Microdosis](https://open.spotify.com/track/0qFMLv6jcpDQ7pSWGsEUbd) | [Los Telepáticos](https://open.spotify.com/artist/0cMwHZkCdMDnQDuWBkhMqS) | [Eso No Fue Una Microdosis](https://open.spotify.com/album/2nrOp0toXw0VxbipP5BCoY) | 3:25 | 2025-04-11 | 2025-04-26 |
 | [Eso que nos gusta tanto](https://open.spotify.com/track/0P8191IFiJcCfppm0g7FUn) | [RPLK](https://open.spotify.com/artist/1tuzO0TeRF6KAKsSbHD46g) | [Eso que nos gusta tanto](https://open.spotify.com/album/1OhlEXFN0YneJOeDP89QRP) | 2:30 | 2024-01-26 | 2024-02-10 |
-| [Eso que te Vuela la Cabeza](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 | 2026-12-11 |  |
+| [Eso que te Vuela la Cabeza \- Versión Extendida](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(Versión Extendida\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 | 2026-12-11 |  |
 | [Espacio liminal](https://open.spotify.com/track/3VaKqdQ3hoGW5CHe2Cy7Ga) | [Crisisgrado](https://open.spotify.com/artist/1k5fxkKGfCf2Eb7rpjMIt6) | [Espacio liminal](https://open.spotify.com/album/66yxgKnaSkag5BswnvCq7x) | 2:29 | 2023-05-05 | 2023-05-20 |
 | [Espacio\-Tiempo](https://open.spotify.com/track/2t0O29E4gWtdrWHlSj2p8n) | [Diagnóstico Binario](https://open.spotify.com/artist/4toUuM31r6QCBRJcCKh7ad) | [Espacio\-Tiempo](https://open.spotify.com/album/1jdzfUzcRpzaI6O1TKsYLj) | 3:21 | 2026-07-10 | 2026-08-01 |
 | [Espacios Vacíos](https://open.spotify.com/track/2weS1EzP5VgYV13ea9NF8b) | [Fede Carrizo](https://open.spotify.com/artist/2RwXSjK67Emn4dOt51T5l7) | [Espacios Vacíos](https://open.spotify.com/album/4RAjpmytzPBo60W8yYMhT5) | 2:55 | 2025-04-04 | 2025-04-12 |

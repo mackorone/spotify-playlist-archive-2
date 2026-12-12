@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-04-27",
-  "description": "Endelig fredag og ny musikk fra bl.a. Post Malone, Djo, Erlend Ropstad og mange flere \ud83d\udd0e",
+  "description": "Endelig fredag og ny musikk fra bl.a. Post Malone, Djo og mange flere \ud83d\udd0e",
   "name": "New Music Friday Norway",
   "tracks": [
     {
@@ -66864,7 +66864,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 147333,
       "name": "ErrTime - Tiny Desk Version",
       "url": "https://open.spotify.com/track/4ctrxtbtWYm6egbj3Qx6vs"
@@ -80843,7 +80843,7 @@
         },
         {
           "name": "Leon Thomas",
-          "url": "https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce"
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
         }
       ],
       "date_added": "2026-12-11",
@@ -138217,6 +138217,24 @@
     },
     {
       "album": {
+        "name": "LIFT OFF",
+        "url": "https://open.spotify.com/album/3d9ju86Y0bgimEHxWyyS4x"
+      },
+      "artists": [
+        {
+          "name": "KARBON",
+          "url": "https://open.spotify.com/artist/2v93NRWJf8bHuT7Cs0ytg1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215000,
+      "name": "LIFT OFF",
+      "url": "https://open.spotify.com/track/21WjxdaWNqt9cuuGlM9wcw"
+    },
+    {
+      "album": {
         "name": "Lift Off",
         "url": "https://open.spotify.com/album/73J8bVtB3otkM3Xg8HMFYw"
       },
@@ -157156,7 +157174,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 188571,
       "name": "Monochrome",
       "url": "https://open.spotify.com/track/3XsSIaQMYMlTTBZKO3cO3d"
@@ -158758,7 +158776,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 124574,
       "name": "Motion (with Jack Harlow)",
       "url": "https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6"
@@ -231548,7 +231566,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 263053,
       "name": "The Soil",
       "url": "https://open.spotify.com/track/0xStOLutmgO6eEZNighODR"
@@ -254721,7 +254739,7 @@
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 168502,
+      "duration_ms": 168501,
       "name": "When I Go",
       "url": "https://open.spotify.com/track/1ls285svZgWViFqmN7YBvi"
     },

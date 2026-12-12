@@ -1985,6 +1985,24 @@
     },
     {
       "album": {
+        "name": "Calico Christmas",
+        "url": "https://open.spotify.com/album/2f7JhEmEf2GbjY4DFHYz04"
+      },
+      "artists": [
+        {
+          "name": "Lana Del Rey",
+          "url": "https://open.spotify.com/artist/00FQb4jTyendYWaN8pK0wa"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 257896,
+      "name": "Calico Christmas",
+      "url": "https://open.spotify.com/track/6TO72CO67LZnYzVvJZCnxO"
+    },
+    {
+      "album": {
         "name": "California",
         "url": "https://open.spotify.com/album/08Dvx4JDDAICQr0Vzeu0ve"
       },
@@ -3094,6 +3112,24 @@
       "duration_ms": 206530,
       "name": "Cruel World",
       "url": "https://open.spotify.com/track/6ixFBgPQbt7tII7yAShbT1"
+    },
+    {
+      "album": {
+        "name": "crushed",
+        "url": "https://open.spotify.com/album/0hJrkqOZw2ZizA28KGKYkN"
+      },
+      "artists": [
+        {
+          "name": "Freya Skye",
+          "url": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187834,
+      "name": "crushed",
+      "url": "https://open.spotify.com/track/0P4z9kMFdr3UXud5tr3DHS"
     },
     {
       "album": {
@@ -4691,6 +4727,28 @@
     },
     {
       "album": {
+        "name": "Dziewczyna przeci\u0119ta na p\u00f3\u0142",
+        "url": "https://open.spotify.com/album/6PkI9aA65Fh2Ab4X2o4nwZ"
+      },
+      "artists": [
+        {
+          "name": "Igo",
+          "url": "https://open.spotify.com/artist/6I5JdHLVup9pIjn9g5K20N"
+        },
+        {
+          "name": "Kasia Lins",
+          "url": "https://open.spotify.com/artist/7IRnDitYnXmIpoClQ0XspK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 240000,
+      "name": "Dziewczyna przeci\u0119ta na p\u00f3\u0142",
+      "url": "https://open.spotify.com/track/2l7HiofCGgfVQbkxNWr7au"
+    },
+    {
+      "album": {
         "name": "Dziwna (feat. Artur Rojek)",
         "url": "https://open.spotify.com/album/66lJWCfqFbOFmU0zoc1s9z"
       },
@@ -5562,7 +5620,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 262896,
       "name": "FF",
       "url": "https://open.spotify.com/track/5WJSOTl4LAuEipWkTMPSYo"
@@ -5584,6 +5642,28 @@
       "duration_ms": 195770,
       "name": "Fickle",
       "url": "https://open.spotify.com/track/0UryFuTgfEwvpM6A7jIOG7"
+    },
+    {
+      "album": {
+        "name": "filtr",
+        "url": "https://open.spotify.com/album/75PMTMIKmpfZJy69RS7ZsA"
+      },
+      "artists": [
+        {
+          "name": "Livka",
+          "url": "https://open.spotify.com/artist/0eWYWLizN5us1MOF1rdyh9"
+        },
+        {
+          "name": "Favst",
+          "url": "https://open.spotify.com/artist/16TsNPlesuA1R9kPLS6nta"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192727,
+      "name": "filtr",
+      "url": "https://open.spotify.com/track/3M7jxWZwtv1A3HxgCC7tuP"
     },
     {
       "album": {
@@ -5826,6 +5906,28 @@
       "duration_ms": 194464,
       "name": "frankfurt",
       "url": "https://open.spotify.com/track/5MwPuKf6Ww3IL7WVXTOjLf"
+    },
+    {
+      "album": {
+        "name": "Stoney (10 Year Anniversary)",
+        "url": "https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt"
+      },
+      "artists": [
+        {
+          "name": "Post Malone",
+          "url": "https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60"
+        },
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185125,
+      "name": "Free - 10 Year Anniversary",
+      "url": "https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO"
     },
     {
       "album": {
@@ -7300,7 +7402,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 160253,
       "name": "I Love You So",
       "url": "https://open.spotify.com/track/1175r6ZmkUjX8dRJLz9Ohk"
@@ -7484,7 +7586,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 211890,
       "name": "Ile od Ciebie mog\u0119 dosta\u0107",
       "url": "https://open.spotify.com/track/6SvahwkQA71sUYcYHN0PnP"
@@ -7984,7 +8086,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 395346,
       "name": "Jak Ci jest?",
       "url": "https://open.spotify.com/track/29paoKhPhHyffhWxZKNfVS"
@@ -11437,6 +11539,24 @@
     },
     {
       "album": {
+        "name": "My Moon My Man",
+        "url": "https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k"
+      },
+      "artists": [
+        {
+          "name": "FINNEAS",
+          "url": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202217,
+      "name": "My Moon My Man",
+      "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe"
+    },
+    {
+      "album": {
         "name": "My Whole World",
         "url": "https://open.spotify.com/album/5J4m4brX6zUdVXeQbSpFpe"
       },
@@ -11644,6 +11764,24 @@
       "duration_ms": 212773,
       "name": "Na no\u017ce",
       "url": "https://open.spotify.com/track/2Ug5alwLaG2oDaUa7D4mtg"
+    },
+    {
+      "album": {
+        "name": "Kr\u00f3tka EPka na koniec roku, bo jeszcze ko\u0144cz\u0119 album, kt\u00f3ry wydam po ZORZY.",
+        "url": "https://open.spotify.com/album/6H7JQsqrGDcoJmYOlnwoYm"
+      },
+      "artists": [
+        {
+          "name": "Dawid Podsiad\u0142o",
+          "url": "https://open.spotify.com/artist/6EB8VE9f7Ut6NOgviN6gDW"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184300,
+      "name": "na pewno",
+      "url": "https://open.spotify.com/track/1F3WkcbMpfWaIwyrvHyk4j"
     },
     {
       "album": {
@@ -12328,6 +12466,24 @@
       "duration_ms": 198200,
       "name": "Nie mam si\u0119 ju\u017c czego ba\u0107",
       "url": "https://open.spotify.com/track/2fwA89EScmFJkVkDSeC2G3"
+    },
+    {
+      "album": {
+        "name": "nie masz serca",
+        "url": "https://open.spotify.com/album/7FgFNmX7smEWGJCDp0wOhL"
+      },
+      "artists": [
+        {
+          "name": "nic nic",
+          "url": "https://open.spotify.com/artist/3iXF1TPd2ydHapLJ6uPqUi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211441,
+      "name": "nie masz serca",
+      "url": "https://open.spotify.com/track/0yyXI2V2e3gq7KOCAepI5h"
     },
     {
       "album": {
@@ -13023,6 +13179,24 @@
     },
     {
       "album": {
+        "name": "Po/wieje",
+        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
+      },
+      "artists": [
+        {
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206522,
+      "name": "N\u00f3w",
+      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
+    },
+    {
+      "album": {
         "name": "Momenty",
         "url": "https://open.spotify.com/album/1JZJaY1HGGVOpui0YhFsMr"
       },
@@ -13052,7 +13226,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 169891,
       "name": "ob\u0142oki",
       "url": "https://open.spotify.com/track/6D7uM8zuAYJ82Fwatw9rWA"
@@ -14074,7 +14248,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 177214,
       "name": "Penelope",
       "url": "https://open.spotify.com/track/5dw4iTokDEV51ub7k3FDE3"
@@ -14850,6 +15024,28 @@
       "duration_ms": 149142,
       "name": "Potwory z szafy (feat. Kacperczyk)",
       "url": "https://open.spotify.com/track/5TFfYnnZJHal57i3nsd4ZJ"
+    },
+    {
+      "album": {
+        "name": "Polonia",
+        "url": "https://open.spotify.com/album/4wJoLRSI2kW9Mbgefzt1sL"
+      },
+      "artists": [
+        {
+          "name": "Vito Bambino",
+          "url": "https://open.spotify.com/artist/5XGkLMcwitYFdwroktQs7o"
+        },
+        {
+          "name": "Igor Herbut",
+          "url": "https://open.spotify.com/artist/5KTMtd3GnDdcWnwxcEBwKX"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255215,
+      "name": "Potw\u00f3r",
+      "url": "https://open.spotify.com/track/36ApnTAwBtkwOWhVXiayaX"
     },
     {
       "album": {
@@ -16560,7 +16756,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 152337,
       "name": "Serce z wosku",
       "url": "https://open.spotify.com/track/6rgF0ql0Gg200aoW0vp5X6"
@@ -17580,7 +17776,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 265505,
       "name": "Summer Clothes",
       "url": "https://open.spotify.com/track/1bOnbXldcr1DnseZ7getJp"
@@ -18080,7 +18276,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 200200,
       "name": "Tak bym chcia\u0142...",
       "url": "https://open.spotify.com/track/3mbVuvuQQC9LLzvgSIHsbg"
@@ -18298,7 +18494,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 260000,
       "name": "Tapeta w r\u00f3\u017ce",
       "url": "https://open.spotify.com/track/0ygre4MAF3Zwo1DFYjsP7v"
@@ -18610,6 +18806,24 @@
       "duration_ms": 174688,
       "name": "The Day That I Die",
       "url": "https://open.spotify.com/track/5etUFBAEUiOSS50lAY7Z3U"
+    },
+    {
+      "album": {
+        "name": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+        "url": "https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs"
+      },
+      "artists": [
+        {
+          "name": "SIENNA SPIRO",
+          "url": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170718,
+      "name": "The End Of The World - From \u201cAvengers: Doomsday\u201d",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML"
     },
     {
       "album": {
@@ -22628,7 +22842,7 @@
       ],
       "date_added": "2026-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 296285,
       "name": "\u2060Wildfire",
       "url": "https://open.spotify.com/track/3V7Hl03AvjE96bo66GRwK8"

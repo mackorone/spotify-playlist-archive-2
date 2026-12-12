@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 109456,
+  "num_followers": 109466,
   "original_name": "This Is LEGADO 7",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAAAzE2TNsKq94/+mlLdbrHDK",
+  "snapshot_id": "axnrgAAAAADP/YT7ycJYBtivO2z7dm9o",
   "tracks": [
     {
       "added_at": null,
@@ -291,6 +291,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Legado 7 En Vivo Desde OK Corral",
+        "url": "https://open.spotify.com/album/1bNnwGGHLOIhfx3Qn3bsAP"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        }
+      ],
+      "duration_ms": 181800,
+      "name": "Vida Peligrosa El Solecito",
+      "url": "https://open.spotify.com/track/3dTeCvgPkIvQPP9U4RqrMd"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Redenci\u00f3n",
         "url": "https://open.spotify.com/album/0L0WsHBFK6x1FdsobtH9Ko"
       },
@@ -495,26 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Soy de Michoacan",
-        "url": "https://open.spotify.com/album/0VV440IusEvkvupgjaNNyv"
-      },
-      "artists": [
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        },
-        {
-          "name": "Fuerza Regida",
-          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
-        }
-      ],
-      "duration_ms": 162500,
-      "name": "Soy de Michoacan",
-      "url": "https://open.spotify.com/track/6ZQfrBP5T0OAOPEirF0JbG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "En Vivo con Tololoche Vol. 1",
         "url": "https://open.spotify.com/album/2u8iePc8KXL6TylQtflsCn"
       },
@@ -531,6 +527,26 @@
       "duration_ms": 169041,
       "name": "Barba Negra",
       "url": "https://open.spotify.com/track/6os98BDb0ztIEvLqrTcFcB"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Soy de Michoacan",
+        "url": "https://open.spotify.com/album/0VV440IusEvkvupgjaNNyv"
+      },
+      "artists": [
+        {
+          "name": "LEGADO 7",
+          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
+        },
+        {
+          "name": "Fuerza Regida",
+          "url": "https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt"
+        }
+      ],
+      "duration_ms": 162500,
+      "name": "Soy de Michoacan",
+      "url": "https://open.spotify.com/track/6ZQfrBP5T0OAOPEirF0JbG"
     },
     {
       "added_at": null,
@@ -895,42 +911,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "ABUNDANCIA",
-        "url": "https://open.spotify.com/album/3DuWQG0xMssV1elPEUYqgC"
+        "name": "Legado 7 En Vivo Desde OK Corral",
+        "url": "https://open.spotify.com/album/1bNnwGGHLOIhfx3Qn3bsAP"
       },
       "artists": [
-        {
-          "name": "Jasiel Nu\u00f1ez",
-          "url": "https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy"
-        },
         {
           "name": "LEGADO 7",
           "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
         }
       ],
-      "duration_ms": 167977,
-      "name": "ABUNDANCIA",
-      "url": "https://open.spotify.com/track/2eDoBIOHmUpXzQAaeDFaLf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Lo Mejor de Rancho Humilde 2020 Volumen 1",
-        "url": "https://open.spotify.com/album/1PWgivdbOsUizOJOKzDzmk"
-      },
-      "artists": [
-        {
-          "name": "Junior H",
-          "url": "https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is"
-        },
-        {
-          "name": "LEGADO 7",
-          "url": "https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ"
-        }
-      ],
-      "duration_ms": 259368,
-      "name": "Ojos de Maniaco",
-      "url": "https://open.spotify.com/track/7xILxpEpucMJMMpvCP95g9"
+      "duration_ms": 191688,
+      "name": "La Pantera",
+      "url": "https://open.spotify.com/track/2vSDe7NmcUKevlHqhz59EX"
     }
   ],
   "unique_name": "This Is LEGADO 7",

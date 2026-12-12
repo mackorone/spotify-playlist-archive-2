@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVACbHMzNf0B.md) - [plain]
 
 > somos una fusión que no termina✨💚 Eden Muñoz en portada
 
-[Spotify](https://open.spotify.com/user/spotify) - 836,270 likes - 75 songs - 3 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 836,277 likes - 75 songs - 3 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVACbHMzNf0B.md) - [plain]
 | 33 | [De Los Dientes Pa Fuera](https://open.spotify.com/track/6U4MQb60Hkvv4ZS2Qwg3Lo) | [Los Alegres Del Barranco](https://open.spotify.com/artist/2TSslwx9J30KElgEr68sdv), [Edgardo Nuñez](https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv), [Los Farmerz](https://open.spotify.com/artist/5aZppZ1lCv3Y09RuunlN1a) | [De Los Dientes Pa Fuera](https://open.spotify.com/album/3rGviY23qfCvsHXiauzv19) | 2:48 |
 | 34 | [Olimpo](https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N) | [Neton Vega](https://open.spotify.com/artist/6pV5zH2LzjOUHaAvENdMMa), [Fuerza Regida](https://open.spotify.com/artist/0ys2OFYzWYB5hRDLCsBqxt) | [Olimpo](https://open.spotify.com/album/4vIpcjWLlMwyEdZsC1BKv3) | 2:29 |
 | 35 | [Melancolía](https://open.spotify.com/track/49CcSnr5vJ74hohdCzJaHk) | [Gabito Ballesteros](https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf), [Tombochio](https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r) | [Melancolía](https://open.spotify.com/album/7xjbCvnNkn3rojsgoKl02j) | 3:14 |
-| 36 | [El Rock Del Sapo](https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:02 |
+| 36 | [El Rock del Sapo](https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:02 |
 | 37 | [Ya No Hay Beatles \- 2026 Remasterizada](https://open.spotify.com/track/5VKlsr3Z3jpSqU5Ep5IcmZ) | [Su Majestad La Brissa](https://open.spotify.com/artist/7a3iMWZsFMqrVItxwFVo5L) | [Ya No Hay Beatles \(2026 Remasterizada\)](https://open.spotify.com/album/4n2hcjcOnWz5yrqIRH6Fxj) | 2:48 |
 | 38 | [Hasta que amanezca](https://open.spotify.com/track/12WGNKMVJdnYK5JmWD6QDH) | [TOSCA](https://open.spotify.com/artist/4HNSfNTAFpn017tvAro6xx) | [Hasta que amanezca](https://open.spotify.com/album/6NrfGlO3NkzDN9g2q8mKnW) | 2:22 |
 | 39 | [Ooe eO Eo A](https://open.spotify.com/track/4zbwJMvUtxPlQ7j7cl7gFg) | [Pablito Mix](https://open.spotify.com/artist/6YnCbY5kHjyJcMEUjoeyX3), [Salon Sandunga](https://open.spotify.com/artist/7GO5cbRGVs48OP0lPdjLyo), [Kapostik](https://open.spotify.com/artist/7abYZTZ9ewdRuVUSJbowO3) | [Ooe eO Eo A](https://open.spotify.com/album/4qZgyfp8lEqkHtmXq4Bb68) | 2:31 |

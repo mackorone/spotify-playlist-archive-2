@@ -27327,6 +27327,24 @@
     },
     {
       "album": {
+        "name": "Wherever I May Roam Dub",
+        "url": "https://open.spotify.com/album/32NlqzGkfLJRmfyd8LQmBr"
+      },
+      "artists": [
+        {
+          "name": "Mary Droppinz",
+          "url": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 102000,
+      "name": "Wherever I May Roam Dub",
+      "url": "https://open.spotify.com/track/7uN0A5WH32KBeoj6NPM56Z"
+    },
+    {
+      "album": {
         "name": "Wherever You Go",
         "url": "https://open.spotify.com/album/0keuvwVV0uuUmaMZX9C6o6"
       },

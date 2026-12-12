@@ -4,7 +4,7 @@
 
 > Enjoy the holidays with this fresh mix of new and classic Christmas songs!
 
-446 songs - 1 day 1 hr 45 min
+447 songs - 1 day 1 hr 49 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -147,6 +147,7 @@
 | [Harken](https://open.spotify.com/track/4NCRqYuH1M19b3cDiRgcs9) | [David Brymer](https://open.spotify.com/artist/7GTnr8474MiGyAxQBXTdap), [Chris Beland](https://open.spotify.com/artist/589onAR28YIA48jFpfyEMT) | [Harken](https://open.spotify.com/album/2h48qsKQiHFc5mTn6vMBoX) | 3:54 | 2022-12-11 | 2026-11-26 |
 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/0QqnU2evpS37pFD4tkWk1D) | [Andrea Bocelli](https://open.spotify.com/artist/3EA9hVIzKfFiQI0Kikz2wo), [Matteo Bocelli](https://open.spotify.com/artist/3SzmIPVTtVc0AzbR8kwk0w), [Virginia Bocelli](https://open.spotify.com/artist/5zF9MgOi02PuW8KAH9VtyX) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/4dlf23mMkc4VpJvor27YiA) | 4:03 | 2022-11-26 |  |
 | [Have Yourself A Merry Little Christmas](https://open.spotify.com/track/56DElTLvI7peDl0xwNWkKD) | [Diane Keaton](https://open.spotify.com/artist/1CQjZ5keNBeLYELqHd7vK7) | [First Christmas](https://open.spotify.com/album/23LrVKy384fPOxmf8sII9j) | 2:37 | 2025-11-28 |  |
+| [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/4CY7nKvfckFRnWRzSeMbdp) | [Kylie Odetta](https://open.spotify.com/artist/2meUQKRm9yos5hbsWl9TRq), [Steven Galloway](https://open.spotify.com/artist/76l7a6vAKAEugVy6ZlG3lJ), [Kmo](https://open.spotify.com/artist/4x6EerCYqfV4TAEaE386ly) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/1y5VyfXvdE1IRNKhMByOCE) | 4:23 | 2026-12-07 |  |
 | [Have Yourself A Merry Little Christmas](https://open.spotify.com/track/5n54nFiDIipKyfa7FOGDIN) | [Leanna Crawford](https://open.spotify.com/artist/3dm6lDgdQh05XDHGhb9XQf) | [Have Yourself A Merry Little Christmas](https://open.spotify.com/album/00bI9jVvIu7QYimTW0fnmm) | 3:12 | 2026-11-25 |  |
 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/1cXTOc2xKSg4whKKhDD7Va) | [Lydia Laird](https://open.spotify.com/artist/6zuKZ8dwAsS828nS4xyZ9y) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/0XgTFzpaVhSq7D4xQTic0g) | 2:29 | 2021-12-24 | 2026-10-30 |
 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/2TQ5LnGMe1vbzSeqLBDfSk) | [Megan Kerr](https://open.spotify.com/artist/0g6AH8bqlfFMqSqnMXScjG), [Local Sound](https://open.spotify.com/artist/2cXyPSMdJcGw3t9yNhwTN2) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/7fHOTqGVhhvILUzs5KHZGL) | 3:33 | 2025-11-22 |  |
@@ -315,7 +316,7 @@
 | [O What A King](https://open.spotify.com/track/4ZYP7XI3QZC0d1Zp2psPKn) | [Katy Nichole](https://open.spotify.com/artist/4sdhhi6q1Ez9l5PagQsykC) | [O What A King](https://open.spotify.com/album/46eot52LKOTnBwDwIdOMfu) | 3:14 | 2022-11-26 |  |
 | [O' What a Gift](https://open.spotify.com/track/34c8IY8BIua7yazJJkXJhD) | [Essence Natay](https://open.spotify.com/artist/6CBOrBHVUHNz4sMFic0Tux) | [O' What a Gift](https://open.spotify.com/album/5qljKJVL1KZm83TXqEgjnk) | 3:28 | 2025-12-12 | 2026-10-30 |
 | [Oba Ti De \(The King Has Come\)](https://open.spotify.com/track/6xjVbr6rKmM1KIu0lvIDd9) | [CalledOut Music](https://open.spotify.com/artist/3VY7IlU2547DIC1ca88lRH) | [Oba Ti De \(The King Has Come\)](https://open.spotify.com/album/7b1uYXS3lvyK5mKOnE9hFH) | 2:30 | 2021-12-24 | 2026-10-30 |
-| [Oh Holy Night](https://open.spotify.com/track/2lsRx32D7fz6J8Gzao02ps) | [Genavieve Linkowski](https://open.spotify.com/artist/3ZTcBbm31RFUaoTeFAuiJF) | [Oh Holy Night](https://open.spotify.com/album/5LPZ4yyaHg0sNxZQv8ljPo) | 4:08 | 2023-12-15 |  |
+| [Oh Holy Night](https://open.spotify.com/track/2lsRx32D7fz6J8Gzao02ps) | [Genavieve Linkowski](https://open.spotify.com/artist/3ZTcBbm31RFUaoTeFAuiJF) | [Oh Holy Night](https://open.spotify.com/album/5LPZ4yyaHg0sNxZQv8ljPo) | 4:08 | 2023-12-15 | 2026-12-12 |
 | [Oh Holy Night](https://open.spotify.com/track/2Qz5hPpCS3txLnOPnDQdbA) | [Savannah Locke](https://open.spotify.com/artist/0GGJB62JqywhEnwBPGwOGb) | [Oh Holy Night](https://open.spotify.com/album/7tbCilcZqkskC7Oef8ucBS) | 3:39 | 2022-11-26 | 2023-11-04 |
 | [Oh Holy Night](https://open.spotify.com/track/3FjH18vLZnkwK8Bm6vMZrQ) | [V\. Rose](https://open.spotify.com/artist/2OHB0NOUxQ4MgM1BwEJSom) | [Oh Holy Night](https://open.spotify.com/album/3Hsx0Q8uYJMKxQ6mKxnayq) | 3:35 | 2024-12-08 | 2026-10-03 |
 | [Oh Sing For Joy](https://open.spotify.com/track/3dvE8w5uRaqgHtmgJmqut6) | [LAMB CULTURE.](https://open.spotify.com/artist/7ekDyLis0zh78DffR8wjW9), [Praise Lubangu](https://open.spotify.com/artist/4HhRKQggbwOvVNliPn1OsQ), [Theresa Phondo](https://open.spotify.com/artist/6mCpEfb5IMFQ2Iqtl1h8iX) | [Oh Sing For Joy](https://open.spotify.com/album/2eRxigMiJExZD2GywFVRx6) | 2:49 | 2024-11-29 |  |

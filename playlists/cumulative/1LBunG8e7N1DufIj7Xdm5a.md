@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,563 songs - 12 day 23 hr 9 min
+5,564 songs - 12 day 23 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -4124,6 +4124,7 @@
 | [Sexual Fantasies](https://open.spotify.com/track/6gQiWTYr8RmHzMskzB9g6Z) | [maxon](https://open.spotify.com/artist/2Ltzex0JQrDiei63A1N4iP), [Percaso](https://open.spotify.com/artist/2JvthjqF5MR4dvjzeVTSyE) | [Sexual Fantasies](https://open.spotify.com/album/31ecvVLeOr9OAPsC4R6sAP) | 2:18 | 2025-07-28 |  |
 | [Señal](https://open.spotify.com/track/0YHztkvQIx2OJWRtuX6i9d) | [Lenoise](https://open.spotify.com/artist/1zbtdItCDLhQLlyL3ASTZG) | [Claroscuro](https://open.spotify.com/album/3w4KZQa7mGwhjPhuFAWR8P) | 4:42 | 2025-12-23 |  |
 | [Sguardo Elettrico](https://open.spotify.com/track/076q0CESFO69k3a9bdXWHC) | [Raffaele Tremante](https://open.spotify.com/artist/4d8ojEqg8n52KpP8TA7hLv) | [Sguardo Elettrico](https://open.spotify.com/album/3H0zUFNXXvOB1iNuydfD1a) | 2:59 | 2025-06-04 |  |
+| [SHADES OF GREY](https://open.spotify.com/track/7txhRVINEBOy0XHZPZHdAt) | [MX the American](https://open.spotify.com/artist/3NpREW3KO3Lp6K9BP5DJvU) | [SHADES OF GREY](https://open.spotify.com/album/3qvyHtwQkpDJMsCETXJ0H8) | 3:54 | 2026-12-11 |  |
 | [Shadow Nights](https://open.spotify.com/track/1o1yBF4gX7Sn8QA1WFLp5G) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Hard 'n Pop Rock](https://open.spotify.com/album/2EO8bOHrgxO8jNPR7ASHcA) | 2:50 | 2025-09-17 |  |
 | [Shadow Nights \(another\)](https://open.spotify.com/track/5Csuw1u8F5fuT01LuzYNzJ) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Hard 'n Pop Rock](https://open.spotify.com/album/2EO8bOHrgxO8jNPR7ASHcA) | 3:42 | 2025-09-17 |  |
 | [Shadows](https://open.spotify.com/track/7w8NH1mkVbCLxYOE0qtLLP) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Flamenco](https://open.spotify.com/album/40K1xsNXWY9D6ojMs744Qf) | 3:11 | 2025-08-29 |  |

@@ -4,7 +4,7 @@
 
 > Lo más nuevo de la Música Mexicana\. Cover: Tombochio 📸
 
-12,445 songs - 26 day 21 hr 24 min
+12,446 songs - 26 day 21 hr 27 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3974,7 +3974,7 @@
 | [El RG 2](https://open.spotify.com/track/6Jn2LvKZOmtGldcEcXOWEF) | [Los Nuevos Escoltas](https://open.spotify.com/artist/2ryWlZONvVzpU8Ql2hnwPm) | [EL RG 2](https://open.spotify.com/album/7rNLWhbgJ0X6TSmsF3rvc0) | 3:34 | 2026-07-17 | 2026-07-25 |
 | [El Robin Mentado \(En Vivo\)](https://open.spotify.com/track/1PwVEYePkjy7rUv8Ipwj3b) | [GH Y Su Escuadra Armada](https://open.spotify.com/artist/3BgygpN2bbN9dKhV5OvWBA), [Asael gonzález](https://open.spotify.com/artist/3DyEm50kp38Gjzqi1Lbbk7) | [El Robin Mentado \(En Vivo\)](https://open.spotify.com/album/2CF8waPEHZgi0r0LBMYK29) | 3:15 | 2025-01-24 | 2025-02-01 |
 | [El Roble](https://open.spotify.com/track/5XUSyVmxm0TsEuA0jR1nrF) | [4 de a Caballo](https://open.spotify.com/artist/41JHmI3S4Jo07FN7oXyeMI) | [El Roble](https://open.spotify.com/album/6SAvNqD5AbKya6UC7vSXWo) | 2:54 | 2025-08-15 | 2025-08-23 |
-| [El Rock Del Sapo](https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:02 | 2026-12-11 |  |
+| [El Rock del Sapo](https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW) | [Eden Muñoz](https://open.spotify.com/artist/1gJdf4Yybu4X5A2xYV3NMV) | [Edén Vol\. III](https://open.spotify.com/album/2L66X21Q9JDoM52de5xK4x) | 3:02 | 2026-12-11 |  |
 | [El Rock Del Sapo](https://open.spotify.com/track/6prBYkqWhzpmrGtKTJ5Gou) | [Grupo Recluta](https://open.spotify.com/artist/2Dlvgi70UoJJicfKgoW5Vo) | [Pa Que Lo Baile](https://open.spotify.com/album/1jTJrIZuMJFirpbARGjQRQ) | 3:29 | 2024-12-20 | 2025-01-11 |
 | [El Rogón](https://open.spotify.com/track/6Aubl7EcTSfFs88WUFG9UM) | [Keith Nieto](https://open.spotify.com/artist/2I7I7undHMppfowRViQQ1p), [Adverzo](https://open.spotify.com/artist/0NMJh5gFRAkN5uUsCujlCV) | [El Rogón](https://open.spotify.com/album/7hytKhNAaADSHJOXiLXO0I) | 3:19 | 2025-03-28 | 2025-04-05 |
 | [El Rogón](https://open.spotify.com/track/3RBeE3VtrTXxGILHzdlxSe) | [Luis Alfonso Partida El Yaki](https://open.spotify.com/artist/5l6N2hoIaP7snXdjnCULvk) | [El Rogón](https://open.spotify.com/album/4z8VsTXlpgRpqLCucPhGlD) | 2:41 | 2023-12-15 | 2023-12-30 |
@@ -5003,7 +5003,7 @@
 | [GPS \#4 \- Letoka](https://open.spotify.com/track/1Yah85yZA40vJfCCNVNso7) | [Georgy Parra Salvaje](https://open.spotify.com/artist/2TSFKNn3DSAG05oMMkLeJs), [Alan Ramirez](https://open.spotify.com/artist/1yHjFDDYePdq3KcGBEJkRw) | [GPS \#4 \- Letoka](https://open.spotify.com/album/6SKidGQwltX4Dhfk8yACoZ) | 2:36 | 2025-12-19 | 2025-12-27 |
 | [GPS \#6 \- Solito](https://open.spotify.com/track/1fKPrxO4NGBaDUll4McQ7q) | [Georgy Parra Salvaje](https://open.spotify.com/artist/2TSFKNn3DSAG05oMMkLeJs), [Luis Alfonso](https://open.spotify.com/artist/0GchaVw5KfSVEm0xl0OXEe) | [GPS \#6 \- Solito](https://open.spotify.com/album/5hFxLJNZ5flQkHXy0FOGHN) | 3:02 | 2026-03-20 | 2026-03-28 |
 | [GPS \#8 \- Por Mi Bien](https://open.spotify.com/track/79UJXCfYKEcx9LGY2ZjTuG) | [Georgy Parra Salvaje](https://open.spotify.com/artist/2TSFKNn3DSAG05oMMkLeJs), [Joaquin Guiller](https://open.spotify.com/artist/2AHbxv3jnfIDz6BmPn979c) | [Georgy Parra Salvaje](https://open.spotify.com/album/5gvUss3lmDYiPYkOP6dPpE) | 2:45 | 2026-05-15 | 2026-05-23 |
-| [Gracias a Dios](https://open.spotify.com/track/04C7g2d8YliSMrNaeE3vnQ) | [Sangre X Sangre](https://open.spotify.com/artist/4vsYsjLDww5ulHaAH5vrew) | [Desde El Patio Western Club Vol.6](https://open.spotify.com/album/5eSJn6ibIONTWqSULstzKE) | 2:33 | 2026-12-11 |  |
+| [Gracias a Dios](https://open.spotify.com/track/04C7g2d8YliSMrNaeE3vnQ) | [Sangre X Sangre](https://open.spotify.com/artist/4vsYsjLDww5ulHaAH5vrew) | [Desde El Patio Western Club, Vol\. 6](https://open.spotify.com/album/5eSJn6ibIONTWqSULstzKE) | 2:33 | 2026-12-11 |  |
 | [Gracias A La Envidia](https://open.spotify.com/track/58K2SfKZiwZjn8Q1irK0NX) | [Adan Olivas](https://open.spotify.com/artist/5TR4hTce5OsYUR34HociE2) | [Gracias A La Envida](https://open.spotify.com/album/53lPEW6eKt8t6H0dkLJyLA) | 3:25 | 2022-06-24 | 2022-07-02 |
 | [Gracias A La Vida](https://open.spotify.com/track/635YCTVjU5z9hMAv5wAooo) | [Angel Carrillo](https://open.spotify.com/artist/4BsFHn8AwazI5QKbgs8oHz), [Brandon Reyes y Elvin](https://open.spotify.com/artist/5KwtioA5ns9gfpFaHpxqlq) | [Gracias A La Vida](https://open.spotify.com/album/5dp5SGE7TsqBezPkG9DX8N) | 3:23 | 2022-10-21 | 2022-10-29 |
 | [Gracias A La Vida](https://open.spotify.com/track/7cFGxtaFjhcI6pgZxPhRYc) | [Tito Torbellino Jr](https://open.spotify.com/artist/0dXXFVCw0LKzmHFrTLUaQJ) | [Gracias A La Vida](https://open.spotify.com/album/3Y3me9PIoVvO42B9vjBLst) | 2:21 | 2024-07-12 | 2024-07-19 |
@@ -6773,6 +6773,7 @@
 | [Madonna](https://open.spotify.com/track/5LhI8m7n8xlQmNe3b7Rwis) | [Natanael Cano](https://open.spotify.com/artist/0elWFr7TW8piilVRYJUe4P), [Oscar Maydon](https://open.spotify.com/artist/3l9G1G9MxH6DaRhwLklaf5) | [Madonna](https://open.spotify.com/album/0QZVRL2HC24voXfxWmpHvd) | 3:07 | 2024-03-08 | 2024-03-23 |
 | [Madre Mia](https://open.spotify.com/track/4RggfCU7eVdXnbE6yw958e) | [Eddy](https://open.spotify.com/artist/3dhMDOAn4QhiSEerNabrnG), [Chuyin](https://open.spotify.com/artist/5c8ZR64evQ00Spl73s76fo) | [Madre Mia](https://open.spotify.com/album/52usi9n7VTM6DLIcipoQj2) | 3:10 | 2025-12-19 | 2025-12-27 |
 | [Madre, Gracias](https://open.spotify.com/track/5Qye11izXR5iOsIk23kYFf) | [La Fiera de Ojinaga](https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2) | [Madre, Gracias](https://open.spotify.com/album/6ycncXTMT75lAR8izYrU20) | 2:12 | 2025-12-12 | 2025-12-20 |
+| [Madre, Gracias](https://open.spotify.com/track/6xEKKDm1bnR95S7DxBZSlP) | [Mariangela](https://open.spotify.com/artist/6rbhHufoSGkldXNhOtb6Mf) | [Madre, Gracias](https://open.spotify.com/album/6GsvwI8zBjDjBSaPEYOu1r) | 2:31 | 2026-12-11 |  |
 | [Madrid](https://open.spotify.com/track/3eHGTwQncPTV2cOGWPxg1W) | [Doble Cargo](https://open.spotify.com/artist/1AQ8vDXO1Jbp2auPYybQM3) | [Madrid](https://open.spotify.com/album/5h8N1x3gerhGUjlv8tPQGC) | 3:00 | 2026-12-04 | 2026-12-11 |
 | [Madrid](https://open.spotify.com/track/5T9CTDe93Oj93n9M1bYFdM) | [Jasiel Nuñez](https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy) | [Madrid](https://open.spotify.com/album/51GmWpEhHzRosHUxOfCkY7) | 3:06 | 2026-04-17 | 2026-04-25 |
 | [Mafiosa](https://open.spotify.com/track/5LXnSZVJ3kvi0MpA4ryjIb) | [Grupo Marca Registrada](https://open.spotify.com/artist/1gW6pz5n1aK249L0GvfQCC), [Junior H](https://open.spotify.com/artist/7Gi6gjaWy3DxyilpF1a8Is) | [Mafiosa](https://open.spotify.com/album/6qazRFZrvM3k9n8pzF1ob5) | 2:50 | 2023-11-03 | 2023-11-18 |

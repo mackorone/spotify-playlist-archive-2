@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-197 songs - 20 hr 33 min
+198 songs - 20 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@
 | [B1](https://open.spotify.com/track/0tgKuqVOLUlZtgO7RaD1yf) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg), [Baseck](https://open.spotify.com/artist/3osPFn4n6nIX1cI3EOaJMq) | [Dirty A.D.](https://open.spotify.com/album/4VYWrDOWysHeCogEzl6i2H) | 4:40 | 2024-01-25 | 2024-09-03 |
 | [Baresi](https://open.spotify.com/track/3X0GKQRNLjVjNs3E5z695C) | [Daniel Avery](https://open.spotify.com/artist/1EULJuDFWpZ9xg4YwtUGGt), [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Baresi](https://open.spotify.com/album/0sBNgCtkmhq1eC7RR3UQ1y) | 4:54 | 2022-05-29 | 2023-09-16 |
 | [Basta](https://open.spotify.com/track/4QNUgONyRtjuzYpP6XI0la) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Forse 1](https://open.spotify.com/album/1HmOuZVCAp0Y39JaqknZ6K) | 8:28 | 2024-09-13 | 2025-09-13 |
-| [BATTICUORE](https://open.spotify.com/track/0jC4NnWzM1qErySeXvGx7Z) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/0eQcXzLkavsGjvi6wN81TK) | 5:15 | 2023-08-02 |  |
+| [BATTICUORE](https://open.spotify.com/track/0jC4NnWzM1qErySeXvGx7Z) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/0eQcXzLkavsGjvi6wN81TK) | 5:15 | 2023-08-02 | 2026-12-12 |
 | [BATTICUORE](https://open.spotify.com/track/3mg0MOrXktHGEKhnNOT4h2) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/21wC2FR62EbrsmfD1gpmhN) | 5:15 | 2022-06-04 | 2022-10-12 |
 | [Behind Enemy Lines](https://open.spotify.com/track/259aWf01uewSao9r9oBYP6) | [Alain Johannes](https://open.spotify.com/artist/57vhIhkzqXdrZnLoD0yl9C), [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg), [Norm Block](https://open.spotify.com/artist/65mdUmTmDJRbmWkiHfYElm) | [Tom Clancy's Ghost Recon Breakpoint \(Original Game Soundtrack\)](https://open.spotify.com/album/7vIZpj2mo0Drf3ccWS6zeO) | 2:57 | 2022-06-02 | 2026-08-01 |
 | [Berlino](https://open.spotify.com/track/2XmhhABUjLE3ab6wxT6qWI) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Memorie](https://open.spotify.com/album/7sgdQHgYjNz32qgr87opWq) | 7:38 | 2026-08-30 |  |
@@ -50,7 +50,7 @@
 | [Dietrofront](https://open.spotify.com/track/7BsVebGCG6XsIhzEzS45hl) | [Matteo Vallicelli](https://open.spotify.com/artist/21rQDMeCpg6ajDDdEbk1OL), [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Esc](https://open.spotify.com/album/6bcV6kB4szpro5Odp4CcO0) | 6:17 | 2024-08-03 |  |
 | [Doggie Tattoo](https://open.spotify.com/track/2SCZ9BIG8enHSTKbRsZfPG) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg), [Baseck](https://open.spotify.com/artist/3osPFn4n6nIX1cI3EOaJMq) | [Dirty A.D.](https://open.spotify.com/album/4VYWrDOWysHeCogEzl6i2H) | 5:47 | 2024-01-27 | 2024-08-30 |
 | [DORMI](https://open.spotify.com/track/1tz5O2oSaLOSRp9tOBkqLN) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/0eQcXzLkavsGjvi6wN81TK) | 4:05 | 2026-11-23 | 2026-11-24 |
-| [Dormiveglia](https://open.spotify.com/track/178U2DVk3TaMR97viEdmn4) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Risveglio](https://open.spotify.com/album/5fAdZa0NA7lkx1SSH5i7OG) | 0:31 | 2024-10-07 | 2026-12-08 |
+| [Dormiveglia](https://open.spotify.com/track/178U2DVk3TaMR97viEdmn4) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Risveglio](https://open.spotify.com/album/5fAdZa0NA7lkx1SSH5i7OG) | 0:31 | 2024-10-07 |  |
 | [E del controllo](https://open.spotify.com/track/5CEuEOyfi0Kc9fQRYdHB55) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Sonno](https://open.spotify.com/album/6fXNm5RvqVEMi2X7368caX) | 7:59 | 2025-10-29 | 2026-10-10 |
 | [ECCO](https://open.spotify.com/track/2zplGQ1MtHa4dMtGtRGpmS) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [SCURO CHIARO](https://open.spotify.com/album/045jhBuqmI4EXPrtKY3RbD) | 4:30 | 2024-01-06 | 2025-01-04 |
 | [ECCO](https://open.spotify.com/track/37XnCTDFEs3K78dd0l722e) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [SCURO CHIARO](https://open.spotify.com/album/7GdeIkHAyeOJDPpg34hNAg) | 4:30 | 2023-07-31 | 2024-08-21 |
@@ -104,7 +104,7 @@
 | [LET GO](https://open.spotify.com/track/40L92SC94k4NHvXTI9MxrU) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/0eQcXzLkavsGjvi6wN81TK) | 5:08 | 2022-05-29 |  |
 | [LO SPECCHIO](https://open.spotify.com/track/5UsGULCoSIl588deHBqgFi) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [SCURO CHIARO](https://open.spotify.com/album/7GdeIkHAyeOJDPpg34hNAg) | 5:13 | 2023-07-30 | 2025-09-20 |
 | [LO SPECCHIO](https://open.spotify.com/track/7xhIDJMutxbf3iwtHi4wbI) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [SCURO CHIARO](https://open.spotify.com/album/2GPhGDECpXqZfQ7XdVNR6u) | 5:13 | 2023-06-25 | 2023-07-01 |
-| [Lotta](https://open.spotify.com/track/3kZH2IwWMOhg1tthntDBas) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Risveglio](https://open.spotify.com/album/5fAdZa0NA7lkx1SSH5i7OG) | 7:24 | 2024-09-27 |  |
+| [Lotta](https://open.spotify.com/track/3kZH2IwWMOhg1tthntDBas) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Risveglio](https://open.spotify.com/album/5fAdZa0NA7lkx1SSH5i7OG) | 7:24 | 2024-09-27 | 2026-12-12 |
 | [Luna](https://open.spotify.com/track/7M4EwNJUHMAeoUhUbHSPpo) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Forse 2](https://open.spotify.com/album/4JmAAKEYbMySw38RGe6apo) | 5:42 | 2024-10-07 | 2024-10-12 |
 | [M2](https://open.spotify.com/track/65pPWRdS53WBbvEfqGuRga) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Prime Cose](https://open.spotify.com/album/4uvUqEqxMh7ZAsobcndakb) | 3:04 | 2025-08-15 | 2025-08-22 |
 | [MAAC](https://open.spotify.com/track/4Bq7pjMWPLLyto3F1nfw46) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg), [Merzbow](https://open.spotify.com/artist/5UezsklPScipW64XJm7qql) | [Alessandro Cortini/Merzbow](https://open.spotify.com/album/1SbqO0MvsZVEnT0gVOsryU) | 16:59 | 2022-05-29 | 2022-10-13 |
@@ -148,6 +148,7 @@
 | [Rispetto](https://open.spotify.com/track/6vrmypztR0OUYMhwjtyphT) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Risveglio](https://open.spotify.com/album/5fAdZa0NA7lkx1SSH5i7OG) | 4:14 | 2024-09-14 | 2026-06-20 |
 | [Ritmo 11 \(End Titles\)](https://open.spotify.com/track/0NpUQmYJHb8LMMB9iNHcNJ) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Il Mostro \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/0hOIw7vuuXA3A9UB0JMQbN) | 2:01 | 2026-04-14 | 2026-05-09 |
 | [Ritmo 5](https://open.spotify.com/track/6LkH0Rle6ZYPfDA0SF4JVl) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Il Mostro \(Colonna sonora della serie Netflix\)](https://open.spotify.com/album/0hOIw7vuuXA3A9UB0JMQbN) | 3:35 | 2025-10-26 | 2026-07-15 |
+| [Ritorna](https://open.spotify.com/track/5Kp3Ndtms7PkzYjkA46uTW) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Forse 3](https://open.spotify.com/album/0jHu1WdYU5K3LYAR31GsQS) | 4:39 | 2026-12-12 |  |
 | [Rovine](https://open.spotify.com/track/6cLCIt3owqOOTOxs6wwnjE) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [Sonno](https://open.spotify.com/album/6fXNm5RvqVEMi2X7368caX) | 7:30 | 2024-12-21 |  |
 | [SABBIA](https://open.spotify.com/track/1wUAoagKfjHyDJQVSc799P) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/0eQcXzLkavsGjvi6wN81TK) | 5:43 | 2023-07-31 | 2026-09-24 |
 | [SABBIA](https://open.spotify.com/track/7GJpnJs4sEzrEaCWQY90Hs) | [Alessandro Cortini](https://open.spotify.com/artist/6cGVZq9WhCCRkTnn4cJYOg) | [VOLUME MASSIMO](https://open.spotify.com/album/21wC2FR62EbrsmfD1gpmhN) | 5:43 | 2022-05-29 | 2023-07-11 |

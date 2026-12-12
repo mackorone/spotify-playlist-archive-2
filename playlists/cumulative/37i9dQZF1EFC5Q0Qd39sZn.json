@@ -4292,7 +4292,7 @@
       ],
       "date_added": "2023-12-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 234466,
       "name": "I Don't Wanna Live Without Your Love",
       "url": "https://open.spotify.com/track/1bQ6SZAR7xI0z6sIxK95KJ"
@@ -4984,6 +4984,24 @@
     {
       "album": {
         "name": "Eu Olho A Ti",
+        "url": "https://open.spotify.com/album/2rapmMHDoXHR2fBNwEi9Kr"
+      },
+      "artists": [
+        {
+          "name": "Robinson Monteiro",
+          "url": "https://open.spotify.com/artist/0k5FjshuSNVy3bSyPiEKex"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267386,
+      "name": "I Will Be Right Here",
+      "url": "https://open.spotify.com/track/1eAYuUfL2o1937q2Fp3bHj"
+    },
+    {
+      "album": {
+        "name": "Eu Olho A Ti",
         "url": "https://open.spotify.com/album/2Dhke3MAY6Xp9dmU2eYuIG"
       },
       "artists": [
@@ -4994,7 +5012,7 @@
       ],
       "date_added": "2025-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 267386,
       "name": "I Will Be Right Here",
       "url": "https://open.spotify.com/track/76JprlRBaE43v9XjMgrY5h"

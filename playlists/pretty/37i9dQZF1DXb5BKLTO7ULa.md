@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 
 > Nieuw: KI/KI, CHO, Justice en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 302,878 likes - 70 songs - 3 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 302,970 likes - 70 songs - 3 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXb5BKLTO7ULa.md) - [plain]
 | 3 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 4:18 |
 | 4 | [Love Overdosis \(feat\. Jayh\)](https://open.spotify.com/track/6G1SNWhXRSlLgAIXoIVULL) | [CHO](https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R), [Jayh](https://open.spotify.com/artist/1eLxAzPSnsl03ajNNihddF) | [In De Tussentijd](https://open.spotify.com/album/3klqiVma7dOWlReRrFl5Um) | 2:29 |
 | 5 | [For The Love Of It](https://open.spotify.com/track/56CLNRFmLAnQu0rWk4IR7p) | [Ilse DeLange](https://open.spotify.com/artist/3FTKP1k9VbOng3m1rgnsqx) | [For The Love Of It](https://open.spotify.com/album/76UA7GmA2udBcHefdGS8wp) | 2:38 |
-| 6 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 6 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 7 | [Alles Wat Ik Weet](https://open.spotify.com/track/6LhqF0ZTwXV9gYm724Cnpo) | [Amèl](https://open.spotify.com/artist/2dl0KJ2w556Fc4IdSqyECG), [Big2](https://open.spotify.com/artist/3B1Z5CuKo6kA4NzitgWwWV) | [Alles Wat Ik Weet](https://open.spotify.com/album/19qwZ2aQZr6rqoGpECwDHZ) | 2:25 |
 | 8 | [Bella](https://open.spotify.com/track/5PJv4yLF8Dh7Lsi1zWCs5l) | [Dior](https://open.spotify.com/artist/5aR7M98Z0H5SzbGOIfkIQt), [Dylisa](https://open.spotify.com/artist/1EZhPZUiU6c52gOAZLIcR2) | [Bella](https://open.spotify.com/album/19zCSwKGX36vGYH6ei564b) | 2:49 |
 | 9 | [My Only Vice \(feat\. The Weeknd\)](https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF) | 4:59 |

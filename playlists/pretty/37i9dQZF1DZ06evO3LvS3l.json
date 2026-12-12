@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 29385,
+  "num_followers": 29390,
   "original_name": "This Is David Allan Coe",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAABY2DxHKJ5Uaps/daJ3HVyu",
+  "snapshot_id": "axnrgAAAAACI+RRJAlzI9ZG+B/NXBvdy",
   "tracks": [
     {
       "added_at": null,
@@ -75,22 +75,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Longhaired Redneck",
-        "url": "https://open.spotify.com/album/79MXHXBV9uYoJgdrJESMKb"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 200866,
-      "name": "Longhaired Redneck",
-      "url": "https://open.spotify.com/track/2hu8MGKHetKqjLmqadNQD7"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Matter of Life and Death",
         "url": "https://open.spotify.com/album/5iAcxskUK5WGatU8Yzkp2e"
       },
@@ -103,6 +87,22 @@
       "duration_ms": 180066,
       "name": "Need a Little Time off for Bad Behavior",
       "url": "https://open.spotify.com/track/2XuG6qXo9WZHn9O2QUxeTM"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Longhaired Redneck",
+        "url": "https://open.spotify.com/album/79MXHXBV9uYoJgdrJESMKb"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 200866,
+      "name": "Longhaired Redneck",
+      "url": "https://open.spotify.com/track/2hu8MGKHetKqjLmqadNQD7"
     },
     {
       "added_at": null,
@@ -139,22 +139,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Longhaired Redneck",
-        "url": "https://open.spotify.com/album/79MXHXBV9uYoJgdrJESMKb"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 152426,
-      "name": "Living on the Run",
-      "url": "https://open.spotify.com/track/27Xzsz1vWsBn1Nq9PZy9hO"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Unchained",
         "url": "https://open.spotify.com/album/7bM9q0YGIFtXJ3lw159O8w"
       },
@@ -167,6 +151,22 @@
       "duration_ms": 214093,
       "name": "Ride 'Em Cowboy",
       "url": "https://open.spotify.com/track/3WYx2qPwxhtSP1vKTEpRyg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Longhaired Redneck",
+        "url": "https://open.spotify.com/album/79MXHXBV9uYoJgdrJESMKb"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 152426,
+      "name": "Living on the Run",
+      "url": "https://open.spotify.com/track/27Xzsz1vWsBn1Nq9PZy9hO"
     },
     {
       "added_at": null,
@@ -299,6 +299,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Just Divorced",
+        "url": "https://open.spotify.com/album/4RzPzFa3rXfDt3M0P5JAoQ"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 147973,
+      "name": "Blue Grass Morning",
+      "url": "https://open.spotify.com/track/0DswKH36OANJJuRNlDXMLl"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Darlin', Darlin'",
         "url": "https://open.spotify.com/album/0ttaFuz2MNLsozzwbTn07B"
       },
@@ -315,22 +331,6 @@
       "duration_ms": 168080,
       "name": "Don't Cry Darlin' (Recitation by George Jones)",
       "url": "https://open.spotify.com/track/5sTNElZHQWHWkz3WuIX3XA"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Just Divorced",
-        "url": "https://open.spotify.com/album/4RzPzFa3rXfDt3M0P5JAoQ"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 147973,
-      "name": "Blue Grass Morning",
-      "url": "https://open.spotify.com/track/0DswKH36OANJJuRNlDXMLl"
     },
     {
       "added_at": null,
@@ -639,8 +639,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Unchained",
-        "url": "https://open.spotify.com/album/7bM9q0YGIFtXJ3lw159O8w"
+        "name": "David Allan Coe - 16 Biggest Hits",
+        "url": "https://open.spotify.com/album/7oSNiyE3ZinACkLFKikw7l"
       },
       "artists": [
         {
@@ -648,9 +648,9 @@
           "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
         }
       ],
-      "duration_ms": 192773,
-      "name": "Ain't Worth the Powder",
-      "url": "https://open.spotify.com/track/009rOUFn58lSEt2wzcNON3"
+      "duration_ms": 219306,
+      "name": "Mona Lisa Lost Her Smile",
+      "url": "https://open.spotify.com/track/3FOlVDzrfBuVfIy93fqgDN"
     },
     {
       "added_at": null,
@@ -671,22 +671,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "David Allan Coe - 16 Biggest Hits",
-        "url": "https://open.spotify.com/album/7oSNiyE3ZinACkLFKikw7l"
-      },
-      "artists": [
-        {
-          "name": "David Allan Coe",
-          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
-        }
-      ],
-      "duration_ms": 219306,
-      "name": "Mona Lisa Lost Her Smile",
-      "url": "https://open.spotify.com/track/3FOlVDzrfBuVfIy93fqgDN"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "A Million Reasons",
         "url": "https://open.spotify.com/album/1bfjEyZsT3daZv9quo6XMo"
       },
@@ -699,6 +683,22 @@
       "duration_ms": 185287,
       "name": "Free My Mind",
       "url": "https://open.spotify.com/track/1ZIhTmbEwfnMJN1qO0rlJk"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Unchained",
+        "url": "https://open.spotify.com/album/7bM9q0YGIFtXJ3lw159O8w"
+      },
+      "artists": [
+        {
+          "name": "David Allan Coe",
+          "url": "https://open.spotify.com/artist/6nwh8AhPpbwOUnHZJWrHT6"
+        }
+      ],
+      "duration_ms": 192773,
+      "name": "Ain't Worth the Powder",
+      "url": "https://open.spotify.com/track/009rOUFn58lSEt2wzcNON3"
     },
     {
       "added_at": null,

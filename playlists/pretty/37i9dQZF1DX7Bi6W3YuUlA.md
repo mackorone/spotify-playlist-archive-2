@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7Bi6W3YuUlA.md) - [plain]
 
 > Inspirational hip\-hop\. Cover: Fivio Foreign
 
-[Spotify](https://open.spotify.com/user/spotify) - 64,203 likes - 79 songs - 3 hr 59 min
+[Spotify](https://open.spotify.com/user/spotify) - 64,201 likes - 79 songs - 3 hr 59 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7Bi6W3YuUlA.md) - [plain]
 | 8 | [A Prayer](https://open.spotify.com/track/68xk3VLZztYKibPGmw6JIH) | [Adrian Quesada](https://open.spotify.com/artist/07YivsJVCrmhhjzBcBtMGv), [Common](https://open.spotify.com/artist/2GHclqNVjqGuiE5mA7BEoc), [PJ](https://open.spotify.com/artist/4O36cq71Cq7NazopFLBMmb) | [A Prayer](https://open.spotify.com/album/2Hoz9vFIhccPZ3qsvtNumM) | 2:46 |
 | 9 | [GODS TIMING](https://open.spotify.com/track/2mULZvDIzuKUyadBj96o0w) | [Futuristic](https://open.spotify.com/artist/5Z5jUyiNvFaqp0EVyLNf0p), [Ladi](https://open.spotify.com/artist/4C4PGWqCtqsHIwVxEpj0Lo) | [GODS TIMING](https://open.spotify.com/album/1RcxSF4mUZ9B3tWDbeYE8i) | 2:53 |
 | 10 | [Count Me Out](https://open.spotify.com/track/6BU1RZexmvJcBjgagVVt3M) | [Kendrick Lamar](https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg) | [Mr\. Morale & The Big Steppers](https://open.spotify.com/album/79ONNoS4M9tfIA1mYLBYVX) | 4:43 |
-| 11 | [All of Me](https://open.spotify.com/track/0gcrxo8Xr8uateq8T0DLUK) | [Druski](https://open.spotify.com/artist/4QXUDhKn7oIyfnaNEBkrkY), [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:40 |
+| 11 | [All of Me](https://open.spotify.com/track/0gcrxo8Xr8uateq8T0DLUK) | [Druski](https://open.spotify.com/artist/4QXUDhKn7oIyfnaNEBkrkY), [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i), [Kirk Franklin](https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu) | [Collect & Praise \(Original Series Soundtrack\)](https://open.spotify.com/album/7Ky7v5YYRs5cpmbWV90XvD) | 2:40 |
 | 12 | [Glory](https://open.spotify.com/track/2hplcKUnz9EuePPNiz2FRH) | [JID](https://open.spotify.com/artist/6U3ybJ9UHNKEdsH7ktGBZ7) | [God Does Like Ugly](https://open.spotify.com/album/2tU04u3hxtziB4sOVJKak3) | 3:59 |
 | 13 | [Strength In Numbers \(with Erica Campbell\)](https://open.spotify.com/track/4wJNAX7Rnwvxl64HCN5CTj) | [Skilla Baby](https://open.spotify.com/artist/1GVenmuuAtusi17LY6FvgI), [Erica Campbell](https://open.spotify.com/artist/46CCmeVLrgc6MnyVpVMOzp) | [The Price Of Fame](https://open.spotify.com/album/0UuuyZegkH3v9USYWSiCbu) | 3:22 |
 | 14 | [KILLER TO CHRISTIAN](https://open.spotify.com/track/4REVFjyq8x0SBFr9XMnLkw) | [Lil Tony Official](https://open.spotify.com/artist/4ix2z6eBWQ6MeihaX04mB6) | [ELIJAH](https://open.spotify.com/album/6roF4VcN76eei4ofmHjvC2) | 2:35 |

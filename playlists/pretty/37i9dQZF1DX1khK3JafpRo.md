@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1khK3JafpRo.md) - [plain]
 
 > <a href="spotify:artist:6RsLLSkSTcL4YrvgRcBTQd">Jimi Jules</a>' favorite tracks\. Curated by Jimi Jules\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,927 likes - 62 songs - 5 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,932 likes - 62 songs - 5 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

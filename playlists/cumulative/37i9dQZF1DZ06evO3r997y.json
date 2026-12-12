@@ -988,7 +988,7 @@
       ],
       "date_added": "2025-05-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 209213,
       "name": "FLAMES",
       "url": "https://open.spotify.com/track/1cHSVGrKm9sHjOlARY6l7Q"
@@ -1010,6 +1010,24 @@
       "duration_ms": 209213,
       "name": "FLAMES",
       "url": "https://open.spotify.com/track/20sznSdCI0km5ZhZSLsKeI"
+    },
+    {
+      "album": {
+        "name": "Give Me Five!",
+        "url": "https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209213,
+      "name": "FLAMES",
+      "url": "https://open.spotify.com/track/43fyRZedN2kshQCs1NxZAL"
     },
     {
       "album": {
@@ -2058,10 +2076,28 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 295200,
       "name": "The One",
       "url": "https://open.spotify.com/track/0XEDEl9QWJhr0dSyp0frlF"
+    },
+    {
+      "album": {
+        "name": "Kaleidoscope",
+        "url": "https://open.spotify.com/album/0PcUc7jSq3jpnS94QO50A5"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295200,
+      "name": "The One",
+      "url": "https://open.spotify.com/track/66ZDYKfRtJPrsBipORWrZG"
     },
     {
       "album": {
@@ -2382,7 +2418,7 @@
       ],
       "date_added": "2024-01-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 244053,
       "name": "\u30a2\u30d5\u30bf\u30fc\u30b0\u30ed\u30a6",
       "url": "https://open.spotify.com/track/4JGiODNnchXeUpbyWwk9nG"

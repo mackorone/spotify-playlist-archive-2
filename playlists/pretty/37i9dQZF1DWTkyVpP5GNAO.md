@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTkyVpP5GNAO.md) - [plain]
 
 > Dale a Dios toda la gloria y alabanza! Foto: Sarai Rivera
 
-[Spotify](https://open.spotify.com/user/spotify) - 569,772 likes - 80 songs - 9 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 569,796 likes - 80 songs - 9 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

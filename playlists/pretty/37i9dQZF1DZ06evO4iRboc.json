@@ -1,33 +1,13 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 396369,
+  "num_followers": 396457,
   "original_name": "This Is Laufey",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axiaAAAAAACVCxS1NSPwLCOUcd3OIzI6",
+  "snapshot_id": "axnrgAAAAADVQ27RLWbkybjosGJqTiik",
   "tracks": [
-    {
-      "added_at": null,
-      "album": {
-        "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
-        "url": "https://open.spotify.com/album/76tS12f6S9QDPc9x6OxiWG"
-      },
-      "artists": [
-        {
-          "name": "Laufey",
-          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
-        },
-        {
-          "name": "Peanuts",
-          "url": "https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY"
-        }
-      ],
-      "duration_ms": 194733,
-      "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
-      "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
-    },
     {
       "added_at": null,
       "album": {
@@ -703,6 +683,26 @@
       "duration_ms": 179133,
       "name": "Seems Like Old Times",
       "url": "https://open.spotify.com/track/3Ci1aN2eXmaPEwdaTe968z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+        "url": "https://open.spotify.com/album/76tS12f6S9QDPc9x6OxiWG"
+      },
+      "artists": [
+        {
+          "name": "Laufey",
+          "url": "https://open.spotify.com/artist/7gW0r5CkdEUMm42w9XpyZO"
+        },
+        {
+          "name": "Peanuts",
+          "url": "https://open.spotify.com/artist/58JT424axIaKJNvUgVonOY"
+        }
+      ],
+      "duration_ms": 194733,
+      "name": "Have Yourself a Merry Little Christmas (From \"Snoopy Presents: 12 Days of Snoopy\")",
+      "url": "https://open.spotify.com/track/06tOzNfqvoD38Fo5lfg459"
     }
   ],
   "unique_name": "This Is Laufey",

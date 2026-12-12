@@ -790,7 +790,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 174221,
       "name": "Aerial",
       "url": "https://open.spotify.com/track/1MVY6Gy3xQ8VuGQKY3JOBi"
@@ -1024,7 +1024,7 @@
       ],
       "date_added": "2025-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 154693,
       "name": "Afterthought",
       "url": "https://open.spotify.com/track/3E2dsbt4QWyHsgLgWktE4z"
@@ -1157,6 +1157,24 @@
     },
     {
       "album": {
+        "name": "Alauda",
+        "url": "https://open.spotify.com/album/0m83mOum2PllXObnVneO8m"
+      },
+      "artists": [
+        {
+          "name": "Grace Withers",
+          "url": "https://open.spotify.com/artist/3UzrycjfRADDUGCbshMFOr"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169500,
+      "name": "Alauda",
+      "url": "https://open.spotify.com/track/1HlOPqQ6tZ9nmo5bWyvVGC"
+    },
+    {
+      "album": {
         "name": "Alba",
         "url": "https://open.spotify.com/album/2SBc0Uq0p0ACrRFVcMKhiy"
       },
@@ -1208,6 +1226,24 @@
       "duration_ms": 194000,
       "name": "Aligned Adventures",
       "url": "https://open.spotify.com/track/0UgCoafyAS8LajrzmHzSid"
+    },
+    {
+      "album": {
+        "name": "Aligning",
+        "url": "https://open.spotify.com/album/6MyZlrrefq76nMXMAlu9qC"
+      },
+      "artists": [
+        {
+          "name": "Analog Drift",
+          "url": "https://open.spotify.com/artist/16MsthoFRsrTMIHMQbaAjO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184000,
+      "name": "Aligning",
+      "url": "https://open.spotify.com/track/0s4fbn9HLurjuoOkEFFa8m"
     },
     {
       "album": {
@@ -1636,7 +1672,7 @@
       ],
       "date_added": "2026-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 148999,
       "name": "Amberine",
       "url": "https://open.spotify.com/track/7fwk43eNlb4uWiXzQK6M03"
@@ -2590,7 +2626,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 160842,
       "name": "Astrologia",
       "url": "https://open.spotify.com/track/0Pl0HEnGjuYtycJzAoqAFl"
@@ -4315,6 +4351,24 @@
     },
     {
       "album": {
+        "name": "Breathe",
+        "url": "https://open.spotify.com/album/2eMEAbEHzVbZLOIjR05mUx"
+      },
+      "artists": [
+        {
+          "name": "Morlya",
+          "url": "https://open.spotify.com/artist/3bulcOxlxNQf6IsdtkZZ0R"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154909,
+      "name": "Breathe",
+      "url": "https://open.spotify.com/track/37RIfp79SKdsXj0TpisUdn"
+    },
+    {
+      "album": {
         "name": "Breathe into the Still",
         "url": "https://open.spotify.com/album/7ocnlYwMZYzEGm1oGTeWj6"
       },
@@ -4765,6 +4819,24 @@
     },
     {
       "album": {
+        "name": "Calmness",
+        "url": "https://open.spotify.com/album/1w1HgkWtJp1u3wd3uN3LnN"
+      },
+      "artists": [
+        {
+          "name": "Taylor Dawson",
+          "url": "https://open.spotify.com/artist/7triIHgYSjbQ6ahcPBgicy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 143134,
+      "name": "Calmness",
+      "url": "https://open.spotify.com/track/57pAGqVJidRAuyJSlXrLNS"
+    },
+    {
+      "album": {
         "name": "Campus",
         "url": "https://open.spotify.com/album/7INe8nJOpKW1XVClOBvjmo"
       },
@@ -5082,7 +5154,7 @@
       ],
       "date_added": "2026-08-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 200338,
       "name": "Celestial Equator",
       "url": "https://open.spotify.com/track/5e5L600nlVClP0Xiu7Gooi"
@@ -5298,7 +5370,7 @@
       ],
       "date_added": "2025-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 166145,
       "name": "Changing Winds",
       "url": "https://open.spotify.com/track/7sNIwVvNRT0REGuBLit27x"
@@ -5748,7 +5820,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 163363,
       "name": "Closer",
       "url": "https://open.spotify.com/track/4oekKgTLYjDyEnRqxo4kRk"
@@ -6468,7 +6540,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 173773,
       "name": "Cosmic Rise",
       "url": "https://open.spotify.com/track/4tS7py187iLytc7RKZOjts"
@@ -7098,7 +7170,7 @@
       ],
       "date_added": "2025-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 180186,
       "name": "Deep Abyssal",
       "url": "https://open.spotify.com/track/22LEo2UNoQMBaJWApcj5gE"
@@ -7656,7 +7728,7 @@
       ],
       "date_added": "2025-03-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 166800,
       "name": "Dignity",
       "url": "https://open.spotify.com/track/4vFL08pP0H9RDUVj05qXyL"
@@ -7735,6 +7807,24 @@
     },
     {
       "album": {
+        "name": "Dissolving",
+        "url": "https://open.spotify.com/album/65grXjeEoOdAluOGCVmQEN"
+      },
+      "artists": [
+        {
+          "name": "Silent Constellations",
+          "url": "https://open.spotify.com/artist/4dXJCCr7KwdsFQLFzhiWgs"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163500,
+      "name": "Dissolving",
+      "url": "https://open.spotify.com/track/1SLOL0TLnlShylGbZhHyTC"
+    },
+    {
+      "album": {
         "name": "Distant Dreams",
         "url": "https://open.spotify.com/album/6M5JYrM1JhzIXe5vIDWZcB"
       },
@@ -7804,6 +7894,24 @@
       "duration_ms": 187200,
       "name": "Divine",
       "url": "https://open.spotify.com/track/5mdvqfYB4Efy14X88LtTB5"
+    },
+    {
+      "album": {
+        "name": "Divine Current",
+        "url": "https://open.spotify.com/album/6P9CXv0jnKUctaoEWV1cnZ"
+      },
+      "artists": [
+        {
+          "name": "Warmth of Muba",
+          "url": "https://open.spotify.com/artist/6o0O9OTZ1InAj3eLSchXwf"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159000,
+      "name": "Divine Current",
+      "url": "https://open.spotify.com/track/6mi5mdlzDwIGlDCuROBBNJ"
     },
     {
       "album": {
@@ -8052,7 +8160,7 @@
       ],
       "date_added": "2025-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 177500,
       "name": "Dream Fountain",
       "url": "https://open.spotify.com/track/4en66Y5GGUZeUK5Q89RGvJ"
@@ -8160,7 +8268,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 158846,
       "name": "Dream Shelter",
       "url": "https://open.spotify.com/track/7DpTaJ6WOUPKEGBlD8kGcQ"
@@ -8290,6 +8398,24 @@
       "duration_ms": 170400,
       "name": "Dreaming of Tomorrow",
       "url": "https://open.spotify.com/track/3EFaN9v9tupcVsokB6OswI"
+    },
+    {
+      "album": {
+        "name": "Dreaming Skies",
+        "url": "https://open.spotify.com/album/4no6NkoDxoDdGElaaDP45F"
+      },
+      "artists": [
+        {
+          "name": "Inlune",
+          "url": "https://open.spotify.com/artist/3TYEVwtWJLKq2Y2dj46kZ7"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145200,
+      "name": "Dreaming Skies",
+      "url": "https://open.spotify.com/track/7jiOlTCFeIMp5NNhSfwQqV"
     },
     {
       "album": {
@@ -8682,7 +8808,7 @@
       ],
       "date_added": "2026-01-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 167472,
       "name": "Dusk Whisper",
       "url": "https://open.spotify.com/track/0QxWHcjkvTqhru8RDBPCsb"
@@ -9723,6 +9849,24 @@
     },
     {
       "album": {
+        "name": "Ephemeris",
+        "url": "https://open.spotify.com/album/2Gv8Is87W1E9PCoqAI6ADM"
+      },
+      "artists": [
+        {
+          "name": "Altered Source",
+          "url": "https://open.spotify.com/artist/2iRhuolbUq4A4UP0Pz9SVI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161785,
+      "name": "Ephemeris",
+      "url": "https://open.spotify.com/track/5WtD0IFi8SYWPWivy5Sf3V"
+    },
+    {
+      "album": {
         "name": "Epica",
         "url": "https://open.spotify.com/album/4TfFxhoAs2ksWIeHTUAyX4"
       },
@@ -10004,7 +10148,7 @@
       ],
       "date_added": "2025-07-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 151750,
       "name": "Eternal",
       "url": "https://open.spotify.com/track/6WSBhGwkN8DHJeE0RD2XUt"
@@ -10026,6 +10170,24 @@
       "duration_ms": 212323,
       "name": "Eternal Light",
       "url": "https://open.spotify.com/track/4pkHydc5a9caMfoO7iCKME"
+    },
+    {
+      "album": {
+        "name": "Eternal Light",
+        "url": "https://open.spotify.com/album/4UkNQIz6Jkx1DWgnPn4PKW"
+      },
+      "artists": [
+        {
+          "name": "Sonical Serenity",
+          "url": "https://open.spotify.com/artist/5efTlkpka6MMoEpB3QXXYM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148524,
+      "name": "Eternal Light",
+      "url": "https://open.spotify.com/track/4jdDINU5fK1rrTJdJrnYXD"
     },
     {
       "album": {
@@ -10598,10 +10760,28 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 145442,
       "name": "Event Horizon",
       "url": "https://open.spotify.com/track/34Kr8Wb6JCb7NiwYZ9ANW4"
+    },
+    {
+      "album": {
+        "name": "Eventide",
+        "url": "https://open.spotify.com/album/5njov1aHdeG43tptjRC7kO"
+      },
+      "artists": [
+        {
+          "name": "Quiet Tones",
+          "url": "https://open.spotify.com/artist/0ZXLhPxIihjrquOaJFGU6Z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 133421,
+      "name": "Eventide",
+      "url": "https://open.spotify.com/track/37pzTLCNOeb30EOhOu1t9q"
     },
     {
       "album": {
@@ -11084,7 +11264,7 @@
       ],
       "date_added": "2024-12-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 129740,
       "name": "Familiar Hemisphere",
       "url": "https://open.spotify.com/track/79QDfGlwn1LjdNyHPJuucN"
@@ -11102,7 +11282,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 180000,
       "name": "Famuli Tuorom",
       "url": "https://open.spotify.com/track/0wdwEEayy025FwlzluWYUH"
@@ -11466,6 +11646,24 @@
       "duration_ms": 160000,
       "name": "Fleeting Moments",
       "url": "https://open.spotify.com/track/4ISFjCBsY21GgFnjMd8V17"
+    },
+    {
+      "album": {
+        "name": "Flight",
+        "url": "https://open.spotify.com/album/1JAK7XZVUMtIKLIM7Z9zbJ"
+      },
+      "artists": [
+        {
+          "name": "Solunea",
+          "url": "https://open.spotify.com/artist/60XAAditsjhhhKay9Q66kD"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 141994,
+      "name": "Flight",
+      "url": "https://open.spotify.com/track/6UHIP5ApN7Yttf5d4XclIf"
     },
     {
       "album": {
@@ -13190,7 +13388,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 174010,
       "name": "Harmonious Delights",
       "url": "https://open.spotify.com/track/6QfHCQ2NtogrilvGJRN4T1"
@@ -13410,6 +13608,24 @@
       "duration_ms": 209181,
       "name": "Hibernation",
       "url": "https://open.spotify.com/track/3td70QAqqhGc6NLnXIbG4o"
+    },
+    {
+      "album": {
+        "name": "Hidden Path",
+        "url": "https://open.spotify.com/album/6JFAXMMF0r8QdxdD8zsA6w"
+      },
+      "artists": [
+        {
+          "name": "Tristan Axvall",
+          "url": "https://open.spotify.com/artist/79hIyTprTNhtNGjYBW42s1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177000,
+      "name": "Hidden Path",
+      "url": "https://open.spotify.com/track/3gswA5as1PTHPTstdDW9yA"
     },
     {
       "album": {
@@ -14630,7 +14846,7 @@
       ],
       "date_added": "2025-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 154180,
       "name": "Indevotion",
       "url": "https://open.spotify.com/track/1HRBykBRCr7YjarwKv5TzZ"
@@ -14706,6 +14922,24 @@
       "duration_ms": 220767,
       "name": "Infinis",
       "url": "https://open.spotify.com/track/5Dh4kP53BEnLe55I3jnBE7"
+    },
+    {
+      "album": {
+        "name": "Infinite Haze",
+        "url": "https://open.spotify.com/album/4GuoEpsr2WuwKA8xmwtgu1"
+      },
+      "artists": [
+        {
+          "name": "Ivory State",
+          "url": "https://open.spotify.com/artist/6jn2iHXF9eu6rE0zBMy0qi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152381,
+      "name": "Infinite Haze",
+      "url": "https://open.spotify.com/track/5GY35Mq0IYHzPvf4F6VseX"
     },
     {
       "album": {
@@ -14943,6 +15177,42 @@
     },
     {
       "album": {
+        "name": "Inre Ro",
+        "url": "https://open.spotify.com/album/5W2M30bPCq4i0i2g5TxB6L"
+      },
+      "artists": [
+        {
+          "name": "Calmative",
+          "url": "https://open.spotify.com/artist/4jdsVahXLyNHILghPDbeQt"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140000,
+      "name": "Inre Ro",
+      "url": "https://open.spotify.com/track/4fzrGjxK1ck21AJEfAfZyh"
+    },
+    {
+      "album": {
+        "name": "Inside the sanctum",
+        "url": "https://open.spotify.com/album/2cOTxblX2EBtfxPbDFXmWI"
+      },
+      "artists": [
+        {
+          "name": "Calm Lecce",
+          "url": "https://open.spotify.com/artist/0CAwGUfZRUjr3HZHOpqSkz"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170126,
+      "name": "Inside the sanctum",
+      "url": "https://open.spotify.com/track/1VnISHTkU2VznV9ZSVTQR6"
+    },
+    {
+      "album": {
         "name": "The Deep",
         "url": "https://open.spotify.com/album/7x78Dxtt8fpbFbLfSMM2bR"
       },
@@ -15174,6 +15444,24 @@
       "duration_ms": 195600,
       "name": "Inverse nights",
       "url": "https://open.spotify.com/track/0MKyjTXoJ0n7M344rRHMrP"
+    },
+    {
+      "album": {
+        "name": "Invisible Certainty",
+        "url": "https://open.spotify.com/album/27f7Oag0cAoCpOn2va1UU1"
+      },
+      "artists": [
+        {
+          "name": "Stellian",
+          "url": "https://open.spotify.com/artist/0J7ija5d6fGOPYGODzuRLq"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148000,
+      "name": "Invisible Certainty",
+      "url": "https://open.spotify.com/track/0pqBoWectM841KTgnmob7B"
     },
     {
       "album": {
@@ -15789,6 +16077,24 @@
     },
     {
       "album": {
+        "name": "Le Dernier",
+        "url": "https://open.spotify.com/album/5EbTRb4XSeSj2ualE5wdV3"
+      },
+      "artists": [
+        {
+          "name": "Fabuluxe",
+          "url": "https://open.spotify.com/artist/4MwFbGn1PGHhaKAkhtEVDP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163500,
+      "name": "Le Dernier",
+      "url": "https://open.spotify.com/track/0TOQS0qNtdHVgYJ9UtD4pX"
+    },
+    {
+      "album": {
         "name": "Le temps passe",
         "url": "https://open.spotify.com/album/0ItCJJdXRzbhsl1zwclP4z"
       },
@@ -15854,7 +16160,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 202000,
       "name": "Lenticular",
       "url": "https://open.spotify.com/track/14BCndPVAuTDCs3wmkzIoR"
@@ -16092,6 +16398,24 @@
       "duration_ms": 154519,
       "name": "Light Sleeper",
       "url": "https://open.spotify.com/track/7eknTLiUUbGspdGNAfCxaz"
+    },
+    {
+      "album": {
+        "name": "Light Stream",
+        "url": "https://open.spotify.com/album/3HhuHowjGAfMmRpdGW2dkA"
+      },
+      "artists": [
+        {
+          "name": "Chandeller",
+          "url": "https://open.spotify.com/artist/0LzWeBGGtEazh0mJmyxFXi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167705,
+      "name": "Light Stream",
+      "url": "https://open.spotify.com/track/5jX0sYFhdh3wFDCcDkjgD8"
     },
     {
       "album": {
@@ -16563,6 +16887,24 @@
     },
     {
       "album": {
+        "name": "Looping Horizons",
+        "url": "https://open.spotify.com/album/5Wj2s5A5ZTBRiqX1ShjhzE"
+      },
+      "artists": [
+        {
+          "name": "Remi Ainsley",
+          "url": "https://open.spotify.com/artist/0rIQ2dXfAr8DbyfHr8LDcs"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122246,
+      "name": "Looping Horizons",
+      "url": "https://open.spotify.com/track/5kePkUwc8osZ6HrXn0Vbyj"
+    },
+    {
+      "album": {
         "name": "Lost Contact With Life",
         "url": "https://open.spotify.com/album/19TE0mv7vfrIpnpcC0Eqih"
       },
@@ -16790,7 +17132,7 @@
       ],
       "date_added": "2025-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 177083,
       "name": "Lueur Douce",
       "url": "https://open.spotify.com/track/2sVWZpQoXINyHwERzoR7Xi"
@@ -16826,7 +17168,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 170663,
       "name": "Lumen",
       "url": "https://open.spotify.com/track/6YKLQzZRW31bFgGbaArtI2"
@@ -16988,7 +17330,7 @@
       ],
       "date_added": "2025-06-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 190188,
       "name": "Lunar Hope",
       "url": "https://open.spotify.com/track/49GSahFoqXRaNbES3wvR7X"
@@ -17366,7 +17708,7 @@
       ],
       "date_added": "2026-03-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 171962,
       "name": "Margin",
       "url": "https://open.spotify.com/track/5iACyfuT5cnOotN8kn3zVp"
@@ -17402,7 +17744,7 @@
       ],
       "date_added": "2026-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 198000,
       "name": "Maritima",
       "url": "https://open.spotify.com/track/2fL5xAVhQEaLCrtKhI4oQe"
@@ -17978,7 +18320,7 @@
       ],
       "date_added": "2025-02-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 158490,
       "name": "Mirage",
       "url": "https://open.spotify.com/track/6DRFqcpIn6lH267u3pIMnF"
@@ -18356,7 +18698,7 @@
       ],
       "date_added": "2025-03-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 145920,
       "name": "Moments",
       "url": "https://open.spotify.com/track/09gam7W4R7EnINv1m1j3Pi"
@@ -18594,6 +18936,24 @@
       "duration_ms": 229737,
       "name": "Morning Mist Rising",
       "url": "https://open.spotify.com/track/62w7vY3oBAnoEe8YZVui50"
+    },
+    {
+      "album": {
+        "name": "Moss Breath",
+        "url": "https://open.spotify.com/album/6YySgy0M1VoEZqCIx0jaik"
+      },
+      "artists": [
+        {
+          "name": "Caelestis Lumen",
+          "url": "https://open.spotify.com/artist/2KSDWsDe2i4oTWVs5xwJYy"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 148177,
+      "name": "Moss Breath",
+      "url": "https://open.spotify.com/track/7dOSxo09hQ8gafjr7Q406e"
     },
     {
       "album": {
@@ -19083,6 +19443,24 @@
     },
     {
       "album": {
+        "name": "Nattvila",
+        "url": "https://open.spotify.com/album/0cbLEUooNJf3AbdLQ3eOaq"
+      },
+      "artists": [
+        {
+          "name": "Alexander Brinkman",
+          "url": "https://open.spotify.com/artist/00PBaUiEJHzToevJcWXv4M"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174000,
+      "name": "Nattvila",
+      "url": "https://open.spotify.com/track/5qYyaFNIfeZmtBAyOZx8HL"
+    },
+    {
+      "album": {
         "name": "Vigilance",
         "url": "https://open.spotify.com/album/3KWwjvH1tXPkrKFOhfhTgQ"
       },
@@ -19407,6 +19785,24 @@
     },
     {
       "album": {
+        "name": "New Mindset",
+        "url": "https://open.spotify.com/album/6vDbRwRgGfQWwBMLbHryLd"
+      },
+      "artists": [
+        {
+          "name": "Vantrum Quai",
+          "url": "https://open.spotify.com/artist/11Cyks3KuPJNfn5U7CIaha"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172000,
+      "name": "New Mindset",
+      "url": "https://open.spotify.com/track/4xb4nLrSelnMT3oBenK8XI"
+    },
+    {
+      "album": {
         "name": "Nga\u0300y Mai",
         "url": "https://open.spotify.com/album/5yBiBd2qFl3rYPU23ADfO7"
       },
@@ -19616,7 +20012,7 @@
       ],
       "date_added": "2025-02-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 179466,
       "name": "Nightfall",
       "url": "https://open.spotify.com/track/06jxKLpRUEKFDrhf7DcqAW"
@@ -20070,6 +20466,24 @@
       "duration_ms": 238094,
       "name": "Norm and Mirza",
       "url": "https://open.spotify.com/track/5IRmwahDW9Du2lJMpCHeFj"
+    },
+    {
+      "album": {
+        "name": "North of Sleep",
+        "url": "https://open.spotify.com/album/7zQrkHjIjXmCoGTVuIXC1w"
+      },
+      "artists": [
+        {
+          "name": "Ekoha",
+          "url": "https://open.spotify.com/artist/6g6mFGyvQcunLY0Bfef1B4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134000,
+      "name": "North of Sleep",
+      "url": "https://open.spotify.com/track/0SLvBuoANtQnc7QqMr6zej"
     },
     {
       "album": {
@@ -20552,7 +20966,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 147000,
       "name": "of Your Dreams",
       "url": "https://open.spotify.com/track/2kmDXavcLA0O0vjdCLXWZl"
@@ -20600,6 +21014,24 @@
       "duration_ms": 161000,
       "name": "Old Formations",
       "url": "https://open.spotify.com/track/5qUPvGmRVOfSVYP9H22JND"
+    },
+    {
+      "album": {
+        "name": "Old Noise",
+        "url": "https://open.spotify.com/album/1EmGNYGEPUBrpLSr3j9P7K"
+      },
+      "artists": [
+        {
+          "name": "Hatchlings Calm",
+          "url": "https://open.spotify.com/artist/2ADOcw9Ra8kN4CVAMhOqgw"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216774,
+      "name": "Old Noise",
+      "url": "https://open.spotify.com/track/2QOlOJPssPd9Kj6A2bb7lb"
     },
     {
       "album": {
@@ -21208,7 +21640,7 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 151858,
       "name": "Pale Hours",
       "url": "https://open.spotify.com/track/3NSH95SaYGg7OLiC8bVtcx"
@@ -21226,7 +21658,7 @@
       ],
       "date_added": "2025-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 157673,
       "name": "Pale Memory",
       "url": "https://open.spotify.com/track/7rhwr3FfXyso3CpR5d3X97"
@@ -21262,7 +21694,7 @@
       ],
       "date_added": "2025-02-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 171290,
       "name": "Panacea",
       "url": "https://open.spotify.com/track/7IW97SFUISAWehSIW1eJvM"
@@ -21388,7 +21820,7 @@
       ],
       "date_added": "2025-07-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 163274,
       "name": "Particles",
       "url": "https://open.spotify.com/track/4HQhAXCaJqXtLvrinExlNc"
@@ -21568,7 +22000,7 @@
       ],
       "date_added": "2026-08-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 170285,
       "name": "Patterns",
       "url": "https://open.spotify.com/track/36VfKQGLqrVYg4Z4AYwIbA"
@@ -21648,6 +22080,24 @@
       "duration_ms": 228038,
       "name": "Peace Within",
       "url": "https://open.spotify.com/track/1Wfu5TKZ6B6B7rkpIEmrUE"
+    },
+    {
+      "album": {
+        "name": "Peaceable",
+        "url": "https://open.spotify.com/album/2qhWWwRaTqp9AtMfPbreh3"
+      },
+      "artists": [
+        {
+          "name": "Galva-Nice",
+          "url": "https://open.spotify.com/artist/1bKtP3B1PRR916WGM3Morj"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174098,
+      "name": "Peaceable",
+      "url": "https://open.spotify.com/track/52xwHRwjVKggK4kq0pm5xW"
     },
     {
       "album": {
@@ -22454,7 +22904,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 145000,
       "name": "Propriety",
       "url": "https://open.spotify.com/track/3hQiXol7nTo1nhBaDEcj8T"
@@ -22476,6 +22926,24 @@
       "duration_ms": 194000,
       "name": "Protect Your Mind",
       "url": "https://open.spotify.com/track/475L4j7qFaZE0jlcvrsScN"
+    },
+    {
+      "album": {
+        "name": "Proxima",
+        "url": "https://open.spotify.com/album/1DYlfTZ3wDuFQLviK6F1Ax"
+      },
+      "artists": [
+        {
+          "name": "Calma Interiore",
+          "url": "https://open.spotify.com/artist/1OmJlIsNDkAVfdkmHbvQFM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169437,
+      "name": "Proxima",
+      "url": "https://open.spotify.com/track/3PF1caqkHdK0IrnooQRwJZ"
     },
     {
       "album": {
@@ -22562,7 +23030,7 @@
       ],
       "date_added": "2025-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 167614,
       "name": "Purpose",
       "url": "https://open.spotify.com/track/7EhoLeMsr458a08qpQRvIg"
@@ -22584,6 +23052,24 @@
       "duration_ms": 173966,
       "name": "Qadar",
       "url": "https://open.spotify.com/track/74RJytYYsMkbWTBPjzgZre"
+    },
+    {
+      "album": {
+        "name": "Quadra",
+        "url": "https://open.spotify.com/album/5AirsIsaRLo6VZVS5DOMVD"
+      },
+      "artists": [
+        {
+          "name": "Elunara Mare",
+          "url": "https://open.spotify.com/artist/52VdaCQAM3PCg8pQjPUaEV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "Quadra",
+      "url": "https://open.spotify.com/track/6KuSYNaOY3rmCQW0zFVcRC"
     },
     {
       "album": {
@@ -22728,6 +23214,24 @@
       "duration_ms": 181132,
       "name": "Quiet Awareness",
       "url": "https://open.spotify.com/track/395VlKRtLopomEXtjYSDsz"
+    },
+    {
+      "album": {
+        "name": "Quiet Density",
+        "url": "https://open.spotify.com/album/5f1uah9h6VAPL0AgADlUc9"
+      },
+      "artists": [
+        {
+          "name": "Atlantic Horizon",
+          "url": "https://open.spotify.com/artist/3SLHGw6mPRgN333BnW7VO0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159270,
+      "name": "Quiet Density",
+      "url": "https://open.spotify.com/track/0XXkp31vbaMNyD3RaVPB0X"
     },
     {
       "album": {
@@ -22908,6 +23412,24 @@
       "duration_ms": 165384,
       "name": "Radiant Dream",
       "url": "https://open.spotify.com/track/1pL8cVd2aJe56enIR68Awi"
+    },
+    {
+      "album": {
+        "name": "Radiant Shift",
+        "url": "https://open.spotify.com/album/44DNc13jjabqLXmbW4hmAK"
+      },
+      "artists": [
+        {
+          "name": "Kol Sova",
+          "url": "https://open.spotify.com/artist/5oIpTWc6hqFddZ5jWboQdP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155859,
+      "name": "Radiant Shift",
+      "url": "https://open.spotify.com/track/3QIAVkHEQfYBXudYXRNAPx"
     },
     {
       "album": {
@@ -23480,7 +24002,7 @@
       ],
       "date_added": "2025-02-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 168576,
       "name": "Remembrance",
       "url": "https://open.spotify.com/track/7o5vJPnyA74cuM60JQ8NQS"
@@ -23646,6 +24168,24 @@
       "duration_ms": 169539,
       "name": "Reset",
       "url": "https://open.spotify.com/track/2X8vsRK3kXpBVl9JQzTD6d"
+    },
+    {
+      "album": {
+        "name": "Resilience",
+        "url": "https://open.spotify.com/album/3JQYSfd5akbSMn7zzVGMjY"
+      },
+      "artists": [
+        {
+          "name": "Ephermal Nights",
+          "url": "https://open.spotify.com/artist/4MAkMNGGrVdSVVhNKLZGeV"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202841,
+      "name": "Resilience",
+      "url": "https://open.spotify.com/track/0ifJEzgwTM8gbOOpwxoFBb"
     },
     {
       "album": {
@@ -23844,6 +24384,24 @@
       "duration_ms": 209188,
       "name": "Resting Peace",
       "url": "https://open.spotify.com/track/0BWqXtl5RSRWEDfoL2HdV9"
+    },
+    {
+      "album": {
+        "name": "Resurface",
+        "url": "https://open.spotify.com/album/4I7aOQ7ppWKE875h57roi1"
+      },
+      "artists": [
+        {
+          "name": "Even Massi",
+          "url": "https://open.spotify.com/artist/2u7J0lL8WdlZBR6SqfyGFb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174000,
+      "name": "Resurface",
+      "url": "https://open.spotify.com/track/2dVfxqwBMWNWKXTzlQq5r3"
     },
     {
       "album": {
@@ -24855,6 +25413,24 @@
     },
     {
       "album": {
+        "name": "Selvedge",
+        "url": "https://open.spotify.com/album/2BgznvTYCEX7Um4gk1ypfF"
+      },
+      "artists": [
+        {
+          "name": "Naara Constellation",
+          "url": "https://open.spotify.com/artist/2hBWR8hVlBRuM7Zuoe3vKM"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139354,
+      "name": "Selvedge",
+      "url": "https://open.spotify.com/track/36LQn3YelbI8bUIu57HeyG"
+    },
+    {
+      "album": {
         "name": "Seneca Rise",
         "url": "https://open.spotify.com/album/3Qb9Ko4g5QhAwyDeBNVmuO"
       },
@@ -25500,6 +26076,42 @@
       "duration_ms": 160000,
       "name": "Silent Dreams",
       "url": "https://open.spotify.com/track/6d36syikVGb3zii0aINq15"
+    },
+    {
+      "album": {
+        "name": "Silent Echoes",
+        "url": "https://open.spotify.com/album/5eAQlyTrrdqzXw3qdHZbYI"
+      },
+      "artists": [
+        {
+          "name": "Casiotide",
+          "url": "https://open.spotify.com/artist/6bkbmdlfUHHbZYvVMmP8MR"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146000,
+      "name": "Silent Echoes",
+      "url": "https://open.spotify.com/track/38BxwcglM4lFnZR29lEvzk"
+    },
+    {
+      "album": {
+        "name": "Silent Embrace",
+        "url": "https://open.spotify.com/album/5WSjFCeyNWy8sDz1z1TQbq"
+      },
+      "artists": [
+        {
+          "name": "Neil Mansella",
+          "url": "https://open.spotify.com/artist/6R6OzpQPL5Mh9ulcQy6CET"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170187,
+      "name": "Silent Embrace",
+      "url": "https://open.spotify.com/track/3o8h1i5tatjjwNjS2kxNZD"
     },
     {
       "album": {
@@ -26655,6 +27267,24 @@
     },
     {
       "album": {
+        "name": "Solace",
+        "url": "https://open.spotify.com/album/12HBHGWvMRQ8qpuSAra7Df"
+      },
+      "artists": [
+        {
+          "name": "Alboran",
+          "url": "https://open.spotify.com/artist/0pSHJFQEatQAHY3yOJpLAi"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170526,
+      "name": "Solace",
+      "url": "https://open.spotify.com/track/7grINDu0QdO9ASJGEHtnbr"
+    },
+    {
+      "album": {
         "name": "Solance",
         "url": "https://open.spotify.com/album/1XrM2dnKYRpylwBjBmq0aB"
       },
@@ -27030,6 +27660,24 @@
       "duration_ms": 145125,
       "name": "Somnolence",
       "url": "https://open.spotify.com/track/3oV8YW1inAjaRJeT6z4wVe"
+    },
+    {
+      "album": {
+        "name": "Somnolence",
+        "url": "https://open.spotify.com/album/2rErOOcgkdYBeJdrkYJohF"
+      },
+      "artists": [
+        {
+          "name": "Echoes of Infinity",
+          "url": "https://open.spotify.com/artist/2ligaefXBiUe6ScjFRwl8e"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "Somnolence",
+      "url": "https://open.spotify.com/track/4oLCIRLOgZ7KqnGbeKbRTd"
     },
     {
       "album": {
@@ -28005,6 +28653,24 @@
     },
     {
       "album": {
+        "name": "Still Beyond",
+        "url": "https://open.spotify.com/album/1Xvdc4fvTnlfHTxRyxh6wv"
+      },
+      "artists": [
+        {
+          "name": "Calmbient",
+          "url": "https://open.spotify.com/artist/1UAqlacAW1BvpL1Rmr9Xps"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153387,
+      "name": "Still Beyond",
+      "url": "https://open.spotify.com/track/3GlUBVnhZ6ccyfQsNCgnET"
+    },
+    {
+      "album": {
         "name": "Still Chasm",
         "url": "https://open.spotify.com/album/2pJQEXzBr1dcjqehuJQhHw"
       },
@@ -28124,7 +28790,7 @@
       ],
       "date_added": "2025-09-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 196571,
       "name": "Still Wave",
       "url": "https://open.spotify.com/track/74JWsnkBZ3ZIFdBP2brhow"
@@ -28794,7 +29460,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 159316,
       "name": "Susurrus",
       "url": "https://open.spotify.com/track/5HTAFaV8M0xFgmtfKfmMT9"
@@ -29100,7 +29766,7 @@
       ],
       "date_added": "2026-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 179433,
       "name": "Temprano",
       "url": "https://open.spotify.com/track/6MJ9wOK2505gYqNQyVxpsz"
@@ -29593,6 +30259,24 @@
     },
     {
       "album": {
+        "name": "The Rainbeaten Furrow",
+        "url": "https://open.spotify.com/album/5s1MNV1D753OD0kNJYhzNX"
+      },
+      "artists": [
+        {
+          "name": "Sasha Coleman",
+          "url": "https://open.spotify.com/artist/48h7ZhLv7ZR1D1HFUcA7oO"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "The Rainbeaten Furrow",
+      "url": "https://open.spotify.com/track/7uJXO4ekwcjS828er8kcvt"
+    },
+    {
+      "album": {
         "name": "The Redeem",
         "url": "https://open.spotify.com/album/3J3euYEspDYxUrb95ojgbh"
       },
@@ -29622,7 +30306,7 @@
       ],
       "date_added": "2025-12-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 164311,
       "name": "The Sands Of Time",
       "url": "https://open.spotify.com/track/14eeOIv9mDtcXTJJua4XBz"
@@ -30583,6 +31267,24 @@
     },
     {
       "album": {
+        "name": "Triangular",
+        "url": "https://open.spotify.com/album/2LC5DFKISd4KBijG7FenKK"
+      },
+      "artists": [
+        {
+          "name": "Glauco Sala",
+          "url": "https://open.spotify.com/artist/5Yqk3YIgtdRWdzcO3Kfrf1"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182000,
+      "name": "Triangular",
+      "url": "https://open.spotify.com/track/4qBtNEEIu72YQZUkNX5U0b"
+    },
+    {
+      "album": {
         "name": "Triune",
         "url": "https://open.spotify.com/album/7qFDiRQmrDzGrg7jbgJoxc"
       },
@@ -30616,6 +31318,24 @@
       "duration_ms": 237500,
       "name": "Trp\u011blivost r\u016f\u017ee p\u0159in\u00e1\u0161\u00ed",
       "url": "https://open.spotify.com/track/5NDJhWYEfJbARTnlyXISpP"
+    },
+    {
+      "album": {
+        "name": "True Moment",
+        "url": "https://open.spotify.com/album/6nVj1NhpDVPNszNxgLLrOZ"
+      },
+      "artists": [
+        {
+          "name": "Avireni",
+          "url": "https://open.spotify.com/artist/6GXyqnyxUoo6eKzKF613i0"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142978,
+      "name": "True Moment",
+      "url": "https://open.spotify.com/track/0ZZtYPegXeBwh66Yy4Ayw6"
     },
     {
       "album": {
@@ -31080,7 +31800,7 @@
       ],
       "date_added": "2026-04-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 144050,
       "name": "Unintended",
       "url": "https://open.spotify.com/track/0zvZxrUUita0cNxaaOmSjn"
@@ -31336,6 +32056,24 @@
       "duration_ms": 129427,
       "name": "Unwind",
       "url": "https://open.spotify.com/track/7zHlC3O6GdIulLnCBU8IgA"
+    },
+    {
+      "album": {
+        "name": "unwind",
+        "url": "https://open.spotify.com/album/6z3A4KZ8uV7Ns8gd66SUx6"
+      },
+      "artists": [
+        {
+          "name": "Pitouu",
+          "url": "https://open.spotify.com/artist/2w475xthfIP9cwGqBUqfSG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166800,
+      "name": "unwind",
+      "url": "https://open.spotify.com/track/0iqHwY0KT4hq1srWjPNfnH"
     },
     {
       "album": {
@@ -31620,7 +32358,7 @@
       ],
       "date_added": "2025-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 172000,
       "name": "vastness",
       "url": "https://open.spotify.com/track/5iBUcAziIBfrF8xnsuRzkN"
@@ -32880,7 +33618,7 @@
       ],
       "date_added": "2025-03-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 160754,
       "name": "Wishing",
       "url": "https://open.spotify.com/track/7seXR6UboP6T5GHwVSoPSG"
@@ -32992,6 +33730,24 @@
       "duration_ms": 149765,
       "name": "Within the Light",
       "url": "https://open.spotify.com/track/6Di2mEmryP7AAak4VZMLVJ"
+    },
+    {
+      "album": {
+        "name": "Within you",
+        "url": "https://open.spotify.com/album/35NOQu2ITiYlFfo8tYCfoc"
+      },
+      "artists": [
+        {
+          "name": "Ramses Ravi",
+          "url": "https://open.spotify.com/artist/0y0JV9mFY0qSk7Ka9zQAbs"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186232,
+      "name": "Within you",
+      "url": "https://open.spotify.com/track/66Q8zTnCZ6IXwG68K9NODN"
     },
     {
       "album": {
@@ -33193,6 +33949,24 @@
     },
     {
       "album": {
+        "name": "Zen Paganotto",
+        "url": "https://open.spotify.com/album/5JumA3mujdJl7FG6Pz31gy"
+      },
+      "artists": [
+        {
+          "name": "Enigmatic Horizons",
+          "url": "https://open.spotify.com/artist/7lxOloHmE3ZvWzfIitB4Xc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178000,
+      "name": "Zen Paganotto",
+      "url": "https://open.spotify.com/track/1qhXqRBAMY6nzy0oqiuhYm"
+    },
+    {
+      "album": {
         "name": "Zenara",
         "url": "https://open.spotify.com/album/2ipr2LcbZraPCIvczumN6n"
       },
@@ -33280,6 +34054,24 @@
       "duration_ms": 165600,
       "name": "Zero",
       "url": "https://open.spotify.com/track/5eMVO674D33kPNUsJo2oNd"
+    },
+    {
+      "album": {
+        "name": "Zodiacal Echo",
+        "url": "https://open.spotify.com/album/2BOHYzrCaJTtCBhp1cCF9A"
+      },
+      "artists": [
+        {
+          "name": "Nocturne Bloom",
+          "url": "https://open.spotify.com/artist/6iRcD1kTQdoa8xOkQnhA2K"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136000,
+      "name": "Zodiacal Echo",
+      "url": "https://open.spotify.com/track/3c6wYmuZuoWER0EcqJhWSx"
     },
     {
       "album": {

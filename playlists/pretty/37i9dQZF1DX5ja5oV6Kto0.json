@@ -1,6 +1,6 @@
 {
   "description": "The new wave of alternative, genre-bending and creative afro fusion music: Zaylevelten",
-  "num_followers": 115060,
+  "num_followers": 115069,
   "original_name": "Alt\u00e9 Cruise",
   "owner": {
     "name": "Spotify",
@@ -711,18 +711,22 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "swagsonic",
-        "url": "https://open.spotify.com/album/7F9SLZUJtPYfNMoTNT4XHu"
+        "name": "Comfort Zone Vol 1",
+        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
       },
       "artists": [
         {
-          "name": "Zen Univrse",
-          "url": "https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl"
+          "name": "Boj",
+          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
+        },
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
         }
       ],
-      "duration_ms": 122226,
-      "name": "swagsonic",
-      "url": "https://open.spotify.com/track/7zDHXibZ29xCOGsJgMJ9C9"
+      "duration_ms": 161632,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -763,22 +767,18 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Comfort Zone Vol 1",
-        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
+        "name": "swagsonic",
+        "url": "https://open.spotify.com/album/7F9SLZUJtPYfNMoTNT4XHu"
       },
       "artists": [
         {
-          "name": "Boj",
-          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
-        },
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+          "name": "Zen Univrse",
+          "url": "https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl"
         }
       ],
-      "duration_ms": 161632,
-      "name": "Into You",
-      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
+      "duration_ms": 122226,
+      "name": "swagsonic",
+      "url": "https://open.spotify.com/track/7zDHXibZ29xCOGsJgMJ9C9"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "5am in Paris",
-        "url": "https://open.spotify.com/album/7tA8uKGR4lF3HJQ10sFDSP"
-      },
-      "artists": [
-        {
-          "name": "Mckay",
-          "url": "https://open.spotify.com/artist/25HwdWPhsQyAgTcOy4IW71"
-        }
-      ],
-      "duration_ms": 113780,
-      "name": "5am in Paris",
-      "url": "https://open.spotify.com/track/0ZbFZwQD4tCeJd6aj5URJ1"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "+LETS GO!\u00b0",
         "url": "https://open.spotify.com/album/5y9KYOZZ5XBapozn4TtL7I"
       },
@@ -1067,6 +1051,22 @@
       "duration_ms": 176000,
       "name": "My Ski",
       "url": "https://open.spotify.com/track/59Zu9YKXZrmcwfNFcp3Z8z"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "5am in Paris",
+        "url": "https://open.spotify.com/album/7tA8uKGR4lF3HJQ10sFDSP"
+      },
+      "artists": [
+        {
+          "name": "Mckay",
+          "url": "https://open.spotify.com/artist/25HwdWPhsQyAgTcOy4IW71"
+        }
+      ],
+      "duration_ms": 113780,
+      "name": "5am in Paris",
+      "url": "https://open.spotify.com/track/0ZbFZwQD4tCeJd6aj5URJ1"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1087,22 +1087,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "O r\u00ed mi",
-        "url": "https://open.spotify.com/album/1O6BfPiNKoMy1iIZOHekVG"
-      },
-      "artists": [
-        {
-          "name": "Solana",
-          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
-        }
-      ],
-      "duration_ms": 165882,
-      "name": "O r\u00ed mi",
-      "url": "https://open.spotify.com/track/3R4GEid3JLlWuujA7HlRQt"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "Stop It",
         "url": "https://open.spotify.com/album/2SsU7ZWMzTVM5y4Od5A0Xi"
       },
@@ -1115,6 +1099,22 @@
       "duration_ms": 159344,
       "name": "Stop It",
       "url": "https://open.spotify.com/track/4d1VFhVgEluNnHttOaZtCf"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "O r\u00ed mi",
+        "url": "https://open.spotify.com/album/1O6BfPiNKoMy1iIZOHekVG"
+      },
+      "artists": [
+        {
+          "name": "Solana",
+          "url": "https://open.spotify.com/artist/3l476od4bTSjScrR20hpjR"
+        }
+      ],
+      "duration_ms": 165882,
+      "name": "O r\u00ed mi",
+      "url": "https://open.spotify.com/track/3R4GEid3JLlWuujA7HlRQt"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1151,82 +1151,6 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
-        "name": "Here They Come II",
-        "url": "https://open.spotify.com/album/49MuMZHqKMfILrUtUOfuFs"
-      },
-      "artists": [
-        {
-          "name": "Taner\u00e9lle",
-          "url": "https://open.spotify.com/artist/1r1n66Rkx4fzNCIUQhS6OH"
-        },
-        {
-          "name": "MAUIM\u00d8ON",
-          "url": "https://open.spotify.com/artist/6YrLXeCHt4gjrGx6cLCd4b"
-        }
-      ],
-      "duration_ms": 187226,
-      "name": "Here They Come II",
-      "url": "https://open.spotify.com/track/6UKlx3FPcxDujf4r3MI4hT"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "Exopa",
-        "url": "https://open.spotify.com/album/1VPdhKOOdHoiDI7OGoFZS9"
-      },
-      "artists": [
-        {
-          "name": "Joey B",
-          "url": "https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ"
-        },
-        {
-          "name": "Odunsi (The Engine)",
-          "url": "https://open.spotify.com/artist/3QAWvRmq1TMLuNtDKVyRaW"
-        }
-      ],
-      "duration_ms": 190515,
-      "name": "Exopa",
-      "url": "https://open.spotify.com/track/74A0vehdP6e2ccKt7SRiRb"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "Sam Loco",
-        "url": "https://open.spotify.com/album/7hxSqSEadUIaVI73BGpsOg"
-      },
-      "artists": [
-        {
-          "name": "R33NZO",
-          "url": "https://open.spotify.com/artist/2w34rjWGumCU3vOiCVd3J6"
-        },
-        {
-          "name": "Khaid",
-          "url": "https://open.spotify.com/artist/2mM6BxFQCd6BHzW4W7VhQP"
-        }
-      ],
-      "duration_ms": 122448,
-      "name": "Sam Loco",
-      "url": "https://open.spotify.com/track/76TYCrrpDwUmj8PpleVcey"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "Diamond in a Process",
-        "url": "https://open.spotify.com/album/5DJMJRwCb46P2lo5Nf2O1n"
-      },
-      "artists": [
-        {
-          "name": "Jiire Smith",
-          "url": "https://open.spotify.com/artist/0VX3LwYsAeOKY4sKXLp9Nc"
-        }
-      ],
-      "duration_ms": 145426,
-      "name": "Yapa Yapa",
-      "url": "https://open.spotify.com/track/7ksVRiH1HIMc9HbUO6qNH0"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
         "name": "No Stylist",
         "url": "https://open.spotify.com/album/7ErtK2uvBc6xxUFfq50ejO"
       },
@@ -1255,6 +1179,82 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "Sam Loco",
+        "url": "https://open.spotify.com/album/7hxSqSEadUIaVI73BGpsOg"
+      },
+      "artists": [
+        {
+          "name": "R33NZO",
+          "url": "https://open.spotify.com/artist/2w34rjWGumCU3vOiCVd3J6"
+        },
+        {
+          "name": "Khaid",
+          "url": "https://open.spotify.com/artist/2mM6BxFQCd6BHzW4W7VhQP"
+        }
+      ],
+      "duration_ms": 122448,
+      "name": "Sam Loco",
+      "url": "https://open.spotify.com/track/76TYCrrpDwUmj8PpleVcey"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "Exopa",
+        "url": "https://open.spotify.com/album/1VPdhKOOdHoiDI7OGoFZS9"
+      },
+      "artists": [
+        {
+          "name": "Joey B",
+          "url": "https://open.spotify.com/artist/7ACLUXo71FsLZaKMOPDnEJ"
+        },
+        {
+          "name": "Odunsi (The Engine)",
+          "url": "https://open.spotify.com/artist/3QAWvRmq1TMLuNtDKVyRaW"
+        }
+      ],
+      "duration_ms": 190515,
+      "name": "Exopa",
+      "url": "https://open.spotify.com/track/74A0vehdP6e2ccKt7SRiRb"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "Here They Come II",
+        "url": "https://open.spotify.com/album/49MuMZHqKMfILrUtUOfuFs"
+      },
+      "artists": [
+        {
+          "name": "Taner\u00e9lle",
+          "url": "https://open.spotify.com/artist/1r1n66Rkx4fzNCIUQhS6OH"
+        },
+        {
+          "name": "MAUIM\u00d8ON",
+          "url": "https://open.spotify.com/artist/6YrLXeCHt4gjrGx6cLCd4b"
+        }
+      ],
+      "duration_ms": 187226,
+      "name": "Here They Come II",
+      "url": "https://open.spotify.com/track/6UKlx3FPcxDujf4r3MI4hT"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "Diamond in a Process",
+        "url": "https://open.spotify.com/album/5DJMJRwCb46P2lo5Nf2O1n"
+      },
+      "artists": [
+        {
+          "name": "Jiire Smith",
+          "url": "https://open.spotify.com/artist/0VX3LwYsAeOKY4sKXLp9Nc"
+        }
+      ],
+      "duration_ms": 145426,
+      "name": "Yapa Yapa",
+      "url": "https://open.spotify.com/track/7ksVRiH1HIMc9HbUO6qNH0"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Isn't It Beautiful",
         "url": "https://open.spotify.com/album/3PEaMD2ViMdFgjiSeLjcBK"
       },
@@ -1267,6 +1267,22 @@
       "duration_ms": 156997,
       "name": "Isn't It Beautiful",
       "url": "https://open.spotify.com/track/02OZQgVAKaV0HE52l1eF0Y"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
+        "name": "419.mp3",
+        "url": "https://open.spotify.com/album/7xNUWq5sStEei7o5iczCdZ"
+      },
+      "artists": [
+        {
+          "name": "dndSection",
+          "url": "https://open.spotify.com/artist/7mQzdxdxZFsbWLMP3lcZtS"
+        }
+      ],
+      "duration_ms": 176711,
+      "name": "Mo\u00ebt",
+      "url": "https://open.spotify.com/track/0Y4r9ZSrcImr6HcLAGY51R"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1287,22 +1303,6 @@
       "duration_ms": 172303,
       "name": "Relations (feat. Braye)",
       "url": "https://open.spotify.com/track/017OPL77HUwYyPONagEQ2E"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "419.mp3",
-        "url": "https://open.spotify.com/album/7xNUWq5sStEei7o5iczCdZ"
-      },
-      "artists": [
-        {
-          "name": "dndSection",
-          "url": "https://open.spotify.com/artist/7mQzdxdxZFsbWLMP3lcZtS"
-        }
-      ],
-      "duration_ms": 176711,
-      "name": "Mo\u00ebt",
-      "url": "https://open.spotify.com/track/0Y4r9ZSrcImr6HcLAGY51R"
     },
     {
       "added_at": "2026-12-11 00:01:36",
@@ -1455,6 +1455,30 @@
     {
       "added_at": "2026-12-11 00:01:36",
       "album": {
+        "name": "CHECK AM",
+        "url": "https://open.spotify.com/album/5wKWzih2rHgBJnqEBXVKkW"
+      },
+      "artists": [
+        {
+          "name": "Underdawgbuju",
+          "url": "https://open.spotify.com/artist/7AnhbFWPi3VF898FmfBrNu"
+        },
+        {
+          "name": "ARTSALGHUL",
+          "url": "https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf"
+        },
+        {
+          "name": "CantStopFiends",
+          "url": "https://open.spotify.com/artist/5VDuna2LcvzremnKJzU45r"
+        }
+      ],
+      "duration_ms": 175921,
+      "name": "CHECK AM",
+      "url": "https://open.spotify.com/track/6BUtPd1sLRb50AmsCgIpX1"
+    },
+    {
+      "added_at": "2026-12-11 00:01:36",
+      "album": {
         "name": "Don't",
         "url": "https://open.spotify.com/album/1bZ8GFyb6spnlgsrNQBG9i"
       },
@@ -1507,22 +1531,6 @@
       "duration_ms": 194307,
       "name": "Out The Mud",
       "url": "https://open.spotify.com/track/0ew3fsc3ljIZlb46OeTKJs"
-    },
-    {
-      "added_at": "2026-12-11 00:01:36",
-      "album": {
-        "name": "FRIENDS",
-        "url": "https://open.spotify.com/album/3y1nLsqq6RbF22AaJPzJdS"
-      },
-      "artists": [
-        {
-          "name": "Bolu Ajibade",
-          "url": "https://open.spotify.com/artist/44HFYth2ExH9jiZrlLjxTg"
-        }
-      ],
-      "duration_ms": 158537,
-      "name": "ROCK & SLIDE",
-      "url": "https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc"
     }
   ],
   "unique_name": "Alt\u00e9 Cruise",

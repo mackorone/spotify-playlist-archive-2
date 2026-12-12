@@ -1,13 +1,121 @@
 {
   "description": "Every week badass heavy-music artists drop badass new cuts, and every week we&#x27;ll add those tracks to this evolving list for your headbanging pleasure.",
-  "num_followers": 9214,
+  "num_followers": 9218,
   "original_name": "Best New Songs Right Now",
   "owner": {
     "name": "revolvermagazine",
     "url": "https://open.spotify.com/user/revolvermagazine"
   },
-  "snapshot_id": "AAARmHHA87Dr63yyLauqv69ExNoXfB1i",
+  "snapshot_id": "AAARpq09ovg7PHjzSh/uBm+88dJ/f7s7",
   "tracks": [
+    {
+      "added_at": "2026-12-11 19:47:12",
+      "album": {
+        "name": "Lethal Dose",
+        "url": "https://open.spotify.com/album/2L7vb3OfkmIl9dK1DWLLJC"
+      },
+      "artists": [
+        {
+          "name": "The Word Alive",
+          "url": "https://open.spotify.com/artist/1CF8aEN939swnuIZGFI7Hk"
+        }
+      ],
+      "duration_ms": 201600,
+      "name": "Lethal Dose",
+      "url": "https://open.spotify.com/track/4jM8SbpPwHgUrSKCBdMdyO"
+    },
+    {
+      "added_at": "2026-12-11 19:47:27",
+      "album": {
+        "name": "Metamorphosis",
+        "url": "https://open.spotify.com/album/4hFnBTYuyrZq6iMkDlNIAZ"
+      },
+      "artists": [
+        {
+          "name": "Cassyette",
+          "url": "https://open.spotify.com/artist/3X8VK5wNpLQCVEo4sWBH2A"
+        }
+      ],
+      "duration_ms": 224373,
+      "name": "Metamorphosis",
+      "url": "https://open.spotify.com/track/6zfHe1LOvawYgPB4r1Laqe"
+    },
+    {
+      "added_at": "2026-12-11 19:46:48",
+      "album": {
+        "name": "PROTOTYPE",
+        "url": "https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz"
+      },
+      "artists": [
+        {
+          "name": "Bring Me The Horizon",
+          "url": "https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF"
+        },
+        {
+          "name": "Sega Bodega",
+          "url": "https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077"
+        },
+        {
+          "name": "Sonic 4 Soundtrack",
+          "url": "https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3"
+        }
+      ],
+      "duration_ms": 228888,
+      "name": "PROTOTYPE",
+      "url": "https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz"
+    },
+    {
+      "added_at": "2026-12-11 19:46:33",
+      "album": {
+        "name": "...The Affection Within",
+        "url": "https://open.spotify.com/album/0Litq1p9pduGAjThsL1QAI"
+      },
+      "artists": [
+        {
+          "name": "Closed Hands",
+          "url": "https://open.spotify.com/artist/5FpZbdLsyZC93MYuMhkQ73"
+        }
+      ],
+      "duration_ms": 82128,
+      "name": "Devil's Night",
+      "url": "https://open.spotify.com/track/5KFkeapwTxOCUD92P86GlS"
+    },
+    {
+      "added_at": "2026-12-11 19:47:42",
+      "album": {
+        "name": "Sandpaper (feat. Burnt by the Sun)",
+        "url": "https://open.spotify.com/album/7mnnULByneim1kmJ4BDXRp"
+      },
+      "artists": [
+        {
+          "name": "Justifications",
+          "url": "https://open.spotify.com/artist/5qWb0iwdFAc8pMIyHYx1T8"
+        },
+        {
+          "name": "Burnt By The Sun",
+          "url": "https://open.spotify.com/artist/51p40nZHjLIX6hL5xTDJU1"
+        }
+      ],
+      "duration_ms": 118066,
+      "name": "Sandpaper (feat. Burnt by the Sun)",
+      "url": "https://open.spotify.com/track/3cSfoRsm98u6Ksfah9nBJ4"
+    },
+    {
+      "added_at": "2026-12-11 19:48:08",
+      "album": {
+        "name": "See Me",
+        "url": "https://open.spotify.com/album/3p7bIVjNYOeNrAUTVpDUWf"
+      },
+      "artists": [
+        {
+          "name": "Scro",
+          "url": "https://open.spotify.com/artist/2TFI4R2CXBQ0RyfHhF7oQW"
+        }
+      ],
+      "duration_ms": 214668,
+      "name": "See Me",
+      "url": "https://open.spotify.com/track/5BQqaA4w2ezbnLv81pRhSU"
+    },
     {
       "added_at": "2026-12-04 18:52:30",
       "album": {

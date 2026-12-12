@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring J\. Cole, Wale, Larry June and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 399,764 likes - 50 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 399,926 likes - 50 songs - 2 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 38 | [Cant Feel Nun](https://open.spotify.com/track/1zMql8drP1FckKLGmYFX7X) | [Lil Twin](https://open.spotify.com/artist/0FCkJPfpzEx5T0GriSusOA) | [Cant Feel Nun](https://open.spotify.com/album/1umRrZKzkp32R3YmJOtU18) | 2:03 |
 | 39 | [Pain in My Eyes \(feat\. NoCap\)](https://open.spotify.com/track/2iEKt8qxLS6s09otIDUo6f) | [Bally Baby](https://open.spotify.com/artist/7I0vkHapi0O00Yd6BZcl2Z), [NoCap](https://open.spotify.com/artist/4PNHuWkk4ee6R8WEhFVPf5) | [The Last Sipper \(Deluxe\)](https://open.spotify.com/album/03Lzg9piBQXVQbQIUgePXG) | 2:58 |
 | 40 | [Don’t Give Up On Me](https://open.spotify.com/track/6nC8JPQG2ozGDTbGaICuR6) | [Seddy Hendrinx](https://open.spotify.com/artist/4TYOMrAFzxu8wO0yLIpOm4) | [Grinding and Grieving Deluxe](https://open.spotify.com/album/7tc7gNFibWO701CFpJplUR) | 2:25 |
-| 41 | [For The Night](https://open.spotify.com/track/65yPDXMp4y10h03H8oplkn) | [Compton Av](https://open.spotify.com/artist/4ifWa8uYjvbxB4ouf9XbW5) | [For The Night](https://open.spotify.com/album/3Exth3DFMOUUvlVrQoUdnE) | 2:22 |
+| 41 | [For The Night](https://open.spotify.com/track/65yPDXMp4y10h03H8oplkn) | [Compton Av](https://open.spotify.com/artist/4ifWa8uYjvbxB4ouf9XbW5), [MyGuyMars](https://open.spotify.com/artist/0oH03sDsnxkWo7jFl6nZQ6) | [For The Night](https://open.spotify.com/album/3Exth3DFMOUUvlVrQoUdnE) | 2:22 |
 | 42 | [Pull Up](https://open.spotify.com/track/6T1ZVMp1DAWEjgdUxeUhA6) | [Tr3yway6k](https://open.spotify.com/artist/00TAFGfXmqhVr8Ouu8psBF), [Lefty Gunplay](https://open.spotify.com/artist/1jiZvw42D4oquLl24x2VWV) | [Almost Home](https://open.spotify.com/album/1mWd09gdeCdPRRSczdNOxa) | 2:24 |
 | 43 | [G6](https://open.spotify.com/track/2rk4HjUEbKrxx1QMEebLN2) | [FCG Heem](https://open.spotify.com/artist/6GSZ8C4Dyu5VsGz16jAgPC) | [G6](https://open.spotify.com/album/6ZQlg45nOpjukR2snvR3XD) | 3:32 |
 | 44 | [Sacred Hand Gestures](https://open.spotify.com/track/7jyfpa7eDJd4uaK9h7Ncwz) | [Kembe X](https://open.spotify.com/artist/4uc4iep3LqgSj8qN4kp7qD) | [Sacred Hand Gestures](https://open.spotify.com/album/5Xs02l0hI4i4JjdqZ7T1nT) | 3:30 |

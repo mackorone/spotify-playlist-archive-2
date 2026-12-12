@@ -4,7 +4,7 @@
 
 > Alternative indie music etc\. Cover: Ethel Cain
 
-2,109 songs - 4 day 6 hr 20 min
+2,110 songs - 4 day 6 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1016,6 +1016,7 @@
 | [Kismet](https://open.spotify.com/track/24hPnL2Yr82INEk0YUWCJr) | [WHOKILLEDXIX](https://open.spotify.com/artist/0RSogp4qeGu0ZM71JRTay3) | [Kismet](https://open.spotify.com/album/516DgQVkrtnV5vmQ5SOxPu) | 2:51 | 2020-10-13\* | 2020-11-03 |
 | [Knifefish](https://open.spotify.com/track/1KiWQFbHX5VPg41EEErqXh) | [Oxis](https://open.spotify.com/artist/3b3mTvNu2TQcbJSKrvsOYb) | [Knifefish](https://open.spotify.com/album/00PbPT6noUQpRC9bWXXJu4) | 2:26 | 2026-05-15 | 2026-10-03 |
 | [kora](https://open.spotify.com/track/76sfncHLblimgAGJYEYLQn) | [The Sanctuary](https://open.spotify.com/artist/3c7DW1zmCGBdgHy8HllzV2) | [kora](https://open.spotify.com/album/5yfGKNCwibrh4GLVC5dLyc) | 4:42 | 2021-10-09 | 2021-10-16 |
+| [KRAZY AUDIO](https://open.spotify.com/track/6SNVWeOAQzgxdKR35bpLuG) | [Dyltwosix](https://open.spotify.com/artist/00J6Tan9XAjt4RDwcWUqmj) | [KRAZY AUDIO](https://open.spotify.com/album/1GZ77sNvSytJg39nRCad17) | 2:47 | 2026-12-11 |  |
 | [Krunk](https://open.spotify.com/track/4JC2H3j5NOkpiOXTgMVsx7) | [Sad Night Dynamite](https://open.spotify.com/artist/6ydvoGN30eRfE78bjTANF7) | [Sad Night Dynamite](https://open.spotify.com/album/2a7NyNVcy7eJSeUzzOOF4x) | 3:07 | 2021-02-27 | 2024-06-01 |
 | [KRYPTONITE](https://open.spotify.com/track/3mLDq0hbHkafZoy4GvF7EG) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [HARDSTONE PSYCHO](https://open.spotify.com/album/0Kzb3u6kMnOJOZXYFSk33F) | 3:02 | 2024-07-02 | 2024-10-05 |
 | [lake city quiet pills](https://open.spotify.com/track/4fal8qAulk5kh5LQuyevmy) | [dear lain](https://open.spotify.com/artist/7DSKxPZeX1vJCBGXUNPFSo) | [lake city quiet pills](https://open.spotify.com/album/7rKnGY6eAgFcBHB9HCf8gr) | 2:56 | 2026-07-31 | 2026-09-26 |

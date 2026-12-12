@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 
 > Music from “A3!”, Japan’s top anime style mobile games.©Liber Entertainment Inc\. All Rights Reserved.
 
-[Spotify](https://open.spotify.com/user/spotify) - 40,851 likes - 50 songs - 3 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 40,848 likes - 50 songs - 3 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,8 +39,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWTyxueI1JMs3.md) - [plain]
 | 29 | [UNMASK](https://open.spotify.com/track/0CxxlKX5LEiMCWAoeaWOmY) | [クリス\[月岡紬\(CV:田丸篤志\)\]](https://open.spotify.com/artist/0qlkTWpx1ivSasGIPeEsD5), [ファントム\[ガイ\(CV:日野聡\)\]](https://open.spotify.com/artist/48WdEWBpzmX5LEMulJobvm) | [A3! VIVID WINTER EP](https://open.spotify.com/album/5kbcl1xM717EyFyXNiFhb5) | 5:02 |
 | 30 | [嘘つきは魔法のはじまり](https://open.spotify.com/track/7Lhy1ymBdiPwAquSf6pn05) | [オズワルド \[卯木千景 \(CV: 羽多野渉\)\]](https://open.spotify.com/artist/5OX5gf7ZcZ4jZUMaNO9bCI), [リック\[佐久間咲也 \(CV: 酒井広大\)\]](https://open.spotify.com/artist/37PJ0FdW8NE0Muyx8zY1Cp) | [A3! VIVID SPRING EP](https://open.spotify.com/album/4c25HmOFJqSRpmD9sBbKJC) | 3:56 |
 | 31 | [Living The Dream](https://open.spotify.com/track/7v0vmIUV1PLRpFQqHicMag) | [七尾太一\(CV:濱健人\)](https://open.spotify.com/artist/6rjV7hrqfg15EH17MGttU1) | [A3! Blooming AUTUMN EP](https://open.spotify.com/album/65f9bBqVmfy9fIfJUffUsb) | 4:47 |
-| 32 | [SEEDS](https://open.spotify.com/track/6vrucKEjf6fvdJIZ5b8u13) | [卯木千景\(CV:羽多野渉\)](https://open.spotify.com/artist/2q1iYBonWHVaAKjA7RgzYO) | [A3! SUNNY SPRING EP](https://open.spotify.com/album/7MSradvQRYj5JgmZ78h96e) | 4:14 |
-| 33 | [Act! Addict! Actors!](https://open.spotify.com/track/71bCzyoEyJYw2A7qN1FBk7) | [A3ders!](https://open.spotify.com/artist/4mAab1tXVGXGgmqt4Sbbkv) | [Act! Addict! Actors!](https://open.spotify.com/album/1FsYzmUDEFHOmAoymlGDZK) | 3:44 |
+| 32 | [Act! Addict! Actors!](https://open.spotify.com/track/71bCzyoEyJYw2A7qN1FBk7) | [A3ders!](https://open.spotify.com/artist/4mAab1tXVGXGgmqt4Sbbkv) | [Act! Addict! Actors!](https://open.spotify.com/album/1FsYzmUDEFHOmAoymlGDZK) | 3:44 |
+| 33 | [SEEDS](https://open.spotify.com/track/6vrucKEjf6fvdJIZ5b8u13) | [卯木千景\(CV:羽多野渉\)](https://open.spotify.com/artist/2q1iYBonWHVaAKjA7RgzYO) | [A3! SUNNY SPRING EP](https://open.spotify.com/album/7MSradvQRYj5JgmZ78h96e) | 4:14 |
 | 34 | [一夜限りの相棒](https://open.spotify.com/track/7E8qHny0LQOQ37mxhlQzeU) | [ルチアーノ［摂津万里（ＣＶ：沢城千春）］](https://open.spotify.com/artist/5whda5r4G4TbH4Noy9OAQo), [Lansky \[Hyodo Juza \(CV: Shunsuke Takeuchi\)\]](https://open.spotify.com/artist/0eeldwSQXjHIxiIIlxnu3Q) | [A3! First AUTUMN EP](https://open.spotify.com/album/3Z9ByrJdBMKn4jQVMq7CEn) | 3:06 |
 | 35 | [蜃気楼は奇術の夜に](https://open.spotify.com/track/0yLz8shFdFLZJiqTQQGocf) | [碓氷真澄\(CV:白井悠介\)](https://open.spotify.com/artist/70038mflhvWOF3fhpXCFBf), [須玖キエル&宇曽ペテン](https://open.spotify.com/artist/51yM8t8QYurzscTXnLUd7b), [卯木千景\(CV:羽多野渉\)](https://open.spotify.com/artist/2q1iYBonWHVaAKjA7RgzYO) | [A3! EVER LASTING LP](https://open.spotify.com/album/6FM2TzRFLqEvgjEvxJ6BcA) | 4:21 |
 | 36 | [餓鬼扱い](https://open.spotify.com/track/3Z18XcDKq3etDT07IrK1bm) | [泉田莇\(CV:小西成弥\)](https://open.spotify.com/artist/6vs80AhrELN6M47kwfpfCA) | [A3! VIVID AUTUMN EP](https://open.spotify.com/album/6hPBFHntGggl2QHVGDX3CS) | 4:17 |

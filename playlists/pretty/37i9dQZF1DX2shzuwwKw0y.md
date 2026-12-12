@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 
 > Del rancho a la ciudad, las historias que pocos se atreven a contar\. Cover: Codiciado, Christian Ortega, Clemente y su Elexion Privada
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,418,826 likes - 80 songs - 3 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,418,668 likes - 80 songs - 3 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2shzuwwKw0y.md) - [plain]
 | 4 | [23 De Diciembre](https://open.spotify.com/track/4Q6fnjIIluhBsuNidfJt1c) | [Grupo Maximo Grado](https://open.spotify.com/artist/0ssx5sZQzc1nZZF2Ks8qXZ) | [La Linea Del Tiempo \(Capitulo 1\)](https://open.spotify.com/album/21ftqsXTkOiw69cWiDouei) | 2:47 |
 | 5 | [Me Gusto Vivir La Vida](https://open.spotify.com/track/2belCyWNI01poSMRgRKfLM) | [Raúl Beltran](https://open.spotify.com/artist/1XrNDYzPQVM08PdMRn1mvP) | [Me Gusto Vivir La Vida](https://open.spotify.com/album/4fVV0Tq3p0RTp05Wx9uVE9) | 3:44 |
 | 6 | [5.0](https://open.spotify.com/track/0BejUNH4ngpniDIkwZTAzi) | [LOS DOS DE TAMAULIPAS](https://open.spotify.com/artist/77Zc5MMUIMJriEDAcaDspi) | [No Fue Suerte](https://open.spotify.com/album/2Xz564ZzP6YLcPBwQT6UPV) | 2:23 |
-| 7 | [YTLS](https://open.spotify.com/track/2OWgX4eVU974q9v27OyLko) | [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8), [Oswaldo\_NR](https://open.spotify.com/artist/1n3pTG4kkZiuepmOINVStx) | [YTLS](https://open.spotify.com/album/5f3kKubjMnGZpKeauRY05r) | 2:50 |
+| 7 | [Ya Te La Sabes \(YTLS\)](https://open.spotify.com/track/2OWgX4eVU974q9v27OyLko) | [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8), [Oswaldo\_NR](https://open.spotify.com/artist/1n3pTG4kkZiuepmOINVStx) | [Ya Te La Sabes \(YTLS\)](https://open.spotify.com/album/5f3kKubjMnGZpKeauRY05r) | 2:50 |
 | 8 | [FINO](https://open.spotify.com/track/3PDVzZPWNkBa0G7xwY0yHJ) | [Tombochio](https://open.spotify.com/artist/76yamFWr2gZGn03EaAbX2r) | [333](https://open.spotify.com/album/4zO49p8mVxsEMfcgsG5Y4F) | 2:21 |
 | 9 | [Cuando Yo Me Muera](https://open.spotify.com/track/75MQzeH9gyqCtuOAORQCBe) | [Grupo Firme](https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS), [El Esparza](https://open.spotify.com/artist/4RT0MnB1whwGBJ3N8oEntX) | [Cuando Yo Me Muera](https://open.spotify.com/album/5YEDDnQxM5ebCTsRotIcoy) | 3:09 |
 | 10 | [Oveja Negra](https://open.spotify.com/track/7LcDqOSX8tVQSAbDAdFUuk) | [Los Dos Carnales](https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3), [Luis R Conriquez](https://open.spotify.com/artist/0pePYDrJGk8gqMRbXrLJC8) | [Oveja Negra](https://open.spotify.com/album/1v4zFBshC4YmJv1snxbxWC) | 2:23 |

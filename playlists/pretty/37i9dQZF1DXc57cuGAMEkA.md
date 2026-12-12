@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXc57cuGAMEkA.md) - [plain]
 
 > 洋楽を中心に今週の新曲をチェック。Justice, Post Malone, The Chainsmokers, Bebe Rexha and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 176,860 likes - 54 songs - 3 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,863 likes - 54 songs - 3 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/02JPiLgY2Qs2BsbJP0BVj4) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Grand Theft Auto VI: Original Score](https://open.spotify.com/album/3G4n0KMaVN3qVpUpk5Ln9B) | 4:18 |
 | 2 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |
 | 3 | [PROTOTYPE](https://open.spotify.com/track/3jvl1QxW1wgdoq1uBW5Nfz) | [Bring Me The Horizon](https://open.spotify.com/artist/1Ffb6ejR6Fe5IamqA5oRUF), [Sega Bodega](https://open.spotify.com/artist/1ZvF4Sgnre3Rk2CpiNy077), [Sonic 4 Soundtrack](https://open.spotify.com/artist/6RsA7hgs2ulLtQPT9z1IK3) | [PROTOTYPE](https://open.spotify.com/album/4IWP0fSi3a1J3SmkDaaqFz) | 3:48 |
-| 4 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 4 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 5 | [The New World](https://open.spotify.com/track/3eEDPsTapj1klKLhuqnu0x) | [Lilas](https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z) | [The New World](https://open.spotify.com/album/3CXHZsneoKDo86fnQ9BZ66) | 6:52 |
 | 6 | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef) | 3:19 |
 | 7 | [Fly Away Pt\. 2 \(feat\. Summer Walker\)](https://open.spotify.com/track/7BYpEYzHwKHIrQgzZYhMB6) | [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE), [Summer Walker](https://open.spotify.com/artist/57LYzLEk2LcFghVwuWbcuS) | [Fly Away Pt\. 2 \(feat\. Summer Walker\)](https://open.spotify.com/album/0vjCjrezbR6MCymfzcs2pY) | 3:43 |

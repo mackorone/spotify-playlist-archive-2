@@ -4,7 +4,7 @@
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Dani Gambino
 
-915 songs - 1 day 18 hr 8 min
+915 songs - 1 day 18 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@
 | [5 AM](https://open.spotify.com/track/1JGntUi9e8Oe2N5lBdXYGU) | [Saske](https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p) | [5 AM](https://open.spotify.com/album/18LPhQUpQbp4QkoX27LyfZ) | 3:15 | 2025-05-08 | 2025-09-26 |
 | [5 AM IN VANCOUVER](https://open.spotify.com/track/3VwyRL8A1CkxCLWtWalb60) | [SNIK](https://open.spotify.com/artist/6wN4QyhoM6fN49kEB25rnl) | [VERY RARE](https://open.spotify.com/album/5DOZblhavobX4qd3Q7ollG) | 2:32 | 2025-02-06 | 2025-05-02 |
 | [50 CENT](https://open.spotify.com/track/27f62QDRVencjisrZxarp9) | [SKEZ](https://open.spotify.com/artist/5ILWyExKu5I8poAuLyEvNH), [CHEKKIS](https://open.spotify.com/artist/43eXh1mPvuHJJg8xRELhYO), [Stanley](https://open.spotify.com/artist/4bIKDIUQmRdbScZXFtAk75) | [50 CENT](https://open.spotify.com/album/0urfxc46odu6zD7UvZlHyI) | 2:21 | 2026-02-05 | 2026-05-01 |
-| [504](https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN), [Yanek](https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5) | [504](https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD) | 2:53 | 2026-12-10 |  |
+| [504](https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN), [Yanek](https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5) | [504](https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD) | 3:18 | 2026-12-10 |  |
 | [5G](https://open.spotify.com/track/1zFopnWXPb0lWocBU5eSnw) | [DIFF](https://open.spotify.com/artist/4rtNK25TiSGNcibilGWcQK) | [5G](https://open.spotify.com/album/5PRrzJZQTL2KeYgLEvBruP) | 3:29 | 2025-04-17 | 2025-11-07 |
 | [747](https://open.spotify.com/track/3z6pVCrBVu2ZeGHiSZ2oUi) | [iLLEOo](https://open.spotify.com/artist/1SZwJYkX5jEm8xqZXSGXjj), [WhiteShadow](https://open.spotify.com/artist/0lNfBIsR4PHDhcqyNd2PXw), [BretBeats](https://open.spotify.com/artist/081tiewtqFki2X2zWMzQGR), [Levianth](https://open.spotify.com/artist/1kTBGIBgFuqaxbdeXX3L6H), [Fleet](https://open.spotify.com/artist/2R0zf6rRaaj7je9PdEJr5Z) | [747](https://open.spotify.com/album/1615XuqGbVnR38cxNTuz7i) | 2:29 | 2024-11-28 | 2024-12-13 |
 | [80s](https://open.spotify.com/track/2YfUDAeK634hrKfhEzbZxo) | [HGEMONA$](https://open.spotify.com/artist/1POlf5v8Q8ciCcWlAcxnEm), [Alecc](https://open.spotify.com/artist/0vpzE9GXq41Yg1ixJUrwOG), [Mike G](https://open.spotify.com/artist/7zYmrye7LvmpMkfHWrENu9) | [80s](https://open.spotify.com/album/0P2nXpqHmhxMsMOsRNwodG) | 2:49 | 2026-08-06 | 2026-10-23 |

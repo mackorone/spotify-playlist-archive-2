@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9YuquEmVMFY.md) - [plain]
 
 > Dec 12th \(Sat\) @  musinsa garage, Seoul
 
-[Spotify](https://open.spotify.com/user/spotify) - 45,747 likes - 21 songs - 1 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 45,726 likes - 21 songs - 1 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

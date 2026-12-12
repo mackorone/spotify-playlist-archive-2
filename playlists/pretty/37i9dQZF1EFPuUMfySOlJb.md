@@ -20,8 +20,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFPuUMfySOlJb.md) - [plain]
 | 10 | [Back To Texas](https://open.spotify.com/track/4fe6BhZYJJw7XRZk6muwzm) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60) | [F\-1 Trillion: Long Bed](https://open.spotify.com/album/4f2G7uAWqzpOPwEfCDV87A) | 2:47 |
 | 11 | [Ride \(feat\. Young Thug\)](https://open.spotify.com/track/2H5bVnyhhffT7pKFvY04TB) | [Mariah the Scientist](https://open.spotify.com/artist/7HO5fOXE4gh3lzZn64tX2E), [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn) | [To Be Eaten Alive](https://open.spotify.com/album/4rZuZBtErG2Bc34ThHpJHk) | 3:00 |
 | 12 | [No Rest](https://open.spotify.com/track/3wEtRQY0YnKT9pkMDkpTeG) | [Roddy Ricch](https://open.spotify.com/artist/757aE44tKEUQEqRuT6GnEB) | [Feed Tha Streets III](https://open.spotify.com/album/2ZiBfBw770CJC0f4SI1Tji) | 2:34 |
-| 13 | [Wanna Be Myself](https://open.spotify.com/track/38EMs44DpiWdDEk246yt8T) | [G\-Eazy](https://open.spotify.com/artist/02kJSzxNuaWGqwubyUba0Z) | [These Things Happen Too](https://open.spotify.com/album/4j7Y3vNhgBBRAujJl85UDk) | 4:36 |
-| 14 | [Temblar](https://open.spotify.com/track/5y9L1Aq7sZPcomBgEdPRqT) | [Cris MJ](https://open.spotify.com/artist/1Yj5Xey7kTwvZla8sqdsdE) | [Apocalipsis](https://open.spotify.com/album/47JohERDAJVAzmfCgOfG5w) | 2:51 |
+| 13 | [Temblar](https://open.spotify.com/track/5y9L1Aq7sZPcomBgEdPRqT) | [Cris MJ](https://open.spotify.com/artist/1Yj5Xey7kTwvZla8sqdsdE) | [Apocalipsis](https://open.spotify.com/album/47JohERDAJVAzmfCgOfG5w) | 2:51 |
+| 14 | [Wanna Be Myself](https://open.spotify.com/track/38EMs44DpiWdDEk246yt8T) | [G\-Eazy](https://open.spotify.com/artist/02kJSzxNuaWGqwubyUba0Z) | [These Things Happen Too](https://open.spotify.com/album/4j7Y3vNhgBBRAujJl85UDk) | 4:36 |
 | 15 | [Hate It or Love It](https://open.spotify.com/track/2Q0xgdf8ChGrd5fYyyZYDK) | [TOMORROW X TOGETHER](https://open.spotify.com/artist/0ghlgldX5Dd6720Q3qFyQB) | [PERFECT STORM \(SOOBIN Ver.\)](https://open.spotify.com/album/7xUMyAMHJmiMVMHhyO1CZv) | 2:45 |
 | 16 | [Justified](https://open.spotify.com/track/5oUjKkbMDkVUkQ4cirjHwF) | [Emotional Oranges](https://open.spotify.com/artist/12trz2INGglrKMzLmg0y2C) | [STILL EMO](https://open.spotify.com/album/3CDhdWD9GZB7Sj0QNnZ78y) | 2:45 |
 | 17 | [Fuck You Too](https://open.spotify.com/track/27h3yBSFjfgWE3W3DKOknf) | [Kodak Black](https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7) | [When I Was Dead](https://open.spotify.com/album/65SsQtOf5Cd25fanX62XRR) | 3:26 |
@@ -52,4 +52,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFPuUMfySOlJb.md) - [plain]
 | 42 | [FellInLoveWithAThug](https://open.spotify.com/track/1uVItMXV0MEM3h1XZSDQoH) | [Krimelife Ca$$](https://open.spotify.com/artist/0ZMIyR3pxywqRD66PVrhqj) | [Urban Legend](https://open.spotify.com/album/3dZFUb3lzP3U6sojUTYeme) | 1:53 |
 | 43 | [Running Out of Words](https://open.spotify.com/track/4JrgIIauZIucAVBJwz184N) | [CMTEN](https://open.spotify.com/artist/3ReVTyprRfKmKquryr9UeA) | [Mistakes, etc.](https://open.spotify.com/album/2nvkVRDJnlsy7kIvtoO7w5) | 2:37 |
 
-Snapshot ID: `AckAEgAAAADiM7KwpjWUGb2DTHZGai9Z`
+Snapshot ID: `AckF0AAAAABp5149jkfehMvGH/YqhSGy`

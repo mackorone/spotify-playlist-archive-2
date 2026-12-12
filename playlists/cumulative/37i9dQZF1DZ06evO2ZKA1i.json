@@ -412,10 +412,28 @@
       ],
       "date_added": "2022-09-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 613440,
       "name": "Child in Time - 1995 Remaster",
       "url": "https://open.spotify.com/track/573Z2Dty5epeNgKsgoDOlr"
+    },
+    {
+      "album": {
+        "name": "In Rock (2018 Remaster)",
+        "url": "https://open.spotify.com/album/3yWO0OWcsKQa46sqSgR3uj"
+      },
+      "artists": [
+        {
+          "name": "Deep Purple",
+          "url": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 617769,
+      "name": "Child in Time - 2018 Remaster",
+      "url": "https://open.spotify.com/track/1shQu8Wqk50TnHek8LEOKk"
     },
     {
       "album": {

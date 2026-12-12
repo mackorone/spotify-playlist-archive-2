@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sUtJC5lRfJ.md) - [plain]
 
 > Tập hợp các MV đỉnh nóc kịch trần\. Đăng ký Premium để xem\. Ảnh bìa: Osad, Hà An Huy
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,761 likes - 31 songs - 1 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 9,765 likes - 31 songs - 1 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,4 +40,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7sUtJC5lRfJ.md) - [plain]
 | 30 | [Xa Xôi \(feat\. Obito\)](https://open.spotify.com/track/3SJBCyImil9sNCH8lcCnqO) | [RPT MCK](https://open.spotify.com/artist/1zSv9qZANOWB4HRE8sxeTL), [Obito](https://open.spotify.com/artist/0ZbgKh0FgPYeFP38nVaEGp) | [HVL](https://open.spotify.com/album/36e3pjcLAYabHjXlaSmWOe) | 3:37 |
 | 31 | [ĐÊM](https://open.spotify.com/track/193Nh6cXEZHQehqZ5yFHli) | [16 Typh](https://open.spotify.com/artist/5U1dINFKjJlYNOSdMrHlRh), [16 BRT](https://open.spotify.com/artist/4jIoCS5bJr2TQ2SIbSPnwR), [16 Rehtona](https://open.spotify.com/artist/6yZuJmKsA5bGl5z1UKsnyq) | [ĐÊM](https://open.spotify.com/album/4VR8fO5Ct0H5WZUUko53DL) | 3:38 |
 
-Snapshot ID: `AAAAAMEFTjCD9/qSxuDz0AGAGWMVQRmV`
+Snapshot ID: `AAAAAMyt4upOpqYp9x2pjr1puOfHF+3c`

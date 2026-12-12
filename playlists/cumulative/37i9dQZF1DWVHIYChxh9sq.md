@@ -4,7 +4,7 @@
 
 > Música en vivo de tus artistas favoritos de la Música Mexicana\. Portada: Codciado
 
-649 songs - 1 day 12 hr 30 min
+650 songs - 1 day 12 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@
 | [Buscando Al Cholo \(En Vivo\)](https://open.spotify.com/track/5VDC9Ym7gY8dgmRWintiFK) | [Panchito Arredondo](https://open.spotify.com/artist/1enyvmNKgt4BIIkVnt9FAV) | [Buscando Al Cholo \(En Vivo\)](https://open.spotify.com/album/1NcG9qZxLOYnf9zc9OAw4V) | 3:22 | 2022-12-08 | 2023-05-26 |
 | [Bélico X Siempre \- En Vivo](https://open.spotify.com/track/67V38GVtNuQcuq7lcevAjh) | [Régulo Caro](https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W) | [Bélico X Siempre \(En Vivo\)](https://open.spotify.com/album/6PvM8qWEQNvh7hcyVMkxOV) | 3:01 | 2022-12-08 | 2023-05-26 |
 | [Cabrón y Vago \- En Vivo](https://open.spotify.com/track/4Baf5WbZIHnItDgprvfX6G) | [Los Dos Carnales](https://open.spotify.com/artist/25UNJbwGZSQKvz5cPLWlv3) | [Recordando los Inicios \(En Vivo\)](https://open.spotify.com/album/1h5zAN0B3z5IUnaXFg6H6B) | 2:21 | 2022-12-08 | 2024-05-12 |
-| [Caminos Diferentes \- En Vivo](https://open.spotify.com/track/2skaUI9UgIiYM7LecO1IGh) | [Edgardo Nuñez](https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv) | [Puros Exitos Con Banda \(En Vivo\)](https://open.spotify.com/album/75rw7dmVjcLhBBYysPNon3) | 3:04 | 2024-12-13 |  |
+| [Caminos Diferentes \- En Vivo](https://open.spotify.com/track/2skaUI9UgIiYM7LecO1IGh) | [Edgardo Nuñez](https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv) | [Puros Exitos Con Banda \(En Vivo\)](https://open.spotify.com/album/75rw7dmVjcLhBBYysPNon3) | 3:04 | 2024-12-13 | 2026-12-12 |
 | [Cara de Bala \(En Vivo\)](https://open.spotify.com/track/1Tm3LXsJK7V9BV9mhtCJYD) | [Aldo Trujillo](https://open.spotify.com/artist/0l6WgSoqo4UqeuXFKnTQRu), [Zap Garcia](https://open.spotify.com/artist/1H1ADeCEi7Lu2OVorvGshg) | [Cara de Bala \(En Vivo\)](https://open.spotify.com/album/7MvjnbGjvMeMDOrG3lvARK) | 2:31 | 2022-12-08 | 2023-03-21 |
 | [Cariño Prohibido \(En Vivo\)](https://open.spotify.com/track/4walRkR7DUEnrTm0tekIF1) | [Julián Mercado](https://open.spotify.com/artist/4NEQrC4AlByMUOmOp9H5hZ), [Régulo Caro](https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W) | [Amanecida en Caborca Sonora, Vol\. 2 \(En Vivo\)](https://open.spotify.com/album/6V8nu6XClbgJHp7XVZshiQ) | 3:28 | 2022-05-12 | 2022-12-09 |
 | [Celos Del Viento \(En vivo\)](https://open.spotify.com/track/0tg8RppkhrRC972fm380kd) | [Grupo Arriesgado](https://open.spotify.com/artist/5NUPPRjsbXHNyVDrUESYeh) | [Pistiando Con Mi Tata, Vol\. 1 \(En Vivo\)](https://open.spotify.com/album/05uudYnuSJPNR6tFefx699) | 2:47 | 2023-06-16 | 2024-04-19 |
@@ -241,6 +241,7 @@
 | [El Michoacano](https://open.spotify.com/track/6BET8Ed8Y0gkZiifbGp7Zq) | [LEGADO 7](https://open.spotify.com/artist/7yCGrS6Xh3UngvY6Ad5sMJ) | [En Vivo Con Tololoche](https://open.spotify.com/album/0v89e4NRb1lFopHHsRq28E) | 2:29 | 2022-05-12 | 2022-12-09 |
 | [El Muchacho Alegre \(En Vivo\)](https://open.spotify.com/track/5Be3wsPCaICO4AVggp9ZuM) | [Larry Hernández](https://open.spotify.com/artist/6djNDzSg08mnh2Ayoh6Ovn), [Roberto Tapia](https://open.spotify.com/artist/1TZXFnFYNzRTDrNFoH8YC0) | [El Muchacho Alegre \(En Vivo\)](https://open.spotify.com/album/3sbKyXJmvGxhzyVyXJOZUl) | 3:03 | 2025-04-25 | 2025-07-05 |
 | [El Muletas \(En Vivo\)](https://open.spotify.com/track/24S2rcxfPv2hWwILSBMF3x) | [Gerardo Ortiz](https://open.spotify.com/artist/4J13m9IZh03PEhoxAxRhXO) | [Morir y Existir En Vivo](https://open.spotify.com/album/3fFAsEBYDHC89w3Unkk9fY) | 2:49 | 2022-05-12 | 2022-12-09 |
+| [El Noble](https://open.spotify.com/track/2SShVRoLgbBqwGbicRHSjH) | [Equipo HC](https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ) | [El Noble](https://open.spotify.com/album/1FiRl9L3jSym6tCYVtEeIG) | 2:53 | 2026-12-12 |  |
 | [El Paciente \- En Vivo](https://open.spotify.com/track/3mjojHhX1GWB26RWmd2Ut2) | [Janeth Valenzuela](https://open.spotify.com/artist/4fqTtvwo9kLosNr5VPnx1G) | [El Paciente \(En Vivo\)](https://open.spotify.com/album/13iDyP4NPWpzcV7quQyRFr) | 3:23 | 2024-09-20 | 2024-10-26 |
 | [El Palomito \(En Vivo\)](https://open.spotify.com/track/1Af02DivhzvxhkyK3hdGvU) | [Los Cadetes De Linares](https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G) | [En Vivo Desde Houston, TX](https://open.spotify.com/album/4Kh06pmo3CFk34J9cVrUHn) | 3:13 | 2022-05-12 | 2022-07-29 |
 | [El Palomito \(En Vivo\)](https://open.spotify.com/track/5IJZmZJM5eDYq8WE5k0y4a) | [Los Cadetes De Linares](https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G) | [En Vivo Desde Houston, TX.](https://open.spotify.com/album/1ulRu52GgAicCvPEWlBoh8) | 3:13 | 2022-05-12 | 2022-12-09 |

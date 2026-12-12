@@ -4,7 +4,7 @@
 
 > The new wave of alternative, genre\-bending and creative afro fusion music: Zaylevelten
 
-1,221 songs - 2 day 10 hr 13 min
+1,222 songs - 2 day 10 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -213,6 +213,7 @@
 | [CHASE](https://open.spotify.com/track/7zA485o80rElK5sOGJXHKv) | [Igwe Aka](https://open.spotify.com/artist/00dT0myy0kbq152QWIzRPI), [ARTSALGHUL](https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf) | [CHASE](https://open.spotify.com/album/1cg0O9A1WBH5AtojamA5r0) | 2:19 | 2026-07-24 | 2026-12-11 |
 | [Chasing Calm](https://open.spotify.com/track/6pqqNSy7lLntkb66q4ZZ6b) | [BasicCity](https://open.spotify.com/artist/6sBa5SlBIv8SOvupaE3gBY), [Rita Wangui](https://open.spotify.com/artist/5cuAJxgVSsEtfaE5HozJ3C), [M\. Rumbi](https://open.spotify.com/artist/6ToQowXRJ5GkBPHDECCEoP) | [Chasing Calm](https://open.spotify.com/album/0GGEcDp9FSwWebvpaPpj5X) | 2:04 | 2026-07-03 | 2026-07-10 |
 | [Chasing Wind](https://open.spotify.com/track/4uIr0EKmbKiBBuTdEaO6mM) | [Tim Lyre](https://open.spotify.com/artist/4iYJ88IcQS4GFqLqWGE5yx) | [Chasing Wind](https://open.spotify.com/album/1jqwJofD3wFz2drsplzRwY) | 3:38 | 2023-06-22 | 2023-08-18 |
+| [CHECK AM](https://open.spotify.com/track/6BUtPd1sLRb50AmsCgIpX1) | [Underdawgbuju](https://open.spotify.com/artist/7AnhbFWPi3VF898FmfBrNu), [ARTSALGHUL](https://open.spotify.com/artist/3hXlGRJuBMCg9xJ41BSWkf), [CantStopFiends](https://open.spotify.com/artist/5VDuna2LcvzremnKJzU45r) | [CHECK AM](https://open.spotify.com/album/5wKWzih2rHgBJnqEBXVKkW) | 2:55 | 2026-12-11 |  |
 | [Check It](https://open.spotify.com/track/7yxDY4iSzYHdTY926xhEGs) | [Most Likely](https://open.spotify.com/artist/22vFHWWAkCnZHkyvzaVqZt), [Rigo Kamp](https://open.spotify.com/artist/0n0e9TWjXHyTN3G1zU6Y6i) | [Check It](https://open.spotify.com/album/2kUbBBPDfAzMMpAFIeL9eK) | 2:14 | 2025-07-11 | 2025-09-19 |
 | [CHERRY SWEET](https://open.spotify.com/track/1B3h5EIwLDMtubHLu3edCM) | [MAUIMØON](https://open.spotify.com/artist/6YrLXeCHt4gjrGx6cLCd4b), [La Soülchyld](https://open.spotify.com/artist/22kR1CajfNQ3ZmPcjKATyV) | [CHERRY SWEET](https://open.spotify.com/album/1iu9wqIVEQ2cm20mO6DmvG) | 2:10 | 2022-07-28 | 2023-06-17 |
 | [Chigal](https://open.spotify.com/track/4EVzgtfcg5kMEnKEpDv2bL) | [Sinachi](https://open.spotify.com/artist/3Oo9PudiVUZjuCdJBBn4si) | [Chigal](https://open.spotify.com/album/48unx5t6zGTXFtMDhElQIK) | 2:06 | 2022-03-17 | 2022-11-19 |
@@ -910,7 +911,7 @@
 | [RING RING \(feat\. Tay Iwar\)](https://open.spotify.com/track/1DqkGssR98fA9ms2ut4dj5) | [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W), [Tay Iwar](https://open.spotify.com/artist/0iqznAW9pzZ7KOjx8aCMWo) | [YOUNG PREACHER](https://open.spotify.com/album/4cz1acZPi8BkrfmIooqnlV) | 3:07 | 2022-10-28 | 2022-11-15 |
 | [Rising](https://open.spotify.com/track/0RjIsyAX2Cjrhs22Dpfxyn) | [David Docade](https://open.spotify.com/artist/0lFRX34C3tyfJ1XtR1p6MF) | [Rising](https://open.spotify.com/album/7ilXy7MALlKATu0LlvrKQq) | 3:15 | 2024-03-15 | 2024-08-09 |
 | [Roar](https://open.spotify.com/track/3yCzatvMjefyYlpfNu1gwJ) | [1904](https://open.spotify.com/artist/50O4Rc9EuRo5XHYsCrA2BM), [Saqi NFG](https://open.spotify.com/artist/2ZuybLhxJk89IgAGhjCb5n) | [1904](https://open.spotify.com/album/2nBzG6AcdwRMheFoDg0cfu) | 2:25 | 2025-04-11 | 2025-04-18 |
-| [ROCK & SLIDE](https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc) | [Bolu Ajibade](https://open.spotify.com/artist/44HFYth2ExH9jiZrlLjxTg) | [FRIENDS](https://open.spotify.com/album/3y1nLsqq6RbF22AaJPzJdS) | 2:38 | 2025-11-14 |  |
+| [ROCK & SLIDE](https://open.spotify.com/track/1MiinqNShZaTkB2QA1Budc) | [Bolu Ajibade](https://open.spotify.com/artist/44HFYth2ExH9jiZrlLjxTg) | [FRIENDS](https://open.spotify.com/album/3y1nLsqq6RbF22AaJPzJdS) | 2:38 | 2025-11-14 | 2026-12-12 |
 | [Rock Steady](https://open.spotify.com/track/2ntw401pdhJCTDKRBAT2ZP) | [Tay Iwar](https://open.spotify.com/artist/0iqznAW9pzZ7KOjx8aCMWo), [Le Mav](https://open.spotify.com/artist/59MU62wyOLf8FlV7l8fewL), [GOLD](https://open.spotify.com/artist/3G7vnr4LuKUuDU3hgIZSMM) | [GOLD II](https://open.spotify.com/album/7gLdGJsMu7LdkvLrzRfBXn) | 3:11 | 2024-07-12 | 2025-04-11 |
 | [ROCKSTAR/RANGE ROVER](https://open.spotify.com/track/3TETMQQq4YICpp0pKzwrFa) | [scottyolorin](https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx) | [ROCKSTAR/RANGE ROVER](https://open.spotify.com/album/1MLN8g8GoaLGy3jWXMypcc) | 2:10 | 2026-11-20 |  |
 | [Rocksteady](https://open.spotify.com/track/4kJXMh8UNRxQlEqWZR5VIz) | [Niambi](https://open.spotify.com/artist/18VjYL567PiS4rphPwzWA6) | [Rocksteady](https://open.spotify.com/album/1IP3pF4OpdVEeIeMbkSezV) | 2:36 | 2024-10-04 | 2025-05-30 |

@@ -4,7 +4,7 @@
 
 > Don Toliver's got that big energy.
 
-711 songs - 1 day 11 hr 37 min
+712 songs - 1 day 11 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -410,6 +410,7 @@
 | [Moodboard](https://open.spotify.com/track/6fpqzhSCpzGQthHJGA3j6u) | [Aliyah's Interlude](https://open.spotify.com/artist/7maQENQfaF8xDdEJp4i545) | [Moodboard](https://open.spotify.com/album/2e2Y4XowuTP4qR48PBvHZA) | 2:12 | 2024-09-06 | 2025-01-01 |
 | [Moon Rising \(10 Years\)](https://open.spotify.com/track/1Ss2yRnWazM2Vp7j4QZZ6c) | [Gayance](https://open.spotify.com/artist/6HkmFbqw9k63LmmlBlCQic), [Judith Little D](https://open.spotify.com/artist/5ndKESqmhnZNtrRnYeqHBz) | [Moon Rising \(10 Years\)](https://open.spotify.com/album/5A7UKjX9QT6yADRDVMFIOP) | 5:07 | 2023-08-18 | 2023-09-23 |
 | [Motion \(feat\. Chris Brown\)](https://open.spotify.com/track/3TV0uB4XI6vBoN7MjOhiAC) | [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq), [Chris Brown](https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z) | [Motion \(feat\. Chris Brown\)](https://open.spotify.com/album/7tpEGkrQn7roe8BPqSkt3u) | 2:27 | 2023-08-18 | 2024-01-27 |
+| [Motion \(with Jack Harlow\)](https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6) | [BNYX®](https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG), [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Motion \(with Jack Harlow\)](https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj) | 2:04 | 2026-12-12 |  |
 | [Motive](https://open.spotify.com/track/3IEPhX1Xk2XlLcLor1whVT) | [Tentendo](https://open.spotify.com/artist/3eUpxakSdjFZ5ROQKgfL2W), [mustbejohn](https://open.spotify.com/artist/5hgZ7PGI0EM2UfiWAIKdFc) | [Motive](https://open.spotify.com/album/3pzH6jllgnJ6viOtPqxbd4) | 2:49 | 2024-02-16 | 2024-05-11 |
 | [Motorola Money](https://open.spotify.com/track/5r9N2Z8MjZf1kWjH8azEai) | [tg.blk](https://open.spotify.com/artist/24ygMLBnr7isvmgvAx2Phm) | [Motorola Money](https://open.spotify.com/album/5mtguVYb0VQeR77Hix7bJG) | 1:50 | 2024-05-03 | 2024-07-13 |
 | [Move](https://open.spotify.com/track/5P85rZLsk1ZY43sOnE205Y) | [Noise Cans](https://open.spotify.com/artist/1ECKbPx4YhCU4SgKq8pfAc), [Busy Signal](https://open.spotify.com/artist/4RfTXjK9aiiIKDaKUHpL57) | [Move](https://open.spotify.com/album/06YqNmP8u9Y7LJe304CNO4) | 2:59 | 2024-03-29 | 2024-05-18 |
@@ -445,7 +446,7 @@
 | [Normally \(feat\. NSG\)](https://open.spotify.com/track/3xo3GCZI9Vz1GVDeIKWJhR) | [JAE5](https://open.spotify.com/artist/3NbqBIc16CNAe5nYSmHR3p), [NSG](https://open.spotify.com/artist/31Ua7zSTJxegjyd49ujbSA) | [Normally \(feat\. NSG\)](https://open.spotify.com/album/5ED2pTvFshAEdAru6rbhhs) | 2:44 | 2024-05-24 | 2024-07-06 |
 | [Not a Pretty Girl](https://open.spotify.com/track/7oL7jAZkNyolF1H15Fhlm1) | [Bb trickz](https://open.spotify.com/artist/5QS9NAK4AgJPTcRe472pZA) | [Not a Pretty Girl](https://open.spotify.com/album/1ccSKPr6kaNtnJkYPiwMRh) | 1:45 | 2025-03-28 | 2025-08-30 |
 | [Not what keeps you](https://open.spotify.com/track/45IFORnsYXubFScDDadOV6) | [jerry](https://open.spotify.com/artist/1AZJhKobUOUAawr0AEmGE4) | [Not what keeps you](https://open.spotify.com/album/7EyWpc5BdzW5Zq6B0OUDVN) | 2:01 | 2024-05-17 | 2024-07-06 |
-| [NY Bagel Cafe](https://open.spotify.com/track/00NG7m82m5oMZ9y7G3YBDM) | [TARiiiQ](https://open.spotify.com/artist/2ALwFi4e5UaTvVMddicA4g) | [Conditions of Love](https://open.spotify.com/album/6bYTMkzwMYb1Kniq3fhfv7) | 2:41 | 2026-10-23 |  |
+| [NY Bagel Cafe](https://open.spotify.com/track/00NG7m82m5oMZ9y7G3YBDM) | [TARiiiQ](https://open.spotify.com/artist/2ALwFi4e5UaTvVMddicA4g) | [Conditions of Love](https://open.spotify.com/album/6bYTMkzwMYb1Kniq3fhfv7) | 2:41 | 2026-10-23 | 2026-12-12 |
 | [O.C.S.](https://open.spotify.com/track/5uMcf1qrEm0LB9NcS8f5UQ) | [Durand Bernarr](https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW), [Charlie Vettuno](https://open.spotify.com/artist/6SjBIWfrxSzMxeQb0pu9k0) | [Charlie Vettuno Presents… Where in the World is Carmen Randiego?!](https://open.spotify.com/album/3BWOZptaipGp7qf5VCmSFS) | 3:33 | 2024-09-06 | 2025-01-01 |
 | [Off one](https://open.spotify.com/track/66hzYcnfcmb2eSO3DYPFJH) | [Two dots and a smile](https://open.spotify.com/artist/0UbodjjA2yRw1iFYbDgRIr), [Coucheron](https://open.spotify.com/artist/6ly2Z6h9dOerORbK1l2N8D) | [Off one](https://open.spotify.com/album/1fDEYNSudKPbRtajGHqfr9) | 3:19 | 2025-02-14 | 2025-08-30 |
 | [Off Top \(feat\. Leila Dey\)](https://open.spotify.com/track/4gDFGQYW7JKS3VGD9bUrFF) | [DJ Agile](https://open.spotify.com/artist/3ypWgymPzuSt8QT4Tg09Ed), [Leila Dey](https://open.spotify.com/artist/5Nyjyy5Wsv0advrO01KvUp) | [Off Top \(feat\. Leila Dey\)](https://open.spotify.com/album/2Ocu7Vh6vGaYbUgQwiVyax) | 2:48 | 2026-10-17 |  |

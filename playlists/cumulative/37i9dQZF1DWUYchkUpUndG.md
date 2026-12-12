@@ -4,7 +4,7 @@
 
 > Discover new christian and gospel music\. Cover: Jimmy D Psalmist
 
-9,792 songs - 31 day 3 hr 1 min
+9,793 songs - 31 day 3 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3011,6 +3011,7 @@
 | [Grateful](https://open.spotify.com/track/0RamNJ3yMsYouJLTFBCgX5) | [Pastor Courage](https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf) | [Grateful](https://open.spotify.com/album/5R7bp4VDiSkXWd7BfW1BiW) | 4:13 | 2024-07-05 | 2024-07-19 |
 | [GRATEFUL](https://open.spotify.com/track/2p809l9DcNtnaG8kuqiuui) | [Rhatti](https://open.spotify.com/artist/6wPLbuIZFKsOiD8LOIXRbZ) | [GRATEFUL](https://open.spotify.com/album/14TTAz2D9o089dD7z184yB) | 2:41 | 2026-05-29 | 2026-06-12 |
 | [Grateful](https://open.spotify.com/track/7IGCwf8COqsDoZsD8Lz5NT) | [Romeo ThaGreatwhite](https://open.spotify.com/artist/0BREQB4X1tJY2UXIndTzew), [Prifix](https://open.spotify.com/artist/1p9ME7SCoyUhTchumQvPNm) | [Grateful](https://open.spotify.com/album/6DMGM2y7j46To04if4jIam) | 5:04 | 2023-06-16 | 2023-06-30 |
+| [Grateful](https://open.spotify.com/track/4caK0DAF5by2I7ZZwbsJnM) | [Steady Okurame](https://open.spotify.com/artist/64Wsmm4lbVQA1rGHfnpe8E) | [Grateful](https://open.spotify.com/album/68MS3x7no8zt1QvbT8A3Gv) | 3:01 | 2026-12-11 |  |
 | [Grateful](https://open.spotify.com/track/7kEM49Oo0IsMBbaSN9GFXk) | [Victor Olayeni](https://open.spotify.com/artist/0TRdYFzxaxrp8DCiBp4UiR) | [Grateful](https://open.spotify.com/album/5ZdMjIZK3b5yEUgFL9lcSE) | 2:28 | 2025-03-07 | 2025-03-14 |
 | [Grateful \(I Am Standing\)](https://open.spotify.com/track/7t1trkTt4w0X55XibuG24F) | [Oba Reengy](https://open.spotify.com/artist/2p8Rrwmp4CLigLFsClVDVC), [Tobi Toun](https://open.spotify.com/artist/6hZdbBNTnqujBRgVzROQ22) | [Grateful \(I Am Standing\)](https://open.spotify.com/album/6VV3RsF32v6eXm1JwzBdmu) | 2:55 | 2024-09-27 | 2024-10-11 |
 | [Grateful \(IBA\)](https://open.spotify.com/track/2TUSQiQ0u2HPKv5e7C8Kor) | [Echow Clay](https://open.spotify.com/artist/6L3FtVc42qiH1J9PUtdUDu), [Pojbeatz](https://open.spotify.com/artist/6ofqfqnlz2vWcTg4cMbYtC) | [Grateful \(IBA}](https://open.spotify.com/album/1mlWVGj5jlZR28VN0Tilt7) | 2:41 | 2024-11-29 | 2024-12-13 |
@@ -3065,7 +3066,6 @@
 | [Greatest Miracles](https://open.spotify.com/track/3slutnJR98Nn2HFdQEkjHi) | [Silver\-Ajifa](https://open.spotify.com/artist/3JnpW6KA64hTOyFotD9bDE), [E\-Daniels](https://open.spotify.com/artist/03upCtYnA658rlthncydHW) | [Greatest Miracles](https://open.spotify.com/album/4MKQShqFpvEcrQ2gZRgZqV) | 2:44 | 2023-12-08 | 2023-12-22 |
 | [Greatest Name](https://open.spotify.com/track/2cxpb9g4emm1QL01mvupNN) | [Freke Umoh](https://open.spotify.com/artist/2xImxpkojQWvXi1RR7hhZh) | [Greatest Name](https://open.spotify.com/album/2fb2Q6ER8Bx6nFsCLyYfVK) | 10:21 | 2024-08-30 | 2024-09-20 |
 | [Greatest name \- Live](https://open.spotify.com/track/4oMI1r0wNKINdh1GqJVgLf) | [Freke Umoh](https://open.spotify.com/artist/2xImxpkojQWvXi1RR7hhZh) | [Greatest name \(Live\)](https://open.spotify.com/album/2ScRQB9l8EzJxBqYUMKqay) | 9:43 | 2026-09-25 | 2026-10-09 |
-| [Greatful](https://open.spotify.com/track/4caK0DAF5by2I7ZZwbsJnM) | [Steady Okurame](https://open.spotify.com/artist/64Wsmm4lbVQA1rGHfnpe8E) | [Grateful](https://open.spotify.com/album/68MS3x7no8zt1QvbT8A3Gv) | 3:01 | 2026-12-11 |  |
 | [Greatness](https://open.spotify.com/track/5XvNqdJ6iB8pjMK8jMb15o) | [RVIVXL](https://open.spotify.com/artist/5C1BuQjvF1s7Usyff3T36B), [Kdfromthepack](https://open.spotify.com/artist/4okNmvwnCdNJhRQGPxUi4R) | [Greatness](https://open.spotify.com/album/0kNc8H06eGWLZ5NlG5k6ky) | 2:29 | 2024-05-10 | 2024-05-24 |
 | [Grey Is The New White](https://open.spotify.com/track/1y33Tdlnd5TT7p7Y5SvuKo) | [T\-Danso](https://open.spotify.com/artist/4uIplVsgSm9UaKgsboAPPg) | [Grey Is The New White](https://open.spotify.com/album/5EuA4H1keh9f8xCFUWmT0G) | 3:30 | 2023-07-14 | 2023-07-28 |
 | [Groanings](https://open.spotify.com/track/4BJEIAcglJHGTBsIcE2upX) | [A Mose](https://open.spotify.com/artist/4ioJbpi0sNGUUq2b8tnH0X), [Greatman Takit](https://open.spotify.com/artist/47oK1JYR8A9TABs010suzH) | [The Purpose](https://open.spotify.com/album/1LkpGdl7984FchhlXBatS3) | 2:50 | 2023-07-14 | 2023-07-22 |
@@ -6867,6 +6867,7 @@
 | [Pour Me Water](https://open.spotify.com/track/1dlq9amdpJ4BrJxtc7cyqE) | [Abraham Akatu](https://open.spotify.com/artist/6d9fqOOim5HvJJ2epwqqcA), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Pour Me Water](https://open.spotify.com/album/2pEkp3eL4EpvDqJr0dmGbG) | 6:55 | 2026-03-20 | 2026-04-03 |
 | [Pour Out](https://open.spotify.com/track/1a5RkO2Av6Oo9iqUtN3yWS) | [Michael Oyo](https://open.spotify.com/artist/4bA59rTPAmclKHXJMz06wB) | [Pour Out](https://open.spotify.com/album/1o7nE0227j77BXI86oYCr4) | 3:08 | 2024-05-10 | 2024-05-24 |
 | [Pour toujours](https://open.spotify.com/track/6jacItOhAO3i0JQmriRhMJ) | [Teddy Diso](https://open.spotify.com/artist/2ASkZeQXjHQCTVZBNU2Ujc) | [Pour toujours](https://open.spotify.com/album/0ovl7Y0IaGbuGgoYGdGf9W) | 5:30 | 2025-05-23 | 2025-06-06 |
+| [Pour Your Love](https://open.spotify.com/track/28GvrBZjDclVe1mxQI3c6m) | [Dreign](https://open.spotify.com/artist/09Ew67F0HKmob9QDJ1UnZy) | [Pour Your Love](https://open.spotify.com/album/49XG679LF44uARlAQLc1yd) | 2:16 | 2026-12-11 |  |
 | [Power](https://open.spotify.com/track/14vDj2ffwBd8aBcXf8KAB1) | [David Republic](https://open.spotify.com/artist/6L5lFA40h0LeOd7c2aJnv3) | [La Republic](https://open.spotify.com/album/16s2hyvDYQHVYPxmQywlaH) | 4:00 | 2024-05-24 | 2024-06-01 |
 | [Power](https://open.spotify.com/track/1zP3eG2hpqg15k6e8anY2H) | [Israel the creator](https://open.spotify.com/artist/5SATwYWqLzEg84BWHdQjmX) | [Power](https://open.spotify.com/album/5SIZByWcJoengvmnj4rS9C) | 2:44 | 2024-01-05 | 2024-01-19 |
 | [Power](https://open.spotify.com/track/5Z0U7FBU5g3et5lbGK8n33) | [Limoblaze](https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT), [nobigdyl.](https://open.spotify.com/artist/2d8NsBa8O4C6bgQatFP5V4) | [Young & Chosen \(Power Pack\)](https://open.spotify.com/album/4tDlxe4KC1YJI2nV4owRn6) | 2:24 | 2024-11-01 | 2024-11-08 |

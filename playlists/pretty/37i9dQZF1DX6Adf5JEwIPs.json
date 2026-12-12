@@ -1,6 +1,6 @@
 {
   "description": "Lo m\u00e1s nuevo de la M\u00fasica Mexicana. Cover: Tombochio \ud83d\udcf8",
-  "num_followers": 730022,
+  "num_followers": 730386,
   "original_name": "All New M\u00fasica Mexicana",
   "owner": {
     "name": "Spotify",
@@ -53,7 +53,7 @@
         }
       ],
       "duration_ms": 182750,
-      "name": "El Rock Del Sapo",
+      "name": "El Rock del Sapo",
       "url": "https://open.spotify.com/track/1s6DGrfLS1P6ijCPoOdzbW"
     },
     {
@@ -711,6 +711,22 @@
     {
       "added_at": "2026-12-11 07:27:20",
       "album": {
+        "name": "Madre, Gracias",
+        "url": "https://open.spotify.com/album/6GsvwI8zBjDjBSaPEYOu1r"
+      },
+      "artists": [
+        {
+          "name": "Mariangela",
+          "url": "https://open.spotify.com/artist/6rbhHufoSGkldXNhOtb6Mf"
+        }
+      ],
+      "duration_ms": 151925,
+      "name": "Madre, Gracias",
+      "url": "https://open.spotify.com/track/6xEKKDm1bnR95S7DxBZSlP"
+    },
+    {
+      "added_at": "2026-12-11 07:27:20",
+      "album": {
         "name": "Te Dejo En Libertad",
         "url": "https://open.spotify.com/album/4cHIXZddd4rWuvTrY9KktT"
       },
@@ -743,7 +759,7 @@
     {
       "added_at": "2026-12-11 07:27:20",
       "album": {
-        "name": "Desde El Patio Western Club Vol.6",
+        "name": "Desde El Patio Western Club, Vol. 6",
         "url": "https://open.spotify.com/album/5eSJn6ibIONTWqSULstzKE"
       },
       "artists": [

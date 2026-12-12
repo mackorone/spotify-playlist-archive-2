@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-10-28",
-  "description": "Proudly Kenyan gems made for the entire family. Cover: H_art the Band",
+  "description": "Proudly Kenyan gems made for the entire family. Cover: Ywaya Tajiri",
   "name": "Made In Kenya",
   "tracks": [
     {
@@ -3211,6 +3211,24 @@
     },
     {
       "album": {
+        "name": "Wingu La Mapenzi (Deluxe)",
+        "url": "https://open.spotify.com/album/36BmoHIKbqaisF36z4ZbzS"
+      },
+      "artists": [
+        {
+          "name": "Ywaya Tajiri",
+          "url": "https://open.spotify.com/artist/6wf9RfrBquBd6Galoe5oQE"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 169200,
+      "name": "Kong'o na Nyasore",
+      "url": "https://open.spotify.com/track/6bCJcA5JXPkq8pqsppS91j"
+    },
+    {
+      "album": {
         "name": "Korazon",
         "url": "https://open.spotify.com/album/0oPcfA4s84CKAk8ruxCIr4"
       },
@@ -3868,7 +3886,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 192972,
       "name": "Mariwana",
       "url": "https://open.spotify.com/track/7JMCJErV8qBEuBCLtEbnE6"

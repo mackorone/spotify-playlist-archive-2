@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWW4igXXl2Qkp.md) - [plain]
 
 > The 75 best hip\-hop tracks of 2026 from independent artists & labels\. Cover: Belly Gang Kushington
 
-[Spotify](https://open.spotify.com/user/spotify) - 298,814 likes - 75 songs - 2 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 298,912 likes - 75 songs - 2 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

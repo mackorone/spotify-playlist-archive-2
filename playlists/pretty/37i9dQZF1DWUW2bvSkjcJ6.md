@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 
 > Neue Musik von Imagine Dragons, Lil Baby, ZAH1DE, The Chainsmokers, Roosevelt & vielen mehr!
 
-[Spotify](https://open.spotify.com/user/spotify) - 940,030 likes - 68 songs - 3 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 940,311 likes - 68 songs - 3 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUW2bvSkjcJ6.md) - [plain]
 | 29 | [Nur Dich](https://open.spotify.com/track/0HADhMmMkB2BMPV0K2Hazp) | [KOBOSIL](https://open.spotify.com/artist/2ZvIFwl0BuQgHqWvDE80hC), [LoSin](https://open.spotify.com/artist/2V2TjlO4cIpjrPqCHoKurj) | [Nur Dich](https://open.spotify.com/album/15WqAJKzOnb5qo5VrK55Hg) | 2:55 |
 | 30 | [Angst Angst Angst](https://open.spotify.com/track/1hQvD1rZlzBba4nh92ilFE) | [Leslie Clio](https://open.spotify.com/artist/2Z8ZYYqedbWaOlSsBRVlmQ) | [Angst Angst Angst](https://open.spotify.com/album/6jfbubQl4gZ8wwRnlheOLI) | 2:12 |
 | 31 | [Uninteressant](https://open.spotify.com/track/4ETgTGJgaCJ5jiLIhqSSEV) | [Lucio101](https://open.spotify.com/artist/4LwRgSkj7AJJTKLnEaHjMv), [Nizi19](https://open.spotify.com/artist/2IVvZIe3P9BMuCI6h48Bjg), [1019](https://open.spotify.com/artist/3r82jUxl7ThSdOhB90Qn6u) | [1019 Vol\. 2](https://open.spotify.com/album/41APFzHKFotFoxrQJ51PBN) | 2:17 |
-| 32 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/25Gkgb6Sy2ocreeMKGdviY) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/2qVMVPIqIf39mP2tVlPAUa) | 3:05 |
+| 32 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/25Gkgb6Sy2ocreeMKGdviY) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/2qVMVPIqIf39mP2tVlPAUa) | 3:05 |
 | 33 | [Y/N](https://open.spotify.com/track/3GwL3iySQSWxffCXenFqcN) | [Elle Coves](https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa) | [SECONDHAND SMOKE \(DELUXE\)](https://open.spotify.com/album/1XHPA0KCPhJ9gqAsZ6FyQV) | 3:53 |
 | 34 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [SOLIN](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
 | 35 | [Christoph](https://open.spotify.com/track/7jIFHCglmtRZ4KbH8vqNuE) | [THE UNHEARD](https://open.spotify.com/artist/0Iq3SgvNFR5SpD6WVYtnga), [Savvy](https://open.spotify.com/artist/31PAzAvprOXLSA01ff7elC), [Katha Pauer](https://open.spotify.com/artist/2YxWusBgSh4BLJdypUbFbC) | [Christoph](https://open.spotify.com/album/2xVpSZQPsUYmgqWetGxcxW) | 4:30 |

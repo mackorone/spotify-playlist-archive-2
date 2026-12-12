@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Imagine Dragons, Lil Baby, Monet192, The Chainsmokers, ZAH1DE & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,606 likes - 84 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,638 likes - 84 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -40,7 +40,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 30 | [Call Your Mommy](https://open.spotify.com/track/6LHLXY1r1wXffyPzFv14BG) | [Noga Erez](https://open.spotify.com/artist/5VwCIS8jdx9ZHjApLFNrTZ) | [Call Your Mommy](https://open.spotify.com/album/2OttbF5PUzo3ASREVUW7ZW) | 2:27 |
 | 31 | [Faded](https://open.spotify.com/track/6Ne1vCVbZO0DhlJXurDTic) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [A Boogie Wit da Hoodie](https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I), [Gatano](https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd) | [Faded](https://open.spotify.com/album/7dvZCUVYcumzU7O6wcQenC) | 2:25 |
 | 32 | [Déjà vu](https://open.spotify.com/track/7rRALNCcE62xtRXlJNInVs) | [M\. Pokora](https://open.spotify.com/artist/6euPnGzBlDysAC5ecVguNZ) | [Déjà vu](https://open.spotify.com/album/3Oc95rCU45HPZ76MQHFZTi) | 2:59 |
-| 33 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/25Gkgb6Sy2ocreeMKGdviY) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/2qVMVPIqIf39mP2tVlPAUa) | 3:05 |
+| 33 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/25Gkgb6Sy2ocreeMKGdviY) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/2qVMVPIqIf39mP2tVlPAUa) | 3:05 |
 | 34 | [Alles bindet mich an dich](https://open.spotify.com/track/3SdYU7xfZboWqH3dAcckG8) | [Bekkaa](https://open.spotify.com/artist/7k37c7AypimVqHqmAUR1aZ) | [Alles bindet mich an dich](https://open.spotify.com/album/2A3XZA5RhcwuhboPobiGzr) | 2:43 |
 | 35 | [KEViN ALLEiN](https://open.spotify.com/track/78HvZNCXduK3WG6YDPUDoK) | [FiNCH](https://open.spotify.com/artist/1ZyqnbV7Brg5LgyS4EZCUD) | [VERSOFFEN iST VERSOFFEN](https://open.spotify.com/album/3DvW9bbTuK3nWUj7sKV1nP) | 2:30 |
 | 36 | [Sternstunden](https://open.spotify.com/track/5l1udhPaB6ndM1LGS7zRVg) | [Oimara](https://open.spotify.com/artist/7eGuHhstHEA8ipdVjsimYR) | [Sternstunden](https://open.spotify.com/album/1TkAPJSlhPWu8ivtDS9k6v) | 3:07 |

@@ -5,6 +5,24 @@
   "tracks": [
     {
       "album": {
+        "name": "Air",
+        "url": "https://open.spotify.com/album/4HX0yITp4L8jXLAdUdwB1V"
+      },
+      "artists": [
+        {
+          "name": "Rodrigo Gonzalez",
+          "url": "https://open.spotify.com/artist/511LiKYCkXD9SfHMQefuPM"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196997,
+      "name": "Air",
+      "url": "https://open.spotify.com/track/2fqIS65fjA6FKfd7Ffv7Gp"
+    },
+    {
+      "album": {
         "name": "El Profeta Del Nopal",
         "url": "https://open.spotify.com/album/5jlpAuX1fjo6f3a5CN8LCt"
       },

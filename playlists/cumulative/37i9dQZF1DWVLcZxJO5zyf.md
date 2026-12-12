@@ -2,7 +2,7 @@
 
 ### [Pop Brasil](https://open.spotify.com/playlist/37i9dQZF1DWVLcZxJO5zyf)
 
-> Ouça todas as novidades e hits do pop br aqui e agora! Foto: LUDMILLA
+> Ouça todas as novidades e hits do pop br aqui e agora! Foto: Paige, Pabllo Vittar
 
 546 songs - 1 day 2 hr 29 min
 
@@ -95,7 +95,7 @@
 | [Boogie Brasil](https://open.spotify.com/track/2Kt6AV8QR7dsn9fdZukoxr) | [Grag Queen](https://open.spotify.com/artist/6Q5YqxLl13ULqA5orHJotR) | [Boogie Brasil](https://open.spotify.com/album/4pluecQjfURMeDXDgi3xjT) | 2:57 | 2025-07-11 | 2025-08-23 |
 | [Bossa Nossa](https://open.spotify.com/track/1ZnnHI1HpCLhuYapDCnZUv) | [Manu Gavassi](https://open.spotify.com/artist/6xF3XdxG7VHRmQmTJxRqX8) | [GRACINHA](https://open.spotify.com/album/0Nf3vjP7Uxtnyxt3GTibrS) | 3:42 | 2022-01-14 | 2022-01-27 |
 | [Boys Don't Cry](https://open.spotify.com/track/35COLcFjvONwVv6jkG23gI) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [Boys Don't Cry](https://open.spotify.com/album/7vvalwoghtZRu2Cv35WDgV) | 2:16 | 2022-01-29 | 2022-11-12 |
-| [BRASIL](https://open.spotify.com/track/04uTNUYEqaKRQVsf4Fo3u8) | [Paige](https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9), [Pabllo Vittar](https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV) | [BRASIL](https://open.spotify.com/album/5iGu3GN11sBE0ilqtj20bc) | 2:43 | 2026-12-11 |  |
+| [BRASIL](https://open.spotify.com/track/04uTNUYEqaKRQVsf4Fo3u8) | [Paige](https://open.spotify.com/artist/1XqfMFbATKSRu5nDy2AZO9), [Pabllo Vittar](https://open.spotify.com/artist/6tzRZ39aZlNqlUzQlkuhDV), [PS](https://open.spotify.com/artist/5iktjCeO7xYp63JGwmxP68) | [BRASIL](https://open.spotify.com/album/5iGu3GN11sBE0ilqtj20bc) | 2:43 | 2026-12-11 |  |
 | [BRASIL TÁ EM FESTA!](https://open.spotify.com/track/4DyzY40NHkyQMzlFL682P4) | [GIULIA BE](https://open.spotify.com/artist/0kjGPGtoyKwKVOZAKmv5K6) | [DISCO VOADOR](https://open.spotify.com/album/6E7umGd3vPXjMnqZVSjKRd) | 2:23 | 2022-11-23 | 2023-03-14 |
 | [Brigas Demais](https://open.spotify.com/track/210u8GSVwq7anEWu0e6wzL) | [LUDMILLA](https://open.spotify.com/artist/3CDoRporvSjdzTrm99a3gi), [Delacruz](https://open.spotify.com/artist/1MzXJ8AaHdidMAnjgcahS4), [Gaab](https://open.spotify.com/artist/2iK1rsbYstkSVn57M4s8ut) | [VILÃ](https://open.spotify.com/album/2cp016R4eqJx2SmU9E5rxh) | 4:08 | 2023-03-24 | 2024-12-14 |
 | [BRINCA COM A...](https://open.spotify.com/track/6JvROZjvoKm32bFgxBW9IW) | [Carol Biazin](https://open.spotify.com/artist/5dYdZmGyv2UTIN1XMe1drN) | [BRINCA COM A...](https://open.spotify.com/album/63wfk6ebjwjWeKcchiDxa2) | 3:02 | 2022-08-05 | 2022-10-08 |

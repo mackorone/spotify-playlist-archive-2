@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,004 songs - 7 day 6 hr 6 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,007 songs - 7 day 6 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3012,5 +3012,8 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3002 | [Death Row Dub](https://open.spotify.com/track/2xF011Rt39rPUqrwoR1eZX) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:33 |
 | 3003 | [Appy Dubby](https://open.spotify.com/track/5hAQUWJb5fdzVOP9y8cXG1) | [Fyadubman](https://open.spotify.com/artist/6sMLMpndu5eb3U08x39inv) | [Bass Stories](https://open.spotify.com/album/1oR6DNfrvPOWqUPRXaU3Wj) | 7:11 |
 | 3004 | [Over Now](https://open.spotify.com/track/0rqgGTSrNMib80o6f7JRjN) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Real YUNG\-J](https://open.spotify.com/artist/0AKep9NdQTcR7rLgWxdQOE) | [Over Now](https://open.spotify.com/album/2ICi5BDv7A7RYYyjsLlSZp) | 2:57 |
+| 3005 | [La Música te Salva](https://open.spotify.com/track/7w4tX0c9pbRvoKpRZBOIVr) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:12 |
+| 3006 | [Que Bonita es la Vida](https://open.spotify.com/track/5e9wuQkR4fWDFVcxl0LgUP) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:44 |
+| 3007 | [Slapback](https://open.spotify.com/track/7jj42ikM0cCmEPZZSGh2ZU) | [Ben's Imaginary Band](https://open.spotify.com/artist/5kuY8JKeaeTXlzO9TDn3aa) | [Trust LP](https://open.spotify.com/album/6Pypa7odzmqNdXJNfrN59j) | 2:57 |
 
-Snapshot ID: `AAAMh57giKzrM8LYfH9TKOdpQ9Sxeedp`
+Snapshot ID: `AAAMjIHhb8ukXPjV+fO8IEQ5FZyr1SFy`

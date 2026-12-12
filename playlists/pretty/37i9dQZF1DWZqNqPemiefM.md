@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZqNqPemiefM.md) - [plain]
 
 > The artisanal ambient and alternative sounds make you float in the air\. / 上質なアンビエントとオルタナティブミュージック cover: Chihei Hatakeyama
 
-[Spotify](https://open.spotify.com/user/spotify) - 97,197 likes - 195 songs - 15 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 97,209 likes - 195 songs - 15 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -851,6 +851,24 @@
     },
     {
       "album": {
+        "name": "Angels Watching Over You",
+        "url": "https://open.spotify.com/album/5We6wmvpQxa8xs5hmkmNxM"
+      },
+      "artists": [
+        {
+          "name": "Roy S\u00f6derlund",
+          "url": "https://open.spotify.com/artist/7KEsz1mNNgvyjdgjzAtW34"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129791,
+      "name": "Angels Watching Over You",
+      "url": "https://open.spotify.com/track/5suSf234trWncbpN3zuXVx"
+    },
+    {
+      "album": {
         "name": "Another Day Just Went By",
         "url": "https://open.spotify.com/album/4IXByBPpvCVL5p2P5XXGQn"
       },
@@ -1640,7 +1658,7 @@
       ],
       "date_added": "2023-05-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 97914,
       "name": "Blossom",
       "url": "https://open.spotify.com/track/55U4PGCJt22q75JPXiUfoj"
@@ -2724,6 +2742,24 @@
       "duration_ms": 143504,
       "name": "Dancing Fireflies",
       "url": "https://open.spotify.com/track/6ZMmtKb1GiuSRMgoPnGVES"
+    },
+    {
+      "album": {
+        "name": "Dancing in Pyjamas",
+        "url": "https://open.spotify.com/album/3RpvPbNzQdvNsOd8N15l9I"
+      },
+      "artists": [
+        {
+          "name": "Theo Moonfield",
+          "url": "https://open.spotify.com/artist/6GAcA2VcspiD9CaXJby902"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 96468,
+      "name": "Dancing in Pyjamas",
+      "url": "https://open.spotify.com/track/5TvzVD72qBsYQuUKgwbcTd"
     },
     {
       "album": {
@@ -8304,7 +8340,7 @@
       ],
       "date_added": "2023-08-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 100461,
       "name": "Moonflight",
       "url": "https://open.spotify.com/track/3s9zIXife8Pdx8SjMg07Ju"
@@ -9042,7 +9078,7 @@
       ],
       "date_added": "2023-04-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 109500,
       "name": "My Secret Place",
       "url": "https://open.spotify.com/track/1xgf2QEkPmD8gPNKSNrqLE"
@@ -12329,6 +12365,24 @@
     },
     {
       "album": {
+        "name": "Starlight Lullabies",
+        "url": "https://open.spotify.com/album/6M0ELBShwcMjdqSfXQwbCQ"
+      },
+      "artists": [
+        {
+          "name": "Lullivie Rose",
+          "url": "https://open.spotify.com/artist/210exRbh2WVKJUhhGrdEkk"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 114182,
+      "name": "Starlight Lullabies",
+      "url": "https://open.spotify.com/track/33TVWiUeChyeHgsEdMw5xo"
+    },
+    {
+      "album": {
         "name": "Starry Wishes",
         "url": "https://open.spotify.com/album/17cW5V1SMwhYkcNU5c1GoU"
       },
@@ -12884,6 +12938,24 @@
       "duration_ms": 115874,
       "name": "The Apple Of My Eye",
       "url": "https://open.spotify.com/track/7AnxXHYrL5oWZLMKnkY8oc"
+    },
+    {
+      "album": {
+        "name": "The Balloon Lullaby",
+        "url": "https://open.spotify.com/album/0PL1cEmfQTqk8mPVQ01QDS"
+      },
+      "artists": [
+        {
+          "name": "Arlyn Val",
+          "url": "https://open.spotify.com/artist/4yyou4EMcHbyrgb2oug2nA"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 119286,
+      "name": "The Balloon Lullaby",
+      "url": "https://open.spotify.com/track/6tmAFx2spOG6NwIIVK9IZL"
     },
     {
       "album": {
@@ -13571,6 +13643,24 @@
     },
     {
       "album": {
+        "name": "The Sleeping Forest",
+        "url": "https://open.spotify.com/album/6fEVTI8zIh8kBdeu5n5M94"
+      },
+      "artists": [
+        {
+          "name": "Kim Savege",
+          "url": "https://open.spotify.com/artist/2UdEGunC9lK2FrpV4Rf1gZ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155933,
+      "name": "The Sleeping Forest",
+      "url": "https://open.spotify.com/track/6kO6oSr5FLdBYqnKDyq8VC"
+    },
+    {
+      "album": {
         "name": "The Sleepy Sea",
         "url": "https://open.spotify.com/album/6cFXP9aeOwSP36s45SPDdz"
       },
@@ -14032,7 +14122,7 @@
       ],
       "date_added": "2024-02-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 78073,
       "name": "Three Jolly Fishermen",
       "url": "https://open.spotify.com/track/43F86Pd7zjLtyPx3pxD02P"

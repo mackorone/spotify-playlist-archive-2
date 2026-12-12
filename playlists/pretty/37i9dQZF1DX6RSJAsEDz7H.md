@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6RSJAsEDz7H.md) - [plain]
 
 > Listen to all the music from <a href="spotify:webview:editorial\-gta\-vi">Grand Theft Auto VI</a> and more, out NOW!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,187,669 likes - 88 songs - 5 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,207,232 likes - 88 songs - 5 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

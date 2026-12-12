@@ -1,12 +1,12 @@
 {
   "description": "A weekly rotation of new indie,  alternative, dreampop, electronic, postpunk and lofi music \ud83d\udc9c",
-  "num_followers": 60757,
+  "num_followers": 60762,
   "original_name": "Compact Cassette",
   "owner": {
     "name": "David Dean Burkhart",
     "url": "https://open.spotify.com/user/0z4xefp3blhykemskd7ymri3j"
   },
-  "snapshot_id": "AABtO8NyfS/hOOvgPbNDiuJp09F7HGyM",
+  "snapshot_id": "AABtQ4Ur2Vn0sx1kU8TUH0RCGVYP58K1",
   "tracks": [
     {
       "added_at": "2026-12-05 14:40:43",
@@ -687,54 +687,6 @@
       "duration_ms": 280864,
       "name": "Neon Afterlife - A Shoreline Dream Remix",
       "url": "https://open.spotify.com/track/1hNW9s6NIx9KOzZwPe06DX"
-    },
-    {
-      "added_at": "2026-12-05 14:40:43",
-      "album": {
-        "name": "sailing",
-        "url": "https://open.spotify.com/album/6h5K5PbAt4d1eh8kGuVQMM"
-      },
-      "artists": [
-        {
-          "name": "FAITH PLATES",
-          "url": "https://open.spotify.com/artist/0mBdztvVmmILlvY5otguhj"
-        }
-      ],
-      "duration_ms": 165545,
-      "name": "sailing",
-      "url": "https://open.spotify.com/track/26C1lQTOtq7Na3zqiecOEv"
-    },
-    {
-      "added_at": "2026-12-05 14:40:43",
-      "album": {
-        "name": "Effervescent",
-        "url": "https://open.spotify.com/album/0l1OLw6xZqEXHzhPfIT2jH"
-      },
-      "artists": [
-        {
-          "name": "D'Leesa",
-          "url": "https://open.spotify.com/artist/0G1rpAGzZYHuIf8X0VFF2a"
-        }
-      ],
-      "duration_ms": 206563,
-      "name": "Effervescent",
-      "url": "https://open.spotify.com/track/61gPWRoaEvUTXF71epHaKM"
-    },
-    {
-      "added_at": "2026-12-05 14:40:43",
-      "album": {
-        "name": "With Your Heart In My Hands",
-        "url": "https://open.spotify.com/album/6td8YGzz2pPnBqnvd2hpzq"
-      },
-      "artists": [
-        {
-          "name": "Les Poissons",
-          "url": "https://open.spotify.com/artist/7KwOEm0raHThiwz9sW0XwQ"
-        }
-      ],
-      "duration_ms": 292335,
-      "name": "With Your Heart In My Hands",
-      "url": "https://open.spotify.com/track/3bz501wesF8WJ6FJVmkd7e"
     },
     {
       "added_at": "2026-12-05 14:40:43",
@@ -1499,38 +1451,6 @@
     {
       "added_at": "2026-12-05 14:40:43",
       "album": {
-        "name": "In My Head",
-        "url": "https://open.spotify.com/album/0aiQk49b0sAzjpAyIuFn1D"
-      },
-      "artists": [
-        {
-          "name": "A. D. Walsh",
-          "url": "https://open.spotify.com/artist/6BYRmR3GUuEVFcHSjgbfNe"
-        }
-      ],
-      "duration_ms": 226654,
-      "name": "In My Head",
-      "url": "https://open.spotify.com/track/3ShqlCxye3gfOJvArdL8C6"
-    },
-    {
-      "added_at": "2026-12-05 14:40:43",
-      "album": {
-        "name": "stone sand silt",
-        "url": "https://open.spotify.com/album/6u75ztV8JAPCpDL5chWHvN"
-      },
-      "artists": [
-        {
-          "name": "Rachel Toups",
-          "url": "https://open.spotify.com/artist/0Yl6mYz6Gwg6TgqzAMinrf"
-        }
-      ],
-      "duration_ms": 300919,
-      "name": "stone sand silt",
-      "url": "https://open.spotify.com/track/2PZetrsmSdM8yayJahgX4Z"
-    },
-    {
-      "added_at": "2026-12-05 14:40:43",
-      "album": {
         "name": "IRON",
         "url": "https://open.spotify.com/album/273YtJEhfPdrYI9YBKPuiM"
       },
@@ -2035,6 +1955,54 @@
       "duration_ms": 204973,
       "name": "This Could Be Anywhere",
       "url": "https://open.spotify.com/track/5mTgRRJiwTDH61SZzOf03N"
+    },
+    {
+      "added_at": "2026-12-05 14:40:43",
+      "album": {
+        "name": "sailing",
+        "url": "https://open.spotify.com/album/6h5K5PbAt4d1eh8kGuVQMM"
+      },
+      "artists": [
+        {
+          "name": "FAITH PLATES",
+          "url": "https://open.spotify.com/artist/0mBdztvVmmILlvY5otguhj"
+        }
+      ],
+      "duration_ms": 165545,
+      "name": "sailing",
+      "url": "https://open.spotify.com/track/26C1lQTOtq7Na3zqiecOEv"
+    },
+    {
+      "added_at": "2026-12-05 14:40:43",
+      "album": {
+        "name": "Effervescent",
+        "url": "https://open.spotify.com/album/0l1OLw6xZqEXHzhPfIT2jH"
+      },
+      "artists": [
+        {
+          "name": "D'Leesa",
+          "url": "https://open.spotify.com/artist/0G1rpAGzZYHuIf8X0VFF2a"
+        }
+      ],
+      "duration_ms": 206563,
+      "name": "Effervescent",
+      "url": "https://open.spotify.com/track/61gPWRoaEvUTXF71epHaKM"
+    },
+    {
+      "added_at": "2026-12-05 14:40:43",
+      "album": {
+        "name": "With Your Heart In My Hands",
+        "url": "https://open.spotify.com/album/6td8YGzz2pPnBqnvd2hpzq"
+      },
+      "artists": [
+        {
+          "name": "Les Poissons",
+          "url": "https://open.spotify.com/artist/7KwOEm0raHThiwz9sW0XwQ"
+        }
+      ],
+      "duration_ms": 292335,
+      "name": "With Your Heart In My Hands",
+      "url": "https://open.spotify.com/track/3bz501wesF8WJ6FJVmkd7e"
     },
     {
       "added_at": "2026-12-05 14:40:43",
@@ -2603,6 +2571,38 @@
       "duration_ms": 265041,
       "name": "stare",
       "url": "https://open.spotify.com/track/07pTOcw1AgMzYRGU1Opt2x"
+    },
+    {
+      "added_at": "2026-12-05 14:40:43",
+      "album": {
+        "name": "In My Head",
+        "url": "https://open.spotify.com/album/0aiQk49b0sAzjpAyIuFn1D"
+      },
+      "artists": [
+        {
+          "name": "A. D. Walsh",
+          "url": "https://open.spotify.com/artist/6BYRmR3GUuEVFcHSjgbfNe"
+        }
+      ],
+      "duration_ms": 226654,
+      "name": "In My Head",
+      "url": "https://open.spotify.com/track/3ShqlCxye3gfOJvArdL8C6"
+    },
+    {
+      "added_at": "2026-12-05 14:40:43",
+      "album": {
+        "name": "stone sand silt",
+        "url": "https://open.spotify.com/album/6u75ztV8JAPCpDL5chWHvN"
+      },
+      "artists": [
+        {
+          "name": "Rachel Toups",
+          "url": "https://open.spotify.com/artist/0Yl6mYz6Gwg6TgqzAMinrf"
+        }
+      ],
+      "duration_ms": 300919,
+      "name": "stone sand silt",
+      "url": "https://open.spotify.com/track/2PZetrsmSdM8yayJahgX4Z"
     },
     {
       "added_at": "2026-12-05 14:40:43",
@@ -10807,22 +10807,6 @@
     {
       "added_at": "2026-11-14 14:02:35",
       "album": {
-        "name": "Full of Life",
-        "url": "https://open.spotify.com/album/4I1F70MpgBdFyuAZ49K5eD"
-      },
-      "artists": [
-        {
-          "name": "Stefan J. Selbert",
-          "url": "https://open.spotify.com/artist/2IPvgAlknTnjuCNPIFiVYI"
-        }
-      ],
-      "duration_ms": 114545,
-      "name": "Full of Life",
-      "url": "https://open.spotify.com/track/4pm1qssZyLuXgoQAPfaJmE"
-    },
-    {
-      "added_at": "2026-11-14 14:02:35",
-      "album": {
         "name": "Marine Life",
         "url": "https://open.spotify.com/album/5MWvRxEh0bhWNTASroqlyz"
       },
@@ -12411,22 +12395,6 @@
     {
       "added_at": "2026-11-09 04:22:41",
       "album": {
-        "name": "Inside The Glass",
-        "url": "https://open.spotify.com/album/6YbVjJ3H46uf53KIwdZzNN"
-      },
-      "artists": [
-        {
-          "name": "The Swell",
-          "url": "https://open.spotify.com/artist/68IghAqZjcdkXYwvUxHA0b"
-        }
-      ],
-      "duration_ms": 195250,
-      "name": "Inside The Glass",
-      "url": "https://open.spotify.com/track/2ORhkm4P6ru3T1LR0ocL3n"
-    },
-    {
-      "added_at": "2026-11-09 04:22:41",
-      "album": {
         "name": "Serpent Des Villes",
         "url": "https://open.spotify.com/album/5G1fDXiOmsEKKOX7lYJlRa"
       },
@@ -12963,22 +12931,6 @@
       "duration_ms": 294985,
       "name": "green village",
       "url": "https://open.spotify.com/track/0PNp1m2Gs45DEnKxOtQMf2"
-    },
-    {
-      "added_at": "2026-11-09 04:22:41",
-      "album": {
-        "name": "City, You Roll Over Me",
-        "url": "https://open.spotify.com/album/2LQTPUvuh5fDmNxkB3uO8k"
-      },
-      "artists": [
-        {
-          "name": "Sans DMN",
-          "url": "https://open.spotify.com/artist/0oP3Oa14TBWvd2uFisGnkr"
-        }
-      ],
-      "duration_ms": 213804,
-      "name": "City, You Roll Over Me",
-      "url": "https://open.spotify.com/track/3HoDCT5tRklrS8hpglAMsW"
     },
     {
       "added_at": "2026-11-09 04:22:41",
@@ -16071,22 +16023,6 @@
       "duration_ms": 194124,
       "name": "Night Falls",
       "url": "https://open.spotify.com/track/3yrI1JBSRBGx6U6vVGtAnC"
-    },
-    {
-      "added_at": "2026-11-02 09:50:05",
-      "album": {
-        "name": "Venice: Unknowing",
-        "url": "https://open.spotify.com/album/3q9Ab6dfM9o1yIigTMJ8Cq"
-      },
-      "artists": [
-        {
-          "name": "Sans DMN",
-          "url": "https://open.spotify.com/artist/0oP3Oa14TBWvd2uFisGnkr"
-        }
-      ],
-      "duration_ms": 233999,
-      "name": "Venice: Unknowing",
-      "url": "https://open.spotify.com/track/2SC4jCQETep2lHjroTgSwl"
     },
     {
       "added_at": "2026-11-02 09:50:05",
@@ -25775,22 +25711,6 @@
     {
       "added_at": "2026-10-02 13:25:42",
       "album": {
-        "name": "propane",
-        "url": "https://open.spotify.com/album/28rwpXxvo7YIbkLVdXsno9"
-      },
-      "artists": [
-        {
-          "name": "kaeto",
-          "url": "https://open.spotify.com/artist/49haq8aaaDI1pXbY1XcQaK"
-        }
-      ],
-      "duration_ms": 224225,
-      "name": "propane",
-      "url": "https://open.spotify.com/track/2gZJ6cT0bf8yydGP7blho2"
-    },
-    {
-      "added_at": "2026-10-02 13:25:42",
-      "album": {
         "name": "hunting what we already killed",
         "url": "https://open.spotify.com/album/2TXvLJ7iH63RwKGUFjypjM"
       },
@@ -32111,22 +32031,6 @@
       "duration_ms": 266504,
       "name": "Crown of Mysteries (feat. Hyd)",
       "url": "https://open.spotify.com/track/1pJqQNe1Yz4otZB2imVmac"
-    },
-    {
-      "added_at": "2026-09-07 09:01:33",
-      "album": {
-        "name": "The Problem",
-        "url": "https://open.spotify.com/album/16ByHMApFYSpb3IKYCeWFr"
-      },
-      "artists": [
-        {
-          "name": "Malaika",
-          "url": "https://open.spotify.com/artist/5qFIXYsOxJO2rTukOuTHR2"
-        }
-      ],
-      "duration_ms": 218473,
-      "name": "The Problem",
-      "url": "https://open.spotify.com/track/06wgw97zdnQtoGAoDBzM7A"
     },
     {
       "added_at": "2026-09-07 09:01:33",

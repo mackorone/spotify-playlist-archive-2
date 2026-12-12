@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 
 > Tracks popping off in the Afro scene\. Cover: Blaqbonez
 
-[Spotify](https://open.spotify.com/user/spotify) - 201,930 likes - 50 songs - 2 hr 20 min
+[Spotify](https://open.spotify.com/user/spotify) - 202,114 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6036iaZ2MYP.md) - [plain]
 | 46 | [Run Like Water](https://open.spotify.com/track/7a3YmtZLB8nCxRSuEk6Vdf) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X) | [Alusa Continua](https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K) | 4:02 |
 | 47 | [KOTAZO](https://open.spotify.com/track/1GmSubrnhKGhnXzUbXrAY5) | [Stoneboi444](https://open.spotify.com/artist/2PQpjIck26lGCm0rayqU35) | [KOTAZO](https://open.spotify.com/album/4ANPCTkNHDplYtmYrXtvBz) | 2:23 |
 | 48 | [Let Go](https://open.spotify.com/track/622XrlWoVI292A0lCYDOSQ) | [BRIANA OZAA](https://open.spotify.com/artist/6USm2L5vQYUwYjw5CvU4W1), [SOSEY](https://open.spotify.com/artist/1L4l4XFtPJv7LMwdcsNPxd) | [Let Go](https://open.spotify.com/album/4t7hxff3b0RlOesGwD5OK1) | 3:14 |
-| 49 | [0pay](https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT) | [LO$](https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm) | 2:38 |
+| 49 | [0pay](https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [LO$](https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm) | 2:38 |
 | 50 | [LesVitesses](https://open.spotify.com/track/35qzueFnsuCcfELdEcQIMY) | [sleepypierre](https://open.spotify.com/artist/0TAxLQ3NNRtFzkg5ZDOmpN) | [LesVitesses](https://open.spotify.com/album/5Idl1HULCyTsoQSQPiluFx) | 2:06 |
 
 Snapshot ID: `AAAAAMYL4anEjpRFNPw14nkD3Aj0toKZ`

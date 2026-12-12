@@ -4,7 +4,7 @@
 
 > Raise a voice and testify the goodness of God\.  Cover: Itohan
 
-629 songs - 2 day 1 hr 48 min
+630 songs - 2 day 1 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -465,6 +465,7 @@
 | [Pariwo](https://open.spotify.com/track/57MJfukjIG6gh9G0MCITjM) | [Prinx Emmanuel](https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz) | [Pariwo](https://open.spotify.com/album/0tMmM6g7bPyYIQtDrsm07C) | 2:37 | 2023-12-05 | 2023-12-13 |
 | [perfect union](https://open.spotify.com/track/5J62LqX6Sz0oisKKDkfcFK) | [Sinmidele](https://open.spotify.com/artist/0xmUZqkqmJfezc0fzyfboj) | [perfect union](https://open.spotify.com/album/53HnNVVIVvgsRMNI49KLip) | 3:30 | 2024-09-30 | 2024-10-18 |
 | [Potter's Hands](https://open.spotify.com/track/6Awa4IjKUveY7nsTo1QWK2) | [Annette Nandine](https://open.spotify.com/artist/0euQcM7EekIFq5VcIRyyrt) | [Potter's Hands](https://open.spotify.com/album/3TU3Fdkb4nR5ZBUcQPKfmK) | 3:13 | 2026-06-12 | 2026-06-26 |
+| [Pour Your Love](https://open.spotify.com/track/28GvrBZjDclVe1mxQI3c6m) | [Dreign](https://open.spotify.com/artist/09Ew67F0HKmob9QDJ1UnZy) | [Pour Your Love](https://open.spotify.com/album/49XG679LF44uARlAQLc1yd) | 2:16 | 2026-12-11 |  |
 | [Praise \(feat\. Brandon Lake, Chris Brown & Chandler Moore\)](https://open.spotify.com/track/7Ee6XgP8EHKDhTMYLIndu9) | [Elevation Worship](https://open.spotify.com/artist/3YCKuqpv9nCsIhJ2v8SMix), [Brandon Lake](https://open.spotify.com/artist/1bdnGJxkbIIys5Jhk1T74v), [Chris Brown](https://open.spotify.com/artist/03NN8FAKofZU6phsfHLKPw), [Chandler Moore](https://open.spotify.com/artist/6y7frW1RUq3XBBXbYowVpk) | [CAN YOU IMAGINE?](https://open.spotify.com/album/58ufb71YaU1PetJKQGqSd2) | 5:04 | 2024-12-06 |  |
 | [Praise The Lord](https://open.spotify.com/track/1HqRXs13YtE39CtwWJLIgM) | [Emandiong](https://open.spotify.com/artist/5Vvh5iDYvPE6EHhUZbgpBs) | [Praise The Lord](https://open.spotify.com/album/72yCxn0wYqAfnhuNSKIEL4) | 1:45 | 2026-01-09 | 2026-01-30 |
 | [Praise The Lord](https://open.spotify.com/track/6kewFKMdQ9pkCBuLvpfWXA) | [Micah Tyler](https://open.spotify.com/artist/04XtgzagYQRpeZt1sJThKi) | [Praise The Lord](https://open.spotify.com/album/1AnJKH5NbCHe9oyVTjaVeN) | 3:18 | 2023-12-29 | 2024-04-19 |

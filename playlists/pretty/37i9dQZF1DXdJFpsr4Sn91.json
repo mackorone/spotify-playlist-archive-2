@@ -1,6 +1,6 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 59079,
+  "num_followers": 59069,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
@@ -435,22 +435,18 @@
     {
       "added_at": "2026-12-10 22:00:24",
       "album": {
-        "name": "Is It Time?",
-        "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
+        "name": "Ne varotti sust",
+        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
       },
       "artists": [
         {
-          "name": "Samuell",
-          "url": "https://open.spotify.com/artist/6McHq84vR6u1UNTdBiMKvV"
-        },
-        {
-          "name": "Jesse Puljuj\u00e4rvi",
-          "url": "https://open.spotify.com/artist/1gJhzSCdDYBR3d9OJMD9vM"
+          "name": "jambo",
+          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
         }
       ],
-      "duration_ms": 149095,
-      "name": "Is It Time?",
-      "url": "https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi"
+      "duration_ms": 177194,
+      "name": "Ne varotti sust",
+      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
     },
     {
       "added_at": "2026-12-10 22:00:24",
@@ -471,18 +467,22 @@
     {
       "added_at": "2026-12-10 22:00:24",
       "album": {
-        "name": "Ne varotti sust",
-        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
+        "name": "Is It Time?",
+        "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
       },
       "artists": [
         {
-          "name": "jambo",
-          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
+          "name": "Samuell",
+          "url": "https://open.spotify.com/artist/6McHq84vR6u1UNTdBiMKvV"
+        },
+        {
+          "name": "Jesse Puljuj\u00e4rvi",
+          "url": "https://open.spotify.com/artist/1gJhzSCdDYBR3d9OJMD9vM"
         }
       ],
-      "duration_ms": 177194,
-      "name": "Ne varotti sust",
-      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
+      "duration_ms": 149095,
+      "name": "Is It Time?",
+      "url": "https://open.spotify.com/track/3C0PGpoJoWbSu7RRmcTBWi"
     },
     {
       "added_at": "2026-12-10 22:00:24",
@@ -787,22 +787,6 @@
     {
       "added_at": "2026-12-10 22:00:24",
       "album": {
-        "name": "M\u00e4 en oo sun \u00e4iti",
-        "url": "https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz"
-      },
-      "artists": [
-        {
-          "name": "Raama",
-          "url": "https://open.spotify.com/artist/20kmSFD8zNsPmiKMfGgIWb"
-        }
-      ],
-      "duration_ms": 156000,
-      "name": "M\u00e4 en oo sun \u00e4iti",
-      "url": "https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
         "name": "Dancing Alone",
         "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
       },
@@ -815,6 +799,22 @@
       "duration_ms": 136000,
       "name": "Dancing Alone",
       "url": "https://open.spotify.com/track/7lcOwbhhqpVRqudzulstWt"
+    },
+    {
+      "added_at": "2026-12-10 22:00:24",
+      "album": {
+        "name": "M\u00e4 en oo sun \u00e4iti",
+        "url": "https://open.spotify.com/album/6iwcrOKv774e5wmuK9YCpz"
+      },
+      "artists": [
+        {
+          "name": "Raama",
+          "url": "https://open.spotify.com/artist/20kmSFD8zNsPmiKMfGgIWb"
+        }
+      ],
+      "duration_ms": 156000,
+      "name": "M\u00e4 en oo sun \u00e4iti",
+      "url": "https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C"
     },
     {
       "added_at": "2026-12-10 22:00:24",

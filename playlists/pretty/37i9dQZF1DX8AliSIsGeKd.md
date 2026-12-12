@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: KAUFMANN
 
-[Spotify](https://open.spotify.com/user/spotify) - 762,357 likes - 90 songs - 6 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 762,457 likes - 90 songs - 6 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 42 | [Pressure Tactics \- Radio Edit](https://open.spotify.com/track/4q588bDBhpWxBrdPBz5Lfb) | [Simina Grigoriu](https://open.spotify.com/artist/1PjzNHCXycxUqsP2yqFqhU) | [Pressure Tactics \(Radio Edit\)](https://open.spotify.com/album/25DIfsovbu9CYKMTgNfbyl) | 4:17 |
 | 43 | [Bad Habits](https://open.spotify.com/track/0r5VstU7kEA1Gx9SwBcTwb) | [BOg](https://open.spotify.com/artist/7FldCwBXVtA0TFbqxvaKZY) | [Bad Habits EP](https://open.spotify.com/album/6NbR8xCamOQi9wA8V3n8UT) | 4:56 |
 | 44 | [Ce Soir](https://open.spotify.com/track/7LQGrmsb9GV0yAcfMbajY5) | [Karla Blum](https://open.spotify.com/artist/5NSpferwNVudjza91NaBjO) | [Ce Soir](https://open.spotify.com/album/1CQjnCZAiekD3CIFjrPra7) | 3:00 |
-| 45 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN), [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
+| 45 | [Justice](https://open.spotify.com/track/4eU4Pk085Es5blKoIdIPO9) | [Adam Ten](https://open.spotify.com/artist/05tmGPn4fFdVpnsMt0YW5S), [Kino Todo](https://open.spotify.com/artist/2kzHzn9DTankt1OfK1U8ol), [Tair Haim](https://open.spotify.com/artist/00njTfiekrdi9mfQySPFDN) | [Justice](https://open.spotify.com/album/66PZsKSbQdB142A4fFt22D) | 3:45 |
 | 46 | [Til The Sun Comes Up](https://open.spotify.com/track/4DgPInOBtsoPJ9j65Kux4p) | [TH;EN](https://open.spotify.com/artist/6UbcuFp6HP6InTAbPASxff), [Carlo Whale](https://open.spotify.com/artist/42J0pSvJGXvErpfYL1Nodj) | [NEXT](https://open.spotify.com/album/2Un7shCgpuy0G8EUsFCB28) | 3:20 |
 | 47 | [The Portal](https://open.spotify.com/track/5jQJndGHgUi5HcbTi3gOjs) | [Charlotte de Witte](https://open.spotify.com/artist/1lJhME1ZpzsEa5M0wW6Mso), [Avalon](https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo), [GMS](https://open.spotify.com/artist/1jLsr1sNO2WshuzmSibSIt), [Age of Acid](https://open.spotify.com/artist/0YogsXKqBux48FK5lqYY9F) | [The Portal EP](https://open.spotify.com/album/1I1YX0pkJIFLYUF5JcEmph) | 10:42 |
 | 48 | [The Best](https://open.spotify.com/track/6OAqFX9eP52zz35KC2ZNVP) | [Wave Wave](https://open.spotify.com/artist/2jeqYJH4s0yEiqBpfer8s9), [Humans Musik](https://open.spotify.com/artist/3huzrC7mZ7tINmFf1g1hO0) | [The Best EP](https://open.spotify.com/album/15pGspATk2VDsoRIdNicub) | 3:20 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9j444F9NCBa.md) - [plain]
 
 > Soft instrumental piano covers of hit songs to relax and unwind.
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,312,963 likes - 140 songs - 6 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,313,135 likes - 140 songs - 6 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

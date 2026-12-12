@@ -203,6 +203,24 @@
     },
     {
       "album": {
+        "name": "Go! Go! Maniac (From \"K-ON!!) [Standard Edition]",
+        "url": "https://open.spotify.com/album/5maHQuODMLzWj5rduyZjjR"
+      },
+      "artists": [
+        {
+          "name": "Ho - Kago Tea Time",
+          "url": "https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251320,
+      "name": "Go ! Go ! Maniac - From \"K - On !!",
+      "url": "https://open.spotify.com/track/3rRkxwpRyCXMBVycFCnzET"
+    },
+    {
+      "album": {
         "name": "GO! GO! MANIAC",
         "url": "https://open.spotify.com/album/0t5SvO8PbUct9yZLE38Fbl"
       },
@@ -214,7 +232,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 251320,
       "name": "GO! GO! MANIAC",
       "url": "https://open.spotify.com/track/1wstHd1OmAsH1Sy9qcPhrk"

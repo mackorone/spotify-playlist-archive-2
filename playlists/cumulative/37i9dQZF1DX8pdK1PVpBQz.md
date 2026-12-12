@@ -1,6 +1,6 @@
 [pretty](/playlists/pretty/37i9dQZF1DX8pdK1PVpBQz.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DX8pdK1PVpBQz) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX8pdK1PVpBQz)
 
-### [Fresh Finds AU & NZ Best of 2026](https://open.spotify.com/playlist/37i9dQZF1DX8pdK1PVpBQz)
+### [Fresh Finds AU & NZ: Class of 2026](https://open.spotify.com/playlist/37i9dQZF1DX8pdK1PVpBQz)
 
 > Our Editors' picks of the best independent songs of 2026\. Cover: Swapmeet
 

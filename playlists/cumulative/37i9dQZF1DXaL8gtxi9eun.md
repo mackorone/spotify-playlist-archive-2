@@ -4,7 +4,7 @@
 
 > كل ما هو جديد في عالم البوب المصري\. الغلاف: رامي جمال
 
-609 songs - 1 day 11 hr 42 min
+610 songs - 1 day 11 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -538,6 +538,7 @@
 | [قال في حقي](https://open.spotify.com/track/19dsyTMSHs7MQTFwDGhuVv) | [bassma boussel](https://open.spotify.com/artist/6fxepvV4IKhI2gmoHrOiTP) | [قال في حقي](https://open.spotify.com/album/46v7vsj0UortqStmb0kEJg) | 3:20 | 2024-06-26 | 2024-12-20 |
 | [قصة حزينة](https://open.spotify.com/track/6DTRs4cgFF1Ge07IS1BAzP) | [Mo'men Omara](https://open.spotify.com/artist/0eFpI7LvGWyTZe6oqXBU86) | [قصة حزينة](https://open.spotify.com/album/5socFKkxFtJdjm3NV3g6rR) | 3:32 | 2026-07-06 | 2026-07-23 |
 | [قلب اسود](https://open.spotify.com/track/2dZWTzIFI8xPSlXms4HuXV) | [Bahaa Sultan](https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7) | [قلب اسود](https://open.spotify.com/album/7x6Ha87oPhmBuVDQoPEyHn) | 3:10 | 2023-01-11 | 2023-05-18 |
+| [قلبي قلبي قلبي](https://open.spotify.com/track/5P2ejuN6F3Y4ReO7vBJtjg) | [Mohamed Ramadan](https://open.spotify.com/artist/4CflzQprp6nZxKiv0t78tH), [Amr Mostafa](https://open.spotify.com/artist/6YZXwVnjrIIz9SlBd8l2Cg) | [قلبي قلبي قلبي](https://open.spotify.com/album/2WaTRdm1JyNQmXIYhQr4kE) | 3:39 | 2026-12-10 |  |
 | [قمر](https://open.spotify.com/track/2DHHUo0fxHjzNcepnyd5Qa) | [Karim Mohsen](https://open.spotify.com/artist/56JGGZouDaedckdIuTg98X) | [إبن الناس](https://open.spotify.com/album/4DBBNMMZW2Ogo66XYA6qBM) | 3:59 | 2026-10-09 | 2026-12-11 |
 | [كأنك روح](https://open.spotify.com/track/2cWbuTNS1hFMAm68UckTjF) | [Jannat](https://open.spotify.com/artist/3MpEY93FasSif1w2qbutch) | [كأنك روح](https://open.spotify.com/album/0HDthNAE3HtbilYhob9PAc) | 4:10 | 2024-12-06 | 2025-10-15 |
 | [كداب](https://open.spotify.com/track/1KK6btqSOoG2uW0dldinOx) | [Ramy Sabry](https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc) | [كداب](https://open.spotify.com/album/5l0kncVsCrQpzxC2vnbEkn) | 3:27 | 2024-08-09 | 2025-04-18 |

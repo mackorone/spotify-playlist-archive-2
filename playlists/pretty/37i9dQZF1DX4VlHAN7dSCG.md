@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 
 > 硬地主流都在開花！Cover: aDAN 薛詒丹
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,562 likes - 65 songs - 4 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,568 likes - 65 songs - 4 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4VlHAN7dSCG.md) - [plain]
 | 58 | [一起去看音樂祭](https://open.spotify.com/track/3e8EiNGCpBoQSfJeV4j5kY) | [庸俗救星Vulgar Savior](https://open.spotify.com/artist/0yxKjRdHdfEZvsypUkROaq) | [一起去看音樂祭](https://open.spotify.com/album/0oSoUrbmRJhnSgS5t9Urm9) | 3:27 |
 | 59 | [亞細亞的完美人生](https://open.spotify.com/track/4udajeFccLLOGWwFpTjWjL) | [溫室雜草](https://open.spotify.com/artist/6DZ6tvZTWTDO1vEBvUYfbP) | [衝突的意義](https://open.spotify.com/album/5bpFtxEeF9VKMkjkEX3OqH) | 4:31 |
 | 60 | [公路 Highway](https://open.spotify.com/track/0YJtFxp46guIz1Xsyi5VGQ) | [Elephant Gym](https://open.spotify.com/artist/2rqNUPgkBgbhcRabUQ5C9g) | [公路 Highway](https://open.spotify.com/album/1bMAMiSyDW96G6GZ1NSYtJ) | 3:23 |
-| 61 | [Somewhere In Winter \(失重\)](https://open.spotify.com/track/16OLHUQis8RFjWqlsImDOZ) | [Radio Mars](https://open.spotify.com/artist/7zfFkHBs5y9m83dIoptl7g), [Leah Dou](https://open.spotify.com/artist/7mShFo2eYgVBQFZBCilhtl) | [失重三部曲](https://open.spotify.com/album/2WKWm6tImPH04gtm0HVeSa) | 4:08 |
+| 61 | [Somewhere In Winter \(失重\)](https://open.spotify.com/track/16OLHUQis8RFjWqlsImDOZ) | [火星電臺](https://open.spotify.com/artist/7zfFkHBs5y9m83dIoptl7g), [Leah Dou](https://open.spotify.com/artist/7mShFo2eYgVBQFZBCilhtl) | [失重三部曲](https://open.spotify.com/album/2WKWm6tImPH04gtm0HVeSa) | 4:08 |
 | 62 | [我們擁有一扇門嗎 \(The moon\)](https://open.spotify.com/track/3xtGNtuQHUHZzVeT1u2cQo) | [房東的貓](https://open.spotify.com/artist/6oxtUCWftDouZzeso3oXcF) | [不擅生長的樹 \(Isness\)](https://open.spotify.com/album/0kn4pO4cNinQflBVYP7Ncu) | 3:25 |
 | 63 | [100 秒的紅燈](https://open.spotify.com/track/0NJh6C9p5trVG3R0S5UlMV) | [普通隊長](https://open.spotify.com/artist/5qJoZTy9eeE8I3U87jtHXo) | [100 秒的紅燈](https://open.spotify.com/album/2FkIYUkkY4MyfOoz90hVb7) | 2:54 |
 | 64 | [The March](https://open.spotify.com/track/6KydUqN346lqqY2nBx7y6j) | [連亞喆](https://open.spotify.com/artist/429U9T2kTbizvwpXBclX33) | [And Another Lake](https://open.spotify.com/album/3uAGGDNAvWsGTf9G4KHId9) | 3:52 |

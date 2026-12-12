@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Charlotte Franklin, The Empty Page, Fucked Up and more",
+  "description": "With The Empty Page, Evil Level Live, Fucked Up and more",
   "name": "DePitcha Radio",
   "tracks": [
     {
@@ -1660,7 +1660,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 166000,
       "name": "As the Crow Flies",
       "url": "https://open.spotify.com/track/3K0KZrXYJbtybKoZ5msr0C"
@@ -2010,7 +2010,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 235776,
       "name": "Bad Habits",
       "url": "https://open.spotify.com/track/6RBC8T2YIBmxrVeOYLiu4b"
@@ -5580,7 +5580,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 185723,
       "name": "Cup Runneth",
       "url": "https://open.spotify.com/track/6HRpDuw0hiO1EN2PmnCZks"
@@ -5718,7 +5718,7 @@
       ],
       "date_added": "2026-08-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 192500,
       "name": "d.e.v.i.l.",
       "url": "https://open.spotify.com/track/5PRxkm0gd73d329Qd5b77f"
@@ -6252,7 +6252,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 269890,
       "name": "Death On Our Side",
       "url": "https://open.spotify.com/track/1Ssg2WUo8dEzTWLVzxGieF"
@@ -7448,7 +7448,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 186600,
       "name": "E V E",
       "url": "https://open.spotify.com/track/7GKd6yoUxLoUBxFIMGRYHK"
@@ -7870,7 +7870,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 460294,
       "name": "Empty Is the Hand That Clings to Hope",
       "url": "https://open.spotify.com/track/0CUtVaZYrgVAVmALXwjqLF"
@@ -9320,7 +9320,7 @@
       ],
       "date_added": "2026-03-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 282551,
       "name": "For Now",
       "url": "https://open.spotify.com/track/1oM2pOdX6TNoMeNcm5u1H5"
@@ -9900,7 +9900,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 227784,
       "name": "Geez Louise",
       "url": "https://open.spotify.com/track/2EDwO5vDLmQltn8RL5doH9"
@@ -16580,7 +16580,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 176860,
       "name": "Mustard",
       "url": "https://open.spotify.com/track/5anD4E5O74aMC6fYKZEZaD"
@@ -19729,6 +19729,24 @@
     },
     {
       "album": {
+        "name": "Inevitable",
+        "url": "https://open.spotify.com/album/4A5eBAm2MUKwVNzWqDX0LA"
+      },
+      "artists": [
+        {
+          "name": "Awake & Dreaming",
+          "url": "https://open.spotify.com/artist/69l0PZ2GVnFBrLRmtaZMGc"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225799,
+      "name": "Rewire",
+      "url": "https://open.spotify.com/track/47dpTGOlAEbGDWW7bcqws0"
+    },
+    {
+      "album": {
         "name": "Rewire",
         "url": "https://open.spotify.com/album/5gYJm819FeFlp45NvwHQMb"
       },
@@ -21818,7 +21836,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 280142,
       "name": "Sleep",
       "url": "https://open.spotify.com/track/4dfDCoMMgtBT7HnQvI8n7t"
@@ -23722,7 +23740,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 152539,
       "name": "take it on the chin",
       "url": "https://open.spotify.com/track/5IQgRfNcG73W0znBVzUD4Q"
@@ -25856,6 +25874,24 @@
       "duration_ms": 296586,
       "name": "Thorns In Despair",
       "url": "https://open.spotify.com/track/3wZX3CoSWVuUSG1SrpoBE8"
+    },
+    {
+      "album": {
+        "name": "Ghost Talk Show",
+        "url": "https://open.spotify.com/album/43tmU4MeqU9aYjdKrKDPeT"
+      },
+      "artists": [
+        {
+          "name": "Mark Cee",
+          "url": "https://open.spotify.com/artist/6Q7xRzQLHqNwnAQKpk2Tf0"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187193,
+      "name": "Thought I Saw You Yesterday",
+      "url": "https://open.spotify.com/track/0edoWf1oN8nihbLs0t5cgf"
     },
     {
       "album": {

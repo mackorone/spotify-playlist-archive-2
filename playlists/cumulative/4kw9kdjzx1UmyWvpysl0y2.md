@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,355 songs - 3 day 3 hr 2 min
+1,356 songs - 3 day 3 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1313,6 +1313,7 @@
 | [where did you go](https://open.spotify.com/track/38j9LlW18hlTjc9bulORkm) | [oncor](https://open.spotify.com/artist/63xSD9oz9Y7hM7HXCSEydX), [Conro](https://open.spotify.com/artist/1BAdSa5cdtCNLbvT7gWmtJ) | [where did you go](https://open.spotify.com/album/6pZUtqnGuOECXYvYiKAabd) | 2:55 | 2025-04-22 | 2025-07-15 |
 | [Where Does The Light Go](https://open.spotify.com/track/1ISIClvWD9oMrOL5BLBoal) | [ORACLE](https://open.spotify.com/artist/3gZrJ9QnqxKlSdZAkT54aF), [Holochrome](https://open.spotify.com/artist/4J8ZCyRxfI3y0mqQhfmGbQ) | [Where Does The Light Go](https://open.spotify.com/album/10fHBAh5NqGghBoiBGTiz3) | 3:42 | 2024-01-23 | 2024-04-12 |
 | [Where My Heart Is](https://open.spotify.com/track/3DEs5CDPtlpBx0NelrxXTE) | [Koven](https://open.spotify.com/artist/3UCbp6D1lvILlxRJT9LnFa) | [Where My Heart Is / Time Is On Our Side](https://open.spotify.com/album/0aiSLg8rZBW1fJWZzzLV6j) | 3:26 | 2025-02-13 | 2025-05-08 |
+| [Wherever I May Roam Dub](https://open.spotify.com/track/7uN0A5WH32KBeoj6NPM56Z) | [Mary Droppinz](https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS) | [Wherever I May Roam Dub](https://open.spotify.com/album/32NlqzGkfLJRmfyd8LQmBr) | 1:42 | 2026-12-11 |  |
 | [Wherever You Go](https://open.spotify.com/track/3azfPD8DGtZRjcYNjPA8HR) | [Shingo Nakamura](https://open.spotify.com/artist/58zz0VTpGNHn7MGTlW2cxQ) | [Wherever You Go](https://open.spotify.com/album/0keuvwVV0uuUmaMZX9C6o6) | 4:27 | 2023-07-17 | 2023-12-14 |
 | [WHIPLASH](https://open.spotify.com/track/6nRw81vRRVM2cuU0yB08q3) | [longstoryshort](https://open.spotify.com/artist/1ExbGBgD1r1eRfFlVyAWWl), [Skybreak](https://open.spotify.com/artist/2858y2JiMYIst8dY4WXGi3) | [WHIPLASH](https://open.spotify.com/album/5Kvs6QtVAMvmrAaOdkvZY4) | 2:34 | 2026-07-27 |  |
 | [White Lie](https://open.spotify.com/track/05W5WSaPyW5GCiNY5gOuyH) | [Haywyre](https://open.spotify.com/artist/7aUSp5cOZlwEtd5zPC795k) | [White Lie](https://open.spotify.com/album/6g3FQBSHayd37yO3a77AIH) | 3:18 | 2023-11-16 | 2024-02-29 |

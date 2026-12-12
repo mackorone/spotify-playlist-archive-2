@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2026-10-24",
-  "description": "The best music videos in Black music. Cover: Chxrry",
+  "description": "The best music videos in Black music. Cover: Shenseea and Skillibeng",
   "name": "Frequency Music Videos",
   "tracks": [
     {
@@ -535,6 +535,40 @@
     },
     {
       "album": {
+        "name": "Lowkey (with Skillibeng & Shenseea)",
+        "url": "https://open.spotify.com/album/6VRIynUAbm7Qy2YjcZK9wy"
+      },
+      "artists": [
+        {
+          "name": "Silent Addy",
+          "url": "https://open.spotify.com/artist/2myuqB0gKAo75dE2eSWgzt"
+        },
+        {
+          "name": "Skillibeng",
+          "url": "https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst"
+        },
+        {
+          "name": "Shenseea",
+          "url": "https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB"
+        },
+        {
+          "name": "Disco Neil",
+          "url": "https://open.spotify.com/artist/1HSo2p6kMvBVyt5BZay3r0"
+        },
+        {
+          "name": "Bashment",
+          "url": "https://open.spotify.com/artist/6q6II3boTwoBG0jP88smLb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129600,
+      "name": "Lowkey (with Skillibeng & Shenseea)",
+      "url": "https://open.spotify.com/track/4k30FYXVB3zXIr6oAJmam3"
+    },
+    {
+      "album": {
         "name": "Man I Need",
         "url": "https://open.spotify.com/album/4oAhKpfMVpiMDKqnMHha7Q"
       },
@@ -894,7 +928,7 @@
       ],
       "date_added": "2026-10-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 148991,
       "name": "Tell Everybody (feat. Leon Thomas)",
       "url": "https://open.spotify.com/track/2BewxbxoGj2w6xIsz5CTn0"

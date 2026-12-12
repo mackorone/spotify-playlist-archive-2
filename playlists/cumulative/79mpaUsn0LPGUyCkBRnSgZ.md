@@ -4,7 +4,7 @@
 
 > albums i plan to listen to eventually
 
-1,299 songs - 3 day 11 hr 53 min
+1,300 songs - 3 day 11 hr 56 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -693,6 +693,7 @@
 | [Manhattan](https://open.spotify.com/track/0dYTYyBD0j1neoklCctt1s) | [Jerskin Fendrix](https://open.spotify.com/artist/42ktBPs67SvwvkWZDtn6TW) | [Winterreise](https://open.spotify.com/album/23tjIW6fzlYMWfc55QHSAs) | 7:26 | 2024-03-25 | 2024-06-10 |
 | [Manifesto](https://open.spotify.com/track/5i2859ZJXGPOzDwdZSOMiH) | [Roxy Music](https://open.spotify.com/artist/3fhOTtm0LBJ3Ojn4hIljLo) | [Manifesto](https://open.spotify.com/album/1LDD2nUQ17tm1WMchsevtp) | 5:29 | 2026-04-17 |  |
 | [Manning Fireworks](https://open.spotify.com/track/6Ge9RrMoV65nlpjQ5YJOut) | [MJ Lenderman](https://open.spotify.com/artist/4tK6Z8fK7Sc9133byjPGIT) | [Manning Fireworks](https://open.spotify.com/album/1bKiiYGt1fzm9YMlTnUqpN) | 2:59 | 2024-09-09 | 2025-01-04 |
+| [Marathon](https://open.spotify.com/track/6puUGAjOIgcyfrHsXX7KcE) | [Brittle Brian](https://open.spotify.com/artist/4CfYfkJD8Q8ct0nAi0S83z) | [Biodiesel](https://open.spotify.com/album/2pcbZi4lBGfNGhkCbiqnY3) | 2:58 | 2026-12-12 |  |
 | [Marching Bands of Manhattan](https://open.spotify.com/track/7xBWYN1Dzciatr34K6sfDh) | [Death Cab for Cutie](https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx) | [Plans](https://open.spotify.com/album/1NFGnxmeIEBakre4DvLaJq) | 4:12 | 2025-03-29 | 2025-06-22 |
 | [Margaret vs\. Pauline](https://open.spotify.com/track/7zp9Uj66my5wUpdH1FTfy9) | [Neko Case](https://open.spotify.com/artist/4Cedjq5BQL3MhapRvDpFED) | [Fox Confessor Brings The Flood \(Bonus Track Version\)](https://open.spotify.com/album/5yIiFmVkza1N3ddMtftxIZ) | 2:52 | 2023-02-21 | 2023-12-14 |
 | [Mark](https://open.spotify.com/track/6BsTlSVCXUdFtRIfrEgNOb) | [Oodelally](https://open.spotify.com/artist/7piVtviIq966XiLLF3luGJ) | [TURN IT DOWN THE NOISE](https://open.spotify.com/album/40djNW271r1VC244DH7Wdf) | 3:03 | 2026-10-11 |  |

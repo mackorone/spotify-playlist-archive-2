@@ -1,12 +1,12 @@
 {
   "description": "FREE SUBMISSIONS - Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music. Just submit via my linktree: https:&#x2F;&#x2F;linktr.ee&#x2F;Anythings.Possible.Music",
-  "num_followers": 6375,
+  "num_followers": 6374,
   "original_name": "All New Music",
   "owner": {
     "name": "Anything's Possible Music",
     "url": "https://open.spotify.com/user/ashdown1981"
   },
-  "snapshot_id": "AAA+wWw8CdoIgejgXfaJo7l9Jh8gnk9o",
+  "snapshot_id": "AAA+xcx1gTRurIT5mfkpZMLveCQ3NKp3",
   "tracks": [
     {
       "added_at": "2026-10-10 05:54:07",
@@ -3979,6 +3979,70 @@
       "duration_ms": 206390,
       "name": "Hedwig's theme from Harry Potter",
       "url": "https://open.spotify.com/track/7CID9wdCjxyG7EEAkkYd4k"
+    },
+    {
+      "added_at": "2026-12-11 13:49:31",
+      "album": {
+        "name": "Fique Por Aqui",
+        "url": "https://open.spotify.com/album/1M9y8KC0RyDEA9FymMqX6H"
+      },
+      "artists": [
+        {
+          "name": "It's Med",
+          "url": "https://open.spotify.com/artist/64Ddv8RnlRKoyjLWu0Y87c"
+        }
+      ],
+      "duration_ms": 161100,
+      "name": "Fique Por Aqui",
+      "url": "https://open.spotify.com/track/3FYc5ApgX0PssUTpq1GqH7"
+    },
+    {
+      "added_at": "2026-12-11 13:49:46",
+      "album": {
+        "name": "Wonferful Surprise",
+        "url": "https://open.spotify.com/album/0fZDT1NB7R1fDeZ6mdIgu4"
+      },
+      "artists": [
+        {
+          "name": "Jeff Hodges",
+          "url": "https://open.spotify.com/artist/3SCHhsM28MJlBwXHmtvgJN"
+        }
+      ],
+      "duration_ms": 166438,
+      "name": "Wonferful Surprise",
+      "url": "https://open.spotify.com/track/2SeKv4Wkv1DrZZJWo8FY2k"
+    },
+    {
+      "added_at": "2026-12-11 13:53:07",
+      "album": {
+        "name": "found",
+        "url": "https://open.spotify.com/album/3gWbx9o6GRm4sm10vnsNgc"
+      },
+      "artists": [
+        {
+          "name": "dee",
+          "url": "https://open.spotify.com/artist/3OMiHcMmeIg0IPkiAPMuKL"
+        }
+      ],
+      "duration_ms": 184120,
+      "name": "aether",
+      "url": "https://open.spotify.com/track/6NT61rT6sPQUElSxlU9sN2"
+    },
+    {
+      "added_at": "2026-12-11 13:54:23",
+      "album": {
+        "name": "Driftline",
+        "url": "https://open.spotify.com/album/5gI1wt7cOi3jNWFDopSi3k"
+      },
+      "artists": [
+        {
+          "name": "Nelida Oyma",
+          "url": "https://open.spotify.com/artist/0Lz7pU7JVdR7ZA8K4m264J"
+        }
+      ],
+      "duration_ms": 217150,
+      "name": "Driftline",
+      "url": "https://open.spotify.com/track/4FHeCPvEtthldBryDpn1na"
     }
   ],
   "unique_name": "All New Music",

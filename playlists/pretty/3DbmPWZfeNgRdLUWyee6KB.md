@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,346 likes - 128 songs - 7 hr 47 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 133 songs - 8 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -136,5 +136,10 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 126 | [Two Souls](https://open.spotify.com/track/0y0ykZ1dkGc38jen90qV1j) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [Two Souls](https://open.spotify.com/album/3j90ztJwBxuyHuXoibG5Pa) | 4:00 |
 | 127 | [Страшная сила](https://open.spotify.com/track/4Pd2JFchSJb8svVhszInOF) | [два человека](https://open.spotify.com/artist/7gGbw0UB6Ce83qzGSKsKqJ) | [Страшная сила](https://open.spotify.com/album/3vO07Fxz9h4RciOjjCEOBo) | 3:41 |
 | 128 | [Todo va a salir bien](https://open.spotify.com/track/6VZzhC7afhXcilHde5w6BG) | [LuzAzuL](https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I) | [Todo va a salir bien](https://open.spotify.com/album/2XUEtNtVxkcSZMwefZfJrz) | 3:15 |
+| 129 | [Himmel Dabei](https://open.spotify.com/track/52kFV36gOf7BK8jxaVF7ay) | [CLARASCHEIN](https://open.spotify.com/artist/3G6VR0fzmyjvNSxZx6480w) | [Himmel Dabei](https://open.spotify.com/album/3Wc6YLmrhnwgs13wXgAoOR) | 3:14 |
+| 130 | [Fäller tårar](https://open.spotify.com/track/0ItHZ8fIm8XwiQjcYVafFC) | [Nitton 11](https://open.spotify.com/artist/1iYrEuHNYFQc7pOVCPxM6k) | [Med eller utan dig](https://open.spotify.com/album/1HcKegYF1aQUjyEccPW2AU) | 2:25 |
+| 131 | [I Said Goodbye](https://open.spotify.com/track/0OSdywXcwlIN6q5P4glJJS) | [Burton Badman](https://open.spotify.com/artist/1kSiVL0AysDQHiEFuhk3dm) | [Crazy Chemistry](https://open.spotify.com/album/0J23Fv2L7xHyQ8TyKJamHc) | 3:51 |
+| 132 | [entiéndelo, estarás bien](https://open.spotify.com/track/17npZok1ttvsKJz82pOJ5y) | [Dalid](https://open.spotify.com/artist/6aiek2JWkjuChjHfsUa92N) | [entiéndelo, estarás bien](https://open.spotify.com/album/6kIKxpp9OtwCMTFZt3ycN3) | 3:46 |
+| 133 | [A Different Kind Of Joy](https://open.spotify.com/track/2iMuIb5gWHMZF1UBhccf38) | [Vicz GeoHam](https://open.spotify.com/artist/1t5itTb1ZUb5ToCBQR9V1R) | [A Different Kind Of Joy](https://open.spotify.com/album/1HqZynSHGHLD4HISZqboLB) | 3:44 |
 
-Snapshot ID: `AAAaYOpFQTZ07PCRn9Hyd79lxeyHg78V`
+Snapshot ID: `AAAaZcwLluGRzzik1Oyqu24Mpfo6vR4P`

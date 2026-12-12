@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdXCsPyv961B.md) - [plain]
 
 > <a href="spotify:watch\-feed:story:1JOR7F4n6zIjqZ7gF8dfM8">Ei abbiamo qualcosa da dirti sull'indie di quest'anno, clicca qui dai</a>    🥹 Cover: Angelica Bove
 
-[Spotify](https://open.spotify.com/user/spotify) - 18,880 likes - 65 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 18,892 likes - 65 songs - 3 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdXCsPyv961B.md) - [plain]
 | 64 | [PIANGI DAL VIVO](https://open.spotify.com/track/6awDBKYbJQQ8iIfbXtBoco) | [Mazzariello](https://open.spotify.com/artist/2EvBrGxfXTPDSZLkYAeiO1) | [GRANDI SUCCESSI](https://open.spotify.com/album/0YCxr5WiOLY1xQp79275Dn) | 2:52 |
 | 65 | [Mamma Mezzanotte](https://open.spotify.com/track/4pDdlC0APzRn8C9mcEUJk4) | [Zara Colombo](https://open.spotify.com/artist/0UieFG2dymbbVECj27mBcx) | [Madre Lingua](https://open.spotify.com/album/1naMbMqwfCgeIRsBmaue8x) | 2:47 |
 
-Snapshot ID: `AAAAAJ3a4Yd6efsnpyva1MDVOm/hmVOV`
+Snapshot ID: `AAAAABZIoLiDgYMikRGtz+Z02ZJCIWxq`

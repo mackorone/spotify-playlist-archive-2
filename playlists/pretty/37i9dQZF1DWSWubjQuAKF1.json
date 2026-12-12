@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Polka",
-  "num_followers": 26867,
+  "num_followers": 26889,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -211,22 +211,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "liminal?",
-        "url": "https://open.spotify.com/album/19sZSR3N2gmjYAvYC0i04O"
-      },
-      "artists": [
-        {
-          "name": "bartek turski",
-          "url": "https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR"
-        }
-      ],
-      "duration_ms": 159999,
-      "name": "liminal?",
-      "url": "https://open.spotify.com/track/3vmGvIxO2H1fIGyq4Q5pbR"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "Fall In Love With Me",
         "url": "https://open.spotify.com/album/0ubfpcm64JcRxzcswazYdj"
       },
@@ -239,6 +223,22 @@
       "duration_ms": 168685,
       "name": "Fall In Love With Me",
       "url": "https://open.spotify.com/track/0jXng1BPR8uiwt4v0rb16F"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "liminal?",
+        "url": "https://open.spotify.com/album/19sZSR3N2gmjYAvYC0i04O"
+      },
+      "artists": [
+        {
+          "name": "bartek turski",
+          "url": "https://open.spotify.com/artist/5HArWtrcYhpxplTtZ848wR"
+        }
+      ],
+      "duration_ms": 159999,
+      "name": "liminal?",
+      "url": "https://open.spotify.com/track/3vmGvIxO2H1fIGyq4Q5pbR"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -327,22 +327,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "DESZCZOWE DNI",
-        "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
-      },
-      "artists": [
-        {
-          "name": "FANKA",
-          "url": "https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg"
-        }
-      ],
-      "duration_ms": 170769,
-      "name": "DESZCZOWE DNI",
-      "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "CHODZI MI TYLKO O CIEBIE",
         "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
       },
@@ -355,6 +339,22 @@
       "duration_ms": 192000,
       "name": "CHODZI MI TYLKO O CIEBIE",
       "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "DESZCZOWE DNI",
+        "url": "https://open.spotify.com/album/2pf5ReLVqOuttfhzAr4g4j"
+      },
+      "artists": [
+        {
+          "name": "FANKA",
+          "url": "https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg"
+        }
+      ],
+      "duration_ms": 170769,
+      "name": "DESZCZOWE DNI",
+      "url": "https://open.spotify.com/track/0orsG9bSOEiG0EDB6ujAEU"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -439,18 +439,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Ojciec",
-        "url": "https://open.spotify.com/album/6djqQIwf8OpYjzATZf7tCx"
+        "name": "Po/wieje",
+        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
       },
       "artists": [
         {
-          "name": "Kamil Hussein",
-          "url": "https://open.spotify.com/artist/2MqM2nYRVxkDzcFsAxwD9A"
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
         }
       ],
-      "duration_ms": 246683,
-      "name": "Ojciec",
-      "url": "https://open.spotify.com/track/5w8OlXrEsSfusHUYWeWUmv"
+      "duration_ms": 206522,
+      "name": "N\u00f3w",
+      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -471,18 +471,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Po/wieje",
-        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
+        "name": "Ojciec",
+        "url": "https://open.spotify.com/album/6djqQIwf8OpYjzATZf7tCx"
       },
       "artists": [
         {
-          "name": "maks.tachasiuk",
-          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+          "name": "Kamil Hussein",
+          "url": "https://open.spotify.com/artist/2MqM2nYRVxkDzcFsAxwD9A"
         }
       ],
-      "duration_ms": 206522,
-      "name": "N\u00f3w",
-      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
+      "duration_ms": 246683,
+      "name": "Ojciec",
+      "url": "https://open.spotify.com/track/5w8OlXrEsSfusHUYWeWUmv"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -523,6 +523,22 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "\u0106ma",
+        "url": "https://open.spotify.com/album/752dJX2tObnNhUP27eTsXT"
+      },
+      "artists": [
+        {
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+        }
+      ],
+      "duration_ms": 210151,
+      "name": "\u0106ma",
+      "url": "https://open.spotify.com/track/6SUKuGQeaGwac3lCt1c86N"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "luvvv<3",
         "url": "https://open.spotify.com/album/4hGf7Tx2EYgdb4wzDI9oay"
       },
@@ -551,22 +567,6 @@
       "duration_ms": 183829,
       "name": "PRZEZ PRZYPADEK",
       "url": "https://open.spotify.com/track/23BvVrhz0PtNYyIx1dd5MD"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "\u0106ma",
-        "url": "https://open.spotify.com/album/752dJX2tObnNhUP27eTsXT"
-      },
-      "artists": [
-        {
-          "name": "maks.tachasiuk",
-          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
-        }
-      ],
-      "duration_ms": 210151,
-      "name": "\u0106ma",
-      "url": "https://open.spotify.com/track/6SUKuGQeaGwac3lCt1c86N"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -627,22 +627,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "To zabola\u0142o",
-        "url": "https://open.spotify.com/album/0q568p4Sn8OPCA1J9Y8vnn"
-      },
-      "artists": [
-        {
-          "name": "Nita",
-          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
-        }
-      ],
-      "duration_ms": 193846,
-      "name": "To zabola\u0142o",
-      "url": "https://open.spotify.com/track/3rJJtexpt4wYgbBd92jpgE"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
         "url": "https://open.spotify.com/album/5Dxrh7sIALavUQhIyGHLjq"
       },
@@ -655,6 +639,22 @@
       "duration_ms": 215000,
       "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
       "url": "https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "To zabola\u0142o",
+        "url": "https://open.spotify.com/album/0q568p4Sn8OPCA1J9Y8vnn"
+      },
+      "artists": [
+        {
+          "name": "Nita",
+          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
+        }
+      ],
+      "duration_ms": 193846,
+      "name": "To zabola\u0142o",
+      "url": "https://open.spotify.com/track/3rJJtexpt4wYgbBd92jpgE"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -695,6 +695,26 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "Dzie\u0144 jeden w roku",
+        "url": "https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce"
+      },
+      "artists": [
+        {
+          "name": "Evelina Ross",
+          "url": "https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw"
+        },
+        {
+          "name": "DrySkull",
+          "url": "https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp"
+        }
+      ],
+      "duration_ms": 177777,
+      "name": "Dzie\u0144 jeden w roku",
+      "url": "https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "ZANIM SI\u0118 \u015aCIEMNI",
         "url": "https://open.spotify.com/album/5m7vwh9MirmjOOuW2s7NvN"
       },
@@ -731,26 +751,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Dzie\u0144 jeden w roku",
-        "url": "https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce"
-      },
-      "artists": [
-        {
-          "name": "Evelina Ross",
-          "url": "https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw"
-        },
-        {
-          "name": "DrySkull",
-          "url": "https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp"
-        }
-      ],
-      "duration_ms": 177777,
-      "name": "Dzie\u0144 jeden w roku",
-      "url": "https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "Nie m\u00f3wcie mi jak mam kocha\u0107",
         "url": "https://open.spotify.com/album/6lgDBd3oRzkmCAqP5zAqJK"
       },
@@ -767,22 +767,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Away",
-        "url": "https://open.spotify.com/album/1Po0QBhBPS3stIPt6GylQ0"
+        "name": "Trzeba si\u0119\u2026",
+        "url": "https://open.spotify.com/album/1r31qlAanq0JBgetG8AwAG"
       },
       "artists": [
         {
-          "name": "Pola",
-          "url": "https://open.spotify.com/artist/35TNTrLhxCXmfO4wL4IWUa"
-        },
-        {
-          "name": "SHD\u00d8W",
-          "url": "https://open.spotify.com/artist/1k4FU2VP9e8I3yY9tz3Stt"
+          "name": "Daniel Godson",
+          "url": "https://open.spotify.com/artist/7ruGjTmqO10lSqHWRIchnU"
         }
       ],
-      "duration_ms": 133333,
-      "name": "Away",
-      "url": "https://open.spotify.com/track/2v3Xu59V4lqBZvYvL5a8fb"
+      "duration_ms": 147160,
+      "name": "Trzeba si\u0119\u2026",
+      "url": "https://open.spotify.com/track/5wMlCo2XL79uedaRppRVxt"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -807,18 +803,22 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Trzeba si\u0119\u2026",
-        "url": "https://open.spotify.com/album/1r31qlAanq0JBgetG8AwAG"
+        "name": "Away",
+        "url": "https://open.spotify.com/album/1Po0QBhBPS3stIPt6GylQ0"
       },
       "artists": [
         {
-          "name": "Daniel Godson",
-          "url": "https://open.spotify.com/artist/7ruGjTmqO10lSqHWRIchnU"
+          "name": "Pola",
+          "url": "https://open.spotify.com/artist/35TNTrLhxCXmfO4wL4IWUa"
+        },
+        {
+          "name": "SHD\u00d8W",
+          "url": "https://open.spotify.com/artist/1k4FU2VP9e8I3yY9tz3Stt"
         }
       ],
-      "duration_ms": 147160,
-      "name": "Trzeba si\u0119\u2026",
-      "url": "https://open.spotify.com/track/5wMlCo2XL79uedaRppRVxt"
+      "duration_ms": 133333,
+      "name": "Away",
+      "url": "https://open.spotify.com/track/2v3Xu59V4lqBZvYvL5a8fb"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -927,6 +927,26 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "Gdy dotkn\u0119 dna",
+        "url": "https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h"
+      },
+      "artists": [
+        {
+          "name": "Anastazja",
+          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+        },
+        {
+          "name": "Dizzma",
+          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+        }
+      ],
+      "duration_ms": 162034,
+      "name": "Gdy dotkn\u0119 dna",
+      "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "sad, alone?",
         "url": "https://open.spotify.com/album/2xWTvIrhyf2SZg3hAIyh0q"
       },
@@ -963,22 +983,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Parasolka",
-        "url": "https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C"
-      },
-      "artists": [
-        {
-          "name": "Nita",
-          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
-        }
-      ],
-      "duration_ms": 185986,
-      "name": "Parasolka",
-      "url": "https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "brzydkie rzeczy ona robi tak \u0142adnie",
         "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
       },
@@ -995,6 +999,22 @@
       "duration_ms": 183972,
       "name": "brzydkie rzeczy ona robi tak \u0142adnie",
       "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "Parasolka",
+        "url": "https://open.spotify.com/album/1V2yU8T8TMLdo11yrkws3C"
+      },
+      "artists": [
+        {
+          "name": "Nita",
+          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
+        }
+      ],
+      "duration_ms": 185986,
+      "name": "Parasolka",
+      "url": "https://open.spotify.com/track/7ArKXOg6lAKARi5xC1QkEZ"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -1099,38 +1119,22 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Gdy dotkn\u0119 dna",
-        "url": "https://open.spotify.com/album/2lzTR7HwboLHWUPheaRL4h"
+        "name": "Tego typu",
+        "url": "https://open.spotify.com/album/0OTUhLe3nxPa2el3u87pCb"
       },
       "artists": [
         {
-          "name": "Anastazja",
-          "url": "https://open.spotify.com/artist/7FUSTVgPrNPjB3I3QYPby3"
+          "name": "Ana Andrzejewska",
+          "url": "https://open.spotify.com/artist/2D37AVlAm1JBWFTpMfjJpW"
         },
         {
-          "name": "Dizzma",
-          "url": "https://open.spotify.com/artist/7EaDsPGE5PcfbaqySXxzU1"
+          "name": "Wuja HZG",
+          "url": "https://open.spotify.com/artist/5fvxRg4qqtJ72QdsCOotTj"
         }
       ],
-      "duration_ms": 162034,
-      "name": "Gdy dotkn\u0119 dna",
-      "url": "https://open.spotify.com/track/50lnX7OKiWqpVhLepRf02P"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "pelagia",
-        "url": "https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS"
-      },
-      "artists": [
-        {
-          "name": "shama",
-          "url": "https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI"
-        }
-      ],
-      "duration_ms": 190000,
-      "name": "pelagia",
-      "url": "https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR"
+      "duration_ms": 171000,
+      "name": "Tego typu",
+      "url": "https://open.spotify.com/track/3QrTNMNIxbd4pp6iiCwqyQ"
     }
   ],
   "unique_name": "up next",

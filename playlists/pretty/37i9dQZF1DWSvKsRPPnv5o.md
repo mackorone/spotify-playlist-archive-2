@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 
 > Holdin' it down for the westside\. Cover: Drakeo The Ruler
 
-[Spotify](https://open.spotify.com/user/spotify) - 748,471 likes - 102 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 748,394 likes - 102 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSvKsRPPnv5o.md) - [plain]
 | 15 | [MISS MY DAWG \(feat\. Drake\)](https://open.spotify.com/track/0r1Az9a4ReL7dpBvtHjq5A) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx), [Drake](https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4) | [COCOON](https://open.spotify.com/album/53KzNbmfx39uABoUZ3VGNL) | 3:08 |
 | 16 | [Black Bandana](https://open.spotify.com/track/655CvpZ5IlPksoSNS6V4qq) | [Molly Santana](https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU), [Che](https://open.spotify.com/artist/5A7T1LAGJg5NXySBoIKUmF) | [Black Punk](https://open.spotify.com/album/2MsrhQ8K9Qc2l8AeSnAOJT) | 2:38 |
 | 17 | [MONDAY TO SUNDAY](https://open.spotify.com/track/36YX3cTVlxZBoGBU38TvqH) | [Mark Lux](https://open.spotify.com/artist/29fuOxHZkxmYqLIpBjE7V5), [Kalan.FrFr](https://open.spotify.com/artist/47TMF0JlFsz01KilGzc5Ly) | [Left Coast Musical](https://open.spotify.com/album/1iOIGyzabO6I551157GqZ7) | 3:07 |
-| 18 | [For The Night](https://open.spotify.com/track/65yPDXMp4y10h03H8oplkn) | [Compton Av](https://open.spotify.com/artist/4ifWa8uYjvbxB4ouf9XbW5) | [For The Night](https://open.spotify.com/album/3Exth3DFMOUUvlVrQoUdnE) | 2:22 |
+| 18 | [For The Night](https://open.spotify.com/track/65yPDXMp4y10h03H8oplkn) | [Compton Av](https://open.spotify.com/artist/4ifWa8uYjvbxB4ouf9XbW5), [MyGuyMars](https://open.spotify.com/artist/0oH03sDsnxkWo7jFl6nZQ6) | [For The Night](https://open.spotify.com/album/3Exth3DFMOUUvlVrQoUdnE) | 2:22 |
 | 19 | [REAL NIGGA HOLIDAY 2](https://open.spotify.com/track/44PxB16RrXH9LpyOdnYOmd) | [Lil Bean](https://open.spotify.com/artist/3OrXU7Z906hHdbG5fTQ6Ef) | [JOBS NOT FINISHED.](https://open.spotify.com/album/3rALwUtTCpdqgYtZxIQ3SE) | 2:21 |
 | 20 | [Bump Her Down](https://open.spotify.com/track/5CQDqSjtguI2k94hjYvlP2) | [Stunna Girl](https://open.spotify.com/artist/4eEkR7IDAXyGngHvnJZpdV) | [Bump Her Down](https://open.spotify.com/album/2eZz7ih6YwDs8dRZI1HOiV) | 3:07 |
 | 21 | [Kingpins Theory](https://open.spotify.com/track/0JiAn6K4rCO5OvMoFe6MG0) | [Kurupt](https://open.spotify.com/artist/6NyJIFHAePjHR1pFxwisqz), [Hus KingPin](https://open.spotify.com/artist/4IBACd17ekILQx6xdtKxyI), [Rakim](https://open.spotify.com/artist/3PyWEKLWI0vHPmoNrIX0QE), [Xzibit](https://open.spotify.com/artist/4tujQJicOnuZRLiBFdp3Ou) | [Kingpins Theory](https://open.spotify.com/album/5gVWraEsvUXjAWStSuIstU) | 4:58 |

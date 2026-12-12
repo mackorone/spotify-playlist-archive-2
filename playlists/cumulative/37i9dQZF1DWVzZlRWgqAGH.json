@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2019-09-29",
-  "description": "TOBi and music for your soul. ",
+  "description": "Prince and music for your soul. ",
   "name": "BUTTER",
   "tracks": [
     {
@@ -1978,6 +1978,24 @@
       "duration_ms": 222920,
       "name": "Another Day Another Moon",
       "url": "https://open.spotify.com/track/4SKY9UeWcdV3stPDXjNxUO"
+    },
+    {
+      "album": {
+        "name": "3121 (Expanded Edition)",
+        "url": "https://open.spotify.com/album/5Gj6SZqTqYVwjFVPYX9ac3"
+      },
+      "artists": [
+        {
+          "name": "Prince",
+          "url": "https://open.spotify.com/artist/5a2EaR3hamoenG9rDuVn8j"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225210,
+      "name": "Another Girl",
+      "url": "https://open.spotify.com/track/3xbLUYSOKEbJ4l7AbzfOfN"
     },
     {
       "album": {
@@ -12010,7 +12028,7 @@
       ],
       "date_added": "2026-10-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 267250,
       "name": "Four Seasons",
       "url": "https://open.spotify.com/track/3I0KpA2i14kXzK0ggPWp3J"
@@ -16470,6 +16488,48 @@
       "duration_ms": 145451,
       "name": "If It Ain't Broke (Love Wins) (feat. Phoelix & 9th Wonder)",
       "url": "https://open.spotify.com/track/2dDULsctTpwmEPyY7HQNhf"
+    },
+    {
+      "album": {
+        "name": "Whatchu Bringing? - A COLORS JAM",
+        "url": "https://open.spotify.com/album/5DJC65T3GhXWrTvgSnSj1p"
+      },
+      "artists": [
+        {
+          "name": "Terrace Martin",
+          "url": "https://open.spotify.com/artist/7MNEVabc4cs19CbzAFZmXz"
+        },
+        {
+          "name": "Robert Glasper",
+          "url": "https://open.spotify.com/artist/5cM1PvItlR21WUyBnsdMcn"
+        },
+        {
+          "name": "Kamasi Washington",
+          "url": "https://open.spotify.com/artist/6HQYnRM4OzToCYPpVBInuU"
+        },
+        {
+          "name": "Pheolix",
+          "url": "https://open.spotify.com/artist/3Wr18VmfpcHZIUWWczFVxP"
+        },
+        {
+          "name": "9thWonder",
+          "url": "https://open.spotify.com/artist/7qpn7YQymNwFUF7c2DSurH"
+        },
+        {
+          "name": "Dinner Party",
+          "url": "https://open.spotify.com/artist/6p70iKebfMSl8zbkiEwOtS"
+        },
+        {
+          "name": "COLORS",
+          "url": "https://open.spotify.com/artist/3FvwVFWRyvxmLyVBO9nBmM"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 125966,
+      "name": "If It Ain\u2019t Broke (Love Wins) - A COLORS JAM",
+      "url": "https://open.spotify.com/track/6NOF0lGaPv4j56amx8Ns4c"
     },
     {
       "album": {
@@ -35006,7 +35066,7 @@
       ],
       "date_added": "2025-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 209589,
       "name": "Venice",
       "url": "https://open.spotify.com/track/5sMeEciG2wH0kW9UP83UHz"

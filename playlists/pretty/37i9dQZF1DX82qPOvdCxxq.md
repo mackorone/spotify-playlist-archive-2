@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82qPOvdCxxq.md) - [plain]
 
 > The 75 best faith\-based songs from new, independent artists in 2026, as chosen by our editors\. Cover: Leslie Perez
 
-[Spotify](https://open.spotify.com/user/spotify) - 63,712 likes - 75 songs - 4 hr 3 min
+[Spotify](https://open.spotify.com/user/spotify) - 63,752 likes - 75 songs - 4 hr 3 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX82qPOvdCxxq.md) - [plain]
 | 74 | [Push and Pull](https://open.spotify.com/track/4pX1JCAnT10ShIE36WEV8l) | [Lily Hooten](https://open.spotify.com/artist/5pgwHZ02bNDJPgPw6neVim) | [Push and Pull](https://open.spotify.com/album/0or98X3WPz0fh0Yv9ngFU6) | 3:18 |
 | 75 | [Devil In The Water](https://open.spotify.com/track/7oODWKIFPrL37Xh6xp004T) | [Hailey Hutcheson](https://open.spotify.com/artist/3AffCW7hqf6m5tx0cE2G1i) | [Devil In The Water](https://open.spotify.com/album/3SiDtjxcNR89elewNggLT4) | 2:56 |
 
-Snapshot ID: `AAAAAAEOxgKePiS8zTqdTC9wZW+sIaGi`
+Snapshot ID: `AAAAADxVFlq3l3yEr7k/AnKfgHLmZbCO`

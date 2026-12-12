@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaGCh33lYU9t.md) - [plain]
 
 > The biggest festive anthems ❄️ Cover: Mariah Carey
 
-[Spotify](https://open.spotify.com/user/spotify) - 473,852 likes - 89 songs - 4 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 473,935 likes - 89 songs - 4 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,8 +59,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaGCh33lYU9t.md) - [plain]
 | 49 | [Santa Baby](https://open.spotify.com/track/2SBr3MK1sdMs8IxdRcN6qz) | [Kylie Minogue](https://open.spotify.com/artist/4RVnAU35WRWra6OZ3CbbMA) | [Kylie Christmas](https://open.spotify.com/album/0XRlr1kD7uPfLb0RxQKt6W) | 3:21 |
 | 50 | [Mistletoe](https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc) | [Justin Bieber](https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s) | [Under The Mistletoe](https://open.spotify.com/album/3cr4Xgz8nnfp7iYbVqwzzH) | 3:02 |
 | 51 | [Christmas Time \(Don't Let the Bells End\)](https://open.spotify.com/track/46w8k81V0eSBx64XuVHxT2) | [The Darkness](https://open.spotify.com/artist/5r1bdqzhgRoHC3YcCV6N5a) | [Christmas Time \(Don't Let the Bells End\)](https://open.spotify.com/album/4XzNQosYnRNJ29QYsMV98V) | 3:32 |
-| 52 | [When a Child Is Born](https://open.spotify.com/track/0jXjTHqZVXhQSGUAvUbCvU) | [Johnny Mathis](https://open.spotify.com/artist/21LGsW7bziR4Ledx7WZ1Wf) | [I Only Have Eyes For You](https://open.spotify.com/album/4Mr6rpkhF8XvrgHiQTymir) | 3:43 |
-| 53 | [Christmas Is All Around \- Soundtrack Version](https://open.spotify.com/track/2bWizjWMdoTFUmMdaZsZsi) | [Billy Mack](https://open.spotify.com/artist/1I42E6vHKlGhggG55hvVtx) | [Love Actually \(Original Motion Picture Score\)](https://open.spotify.com/album/4Kw7yE7xBZdHrvkTswoQq4) | 3:48 |
+| 52 | [Christmas Is All Around \- Soundtrack Version](https://open.spotify.com/track/2bWizjWMdoTFUmMdaZsZsi) | [Billy Mack](https://open.spotify.com/artist/1I42E6vHKlGhggG55hvVtx) | [Love Actually \(Original Motion Picture Score\)](https://open.spotify.com/album/4Kw7yE7xBZdHrvkTswoQq4) | 3:48 |
+| 53 | [When a Child Is Born](https://open.spotify.com/track/0jXjTHqZVXhQSGUAvUbCvU) | [Johnny Mathis](https://open.spotify.com/artist/21LGsW7bziR4Ledx7WZ1Wf) | [I Only Have Eyes For You](https://open.spotify.com/album/4Mr6rpkhF8XvrgHiQTymir) | 3:43 |
 | 54 | [What Christmas Means To Me](https://open.spotify.com/track/1V0qqWBbIWt8hlAjxTZedR) | [Stevie Wonder](https://open.spotify.com/artist/7guDJrEfX3qb6FEbdPA5qi) | [Mono Singles](https://open.spotify.com/album/7oMcO4p7P1JtJR2G1v2NoK) | 2:28 |
 | 55 | [A Spaceman Came Travelling](https://open.spotify.com/track/6JRVgGubYFxk9zHPSlZtrL) | [Chris de Burgh](https://open.spotify.com/artist/2RpHsROrX075xfIwHn6B2U) | [Missing You \- The Collection](https://open.spotify.com/album/7pg4CJpscrhrWXTOb6iH1A) | 5:07 |
 | 56 | [Rockin' Around The Christmas Tree](https://open.spotify.com/track/2yxTGxTDbgcbMN0Ae102bn) | [Brenda Lee](https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W) | [Rockin' Around The Christmas Tree/The Decca Christmas Recordings](https://open.spotify.com/album/1gAceSZFd4irbzRRHLof8U) | 2:06 |
@@ -70,8 +70,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaGCh33lYU9t.md) - [plain]
 | 60 | [In Dulce Jubilo](https://open.spotify.com/track/3cbEoHzeiebNIZLpaeC0jB) | [Mike Oldfield](https://open.spotify.com/artist/562Od3CffWedyz2BbeYWVn) | [Ommadawn](https://open.spotify.com/album/200p7O3raeXT2jNhmzK4TE) | 2:51 |
 | 61 | [Silent Night](https://open.spotify.com/track/7xCJ4D6ka7bXhGbL4NsEEi) | [Sinéad O'Connor](https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1) | [Silent Night](https://open.spotify.com/album/2InCKrQ5NeFtanOHA46WAz) | 3:45 |
 | 62 | [8 Days of Christmas](https://open.spotify.com/track/2CZWUmcG9swKChEPBllPra) | [Destiny's Child](https://open.spotify.com/artist/1Y8cdNmUJH7yBTd9yOvr5i) | [8 Days Of Christmas](https://open.spotify.com/album/6ordCtjHPF9FLdh3GPZNbX) | 3:29 |
-| 63 | [Mary's Boy Child / Oh My Lord](https://open.spotify.com/track/6resBlGseVzmq56zkIvLWm) | [Boney M.](https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb) | [The Essential Boney M.](https://open.spotify.com/album/3qanmly9I3vfv593JutFbB) | 4:02 |
-| 64 | [Lonely This Christmas](https://open.spotify.com/track/6ka53p5HloApRQ2ptSpuGB) | [Mud](https://open.spotify.com/artist/3cqIsBnzV3BabbPWKz8Txf) | [The Very Best Of Mud](https://open.spotify.com/album/6fkg20RDjOK5JSZ3wqt6i4) | 3:33 |
+| 63 | [Lonely This Christmas](https://open.spotify.com/track/6ka53p5HloApRQ2ptSpuGB) | [Mud](https://open.spotify.com/artist/3cqIsBnzV3BabbPWKz8Txf) | [The Very Best Of Mud](https://open.spotify.com/album/6fkg20RDjOK5JSZ3wqt6i4) | 3:33 |
+| 64 | [Mary's Boy Child / Oh My Lord](https://open.spotify.com/track/6resBlGseVzmq56zkIvLWm) | [Boney M.](https://open.spotify.com/artist/54R6Y0I7jGUCveDTtI21nb) | [The Essential Boney M.](https://open.spotify.com/album/3qanmly9I3vfv593JutFbB) | 4:02 |
 | 65 | [It's the Most Wonderful Time of the Year](https://open.spotify.com/track/5RPVSzZW6R0pUza8Hs2sC7) | [Andy Williams](https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9) | [The Classic Christmas Album](https://open.spotify.com/album/1V0QZHpLMJd9b4EBLAarX1) | 2:31 |
 | 66 | [Jingle Bell Rock](https://open.spotify.com/track/6p1GHnHSJSma1orNgP7NoE) | [Bobby Helms](https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC) | [Fraulein](https://open.spotify.com/album/1hzVNuLYsd329VJJqgD8D0) | 2:13 |
 | 67 | [2000 Miles](https://open.spotify.com/track/6yAFbVqLLB4CHLMr73Nq2n) | [Pretenders](https://open.spotify.com/artist/0GByy3DcfbQwDvXGCWmzv9) | [The Singles](https://open.spotify.com/album/1Qo4xIO7aWMVcbelqpTdGY) | 3:39 |

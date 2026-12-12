@@ -4,7 +4,7 @@
 
 > świeże brzmienia na horyzoncie ✨ Cover: Polka
 
-1,069 songs - 2 day 4 hr 11 min
+1,070 songs - 2 day 4 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -681,7 +681,7 @@
 | [Pastelowe Kredki](https://open.spotify.com/track/3KQOxCDBSeg6Bid2qYsQw3) | [Slavic DAMA](https://open.spotify.com/artist/7zyIbwt96luqV788BmvZxz), [Miko Blascello](https://open.spotify.com/artist/3iVo9cA9TEZvegm5JGfxUU) | [Pastelowe Kredki](https://open.spotify.com/album/6vp7j3Iug4KbRTPF4VagsN) | 2:00 | 2024-12-06 | 2025-01-24 |
 | [Paznokcie z pinteresta](https://open.spotify.com/track/3oI7OV6gjZevts2w7yECv0) | [Frank Leen](https://open.spotify.com/artist/6W1NclX9rP93bkhQEOQtm4) | [Paznokcie z pinteresta](https://open.spotify.com/album/4j4aOalsekkiMJWKwCQiD4) | 2:47 | 2026-05-29 | 2026-06-25 |
 | [Pech](https://open.spotify.com/track/76SidE9PbrH5B7daxXkOdI) | [Ola Poskrop](https://open.spotify.com/artist/2CJ1ODOHx6DhVpaDJaq6dy) | [Pech](https://open.spotify.com/album/578jT0V2xtB9a5N4U8mozE) | 2:55 | 2026-11-12 | 2026-11-20 |
-| [pelagia](https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR) | [shama](https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI) | [pelagia](https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS) | 3:10 | 2026-09-03 |  |
+| [pelagia](https://open.spotify.com/track/704ZzYrKrgg4tFLfrib3HR) | [shama](https://open.spotify.com/artist/1HhRfvC2bS9XeeiR5I5UmI) | [pelagia](https://open.spotify.com/album/3Nd6SupiS3D55rVmXhJ9tS) | 3:10 | 2026-09-03 | 2026-12-12 |
 | [Penelope](https://open.spotify.com/track/5dw4iTokDEV51ub7k3FDE3) | [Ania Szlagowska](https://open.spotify.com/artist/6b5VWyfQbsAaYfBqiZJy8D) | [Penelope](https://open.spotify.com/album/10X4hOBNy3A7Be9greQvQG) | 2:57 | 2026-11-19 |  |
 | [Peripheral Lover](https://open.spotify.com/track/5NXQfaV7Woxxu6jb49lrlK) | [Gordi](https://open.spotify.com/artist/6UBMFaCTZnL1Hr1nTOEblM) | [Peripheral Lover](https://open.spotify.com/album/3OUj6iBxtG9p0B1pb624gz) | 3:15 | 2025-02-20 | 2025-06-06 |
 | [Peron](https://open.spotify.com/track/4nDKB41PC9p4atL5KD8wLI) | [Wiktor Waligóra](https://open.spotify.com/artist/10PLt1zAFo8GDQlo0VD4iL), [Piotr Odoszewski](https://open.spotify.com/artist/46nannj2VJWVBAgoh7EvSk), [Kajetan Wolas](https://open.spotify.com/artist/6tpxFh5TlBxnHzrAfFlCXj), [PROJEKT WOW](https://open.spotify.com/artist/5PMVw2BdUOLVhFe0Hibkms) | [Peron](https://open.spotify.com/album/3Ql2LGYrdsMpxsaLG33SlK) | 2:46 | 2024-06-28 | 2024-08-31 |
@@ -880,6 +880,7 @@
 | [Tańczę do Ciebie](https://open.spotify.com/track/22I924FKxxTIDS7JXQjaPE) | [Kuba Dąbrowski](https://open.spotify.com/artist/3AxyUv67RW9vF4GbXFqTCP), [Ania Szlagowska](https://open.spotify.com/artist/6b5VWyfQbsAaYfBqiZJy8D) | [Tańczę do Ciebie](https://open.spotify.com/album/59Kq0skwHuLhRpeffUuA9L) | 2:55 | 2024-09-06 | 2024-09-20 |
 | [Tchórz](https://open.spotify.com/track/3IWmtaAgIywmurEdfBcMVh) | [evelina ross](https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw) | [Tchórz](https://open.spotify.com/album/3rHS5Om5ZqZGpvwpQneCU2) | 2:51 | 2024-06-28 | 2024-07-19 |
 | [tchórz](https://open.spotify.com/track/5BEm0jrawsUMGdoSRnEsg2) | [Norbert Wronka](https://open.spotify.com/artist/5jPmnL6vRtGz8pNWsv7ujq) | [tchórz](https://open.spotify.com/album/4ivdL6LJbfphxkRMO78bYv) | 3:29 | 2025-05-22 | 2025-07-06 |
+| [Tego typu](https://open.spotify.com/track/3QrTNMNIxbd4pp6iiCwqyQ) | [Ana Andrzejewska](https://open.spotify.com/artist/2D37AVlAm1JBWFTpMfjJpW), [Wuja HZG](https://open.spotify.com/artist/5fvxRg4qqtJ72QdsCOotTj) | [Tego typu](https://open.spotify.com/album/0OTUhLe3nxPa2el3u87pCb) | 2:51 | 2026-12-11 |  |
 | [teleranek](https://open.spotify.com/track/68lwG3Z14g6ZguSpUCtqUD) | [Piotr Odoszewski](https://open.spotify.com/artist/46nannj2VJWVBAgoh7EvSk) | [Teleranek](https://open.spotify.com/album/61C2QQjGxZioq1gyenC2GM) | 3:07 | 2024-06-28 | 2024-07-27 |
 | [TENSION](https://open.spotify.com/track/0rgCob7qSVjoDBNXKRUUQH) | [TYNSKY](https://open.spotify.com/artist/31Sw8RRROaHLjst7yEXwZF) | [TENSION](https://open.spotify.com/album/7dpfQ3sHIarczKj3Ccz8zc) | 2:27 | 2025-03-06 | 2025-05-10 |
 | [Terapia dla par](https://open.spotify.com/track/5OrUXKWrNXgfI7iLAYymbc) | [Wiktor Waligóra](https://open.spotify.com/artist/10PLt1zAFo8GDQlo0VD4iL), [Lor](https://open.spotify.com/artist/0TwM0vzeyhAMTegVdIq8rx) | [Terapia dla par](https://open.spotify.com/album/3pNnMv1yyKgUB5XhBr45De) | 4:01 | 2026-08-06 | 2026-10-30 |

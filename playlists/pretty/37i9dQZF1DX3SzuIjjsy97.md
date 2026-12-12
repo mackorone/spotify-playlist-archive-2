@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SzuIjjsy97.md) - [plain]
 
 > The best hits from the biggest shows.
 
-[Spotify](https://open.spotify.com/user/spotify) - 406,961 likes - 49 songs - 3 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 406,962 likes - 49 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -56,6 +56,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3SzuIjjsy97.md) - [plain]
 | 46 | [For the First Time in Forever \- From "Frozen"/Soundtrack Version](https://open.spotify.com/track/1SCw7GSw06Fpk5vQilILui) | [Kristen Bell](https://open.spotify.com/artist/2kHxkdiKCSnHMkhIgFBZaI), [Idina Menzel](https://open.spotify.com/artist/73Np75Wv2tju61Eo9Zw4IR), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [Frozen \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/19dqa2yIehtaN4kBwpSEvP) | 3:45 |
 | 47 | [Breaking Free](https://open.spotify.com/track/4itkS9rw2pjr9PqnOOhxpb) | [Troy](https://open.spotify.com/artist/6zTbBugfNc95zo8ClFDhIn), [Gabriella](https://open.spotify.com/artist/0GyAZiIV45rnBBf4KdGLS7), [Disney](https://open.spotify.com/artist/3xvaSlT4xsyk6lY1ESOspO) | [Breaking Free](https://open.spotify.com/album/6q0I6xK4VkMPGELXVAxuMO) | 3:29 |
 | 48 | [Revolting Children](https://open.spotify.com/track/5jb55O3h5dfOK4YMUbTb1Y) | [Matilda the Musical Original Cast](https://open.spotify.com/artist/7paFidVdtsmKlLtHiLZu41) | [Matilda the Musical \(Original London Cast Recording\)](https://open.spotify.com/album/4TMFJM8OsgA2RwwYySNhmU) | 2:32 |
-| 49 | [Seize The Day](https://open.spotify.com/track/0BxKZikii9efSIodiQALJ5) | [Ben Fankhauser](https://open.spotify.com/artist/46yt6WJsgzPiAtnCe809UV), [Jeremy Jordan](https://open.spotify.com/artist/0vKWxtht5v5MoAu4DID0Ub), [Newsies Original Broadway Cast](https://open.spotify.com/artist/6yTc5YHDriVSWYq8vPA4Xi) | [Newsies \(Original Broadway Cast Recording\)](https://open.spotify.com/album/3hqYvu1aBkroLKzkGM5DSk) | 5:22 |
+| 49 | [When I Kissed The Teacher](https://open.spotify.com/track/1WOBzx0R3hyphrI1AUv4Zu) | [Lily James](https://open.spotify.com/artist/7gWjOPetXNCBqlVe6axl8K), [Jessica Keenan Wynn](https://open.spotify.com/artist/5U2zidY0OdTB6P5axinwOZ), [Alexa Davies](https://open.spotify.com/artist/30o4QIjXJukHg0IGC93AV1), [Celia Imrie](https://open.spotify.com/artist/0ueWjtogcQO8bHxAskyxDY) | [Mamma Mia! Here We Go Again \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/14hC5eBiPUxdPa90eCzwrR) | 3:01 |
 
 Snapshot ID: `AAAAALZRSZCEHQswjrBRmNPgdzEbuCbo`

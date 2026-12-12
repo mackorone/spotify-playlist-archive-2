@@ -1,101 +1,13 @@
 {
   "description": "Train insane with these Bollywood tracks.",
-  "num_followers": 365553,
+  "num_followers": 365691,
   "original_name": "Bollywood Workout",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPRqieZkukLhCgMrnR0R4SMV2ZZU",
+  "snapshot_id": "AAAAAKKI0SKfCQX7klIlVHThN34Qa3R7",
   "tracks": [
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Dhurandhar The Revenge - Aari Aari (From \"Dhurandhar The Revenge\")",
-        "url": "https://open.spotify.com/album/2xH6R3iKLYdEkKiCwiTZYL"
-      },
-      "artists": [
-        {
-          "name": "Shashwat Sachdev",
-          "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
-        },
-        {
-          "name": "Bombay Rockers",
-          "url": "https://open.spotify.com/artist/1bLQBuSop3ekE5Qustj5nP"
-        },
-        {
-          "name": "Irshad Kamil",
-          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
-        },
-        {
-          "name": "Khan Saab",
-          "url": "https://open.spotify.com/artist/5Uo28tAylVBPPW2Cs8LFwN"
-        },
-        {
-          "name": "Reble",
-          "url": "https://open.spotify.com/artist/3MsxNLVtDVGxjEaxgKAoi0"
-        },
-        {
-          "name": "Token",
-          "url": "https://open.spotify.com/artist/4cUfFbVZGSsJWdbfmkdxYq"
-        },
-        {
-          "name": "Jasmine Sandlas",
-          "url": "https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c"
-        },
-        {
-          "name": "Sudhir Yaduvanshi",
-          "url": "https://open.spotify.com/artist/586UieDtNlK2F8hEMayYbb"
-        }
-      ],
-      "duration_ms": 210053,
-      "name": "Dhurandhar The Revenge - Aari Aari (From \"Dhurandhar The Revenge\")",
-      "url": "https://open.spotify.com/track/2SeUci6OXx1ztZiFiDIyX5"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Sultan - Workout Remix",
-        "url": "https://open.spotify.com/album/6pPHXccVgAyO9wAphNHC6U"
-      },
-      "artists": [
-        {
-          "name": "Vishal-Shekhar",
-          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
-        },
-        {
-          "name": "Sukhwinder Singh",
-          "url": "https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT"
-        },
-        {
-          "name": "Shadab Faridi",
-          "url": "https://open.spotify.com/artist/6WixbETKEXH0xBf0OB9kRB"
-        },
-        {
-          "name": "Irshad Kamil",
-          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
-        }
-      ],
-      "duration_ms": 205714,
-      "name": "Sultan - Workout Remix",
-      "url": "https://open.spotify.com/track/6ZJX3FWzXqGruGjqUXPFbg"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Do Numbari (From \u201cMirzapur The Movie\u201d)",
-        "url": "https://open.spotify.com/album/6JxiUgYeFmKTsig5wl4kJE"
-      },
-      "artists": [
-        {
-          "name": "Dhanda Nyoliwala",
-          "url": "https://open.spotify.com/artist/2rN8LHqK4TBI7y3d9POvJb"
-        }
-      ],
-      "duration_ms": 163695,
-      "name": "Do Numbari - From \u201cMirzapur The Movie\u201d",
-      "url": "https://open.spotify.com/track/7BFjTmlBWID1KyN3XagG9w"
-    },
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
@@ -139,6 +51,78 @@
       "duration_ms": 155590,
       "name": "Dhurandhar - Title Track (From \"Dhurandhar\")",
       "url": "https://open.spotify.com/track/3QspmlfK7myCWJWWl2bywt"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Sultan - Workout Remix",
+        "url": "https://open.spotify.com/album/6pPHXccVgAyO9wAphNHC6U"
+      },
+      "artists": [
+        {
+          "name": "Vishal-Shekhar",
+          "url": "https://open.spotify.com/artist/6Mv8GjQa7LKUGCAqa9qqdb"
+        },
+        {
+          "name": "Sukhwinder Singh",
+          "url": "https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT"
+        },
+        {
+          "name": "Shadab Faridi",
+          "url": "https://open.spotify.com/artist/6WixbETKEXH0xBf0OB9kRB"
+        },
+        {
+          "name": "Irshad Kamil",
+          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
+        }
+      ],
+      "duration_ms": 205714,
+      "name": "Sultan - Workout Remix",
+      "url": "https://open.spotify.com/track/6ZJX3FWzXqGruGjqUXPFbg"
+    },
+    {
+      "added_at": "2026-12-12 07:40:19",
+      "album": {
+        "name": "Vailiyaan de Sardaar",
+        "url": "https://open.spotify.com/album/7pzD7dD8dFZuLGFfXBbmpo"
+      },
+      "artists": [
+        {
+          "name": "Shashwat Sachdev",
+          "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
+        },
+        {
+          "name": "Jasmine Sandlas",
+          "url": "https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c"
+        },
+        {
+          "name": "Token",
+          "url": "https://open.spotify.com/artist/11ie4PMowDEZTtuvVotP9J"
+        },
+        {
+          "name": "Ellisar",
+          "url": "https://open.spotify.com/artist/2Qez6HccErqLCsJux3g4CW"
+        }
+      ],
+      "duration_ms": 193821,
+      "name": "Vailiyaan de Sardaar - From \"Avengers: Doomsday\u201d/Hindi Single Version",
+      "url": "https://open.spotify.com/track/3PTHd4EyoKXZF46y6XOoOC"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Do Numbari (From \u201cMirzapur The Movie\u201d)",
+        "url": "https://open.spotify.com/album/6JxiUgYeFmKTsig5wl4kJE"
+      },
+      "artists": [
+        {
+          "name": "Dhanda Nyoliwala",
+          "url": "https://open.spotify.com/artist/2rN8LHqK4TBI7y3d9POvJb"
+        }
+      ],
+      "duration_ms": 163695,
+      "name": "Do Numbari - From \u201cMirzapur The Movie\u201d",
+      "url": "https://open.spotify.com/track/7BFjTmlBWID1KyN3XagG9w"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -187,30 +171,6 @@
       "duration_ms": 280369,
       "name": "Lat Lag Gayee",
       "url": "https://open.spotify.com/track/5XsoDbDt98b0FkFLOhsJuS"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Rang Kesari (From \"Maatrubhumi: May War Rest in Peace\")",
-        "url": "https://open.spotify.com/album/75Qr82YFLkJzmEOJcmGAkm"
-      },
-      "artists": [
-        {
-          "name": "Meet Bros.",
-          "url": "https://open.spotify.com/artist/0qpsFfOT3SmdGmnyV6rOhS"
-        },
-        {
-          "name": "Sukhwinder Singh",
-          "url": "https://open.spotify.com/artist/19MVxKZZdPj2X0F8pi0OCT"
-        },
-        {
-          "name": "Shayar Meet",
-          "url": "https://open.spotify.com/artist/3Iu6x6MjQ0JizM0Ely56Zs"
-        }
-      ],
-      "duration_ms": 298434,
-      "name": "Rang Kesari (From \"Maatrubhumi: May War Rest in Peace\")",
-      "url": "https://open.spotify.com/track/1LNylZg6rLXkKJ9PxQCIn8"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -319,6 +279,30 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
+        "name": "Humraah (From \"Malang - Unleash The Madness\")",
+        "url": "https://open.spotify.com/album/1R72FwrqoofsuAM2xil26G"
+      },
+      "artists": [
+        {
+          "name": "Sachet Tandon",
+          "url": "https://open.spotify.com/artist/6WOdPJmexxFINcKMkP2jMG"
+        },
+        {
+          "name": "Kunaal Vermaa",
+          "url": "https://open.spotify.com/artist/52XgeWw24o4klNdfwvB0Vx"
+        },
+        {
+          "name": "The Fusion Project",
+          "url": "https://open.spotify.com/artist/6kNlPxUqmZMUyeGRMrWnuQ"
+        }
+      ],
+      "duration_ms": 299821,
+      "name": "Humraah (From \"Malang - Unleash The Madness\")",
+      "url": "https://open.spotify.com/track/4xmkpE1Si5JL7NFxWrhV0S"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
         "name": "Dhurandhar",
         "url": "https://open.spotify.com/album/2e7HNQJ0BcMoqwsVDwDhK8"
       },
@@ -347,30 +331,6 @@
       "duration_ms": 140780,
       "name": "Run Down The City - Monica",
       "url": "https://open.spotify.com/track/5NK3IhIeIXQmOKK5EiSRra"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Humraah (From \"Malang - Unleash The Madness\")",
-        "url": "https://open.spotify.com/album/1R72FwrqoofsuAM2xil26G"
-      },
-      "artists": [
-        {
-          "name": "Sachet Tandon",
-          "url": "https://open.spotify.com/artist/6WOdPJmexxFINcKMkP2jMG"
-        },
-        {
-          "name": "Kunaal Vermaa",
-          "url": "https://open.spotify.com/artist/52XgeWw24o4klNdfwvB0Vx"
-        },
-        {
-          "name": "The Fusion Project",
-          "url": "https://open.spotify.com/artist/6kNlPxUqmZMUyeGRMrWnuQ"
-        }
-      ],
-      "duration_ms": 299821,
-      "name": "Humraah (From \"Malang - Unleash The Madness\")",
-      "url": "https://open.spotify.com/track/4xmkpE1Si5JL7NFxWrhV0S"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -467,6 +427,50 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
+        "name": "Dhurandhar The Revenge - Aari Aari (From \"Dhurandhar The Revenge\")",
+        "url": "https://open.spotify.com/album/2xH6R3iKLYdEkKiCwiTZYL"
+      },
+      "artists": [
+        {
+          "name": "Shashwat Sachdev",
+          "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
+        },
+        {
+          "name": "Bombay Rockers",
+          "url": "https://open.spotify.com/artist/1bLQBuSop3ekE5Qustj5nP"
+        },
+        {
+          "name": "Irshad Kamil",
+          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
+        },
+        {
+          "name": "Khan Saab",
+          "url": "https://open.spotify.com/artist/5Uo28tAylVBPPW2Cs8LFwN"
+        },
+        {
+          "name": "Reble",
+          "url": "https://open.spotify.com/artist/3MsxNLVtDVGxjEaxgKAoi0"
+        },
+        {
+          "name": "Token",
+          "url": "https://open.spotify.com/artist/4cUfFbVZGSsJWdbfmkdxYq"
+        },
+        {
+          "name": "Jasmine Sandlas",
+          "url": "https://open.spotify.com/artist/0mJDQBWytBhOh5JB1DOQ1c"
+        },
+        {
+          "name": "Sudhir Yaduvanshi",
+          "url": "https://open.spotify.com/artist/586UieDtNlK2F8hEMayYbb"
+        }
+      ],
+      "duration_ms": 210053,
+      "name": "Dhurandhar The Revenge - Aari Aari (From \"Dhurandhar The Revenge\")",
+      "url": "https://open.spotify.com/track/2SeUci6OXx1ztZiFiDIyX5"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
         "name": "Buzz (feat. Badshah)",
         "url": "https://open.spotify.com/album/5cPn3sDy8jjN5gnA0n0kHd"
       },
@@ -515,46 +519,6 @@
       "duration_ms": 296500,
       "name": "Gallan Goodiyaan",
       "url": "https://open.spotify.com/track/7hNYvX0qAKrxtVr1jGDmvR"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-        "url": "https://open.spotify.com/album/13xOJZYU04lZIIHL8OQZEl"
-      },
-      "artists": [
-        {
-          "name": "Shashwat Sachdev",
-          "url": "https://open.spotify.com/artist/465OXuCU8YZNmVG1leLwQ9"
-        },
-        {
-          "name": "Shahzad Ali",
-          "url": "https://open.spotify.com/artist/4asaIarkMcpkYhSiMn1Ed5"
-        },
-        {
-          "name": "Subhadeep Das Chowdhury",
-          "url": "https://open.spotify.com/artist/3biZl77VIJSHTnwBnEZkkd"
-        },
-        {
-          "name": "Armaan Khan",
-          "url": "https://open.spotify.com/artist/68CFADZWUwvJMqkCeqmxMJ"
-        },
-        {
-          "name": "Roshan",
-          "url": "https://open.spotify.com/artist/6Wg3akugFVCH4iYhEKk0GM"
-        },
-        {
-          "name": "Irshad Kamil",
-          "url": "https://open.spotify.com/artist/3GdSQUH1BRtl9UrrtuwJlP"
-        },
-        {
-          "name": "Sahir Ludhianvi",
-          "url": "https://open.spotify.com/artist/1nLvkKjnfpnouM0Mpyd4cc"
-        }
-      ],
-      "duration_ms": 250860,
-      "name": "Ishq Jalakar - Karvaan (From \"Dhurandhar\")",
-      "url": "https://open.spotify.com/track/7d5TUdbJumBuBoaH33jyfo"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1723,6 +1687,26 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
+        "name": "Jai Jai Shivshankar (From \"War\")",
+        "url": "https://open.spotify.com/album/5GvIKf7yN7gjZfYohbvHmj"
+      },
+      "artists": [
+        {
+          "name": "Vishal Dadlani",
+          "url": "https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k"
+        },
+        {
+          "name": "Benny Dayal",
+          "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
+        }
+      ],
+      "duration_ms": 230557,
+      "name": "Jai Jai Shivshankar (From \"War\")",
+      "url": "https://open.spotify.com/track/6lfSsCL894Qw15xbt7cSUy"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
         "name": "Odhani (From \"Made in China\")",
         "url": "https://open.spotify.com/album/55vXKnwnYYVesz6sz6pOSR"
       },
@@ -1743,26 +1727,6 @@
       "duration_ms": 195397,
       "name": "Odhani (From \"Made in China\")",
       "url": "https://open.spotify.com/track/2q0V50aNlI1RQXJyE5HDgD"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Jai Jai Shivshankar (From \"War\")",
-        "url": "https://open.spotify.com/album/5GvIKf7yN7gjZfYohbvHmj"
-      },
-      "artists": [
-        {
-          "name": "Vishal Dadlani",
-          "url": "https://open.spotify.com/artist/6CXEwIaXYfVJ84biCxqc9k"
-        },
-        {
-          "name": "Benny Dayal",
-          "url": "https://open.spotify.com/artist/61if35zz1W11GejEkxTLEQ"
-        }
-      ],
-      "duration_ms": 230557,
-      "name": "Jai Jai Shivshankar (From \"War\")",
-      "url": "https://open.spotify.com/track/6lfSsCL894Qw15xbt7cSUy"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1951,6 +1915,34 @@
       "duration_ms": 258785,
       "name": "Maay Bhavani (From \"Tanhaji - The Unsung Warrior\")",
       "url": "https://open.spotify.com/track/4kBlS162jP01b4uFMbGx3A"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Raaj Karega Maalik (From \"Maalik\")",
+        "url": "https://open.spotify.com/album/2GXcgpRrljLATgccVhdiCJ"
+      },
+      "artists": [
+        {
+          "name": "Sachin-Jigar",
+          "url": "https://open.spotify.com/artist/1mBydYMVBECdDmMfE2sEUO"
+        },
+        {
+          "name": "MC SQUARE",
+          "url": "https://open.spotify.com/artist/5WZViOJ21095FUcGPMpKFF"
+        },
+        {
+          "name": "AKASA",
+          "url": "https://open.spotify.com/artist/4mRPyvdSBxARQIFeXXM13s"
+        },
+        {
+          "name": "Amitabh Bhattacharya",
+          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+        }
+      ],
+      "duration_ms": 216300,
+      "name": "Raaj Karega Maalik (From \"Maalik\")",
+      "url": "https://open.spotify.com/track/3Beoodh5jmfEnPiJAXNlFo"
     }
   ],
   "unique_name": "Bollywood Workout",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6pJ4E78jhBi.md) - [plain]
 
 > Relax to these chilled instrumental Christmas tunes.
 
-[Spotify](https://open.spotify.com/user/spotify) - 184,696 likes - 98 songs - 5 hr 17 min
+[Spotify](https://open.spotify.com/user/spotify) - 185,234 likes - 98 songs - 5 hr 17 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6pJ4E78jhBi.md) - [plain]
 | 50 | [White Christmas](https://open.spotify.com/track/1Zc2eDQDaN9WLvykwG4YEA) | [Irving Berlin](https://open.spotify.com/artist/32zXZpxwb2bq7oGzAhe1Ii), [Patrick Hamilton](https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ) | [White Christmas](https://open.spotify.com/album/3WRnpflB1UEy802fJtmQ5e) | 2:52 |
 | 51 | [Walking in the Air \- Piano Solo](https://open.spotify.com/track/1s7kwpJPuBhHVO0WuEgFmE) | [Howard Blake](https://open.spotify.com/artist/3Hf08nPu2dPY3sdngyHQei), [Joe Alexander Shepherd](https://open.spotify.com/artist/0LN3ADKCdqFQv7uJ1kZjBa) | [Walking in the Air \(Piano Solo\)](https://open.spotify.com/album/2OL3V55VQa6cl2QNpOXF2K) | 3:39 |
 | 52 | [A Christmas Meditation No\. 2](https://open.spotify.com/track/0WqJWdIUM8XIHkyIjOnhG1) | [Goldbæk](https://open.spotify.com/artist/2CxGH13O1qZqOnfxsvF4qO) | [A Christmas Meditation No\. 2](https://open.spotify.com/album/02yB1rptn4ToDwTRmw5xpw) | 3:31 |
-| 53 | [Carol Of The Bells](https://open.spotify.com/track/60bVqEfzSfsUPTiuqdmLCR) | [Mykola Leontovych](https://open.spotify.com/artist/7vdH45G4aZD0tIf3A74R7n), [Patrick Hamilton](https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ), [Lavinia Meijer](https://open.spotify.com/artist/1QpDFI4PxPwdv2E3iS6pCp) | [Carol Of The Bells](https://open.spotify.com/album/7e0m9lz1AqHRAhDiJHQm8x) | 2:20 |
+| 53 | [Carol Of The Bells](https://open.spotify.com/track/60bVqEfzSfsUPTiuqdmLCR) | [Mykola Dmytrovych Leontovych](https://open.spotify.com/artist/6lBN3Tzt61u8i9AJoAhKzF), [Patrick Hamilton](https://open.spotify.com/artist/5gxCZXXCHpwrqcCJxq0VhJ), [Lavinia Meijer](https://open.spotify.com/artist/1QpDFI4PxPwdv2E3iS6pCp) | [Carol Of The Bells](https://open.spotify.com/album/7e0m9lz1AqHRAhDiJHQm8x) | 2:20 |
 | 54 | [JOY \- Chapter III \(A Winter Meditation\)](https://open.spotify.com/track/07Ch6hInPOwVTLurYuwpcj) | [Ralph Blane](https://open.spotify.com/artist/1iIajqbWEB7WRQUjzrz4qL), [Rosey Chan](https://open.spotify.com/artist/1u8TRAmMBFoaqor9uJyyXR), [The Sonic Orchestra](https://open.spotify.com/artist/0aISNBByRLFmedVLCnnapu) | [JOY \- Chapter III \(A Winter Meditation\)](https://open.spotify.com/album/3KV9lW1rSuPo63fHGnugi3) | 17:24 |
 | 55 | [Frost](https://open.spotify.com/track/0dJ2ybe4xFAFc8jXwUVNjg) | [Gabríel Ólafs](https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB) | [Frost](https://open.spotify.com/album/4gn0GVFZ6ckwtHYuu6SKpH) | 2:05 |
 | 56 | [Sleep for Mama \(Icelandic Folk Song\)](https://open.spotify.com/track/2xI6xvh6At0gjyLeiMP9RC) | [Víkingur Ólafsson](https://open.spotify.com/artist/0iqgjl0OG3z53PZVIB7ZyD) | [Winter Tales](https://open.spotify.com/album/3o8RQHt67qDlpA3JRo59Pl) | 2:39 |

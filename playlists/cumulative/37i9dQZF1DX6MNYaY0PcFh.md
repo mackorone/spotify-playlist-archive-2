@@ -4,7 +4,7 @@
 
 > The new wave of Garage \- an evolution of the classic UK dancefloor sound\. Cover: Interplanetary Criminal
 
-492 songs - 1 day 3 hr 26 min
+493 songs - 1 day 3 hr 29 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -199,7 +199,7 @@
 | [Hot In The Party](https://open.spotify.com/track/0MVBT2XUKmRJmvOX8GngyJ) | [Osmosis Jones](https://open.spotify.com/artist/39vtMUnZETGKSh6MFRSJ7n), [KAISUI](https://open.spotify.com/artist/3nw02QhDsR9kPXfPlptEbs) | [Hot In The Party](https://open.spotify.com/album/5d4VFFHF06KIbDfcRufGTM) | 3:35 | 2025-08-15 | 2026-05-21 |
 | [How It Goes](https://open.spotify.com/track/0G8WDiAyLXfmL4cfDGZ3SF) | [Sam Binga](https://open.spotify.com/artist/2oyU4eToyQkxAFjkB3blsi), [Redders](https://open.spotify.com/artist/6vUJChpc4tvTMNhoqSZ8Mk), [BAKEY](https://open.spotify.com/artist/49du30vgnQZT13tyjnrspT) | [How It Goes](https://open.spotify.com/album/5CCDmc3BqXYVmO0LVD4Wmd) | 2:55 | 2022-11-25 | 2024-02-09 |
 | [How It Is](https://open.spotify.com/track/7wetBN8fYQGEQyozI7fZMM) | [Lavito](https://open.spotify.com/artist/2f1ROIxC1XQB9beDbRhMzB), [Charlie Aylesbury](https://open.spotify.com/artist/1GR1GcuHbCWPMjN3cesPMp) | [How It Is](https://open.spotify.com/album/2x4kUhphJ4TI0I3KuvqA0o) | 2:29 | 2024-07-12 | 2025-03-01 |
-| [How U Like It](https://open.spotify.com/track/2m5eQrQ360a64jfqE0Jfpk) | [Champion](https://open.spotify.com/artist/3cHya45cxGzLYIPg2LRCCR), [Jolie P](https://open.spotify.com/artist/7LoympcZMyx1ySTpekLmzB) | [How U Like It](https://open.spotify.com/album/1hQgnhgVqmcj0qeRrpjnB6) | 2:36 | 2026-11-20 |  |
+| [How U Like It](https://open.spotify.com/track/2m5eQrQ360a64jfqE0Jfpk) | [Champion](https://open.spotify.com/artist/3cHya45cxGzLYIPg2LRCCR), [Jolie P](https://open.spotify.com/artist/7LoympcZMyx1ySTpekLmzB) | [How U Like It](https://open.spotify.com/album/1hQgnhgVqmcj0qeRrpjnB6) | 2:36 | 2026-11-20 | 2026-12-12 |
 | [Hypa](https://open.spotify.com/track/7hQUvQN4IcDVhuBeaX7wwW) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf), [Specialist Moss](https://open.spotify.com/artist/0Sclq3c13du0AJMrihvEx2) | [Hypa](https://open.spotify.com/album/2qt5CEqE5IeJfVGgGIRMGd) | 3:12 | 2026-04-16 |  |
 | [Hyper](https://open.spotify.com/track/3iw1qP23Cvk3hGcpHLvoXR) | [TOM LECHEF](https://open.spotify.com/artist/0saQAX63InOdwPBfJhj5wd) | [Hyper](https://open.spotify.com/album/70wjXPDJFmJGWOq9gtlyux) | 3:08 | 2026-05-21 | 2026-10-05 |
 | [Hypnotize Me Baby](https://open.spotify.com/track/2Hl0upSnUWcTVak4PVxlX3) | [Sensu](https://open.spotify.com/artist/4KkoOAycKxCd85wUPaImhw) | [Numéro LDN](https://open.spotify.com/album/4qqRj5g7b3kMCZXF4pY98f) | 2:22 | 2022-11-25 | 2024-02-18 |
@@ -380,6 +380,7 @@
 | [Settle Down](https://open.spotify.com/track/3GLqZIluME1vD6xnP4mxa8) | [Frazer Ray](https://open.spotify.com/artist/7Ic9xxxoKy4EZFqLEXI2hK) | [Settle Down](https://open.spotify.com/album/3XnQfViRNFmbBbSMbXnhOH) | 4:12 | 2026-08-27 | 2026-09-25 |
 | [Shadows Pt\. 3](https://open.spotify.com/track/6QndKEhGoxbCDixi6FPOGD) | [Model Man](https://open.spotify.com/artist/2T5NLCuN31j79zbxZ2XCSA), [Lawrence Hart](https://open.spotify.com/artist/2pQj31A8LgfwBTGmhHdRXa) | [Shadows Pt\. 3](https://open.spotify.com/album/0oWr4r89kkWmeZ5dQqHcHy) | 3:14 | 2024-05-10 | 2024-10-07 |
 | [Share The House \- Conducta Remix](https://open.spotify.com/track/0JLno0uWRm2DfquYbbOEUR) | [Ewan McVicar](https://open.spotify.com/artist/4d2NUjh9ZrzG1ZZdhpSDKH), [Conducta](https://open.spotify.com/artist/1lMcg4Y7nW5hHgIVsN9Shn) | [Share The House \(Conducta Remix\)](https://open.spotify.com/album/17eXJe2GulurDDNmjyLtA4) | 3:25 | 2026-04-16 | 2026-05-23 |
+| [share your problems](https://open.spotify.com/track/1KmSmtAu27oiJCK7okhMWt) | [Flourish](https://open.spotify.com/artist/5FyEVZanhJH5rwTLxKrmJ7), [Gareth Donkin](https://open.spotify.com/artist/05G52WX5mk1SgWBoMJDKbN) | [share your problems](https://open.spotify.com/album/6eCuPWrlArY5WKr5pdDJaS) | 3:10 | 2026-11-27 |  |
 | [Shine](https://open.spotify.com/track/2zflx0uUTi6e8nw25XYvMo) | [Higgo](https://open.spotify.com/artist/0f1qSxprIDtLaJfIaEJb64) | [Shine](https://open.spotify.com/album/18xJ0JRAmhpsv2JMjTDbE5) | 2:49 | 2025-08-15 | 2026-06-12 |
 | [Shining](https://open.spotify.com/track/5ezWIpNsX82DNuzMm9pef7) | [Gardna](https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U), [Catching Cairo](https://open.spotify.com/artist/1MW1wqNtF2hNgsPfGDhrHB) | [Time & Space](https://open.spotify.com/album/5uiCCxwaSSTcwlfKGCvY3E) | 3:15 | 2024-01-03 | 2024-02-14 |
 | [Shooting Star \- Badger Remix](https://open.spotify.com/track/2cIyhl2KwSGkAubFRY5ivt) | [Jazzy](https://open.spotify.com/artist/7zAAwgV5Wqmvpb4GzvlRkP), [Badger](https://open.spotify.com/artist/4mnrcwjD8rgFeOzvXmkcw3) | [Shooting Star \(Badger Remix\)](https://open.spotify.com/album/7IWgf3Um32uPhhCzb4TtOB) | 2:13 | 2024-03-22 | 2025-06-13 |

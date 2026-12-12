@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 
 > Neues aus der Welt des Pop\. Cover: Leony
 
-[Spotify](https://open.spotify.com/user/spotify) - 510,102 likes - 92 songs - 4 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 510,092 likes - 92 songs - 4 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1WhyP6stXXl.md) - [plain]
 | 9 | [Part of Me](https://open.spotify.com/track/6QSA3LJG6ZHoj3Xrxs9d2m) | [Noa Dear](https://open.spotify.com/artist/22pvoqQ30AljyB7Vxi0F0U) | [Part of Me](https://open.spotify.com/album/37MGk01Epd1rDYiOq4jN25) | 3:24 |
 | 10 | [Shine A Light](https://open.spotify.com/track/3Mf1uSR50P2vndQVCshIg1) | [SOLEROY](https://open.spotify.com/artist/31VejJFhcFbkEdKEag93nM) | [Shine A Light](https://open.spotify.com/album/1CalTXzhXqbLrqyAZpxgOD) | 3:48 |
 | 11 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
-| 12 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 12 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 13 | [nights like these](https://open.spotify.com/track/3pktt7t7WZaACp9WD11Qgw) | [clide](https://open.spotify.com/artist/5BmVxdltuGK9CqZVaiUEKy) | [nights like these](https://open.spotify.com/album/5ylH8elGMwQWvehNInrEhq) | 2:31 |
 | 14 | [Y/N](https://open.spotify.com/track/3GwL3iySQSWxffCXenFqcN) | [Elle Coves](https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa) | [SECONDHAND SMOKE \(DELUXE\)](https://open.spotify.com/album/1XHPA0KCPhJ9gqAsZ6FyQV) | 3:53 |
 | 15 | [world apart](https://open.spotify.com/track/5yvdLLukxLxZNQMlTq5yPV) | [Hudson Stone](https://open.spotify.com/artist/2i8MybJZlckvB0dnB8oLFH) | [world apart](https://open.spotify.com/album/1XDzsSEMlSfLdAOjGOVqxY) | 3:03 |

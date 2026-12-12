@@ -1,12 +1,12 @@
 {
   "description": "Take a walk through the holiday holler with your favorite pickers ",
-  "num_followers": 13942,
+  "num_followers": 13978,
   "original_name": "Bluegrass Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANNhxncEsMmuKZIPnNBbpAccg67D",
+  "snapshot_id": "AAAAAORObkXeauIR6ilfUk7es9imGwbL",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:33",
@@ -127,6 +127,26 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "A Very Pickin' On Christmas",
+        "url": "https://open.spotify.com/album/2uCkVonebe3pAE6cHHVhrB"
+      },
+      "artists": [
+        {
+          "name": "Pickin' On Series",
+          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
+        },
+        {
+          "name": "JD Casper",
+          "url": "https://open.spotify.com/artist/5Q0G3Qz3SZiB9OvGwaPMRL"
+        }
+      ],
+      "duration_ms": 322866,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/7HiLcI6PwzNAWVcqzDN0Jm"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "Christmas Grass - The Collection",
         "url": "https://open.spotify.com/album/2D2t6OQacfD3XgKM2HlGOp"
       },
@@ -155,26 +175,6 @@
       "duration_ms": 146653,
       "name": "Children Go",
       "url": "https://open.spotify.com/track/0kl7Ak1Et777oDEjFRUhlu"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "A Very Pickin' On Christmas",
-        "url": "https://open.spotify.com/album/2uCkVonebe3pAE6cHHVhrB"
-      },
-      "artists": [
-        {
-          "name": "Pickin' On Series",
-          "url": "https://open.spotify.com/artist/6AEIKVwB27miPI3uJxM4Dw"
-        },
-        {
-          "name": "JD Casper",
-          "url": "https://open.spotify.com/artist/5Q0G3Qz3SZiB9OvGwaPMRL"
-        }
-      ],
-      "duration_ms": 322866,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/7HiLcI6PwzNAWVcqzDN0Jm"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -243,22 +243,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Auld Lang Syne",
-        "url": "https://open.spotify.com/album/7FVRYiLhtZhDj7tQkmlvso"
-      },
-      "artists": [
-        {
-          "name": "Palmyra",
-          "url": "https://open.spotify.com/artist/088hvWlXHIipa6ZYe0N664"
-        }
-      ],
-      "duration_ms": 194582,
-      "name": "Auld Lang Syne",
-      "url": "https://open.spotify.com/track/5TceVTcfSq23eNJfQizLFD"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "Fairytale of New York (feat. Ketch Secor)",
         "url": "https://open.spotify.com/album/0IAjdQWT8c59TnHq0AXhvG"
       },
@@ -283,22 +267,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Bluegrass Christmas 2",
-        "url": "https://open.spotify.com/album/70GAoOjjTnU9sKtP8Qr2bC"
-      },
-      "artists": [
-        {
-          "name": "Craig Duncan",
-          "url": "https://open.spotify.com/artist/0zYyfhX87rISSc9dyJQK5t"
-        }
-      ],
-      "duration_ms": 221496,
-      "name": "Sleigh Ride",
-      "url": "https://open.spotify.com/track/2wVbEJ6UiofNKiPBpC4Bcy"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "Christmas On The Mountain (A Bluegrass Christmas)",
         "url": "https://open.spotify.com/album/7vKGxVilYDM2iYuv3FyIVJ"
       },
@@ -311,6 +279,38 @@
       "duration_ms": 176666,
       "name": "Christmas Time On Rocky Top",
       "url": "https://open.spotify.com/track/7okja5dY9131S9YtkELgUB"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Auld Lang Syne",
+        "url": "https://open.spotify.com/album/7FVRYiLhtZhDj7tQkmlvso"
+      },
+      "artists": [
+        {
+          "name": "Palmyra",
+          "url": "https://open.spotify.com/artist/088hvWlXHIipa6ZYe0N664"
+        }
+      ],
+      "duration_ms": 194582,
+      "name": "Auld Lang Syne",
+      "url": "https://open.spotify.com/track/5TceVTcfSq23eNJfQizLFD"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Bluegrass Christmas 2",
+        "url": "https://open.spotify.com/album/70GAoOjjTnU9sKtP8Qr2bC"
+      },
+      "artists": [
+        {
+          "name": "Craig Duncan",
+          "url": "https://open.spotify.com/artist/0zYyfhX87rISSc9dyJQK5t"
+        }
+      ],
+      "duration_ms": 221496,
+      "name": "Sleigh Ride",
+      "url": "https://open.spotify.com/track/2wVbEJ6UiofNKiPBpC4Bcy"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -331,22 +331,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "My Holiday",
-        "url": "https://open.spotify.com/album/1KVrleCet1Gu3OLRauqgJJ"
-      },
-      "artists": [
-        {
-          "name": "Mindy Smith",
-          "url": "https://open.spotify.com/artist/4QGC11o7gQR7MBEJ5cUMSv"
-        }
-      ],
-      "duration_ms": 163173,
-      "name": "Away In A Manger",
-      "url": "https://open.spotify.com/track/3PLfpwA3QBap6OcQdfIESn"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "Tinsel Tunes - More Holiday Treats From Sugar Hill",
         "url": "https://open.spotify.com/album/1r9igVbo3vaHZcYp93Zdei"
       },
@@ -359,6 +343,22 @@
       "duration_ms": 231960,
       "name": "Sleigh Ride",
       "url": "https://open.spotify.com/track/5l0EEmKtcyyCHiGdcmVaEp"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "My Holiday",
+        "url": "https://open.spotify.com/album/1KVrleCet1Gu3OLRauqgJJ"
+      },
+      "artists": [
+        {
+          "name": "Mindy Smith",
+          "url": "https://open.spotify.com/artist/4QGC11o7gQR7MBEJ5cUMSv"
+        }
+      ],
+      "duration_ms": 163173,
+      "name": "Away In A Manger",
+      "url": "https://open.spotify.com/track/3PLfpwA3QBap6OcQdfIESn"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -963,22 +963,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Holly Jolly Homestead",
-        "url": "https://open.spotify.com/album/3fTbOgRRBItYKPpj3QW0Fw"
-      },
-      "artists": [
-        {
-          "name": "Brice Davis",
-          "url": "https://open.spotify.com/artist/1b1HAA4FKPRckylVMBY9PM"
-        }
-      ],
-      "duration_ms": 165021,
-      "name": "Go Tell It On The Mountain",
-      "url": "https://open.spotify.com/track/1cBMI9nZIZ6n1vEdBVGmDM"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "A Christmas Duo",
         "url": "https://open.spotify.com/album/1tI35OZ9XNPiL0Pec46adV"
       },
@@ -999,6 +983,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "Holly Jolly Homestead",
+        "url": "https://open.spotify.com/album/3fTbOgRRBItYKPpj3QW0Fw"
+      },
+      "artists": [
+        {
+          "name": "Brice Davis",
+          "url": "https://open.spotify.com/artist/1b1HAA4FKPRckylVMBY9PM"
+        }
+      ],
+      "duration_ms": 165021,
+      "name": "Go Tell It On The Mountain",
+      "url": "https://open.spotify.com/track/1cBMI9nZIZ6n1vEdBVGmDM"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "It's Christmas Time",
         "url": "https://open.spotify.com/album/6Bi8HJcncuTh5YSSojLOGR"
       },
@@ -1015,22 +1015,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Santa Claus is Coming to Town",
-        "url": "https://open.spotify.com/album/1GFfiuYtbgGRtegkxuhoqZ"
-      },
-      "artists": [
-        {
-          "name": "The Kody Norris Show",
-          "url": "https://open.spotify.com/artist/0l64ISwwNK0l6H3R1bwRha"
-        }
-      ],
-      "duration_ms": 141280,
-      "name": "Santa Claus is Coming to Town",
-      "url": "https://open.spotify.com/track/22oecvfdnyThtIYtFlnByr"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "The Perfect Gift",
         "url": "https://open.spotify.com/album/5uzJk08meRVvXltVLcDfaS"
       },
@@ -1043,6 +1027,22 @@
       "duration_ms": 197280,
       "name": "The Savior Is Born",
       "url": "https://open.spotify.com/track/22H9q1me1rQMniB7ey1lOG"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Santa Claus is Coming to Town",
+        "url": "https://open.spotify.com/album/1GFfiuYtbgGRtegkxuhoqZ"
+      },
+      "artists": [
+        {
+          "name": "The Kody Norris Show",
+          "url": "https://open.spotify.com/artist/0l64ISwwNK0l6H3R1bwRha"
+        }
+      ],
+      "duration_ms": 141280,
+      "name": "Santa Claus is Coming to Town",
+      "url": "https://open.spotify.com/track/22oecvfdnyThtIYtFlnByr"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1223,22 +1223,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "The Polar Express",
-        "url": "https://open.spotify.com/album/6WPPYnLZGyJOY8BNxlf0xv"
-      },
-      "artists": [
-        {
-          "name": "Williamson Branch",
-          "url": "https://open.spotify.com/artist/4iX67MvaviUQqfP6j9JWxN"
-        }
-      ],
-      "duration_ms": 173360,
-      "name": "The Polar Express",
-      "url": "https://open.spotify.com/track/7dZWVTDlatCcsNE8FMHhjk"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "A Christmas Heritage",
         "url": "https://open.spotify.com/album/2VcWxkkesGAvcSvIoHrxtS"
       },
@@ -1251,22 +1235,6 @@
       "duration_ms": 239333,
       "name": "Christmas Eve",
       "url": "https://open.spotify.com/track/4lyTAjIPxWI6PkT5ponJI2"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "Love to Lift Us",
-        "url": "https://open.spotify.com/album/0rXhQQSr75ijJ1Ku1GoqRD"
-      },
-      "artists": [
-        {
-          "name": "Andy Thorn",
-          "url": "https://open.spotify.com/artist/5iWv1fphzUp9NGSNBDK713"
-        }
-      ],
-      "duration_ms": 205000,
-      "name": "Love to Lift Us",
-      "url": "https://open.spotify.com/track/7dgltT2Fg3lpU86jdMwDlj"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1295,18 +1263,34 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Christmas Time Back Home",
-        "url": "https://open.spotify.com/album/5Osl53dn2krFQVG9H1iNqQ"
+        "name": "The Polar Express",
+        "url": "https://open.spotify.com/album/6WPPYnLZGyJOY8BNxlf0xv"
       },
       "artists": [
         {
-          "name": "High Fidelity",
-          "url": "https://open.spotify.com/artist/34bKWGpOaWlussfYQW71EO"
+          "name": "Williamson Branch",
+          "url": "https://open.spotify.com/artist/4iX67MvaviUQqfP6j9JWxN"
         }
       ],
-      "duration_ms": 198949,
-      "name": "Christmas Time Back Home",
-      "url": "https://open.spotify.com/track/5UwoynJdN7dWbOgvgFTUWV"
+      "duration_ms": 173360,
+      "name": "The Polar Express",
+      "url": "https://open.spotify.com/track/7dZWVTDlatCcsNE8FMHhjk"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Love to Lift Us",
+        "url": "https://open.spotify.com/album/0rXhQQSr75ijJ1Ku1GoqRD"
+      },
+      "artists": [
+        {
+          "name": "Andy Thorn",
+          "url": "https://open.spotify.com/artist/5iWv1fphzUp9NGSNBDK713"
+        }
+      ],
+      "duration_ms": 205000,
+      "name": "Love to Lift Us",
+      "url": "https://open.spotify.com/track/7dgltT2Fg3lpU86jdMwDlj"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1323,6 +1307,22 @@
       "duration_ms": 174426,
       "name": "Christmas Story",
       "url": "https://open.spotify.com/track/6IKLAS8zI1a8Pj8xOGA9X4"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Christmas Time Back Home",
+        "url": "https://open.spotify.com/album/5Osl53dn2krFQVG9H1iNqQ"
+      },
+      "artists": [
+        {
+          "name": "High Fidelity",
+          "url": "https://open.spotify.com/artist/34bKWGpOaWlussfYQW71EO"
+        }
+      ],
+      "duration_ms": 198949,
+      "name": "Christmas Time Back Home",
+      "url": "https://open.spotify.com/track/5UwoynJdN7dWbOgvgFTUWV"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1511,22 +1511,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Christmas Star",
-        "url": "https://open.spotify.com/album/034L89mT0p9fnXRgQbdBmu"
-      },
-      "artists": [
-        {
-          "name": "The Whites",
-          "url": "https://open.spotify.com/artist/75d2SGqtUsggybmf1BlbPd"
-        }
-      ],
-      "duration_ms": 157346,
-      "name": "Come See The Star",
-      "url": "https://open.spotify.com/track/6FValP9g547nnXC55OGLju"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "The Christmas 45, Vol. 2",
         "url": "https://open.spotify.com/album/5qoQle0mbkac002Ji2KDe2"
       },
@@ -1543,6 +1527,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "Christmas Star",
+        "url": "https://open.spotify.com/album/034L89mT0p9fnXRgQbdBmu"
+      },
+      "artists": [
+        {
+          "name": "The Whites",
+          "url": "https://open.spotify.com/artist/75d2SGqtUsggybmf1BlbPd"
+        }
+      ],
+      "duration_ms": 157346,
+      "name": "Come See The Star",
+      "url": "https://open.spotify.com/track/6FValP9g547nnXC55OGLju"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "Getting Ready for a Baby",
         "url": "https://open.spotify.com/album/5GvepOT5o7dpcZZxFKH3m7"
       },
@@ -1555,22 +1555,6 @@
       "duration_ms": 202720,
       "name": "Getting Ready for a Baby",
       "url": "https://open.spotify.com/track/4tb10458oaD8y12Br1s0Jn"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "Sleepy Town of Bethlehem",
-        "url": "https://open.spotify.com/album/6wz0G8fJv6fVJtcqmfIr8B"
-      },
-      "artists": [
-        {
-          "name": "Troy Engle",
-          "url": "https://open.spotify.com/artist/4y1vRzdktqutcpNoKscVBz"
-        }
-      ],
-      "duration_ms": 209013,
-      "name": "Sleepy Town of Bethlehem",
-      "url": "https://open.spotify.com/track/5pf7hSG7DIiAYRZCnr3YXI"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1595,6 +1579,22 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
+        "name": "Sleepy Town of Bethlehem",
+        "url": "https://open.spotify.com/album/6wz0G8fJv6fVJtcqmfIr8B"
+      },
+      "artists": [
+        {
+          "name": "Troy Engle",
+          "url": "https://open.spotify.com/artist/4y1vRzdktqutcpNoKscVBz"
+        }
+      ],
+      "duration_ms": 209013,
+      "name": "Sleepy Town of Bethlehem",
+      "url": "https://open.spotify.com/track/5pf7hSG7DIiAYRZCnr3YXI"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
         "name": "Is it Christmas Yet?",
         "url": "https://open.spotify.com/album/0oAWk3IeZV5XnmOCVkZzs1"
       },
@@ -1615,6 +1615,22 @@
       "duration_ms": 229459,
       "name": "The Little Drummer Boy",
       "url": "https://open.spotify.com/track/2bZWdzlwiKDGmqZyJZ13Ue"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Tis The Season (To Stir The Pot)",
+        "url": "https://open.spotify.com/album/74NpXLeZdCW3oVvLcsuXeu"
+      },
+      "artists": [
+        {
+          "name": "Rachel McIntyre Smith",
+          "url": "https://open.spotify.com/artist/1z8eldHhK2nqKa26VIcJde"
+        }
+      ],
+      "duration_ms": 165306,
+      "name": "Tis The Season (To Stir The Pot)",
+      "url": "https://open.spotify.com/track/0c0aHFw1S9mmpiEXCXVa8S"
     },
     {
       "added_at": "2026-12-04 00:00:33",
@@ -1655,42 +1671,6 @@
     {
       "added_at": "2026-12-04 00:00:33",
       "album": {
-        "name": "Tis The Season (To Stir The Pot)",
-        "url": "https://open.spotify.com/album/74NpXLeZdCW3oVvLcsuXeu"
-      },
-      "artists": [
-        {
-          "name": "Rachel McIntyre Smith",
-          "url": "https://open.spotify.com/artist/1z8eldHhK2nqKa26VIcJde"
-        }
-      ],
-      "duration_ms": 165306,
-      "name": "Tis The Season (To Stir The Pot)",
-      "url": "https://open.spotify.com/track/0c0aHFw1S9mmpiEXCXVa8S"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
-        "name": "What Child Is This?",
-        "url": "https://open.spotify.com/album/3JY10gt0CoSIbEsP4GTW09"
-      },
-      "artists": [
-        {
-          "name": "Lake & Lyndale",
-          "url": "https://open.spotify.com/artist/76p1C2mok3bS6Ae6kwmvNR"
-        },
-        {
-          "name": "Channing K",
-          "url": "https://open.spotify.com/artist/6d1osjiWS8plsTP6AactfV"
-        }
-      ],
-      "duration_ms": 211080,
-      "name": "What Child Is This?",
-      "url": "https://open.spotify.com/track/0TmKp2NWrIbhJZZB7LtRln"
-    },
-    {
-      "added_at": "2026-12-04 00:00:33",
-      "album": {
         "name": "Hometown Holiday",
         "url": "https://open.spotify.com/album/4AL5JfV4LMi0caIWNCr0B8"
       },
@@ -1703,6 +1683,22 @@
       "duration_ms": 249360,
       "name": "Do You Hear What I Hear",
       "url": "https://open.spotify.com/track/3YCcKiejZFtJb9hyXxLhG7"
+    },
+    {
+      "added_at": "2026-12-04 00:00:33",
+      "album": {
+        "name": "Here in the Country",
+        "url": "https://open.spotify.com/album/3Zky4A4I8Ju17jbj4oFbmA"
+      },
+      "artists": [
+        {
+          "name": "Terry Baucom's Dukes of Drive",
+          "url": "https://open.spotify.com/artist/0tsVNQUZHevy6tt3i5jBki"
+        }
+      ],
+      "duration_ms": 167986,
+      "name": "Christmas at the Old Homeplace",
+      "url": "https://open.spotify.com/track/2uOlxKf6Yda9owdLgM7cld"
     }
   ],
   "unique_name": "Bluegrass Christmas",

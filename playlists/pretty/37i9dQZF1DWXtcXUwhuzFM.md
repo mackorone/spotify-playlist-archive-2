@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 
 > Uutta musaa tarjoilevat Dw, helmi marleena, finnjävel..\. ja moni muu  🎶
 
-[Spotify](https://open.spotify.com/user/spotify) - 109,281 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 109,306 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXtcXUwhuzFM.md) - [plain]
 | 22 | [Kiltit tytöt](https://open.spotify.com/track/4eG4w6kXWWCjJOLTk8VnyO) | [Sharon](https://open.spotify.com/artist/0ynSTc5Z9xojHHyVVHL7DV) | [Kiltit tytöt](https://open.spotify.com/album/0lk96stpILFiOja9iwq9Cx) | 3:06 |
 | 23 | [Hate On Me](https://open.spotify.com/track/5EZiD1nDCelnB5AH6RWLbX) | [HOKKA](https://open.spotify.com/artist/20deUhMmlPFzvedllxLU97) | [Hate On Me](https://open.spotify.com/album/2Mszt2oKNCjZ6KE9OaOhLE) | 3:30 |
 | 24 | [Aselepo](https://open.spotify.com/track/5ccdflpICOHeJBN6hUyZrr) | [Oona Airola](https://open.spotify.com/artist/7cU53yFxYswZ78zZOpMRHX) | [Aselepo](https://open.spotify.com/album/6pyczOmIaWpvN1JPiw0675) | 3:35 |
-| 25 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 25 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 26 | [I Will Wait For You](https://open.spotify.com/track/1Ok9fT7UlX5bdQjdYBpu3b) | [The Chainsmokers](https://open.spotify.com/artist/69GGBxA162lTqCwzJG5jLp) | [I Will Wait For You](https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex) | 3:34 |
 | 27 | [Helium](https://open.spotify.com/track/0RXVbLV6Wfo3fXuavhKRxr) | [Mansesteri](https://open.spotify.com/artist/11OHTUETXL6VR3cnv9KNF1), [Zankie](https://open.spotify.com/artist/3bgDL6i3SzQr6z8usCovWa) | [Helium](https://open.spotify.com/album/1HXJU1lDiZ2N87gpQzkxJ3) | 2:54 |
 | 28 | [BEIJING](https://open.spotify.com/track/4kVheCvqr7hzqlhTVFT182) | [D1 DANI](https://open.spotify.com/artist/5xkRtoUiQ7UJ3WPEDZaKgx) | [BEIJING / RUOTSI](https://open.spotify.com/album/3issehIvBfxfnicmVZpLQh) | 2:41 |

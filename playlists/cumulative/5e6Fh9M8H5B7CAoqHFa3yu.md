@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,943 songs - 7 day 2 hr 28 min
+2,946 songs - 7 day 2 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1382,6 +1382,7 @@
 | [La linea del mare](https://open.spotify.com/track/1VEyJSdJeyiPSZ1b66c0EV) | [Terso](https://open.spotify.com/artist/68UQjiFaI4yhJwhK9DfLYf) | [La linea del mare](https://open.spotify.com/album/0hxA5eezHkjrbUXd9tteC2) | 2:57 | 2026-07-27 |  |
 | [La Mia Parte Migliore](https://open.spotify.com/track/46X4n8eLod6FOsEWL5ec2X) | [Giuseppe Luca Rossitto](https://open.spotify.com/artist/5QnhAqWKyLyvz2mVeyp1So) | [La Mia Parte Migliore](https://open.spotify.com/album/3BNCUUKYKHBY3NaNDU2HW8) | 4:15 | 2024-09-11 |  |
 | [La Música te Salva](https://open.spotify.com/track/01g4UErYYoMIIj4Y3bQf6T) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [La Música te Salva](https://open.spotify.com/album/0mg1HX7tRrOyJTUY2VkTB2) | 3:12 | 2026-10-03 |  |
+| [La Música te Salva](https://open.spotify.com/track/7w4tX0c9pbRvoKpRZBOIVr) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:12 | 2026-12-12 |  |
 | [La notte è mia](https://open.spotify.com/track/1e0gOhesGPO3cxuViKbRzv) | [NeroVivo](https://open.spotify.com/artist/0op0Ux45RUDErA0Fi00qew) | [La notte è mia](https://open.spotify.com/album/57ebWCFaqk8GWgv3cYSEQj) | 2:56 | 2025-08-14 |  |
 | [La Parade des Loups\-Garous](https://open.spotify.com/track/2ljY6wNce0YG6W0l2EPZ2v) | [Dominique Daumann](https://open.spotify.com/artist/1Nm0cvOQp7njIOVzZ3Wqe6) | [La Parade des Loups\-Garous](https://open.spotify.com/album/6kjozTIjsT44vc18E8yDIG) | 3:51 | 2025-07-20 |  |
 | [La Porta dell' Est \(Trieste è così\)](https://open.spotify.com/track/51Sra4wnL833h6knzB72YA) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [La Porta dell' Est \(Trieste è così\)](https://open.spotify.com/album/3SNaeqdZ3BRk7b9waYNdmk) | 4:30 | 2025-11-14 |  |
@@ -2003,6 +2004,7 @@
 | [Quarto Andar](https://open.spotify.com/track/2g2xRj8423UuIiLo62Qyj3) | [Golpe](https://open.spotify.com/artist/3kiKcCZ0XLmY2xmCbtsI9Y) | [Terroir](https://open.spotify.com/album/4VZtaKfMhyUOJmGPQ6sWnt) | 4:58 | 2024-02-06 |  |
 | [Quarz](https://open.spotify.com/track/5pgRxx6vP81lugd4WhQUG7) | [The Foxholes](https://open.spotify.com/artist/24IuJuUEzisrkHQSvpzlE2) | [Hex](https://open.spotify.com/album/1pi1sqdxt3KndTYmJJ7Pye) | 4:21 | 2025-07-27 |  |
 | [Que Bonita es la Vida](https://open.spotify.com/track/1MsHeLpd6zeh5RjymUjMXZ) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Que Bonita es la Vida](https://open.spotify.com/album/3jbfcLIO7i0hgCvacZicPF) | 3:44 | 2026-11-06 |  |
+| [Que Bonita es la Vida](https://open.spotify.com/track/5e9wuQkR4fWDFVcxl0LgUP) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:44 | 2026-12-12 |  |
 | [Que bonito es vivir](https://open.spotify.com/track/3nVSlHGKTTpG0j9ik8D7aR) | [Javier Casado Sudupe](https://open.spotify.com/artist/0d1cEiheBmn636OPS7LkLL) | [Donde si me ven \(ORIGINAL MOTION PICTURE SOUNDTRACK\)](https://open.spotify.com/album/1KJyTxSNBCk8EekuPygSVr) | 2:57 | 2026-01-03 |  |
 | [Que Haben Si Quieren](https://open.spotify.com/track/4gLcmzLhqRiN3shgC7A7AZ) | [Dany.Love](https://open.spotify.com/artist/3U04HRDLdtNVBZnEE6Y3le) | [Que Haben Si Quieren](https://open.spotify.com/album/0Tqk2kU54S2PgWU3uhqmDD) | 3:15 | 2026-03-12 |  |
 | [Que No Haya Nada](https://open.spotify.com/track/3LaNrTBY4r0FYdRUftCQ3h) | [Dany.Love](https://open.spotify.com/artist/3U04HRDLdtNVBZnEE6Y3le) | [Que No Haya Nada](https://open.spotify.com/album/3JbgtapJXv7l40MHSjTfZF) | 4:01 | 2026-03-12 |  |
@@ -2265,6 +2267,7 @@
 | [Skin](https://open.spotify.com/track/71RJZrbmp20yDxm3Qnisl0) | [Pepi](https://open.spotify.com/artist/1JcqlMEa8HWxcRm8zM5oUR) | [Skin](https://open.spotify.com/album/0pAIuEg4yg98NbX1JA9TI5) | 3:57 | 2026-05-18 |  |
 | [Skit](https://open.spotify.com/track/16SFlxZd0oH4YA7KvCQlsG) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [BE](https://open.spotify.com/album/6nYfHQnvkvOTNHnOhDT3sr) | 2:59 | 2026-03-15 |  |
 | [Sky Heroes](https://open.spotify.com/track/3EU62CdBsLV5zjpkXAtMYO) | [Zoibaf](https://open.spotify.com/artist/17HpTsxjyQFN9KjcTBfVYo) | [Forever Young](https://open.spotify.com/album/2kO0m7riESA2R4TJahXJ5j) | 3:27 | 2024-06-21 |  |
+| [Slapback](https://open.spotify.com/track/7jj42ikM0cCmEPZZSGh2ZU) | [Ben's Imaginary Band](https://open.spotify.com/artist/5kuY8JKeaeTXlzO9TDn3aa) | [Trust LP](https://open.spotify.com/album/6Pypa7odzmqNdXJNfrN59j) | 2:57 | 2026-12-12 |  |
 | [sleep now darling](https://open.spotify.com/track/0W0wg2X9u1BPPgBcZhdLwG) | [mytinyhuman](https://open.spotify.com/artist/5wfP5o9j86nnpWHHr73I0V) | [sweet dreams](https://open.spotify.com/album/1LcvGNRU5PUiVam4xFJp9y) | 3:49 | 2025-10-28 |  |
 | [sleep now little one](https://open.spotify.com/track/2BrQcbEuhUuq6OKtko6jdq) | [mytinyhuman](https://open.spotify.com/artist/5wfP5o9j86nnpWHHr73I0V) | [sweet dreams](https://open.spotify.com/album/1LcvGNRU5PUiVam4xFJp9y) | 2:33 | 2025-10-28 |  |
 | [Sleep Tonight](https://open.spotify.com/track/0i0GVjhihCqNME4YXtd0bc) | [Modjo Atmodjo](https://open.spotify.com/artist/28QDPpgHwt46auRYwz9679) | [From Here Right Now](https://open.spotify.com/album/3Xji0Ufad6xwjE3pOVWI1H) | 3:15 | 2026-07-20 |  |

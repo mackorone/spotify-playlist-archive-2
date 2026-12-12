@@ -2,9 +2,9 @@
 
 ### [Women of Classical](https://open.spotify.com/playlist/37i9dQZF1DX5hL1aT2vhMb)
 
-> Celebrate the great women composers and classical performers who continue to transform the classical world\. Cover: Suena
+> Celebrate the great women composers and classical performers who continue to transform the classical world\. Cover: Hildur Guðnadóttir
 
-236 songs - 18 hr 1 min
+237 songs - 18 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | [Bright Star \(Arr\. L\. Downes\)](https://open.spotify.com/track/0poqcwY3KzT86iRCwxTTuJ) | [Margaret Bonds](https://open.spotify.com/artist/5rAjCNBtMjC6cP6IVpaC9l), [Lara Downes](https://open.spotify.com/artist/2pSV3M4cqq8MUqT3SrXdpS) | [Bright Star \(Arr\. L\. Downes\)](https://open.spotify.com/album/1Wv6mx3vxz6ZsnFAB8TTrO) | 1:26 | 2021-12-13 | 2025-03-08 |
 | [By the still waters, Op\. 114](https://open.spotify.com/track/30CQ1ykaR7COuTmvkwaVwc) | [Amy Beach](https://open.spotify.com/artist/1QeC5GwDENQv78O3PCLeZB), [Carmen Stefanescu](https://open.spotify.com/artist/2WcUK8LkHiBUOKVnB2VbVA) | [Beach: By the still waters, Op\. 114](https://open.spotify.com/album/4kkNmHYLsQ1zoy9ceNzV0G) | 2:27 | 2026-05-29 |  |
 | [By the Still Waters, Op\. 114 \(Arr\. Lewin for 2 Guitars\)](https://open.spotify.com/track/5S81785PhlbpjwuT4likmr) | [Amy Beach](https://open.spotify.com/artist/1QeC5GwDENQv78O3PCLeZB), [Alexandra Whittingham](https://open.spotify.com/artist/54UqAWfr4SIdCc5xBapeMM), [Plínio Fernandes](https://open.spotify.com/artist/0FK16dJDaoLTqNO9YhawG8) | [Beach: By the Still Waters, Op\. 114 \(Arr\. Lewin for 2 Guitars\)](https://open.spotify.com/album/1Hfy4YW4bjSGnJGWnIpTf9) | 3:03 | 2025-01-10 |  |
+| [Bær \(Version for Orchestra\)](https://open.spotify.com/track/7jHjcWlsnPrRINATYYM59o) | [Hildur Guðnadóttir](https://open.spotify.com/artist/2lD1D6eEh7xQdBtnl2Ik7Y), [Deutsches Symphonie\-Orchester Berlin](https://open.spotify.com/artist/49TgMBH68KIFiOmLMoUOWY), [Robert Ames](https://open.spotify.com/artist/0TArUQakaqRxFMynA8vA7q) | [This Will Be Us](https://open.spotify.com/album/2QQrvgTX9dLwUTycq6gi2N) | 3:40 | 2026-12-11 |  |
 | [Caprice viennois, Op\. 2 \(Arr\. Fougeray for Violin and Guitar\): II\. Andante con moto](https://open.spotify.com/track/29djfJX2smSZgYLEPbpiWC) | [Fritz Kreisler](https://open.spotify.com/artist/0HdNDZaNm7xLt18v9aWDfe), [María Dueñas](https://open.spotify.com/artist/3tzzRz6WvbIF021Ak4l2PE), [Raphaël Feuillâtre](https://open.spotify.com/artist/7vaRQaj7oIVMzraSzbtSBa) | [Kreisler: Caprice viennois, Op\. 2 \(Arr\. Fougeray for Violin and Guitar\)](https://open.spotify.com/album/2yHZciyRknuNoEkY1zovFs) | 1:40 | 2025-01-24 |  |
 | [Carreño: Mi Teresita](https://open.spotify.com/track/5LVSLLQz43rAYNMwmlOzTX) | [Teresa Carreño](https://open.spotify.com/artist/78r2ZzStp8jQKUOCy2tcE7), [Gabriela Montero](https://open.spotify.com/artist/0zn66Km3MeK24VuWUZydgr) | [Solatino](https://open.spotify.com/album/0nXfbVdn5qztvatpTEd2GA) | 4:27 | 2021-12-13 | 2025-06-04 |
 | [Castillo Interior: Allegro \[Fig\. 4\]](https://open.spotify.com/track/0dJrimLnWSo83lGtSDr5Re) | [Pēteris Vasks](https://open.spotify.com/artist/5pDXC7kLwFougTLVv2KFNJ), [Kristīne Balanas](https://open.spotify.com/artist/0lDBHW4HNd46bGdVEl6Sjt), [Margarita Balanas](https://open.spotify.com/artist/5ZEgy7PqXSEYz9yz7YZDQ7) | [Vasks: Castillo Interior](https://open.spotify.com/album/42Nq121c2Y5Fpn4hIXtvLL) | 1:12 | 2025-10-09 |  |

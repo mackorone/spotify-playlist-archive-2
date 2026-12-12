@@ -4,7 +4,7 @@
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: KOBOSIL
 
-7,391 songs - 14 day 21 hr 0 min
+7,392 songs - 14 day 21 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -594,7 +594,8 @@
 | [Bass Dhol](https://open.spotify.com/track/2rVhkoMwbeOzsBdqMUnm0p) | [Ahadadream](https://open.spotify.com/artist/3SvsaUFZZNgVZYKrcFgzWW), [Skrillex](https://open.spotify.com/artist/5he5w2lnU9x7JFhnwcekXX), [Raf Saperra](https://open.spotify.com/artist/182srEbrmnlFxcwkqZ0NR6) | [Bass Dhol](https://open.spotify.com/album/6zPVFPc0OjKODf5SkRSlNu) | 3:38 | 2026-02-12 | 2026-02-20 |
 | [BASS DOWN LOW](https://open.spotify.com/track/5mbEDRNFzwWFGSW3f7guHB) | [Lupage](https://open.spotify.com/artist/5MazkeVWAqayflCjldHhs3) | [BASS DOWN LOW](https://open.spotify.com/album/34nDjs0YkpO1Mud0gNFoG1) | 2:46 | 2024-04-18 | 2024-04-26 |
 | [Bass Down Low](https://open.spotify.com/track/4o6LuBwSwu4ZYIbN1Af5IS) | [Nicky Romero](https://open.spotify.com/artist/5ChF3i92IPZHduM7jN3dpg) | [Bass Down Low](https://open.spotify.com/album/2DaViq18I0lL0DIfyVWTe4) | 3:04 | 2024-07-11 | 2024-07-27 |
-| [Bass Down Low](https://open.spotify.com/track/2M5GCI2AoCClZrBBjRISzA) | [TARIA](https://open.spotify.com/artist/7wFgUwHfXsRgNtLrKkRdpE) | [Bass Down Low](https://open.spotify.com/album/6oGqyOPUl1X61NBepbnBnt) | 1:46 | 2026-12-10 |  |
+| [Bass Down Low](https://open.spotify.com/track/1N590q13cjZ61GOHiwtXTD) | [TARIA](https://open.spotify.com/artist/7wFgUwHfXsRgNtLrKkRdpE) | [Bass Down Low](https://open.spotify.com/album/4Tu2H7Fah8d4jeljl3msIc) | 1:46 | 2026-12-11 |  |
+| [Bass Down Low](https://open.spotify.com/track/2M5GCI2AoCClZrBBjRISzA) | [TARIA](https://open.spotify.com/artist/7wFgUwHfXsRgNtLrKkRdpE) | [Bass Down Low](https://open.spotify.com/album/6oGqyOPUl1X61NBepbnBnt) | 1:46 | 2026-12-10 | 2026-12-12 |
 | [Bass Down Low \(feat\. DEV\)](https://open.spotify.com/track/4ZOGujJtpygBRvPj8KZKFn) | [NIIKO X SWAE](https://open.spotify.com/artist/7ui1kBUIbujvJnIXxDjoWz), [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe), [DEV](https://open.spotify.com/artist/7Ip2u3e5Nv6fFb5xyIHxEE) | [Bass Down Low \(feat\. DEV\)](https://open.spotify.com/album/4Uh4CwIOGDKCnYXEXoNInQ) | 2:19 | 2026-04-30 | 2026-05-08 |
 | [Bass Down Low \(feat\. DEV\) \[Go Version\]](https://open.spotify.com/track/0rmNe8Ds7tl1nfkj4eNJq8) | [KSHMR](https://open.spotify.com/artist/2wX6xSig4Rig5kZU6ePlWe), [Bassjackers](https://open.spotify.com/artist/6xQvQwZQQuq9R3TdPNbcR8), [Avancada](https://open.spotify.com/artist/2LvoCyCKPikfIOquhBqRce), [DEV](https://open.spotify.com/artist/7Ip2u3e5Nv6fFb5xyIHxEE) | [Bass Down Low \(feat\. DEV\) \[Go Version\]](https://open.spotify.com/album/1FogdMMgodRlRvaZ9WXzS8) | 2:54 | 2025-11-27 | 2026-01-15 |
 | [Bass Drum](https://open.spotify.com/track/2tKleCspqI7Y7NVfeah5NM) | [CGVE](https://open.spotify.com/artist/0B4AlWqnBZwrDvvXjm71bZ), [Shamil](https://open.spotify.com/artist/7IrZpbKw6j5L70Ymxr6ysg) | [Crash & Smile in Dada Land \- May](https://open.spotify.com/album/3d5YdkSkgnUeZ68EDtnaYh) | 2:33 | 2024-05-23 | 2024-06-01 |

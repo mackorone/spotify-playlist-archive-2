@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5U9LWxuimGj.md) - [plain]
 
 > Country music with a Latin flair\. Cover: Kacey Musgraves and Intocable
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,788 likes - 81 songs - 4 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,801 likes - 81 songs - 4 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5U9LWxuimGj.md) - [plain]
 | 9 | [Two Boots](https://open.spotify.com/track/0ey9A7L0UFKXmUTAVdJKY4) | [Kat Luna](https://open.spotify.com/artist/0ZAMqSlS8quA8VPHdQF6jt) | [Two Boots](https://open.spotify.com/album/6XGbwQMkgqJutbWl8iI3qn) | 3:23 |
 | 10 | [A La Luz De La luna](https://open.spotify.com/track/1Gj7cfVDn5dKSiHzBWgk5q) | [Pepe Walker](https://open.spotify.com/artist/77R9hp0RJqY3frwTqmQLGZ), [Gabito Ballesteros](https://open.spotify.com/artist/6Sbl0NT50roqWvy746MfVf) | [Ruta 77](https://open.spotify.com/album/4XmMa4poqisX3V0PwTmSjR) | 2:45 |
 | 11 | [Supermujeres](https://open.spotify.com/track/0kPgAvdXfYEcnROAGNc5vM) | [MŌRIAH](https://open.spotify.com/artist/1w0QYx2G0ywsCClH84FcAv), [Ana Bárbara](https://open.spotify.com/artist/43qxAkuKFB6fMNSeS5dO7Z) | [Supermujeres](https://open.spotify.com/album/4AjdiWwy2S4ayVbmgwl5Ge) | 3:48 |
-| 12 | [Confundido](https://open.spotify.com/track/5P8jblieOpniI73tEboMYf) | [Marca MP](https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa) | [Confundido](https://open.spotify.com/album/22RqDWRI67ixEJb6KxeyK8) | 3:33 |
+| 12 | [CONFUNDIDO](https://open.spotify.com/track/5P8jblieOpniI73tEboMYf) | [Marca MP](https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa) | [CONFUNDIDO](https://open.spotify.com/album/22RqDWRI67ixEJb6KxeyK8) | 3:33 |
 | 13 | [Got It From My Mama \(Lo Tengo De Mi Mama\)](https://open.spotify.com/track/7Ez88DLp50CyywDPZeEN4j) | [Dani Rose](https://open.spotify.com/artist/2cbJIwmifF9ZZO8yhoZHo8), [Chiquis](https://open.spotify.com/artist/5QcHBpoxrY7vx3ulMKEvTS) | [Got It From My Mama \(Lo Tengo De Mi Mama\)](https://open.spotify.com/album/6QXVVqTWjbGQA3RZsYoUDc) | 3:18 |
 | 14 | [BAR](https://open.spotify.com/track/3rAFjj4zSIUpA18P8tRuyZ) | [Pepe Walker](https://open.spotify.com/artist/77R9hp0RJqY3frwTqmQLGZ), [Emmanuel Cortes](https://open.spotify.com/artist/7hDt3OE2ubsKzO9rMYPXox) | [BAR](https://open.spotify.com/album/1khfBnZJdzbHmY5cJGwGDV) | 3:03 |
 | 15 | [Dejame Dormir](https://open.spotify.com/track/1ylPYGLrhUEkKsaawdizaD) | [Codiciado](https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4), [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ) | [Dejame Dormir](https://open.spotify.com/album/37NVXUpFk44riPjvqtFQlh) | 2:40 |

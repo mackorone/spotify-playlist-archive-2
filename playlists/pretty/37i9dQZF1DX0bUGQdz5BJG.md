@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 
 > Your ears on the ground in Music City\. Cover: KC Bruner
 
-[Spotify](https://open.spotify.com/user/spotify) - 254,991 likes - 207 songs - 11 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 255,010 likes - 207 songs - 11 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Not My Circus](https://open.spotify.com/track/0ywoHRNt62uiiNCH7TpHel) | [Abbie Callahan](https://open.spotify.com/artist/6XwNHIhBOIQCoD7zAR2Xhm), [Meels](https://open.spotify.com/artist/5AH6zdOi1I9eHP2jlUHLnq) | [Not My Circus](https://open.spotify.com/album/2V6I2TEkTkiFPRD6pfP5Q9) | 2:28 |
 | 2 | [Stay Off My Mind](https://open.spotify.com/track/5wf4wpDcHZ4CTXYR5BcHfy) | [KC Bruner](https://open.spotify.com/artist/6Hn5B6LUK3ITIJPfLBxvOg) | [Bar Lover’s Daughter](https://open.spotify.com/album/1NP3mMFcVjz7xDo0y5zVvW) | 3:10 |
-| 3 | [Life’ll Find a Way](https://open.spotify.com/track/372p32JfdWgOy3sTalTSLm) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/0kh6PjueQHub6ePgCOM7Ja) | 4:16 |
+| 3 | [Life’ll Find a Way](https://open.spotify.com/track/5efaqsDebkN6nfXzK28HRj) | [Colin Lynch](https://open.spotify.com/artist/05SVbHynbrctQGdx22K45Z) | [Life’ll Find a Way](https://open.spotify.com/album/3tPYt5DXXaMexotW33Y23n) | 4:16 |
 | 4 | [Deer Jesus](https://open.spotify.com/track/7tqh2ggLwuAsHofrBZhjC9) | [Micah Fletcher](https://open.spotify.com/artist/6f78Kz0Wb1MGVk3rSIodth) | [Deer Jesus](https://open.spotify.com/album/18wxaRoeafmWkOgpbkeAeB) | 3:12 |
 | 5 | [Entertained Yet?](https://open.spotify.com/track/6YDNGuSxTTAhHih5t8Smoi) | [Halle Kearns](https://open.spotify.com/artist/1qhXfHiXKvDP2563X2uFpY) | [Entertained Yet?](https://open.spotify.com/album/1phAROblUzBgGI907kGW2l) | 4:04 |
 | 6 | [A Lover Like You](https://open.spotify.com/track/2lDrBVeOjrvAg0iLmkMJBM) | [Citycreed](https://open.spotify.com/artist/1t6HSm0c9XHmo2uM37JPCc) | [A Lover Like You](https://open.spotify.com/album/71KYhbg0DcEw1uY1GEPRAS) | 3:24 |
@@ -216,4 +216,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0bUGQdz5BJG.md) - [plain]
 | 206 | [Emergency Contact](https://open.spotify.com/track/5Gqc0v0mskcOQvuwY0Xlqg) | [Ryan Hurd](https://open.spotify.com/artist/7lDVEkjIURPMyUYwoQRrpw) | [Emergency Contact](https://open.spotify.com/album/5lWcVSohH4aaeyw6046o2F) | 3:06 |
 | 207 | [Young Dumb and Reckless](https://open.spotify.com/track/0DAe1OQHxuQyNx5uC9euei) | [Logan Michael](https://open.spotify.com/artist/3id1CBPBWkf8n5eeIM7q1y) | [Young Dumb and Reckless](https://open.spotify.com/album/51uhC1ysVl2zGNiAIe7gqp) | 3:51 |
 
-Snapshot ID: `AAAAAMRQi2b8ODv0ENsAp/t87B87+MuW`
+Snapshot ID: `AAAAAItKwPtAoLUIWOzOslukUGS6jADF`

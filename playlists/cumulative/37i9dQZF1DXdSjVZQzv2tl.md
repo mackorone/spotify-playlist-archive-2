@@ -2,7 +2,7 @@
 
 ### [Esquenta Sertanejo](https://open.spotify.com/playlist/37i9dQZF1DXdSjVZQzv2tl)
 
-> O melhor do sertanejo em uma só playlist! Foto: Luan Santana
+> O melhor do sertanejo em uma só playlist! Foto: João Gustavo e Murilo
 
 436 songs - 20 hr 27 min
 

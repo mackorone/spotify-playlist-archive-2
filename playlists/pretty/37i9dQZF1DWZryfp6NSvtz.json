@@ -1,12 +1,12 @@
 {
   "description": "The best new rock & alternative tracks every week. Cover: Letdown.",
-  "num_followers": 959812,
+  "num_followers": 959775,
   "original_name": "All New Rock",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC2WIPiD4HxReBAF2oaw4gxdSAb/",
+  "snapshot_id": "AAAAABcqLPjKx/m38mAU6jVGb1BaEmQs",
   "tracks": [
     {
       "added_at": "2026-12-11 05:00:47",
@@ -153,6 +153,38 @@
       "url": "https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1"
     },
     {
+      "added_at": "2026-12-11 15:03:03",
+      "album": {
+        "name": "Turnstiles (50th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/1Q162t1eYPTGNMMeIlPLKg"
+      },
+      "artists": [
+        {
+          "name": "Billy Joel",
+          "url": "https://open.spotify.com/artist/6zFYqv1mOsgBRQbae3JJ9e"
+        }
+      ],
+      "duration_ms": 152245,
+      "name": "Oklahoma",
+      "url": "https://open.spotify.com/track/5VGPmilSP6Bm22JJ9kK5YM"
+    },
+    {
+      "added_at": "2026-12-11 05:00:47",
+      "album": {
+        "name": "Our Secrets Are the Same",
+        "url": "https://open.spotify.com/album/4o6hszY6wUiutyKcpjC8hl"
+      },
+      "artists": [
+        {
+          "name": "Simple Minds",
+          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
+        }
+      ],
+      "duration_ms": 206973,
+      "name": "Our Secrets Are the Same",
+      "url": "https://open.spotify.com/track/0T1xmhqLl2me9D6lR9pORI"
+    },
+    {
       "added_at": "2026-12-11 05:00:47",
       "album": {
         "name": "The Fly",
@@ -199,22 +231,6 @@
       "duration_ms": 128228,
       "name": "KillingOnMyMind",
       "url": "https://open.spotify.com/track/6bCYN6hUp2VPgSe80Gt4q3"
-    },
-    {
-      "added_at": "2026-12-11 05:00:47",
-      "album": {
-        "name": "Our Secrets Are the Same",
-        "url": "https://open.spotify.com/album/4o6hszY6wUiutyKcpjC8hl"
-      },
-      "artists": [
-        {
-          "name": "Simple Minds",
-          "url": "https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj"
-        }
-      ],
-      "duration_ms": 206973,
-      "name": "Our Secrets Are the Same",
-      "url": "https://open.spotify.com/track/0T1xmhqLl2me9D6lR9pORI"
     },
     {
       "added_at": "2026-12-11 05:00:47",

@@ -11228,7 +11228,7 @@
       ],
       "date_added": "2026-12-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 166794,
       "name": "DDM",
       "url": "https://open.spotify.com/track/2FI3niCKeu91iN80u6kxsi"
@@ -20352,7 +20352,7 @@
       ],
       "date_added": "2021-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 119786,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
@@ -20388,7 +20388,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 121526,
       "name": "Holly Jolly Christmas",
       "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
@@ -23070,7 +23070,7 @@
       ],
       "date_added": "2022-12-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 207199,
       "name": "It's Beginning to Look a Lot like Christmas",
       "url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3"
@@ -23088,7 +23088,7 @@
       ],
       "date_added": "2026-11-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 207199,
       "name": "It's Beginning to Look a Lot like Christmas",
       "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
@@ -30648,6 +30648,24 @@
       "duration_ms": 284066,
       "name": "Messy",
       "url": "https://open.spotify.com/track/35ISBknsCeZQtq66xABI9g"
+    },
+    {
+      "album": {
+        "name": "Metafory",
+        "url": "https://open.spotify.com/album/1T1u468OJ7xsIVnGzPSRHE"
+      },
+      "artists": [
+        {
+          "name": "krasotkin",
+          "url": "https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171789,
+      "name": "Metafory",
+      "url": "https://open.spotify.com/track/3s0oPeW4XBxjeNqxBslcVz"
     },
     {
       "album": {
@@ -39809,6 +39827,24 @@
     },
     {
       "album": {
+        "name": "Podvod (P\u00edse\u0148 k filmu Shoky & Morthy: Posledn\u00ed velk\u00e1 akce)",
+        "url": "https://open.spotify.com/album/0avK9kh3jbVZ7WVljUvoVc"
+      },
+      "artists": [
+        {
+          "name": "Calin",
+          "url": "https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231272,
+      "name": "Podvod (P\u00edse\u0148 k filmu Shoky & Morthy: Posledn\u00ed velk\u00e1 akce)",
+      "url": "https://open.spotify.com/track/2Mn1UQics0dmGCMtpFeyJ8"
+    },
+    {
+      "album": {
         "name": "Pohoda",
         "url": "https://open.spotify.com/album/72zoPQsUW0tMmCRKRmpcUr"
       },
@@ -41960,7 +41996,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 303893,
       "name": "P\u016flno\u010dn\u00ed",
       "url": "https://open.spotify.com/track/2I1KRqVkVq6H9uJyTqYBll"
@@ -48386,7 +48422,7 @@
       ],
       "date_added": "2021-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 208468,
       "name": "Stastne a vesele - Original Verzia",
       "url": "https://open.spotify.com/track/6DVTBu9IYryPTncQvOATKK"
@@ -49548,7 +49584,7 @@
       ],
       "date_added": "2023-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 155520,
       "name": "Sunset",
       "url": "https://open.spotify.com/track/4WXX611x1aCtwcqVJgA3xb"
@@ -55698,7 +55734,7 @@
       ],
       "date_added": "2026-03-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-12",
       "duration_ms": 206817,
       "name": "Vodka nen\u00ed voda",
       "url": "https://open.spotify.com/track/33l3BKJazySRMviJXQVTBJ"
@@ -58714,6 +58750,24 @@
       "duration_ms": 175000,
       "name": "YEBEK",
       "url": "https://open.spotify.com/track/64xytapuiEfRgXTY1TnA6C"
+    },
+    {
+      "album": {
+        "name": "yes man",
+        "url": "https://open.spotify.com/album/4FSKa7rfOxItFOl56NQtTb"
+      },
+      "artists": [
+        {
+          "name": "krasotkin",
+          "url": "https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202222,
+      "name": "yes man",
+      "url": "https://open.spotify.com/track/6aUEkJw8A0bfZsAGUj3kBq"
     },
     {
       "album": {

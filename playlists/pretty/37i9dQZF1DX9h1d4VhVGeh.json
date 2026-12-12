@@ -1,6 +1,6 @@
 {
   "description": "Sabah al khair, start your day with extra cardamom and mellow tunes.",
-  "num_followers": 226918,
+  "num_followers": 226937,
   "original_name": "Arabic Coffee",
   "owner": {
     "name": "Spotify",
@@ -463,6 +463,22 @@
     {
       "added_at": "2026-10-15 15:27:19",
       "album": {
+        "name": "Afkarik",
+        "url": "https://open.spotify.com/album/4aATb7Kb0iTifiMphvFpbW"
+      },
+      "artists": [
+        {
+          "name": "Salim Tarabay",
+          "url": "https://open.spotify.com/artist/4gLyumFZwjNYDdiHPpl9Pq"
+        }
+      ],
+      "duration_ms": 222328,
+      "name": "Afkarik",
+      "url": "https://open.spotify.com/track/1ebIGIiewKtLSjLf6n76KX"
+    },
+    {
+      "added_at": "2026-10-15 15:27:19",
+      "album": {
         "name": "\u0635\u062d \u0627\u0644\u0646\u0648\u0645",
         "url": "https://open.spotify.com/album/5GLEKnaRshEuOfenkwAC0j"
       },
@@ -479,22 +495,6 @@
       "duration_ms": 199636,
       "name": "Ahwak Hiba",
       "url": "https://open.spotify.com/track/4dMQ70p4sCovJ4qrpyOvmN"
-    },
-    {
-      "added_at": "2026-10-15 15:27:19",
-      "album": {
-        "name": "Afkarik",
-        "url": "https://open.spotify.com/album/4aATb7Kb0iTifiMphvFpbW"
-      },
-      "artists": [
-        {
-          "name": "Salim Tarabay",
-          "url": "https://open.spotify.com/artist/4gLyumFZwjNYDdiHPpl9Pq"
-        }
-      ],
-      "duration_ms": 222328,
-      "name": "Afkarik",
-      "url": "https://open.spotify.com/track/1ebIGIiewKtLSjLf6n76KX"
     },
     {
       "added_at": "2026-10-15 15:27:19",
@@ -647,22 +647,6 @@
     {
       "added_at": "2026-10-15 15:27:19",
       "album": {
-        "name": "Helwa Ya Baladi \u062d\u0644\u0648\u0629 \u064a\u0627 \u0628\u0644\u062f\u064a (Cover)",
-        "url": "https://open.spotify.com/album/3DkQKBXouCLFM1xrl3R667"
-      },
-      "artists": [
-        {
-          "name": "Lina Sleibi",
-          "url": "https://open.spotify.com/artist/4V7rYFRvFUe9t0D4wPCxrz"
-        }
-      ],
-      "duration_ms": 204347,
-      "name": "Helwa Ya Baladi \u062d\u0644\u0648\u0629 \u064a\u0627 \u0628\u0644\u062f\u064a - Cover",
-      "url": "https://open.spotify.com/track/3WVU8Hqnp45QfgtVZu36He"
-    },
-    {
-      "added_at": "2026-10-15 15:27:19",
-      "album": {
         "name": "\u064a\u0645\u0643\u0646 \u0628\u0643\u0631\u0629 - Yimken Bokra",
         "url": "https://open.spotify.com/album/3kExOuFti7za3tE9gyuLjW"
       },
@@ -675,6 +659,22 @@
       "duration_ms": 206156,
       "name": "\u064a\u0645\u0643\u0646 \u0628\u0643\u0631\u0629 - Yimken Bokra",
       "url": "https://open.spotify.com/track/2Bqd1xUkK2YNczQ5eysRHw"
+    },
+    {
+      "added_at": "2026-10-15 15:27:19",
+      "album": {
+        "name": "Helwa Ya Baladi \u062d\u0644\u0648\u0629 \u064a\u0627 \u0628\u0644\u062f\u064a (Cover)",
+        "url": "https://open.spotify.com/album/3DkQKBXouCLFM1xrl3R667"
+      },
+      "artists": [
+        {
+          "name": "Lina Sleibi",
+          "url": "https://open.spotify.com/artist/4V7rYFRvFUe9t0D4wPCxrz"
+        }
+      ],
+      "duration_ms": 204347,
+      "name": "Helwa Ya Baladi \u062d\u0644\u0648\u0629 \u064a\u0627 \u0628\u0644\u062f\u064a - Cover",
+      "url": "https://open.spotify.com/track/3WVU8Hqnp45QfgtVZu36He"
     },
     {
       "added_at": "2026-10-15 15:27:19",

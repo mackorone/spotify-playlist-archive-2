@@ -1,6 +1,6 @@
 {
   "description": "L\u2019alternatif qu\u00e9b\u00e9cois \u00e0 plein volume. Photo: Kamilou",
-  "num_followers": 10554,
+  "num_followers": 10564,
   "original_name": "ALT_QC",
   "owner": {
     "name": "Spotify",
@@ -331,18 +331,18 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "ENCORE ENCORE",
-        "url": "https://open.spotify.com/album/5PVXBvRLA9BOPnRU0CYLae"
+        "name": "Coming After Me",
+        "url": "https://open.spotify.com/album/6Ry0vGwEoh4yK8axw0HeRn"
       },
       "artists": [
         {
-          "name": "Gab Bouchard",
-          "url": "https://open.spotify.com/artist/0J0nIuBa8qMlDnlS5QrkiP"
+          "name": "Starcrusher",
+          "url": "https://open.spotify.com/artist/7oBx2L5mOGWX6mAqXgc6lJ"
         }
       ],
-      "duration_ms": 191186,
-      "name": "ENCORE ENCORE",
-      "url": "https://open.spotify.com/track/5BoKkmRZBVbpjrdoMe92TO"
+      "duration_ms": 239448,
+      "name": "Coming After Me",
+      "url": "https://open.spotify.com/track/7viap7qTgzOQMiV7vmNMCL"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -411,18 +411,18 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Coming After Me",
-        "url": "https://open.spotify.com/album/6Ry0vGwEoh4yK8axw0HeRn"
+        "name": "ENCORE ENCORE",
+        "url": "https://open.spotify.com/album/5PVXBvRLA9BOPnRU0CYLae"
       },
       "artists": [
         {
-          "name": "Starcrusher",
-          "url": "https://open.spotify.com/artist/7oBx2L5mOGWX6mAqXgc6lJ"
+          "name": "Gab Bouchard",
+          "url": "https://open.spotify.com/artist/0J0nIuBa8qMlDnlS5QrkiP"
         }
       ],
-      "duration_ms": 239448,
-      "name": "Coming After Me",
-      "url": "https://open.spotify.com/track/7viap7qTgzOQMiV7vmNMCL"
+      "duration_ms": 191186,
+      "name": "ENCORE ENCORE",
+      "url": "https://open.spotify.com/track/5BoKkmRZBVbpjrdoMe92TO"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -691,22 +691,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Soleil",
-        "url": "https://open.spotify.com/album/7CUa6VocVNePJHKTSLdruZ"
-      },
-      "artists": [
-        {
-          "name": "Antoine Corriveau",
-          "url": "https://open.spotify.com/artist/2tX8NpOL2NjLZ1AqRDxQak"
-        }
-      ],
-      "duration_ms": 254053,
-      "name": "Soleil",
-      "url": "https://open.spotify.com/track/75uP9bwpxidn9hSIBGfzG9"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Empress",
         "url": "https://open.spotify.com/album/1MOxaB9cJV6vq4wHu4ZeWi"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 225414,
       "name": "Out Of Time",
       "url": "https://open.spotify.com/track/7fEw1bP7Um7XOumh3Zz1gM"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Soleil",
+        "url": "https://open.spotify.com/album/7CUa6VocVNePJHKTSLdruZ"
+      },
+      "artists": [
+        {
+          "name": "Antoine Corriveau",
+          "url": "https://open.spotify.com/artist/2tX8NpOL2NjLZ1AqRDxQak"
+        }
+      ],
+      "duration_ms": 254053,
+      "name": "Soleil",
+      "url": "https://open.spotify.com/track/75uP9bwpxidn9hSIBGfzG9"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -995,6 +995,22 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
+        "name": "Darth Vapor",
+        "url": "https://open.spotify.com/album/4ITo43fKbywNwLHE6hEqBL"
+      },
+      "artists": [
+        {
+          "name": "La Force",
+          "url": "https://open.spotify.com/artist/6Wt2zqLZOrA36sooqmAvFH"
+        }
+      ],
+      "duration_ms": 255965,
+      "name": "Darth Vapor",
+      "url": "https://open.spotify.com/track/75u37R1IZGJ287WUWJmibo"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
         "name": "M\u00e9t\u00e9ore",
         "url": "https://open.spotify.com/album/1ZsojG5afqwXS0Nj6ZazDC"
       },
@@ -1027,22 +1043,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Darth Vapor",
-        "url": "https://open.spotify.com/album/4ITo43fKbywNwLHE6hEqBL"
-      },
-      "artists": [
-        {
-          "name": "La Force",
-          "url": "https://open.spotify.com/artist/6Wt2zqLZOrA36sooqmAvFH"
-        }
-      ],
-      "duration_ms": 255965,
-      "name": "Darth Vapor",
-      "url": "https://open.spotify.com/track/75u37R1IZGJ287WUWJmibo"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Living Light",
         "url": "https://open.spotify.com/album/3EPWOMRIcIkxkyUIKGFCjC"
       },
@@ -1055,22 +1055,6 @@
       "duration_ms": 213269,
       "name": "Living Light",
       "url": "https://open.spotify.com/track/0nzwzVPFrPRswVFYh5nGD6"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "Shotgun",
-        "url": "https://open.spotify.com/album/1iZ0lfz4ICkV3iht0kcXOk"
-      },
-      "artists": [
-        {
-          "name": "Nicholas Cangiano",
-          "url": "https://open.spotify.com/artist/7dwVih1QdpLWuZ0OeslLcg"
-        }
-      ],
-      "duration_ms": 186571,
-      "name": "Shotgun",
-      "url": "https://open.spotify.com/track/3FR6I74FRcFyT3DQqOzA6a"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1091,6 +1075,22 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
+        "name": "Shotgun",
+        "url": "https://open.spotify.com/album/1iZ0lfz4ICkV3iht0kcXOk"
+      },
+      "artists": [
+        {
+          "name": "Nicholas Cangiano",
+          "url": "https://open.spotify.com/artist/7dwVih1QdpLWuZ0OeslLcg"
+        }
+      ],
+      "duration_ms": 186571,
+      "name": "Shotgun",
+      "url": "https://open.spotify.com/track/3FR6I74FRcFyT3DQqOzA6a"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
         "name": "Shura",
         "url": "https://open.spotify.com/album/6aa0g0tsRhD5xOt8QvWYib"
       },
@@ -1103,38 +1103,6 @@
       "duration_ms": 282108,
       "name": "Shura",
       "url": "https://open.spotify.com/track/3uEfuZ2zdYEARmL6hG9pKM"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "Tastes like Filth",
-        "url": "https://open.spotify.com/album/2T7AmwXtrQaIssOzS50HsC"
-      },
-      "artists": [
-        {
-          "name": "Beautiful Hotnes",
-          "url": "https://open.spotify.com/artist/3O7qHWRBG6Z6jlYMgYDXWD"
-        }
-      ],
-      "duration_ms": 139570,
-      "name": "Dah Bahs",
-      "url": "https://open.spotify.com/track/2LD4nLt5XuNcuvuEX3bmKz"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "L'empire",
-        "url": "https://open.spotify.com/album/5CqBu7hPa9060XL0rGgG2X"
-      },
-      "artists": [
-        {
-          "name": "maudit vincent",
-          "url": "https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ"
-        }
-      ],
-      "duration_ms": 205501,
-      "name": "L'empire",
-      "url": "https://open.spotify.com/track/5UOTnqeoCkIVBAo8jxOkma"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1159,6 +1127,38 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
+        "name": "L'empire",
+        "url": "https://open.spotify.com/album/5CqBu7hPa9060XL0rGgG2X"
+      },
+      "artists": [
+        {
+          "name": "maudit vincent",
+          "url": "https://open.spotify.com/artist/25mJaUC1juKOVjIfb0JUqJ"
+        }
+      ],
+      "duration_ms": 205501,
+      "name": "L'empire",
+      "url": "https://open.spotify.com/track/5UOTnqeoCkIVBAo8jxOkma"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Tastes like Filth",
+        "url": "https://open.spotify.com/album/2T7AmwXtrQaIssOzS50HsC"
+      },
+      "artists": [
+        {
+          "name": "Beautiful Hotnes",
+          "url": "https://open.spotify.com/artist/3O7qHWRBG6Z6jlYMgYDXWD"
+        }
+      ],
+      "duration_ms": 139570,
+      "name": "Dah Bahs",
+      "url": "https://open.spotify.com/track/2LD4nLt5XuNcuvuEX3bmKz"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
         "name": "Dans la seconde",
         "url": "https://open.spotify.com/album/7HnrrSMdDJHGb3rlvLEqNx"
       },
@@ -1175,22 +1175,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Correct",
-        "url": "https://open.spotify.com/album/3FyxSOLf5zrWgC7Osw3peU"
-      },
-      "artists": [
-        {
-          "name": "Les Louanges",
-          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
-        }
-      ],
-      "duration_ms": 286128,
-      "name": "Correct",
-      "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Unessential Oils",
         "url": "https://open.spotify.com/album/7wv2WyE90zTTbgEGKVWtaq"
       },
@@ -1203,6 +1187,22 @@
       "duration_ms": 334333,
       "name": "Overwhelmed and Unprepared",
       "url": "https://open.spotify.com/track/11y1l29W0zhq2c5Fv58kGs"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "Correct",
+        "url": "https://open.spotify.com/album/3FyxSOLf5zrWgC7Osw3peU"
+      },
+      "artists": [
+        {
+          "name": "Les Louanges",
+          "url": "https://open.spotify.com/artist/57GQLJX1O8guO5PVj46e6l"
+        }
+      ],
+      "duration_ms": 286128,
+      "name": "Correct",
+      "url": "https://open.spotify.com/track/3rePvNyj1VwHKnlMngBrUk"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1447,22 +1447,6 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Requiems",
-        "url": "https://open.spotify.com/album/2BmmdZYovmaDjO6PbXrYsi"
-      },
-      "artists": [
-        {
-          "name": "Mykalle",
-          "url": "https://open.spotify.com/artist/6mgKqE0FKpgUK4Yf9ZBxi0"
-        }
-      ],
-      "duration_ms": 269480,
-      "name": "Requiem II",
-      "url": "https://open.spotify.com/track/3on6lHEfvaSjmCAaMxQ1Fh"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
         "name": "Got It Bad",
         "url": "https://open.spotify.com/album/1XjiogaRYttwHOaA0Y6QEd"
       },
@@ -1479,18 +1463,18 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "Attendre - mstr 01",
-        "url": "https://open.spotify.com/album/68WOAV6KPFZQj3z1f9YZ0Y"
+        "name": "Requiems",
+        "url": "https://open.spotify.com/album/2BmmdZYovmaDjO6PbXrYsi"
       },
       "artists": [
         {
-          "name": "Jimmy Hunt",
-          "url": "https://open.spotify.com/artist/307URZG4lV6wvjKYmj86w2"
+          "name": "Mykalle",
+          "url": "https://open.spotify.com/artist/6mgKqE0FKpgUK4Yf9ZBxi0"
         }
       ],
-      "duration_ms": 357013,
-      "name": "Attendre - mstr 01",
-      "url": "https://open.spotify.com/track/0EdGzrAXzvOaBXGB5NjI41"
+      "duration_ms": 269480,
+      "name": "Requiem II",
+      "url": "https://open.spotify.com/track/3on6lHEfvaSjmCAaMxQ1Fh"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1511,18 +1495,18 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "octobre, encore",
-        "url": "https://open.spotify.com/album/5Hc0vmaR7nUTY1pmPfcLl6"
+        "name": "Attendre - mstr 01",
+        "url": "https://open.spotify.com/album/68WOAV6KPFZQj3z1f9YZ0Y"
       },
       "artists": [
         {
-          "name": "gabno",
-          "url": "https://open.spotify.com/artist/7ARDCeWQmzV4krCOTXSNVp"
+          "name": "Jimmy Hunt",
+          "url": "https://open.spotify.com/artist/307URZG4lV6wvjKYmj86w2"
         }
       ],
-      "duration_ms": 199278,
-      "name": "octobre, encore",
-      "url": "https://open.spotify.com/track/2cCeOGVRK2dnJ9G5TQvH7u"
+      "duration_ms": 357013,
+      "name": "Attendre - mstr 01",
+      "url": "https://open.spotify.com/track/0EdGzrAXzvOaBXGB5NjI41"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1539,6 +1523,22 @@
       "duration_ms": 199320,
       "name": "I Can't Give You What You Want",
       "url": "https://open.spotify.com/track/69vnX0jY8jLoTQ2fsJpoM9"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "octobre, encore",
+        "url": "https://open.spotify.com/album/5Hc0vmaR7nUTY1pmPfcLl6"
+      },
+      "artists": [
+        {
+          "name": "gabno",
+          "url": "https://open.spotify.com/artist/7ARDCeWQmzV4krCOTXSNVp"
+        }
+      ],
+      "duration_ms": 199278,
+      "name": "octobre, encore",
+      "url": "https://open.spotify.com/track/2cCeOGVRK2dnJ9G5TQvH7u"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1575,38 +1575,18 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "No\u00e9mie",
-        "url": "https://open.spotify.com/album/4ZTOeCTuXtpPIsRsUYAjeW"
+        "name": "La fin du monde",
+        "url": "https://open.spotify.com/album/4pajF2yHY5567kh2Kbt0pj"
       },
       "artists": [
         {
-          "name": "Racasse",
-          "url": "https://open.spotify.com/artist/0GwP2VFRGAt7RaZwjDQHN6"
-        },
-        {
-          "name": "Antoine Corriveau",
-          "url": "https://open.spotify.com/artist/2tX8NpOL2NjLZ1AqRDxQak"
+          "name": "17sport",
+          "url": "https://open.spotify.com/artist/1epy3HZYlmUj6gGcU4d1bT"
         }
       ],
-      "duration_ms": 172775,
-      "name": "No\u00e9mie",
-      "url": "https://open.spotify.com/track/4oCgp8ST7NPd94lE3q2Fv9"
-    },
-    {
-      "added_at": "2026-12-11 05:02:26",
-      "album": {
-        "name": "SANS TOi",
-        "url": "https://open.spotify.com/album/2jeZaqhXELmmWfFx0TFOfY"
-      },
-      "artists": [
-        {
-          "name": "No\u00ebm",
-          "url": "https://open.spotify.com/artist/6fiZDVQvW1lOkWfH6PV30w"
-        }
-      ],
-      "duration_ms": 203005,
-      "name": "SANS TOi",
-      "url": "https://open.spotify.com/track/7ibt9DCVtXqnygrvPPSIG7"
+      "duration_ms": 205161,
+      "name": "La fin du monde",
+      "url": "https://open.spotify.com/track/6mWaPThaMStSYeh9Yp9RmR"
     },
     {
       "added_at": "2026-12-11 05:02:26",
@@ -1627,18 +1607,38 @@
     {
       "added_at": "2026-12-11 05:02:26",
       "album": {
-        "name": "La fin du monde",
-        "url": "https://open.spotify.com/album/4pajF2yHY5567kh2Kbt0pj"
+        "name": "SANS TOi",
+        "url": "https://open.spotify.com/album/2jeZaqhXELmmWfFx0TFOfY"
       },
       "artists": [
         {
-          "name": "17sport",
-          "url": "https://open.spotify.com/artist/1epy3HZYlmUj6gGcU4d1bT"
+          "name": "No\u00ebm",
+          "url": "https://open.spotify.com/artist/6fiZDVQvW1lOkWfH6PV30w"
         }
       ],
-      "duration_ms": 205161,
-      "name": "La fin du monde",
-      "url": "https://open.spotify.com/track/6mWaPThaMStSYeh9Yp9RmR"
+      "duration_ms": 203005,
+      "name": "SANS TOi",
+      "url": "https://open.spotify.com/track/7ibt9DCVtXqnygrvPPSIG7"
+    },
+    {
+      "added_at": "2026-12-11 05:02:26",
+      "album": {
+        "name": "No\u00e9mie",
+        "url": "https://open.spotify.com/album/4ZTOeCTuXtpPIsRsUYAjeW"
+      },
+      "artists": [
+        {
+          "name": "Racasse",
+          "url": "https://open.spotify.com/artist/0GwP2VFRGAt7RaZwjDQHN6"
+        },
+        {
+          "name": "Antoine Corriveau",
+          "url": "https://open.spotify.com/artist/2tX8NpOL2NjLZ1AqRDxQak"
+        }
+      ],
+      "duration_ms": 172775,
+      "name": "No\u00e9mie",
+      "url": "https://open.spotify.com/track/4oCgp8ST7NPd94lE3q2Fv9"
     }
   ],
   "unique_name": "ALT_QC",

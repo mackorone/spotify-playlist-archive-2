@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6bBjHfdRnza.md) - [plain]
 
 > The 75 best dance songs from new, independent artists in 2026, as chosen by our editors\. Cover: Lisa Korver
 
-[Spotify](https://open.spotify.com/user/spotify) - 221,759 likes - 75 songs - 4 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 221,814 likes - 75 songs - 4 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6bBjHfdRnza.md) - [plain]
 | 74 | [GORILLA](https://open.spotify.com/track/1mCOIZ9bgvXOC0PDsTzqE2) | [DONGURIZU](https://open.spotify.com/artist/1K4Acb9dvEU10jF5pGfJ3v) | [DONGURI ZOO](https://open.spotify.com/album/6oyRi1OJMpPhUtvNGd3zNL) | 2:19 |
 | 75 | [Rip \- Radio Edit](https://open.spotify.com/track/3ININm5AqJvi1qwVowzosN) | [CLN \(BR\)](https://open.spotify.com/artist/4yOZWdHpPuRHzV5tJcYqi5) | [Rip](https://open.spotify.com/album/1gtwDZAxz77f07RfOSILnS) | 3:29 |
 
-Snapshot ID: `AAAAAID4jjKDZnuDiITMlLr+b9DSJkfy`
+Snapshot ID: `AAAAAE+Lzery790s/4Zo1EG3DqWCrlHu`

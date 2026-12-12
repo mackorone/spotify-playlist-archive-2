@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YPTAhwehsC.md) - [plain]
 
 > Up and down I\-95\. Cover: Busta Rhymes
 
-[Spotify](https://open.spotify.com/user/spotify) - 452,685 likes - 102 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 452,641 likes - 102 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,14 +29,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YPTAhwehsC.md) - [plain]
 | 19 | [OWA OWA](https://open.spotify.com/track/1lfO0bqThTLimzHsvk3LrN) | [Lil Tecca](https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo) | [DOPAMINE](https://open.spotify.com/album/0CLqdKIh14TmKqLZCs9dml) | 2:12 |
 | 20 | [SVJ](https://open.spotify.com/track/6PnSkQLBXXpEf0J5sRt0by) | [Joony](https://open.spotify.com/artist/0gY0jm6QAzJCAslmZC3T35) | [STILL HERE](https://open.spotify.com/album/1b6GdIjjtG5PhdmodDIUFB) | 2:24 |
 | 21 | [Proud Of Me \(feat\. Meek Mill\)](https://open.spotify.com/track/1c3q6ie3uWznQ8hgcQrtYb) | [Fridayy](https://open.spotify.com/artist/7sP4SQ0WY6jfps1I19Ot7i), [Meek Mill](https://open.spotify.com/artist/20sxb77xiYeusSH8cVdatc) | [Some Days I’m Good, Some Days I’m Not](https://open.spotify.com/album/6CyD8cVpx9f8uJT9ZpJHRG) | 3:50 |
-| 22 | [MERCH](https://open.spotify.com/track/2IwrWG5NPOIceQDx8lLgjV) | [Jaeychino](https://open.spotify.com/artist/1mVk9jJNL0m9WIs0a1BQdS) | [BEFORE TOUR](https://open.spotify.com/album/3q7VorLn0tGQw6EKijpyqx) | 1:21 |
-| 23 | [WHO GON STOP MEEEEEE](https://open.spotify.com/track/3s56px823A8E7Bdqymhv2z) | [Lay Bankz](https://open.spotify.com/artist/4OVbrPbhvK46A1uXTU1u5F) | [WHO GON STOP MEEEEEE](https://open.spotify.com/album/5jB29ywELih68nKfAhGTuV) | 1:53 |
-| 24 | [Summer All Year](https://open.spotify.com/track/2MiehCKowb5f3iOZ9GLfpZ) | [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | [Cool](https://open.spotify.com/album/62vOhQo4OJwUNlEVPQ1owK) | 2:34 |
-| 25 | [What About Us?](https://open.spotify.com/track/667ehol5fppRiKG0bfifN1) | [Ohthatsmizz](https://open.spotify.com/artist/77zq5iaCosWolNf1IRdTjJ), [Sturdyyoungin](https://open.spotify.com/artist/2DnJs9S5S7DWOyE2zK2fNs) | [What About Us?](https://open.spotify.com/album/2DRiQ39RpkyUjjlujjnF1p) | 2:24 |
-| 26 | [Spin Back](https://open.spotify.com/track/7ufI8oEpE9ScdibU1OMAtK) | [Coi Leray](https://open.spotify.com/artist/6AMd49uBDJfhf30Ak2QR5s) | [Spin Back](https://open.spotify.com/album/2hIV6f9VUhYaKf26ZTuXQH) | 3:12 |
-| 27 | [Pretty Girls](https://open.spotify.com/track/4YqpWN0VZg181Zr36vgNnp) | [PARNIA](https://open.spotify.com/artist/2zPeKvX43A7BzFWoJcwlic) | [Pretty Girls](https://open.spotify.com/album/5WmX11zQlhBct8fNVt3wtR) | 3:02 |
-| 28 | [Acting Like You Kanye](https://open.spotify.com/track/0a1SVxFIghCTo0TynJn2rG) | [Raud](https://open.spotify.com/artist/0BgRotGO2vUPyxguQlXsR7) | [Acting Like You Kanye](https://open.spotify.com/album/4feZSrwcYQmTxHcQWvEeYf) | 1:35 |
-| 29 | [MIAMI ZOES](https://open.spotify.com/track/0jJrkaiusYEpECW6LIwKuM) | [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [ON THA RUN](https://open.spotify.com/album/4UvBAAnAvVV651YhPa7Ec4) | 2:08 |
+| 22 | [TRIPPIN](https://open.spotify.com/track/1yY9ZgBVzor7nuFd1Zgr7J) | [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [ON THA RUN 2](https://open.spotify.com/album/00oBr6qKSpkCNoSrhtQvBz) | 2:58 |
+| 23 | [MERCH](https://open.spotify.com/track/2IwrWG5NPOIceQDx8lLgjV) | [Jaeychino](https://open.spotify.com/artist/1mVk9jJNL0m9WIs0a1BQdS) | [BEFORE TOUR](https://open.spotify.com/album/3q7VorLn0tGQw6EKijpyqx) | 1:21 |
+| 24 | [WHO GON STOP MEEEEEE](https://open.spotify.com/track/3s56px823A8E7Bdqymhv2z) | [Lay Bankz](https://open.spotify.com/artist/4OVbrPbhvK46A1uXTU1u5F) | [WHO GON STOP MEEEEEE](https://open.spotify.com/album/5jB29ywELih68nKfAhGTuV) | 1:53 |
+| 25 | [Summer All Year](https://open.spotify.com/track/2MiehCKowb5f3iOZ9GLfpZ) | [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | [Cool](https://open.spotify.com/album/62vOhQo4OJwUNlEVPQ1owK) | 2:34 |
+| 26 | [What About Us?](https://open.spotify.com/track/667ehol5fppRiKG0bfifN1) | [Ohthatsmizz](https://open.spotify.com/artist/77zq5iaCosWolNf1IRdTjJ), [Sturdyyoungin](https://open.spotify.com/artist/2DnJs9S5S7DWOyE2zK2fNs) | [What About Us?](https://open.spotify.com/album/2DRiQ39RpkyUjjlujjnF1p) | 2:24 |
+| 27 | [Spin Back](https://open.spotify.com/track/7ufI8oEpE9ScdibU1OMAtK) | [Coi Leray](https://open.spotify.com/artist/6AMd49uBDJfhf30Ak2QR5s) | [Spin Back](https://open.spotify.com/album/2hIV6f9VUhYaKf26ZTuXQH) | 3:12 |
+| 28 | [Pretty Girls](https://open.spotify.com/track/4YqpWN0VZg181Zr36vgNnp) | [PARNIA](https://open.spotify.com/artist/2zPeKvX43A7BzFWoJcwlic) | [Pretty Girls](https://open.spotify.com/album/5WmX11zQlhBct8fNVt3wtR) | 3:02 |
+| 29 | [Acting Like You Kanye](https://open.spotify.com/track/0a1SVxFIghCTo0TynJn2rG) | [Raud](https://open.spotify.com/artist/0BgRotGO2vUPyxguQlXsR7) | [Acting Like You Kanye](https://open.spotify.com/album/4feZSrwcYQmTxHcQWvEeYf) | 1:35 |
 | 30 | [Fallin' \(feat\. Loe Shimmy\)](https://open.spotify.com/track/4AX7MIW0ZeNJztAnVP6Vcw) | [Sleepy Hallow](https://open.spotify.com/artist/6EPlBSH2RSiettczlz7ihV), [Loe Shimmy](https://open.spotify.com/artist/6UIpxj5ggLdOebFVCOxVax) | [STILL SLEEP ??](https://open.spotify.com/album/2Viod36wE7KWkL2FME0plW) | 2:56 |
 | 31 | [Black Dress](https://open.spotify.com/track/2GbmgmdjToKZcgIMOQosSC) | [Jay Critch](https://open.spotify.com/artist/6Av6GMCOznZIlHuNcBWgf4), [Rich The Kid](https://open.spotify.com/artist/1pPmIToKXyGdsCF6LmqLmI) | [Black Dress](https://open.spotify.com/album/6w5Q2e8qwhYSdnlGdEHYyB) | 1:55 |
 | 32 | [One \(feat\. Benji Blue Bills\)](https://open.spotify.com/track/2ocKgE6j6bUhUZZpdxYeES) | [Nino Paid](https://open.spotify.com/artist/0WqsT2a4CBuQ0LC7vrJD0H), [Benji Blue Bills](https://open.spotify.com/artist/7t6PzXRwTR6eb4lNHxyhIC) | [Somewhere Over The Rainbow](https://open.spotify.com/album/5wKT30xWSzKEnAWOuVwD04) | 2:08 |
@@ -111,4 +111,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1YPTAhwehsC.md) - [plain]
 | 101 | [GiT Ready](https://open.spotify.com/track/2TWEKZOpQAs1iXEmbrYw9S) | [Nas](https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q), [DJ Premier](https://open.spotify.com/artist/6GEykX11lQqp92UVOQQCC7) | [Light\-Years](https://open.spotify.com/album/3uDMOY194FBxufCH0dYN3B) | 2:51 |
 | 102 | [Paul](https://open.spotify.com/track/4d0Iik325hU4ci3c5Lh3he) | [Nahree](https://open.spotify.com/artist/4lrP5UPxljRj14uzlXgZgv) | [SAVE!](https://open.spotify.com/album/3ZhL5dmsbLOlYR7Kk15dpE) | 2:22 |
 
-Snapshot ID: `AAAAAKt4GGNeLrE7iglWvKl0jJkXNgtc`
+Snapshot ID: `AAAAAN68bNjyzm5Cc/Uv/6JCiwZNO7zF`

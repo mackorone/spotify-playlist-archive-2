@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbPiTvBXRA4K.md) - [plain]
 
 > El Martillo \(Bad Bunny\) and La Gata \(RaiNao\) give us de todo un poco, pero siempre lo major lo mejor de la música Latina on Cocoteo FM.
 
-[Spotify](https://open.spotify.com/user/spotify) - 79,036 likes - 30 songs - 1 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 84,088 likes - 30 songs - 1 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

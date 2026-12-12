@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcWf4OkNlfxR.md) - [plain]
 
 > The Official Setlist for the Harry Styles \| Together, Together Tour
 
-[Spotify](https://open.spotify.com/user/spotify) - 175,667 likes - 20 songs - 1 hr 14 min
+[Spotify](https://open.spotify.com/user/spotify) - 176,157 likes - 20 songs - 1 hr 14 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1F430ihQKsD.md) - [plain]
 
 > Les tracks qui on marqué la scène indie montréalaise cette année.
 
-[Spotify](https://open.spotify.com/user/spotify) - 144,086 likes - 50 songs - 2 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 144,082 likes - 50 songs - 2 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1F430ihQKsD.md) - [plain]
 | 49 | [I Haven’t Forgotten You](https://open.spotify.com/track/10dei2pRZz9USduNqb2BsY) | [Born At Midnite](https://open.spotify.com/artist/3ejfr3ZL4rEFokdVb33dPa) | [Eternal BAM Nation](https://open.spotify.com/album/5V3JWWxA9uorTR3T5rcSfJ) | 2:24 |
 | 50 | [Viva la vida Aviva](https://open.spotify.com/track/09CYb1GdcPM2smNePTiLyC) | [fangs](https://open.spotify.com/artist/4hMzLL80aF5I6obBe0FXKW) | [Viva la vida Aviva](https://open.spotify.com/album/2qgynq21DyiBaIqrTK9YRd) | 2:11 |
 
-Snapshot ID: `AAAAABCxTPkq8ngBcDtLxRgKDNXd/MOn`
+Snapshot ID: `AAAAALF0uzYAyfVAN0ew5DEbjveflLiK`

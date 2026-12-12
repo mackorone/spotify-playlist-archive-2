@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-110 songs - 5 hr 43 min
+111 songs - 5 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [Calling For A Sign \(feat\. Kelli\-Leigh\)](https://open.spotify.com/track/3mS892OVPgwDSDX8bVrE7K) | [Sub Focus](https://open.spotify.com/artist/0QaSiI5TLA4N7mcsdxShDO), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Evolve](https://open.spotify.com/album/6N2cAL092Va3dLV4wKWd6Y) | 3:51 | 2024-05-14 |  |
 | [Can U Handle It](https://open.spotify.com/track/0JcsxWMvZYbUhksIHScFB9) | [AC Slater](https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc), [Shift K3Y](https://open.spotify.com/artist/26OrZl5U3VNGHU9qUj8EcM), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Together](https://open.spotify.com/album/0IGWaTyOw4z04uUdh38QLf) | 2:59 | 2024-05-14 | 2026-05-02 |
 | [Can't Dance](https://open.spotify.com/track/1Qus22vtga7fphTaSPPuss) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Art Bastian](https://open.spotify.com/artist/2JblH86IoErnmhXVw5hEPy) | [Can't Dance](https://open.spotify.com/album/4VNcNJrUiO38Darw9itDSy) | 3:41 | 2024-12-02 | 2026-10-10 |
+| [Can't Dance](https://open.spotify.com/track/3jxlWNHfXbSFV5KOdte7f7) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Art Bastian](https://open.spotify.com/artist/2JblH86IoErnmhXVw5hEPy) | [Can't Dance](https://open.spotify.com/album/6mXuqg1KgORU97zWnjrFlB) | 3:41 | 2026-12-12 |  |
 | [Can't Dance \- Club Radio Edit](https://open.spotify.com/track/2DgETob6WjdoytobSj4uXe) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Art Bastian](https://open.spotify.com/artist/2JblH86IoErnmhXVw5hEPy) | [Can't Dance](https://open.spotify.com/album/4VNcNJrUiO38Darw9itDSy) | 2:46 | 2024-05-14 | 2026-08-12 |
 | [Can't Dance \- Radio Edit](https://open.spotify.com/track/7KtcHEhIAIrTFqVIB0JoPH) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Art Bastian](https://open.spotify.com/artist/2JblH86IoErnmhXVw5hEPy) | [LEGACY](https://open.spotify.com/album/1qG5yVar9ZAHFuFqvtJ6QP) | 2:55 | 2025-10-03 | 2026-12-11 |
 | [Can't Get Enough](https://open.spotify.com/track/4djqpTZnGhzeYG4i37gOMl) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Can't Get Enough](https://open.spotify.com/album/3mcWIkdKwTxf9if1CG7Uj6) | 2:19 | 2024-05-28 | 2024-07-29 |
@@ -111,7 +112,7 @@
 | [Unwrap My Heart](https://open.spotify.com/track/1gMLmlEVJvJKS3EOKdCpdp) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Unwrap My Heart](https://open.spotify.com/album/0NNFk8ELkHpYQXodDvMSiC) | 3:14 | 2024-10-04 | 2024-12-04 |
 | [Unwrap My Heart](https://open.spotify.com/track/3kzGUDepZsD9oytsHUcCyp) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Unwrap My Heart](https://open.spotify.com/album/0ItScUgRovZGATcWhnF32t) | 3:14 | 2024-12-31 | 2025-02-16 |
 | [Unwrap My Heart \(Tom Brownlow Remix\)](https://open.spotify.com/track/0xpcbVpeeqt5JCkTmj57Ya) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Tom Brownlow](https://open.spotify.com/artist/78wKYRdzGGl4sYUFx5gRAn) | [Unwrap My Heart](https://open.spotify.com/album/0ItScUgRovZGATcWhnF32t) | 3:03 | 2024-12-04 | 2025-04-03 |
-| [Unwrap My Heart \- Acoustic](https://open.spotify.com/track/2tYWVoyePBGBCevqikH7vq) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Unwrap My Heart \(Acoustic\)](https://open.spotify.com/album/6Ecd2tEqe8oYEXDcghfMvt) | 3:16 | 2026-11-16 |  |
+| [Unwrap My Heart \- Acoustic](https://open.spotify.com/track/2tYWVoyePBGBCevqikH7vq) | [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Unwrap My Heart \(Acoustic\)](https://open.spotify.com/album/6Ecd2tEqe8oYEXDcghfMvt) | 3:16 | 2026-11-16 | 2026-12-12 |
 | [Waiting \- VIP](https://open.spotify.com/track/4bvZRlHlgBt5fgYbEqtlj0) | [Sub Focus](https://open.spotify.com/artist/0QaSiI5TLA4N7mcsdxShDO), [Pola & Bryson](https://open.spotify.com/artist/79PzyYqAyunWsVH4tY4vpr), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff) | [Waiting \(VIP\)](https://open.spotify.com/album/06jgxM51n1uKPRnV0pFHBm) | 4:13 | 2024-05-14 |  |
 | [What They Call Love](https://open.spotify.com/track/28WxoTBlX3SJlbBJAnoZ8v) | [Ferdinand Weber](https://open.spotify.com/artist/5DSfdm9JanV5cqM2nzzJsN), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Fabich](https://open.spotify.com/artist/1mwP5J1kB8clYx0SoNL0uh) | [What They Call Love](https://open.spotify.com/album/2QkCd6OsxojNwVckClVb5m) | 2:47 | 2024-11-03 |  |
 | [What They Call Love](https://open.spotify.com/track/2OIlhBByIefCdKGWq3gdiq) | [Ferdinand Weber](https://open.spotify.com/artist/5DSfdm9JanV5cqM2nzzJsN), [Kelli\-Leigh](https://open.spotify.com/artist/0m6f0nNS9GEq41eIJ288ff), [Fabich](https://open.spotify.com/artist/1mwP5J1kB8clYx0SoNL0uh) | [What They Call Love](https://open.spotify.com/album/5MSCZrua4VIR192YmRRXDT) | 2:47 | 2024-05-14 | 2024-11-03 |

@@ -8,7 +8,7 @@
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| [0pay](https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT) | [LO$](https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm) | 2:38 | 2026-12-03 |  |
+| [0pay](https://open.spotify.com/track/3jiDWRbHgavViEFVHTBF9A) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [LO$](https://open.spotify.com/album/5RwrsID65LZpVuIhYv6lsm) | 2:38 | 2026-12-03 |  |
 | [100K](https://open.spotify.com/track/3nSqcUglgyOF0sE7e0fF4U) | [LIMO](https://open.spotify.com/artist/5xAlCUQtUJeKkomigruxxR) | [100K](https://open.spotify.com/album/6ebZCGvcdZ1YG8kGygdahG) | 2:35 | 2025-05-01 | 2025-05-30 |
 | [1999](https://open.spotify.com/track/6rebyxkCsKvngGShPbGKG8) | [Bella Shmurda](https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM), [Bloody Civilian](https://open.spotify.com/artist/59gzAeE63TMTxOdjU3Ew0K) | [R2 Sept 12](https://open.spotify.com/album/7pXz5d7pMiaG0Uj2AYLDpB) | 2:42 | 2024-04-25 | 2024-06-21 |
 | [2 Paranoid \(feat\. Ronisia\)](https://open.spotify.com/track/4JGhu3crxX4NUdOmvzyhR3) | [King Promise](https://open.spotify.com/artist/4tIKaxUmpXzshok2yCnwdf), [Ronisia](https://open.spotify.com/artist/4krMq8pXkLVTGplpYgHlnV) | [True To Self \(Deluxe\)](https://open.spotify.com/album/0FKIhRZXxjDsxccQLiUlbz) | 3:33 | 2024-12-19 | 2025-03-14 |

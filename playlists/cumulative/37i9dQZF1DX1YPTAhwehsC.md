@@ -4,7 +4,7 @@
 
 > Up and down I\-95\. Cover: Busta Rhymes
 
-2,254 songs - 4 day 6 hr 34 min
+2,255 songs - 4 day 6 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1277,7 +1277,7 @@
 | [METATRON](https://open.spotify.com/track/0kaDuqfiEeUGa9SYKHEEmI) | [GoldLink](https://open.spotify.com/artist/5XenQ7XfcvQdfIbpLEFaKQ) | [METATRON](https://open.spotify.com/album/55L4dwxaTZIwY0bRk4nFzn) | 2:43 | 2025-04-18 | 2025-05-03 |
 | [MHSTD](https://open.spotify.com/track/1DSGtRk2T5beu0zoTtAwny) | [Bay Swag](https://open.spotify.com/artist/0ShmUyGC785pMDaRdP5Sap), [Murda Beatz](https://open.spotify.com/artist/3CbYyyd8wH3RT6t0jwpdzC) | [MHSTD](https://open.spotify.com/album/7BBWxe16ztpNQsT1s2aT7D) | 2:39 | 2025-04-18 | 2025-05-03 |
 | [MIA](https://open.spotify.com/track/66BoIQExCIsSmJ6H5zZTZg) | [DD Osama](https://open.spotify.com/artist/4JpFNbLvh0BGXAubKIthEM) | [MIA](https://open.spotify.com/album/3RbYFBgKVIg8m2TNxEL9sq) | 2:02 | 2022-12-16 | 2023-04-01 |
-| [MIAMI ZOES](https://open.spotify.com/track/0jJrkaiusYEpECW6LIwKuM) | [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [ON THA RUN](https://open.spotify.com/album/4UvBAAnAvVV651YhPa7Ec4) | 2:08 | 2026-11-13 |  |
+| [MIAMI ZOES](https://open.spotify.com/track/0jJrkaiusYEpECW6LIwKuM) | [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [ON THA RUN](https://open.spotify.com/album/4UvBAAnAvVV651YhPa7Ec4) | 2:08 | 2026-11-13 | 2026-12-12 |
 | [Michael & Quincy](https://open.spotify.com/track/5MfCvL6jCTkxPCBQf3OkYH) | [Nas](https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q) | [King's Disease III](https://open.spotify.com/album/3vQuGKQJMfdXmkjRKqUesk) | 2:47 | 2022-11-11 | 2022-12-03 |
 | [MICHIGAN](https://open.spotify.com/track/6k1cc8PaQCA0HUVImhYBcn) | [Kota the Friend](https://open.spotify.com/artist/2AfU5LYBVCiCtuCCfM7uVX), [Big Sean](https://open.spotify.com/artist/0c173mlxpT3dSFRgMO8XPh) | [MICHIGAN](https://open.spotify.com/album/1Tju3BMSIKB61FBSZWM5n7) | 2:57 | 2025-04-18 | 2025-05-03 |
 | [MIDNIGHT CLUB](https://open.spotify.com/track/7wDU6HA28ueLkYZoOQzaub) | [R2R MOE](https://open.spotify.com/artist/6wNPY2m52IiyyVZXR339D9) | [ROAD 2 RICHES, VOL\. 1](https://open.spotify.com/album/5R3SktvxnWnPmsQezkqQa6) | 2:59 | 2025-05-16 | 2025-05-24 |
@@ -2050,6 +2050,7 @@
 | [Trinity Talk](https://open.spotify.com/track/0zD45OjndRBuGHWBsQUaJi) | [Sheek Louch](https://open.spotify.com/artist/14ejEUaU0wE2iAenbbv9b8), [The LOX](https://open.spotify.com/artist/0A7g2YbCA9FlyZvAG6VmKP) | [Gorillaween V.6](https://open.spotify.com/album/7q3RIA9i72uBnTmiOWOQYv) | 4:19 | 2024-11-08 | 2024-11-27 |
 | [TRIP \(feat\. Jaasu\)](https://open.spotify.com/track/4ljcumInyzzQp8JicJ5Dii) | [wolfacejoeyy](https://open.spotify.com/artist/7LjXznzJeKuvjRbNcBWd6Z), [Jaasu](https://open.spotify.com/artist/3JKWVk2gRDw1YLWw9z0EEO) | [TRIP](https://open.spotify.com/album/4kOsEMnnuhHOwOMMLTi6Qt) | 2:43 | 2025-06-13 | 2025-07-26 |
 | [Triple Profit](https://open.spotify.com/track/4hvDsR0GFiDg8cbD2nmJ6F) | [Cousin Stizz](https://open.spotify.com/artist/0KpCz7V5XRkqKuM1JDf56O) | [Triple Profit](https://open.spotify.com/album/0VieIYvCypPlq9E6kE76QO) | 3:29 | 2026-02-20 | 2026-03-07 |
+| [TRIPPIN](https://open.spotify.com/track/1yY9ZgBVzor7nuFd1Zgr7J) | [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [ON THA RUN 2](https://open.spotify.com/album/00oBr6qKSpkCNoSrhtQvBz) | 2:58 | 2026-12-11 |  |
 | [TRIPPIN](https://open.spotify.com/track/7LRxsdzPgpbu4EYVbqo2A6) | [Sturdyyoungin](https://open.spotify.com/artist/2DnJs9S5S7DWOyE2zK2fNs), [Ohthatsmizz](https://open.spotify.com/artist/77zq5iaCosWolNf1IRdTjJ), [ZEDDY WILL](https://open.spotify.com/artist/1alf4P7GDe5aNpALBzWIGf) | [TRIPPIN](https://open.spotify.com/album/5HcOiZtNwL6AMrMdw0qJ8Q) | 2:05 | 2025-01-24 |  |
 | [Trippin on a Yacht](https://open.spotify.com/track/2oINmoPkPxKc2QATOiA0u9) | [Cash Cobain](https://open.spotify.com/artist/2R0CFyeMDiRbfkhkIMbyl1), [Bay Swag](https://open.spotify.com/artist/0ShmUyGC785pMDaRdP5Sap), [Rob49](https://open.spotify.com/artist/1jBoSSrbz9n4ehQWA4cZgB) | [Trippin on a Yacht \(feat\. Bay Swag & Rob49\)](https://open.spotify.com/album/1ir2QtNdkl8WgzyPjDNcHz) | 4:35 | 2025-02-14 | 2026-09-12 |
 | [Trippin on a Yacht](https://open.spotify.com/track/5STCNQe2m7djWJlzisatWC) | [Cash Cobain](https://open.spotify.com/artist/2R0CFyeMDiRbfkhkIMbyl1), [Bay Swag](https://open.spotify.com/artist/0ShmUyGC785pMDaRdP5Sap), [Rob49](https://open.spotify.com/artist/1jBoSSrbz9n4ehQWA4cZgB) | [Trippin on a Yacht \(Sped Up/Slowed Down\)](https://open.spotify.com/album/77md64IBxZfpIyiL6ZQM9n) | 4:35 | 2026-08-21 | 2026-08-28 |

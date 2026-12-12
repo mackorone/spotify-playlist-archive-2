@@ -2,9 +2,9 @@
 
 ### [Ny Pop \(3\)](https://open.spotify.com/playlist/37i9dQZF1DX8hNBsFKBtPu)
 
-> We got you! Den bedste nye pop er samlet her\. Finn Askew på cover ☀️
+> We got you! Den bedste nye pop er samlet her\. Christopher på cover ☀️
 
-1,096 songs - 2 day 7 hr 52 min
+1,097 songs - 2 day 7 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -533,6 +533,7 @@
 | [I’m Not The Only One \(feat\. Alicia Keys\)](https://open.spotify.com/track/0XYCqYGz1t26UfKCePwCID) | [Sam Smith](https://open.spotify.com/artist/2wY79sveU1sp5g7SokKOiI), [Alicia Keys](https://open.spotify.com/artist/3DiDSECUqqY1AuBP8qtaIa) | [In The Lonely Hour \(10th Anniversary Edition\)](https://open.spotify.com/album/0WKmUvgdRRgKC7PuTvnO4d) | 3:40 | 2024-08-01 | 2025-01-17 |
 | [I’m your girl right?](https://open.spotify.com/track/6rYyqOyyw9bgugmqUaoehR) | [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK) | [I’m your girl right?](https://open.spotify.com/album/5zYYpY4O9KUtwnHx3jcNAX) | 2:49 | 2026-05-14 | 2026-06-12 |
 | [Jackpot](https://open.spotify.com/track/2AXc5khn0M6yy8eTG7cwfn) | [Emil Kruse](https://open.spotify.com/artist/4WnhWF0prnUJ7sHHi5Aoun), [OK OK](https://open.spotify.com/artist/0h4efFgEzH6VH5DP5Yqtqt) | [Jackpot](https://open.spotify.com/album/7g3fNz4Vdw1WhEPu4mdgHK) | 2:53 | 2026-10-08 |  |
+| [Jalousi \(fra DRs "De Næste"\)](https://open.spotify.com/track/5LACrxfECecG8zFrpY0TJb) | [Loui Henderson](https://open.spotify.com/artist/6rkkXp7EUJhyE9K4jDFuc0), [De Næste](https://open.spotify.com/artist/3MV8IRGHykvPSECmpfxQ9f) | [De Næste fortolker Medina](https://open.spotify.com/album/4PvyGbtacSALjZv1J8DlTi) | 3:04 | 2026-12-11 |  |
 | [Jeg har ik tabt mig](https://open.spotify.com/track/7pPDQvQ26Vm8loS3IZgcxs) | [Katinka](https://open.spotify.com/artist/05tsGKo76eTXi0yrK4e4rZ) | [Jeg har ik tabt mig](https://open.spotify.com/album/69tN5PkFgXzMS35fmIMWJk) | 2:45 | 2026-09-10 | 2026-09-26 |
 | [Jeg håber \(feat\. Mekdes\)](https://open.spotify.com/track/7grS76cFWGhWDnlkA9DkxO) | [KEDDE](https://open.spotify.com/artist/1Vh77WpgUBG9bYi1X0kMQZ), [Mekdes](https://open.spotify.com/artist/2wQCkBACRNTFCSLPfUikBx) | [Jeg håber \(feat\. Mekdes\)](https://open.spotify.com/album/6kIp7hgt0wpyZheKKklQrG) | 2:48 | 2025-10-02 | 2025-10-31 |
 | [Jeg håber du er træt](https://open.spotify.com/track/4M7fc1XGQ52TYBOuQyVsyR) | [Angående Mig](https://open.spotify.com/artist/7bPVeep0ZjTQUyWx9m1xup) | [Jeg håber du er træt](https://open.spotify.com/album/7F1Oob5IkKadRfsSVESxXG) | 2:51 | 2025-04-17 | 2025-04-25 |

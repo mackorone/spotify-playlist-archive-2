@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Sun\-El Musician, Mas Musiq & Scotts Maphuma, Mr\. Eazi and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 202,038 likes - 87 songs - 7 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 202,311 likes - 87 songs - 7 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 | 14 | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef) | 3:19 |
 | 15 | [Fashion Killa](https://open.spotify.com/track/4z4iW4oOAcZFoRs1HFLbRM) | [Sastii](https://open.spotify.com/artist/32Mj58IRbLXY5O8uj2O0Ml), [jaykatana](https://open.spotify.com/artist/0LTpOj4R3IrWZAkwKqHqLj) | [Fashion Killa](https://open.spotify.com/album/1btYCrwImHZTWh2UNe3O5e) | 3:42 |
 | 16 | [More Than Enough](https://open.spotify.com/track/7KP6EQxqEGB7mPCxjc2wZK) | [IkeN](https://open.spotify.com/artist/7CaVQkC4udPIDQmSUrr4t0) | [One Must Imagine Sisyphus Happy](https://open.spotify.com/album/3iu0SMm8SQHLfPlAkhyin3) | 4:33 |
-| 17 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/44PAA4cna071vzwYqN5Pce) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
+| 17 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 18 | [Thiba Thiba](https://open.spotify.com/track/7iISwr5LfILAyTBwn4C1rn) | [Vigro Deep](https://open.spotify.com/artist/2mF7ygWz9oyJ3L6ZPWlZVH), [EeQue](https://open.spotify.com/artist/4VqCBSJ9fvJ1XDQUd7K2Ft), [Ego Slimflow](https://open.spotify.com/artist/4hADccnhJWKgtjTKues1oy), [Mr Pilato](https://open.spotify.com/artist/3qqJxbB40F5AmjBiO4akVa) | [The Ghetto Wave](https://open.spotify.com/album/5580gFccJkpFdFozDLbyyF) | 6:33 |
 | 19 | [Besithi Siyayidlalela \(feat\. Stakev\)](https://open.spotify.com/track/090FhESeWdF0MOiMz0P4fY) | [Kabza De Small](https://open.spotify.com/artist/1bNjWBFWsAAzZSR59lRdpR), [DJ Tira](https://open.spotify.com/artist/4FC2wXrDWr5lLCZeAUgfVn), [Captain](https://open.spotify.com/artist/5UcsPC18QWPz4WKvuzaanA), [Stakev](https://open.spotify.com/artist/4jLJYvyzKcFdJORv6coLiw) | [Besithi Siyayidlalela \(feat\. Stakev\)](https://open.spotify.com/album/3LLh2sVMei5HzkHu1WAZiQ) | 5:14 |
 | 20 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |

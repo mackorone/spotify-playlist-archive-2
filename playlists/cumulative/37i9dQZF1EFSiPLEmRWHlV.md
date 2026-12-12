@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/7m9p3l6oKvnMHJyEDsQvyA">Clementine Douglas</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-187 songs - 10 hr 38 min
+188 songs - 10 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -115,6 +115,7 @@
 | [Night To Remember](https://open.spotify.com/track/2zn9xRDmL6bos88gpEjZDA) | [Ku De Ta](https://open.spotify.com/artist/39oQK5CtIHrU6EuaWtJpnU), [Sylvia Mwenze](https://open.spotify.com/artist/0tlyRkMBhTczE7WwefhApo) | [Night To Remember](https://open.spotify.com/album/0A0L97ua7r75MOnvSpslO8) | 2:55 | 2026-03-22 |  |
 | [No Hero](https://open.spotify.com/track/51KIZQHx2RX54HQQX35HbS) | [Kudu Blue](https://open.spotify.com/artist/2kYJ8VmL78aetgtGxQV0Z4) | [KBVOL.5](https://open.spotify.com/album/3zqfP3jTQPDNtCBknPV1MU) | 3:15 | 2024-06-13 |  |
 | [No One Else](https://open.spotify.com/track/2gWRWycfoK1CMbOWKy0bp2) | [Wilkinson](https://open.spotify.com/artist/6m8itYST9ADjBIYevXSb1r), [Kanine](https://open.spotify.com/artist/1KiNUGL3r0GgyLwqYCY1yV), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Cognition](https://open.spotify.com/album/6T8lsInCHvVedcVchEBS2l) | 4:13 | 2024-06-13 |  |
+| [No Trouble](https://open.spotify.com/track/2rsUCYFI4MhZqVYL1b61vy) | [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6), [Mella Dee](https://open.spotify.com/artist/2iT8KIetokMHRjhj8dJuNn) | [No Trouble](https://open.spotify.com/album/61rDSQTjNPJmUYpZp95qio) | 2:33 | 2026-12-11 |  |
 | [Nobody Knows](https://open.spotify.com/track/3vF2wvLHg3QK1MwqeiUOUb) | [Ape Drums](https://open.spotify.com/artist/4HJnsUVBubdKJ2aV0sr48u), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6) | [Nobody Knows](https://open.spotify.com/album/59NaZf5szsgzHSG6tYLOAp) | 4:21 | 2025-06-11 |  |
 | [Nobody Knows \- Belters Only Remix](https://open.spotify.com/track/1unlWf6dqVy71XhAdlMjH0) | [Ape Drums](https://open.spotify.com/artist/4HJnsUVBubdKJ2aV0sr48u), [Clementine Douglas](https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6), [Belters Only](https://open.spotify.com/artist/1H1sDUWSlytzifZTDpKgUA) | [Nobody Knows \(Belters Only Remix\)](https://open.spotify.com/album/2VQHpA1PBycLmBw4QpaBnF) | 3:17 | 2026-11-12 |  |
 | [Obsession \(feat\. Ty Dolla $ign\)](https://open.spotify.com/track/4YSvdp5ZRlcinFe9BQLkJr) | [MK](https://open.spotify.com/artist/1yqxFtPHKcGcv6SXZNdyT9), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [In The Night Again](https://open.spotify.com/album/4WzFwh3MS7Jcrdf5hwlGcc) | 2:34 | 2026-11-12 |  |

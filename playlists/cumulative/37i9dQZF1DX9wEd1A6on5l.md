@@ -4,7 +4,7 @@
 
 > Get the party started with these Naija bangers!
 
-1,003 songs - 1 day 23 hr 8 min
+1,004 songs - 1 day 23 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -108,6 +108,7 @@
 | [BADMAN](https://open.spotify.com/track/6rQYQ98IyOaINzS7f8mohG) | [Goya Menor](https://open.spotify.com/artist/4TWOviIGJMWH79dyovGkaX) | [BADMAN](https://open.spotify.com/album/1fHzrqo9Om0sZFvrE17iuJ) | 2:05 | 2025-06-13 | 2025-06-24 |
 | [Bag of Money](https://open.spotify.com/track/6oB9epBZc6bnBjAgUCiIq0) | [DJ HABIBEATS](https://open.spotify.com/artist/6TuJEVeUBF7uFjMWiMX0st), [Cheekychizzy](https://open.spotify.com/artist/5z6nZumE4lrnP3Nqcqdhz1), [Leil](https://open.spotify.com/artist/1qSYFEqGFLFOACQJqebin3) | [Bag of Money](https://open.spotify.com/album/2HgmRP7SL9z330M3mxghds) | 3:05 | 2024-08-25 | 2024-09-20 |
 | [Bahamas](https://open.spotify.com/track/75c5cm8y5Fzb6aTZM3MOpN) | [Young Jonn](https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI) | [Jiggy Forever](https://open.spotify.com/album/6xr2tWr8pg5ndECtOD66lp) | 2:46 | 2024-04-12 | 2025-02-25 |
+| [BALI](https://open.spotify.com/track/3eCf1ByxtodjzECogoytnK) | [DJ Mali](https://open.spotify.com/artist/4v7u0wO71lCQ84GnhhZ2qN), [T.I BLAZE](https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC) | [BALI](https://open.spotify.com/album/69sWPePuP7tVOn0v3AxpPB) | 2:50 | 2026-12-11 |  |
 | [Ball](https://open.spotify.com/track/4C0SSSbwyxGSCxoEOUnXa2) | [Crayon](https://open.spotify.com/artist/3Uv5hfyuC7TkLsQ6p4ikSb) | [Ball](https://open.spotify.com/album/46AbMXJHKRj8UfFIzPOUOn) | 2:56 | 2026-05-08 | 2026-05-22 |
 | [Ballerina \(with Rema, Skillibeng, & Disco Neil\)](https://open.spotify.com/track/7wI4jzM1fIGoysnGJSpHZY) | [Silent Addy](https://open.spotify.com/artist/2myuqB0gKAo75dE2eSWgzt), [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS), [Skillibeng](https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst), [Disco Neil](https://open.spotify.com/artist/1HSo2p6kMvBVyt5BZay3r0), [Bashment](https://open.spotify.com/artist/6q6II3boTwoBG0jP88smLb) | [Ballerina \(with Rema, Skillibeng, & Disco Neil\)](https://open.spotify.com/album/7Me0lVWxSy5AGNBCgcFEAZ) | 2:44 | 2026-02-27 | 2026-03-17 |
 | [Ballin](https://open.spotify.com/track/55B4vsTxKHCjDhx7Qx96iB) | [Pheelz](https://open.spotify.com/artist/5Jv1MsZBh0sqokFq7pU8Xg) | [Ballin](https://open.spotify.com/album/2YOrMIgSjAYxGy0rjzE1Ch) | 2:34 | 2022-12-02 | 2023-01-20 |
@@ -520,7 +521,7 @@
 | [KEROSENE](https://open.spotify.com/track/1o17ns83QiAuDt84MkdJ5K) | [SPINALL](https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP), [Young Jonn](https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI) | [KEROSENE](https://open.spotify.com/album/7jReirhUtytItxVqQGiTg8) | 2:38 | 2025-07-18 | 2025-09-27 |
 | [Kese \(Dance\)](https://open.spotify.com/track/27durTCg4qj3qAbKsSVNX4) | [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [Kese \(Dance\)](https://open.spotify.com/album/2sE6Gv7CIc5jUFffN3zsaS) | 2:54 | 2024-11-15 | 2026-03-06 |
 | [King of Pop](https://open.spotify.com/track/6IvgXou1CDNFO1cuILIqsf) | [Tekno](https://open.spotify.com/artist/6IhG3Yxm3UW98jhyBvrIut) | [The More The Better](https://open.spotify.com/album/3F886JEtegyU2CGjbvbv4I) | 2:21 | 2023-09-27 | 2023-10-30 |
-| [Kiss](https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:25 | 2026-12-04 |  |
+| [Kiss](https://open.spotify.com/track/085AjS4jtETkwqQ6uvIIIk) | [2Baba](https://open.spotify.com/artist/2n4DcAtRMvfyRX3ljeC8Kp), [Mavo](https://open.spotify.com/artist/1VBjib1ykqXxss9Tw5YuR9) | [Oldest Young Man](https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz) | 2:25 | 2026-12-04 | 2026-12-12 |
 | [Knee Down](https://open.spotify.com/track/3ovSaVUTDOtxfDw5xh9qJ4) | [Falz](https://open.spotify.com/artist/2s187JqHC9kipPLBLWXubl), [Chike](https://open.spotify.com/artist/6zK1M4TcabpLQMNmmG2P0Q) | [B A H D](https://open.spotify.com/album/4XPvTEJV2cW7UxVPDV1EU8) | 2:27 | 2022-08-05 | 2023-03-27 |
 | [Koko](https://open.spotify.com/track/3OILFI5RxdzoGCHUEa6X00) | [D'banj](https://open.spotify.com/artist/5RCdjio4ASMQ8CFaSuAl6C) | [Koko](https://open.spotify.com/album/73cpCSFA8mfXBMxXZkzc4w) | 2:34 | 2024-06-28 | 2024-08-09 |
 | [KOKO](https://open.spotify.com/track/3ZwcOu974vlPmNQkDUNwMO) | [D'banj](https://open.spotify.com/artist/5RCdjio4ASMQ8CFaSuAl6C) | [KOKO](https://open.spotify.com/album/3NHLco72CZlcLjhteobxzr) | 2:57 | 2024-07-12 | 2024-07-27 |
