@@ -4,7 +4,7 @@
 
 > The sound of Afrobeats echoing around the world\. Cover: Bien and Muni Long
 
-267 songs - 13 hr 27 min
+268 songs - 13 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -58,11 +58,12 @@
 | [City Boys](https://open.spotify.com/track/4RoKNqyZ9622tcAeNPNv5k) | [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [I Told Them...](https://open.spotify.com/album/1JzjwUKkPsdHg1SQ7qa5hc) | 2:33 | 2025-10-10 | 2026-02-20 |
 | [CLAAT!](https://open.spotify.com/track/4j59HrdkksgGMgiazCejg6) | [Fireboy DML](https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY), [Masicka](https://open.spotify.com/artist/2Gzy8TYJ5xrEMDyUjZuDsK) | [CLAAT!](https://open.spotify.com/album/2z5uWC3opc7gYMq5Zhpigx) | 2:54 | 2026-08-07 |  |
 | [COCA BODY](https://open.spotify.com/track/1Cns7nhgjkLJL5NmcKrUPG) | [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5), [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh), [Wizkid](https://open.spotify.com/artist/3tVQdUvClmAT7URs9V3rsp) | [COCA BODY](https://open.spotify.com/album/7xZTm76XopckYdgm7DVkFa) | 2:33 | 2026-07-03 | 2026-11-03 |
-| [Cold Outside](https://open.spotify.com/track/0oaoZj5aBSIH6pUiUkZ17P) | [FAVE](https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG), [Dre Skull](https://open.spotify.com/artist/7xsrttFCLfrav97RsNjSPK) | [Cold Outside](https://open.spotify.com/album/0goAtRC0HoQ1UZbWlCnQwh) | 2:04 | 2026-11-13 |  |
+| [Cold Outside](https://open.spotify.com/track/0oaoZj5aBSIH6pUiUkZ17P) | [FAVE](https://open.spotify.com/artist/4wAqlYtTaaHELEgyCh9KjG), [Dre Skull](https://open.spotify.com/artist/7xsrttFCLfrav97RsNjSPK) | [Cold Outside](https://open.spotify.com/album/0goAtRC0HoQ1UZbWlCnQwh) | 2:04 | 2026-11-13 | 2026-12-13 |
 | [Comfort](https://open.spotify.com/track/3QFhAWy6waNB7igaBsLfoK) | [Mr Eazi](https://open.spotify.com/artist/4TAoP0f9OuWZUesao43xUW), [MOLIY](https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK) | [Comfort](https://open.spotify.com/album/4fD3EutBzZNAkVF2CD8ZQc) | 2:26 | 2026-10-09 |  |
 | [Coming Home \(feat\. Jorja Smith\)](https://open.spotify.com/track/0KUHECqcYMQGsPkfsWLUo6) | [Odeal](https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh), [Jorja Smith](https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd) | [For A Good Time...](https://open.spotify.com/album/55uMsvthBm45JtBhyadkPa) | 3:42 | 2026-07-31 | 2026-11-03 |
 | [COMMAS](https://open.spotify.com/track/1RVBT05e3P6vtziIXxTfZB) | [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5) | [COMMAS](https://open.spotify.com/album/1CakmnCXgQWuCsIQhDVQB1) | 2:52 | 2025-11-07 | 2026-07-03 |
 | [Company](https://open.spotify.com/track/1VixD42StOF93a1naJMGnb) | [Clean Bandit](https://open.spotify.com/artist/6MDME20pz9RveH9rEXvrOM), [Chlöe](https://open.spotify.com/artist/1FtBEIWAwvw5ymBen5GICR), [OMAH LAY](https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO) | [Company](https://open.spotify.com/album/1tHG3rISWudn1FJoDjV56d) | 2:52 | 2026-09-25 | 2026-11-03 |
+| [Cule Viaje \(Remix\)](https://open.spotify.com/track/1AIrJ7FwjeWivsHfiRgz9S) | [Till High](https://open.spotify.com/artist/1nRwDiTn0eJVP7GYxPD2ie), [EMO Grae](https://open.spotify.com/artist/706g3hauVcGV8Ops9uNzMv) | [Cule Viaje \(Remix\)](https://open.spotify.com/album/4mr3tAZKhTzs9mHkt8QXO6) | 3:14 | 2026-12-11 |  |
 | [CUTLASS](https://open.spotify.com/track/5jD8HMgbV74dlOA7WZdK1I) | [Juls](https://open.spotify.com/artist/7BIkk865pwBrSZetA8Izic), [Projexx](https://open.spotify.com/artist/2DFzMI8SSWPYBBSxVF7b2N), [Pa Salieu](https://open.spotify.com/artist/290nCNEce1y6rfoJiO2rK7) | [JUNCTION](https://open.spotify.com/album/4NHInxPNr71YfYTLl90XNe) | 2:49 | 2026-08-14 | 2026-10-09 |
 | [D GA](https://open.spotify.com/track/2TxXO0GXIOCHkwRR35q4vP) | [LinLin](https://open.spotify.com/artist/1D7nUBd4i2mrVpmLQmHI0n), [Theodora](https://open.spotify.com/artist/3PpJbrAbphauEun8Xf9tD2) | [D GA](https://open.spotify.com/album/2EDrkvEVqIClNvvqLc4xT6) | 3:00 | 2026-11-27 |  |
 | [Dai Dai](https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL) | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp), [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [Dai Dai](https://open.spotify.com/album/2eeufspLkAubwTJfOGSrI8) | 3:43 | 2026-05-15 |  |

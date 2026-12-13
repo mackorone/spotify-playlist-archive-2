@@ -1,6 +1,6 @@
 {
   "description": "The best of electronic trap \ud83e\ude77 with ISOxo",
-  "num_followers": 867865,
+  "num_followers": 867804,
   "original_name": "Trap Mojito",
   "owner": {
     "name": "Spotify",
@@ -1147,6 +1147,22 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
+        "name": "FREAK NASTY (THE REMIXES)",
+        "url": "https://open.spotify.com/album/0Mq7L6tEy9Z2Bm7Ej1t418"
+      },
+      "artists": [
+        {
+          "name": "Pretty Sweet",
+          "url": "https://open.spotify.com/artist/1tGxccjxxG3IlNwSs2x8eX"
+        }
+      ],
+      "duration_ms": 150857,
+      "name": "FREAK NASTY - VIP",
+      "url": "https://open.spotify.com/track/5SASuUShXD7jNtO2MIpl7Q"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
         "name": "MINDFULL",
         "url": "https://open.spotify.com/album/7sS3QPN6balmYBP3JPvjMb"
       },
@@ -1167,22 +1183,6 @@
       "duration_ms": 186000,
       "name": "Cyanide",
       "url": "https://open.spotify.com/track/37iVjhBGNBnxVSuF67TX0H"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
-        "name": "FREAK NASTY (THE REMIXES)",
-        "url": "https://open.spotify.com/album/0Mq7L6tEy9Z2Bm7Ej1t418"
-      },
-      "artists": [
-        {
-          "name": "Pretty Sweet",
-          "url": "https://open.spotify.com/artist/1tGxccjxxG3IlNwSs2x8eX"
-        }
-      ],
-      "duration_ms": 150857,
-      "name": "FREAK NASTY - VIP",
-      "url": "https://open.spotify.com/track/5SASuUShXD7jNtO2MIpl7Q"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1255,42 +1255,6 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
-        "name": "Light Up",
-        "url": "https://open.spotify.com/album/0ob9yvDuBLAEhfX2RDKkUC"
-      },
-      "artists": [
-        {
-          "name": "Eptic",
-          "url": "https://open.spotify.com/artist/4dvZ0abeUaiHm7Fu9Gj0PQ"
-        },
-        {
-          "name": "LYNY",
-          "url": "https://open.spotify.com/artist/7xqIp1044Z2vd9v9ZphjLa"
-        }
-      ],
-      "duration_ms": 190285,
-      "name": "Light Up",
-      "url": "https://open.spotify.com/track/7oouv30MA1XJGi0PvCosE7"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
-        "name": "ADRENOCHROME",
-        "url": "https://open.spotify.com/album/4H2abOEiBXEQpNibmwu4Li"
-      },
-      "artists": [
-        {
-          "name": "Juelz",
-          "url": "https://open.spotify.com/artist/04p1jV00pBnrmh2rKl0jnT"
-        }
-      ],
-      "duration_ms": 173785,
-      "name": "HACKING THE GATE",
-      "url": "https://open.spotify.com/track/3PwruJbrJXpeDCLJ2hiid9"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
         "name": "HORSEPOWER",
         "url": "https://open.spotify.com/album/1aTPCuMzOFFEZrVLny4LTw"
       },
@@ -1311,6 +1275,42 @@
       "duration_ms": 186666,
       "name": "HORSEPOWER",
       "url": "https://open.spotify.com/track/431KvcIeLTgVEqlz42WzU3"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
+        "name": "ADRENOCHROME",
+        "url": "https://open.spotify.com/album/4H2abOEiBXEQpNibmwu4Li"
+      },
+      "artists": [
+        {
+          "name": "Juelz",
+          "url": "https://open.spotify.com/artist/04p1jV00pBnrmh2rKl0jnT"
+        }
+      ],
+      "duration_ms": 173785,
+      "name": "HACKING THE GATE",
+      "url": "https://open.spotify.com/track/3PwruJbrJXpeDCLJ2hiid9"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
+        "name": "Light Up",
+        "url": "https://open.spotify.com/album/0ob9yvDuBLAEhfX2RDKkUC"
+      },
+      "artists": [
+        {
+          "name": "Eptic",
+          "url": "https://open.spotify.com/artist/4dvZ0abeUaiHm7Fu9Gj0PQ"
+        },
+        {
+          "name": "LYNY",
+          "url": "https://open.spotify.com/artist/7xqIp1044Z2vd9v9ZphjLa"
+        }
+      ],
+      "duration_ms": 190285,
+      "name": "Light Up",
+      "url": "https://open.spotify.com/track/7oouv30MA1XJGi0PvCosE7"
     },
     {
       "added_at": "2026-12-11 19:27:45",
@@ -1459,26 +1459,6 @@
     {
       "added_at": "2026-12-11 19:27:45",
       "album": {
-        "name": "Insanity",
-        "url": "https://open.spotify.com/album/3K4Tpg7rhiJoLjjiHCjkii"
-      },
-      "artists": [
-        {
-          "name": "Virtual Riot",
-          "url": "https://open.spotify.com/artist/4FXGRMSHh2JjHxVwS8dhH1"
-        },
-        {
-          "name": "Whales",
-          "url": "https://open.spotify.com/artist/5zId1SmYy46E9v2KQsSTFR"
-        }
-      ],
-      "duration_ms": 222827,
-      "name": "Insanity",
-      "url": "https://open.spotify.com/track/3du1ULb91ZeCuAnEet30Z0"
-    },
-    {
-      "added_at": "2026-12-11 19:27:45",
-      "album": {
         "name": "Nothing To Lose",
         "url": "https://open.spotify.com/album/11rvFYFExXvLCLmune1Mf2"
       },
@@ -1495,6 +1475,26 @@
       "duration_ms": 186400,
       "name": "Teeth",
       "url": "https://open.spotify.com/track/7GtlY90JxaXqp7OvIR2b75"
+    },
+    {
+      "added_at": "2026-12-11 19:27:45",
+      "album": {
+        "name": "Insanity",
+        "url": "https://open.spotify.com/album/3K4Tpg7rhiJoLjjiHCjkii"
+      },
+      "artists": [
+        {
+          "name": "Virtual Riot",
+          "url": "https://open.spotify.com/artist/4FXGRMSHh2JjHxVwS8dhH1"
+        },
+        {
+          "name": "Whales",
+          "url": "https://open.spotify.com/artist/5zId1SmYy46E9v2KQsSTFR"
+        }
+      ],
+      "duration_ms": 222827,
+      "name": "Insanity",
+      "url": "https://open.spotify.com/track/3du1ULb91ZeCuAnEet30Z0"
     },
     {
       "added_at": "2026-12-11 19:27:45",

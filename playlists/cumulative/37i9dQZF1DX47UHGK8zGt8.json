@@ -2814,7 +2814,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 189692,
       "name": "Eleger",
       "url": "https://open.spotify.com/track/1dcLtOzeqLtkFPZy3ZudHE"
@@ -3404,7 +3404,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-26",
+      "date_removed": null,
       "duration_ms": 224184,
       "name": "hoje eu vou me dar bem",
       "url": "https://open.spotify.com/track/0yzpUJbXuG7vNd20TzGHlR"
@@ -3728,6 +3728,24 @@
       "duration_ms": 220031,
       "name": "Lisboa-Madrid",
       "url": "https://open.spotify.com/track/70kJ2O6JiFg4nTATPw4b0E"
+    },
+    {
+      "album": {
+        "name": "L\u00edngua Particular",
+        "url": "https://open.spotify.com/album/6pgu4edJDA41eE9OobFwT4"
+      },
+      "artists": [
+        {
+          "name": "J\u00e3o",
+          "url": "https://open.spotify.com/artist/59FrDXDVJz0EKqYg39dnT2"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172025,
+      "name": "L\u00edngua Particular",
+      "url": "https://open.spotify.com/track/6PCe1vxHNosWwo0VKNv6SM"
     },
     {
       "album": {
@@ -5568,7 +5586,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 150000,
       "name": "Sandu\u00edches Naturais",
       "url": "https://open.spotify.com/track/0aBwncYAD2fiCw2n5F6JWn"

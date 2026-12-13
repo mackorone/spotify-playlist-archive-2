@@ -1411,6 +1411,24 @@
     },
     {
       "album": {
+        "name": "Congratulations",
+        "url": "https://open.spotify.com/album/2OWZV3wMxDQvEdLiWRJvpL"
+      },
+      "artists": [
+        {
+          "name": "Carve A Path",
+          "url": "https://open.spotify.com/artist/0u2Z1IEHUa7W6Elk5raydq"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177947,
+      "name": "Congratulations",
+      "url": "https://open.spotify.com/track/4TbBINskO6k1t9YGFNEwYr"
+    },
+    {
+      "album": {
         "name": "Consumer Unit",
         "url": "https://open.spotify.com/album/0bBXbmdNWYauccx4abtnGU"
       },

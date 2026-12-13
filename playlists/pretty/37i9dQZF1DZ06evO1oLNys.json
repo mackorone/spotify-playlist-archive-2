@@ -6,8 +6,28 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAAAQOjuOkNxsrrnTxf4E21mL",
+  "snapshot_id": "axs9AAAAAADx+JrkIxWWNjqVYQog3+5f",
   "tracks": [
+    {
+      "added_at": null,
+      "album": {
+        "name": "Echo\u2014Variations",
+        "url": "https://open.spotify.com/album/7slmRTXRgmdxjHFKhpbB0Z"
+      },
+      "artists": [
+        {
+          "name": "Arp",
+          "url": "https://open.spotify.com/artist/3nmCWNVgTseDuX2OyUeTsX"
+        },
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 166000,
+      "name": "Haze of - Lia Kohl Remix",
+      "url": "https://open.spotify.com/track/0lV0E7Wbp34QrTyJghGGDg"
+    },
     {
       "added_at": null,
       "album": {
@@ -51,26 +71,6 @@
       "duration_ms": 340000,
       "name": "A Second is a Choir",
       "url": "https://open.spotify.com/track/6VLtQ4xqnSwrnVGxF3Iedf"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Echo\u2014Variations",
-        "url": "https://open.spotify.com/album/7slmRTXRgmdxjHFKhpbB0Z"
-      },
-      "artists": [
-        {
-          "name": "Arp",
-          "url": "https://open.spotify.com/artist/3nmCWNVgTseDuX2OyUeTsX"
-        },
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 166000,
-      "name": "Haze of - Lia Kohl Remix",
-      "url": "https://open.spotify.com/track/0lV0E7Wbp34QrTyJghGGDg"
     },
     {
       "added_at": null,
@@ -196,9 +196,9 @@
           "url": "https://open.spotify.com/artist/5o4xowY2yzeLhL1WJAvWIt"
         }
       ],
-      "duration_ms": 363373,
-      "name": "dawn | pulse",
-      "url": "https://open.spotify.com/track/6p6gGiEfakRt7WFcVUEgcb"
+      "duration_ms": 275035,
+      "name": "fog | mirror",
+      "url": "https://open.spotify.com/track/1K37qUVVO7hSQkG72X6lye"
     },
     {
       "added_at": null,
@@ -220,9 +220,9 @@
           "url": "https://open.spotify.com/artist/4bAFS16s5qBFYuOM4gQ5Xv"
         }
       ],
-      "duration_ms": 185346,
-      "name": "door | watch",
-      "url": "https://open.spotify.com/track/4p9ffqwxaiMtxUGtGl1qqI"
+      "duration_ms": 147573,
+      "name": "burning | counting (sleeping)",
+      "url": "https://open.spotify.com/track/6wAE0IIMTV9Wdoe7Y9jpgZ"
     },
     {
       "added_at": null,
@@ -280,9 +280,9 @@
           "url": "https://open.spotify.com/artist/5o4xowY2yzeLhL1WJAvWIt"
         }
       ],
-      "duration_ms": 275035,
-      "name": "fog | mirror",
-      "url": "https://open.spotify.com/track/1K37qUVVO7hSQkG72X6lye"
+      "duration_ms": 363373,
+      "name": "dawn | pulse",
+      "url": "https://open.spotify.com/track/6p6gGiEfakRt7WFcVUEgcb"
     },
     {
       "added_at": null,
@@ -304,9 +304,9 @@
           "url": "https://open.spotify.com/artist/4bAFS16s5qBFYuOM4gQ5Xv"
         }
       ],
-      "duration_ms": 147573,
-      "name": "burning | counting (sleeping)",
-      "url": "https://open.spotify.com/track/6wAE0IIMTV9Wdoe7Y9jpgZ"
+      "duration_ms": 185346,
+      "name": "door | watch",
+      "url": "https://open.spotify.com/track/4p9ffqwxaiMtxUGtGl1qqI"
     },
     {
       "added_at": null,
@@ -324,9 +324,9 @@
           "url": "https://open.spotify.com/artist/5sR4c4y0XegnM0FjJi0Tsw"
         }
       ],
-      "duration_ms": 378878,
-      "name": "Not in the hand",
-      "url": "https://open.spotify.com/track/2AaJKxmGLoG3duuSw1GmTl"
+      "duration_ms": 238696,
+      "name": "What they said about",
+      "url": "https://open.spotify.com/track/1NyDSSiqCy4FA91KfMmEKI"
     },
     {
       "added_at": null,
@@ -404,29 +404,9 @@
           "url": "https://open.spotify.com/artist/5sR4c4y0XegnM0FjJi0Tsw"
         }
       ],
-      "duration_ms": 238696,
-      "name": "What they said about",
-      "url": "https://open.spotify.com/track/1NyDSSiqCy4FA91KfMmEKI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "73|74 (Excerpt)",
-        "url": "https://open.spotify.com/album/6jyJo9jpH9KNZOu9hOXO3l"
-      },
-      "artists": [
-        {
-          "name": "Whitney Johnson",
-          "url": "https://open.spotify.com/artist/5o4xowY2yzeLhL1WJAvWIt"
-        },
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 242000,
-      "name": "73|74",
-      "url": "https://open.spotify.com/track/4wQVGaMlT58dpkymuWcB16"
+      "duration_ms": 378878,
+      "name": "Not in the hand",
+      "url": "https://open.spotify.com/track/2AaJKxmGLoG3duuSw1GmTl"
     },
     {
       "added_at": null,
@@ -438,11 +418,31 @@
         {
           "name": "Lia Kohl",
           "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        },
+        {
+          "name": "Patrick Shiroishi",
+          "url": "https://open.spotify.com/artist/2lHGXQLY8KwPpuxBRsINR2"
         }
       ],
-      "duration_ms": 323733,
-      "name": "Ice Cream Truck, Tornado Siren",
-      "url": "https://open.spotify.com/track/2bYRcPeNTvUgapnBD9z5An"
+      "duration_ms": 265919,
+      "name": "Car Horns",
+      "url": "https://open.spotify.com/track/0XJt8Gk8Z0pEDLDDi8DngI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Various Small Whistles and a Song",
+        "url": "https://open.spotify.com/album/32giMSlU2jssM3GKwInlQk"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 60000,
+      "name": "Voting Line, Downtown Chicago",
+      "url": "https://open.spotify.com/track/1TSnz2seGejhS9i7Majbq4"
     },
     {
       "added_at": null,
@@ -491,6 +491,26 @@
     {
       "added_at": null,
       "album": {
+        "name": "73|74 (Excerpt)",
+        "url": "https://open.spotify.com/album/6jyJo9jpH9KNZOu9hOXO3l"
+      },
+      "artists": [
+        {
+          "name": "Whitney Johnson",
+          "url": "https://open.spotify.com/artist/5o4xowY2yzeLhL1WJAvWIt"
+        },
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 242000,
+      "name": "73|74",
+      "url": "https://open.spotify.com/track/4wQVGaMlT58dpkymuWcB16"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "When the Distance is Blue",
         "url": "https://open.spotify.com/album/0YCz0QWFzM0bgpEyjJTsTn"
       },
@@ -520,33 +540,13 @@
           "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
         },
         {
-          "name": "Patrick Shiroishi",
-          "url": "https://open.spotify.com/artist/2lHGXQLY8KwPpuxBRsINR2"
+          "name": "Ka Baird",
+          "url": "https://open.spotify.com/artist/5IzFojkr5NLxvRExo2OnG6"
         }
       ],
-      "duration_ms": 265919,
-      "name": "Car Horns",
-      "url": "https://open.spotify.com/track/0XJt8Gk8Z0pEDLDDi8DngI"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Recipe for a Boiled Egg",
-        "url": "https://open.spotify.com/album/5BSfKYCvpUbPSivWRESu00"
-      },
-      "artists": [
-        {
-          "name": "Macie Stewart",
-          "url": "https://open.spotify.com/artist/4bAFS16s5qBFYuOM4gQ5Xv"
-        },
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 76190,
-      "name": "Stuff It In Your Mouth and Run (Hi)",
-      "url": "https://open.spotify.com/track/7qt3jlxi8T60JXcnYLbmSI"
+      "duration_ms": 287030,
+      "name": "Car Alarm, Turn Signal",
+      "url": "https://open.spotify.com/track/771vsM7g5JRJp5FzOAy9SK"
     },
     {
       "added_at": null,
@@ -567,6 +567,26 @@
       "duration_ms": 203036,
       "name": "A duck with green feet",
       "url": "https://open.spotify.com/track/2L6IrYqvbVp1VMdF7EREgX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Recipe for a Boiled Egg",
+        "url": "https://open.spotify.com/album/5BSfKYCvpUbPSivWRESu00"
+      },
+      "artists": [
+        {
+          "name": "Macie Stewart",
+          "url": "https://open.spotify.com/artist/4bAFS16s5qBFYuOM4gQ5Xv"
+        },
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 76190,
+      "name": "Stuff It In Your Mouth and Run (Hi)",
+      "url": "https://open.spotify.com/track/7qt3jlxi8T60JXcnYLbmSI"
     },
     {
       "added_at": null,
@@ -598,15 +618,31 @@
         {
           "name": "Lia Kohl",
           "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        },
-        {
-          "name": "Ka Baird",
-          "url": "https://open.spotify.com/artist/5IzFojkr5NLxvRExo2OnG6"
         }
       ],
-      "duration_ms": 287030,
-      "name": "Car Alarm, Turn Signal",
-      "url": "https://open.spotify.com/track/771vsM7g5JRJp5FzOAy9SK"
+      "duration_ms": 323733,
+      "name": "Ice Cream Truck, Tornado Siren",
+      "url": "https://open.spotify.com/track/2bYRcPeNTvUgapnBD9z5An"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "In Transit",
+        "url": "https://open.spotify.com/album/3qERs0aNa6vKhdXBmzofvj"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        },
+        {
+          "name": "Zander Raymond",
+          "url": "https://open.spotify.com/artist/5sR4c4y0XegnM0FjJi0Tsw"
+        }
+      ],
+      "duration_ms": 232440,
+      "name": "It's lily season",
+      "url": "https://open.spotify.com/track/5ushVu2JxvqgOZNbRNDsnM"
     },
     {
       "added_at": null,
@@ -627,26 +663,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "In Transit",
-        "url": "https://open.spotify.com/album/3qERs0aNa6vKhdXBmzofvj"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        },
-        {
-          "name": "Zander Raymond",
-          "url": "https://open.spotify.com/artist/5sR4c4y0XegnM0FjJi0Tsw"
-        }
-      ],
-      "duration_ms": 303011,
-      "name": "In the taxi",
-      "url": "https://open.spotify.com/track/2dysrnibnUEr7RFakBeFm9"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Various Small Whistles and a Song",
         "url": "https://open.spotify.com/album/32giMSlU2jssM3GKwInlQk"
       },
@@ -657,8 +673,8 @@
         }
       ],
       "duration_ms": 60000,
-      "name": "Voting Line, Downtown Chicago",
-      "url": "https://open.spotify.com/track/1TSnz2seGejhS9i7Majbq4"
+      "name": "Sullivan's Island Beach, Charleston",
+      "url": "https://open.spotify.com/track/6vcdYEhlq2gUL5SLYWABPv"
     },
     {
       "added_at": null,
@@ -672,25 +688,9 @@
           "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
         }
       ],
-      "duration_ms": 416836,
-      "name": "Plane",
-      "url": "https://open.spotify.com/track/3mjE5YUdcMsqp7tVWBqziy"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Ceiling Reposes",
-        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 196015,
-      "name": "sit on the floor and wait for storms",
-      "url": "https://open.spotify.com/track/3UOZ8EqRzTlvqOPaymIl2x"
+      "duration_ms": 393819,
+      "name": "Airport Fridge, Self Checkout",
+      "url": "https://open.spotify.com/track/6YGq2bo4e1rOEnzoYbzbG9"
     },
     {
       "added_at": null,
@@ -711,6 +711,102 @@
       "duration_ms": 642585,
       "name": "54|56",
       "url": "https://open.spotify.com/track/0Oxn7S8dD2a3Yhy6X248UC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Ceiling Reposes",
+        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 196015,
+      "name": "sit on the floor and wait for storms",
+      "url": "https://open.spotify.com/track/3UOZ8EqRzTlvqOPaymIl2x"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Various Small Whistles and a Song",
+        "url": "https://open.spotify.com/album/32giMSlU2jssM3GKwInlQk"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        },
+        {
+          "name": "Corey Smith",
+          "url": "https://open.spotify.com/artist/4mXo8uJElHGG96y1jHc14z"
+        },
+        {
+          "name": "Ellie Mej\u00eda",
+          "url": "https://open.spotify.com/artist/7Bogbj4POJNRi6WmxoWAqI"
+        },
+        {
+          "name": "Anna Fox",
+          "url": "https://open.spotify.com/artist/1ESraRVMrL8HHq3cTqa1hi"
+        }
+      ],
+      "duration_ms": 60000,
+      "name": "Midewin National Tallgrass Prairie, Illinois",
+      "url": "https://open.spotify.com/track/5UF7kt5QPCQhN4Qs6MsSv1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Normal Sounds",
+        "url": "https://open.spotify.com/album/5ppFu62P59Zd5ELs3YNzLP"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 416836,
+      "name": "Plane",
+      "url": "https://open.spotify.com/track/3mjE5YUdcMsqp7tVWBqziy"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Recipe for a Boiled Egg",
+        "url": "https://open.spotify.com/album/5BSfKYCvpUbPSivWRESu00"
+      },
+      "artists": [
+        {
+          "name": "Macie Stewart",
+          "url": "https://open.spotify.com/artist/4bAFS16s5qBFYuOM4gQ5Xv"
+        },
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 158540,
+      "name": "\"The\" \"Electric\" \"Slide\"",
+      "url": "https://open.spotify.com/track/0SRYtYEeQyvVAnBtId1QWn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Ceiling Reposes",
+        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 472226,
+      "name": "when glass is there, and water,",
+      "url": "https://open.spotify.com/track/1F0Rj56hbmFWbugq15Dem1"
     },
     {
       "added_at": null,
@@ -740,133 +836,9 @@
           "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
         }
       ],
-      "duration_ms": 393819,
-      "name": "Airport Fridge, Self Checkout",
-      "url": "https://open.spotify.com/track/6YGq2bo4e1rOEnzoYbzbG9"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Ceiling Reposes",
-        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 472226,
-      "name": "when glass is there, and water,",
-      "url": "https://open.spotify.com/track/1F0Rj56hbmFWbugq15Dem1"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Recipe for a Boiled Egg",
-        "url": "https://open.spotify.com/album/5BSfKYCvpUbPSivWRESu00"
-      },
-      "artists": [
-        {
-          "name": "Macie Stewart",
-          "url": "https://open.spotify.com/artist/4bAFS16s5qBFYuOM4gQ5Xv"
-        },
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 158540,
-      "name": "\"The\" \"Electric\" \"Slide\"",
-      "url": "https://open.spotify.com/track/0SRYtYEeQyvVAnBtId1QWn"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Various Small Whistles and a Song",
-        "url": "https://open.spotify.com/album/32giMSlU2jssM3GKwInlQk"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        },
-        {
-          "name": "claire rousay",
-          "url": "https://open.spotify.com/artist/24KMaDNklCLuxhzamE6tmq"
-        }
-      ],
-      "duration_ms": 60000,
-      "name": "Home, Los Angeles",
-      "url": "https://open.spotify.com/track/4yxvOxcU0B5bGxO9yYKPfz"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Normal Sounds",
-        "url": "https://open.spotify.com/album/5ppFu62P59Zd5ELs3YNzLP"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
       "duration_ms": 281911,
       "name": "Tennis Court Light, Snow",
       "url": "https://open.spotify.com/track/7ggIC0pfqHen3QI2qRF2O9"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Ceiling Reposes",
-        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 325829,
-      "name": "or things maybe dropping",
-      "url": "https://open.spotify.com/track/4mluhAL9TDVZ8oYbn9z84o"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "For Translucence",
-        "url": "https://open.spotify.com/album/256BEcfX3MHN9Vw9ZUs0f2"
-      },
-      "artists": [
-        {
-          "name": "Whitney Johnson",
-          "url": "https://open.spotify.com/artist/5o4xowY2yzeLhL1WJAvWIt"
-        },
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 689914,
-      "name": "48|50",
-      "url": "https://open.spotify.com/track/5TJBMHreOoaJxfcONpuHuG"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Various Small Whistles and a Song",
-        "url": "https://open.spotify.com/album/32giMSlU2jssM3GKwInlQk"
-      },
-      "artists": [
-        {
-          "name": "Lia Kohl",
-          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
-        }
-      ],
-      "duration_ms": 60000,
-      "name": "Amtrak, Hudson Valley",
-      "url": "https://open.spotify.com/track/0exqCWPLUuUrPM8zVpcJNM"
     },
     {
       "added_at": null,
@@ -943,6 +915,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "Too Small to be a Plain",
+        "url": "https://open.spotify.com/album/2OVqLLrLSia0G7qRZBFC14"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 223842,
+      "name": "First Picture of the Weather Pattern",
+      "url": "https://open.spotify.com/track/0TPFUD1Ruw34xxNyU5ilP5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "The Ceiling Reposes",
+        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
+      },
+      "artists": [
+        {
+          "name": "Lia Kohl",
+          "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
+        }
+      ],
+      "duration_ms": 325829,
+      "name": "or things maybe dropping",
+      "url": "https://open.spotify.com/track/4mluhAL9TDVZ8oYbn9z84o"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Recipe for a Boiled Egg",
         "url": "https://open.spotify.com/album/5BSfKYCvpUbPSivWRESu00"
       },
@@ -963,18 +967,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Ceiling Reposes",
-        "url": "https://open.spotify.com/album/6s867Dmt7DGoY6N5YRQSPz"
+        "name": "For Translucence",
+        "url": "https://open.spotify.com/album/256BEcfX3MHN9Vw9ZUs0f2"
       },
       "artists": [
+        {
+          "name": "Whitney Johnson",
+          "url": "https://open.spotify.com/artist/5o4xowY2yzeLhL1WJAvWIt"
+        },
         {
           "name": "Lia Kohl",
           "url": "https://open.spotify.com/artist/2rEgtrYH7OM54i96WMze8s"
         }
       ],
-      "duration_ms": 275068,
-      "name": "became daily today",
-      "url": "https://open.spotify.com/track/6lMpeGCEAbyaODknLJc9uf"
+      "duration_ms": 689914,
+      "name": "48|50",
+      "url": "https://open.spotify.com/track/5TJBMHreOoaJxfcONpuHuG"
     }
   ],
   "unique_name": "This Is Lia Kohl",

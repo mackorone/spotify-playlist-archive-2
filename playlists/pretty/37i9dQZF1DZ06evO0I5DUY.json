@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 246769,
+  "num_followers": 246795,
   "original_name": "This Is Los Cadetes De Linares",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAACy0AmvijNxctd7EhIBA8NB",
+  "snapshot_id": "axs9AAAAAABUPgS5qWQciSLKLPRUqFPQ",
   "tracks": [
     {
       "added_at": null,
@@ -427,8 +427,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Dos Coronas a Mi Madre",
-        "url": "https://open.spotify.com/album/6bx0zhTzXsfqaekhnf09fl"
+        "name": "Dos Vicios",
+        "url": "https://open.spotify.com/album/3aQYZhV5rLiAJGzIg2WfWH"
       },
       "artists": [
         {
@@ -436,9 +436,9 @@
           "url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G"
         }
       ],
-      "duration_ms": 188333,
-      "name": "El Retorno de Chito Cano",
-      "url": "https://open.spotify.com/track/3q7NL8PxuVOKxUw2aNQs88"
+      "duration_ms": 159693,
+      "name": "Dos Vicios",
+      "url": "https://open.spotify.com/track/469ReDKEOzSCpzIDy98GgV"
     },
     {
       "added_at": null,
@@ -459,6 +459,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Dos Coronas a Mi Madre",
+        "url": "https://open.spotify.com/album/6bx0zhTzXsfqaekhnf09fl"
+      },
+      "artists": [
+        {
+          "name": "Los Cadetes De Linares",
+          "url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G"
+        }
+      ],
+      "duration_ms": 188333,
+      "name": "El Retorno de Chito Cano",
+      "url": "https://open.spotify.com/track/3q7NL8PxuVOKxUw2aNQs88"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "El Hijo Del Palenque",
         "url": "https://open.spotify.com/album/2nVMx0p4RXPuCRKiOelIOX"
       },
@@ -471,22 +487,6 @@
       "duration_ms": 189053,
       "name": "El Hijo Del Palenque",
       "url": "https://open.spotify.com/track/7rwYjq4vIxIXKYwRX4Hl1l"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Dos Vicios",
-        "url": "https://open.spotify.com/album/3aQYZhV5rLiAJGzIg2WfWH"
-      },
-      "artists": [
-        {
-          "name": "Los Cadetes De Linares",
-          "url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G"
-        }
-      ],
-      "duration_ms": 159693,
-      "name": "Dos Vicios",
-      "url": "https://open.spotify.com/track/469ReDKEOzSCpzIDy98GgV"
     },
     {
       "added_at": null,
@@ -587,8 +587,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Una L\u00e1grima y Un Recuerdo",
-        "url": "https://open.spotify.com/album/4sVexY8ZoDmnqZEDo2yVl3"
+        "name": "Tu Nombre",
+        "url": "https://open.spotify.com/album/1FzXwwlNhKek0tZxui3Upm"
       },
       "artists": [
         {
@@ -596,9 +596,9 @@
           "url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G"
         }
       ],
-      "duration_ms": 156680,
-      "name": "Mi Primer Amor",
-      "url": "https://open.spotify.com/track/0Sn0HKpcwfjPxv29GKg1FJ"
+      "duration_ms": 146040,
+      "name": "Llor\u00e9 a Mi Madre",
+      "url": "https://open.spotify.com/track/1eIrOHoP5HJv1ecm4WCvkl"
     },
     {
       "added_at": null,
@@ -619,8 +619,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tu Nombre",
-        "url": "https://open.spotify.com/album/1FzXwwlNhKek0tZxui3Upm"
+        "name": "Una L\u00e1grima y Un Recuerdo",
+        "url": "https://open.spotify.com/album/4sVexY8ZoDmnqZEDo2yVl3"
       },
       "artists": [
         {
@@ -628,9 +628,9 @@
           "url": "https://open.spotify.com/artist/1iIxNEvPPmdFIIP0tdpw6G"
         }
       ],
-      "duration_ms": 146040,
-      "name": "Llor\u00e9 a Mi Madre",
-      "url": "https://open.spotify.com/track/1eIrOHoP5HJv1ecm4WCvkl"
+      "duration_ms": 156680,
+      "name": "Mi Primer Amor",
+      "url": "https://open.spotify.com/track/0Sn0HKpcwfjPxv29GKg1FJ"
     },
     {
       "added_at": null,

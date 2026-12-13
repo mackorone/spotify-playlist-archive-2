@@ -1,6 +1,6 @@
 {
   "description": "The best Indie sounds from South Africa and beyond. Cover: HONEYMOAN",
-  "num_followers": 24,
+  "num_followers": 26,
   "original_name": "Indie GO",
   "owner": {
     "name": "Spotify",
@@ -605,6 +605,26 @@
       "url": "https://open.spotify.com/track/7MerIDn7wpEH4OEGbpasSH"
     },
     {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "DUMB",
+        "url": "https://open.spotify.com/album/7e7r5fXrnD2eRJEZ6DVnKs"
+      },
+      "artists": [
+        {
+          "name": "Emma Louise",
+          "url": "https://open.spotify.com/artist/1A96iePIMNFBjLrjXEl718"
+        },
+        {
+          "name": "Flume",
+          "url": "https://open.spotify.com/artist/6nxWCVXbOlEVRexSbLsTer"
+        }
+      ],
+      "duration_ms": 170526,
+      "name": "Monsoon",
+      "url": "https://open.spotify.com/track/1JUzQ21p11mRdSkNVibKtx"
+    },
+    {
       "added_at": "2025-06-26 22:00:34",
       "album": {
         "name": "The Field (feat. The Durutti Column, Tariq Al-Sabir, Caroline Polachek & Daniel Caesar)",
@@ -635,26 +655,6 @@
       "duration_ms": 199256,
       "name": "The Field (feat. The Durutti Column, Tariq Al-Sabir, Caroline Polachek & Daniel Caesar)",
       "url": "https://open.spotify.com/track/5GVyBn2zUEweqnS6oeXlMp"
-    },
-    {
-      "added_at": "2026-11-26 22:00:33",
-      "album": {
-        "name": "DUMB",
-        "url": "https://open.spotify.com/album/7e7r5fXrnD2eRJEZ6DVnKs"
-      },
-      "artists": [
-        {
-          "name": "Emma Louise",
-          "url": "https://open.spotify.com/artist/1A96iePIMNFBjLrjXEl718"
-        },
-        {
-          "name": "Flume",
-          "url": "https://open.spotify.com/artist/6nxWCVXbOlEVRexSbLsTer"
-        }
-      ],
-      "duration_ms": 170526,
-      "name": "Monsoon",
-      "url": "https://open.spotify.com/track/1JUzQ21p11mRdSkNVibKtx"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -899,22 +899,6 @@
     {
       "added_at": "2025-06-26 22:00:34",
       "album": {
-        "name": "Run",
-        "url": "https://open.spotify.com/album/5IUgE3F3cSm9JWAWZVTiHM"
-      },
-      "artists": [
-        {
-          "name": "Fine",
-          "url": "https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5"
-        }
-      ],
-      "duration_ms": 216677,
-      "name": "Run",
-      "url": "https://open.spotify.com/track/29YCXYGQo3YU7lx3g2EgLI"
-    },
-    {
-      "added_at": "2025-06-26 22:00:34",
-      "album": {
         "name": "June Guitar",
         "url": "https://open.spotify.com/album/7x28LDVChhkBuYz87lTuuC"
       },
@@ -927,6 +911,22 @@
       "duration_ms": 232214,
       "name": "June Guitar",
       "url": "https://open.spotify.com/track/04D3vlBBu49iC0XP7ys1i5"
+    },
+    {
+      "added_at": "2025-06-26 22:00:34",
+      "album": {
+        "name": "Run",
+        "url": "https://open.spotify.com/album/5IUgE3F3cSm9JWAWZVTiHM"
+      },
+      "artists": [
+        {
+          "name": "Fine",
+          "url": "https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5"
+        }
+      ],
+      "duration_ms": 216677,
+      "name": "Run",
+      "url": "https://open.spotify.com/track/29YCXYGQo3YU7lx3g2EgLI"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -1147,38 +1147,6 @@
     {
       "added_at": "2025-06-26 22:00:34",
       "album": {
-        "name": "The Jamie Oliver Petrol Station",
-        "url": "https://open.spotify.com/album/1HbenZ8GM8vwvmkwGRLbmM"
-      },
-      "artists": [
-        {
-          "name": "CMAT",
-          "url": "https://open.spotify.com/artist/3VBNIRx1LxVdRqOiPgkLwv"
-        }
-      ],
-      "duration_ms": 323960,
-      "name": "The Jamie Oliver Petrol Station",
-      "url": "https://open.spotify.com/track/3zTqj90l1JdCzBBhxk5Z7U"
-    },
-    {
-      "added_at": "2026-11-26 22:00:33",
-      "album": {
-        "name": "Better with You",
-        "url": "https://open.spotify.com/album/1EldJvAOgKPDrrRVFEVeox"
-      },
-      "artists": [
-        {
-          "name": "EASY FREAK",
-          "url": "https://open.spotify.com/artist/5X9T1si7pOUmy2IayH147S"
-        }
-      ],
-      "duration_ms": 272327,
-      "name": "Better With You",
-      "url": "https://open.spotify.com/track/1deSld408ytvO1XeBhktXn"
-    },
-    {
-      "added_at": "2025-06-26 22:00:34",
-      "album": {
         "name": "Spotify Live Room",
         "url": "https://open.spotify.com/album/5KuVlMMlNxX3utDnGh53K6"
       },
@@ -1191,6 +1159,22 @@
       "duration_ms": 214538,
       "name": "Sky (Live) - Spotify Live Room",
       "url": "https://open.spotify.com/track/2GjcxrXrRZD1DwqDRNti89"
+    },
+    {
+      "added_at": "2025-06-26 22:00:34",
+      "album": {
+        "name": "The Jamie Oliver Petrol Station",
+        "url": "https://open.spotify.com/album/1HbenZ8GM8vwvmkwGRLbmM"
+      },
+      "artists": [
+        {
+          "name": "CMAT",
+          "url": "https://open.spotify.com/artist/3VBNIRx1LxVdRqOiPgkLwv"
+        }
+      ],
+      "duration_ms": 323960,
+      "name": "The Jamie Oliver Petrol Station",
+      "url": "https://open.spotify.com/track/3zTqj90l1JdCzBBhxk5Z7U"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -1207,6 +1191,22 @@
       "duration_ms": 188400,
       "name": "We Will Run",
       "url": "https://open.spotify.com/track/3FdL3BjbehixMentJ8L63u"
+    },
+    {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "Better with You",
+        "url": "https://open.spotify.com/album/1EldJvAOgKPDrrRVFEVeox"
+      },
+      "artists": [
+        {
+          "name": "EASY FREAK",
+          "url": "https://open.spotify.com/artist/5X9T1si7pOUmy2IayH147S"
+        }
+      ],
+      "duration_ms": 272327,
+      "name": "Better With You",
+      "url": "https://open.spotify.com/track/1deSld408ytvO1XeBhktXn"
     },
     {
       "added_at": "2025-06-19 22:00:57",
@@ -1293,22 +1293,6 @@
       "url": "https://open.spotify.com/track/3IWuSaxaeNuQUXOfVtEkOE"
     },
     {
-      "added_at": "2026-11-26 22:00:33",
-      "album": {
-        "name": "Brother's Friend",
-        "url": "https://open.spotify.com/album/0sWxuPqo72rfaUr9XDBKXE"
-      },
-      "artists": [
-        {
-          "name": "Anacy",
-          "url": "https://open.spotify.com/artist/2oXqSYj1115os7ZUoEAEd0"
-        }
-      ],
-      "duration_ms": 244808,
-      "name": "Brother's Friend (Radio Edit)",
-      "url": "https://open.spotify.com/track/3X2Z9sURp14miwIl9MWdLp"
-    },
-    {
       "added_at": "2025-07-03 22:00:46",
       "album": {
         "name": "Funky Lovely Girl",
@@ -1323,6 +1307,22 @@
       "duration_ms": 224509,
       "name": "Funky Lovely Girl",
       "url": "https://open.spotify.com/track/43J0Mmcg3wJ0NAXNXMRG84"
+    },
+    {
+      "added_at": "2026-11-26 22:00:33",
+      "album": {
+        "name": "Brother's Friend",
+        "url": "https://open.spotify.com/album/0sWxuPqo72rfaUr9XDBKXE"
+      },
+      "artists": [
+        {
+          "name": "Anacy",
+          "url": "https://open.spotify.com/artist/2oXqSYj1115os7ZUoEAEd0"
+        }
+      ],
+      "duration_ms": 244808,
+      "name": "Brother's Friend (Radio Edit)",
+      "url": "https://open.spotify.com/track/3X2Z9sURp14miwIl9MWdLp"
     }
   ],
   "unique_name": "Indie GO",

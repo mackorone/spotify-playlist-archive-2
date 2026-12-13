@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5iwkYfnHAGMEFLiHFFGnP4.md) - [plain]
 
 > HITS 2026 🔥 All of today's top chart hits and hot new releases from around the world\. Hit ♡ to hear the biggest new songs first! Cover: Ashe
 
-[Topsify](https://open.spotify.com/user/topsify) - 652,356 likes - 75 songs - 4 hr 7 min
+[Topsify](https://open.spotify.com/user/topsify) - 652,427 likes - 75 songs - 4 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

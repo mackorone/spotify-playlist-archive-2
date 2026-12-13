@@ -1,6 +1,6 @@
 {
   "description": "Le plus chauds d'Afrique Francophone. Cover: LinLin",
-  "num_followers": 20880,
+  "num_followers": 20911,
   "original_name": "Francophone.wav",
   "owner": {
     "name": "Spotify",
@@ -695,6 +695,22 @@
     {
       "added_at": "2026-12-04 00:01:41",
       "album": {
+        "name": "Memory",
+        "url": "https://open.spotify.com/album/3Wl2ztnOnwJALHLcxDbF2z"
+      },
+      "artists": [
+        {
+          "name": "Rsko",
+          "url": "https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44"
+        }
+      ],
+      "duration_ms": 151960,
+      "name": "Toxic",
+      "url": "https://open.spotify.com/track/0HpW4Sulmcr9V6ZiS0uHhf"
+    },
+    {
+      "added_at": "2026-12-04 00:01:41",
+      "album": {
         "name": "Oriad\u00e9",
         "url": "https://open.spotify.com/album/43hCvloofcUeEmpK6RFldz"
       },
@@ -711,22 +727,6 @@
       "duration_ms": 148292,
       "name": "Yaya (feat. Aya Nakamura)",
       "url": "https://open.spotify.com/track/7epR1NCOGkOtJBZtp5Vicl"
-    },
-    {
-      "added_at": "2026-12-04 00:01:41",
-      "album": {
-        "name": "Memory",
-        "url": "https://open.spotify.com/album/3Wl2ztnOnwJALHLcxDbF2z"
-      },
-      "artists": [
-        {
-          "name": "Rsko",
-          "url": "https://open.spotify.com/artist/3L774tiJRvPmAS90pOLB44"
-        }
-      ],
-      "duration_ms": 151960,
-      "name": "Toxic",
-      "url": "https://open.spotify.com/track/0HpW4Sulmcr9V6ZiS0uHhf"
     },
     {
       "added_at": "2026-12-04 00:01:41",

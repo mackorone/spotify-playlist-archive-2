@@ -4,7 +4,7 @@
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-1,002 songs - 2 day 14 hr 29 min
+1,006 songs - 2 day 14 hr 45 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -282,6 +282,7 @@
 | [Farmarock](https://open.spotify.com/track/3GbzPD6uyOqS8cP4GiqdjV) | [Mardita](https://open.spotify.com/artist/1QFIZ0lOZciTNlDBJcIdJc) | [Farmarock](https://open.spotify.com/album/5amwfzHfVIE8MgFKR0wW77) | 4:38 | 2026-09-06 | 2026-09-20 |
 | [Farmer's Daughter](https://open.spotify.com/track/6V5Oih5zKSxHoEKR3GPuEP) | [Jangle Wave](https://open.spotify.com/artist/46IbeWIF6yDPAZ1Me3Mrqv) | [Farmer's Daughter](https://open.spotify.com/album/6wZCOS5suGjYlH8iWib2WN) | 4:13 | 2026-11-30 | 2026-12-02 |
 | [Fastlane](https://open.spotify.com/track/0r4RAtWeSOx9lGRegJjG3T) | [Amani Burnham](https://open.spotify.com/artist/32dCeVCZ26g53CDEETZOLD) | [Fastlane](https://open.spotify.com/album/6fR4Kppt8yCNKP5tZ9jUqH) | 3:18 | 2026-09-04 | 2026-12-02 |
+| [Feeling loud](https://open.spotify.com/track/0J75sdxfEDnoM0viURxXPn) | [WANDA](https://open.spotify.com/artist/0JPBF0zT1hTke3U3ItVHFC) | [Feeling loud](https://open.spotify.com/album/0p5h0zO29LpXl8Yezl9Hst) | 4:07 | 2026-12-12 |  |
 | [Fever Dream](https://open.spotify.com/track/3h1J3rsW0PMGuaPYqThR7D) | [Touch of Red](https://open.spotify.com/artist/07GYobUq3xeoOIhrqJ2Bc1) | [In Our Nature](https://open.spotify.com/album/3OpeVn7ARilpWiXIgZS6j3) | 4:15 | 2026-03-03 | 2026-07-12 |
 | [Fields of Life](https://open.spotify.com/track/2ZKwoUgERG8768n6ZQ6V6w) | [William Drake](https://open.spotify.com/artist/3Y40ISCrUgYcnwGexhaGxu) | [Fields of Life](https://open.spotify.com/album/1kIcy1XnVk1yFQL7FJQUVM) | 2:26 | 2026-10-03 | 2026-12-02 |
 | [Fight](https://open.spotify.com/track/0i1adgYjpyXrw6CHjBTYGR) | [Guiltera](https://open.spotify.com/artist/3Zn5DaI82ti9N0TLUd3LqQ) | [They](https://open.spotify.com/album/2ZdJpX7Fc9OK6zVSRqDZDU) | 3:25 | 2026-11-21 |  |
@@ -366,6 +367,7 @@
 | [Hemen eta orain](https://open.spotify.com/track/1bE21zBzAvyD6jGZyIzANb) | [Aingeru](https://open.spotify.com/artist/0gkmeBApb5kPC4iV1pX9FL) | [Hemen eta orain](https://open.spotify.com/album/4FpcOFHpBINY7xLrUQbwAd) | 3:36 | 2026-06-02 | 2026-06-18 |
 | [Her Blues](https://open.spotify.com/track/5GDZhCQBnkbdpPsLQBpwIs) | [Keith Wilby](https://open.spotify.com/artist/42f1wBMZshk9XRXWXH7HGH) | [Make Do and Mend](https://open.spotify.com/album/39vG9oD6UbA8GgnlSjBjrI) | 3:44 | 2026-08-13 | 2026-12-02 |
 | [Her inne er det varmt](https://open.spotify.com/track/1V90d44Q6zjSn5EhbJdT1O) | [Bjørn\-Ivar Davidsen](https://open.spotify.com/artist/0hAIC7oOoD5Z3OTP8x7OS9) | [Bilder i mitt hode](https://open.spotify.com/album/0hydPfH9Vk7RSwauEMYYpX) | 3:39 | 2025-12-02 | 2025-12-17 |
+| [Here come better days](https://open.spotify.com/track/7KcKojPKi4jGpAcaexis7t) | [Radiance Boosting](https://open.spotify.com/artist/5XUdYNlT35Exbzq5TGtwsH) | [Here come better days](https://open.spotify.com/album/5RFv47jl9nRe2RGMqzSwPy) | 4:02 | 2026-12-12 |  |
 | [High Above It All](https://open.spotify.com/track/4FjhfRrrORgaP854fQG9q3) | [Paul Johann](https://open.spotify.com/artist/1CXHDE7P5kYPbAQT3fQH3b) | [Entanglement](https://open.spotify.com/album/5tuD5rn8VGTm3yIKjDWeku) | 2:56 | 2025-11-14 | 2025-12-17 |
 | [High and Dry](https://open.spotify.com/track/3XaoMnrPzZUvkI9KBAILE2) | [Ghetto Dogs](https://open.spotify.com/artist/2FltAtLtYMG3l7tFLBZ9PN) | [When The Empire Falls](https://open.spotify.com/album/0X8sYhlzfO2090dycAZtqH) | 3:30 | 2026-04-02 | 2026-04-21 |
 | [Highway Cricket](https://open.spotify.com/track/16ArNql4lUmXSGsD0GeEbW) | [Brandon Bing](https://open.spotify.com/artist/3iZ4FWTAjIRDhQI9El9dlR) | [Haunted House](https://open.spotify.com/album/49Ex5mcCiBIiyFNmREzgk2) | 4:11 | 2026-10-03 | 2026-12-02 |
@@ -410,6 +412,7 @@
 | [If Just Dreaming Isn’t Enought, Sorry! \(Version 2026\)](https://open.spotify.com/track/60UE0B8OoZy3b468b038iM) | [Mathias Neto](https://open.spotify.com/artist/5QrUJ71HRSZ4O2wVAJkKZG) | [Rock Worlds Collision](https://open.spotify.com/album/3texjmqZN34PmF4sQcYQ4l) | 5:43 | 2026-01-11 | 2026-03-18 |
 | [If OnlyYesterday](https://open.spotify.com/track/5k5Y3JQ5JJnOcD7lKCKUvN) | [Chuck Idol](https://open.spotify.com/artist/7tRZLgsr5C5jvrhZD3NSAV) | [If OnlyYesterday](https://open.spotify.com/album/38ilHQ9tI9apNnEiN6NAfF) | 3:16 | 2026-11-13 | 2026-12-02 |
 | [Il Collezionista](https://open.spotify.com/track/0iwgPOvuMNhgVKAwymVymg) | [L'orca](https://open.spotify.com/artist/3Otlm558Nxk1NbixN4qgmp), [Walter](https://open.spotify.com/artist/2dopOJYUmdcTqBAIf6JNfR) | [Il Collezionista & Su Di Dosso](https://open.spotify.com/album/6LCSfJ0p09qp1LvxDOYPcY) | 4:12 | 2025-09-21 | 2026-07-12 |
+| [Illusions](https://open.spotify.com/track/7LBdDqv4QmIhxcWitoYnXm) | [Black Notes](https://open.spotify.com/artist/2ogThNcfXZQLO2FbpNmho3) | [Black Notes\. Vol.II](https://open.spotify.com/album/08a2eDYDFAAkQJQgp2r6gY) | 3:32 | 2026-12-12 |  |
 | [In a Way Anyway](https://open.spotify.com/track/5VSywl4e3DG6JPpnpjTlji) | [Blews](https://open.spotify.com/artist/18HYO86jbN3uqsjDja6Cgx) | [In a Way Anyway](https://open.spotify.com/album/7jiJQXgJCBJSmuo4CEcEOu) | 3:11 | 2025-10-08 | 2025-11-28 |
 | [In the Evening](https://open.spotify.com/track/4EiKqVV6Ll2JIcB5PDwh4f) | [Jumping Warpigs](https://open.spotify.com/artist/2bVJ0nmmBgKlHSKrtDK11t) | [Blues](https://open.spotify.com/album/4m0VKD21IwFXkpOi8F9seF) | 3:22 | 2026-03-16 | 2026-04-21 |
 | [IN THE VERGE OF IT ALL](https://open.spotify.com/track/0eoUUP4H9Fpz6egFIx5Go2) | [Saint Capella](https://open.spotify.com/artist/19TrT7HHvfKG0DBhffPMbt) | [THE ABSENCE OF COLOR](https://open.spotify.com/album/5kyBd8JlQ6UGO4XxBSqY0M) | 2:57 | 2026-07-14 | 2026-08-01 |
@@ -702,6 +705,7 @@
 | [Ride of Your Life](https://open.spotify.com/track/3sB3liuVnmOzxlyCLBCbIG) | [Ugochill](https://open.spotify.com/artist/1kOGUspiJr2BQ7HMDQdTRw), [Juxta](https://open.spotify.com/artist/21iGpZuaMiJPrCNQcWPKKN), [The Turtle Project](https://open.spotify.com/artist/062cY7RGKXM9XJyWM1VCXa) | [Ride Of Your Life](https://open.spotify.com/album/3ZefyjSFIGGxfK2m83a1BS) | 6:36 | 2025-09-21 |  |
 | [Ride to the Horizon](https://open.spotify.com/track/1k1ZzEH09eWkWk0fvt0xk5) | [Tigerbread](https://open.spotify.com/artist/5oTbd0X9ObZ85Zs0cTApfW) | [10 Hours of Snooker](https://open.spotify.com/album/1qHCC6L8oLHDJH0AwuwYO3) | 4:00 | 2026-12-01 |  |
 | [Rise Above](https://open.spotify.com/track/309LwauvrDOeNJRMuE0Imu) | [Gut\-Scrapers](https://open.spotify.com/artist/1aelV1MURttvVkO7W4SSDa) | [Twelve Rays](https://open.spotify.com/album/7FSxxUop7f29sNP8qfCSzg) | 4:21 | 2026-01-19 | 2026-03-18 |
+| [Rise Up](https://open.spotify.com/track/1QHT7qRWUUvmlmTPdJt3nM) | [Afonso](https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3) | [Rise Up](https://open.spotify.com/album/3sLSAcYpcDJ9mafMoQzABN) | 4:21 | 2026-12-13 |  |
 | [Rive](https://open.spotify.com/track/45mcLKIeGqvQuRsFteRcvL) | [MARSUG](https://open.spotify.com/artist/43vnpFFDtHBUcWBGlJhvQh) | [Marsug](https://open.spotify.com/album/4pWXVHu9f7OhlP8vQ9X0cx) | 4:55 | 2026-11-23 | 2026-12-02 |
 | [River](https://open.spotify.com/track/0X4XWWpcEIMZImTqO6Qzwr) | [Modarn](https://open.spotify.com/artist/21dNZRQ8rilyedhVEXFjkU) | [Dive In](https://open.spotify.com/album/4KaFd9rQ7YC0PWpNS14w99) | 4:06 | 2026-01-22 | 2026-03-18 |
 | [River](https://open.spotify.com/track/1lrSxSQ1xJhtOjQJyhpKOb) | [The Blue Marmalades](https://open.spotify.com/artist/0Cch3HVBzCsI5YUGMcAva9) | [River](https://open.spotify.com/album/3t8Xr8iT7VMJ5iD4M1uk6m) | 7:15 | 2026-03-16 | 2026-04-21 |

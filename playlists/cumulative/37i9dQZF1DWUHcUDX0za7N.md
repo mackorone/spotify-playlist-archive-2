@@ -4,12 +4,12 @@
 
 > Hip hop and rap music from Nigeria\. Cover: Blaqbonez
 
-861 songs - 1 day 16 hr 8 min
+862 songs - 1 day 16 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
 | [\#toomuchswag](https://open.spotify.com/track/1STZzSByzeHohDFEQbe7Vn) | [Zen Univrse](https://open.spotify.com/artist/5CSSzEHLGMcRVwq340BpHl), [PsychoYP](https://open.spotify.com/artist/4Hyl7QROvzELSzMO7OXdjr) | [\#flowstate](https://open.spotify.com/album/6MWeAxK9tsH3ozNCcy1lfH) | 1:52 | 2026-07-31 | 2026-08-07 |
-| [.com](https://open.spotify.com/track/0fRIOr5E0aol2co2LQWuBf) | [Shallipopi](https://open.spotify.com/artist/4TKhxSkqClXrdtUWgKqHVU) | [WayWard](https://open.spotify.com/album/4Xqnwnf1KiSEot9peaO64C) | 3:37 | 2026-10-23 |  |
+| [.com](https://open.spotify.com/track/0fRIOr5E0aol2co2LQWuBf) | [Shallipopi](https://open.spotify.com/artist/4TKhxSkqClXrdtUWgKqHVU) | [WayWard](https://open.spotify.com/album/4Xqnwnf1KiSEot9peaO64C) | 3:37 | 2026-10-23 | 2026-12-13 |
 | [0pay](https://open.spotify.com/track/2VZDOoKIs7TWZB2dxSshrO) | [Minz](https://open.spotify.com/artist/2XNwtpu314ZSFziTt0ZqZT), [Blaqbonez](https://open.spotify.com/artist/12kjvw4e3gLp6qVHO65n7W) | [0pay](https://open.spotify.com/album/4IBb63cAgOlMPJ6Ga5umub) | 2:38 | 2026-10-02 | 2026-11-06 |
 | [1\-0](https://open.spotify.com/track/4ocFtpPTZvgVPmTcDsGeMv) | [Fimi](https://open.spotify.com/artist/4ZnAdq8niwc3MnthK4ujdr) | [Fimí With The Flow](https://open.spotify.com/album/2snOAiNcPBSYYMIikJ6bom) | 2:16 | 2025-11-14 | 2026-03-13 |
 | [10 MINUTES](https://open.spotify.com/track/3aQgH5q3nN7b2AXhaAoAL6) | [6uff](https://open.spotify.com/artist/5SKsdtrrheAS3h6qCYZYzG), [ODUMODUBLVCK](https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy) | [10 MINUTES](https://open.spotify.com/album/3WPXFHULLXBBbVBsgiIpOT) | 2:35 | 2026-03-06 |  |
@@ -490,6 +490,7 @@
 | [Mamba \(With Bella Shmurda & Seyi Vibez\)](https://open.spotify.com/track/2dyny0cqxTu0hEVLBUMyV2) | [larrylanes](https://open.spotify.com/artist/1YEisn8aVyjibFXhNpO7vI), [Bella Shmurda](https://open.spotify.com/artist/7kK5badbqOjd8WlT2XWMeM), [Seyi Vibez](https://open.spotify.com/artist/534w3xm1EQmh0SzbrV2Dgc) | [Mamba \(With Bella Shmurda & Seyi Vibez\)](https://open.spotify.com/album/2imNyNmpOrJktWi5eQNLY1) | 2:27 | 2024-02-09 | 2024-11-22 |
 | [Manhattan](https://open.spotify.com/track/19SKgtnmtd6VY8vilw2wIy) | [Teezee](https://open.spotify.com/artist/6qgNjbWXJ9mbqKwznBLj5B), [Cruel Santino](https://open.spotify.com/artist/15GgEOJiFyjQm4tZ4D7qih) | [Manhattan](https://open.spotify.com/album/1ofHkWWW4k9wj8PUCPnD3K) | 2:41 | 2022-12-08 | 2023-03-25 |
 | [Many People](https://open.spotify.com/track/33Bn3hhHkfVFKojsg41kb2) | [LADIPOE](https://open.spotify.com/artist/379IT6Szv0zgnw4xrdu4mu), [Ema Onigah](https://open.spotify.com/artist/3xl6xQ0sIWIWE6tiUW3hwD) | [Many People](https://open.spotify.com/album/70JkP23kQm8ufn4XS6Bv0q) | 2:55 | 2026-06-05 | 2026-08-08 |
+| [MANYA](https://open.spotify.com/track/2PqhvrDCrPuut8UtsL8Hhd) | [scottyolorin](https://open.spotify.com/artist/3CyKLwlqtYmQxNt4cWflKx), [WAVE$TAR](https://open.spotify.com/artist/35l6bXa97M4hhvQ3e058PZ), [DaveTheOracle](https://open.spotify.com/artist/5KbCVC6DvprtEp30AA093z) | [MANYA](https://open.spotify.com/album/7sCr2AzWcCbJXxGSRETCnv) | 2:55 | 2026-12-11 |  |
 | [MC OLUOMO](https://open.spotify.com/track/7d0wP4hqtVIQ23H5uEnqBm) | [ODUMODUBLVCK](https://open.spotify.com/artist/3LOm0AZjpwVQebvkyanjDy) | [MC OLUOMO](https://open.spotify.com/album/6SOHUdxwVth3saPV3VnnoE) | 1:47 | 2023-10-06 | 2023-10-14 |
 | [Me Gan Gan](https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ) | [EF Moon](https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9) | [Me Gan Gan](https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0) | 2:21 | 2026-11-27 |  |
 | [Metaverse](https://open.spotify.com/track/0WeU5EfNFu1wmlmCdMNDEJ) | [Olamide](https://open.spotify.com/artist/4ovtyvs7j1jSmwhkBGHqSr) | [Ikigai / 生き甲斐, Vol\. 1](https://open.spotify.com/album/4L4439Ev3pC3bRZdmKUCgI) | 2:59 | 2024-06-28 | 2026-01-15 |

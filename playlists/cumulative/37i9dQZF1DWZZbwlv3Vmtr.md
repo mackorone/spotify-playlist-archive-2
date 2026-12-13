@@ -4,7 +4,7 @@
 
 > Instrumental beats to lock\-in.
 
-1,246 songs - 1 day 23 hr 52 min
+1,247 songs - 1 day 23 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -304,6 +304,7 @@
 | [Everchanging](https://open.spotify.com/track/3F14pdQfwVstaL9VJoVZvf) | [LVTA](https://open.spotify.com/artist/3xoLUBE5kWiGDw1Dgp8Fcf) | [Everchanging](https://open.spotify.com/album/0OTs4X5EuQOo4F2yzJlF4C) | 2:23 | 2025-03-28 | 2025-07-01 |
 | [Everest](https://open.spotify.com/track/2X0lc7Ibt8RGzyCM9ptUwj) | [Luminatia](https://open.spotify.com/artist/6ckRDT7BQZBmCI9ciSQiYV) | [Everest](https://open.spotify.com/album/4AZ3iJjU0HRFSH2KEgK0Ww) | 2:18 | 2026-01-09 | 2026-05-16 |
 | [Evergreen](https://open.spotify.com/track/4AR0NNpMhvmnEixgTzpOv2) | [amies](https://open.spotify.com/artist/2zNmlxTlRfyMAAifd2f71Q), [Dosi](https://open.spotify.com/artist/5p2HHGakKOJCICf9fnfnQ9) | [Evergreen](https://open.spotify.com/album/2ZVFZhKSlTtDwg3nqexJ3M) | 2:59 | 2026-02-27 |  |
+| [everlasting](https://open.spotify.com/track/1bvHoYExMj8H5KHMjAnabg) | [nearly monday](https://open.spotify.com/artist/77lm1CStze3sAtsBUvW2Rm) | [everlasting](https://open.spotify.com/album/0CucNToaoptRTxUkp1cbvS) | 2:21 | 2026-12-04 |  |
 | [Everything I'm not](https://open.spotify.com/track/3VRUnokiLze9VzGfeQWt8i) | [lowerful](https://open.spotify.com/artist/5vud9meb096x8pcNKiGDAm) | [Everything I'm not](https://open.spotify.com/album/25MzO5IM7UJI0YLX1eNfbM) | 1:48 | 2022-04-15 | 2022-07-08 |
 | [Everything's Better With You](https://open.spotify.com/track/49mdBU2g01KDLPhsbadqgo) | [Sarah, the Illstrumentalist](https://open.spotify.com/artist/4D8x1OO5HeS7yQaSoSbAc6) | [Happy To See You](https://open.spotify.com/album/2RQywmTrDDg7Zf4FdOKNIr) | 2:06 | 2022-04-15 | 2022-07-08 |
 | [Everything's Ok](https://open.spotify.com/track/6joF5vzWbc6Uk4t8jCSG4p) | [baker dalton](https://open.spotify.com/artist/0LbEUtI30VRNEZMbbD2rFe), [lukayo](https://open.spotify.com/artist/3AhFxqxCwraIIUrUiVx4d1), [Sanu](https://open.spotify.com/artist/4a9bZ6Cp8BXlUxJ7YgX1fq) | [Everything's Ok](https://open.spotify.com/album/20C5Uyn4WpAkSCe6Hmyeox) | 1:54 | 2023-09-08 | 2023-10-06 |
@@ -717,7 +718,7 @@
 | [Oboe on Jupiter](https://open.spotify.com/track/23NfXr1s9xe0xzAquqGmq5) | [LILCHI](https://open.spotify.com/artist/55rKNBzTkThc5PPCc1kbRn) | [Oboe on Jupiter](https://open.spotify.com/album/6Z5TzNSKzXC8LC6tpnZ5fO) | 2:11 | 2023-01-13 | 2025-09-14 |
 | [Ocean Ride](https://open.spotify.com/track/2uGyOZUwNdpZChOWspCVYP) | [aunt](https://open.spotify.com/artist/1Qq3CjUcS69tT2vvp1ttpB) | [Ocean Ride](https://open.spotify.com/album/0wHm0QUEgZUUNYUF9ut2pq) | 2:09 | 2024-09-27 |  |
 | [Off the Grid](https://open.spotify.com/track/6bmBDrRgDi0MuDu3TCTq0d) | [Spitzgefühl](https://open.spotify.com/artist/1sxYUZPD5cbz9jqdNqR3lk) | [Off the Grid](https://open.spotify.com/album/2SIhBpm83H8nMC0ZMkBnGJ) | 2:14 | 2025-01-24 | 2025-04-30 |
-| [Off We Go](https://open.spotify.com/track/7eQLmNuILoeE8i9IOh75F6) | [Muroki](https://open.spotify.com/artist/1AeSPGqAkY1Me6ed49vb0n) | [Off We Go](https://open.spotify.com/album/4XJnTF0DlozKpzDsn5NMag) | 2:13 | 2026-11-12 |  |
+| [Off We Go](https://open.spotify.com/track/7eQLmNuILoeE8i9IOh75F6) | [Muroki](https://open.spotify.com/artist/1AeSPGqAkY1Me6ed49vb0n) | [Off We Go](https://open.spotify.com/album/4XJnTF0DlozKpzDsn5NMag) | 2:13 | 2026-11-12 | 2026-12-13 |
 | [Offline Together](https://open.spotify.com/track/1rnercSSLoBihVQuOM3igA) | [Unmade Bed](https://open.spotify.com/artist/5XYhH4Vnl4zce8VkvTqFCb) | [Offline Together](https://open.spotify.com/album/23oec75AYHRLxv6f4ITm6L) | 2:09 | 2026-07-17 |  |
 | [Okains Bay](https://open.spotify.com/track/7IdC8X9vBmMuwWmKKkawu7) | [Bird Svensøn](https://open.spotify.com/artist/6y2CjnelXUD9BqAMzLkgvC) | [Okains Bay](https://open.spotify.com/album/1XlYdgPcRKZCYgYJWkZ42z) | 2:22 | 2022-05-27 | 2022-07-22 |
 | [Okazaki](https://open.spotify.com/track/18oMqdCWXJArEw8xhShvKl) | [Koi Botaru](https://open.spotify.com/artist/4hWFDULtLWRacgMQYvOA5w) | [Okazaki](https://open.spotify.com/album/7HwHTrwLX8E8SGDL0dS25G) | 1:57 | 2022-12-09 | 2025-07-10 |

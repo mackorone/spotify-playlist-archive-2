@@ -1,6 +1,6 @@
 {
   "description": "Wyzwania, cele, zadania, spotkania, dedlajny\u2026 ale najpierw kawa.",
-  "num_followers": 113101,
+  "num_followers": 113095,
   "original_name": "... ale najpierw kawa",
   "owner": {
     "name": "Spotify",
@@ -319,6 +319,30 @@
       "duration_ms": 159685,
       "name": "Chwila zapomnienia",
       "url": "https://open.spotify.com/track/20CGzZk4p1bmcWF27GMa2A"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
+        "name": "Grand Theft Auto VI: Original Score",
+        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "The Weeknd",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "duration_ms": 299887,
+      "name": "My Only Vice (feat. The Weeknd)",
+      "url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -799,6 +823,22 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
+        "name": "CHODZI MI TYLKO O CIEBIE",
+        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
+      },
+      "artists": [
+        {
+          "name": "Sara James",
+          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
+        }
+      ],
+      "duration_ms": 192000,
+      "name": "CHODZI MI TYLKO O CIEBIE",
+      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
         "name": "Tu M\u00f3j Dom",
         "url": "https://open.spotify.com/album/6mUl6kLv57WEfwkmnIoFXB"
       },
@@ -819,22 +859,6 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "CHODZI MI TYLKO O CIEBIE",
-        "url": "https://open.spotify.com/album/2kS2LS2LwiWToXKmWl2TBp"
-      },
-      "artists": [
-        {
-          "name": "Sara James",
-          "url": "https://open.spotify.com/artist/6flsK6BZEkCqoz4t3M4oeV"
-        }
-      ],
-      "duration_ms": 192000,
-      "name": "CHODZI MI TYLKO O CIEBIE",
-      "url": "https://open.spotify.com/track/6f89ZxMH2GG7Z4vDPLWFUL"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
         "name": "Impuls",
         "url": "https://open.spotify.com/album/0372ps2gXsgCeJEtswrgNa"
       },
@@ -851,6 +875,22 @@
       "duration_ms": 146099,
       "name": "Nie zmieniaj mnie",
       "url": "https://open.spotify.com/track/0OLK4xCLW6LMOtf6Cy3IkG"
+    },
+    {
+      "added_at": "2026-12-11 16:56:07",
+      "album": {
+        "name": "Po/wieje",
+        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
+      },
+      "artists": [
+        {
+          "name": "maks.tachasiuk",
+          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
+        }
+      ],
+      "duration_ms": 206522,
+      "name": "N\u00f3w",
+      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
     },
     {
       "added_at": "2026-12-11 16:56:07",
@@ -903,22 +943,6 @@
     {
       "added_at": "2026-12-11 16:56:07",
       "album": {
-        "name": "Po/wieje",
-        "url": "https://open.spotify.com/album/2TmeIvpdRmnKVnX7YgWHIT"
-      },
-      "artists": [
-        {
-          "name": "maks.tachasiuk",
-          "url": "https://open.spotify.com/artist/14RpuKZYyyikmsRU3zPoWz"
-        }
-      ],
-      "duration_ms": 206522,
-      "name": "N\u00f3w",
-      "url": "https://open.spotify.com/track/1mVEhUXDZhsfxKNXFz1LdU"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
         "name": "Ojciec",
         "url": "https://open.spotify.com/album/6djqQIwf8OpYjzATZf7tCx"
       },
@@ -947,30 +971,6 @@
       "duration_ms": 211562,
       "name": "Light the Way",
       "url": "https://open.spotify.com/track/518z7AJPjm0oCI8vEN6S5j"
-    },
-    {
-      "added_at": "2026-12-11 16:56:07",
-      "album": {
-        "name": "Grand Theft Auto VI: Original Score",
-        "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
-      },
-      "artists": [
-        {
-          "name": "Justice",
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-        },
-        {
-          "name": "The Weeknd",
-          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
-        },
-        {
-          "name": "Grand Theft Auto VI",
-          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
-        }
-      ],
-      "duration_ms": 299887,
-      "name": "My Only Vice (feat. The Weeknd)",
-      "url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
     },
     {
       "added_at": "2026-12-11 16:56:07",

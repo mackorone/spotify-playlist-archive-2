@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 
 > Wekelijkse update! Cover: Bebe Rexha
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,299 likes - 99 songs - 5 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,287 likes - 99 songs - 5 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWrJKwf0q9nn.md) - [plain]
 | 93 | [Los Ricos](https://open.spotify.com/track/2qAMSt43iztxexQVyFCZjy) | [Bassjackers](https://open.spotify.com/artist/6xQvQwZQQuq9R3TdPNbcR8), [The Rocketman](https://open.spotify.com/artist/6ArtT03Hv9H55Y3EVa7d2V) | [Los Ricos](https://open.spotify.com/album/4CbtHrIokMmVisNUMijXG8) | 2:46 |
 | 94 | [I Want You](https://open.spotify.com/track/6lwrf1Mr0dR5jQfOBNWbLK) | [Yves V](https://open.spotify.com/artist/47BEc2RoW53owMyxacXWdV), [Jerry Davila](https://open.spotify.com/artist/3t76hexN6ZnQZWhvjhp1Jz) | [I Want You](https://open.spotify.com/album/4FcDdbXga9fmJlImchA7Nl) | 3:42 |
 | 95 | [Smoke & Lazers](https://open.spotify.com/track/01cObaMJGaLj0UMPfm9OgD) | [Lavern](https://open.spotify.com/artist/03y4yOxhLk6MDJ1bV424uO), [EV](https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX), [Izzy Bizu](https://open.spotify.com/artist/6b5YOgXIliAozdo49vUCJQ) | [Moments We Hold](https://open.spotify.com/album/03PxzKfIvQUibSXYyP7rWv) | 2:56 |
-| 96 | [Street Player \(ESSED Remix\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Remix\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |
+| 96 | [Street Player \(ESSED Club Edit\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Club Edit\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |
 | 97 | [Jealousy](https://open.spotify.com/track/1bB7AhwELoi0gQuWqc17Zw) | [Kapuzen](https://open.spotify.com/artist/33t6iueXWtstQC1Q0RdojN), [Nessø](https://open.spotify.com/artist/15zqFxyXkm096rs1qnVn7b) | [Jealousy](https://open.spotify.com/album/4JlL7CGvmc8hjSD5p54ohe) | 3:40 |
 | 98 | [Rinse & Repeat \(Again\)](https://open.spotify.com/track/1LIpl58FE75TGjyTz7AKTY) | [Kolter](https://open.spotify.com/artist/2Invsp3HSrAeJy4u7Retry), [Riton](https://open.spotify.com/artist/7i9j813KFoSBMldGqlh2Z1), [Kah\-Lo](https://open.spotify.com/artist/59iOp415oyqGlBHyAhu4z3) | [Rinse & Repeat \(Again\)](https://open.spotify.com/album/6Be8HD5xgudGGLvAdZsLfP) | 2:40 |
 | 99 | [Staring At The Sun](https://open.spotify.com/track/7J0kkgb99OIb3a7IJb6SDT) | [FISHER](https://open.spotify.com/artist/1VJ0briNOlXRtJUAzoUJdt), [LAUREL](https://open.spotify.com/artist/6y6iXD929Jqq0xc6lgwhl1) | [Staring At The Sun](https://open.spotify.com/album/4uUYfu9Qtnt5RiTZnPDceK) | 3:21 |

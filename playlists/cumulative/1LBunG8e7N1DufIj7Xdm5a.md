@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,564 songs - 12 day 23 hr 13 min
+5,567 songs - 12 day 23 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -226,6 +226,7 @@
 | [American Dream \(another\)](https://open.spotify.com/track/6E4Y2gBYEljl9VkCZQ1HZh) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [American Pop/Punk](https://open.spotify.com/album/6x7tjBoPAnHgElvrRRwd1g) | 2:50 | 2025-09-19 |  |
 | [American Dream \(one another\)](https://open.spotify.com/track/5HkE1Ms9dIi7SG9JeBIpHi) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [American Pop/Punk](https://open.spotify.com/album/6x7tjBoPAnHgElvrRRwd1g) | 2:16 | 2025-09-19 |  |
 | [American Dream \(one another\) \[another\]](https://open.spotify.com/track/6cAefOTQtqvqF68FGpKNb3) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [American Pop/Punk](https://open.spotify.com/album/6x7tjBoPAnHgElvrRRwd1g) | 4:00 | 2025-07-25 |  |
+| [American Pie](https://open.spotify.com/track/1fDsrQ23eTAVFElUMaf38X) | [Don McLean](https://open.spotify.com/artist/1gRNBaI4yn6wCCTvRhGWh8) | [American Pie](https://open.spotify.com/album/10jsW2NYd9blCrDITMh2zS) | 8:36 | 2026-12-13 |  |
 | [American Tapestry](https://open.spotify.com/track/4bBfvcJNDYLDmbCpMOuUji) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [UNBROKEN LEGACY](https://open.spotify.com/album/705K785hTBEwawYwJhKjUR) | 3:42 | 2026-08-20 |  |
 | [American Tapestry \(fomo mode\)](https://open.spotify.com/track/1ybSFepAUwSMDoiXggxOXI) | [The second coast](https://open.spotify.com/artist/7IeM0Uh8vOpOFvhp8StwWi) | [UNBROKEN LEGACY](https://open.spotify.com/album/705K785hTBEwawYwJhKjUR) | 3:37 | 2026-08-20 |  |
 | [Amigo](https://open.spotify.com/track/4CKIoO64EM5M37TkshbaQE) | [Roberto Carlos](https://open.spotify.com/artist/7fAKtXSdNInWAIf0jVUz65) | [Inolvidables](https://open.spotify.com/album/7D79IE8KdqXLvfyxi4IKIl) | 3:28 | 2026-11-03 |  |
@@ -2949,6 +2950,7 @@
 | [maniac of porno](https://open.spotify.com/track/4zijFCj2slo2zXk35WWrxL) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [At the down of the sleepindead](https://open.spotify.com/album/36dQNlJRtZQbZvBsaMxDmK) | 1:49 | 2026-02-01 |  |
 | [maniaco del porno \- 2023 Remastered Version](https://open.spotify.com/track/4uzrkcSpuWZChhn3wcaTjN) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [AT THE DAWN OF SLEEPING DEAD \(2023 Remastered Version\)](https://open.spotify.com/album/7M3kyhWMi2xEJRiS8ZehYB) | 1:49 | 2026-02-01 |  |
 | [Manic Pixie Dream Girl](https://open.spotify.com/track/5ADzfBmVwBYHcqfoTxj9D7) | [Double'D](https://open.spotify.com/artist/3E408YByYaGLDLkP5MMYYX) | [Alive](https://open.spotify.com/album/1I6yKEF5aHqj1YItc21dIh) | 2:12 | 2025-12-21 |  |
+| [mannequin](https://open.spotify.com/track/5PT7tc45CTglm2DhtasgQH) | [Air Vibration](https://open.spotify.com/artist/3ScG84iDoG9YBdTg4tFVDu) | [mannequin](https://open.spotify.com/album/3VpgJTsVqZPk60Gz3sX9Uq) | 4:00 | 2026-12-13 |  |
 | [mantrapunk](https://open.spotify.com/track/2kcyWySILPx3RcU8aCfnmu) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [Affetti d'aerofagismo](https://open.spotify.com/album/0hsJvao5WQIG3TzR5YnpRE) | 1:04 | 2026-02-01 |  |
 | [Mantrapunk](https://open.spotify.com/track/5KZLx7aqGxJnXhq5KMn5vg) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [Affetti d'aerofagismo](https://open.spotify.com/album/5WquDWAAfgcnVTRM5m1CUG) | 1:04 | 2026-02-01 |  |
 | [mantrapunkbangla](https://open.spotify.com/track/2yxZK0YQxC7HWV6M7TBRlW) | [AEROFAGIA](https://open.spotify.com/artist/6eVRVwalD8ZWo66MNxT1UA) | [Su\-PER\-GIu](https://open.spotify.com/album/4yPh7FzQJJ31adWMGLUZfZ) | 2:56 | 2026-02-01 |  |
@@ -5040,6 +5042,7 @@
 | [Two Souls](https://open.spotify.com/track/0y0ykZ1dkGc38jen90qV1j) | [Upwood Avenue](https://open.spotify.com/artist/6vxgfCzu5GGJWOfARnonrI) | [Two Souls](https://open.spotify.com/album/3j90ztJwBxuyHuXoibG5Pa) | 4:00 | 2025-12-02 |  |
 | [Tyla](https://open.spotify.com/track/71ntODiMqKLIyFFmw1Kj5M) | [Nettspend](https://open.spotify.com/artist/2jl4qd6UbzeCmImT4nWbtA) | [BAD ASS F\*CKING KID](https://open.spotify.com/album/2j74DNrJ8TgnMEukERqnnm) | 2:03 | 2025-07-28 |  |
 | [Tú de Qué Vas](https://open.spotify.com/track/66iygyOSvvoQQsKJ1vEXfT) | [Franco De Vita](https://open.spotify.com/artist/4NEYQeEYBUjfaXgDQGvFvu) | [Stop](https://open.spotify.com/album/4BI3oXrWF0YvtWpfYWUxeX) | 3:58 | 2026-11-03 |  |
+| [Tú y yo](https://open.spotify.com/track/5LoIUzDTza2P4pm1lQs81R) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Tú y yo](https://open.spotify.com/album/1psO1R6mhqs66BGqB8PPix) | 3:03 | 2026-12-13 |  |
 | [Tú y yo](https://open.spotify.com/track/7rwMgFR6vzFMKt2wVZhsp4) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Verso de amor](https://open.spotify.com/album/54Gb8eFYdCaoPW1trLPtqK) | 3:03 | 2026-10-18 |  |
 | [U Kept On Smiling \- Slowed & Reverb](https://open.spotify.com/track/7s6m8wWNZYCKYPHCiFis4D) | [Kagenori](https://open.spotify.com/artist/37zdjeZdKKIg9oqcttAkWG) | [U Kept On Smiling \(Slowed & Reverb\)](https://open.spotify.com/album/0ARcgfOkDIhzyr2uVkc0jM) | 3:33 | 2025-10-16 |  |
 | [U n m3](https://open.spotify.com/track/2Fg6HSgaYgdyZHTIBfFaqu) | [Masa Blake](https://open.spotify.com/artist/5hkDapkdjR2X9ZRzhwC3sD) | [U n m3](https://open.spotify.com/album/51xfbxniNL1lIHAIfIdg5N) | 2:16 | 2025-06-06 |  |

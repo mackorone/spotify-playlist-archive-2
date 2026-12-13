@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4173ENNA5eMzHrz9pipvxI.md) - [plain]
 
 > New and trending dance hits released by Spinnin' Records and its sublabels\. For more new Dance, click <a href="https://open.spotify.com/playlist/7FspvXYqFgcUdxn479q2pr?si=b45626bb4f804244">here</a>\. Cover: MORTEN
 
-[Spinnin’ Records](https://open.spotify.com/user/spinninrecordsofficial) - 117,377 likes - 338 songs - 16 hr 41 min
+[Spinnin’ Records](https://open.spotify.com/user/spinninrecordsofficial) - 117,371 likes - 338 songs - 16 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ pretty - [cumulative](/playlists/cumulative/4173ENNA5eMzHrz9pipvxI.md) - [plain]
 | 5 | [Motel Room \(feat\. jasper.wav\)](https://open.spotify.com/track/287r7qvwyB3A59EoCTPJoW) | [JUNO \(DE\)](https://open.spotify.com/artist/6H0Lbuc95DxzpDkKdwnYQ3), [jasper.wav](https://open.spotify.com/artist/69H3w1KragVQijsuYudCor) | [Motel Room \(feat\. jasper.wav\)](https://open.spotify.com/album/0bcaYYW8ggq54w4aHhn8sq) | 3:19 |
 | 6 | [Freaky](https://open.spotify.com/track/4UsAKoXtZA0T5UkzdhYI1k) | [Bauti Tesei](https://open.spotify.com/artist/17YsLIhtMx8p4QaDAqpPh6) | [Freaky](https://open.spotify.com/album/5mrdfGhSCI5Lj3NRmn8L5V) | 3:09 |
 | 7 | [Smoke & Lazers](https://open.spotify.com/track/0FRhp8czW9og1Y4hs2AMkx) | [Lavern](https://open.spotify.com/artist/03y4yOxhLk6MDJ1bV424uO), [EV](https://open.spotify.com/artist/1qOueWotu6CIb1GMoib2GX), [Izzy Bizu](https://open.spotify.com/artist/6b5YOgXIliAozdo49vUCJQ) | [Smoke & Lazers](https://open.spotify.com/album/1seWQNnFkSX95r8yHtnOdb) | 2:56 |
-| 8 | [Street Player \(ESSED Remix\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Remix\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |
+| 8 | [Street Player \(ESSED Club Edit\)](https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq) | [Chicago](https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0), [ESSED](https://open.spotify.com/artist/2OIFoELOhUQ0FJF4H2Qrlo) | [Street Player \(ESSED Club Edit\)](https://open.spotify.com/album/37CzrYJyaaz8fX7na5kyVo) | 2:44 |
 | 9 | [LET ME BE \(Chrissyjeey Remix\)](https://open.spotify.com/track/2Pao2iHUTnrd4F2JFyuLVm) | [The Second Voice](https://open.spotify.com/artist/62DJxMVn5UY5avf5dOvg30), [Chrissyjeey](https://open.spotify.com/artist/4t1OwXCd8p5VD9DEqsbOjJ) | [LET ME BE \(Chrissyjeey Remix\)](https://open.spotify.com/album/1GBijF0ZhZ9pkjQCwrSlZx) | 3:10 |
 | 10 | [We Used To Dance Here](https://open.spotify.com/track/6vbgxOSyw64p5VzkQOHT8g) | [Sigala](https://open.spotify.com/artist/1IueXOQyABrMOprrzwQJWN) | [We Used To Dance Here](https://open.spotify.com/album/3DsmScR385rdRLYzrwt1RW) | 2:51 |
 | 11 | [Time After Time](https://open.spotify.com/track/4ldTexWwh69o6yrBaho5e2) | [Cyndi Lauper](https://open.spotify.com/artist/2BTZIqw0ntH9MvilQ3ewNY), [CYRIL](https://open.spotify.com/artist/11kt6ggsdxvI8MhyeSMKom), [Tones And I](https://open.spotify.com/artist/2NjfBq1NflQcKSeiDooVjY) | [Time After Time](https://open.spotify.com/album/2d0ZL2C2YAUWejedK1dgBU) | 2:40 |

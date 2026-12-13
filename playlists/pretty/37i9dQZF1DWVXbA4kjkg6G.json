@@ -1,6 +1,6 @@
 {
   "description": "Atmospheric textures & downtempo beats. Cover: Beth Gibbons of Portishead ",
-  "num_followers": 658418,
+  "num_followers": 658540,
   "original_name": "Trip Hop",
   "owner": {
     "name": "Spotify",
@@ -471,6 +471,22 @@
     {
       "added_at": "2026-09-15 22:18:22",
       "album": {
+        "name": "Opera",
+        "url": "https://open.spotify.com/album/6TEEsZodjlgareaeIgBHQC"
+      },
+      "artists": [
+        {
+          "name": "Tosca",
+          "url": "https://open.spotify.com/artist/0TYvluyvV1Es8lTHiBfnAn"
+        }
+      ],
+      "duration_ms": 302133,
+      "name": "Chocolate Elvis",
+      "url": "https://open.spotify.com/track/2j8H3gIfjeBhB4pfudCBZX"
+    },
+    {
+      "added_at": "2026-09-15 22:18:22",
+      "album": {
         "name": "Clear",
         "url": "https://open.spotify.com/album/43znyD1XdGyB02qwhUpfEV"
       },
@@ -491,22 +507,6 @@
       "duration_ms": 351693,
       "name": "Empire",
       "url": "https://open.spotify.com/track/7rU9Lk1rF17EeQnr4clnm6"
-    },
-    {
-      "added_at": "2026-09-15 22:18:22",
-      "album": {
-        "name": "Opera",
-        "url": "https://open.spotify.com/album/6TEEsZodjlgareaeIgBHQC"
-      },
-      "artists": [
-        {
-          "name": "Tosca",
-          "url": "https://open.spotify.com/artist/0TYvluyvV1Es8lTHiBfnAn"
-        }
-      ],
-      "duration_ms": 302133,
-      "name": "Chocolate Elvis",
-      "url": "https://open.spotify.com/track/2j8H3gIfjeBhB4pfudCBZX"
     },
     {
       "added_at": "2026-09-15 22:18:22",
@@ -791,22 +791,6 @@
     {
       "added_at": "2026-09-15 22:18:22",
       "album": {
-        "name": "Deadringer: Deluxe",
-        "url": "https://open.spotify.com/album/7DmNwRBDJRUEFUlk3oa2Aj"
-      },
-      "artists": [
-        {
-          "name": "RJD2",
-          "url": "https://open.spotify.com/artist/1O3ZOjqFLEnbpZexcRjocn"
-        }
-      ],
-      "duration_ms": 266200,
-      "name": "Smoke & Mirrors",
-      "url": "https://open.spotify.com/track/2C1nOw1nRxJaBWb9I1x05A"
-    },
-    {
-      "added_at": "2026-09-15 22:18:22",
-      "album": {
         "name": "Preemptive Strike",
         "url": "https://open.spotify.com/album/0tE70YWZ0bNSEgOYl945l9"
       },
@@ -871,6 +855,22 @@
     {
       "added_at": "2026-09-15 22:18:22",
       "album": {
+        "name": "Deadringer: Deluxe",
+        "url": "https://open.spotify.com/album/7DmNwRBDJRUEFUlk3oa2Aj"
+      },
+      "artists": [
+        {
+          "name": "RJD2",
+          "url": "https://open.spotify.com/artist/1O3ZOjqFLEnbpZexcRjocn"
+        }
+      ],
+      "duration_ms": 266200,
+      "name": "Smoke & Mirrors",
+      "url": "https://open.spotify.com/track/2C1nOw1nRxJaBWb9I1x05A"
+    },
+    {
+      "added_at": "2026-09-15 22:18:22",
+      "album": {
         "name": "Ninja Cuts - Funkjazztical Tricknology",
         "url": "https://open.spotify.com/album/53H309agelso6rosSg8eKr"
       },
@@ -903,22 +903,6 @@
     {
       "added_at": "2026-09-15 22:18:22",
       "album": {
-        "name": "Spill",
-        "url": "https://open.spotify.com/album/49gzntLtRO6MdCYh6YfOfD"
-      },
-      "artists": [
-        {
-          "name": "Depth Charge",
-          "url": "https://open.spotify.com/artist/7wFngDXS0agMESGg1qYM4u"
-        }
-      ],
-      "duration_ms": 266693,
-      "name": "Legend of the Golden Snake - Single Version",
-      "url": "https://open.spotify.com/track/1LYMWLIvXHWehNAUUC32rO"
-    },
-    {
-      "added_at": "2026-09-15 22:18:22",
-      "album": {
         "name": "Version Galore",
         "url": "https://open.spotify.com/album/5533aOxWjQFalXG82VW6ni"
       },
@@ -931,6 +915,22 @@
       "duration_ms": 383493,
       "name": "Radio Babylon",
       "url": "https://open.spotify.com/track/3TheBeg92QzEpR5kdVqpDa"
+    },
+    {
+      "added_at": "2026-09-15 22:18:22",
+      "album": {
+        "name": "Spill",
+        "url": "https://open.spotify.com/album/49gzntLtRO6MdCYh6YfOfD"
+      },
+      "artists": [
+        {
+          "name": "Depth Charge",
+          "url": "https://open.spotify.com/artist/7wFngDXS0agMESGg1qYM4u"
+        }
+      ],
+      "duration_ms": 266693,
+      "name": "Legend of the Golden Snake - Single Version",
+      "url": "https://open.spotify.com/track/1LYMWLIvXHWehNAUUC32rO"
     },
     {
       "added_at": "2026-09-15 22:18:22",

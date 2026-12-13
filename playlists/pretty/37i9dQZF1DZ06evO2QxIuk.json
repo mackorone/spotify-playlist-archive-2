@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 376830,
+  "num_followers": 376824,
   "original_name": "This Is Earth, Wind & Fire",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAAC1hcuRUORljoChSzdpXMia",
+  "snapshot_id": "axs9AAAAAABZQi/XdLZMi7GE2YjZdGj5",
   "tracks": [
     {
       "added_at": null,
@@ -272,9 +272,9 @@
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
         }
       ],
-      "duration_ms": 206390,
-      "name": "Gratitude",
-      "url": "https://open.spotify.com/track/3u6RUwssIdqbeXSjU8bX8F"
+      "duration_ms": 249983,
+      "name": "Can't Hide Love",
+      "url": "https://open.spotify.com/track/6hsQO3hz648zS7t2QyUpfz"
     },
     {
       "added_at": null,
@@ -336,9 +336,9 @@
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
         }
       ],
-      "duration_ms": 249983,
-      "name": "Can't Hide Love",
-      "url": "https://open.spotify.com/track/6hsQO3hz648zS7t2QyUpfz"
+      "duration_ms": 206390,
+      "name": "Gratitude",
+      "url": "https://open.spotify.com/track/3u6RUwssIdqbeXSjU8bX8F"
     },
     {
       "added_at": null,
@@ -707,22 +707,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Open Our Eyes",
-        "url": "https://open.spotify.com/album/5wELXR9l9i0ffOylTmpHV0"
-      },
-      "artists": [
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        }
-      ],
-      "duration_ms": 183030,
-      "name": "Mighty Mighty",
-      "url": "https://open.spotify.com/track/3HFGDi2zGIgdXTocV5k2cs"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Illumination",
         "url": "https://open.spotify.com/album/05dTNXB4JyV4I0h6ShWyFY"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 276600,
       "name": "The Way You Move (feat. Kenny G)",
       "url": "https://open.spotify.com/track/39h3z023DlqOR9dFUqkVik"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Open Our Eyes",
+        "url": "https://open.spotify.com/album/5wELXR9l9i0ffOylTmpHV0"
+      },
+      "artists": [
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 183030,
+      "name": "Mighty Mighty",
+      "url": "https://open.spotify.com/track/3HFGDi2zGIgdXTocV5k2cs"
     },
     {
       "added_at": null,

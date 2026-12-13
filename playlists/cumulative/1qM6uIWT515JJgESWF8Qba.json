@@ -1961,6 +1961,24 @@
     },
     {
       "album": {
+        "name": "Fallen Angel",
+        "url": "https://open.spotify.com/album/0oA9k5Fsr3xsqCx3RPArvO"
+      },
+      "artists": [
+        {
+          "name": "ARMAGELION",
+          "url": "https://open.spotify.com/artist/4SbqNuXLiu8IFt1RdIDtia"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213319,
+      "name": "Fallen Angel",
+      "url": "https://open.spotify.com/track/1JciOh1P3qM72p1iIwysyW"
+    },
+    {
+      "album": {
         "name": "Falling",
         "url": "https://open.spotify.com/album/7hRFFZjliY9n18r3d9XCCT"
       },

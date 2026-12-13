@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 
 > The best new songs of the month, handpicked by Spotify editors\. Cover: Julien Baker
 
-[Spotify](https://open.spotify.com/user/spotify) - 125,778 likes - 51 songs - 2 hr 55 min
+[Spotify](https://open.spotify.com/user/spotify) - 125,780 likes - 51 songs - 2 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -51,13 +51,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXahWDu9o481i.md) - [plain]
 | 41 | [Circles](https://open.spotify.com/track/2OReovfjKHti68EZWPX9uf) | [sunandmoon](https://open.spotify.com/artist/3ikGms7GwFvw8noOZqgo0e), [Ogi](https://open.spotify.com/artist/60nDKjd690Luygtd3Fm0Cu), [Anoop](https://open.spotify.com/artist/3996HCdpgDyZ3UewAm5IZy) | [Circles](https://open.spotify.com/album/0cYnmsIOUzTu8ooIHdjQwg) | 3:40 |
 | 42 | [Grace](https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge) | [Ranger Trucco](https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3) | [Grace EP](https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T) | 3:17 |
 | 43 | [\(I Can't Get Out Of\) My Own Way](https://open.spotify.com/track/5mx3Sm7ercSZASQBShNrpN) | [Touché Amoré](https://open.spotify.com/artist/16QCJENzcdhwka9bTKYMVB) | [\(I Can't Get Out Of\) My Own Way](https://open.spotify.com/album/3kjhTh83RH01cJbkbUtT8s) | 2:32 |
-| 44 | [PLAY ME](https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF) | [Evar](https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la), [EQ](https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD) | [iD](https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83) | 2:05 |
+| 44 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
 | 45 | [Believing](https://open.spotify.com/track/6blBGEgOegGgvJh2UFg8uz) | [Emma Ogier](https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm) | [Fly 1111](https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM) | 4:00 |
-| 46 | [i havent heard from u in days](https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy) | [ktmelodies](https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd) | [afraid to feel](https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC) | 2:11 |
+| 46 | [PLAY ME](https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF) | [Evar](https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la), [EQ](https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD) | [iD](https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83) | 2:05 |
 | 47 | [I Am God](https://open.spotify.com/track/1I0bdA0ZAyDYDriO2aLZ34) | [Petra](https://open.spotify.com/artist/2TY5w00pKl0LDL4VGdzaHd) | [I Am God](https://open.spotify.com/album/7qUhXBrMILFJCFziNaJPOP) | 3:03 |
 | 48 | [Field](https://open.spotify.com/track/36rg3upLwFHm5O1HXjUkft) | [Declan Sheehy\-Moss](https://open.spotify.com/artist/04QfqofCW6wHLlZpSFweCg) | [Preternatural](https://open.spotify.com/album/6EOoF1UopaOG0fNO2ti85i) | 2:18 |
 | 49 | [things I really meant \(feat\. Anatole Muster\) \- Live](https://open.spotify.com/track/40XI18lqQpORTBjbzptP9S) | [SISTRA](https://open.spotify.com/artist/0Y1A0tTg1P1q6FKqhM7grU), [Anatole Muster](https://open.spotify.com/artist/3wfxadqnYdgo7M31acbDVK) | [things I really meant \(feat\. Anatole Muster\) \[Live\]](https://open.spotify.com/album/2L4Qvp58TqBNKesW4qQEqH) | 4:02 |
 | 50 | [One Thing \(Promise Me\)](https://open.spotify.com/track/31ZkPP2g1v2ZxIRFh0jbYx) | [Simone Ayers](https://open.spotify.com/artist/5jAWj0flMZexzp2nTuZchV) | [However Perceived](https://open.spotify.com/album/4JCI5siJmDrb8yXrhddjMg) | 2:38 |
 | 51 | [The Wheel](https://open.spotify.com/track/6aBeFc8vZxFDd1ZCPyfIX6) | [Lizzy McAlpine](https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS), [The Hunger Games](https://open.spotify.com/artist/6UdECsev3yuXe2rfLrdDiF) | [The Hunger Games: Sunrise on the Reaping \- The Album](https://open.spotify.com/album/1XVsmx5SwHTXEowtD5T22L) | 3:07 |
 
-Snapshot ID: `AAAAANGcOUuTFompFG+RUIB/bPq6Wg63`
+Snapshot ID: `AAAAAABHXzl2u2jiiYwJigZK/bYe8okB`

@@ -1271,6 +1271,32 @@
     },
     {
       "album": {
+        "name": "Father's House",
+        "url": "https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX"
+      },
+      "artists": [
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "LE:GEND",
+          "url": "https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2"
+        },
+        {
+          "name": "Sunkey Daniel",
+          "url": "https://open.spotify.com/artist/7IdxAtzHsVz6Huvtylg2uB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211760,
+      "name": "Moli",
+      "url": "https://open.spotify.com/track/3W685fAux52ys6yYukSQy9"
+    },
+    {
+      "album": {
         "name": "My Matter",
         "url": "https://open.spotify.com/album/3yADLSdEDyjsn8ncyIJnaF"
       },
@@ -1520,7 +1546,7 @@
       ],
       "date_added": "2025-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 186376,
       "name": "Overflow",
       "url": "https://open.spotify.com/track/1GDVKDqFSnYqhIawp9cUWF"
@@ -2088,10 +2114,32 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 215383,
       "name": "What I Believe",
       "url": "https://open.spotify.com/track/6fF6qFW587pXNS0YH0DlB0"
+    },
+    {
+      "album": {
+        "name": "What I Believe",
+        "url": "https://open.spotify.com/album/6o3wGjWoeDHCM2DGMZzdXF"
+      },
+      "artists": [
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "Seph Schlueter",
+          "url": "https://open.spotify.com/artist/3rdJD72bitczKtW5yNgAA4"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 215383,
+      "name": "What I Believe",
+      "url": "https://open.spotify.com/track/7IA4oQbGCHypq5pBazlxzD"
     },
     {
       "album": {

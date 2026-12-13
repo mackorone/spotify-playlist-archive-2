@@ -1123,6 +1123,24 @@
     },
     {
       "album": {
+        "name": "QU\u00c9DATE",
+        "url": "https://open.spotify.com/album/5kfTdFpjLVN6kcowCa8PRX"
+      },
+      "artists": [
+        {
+          "name": "Vanessa Zamora",
+          "url": "https://open.spotify.com/artist/3IZxs4ZukiitIk8vkAPAxC"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159765,
+      "name": "QU\u00c9DATE",
+      "url": "https://open.spotify.com/track/1qIhwnoElrp7h9c6NEJmbX"
+    },
+    {
+      "album": {
         "name": "ENVOLTORIO",
         "url": "https://open.spotify.com/album/0PawHcpENJnqCXwKranhS3"
       },

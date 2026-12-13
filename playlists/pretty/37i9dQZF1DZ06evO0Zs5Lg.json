@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 33061,
+  "num_followers": 33112,
   "original_name": "This Is Prof",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAABzjKFcjhgvuQ6lGxrLL3/w",
+  "snapshot_id": "axs9AAAAAACMS2GMrBrnUgKcsPx0QV9S",
   "tracks": [
     {
       "added_at": null,
@@ -332,13 +332,13 @@
           "url": "https://open.spotify.com/artist/1LyTmnoxLipUwTEHWSRziG"
         },
         {
-          "name": "Cozz",
-          "url": "https://open.spotify.com/artist/5oFkj1qSlyBUmV5d6Edgtq"
+          "name": "Kevin Gates",
+          "url": "https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe"
         }
       ],
-      "duration_ms": 206720,
-      "name": "Soupy (with Cozz)",
-      "url": "https://open.spotify.com/track/1nmZkBjLJr1fK3CiNjkNUS"
+      "duration_ms": 215800,
+      "name": "Devils Gate (with Kevin Gates)",
+      "url": "https://open.spotify.com/track/334BlFXoVUhroNjxfzATJp"
     },
     {
       "added_at": null,
@@ -408,13 +408,13 @@
           "url": "https://open.spotify.com/artist/1LyTmnoxLipUwTEHWSRziG"
         },
         {
-          "name": "Kevin Gates",
-          "url": "https://open.spotify.com/artist/1gPhS1zisyXr5dHTYZyiMe"
+          "name": "Cozz",
+          "url": "https://open.spotify.com/artist/5oFkj1qSlyBUmV5d6Edgtq"
         }
       ],
-      "duration_ms": 215800,
-      "name": "Devils Gate (with Kevin Gates)",
-      "url": "https://open.spotify.com/track/334BlFXoVUhroNjxfzATJp"
+      "duration_ms": 206720,
+      "name": "Soupy (with Cozz)",
+      "url": "https://open.spotify.com/track/1nmZkBjLJr1fK3CiNjkNUS"
     },
     {
       "added_at": null,

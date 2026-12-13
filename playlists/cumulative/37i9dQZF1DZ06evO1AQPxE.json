@@ -1149,6 +1149,28 @@
     },
     {
       "album": {
+        "name": "Motion (with Jack Harlow)",
+        "url": "https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj"
+      },
+      "artists": [
+        {
+          "name": "BNYX\u00ae",
+          "url": "https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG"
+        },
+        {
+          "name": "Jack Harlow",
+          "url": "https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124574,
+      "name": "Motion (with Jack Harlow)",
+      "url": "https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6"
+    },
+    {
+      "album": {
         "name": "Monica",
         "url": "https://open.spotify.com/album/4TcxLc5EAuqIgYxXMD3ZES"
       },

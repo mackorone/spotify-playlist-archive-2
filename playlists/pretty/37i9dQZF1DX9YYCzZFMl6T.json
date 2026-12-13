@@ -1,12 +1,12 @@
 {
   "description": "Homespun holiday cheer from your favorite roots artists",
-  "num_followers": 13374,
+  "num_followers": 13575,
   "original_name": "Americana Christmas",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAD0ggh6xOLvBWPCoGp5tlIHE1cFP",
+  "snapshot_id": "AAAAAC3xwPXREM8oxzJ15bTri3lEOyLz",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:35",
@@ -411,6 +411,22 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
+        "name": "Live From BBC Radio 2",
+        "url": "https://open.spotify.com/album/70nPdV7ZMFzddatb5WjgrE"
+      },
+      "artists": [
+        {
+          "name": "First Aid Kit",
+          "url": "https://open.spotify.com/artist/21egYD1eInY6bGFcniCRT1"
+        }
+      ],
+      "duration_ms": 131746,
+      "name": "Have Yourself A Merry Little Christmas - Live From BBC Radio 2",
+      "url": "https://open.spotify.com/track/1upIC70GIjvJJ4iJ5i85Ny"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
         "name": "When It Snows In Texas",
         "url": "https://open.spotify.com/album/7A9urqXlw6unu8iR8aYaEe"
       },
@@ -427,22 +443,6 @@
       "duration_ms": 166500,
       "name": "When It Snows In Texas",
       "url": "https://open.spotify.com/track/5By307vqu6ZwxuLlkHpDRx"
-    },
-    {
-      "added_at": "2026-12-04 00:00:35",
-      "album": {
-        "name": "Live From BBC Radio 2",
-        "url": "https://open.spotify.com/album/70nPdV7ZMFzddatb5WjgrE"
-      },
-      "artists": [
-        {
-          "name": "First Aid Kit",
-          "url": "https://open.spotify.com/artist/21egYD1eInY6bGFcniCRT1"
-        }
-      ],
-      "duration_ms": 131746,
-      "name": "Have Yourself A Merry Little Christmas - Live From BBC Radio 2",
-      "url": "https://open.spotify.com/track/1upIC70GIjvJJ4iJ5i85Ny"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -539,22 +539,6 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "Sing: Christmas Songs",
-        "url": "https://open.spotify.com/album/4pkZIHysqjrPBgCJw48SnW"
-      },
-      "artists": [
-        {
-          "name": "Ellie Holcomb",
-          "url": "https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs"
-        }
-      ],
-      "duration_ms": 179653,
-      "name": "O Come, All Ye Faithful",
-      "url": "https://open.spotify.com/track/5cmP2p1HMmsNGLrKlppkDN"
-    },
-    {
-      "added_at": "2026-12-04 00:00:35",
-      "album": {
         "name": "Let It Snow",
         "url": "https://open.spotify.com/album/16PQQS9rAY1FUUOb7CMMGh"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 252388,
       "name": "Merry Christmas Mary Jane",
       "url": "https://open.spotify.com/track/7DsdX05nPIdeUKK3xMnjFS"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Sing: Christmas Songs",
+        "url": "https://open.spotify.com/album/4pkZIHysqjrPBgCJw48SnW"
+      },
+      "artists": [
+        {
+          "name": "Ellie Holcomb",
+          "url": "https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs"
+        }
+      ],
+      "duration_ms": 179653,
+      "name": "O Come, All Ye Faithful",
+      "url": "https://open.spotify.com/track/5cmP2p1HMmsNGLrKlppkDN"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -911,18 +911,18 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "I'll Be Home For Christmas",
-        "url": "https://open.spotify.com/album/55QFgvx4XeO2IHViGcHRZJ"
+        "name": "OCMS XMAS",
+        "url": "https://open.spotify.com/album/1r4kv5VvrBD8gN0C27vzKH"
       },
       "artists": [
         {
-          "name": "Jamestown Revival",
-          "url": "https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it"
+          "name": "Old Crow Medicine Show",
+          "url": "https://open.spotify.com/artist/4DBi4EYXgiqbkxvWUXUzMi"
         }
       ],
-      "duration_ms": 176095,
-      "name": "I'll Be Home For Christmas",
-      "url": "https://open.spotify.com/track/5JbMcvqOl1BqgtnV58Hczx"
+      "duration_ms": 237480,
+      "name": "Happy Xmas (War Is Over)",
+      "url": "https://open.spotify.com/track/5Sl5pUXUNF3KqM8a3MG7ZO"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -943,6 +943,22 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
+        "name": "I'll Be Home For Christmas",
+        "url": "https://open.spotify.com/album/55QFgvx4XeO2IHViGcHRZJ"
+      },
+      "artists": [
+        {
+          "name": "Jamestown Revival",
+          "url": "https://open.spotify.com/artist/4w1ZBtHF0HxrGqQdB7i1it"
+        }
+      ],
+      "duration_ms": 176095,
+      "name": "I'll Be Home For Christmas",
+      "url": "https://open.spotify.com/track/5JbMcvqOl1BqgtnV58Hczx"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
         "name": "A Clay Street Country Christmas",
         "url": "https://open.spotify.com/album/6pejhIzadTgu2BFkF7ncza"
       },
@@ -955,22 +971,6 @@
       "duration_ms": 208346,
       "name": "Season's Greetings",
       "url": "https://open.spotify.com/track/0YbfOogem8kINOj0z0S3pW"
-    },
-    {
-      "added_at": "2026-12-04 00:00:35",
-      "album": {
-        "name": "OCMS XMAS",
-        "url": "https://open.spotify.com/album/1r4kv5VvrBD8gN0C27vzKH"
-      },
-      "artists": [
-        {
-          "name": "Old Crow Medicine Show",
-          "url": "https://open.spotify.com/artist/4DBi4EYXgiqbkxvWUXUzMi"
-        }
-      ],
-      "duration_ms": 237480,
-      "name": "Happy Xmas (War Is Over)",
-      "url": "https://open.spotify.com/track/5Sl5pUXUNF3KqM8a3MG7ZO"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -1059,18 +1059,22 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "Faith",
-        "url": "https://open.spotify.com/album/35LT9bH2hWCKLtlh335yJd"
+        "name": "The Sweetest Season",
+        "url": "https://open.spotify.com/album/21Pf0DS5gAEkosJmfB3kmj"
       },
       "artists": [
         {
-          "name": "Lawrence Rothman",
-          "url": "https://open.spotify.com/artist/2Jn2Lx4gkmqFZN1t90Vp5N"
+          "name": "Nicole Atkins",
+          "url": "https://open.spotify.com/artist/4ab2tQaaTr2TnairelOwvO"
+        },
+        {
+          "name": "Teddy Morgan",
+          "url": "https://open.spotify.com/artist/2JZSVgCSD6OJrfey6lggwU"
         }
       ],
-      "duration_ms": 194826,
-      "name": "Faith",
-      "url": "https://open.spotify.com/track/4SnV6yCFMDedAt4kfjge4F"
+      "duration_ms": 168565,
+      "name": "The Sweetest Season",
+      "url": "https://open.spotify.com/track/1PdXxmrUn3iOl399I12cku"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -1091,22 +1095,38 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "The Sweetest Season",
-        "url": "https://open.spotify.com/album/21Pf0DS5gAEkosJmfB3kmj"
+        "name": "Faith",
+        "url": "https://open.spotify.com/album/35LT9bH2hWCKLtlh335yJd"
       },
       "artists": [
         {
-          "name": "Nicole Atkins",
-          "url": "https://open.spotify.com/artist/4ab2tQaaTr2TnairelOwvO"
-        },
-        {
-          "name": "Teddy Morgan",
-          "url": "https://open.spotify.com/artist/2JZSVgCSD6OJrfey6lggwU"
+          "name": "Lawrence Rothman",
+          "url": "https://open.spotify.com/artist/2Jn2Lx4gkmqFZN1t90Vp5N"
         }
       ],
-      "duration_ms": 168565,
-      "name": "The Sweetest Season",
-      "url": "https://open.spotify.com/track/1PdXxmrUn3iOl399I12cku"
+      "duration_ms": 194826,
+      "name": "Faith",
+      "url": "https://open.spotify.com/track/4SnV6yCFMDedAt4kfjge4F"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "The Christmas Song",
+        "url": "https://open.spotify.com/album/0hs1LUkCfcNvSMNmTEAgxw"
+      },
+      "artists": [
+        {
+          "name": "Drew Holcomb & The Neighbors",
+          "url": "https://open.spotify.com/artist/4RwbDag6jWIYJnEGH6Wte9"
+        },
+        {
+          "name": "Ellie Holcomb",
+          "url": "https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs"
+        }
+      ],
+      "duration_ms": 231928,
+      "name": "The Christmas Song",
+      "url": "https://open.spotify.com/track/3g0qK0NS7owXH1rKDbhRl4"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -1175,26 +1195,6 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "The Christmas Song",
-        "url": "https://open.spotify.com/album/0hs1LUkCfcNvSMNmTEAgxw"
-      },
-      "artists": [
-        {
-          "name": "Drew Holcomb & The Neighbors",
-          "url": "https://open.spotify.com/artist/4RwbDag6jWIYJnEGH6Wte9"
-        },
-        {
-          "name": "Ellie Holcomb",
-          "url": "https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs"
-        }
-      ],
-      "duration_ms": 231928,
-      "name": "The Christmas Song",
-      "url": "https://open.spotify.com/track/3g0qK0NS7owXH1rKDbhRl4"
-    },
-    {
-      "added_at": "2026-12-04 00:00:35",
-      "album": {
         "name": "Merry Christmas Wherever You Are",
         "url": "https://open.spotify.com/album/1VpsEKroDanRq84EDMU5G0"
       },
@@ -1223,6 +1223,26 @@
       "duration_ms": 218386,
       "name": "Winter Wonderland",
       "url": "https://open.spotify.com/track/39KIuW3VSBGZMo4aiKOzMr"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Let It Snow",
+        "url": "https://open.spotify.com/album/60NznFZohLrW76T5kTA2Vo"
+      },
+      "artists": [
+        {
+          "name": "Drew Holcomb & The Neighbors",
+          "url": "https://open.spotify.com/artist/4RwbDag6jWIYJnEGH6Wte9"
+        },
+        {
+          "name": "Ellie Holcomb",
+          "url": "https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs"
+        }
+      ],
+      "duration_ms": 182333,
+      "name": "Let It Snow",
+      "url": "https://open.spotify.com/track/5iMEKzBrHDiNQ35Sq9bEsM"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -1263,26 +1283,6 @@
       "duration_ms": 278409,
       "name": "Don't Go Leaving Me (It's Christmas Eve)",
       "url": "https://open.spotify.com/track/6mWR4jxmxFMTOxxN38mSnN"
-    },
-    {
-      "added_at": "2026-12-04 00:00:35",
-      "album": {
-        "name": "Let It Snow",
-        "url": "https://open.spotify.com/album/60NznFZohLrW76T5kTA2Vo"
-      },
-      "artists": [
-        {
-          "name": "Drew Holcomb & The Neighbors",
-          "url": "https://open.spotify.com/artist/4RwbDag6jWIYJnEGH6Wte9"
-        },
-        {
-          "name": "Ellie Holcomb",
-          "url": "https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs"
-        }
-      ],
-      "duration_ms": 182333,
-      "name": "Let It Snow",
-      "url": "https://open.spotify.com/track/5iMEKzBrHDiNQ35Sq9bEsM"
     },
     {
       "added_at": "2026-12-04 00:00:35",
@@ -1423,22 +1423,6 @@
     {
       "added_at": "2026-12-04 00:00:35",
       "album": {
-        "name": "Everybody Knows It's Christmas",
-        "url": "https://open.spotify.com/album/6tLo95XYo6NLecEzFehsdG"
-      },
-      "artists": [
-        {
-          "name": "Chris Isaak",
-          "url": "https://open.spotify.com/artist/7290H8m1Dwt8G7jm1y9CQx"
-        }
-      ],
-      "duration_ms": 224760,
-      "name": "Wrapping Presents For Myself",
-      "url": "https://open.spotify.com/track/0nNgXiEP3evrfy8bMGV09V"
-    },
-    {
-      "added_at": "2026-12-04 00:00:35",
-      "album": {
         "name": "Christmas Alone (Live from the Blue Room)",
         "url": "https://open.spotify.com/album/3zDVgEGn74AjkKShyC3gGn"
       },
@@ -1451,6 +1435,22 @@
       "duration_ms": 210508,
       "name": "Christmas Alone - Live",
       "url": "https://open.spotify.com/track/4KkzdFdx8KVQNt1hBDLWFV"
+    },
+    {
+      "added_at": "2026-12-04 00:00:35",
+      "album": {
+        "name": "Everybody Knows It's Christmas",
+        "url": "https://open.spotify.com/album/6tLo95XYo6NLecEzFehsdG"
+      },
+      "artists": [
+        {
+          "name": "Chris Isaak",
+          "url": "https://open.spotify.com/artist/7290H8m1Dwt8G7jm1y9CQx"
+        }
+      ],
+      "duration_ms": 224760,
+      "name": "Wrapping Presents For Myself",
+      "url": "https://open.spotify.com/track/0nNgXiEP3evrfy8bMGV09V"
     },
     {
       "added_at": "2026-12-04 00:00:35",

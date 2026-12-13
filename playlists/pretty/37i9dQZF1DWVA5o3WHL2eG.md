@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: badmómzjay
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,813 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,809 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,9 +23,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 13 | [heulsusenfreestyle \(mit cousine engels\)](https://open.spotify.com/track/1MJIYNoTqw51UpQmIBczuq) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC), [yola](https://open.spotify.com/artist/6rLUiFCfqWOUPgrfHccwkF), [Paula Engels](https://open.spotify.com/artist/1tO0z6nFsDt5mHYNrSPC0b) | [harte mackerinnen ep](https://open.spotify.com/album/4VodSIlJvAw3EcrKg8PgVC) | 2:32 |
 | 14 | [IM NACHGANG](https://open.spotify.com/track/2U565GQic8yI7a964Y2SD0) | [CARLI](https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6) | [IM NACHGANG](https://open.spotify.com/album/6KzrOM7IJgP5h6LkuGEtAw) | 2:33 |
 | 15 | [Queen Of Pop](https://open.spotify.com/track/3Sz7D5Sarl2rU4aMDVELq3) | [ZAH1DE](https://open.spotify.com/artist/3efIR8hdrilpdBfWxVrxRd) | [Queen Of Pop](https://open.spotify.com/album/3jvbpYSaMWZHtWw0JcqOm6) | 2:16 |
-| 16 | [Liar Liar](https://open.spotify.com/track/0WzxYGZi9lr3UQLMjbVUdI) | [LIA LIA](https://open.spotify.com/artist/2ZrAyY9nzikL0YAMgN4OUR), [BENEE](https://open.spotify.com/artist/0Cp8WN4V8Tu4QJQwCN5Md4) | [Armor](https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX) | 2:45 |
-| 17 | [Bottle Service VIG](https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV) | [DJ Gigola](https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf) | [Bottle Service VIG](https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S) | 3:21 |
-| 18 | [that's my beach!](https://open.spotify.com/track/5Wshn1HCkONGNXAJ9zg0x5) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [NATURE IS HEALING](https://open.spotify.com/album/4U8bgzT32teA0bp2Fo0CXA) | 3:18 |
+| 16 | [that's my beach!](https://open.spotify.com/track/5Wshn1HCkONGNXAJ9zg0x5) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [NATURE IS HEALING](https://open.spotify.com/album/4U8bgzT32teA0bp2Fo0CXA) | 3:18 |
+| 17 | [Liar Liar](https://open.spotify.com/track/0WzxYGZi9lr3UQLMjbVUdI) | [LIA LIA](https://open.spotify.com/artist/2ZrAyY9nzikL0YAMgN4OUR), [BENEE](https://open.spotify.com/artist/0Cp8WN4V8Tu4QJQwCN5Md4) | [Armor](https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX) | 2:45 |
+| 18 | [Bottle Service VIG](https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV) | [DJ Gigola](https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf) | [Bottle Service VIG](https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S) | 3:21 |
 | 19 | [jAGUAR](https://open.spotify.com/track/7r1xF1bYg6BMs8u5V4sAeT) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [jAGUAR](https://open.spotify.com/album/0l9CUduPknG2IUpQuSozq7) | 3:43 |
 | 20 | [Fous!](https://open.spotify.com/track/7B6lytF5O7vCURyfczbAfo) | [SOFFIE](https://open.spotify.com/artist/4zdZ6gGi9gBJZmCNun0Jhj) | [Kein Streit den man nicht lösen kann](https://open.spotify.com/album/61jMt8HC8MpJ2at4ebO1K8) | 2:06 |
 | 21 | [Wieso](https://open.spotify.com/track/5EVTMTPMNTyKQg55hVOhqF) | [Magda](https://open.spotify.com/artist/5yjjgmQfOQTB2s8XQxQwup) | [Wieso](https://open.spotify.com/album/6K1nYULYod3v6ffOKwp5ei) | 3:45 |
@@ -49,10 +49,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 39 | [20 & Irgendwas](https://open.spotify.com/track/4XGTVDCdhr59bBX8CGtlTG) | [Eli Preiss](https://open.spotify.com/artist/7JmNUb5QPlIV4psjRqNsID) | [20 & Irgendwas](https://open.spotify.com/album/6GML2MUWcdaHIXtJXzO66D) | 2:46 |
 | 40 | [Save You](https://open.spotify.com/track/0yRy7vY6LV9071w4kS0MCO) | [Anna Ullrich](https://open.spotify.com/artist/50KbwRJgMFxSmT50FamuDN) | [Save You](https://open.spotify.com/album/6F5GN6Jhh60wjYQ28IIrR9) | 4:09 |
 | 41 | [24/7](https://open.spotify.com/track/1WL00S2ZMYdvQ7wCNDnlze) | [Luna Simao](https://open.spotify.com/artist/7zXcUC3oYfken45edomJZC) | [24/7](https://open.spotify.com/album/0fLRAkFO7IYlpn4ukQaDi1) | 2:23 |
-| 42 | [Deinetwegen](https://open.spotify.com/track/7CEL6UDVvwJfUSWc4cdFPi) | [maïa](https://open.spotify.com/artist/3bcCrzlcDxhgXEsk5sqgmR) | [Hinter Meiner Zunge](https://open.spotify.com/album/6kaF0hoHAMefyi7izKy6TH) | 3:04 |
-| 43 | [Whatever](https://open.spotify.com/track/77or6m4vxYAhLTaQQh3DkR) | [Lina\-Mariah](https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav) | [I Feel Like Shit And It's All Your Fault](https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn) | 2:48 |
-| 44 | [Little Me](https://open.spotify.com/track/4vfL9fmMHR3KI9TsMfN4MB) | [Mira Taylor](https://open.spotify.com/artist/4gjxiBSKlUuAJwltoX1v2r) | [Girl Land](https://open.spotify.com/album/0mc3Z3NKHNdbEKrO6sePLp) | 3:12 |
-| 45 | [Front Row](https://open.spotify.com/track/3WjtW5sWM9kuGbehvrJlbW) | [BROCKHOFF](https://open.spotify.com/artist/5ZeRq1tqf4t8fcdFdjmlQZ) | [Easy Peeler](https://open.spotify.com/album/1I6NzZT45mQt6LSfNjavwR) | 2:58 |
+| 42 | [Whatever](https://open.spotify.com/track/77or6m4vxYAhLTaQQh3DkR) | [Lina\-Mariah](https://open.spotify.com/artist/3oCoTG5YGC6Z8cqH942oav) | [I Feel Like Shit And It's All Your Fault](https://open.spotify.com/album/0xRwUTIex3TLyNLzKkfYHn) | 2:48 |
+| 43 | [Deinetwegen](https://open.spotify.com/track/7CEL6UDVvwJfUSWc4cdFPi) | [maïa](https://open.spotify.com/artist/3bcCrzlcDxhgXEsk5sqgmR) | [Hinter Meiner Zunge](https://open.spotify.com/album/6kaF0hoHAMefyi7izKy6TH) | 3:04 |
+| 44 | [Front Row](https://open.spotify.com/track/3WjtW5sWM9kuGbehvrJlbW) | [BROCKHOFF](https://open.spotify.com/artist/5ZeRq1tqf4t8fcdFdjmlQZ) | [Easy Peeler](https://open.spotify.com/album/1I6NzZT45mQt6LSfNjavwR) | 2:58 |
+| 45 | [Little Me](https://open.spotify.com/track/4vfL9fmMHR3KI9TsMfN4MB) | [Mira Taylor](https://open.spotify.com/artist/4gjxiBSKlUuAJwltoX1v2r) | [Girl Land](https://open.spotify.com/album/0mc3Z3NKHNdbEKrO6sePLp) | 3:12 |
 | 46 | [Fake it](https://open.spotify.com/track/4XOTyU4anjNzCeXSwL1cjV) | [Blush Always](https://open.spotify.com/artist/7mDJOD8ukxlDkihwPCjb4U) | [Fake it](https://open.spotify.com/album/2iQ00ze8Ksiy2ueQkJtoXI) | 3:14 |
 | 47 | [schlaflied](https://open.spotify.com/track/19NYiWCaRQ1JHTWu3FfCJb) | [Mariybu](https://open.spotify.com/artist/3R1Ha6KqmyhC2vUrmEocEG) | [schlaflied](https://open.spotify.com/album/6STFUc3msVtCqGMQ6xPKus) | 1:36 |
 | 48 | [Wake up!](https://open.spotify.com/track/33rw8DYMGHowltmELmMNir) | [Mary Middlefield](https://open.spotify.com/artist/4AHdi9slY1QQdgFXRFUUIs) | [Will You Take Me As I Am?](https://open.spotify.com/album/5ozgfuDI2e1vjcSKwXkRaF) | 2:28 |

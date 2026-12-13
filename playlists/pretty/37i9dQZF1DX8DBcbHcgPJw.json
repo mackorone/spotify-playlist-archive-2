@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Lo mejor de la Cumbia Pop! \nFoto: Emanero & Bandana",
-  "num_followers": 1076801,
+  "num_followers": 1076635,
   "original_name": "Dame M\u00e1s Cumbia",
   "owner": {
     "name": "Spotify",
@@ -431,6 +431,22 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
+        "name": "Domingo",
+        "url": "https://open.spotify.com/album/1nkAFp2Pk9kOj6hP0tF7SI"
+      },
+      "artists": [
+        {
+          "name": "Tiago PZK",
+          "url": "https://open.spotify.com/artist/5Y3MV9DZ0d87NnVm56qSY1"
+        }
+      ],
+      "duration_ms": 156422,
+      "name": "Domingo",
+      "url": "https://open.spotify.com/track/0v7ahDn1L5j60YZZHeVocU"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
         "name": "DE PE A PA",
         "url": "https://open.spotify.com/album/35eTVPVSs5D7VFOjUFsHHh"
       },
@@ -447,22 +463,6 @@
       "duration_ms": 153260,
       "name": "DE PE A PA",
       "url": "https://open.spotify.com/track/4UXZQJEMZMhTDiZfDRJJQ0"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
-        "name": "Domingo",
-        "url": "https://open.spotify.com/album/1nkAFp2Pk9kOj6hP0tF7SI"
-      },
-      "artists": [
-        {
-          "name": "Tiago PZK",
-          "url": "https://open.spotify.com/artist/5Y3MV9DZ0d87NnVm56qSY1"
-        }
-      ],
-      "duration_ms": 156422,
-      "name": "Domingo",
-      "url": "https://open.spotify.com/track/0v7ahDn1L5j60YZZHeVocU"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -535,26 +535,6 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
-        "name": "Somos o no somos?",
-        "url": "https://open.spotify.com/album/2WZMuMeSmu4RQyGx5fWGLU"
-      },
-      "artists": [
-        {
-          "name": "La T y La M",
-          "url": "https://open.spotify.com/artist/1FxPMQ9A0882eNDx3ZkD6B"
-        },
-        {
-          "name": "Lauty Gram",
-          "url": "https://open.spotify.com/artist/6WAnQfBWB7ddhujPsFQ0pG"
-        }
-      ],
-      "duration_ms": 165997,
-      "name": "Somos o no somos?",
-      "url": "https://open.spotify.com/track/2AZ23mGgDkXaeuM49kzRWl"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
         "name": "Enemigos (Remix)",
         "url": "https://open.spotify.com/album/4DbiFoWTZRYC2OsT8cc0Ok"
       },
@@ -575,6 +555,26 @@
       "duration_ms": 197110,
       "name": "Enemigos - Remix",
       "url": "https://open.spotify.com/track/5To8zOSSRWW5HBvBKB2fz6"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
+        "name": "Somos o no somos?",
+        "url": "https://open.spotify.com/album/2WZMuMeSmu4RQyGx5fWGLU"
+      },
+      "artists": [
+        {
+          "name": "La T y La M",
+          "url": "https://open.spotify.com/artist/1FxPMQ9A0882eNDx3ZkD6B"
+        },
+        {
+          "name": "Lauty Gram",
+          "url": "https://open.spotify.com/artist/6WAnQfBWB7ddhujPsFQ0pG"
+        }
+      ],
+      "duration_ms": 165997,
+      "name": "Somos o no somos?",
+      "url": "https://open.spotify.com/track/2AZ23mGgDkXaeuM49kzRWl"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -859,22 +859,6 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
-        "name": "S\u00f3lo con un Beso",
-        "url": "https://open.spotify.com/album/1wCoN5OCgwlVWfR8nzTJBJ"
-      },
-      "artists": [
-        {
-          "name": "Los Totora",
-          "url": "https://open.spotify.com/artist/6Cv7YpJ01y71mdgm4szmU2"
-        }
-      ],
-      "duration_ms": 155878,
-      "name": "S\u00f3lo con un Beso",
-      "url": "https://open.spotify.com/track/5ucrujpVC5pPdxNR42guhh"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
         "name": "Si Me Tomo una Cerveza (Remix)",
         "url": "https://open.spotify.com/album/7lDnwvTQGoFOCRD7GGRpks"
       },
@@ -907,6 +891,22 @@
       "duration_ms": 237521,
       "name": "Si Me Tomo una Cerveza - Remix",
       "url": "https://open.spotify.com/track/7oySelE0Cb5q1TBBSPZJT2"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
+        "name": "S\u00f3lo con un Beso",
+        "url": "https://open.spotify.com/album/1wCoN5OCgwlVWfR8nzTJBJ"
+      },
+      "artists": [
+        {
+          "name": "Los Totora",
+          "url": "https://open.spotify.com/artist/6Cv7YpJ01y71mdgm4szmU2"
+        }
+      ],
+      "duration_ms": 155878,
+      "name": "S\u00f3lo con un Beso",
+      "url": "https://open.spotify.com/track/5ucrujpVC5pPdxNR42guhh"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -979,30 +979,6 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
-        "name": "La Quiero a Ella Vol.2",
-        "url": "https://open.spotify.com/album/7GCWeywKYnY0A2QW4GBAY4"
-      },
-      "artists": [
-        {
-          "name": "Hernan y La Champion's Liga",
-          "url": "https://open.spotify.com/artist/04XdCDDrPnnqidaVBTOQjt"
-        },
-        {
-          "name": "ECKO",
-          "url": "https://open.spotify.com/artist/2Jb9jVnCpWkXtoGznFJ6bF"
-        },
-        {
-          "name": "Valen",
-          "url": "https://open.spotify.com/artist/4OpKA1Qx8VYnSmrhKQ4zJz"
-        }
-      ],
-      "duration_ms": 192083,
-      "name": "La Quiero a Ella Vol.2",
-      "url": "https://open.spotify.com/track/3yMmAeP2i8OxD1IzJE3uAU"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
         "name": "Tu Sacaganas (Remix)",
         "url": "https://open.spotify.com/album/7ItleKxpsGa8sNKfYtGFcD"
       },
@@ -1043,6 +1019,30 @@
       "duration_ms": 127973,
       "name": "Dime si eres feliz",
       "url": "https://open.spotify.com/track/2FsKAVOxpmnxhxmEsqrZOD"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
+        "name": "La Quiero a Ella Vol.2",
+        "url": "https://open.spotify.com/album/7GCWeywKYnY0A2QW4GBAY4"
+      },
+      "artists": [
+        {
+          "name": "Hernan y La Champion's Liga",
+          "url": "https://open.spotify.com/artist/04XdCDDrPnnqidaVBTOQjt"
+        },
+        {
+          "name": "ECKO",
+          "url": "https://open.spotify.com/artist/2Jb9jVnCpWkXtoGznFJ6bF"
+        },
+        {
+          "name": "Valen",
+          "url": "https://open.spotify.com/artist/4OpKA1Qx8VYnSmrhKQ4zJz"
+        }
+      ],
+      "duration_ms": 192083,
+      "name": "La Quiero a Ella Vol.2",
+      "url": "https://open.spotify.com/track/3yMmAeP2i8OxD1IzJE3uAU"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -1371,6 +1371,22 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
+        "name": "Cachorro",
+        "url": "https://open.spotify.com/album/3kSWysuWqvXUbjkZoCkmPZ"
+      },
+      "artists": [
+        {
+          "name": "La Joaqui",
+          "url": "https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM"
+        }
+      ],
+      "duration_ms": 175909,
+      "name": "Cachorro",
+      "url": "https://open.spotify.com/track/6MIQXJ8FIrmfUNE661f7Ph"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
         "name": "BORRACHO Y LOCO",
         "url": "https://open.spotify.com/album/1wHiSIZldLNeICiNOABSLT"
       },
@@ -1391,22 +1407,6 @@
       "duration_ms": 232781,
       "name": "BORRACHO Y LOCO",
       "url": "https://open.spotify.com/track/2UIFEzinNxkSv9fY93SYhx"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
-        "name": "Cachorro",
-        "url": "https://open.spotify.com/album/3kSWysuWqvXUbjkZoCkmPZ"
-      },
-      "artists": [
-        {
-          "name": "La Joaqui",
-          "url": "https://open.spotify.com/artist/60XHOAhvEBiV6BGBOv8ClM"
-        }
-      ],
-      "duration_ms": 175909,
-      "name": "Cachorro",
-      "url": "https://open.spotify.com/track/6MIQXJ8FIrmfUNE661f7Ph"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -1739,6 +1739,22 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
+        "name": "Ayer / Quiere Beber / OA",
+        "url": "https://open.spotify.com/album/1OnLHm1FqU0kjuzI5klHjS"
+      },
+      "artists": [
+        {
+          "name": "El Rodri",
+          "url": "https://open.spotify.com/artist/1fosVknoHjmETFcLUMCRjm"
+        }
+      ],
+      "duration_ms": 317666,
+      "name": "Ayer / Quiere Beber / OA",
+      "url": "https://open.spotify.com/track/1UGtRPa4OnNWsLIEF4YZxa"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
         "name": "Ya No Quiero Verte",
         "url": "https://open.spotify.com/album/7LgHocBu4JUghhlAJqgNrS"
       },
@@ -1759,18 +1775,18 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
-        "name": "Ayer / Quiere Beber / OA",
-        "url": "https://open.spotify.com/album/1OnLHm1FqU0kjuzI5klHjS"
+        "name": "Pechito Partido",
+        "url": "https://open.spotify.com/album/2DSB1Vljm1tDrcH6Hk06F7"
       },
       "artists": [
         {
-          "name": "El Rodri",
-          "url": "https://open.spotify.com/artist/1fosVknoHjmETFcLUMCRjm"
+          "name": "Rei",
+          "url": "https://open.spotify.com/artist/4IG1SDlwgNKzqTmjBrvY3K"
         }
       ],
-      "duration_ms": 317666,
-      "name": "Ayer / Quiere Beber / OA",
-      "url": "https://open.spotify.com/track/1UGtRPa4OnNWsLIEF4YZxa"
+      "duration_ms": 147109,
+      "name": "Pechito Partido",
+      "url": "https://open.spotify.com/track/1IT2VUL1Nx6Y3AdCfm0wcO"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -1791,22 +1807,6 @@
       "duration_ms": 134916,
       "name": "Esperando por Ti",
       "url": "https://open.spotify.com/track/4R2PfTQvrZkjAPRbJDbLhd"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
-        "name": "Pechito Partido",
-        "url": "https://open.spotify.com/album/2DSB1Vljm1tDrcH6Hk06F7"
-      },
-      "artists": [
-        {
-          "name": "Rei",
-          "url": "https://open.spotify.com/artist/4IG1SDlwgNKzqTmjBrvY3K"
-        }
-      ],
-      "duration_ms": 147109,
-      "name": "Pechito Partido",
-      "url": "https://open.spotify.com/track/1IT2VUL1Nx6Y3AdCfm0wcO"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -1847,26 +1847,6 @@
       "duration_ms": 140000,
       "name": "FINGIA",
       "url": "https://open.spotify.com/track/2pZxYnAllqxKvuy7CSs6aA"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
-        "name": "La Teoria",
-        "url": "https://open.spotify.com/album/0Wb5nJvGGpCe6uyOu0SPk1"
-      },
-      "artists": [
-        {
-          "name": "Lira",
-          "url": "https://open.spotify.com/artist/1kyy6AW7C6Rr2jrYwz95Gi"
-        },
-        {
-          "name": "JvnRoman",
-          "url": "https://open.spotify.com/artist/5QdqKQ0RTopSWMOuZVUkIO"
-        }
-      ],
-      "duration_ms": 142087,
-      "name": "La Teoria",
-      "url": "https://open.spotify.com/track/2T9oLvdZpa6I8WPAdAHi51"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -1915,6 +1895,26 @@
       "duration_ms": 182616,
       "name": "Te Regalo Amores",
       "url": "https://open.spotify.com/track/5FK7198AnbdywXfS4JI6sc"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
+        "name": "La Teoria",
+        "url": "https://open.spotify.com/album/0Wb5nJvGGpCe6uyOu0SPk1"
+      },
+      "artists": [
+        {
+          "name": "Lira",
+          "url": "https://open.spotify.com/artist/1kyy6AW7C6Rr2jrYwz95Gi"
+        },
+        {
+          "name": "JvnRoman",
+          "url": "https://open.spotify.com/artist/5QdqKQ0RTopSWMOuZVUkIO"
+        }
+      ],
+      "duration_ms": 142087,
+      "name": "La Teoria",
+      "url": "https://open.spotify.com/track/2T9oLvdZpa6I8WPAdAHi51"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -2031,46 +2031,18 @@
     {
       "added_at": "2026-10-23 13:41:51",
       "album": {
-        "name": "Tu Re Amor",
-        "url": "https://open.spotify.com/album/75gkJC5PQXpp8NTWn2nTpR"
+        "name": "Cumbia ( Priti / No Tiene Sentido / Baile Inolvidable )",
+        "url": "https://open.spotify.com/album/61ONHNVADNB9SQ7pMp0o6m"
       },
       "artists": [
         {
-          "name": "Lira",
-          "url": "https://open.spotify.com/artist/1kyy6AW7C6Rr2jrYwz95Gi"
-        },
-        {
-          "name": "Nuke",
-          "url": "https://open.spotify.com/artist/7h7LjA71LfeSKizl1Vrevu"
-        },
-        {
-          "name": "Dj Ronel",
-          "url": "https://open.spotify.com/artist/3Gkn3KnremPjj8a1iTl1DT"
+          "name": "Diel Paris",
+          "url": "https://open.spotify.com/artist/2sp0CxickfFJun08JtXgiA"
         }
       ],
-      "duration_ms": 122000,
-      "name": "Tu Re Amor",
-      "url": "https://open.spotify.com/track/5PDBDuocnXPAI2OMr41XzD"
-    },
-    {
-      "added_at": "2026-10-23 13:41:51",
-      "album": {
-        "name": "FINGI DEMENCIA",
-        "url": "https://open.spotify.com/album/3gbWzrqyQqjMc4g8TdRVWk"
-      },
-      "artists": [
-        {
-          "name": "RAMKY EN LOS CONTROLES",
-          "url": "https://open.spotify.com/artist/6jXFmaC0CvsIRSzxapsnNd"
-        },
-        {
-          "name": "The La Planta",
-          "url": "https://open.spotify.com/artist/4oZolC0sCwCAKqsNXfRlVS"
-        }
-      ],
-      "duration_ms": 126705,
-      "name": "FINGI DEMENCIA",
-      "url": "https://open.spotify.com/track/6JAaPxRPeElmUGPqyIkhCS"
+      "duration_ms": 287651,
+      "name": "Cumbia ( Priti / No Tiene Sentido / Baile Inolvidable )",
+      "url": "https://open.spotify.com/track/15uXIWNvPiLxveCix1ej4y"
     },
     {
       "added_at": "2026-10-23 13:41:51",
@@ -2091,6 +2063,30 @@
       "duration_ms": 141978,
       "name": "Mi Ex",
       "url": "https://open.spotify.com/track/3pPOye3RAdcPDsgwg3Mzfp"
+    },
+    {
+      "added_at": "2026-10-23 13:41:51",
+      "album": {
+        "name": "Tu Re Amor",
+        "url": "https://open.spotify.com/album/75gkJC5PQXpp8NTWn2nTpR"
+      },
+      "artists": [
+        {
+          "name": "Lira",
+          "url": "https://open.spotify.com/artist/1kyy6AW7C6Rr2jrYwz95Gi"
+        },
+        {
+          "name": "Nuke",
+          "url": "https://open.spotify.com/artist/7h7LjA71LfeSKizl1Vrevu"
+        },
+        {
+          "name": "Dj Ronel",
+          "url": "https://open.spotify.com/artist/3Gkn3KnremPjj8a1iTl1DT"
+        }
+      ],
+      "duration_ms": 122000,
+      "name": "Tu Re Amor",
+      "url": "https://open.spotify.com/track/5PDBDuocnXPAI2OMr41XzD"
     },
     {
       "added_at": "2026-10-23 13:41:51",

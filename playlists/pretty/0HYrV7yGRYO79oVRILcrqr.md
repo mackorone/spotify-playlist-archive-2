@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,074 likes - 154 songs - 9 hr 54 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,076 likes - 158 songs - 10 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -162,5 +162,9 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 152 | [Disso Eu Tenho Certeza](https://open.spotify.com/track/3auO8dXT7kfBZd6HD4RiVF) | [Old Crow](https://open.spotify.com/artist/1pRtZmdNN5EkXAn1bVDRrI) | [Disso Eu Tenho Certeza](https://open.spotify.com/album/67W4r3croWQaoAy9DI42R7) | 3:13 |
 | 153 | [Man's Hat](https://open.spotify.com/track/0ttIHSFLbOaKWhOB3Pt7DG) | [Novoid](https://open.spotify.com/artist/2UhsJCAlmZWoyULDHYCfXz) | [Man's Hat](https://open.spotify.com/album/6Kh2ermICrggi0VSm9mFQw) | 3:17 |
 | 154 | [Freedom](https://open.spotify.com/track/6rXdisANh6iC5PLszIASBp) | [Flamingo](https://open.spotify.com/artist/7CpInRAQmB9pkakN7sorYL) | [HALF LIFE](https://open.spotify.com/album/4r5UVg8Xc6hYK83Z1LIFgu) | 3:04 |
+| 155 | [Illusions](https://open.spotify.com/track/7LBdDqv4QmIhxcWitoYnXm) | [Black Notes](https://open.spotify.com/artist/2ogThNcfXZQLO2FbpNmho3) | [Black Notes\. Vol.II](https://open.spotify.com/album/08a2eDYDFAAkQJQgp2r6gY) | 3:32 |
+| 156 | [Here come better days](https://open.spotify.com/track/7KcKojPKi4jGpAcaexis7t) | [Radiance Boosting](https://open.spotify.com/artist/5XUdYNlT35Exbzq5TGtwsH) | [Here come better days](https://open.spotify.com/album/5RFv47jl9nRe2RGMqzSwPy) | 4:02 |
+| 157 | [Feeling loud](https://open.spotify.com/track/0J75sdxfEDnoM0viURxXPn) | [WANDA](https://open.spotify.com/artist/0JPBF0zT1hTke3U3ItVHFC) | [Feeling loud](https://open.spotify.com/album/0p5h0zO29LpXl8Yezl9Hst) | 4:07 |
+| 158 | [Rise Up](https://open.spotify.com/track/1QHT7qRWUUvmlmTPdJt3nM) | [Afonso](https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3) | [Rise Up](https://open.spotify.com/album/3sLSAcYpcDJ9mafMoQzABN) | 4:21 |
 
-Snapshot ID: `AAANu3uh2Sh/tCv21jXpkCRSSY23wYdd`
+Snapshot ID: `AAANvyde7r2M5gQn8/MO2UQ4Q2AAjHaA`

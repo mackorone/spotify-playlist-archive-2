@@ -1,6 +1,6 @@
 {
   "description": "African Praise music taking you all the way up!",
-  "num_followers": 27599,
+  "num_followers": 27612,
   "original_name": "Higher",
   "owner": {
     "name": "Spotify",
@@ -449,6 +449,38 @@
       "url": "https://open.spotify.com/track/1XXPxP2QYn1pPhF1oDd6Th"
     },
     {
+      "added_at": "2026-10-23 00:01:22",
+      "album": {
+        "name": "Locked In",
+        "url": "https://open.spotify.com/album/48nM78Gx7RxQHOPx0prot4"
+      },
+      "artists": [
+        {
+          "name": "Saelem",
+          "url": "https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb"
+        }
+      ],
+      "duration_ms": 180923,
+      "name": "Locked In",
+      "url": "https://open.spotify.com/track/4CLnVtnk9008KqvBUnsyuE"
+    },
+    {
+      "added_at": "2026-01-09 00:01:28",
+      "album": {
+        "name": "With My Name",
+        "url": "https://open.spotify.com/album/5TjR8fM9WlOCcikQzHQXCB"
+      },
+      "artists": [
+        {
+          "name": "Moses Bliss",
+          "url": "https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM"
+        }
+      ],
+      "duration_ms": 221743,
+      "name": "With My Name",
+      "url": "https://open.spotify.com/track/5WDbJHOq4PksAQVxQbWEQV"
+    },
+    {
       "added_at": "2026-11-13 00:01:52",
       "album": {
         "name": "So Good (Live)",
@@ -469,38 +501,6 @@
       "url": "https://open.spotify.com/track/0QHfS2r97xd9VDPGS860UA"
     },
     {
-      "added_at": "2026-01-09 00:01:28",
-      "album": {
-        "name": "With My Name",
-        "url": "https://open.spotify.com/album/5TjR8fM9WlOCcikQzHQXCB"
-      },
-      "artists": [
-        {
-          "name": "Moses Bliss",
-          "url": "https://open.spotify.com/artist/79MTG7HPurBgQ0ilwJ4AgM"
-        }
-      ],
-      "duration_ms": 221743,
-      "name": "With My Name",
-      "url": "https://open.spotify.com/track/5WDbJHOq4PksAQVxQbWEQV"
-    },
-    {
-      "added_at": "2026-10-23 00:01:22",
-      "album": {
-        "name": "Locked In",
-        "url": "https://open.spotify.com/album/48nM78Gx7RxQHOPx0prot4"
-      },
-      "artists": [
-        {
-          "name": "Saelem",
-          "url": "https://open.spotify.com/artist/78bIYHmB39w825leFgF6Wb"
-        }
-      ],
-      "duration_ms": 180923,
-      "name": "Locked In",
-      "url": "https://open.spotify.com/track/4CLnVtnk9008KqvBUnsyuE"
-    },
-    {
       "added_at": "2026-09-25 00:01:16",
       "album": {
         "name": "Shepherd",
@@ -515,26 +515,6 @@
       "duration_ms": 383082,
       "name": "Shepherd",
       "url": "https://open.spotify.com/track/1FPaot2iCvVolhpxkR0tmJ"
-    },
-    {
-      "added_at": "2026-07-10 00:01:16",
-      "album": {
-        "name": "EZI CHINEKE (DRILL)",
-        "url": "https://open.spotify.com/album/5VLznNKBObYkZUtvfjFe6j"
-      },
-      "artists": [
-        {
-          "name": "Trenches Man",
-          "url": "https://open.spotify.com/artist/4RqMgE1wtKcbcV7n6t5zPa"
-        },
-        {
-          "name": "Gospel Wills",
-          "url": "https://open.spotify.com/artist/41LRL6GwikpOFVPAcCBDGr"
-        }
-      ],
-      "duration_ms": 192676,
-      "name": "EZI CHINEKE (DRILL)",
-      "url": "https://open.spotify.com/track/4LNulzWo7heM1Kznwfrm0t"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -555,6 +535,26 @@
       "duration_ms": 161946,
       "name": "Father's House",
       "url": "https://open.spotify.com/track/46bcoIj9BhA7395s5tlZMN"
+    },
+    {
+      "added_at": "2026-07-10 00:01:16",
+      "album": {
+        "name": "EZI CHINEKE (DRILL)",
+        "url": "https://open.spotify.com/album/5VLznNKBObYkZUtvfjFe6j"
+      },
+      "artists": [
+        {
+          "name": "Trenches Man",
+          "url": "https://open.spotify.com/artist/4RqMgE1wtKcbcV7n6t5zPa"
+        },
+        {
+          "name": "Gospel Wills",
+          "url": "https://open.spotify.com/artist/41LRL6GwikpOFVPAcCBDGr"
+        }
+      ],
+      "duration_ms": 192676,
+      "name": "EZI CHINEKE (DRILL)",
+      "url": "https://open.spotify.com/track/4LNulzWo7heM1Kznwfrm0t"
     },
     {
       "added_at": "2026-10-16 00:01:42",
@@ -631,26 +631,6 @@
     {
       "added_at": "2026-09-25 00:01:16",
       "album": {
-        "name": "REDEEMED",
-        "url": "https://open.spotify.com/album/0taxK9X7Hzyhs7U14Qjc1o"
-      },
-      "artists": [
-        {
-          "name": "SteveHills",
-          "url": "https://open.spotify.com/artist/6EaWQoRFKjzdn9YzlDO89M"
-        },
-        {
-          "name": "Loveroom NextGen",
-          "url": "https://open.spotify.com/artist/3YNm415mw4dRYhKYKui39m"
-        }
-      ],
-      "duration_ms": 209684,
-      "name": "REDEEMED",
-      "url": "https://open.spotify.com/track/18oSLr0nINKjtvCAQZB8qr"
-    },
-    {
-      "added_at": "2026-09-25 00:01:16",
-      "album": {
         "name": "Ayaya",
         "url": "https://open.spotify.com/album/5txYtOz5OSkeGelJHLffWs"
       },
@@ -671,6 +651,26 @@
       "duration_ms": 224897,
       "name": "Ayaya",
       "url": "https://open.spotify.com/track/1L1TEAUIblOiW7MSkjZQFO"
+    },
+    {
+      "added_at": "2026-09-25 00:01:16",
+      "album": {
+        "name": "REDEEMED",
+        "url": "https://open.spotify.com/album/0taxK9X7Hzyhs7U14Qjc1o"
+      },
+      "artists": [
+        {
+          "name": "SteveHills",
+          "url": "https://open.spotify.com/artist/6EaWQoRFKjzdn9YzlDO89M"
+        },
+        {
+          "name": "Loveroom NextGen",
+          "url": "https://open.spotify.com/artist/3YNm415mw4dRYhKYKui39m"
+        }
+      ],
+      "duration_ms": 209684,
+      "name": "REDEEMED",
+      "url": "https://open.spotify.com/track/18oSLr0nINKjtvCAQZB8qr"
     },
     {
       "added_at": "2026-07-31 00:01:31",
@@ -729,22 +729,6 @@
       "url": "https://open.spotify.com/track/69DpIiEK7dz42Qbg8oZvX5"
     },
     {
-      "added_at": "2026-10-30 00:01:07",
-      "album": {
-        "name": "LAMB",
-        "url": "https://open.spotify.com/album/1bZ52j2YLxloVYBdVJJgGn"
-      },
-      "artists": [
-        {
-          "name": "Princeton South",
-          "url": "https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn"
-        }
-      ],
-      "duration_ms": 168461,
-      "name": "BOUNDLESS LOVE",
-      "url": "https://open.spotify.com/track/037nCZ4isleHMcRyeAIv6C"
-    },
-    {
       "added_at": "2026-09-25 00:01:16",
       "album": {
         "name": "Already Loved",
@@ -763,6 +747,22 @@
       "duration_ms": 226605,
       "name": "Already Loved",
       "url": "https://open.spotify.com/track/1eQcRsCGoDTiRmTLPzPbae"
+    },
+    {
+      "added_at": "2026-10-30 00:01:07",
+      "album": {
+        "name": "LAMB",
+        "url": "https://open.spotify.com/album/1bZ52j2YLxloVYBdVJJgGn"
+      },
+      "artists": [
+        {
+          "name": "Princeton South",
+          "url": "https://open.spotify.com/artist/5BoFZUfqPCRXgzBUWEU8wn"
+        }
+      ],
+      "duration_ms": 168461,
+      "name": "BOUNDLESS LOVE",
+      "url": "https://open.spotify.com/track/037nCZ4isleHMcRyeAIv6C"
     },
     {
       "added_at": "2026-09-18 00:01:36",
@@ -821,22 +821,6 @@
       "url": "https://open.spotify.com/track/75z0PDyGgrN4VCkU2xiNvV"
     },
     {
-      "added_at": "2026-08-21 00:01:32",
-      "album": {
-        "name": "Reign Jesus",
-        "url": "https://open.spotify.com/album/4vsstCcMsyok7uakh0qBs1"
-      },
-      "artists": [
-        {
-          "name": "Evans Ighodalo",
-          "url": "https://open.spotify.com/artist/0g3JSjP5xE0ljj4TmNv6Av"
-        }
-      ],
-      "duration_ms": 186318,
-      "name": "Reign Jesus",
-      "url": "https://open.spotify.com/track/4QHPE3bbVO88z8hVlezd0f"
-    },
-    {
       "added_at": "2026-09-11 00:01:55",
       "album": {
         "name": "Super Power II Pack",
@@ -855,6 +839,22 @@
       "duration_ms": 148607,
       "name": "Super Power II",
       "url": "https://open.spotify.com/track/06GKUmEBjcUAeM0FfbSphf"
+    },
+    {
+      "added_at": "2026-08-21 00:01:32",
+      "album": {
+        "name": "Reign Jesus",
+        "url": "https://open.spotify.com/album/4vsstCcMsyok7uakh0qBs1"
+      },
+      "artists": [
+        {
+          "name": "Evans Ighodalo",
+          "url": "https://open.spotify.com/artist/0g3JSjP5xE0ljj4TmNv6Av"
+        }
+      ],
+      "duration_ms": 186318,
+      "name": "Reign Jesus",
+      "url": "https://open.spotify.com/track/4QHPE3bbVO88z8hVlezd0f"
     },
     {
       "added_at": "2026-11-20 00:01:48",
@@ -885,6 +885,22 @@
       "url": "https://open.spotify.com/track/1WMk0lkidxPEoKGTzUhFaM"
     },
     {
+      "added_at": "2026-10-16 00:01:42",
+      "album": {
+        "name": "Jesus Don Win",
+        "url": "https://open.spotify.com/album/3CdAw62SeDBFxoSzUeNTPY"
+      },
+      "artists": [
+        {
+          "name": "Chinwe Zoe",
+          "url": "https://open.spotify.com/artist/4uJO4oUQkFkxTTPMGAL9nL"
+        }
+      ],
+      "duration_ms": 353750,
+      "name": "Jesus Don Win",
+      "url": "https://open.spotify.com/track/5dfhfZ8CXlxCehe5cJGKtE"
+    },
+    {
       "added_at": "2026-10-30 00:01:07",
       "album": {
         "name": "God's Got Me",
@@ -903,22 +919,6 @@
       "duration_ms": 186428,
       "name": "God's Got Me",
       "url": "https://open.spotify.com/track/2vUyR4TFdNJ70Ghhkzw5jY"
-    },
-    {
-      "added_at": "2026-10-16 00:01:42",
-      "album": {
-        "name": "Jesus Don Win",
-        "url": "https://open.spotify.com/album/3CdAw62SeDBFxoSzUeNTPY"
-      },
-      "artists": [
-        {
-          "name": "Chinwe Zoe",
-          "url": "https://open.spotify.com/artist/4uJO4oUQkFkxTTPMGAL9nL"
-        }
-      ],
-      "duration_ms": 353750,
-      "name": "Jesus Don Win",
-      "url": "https://open.spotify.com/track/5dfhfZ8CXlxCehe5cJGKtE"
     },
     {
       "added_at": "2026-11-06 00:02:01",
@@ -957,22 +957,6 @@
       "url": "https://open.spotify.com/track/2l5XjV9XFznKawVv6a85RD"
     },
     {
-      "added_at": "2026-10-30 00:01:07",
-      "album": {
-        "name": "Sofri Sofri",
-        "url": "https://open.spotify.com/album/07hSwtYeFxIzQj8MshWTFa"
-      },
-      "artists": [
-        {
-          "name": "nina shezz",
-          "url": "https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8"
-        }
-      ],
-      "duration_ms": 130485,
-      "name": "Sofri Sofri",
-      "url": "https://open.spotify.com/track/5NcrAC3Wf8XdSwRGwSFzrd"
-    },
-    {
       "added_at": "2026-11-20 00:01:48",
       "album": {
         "name": "Trumpet",
@@ -995,6 +979,42 @@
       "duration_ms": 146440,
       "name": "Trumpet",
       "url": "https://open.spotify.com/track/6Kufm6wELIBnNqCdWdTAr7"
+    },
+    {
+      "added_at": "2026-10-30 00:01:07",
+      "album": {
+        "name": "Sofri Sofri",
+        "url": "https://open.spotify.com/album/07hSwtYeFxIzQj8MshWTFa"
+      },
+      "artists": [
+        {
+          "name": "nina shezz",
+          "url": "https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8"
+        }
+      ],
+      "duration_ms": 130485,
+      "name": "Sofri Sofri",
+      "url": "https://open.spotify.com/track/5NcrAC3Wf8XdSwRGwSFzrd"
+    },
+    {
+      "added_at": "2026-12-04 00:01:19",
+      "album": {
+        "name": "THIS GOD II",
+        "url": "https://open.spotify.com/album/5xxkvD0F4eYE0ioFCfCOUV"
+      },
+      "artists": [
+        {
+          "name": "MIN.ADEOLUWA",
+          "url": "https://open.spotify.com/artist/64uDlOscS1ksKOxDqjXcRz"
+        },
+        {
+          "name": "Purist Ogboi",
+          "url": "https://open.spotify.com/artist/4XDbxHH7eeR8BTf0OnkMvE"
+        }
+      ],
+      "duration_ms": 254377,
+      "name": "THIS GOD II",
+      "url": "https://open.spotify.com/track/3WKmYm44dzkcXnba02MCBt"
     },
     {
       "added_at": "2026-10-30 00:01:07",
@@ -1029,26 +1049,6 @@
       "url": "https://open.spotify.com/track/50dnCP1nXtv4zUGPdifoPJ"
     },
     {
-      "added_at": "2026-12-04 00:01:19",
-      "album": {
-        "name": "THIS GOD II",
-        "url": "https://open.spotify.com/album/5xxkvD0F4eYE0ioFCfCOUV"
-      },
-      "artists": [
-        {
-          "name": "MIN.ADEOLUWA",
-          "url": "https://open.spotify.com/artist/64uDlOscS1ksKOxDqjXcRz"
-        },
-        {
-          "name": "Purist Ogboi",
-          "url": "https://open.spotify.com/artist/4XDbxHH7eeR8BTf0OnkMvE"
-        }
-      ],
-      "duration_ms": 254377,
-      "name": "THIS GOD II",
-      "url": "https://open.spotify.com/track/3WKmYm44dzkcXnba02MCBt"
-    },
-    {
       "added_at": "2026-11-13 00:01:52",
       "album": {
         "name": "Steps",
@@ -1067,6 +1067,26 @@
       "duration_ms": 183925,
       "name": "Steps",
       "url": "https://open.spotify.com/track/6Y38oLBkVNVhKxZyi8A6Dv"
+    },
+    {
+      "added_at": "2026-11-20 00:01:48",
+      "album": {
+        "name": "Thank You (Psalm 7:17)",
+        "url": "https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP"
+      },
+      "artists": [
+        {
+          "name": "Moses Joshua",
+          "url": "https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8"
+        },
+        {
+          "name": "Daniel Ojo",
+          "url": "https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r"
+        }
+      ],
+      "duration_ms": 244137,
+      "name": "Thank You (Psalm 7:17)",
+      "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
     },
     {
       "added_at": "2026-03-27 00:01:12",
@@ -1101,26 +1121,6 @@
       "url": "https://open.spotify.com/track/5p77UmBB635OCmdIJsTzi0"
     },
     {
-      "added_at": "2026-11-20 00:01:48",
-      "album": {
-        "name": "Thank You (Psalm 7:17)",
-        "url": "https://open.spotify.com/album/2mecqM2S9BeBMbKdPLLSeP"
-      },
-      "artists": [
-        {
-          "name": "Moses Joshua",
-          "url": "https://open.spotify.com/artist/3yoj6wF76XFEYRLi3EDTA8"
-        },
-        {
-          "name": "Daniel Ojo",
-          "url": "https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r"
-        }
-      ],
-      "duration_ms": 244137,
-      "name": "Thank You (Psalm 7:17)",
-      "url": "https://open.spotify.com/track/7zCdoLDBEmdgkrYc4rAkHY"
-    },
-    {
       "added_at": "2026-02-13 00:01:36",
       "album": {
         "name": "uptown",
@@ -1135,6 +1135,22 @@
       "duration_ms": 123428,
       "name": "uptown",
       "url": "https://open.spotify.com/track/3VGUd7kzUu7e7z93Ij4Vcs"
+    },
+    {
+      "added_at": "2026-11-06 00:02:01",
+      "album": {
+        "name": "Highly Favoured",
+        "url": "https://open.spotify.com/album/7g86ABeBB7MIBuNXKtWXqy"
+      },
+      "artists": [
+        {
+          "name": "Lilian Nneji",
+          "url": "https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa"
+        }
+      ],
+      "duration_ms": 392437,
+      "name": "Grateful",
+      "url": "https://open.spotify.com/track/0DVZEuscIw7Gqma9h5fXGt"
     },
     {
       "added_at": "2026-06-19 00:01:37",
@@ -1155,22 +1171,6 @@
       "duration_ms": 621040,
       "name": "Eze",
       "url": "https://open.spotify.com/track/6xVJYsNecWgmm603J0anpo"
-    },
-    {
-      "added_at": "2026-11-06 00:02:01",
-      "album": {
-        "name": "Highly Favoured",
-        "url": "https://open.spotify.com/album/7g86ABeBB7MIBuNXKtWXqy"
-      },
-      "artists": [
-        {
-          "name": "Lilian Nneji",
-          "url": "https://open.spotify.com/artist/2Ay5bXW6SZOV8sOkqkfNpa"
-        }
-      ],
-      "duration_ms": 392437,
-      "name": "Grateful",
-      "url": "https://open.spotify.com/track/0DVZEuscIw7Gqma9h5fXGt"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -1253,26 +1253,6 @@
       "url": "https://open.spotify.com/track/4hXheeJyYrG8j6YpKzZd38"
     },
     {
-      "added_at": "2026-10-16 00:01:42",
-      "album": {
-        "name": "Thank You Lord",
-        "url": "https://open.spotify.com/album/33x6g9QEHsv4fTQwlh3rFF"
-      },
-      "artists": [
-        {
-          "name": "Eno Michael",
-          "url": "https://open.spotify.com/artist/4gG4TRziJfH2Tjo5fUqqdk"
-        },
-        {
-          "name": "Frank Edwards",
-          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
-        }
-      ],
-      "duration_ms": 291235,
-      "name": "Thank You Lord",
-      "url": "https://open.spotify.com/track/1VmZVKjhyh8d1jAEMMcW33"
-    },
-    {
       "added_at": "2026-11-27 00:01:31",
       "album": {
         "name": "David Dance",
@@ -1293,20 +1273,24 @@
       "url": "https://open.spotify.com/track/00Xx0vKdJ184xJtToE2hex"
     },
     {
-      "added_at": "2026-10-23 00:01:22",
+      "added_at": "2026-10-16 00:01:42",
       "album": {
-        "name": "Then & Now African Praise Medley",
-        "url": "https://open.spotify.com/album/5ghlKAGu3dOKOsPkubwUKv"
+        "name": "Thank You Lord",
+        "url": "https://open.spotify.com/album/33x6g9QEHsv4fTQwlh3rFF"
       },
       "artists": [
         {
-          "name": "Henrisoul",
-          "url": "https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL"
+          "name": "Eno Michael",
+          "url": "https://open.spotify.com/artist/4gG4TRziJfH2Tjo5fUqqdk"
+        },
+        {
+          "name": "Frank Edwards",
+          "url": "https://open.spotify.com/artist/5gOBGZay8Nt5orlQI8UDDg"
         }
       ],
-      "duration_ms": 802764,
-      "name": "Then & Now African Praise Medley",
-      "url": "https://open.spotify.com/track/4zFjkyU4ZI26KSfgaoJIG1"
+      "duration_ms": 291235,
+      "name": "Thank You Lord",
+      "url": "https://open.spotify.com/track/1VmZVKjhyh8d1jAEMMcW33"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -1325,40 +1309,20 @@
       "url": "https://open.spotify.com/track/21XV4JoPj0hTafp9Uk6QOI"
     },
     {
-      "added_at": "2026-11-20 00:01:48",
+      "added_at": "2026-10-23 00:01:22",
       "album": {
-        "name": "Omeriwo",
-        "url": "https://open.spotify.com/album/1iq5v62OmLO14qq6Q8m3Vg"
+        "name": "Then & Now African Praise Medley",
+        "url": "https://open.spotify.com/album/5ghlKAGu3dOKOsPkubwUKv"
       },
       "artists": [
         {
-          "name": "Dr Ugonma",
-          "url": "https://open.spotify.com/artist/1ezWgINGP5TC8PIOm0pSJc"
+          "name": "Henrisoul",
+          "url": "https://open.spotify.com/artist/29nYQAtysT9en4qYsRuNTL"
         }
       ],
-      "duration_ms": 262475,
-      "name": "Omeriwo",
-      "url": "https://open.spotify.com/track/6sHw5PDrt0SarVTsrSzsLR"
-    },
-    {
-      "added_at": "2026-09-25 00:01:16",
-      "album": {
-        "name": "You Are Worthy (Live)",
-        "url": "https://open.spotify.com/album/7GLUBWewijYpmWRu4G58Go"
-      },
-      "artists": [
-        {
-          "name": "Sunday Ekaidem",
-          "url": "https://open.spotify.com/artist/6XrqMdeVSpWDBzNCzzVKob"
-        },
-        {
-          "name": "E-Daniels",
-          "url": "https://open.spotify.com/artist/03upCtYnA658rlthncydHW"
-        }
-      ],
-      "duration_ms": 557226,
-      "name": "You Are Worthy - Live",
-      "url": "https://open.spotify.com/track/2HDj8uoFY2EnsxaxmIvuHN"
+      "duration_ms": 802764,
+      "name": "Then & Now African Praise Medley",
+      "url": "https://open.spotify.com/track/4zFjkyU4ZI26KSfgaoJIG1"
     },
     {
       "added_at": "2026-10-30 00:01:07",
@@ -1375,6 +1339,22 @@
       "duration_ms": 1969920,
       "name": "PRAISE EXPLOSION 4.0",
       "url": "https://open.spotify.com/track/1jkJsb3CScWADhXuqEvR9R"
+    },
+    {
+      "added_at": "2026-11-20 00:01:48",
+      "album": {
+        "name": "Omeriwo",
+        "url": "https://open.spotify.com/album/1iq5v62OmLO14qq6Q8m3Vg"
+      },
+      "artists": [
+        {
+          "name": "Dr Ugonma",
+          "url": "https://open.spotify.com/artist/1ezWgINGP5TC8PIOm0pSJc"
+        }
+      ],
+      "duration_ms": 262475,
+      "name": "Omeriwo",
+      "url": "https://open.spotify.com/track/6sHw5PDrt0SarVTsrSzsLR"
     },
     {
       "added_at": "2026-11-13 00:01:52",
@@ -1397,6 +1377,26 @@
       "url": "https://open.spotify.com/track/097s8eGUUEFjL8DxiEBOJ1"
     },
     {
+      "added_at": "2026-09-25 00:01:16",
+      "album": {
+        "name": "You Are Worthy (Live)",
+        "url": "https://open.spotify.com/album/7GLUBWewijYpmWRu4G58Go"
+      },
+      "artists": [
+        {
+          "name": "Sunday Ekaidem",
+          "url": "https://open.spotify.com/artist/6XrqMdeVSpWDBzNCzzVKob"
+        },
+        {
+          "name": "E-Daniels",
+          "url": "https://open.spotify.com/artist/03upCtYnA658rlthncydHW"
+        }
+      ],
+      "duration_ms": 557226,
+      "name": "You Are Worthy - Live",
+      "url": "https://open.spotify.com/track/2HDj8uoFY2EnsxaxmIvuHN"
+    },
+    {
       "added_at": "2026-11-20 00:01:48",
       "album": {
         "name": "ONYEKA",
@@ -1411,42 +1411,6 @@
       "duration_ms": 115865,
       "name": "ONYEKA",
       "url": "https://open.spotify.com/track/2PMxj5texqcLMi1fCEnTjS"
-    },
-    {
-      "added_at": "2026-11-13 00:01:52",
-      "album": {
-        "name": "Daalu",
-        "url": "https://open.spotify.com/album/0Upe7zeNvsi2k3YhZR8GKG"
-      },
-      "artists": [
-        {
-          "name": "Kole Light",
-          "url": "https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui"
-        }
-      ],
-      "duration_ms": 128571,
-      "name": "Daalu",
-      "url": "https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL"
-    },
-    {
-      "added_at": "2026-10-23 00:01:22",
-      "album": {
-        "name": "Jesus is Life (JIL)",
-        "url": "https://open.spotify.com/album/7shBQ7fCgyMPcApzz5HBu9"
-      },
-      "artists": [
-        {
-          "name": "Chioma Jesus",
-          "url": "https://open.spotify.com/artist/7GNY8eqnvkcMvJp1jrETa4"
-        },
-        {
-          "name": "Prinx Emmanuel",
-          "url": "https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz"
-        }
-      ],
-      "duration_ms": 263810,
-      "name": "Jesus is Life (JIL)",
-      "url": "https://open.spotify.com/track/1mSEK1rRQoejMU2ckPVoXf"
     },
     {
       "added_at": "2026-12-04 00:01:19",
@@ -1491,6 +1455,42 @@
       "duration_ms": 628504,
       "name": "My Praise - Live Recording",
       "url": "https://open.spotify.com/track/0fDkeonrdhmAxCCRS1rXQ1"
+    },
+    {
+      "added_at": "2026-11-13 00:01:52",
+      "album": {
+        "name": "Daalu",
+        "url": "https://open.spotify.com/album/0Upe7zeNvsi2k3YhZR8GKG"
+      },
+      "artists": [
+        {
+          "name": "Kole Light",
+          "url": "https://open.spotify.com/artist/7eskjtqf8pezcuh4oCfhui"
+        }
+      ],
+      "duration_ms": 128571,
+      "name": "Daalu",
+      "url": "https://open.spotify.com/track/2NhSUbUGQVpju7qqd3AgyL"
+    },
+    {
+      "added_at": "2026-10-23 00:01:22",
+      "album": {
+        "name": "Jesus is Life (JIL)",
+        "url": "https://open.spotify.com/album/7shBQ7fCgyMPcApzz5HBu9"
+      },
+      "artists": [
+        {
+          "name": "Chioma Jesus",
+          "url": "https://open.spotify.com/artist/7GNY8eqnvkcMvJp1jrETa4"
+        },
+        {
+          "name": "Prinx Emmanuel",
+          "url": "https://open.spotify.com/artist/4HzpHfHz3EznjI4icnTvRz"
+        }
+      ],
+      "duration_ms": 263810,
+      "name": "Jesus is Life (JIL)",
+      "url": "https://open.spotify.com/track/1mSEK1rRQoejMU2ckPVoXf"
     },
     {
       "added_at": "2026-09-11 00:01:55",

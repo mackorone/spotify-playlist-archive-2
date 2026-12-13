@@ -11315,6 +11315,24 @@
     },
     {
       "album": {
+        "name": "SIRIKUSUULA",
+        "url": "https://open.spotify.com/album/6DPfgLti3Ibxas8AqnS821"
+      },
+      "artists": [
+        {
+          "name": "Maurice Kirya",
+          "url": "https://open.spotify.com/artist/74irFmh7k7vfTa2QXwI729"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156774,
+      "name": "SIRIKUSUULA",
+      "url": "https://open.spotify.com/track/3rKbUFqE5GCLpp310W6kYX"
+    },
+    {
+      "album": {
         "name": "Sirubala",
         "url": "https://open.spotify.com/album/11M99Bc7YivvY8mnB899VP"
       },

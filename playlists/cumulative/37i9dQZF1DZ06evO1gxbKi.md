@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-182 songs - 9 hr 0 min
+183 songs - 9 hr 3 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@
 | [He's The Lily of the Valley](https://open.spotify.com/track/5J3KLdvasM0AjvMKSZHxoO) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Spirituals In Rhythm](https://open.spotify.com/album/0m04XubMVnvu8oKgGSgTT9) | 1:34 | 2025-09-20 | 2025-09-25 |
 | [Heaven Is Not My Home](https://open.spotify.com/track/2zPbogViWWF7oIdXHM1KHg) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [GODMOTHER OF ROCK N'ROLL](https://open.spotify.com/album/4v91jzTMDvs6pzBgLRlpRU) | 2:40 | 2025-03-02 | 2025-09-26 |
 | [His Eye Is On The Sparrow](https://open.spotify.com/track/5nJTO9vXW1w8AnwtW6V7wn) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7), [Marie Knight](https://open.spotify.com/artist/5SQDx1d1tEpptg9je4XGYS) | [The Decca Singles, Vol\. 4](https://open.spotify.com/album/1MqOy16zLy7kv7oBWLs6K5) | 3:24 | 2023-02-08 | 2023-02-20 |
+| [How About That Mess](https://open.spotify.com/track/1qccFDz1kxZgkFD84ReA6G) | [Lucky Millinder](https://open.spotify.com/artist/4tdVYQWfsBth04tc1mmQ23), [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Uptown Rumble](https://open.spotify.com/album/1d6xGAJSks11AGmvUI3CAr) | 3:19 | 2026-12-13 |  |
 | [How About You](https://open.spotify.com/track/6ZruOPBw97ZTTPeiNqMQny) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Gospel Train \(Expanded Edition\)](https://open.spotify.com/album/3OGOZW8wCyD0zj254FZ0Ei) | 3:32 | 2022-05-25 |  |
 | [How Far From God](https://open.spotify.com/track/3cN5ydsv1f5UVWIognMcRj) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7), [Sam Price Trio](https://open.spotify.com/artist/2RWOiWqyH0TkExmKSjZ9sd) | [Gospel Train \(Expanded Edition\)](https://open.spotify.com/album/0d2kYndpc9gJafJgyEVwYk) | 2:54 | 2022-05-25 |  |
 | [I Believe](https://open.spotify.com/track/71JPqZ4eIui8jWT0Bmeg1o) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Sister Rosetta Tharpe](https://open.spotify.com/album/3y9w0vx1P3uMXolaoulLxy) | 2:51 | 2022-08-27 | 2022-09-22 |
@@ -91,7 +92,7 @@
 | [Last Mile Of The Way](https://open.spotify.com/track/2t9x8kje9KrX1JmH8TB2jj) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [The Best Of Sister Rosetta Tharpe](https://open.spotify.com/album/0JxBYG03IPDAcCdNEtQq7x) | 3:36 | 2025-06-05 |  |
 | [Last Mile Of The Way](https://open.spotify.com/track/41JBvVRFAh46z8bj4L4UWv) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Precious Memories](https://open.spotify.com/album/1YHahOzmBm2OgsIx0P3fU8) | 3:39 | 2022-05-25 | 2024-07-24 |
 | [Lay Down Your Soul](https://open.spotify.com/track/0LyW55gCzG9NTIdWr5dr3X) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Singing in My Soul](https://open.spotify.com/album/7b7TVndtxsLLDqFpSbVEeI) | 2:30 | 2022-05-25 | 2022-08-14 |
-| [Let It Shine](https://open.spotify.com/track/3fXJQ6nntDXr2lUw7EfM4Z) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [The Gospel Truth \(Expanded Edition\)](https://open.spotify.com/album/7E7NjgtIcrmDqmp0FgnkSl) | 1:57 | 2022-05-25 |  |
+| [Let It Shine](https://open.spotify.com/track/3fXJQ6nntDXr2lUw7EfM4Z) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [The Gospel Truth \(Expanded Edition\)](https://open.spotify.com/album/7E7NjgtIcrmDqmp0FgnkSl) | 1:57 | 2022-05-25 | 2026-12-13 |
 | [Let It Shine](https://open.spotify.com/track/6JgOwnIBa7iZa4zMNQBKTD) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [Sister Rosetta Tharpe, Vol\. 5 \- Complete Intégrale 1953\-1957](https://open.spotify.com/album/5o5lVj8xQn4xdS6nFNl441) | 2:00 | 2026-08-26 | 2026-08-27 |
 | [Let's Be Happy](https://open.spotify.com/track/6VTlKmGiqXlWYHVLXdbI9j) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [The Gospel Truth \(Expanded Edition\)](https://open.spotify.com/album/7E7NjgtIcrmDqmp0FgnkSl) | 2:17 | 2025-10-29 | 2025-10-30 |
 | [Move On Up A Little Higher \- Pt\. 1 & 2](https://open.spotify.com/track/4T1b4VKS2sJPDz0rgmVotp) | [Sister Rosetta Tharpe](https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7) | [The Decca Singles, Vol\. 3](https://open.spotify.com/album/4RrvoXYcDS4fd9E98jsJ7T) | 5:29 | 2022-05-25 | 2024-07-29 |

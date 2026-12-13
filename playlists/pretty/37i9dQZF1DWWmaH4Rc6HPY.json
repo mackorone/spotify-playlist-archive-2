@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Rock para cantar en todos lados! Sabino en portada.",
-  "num_followers": 40506,
+  "num_followers": 40512,
   "original_name": "Pop Rock Latino",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPwXUPRpJgzwqsyJEA8cPicEnhP7",
+  "snapshot_id": "AAAAAHAZBS6H+YGmuP5kqCIAHlNS7aEi",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:17",
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Mismo Equipo",
-        "url": "https://open.spotify.com/album/3DRj60LZXcFq8xhIuDI05O"
-      },
-      "artists": [
-        {
-          "name": "Los Claxons",
-          "url": "https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf"
-        }
-      ],
-      "duration_ms": 280733,
-      "name": "Mismo Equipo",
-      "url": "https://open.spotify.com/track/6mhPIHBGJC5Np4iVpN4qfD"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "qu\u00e9 ves en m\u00ed? / interesante",
         "url": "https://open.spotify.com/album/4tcCh5G7uvLuG7MCC7M9pw"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 204257,
       "name": "qu\u00e9 ves en m\u00ed?",
       "url": "https://open.spotify.com/track/0LNgaUgNSqZp0CsxDPRU8I"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "Mismo Equipo",
+        "url": "https://open.spotify.com/album/3DRj60LZXcFq8xhIuDI05O"
+      },
+      "artists": [
+        {
+          "name": "Los Claxons",
+          "url": "https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf"
+        }
+      ],
+      "duration_ms": 280733,
+      "name": "Mismo Equipo",
+      "url": "https://open.spotify.com/track/6mhPIHBGJC5Np4iVpN4qfD"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -863,22 +863,6 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
-        "name": "Condiciones de vuelo",
-        "url": "https://open.spotify.com/album/0V4SBzfbEbf7gkySUA8n42"
-      },
-      "artists": [
-        {
-          "name": "Los Claxons",
-          "url": "https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf"
-        }
-      ],
-      "duration_ms": 251733,
-      "name": "Llorando en Pel\u00edculas",
-      "url": "https://open.spotify.com/track/5sj2tefgjNVgkvtiyvyWzW"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
         "name": "Poder Quererme",
         "url": "https://open.spotify.com/album/4o47GmQFZxJK2fcaTMu9gF"
       },
@@ -891,6 +875,22 @@
       "duration_ms": 266447,
       "name": "Poder Quererme",
       "url": "https://open.spotify.com/track/4YvBNOLXZwD2wIojl2mKqa"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
+        "name": "Condiciones de vuelo",
+        "url": "https://open.spotify.com/album/0V4SBzfbEbf7gkySUA8n42"
+      },
+      "artists": [
+        {
+          "name": "Los Claxons",
+          "url": "https://open.spotify.com/artist/4AgfaZvOiSS97uy5ekQ7bf"
+        }
+      ],
+      "duration_ms": 251733,
+      "name": "Llorando en Pel\u00edculas",
+      "url": "https://open.spotify.com/track/5sj2tefgjNVgkvtiyvyWzW"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1147,6 +1147,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "La vida de Nadie",
+        "url": "https://open.spotify.com/album/3zzUdNCdGCDobDktA3v6yi"
+      },
+      "artists": [
+        {
+          "name": "Besmaya",
+          "url": "https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97"
+        }
+      ],
+      "duration_ms": 167943,
+      "name": "Nadie",
+      "url": "https://open.spotify.com/track/2Dsf9be24UFTl9dcdKeBb5"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "Har\u00e9 lo que me pidas",
         "url": "https://open.spotify.com/album/024FLAMfTOoPYGweO8Cjmt"
       },
@@ -1163,22 +1179,6 @@
       "duration_ms": 230000,
       "name": "Har\u00e9 lo que me pidas",
       "url": "https://open.spotify.com/track/5XyfjGMnDT3qVrecOG0A1X"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "La vida de Nadie",
-        "url": "https://open.spotify.com/album/3zzUdNCdGCDobDktA3v6yi"
-      },
-      "artists": [
-        {
-          "name": "Besmaya",
-          "url": "https://open.spotify.com/artist/1yk1KXKWdvXVUC1TLAnO97"
-        }
-      ],
-      "duration_ms": 167943,
-      "name": "Nadie",
-      "url": "https://open.spotify.com/track/2Dsf9be24UFTl9dcdKeBb5"
     },
     {
       "added_at": "2026-12-04 06:00:17",
@@ -1287,6 +1287,22 @@
     {
       "added_at": "2026-12-04 06:00:17",
       "album": {
+        "name": "Los mejores a\u00f1os de nuestra vida",
+        "url": "https://open.spotify.com/album/0vgA7E6cinrPHGrBF9Qbzo"
+      },
+      "artists": [
+        {
+          "name": "Hombres G",
+          "url": "https://open.spotify.com/artist/60uh2KYYSCqAgJNxcU4DA0"
+        }
+      ],
+      "duration_ms": 257488,
+      "name": "Los mejores a\u00f1os de nuestra vida",
+      "url": "https://open.spotify.com/track/2gefFE6cOjYJ9n4QHUOzan"
+    },
+    {
+      "added_at": "2026-12-04 06:00:17",
+      "album": {
         "name": "Quiero saber si es amor (feat. Joy)",
         "url": "https://open.spotify.com/album/33hSdcOl6uiBMEtmRvAVGx"
       },
@@ -1303,22 +1319,6 @@
       "duration_ms": 267238,
       "name": "Quiero saber si es amor (feat. Joy)",
       "url": "https://open.spotify.com/track/7eCEgiZZkQXtLtfZWaOBOv"
-    },
-    {
-      "added_at": "2026-12-04 06:00:17",
-      "album": {
-        "name": "Quito",
-        "url": "https://open.spotify.com/album/3R4TPnl5iUd2lXL8zMO4pY"
-      },
-      "artists": [
-        {
-          "name": "Alex Ponce",
-          "url": "https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO"
-        }
-      ],
-      "duration_ms": 179527,
-      "name": "Quito",
-      "url": "https://open.spotify.com/track/5I7HzntcnFHekSHJNrngcn"
     }
   ],
   "unique_name": "Pop Rock Latino",

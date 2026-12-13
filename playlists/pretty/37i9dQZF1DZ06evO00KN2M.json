@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 1194709,
+  "num_followers": 1194818,
   "original_name": "This Is Fleetwood Mac",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAABUjQMO/uSrDVG+KDLFqSoN",
+  "snapshot_id": "axs9AAAAAAAywewEmv9LXnM5g/Sah4qk",
   "tracks": [
     {
       "added_at": null,
@@ -555,22 +555,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Tusk (2015 Remaster)",
-        "url": "https://open.spotify.com/album/5FIN8pyPVx8ggNs5jQ86Re"
-      },
-      "artists": [
-        {
-          "name": "Fleetwood Mac",
-          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
-        }
-      ],
-      "duration_ms": 294053,
-      "name": "Angel - 2015 Remaster",
-      "url": "https://open.spotify.com/track/6HKx5ERVgH7NYmYo9iAlMH"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mirage (Deluxe Edition)",
         "url": "https://open.spotify.com/album/1dZNgJ3Gh3wp6ohzk29JUG"
       },
@@ -583,6 +567,22 @@
       "duration_ms": 190377,
       "name": "That's Alright - 2016 Remaster",
       "url": "https://open.spotify.com/track/01Ad3YljWv9gfMVYpn6cL7"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Tusk (2015 Remaster)",
+        "url": "https://open.spotify.com/album/5FIN8pyPVx8ggNs5jQ86Re"
+      },
+      "artists": [
+        {
+          "name": "Fleetwood Mac",
+          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+        }
+      ],
+      "duration_ms": 294053,
+      "name": "Angel - 2015 Remaster",
+      "url": "https://open.spotify.com/track/6HKx5ERVgH7NYmYo9iAlMH"
     },
     {
       "added_at": null,
@@ -699,22 +699,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Bare Trees",
-        "url": "https://open.spotify.com/album/4yjFzAgg5VcidLwoZiQmbi"
-      },
-      "artists": [
-        {
-          "name": "Fleetwood Mac",
-          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
-        }
-      ],
-      "duration_ms": 190666,
-      "name": "Sunny Side of Heaven",
-      "url": "https://open.spotify.com/track/3kpH1izy0QrjIDBFbz83YD"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Mystery to Me",
         "url": "https://open.spotify.com/album/7MprjyJe4SD8Sq9Nn7oYD5"
       },
@@ -731,8 +715,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rumours (Super Deluxe)",
-        "url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu"
+        "name": "Bare Trees",
+        "url": "https://open.spotify.com/album/4yjFzAgg5VcidLwoZiQmbi"
       },
       "artists": [
         {
@@ -740,9 +724,9 @@
           "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
         }
       ],
-      "duration_ms": 48373,
-      "name": "Intro - Live 1977",
-      "url": "https://open.spotify.com/track/7iPabscOgrBuDkjZAvOVRD"
+      "duration_ms": 190666,
+      "name": "Sunny Side of Heaven",
+      "url": "https://open.spotify.com/track/3kpH1izy0QrjIDBFbz83YD"
     },
     {
       "added_at": null,
@@ -759,6 +743,22 @@
       "duration_ms": 233360,
       "name": "Need Your Love So Bad",
       "url": "https://open.spotify.com/track/6J1NKcC7xlbz5yrATZZ1X0"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rumours (Super Deluxe)",
+        "url": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu"
+      },
+      "artists": [
+        {
+          "name": "Fleetwood Mac",
+          "url": "https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X"
+        }
+      ],
+      "duration_ms": 48373,
+      "name": "Intro - Live 1977",
+      "url": "https://open.spotify.com/track/7iPabscOgrBuDkjZAvOVRD"
     },
     {
       "added_at": null,

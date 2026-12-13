@@ -2071,6 +2071,28 @@
     },
     {
       "album": {
+        "name": "Banda Vallarta Show en Vivo Fiebre Grupera (En Vivo)",
+        "url": "https://open.spotify.com/album/5mnxLlK6fA0R3olD5teRbD"
+      },
+      "artists": [
+        {
+          "name": "Gardel Live",
+          "url": "https://open.spotify.com/artist/7uxfn7YmT1YumYWKxRYXp3"
+        },
+        {
+          "name": "Banda Vallarta Show",
+          "url": "https://open.spotify.com/artist/2x0jMwWdICvSU2qqAh30h5"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168966,
+      "name": "Prov\u00f3came - En Vivo",
+      "url": "https://open.spotify.com/track/5gDri7WgLJLYlW7dpyfWwy"
+    },
+    {
+      "album": {
         "name": "Te Ves Bien Buena....",
         "url": "https://open.spotify.com/album/2ZTXAvGzM5zhmtImL9G2CJ"
       },

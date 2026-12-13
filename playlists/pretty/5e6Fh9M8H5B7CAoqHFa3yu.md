@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,007 songs - 7 day 6 hr 16 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,009 songs - 7 day 7 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3015,5 +3015,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3005 | [La Música te Salva](https://open.spotify.com/track/7w4tX0c9pbRvoKpRZBOIVr) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:12 |
 | 3006 | [Que Bonita es la Vida](https://open.spotify.com/track/5e9wuQkR4fWDFVcxl0LgUP) | [BORDONADO](https://open.spotify.com/artist/3SGH5JptdqoFlk1jN8rtfl) | [Quédate Aquí](https://open.spotify.com/album/7pReKFK8Bmo8OivLylk33v) | 3:44 |
 | 3007 | [Slapback](https://open.spotify.com/track/7jj42ikM0cCmEPZZSGh2ZU) | [Ben's Imaginary Band](https://open.spotify.com/artist/5kuY8JKeaeTXlzO9TDn3aa) | [Trust LP](https://open.spotify.com/album/6Pypa7odzmqNdXJNfrN59j) | 2:57 |
+| 3008 | [The Eyes Never Lie](https://open.spotify.com/track/6KuQsHEhMJx3p60t6IWJI0) | [RamShackle](https://open.spotify.com/artist/0io5dV4KEggh6b7TR1EOPV) | [The Eyes Never Lie](https://open.spotify.com/album/2rKK7WMQbUlSxj6TFXaVIu) | 3:53 |
+| 3009 | [PIANO PULSE Ep 73 \| Cowboii: Life in the Township, Gipa Entertainment, and the Cowboii Grooves Concept](https://open.spotify.com/episode/1OGlTcYDTJpGpmvYQh7MMg) | [Podcast and Chill with MacG](https://open.spotify.com/show/4yen4bo4GLiP8luRt0LeWN) | [Podcast and Chill with MacG](https://open.spotify.com/album/4yen4bo4GLiP8luRt0LeWN) | 1:08:57 |
 
-Snapshot ID: `AAAMjIHhb8ukXPjV+fO8IEQ5FZyr1SFy`
+Snapshot ID: `AAAMjr0rq6DnnabXQUXMgPqVl7jyiHSS`

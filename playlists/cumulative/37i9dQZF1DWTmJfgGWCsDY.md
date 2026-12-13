@@ -4,7 +4,7 @@
 
 > This is Singeli\. High energy dance music echoing throughout the streets of Tanzania\. Cover: Dayoo
 
-196 songs - 12 hr 43 min
+197 songs - 12 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@
 | [EX wangu \- Remix](https://open.spotify.com/track/1Nel9Cc2vqiK7lTj31ngMk) | [Hamisa Mobetto](https://open.spotify.com/artist/3LFryQzJgUAZKT0cBNwNiE), [Seneta Kilaka](https://open.spotify.com/artist/08cahcqwOPJ75FlSiFaRP8) | [EX wangu \(Remix\)](https://open.spotify.com/album/1N0TIGGTYrg5iXOoIzcloI) | 4:41 | 2022-08-05 | 2024-09-17 |
 | [Ganda](https://open.spotify.com/track/3jLHB3D1Nk2eH15et5avoL) | [Mzee wa Bwax](https://open.spotify.com/artist/15gV1NHna8kwzsNzmXaRU9), [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm) | [Ganda](https://open.spotify.com/album/3fouXgLz0yUNZzTUuQnFW8) | 3:16 | 2025-07-24 |  |
 | [Gharama](https://open.spotify.com/track/6cn01Swy0waWynPq386WBp) | [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm) | [Gharama](https://open.spotify.com/album/29sb0w3N8Ai0DwCK7aOlhz) | 3:31 | 2025-02-20 |  |
-| [GUGO](https://open.spotify.com/track/4AzK6l6gNs5OZXYlHIK8J5) | [Mavokali](https://open.spotify.com/artist/5EIk6BWcEKUeHgmM0vD0cX) | [GUGO](https://open.spotify.com/album/0ScNdVwWbHmSB9ni9bcxiv) | 2:17 | 2025-10-16 |  |
+| [GUGO](https://open.spotify.com/track/4AzK6l6gNs5OZXYlHIK8J5) | [Mavokali](https://open.spotify.com/artist/5EIk6BWcEKUeHgmM0vD0cX) | [GUGO](https://open.spotify.com/album/0ScNdVwWbHmSB9ni9bcxiv) | 2:17 | 2025-10-16 | 2026-12-13 |
 | [Hainaga Ushemeji](https://open.spotify.com/track/2OoeAMK3VrCOGEgXYGRhCv) | [Man Fongo](https://open.spotify.com/artist/38ropMxF0HdRPvyMDxyJr4) | [Hainaga Ushemeji](https://open.spotify.com/album/6StWMcZ0mnlVtrNiHAf4X6) | 4:56 | 2022-08-05 |  |
 | [Happy birthday](https://open.spotify.com/track/0R6oXQVpok1JyslT10iSOc) | [Dogo Elisha](https://open.spotify.com/artist/5CG6UhfNKkswvBkUwQ5P13), [Kidakizo mc](https://open.spotify.com/artist/4GYDHnFqD8GIVjcUUVP68N) | [Happy birthday](https://open.spotify.com/album/3S9D7KEC7KwQRJt43hbfmp) | 3:31 | 2023-06-01 | 2025-07-30 |
 | [Hassan \- Remix](https://open.spotify.com/track/03pKKLlGh9Yr5M8HMBPvDO) | [Meja Kunta](https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku), [Chidi Beenz](https://open.spotify.com/artist/4GFb7Q4qF3Jg3lchid0aYJ), [MABANTU](https://open.spotify.com/artist/41d5wDbsNkjpFaRI7jUHl8), [Mushizo](https://open.spotify.com/artist/68MieBHZqK94WaEFndijnv) | [Hassan \(Remix\)](https://open.spotify.com/album/7p8n98oF0211qkAvcmrk9F) | 3:51 | 2024-09-12 | 2024-10-04 |
@@ -57,6 +57,7 @@
 | [Kama Ujui Utajua](https://open.spotify.com/track/6iKP8zbTqb5YqL3dp38qXY) | [Platform](https://open.spotify.com/artist/6b4FmhYEMo14E648KMF8Md), [Balaa MC](https://open.spotify.com/artist/4LKJiY9cqptOjiMqwc5gnR) | [Kama Ujui Utajua](https://open.spotify.com/album/6T0zppzQN9AM5zfAIYlkZs) | 3:59 | 2022-08-05 |  |
 | [Kamaliza \(feat\. Sholo Mwamba\)](https://open.spotify.com/track/34qqd0XRPpY9BcNbtocCRp) | [Harmonize](https://open.spotify.com/artist/1eCaedusgydlcn69blHOvL), [Sholo Mwamba](https://open.spotify.com/artist/49Moorcln5j7DWi8eEA50T) | [High School](https://open.spotify.com/album/3z6kTovG8bmftnLzrmCLWu) | 5:08 | 2022-08-05 |  |
 | [Kawaida](https://open.spotify.com/track/2OX2XuzszykpmPMggvG4gY) | [Sholo Mwamba](https://open.spotify.com/artist/49Moorcln5j7DWi8eEA50T) | [Kawaida](https://open.spotify.com/album/27adM18YiFgeDsfKNHA4kh) | 3:45 | 2025-08-21 | 2025-11-11 |
+| [Kidebe](https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7) | [Dogo Janja](https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS) | [Kidebe](https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh) | 3:39 | 2026-12-11 |  |
 | [Kidimbwi](https://open.spotify.com/track/5X2Ah5XTeVnysfZMh5ilY9) | [Meja Kunta](https://open.spotify.com/artist/3yvoOWoxvT5Pq5OHc2Mjku) | [Kidimbwi](https://open.spotify.com/album/75CObft7TmFOtbAUabkTrm) | 6:13 | 2022-08-05 | 2023-12-24 |
 | [Kidonda](https://open.spotify.com/track/69d5UucEEcnbC0NryJ7bcj) | [Dulla Makabila](https://open.spotify.com/artist/1rVjPBFl9JlzgEO5P0RL8u), [Jay Melody](https://open.spotify.com/artist/58JfjeSwt2vRDspRRp1b70) | [Kidonda](https://open.spotify.com/album/1XHzFCtypSFD8UWG61k2Sb) | 3:58 | 2026-05-28 |  |
 | [Kijitu](https://open.spotify.com/track/1WHmt1c3JRczbNlrZdzEZ7) | [D Voice](https://open.spotify.com/artist/1IHsv9k444AnzTuju82Asm) | [Kijitu](https://open.spotify.com/album/6znnG8RlGTPpjUUAGuCT6K) | 2:16 | 2024-05-16 | 2025-08-29 |

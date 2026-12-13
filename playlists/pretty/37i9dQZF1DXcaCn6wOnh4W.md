@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 9,830 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,217 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,8 +16,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 6 | [Wanna Be Startin' Somethin'](https://open.spotify.com/track/1hu2s7qkm5bo03eODpRQO3) | [Michael Jackson](https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm) | [Thriller](https://open.spotify.com/album/2ANVost0y2y52ema1E9xAZ) | 6:03 |
 | 7 | [I Ran \(So Far Away\)](https://open.spotify.com/track/6vKVuBeExHlEh9cZ8Ppk8t) | [A Flock Of Seagulls](https://open.spotify.com/artist/0uAjBatvB4ubpd4kCfjmNt) | [A Flock of Seagulls](https://open.spotify.com/album/2k90goIwuujO5w5vcc2Y47) | 5:04 |
 | 8 | [Never Too Much](https://open.spotify.com/track/3nFJbZCHP4d9vduKjJLdBL) | [Luther Vandross](https://open.spotify.com/artist/19y5MFBH7gohEdGwKM7QsP) | [Never Too Much](https://open.spotify.com/album/1B4oPgG5ljWTRxsKcTHAYn) | 3:50 |
-| 9 | [Waiting for a Girl like You](https://open.spotify.com/track/2OgVsp77En2nju8pnCieVU) | [Foreigner](https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN) | [4 \(Expanded\)](https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu) | 4:52 |
-| 10 | [Out of Touch](https://open.spotify.com/track/7o67roCVsFiCt7Cf0ZLOJq) | [Daryl Hall & John Oates](https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H) | [The Very Best of Daryl Hall / John Oates](https://open.spotify.com/album/4tUyNf5dGXwY4TaMaxwhqF) | 4:09 |
+| 9 | [Out of Touch](https://open.spotify.com/track/7o67roCVsFiCt7Cf0ZLOJq) | [Daryl Hall & John Oates](https://open.spotify.com/artist/77tT1kLj6mCWtFNqiOmP9H) | [The Very Best of Daryl Hall / John Oates](https://open.spotify.com/album/4tUyNf5dGXwY4TaMaxwhqF) | 4:09 |
+| 10 | [Waiting for a Girl like You](https://open.spotify.com/track/2OgVsp77En2nju8pnCieVU) | [Foreigner](https://open.spotify.com/artist/6IRouO5mvvfcyxtPDKMYFN) | [4 \(Expanded\)](https://open.spotify.com/album/2Pw51hAGvWpTA3AYl2WVuu) | 4:52 |
 | 11 | [Missing You](https://open.spotify.com/track/1Qrdlkgg9I4J7r3P4kZNwr) | [John Waite](https://open.spotify.com/artist/2TPyCsRoh2tjeZLTQ2ojlj) | [No Brakes](https://open.spotify.com/album/65Uo74eW8L3zXUxSOlSm6H) | 4:29 |
 | 12 | [Broken Wings](https://open.spotify.com/track/78FHUZRbFDCG6VkRAQdFLm) | [Mr\. Mister](https://open.spotify.com/artist/7Bah8E0kCETqEpAHI6CPzQ) | [Welcome To The Real World](https://open.spotify.com/album/682sQ449vmcJXS2AGIMrsl) | 5:43 |
 | 13 | [Gold](https://open.spotify.com/track/2X9fsxb6O6bYEopJYmUbNC) | [Spandau Ballet](https://open.spotify.com/artist/2urZrEdsq72kx0UzfYN8Yv) | [Gold \- The Best of Spandau Ballet](https://open.spotify.com/album/5UUutTu9xlQnG9duYrIIW7) | 3:51 |
@@ -69,8 +69,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 59 | [The Message \(Re\-Recorded\)](https://open.spotify.com/track/2kAm4eFWdFzzNnEDqJWvhs) | [Grandmaster Flash & The Furious Five](https://open.spotify.com/artist/5hQCwevTf03u1rECrRMeop) | [101 '80s Hits \- New Wave, Old School Hip Hop, Hair Metal, Pop & Rock](https://open.spotify.com/album/3GEXZ6g3tSqMRxzcSwKrU5) | 4:24 |
 | 60 | [Maracaibo Oriental](https://open.spotify.com/track/5tY7jEthVDFHoy7ddyzil7) | [Beny Moré](https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw) | [Me Gusta Mas El Son \-The Originals](https://open.spotify.com/album/6PEVxbSCjvxd4Eu6YqWXmY) | 3:07 |
 | 61 | [Jamay](https://open.spotify.com/track/7gqK69zw4A9js4dFV29zsL) | [Xavier Cugat & His Orchestra](https://open.spotify.com/artist/21ITs4QPuaOJIBhzvyLbnA) | [The Original Latin Dance King](https://open.spotify.com/album/2zOYdN342vuW94LBZ4EvzE) | 2:39 |
-| 62 | [The Bull Is Wrong](https://open.spotify.com/track/6qdFjueko3oLIld1AlmP8O) | [Alpha Banditos](https://open.spotify.com/artist/4bWqRCss4czS9HEcUBc5Nm) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 3:42 |
-| 63 | [The Smurf](https://open.spotify.com/track/6SfkKjkuHqxdDcOhDfIr2T) | [Tyrone Brunson](https://open.spotify.com/artist/2iOW6LuBHr1Qzb9gtu6ZMn) | [Sticky Situation \(Expanded\)](https://open.spotify.com/album/3xkIqTjIIytRAA3IZYM4ts) | 6:14 |
+| 62 | [The Smurf](https://open.spotify.com/track/6SfkKjkuHqxdDcOhDfIr2T) | [Tyrone Brunson](https://open.spotify.com/artist/2iOW6LuBHr1Qzb9gtu6ZMn) | [Sticky Situation \(Expanded\)](https://open.spotify.com/album/3xkIqTjIIytRAA3IZYM4ts) | 6:14 |
+| 63 | [The Bull Is Wrong](https://open.spotify.com/track/6qdFjueko3oLIld1AlmP8O) | [Alpha Banditos](https://open.spotify.com/artist/4bWqRCss4czS9HEcUBc5Nm) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 3:42 |
 | 64 | [Mambo Mucho Mambo](https://open.spotify.com/track/7gbkIYdeIDh4hu4gdJzbbT) | [Machito & His Afro Cubans](https://open.spotify.com/artist/48uvJVs3amPDYGr4EZoRg9) | [The Very Best Of](https://open.spotify.com/album/48YilQcCYkxqCT7r6qTNVK) | 3:03 |
 | 65 | [Cumin' Atcha Live](https://open.spotify.com/track/0k9YLvPLt8l6RGxuQAW9YP) | [Tesla](https://open.spotify.com/artist/0dgnITyIAN4NrmUVisvxHU) | [Gold](https://open.spotify.com/album/7AQOyPpyggqttJKTDWIZqK) | 4:27 |
 | 66 | [Magic's Wand](https://open.spotify.com/track/36NJUiNewXaHmAEln2KG0Z) | [Whodini](https://open.spotify.com/artist/4dBOV77d0Fy9KcTZkieXcu) | [Funky Beat: The Best Of Whodini](https://open.spotify.com/album/4ZBTpx9ju9NzpId9WZMBph) | 5:37 |

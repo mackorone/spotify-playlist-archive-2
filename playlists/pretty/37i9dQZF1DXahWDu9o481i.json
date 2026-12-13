@@ -1,12 +1,12 @@
 {
   "description": "The best new songs of the month, handpicked by Spotify editors. Cover: Julien Baker",
-  "num_followers": 125778,
+  "num_followers": 125780,
   "original_name": "Editors' Picks: Best Songs of November",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANGcOUuTFompFG+RUIB/bPq6Wg63",
+  "snapshot_id": "AAAAAABHXzl2u2jiiYwJigZK/bYe8okB",
   "tracks": [
     {
       "added_at": "2026-12-03 21:21:09",
@@ -767,22 +767,18 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "iD",
-        "url": "https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83"
+        "name": "afraid to feel",
+        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
       },
       "artists": [
         {
-          "name": "Evar",
-          "url": "https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la"
-        },
-        {
-          "name": "EQ",
-          "url": "https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD"
+          "name": "ktmelodies",
+          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
         }
       ],
-      "duration_ms": 125373,
-      "name": "PLAY ME",
-      "url": "https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF"
+      "duration_ms": 131428,
+      "name": "i havent heard from u in days",
+      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -803,18 +799,22 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "afraid to feel",
-        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
+        "name": "iD",
+        "url": "https://open.spotify.com/album/4lQn6FJQ0tYewK6OaKYW83"
       },
       "artists": [
         {
-          "name": "ktmelodies",
-          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
+          "name": "Evar",
+          "url": "https://open.spotify.com/artist/0YWTSwecJ4cKrEQjrh46la"
+        },
+        {
+          "name": "EQ",
+          "url": "https://open.spotify.com/artist/1B8ycQsEGw3fUTkzWs5kFD"
         }
       ],
-      "duration_ms": 131428,
-      "name": "i havent heard from u in days",
-      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
+      "duration_ms": 125373,
+      "name": "PLAY ME",
+      "url": "https://open.spotify.com/track/4FzVSlf2EpTfm6jJhz5TYF"
     },
     {
       "added_at": "2026-12-03 21:21:09",

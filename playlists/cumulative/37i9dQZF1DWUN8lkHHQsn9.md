@@ -4,7 +4,7 @@
 
 > Bądź sobą ✨ Posłuchaj głosu polskich artystów LGBTQIA+\. Cover:  <a href="spotify:artist:2uJ59FpkNK76iqMlZSUtkM">agatheanneg</a>
 
-480 songs - 1 day 2 hr 1 min
+481 songs - 1 day 2 hr 5 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -350,7 +350,7 @@
 | [Randomowe noce](https://open.spotify.com/track/2cnLvmsaqXJ46GVbtd6qtR) | [MAJA](https://open.spotify.com/artist/7qAu2kYGjO28g0CJERiQhM) | [Randomowe noce](https://open.spotify.com/album/5nMxp5U3ENlLByqe6vWNTv) | 2:16 | 2024-03-11 | 2025-05-13 |
 | [Reach](https://open.spotify.com/track/5Qh5dgVlsM9wAC8CczAq3G) | [Catz 'n Dogz](https://open.spotify.com/artist/5tYqFEuFELxnJZgGmmsfSh) | [Reach](https://open.spotify.com/album/4qfKKvcWUcxJLsw1CcRfiy) | 3:38 | 2023-01-24 | 2023-07-11 |
 | [Red Flag](https://open.spotify.com/track/7CaxmQCb4APvMLQaVJhCTR) | [Kamil Kempiński](https://open.spotify.com/artist/4GUR4UKtbNQiAV2h5qV2df) | [Red Flag](https://open.spotify.com/album/5ogmBRaKh9KkVRZycRnP1u) | 2:48 | 2022-06-01 |  |
-| [Redflag](https://open.spotify.com/track/6R8q1aKY1brD36ZUiIhraf) | [Pan Mariuszek](https://open.spotify.com/artist/3aIzQGnu1l0eCZSNTsl3W9) | [Redflag](https://open.spotify.com/album/0XflPg1Qa2UR9dWV3wZg2s) | 3:04 | 2026-06-08 |  |
+| [Redflag](https://open.spotify.com/track/6R8q1aKY1brD36ZUiIhraf) | [Pan Mariuszek](https://open.spotify.com/artist/3aIzQGnu1l0eCZSNTsl3W9) | [Redflag](https://open.spotify.com/album/0XflPg1Qa2UR9dWV3wZg2s) | 3:04 | 2026-06-08 | 2026-12-13 |
 | [Reżyser](https://open.spotify.com/track/57ncBsP6ntAniZygJhDVDl) | [Filip Sterne](https://open.spotify.com/artist/1UIsVRTEON2C0CmFKGnmOw) | [Reżyser](https://open.spotify.com/album/5JdAFKD7E59vMwZQLJQaSd) | 2:58 | 2024-02-12 | 2025-02-11 |
 | [Rise](https://open.spotify.com/track/1MmIVXWV7tldbdqdmK2YH7) | [Zamilska](https://open.spotify.com/artist/5spFDEIIv5V1yEHxIBStKH) | [Undone](https://open.spotify.com/album/18XoNEtXXRrJyP9XJoQY3h) | 3:57 | 2024-06-10 | 2024-10-08 |
 | [Rodeo](https://open.spotify.com/track/7757YVXBXfK8wF82Lkfc92) | [Agata Karczewska](https://open.spotify.com/artist/3F59TScUxGWsl0aG7Vmqx2) | [Rodeo](https://open.spotify.com/album/0e71KflqBG790HkG7j5DgL) | 4:15 | 2024-05-06 |  |
@@ -487,6 +487,7 @@
 | [Światła Lamp](https://open.spotify.com/track/1X6LyZBmgjXBpaJyR11z6D) | [Zawadzki](https://open.spotify.com/artist/5n9VtqOD2WpsEHeCdTCLKt) | [Światła Lamp](https://open.spotify.com/album/2ZcmKJQ5Ts00yz1IaKZkMo) | 2:44 | 2023-09-11 | 2024-09-10 |
 | [Święta Betsy](https://open.spotify.com/track/0XIIxpVMZGwXbS8ToJYCvQ) | [Aljas](https://open.spotify.com/artist/6Vkhs9MXgzLQ88k1rMay1a) | [Święta Betsy](https://open.spotify.com/album/7iw76Co0zt3h9kDmhT3U6B) | 2:49 | 2023-05-31 | 2023-10-10 |
 | [Święto Narodowe](https://open.spotify.com/track/2isoNskBIlVMFbtxCM7wTH) | [Izabela Zabielska](https://open.spotify.com/artist/04HwAPYr2hTMLjDVrpewQZ) | [Święto Narodowe](https://open.spotify.com/album/5ayyD3opaMhig7b8Cc9CRc) | 1:55 | 2023-06-20 | 2023-08-08 |
+| [Święty spokój](https://open.spotify.com/track/2hw2Xp5OnqQ9OWQAlFuwYD) | [Pan Mariuszek](https://open.spotify.com/artist/3aIzQGnu1l0eCZSNTsl3W9) | [Święty spokój](https://open.spotify.com/album/52fFuGo5vtR3PXeUlDETg7) | 3:51 | 2026-12-07 |  |
 | [żałuj że nie może być cię dziś tu.](https://open.spotify.com/track/3rPP9H74E3MI6Qo49lNhwP) | [27.Fuckdemons](https://open.spotify.com/artist/2FhI5QfUYl5iIlUog9HHEw) | [MOJA EUFORIA EP](https://open.spotify.com/album/0ZXYNAqajYjAA72rD7zH0p) | 3:16 | 2025-06-02 |  |
 
 \*This playlist was first scraped on 2021-12-28. Prior content cannot be recovered.

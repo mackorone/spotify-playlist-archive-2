@@ -86,7 +86,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 252693,
       "name": "A Coro",
       "url": "https://open.spotify.com/track/1lKEEDNsqdVcF2pD8zYjqO"
@@ -120,7 +120,7 @@
       ],
       "date_added": "2026-07-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 312866,
       "name": "A Coro - En Vivo",
       "url": "https://open.spotify.com/track/4x79biRWWDHilrtzoI1Qsj"
@@ -319,6 +319,24 @@
     },
     {
       "album": {
+        "name": "Amigas & Pijamada",
+        "url": "https://open.spotify.com/album/45gss0VPxPdRC5x4ta5lEc"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190373,
+      "name": "Amor Ordinario",
+      "url": "https://open.spotify.com/track/2illVjcSJUcvXh0hg2fV6N"
+    },
+    {
+      "album": {
         "name": "CHILDSTAR",
         "url": "https://open.spotify.com/album/7HgMhV3EUrhCvEWgwNzdYH"
       },
@@ -414,6 +432,28 @@
       "duration_ms": 216613,
       "name": "Azul Como El Cielo",
       "url": "https://open.spotify.com/track/4VcZEDgmzHll1eKhY8OzyW"
+    },
+    {
+      "album": {
+        "name": "Cl\u00e1sicos de Cuna",
+        "url": "https://open.spotify.com/album/26Mie4crEmuWPq3iGbkxXU"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Tatiana",
+          "url": "https://open.spotify.com/artist/60alJNnwGVBdNXrx4kOfW0"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216613,
+      "name": "Azul Como El Cielo",
+      "url": "https://open.spotify.com/track/789JcJns6FfSw5TFiDPjcT"
     },
     {
       "album": {
@@ -537,6 +577,24 @@
     },
     {
       "album": {
+        "name": "Fiesta Picante Vol. 4",
+        "url": "https://open.spotify.com/album/7lrvx4PqMFGNXW9W6Cb8oN"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161813,
+      "name": "Calla T\u00fa",
+      "url": "https://open.spotify.com/track/2m18GJBDCUJw1E4WP0qBy5"
+    },
+    {
+      "album": {
         "name": "K.O.",
         "url": "https://open.spotify.com/album/5y5Qud31YIPnxbVjzojvmK"
       },
@@ -570,7 +628,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 220600,
       "name": "Caminos De Luz",
       "url": "https://open.spotify.com/track/72LXdr5YUCB2s2wxYHuhcQ"
@@ -613,6 +671,24 @@
     },
     {
       "album": {
+        "name": "Desata La Energ\u00eda Al 100 Vol. 5",
+        "url": "https://open.spotify.com/album/48GAGkJIV04OZMtZh9hzcg"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 160413,
+      "name": "Contigo",
+      "url": "https://open.spotify.com/track/21tgiHKm1j0DGfKZQ6MZ8x"
+    },
+    {
+      "album": {
         "name": "Disney Princesas: Canciones de las Princesas",
         "url": "https://open.spotify.com/album/3nDUYzBoVY7wDSRAtyKgR0"
       },
@@ -624,7 +700,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 148573,
       "name": "Cu\u00e1ndo empezar\u00e9 a vivir",
       "url": "https://open.spotify.com/track/01U7QYOVuLq4awzs5Z7z4s"
@@ -664,7 +740,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 205733,
       "name": "Dame Corazon",
       "url": "https://open.spotify.com/track/3XcowngSbS2cfi1FUMs3xr"
@@ -854,7 +930,7 @@
       ],
       "date_added": "2026-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 187906,
       "name": "El Cielo En Brazos De Pap\u00e1",
       "url": "https://open.spotify.com/track/20vs9G7JnvqkMrzpm8jZQx"
@@ -894,7 +970,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 235173,
       "name": "El Primer Dia Sin Ti",
       "url": "https://open.spotify.com/track/7i8Pt4HNuQideWC6t0cDX9"
@@ -974,7 +1050,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 184920,
       "name": "Es Mejor",
       "url": "https://open.spotify.com/track/2dwIQNwzFx0vciOX1mfHSI"
@@ -1081,6 +1157,32 @@
     },
     {
       "album": {
+        "name": "To' La Noche Con Reggaeton Vol. 3",
+        "url": "https://open.spotify.com/album/2VI7lSf8L2KhBLVArpBTd3"
+      },
+      "artists": [
+        {
+          "name": "Joey Montana",
+          "url": "https://open.spotify.com/artist/3ATyg4fGC9F8trfb0GRWmX"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "NASRI",
+          "url": "https://open.spotify.com/artist/7uQh7z7DSuo5DSDLenv1hz"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183786,
+      "name": "Everything",
+      "url": "https://open.spotify.com/track/3RJljgp5aCWK4jwLIbh7Fo"
+    },
+    {
+      "album": {
         "name": "Atr\u00e9vete A So\u00f1ar El Concierto (En Vivo)",
         "url": "https://open.spotify.com/album/4d5Xe8H0v3QQuYhjZNEno1"
       },
@@ -1096,7 +1198,7 @@
       ],
       "date_added": "2026-05-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 210853,
       "name": "Fiesta - En Vivo",
       "url": "https://open.spotify.com/track/7emn83W4E8qn6JSxzaIiuo"
@@ -1206,7 +1308,7 @@
       ],
       "date_added": "2023-03-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 224150,
       "name": "Hasta vencer",
       "url": "https://open.spotify.com/track/7BdR0he8VuKnBK94I8FlWf"
@@ -1228,10 +1330,32 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 197453,
       "name": "Hot Pops",
       "url": "https://open.spotify.com/track/3d0YUGL40ceqwNHTtVhlGk"
+    },
+    {
+      "album": {
+        "name": "Atrevete A So\u00f1ar 2",
+        "url": "https://open.spotify.com/album/2DgWjUzPYqDRv7Pmjxewsr"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Las Populares",
+          "url": "https://open.spotify.com/artist/2DUNKEtgbgyBJA7TdX3bcX"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197453,
+      "name": "Hot Pops",
+      "url": "https://open.spotify.com/track/359enltbtv1EJk23y5ZOhv"
     },
     {
       "album": {
@@ -1254,6 +1378,28 @@
       "duration_ms": 183693,
       "name": "Idiota",
       "url": "https://open.spotify.com/track/0cS0bJ0oBylj3TFtz6x9pC"
+    },
+    {
+      "album": {
+        "name": "Ahorita Cantando",
+        "url": "https://open.spotify.com/album/1oMF3bHPC4biPNGYCNFsZK"
+      },
+      "artists": [
+        {
+          "name": "Morat",
+          "url": "https://open.spotify.com/artist/5C4PDR4LnhZTbVnKWXuDKD"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184189,
+      "name": "Idiota",
+      "url": "https://open.spotify.com/track/0MO6tZ8W5xga55XOUyObe7"
     },
     {
       "album": {
@@ -1370,7 +1516,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-24",
+      "date_removed": null,
       "duration_ms": 200826,
       "name": "Kaprichosa",
       "url": "https://open.spotify.com/track/1ZMwNlcmJZBEqzXOepOO5t"
@@ -1498,7 +1644,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 120146,
       "name": "La Fogata",
       "url": "https://open.spotify.com/track/5oFMxXRAwhoqZXAXTOjWwU"
@@ -1646,7 +1792,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 206200,
       "name": "Mariposa Y Sol",
       "url": "https://open.spotify.com/track/5laCdDysZ44czBosf4F10W"
@@ -1844,7 +1990,7 @@
       ],
       "date_added": "2026-04-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 182133,
       "name": "Milagrito",
       "url": "https://open.spotify.com/track/2nPPhyPxWv58MqWLbnYkeX"
@@ -1862,7 +2008,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 230440,
       "name": "Mundo De Caramelo",
       "url": "https://open.spotify.com/track/1oLkMvzt12rYi0dKT9UDDf"
@@ -1905,6 +2051,42 @@
     },
     {
       "album": {
+        "name": "Juegos y Baile",
+        "url": "https://open.spotify.com/album/6kny2JrOE9yTXdU9hA6DkC"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 230440,
+      "name": "Mundo De Caramelo",
+      "url": "https://open.spotify.com/track/3iS8gQ9NcB5c4ZZ7sZYqKA"
+    },
+    {
+      "album": {
+        "name": "Cantando con los peques",
+        "url": "https://open.spotify.com/album/6h9Mw87nqdKy5n9VjFjkeQ"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234506,
+      "name": "M\u00e1s Que Amigos",
+      "url": "https://open.spotify.com/track/6nHfavKwkQw5mw0jOBsHSs"
+    },
+    {
+      "album": {
         "name": "M\u00cdA",
         "url": "https://open.spotify.com/album/7w4L4dKgKRlErEaYooPvoz"
       },
@@ -1923,6 +2105,24 @@
     },
     {
       "album": {
+        "name": "Noche de Bar",
+        "url": "https://open.spotify.com/album/0JpiuZgRSkc9vClXoHTp78"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190293,
+      "name": "M\u00cdA",
+      "url": "https://open.spotify.com/track/3B4aAXggHyumR0S9YAPVi3"
+    },
+    {
+      "album": {
         "name": "Cali Y El Dandee: Fiesta",
         "url": "https://open.spotify.com/album/0tb6uSXTCSnViCjTJo0hwb"
       },
@@ -1938,7 +2138,7 @@
       ],
       "date_added": "2026-04-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 174026,
       "name": "Nada",
       "url": "https://open.spotify.com/track/5f2LcI06r5cpp99ozVVuM4"
@@ -1964,6 +2164,28 @@
       "duration_ms": 173613,
       "name": "Nada",
       "url": "https://open.spotify.com/track/1U7QlWG6O98xgsJtVjYREj"
+    },
+    {
+      "album": {
+        "name": "Perreo Insaciable Vol. 3",
+        "url": "https://open.spotify.com/album/3hGoJrRuoLmPWiHt1fTj8W"
+      },
+      "artists": [
+        {
+          "name": "Cali Y El Dandee",
+          "url": "https://open.spotify.com/artist/5DUlefCLzVRzNWaNURTFpK"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174026,
+      "name": "Nada",
+      "url": "https://open.spotify.com/track/1xnRBcJdtFxnDTsjP36jvU"
     },
     {
       "album": {
@@ -2322,7 +2544,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 174693,
       "name": "Peek A Boo",
       "url": "https://open.spotify.com/track/39qhci9cs0XEdU4KcmTBpK"
@@ -2344,10 +2566,32 @@
       ],
       "date_added": "2023-03-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 199880,
       "name": "Pintando El Amor",
       "url": "https://open.spotify.com/track/7hipALmB4PgPnjG1wr8ls4"
+    },
+    {
+      "album": {
+        "name": "Atrevete A So\u00f1ar 2",
+        "url": "https://open.spotify.com/album/2DgWjUzPYqDRv7Pmjxewsr"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Mateo",
+          "url": "https://open.spotify.com/artist/3ZSqOgN2W2NrJ0kDoMj2g0"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199880,
+      "name": "Pintando El Amor",
+      "url": "https://open.spotify.com/track/4gYGT8ud6atK0SfaEs0uBN"
     },
     {
       "album": {
@@ -2447,6 +2691,24 @@
     },
     {
       "album": {
+        "name": "Canciones para Ni\u00f1os",
+        "url": "https://open.spotify.com/album/3ZGpUddvw2c7D4XN6zqk2N"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249160,
+      "name": "Principe Azul",
+      "url": "https://open.spotify.com/track/5Hrh5H6N0DhoUjCQrZ2Ww7"
+    },
+    {
+      "album": {
         "name": "Atrevete A So\u00f1ar (Original Sountrack)",
         "url": "https://open.spotify.com/album/2xxdR4FrSukKWJ18NuKfgu"
       },
@@ -2466,6 +2728,28 @@
       "duration_ms": 162440,
       "name": "Quiero Quedarme Aqui",
       "url": "https://open.spotify.com/track/5NbKBvXnw5YhkHbzMkfJSM"
+    },
+    {
+      "album": {
+        "name": "Mimos para peques",
+        "url": "https://open.spotify.com/album/7398zkmq6j19rKe5DTCWVa"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        },
+        {
+          "name": "Mateo",
+          "url": "https://open.spotify.com/artist/3ZSqOgN2W2NrJ0kDoMj2g0"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162440,
+      "name": "Quiero Quedarme Aqui",
+      "url": "https://open.spotify.com/track/3Cdtu8nzkLB2wJy6wvqNx5"
     },
     {
       "album": {
@@ -2518,7 +2802,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 158040,
       "name": "Quiero, Quiero",
       "url": "https://open.spotify.com/track/1x9JnlRBGxftp0okw81go2"
@@ -2735,6 +3019,42 @@
     },
     {
       "album": {
+        "name": "Poder Popero",
+        "url": "https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225213,
+      "name": "Siento Amor",
+      "url": "https://open.spotify.com/track/4LrlYGwlrgHzpfaC9CaZwE"
+    },
+    {
+      "album": {
+        "name": "Poder Popero",
+        "url": "https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179720,
+      "name": "So Good",
+      "url": "https://open.spotify.com/track/5Q92txQVY1xiu5bJwB6nAG"
+    },
+    {
+      "album": {
         "name": "SIE7E +",
         "url": "https://open.spotify.com/album/5LIIJcPOYm4G4mFw9ydeBE"
       },
@@ -2786,6 +3106,24 @@
       "duration_ms": 187373,
       "name": "Sodio",
       "url": "https://open.spotify.com/track/4TI2V6ACdHe4226vMiBqTj"
+    },
+    {
+      "album": {
+        "name": "Latidos de Pop Vol. 1",
+        "url": "https://open.spotify.com/album/2DDP0nJfEIbLwBaBwAPT5S"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185560,
+      "name": "Sola",
+      "url": "https://open.spotify.com/track/0deRqPZ00M95Wum7f4M8gU"
     },
     {
       "album": {
@@ -2851,6 +3189,28 @@
     },
     {
       "album": {
+        "name": "Poder Popero",
+        "url": "https://open.spotify.com/album/0woZjVb3RBVq7e58Q2DEz7"
+      },
+      "artists": [
+        {
+          "name": "Denise Rosenthal",
+          "url": "https://open.spotify.com/artist/73SBwOgH6mrS09OyFHdR62"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 131671,
+      "name": "Sugar Mami",
+      "url": "https://open.spotify.com/track/0whabBnkru7WfduYjDWEvM"
+    },
+    {
+      "album": {
         "name": "Sugar Mami",
         "url": "https://open.spotify.com/album/4CokgfnlUd2OdTB00DKtOV"
       },
@@ -2910,7 +3270,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 234973,
       "name": "S\u00f3lo Qu\u00e9date En Silencio",
       "url": "https://open.spotify.com/track/4FRPlHTb9rhzMBlBgr25hg"
@@ -2968,7 +3328,7 @@
       ],
       "date_added": "2026-08-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 209186,
       "name": "Take A Chance On Me",
       "url": "https://open.spotify.com/track/1ue2fObPbPA8idw4OKawZU"
@@ -2986,7 +3346,7 @@
       ],
       "date_added": "2023-03-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 204373,
       "name": "Te Quiero Tanto",
       "url": "https://open.spotify.com/track/0WXSnjqHBvN7dHNCzWmTPk"
@@ -3062,6 +3422,24 @@
       "duration_ms": 228466,
       "name": "Todo Fue Un Show",
       "url": "https://open.spotify.com/track/79SMx2ReU4oLwcHvouYkfA"
+    },
+    {
+      "album": {
+        "name": "Perreo Efervescente Vol. 5",
+        "url": "https://open.spotify.com/album/6yQ2yETGW32Symv28Uz50Y"
+      },
+      "artists": [
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172226,
+      "name": "TQ Y YA",
+      "url": "https://open.spotify.com/track/22gBJ03MRJDA878TycFeC1"
     },
     {
       "album": {
@@ -3306,7 +3684,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-17",
+      "date_removed": null,
       "duration_ms": 137413,
       "name": "Viaje A La Luz",
       "url": "https://open.spotify.com/track/22cnE0Ul5mYg8xeQUnj88Z"
@@ -3368,6 +3746,28 @@
       "duration_ms": 166333,
       "name": "Vuelve, Vuelve",
       "url": "https://open.spotify.com/track/7wNLoMwhGrGBsFozJrzUlg"
+    },
+    {
+      "album": {
+        "name": "Bombastic Love",
+        "url": "https://open.spotify.com/album/5RH1w5i63rgEctqaT7jbUn"
+      },
+      "artists": [
+        {
+          "name": "David Bisbal",
+          "url": "https://open.spotify.com/artist/5gOJTI4TusSENizxhcG7jB"
+        },
+        {
+          "name": "Danna Paola",
+          "url": "https://open.spotify.com/artist/5xSx2FM8mQnrfgM1QsHniB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 167741,
+      "name": "Vuelve, Vuelve",
+      "url": "https://open.spotify.com/track/0EUgBeJKKwusq2PvL1flCm"
     },
     {
       "album": {
@@ -3442,7 +3842,7 @@
       ],
       "date_added": "2026-04-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 232666,
       "name": "Welcome",
       "url": "https://open.spotify.com/track/6XHAknr2XSEmfN09SRHyJa"
@@ -3612,7 +4012,7 @@
       ],
       "date_added": "2026-05-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 177786,
       "name": "\u00bfQue Se Sentir\u00e1 Tener Mam\u00e1?",
       "url": "https://open.spotify.com/track/4ecnJhOVl6PTm351CJmSrZ"

@@ -1,6 +1,6 @@
 {
   "description": "Lose yourself in the cosmic spheres of Psytrance.",
-  "num_followers": 607111,
+  "num_followers": 607141,
   "original_name": "Psytrance Supernova",
   "owner": {
     "name": "Spotify",
@@ -371,26 +371,6 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
-        "name": "Remixes",
-        "url": "https://open.spotify.com/album/7cYQFSGIwxwOTeq3o5Iq16"
-      },
-      "artists": [
-        {
-          "name": "Astrix",
-          "url": "https://open.spotify.com/artist/3dUltShd2gJQc98Kc7Syit"
-        },
-        {
-          "name": "Darma",
-          "url": "https://open.spotify.com/artist/4UUnQ0W7V2WZkt8iuouvBi"
-        }
-      ],
-      "duration_ms": 488275,
-      "name": "Poison - Darma Remix",
-      "url": "https://open.spotify.com/track/2fS24UOnvWXqzD2eJ8qifH"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
         "name": "Be Right",
         "url": "https://open.spotify.com/album/2QNCS4JDIBqgNdj7m8P99x"
       },
@@ -411,6 +391,26 @@
       "duration_ms": 500281,
       "name": "Be Right - Asgard Remix",
       "url": "https://open.spotify.com/track/3w4iGiKW0BM8B6M8MNMvxa"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "Remixes",
+        "url": "https://open.spotify.com/album/7cYQFSGIwxwOTeq3o5Iq16"
+      },
+      "artists": [
+        {
+          "name": "Astrix",
+          "url": "https://open.spotify.com/artist/3dUltShd2gJQc98Kc7Syit"
+        },
+        {
+          "name": "Darma",
+          "url": "https://open.spotify.com/artist/4UUnQ0W7V2WZkt8iuouvBi"
+        }
+      ],
+      "duration_ms": 488275,
+      "name": "Poison - Darma Remix",
+      "url": "https://open.spotify.com/track/2fS24UOnvWXqzD2eJ8qifH"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -483,30 +483,6 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
-        "name": "He.art (Omiki & Terra Remix)",
-        "url": "https://open.spotify.com/album/2YgMh1KbaXvV5GByqywQAU"
-      },
-      "artists": [
-        {
-          "name": "Astrix",
-          "url": "https://open.spotify.com/artist/3dUltShd2gJQc98Kc7Syit"
-        },
-        {
-          "name": "Omiki",
-          "url": "https://open.spotify.com/artist/7pHwBqsYULdAdHgSwf1q9f"
-        },
-        {
-          "name": "TERRA",
-          "url": "https://open.spotify.com/artist/6EMXsJEdrX9vLI7DWSjG5l"
-        }
-      ],
-      "duration_ms": 432676,
-      "name": "He.art - Omiki & Terra Remix",
-      "url": "https://open.spotify.com/track/0IQ2lKaun7QeB4ixCbJoIb"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
         "name": "Something",
         "url": "https://open.spotify.com/album/30uZ7QkSe3RiIuNCiRCLWk"
       },
@@ -531,6 +507,30 @@
       "duration_ms": 203250,
       "name": "Something",
       "url": "https://open.spotify.com/track/1KgU8LZ7MWxBkCugjWFRJ2"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "He.art (Omiki & Terra Remix)",
+        "url": "https://open.spotify.com/album/2YgMh1KbaXvV5GByqywQAU"
+      },
+      "artists": [
+        {
+          "name": "Astrix",
+          "url": "https://open.spotify.com/artist/3dUltShd2gJQc98Kc7Syit"
+        },
+        {
+          "name": "Omiki",
+          "url": "https://open.spotify.com/artist/7pHwBqsYULdAdHgSwf1q9f"
+        },
+        {
+          "name": "TERRA",
+          "url": "https://open.spotify.com/artist/6EMXsJEdrX9vLI7DWSjG5l"
+        }
+      ],
+      "duration_ms": 432676,
+      "name": "He.art - Omiki & Terra Remix",
+      "url": "https://open.spotify.com/track/0IQ2lKaun7QeB4ixCbJoIb"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -707,6 +707,22 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
+        "name": "Fur Elise (Hi-Tech)",
+        "url": "https://open.spotify.com/album/6AxJapHoeGaqSWwnVoLe2N"
+      },
+      "artists": [
+        {
+          "name": "Henrique Camacho",
+          "url": "https://open.spotify.com/artist/2NTtIgPZyELENThAeqfvR6"
+        }
+      ],
+      "duration_ms": 227702,
+      "name": "Fur Elise (Hi-Tech)",
+      "url": "https://open.spotify.com/track/5XjFyYKlXDFkegtlGNBodQ"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
         "name": "Rise The Remixes",
         "url": "https://open.spotify.com/album/7aJEOvh6tSmx81Sz7OVQg3"
       },
@@ -731,22 +747,6 @@
       "duration_ms": 427605,
       "name": "We are Psychedelic - GMS Remix",
       "url": "https://open.spotify.com/track/3qehmGY1DnlBI5W9iFlUhR"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
-        "name": "Fur Elise (Hi-Tech)",
-        "url": "https://open.spotify.com/album/6AxJapHoeGaqSWwnVoLe2N"
-      },
-      "artists": [
-        {
-          "name": "Henrique Camacho",
-          "url": "https://open.spotify.com/artist/2NTtIgPZyELENThAeqfvR6"
-        }
-      ],
-      "duration_ms": 227702,
-      "name": "Fur Elise (Hi-Tech)",
-      "url": "https://open.spotify.com/track/5XjFyYKlXDFkegtlGNBodQ"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -879,46 +879,6 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
-        "name": "Pressure (Indira Paganotto Remix)",
-        "url": "https://open.spotify.com/album/7bbuWt0xlR3hG7oK9MXQWf"
-      },
-      "artists": [
-        {
-          "name": "Sara Landry",
-          "url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK"
-        },
-        {
-          "name": "LEGZDINA",
-          "url": "https://open.spotify.com/artist/16pj4sabH3akPo4s0IUx9N"
-        },
-        {
-          "name": "Indira Paganotto",
-          "url": "https://open.spotify.com/artist/0JXc5G7ZImFTwPg3y8MTfR"
-        }
-      ],
-      "duration_ms": 269424,
-      "name": "Pressure - Indira Paganotto Remix",
-      "url": "https://open.spotify.com/track/0CesUDLx0Oj2J19HVbQOnd"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
-        "name": "I Want Your Soul",
-        "url": "https://open.spotify.com/album/4wXLChVEExhDz4PQ37V8yx"
-      },
-      "artists": [
-        {
-          "name": "Naturalize",
-          "url": "https://open.spotify.com/artist/0fzvJQrOtf2nhtgNCRZ022"
-        }
-      ],
-      "duration_ms": 420872,
-      "name": "I Want Your Soul",
-      "url": "https://open.spotify.com/track/1jRBWD3P86rcJi2AAONZdz"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
         "name": "Aliyu",
         "url": "https://open.spotify.com/album/7LN85I2vF2ogylhUePHpsY"
       },
@@ -939,6 +899,46 @@
       "duration_ms": 231000,
       "name": "Aliyu",
       "url": "https://open.spotify.com/track/6UO97Q5Rbg7iLAcIiAIZHr"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "I Want Your Soul",
+        "url": "https://open.spotify.com/album/4wXLChVEExhDz4PQ37V8yx"
+      },
+      "artists": [
+        {
+          "name": "Naturalize",
+          "url": "https://open.spotify.com/artist/0fzvJQrOtf2nhtgNCRZ022"
+        }
+      ],
+      "duration_ms": 420872,
+      "name": "I Want Your Soul",
+      "url": "https://open.spotify.com/track/1jRBWD3P86rcJi2AAONZdz"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "Pressure (Indira Paganotto Remix)",
+        "url": "https://open.spotify.com/album/7bbuWt0xlR3hG7oK9MXQWf"
+      },
+      "artists": [
+        {
+          "name": "Sara Landry",
+          "url": "https://open.spotify.com/artist/7eILArMiTFTQf8SEh5fFHK"
+        },
+        {
+          "name": "LEGZDINA",
+          "url": "https://open.spotify.com/artist/16pj4sabH3akPo4s0IUx9N"
+        },
+        {
+          "name": "Indira Paganotto",
+          "url": "https://open.spotify.com/artist/0JXc5G7ZImFTwPg3y8MTfR"
+        }
+      ],
+      "duration_ms": 269424,
+      "name": "Pressure - Indira Paganotto Remix",
+      "url": "https://open.spotify.com/track/0CesUDLx0Oj2J19HVbQOnd"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -983,8 +983,8 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
-        "name": "Mystical Experience",
-        "url": "https://open.spotify.com/album/1gTx8C7jJeaHNDFLc6i8Mj"
+        "name": "Dusk Till Dawn",
+        "url": "https://open.spotify.com/album/52tsXG23F7He5OUMX0wm2r"
       },
       "artists": [
         {
@@ -992,29 +992,13 @@
           "url": "https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo"
         },
         {
-          "name": "Flegma",
-          "url": "https://open.spotify.com/artist/0BOdyY6GCTVhpxQmwJdcPC"
+          "name": "Stryker",
+          "url": "https://open.spotify.com/artist/5sDpkzowsJkqkTLzw2r8eF"
         }
       ],
-      "duration_ms": 550985,
-      "name": "Mystical Experience",
-      "url": "https://open.spotify.com/track/6LPQmTty2Vnr2Im63pvmMd"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
-        "name": "Echoes of Euphoria",
-        "url": "https://open.spotify.com/album/2ua5it6odgz5gpHn3YokMF"
-      },
-      "artists": [
-        {
-          "name": "Monod",
-          "url": "https://open.spotify.com/artist/0DTLDYZ7bYC0YAF1xV5VLO"
-        }
-      ],
-      "duration_ms": 302608,
-      "name": "Echoes of Euphoria",
-      "url": "https://open.spotify.com/track/4FsdFmFeaG94AMfUBuotrU"
+      "duration_ms": 560571,
+      "name": "Dusk Till Dawn",
+      "url": "https://open.spotify.com/track/76y17k5O5MZ2YipoDtIRN7"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -1035,6 +1019,22 @@
       "duration_ms": 401167,
       "name": "Boss La Rosh",
       "url": "https://open.spotify.com/track/2c7y5n1q4rwHNTUPzi4HOe"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "Echoes of Euphoria",
+        "url": "https://open.spotify.com/album/2ua5it6odgz5gpHn3YokMF"
+      },
+      "artists": [
+        {
+          "name": "Monod",
+          "url": "https://open.spotify.com/artist/0DTLDYZ7bYC0YAF1xV5VLO"
+        }
+      ],
+      "duration_ms": 302608,
+      "name": "Echoes of Euphoria",
+      "url": "https://open.spotify.com/track/4FsdFmFeaG94AMfUBuotrU"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -1087,8 +1087,8 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
-        "name": "Dusk Till Dawn",
-        "url": "https://open.spotify.com/album/52tsXG23F7He5OUMX0wm2r"
+        "name": "Mystical Experience",
+        "url": "https://open.spotify.com/album/1gTx8C7jJeaHNDFLc6i8Mj"
       },
       "artists": [
         {
@@ -1096,13 +1096,13 @@
           "url": "https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo"
         },
         {
-          "name": "Stryker",
-          "url": "https://open.spotify.com/artist/5sDpkzowsJkqkTLzw2r8eF"
+          "name": "Flegma",
+          "url": "https://open.spotify.com/artist/0BOdyY6GCTVhpxQmwJdcPC"
         }
       ],
-      "duration_ms": 560571,
-      "name": "Dusk Till Dawn",
-      "url": "https://open.spotify.com/track/76y17k5O5MZ2YipoDtIRN7"
+      "duration_ms": 550985,
+      "name": "Mystical Experience",
+      "url": "https://open.spotify.com/track/6LPQmTty2Vnr2Im63pvmMd"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -1371,30 +1371,6 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
-        "name": "Lose My Cool",
-        "url": "https://open.spotify.com/album/6mXqLL6fexVxQanfBiVAwv"
-      },
-      "artists": [
-        {
-          "name": "Johnny Carrera",
-          "url": "https://open.spotify.com/artist/57QPPgwDvwwZb5WWYCbQrX"
-        },
-        {
-          "name": "Umali",
-          "url": "https://open.spotify.com/artist/2ffuroI8ThHZxbC3G8Gs1D"
-        },
-        {
-          "name": "Djapatox",
-          "url": "https://open.spotify.com/artist/2EiIyLrf5Cqayp3uuH2hvS"
-        }
-      ],
-      "duration_ms": 236978,
-      "name": "Lose My Cool",
-      "url": "https://open.spotify.com/track/7lvS3mihQS16M9mK3gMCoz"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
         "name": "Ancient Aum",
         "url": "https://open.spotify.com/album/7mXrF1il8uoZBOPpbbfvJ5"
       },
@@ -1411,22 +1387,6 @@
       "duration_ms": 480000,
       "name": "Ancient Aum",
       "url": "https://open.spotify.com/track/6n2OgfyvY0MuwFphEywfgz"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
-        "name": "STAY (HEDEGAARD Remix)",
-        "url": "https://open.spotify.com/album/6a11hn9oPaSa4ur5e70eY9"
-      },
-      "artists": [
-        {
-          "name": "HEDEGAARD",
-          "url": "https://open.spotify.com/artist/2ZuweXv0TkfsidZOLZZoM2"
-        }
-      ],
-      "duration_ms": 147718,
-      "name": "STAY - HEDEGAARD Remix",
-      "url": "https://open.spotify.com/track/6Fd9WEx2ySMzE6N3hCCMjG"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -1451,6 +1411,46 @@
       "duration_ms": 496551,
       "name": "Antiwar - NoFace Remix",
       "url": "https://open.spotify.com/track/7s0ouUua8cX2Kf3fV29RLn"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "Lose My Cool",
+        "url": "https://open.spotify.com/album/6mXqLL6fexVxQanfBiVAwv"
+      },
+      "artists": [
+        {
+          "name": "Johnny Carrera",
+          "url": "https://open.spotify.com/artist/57QPPgwDvwwZb5WWYCbQrX"
+        },
+        {
+          "name": "Umali",
+          "url": "https://open.spotify.com/artist/2ffuroI8ThHZxbC3G8Gs1D"
+        },
+        {
+          "name": "Djapatox",
+          "url": "https://open.spotify.com/artist/2EiIyLrf5Cqayp3uuH2hvS"
+        }
+      ],
+      "duration_ms": 236978,
+      "name": "Lose My Cool",
+      "url": "https://open.spotify.com/track/7lvS3mihQS16M9mK3gMCoz"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
+        "name": "STAY (HEDEGAARD Remix)",
+        "url": "https://open.spotify.com/album/6a11hn9oPaSa4ur5e70eY9"
+      },
+      "artists": [
+        {
+          "name": "HEDEGAARD",
+          "url": "https://open.spotify.com/artist/2ZuweXv0TkfsidZOLZZoM2"
+        }
+      ],
+      "duration_ms": 147718,
+      "name": "STAY - HEDEGAARD Remix",
+      "url": "https://open.spotify.com/track/6Fd9WEx2ySMzE6N3hCCMjG"
     },
     {
       "added_at": "2026-07-17 04:01:12",
@@ -1499,6 +1499,26 @@
     {
       "added_at": "2026-07-17 04:01:12",
       "album": {
+        "name": "Remixes",
+        "url": "https://open.spotify.com/album/7cYQFSGIwxwOTeq3o5Iq16"
+      },
+      "artists": [
+        {
+          "name": "Astrix",
+          "url": "https://open.spotify.com/artist/3dUltShd2gJQc98Kc7Syit"
+        },
+        {
+          "name": "Avalon",
+          "url": "https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo"
+        }
+      ],
+      "duration_ms": 491666,
+      "name": "Sapana - Avalon Remix",
+      "url": "https://open.spotify.com/track/5XOsVtC4JMqNUVg48w9z13"
+    },
+    {
+      "added_at": "2026-07-17 04:01:12",
+      "album": {
         "name": "Sun & Moon (Blastoyz Remix)",
         "url": "https://open.spotify.com/album/7ySVLJX79BVx2eCAu0oUQG"
       },
@@ -1543,26 +1563,6 @@
       "duration_ms": 145714,
       "name": "Huna (feat. Ravid Kahalani)",
       "url": "https://open.spotify.com/track/2MTosWcPKh92SAzZgZhVlc"
-    },
-    {
-      "added_at": "2026-07-17 04:01:12",
-      "album": {
-        "name": "Remixes",
-        "url": "https://open.spotify.com/album/7cYQFSGIwxwOTeq3o5Iq16"
-      },
-      "artists": [
-        {
-          "name": "Astrix",
-          "url": "https://open.spotify.com/artist/3dUltShd2gJQc98Kc7Syit"
-        },
-        {
-          "name": "Avalon",
-          "url": "https://open.spotify.com/artist/0SFwBkGokPRtTX212zO7xo"
-        }
-      ],
-      "duration_ms": 491666,
-      "name": "Sapana - Avalon Remix",
-      "url": "https://open.spotify.com/track/5XOsVtC4JMqNUVg48w9z13"
     }
   ],
   "unique_name": "Psytrance Supernova",

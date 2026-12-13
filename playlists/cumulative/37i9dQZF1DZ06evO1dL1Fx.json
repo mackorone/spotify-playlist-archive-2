@@ -389,6 +389,36 @@
     },
     {
       "album": {
+        "name": "Dreamweaver",
+        "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
+      },
+      "artists": [
+        {
+          "name": "Ola Gjeilo",
+          "url": "https://open.spotify.com/artist/29lbSb4ujaVH5pHnQjFT0G"
+        },
+        {
+          "name": "The Choir of Royal Holloway",
+          "url": "https://open.spotify.com/artist/1vasMRKeTuE5wtYduxAETj"
+        },
+        {
+          "name": "Royal Philharmonic Orchestra",
+          "url": "https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1"
+        },
+        {
+          "name": "Rupert Gough",
+          "url": "https://open.spotify.com/artist/5hzVruo6hza65D4Xz1iJsG"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207026,
+      "name": "Dreamweaver: 6. Dominion",
+      "url": "https://open.spotify.com/track/0l0AW7Qs1uS3EmPui4G579"
+    },
+    {
+      "album": {
         "name": "DAWN",
         "url": "https://open.spotify.com/album/3AIuVXMYIVziYMYM7UxW2h"
       },
@@ -998,7 +1028,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 172720,
       "name": "The Road: 3. Hardangervidda I",
       "url": "https://open.spotify.com/track/09YtXZdqXFJ2yRpiVA4c1a"

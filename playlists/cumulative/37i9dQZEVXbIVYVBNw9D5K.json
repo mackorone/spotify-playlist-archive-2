@@ -3098,7 +3098,7 @@
       ],
       "date_added": "2025-01-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 218250,
       "name": "Ayaza Serdim",
       "url": "https://open.spotify.com/track/7wZRlmI91BOt7JF7rMOrej"
@@ -3612,7 +3612,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 264312,
       "name": "A\u015fk\u0131n Beni Ba\u015ftan Yazar - A.B.B.Y.",
       "url": "https://open.spotify.com/track/7FlPrQB6Bd8ioCGQDFQBJg"
@@ -5366,7 +5366,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 176571,
       "name": "Benim Olsana",
       "url": "https://open.spotify.com/track/5PW7h2o6qYWUmwAultwZdf"
@@ -17687,6 +17687,24 @@
     },
     {
       "album": {
+        "name": "Old Tape",
+        "url": "https://open.spotify.com/album/3JIlYAt3SWATJ1jlwr6nEP"
+      },
+      "artists": [
+        {
+          "name": "Ahiyan",
+          "url": "https://open.spotify.com/artist/0U8sdaBYsYld98xOIX1nYB"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197491,
+      "name": "Karaca",
+      "url": "https://open.spotify.com/track/6ANUpncl3AVURIVRD6AT7t"
+    },
+    {
+      "album": {
         "name": "Karakol",
         "url": "https://open.spotify.com/album/2qqFtHv6jxvqumZDDF9jfO"
       },
@@ -25364,7 +25382,7 @@
       ],
       "date_added": "2026-03-28",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 179657,
       "name": "R\u00fcya Gibiydin",
       "url": "https://open.spotify.com/track/4JHGcwZZo5yodlq5qQbSQw"
@@ -33162,7 +33180,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 138666,
       "name": "\u00d6MERHAYYAM",
       "url": "https://open.spotify.com/track/0MCEEI8LCEUJKi4apujvff"

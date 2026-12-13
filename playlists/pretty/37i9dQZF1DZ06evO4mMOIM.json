@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAAD1HyIc6jjH2DZVIfnMGBlz",
+  "snapshot_id": "axs9AAAAAAD3aqJ4RZvFGqWKaZduA1RL",
   "tracks": [
     {
       "added_at": null,
@@ -199,8 +199,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Material Control",
-        "url": "https://open.spotify.com/album/3Z9dDwHYs6mPAW2BHoT4JZ"
+        "name": "El Mark",
+        "url": "https://open.spotify.com/album/2pfCN9kQcKaYADLWEYH9Sl"
       },
       "artists": [
         {
@@ -208,9 +208,9 @@
           "url": "https://open.spotify.com/artist/7nt6S4klYHg4I7Q4lTSmc0"
         }
       ],
-      "duration_ms": 237960,
-      "name": "shira",
-      "url": "https://open.spotify.com/track/0HykTfW0Y0FmjzEJuA7H8U"
+      "duration_ms": 219133,
+      "name": "El Mark",
+      "url": "https://open.spotify.com/track/6qzrABvo4DnUiDlg3nuJsf"
     },
     {
       "added_at": null,
@@ -263,8 +263,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "El Mark",
-        "url": "https://open.spotify.com/album/2pfCN9kQcKaYADLWEYH9Sl"
+        "name": "Material Control",
+        "url": "https://open.spotify.com/album/3Z9dDwHYs6mPAW2BHoT4JZ"
       },
       "artists": [
         {
@@ -272,9 +272,9 @@
           "url": "https://open.spotify.com/artist/7nt6S4klYHg4I7Q4lTSmc0"
         }
       ],
-      "duration_ms": 219133,
-      "name": "El Mark",
-      "url": "https://open.spotify.com/track/6qzrABvo4DnUiDlg3nuJsf"
+      "duration_ms": 237960,
+      "name": "shira",
+      "url": "https://open.spotify.com/track/0HykTfW0Y0FmjzEJuA7H8U"
     },
     {
       "added_at": null,
@@ -592,9 +592,9 @@
           "url": "https://open.spotify.com/artist/7nt6S4klYHg4I7Q4lTSmc0"
         }
       ],
-      "duration_ms": 85333,
-      "name": "material control",
-      "url": "https://open.spotify.com/track/481Wsfhy8vr0XW8bjLuJGm"
+      "duration_ms": 130786,
+      "name": "cut and run",
+      "url": "https://open.spotify.com/track/5Dz7SzbI0FMKyJ9Zcu9BWS"
     }
   ],
   "unique_name": "This Is Glassjaw",

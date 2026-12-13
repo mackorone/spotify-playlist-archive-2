@@ -1,6 +1,6 @@
 {
   "description": "All the sunny surf rock you need. ",
-  "num_followers": 482761,
+  "num_followers": 482738,
   "original_name": "Surf Rock Sunshine",
   "owner": {
     "name": "Spotify",
@@ -207,22 +207,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Minds of Our Own",
-        "url": "https://open.spotify.com/album/0cBuzW4OjcpzL8oyKuPLvJ"
-      },
-      "artists": [
-        {
-          "name": "levitation room",
-          "url": "https://open.spotify.com/artist/0SVxQVCnJn1BNUMY9ZcRO4"
-        }
-      ],
-      "duration_ms": 217666,
-      "name": "Friends",
-      "url": "https://open.spotify.com/track/035Gwr2QzjbZIteZldAqUg"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Tangerine",
         "url": "https://open.spotify.com/album/4pjK5O8h9VkpKmyCY12mZR"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 290802,
       "name": "Tangerine",
       "url": "https://open.spotify.com/track/6yuBDYdORL4p8gQZYpGz3a"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Minds of Our Own",
+        "url": "https://open.spotify.com/album/0cBuzW4OjcpzL8oyKuPLvJ"
+      },
+      "artists": [
+        {
+          "name": "levitation room",
+          "url": "https://open.spotify.com/artist/0SVxQVCnJn1BNUMY9ZcRO4"
+        }
+      ],
+      "duration_ms": 217666,
+      "name": "Friends",
+      "url": "https://open.spotify.com/track/035Gwr2QzjbZIteZldAqUg"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Things Left to Do",
-        "url": "https://open.spotify.com/album/5kR8QkF6vQ2M8eFsiRiWSg"
-      },
-      "artists": [
-        {
-          "name": "Room Service",
-          "url": "https://open.spotify.com/artist/2uUXIzIj1xEIyauiajWeyo"
-        }
-      ],
-      "duration_ms": 220373,
-      "name": "Yes",
-      "url": "https://open.spotify.com/track/1s0EhxGMlnR0E47dRmwFZe"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Riders Of The Moon",
         "url": "https://open.spotify.com/album/0IXJHSmObrtPbAWqzi8Wdk"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 199893,
       "name": "Riders Of The Moon",
       "url": "https://open.spotify.com/track/0deK1kN7aBhfhCy0BEoN1G"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Things Left to Do",
+        "url": "https://open.spotify.com/album/5kR8QkF6vQ2M8eFsiRiWSg"
+      },
+      "artists": [
+        {
+          "name": "Room Service",
+          "url": "https://open.spotify.com/artist/2uUXIzIj1xEIyauiajWeyo"
+        }
+      ],
+      "duration_ms": 220373,
+      "name": "Yes",
+      "url": "https://open.spotify.com/track/1s0EhxGMlnR0E47dRmwFZe"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Playful Sins",
-        "url": "https://open.spotify.com/album/5LtWxH19vd7sBZUJXzozII"
-      },
-      "artists": [
-        {
-          "name": "Camino Gold",
-          "url": "https://open.spotify.com/artist/4VbbF8VGwTH0Erx5PYg3Hi"
-        }
-      ],
-      "duration_ms": 222380,
-      "name": "Playful Sins",
-      "url": "https://open.spotify.com/track/0FODuQjDLbTaqNIYZrEE5K"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "News of the Universe",
         "url": "https://open.spotify.com/album/1GUFHInzictK6bRxCdRUft"
       },
@@ -603,6 +587,22 @@
       "duration_ms": 151384,
       "name": "Lady",
       "url": "https://open.spotify.com/track/3lsdBDbTqaJOY5xcS4DTJ4"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Playful Sins",
+        "url": "https://open.spotify.com/album/5LtWxH19vd7sBZUJXzozII"
+      },
+      "artists": [
+        {
+          "name": "Camino Gold",
+          "url": "https://open.spotify.com/artist/4VbbF8VGwTH0Erx5PYg3Hi"
+        }
+      ],
+      "duration_ms": 222380,
+      "name": "Playful Sins",
+      "url": "https://open.spotify.com/track/0FODuQjDLbTaqNIYZrEE5K"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -719,22 +719,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Sunlight",
-        "url": "https://open.spotify.com/album/4UevxgkjqAx6rBhGlA28Yl"
-      },
-      "artists": [
-        {
-          "name": "flipturn",
-          "url": "https://open.spotify.com/artist/7FKTg75ADVMZgY3P9ZMRtH"
-        }
-      ],
-      "duration_ms": 231950,
-      "name": "Sunlight",
-      "url": "https://open.spotify.com/track/7nH4MetArjcIwGgZ4TBLYj"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Dark Horse",
         "url": "https://open.spotify.com/album/5UFStqQaeBcbKXs5qRrZO8"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 129866,
       "name": "Dark Horse",
       "url": "https://open.spotify.com/track/0qUCt1uIinMkpwTm7oNYMG"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Sunlight",
+        "url": "https://open.spotify.com/album/4UevxgkjqAx6rBhGlA28Yl"
+      },
+      "artists": [
+        {
+          "name": "flipturn",
+          "url": "https://open.spotify.com/artist/7FKTg75ADVMZgY3P9ZMRtH"
+        }
+      ],
+      "duration_ms": 231950,
+      "name": "Sunlight",
+      "url": "https://open.spotify.com/track/7nH4MetArjcIwGgZ4TBLYj"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -767,6 +767,22 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
+        "name": "Bouquet",
+        "url": "https://open.spotify.com/album/2fYv0avSo1PrUgyjH3DHew"
+      },
+      "artists": [
+        {
+          "name": "Offthewally",
+          "url": "https://open.spotify.com/artist/5szdoaeT1yHXbbj6w6z2eD"
+        }
+      ],
+      "duration_ms": 171884,
+      "name": "Riding the Wind",
+      "url": "https://open.spotify.com/track/1NnjM3Bm59KAmSRYjcKCgM"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
         "name": "Kamakura",
         "url": "https://open.spotify.com/album/64p9VeLQsDBEBQgifPMPsu"
       },
@@ -779,22 +795,6 @@
       "duration_ms": 187500,
       "name": "Kamakura",
       "url": "https://open.spotify.com/track/2N7XCLNPXNYOIA6R6Oawn1"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
-        "name": "Read My Mind",
-        "url": "https://open.spotify.com/album/2zkiJVltIWQUHL5UDOzntc"
-      },
-      "artists": [
-        {
-          "name": "LAZY GHOST",
-          "url": "https://open.spotify.com/artist/46tdza9HtvQ3nCEU7LRTKz"
-        }
-      ],
-      "duration_ms": 212490,
-      "name": "Read My Mind",
-      "url": "https://open.spotify.com/track/6L0BqIVT6KY4QhgDeexcrY"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -815,18 +815,18 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Bouquet",
-        "url": "https://open.spotify.com/album/2fYv0avSo1PrUgyjH3DHew"
+        "name": "Read My Mind",
+        "url": "https://open.spotify.com/album/2zkiJVltIWQUHL5UDOzntc"
       },
       "artists": [
         {
-          "name": "Offthewally",
-          "url": "https://open.spotify.com/artist/5szdoaeT1yHXbbj6w6z2eD"
+          "name": "LAZY GHOST",
+          "url": "https://open.spotify.com/artist/46tdza9HtvQ3nCEU7LRTKz"
         }
       ],
-      "duration_ms": 171884,
-      "name": "Riding the Wind",
-      "url": "https://open.spotify.com/track/1NnjM3Bm59KAmSRYjcKCgM"
+      "duration_ms": 212490,
+      "name": "Read My Mind",
+      "url": "https://open.spotify.com/track/6L0BqIVT6KY4QhgDeexcrY"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -847,8 +847,8 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Mushroom",
-        "url": "https://open.spotify.com/album/2B2c7Sr3eEaEYyM5qrwYyu"
+        "name": "LONG LIVE THE WILDERNESS",
+        "url": "https://open.spotify.com/album/74G6zlK0eqHKbdleUXtafE"
       },
       "artists": [
         {
@@ -856,9 +856,9 @@
           "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
         }
       ],
-      "duration_ms": 205974,
-      "name": "Obsession",
-      "url": "https://open.spotify.com/track/6nOyxthqenZOOl1sWNeg2v"
+      "duration_ms": 286209,
+      "name": "LONG LIVE THE WILDERNESS",
+      "url": "https://open.spotify.com/track/0F3XAOuJuMY1dUll6lR0RY"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -927,8 +927,8 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "LONG LIVE THE WILDERNESS",
-        "url": "https://open.spotify.com/album/74G6zlK0eqHKbdleUXtafE"
+        "name": "Mushroom",
+        "url": "https://open.spotify.com/album/2B2c7Sr3eEaEYyM5qrwYyu"
       },
       "artists": [
         {
@@ -936,9 +936,9 @@
           "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
         }
       ],
-      "duration_ms": 286209,
-      "name": "LONG LIVE THE WILDERNESS",
-      "url": "https://open.spotify.com/track/0F3XAOuJuMY1dUll6lR0RY"
+      "duration_ms": 205974,
+      "name": "Obsession",
+      "url": "https://open.spotify.com/track/6nOyxthqenZOOl1sWNeg2v"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -1103,18 +1103,18 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "The Way You Talk",
-        "url": "https://open.spotify.com/album/4Awmos0hQb07Xwdacie1Oq"
+        "name": "Bangkok",
+        "url": "https://open.spotify.com/album/2uDorWul1FLNgKtZUMpqtv"
       },
       "artists": [
         {
-          "name": "The Red Pears",
-          "url": "https://open.spotify.com/artist/3FRYBFCNEBWMjk6kvwjHQT"
+          "name": "Alaaska",
+          "url": "https://open.spotify.com/artist/2PSFokfsBvr1A9gwgf7QrK"
         }
       ],
-      "duration_ms": 198420,
-      "name": "The Way You Talk",
-      "url": "https://open.spotify.com/track/7siQxKPvmCuMnXxJ5Hw1ZW"
+      "duration_ms": 215000,
+      "name": "Bangkok",
+      "url": "https://open.spotify.com/track/3uftd8akSKkvvja3pD1igZ"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -1135,18 +1135,18 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Bangkok",
-        "url": "https://open.spotify.com/album/2uDorWul1FLNgKtZUMpqtv"
+        "name": "The Way You Talk",
+        "url": "https://open.spotify.com/album/4Awmos0hQb07Xwdacie1Oq"
       },
       "artists": [
         {
-          "name": "Alaaska",
-          "url": "https://open.spotify.com/artist/2PSFokfsBvr1A9gwgf7QrK"
+          "name": "The Red Pears",
+          "url": "https://open.spotify.com/artist/3FRYBFCNEBWMjk6kvwjHQT"
         }
       ],
-      "duration_ms": 215000,
-      "name": "Bangkok",
-      "url": "https://open.spotify.com/track/3uftd8akSKkvvja3pD1igZ"
+      "duration_ms": 198420,
+      "name": "The Way You Talk",
+      "url": "https://open.spotify.com/track/7siQxKPvmCuMnXxJ5Hw1ZW"
     },
     {
       "added_at": "2026-10-22 13:00:19",

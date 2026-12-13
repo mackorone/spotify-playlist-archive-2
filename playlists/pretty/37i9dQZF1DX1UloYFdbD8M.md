@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1UloYFdbD8M.md) - [plain]
 
 > Super Cool Indie Tracks from Gods Own Country<br/>Cover: Eechuu
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,524 likes - 88 songs - 5 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,530 likes - 88 songs - 5 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1UloYFdbD8M.md) - [plain]
 | 2 | [Anjali](https://open.spotify.com/track/3b0LxaWl9z5iBSH4WIQGbV) | [Reyan](https://open.spotify.com/artist/0Te5urvZR7fH2ojS5H6ERM) | [Anjali](https://open.spotify.com/album/20XLiT8zg0FLokFIGRYeRH) | 3:08 |
 | 3 | [Jeevan Nee](https://open.spotify.com/track/5LiNToeNZ75cyf2OHeoZ1s) | [Sathya Narayanan](https://open.spotify.com/artist/7sKSSqwOU36u2OD4nt0jFt) | [Jeevan Nee](https://open.spotify.com/album/1o2MG1oN2tHbejpIuaNrAv) | 4:09 |
 | 4 | [Narayana Narayana](https://open.spotify.com/track/5uCQ3xl1mH7idU4rie8V5A) | [Gowry Lekshmi](https://open.spotify.com/artist/4Te1MOr4Y7E4lMvaeuyEjR) | [Narayana Narayana](https://open.spotify.com/album/19kvuez6W6VIxddOtbGHbA) | 4:47 |
-| 5 | [Swaram](https://open.spotify.com/track/6Oem0Guv6LBXBNRz9MTXox) | [HAFI](https://open.spotify.com/artist/2YoreN01p1yOkSFYMde0BG), [Shaz](https://open.spotify.com/artist/4SINBSA4jou9ptE88AYQE9), [Rehman](https://open.spotify.com/artist/1INMBlxBXt4vSmspS0f35q) | [Swaram](https://open.spotify.com/album/7cdQ0DPKA9dR90jXscoNbn) | 3:53 |
+| 5 | [Swaram](https://open.spotify.com/track/6Oem0Guv6LBXBNRz9MTXox) | [HAFI](https://open.spotify.com/artist/2YoreN01p1yOkSFYMde0BG), [Shaz](https://open.spotify.com/artist/685TPDznyw70mYAaaNsrcG), [Rehman](https://open.spotify.com/artist/1INMBlxBXt4vSmspS0f35q) | [Swaram](https://open.spotify.com/album/7cdQ0DPKA9dR90jXscoNbn) | 3:53 |
 | 6 | [Kaamini](https://open.spotify.com/track/7K8k99ltDPuwr3jok0O5AE) | [Ashley Milred](https://open.spotify.com/artist/0XtbBAgEHkxh36kqmHFXyA), [Farhash](https://open.spotify.com/artist/1ItD3Wb7aZHGyfgNaFU1zq), [Humanoid](https://open.spotify.com/artist/6X2NvHmUhgD7p4OC5wHV9b) | [Kaamini](https://open.spotify.com/album/0JPnXWwveo6vWkPG2H2nh9) | 3:06 |
 | 7 | [Kadakkannin Idayil](https://open.spotify.com/track/3cIL49ktqnCoFJkeSrHx4o) | [Advaith R Rajesh](https://open.spotify.com/artist/4WzW0JQpCI9fzZoyKVM036), [Shameem Rahman](https://open.spotify.com/artist/0M8o9X2xeOhE2MiTfCqkfA) | [Kadakkannin Idayil](https://open.spotify.com/album/4QQNaIfeVYAFg1TJKAaPhP) | 3:30 |
 | 8 | [Ruhani](https://open.spotify.com/track/0TMOKvYLDqVx2TCMREEkjd) | [Nazeeb Billu](https://open.spotify.com/artist/7qKOPvmYkqaCrl8pddYJnk), [Fathima Jahaan](https://open.spotify.com/artist/2iqMauzUdnUyiCOUeOFYD6) | [Ruhani](https://open.spotify.com/album/6AbmjhcOTUzoXx9iMi9FUF) | 4:02 |

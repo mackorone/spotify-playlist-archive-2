@@ -5093,6 +5093,24 @@
     },
     {
       "album": {
+        "name": "Feeling loud",
+        "url": "https://open.spotify.com/album/0p5h0zO29LpXl8Yezl9Hst"
+      },
+      "artists": [
+        {
+          "name": "WANDA",
+          "url": "https://open.spotify.com/artist/0JPBF0zT1hTke3U3ItVHFC"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247990,
+      "name": "Feeling loud",
+      "url": "https://open.spotify.com/track/0J75sdxfEDnoM0viURxXPn"
+    },
+    {
+      "album": {
         "name": "In Our Nature",
         "url": "https://open.spotify.com/album/3OpeVn7ARilpWiXIgZS6j3"
       },
@@ -6657,6 +6675,24 @@
     },
     {
       "album": {
+        "name": "Here come better days",
+        "url": "https://open.spotify.com/album/5RFv47jl9nRe2RGMqzSwPy"
+      },
+      "artists": [
+        {
+          "name": "Radiance Boosting",
+          "url": "https://open.spotify.com/artist/5XUdYNlT35Exbzq5TGtwsH"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242000,
+      "name": "Here come better days",
+      "url": "https://open.spotify.com/track/7KcKojPKi4jGpAcaexis7t"
+    },
+    {
+      "album": {
         "name": "Entanglement",
         "url": "https://open.spotify.com/album/5tuD5rn8VGTm3yIKjDWeku"
       },
@@ -7462,6 +7498,24 @@
       "duration_ms": 252150,
       "name": "Il Collezionista",
       "url": "https://open.spotify.com/track/0iwgPOvuMNhgVKAwymVymg"
+    },
+    {
+      "album": {
+        "name": "Black Notes. Vol.II",
+        "url": "https://open.spotify.com/album/08a2eDYDFAAkQJQgp2r6gY"
+      },
+      "artists": [
+        {
+          "name": "Black Notes",
+          "url": "https://open.spotify.com/artist/2ogThNcfXZQLO2FbpNmho3"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212469,
+      "name": "Illusions",
+      "url": "https://open.spotify.com/track/7LBdDqv4QmIhxcWitoYnXm"
     },
     {
       "album": {
@@ -12838,6 +12892,24 @@
       "duration_ms": 261038,
       "name": "Rise Above",
       "url": "https://open.spotify.com/track/309LwauvrDOeNJRMuE0Imu"
+    },
+    {
+      "album": {
+        "name": "Rise Up",
+        "url": "https://open.spotify.com/album/3sLSAcYpcDJ9mafMoQzABN"
+      },
+      "artists": [
+        {
+          "name": "Afonso",
+          "url": "https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261428,
+      "name": "Rise Up",
+      "url": "https://open.spotify.com/track/1QHT7qRWUUvmlmTPdJt3nM"
     },
     {
       "album": {

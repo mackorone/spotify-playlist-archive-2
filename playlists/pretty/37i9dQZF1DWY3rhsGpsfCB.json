@@ -1,6 +1,6 @@
 {
   "description": "Smooth soul-inspired tracks ",
-  "num_followers": 47565,
+  "num_followers": 47562,
   "original_name": "Cocoa Butter ",
   "owner": {
     "name": "Spotify",
@@ -603,26 +603,6 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
-        "name": "Fly U Out",
-        "url": "https://open.spotify.com/album/4dCTpzdBEnL30Crvg2bJmI"
-      },
-      "artists": [
-        {
-          "name": "Lucky Daye",
-          "url": "https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J"
-        },
-        {
-          "name": "Leon Thomas",
-          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
-        }
-      ],
-      "duration_ms": 194526,
-      "name": "Fly U Out",
-      "url": "https://open.spotify.com/track/0k9vzmg1t7dRQThq6upkVP"
-    },
-    {
-      "added_at": "2026-12-11 00:01:41",
-      "album": {
         "name": "AMA",
         "url": "https://open.spotify.com/album/6p11S4bs4hMNeT0Z976udB"
       },
@@ -639,6 +619,26 @@
       "duration_ms": 240000,
       "name": "Aura (feat. Bryson Tiller)",
       "url": "https://open.spotify.com/track/00pby5wNQrSReTNF1sv1SI"
+    },
+    {
+      "added_at": "2026-12-11 00:01:41",
+      "album": {
+        "name": "Fly U Out",
+        "url": "https://open.spotify.com/album/4dCTpzdBEnL30Crvg2bJmI"
+      },
+      "artists": [
+        {
+          "name": "Lucky Daye",
+          "url": "https://open.spotify.com/artist/5Vuvs6Py2JRU7WiFDVsI7J"
+        },
+        {
+          "name": "Leon Thomas",
+          "url": "https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb"
+        }
+      ],
+      "duration_ms": 194526,
+      "name": "Fly U Out",
+      "url": "https://open.spotify.com/track/0k9vzmg1t7dRQThq6upkVP"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -695,6 +695,22 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
+        "name": "Streets",
+        "url": "https://open.spotify.com/album/16Mon1MOi3S0oHV0vY2sso"
+      },
+      "artists": [
+        {
+          "name": "Gabzy",
+          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
+        }
+      ],
+      "duration_ms": 151197,
+      "name": "Streets",
+      "url": "https://open.spotify.com/track/0tstERDWBAEap6x1jxPxj8"
+    },
+    {
+      "added_at": "2026-12-11 00:01:41",
+      "album": {
         "name": "WWP",
         "url": "https://open.spotify.com/album/0QM9iRrmunPt34bg8dKy5Q"
       },
@@ -711,22 +727,6 @@
       "duration_ms": 177011,
       "name": "DYNAMITE",
       "url": "https://open.spotify.com/track/7axVhEmNFXW0Y3Wkb9mUDX"
-    },
-    {
-      "added_at": "2026-12-11 00:01:41",
-      "album": {
-        "name": "Streets",
-        "url": "https://open.spotify.com/album/16Mon1MOi3S0oHV0vY2sso"
-      },
-      "artists": [
-        {
-          "name": "Gabzy",
-          "url": "https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62"
-        }
-      ],
-      "duration_ms": 151197,
-      "name": "Streets",
-      "url": "https://open.spotify.com/track/0tstERDWBAEap6x1jxPxj8"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -787,6 +787,22 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
+        "name": "NIGHT",
+        "url": "https://open.spotify.com/album/722VVxNwKl5ZZZ1HduMUhr"
+      },
+      "artists": [
+        {
+          "name": "Strei",
+          "url": "https://open.spotify.com/artist/4ecfG9zQhMOr4yMTqgD79g"
+        }
+      ],
+      "duration_ms": 159848,
+      "name": "Obobe",
+      "url": "https://open.spotify.com/track/4R7ue5kkKglzqr7NMjqGB1"
+    },
+    {
+      "added_at": "2026-12-11 00:01:41",
+      "album": {
         "name": "Stay a Little Longer",
         "url": "https://open.spotify.com/album/5KqThHWfVuq0mHpLDJGM34"
       },
@@ -803,22 +819,6 @@
       "duration_ms": 174915,
       "name": "Stay a Little Longer",
       "url": "https://open.spotify.com/track/5fYfkdAKlwSuEPxwkv7xep"
-    },
-    {
-      "added_at": "2026-12-11 00:01:41",
-      "album": {
-        "name": "NIGHT",
-        "url": "https://open.spotify.com/album/722VVxNwKl5ZZZ1HduMUhr"
-      },
-      "artists": [
-        {
-          "name": "Strei",
-          "url": "https://open.spotify.com/artist/4ecfG9zQhMOr4yMTqgD79g"
-        }
-      ],
-      "duration_ms": 159848,
-      "name": "Obobe",
-      "url": "https://open.spotify.com/track/4R7ue5kkKglzqr7NMjqGB1"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -899,6 +899,26 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
+        "name": "Make Me (feat. Johnny Drille)",
+        "url": "https://open.spotify.com/album/1B1XZNTVyMIAMqAKSFYLKj"
+      },
+      "artists": [
+        {
+          "name": "TAR1Q",
+          "url": "https://open.spotify.com/artist/33KPqwPnEKJY6Tm9WfJQKq"
+        },
+        {
+          "name": "Johnny Drille",
+          "url": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
+        }
+      ],
+      "duration_ms": 171210,
+      "name": "Make Me (feat. Johnny Drille)",
+      "url": "https://open.spotify.com/track/1F2Vzy5a9AEGFOhTD72W3Z"
+    },
+    {
+      "added_at": "2026-12-11 00:01:41",
+      "album": {
         "name": "How It Feels",
         "url": "https://open.spotify.com/album/6O5y0QRemVryP7gGNZutzH"
       },
@@ -919,22 +939,22 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
-        "name": "Make Me (feat. Johnny Drille)",
-        "url": "https://open.spotify.com/album/1B1XZNTVyMIAMqAKSFYLKj"
+        "name": "Comfort Zone Vol 1",
+        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
       },
       "artists": [
         {
-          "name": "TAR1Q",
-          "url": "https://open.spotify.com/artist/33KPqwPnEKJY6Tm9WfJQKq"
+          "name": "Boj",
+          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
         },
         {
-          "name": "Johnny Drille",
-          "url": "https://open.spotify.com/artist/4f8vvLN5Rt3WszqOqVR9e9"
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
         }
       ],
-      "duration_ms": 171210,
-      "name": "Make Me (feat. Johnny Drille)",
-      "url": "https://open.spotify.com/track/1F2Vzy5a9AEGFOhTD72W3Z"
+      "duration_ms": 161632,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -975,8 +995,8 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
-        "name": "DON'T DISTURB THE GROOVE: AFROSOUL (DELUXE)",
-        "url": "https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn"
+        "name": "DON'T DISTURB THE GROOVE: AFROSOUL",
+        "url": "https://open.spotify.com/album/4xyKhGraLeaPcYX9cQFAO5"
       },
       "artists": [
         {
@@ -984,29 +1004,9 @@
           "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
         }
       ],
-      "duration_ms": 222697,
-      "name": "TRAIL OF BROKEN HEARTS",
-      "url": "https://open.spotify.com/track/7FOOCtzEzy31Z6JJpdeW7O"
-    },
-    {
-      "added_at": "2026-12-11 00:01:41",
-      "album": {
-        "name": "Comfort Zone Vol 1",
-        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
-      },
-      "artists": [
-        {
-          "name": "Boj",
-          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
-        },
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        }
-      ],
-      "duration_ms": 161632,
-      "name": "Into You",
-      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
+      "duration_ms": 201000,
+      "name": "LET ME GO",
+      "url": "https://open.spotify.com/track/05Ez5xHnDhrvOvZr5BeKkj"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -1063,22 +1063,6 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
-        "name": "DON'T DISTURB THE GROOVE: AFROSOUL",
-        "url": "https://open.spotify.com/album/4xyKhGraLeaPcYX9cQFAO5"
-      },
-      "artists": [
-        {
-          "name": "THEHONESTGUY",
-          "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
-        }
-      ],
-      "duration_ms": 201000,
-      "name": "LET ME GO",
-      "url": "https://open.spotify.com/track/05Ez5xHnDhrvOvZr5BeKkj"
-    },
-    {
-      "added_at": "2026-12-11 00:01:41",
-      "album": {
         "name": "Better Days",
         "url": "https://open.spotify.com/album/1rACb8oIp38Dld8SD1glZ1"
       },
@@ -1091,6 +1075,22 @@
       "duration_ms": 202421,
       "name": "Better Days",
       "url": "https://open.spotify.com/track/7qB7rGGpRoy8tw9K8tN4k0"
+    },
+    {
+      "added_at": "2026-12-11 00:01:41",
+      "album": {
+        "name": "DON'T DISTURB THE GROOVE: AFROSOUL (DELUXE)",
+        "url": "https://open.spotify.com/album/6qVzB5GJrWScu2kZUkfVwn"
+      },
+      "artists": [
+        {
+          "name": "THEHONESTGUY",
+          "url": "https://open.spotify.com/artist/5Pqfj0BtkBBdvxrAhfOdIt"
+        }
+      ],
+      "duration_ms": 222697,
+      "name": "TRAIL OF BROKEN HEARTS",
+      "url": "https://open.spotify.com/track/7FOOCtzEzy31Z6JJpdeW7O"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -1195,22 +1195,6 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
-        "name": "SUNSET IN PARIS",
-        "url": "https://open.spotify.com/album/3DhEtDbJB5wNyOV8fkBik3"
-      },
-      "artists": [
-        {
-          "name": "Yarden",
-          "url": "https://open.spotify.com/artist/1nN9bKS2bD4OHNrKkS0Djd"
-        }
-      ],
-      "duration_ms": 140000,
-      "name": "SUNSET IN PARIS",
-      "url": "https://open.spotify.com/track/6wPXn7X3Zx2icmv6qXh8oQ"
-    },
-    {
-      "added_at": "2026-12-11 00:01:41",
-      "album": {
         "name": "darkest secrets / CHAKAM",
         "url": "https://open.spotify.com/album/5bPOkxU0VV6Zs36F4xyKMk"
       },
@@ -1235,6 +1219,22 @@
       "duration_ms": 201457,
       "name": "Darkest Secrets",
       "url": "https://open.spotify.com/track/1Mqcx741E3t5MRLGRfMKA8"
+    },
+    {
+      "added_at": "2026-12-11 00:01:41",
+      "album": {
+        "name": "SUNSET IN PARIS",
+        "url": "https://open.spotify.com/album/3DhEtDbJB5wNyOV8fkBik3"
+      },
+      "artists": [
+        {
+          "name": "Yarden",
+          "url": "https://open.spotify.com/artist/1nN9bKS2bD4OHNrKkS0Djd"
+        }
+      ],
+      "duration_ms": 140000,
+      "name": "SUNSET IN PARIS",
+      "url": "https://open.spotify.com/track/6wPXn7X3Zx2icmv6qXh8oQ"
     },
     {
       "added_at": "2026-12-11 00:01:41",
@@ -1471,18 +1471,18 @@
     {
       "added_at": "2026-12-11 00:01:41",
       "album": {
-        "name": "Yor\u00f9b\u00e1 Healer",
-        "url": "https://open.spotify.com/album/2i4Gl65RxmLi6gh4zDSpor"
+        "name": "Little Us",
+        "url": "https://open.spotify.com/album/2LV09CJsc3g7pf5IiODyB4"
       },
       "artists": [
         {
-          "name": "Moelogo",
-          "url": "https://open.spotify.com/artist/6mctsJBrfcWvWH7S8h716D"
+          "name": "EKENE",
+          "url": "https://open.spotify.com/artist/5NXEmIklHmeCRL0b7pHWnP"
         }
       ],
-      "duration_ms": 248501,
-      "name": "Broke and Mighty",
-      "url": "https://open.spotify.com/track/54mMjAGPplZ1ypbw3lNnnF"
+      "duration_ms": 184299,
+      "name": "Feedback",
+      "url": "https://open.spotify.com/track/5LpR9m05PvJreI3Ze70Rqf"
     }
   ],
   "unique_name": "Cocoa Butter ",

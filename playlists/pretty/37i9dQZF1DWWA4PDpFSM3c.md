@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWA4PDpFSM3c.md) - [plain]
 
 > Mellow down the mood with these Telugu tracks<br/>Cover: Dear Comrade
 
-[Spotify](https://open.spotify.com/user/spotify) - 114,525 likes - 50 songs - 3 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 114,557 likes - 50 songs - 3 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWA4PDpFSM3c.md) - [plain]
 | 4 | [Nuvvunte Naa Jathagaa](https://open.spotify.com/track/5dG3KI5rIUwiUQNNr3Y1to) | [A.R\. Rahman](https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG), [Sid Sriram](https://open.spotify.com/artist/7qjJw7ZM2ekDSahLXPjIlN), [Issrath Quadhri](https://open.spotify.com/artist/4QoJ8BoHjdNimxhVftuiar), [Ramajogayya Sastry](https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W) | [I \- Manoharudu \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/0PqDwbg5QiH6S0uZTPWJR8) | 5:50 |
 | 5 | [Sammakka](https://open.spotify.com/track/0pK4CzGihaILc3kzVfqChx) | [Anirudh Ravichander](https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O), [Kasarla Shyam](https://open.spotify.com/artist/4wxBWsFkyA2K1BMBFj91qt) | [The Paradise \(Telugu\)](https://open.spotify.com/album/76gf9QNMKfUhnjO6J7chK9) | 1:43 |
 | 6 | [Ye Chilipi](https://open.spotify.com/track/0jIceZGFCt8IL2jgn5xBhj) | [Harris Jayaraj](https://open.spotify.com/artist/29aw5YCdIw2FEXYyAJZI8l), [Srinivas](https://open.spotify.com/artist/3K9qRRRqtuxgBRLxRCxpDl), [Kula Sekhar](https://open.spotify.com/artist/32NbEuDKVqhHMWLH625vfN) | [Gharshana\-New](https://open.spotify.com/album/0ekecZWSUdo3uxcWzsHWc2) | 5:15 |
-| 7 | [Gala Gala Paruthunna](https://open.spotify.com/track/7kIkKzjeL1IVphTYYWIaQJ) | [Mani Sharma](https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss), [Nihal](https://open.spotify.com/artist/7DX2CLnA9ajgQuNf5jqEXl) | [Pokiri](https://open.spotify.com/album/3kqeFrlPfnGdhHraAvAByi) | 4:33 |
+| 7 | [Gala Gala Paruthunna](https://open.spotify.com/track/7kIkKzjeL1IVphTYYWIaQJ) | [Mani Sharma](https://open.spotify.com/artist/3AMxH9QIPZbK8ND8C9j4Ss), [Nihal](https://open.spotify.com/artist/7DX2CLnA9ajgQuNf5jqEXl), [Kandikonda](https://open.spotify.com/artist/75T7nqM0p6CtKg7drFVl9I) | [Pokiri](https://open.spotify.com/album/3kqeFrlPfnGdhHraAvAByi) | 4:33 |
 | 8 | [Nee Choopule](https://open.spotify.com/track/6Aj47EmEZoiKAUIQspyC9D) | [G\. V\. Prakash](https://open.spotify.com/artist/5VVN3xZw1i2qihfITZlvCZ), [Haricharan](https://open.spotify.com/artist/1QvyquqkuuwUzdszyoKIy4), [K\. S\. Chithra](https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH), [Saraswati Putra Ramajogayya Sastry](https://open.spotify.com/artist/4qVlHvud9UIJTJZsRL27kk) | [Endukante Premanta](https://open.spotify.com/album/0TUZIDy2nyZLmzYyF8eGwx) | 6:00 |
 | 9 | [Nuvvu Nuvvu](https://open.spotify.com/track/2herWh0PWhDrI6XCpj3FsI) | [Devi Sri Prasad](https://open.spotify.com/artist/5sSzCxHtgL82pYDvx2QyEU), [Sumangaly](https://open.spotify.com/artist/0WpkyIAATl5W540KCSEUwX), [Sirivennela Seetharama Sastry](https://open.spotify.com/artist/6AgipdEVghvFGPxilhdrBO) | [Khadgam](https://open.spotify.com/album/4BBwcysIlZX8VjMV2AlTy7) | 5:33 |
 | 10 | [Adigaa](https://open.spotify.com/track/4k9RLcTWZog34sIXt23Ibr) | [Karthik](https://open.spotify.com/artist/0LSPREIgGMZXCuKVel7LVD) | [Hi Nanna](https://open.spotify.com/album/1dpKR9xGrVPqN4l78ymrKD) | 3:30 |

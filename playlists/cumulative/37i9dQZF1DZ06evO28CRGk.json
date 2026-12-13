@@ -27,6 +27,28 @@
     },
     {
       "album": {
+        "name": "PA2: The Director's Cut",
+        "url": "https://open.spotify.com/album/00rbXYbqYmG0xv450jEDov"
+      },
+      "artists": [
+        {
+          "name": "Marco Polo",
+          "url": "https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl"
+        },
+        {
+          "name": "Last Emperor",
+          "url": "https://open.spotify.com/artist/79l7UluLh3wrOKFKPIeCYX"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270426,
+      "name": "6 Trill",
+      "url": "https://open.spotify.com/track/54i2UaE8PtXbOqa1yux100"
+    },
+    {
+      "album": {
         "name": "A Solas",
         "url": "https://open.spotify.com/album/35mzELZsxoeAxsxaIrXCDa"
       },
@@ -3344,7 +3366,7 @@
       ],
       "date_added": "2023-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 162951,
       "name": "Makin' Up",
       "url": "https://open.spotify.com/track/2WUUwYV7SmKgFXgKlgGPYJ"
@@ -3620,7 +3642,7 @@
       ],
       "date_added": "2024-07-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 228824,
       "name": "Miejmy To za Sob\u0105",
       "url": "https://open.spotify.com/track/1sSB4QeES1fDkaBeC7MPVM"
@@ -3944,7 +3966,7 @@
       ],
       "date_added": "2026-05-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 221626,
       "name": "Nonstante Tutto",
       "url": "https://open.spotify.com/track/5SB9INtcGjzZIkUCDv04Fm"
@@ -3970,6 +3992,28 @@
       "duration_ms": 290200,
       "name": "Nostalgia",
       "url": "https://open.spotify.com/track/01JOrtQklfWYmixpiiuvU0"
+    },
+    {
+      "album": {
+        "name": "OH $H!T",
+        "url": "https://open.spotify.com/album/31YqYTuJC541VQLBudGyc9"
+      },
+      "artists": [
+        {
+          "name": "Deliric",
+          "url": "https://open.spotify.com/artist/357du2352LkLWerYcY49WY"
+        },
+        {
+          "name": "Marco Polo",
+          "url": "https://open.spotify.com/artist/3FQVWA8Owd6lje2nMg1qcl"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151935,
+      "name": "OH $H!T",
+      "url": "https://open.spotify.com/track/4dYKODyrc7UtYvkCviBfTZ"
     },
     {
       "album": {
@@ -5546,7 +5590,7 @@
       ],
       "date_added": "2024-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 150786,
       "name": "What Is The Question",
       "url": "https://open.spotify.com/track/4aBGO8mF1pJhdmzvy7S7ro"

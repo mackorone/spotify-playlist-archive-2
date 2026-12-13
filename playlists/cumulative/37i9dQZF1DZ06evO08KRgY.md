@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-50 songs - 3 hr 45 min
+51 songs - 3 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -41,7 +41,8 @@
 | [Perfect Day](https://open.spotify.com/track/0sRzDwpSHxPDhpB9yKlTaq) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Thank You](https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54) | 3:50 | 2026-11-29 |  |
 | [Planet Earth \- 2010 Remaster](https://open.spotify.com/track/4PlEBjN3ntjMWDF5gvGDSF) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:03 | 2026-11-29 |  |
 | [PSYCHO KILLER \(featuring Victoria De Angelis\)](https://open.spotify.com/track/0wtV4bNxm87xBX7hdcRkRl) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [PSYCHO KILLER \(featuring Victoria De Angelis\)](https://open.spotify.com/album/3Thd54fS872SfhVe35JckI) | 4:25 | 2026-11-29 |  |
-| [Rio](https://open.spotify.com/track/2SEM1OHX0POc27jbphZEpW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Decade](https://open.spotify.com/album/4P6rgSkSEXFGrpTk9NZUAj) | 5:15 | 2026-11-29 |  |
+| [Rio](https://open.spotify.com/track/17odGcODTYfHJsS45fPq96) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio](https://open.spotify.com/album/63q8xHlHIHhSPy8ktpZSh7) | 5:15 | 2026-12-13 |  |
+| [Rio](https://open.spotify.com/track/2SEM1OHX0POc27jbphZEpW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Decade](https://open.spotify.com/album/4P6rgSkSEXFGrpTk9NZUAj) | 5:15 | 2026-11-29 | 2026-12-13 |
 | [Rio \- 2009 Remaster](https://open.spotify.com/track/43eBgYRTmu5BJnCJDBU5Hb) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:37 | 2026-11-29 |  |
 | [Save a Prayer \- 2009 Remaster](https://open.spotify.com/track/1ff8lsrJ2kuZuofMw81EQo) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:33 | 2026-11-29 |  |
 | [Serious](https://open.spotify.com/track/6UkTcCaLN5BhP75ZgQh0Qs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:21 | 2026-11-29 |  |

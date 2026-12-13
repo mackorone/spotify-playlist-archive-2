@@ -1,6 +1,6 @@
 {
   "description": "The new wave of Garage - an evolution of the classic UK dancefloor sound. Cover: Interplanetary Criminal",
-  "num_followers": 111972,
+  "num_followers": 112001,
   "original_name": "New UK Garage",
   "owner": {
     "name": "Spotify",
@@ -1055,26 +1055,6 @@
     {
       "added_at": "2026-11-27 00:00:35",
       "album": {
-        "name": "linea rossa",
-        "url": "https://open.spotify.com/album/7rzG9m326lh7XqH9n5Yk89"
-      },
-      "artists": [
-        {
-          "name": "Jeshi",
-          "url": "https://open.spotify.com/artist/0q8eApZJs5WDBxayY9769C"
-        },
-        {
-          "name": "Cameo Blush",
-          "url": "https://open.spotify.com/artist/2Lx2CAHHQ2IC1iXjS6Y70v"
-        }
-      ],
-      "duration_ms": 205714,
-      "name": "linea rossa",
-      "url": "https://open.spotify.com/track/5Zxs47wrNNldpeXprV1q3K"
-    },
-    {
-      "added_at": "2026-11-27 00:00:35",
-      "album": {
         "name": "Naughties",
         "url": "https://open.spotify.com/album/3vtgWRCNRarRGSj1nFDofe"
       },
@@ -1107,6 +1087,26 @@
       "duration_ms": 176749,
       "name": "Just The Way You Are - Paige Tomlinson Remix",
       "url": "https://open.spotify.com/track/2tazKVVJBWqFOAAlFzfQe5"
+    },
+    {
+      "added_at": "2026-11-27 00:00:35",
+      "album": {
+        "name": "linea rossa",
+        "url": "https://open.spotify.com/album/7rzG9m326lh7XqH9n5Yk89"
+      },
+      "artists": [
+        {
+          "name": "Jeshi",
+          "url": "https://open.spotify.com/artist/0q8eApZJs5WDBxayY9769C"
+        },
+        {
+          "name": "Cameo Blush",
+          "url": "https://open.spotify.com/artist/2Lx2CAHHQ2IC1iXjS6Y70v"
+        }
+      ],
+      "duration_ms": 205714,
+      "name": "linea rossa",
+      "url": "https://open.spotify.com/track/5Zxs47wrNNldpeXprV1q3K"
     },
     {
       "added_at": "2026-11-27 00:00:35",
@@ -1239,26 +1239,6 @@
     {
       "added_at": "2026-11-27 00:00:35",
       "album": {
-        "name": "Pingers",
-        "url": "https://open.spotify.com/album/48Gg8EbVBCsBpQAgfHl7ek"
-      },
-      "artists": [
-        {
-          "name": "Eliza Rose",
-          "url": "https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP"
-        },
-        {
-          "name": "CASISDEAD",
-          "url": "https://open.spotify.com/artist/0n7CYdHaJm01NFXRhwbbKs"
-        }
-      ],
-      "duration_ms": 193384,
-      "name": "Pingers",
-      "url": "https://open.spotify.com/track/4NnHBVMaaNLXJ9oZKGK08k"
-    },
-    {
-      "added_at": "2026-11-27 00:00:35",
-      "album": {
         "name": "share your problems",
         "url": "https://open.spotify.com/album/6eCuPWrlArY5WKr5pdDJaS"
       },
@@ -1279,18 +1259,42 @@
     {
       "added_at": "2026-11-27 00:00:35",
       "album": {
-        "name": "Take Me Up",
-        "url": "https://open.spotify.com/album/56DdGmW9V0Ei6p3gNjwAlw"
+        "name": "Pingers",
+        "url": "https://open.spotify.com/album/48Gg8EbVBCsBpQAgfHl7ek"
       },
       "artists": [
         {
-          "name": "KING BOOO!",
-          "url": "https://open.spotify.com/artist/4Qazcx4lvMEqKhOspj4Mb9"
+          "name": "Eliza Rose",
+          "url": "https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP"
+        },
+        {
+          "name": "CASISDEAD",
+          "url": "https://open.spotify.com/artist/0n7CYdHaJm01NFXRhwbbKs"
         }
       ],
-      "duration_ms": 230500,
-      "name": "Take Me Up",
-      "url": "https://open.spotify.com/track/1f9NLjlCaWJdeGFh4srqX3"
+      "duration_ms": 193384,
+      "name": "Pingers",
+      "url": "https://open.spotify.com/track/4NnHBVMaaNLXJ9oZKGK08k"
+    },
+    {
+      "added_at": "2026-11-27 00:00:35",
+      "album": {
+        "name": "Can't Deny",
+        "url": "https://open.spotify.com/album/4pazCPqxyf0G5hgJ0dS6A6"
+      },
+      "artists": [
+        {
+          "name": "bullet tooth",
+          "url": "https://open.spotify.com/artist/4KWIkeAdOJfvUgXSq0bEWC"
+        },
+        {
+          "name": "Locklead",
+          "url": "https://open.spotify.com/artist/14X4Rn0s4EuGtizL0l8IIw"
+        }
+      ],
+      "duration_ms": 224002,
+      "name": "Can't Deny",
+      "url": "https://open.spotify.com/track/38aBH2BvMIOr9EWqabmWRn"
     }
   ],
   "unique_name": "New UK Garage",

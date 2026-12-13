@@ -5695,6 +5695,24 @@
     },
     {
       "album": {
+        "name": "C'mon be yourself",
+        "url": "https://open.spotify.com/album/6ecp2YHACPwPDjeP56kLl3"
+      },
+      "artists": [
+        {
+          "name": "Darya Turial",
+          "url": "https://open.spotify.com/artist/0Br41kb4mBG1vNpDGfBVdh"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191720,
+      "name": "C'mon be yourself",
+      "url": "https://open.spotify.com/track/1MBoADj1QdVkvPelctx9b7"
+    },
+    {
+      "album": {
         "name": "C-dur / Julbudskap",
         "url": "https://open.spotify.com/album/2SuXOmDbZpkbg2mPjl63jO"
       },
@@ -24578,7 +24596,7 @@
       ],
       "date_added": "2026-08-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 173680,
       "name": "Lucky - Spotify Singles",
       "url": "https://open.spotify.com/track/3mlGZG9LEBTBlTaR9EVS99"
@@ -28663,6 +28681,24 @@
     },
     {
       "album": {
+        "name": "Hiraeth",
+        "url": "https://open.spotify.com/album/57T4Exy2NOyyYBXJdNpUzA"
+      },
+      "artists": [
+        {
+          "name": "Joakim Berg",
+          "url": "https://open.spotify.com/artist/5Z3qZD6rDNxloqapoa1QUC"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269986,
+      "name": "N\u00e4r hon ler",
+      "url": "https://open.spotify.com/track/3ECtZbuJi5KKgF0tzkGelb"
+    },
+    {
+      "album": {
         "name": "N\u00e4r jag blundar",
         "url": "https://open.spotify.com/album/2UGIBJF3nSMbJMNRoyMdRj"
       },
@@ -30350,7 +30386,7 @@
       ],
       "date_added": "2026-04-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 160973,
       "name": "Packa alla v\u00e4skor Louise",
       "url": "https://open.spotify.com/track/5fKUEcUMEHj0dDUgCOeSlj"
@@ -35373,6 +35409,24 @@
     },
     {
       "album": {
+        "name": "Som ingen annan kan",
+        "url": "https://open.spotify.com/album/28rKqI5IIwC40zeIqBppSe"
+      },
+      "artists": [
+        {
+          "name": "SAAGA",
+          "url": "https://open.spotify.com/artist/70aXUBTaoJTK5U6eFgmG2J"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163826,
+      "name": "Som ingen annan kan",
+      "url": "https://open.spotify.com/track/7t6tAw3LMtNyCjetSGfjWl"
+    },
+    {
+      "album": {
         "name": "Som sommaren",
         "url": "https://open.spotify.com/album/4mXd1AbfVlHDZYdo0YfVGa"
       },
@@ -38536,7 +38590,7 @@
       ],
       "date_added": "2026-09-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 196006,
       "name": "Ta din tid",
       "url": "https://open.spotify.com/track/7I9SdEiOGYA43CkD3GMdW0"

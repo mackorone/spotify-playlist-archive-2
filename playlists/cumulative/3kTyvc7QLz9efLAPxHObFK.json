@@ -4661,6 +4661,24 @@
     },
     {
       "album": {
+        "name": "BASS GOES DOWN",
+        "url": "https://open.spotify.com/album/3GzQSru2CAYg772EZ0xZYS"
+      },
+      "artists": [
+        {
+          "name": "Coldax",
+          "url": "https://open.spotify.com/artist/3tvxgwBiEJppR8l3pGgAeZ"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135406,
+      "name": "BASS GOES DOWN",
+      "url": "https://open.spotify.com/track/22w8jMC3DPTYOVfqOfbUdT"
+    },
+    {
+      "album": {
         "name": "Ritual Of The Oni",
         "url": "https://open.spotify.com/album/6ITakB28sEaUIQYZZgWOw1"
       },
@@ -32898,6 +32916,24 @@
       "duration_ms": 144303,
       "name": "Keep on Waiting",
       "url": "https://open.spotify.com/track/3wgeAZSrg18b2gHjx3y6tX"
+    },
+    {
+      "album": {
+        "name": "Bring It In EP",
+        "url": "https://open.spotify.com/album/3Ob3BrysfCRNj5x22DuigL"
+      },
+      "artists": [
+        {
+          "name": "Detailed",
+          "url": "https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165015,
+      "name": "Keep Playing",
+      "url": "https://open.spotify.com/track/3cnk2F8WBcfizsB6j6xYDF"
     },
     {
       "album": {

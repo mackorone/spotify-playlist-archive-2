@@ -626,7 +626,7 @@
       ],
       "date_added": "2025-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 137806,
       "name": "GUGO",
       "url": "https://open.spotify.com/track/4AzK6l6gNs5OZXYlHIK8J5"
@@ -984,6 +984,24 @@
       "duration_ms": 225253,
       "name": "Kawaida",
       "url": "https://open.spotify.com/track/2OX2XuzszykpmPMggvG4gY"
+    },
+    {
+      "album": {
+        "name": "Kidebe",
+        "url": "https://open.spotify.com/album/00BTUj6BAwItvzUw2kkdlh"
+      },
+      "artists": [
+        {
+          "name": "Dogo Janja",
+          "url": "https://open.spotify.com/artist/4Pd6QUnR8VFVlv6adtfQNS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219408,
+      "name": "Kidebe",
+      "url": "https://open.spotify.com/track/1CdAMU6k42a5ZpcsnK46a7"
     },
     {
       "album": {

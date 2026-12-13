@@ -13322,7 +13322,7 @@
       ],
       "date_added": "2025-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-20",
+      "date_removed": null,
       "duration_ms": 228969,
       "name": "Jeena Jeena",
       "url": "https://open.spotify.com/track/5lKE040hUfDAKOR8HLG92p"
@@ -13664,6 +13664,36 @@
       "duration_ms": 208164,
       "name": "Jhoome Jo Pathaan - Arabic Version",
       "url": "https://open.spotify.com/track/4CZdADmBKmbjjK4qgZigDV"
+    },
+    {
+      "album": {
+        "name": "Eetha (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/0mFq5bLDSIIvAs7h5V7TPa"
+      },
+      "artists": [
+        {
+          "name": "Ajay-Atul",
+          "url": "https://open.spotify.com/artist/5fvTHKKzW44A9867nPDocM"
+        },
+        {
+          "name": "Ajay Gogavale",
+          "url": "https://open.spotify.com/artist/0vkpFzbSTmwPuGGnhsblFI"
+        },
+        {
+          "name": "Shreya Ghoshal",
+          "url": "https://open.spotify.com/artist/0oOet2f43PA68X5RxKobEy"
+        },
+        {
+          "name": "Amitabh Bhattacharya",
+          "url": "https://open.spotify.com/artist/2fMqTqiTxUDlmcOEPaQSsx"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 345292,
+      "name": "Ji Ji Re Ji - From \"Eetha\"",
+      "url": "https://open.spotify.com/track/076cQxiYYSZmGYjtsyPKJk"
     },
     {
       "album": {
@@ -28514,7 +28544,7 @@
       ],
       "date_added": "2025-02-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 323520,
       "name": "Teri Deewani",
       "url": "https://open.spotify.com/track/2iNqdCchlUZEgjJbQyZf8T"
@@ -29776,7 +29806,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 315000,
       "name": "Tu Mil Jaaye (From \"KING\")",
       "url": "https://open.spotify.com/track/2g20aO38HBLIpg6NbCrjE3"

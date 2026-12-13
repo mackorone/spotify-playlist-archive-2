@@ -1,12 +1,12 @@
 {
   "description": "Celebrating Homegrown Hero Jose Chameleone",
-  "num_followers": 15190,
+  "num_followers": 15208,
   "original_name": "Made In Uganda",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAChezvs3mMrKcQwTeu5NPWhEeRA0",
+  "snapshot_id": "AAAAAPW70Sxr/aR4qHWQyi9OU4TDhupI",
   "tracks": [
     {
       "added_at": "2026-12-04 00:59:14",
@@ -323,6 +323,22 @@
       "duration_ms": 205714,
       "name": "Bi Love",
       "url": "https://open.spotify.com/track/1x6vz065gE6Md0HDnrMYiz"
+    },
+    {
+      "added_at": "2026-12-04 00:59:14",
+      "album": {
+        "name": "SIRIKUSUULA",
+        "url": "https://open.spotify.com/album/6DPfgLti3Ibxas8AqnS821"
+      },
+      "artists": [
+        {
+          "name": "Maurice Kirya",
+          "url": "https://open.spotify.com/artist/74irFmh7k7vfTa2QXwI729"
+        }
+      ],
+      "duration_ms": 156774,
+      "name": "SIRIKUSUULA",
+      "url": "https://open.spotify.com/track/3rKbUFqE5GCLpp310W6kYX"
     },
     {
       "added_at": "2026-12-04 00:59:14",

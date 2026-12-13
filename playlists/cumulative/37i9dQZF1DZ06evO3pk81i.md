@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-112 songs - 5 hr 28 min
+113 songs - 5 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -70,6 +70,7 @@
 | [Nada Sigue Igual](https://open.spotify.com/track/1Qho1WCzzFetqsasoZudDU) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Nada Sigue Igual](https://open.spotify.com/album/5xajybIAx7DoEEop4UAEXI) | 3:28 | 2024-08-08 | 2026-07-19 |
 | [Navidad Sin Ti](https://open.spotify.com/track/5qaM8rYlu7voKAa0bFUduE) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Navidad Sin Ti](https://open.spotify.com/album/2kia1Ru6fCsASqBjYRpmQ9) | 2:59 | 2025-12-21 | 2026-01-18 |
 | [Niña Buena](https://open.spotify.com/track/6PTekRdiemAJG12yFBHmsz) | [Proximo Nivel](https://open.spotify.com/artist/3aEa0X3wMYErFrys1jgV94), [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Noches De Verano](https://open.spotify.com/album/25FCfNQGfRwwAVCOfIm9yy) | 4:20 | 2024-08-08 | 2025-08-24 |
+| [Niña de Mi Corazón \- En Vivo](https://open.spotify.com/track/6GZqQUDyXpj2OOo2MGiN39) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Las Que Nunca Fallan \(En Vivo\)](https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj) | 3:20 | 2026-12-13 |  |
 | [Niña Fresa](https://open.spotify.com/track/0DyL06mzg7WZrklk9z4WtH) | [Jorge Morales El Jilguero](https://open.spotify.com/artist/6WDM3vQTsUQ4pMBUhAlHQv), [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Niña Fresa](https://open.spotify.com/album/39Se4E53Lw1bQBFc2EW6e9) | 2:30 | 2026-10-26 |  |
 | [No Es Mentira](https://open.spotify.com/track/5uVcNLmBx5S6qdjY4Dwtdi) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [Amor De Lejos](https://open.spotify.com/album/6yTpeJC36PW6nAflA8Njb7) | 3:18 | 2026-06-18 |  |
 | [No Es Mentira \(Version Norteña\)](https://open.spotify.com/track/0dWSN9JS8vAcnM8a6lxIrB) | [Los Primos del Este](https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo) | [No Es Mentira \(Version Norteña\)](https://open.spotify.com/album/35qR2ZIduAuMTDDw3KAB69) | 3:20 | 2024-08-08 | 2026-06-18 |

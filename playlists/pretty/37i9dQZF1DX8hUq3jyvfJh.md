@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-[Spotify](https://open.spotify.com/user/spotify) - 196,071 likes - 50 songs - 2 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 196,059 likes - 50 songs - 2 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,9 +45,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hUq3jyvfJh.md) - [plain]
 | 35 | [SALTO 15](https://open.spotify.com/track/1CKmBQZ078Lup2kKAKVC14) | [BUDAH](https://open.spotify.com/artist/08zSkHjCY3ypH4gdBVHWgO), [IZA](https://open.spotify.com/artist/3zgnrYIltMkgeejmvMCnes) | [FREQUÊNCIA LUNAR](https://open.spotify.com/album/3qbfxWGIF45fv8btLzrsDR) | 2:49 |
 | 36 | [Jurerê \(Volta pro Teu Dengo\)](https://open.spotify.com/track/3g3Ae1LiAPOjGDhh8oAd0o) | [Manu](https://open.spotify.com/artist/0CdnnCbbKD4oIzBmxi2o7r) | [Cachaça e Paredão, Vol\. 1](https://open.spotify.com/album/6mB4QDkNr8JBKVMnFdElsT) | 2:31 |
 | 37 | [Feitiço](https://open.spotify.com/track/29wwUpwmxfcQEg8hWyQIvd) | [Mariana Volker](https://open.spotify.com/artist/0L8NDdn0V7vaqvUyibKLmq), [Rachel Reis](https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR) | [Feitiço](https://open.spotify.com/album/3GRJF0oBM0ZPUgdoAyCjtJ) | 3:16 |
-| 38 | [ELA GOSTA DE MENINA](https://open.spotify.com/track/2Iaj6B6CmvrCDa3fhYOs1K) | [Melly](https://open.spotify.com/artist/7a7n9ka0Mnevq19mOU8tcW), [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [MAIS FORTE QUE A DÚVIDA](https://open.spotify.com/album/58sTH0BWLuWoc2R0vtjL1n) | 2:27 |
+| 38 | [Melhores Estranhos \- Ao Vivo](https://open.spotify.com/track/1Rngrk3mdzbRluwOPVsu6V) | [Cristinas](https://open.spotify.com/artist/7DmKgIhj9hUClv6a1iF4Q3) | [NOSSOS PASSOS \- Parte 1 \(Ao Vivo\)](https://open.spotify.com/album/5Golc35kmWHhYJo2Q8MKQ0) | 2:54 |
 | 39 | [Será Tarde Demais](https://open.spotify.com/track/2n7AWpAXJauJKLejzW4uxo) | [Simone Morena](https://open.spotify.com/artist/6ZLrr7ThUgVtMaIZRAhK9R) | [Brega da Morena 2.0](https://open.spotify.com/album/07OtuzvT4alF2W8E8KLlab) | 3:25 |
-| 40 | [Melhores Estranhos \- Ao Vivo](https://open.spotify.com/track/1Rngrk3mdzbRluwOPVsu6V) | [Cristinas](https://open.spotify.com/artist/7DmKgIhj9hUClv6a1iF4Q3) | [NOSSOS PASSOS \- Parte 1 \(Ao Vivo\)](https://open.spotify.com/album/5Golc35kmWHhYJo2Q8MKQ0) | 2:54 |
+| 40 | [ELA GOSTA DE MENINA](https://open.spotify.com/track/2Iaj6B6CmvrCDa3fhYOs1K) | [Melly](https://open.spotify.com/artist/7a7n9ka0Mnevq19mOU8tcW), [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [MAIS FORTE QUE A DÚVIDA](https://open.spotify.com/album/58sTH0BWLuWoc2R0vtjL1n) | 2:27 |
 | 41 | [Copacabana](https://open.spotify.com/track/04gUXiclg2dWKTWI2cUb71) | [Lourena](https://open.spotify.com/artist/3jLj1sAQaEpLpktyJmyGIh), [Luedji Luna](https://open.spotify.com/artist/0sWTkzCrdEvuX7Du6MFLzc), [Malibu](https://open.spotify.com/artist/0PMk31f9Log4ixwUUY40p6) | [Copacabana](https://open.spotify.com/album/6ylV7GsWXQUvPRa8rbYfic) | 3:22 |
 | 42 | [É Falta Sua \- Ao Vivo](https://open.spotify.com/track/54Nzo3u1Ae4r3eIutiJCnc) | [Bruna Lipiani](https://open.spotify.com/artist/3qsb1v2HkuCUWGWI0rHOPK) | [É Falta Sua \(Ao Vivo\)](https://open.spotify.com/album/1MRqZ59ooXyNaxEsVWzHip) | 2:12 |
 | 43 | [Melhor Amiga do Tempo \(com Maru2D\)](https://open.spotify.com/track/7KvSGi2vsTNM7O1dsrfTsK) | [Bela Maria](https://open.spotify.com/artist/3PiRpeHMxOFToEs65CZQCv), [Maru2D](https://open.spotify.com/artist/5tD6GvZxVpZxHRjSaQuj36) | [Melhor Amiga do Tempo \(com Maru2D\)](https://open.spotify.com/album/6UkRen2khd0V2T2d5iponC) | 2:30 |

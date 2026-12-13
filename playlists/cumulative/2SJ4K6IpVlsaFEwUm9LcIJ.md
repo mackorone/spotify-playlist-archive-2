@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,127 songs - 2 day 20 hr 53 min
+1,128 songs - 2 day 20 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1116,6 +1116,7 @@
 | [You got it](https://open.spotify.com/track/3edBcJprxqa0uNyiM9cq5k) | [Mk.gee](https://open.spotify.com/artist/7tr9pbgNEKtG0GQTKe08Tz) | [Are You Looking Up / You got it](https://open.spotify.com/album/7l0sG15g8sYyDgebPA5UyX) | 2:14 | 2024-01-19 | 2024-03-10 |
 | [You Were Sent to This World](https://open.spotify.com/track/2yxsfTZTOIvaT9C3EAdWkn) | [Johnnie Frierson](https://open.spotify.com/artist/2hWD9jbxq2spqxPTuNyuVN) | [Have You Been Good to Yourself](https://open.spotify.com/album/1kcDLZXZRUnZdRlCea4Yne) | 3:09 | 2026-02-04 | 2026-03-13 |
 | [You're Too Young](https://open.spotify.com/track/7Lka4stiULYgZnEYxF9o65) | [Rocketship](https://open.spotify.com/artist/2dLzeuFyFPAYdWKU3UuYTA) | [Here Comes...Rocketship](https://open.spotify.com/album/0gyvoicwrAC6ma7fkm1Vdf) | 2:39 | 2024-01-31 | 2024-03-10 |
+| [Your Hand](https://open.spotify.com/track/34RQNYr3eUVAoYDM2MPEG5) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Heartbreak Stew](https://open.spotify.com/album/71JbANfvjiWqdhCb83IrMA) | 4:30 | 2026-12-13 |  |
 | [Your New Boyfriend](https://open.spotify.com/track/1aNxWiJCgnFWIzsah4HNZ2) | [Rocketship](https://open.spotify.com/artist/2dLzeuFyFPAYdWKU3UuYTA) | [Rarities](https://open.spotify.com/album/0UCekWcWFccf98HZ3kuTAP) | 1:51 | 2024-11-14 | 2025-01-12 |
 | [Yr Broom](https://open.spotify.com/track/7vtvaC8cBykfsBGoSfUB7N) | [Someone Still Loves You Boris Yeltsin](https://open.spotify.com/artist/28V657x2IVJnSW3Srw6Ubd) | [Broom](https://open.spotify.com/album/1UfpKUcPn3fHIF3g8OoApJ) | 1:37 | 2024-08-05 | 2024-09-08 |
 | [Água](https://open.spotify.com/track/29ZUFEjGpprL595i3JEF50) | [Djavan](https://open.spotify.com/artist/5rrmaoBXZ7Jcs4Qb77j0YA) | [Djavan](https://open.spotify.com/album/72O5JvUfLI71iSMqaOdNAY) | 3:39 | 2024-07-12 | 2024-09-08 |

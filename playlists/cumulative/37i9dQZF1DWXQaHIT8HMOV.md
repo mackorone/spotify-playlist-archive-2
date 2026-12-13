@@ -4,7 +4,7 @@
 
 > Celebrating Homegrown Hero Jose Chameleone
 
-689 songs - 1 day 10 hr 48 min
+690 songs - 1 day 10 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -561,6 +561,7 @@
 | [Simple Guy](https://open.spotify.com/track/4doqYzAKym2GER3mDaU8jy) | [Pallaso](https://open.spotify.com/artist/6U4AfG84hnUE6pzjoS1cz5) | [Simple Guy](https://open.spotify.com/album/0xJrCs4TbSSdZUNPpFRjUy) | 3:42 | 2022-07-22 | 2022-10-28 |
 | [Singa](https://open.spotify.com/track/0nnoC0HoYWuixdEfgMt0SB) | [John Blaq](https://open.spotify.com/artist/4IbZQdYTpGIrF4EvUJcAEl), [Lydia Jazmine](https://open.spotify.com/artist/3iIWxRdX4e7W4ZD2urn7WM) | [Singa](https://open.spotify.com/album/5riKKBkN3da2gAB13Hh3B9) | 3:17 | 2023-04-27 | 2024-05-04 |
 | [Siri Mulalu](https://open.spotify.com/track/12ZUDZzHdGsZxbt5e89P9X) | [Dokta Brain](https://open.spotify.com/artist/5QhpwiUuVwrOYGVSVflJeY) | [Siri Mulalu](https://open.spotify.com/album/7mn2tYaSjngUsR8WsKXb3Y) | 3:07 | 2026-11-27 |  |
+| [SIRIKUSUULA](https://open.spotify.com/track/3rKbUFqE5GCLpp310W6kYX) | [Maurice Kirya](https://open.spotify.com/artist/74irFmh7k7vfTa2QXwI729) | [SIRIKUSUULA](https://open.spotify.com/album/6DPfgLti3Ibxas8AqnS821) | 2:36 | 2026-12-04 |  |
 | [Sirubala](https://open.spotify.com/track/56mjsDsH8FDJQmivRFJk01) | [Vinka](https://open.spotify.com/artist/2nTPCD3IukOtNX689ctkES) | [Sirubala](https://open.spotify.com/album/11M99Bc7YivvY8mnB899VP) | 3:18 | 2025-03-07 | 2026-01-16 |
 | [Siwabula](https://open.spotify.com/track/4lMGChWfrMY8sPxdBhAI8W) | [Kataleya & Kandle](https://open.spotify.com/artist/1a93I0beev2mbujNJiNuA4) | [Siwabula](https://open.spotify.com/album/2UxyCYS5w0RIUVOf3rp4Dx) | 2:28 | 2026-08-20 |  |
 | [Size Yange](https://open.spotify.com/track/0LTXFAgz9DoYeqbBBc8Jw8) | [Pia Pounds](https://open.spotify.com/artist/60ANpuV946iARKh8FpDU8p) | [Size Yange](https://open.spotify.com/album/1IhDUyT23sha5gpDOcbJmJ) | 2:40 | 2026-02-13 | 2026-09-04 |

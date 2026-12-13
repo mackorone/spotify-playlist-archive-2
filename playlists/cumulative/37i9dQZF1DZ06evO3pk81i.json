@@ -1237,6 +1237,24 @@
     },
     {
       "album": {
+        "name": "Las Que Nunca Fallan (En Vivo)",
+        "url": "https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj"
+      },
+      "artists": [
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200093,
+      "name": "Ni\u00f1a de Mi Coraz\u00f3n - En Vivo",
+      "url": "https://open.spotify.com/track/6GZqQUDyXpj2OOo2MGiN39"
+    },
+    {
+      "album": {
         "name": "Ni\u00f1a Fresa",
         "url": "https://open.spotify.com/album/39Se4E53Lw1bQBFc2EW6e9"
       },

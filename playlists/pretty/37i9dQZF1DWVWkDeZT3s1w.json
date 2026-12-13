@@ -1,6 +1,6 @@
 {
   "description": "Grandes relatos de toque reflexivo y visi\u00f3n consciente.",
-  "num_followers": 126097,
+  "num_followers": 126121,
   "original_name": "Rap Conciencia",
   "owner": {
     "name": "Spotify",
@@ -1159,30 +1159,6 @@
     {
       "added_at": "2025-05-23 06:00:30",
       "album": {
-        "name": "Vive Libre",
-        "url": "https://open.spotify.com/album/0SnSjPBRaLFhrxXJbpfd3h"
-      },
-      "artists": [
-        {
-          "name": "Lengualerta",
-          "url": "https://open.spotify.com/artist/451HB6ulceS82BVD3cncjW"
-        },
-        {
-          "name": "Choko Rap De Luz",
-          "url": "https://open.spotify.com/artist/4F1rAi3ITTqb3Vq5feXiZU"
-        },
-        {
-          "name": "Maniobra Bits",
-          "url": "https://open.spotify.com/artist/10lD2iNiTNdw9GXnDqp5Sn"
-        }
-      ],
-      "duration_ms": 228000,
-      "name": "Vive Libre",
-      "url": "https://open.spotify.com/track/2upEDhmJRBtGgcFCXhQ7nV"
-    },
-    {
-      "added_at": "2025-05-23 06:00:30",
-      "album": {
         "name": "Escorpi\u00f3n",
         "url": "https://open.spotify.com/album/3U0wjZVkZ7qtblFGLIzqpA"
       },
@@ -1203,6 +1179,30 @@
       "duration_ms": 172925,
       "name": "Escorpi\u00f3n",
       "url": "https://open.spotify.com/track/48djoywLHuEwUlOpZP1tMR"
+    },
+    {
+      "added_at": "2025-05-23 06:00:30",
+      "album": {
+        "name": "Vive Libre",
+        "url": "https://open.spotify.com/album/0SnSjPBRaLFhrxXJbpfd3h"
+      },
+      "artists": [
+        {
+          "name": "Lengualerta",
+          "url": "https://open.spotify.com/artist/451HB6ulceS82BVD3cncjW"
+        },
+        {
+          "name": "Choko Rap De Luz",
+          "url": "https://open.spotify.com/artist/4F1rAi3ITTqb3Vq5feXiZU"
+        },
+        {
+          "name": "Maniobra Bits",
+          "url": "https://open.spotify.com/artist/10lD2iNiTNdw9GXnDqp5Sn"
+        }
+      ],
+      "duration_ms": 228000,
+      "name": "Vive Libre",
+      "url": "https://open.spotify.com/track/2upEDhmJRBtGgcFCXhQ7nV"
     },
     {
       "added_at": "2025-05-23 06:00:30",
@@ -1663,6 +1663,22 @@
     {
       "added_at": "2025-05-23 06:00:30",
       "album": {
+        "name": "Poes\u00eda Difusa",
+        "url": "https://open.spotify.com/album/1zrVeZHRsPsRWdnQSuUIYG"
+      },
+      "artists": [
+        {
+          "name": "Nach",
+          "url": "https://open.spotify.com/artist/66ArjpKRgw8vYBf9yhktto"
+        }
+      ],
+      "duration_ms": 316784,
+      "name": "Chico Problem\u00e1tico",
+      "url": "https://open.spotify.com/track/40lYti7pxLGRqpwIxRui95"
+    },
+    {
+      "added_at": "2025-05-23 06:00:30",
+      "album": {
         "name": "Jamming Sin Fronteras",
         "url": "https://open.spotify.com/album/1Bt7lT0WFNHlvd1yGC8zlJ"
       },
@@ -1691,22 +1707,6 @@
       "duration_ms": 250732,
       "name": "Jamming Sin Fronteras",
       "url": "https://open.spotify.com/track/5Ot6yfkeBUKllxb0ghQQij"
-    },
-    {
-      "added_at": "2025-05-23 06:00:30",
-      "album": {
-        "name": "Poes\u00eda Difusa",
-        "url": "https://open.spotify.com/album/1zrVeZHRsPsRWdnQSuUIYG"
-      },
-      "artists": [
-        {
-          "name": "Nach",
-          "url": "https://open.spotify.com/artist/66ArjpKRgw8vYBf9yhktto"
-        }
-      ],
-      "duration_ms": 316784,
-      "name": "Chico Problem\u00e1tico",
-      "url": "https://open.spotify.com/track/40lYti7pxLGRqpwIxRui95"
     },
     {
       "added_at": "2025-05-23 06:00:30",
@@ -1759,6 +1759,22 @@
     {
       "added_at": "2025-05-23 06:00:30",
       "album": {
+        "name": "Ars Magna / Miradas",
+        "url": "https://open.spotify.com/album/16HBbvrdIhOmqACyHvSlZa"
+      },
+      "artists": [
+        {
+          "name": "Nach",
+          "url": "https://open.spotify.com/artist/66ArjpKRgw8vYBf9yhktto"
+        }
+      ],
+      "duration_ms": 284770,
+      "name": "Mi Propio Cielo",
+      "url": "https://open.spotify.com/track/64Gtc50srT8uAef6aOgkyY"
+    },
+    {
+      "added_at": "2025-05-23 06:00:30",
+      "album": {
         "name": "Relojito",
         "url": "https://open.spotify.com/album/34FyjWq7YB1bIGkBKCjRwu"
       },
@@ -1807,22 +1823,6 @@
       "duration_ms": 167826,
       "name": "A Veces",
       "url": "https://open.spotify.com/track/3OaeZUVIcb0O4JVU3NIIHq"
-    },
-    {
-      "added_at": "2025-05-23 06:00:30",
-      "album": {
-        "name": "Ars Magna / Miradas",
-        "url": "https://open.spotify.com/album/16HBbvrdIhOmqACyHvSlZa"
-      },
-      "artists": [
-        {
-          "name": "Nach",
-          "url": "https://open.spotify.com/artist/66ArjpKRgw8vYBf9yhktto"
-        }
-      ],
-      "duration_ms": 284770,
-      "name": "Mi Propio Cielo",
-      "url": "https://open.spotify.com/track/64Gtc50srT8uAef6aOgkyY"
     },
     {
       "added_at": "2025-05-23 06:00:30",

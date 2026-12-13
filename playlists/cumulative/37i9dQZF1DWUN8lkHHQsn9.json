@@ -6600,7 +6600,7 @@
       ],
       "date_added": "2026-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 184200,
       "name": "Redflag",
       "url": "https://open.spotify.com/track/6R8q1aKY1brD36ZUiIhraf"
@@ -9216,6 +9216,24 @@
       "duration_ms": 115263,
       "name": "\u015awi\u0119to Narodowe",
       "url": "https://open.spotify.com/track/2isoNskBIlVMFbtxCM7wTH"
+    },
+    {
+      "album": {
+        "name": "\u015awi\u0119ty spok\u00f3j",
+        "url": "https://open.spotify.com/album/52fFuGo5vtR3PXeUlDETg7"
+      },
+      "artists": [
+        {
+          "name": "Pan Mariuszek",
+          "url": "https://open.spotify.com/artist/3aIzQGnu1l0eCZSNTsl3W9"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231818,
+      "name": "\u015awi\u0119ty spok\u00f3j",
+      "url": "https://open.spotify.com/track/2hw2Xp5OnqQ9OWQAlFuwYD"
     },
     {
       "album": {

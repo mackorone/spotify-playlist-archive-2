@@ -1,6 +1,6 @@
 {
   "description": "So mote it be. Cover: Phoebe Bridgers",
-  "num_followers": 158025,
+  "num_followers": 158019,
   "original_name": "Witchy",
   "owner": {
     "name": "Spotify",
@@ -871,22 +871,6 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Covers",
-        "url": "https://open.spotify.com/album/0ZuL0j8jVfNydM5P4Zzxix"
-      },
-      "artists": [
-        {
-          "name": "Lauren O'Connell",
-          "url": "https://open.spotify.com/artist/5k58ro6wizhwH6oPwICLns"
-        }
-      ],
-      "duration_ms": 185263,
-      "name": "House of the Rising Sun",
-      "url": "https://open.spotify.com/track/2tB5sTm4Lb8e6U0dNGuqtz"
-    },
-    {
-      "added_at": "2026-09-11 04:01:16",
-      "album": {
         "name": "Deaf Heat EP",
         "url": "https://open.spotify.com/album/2NJInBQPfkmgWkNsx2m0DC"
       },
@@ -899,6 +883,22 @@
       "duration_ms": 166762,
       "name": "I Follow Rivers",
       "url": "https://open.spotify.com/track/3Cs4g3w33H9YEptmg34DQc"
+    },
+    {
+      "added_at": "2026-09-11 04:01:16",
+      "album": {
+        "name": "Covers",
+        "url": "https://open.spotify.com/album/0ZuL0j8jVfNydM5P4Zzxix"
+      },
+      "artists": [
+        {
+          "name": "Lauren O'Connell",
+          "url": "https://open.spotify.com/artist/5k58ro6wizhwH6oPwICLns"
+        }
+      ],
+      "duration_ms": 185263,
+      "name": "House of the Rising Sun",
+      "url": "https://open.spotify.com/track/2tB5sTm4Lb8e6U0dNGuqtz"
     },
     {
       "added_at": "2026-09-11 04:01:16",
@@ -1127,22 +1127,6 @@
     {
       "added_at": "2026-09-11 04:01:16",
       "album": {
-        "name": "Wuthering Drum",
-        "url": "https://open.spotify.com/album/035KrNkVSdgjUkIBIZkeT9"
-      },
-      "artists": [
-        {
-          "name": "Public Memory",
-          "url": "https://open.spotify.com/artist/1v9FPBHwuI4FjR7ewOifmJ"
-        }
-      ],
-      "duration_ms": 194772,
-      "name": "Ringleader",
-      "url": "https://open.spotify.com/track/61KapusHaUgQ7Zhv3GxoZO"
-    },
-    {
-      "added_at": "2026-09-11 04:01:16",
-      "album": {
         "name": "From The Pyre",
         "url": "https://open.spotify.com/album/3xxkjx6Hgl8sWpNfuqhHtD"
       },
@@ -1155,6 +1139,22 @@
       "duration_ms": 237530,
       "name": "Woman is a Tree",
       "url": "https://open.spotify.com/track/13q7S0kgnNcX0cKwi0jkA0"
+    },
+    {
+      "added_at": "2026-09-11 04:01:16",
+      "album": {
+        "name": "Wuthering Drum",
+        "url": "https://open.spotify.com/album/035KrNkVSdgjUkIBIZkeT9"
+      },
+      "artists": [
+        {
+          "name": "Public Memory",
+          "url": "https://open.spotify.com/artist/1v9FPBHwuI4FjR7ewOifmJ"
+        }
+      ],
+      "duration_ms": 194772,
+      "name": "Ringleader",
+      "url": "https://open.spotify.com/track/61KapusHaUgQ7Zhv3GxoZO"
     },
     {
       "added_at": "2026-09-11 04:01:16",

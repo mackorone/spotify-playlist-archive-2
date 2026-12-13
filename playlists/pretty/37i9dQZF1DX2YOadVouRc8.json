@@ -1,6 +1,6 @@
 {
   "description": "afrobeats: best served chill",
-  "num_followers": 51535,
+  "num_followers": 51543,
   "original_name": "Afro Chill",
   "owner": {
     "name": "Spotify",
@@ -891,6 +891,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Bully",
+        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
+      },
+      "artists": [
+        {
+          "name": "Monaky",
+          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
+        }
+      ],
+      "duration_ms": 146386,
+      "name": "Bully",
+      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Fa ye Ope le",
         "url": "https://open.spotify.com/album/5wML2aVhLdxJB3hOsgzZ7a"
       },
@@ -907,22 +923,6 @@
       "duration_ms": 186792,
       "name": "Fa ye Ope le",
       "url": "https://open.spotify.com/track/3S1KdfyONSHDNkr4maEg2a"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Bully",
-        "url": "https://open.spotify.com/album/2Q4Qfg1RqBjjcTWFDSv0P7"
-      },
-      "artists": [
-        {
-          "name": "Monaky",
-          "url": "https://open.spotify.com/artist/3pUdWI84GUyM40TiEKXR6Q"
-        }
-      ],
-      "duration_ms": 146386,
-      "name": "Bully",
-      "url": "https://open.spotify.com/track/1MkuUagmzdRVZj6dPdoKJW"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1087,6 +1087,22 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Stay (Don't Go Far)",
+        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
+      },
+      "artists": [
+        {
+          "name": "Lekan",
+          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
+        }
+      ],
+      "duration_ms": 189176,
+      "name": "Stay (Don't Go Far)",
+      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "Shy Lover",
         "url": "https://open.spotify.com/album/0MFGCY6DDl4rA0Y10S8W5I"
       },
@@ -1123,22 +1139,6 @@
       "duration_ms": 169411,
       "name": "CUTLASS",
       "url": "https://open.spotify.com/track/5jD8HMgbV74dlOA7WZdK1I"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Stay (Don't Go Far)",
-        "url": "https://open.spotify.com/album/2hdJm9x1ApuwUWFPrAfyup"
-      },
-      "artists": [
-        {
-          "name": "Lekan",
-          "url": "https://open.spotify.com/artist/3Z7dkUrTApDgi6npZfoHVv"
-        }
-      ],
-      "duration_ms": 189176,
-      "name": "Stay (Don't Go Far)",
-      "url": "https://open.spotify.com/track/1uMrMSKahelQhwT7vssBwR"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1199,6 +1199,26 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
+        "name": "Comfort Zone Vol 1",
+        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
+      },
+      "artists": [
+        {
+          "name": "Boj",
+          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
+        },
+        {
+          "name": "Kunmie",
+          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
+        }
+      ],
+      "duration_ms": 161632,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
+    },
+    {
+      "added_at": "2026-12-11 00:01:42",
+      "album": {
         "name": "POSITION",
         "url": "https://open.spotify.com/album/42ikWw4ao2NoG6OdGBF8Vu"
       },
@@ -1219,26 +1239,6 @@
       "duration_ms": 171428,
       "name": "POSITION",
       "url": "https://open.spotify.com/track/0oQt33z06qIMUrFPO8C5Nw"
-    },
-    {
-      "added_at": "2026-12-11 00:01:42",
-      "album": {
-        "name": "Comfort Zone Vol 1",
-        "url": "https://open.spotify.com/album/1pItY6eK3C52XZbsqpOsu8"
-      },
-      "artists": [
-        {
-          "name": "Boj",
-          "url": "https://open.spotify.com/artist/4qYpTEJThZ8FC8KzyFrSWW"
-        },
-        {
-          "name": "Kunmie",
-          "url": "https://open.spotify.com/artist/5PvHPCv7xxX9KclR4sJfoF"
-        }
-      ],
-      "duration_ms": 161632,
-      "name": "Into You",
-      "url": "https://open.spotify.com/track/6M3oFrOrx7EzzhHmcc39uH"
     },
     {
       "added_at": "2026-12-11 00:01:42",
@@ -1515,8 +1515,8 @@
     {
       "added_at": "2026-12-11 00:01:42",
       "album": {
-        "name": "5am in Paris",
-        "url": "https://open.spotify.com/album/7tA8uKGR4lF3HJQ10sFDSP"
+        "name": "ANGELINA",
+        "url": "https://open.spotify.com/album/0LWe3uTbX8Kb6oBFO6SX3P"
       },
       "artists": [
         {
@@ -1524,9 +1524,9 @@
           "url": "https://open.spotify.com/artist/25HwdWPhsQyAgTcOy4IW71"
         }
       ],
-      "duration_ms": 113780,
-      "name": "5am in Paris",
-      "url": "https://open.spotify.com/track/0ZbFZwQD4tCeJd6aj5URJ1"
+      "duration_ms": 154000,
+      "name": "ANGELINA",
+      "url": "https://open.spotify.com/track/63HgTd6auz95LJKKW4Hssi"
     },
     {
       "added_at": "2026-12-11 00:01:42",

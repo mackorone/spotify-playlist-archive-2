@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXaPK7HyVedIT.md) - [plain]
 
 > Eletrônico do momento para curtir onde estiver\. Foto: Vintage Culture, Nariman
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,159,892 likes - 85 songs - 4 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,159,802 likes - 85 songs - 4 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [SOLIN](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
+| 1 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [solin](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
 | 2 | [Encore](https://open.spotify.com/track/5hJQO6fugmBxbGCIg2zxeF) | [Mila Journée](https://open.spotify.com/artist/3CnCN1QeftBXVbsXWmmNyB) | [Encore EP](https://open.spotify.com/album/0Jxp9Tq2SkInCHy5QZXWxk) | 2:47 |
 | 3 | [Time](https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Massano](https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ) | [Time](https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy) | 2:52 |
 | 4 | [Escape](https://open.spotify.com/track/1IjWEYUkC3kbbSwG0QBI3X) | [Gabe](https://open.spotify.com/artist/0WoUrE9CjbROyWCMMdGMqu), [FatSync](https://open.spotify.com/artist/6H11mqvcME7dP66oQ9Nf8U) | [Escape](https://open.spotify.com/album/18ujBlPUvvvGh0x80zWJr1) | 3:56 |

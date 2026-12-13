@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2zkfhOwEu0kZdafRiEMP0G.md) - [plain]
 
 > 
 
-[Starkoft](https://open.spotify.com/user/xnh6geml57106421pi4l32t6v) - 2 likes - 79 songs - 6 hr 3 min
+[Starkoft](https://open.spotify.com/user/xnh6geml57106421pi4l32t6v) - 2 likes - 83 songs - 6 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -87,5 +87,9 @@ pretty - [cumulative](/playlists/cumulative/2zkfhOwEu0kZdafRiEMP0G.md) - [plain]
 | 77 | [Like A Villain](https://open.spotify.com/track/0xoyUiHhxVH4gwb0CRgNmg) | [Bad Omens](https://open.spotify.com/artist/3Ri4H12KFyu98LMjSoij5V) | [THE DEATH OF PEACE OF MIND](https://open.spotify.com/album/3p7m1Pmg6n3BlpL9Py7IUA) | 3:30 |
 | 78 | [The Grey](https://open.spotify.com/track/5oZy9b1lMtREB3cqOPQusD) | [Bad Omens](https://open.spotify.com/artist/3Ri4H12KFyu98LMjSoij5V) | [THE DEATH OF PEACE OF MIND](https://open.spotify.com/album/3p7m1Pmg6n3BlpL9Py7IUA) | 4:06 |
 | 79 | [An Ending In Itself](https://open.spotify.com/track/6ySCFmhmWd4QiyK8f1nm32) | [Sleeping With Sirens](https://open.spotify.com/artist/3N8Hy6xQnQv1F1XCiyGQqA) | [An Ending In Itself](https://open.spotify.com/album/3Oc9WCYMSdMZmwFPdrjS1c) | 3:36 |
+| 80 | [BET](https://open.spotify.com/track/6qegpCeeRLCguFH3mKE6u8) | [Dior Goodjohn](https://open.spotify.com/artist/3tEE1OlE32IMEEYjkUymys) | [BET](https://open.spotify.com/album/4i2gcX6c2XXJ5zMYnPCHUJ) | 3:10 |
+| 81 | [Focus](https://open.spotify.com/track/7Ihfo1uUH5Jtzj9rgF66Lf) | [Dior Goodjohn](https://open.spotify.com/artist/3tEE1OlE32IMEEYjkUymys) | [Focus](https://open.spotify.com/album/3HmF4njoLdW3EzVFvk6d2h) | 2:30 |
+| 82 | [God's Favorite](https://open.spotify.com/track/5T2LLUOmVcMQmFOqgPOCbO) | [Dior Goodjohn](https://open.spotify.com/artist/3tEE1OlE32IMEEYjkUymys) | [God's Favorite](https://open.spotify.com/album/15EfuUkZov3P29ujcdbE26) | 2:41 |
+| 83 | [We Both Reached For The Gun](https://open.spotify.com/track/2L7E2IsUbGiGqT9aSehkID) | [Christine Baranski](https://open.spotify.com/artist/1L4nOFaQKejFy75REi9BKh), [Cleve Asbury](https://open.spotify.com/artist/6wjokoKqfrA5kDbJq8PJz9), [Shaun Amyot](https://open.spotify.com/artist/0Z487FdUNbwgAjUBQFUnEf), [Rick Negron](https://open.spotify.com/artist/0WAdUXwBab1ocSTCgmWtOR), [Taye Diggs](https://open.spotify.com/artist/6jRmwlzMVSICyO97aN7UnT) | [Chicago \- Music From The Miramax Motion Picture](https://open.spotify.com/album/3RH2do6C88Owoka8V51LsP) | 3:58 |
 
-Snapshot ID: `AAAHWxjrSbgI3zh23AZyGduOaL0a+Pbu`
+Snapshot ID: `AAAHX2v4YWFO33ZQLTCz2zUF9uVF4Wa8`

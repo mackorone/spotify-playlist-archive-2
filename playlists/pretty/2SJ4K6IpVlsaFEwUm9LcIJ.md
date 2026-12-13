@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,747 likes - 22 songs - 1 hr 28 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,750 likes - 23 songs - 1 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,5 +30,6 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 20 | [Million years](https://open.spotify.com/track/2dt4xkZL0QhYnNAbeF2Yem) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:41 |
 | 21 | [Much to say](https://open.spotify.com/track/29TXdFHh1HoZj9mceEtv5M) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:17 |
 | 22 | [Who Knows Where The Time Goes?](https://open.spotify.com/track/3t5C5qQI3wqJasYIKOJEB7) | [Fairport Convention](https://open.spotify.com/artist/2LIdnZDzySb04oH40be1fR) | [Unhalfbricking \(Bonus Track Edition\)](https://open.spotify.com/album/4iBu85RXwpJbpNLa8SMqrx) | 5:05 |
+| 23 | [Your Hand](https://open.spotify.com/track/34RQNYr3eUVAoYDM2MPEG5) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Heartbreak Stew](https://open.spotify.com/album/71JbANfvjiWqdhCb83IrMA) | 4:30 |
 
-Snapshot ID: `AAAO5ZB3tDpr4OcUMOw+zRROnDEMtoBb`
+Snapshot ID: `AAAO5ictVlVH7hwrPf3BYGCk8gAYEqwT`

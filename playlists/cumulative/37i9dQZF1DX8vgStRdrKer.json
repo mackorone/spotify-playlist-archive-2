@@ -10781,6 +10781,32 @@
     },
     {
       "album": {
+        "name": "Father's House",
+        "url": "https://open.spotify.com/album/5rGV8XoPmkbtAbVIaDD6uX"
+      },
+      "artists": [
+        {
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "LE:GEND",
+          "url": "https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2"
+        },
+        {
+          "name": "Sunkey Daniel",
+          "url": "https://open.spotify.com/artist/7IdxAtzHsVz6Huvtylg2uB"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211760,
+      "name": "Moli",
+      "url": "https://open.spotify.com/track/3W685fAux52ys6yYukSQy9"
+    },
+    {
+      "album": {
         "name": "Moment",
         "url": "https://open.spotify.com/album/22PQQnMMjotxsJ42Qgjrl8"
       },
@@ -14768,7 +14794,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 382789,
       "name": "Sound The Alarm (Anazao)",
       "url": "https://open.spotify.com/track/57geoXJIJ8969kz6ThQyLA"
@@ -15758,6 +15784,24 @@
       "duration_ms": 678253,
       "name": "The Reason - Live",
       "url": "https://open.spotify.com/track/6lWEDYrm4CXpfMCHYQOu9n"
+    },
+    {
+      "album": {
+        "name": "The Same Man (Live)",
+        "url": "https://open.spotify.com/album/74V3oX1Gk3WWtbJz53FzHC"
+      },
+      "artists": [
+        {
+          "name": "Busi Sibiya",
+          "url": "https://open.spotify.com/artist/4Socq1uqmPOvJoneN5NiFe"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 388000,
+      "name": "The Same Man - Live",
+      "url": "https://open.spotify.com/track/2eqHg80eRRnow7dSSWQkUX"
     },
     {
       "album": {
@@ -17374,7 +17418,7 @@
       ],
       "date_added": "2025-07-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 239076,
       "name": "When You Say A Thing",
       "url": "https://open.spotify.com/track/36JNRz48wspzRPzA6fU2tc"

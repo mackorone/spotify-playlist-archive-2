@@ -372,7 +372,7 @@
       ],
       "date_added": "2023-04-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 236419,
       "name": "Calladito Te Ves Mejor",
       "url": "https://open.spotify.com/track/1gRrpSegNLpweoDh03pztu"
@@ -1566,6 +1566,24 @@
       "duration_ms": 178773,
       "name": "No Se que Pasa Entre T\u00fa y Yo",
       "url": "https://open.spotify.com/track/4uwBouip1vHrpf4t6XSQiO"
+    },
+    {
+      "album": {
+        "name": "Chilacantongo",
+        "url": "https://open.spotify.com/album/7x6iIbPsW3SMxzaE1uSNHV"
+      },
+      "artists": [
+        {
+          "name": "Diego Franco",
+          "url": "https://open.spotify.com/artist/54unEwVLwrdvfz638XHDzY"
+        }
+      ],
+      "date_added": "2026-09-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 527530,
+      "name": "No Tiemblo, Vibro",
+      "url": "https://open.spotify.com/track/5o7zsQ48lOkxqpRbjZrNSg"
     },
     {
       "album": {

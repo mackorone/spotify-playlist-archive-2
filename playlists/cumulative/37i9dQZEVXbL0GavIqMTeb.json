@@ -6128,7 +6128,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-07",
+      "date_removed": null,
       "duration_ms": 195866,
       "name": "CHIMBIAR",
       "url": "https://open.spotify.com/track/2lIXeV7rgzDaOoXTHfDtI1"
@@ -12342,7 +12342,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 250693,
       "name": "Es Por Ti",
       "url": "https://open.spotify.com/track/2b4fX8Vl1i5tedaBYkiP6W"
@@ -28126,7 +28126,7 @@
       ],
       "date_added": "2026-04-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 152307,
       "name": "POLLYPOCKET",
       "url": "https://open.spotify.com/track/0zGd3VAcooAZEKbSu5LETG"
@@ -31167,6 +31167,24 @@
     },
     {
       "album": {
+        "name": "Ojitos Verdes",
+        "url": "https://open.spotify.com/album/63EUz3Xi8yXEt06DJtOp9z"
+      },
+      "artists": [
+        {
+          "name": "Kidd Voodoo",
+          "url": "https://open.spotify.com/artist/10VBp06W8NIgMW4JruLCC4"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 151108,
+      "name": "SE DICE Q",
+      "url": "https://open.spotify.com/track/5TZdJGcSQp8grbG30zxvP4"
+    },
+    {
+      "album": {
         "name": "SE ENDIABLA",
         "url": "https://open.spotify.com/album/6cnpSkpsSBOUM8cBvu2dXp"
       },
@@ -33830,7 +33848,7 @@
       ],
       "date_added": "2026-07-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 183529,
       "name": "SUPERESTRELLA",
       "url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47"
@@ -36350,7 +36368,7 @@
       ],
       "date_added": "2026-04-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 177994,
       "name": "TU SANCHO",
       "url": "https://open.spotify.com/track/6eLQXa6uk2EW8drsiKbABZ"
@@ -37987,6 +38005,28 @@
     },
     {
       "album": {
+        "name": "PISCIS",
+        "url": "https://open.spotify.com/album/1nTBX0dSqhVgzvozpT0oUY"
+      },
+      "artists": [
+        {
+          "name": "Jere Klein",
+          "url": "https://open.spotify.com/artist/35oGZihZclGoTVuICPXRP9"
+        },
+        {
+          "name": "Raven la R",
+          "url": "https://open.spotify.com/artist/0CfmWLXx6Ttp9rNUggslVq"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158304,
+      "name": "VIEJO CONTINENTE",
+      "url": "https://open.spotify.com/track/0iWUbgaBxgIOejnYBXcYlN"
+    },
+    {
+      "album": {
         "name": "Villano Antillano: Bzrp Music Sessions, Vol. 51",
         "url": "https://open.spotify.com/album/1tjIQcE1WoeRfI7t5QFRgR"
       },
@@ -38276,7 +38316,7 @@
       ],
       "date_added": "2026-11-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-22",
+      "date_removed": null,
       "duration_ms": 176896,
       "name": "VOLVER A COMENZAR",
       "url": "https://open.spotify.com/track/58IKIz1aj2vzOVivB6Uul3"

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 8020,
+  "num_followers": 8021,
   "original_name": "This Is Linked Horizon",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAABVqKA9tm50/y1qJDGIqNRG",
+  "snapshot_id": "axs9AAAAAACPMo4SOT+qIASE9CT3h+jU",
   "tracks": [
     {
       "added_at": null,
@@ -171,8 +171,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Jiyuu e no Shingeki",
-        "url": "https://open.spotify.com/album/1RKh3KNIyQDZyQiSk1sod8"
+        "name": "\u30eb\u30af\u30bb\u30f3\u30c0\u30eb\u30af\u5c0f\u7d00\u884c",
+        "url": "https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu"
       },
       "artists": [
         {
@@ -180,9 +180,9 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "duration_ms": 252640,
-      "name": "Moshi Kono Kabe no Naka ga Ikken no Ie Datoshitara",
-      "url": "https://open.spotify.com/track/6jxk8wh8wD0m8euatyo76k"
+      "duration_ms": 488513,
+      "name": "\u5e0c\u671b\u3078\u5411\u3046\u8b5a\u8a69\u66f2 - Long Version",
+      "url": "https://open.spotify.com/track/2TgXmAwExxDQkk5JctjUyr"
     },
     {
       "added_at": null,
@@ -235,8 +235,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "\u30eb\u30af\u30bb\u30f3\u30c0\u30eb\u30af\u5c0f\u7d00\u884c",
-        "url": "https://open.spotify.com/album/2ktkMg8vjkqrnpQtzMLbCu"
+        "name": "Jiyuu e no Shingeki",
+        "url": "https://open.spotify.com/album/1RKh3KNIyQDZyQiSk1sod8"
       },
       "artists": [
         {
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "duration_ms": 488513,
-      "name": "\u5e0c\u671b\u3078\u5411\u3046\u8b5a\u8a69\u66f2 - Long Version",
-      "url": "https://open.spotify.com/track/2TgXmAwExxDQkk5JctjUyr"
+      "duration_ms": 252640,
+      "name": "Moshi Kono Kabe no Naka ga Ikken no Ie Datoshitara",
+      "url": "https://open.spotify.com/track/6jxk8wh8wD0m8euatyo76k"
     },
     {
       "added_at": null,
@@ -260,9 +260,9 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "duration_ms": 315255,
-      "name": "\u96db\u9ce5 - Vocalized Version",
-      "url": "https://open.spotify.com/track/15IvoIfa5eyGjOzBqx95gl"
+      "duration_ms": 310386,
+      "name": "\u541b\u306f\u50d5\u306e\u5e0c\u671b - Vocalized Version",
+      "url": "https://open.spotify.com/track/11Z0ESWmihfMooJCVDngWz"
     },
     {
       "added_at": null,
@@ -324,9 +324,9 @@
           "url": "https://open.spotify.com/artist/3eNYrVLcWfjJ9JdH9kiPJO"
         }
       ],
-      "duration_ms": 310386,
-      "name": "\u541b\u306f\u50d5\u306e\u5e0c\u671b - Vocalized Version",
-      "url": "https://open.spotify.com/track/11Z0ESWmihfMooJCVDngWz"
+      "duration_ms": 315255,
+      "name": "\u96db\u9ce5 - Vocalized Version",
+      "url": "https://open.spotify.com/track/15IvoIfa5eyGjOzBqx95gl"
     },
     {
       "added_at": null,

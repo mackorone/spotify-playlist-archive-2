@@ -300,7 +300,7 @@
       ],
       "date_added": "2024-02-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 152433,
       "name": "Buena Vida Mala Fama",
       "url": "https://open.spotify.com/track/29n0HRYteSorRJK9a4rKrp"
@@ -1368,6 +1368,28 @@
       "duration_ms": 200357,
       "name": "Pachamama",
       "url": "https://open.spotify.com/track/7yF2xSIHaFSWTdaZWW5IPw"
+    },
+    {
+      "album": {
+        "name": "Bragados Y Migajeros En Vivo, Vol. 1",
+        "url": "https://open.spotify.com/album/3fT2kN1p1WmWVyWM7LBItS"
+      },
+      "artists": [
+        {
+          "name": "Codiciado",
+          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        },
+        {
+          "name": "Banda Estilo Maza de Esteban Moreno",
+          "url": "https://open.spotify.com/artist/6TgnsFAU5TniG9e7kvXlWO"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 225007,
+      "name": "Para Morir Iguales - En Vivo",
+      "url": "https://open.spotify.com/track/2RBbe8mTlcU8xsodF4Y63y"
     },
     {
       "album": {

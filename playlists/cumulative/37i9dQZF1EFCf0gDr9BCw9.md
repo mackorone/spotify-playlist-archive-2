@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/5fDwKN0rk0zEGCIvuj9XFs">Billy Strayhorn</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-302 songs - 22 hr 6 min
+304 songs - 22 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -104,12 +104,14 @@
 | [Flame Indigo](https://open.spotify.com/track/6CeZy1DpklSJtAiDLJDRUs) | [The Dutch Jazz Orchestra](https://open.spotify.com/artist/0oZIb1hT9LgKA0Sc2U7xEp) | [So This Is Love: More Newly Discovered Works Of Billy Strayhorn](https://open.spotify.com/album/3r57EGIl0Fu95RsuRzptRL) | 4:34 | 2022-09-08 |  |
 | [Fol\-de\-Rol\-Rol](https://open.spotify.com/track/6tlP53If003USpWDe0yy2d) | [The Dutch Jazz Orchestra](https://open.spotify.com/artist/0oZIb1hT9LgKA0Sc2U7xEp) | [So This Is Love: More Newly Discovered Works Of Billy Strayhorn](https://open.spotify.com/album/3r57EGIl0Fu95RsuRzptRL) | 2:35 | 2022-09-08 |  |
 | [Girls](https://open.spotify.com/track/0jz6M9pb3tH0UfQmc0fROr) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [The Nutcracker Suite \(Expanded Edition\)](https://open.spotify.com/album/6QHkNHDNvVkR3G8CDvF1Ug) | 2:40 | 2022-12-01 |  |
+| [Got No Time](https://open.spotify.com/track/1JmMx3NHZvtCg5n4W66jXQ) | [Darius de Haas](https://open.spotify.com/artist/4yYe2kXNFtGFEExk6Py57R) | [Day Dream \(Variations on Strayhorn\)](https://open.spotify.com/album/51grlB2aN7VwTUEbdvk49v) | 1:12 | 2026-12-12 |  |
 | [Grievin' \(with Duke Ellington & His Orchestra\)](https://open.spotify.com/track/6oICuyOFyRIPTrEJH9Aim9) | [Rosemary Clooney](https://open.spotify.com/artist/0NkyXWGxE3WTFixDSJ39PK), [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Blue Rose \(with Duke Ellington & His Orchestra\)](https://open.spotify.com/album/5DBIhsPokIR45YuxdzQ7Kn) | 4:09 | 2022-09-08 |  |
 | [Half the Fun \(aka Lately\)](https://open.spotify.com/track/08TpH1FwIzbmEkR720Duye) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [Such Sweet Thunder \(Expanded Edition\)](https://open.spotify.com/album/2atnsiXP0oFjUE7SGFdzNA) | 4:16 | 2022-09-08 |  |
 | [Happy\-Go\-Lucky Local](https://open.spotify.com/track/20wDysxL8ty9wMIdWvnjFq) | [Ed Thigpen](https://open.spotify.com/artist/7ofmO3RJ2eeaRhApcStDkI), [Oscar Peterson](https://open.spotify.com/artist/6zkX5fhrSD4tdVOmimR9wB), [Ray Brown](https://open.spotify.com/artist/0SvD7DL5CQTbcrMtns1US8) | [Jazz \#1's](https://open.spotify.com/album/4RgQhoJ9fRKXfF9EylFaeg) | 4:50 | 2026-08-19 | 2026-08-21 |
 | [Hear Say \(O\. W\. Hearsay\)](https://open.spotify.com/track/5HD5H3atbtdQITgejlPRCr) | [Duke Ellington](https://open.spotify.com/artist/4F7Q5NV6h5TSwCainz8S5A) | [BD Music Presents Billy Strayhorn Played by Duke Ellington](https://open.spotify.com/album/1FtPZ5ml8WFnCMwd3sKaPQ) | 4:58 | 2022-09-08 |  |
 | [Hey Buddy Bolden](https://open.spotify.com/track/2zICCfBeGdnUfzOXlgKClh) | [Nina Simone with instrumental accompaniment](https://open.spotify.com/artist/59WosrlT4ukqNxFEDghgzd) | [My Baby Just Cares For Me](https://open.spotify.com/album/6gpOMtdQ4DjdHnXalc13q0) | 2:28 | 2026-08-19 | 2026-08-21 |
 | [Hey Buddy Bolden \- 2004 Remaster](https://open.spotify.com/track/2TZkPrgr5iflrNaLPN6S4f) | [Nina Simone](https://open.spotify.com/artist/7G1GBhoKtEPnP86X2PvEYO) | [Nina Simone Sings Ellington](https://open.spotify.com/album/4O1uLlNwEIVbwUXrpKL7rB) | 2:27 | 2022-09-08 |  |
+| [House on a Hill](https://open.spotify.com/track/1mq8MMOu9j3E5xCBu5B4L8) | [Darius de Haas](https://open.spotify.com/artist/4yYe2kXNFtGFEExk6Py57R) | [Day Dream \(Variations on Strayhorn\)](https://open.spotify.com/album/51grlB2aN7VwTUEbdvk49v) | 1:22 | 2026-12-12 |  |
 | [I Don't Mind](https://open.spotify.com/track/06XRQBBz4XuOyDAlBZUxnh) | [Laura Anglade](https://open.spotify.com/artist/49gu1QHXBPcWoeT5cyAGqG) | [Get Out of Town](https://open.spotify.com/album/4fqNWJL8PQEt6eRX6AJ08Q) | 4:12 | 2025-05-25 |  |
 | [I Don't Mind](https://open.spotify.com/track/0QsXt6buqw7bJHqhlEIF4h) | [Laura Anglade](https://open.spotify.com/artist/49gu1QHXBPcWoeT5cyAGqG) | [I Don’t Mind](https://open.spotify.com/album/6QbmGqAoE5zgRf0SXcpu0d) | 4:12 | 2025-03-13 | 2025-05-26 |
 | [I Don't Mind \(2012 \- Remaster\)](https://open.spotify.com/track/3gugvstMwcUIvducPkcAQJ) | [Bob Dorough](https://open.spotify.com/artist/5vg8Gj3XHSpj4ELEh7nZAH) | [Devil May Care](https://open.spotify.com/album/7dZ56h74DtqqliVi8I8zpA) | 2:55 | 2023-12-13 | 2025-03-14 |

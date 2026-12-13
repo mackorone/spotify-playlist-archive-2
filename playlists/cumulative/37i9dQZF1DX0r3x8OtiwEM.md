@@ -4,7 +4,7 @@
 
 > Chill techno, melodic house and tech house.
 
-821 songs - 3 day 3 hr 36 min
+822 songs - 3 day 3 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -429,7 +429,7 @@
 | [Lutanium](https://open.spotify.com/track/1Is0qsDYVt1C7eFJXfV87j) | [Peer Kusiv](https://open.spotify.com/artist/0yTV2etph4xN8PXPLPeEG5), [Rauschhaus](https://open.spotify.com/artist/5Mxbf9xF3V5bIL5l0xHdzM), [Peter Groskreutz](https://open.spotify.com/artist/4jQG9Atvh30T0vUM0A7nm3) | [Drifting Rocks](https://open.spotify.com/album/5SmuYVVsroSUApTayB6UmS) | 6:12 | 2020-08-30 | 2020-11-14 |
 | [Magic](https://open.spotify.com/track/3q8D7O6GOuiNMBX8SJSt8K) | [Innellea](https://open.spotify.com/artist/71rqI5HtraA3qXBwatyG6e), [Astrø](https://open.spotify.com/artist/31anju77mwSChYTKZYLxbZ), [Afnan Prince](https://open.spotify.com/artist/0T3J2fxgciLGud2pwqHixZ), [XIRA](https://open.spotify.com/artist/7CWqlWlNqgpEYr4vwcVzCJ) | [Finding Home](https://open.spotify.com/album/3CRJaVRt0ni52xagPsekyk) | 5:00 | 2025-10-03 | 2026-07-06 |
 | [Magna Terram](https://open.spotify.com/track/3lrqo0H2qAyGuaGMlckgBY) | [Township Rebellion](https://open.spotify.com/artist/4gGD7nrLZRnnCSz3KGEu4R) | [Memorial](https://open.spotify.com/album/6frDY8rWqFXwdmCjhiuho4) | 8:25 | 2019-09-06 | 2020-05-22 |
-| [Make Believe](https://open.spotify.com/track/1nEDMIR5oi1bLxzRnZgkGo) | [Eli & Fur](https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4) | [Make Believe](https://open.spotify.com/album/5RxsBzZ4GDZ3khKSeKERdv) | 5:05 | 2025-08-15 |  |
+| [Make Believe](https://open.spotify.com/track/1nEDMIR5oi1bLxzRnZgkGo) | [Eli & Fur](https://open.spotify.com/artist/5CkVLGKUJkIc1pmSk10QP4) | [Make Believe](https://open.spotify.com/album/5RxsBzZ4GDZ3khKSeKERdv) | 5:05 | 2025-08-15 | 2026-12-13 |
 | [Maldad Pura \(feat\. Jasiel Nuñez\)](https://open.spotify.com/track/2DlC8rbljmNHJMteSMWJWa) | [Mahmut Orhan](https://open.spotify.com/artist/3t8WiyalpvnB9AObcMufiE), [Jasiel Nuñez](https://open.spotify.com/artist/0T8Ix53aIN4F7aEKj4EnKy) | [Maldad Pura \(feat\. Jasiel Nuñez\)](https://open.spotify.com/album/2NBk2VsMfEeBlN8KObjo7h) | 2:38 | 2024-12-06 | 2025-03-10 |
 | [Malecón Azul \- Extended Mix](https://open.spotify.com/track/7zaekywYAg9HuOEK1XXrz0) | [Rodriguez Jr.](https://open.spotify.com/artist/6Th7POyVfZgiHJQ64ddV5Y) | [Malecón Azul](https://open.spotify.com/album/0S2CP7bvlI3JolkH5c4LGj) | 7:16 | 2019-08-08 | 2020-06-11 |
 | [Mangata](https://open.spotify.com/track/1b1xsJxcacFAv5Y9wybBQf) | [Sam Shure](https://open.spotify.com/artist/51YmUpitluHsvMTXJ2rsiN) | [Laconia](https://open.spotify.com/album/5KzPSUu9nrd53wZqESbx6w) | 7:06 | 2019-10-17 | 2020-06-10 |
@@ -735,6 +735,7 @@
 | [Those Days](https://open.spotify.com/track/5AE9gV2YLkcGwbgcObklNi) | [Chris Luno](https://open.spotify.com/artist/2fttFhhXMsCbJgf9KqSGcq), [Exit Coda](https://open.spotify.com/artist/1tWlyIsg08lUcBQ4ckFUH8) | [Those Days](https://open.spotify.com/album/2Vvb4crZUQD03YL5NObxCX) | 3:47 | 2023-09-15 | 2024-12-10 |
 | [Tibet](https://open.spotify.com/track/0iVIz19bKMM87UUOkBWoJa) | [Nora En Pure](https://open.spotify.com/artist/24DO0PijjITGIEWsO8XaPs) | [Tibet](https://open.spotify.com/album/1AEnheMsQcR7yzsAJLh9dm) | 3:39 | 2026-03-13 | 2026-04-27 |
 | [Tidalwave](https://open.spotify.com/track/7wB5Ktf3MbsbNRgEDI5B80) | [Moksi](https://open.spotify.com/artist/5jm3x1qIibWdKSEMw2G011), [Adam McInnis](https://open.spotify.com/artist/0VDxDauEoMAeCRqjLtgeOY) | [Tidalwave](https://open.spotify.com/album/3vzNoyDqwgUj8E4fjPWA04) | 2:48 | 2020-08-30 | 2022-10-29 |
+| [Time](https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Massano](https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ) | [Time](https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy) | 2:52 | 2026-12-11 |  |
 | [Time \- Alan Walker Remix \- Extended Version](https://open.spotify.com/track/6SDQETfHW9JT9p99S3nB44) | [Alan Walker](https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN), [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Time \(Alan Walker Remix\)](https://open.spotify.com/album/6Enr9Ghbsfd3Gs9QLrj612) | 3:35 | 2020-06-12 | 2020-09-11 |
 | [Time Machine](https://open.spotify.com/track/2W95I0bLSIEyuMepqUO522) | [Eelke Kleijn](https://open.spotify.com/artist/1FY8kqUQKHwjibwLbp5cey) | [Time Machine](https://open.spotify.com/album/4N3tw2C89vya0RGo6P7g84) | 4:31 | 2023-09-15 | 2024-05-23 |
 | [Toni](https://open.spotify.com/track/1pCKUgc3yk3F9Mt0MTX51o) | [Kalipo](https://open.spotify.com/artist/7ud6dY3K4gi4Q0uVlLd8Hi) | [Toni](https://open.spotify.com/album/3X2xoDkyQ7hVrelZbAiJJY) | 4:58 | 2021-07-17 | 2022-07-28 |

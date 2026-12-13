@@ -1,12 +1,12 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167621,
+  "num_followers": 167623,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPCW8Az8kqJH7pNZNgoUx+ihlEkk",
+  "snapshot_id": "AAAAAA6y+q2bo1+Hmi1vQLIbqNJJjviR",
   "tracks": [
     {
       "added_at": "2026-12-04 00:00:23",
@@ -575,6 +575,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "IDENTITY",
+        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
+      },
+      "artists": [
+        {
+          "name": "Skepsis",
+          "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
+        },
+        {
+          "name": "Window Kid",
+          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
+        }
+      ],
+      "duration_ms": 138857,
+      "name": "Stepped Out",
+      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Free (Hoax Remix)",
         "url": "https://open.spotify.com/album/2fSJxTirK2qb4RdfhHHsXZ"
       },
@@ -599,26 +619,6 @@
       "duration_ms": 183700,
       "name": "Free - Hoax Remix",
       "url": "https://open.spotify.com/track/5HDRSBjARz5hTykF1p3K8r"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "IDENTITY",
-        "url": "https://open.spotify.com/album/2h8tXxZMjFrPuXQzAdhMHY"
-      },
-      "artists": [
-        {
-          "name": "Skepsis",
-          "url": "https://open.spotify.com/artist/6DnQYUjtYusK9QJts9HqSC"
-        },
-        {
-          "name": "Window Kid",
-          "url": "https://open.spotify.com/artist/0Gt5eU7AuKfotkBLgjyg9p"
-        }
-      ],
-      "duration_ms": 138857,
-      "name": "Stepped Out",
-      "url": "https://open.spotify.com/track/2aFOksjnCer3eQK8BMgNZN"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -707,8 +707,8 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Genesis",
-        "url": "https://open.spotify.com/album/148Q7hPB952pZtT5zoid5T"
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
       },
       "artists": [
         {
@@ -716,13 +716,13 @@
           "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
         },
         {
-          "name": "Annix",
-          "url": "https://open.spotify.com/artist/0llNeW8Q52i2sxV7DsFASR"
+          "name": "Kate McGill",
+          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
         }
       ],
-      "duration_ms": 228837,
-      "name": "Genesis",
-      "url": "https://open.spotify.com/track/7MYM12HJFSnLjIaTw71zPJ"
+      "duration_ms": 251162,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -795,8 +795,8 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Weightless",
-        "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
+        "name": "Genesis",
+        "url": "https://open.spotify.com/album/148Q7hPB952pZtT5zoid5T"
       },
       "artists": [
         {
@@ -804,13 +804,13 @@
           "url": "https://open.spotify.com/artist/54qqaSH6byJIb8eFWxe3Pj"
         },
         {
-          "name": "Kate McGill",
-          "url": "https://open.spotify.com/artist/2zEASt0PHuI24e3JlAe17d"
+          "name": "Annix",
+          "url": "https://open.spotify.com/artist/0llNeW8Q52i2sxV7DsFASR"
         }
       ],
-      "duration_ms": 251162,
-      "name": "Weightless",
-      "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
+      "duration_ms": 228837,
+      "name": "Genesis",
+      "url": "https://open.spotify.com/track/7MYM12HJFSnLjIaTw71zPJ"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -859,6 +859,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Blackout (Voltage Remix)",
+        "url": "https://open.spotify.com/album/62Z9u48jMTlz43VdCpEwY0"
+      },
+      "artists": [
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        },
+        {
+          "name": "Todd Terry",
+          "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu"
+        }
+      ],
+      "duration_ms": 312938,
+      "name": "Blackout (Voltage Remix)",
+      "url": "https://open.spotify.com/track/0okNpqqpwhuNLzYCKUJTQB"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Dubstep Proper",
         "url": "https://open.spotify.com/album/6XmeIexKCT3lBWies2fvDM"
       },
@@ -879,26 +899,6 @@
       "duration_ms": 185242,
       "name": "Dubstep Proper",
       "url": "https://open.spotify.com/track/06hW3CBqIcAQjlJsLLZM33"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Blackout (Voltage Remix)",
-        "url": "https://open.spotify.com/album/62Z9u48jMTlz43VdCpEwY0"
-      },
-      "artists": [
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        },
-        {
-          "name": "Todd Terry",
-          "url": "https://open.spotify.com/artist/3dE92yGWcrboP1kC5SWyqu"
-        }
-      ],
-      "duration_ms": 312938,
-      "name": "Blackout (Voltage Remix)",
-      "url": "https://open.spotify.com/track/0okNpqqpwhuNLzYCKUJTQB"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1103,6 +1103,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Explorer",
+        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
+      },
+      "artists": [
+        {
+          "name": "TJB",
+          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
+        },
+        {
+          "name": "Voltage",
+          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
+        }
+      ],
+      "duration_ms": 248060,
+      "name": "Explorer",
+      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Round To Ya Speaker (Hoax Remix)",
         "url": "https://open.spotify.com/album/6Ibygk86KtdXkq9nfQKcnI"
       },
@@ -1123,26 +1143,6 @@
       "duration_ms": 235885,
       "name": "Round To Ya Speaker - Hoax Remix",
       "url": "https://open.spotify.com/track/4kfJwkKazFS4yiZP473cHv"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Explorer",
-        "url": "https://open.spotify.com/album/3wAnCyDBRQ3ye2e2VIaPy1"
-      },
-      "artists": [
-        {
-          "name": "TJB",
-          "url": "https://open.spotify.com/artist/0jSARig2yMzQ5flBKNo260"
-        },
-        {
-          "name": "Voltage",
-          "url": "https://open.spotify.com/artist/5Pexua3J92rqhQvEqTcRKP"
-        }
-      ],
-      "duration_ms": 248060,
-      "name": "Explorer",
-      "url": "https://open.spotify.com/track/0EBQizr3bDMzyMCtrYyHpr"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1279,6 +1279,42 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Tha Beat",
+        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+      },
+      "artists": [
+        {
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+        }
+      ],
+      "duration_ms": 198260,
+      "name": "Tha Beat",
+      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "South of the Thames",
+        "url": "https://open.spotify.com/album/5jyqJlZAF9wnKkneyoizKc"
+      },
+      "artists": [
+        {
+          "name": "SKALAH",
+          "url": "https://open.spotify.com/artist/5a1P3oJAiCkIu67CaLajlx"
+        },
+        {
+          "name": "Novelist",
+          "url": "https://open.spotify.com/artist/4OPTZC24954HYBeHKeoLSc"
+        }
+      ],
+      "duration_ms": 172082,
+      "name": "South of the Thames",
+      "url": "https://open.spotify.com/track/23AlkF4Vp1EMadT6JvBWU1"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Stop & Search (Break Remix)",
         "url": "https://open.spotify.com/album/6P0300o8G5NJ3jeCvnjzuB"
       },
@@ -1311,42 +1347,6 @@
       "duration_ms": 249951,
       "name": "Stop & Search - Break Remix",
       "url": "https://open.spotify.com/track/4YWUvv870M07dtEZMZ3DMT"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "South of the Thames",
-        "url": "https://open.spotify.com/album/5jyqJlZAF9wnKkneyoizKc"
-      },
-      "artists": [
-        {
-          "name": "SKALAH",
-          "url": "https://open.spotify.com/artist/5a1P3oJAiCkIu67CaLajlx"
-        },
-        {
-          "name": "Novelist",
-          "url": "https://open.spotify.com/artist/4OPTZC24954HYBeHKeoLSc"
-        }
-      ],
-      "duration_ms": 172082,
-      "name": "South of the Thames",
-      "url": "https://open.spotify.com/track/23AlkF4Vp1EMadT6JvBWU1"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Tha Beat",
-        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
-      },
-      "artists": [
-        {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
-        }
-      ],
-      "duration_ms": 198260,
-      "name": "Tha Beat",
-      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1415,6 +1415,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Junt / This Or That",
+        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
+      },
+      "artists": [
+        {
+          "name": "skantia",
+          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
+        }
+      ],
+      "duration_ms": 204943,
+      "name": "Junt",
+      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Holy Moly (VIP)",
         "url": "https://open.spotify.com/album/1IRwkwVuNeReBF1E9ANuxJ"
       },
@@ -1447,22 +1463,6 @@
       "duration_ms": 160000,
       "name": "Outta Control",
       "url": "https://open.spotify.com/track/3VtyRWncTIs26CsqCYicCg"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Junt / This Or That",
-        "url": "https://open.spotify.com/album/1mNaZD5abNEEKo2DwQhhce"
-      },
-      "artists": [
-        {
-          "name": "skantia",
-          "url": "https://open.spotify.com/artist/0FZS1HlJfonbMpQGzTrh0M"
-        }
-      ],
-      "duration_ms": 204943,
-      "name": "Junt",
-      "url": "https://open.spotify.com/track/6dTMj6OnfKzdrWztyUfzUV"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1527,6 +1527,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Lick Off Ya Head",
+        "url": "https://open.spotify.com/album/73xXKbDjHBRLANaky1sx4N"
+      },
+      "artists": [
+        {
+          "name": "Virus Syndicate",
+          "url": "https://open.spotify.com/artist/0NV5eY4Jzg4ldg2ikGnV4n"
+        }
+      ],
+      "duration_ms": 209142,
+      "name": "Lick Off Ya Head",
+      "url": "https://open.spotify.com/track/4DVCFRW7FHlzUKPA7pKxqW"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Told Em (VIP)",
         "url": "https://open.spotify.com/album/4lkjA5S2SP8dOxBpr5v0Cp"
       },
@@ -1543,22 +1559,6 @@
       "duration_ms": 213793,
       "name": "Told Em - VIP",
       "url": "https://open.spotify.com/track/0Xx8pbfMv4OOoMQzNpjUkL"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Lick Off Ya Head",
-        "url": "https://open.spotify.com/album/73xXKbDjHBRLANaky1sx4N"
-      },
-      "artists": [
-        {
-          "name": "Virus Syndicate",
-          "url": "https://open.spotify.com/artist/0NV5eY4Jzg4ldg2ikGnV4n"
-        }
-      ],
-      "duration_ms": 209142,
-      "name": "Lick Off Ya Head",
-      "url": "https://open.spotify.com/track/4DVCFRW7FHlzUKPA7pKxqW"
     },
     {
       "added_at": "2026-12-04 00:00:23",

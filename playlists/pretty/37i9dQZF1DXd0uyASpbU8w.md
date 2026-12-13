@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd0uyASpbU8w.md) - [plain]
 
 > New music from Sun\-El Musician, Mas Musiq & Scotts Maphuma, Mr\. Eazi and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 202,311 likes - 87 songs - 7 hr 10 min
+[Spotify](https://open.spotify.com/user/spotify) - 202,354 likes - 87 songs - 7 hr 10 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
   "description": "Pegue seu caf\u00e9, ache um bom lugar para sentar, ajuste seu fone de ouvido e aproveite o momento.",
-  "num_followers": 809807,
+  "num_followers": 809803,
   "original_name": "Cafezinho",
   "owner": {
     "name": "Spotify",
@@ -287,6 +287,22 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
+        "name": "Na Press\u00e3o",
+        "url": "https://open.spotify.com/album/18gEdE7EJMpVeBCSDZgOdG"
+      },
+      "artists": [
+        {
+          "name": "Lenine",
+          "url": "https://open.spotify.com/artist/4YLBdrR3DVSMncm785NH6C"
+        }
+      ],
+      "duration_ms": 284293,
+      "name": "Paci\u00eancia",
+      "url": "https://open.spotify.com/track/6gBlkT2u5P7UyZUYH8WnKz"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
         "name": "F\u00e9 (Ao Vivo)",
         "url": "https://open.spotify.com/album/0fwc0d0RgaCypAt32HGICQ"
       },
@@ -303,22 +319,6 @@
       "duration_ms": 212601,
       "name": "F\u00e9 - Ao Vivo",
       "url": "https://open.spotify.com/track/0JBC2rItQc5K8wMZrMDV2r"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
-        "name": "Na Press\u00e3o",
-        "url": "https://open.spotify.com/album/18gEdE7EJMpVeBCSDZgOdG"
-      },
-      "artists": [
-        {
-          "name": "Lenine",
-          "url": "https://open.spotify.com/artist/4YLBdrR3DVSMncm785NH6C"
-        }
-      ],
-      "duration_ms": 284293,
-      "name": "Paci\u00eancia",
-      "url": "https://open.spotify.com/track/6gBlkT2u5P7UyZUYH8WnKz"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -599,6 +599,22 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
+        "name": "Agridoce",
+        "url": "https://open.spotify.com/album/5OLjJ3js2XpdaDGBAk5X5x"
+      },
+      "artists": [
+        {
+          "name": "Agridoce",
+          "url": "https://open.spotify.com/artist/4SyWhCnXrV0FDnGw1ISMJI"
+        }
+      ],
+      "duration_ms": 349573,
+      "name": "Dan\u00e7ando",
+      "url": "https://open.spotify.com/track/0QDXiLDkxOPlqwAsCCSggx"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
         "name": "Ontem Sonhei Com Voc\u00ea",
         "url": "https://open.spotify.com/album/3dRVv3CeulwBj8HHgG3lGC"
       },
@@ -615,22 +631,6 @@
       "duration_ms": 236195,
       "name": "Ontem Sonhei Com Voc\u00ea",
       "url": "https://open.spotify.com/track/77BLShAlboRvoKHFaDRwVl"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
-        "name": "Agridoce",
-        "url": "https://open.spotify.com/album/5OLjJ3js2XpdaDGBAk5X5x"
-      },
-      "artists": [
-        {
-          "name": "Agridoce",
-          "url": "https://open.spotify.com/artist/4SyWhCnXrV0FDnGw1ISMJI"
-        }
-      ],
-      "duration_ms": 349573,
-      "name": "Dan\u00e7ando",
-      "url": "https://open.spotify.com/track/0QDXiLDkxOPlqwAsCCSggx"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -687,22 +687,6 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
-        "name": "Nossa m\u00fasica",
-        "url": "https://open.spotify.com/album/7vdk9XKYqz9BL7mZlzIlfj"
-      },
-      "artists": [
-        {
-          "name": "UM44K",
-          "url": "https://open.spotify.com/artist/3zhKxZr516VdNDa8v3oft2"
-        }
-      ],
-      "duration_ms": 239642,
-      "name": "Nossa m\u00fasica",
-      "url": "https://open.spotify.com/track/4hpcc2wq84pilUgDbIPkDN"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
         "name": "O Vento",
         "url": "https://open.spotify.com/album/2GuQWKQDral2TTSywYtOw3"
       },
@@ -715,6 +699,22 @@
       "duration_ms": 296774,
       "name": "O Vento",
       "url": "https://open.spotify.com/track/3lBQcsRgxcflvTJl6Wu84T"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
+        "name": "Nossa m\u00fasica",
+        "url": "https://open.spotify.com/album/7vdk9XKYqz9BL7mZlzIlfj"
+      },
+      "artists": [
+        {
+          "name": "UM44K",
+          "url": "https://open.spotify.com/artist/3zhKxZr516VdNDa8v3oft2"
+        }
+      ],
+      "duration_ms": 239642,
+      "name": "Nossa m\u00fasica",
+      "url": "https://open.spotify.com/track/4hpcc2wq84pilUgDbIPkDN"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -771,22 +771,6 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
-        "name": "Por Pouco (Bit Box)",
-        "url": "https://open.spotify.com/album/0h4xTADMMdMSOQraeakiEC"
-      },
-      "artists": [
-        {
-          "name": "Mundo Livre S/A",
-          "url": "https://open.spotify.com/artist/7dLXGClVfy10Ug57dZE0iC"
-        }
-      ],
-      "duration_ms": 259480,
-      "name": "Meu Esquema",
-      "url": "https://open.spotify.com/track/5hO3HgwIygwqjkGsw6wdP3"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
         "name": "Improviso",
         "url": "https://open.spotify.com/album/7AQwtFS7T46IR3VcDy8iCj"
       },
@@ -799,6 +783,22 @@
       "duration_ms": 286593,
       "name": "Improviso",
       "url": "https://open.spotify.com/track/02zAXDfFsHV6awd5DgiUrY"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
+        "name": "Por Pouco (Bit Box)",
+        "url": "https://open.spotify.com/album/0h4xTADMMdMSOQraeakiEC"
+      },
+      "artists": [
+        {
+          "name": "Mundo Livre S/A",
+          "url": "https://open.spotify.com/artist/7dLXGClVfy10Ug57dZE0iC"
+        }
+      ],
+      "duration_ms": 259480,
+      "name": "Meu Esquema",
+      "url": "https://open.spotify.com/track/5hO3HgwIygwqjkGsw6wdP3"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -971,26 +971,6 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
-        "name": "Mostrando Os Dentes",
-        "url": "https://open.spotify.com/album/5c0oHJioFpM2zSSJCvjay8"
-      },
-      "artists": [
-        {
-          "name": "Pedro Mizutani",
-          "url": "https://open.spotify.com/artist/64QDqXMHjg0lUoGbXSCX2R"
-        },
-        {
-          "name": "Skinshape",
-          "url": "https://open.spotify.com/artist/1itM5tXaK5THggpXA7ovAe"
-        }
-      ],
-      "duration_ms": 151400,
-      "name": "Deixar",
-      "url": "https://open.spotify.com/track/4dTzcw2ajjxSde0XFMoxXE"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
         "name": "Um Mar Pra Cada Um,",
         "url": "https://open.spotify.com/album/7s4sDqfWp9bbkWgU185WVh"
       },
@@ -1015,6 +995,26 @@
       "duration_ms": 196771,
       "name": "Joia",
       "url": "https://open.spotify.com/track/5PJZbd8I7PrQDDDcehVU6M"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
+        "name": "Mostrando Os Dentes",
+        "url": "https://open.spotify.com/album/5c0oHJioFpM2zSSJCvjay8"
+      },
+      "artists": [
+        {
+          "name": "Pedro Mizutani",
+          "url": "https://open.spotify.com/artist/64QDqXMHjg0lUoGbXSCX2R"
+        },
+        {
+          "name": "Skinshape",
+          "url": "https://open.spotify.com/artist/1itM5tXaK5THggpXA7ovAe"
+        }
+      ],
+      "duration_ms": 151400,
+      "name": "Deixar",
+      "url": "https://open.spotify.com/track/4dTzcw2ajjxSde0XFMoxXE"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -1219,22 +1219,6 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
-        "name": "AFIM",
-        "url": "https://open.spotify.com/album/1LJrM0eFBcInguPLI28Ui7"
-      },
-      "artists": [
-        {
-          "name": "Z\u00e9 Ibarra",
-          "url": "https://open.spotify.com/artist/52GmrK0buOOvHo7Kk20O4U"
-        }
-      ],
-      "duration_ms": 250000,
-      "name": "Infinito em n\u00f3s",
-      "url": "https://open.spotify.com/track/6k6PhENdLggOmmaXkmucTT"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
         "name": "Sede Pra Te Ver (Ac\u00fastica)",
         "url": "https://open.spotify.com/album/7BlOX3pSGZHdVI5YyU8ZMf"
       },
@@ -1247,6 +1231,26 @@
       "duration_ms": 180050,
       "name": "Sede Pra Te Ver - Ac\u00fastica",
       "url": "https://open.spotify.com/track/0P1JJk72Sb8o9d18SltaUS"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
+        "name": "Deixa o Sol Secar",
+        "url": "https://open.spotify.com/album/1YD1cfnJ3Bbk9olWSp3vyf"
+      },
+      "artists": [
+        {
+          "name": "O Grilo",
+          "url": "https://open.spotify.com/artist/22KEpOwThQ5q1DGochfayO"
+        },
+        {
+          "name": "Marina Reis",
+          "url": "https://open.spotify.com/artist/5GXg3pPkfYJK0jZcRT8sJB"
+        }
+      ],
+      "duration_ms": 132502,
+      "name": "Deixa o Sol Secar",
+      "url": "https://open.spotify.com/track/63l8SHwRYf2CBNZTqwUq71"
     }
   ],
   "unique_name": "Cafezinho",

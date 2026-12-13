@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Pa Salieu, JADE ft\. Lara Raj, Justice ft\. Djo, Bring Me The Horizon and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,040,440 likes - 77 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,365 likes - 77 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 38 | [Every Teardrop Cried](https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1) | [The Flaming Lips](https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB) | [Every Teardrop Cried](https://open.spotify.com/album/5XmDUegwL4LKc3rM4s9ZZW) | 3:53 |
 | 39 | [Risk Assessment](https://open.spotify.com/track/6wPtAa1cum2KSj6Xfx8Vkl) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [HBK](https://open.spotify.com/album/0b66mplmDXBoOsmFLVEaq6) | 2:53 |
 | 40 | [Lone Whitethorn \(feat\. Anna B Savage\) \- Edit](https://open.spotify.com/track/6Yq8qCcEgzOH7ElzA5vEu0) | [Orbital](https://open.spotify.com/artist/3csPCeXsj2wezyvkRFzvmV), [Anna B Savage](https://open.spotify.com/artist/6nbtlXRy0S6adYpDVoRdNi) | [Lone Whitethorn / Heave](https://open.spotify.com/album/5IiWx5VSgAH6jrURhpopoO) | 3:35 |
-| 41 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [SOLIN](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
+| 41 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [solin](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
 | 42 | [body](https://open.spotify.com/track/5yBprYLSXdcdEwkZkdrwNx) | [Ruby Morgan](https://open.spotify.com/artist/2tzjJOxW6XgnDLFXA3PFuF) | [everything i've ever wanted](https://open.spotify.com/album/2sMAiya6ivXcDZH19mC7nx) | 3:43 |
 | 43 | [Under The Moon](https://open.spotify.com/track/4iSWKN15WCse8K5VF2aS62) | [Wings of Desire](https://open.spotify.com/artist/1M684BN2C8BO9WwB0xeXJo) | [Stand Still Like The Hummingbird](https://open.spotify.com/album/4vibBg3bUV3xVsXL9PrUvs) | 3:54 |
 | 44 | [Do Not Like](https://open.spotify.com/track/1R4ncJgwj59leVaG9r5X5V) | [Owen Saward](https://open.spotify.com/artist/6uoe9e35wfVDtfCYtPoZdd) | [Complicated](https://open.spotify.com/album/2jzwmxlBuG7eEJaWQ01yK1) | 3:44 |

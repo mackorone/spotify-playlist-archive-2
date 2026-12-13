@@ -3528,7 +3528,7 @@
       ],
       "date_added": "2024-05-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 234773,
       "name": "Miedo",
       "url": "https://open.spotify.com/track/0a5bGlvKZbcWWx3EE4lLOP"
@@ -4454,6 +4454,24 @@
       "duration_ms": 200303,
       "name": "Que Te Vaya Bonito",
       "url": "https://open.spotify.com/track/5H5tnAAoq5D3feuLB9dt6H"
+    },
+    {
+      "album": {
+        "name": "Querido Diario",
+        "url": "https://open.spotify.com/album/5XWo5RInGyuIOe7nIOOflA"
+      },
+      "artists": [
+        {
+          "name": "Am\u00e9rica",
+          "url": "https://open.spotify.com/artist/1t2pG2SILJIeGtJbLsKluI"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158626,
+      "name": "Querido Diario",
+      "url": "https://open.spotify.com/track/3y3rCuDUkBM5GUDGZn0JhD"
     },
     {
       "album": {

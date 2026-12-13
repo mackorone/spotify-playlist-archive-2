@@ -8803,6 +8803,24 @@
     },
     {
       "album": {
+        "name": "Dor",
+        "url": "https://open.spotify.com/album/0TJTZqIRKt0nHrHV8180I4"
+      },
+      "artists": [
+        {
+          "name": "Arijit Anand",
+          "url": "https://open.spotify.com/artist/4SCDbi4KztQTP0HoOuCNjK"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 164081,
+      "name": "Dor",
+      "url": "https://open.spotify.com/track/1giYhPrrnfQkFnanE4homh"
+    },
+    {
+      "album": {
         "name": "Dosti",
         "url": "https://open.spotify.com/album/6L6oFRkaz9Ik78cI0cIYXC"
       },
@@ -12452,7 +12470,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 214193,
       "name": "Ibaadat",
       "url": "https://open.spotify.com/track/1slyVQqUEBVmnsnAnlozEv"
@@ -24415,6 +24433,24 @@
     },
     {
       "album": {
+        "name": "Pardesi Pardesi",
+        "url": "https://open.spotify.com/album/5u8oGA1y3mC97lKU2mxgP7"
+      },
+      "artists": [
+        {
+          "name": "Priyanka Kher",
+          "url": "https://open.spotify.com/artist/5UpLqPRU9ZHDbo7ntxSD6z"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183895,
+      "name": "Pardesi Pardesi",
+      "url": "https://open.spotify.com/track/04SZ053IwR3zTtV3MBoFsM"
+    },
+    {
+      "album": {
         "name": "Pari",
         "url": "https://open.spotify.com/album/4bbDMLY1J0y6PD41fOcJF4"
       },
@@ -34318,7 +34354,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 216250,
       "name": "wastetime",
       "url": "https://open.spotify.com/track/5MMdi15nRIRUvI8PvTP9Pr"

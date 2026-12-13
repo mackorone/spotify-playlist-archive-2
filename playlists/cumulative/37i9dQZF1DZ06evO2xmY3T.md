@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-108 songs - 5 hr 48 min
+109 songs - 5 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -32,8 +32,9 @@
 | [Enough \(Miami\)](https://open.spotify.com/track/4XqBLxDaEdlqkHlSlb1Rzq) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Enough \(Miami\)](https://open.spotify.com/album/5TlQ2moqWicDMAFASeeCZY) | 2:38 | 2024-03-16 | 2024-04-14 |
 | [Enough \(Miami\)](https://open.spotify.com/track/7pDfRnoEDRkcz7bQsOjnPc) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Enough \(Miami\)](https://open.spotify.com/album/18p7y4EZ6KczLQlgHWya1g) | 2:38 | 2024-04-14 | 2026-01-22 |
 | [ErrTime](https://open.spotify.com/track/2cBtsB7Pi89q9yWk59a2sX) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [AM I THE DRAMA?](https://open.spotify.com/album/1LsNb6mVitbLZCxnRsbCDJ) | 2:26 | 2025-10-17 | 2026-03-31 |
-| [ErrTime](https://open.spotify.com/track/4VpME4V6tVCPGI5KCyZDw2) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [AM I THE DRAMA? \(Beat Edition\)](https://open.spotify.com/album/68qkDEJOnNepRvHL1SkVDi) | 2:26 | 2026-11-06 |  |
+| [ErrTime](https://open.spotify.com/track/4VpME4V6tVCPGI5KCyZDw2) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [AM I THE DRAMA? \(Beat Edition\)](https://open.spotify.com/album/68qkDEJOnNepRvHL1SkVDi) | 2:26 | 2026-11-06 | 2026-12-13 |
 | [ErrTime \(feat\. Latto\) \[Remix\]](https://open.spotify.com/track/4hcQDZwYcx3qXTzfegb45N) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB), [Latto](https://open.spotify.com/artist/3MdXrJWsbVzdn6fe5JYkSQ) | [AM I THE DRAMA? \(ErrTime Edition\)](https://open.spotify.com/album/4wQ6C0rMkwvWsANBN1kZXO) | 2:26 | 2026-03-31 | 2026-11-06 |
+| [ErrTime \- Tiny Desk Version](https://open.spotify.com/track/4ctrxtbtWYm6egbj3Qx6vs) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Live from NPR's Tiny Desk](https://open.spotify.com/album/5c5Fl4NW9AgRB5wh3KVjlc) | 2:27 | 2026-12-13 |  |
 | [Finesse \- Pink Panda Remix; feat\. Cardi B](https://open.spotify.com/track/5LgFeUn0Jx8UVkPlrMbTOc) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C), [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB), [Pink Panda](https://open.spotify.com/artist/4DBNGKCWVHaxuDNBAgTiJH) | [Finesse \(Remix\) \[feat\. Cardi B\]](https://open.spotify.com/album/5AVEtKtguEa8sqYhSj3zFW) | 2:28 | 2025-09-04 | 2026-08-01 |
 | [Finesse \- Remix; feat\. Cardi B](https://open.spotify.com/track/3Vo4wInECJQuz9BIBMOu8i) | [Bruno Mars](https://open.spotify.com/artist/0du5cEVh5yTK9QJze8zA0C), [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Finesse \(Remix\) \[feat\. Cardi B\]](https://open.spotify.com/album/3mumK2ar9b4JPhVOZR0V2p) | 3:37 | 2023-11-10 |  |
 | [FREAKY \(feat\. Cardi B\)](https://open.spotify.com/track/5YoRDtZRUMiPX9cZDyOFVk) | [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW), [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [SET IT OFF](https://open.spotify.com/album/1D1hLipjrdB6pnxurMtC3E) | 3:19 | 2023-11-10 | 2024-07-24 |

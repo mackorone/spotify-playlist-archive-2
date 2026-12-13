@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1TxhZPYjnhx.md) - [plain]
 
 > Discover new favorites or tomorrow's hits today\. Cover: hongjoin
 
-[Spotify](https://open.spotify.com/user/spotify) - 13,465 likes - 92 songs - 4 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 13,463 likes - 92 songs - 4 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

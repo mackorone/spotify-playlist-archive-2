@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,946 songs - 7 day 2 hr 38 min
+2,948 songs - 7 day 3 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1921,6 +1921,7 @@
 | [PEÓN](https://open.spotify.com/track/2TKpXnTuIxyWwnGBDaEYmy) | [El Punto Cardinal](https://open.spotify.com/artist/6vEp4t3ZjlmWYJbzc6OTUE) | [PEÓN](https://open.spotify.com/album/4kCRGa0XErch7GzjcgCc8q) | 4:07 | 2025-11-13 |  |
 | [PhonkFather](https://open.spotify.com/track/0Nirkqm0gZNueU1VmnZLUO) | [Yagharock](https://open.spotify.com/artist/3n3mQVD5YJmRUavyjIwStb) | [PhonkFather](https://open.spotify.com/album/3p64WAi3an4Vf36qPbsj7Z) | 2:31 | 2025-11-05 |  |
 | [Photograph in Drawer](https://open.spotify.com/track/2pHx5VjCUpzBBmbAbDJlYb) | [Celo Relax](https://open.spotify.com/artist/7clLuVpdgcqkETFLfdLlOw) | [Photograph in Drawer](https://open.spotify.com/album/2I4ptSP8S2Nts32zHuFueM) | 2:37 | 2026-10-05 |  |
+| [PIANO PULSE Ep 73 \| Cowboii: Life in the Township, Gipa Entertainment, and the Cowboii Grooves Concept](https://open.spotify.com/episode/1OGlTcYDTJpGpmvYQh7MMg) | [Podcast and Chill with MacG](https://open.spotify.com/show/4yen4bo4GLiP8luRt0LeWN) | [Podcast and Chill with MacG](https://open.spotify.com/album/4yen4bo4GLiP8luRt0LeWN) | 1:08:57 | 2026-12-13 |  |
 | [Picturesque](https://open.spotify.com/track/4idYpAc52sDGN48auh8GIz) | [Monzarc](https://open.spotify.com/artist/4lmG1YXfns7Fi9VR0DBNeG) | [Picturesque](https://open.spotify.com/album/4mTZKZ8Ka3JJCCIY3ZHO04) | 4:00 | 2026-04-03 |  |
 | [Pieces of What Remains](https://open.spotify.com/track/5QQTMMGeU7V3FPyOROA8xN) | [Eduardo Mendes](https://open.spotify.com/artist/6zFDDWxcLKsKBMUwQhvZkL) | [Love Was Over 2](https://open.spotify.com/album/5LifJ9RHvyofajKP1YZrGl) | 4:34 | 2026-08-17 |  |
 | [Pijane Zombie](https://open.spotify.com/track/0clPKNLv6oNHZcD1D7fZdO) | [PIWO COMPANY](https://open.spotify.com/artist/1RRpA28CRVATyesqmDj8Pz) | [Pijane Zombie](https://open.spotify.com/album/42sdo9NngvHMJCigtLGXFS) | 2:06 | 2026-04-06 |  |
@@ -2490,6 +2491,7 @@
 | [The Comeback Kid](https://open.spotify.com/track/70duDlgOF7i2GLB0Lugtwt) | [Dolour](https://open.spotify.com/artist/5aNyiLkMbHKufrAvfDNy0O), [Shane Tutmarc](https://open.spotify.com/artist/5HqeKeRTxCHQtcQeUUBBac) | [Daylight Upon Magic \(Deluxe\)](https://open.spotify.com/album/0uuswDGuMCXwx99GAd9rlr) | 3:26 | 2025-07-02 |  |
 | [The Dub Sound](https://open.spotify.com/track/5rj6RDo9B18H57AHF62XEX) | [Munay Ki Dub](https://open.spotify.com/artist/2AhLMWSB5ljBDOSpz1RvzE) | [MKD](https://open.spotify.com/album/6JpOy0NsksNvyMAiqIHri3) | 4:37 | 2024-03-10 |  |
 | [The End of a Dream](https://open.spotify.com/track/4CnCOKgQFyaWYrJuv8hHYa) | [the andi & meicheng project](https://open.spotify.com/artist/7byI2YEssv2cp3AIs43poE) | [The End of a Dream](https://open.spotify.com/album/1PgU6LFcoTk1DbAGQksuLG) | 4:29 | 2025-09-14 |  |
+| [The Eyes Never Lie](https://open.spotify.com/track/6KuQsHEhMJx3p60t6IWJI0) | [RamShackle](https://open.spotify.com/artist/0io5dV4KEggh6b7TR1EOPV) | [The Eyes Never Lie](https://open.spotify.com/album/2rKK7WMQbUlSxj6TFXaVIu) | 3:53 | 2026-12-12 |  |
 | [The Fate of Ophelia](https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W) | [Taylor Swift](https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02) | [The Life of a Showgirl](https://open.spotify.com/album/4a6NzYL1YHRUgx9e3YZI6I) | 3:46 | 2026-03-15 |  |
 | [The First Green Answer](https://open.spotify.com/track/1gRyGE5ZGKSVRCeMQiTQZ3) | [Leif Daniel Isaksson](https://open.spotify.com/artist/755o76uW7R15KzvVPmeqRZ) | [WHEN SPRING OPENS](https://open.spotify.com/album/2aENCa3Fq5fOyW5KFYYtqq) | 2:56 | 2026-03-18 |  |
 | [The First Signal](https://open.spotify.com/track/6RKlxRPOgo9TUfQkF96EQL) | [Odyra](https://open.spotify.com/artist/1sgLt5j4wGd1c8JCmmnGk4) | [Space Cinematic Soundtracks](https://open.spotify.com/album/1TbP9qZLHWqU8GgYydASuX) | 3:15 | 2026-05-07 |  |

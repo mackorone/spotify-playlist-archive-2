@@ -1,12 +1,12 @@
 {
   "description": "Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres. Cover: Jordan G. Welch",
-  "num_followers": 444613,
+  "num_followers": 444607,
   "original_name": "Faith Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAABhXSXfuzTFOKvZhPVkN4kWEtWPM",
+  "snapshot_id": "AAAAAJPt0AFj10M/e7SG8ziZUmNuunR1",
   "tracks": [
     {
       "added_at": "2026-12-04 05:02:44",
@@ -443,6 +443,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "HOST",
+        "url": "https://open.spotify.com/album/1XrgI7xzJxwPtAubo0i2Rn"
+      },
+      "artists": [
+        {
+          "name": "Kory Miller",
+          "url": "https://open.spotify.com/artist/0QCjdltvL9ZrRhayylw97h"
+        }
+      ],
+      "duration_ms": 464733,
+      "name": "Host",
+      "url": "https://open.spotify.com/track/2W6j8N1jYns9OvVCoCFNUm"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "MAD HOUSE II",
         "url": "https://open.spotify.com/album/0rjA4PvLIVR0sFW0cxnOmk"
       },
@@ -495,22 +511,6 @@
       "duration_ms": 222057,
       "name": "Make Me Willing",
       "url": "https://open.spotify.com/track/2i44EncbCf54yDm4vBWKSy"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "HOST",
-        "url": "https://open.spotify.com/album/1XrgI7xzJxwPtAubo0i2Rn"
-      },
-      "artists": [
-        {
-          "name": "Kory Miller",
-          "url": "https://open.spotify.com/artist/0QCjdltvL9ZrRhayylw97h"
-        }
-      ],
-      "duration_ms": 464733,
-      "name": "Host",
-      "url": "https://open.spotify.com/track/2W6j8N1jYns9OvVCoCFNUm"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -607,22 +607,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Stand",
-        "url": "https://open.spotify.com/album/5aNfwCfwLpbXuEDEMIS5qT"
-      },
-      "artists": [
-        {
-          "name": "John P. Kee",
-          "url": "https://open.spotify.com/artist/3WVgChZY3rEyeHd3aljzNl"
-        }
-      ],
-      "duration_ms": 284000,
-      "name": "Stand",
-      "url": "https://open.spotify.com/track/6k466YCtTMxwY5EJBK4zm1"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Songs Inspired By The Chosen: Seasons 1-5",
         "url": "https://open.spotify.com/album/4q6gyqEZSmyILBrpClmSaT"
       },
@@ -655,6 +639,38 @@
       "duration_ms": 189473,
       "name": "Mona Lisa",
       "url": "https://open.spotify.com/track/3jr6a0wOCFD1sziCz2WHiM"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Stand",
+        "url": "https://open.spotify.com/album/5aNfwCfwLpbXuEDEMIS5qT"
+      },
+      "artists": [
+        {
+          "name": "John P. Kee",
+          "url": "https://open.spotify.com/artist/3WVgChZY3rEyeHd3aljzNl"
+        }
+      ],
+      "duration_ms": 284000,
+      "name": "Stand",
+      "url": "https://open.spotify.com/track/6k466YCtTMxwY5EJBK4zm1"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Fast",
+        "url": "https://open.spotify.com/album/6zLW29hCIfExxihcDUX736"
+      },
+      "artists": [
+        {
+          "name": "Jordan Feliz",
+          "url": "https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA"
+        }
+      ],
+      "duration_ms": 208272,
+      "name": "Fast",
+      "url": "https://open.spotify.com/track/20ul3aAdt2mPvPZ9t4iPKz"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -695,22 +711,6 @@
       "duration_ms": 359295,
       "name": "LIVE AGAIN!",
       "url": "https://open.spotify.com/track/31K2CjjCPg6oyAX7ra8AQu"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Fast",
-        "url": "https://open.spotify.com/album/6zLW29hCIfExxihcDUX736"
-      },
-      "artists": [
-        {
-          "name": "Jordan Feliz",
-          "url": "https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA"
-        }
-      ],
-      "duration_ms": 208272,
-      "name": "Fast",
-      "url": "https://open.spotify.com/track/20ul3aAdt2mPvPZ9t4iPKz"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -855,22 +855,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Father's House",
-        "url": "https://open.spotify.com/album/2l1rSx4woYjrFmXFNTP5Hc"
+        "name": "The Love Of Jesus (Studio Version)",
+        "url": "https://open.spotify.com/album/3p7HeTMm6ZgWcw4GssRMXa"
       },
       "artists": [
         {
-          "name": "Limoblaze",
-          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
-        },
-        {
-          "name": "LE:GEND",
-          "url": "https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2"
+          "name": "Life.Church Worship",
+          "url": "https://open.spotify.com/artist/4txutWV4bAiqr9ZIyZH8zS"
         }
       ],
-      "duration_ms": 161946,
-      "name": "Father's House",
-      "url": "https://open.spotify.com/track/46bcoIj9BhA7395s5tlZMN"
+      "duration_ms": 355000,
+      "name": "The Love Of Jesus - Studio Version",
+      "url": "https://open.spotify.com/track/2RMW2lO3PZI2hot305Ak0w"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -895,18 +891,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Hallelujah",
-        "url": "https://open.spotify.com/album/6DawHg3wg4LPoTnNrmuqcq"
+        "name": "Father's House",
+        "url": "https://open.spotify.com/album/2l1rSx4woYjrFmXFNTP5Hc"
       },
       "artists": [
         {
-          "name": "Lee Vasi",
-          "url": "https://open.spotify.com/artist/4bkzAmMBYHBfpSIecicRhf"
+          "name": "Limoblaze",
+          "url": "https://open.spotify.com/artist/0liXA3xwx6pncxYQA30ahT"
+        },
+        {
+          "name": "LE:GEND",
+          "url": "https://open.spotify.com/artist/1i0EEVYkm3H4GF8LccSAB2"
         }
       ],
-      "duration_ms": 213938,
-      "name": "Hallelujah",
-      "url": "https://open.spotify.com/track/2prxVbNBYsu5jj44QfqVbb"
+      "duration_ms": 161946,
+      "name": "Father's House",
+      "url": "https://open.spotify.com/track/46bcoIj9BhA7395s5tlZMN"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -931,18 +931,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "The Love Of Jesus (Studio Version)",
-        "url": "https://open.spotify.com/album/3p7HeTMm6ZgWcw4GssRMXa"
+        "name": "Hallelujah",
+        "url": "https://open.spotify.com/album/6DawHg3wg4LPoTnNrmuqcq"
       },
       "artists": [
         {
-          "name": "Life.Church Worship",
-          "url": "https://open.spotify.com/artist/4txutWV4bAiqr9ZIyZH8zS"
+          "name": "Lee Vasi",
+          "url": "https://open.spotify.com/artist/4bkzAmMBYHBfpSIecicRhf"
         }
       ],
-      "duration_ms": 355000,
-      "name": "The Love Of Jesus - Studio Version",
-      "url": "https://open.spotify.com/track/2RMW2lO3PZI2hot305Ak0w"
+      "duration_ms": 213938,
+      "name": "Hallelujah",
+      "url": "https://open.spotify.com/track/2prxVbNBYsu5jj44QfqVbb"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -971,54 +971,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Darkness",
-        "url": "https://open.spotify.com/album/1MGm5Lo9xlsxwBVpob1wyE"
-      },
-      "artists": [
-        {
-          "name": "Jimmy Clifton",
-          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
-        }
-      ],
-      "duration_ms": 253235,
-      "name": "Darkness",
-      "url": "https://open.spotify.com/track/6tR8Xq6NWpvE6qW9OSsHHx"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "You Stay The Same (Live)",
-        "url": "https://open.spotify.com/album/5Elk6QZzb4pllhBVncb4A9"
-      },
-      "artists": [
-        {
-          "name": "ICF Sunday Night",
-          "url": "https://open.spotify.com/artist/7cXKmEWEQzsADxmpFgzdBl"
-        }
-      ],
-      "duration_ms": 363529,
-      "name": "You Stay The Same - Live",
-      "url": "https://open.spotify.com/track/1xZLEt2xEVNaaJQw2RYzyz"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "made me whole again",
-        "url": "https://open.spotify.com/album/4R1toNTvpeJX7QMz2PQksb"
-      },
-      "artists": [
-        {
-          "name": "Cade Biers",
-          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
-        }
-      ],
-      "duration_ms": 173064,
-      "name": "made me whole again",
-      "url": "https://open.spotify.com/track/4jyjkuq9td0Gwfmtlbsdco"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Overcome",
         "url": "https://open.spotify.com/album/3qYvPRTbs2HprkZxJzEkYB"
       },
@@ -1039,6 +991,54 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "You Stay The Same (Live)",
+        "url": "https://open.spotify.com/album/5Elk6QZzb4pllhBVncb4A9"
+      },
+      "artists": [
+        {
+          "name": "ICF Sunday Night",
+          "url": "https://open.spotify.com/artist/7cXKmEWEQzsADxmpFgzdBl"
+        }
+      ],
+      "duration_ms": 363529,
+      "name": "You Stay The Same - Live",
+      "url": "https://open.spotify.com/track/1xZLEt2xEVNaaJQw2RYzyz"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Darkness",
+        "url": "https://open.spotify.com/album/1MGm5Lo9xlsxwBVpob1wyE"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Clifton",
+          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
+        }
+      ],
+      "duration_ms": 253235,
+      "name": "Darkness",
+      "url": "https://open.spotify.com/track/6tR8Xq6NWpvE6qW9OSsHHx"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "made me whole again",
+        "url": "https://open.spotify.com/album/4R1toNTvpeJX7QMz2PQksb"
+      },
+      "artists": [
+        {
+          "name": "Cade Biers",
+          "url": "https://open.spotify.com/artist/4s8x6Fq67IQGuLVQUYUuPj"
+        }
+      ],
+      "duration_ms": 173064,
+      "name": "made me whole again",
+      "url": "https://open.spotify.com/track/4jyjkuq9td0Gwfmtlbsdco"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "Promised Land",
         "url": "https://open.spotify.com/album/2LBWQ50lnxuPdtBQ4jyP87"
       },
@@ -1051,26 +1051,6 @@
       "duration_ms": 225952,
       "name": "Promised Land",
       "url": "https://open.spotify.com/track/3LBZqWyjpfugqtwtNwjcv6"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Wretched",
-        "url": "https://open.spotify.com/album/4d3Qbnd2cZbtaI23QVFhQy"
-      },
-      "artists": [
-        {
-          "name": "Jimmy Clifton",
-          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
-        },
-        {
-          "name": "Salem Lee",
-          "url": "https://open.spotify.com/artist/1u5Wv2X6keaZkjxIUNxyf6"
-        }
-      ],
-      "duration_ms": 178549,
-      "name": "Wretched",
-      "url": "https://open.spotify.com/track/3GDhdPOfCKaD9pJXtMlbbK"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1091,6 +1071,42 @@
       "duration_ms": 135784,
       "name": "Yes, And",
       "url": "https://open.spotify.com/track/1DFpLc8U8FyGJsR5dgecsp"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Design District Sessions",
+        "url": "https://open.spotify.com/album/6ZBOgGQrI13ihvChCCQsBO"
+      },
+      "artists": [
+        {
+          "name": "VOUS Worship",
+          "url": "https://open.spotify.com/artist/3LoDhoZo5Mkue9sAuj1KHb"
+        }
+      ],
+      "duration_ms": 277253,
+      "name": "Awestruck",
+      "url": "https://open.spotify.com/track/0k682X0T6qmbMHuAIB3U2E"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Wretched",
+        "url": "https://open.spotify.com/album/4d3Qbnd2cZbtaI23QVFhQy"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Clifton",
+          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
+        },
+        {
+          "name": "Salem Lee",
+          "url": "https://open.spotify.com/artist/1u5Wv2X6keaZkjxIUNxyf6"
+        }
+      ],
+      "duration_ms": 178549,
+      "name": "Wretched",
+      "url": "https://open.spotify.com/track/3GDhdPOfCKaD9pJXtMlbbK"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1147,38 +1163,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Outcasts",
-        "url": "https://open.spotify.com/album/2JaZh7KeO7AzaMDWejBgAo"
-      },
-      "artists": [
-        {
-          "name": "Jimmy Clifton",
-          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
-        }
-      ],
-      "duration_ms": 211462,
-      "name": "Outcasts",
-      "url": "https://open.spotify.com/track/5dpB0wkGPksYPiJeDJLNRr"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Design District Sessions",
-        "url": "https://open.spotify.com/album/6ZBOgGQrI13ihvChCCQsBO"
-      },
-      "artists": [
-        {
-          "name": "VOUS Worship",
-          "url": "https://open.spotify.com/artist/3LoDhoZo5Mkue9sAuj1KHb"
-        }
-      ],
-      "duration_ms": 277253,
-      "name": "Awestruck",
-      "url": "https://open.spotify.com/track/0k682X0T6qmbMHuAIB3U2E"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Can't Believe You're Mine",
         "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
       },
@@ -1191,6 +1175,22 @@
       "duration_ms": 181975,
       "name": "Can't Believe You're Mine",
       "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Outcasts",
+        "url": "https://open.spotify.com/album/2JaZh7KeO7AzaMDWejBgAo"
+      },
+      "artists": [
+        {
+          "name": "Jimmy Clifton",
+          "url": "https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t"
+        }
+      ],
+      "duration_ms": 211462,
+      "name": "Outcasts",
+      "url": "https://open.spotify.com/track/5dpB0wkGPksYPiJeDJLNRr"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1211,26 +1211,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Take It Slow",
-        "url": "https://open.spotify.com/album/7qnXQlNoUT5mZhdX6N1R9P"
-      },
-      "artists": [
-        {
-          "name": "Isla Vista Worship",
-          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
-        },
-        {
-          "name": "Aaron Cottman",
-          "url": "https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2"
-        }
-      ],
-      "duration_ms": 154585,
-      "name": "Take It Slow",
-      "url": "https://open.spotify.com/track/21yNrcEHo9vFSbuByDgHeg"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Honest Worship",
         "url": "https://open.spotify.com/album/5dEzJM3vP6y0TrpLOV5kBE"
       },
@@ -1247,6 +1227,26 @@
       "duration_ms": 412547,
       "name": "Honest Worship",
       "url": "https://open.spotify.com/track/4xueXO0ZKi6xwKbyxzDvPq"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Take It Slow",
+        "url": "https://open.spotify.com/album/7qnXQlNoUT5mZhdX6N1R9P"
+      },
+      "artists": [
+        {
+          "name": "Isla Vista Worship",
+          "url": "https://open.spotify.com/artist/6SPi7yJRY3SAhwhUlFFsNB"
+        },
+        {
+          "name": "Aaron Cottman",
+          "url": "https://open.spotify.com/artist/7pTOhmw9MyalrQj6vKRRw2"
+        }
+      ],
+      "duration_ms": 154585,
+      "name": "Take It Slow",
+      "url": "https://open.spotify.com/track/21yNrcEHo9vFSbuByDgHeg"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1343,6 +1343,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "Get This Far",
+        "url": "https://open.spotify.com/album/2NZmteaYUBnVBecCXYlLFn"
+      },
+      "artists": [
+        {
+          "name": "Living Again",
+          "url": "https://open.spotify.com/artist/4wQNGiwWYW2XFrSSPRdpI6"
+        }
+      ],
+      "duration_ms": 235489,
+      "name": "Get This Far",
+      "url": "https://open.spotify.com/track/3encXQfnLc6Z6LK4lQarun"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "It's My Joy",
         "url": "https://open.spotify.com/album/4WHv3PnWt6f0kqY3tFwyGq"
       },
@@ -1383,22 +1399,6 @@
       "duration_ms": 133326,
       "name": "Goodness and Mercy",
       "url": "https://open.spotify.com/track/31DUyfD9qtoppFn5ZGi9u7"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Get This Far",
-        "url": "https://open.spotify.com/album/2NZmteaYUBnVBecCXYlLFn"
-      },
-      "artists": [
-        {
-          "name": "Living Again",
-          "url": "https://open.spotify.com/artist/4wQNGiwWYW2XFrSSPRdpI6"
-        }
-      ],
-      "duration_ms": 235489,
-      "name": "Get This Far",
-      "url": "https://open.spotify.com/track/3encXQfnLc6Z6LK4lQarun"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1455,18 +1455,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Hymns From A Barstool",
-        "url": "https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt"
+        "name": "Second to None (Live)",
+        "url": "https://open.spotify.com/album/5T1cjdP76TyCZiFm4QOxnE"
       },
       "artists": [
         {
-          "name": "Belle Frantz",
-          "url": "https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL"
+          "name": "Damascus Worship",
+          "url": "https://open.spotify.com/artist/1QHljL6ZVxIi5bylNmFkFI"
         }
       ],
-      "duration_ms": 216675,
-      "name": "Hymns From a Barstool",
-      "url": "https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn"
+      "duration_ms": 387643,
+      "name": "Second to None - Live",
+      "url": "https://open.spotify.com/track/6m5Zvd5HznelUUzLiZ0UQx"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1491,18 +1491,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Second to None (Live)",
-        "url": "https://open.spotify.com/album/5T1cjdP76TyCZiFm4QOxnE"
+        "name": "Hymns From A Barstool",
+        "url": "https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt"
       },
       "artists": [
         {
-          "name": "Damascus Worship",
-          "url": "https://open.spotify.com/artist/1QHljL6ZVxIi5bylNmFkFI"
+          "name": "Belle Frantz",
+          "url": "https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL"
         }
       ],
-      "duration_ms": 387643,
-      "name": "Second to None - Live",
-      "url": "https://open.spotify.com/track/6m5Zvd5HznelUUzLiZ0UQx"
+      "duration_ms": 216675,
+      "name": "Hymns From a Barstool",
+      "url": "https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1527,6 +1527,26 @@
       "duration_ms": 389308,
       "name": "Make Way",
       "url": "https://open.spotify.com/track/2GIDXxvCr8YvYXuZ6P4s50"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "NOTHING BUT LOVE",
+        "url": "https://open.spotify.com/album/6FIyXCMwlSELkw6lLaT7rv"
+      },
+      "artists": [
+        {
+          "name": "Jamil",
+          "url": "https://open.spotify.com/artist/4JDmvmyrWfrOVik0WkuoSu"
+        },
+        {
+          "name": "Aaron Cole",
+          "url": "https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr"
+        }
+      ],
+      "duration_ms": 164571,
+      "name": "NOTHING BUT LOVE",
+      "url": "https://open.spotify.com/track/6s7Q4UBbQwnxf5TLoYeZdR"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1563,26 +1583,6 @@
       "duration_ms": 130125,
       "name": "Favor",
       "url": "https://open.spotify.com/track/0tntGUsNhvCREVOWN43e5n"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "NOTHING BUT LOVE",
-        "url": "https://open.spotify.com/album/6FIyXCMwlSELkw6lLaT7rv"
-      },
-      "artists": [
-        {
-          "name": "Jamil",
-          "url": "https://open.spotify.com/artist/4JDmvmyrWfrOVik0WkuoSu"
-        },
-        {
-          "name": "Aaron Cole",
-          "url": "https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr"
-        }
-      ],
-      "duration_ms": 164571,
-      "name": "NOTHING BUT LOVE",
-      "url": "https://open.spotify.com/track/6s7Q4UBbQwnxf5TLoYeZdR"
     },
     {
       "added_at": "2026-12-04 05:02:44",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 
 > 
 
-[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,304 songs - 7 day 1 hr 32 min
+[Jesseka](https://open.spotify.com/user/5lq67nr0vc0gixnu4gjw2cxx6) - 18 likes - 3,306 songs - 7 day 1 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -3312,5 +3312,7 @@ pretty - [cumulative](/playlists/cumulative/3kTyvc7QLz9efLAPxHObFK.md) - [plain]
 | 3302 | [EVASIVE](https://open.spotify.com/track/5E210d4o0DVygmrY827mVO) | [Revelation](https://open.spotify.com/artist/4xSp6WltH5N47OrAu4pjKw), [Vasto](https://open.spotify.com/artist/35l9BKzdhvLy5HOC50NECa), [Iris Goes](https://open.spotify.com/artist/5UpRlAIULn04YlwQPwpKj2) | [THE LAST LIVE EP](https://open.spotify.com/album/6UX13WwlGcFUik4Qmk844m) | 1:37 |
 | 3303 | [DEAL3R](https://open.spotify.com/track/13DybmhCOApqvVRfjHS5qp) | [ECZODIA](https://open.spotify.com/artist/3EYdIeVPZ8IXT0Uiq7h0R2), [Teletech](https://open.spotify.com/artist/30tToHC6q3nB7Lious0MZW) | [MERCURY](https://open.spotify.com/album/2ct9f5V2UKEXyAkF3NyuGj) | 4:34 |
 | 3304 | [FEEL THE BASS](https://open.spotify.com/track/5AzhjcCfpVzgCXN7e0yCVT) | [Karina Rosee](https://open.spotify.com/artist/2KKMGsBiuclMbd5PoREDEI) | [FEEL THE BASS](https://open.spotify.com/album/42jqQhIxTuaFHCODvbmyPF) | 1:50 |
+| 3305 | [BASS GOES DOWN](https://open.spotify.com/track/22w8jMC3DPTYOVfqOfbUdT) | [Coldax](https://open.spotify.com/artist/3tvxgwBiEJppR8l3pGgAeZ) | [BASS GOES DOWN](https://open.spotify.com/album/3GzQSru2CAYg772EZ0xZYS) | 2:15 |
+| 3306 | [Keep Playing](https://open.spotify.com/track/3cnk2F8WBcfizsB6j6xYDF) | [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [Bring It In EP](https://open.spotify.com/album/3Ob3BrysfCRNj5x22DuigL) | 2:45 |
 
-Snapshot ID: `AAANYfa0JP5VamX405DAMNefG/CWVPuX`
+Snapshot ID: `AAANYzWvCn5Lj2P/Plh9+gVglqZdzFjA`

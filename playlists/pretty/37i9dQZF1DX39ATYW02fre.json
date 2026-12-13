@@ -1,6 +1,6 @@
 {
   "description": "Beautiful electronic music for melancholy moments.",
-  "num_followers": 278965,
+  "num_followers": 278976,
   "original_name": "Melantronic",
   "owner": {
     "name": "Spotify",
@@ -531,6 +531,22 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
+        "name": "So Good To Me (Remixes)",
+        "url": "https://open.spotify.com/album/3coyILlnBFrIV8ZW7EjVxV"
+      },
+      "artists": [
+        {
+          "name": "Chris Malinchak",
+          "url": "https://open.spotify.com/artist/5UVzX8pQe6bb5ueNdfViih"
+        }
+      ],
+      "duration_ms": 158677,
+      "name": "So Good to Me - Radio Edit",
+      "url": "https://open.spotify.com/track/4YYODVaWvNDvqsYiQtJJrM"
+    },
+    {
+      "added_at": "2026-11-13 00:00:55",
+      "album": {
         "name": "Nobody Else (Chill Mix)",
         "url": "https://open.spotify.com/album/63DcVaScRHM6q04G80hH9X"
       },
@@ -547,18 +563,18 @@
     {
       "added_at": "2026-11-13 00:00:55",
       "album": {
-        "name": "So Good To Me (Remixes)",
-        "url": "https://open.spotify.com/album/3coyILlnBFrIV8ZW7EjVxV"
+        "name": "is this real love",
+        "url": "https://open.spotify.com/album/0kVBNM3IL2xyDCigklYFAF"
       },
       "artists": [
         {
-          "name": "Chris Malinchak",
-          "url": "https://open.spotify.com/artist/5UVzX8pQe6bb5ueNdfViih"
+          "name": "Ninezz",
+          "url": "https://open.spotify.com/artist/6QnL72psaayojSvTDQaJqY"
         }
       ],
-      "duration_ms": 158677,
-      "name": "So Good to Me - Radio Edit",
-      "url": "https://open.spotify.com/track/4YYODVaWvNDvqsYiQtJJrM"
+      "duration_ms": 166299,
+      "name": "is this real love",
+      "url": "https://open.spotify.com/track/2p3SjPcPdxZ9rYYzS6l6F0"
     },
     {
       "added_at": "2026-11-13 00:00:55",
@@ -591,22 +607,6 @@
       "duration_ms": 196318,
       "name": "Bird Song",
       "url": "https://open.spotify.com/track/51Wao8QZ4Fv4zamKbRnKQd"
-    },
-    {
-      "added_at": "2026-11-13 00:00:55",
-      "album": {
-        "name": "is this real love",
-        "url": "https://open.spotify.com/album/0kVBNM3IL2xyDCigklYFAF"
-      },
-      "artists": [
-        {
-          "name": "Ninezz",
-          "url": "https://open.spotify.com/artist/6QnL72psaayojSvTDQaJqY"
-        }
-      ],
-      "duration_ms": 166299,
-      "name": "is this real love",
-      "url": "https://open.spotify.com/track/2p3SjPcPdxZ9rYYzS6l6F0"
     },
     {
       "added_at": "2026-11-13 00:00:55",

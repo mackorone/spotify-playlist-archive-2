@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAAAaP9eLUgtlq7E7GdvRrRqo",
+  "snapshot_id": "axs9AAAAAACCtUrsY858cj/CE9l1yqTH",
   "tracks": [
     {
       "added_at": null,
@@ -599,26 +599,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Best I've Ever Had",
-        "url": "https://open.spotify.com/album/0YR1CWri925UA7XvNzfzG4"
+        "name": "SICK!",
+        "url": "https://open.spotify.com/album/1uQyVaCOSTSbLHLzYHr4b7"
       },
       "artists": [
         {
-          "name": "DLMT",
-          "url": "https://open.spotify.com/artist/5rG00A9pRANrMDzVI3DrmF"
-        },
-        {
-          "name": "VINNE",
-          "url": "https://open.spotify.com/artist/1FGLT6mEhIrPhgqYiU57ro"
-        },
-        {
           "name": "BAYLI",
           "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
+        },
+        {
+          "name": "ILOVEMAKONNEN",
+          "url": "https://open.spotify.com/artist/3aGFCoR8xGN6DKwvdzeSja"
         }
       ],
-      "duration_ms": 174720,
-      "name": "Best I've Ever Had",
-      "url": "https://open.spotify.com/track/3ZK98UUk9nbNbuiU5DqQdC"
+      "duration_ms": 126743,
+      "name": "SICK!",
+      "url": "https://open.spotify.com/track/1IpP0gGsWlkag2S4U0vooG"
     },
     {
       "added_at": null,
@@ -643,22 +639,26 @@
     {
       "added_at": null,
       "album": {
-        "name": "SICK!",
-        "url": "https://open.spotify.com/album/1uQyVaCOSTSbLHLzYHr4b7"
+        "name": "Best I've Ever Had",
+        "url": "https://open.spotify.com/album/0YR1CWri925UA7XvNzfzG4"
       },
       "artists": [
         {
-          "name": "BAYLI",
-          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
+          "name": "DLMT",
+          "url": "https://open.spotify.com/artist/5rG00A9pRANrMDzVI3DrmF"
         },
         {
-          "name": "ILOVEMAKONNEN",
-          "url": "https://open.spotify.com/artist/3aGFCoR8xGN6DKwvdzeSja"
+          "name": "VINNE",
+          "url": "https://open.spotify.com/artist/1FGLT6mEhIrPhgqYiU57ro"
+        },
+        {
+          "name": "BAYLI",
+          "url": "https://open.spotify.com/artist/2bvUCoFViWtg9pSkOX9du9"
         }
       ],
-      "duration_ms": 126743,
-      "name": "SICK!",
-      "url": "https://open.spotify.com/track/1IpP0gGsWlkag2S4U0vooG"
+      "duration_ms": 174720,
+      "name": "Best I've Ever Had",
+      "url": "https://open.spotify.com/track/3ZK98UUk9nbNbuiU5DqQdC"
     },
     {
       "added_at": null,

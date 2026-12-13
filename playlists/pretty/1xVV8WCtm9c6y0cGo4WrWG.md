@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1xVV8WCtm9c6y0cGo4WrWG.md) - [plain]
 
 > The newest and best Hip\-Hop updated weekly! Cover: Wale
 
-[uDiscover Canada](https://open.spotify.com/user/digsterca) - 22,744 likes - 89 songs - 4 hr 29 min
+[uDiscover Canada](https://open.spotify.com/user/digsterca) - 22,743 likes - 89 songs - 4 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

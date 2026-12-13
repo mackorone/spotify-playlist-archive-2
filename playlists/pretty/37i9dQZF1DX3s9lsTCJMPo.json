@@ -1,6 +1,6 @@
 {
   "description": "Nothing but the classics, the best in Soca anthems from the Caribbean. Cover: Kes",
-  "num_followers": 138904,
+  "num_followers": 138925,
   "original_name": "Soca Classics",
   "owner": {
     "name": "Spotify",
@@ -391,22 +391,6 @@
     {
       "added_at": "2026-08-20 14:00:40",
       "album": {
-        "name": "Soca Queen",
-        "url": "https://open.spotify.com/album/5SzcUTZQjYFZNcpgCZoyuJ"
-      },
-      "artists": [
-        {
-          "name": "Alison Hinds",
-          "url": "https://open.spotify.com/artist/4FdhiagLyTmvDqAVUxsQ57"
-        }
-      ],
-      "duration_ms": 257600,
-      "name": "Togetherness",
-      "url": "https://open.spotify.com/track/6h50FEEAl85KK8GJvN7rRe"
-    },
-    {
-      "added_at": "2026-08-20 14:00:40",
-      "album": {
         "name": "Soca Gold 2008",
         "url": "https://open.spotify.com/album/0yZvpoJJHkPE9y4bfbKIeT"
       },
@@ -419,6 +403,22 @@
       "duration_ms": 274600,
       "name": "Wukking Up",
       "url": "https://open.spotify.com/track/4IXdZ1ko9XR6G4PM9xAZNW"
+    },
+    {
+      "added_at": "2026-08-20 14:00:40",
+      "album": {
+        "name": "Soca Queen",
+        "url": "https://open.spotify.com/album/5SzcUTZQjYFZNcpgCZoyuJ"
+      },
+      "artists": [
+        {
+          "name": "Alison Hinds",
+          "url": "https://open.spotify.com/artist/4FdhiagLyTmvDqAVUxsQ57"
+        }
+      ],
+      "duration_ms": 257600,
+      "name": "Togetherness",
+      "url": "https://open.spotify.com/track/6h50FEEAl85KK8GJvN7rRe"
     },
     {
       "added_at": "2026-08-20 14:00:40",
@@ -739,22 +739,6 @@
     {
       "added_at": "2026-08-20 14:00:40",
       "album": {
-        "name": "Calypsoca 2002",
-        "url": "https://open.spotify.com/album/1atO2z6cSHJprfLYmWuxUs"
-      },
-      "artists": [
-        {
-          "name": "Ronnie McIntosh",
-          "url": "https://open.spotify.com/artist/5kQZG7cSCTZfyfpnajlofH"
-        }
-      ],
-      "duration_ms": 271418,
-      "name": "Bitin Incex",
-      "url": "https://open.spotify.com/track/4u51ZO3SBvSRoMizfo4tAJ"
-    },
-    {
-      "added_at": "2026-08-20 14:00:40",
-      "album": {
         "name": "The Best of the Shadow Vol. 1",
         "url": "https://open.spotify.com/album/4x7MieciF1guO0NmlaXPqI"
       },
@@ -767,6 +751,22 @@
       "duration_ms": 308546,
       "name": "I Come Out To Play",
       "url": "https://open.spotify.com/track/5KE4hUCBgrfkGc8aKnG7aM"
+    },
+    {
+      "added_at": "2026-08-20 14:00:40",
+      "album": {
+        "name": "Calypsoca 2002",
+        "url": "https://open.spotify.com/album/1atO2z6cSHJprfLYmWuxUs"
+      },
+      "artists": [
+        {
+          "name": "Ronnie McIntosh",
+          "url": "https://open.spotify.com/artist/5kQZG7cSCTZfyfpnajlofH"
+        }
+      ],
+      "duration_ms": 271418,
+      "name": "Bitin Incex",
+      "url": "https://open.spotify.com/track/4u51ZO3SBvSRoMizfo4tAJ"
     },
     {
       "added_at": "2026-08-20 14:00:40",

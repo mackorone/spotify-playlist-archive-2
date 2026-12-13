@@ -500,7 +500,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 187045,
       "name": "Adonay",
       "url": "https://open.spotify.com/track/2cDLZfE4bwNhfcdYsGArRz"
@@ -548,6 +548,28 @@
       "duration_ms": 187045,
       "name": "Adonay",
       "url": "https://open.spotify.com/track/51PN9C6MlZbHLYWzEYaXff"
+    },
+    {
+      "album": {
+        "name": "El Baile del Siglo Con Rodolfo Aicardi y Gustavo Quintero",
+        "url": "https://open.spotify.com/album/54NgMg5OFx0zec7Ui3XE8g"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "Los Hispanos",
+          "url": "https://open.spotify.com/artist/6zk8WqI12buD0B67tteQ5h"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187045,
+      "name": "Adonay",
+      "url": "https://open.spotify.com/track/7tpgGpXgDyae64lgEgTsEq"
     },
     {
       "album": {
@@ -1623,6 +1645,28 @@
     },
     {
       "album": {
+        "name": "Una Leyenda: Rodolfo Aicardi (Exitos)",
+        "url": "https://open.spotify.com/album/2tC9Ev9Q2Mrc3jDTLfxMp3"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "Los Hispanos",
+          "url": "https://open.spotify.com/artist/6zk8WqI12buD0B67tteQ5h"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202673,
+      "name": "Boquita de Caramelo",
+      "url": "https://open.spotify.com/track/7lqJq0npZMImtIWgw7aXvj"
+    },
+    {
+      "album": {
         "name": "De Triunfo en Triunfo",
         "url": "https://open.spotify.com/album/5pefwZ3srZQo7kBZgIBnkk"
       },
@@ -1638,7 +1682,7 @@
       ],
       "date_added": "2025-12-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 205280,
       "name": "Boquita de Caramelo",
       "url": "https://open.spotify.com/track/5mWJj3O2Rxq47YtLI2AhZh"
@@ -1928,7 +1972,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 226730,
       "name": "Cari\u00f1ito",
       "url": "https://open.spotify.com/track/6FUcSh5mMUzhkZ7eeaGpRN"
@@ -1972,7 +2016,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 230306,
       "name": "Cari\u00f1ito",
       "url": "https://open.spotify.com/track/0aSchN9e2PIuwej57T3eBB"
@@ -3125,6 +3169,28 @@
     },
     {
       "album": {
+        "name": "Qu\u00e9 Ch\u00e9vere",
+        "url": "https://open.spotify.com/album/4xWHmyqysPWarBjADjuOv1"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        },
+        {
+          "name": "Los Hispanos",
+          "url": "https://open.spotify.com/artist/6zk8WqI12buD0B67tteQ5h"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198053,
+      "name": "Daniela",
+      "url": "https://open.spotify.com/track/4zUOe7obSwObZUMnySdh1K"
+    },
+    {
+      "album": {
         "name": "De Peligro",
         "url": "https://open.spotify.com/album/4i5AN343G0xAZS68YRAW6k"
       },
@@ -3140,7 +3206,7 @@
       ],
       "date_added": "2024-12-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 200666,
       "name": "Daniela",
       "url": "https://open.spotify.com/track/4eMjJ98X5b5bu4wzdW4U6l"
@@ -3950,7 +4016,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 173386,
       "name": "El Hijo Ausente",
       "url": "https://open.spotify.com/track/3NxExyKQZeEiAg9tIV9qXR"
@@ -3986,7 +4052,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 173386,
       "name": "El Hijo Ausente",
       "url": "https://open.spotify.com/track/0MylXcqKagwOrtMNQDyj1B"
@@ -7296,7 +7362,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 287146,
       "name": "Loquito por Ti",
       "url": "https://open.spotify.com/track/3wu3GFuhfJeklMzhKzdWsG"
@@ -7340,7 +7406,7 @@
       ],
       "date_added": "2025-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-01-15",
+      "date_removed": null,
       "duration_ms": 287459,
       "name": "Loquito Por Ti",
       "url": "https://open.spotify.com/track/7uyyqYSLvNnzOkpKpOzSjX"
@@ -7413,6 +7479,28 @@
     },
     {
       "album": {
+        "name": "El Sabor Inolvidable De Los Corraleros De Majagual",
+        "url": "https://open.spotify.com/album/22C7MNbwBmRiLXxJt8581Z"
+      },
+      "artists": [
+        {
+          "name": "Los Corraleros De Majagual",
+          "url": "https://open.spotify.com/artist/4gUlOT8yUtjFDWKlkEpLI4"
+        },
+        {
+          "name": "Calixto Ochoa",
+          "url": "https://open.spotify.com/artist/1kclvXVC4HRnMB8QtJRBDc"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158515,
+      "name": "Los Sabanales",
+      "url": "https://open.spotify.com/track/0XUU1w8Al73DocyHSf2juA"
+    },
+    {
+      "album": {
         "name": "\u00c9xitos De Los Corraleros De Majagual, Vol. 1",
         "url": "https://open.spotify.com/album/6RV9Anr0Ybyry8DPhQwyyA"
       },
@@ -7472,7 +7560,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 162826,
       "name": "Los Sabanales",
       "url": "https://open.spotify.com/track/6v21nzGIlgyxpHF5CmWXNK"
@@ -11582,6 +11670,24 @@
     {
       "album": {
         "name": "Listos para Bailar",
+        "url": "https://open.spotify.com/album/01T3xNiXKeIO1RaRnvPATk"
+      },
+      "artists": [
+        {
+          "name": "Rodolfo Aicardi",
+          "url": "https://open.spotify.com/artist/3IUAZiICL3J7GlHYPgT414"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 219498,
+      "name": "Se Va la Vida",
+      "url": "https://open.spotify.com/track/36BVjAw1AKu5HhGTUz4Ovo"
+    },
+    {
+      "album": {
+        "name": "Listos para Bailar",
         "url": "https://open.spotify.com/album/6fxDh3ZygNQVsqNvnj6oYM"
       },
       "artists": [
@@ -11636,7 +11742,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 218920,
       "name": "Se V\u00e1 la Vida",
       "url": "https://open.spotify.com/track/7csAIjc6cFGMEyJDdHwxv9"

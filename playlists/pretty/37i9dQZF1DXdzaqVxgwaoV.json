@@ -1,12 +1,12 @@
 {
   "description": "Presentando a: Los Tres Reyes Magos y el que se perdi\u00f3 \ud83d\udc51 \ud83d\udc51 \ud83d\udc51 Con Fruko, Joe Arroyo y Rodolfo Aicardi en portada.",
-  "num_followers": 144483,
+  "num_followers": 144506,
   "original_name": "M\u00fasica Decembrina",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAMJD7Xfp5cOY881bLyV5e6k3HHP4",
+  "snapshot_id": "AAAAAKtWTKYJ498MnCZqERDdlXzvJ91f",
   "tracks": [
     {
       "added_at": "2026-12-04 04:59:17",
@@ -1067,6 +1067,22 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
+        "name": "S\u00f3lo Hits",
+        "url": "https://open.spotify.com/album/6VK8ocOhngLmP5JoXDvKEV"
+      },
+      "artists": [
+        {
+          "name": "Grupo Niche",
+          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
+        }
+      ],
+      "duration_ms": 309920,
+      "name": "Cali Pachanguero",
+      "url": "https://open.spotify.com/track/3SXWtn3YbXOuz6s9LN8LeJ"
+    },
+    {
+      "added_at": "2026-12-04 04:59:17",
+      "album": {
         "name": "El Baile del Siglo Con Joe Arroyo",
         "url": "https://open.spotify.com/album/3vQgQ8nrQDTop2ycPhFkTp"
       },
@@ -1099,22 +1115,6 @@
       "duration_ms": 189954,
       "name": "Oye",
       "url": "https://open.spotify.com/track/11r0RQ89XTJOkbZCnFYdqG"
-    },
-    {
-      "added_at": "2026-12-04 04:59:17",
-      "album": {
-        "name": "S\u00f3lo Hits",
-        "url": "https://open.spotify.com/album/6VK8ocOhngLmP5JoXDvKEV"
-      },
-      "artists": [
-        {
-          "name": "Grupo Niche",
-          "url": "https://open.spotify.com/artist/1zng9JZpblpk48IPceRWs8"
-        }
-      ],
-      "duration_ms": 309920,
-      "name": "Cali Pachanguero",
-      "url": "https://open.spotify.com/track/3SXWtn3YbXOuz6s9LN8LeJ"
     },
     {
       "added_at": "2026-12-04 04:59:17",
@@ -1299,22 +1299,18 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
-        "name": "Salsa Pa Bacanes",
-        "url": "https://open.spotify.com/album/7K6HRnSQFKGbFTtct2wFFu"
+        "name": "Y Como Se Mata El Gusano?",
+        "url": "https://open.spotify.com/album/4XYaFGWLlnQoOsUanKU4NK"
       },
       "artists": [
         {
-          "name": "Sonora Carruseles",
-          "url": "https://open.spotify.com/artist/34qU0b0yRjEzRJtknerEDS"
-        },
-        {
-          "name": "Harold",
-          "url": "https://open.spotify.com/artist/4R5fxip31MUAZnwwSgdlmI"
+          "name": "Miguel Moly",
+          "url": "https://open.spotify.com/artist/597Qn1wBw1ZwHNIzeRxOm8"
         }
       ],
-      "duration_ms": 293360,
-      "name": "Micaela",
-      "url": "https://open.spotify.com/track/1S76g6wBx7YGlO6XEFTG8L"
+      "duration_ms": 196040,
+      "name": "Junto A Tu Corazon",
+      "url": "https://open.spotify.com/track/0weoBV2J1VVaNrjD8h4bLx"
     },
     {
       "added_at": "2026-12-04 04:59:17",
@@ -1339,6 +1335,26 @@
     {
       "added_at": "2026-12-04 04:59:17",
       "album": {
+        "name": "Salsa Pa Bacanes",
+        "url": "https://open.spotify.com/album/7K6HRnSQFKGbFTtct2wFFu"
+      },
+      "artists": [
+        {
+          "name": "Sonora Carruseles",
+          "url": "https://open.spotify.com/artist/34qU0b0yRjEzRJtknerEDS"
+        },
+        {
+          "name": "Harold",
+          "url": "https://open.spotify.com/artist/4R5fxip31MUAZnwwSgdlmI"
+        }
+      ],
+      "duration_ms": 293360,
+      "name": "Micaela",
+      "url": "https://open.spotify.com/track/1S76g6wBx7YGlO6XEFTG8L"
+    },
+    {
+      "added_at": "2026-12-04 04:59:17",
+      "album": {
         "name": "El Baile del Siglo Con Joe Arroyo",
         "url": "https://open.spotify.com/album/3vQgQ8nrQDTop2ycPhFkTp"
       },
@@ -1355,22 +1371,6 @@
       "duration_ms": 219352,
       "name": "Tania",
       "url": "https://open.spotify.com/track/1LARS9cn21Y31d4iX0QsbW"
-    },
-    {
-      "added_at": "2026-12-04 04:59:17",
-      "album": {
-        "name": "Como en un Baile",
-        "url": "https://open.spotify.com/album/03DBkQ5y8LzsLfXj8zbKvo"
-      },
-      "artists": [
-        {
-          "name": "Guayac\u00e1n Orquesta",
-          "url": "https://open.spotify.com/artist/2pZ81eCkqxemIjqqfE1fhE"
-        }
-      ],
-      "duration_ms": 364617,
-      "name": "Guayacan Pasodobles: Espa\u00f1a Ca\u00f1i / Ni Se Compra Ni Se Vende / Feria de Manizales / Silverio / Te Quiero Porque Te Quiero",
-      "url": "https://open.spotify.com/track/3JgqWRxoH1UdjIzTAlSU1q"
     },
     {
       "added_at": "2026-12-04 04:59:17",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,610 songs - 13 day 1 hr 39 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,613 songs - 13 day 1 hr 55 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5618,5 +5618,8 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5608 | [Ти і Стіч](https://open.spotify.com/track/3BxPuwajMsK8hpbzUKjEJP) | [SeAli](https://open.spotify.com/artist/4ZDbONS6qfJIdWwOss3zhq) | [Ти і Стіч](https://open.spotify.com/album/52OteUe0NjHQXCIKUeOplP) | 2:39 |
 | 5609 | [People Like The Fools](https://open.spotify.com/track/4xvB5FhCHHIjw8a5cnBWSg) | [Kevin ISM](https://open.spotify.com/artist/0j9p7CyqOBHWKiIFFIqfO9) | [People Like The Fools](https://open.spotify.com/album/3cPcEMRcmvdk9cIDoLUwxm) | 1:54 |
 | 5610 | [SHADES OF GREY](https://open.spotify.com/track/7txhRVINEBOy0XHZPZHdAt) | [MX the American](https://open.spotify.com/artist/3NpREW3KO3Lp6K9BP5DJvU) | [SHADES OF GREY](https://open.spotify.com/album/3qvyHtwQkpDJMsCETXJ0H8) | 3:54 |
+| 5611 | [Tú y yo](https://open.spotify.com/track/5LoIUzDTza2P4pm1lQs81R) | [Alisone](https://open.spotify.com/artist/4jREeAP6ogIlfy7c2ME4Y5) | [Tú y yo](https://open.spotify.com/album/1psO1R6mhqs66BGqB8PPix) | 3:03 |
+| 5612 | [American Pie](https://open.spotify.com/track/1fDsrQ23eTAVFElUMaf38X) | [Don McLean](https://open.spotify.com/artist/1gRNBaI4yn6wCCTvRhGWh8) | [American Pie](https://open.spotify.com/album/10jsW2NYd9blCrDITMh2zS) | 8:36 |
+| 5613 | [mannequin](https://open.spotify.com/track/5PT7tc45CTglm2DhtasgQH) | [Air Vibration](https://open.spotify.com/artist/3ScG84iDoG9YBdTg4tFVDu) | [mannequin](https://open.spotify.com/album/3VpgJTsVqZPk60Gz3sX9Uq) | 4:00 |
 
-Snapshot ID: `AAALSOyzmO+oU1UWpE1ReXWKDIa+Swy3`
+Snapshot ID: `AAALS9y6efAaDTOzOiyGq3jfXNDUwubp`

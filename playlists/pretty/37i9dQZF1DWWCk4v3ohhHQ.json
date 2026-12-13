@@ -1,6 +1,6 @@
 {
   "description": "The essential pop rock songs from the 2010s. Cover: Coldplay.",
-  "num_followers": 228839,
+  "num_followers": 228850,
   "original_name": "10s Pop Rock",
   "owner": {
     "name": "Spotify",
@@ -743,22 +743,6 @@
     {
       "added_at": "2024-07-05 23:46:34",
       "album": {
-        "name": "Oh My My (Deluxe)",
-        "url": "https://open.spotify.com/album/6p01JdkB7ry8iAf4IuC1Lv"
-      },
-      "artists": [
-        {
-          "name": "OneRepublic",
-          "url": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
-        }
-      ],
-      "duration_ms": 169773,
-      "name": "Wherever I Go",
-      "url": "https://open.spotify.com/track/46jLy47W8rkf8rEX04gMKB"
-    },
-    {
-      "added_at": "2024-07-05 23:46:34",
-      "album": {
         "name": "Pray for the Wicked",
         "url": "https://open.spotify.com/album/6ApYSpXF8GxZAgBTHDzYge"
       },
@@ -771,6 +755,22 @@
       "duration_ms": 189186,
       "name": "Say Amen (Saturday Night)",
       "url": "https://open.spotify.com/track/76vMKwFtdDDCLcM6zXybjB"
+    },
+    {
+      "added_at": "2024-07-05 23:46:34",
+      "album": {
+        "name": "Oh My My (Deluxe)",
+        "url": "https://open.spotify.com/album/6p01JdkB7ry8iAf4IuC1Lv"
+      },
+      "artists": [
+        {
+          "name": "OneRepublic",
+          "url": "https://open.spotify.com/artist/5Pwc4xIPtQLFEnJriah9YJ"
+        }
+      ],
+      "duration_ms": 169773,
+      "name": "Wherever I Go",
+      "url": "https://open.spotify.com/track/46jLy47W8rkf8rEX04gMKB"
     },
     {
       "added_at": "2024-07-05 23:46:34",

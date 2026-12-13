@@ -1877,6 +1877,24 @@
     },
     {
       "album": {
+        "name": "Algo Que Sirva Como Luz",
+        "url": "https://open.spotify.com/album/6rLQAjWXwwRPeTJEFToIJh"
+      },
+      "artists": [
+        {
+          "name": "Viva Suecia",
+          "url": "https://open.spotify.com/artist/57s0ep3eNSg81D7ZxiuHbC"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233125,
+      "name": "Algo Que Sirva Como Luz",
+      "url": "https://open.spotify.com/track/6oAdCYQ6X8WV3pUAcjiXiV"
+    },
+    {
+      "album": {
         "name": "EL BAIFO",
         "url": "https://open.spotify.com/album/7a8QhNYgKmcaulK82zQjR5"
       },
@@ -1936,7 +1954,7 @@
       ],
       "date_added": "2021-12-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 241562,
       "name": "All I Want for Christmas Is You",
       "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
@@ -10332,7 +10350,7 @@
       ],
       "date_added": "2026-10-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 189026,
       "name": "Dime Baby",
       "url": "https://open.spotify.com/track/1i1VqbJKfTMZYyO4fcMBO1"
@@ -16913,6 +16931,40 @@
     },
     {
       "album": {
+        "name": "IMPAGABLES",
+        "url": "https://open.spotify.com/album/6YagZEc96340A2SuBv98eB"
+      },
+      "artists": [
+        {
+          "name": "Natos y Waor",
+          "url": "https://open.spotify.com/artist/1QJbbsxg2wqidJj51d3otw"
+        },
+        {
+          "name": "Recycled J",
+          "url": "https://open.spotify.com/artist/4bWHA8fMNjzfGPQqnh5D6y"
+        },
+        {
+          "name": "Duki",
+          "url": "https://open.spotify.com/artist/1bAftSH8umNcGZ0uyV7LMg"
+        },
+        {
+          "name": "YSY A",
+          "url": "https://open.spotify.com/artist/2qWK8K2Jfh67UqtwY8tCW6"
+        },
+        {
+          "name": "Hijos de la Ruina",
+          "url": "https://open.spotify.com/artist/39pp1wX82VRlVVohxushdp"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179482,
+      "name": "IMPAGABLES",
+      "url": "https://open.spotify.com/track/0TistklhRsqwpRXaJ5wkT7"
+    },
+    {
+      "album": {
         "name": "AMERI",
         "url": "https://open.spotify.com/album/3rVk419T7ct4qoW52h2q2d"
       },
@@ -17948,7 +18000,7 @@
       ],
       "date_added": "2026-02-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 195146,
       "name": "KOKO",
       "url": "https://open.spotify.com/track/1tz7RZirwiuaJw2p0jbdHb"
@@ -21830,7 +21882,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 192321,
       "name": "L\u00e1grimas De Alegr\u00eda",
       "url": "https://open.spotify.com/track/3nhB5nz4O63ohFO000UAvm"
@@ -25674,7 +25726,7 @@
       ],
       "date_added": "2026-07-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 195109,
       "name": "NO ME GUILLO v2",
       "url": "https://open.spotify.com/track/0vHJupzsREkNskbkuSiwF1"
@@ -27158,6 +27210,28 @@
       "duration_ms": 202946,
       "name": "OTRO FILI",
       "url": "https://open.spotify.com/track/4iDhQFNWG6uHWi7LOKhmkP"
+    },
+    {
+      "album": {
+        "name": "PBR ELBAIFO",
+        "url": "https://open.spotify.com/album/3WX2Ae60cgRKsQGU0B4dST"
+      },
+      "artists": [
+        {
+          "name": "mvrk",
+          "url": "https://open.spotify.com/artist/6WCTfR8dIuTqWrFrzt2yl0"
+        },
+        {
+          "name": "Quevedo",
+          "url": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177483,
+      "name": "Otro Hotel",
+      "url": "https://open.spotify.com/track/6x5guVR2PVKqBtpeftrslI"
     },
     {
       "album": {
@@ -35353,6 +35427,24 @@
     },
     {
       "album": {
+        "name": "Supersubmarina",
+        "url": "https://open.spotify.com/album/7shejRmpFxIm4qk39kYDvU"
+      },
+      "artists": [
+        {
+          "name": "Vetusta Morla",
+          "url": "https://open.spotify.com/artist/6J6yx1t3nwIDyPXk5xa7O8"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236853,
+      "name": "Supersubmarina",
+      "url": "https://open.spotify.com/track/3j9uGSJpYyxlv7mhdLYgdZ"
+    },
+    {
+      "album": {
         "name": "POR SI MA\u00d1ANA NO ESTOY",
         "url": "https://open.spotify.com/album/6A7uWpBb4nHbiBHWRlZi5f"
       },
@@ -40636,6 +40728,28 @@
       "duration_ms": 213354,
       "name": "Yatekomo",
       "url": "https://open.spotify.com/track/7ILwxghUppFKHnAJ5ziB8X"
+    },
+    {
+      "album": {
+        "name": "PBR ELBAIFO",
+        "url": "https://open.spotify.com/album/3WX2Ae60cgRKsQGU0B4dST"
+      },
+      "artists": [
+        {
+          "name": "mvrk",
+          "url": "https://open.spotify.com/artist/6WCTfR8dIuTqWrFrzt2yl0"
+        },
+        {
+          "name": "Quevedo",
+          "url": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182339,
+      "name": "YES",
+      "url": "https://open.spotify.com/track/1W64BKmImb9ANaVl10mhcD"
     },
     {
       "album": {

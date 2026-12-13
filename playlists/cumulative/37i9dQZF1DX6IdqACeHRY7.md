@@ -4,7 +4,7 @@
 
 > Behagelig musik.
 
-492 songs - 1 day 4 hr 1 min
+493 songs - 1 day 4 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -386,6 +386,7 @@
 | [Svag](https://open.spotify.com/track/4SS4YfDAEQG0fZAe1xfgn3) | [Victor Leksell](https://open.spotify.com/artist/6RJXSfbIkEMoCJ8GAg2dVO) | [Fånga mig när jag faller](https://open.spotify.com/album/3dXd7zPtfgASvaxo0jIAtu) | 3:11 | 2020-10-06\* | 2024-04-19 |
 | [Svag](https://open.spotify.com/track/5SY5BWTxbDqFouuAdelFV9) | [Victor Leksell](https://open.spotify.com/artist/6RJXSfbIkEMoCJ8GAg2dVO) | [Svag](https://open.spotify.com/album/1ziSjnoTBS1nSkBouFNjGU) | 3:11 | 2020-11-07 | 2022-07-29 |
 | [Sweet Dreams](https://open.spotify.com/track/6hqx1Oj9DH1BgpI6qAq0Na) | [Sonny Tennet](https://open.spotify.com/artist/2hPtxFv2Ftb7xGRdU76bOd) | [Sweet Dreams](https://open.spotify.com/album/3dhpBPlbKR49YxwfmhyKGk) | 3:44 | 2020-10-06\* | 2022-07-29 |
+| [Søvnløs](https://open.spotify.com/track/5Yl5GYYL1r9BYQMJCR0rMN) | [Friða Saiya](https://open.spotify.com/artist/6IiXrasPoQjldn8FF3N7Mm) | [Søvnløs](https://open.spotify.com/album/7DmRBNaNbulvvaYJnKPoiN) | 2:29 | 2026-05-21 |  |
 | [Tabt Noget](https://open.spotify.com/track/4f7b2nMVkhM58F6nSnQTDZ) | [Bette](https://open.spotify.com/artist/4gepV1NXit1T15YxX0Bv27), [GUZO](https://open.spotify.com/artist/5kYNsgbRhmiRs9FZxwaFwV) | [EGO](https://open.spotify.com/album/4KZGnVN2Uner3QBMC0Tfoc) | 3:28 | 2025-10-07 |  |
 | [Take My Place](https://open.spotify.com/track/33PRIjrec1CC8MrsqVOiMH) | [RuthAnne](https://open.spotify.com/artist/31rVRoX5ZG9ZyRbHvlEwjA) | [Take My Place](https://open.spotify.com/album/7AyM2lFkSzOW8CmIODTm45) | 4:14 | 2021-01-21 | 2022-07-20 |
 | [Take You Home](https://open.spotify.com/track/6V7dNVUExZ1z1TCHYxLrHg) | [Jon](https://open.spotify.com/artist/1WD5Hdopwbbx8OdDR6jRZI) | [Take You Home](https://open.spotify.com/album/235t3rItvh7FSrtI2SuEUG) | 3:13 | 2020-10-20 | 2022-07-29 |
@@ -424,7 +425,7 @@
 | [Too Much To H8](https://open.spotify.com/track/3jsZnIOR0xnPg9XB8Ah7RQ) | [Paige](https://open.spotify.com/artist/2hscsIIlxYGIUYsfarFCG7) | [Too Much To H8](https://open.spotify.com/album/45dRzNGb0feUCNe9WYgQ6g) | 2:52 | 2020-10-06\* | 2025-01-10 |
 | [Tristan & Isolde](https://open.spotify.com/track/361guhUskLY7XA6X178aEk) | [Hans Philip](https://open.spotify.com/artist/6idjJt47PjFydVRrAlNw4C) | [Honey](https://open.spotify.com/album/3aPakmsCVj19Gz1zoLuYOf) | 4:50 | 2025-10-07 |  |
 | [TÆT PÅ \(feat\. Delara\)](https://open.spotify.com/track/7v30u3hUBxW0NhbYHazNDg) | [Tobias Rahim](https://open.spotify.com/artist/1w2fVGZN37TieWhlqS8UwB), [Delara](https://open.spotify.com/artist/2PVHjhJWIKgb2yfBTmQerg) | [TÆT PÅ \(feat\. Delara\)](https://open.spotify.com/album/2EJfw8c22rvYkdhdH9RIKx) | 2:17 | 2025-07-17 |  |
-| [ude af mine hænder](https://open.spotify.com/track/44YfYkyZ83Ct1P75g0W84w) | [andreas odbjerg](https://open.spotify.com/artist/6aHaYKL09sA8L260zXNlVR) | [un hommage](https://open.spotify.com/album/4Ydw6xK3N8zsLkmNC7Loxz) | 2:35 | 2026-05-21 |  |
+| [ude af mine hænder](https://open.spotify.com/track/44YfYkyZ83Ct1P75g0W84w) | [andreas odbjerg](https://open.spotify.com/artist/6aHaYKL09sA8L260zXNlVR) | [un hommage](https://open.spotify.com/album/4Ydw6xK3N8zsLkmNC7Loxz) | 2:35 | 2026-05-21 | 2026-12-13 |
 | [Uendelighed](https://open.spotify.com/track/21O5X4CcPTXfeD5CYZJJ7Q) | [Ella Augusta](https://open.spotify.com/artist/77Y8znH6FsXmoGzwxbFlOz) | [Uendelighed](https://open.spotify.com/album/3kBaB5xqZQj2Qtq3WG5HRX) | 2:53 | 2025-11-20 | 2026-08-30 |
 | [Unconditional](https://open.spotify.com/track/2Z7UF5qoyCU6Ksnf6aTMOs) | [Freya Ridings](https://open.spotify.com/artist/5pDjmC5mRl7vDJhsjVwNfk) | [Unconditional](https://open.spotify.com/album/40icOTpSW5lDFI2kyYHEkU) | 3:17 | 2020-10-06\* | 2025-06-10 |
 | [Uncover Me](https://open.spotify.com/track/3sxW9jb9OzTy8RIVv22f7b) | [Isac Elliot](https://open.spotify.com/artist/3aD9K1zaLQ3G7yp9XV5E4D) | [FAITH](https://open.spotify.com/album/3iFLeRwYYgD7wq6hDVlw0v) | 3:38 | 2021-01-16 | 2025-01-10 |

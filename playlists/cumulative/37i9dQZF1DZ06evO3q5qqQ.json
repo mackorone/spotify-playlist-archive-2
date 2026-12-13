@@ -572,7 +572,7 @@
       ],
       "date_added": "2026-10-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 185427,
       "name": "Deli",
       "url": "https://open.spotify.com/track/16WSMvxhuxH9mYA5E5YXl8"
@@ -3378,6 +3378,28 @@
       "duration_ms": 213853,
       "name": "Una Llamada Al Cielo",
       "url": "https://open.spotify.com/track/7q5rVPi26K2EfrY5GrYfqu"
+    },
+    {
+      "album": {
+        "name": "Nuestro Universo",
+        "url": "https://open.spotify.com/album/5j8pWLHyDqkKguEh6snZK7"
+      },
+      "artists": [
+        {
+          "name": "Grupo Arriesgado",
+          "url": "https://open.spotify.com/artist/5NUPPRjsbXHNyVDrUESYeh"
+        },
+        {
+          "name": "Bohemio",
+          "url": "https://open.spotify.com/artist/2mtVUHNMxLAnBFD6wVmdEH"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209509,
+      "name": "Universo",
+      "url": "https://open.spotify.com/track/5UZay7R72aeLLNHwhvt6fc"
     },
     {
       "album": {

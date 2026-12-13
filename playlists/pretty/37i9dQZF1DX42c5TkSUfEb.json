@@ -1,6 +1,6 @@
 {
   "description": "La playlist id\u00e9ale pour se d\u00e9tendre en musique.",
-  "num_followers": 1066552,
+  "num_followers": 1066444,
   "original_name": "Au calme",
   "owner": {
     "name": "Spotify",
@@ -655,22 +655,18 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
-        "name": "Forever",
-        "url": "https://open.spotify.com/album/2ZVj3bdUbAFlbcKMT8mdtD"
+        "name": "The Pirate's Gospel (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/1rxMCeSrBGC5qf9di9gOJ6"
       },
       "artists": [
         {
-          "name": "Montell Fish",
-          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
-        },
-        {
-          "name": "Vancouver Sleep Clinic",
-          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
+          "name": "Alela Diane",
+          "url": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
         }
       ],
-      "duration_ms": 191118,
-      "name": "Forever",
-      "url": "https://open.spotify.com/track/1DAJbUvtSmmLfAXzQvE9PT"
+      "duration_ms": 175453,
+      "name": "The Pirate's Gospel",
+      "url": "https://open.spotify.com/track/5azaaeLKtKevqs8u1XHRHI"
     },
     {
       "added_at": "2026-12-11 15:25:10",
@@ -695,34 +691,22 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
-        "name": "The Pirate's Gospel (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/1rxMCeSrBGC5qf9di9gOJ6"
+        "name": "Forever",
+        "url": "https://open.spotify.com/album/2ZVj3bdUbAFlbcKMT8mdtD"
       },
       "artists": [
         {
-          "name": "Alela Diane",
-          "url": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
-        }
-      ],
-      "duration_ms": 175453,
-      "name": "The Pirate's Gospel",
-      "url": "https://open.spotify.com/track/5azaaeLKtKevqs8u1XHRHI"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
-        "name": "We Were Only Young",
-        "url": "https://open.spotify.com/album/4r0s2Z9J1e6HoKad1ieniF"
-      },
-      "artists": [
+          "name": "Montell Fish",
+          "url": "https://open.spotify.com/artist/5nvWOyAkfNgVLKESq4fOj2"
+        },
         {
-          "name": "Kodaline",
-          "url": "https://open.spotify.com/artist/4BxCuXFJrSWGi1KHcVqaU4"
+          "name": "Vancouver Sleep Clinic",
+          "url": "https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB"
         }
       ],
-      "duration_ms": 135000,
-      "name": "All I\u2019ll Ever Need",
-      "url": "https://open.spotify.com/track/7bb3TCpMOV3HC4Mo5WGRQP"
+      "duration_ms": 191118,
+      "name": "Forever",
+      "url": "https://open.spotify.com/track/1DAJbUvtSmmLfAXzQvE9PT"
     },
     {
       "added_at": "2026-12-11 15:25:10",
@@ -739,6 +723,22 @@
       "duration_ms": 234644,
       "name": "The Meaning of Flowers",
       "url": "https://open.spotify.com/track/1xK0dhLmMpUlmLE2qRIPpM"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
+        "name": "We Were Only Young",
+        "url": "https://open.spotify.com/album/4r0s2Z9J1e6HoKad1ieniF"
+      },
+      "artists": [
+        {
+          "name": "Kodaline",
+          "url": "https://open.spotify.com/artist/4BxCuXFJrSWGi1KHcVqaU4"
+        }
+      ],
+      "duration_ms": 135000,
+      "name": "All I\u2019ll Ever Need",
+      "url": "https://open.spotify.com/track/7bb3TCpMOV3HC4Mo5WGRQP"
     },
     {
       "added_at": "2026-12-11 15:25:10",
@@ -859,6 +859,22 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
+        "name": "Someone You Loved",
+        "url": "https://open.spotify.com/album/3g1vkxTVCUf8z5Q4244qMy"
+      },
+      "artists": [
+        {
+          "name": "Angus & Julia Stone",
+          "url": "https://open.spotify.com/artist/4tvKz56Tr39bkhcQUTO0Xr"
+        }
+      ],
+      "duration_ms": 208807,
+      "name": "Someone You Loved",
+      "url": "https://open.spotify.com/track/54dBywcwcIO0NIoEwPArFf"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
         "name": "Old Friend",
         "url": "https://open.spotify.com/album/0CpNzhfwbhpNppmpHO8aRg"
       },
@@ -907,22 +923,6 @@
       "duration_ms": 371580,
       "name": "Sing",
       "url": "https://open.spotify.com/track/4dTf6qu0IVqLROkGCoM2yt"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
-        "name": "Someone You Loved",
-        "url": "https://open.spotify.com/album/3g1vkxTVCUf8z5Q4244qMy"
-      },
-      "artists": [
-        {
-          "name": "Angus & Julia Stone",
-          "url": "https://open.spotify.com/artist/4tvKz56Tr39bkhcQUTO0Xr"
-        }
-      ],
-      "duration_ms": 208807,
-      "name": "Someone You Loved",
-      "url": "https://open.spotify.com/track/54dBywcwcIO0NIoEwPArFf"
     },
     {
       "added_at": "2026-12-11 15:25:10",
@@ -991,6 +991,26 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
+        "name": "\u00c0 TOUS LES B\u00c2TARDS",
+        "url": "https://open.spotify.com/album/4RDBA4Eb8n6KDYzX3wBEeY"
+      },
+      "artists": [
+        {
+          "name": "Eddy de Pretto",
+          "url": "https://open.spotify.com/artist/7rFugkk9ZvVB1zXHg8h0rj"
+        },
+        {
+          "name": "Yseult",
+          "url": "https://open.spotify.com/artist/1QsdzIKkTT5gDFj8GB1cIX"
+        }
+      ],
+      "duration_ms": 194280,
+      "name": "Kiss",
+      "url": "https://open.spotify.com/track/3yds1YFMJkj93vdCJuxsJS"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
         "name": "the swirl ahead",
         "url": "https://open.spotify.com/album/4i2fObVc3bdNkfXSRye4DY"
       },
@@ -1031,26 +1051,6 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
-        "name": "\u00c0 TOUS LES B\u00c2TARDS",
-        "url": "https://open.spotify.com/album/4RDBA4Eb8n6KDYzX3wBEeY"
-      },
-      "artists": [
-        {
-          "name": "Eddy de Pretto",
-          "url": "https://open.spotify.com/artist/7rFugkk9ZvVB1zXHg8h0rj"
-        },
-        {
-          "name": "Yseult",
-          "url": "https://open.spotify.com/artist/1QsdzIKkTT5gDFj8GB1cIX"
-        }
-      ],
-      "duration_ms": 194280,
-      "name": "Kiss",
-      "url": "https://open.spotify.com/track/3yds1YFMJkj93vdCJuxsJS"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
         "name": "Welcome to the Mood (Special Edition)",
         "url": "https://open.spotify.com/album/3DBaYwShtoRDePdSskpsHf"
       },
@@ -1067,22 +1067,6 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
-        "name": "Bloom",
-        "url": "https://open.spotify.com/album/6Kejsyo228m21v7dXRzIUb"
-      },
-      "artists": [
-        {
-          "name": "Winona Oak",
-          "url": "https://open.spotify.com/artist/3XC57xz74X3xUi1hv4mge1"
-        }
-      ],
-      "duration_ms": 174088,
-      "name": "Anemone",
-      "url": "https://open.spotify.com/track/31V9azyPXN5ZObGGVXCHev"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
         "name": "paradox",
         "url": "https://open.spotify.com/album/3pexxVelQfabVmGJNTmq24"
       },
@@ -1095,6 +1079,22 @@
       "duration_ms": 309637,
       "name": "paradox",
       "url": "https://open.spotify.com/track/7caBLs17zpDr8qfRPoTPw3"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
+        "name": "Bloom",
+        "url": "https://open.spotify.com/album/6Kejsyo228m21v7dXRzIUb"
+      },
+      "artists": [
+        {
+          "name": "Winona Oak",
+          "url": "https://open.spotify.com/artist/3XC57xz74X3xUi1hv4mge1"
+        }
+      ],
+      "duration_ms": 174088,
+      "name": "Anemone",
+      "url": "https://open.spotify.com/track/31V9azyPXN5ZObGGVXCHev"
     },
     {
       "added_at": "2026-12-11 15:25:10",
@@ -1439,6 +1439,22 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
+        "name": "For Better and For Worse",
+        "url": "https://open.spotify.com/album/2xeCYK4beWrE6uPOLW9e3F"
+      },
+      "artists": [
+        {
+          "name": "Poppy Fus\u00e9e",
+          "url": "https://open.spotify.com/artist/5IFUbcd4w9UlVpsMNfY4FT"
+        }
+      ],
+      "duration_ms": 212221,
+      "name": "For Better and For Worse",
+      "url": "https://open.spotify.com/track/3ankwuUT4iWTFhGEyC0k9Y"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
         "name": "My Name",
         "url": "https://open.spotify.com/album/54vs8lh4CeYNFlU7pjdi7w"
       },
@@ -1459,22 +1475,6 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
-        "name": "For Better and For Worse",
-        "url": "https://open.spotify.com/album/2xeCYK4beWrE6uPOLW9e3F"
-      },
-      "artists": [
-        {
-          "name": "Poppy Fus\u00e9e",
-          "url": "https://open.spotify.com/artist/5IFUbcd4w9UlVpsMNfY4FT"
-        }
-      ],
-      "duration_ms": 212221,
-      "name": "For Better and For Worse",
-      "url": "https://open.spotify.com/track/3ankwuUT4iWTFhGEyC0k9Y"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
         "name": "Feel Myself / Wait For You",
         "url": "https://open.spotify.com/album/1MOECz6wUor32h4IdlQj3F"
       },
@@ -1491,22 +1491,6 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
-        "name": "St\u00f6rm",
-        "url": "https://open.spotify.com/album/0EYirK4HFyP6UCLzf9SlR8"
-      },
-      "artists": [
-        {
-          "name": "Black Lilys",
-          "url": "https://open.spotify.com/artist/6dtP2BDEXa3dHhYo8u22pH"
-        }
-      ],
-      "duration_ms": 264333,
-      "name": "St\u00f6rm",
-      "url": "https://open.spotify.com/track/2n5wsJzPnKaKi1YIsGRmbi"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
         "name": "Brown Eyes",
         "url": "https://open.spotify.com/album/42hKD3BSIxJEHJAsD6RwsE"
       },
@@ -1519,6 +1503,22 @@
       "duration_ms": 197136,
       "name": "Brown Eyes",
       "url": "https://open.spotify.com/track/0E3JebQh1CbRvY9zPc668m"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
+        "name": "St\u00f6rm",
+        "url": "https://open.spotify.com/album/0EYirK4HFyP6UCLzf9SlR8"
+      },
+      "artists": [
+        {
+          "name": "Black Lilys",
+          "url": "https://open.spotify.com/artist/6dtP2BDEXa3dHhYo8u22pH"
+        }
+      ],
+      "duration_ms": 264333,
+      "name": "St\u00f6rm",
+      "url": "https://open.spotify.com/track/2n5wsJzPnKaKi1YIsGRmbi"
     },
     {
       "added_at": "2026-12-11 15:25:10",
@@ -1619,6 +1619,22 @@
     {
       "added_at": "2026-12-11 15:25:10",
       "album": {
+        "name": "Noche Fr\u00eda",
+        "url": "https://open.spotify.com/album/58KtAK0QW6ogrurdVopIiS"
+      },
+      "artists": [
+        {
+          "name": "LUSILLON",
+          "url": "https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up"
+        }
+      ],
+      "duration_ms": 224660,
+      "name": "Noche Fr\u00eda",
+      "url": "https://open.spotify.com/track/3T1IEncVTw6D91tGCkoCJj"
+    },
+    {
+      "added_at": "2026-12-11 15:25:10",
+      "album": {
         "name": "only human",
         "url": "https://open.spotify.com/album/5qCvxLDPjQ7IPZz9IIhZgm"
       },
@@ -1663,22 +1679,6 @@
       "duration_ms": 193177,
       "name": "tired",
       "url": "https://open.spotify.com/track/6Su2NSVqxgb8MPn9nj7YBg"
-    },
-    {
-      "added_at": "2026-12-11 15:25:10",
-      "album": {
-        "name": "Opening Night",
-        "url": "https://open.spotify.com/album/0ukMJVPrCtdr6p3rctbSbr"
-      },
-      "artists": [
-        {
-          "name": "Ocie Elliott",
-          "url": "https://open.spotify.com/artist/5jbk18C7YXRcEZxUWPJCyT"
-        }
-      ],
-      "duration_ms": 211027,
-      "name": "Opening Night",
-      "url": "https://open.spotify.com/track/2p0d5L13tdRztbOySvqlY2"
     }
   ],
   "unique_name": "Au calme",

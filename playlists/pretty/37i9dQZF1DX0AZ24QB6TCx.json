@@ -1,6 +1,6 @@
 {
   "description": "Relax with deep house and electronica.",
-  "num_followers": 404076,
+  "num_followers": 404092,
   "original_name": "Afterhours",
   "owner": {
     "name": "Spotify",
@@ -991,6 +991,22 @@
     {
       "added_at": "2026-08-14 04:00:25",
       "album": {
+        "name": "Solar Detroit",
+        "url": "https://open.spotify.com/album/7AUcWvslF2oopky9aXUXWk"
+      },
+      "artists": [
+        {
+          "name": "MEUTE",
+          "url": "https://open.spotify.com/artist/1z5xbcOeFRQXBVDpvRPh8H"
+        }
+      ],
+      "duration_ms": 486137,
+      "name": "Solar Detroit",
+      "url": "https://open.spotify.com/track/0HU2SnFrXnHIb72dR0P26n"
+    },
+    {
+      "added_at": "2026-08-14 04:00:25",
+      "album": {
         "name": "Let You In (feat. East Forest)",
         "url": "https://open.spotify.com/album/5HxnTLT7UjQ2DQxtaYqG1T"
       },
@@ -1007,22 +1023,6 @@
       "duration_ms": 356373,
       "name": "Let You In (feat. East Forest)",
       "url": "https://open.spotify.com/track/2weK6bsvMtRaYWydEnMhfw"
-    },
-    {
-      "added_at": "2026-08-14 04:00:25",
-      "album": {
-        "name": "Solar Detroit",
-        "url": "https://open.spotify.com/album/7AUcWvslF2oopky9aXUXWk"
-      },
-      "artists": [
-        {
-          "name": "MEUTE",
-          "url": "https://open.spotify.com/artist/1z5xbcOeFRQXBVDpvRPh8H"
-        }
-      ],
-      "duration_ms": 486137,
-      "name": "Solar Detroit",
-      "url": "https://open.spotify.com/track/0HU2SnFrXnHIb72dR0P26n"
     },
     {
       "added_at": "2026-08-14 04:00:25",

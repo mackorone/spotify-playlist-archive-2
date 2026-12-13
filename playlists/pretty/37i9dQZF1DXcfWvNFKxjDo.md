@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: KOBOSIL
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,532 likes - 69 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,530 likes - 69 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 2 | [This One Is For All The Ravers](https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d) | [KI/KI](https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS) | [This One Is For All The Ravers](https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR) | 3:11 |
 | 3 | [Know U Don't](https://open.spotify.com/track/7eYv04falch1B5YXYpMBQV) | [Diplo](https://open.spotify.com/artist/5fMUXHkw8R8eOP2RNVYEZX), [Wiz Khalifa](https://open.spotify.com/artist/137W8MRPWKqSmrBGDBFSop) | [Know U Don't](https://open.spotify.com/album/4qe0ToCw8ADudZsi9Q1cjx) | 2:08 |
 | 4 | [Fall in Love with Your Friends](https://open.spotify.com/track/4CjGvuW4hCqjqWQ9rIGpjH) | [Neptunica](https://open.spotify.com/artist/5dGsIOepO9ufQlXjW8KrPL) | [Fall in Love with Your Friends](https://open.spotify.com/album/1CcyldqXq460xTgexb2yD1) | 2:00 |
-| 5 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [SOLIN](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
+| 5 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [solin](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
 | 6 | [Faded](https://open.spotify.com/track/6Ne1vCVbZO0DhlJXurDTic) | [HUGEL](https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By), [A Boogie Wit da Hoodie](https://open.spotify.com/artist/31W5EY0aAly4Qieq6OFu6I), [Gatano](https://open.spotify.com/artist/41EQZ8KPd5Wb9eSOavfLRd) | [Faded](https://open.spotify.com/album/7dvZCUVYcumzU7O6wcQenC) | 2:25 |
 | 7 | [Time](https://open.spotify.com/track/1TPG2vR2CTGkjWdrTXqtcH) | [Alok](https://open.spotify.com/artist/0NGAZxHanS9e0iNHpR8f2W), [Massano](https://open.spotify.com/artist/6htWLP8aiuf19FYMA4VQAZ) | [Time](https://open.spotify.com/album/5X6sK3j2umqA5IqHVPGyhy) | 2:52 |
 | 8 | [Summer Is A State of Mind](https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [DIRTY BLONDE: CHEMICAL CUT](https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90) | 3:17 |

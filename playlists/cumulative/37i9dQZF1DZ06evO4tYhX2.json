@@ -1540,7 +1540,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 619080,
       "name": "J\u00fabilo",
       "url": "https://open.spotify.com/track/5eZortJtbS8MD0jTCsW7Vz"
@@ -2136,6 +2136,40 @@
       "duration_ms": 613666,
       "name": "Mover Tu Coraz\u00f3n",
       "url": "https://open.spotify.com/track/1npfE6XYVD9lQKHobWkLrR"
+    },
+    {
+      "album": {
+        "name": "Dios En Casa",
+        "url": "https://open.spotify.com/album/1HnswhzW9Rj1CsFLcyS6TD"
+      },
+      "artists": [
+        {
+          "name": "Miel San Marcos",
+          "url": "https://open.spotify.com/artist/7zpvy5B9gb5KprNUzNCOEE"
+        },
+        {
+          "name": "UPPERROOM",
+          "url": "https://open.spotify.com/artist/107CG0UhUl9GJnPwF83N63"
+        },
+        {
+          "name": "Nick Gaggero",
+          "url": "https://open.spotify.com/artist/1xsQ2zLHCOGgc5bWaYTk0S"
+        },
+        {
+          "name": "Josh Morales",
+          "url": "https://open.spotify.com/artist/4BzluhaYmHa9iCkX7pehgS"
+        },
+        {
+          "name": "Luis Morales Jr.",
+          "url": "https://open.spotify.com/artist/2u08hrNlco1QqvcgRCdnKh"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 613666,
+      "name": "Mover Tu Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/6f02fozMdhIbRb0IbMCoPo"
     },
     {
       "album": {

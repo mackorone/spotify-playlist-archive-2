@@ -1,6 +1,6 @@
 {
   "description": "Soaring soundscapes from the most epic Post-Rock artists.",
-  "num_followers": 130179,
+  "num_followers": 130205,
   "original_name": "Ambient Post-Rock",
   "owner": {
     "name": "Spotify",
@@ -171,22 +171,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
-        "url": "https://open.spotify.com/album/21VrxPnP7nLv1HBkADECZH"
-      },
-      "artists": [
-        {
-          "name": "Hammock",
-          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
-        }
-      ],
-      "duration_ms": 246360,
-      "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
-      "url": "https://open.spotify.com/track/2oiRwJLnviQy6syhxbLc8V"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "As Far As I Can",
         "url": "https://open.spotify.com/album/37jHTi2jF8UhyBp0QGO4Pg"
       },
@@ -203,6 +187,22 @@
       "duration_ms": 251538,
       "name": "As Far As I Can",
       "url": "https://open.spotify.com/track/64AjWmxkyMWRoBwKtvjQRr"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
+        "url": "https://open.spotify.com/album/21VrxPnP7nLv1HBkADECZH"
+      },
+      "artists": [
+        {
+          "name": "Hammock",
+          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
+        }
+      ],
+      "duration_ms": 246360,
+      "name": "My Face is on Sideways\u2026 But I'll Be Going to Heaven Soon",
+      "url": "https://open.spotify.com/track/2oiRwJLnviQy6syhxbLc8V"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -255,22 +255,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "A Moonrise Was the Second Coming",
-        "url": "https://open.spotify.com/album/5k0Xl7zwM8V6jVJqCJOzbi"
-      },
-      "artists": [
-        {
-          "name": "Hammock",
-          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
-        }
-      ],
-      "duration_ms": 296466,
-      "name": "A Moonrise Was the Second Coming",
-      "url": "https://open.spotify.com/track/7JmqKUTrUIoHz2uzgsEUlk"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Bloom",
         "url": "https://open.spotify.com/album/4N11Xw4rtuswjOeZjqKgay"
       },
@@ -283,6 +267,22 @@
       "duration_ms": 176373,
       "name": "Glaciers",
       "url": "https://open.spotify.com/track/2No1A7ZuMaBGxz45jmA9Gw"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "A Moonrise Was the Second Coming",
+        "url": "https://open.spotify.com/album/5k0Xl7zwM8V6jVJqCJOzbi"
+      },
+      "artists": [
+        {
+          "name": "Hammock",
+          "url": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1"
+        }
+      ],
+      "duration_ms": 296466,
+      "name": "A Moonrise Was the Second Coming",
+      "url": "https://open.spotify.com/track/7JmqKUTrUIoHz2uzgsEUlk"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -543,22 +543,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Reanimation",
-        "url": "https://open.spotify.com/album/6L0fhAi5G9zXbmFelO96Zy"
-      },
-      "artists": [
-        {
-          "name": "Lights & Motion",
-          "url": "https://open.spotify.com/artist/3ff1CmU6qfTqRAmdrq8EEG"
-        }
-      ],
-      "duration_ms": 132472,
-      "name": "Requiem",
-      "url": "https://open.spotify.com/track/6M8tLLip6IdSyr8unJMFxP"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "I Can't Lock In",
         "url": "https://open.spotify.com/album/28FfMdBj1y33x3AC78RY5Y"
       },
@@ -575,18 +559,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Sacrifice & Isolation",
-        "url": "https://open.spotify.com/album/42WlUy8Gv94fgPhtlnSPka"
+        "name": "Reanimation",
+        "url": "https://open.spotify.com/album/6L0fhAi5G9zXbmFelO96Zy"
       },
       "artists": [
         {
-          "name": "Collapse Under The Empire",
-          "url": "https://open.spotify.com/artist/34OB6veglJfOx8CzSsu0XY"
+          "name": "Lights & Motion",
+          "url": "https://open.spotify.com/artist/3ff1CmU6qfTqRAmdrq8EEG"
         }
       ],
-      "duration_ms": 311555,
-      "name": "What the Heart Craves For",
-      "url": "https://open.spotify.com/track/0HRANjLImYOvlfNF9wG2cy"
+      "duration_ms": 132472,
+      "name": "Requiem",
+      "url": "https://open.spotify.com/track/6M8tLLip6IdSyr8unJMFxP"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -603,6 +587,22 @@
       "duration_ms": 101337,
       "name": "Path to Springs",
       "url": "https://open.spotify.com/track/0vkhr3CIesnwAsZcNDG60b"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Sacrifice & Isolation",
+        "url": "https://open.spotify.com/album/42WlUy8Gv94fgPhtlnSPka"
+      },
+      "artists": [
+        {
+          "name": "Collapse Under The Empire",
+          "url": "https://open.spotify.com/artist/34OB6veglJfOx8CzSsu0XY"
+        }
+      ],
+      "duration_ms": 311555,
+      "name": "What the Heart Craves For",
+      "url": "https://open.spotify.com/track/0HRANjLImYOvlfNF9wG2cy"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -699,22 +699,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "There's Always Hope",
-        "url": "https://open.spotify.com/album/2XECmjisobCpqqHubopCgY"
-      },
-      "artists": [
-        {
-          "name": "Kayla Beggs",
-          "url": "https://open.spotify.com/artist/63GU3xi3jkZWdlQLcEqk2w"
-        }
-      ],
-      "duration_ms": 127706,
-      "name": "There's Always Hope",
-      "url": "https://open.spotify.com/track/4t4XgR8Z508DkG8OAfenA5"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Drifting",
         "url": "https://open.spotify.com/album/1bGo7G5JOcy9jE8S4uNo0H"
       },
@@ -731,6 +715,22 @@
       "duration_ms": 173705,
       "name": "Drifting",
       "url": "https://open.spotify.com/track/2ttXU3cfx8unAngSRQ60CK"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "There's Always Hope",
+        "url": "https://open.spotify.com/album/2XECmjisobCpqqHubopCgY"
+      },
+      "artists": [
+        {
+          "name": "Kayla Beggs",
+          "url": "https://open.spotify.com/artist/63GU3xi3jkZWdlQLcEqk2w"
+        }
+      ],
+      "duration_ms": 127706,
+      "name": "There's Always Hope",
+      "url": "https://open.spotify.com/track/4t4XgR8Z508DkG8OAfenA5"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1035,22 +1035,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Dreamer",
-        "url": "https://open.spotify.com/album/1faB36WLHliVa6xqjzTtcu"
-      },
-      "artists": [
-        {
-          "name": "Pray for Sound",
-          "url": "https://open.spotify.com/artist/3pmb6EnakP15oTPwkUndJx"
-        }
-      ],
-      "duration_ms": 332293,
-      "name": "Sleeper",
-      "url": "https://open.spotify.com/track/6BaIyArPOHgL2tvLFJ2mws"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Dragoon",
         "url": "https://open.spotify.com/album/4zZR5AnYdvyChSGy0aEGEp"
       },
@@ -1067,18 +1051,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Blowback",
-        "url": "https://open.spotify.com/album/7qalD6mlYYh5lFxaEQ5qS5"
+        "name": "Dreamer",
+        "url": "https://open.spotify.com/album/1faB36WLHliVa6xqjzTtcu"
       },
       "artists": [
         {
-          "name": "Marconi Union",
-          "url": "https://open.spotify.com/artist/3nZ3ed6p4CKc1McTLypr6H"
+          "name": "Pray for Sound",
+          "url": "https://open.spotify.com/artist/3pmb6EnakP15oTPwkUndJx"
         }
       ],
-      "duration_ms": 309200,
-      "name": "Blowback - Edit",
-      "url": "https://open.spotify.com/track/4sARF0lHRj1dnK7twhxSJy"
+      "duration_ms": 332293,
+      "name": "Sleeper",
+      "url": "https://open.spotify.com/track/6BaIyArPOHgL2tvLFJ2mws"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1099,6 +1083,22 @@
       "duration_ms": 141428,
       "name": "Sakura In Blossom",
       "url": "https://open.spotify.com/track/3APiPBmfAeo2sUwaBOwUKH"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Blowback",
+        "url": "https://open.spotify.com/album/7qalD6mlYYh5lFxaEQ5qS5"
+      },
+      "artists": [
+        {
+          "name": "Marconi Union",
+          "url": "https://open.spotify.com/artist/3nZ3ed6p4CKc1McTLypr6H"
+        }
+      ],
+      "duration_ms": 309200,
+      "name": "Blowback - Edit",
+      "url": "https://open.spotify.com/track/4sARF0lHRj1dnK7twhxSJy"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1151,22 +1151,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "kissing maggots",
-        "url": "https://open.spotify.com/album/1Nc0BTwUDnr8OfzRTxkdYe"
-      },
-      "artists": [
-        {
-          "name": "mieke?",
-          "url": "https://open.spotify.com/artist/4fkw2l0onbOteLSmeSTcW4"
-        }
-      ],
-      "duration_ms": 230157,
-      "name": "kissing maggots",
-      "url": "https://open.spotify.com/track/7Lsj6QFCZsqoiutAoSxP8H"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "VIII",
         "url": "https://open.spotify.com/album/4GZGWKhIii0zxZZWOnBQB5"
       },
@@ -1179,6 +1163,22 @@
       "duration_ms": 123000,
       "name": "VIII",
       "url": "https://open.spotify.com/track/5iucxdKLbKZG3Q5KbjQpBK"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "kissing maggots",
+        "url": "https://open.spotify.com/album/1Nc0BTwUDnr8OfzRTxkdYe"
+      },
+      "artists": [
+        {
+          "name": "mieke?",
+          "url": "https://open.spotify.com/artist/4fkw2l0onbOteLSmeSTcW4"
+        }
+      ],
+      "duration_ms": 230157,
+      "name": "kissing maggots",
+      "url": "https://open.spotify.com/track/7Lsj6QFCZsqoiutAoSxP8H"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1315,6 +1315,22 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
+        "name": "Water Temple",
+        "url": "https://open.spotify.com/album/2tDEN7aZafEFVRcoNiBdtp"
+      },
+      "artists": [
+        {
+          "name": "Lords of Lounge",
+          "url": "https://open.spotify.com/artist/1rr5AQb3MwrAJB4mrw2K88"
+        }
+      ],
+      "duration_ms": 258510,
+      "name": "Water Temple",
+      "url": "https://open.spotify.com/track/1lyprGNpWaB0Ay8DZxNBoW"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
         "name": "Momentary Ghosts",
         "url": "https://open.spotify.com/album/7sAHthUnnbu2lpLkzDdqiI"
       },
@@ -1331,22 +1347,6 @@
       "duration_ms": 283200,
       "name": "A Letter from the Past",
       "url": "https://open.spotify.com/track/2Da5dLkBzADcZ0qcTOuiYk"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
-        "name": "Water Temple",
-        "url": "https://open.spotify.com/album/2tDEN7aZafEFVRcoNiBdtp"
-      },
-      "artists": [
-        {
-          "name": "Lords of Lounge",
-          "url": "https://open.spotify.com/artist/1rr5AQb3MwrAJB4mrw2K88"
-        }
-      ],
-      "duration_ms": 258510,
-      "name": "Water Temple",
-      "url": "https://open.spotify.com/track/1lyprGNpWaB0Ay8DZxNBoW"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1455,18 +1455,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Pajama Avenue",
-        "url": "https://open.spotify.com/album/3qAEUZXgpWwJSt9YxyAB7E"
+        "name": "Cura",
+        "url": "https://open.spotify.com/album/2Eln7i165wjr38KNPIrzSU"
       },
       "artists": [
         {
-          "name": "Zelienople",
-          "url": "https://open.spotify.com/artist/7JoqPuWVcwttLMTT0jgSgY"
+          "name": "Call the Ocean",
+          "url": "https://open.spotify.com/artist/4EKrAbJrw0NND9p13uhYAr"
         }
       ],
-      "duration_ms": 232026,
-      "name": "Back To Dangerous",
-      "url": "https://open.spotify.com/track/60E5CKMclWgAFxcqKVz0rg"
+      "duration_ms": 439449,
+      "name": "Cura",
+      "url": "https://open.spotify.com/track/2jxIRC8w0dO8jfEVMs37On"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1487,18 +1487,18 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Cura",
-        "url": "https://open.spotify.com/album/2Eln7i165wjr38KNPIrzSU"
+        "name": "Pajama Avenue",
+        "url": "https://open.spotify.com/album/3qAEUZXgpWwJSt9YxyAB7E"
       },
       "artists": [
         {
-          "name": "Call the Ocean",
-          "url": "https://open.spotify.com/artist/4EKrAbJrw0NND9p13uhYAr"
+          "name": "Zelienople",
+          "url": "https://open.spotify.com/artist/7JoqPuWVcwttLMTT0jgSgY"
         }
       ],
-      "duration_ms": 439449,
-      "name": "Cura",
-      "url": "https://open.spotify.com/track/2jxIRC8w0dO8jfEVMs37On"
+      "duration_ms": 232026,
+      "name": "Back To Dangerous",
+      "url": "https://open.spotify.com/track/60E5CKMclWgAFxcqKVz0rg"
     },
     {
       "added_at": "2026-12-10 22:38:22",
@@ -1603,22 +1603,6 @@
     {
       "added_at": "2026-12-10 22:38:22",
       "album": {
-        "name": "Home",
-        "url": "https://open.spotify.com/album/0qYTcGFEUHoPldbtmQS7Ig"
-      },
-      "artists": [
-        {
-          "name": "From Overseas",
-          "url": "https://open.spotify.com/artist/31PP2XORcCMGHAa8vzJEUV"
-        }
-      ],
-      "duration_ms": 230000,
-      "name": "Astronomer",
-      "url": "https://open.spotify.com/track/19XzE3XTdm2wwA6Y5OnK5L"
-    },
-    {
-      "added_at": "2026-12-10 22:38:22",
-      "album": {
         "name": "Barren",
         "url": "https://open.spotify.com/album/1wLiK2y7Ahf0p4gzmY5oZN"
       },
@@ -1631,6 +1615,22 @@
       "duration_ms": 616188,
       "name": "Barren",
       "url": "https://open.spotify.com/track/7kzMC5fRkZQjjF5jeW02HE"
+    },
+    {
+      "added_at": "2026-12-10 22:38:22",
+      "album": {
+        "name": "Home",
+        "url": "https://open.spotify.com/album/0qYTcGFEUHoPldbtmQS7Ig"
+      },
+      "artists": [
+        {
+          "name": "From Overseas",
+          "url": "https://open.spotify.com/artist/31PP2XORcCMGHAa8vzJEUV"
+        }
+      ],
+      "duration_ms": 230000,
+      "name": "Astronomer",
+      "url": "https://open.spotify.com/track/19XzE3XTdm2wwA6Y5OnK5L"
     },
     {
       "added_at": "2026-12-10 22:38:22",

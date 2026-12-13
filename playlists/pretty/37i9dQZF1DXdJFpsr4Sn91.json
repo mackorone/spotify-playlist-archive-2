@@ -1,6 +1,6 @@
 {
   "description": "Nousussa olevat hitit. \ud83c\udf2a\ufe0f ",
-  "num_followers": 59069,
+  "num_followers": 59061,
   "original_name": "Nousussa",
   "owner": {
     "name": "Spotify",
@@ -435,38 +435,6 @@
     {
       "added_at": "2026-12-10 22:00:24",
       "album": {
-        "name": "Ne varotti sust",
-        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
-      },
-      "artists": [
-        {
-          "name": "jambo",
-          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
-        }
-      ],
-      "duration_ms": 177194,
-      "name": "Ne varotti sust",
-      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
-        "name": "kev\u00e4t tulee kun s\u00e4 palaat",
-        "url": "https://open.spotify.com/album/248ZLnQmHtO0hIGS65UH5t"
-      },
-      "artists": [
-        {
-          "name": "louna0nline",
-          "url": "https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy"
-        }
-      ],
-      "duration_ms": 195744,
-      "name": "kev\u00e4t tulee kun s\u00e4 palaat",
-      "url": "https://open.spotify.com/track/66TVSQDoXHHW1P68EwTWcn"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
         "name": "Is It Time?",
         "url": "https://open.spotify.com/album/7tQZYNAQfx2FE1vuVtsymB"
       },
@@ -487,6 +455,22 @@
     {
       "added_at": "2026-12-10 22:00:24",
       "album": {
+        "name": "kev\u00e4t tulee kun s\u00e4 palaat",
+        "url": "https://open.spotify.com/album/248ZLnQmHtO0hIGS65UH5t"
+      },
+      "artists": [
+        {
+          "name": "louna0nline",
+          "url": "https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy"
+        }
+      ],
+      "duration_ms": 195744,
+      "name": "kev\u00e4t tulee kun s\u00e4 palaat",
+      "url": "https://open.spotify.com/track/66TVSQDoXHHW1P68EwTWcn"
+    },
+    {
+      "added_at": "2026-12-10 22:00:24",
+      "album": {
         "name": "Helahoito",
         "url": "https://open.spotify.com/album/34zM5zslQ2AsWwAhP9rhqV"
       },
@@ -499,6 +483,22 @@
       "duration_ms": 191097,
       "name": "Helahoito",
       "url": "https://open.spotify.com/track/6uSuEu5nMDNlEZuZOcGxCQ"
+    },
+    {
+      "added_at": "2026-12-10 22:00:24",
+      "album": {
+        "name": "Ne varotti sust",
+        "url": "https://open.spotify.com/album/00TGvsQ0bSLkwPmS1H9swK"
+      },
+      "artists": [
+        {
+          "name": "jambo",
+          "url": "https://open.spotify.com/artist/1fy2OEMI7TX9ayBKxErHK0"
+        }
+      ],
+      "duration_ms": 177194,
+      "name": "Ne varotti sust",
+      "url": "https://open.spotify.com/track/0Rsg1WnJl00aU9AcgvmnxF"
     },
     {
       "added_at": "2026-12-10 22:00:24",
@@ -767,26 +767,6 @@
     {
       "added_at": "2026-12-10 22:00:24",
       "album": {
-        "name": "HULIGAANI (feat. Trebla)",
-        "url": "https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z"
-      },
-      "artists": [
-        {
-          "name": "Diogi",
-          "url": "https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM"
-        },
-        {
-          "name": "Trebla",
-          "url": "https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE"
-        }
-      ],
-      "duration_ms": 182128,
-      "name": "HULIGAANI (feat. Trebla)",
-      "url": "https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN"
-    },
-    {
-      "added_at": "2026-12-10 22:00:24",
-      "album": {
         "name": "Dancing Alone",
         "url": "https://open.spotify.com/album/4iTpD1smBxizFvBs13HTzI"
       },
@@ -815,6 +795,26 @@
       "duration_ms": 156000,
       "name": "M\u00e4 en oo sun \u00e4iti",
       "url": "https://open.spotify.com/track/6HARhsjs6YGymmboAl9q6C"
+    },
+    {
+      "added_at": "2026-12-10 22:00:24",
+      "album": {
+        "name": "HULIGAANI (feat. Trebla)",
+        "url": "https://open.spotify.com/album/6RhZBIyjMVOKzBpdHHId1Z"
+      },
+      "artists": [
+        {
+          "name": "Diogi",
+          "url": "https://open.spotify.com/artist/7irUub9i4hf8MO0hwUaxUM"
+        },
+        {
+          "name": "Trebla",
+          "url": "https://open.spotify.com/artist/7ywfrzA0DtUdgXJLrjeVBE"
+        }
+      ],
+      "duration_ms": 182128,
+      "name": "HULIGAANI (feat. Trebla)",
+      "url": "https://open.spotify.com/track/5rofcEhyrWzr3TOAjMLhGN"
     },
     {
       "added_at": "2026-12-10 22:00:24",

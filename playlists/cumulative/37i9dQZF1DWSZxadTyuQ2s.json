@@ -1184,7 +1184,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 124529,
       "name": "Cold Outside",
       "url": "https://open.spotify.com/track/0oaoZj5aBSIH6pUiUkZ17P"
@@ -1276,6 +1276,28 @@
       "duration_ms": 172877,
       "name": "Company",
       "url": "https://open.spotify.com/track/1VixD42StOF93a1naJMGnb"
+    },
+    {
+      "album": {
+        "name": "Cule Viaje (Remix)",
+        "url": "https://open.spotify.com/album/4mr3tAZKhTzs9mHkt8QXO6"
+      },
+      "artists": [
+        {
+          "name": "Till High",
+          "url": "https://open.spotify.com/artist/1nRwDiTn0eJVP7GYxPD2ie"
+        },
+        {
+          "name": "EMO Grae",
+          "url": "https://open.spotify.com/artist/706g3hauVcGV8Ops9uNzMv"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194857,
+      "name": "Cule Viaje (Remix)",
+      "url": "https://open.spotify.com/track/1AIrJ7FwjeWivsHfiRgz9S"
     },
     {
       "album": {

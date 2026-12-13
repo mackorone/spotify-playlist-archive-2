@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 441638,
+  "num_followers": 441643,
   "original_name": "This Is Migos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAADezZcS23SP9rLnoKNXQFzF",
+  "snapshot_id": "axs9AAAAAAALVteABV5EiFGRDD0+8Y86",
   "tracks": [
     {
       "added_at": null,
@@ -859,22 +859,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rich Ni**a Timeline",
-        "url": "https://open.spotify.com/album/0lfwxoyCgsqxo6GGBRQc6j"
-      },
-      "artists": [
-        {
-          "name": "Migos",
-          "url": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
-        }
-      ],
-      "duration_ms": 300745,
-      "name": "Wishy Washy",
-      "url": "https://open.spotify.com/track/0tHd0b58buhoCxvyILbiUY"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Give No Fxk",
         "url": "https://open.spotify.com/album/5PGZpfzDkbbTvhDAuZlSQo"
       },
@@ -899,8 +883,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "No Label II",
-        "url": "https://open.spotify.com/album/1NIzKm1DqvComMoEF1FZPQ"
+        "name": "Rich Ni**a Timeline",
+        "url": "https://open.spotify.com/album/0lfwxoyCgsqxo6GGBRQc6j"
       },
       "artists": [
         {
@@ -908,9 +892,25 @@
           "url": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
         }
       ],
-      "duration_ms": 198077,
-      "name": "First 48",
-      "url": "https://open.spotify.com/track/2qSZwaENTR05AE259NUxlK"
+      "duration_ms": 300745,
+      "name": "Wishy Washy",
+      "url": "https://open.spotify.com/track/0tHd0b58buhoCxvyILbiUY"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Young Rich N*ggas",
+        "url": "https://open.spotify.com/album/4YmTZjHk8SmTFTiVMXBN1A"
+      },
+      "artists": [
+        {
+          "name": "Migos",
+          "url": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
+        }
+      ],
+      "duration_ms": 195474,
+      "name": "Versace",
+      "url": "https://open.spotify.com/track/6xhblLundMJAiG9jF7nlxs"
     },
     {
       "added_at": null,
@@ -935,8 +935,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Young Rich N*ggas",
-        "url": "https://open.spotify.com/album/4YmTZjHk8SmTFTiVMXBN1A"
+        "name": "No Label II",
+        "url": "https://open.spotify.com/album/1NIzKm1DqvComMoEF1FZPQ"
       },
       "artists": [
         {
@@ -944,9 +944,9 @@
           "url": "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
         }
       ],
-      "duration_ms": 195474,
-      "name": "Versace",
-      "url": "https://open.spotify.com/track/6xhblLundMJAiG9jF7nlxs"
+      "duration_ms": 198077,
+      "name": "First 48",
+      "url": "https://open.spotify.com/track/2qSZwaENTR05AE259NUxlK"
     },
     {
       "added_at": null,

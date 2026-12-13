@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 264131,
+  "num_followers": 264134,
   "original_name": "This Is H.E.R.",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAAA+dbQ04OpAj0Ovaiolv1n/",
+  "snapshot_id": "axs9AAAAAACsWpDDmDlGZSeTpgTh4OpU",
   "tracks": [
     {
       "added_at": null,
@@ -611,26 +611,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Forgotten Island (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/35c85zu97RJsuQm9iefPoG"
-      },
-      "artists": [
-        {
-          "name": "H.E.R.",
-          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
-        },
-        {
-          "name": "Liza Soberano",
-          "url": "https://open.spotify.com/artist/0QlglE94M2mY5Z38nD8meG"
-        }
-      ],
-      "duration_ms": 213400,
-      "name": "BRB",
-      "url": "https://open.spotify.com/track/42nwO20vTimvQgJszbsc5P"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "From a Birds Eye View",
         "url": "https://open.spotify.com/album/3N3alcn9EvmanafUt70Vxh"
       },
@@ -651,6 +631,26 @@
       "duration_ms": 212076,
       "name": "Chronicles (feat. H.E.R. & Lil Durk)",
       "url": "https://open.spotify.com/track/6oOJL3xj8zRz6URS0SwlXC"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Forgotten Island (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/35c85zu97RJsuQm9iefPoG"
+      },
+      "artists": [
+        {
+          "name": "H.E.R.",
+          "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
+        },
+        {
+          "name": "Liza Soberano",
+          "url": "https://open.spotify.com/artist/0QlglE94M2mY5Z38nD8meG"
+        }
+      ],
+      "duration_ms": 213400,
+      "name": "BRB",
+      "url": "https://open.spotify.com/track/42nwO20vTimvQgJszbsc5P"
     },
     {
       "added_at": null,
@@ -700,9 +700,9 @@
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 221974,
-      "name": "Carried Away",
-      "url": "https://open.spotify.com/track/7dA5TuziQNiseDqFTyVWzi"
+      "duration_ms": 172974,
+      "name": "Going (Full)",
+      "url": "https://open.spotify.com/track/0dxG43dwlFFILCBorf51Hh"
     },
     {
       "added_at": null,
@@ -780,9 +780,9 @@
           "url": "https://open.spotify.com/artist/3Y7RZ31TRPVadSFVy1o8os"
         }
       ],
-      "duration_ms": 172974,
-      "name": "Going (Full)",
-      "url": "https://open.spotify.com/track/0dxG43dwlFFILCBorf51Hh"
+      "duration_ms": 221974,
+      "name": "Carried Away",
+      "url": "https://open.spotify.com/track/7dA5TuziQNiseDqFTyVWzi"
     },
     {
       "added_at": null,

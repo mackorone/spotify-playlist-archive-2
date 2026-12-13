@@ -34,10 +34,10 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFFbrncJovdmn.md) - [plain]
 | 24 | [Berlin](https://open.spotify.com/track/68V7rBWfj2iID6Z1FjMIhG) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 3:07 |
 | 25 | [Closer](https://open.spotify.com/track/6LHc0V2Gb698GIPYy5qR3h) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 2:44 |
 | 26 | [Kate](https://open.spotify.com/track/0qakvMVzgd8tleQLvBhJOl) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 3:37 |
-| 27 | [Time Is Now](https://open.spotify.com/track/3Qvo8jqssKxu0f5EyP3IJF) | [Zdot](https://open.spotify.com/artist/3Vg8iAEbLFGTO3ZqPtlIsN), [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR), [Fem Fel](https://open.spotify.com/artist/61NJMGxlvjOHmWCuJn13sc) | [Project Z](https://open.spotify.com/album/477j0umdJe3x4fgst9dp17) | 3:28 |
-| 28 | [Last Cigarette](https://open.spotify.com/track/1N8dCEzqaRqrEC6NryhE5R) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 3:31 |
+| 27 | [Last Cigarette](https://open.spotify.com/track/1N8dCEzqaRqrEC6NryhE5R) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 3:31 |
+| 28 | [Time Is Now](https://open.spotify.com/track/3Qvo8jqssKxu0f5EyP3IJF) | [Zdot](https://open.spotify.com/artist/3Vg8iAEbLFGTO3ZqPtlIsN), [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR), [Fem Fel](https://open.spotify.com/artist/61NJMGxlvjOHmWCuJn13sc) | [Project Z](https://open.spotify.com/album/477j0umdJe3x4fgst9dp17) | 3:28 |
 | 29 | [Forgive Me](https://open.spotify.com/track/0UP8IaUpsVlQwT2gDY4jaw) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 4:09 |
 | 30 | [Saddest Song](https://open.spotify.com/track/1qCO1GKJevNPfKPm3vLPtk) | [Kal Lavelle](https://open.spotify.com/artist/7EDWLMJI0UmRtFaIb59MqR) | [For the Loved and Lost](https://open.spotify.com/album/0kJTmEg5P1Im8WyX0Uzqvm) | 3:24 |
 | 31 | [Black Dog](https://open.spotify.com/track/1XK0nwCKRlWGcXUcOyDtYF) | [MACEY](https://open.spotify.com/artist/716EJp7f6iFYHsCywzgE1i) | [ONCE](https://open.spotify.com/album/1k4eEzf9s2RAjJPJ3IWcii) | 2:51 |
 
-Snapshot ID: `AckFsgAAAAD2ZvgbgJGR5kbIkDJDLOLR`
+Snapshot ID: `AckK2gAAAADhjPbvPBcMBIjfkdCs/s/P`

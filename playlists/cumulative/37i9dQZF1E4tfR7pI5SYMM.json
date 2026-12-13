@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Autoimmune, Spidergawd, The Dogs and more",
+  "description": "With Autoimmune, Raga Rockers, Spidergawd and more",
   "name": "Bipolar Superstar Radio",
   "tracks": [
     {
@@ -1192,7 +1192,7 @@
       ],
       "date_added": "2026-07-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 220000,
       "name": "Apache",
       "url": "https://open.spotify.com/track/4IgoUMRncx2KtiaZy9Iv4w"
@@ -2584,7 +2584,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 233158,
       "name": "Bucky Jr. - Shit His Pants",
       "url": "https://open.spotify.com/track/4wNJJ04B2L7Rjd3CSkDE1W"
@@ -4036,7 +4036,7 @@
       ],
       "date_added": "2026-10-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 175169,
       "name": "Danish Rush",
       "url": "https://open.spotify.com/track/53xrVLMMQzs3aJUJK6QSQ5"
@@ -6548,7 +6548,7 @@
       ],
       "date_added": "2025-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 261821,
       "name": "Fake News",
       "url": "https://open.spotify.com/track/5bpsccASJsBhAibqbEq3A8"
@@ -7262,7 +7262,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 221000,
       "name": "Freedom",
       "url": "https://open.spotify.com/track/55Tr1qKuQ0ihKpKETAggmm"
@@ -8954,7 +8954,7 @@
       ],
       "date_added": "2026-10-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 204999,
       "name": "Hvis jeg f\u00e5r lov",
       "url": "https://open.spotify.com/track/0442X9eSmosvLUvC2hgL8V"
@@ -10368,7 +10368,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 203936,
       "name": "Kanskje Litt Dumt at Det Kom Menneska",
       "url": "https://open.spotify.com/track/1okpt9RGM0DAizBMBCJzXZ"
@@ -10913,6 +10913,24 @@
     },
     {
       "album": {
+        "name": "Last Stand",
+        "url": "https://open.spotify.com/album/0etZGAEW7B8ZGvIlRRONnT"
+      },
+      "artists": [
+        {
+          "name": "Carr Accident",
+          "url": "https://open.spotify.com/artist/6AzrbiK1QniEldO8yeohAf"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 232643,
+      "name": "Last Stand",
+      "url": "https://open.spotify.com/track/567lNYV2NZoFth8A0nHZiQ"
+    },
+    {
+      "album": {
         "name": "L\u2019Homme De L\u2019Ombre",
         "url": "https://open.spotify.com/album/7jKQnw1jaRvnG1R24MuLBT"
       },
@@ -11426,7 +11444,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 238500,
       "name": "Lisa",
       "url": "https://open.spotify.com/track/6sshZNrIatwYG79atH8YRE"
@@ -11978,7 +11996,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 234839,
       "name": "Lunta brenner - Unreleased Live Track",
       "url": "https://open.spotify.com/track/47PaNKSG9FUXYiWCfiVW6z"
@@ -12122,7 +12140,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 227600,
       "name": "Mannen i speilet",
       "url": "https://open.spotify.com/track/2XMkSnJrJwg7NbkJaiYFXY"
@@ -12273,6 +12291,24 @@
     },
     {
       "album": {
+        "name": "\u010calaviek i \u015aviet",
+        "url": "https://open.spotify.com/album/1sZ16oFhEkeF6K3BR0UTS6"
+      },
+      "artists": [
+        {
+          "name": "Syndrom Samazvanca",
+          "url": "https://open.spotify.com/artist/4Dd0C12XvG2nEzh6Hs49mN"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 121183,
+      "name": "Ma\u013acy viartajucca pad kantro\u013a",
+      "url": "https://open.spotify.com/track/26vliC1HNtJonDXdHHPeVl"
+    },
+    {
+      "album": {
         "name": "Me, Myself and I",
         "url": "https://open.spotify.com/album/3mwsXQeYsdSmbXre9RDzD0"
       },
@@ -12360,7 +12396,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 222624,
       "name": "Meet The Hoopla",
       "url": "https://open.spotify.com/track/3GmK5H8aPYlJ8QQ1XrGnAv"
@@ -13280,6 +13316,24 @@
       "duration_ms": 289760,
       "name": "My Invisible Enemy",
       "url": "https://open.spotify.com/track/3W8d4xIV9hUbsrf6Od7JtB"
+    },
+    {
+      "album": {
+        "name": "FUMF",
+        "url": "https://open.spotify.com/album/1MYYAbbLs4nAQ6hDs70uNw"
+      },
+      "artists": [
+        {
+          "name": "Blessed Insanity",
+          "url": "https://open.spotify.com/artist/0nlNbfXYNCE7NVxzrqfLdM"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 324096,
+      "name": "My Lonely Mind",
+      "url": "https://open.spotify.com/track/1h5sbL46mHtIkXKX77Mdak"
     },
     {
       "album": {
@@ -14522,7 +14576,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 209083,
       "name": "One Last Time",
       "url": "https://open.spotify.com/track/2h3uq9GD36hTwCxcB5IiD3"
@@ -15541,6 +15595,24 @@
     },
     {
       "album": {
+        "name": "PO\u0141AMANE R\u0118CE",
+        "url": "https://open.spotify.com/album/6pizMwIovBcAEWlogXb3p9"
+      },
+      "artists": [
+        {
+          "name": "ATAK SERCA",
+          "url": "https://open.spotify.com/artist/0wWCZVM86rg36733qP80zU"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218873,
+      "name": "PO\u0141AMANE R\u0118CE",
+      "url": "https://open.spotify.com/track/5Y0Sw7E7Ftw2YjqIs5VH1M"
+    },
+    {
+      "album": {
         "name": "Goliath (Remastered 2023)",
         "url": "https://open.spotify.com/album/0iDIKM3Bc78oBWUrfGyMWq"
       },
@@ -15642,7 +15714,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 223051,
       "name": "Progress",
       "url": "https://open.spotify.com/track/6UaMb5HuoDC9Kf5N6d72jK"
@@ -15780,6 +15852,24 @@
       "duration_ms": 197696,
       "name": "Psychosis",
       "url": "https://open.spotify.com/track/5m3IIhS42ekHuyc3acP3nE"
+    },
+    {
+      "album": {
+        "name": "Psychotic Utopia",
+        "url": "https://open.spotify.com/album/1I82h9WVvxhtR5sQkAZwJz"
+      },
+      "artists": [
+        {
+          "name": "Dead Mama Trauma",
+          "url": "https://open.spotify.com/artist/1WlVTu79Vp2GuMheoHQgd1"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191238,
+      "name": "Psychotic Utopia",
+      "url": "https://open.spotify.com/track/16oHbmFRiHskUXI0MUKOsd"
     },
     {
       "album": {
@@ -17456,7 +17546,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 158500,
       "name": "Small Hands",
       "url": "https://open.spotify.com/track/5n1HIK0ojoOtRt4uCvYfur"
@@ -17492,7 +17582,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 227666,
       "name": "Smoke in the Air",
       "url": "https://open.spotify.com/track/5Z87HWbRh3kjtBnPk8f57W"
@@ -17546,7 +17636,7 @@
       ],
       "date_added": "2026-05-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 251281,
       "name": "Sn\u00f8r i Helvete",
       "url": "https://open.spotify.com/track/38ehb2DHLwwVAPr0rD0IjR"
@@ -18562,7 +18652,7 @@
       ],
       "date_added": "2025-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 217000,
       "name": "Surviving - Demo",
       "url": "https://open.spotify.com/track/51EjIOlT6UaNTlMQZvd3pa"
@@ -19734,6 +19824,24 @@
       "duration_ms": 231570,
       "name": "The Impeccable Moon Lullaby",
       "url": "https://open.spotify.com/track/0fWptrL2Do9hUHQKxpT87a"
+    },
+    {
+      "album": {
+        "name": "The Incognito Affair",
+        "url": "https://open.spotify.com/album/3qM6LpSFlFxJhx9fo9kSlZ"
+      },
+      "artists": [
+        {
+          "name": "Carr Accident",
+          "url": "https://open.spotify.com/artist/6AzrbiK1QniEldO8yeohAf"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 227716,
+      "name": "The Incognito Affair",
+      "url": "https://open.spotify.com/track/1qdqHWfZ7t6Wzgs5AXNgiJ"
     },
     {
       "album": {
@@ -22142,7 +22250,7 @@
       ],
       "date_added": "2026-01-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 286750,
       "name": "Vortex",
       "url": "https://open.spotify.com/track/4f2s8tjc9RB3yDkLnyWdbG"
@@ -23084,7 +23192,7 @@
       ],
       "date_added": "2026-10-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 217636,
       "name": "Working Man",
       "url": "https://open.spotify.com/track/5W0E5BbJJ3xhSsMQfOZSXA"
@@ -23848,7 +23956,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 186506,
       "name": "\u00d8de \u00f8y",
       "url": "https://open.spotify.com/track/19vmu2vywwa2pAeKOKPGJL"

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa8NOEUWPn9W.md) - [plain]
 
 > House music lives here\. United under one roof, featuring Jackie Hollander
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,044,312 likes - 96 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,044,745 likes - 96 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa8NOEUWPn9W.md) - [plain]
 | 2 | [Feel The Power](https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2) | [IDEMI](https://open.spotify.com/artist/09OK5GXLbMSjg8lOb4wRVT) | [Feel The Power](https://open.spotify.com/album/4K7tlWAzJ5HlwwJ6ytoXkU) | 2:50 |
 | 3 | [Heaven Knows](https://open.spotify.com/track/1UZVJ5rRvLkFJgUaL9V5zz) | [X CLUB.](https://open.spotify.com/artist/4CYPaFp9yDrNduNptv0DPQ), [KETTAMA](https://open.spotify.com/artist/3an9rnsXKPCAMlZgH4A0n4) | [Heaven Knows](https://open.spotify.com/album/08kl15QGwaS8mM3dSmuGoB) | 3:58 |
 | 4 | [Addicted](https://open.spotify.com/track/2q4ihvgDdJp7TxS5cNipao) | [Larry Latenight](https://open.spotify.com/artist/23wFOj7b7mywwkpPOAUjZf), [CircoLoco Records](https://open.spotify.com/artist/473Lb5bIpzUsXMsHKhZGDf) | [Addicted](https://open.spotify.com/album/5opZ5dcLlvWw4HL8rUlQnf) | 3:38 |
-| 5 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [SOLIN](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
+| 5 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [solin](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
 | 6 | [Fancy Footwork](https://open.spotify.com/track/0BK6ACxpzK8nkWa3YKuunX) | [Chris Lorenzo](https://open.spotify.com/artist/7tm9Tuc70geXOOyKhtZHIj), [Chromeo](https://open.spotify.com/artist/2mV8aJphiSHYJf43DxL7Gt) | [Fancy Footwork](https://open.spotify.com/album/1alVbRjUS3mG2Uk2D6iflR) | 3:12 |
 | 7 | [BEAT THE STREET](https://open.spotify.com/track/0oNFElL1WTNy1mDxYGrFBf) | [Riordan](https://open.spotify.com/artist/68rU1sdZ0HjxjEC5YnSmao), [Caleb Laurenson](https://open.spotify.com/artist/1KBwb4QGzLkhNtLjIkNRDR) | [BEAT THE STREET](https://open.spotify.com/album/4XCeyIJeIOU79LewjX6LKK) | 2:56 |
 | 8 | [Shapeshifter](https://open.spotify.com/track/1pWa9vFydMlrC1xb5MiVpA) | [Jamie Jones](https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji) | [Shapeshifter](https://open.spotify.com/album/0d4wVLAwbMe9wzlEUoIYS5) | 3:22 |

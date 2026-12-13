@@ -4,7 +4,7 @@
 
 > Deutschrap für die emotions\. Cover: Mucco
 
-441 songs - 19 hr 56 min
+442 songs - 19 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@
 | [365](https://open.spotify.com/track/2puYoLAcArVFbFUceFYlYX) | [Sampagne](https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS) | [365](https://open.spotify.com/album/3JCoyTgwaB67uFXXDZKiDD) | 2:05 | 2026-11-16 |  |
 | [4:30](https://open.spotify.com/track/2jzNTyPpenfoZ6qeQzhn9d) | [Eddin](https://open.spotify.com/artist/2Diqn1jFkehRd9MVDGKGdq) | [4:30](https://open.spotify.com/album/1LWzvRKoiXyUAzmbA9IUQy) | 2:50 | 2025-12-19 | 2026-01-31 |
 | [6 Kugeln](https://open.spotify.com/track/7bFQISsrghalrVI3BbPXs2) | [Kane](https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf) | [6 Kugeln](https://open.spotify.com/album/1oUIROs1hGFj45271O2h0T) | 3:04 | 2025-08-28 |  |
-| [6 Minuten](https://open.spotify.com/track/2yCA2pTaO6RaU8r9o8CpnI) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0), [Alice Stark](https://open.spotify.com/artist/6012kczHExxqLw3N9xnEZ4) | [6 Minuten](https://open.spotify.com/album/28KN9ZvJ3YMKhMKqht0wZ0) | 2:54 | 2024-06-28 |  |
+| [6 Minuten](https://open.spotify.com/track/2yCA2pTaO6RaU8r9o8CpnI) | [Samra](https://open.spotify.com/artist/6h1s4i4XKIYv4ErDelLDN0), [Alice Stark](https://open.spotify.com/artist/6012kczHExxqLw3N9xnEZ4) | [6 Minuten](https://open.spotify.com/album/28KN9ZvJ3YMKhMKqht0wZ0) | 2:54 | 2024-06-28 | 2026-12-13 |
 | [7 LEERE ZIMMER \(feat\. Henning May\)](https://open.spotify.com/track/2t5zRm6bgu4TRvmELiEsDV) | [Ufo361](https://open.spotify.com/artist/5pVRwX5ZQR7hfJ18w8ZYkl), [Henning May](https://open.spotify.com/artist/1cH0i2n6YLrWFDDemqztay) | [7 LEERE ZIMMER \(feat\. Henning May\)](https://open.spotify.com/album/2qDDjSZ24ITB4ah9LCBCBc) | 2:30 | 2024-10-24 | 2025-05-22 |
 | [9 Leben \(Eins übrig\)](https://open.spotify.com/track/61qrYKersfFpefdPPwGYkH) | [Marteria](https://open.spotify.com/artist/3nDNDLcZuSto4k9u4AbcLB) | [9 Leben \(Eins übrig\)](https://open.spotify.com/album/7zkV4UJ6oToN21XonJTX5H) | 2:43 | 2026-04-09 | 2026-06-04 |
 | [Abendkleider und Nadelstreifen](https://open.spotify.com/track/5xMX2H3NpXB0Kv1nRTSB8O) | [Schmyt](https://open.spotify.com/artist/2DysK49GjODUdRupTMZrfb) | [Universum regelt](https://open.spotify.com/album/7fZRhnOouYC7iDsIP4XCWh) | 2:47 | 2024-11-18 | 2024-12-14 |
@@ -426,6 +426,7 @@
 | [Wenn der Himmel weint](https://open.spotify.com/track/6yT1Qf1EKbUfiROeOWtzeN) | [Bausa](https://open.spotify.com/artist/13bDjug9N0pyv3ZUINjkDV), [Jazeek](https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J) | [Wenn der Himmel weint](https://open.spotify.com/album/32JXAbcmBvvZRJSCSsKQwJ) | 2:08 | 2025-02-24 |  |
 | [Wenn der Sommer kommt](https://open.spotify.com/track/3pCpRmb7MCYcTqjBLmOthv) | [CIVO](https://open.spotify.com/artist/3pOnFT5MHIqIe9kcFCznZ8) | [Wenn der Sommer kommt](https://open.spotify.com/album/4Y8mOkxmMxsxSKZUFXajEF) | 2:22 | 2025-07-24 | 2025-10-28 |
 | [WENN DU MICH SIEHST](https://open.spotify.com/track/6cT1JGlT1HZaRZLzq3iHjA) | [Jamal](https://open.spotify.com/artist/3DwUvt0kzO3j1fMQa6UfTU), [HoodBlaq](https://open.spotify.com/artist/1Wic7dyEeEpQXDBbDf6HKm) | [WENN DU MICH SIEHST](https://open.spotify.com/album/0t2cctF8dF0vWFLd6HKex2) | 2:39 | 2025-07-03 | 2026-11-07 |
+| [Wenn Du so klug bist](https://open.spotify.com/track/27joWj01mLxm2SKITf8qid) | [Audio88](https://open.spotify.com/artist/4YlBDllKcEFrLtby1mqaEK) | [Wenn Du so klug bist](https://open.spotify.com/album/40k7iFyOhMaeUfrZ3suK04) | 3:01 | 2026-12-03 |  |
 | [Wenn es regnet](https://open.spotify.com/track/5HTzGYpdqc0rZzLiByZC4Q) | [Symba](https://open.spotify.com/artist/1VmIfQToGVtxmv2w3QtyVY) | [Wenn es regnet](https://open.spotify.com/album/6z904C0mk8NJa8XSiEu5C0) | 1:52 | 2026-04-09 | 2026-07-03 |
 | [Wer liebt dich jetzt ?](https://open.spotify.com/track/6CRKyj9tYGcZHt5lxuc1hT) | [SANTOS](https://open.spotify.com/artist/4hK7sEnm0se5bqoI3Yb5o1), [Shirin David](https://open.spotify.com/artist/0JBdTCGs111JKKYfLqOEBa) | [Wer liebt dich jetzt ?](https://open.spotify.com/album/1m7MCqOuh9Xf9SCrmRIXPp) | 2:43 | 2025-05-15 |  |
 | [Why Does My Heart Feel So Bad? \(feat\. Moby\)](https://open.spotify.com/track/1SU8huXD15iemDITwALHb3) | [Disarstar](https://open.spotify.com/artist/7BSNHln0lSqyDHdQ3sv0Q5), [Moby](https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF) | [Why Does My Heart Feel So Bad? \(feat\. Moby\)](https://open.spotify.com/album/2Ys0R5iCqnva2gZegSJdtw) | 2:51 | 2024-12-16 | 2025-03-25 |

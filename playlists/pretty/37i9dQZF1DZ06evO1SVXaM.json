@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3611439,
+  "num_followers": 3611751,
   "original_name": "This Is Michael Jackson",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAADnoCxXZjeeohD91+KACqIU",
+  "snapshot_id": "axs9AAAAAAAhmCH8Yj24hdZpy+53zkkN",
   "tracks": [
     {
       "added_at": null,
@@ -535,8 +535,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Essential Michael Jackson",
-        "url": "https://open.spotify.com/album/77dNyQA0z8dV33M4so4eRY"
+        "name": "XSCAPE",
+        "url": "https://open.spotify.com/album/7pomP86PUhoJpY3fsC0WDQ"
       },
       "artists": [
         {
@@ -544,9 +544,9 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         }
       ],
-      "duration_ms": 224015,
-      "name": "Will You Be There - Single Version",
-      "url": "https://open.spotify.com/track/36O7qmyKLHpUY6WdWh8M5g"
+      "duration_ms": 255493,
+      "name": "Slave to the Rhythm",
+      "url": "https://open.spotify.com/track/4h5KB1btt2aZBq9EJHmWF4"
     },
     {
       "added_at": null,
@@ -583,8 +583,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "XSCAPE",
-        "url": "https://open.spotify.com/album/7pomP86PUhoJpY3fsC0WDQ"
+        "name": "The Essential Michael Jackson",
+        "url": "https://open.spotify.com/album/77dNyQA0z8dV33M4so4eRY"
       },
       "artists": [
         {
@@ -592,9 +592,9 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         }
       ],
-      "duration_ms": 255493,
-      "name": "Slave to the Rhythm",
-      "url": "https://open.spotify.com/track/4h5KB1btt2aZBq9EJHmWF4"
+      "duration_ms": 224015,
+      "name": "Will You Be There - Single Version",
+      "url": "https://open.spotify.com/track/36O7qmyKLHpUY6WdWh8M5g"
     },
     {
       "added_at": null,
@@ -635,22 +635,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Off the Wall",
-        "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP"
-      },
-      "artists": [
-        {
-          "name": "Michael Jackson",
-          "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
-        }
-      ],
-      "duration_ms": 277994,
-      "name": "Get on the Floor",
-      "url": "https://open.spotify.com/track/78XG7U0UueeC86XpzF9O7f"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "XSCAPE",
         "url": "https://open.spotify.com/album/7pomP86PUhoJpY3fsC0WDQ"
       },
@@ -663,6 +647,22 @@
       "duration_ms": 253826,
       "name": "Blue Gangsta",
       "url": "https://open.spotify.com/track/36lVpg8hgy37iZEazTOJBb"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Off the Wall",
+        "url": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP"
+      },
+      "artists": [
+        {
+          "name": "Michael Jackson",
+          "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
+        }
+      ],
+      "duration_ms": 277994,
+      "name": "Get on the Floor",
+      "url": "https://open.spotify.com/track/78XG7U0UueeC86XpzF9O7f"
     },
     {
       "added_at": null,

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 37924,
+  "num_followers": 37921,
   "original_name": "This Is Alexander Stewart",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAABHnKEZZ3OdtOjSb1iCidQM",
+  "snapshot_id": "axs9AAAAAADCp9qRTt0SpyHYRCzJ8qZk",
   "tracks": [
     {
       "added_at": null,
@@ -107,8 +107,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Temporary",
-        "url": "https://open.spotify.com/album/4S4a9LgBwoQPRtgLasP5Vh"
+        "name": "A Little More In December",
+        "url": "https://open.spotify.com/album/4dSVozG1xOZHZIpwh410Yk"
       },
       "artists": [
         {
@@ -116,9 +116,9 @@
           "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
         }
       ],
-      "duration_ms": 154927,
-      "name": "Temporary",
-      "url": "https://open.spotify.com/track/6oe1NvIn5P8zX5HwGAU9Nr"
+      "duration_ms": 232672,
+      "name": "A Little More In December",
+      "url": "https://open.spotify.com/track/3LRK5kdFxvmVJJpB8JoviI"
     },
     {
       "added_at": null,
@@ -139,8 +139,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "A Little More In December",
-        "url": "https://open.spotify.com/album/4dSVozG1xOZHZIpwh410Yk"
+        "name": "Temporary",
+        "url": "https://open.spotify.com/album/4S4a9LgBwoQPRtgLasP5Vh"
       },
       "artists": [
         {
@@ -148,9 +148,9 @@
           "url": "https://open.spotify.com/artist/0znpFLuaey34oJTE1jHSnT"
         }
       ],
-      "duration_ms": 232672,
-      "name": "A Little More In December",
-      "url": "https://open.spotify.com/track/3LRK5kdFxvmVJJpB8JoviI"
+      "duration_ms": 154927,
+      "name": "Temporary",
+      "url": "https://open.spotify.com/track/6oe1NvIn5P8zX5HwGAU9Nr"
     },
     {
       "added_at": null,

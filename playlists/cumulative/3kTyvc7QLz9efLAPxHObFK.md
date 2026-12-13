@@ -4,7 +4,7 @@
 
 > 
 
-3,313 songs - 7 day 2 hr 4 min
+3,315 songs - 7 day 2 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -236,6 +236,7 @@
 | [Bass Droppin' \- Radio Edit](https://open.spotify.com/track/6Ec6HiEYMAemx60TRJLzux) | [Zatox](https://open.spotify.com/artist/27Z5l2Kfy1IaYZMg5INWqO) | [Bass Droppin'](https://open.spotify.com/album/0ZoiPuG29aBDCvC4sR73Bk) | 3:07 | 2024-04-01 |  |
 | [Bass Face](https://open.spotify.com/track/06XJ9v73E7LE0JVPpl4YTG) | [Partyraiser](https://open.spotify.com/artist/39cgo5SPJygKIlIcrwkd73), [Manifest Destiny](https://open.spotify.com/artist/1XTpiNqD37eVQdS0xFqX3j) | [Bass Face](https://open.spotify.com/album/3ZFaGpH7Sr8H6yzEniHXyA) | 2:54 | 2025-10-09 |  |
 | [Bass Go Boom](https://open.spotify.com/track/7Iy0uVPtplh8WsntcIXP0J) | [N\-Vitral](https://open.spotify.com/artist/5yirHkilaq4YSjO9BY6oy3), [Dither](https://open.spotify.com/artist/2CTPZndAY5BwdgHk8AX0B7) | [Bass Go Boom](https://open.spotify.com/album/7h3i3y44K4yQDUgCxt9CKk) | 2:40 | 2026-02-03 |  |
+| [BASS GOES DOWN](https://open.spotify.com/track/22w8jMC3DPTYOVfqOfbUdT) | [Coldax](https://open.spotify.com/artist/3tvxgwBiEJppR8l3pGgAeZ) | [BASS GOES DOWN](https://open.spotify.com/album/3GzQSru2CAYg772EZ0xZYS) | 2:15 | 2026-12-13 |  |
 | [Bass In Your Face](https://open.spotify.com/track/0TLEmc9RuoguJAScHwjkb9) | [Immortal](https://open.spotify.com/artist/2rY9GQe2hjmj75uzV77gGr) | [Ritual Of The Oni](https://open.spotify.com/album/6ITakB28sEaUIQYZZgWOw1) | 2:31 | 2025-05-06 |  |
 | [Bass Powah](https://open.spotify.com/track/5Ruv1o6qTBlssVnzbNbR8f) | [HOLY PRIEST](https://open.spotify.com/artist/5UG2ipdnA4vk8Eevkf1s06), [Krowdexx](https://open.spotify.com/artist/7Ecbym3UD6q848BAse6Qeb) | [Bass Powah](https://open.spotify.com/album/6CvFaZxzH1jcxBH71uDQ2Q) | 2:59 | 2025-02-13 |  |
 | [Bass Pump](https://open.spotify.com/track/6aeDVb0vZxBoVh6Fe6EZpK) | [Inpulsa](https://open.spotify.com/artist/3I15MHvYprvenj5oR3WHWM) | [Bass Pump](https://open.spotify.com/album/4eWcogbJRGvMr6zFkb6JpK) | 2:15 | 2024-08-28 |  |
@@ -1598,6 +1599,7 @@
 | [Keep On Running](https://open.spotify.com/track/1uRPuxmtBndMqgDWNxIB2v) | [ALPHI](https://open.spotify.com/artist/6TUS92w9xO24LS2EzuRR2M) | [Keep On Running](https://open.spotify.com/album/7AW7wlmmiSxsScW5TxKAmC) | 2:26 | 2025-10-29 |  |
 | [Keep On Running](https://open.spotify.com/track/23JSgucWpNgoMNUORRSa9b) | [RAYZEN](https://open.spotify.com/artist/2x7wHChcawAYikCTKfhjId) | [Keep On Running](https://open.spotify.com/album/2PkP3JcAbjDc6P13Pnqah8) | 2:15 | 2024-07-26 |  |
 | [Keep on Waiting](https://open.spotify.com/track/3wgeAZSrg18b2gHjx3y6tX) | [ExaMelodica](https://open.spotify.com/artist/6VY7xbxDWoFBAViageVD0X) | [Keep on Waiting](https://open.spotify.com/album/6VmgMRjwUCrCztONYYqJr1) | 2:24 | 2024-03-08 |  |
+| [Keep Playing](https://open.spotify.com/track/3cnk2F8WBcfizsB6j6xYDF) | [Detailed](https://open.spotify.com/artist/4iqEVZEav7vIiv1HStr6Gx) | [Bring It In EP](https://open.spotify.com/album/3Ob3BrysfCRNj5x22DuigL) | 2:45 | 2026-12-13 |  |
 | [KEEP UP](https://open.spotify.com/track/5vnlWpaoUuU0kzQP5WlMO9) | [CryJaxx](https://open.spotify.com/artist/4FidvjA9dxE6bhpHGC6ns9) | [KEEP UP](https://open.spotify.com/album/3P6OpoCXYfgi9XUgWHGnuN) | 2:05 | 2025-08-02 |  |
 | [Kerofobia](https://open.spotify.com/track/1KTF1HechU4bO2optLplhF) | [Sirio](https://open.spotify.com/artist/79KCDHU3ea3UKNfGJ651y6) | [Frenchcore World](https://open.spotify.com/album/1EOVvoCHJO0RuYPrmTOhFt) | 3:26 | 2022-11-21 |  |
 | [KETA FLOW](https://open.spotify.com/track/3YMD446UEX5ratLiiqaT0n) | [Unicorn on K](https://open.spotify.com/artist/4Y1vfB7DE2qneIPdgylsL8), [EQUAL2](https://open.spotify.com/artist/3gghhafHb61InwF1vnntja) | [PIPIPI](https://open.spotify.com/album/3jRMcnmaWupeFqIZScWzLs) | 3:11 | 2024-08-13 |  |

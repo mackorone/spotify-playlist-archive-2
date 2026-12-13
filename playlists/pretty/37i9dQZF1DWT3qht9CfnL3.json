@@ -1,6 +1,6 @@
 {
   "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 Nasty Vato ",
-  "num_followers": 313032,
+  "num_followers": 313030,
   "original_name": "El Diablo Viste a La Gama ",
   "owner": {
     "name": "Spotify",
@@ -831,6 +831,26 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
+        "name": "La Gama",
+        "url": "https://open.spotify.com/album/2ODEi3VH71otajQcu50qqQ"
+      },
+      "artists": [
+        {
+          "name": "El More",
+          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
+        },
+        {
+          "name": "CHOMBO_BTZZZ",
+          "url": "https://open.spotify.com/artist/7sFgdLcVvTcJyQ9OFMyVuf"
+        }
+      ],
+      "duration_ms": 155675,
+      "name": "The Range",
+      "url": "https://open.spotify.com/track/3B704eiGJjC22kMQ85BqXJ"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
         "name": "BiRaU",
         "url": "https://open.spotify.com/album/6jfP42l7SwSt5tBbmRTaiV"
       },
@@ -851,26 +871,6 @@
       "duration_ms": 139354,
       "name": "BiRaU",
       "url": "https://open.spotify.com/track/0oUFOehpRW8ZUfwzQL1PDm"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
-        "name": "La Gama",
-        "url": "https://open.spotify.com/album/2ODEi3VH71otajQcu50qqQ"
-      },
-      "artists": [
-        {
-          "name": "El More",
-          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
-        },
-        {
-          "name": "CHOMBO_BTZZZ",
-          "url": "https://open.spotify.com/artist/7sFgdLcVvTcJyQ9OFMyVuf"
-        }
-      ],
-      "duration_ms": 155675,
-      "name": "The Range",
-      "url": "https://open.spotify.com/track/3B704eiGJjC22kMQ85BqXJ"
     },
     {
       "added_at": "2026-12-11 06:00:26",
@@ -899,30 +899,6 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
-        "name": "Los M\u00e1s Sueltos (Remix)",
-        "url": "https://open.spotify.com/album/6nBwbdfslYHIXl4khw2ssR"
-      },
-      "artists": [
-        {
-          "name": "Joss ML",
-          "url": "https://open.spotify.com/artist/1iwzxDCn3LikHvzTC3OFZA"
-        },
-        {
-          "name": "El Malilla",
-          "url": "https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly"
-        },
-        {
-          "name": "Fuentes Prod",
-          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
-        }
-      ],
-      "duration_ms": 179294,
-      "name": "Los M\u00e1s Sueltos - Remix",
-      "url": "https://open.spotify.com/track/07KsWpzh1iP6OiUgcwc5rH"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
         "name": "SOPERUTANA",
         "url": "https://open.spotify.com/album/2izbRMCE35g2M3VAFJi8n1"
       },
@@ -943,6 +919,30 @@
       "duration_ms": 143428,
       "name": "SOPERUTANA",
       "url": "https://open.spotify.com/track/0nSgfgv1r9iABqSf3PSTve"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
+        "name": "Los M\u00e1s Sueltos (Remix)",
+        "url": "https://open.spotify.com/album/6nBwbdfslYHIXl4khw2ssR"
+      },
+      "artists": [
+        {
+          "name": "Joss ML",
+          "url": "https://open.spotify.com/artist/1iwzxDCn3LikHvzTC3OFZA"
+        },
+        {
+          "name": "El Malilla",
+          "url": "https://open.spotify.com/artist/6BV37tKh6pY97mnNdTCzly"
+        },
+        {
+          "name": "Fuentes Prod",
+          "url": "https://open.spotify.com/artist/6nLUmIv3Hi88nYI0Xn67XV"
+        }
+      ],
+      "duration_ms": 179294,
+      "name": "Los M\u00e1s Sueltos - Remix",
+      "url": "https://open.spotify.com/track/07KsWpzh1iP6OiUgcwc5rH"
     },
     {
       "added_at": "2026-12-11 06:00:26",

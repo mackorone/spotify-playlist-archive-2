@@ -1,6 +1,6 @@
 {
   "description": "An all-Australian soundtrack to snags, bread and tomato sauce!",
-  "num_followers": 571190,
+  "num_followers": 571203,
   "original_name": "Aussie BBQ",
   "owner": {
     "name": "Spotify",
@@ -455,22 +455,6 @@
     {
       "added_at": "2026-11-26 13:00:33",
       "album": {
-        "name": "14 Steps To A Better You",
-        "url": "https://open.spotify.com/album/537M91OtVxaFAgF4HYcQKY"
-      },
-      "artists": [
-        {
-          "name": "Lime Cordiale",
-          "url": "https://open.spotify.com/artist/6yrtCy4XJHXM6tczo4RlTs"
-        }
-      ],
-      "duration_ms": 223233,
-      "name": "Robbery",
-      "url": "https://open.spotify.com/track/5iAxcPoyxt0HWU5sZToqe5"
-    },
-    {
-      "added_at": "2026-11-26 13:00:33",
-      "album": {
         "name": "The Boys Light Up (Remastered)",
         "url": "https://open.spotify.com/album/4xDGaF0egAcfV0lDYc3PTV"
       },
@@ -483,6 +467,22 @@
       "duration_ms": 281466,
       "name": "The Boys Light Up - Remastered 2013",
       "url": "https://open.spotify.com/track/687i9z2ZCKNfzpmzs7HxOu"
+    },
+    {
+      "added_at": "2026-11-26 13:00:33",
+      "album": {
+        "name": "14 Steps To A Better You",
+        "url": "https://open.spotify.com/album/537M91OtVxaFAgF4HYcQKY"
+      },
+      "artists": [
+        {
+          "name": "Lime Cordiale",
+          "url": "https://open.spotify.com/artist/6yrtCy4XJHXM6tczo4RlTs"
+        }
+      ],
+      "duration_ms": 223233,
+      "name": "Robbery",
+      "url": "https://open.spotify.com/track/5iAxcPoyxt0HWU5sZToqe5"
     },
     {
       "added_at": "2026-11-26 13:00:33",
@@ -775,22 +775,6 @@
     {
       "added_at": "2026-11-26 13:00:33",
       "album": {
-        "name": "Black Fingernails, Red Wine",
-        "url": "https://open.spotify.com/album/4PXy3cBCNeY0ZVKTOGi9Cw"
-      },
-      "artists": [
-        {
-          "name": "Eskimo Joe",
-          "url": "https://open.spotify.com/artist/3yW6jTzGjHUUkLvLkjLOVn"
-        }
-      ],
-      "duration_ms": 249866,
-      "name": "Black Fingernails, Red Wine",
-      "url": "https://open.spotify.com/track/0ujklxrVM2jwpLMgbTwTd1"
-    },
-    {
-      "added_at": "2026-11-26 13:00:33",
-      "album": {
         "name": "Blue Sky Mining (Remastered)",
         "url": "https://open.spotify.com/album/4C3raKL0dzfTitM3YtqN1S"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 255600,
       "name": "Blue Sky Mine - 2011 Remaster",
       "url": "https://open.spotify.com/track/6z9ehfxE973fOlKJKNJL2x"
+    },
+    {
+      "added_at": "2026-11-26 13:00:33",
+      "album": {
+        "name": "Black Fingernails, Red Wine",
+        "url": "https://open.spotify.com/album/4PXy3cBCNeY0ZVKTOGi9Cw"
+      },
+      "artists": [
+        {
+          "name": "Eskimo Joe",
+          "url": "https://open.spotify.com/artist/3yW6jTzGjHUUkLvLkjLOVn"
+        }
+      ],
+      "duration_ms": 249866,
+      "name": "Black Fingernails, Red Wine",
+      "url": "https://open.spotify.com/track/0ujklxrVM2jwpLMgbTwTd1"
     },
     {
       "added_at": "2026-11-26 13:00:33",

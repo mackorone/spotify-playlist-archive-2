@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 
 > The new wave of Garage \- an evolution of the classic UK dancefloor sound\. Cover: Interplanetary Criminal
 
-[Spotify](https://open.spotify.com/user/spotify) - 111,972 likes - 70 songs - 3 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 112,001 likes - 70 songs - 3 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -65,9 +65,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 55 | [Bludz & Cripz](https://open.spotify.com/track/09N6zRXA3FuLciYUnDCM4q) | [Silva Bumpa](https://open.spotify.com/artist/2dPLkqesvPXpIlP65JoLrf) | [Bludz & Cripz](https://open.spotify.com/album/4gbKRAMWJN9Q73TWbjUnTl) | 2:29 |
 | 56 | [Tek Time](https://open.spotify.com/track/1Y2ozORhzgDsltbTYwuSWm) | [KURUPT FM](https://open.spotify.com/artist/0xGKzZ3narAei6wzYhMp1Q) | [Tek Time](https://open.spotify.com/album/2BiqAVcRcqcD4SjaXtCo4L) | 2:41 |
 | 57 | [GET ON IT](https://open.spotify.com/track/5OQaJTP80UW6G6IpNKueVx) | [IN PARALLEL](https://open.spotify.com/artist/6xaiGRpXAB9JdoSy3gzw4H) | [GET ON IT](https://open.spotify.com/album/4i5aocSQ5i8ME7kFmAYBe0) | 3:07 |
-| 58 | [linea rossa](https://open.spotify.com/track/5Zxs47wrNNldpeXprV1q3K) | [Jeshi](https://open.spotify.com/artist/0q8eApZJs5WDBxayY9769C), [Cameo Blush](https://open.spotify.com/artist/2Lx2CAHHQ2IC1iXjS6Y70v) | [linea rossa](https://open.spotify.com/album/7rzG9m326lh7XqH9n5Yk89) | 3:25 |
-| 59 | [Naughties](https://open.spotify.com/track/7zzQAlN6An9YQfIK7KT8DP) | [KiLLOWEN](https://open.spotify.com/artist/1DjYfGxpROAacO07tajyAO) | [Naughties](https://open.spotify.com/album/3vtgWRCNRarRGSj1nFDofe) | 2:26 |
-| 60 | [Just The Way You Are \- Paige Tomlinson Remix](https://open.spotify.com/track/2tazKVVJBWqFOAAlFzfQe5) | [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw), [Paige Tomlinson](https://open.spotify.com/artist/5ADZw92wug6Jlx6oxL3b66) | [Just The Way You Are \(Remixes Part Two\)](https://open.spotify.com/album/7IuJ75kkCYnCnXg5EBS2Fi) | 2:56 |
+| 58 | [Naughties](https://open.spotify.com/track/7zzQAlN6An9YQfIK7KT8DP) | [KiLLOWEN](https://open.spotify.com/artist/1DjYfGxpROAacO07tajyAO) | [Naughties](https://open.spotify.com/album/3vtgWRCNRarRGSj1nFDofe) | 2:26 |
+| 59 | [Just The Way You Are \- Paige Tomlinson Remix](https://open.spotify.com/track/2tazKVVJBWqFOAAlFzfQe5) | [Milky](https://open.spotify.com/artist/5AvCP5qzxTmk4cQmh0SUEw), [Paige Tomlinson](https://open.spotify.com/artist/5ADZw92wug6Jlx6oxL3b66) | [Just The Way You Are \(Remixes Part Two\)](https://open.spotify.com/album/7IuJ75kkCYnCnXg5EBS2Fi) | 2:56 |
+| 60 | [linea rossa](https://open.spotify.com/track/5Zxs47wrNNldpeXprV1q3K) | [Jeshi](https://open.spotify.com/artist/0q8eApZJs5WDBxayY9769C), [Cameo Blush](https://open.spotify.com/artist/2Lx2CAHHQ2IC1iXjS6Y70v) | [linea rossa](https://open.spotify.com/album/7rzG9m326lh7XqH9n5Yk89) | 3:25 |
 | 61 | [Weapon](https://open.spotify.com/track/5YzbbmGGzUbL4Uc0a61uir) | [KURUPT FM](https://open.spotify.com/artist/0xGKzZ3narAei6wzYhMp1Q) | [GDWDMA](https://open.spotify.com/album/3DznN9CYfsUcIDqDJnszUq) | 3:01 |
 | 62 | [Cru](https://open.spotify.com/track/41Oa5fohSoOoJeAGXEFROw) | [TOM LECHEF](https://open.spotify.com/artist/0saQAX63InOdwPBfJhj5wd) | [Cru](https://open.spotify.com/album/5de3SMpwYt1g6z2lam3cCU) | 3:30 |
 | 63 | [Twizted](https://open.spotify.com/track/4hZ17ryjXAq6OjpoH3CSke) | [ATW](https://open.spotify.com/artist/69Nx0ikrUq0IMY7aJMt4V6), [Interplanetary Criminal](https://open.spotify.com/artist/6uJ51uV5rYzu1MJkC4CceI), [Main Phase](https://open.spotify.com/artist/0cVit0XTp4KB738vqWkUZ3) | [Twizted](https://open.spotify.com/album/6trB3dbxRummr0pcx1dUpz) | 4:44 |
@@ -75,8 +75,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6MNYaY0PcFh.md) - [plain]
 | 65 | [Not Ready For This Love](https://open.spotify.com/track/3QOxwuNQHpLjJZLROh71yh) | [Swoush](https://open.spotify.com/artist/2eFQDzvOlswU3yO7GTcoEm) | [Not Ready For This Love](https://open.spotify.com/album/0O9uSsvRFrp54f3s48cTLZ) | 3:19 |
 | 66 | [Deep In My Soul](https://open.spotify.com/track/5658wvpzVBWvINv0C2qaMd) | [Joe Hunt](https://open.spotify.com/artist/6GZR8ecgFdUz69ADiMz1Yf) | [Deep In My Soul](https://open.spotify.com/album/1uJhG1ElrTyayfdykrRzvW) | 2:55 |
 | 67 | [All Night](https://open.spotify.com/track/204hLBr2mjCxKamgU3A6qo) | [Lemtom](https://open.spotify.com/artist/2B9xp0rpwFz5TON2ZSSKEF) | [All Night](https://open.spotify.com/album/3v7daa9iBHwE9pxv3SzUhZ) | 2:55 |
-| 68 | [Pingers](https://open.spotify.com/track/4NnHBVMaaNLXJ9oZKGK08k) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [CASISDEAD](https://open.spotify.com/artist/0n7CYdHaJm01NFXRhwbbKs) | [Pingers](https://open.spotify.com/album/48Gg8EbVBCsBpQAgfHl7ek) | 3:13 |
-| 69 | [share your problems](https://open.spotify.com/track/1KmSmtAu27oiJCK7okhMWt) | [Flourish](https://open.spotify.com/artist/5FyEVZanhJH5rwTLxKrmJ7), [Gareth Donkin](https://open.spotify.com/artist/05G52WX5mk1SgWBoMJDKbN) | [share your problems](https://open.spotify.com/album/6eCuPWrlArY5WKr5pdDJaS) | 3:10 |
-| 70 | [Take Me Up](https://open.spotify.com/track/1f9NLjlCaWJdeGFh4srqX3) | [KING BOOO!](https://open.spotify.com/artist/4Qazcx4lvMEqKhOspj4Mb9) | [Take Me Up](https://open.spotify.com/album/56DdGmW9V0Ei6p3gNjwAlw) | 3:50 |
+| 68 | [share your problems](https://open.spotify.com/track/1KmSmtAu27oiJCK7okhMWt) | [Flourish](https://open.spotify.com/artist/5FyEVZanhJH5rwTLxKrmJ7), [Gareth Donkin](https://open.spotify.com/artist/05G52WX5mk1SgWBoMJDKbN) | [share your problems](https://open.spotify.com/album/6eCuPWrlArY5WKr5pdDJaS) | 3:10 |
+| 69 | [Pingers](https://open.spotify.com/track/4NnHBVMaaNLXJ9oZKGK08k) | [Eliza Rose](https://open.spotify.com/artist/4XC335ouK6pXyq4QiIb8bP), [CASISDEAD](https://open.spotify.com/artist/0n7CYdHaJm01NFXRhwbbKs) | [Pingers](https://open.spotify.com/album/48Gg8EbVBCsBpQAgfHl7ek) | 3:13 |
+| 70 | [Can't Deny](https://open.spotify.com/track/38aBH2BvMIOr9EWqabmWRn) | [bullet tooth](https://open.spotify.com/artist/4KWIkeAdOJfvUgXSq0bEWC), [Locklead](https://open.spotify.com/artist/14X4Rn0s4EuGtizL0l8IIw) | [Can't Deny](https://open.spotify.com/album/4pazCPqxyf0G5hgJ0dS6A6) | 3:44 |
 
 Snapshot ID: `AAAAAGprFDUKAF7g+Kh31bOwtQIhwzFY`

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 106493,
+  "num_followers": 106499,
   "original_name": "This Is Suzan & Freek",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axnrgAAAAAASjTN/+MNe2Jxnd20wjs8e",
+  "snapshot_id": "axs9AAAAAAAD2dEIMSCqORdBmvG1NH2I",
   "tracks": [
     {
       "added_at": null,
@@ -368,9 +368,9 @@
           "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
         }
       ],
-      "duration_ms": 229779,
-      "name": "Niemand",
-      "url": "https://open.spotify.com/track/1sbFk65JFwzBGGTMJln6dV"
+      "duration_ms": 139862,
+      "name": "Wat Nou Als Het Lukt?",
+      "url": "https://open.spotify.com/track/3QYKg3RR5qQcf8rlcRbgYR"
     },
     {
       "added_at": null,
@@ -791,22 +791,6 @@
       "duration_ms": 191666,
       "name": "Elke Keer - uit Liefde Voor Muziek",
       "url": "https://open.spotify.com/track/3pi2w1mCahYRU8ZzLmI3Im"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Pijnstiller",
-        "url": "https://open.spotify.com/album/5QM6B3t3Efdnq2X3vde6ml"
-      },
-      "artists": [
-        {
-          "name": "Suzan & Freek",
-          "url": "https://open.spotify.com/artist/77IW5ZK1smDQYYKDCQugXh"
-        }
-      ],
-      "duration_ms": 139862,
-      "name": "Wat Nou Als Het Lukt?",
-      "url": "https://open.spotify.com/track/3QYKg3RR5qQcf8rlcRbgYR"
     }
   ],
   "unique_name": "This Is Suzan & Freek",

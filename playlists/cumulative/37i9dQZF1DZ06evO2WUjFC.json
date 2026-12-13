@@ -1219,6 +1219,24 @@
     },
     {
       "album": {
+        "name": "El Hombre Alegre (En Vivo)",
+        "url": "https://open.spotify.com/album/62WPbSJMqdy7FVhAtmDcPi"
+      },
+      "artists": [
+        {
+          "name": "Danny Felix",
+          "url": "https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 286857,
+      "name": "El Hombre Alegre - En Vivo",
+      "url": "https://open.spotify.com/track/7A6yLVF0WteyEUbFI2zlxg"
+    },
+    {
+      "album": {
         "name": "CON LA COCHI [VOL II (EN VIVO)]",
         "url": "https://open.spotify.com/album/3WmaC3AjtOKrypdTmgOYqx"
       },
@@ -2524,7 +2542,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 230592,
       "name": "MORENITA DE OJOS NEGROS - En Vivo",
       "url": "https://open.spotify.com/track/3HRyn76JxRbwrLi8CeBwVr"

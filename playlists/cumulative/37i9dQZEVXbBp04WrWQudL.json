@@ -1336,7 +1336,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 421269,
       "name": "Choosin' Texas",
       "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
@@ -1430,7 +1430,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 356458,
       "name": "CLAVADO EN UN BAR - LIVE FROM RED ROCKS",
       "url": "https://open.spotify.com/track/6ooqcWmG5QFuVvITWe6zAM"
@@ -2048,7 +2048,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 215296,
       "name": "Dracula (with JENNIE) - Live from Boston",
       "url": "https://open.spotify.com/track/61Hlh57AXXnJkbkxuCopMG"
@@ -2687,6 +2687,28 @@
     },
     {
       "album": {
+        "name": "FLOREXER",
+        "url": "https://open.spotify.com/album/2wmTMtZkFO3JuXq2uH8bmI"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Silvestre Dangond",
+          "url": "https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207258,
+      "name": "FLOREXER",
+      "url": "https://open.spotify.com/track/12ldvny65ecQ0fDdl7zVmA"
+    },
+    {
+      "album": {
         "name": "FL\u00dcGEL",
         "url": "https://open.spotify.com/album/1oahypnnzw6Dfzx5bOB7zA"
       },
@@ -3176,7 +3198,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 273207,
       "name": "Hell Nah",
       "url": "https://open.spotify.com/track/0SnwV3ybEI5G93zD8OyYJo"
@@ -3390,7 +3412,7 @@
       ],
       "date_added": "2026-11-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 272322,
       "name": "I Feel It Coming",
       "url": "https://open.spotify.com/track/1OKSeE1sOwjtieiGRlypSc"
@@ -4230,7 +4252,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 157056,
       "name": "Let It Snow! Let It Snow! Let It Snow!",
       "url": "https://open.spotify.com/track/01Kq0MRHMXsO3Sq65fHXWn"
@@ -4248,7 +4270,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 128298,
       "name": "Let's Get Back",
       "url": "https://open.spotify.com/track/4dytFhGu7hQNseLaQ5DDll"
@@ -4604,7 +4626,7 @@
       ],
       "date_added": "2026-09-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 201850,
       "name": "Man I Need",
       "url": "https://open.spotify.com/track/5KM54A1t75yWCZdA9iEb1U"
@@ -6868,7 +6890,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 296608,
       "name": "Step Into Christmas",
       "url": "https://open.spotify.com/track/1l6QXpzHbu7UOtUJM6R3RQ"
@@ -6966,7 +6988,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 220228,
       "name": "stupid song - acoustic",
       "url": "https://open.spotify.com/track/6Frk5ICLnAsTMhQIGS3rJZ"
@@ -8268,6 +8290,24 @@
       "duration_ms": 162431,
       "name": "Zombieland (feat. Tony Boy, Capo Plaza & Skrilla)",
       "url": "https://open.spotify.com/track/6gjXtuZs4Hz4lLXpUEOrK5"
+    },
+    {
+      "album": {
+        "name": "\u00bfQu\u00e9 Dijimos?",
+        "url": "https://open.spotify.com/album/2TAZ4KvgLHFJcMbdUdNZp2"
+      },
+      "artists": [
+        {
+          "name": "Alfredo Olivas",
+          "url": "https://open.spotify.com/artist/5xYNmNkaWRqu3e5F4UXME8"
+        }
+      ],
+      "date_added": "2026-12-12",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188563,
+      "name": "\u00bfQu\u00e9 Dijimos?",
+      "url": "https://open.spotify.com/track/64QTomiEZaqzS5l5xjYgZ4"
     },
     {
       "album": {

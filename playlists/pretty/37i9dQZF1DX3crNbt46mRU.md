@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 
 > This week's top new releases, including Imagine Dragons, Lil Baby, Monet192, The Chainsmokers, ZAH1DE & many more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,638 likes - 84 songs - 4 hr 21 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,631 likes - 84 songs - 4 hr 21 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3crNbt46mRU.md) - [plain]
 | 44 | [Angst Angst Angst](https://open.spotify.com/track/1hQvD1rZlzBba4nh92ilFE) | [Leslie Clio](https://open.spotify.com/artist/2Z8ZYYqedbWaOlSsBRVlmQ) | [Angst Angst Angst](https://open.spotify.com/album/6jfbubQl4gZ8wwRnlheOLI) | 2:12 |
 | 45 | [Uninteressant](https://open.spotify.com/track/4ETgTGJgaCJ5jiLIhqSSEV) | [Lucio101](https://open.spotify.com/artist/4LwRgSkj7AJJTKLnEaHjMv), [Nizi19](https://open.spotify.com/artist/2IVvZIe3P9BMuCI6h48Bjg), [1019](https://open.spotify.com/artist/3r82jUxl7ThSdOhB90Qn6u) | [1019 Vol\. 2](https://open.spotify.com/album/41APFzHKFotFoxrQJ51PBN) | 2:17 |
 | 46 | [Y/N](https://open.spotify.com/track/3GwL3iySQSWxffCXenFqcN) | [Elle Coves](https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa) | [SECONDHAND SMOKE \(DELUXE\)](https://open.spotify.com/album/1XHPA0KCPhJ9gqAsZ6FyQV) | 3:53 |
-| 47 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [SOLIN](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
+| 47 | [Peach](https://open.spotify.com/track/4kxRtv7bM2QUeU9kzaHbn7) | [Vintage Culture](https://open.spotify.com/artist/28uJnu5EsrGml2tBd7y8ts), [Nariman](https://open.spotify.com/artist/2nfCSIlDMhDckP3xf3J0va), [solin](https://open.spotify.com/artist/03BunEkdOGRWY2GXl6O18i) | [Peach](https://open.spotify.com/album/1gtix0sU0lSQIg5CeZHCrw) | 3:30 |
 | 48 | [Christoph](https://open.spotify.com/track/7jIFHCglmtRZ4KbH8vqNuE) | [THE UNHEARD](https://open.spotify.com/artist/0Iq3SgvNFR5SpD6WVYtnga), [Savvy](https://open.spotify.com/artist/31PAzAvprOXLSA01ff7elC), [Katha Pauer](https://open.spotify.com/artist/2YxWusBgSh4BLJdypUbFbC) | [Christoph](https://open.spotify.com/album/2xVpSZQPsUYmgqWetGxcxW) | 4:30 |
 | 49 | [neuanfang](https://open.spotify.com/track/2nUHJRiNj1LKDf6qkjZEhp) | [Zackavelli](https://open.spotify.com/artist/3NSdRHaVCc4BOF0sbkgvZk), [Coolpacc](https://open.spotify.com/artist/3U1Aw7OsumFJHoPsk5qc60) | [neuanfang](https://open.spotify.com/album/25eJgAqIWlxmpuJSwjqE5a) | 2:11 |
 | 50 | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/track/22x1uAWt0amTjRIgCEl4hy) | [Bien](https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X), [Muni Long](https://open.spotify.com/artist/7tjVFCxJdwT4NdrTmjyjQ6) | [I'll Be Okay \(Pt\. 2\)](https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef) | 3:19 |

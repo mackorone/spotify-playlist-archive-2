@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-183 songs - 10 hr 0 min
+184 songs - 10 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -69,6 +69,7 @@
 | [El Caballero \(Live\)](https://open.spotify.com/track/5NW8DCHsFtv1BeV03FTAgT) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Live, Rancho Style](https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA) | 4:46 | 2024-01-29 |  |
 | [El Dueño Del Palenque \- En Vivo](https://open.spotify.com/track/0IEvJjweMTgzZwmtAmKmNN) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Fiesta Privada Desde El 602 \(En Vivo\)](https://open.spotify.com/album/2BMdhDB0AwzTxRoo8EQ2Te) | 3:57 | 2025-12-26 | 2026-12-09 |
 | [EL GAVILÁN](https://open.spotify.com/track/3DEyKgtG8Z1enjpfGDuETH) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [EL GAVILÁN](https://open.spotify.com/album/6Seu8jXab2lGU2CJ2Jofuu) | 4:28 | 2024-07-08 | 2024-08-25 |
+| [El Hombre Alegre \- En Vivo](https://open.spotify.com/track/7A6yLVF0WteyEUbFI2zlxg) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [El Hombre Alegre \(En Vivo\)](https://open.spotify.com/album/62WPbSJMqdy7FVhAtmDcPi) | 4:46 | 2026-12-13 |  |
 | [El Lokeron \- En Vivo](https://open.spotify.com/track/7o3xGMAKUq5qIEZpv7eqlg) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [CON LA COCHI \[VOL II \(EN VIVO\)\]](https://open.spotify.com/album/3WmaC3AjtOKrypdTmgOYqx) | 2:12 | 2025-01-12 |  |
 | [El Lunar](https://open.spotify.com/track/5bQO212Zuy5C0dZetIB6BB) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Códice](https://open.spotify.com/artist/20p8yriwsdlALnCz2xXLmZ), [Voces Del Rancho](https://open.spotify.com/artist/1fGlKY2s0o51QUA9gScpWR) | [El Lunar](https://open.spotify.com/album/5D6JdOEKLfQNWSu4xBI1hK) | 4:17 | 2026-03-08 |  |
 | [El Lunar \(Live\)](https://open.spotify.com/track/1fNRW0SWOuknGBp2y6cQhs) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Live, Rancho Style](https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA) | 4:54 | 2024-04-28 | 2026-03-08 |
@@ -132,7 +133,7 @@
 | [MI TIEMPO ES YA](https://open.spotify.com/track/3LXRN5pz0PAy4KL042chGz) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [12:34](https://open.spotify.com/album/7GhNtRAUiODAMJQyl8fa6b) | 2:39 | 2024-01-29 | 2025-01-22 |
 | [MIENTRAS VIVA \- En Vivo](https://open.spotify.com/track/3K50Dqm0LzWQZKhpr4BovV) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Kortez De Sinaloa](https://open.spotify.com/artist/7EvFqmaY1UeFqI9ZM03HST) | [EN VIVO DESDE EL VALLE](https://open.spotify.com/album/0NzRPrgHKt6Av8Pap9H5hW) | 2:46 | 2025-03-05 | 2025-04-06 |
 | [MORENITA DE OJOS NEGROS \- En Vivo](https://open.spotify.com/track/2PaUAO8aWudhEgmRgbWkMd) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Allegados](https://open.spotify.com/artist/7MZBmhd6drb9VL0CLRntt8) | [MORENITA DE OJOS NEGROS \(En Vivo\)](https://open.spotify.com/album/0iBtSzfx0uSe7FUlFEAvfM) | 3:50 | 2025-02-23 | 2025-04-22 |
-| [MORENITA DE OJOS NEGROS \- En Vivo](https://open.spotify.com/track/3HRyn76JxRbwrLi8CeBwVr) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Allegados](https://open.spotify.com/artist/7MZBmhd6drb9VL0CLRntt8) | [EN VIVO DESDE EL VALLE](https://open.spotify.com/album/3aAkifKjqkWLM7Tw4Ndq4b) | 3:50 | 2026-12-06 |  |
+| [MORENITA DE OJOS NEGROS \- En Vivo](https://open.spotify.com/track/3HRyn76JxRbwrLi8CeBwVr) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV), [Los Allegados](https://open.spotify.com/artist/7MZBmhd6drb9VL0CLRntt8) | [EN VIVO DESDE EL VALLE](https://open.spotify.com/album/3aAkifKjqkWLM7Tw4Ndq4b) | 3:50 | 2026-12-06 | 2026-12-13 |
 | [Morritas \- En Vivo](https://open.spotify.com/track/4FBCqhGaioQzi8MC8Z8IWa) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [CON LA COCHI \[VOL II \(EN VIVO\)\]](https://open.spotify.com/album/3WmaC3AjtOKrypdTmgOYqx) | 3:39 | 2025-01-12 |  |
 | [Mujer Mujer \(Live\)](https://open.spotify.com/track/2L7sRBdAp6d2W9rViQzZIg) | [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [Live, Rancho Style](https://open.spotify.com/album/7qt84cnhuRfW5dbufqY2RA) | 4:18 | 2024-01-29 | 2026-12-06 |
 | [Nave 727 \- En Vivo](https://open.spotify.com/track/5Zk59MAZxwbf6oMulM8P0k) | [Los Rojos](https://open.spotify.com/artist/4N76v8ETS7Q5sod9W0dgIo), [Danny Felix](https://open.spotify.com/artist/51pVYU9oIKHUb72Y0v8iVV) | [No Hay Pedo, Hay Peda \(En Vivo\)](https://open.spotify.com/album/5jaNQ9eqs1mTJwOsEunLY5) | 3:50 | 2024-01-29 | 2025-01-16 |

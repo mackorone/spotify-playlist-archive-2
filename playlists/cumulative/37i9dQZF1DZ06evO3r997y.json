@@ -214,7 +214,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 200853,
       "name": "Ao no Hitokoma",
       "url": "https://open.spotify.com/track/6tVSs7RA6pcQZmzLKIeTu4"
@@ -1122,6 +1122,24 @@
     {
       "album": {
         "name": "Kaleidoscope",
+        "url": "https://open.spotify.com/album/0PcUc7jSq3jpnS94QO50A5"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 262920,
+      "name": "Follow me!",
+      "url": "https://open.spotify.com/track/2pCpSAa0TiuqfKR7EN808F"
+    },
+    {
+      "album": {
+        "name": "Kaleidoscope",
         "url": "https://open.spotify.com/album/3TyoqTtXHujGQBJ9LAA32n"
       },
       "artists": [
@@ -1150,7 +1168,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 262920,
       "name": "Follow me!",
       "url": "https://open.spotify.com/track/53VABfq0LKJa6Ru7ZNaZAi"
@@ -2300,6 +2318,24 @@
     {
       "album": {
         "name": "Kaleidoscope",
+        "url": "https://open.spotify.com/album/5o8Az4q8AUSjePx5UCiPm8"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 251773,
+      "name": "V!vace",
+      "url": "https://open.spotify.com/track/06NDHdW5y0kZiNrMk69knd"
+    },
+    {
+      "album": {
+        "name": "Kaleidoscope",
         "url": "https://open.spotify.com/album/7sUJB7RcSlzbww6NLR3TyU"
       },
       "artists": [
@@ -2310,7 +2346,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 251773,
       "name": "V!vace",
       "url": "https://open.spotify.com/track/5YPWxhL7wOVsm6hP9XClnm"
@@ -2752,6 +2788,24 @@
       "duration_ms": 75517,
       "name": "\u771f\u5929\u4e0b\u596a\u53d6 ~\u771f\u5929\u4e0bDASH~",
       "url": "https://open.spotify.com/track/63SEyhu0E06OSBsoTNu8z4"
+    },
+    {
+      "album": {
+        "name": "Give Me Five!",
+        "url": "https://open.spotify.com/album/3Myo7dTzRsDBRKg4vo2mcW"
+      },
+      "artists": [
+        {
+          "name": "Akari Kito",
+          "url": "https://open.spotify.com/artist/5PFOljHpjdOGpyP34FGr8S"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 200853,
+      "name": "\u9752\u306e\u4e00\u30b3\u30de",
+      "url": "https://open.spotify.com/track/1by4qBYSNksXBnmZGEehZU"
     },
     {
       "album": {

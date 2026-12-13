@@ -1971,6 +1971,28 @@
     },
     {
       "album": {
+        "name": "Z\u00f3calo Cdmx - En Vivo Desde la Gran Tenochtitl\u00e1n",
+        "url": "https://open.spotify.com/album/5DuL9mt0IIbct4pZdNMDSy"
+      },
+      "artists": [
+        {
+          "name": "Out Of Control Army",
+          "url": "https://open.spotify.com/artist/71j95n0DvSMJIYUcTk3lQy"
+        },
+        {
+          "name": "Inspector",
+          "url": "https://open.spotify.com/artist/4OiCK9NnTWhakDIG57uBUA"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218039,
+      "name": "Two Tone Fever - En Vivo",
+      "url": "https://open.spotify.com/track/3KYqxHLxNDj48Hz7GD3e0s"
+    },
+    {
+      "album": {
         "name": "Blanco y Negro",
         "url": "https://open.spotify.com/album/7qhAkyX27LQoUTrveQmika"
       },
@@ -1982,7 +2004,7 @@
       ],
       "date_added": "2026-01-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 254813,
       "name": "Vampiros en la Tierra",
       "url": "https://open.spotify.com/track/3suoE5t6CyOuoNnDDU9Vyn"

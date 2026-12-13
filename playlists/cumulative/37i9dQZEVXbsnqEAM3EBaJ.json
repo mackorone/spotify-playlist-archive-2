@@ -4744,7 +4744,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 375658,
       "name": "All Grounds Zeroed",
       "url": "https://open.spotify.com/track/5aUE7bVVg91VJgxWyFOxnp"
@@ -6262,7 +6262,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 208440,
       "name": "Another Day Once Called Tomorrow",
       "url": "https://open.spotify.com/track/5CjrJocSlHhAAzW30O9kNL"
@@ -8816,7 +8816,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 290627,
       "name": "Became Communication",
       "url": "https://open.spotify.com/track/4rU1GAuD3g3uUiLdKBmrXq"
@@ -11410,7 +11410,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 172120,
       "name": "Breakin' Up",
       "url": "https://open.spotify.com/track/3KDGxA6lixuBmwHWpirVch"
@@ -19168,7 +19168,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 171493,
       "name": "Dimples",
       "url": "https://open.spotify.com/track/3McLaUzQM3Y87GQuHQfUuD"
@@ -19190,10 +19190,32 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 301682,
       "name": "Dirty Keys (The Sea Cures Everything)",
       "url": "https://open.spotify.com/track/2CLaqzzA162G1INPakxi1J"
+    },
+    {
+      "album": {
+        "name": "Dirty Keys",
+        "url": "https://open.spotify.com/album/2XqkjDXlVCk2VnZHBHiQ6f"
+      },
+      "artists": [
+        {
+          "name": "Page McConnell",
+          "url": "https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE"
+        },
+        {
+          "name": "Iggy Pop",
+          "url": "https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 301682,
+      "name": "Dirty Keys (The Sea Cures Everything)",
+      "url": "https://open.spotify.com/track/4t2K4CVbMbnMfl5VHNlwaP"
     },
     {
       "album": {
@@ -19830,7 +19852,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 321914,
       "name": "Doing The Best That I Can (Arena Mix) - From The Hunger Games: Sunrise on the Reaping - The Album",
       "url": "https://open.spotify.com/track/4OuzwmVeDMIqtrnyovu42j"
@@ -20320,7 +20342,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 79663,
       "name": "Don't Tread On Me",
       "url": "https://open.spotify.com/track/7EKzLAOqUn7Qi2xD3yUvqf"
@@ -20442,7 +20464,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 223045,
       "name": "Doomsday Generation (Slacker For The Ages) [feat. Walter Schreifels]",
       "url": "https://open.spotify.com/track/5342n3vYxQg9xjdnbx3Ery"
@@ -23682,7 +23704,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 228000,
       "name": "Entangled",
       "url": "https://open.spotify.com/track/3rCXzepVNVo4S7WsW01Qse"
@@ -23834,7 +23856,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 207368,
       "name": "Equilibrar la Balanza (Oops I did It)",
       "url": "https://open.spotify.com/track/42TyvbFEvrA4HLqSe170tS"
@@ -35902,7 +35924,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 207935,
       "name": "I'll Be Your Handbag",
       "url": "https://open.spotify.com/track/2myDRgWPoTJwwdRphkoRLz"
@@ -45936,7 +45958,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 207129,
       "name": "Love, Light and Peace",
       "url": "https://open.spotify.com/track/7I8alXHoJusAZgtlibuM7m"
@@ -48026,7 +48048,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 299586,
       "name": "Memo Rex",
       "url": "https://open.spotify.com/track/52D2NuqHkV27geX26tClcx"
@@ -51086,7 +51108,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 250060,
       "name": "NAUFRAGIO INTERMITENTE",
       "url": "https://open.spotify.com/track/07sc69zKpKkuRx2IcuhdAt"
@@ -51152,7 +51174,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 246520,
       "name": "Naughty List",
       "url": "https://open.spotify.com/track/1ec96JoG3UT55CBAzwYVoi"
@@ -64214,7 +64236,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 226823,
       "name": "Sammumaton (Vain el\u00e4m\u00e4\u00e4 kausi 17)",
       "url": "https://open.spotify.com/track/0ofi3zyd16jt2aPx1sWmsL"
@@ -67432,10 +67454,28 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 233452,
       "name": "Slagt",
       "url": "https://open.spotify.com/track/4BYkjLZwnWsaxAEyrityaw"
+    },
+    {
+      "album": {
+        "name": "Sagas",
+        "url": "https://open.spotify.com/album/6U8JQ3mHpHp3MTp91jjTUX"
+      },
+      "artists": [
+        {
+          "name": "Heilung",
+          "url": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 233452,
+      "name": "Slagt",
+      "url": "https://open.spotify.com/track/5y7VR6PJUnRwwxQdZXuplv"
     },
     {
       "album": {
@@ -69014,7 +69054,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 273906,
       "name": "Song From A Secret Garden - The Orchestral Music Of Secret Garden",
       "url": "https://open.spotify.com/track/5k9cNFZjBS6wi8miYbP7Fo"
@@ -69722,7 +69762,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 312264,
       "name": "Speaking In Tongues",
       "url": "https://open.spotify.com/track/6uj5FZMjF36UMrid8WoG6d"
@@ -71060,7 +71100,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 164332,
       "name": "Street Player (ESSED Remix)",
       "url": "https://open.spotify.com/track/6TtVu3UO75uS0V9r2D1wgq"
@@ -74046,7 +74086,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 248193,
       "name": "Thank God It's Christmas... Again! - Radio Edit",
       "url": "https://open.spotify.com/track/5AFPpQ03x63NKgIcFuE95r"
@@ -75380,6 +75420,24 @@
       "duration_ms": 184354,
       "name": "The Fifth Guardian - Live at The Symphonic Synergy",
       "url": "https://open.spotify.com/track/4r150d89INPXsvLUmAPrkv"
+    },
+    {
+      "album": {
+        "name": "The Lucifer Principle (Redux)",
+        "url": "https://open.spotify.com/album/6TH5V169k3reLlTxw1edfa"
+      },
+      "artists": [
+        {
+          "name": "Panzerfaust",
+          "url": "https://open.spotify.com/artist/39THyu7mxjdqTKk4zHGjrb"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 449272,
+      "name": "The First Con Man, the First Fool - Redux",
+      "url": "https://open.spotify.com/track/0OaVi5DJJJmI7qr1Pcl4KT"
     },
     {
       "album": {
@@ -79644,7 +79702,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 268058,
       "name": "Through Fire & Ashes",
       "url": "https://open.spotify.com/track/6zXOb0twqoNTKfhckpzvjj"
@@ -81464,7 +81522,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 251800,
       "name": "Trouble Shooter - Live: O2 Arena, London \u2013 October 29, 2016",
       "url": "https://open.spotify.com/track/7B1mClEw0rgL6kzaAaxKUy"
@@ -83356,7 +83414,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 439773,
       "name": "Urworte: IV. Ananke: N\u00f6tigung \u2014",
       "url": "https://open.spotify.com/track/1ooXe8PInJOr6qnDoUR61B"
@@ -83506,7 +83564,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 170192,
       "name": "VAMPIRES & PARASITES",
       "url": "https://open.spotify.com/track/5hykZgF3bg4YtCSkGCf3OP"
@@ -84266,7 +84324,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 271960,
       "name": "Violin Concerto in E Major, Op. 8, No. 1, RV 269 \"La Primavera\": 3. Allegro (Danza pastorale)",
       "url": "https://open.spotify.com/track/7Dvu77uBchK5fRa91eTLnf"
@@ -88392,7 +88450,7 @@
       ],
       "date_added": "2026-11-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-13",
       "duration_ms": 252558,
       "name": "With Me - First Dance Version",
       "url": "https://open.spotify.com/track/00xk45HOgAyStA7KcgspzT"
@@ -89758,6 +89816,24 @@
       "duration_ms": 285056,
       "name": "You're Not Alone - Live",
       "url": "https://open.spotify.com/track/4r7F2pBLRLV8qdx12kE11J"
+    },
+    {
+      "album": {
+        "name": "Boom Boom The Ultimate Animals",
+        "url": "https://open.spotify.com/album/4yAl4uz6eEVXm0ApV3cjCF"
+      },
+      "artists": [
+        {
+          "name": "The Animals",
+          "url": "https://open.spotify.com/artist/3ICflSq6ZgYAIrm2CTkfVP"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172320,
+      "name": "You're On My Mind",
+      "url": "https://open.spotify.com/track/23ZGW1Bk8zmDdOzAn00FqG"
     },
     {
       "album": {
