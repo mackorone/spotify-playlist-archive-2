@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jlzMTQ2PY5.md) - [plain]
 
 > Escape with these melodic liquid drum & bass beats
 
-[Spotify](https://open.spotify.com/user/spotify) - 144,539 likes - 50 songs - 3 hr 13 min
+[Spotify](https://open.spotify.com/user/spotify) - 144,560 likes - 50 songs - 3 hr 13 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -36,8 +36,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1jlzMTQ2PY5.md) - [plain]
 | 26 | [Lakota \- LSB Remix](https://open.spotify.com/track/1cuOFKTqv183kejS7kX1tS) | [Technimatic](https://open.spotify.com/artist/1LhB1j0Zq3tjBeG3k8gq7V), [LSB](https://open.spotify.com/artist/7M5ogsZnEm96Va8wLKvftN), [A Little Sound](https://open.spotify.com/artist/1Jv2F8VFJsSr2XKte0vpbQ) | [Lakota \(LSB Remix\)](https://open.spotify.com/album/3lECU226QLGeyEhjhmH83D) | 4:47 |
 | 27 | [Visions](https://open.spotify.com/track/1cUMjhHLPqZv7JVepLWx0I) | [Particle](https://open.spotify.com/artist/7rLJelomw75vyEpt1HwwP0) | [Visions](https://open.spotify.com/album/2eUc1a27dfnotXM45YipvI) | 4:12 |
 | 28 | [Roam](https://open.spotify.com/track/7KMxu4DECxwktb26HUAX5Y) | [Etherwood](https://open.spotify.com/artist/3GEUIa3Z0Qlivy3EcJm5RX), [Lottie Jones](https://open.spotify.com/artist/5dScLouYq1Xn2eUlzlpusx) | [Roam](https://open.spotify.com/album/1KvEa6mcPlaPQdh0ilJDxi) | 3:33 |
-| 29 | [Broken Jazz](https://open.spotify.com/track/0CWSzMoWIwmQCkMSnzvTzv) | [Takuya Nakamura](https://open.spotify.com/artist/2dsG3u5vUZSGpQGEsq1unH), [Tim Reaper](https://open.spotify.com/artist/03KZUWKQujlCcgEdcrkvWd) | [Broken Jazz](https://open.spotify.com/album/6hCzUwLQGD2Z6sxGEz8AYv) | 4:23 |
-| 30 | [Angel](https://open.spotify.com/track/4FtJFhfo4HI2BapCYunmJs) | [Goldie](https://open.spotify.com/artist/2SYqJ3uDLLXZNyZdLKBy4M) | [Timeless](https://open.spotify.com/album/67HPieOqDZ6G7WOM09Egbk) | 4:58 |
+| 29 | [Angel](https://open.spotify.com/track/4FtJFhfo4HI2BapCYunmJs) | [Goldie](https://open.spotify.com/artist/2SYqJ3uDLLXZNyZdLKBy4M) | [Timeless](https://open.spotify.com/album/67HPieOqDZ6G7WOM09Egbk) | 4:58 |
+| 30 | [Broken Jazz](https://open.spotify.com/track/0CWSzMoWIwmQCkMSnzvTzv) | [Takuya Nakamura](https://open.spotify.com/artist/2dsG3u5vUZSGpQGEsq1unH), [Tim Reaper](https://open.spotify.com/artist/03KZUWKQujlCcgEdcrkvWd) | [Broken Jazz](https://open.spotify.com/album/6hCzUwLQGD2Z6sxGEz8AYv) | 4:23 |
 | 31 | [Lovebombs](https://open.spotify.com/track/0XC1E7JdINwIbX94uT5YkU) | [London Elektricity](https://open.spotify.com/artist/4CbuwI3bEF7gQOwpxBKtal), [Catching Cairo](https://open.spotify.com/artist/1MW1wqNtF2hNgsPfGDhrHB), [Dunk](https://open.spotify.com/artist/3to9W3JX4kSmj4TEGlKiDS) | [Lunatics & Legends](https://open.spotify.com/album/3ykaR3X0wfsHG0JFxrmfFP) | 4:17 |
 | 32 | [Seal The Deal](https://open.spotify.com/track/3KaMkTX5m126lYdEj5Dw3X) | [BCee](https://open.spotify.com/artist/3wdwWQXJbqpJJbMdp7KfEJ) | [Seal The Deal](https://open.spotify.com/album/5Is6E5PlqwrxdkYnSVZECQ) | 4:30 |
 | 33 | [1111](https://open.spotify.com/track/7hpn3AQMtqc69qONY67o6E) | [Etherwood](https://open.spotify.com/artist/3GEUIa3Z0Qlivy3EcJm5RX) | [1111](https://open.spotify.com/album/3o9foDPdVqXvYcx4rchgG9) | 4:33 |

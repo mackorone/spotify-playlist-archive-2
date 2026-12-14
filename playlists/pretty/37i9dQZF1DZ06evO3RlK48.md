@@ -45,4 +45,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO3RlK48.md) - [plain]
 | 35 | [GAY \- MUNA Remix](https://open.spotify.com/track/7HeVrWQJsirlXskgsjRP2s) | [Meg Stalter](https://open.spotify.com/artist/2uz4LewowsAwg9k88MRDzG), [MUNA](https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn) | [CRAVE](https://open.spotify.com/album/1NTxx4EcslkUHBrpvj27GW) | 2:59 |
 | 36 | [Everything](https://open.spotify.com/track/7amhPuxeGqyhpSuBfkx9lO) | [MUNA](https://open.spotify.com/artist/6xdRb2GypJ7DqnWAI2mHGn) | [About U](https://open.spotify.com/album/0mfj2MrZptbPw7K5Wo4ikY) | 4:06 |
 
-Snapshot ID: `axs9AAAAAAAun8lf1W+P/WFVu7M5D0AV`
+Snapshot ID: `axyOgAAAAADUPWf1SD7HuX4hbjPontuT`

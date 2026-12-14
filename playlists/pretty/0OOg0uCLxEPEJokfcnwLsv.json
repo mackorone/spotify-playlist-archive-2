@@ -1,12 +1,12 @@
 {
   "description": "These are some independent rock bands you need to hear.",
-  "num_followers": 1533,
+  "num_followers": 1549,
   "original_name": "Unsigned Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAHfLax2rDvQ+oKPkVGx98qWNOkq7uo",
+  "snapshot_id": "AAAHghVXstLHb1l7WPIw7pCVjgdWqqui",
   "tracks": [
     {
       "added_at": "2026-08-18 04:07:14",
@@ -1443,6 +1443,102 @@
       "duration_ms": 222640,
       "name": "Reluctant Gods",
       "url": "https://open.spotify.com/track/2uM1I7M7Ro7iRMAQwN6FKA"
+    },
+    {
+      "added_at": "2026-12-13 16:50:41",
+      "album": {
+        "name": "Long Way Back",
+        "url": "https://open.spotify.com/album/69LFgCAV86GGkkVkBABtTG"
+      },
+      "artists": [
+        {
+          "name": "Sweet Electric",
+          "url": "https://open.spotify.com/artist/2I2JaAstxZhlU1fmnRZSEm"
+        }
+      ],
+      "duration_ms": 232920,
+      "name": "Long Way Back",
+      "url": "https://open.spotify.com/track/5KzTKN4TB4pPsMLQMuzUAr"
+    },
+    {
+      "added_at": "2026-12-13 16:52:10",
+      "album": {
+        "name": "Good Citizen",
+        "url": "https://open.spotify.com/album/2eGRrRqiki6XwavKJRaE2s"
+      },
+      "artists": [
+        {
+          "name": "LIGHTNING GUSTO",
+          "url": "https://open.spotify.com/artist/3pb57MwbWCOuP4GXMq2ngs"
+        }
+      ],
+      "duration_ms": 231984,
+      "name": "Good Citizen",
+      "url": "https://open.spotify.com/track/5hySe7Qq2mcvM6BjkVH8il"
+    },
+    {
+      "added_at": "2026-12-13 17:54:38",
+      "album": {
+        "name": "sparkles",
+        "url": "https://open.spotify.com/album/1iFXnOBQejkpHOsFJcPZ2n"
+      },
+      "artists": [
+        {
+          "name": "hideaways.",
+          "url": "https://open.spotify.com/artist/69GTkLWVatpJWSJlmKNdUG"
+        }
+      ],
+      "duration_ms": 246000,
+      "name": "sparkles",
+      "url": "https://open.spotify.com/track/2USvuzXtQIR05I6kP7IEt6"
+    },
+    {
+      "added_at": "2026-12-13 18:00:34",
+      "album": {
+        "name": "Burden",
+        "url": "https://open.spotify.com/album/2ZQogt3Tl8FayEKXNx0KR8"
+      },
+      "artists": [
+        {
+          "name": "The Kiffs",
+          "url": "https://open.spotify.com/artist/3xZRG3IdVeo6jeVNitBYeX"
+        }
+      ],
+      "duration_ms": 252746,
+      "name": "Burden",
+      "url": "https://open.spotify.com/track/7wtz2OrBGsiq4Hs07fCAo6"
+    },
+    {
+      "added_at": "2026-12-13 18:04:44",
+      "album": {
+        "name": "Nights Into Days",
+        "url": "https://open.spotify.com/album/1F2tD3nAMioevG0dKprvaA"
+      },
+      "artists": [
+        {
+          "name": "Xellay",
+          "url": "https://open.spotify.com/artist/2BchMZ58NcNDLLerRnF0NR"
+        }
+      ],
+      "duration_ms": 191250,
+      "name": "Nights Into Days",
+      "url": "https://open.spotify.com/track/5EAF8yTW6L37IFpr3Vilyc"
+    },
+    {
+      "added_at": "2026-12-13 20:00:47",
+      "album": {
+        "name": "If the Lights Go Out",
+        "url": "https://open.spotify.com/album/4BhS3KPFMiUUCFSk6u6pfv"
+      },
+      "artists": [
+        {
+          "name": "No Promises",
+          "url": "https://open.spotify.com/artist/3omWGSxvLutpW1CqPb0FSO"
+        }
+      ],
+      "duration_ms": 293863,
+      "name": "If the Lights Go Out",
+      "url": "https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN"
     }
   ],
   "unique_name": "Unsigned Rock",

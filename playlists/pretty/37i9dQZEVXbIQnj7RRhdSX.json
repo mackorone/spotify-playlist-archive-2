@@ -1,15 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Italy.",
-  "num_followers": 1085783,
+  "num_followers": 1085755,
   "original_name": "Top 50 - Italy",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MrE3MAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MrKUaAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "Acqua Santa",
         "url": "https://open.spotify.com/album/1Blphk1hGTfQR2jqT5xoO2"
@@ -25,7 +25,7 @@
       "url": "https://open.spotify.com/track/6HsjIddCDjQHW9GwIFLz22"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "PUROSANGUE",
         "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
@@ -49,63 +49,175 @@
       "url": "https://open.spotify.com/track/2tmwbR99VkM2oJ2dWZ8Vx4"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+        "name": "PUROSANGUE",
+        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
       },
       "artists": [
         {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
+          "name": "Sfera Ebbasta",
+          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
+        }
+      ],
+      "duration_ms": 200994,
+      "name": "800 cv",
+      "url": "https://open.spotify.com/track/5enru95abMUdvoZGqaWqjL"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "PUROSANGUE",
+        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
+      },
+      "artists": [
         {
-          "name": "Tony Boy",
-          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
-        },
+          "name": "Sfera Ebbasta",
+          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
+        }
+      ],
+      "duration_ms": 199322,
+      "name": "Non guardarmi cos\u00ec",
+      "url": "https://open.spotify.com/track/1WM7v9ZYHlo8jGT8iObOhw"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+      },
+      "artists": [
         {
-          "name": "Artie 5ive",
-          "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
-        },
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "TUTTO \u00c8 POSSIBILE - ATTO II",
+        "url": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
+      },
+      "artists": [
+        {
+          "name": "Geolier",
+          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
+        }
+      ],
+      "duration_ms": 180000,
+      "name": "CANZONE D'AMORE",
+      "url": "https://open.spotify.com/track/4y6dL9H2C3XKnGSVzeEq5D"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "PUROSANGUE",
+        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
+      },
+      "artists": [
+        {
+          "name": "Sfera Ebbasta",
+          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
+        }
+      ],
+      "duration_ms": 229322,
+      "name": "Lontano",
+      "url": "https://open.spotify.com/track/4N2JequQMXHzZnJh0chyRj"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "LAST CHRISTMAS",
+        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
+      },
+      "artists": [
+        {
+          "name": "Wham!",
+          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        }
+      ],
+      "duration_ms": 262960,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Anche gli Eroi Muoiono Post Mortem",
+        "url": "https://open.spotify.com/album/24tiscrrWYilMz3h3DCXYO"
+      },
+      "artists": [
         {
           "name": "Kid Yugi",
           "url": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca"
         }
       ],
-      "duration_ms": 212093,
-      "name": "GENITORI (feat. Tony Boy, Artie 5ive, Kid Yugi)",
-      "url": "https://open.spotify.com/track/1cbYqyNuwTrzjcRfLr8mNo"
+      "duration_ms": 206210,
+      "name": "Sentire La Musica",
+      "url": "https://open.spotify.com/track/70m2SuBHRCkxVpgqpXZPDk"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+        "name": "PUROSANGUE",
+        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
       },
       "artists": [
         {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Artie 5ive",
-          "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
-        },
-        {
-          "name": "Gu\u00e8",
-          "url": "https://open.spotify.com/artist/7F2utINZ6tSokSiZTQBE27"
-        },
-        {
-          "name": "Jake La Furia",
-          "url": "https://open.spotify.com/artist/6JFRI91YaCXREGQYzHSnUH"
+          "name": "Sfera Ebbasta",
+          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
         }
       ],
-      "duration_ms": 187346,
-      "name": "SILK ROAD (feat. Artie 5ive, Gu\u00e8, Jake La Furia)",
-      "url": "https://open.spotify.com/track/65mFtMgnv4Utz3sCipiGh6"
+      "duration_ms": 228000,
+      "name": "Purosangue",
+      "url": "https://open.spotify.com/track/2PGcxFm284PpdW3xAbxt1h"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
+      },
+      "artists": [
+        {
+          "name": "Bobby Helms",
+          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "duration_ms": 130973,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "TUTTO \u00c8 POSSIBILE - ATTO II",
+        "url": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
+      },
+      "artists": [
+        {
+          "name": "Geolier",
+          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
+        },
+        {
+          "name": "Sfera Ebbasta",
+          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
+        },
+        {
+          "name": "ANNA",
+          "url": "https://open.spotify.com/artist/7K80yOTC0Id95gRaOxDG5u"
+        }
+      ],
+      "duration_ms": 211250,
+      "name": "2 GIORNI DI FILA (feat. Sfera Ebbasta, ANNA)",
+      "url": "https://open.spotify.com/track/6Q6ixu5s495qc6SeY6R5gN"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -137,323 +249,7 @@
       "url": "https://open.spotify.com/track/2kg6Iin5TUKLfNWFVpoagK"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Geolier",
-          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
-        }
-      ],
-      "duration_ms": 209361,
-      "name": "RIONE (feat. Geolier)",
-      "url": "https://open.spotify.com/track/00GbL4UEayvTmuRviSuQ2h"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "PUROSANGUE",
-        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
-      },
-      "artists": [
-        {
-          "name": "Sfera Ebbasta",
-          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
-        }
-      ],
-      "duration_ms": 200994,
-      "name": "800 cv",
-      "url": "https://open.spotify.com/track/5enru95abMUdvoZGqaWqjL"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Capo Plaza",
-          "url": "https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n"
-        },
-        {
-          "name": "Nerissima Serpe",
-          "url": "https://open.spotify.com/artist/08ppjXEpROUgrG1X0DEquB"
-        }
-      ],
-      "duration_ms": 184173,
-      "name": "NEVER (feat. Capo Plaza, Nerissima Serpe)",
-      "url": "https://open.spotify.com/track/7aPZHlytvtvivm7ImWcySq"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Artie 5ive",
-          "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
-        },
-        {
-          "name": "Nerissima Serpe",
-          "url": "https://open.spotify.com/artist/08ppjXEpROUgrG1X0DEquB"
-        },
-        {
-          "name": "Papa V",
-          "url": "https://open.spotify.com/artist/0vAALEhfbmllIOX1t7k5KU"
-        }
-      ],
-      "duration_ms": 168293,
-      "name": "GIOCO DELL'OCA (feat. Artie 5ive, Nerissima Serpe, Papa V)",
-      "url": "https://open.spotify.com/track/6sYwgBOGSrxgfk9UJs0LRf"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Jake La Furia",
-          "url": "https://open.spotify.com/artist/6JFRI91YaCXREGQYzHSnUH"
-        },
-        {
-          "name": "Promessa",
-          "url": "https://open.spotify.com/artist/57XSE1wSSI6Xnpx6LMWAKN"
-        },
-        {
-          "name": "Frah Quintale",
-          "url": "https://open.spotify.com/artist/7BgEOZ9w3Y4IMShXTMu1nN"
-        }
-      ],
-      "duration_ms": 170106,
-      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
-      "url": "https://open.spotify.com/track/5u1uqhYrZQNe1YtKhacr2a"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "22simba",
-          "url": "https://open.spotify.com/artist/4Xsf5hhfIyhTgiVymlPLA7"
-        },
-        {
-          "name": "Tedua",
-          "url": "https://open.spotify.com/artist/1AgAVqo74e2q4FVvg0xpT7"
-        }
-      ],
-      "duration_ms": 244413,
-      "name": "CI SAR\u00d2 (feat. 22simba, Tedua)",
-      "url": "https://open.spotify.com/track/3MnDwNKQcKWkWqIu1qzJXE"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "PUROSANGUE",
-        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
-      },
-      "artists": [
-        {
-          "name": "Sfera Ebbasta",
-          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
-        }
-      ],
-      "duration_ms": 199322,
-      "name": "Non guardarmi cos\u00ec",
-      "url": "https://open.spotify.com/track/1WM7v9ZYHlo8jGT8iObOhw"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "PUROSANGUE",
-        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
-      },
-      "artists": [
-        {
-          "name": "Sfera Ebbasta",
-          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
-        }
-      ],
-      "duration_ms": 229322,
-      "name": "Lontano",
-      "url": "https://open.spotify.com/track/4N2JequQMXHzZnJh0chyRj"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Glocky",
-          "url": "https://open.spotify.com/artist/6frLp49xcNeQN6QYYrbSw7"
-        }
-      ],
-      "duration_ms": 125493,
-      "name": "UZI (feat. Glocky)",
-      "url": "https://open.spotify.com/track/5LomumiRKKSCMvzAp0dW3m"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Nerissima Serpe",
-          "url": "https://open.spotify.com/artist/08ppjXEpROUgrG1X0DEquB"
-        },
-        {
-          "name": "Khodi",
-          "url": "https://open.spotify.com/artist/27P9ESA6J25Jzye2CGWg1n"
-        },
-        {
-          "name": "Kid Yugi",
-          "url": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca"
-        }
-      ],
-      "duration_ms": 211413,
-      "name": "ZANZA PETTINATO (feat. Khodi, Nerissima Serpe) / SHABOO (feat. Kid Yugi)",
-      "url": "https://open.spotify.com/track/6GWrA7rkUJ3c3SsTwIvlx6"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "18K",
-          "url": "https://open.spotify.com/artist/5PVCzkHVhVLRLadPdJUdXB"
-        },
-        {
-          "name": "Macello",
-          "url": "https://open.spotify.com/artist/3DzlFEEKyk4jj7FuYnJSZZ"
-        }
-      ],
-      "duration_ms": 152093,
-      "name": "K & W (feat. 18K, Macello)",
-      "url": "https://open.spotify.com/track/6fy4eT1aETv4DXppKuGxrw"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "TUTTO \u00c8 POSSIBILE - ATTO II",
-        "url": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
-      },
-      "artists": [
-        {
-          "name": "Geolier",
-          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "CANZONE D'AMORE",
-      "url": "https://open.spotify.com/track/4y6dL9H2C3XKnGSVzeEq5D"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "Anche gli Eroi Muoiono Post Mortem",
-        "url": "https://open.spotify.com/album/24tiscrrWYilMz3h3DCXYO"
-      },
-      "artists": [
-        {
-          "name": "Kid Yugi",
-          "url": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca"
-        }
-      ],
-      "duration_ms": 206210,
-      "name": "Sentire La Musica",
-      "url": "https://open.spotify.com/track/70m2SuBHRCkxVpgqpXZPDk"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "PUROSANGUE",
-        "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
-      },
-      "artists": [
-        {
-          "name": "Sfera Ebbasta",
-          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
-        }
-      ],
-      "duration_ms": 228000,
-      "name": "Purosangue",
-      "url": "https://open.spotify.com/track/2PGcxFm284PpdW3xAbxt1h"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Madame",
-          "url": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3"
-        },
-        {
-          "name": "Ele A",
-          "url": "https://open.spotify.com/artist/2p8QkcgkfvIcUTpudqcqRM"
-        }
-      ],
-      "duration_ms": 182066,
-      "name": "LUCKY BOY (feat. Madame, Ele A)",
-      "url": "https://open.spotify.com/track/5nRXcawnaN7zniqZXqfIl0"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "PUROSANGUE",
         "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
@@ -473,23 +269,7 @@
       "url": "https://open.spotify.com/track/3QiRgLsRUWrErKPrWiD3NS"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "Merry Christmas",
-        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
-      },
-      "artists": [
-        {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
-        }
-      ],
-      "duration_ms": 241562,
-      "name": "All I Want for Christmas Is You",
-      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -500,68 +280,72 @@
           "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
         },
         {
-          "name": "Promessa",
-          "url": "https://open.spotify.com/artist/57XSE1wSSI6Xnpx6LMWAKN"
-        },
-        {
-          "name": "Tedua",
-          "url": "https://open.spotify.com/artist/1AgAVqo74e2q4FVvg0xpT7"
-        },
-        {
-          "name": "Paky",
-          "url": "https://open.spotify.com/artist/1KQJOTeIMbixtnSWY4sYs2"
-        }
-      ],
-      "duration_ms": 191240,
-      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
-      "url": "https://open.spotify.com/track/4wGJBNpa87qZK3zv4XAmd6"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Sayf",
-          "url": "https://open.spotify.com/artist/3HAwumPgGOSXlZSyGWuLhB"
-        },
-        {
-          "name": "Ernia",
-          "url": "https://open.spotify.com/artist/3fhMfkPPzksWuw0hEm4ldm"
-        }
-      ],
-      "duration_ms": 186666,
-      "name": "MEDICINA (feat. Sayf, Ernia)",
-      "url": "https://open.spotify.com/track/5Jk5O5EysfAvyVeA0Al3Ac"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+          "name": "Tony Boy",
+          "url": "https://open.spotify.com/artist/6PsQc21YZU7WNfiODG69Qk"
         },
         {
           "name": "Artie 5ive",
           "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
+        },
+        {
+          "name": "Kid Yugi",
+          "url": "https://open.spotify.com/artist/0EUR8jz8L936AEbV2Spkca"
         }
       ],
-      "duration_ms": 198746,
-      "name": "PASSI (feat. Artie 5ive)",
-      "url": "https://open.spotify.com/track/4vPxRa0x4Vf2bq2WC1azfu"
+      "duration_ms": 212093,
+      "name": "GENITORI (feat. Tony Boy, Artie 5ive, Kid Yugi)",
+      "url": "https://open.spotify.com/track/1cbYqyNuwTrzjcRfLr8mNo"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 165900,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 229638,
+      "name": "Underneath the Tree",
+      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Merry Christmas From Brenda Lee",
+        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
+      },
+      "artists": [
+        {
+          "name": "Brenda Lee",
+          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "duration_ms": 126266,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "PUROSANGUE",
         "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
@@ -577,47 +361,7 @@
       "url": "https://open.spotify.com/track/1A19Rhn0eiTnzv5roFgXXU"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "TUTTO \u00c8 POSSIBILE - ATTO II",
-        "url": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
-      },
-      "artists": [
-        {
-          "name": "Geolier",
-          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
-        },
-        {
-          "name": "Sfera Ebbasta",
-          "url": "https://open.spotify.com/artist/23TFHmajVfBtlRx5MXqgoz"
-        },
-        {
-          "name": "ANNA",
-          "url": "https://open.spotify.com/artist/7K80yOTC0Id95gRaOxDG5u"
-        }
-      ],
-      "duration_ms": 211250,
-      "name": "2 GIORNI DI FILA (feat. Sfera Ebbasta, ANNA)",
-      "url": "https://open.spotify.com/track/6Q6ixu5s495qc6SeY6R5gN"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "LAST CHRISTMAS",
-        "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
-      },
-      "artists": [
-        {
-          "name": "Wham!",
-          "url": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
-        }
-      ],
-      "duration_ms": 262960,
-      "name": "Last Christmas",
-      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "SILK ROAD",
         "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
@@ -628,80 +372,40 @@
           "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
         },
         {
-          "name": "Khodi",
-          "url": "https://open.spotify.com/artist/27P9ESA6J25Jzye2CGWg1n"
-        },
-        {
-          "name": "Promessa",
-          "url": "https://open.spotify.com/artist/57XSE1wSSI6Xnpx6LMWAKN"
-        },
-        {
-          "name": "Lubi",
-          "url": "https://open.spotify.com/artist/6RS8ydeeuOdtRNMI6sdWQy"
-        },
-        {
-          "name": "Noyz Narcos",
-          "url": "https://open.spotify.com/artist/49UAapOfpOg1ZOU4xf2NgY"
-        }
-      ],
-      "duration_ms": 238586,
-      "name": "BIN LADEN (feat. Khodi, Promessa, Lubi) / KETAMA RIF (feat. Noyz Narcos)",
-      "url": "https://open.spotify.com/track/6K5XEyoRyenGz8CRCpfIrI"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
-      },
-      "artists": [
-        {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Alkhazar",
-          "url": "https://open.spotify.com/artist/5LYMIHEN7B3C9cm7lSENKF"
+          "name": "Artie 5ive",
+          "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
         },
         {
           "name": "Gu\u00e8",
           "url": "https://open.spotify.com/artist/7F2utINZ6tSokSiZTQBE27"
         },
         {
-          "name": "Speranza",
-          "url": "https://open.spotify.com/artist/0W0oW3iaBwbtcXqdDrfC6F"
+          "name": "Jake La Furia",
+          "url": "https://open.spotify.com/artist/6JFRI91YaCXREGQYzHSnUH"
         }
       ],
-      "duration_ms": 217026,
-      "name": "MILLION (feat. Alkhazar, Gu\u00e8) / VIA DELLA SETE (feat. Speranza)",
-      "url": "https://open.spotify.com/track/4S8vx507OlHxh2jnWR8amD"
+      "duration_ms": 187346,
+      "name": "SILK ROAD (feat. Artie 5ive, Gu\u00e8, Jake La Furia)",
+      "url": "https://open.spotify.com/track/65mFtMgnv4Utz3sCipiGh6"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "SILK ROAD",
-        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+        "name": "Santa Tell Me",
+        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
       },
       "artists": [
         {
-          "name": "Night Skinny",
-          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
-        },
-        {
-          "name": "Lubi",
-          "url": "https://open.spotify.com/artist/6RS8ydeeuOdtRNMI6sdWQy"
-        },
-        {
-          "name": "Latrelle",
-          "url": "https://open.spotify.com/artist/2mUoO8KgRQOOzR0VoUWoEV"
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 207253,
-      "name": "VIOLA (feat. Lubi, Latrelle)",
-      "url": "https://open.spotify.com/track/31FTgMKaJK2OvWM5rqbUPT"
+      "duration_ms": 204093,
+      "name": "Santa Tell Me",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "NO ME ARREPIENTO DE SENTIR TANTO",
         "url": "https://open.spotify.com/album/7a0lnWtCz0eW15WsWu3dHQ"
@@ -725,7 +429,7 @@
       "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "ALASKA BABY",
         "url": "https://open.spotify.com/album/3ROTuddVE79FtfYVw5BfzG"
@@ -741,7 +445,23 @@
       "url": "https://open.spotify.com/track/25idOmfSOCGGdgPhw9iCRm"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Eri solo da incontrare",
+        "url": "https://open.spotify.com/album/3nmxVghAmY7ZKFL6QQWVdg"
+      },
+      "artists": [
+        {
+          "name": "Alfa",
+          "url": "https://open.spotify.com/artist/7GacyaFUp0qkEJglERX9N7"
+        }
+      ],
+      "duration_ms": 178859,
+      "name": "Eri solo da incontrare",
+      "url": "https://open.spotify.com/track/1G7rRciOGpVMJojr6ROuKv"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "TUTTO \u00c8 POSSIBILE - ATTO II",
         "url": "https://open.spotify.com/album/1GQv9fO8cPaKZtIoQT7qFK"
@@ -761,71 +481,23 @@
       "url": "https://open.spotify.com/track/6qKbl6ZDI2vuWp8tpjhUes"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "Eri solo da incontrare",
-        "url": "https://open.spotify.com/album/3nmxVghAmY7ZKFL6QQWVdg"
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
       },
       "artists": [
         {
-          "name": "Alfa",
-          "url": "https://open.spotify.com/artist/7GacyaFUp0qkEJglERX9N7"
+          "name": "Jos\u00e9 Feliciano",
+          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
         }
       ],
-      "duration_ms": 178859,
-      "name": "Eri solo da incontrare",
-      "url": "https://open.spotify.com/track/1G7rRciOGpVMJojr6ROuKv"
+      "duration_ms": 181794,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "Hustle Mixtape Vol. 2",
-        "url": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S"
-      },
-      "artists": [
-        {
-          "name": "Capo Plaza",
-          "url": "https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n"
-        }
-      ],
-      "duration_ms": 207230,
-      "name": "Ogni Male",
-      "url": "https://open.spotify.com/track/28v57vssZ488EEIBivY3NF"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "Replay",
-        "url": "https://open.spotify.com/album/4laOetg1u38o933USAziuB"
-      },
-      "artists": [
-        {
-          "name": "Pinguini Tattici Nucleari",
-          "url": "https://open.spotify.com/artist/6RdcIWVKYYzNzjQRd3oyHS"
-        }
-      ],
-      "duration_ms": 187021,
-      "name": "Nella Borsa Di Anna",
-      "url": "https://open.spotify.com/track/76sbI5UeFUZsdGM6ypm9nM"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
-        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
-      },
-      "artists": [
-        {
-          "name": "Bobby Helms",
-          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
-        }
-      ],
-      "duration_ms": 130973,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "MILLION DOLLAR BABE",
         "url": "https://open.spotify.com/album/6uVCRhqA2UNk3308wh9UY5"
@@ -841,23 +513,147 @@
       "url": "https://open.spotify.com/track/2MBfz73GRofl4nPbCcIr6L"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "Everyday Is Christmas (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+        "name": "Hustle Mixtape Vol. 2",
+        "url": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S"
       },
       "artists": [
         {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+          "name": "Capo Plaza",
+          "url": "https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n"
         }
       ],
-      "duration_ms": 165900,
-      "name": "Snowman",
-      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+      "duration_ms": 207230,
+      "name": "Ogni Male",
+      "url": "https://open.spotify.com/track/28v57vssZ488EEIBivY3NF"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "A Winter Romance",
+        "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
+      },
+      "artists": [
+        {
+          "name": "Dean Martin",
+          "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
+        }
+      ],
+      "duration_ms": 117146,
+      "name": "Let It Snow! Let It Snow! Let It Snow!",
+      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+      },
+      "artists": [
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "duration_ms": 207199,
+      "name": "It's Beginning to Look a Lot like Christmas",
+      "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Geolier",
+          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
+        }
+      ],
+      "duration_ms": 209361,
+      "name": "RIONE (feat. Geolier)",
+      "url": "https://open.spotify.com/track/00GbL4UEayvTmuRviSuQ2h"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Capo Plaza",
+          "url": "https://open.spotify.com/artist/5SulO4l40qDuV9zUGLZx7n"
+        },
+        {
+          "name": "Nerissima Serpe",
+          "url": "https://open.spotify.com/artist/08ppjXEpROUgrG1X0DEquB"
+        }
+      ],
+      "duration_ms": 184173,
+      "name": "NEVER (feat. Capo Plaza, Nerissima Serpe)",
+      "url": "https://open.spotify.com/track/7aPZHlytvtvivm7ImWcySq"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+      },
+      "artists": [
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "duration_ms": 121526,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "The Andy Williams Christmas Album",
+        "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
+      },
+      "artists": [
+        {
+          "name": "Andy Williams",
+          "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "duration_ms": 152570,
+      "name": "It's the Most Wonderful Time of the Year",
+      "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Replay",
+        "url": "https://open.spotify.com/album/4laOetg1u38o933USAziuB"
+      },
+      "artists": [
+        {
+          "name": "Pinguini Tattici Nucleari",
+          "url": "https://open.spotify.com/artist/6RdcIWVKYYzNzjQRd3oyHS"
+        }
+      ],
+      "duration_ms": 187021,
+      "name": "Nella Borsa Di Anna",
+      "url": "https://open.spotify.com/track/76sbI5UeFUZsdGM6ypm9nM"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "Grand Theft Auto VI: Original Score",
         "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
@@ -889,7 +685,59 @@
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Artie 5ive",
+          "url": "https://open.spotify.com/artist/2R4kNOwHUUsuDYhKsESVbF"
+        },
+        {
+          "name": "Nerissima Serpe",
+          "url": "https://open.spotify.com/artist/08ppjXEpROUgrG1X0DEquB"
+        },
+        {
+          "name": "Papa V",
+          "url": "https://open.spotify.com/artist/0vAALEhfbmllIOX1t7k5KU"
+        }
+      ],
+      "duration_ms": 168293,
+      "name": "GIOCO DELL'OCA (feat. Artie 5ive, Nerissima Serpe, Papa V)",
+      "url": "https://open.spotify.com/track/6sYwgBOGSrxgfk9UJs0LRf"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
+      },
+      "artists": [
+        {
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "22simba",
+          "url": "https://open.spotify.com/artist/4Xsf5hhfIyhTgiVymlPLA7"
+        },
+        {
+          "name": "Tedua",
+          "url": "https://open.spotify.com/artist/1AgAVqo74e2q4FVvg0xpT7"
+        }
+      ],
+      "duration_ms": 244413,
+      "name": "CI SAR\u00d2 (feat. 22simba, Tedua)",
+      "url": "https://open.spotify.com/track/3MnDwNKQcKWkWqIu1qzJXE"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "PUROSANGUE",
         "url": "https://open.spotify.com/album/6kHBJWK7kTEN7rAEygNtRw"
@@ -905,23 +753,7 @@
       "url": "https://open.spotify.com/track/0ALE0y4tBQCkgRIw9GRUmd"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
-      "album": {
-        "name": "ME LO MERITO",
-        "url": "https://open.spotify.com/album/2Y1WeU37VLuOKwKnaMAKAA"
-      },
-      "artists": [
-        {
-          "name": "Don Pero",
-          "url": "https://open.spotify.com/artist/2KLafS2cc489GVGuYm5aE2"
-        }
-      ],
-      "duration_ms": 150784,
-      "name": "ME LO MERITO",
-      "url": "https://open.spotify.com/track/4p8U0Nls3dmfb25GuXKuTB"
-    },
-    {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "SOTTOGONNA",
         "url": "https://open.spotify.com/album/5DCuq9aAYdQZn03BYpKXfm"
@@ -937,39 +769,51 @@
       "url": "https://open.spotify.com/track/7BhOZov2Rm3XSDlPohUdIv"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "Wrapped In Red",
-        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
       },
       "artists": [
         {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "18K",
+          "url": "https://open.spotify.com/artist/5PVCzkHVhVLRLadPdJUdXB"
+        },
+        {
+          "name": "Macello",
+          "url": "https://open.spotify.com/artist/3DzlFEEKyk4jj7FuYnJSZZ"
         }
       ],
-      "duration_ms": 229638,
-      "name": "Underneath the Tree",
-      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+      "duration_ms": 152093,
+      "name": "K & W (feat. 18K, Macello)",
+      "url": "https://open.spotify.com/track/6fy4eT1aETv4DXppKuGxrw"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "Merry Christmas From Brenda Lee",
-        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
+        "name": "SILK ROAD",
+        "url": "https://open.spotify.com/album/6DeGnkczBmrjV7qHfw90I4"
       },
       "artists": [
         {
-          "name": "Brenda Lee",
-          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+          "name": "Night Skinny",
+          "url": "https://open.spotify.com/artist/2E6AK3UPEGCvjnzuygCh2h"
+        },
+        {
+          "name": "Glocky",
+          "url": "https://open.spotify.com/artist/6frLp49xcNeQN6QYYrbSw7"
         }
       ],
-      "duration_ms": 126266,
-      "name": "Rockin' Around The Christmas Tree",
-      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+      "duration_ms": 125493,
+      "name": "UZI (feat. Glocky)",
+      "url": "https://open.spotify.com/track/5LomumiRKKSCMvzAp0dW3m"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "LA BELLAVITA",
         "url": "https://open.spotify.com/album/2NBjD7HfilmlALNet5aPFH"
@@ -985,7 +829,71 @@
       "url": "https://open.spotify.com/track/6bdTp8Jkp3IAU15rVPWFuJ"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "ME LO MERITO",
+        "url": "https://open.spotify.com/album/2Y1WeU37VLuOKwKnaMAKAA"
+      },
+      "artists": [
+        {
+          "name": "Don Pero",
+          "url": "https://open.spotify.com/artist/2KLafS2cc489GVGuYm5aE2"
+        }
+      ],
+      "duration_ms": 150784,
+      "name": "ME LO MERITO",
+      "url": "https://open.spotify.com/track/4p8U0Nls3dmfb25GuXKuTB"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Schiena",
+        "url": "https://open.spotify.com/album/1CSskxZMvTHis0a3YwBOHR"
+      },
+      "artists": [
+        {
+          "name": "Emma",
+          "url": "https://open.spotify.com/artist/0gzwXezN4IUHAwLufA6YcX"
+        }
+      ],
+      "duration_ms": 211453,
+      "name": "L'Amore Non Mi Basta",
+      "url": "https://open.spotify.com/track/1YaSQXYPqhwtw35Wf3Z0nI"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Faccio un casino",
+        "url": "https://open.spotify.com/album/3s3ThjVMEWRqXV8b4H6sy4"
+      },
+      "artists": [
+        {
+          "name": "Coez",
+          "url": "https://open.spotify.com/artist/5dXlc7MnpaTeUIsHLVe3n4"
+        }
+      ],
+      "duration_ms": 222794,
+      "name": "La musica non c'\u00e8",
+      "url": "https://open.spotify.com/track/6cBM8x7RVG06MAkwP3JMvX"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
+      "album": {
+        "name": "Darlene Love Feat. Winter Wonderland",
+        "url": "https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo"
+      },
+      "artists": [
+        {
+          "name": "Darlene Love",
+          "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "duration_ms": 166453,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
+    },
+    {
+      "added_at": "2026-12-13 14:19:58",
       "album": {
         "name": "Mediterraneo (Dopo il Mare)",
         "url": "https://open.spotify.com/album/4OaPU3DM8Mr7yOnVPXeCuh"
@@ -1001,36 +909,44 @@
       "url": "https://open.spotify.com/track/2ZhGGjc3EHsheIAOuvRn4L"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "L'AMORE",
-        "url": "https://open.spotify.com/album/4SfgZ55Rx2K9Ae0ftl52YG"
+        "name": "AMATORE",
+        "url": "https://open.spotify.com/album/0Put06lJPKgGFHmMntdV7f"
       },
       "artists": [
         {
-          "name": "Madame",
-          "url": "https://open.spotify.com/artist/1vgQksyJ0IVz8y9XerEOy3"
+          "name": "Samurai Jay",
+          "url": "https://open.spotify.com/artist/2n0Ki4A5tKTEloq3WCt1IH"
+        },
+        {
+          "name": "Vito Salamanca",
+          "url": "https://open.spotify.com/artist/2QJ1AReDewmz4fcRhGxW6Y"
         }
       ],
-      "duration_ms": 213749,
-      "name": "QUANTO FORTE TI PENSAVO",
-      "url": "https://open.spotify.com/track/7ldyOPtbSh2t7iOEAsFOlR"
+      "duration_ms": 188184,
+      "name": "OSSESSIONE",
+      "url": "https://open.spotify.com/track/63vgQs2pr8e0fU10Jp2MrW"
     },
     {
-      "added_at": "2026-12-12 15:35:31",
+      "added_at": "2026-12-13 14:19:58",
       "album": {
-        "name": "Faccio un casino",
-        "url": "https://open.spotify.com/album/3s3ThjVMEWRqXV8b4H6sy4"
+        "name": "Vangelo",
+        "url": "https://open.spotify.com/album/2gqFeF2xx9zMEwUWRc5UK4"
       },
       "artists": [
         {
-          "name": "Coez",
-          "url": "https://open.spotify.com/artist/5dXlc7MnpaTeUIsHLVe3n4"
+          "name": "Shiva",
+          "url": "https://open.spotify.com/artist/2K5nCggbhSZ00YCYP5qkZS"
+        },
+        {
+          "name": "Geolier",
+          "url": "https://open.spotify.com/artist/27LlKWxS3KXW7RRAxN5S8s"
         }
       ],
-      "duration_ms": 222794,
-      "name": "La musica non c'\u00e8",
-      "url": "https://open.spotify.com/track/6cBM8x7RVG06MAkwP3JMvX"
+      "duration_ms": 190588,
+      "name": "Bad Bad Bad",
+      "url": "https://open.spotify.com/track/1WitbPTd3SjoUJOWobxzVF"
     }
   ],
   "unique_name": "Top 50 - Italy",

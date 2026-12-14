@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 133 songs - 8 hr 4 min
+[Monnison](https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss) - 1,347 likes - 134 songs - 8 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -141,5 +141,6 @@ pretty - [cumulative](/playlists/cumulative/3DbmPWZfeNgRdLUWyee6KB.md) - [plain]
 | 131 | [I Said Goodbye](https://open.spotify.com/track/0OSdywXcwlIN6q5P4glJJS) | [Burton Badman](https://open.spotify.com/artist/1kSiVL0AysDQHiEFuhk3dm) | [Crazy Chemistry](https://open.spotify.com/album/0J23Fv2L7xHyQ8TyKJamHc) | 3:51 |
 | 132 | [entiéndelo, estarás bien](https://open.spotify.com/track/17npZok1ttvsKJz82pOJ5y) | [Dalid](https://open.spotify.com/artist/6aiek2JWkjuChjHfsUa92N) | [entiéndelo, estarás bien](https://open.spotify.com/album/6kIKxpp9OtwCMTFZt3ycN3) | 3:46 |
 | 133 | [A Different Kind Of Joy](https://open.spotify.com/track/2iMuIb5gWHMZF1UBhccf38) | [Vicz GeoHam](https://open.spotify.com/artist/1t5itTb1ZUb5ToCBQR9V1R) | [A Different Kind Of Joy](https://open.spotify.com/album/1HqZynSHGHLD4HISZqboLB) | 3:44 |
+| 134 | [Song for Someone](https://open.spotify.com/track/5HY6G81aVzBYem3oCy9YC3) | [Pien](https://open.spotify.com/artist/0M3W0VPiLEjryaAfMEoP8z) | [Song for Someone](https://open.spotify.com/album/7xsoMraphkEq9iLgarhYxR) | 3:47 |
 
-Snapshot ID: `AAAaZcwLluGRzzik1Oyqu24Mpfo6vR4P`
+Snapshot ID: `AAAaZjJhOKbDxYBCK0LkF4uinlRekjyw`

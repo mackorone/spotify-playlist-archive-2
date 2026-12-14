@@ -4,7 +4,7 @@
 
 > 
 
-3,315 songs - 7 day 2 hr 9 min
+3,316 songs - 7 day 2 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1409,6 +1409,7 @@
 | [HYPERDRIVE](https://open.spotify.com/track/6db56pkLh4wuofzmx573ov) | [Riot Shift](https://open.spotify.com/artist/5J3RIw3YwgyXeosItjR9GY) | [HYPERDRIVE](https://open.spotify.com/album/3O0wilzADRg4C4Dih4jkIu) | 3:28 | 2024-11-30 |  |
 | [HYPNOTISED](https://open.spotify.com/track/3myc4hzNkPXqEkEo1rWHMm) | [Mish](https://open.spotify.com/artist/65kwwmTEJIlKRldGhmUM0b), [Carola](https://open.spotify.com/artist/00d3cwrk9aduzfVDCG0Hgp) | [HYPNOTISED](https://open.spotify.com/album/4q5xJnNx7uTlYM6TdawDRA) | 2:34 | 2024-11-27 |  |
 | [Hypnotize](https://open.spotify.com/track/5HYZotlXy7fN0Pey2ORkww) | [Sghenny](https://open.spotify.com/artist/4ciy3r7f8nrBKoLZsJ6oVY) | [Hypnotize](https://open.spotify.com/album/3PZJPUfgs3H0Z2j6jp1XQR) | 2:17 | 2024-10-19 |  |
+| [HYPNOTIZED](https://open.spotify.com/track/4gKYnWlGiZVbgwhsNDT69V) | [Andy the Core](https://open.spotify.com/artist/3GEDzLFDpKR3tsq72ZRTP7), [NOXKALL](https://open.spotify.com/artist/6go339Ce57ugxlrOxR4LZJ) | [HYPNOTIZED](https://open.spotify.com/album/2GromSVYb8B9h9kLbXD1Oc) | 2:35 | 2026-12-14 |  |
 | [Hypnotized](https://open.spotify.com/track/0ii30NXqG1tIG2YBdzYS0C) | [D.O.N](https://open.spotify.com/artist/42c4pJO8Opk39FSraBPUDC) | [Hypnotized](https://open.spotify.com/album/4hJoO1T2TBDdccEsp3Wdxw) | 2:41 | 2025-08-13 |  |
 | [I AM A GABBER](https://open.spotify.com/track/7cyPMhZD30tupPQzIJmcdI) | [El Desperado](https://open.spotify.com/artist/2ajGq9BEnKOi6B5wTZ7uWn) | [BLACK & RED](https://open.spotify.com/album/1YjLCRKKmpquuNK3qpYw81) | 2:40 | 2026-08-08 |  |
 | [I CAN TAKE YOU THERE](https://open.spotify.com/track/4uYkxNpJGBcNr5jc4SEw6x) | [OKVH](https://open.spotify.com/artist/2KlhZOYTfG8pidklQFSSRQ) | [I CAN TAKE YOU THERE](https://open.spotify.com/album/4BnE4qdmD1Z9Dx2a7COyUj) | 1:34 | 2024-10-20 |  |

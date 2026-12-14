@@ -1,6 +1,6 @@
 {
   "description": "Sophisticated palates only. Curated by: <a href=\"https://www.instagram.com/damsonidris/\">Damson Idris</a>",
-  "num_followers": 17932,
+  "num_followers": 17934,
   "original_name": "Damson Idris' Taste",
   "owner": {
     "name": "Spotify",
@@ -251,6 +251,22 @@
     {
       "added_at": "2022-10-01 16:57:49",
       "album": {
+        "name": "Promise",
+        "url": "https://open.spotify.com/album/4wCvCNsMJJvyeX5mGO40ae"
+      },
+      "artists": [
+        {
+          "name": "Sade",
+          "url": "https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx"
+        }
+      ],
+      "duration_ms": 329133,
+      "name": "Jezebel",
+      "url": "https://open.spotify.com/track/0mMyCFOqotvTPf8esrLM7K"
+    },
+    {
+      "added_at": "2022-10-01 16:57:49",
+      "album": {
         "name": "Victory Lap",
         "url": "https://open.spotify.com/album/6rcbbhcm8Os7EiVRHP9Aef"
       },
@@ -267,22 +283,6 @@
       "duration_ms": 225573,
       "name": "Last Time That I Checc'd (feat. YG)",
       "url": "https://open.spotify.com/track/39xWBHPM4E9MwzEy5gbM7p"
-    },
-    {
-      "added_at": "2022-10-01 16:57:49",
-      "album": {
-        "name": "Promise",
-        "url": "https://open.spotify.com/album/4wCvCNsMJJvyeX5mGO40ae"
-      },
-      "artists": [
-        {
-          "name": "Sade",
-          "url": "https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx"
-        }
-      ],
-      "duration_ms": 329133,
-      "name": "Jezebel",
-      "url": "https://open.spotify.com/track/0mMyCFOqotvTPf8esrLM7K"
     },
     {
       "added_at": "2022-10-01 16:57:49",
@@ -447,22 +447,6 @@
     {
       "added_at": "2022-10-01 16:57:49",
       "album": {
-        "name": "A Written Testimony",
-        "url": "https://open.spotify.com/album/0ZJt4dCoI19u71k37E1nQu"
-      },
-      "artists": [
-        {
-          "name": "J A Y E L E C T R O N I C A",
-          "url": "https://open.spotify.com/artist/0TkqXdyWLsssJH7okthMPQ"
-        }
-      ],
-      "duration_ms": 328365,
-      "name": "A.P.I.D.T.A.",
-      "url": "https://open.spotify.com/track/5wJC8qlivbwAx29bnTecSn"
-    },
-    {
-      "added_at": "2022-10-01 16:57:49",
-      "album": {
         "name": "African Giant",
         "url": "https://open.spotify.com/album/34vlTd4355ddD4q9pPsoqF"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 188181,
       "name": "Wetin Man Go Do",
       "url": "https://open.spotify.com/track/2xXRKDCqZYmbbwwIUerigW"
+    },
+    {
+      "added_at": "2022-10-01 16:57:49",
+      "album": {
+        "name": "A Written Testimony",
+        "url": "https://open.spotify.com/album/0ZJt4dCoI19u71k37E1nQu"
+      },
+      "artists": [
+        {
+          "name": "J A Y E L E C T R O N I C A",
+          "url": "https://open.spotify.com/artist/0TkqXdyWLsssJH7okthMPQ"
+        }
+      ],
+      "duration_ms": 328365,
+      "name": "A.P.I.D.T.A.",
+      "url": "https://open.spotify.com/track/5wJC8qlivbwAx29bnTecSn"
     },
     {
       "added_at": "2022-10-01 16:57:49",

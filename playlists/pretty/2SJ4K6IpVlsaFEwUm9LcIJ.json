@@ -1,12 +1,12 @@
 {
   "description": "sorry i took so long 2 update... here&#x27;s what i&#x27;m listening to: nov-dec 2026 (previous playlists archived on my profile)",
-  "num_followers": 24750,
+  "num_followers": 24752,
   "original_name": "three, five, ten, twenty\u2026",
   "owner": {
     "name": "margeaux",
     "url": "https://open.spotify.com/user/1220511975"
   },
-  "snapshot_id": "AAAO5ictVlVH7hwrPf3BYGCk8gAYEqwT",
+  "snapshot_id": "AAAO6BPoqH+Jsp0nvUOxK2Zf4ZIbIMV7",
   "tracks": [
     {
       "added_at": "2026-12-07 19:14:23",
@@ -387,6 +387,38 @@
       "duration_ms": 270838,
       "name": "Your Hand",
       "url": "https://open.spotify.com/track/34RQNYr3eUVAoYDM2MPEG5"
+    },
+    {
+      "added_at": "2026-12-14 05:26:33",
+      "album": {
+        "name": "Thanatos",
+        "url": "https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh"
+      },
+      "artists": [
+        {
+          "name": "Atlas Sound",
+          "url": "https://open.spotify.com/artist/3kGhAL9j1WyNjNkWTRQd8T"
+        }
+      ],
+      "duration_ms": 244966,
+      "name": "Roots Without a Tree",
+      "url": "https://open.spotify.com/track/0CLUZfdJjYXRymjpvcO1wC"
+    },
+    {
+      "added_at": "2026-12-14 06:15:40",
+      "album": {
+        "name": "do you love the color of the sky?",
+        "url": "https://open.spotify.com/album/4oFyh9SJqMDWb4RRr4Ix9X"
+      },
+      "artists": [
+        {
+          "name": "Dummy",
+          "url": "https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC"
+        }
+      ],
+      "duration_ms": 267986,
+      "name": "Heaven's What You Make of It",
+      "url": "https://open.spotify.com/track/0pohutAm3ZjgQ9Ukk6RWcj"
     }
   ],
   "unique_name": "three, five, ten, twenty\u2026",

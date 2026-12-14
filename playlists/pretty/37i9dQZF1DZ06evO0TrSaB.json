@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAAA5VVENJkKV6TtfHqoqAau6",
+  "snapshot_id": "axyOgAAAAABG1wJBM8Hhu6u31nYH2PaH",
   "tracks": [
     {
       "added_at": null,
@@ -276,9 +276,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 230635,
-      "name": "Pay For My Drink",
-      "url": "https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am"
+      "duration_ms": 123810,
+      "name": "Man In Your Bed",
+      "url": "https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE"
     },
     {
       "added_at": null,
@@ -368,9 +368,9 @@
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 123810,
-      "name": "Man In Your Bed",
-      "url": "https://open.spotify.com/track/2NNJpaJ8DRYJy5IY35MQWE"
+      "duration_ms": 230635,
+      "name": "Pay For My Drink",
+      "url": "https://open.spotify.com/track/50AACYCHYrN9v3r2NmZ1Am"
     },
     {
       "added_at": null,
@@ -495,22 +495,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "1 of 1",
-        "url": "https://open.spotify.com/album/6brCUPL6IPmTwlesTAPDjj"
+        "name": "Remember Me: The Mahalia Jackson Story (Original Soundtrack)",
+        "url": "https://open.spotify.com/album/69SalyGJ7nBvOrex2NJTWN"
       },
       "artists": [
-        {
-          "name": "MC Lyte",
-          "url": "https://open.spotify.com/artist/2ZbWlThDW0qSbI3hinpl0w"
-        },
         {
           "name": "Jai'Len Josey",
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 224266,
-      "name": "Alright",
-      "url": "https://open.spotify.com/track/4HsA9X8NaDP3G1NkEL8xOQ"
+      "duration_ms": 126146,
+      "name": "Welcome Home",
+      "url": "https://open.spotify.com/track/4d6v0CvPR7lnsE5P4djMYj"
     },
     {
       "added_at": null,
@@ -531,18 +527,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Remember Me: The Mahalia Jackson Story (Original Soundtrack)",
-        "url": "https://open.spotify.com/album/69SalyGJ7nBvOrex2NJTWN"
+        "name": "1 of 1",
+        "url": "https://open.spotify.com/album/6brCUPL6IPmTwlesTAPDjj"
       },
       "artists": [
+        {
+          "name": "MC Lyte",
+          "url": "https://open.spotify.com/artist/2ZbWlThDW0qSbI3hinpl0w"
+        },
         {
           "name": "Jai'Len Josey",
           "url": "https://open.spotify.com/artist/1BAN8UUSAMDeNfP1Wo5WWr"
         }
       ],
-      "duration_ms": 126146,
-      "name": "Welcome Home",
-      "url": "https://open.spotify.com/track/4d6v0CvPR7lnsE5P4djMYj"
+      "duration_ms": 224266,
+      "name": "Alright",
+      "url": "https://open.spotify.com/track/4HsA9X8NaDP3G1NkEL8xOQ"
     }
   ],
   "unique_name": "This Is Jai'Len Josey",

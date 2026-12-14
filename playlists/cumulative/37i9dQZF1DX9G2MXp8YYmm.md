@@ -4,7 +4,7 @@
 
 > Popun sevilen isimleri\. Kapak: Irmak Arıcı
 
-835 songs - 1 day 18 hr 38 min
+836 songs - 1 day 18 hr 41 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -338,6 +338,7 @@
 | [Güle Güle Anlattım Seni](https://open.spotify.com/track/3cTwNe8huG0WSiwl3NhYsV) | [Ahmet Hatipoğlu](https://open.spotify.com/artist/2sOq4hJZRAybcz8AvKjDK4) | [Güle Güle Anlattım Seni](https://open.spotify.com/album/5GtEpsNE9gDVi5pdWPwKtx) | 3:14 | 2024-09-12 | 2024-10-28 |
 | [Gülme Sevgilim](https://open.spotify.com/track/1tq2g22lv833CTgldH1Jv0) | [Gökhan Özen](https://open.spotify.com/artist/3QLMLmISoZnFxUdzSoT6JB) | [Gülme Sevgilim](https://open.spotify.com/album/2o4F9OlxwQq4OLWeSOSKYv) | 3:34 | 2025-07-31 | 2025-08-03 |
 | [Gülü Sevdim Dikeni Battı](https://open.spotify.com/track/2I72h0vAqdF0x3GSBs8t2N) | [Melis Fis](https://open.spotify.com/artist/59P035Jvn8eSY86obDOHZ8) | [MELODRAM](https://open.spotify.com/album/0zPAdLw028RRFlspv6SV8H) | 2:20 | 2024-06-27 | 2025-08-01 |
+| [Gülüşünle Geçer](https://open.spotify.com/track/3wEI1fhq37bF78EQ1bsYuf) | [Anıl Durmuş](https://open.spotify.com/artist/10aqquITh9xMvNFTMZicY9) | [Gülüşünle Geçer](https://open.spotify.com/album/3MEDGxXE1e77xBl5nMSXWV) | 2:43 | 2026-12-08 |  |
 | [Günler](https://open.spotify.com/track/63tlsNZKeUzfouDqVSRCCO) | [Sıla Şahin](https://open.spotify.com/artist/7p71hjdN4GlGgIsmCQIvuC), [Samet Kardeşler](https://open.spotify.com/artist/4Jah47VbnOtQGLtmdrDRXp) | [Günler](https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy) | 2:51 | 2025-11-27 | 2026-08-18 |
 | [Güvercin](https://open.spotify.com/track/6ncqJhKxLoVCleQn7prtZV) | [Gökhan Türkmen](https://open.spotify.com/artist/4uGB0nZ5d1iCXS3sHR3pzm) | [Denk](https://open.spotify.com/album/6HWBclQjH6HEUmhMY4ER99) | 4:46 | 2026-12-01 |  |
 | [Güzeliz](https://open.spotify.com/track/1Vkqgm6mSFV9loJc7YrvvC) | [Hakan Altun](https://open.spotify.com/artist/2AhmWHekrahJri4f5e08Tf) | [Güzeliz](https://open.spotify.com/album/1MZkaDmNaKkDpJFPyAybo0) | 2:50 | 2026-11-24 |  |
@@ -772,7 +773,7 @@
 | [Yine Ölmem](https://open.spotify.com/track/0u14UiZ4t76LhOU1D16Xmc) | [Hande Ünsal](https://open.spotify.com/artist/6YapGsI8u59kfewJjjJ2LJ) | [Yine Ölmem](https://open.spotify.com/album/0kflPDxezDaMTQ18WonlXA) | 1:38 | 2024-12-19 | 2025-02-09 |
 | [Yo](https://open.spotify.com/track/5ikFGOKtCdl9YC2xJh9hho) | [Tarkan](https://open.spotify.com/artist/2yMN0IP20GOaN6q0p0zL5k) | [Kuantum 51](https://open.spotify.com/album/7jra0F6rSOJ36HIsTmwFfC) | 3:45 | 2024-06-27 | 2024-11-15 |
 | [Yok Başka Hayalim](https://open.spotify.com/track/6VDMOQPxx7JTv82AAZ83RZ) | [Tan Taşçı](https://open.spotify.com/artist/2rNgr1pkSDfxQTYhqCT45D) | [Yok Başka Hayalim](https://open.spotify.com/album/2pZkhpw70j61o5uAkDnaBn) | 5:11 | 2025-01-09 | 2026-04-10 |
-| [Yok Öyle Bir Dünya](https://open.spotify.com/track/6crqBm4GlneFo96LjG39A0) | [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Yok Öyle Bir Dünya](https://open.spotify.com/album/1H0zEr5hpQLheRJBsVjUq9) | 3:15 | 2026-05-01 |  |
+| [Yok Öyle Bir Dünya](https://open.spotify.com/track/6crqBm4GlneFo96LjG39A0) | [Derya Bedavacı](https://open.spotify.com/artist/6eBKQVpzyvlMoQaR7buvX8) | [Yok Öyle Bir Dünya](https://open.spotify.com/album/1H0zEr5hpQLheRJBsVjUq9) | 3:15 | 2026-05-01 | 2026-12-14 |
 | [Yokluğun Dokunmadı Bana](https://open.spotify.com/track/7g57EJTfSuKO6kfn4MJxCI) | [Sertab Erener](https://open.spotify.com/artist/4W31XN2JH8mC54NkHdh04s) | [Yokluğun Dokunmadı Bana](https://open.spotify.com/album/1ntIzqcXLSDu9ykdMFtAzY) | 4:21 | 2025-02-20 | 2025-04-06 |
 | [Yoksun](https://open.spotify.com/track/0Rb3Zf4wemUX45NNoo5H0L) | [Ebru Yaşar](https://open.spotify.com/artist/0Qbd0AGWuzggX61s306wZN), [Siyam](https://open.spotify.com/artist/20VUzeHAjxKUEJuXT6EiMo) | [Yoksun](https://open.spotify.com/album/5l3AhfIKrcdqJiYUMySwNb) | 2:16 | 2024-06-27 | 2024-09-13 |
 | [Yolda Bıraktın](https://open.spotify.com/track/4kJEvIxJy5I3E3dxjVsXwy) | [Mela Bedel](https://open.spotify.com/artist/55WpZ8ig2SFNvQpDHPUrgY) | [Yolda Bıraktın](https://open.spotify.com/album/4ITjljaGAy5MquOHlULvh0) | 3:08 | 2026-02-26 | 2026-11-11 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 2722,
+  "num_followers": 2723,
   "original_name": "This Is Kris Bowers",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAABjl8+WSg5+auu2v6laa1Ow",
+  "snapshot_id": "axyOgAAAAAC4HP6RGKvJgSkLmwl4tyau",
   "tracks": [
     {
       "added_at": null,
@@ -104,9 +104,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 82002,
-      "name": "Hearts and Flowers Ball - From the Netflix Series \u201cBridgerton Season Two\u201d",
-      "url": "https://open.spotify.com/track/60tThvmnpVzWnYkPNYMJzV"
+      "duration_ms": 70187,
+      "name": "They Are Betrothed - From the Netflix Series \u201cBridgerton Season Two\u201d",
+      "url": "https://open.spotify.com/track/1fIWLNtT0o5GEAPMUaxa2F"
     },
     {
       "added_at": null,
@@ -168,9 +168,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 70187,
-      "name": "They Are Betrothed - From the Netflix Series \u201cBridgerton Season Two\u201d",
-      "url": "https://open.spotify.com/track/1fIWLNtT0o5GEAPMUaxa2F"
+      "duration_ms": 82002,
+      "name": "Hearts and Flowers Ball - From the Netflix Series \u201cBridgerton Season Two\u201d",
+      "url": "https://open.spotify.com/track/60tThvmnpVzWnYkPNYMJzV"
     },
     {
       "added_at": null,
@@ -348,9 +348,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 61321,
-      "name": "A Gift For Edwina - From the Netflix Series \u201cBridgerton Season Two\u201d",
-      "url": "https://open.spotify.com/track/6Lm25vtg4Z9RPyjzWwv5fz"
+      "duration_ms": 47072,
+      "name": "Eloise & Theo - From the Netflix Series \u201cBridgerton Season Two\u201d",
+      "url": "https://open.spotify.com/track/1nqAZQ2aEWWl7m367vlMyH"
     },
     {
       "added_at": null,
@@ -396,9 +396,9 @@
           "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
         }
       ],
-      "duration_ms": 47072,
-      "name": "Eloise & Theo - From the Netflix Series \u201cBridgerton Season Two\u201d",
-      "url": "https://open.spotify.com/track/1nqAZQ2aEWWl7m367vlMyH"
+      "duration_ms": 61321,
+      "name": "A Gift For Edwina - From the Netflix Series \u201cBridgerton Season Two\u201d",
+      "url": "https://open.spotify.com/track/6Lm25vtg4Z9RPyjzWwv5fz"
     },
     {
       "added_at": null,
@@ -415,30 +415,6 @@
       "duration_ms": 95465,
       "name": "Kiss and Tell - from the Netflix Series \"Queen Charlotte\"",
       "url": "https://open.spotify.com/track/4OjHxLkdHaRUVY8ogageyL"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "The Eyes of Ghana (Original Motion Picture Soundtrack) (feat. Dela Botri & Chineke! Orchestra)",
-        "url": "https://open.spotify.com/album/6srXikTsoDvZ1DGgkAznmx"
-      },
-      "artists": [
-        {
-          "name": "Kris Bowers",
-          "url": "https://open.spotify.com/artist/2wWBoQpcybsDVpouFubTqZ"
-        },
-        {
-          "name": "Dela Botri",
-          "url": "https://open.spotify.com/artist/62vt94pGfB3k1f309uvP5H"
-        },
-        {
-          "name": "Chineke! Orchestra",
-          "url": "https://open.spotify.com/artist/7FKUsKktgY7Zf8iAL6wOls"
-        }
-      ],
-      "duration_ms": 123436,
-      "name": "All Eyes on Ghana (feat. Dela Botri & Chineke! Orchestra)",
-      "url": "https://open.spotify.com/track/2VQ1Qj7JqIq4b9hPDLbG9a"
     }
   ],
   "unique_name": "This Is Kris Bowers",

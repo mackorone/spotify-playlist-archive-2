@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa1BeMIGX5Du.md) - [plain]
 
 > The perfectly brewed cup, the perfect songs to match\. Your happy place is right here.
 
-[Spotify](https://open.spotify.com/user/spotify) - 615,125 likes - 100 songs - 6 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 615,112 likes - 100 songs - 6 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Lay](https://open.spotify.com/track/3z8sSWf3SxZ22xRJZ4CoX8) | [RY X](https://open.spotify.com/artist/2KjAo6wVc9d2WcxdxSArpV) | [Lay](https://open.spotify.com/album/27CWbDcD62kon4kfxCZT7e) | 4:03 |
-| 2 | [Helplessly Hoping](https://open.spotify.com/track/67sHJMGdzCQWluBzPw4bOp) | [Ruel](https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn), [War Child Australia](https://open.spotify.com/artist/6sUxWZARLpqGR29ZgdmYOr) | [Forever Young](https://open.spotify.com/album/3M5nckC9bQo1qV3C968bgL) | 2:35 |
+| 1 | [Helplessly Hoping](https://open.spotify.com/track/67sHJMGdzCQWluBzPw4bOp) | [Ruel](https://open.spotify.com/artist/5xkAtLTf309LAGZTbvULBn), [War Child Australia](https://open.spotify.com/artist/6sUxWZARLpqGR29ZgdmYOr) | [Forever Young](https://open.spotify.com/album/3M5nckC9bQo1qV3C968bgL) | 2:35 |
+| 2 | [Lay](https://open.spotify.com/track/3z8sSWf3SxZ22xRJZ4CoX8) | [RY X](https://open.spotify.com/artist/2KjAo6wVc9d2WcxdxSArpV) | [Lay](https://open.spotify.com/album/27CWbDcD62kon4kfxCZT7e) | 4:03 |
 | 3 | [I See Sunsets](https://open.spotify.com/track/698rMOjnqP57TclwLPQoyo) | [Winterbourne](https://open.spotify.com/artist/6ADN6CbxZ0IdI5Btdem7ty) | [I See Sunsets](https://open.spotify.com/album/5r4O5IT8tfsxGyF0xQeTTB) | 3:46 |
 | 4 | [Midnight Footsteps](https://open.spotify.com/track/2QTPmbudoXW3U8uraJg23v) | [East of Indigo](https://open.spotify.com/artist/3FFF05AP4ymKxFgQCLlvIg) | [Midnight Footsteps](https://open.spotify.com/album/2zR9EyieqX8sYYJqPYKtOy) | 3:17 |
 | 5 | [KOYSAR](https://open.spotify.com/track/6XqaHX17LC5y80yWz5fUnv) | [Kings of Leon](https://open.spotify.com/artist/2qk9voo8llSGYcZ6xrBzKx) | [O My Beloved](https://open.spotify.com/album/02K3LVfeVC1rPBD6OsANBy) | 3:17 |
@@ -17,15 +17,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa1BeMIGX5Du.md) - [plain]
 | 7 | [I Don't Need You Anymore](https://open.spotify.com/track/7f7Y1MOfBg6XQobBdja4Rj) | [Azure Ryder](https://open.spotify.com/artist/5RTpt7F1M8N8w1JlnDBeH8) | [I Don't Need You Anymore](https://open.spotify.com/album/1ylGXWfqRZ9TlyOZOQZQxA) | 3:41 |
 | 8 | [calm](https://open.spotify.com/track/4lM4AKbFLBVvZ9ZNnBuOv8) | [Vancouver Sleep Clinic](https://open.spotify.com/artist/77BznF1Dr1k5KyEZ6Nn3jB) | [calm](https://open.spotify.com/album/2EiysMwQFfFv0RLfDk6hze) | 4:46 |
 | 9 | [Karaoke Bar](https://open.spotify.com/track/6LnSW4vYgR1nVsbnkhxqEN) | [Angus & Julia Stone](https://open.spotify.com/artist/4tvKz56Tr39bkhcQUTO0Xr) | [Karaoke Bar](https://open.spotify.com/album/7glG1v9GDkGqCA8M5ad1Qa) | 3:24 |
-| 10 | [Razor Love \- Spotify Singles](https://open.spotify.com/track/5Rxt8qv4DGDbypKLHSDI5i) | [Folk Bitch Trio](https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r) | [Razor Love \- Spotify Singles](https://open.spotify.com/album/0000G6yFp7EdStmeLsx5js) | 6:04 |
-| 11 | [Hanging on Hope](https://open.spotify.com/track/2VlikHNvR4PcBzQwJBGqzt) | [Buffalo Traffic Jam](https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7) | [Hanging on Hope](https://open.spotify.com/album/7G19bGALEOrsvf2BRqVckz) | 3:43 |
-| 12 | [colour burns](https://open.spotify.com/track/6FCZGJDRaEYAPYRCho9LYW) | [Heath Lancaster](https://open.spotify.com/artist/68TOnnspagXYYpJH35qMeU) | [colour burns](https://open.spotify.com/album/5qEu81t88PNB9f5bI0C7J2) | 3:00 |
-| 13 | [light up](https://open.spotify.com/track/5873aXgitStLQwgQBRVJAK) | [Amistat](https://open.spotify.com/artist/24gClotFFIb7genYn5C3OU) | [light up](https://open.spotify.com/album/624OAhMdNm67bAzeEoQCsS) | 3:35 |
-| 14 | [What We Don't Speak](https://open.spotify.com/track/2iKdG7DroRpS6rHUFDGztR) | [Dustin Tebbutt](https://open.spotify.com/artist/0z9hynUsIjf0ddI4uHqPWX) | [What We Don't Speak](https://open.spotify.com/album/1jX6CPee4zvnf8dt07o1BR) | 4:49 |
-| 15 | [Wild Love](https://open.spotify.com/track/1I0sZGVFzmh4OgrpMNHEZP) | [Passenger](https://open.spotify.com/artist/0gadJ2b9A4SKsB1RFkBb66) | [Wild Love](https://open.spotify.com/album/2t2kNA7bPj0AtHC8ZjizKu) | 3:41 |
-| 16 | [carry](https://open.spotify.com/track/2zaeUBQObunKCSOzgfBc3g) | [Newport](https://open.spotify.com/artist/3BfSHf6fsuUA1KMXLX1Tur) | [carry](https://open.spotify.com/album/1TUKElLn4QSQ73qdpcoYvk) | 2:40 |
-| 17 | [Sing](https://open.spotify.com/track/4dTf6qu0IVqLROkGCoM2yt) | [Michael Kiwanuka](https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj) | [Sing](https://open.spotify.com/album/1sjXusqnhkYsWmpeKxCaDS) | 6:11 |
-| 18 | [Tell Me I'm Beautiful](https://open.spotify.com/track/3NMpis16saqwH4bTKbkmDi) | [Andrea Bejar](https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8) | [Tell Me I'm Beautiful](https://open.spotify.com/album/6ceUAFN6I4c1BI5HocTcLs) | 3:35 |
+| 10 | [What We Don't Speak](https://open.spotify.com/track/2iKdG7DroRpS6rHUFDGztR) | [Dustin Tebbutt](https://open.spotify.com/artist/0z9hynUsIjf0ddI4uHqPWX) | [What We Don't Speak](https://open.spotify.com/album/1jX6CPee4zvnf8dt07o1BR) | 4:49 |
+| 11 | [Razor Love \- Spotify Singles](https://open.spotify.com/track/5Rxt8qv4DGDbypKLHSDI5i) | [Folk Bitch Trio](https://open.spotify.com/artist/26jdbJyBkpr6LivDYvKp2r) | [Razor Love \- Spotify Singles](https://open.spotify.com/album/0000G6yFp7EdStmeLsx5js) | 6:04 |
+| 12 | [Hanging on Hope](https://open.spotify.com/track/2VlikHNvR4PcBzQwJBGqzt) | [Buffalo Traffic Jam](https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7) | [Hanging on Hope](https://open.spotify.com/album/7G19bGALEOrsvf2BRqVckz) | 3:43 |
+| 13 | [colour burns](https://open.spotify.com/track/6FCZGJDRaEYAPYRCho9LYW) | [Heath Lancaster](https://open.spotify.com/artist/68TOnnspagXYYpJH35qMeU) | [colour burns](https://open.spotify.com/album/5qEu81t88PNB9f5bI0C7J2) | 3:00 |
+| 14 | [Tell Me I'm Beautiful](https://open.spotify.com/track/3NMpis16saqwH4bTKbkmDi) | [Andrea Bejar](https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8) | [Tell Me I'm Beautiful](https://open.spotify.com/album/6ceUAFN6I4c1BI5HocTcLs) | 3:35 |
+| 15 | [light up](https://open.spotify.com/track/5873aXgitStLQwgQBRVJAK) | [Amistat](https://open.spotify.com/artist/24gClotFFIb7genYn5C3OU) | [light up](https://open.spotify.com/album/624OAhMdNm67bAzeEoQCsS) | 3:35 |
+| 16 | [Wild Love](https://open.spotify.com/track/1I0sZGVFzmh4OgrpMNHEZP) | [Passenger](https://open.spotify.com/artist/0gadJ2b9A4SKsB1RFkBb66) | [Wild Love](https://open.spotify.com/album/2t2kNA7bPj0AtHC8ZjizKu) | 3:41 |
+| 17 | [carry](https://open.spotify.com/track/2zaeUBQObunKCSOzgfBc3g) | [Newport](https://open.spotify.com/artist/3BfSHf6fsuUA1KMXLX1Tur) | [carry](https://open.spotify.com/album/1TUKElLn4QSQ73qdpcoYvk) | 2:40 |
+| 18 | [Sing](https://open.spotify.com/track/4dTf6qu0IVqLROkGCoM2yt) | [Michael Kiwanuka](https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj) | [Sing](https://open.spotify.com/album/1sjXusqnhkYsWmpeKxCaDS) | 6:11 |
 | 19 | [Wanna Get Free](https://open.spotify.com/track/5xOwaw30UPg9u1yJOQFujy) | [Luluc](https://open.spotify.com/artist/2Jtfa8vjvzAAGxDfgIkU72) | [Sweet Thief](https://open.spotify.com/album/6GbmTCqvdEbaKmsCIvdXYz) | 3:50 |
 | 20 | [I Wish](https://open.spotify.com/track/4nOYIkLMPJyxmZmhxsIOfk) | [Julia Jacklin](https://open.spotify.com/artist/12fRkVfO2fUsz1QHgDAG3g), [The Maes](https://open.spotify.com/artist/6zdezqzQF6UyMqd7c9aYJa) | [I Wish](https://open.spotify.com/album/48RNylcbSmsNNJscnAYoEW) | 3:00 |
 | 21 | [All I’ll Ever Need](https://open.spotify.com/track/7bb3TCpMOV3HC4Mo5WGRQP) | [Kodaline](https://open.spotify.com/artist/4BxCuXFJrSWGi1KHcVqaU4) | [We Were Only Young](https://open.spotify.com/album/4r0s2Z9J1e6HoKad1ieniF) | 2:15 |
@@ -109,4 +109,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXa1BeMIGX5Du.md) - [plain]
 | 99 | [Follow On](https://open.spotify.com/track/3Qlk110ZID5OoWwjv5eUcj) | [Harrison Storm](https://open.spotify.com/artist/5Ld19xtpAR80G2boTcHaVx) | [Follow On](https://open.spotify.com/album/1ulTuIbasaEcvtUs9BBBKq) | 3:48 |
 | 100 | [Weathervane](https://open.spotify.com/track/0vxNNwfm6zj8ISkCi6INFR) | [Hunter Metts](https://open.spotify.com/artist/1nQp0Yk9yxk2PJsXOtMR14) | [Weathervane](https://open.spotify.com/album/1ldMfY7Pe1ap39wvPtpo25) | 3:44 |
 
-Snapshot ID: `AAAAADGgjcasjYIBAYRR1cV9b5hGZfjL`
+Snapshot ID: `AAAAADIFJxCNXH/1Ww4FPWcRtxDfqTYw`

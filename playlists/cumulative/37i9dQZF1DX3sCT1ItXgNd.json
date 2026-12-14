@@ -2386,7 +2386,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 185000,
       "name": "BRUJERI4S",
       "url": "https://open.spotify.com/track/2P8R2Pz8OFdtwrlCKD6irB"
@@ -7347,6 +7347,24 @@
     },
     {
       "album": {
+        "name": "FAMOSA",
+        "url": "https://open.spotify.com/album/4YkHp0GyzUYOavPSOxD71t"
+      },
+      "artists": [
+        {
+          "name": "Cris Lora",
+          "url": "https://open.spotify.com/artist/6qksD3IxPOFl23vSKcwmvi"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 153996,
+      "name": "FAMOSA",
+      "url": "https://open.spotify.com/track/6cObzzObr9yJZgN5aGTmqU"
+    },
+    {
+      "album": {
         "name": "favorita de la vida",
         "url": "https://open.spotify.com/album/0sN55xZeR9VTYNUjplmblW"
       },
@@ -8114,7 +8132,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 198281,
       "name": "Hacernos Viejitos",
       "url": "https://open.spotify.com/track/0kCepF1Y99qeI2QEe5wi5f"
@@ -9099,6 +9117,28 @@
     },
     {
       "album": {
+        "name": "La Diferente",
+        "url": "https://open.spotify.com/album/1DoikFVqbXHitK14pExVWW"
+      },
+      "artists": [
+        {
+          "name": "MELER",
+          "url": "https://open.spotify.com/artist/6Gc7QYqGBo1f1KtZJtJHda"
+        },
+        {
+          "name": "Almacor",
+          "url": "https://open.spotify.com/artist/5H9v9M3T2XhWT3XvOKo8sy"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159060,
+      "name": "La Diferente",
+      "url": "https://open.spotify.com/track/0LRwU7B5xBM3N7snA1Qsi3"
+    },
+    {
+      "album": {
         "name": "La Explosi\u00f3n",
         "url": "https://open.spotify.com/album/6QRUjD0riNlL9fvC8tgGdS"
       },
@@ -9714,7 +9754,7 @@
       ],
       "date_added": "2026-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 210000,
       "name": "La Semana",
       "url": "https://open.spotify.com/track/4NMoJRudco3Fc2EO5DCtGe"
@@ -10506,7 +10546,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 207366,
       "name": "Lo Siento Mi Amor - Spotify Singles",
       "url": "https://open.spotify.com/track/1w2i07yE8CvDcbA8bnrEAj"
@@ -10788,7 +10828,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 180000,
       "name": "LUCYCALYS || EL ASCENSOR #20",
       "url": "https://open.spotify.com/track/2bAcDGce9SmOK7Wmmxm2FU"
@@ -11502,7 +11542,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 149175,
       "name": "ME GUSTAS",
       "url": "https://open.spotify.com/track/3Ti6jMv7fOX8eW3F97tn8o"
@@ -13319,6 +13359,28 @@
     },
     {
       "album": {
+        "name": "no me acuerdo de mis ex",
+        "url": "https://open.spotify.com/album/6VdrL2FtrpEk6EA5ufMC3c"
+      },
+      "artists": [
+        {
+          "name": "Olivia Wald",
+          "url": "https://open.spotify.com/artist/2NprLCmdQotBBAaeXrjSU0"
+        },
+        {
+          "name": "Chiara Oliver",
+          "url": "https://open.spotify.com/artist/5zeSRJxJzaOyxt9p4kxMLg"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172926,
+      "name": "no me acuerdo de mis ex",
+      "url": "https://open.spotify.com/track/3nuVMGFda0x05wEcUSQL0z"
+    },
+    {
+      "album": {
         "name": "Las burbujas del caj\u00f3n",
         "url": "https://open.spotify.com/album/36dpLupe8eMdmdfjPvEcqM"
       },
@@ -14115,6 +14177,28 @@
     },
     {
       "album": {
+        "name": "PBR ELBAIFO",
+        "url": "https://open.spotify.com/album/3WX2Ae60cgRKsQGU0B4dST"
+      },
+      "artists": [
+        {
+          "name": "mvrk",
+          "url": "https://open.spotify.com/artist/6WCTfR8dIuTqWrFrzt2yl0"
+        },
+        {
+          "name": "Quevedo",
+          "url": "https://open.spotify.com/artist/52iwsT98xCoGgiGntTiR7K"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177483,
+      "name": "Otro Hotel",
+      "url": "https://open.spotify.com/track/6x5guVR2PVKqBtpeftrslI"
+    },
+    {
+      "album": {
         "name": "Otro Huev\u00f3n",
         "url": "https://open.spotify.com/album/62sTsHxNgN9u1jgXMrdetU"
       },
@@ -14272,7 +14356,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 184000,
       "name": "PA' QUE LLORAR",
       "url": "https://open.spotify.com/track/2MWLMgTRRnV5cZm9VVYyTh"
@@ -15813,6 +15897,24 @@
     },
     {
       "album": {
+        "name": "P\u00f3lvora",
+        "url": "https://open.spotify.com/album/4mmjO0ZPlYDz4MmBqH7WxU"
+      },
+      "artists": [
+        {
+          "name": "Gynebra",
+          "url": "https://open.spotify.com/artist/0YHoxAOvaw3jWmqv8SzZih"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162213,
+      "name": "P\u00f3lvora",
+      "url": "https://open.spotify.com/track/6YcwVj04rU6doUQPcg33ye"
+    },
+    {
+      "album": {
         "name": "QUE CHIMBA DE VIDA",
         "url": "https://open.spotify.com/album/23DP7UVHWrSMBXnjpZ6kCW"
       },
@@ -15922,6 +16024,24 @@
       "duration_ms": 184511,
       "name": "Que Se Parezca A Ti",
       "url": "https://open.spotify.com/track/1egG8nOtq5l9ZiqVRT7KM6"
+    },
+    {
+      "album": {
+        "name": "Que Sempre Sigui Aix\u00ed",
+        "url": "https://open.spotify.com/album/7tZlnwanzShAiDaEQH8zet"
+      },
+      "artists": [
+        {
+          "name": "DePol",
+          "url": "https://open.spotify.com/artist/16t23tANCHuuAN0yPqBbA0"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "Que Sempre Sigui Aix\u00ed",
+      "url": "https://open.spotify.com/track/2QhzAUFPIXmdaIUdnIVkX3"
     },
     {
       "album": {
@@ -17246,6 +17366,24 @@
       "duration_ms": 206000,
       "name": "Si Juegas Conmigo (ASA25)",
       "url": "https://open.spotify.com/track/0DnvacS8XlxKg08ujiNOn2"
+    },
+    {
+      "album": {
+        "name": "Si la quieres, hazlo bien",
+        "url": "https://open.spotify.com/album/3ZugJQmQGXVnCl7ex4rW9y"
+      },
+      "artists": [
+        {
+          "name": "Paula Koops",
+          "url": "https://open.spotify.com/artist/3jDSE2qvShLf8DbYmseNW0"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194292,
+      "name": "Si la quieres, hazlo bien",
+      "url": "https://open.spotify.com/track/7KJqARZGRJrMVadYe2XZPc"
     },
     {
       "album": {

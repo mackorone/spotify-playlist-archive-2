@@ -1,13 +1,81 @@
 {
   "description": "updated with new <a href=\"https://youtube.com/c/dreamscapeyt\">youtube uploads</a>...",
-  "num_followers": 14869,
+  "num_followers": 14870,
   "original_name": "dreamscape uploads",
   "owner": {
     "name": "dreamscape",
     "url": "https://open.spotify.com/user/9rn7brfa1vc5yomz3r115w8kf"
   },
-  "snapshot_id": "AAACws4FgTH8YCnhGlv7sj5AMK9M9Ymc",
+  "snapshot_id": "AAACw/YU6OLGapw5vC/UFBUTMcCeAnxz",
   "tracks": [
+    {
+      "added_at": "2026-12-13 16:47:48",
+      "album": {
+        "name": "where we used to be",
+        "url": "https://open.spotify.com/album/59OyK7T2AVP5jWdmsrXYvE"
+      },
+      "artists": [
+        {
+          "name": "mzzz",
+          "url": "https://open.spotify.com/artist/6MP8apwI0LmBEG5tmh8hyI"
+        }
+      ],
+      "duration_ms": 89977,
+      "name": "where we used to be",
+      "url": "https://open.spotify.com/track/5urQoosJdHHVY7H9cH1eE9"
+    },
+    {
+      "added_at": "2026-12-13 16:47:48",
+      "album": {
+        "name": "malaise",
+        "url": "https://open.spotify.com/album/5RydPqCSOnI8euxvah0ugt"
+      },
+      "artists": [
+        {
+          "name": "hir\u00e6th",
+          "url": "https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf"
+        }
+      ],
+      "duration_ms": 109565,
+      "name": "malaise",
+      "url": "https://open.spotify.com/track/1lj1mja1gMy1yPakYhXK09"
+    },
+    {
+      "added_at": "2026-12-13 16:47:48",
+      "album": {
+        "name": "where we began",
+        "url": "https://open.spotify.com/album/3DrjFrKhvwM3oDrV3YreRs"
+      },
+      "artists": [
+        {
+          "name": "still surface",
+          "url": "https://open.spotify.com/artist/2uRI6ZNZLsmNnc7qRoyOcs"
+        },
+        {
+          "name": "\u00e9nouement",
+          "url": "https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU"
+        }
+      ],
+      "duration_ms": 73170,
+      "name": "where we began",
+      "url": "https://open.spotify.com/track/4sRauNoBL3o50tYfb3fUK3"
+    },
+    {
+      "added_at": "2026-12-13 16:47:48",
+      "album": {
+        "name": "we first met in june",
+        "url": "https://open.spotify.com/album/20cTaBbgn0nJVqSVysoKet"
+      },
+      "artists": [
+        {
+          "name": "thell",
+          "url": "https://open.spotify.com/artist/18uDXgDVkVM8z9nHhRaeWQ"
+        }
+      ],
+      "duration_ms": 78298,
+      "name": "we first met in june",
+      "url": "https://open.spotify.com/track/3seZOfAEXYVEohiFNxhbev"
+    },
     {
       "added_at": "2026-12-06 00:15:44",
       "album": {

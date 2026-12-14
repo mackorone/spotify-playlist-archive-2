@@ -2450,7 +2450,7 @@
       ],
       "date_added": "2022-05-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 225080,
       "name": "Just You",
       "url": "https://open.spotify.com/track/0tZikH1DN7ozvJbObBbBu9"
@@ -3128,6 +3128,24 @@
       "duration_ms": 226612,
       "name": "My heart that has nowhere to go",
       "url": "https://open.spotify.com/track/3blKIvJIBkrxh04qk5FPWT"
+    },
+    {
+      "album": {
+        "name": "mysterious boy",
+        "url": "https://open.spotify.com/album/2kshIBoq7rqEy144qc8K7n"
+      },
+      "artists": [
+        {
+          "name": "iiso",
+          "url": "https://open.spotify.com/artist/77LNT0q7AZsv4hKt7HDS8v"
+        }
+      ],
+      "date_added": "2026-12-07",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 118800,
+      "name": "mysterious boy",
+      "url": "https://open.spotify.com/track/6OoMftoSelyxeLD5kxnDMT"
     },
     {
       "album": {

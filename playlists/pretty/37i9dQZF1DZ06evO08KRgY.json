@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 205602,
+  "num_followers": 205617,
   "original_name": "This Is Duran Duran",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAADuy9bb7lKm+dJhjYhDQitb",
+  "snapshot_id": "axyOgAAAAAAwMSktxM+oWq4hivSOPKOG",
   "tracks": [
     {
       "added_at": null,
@@ -123,22 +123,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Duran Duran (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 212853,
-      "name": "Girls on Film - 2010 Remaster",
-      "url": "https://open.spotify.com/track/4EFkvOhgAmlHEfDfvfSoh5"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Singles 1986-1995",
         "url": "https://open.spotify.com/album/2Rc6GvuLjTZMQnuTfJtRyr"
       },
@@ -151,6 +135,22 @@
       "duration_ms": 309160,
       "name": "Ordinary World - Acoustic",
       "url": "https://open.spotify.com/track/0iEIgJHGHLZjo32miuclJL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Duran Duran (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 212853,
+      "name": "Girls on Film - 2010 Remaster",
+      "url": "https://open.spotify.com/track/4EFkvOhgAmlHEfDfvfSoh5"
     },
     {
       "added_at": null,
@@ -267,22 +267,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rio (Collector's Edition)",
-        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 321533,
-      "name": "The Chauffeur - 2009 Remaster",
-      "url": "https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Thank You",
         "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
       },
@@ -295,6 +279,22 @@
       "duration_ms": 232800,
       "name": "Lay Lady Lay",
       "url": "https://open.spotify.com/track/5tk8Vf4TunD7YpTeEEkXui"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 321533,
+      "name": "The Chauffeur - 2009 Remaster",
+      "url": "https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT"
     },
     {
       "added_at": null,
@@ -427,22 +427,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Rio (Collector's Edition)",
-        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 240520,
-      "name": "Hold Back the Rain - 2009 Remaster",
-      "url": "https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Rio",
         "url": "https://open.spotify.com/album/63q8xHlHIHhSPy8ktpZSh7"
       },
@@ -455,6 +439,22 @@
       "duration_ms": 315160,
       "name": "Rio",
       "url": "https://open.spotify.com/track/17odGcODTYfHJsS45fPq96"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Rio (Collector's Edition)",
+        "url": "https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 240520,
+      "name": "Hold Back the Rain - 2009 Remaster",
+      "url": "https://open.spotify.com/track/25fQaP5GWQXhqHeLkcdPzO"
     },
     {
       "added_at": null,
@@ -635,22 +635,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Big Thing (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 232853,
-      "name": "I Don't Want Your Love - Shep Pettibone Mix; 2010 Remaster",
-      "url": "https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Thank You",
         "url": "https://open.spotify.com/album/2XIlp6UgHAQYNg3OTtoD54"
       },
@@ -683,6 +667,22 @@
       "duration_ms": 307280,
       "name": "GIVE IT ALL UP (feat. Tove Lo)",
       "url": "https://open.spotify.com/track/413QqGPLAKATGfeFCpk1h5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Big Thing (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 232853,
+      "name": "I Don't Want Your Love - Shep Pettibone Mix; 2010 Remaster",
+      "url": "https://open.spotify.com/track/14EAufx3zDJvNi4jyrLlCQ"
     },
     {
       "added_at": null,
@@ -723,22 +723,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Paper Gods",
-        "url": "https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP"
-      },
-      "artists": [
-        {
-          "name": "Duran Duran",
-          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
-        }
-      ],
-      "duration_ms": 295906,
-      "name": "What Are the Chances?",
-      "url": "https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "FUTURE PAST",
         "url": "https://open.spotify.com/album/6110oJYz5yFM4RiMSLwe5A"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 245292,
       "name": "ALL OF YOU",
       "url": "https://open.spotify.com/track/6S4HtlwwMGeBHpMJf7EqXL"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Paper Gods",
+        "url": "https://open.spotify.com/album/2Pvbc55bvFduWqHUUWR0oP"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "duration_ms": 295906,
+      "name": "What Are the Chances?",
+      "url": "https://open.spotify.com/track/5DhND1K80SygVUxb8Pu4Jy"
     },
     {
       "added_at": null,
@@ -815,8 +815,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Medazzaland",
-        "url": "https://open.spotify.com/album/45nhj07rdso2hymy6daiJW"
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
       },
       "artists": [
         {
@@ -824,9 +824,9 @@
           "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
         }
       ],
-      "duration_ms": 319040,
-      "name": "Electric Barbarella",
-      "url": "https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv"
+      "duration_ms": 243653,
+      "name": "Shadows on Your Side - 2010 Remaster",
+      "url": "https://open.spotify.com/track/6LcGils4AoSADB9HVmGTJs"
     }
   ],
   "unique_name": "This Is Duran Duran",

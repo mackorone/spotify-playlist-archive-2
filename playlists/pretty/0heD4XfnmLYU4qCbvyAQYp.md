@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0heD4XfnmLYU4qCbvyAQYp.md) - [plain]
 
 > The best  indie rock tracks\. \| Indie, Rock, Clasic Rock, Surf Rock,  Alternative, Independent, etc\.  Submit on IG @reinhardzwisler Cover: Lord Huron
 
-[Reinhard Zwisler](https://open.spotify.com/user/21wd7qshyzbn3fhu246sdxwpi) - 4,766 likes - 116 songs - 7 hr 28 min
+[Reinhard Zwisler](https://open.spotify.com/user/21wd7qshyzbn3fhu246sdxwpi) - 4,765 likes - 119 songs - 7 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -124,5 +124,8 @@ pretty - [cumulative](/playlists/cumulative/0heD4XfnmLYU4qCbvyAQYp.md) - [plain]
 | 114 | [Agency](https://open.spotify.com/track/0O1Z2KjJBVE3Ztc1WvZCwx) | [Labasheeda](https://open.spotify.com/artist/1iZGSI3Zh4Hp9U7WlOtHEh) | [Agency](https://open.spotify.com/album/735AzC1ClABhGC7dFjUykk) | 3:28 |
 | 115 | [À termes précis](https://open.spotify.com/track/4kx1Rn0BL2EjrvDSk509fr) | [Roxan LR](https://open.spotify.com/artist/4J8rcj1qCpxVG1ZDkhhOmj) | [À termes précis](https://open.spotify.com/album/11J0YBoD5gVgq3rRExSiit) | 3:14 |
 | 116 | [Dove Il Mare](https://open.spotify.com/track/6kjahxKcPfk0QvT2ZQt1oz) | [Juliet's Bane](https://open.spotify.com/artist/43FGjbS68JUpmmocZSmwKh) | [Fuori Fuoco](https://open.spotify.com/album/69jSXT0g4p46Ga5FfT0n2A) | 3:28 |
+| 117 | [Estar por Estar](https://open.spotify.com/track/2NdqgEJxCzCKjLuZPVZacO) | [Sai T](https://open.spotify.com/artist/1Jx6KD6pWDwOGXne2TnnEh) | [Estar por Estar](https://open.spotify.com/album/3i0ThO1p2cbUTNc5UgA8om) | 3:07 |
+| 118 | [Ship Of Fools](https://open.spotify.com/track/3fkh3rC1nK4WEIjv2V3Rlm) | [Slowtide](https://open.spotify.com/artist/4gVVPt0VVJsl1EqZAtJlQc) | [Ship Of Fools](https://open.spotify.com/album/3UesOmVc6tt6YMO6eDSFdm) | 4:18 |
+| 119 | [Carbon Monoxide](https://open.spotify.com/track/4zNaSpZDfn79nZG8Tvfg6j) | [Introspectre](https://open.spotify.com/artist/691QsWTnwBPs41lpzhENWz) | [Condemned](https://open.spotify.com/album/3FFRMmGzLtC6QiWolNTVnG) | 3:28 |
 
-Snapshot ID: `AAAPUHxdq6VTpjSJ9soCnfOx0H2DA3TL`
+Snapshot ID: `AAAPU5/Z7KWk+d9Z9HpEec0+Qmnh3L82`

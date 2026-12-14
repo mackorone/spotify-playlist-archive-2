@@ -214,7 +214,7 @@
       ],
       "date_added": "2026-11-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 319040,
       "name": "Electric Barbarella",
       "url": "https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv"
@@ -694,6 +694,24 @@
       "duration_ms": 261066,
       "name": "Serious",
       "url": "https://open.spotify.com/track/6UkTcCaLN5BhP75ZgQh0Qs"
+    },
+    {
+      "album": {
+        "name": "Seven and the Ragged Tiger (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1"
+      },
+      "artists": [
+        {
+          "name": "Duran Duran",
+          "url": "https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243653,
+      "name": "Shadows on Your Side - 2010 Remaster",
+      "url": "https://open.spotify.com/track/6LcGils4AoSADB9HVmGTJs"
     },
     {
       "album": {

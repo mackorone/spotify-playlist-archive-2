@@ -3351,6 +3351,28 @@
     },
     {
       "album": {
+        "name": "En Uyiril",
+        "url": "https://open.spotify.com/album/5TXkOJjEboWHBo2dOkeMKT"
+      },
+      "artists": [
+        {
+          "name": "Mirun Pradhap",
+          "url": "https://open.spotify.com/artist/7eOB1fI6XehKYZ1pmzC50r"
+        },
+        {
+          "name": "Priya Jerson",
+          "url": "https://open.spotify.com/artist/6wYw3yJjsSroW8KoMc3rw2"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214054,
+      "name": "En Uyiril",
+      "url": "https://open.spotify.com/track/2igVZob9m1p5H2UVQ9Ze9m"
+    },
+    {
+      "album": {
         "name": "Enai Nee Purivaai",
         "url": "https://open.spotify.com/album/4MVzMmIj3RdhPUvVYJFg3I"
       },
@@ -8773,6 +8795,32 @@
     },
     {
       "album": {
+        "name": "Manthira Pataaka",
+        "url": "https://open.spotify.com/album/52JJ72ecoPp0AIuWwDQUgw"
+      },
+      "artists": [
+        {
+          "name": "Harsha Vardhan",
+          "url": "https://open.spotify.com/artist/5HBsR2S0am7usrUZ5GVos1"
+        },
+        {
+          "name": "Vivek",
+          "url": "https://open.spotify.com/artist/25Pa1Vz1ZuTHmXPiYeMcgx"
+        },
+        {
+          "name": "Jonita Gandhi",
+          "url": "https://open.spotify.com/artist/00sCATpEvwH48ays7PlQFU"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170000,
+      "name": "Manthira Pataaka",
+      "url": "https://open.spotify.com/track/32q8eL2NB5Un9XC1UTc0DU"
+    },
+    {
+      "album": {
         "name": "Maraiporul (From \"Maraiporul\")",
         "url": "https://open.spotify.com/album/72pm6IHd4fHNidcQQQjJyW"
       },
@@ -11976,7 +12024,7 @@
       ],
       "date_added": "2026-04-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 148871,
       "name": "Oru Paarva",
       "url": "https://open.spotify.com/track/4UarzRIkmA6JsE8PfTYxWI"
@@ -18676,7 +18724,7 @@
       ],
       "date_added": "2026-04-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 176333,
       "name": "yeno",
       "url": "https://open.spotify.com/track/62Ga2w2umiuR97MUKVQKWm"

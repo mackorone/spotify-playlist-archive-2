@@ -4,7 +4,7 @@
 
 > Aquelas pra começar o dia de alma leve
 
-361 songs - 20 hr 18 min
+362 songs - 20 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -121,6 +121,7 @@
 | [Deixa Acender](https://open.spotify.com/track/3D1d9aNhYHsgKSOHEVWsHn) | [Barro](https://open.spotify.com/artist/49Ymz7hkosffibefJioODe), [Rachel Reis](https://open.spotify.com/artist/12i4XNuGj3mOnIsmeyw1HR) | [Deixa Acender](https://open.spotify.com/album/2Zzg1exvNmLqNCgZKHtAW8) | 2:35 | 2023-12-01 | 2024-01-13 |
 | [Deixa Eu Gostar de Você](https://open.spotify.com/track/34eAx5jQcSo7D7WR5pon31) | [5 a Seco](https://open.spotify.com/artist/1R9QfzgBmhk1spLg3BiU1f), [Pedro Altério](https://open.spotify.com/artist/1O8mpR5WQPL6AbixaSZ5td) | [Sentido](https://open.spotify.com/album/7FQ9WvPmxXdG7gWH3H4Yn0) | 3:02 | 2024-11-29 |  |
 | [deixa fluir](https://open.spotify.com/track/6YjjYEAcnlzZavu53uTpDw) | [Big Up](https://open.spotify.com/artist/246xfnz80PngiO9sZubyy0), [Gilsons](https://open.spotify.com/artist/6q7nMIVgGohQ14mSsq3F8t) | [deixa fluir](https://open.spotify.com/album/6ZoUtuq1rEXklKLr2DBUez) | 2:51 | 2022-02-18 |  |
+| [Deixa o Sol Secar](https://open.spotify.com/track/63l8SHwRYf2CBNZTqwUq71) | [O Grilo](https://open.spotify.com/artist/22KEpOwThQ5q1DGochfayO), [Marina Reis](https://open.spotify.com/artist/5GXg3pPkfYJK0jZcRT8sJB) | [Deixa o Sol Secar](https://open.spotify.com/album/1YD1cfnJ3Bbk9olWSp3vyf) | 2:12 | 2026-12-11 |  |
 | [Deixe Me Ir \- Acústico](https://open.spotify.com/track/2srL4DYBekshpbprS6H0mO) | [1Kilo](https://open.spotify.com/artist/6E2st8OqIaS7PU5gj95FSE), [Knust](https://open.spotify.com/artist/7Ceg1mJmu4lAzuhQU9hQFJ), [Baviera](https://open.spotify.com/artist/6cUTkFvlPW27lYc3qcoOgy) | [Deixe Me Ir \(Acústico\)](https://open.spotify.com/album/1eFFmE91zTBJQCz8YtFctr) | 3:33 | 2022-04-01 | 2024-11-13 |
 | [Delírio do Calor \- Ao Vivo](https://open.spotify.com/track/60xXR5egjNbrlcpsRTzJU8) | [Pitiko](https://open.spotify.com/artist/1sNDYyvEvLUHft9IZERyqn) | [Delírio do Calor \(Ao Vivo\)](https://open.spotify.com/album/7Ci2JtEoi49lUOSwsq3Vpk) | 2:30 | 2026-08-21 | 2026-10-30 |
 | [Dendê](https://open.spotify.com/track/6GHnfVzr6EV7kiT9VK4imY) | [Matheus de Bezerra](https://open.spotify.com/artist/0D9P5Hj1eUHLaBRMykKzIm), [Tiné](https://open.spotify.com/artist/5JrbMsFnbJZdlS07y7p4Yz) | [Dendê](https://open.spotify.com/album/3U8bBYe8mDobP6FKeSyERH) | 4:46 | 2023-10-23 | 2023-10-25 |
@@ -176,7 +177,7 @@
 | [Good Vibes](https://open.spotify.com/track/7lW9epMgtSyF21b3muuNDw) | [Dois é Par](https://open.spotify.com/artist/2LfLjCqLZupHpDuFWq70Zk) | [Dois é Par](https://open.spotify.com/album/2aW8hmMBYgHV3ClYmKly5H) | 2:56 | 2022-02-18 | 2022-07-29 |
 | [Guaecá](https://open.spotify.com/track/6NH6AuMUHppJ1DmNQpHRcw) | [LUAU](https://open.spotify.com/artist/6ERRp63qsgvVWdu1xKftZg) | [Guaecá](https://open.spotify.com/album/795nahxSioRqoCX5vZKFP0) | 2:36 | 2025-07-18 |  |
 | [Hibisco Com Dendê](https://open.spotify.com/track/785fLLYEhgkeymX30jypYA) | [Jota.pê](https://open.spotify.com/artist/17MzHbvKuzJje12SxWY9wN), [YOÙN](https://open.spotify.com/artist/42nEiwAAE2ypWbygM9iyJi) | [Hibisco Com Dendê](https://open.spotify.com/album/5Era2mXtRq5V8MUTMZ8gtv) | 3:18 | 2025-12-05 | 2026-02-07 |
-| [hoje eu vou me dar bem](https://open.spotify.com/track/0yzpUJbXuG7vNd20TzGHlR) | [Os Garotin](https://open.spotify.com/artist/6aMpeys8CsM9RuRR74RNMP) | [FORÇA DA JUVENTUDE](https://open.spotify.com/album/1rjWs2gqsxkKVP9LIs2Luo) | 3:44 | 2026-05-15 |  |
+| [hoje eu vou me dar bem](https://open.spotify.com/track/0yzpUJbXuG7vNd20TzGHlR) | [Os Garotin](https://open.spotify.com/artist/6aMpeys8CsM9RuRR74RNMP) | [FORÇA DA JUVENTUDE](https://open.spotify.com/album/1rjWs2gqsxkKVP9LIs2Luo) | 3:44 | 2026-05-15 | 2026-12-14 |
 | [Horizonte](https://open.spotify.com/track/53M78qKCQ1PVoqnzqE94VH) | [Santaella](https://open.spotify.com/artist/6gTTzFaOz9AA7DpBnvMn4p) | [Horizonte](https://open.spotify.com/album/4InM7tZt258Z6hSGDLPpgj) | 3:23 | 2022-04-01 | 2022-05-07 |
 | [Imagina](https://open.spotify.com/track/3WZtq8zYjeL0xbuSjChnW2) | [Atitude 67](https://open.spotify.com/artist/1vp5pm1DluN0sNXx4tMZzo) | [Imagina](https://open.spotify.com/album/2ABOJjkj6RE0dgs8d5BG9A) | 2:49 | 2023-10-06 |  |
 | [imagina amar assim](https://open.spotify.com/track/0PmLsegy4g7Tgmc0C9jM61) | [João Klein](https://open.spotify.com/artist/0qHyRq7Ac4v4AXjvez82E1), [bibi](https://open.spotify.com/artist/5psPyNU0Tac7jGsyaqOFR4) | [imagina amar assim](https://open.spotify.com/album/6YMf5PbWziwj5LVrU1dLUr) | 3:00 | 2022-03-11 | 2022-06-20 |

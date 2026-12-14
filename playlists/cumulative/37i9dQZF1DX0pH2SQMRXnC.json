@@ -1249,6 +1249,24 @@
     },
     {
       "album": {
+        "name": "Back To The Moment",
+        "url": "https://open.spotify.com/album/7qVTqVdpQsIFLTzd9Farbv"
+      },
+      "artists": [
+        {
+          "name": "Sub Zero Project",
+          "url": "https://open.spotify.com/artist/4f0OXMMSxr0r8Ztx6CdpAl"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189594,
+      "name": "Back To The Moment",
+      "url": "https://open.spotify.com/track/2kJeS5wSdrpKNcv7WdWJ2G"
+    },
+    {
+      "album": {
         "name": "Bad Boy",
         "url": "https://open.spotify.com/album/3XuFyvJmX0CF4IlrGvkA9r"
       },
@@ -15711,6 +15729,32 @@
     },
     {
       "album": {
+        "name": "POLSKA JUMPSTYLE",
+        "url": "https://open.spotify.com/album/49SXqW0HBJZOT22uaHEKZ1"
+      },
+      "artists": [
+        {
+          "name": "Mr. Polska",
+          "url": "https://open.spotify.com/artist/1A6HQzOvtGaCYihOuIKjE6"
+        },
+        {
+          "name": "Natte Visstick",
+          "url": "https://open.spotify.com/artist/5hUbXqyif2dZ3ArU1v9Rli"
+        },
+        {
+          "name": "Vieze Asbak",
+          "url": "https://open.spotify.com/artist/66FZq0wsY6770bc4O9Dlig"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 140258,
+      "name": "POLSKA JUMPSTYLE",
+      "url": "https://open.spotify.com/track/2mShDoJYcOa4OdO2MFatxz"
+    },
+    {
+      "album": {
         "name": "Popcorn",
         "url": "https://open.spotify.com/album/2pM2KhElow7DCyDuf1vZ4O"
       },
@@ -17970,7 +18014,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 143507,
       "name": "SIDEQUEST - Tetris Mix",
       "url": "https://open.spotify.com/track/1fqpFQe0pLpD1IviXCcVnk"
@@ -20060,7 +20104,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 242500,
       "name": "The Colour Of The Harder Styles - 2026 Rework",
       "url": "https://open.spotify.com/track/36mG1Kmr56WjoosohfMpXJ"

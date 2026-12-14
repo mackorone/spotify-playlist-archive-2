@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0ED2cn.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 20,894 likes - 25 songs - 1 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 20,896 likes - 26 songs - 1 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -13,8 +13,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0ED2cn.md) - [plain]
 | 3 | [ふわふわ時間](https://open.spotify.com/track/0IqeCcW8L96JrGURHQbmcI) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 3:56 |
 | 4 | [Listen !! \- From "K \- On !!"](https://open.spotify.com/track/10TVG1L09KrPBFQDXk9Wta) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Listen!! \(From "K\-ON!!"\) \[Standard Edition\]](https://open.spotify.com/album/1lEAF1meUXsVmwL9rToTCH) | 3:47 |
 | 5 | [U&I](https://open.spotify.com/track/5A0d3GnBCF8x4WJgvJhhgO) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:35 |
-| 6 | [Go ! Go ! Maniac \- From "K \- On !!](https://open.spotify.com/track/3rRkxwpRyCXMBVycFCnzET) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Go! Go! Maniac \(From "K\-ON!!\) \[Standard Edition\]](https://open.spotify.com/album/5maHQuODMLzWj5rduyZjjR) | 4:11 |
-| 7 | [Singing !](https://open.spotify.com/track/0KY5u0to6yfXcKVmpPekYe) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Singing ! \(Standard Edition\)](https://open.spotify.com/album/5iquB2OdwoxklXGmbv0LIv) | 3:54 |
+| 6 | [Singing !](https://open.spotify.com/track/0KY5u0to6yfXcKVmpPekYe) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Singing ! \(Standard Edition\)](https://open.spotify.com/album/5iquB2OdwoxklXGmbv0LIv) | 3:54 |
+| 7 | [Go ! Go ! Maniac \- From "K \- On !!](https://open.spotify.com/track/3rRkxwpRyCXMBVycFCnzET) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Go! Go! Maniac \(From "K\-ON!!\) \[Standard Edition\]](https://open.spotify.com/album/5maHQuODMLzWj5rduyZjjR) | 4:11 |
 | 8 | [わたしの恋はホッチキス](https://open.spotify.com/track/1VfdlwdOHsYkPIG2hGzYPA) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 4:23 |
 | 9 | [Pure Pure Heart](https://open.spotify.com/track/36XSn3wjamiIH4kydEEuyk) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Ho\-Kago Tea Time II \(From "K\-On!!"\)](https://open.spotify.com/album/3SJPNJ3dMplHK8UeFy295k) | 4:34 |
 | 10 | [Utauyo !! Miracle \- From "K \- On !!"](https://open.spotify.com/track/36Q1INTG2K8VjGXSiKVXY9) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [Utauyo!! Miracle \(From "K\-ON!!\) \[Standard Edition\]](https://open.spotify.com/album/1OqjoBtQ5Zm0lMkMoOrMAT) | 4:02 |
@@ -33,5 +33,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO0ED2cn.md) - [plain]
 | 23 | [桜が丘女子高等学校校歌\[Rock Ver.\]](https://open.spotify.com/track/3AjvtfyeaRAsKGxi4fCSTj) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [ぴゅあぴゅあはーと](https://open.spotify.com/album/2LzFCGMIey8z63tAahxbhO) | 2:57 |
 | 24 | [五月雨20ラブ\(映画「けいおん!」Mix\)](https://open.spotify.com/track/1fXj8tNK06PRelTDhABigF) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:04 |
 | 25 | [Don't say “lazy”\(ライブイベント \~Come with Me!!\~Ver.\)](https://open.spotify.com/track/0hhYHcUykRa24dcn9CAEKI) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント \~Come with Me!!\~』LIVE!\(通常盤\)](https://open.spotify.com/album/2CqVt9ORWGhzmC8YMna8h9) | 4:49 |
+| 26 | [天使にふれたよ! \- 映画「けいおん!」Mix](https://open.spotify.com/track/4oeTPD6iaTVsbTZ7DTfaxM) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/2qnSDrKiyLozqddkjXlYgC) | 4:39 |
 
-Snapshot ID: `axs9AAAAAABQ8V4/+nQx0e7wAAyZZ89+`
+Snapshot ID: `axyOgAAAAADOBvvkOtc5XduB6dzit/tU`

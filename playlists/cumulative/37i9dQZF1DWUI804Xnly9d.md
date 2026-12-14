@@ -4,7 +4,7 @@
 
 > Magic of acoustic poured into your Chai\. Cover \- Bhediya
 
-676 songs - 1 day 13 hr 50 min
+677 songs - 1 day 13 hr 53 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -142,7 +142,7 @@
 | [Dil Beparvah \- The Dewarists, Season 5](https://open.spotify.com/track/4kXkT9HF9ZfDjuv3LIKcwJ) | [Ankur Tewari](https://open.spotify.com/artist/1ciT67XXpG2HOVsLQjKdv6), [Prateek Kuhad](https://open.spotify.com/artist/0tC995Rfn9k2l7nqgCZsV7), [Dhruv Bhola](https://open.spotify.com/artist/4b0Zi3RZUUv8QdkBkMhc8x), [Nikhil Vasudevan](https://open.spotify.com/artist/3hprnpHtvBrFI09rVHkjZZ) | [Dil Beparvah \(The Dewarists, Season 5\)](https://open.spotify.com/album/03CDp0VEvqgFEXoo8gXNru) | 4:10 | 2023-05-17 | 2024-02-06 |
 | [Dil Besabar](https://open.spotify.com/track/5LV90I2HKJFJ8GMNaS75ZA) | [Azadd](https://open.spotify.com/artist/03iLvvBbav8KGD0s6j8bPA) | [Dil Besabar](https://open.spotify.com/album/7bstmsZGHaiZfupqDfk9NA) | 3:10 | 2024-07-31 | 2025-06-27 |
 | [Dil Bhara](https://open.spotify.com/track/1FufKIAGNgVJXmvxGih7MI) | [Akash Tripathi](https://open.spotify.com/artist/04QPutAh48ciDXsD7yuzl4) | [Dil Bhara](https://open.spotify.com/album/18enJ7jL95iojIBGAnZwub) | 2:56 | 2023-09-26 | 2024-01-13 |
-| [Dil Ghabraye \(From "I Want To Talk"\)](https://open.spotify.com/track/6Or8GnbeZSnqN4CnKVSuqn) | [Taba Chake](https://open.spotify.com/artist/6AnOY77z51J14nEUVsFKTy) | [Dil Ghabraye \(From "I Want To Talk"\)](https://open.spotify.com/album/6hAFLXjEQvPhj1zmZoDA4r) | 4:13 | 2024-11-11 |  |
+| [Dil Ghabraye \(From "I Want To Talk"\)](https://open.spotify.com/track/6Or8GnbeZSnqN4CnKVSuqn) | [Taba Chake](https://open.spotify.com/artist/6AnOY77z51J14nEUVsFKTy) | [Dil Ghabraye \(From "I Want To Talk"\)](https://open.spotify.com/album/6hAFLXjEQvPhj1zmZoDA4r) | 4:13 | 2024-11-11 | 2026-12-14 |
 | [Dil Ki Kahani](https://open.spotify.com/track/63PAklGYefhEPUWMXiONSC) | [Anandi Aheeri](https://open.spotify.com/artist/24FIQnYu0IgWUXE6qvXYPe) | [Dil Ki Kahani](https://open.spotify.com/album/7mhklP1bZglS3XGjIxefhE) | 3:46 | 2024-03-15 | 2024-05-10 |
 | [Dil Mein Thoda Sa](https://open.spotify.com/track/2eBWFPefQnjrEMZDECXg5U) | [Gaurav Agrawal](https://open.spotify.com/artist/4HhD2GH1866v1KvZfYCF0V) | [Dil Mein Thoda Sa](https://open.spotify.com/album/0ppxaU8C9xdliTrUCxM7NT) | 3:42 | 2024-07-30 | 2024-08-24 |
 | [Dil Na Lage](https://open.spotify.com/track/48gCcasMHX3AtrDO8HmHFl) | [Aditya Rikhari](https://open.spotify.com/artist/3ozYqVCLohfpXIhalkhM8D), [The Rish](https://open.spotify.com/artist/0Eb38FY9vOjiRA10iXPGHI), [Alan Sampson](https://open.spotify.com/artist/6jQkBMk5URec0RTNDh8P96) | [Jaana](https://open.spotify.com/album/2VNjjiOf1WNiYJcjuk88it) | 2:35 | 2025-03-19 |  |
@@ -152,6 +152,7 @@
 | [Dil Waale Chor \- Reprise \(From "Pati Patni Aur Woh Do"\)](https://open.spotify.com/track/4eggWi0usX123FOHQpSuwR) | [Ayushmann Khurrana](https://open.spotify.com/artist/7qHsapL39aTQsPhixtzVvy), [Rochak Kohli](https://open.spotify.com/artist/3dN9MQpjIyNxyeRfz4EDZe), [Kumaar](https://open.spotify.com/artist/0m3D4grap8VFSzbJMqgNVk) | [Dil Waale Chor \- Reprise \(From "Pati Patni Aur Woh Do"\)](https://open.spotify.com/album/1kXUas9tRUAxUGU6EfwNW0) | 2:13 | 2026-05-14 | 2026-05-20 |
 | [Dil yeh mera](https://open.spotify.com/track/75FFYq4zjscYgpWSLrcj1X) | [Prasad Aalim](https://open.spotify.com/artist/472d15meTJCz0GzJel8SF6) | [Dil yeh mera](https://open.spotify.com/album/13oAQqhmMpDVPGTgDbZsV2) | 4:00 | 2023-06-15 | 2023-12-19 |
 | [Dilasey \- Stripped](https://open.spotify.com/track/3tBq6098N2lJgn4M1teUFy) | [Raas](https://open.spotify.com/artist/69Lcocv13gvr4uEhh2mEVu), [Sonalika Verma](https://open.spotify.com/artist/6630QOzOF3QYY6BwB3ZFRu) | [Dilasey \(Stripped\)](https://open.spotify.com/album/2INEk8a7RiIvnvL0uZ9D4J) | 3:51 | 2023-06-20 | 2023-07-29 |
+| [Dilruba Dilnasheen \- Unplugged](https://open.spotify.com/track/0dHr4CTSXqLKCfNOlqGAuQ) | [Rito Riba](https://open.spotify.com/artist/63QHbwCDdJ50C72D4ojeo1), [Siddhant Kaushal](https://open.spotify.com/artist/18Y28RRuXPliKAa253retJ) | [Dilruba Dilnasheen \(Unplugged\)](https://open.spotify.com/album/1owRvoFGrqXot5wTOCGC6X) | 2:55 | 2026-12-14 |  |
 | [Do Kadam](https://open.spotify.com/track/5CS1fDgk3HzMcOVXReT0mx) | [Mohit dogra](https://open.spotify.com/artist/0YhaFoYZeuu2Bnuf2EnjVH) | [Do Kadam](https://open.spotify.com/album/330MWDrYiPvDAkjagR7bzD) | 2:54 | 2024-12-23 | 2025-06-17 |
 | [Doobay](https://open.spotify.com/track/6i1UFSwXOzrbnfaNnRkpHT) | [Ankur Tewari](https://open.spotify.com/artist/1ciT67XXpG2HOVsLQjKdv6) | [Akela](https://open.spotify.com/album/2UtPYtrj2QPpvFV4PPwSCw) | 4:15 | 2023-08-04 | 2024-01-20 |
 | [Doobie Do](https://open.spotify.com/track/5VLWcMO2ouunSZP7zmDrz6) | [Divyansh Kacholia \(DVK\)](https://open.spotify.com/artist/4Q5YiZsfq10SLigxOjG5oV) | [Doobie Do](https://open.spotify.com/album/333sIAKoYJ09tNV3vcpJTz) | 2:42 | 2023-05-26 | 2023-06-15 |

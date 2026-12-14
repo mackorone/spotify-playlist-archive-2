@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 41351,
+  "num_followers": 41353,
   "original_name": "This Is EGOIST",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAACwubmBuId3jZxRbNhOfffL",
+  "snapshot_id": "axyOgAAAAACK5s6Qf+0NHntohPiA3M6k",
   "tracks": [
     {
       "added_at": null,
@@ -107,22 +107,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Departures - Anata Ni Okuru Ai No Uta",
-        "url": "https://open.spotify.com/album/5WlYfrfJKDX3JbZDfQbJgy"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 228853,
-      "name": "\u30a8\u30a6\u30c6\u30eb\u30da",
-      "url": "https://open.spotify.com/track/0aAzBVTjeTY83SlwoWCEfv"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Departures\u3000\u301c\u3042\u306a\u305f\u306b\u304a\u304f\u308b\u30a2\u30a4\u306e\u6b4c\u301c",
         "url": "https://open.spotify.com/album/556gesPRB8qVOYsyo9iPuQ"
       },
@@ -135,6 +119,22 @@
       "duration_ms": 95333,
       "name": "Departures \u301c\u3042\u306a\u305f\u306b\u304a\u304f\u308b\u30a2\u30a4\u306e\u6b4c\u301c\uff08TV Edit\uff09",
       "url": "https://open.spotify.com/track/0zmJ4GpaM9wmzXcq8dPRae"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Departures - Anata Ni Okuru Ai No Uta",
+        "url": "https://open.spotify.com/album/5WlYfrfJKDX3JbZDfQbJgy"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 228853,
+      "name": "\u30a8\u30a6\u30c6\u30eb\u30da",
+      "url": "https://open.spotify.com/track/0aAzBVTjeTY83SlwoWCEfv"
     },
     {
       "added_at": null,
@@ -171,22 +171,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "\u6700\u5f8c\u306e\u82b1\u5f01 (The meaning of love)",
-        "url": "https://open.spotify.com/album/13yUbPloFlPSQoQ3Ju8DR3"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 231169,
-      "name": "\u6700\u5f8c\u306e\u82b1\u5f01 (The meaning of love)",
-      "url": "https://open.spotify.com/track/6P0Nb6NCHckoZtZI54XS2l"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "BANG!!!",
         "url": "https://open.spotify.com/album/7JruDbtqHdtkxzIXBf6gjO"
       },
@@ -199,6 +183,22 @@
       "duration_ms": 196306,
       "name": "BANG!!!",
       "url": "https://open.spotify.com/track/4o1s691Qn6lUmFh1Bl28NG"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "\u6700\u5f8c\u306e\u82b1\u5f01 (The meaning of love)",
+        "url": "https://open.spotify.com/album/13yUbPloFlPSQoQ3Ju8DR3"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 231169,
+      "name": "\u6700\u5f8c\u306e\u82b1\u5f01 (The meaning of love)",
+      "url": "https://open.spotify.com/track/6P0Nb6NCHckoZtZI54XS2l"
     },
     {
       "added_at": null,
@@ -251,22 +251,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Extra terrestrial Biological Entities",
-        "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 255880,
-      "name": "\u96e8\u3001\u30ad\u30df\u3092\u9023\u308c\u3066",
-      "url": "https://open.spotify.com/track/3S4iNos3MGzmixgZIuQVYr"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Gold",
         "url": "https://open.spotify.com/album/0AMQOXe131J5SlkABq1ass"
       },
@@ -279,6 +263,22 @@
       "duration_ms": 176481,
       "name": "Gold",
       "url": "https://open.spotify.com/track/2tpiDrtRmRq5ZdQLQVaDmz"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Extra terrestrial Biological Entities",
+        "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 255880,
+      "name": "\u96e8\u3001\u30ad\u30df\u3092\u9023\u308c\u3066",
+      "url": "https://open.spotify.com/track/3S4iNos3MGzmixgZIuQVYr"
     },
     {
       "added_at": null,
@@ -315,22 +315,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Extra terrestrial Biological Entities",
-        "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 271586,
-      "name": "LoveStruck",
-      "url": "https://open.spotify.com/track/4ts45vwSYcZJdIZdlt5OUz"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "The Everlasting Guilty Crown",
         "url": "https://open.spotify.com/album/4pYCfwpYg7uD3mibYScCb5"
       },
@@ -343,6 +327,22 @@
       "duration_ms": 308000,
       "name": "\u30ad\u30df\u30bd\u30e9\u30ad\u30bb\u30ad",
       "url": "https://open.spotify.com/track/1nlcUnsBQP4HB07IYt0Hxn"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Extra terrestrial Biological Entities",
+        "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 271586,
+      "name": "LoveStruck",
+      "url": "https://open.spotify.com/track/4ts45vwSYcZJdIZdlt5OUz"
     },
     {
       "added_at": null,
@@ -379,22 +379,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Extra terrestrial Biological Entities",
-        "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 291440,
-      "name": "\u3053\u306e\u4e16\u754c\u3067\u898b\u3064\u3051\u305f\u3082\u306e",
-      "url": "https://open.spotify.com/track/0J5zXEFekERapufcXNp5FJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "BANG!!!",
         "url": "https://open.spotify.com/album/6mP4waxyh54qivGqO0H5Gz"
       },
@@ -411,38 +395,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "The Everlasting Guilty Crown",
-        "url": "https://open.spotify.com/album/4pYCfwpYg7uD3mibYScCb5"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 96893,
-      "name": "The Everlasting Guilty Crown -TV Edit-",
-      "url": "https://open.spotify.com/track/2v38gEzNILLKvxrkX8NObo"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "GREATEST HITS 2011-2017 \u201cALTER EGO\u201d",
-        "url": "https://open.spotify.com/album/6TXu1SOr7m6NBuaD5QIzPr"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 187213,
-      "name": "Departures \u301c\u3042\u306a\u305f\u306b\u304a\u304f\u308b\u30a2\u30a4\u306e\u6b4c\u301c\uff08Acoustic Ver.\uff09 (from BEST AL\u201cALTER EGO\u201d)",
-      "url": "https://open.spotify.com/track/2fDFg2VE2lKCvwDwJLwYNJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Extra terrestrial Biological Entities",
         "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
       },
@@ -452,41 +404,9 @@
           "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
         }
       ],
-      "duration_ms": 175333,
-      "name": "\u60f3\u3044\u3092\u5de1\u3089\u3059100\u306e\u4e8b\u8c61",
-      "url": "https://open.spotify.com/track/13M5fPkKHmEtI92zR8VKm3"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Welcome to the *fam",
-        "url": "https://open.spotify.com/album/46PkELmjCUUhWBXW2a3vuz"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 230654,
-      "name": "Welcome to the *fam",
-      "url": "https://open.spotify.com/track/24w2xlKnyRGoXb755VRBgb"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "All Alone With You",
-        "url": "https://open.spotify.com/album/6jX8qb7jeuhudH40tWG4B7"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 250893,
-      "name": "elbadaernU",
-      "url": "https://open.spotify.com/track/7hWcW1U8ZUkjFYRo3sHEzT"
+      "duration_ms": 291440,
+      "name": "\u3053\u306e\u4e16\u754c\u3067\u898b\u3064\u3051\u305f\u3082\u306e",
+      "url": "https://open.spotify.com/track/0J5zXEFekERapufcXNp5FJ"
     },
     {
       "added_at": null,
@@ -507,6 +427,38 @@
     {
       "added_at": null,
       "album": {
+        "name": "The Everlasting Guilty Crown",
+        "url": "https://open.spotify.com/album/4pYCfwpYg7uD3mibYScCb5"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 96893,
+      "name": "The Everlasting Guilty Crown -TV Edit-",
+      "url": "https://open.spotify.com/track/2v38gEzNILLKvxrkX8NObo"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "All Alone With You",
+        "url": "https://open.spotify.com/album/6jX8qb7jeuhudH40tWG4B7"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 250893,
+      "name": "elbadaernU",
+      "url": "https://open.spotify.com/track/7hWcW1U8ZUkjFYRo3sHEzT"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Extra terrestrial Biological Entities",
         "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
       },
@@ -516,9 +468,41 @@
           "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
         }
       ],
-      "duration_ms": 243506,
-      "name": "Lovely Icecream Princess Sweetie",
-      "url": "https://open.spotify.com/track/5fgPoYpE1cphb5f0pRqm9P"
+      "duration_ms": 175333,
+      "name": "\u60f3\u3044\u3092\u5de1\u3089\u3059100\u306e\u4e8b\u8c61",
+      "url": "https://open.spotify.com/track/13M5fPkKHmEtI92zR8VKm3"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "GREATEST HITS 2011-2017 \u201cALTER EGO\u201d",
+        "url": "https://open.spotify.com/album/6TXu1SOr7m6NBuaD5QIzPr"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 187213,
+      "name": "Departures \u301c\u3042\u306a\u305f\u306b\u304a\u304f\u308b\u30a2\u30a4\u306e\u6b4c\u301c\uff08Acoustic Ver.\uff09 (from BEST AL\u201cALTER EGO\u201d)",
+      "url": "https://open.spotify.com/track/2fDFg2VE2lKCvwDwJLwYNJ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Welcome to the *fam",
+        "url": "https://open.spotify.com/album/46PkELmjCUUhWBXW2a3vuz"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 230654,
+      "name": "Welcome to the *fam",
+      "url": "https://open.spotify.com/track/24w2xlKnyRGoXb755VRBgb"
     },
     {
       "added_at": null,
@@ -535,6 +519,22 @@
       "duration_ms": 102506,
       "name": "\u540d\u524d\u306e\u306a\u3044\u602a\u7269 -TV Edit -",
       "url": "https://open.spotify.com/track/71HUrLJqdnXi9w1Vvb5bPR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Extra terrestrial Biological Entities",
+        "url": "https://open.spotify.com/album/1VihbCScbhSnObSiflsRhi"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 243506,
+      "name": "Lovely Icecream Princess Sweetie",
+      "url": "https://open.spotify.com/track/5fgPoYpE1cphb5f0pRqm9P"
     },
     {
       "added_at": null,
@@ -571,22 +571,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "\u540d\u524d\u306e\u306a\u3044\u602a\u7269",
-        "url": "https://open.spotify.com/album/7f7ca0HGWNd2UJDmaV7dUG"
-      },
-      "artists": [
-        {
-          "name": "EGOIST",
-          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
-        }
-      ],
-      "duration_ms": 257986,
-      "name": "\u30ab\u30ca\u30c7\u30ca\u30eb",
-      "url": "https://open.spotify.com/track/6JgfEzVw7KCWzLeE5rRfqC"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "\u82f1\u96c4\u3000\u904b\u547d\u306e\u8a69",
         "url": "https://open.spotify.com/album/1FaJ8Zbd4jIC3SK7Hnye9r"
       },
@@ -603,8 +587,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "\u30ea\u30ed\u30fc\u30c7\u30c3\u30c9",
-        "url": "https://open.spotify.com/album/7ISfH1G7GDz5VPAi200l2B"
+        "name": "\u540d\u524d\u306e\u306a\u3044\u602a\u7269",
+        "url": "https://open.spotify.com/album/7f7ca0HGWNd2UJDmaV7dUG"
       },
       "artists": [
         {
@@ -612,9 +596,9 @@
           "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
         }
       ],
-      "duration_ms": 334786,
-      "name": "Door",
-      "url": "https://open.spotify.com/track/53MmtPvpScpwrk1Dr87yOG"
+      "duration_ms": 257986,
+      "name": "\u30ab\u30ca\u30c7\u30ca\u30eb",
+      "url": "https://open.spotify.com/track/6JgfEzVw7KCWzLeE5rRfqC"
     },
     {
       "added_at": null,
@@ -635,8 +619,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "\u540d\u524d\u306e\u306a\u3044\u602a\u7269",
-        "url": "https://open.spotify.com/album/7f7ca0HGWNd2UJDmaV7dUG"
+        "name": "\u30ea\u30ed\u30fc\u30c7\u30c3\u30c9",
+        "url": "https://open.spotify.com/album/7ISfH1G7GDz5VPAi200l2B"
       },
       "artists": [
         {
@@ -644,9 +628,9 @@
           "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
         }
       ],
-      "duration_ms": 36948,
-      "name": "prelude",
-      "url": "https://open.spotify.com/track/0TEyUJfLDQs2f3KHsxh4Ue"
+      "duration_ms": 334786,
+      "name": "Door",
+      "url": "https://open.spotify.com/track/53MmtPvpScpwrk1Dr87yOG"
     },
     {
       "added_at": null,
@@ -663,6 +647,22 @@
       "duration_ms": 143946,
       "name": "London Bridge is falling down",
       "url": "https://open.spotify.com/track/5x8Pla4awAAvyfmJG4Se2R"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "\u540d\u524d\u306e\u306a\u3044\u602a\u7269",
+        "url": "https://open.spotify.com/album/7f7ca0HGWNd2UJDmaV7dUG"
+      },
+      "artists": [
+        {
+          "name": "EGOIST",
+          "url": "https://open.spotify.com/artist/0k7JZhYS35IewiKNHW7KMj"
+        }
+      ],
+      "duration_ms": 36948,
+      "name": "prelude",
+      "url": "https://open.spotify.com/track/0TEyUJfLDQs2f3KHsxh4Ue"
     },
     {
       "added_at": null,

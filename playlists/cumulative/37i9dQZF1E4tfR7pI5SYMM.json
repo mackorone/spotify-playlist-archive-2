@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-11-19",
-  "description": "With Autoimmune, Raga Rockers, Spidergawd and more",
+  "description": "With Autoimmune, The Dogs, Skambankt and more",
   "name": "Bipolar Superstar Radio",
   "tracks": [
     {
@@ -200,7 +200,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 168202,
       "name": "9-4",
       "url": "https://open.spotify.com/track/0Livp2AAwjIawAt23uZyNs"
@@ -254,7 +254,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 217640,
       "name": "A Killing View",
       "url": "https://open.spotify.com/track/6G0vhSUchKT5uVg8XJ3kR4"
@@ -1192,7 +1192,7 @@
       ],
       "date_added": "2026-07-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 220000,
       "name": "Apache",
       "url": "https://open.spotify.com/track/4IgoUMRncx2KtiaZy9Iv4w"
@@ -1294,7 +1294,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 228150,
       "name": "Arvidsjaur",
       "url": "https://open.spotify.com/track/0Bziz2o8iBriC8mTfloP2C"
@@ -2966,7 +2966,7 @@
       ],
       "date_added": "2026-06-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 216756,
       "name": "Carry The Light",
       "url": "https://open.spotify.com/track/01QlANmhnuBGjN4ZzACMhR"
@@ -4876,7 +4876,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 285400,
       "name": "Do What You Do",
       "url": "https://open.spotify.com/track/7pKmzz47bY2aINTsJWhix4"
@@ -4894,7 +4894,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 231808,
       "name": "Do You Remember",
       "url": "https://open.spotify.com/track/3Mkwbxqb9xDTSSBzEevOS5"
@@ -5312,7 +5312,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 212750,
       "name": "Drinks Up",
       "url": "https://open.spotify.com/track/4zO97e4gquvJirgcV32ahx"
@@ -5730,7 +5730,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 160000,
       "name": "Elephants",
       "url": "https://open.spotify.com/track/6yVEaRfC34vQHIADOk8cKW"
@@ -6548,7 +6548,7 @@
       ],
       "date_added": "2025-11-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 261821,
       "name": "Fake News",
       "url": "https://open.spotify.com/track/5bpsccASJsBhAibqbEq3A8"
@@ -8424,7 +8424,7 @@
       ],
       "date_added": "2026-10-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 126226,
       "name": "Hey Now Honey - 2023 Remaster",
       "url": "https://open.spotify.com/track/1pD0KTRkta1feOk3tuDnNL"
@@ -8540,6 +8540,24 @@
       "duration_ms": 216000,
       "name": "Hijacked",
       "url": "https://open.spotify.com/track/1njNsQRAsrecpnnCfNWKra"
+    },
+    {
+      "album": {
+        "name": "Himlen \u00e4r bl\u00e5",
+        "url": "https://open.spotify.com/album/3Jcaf0n7qk8EFvjUiS8zz4"
+      },
+      "artists": [
+        {
+          "name": "L\u00f6nnis",
+          "url": "https://open.spotify.com/artist/5Czgbzbak1NGzwSPH8s2AZ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224609,
+      "name": "Himlen \u00e4r bl\u00e5",
+      "url": "https://open.spotify.com/track/4dPDfwmChAkQ5d50EJWmf1"
     },
     {
       "album": {
@@ -9160,7 +9178,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 202500,
       "name": "I Gotta Stay",
       "url": "https://open.spotify.com/track/6r6gvGwfdWG8my9Z7XAou3"
@@ -9178,7 +9196,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 245072,
       "name": "I Just Want To Go Back Home",
       "url": "https://open.spotify.com/track/0PhfSNh02GSb4dXSEZJu6m"
@@ -9322,7 +9340,7 @@
       ],
       "date_added": "2026-07-01",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-25",
+      "date_removed": null,
       "duration_ms": 189899,
       "name": "I wanna feel like an Animal",
       "url": "https://open.spotify.com/track/2pj1FkIeSO102FUof0vd7E"
@@ -10368,7 +10386,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 203936,
       "name": "Kanskje Litt Dumt at Det Kom Menneska",
       "url": "https://open.spotify.com/track/1okpt9RGM0DAizBMBCJzXZ"
@@ -11444,7 +11462,7 @@
       ],
       "date_added": "2025-11-19",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 238500,
       "name": "Lisa",
       "url": "https://open.spotify.com/track/6sshZNrIatwYG79atH8YRE"
@@ -12032,7 +12050,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 199578,
       "name": "Mamma Africa",
       "url": "https://open.spotify.com/track/6Xk6wl1An7cH9RRpKIBdr9"
@@ -12140,7 +12158,7 @@
       ],
       "date_added": "2026-08-22",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 227600,
       "name": "Mannen i speilet",
       "url": "https://open.spotify.com/track/2XMkSnJrJwg7NbkJaiYFXY"
@@ -12302,7 +12320,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 121183,
       "name": "Ma\u013acy viartajucca pad kantro\u013a",
       "url": "https://open.spotify.com/track/26vliC1HNtJonDXdHHPeVl"
@@ -12696,6 +12714,24 @@
       "duration_ms": 167051,
       "name": "Minnefond",
       "url": "https://open.spotify.com/track/4UzE44sX6mQj2uFxX1Byff"
+    },
+    {
+      "album": {
+        "name": "The Ultimate Ride",
+        "url": "https://open.spotify.com/album/1umXaZ2wa2tZYgBT3QtuFE"
+      },
+      "artists": [
+        {
+          "name": "Pilsners",
+          "url": "https://open.spotify.com/artist/6QfvQRnLsikylmJpYK4UKc"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 268096,
+      "name": "Minuter av lycka",
+      "url": "https://open.spotify.com/track/6yUjLGWCuANFylMzYesznW"
     },
     {
       "album": {
@@ -13330,7 +13366,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 324096,
       "name": "My Lonely Mind",
       "url": "https://open.spotify.com/track/1h5sbL46mHtIkXKX77Mdak"
@@ -15606,7 +15642,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 218873,
       "name": "PO\u0141AMANE R\u0118CE",
       "url": "https://open.spotify.com/track/5Y0Sw7E7Ftw2YjqIs5VH1M"
@@ -15714,7 +15750,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 223051,
       "name": "Progress",
       "url": "https://open.spotify.com/track/6UaMb5HuoDC9Kf5N6d72jK"
@@ -15786,7 +15822,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 184240,
       "name": "Protest Dommer",
       "url": "https://open.spotify.com/track/4TxgkuOsPy0b3CMAuGTR30"
@@ -15866,7 +15902,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 191238,
       "name": "Psychotic Utopia",
       "url": "https://open.spotify.com/track/16oHbmFRiHskUXI0MUKOsd"
@@ -16660,7 +16696,7 @@
       ],
       "date_added": "2026-12-10",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 225671,
       "name": "Scandinavian Girls",
       "url": "https://open.spotify.com/track/1gnFERhN1Hv7WmatqX3XMD"
@@ -17186,7 +17222,7 @@
       ],
       "date_added": "2026-09-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-12",
+      "date_removed": null,
       "duration_ms": 245000,
       "name": "Ship of Sorrow",
       "url": "https://open.spotify.com/track/4nM1YRktjwhcRg41vBbKaA"
@@ -17456,7 +17492,7 @@
       ],
       "date_added": "2026-10-30",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-31",
+      "date_removed": null,
       "duration_ms": 221274,
       "name": "Skuggornas Kung",
       "url": "https://open.spotify.com/track/4idR1c67b3dNvHEQhVwqYX"
@@ -17582,7 +17618,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 227666,
       "name": "Smoke in the Air",
       "url": "https://open.spotify.com/track/5Z87HWbRh3kjtBnPk8f57W"
@@ -17600,7 +17636,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 265546,
       "name": "Sneppen",
       "url": "https://open.spotify.com/track/4y2s0ZNA8FgLOr6NiXCNdh"
@@ -17636,7 +17672,7 @@
       ],
       "date_added": "2026-05-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 251281,
       "name": "Sn\u00f8r i Helvete",
       "url": "https://open.spotify.com/track/38ehb2DHLwwVAPr0rD0IjR"
@@ -18580,7 +18616,7 @@
       ],
       "date_added": "2026-12-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 132676,
       "name": "Sunset on the Farm",
       "url": "https://open.spotify.com/track/6UlpCHSV6360TiYmPNbGFc"
@@ -19016,7 +19052,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 197000,
       "name": "Taste The Ground",
       "url": "https://open.spotify.com/track/5dljuoeMpZ8Y95zvoUKk7f"
@@ -19182,7 +19218,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 269466,
       "name": "That Kind of Love",
       "url": "https://open.spotify.com/track/3Jr3IIZLtnsnESwR9byBGC"
@@ -19838,7 +19874,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 227716,
       "name": "The Incognito Affair",
       "url": "https://open.spotify.com/track/1qdqHWfZ7t6Wzgs5AXNgiJ"
@@ -20138,7 +20174,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 137620,
       "name": "The Pool Hustler",
       "url": "https://open.spotify.com/track/3St6PYzcp3BASu7ccWjLuX"
@@ -21998,7 +22034,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 256635,
       "name": "Verdens Verste Dude",
       "url": "https://open.spotify.com/track/0PzwCrALKA0u0vHMHZ2Hoy"
@@ -22124,7 +22160,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 212440,
       "name": "Viking",
       "url": "https://open.spotify.com/track/4RyU3xYmPwslEDuZaxXgdA"
@@ -22608,6 +22644,24 @@
       "duration_ms": 335000,
       "name": "We Destroy What We Love",
       "url": "https://open.spotify.com/track/6rFjMA6zotwTPbj7kfPWne"
+    },
+    {
+      "album": {
+        "name": "We had the time",
+        "url": "https://open.spotify.com/album/3jDhxatLGwFLb0DMx9sEDJ"
+      },
+      "artists": [
+        {
+          "name": "Willy Zayus",
+          "url": "https://open.spotify.com/artist/0iqZQLsd0mvm7K9LU9y834"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208444,
+      "name": "We had the time",
+      "url": "https://open.spotify.com/track/7mYQx4rHHwjiWAIUn5l22u"
     },
     {
       "album": {
@@ -23902,7 +23956,7 @@
       ],
       "date_added": "2026-07-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 142321,
       "name": "\u00c6 G\u00e5r R\u00e6tt P\u00e5",
       "url": "https://open.spotify.com/track/3VxDsrk7ktvrkjv3JFz1ms"
@@ -23956,7 +24010,7 @@
       ],
       "date_added": "2026-10-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 186506,
       "name": "\u00d8de \u00f8y",
       "url": "https://open.spotify.com/track/19vmu2vywwa2pAeKOKPGJL"

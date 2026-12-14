@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-51 songs - 3 hr 50 min
+52 songs - 3 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@
 | [Careless Memories \- 2010 Remaster](https://open.spotify.com/track/2OpUc4YgzncQdvWJeqgdBJ) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 3:55 | 2026-11-29 |  |
 | [Come Undone](https://open.spotify.com/track/0yfNXxlyXdmP0ue1iJijx1) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran](https://open.spotify.com/album/0PqCkTvKFJxzr9uujq7a3T) | 4:16 | 2026-11-29 |  |
 | [Do You Believe in Shame? \- 2010 Remaster](https://open.spotify.com/track/4umuMi2giGbdbVbsVZ5ADf) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Big Thing \(Deluxe Edition\)](https://open.spotify.com/album/0B4DCGPrG4XEZy19d73LYM) | 4:24 | 2026-11-29 |  |
-| [Electric Barbarella](https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 5:19 | 2026-11-29 |  |
+| [Electric Barbarella](https://open.spotify.com/track/3dPI9OO8tlRanZEd9OUORv) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Medazzaland](https://open.spotify.com/album/45nhj07rdso2hymy6daiJW) | 5:19 | 2026-11-29 | 2026-12-14 |
 | [EVIL WOMAN](https://open.spotify.com/track/0o4Ae6GviyhijtaJzRGCQa) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [DANSE MACABRE: DE LUXE](https://open.spotify.com/album/0rddUhlCa9avclUuCD3GPA) | 3:50 | 2026-11-29 |  |
 | [Free to Love](https://open.spotify.com/track/5qxVZ6IWFklcGwwq31j4oW) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT), [Nile Rodgers](https://open.spotify.com/artist/3yDIp0kaq9EFKe07X1X2rz) | [Free to Love](https://open.spotify.com/album/1acqDrYCwHn33jS4mXl6he) | 3:05 | 2026-11-29 |  |
 | [Friends of Mine \- 2010 Remaster](https://open.spotify.com/track/0Mqmt2ZTBRwcwKHDqFR6lw) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 5:43 | 2026-11-29 |  |
@@ -46,6 +46,7 @@
 | [Rio \- 2009 Remaster](https://open.spotify.com/track/43eBgYRTmu5BJnCJDBU5Hb) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:37 | 2026-11-29 |  |
 | [Save a Prayer \- 2009 Remaster](https://open.spotify.com/track/1ff8lsrJ2kuZuofMw81EQo) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:33 | 2026-11-29 |  |
 | [Serious](https://open.spotify.com/track/6UkTcCaLN5BhP75ZgQh0Qs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Liberty](https://open.spotify.com/album/6xt4fhJG5VevU7fVmqvlO7) | 4:21 | 2026-11-29 |  |
+| [Shadows on Your Side \- 2010 Remaster](https://open.spotify.com/track/6LcGils4AoSADB9HVmGTJs) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Seven and the Ragged Tiger \(Deluxe Edition\)](https://open.spotify.com/album/0jBIq5EY9zRBZJuCE9iuM1) | 4:03 | 2026-12-14 |  |
 | [Skin Trade \- 2010 Remaster](https://open.spotify.com/track/0sEP94eLdxXmK0XyuGeB8f) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Notorious \(Deluxe Edition\)](https://open.spotify.com/album/3xXwaj6hVwx0pnLtMCHZdC) | 5:56 | 2026-11-29 |  |
 | [Sound of Thunder \- 2010 Remaster](https://open.spotify.com/track/4tSaraTrAALgDPzdapeOcK) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Duran Duran \(Deluxe Edition\)](https://open.spotify.com/album/2Tc7ILGF89w1PWOhzuZlqB) | 4:07 | 2026-11-29 |  |
 | [The Chauffeur \- 2009 Remaster](https://open.spotify.com/track/4kZOi9K2i06Syi2DiSfEqT) | [Duran Duran](https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT) | [Rio \(Collector's Edition\)](https://open.spotify.com/album/02tfQwJSOLP77oCd9U8bqm) | 5:21 | 2026-11-29 |  |

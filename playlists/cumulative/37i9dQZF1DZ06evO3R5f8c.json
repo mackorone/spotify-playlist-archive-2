@@ -799,6 +799,32 @@
     },
     {
       "album": {
+        "name": "Gratitude",
+        "url": "https://open.spotify.com/album/5rcME1b0rqGNc5IGlAC1If"
+      },
+      "artists": [
+        {
+          "name": "Marie Joly",
+          "url": "https://open.spotify.com/artist/6dYPZNt3MHNq6XMgmIUQjr"
+        },
+        {
+          "name": "Black Coffee",
+          "url": "https://open.spotify.com/artist/6wMr4zKPrrR0UVz08WtUWc"
+        },
+        {
+          "name": "Rebecca Murray",
+          "url": "https://open.spotify.com/artist/2jzgFkQaQsMQ0AdAfdpF0T"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 390731,
+      "name": "Gratitude",
+      "url": "https://open.spotify.com/track/3jYl2xm8iHKz0yIT2aUr2g"
+    },
+    {
+      "album": {
         "name": "Best of 2016",
         "url": "https://open.spotify.com/album/3vuX1ArMyftfYG6l9GiuXN"
       },

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXfgo3OOonqa.md) - [plain]
 
 > håll det 100.
 
-[Spotify](https://open.spotify.com/user/spotify) - 438,197 likes - 99 songs - 4 hr 2 min
+[Spotify](https://open.spotify.com/user/spotify) - 438,152 likes - 99 songs - 4 hr 2 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,8 +14,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXfgo3OOonqa.md) - [plain]
 | 4 | [KJU](https://open.spotify.com/track/12ij2t4HgHF1AR9YV6HjzN) | [T.G Boogie](https://open.spotify.com/artist/1PVxZM6C1jxLDUNJAEVX6d), [ZUUZ](https://open.spotify.com/artist/0sgVdVG2hRMx0wAkH023cx) | [KJU](https://open.spotify.com/album/6mCZlW4KGCgQ9w4lalsbYg) | 2:26 |
 | 5 | [Sentimental](https://open.spotify.com/track/4ozL0w3lGQzUjTLjrZn5hO) | [Ninety](https://open.spotify.com/artist/2tl3YeeRX4B0j3RbGRVBcD) | [Sentimental](https://open.spotify.com/album/2YYB42FrQCldIqAeWAmm09) | 2:15 |
 | 6 | [Pretty Girls](https://open.spotify.com/track/574QVsUAURp18pDY6vWHsg) | [Jireel](https://open.spotify.com/artist/2EWsHDexsSInArfFkhA2i6) | [Pretty Girls](https://open.spotify.com/album/0LYJEgEheO8Q7HGZvE3Zw8) | 2:33 |
-| 7 | [VI ELLER DOM](https://open.spotify.com/track/38ijhDKtZASYcIDXZ2en18) | [Blizzy](https://open.spotify.com/artist/4tSx9oXscGCVaVXEhH86qp) | [VI ELLER DOM](https://open.spotify.com/album/2PDkBDQ799jgiofIbQnynm) | 2:13 |
-| 8 | [SCEN](https://open.spotify.com/track/3j3DV2ssvgi2Pqudd7giRj) | [MIGI](https://open.spotify.com/artist/6SQ1V0fuKnQGrLYE37Q1n3) | [SCEN](https://open.spotify.com/album/1K2dmLdXP7e4dkZAu3X4Gs) | 1:51 |
+| 7 | [SCEN](https://open.spotify.com/track/3j3DV2ssvgi2Pqudd7giRj) | [MIGI](https://open.spotify.com/artist/6SQ1V0fuKnQGrLYE37Q1n3) | [SCEN](https://open.spotify.com/album/1K2dmLdXP7e4dkZAu3X4Gs) | 1:51 |
+| 8 | [VI ELLER DOM](https://open.spotify.com/track/38ijhDKtZASYcIDXZ2en18) | [Blizzy](https://open.spotify.com/artist/4tSx9oXscGCVaVXEhH86qp) | [VI ELLER DOM](https://open.spotify.com/album/2PDkBDQ799jgiofIbQnynm) | 2:13 |
 | 9 | [Many Men](https://open.spotify.com/track/5R1bnL7d1rxOZ3BYMGZl1g) | [Aj B](https://open.spotify.com/artist/7HNexSRBLdVWgYldSK1EN4) | [Many Men](https://open.spotify.com/album/1pWB4qvxNAF1Fc6KJBXEEm) | 1:53 |
 | 10 | [19](https://open.spotify.com/track/1fdfrnUKu6YrVk9NTQnXkx) | [25](https://open.spotify.com/artist/0LVDX2sdKpfXwVmy52HLAc) | [19](https://open.spotify.com/album/2mUG540ZbHkdRgbklLoYHM) | 2:32 |
 | 11 | [Industrin](https://open.spotify.com/track/0mqTeyEHQLBVL0z3P8UFaP) | [N1cho](https://open.spotify.com/artist/2oYxnEf9p7RUIeDVo3y13y), [Le Bandit](https://open.spotify.com/artist/2TZHEsA6cWPgEVUsrEt4IQ), [Sweyway](https://open.spotify.com/artist/3veI5u4GYyO4Fdmykejp4a) | [2 Tracks](https://open.spotify.com/album/305IVpWnDK62FzFxiv8pct) | 2:25 |
@@ -26,8 +26,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXfgo3OOonqa.md) - [plain]
 | 16 | [TILLBAKA](https://open.spotify.com/track/6RKxx70AYa5uSEZOJ0ikLR) | [GG](https://open.spotify.com/artist/5NxuYq2W1QB6qpPxNYVumI) | [TILLBAKA](https://open.spotify.com/album/6IgRNtK31Wud88GcTFievx) | 2:43 |
 | 17 | [Mata shooters med adresser](https://open.spotify.com/track/6Li9B5Tv7lm8bpaqgohVYB) | [24K](https://open.spotify.com/artist/4kKkAIpkNWG3XpUIl9yENt) | [Mata shooters med adresser](https://open.spotify.com/album/0aNXft4XTBZ5f50kkgh4pl) | 2:48 |
 | 18 | [Lacazette](https://open.spotify.com/track/4zh6AndKhvOPPFOj18du84) | [IRMÃO](https://open.spotify.com/artist/38FjF8j532u7xIWCw0ykGp), [4Key](https://open.spotify.com/artist/5qlrWvC1cnBxcVOdXDYf5z) | [Lacazette](https://open.spotify.com/album/6FobqbG9DiWowFOufGur5H) | 2:29 |
-| 19 | [PÅ TAL](https://open.spotify.com/track/4MC0mWfqdZFtDjL58kmOwA) | [NAJA](https://open.spotify.com/artist/33uFHiOai4JTSOxXv3WfoV) | [PÅ TAL](https://open.spotify.com/album/2fjL4SEyGkGSzawIn8nU9M) | 2:50 |
-| 20 | [S.O.M](https://open.spotify.com/track/1Il3TC8VQ0UWykq98sUKRk) | [LB](https://open.spotify.com/artist/3jaXGj5Sjt07nAhZ2b70yv) | [S.O.M](https://open.spotify.com/album/0oDIVvwdzL2iMbIcfKPaxs) | 2:24 |
+| 19 | [S.O.M](https://open.spotify.com/track/1Il3TC8VQ0UWykq98sUKRk) | [LB](https://open.spotify.com/artist/3jaXGj5Sjt07nAhZ2b70yv) | [S.O.M](https://open.spotify.com/album/0oDIVvwdzL2iMbIcfKPaxs) | 2:24 |
+| 20 | [PÅ TAL](https://open.spotify.com/track/4MC0mWfqdZFtDjL58kmOwA) | [NAJA](https://open.spotify.com/artist/33uFHiOai4JTSOxXv3WfoV) | [PÅ TAL](https://open.spotify.com/album/2fjL4SEyGkGSzawIn8nU9M) | 2:50 |
 | 21 | [RIHANNA](https://open.spotify.com/track/1CA2crSAJC4ruHfe6DSpXO) | [Lamix](https://open.spotify.com/artist/3QQwosodozp54DdCKrlAry) | [RIHANNA](https://open.spotify.com/album/6r0lNQnhAfzVxuZQLCEbpW) | 2:42 |
 | 22 | [Best Friend](https://open.spotify.com/track/2TzjA3qHv43wyFsphWw5w6) | [Ninety](https://open.spotify.com/artist/2tl3YeeRX4B0j3RbGRVBcD) | [Best Friend](https://open.spotify.com/album/55qRlhEeKoVzFTuDVKvcSw) | 1:59 |
 | 23 | [Ledlights](https://open.spotify.com/track/1j9VeUnC9vx7SJeEvbyRZT) | [Nuqi](https://open.spotify.com/artist/2I1j9kLL2wXV0KnKjs4Cz5) | [Ledlights](https://open.spotify.com/album/561rN8bjieP1xrkT8FciTj) | 2:19 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXfgo3OOonqa.md) - [plain]
 | 98 | [Blänker](https://open.spotify.com/track/5MCuFprUbIF7Q9LU5Dup9j) | [Y4ska](https://open.spotify.com/artist/6E4YKq2KF72sNDThe2TaE8), [Dizzy](https://open.spotify.com/artist/7lKk7yXNockkDjhb1GCeOy), [ROMANOS](https://open.spotify.com/artist/5GT8ltnqVPe7Zf8Ynrb5mV) | [Blänker](https://open.spotify.com/album/2pIkUe8zZyP2lWzjEM5HdR) | 1:41 |
 | 99 | [pompeii](https://open.spotify.com/track/5Zoojk4bL1IuEtIXMAPcQz) | [Shiro](https://open.spotify.com/artist/2r9JAY6ISvp0VvZsT6cBJo) | [pompeii](https://open.spotify.com/album/7EA5RpqKTYnM3LL1Hg4Khp) | 2:42 |
 
-Snapshot ID: `AAAAAOsEGffGdgd752RTthSbLMl7UUPf`
+Snapshot ID: `AAAAAC7t9QgLf5K5/4jBoXMQRraSAENS`

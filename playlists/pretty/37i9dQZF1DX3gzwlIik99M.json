@@ -1,6 +1,6 @@
 {
   "description": "Metal hecho en Iberoam\u00e9rica. Bandas que ya conoces y que est\u00e1s a punto de conocer. Foto: Sepultura",
-  "num_followers": 198763,
+  "num_followers": 198735,
   "original_name": "Metal del Nuestro",
   "owner": {
     "name": "Spotify",
@@ -355,6 +355,22 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
+        "name": "De La Tierra",
+        "url": "https://open.spotify.com/album/77haZO4gSHSHWhjjdFg56k"
+      },
+      "artists": [
+        {
+          "name": "De La Tierra",
+          "url": "https://open.spotify.com/artist/765lwJRjITnyzWPOjM4Vc1"
+        }
+      ],
+      "duration_ms": 266800,
+      "name": "Maldita Historia",
+      "url": "https://open.spotify.com/track/1wws0f3qk1EUV7TrtbGmPw"
+    },
+    {
+      "added_at": "2025-09-18 22:01:59",
+      "album": {
         "name": "Javhe Karma",
         "url": "https://open.spotify.com/album/0yKtlTkM61fYXqKXybXVK1"
       },
@@ -371,18 +387,18 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "De La Tierra",
-        "url": "https://open.spotify.com/album/77haZO4gSHSHWhjjdFg56k"
+        "name": "Blood-Rooted",
+        "url": "https://open.spotify.com/album/1FS91DJzXoWcl8p6AK0CYG"
       },
       "artists": [
         {
-          "name": "De La Tierra",
-          "url": "https://open.spotify.com/artist/765lwJRjITnyzWPOjM4Vc1"
+          "name": "Sepultura",
+          "url": "https://open.spotify.com/artist/6JW8wliOEwaDZ231ZY7cf4"
         }
       ],
-      "duration_ms": 266800,
-      "name": "Maldita Historia",
-      "url": "https://open.spotify.com/track/1wws0f3qk1EUV7TrtbGmPw"
+      "duration_ms": 107693,
+      "name": "Policia",
+      "url": "https://open.spotify.com/track/56EDO4Z7CDAbFRHYRjZOmd"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -407,18 +423,18 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Blood-Rooted",
-        "url": "https://open.spotify.com/album/1FS91DJzXoWcl8p6AK0CYG"
+        "name": "Por Tu Honor",
+        "url": "https://open.spotify.com/album/139KGXxHg2hwbNrHrCfU12"
       },
       "artists": [
         {
-          "name": "Sepultura",
-          "url": "https://open.spotify.com/artist/6JW8wliOEwaDZ231ZY7cf4"
+          "name": "Horcas",
+          "url": "https://open.spotify.com/artist/0R0FEEepfDr3js3lsGPykq"
         }
       ],
-      "duration_ms": 107693,
-      "name": "Policia",
-      "url": "https://open.spotify.com/track/56EDO4Z7CDAbFRHYRjZOmd"
+      "duration_ms": 237586,
+      "name": "En la Jaula",
+      "url": "https://open.spotify.com/track/4gTmUJIVkIBKIhuWcepu7q"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -435,22 +451,6 @@
       "duration_ms": 231426,
       "name": "Nuevo Orden Mundial",
       "url": "https://open.spotify.com/track/3vqtXUHVs1i5sB8QZOm6UU"
-    },
-    {
-      "added_at": "2025-09-18 22:01:59",
-      "album": {
-        "name": "Por Tu Honor",
-        "url": "https://open.spotify.com/album/139KGXxHg2hwbNrHrCfU12"
-      },
-      "artists": [
-        {
-          "name": "Horcas",
-          "url": "https://open.spotify.com/artist/0R0FEEepfDr3js3lsGPykq"
-        }
-      ],
-      "duration_ms": 237586,
-      "name": "En la Jaula",
-      "url": "https://open.spotify.com/track/4gTmUJIVkIBKIhuWcepu7q"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -487,22 +487,6 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Bajo la Cruz",
-        "url": "https://open.spotify.com/album/66dGx46zunw5g7zcaAJ2Fj"
-      },
-      "artists": [
-        {
-          "name": "L\u00f6rihen",
-          "url": "https://open.spotify.com/artist/4HgUPVt7LhvdpUbZhmotgx"
-        }
-      ],
-      "duration_ms": 295263,
-      "name": "Vida Eterna",
-      "url": "https://open.spotify.com/track/14nEPCQLWtMqV4uE1cRHFv"
-    },
-    {
-      "added_at": "2025-09-18 22:01:59",
-      "album": {
         "name": "Dead Soul",
         "url": "https://open.spotify.com/album/2vW8nOEvd85a5Uz4u6qjcS"
       },
@@ -515,6 +499,22 @@
       "duration_ms": 180773,
       "name": "Victimized",
       "url": "https://open.spotify.com/track/6OSb8LkFYX7kUSDzSmphxH"
+    },
+    {
+      "added_at": "2025-09-18 22:01:59",
+      "album": {
+        "name": "Bajo la Cruz",
+        "url": "https://open.spotify.com/album/66dGx46zunw5g7zcaAJ2Fj"
+      },
+      "artists": [
+        {
+          "name": "L\u00f6rihen",
+          "url": "https://open.spotify.com/artist/4HgUPVt7LhvdpUbZhmotgx"
+        }
+      ],
+      "duration_ms": 295263,
+      "name": "Vida Eterna",
+      "url": "https://open.spotify.com/track/14nEPCQLWtMqV4uE1cRHFv"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -631,22 +631,6 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "No Money No Fiesta",
-        "url": "https://open.spotify.com/album/4alBZkNLtgeGiCI4AbUBtq"
-      },
-      "artists": [
-        {
-          "name": "Dia De Los Muertos",
-          "url": "https://open.spotify.com/artist/0zfiIAZ9Pe1zyVz0NLshqD"
-        }
-      ],
-      "duration_ms": 169130,
-      "name": "Cantina Del Infierno",
-      "url": "https://open.spotify.com/track/0eR2mWPtubdE8Rea23zAc2"
-    },
-    {
-      "added_at": "2025-09-18 22:01:59",
-      "album": {
         "name": "Legiones",
         "url": "https://open.spotify.com/album/5Ytr8u4scs1gTzPdZ2ABOf"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 374026,
       "name": "Reinar\u00e1 el Caos",
       "url": "https://open.spotify.com/track/1XDlBd1YCUkQOsoNhA3C5z"
+    },
+    {
+      "added_at": "2025-09-18 22:01:59",
+      "album": {
+        "name": "No Money No Fiesta",
+        "url": "https://open.spotify.com/album/4alBZkNLtgeGiCI4AbUBtq"
+      },
+      "artists": [
+        {
+          "name": "Dia De Los Muertos",
+          "url": "https://open.spotify.com/artist/0zfiIAZ9Pe1zyVz0NLshqD"
+        }
+      ],
+      "duration_ms": 169130,
+      "name": "Cantina Del Infierno",
+      "url": "https://open.spotify.com/track/0eR2mWPtubdE8Rea23zAc2"
     },
     {
       "added_at": "2025-09-18 22:01:59",
@@ -711,22 +711,6 @@
     {
       "added_at": "2025-09-18 22:01:59",
       "album": {
-        "name": "Satanico-Dramatico",
-        "url": "https://open.spotify.com/album/2PqCK6IT8XfxqbezpgEmBv"
-      },
-      "artists": [
-        {
-          "name": "Dia De Los Muertos",
-          "url": "https://open.spotify.com/artist/0zfiIAZ9Pe1zyVz0NLshqD"
-        }
-      ],
-      "duration_ms": 71000,
-      "name": "Sigo Siendo El Rey",
-      "url": "https://open.spotify.com/track/1AFJELZeaTThbCeiGdgJhJ"
-    },
-    {
-      "added_at": "2025-09-18 22:01:59",
-      "album": {
         "name": "Privaci\u00f3n Ileg\u00edtima de la Libertad",
         "url": "https://open.spotify.com/album/3T1bucft30F8GeAa9mlECc"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 288440,
       "name": "Privaci\u00f3n Ileg\u00edtima de la Libertad",
       "url": "https://open.spotify.com/track/1KpwCqOkdPfI3iXtqOHtHE"
+    },
+    {
+      "added_at": "2025-09-18 22:01:59",
+      "album": {
+        "name": "Satanico-Dramatico",
+        "url": "https://open.spotify.com/album/2PqCK6IT8XfxqbezpgEmBv"
+      },
+      "artists": [
+        {
+          "name": "Dia De Los Muertos",
+          "url": "https://open.spotify.com/artist/0zfiIAZ9Pe1zyVz0NLshqD"
+        }
+      ],
+      "duration_ms": 71000,
+      "name": "Sigo Siendo El Rey",
+      "url": "https://open.spotify.com/track/1AFJELZeaTThbCeiGdgJhJ"
     },
     {
       "added_at": "2025-09-18 22:01:59",

@@ -1,12 +1,12 @@
 {
   "description": "These are some independent alternative rock bands you need to hear. Updated weekly.",
-  "num_followers": 963,
+  "num_followers": 980,
   "original_name": "Unsigned Alternative Rock",
   "owner": {
     "name": "Live To Jam",
     "url": "https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4"
   },
-  "snapshot_id": "AAAEOBe6wl3zvbNDUBRlIz6j9MQgBmGe",
+  "snapshot_id": "AAAEOvR72hzEK+qj44WVXRc8hVhXFZyO",
   "tracks": [
     {
       "added_at": "2026-02-16 17:21:01",
@@ -1171,6 +1171,38 @@
       "duration_ms": 177947,
       "name": "Congratulations",
       "url": "https://open.spotify.com/track/4TbBINskO6k1t9YGFNEwYr"
+    },
+    {
+      "added_at": "2026-12-13 19:35:12",
+      "album": {
+        "name": "I Wanna Be 16 Again!",
+        "url": "https://open.spotify.com/album/62Y6hCa2mpdMYszePDaolr"
+      },
+      "artists": [
+        {
+          "name": "No Friends Left",
+          "url": "https://open.spotify.com/artist/4SDEigdJCKwEnByUzQhgNj"
+        }
+      ],
+      "duration_ms": 186000,
+      "name": "I'm Sorry It's Over",
+      "url": "https://open.spotify.com/track/58kzecWPzOlCzpDzu32eDz"
+    },
+    {
+      "added_at": "2026-12-13 20:00:38",
+      "album": {
+        "name": "If the Lights Go Out",
+        "url": "https://open.spotify.com/album/4BhS3KPFMiUUCFSk6u6pfv"
+      },
+      "artists": [
+        {
+          "name": "No Promises",
+          "url": "https://open.spotify.com/artist/3omWGSxvLutpW1CqPb0FSO"
+        }
+      ],
+      "duration_ms": 293863,
+      "name": "If the Lights Go Out",
+      "url": "https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN"
     }
   ],
   "unique_name": "Unsigned Alternative Rock",

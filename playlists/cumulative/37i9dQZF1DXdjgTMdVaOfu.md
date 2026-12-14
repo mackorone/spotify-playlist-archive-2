@@ -4,7 +4,7 @@
 
 > Music from "The Apothecary Diaries" ©日向夏・イマジカインフォス／「薬屋のひとりごと」製作委員会
 
-168 songs - 7 hr 9 min
+169 songs - 7 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -119,6 +119,7 @@
 | [新しい侍女](https://open.spotify.com/track/5WgoKCfvyr7j4X5VkBVW56) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 1:57 | 2025-09-16 |  |
 | [明日を訪ねて](https://open.spotify.com/track/1vwrWBNja2bO3EYb79NOju) | [XAI](https://open.spotify.com/artist/2r3DAIz6afSzxVnM1Rzj3N), [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 2:28 | 2024-03-26 | 2024-08-20 |
 | [明日を訪ねて（TVアニメ『薬屋のひとりごと』挿入歌）](https://open.spotify.com/track/6YCUh8Q8ZF6cjiYbKnJtST) | [XAI](https://open.spotify.com/artist/2r3DAIz6afSzxVnM1Rzj3N), [神前 暁](https://open.spotify.com/artist/1IdRNuzZylVdtc9oA3wZTk) | [明日を訪ねて（TVアニメ『薬屋のひとりごと』挿入歌）](https://open.spotify.com/album/2pU1RfDQkn8hchuvEUH03N) | 2:28 | 2024-03-26 |  |
+| [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 | 2026-12-13 |  |
 | [春牡丹](https://open.spotify.com/track/2fqHg2p64AtsrYDVnJDUHN) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』オリジナル・サウンドトラック](https://open.spotify.com/album/6utElTF1j52LIcoXCeISWZ) | 1:46 | 2024-03-24 |  |
 | [暗躍](https://open.spotify.com/track/65ciRAMCxI6chlwBMSTYml) | [Alisa Okehazama](https://open.spotify.com/artist/6VMGyvtQPQ1uPvkaSm73aR) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 3:38 | 2025-09-16 |  |
 | [月精の舞](https://open.spotify.com/track/72BHUEgxVTs2NQnmfmMzGn) | [Kevin Penkin](https://open.spotify.com/artist/4S33gEeiCjwfD1FJKfMT3Y) | [TV アニメ『薬屋のひとりごと』第２期 オリジナル・サウンドトラック](https://open.spotify.com/album/1N1qZGt1yWrDiYdrQOJgmI) | 1:00 | 2025-09-16 |  |

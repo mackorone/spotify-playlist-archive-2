@@ -2,7 +2,7 @@
 
 ### [Taewitdak Radio](https://open.spotify.com/playlist/37i9dQZF1E4yFjPEVNm1gW)
 
-> With Yeat, Ken Carson, Autumn! and more
+> With Yeat, Autumn!, Cuo Zay and more
 
 389 songs - 15 hr 7 min
 
@@ -37,7 +37,7 @@
 | [Baked Up \(Ur Mom\)](https://open.spotify.com/track/6QBdg2rafLrbHLPPAabKDn) | [sunnkiss](https://open.spotify.com/artist/2Py2i4U3nj1mFOMQQv9LlN) | [Baked Up \(Ur Mom\)](https://open.spotify.com/album/531c4gaYrZ9s08Epr6Sz6Y) | 2:21 | 2026-09-11 | 2026-12-02 |
 | [balenci](https://open.spotify.com/track/14zwDWMLVDNOJV9HKbRBnD) | [5thou](https://open.spotify.com/artist/3CZCOxX7akotPqjagqBgQ5), [pradabagshawty](https://open.spotify.com/artist/50MVzYjMkxZ5JnSalbghyp), [marcus](https://open.spotify.com/artist/0Ak0jy1J5h2DXRYP059sbx) | [balenci](https://open.spotify.com/album/1tKC4W5dVNxe7cklVICvvC) | 2:06 | 2026-04-04 | 2026-05-01 |
 | [balenci \(Marc\)](https://open.spotify.com/track/4PcyefSisVq4Ei1BwWP636) | [Prada Hub](https://open.spotify.com/artist/3NNIMmZNL3flpu4vxPzmpx) | [balenci \(Marc\)](https://open.spotify.com/album/3KQJsh0DZIOHXeYffTpRNm) | 2:11 | 2026-03-07 | 2026-03-13 |
-| [Ball Hog](https://open.spotify.com/track/6u7JXmQ2WEM9nrJedKqzEi) | [K3hree](https://open.spotify.com/artist/0j6DZh33OoG6sDAgR78z3F) | [Ball Hog](https://open.spotify.com/album/3OpzrTO9sSvUSxVd5zPhYp) | 2:06 | 2026-12-01 |  |
+| [Ball Hog](https://open.spotify.com/track/6u7JXmQ2WEM9nrJedKqzEi) | [K3hree](https://open.spotify.com/artist/0j6DZh33OoG6sDAgR78z3F) | [Ball Hog](https://open.spotify.com/album/3OpzrTO9sSvUSxVd5zPhYp) | 2:06 | 2026-12-01 | 2026-12-14 |
 | [Barney](https://open.spotify.com/track/3Z1MunMxvhyk6l36QiyTop) | [41](https://open.spotify.com/artist/0yknvLWQZxwsMjhUhwWZQ8), [Kyle Richh](https://open.spotify.com/artist/0hF6lbAjRsq4svrQUr5sgU), [Jenn Carter](https://open.spotify.com/artist/3BcgTyEdL81zMljmXcilZM), [TaTa](https://open.spotify.com/artist/43s6uFZrdusv7ggmDSpO41) | [AREA 41](https://open.spotify.com/album/2Hn5BTivLqJy8bkKN3cUCI) | 2:18 | 2026-04-05 | 2026-05-24 |
 | [Barricade Tape](https://open.spotify.com/track/3JAv0p8M0kPoyOIZnMt9Ou) | [Cuo Zay](https://open.spotify.com/artist/6yFzNwvuceOObkopessurR) | [Barricade Tape](https://open.spotify.com/album/5mzcsXGpcKTzuoHc6VHYC4) | 1:48 | 2026-05-02 | 2026-05-10 |
 | [beaver](https://open.spotify.com/track/35JBdERw52rF5vNn2Zujbl) | [Hariroc](https://open.spotify.com/artist/3P0Ts5pJZKOyfWjuORxn5U), [Zukenee](https://open.spotify.com/artist/3FFfAZsrsx8ot1m6H5vzQc) | [THE SQUIDFATHER 2](https://open.spotify.com/album/3CIqtma4xiI9roddle2h58) | 1:34 | 2026-08-03 | 2026-08-10 |
@@ -171,7 +171,7 @@
 | [I'm Okay](https://open.spotify.com/track/5MQByQHR2Jxv8AjgGHiu0L) | [4TUNAT](https://open.spotify.com/artist/7xQ6sIYtLwD4JjZVddw9Jl), [Mascey](https://open.spotify.com/artist/2leeJ9Oskse9ySvoRgIYiY) | [YARDMAN: DELUXE](https://open.spotify.com/album/79St16B0at9aFJU0ga3v1X) | 2:03 | 2026-04-14 | 2026-04-21 |
 | [IDK](https://open.spotify.com/track/1tdofYaObJtffeWsCFrg04) | [Lil Tecca](https://open.spotify.com/artist/4Ga1P7PMIsmqEZqhYZQgDo) | [IDK](https://open.spotify.com/album/1s3Fi0Esr37lOvmigDbMkv) | 3:06 | 2025-12-24 | 2025-12-31 |
 | [idm](https://open.spotify.com/track/0idGfkfDjVtLwRv4mWDIgW) | [Corbwtf](https://open.spotify.com/artist/2aJYZdIWiiM8ACcWi08hRp), [ayerp](https://open.spotify.com/artist/2SZYtMPDP304h1y7fMlAkC), [kantstressk](https://open.spotify.com/artist/6Ls6tuzIJ7325qcMcPRmxU) | [idm](https://open.spotify.com/album/5bbtt3Fxv0lzNr7zG516Zx) | 2:22 | 2026-10-15 |  |
-| [imposter](https://open.spotify.com/track/14DqYafHROsQH834bFBVbt) | [boolymon](https://open.spotify.com/artist/0T4s3xc50BkYsAvK2tV9cd) | [imposter](https://open.spotify.com/album/4ZSVleSwpCk6pzhBBiXP5m) | 1:48 | 2025-11-29 | 2026-11-20 |
+| [imposter](https://open.spotify.com/track/14DqYafHROsQH834bFBVbt) | [boolymon](https://open.spotify.com/artist/0T4s3xc50BkYsAvK2tV9cd) | [imposter](https://open.spotify.com/album/4ZSVleSwpCk6pzhBBiXP5m) | 1:48 | 2025-11-29 |  |
 | [In the mix \(be here\)](https://open.spotify.com/track/3pmJTS65kQO7tORlc8dIxp) | [Saltyngget](https://open.spotify.com/artist/46GgJ6qHCR08sCvbJ1UJzy) | [In the mix \(be here\)](https://open.spotify.com/album/4RHKFFYmxxSvmtKBJ9izoY) | 5:09 | 2026-04-14 | 2026-05-07 |
 | [INDUSTRY PLANT](https://open.spotify.com/track/2Aao3bufeuxEa38YbFv4lU) | [K!no](https://open.spotify.com/artist/1dHcJc1Gq7dbyOm9cIiy81) | [INDUSTRY PLANT](https://open.spotify.com/album/5BNrO66yui2L7StgLrz4To) | 1:53 | 2025-11-29 | 2025-12-01 |
 | [INGEN EMPATI](https://open.spotify.com/track/55Sky4Ays2XOfgT9y9RWBI) | [BRAT](https://open.spotify.com/artist/52tFcBHReMmYK13DsgoDzo) | [\#FIVE](https://open.spotify.com/album/5PIoIGCrxnZHprptD8Ga8V) | 1:54 | 2026-11-18 | 2026-11-21 |
@@ -279,7 +279,7 @@
 | [Real Talk](https://open.spotify.com/track/50ClQ5PTkY2Sc3f0ynVxis) | [Cuo Zay](https://open.spotify.com/artist/6yFzNwvuceOObkopessurR) | [Real Talk](https://open.spotify.com/album/1WzQqIOpYtVQ0XzgkWMzoJ) | 2:26 | 2026-04-13 | 2026-06-14 |
 | [Really Them](https://open.spotify.com/track/7r4tBbtGC0LZ9iSS0KOP1v) | [Stormywhole](https://open.spotify.com/artist/7dLe31jkL1o2pprbbmqRL4) | [What Love Is](https://open.spotify.com/album/62CFIawuaEDGiwkhdAv8ne) | 2:01 | 2026-06-25 | 2026-06-26 |
 | [Regular Show \- Vanta Version](https://open.spotify.com/track/1F3WRhECuzY78VXXT10CYh) | [Khenan](https://open.spotify.com/artist/1EjaHZ1glOgzroXJNhuGLE), [IGoByTobi](https://open.spotify.com/artist/7m7JiSs7G0WVtQj9zmPepf) | [VANTAGONIST](https://open.spotify.com/album/6NxLdlhJEyKo0aNZWn0Jr9) | 3:14 | 2026-05-17 | 2026-05-24 |
-| [reload](https://open.spotify.com/track/1UgzXhjaPcKU3JlCLMgqSz) | [rx5](https://open.spotify.com/artist/1TgTYFbczsr4kWGi1ifIPb) | [reload](https://open.spotify.com/album/6fZwyIoMX640xoeTzmxSdi) | 1:51 | 2026-12-12 |  |
+| [reload](https://open.spotify.com/track/1UgzXhjaPcKU3JlCLMgqSz) | [rx5](https://open.spotify.com/artist/1TgTYFbczsr4kWGi1ifIPb) | [reload](https://open.spotify.com/album/6fZwyIoMX640xoeTzmxSdi) | 1:51 | 2026-12-12 | 2026-12-14 |
 | [Repent](https://open.spotify.com/track/3aoqI500xmOZ4JmYkvSbRo) | [okxyvro!](https://open.spotify.com/artist/5TsEhWdJyal3IvCsy98s6m) | [STARSTRUCK](https://open.spotify.com/album/4qkgoGNJTqhpSLdbxUr8tV) | 1:39 | 2026-07-28 | 2026-08-16 |
 | [Rest](https://open.spotify.com/track/4BImskzTxVoHmruNNGVekd) | [JR](https://open.spotify.com/artist/7kimVItP8cnqaaZNXmBfAc) | [REST](https://open.spotify.com/album/3YKGounU4dfyFonglKYYJa) | 2:06 | 2026-11-11 | 2026-12-06 |
 | [Ride For Me](https://open.spotify.com/track/7rEwfqQMPIXlDWktGbDI3R) | [Rayy Dubb](https://open.spotify.com/artist/5JkD3p2fJbGwVagjQSfD7h) | [Industry](https://open.spotify.com/album/2D9cqvphij7wSJXIT8SqR4) | 1:58 | 2026-02-26 | 2026-03-21 |
@@ -392,7 +392,7 @@
 | [Ya Ya](https://open.spotify.com/track/1zX4htZC4Xj60xoCM9RlX0) | [Yeat](https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx) | [Up 2 Më](https://open.spotify.com/album/3ZKEPJwhLcpUfYPMIsC4PF) | 2:18 | 2025-11-29 |  |
 | [Yale](https://open.spotify.com/track/66yPalPs9DrhbGb9gR3vD9) | [Ken Carson](https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX) | [Teen X](https://open.spotify.com/album/0NMHUXzCJRMrrwS5UDI8rM) | 1:46 | 2025-11-29 |  |
 | [you aint livin](https://open.spotify.com/track/38sNbOEGJ7enWMdB36U5Uw) | [Saltyngget](https://open.spotify.com/artist/46GgJ6qHCR08sCvbJ1UJzy), [xkt](https://open.spotify.com/artist/0HqPRbj8ohrUXHk25bmdIm), [khxznq](https://open.spotify.com/artist/1kuWGpWPlu9pGhLaA8TDnA) | [you aint livin](https://open.spotify.com/album/62JY04E0vjjM68GtdLqrzq) | 2:30 | 2025-11-29 | 2026-01-04 |
-| [you said its that](https://open.spotify.com/track/35GEqisilvl0kdwPYTN8UU) | [lueaston](https://open.spotify.com/artist/3gWWiWZFco4lAEQzziflQm), [Lilzayda9](https://open.spotify.com/artist/5HiNr975I2N6WZVDxqKLZl) | [you said its that](https://open.spotify.com/album/7G3rpZyZZRTP6IfaAemMIV) | 2:02 | 2026-10-14 | 2026-10-27 |
+| [you said its that](https://open.spotify.com/track/35GEqisilvl0kdwPYTN8UU) | [lueaston](https://open.spotify.com/artist/3gWWiWZFco4lAEQzziflQm), [Lilzayda9](https://open.spotify.com/artist/5HiNr975I2N6WZVDxqKLZl) | [you said its that](https://open.spotify.com/album/7G3rpZyZZRTP6IfaAemMIV) | 2:02 | 2026-10-14 |  |
 | [Your Love](https://open.spotify.com/track/2O2p7GIYgc7C4uN4rVhcWS) | [Rayy Dubb](https://open.spotify.com/artist/5JkD3p2fJbGwVagjQSfD7h) | [Industry](https://open.spotify.com/album/2D9cqvphij7wSJXIT8SqR4) | 2:24 | 2026-02-26 | 2026-02-27 |
 | [YOUTUBE](https://open.spotify.com/track/4AvbJFkxpj5x1ua2FeIS7l) | [rexv2](https://open.spotify.com/artist/1zYtGI84oTXVPEuT39M1IC) | [Winners Circle](https://open.spotify.com/album/0yxlQ39ZbUAqRpjGSC6BJL) | 2:03 | 2025-11-29 | 2026-02-20 |
 | [YOUTUBE](https://open.spotify.com/track/7JFZXCelZMzyjmnolSBv53) | [rexv2](https://open.spotify.com/artist/1zYtGI84oTXVPEuT39M1IC) | [Winners Circle](https://open.spotify.com/album/5vUSDrTKzuAmrW5fB8ZPy1) | 2:03 | 2026-02-20 |  |

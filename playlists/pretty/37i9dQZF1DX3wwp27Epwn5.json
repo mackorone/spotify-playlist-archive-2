@@ -1,6 +1,6 @@
 {
   "description": "Train insane with these Bollywood tracks.",
-  "num_followers": 365791,
+  "num_followers": 365923,
   "original_name": "Bollywood Workout",
   "owner": {
     "name": "Spotify",
@@ -363,6 +363,26 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
+        "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
+        "url": "https://open.spotify.com/album/6mMs3cpaMLQP3cOLG4wYRy"
+      },
+      "artists": [
+        {
+          "name": "Ved Sharma",
+          "url": "https://open.spotify.com/artist/7uX1emIGgmfAgtHNRAK50Z"
+        },
+        {
+          "name": "Kunaal Vermaa",
+          "url": "https://open.spotify.com/artist/52XgeWw24o4klNdfwvB0Vx"
+        }
+      ],
+      "duration_ms": 287374,
+      "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
+      "url": "https://open.spotify.com/track/25MPTnqXQB1H6OkwSYUXWx"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
         "name": "Namaste England (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/6qokplIH6RyEbm9Q2DiBQB"
       },
@@ -403,26 +423,6 @@
       "duration_ms": 213887,
       "name": "Baby Doll",
       "url": "https://open.spotify.com/track/5c3mUtkS8FvumKaVkcpB0H"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
-        "url": "https://open.spotify.com/album/6mMs3cpaMLQP3cOLG4wYRy"
-      },
-      "artists": [
-        {
-          "name": "Ved Sharma",
-          "url": "https://open.spotify.com/artist/7uX1emIGgmfAgtHNRAK50Z"
-        },
-        {
-          "name": "Kunaal Vermaa",
-          "url": "https://open.spotify.com/artist/52XgeWw24o4klNdfwvB0Vx"
-        }
-      ],
-      "duration_ms": 287374,
-      "name": "Malang (Title Track) [From \"Malang - Unleash The Madness\"]",
-      "url": "https://open.spotify.com/track/25MPTnqXQB1H6OkwSYUXWx"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
-        "name": "Nawabzaade",
-        "url": "https://open.spotify.com/album/5cExHIssPauI1CN9fwxkOk"
-      },
-      "artists": [
-        {
-          "name": "Guru Randhawa",
-          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
-        }
-      ],
-      "duration_ms": 179099,
-      "name": "High Rated Gabru",
-      "url": "https://open.spotify.com/track/4dJWik0ax9bRFXl0HqbFjT"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
         "name": "Boss",
         "url": "https://open.spotify.com/album/0mHODvSNdVtPZOP5pcNWep"
       },
@@ -1267,6 +1251,22 @@
       "duration_ms": 282792,
       "name": "Party All Night",
       "url": "https://open.spotify.com/track/0fGImK9uWSruIRhKGyjUC0"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Nawabzaade",
+        "url": "https://open.spotify.com/album/5cExHIssPauI1CN9fwxkOk"
+      },
+      "artists": [
+        {
+          "name": "Guru Randhawa",
+          "url": "https://open.spotify.com/artist/5rQoBDKFnd1n6BkdbgVaRL"
+        }
+      ],
+      "duration_ms": 179099,
+      "name": "High Rated Gabru",
+      "url": "https://open.spotify.com/track/4dJWik0ax9bRFXl0HqbFjT"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1351,6 +1351,22 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
+        "name": "Urvashi",
+        "url": "https://open.spotify.com/album/7gXEynlmX5QMPN4ZgyxMso"
+      },
+      "artists": [
+        {
+          "name": "Yo Yo Honey Singh",
+          "url": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR"
+        }
+      ],
+      "duration_ms": 215483,
+      "name": "Urvashi",
+      "url": "https://open.spotify.com/track/342pJxy678kgQrZXCL9RG7"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
         "name": "Kapoor & Sons (Since 1921) (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/1teNu8WgSFQyNncvswvbAL"
       },
@@ -1371,42 +1387,6 @@
       "duration_ms": 215075,
       "name": "Let's Nacho",
       "url": "https://open.spotify.com/track/4mQpBIJKBpd8lcrtZ73SP8"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Urvashi",
-        "url": "https://open.spotify.com/album/7gXEynlmX5QMPN4ZgyxMso"
-      },
-      "artists": [
-        {
-          "name": "Yo Yo Honey Singh",
-          "url": "https://open.spotify.com/artist/7uIbLdzzSEqnX0Pkrb56cR"
-        }
-      ],
-      "duration_ms": 215483,
-      "name": "Urvashi",
-      "url": "https://open.spotify.com/track/342pJxy678kgQrZXCL9RG7"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Kismat Konnection (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/61cQuizKixGgQTi0Le6M8N"
-      },
-      "artists": [
-        {
-          "name": "Neeraj Shridhar",
-          "url": "https://open.spotify.com/artist/3tHD07u1ON4uHxmnT9rwqZ"
-        },
-        {
-          "name": "Pritam",
-          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
-        }
-      ],
-      "duration_ms": 260053,
-      "name": "Aai Paapi",
-      "url": "https://open.spotify.com/track/7Bw56mGeOVbBBWBSLg356s"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1435,6 +1415,26 @@
       "duration_ms": 204110,
       "name": "Heer Aasmani (From \"Fighter\")",
       "url": "https://open.spotify.com/track/68hDecrVQCvVtzcYcvFMJX"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
+        "name": "Kismat Konnection (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/61cQuizKixGgQTi0Le6M8N"
+      },
+      "artists": [
+        {
+          "name": "Neeraj Shridhar",
+          "url": "https://open.spotify.com/artist/3tHD07u1ON4uHxmnT9rwqZ"
+        },
+        {
+          "name": "Pritam",
+          "url": "https://open.spotify.com/artist/1wRPtKGflJrBx9BmLsSwlU"
+        }
+      ],
+      "duration_ms": 260053,
+      "name": "Aai Paapi",
+      "url": "https://open.spotify.com/track/7Bw56mGeOVbBBWBSLg356s"
     },
     {
       "added_at": "2026-12-07 09:44:33",
@@ -1587,6 +1587,26 @@
     {
       "added_at": "2026-12-07 09:44:33",
       "album": {
+        "name": "Lakshya (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/2U02MTp5MJnqV54xsJOVIe"
+      },
+      "artists": [
+        {
+          "name": "Shankar-Ehsaan-Loy",
+          "url": "https://open.spotify.com/artist/0L5GV6LN8SWWUWIdBbTLTZ"
+        },
+        {
+          "name": "Shankar Mahadevan",
+          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
+        }
+      ],
+      "duration_ms": 375706,
+      "name": "Lakshya",
+      "url": "https://open.spotify.com/track/7o1yzUVkQt2Gto5yYvzo2T"
+    },
+    {
+      "added_at": "2026-12-07 09:44:33",
+      "album": {
         "name": "Slow Motion (From \"Bharat\")",
         "url": "https://open.spotify.com/album/4diGvPbCRRQDh3VQMY88Iz"
       },
@@ -1607,26 +1627,6 @@
       "duration_ms": 247247,
       "name": "Slow Motion (From \"Bharat\")",
       "url": "https://open.spotify.com/track/7yEuRloGyxyu1KaWBTPP1Z"
-    },
-    {
-      "added_at": "2026-12-07 09:44:33",
-      "album": {
-        "name": "Lakshya (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/2U02MTp5MJnqV54xsJOVIe"
-      },
-      "artists": [
-        {
-          "name": "Shankar-Ehsaan-Loy",
-          "url": "https://open.spotify.com/artist/0L5GV6LN8SWWUWIdBbTLTZ"
-        },
-        {
-          "name": "Shankar Mahadevan",
-          "url": "https://open.spotify.com/artist/1SJOL9HJ08YOn92lFcYf8a"
-        }
-      ],
-      "duration_ms": 375706,
-      "name": "Lakshya",
-      "url": "https://open.spotify.com/track/7o1yzUVkQt2Gto5yYvzo2T"
     },
     {
       "added_at": "2026-12-07 09:44:33",

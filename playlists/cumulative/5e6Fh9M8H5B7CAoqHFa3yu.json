@@ -9095,7 +9095,7 @@
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 216879,
+      "duration_ms": 219210,
       "name": "Coffee in Venezia",
       "url": "https://open.spotify.com/track/0pj7S6BPsduM2wwg2PrV1o"
     },
@@ -10250,7 +10250,7 @@
       ],
       "date_added": "2026-09-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 226000,
       "name": "Curse",
       "url": "https://open.spotify.com/track/1UYXrUo4FCstxVJhV4wl1k"
@@ -12085,7 +12085,7 @@
       "date_added": "2026-01-23",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 232839,
+      "duration_ms": 235578,
       "name": "Dolomiti Soul",
       "url": "https://open.spotify.com/track/5Cv5soORtinC12J1ruavkG"
     },
@@ -27867,6 +27867,24 @@
     },
     {
       "album": {
+        "name": "Little Red Riding Hood",
+        "url": "https://open.spotify.com/album/4MckZH8GMyLCyZrkoRoMsR"
+      },
+      "artists": [
+        {
+          "name": "Apex89",
+          "url": "https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 269760,
+      "name": "Little Red Riding Hood",
+      "url": "https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r"
+    },
+    {
+      "album": {
         "name": "sweet dreams",
         "url": "https://open.spotify.com/album/1LcvGNRU5PUiVam4xFJp9y"
       },
@@ -38299,7 +38317,7 @@
       "date_added": "2026-03-27",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 186279,
+      "duration_ms": 188740,
       "name": "Quiet Saloon",
       "url": "https://open.spotify.com/track/2aKqg2MIauQD7F4xbq4RRU"
     },
@@ -39748,7 +39766,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 324571,
       "name": "Rise And Fall",
       "url": "https://open.spotify.com/track/3exLIuw7dpaX8hGbmpU8Vn"
@@ -47607,7 +47625,7 @@
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 141199,
+      "duration_ms": 144994,
       "name": "The Glass Is Your Friend (Padel Song)",
       "url": "https://open.spotify.com/track/3L6mTCCK0Ntj1QhJu5pDpn"
     },
@@ -47777,7 +47795,7 @@
       "date_added": "2026-02-10",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 183919,
+      "duration_ms": 185843,
       "name": "The Man of Many Faces",
       "url": "https://open.spotify.com/track/6tgY6AA1lmQbIS4N0KYaB1"
     },

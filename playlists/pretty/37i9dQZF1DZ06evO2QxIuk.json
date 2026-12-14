@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 376824,
+  "num_followers": 376828,
   "original_name": "This Is Earth, Wind & Fire",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAABZQi/XdLZMi7GE2YjZdGj5",
+  "snapshot_id": "axyOgAAAAAC7thbNY5FKE0WQOUjT+wjL",
   "tracks": [
     {
       "added_at": null,
@@ -511,26 +511,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "September",
-        "url": "https://open.spotify.com/album/11tbgwXv0FQSnqqt7iCfK4"
-      },
-      "artists": [
-        {
-          "name": "Throttle",
-          "url": "https://open.spotify.com/artist/6mPZJXtFVaakznkRxdgWtC"
-        },
-        {
-          "name": "Earth, Wind & Fire",
-          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
-        }
-      ],
-      "duration_ms": 256622,
-      "name": "September",
-      "url": "https://open.spotify.com/track/1fPI4n7mTvKOrhGRSaCbaU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Let's Go Dumb Crasy",
         "url": "https://open.spotify.com/album/3nmPYcTH2TvFFnxgeCB0MF"
       },
@@ -555,6 +535,26 @@
       "duration_ms": 132454,
       "name": "Let's Go Dumb Crasy",
       "url": "https://open.spotify.com/track/44xXX5Z6CiaAjx4Yd4EZh6"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "September",
+        "url": "https://open.spotify.com/album/11tbgwXv0FQSnqqt7iCfK4"
+      },
+      "artists": [
+        {
+          "name": "Throttle",
+          "url": "https://open.spotify.com/artist/6mPZJXtFVaakznkRxdgWtC"
+        },
+        {
+          "name": "Earth, Wind & Fire",
+          "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
+        }
+      ],
+      "duration_ms": 256622,
+      "name": "September",
+      "url": "https://open.spotify.com/track/1fPI4n7mTvKOrhGRSaCbaU"
     },
     {
       "added_at": null,
@@ -684,9 +684,9 @@
           "url": "https://open.spotify.com/artist/4QQgXkCYTt3BlENzhyNETg"
         }
       ],
-      "duration_ms": 43168,
-      "name": "In the Marketplace (Interlude)",
-      "url": "https://open.spotify.com/track/5sz00JY0sDJHdK6R2x3BRM"
+      "duration_ms": 191408,
+      "name": "Jupiter",
+      "url": "https://open.spotify.com/track/5ewxaF5cInYvQ8oeNKeN6d"
     },
     {
       "added_at": null,

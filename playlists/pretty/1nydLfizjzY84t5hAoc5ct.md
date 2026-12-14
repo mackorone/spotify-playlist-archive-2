@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1nydLfizjzY84t5hAoc5ct.md) - [plain]
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-[newfoundsound](https://open.spotify.com/user/newfoundsound) - 1,436 likes - 91 songs - 5 hr 21 min
+[newfoundsound](https://open.spotify.com/user/newfoundsound) - 1,436 likes - 93 songs - 5 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -99,5 +99,7 @@ pretty - [cumulative](/playlists/cumulative/1nydLfizjzY84t5hAoc5ct.md) - [plain]
 | 89 | [Crimson Theory](https://open.spotify.com/track/1tqe8F4fSbr2wKkgXccOUw) | [Ellijai](https://open.spotify.com/artist/5Co53lS8iBu9ZaH8S0yOoR) | [Crimson Theory](https://open.spotify.com/album/3oQhZkRbKHruc99DFUKjHy) | 3:39 |
 | 90 | [Thirst Trap](https://open.spotify.com/track/4pwWKDbJPcepEZfKyuJLmu) | [Party Cannon](https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C) | [Subjected To A Partying](https://open.spotify.com/album/5NWUez4WL4R0p2as5gu5nB) | 2:23 |
 | 91 | [Duct Taped to a Flag Pole](https://open.spotify.com/track/2BifBYcHECHuBrEyCVFUiy) | [Party Cannon](https://open.spotify.com/artist/5Oz5WX5xkESHBH5I4Wp09C) | [Partied in Half](https://open.spotify.com/album/3wuQ7lNppeiwAfgyiv20x4) | 5:31 |
+| 92 | [An Turas Dhachaigh](https://open.spotify.com/track/0NpR7mcf2SNRR9bRc0EtkY) | [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [An Turas Dhachaigh](https://open.spotify.com/album/76FnZXybvCGIGL9YQwl19e) | 2:53 |
+| 93 | [Moon & Stars](https://open.spotify.com/track/6eCoREWLXNaBWoRQaDrhrf) | [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [Moon & Stars](https://open.spotify.com/album/5N8FgegPgYsQjbGEbtO0Lq) | 3:48 |
 
-Snapshot ID: `AACIMQVvTz+KVnixpasDWutYWEmapSZu`
+Snapshot ID: `AACIM7Y6z3kQiYcgc/oDux4HSlD0+9Oa`

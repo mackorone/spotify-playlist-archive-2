@@ -1,6 +1,6 @@
 {
   "description": "\u00a1Los \u00e9xitos de banda que necesitas! Luis Alfonso Partida El Yaki \ud83d\udcf8",
-  "num_followers": 1296545,
+  "num_followers": 1296550,
   "original_name": "Banda 2026",
   "owner": {
     "name": "Spotify",
@@ -371,22 +371,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Voy a Pintar Mi Raya (En Vivo)",
-        "url": "https://open.spotify.com/album/0TdEu27NxrnpGl6egTyn65"
-      },
-      "artists": [
-        {
-          "name": "Banda Corona del Rey",
-          "url": "https://open.spotify.com/artist/0CxrfcSWTiBX7M6WAakESI"
-        }
-      ],
-      "duration_ms": 229285,
-      "name": "Voy a Pintar Mi Raya - En Vivo",
-      "url": "https://open.spotify.com/track/450m4jeZrgGIH6CBkzZQ2p"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Lo Imperfecto M\u00e1s Perfecto",
         "url": "https://open.spotify.com/album/6yVpRnr4A33KjrOBdbLrqB"
       },
@@ -399,6 +383,22 @@
       "duration_ms": 159189,
       "name": "Lo Imperfecto M\u00e1s Perfecto",
       "url": "https://open.spotify.com/track/5ljTJ1g23oETsKQG2zjSre"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Voy a Pintar Mi Raya (En Vivo)",
+        "url": "https://open.spotify.com/album/0TdEu27NxrnpGl6egTyn65"
+      },
+      "artists": [
+        {
+          "name": "Banda Corona del Rey",
+          "url": "https://open.spotify.com/artist/0CxrfcSWTiBX7M6WAakESI"
+        }
+      ],
+      "duration_ms": 229285,
+      "name": "Voy a Pintar Mi Raya - En Vivo",
+      "url": "https://open.spotify.com/track/450m4jeZrgGIH6CBkzZQ2p"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -615,18 +615,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Galer\u00eda",
-        "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
+        "name": "Te Felicito",
+        "url": "https://open.spotify.com/album/2UuCOkFgf3yX9bOIIFfwJy"
       },
       "artists": [
         {
-          "name": "Banda Tierra Sagrada",
-          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
+          "name": "Estevan Plazola",
+          "url": "https://open.spotify.com/artist/4Rh80sXmcG4xDP1r6dTNiQ"
+        },
+        {
+          "name": "Juli\u00e1n Mercado",
+          "url": "https://open.spotify.com/artist/4NEQrC4AlByMUOmOp9H5hZ"
         }
       ],
-      "duration_ms": 272544,
-      "name": "La Cosa No Es Por Ahi",
-      "url": "https://open.spotify.com/track/7g0JgF6XF6wfP4c0ZNl7g3"
+      "duration_ms": 271865,
+      "name": "Te Felicito",
+      "url": "https://open.spotify.com/track/5TbiSMMsDYlrrQBVy5MLMD"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -647,6 +651,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "Galer\u00eda",
+        "url": "https://open.spotify.com/album/6SiDH7inMg7FqxsVVM9Grq"
+      },
+      "artists": [
+        {
+          "name": "Banda Tierra Sagrada",
+          "url": "https://open.spotify.com/artist/0v7JYEoQOQbzNNESKwxmzT"
+        }
+      ],
+      "duration_ms": 272544,
+      "name": "La Cosa No Es Por Ahi",
+      "url": "https://open.spotify.com/track/7g0JgF6XF6wfP4c0ZNl7g3"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Vaciando Botellas",
         "url": "https://open.spotify.com/album/1xZCKkDamSJcfJ0DrTURyZ"
       },
@@ -663,26 +683,6 @@
       "duration_ms": 230690,
       "name": "Vaciando Botellas",
       "url": "https://open.spotify.com/track/5WCN4H3M0ulEHxpZRQoY4y"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Te Felicito",
-        "url": "https://open.spotify.com/album/2UuCOkFgf3yX9bOIIFfwJy"
-      },
-      "artists": [
-        {
-          "name": "Estevan Plazola",
-          "url": "https://open.spotify.com/artist/4Rh80sXmcG4xDP1r6dTNiQ"
-        },
-        {
-          "name": "Juli\u00e1n Mercado",
-          "url": "https://open.spotify.com/artist/4NEQrC4AlByMUOmOp9H5hZ"
-        }
-      ],
-      "duration_ms": 271865,
-      "name": "Te Felicito",
-      "url": "https://open.spotify.com/track/5TbiSMMsDYlrrQBVy5MLMD"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -763,18 +763,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Mi Morena",
-        "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
+        "name": "Lo De Andar Dolido",
+        "url": "https://open.spotify.com/album/7BYECJUDt6V3NR2iGcR4K0"
       },
       "artists": [
         {
-          "name": "R\u00e9gulo Caro",
-          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
+          "name": "Los 2 de la S",
+          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
         }
       ],
-      "duration_ms": 184285,
-      "name": "Mi Morena",
-      "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
+      "duration_ms": 147469,
+      "name": "Lo De Andar Dolido",
+      "url": "https://open.spotify.com/track/2KBWqOZ6J5tzvCgmhRcuxB"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -799,22 +799,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Lo De Andar Dolido",
-        "url": "https://open.spotify.com/album/7BYECJUDt6V3NR2iGcR4K0"
-      },
-      "artists": [
-        {
-          "name": "Los 2 de la S",
-          "url": "https://open.spotify.com/artist/4UqfXEVibVEPfoopm7Pduc"
-        }
-      ],
-      "duration_ms": 147469,
-      "name": "Lo De Andar Dolido",
-      "url": "https://open.spotify.com/track/2KBWqOZ6J5tzvCgmhRcuxB"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Mis Canciones de Amor",
         "url": "https://open.spotify.com/album/6EsSzv7EqP0UEATuuotQ9t"
       },
@@ -831,6 +815,22 @@
       "duration_ms": 175834,
       "name": "Mis Canciones de Amor",
       "url": "https://open.spotify.com/track/3yqiCLBbNKVZxqUWqMDxkr"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Mi Morena",
+        "url": "https://open.spotify.com/album/7gAnJPwG7mHk6OFpO4Ppfc"
+      },
+      "artists": [
+        {
+          "name": "R\u00e9gulo Caro",
+          "url": "https://open.spotify.com/artist/0YRwUbRxrawmnBdixwJi5W"
+        }
+      ],
+      "duration_ms": 184285,
+      "name": "Mi Morena",
+      "url": "https://open.spotify.com/track/2iw2ZHKD2QRerzWvn3D2jm"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -883,6 +883,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "Mi Nueva Direcci\u00f3n",
+        "url": "https://open.spotify.com/album/6U4R4IC8SjJOxinX4x2LLc"
+      },
+      "artists": [
+        {
+          "name": "La Inolvidable Banda Agua De La Llave",
+          "url": "https://open.spotify.com/artist/77JusW9TBpD4pfdcMSSNE3"
+        }
+      ],
+      "duration_ms": 159281,
+      "name": "Mi Nueva Direcci\u00f3n",
+      "url": "https://open.spotify.com/track/7LqVwG1nOJ7scxJweQSiL7"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "El Gavil\u00e1n",
         "url": "https://open.spotify.com/album/3hcLWdaBXLjWKxxbljoQ8N"
       },
@@ -911,22 +927,6 @@
       "duration_ms": 215558,
       "name": "El Otro",
       "url": "https://open.spotify.com/track/1DbR3NvjZEDyVymtIDEVsN"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Mi Nueva Direcci\u00f3n",
-        "url": "https://open.spotify.com/album/6U4R4IC8SjJOxinX4x2LLc"
-      },
-      "artists": [
-        {
-          "name": "La Inolvidable Banda Agua De La Llave",
-          "url": "https://open.spotify.com/artist/77JusW9TBpD4pfdcMSSNE3"
-        }
-      ],
-      "duration_ms": 159281,
-      "name": "Mi Nueva Direcci\u00f3n",
-      "url": "https://open.spotify.com/track/7LqVwG1nOJ7scxJweQSiL7"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1139,6 +1139,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "M\u00e1s Perris",
+        "url": "https://open.spotify.com/album/4Dxoh1BqN03wVod0jum9l9"
+      },
+      "artists": [
+        {
+          "name": "Chiquis",
+          "url": "https://open.spotify.com/artist/5QcHBpoxrY7vx3ulMKEvTS"
+        }
+      ],
+      "duration_ms": 185169,
+      "name": "M\u00e1s Perris",
+      "url": "https://open.spotify.com/track/5lqSgMAQiwK54xtinq7KaP"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Tequila y Guaro",
         "url": "https://open.spotify.com/album/0PCb1JN1VGKyc3n4bis4Bh"
       },
@@ -1155,18 +1171,18 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "M\u00e1s Perris",
-        "url": "https://open.spotify.com/album/4Dxoh1BqN03wVod0jum9l9"
+        "name": "Legado Coleccion 1 Regrabado",
+        "url": "https://open.spotify.com/album/5ZWNnTDOu8trRdfKYvEy4O"
       },
       "artists": [
         {
-          "name": "Chiquis",
-          "url": "https://open.spotify.com/artist/5QcHBpoxrY7vx3ulMKEvTS"
+          "name": "Cuisillos De Arturo Macias",
+          "url": "https://open.spotify.com/artist/32lXHXuhXtdA2j3IDXNND4"
         }
       ],
-      "duration_ms": 185169,
-      "name": "M\u00e1s Perris",
-      "url": "https://open.spotify.com/track/5lqSgMAQiwK54xtinq7KaP"
+      "duration_ms": 230965,
+      "name": "Mil Heridas",
+      "url": "https://open.spotify.com/track/50e5wLsBnFoeBNUMbM03FW"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1199,22 +1215,6 @@
       "duration_ms": 215714,
       "name": "Me Voy",
       "url": "https://open.spotify.com/track/0BEuxUQzzgusv2G7R9PCfG"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "Legado Coleccion 1 Regrabado",
-        "url": "https://open.spotify.com/album/5ZWNnTDOu8trRdfKYvEy4O"
-      },
-      "artists": [
-        {
-          "name": "Cuisillos De Arturo Macias",
-          "url": "https://open.spotify.com/artist/32lXHXuhXtdA2j3IDXNND4"
-        }
-      ],
-      "duration_ms": 230965,
-      "name": "Mil Heridas",
-      "url": "https://open.spotify.com/track/50e5wLsBnFoeBNUMbM03FW"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1303,22 +1303,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "\u00bfY Qu\u00e9 Creen?",
-        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
-      },
-      "artists": [
-        {
-          "name": "El Bebeto",
-          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
-        }
-      ],
-      "duration_ms": 179705,
-      "name": "\u00bfY Qu\u00e9 Creen?",
-      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Que Nadie Sepa Mi Sufrir",
         "url": "https://open.spotify.com/album/384a4ev8c7I0fGqW6VMmtU"
       },
@@ -1347,6 +1331,22 @@
       "duration_ms": 222910,
       "name": "Coraz\u00f3n De Piedra",
       "url": "https://open.spotify.com/track/1LQvFiQcst4HSUeeaqgVxW"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "\u00bfY Qu\u00e9 Creen?",
+        "url": "https://open.spotify.com/album/77EGKu0NGf5aZOeWZoNLou"
+      },
+      "artists": [
+        {
+          "name": "El Bebeto",
+          "url": "https://open.spotify.com/artist/1YhMWppPt9RVODKD1KCs7W"
+        }
+      ],
+      "duration_ms": 179705,
+      "name": "\u00bfY Qu\u00e9 Creen?",
+      "url": "https://open.spotify.com/track/4Rh03mcGdtsRZxizPAYUGE"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1651,22 +1651,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "No Me Vuelvo Enamorar",
-        "url": "https://open.spotify.com/album/7wv0ffO2H9J6ojJqmqOrhu"
-      },
-      "artists": [
-        {
-          "name": "Julio Chaidez",
-          "url": "https://open.spotify.com/artist/0iMKZWAsycF13Uu67duuj7"
-        }
-      ],
-      "duration_ms": 156590,
-      "name": "No Me Vuelvo Enamorar",
-      "url": "https://open.spotify.com/track/6j2II0KPzTzM9IRxMfb9e0"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "El Corrido De Zacatecas",
         "url": "https://open.spotify.com/album/77Ly1dS1mi8GS1SIUz3ckO"
       },
@@ -1679,6 +1663,22 @@
       "duration_ms": 174892,
       "name": "El Corrido De Zacatecas",
       "url": "https://open.spotify.com/track/0eS7olHK2jMzJXHMRJ9whx"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "No Me Vuelvo Enamorar",
+        "url": "https://open.spotify.com/album/7wv0ffO2H9J6ojJqmqOrhu"
+      },
+      "artists": [
+        {
+          "name": "Julio Chaidez",
+          "url": "https://open.spotify.com/artist/0iMKZWAsycF13Uu67duuj7"
+        }
+      ],
+      "duration_ms": 156590,
+      "name": "No Me Vuelvo Enamorar",
+      "url": "https://open.spotify.com/track/6j2II0KPzTzM9IRxMfb9e0"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1799,6 +1799,22 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
+        "name": "No Me Conoces A\u00fan",
+        "url": "https://open.spotify.com/album/7zEcwf1KZ1PgNreQi3Lmgd"
+      },
+      "artists": [
+        {
+          "name": "La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
+          "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
+        }
+      ],
+      "duration_ms": 195319,
+      "name": "No Me Conoces A\u00fan",
+      "url": "https://open.spotify.com/track/126zmqC9Bu58MV8JVbQlSs"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
         "name": "Mi Segunda Vida",
         "url": "https://open.spotify.com/album/4FvnPvfjao9mzHm9T0euBP"
       },
@@ -1827,22 +1843,6 @@
       "duration_ms": 176576,
       "name": "Inolvidable",
       "url": "https://open.spotify.com/track/6uPh0uR7u8Fsyy60YGp6RO"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
-        "name": "No Me Conoces A\u00fan",
-        "url": "https://open.spotify.com/album/7zEcwf1KZ1PgNreQi3Lmgd"
-      },
-      "artists": [
-        {
-          "name": "La Original Banda El Lim\u00f3n de Salvador Liz\u00e1rraga",
-          "url": "https://open.spotify.com/artist/2ghByd8ucnRTWceSAnAZ0G"
-        }
-      ],
-      "duration_ms": 195319,
-      "name": "No Me Conoces A\u00fan",
-      "url": "https://open.spotify.com/track/126zmqC9Bu58MV8JVbQlSs"
     },
     {
       "added_at": "2026-12-12 00:09:08",
@@ -1943,22 +1943,6 @@
     {
       "added_at": "2026-12-12 00:09:08",
       "album": {
-        "name": "Ya no Vivo por Vivir",
-        "url": "https://open.spotify.com/album/4RZikNFqQ77YwN4ATZ7mBq"
-      },
-      "artists": [
-        {
-          "name": "Brazeros Musical De Durango",
-          "url": "https://open.spotify.com/artist/2xroXLusGdM2xFGs0CbFyC"
-        }
-      ],
-      "duration_ms": 213075,
-      "name": "Ya no Vivo por Vivir",
-      "url": "https://open.spotify.com/track/4a8MhQVIJ7oby8q3p2oEHJ"
-    },
-    {
-      "added_at": "2026-12-12 00:09:08",
-      "album": {
         "name": "Como Me Haces Falta",
         "url": "https://open.spotify.com/album/0ss7vkd2j4uJ13lKA3CSxW"
       },
@@ -1971,6 +1955,22 @@
       "duration_ms": 244500,
       "name": "Como Me Haces Falta",
       "url": "https://open.spotify.com/track/26C8D69lTYNcxI3SY0sTLI"
+    },
+    {
+      "added_at": "2026-12-12 00:09:08",
+      "album": {
+        "name": "Ya no Vivo por Vivir",
+        "url": "https://open.spotify.com/album/4RZikNFqQ77YwN4ATZ7mBq"
+      },
+      "artists": [
+        {
+          "name": "Brazeros Musical De Durango",
+          "url": "https://open.spotify.com/artist/2xroXLusGdM2xFGs0CbFyC"
+        }
+      ],
+      "duration_ms": 213075,
+      "name": "Ya no Vivo por Vivir",
+      "url": "https://open.spotify.com/track/4a8MhQVIJ7oby8q3p2oEHJ"
     },
     {
       "added_at": "2026-12-12 00:09:08",

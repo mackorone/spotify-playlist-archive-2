@@ -1,6 +1,6 @@
 {
   "description": "LA P*TA GAMA LA MAMI \ud83d\udcf8 Nasty Vato ",
-  "num_followers": 313030,
+  "num_followers": 313038,
   "original_name": "El Diablo Viste a La Gama ",
   "owner": {
     "name": "Spotify",
@@ -387,6 +387,26 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
+        "name": "Brasi\u00f1ero",
+        "url": "https://open.spotify.com/album/4ORp0ienDVsqLMYYEiDhxa"
+      },
+      "artists": [
+        {
+          "name": "El More",
+          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
+        },
+        {
+          "name": "Dj Drewther",
+          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
+        }
+      ],
+      "duration_ms": 142111,
+      "name": "Brasi\u00f1ero",
+      "url": "https://open.spotify.com/track/7pMA8qYpb1t3G7OXIez00a"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
         "name": "LA OBSESI\u00d3N",
         "url": "https://open.spotify.com/album/3YBMjrerZLKEWjL31LRSwM"
       },
@@ -411,26 +431,6 @@
       "duration_ms": 152459,
       "name": "SiNoMeLloranVivo",
       "url": "https://open.spotify.com/track/28L5hz89OMvfcyu9Ef89wC"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
-        "name": "Brasi\u00f1ero",
-        "url": "https://open.spotify.com/album/4ORp0ienDVsqLMYYEiDhxa"
-      },
-      "artists": [
-        {
-          "name": "El More",
-          "url": "https://open.spotify.com/artist/6ZkosMYAiABvJfjHlM1gkS"
-        },
-        {
-          "name": "Dj Drewther",
-          "url": "https://open.spotify.com/artist/2k0GqjU0ypOK1ishkR8Ppx"
-        }
-      ],
-      "duration_ms": 142111,
-      "name": "Brasi\u00f1ero",
-      "url": "https://open.spotify.com/track/7pMA8qYpb1t3G7OXIez00a"
     },
     {
       "added_at": "2026-12-11 06:00:26",
@@ -875,30 +875,6 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
-        "name": "MODO CHAKALON",
-        "url": "https://open.spotify.com/album/5EBFVJPchw9dyLJRrzc3qr"
-      },
-      "artists": [
-        {
-          "name": "Flacco Lapresion",
-          "url": "https://open.spotify.com/artist/0vOkRmt817dkOS5As5CBlm"
-        },
-        {
-          "name": "Charly Whest",
-          "url": "https://open.spotify.com/artist/6XHZQzQR8GH2VNj4gdXkZL"
-        },
-        {
-          "name": "Riko mix",
-          "url": "https://open.spotify.com/artist/7xI6d9mjFghcnsmZc3Gfv5"
-        }
-      ],
-      "duration_ms": 159612,
-      "name": "MODO CHAKALON",
-      "url": "https://open.spotify.com/track/4E8dl7KQEDxLy8sGmiSefU"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
         "name": "SOPERUTANA",
         "url": "https://open.spotify.com/album/2izbRMCE35g2M3VAFJi8n1"
       },
@@ -919,6 +895,30 @@
       "duration_ms": 143428,
       "name": "SOPERUTANA",
       "url": "https://open.spotify.com/track/0nSgfgv1r9iABqSf3PSTve"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
+        "name": "MODO CHAKALON",
+        "url": "https://open.spotify.com/album/5EBFVJPchw9dyLJRrzc3qr"
+      },
+      "artists": [
+        {
+          "name": "Flacco Lapresion",
+          "url": "https://open.spotify.com/artist/0vOkRmt817dkOS5As5CBlm"
+        },
+        {
+          "name": "Charly Whest",
+          "url": "https://open.spotify.com/artist/6XHZQzQR8GH2VNj4gdXkZL"
+        },
+        {
+          "name": "Riko mix",
+          "url": "https://open.spotify.com/artist/7xI6d9mjFghcnsmZc3Gfv5"
+        }
+      ],
+      "duration_ms": 159612,
+      "name": "MODO CHAKALON",
+      "url": "https://open.spotify.com/track/4E8dl7KQEDxLy8sGmiSefU"
     },
     {
       "added_at": "2026-12-11 06:00:26",
@@ -987,6 +987,22 @@
     {
       "added_at": "2026-12-11 06:00:26",
       "album": {
+        "name": "candyOperreo",
+        "url": "https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD"
+      },
+      "artists": [
+        {
+          "name": "Jose Alatorre",
+          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
+        }
+      ],
+      "duration_ms": 120479,
+      "name": "candyOperreo",
+      "url": "https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113"
+    },
+    {
+      "added_at": "2026-12-11 06:00:26",
+      "album": {
         "name": "TRABAJANDO",
         "url": "https://open.spotify.com/album/0Z0QsiRive6QhZ2yqlr1uf"
       },
@@ -1015,22 +1031,6 @@
       "duration_ms": 153722,
       "name": "TRABAJANDO",
       "url": "https://open.spotify.com/track/0LPRPUnkcCkZ3ZtEpQuema"
-    },
-    {
-      "added_at": "2026-12-11 06:00:26",
-      "album": {
-        "name": "candyOperreo",
-        "url": "https://open.spotify.com/album/0ILOLC0v8YFOVuyKu1RWmD"
-      },
-      "artists": [
-        {
-          "name": "Jose Alatorre",
-          "url": "https://open.spotify.com/artist/2elQouERAEbISjxoAO3cPy"
-        }
-      ],
-      "duration_ms": 120479,
-      "name": "candyOperreo",
-      "url": "https://open.spotify.com/track/66IBtyHXlV1TpTOrslG113"
     },
     {
       "added_at": "2026-12-11 06:00:26",

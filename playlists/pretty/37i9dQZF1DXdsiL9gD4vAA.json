@@ -1,6 +1,6 @@
 {
   "description": "Ghazals for the rapture and passion of intense love and longing. Cover - Jagjit Singh",
-  "num_followers": 146340,
+  "num_followers": 146365,
   "original_name": "Golden Ghazals",
   "owner": {
     "name": "Spotify",
@@ -151,50 +151,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Dil Men Naa Jhaanke Koii",
-        "url": "https://open.spotify.com/album/1fIbtLqaiat2oV1DTf0JAL"
-      },
-      "artists": [
-        {
-          "name": "Ashish Kulkarni",
-          "url": "https://open.spotify.com/artist/7BMPTaeySeMLpzMq60vgYE"
-        },
-        {
-          "name": "Mahendra Dhirajlal Kamdar",
-          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
-        },
-        {
-          "name": "Ankit Gautam",
-          "url": "https://open.spotify.com/artist/2RU2O5VsZLgL7ORMNQkh9u"
-        }
-      ],
-      "duration_ms": 328690,
-      "name": "Dil Men Naa Jhaanke Koii",
-      "url": "https://open.spotify.com/track/2zNYKQ58opcJxYj8ZESBqO"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Mere Dil Mein",
-        "url": "https://open.spotify.com/album/5Phm9iSOGssM4S8Qsdhoz5"
-      },
-      "artists": [
-        {
-          "name": "Mohammed Vakil",
-          "url": "https://open.spotify.com/artist/59NYT44FrD9yd857ctvjdX"
-        },
-        {
-          "name": "Javed Akhtar",
-          "url": "https://open.spotify.com/artist/3UpmjPgIFSGqnxXuiwD014"
-        }
-      ],
-      "duration_ms": 413717,
-      "name": "Mere Dil Mein",
-      "url": "https://open.spotify.com/track/7ow95iQWA4V6nxVY9w5vgR"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Metro ... In Dino (Side B)",
         "url": "https://open.spotify.com/album/0Xenz5qY7LXiUVHvEQDoWr"
       },
@@ -219,6 +175,50 @@
       "duration_ms": 223317,
       "name": "Zamaana Lage - Mood Shift",
       "url": "https://open.spotify.com/track/2KiPZtDxNXfiCuEFE2G1Co"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Mere Dil Mein",
+        "url": "https://open.spotify.com/album/5Phm9iSOGssM4S8Qsdhoz5"
+      },
+      "artists": [
+        {
+          "name": "Mohammed Vakil",
+          "url": "https://open.spotify.com/artist/59NYT44FrD9yd857ctvjdX"
+        },
+        {
+          "name": "Javed Akhtar",
+          "url": "https://open.spotify.com/artist/3UpmjPgIFSGqnxXuiwD014"
+        }
+      ],
+      "duration_ms": 413717,
+      "name": "Mere Dil Mein",
+      "url": "https://open.spotify.com/track/7ow95iQWA4V6nxVY9w5vgR"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Dil Men Naa Jhaanke Koii",
+        "url": "https://open.spotify.com/album/1fIbtLqaiat2oV1DTf0JAL"
+      },
+      "artists": [
+        {
+          "name": "Ashish Kulkarni",
+          "url": "https://open.spotify.com/artist/7BMPTaeySeMLpzMq60vgYE"
+        },
+        {
+          "name": "Mahendra Dhirajlal Kamdar",
+          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
+        },
+        {
+          "name": "Ankit Gautam",
+          "url": "https://open.spotify.com/artist/2RU2O5VsZLgL7ORMNQkh9u"
+        }
+      ],
+      "duration_ms": 328690,
+      "name": "Dil Men Naa Jhaanke Koii",
+      "url": "https://open.spotify.com/track/2zNYKQ58opcJxYj8ZESBqO"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -403,22 +403,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Yaar Khafaa (Irshad - Mehfilz with Papon) (From The Living Room)",
-        "url": "https://open.spotify.com/album/26ejQYhPYbx9sMN1O79Isr"
-      },
-      "artists": [
-        {
-          "name": "Papon",
-          "url": "https://open.spotify.com/artist/2FPwX3Gh0w4Qr1v3zSTtcT"
-        }
-      ],
-      "duration_ms": 266110,
-      "name": "Yaar Khafaa (Irshad - Mehfilz with Papon) - From The Living Room",
-      "url": "https://open.spotify.com/track/2EZCj4uuLzdhSYmQ9BaBa9"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Ghar",
         "url": "https://open.spotify.com/album/3oh78sSYIUUeRvMMZAbgPe"
       },
@@ -431,6 +415,22 @@
       "duration_ms": 182161,
       "name": "Ghar",
       "url": "https://open.spotify.com/track/14ED7vlhejBpPwvIwPIIaD"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Yaar Khafaa (Irshad - Mehfilz with Papon) (From The Living Room)",
+        "url": "https://open.spotify.com/album/26ejQYhPYbx9sMN1O79Isr"
+      },
+      "artists": [
+        {
+          "name": "Papon",
+          "url": "https://open.spotify.com/artist/2FPwX3Gh0w4Qr1v3zSTtcT"
+        }
+      ],
+      "duration_ms": 266110,
+      "name": "Yaar Khafaa (Irshad - Mehfilz with Papon) - From The Living Room",
+      "url": "https://open.spotify.com/track/2EZCj4uuLzdhSYmQ9BaBa9"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -487,26 +487,18 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Koi Yaad Koi Baat",
-        "url": "https://open.spotify.com/album/5mCkN9GNZCQ6X1iSpfDJO8"
+        "name": "Geet aur ghazlon ka haseen sangam",
+        "url": "https://open.spotify.com/album/47nQ54mrT5meW6q0U3aaXU"
       },
       "artists": [
         {
-          "name": "Jazim Sharma",
-          "url": "https://open.spotify.com/artist/5tUNLzDOTfdJ3WNBhNAJMB"
-        },
-        {
-          "name": "Ajay Singha",
-          "url": "https://open.spotify.com/artist/6tDbydAljjt6gbWl7F9yFc"
-        },
-        {
-          "name": "Shellee",
-          "url": "https://open.spotify.com/artist/5DJ2ZMr3PC7eTtYAZLOP4n"
+          "name": "Sajjaad Ali",
+          "url": "https://open.spotify.com/artist/1OsGekNlTNkIHIEastVC0e"
         }
       ],
-      "duration_ms": 284999,
-      "name": "Koi Yaad Koi Baat",
-      "url": "https://open.spotify.com/track/3M2rwp7OkZU9nhbnmhMy3V"
+      "duration_ms": 343118,
+      "name": "Har zulm tera yaad hai",
+      "url": "https://open.spotify.com/track/3lz869qyZcRBATTT6r4omU"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -527,18 +519,26 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Geet aur ghazlon ka haseen sangam",
-        "url": "https://open.spotify.com/album/47nQ54mrT5meW6q0U3aaXU"
+        "name": "Koi Yaad Koi Baat",
+        "url": "https://open.spotify.com/album/5mCkN9GNZCQ6X1iSpfDJO8"
       },
       "artists": [
         {
-          "name": "Sajjaad Ali",
-          "url": "https://open.spotify.com/artist/1OsGekNlTNkIHIEastVC0e"
+          "name": "Jazim Sharma",
+          "url": "https://open.spotify.com/artist/5tUNLzDOTfdJ3WNBhNAJMB"
+        },
+        {
+          "name": "Ajay Singha",
+          "url": "https://open.spotify.com/artist/6tDbydAljjt6gbWl7F9yFc"
+        },
+        {
+          "name": "Shellee",
+          "url": "https://open.spotify.com/artist/5DJ2ZMr3PC7eTtYAZLOP4n"
         }
       ],
-      "duration_ms": 343118,
-      "name": "Har zulm tera yaad hai",
-      "url": "https://open.spotify.com/track/3lz869qyZcRBATTT6r4omU"
+      "duration_ms": 284999,
+      "name": "Koi Yaad Koi Baat",
+      "url": "https://open.spotify.com/track/3M2rwp7OkZU9nhbnmhMy3V"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -867,46 +867,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Unke Dil Ke",
-        "url": "https://open.spotify.com/album/7jjhPx2wtozD8rDtB0fwtT"
-      },
-      "artists": [
-        {
-          "name": "Arhaan Hussain",
-          "url": "https://open.spotify.com/artist/4pxfXcQuZLeqfukbO0oUXa"
-        },
-        {
-          "name": "Mahendra Dhirajlal Kamdar",
-          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
-        },
-        {
-          "name": "Shahab Hussain",
-          "url": "https://open.spotify.com/artist/4bBGi3ViY36psd55ThPkDv"
-        }
-      ],
-      "duration_ms": 320962,
-      "name": "Unke Dil Ke",
-      "url": "https://open.spotify.com/track/4wCx07hTmFlWMFkbf4U8Y3"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Marasim",
-        "url": "https://open.spotify.com/album/1LDrTnu0ogosWf5UyVpnlz"
-      },
-      "artists": [
-        {
-          "name": "Gulzar",
-          "url": "https://open.spotify.com/artist/0yRC5n90spXG0d3aiDQ0vB"
-        }
-      ],
-      "duration_ms": 46293,
-      "name": "Gulzar Speaks - Tarkieb",
-      "url": "https://open.spotify.com/track/5OsYSM0LuBtYxJk2DqpZPn"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Labon Se Baat - The Ghazal",
         "url": "https://open.spotify.com/album/2qVpRzoWbjZKp7yWo9ASms"
       },
@@ -931,38 +891,42 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Aah Ko Chahiye",
-        "url": "https://open.spotify.com/album/3dhmWJWqkjSSkYXjwvgLGy"
+        "name": "Marasim",
+        "url": "https://open.spotify.com/album/1LDrTnu0ogosWf5UyVpnlz"
       },
       "artists": [
         {
-          "name": "Asad Khan",
-          "url": "https://open.spotify.com/artist/39AzrdG8LxPfPzS6DtFD8Q"
-        },
-        {
-          "name": "Shujaat Khan",
-          "url": "https://open.spotify.com/artist/4SY41gazmsCCMk9OYB9ep0"
+          "name": "Gulzar",
+          "url": "https://open.spotify.com/artist/0yRC5n90spXG0d3aiDQ0vB"
         }
       ],
-      "duration_ms": 364090,
-      "name": "Aah Ko Chahiye",
-      "url": "https://open.spotify.com/track/4GWVdmrprAtM8bXSIkgY8C"
+      "duration_ms": 46293,
+      "name": "Gulzar Speaks - Tarkieb",
+      "url": "https://open.spotify.com/track/5OsYSM0LuBtYxJk2DqpZPn"
     },
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Stolen Moments",
-        "url": "https://open.spotify.com/album/1rH4PEQvD7A4PcXcuc05K9"
+        "name": "Unke Dil Ke",
+        "url": "https://open.spotify.com/album/7jjhPx2wtozD8rDtB0fwtT"
       },
       "artists": [
         {
-          "name": "Pankaj Udhas",
-          "url": "https://open.spotify.com/artist/4Qpbhxe0sO2zhvUVfODdZw"
+          "name": "Arhaan Hussain",
+          "url": "https://open.spotify.com/artist/4pxfXcQuZLeqfukbO0oUXa"
+        },
+        {
+          "name": "Mahendra Dhirajlal Kamdar",
+          "url": "https://open.spotify.com/artist/008i2UfJvuTt22XDlELKwK"
+        },
+        {
+          "name": "Shahab Hussain",
+          "url": "https://open.spotify.com/artist/4bBGi3ViY36psd55ThPkDv"
         }
       ],
-      "duration_ms": 334173,
-      "name": "Naam",
-      "url": "https://open.spotify.com/track/1aL1wNSXuYg8iVphuMQDaW"
+      "duration_ms": 320962,
+      "name": "Unke Dil Ke",
+      "url": "https://open.spotify.com/track/4wCx07hTmFlWMFkbf4U8Y3"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -987,6 +951,42 @@
       "duration_ms": 534825,
       "name": "Rang Rasiya - Film Version",
       "url": "https://open.spotify.com/track/3JwTaFbO6HlMFyD0UvEtOM"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Stolen Moments",
+        "url": "https://open.spotify.com/album/1rH4PEQvD7A4PcXcuc05K9"
+      },
+      "artists": [
+        {
+          "name": "Pankaj Udhas",
+          "url": "https://open.spotify.com/artist/4Qpbhxe0sO2zhvUVfODdZw"
+        }
+      ],
+      "duration_ms": 334173,
+      "name": "Naam",
+      "url": "https://open.spotify.com/track/1aL1wNSXuYg8iVphuMQDaW"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Aah Ko Chahiye",
+        "url": "https://open.spotify.com/album/3dhmWJWqkjSSkYXjwvgLGy"
+      },
+      "artists": [
+        {
+          "name": "Asad Khan",
+          "url": "https://open.spotify.com/artist/39AzrdG8LxPfPzS6DtFD8Q"
+        },
+        {
+          "name": "Shujaat Khan",
+          "url": "https://open.spotify.com/artist/4SY41gazmsCCMk9OYB9ep0"
+        }
+      ],
+      "duration_ms": 364090,
+      "name": "Aah Ko Chahiye",
+      "url": "https://open.spotify.com/track/4GWVdmrprAtM8bXSIkgY8C"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1023,22 +1023,22 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Ranjish Hi Sahi",
-        "url": "https://open.spotify.com/album/7uwf4PieYvZPO7ng4KbPk1"
+        "name": "The Great Ghazals",
+        "url": "https://open.spotify.com/album/09OSMi2qL8eeEwvD6czHdN"
       },
       "artists": [
         {
-          "name": "Talat Aziz",
-          "url": "https://open.spotify.com/artist/6a0qIxqTaL1BgqUfby0JLc"
+          "name": "Ahmed Hussain",
+          "url": "https://open.spotify.com/artist/2bQv65MFDaU3dRb26fgNr1"
         },
         {
-          "name": "Sanjeevani Bhelande",
-          "url": "https://open.spotify.com/artist/58MHqzMYj4y4hs53HGz7zF"
+          "name": "Mohammed Hussain",
+          "url": "https://open.spotify.com/artist/2PTznhNEX9D1uSb8ESYrB0"
         }
       ],
-      "duration_ms": 396000,
-      "name": "Ranjish Hi Sahi",
-      "url": "https://open.spotify.com/track/4n9A2E7RxxhRGq5GgHBSKy"
+      "duration_ms": 450373,
+      "name": "Nazar Mujhse",
+      "url": "https://open.spotify.com/track/2qAHkVmvyhcxgJqKXxnLIz"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1059,22 +1059,22 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "The Great Ghazals",
-        "url": "https://open.spotify.com/album/09OSMi2qL8eeEwvD6czHdN"
+        "name": "Ranjish Hi Sahi",
+        "url": "https://open.spotify.com/album/7uwf4PieYvZPO7ng4KbPk1"
       },
       "artists": [
         {
-          "name": "Ahmed Hussain",
-          "url": "https://open.spotify.com/artist/2bQv65MFDaU3dRb26fgNr1"
+          "name": "Talat Aziz",
+          "url": "https://open.spotify.com/artist/6a0qIxqTaL1BgqUfby0JLc"
         },
         {
-          "name": "Mohammed Hussain",
-          "url": "https://open.spotify.com/artist/2PTznhNEX9D1uSb8ESYrB0"
+          "name": "Sanjeevani Bhelande",
+          "url": "https://open.spotify.com/artist/58MHqzMYj4y4hs53HGz7zF"
         }
       ],
-      "duration_ms": 450373,
-      "name": "Nazar Mujhse",
-      "url": "https://open.spotify.com/track/2qAHkVmvyhcxgJqKXxnLIz"
+      "duration_ms": 396000,
+      "name": "Ranjish Hi Sahi",
+      "url": "https://open.spotify.com/track/4n9A2E7RxxhRGq5GgHBSKy"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1287,6 +1287,22 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
+        "name": "Ghazals",
+        "url": "https://open.spotify.com/album/7uqpHCXyHSUqiWEtWQ4t5x"
+      },
+      "artists": [
+        {
+          "name": "Hariharan",
+          "url": "https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu"
+        }
+      ],
+      "duration_ms": 370426,
+      "name": "Main Khayal Hoo",
+      "url": "https://open.spotify.com/track/24Vy5CToYsC5yvxhk6vNnx"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
         "name": "Ghazal Ho Gayi",
         "url": "https://open.spotify.com/album/6XAgeFUrZViCXtVKfw4o2i"
       },
@@ -1307,22 +1323,6 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Ghazals",
-        "url": "https://open.spotify.com/album/7uqpHCXyHSUqiWEtWQ4t5x"
-      },
-      "artists": [
-        {
-          "name": "Hariharan",
-          "url": "https://open.spotify.com/artist/2NoJ7NuNs9nyj8Thoh1kbu"
-        }
-      ],
-      "duration_ms": 370426,
-      "name": "Main Khayal Hoo",
-      "url": "https://open.spotify.com/track/24Vy5CToYsC5yvxhk6vNnx"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
         "name": "Dil Pareshan Karta Hai",
         "url": "https://open.spotify.com/album/0QShTKNJ3BzzNkny1w2qu3"
       },
@@ -1335,6 +1335,22 @@
       "duration_ms": 276136,
       "name": "Ikhtiyar",
       "url": "https://open.spotify.com/track/5HxrUkU47ymZMMQBHVNZr4"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Hamara Dil",
+        "url": "https://open.spotify.com/album/7lDXRXTGVhKXHbQUmPsx6q"
+      },
+      "artists": [
+        {
+          "name": "Talat Aziz",
+          "url": "https://open.spotify.com/artist/6a0qIxqTaL1BgqUfby0JLc"
+        }
+      ],
+      "duration_ms": 315000,
+      "name": "Hamara Dil",
+      "url": "https://open.spotify.com/track/4MYjT0f53X3XW3Qcwj2085"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1359,18 +1375,34 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Hamara Dil",
-        "url": "https://open.spotify.com/album/7lDXRXTGVhKXHbQUmPsx6q"
+        "name": "Bahut Sonchta Hoon",
+        "url": "https://open.spotify.com/album/5TtYcncsWLhIhgAkHbpztz"
       },
       "artists": [
         {
-          "name": "Talat Aziz",
-          "url": "https://open.spotify.com/artist/6a0qIxqTaL1BgqUfby0JLc"
+          "name": "Roop Kumar Rathod",
+          "url": "https://open.spotify.com/artist/03SZmfKAgYRQKUwy0EoJUa"
         }
       ],
-      "duration_ms": 315000,
-      "name": "Hamara Dil",
-      "url": "https://open.spotify.com/track/4MYjT0f53X3XW3Qcwj2085"
+      "duration_ms": 382828,
+      "name": "Bahut Sonchta Hoon",
+      "url": "https://open.spotify.com/track/5MSsS7cqt5WzwOfwoSl4GV"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Tere Naina",
+        "url": "https://open.spotify.com/album/0JwYOcs056DFfR8YzTtJGu"
+      },
+      "artists": [
+        {
+          "name": "Suraj Bhartti",
+          "url": "https://open.spotify.com/artist/6PfVdIgCgiV31RiOPgJGkG"
+        }
+      ],
+      "duration_ms": 276407,
+      "name": "Tere Naina",
+      "url": "https://open.spotify.com/track/79W60eqjZUix0MLbNKHXFw"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1399,18 +1431,38 @@
     {
       "added_at": "2026-11-16 04:19:03",
       "album": {
-        "name": "Bahut Sonchta Hoon",
-        "url": "https://open.spotify.com/album/5TtYcncsWLhIhgAkHbpztz"
+        "name": "Ab Ke Tajdeed",
+        "url": "https://open.spotify.com/album/5Uquc5yiGw4Tgp1bRcilG3"
       },
       "artists": [
         {
-          "name": "Roop Kumar Rathod",
-          "url": "https://open.spotify.com/artist/03SZmfKAgYRQKUwy0EoJUa"
+          "name": "Akshay Dabhadkar",
+          "url": "https://open.spotify.com/artist/2Upf6WojA7HrgTi2PACRaN"
+        },
+        {
+          "name": "Divyam Sodhi",
+          "url": "https://open.spotify.com/artist/2oMbrqAZWD6lTVRPppXlr5"
         }
       ],
-      "duration_ms": 382828,
-      "name": "Bahut Sonchta Hoon",
-      "url": "https://open.spotify.com/track/5MSsS7cqt5WzwOfwoSl4GV"
+      "duration_ms": 288157,
+      "name": "Ab Ke Tajdeed",
+      "url": "https://open.spotify.com/track/0PCZxQpYkk493Apz9oBOXG"
+    },
+    {
+      "added_at": "2026-11-16 04:19:03",
+      "album": {
+        "name": "Dil Ke Behlane Ki",
+        "url": "https://open.spotify.com/album/48AZkKOndaRtYysnmyWqnl"
+      },
+      "artists": [
+        {
+          "name": "Gayatri Asokan",
+          "url": "https://open.spotify.com/artist/02MAGKfMlJmL5qqXaAS2JK"
+        }
+      ],
+      "duration_ms": 224874,
+      "name": "Dil Ke Behlane Ki",
+      "url": "https://open.spotify.com/track/0j8bQyja91hw3OM4GaTx37"
     },
     {
       "added_at": "2026-11-16 04:19:03",
@@ -1435,58 +1487,6 @@
       "duration_ms": 298676,
       "name": "Mil Ke Bhi Na Mili Khushi",
       "url": "https://open.spotify.com/track/6wRThmYPMYMtmuCyncsRUJ"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Dil Ke Behlane Ki",
-        "url": "https://open.spotify.com/album/48AZkKOndaRtYysnmyWqnl"
-      },
-      "artists": [
-        {
-          "name": "Gayatri Asokan",
-          "url": "https://open.spotify.com/artist/02MAGKfMlJmL5qqXaAS2JK"
-        }
-      ],
-      "duration_ms": 224874,
-      "name": "Dil Ke Behlane Ki",
-      "url": "https://open.spotify.com/track/0j8bQyja91hw3OM4GaTx37"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Tere Naina",
-        "url": "https://open.spotify.com/album/0JwYOcs056DFfR8YzTtJGu"
-      },
-      "artists": [
-        {
-          "name": "Suraj Bhartti",
-          "url": "https://open.spotify.com/artist/6PfVdIgCgiV31RiOPgJGkG"
-        }
-      ],
-      "duration_ms": 276407,
-      "name": "Tere Naina",
-      "url": "https://open.spotify.com/track/79W60eqjZUix0MLbNKHXFw"
-    },
-    {
-      "added_at": "2026-11-16 04:19:03",
-      "album": {
-        "name": "Ab Ke Tajdeed",
-        "url": "https://open.spotify.com/album/5Uquc5yiGw4Tgp1bRcilG3"
-      },
-      "artists": [
-        {
-          "name": "Akshay Dabhadkar",
-          "url": "https://open.spotify.com/artist/2Upf6WojA7HrgTi2PACRaN"
-        },
-        {
-          "name": "Divyam Sodhi",
-          "url": "https://open.spotify.com/artist/2oMbrqAZWD6lTVRPppXlr5"
-        }
-      ],
-      "duration_ms": 288157,
-      "name": "Ab Ke Tajdeed",
-      "url": "https://open.spotify.com/track/0PCZxQpYkk493Apz9oBOXG"
     }
   ],
   "unique_name": "Golden Ghazals",

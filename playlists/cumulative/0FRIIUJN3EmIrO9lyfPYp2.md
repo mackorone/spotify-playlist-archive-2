@@ -4,7 +4,7 @@
 
 > updated with new <a href="https://youtube.com/c/dreamscapeyt">youtube uploads</a>...
 
-1,130 songs - 1 day 15 hr 16 min
+1,134 songs - 1 day 15 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -635,6 +635,7 @@
 | [Lust](https://open.spotify.com/track/32vryepirFgwibxh1BBoqW) | [Nox Quarta](https://open.spotify.com/artist/34zMVLLW7mJclM2z8u8Lm6) | [Seven](https://open.spotify.com/album/7lUSJsq96jbu48eEATSiHB) | 2:28 | 2025-04-25 |  |
 | [Lust](https://open.spotify.com/track/3LLvr2pXVzldxJfMyEllRg) | [Nox Quarta](https://open.spotify.com/artist/34zMVLLW7mJclM2z8u8Lm6) | [Lust](https://open.spotify.com/album/3jS4z4qzWOPhXGd9Hi6KX6) | 2:28 | 2025-04-11 |  |
 | [lvl37](https://open.spotify.com/track/3Ir4D1PkIJnpvCoQy1jTfG) | [dierollie](https://open.spotify.com/artist/03bk7A5a2rXuTbYyLdqyhb), [KouchiSeu](https://open.spotify.com/artist/71IV8tOE33girHpPJcUB8I) | [lvl37](https://open.spotify.com/album/75cEFk4puNpMkrnEnoBTu6) | 1:58 | 2025-10-31 | 2026-01-03 |
+| [malaise](https://open.spotify.com/track/1lj1mja1gMy1yPakYhXK09) | [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [malaise](https://open.spotify.com/album/5RydPqCSOnI8euxvah0ugt) | 1:49 | 2026-12-13 |  |
 | [mass effect](https://open.spotify.com/track/3AhBth1ToitdIjMAX1gBe9) | [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [mass effect](https://open.spotify.com/album/2weB5OoYa4AO3ehixx8prv) | 1:51 | 2026-10-25 |  |
 | [masu yō ni](https://open.spotify.com/track/3uLgicuq5q2aeORzrNtR3u) | [Bluegaze](https://open.spotify.com/artist/01pwFek4TL5JjzczP9lriM), [Felix1no](https://open.spotify.com/artist/23YDMFsq3rH7ManKxqk4fa) | [masu yō ni](https://open.spotify.com/album/2YKvZEDMnd0i4GOXzGuLlh) | 1:31 | 2025-12-19 | 2026-01-03 |
 | [Maybe There's A Tomorrow For You](https://open.spotify.com/track/6Y4kf9K9gp2yQ95gDnVGfZ) | [Imxone](https://open.spotify.com/artist/5dQkXg88bY6gNMyNo3gtDP) | [Maybe There's A Tomorrow For You](https://open.spotify.com/album/4N8fejJtYeZcSH5VcH46nA) | 2:24 | 2025-06-13 |  |
@@ -1058,6 +1059,7 @@
 | [we are all connected](https://open.spotify.com/track/5Gyl64c94oVz90z5ka4eDZ) | [Eleftherios](https://open.spotify.com/artist/6z7DDiVB1Cca0P1VcsvxM9), [GLO](https://open.spotify.com/artist/7Drw6lC1DS5vthQvomrt4r) | [we are all connected](https://open.spotify.com/album/6WRzcO1Ble0WLFY2eYaXdB) | 1:49 | 2025-04-18 |  |
 | [we are one](https://open.spotify.com/track/2uRTGdTEBQ1bfEsfRYccWK) | [C.O.V.E.R](https://open.spotify.com/artist/2ge6Q1azdet8a6X0hpefOn) | [we are one](https://open.spotify.com/album/3iPqEuRufWMzpYoC1ZIUs8) | 1:37 | 2025-04-11 |  |
 | [we fell apart](https://open.spotify.com/track/5Nxqjsw3ANDFprOakzVL6x) | [les](https://open.spotify.com/artist/6V8L1msbb4Hl8psDzB58bi), [hiræth](https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf) | [we fell apart](https://open.spotify.com/album/0UqSAQOR6XsaKGspKpudr2) | 1:43 | 2025-07-25 |  |
+| [we first met in june](https://open.spotify.com/track/3seZOfAEXYVEohiFNxhbev) | [thell](https://open.spotify.com/artist/18uDXgDVkVM8z9nHhRaeWQ) | [we first met in june](https://open.spotify.com/album/20cTaBbgn0nJVqSVysoKet) | 1:18 | 2026-12-13 |  |
 | [we used to be happy](https://open.spotify.com/track/0LFRHD3U5bfgsE7oGDhHud) | [Shomamick.](https://open.spotify.com/artist/5cBBiwYlrrXcMDHPAMKIep) | [we used to be happy](https://open.spotify.com/album/4wZIJ6AdJm9gg68qkQYz3n) | 1:51 | 2025-12-05 | 2026-01-03 |
 | [We were here](https://open.spotify.com/track/1ja0EoBnAc886CEa80GNjU) | [FutureVille](https://open.spotify.com/artist/5YYDG8J9TC7S9FHyy9qgSE) | [We were here](https://open.spotify.com/album/1HpO26S52fqcshg2uGqeup) | 1:29 | 2025-02-21 |  |
 | [we will never be the same](https://open.spotify.com/track/0IFUA6VaazchhnKH6o0Kkl) | [Antent](https://open.spotify.com/artist/6ovctVkv7d2fBdilDRYfDW) | [Healing](https://open.spotify.com/album/6lBHEqeOJiUWaI1b86m20h) | 2:17 | 2025-02-21 |  |
@@ -1078,6 +1080,8 @@
 | [where the wind blew me](https://open.spotify.com/track/3GUBh1vbGQevR2R2z2IkfT) | [METAHESH](https://open.spotify.com/artist/0GOeXrdg9HYdG0etf07eyP) | [where the wind blew me](https://open.spotify.com/album/6UoJawptKe2uJs2j7XakBv) | 2:56 | 2025-01-31 |  |
 | [where they won't find me](https://open.spotify.com/track/6wuQKAWkblj0wtQOgpECCl) | [feelhere.](https://open.spotify.com/artist/1S4QkO7peEUd3Bqp54CLXI) | [where they won't find me](https://open.spotify.com/album/1GpIKOuRy2AyXXpCYzG40C) | 2:05 | 2025-03-08 |  |
 | [where time ends](https://open.spotify.com/track/3gL93RbfWWC5ZGrO6OD7ij) | [METAHESH](https://open.spotify.com/artist/0GOeXrdg9HYdG0etf07eyP) | [where time ends](https://open.spotify.com/album/4jHsCuAtbBbzlWW6fGcCwA) | 2:08 | 2026-04-18 |  |
+| [where we began](https://open.spotify.com/track/4sRauNoBL3o50tYfb3fUK3) | [still surface](https://open.spotify.com/artist/2uRI6ZNZLsmNnc7qRoyOcs), [énouement](https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU) | [where we began](https://open.spotify.com/album/3DrjFrKhvwM3oDrV3YreRs) | 1:13 | 2026-12-13 |  |
+| [where we used to be](https://open.spotify.com/track/5urQoosJdHHVY7H9cH1eE9) | [mzzz](https://open.spotify.com/artist/6MP8apwI0LmBEG5tmh8hyI) | [where we used to be](https://open.spotify.com/album/59OyK7T2AVP5jWdmsrXYvE) | 1:29 | 2026-12-13 |  |
 | [while the time sleeps](https://open.spotify.com/track/1UbXFwDeoPSbxgQ0Y9Qjsm) | [Øneheart](https://open.spotify.com/artist/0dgJbQ0bKPyUXco8hEXN7X), [Au5](https://open.spotify.com/artist/40WIa01eubnEVkxUHeDZyF), [Dean Korso](https://open.spotify.com/artist/0X7zZBoY6ObInbi8IUVfpx), [leadwave](https://open.spotify.com/artist/4v6Vm2UFM3PS4iHY9TZfcb) | [while the time sleeps](https://open.spotify.com/album/05z13L3WnYlpK4YmSLSJoD) | 2:15 | 2025-06-27 |  |
 | [while the time sleeps](https://open.spotify.com/track/4vD2GbCmrmYiuSfnPSwfKq) | [Øneheart](https://open.spotify.com/artist/0dgJbQ0bKPyUXco8hEXN7X), [Au5](https://open.spotify.com/artist/40WIa01eubnEVkxUHeDZyF), [Dean Korso](https://open.spotify.com/artist/0X7zZBoY6ObInbi8IUVfpx), [leadwave](https://open.spotify.com/artist/4v6Vm2UFM3PS4iHY9TZfcb) | [Samsara Passengers](https://open.spotify.com/album/1ZO0FfO35vAA2Z6Qnp2xEC) | 2:15 | 2025-08-22 |  |
 | [white space](https://open.spotify.com/track/2ubkX5KoYbtV2vVLqpsIYv) | [furosha](https://open.spotify.com/artist/2zOnDIoiXCQvxNUEkhLM8l) | [white space](https://open.spotify.com/album/0uPt5Xc7JBUFs7x2hU57d4) | 1:56 | 2026-01-10 |  |

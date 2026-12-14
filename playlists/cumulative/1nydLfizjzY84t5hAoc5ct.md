@@ -4,7 +4,7 @@
 
 > OffAxisTours.com \| Indie \| Folk \| Electro \| Rock \| Pop \| Metal \| Punk etc  NO autotune, AI or instrumental
 
-505 songs - 1 day 6 hr 24 min
+507 songs - 1 day 6 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | [Alone](https://open.spotify.com/track/3Z4v94f97kZae71m3BP61t) | [Adaon](https://open.spotify.com/artist/6XlOoosLaDRzdbVuZQrodR) | [Alone](https://open.spotify.com/album/0VPhlG383qYQbHWHcDSfnL) | 3:08 | 2026-07-11 | 2026-07-22 |
 | [Amo/Odio](https://open.spotify.com/track/2yaoiV3lzPfH2ki3FxJ1oL) | [SantiNM](https://open.spotify.com/artist/3SqheJXgJfzAnJpuAKWg3x) | [Amo/Odio](https://open.spotify.com/album/6E8Y7JzH981ArsCNCA0jVw) | 1:54 | 2026-09-03 | 2026-09-28 |
 | [Amor Torpe](https://open.spotify.com/track/39aIaL2Sp0Yje9fGShsz3Q) | [BICIDISCO](https://open.spotify.com/artist/361wSj0zTz3S0ifLSoG02T) | [ABCD](https://open.spotify.com/album/27LnOjF1HvFZdbqq6t6rQt) | 3:46 | 2026-11-16 | 2026-11-28 |
+| [An Turas Dhachaigh](https://open.spotify.com/track/0NpR7mcf2SNRR9bRc0EtkY) | [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [An Turas Dhachaigh](https://open.spotify.com/album/76FnZXybvCGIGL9YQwl19e) | 2:53 | 2026-12-14 |  |
 | [Angola](https://open.spotify.com/track/1bpVEpnOaAYkPvByKCmBXf) | [Myshkin's Ruby Warblers](https://open.spotify.com/artist/2tY7jyyLc3NFIEUcXK0lMF) | [Choice Blooms](https://open.spotify.com/album/6plVIfUeOqZvVUjWSgova4) | 3:58 | 2026-02-08 | 2026-02-27 |
 | [Another Heart](https://open.spotify.com/track/3lTMw8kgqLJlrTU9J15uo0) | [Xellay](https://open.spotify.com/artist/2BchMZ58NcNDLLerRnF0NR) | [Another Heart](https://open.spotify.com/album/7JAmfLYzp5t1pg4fFyNzXb) | 3:44 | 2026-08-19 | 2026-08-22 |
 | [Another Light](https://open.spotify.com/track/2LAXXwNlE9xBvIvwIb7UCW) | [Danny Mortimer](https://open.spotify.com/artist/6l9w9nqxBSB2ZXyLcpbWkJ) | [Songs From The Cutting Room Floor](https://open.spotify.com/album/2x4aoQQsWLengzDjCOMifL) | 3:35 | 2026-11-27 |  |
@@ -311,6 +312,7 @@
 | [microdose](https://open.spotify.com/track/5UndADUMr4UPXA6DVRyPH6) | [total tommy](https://open.spotify.com/artist/2dbSR7CwWSGsMkuKVITKRc) | [bruises](https://open.spotify.com/album/658rIzeuG24mvXMKLiKDXB) | 2:59 | 2026-11-16 | 2026-11-28 |
 | [Mind of an Artist](https://open.spotify.com/track/18S1m21QhzfGbkYSjsk4SP) | [KATERINA.](https://open.spotify.com/artist/43Yvnw65fjs8L8FIhV2T1c) | [Songs I Wrote When I Was 18](https://open.spotify.com/album/4u2iUgmXkwEnJ0ELTdAMWn) | 2:51 | 2026-07-04 | 2026-08-07 |
 | [Miniature Self](https://open.spotify.com/track/5LHfXS9EJuG8phOzcVLon6) | [Aurora Engine](https://open.spotify.com/artist/42vP5ba92WbuzT9XOdXOzy) | [Secret Knock](https://open.spotify.com/album/73gFTINjF8MFwLtp1LN9de) | 3:48 | 2026-02-01 | 2026-02-09 |
+| [Moon & Stars](https://open.spotify.com/track/6eCoREWLXNaBWoRQaDrhrf) | [Josie Duncan](https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv) | [Moon & Stars](https://open.spotify.com/album/5N8FgegPgYsQjbGEbtO0Lq) | 3:48 | 2026-12-14 |  |
 | [Morgenstunden](https://open.spotify.com/track/1BLJeUBDUcBRke4GoUBHmC) | [Pro\|Contra](https://open.spotify.com/artist/3lpOrZS6jyCQVFQD01Usf0) | [Morgenstunden](https://open.spotify.com/album/64Yf9GQOvTOg29UazBTOJV) | 3:14 | 2026-07-11 | 2026-07-22 |
 | [Mountainside](https://open.spotify.com/track/67pdwschvXYd3FnxYtvc5s) | [Shepherd Bridge](https://open.spotify.com/artist/7IWPSLFSNkPvI3upDX39f1) | [Lucy and the Voyager](https://open.spotify.com/album/7jHjn4K2XURXATynQZkrEv) | 3:43 | 2026-06-09 | 2026-06-20 |
 | [Moving to Texas](https://open.spotify.com/track/78o1O6LcHo2wfJRWuzCvXZ) | [Tanya Winch](https://open.spotify.com/artist/0aWKzDAfDE0e9YAJ75fW51) | [Moving to Texas](https://open.spotify.com/album/0UsrULV6sHykPhDQ0CeCNN) | 3:50 | 2026-09-03 | 2026-09-28 |

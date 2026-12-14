@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4pHb5aF7Ipw.md) - [plain]
 
 > Fresh Punjabi Hip\-Hop Tracks by Navaan Sandhu, Sardar Khehra, Iqbal and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 54,018 likes - 75 songs - 3 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 54,031 likes - 75 songs - 3 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [STT](https://open.spotify.com/track/4PI0smI6y2cRiJMcVjgEIb) | [Navaan Sandhu](https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1), [Bajwa](https://open.spotify.com/artist/235cIEn6QoaIkUtO2lLQzA) | [STT](https://open.spotify.com/album/0ri8untkRB6YLPJJ5iUPYz) | 4:06 |
+| 1 | [STT](https://open.spotify.com/track/4PI0smI6y2cRiJMcVjgEIb) | [Navaan Sandhu](https://open.spotify.com/artist/6PdJJhJWHFRtoERTQ8JGq1), [Bajwa](https://open.spotify.com/artist/235cIEn6QoaIkUtO2lLQzA), [RXTRO](https://open.spotify.com/artist/7lGDbXQAFrqSli1Xg28orT) | [STT](https://open.spotify.com/album/0ri8untkRB6YLPJJ5iUPYz) | 4:06 |
 | 2 | [END KARTI](https://open.spotify.com/track/6nnMq0D0nNGQJgODrbdB3R) | [Sardar Khehra](https://open.spotify.com/artist/3YhEUyspZuU7pfEzmpFCsP), [Rass](https://open.spotify.com/artist/3rDMzoRvRb5XfbZTk2gHCK) | [END KARTI](https://open.spotify.com/album/08QIT9VClNX54XqAabmz2L) | 3:16 |
 | 3 | [Kala Sona](https://open.spotify.com/track/1Cj14sEwPfQmfVoJqxrgKL) | [Iqbal](https://open.spotify.com/artist/6RWbIF7ghLlX3R3J32QRTp), [Jovinbainz](https://open.spotify.com/artist/5pDsg7wlmFI8ubgEh6rmt4), [Indomi](https://open.spotify.com/artist/3ScjHmEn4buo8NtGy8J1O5) | [Kala Sona](https://open.spotify.com/album/68GEr32IAEblnjh82ZKny2) | 3:04 |
 | 4 | [My Way](https://open.spotify.com/track/6XSws7MJbmiDztURrEyRDK) | [Niikzzy](https://open.spotify.com/artist/5RSozru16KJEZwv2XPmEB8), [Darvesh](https://open.spotify.com/artist/58sBVrUOPLyluvnNTwPlUP) | [The Good Kind](https://open.spotify.com/album/3UPQH5j1chOvUsVpzekv3N) | 1:33 |

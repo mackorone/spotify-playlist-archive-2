@@ -1,6 +1,6 @@
 {
   "description": "El sonido siniestro de los noventa. Foto: Smashing Pumpkins",
-  "num_followers": 174547,
+  "num_followers": 174588,
   "original_name": "Oscuros 90",
   "owner": {
     "name": "Spotify",
@@ -619,22 +619,6 @@
     {
       "added_at": "2024-07-12 23:56:42",
       "album": {
-        "name": "Lost Highway",
-        "url": "https://open.spotify.com/album/77PY9VYriArqduEpkD2Ues"
-      },
-      "artists": [
-        {
-          "name": "Nine Inch Nails",
-          "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO"
-        }
-      ],
-      "duration_ms": 315440,
-      "name": "The Perfect Drug",
-      "url": "https://open.spotify.com/track/14tKBoKXxGakkoEmYuFfor"
-    },
-    {
-      "added_at": "2024-07-12 23:56:42",
-      "album": {
         "name": "The Best Of 1990-2000",
         "url": "https://open.spotify.com/album/5I099NUhbRrXaxnxQagElv"
       },
@@ -647,6 +631,22 @@
       "duration_ms": 284600,
       "name": "Hold Me, Thrill Me, Kiss Me, Kill Me - From 'Batman Forever'",
       "url": "https://open.spotify.com/track/5TsHqbDKaSs4ECZX0045YS"
+    },
+    {
+      "added_at": "2024-07-12 23:56:42",
+      "album": {
+        "name": "Lost Highway",
+        "url": "https://open.spotify.com/album/77PY9VYriArqduEpkD2Ues"
+      },
+      "artists": [
+        {
+          "name": "Nine Inch Nails",
+          "url": "https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO"
+        }
+      ],
+      "duration_ms": 315440,
+      "name": "The Perfect Drug",
+      "url": "https://open.spotify.com/track/14tKBoKXxGakkoEmYuFfor"
     },
     {
       "added_at": "2024-07-12 23:56:42",
@@ -943,22 +943,6 @@
     {
       "added_at": "2024-07-12 23:56:42",
       "album": {
-        "name": "Demanufacture (Special Edition)",
-        "url": "https://open.spotify.com/album/6GPHWrMQG5Ns8O3aQKMro2"
-      },
-      "artists": [
-        {
-          "name": "Fear Factory",
-          "url": "https://open.spotify.com/artist/74Hj7BmnUXyx2udrIEIKwX"
-        }
-      ],
-      "duration_ms": 252853,
-      "name": "Demanufacture",
-      "url": "https://open.spotify.com/track/2f7IhxfM0yLSqGOPyzlYvi"
-    },
-    {
-      "added_at": "2024-07-12 23:56:42",
-      "album": {
         "name": "Symbols",
         "url": "https://open.spotify.com/album/6g99frcxtUThvTjTwo9LfC"
       },
@@ -975,18 +959,18 @@
     {
       "added_at": "2024-07-12 23:56:42",
       "album": {
-        "name": "Disintegration (Remastered)",
-        "url": "https://open.spotify.com/album/6DZNOsLXIU2zOQfQDwDpIS"
+        "name": "Demanufacture (Special Edition)",
+        "url": "https://open.spotify.com/album/6GPHWrMQG5Ns8O3aQKMro2"
       },
       "artists": [
         {
-          "name": "The Cure",
-          "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
+          "name": "Fear Factory",
+          "url": "https://open.spotify.com/artist/74Hj7BmnUXyx2udrIEIKwX"
         }
       ],
-      "duration_ms": 448306,
-      "name": "Pictures Of You - Remastered",
-      "url": "https://open.spotify.com/track/72gg0bqrLCCyomkfunyiuU"
+      "duration_ms": 252853,
+      "name": "Demanufacture",
+      "url": "https://open.spotify.com/track/2f7IhxfM0yLSqGOPyzlYvi"
     },
     {
       "added_at": "2024-07-12 23:56:42",
@@ -1003,6 +987,22 @@
       "duration_ms": 254839,
       "name": "Stop!",
       "url": "https://open.spotify.com/track/7F0dwqgKzlaIRrngChBRAc"
+    },
+    {
+      "added_at": "2024-07-12 23:56:42",
+      "album": {
+        "name": "Disintegration (Remastered)",
+        "url": "https://open.spotify.com/album/6DZNOsLXIU2zOQfQDwDpIS"
+      },
+      "artists": [
+        {
+          "name": "The Cure",
+          "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
+        }
+      ],
+      "duration_ms": 448306,
+      "name": "Pictures Of You - Remastered",
+      "url": "https://open.spotify.com/track/72gg0bqrLCCyomkfunyiuU"
     },
     {
       "added_at": "2024-07-12 23:56:42",
@@ -1055,6 +1055,26 @@
     {
       "added_at": "2024-07-12 23:56:42",
       "album": {
+        "name": "Songs For Drella",
+        "url": "https://open.spotify.com/album/4Nyu5zVDr4XV6QOBCqdTrk"
+      },
+      "artists": [
+        {
+          "name": "Lou Reed",
+          "url": "https://open.spotify.com/artist/42TFhl7WlMRXiNqzSrnzPL"
+        },
+        {
+          "name": "John Cale",
+          "url": "https://open.spotify.com/artist/5MWBg16f5UYiaSlyVhzlIW"
+        }
+      ],
+      "duration_ms": 225333,
+      "name": "Nobody but You",
+      "url": "https://open.spotify.com/track/1zwtvbJL8H8jG0qbbomS1P"
+    },
+    {
+      "added_at": "2024-07-12 23:56:42",
+      "album": {
         "name": "Disintegration (Remastered)",
         "url": "https://open.spotify.com/album/6DZNOsLXIU2zOQfQDwDpIS"
       },
@@ -1083,26 +1103,6 @@
       "duration_ms": 220333,
       "name": "Velouria",
       "url": "https://open.spotify.com/track/0lBO2VOhlNNx879Fjd9XY3"
-    },
-    {
-      "added_at": "2024-07-12 23:56:42",
-      "album": {
-        "name": "Songs For Drella",
-        "url": "https://open.spotify.com/album/4Nyu5zVDr4XV6QOBCqdTrk"
-      },
-      "artists": [
-        {
-          "name": "Lou Reed",
-          "url": "https://open.spotify.com/artist/42TFhl7WlMRXiNqzSrnzPL"
-        },
-        {
-          "name": "John Cale",
-          "url": "https://open.spotify.com/artist/5MWBg16f5UYiaSlyVhzlIW"
-        }
-      ],
-      "duration_ms": 225333,
-      "name": "Nobody but You",
-      "url": "https://open.spotify.com/track/1zwtvbJL8H8jG0qbbomS1P"
     },
     {
       "added_at": "2024-07-12 23:56:42",
@@ -1139,22 +1139,6 @@
     {
       "added_at": "2024-07-12 23:56:42",
       "album": {
-        "name": "Disintegration (Remastered)",
-        "url": "https://open.spotify.com/album/6DZNOsLXIU2zOQfQDwDpIS"
-      },
-      "artists": [
-        {
-          "name": "The Cure",
-          "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
-        }
-      ],
-      "duration_ms": 248186,
-      "name": "Lullaby - Remastered",
-      "url": "https://open.spotify.com/track/4N54VofLAv0gNeSL1rwoeq"
-    },
-    {
-      "added_at": "2024-07-12 23:56:42",
-      "album": {
         "name": "Infernal Love",
         "url": "https://open.spotify.com/album/31KNGmbreLRbNfmEXRnXTl"
       },
@@ -1167,6 +1151,22 @@
       "duration_ms": 299506,
       "name": "Diane",
       "url": "https://open.spotify.com/track/7xcdm6MybPgVeYgGewJzdE"
+    },
+    {
+      "added_at": "2024-07-12 23:56:42",
+      "album": {
+        "name": "Disintegration (Remastered)",
+        "url": "https://open.spotify.com/album/6DZNOsLXIU2zOQfQDwDpIS"
+      },
+      "artists": [
+        {
+          "name": "The Cure",
+          "url": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s"
+        }
+      ],
+      "duration_ms": 248186,
+      "name": "Lullaby - Remastered",
+      "url": "https://open.spotify.com/track/4N54VofLAv0gNeSL1rwoeq"
     },
     {
       "added_at": "2024-07-12 23:56:42",

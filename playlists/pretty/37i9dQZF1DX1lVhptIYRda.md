@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1lVhptIYRda.md) - [plain]
 
 > Join Spotify and St\. Jude in the fight against childhood cancer at MusicGives.org ❤️ Cover: Tucker Wetmore
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,607,131 likes - 50 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,606,684 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

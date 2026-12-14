@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 
 > La banda sonora de tu orgullo\. Foto: LUSILLON.
 
-[Spotify](https://open.spotify.com/user/spotify) - 23,019 likes - 50 songs - 2 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 23,034 likes - 50 songs - 2 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,8 +44,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXckSQXNNdGD6.md) - [plain]
 | 34 | [No sé si podré](https://open.spotify.com/track/5YShtRhkvYZd32bdrvPHwZ) | [Lucia De la Puerta](https://open.spotify.com/artist/0LELId4nuwKoBlDUkRsuFa) | [No sé si podré](https://open.spotify.com/album/7sHLvCnH9HDhnk0kCcwJxB) | 2:42 |
 | 35 | [Mocatriz](https://open.spotify.com/track/4FpRhJ7lOtetHL1zwZSYuP) | [Ojete Calor](https://open.spotify.com/artist/39OG2j99BjXdZbgj9mgF9x) | [Mocatriz](https://open.spotify.com/album/5yxi46mo07ZvsIYSHpcYHe) | 3:57 |
 | 36 | [Mejor mañana](https://open.spotify.com/track/4t3ygqKQUD3iZvTl9wgkZN) | [Alba Reche](https://open.spotify.com/artist/4mkCQKEe89EI0kn0Q7tMyK) | [Mejor mañana](https://open.spotify.com/album/4Z8kBNb9uF82tZ8lyB3Zne) | 3:23 |
-| 37 | [apostarlo todo](https://open.spotify.com/track/2KXpFHLlvratyU6iLYn1hx) | [RUSLANA](https://open.spotify.com/artist/0Hx5M9oJbPM1sGqQ6iNgkB) | [ANOMIA](https://open.spotify.com/album/61FFm8do96pccd8VTcShLU) | 2:36 |
-| 38 | [Da Me](https://open.spotify.com/track/25wuRe51bNX1zQXWKxWm9Y) | [Alice Wonder](https://open.spotify.com/artist/0SquRSkIJbzPqCUxG2EZMi) | [Da Me](https://open.spotify.com/album/6bY3R8Ne0tYamDMo16D27k) | 1:56 |
+| 37 | [Da Me](https://open.spotify.com/track/25wuRe51bNX1zQXWKxWm9Y) | [Alice Wonder](https://open.spotify.com/artist/0SquRSkIJbzPqCUxG2EZMi) | [Da Me](https://open.spotify.com/album/6bY3R8Ne0tYamDMo16D27k) | 1:56 |
+| 38 | [apostarlo todo](https://open.spotify.com/track/2KXpFHLlvratyU6iLYn1hx) | [RUSLANA](https://open.spotify.com/artist/0Hx5M9oJbPM1sGqQ6iNgkB) | [ANOMIA](https://open.spotify.com/album/61FFm8do96pccd8VTcShLU) | 2:36 |
 | 39 | [Objetos Perdidos](https://open.spotify.com/track/5yaKeKUta80OzEByYcf3FG) | [Vanesa Martín](https://open.spotify.com/artist/5kSJMVPcTITrSZxTrHllVN) | [Objetos Perdidos](https://open.spotify.com/album/6peIb3lWOnZHYr58jFcSRZ) | 3:27 |
 | 40 | [Imagino](https://open.spotify.com/track/26Jvuu9ac1YtM8dG5VaRuF) | [Cariño](https://open.spotify.com/artist/7fWD0BSDlixbj6YNQyHTLh) | [Pop! Magic! Tragedy!](https://open.spotify.com/album/4LAnWZ32gRPhn2PZFle8D4) | 3:11 |
 | 41 | [JHONNY](https://open.spotify.com/track/1gSfI5vGpoPI8lwcBfzLmW) | [BAJOCERO X](https://open.spotify.com/artist/0zry48rNmbs7Qd3gM4YkEq), [Kercho](https://open.spotify.com/artist/2Dg9RuLl8nw2gkoirqZQkR) | [JHONNY](https://open.spotify.com/album/4J2lVjLVledSnr0eM5uHUA) | 2:38 |

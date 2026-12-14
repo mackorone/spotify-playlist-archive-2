@@ -4,7 +4,7 @@
 
 > The ultimate instrumental soundtrack for a long\-haul journey, to the bustling metropolis in Japan that never sleeps\. 日本のプロデューサーによるインスト楽曲を特集。
 
-852 songs - 1 day 14 hr 34 min
+853 songs - 1 day 14 hr 37 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -444,6 +444,7 @@
 | [Memory Lane](https://open.spotify.com/track/32HXeN3APFZcwKh3Jr5pOe) | [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj), [maeshima soshi](https://open.spotify.com/artist/4O49GHbECmNppFvzK0WZXf) | [Memory Lane](https://open.spotify.com/album/3MLmOVmSbplDhK4UbO0eEH) | 2:51 | 2023-08-03 | 2024-10-27 |
 | [Memory Lane](https://open.spotify.com/track/6xE6rNGc0PdfmgPt5Du6bE) | [DE DE MOUSE](https://open.spotify.com/artist/1mZtAFuxFAgqmTCqfKLWoj), [maeshima soshi](https://open.spotify.com/artist/4O49GHbECmNppFvzK0WZXf) | [Summer End's Girl](https://open.spotify.com/album/0Vkgfeiiph9HmEr2wVxPc6) | 2:51 | 2023-08-17 | 2024-04-19 |
 | [meraki](https://open.spotify.com/track/0fStKlyz0WuHcS5Vep3wqZ) | [Kicktracks](https://open.spotify.com/artist/2dGFrQsjmTaLK8o8aNuAeG), [coldbrew](https://open.spotify.com/artist/7r3gH36F9O5GtmYPYymtLK) | [meraki / cosmogyral](https://open.spotify.com/album/7jqrFYgVV6klFgnCNNUXb6) | 2:28 | 2021-12-23 |  |
+| [Merry Go Round](https://open.spotify.com/track/0zMfOkK5tdFNwloeXWN9kV) | [Wataru Fujiwara](https://open.spotify.com/artist/0wOfP27EddIPwwB7X7ZrWP) | [Merry Go Round](https://open.spotify.com/album/4LUpHwKemcBNlUb4to8VTZ) | 2:26 | 2026-11-15 |  |
 | [michi](https://open.spotify.com/track/6XrkDfGxdMs1BLBfGALhaF) | [Shimon Hoshino](https://open.spotify.com/artist/0glynIW7kVokBq524NHRQH) | [michi](https://open.spotify.com/album/5Oy3je8laT66B2xqOipppP) | 2:38 | 2023-06-08 | 2026-11-16 |
 | [michiru](https://open.spotify.com/track/5VjNGlsBU2wHiVyvX7wJSw) | [chanoma](https://open.spotify.com/artist/3owviMt1gJ0DszBvNjPLyN) | [michiru](https://open.spotify.com/album/6VfbCPphNz57uDjLeZjXYT) | 2:40 | 2024-01-18 | 2024-01-29 |
 | [Midnight Blurred Remnants](https://open.spotify.com/track/4TqPqbWp0doNhdbW1EteBC) | [intheshell81](https://open.spotify.com/artist/7taUQplWF9geLHguW9oPCP) | [Midnight Blurred Remnants](https://open.spotify.com/album/7j2MVb6tQwYaLlkj9EI2UR) | 2:10 | 2025-09-04 | 2026-01-15 |
@@ -572,7 +573,7 @@
 | [Phase](https://open.spotify.com/track/3yZ68IVDwSQiiOVWC4q9FE) | [Rin Ishi](https://open.spotify.com/artist/1lpChpnNOXYwKQKjzl5wup) | [Phase](https://open.spotify.com/album/5KWQNh9R34UF3sWYMbeYL0) | 2:08 | 2021-12-23 | 2022-07-28 |
 | [piece](https://open.spotify.com/track/5WEFcK4B2OKgjkaGgnj5g9) | [illmore](https://open.spotify.com/artist/6xLWs7PzOiPY2351KcoeGZ) | [piece](https://open.spotify.com/album/30bXqKd3MP5a3vKE0tLUfe) | 1:26 | 2022-01-06 | 2022-07-28 |
 | [pink misty wave](https://open.spotify.com/track/7mqcCAKHLx0mLWgh7dfQ5w) | [Shimon Hoshino](https://open.spotify.com/artist/0glynIW7kVokBq524NHRQH) | [pink misty wave](https://open.spotify.com/album/3pyCGrRGJ8lsuL2aqzHYXg) | 3:12 | 2025-03-06 | 2025-06-22 |
-| [Plastic Love](https://open.spotify.com/track/08KwAEzYm3gVyyB27OKvO9) | [Grey October Sound](https://open.spotify.com/artist/0uLTdGmiCzxyYaloac9N76) | [CONCIERTO](https://open.spotify.com/album/7LucFEUjgiiH2MwkrJBELj) | 4:28 | 2021-12-23 |  |
+| [Plastic Love](https://open.spotify.com/track/08KwAEzYm3gVyyB27OKvO9) | [Grey October Sound](https://open.spotify.com/artist/0uLTdGmiCzxyYaloac9N76) | [CONCIERTO](https://open.spotify.com/album/7LucFEUjgiiH2MwkrJBELj) | 4:28 | 2021-12-23 | 2026-12-14 |
 | [Playing It Simple](https://open.spotify.com/track/4nZdOauCI0UsRFFi9SrFjW) | [MIDICRONICA 181](https://open.spotify.com/artist/3AlVoNtbPZPiNdpI1h8LlY) | [Playing It Simple](https://open.spotify.com/album/56yTlOgrClDyGwyEEMdA48) | 2:55 | 2022-03-17 | 2022-06-30 |
 | [Pleasant rain](https://open.spotify.com/track/7cemJ8rocM4qmycJ8r9VTw) | [DJ ZEEK](https://open.spotify.com/artist/6jX9IZnwPeKQyuAMkJE8OK) | [Pleasant rain](https://open.spotify.com/album/78I8I5FRvCYmRrmcFvowih) | 2:34 | 2021-12-23 | 2022-07-06 |
 | [Please Think Twice](https://open.spotify.com/track/3XAtKEECaYJYeoiH5PXutP) | [Sweet William](https://open.spotify.com/artist/43eSnxk6MsmXsLOlbYo8VQ) | [Beat Theme](https://open.spotify.com/album/4R3lrPQgBGF3FIAQdb6UPP) | 3:41 | 2021-12-23 | 2022-07-29 |

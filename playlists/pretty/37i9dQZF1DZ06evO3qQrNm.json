@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 528107,
+  "num_followers": 528227,
   "original_name": "This Is R\u00dcF\u00dcS DU SOL",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAABNehJcPCVHZk80KlUHiw1i",
+  "snapshot_id": "axyOgAAAAABje7KxvlMBXqNlVdGufOcr",
   "tracks": [
     {
       "added_at": null,
@@ -334,15 +334,11 @@
         {
           "name": "R\u00dcF\u00dcS DU SOL",
           "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
-        },
-        {
-          "name": "Curtis Harding",
-          "url": "https://open.spotify.com/artist/0CUpzKPDfIVzYqMn47jiV3"
         }
       ],
-      "duration_ms": 336693,
-      "name": "Surrender (feat. Curtis Harding)",
-      "url": "https://open.spotify.com/track/1qX3kSjUNJkUlVSPDXGGP1"
+      "duration_ms": 312120,
+      "name": "Make It Happen",
+      "url": "https://open.spotify.com/track/7K1TsEgLCoNxr7tvPRJgrL"
     },
     {
       "added_at": null,
@@ -402,11 +398,15 @@
         {
           "name": "R\u00dcF\u00dcS DU SOL",
           "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
+        },
+        {
+          "name": "Curtis Harding",
+          "url": "https://open.spotify.com/artist/0CUpzKPDfIVzYqMn47jiV3"
         }
       ],
-      "duration_ms": 312120,
-      "name": "Make It Happen",
-      "url": "https://open.spotify.com/track/7K1TsEgLCoNxr7tvPRJgrL"
+      "duration_ms": 336693,
+      "name": "Surrender (feat. Curtis Harding)",
+      "url": "https://open.spotify.com/track/1qX3kSjUNJkUlVSPDXGGP1"
     },
     {
       "added_at": null,
@@ -475,22 +475,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "SOLACE",
-        "url": "https://open.spotify.com/album/5Jazpq8mEgSgQs06mdwkQd"
-      },
-      "artists": [
-        {
-          "name": "R\u00dcF\u00dcS DU SOL",
-          "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
-        }
-      ],
-      "duration_ms": 223386,
-      "name": "All I've Got",
-      "url": "https://open.spotify.com/track/1LqcIO6jY4XEsObcuU5YiJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Atlas",
         "url": "https://open.spotify.com/album/1AD72FZKFKPeamhZzcuW9l"
       },
@@ -503,6 +487,22 @@
       "duration_ms": 325000,
       "name": "Desert Night",
       "url": "https://open.spotify.com/track/3absRUCrN1eRMe9Wg04zgg"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "SOLACE",
+        "url": "https://open.spotify.com/album/5Jazpq8mEgSgQs06mdwkQd"
+      },
+      "artists": [
+        {
+          "name": "R\u00dcF\u00dcS DU SOL",
+          "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
+        }
+      ],
+      "duration_ms": 223386,
+      "name": "All I've Got",
+      "url": "https://open.spotify.com/track/1LqcIO6jY4XEsObcuU5YiJ"
     },
     {
       "added_at": null,
@@ -543,6 +543,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Atlas",
+        "url": "https://open.spotify.com/album/1AD72FZKFKPeamhZzcuW9l"
+      },
+      "artists": [
+        {
+          "name": "R\u00dcF\u00dcS DU SOL",
+          "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
+        }
+      ],
+      "duration_ms": 242000,
+      "name": "Take Me",
+      "url": "https://open.spotify.com/track/47CIsUktv8PGNWiHm4lahX"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Atlas (10 Year Anniversary)",
         "url": "https://open.spotify.com/album/0cY0tA0ermWHywPtSy01oe"
       },
@@ -563,22 +579,6 @@
       "duration_ms": 282000,
       "name": "Unforgiven - The Presets Remix",
       "url": "https://open.spotify.com/track/4Gim2bNaeGvR9K4zxD19nO"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Atlas",
-        "url": "https://open.spotify.com/album/1AD72FZKFKPeamhZzcuW9l"
-      },
-      "artists": [
-        {
-          "name": "R\u00dcF\u00dcS DU SOL",
-          "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
-        }
-      ],
-      "duration_ms": 242000,
-      "name": "Take Me",
-      "url": "https://open.spotify.com/track/47CIsUktv8PGNWiHm4lahX"
     },
     {
       "added_at": null,
@@ -627,6 +627,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Atlas",
+        "url": "https://open.spotify.com/album/1AD72FZKFKPeamhZzcuW9l"
+      },
+      "artists": [
+        {
+          "name": "R\u00dcF\u00dcS DU SOL",
+          "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
+        }
+      ],
+      "duration_ms": 228250,
+      "name": "Two Clocks",
+      "url": "https://open.spotify.com/track/4ynDU2MqVAUmh9nWxoPYVj"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Miracle - R\u00dcF\u00dcS DU SOL Remix",
         "url": "https://open.spotify.com/album/0YrIrVXVrpZZM7cjxF8erW"
       },
@@ -647,22 +663,6 @@
       "duration_ms": 503475,
       "name": "Miracle - R\u00dcF\u00dcS DU SOL Remix",
       "url": "https://open.spotify.com/track/2yTjbIZDwHO41HIwDNPB8K"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Atlas",
-        "url": "https://open.spotify.com/album/1AD72FZKFKPeamhZzcuW9l"
-      },
-      "artists": [
-        {
-          "name": "R\u00dcF\u00dcS DU SOL",
-          "url": "https://open.spotify.com/artist/5Pb27ujIyYb33zBqVysBkj"
-        }
-      ],
-      "duration_ms": 228250,
-      "name": "Two Clocks",
-      "url": "https://open.spotify.com/track/4ynDU2MqVAUmh9nWxoPYVj"
     },
     {
       "added_at": null,

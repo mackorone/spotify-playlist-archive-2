@@ -4,7 +4,7 @@
 
 > The essential tracks from Kenshi Yonezu/ hachi\. 米津玄師/ ハチの代表曲を1つのプレイリストで。
 
-138 songs - 8 hr 59 min
+139 songs - 9 hr 2 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -122,6 +122,7 @@
 | [感電](https://open.spotify.com/track/6n6dWS9oA9ImlFnXuWTXOC) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [STRAY SHEEP](https://open.spotify.com/album/4DBYRaB42DDZjxyjOfTkzC) | 4:24 | 2024-04-08 |  |
 | [打上花火](https://open.spotify.com/track/3slSIcePUbyuARYJlGjMIi) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [BOOTLEG](https://open.spotify.com/album/1cgHX5XjiIVyZWuDRU7x3T) | 4:19 | 2024-04-08 |  |
 | [打上花火](https://open.spotify.com/track/6y9aL2ilkD6UkOq2QJeNyi) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [BOOTLEG](https://open.spotify.com/album/1mvoieMR8Dwiy7S052ihoC) | 4:19 | 2022-11-22 | 2024-04-19 |
+| [春が灯り \- When Spring Glows](https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [春が灯り \- When Spring Glows](https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs) | 3:24 | 2026-12-13 |  |
 | [春雷](https://open.spotify.com/track/0biNYQDmVl3Nede2MySzPM) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [BOOTLEG](https://open.spotify.com/album/1cgHX5XjiIVyZWuDRU7x3T) | 4:48 | 2024-04-08 |  |
 | [春雷](https://open.spotify.com/track/6megNXGjmim4OitjZnIn9v) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [BOOTLEG](https://open.spotify.com/album/1mvoieMR8Dwiy7S052ihoC) | 4:48 | 2022-11-22 | 2024-04-19 |
 | [月を見ていた \- Moongazing](https://open.spotify.com/track/5xoar7MhzRUVqJvGpAtxfP) | [Kenshi Yonezu](https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB) | [月を見ていた \- Moongazing](https://open.spotify.com/album/1vRP9NcPzsS14TroLaywor) | 4:12 | 2023-06-25 | 2024-08-21 |

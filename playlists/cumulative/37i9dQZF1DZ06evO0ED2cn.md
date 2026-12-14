@@ -4,7 +4,7 @@
 
 > The essential tracks, all in one playlist.
 
-66 songs - 4 hr 36 min
+67 songs - 4 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -71,6 +71,7 @@
 | [カレーのちライス](https://open.spotify.com/track/4soZ6pi2ZtLNHnXeXJRwh1) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム](https://open.spotify.com/album/2sCj12vSaLgszgQqOAOpz7) | 3:16 | 2025-05-30 |  |
 | [カレーのちライス\(ライブイベント ～レッツゴー！～Ver.\)](https://open.spotify.com/track/5hag6PSsNXn1WRj8jcBPcR) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん！ ライブイベント ～レッツゴー！～』LIVE！\(通常盤\)](https://open.spotify.com/album/0bVKgzWqiDlGUAmFNpZMkH) | 4:21 | 2026-12-04 | 2026-12-06 |
 | [五月雨20ラブ\(映画「けいおん!」Mix\)](https://open.spotify.com/track/1fXj8tNK06PRelTDhABigF) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:04 | 2025-05-30 |  |
+| [天使にふれたよ! \- 映画「けいおん!」Mix](https://open.spotify.com/track/4oeTPD6iaTVsbTZ7DTfaxM) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/2qnSDrKiyLozqddkjXlYgC) | 4:39 | 2026-12-14 |  |
 | [天使にふれたよ!\(ライブイベント \~Come with Me!!\~Ver.\)](https://open.spotify.com/track/0c4f9BrgVF3XLSA61tP8SX) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [『けいおん!! ライブイベント \~Come with Me!!\~』LIVE!\(通常盤\)](https://open.spotify.com/album/2CqVt9ORWGhzmC8YMna8h9) | 8:30 | 2026-12-04 | 2026-12-06 |
 | [天使にふれたよ!\(映画「けいおん!」Mix\)](https://open.spotify.com/track/5CPv0D79Fp8xLQ4CVyU0mM) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [放課後ティータイム in MOVIE](https://open.spotify.com/album/695pi7Np9dqibVEKaM9HOM) | 4:39 | 2025-05-30 | 2026-12-03 |
 | [桜が丘女子高等学校校歌\[Rock Ver.\]](https://open.spotify.com/track/3AjvtfyeaRAsKGxi4fCSTj) | [Ho \- Kago Tea Time](https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm) | [ぴゅあぴゅあはーと](https://open.spotify.com/album/2LzFCGMIey8z63tAahxbhO) | 2:57 | 2025-05-30 |  |

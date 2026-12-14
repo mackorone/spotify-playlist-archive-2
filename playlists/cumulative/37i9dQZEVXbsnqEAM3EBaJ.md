@@ -4,7 +4,7 @@
 
 > Catch all the latest music from artists you follow, plus new singles picked for you\. Updates every Friday.
 
-4,356 songs - 12 day 6 hr 7 min
+4,357 songs - 12 day 6 hr 12 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -159,6 +159,7 @@
 | [Abyssal Plain](https://open.spotify.com/track/2zwHm3AU4dGF9R3gNdcPDT) | [Fen](https://open.spotify.com/artist/1MlFNDlH2naWutA9C0nNVB) | [Abyssal Plain](https://open.spotify.com/album/4Ocr8onHhvl2ebHOV4OIdz) | 5:36 | 2026-08-07 | 2026-08-23 |
 | [Acaecer](https://open.spotify.com/track/0TXJsbQDxbUlsjsk2FttAb) | [La Brigida Orquesta](https://open.spotify.com/artist/4XbPmAuePPr3JhIoN6WNGP), [Ana Tijoux](https://open.spotify.com/artist/40JMTpVRUw90SrN4pFA6Mz) | [Acaecer](https://open.spotify.com/album/3PRvbNxj1nyt2n71V06qTo) | 3:44 | 2024-07-05 | 2024-07-27 |
 | [Accident of Birth \- 2026 Remix](https://open.spotify.com/track/4c795dDx8fW1QkHeYn0vgO) | [Bruce Dickinson](https://open.spotify.com/artist/7Iffw1nP3NjCWkRIx3Ily9), [Brendan Duffey](https://open.spotify.com/artist/2stIZek6erG1Ds8O1bf2zV) | [Accident of Birth \(2026 Remix\)](https://open.spotify.com/album/075cCgoJVxp8ZHxLODREHa) | 4:24 | 2026-10-23 | 2026-10-30 |
+| [Accidental Rebel](https://open.spotify.com/track/17xUsvKYlYc2GuO8bvOqUZ) | [Page McConnell](https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE), [Iggy Pop](https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4) | [Dirty Keys](https://open.spotify.com/album/66rSZSU8c1UAfZginyJWwK) | 5:04 | 2026-12-11 |  |
 | [Accidents \- Live](https://open.spotify.com/track/0QwTG5slf3LCYi6xTUlHCT) | [Alexisonfire](https://open.spotify.com/artist/53RsXctnNmj9oKXvcbvzI2) | [\(LIVE\) \- Born & Raised 2022, St Catharines ON](https://open.spotify.com/album/2eBNgO9LxosJNLXMUtGaip) | 4:19 | 2024-06-28 | 2024-07-21 |
 | [Ace of Spades](https://open.spotify.com/track/1K7OdZNMaEqButgV6D28UX) | [Pennywise](https://open.spotify.com/artist/6i0KVTOvm96T55mbp742ks), [Killed By Deaf](https://open.spotify.com/artist/6wGlLIhHRd6ipikm5x3EnB) | [Ace of Spades](https://open.spotify.com/album/3xyncfiFgU49RupI5wfvP3) | 2:31 | 2025-10-24 | 2025-10-26 |
 | [Ace of Spades \- \(Live at Mt Fuji Festival 2015 \- Sayonara Folks!\)](https://open.spotify.com/track/3rzUJfU1OJ89RMQazObitu) | [Motörhead](https://open.spotify.com/artist/1DFr97A9HnbV3SKTJFu62M) | [Bad Magic: SERIOUSLY BAD MAGIC](https://open.spotify.com/album/51G3HGyXVig4jdC58PU8Ay) | 4:52 | 2023-03-24 | 2023-03-26 |
@@ -930,7 +931,7 @@
 | [Dime Quién](https://open.spotify.com/track/7CRodV5Cwy7IyKbP9rYTOx) | [Los Bunkers](https://open.spotify.com/artist/3RTAXX6KGdljBsOIupyZgT) | [Antología](https://open.spotify.com/album/08miYSY2Iw8dWN6zX7KnBH) | 3:32 | 2025-03-07 | 2025-03-30 |
 | [Dimples](https://open.spotify.com/track/3McLaUzQM3Y87GQuHQfUuD) | [The Animals](https://open.spotify.com/artist/3ICflSq6ZgYAIrm2CTkfVP) | [Boom Boom The Ultimate Animals](https://open.spotify.com/album/4yAl4uz6eEVXm0ApV3cjCF) | 2:51 | 2026-12-04 | 2026-12-13 |
 | [Dirty Keys \(The Sea Cures Everything\)](https://open.spotify.com/track/2CLaqzzA162G1INPakxi1J) | [Page McConnell](https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE), [Iggy Pop](https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4) | [Dirty Keys \(The Sea Cures Everything\)](https://open.spotify.com/album/2MSa7RIq8G21X8nMuQaOqZ) | 5:01 | 2026-12-11 | 2026-12-13 |
-| [Dirty Keys \(The Sea Cures Everything\)](https://open.spotify.com/track/4t2K4CVbMbnMfl5VHNlwaP) | [Page McConnell](https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE), [Iggy Pop](https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4) | [Dirty Keys](https://open.spotify.com/album/2XqkjDXlVCk2VnZHBHiQ6f) | 5:01 | 2026-12-11 |  |
+| [Dirty Keys \(The Sea Cures Everything\)](https://open.spotify.com/track/4t2K4CVbMbnMfl5VHNlwaP) | [Page McConnell](https://open.spotify.com/artist/0oRAN7x5TpAfyN2ERhvijE), [Iggy Pop](https://open.spotify.com/artist/33EUXrFKGjpUSGacqEHhU4) | [Dirty Keys](https://open.spotify.com/album/2XqkjDXlVCk2VnZHBHiQ6f) | 5:01 | 2026-12-11 | 2026-12-14 |
 | [Disappear \- Morales 12" Mix](https://open.spotify.com/track/4LdfjHLN9QmDXIL3SM1Z6l) | [INXS](https://open.spotify.com/artist/1eClJfHLoDI4rZe5HxzBFv), [David Morales](https://open.spotify.com/artist/6CwQfN34JdGHfo0A752Lts) | [Disappear \(Morales 12" Remix\)](https://open.spotify.com/album/07spIwEwfzUs73ATX4FNF7) | 6:35 | 2025-01-10 | 2025-01-18 |
 | [Disco Inferno \- 7” Edit](https://open.spotify.com/track/0KlrGXNr2OriHrZwXI7jHT) | [Tina Turner](https://open.spotify.com/artist/1zuJe6b1roixEKMOtyrEak), [The Beatmasters](https://open.spotify.com/artist/1mPzbhI5OxkyJnTeuKeD8q) | [What's Love Got to Do with It \(30th Anniversary Deluxe Edition\)](https://open.spotify.com/album/0LqFtawEnmutBvNiV6Ngq7) | 3:50 | 2024-05-17 | 2024-05-26 |
 | [Disease](https://open.spotify.com/track/59UJiPmDhdEILOKgrJ6WP3) | [Hopes Die Last](https://open.spotify.com/artist/7lDZOczH1YscXoadzACAil) | [Disease](https://open.spotify.com/album/4uDU83M7EkDXDb2iHahVIr) | 3:46 | 2025-01-31 | 2025-02-23 |

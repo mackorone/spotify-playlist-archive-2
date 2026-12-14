@@ -1,6 +1,6 @@
 {
   "description": "\u56fd\u5185\u5916\u306e\u69d8\u3005\u306a\u30b7\u30fc\u30f3\u3068\u5171\u9cf4\u3059\u308b\u65e5\u672c\u306e\u30e9\u30a6\u30c9\u30fb\u30ed\u30c3\u30af\u3092\u7279\u96c6\u3002/  Discover the intensity and emotion resonating through Japan\u2019s hard rock. Cover: Paledusk",
-  "num_followers": 56060,
+  "num_followers": 56061,
   "original_name": "Loud Rock Japan",
   "owner": {
     "name": "Spotify",
@@ -747,22 +747,6 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
-        "name": "SEEDS OF HOPE",
-        "url": "https://open.spotify.com/album/47kmsCirEp0h93kZyTu4T5"
-      },
-      "artists": [
-        {
-          "name": "SiM",
-          "url": "https://open.spotify.com/artist/2BM933ADIluGGrPBOhPgIt"
-        }
-      ],
-      "duration_ms": 175386,
-      "name": "KiLLiNG ME",
-      "url": "https://open.spotify.com/track/1yDYJ7npSt07XLLOKGVkd6"
-    },
-    {
-      "added_at": "2026-12-08 15:00:41",
-      "album": {
         "name": "UMAMI",
         "url": "https://open.spotify.com/album/0H4qxXfwnk41nQpliFvDBj"
       },
@@ -775,6 +759,22 @@
       "duration_ms": 209293,
       "name": "\u62b9\u8336\u65e5\u548c",
       "url": "https://open.spotify.com/track/7nyKpepeAzo9zqUjQs65Ha"
+    },
+    {
+      "added_at": "2026-12-08 15:00:41",
+      "album": {
+        "name": "SEEDS OF HOPE",
+        "url": "https://open.spotify.com/album/47kmsCirEp0h93kZyTu4T5"
+      },
+      "artists": [
+        {
+          "name": "SiM",
+          "url": "https://open.spotify.com/artist/2BM933ADIluGGrPBOhPgIt"
+        }
+      ],
+      "duration_ms": 175386,
+      "name": "KiLLiNG ME",
+      "url": "https://open.spotify.com/track/1yDYJ7npSt07XLLOKGVkd6"
     },
     {
       "added_at": "2026-12-08 15:00:41",
@@ -1147,26 +1147,18 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
-        "name": "POISON feat. Bert McCracken (The Used)",
-        "url": "https://open.spotify.com/album/1a2lPzj5stWhiIOnftpyGD"
+        "name": "I'll be there",
+        "url": "https://open.spotify.com/album/2XV1p7LViusogXzUiB338X"
       },
       "artists": [
         {
-          "name": "coldrain",
-          "url": "https://open.spotify.com/artist/4pCVGaLWxDe4d8bsjsnmUM"
-        },
-        {
-          "name": "The Used",
-          "url": "https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL"
-        },
-        {
-          "name": "Bert McCracken",
-          "url": "https://open.spotify.com/artist/7rEzlkwGjVgUXbWi0kDEAA"
+          "name": "MAN WITH A MISSION",
+          "url": "https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ"
         }
       ],
-      "duration_ms": 215000,
-      "name": "POISON feat. Bert McCracken (The Used)",
-      "url": "https://open.spotify.com/track/35N1r1X3vzTs5hIk42SPBR"
+      "duration_ms": 278433,
+      "name": "I'll be there",
+      "url": "https://open.spotify.com/track/0lfcOko3BkbcOOQvIJVUG0"
     },
     {
       "added_at": "2026-12-08 15:00:41",
@@ -1191,18 +1183,26 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
-        "name": "I'll be there",
-        "url": "https://open.spotify.com/album/2XV1p7LViusogXzUiB338X"
+        "name": "POISON feat. Bert McCracken (The Used)",
+        "url": "https://open.spotify.com/album/1a2lPzj5stWhiIOnftpyGD"
       },
       "artists": [
         {
-          "name": "MAN WITH A MISSION",
-          "url": "https://open.spotify.com/artist/3NTbOmzlj2cL86XFuDVFvZ"
+          "name": "coldrain",
+          "url": "https://open.spotify.com/artist/4pCVGaLWxDe4d8bsjsnmUM"
+        },
+        {
+          "name": "The Used",
+          "url": "https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL"
+        },
+        {
+          "name": "Bert McCracken",
+          "url": "https://open.spotify.com/artist/7rEzlkwGjVgUXbWi0kDEAA"
         }
       ],
-      "duration_ms": 278433,
-      "name": "I'll be there",
-      "url": "https://open.spotify.com/track/0lfcOko3BkbcOOQvIJVUG0"
+      "duration_ms": 215000,
+      "name": "POISON feat. Bert McCracken (The Used)",
+      "url": "https://open.spotify.com/track/35N1r1X3vzTs5hIk42SPBR"
     },
     {
       "added_at": "2026-12-08 15:00:41",
@@ -1255,6 +1255,22 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
+        "name": "STEADY",
+        "url": "https://open.spotify.com/album/6a3SLIQtIoOTAUSRXRGq8w"
+      },
+      "artists": [
+        {
+          "name": "SHANK",
+          "url": "https://open.spotify.com/artist/7xx0gYr6iMecpDbSynNzWF"
+        }
+      ],
+      "duration_ms": 150180,
+      "name": "Steady",
+      "url": "https://open.spotify.com/track/0Rm6wPl6VhHbUKJ1NnxFnX"
+    },
+    {
+      "added_at": "2026-12-08 15:00:41",
+      "album": {
         "name": "GIZA",
         "url": "https://open.spotify.com/album/0CnyDtoegFUUEm9uZbcMb6"
       },
@@ -1283,22 +1299,6 @@
       "duration_ms": 224986,
       "name": "SPIN",
       "url": "https://open.spotify.com/track/1JiI5Qkmvc2UZ5WJy7dYTM"
-    },
-    {
-      "added_at": "2026-12-08 15:00:41",
-      "album": {
-        "name": "STEADY",
-        "url": "https://open.spotify.com/album/6a3SLIQtIoOTAUSRXRGq8w"
-      },
-      "artists": [
-        {
-          "name": "SHANK",
-          "url": "https://open.spotify.com/artist/7xx0gYr6iMecpDbSynNzWF"
-        }
-      ],
-      "duration_ms": 150180,
-      "name": "Steady",
-      "url": "https://open.spotify.com/track/0Rm6wPl6VhHbUKJ1NnxFnX"
     },
     {
       "added_at": "2026-12-08 15:00:41",
@@ -1479,26 +1479,6 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
-        "name": "GET FREE",
-        "url": "https://open.spotify.com/album/0amACBrJpUNUf1VVcwalDj"
-      },
-      "artists": [
-        {
-          "name": "(sic)boy",
-          "url": "https://open.spotify.com/artist/19FI3bwyW062xAmEy3rzsk"
-        },
-        {
-          "name": "KM",
-          "url": "https://open.spotify.com/artist/2Nz5XwOa02deTyyS2vw5Wa"
-        }
-      ],
-      "duration_ms": 177613,
-      "name": "GET FREE",
-      "url": "https://open.spotify.com/track/7JsBOOC1wjeBd2jbfsKU27"
-    },
-    {
-      "added_at": "2026-12-08 15:00:41",
-      "album": {
         "name": "The First Eden - Seeds Of Hope (Selected Edition)",
         "url": "https://open.spotify.com/album/3TPdkObXMZnVVW2JhivaZf"
       },
@@ -1527,6 +1507,26 @@
       "duration_ms": 167000,
       "name": "SONGS",
       "url": "https://open.spotify.com/track/0l93cYkJLTiSgHSBGful5p"
+    },
+    {
+      "added_at": "2026-12-08 15:00:41",
+      "album": {
+        "name": "GET FREE",
+        "url": "https://open.spotify.com/album/0amACBrJpUNUf1VVcwalDj"
+      },
+      "artists": [
+        {
+          "name": "(sic)boy",
+          "url": "https://open.spotify.com/artist/19FI3bwyW062xAmEy3rzsk"
+        },
+        {
+          "name": "KM",
+          "url": "https://open.spotify.com/artist/2Nz5XwOa02deTyyS2vw5Wa"
+        }
+      ],
+      "duration_ms": 177613,
+      "name": "GET FREE",
+      "url": "https://open.spotify.com/track/7JsBOOC1wjeBd2jbfsKU27"
     },
     {
       "added_at": "2026-12-08 15:00:41",
@@ -1579,22 +1579,6 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
-        "name": "MASS MASS",
-        "url": "https://open.spotify.com/album/6tu4bOWT1ByaJGKoVfo8u8"
-      },
-      "artists": [
-        {
-          "name": "EMNW",
-          "url": "https://open.spotify.com/artist/0TwqpQOStb1pMXxlGWFYxZ"
-        }
-      ],
-      "duration_ms": 176083,
-      "name": "MASS MASS",
-      "url": "https://open.spotify.com/track/4aZAruziAVek0VFLqP8Oya"
-    },
-    {
-      "added_at": "2026-12-08 15:00:41",
-      "album": {
         "name": "OMIKUJI",
         "url": "https://open.spotify.com/album/4kpZcMq9Zjaw0t7e1YxULn"
       },
@@ -1607,6 +1591,22 @@
       "duration_ms": 193000,
       "name": "OMIKUJI",
       "url": "https://open.spotify.com/track/0s0v24Z8OFvhXWTWDZmRzN"
+    },
+    {
+      "added_at": "2026-12-08 15:00:41",
+      "album": {
+        "name": "MASS MASS",
+        "url": "https://open.spotify.com/album/6tu4bOWT1ByaJGKoVfo8u8"
+      },
+      "artists": [
+        {
+          "name": "EMNW",
+          "url": "https://open.spotify.com/artist/0TwqpQOStb1pMXxlGWFYxZ"
+        }
+      ],
+      "duration_ms": 176083,
+      "name": "MASS MASS",
+      "url": "https://open.spotify.com/track/4aZAruziAVek0VFLqP8Oya"
     },
     {
       "added_at": "2026-12-08 15:00:41",
@@ -1627,22 +1627,6 @@
     {
       "added_at": "2026-12-08 15:00:41",
       "album": {
-        "name": "Cure",
-        "url": "https://open.spotify.com/album/1HwSii3IuxWnn2X3TgEPYg"
-      },
-      "artists": [
-        {
-          "name": "waterweed",
-          "url": "https://open.spotify.com/artist/3xo2d6Mjw5Gkb14HFOwFkQ"
-        }
-      ],
-      "duration_ms": 170232,
-      "name": "Cure",
-      "url": "https://open.spotify.com/track/4WP75fmmfAP4lPEC6eCFJB"
-    },
-    {
-      "added_at": "2026-12-08 15:00:41",
-      "album": {
         "name": "THE LAST ROCKSTARS (PARIS MIX)",
         "url": "https://open.spotify.com/album/4tofpZnaMxN2eFbS6aBBor"
       },
@@ -1659,6 +1643,22 @@
       "duration_ms": 285700,
       "name": "THE LAST ROCKSTARS - PARIS MIX",
       "url": "https://open.spotify.com/track/3V3BVSPAsXD3keTsZTXF4k"
+    },
+    {
+      "added_at": "2026-12-08 15:00:41",
+      "album": {
+        "name": "Cure",
+        "url": "https://open.spotify.com/album/1HwSii3IuxWnn2X3TgEPYg"
+      },
+      "artists": [
+        {
+          "name": "waterweed",
+          "url": "https://open.spotify.com/artist/3xo2d6Mjw5Gkb14HFOwFkQ"
+        }
+      ],
+      "duration_ms": 170232,
+      "name": "Cure",
+      "url": "https://open.spotify.com/track/4WP75fmmfAP4lPEC6eCFJB"
     },
     {
       "added_at": "2026-12-08 15:00:41",

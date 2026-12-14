@@ -1,6 +1,6 @@
 {
   "description": "De la musique qu\u00e9b\u00e9coise pour tous les go\u00fbts.  Photo: dee holt",
-  "num_followers": 70809,
+  "num_followers": 70816,
   "original_name": "Qu\u00e9b\u00e9cois Contemporain",
   "owner": {
     "name": "Spotify",
@@ -515,18 +515,18 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "How Do You Like Me Now",
-        "url": "https://open.spotify.com/album/2AFgIaJDyU9EUa8EjNzN8t"
+        "name": "Inuktitut",
+        "url": "https://open.spotify.com/album/2KbPO54sRdryZvAXbr2IE2"
       },
       "artists": [
         {
-          "name": "Helena Deland",
-          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
+          "name": "Elisapie",
+          "url": "https://open.spotify.com/artist/37Hkw3PjSoS9k06WwMibM3"
         }
       ],
-      "duration_ms": 146000,
-      "name": "How Do You Like Me Now",
-      "url": "https://open.spotify.com/track/4bAbkWQVY9tjSYH5jLhufV"
+      "duration_ms": 238288,
+      "name": "Uummati Attanarsimat (Heart of Glass)",
+      "url": "https://open.spotify.com/track/6K3i6NYZqQDePOofuC6ETd"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -547,34 +547,18 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "Inuktitut",
-        "url": "https://open.spotify.com/album/2KbPO54sRdryZvAXbr2IE2"
+        "name": "How Do You Like Me Now",
+        "url": "https://open.spotify.com/album/2AFgIaJDyU9EUa8EjNzN8t"
       },
       "artists": [
         {
-          "name": "Elisapie",
-          "url": "https://open.spotify.com/artist/37Hkw3PjSoS9k06WwMibM3"
+          "name": "Helena Deland",
+          "url": "https://open.spotify.com/artist/0BJeP79i5wKgCqsEEiQ7G0"
         }
       ],
-      "duration_ms": 238288,
-      "name": "Uummati Attanarsimat (Heart of Glass)",
-      "url": "https://open.spotify.com/track/6K3i6NYZqQDePOofuC6ETd"
-    },
-    {
-      "added_at": "2026-12-11 05:02:21",
-      "album": {
-        "name": "Pie in the Sky",
-        "url": "https://open.spotify.com/album/6dKTA6fQL7y5KyXaEOmB48"
-      },
-      "artists": [
-        {
-          "name": "Matt Holubowski",
-          "url": "https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO"
-        }
-      ],
-      "duration_ms": 259462,
-      "name": "Pie in the Sky",
-      "url": "https://open.spotify.com/track/699x6CXskk0UBYolCbrPBt"
+      "duration_ms": 146000,
+      "name": "How Do You Like Me Now",
+      "url": "https://open.spotify.com/track/4bAbkWQVY9tjSYH5jLhufV"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -591,6 +575,22 @@
       "duration_ms": 332293,
       "name": "Natalie (40 Seasons Later)",
       "url": "https://open.spotify.com/track/1bsLzTJRbc3uUm8PNJV5vM"
+    },
+    {
+      "added_at": "2026-12-11 05:02:21",
+      "album": {
+        "name": "Pie in the Sky",
+        "url": "https://open.spotify.com/album/6dKTA6fQL7y5KyXaEOmB48"
+      },
+      "artists": [
+        {
+          "name": "Matt Holubowski",
+          "url": "https://open.spotify.com/artist/384YLF1kNQk9Ccl8pn7BSO"
+        }
+      ],
+      "duration_ms": 259462,
+      "name": "Pie in the Sky",
+      "url": "https://open.spotify.com/track/699x6CXskk0UBYolCbrPBt"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -779,22 +779,6 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "Postcard",
-        "url": "https://open.spotify.com/album/2sd2am38eV9C5aKSnmZpAg"
-      },
-      "artists": [
-        {
-          "name": "Sophia Bel",
-          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
-        }
-      ],
-      "duration_ms": 186468,
-      "name": "Postcard",
-      "url": "https://open.spotify.com/track/4WQ8w6jr2ZPZ021iUm2J1D"
-    },
-    {
-      "added_at": "2026-12-11 05:02:21",
-      "album": {
         "name": "Jardin",
         "url": "https://open.spotify.com/album/3gLXNVaVPGv7TCmyRnVgky"
       },
@@ -807,6 +791,22 @@
       "duration_ms": 210306,
       "name": "Un Deux Trois",
       "url": "https://open.spotify.com/track/3B9rkj19z4Hno7NdkN6cNe"
+    },
+    {
+      "added_at": "2026-12-11 05:02:21",
+      "album": {
+        "name": "Postcard",
+        "url": "https://open.spotify.com/album/2sd2am38eV9C5aKSnmZpAg"
+      },
+      "artists": [
+        {
+          "name": "Sophia Bel",
+          "url": "https://open.spotify.com/artist/6WJnpSVDynCWGrhJcSQIm6"
+        }
+      ],
+      "duration_ms": 186468,
+      "name": "Postcard",
+      "url": "https://open.spotify.com/track/4WQ8w6jr2ZPZ021iUm2J1D"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -971,18 +971,18 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "pauvre pomme",
-        "url": "https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv"
+        "name": "Oiseaux de Paradis",
+        "url": "https://open.spotify.com/album/0AXDQPjo1lF6EqO2maXujt"
       },
       "artists": [
         {
-          "name": "Etienne Dufresne",
-          "url": "https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv"
+          "name": "Lewis Dice",
+          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
         }
       ],
-      "duration_ms": 237253,
-      "name": "pauvre pomme",
-      "url": "https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX"
+      "duration_ms": 124214,
+      "name": "Oiseaux de Paradis",
+      "url": "https://open.spotify.com/track/4vQjdtvs6U5j7qtm3be4ii"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -1003,18 +1003,18 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "Oiseaux de Paradis",
-        "url": "https://open.spotify.com/album/0AXDQPjo1lF6EqO2maXujt"
+        "name": "pauvre pomme",
+        "url": "https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv"
       },
       "artists": [
         {
-          "name": "Lewis Dice",
-          "url": "https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea"
+          "name": "Etienne Dufresne",
+          "url": "https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv"
         }
       ],
-      "duration_ms": 124214,
-      "name": "Oiseaux de Paradis",
-      "url": "https://open.spotify.com/track/4vQjdtvs6U5j7qtm3be4ii"
+      "duration_ms": 237253,
+      "name": "pauvre pomme",
+      "url": "https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -1039,22 +1039,6 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "Malgr\u00e9 la temp\u00eate (Deluxe)",
-        "url": "https://open.spotify.com/album/2Ohuhw6AZsxLD0PFiR2zfP"
-      },
-      "artists": [
-        {
-          "name": "GreenWoodz",
-          "url": "https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES"
-        }
-      ],
-      "duration_ms": 173346,
-      "name": "No One's Around",
-      "url": "https://open.spotify.com/track/4dSRwB0X45UDREfoJyOJao"
-    },
-    {
-      "added_at": "2026-12-11 05:02:21",
-      "album": {
         "name": "\u00c7a veut rien saou\u00e8re",
         "url": "https://open.spotify.com/album/3rbzg7lJGKjfszf8hbu5IL"
       },
@@ -1067,6 +1051,22 @@
       "duration_ms": 159000,
       "name": "\u00c7a veut toute aou\u00e8re",
       "url": "https://open.spotify.com/track/6b7hOe2dM38hy46WDGFVaw"
+    },
+    {
+      "added_at": "2026-12-11 05:02:21",
+      "album": {
+        "name": "Malgr\u00e9 la temp\u00eate (Deluxe)",
+        "url": "https://open.spotify.com/album/2Ohuhw6AZsxLD0PFiR2zfP"
+      },
+      "artists": [
+        {
+          "name": "GreenWoodz",
+          "url": "https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES"
+        }
+      ],
+      "duration_ms": 173346,
+      "name": "No One's Around",
+      "url": "https://open.spotify.com/track/4dSRwB0X45UDREfoJyOJao"
     },
     {
       "added_at": "2026-12-11 05:02:21",
@@ -1155,6 +1155,22 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
+        "name": "Th\u00e9rapie familiale",
+        "url": "https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx"
+      },
+      "artists": [
+        {
+          "name": "Philippe Tremblay",
+          "url": "https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0"
+        }
+      ],
+      "duration_ms": 171000,
+      "name": "Th\u00e9rapie familiale",
+      "url": "https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9"
+    },
+    {
+      "added_at": "2026-12-11 05:02:21",
+      "album": {
         "name": "Don't Be Funny Without Me",
         "url": "https://open.spotify.com/album/6sB6Bm2KkI8QjW0y7934ry"
       },
@@ -1187,22 +1203,6 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "Th\u00e9rapie familiale",
-        "url": "https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx"
-      },
-      "artists": [
-        {
-          "name": "Philippe Tremblay",
-          "url": "https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0"
-        }
-      ],
-      "duration_ms": 171000,
-      "name": "Th\u00e9rapie familiale",
-      "url": "https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9"
-    },
-    {
-      "added_at": "2026-12-11 05:02:21",
-      "album": {
         "name": "Cycle d\u00e9licat (Deluxe)",
         "url": "https://open.spotify.com/album/2Z4Dya3ETZefsipO0omfZy"
       },
@@ -1223,22 +1223,18 @@
     {
       "added_at": "2026-12-11 05:02:21",
       "album": {
-        "name": "Soleil m\u00e2ch\u00e9 (Deluxe)",
-        "url": "https://open.spotify.com/album/7IGfOCio5mpupVMo6isDVp"
+        "name": "Deux places au cimeti\u00e8re",
+        "url": "https://open.spotify.com/album/2Gar69x6vCCYKUfuTLvVUf"
       },
       "artists": [
         {
-          "name": "Marco Ema",
-          "url": "https://open.spotify.com/artist/5pyRXeeFhE3qPzioZRg5HJ"
-        },
-        {
-          "name": "Rose Perron",
-          "url": "https://open.spotify.com/artist/6arQDOSIlfPHcQntq07PwB"
+          "name": "Grand Eug\u00e8ne",
+          "url": "https://open.spotify.com/artist/15HoDsauDCgOxvCFijHxdT"
         }
       ],
-      "duration_ms": 248586,
-      "name": "Tarot",
-      "url": "https://open.spotify.com/track/1PNaCwrKIBqjaK5FR2NnUJ"
+      "duration_ms": 213064,
+      "name": "Cimeti\u00e8re",
+      "url": "https://open.spotify.com/track/4ATBchsxcAjYF9fd8cNfIr"
     },
     {
       "added_at": "2026-12-11 05:02:21",

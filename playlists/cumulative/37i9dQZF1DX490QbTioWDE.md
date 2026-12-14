@@ -4,7 +4,7 @@
 
 > Fuego y Pasión\. Pasión Cordobesa, pasión Argentina\. <br/>Foto: Luck Ra & DesaKTa2
 
-657 songs - 1 day 15 hr 30 min
+658 songs - 1 day 15 hr 33 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -235,6 +235,7 @@
 | [Hasta la Madre](https://open.spotify.com/track/1HBZMNyfxINzHjfkqSPmDx) | [Tru La La](https://open.spotify.com/artist/1EsaxlwSz9CLqVRjZYnP3H) | [Hasta La Madre](https://open.spotify.com/album/0hCZHDeQmBVinTPuWd6vba) | 2:02 | 2024-05-24 | 2024-06-08 |
 | [Hasta Que Me Olvides](https://open.spotify.com/track/4MtuoIRFMZeKOeVGxDUR8O) | [El Vecino](https://open.spotify.com/artist/5BAshsAHEexc7z1Zso0LZt) | [Hasta Que Me Olvides](https://open.spotify.com/album/42Krexxg6tMxOepX9Dnoej) | 3:38 | 2025-11-21 | 2026-11-06 |
 | [Hasta Que Te Conoci](https://open.spotify.com/track/47Jer41va3Qk9gDQHTCtns) | [Banda Mix](https://open.spotify.com/artist/6D5yvbvtW8ogLKkNWFsDDv) | [Hasta Que Te Conoci](https://open.spotify.com/album/5Y9VVWPYWobRe8eDtD7II1) | 2:47 | 2024-12-13 | 2025-03-09 |
+| [Hay Onda Cuartetera](https://open.spotify.com/track/66qvWeHw9krXiF26L01SV4) | [Los Reyes del Cuarteto](https://open.spotify.com/artist/7xEiX76imldiwL3joKgoAm) | [Hay Onda Cuartetera](https://open.spotify.com/album/3ybTALPdpnWsX7dVAA7y9H) | 3:28 | 2026-12-04 |  |
 | [Hola](https://open.spotify.com/track/3YHUkhWVlM0KhBEYLXqyFj) | [Ulises Bueno](https://open.spotify.com/artist/2UqRkW2wfEkZmyvKyTTv2W), [Cristian Castro](https://open.spotify.com/artist/2AZOALDIBORfbzKTuliwdJ) | [Hola](https://open.spotify.com/album/380P3ZSSNeJgQ3AeyOE5dz) | 2:38 | 2024-08-30 | 2026-01-31 |
 | [Hola Bebe](https://open.spotify.com/track/3ty9mgcIIvgQ0j9qCmtUKy) | [ARRIBA LAS PALMAS](https://open.spotify.com/artist/3UwhcTFnEvxWVudjilDwu2) | [Hola Bebe](https://open.spotify.com/album/2bLKhZCC42Tqm28MqmQAZ4) | 3:24 | 2023-01-13 | 2023-01-21 |
 | [HOLA PERDIDA](https://open.spotify.com/track/10eRgZUM59q2G5ogpztSeL) | [Luck Ra](https://open.spotify.com/artist/4kcQWQDK0u9AftVSpdrAgk), [KHEA](https://open.spotify.com/artist/4m6ubhNsdwF4psNf3R8kwR) | [HOLA PERDIDA](https://open.spotify.com/album/1CoW3JLanCH9BjdttRNjIl) | 2:46 | 2024-01-05 | 2026-09-12 |
@@ -433,7 +434,7 @@
 | [Pa / Qué Agonía \(En Vivo\)](https://open.spotify.com/track/6z2pclRaetjSJ3SzwoH2Dy) | [La K'onga](https://open.spotify.com/artist/3ghRXw2nUEH2THaL82hw8R), [Eugenia Quevedo](https://open.spotify.com/artist/13t1RROs40VnX8PtMUnBqc) | [Pa / Qué Agonía \(En Vivo\)](https://open.spotify.com/album/6uPtbV7PRfFQozvLfer2ta) | 5:41 | 2024-12-06 | 2025-03-01 |
 | [Pa Tipos Como Tú](https://open.spotify.com/track/7MKGuyRMZMakvnH5r5zfR1) | [Eugenia Quevedo](https://open.spotify.com/artist/13t1RROs40VnX8PtMUnBqc), [La banda de Carlitos](https://open.spotify.com/artist/1pmmkE3BIdh9pxHecU09Oo) | [Pa Tipos Como Tu \(KzRP Cuarteto\)](https://open.spotify.com/album/0vyO1w9K073y0gMGQ8zQGM) | 3:24 | 2023-04-24 | 2023-05-06 |
 | [Paloma loca](https://open.spotify.com/track/2wumYxMsFw0jfceJYHiocH) | [La Mona Jimenez](https://open.spotify.com/artist/64DFKvGarD5nmkfaIiiakf), [Sergio Oliva and Freddy Zavaley](https://open.spotify.com/artist/3NJ2rCIzLmZpmB4RF1MbHC) | [Bien Ahí !](https://open.spotify.com/album/5Cx6T8n7Hk6m0hrdojXp6B) | 3:13 | 2021-12-24 |  |
-| [Para Repetir \- Versión Cuarteto \- En Vivo](https://open.spotify.com/track/0zIPLZvJpHTYlH38u9lfSw) | [Eugenia Quevedo](https://open.spotify.com/artist/13t1RROs40VnX8PtMUnBqc), [Roze Oficial](https://open.spotify.com/artist/2Hxu0Wmd7FUm0euCVInVrN), [Big One](https://open.spotify.com/artist/2OhUNb01gLwygOizYvTm0e) | [Para Repetir \- Versión Cuarteto \(En Vivo\)](https://open.spotify.com/album/4Cpk7cozrkgmCJ6EvbdxC8) | 3:37 | 2026-04-17 |  |
+| [Para Repetir \- Versión Cuarteto \- En Vivo](https://open.spotify.com/track/0zIPLZvJpHTYlH38u9lfSw) | [Eugenia Quevedo](https://open.spotify.com/artist/13t1RROs40VnX8PtMUnBqc), [Roze Oficial](https://open.spotify.com/artist/2Hxu0Wmd7FUm0euCVInVrN), [Big One](https://open.spotify.com/artist/2OhUNb01gLwygOizYvTm0e) | [Para Repetir \- Versión Cuarteto \(En Vivo\)](https://open.spotify.com/album/4Cpk7cozrkgmCJ6EvbdxC8) | 3:37 | 2026-04-17 | 2026-12-14 |
 | [Payaso \- En Vivo](https://open.spotify.com/track/6Fr3387z9p0IP08Fw1yxtV) | [Banda Mix](https://open.spotify.com/artist/6D5yvbvtW8ogLKkNWFsDDv) | [Payaso \(En Vivo\)](https://open.spotify.com/album/2oMloTN3HaUffg1o2VzyyV) | 3:29 | 2022-04-29 | 2022-07-11 |
 | [Pensando en Ti](https://open.spotify.com/track/7KCRgts0H0XIFpjKpd7lyr) | [Ale Ceberio](https://open.spotify.com/artist/7fxj9VjDxGpHfOPEkgxm6e) | [Pensando en Ti](https://open.spotify.com/album/6p9W0n96M50o80ztgz7WOK) | 4:30 | 2022-01-14 | 2022-07-15 |
 | [Pepas](https://open.spotify.com/track/6Ss1uVF4qq1x5dJOm1R1ga) | [Q' Lokura](https://open.spotify.com/artist/7dlkBH23ERFXxuNoMHq94Y) | [Pepas](https://open.spotify.com/album/1Jc0KotW5Rv5jI4uUuWSeq) | 2:50 | 2021-12-24 | 2022-10-18 |

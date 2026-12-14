@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1hVRardJ30X.md) - [plain]
 
 > New music by Yorghaki & LOS MENOR3S, Carin Leon, Feid & Silvestre Dangond, Dei V and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 646,557 likes - 39 songs - 1 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 646,539 likes - 39 songs - 1 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

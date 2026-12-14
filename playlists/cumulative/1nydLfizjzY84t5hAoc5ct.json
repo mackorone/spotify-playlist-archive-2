@@ -437,6 +437,24 @@
     },
     {
       "album": {
+        "name": "An Turas Dhachaigh",
+        "url": "https://open.spotify.com/album/76FnZXybvCGIGL9YQwl19e"
+      },
+      "artists": [
+        {
+          "name": "Josie Duncan",
+          "url": "https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173088,
+      "name": "An Turas Dhachaigh",
+      "url": "https://open.spotify.com/track/0NpR7mcf2SNRR9bRc0EtkY"
+    },
+    {
+      "album": {
         "name": "Choice Blooms",
         "url": "https://open.spotify.com/album/6plVIfUeOqZvVUjWSgova4"
       },
@@ -5656,6 +5674,24 @@
       "duration_ms": 228504,
       "name": "Miniature Self",
       "url": "https://open.spotify.com/track/5LHfXS9EJuG8phOzcVLon6"
+    },
+    {
+      "album": {
+        "name": "Moon & Stars",
+        "url": "https://open.spotify.com/album/5N8FgegPgYsQjbGEbtO0Lq"
+      },
+      "artists": [
+        {
+          "name": "Josie Duncan",
+          "url": "https://open.spotify.com/artist/37YlEmaL9YkB5UiIvH1MPv"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228309,
+      "name": "Moon & Stars",
+      "url": "https://open.spotify.com/track/6eCoREWLXNaBWoRQaDrhrf"
     },
     {
       "album": {

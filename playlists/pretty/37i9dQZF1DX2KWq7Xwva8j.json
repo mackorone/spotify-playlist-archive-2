@@ -1,6 +1,6 @@
 {
   "description": "El futuro ya est\u00e1 aqu\u00ed, con nuestra nueva promoci\u00f3n. Foto: Teo Planell.",
-  "num_followers": 30231,
+  "num_followers": 30233,
   "original_name": "RADAR Espa\u00f1a",
   "owner": {
     "name": "Spotify",
@@ -155,18 +155,22 @@
     {
       "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Que no seas de nadie",
-        "url": "https://open.spotify.com/album/3aReeY5pwXOg0cb533n6NU"
+        "name": "Tu no est\u00e1s sola",
+        "url": "https://open.spotify.com/album/769d4Of1bYO5Pt3m1YLkpp"
       },
       "artists": [
         {
           "name": "El Bobo de las 3000",
           "url": "https://open.spotify.com/artist/0Gqu6SH6up2gE5Hkj1Y4eB"
+        },
+        {
+          "name": "Moncho Chavea",
+          "url": "https://open.spotify.com/artist/7fL1kRUb9Zv1xxgOmsuUPn"
         }
       ],
-      "duration_ms": 145957,
-      "name": "Que no seas de nadie",
-      "url": "https://open.spotify.com/track/07Gs0ryBZ4iU0pkzGbmuYN"
+      "duration_ms": 208000,
+      "name": "Tu no est\u00e1s sola",
+      "url": "https://open.spotify.com/track/5kJJUScriQ6h6k3yIQfCgR"
     },
     {
       "added_at": "2026-12-04 09:31:17",
@@ -243,22 +247,18 @@
     {
       "added_at": "2026-12-04 09:31:17",
       "album": {
-        "name": "Tu no est\u00e1s sola",
-        "url": "https://open.spotify.com/album/769d4Of1bYO5Pt3m1YLkpp"
+        "name": "Que no seas de nadie",
+        "url": "https://open.spotify.com/album/3aReeY5pwXOg0cb533n6NU"
       },
       "artists": [
         {
           "name": "El Bobo de las 3000",
           "url": "https://open.spotify.com/artist/0Gqu6SH6up2gE5Hkj1Y4eB"
-        },
-        {
-          "name": "Moncho Chavea",
-          "url": "https://open.spotify.com/artist/7fL1kRUb9Zv1xxgOmsuUPn"
         }
       ],
-      "duration_ms": 208000,
-      "name": "Tu no est\u00e1s sola",
-      "url": "https://open.spotify.com/track/5kJJUScriQ6h6k3yIQfCgR"
+      "duration_ms": 145957,
+      "name": "Que no seas de nadie",
+      "url": "https://open.spotify.com/track/07Gs0ryBZ4iU0pkzGbmuYN"
     },
     {
       "added_at": "2026-12-04 09:31:17",

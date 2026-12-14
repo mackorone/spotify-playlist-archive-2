@@ -1,6 +1,6 @@
 {
   "description": "La playlist \u00e0 la cool pour accompagner votre d\u00eener !",
-  "num_followers": 189229,
+  "num_followers": 189232,
   "original_name": "D\u00eener entre amis",
   "owner": {
     "name": "Spotify",
@@ -347,6 +347,22 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
+        "name": "Odyss\u00e9e - EP",
+        "url": "https://open.spotify.com/album/346ZDnGgJudDau17EEyWWA"
+      },
+      "artists": [
+        {
+          "name": "L'Imp\u00e9ratrice",
+          "url": "https://open.spotify.com/artist/4PwlsrN0t5mLN0C827cbEU"
+        }
+      ],
+      "duration_ms": 248892,
+      "name": "Agitations tropicales",
+      "url": "https://open.spotify.com/track/2La21GqU4fKTQLcfLxTeoz"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
         "name": "Portraits",
         "url": "https://open.spotify.com/album/4nNZ5UJCzhlfJbip0SDLI1"
       },
@@ -363,22 +379,6 @@
       "duration_ms": 219945,
       "name": "Steal",
       "url": "https://open.spotify.com/track/0pAiyIHt9DyHOjWgF41kp6"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
-        "name": "Odyss\u00e9e - EP",
-        "url": "https://open.spotify.com/album/346ZDnGgJudDau17EEyWWA"
-      },
-      "artists": [
-        {
-          "name": "L'Imp\u00e9ratrice",
-          "url": "https://open.spotify.com/artist/4PwlsrN0t5mLN0C827cbEU"
-        }
-      ],
-      "duration_ms": 248892,
-      "name": "Agitations tropicales",
-      "url": "https://open.spotify.com/track/2La21GqU4fKTQLcfLxTeoz"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -811,6 +811,22 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
+        "name": "uplifters",
+        "url": "https://open.spotify.com/album/0afPcz0gfOOyLB3yffX7m9"
+      },
+      "artists": [
+        {
+          "name": "Isaac Delusion",
+          "url": "https://open.spotify.com/artist/2HGAZDmVV3GAH4XFAZdvSG"
+        }
+      ],
+      "duration_ms": 212213,
+      "name": "couleur menthe \u00e0 l'eau",
+      "url": "https://open.spotify.com/track/2jAifF3EKOi3uI628cmKC0"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
         "name": "Sim",
         "url": "https://open.spotify.com/album/36fWvul2SzklDegMxkLRyC"
       },
@@ -843,22 +859,6 @@
       "duration_ms": 219609,
       "name": "One song away from crying",
       "url": "https://open.spotify.com/track/7EzqmGOTlrzy1NxZRjeuVV"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
-        "name": "uplifters",
-        "url": "https://open.spotify.com/album/0afPcz0gfOOyLB3yffX7m9"
-      },
-      "artists": [
-        {
-          "name": "Isaac Delusion",
-          "url": "https://open.spotify.com/artist/2HGAZDmVV3GAH4XFAZdvSG"
-        }
-      ],
-      "duration_ms": 212213,
-      "name": "couleur menthe \u00e0 l'eau",
-      "url": "https://open.spotify.com/track/2jAifF3EKOi3uI628cmKC0"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -911,22 +911,6 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
-        "name": "Young And Dumb",
-        "url": "https://open.spotify.com/album/6hyFFdt3IJXi9bUDukRw4r"
-      },
-      "artists": [
-        {
-          "name": "Everything But The Girl",
-          "url": "https://open.spotify.com/artist/13ccXrK7AmXb4TddMkE7jy"
-        }
-      ],
-      "duration_ms": 157173,
-      "name": "Young And Dumb",
-      "url": "https://open.spotify.com/track/4b3EgGk2hdOQwBHvFQUTmJ"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
         "name": "The Banjo Song",
         "url": "https://open.spotify.com/album/1FElMhQ7y5kl7DhW6e1rDn"
       },
@@ -939,6 +923,22 @@
       "duration_ms": 229760,
       "name": "The Banjo Song",
       "url": "https://open.spotify.com/track/2SAbtWqrD3YT4oHq993bq1"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
+        "name": "Young And Dumb",
+        "url": "https://open.spotify.com/album/6hyFFdt3IJXi9bUDukRw4r"
+      },
+      "artists": [
+        {
+          "name": "Everything But The Girl",
+          "url": "https://open.spotify.com/artist/13ccXrK7AmXb4TddMkE7jy"
+        }
+      ],
+      "duration_ms": 157173,
+      "name": "Young And Dumb",
+      "url": "https://open.spotify.com/track/4b3EgGk2hdOQwBHvFQUTmJ"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1123,6 +1123,22 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
+        "name": "Senro",
+        "url": "https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH"
+      },
+      "artists": [
+        {
+          "name": "Mei Semones",
+          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
+        }
+      ],
+      "duration_ms": 308933,
+      "name": "Senro",
+      "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
         "name": "Somewhere In Between",
         "url": "https://open.spotify.com/album/1SyEXGFsWxnHjD1UsdACMk"
       },
@@ -1151,22 +1167,6 @@
       "duration_ms": 207493,
       "name": "Jardin d'hiver",
       "url": "https://open.spotify.com/track/5C3JV46f6w2HXNs1QPJ34q"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
-        "name": "Senro",
-        "url": "https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH"
-      },
-      "artists": [
-        {
-          "name": "Mei Semones",
-          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
-        }
-      ],
-      "duration_ms": 308933,
-      "name": "Senro",
-      "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1271,6 +1271,22 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
+        "name": "Barchords",
+        "url": "https://open.spotify.com/album/753yeghJKIjYDaLbJB2ZW9"
+      },
+      "artists": [
+        {
+          "name": "Bahamas",
+          "url": "https://open.spotify.com/artist/4C50EbCS11M0VbGyH3OfLt"
+        }
+      ],
+      "duration_ms": 236720,
+      "name": "Lost In The Light",
+      "url": "https://open.spotify.com/track/25J4d78ESH2MgAJoIakB8O"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
         "name": "Where We're At",
         "url": "https://open.spotify.com/album/3mrWnK7ntMoxbTFYF4jQqc"
       },
@@ -1295,22 +1311,6 @@
       "duration_ms": 240013,
       "name": "Sometimes",
       "url": "https://open.spotify.com/track/0u4KRGZTttn6qhp3ztSQMc"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
-        "name": "Barchords",
-        "url": "https://open.spotify.com/album/753yeghJKIjYDaLbJB2ZW9"
-      },
-      "artists": [
-        {
-          "name": "Bahamas",
-          "url": "https://open.spotify.com/artist/4C50EbCS11M0VbGyH3OfLt"
-        }
-      ],
-      "duration_ms": 236720,
-      "name": "Lost In The Light",
-      "url": "https://open.spotify.com/track/25J4d78ESH2MgAJoIakB8O"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1343,6 +1343,22 @@
       "duration_ms": 226749,
       "name": "BATMAN",
       "url": "https://open.spotify.com/track/6xbm3SABfyvW2MQD4wj5Bd"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
+        "name": "All Night",
+        "url": "https://open.spotify.com/album/1im0h8ZGiQppPqeXDLS2td"
+      },
+      "artists": [
+        {
+          "name": "Tokyo Tea Room",
+          "url": "https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD"
+        }
+      ],
+      "duration_ms": 196813,
+      "name": "All Night",
+      "url": "https://open.spotify.com/track/6JvDU5tu5vl2aWReFKjQsL"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1391,34 +1407,18 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
-        "name": "All Night",
-        "url": "https://open.spotify.com/album/1im0h8ZGiQppPqeXDLS2td"
+        "name": "Big Ideas",
+        "url": "https://open.spotify.com/album/1kjXsTcOBBsFMd0fP1h3dp"
       },
       "artists": [
         {
-          "name": "Tokyo Tea Room",
-          "url": "https://open.spotify.com/artist/3lzTKwFsOqxtp5cLJ2qbSD"
+          "name": "After Louise",
+          "url": "https://open.spotify.com/artist/6tjPtIeNLFkHlDQG2mRy3W"
         }
       ],
-      "duration_ms": 196813,
-      "name": "All Night",
-      "url": "https://open.spotify.com/track/6JvDU5tu5vl2aWReFKjQsL"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
-        "name": "Auto Mirage",
-        "url": "https://open.spotify.com/album/5WFdnXWiH9hrnopOxlWAjD"
-      },
-      "artists": [
-        {
-          "name": "Golf Trip",
-          "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
-        }
-      ],
-      "duration_ms": 189937,
-      "name": "Golden Age",
-      "url": "https://open.spotify.com/track/7rRXt8s4ZrG4qRpWcgURzl"
+      "duration_ms": 179990,
+      "name": "Big Ideas",
+      "url": "https://open.spotify.com/track/2RtBuwRZCLyTsYdMHBb58C"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1439,18 +1439,18 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
-        "name": "Big Ideas",
-        "url": "https://open.spotify.com/album/1kjXsTcOBBsFMd0fP1h3dp"
+        "name": "Auto Mirage",
+        "url": "https://open.spotify.com/album/5WFdnXWiH9hrnopOxlWAjD"
       },
       "artists": [
         {
-          "name": "After Louise",
-          "url": "https://open.spotify.com/artist/6tjPtIeNLFkHlDQG2mRy3W"
+          "name": "Golf Trip",
+          "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
         }
       ],
-      "duration_ms": 179990,
-      "name": "Big Ideas",
-      "url": "https://open.spotify.com/track/2RtBuwRZCLyTsYdMHBb58C"
+      "duration_ms": 189937,
+      "name": "Golden Age",
+      "url": "https://open.spotify.com/track/7rRXt8s4ZrG4qRpWcgURzl"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1471,6 +1471,22 @@
       "duration_ms": 210168,
       "name": "When the Magic Comes",
       "url": "https://open.spotify.com/track/35pjjQ26PZhiDcuheub7rX"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
+        "name": "Flamingo Serenades / Flamingo Favorites",
+        "url": "https://open.spotify.com/album/2blBb1v0ylNOrzStHBhK48"
+      },
+      "artists": [
+        {
+          "name": "The Flamingos",
+          "url": "https://open.spotify.com/artist/6iygtKnPG7TRvDaTYcLOd6"
+        }
+      ],
+      "duration_ms": 198971,
+      "name": "I Only Have Eyes for You",
+      "url": "https://open.spotify.com/track/2oSMcZnGARuxk10qd6AXrT"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1511,18 +1527,18 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
-        "name": "Flamingo Serenades / Flamingo Favorites",
-        "url": "https://open.spotify.com/album/2blBb1v0ylNOrzStHBhK48"
+        "name": "Yellow Brick Road",
+        "url": "https://open.spotify.com/album/23AaCgxiZqSapLnnIvmW3K"
       },
       "artists": [
         {
-          "name": "The Flamingos",
-          "url": "https://open.spotify.com/artist/6iygtKnPG7TRvDaTYcLOd6"
+          "name": "Quinn XCII",
+          "url": "https://open.spotify.com/artist/3ApUX1o6oSz321MMECyIYd"
         }
       ],
-      "duration_ms": 198971,
-      "name": "I Only Have Eyes for You",
-      "url": "https://open.spotify.com/track/2oSMcZnGARuxk10qd6AXrT"
+      "duration_ms": 152062,
+      "name": "Yellow Brick Road",
+      "url": "https://open.spotify.com/track/3pEOD1EmWMAPRDmBxg299G"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1547,22 +1563,6 @@
       "duration_ms": 195360,
       "name": "Miracle",
       "url": "https://open.spotify.com/track/4MqnoDLDaYFZL9JxtCKiJT"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
-        "name": "Yellow Brick Road",
-        "url": "https://open.spotify.com/album/23AaCgxiZqSapLnnIvmW3K"
-      },
-      "artists": [
-        {
-          "name": "Quinn XCII",
-          "url": "https://open.spotify.com/artist/3ApUX1o6oSz321MMECyIYd"
-        }
-      ],
-      "duration_ms": 152062,
-      "name": "Yellow Brick Road",
-      "url": "https://open.spotify.com/track/3pEOD1EmWMAPRDmBxg299G"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1615,22 +1615,6 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
-        "name": "Give Me Your Love Back",
-        "url": "https://open.spotify.com/album/4r1zRFQ6pgIPFid4U7ztUO"
-      },
-      "artists": [
-        {
-          "name": "Anna of the North",
-          "url": "https://open.spotify.com/artist/1mSJCvDX0W7Dn7S9C6vmvI"
-        }
-      ],
-      "duration_ms": 176097,
-      "name": "Give Me Your Love Back",
-      "url": "https://open.spotify.com/track/070mI5fDgAV77ZBrmoAcfs"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
         "name": "All This Time",
         "url": "https://open.spotify.com/album/3KhyWt0ItwjnRmII9l54L7"
       },
@@ -1643,6 +1627,22 @@
       "duration_ms": 227040,
       "name": "All This Time",
       "url": "https://open.spotify.com/track/6ei7thpDseoyw6BiScQQS0"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
+        "name": "Give Me Your Love Back",
+        "url": "https://open.spotify.com/album/4r1zRFQ6pgIPFid4U7ztUO"
+      },
+      "artists": [
+        {
+          "name": "Anna of the North",
+          "url": "https://open.spotify.com/artist/1mSJCvDX0W7Dn7S9C6vmvI"
+        }
+      ],
+      "duration_ms": 176097,
+      "name": "Give Me Your Love Back",
+      "url": "https://open.spotify.com/track/070mI5fDgAV77ZBrmoAcfs"
     },
     {
       "added_at": "2026-12-11 15:28:57",
@@ -1679,22 +1679,6 @@
     {
       "added_at": "2026-12-11 15:28:57",
       "album": {
-        "name": "Go For The Other Side",
-        "url": "https://open.spotify.com/album/47W7mP5qdbJuR7NAcgccgl"
-      },
-      "artists": [
-        {
-          "name": "Golf Trip",
-          "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "Go For The Other Side",
-      "url": "https://open.spotify.com/track/4i7ZRojYjzCNi2a3lpzfhs"
-    },
-    {
-      "added_at": "2026-12-11 15:28:57",
-      "album": {
         "name": "Rapids of Love",
         "url": "https://open.spotify.com/album/0fZHbSZLXoslXNX1xuaC8D"
       },
@@ -1707,6 +1691,22 @@
       "duration_ms": 165554,
       "name": "Rapids of Love",
       "url": "https://open.spotify.com/track/5FGGgeSA7S5acKX1Z5nQPp"
+    },
+    {
+      "added_at": "2026-12-11 15:28:57",
+      "album": {
+        "name": "Go For The Other Side",
+        "url": "https://open.spotify.com/album/47W7mP5qdbJuR7NAcgccgl"
+      },
+      "artists": [
+        {
+          "name": "Golf Trip",
+          "url": "https://open.spotify.com/artist/2cSZwherHAASXofK9ZFK2A"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "Go For The Other Side",
+      "url": "https://open.spotify.com/track/4i7ZRojYjzCNi2a3lpzfhs"
     }
   ],
   "unique_name": "D\u00eener entre amis",

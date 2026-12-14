@@ -1,6 +1,6 @@
 {
   "description": "\u5bd2\u3044\u51ac\u306f\u5fc3\u3092\u6696\u3081\u308b\u30cf\u30fc\u30c8\u30d5\u30eb\u306a\u697d\u66f2\u3092\u304a\u4f9b\u306b\u3002\u3042\u306a\u305f\u306e\u65e5\u3005\u306b\u97f3\u697d\u3092\u3002",
-  "num_followers": 27707,
+  "num_followers": 27763,
   "original_name": "\u51ac\u306e\u30b5\u30a6\u30f3\u30c9\u30c8\u30e9\u30c3\u30af",
   "owner": {
     "name": "Spotify",
@@ -89,22 +89,6 @@
       "url": "https://open.spotify.com/track/7CmWXD3w1xOO53AAO4LRVQ"
     },
     {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
-        "name": "Attitude",
-        "url": "https://open.spotify.com/album/3bRSI9DOQA2KdJ7t6zdW0V"
-      },
-      "artists": [
-        {
-          "name": "Mrs. GREEN APPLE",
-          "url": "https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9"
-        }
-      ],
-      "duration_ms": 321306,
-      "name": "\u50d5\u306e\u3053\u3068",
-      "url": "https://open.spotify.com/track/0tnhoHUrHfcLi9hPknUFZ4"
-    },
-    {
       "added_at": "2026-12-08 15:00:34",
       "album": {
         "name": "\u544a\u767d",
@@ -119,6 +103,22 @@
       "duration_ms": 217176,
       "name": "\u544a\u767d",
       "url": "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg"
+    },
+    {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "Attitude",
+        "url": "https://open.spotify.com/album/3bRSI9DOQA2KdJ7t6zdW0V"
+      },
+      "artists": [
+        {
+          "name": "Mrs. GREEN APPLE",
+          "url": "https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9"
+        }
+      ],
+      "duration_ms": 321306,
+      "name": "\u50d5\u306e\u3053\u3068",
+      "url": "https://open.spotify.com/track/0tnhoHUrHfcLi9hPknUFZ4"
     },
     {
       "added_at": "2025-03-11 22:40:18",
@@ -511,22 +511,6 @@
     {
       "added_at": "2025-10-23 13:55:51",
       "album": {
-        "name": "eyes",
-        "url": "https://open.spotify.com/album/3FFBo52XG8Iqz2c9NvLJRn"
-      },
-      "artists": [
-        {
-          "name": "milet",
-          "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
-        }
-      ],
-      "duration_ms": 222306,
-      "name": "inside you",
-      "url": "https://open.spotify.com/track/6dxjfasDAe8v56M308tQdz"
-    },
-    {
-      "added_at": "2025-10-23 13:55:51",
-      "album": {
         "name": "\u7a32\u57a3\u6f64\u4e0025\u5468\u5e74\u30d9\u30b9\u30c8 Rainy Voice",
         "url": "https://open.spotify.com/album/0dcJjG6zEoEJsaj90vM9Of"
       },
@@ -539,6 +523,22 @@
       "duration_ms": 269626,
       "name": "\u30af\u30ea\u30b9\u30de\u30b9\u30ad\u30e3\u30ed\u30eb\u306e\u9803\u306b\u306f",
       "url": "https://open.spotify.com/track/41d7uC7xV3u82wMN0TOoGy"
+    },
+    {
+      "added_at": "2025-10-23 13:55:51",
+      "album": {
+        "name": "eyes",
+        "url": "https://open.spotify.com/album/3FFBo52XG8Iqz2c9NvLJRn"
+      },
+      "artists": [
+        {
+          "name": "milet",
+          "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
+        }
+      ],
+      "duration_ms": 222306,
+      "name": "inside you",
+      "url": "https://open.spotify.com/track/6dxjfasDAe8v56M308tQdz"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -737,22 +737,6 @@
       "url": "https://open.spotify.com/track/0SI0Te2JQTMe05NEmNbje6"
     },
     {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "\u30a8\u30f3\u30d0\u30fc\u30c8\u30fc\u30c1\uff0f\u306f\u3058\u307e\u308a\u306e\u3055\u3088\u306a\u3089\uff0fUmm",
-        "url": "https://open.spotify.com/album/62utCk94nua4rtxOxmVqLi"
-      },
-      "artists": [
-        {
-          "name": "sumika",
-          "url": "https://open.spotify.com/artist/0ySFZq3Wd0SQUyJUzmJAeb"
-        }
-      ],
-      "duration_ms": 267040,
-      "name": "\u306f\u3058\u307e\u308a\u306e\u3055\u3088\u306a\u3089",
-      "url": "https://open.spotify.com/track/464dbyDMydjUI1qFajzHoo"
-    },
-    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "Kiroro\u306e\u3046\u305f \u2460",
@@ -767,6 +751,22 @@
       "duration_ms": 345086,
       "name": "\u51ac\u306e\u3046\u305f",
       "url": "https://open.spotify.com/track/13ZrdwZjgT6P1In07B4TBF"
+    },
+    {
+      "added_at": "2026-12-08 15:00:34",
+      "album": {
+        "name": "\u30a8\u30f3\u30d0\u30fc\u30c8\u30fc\u30c1\uff0f\u306f\u3058\u307e\u308a\u306e\u3055\u3088\u306a\u3089\uff0fUmm",
+        "url": "https://open.spotify.com/album/62utCk94nua4rtxOxmVqLi"
+      },
+      "artists": [
+        {
+          "name": "sumika",
+          "url": "https://open.spotify.com/artist/0ySFZq3Wd0SQUyJUzmJAeb"
+        }
+      ],
+      "duration_ms": 267040,
+      "name": "\u306f\u3058\u307e\u308a\u306e\u3055\u3088\u306a\u3089",
+      "url": "https://open.spotify.com/track/464dbyDMydjUI1qFajzHoo"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -837,6 +837,22 @@
       "url": "https://open.spotify.com/track/5snNa3VGFhT80VzkVNPKTG"
     },
     {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "Happy X-mas (War Is Over)",
+        "url": "https://open.spotify.com/album/4eP51T6TYR1cOFYwZNc6XE"
+      },
+      "artists": [
+        {
+          "name": "Awich",
+          "url": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
+        }
+      ],
+      "duration_ms": 268000,
+      "name": "Happy X-mas (War Is Over)",
+      "url": "https://open.spotify.com/track/4JQS958NdP0PqfcoYFxrhV"
+    },
+    {
       "added_at": "2025-10-23 13:55:51",
       "album": {
         "name": "\u6708\u306b\u5420\u3048\u308b",
@@ -867,22 +883,6 @@
       "duration_ms": 237200,
       "name": "\u307e\u3063\u3057\u308d",
       "url": "https://open.spotify.com/track/2PwOOgg8PavBNIWsPLIkr3"
-    },
-    {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "Happy X-mas (War Is Over)",
-        "url": "https://open.spotify.com/album/4eP51T6TYR1cOFYwZNc6XE"
-      },
-      "artists": [
-        {
-          "name": "Awich",
-          "url": "https://open.spotify.com/artist/0FnDCrmcQT8qz5TEsZIYw5"
-        }
-      ],
-      "duration_ms": 268000,
-      "name": "Happy X-mas (War Is Over)",
-      "url": "https://open.spotify.com/track/4JQS958NdP0PqfcoYFxrhV"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1081,22 +1081,6 @@
       "url": "https://open.spotify.com/track/33JtUjUhbfJlBbdCXH6v5I"
     },
     {
-      "added_at": "2025-10-24 07:45:46",
-      "album": {
-        "name": "Junior Sweet",
-        "url": "https://open.spotify.com/album/6mOQ8WkcSPoIk8w3zA6ZuG"
-      },
-      "artists": [
-        {
-          "name": "Chara",
-          "url": "https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp"
-        }
-      ],
-      "duration_ms": 232760,
-      "name": "\u30df\u30eb\u30af",
-      "url": "https://open.spotify.com/track/3tFY3KX0w4DwynMKepKkUU"
-    },
-    {
       "added_at": "2026-12-08 15:00:34",
       "album": {
         "name": "\u51ac\u7389",
@@ -1115,18 +1099,18 @@
     {
       "added_at": "2025-10-24 07:45:46",
       "album": {
-        "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
-        "url": "https://open.spotify.com/album/5fWcpMjZtpv1lc74m62bwm"
+        "name": "Junior Sweet",
+        "url": "https://open.spotify.com/album/6mOQ8WkcSPoIk8w3zA6ZuG"
       },
       "artists": [
         {
-          "name": "Original Love",
-          "url": "https://open.spotify.com/artist/76QaFuQNldIJkAkDmaMAck"
+          "name": "Chara",
+          "url": "https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp"
         }
       ],
-      "duration_ms": 292960,
-      "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
-      "url": "https://open.spotify.com/track/3ngihcNtaHh3ggXwPPpXYv"
+      "duration_ms": 232760,
+      "name": "\u30df\u30eb\u30af",
+      "url": "https://open.spotify.com/track/3tFY3KX0w4DwynMKepKkUU"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1143,6 +1127,22 @@
       "duration_ms": 276333,
       "name": "OH MY LITTLE GIRL",
       "url": "https://open.spotify.com/track/7gRwEA36B5Oq7oUlCcWLKb"
+    },
+    {
+      "added_at": "2025-10-24 07:45:46",
+      "album": {
+        "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
+        "url": "https://open.spotify.com/album/5fWcpMjZtpv1lc74m62bwm"
+      },
+      "artists": [
+        {
+          "name": "Original Love",
+          "url": "https://open.spotify.com/artist/76QaFuQNldIJkAkDmaMAck"
+        }
+      ],
+      "duration_ms": 292960,
+      "name": "\u30d7\u30e9\u30a4\u30de\u30eb",
+      "url": "https://open.spotify.com/track/3ngihcNtaHh3ggXwPPpXYv"
     },
     {
       "added_at": "2025-10-23 13:55:51",
@@ -1265,22 +1265,6 @@
       "url": "https://open.spotify.com/track/13ndjn8Ro8ytUJQJfNVYz4"
     },
     {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "MOOOOD",
-        "url": "https://open.spotify.com/album/1751AqwDqxs2FCPBUUUwrM"
-      },
-      "artists": [
-        {
-          "name": "GOOD BYE APRIL",
-          "url": "https://open.spotify.com/artist/39dx9cIjJILxA81LkcPf38"
-        }
-      ],
-      "duration_ms": 224786,
-      "name": "PASSENGER",
-      "url": "https://open.spotify.com/track/5pUloHnkhzBRg2y8xnWKcL"
-    },
-    {
       "added_at": "2025-12-05 00:27:18",
       "album": {
         "name": "Underneath the Lights",
@@ -1295,6 +1279,22 @@
       "duration_ms": 236551,
       "name": "Underneath the Lights",
       "url": "https://open.spotify.com/track/2NOeS29mW1tNJ9oEuw0njn"
+    },
+    {
+      "added_at": "2026-12-08 15:00:34",
+      "album": {
+        "name": "MOOOOD",
+        "url": "https://open.spotify.com/album/1751AqwDqxs2FCPBUUUwrM"
+      },
+      "artists": [
+        {
+          "name": "GOOD BYE APRIL",
+          "url": "https://open.spotify.com/artist/39dx9cIjJILxA81LkcPf38"
+        }
+      ],
+      "duration_ms": 224786,
+      "name": "PASSENGER",
+      "url": "https://open.spotify.com/track/5pUloHnkhzBRg2y8xnWKcL"
     },
     {
       "added_at": "2025-12-05 00:27:18",
@@ -1329,20 +1329,20 @@
       "url": "https://open.spotify.com/track/1motHZAL15sqtVQAei0PGR"
     },
     {
-      "added_at": "2025-03-11 22:40:18",
+      "added_at": "2026-12-08 15:00:34",
       "album": {
-        "name": "Moonlight",
-        "url": "https://open.spotify.com/album/1B7s0MuLuwvGpSMOpzKDTN"
+        "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
+        "url": "https://open.spotify.com/album/3bzlDdQf4zJoyIzrDOj37e"
       },
       "artists": [
         {
-          "name": "Yo-Sea",
-          "url": "https://open.spotify.com/artist/0ayU6CR43tInomJqB9JfRw"
+          "name": "DEAN FUJIOKA",
+          "url": "https://open.spotify.com/artist/59m6Auk4r76d16XDpOznCY"
         }
       ],
-      "duration_ms": 209639,
-      "name": "Moonlight",
-      "url": "https://open.spotify.com/track/20oWyi2kyCBXvgmD41XYEm"
+      "duration_ms": 243693,
+      "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
+      "url": "https://open.spotify.com/track/1TLlxqCFCXqt1rCDmHLgQI"
     },
     {
       "added_at": "2025-10-24 07:45:46",
@@ -1361,6 +1361,22 @@
       "url": "https://open.spotify.com/track/1Cpa7bqFRqG5YHQz98X8yx"
     },
     {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "Moonlight",
+        "url": "https://open.spotify.com/album/1B7s0MuLuwvGpSMOpzKDTN"
+      },
+      "artists": [
+        {
+          "name": "Yo-Sea",
+          "url": "https://open.spotify.com/artist/0ayU6CR43tInomJqB9JfRw"
+        }
+      ],
+      "duration_ms": 209639,
+      "name": "Moonlight",
+      "url": "https://open.spotify.com/track/20oWyi2kyCBXvgmD41XYEm"
+    },
+    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "Ken Hirai 10th Anniversary Complete Single Collection '95-'05 \u6b4c\u30d0\u30ab",
@@ -1375,22 +1391,6 @@
       "duration_ms": 339773,
       "name": "even if",
       "url": "https://open.spotify.com/track/6rKel5kmQN62IKewLUPBze"
-    },
-    {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
-        "url": "https://open.spotify.com/album/3bzlDdQf4zJoyIzrDOj37e"
-      },
-      "artists": [
-        {
-          "name": "DEAN FUJIOKA",
-          "url": "https://open.spotify.com/artist/59m6Auk4r76d16XDpOznCY"
-        }
-      ],
-      "duration_ms": 243693,
-      "name": "\u62b1\u304d\u3057\u3081\u305f\u3044",
-      "url": "https://open.spotify.com/track/1TLlxqCFCXqt1rCDmHLgQI"
     },
     {
       "added_at": "2025-12-24 00:34:11",
@@ -1441,22 +1441,6 @@
       "url": "https://open.spotify.com/track/15cyI9UoqIOBXtnb5fPkq3"
     },
     {
-      "added_at": "2026-12-08 15:00:34",
-      "album": {
-        "name": "\u30c9\u30ad\u30c9\u30ad",
-        "url": "https://open.spotify.com/album/5xrXrpHje5LuKCdhhi3gr8"
-      },
-      "artists": [
-        {
-          "name": "\u30d1\u30fc\u30ab\u30fc\u30ba",
-          "url": "https://open.spotify.com/artist/6TVg7Kq9FSpdPLWMlHUhfW"
-        }
-      ],
-      "duration_ms": 219000,
-      "name": "\u30c9\u30ad\u30c9\u30ad",
-      "url": "https://open.spotify.com/track/54eEYFkKjiOe58ex5Ih8cf"
-    },
-    {
       "added_at": "2025-10-24 07:45:46",
       "album": {
         "name": "FEVER",
@@ -1473,20 +1457,20 @@
       "url": "https://open.spotify.com/track/0mxAShonBvdqpCTlZ1Amvu"
     },
     {
-      "added_at": "2025-03-11 22:40:18",
+      "added_at": "2026-12-08 15:00:34",
       "album": {
-        "name": "\u6b69\u307f",
-        "url": "https://open.spotify.com/album/1CIm1BQJajeRVf3dR1JMHU"
+        "name": "\u30c9\u30ad\u30c9\u30ad",
+        "url": "https://open.spotify.com/album/5xrXrpHje5LuKCdhhi3gr8"
       },
       "artists": [
         {
-          "name": "LUCKY TAPES",
-          "url": "https://open.spotify.com/artist/7tyrh2CwSnilzMD8olQxcx"
+          "name": "\u30d1\u30fc\u30ab\u30fc\u30ba",
+          "url": "https://open.spotify.com/artist/6TVg7Kq9FSpdPLWMlHUhfW"
         }
       ],
-      "duration_ms": 230809,
-      "name": "\u6b69\u307f",
-      "url": "https://open.spotify.com/track/6uBYQFQ1dL8ZYIvvc6Emth"
+      "duration_ms": 219000,
+      "name": "\u30c9\u30ad\u30c9\u30ad",
+      "url": "https://open.spotify.com/track/54eEYFkKjiOe58ex5Ih8cf"
     },
     {
       "added_at": "2026-12-08 15:00:34",
@@ -1503,6 +1487,22 @@
       "duration_ms": 257760,
       "name": "\u706f\u308a",
       "url": "https://open.spotify.com/track/4hGlajUUcCFKxoJaFdeASL"
+    },
+    {
+      "added_at": "2025-03-11 22:40:18",
+      "album": {
+        "name": "\u6b69\u307f",
+        "url": "https://open.spotify.com/album/1CIm1BQJajeRVf3dR1JMHU"
+      },
+      "artists": [
+        {
+          "name": "LUCKY TAPES",
+          "url": "https://open.spotify.com/artist/7tyrh2CwSnilzMD8olQxcx"
+        }
+      ],
+      "duration_ms": 230809,
+      "name": "\u6b69\u307f",
+      "url": "https://open.spotify.com/track/6uBYQFQ1dL8ZYIvvc6Emth"
     },
     {
       "added_at": "2025-12-11 02:28:39",
@@ -1537,22 +1537,6 @@
       "url": "https://open.spotify.com/track/3POXPYAY4VVZPwoYknIM7N"
     },
     {
-      "added_at": "2025-12-11 02:28:39",
-      "album": {
-        "name": "\u8857\u306f\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3",
-        "url": "https://open.spotify.com/album/3QSkDPqUDBpsZn2MUQhxWh"
-      },
-      "artists": [
-        {
-          "name": "\u5411\u7530\u6c11\u5b50",
-          "url": "https://open.spotify.com/artist/3UcirJpXk6043mUqjDCcIS"
-        }
-      ],
-      "duration_ms": 191747,
-      "name": "\u8857\u306f\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3",
-      "url": "https://open.spotify.com/track/1EZKPMqumpM3Jud6AQAlBZ"
-    },
-    {
       "added_at": "2026-12-08 15:00:34",
       "album": {
         "name": "WHITE BREATH feat. Shunsk\u00e9 G & The Peas",
@@ -1573,20 +1557,20 @@
       "url": "https://open.spotify.com/track/7fT1j8h1tdqRgq7JzDwv1o"
     },
     {
-      "added_at": "2025-12-19 02:48:54",
+      "added_at": "2025-12-11 02:28:39",
       "album": {
-        "name": "\u30ad\u30f3\u30e2\u30af\u30bb\u30a4",
-        "url": "https://open.spotify.com/album/7kV1hiwsXPxIEY0TlEyndU"
+        "name": "\u8857\u306f\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3",
+        "url": "https://open.spotify.com/album/3QSkDPqUDBpsZn2MUQhxWh"
       },
       "artists": [
         {
-          "name": "Mel",
-          "url": "https://open.spotify.com/artist/2T4LjvsrIhyjcLqNEDaCQ2"
+          "name": "\u5411\u7530\u6c11\u5b50",
+          "url": "https://open.spotify.com/artist/3UcirJpXk6043mUqjDCcIS"
         }
       ],
-      "duration_ms": 218622,
-      "name": "\u30ad\u30f3\u30e2\u30af\u30bb\u30a4",
-      "url": "https://open.spotify.com/track/3h3bw1hR9vvsvzNyz0NG4Q"
+      "duration_ms": 191747,
+      "name": "\u8857\u306f\u30b9\u30ed\u30fc\u30e2\u30fc\u30b7\u30e7\u30f3",
+      "url": "https://open.spotify.com/track/1EZKPMqumpM3Jud6AQAlBZ"
     },
     {
       "added_at": "2025-12-24 00:34:11",
@@ -1603,6 +1587,22 @@
       "duration_ms": 261865,
       "name": "\u6c34\u4e2d\u306e\u30e1\u30c8\u30ed",
       "url": "https://open.spotify.com/track/2rPZULJJqeYbJAwO7PyVcX"
+    },
+    {
+      "added_at": "2025-12-19 02:48:54",
+      "album": {
+        "name": "\u30ad\u30f3\u30e2\u30af\u30bb\u30a4",
+        "url": "https://open.spotify.com/album/7kV1hiwsXPxIEY0TlEyndU"
+      },
+      "artists": [
+        {
+          "name": "Mel",
+          "url": "https://open.spotify.com/artist/2T4LjvsrIhyjcLqNEDaCQ2"
+        }
+      ],
+      "duration_ms": 218622,
+      "name": "\u30ad\u30f3\u30e2\u30af\u30bb\u30a4",
+      "url": "https://open.spotify.com/track/3h3bw1hR9vvsvzNyz0NG4Q"
     },
     {
       "added_at": "2025-03-11 22:40:18",

@@ -2093,6 +2093,24 @@
     },
     {
       "album": {
+        "name": "\u6625\u304c\u706f\u308a - When Spring Glows",
+        "url": "https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs"
+      },
+      "artists": [
+        {
+          "name": "Kenshi Yonezu",
+          "url": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204776,
+      "name": "\u6625\u304c\u706f\u308a - When Spring Glows",
+      "url": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7"
+    },
+    {
+      "album": {
         "name": "BOOTLEG",
         "url": "https://open.spotify.com/album/1cgHX5XjiIVyZWuDRU7x3T"
       },

@@ -1,35 +1,15 @@
 {
   "description": "Your daily update of the most played tracks right now - Poland.",
-  "num_followers": 286440,
+  "num_followers": 286444,
   "original_name": "Top 50 - Poland",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "MrE3MAAAAAAAAAAAAAAAAAAAAAAAAGVu",
+  "snapshot_id": "MrKUaAAAAAAAAAAAAAAAAAAAAAAAAGVu",
   "tracks": [
     {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "RIOTT",
-        "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
-      },
-      "artists": [
-        {
-          "name": "Otsochodzi",
-          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
-        },
-        {
-          "name": "lohleq",
-          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
-        }
-      ],
-      "duration_ms": 186000,
-      "name": "NIENAWIDZ\u0118 WARSZAWY",
-      "url": "https://open.spotify.com/track/0dx4T3AnNFqEw2f64UK60y"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "LAST CHRISTMAS",
         "url": "https://open.spotify.com/album/6egzU9NKfora01qaNbvwfZ"
@@ -45,7 +25,71 @@
       "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Merry Christmas",
+        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+      },
+      "artists": [
+        {
+          "name": "Mariah Carey",
+          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+        }
+      ],
+      "duration_ms": 241562,
+      "name": "All I Want for Christmas Is You",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
+      },
+      "artists": [
+        {
+          "name": "Bobby Helms",
+          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
+        }
+      ],
+      "duration_ms": 130973,
+      "name": "Jingle Bell Rock",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Everyday Is Christmas (Deluxe Edition)",
+        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
+      },
+      "artists": [
+        {
+          "name": "Sia",
+          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
+        }
+      ],
+      "duration_ms": 165900,
+      "name": "Snowman",
+      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Merry Christmas From Brenda Lee",
+        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
+      },
+      "artists": [
+        {
+          "name": "Brenda Lee",
+          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
+        }
+      ],
+      "duration_ms": 126266,
+      "name": "Rockin' Around The Christmas Tree",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Mami",
         "url": "https://open.spotify.com/album/1xa9mbJzckuBf0qkel53lX"
@@ -73,71 +117,139 @@
       "url": "https://open.spotify.com/track/1xG1EfiLnu8cMfEVVpMWpY"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+        "name": "RIOTT",
+        "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
       },
       "artists": [
         {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+          "name": "Otsochodzi",
+          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
+        },
+        {
+          "name": "lohleq",
+          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
         }
       ],
-      "duration_ms": 131363,
-      "name": "shadow!",
-      "url": "https://open.spotify.com/track/2AAW99H3pWkq5WkPuGKiT2"
+      "duration_ms": 186000,
+      "name": "NIENAWIDZ\u0118 WARSZAWY",
+      "url": "https://open.spotify.com/track/0dx4T3AnNFqEw2f64UK60y"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+        "name": "Santa Tell Me",
+        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
       },
       "artists": [
         {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 166666,
-      "name": "H0rcruX",
-      "url": "https://open.spotify.com/track/4GOEuPG8taJ8DDtkRvRHru"
+      "duration_ms": 204093,
+      "name": "Santa Tell Me",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+        "name": "A Winter Romance",
+        "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
       },
       "artists": [
         {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+          "name": "Dean Martin",
+          "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
         }
       ],
-      "duration_ms": 186461,
-      "name": "Gourmet",
-      "url": "https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu"
+      "duration_ms": 117146,
+      "name": "Let It Snow! Let It Snow! Let It Snow!",
+      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Merry Christmas",
-        "url": "https://open.spotify.com/album/61ulfFSmmxMhc2wCdmdMkN"
+        "name": "Merry Christmas Everyone",
+        "url": "https://open.spotify.com/album/2jCRKrNZVbG2lGMs0S9Opa"
       },
       "artists": [
         {
-          "name": "Mariah Carey",
-          "url": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ"
+          "name": "Shakin' Stevens",
+          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
         }
       ],
-      "duration_ms": 241562,
-      "name": "All I Want for Christmas Is You",
-      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+      "duration_ms": 220160,
+      "name": "Merry Christmas Everyone",
+      "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+      },
+      "artists": [
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "duration_ms": 121526,
+      "name": "Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Wrapped In Red",
+        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+      },
+      "artists": [
+        {
+          "name": "Kelly Clarkson",
+          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+        }
+      ],
+      "duration_ms": 229638,
+      "name": "Underneath the Tree",
+      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "url": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt"
+      },
+      "artists": [
+        {
+          "name": "Michael Bubl\u00e9",
+          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
+        }
+      ],
+      "duration_ms": 207199,
+      "name": "It's Beginning to Look a Lot like Christmas",
+      "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Sleigh Ride",
+        "url": "https://open.spotify.com/album/3aYOF3HVkIr1IzhePfQS7s"
+      },
+      "artists": [
+        {
+          "name": "The Ronettes",
+          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
+        }
+      ],
+      "duration_ms": 181266,
+      "name": "Sleigh Ride",
+      "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Lost Media",
         "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
@@ -165,7 +277,127 @@
       "url": "https://open.spotify.com/track/1nrZgYrkPMjewSnjduyycX"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Feliz Navidad",
+        "url": "https://open.spotify.com/album/7pTRfiMt7jdY0uphSoRbTN"
+      },
+      "artists": [
+        {
+          "name": "Jos\u00e9 Feliciano",
+          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
+        }
+      ],
+      "duration_ms": 182066,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/5rgStA2VSw8K6jragj6yBx"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "The Andy Williams Christmas Album",
+        "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
+      },
+      "artists": [
+        {
+          "name": "Andy Williams",
+          "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
+        }
+      ],
+      "duration_ms": 152570,
+      "name": "It's the Most Wonderful Time of the Year",
+      "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        },
+        {
+          "name": "Bedoes 2115",
+          "url": "https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74"
+        }
+      ],
+      "duration_ms": 186461,
+      "name": "Gourmet",
+      "url": "https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Dancing with Strangers (Deluxe Edition, 2019 Remaster)",
+        "url": "https://open.spotify.com/album/5tR0alqUd1KMW37vPnsOC4"
+      },
+      "artists": [
+        {
+          "name": "Chris Rea",
+          "url": "https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2"
+        }
+      ],
+      "duration_ms": 241626,
+      "name": "Driving Home for Christmas - 2019 Remaster",
+      "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Home Alone (Original Motion Picture Soundtrack)",
+        "url": "https://open.spotify.com/album/3rDo7fQDUwJ6qmxwP5yQsY"
+      },
+      "artists": [
+        {
+          "name": "John Williams",
+          "url": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb"
+        }
+      ],
+      "duration_ms": 85266,
+      "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        }
+      ],
+      "duration_ms": 166666,
+      "name": "H0rcruX",
+      "url": "https://open.spotify.com/track/4GOEuPG8taJ8DDtkRvRHru"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        },
+        {
+          "name": "OKI",
+          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
+        }
+      ],
+      "duration_ms": 131363,
+      "name": "shadow!",
+      "url": "https://open.spotify.com/track/2AAW99H3pWkq5WkPuGKiT2"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "CO! CO! CO!",
         "url": "https://open.spotify.com/album/1odIq7JFntxlFx964TB6JZ"
@@ -185,251 +417,7 @@
       "url": "https://open.spotify.com/track/3Ww6Yj4BpHXIw7NXYb8bge"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 140307,
-      "name": "Baldwin (ja wiem)",
-      "url": "https://open.spotify.com/track/0vLbJJHnrMfRGMIPksXizf"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 155031,
-      "name": "CHROME BABY",
-      "url": "https://open.spotify.com/track/7qi7yviE4Bn8VmsdAHUWJX"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 114437,
-      "name": "10B",
-      "url": "https://open.spotify.com/track/6kkwZiVwMQY1NkNXOIqNeh"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 177750,
-      "name": "poka\u017c prawd\u0119 mi",
-      "url": "https://open.spotify.com/track/16N66ucHKpTTpuoRfl4omA"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Everyday Is Christmas (Deluxe Edition)",
-        "url": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg"
-      },
-      "artists": [
-        {
-          "name": "Sia",
-          "url": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN"
-        }
-      ],
-      "duration_ms": 165900,
-      "name": "Snowman",
-      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
-        "url": "https://open.spotify.com/album/3wivyOdotHWZ9dcuXMjPKT"
-      },
-      "artists": [
-        {
-          "name": "Bobby Helms",
-          "url": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC"
-        }
-      ],
-      "duration_ms": 130973,
-      "name": "Jingle Bell Rock",
-      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 159120,
-      "name": "Kolejny upadek",
-      "url": "https://open.spotify.com/track/6TOakOO2tBN0VDm3H1mCCE"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Merry Christmas From Brenda Lee",
-        "url": "https://open.spotify.com/album/34wa3zf2prXFMk47t9zHFG"
-      },
-      "artists": [
-        {
-          "name": "Brenda Lee",
-          "url": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W"
-        }
-      ],
-      "duration_ms": 126266,
-      "name": "Rockin' Around The Christmas Tree",
-      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 201000,
-      "name": "JB",
-      "url": "https://open.spotify.com/track/7hO6df5phqj8eLNqL0ecid"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 195833,
-      "name": "Red Alabaster (Intro)",
-      "url": "https://open.spotify.com/track/6sYKj6FNdY0Ojzkkkaq4oT"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "WSZYSTKO GUCCI",
-        "url": "https://open.spotify.com/album/3JImV3KQ3zGulbr7xS38he"
-      },
-      "artists": [
-        {
-          "name": "White 2115",
-          "url": "https://open.spotify.com/artist/4nPxrGG7k7aEKmNLsfX4cd"
-        },
-        {
-          "name": "PMBTZ",
-          "url": "https://open.spotify.com/artist/4fcXi70KndQt7IIKn9327O"
-        }
-      ],
-      "duration_ms": 179154,
-      "name": "WSZYSTKO GUCCI",
-      "url": "https://open.spotify.com/track/0Gc6Kjj627jdQtgNIOPlDK"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "GDZIE SI\u0118 PODZIA\u0141 TEN CA\u0141Y S\u0336A\u0336Y\u03361\u03360\u0336?",
-        "url": "https://open.spotify.com/album/38diootTZBjGiGGJ9RvfrM"
-      },
-      "artists": [
-        {
-          "name": "Chivas",
-          "url": "https://open.spotify.com/artist/1fZAAHNWdSM5gqbi9o5iEA"
-        }
-      ],
-      "duration_ms": 121588,
-      "name": "GDZIE SI\u0118 PODZIA\u0141 TEN CA\u0141Y S\u0336A\u0336Y\u03361\u03360\u0336?",
-      "url": "https://open.spotify.com/track/5KclbrJjTJtLRmDzqxgeVd"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Santa Tell Me",
-        "url": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 204093,
-      "name": "Santa Tell Me",
-      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "A Winter Romance",
-        "url": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5"
-      },
-      "artists": [
-        {
-          "name": "Dean Martin",
-          "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
-        }
-      ],
-      "duration_ms": 117146,
-      "name": "Let It Snow! Let It Snow! Let It Snow!",
-      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Merry Christmas Everyone",
-        "url": "https://open.spotify.com/album/2jCRKrNZVbG2lGMs0S9Opa"
-      },
-      "artists": [
-        {
-          "name": "Shakin' Stevens",
-          "url": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib"
-        }
-      ],
-      "duration_ms": 220160,
-      "name": "Merry Christmas Everyone",
-      "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Grand Theft Auto VI: Original Score",
         "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF"
@@ -461,71 +449,23 @@
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Wrapped In Red",
-        "url": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ"
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
       },
       "artists": [
         {
-          "name": "Kelly Clarkson",
-          "url": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX"
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
         }
       ],
-      "duration_ms": 229638,
-      "name": "Underneath the Tree",
-      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5"
+      "duration_ms": 155031,
+      "name": "CHROME BABY",
+      "url": "https://open.spotify.com/track/7qi7yviE4Bn8VmsdAHUWJX"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Christmas",
-        "url": "https://open.spotify.com/album/3CKVXhODttZebJAzjUs2un"
-      },
-      "artists": [
-        {
-          "name": "Michael Bubl\u00e9",
-          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
-        }
-      ],
-      "duration_ms": 119786,
-      "name": "Holly Jolly Christmas",
-      "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Christmas (Deluxe Special Edition)",
-        "url": "https://open.spotify.com/album/53fJVD9LpBKEMqdAF7PW5K"
-      },
-      "artists": [
-        {
-          "name": "Michael Bubl\u00e9",
-          "url": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3"
-        }
-      ],
-      "duration_ms": 207199,
-      "name": "It's Beginning to Look a Lot like Christmas",
-      "url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Sleigh Ride",
-        "url": "https://open.spotify.com/album/3aYOF3HVkIr1IzhePfQS7s"
-      },
-      "artists": [
-        {
-          "name": "The Ronettes",
-          "url": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo"
-        }
-      ],
-      "duration_ms": 181266,
-      "name": "Sleigh Ride",
-      "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "BALETY",
         "url": "https://open.spotify.com/album/17KYTf3zHNTLrMB4UO1BGi"
@@ -545,7 +485,43 @@
       "url": "https://open.spotify.com/track/3hXqPp1CMHwOTZyRWtfpjF"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Darlene Love Feat. Winter Wonderland",
+        "url": "https://open.spotify.com/album/4swIribbYPrL6aUa5PR3bo"
+      },
+      "artists": [
+        {
+          "name": "Darlene Love",
+          "url": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu"
+        }
+      ],
+      "duration_ms": 166453,
+      "name": "Christmas (Baby Please Come Home)",
+      "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Signature Box",
+        "url": "https://open.spotify.com/album/555NIhJIQ4XoS5N7VglF0v"
+      },
+      "artists": [
+        {
+          "name": "John Lennon",
+          "url": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H"
+        },
+        {
+          "name": "Yoko Ono",
+          "url": "https://open.spotify.com/artist/2s4tjL6W3qrblOe0raIzwJ"
+        }
+      ],
+      "duration_ms": 214333,
+      "name": "Happy Xmas (War Is Over) - Remastered 2010",
+      "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Lost Media",
         "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
@@ -556,12 +532,28 @@
           "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
         }
       ],
-      "duration_ms": 223239,
-      "name": "designer s\u20acx",
-      "url": "https://open.spotify.com/track/0oy4EqPVYYoMwM5VCA0p7l"
+      "duration_ms": 177750,
+      "name": "poka\u017c prawd\u0119 mi",
+      "url": "https://open.spotify.com/track/16N66ucHKpTTpuoRfl4omA"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Dzie\u0144 jeden w roku",
+        "url": "https://open.spotify.com/album/5fWXtZtTHHlIIUtV6ZD4Sr"
+      },
+      "artists": [
+        {
+          "name": "Czerwone Gitary",
+          "url": "https://open.spotify.com/artist/4wck1fvaBpmJNFaeDT1Laa"
+        }
+      ],
+      "duration_ms": 147781,
+      "name": "Dzie\u0144 jeden w roku",
+      "url": "https://open.spotify.com/track/5YeWMDlueFQ2727lVfGaIg"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Lost Media",
         "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
@@ -572,28 +564,12 @@
           "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
         }
       ],
-      "duration_ms": 141456,
-      "name": "Ibuprom albo kush",
-      "url": "https://open.spotify.com/track/6YIilKgbZFY7zS0w0gM6b4"
+      "duration_ms": 140307,
+      "name": "Baldwin (ja wiem)",
+      "url": "https://open.spotify.com/track/0vLbJJHnrMfRGMIPksXizf"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Feliz Navidad",
-        "url": "https://open.spotify.com/album/3No96PtEFyRfX1oELmZTPu"
-      },
-      "artists": [
-        {
-          "name": "Jos\u00e9 Feliciano",
-          "url": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF"
-        }
-      ],
-      "duration_ms": 181794,
-      "name": "Feliz Navidad",
-      "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "RIOTT",
         "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
@@ -617,115 +593,7 @@
       "url": "https://open.spotify.com/track/69QmbcNsdoidIHtFYCLq0m"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "The Andy Williams Christmas Album",
-        "url": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch"
-      },
-      "artists": [
-        {
-          "name": "Andy Williams",
-          "url": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9"
-        }
-      ],
-      "duration_ms": 152570,
-      "name": "It's the Most Wonderful Time of the Year",
-      "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 159148,
-      "name": "nostalgia c0re </3",
-      "url": "https://open.spotify.com/track/1NE7cg5Lzi7v831W2MSKb5"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 122709,
-      "name": "Lost Media (Interlude)",
-      "url": "https://open.spotify.com/track/4aeFK6fRMSMuZWJwMlEO18"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
-      },
-      "artists": [
-        {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 218824,
-      "name": "Power Up",
-      "url": "https://open.spotify.com/track/4ExfWx2umpILx8r3YvvlDf"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "NO COMPETITION",
-        "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
-      },
-      "artists": [
-        {
-          "name": "SVM!R",
-          "url": "https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh"
-        },
-        {
-          "name": "OKI",
-          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
-        }
-      ],
-      "duration_ms": 141333,
-      "name": "GATSBY",
-      "url": "https://open.spotify.com/track/6QkDZwTxouyMXdcw9H6QO1"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "3K (KRESKA KROPKA KRESKA)",
-        "url": "https://open.spotify.com/album/7FgN5MyOxa4M2VPALL8qZz"
-      },
-      "artists": [
-        {
-          "name": "OG ENZO",
-          "url": "https://open.spotify.com/artist/4NvUzGnIZ4z0sSD4bnX3zi"
-        },
-        {
-          "name": "Malik Montana",
-          "url": "https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E"
-        },
-        {
-          "name": "CUZCO$",
-          "url": "https://open.spotify.com/artist/5YX5w3ApI8if9LJHhh8tei"
-        }
-      ],
-      "duration_ms": 132500,
-      "name": "3K (KRESKA KROPKA KRESKA)",
-      "url": "https://open.spotify.com/track/4nJ4Hf9q8YPlGjpAP4CfwH"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "BlackBerry",
         "url": "https://open.spotify.com/album/142yDSp7y0ZbR7VQ842Eow"
@@ -749,23 +617,131 @@
       "url": "https://open.spotify.com/track/4rPKT728WStQ2m7w2neh97"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Dancing with Strangers (Deluxe Edition, 2019 Remaster)",
-        "url": "https://open.spotify.com/album/5tR0alqUd1KMW37vPnsOC4"
+        "name": "Greatest Christmas Songs",
+        "url": "https://open.spotify.com/album/4lculT3R9mxFqdmXOCLuY7"
       },
       "artists": [
         {
-          "name": "Chris Rea",
-          "url": "https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2"
+          "name": "Perry Como",
+          "url": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu"
+        },
+        {
+          "name": "The Fontane Sisters",
+          "url": "https://open.spotify.com/artist/1Ml4OuStDoympbREURAM15"
+        },
+        {
+          "name": "Mitchell Ayres & His Orchestra",
+          "url": "https://open.spotify.com/artist/0HS96tPggl2nwiz3gNWWI5"
         }
       ],
-      "duration_ms": 241626,
-      "name": "Driving Home for Christmas - 2019 Remaster",
-      "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R"
+      "duration_ms": 155933,
+      "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+      "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Kto Wie?",
+        "url": "https://open.spotify.com/album/4m8xyfBl7AbODVUlCuc9oI"
+      },
+      "artists": [
+        {
+          "name": "De Su",
+          "url": "https://open.spotify.com/artist/23ofS6WXvf44HmNqzxQBVr"
+        }
+      ],
+      "duration_ms": 226413,
+      "name": "Kto Wie?",
+      "url": "https://open.spotify.com/track/3I7RGNjULOPYxJEgTiIe5z"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Hugo Bucc 2",
+        "url": "https://open.spotify.com/album/5npFYbsJRwfs4QACjaw36z"
+      },
+      "artists": [
+        {
+          "name": "Kaz Ba\u0142agane",
+          "url": "https://open.spotify.com/artist/2GzZAv52VCMdVli7QzkteT"
+        },
+        {
+          "name": "DMN",
+          "url": "https://open.spotify.com/artist/3I2TrNuMnizOVgZzlG8myL"
+        }
+      ],
+      "duration_ms": 165483,
+      "name": "Kulig",
+      "url": "https://open.spotify.com/track/4vhYckF7yzomDdqoHb3dIl"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        }
+      ],
+      "duration_ms": 195833,
+      "name": "Red Alabaster (Intro)",
+      "url": "https://open.spotify.com/track/6sYKj6FNdY0Ojzkkkaq4oT"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        }
+      ],
+      "duration_ms": 159120,
+      "name": "Kolejny upadek",
+      "url": "https://open.spotify.com/track/6TOakOO2tBN0VDm3H1mCCE"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Lost Media",
+        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+      },
+      "artists": [
+        {
+          "name": "Young Multi",
+          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
+        }
+      ],
+      "duration_ms": 114437,
+      "name": "10B",
+      "url": "https://open.spotify.com/track/6kkwZiVwMQY1NkNXOIqNeh"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "McCartney II (Special Edition)",
+        "url": "https://open.spotify.com/album/48rypPDKdKiusMXKaYcEGV"
+      },
+      "artists": [
+        {
+          "name": "Paul McCartney",
+          "url": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB"
+        }
+      ],
+      "duration_ms": 227653,
+      "name": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Lost Media",
         "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
@@ -776,16 +752,16 @@
           "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
         },
         {
-          "name": "marceli",
-          "url": "https://open.spotify.com/artist/0XKfjDLjLR6qFYUiMKXpXe"
+          "name": "bambi",
+          "url": "https://open.spotify.com/artist/5ic8bWWvZHWf0dDBi9ThNk"
         }
       ],
-      "duration_ms": 216296,
-      "name": "AK47",
-      "url": "https://open.spotify.com/track/5qCKJJXAsVwwkPK1D1TVQh"
+      "duration_ms": 201000,
+      "name": "JB",
+      "url": "https://open.spotify.com/track/7hO6df5phqj8eLNqL0ecid"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Tajlandia",
         "url": "https://open.spotify.com/album/03hgsxHlj5cqeFQnZfr0Cp"
@@ -805,63 +781,99 @@
       "url": "https://open.spotify.com/track/23UjETx2quDxCNkdqdbAIe"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Lost Media",
-        "url": "https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2"
+        "name": "Coraz Bli\u017cej \u015awi\u0119ta",
+        "url": "https://open.spotify.com/album/4aqSURSrGburZDaEf9SgSu"
       },
       "artists": [
         {
-          "name": "Young Multi",
-          "url": "https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI"
-        }
-      ],
-      "duration_ms": 171891,
-      "name": "2015 (Outro)",
-      "url": "https://open.spotify.com/track/4W0k1tnUeuFprNnBZ5HHIb"
-    },
-    {
-      "added_at": "2026-12-12 15:35:40",
-      "album": {
-        "name": "RIOTT",
-        "url": "https://open.spotify.com/album/7KN9JNFNdqFcKUbFxBzxKM"
-      },
-      "artists": [
-        {
-          "name": "Otsochodzi",
-          "url": "https://open.spotify.com/artist/4zvO09rVUIVTeALhs6xLoB"
+          "name": "Margaret",
+          "url": "https://open.spotify.com/artist/6aGmKxXoKrSdovRUn8MBhZ"
         },
         {
-          "name": "AG",
-          "url": "https://open.spotify.com/artist/1UdoAayhUvqEp90sGJSb5I"
-        },
-        {
-          "name": "lohleq",
-          "url": "https://open.spotify.com/artist/7Djt5FHbKywvcpV4yplfcF"
+          "name": "The Voice Of Poland 2015 Finalists",
+          "url": "https://open.spotify.com/artist/1oZPZVfSNOiyIVbGXSomnO"
         }
       ],
-      "duration_ms": 184000,
-      "name": "S\u0141OWA BOL\u0104",
-      "url": "https://open.spotify.com/track/7vgdIhRP5Fg8vIt86ymkpW"
+      "duration_ms": 206332,
+      "name": "Coraz Bli\u017cej \u015awi\u0119ta",
+      "url": "https://open.spotify.com/track/6IyM1d0DOlb8S3tUGi7wPB"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Shotta's.",
-        "url": "https://open.spotify.com/album/1XUTYkp36yxfOmOaNlbxiE"
+        "name": "Do They Know It\u2019s Christmas?",
+        "url": "https://open.spotify.com/album/2WlRAsKdyYOwg2tdBjxVwq"
       },
       "artists": [
         {
-          "name": "Season 25",
-          "url": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat"
+          "name": "Band Aid",
+          "url": "https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ"
         }
       ],
-      "duration_ms": 142613,
-      "name": "Shotta's.",
-      "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3"
+      "duration_ms": 222533,
+      "name": "Do They Know It's Christmas? - 1984 Version",
+      "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Christmas Hits",
+        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
+      },
+      "artists": [
+        {
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
+        }
+      ],
+      "duration_ms": 68760,
+      "name": "Deck The Hall - Remastered 1999",
+      "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "NO COMPETITION",
+        "url": "https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk"
+      },
+      "artists": [
+        {
+          "name": "SVM!R",
+          "url": "https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh"
+        },
+        {
+          "name": "OKI",
+          "url": "https://open.spotify.com/artist/1oxn6cQ37twQ7yGnlE3ETd"
+        }
+      ],
+      "duration_ms": 141333,
+      "name": "GATSBY",
+      "url": "https://open.spotify.com/track/6QkDZwTxouyMXdcw9H6QO1"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
+      "album": {
+        "name": "Christmas Songs by Sinatra",
+        "url": "https://open.spotify.com/album/4XbPmVHP7EYBMoE7ZVjKCU"
+      },
+      "artists": [
+        {
+          "name": "Frank Sinatra",
+          "url": "https://open.spotify.com/artist/1Mxqyy3pSjf8kZZL4QVxS0"
+        },
+        {
+          "name": "B. Swanson Quartet",
+          "url": "https://open.spotify.com/artist/0JXiS2FrAg3wQYJHcmZdrc"
+        }
+      ],
+      "duration_ms": 155453,
+      "name": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+      "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts"
+    },
+    {
+      "added_at": "2026-12-13 14:20:06",
       "album": {
         "name": "Stan Deweloperski",
         "url": "https://open.spotify.com/album/7mBRyQpqhySJpti3qh8yQA"
@@ -885,40 +897,44 @@
       "url": "https://open.spotify.com/track/7oYcf2LTxyWMLxx23XVw4G"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Home Alone (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3rDo7fQDUwJ6qmxwP5yQsY"
+        "name": "Christmas Hits",
+        "url": "https://open.spotify.com/album/0XJZ6V6mCjennH5mOjbk8T"
       },
       "artists": [
         {
-          "name": "John Williams",
-          "url": "https://open.spotify.com/artist/3dRfiJ2650SZu6GbydcHNb"
+          "name": "Nat King Cole",
+          "url": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7"
         }
       ],
-      "duration_ms": 85266,
-      "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
-      "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI"
+      "duration_ms": 192160,
+      "name": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw"
     },
     {
-      "added_at": "2026-12-12 15:35:40",
+      "added_at": "2026-12-13 14:20:06",
       "album": {
-        "name": "Hugo Bucc 2",
-        "url": "https://open.spotify.com/album/5npFYbsJRwfs4QACjaw36z"
+        "name": "3K (KRESKA KROPKA KRESKA)",
+        "url": "https://open.spotify.com/album/7FgN5MyOxa4M2VPALL8qZz"
       },
       "artists": [
         {
-          "name": "Kaz Ba\u0142agane",
-          "url": "https://open.spotify.com/artist/2GzZAv52VCMdVli7QzkteT"
+          "name": "OG ENZO",
+          "url": "https://open.spotify.com/artist/4NvUzGnIZ4z0sSD4bnX3zi"
         },
         {
-          "name": "DMN",
-          "url": "https://open.spotify.com/artist/3I2TrNuMnizOVgZzlG8myL"
+          "name": "Malik Montana",
+          "url": "https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E"
+        },
+        {
+          "name": "CUZCO$",
+          "url": "https://open.spotify.com/artist/5YX5w3ApI8if9LJHhh8tei"
         }
       ],
-      "duration_ms": 165483,
-      "name": "Kulig",
-      "url": "https://open.spotify.com/track/4vhYckF7yzomDdqoHb3dIl"
+      "duration_ms": 132500,
+      "name": "3K (KRESKA KROPKA KRESKA)",
+      "url": "https://open.spotify.com/track/4nJ4Hf9q8YPlGjpAP4CfwH"
     }
   ],
   "unique_name": "Top 50 - Poland",

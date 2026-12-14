@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/6ZdaKEG7LCXZGLiHuZuJgZ">Missy Elliott</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-453 songs - 1 day 5 hr 1 min
+454 songs - 1 day 5 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -255,7 +255,7 @@
 | [Level Up](https://open.spotify.com/track/40VqYKBAJP901tpuq6WMt7) | [Ciara](https://open.spotify.com/artist/2NdeV5rLm47xAvogXrYhJX) | [Beauty Marks](https://open.spotify.com/album/5rJuc8VCoqz1L3SmUscLkw) | 3:24 | 2023-12-30 | 2024-11-04 |
 | [Level Up](https://open.spotify.com/track/7ssEhls1ZYEGtBsoovkMSe) | [Ciara](https://open.spotify.com/artist/2NdeV5rLm47xAvogXrYhJX) | [Beauty Marks](https://open.spotify.com/album/1Ww0yZ7iXbzkE5duwnMVNI) | 3:24 | 2024-11-03 |  |
 | [Lick Shots](https://open.spotify.com/track/4TnIpa8I85Y4bMQVriqzDA) | [Missy Elliott](https://open.spotify.com/artist/2wIVse2owClT7go1WT98tk) | [Miss E..\. So Addictive](https://open.spotify.com/album/20t54K6C80QQH7vbcpfJcP) | 3:50 | 2023-12-30 |  |
-| [Like What \(Freestyle\)](https://open.spotify.com/track/0UyM6zVAuVT7Tlr84xA5xN) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [AM I THE DRAMA? \(Ultimate Edition\)](https://open.spotify.com/album/0qJL6xmheW2HD1H0SWCxRh) | 2:16 | 2025-11-17 | 2026-12-13 |
+| [Like What \(Freestyle\)](https://open.spotify.com/track/0UyM6zVAuVT7Tlr84xA5xN) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [AM I THE DRAMA? \(Ultimate Edition\)](https://open.spotify.com/album/0qJL6xmheW2HD1H0SWCxRh) | 2:16 | 2025-11-17 |  |
 | [Like What \(Freestyle\)](https://open.spotify.com/track/3ytbtkmMnkfwMrBi32a7FD) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Like What \(Freestyle\)](https://open.spotify.com/album/5lkEeOxdNc0SYt91lz7miv) | 2:16 | 2024-04-13 | 2025-11-15 |
 | [Like What \(Freestyle\) \- Instrumental](https://open.spotify.com/track/26qKDCBu9jJBkHZKS8qRVF) | [Cardi B](https://open.spotify.com/artist/4kYSro6naA4h99UJvo89HB) | [Like What \(Freestyle\) \[Instrumental\]](https://open.spotify.com/album/4D7s8roJiQr8BvAmKnEpyl) | 2:16 | 2024-05-31 |  |
 | [Little Miss \(Misdemeanor\)](https://open.spotify.com/track/0mZh3bGsEvKJnBhppPp3f2) | [GIRLSET](https://open.spotify.com/artist/3D2TVeexyIXOtc8F4qEZ6P), [Missy Elliott](https://open.spotify.com/artist/2wIVse2owClT7go1WT98tk) | [Little Miss \(Misdemeanor\)](https://open.spotify.com/album/4N51uGCt5bGANnyPrLmFpC) | 2:24 | 2026-05-23 |  |
@@ -269,7 +269,8 @@
 | [Man Undercover](https://open.spotify.com/track/6FSTTQaBAeriR4ntnzRMvU) | [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ), [Aaliyah](https://open.spotify.com/artist/0urTpYCsixqZwgNTkPJOJ4), [Magoo](https://open.spotify.com/artist/3zVQJ3L7xUlFqPpmi16Lim) | [Welcome To Our World](https://open.spotify.com/album/4nr8ymBFfv0tVg5igWBw6B) | 4:41 | 2023-12-30 | 2024-10-20 |
 | [Man Undercover](https://open.spotify.com/track/0oTXbCB4Rj3vT2maRPTJSX) | [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ), [Magoo](https://open.spotify.com/artist/7pv3MRGkgkXa9Qn8sMctxT), [Aaliyah](https://open.spotify.com/artist/0urTpYCsixqZwgNTkPJOJ4) | [Welcome To Our World](https://open.spotify.com/album/0Rfp9QE40h8L7vyuVyou0Y) | 4:41 | 2024-10-19 | 2025-06-01 |
 | [Man Undercover](https://open.spotify.com/track/3Dl7MbQO2lwkCfYNzAxWwG) | [Timbaland](https://open.spotify.com/artist/5Y5TRrQiqgUO4S36tzjIRZ), [Magoo](https://open.spotify.com/artist/7pv3MRGkgkXa9Qn8sMctxT), [Aaliyah](https://open.spotify.com/artist/0urTpYCsixqZwgNTkPJOJ4) | [Welcome To Our World](https://open.spotify.com/album/26ugzomGsgADdMdcRxHk1o) | 4:41 | 2025-05-31 |  |
-| [Max Julien](https://open.spotify.com/track/6qYCswyML9pHuvYDBdZJYd) | [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE) | [Max Julien](https://open.spotify.com/album/0pXT8h1meziQU01MyMA89Z) | 2:50 | 2024-01-12 |  |
+| [Max Julien](https://open.spotify.com/track/43qEqLkUmLGO7JRUwLIE0Z) | [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE) | [everything is a lot \(still\)\. \[Deluxe\]](https://open.spotify.com/album/0WSPc6pXJ6rgYMCySKHBqW) | 2:50 | 2026-12-13 |  |
+| [Max Julien](https://open.spotify.com/track/6qYCswyML9pHuvYDBdZJYd) | [Wale](https://open.spotify.com/artist/67nwj3Y5sZQLl72VNUHEYE) | [Max Julien](https://open.spotify.com/album/0pXT8h1meziQU01MyMA89Z) | 2:50 | 2024-01-12 | 2026-12-14 |
 | [Meltdown](https://open.spotify.com/track/3YqgabBYii4YaybPLnzpE4) | [Missy Elliott](https://open.spotify.com/artist/2wIVse2owClT7go1WT98tk) | [The Cookbook](https://open.spotify.com/album/6vV5UrXcfyQD1wu4Qo2I9K) | 4:16 | 2023-12-30 |  |
 | [Mentally Unstable \(feat\. CEO Trayle & K Wales\)](https://open.spotify.com/track/1gBjYqjUX7UUnP1JKQ19Ai) | [Kai Ca$h](https://open.spotify.com/artist/52Y9y31PT8sgDxNNmUIDUG), [CEO Trayle](https://open.spotify.com/artist/6RuutbNl5ny8LAf1uSK3fS), [K Wales](https://open.spotify.com/artist/78XL6kUIkkhNxRFfl9U0IM) | [CASH RULES](https://open.spotify.com/album/2aiukIV0Qlw8RI9yCVhwJq) | 2:35 | 2025-07-11 |  |
 | [Merlin’s Staff](https://open.spotify.com/track/3qVOLPO3RJZrggh1Is3lnZ) | [Ski Mask The Slump God](https://open.spotify.com/artist/2rhFzFmezpnW82MNqEKVry) | [Sin City The Mixtape](https://open.spotify.com/album/60Od32zDXklGhsYo6ADaPG) | 2:04 | 2023-12-30 | 2026-02-14 |

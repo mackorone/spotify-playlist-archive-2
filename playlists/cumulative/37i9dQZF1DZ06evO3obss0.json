@@ -45,6 +45,24 @@
     },
     {
       "album": {
+        "name": "THIS SYMPHONY MAY CONTAIN HOPE.",
+        "url": "https://open.spotify.com/album/1RicS2eCopLAkeeLC4HG3P"
+      },
+      "artists": [
+        {
+          "name": "RAYE",
+          "url": "https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 92664,
+      "name": "Anna & Hans. - Live at the Royal Albert Hall",
+      "url": "https://open.spotify.com/track/1F5XPTY0ZEheMp4Ujv22E2"
+    },
+    {
+      "album": {
         "name": "BED",
         "url": "https://open.spotify.com/album/36tML2tWjDrbLW4FgrX17U"
       },
@@ -1520,6 +1538,24 @@
       "duration_ms": 235511,
       "name": "The WhatsApp Shakespeare.",
       "url": "https://open.spotify.com/track/59TbbTEDx5kbwjYOEZ9IT5"
+    },
+    {
+      "album": {
+        "name": "THIS SYMPHONY MAY CONTAIN HOPE.",
+        "url": "https://open.spotify.com/album/1RicS2eCopLAkeeLC4HG3P"
+      },
+      "artists": [
+        {
+          "name": "RAYE",
+          "url": "https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210171,
+      "name": "The Winter Overture. - Live at the Royal Albert Hall",
+      "url": "https://open.spotify.com/track/5lzgpBXKFvuAFMMAigOCCM"
     },
     {
       "album": {

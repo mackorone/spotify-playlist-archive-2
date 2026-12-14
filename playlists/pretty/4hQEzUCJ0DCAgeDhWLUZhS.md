@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/4hQEzUCJ0DCAgeDhWLUZhS.md) - [plain]
 
 > GUITARS\. BASS\. DRUMS\. That's all you need really\. Plugged In featured the latest and greatest rock, alternative, and metal coming out of Australia and around the world\. Cover: Green Day
 
-[Topsify Australia](https://open.spotify.com/user/popmob) - 1,485 likes - 118 songs - 6 hr 37 min
+[Topsify Australia](https://open.spotify.com/user/popmob) - 1,483 likes - 118 songs - 6 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -127,4 +127,4 @@ pretty - [cumulative](/playlists/cumulative/4hQEzUCJ0DCAgeDhWLUZhS.md) - [plain]
 | 117 | [Shine Again](https://open.spotify.com/track/1C8ywgYYblKrskpRggjNRV) | [Weezer](https://open.spotify.com/artist/3jOstUTkEu2JkjvRdBA5Gu) | [Shine Again](https://open.spotify.com/album/6HqfvcCZYZMzTCbfWwu153) | 4:05 |
 | 118 | [Where I Belong](https://open.spotify.com/track/4qCwCRVxvtZQ0N8jq4BfLq) | [Weird Nightmare](https://open.spotify.com/artist/2dRm7hmP96rgIGGGX1wiLc) | [Where I Belong](https://open.spotify.com/album/2amcOl9Kgd6us8tLBua47M) | 3:33 |
 
-Snapshot ID: `AAAIH2lmWSqYCLvM/QNPtniHYHITIzCc`
+Snapshot ID: `AAAIIcLiXjN/OO/wHDl/MiL+QyaV2/i7`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZMWLrh2UzwC.md) - [plain]
 
 > New music from Hael Husaini, Justice, Djo, Marsha Milan, JIHYO, and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 76,472 likes - 81 songs - 4 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 76,462 likes - 81 songs - 4 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

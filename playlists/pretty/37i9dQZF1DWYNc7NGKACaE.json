@@ -1,6 +1,6 @@
 {
   "description": "essa \u00e9 s\u00f3 pra quem vive no 2.0x\n",
-  "num_followers": 82594,
+  "num_followers": 82588,
   "original_name": "speed BR",
   "owner": {
     "name": "Spotify",
@@ -139,6 +139,26 @@
     {
       "added_at": "2024-07-08 19:10:57",
       "album": {
+        "name": "Plug! (Speed Plug)",
+        "url": "https://open.spotify.com/album/16zg9fzXtFEqb0q0367yxd"
+      },
+      "artists": [
+        {
+          "name": "Muzzi",
+          "url": "https://open.spotify.com/artist/6J9B0QuNm4QTuyjsHveigy"
+        },
+        {
+          "name": "Edubeatz",
+          "url": "https://open.spotify.com/artist/1uAxRk8YHpAKbwCG2xNlf8"
+        }
+      ],
+      "duration_ms": 102250,
+      "name": "Plug! (Speed Plug)",
+      "url": "https://open.spotify.com/track/3LZIqLS8BfUZp9T1k39IZb"
+    },
+    {
+      "added_at": "2024-07-08 19:10:57",
+      "album": {
         "name": "202 (Speed)",
         "url": "https://open.spotify.com/album/6uH5sAKYYfL8BdqI2YOmhJ"
       },
@@ -163,26 +183,6 @@
       "duration_ms": 142006,
       "name": "202 - Speed",
       "url": "https://open.spotify.com/track/29wpflca4iReYa4UX7lSYg"
-    },
-    {
-      "added_at": "2024-07-08 19:10:57",
-      "album": {
-        "name": "Plug! (Speed Plug)",
-        "url": "https://open.spotify.com/album/16zg9fzXtFEqb0q0367yxd"
-      },
-      "artists": [
-        {
-          "name": "Muzzi",
-          "url": "https://open.spotify.com/artist/6J9B0QuNm4QTuyjsHveigy"
-        },
-        {
-          "name": "Edubeatz",
-          "url": "https://open.spotify.com/artist/1uAxRk8YHpAKbwCG2xNlf8"
-        }
-      ],
-      "duration_ms": 102250,
-      "name": "Plug! (Speed Plug)",
-      "url": "https://open.spotify.com/track/3LZIqLS8BfUZp9T1k39IZb"
     },
     {
       "added_at": "2024-07-08 19:10:57",
@@ -619,22 +619,6 @@
     {
       "added_at": "2024-07-08 19:10:57",
       "album": {
-        "name": "Meus Manos Faz Dinheiro Com Site",
-        "url": "https://open.spotify.com/album/4fhA34Jwxwa1QFxD5l2ggp"
-      },
-      "artists": [
-        {
-          "name": "St.Borges",
-          "url": "https://open.spotify.com/artist/1Yc7h842kGeQTZfdSVQtrQ"
-        }
-      ],
-      "duration_ms": 130485,
-      "name": "Meus Manos Faz Dinheiro Com Site",
-      "url": "https://open.spotify.com/track/1fokvYsLRaqplJKbFGNwWd"
-    },
-    {
-      "added_at": "2024-07-08 19:10:57",
-      "album": {
         "name": "Sou Eu (Speed)",
         "url": "https://open.spotify.com/album/0ImQiX9qXLJPxNm70WS0F6"
       },
@@ -651,6 +635,22 @@
       "duration_ms": 125270,
       "name": "Sou Eu - Speed",
       "url": "https://open.spotify.com/track/7oJz4UAl1txNYgzbJGIE3H"
+    },
+    {
+      "added_at": "2024-07-08 19:10:57",
+      "album": {
+        "name": "Meus Manos Faz Dinheiro Com Site",
+        "url": "https://open.spotify.com/album/4fhA34Jwxwa1QFxD5l2ggp"
+      },
+      "artists": [
+        {
+          "name": "St.Borges",
+          "url": "https://open.spotify.com/artist/1Yc7h842kGeQTZfdSVQtrQ"
+        }
+      ],
+      "duration_ms": 130485,
+      "name": "Meus Manos Faz Dinheiro Com Site",
+      "url": "https://open.spotify.com/track/1fokvYsLRaqplJKbFGNwWd"
     },
     {
       "added_at": "2024-07-08 19:10:57",

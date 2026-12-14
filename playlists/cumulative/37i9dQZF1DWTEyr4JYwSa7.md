@@ -4,7 +4,7 @@
 
 > La playlist qui sent le sapin pis la joie!
 
-409 songs - 22 hr 13 min
+410 songs - 22 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@
 | [Come and Get Your Love \- Single Version](https://open.spotify.com/track/7GVUmCP00eSsqc4tzj1sDD) | [Redbone](https://open.spotify.com/artist/0w7HLMvZOHatWVbAKee1zF) | [Come and Get Your Love](https://open.spotify.com/album/5Gf5m9M6RiK2lkjpbP0xRu) | 3:25 | 2021-12-17 | 2024-12-11 |
 | [Cozy Little Christmas](https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL) | [Katy Perry](https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X) | [Cozy Little Christmas](https://open.spotify.com/album/5IxObv8TvRsYE6DGKnbrXn) | 3:02 | 2021-12-17 | 2025-12-13 |
 | [C’est l’hiver](https://open.spotify.com/track/42GHVgnLWWNIh7eeZJsn4G) | [Mélissa Bédard](https://open.spotify.com/artist/3fmI1VNKHDRTVOJdd70ghk) | [Ma liste de Noël](https://open.spotify.com/album/6JPuGeaY5nZQ6bCvwtg7hT) | 2:11 | 2021-12-17 |  |
-| [C’est Noël chez moi](https://open.spotify.com/track/4rQp8IwLB9iqzy2R72Rsxx) | [Samme](https://open.spotify.com/artist/67G3vdHTwRE0s1k0vaSXXF) | [C’est Noël chez moi](https://open.spotify.com/album/4NKAD5JPU7y75YTBXcGAyU) | 3:18 | 2026-12-04 |  |
+| [C’est Noël chez moi](https://open.spotify.com/track/4rQp8IwLB9iqzy2R72Rsxx) | [Samme](https://open.spotify.com/artist/67G3vdHTwRE0s1k0vaSXXF) | [C’est Noël chez moi](https://open.spotify.com/album/4NKAD5JPU7y75YTBXcGAyU) | 3:18 | 2026-12-04 | 2026-12-14 |
 | [Dance of the Sugar Plum Fairy](https://open.spotify.com/track/0P8cvxv29JhKScuB3mw8x0) | [Anomalie](https://open.spotify.com/artist/2ev6Cd0yJVCcpf2zezEQ8Z) | [Holidays](https://open.spotify.com/album/6VsWnIcWBZECia7pKtiuFK) | 1:44 | 2023-12-08 | 2025-05-09 |
 | [Dear Christmas \- V.F](https://open.spotify.com/track/4J2ZoKddzvOYvsFr3gZbia) | [Ryan Kennedy](https://open.spotify.com/artist/25jAO2QiZae4aSLA9LBXHS) | [Dear Christmas \- Single](https://open.spotify.com/album/6qmKVcB8zYGCSNQmXTXvSO) | 3:25 | 2021-12-17 | 2022-07-26 |
 | [Dehors](https://open.spotify.com/track/7mhZardfXbJ6vsEBiBxngd) | [Renee Wilkin](https://open.spotify.com/artist/5f3h6jc2qEOJbMaPKFh1ho) | [Dehors](https://open.spotify.com/album/1cTWrZpdwBVM7TjK0tYGrO) | 3:25 | 2025-12-12 | 2026-12-02 |
@@ -289,7 +289,7 @@
 | [Noël New York](https://open.spotify.com/track/1MAFXESfROAHuxUWdpDIFT) | [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Noël New York](https://open.spotify.com/album/1mqTOcDist9hJ5llLFD2wa) | 3:02 | 2021-12-17 | 2022-07-24 |
 | [Noël nouvelet](https://open.spotify.com/track/1m2WeRzmCIGW5gAOdGAElF) | [Belle Grand Fille](https://open.spotify.com/artist/3xMp2n97jzSF7mQFzqKoL2) | [Noël nouvelet, vol\. 1](https://open.spotify.com/album/5Ol8RKxDYKvzSbFRzUIyQk) | 3:15 | 2025-11-14 |  |
 | [Noël Noël des frères lemay](https://open.spotify.com/track/0Nl7H6t83Tx57rlVchQI3o) | [Les Frères Lemay](https://open.spotify.com/artist/5fjBetcHajIgEvRX8uwMRk) | [Noël Noël des frères lemay](https://open.spotify.com/album/59YqHJt0iWF2EyzFMewtFy) | 1:57 | 2021-12-17 | 2022-07-28 |
-| [Noël revient](https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS) | [Lalancette](https://open.spotify.com/artist/0yjfA2bkrXl6yvF47pRh7q) | [Noël revient](https://open.spotify.com/album/4d1TSXsUwNbYOkZSB6YGRi) | 2:51 | 2025-12-12 | 2026-11-14 |
+| [Noël revient](https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS) | [Lalancette](https://open.spotify.com/artist/0yjfA2bkrXl6yvF47pRh7q) | [Noël revient](https://open.spotify.com/album/4d1TSXsUwNbYOkZSB6YGRi) | 2:51 | 2025-12-12 |  |
 | [Noël s'invite chez moi](https://open.spotify.com/track/73BqI9Ip6zXD23w2scAJ7T) | [Marjolaine Morasse](https://open.spotify.com/artist/5DjFqqAgxFV47vjrnGaiLW) | [Noël s'invite chez moi](https://open.spotify.com/album/1UM1dsc6uEq1shAjueNg7A) | 3:15 | 2021-12-17 | 2024-11-17 |
 | [Noël sans faim](https://open.spotify.com/track/2W70sfUzxo1gsogZcL8Ccf) | [Wilfred LeBouthillier](https://open.spotify.com/artist/50YgUB4G1dgqAyv3aj5qRh) | [Chansons de Noël pour la Fondation Jasmin Roy](https://open.spotify.com/album/2N6KwkKULuUM5xZFuQ4v00) | 4:01 | 2021-12-17 | 2022-07-28 |
 | [Noël sans toi](https://open.spotify.com/track/1qIQUECvM6S7ZLanFpyVgP) | [Francis Bedard](https://open.spotify.com/artist/3h8yd5Ig09beZqG3Gdg0u3) | [Mes voeux de Noël](https://open.spotify.com/album/59zF13haa6pweaojC4WjKL) | 3:20 | 2021-12-17 | 2022-07-28 |
@@ -367,6 +367,7 @@
 | [Sleigh Ride](https://open.spotify.com/track/4ukUoXLuFzMixyZyabSGc4) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz) | [Ella Wishes You A Swinging Christmas \(Expanded Edition\)](https://open.spotify.com/album/2UhPCUgK2IGUrg7lIvMYfb) | 2:55 | 2021-12-17 | 2024-04-19 |
 | [Sleigh Ride](https://open.spotify.com/track/79a2ejVzj2SpXkpWdfv1Co) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz) | [Ella Wishes You A Swinging Christmas \(Expanded Edition\)](https://open.spotify.com/album/15up0e6AFIYZbmErIVPU3p) | 2:55 | 2021-12-17 | 2022-07-26 |
 | [Snowman](https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq) | [Sia](https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN) | [Everyday Is Christmas \(Deluxe Edition\)](https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg) | 2:45 | 2021-12-17 | 2025-12-13 |
+| [Solange de décembre](https://open.spotify.com/track/4nKG2iToG1GesvMtD8FvnU) | [Makenzie](https://open.spotify.com/artist/13tbVKy5Kmvj8dvBIEzIdS) | [Solange de décembre](https://open.spotify.com/album/3dB8QPaswJH7u3SdquXywJ) | 3:43 | 2026-12-11 |  |
 | [Somewhere Only We Know](https://open.spotify.com/track/1mvfvDZOybiEgS1ecJxt9W) | [Lily Allen](https://open.spotify.com/artist/13saZpZnCDWOI9D4IJhp1f) | [Sheezus](https://open.spotify.com/album/5Swr80WlTTC0PKExtoU4jU) | 3:28 | 2021-12-17 | 2025-12-13 |
 | [Song For A Winter’s Night](https://open.spotify.com/track/41MtmS1pfdstaHpcufTaqO) | [Jeanick Fournier](https://open.spotify.com/artist/2BDPAOnxUpnVhzI7UCX246) | [Jeanick Fournier \(Deluxe\)](https://open.spotify.com/album/1bYuXeONR1wR8g8B44aoCn) | 2:54 | 2025-12-12 |  |
 | [Sous le gui](https://open.spotify.com/track/1qjet0tHYYYKlI0Ya8YcsA) | [Jérôme Couture](https://open.spotify.com/artist/0cvBh0HtLTct4g8a7tZpZi) | [Sous le gui \- Single](https://open.spotify.com/album/1j7hVCFq5ikuYOIijBl4gg) | 3:19 | 2021-12-17 | 2022-07-29 |
@@ -407,7 +408,7 @@
 | [Wonderful Christmastime](https://open.spotify.com/track/5aj4UEKeW7T3eI4ETaN7Me) | [Paul McCartney](https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB) | [Holidays Are Coming](https://open.spotify.com/album/59CugdPue0ig1rBmTWJ2AB) | 3:45 | 2022-11-12 | 2022-11-14 |
 | [Wonderful Christmastime \(Edited Version\) \[Remastered\]](https://open.spotify.com/track/1F8tXdM8cz9bH5PiK1SuAB) | [Paul McCartney](https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB) | [Now That's What I Call Christmas](https://open.spotify.com/album/2S4v9bMfAM13mpnXYsgUAi) | 3:45 | 2021-12-17 | 2022-07-28 |
 | [Wonderful Christmastime \- Edited Version / Remastered 2011](https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu) | [Paul McCartney](https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB) | [McCartney II \(Special Edition\)](https://open.spotify.com/album/48rypPDKdKiusMXKaYcEGV) | 3:47 | 2021-12-17 | 2024-04-19 |
-| [À la fin décembre](https://open.spotify.com/track/3N46SoPdsLRzjAc5JVaPhV) | [Lydia&Sebastien](https://open.spotify.com/artist/1saGaP0yZcG7aKOJVdJCse) | [À la fin décembre](https://open.spotify.com/album/1IGsxh3BHMUVT3MkJPKbK3) | 3:09 | 2021-12-17 |  |
+| [À la fin décembre](https://open.spotify.com/track/3N46SoPdsLRzjAc5JVaPhV) | [Lydia&Sebastien](https://open.spotify.com/artist/1saGaP0yZcG7aKOJVdJCse) | [À la fin décembre](https://open.spotify.com/album/1IGsxh3BHMUVT3MkJPKbK3) | 3:09 | 2021-12-17 | 2026-12-14 |
 | [À soir c'est Noël](https://open.spotify.com/track/30Zg9WuiTalyM3wmwiqs1J) | [Marc Picard](https://open.spotify.com/artist/2cCnSvJofd7JKMNgKVeXou) | [À soir c'est Noël](https://open.spotify.com/album/14PccyfM5layefTF0yAB1z) | 2:23 | 2021-12-17 | 2026-12-11 |
 | [Ça Berger](https://open.spotify.com/track/2P3wmWVzs9qVkGcIkL94Dn) | [Laurence Jalbert](https://open.spotify.com/artist/1oFTFxi0QwrD1xr3sg5S3l) | [Noël Des Anges](https://open.spotify.com/album/5l6INRksl8l9Pi3HUcWuJh) | 2:57 | 2021-12-17 |  |
 | [Ça bergers](https://open.spotify.com/track/51TcglSn8lt01fQEnKd2Jx) | [Jean\-Pierre Ferland](https://open.spotify.com/artist/6ztZs0FOUv1FqwSxsj11R3) | [Trésors de Noël](https://open.spotify.com/album/0ipMElEDtwVT3EUsv4ZqZy) | 2:26 | 2021-12-17 | 2022-07-27 |

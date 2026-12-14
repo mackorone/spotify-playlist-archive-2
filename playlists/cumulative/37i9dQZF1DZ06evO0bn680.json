@@ -775,6 +775,32 @@
     },
     {
       "album": {
+        "name": "Music for Advent",
+        "url": "https://open.spotify.com/album/1OT2UIE1plg33FJY7WOiiA"
+      },
+      "artists": [
+        {
+          "name": "Francisco Guerrero",
+          "url": "https://open.spotify.com/artist/08Zj51hTSWpmC9a5WMjqcc"
+        },
+        {
+          "name": "The Cambridge Singers",
+          "url": "https://open.spotify.com/artist/0daVGEYMVnQZ3NZIpIuFWn"
+        },
+        {
+          "name": "John Rutter",
+          "url": "https://open.spotify.com/artist/0qlhpgr87PEG89Jd5iRpxe"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229440,
+      "name": "Ave Virgo sanctissima",
+      "url": "https://open.spotify.com/track/7nEniyqen0aPeh2dT0Ep84"
+    },
+    {
+      "album": {
         "name": "Be Thou My Vision: Sacred Music by John Rutter",
         "url": "https://open.spotify.com/album/5i0B9cZj9tnNkj9YDihBT8"
       },
@@ -2022,7 +2048,7 @@
       ],
       "date_added": "2026-06-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 319493,
       "name": "In pace",
       "url": "https://open.spotify.com/track/5OL5nzMtrejgsP6SilCGeM"

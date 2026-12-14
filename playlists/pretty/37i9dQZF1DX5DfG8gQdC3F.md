@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX5DfG8gQdC3F.md) - [plain]
 
 > The latest from Justice & The Weeknd, Bebe Rexha, J\. Cole, Post Malone, Kid Cudi and Noah Brigden.
 
-[Spotify](https://open.spotify.com/user/spotify) - 599,548 likes - 100 songs - 5 hr 34 min
+[Spotify](https://open.spotify.com/user/spotify) - 599,476 likes - 100 songs - 5 hr 34 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

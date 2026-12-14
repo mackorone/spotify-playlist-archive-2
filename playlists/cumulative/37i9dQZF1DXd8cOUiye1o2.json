@@ -3768,7 +3768,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 169142,
       "name": "Bewafa",
       "url": "https://open.spotify.com/track/7cGW8WJd0UurTXanpuAmfp"
@@ -11667,6 +11667,28 @@
     },
     {
       "album": {
+        "name": "Ishq Hai Tumse",
+        "url": "https://open.spotify.com/album/0xZRmGerOl9j8HEPxeCP9S"
+      },
+      "artists": [
+        {
+          "name": "Ashu Shukla",
+          "url": "https://open.spotify.com/artist/15iD55LPew2DyTQDqoV0F1"
+        },
+        {
+          "name": "Subhasish",
+          "url": "https://open.spotify.com/artist/4oDS347Lo7aB5SPu5wTXsH"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137022,
+      "name": "Ishq Hai Tumse",
+      "url": "https://open.spotify.com/track/681iBuF7qOSUXg85XGaO0f"
+    },
+    {
+      "album": {
         "name": "Ishq Hi Kaafi",
         "url": "https://open.spotify.com/album/3Jwzt7lVKrQYAiOmoQkGtC"
       },
@@ -17150,7 +17172,7 @@
       ],
       "date_added": "2026-11-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 149148,
       "name": "Mahiya",
       "url": "https://open.spotify.com/track/3RPCyZLAJXh14LThX16Zs5"
@@ -17450,6 +17472,36 @@
       "duration_ms": 221049,
       "name": "Main Ram (From \"Ramayana\")",
       "url": "https://open.spotify.com/track/4V3QFX0K1nK2ylf6X4yyFI"
+    },
+    {
+      "album": {
+        "name": "Main Toh Kuch Nahi Kehta",
+        "url": "https://open.spotify.com/album/25wf8qq40dp307S3RaQP5l"
+      },
+      "artists": [
+        {
+          "name": "Shaan",
+          "url": "https://open.spotify.com/artist/5cB4d4jPYjMT326sjihQ4m"
+        },
+        {
+          "name": "Raju Singh",
+          "url": "https://open.spotify.com/artist/7nok5RndHMd3FHe4ubHX80"
+        },
+        {
+          "name": "Joshua Singh",
+          "url": "https://open.spotify.com/artist/38HBNhl3BVneu8qCuG8wW9"
+        },
+        {
+          "name": "Javed Akhtar",
+          "url": "https://open.spotify.com/artist/3UpmjPgIFSGqnxXuiwD014"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 282360,
+      "name": "Main Toh Kuch Nahi Kehta",
+      "url": "https://open.spotify.com/track/5guUAfpBmtLX0xVFjC9cJu"
     },
     {
       "album": {

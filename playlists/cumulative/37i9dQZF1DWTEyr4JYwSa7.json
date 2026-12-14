@@ -1418,7 +1418,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 198911,
       "name": "C\u2019est No\u00ebl chez moi",
       "url": "https://open.spotify.com/track/4rQp8IwLB9iqzy2R72Rsxx"
@@ -5390,7 +5390,7 @@
       ],
       "date_added": "2025-12-12",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-14",
+      "date_removed": null,
       "duration_ms": 171044,
       "name": "No\u00ebl revient",
       "url": "https://open.spotify.com/track/25DZ5OSpq2DqeBG1FePgCS"
@@ -6831,6 +6831,24 @@
     },
     {
       "album": {
+        "name": "Solange de d\u00e9cembre",
+        "url": "https://open.spotify.com/album/3dB8QPaswJH7u3SdquXywJ"
+      },
+      "artists": [
+        {
+          "name": "Makenzie",
+          "url": "https://open.spotify.com/artist/13tbVKy5Kmvj8dvBIEzIdS"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223841,
+      "name": "Solange de d\u00e9cembre",
+      "url": "https://open.spotify.com/track/4nKG2iToG1GesvMtD8FvnU"
+    },
+    {
+      "album": {
         "name": "Sheezus",
         "url": "https://open.spotify.com/album/5Swr80WlTTC0PKExtoU4jU"
       },
@@ -7594,7 +7612,7 @@
       ],
       "date_added": "2021-12-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 189916,
       "name": "\u00c0 la fin d\u00e9cembre",
       "url": "https://open.spotify.com/track/3N46SoPdsLRzjAc5JVaPhV"

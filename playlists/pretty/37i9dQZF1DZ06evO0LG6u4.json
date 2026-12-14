@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAADLti07nZTeCS5AAFClaQNP",
+  "snapshot_id": "axyOgAAAAAA/BTHVnCWIdtlqKPpBK0Do",
   "tracks": [
     {
       "added_at": null,
@@ -212,9 +212,9 @@
           "url": "https://open.spotify.com/artist/1oG3G8tFIIseWu474ardvh"
         }
       ],
-      "duration_ms": 100019,
-      "name": "Le reflet",
-      "url": "https://open.spotify.com/track/6DxYjk3VnYEKOzNgyi7cXc"
+      "duration_ms": 44700,
+      "name": "Son miroir",
+      "url": "https://open.spotify.com/track/4GltqtOOK8KxgORA00fHQo"
     },
     {
       "added_at": null,
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/1oG3G8tFIIseWu474ardvh"
         }
       ],
-      "duration_ms": 44700,
-      "name": "Son miroir",
-      "url": "https://open.spotify.com/track/4GltqtOOK8KxgORA00fHQo"
+      "duration_ms": 100019,
+      "name": "Le reflet",
+      "url": "https://open.spotify.com/track/6DxYjk3VnYEKOzNgyi7cXc"
     },
     {
       "added_at": null,
@@ -292,9 +292,9 @@
           "url": "https://open.spotify.com/artist/1oG3G8tFIIseWu474ardvh"
         }
       ],
-      "duration_ms": 80745,
-      "name": "Commande musicale",
-      "url": "https://open.spotify.com/track/2eQYadzPjRQ44OjjY6wvtW"
+      "duration_ms": 119608,
+      "name": "Famille musicale",
+      "url": "https://open.spotify.com/track/7dDVVGqsYL3rgZvD9IRZ75"
     },
     {
       "added_at": null,
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/1oG3G8tFIIseWu474ardvh"
         }
       ],
-      "duration_ms": 119608,
-      "name": "Famille musicale",
-      "url": "https://open.spotify.com/track/7dDVVGqsYL3rgZvD9IRZ75"
+      "duration_ms": 101362,
+      "name": "Le synth\u00e9tiseur",
+      "url": "https://open.spotify.com/track/0EzWzEVxEGekSR3E3T5cTh"
     }
   ],
   "unique_name": "This Is \u00c9liane Radigue",

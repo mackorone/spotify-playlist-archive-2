@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 127744,
+  "num_followers": 127748,
   "original_name": "This Is Inspector",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAABEKe9J+Ujtl34Wfbx8LqTW",
+  "snapshot_id": "axyOgAAAAABUVbzdkxT5VWi7PLLNdR32",
   "tracks": [
     {
       "added_at": null,
@@ -691,22 +691,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Ska Wars Monterrey",
-        "url": "https://open.spotify.com/album/4GVKRzrnEk8sVoiow3G51x"
-      },
-      "artists": [
-        {
-          "name": "Inspector",
-          "url": "https://open.spotify.com/artist/4OiCK9NnTWhakDIG57uBUA"
-        }
-      ],
-      "duration_ms": 205720,
-      "name": "Breve Historia de Amor y una Mujer",
-      "url": "https://open.spotify.com/track/2syJSllQmem8RDSSTxLo4W"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Canciones De Amor, Y Un Remedio Pa'l Coraz\u00f3n",
         "url": "https://open.spotify.com/album/59aqYCsY4I4agvkqqo41ha"
       },
@@ -723,6 +707,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Ska Wars Monterrey",
+        "url": "https://open.spotify.com/album/4GVKRzrnEk8sVoiow3G51x"
+      },
+      "artists": [
+        {
+          "name": "Inspector",
+          "url": "https://open.spotify.com/artist/4OiCK9NnTWhakDIG57uBUA"
+        }
+      ],
+      "duration_ms": 205720,
+      "name": "Breve Historia de Amor y una Mujer",
+      "url": "https://open.spotify.com/track/2syJSllQmem8RDSSTxLo4W"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "P\u00e1ginas en Blanco",
         "url": "https://open.spotify.com/album/5UUTz6uw8xlU6V56pBXW8G"
       },
@@ -735,6 +735,26 @@
       "duration_ms": 209416,
       "name": "Sin Mirar Atr\u00e1s",
       "url": "https://open.spotify.com/track/7963PdJLGFUHyc4a0qydqI"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Z\u00f3calo Cdmx - En Vivo Desde la Gran Tenochtitl\u00e1n",
+        "url": "https://open.spotify.com/album/5DuL9mt0IIbct4pZdNMDSy"
+      },
+      "artists": [
+        {
+          "name": "Out Of Control Army",
+          "url": "https://open.spotify.com/artist/71j95n0DvSMJIYUcTk3lQy"
+        },
+        {
+          "name": "Inspector",
+          "url": "https://open.spotify.com/artist/4OiCK9NnTWhakDIG57uBUA"
+        }
+      ],
+      "duration_ms": 218039,
+      "name": "Two Tone Fever - En Vivo",
+      "url": "https://open.spotify.com/track/3KYqxHLxNDj48Hz7GD3e0s"
     },
     {
       "added_at": null,
@@ -839,26 +859,6 @@
       "duration_ms": 224000,
       "name": "El Amargado",
       "url": "https://open.spotify.com/track/6MxqbiUTPF5FmNPJfIkwAH"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Z\u00f3calo Cdmx - En Vivo Desde la Gran Tenochtitl\u00e1n",
-        "url": "https://open.spotify.com/album/5DuL9mt0IIbct4pZdNMDSy"
-      },
-      "artists": [
-        {
-          "name": "Out Of Control Army",
-          "url": "https://open.spotify.com/artist/71j95n0DvSMJIYUcTk3lQy"
-        },
-        {
-          "name": "Inspector",
-          "url": "https://open.spotify.com/artist/4OiCK9NnTWhakDIG57uBUA"
-        }
-      ],
-      "duration_ms": 218039,
-      "name": "Two Tone Fever - En Vivo",
-      "url": "https://open.spotify.com/track/3KYqxHLxNDj48Hz7GD3e0s"
     }
   ],
   "unique_name": "This Is Inspector",

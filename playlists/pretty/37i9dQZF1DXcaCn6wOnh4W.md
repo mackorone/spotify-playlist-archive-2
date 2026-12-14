@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 
 > Your personalized GTA Vice City radio station
 
-[Spotify](https://open.spotify.com/user/spotify) - 10,217 likes - 102 songs - 7 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 10,526 likes - 102 songs - 7 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -64,8 +64,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 54 | [Pump Me Up](https://open.spotify.com/track/2yMpxh2hOJiPEcgzFMqjaY) | [Trouble Funk](https://open.spotify.com/artist/1EGr1AnjVRXYz8j9CTYDlm) | [E\-Flat Boogie](https://open.spotify.com/album/53n3kVqgxwQ7nO8QpvVRDp) | 6:34 |
 | 55 | [Latin Flute](https://open.spotify.com/track/0jyIdeuziEtMenGqChgOVV) | [Deodato](https://open.spotify.com/artist/0hE3uA2w3guHeKvuc7BpRr) | [Deodato 2](https://open.spotify.com/album/1bPnmiDMO0NwZIEZ7zwptC) | 4:47 |
 | 56 | [Me And You Baby \(Picao Y Tostao\)](https://open.spotify.com/track/0Vw22NGjP5PNjtCPF4rFfj) | [Mongo Santamaria](https://open.spotify.com/artist/2oVwztjpHpJlAvlVVuqVa0) | [Santa Maria](https://open.spotify.com/album/56NcwwYbbySvrAC1f2IOQk) | 4:59 |
-| 57 | [Madhouse](https://open.spotify.com/track/0nwfvskzarf7h3ZkXz1bH8) | [Anthrax](https://open.spotify.com/artist/3JysSUOyfVs1UQ0UaESheP) | [Madhouse: The Very Best Of Anthrax](https://open.spotify.com/album/4bEDy6q9D9o3yBrWD1rDl5) | 4:18 |
-| 58 | [Yo Te Miré](https://open.spotify.com/track/2HQYXzjhfMMRYtxxXZwYkv) | [Tres Apenas como eso](https://open.spotify.com/artist/5dUFeFFUZctMRJDgfXFhzN) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 3:26 |
+| 57 | [Yo Te Miré](https://open.spotify.com/track/2HQYXzjhfMMRYtxxXZwYkv) | [Tres Apenas como eso](https://open.spotify.com/artist/5dUFeFFUZctMRJDgfXFhzN) | [Grand Theft Auto: Vice City \- Music from Radio Espantoso \(Original Video Game Soundtrack\)](https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH) | 3:26 |
+| 58 | [Madhouse](https://open.spotify.com/track/0nwfvskzarf7h3ZkXz1bH8) | [Anthrax](https://open.spotify.com/artist/3JysSUOyfVs1UQ0UaESheP) | [Madhouse: The Very Best Of Anthrax](https://open.spotify.com/album/4bEDy6q9D9o3yBrWD1rDl5) | 4:18 |
 | 59 | [The Message \(Re\-Recorded\)](https://open.spotify.com/track/2kAm4eFWdFzzNnEDqJWvhs) | [Grandmaster Flash & The Furious Five](https://open.spotify.com/artist/5hQCwevTf03u1rECrRMeop) | [101 '80s Hits \- New Wave, Old School Hip Hop, Hair Metal, Pop & Rock](https://open.spotify.com/album/3GEXZ6g3tSqMRxzcSwKrU5) | 4:24 |
 | 60 | [Maracaibo Oriental](https://open.spotify.com/track/5tY7jEthVDFHoy7ddyzil7) | [Beny Moré](https://open.spotify.com/artist/1Sp47peMTI9na8FTY4yHJw) | [Me Gusta Mas El Son \-The Originals](https://open.spotify.com/album/6PEVxbSCjvxd4Eu6YqWXmY) | 3:07 |
 | 61 | [Jamay](https://open.spotify.com/track/7gqK69zw4A9js4dFV29zsL) | [Xavier Cugat & His Orchestra](https://open.spotify.com/artist/21ITs4QPuaOJIBhzvyLbnA) | [The Original Latin Dance King](https://open.spotify.com/album/2zOYdN342vuW94LBZ4EvzE) | 2:39 |
@@ -76,8 +76,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcaCn6wOnh4W.md) - [plain]
 | 66 | [Magic's Wand](https://open.spotify.com/track/36NJUiNewXaHmAEln2KG0Z) | [Whodini](https://open.spotify.com/artist/4dBOV77d0Fy9KcTZkieXcu) | [Funky Beat: The Best Of Whodini](https://open.spotify.com/album/4ZBTpx9ju9NzpId9WZMBph) | 5:37 |
 | 67 | [Poison Arrow](https://open.spotify.com/track/3PzT8HdsF1kqkiF8eqXhmB) | [ABC](https://open.spotify.com/artist/2s79xe5F6eUQkjwjww27Fh) | [20th Century Masters: The Millennium Collection: Best Of ABC](https://open.spotify.com/album/25wSOjnexSXVdtSmUyELkk) | 3:26 |
 | 68 | [Añunga Ñunga](https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL) | [Irakere](https://open.spotify.com/artist/2xbLfmO8N89nCiA55XsSeI) | [THE BEST OF IRAKERE](https://open.spotify.com/album/3AGqXHRrA1xhUM2TRHhKmV) | 6:01 |
-| 69 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
-| 70 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
+| 69 | [99 Luftballons](https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc) | [Nena](https://open.spotify.com/artist/6Tz0QRoe083BcOo2YbG9lV) | [99 Luftballons](https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs) | 3:53 |
+| 70 | [Kids In America](https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD) | [Kim Wilde](https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo) | [The Very Best Of Kim Wilde](https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz) | 3:24 |
 | 71 | [Raining Blood](https://open.spotify.com/track/01Mpj13vURSO3cCLprPt5T) | [Slayer](https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk) | [Reign In Blood](https://open.spotify.com/album/2DumvqHl78bNXuvU9kQfPN) | 4:14 |
 | 72 | [She Sells Sanctuary](https://open.spotify.com/track/66glXjjFvlS5r1gDUK4ugq) | [The Cult](https://open.spotify.com/artist/49DW3KvkyjHO35mK1JnSyS) | [Pure Cult](https://open.spotify.com/album/34rzRePuHmHNXxYEAge4E9) | 4:12 |
 | 73 | [Working for the Weekend](https://open.spotify.com/track/2HdQsJeDUPfMHjZNaKmSkO) | [Loverboy](https://open.spotify.com/artist/2CLVPk9FcywjClBcTvWPkT) | [Get Lucky](https://open.spotify.com/album/1njQSbWn2T8aagWSBmXilD) | 3:41 |

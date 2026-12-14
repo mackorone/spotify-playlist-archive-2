@@ -4,7 +4,7 @@
 
 > 2026 突圍的新聲音。Cover: KAXA
 
-848 songs - 2 day 0 hr 35 min
+850 songs - 2 day 0 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -402,6 +402,7 @@
 | [再一起努力吧](https://open.spotify.com/track/4wW1VuLbZRMjrOmlcO0ZHj) | [李佳歡](https://open.spotify.com/artist/7sxOGIcUrfCGeTe79YYutH), [許維芳](https://open.spotify.com/artist/5bDxJPbf1x9lOl5f17sb9e) | [再一起努力吧](https://open.spotify.com/album/4zPHilvExzmbeChsEPayqi) | 3:17 | 2022-07-14 | 2023-08-25 |
 | [再為你做點什麼](https://open.spotify.com/track/1YMhGvNA0ZN5MgJ8HsCYfa) | [Chih Siou](https://open.spotify.com/artist/6cMRDBCHMYjyCH2D0s6uzr) | [!!!!](https://open.spotify.com/album/58CASB7bpccJHW3Xdx0OaY) | 4:17 | 2022-12-22 | 2023-09-29 |
 | [別再想見我](https://open.spotify.com/track/7geIT54duCCwpJWQCPSZg7) | [許光漢](https://open.spotify.com/artist/3hhUgkTf3fFYGogFMbV5Wv) | [許光漢](https://open.spotify.com/album/3w2vtxAWKHXvLRIaS5LITp) | 4:30 | 2022-11-10 | 2025-10-07 |
+| [別問我好不好](https://open.spotify.com/track/2DJjOJoqjH7nnbtedqJpAu) | [宏兒 Kuan Hong](https://open.spotify.com/artist/2aKuUj6H873hTJpLeBFENe) | [別問我好不好](https://open.spotify.com/album/7ldNeIJgmrchlPonp72Nup) | 3:27 | 2026-12-14 |  |
 | [別說再見](https://open.spotify.com/track/1sm6Ex4fKOUsP1xVVaunN9) | [Juice Boy](https://open.spotify.com/artist/2PRHe0bqimdQP9pSORGE6H), [Tyson Yoshi](https://open.spotify.com/artist/3dayhmhJfL4I8w1PuL9MqQ) | [別說再見](https://open.spotify.com/album/1tKinDyHUHG2cwLB2tQWEA) | 3:52 | 2025-09-08 | 2025-10-07 |
 | [到底戀愛是個謎還是個癮](https://open.spotify.com/track/0e91ZClcvuQk0IMLpuF9aJ) | [Haezee](https://open.spotify.com/artist/0LestIkVCbetqsJ3o72Yzn) | [LOVE MAZE](https://open.spotify.com/album/67Qjx5KtM3e2NRyzzt3old) | 3:36 | 2025-04-17 | 2025-12-04 |
 | [前面转个弯](https://open.spotify.com/track/1R5L6GWG5ir4UoiP7sosEp) | [NEKO Highway](https://open.spotify.com/artist/2qO2tbo4OI29yMSM3WJ0bX) | [前面转个弯](https://open.spotify.com/album/1xmW2luzaHK2LKkuOuzsqn) | 3:28 | 2021-12-30 | 2024-03-29 |
@@ -717,6 +718,7 @@
 | [真心話](https://open.spotify.com/track/06Hci8wC8NSf2r5OHqhivw) | [李浩瑋 Howard Lee](https://open.spotify.com/artist/7EkkWNWPiWFQ0rA9IEmMXs) | [Fly Machine](https://open.spotify.com/album/73uMsPJLL8PQlQVx9CmeDV) | 4:03 | 2024-03-28 | 2025-10-07 |
 | [眼鼻口](https://open.spotify.com/track/4RcCaSEMEShZX8XRb0g5eL) | [鄒序](https://open.spotify.com/artist/7lk9vXaiJOXeKd2ms7Ohh0) | [把水開著](https://open.spotify.com/album/37vIh6I03bNlWKlVMjGRK3) | 3:35 | 2024-08-01 | 2024-08-30 |
 | [睡不著](https://open.spotify.com/track/0GM2W66glRyOBd1Ckw43eF) | [壞特 ?te](https://open.spotify.com/artist/7DZtdN4x13Amjw87cjdffb) | [A Bedroom of One's Own](https://open.spotify.com/album/106w7wcRpHY8hqHhajG3nb) | 4:00 | 2022-10-13 | 2023-12-01 |
+| [睡前想起你](https://open.spotify.com/track/1pbtX3z9oibgP70qUmDX85) | [CClaire 馬愷伶](https://open.spotify.com/artist/61G4xTzT6aWI7CyJBhY79o) | [睡前想起你](https://open.spotify.com/album/2zvMWTCfTm80M3JC6rzdhK) | 4:37 | 2026-12-14 |  |
 | [知更 \(Netflix影集《愛愛內含光》主題曲\)](https://open.spotify.com/track/4vydpYll42PEtZJnJIY4IM) | [JUD 陳泳希](https://open.spotify.com/artist/12oXAua3nGur2Ma3WHyCro) | [JUD 陳泳希 首張迷你專輯](https://open.spotify.com/album/3wG4nyN6tc8sv61dWFbOh3) | 4:09 | 2025-03-27 | 2026-01-24 |
 | [知道你過得不太好我就放心了 \(feat\. Teezy\)](https://open.spotify.com/track/1XqSUfBkz9jacZOgOkwy2C) | [Marz23](https://open.spotify.com/artist/4XBG26mgvzGqT09eopG4d9), [Teezy](https://open.spotify.com/artist/5P4IE6bIqsXDKHf5Z7vmeA) | [不遠處](https://open.spotify.com/album/3OfDmuDl9aMma0I8JxtYeA) | 3:34 | 2023-06-01 | 2023-10-13 |
 | [称职](https://open.spotify.com/track/4rGmfL85pgfnInGd7TWGoN) | [李佳歡](https://open.spotify.com/artist/7sxOGIcUrfCGeTe79YYutH) | [称职](https://open.spotify.com/album/59oYBzmP7hyCBSIr4v6OXH) | 4:14 | 2021-12-30 | 2023-05-19 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 
 > These are some independent alternative rock bands you need to hear\. Updated weekly.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 963 likes - 71 songs - 4 hr 1 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 980 likes - 73 songs - 4 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -79,5 +79,7 @@ pretty - [cumulative](/playlists/cumulative/3d4pGVCn5WcRENdfoaLn7F.md) - [plain]
 | 69 | [BAD GAME](https://open.spotify.com/track/7KwBjKoOlcjY1gl2rEVfpA) | [Condition Baker](https://open.spotify.com/artist/6FRx7aC6xjwPX4XM1Ryicu) | [BENNINGTON STREET](https://open.spotify.com/album/5Ggf3woWQiwf74Ls5vjnw6) | 4:14 |
 | 70 | [Shangri\-La](https://open.spotify.com/track/1MKVixjR7B3XwgvSFTXfos) | [Mr\. Gentleman](https://open.spotify.com/artist/2DIigqyTPAzKZq91xLS5tb) | [Shangri\-La](https://open.spotify.com/album/3a5sZYFg0udbpCVni9y9AL) | 4:22 |
 | 71 | [Congratulations](https://open.spotify.com/track/4TbBINskO6k1t9YGFNEwYr) | [Carve A Path](https://open.spotify.com/artist/0u2Z1IEHUa7W6Elk5raydq) | [Congratulations](https://open.spotify.com/album/2OWZV3wMxDQvEdLiWRJvpL) | 2:57 |
+| 72 | [I'm Sorry It's Over](https://open.spotify.com/track/58kzecWPzOlCzpDzu32eDz) | [No Friends Left](https://open.spotify.com/artist/4SDEigdJCKwEnByUzQhgNj) | [I Wanna Be 16 Again!](https://open.spotify.com/album/62Y6hCa2mpdMYszePDaolr) | 3:06 |
+| 73 | [If the Lights Go Out](https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN) | [No Promises](https://open.spotify.com/artist/3omWGSxvLutpW1CqPb0FSO) | [If the Lights Go Out](https://open.spotify.com/album/4BhS3KPFMiUUCFSk6u6pfv) | 4:53 |
 
-Snapshot ID: `AAAEOBe6wl3zvbNDUBRlIz6j9MQgBmGe`
+Snapshot ID: `AAAEOvR72hzEK+qj44WVXRc8hVhXFZyO`

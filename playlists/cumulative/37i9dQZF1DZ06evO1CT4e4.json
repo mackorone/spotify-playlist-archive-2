@@ -253,6 +253,32 @@
     },
     {
       "album": {
+        "name": "Christmas Choral Classics",
+        "url": "https://open.spotify.com/album/68VEDxo0GaJWVjeLF96VVT"
+      },
+      "artists": [
+        {
+          "name": "Arvo P\u00e4rt",
+          "url": "https://open.spotify.com/artist/2P6ygesd9xg5DPOBnda2jg"
+        },
+        {
+          "name": "Vox Clamantis",
+          "url": "https://open.spotify.com/artist/2o4fP24SuANxgJSKLStc8p"
+        },
+        {
+          "name": "Jaan-Eik Tulve",
+          "url": "https://open.spotify.com/artist/30LOKkeDcYJcBwsiiNYq7k"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 88003,
+      "name": "7 Magnificat-Antiphons: No. 6, O K\u00f6nig aller V\u00f6lker",
+      "url": "https://open.spotify.com/track/6jdmmbGnEGlWZKETFuMW8U"
+    },
+    {
+      "album": {
         "name": "P\u00e4rt: 7 Magnificat-Antiphons: No. 7, O Immanuel",
         "url": "https://open.spotify.com/album/7lIBYQHOn2QQWAQDMNIIS8"
       },
@@ -276,6 +302,32 @@
       "duration_ms": 172119,
       "name": "7 Magnificat-Antiphons: No. 7, O Immanuel",
       "url": "https://open.spotify.com/track/0rA5e9VNulV9vuaKh7vTUE"
+    },
+    {
+      "album": {
+        "name": "Christmas Choral Classics",
+        "url": "https://open.spotify.com/album/68VEDxo0GaJWVjeLF96VVT"
+      },
+      "artists": [
+        {
+          "name": "Arvo P\u00e4rt",
+          "url": "https://open.spotify.com/artist/2P6ygesd9xg5DPOBnda2jg"
+        },
+        {
+          "name": "Vox Clamantis",
+          "url": "https://open.spotify.com/artist/2o4fP24SuANxgJSKLStc8p"
+        },
+        {
+          "name": "Jaan-Eik Tulve",
+          "url": "https://open.spotify.com/artist/30LOKkeDcYJcBwsiiNYq7k"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172119,
+      "name": "7 Magnificat-Antiphons: No. 7, O Immanuel",
+      "url": "https://open.spotify.com/track/62regnfvj6Tzi6DpiLC8tm"
     },
     {
       "album": {
@@ -956,7 +1008,7 @@
       ],
       "date_added": "2025-09-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 614333,
       "name": "Fratres (Version for Strings & Percussion)",
       "url": "https://open.spotify.com/track/0iCBry8uGq4XL48x76b2EQ"
@@ -1296,7 +1348,7 @@
       ],
       "date_added": "2025-09-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 224160,
       "name": "Hymn to a Great City",
       "url": "https://open.spotify.com/track/3hI9tYGKrqA6E11qCxAZ8F"
@@ -2774,7 +2826,7 @@
       ],
       "date_added": "2025-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 343440,
       "name": "The Woman with the Alabaster Box",
       "url": "https://open.spotify.com/track/7uiSEQHpyLRiCnu9lHPxhv"
@@ -2804,6 +2856,36 @@
       "duration_ms": 752973,
       "name": "These Words\u2026",
       "url": "https://open.spotify.com/track/2t2K02f366I69a4ZBfgSwh"
+    },
+    {
+      "album": {
+        "name": "Arvo P\u00e4rt: Choral Music",
+        "url": "https://open.spotify.com/album/55qYQQ27jqYnHHQi6Zcawx"
+      },
+      "artists": [
+        {
+          "name": "Arvo P\u00e4rt",
+          "url": "https://open.spotify.com/artist/2P6ygesd9xg5DPOBnda2jg"
+        },
+        {
+          "name": "Richard Bannan",
+          "url": "https://open.spotify.com/artist/7uL3zvCoMIFRvcRPTKVdqI"
+        },
+        {
+          "name": "Polyphony",
+          "url": "https://open.spotify.com/artist/06TUYAXTcDtfcSuqnB35na"
+        },
+        {
+          "name": "Stephen Layton",
+          "url": "https://open.spotify.com/artist/1K7xwpFg70fiAJnXGWo90o"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 376266,
+      "name": "Tribute to Caesar",
+      "url": "https://open.spotify.com/track/6NystUppadcJb9u4xti2Ko"
     },
     {
       "album": {

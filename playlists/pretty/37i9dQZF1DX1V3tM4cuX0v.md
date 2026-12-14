@@ -4,16 +4,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1V3tM4cuX0v.md) - [plain]
 
 > 50 найгарячіших пісень в Україні\. Обкладинка: Golubenko & Shmiska
 
-[Spotify](https://open.spotify.com/user/spotify) - 145,738 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 145,733 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Де буде дім](https://open.spotify.com/track/16jemScjbTdjZ99UCZK5n5) | [Golubenko](https://open.spotify.com/artist/5XPjmh7BsTQfSfp9wqSoJQ), [Shmiska](https://open.spotify.com/artist/0896FugzPOpBDwYEfhMAVY) | [Будинок Художника](https://open.spotify.com/album/2IwuGXatz2kx60pVvVutBd) | 2:46 |
-| 2 | [MEOW](https://open.spotify.com/track/6y8XplutCxAOr8UGituUhG) | [Jerry Heil](https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr), [Baby Lasagna](https://open.spotify.com/artist/1ncWEkB4AQh1rxC8ObpBoH) | [MEOW](https://open.spotify.com/album/4jGtGTzjmcB6wFhtdDM511) | 3:09 |
-| 3 | [Червоний мак](https://open.spotify.com/track/3wgjTy5esSJiekFbS0LBRt) | [SKYLERR](https://open.spotify.com/artist/4yAxWAp7yFeQJu9la6eaCg), [kavabanga Depo kolibri](https://open.spotify.com/artist/5qr3Q9yXnDkxF3RLs5ZPLn) | [Червоний мак](https://open.spotify.com/album/67turAkNUghJQnJBgTYfgE) | 3:29 |
-| 4 | [Німесил](https://open.spotify.com/track/30sgJs4XDi5W9QuXmVTpwK) | [Шугар](https://open.spotify.com/artist/5RRa1AAPROhlvdJHweQdWI) | [Німесил](https://open.spotify.com/album/5oh7SSKoxCqq51jiQmnTC2) | 2:31 |
-| 5 | [Не сам](https://open.spotify.com/track/2mXA07JWWCbq4pJwlCM5j7) | [Povin'](https://open.spotify.com/artist/5JmdCeZUntMWY5XxqgQcRe), [Фабрика Зірок](https://open.spotify.com/artist/0y4n8SgvVOPp74lxOCky84) | [Не сам](https://open.spotify.com/album/6yUENgPV8BB1SDBChUmfvx) | 3:02 |
-| 6 | [ПАРАЛЕЛЬНІ](https://open.spotify.com/track/1DINY1ylW1Xv4cF88bOHXp) | [DOROFEEVA](https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM), [Volodymyr Dantes](https://open.spotify.com/artist/0eFAXtLIVxGHPJgUS8gI2E) | [ПАРАЛЕЛЬНІ](https://open.spotify.com/album/02Uf9nWMIHN3ZTtRrHRf3H) | 3:00 |
+| 2 | [ПАРАЛЕЛЬНІ](https://open.spotify.com/track/1DINY1ylW1Xv4cF88bOHXp) | [DOROFEEVA](https://open.spotify.com/artist/7wl1m5vgWkCP3cqYVj2noM), [Volodymyr Dantes](https://open.spotify.com/artist/0eFAXtLIVxGHPJgUS8gI2E) | [ПАРАЛЕЛЬНІ](https://open.spotify.com/album/02Uf9nWMIHN3ZTtRrHRf3H) | 3:00 |
+| 3 | [MEOW](https://open.spotify.com/track/6y8XplutCxAOr8UGituUhG) | [Jerry Heil](https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr), [Baby Lasagna](https://open.spotify.com/artist/1ncWEkB4AQh1rxC8ObpBoH) | [MEOW](https://open.spotify.com/album/4jGtGTzjmcB6wFhtdDM511) | 3:09 |
+| 4 | [Червоний мак](https://open.spotify.com/track/3wgjTy5esSJiekFbS0LBRt) | [SKYLERR](https://open.spotify.com/artist/4yAxWAp7yFeQJu9la6eaCg), [kavabanga Depo kolibri](https://open.spotify.com/artist/5qr3Q9yXnDkxF3RLs5ZPLn) | [Червоний мак](https://open.spotify.com/album/67turAkNUghJQnJBgTYfgE) | 3:29 |
+| 5 | [Німесил](https://open.spotify.com/track/30sgJs4XDi5W9QuXmVTpwK) | [Шугар](https://open.spotify.com/artist/5RRa1AAPROhlvdJHweQdWI) | [Німесил](https://open.spotify.com/album/5oh7SSKoxCqq51jiQmnTC2) | 2:31 |
+| 6 | [Не сам](https://open.spotify.com/track/2mXA07JWWCbq4pJwlCM5j7) | [Povin'](https://open.spotify.com/artist/5JmdCeZUntMWY5XxqgQcRe), [Фабрика Зірок](https://open.spotify.com/artist/0y4n8SgvVOPp74lxOCky84) | [Не сам](https://open.spotify.com/album/6yUENgPV8BB1SDBChUmfvx) | 3:02 |
 | 7 | [Дві весни](https://open.spotify.com/track/1LqZGmuthue7GOtBp6hEmQ) | [Jerry Heil](https://open.spotify.com/artist/71DkA619tW0bpaMi4QBzmr), [Sviatoslav Vakarchuk](https://open.spotify.com/artist/2xEuSZSodyOIuUAxBM3I5I) | [Дві весни](https://open.spotify.com/album/6FPEAKQ5MHEYkBV4s6DzqU) | 3:50 |
 | 8 | [Кажи мені правду](https://open.spotify.com/track/4lsQbnwUCPXjPJZ84JFLtp) | [HUDAK](https://open.spotify.com/artist/3poPb56ojafRVuANnCTPIL), [100лиця](https://open.spotify.com/artist/5YgAXaiDXfn1JotXCdJg8W), [Chico](https://open.spotify.com/artist/1nfldcDRGChHzFqBJpI472), [Qatoshi](https://open.spotify.com/artist/6eKpVRfpYxP0LtEuzJISI7), [MOTANA](https://open.spotify.com/artist/5BP8JAe1kls7LqWojEfYmr) | [Кажи мені правду](https://open.spotify.com/album/32XYKXbYnaYxou7LRW4BOz) | 4:08 |
 | 9 | [Blood In Your Eyes \(from GTAVI: The Album\)](https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj) | [Tove Lo](https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Blood In Your Eyes \(from GTAVI: The Album\)](https://open.spotify.com/album/2J5ttiLhgBPxcLyHlhQVKO) | 2:41 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1V3tM4cuX0v.md) - [plain]
 | 49 | [Питань нема](https://open.spotify.com/track/7bXv03fXWRWpXUajb9F0WY) | [Victoria Niro](https://open.spotify.com/artist/0Fnwu2Efik3XglLCqUXJVo) | [Питань нема](https://open.spotify.com/album/7bMLZ9QarJof8TuEUEHBx7) | 2:47 |
 | 50 | [SWIM](https://open.spotify.com/track/68lbSrXDORS51pmyjZv712) | [BTS](https://open.spotify.com/artist/3Nrfpe0tUJi4K4DXYWgMUX) | [ARIRANG](https://open.spotify.com/album/3ukkRHDHbN8tNRPKsGZR1h) | 2:39 |
 
-Snapshot ID: `AAAAAG3eAGtUYSASxBtaNdMDKqP94m3u`
+Snapshot ID: `AAAAAKvYFouJ5i4GEiTLXc1RWlJBA8Rh`

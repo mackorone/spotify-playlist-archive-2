@@ -4,7 +4,7 @@
 
 > Get the party started with these Naija bangers!
 
-1,004 songs - 1 day 23 hr 11 min
+1,005 songs - 1 day 23 hr 14 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -691,6 +691,7 @@
 | [Ogechi \(feat\. Davido\) \- Remix](https://open.spotify.com/track/6O2hrfRRPBJ59PwKhSKFHz) | [BoyPee](https://open.spotify.com/artist/1zjv7k3fmK1MJIA2CdaCAh), [Hyce](https://open.spotify.com/artist/1KQuzZH1ix85vt0n3iiRTA), [Brown Joel](https://open.spotify.com/artist/2A9kNdL3S9DKEIjhZJZZfM), [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh) | [Ogechi \(feat\. Davido\) \[Remix\]](https://open.spotify.com/album/2dCuTGe45gBETZfBkEUWb4) | 3:12 | 2024-06-28 | 2025-02-25 |
 | [OGINI](https://open.spotify.com/track/3KjefhWOr4O0tyiYBdM95y) | [Soundboi Bme](https://open.spotify.com/artist/3hj1hpNEB7RTNnykSNh76P), [Dremo](https://open.spotify.com/artist/47fErV0VDIx6PmuhtWGTYu) | [OGINI](https://open.spotify.com/album/4cJmO7wEfLnSB3JNjpFlbz) | 2:47 | 2025-05-16 | 2025-05-24 |
 | [Ogo](https://open.spotify.com/track/1zM2WWrMOt5Jt2jR39cBDp) | [Seyi Vibez](https://open.spotify.com/artist/4zmZ8lVLzGc84S4v2B1rLx), [Tion Wayne](https://open.spotify.com/artist/7b79bQFziJFedJb75k6hFt) | [Ogo](https://open.spotify.com/album/2QCJ5G7FLUpo1nGvjWYC22) | 2:57 | 2024-05-08 | 2025-02-14 |
+| [Oh Bebe \(feat\. Davido & The Flowolf\)](https://open.spotify.com/track/43V82SbKBuhgVmoZs67QbK) | [30BG](https://open.spotify.com/artist/0osQVTA0KBrzhySPM7aueo), [Mayorkun](https://open.spotify.com/artist/3DNCUaKdMZcMVJIS7yTskd), [Peruzzi](https://open.spotify.com/artist/5ywjxFhmhHGQBsK3DundNf), [Dremo](https://open.spotify.com/artist/47fErV0VDIx6PmuhtWGTYu), [Davido](https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh), [The Flowolf](https://open.spotify.com/artist/1mcBWQVnnsPhMLCUB6iISP) | [Oh Bebe \(feat\. Davido & The Flowolf\)](https://open.spotify.com/album/4XFoJlnU0sHWqZClNLIVSG) | 2:28 | 2026-12-11 |  |
 | [Oh My](https://open.spotify.com/track/5ms1yX1DJXb0TT2Z5cbgSq) | [Fireboy DML](https://open.spotify.com/artist/75VKfyoBlkmrJFDqo1o2VY) | [Oh My](https://open.spotify.com/album/5udTHcnbnYDVv6ltR4mfP1) | 3:02 | 2023-11-10 | 2024-05-03 |
 | [Oh My](https://open.spotify.com/track/4rF6m94AncOXU0XzEcRtvB) | [Kidd Carder](https://open.spotify.com/artist/3XpBO9TZxfQtfKXg8guWYI), [BNXN](https://open.spotify.com/artist/3zaDigUwjHvjOkSn0NDf9x) | [Oh My](https://open.spotify.com/album/2t6vgL0DsIHXTpgQGiCPlT) | 2:29 | 2026-11-20 |  |
 | [Oh No](https://open.spotify.com/track/2aLQ89nVUJgLjn3tlmjaxN) | [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [Oh No](https://open.spotify.com/album/4gxDCaxwQ8HmgN4yACif96) | 3:15 | 2026-09-11 |  |
@@ -1005,7 +1006,7 @@
 | [Yori yori](https://open.spotify.com/track/3J7tMLaRYC6J8b2lBKEalx) | [Abefe](https://open.spotify.com/artist/3I2EdUYrhKmG2ghjrSPojl) | [Yori yori](https://open.spotify.com/album/50wmIHgKLfTkZowFcxlKaF) | 2:43 | 2026-05-25 | 2026-11-21 |
 | [you](https://open.spotify.com/track/28sqVp9vMKEuVHWnmknj7l) | [FOLA](https://open.spotify.com/artist/0FK1hXdXst70HD11n5J26z) | [you](https://open.spotify.com/album/4ewH5bNprFllcPxYmz43CR) | 2:45 | 2025-08-08 | 2026-11-03 |
 | [You're Hired \(feat\. Ayra Starr\)](https://open.spotify.com/track/17oeeAxAbZaHIqKpt402KI) | [NEIKED](https://open.spotify.com/artist/5H6xmHXjsq98NLbEjuE29f), [Ayra Starr](https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq) | [You're Hired \(feat\. Ayra Starr\)](https://open.spotify.com/album/0onUf9J8FxwJCpPdNyhVZe) | 2:59 | 2023-09-29 | 2023-10-18 |
-| [Younger](https://open.spotify.com/track/38o3n0Ywd9aa3A7UrCs4dA) | [joki](https://open.spotify.com/artist/1jk1F3dSUQFcHCfbXpuQ5D), [Magixx](https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142) | [Younger](https://open.spotify.com/album/2fvd9TepqHLUOuFvGZyNM5) | 2:28 | 2026-12-04 |  |
+| [Younger](https://open.spotify.com/track/38o3n0Ywd9aa3A7UrCs4dA) | [joki](https://open.spotify.com/artist/1jk1F3dSUQFcHCfbXpuQ5D), [Magixx](https://open.spotify.com/artist/0rskhjcLm5BxjwZDRs4142) | [Younger](https://open.spotify.com/album/2fvd9TepqHLUOuFvGZyNM5) | 2:28 | 2026-12-04 | 2026-12-14 |
 | [Your Body](https://open.spotify.com/track/58aqMiOHapRaGUdHnbeE1T) | [Lil Qhuid](https://open.spotify.com/artist/1BLlvXV8nOlu9QpAYqDWLP), [BetejayMadeIt](https://open.spotify.com/artist/4pvwFJJ5bMKFB3QYZTzDdY) | [Your Body](https://open.spotify.com/album/78gHWIm7BzgTfUgVAq67z7) | 2:31 | 2024-06-28 | 2024-09-27 |
 | [Your Type](https://open.spotify.com/track/11jGNXZHEsZfknf2fNUNXg) | [Guchi](https://open.spotify.com/artist/0PC3YLVMq3svBBqVtgrDI9) | [Your Type](https://open.spotify.com/album/0JnOKecWNZfS56QQMYYp5k) | 2:36 | 2025-07-18 | 2025-08-01 |
 | [ZAAZAA](https://open.spotify.com/track/3s4WNh0WnfhwvIlrp6RTBj) | [Frenna](https://open.spotify.com/artist/6m1LYS5NQonxjOcQFPQOb5), [Shallipopi](https://open.spotify.com/artist/4TKhxSkqClXrdtUWgKqHVU) | [ZAAZAA](https://open.spotify.com/album/0XkWzZBBmgflP8EycXeaFB) | 2:36 | 2025-05-23 | 2025-06-10 |

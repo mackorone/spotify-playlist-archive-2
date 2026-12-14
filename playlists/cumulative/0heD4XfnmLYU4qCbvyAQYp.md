@@ -4,7 +4,7 @@
 
 > The best  indie rock tracks\. \| Indie, Rock, Clasic Rock, Surf Rock,  Alternative, Independent, etc\.  Submit on IG @reinhardzwisler Cover: Lord Huron
 
-202 songs - 13 hr 0 min
+205 songs - 13 hr 11 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | [can you?](https://open.spotify.com/track/1zlLTjLoqR2N66xxrtY1hV) | [Jesse Cleaves](https://open.spotify.com/artist/15kRGaQ94f0HTKJx6iZDds) | [can you?](https://open.spotify.com/album/06u75g7TcKl5VOLOZnj8Vo) | 2:09 | 2026-08-10 |  |
 | [Candor](https://open.spotify.com/track/2BZQf1SaFOQvgcEru7euV2) | [The Marica Frequency](https://open.spotify.com/artist/0s9He55onisVMQR4FVMWm0) | [Haze](https://open.spotify.com/album/0UWOt7EEXl2rOz7YPynmmn) | 3:37 | 2025-12-11 | 2026-02-07 |
 | [CANSADO DE ESPERAR](https://open.spotify.com/track/4NBelzixJZXf5rkGl5sOMR) | [SOLVIBRA](https://open.spotify.com/artist/6hghA6OshZBCb5plODJL8t) | [CANSADO DE ESPERAR](https://open.spotify.com/album/2zR395ICnNHfnGzhvuLxQK) | 3:19 | 2025-11-05 | 2025-12-08 |
+| [Carbon Monoxide](https://open.spotify.com/track/4zNaSpZDfn79nZG8Tvfg6j) | [Introspectre](https://open.spotify.com/artist/691QsWTnwBPs41lpzhENWz) | [Condemned](https://open.spotify.com/album/3FFRMmGzLtC6QiWolNTVnG) | 3:28 | 2026-12-13 |  |
 | [Champagne and Wine](https://open.spotify.com/track/3iYHnwXKlcbH1g57Hj7DzB) | [Urs Ruf](https://open.spotify.com/artist/0KPIxZ2aLcB0Zlu14GPk1d) | [Champagne and Wine](https://open.spotify.com/album/1ordiErJ2Se29N3PJPPOFE) | 3:48 | 2025-05-04 |  |
 | [Christmas Time](https://open.spotify.com/track/4uHtpbdUzo1OxXzLxBIHGy) | [Neckscars](https://open.spotify.com/artist/6vN6ILCFneJnsSxIIXhTHK) | [Christmas Time](https://open.spotify.com/album/1JOPC1eXbaaHMmSQBBXDWk) | 4:26 | 2025-12-17 | 2026-02-07 |
 | [Cigarettes & You](https://open.spotify.com/track/7FZVT77Cdxym3m1NIoTMsh) | [manattic](https://open.spotify.com/artist/3vyDUBEpFhq0Vlbc9FX5Oe) | [Cigarettes & You](https://open.spotify.com/album/4RU6yASw82LGwgKQkxXEHp) | 4:44 | 2025-11-24 | 2026-02-07 |
@@ -66,6 +67,7 @@
 | [Dutch for a Day](https://open.spotify.com/track/4A3j2sJk5lygsZ1cwrd4mk) | [Urs Ruf](https://open.spotify.com/artist/0KPIxZ2aLcB0Zlu14GPk1d) | [Dutch for a Day](https://open.spotify.com/album/3krX4MJQw2alLPlFSnO13Z) | 3:03 | 2025-05-04 | 2025-12-08 |
 | [dying \- Demo Version](https://open.spotify.com/track/4iV3NgChpB7r1JsJPU04uh) | [AG3HA](https://open.spotify.com/artist/3Bryh2TwlIU7t3Gku6as6p) | [dying \(Demo Version\)](https://open.spotify.com/album/4ZRIJJsfhMlzNRoMjuGygA) | 2:58 | 2026-08-10 |  |
 | [Emotional Bloodstorm](https://open.spotify.com/track/2hAppVdjgJipmobwvTqvVX) | [Nukehole](https://open.spotify.com/artist/68Qg8Ukjg5zs3PimhwUBKZ) | [Emotional Bloodstorm](https://open.spotify.com/album/6KMHZnoonR5kH2qs3siGW6) | 4:52 | 2026-08-13 |  |
+| [Estar por Estar](https://open.spotify.com/track/2NdqgEJxCzCKjLuZPVZacO) | [Sai T](https://open.spotify.com/artist/1Jx6KD6pWDwOGXne2TnnEh) | [Estar por Estar](https://open.spotify.com/album/3i0ThO1p2cbUTNc5UgA8om) | 3:07 | 2026-12-13 |  |
 | [Everlong](https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk) | [Foo Fighters](https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD) | [The Colour And The Shape](https://open.spotify.com/album/30ly6F6Xl0TKmyBCU50Khv) | 4:10 | 2026-09-13 |  |
 | [Every Where](https://open.spotify.com/track/4y2chq4TIDQr6dVnMuvB0X) | [Paul Johann](https://open.spotify.com/artist/1CXHDE7P5kYPbAQT3fQH3b) | [Entanglement](https://open.spotify.com/album/5tuD5rn8VGTm3yIKjDWeku) | 4:45 | 2025-09-09 | 2025-12-08 |
 | [Eyes Closed](https://open.spotify.com/track/6X12EdM1tB2fPOjlwTIFul) | [Half Open Tales](https://open.spotify.com/artist/4K53wLhKH9D0BOiwDDW7bO) | [Eyes Closed](https://open.spotify.com/album/0jsMmLjYnphdPmOBgiAuvV) | 3:17 | 2026-08-06 |  |
@@ -154,6 +156,7 @@
 | [Shadows](https://open.spotify.com/track/2XNu31N13CPRtrlzLRzdPq) | [Tiszavirag](https://open.spotify.com/artist/2wSUuggTn3dmDSjR5kLhsR) | [Shadows](https://open.spotify.com/album/1lY64IUTTZg7BLfAPpIevO) | 3:15 | 2025-11-02 | 2026-04-05 |
 | [Shatter The Silence](https://open.spotify.com/track/3X8OW5FgyBs1KLhCS4A2rw) | [The Quiet Violence](https://open.spotify.com/artist/4UQ6F6qyHBEBWa2LyUFmLd) | [Shatter The Silence](https://open.spotify.com/album/6m1TGafjhdLDythkXvNtjW) | 4:00 | 2026-08-06 |  |
 | [shine!](https://open.spotify.com/track/12FJOrGXlwUjyZoVHEQRnC) | [Bishesh Silwal](https://open.spotify.com/artist/0gh2ztSK87CtLjYwEDSITZ) | [shine!](https://open.spotify.com/album/0PQROcnMgrVm3ajmdIoItH) | 3:15 | 2025-12-17 | 2026-02-07 |
+| [Ship Of Fools](https://open.spotify.com/track/3fkh3rC1nK4WEIjv2V3Rlm) | [Slowtide](https://open.spotify.com/artist/4gVVPt0VVJsl1EqZAtJlQc) | [Ship Of Fools](https://open.spotify.com/album/3UesOmVc6tt6YMO6eDSFdm) | 4:18 | 2026-12-13 |  |
 | [Sign Of The Horns](https://open.spotify.com/track/65GKZJPncKvGka5X4dTsO9) | [Tommy Schenker](https://open.spotify.com/artist/6xKu6qqRUAd7RJHarRoIyC) | [Sign Of The Horns](https://open.spotify.com/album/7hGuCzOqXqKtKPt2FvKjz4) | 3:07 | 2025-11-14 | 2025-12-08 |
 | [Sign of the Times](https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN) | [Harry Styles](https://open.spotify.com/artist/6KImCVD70vtIoJWnq6nGn3) | [Harry Styles](https://open.spotify.com/album/1FZKIm3JVDCxTchXDo5jOV) | 5:40 | 2026-09-13 |  |
 | [Silent code](https://open.spotify.com/track/6aYkXZKiZtZdzKogJ5ghFn) | [Evil Level Live](https://open.spotify.com/artist/17Vx9T9t73p6DolImgRoqe) | [Puppets Know](https://open.spotify.com/album/5wmSnx6DHERdTs3YBS1gFy) | 5:03 | 2025-11-24 | 2026-02-07 |

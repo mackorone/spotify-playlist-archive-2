@@ -4,7 +4,7 @@
 
 > Hypnotic melodic and afro <a href="spotify:genre:house">house</a> to light up the night.
 
-1,226 songs - 4 day 2 hr 18 min
+1,227 songs - 4 day 2 hr 22 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@
 | [Aitne \- Monkey Safari Remix](https://open.spotify.com/track/7vzybiTEICEwnewA8KqU57) | [T.M.A](https://open.spotify.com/artist/2byiSAqYCxVFaUmm0KxiIe), [Monkey Safari](https://open.spotify.com/artist/5zovXI5By2gUhdr7EByjLa) | [Aitne](https://open.spotify.com/album/4Or0QJZ9FFfFkyDJOdsk28) | 8:25 | 2021-04-21 | 2022-07-27 |
 | [AKABAR \- Radio Edit](https://open.spotify.com/track/2dF2E1UMEiUU7k6io0bfLc) | [Mr\. ID](https://open.spotify.com/artist/4Bv3GYUzNM11yYGQslJOkp), [Boddhi Satva](https://open.spotify.com/artist/1f1bsto5CRaRaaGkZvvjOn) | [ASKI V1](https://open.spotify.com/album/77uFvnkZJIAMeQCyuasRv9) | 4:44 | 2025-11-21 | 2026-02-14 |
 | [Akasha](https://open.spotify.com/track/6DWdME78eFV3pNa7JKUHIM) | [THEMBA](https://open.spotify.com/artist/64tzIMKX4Npx37YLcNZZNC), [Double Touch](https://open.spotify.com/artist/2gs35pd58Hjh9gOlH95QtF) | [Elements Of Africa](https://open.spotify.com/album/4Nw0kWUYq7GzkL1o6VIktz) | 3:41 | 2025-09-12 | 2026-04-25 |
-| [Ake Tsabe](https://open.spotify.com/track/0VsfEtKqtkLuT1csgVTomO) | [Thakzin](https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE), [Jinger Stone](https://open.spotify.com/artist/0zuvB6HALKZ3cUfyzfq6Y2) | [Common Ground](https://open.spotify.com/album/7itzZ1nCtkAh5tQ7HBhNBs) | 4:40 | 2026-11-20 |  |
+| [Ake Tsabe](https://open.spotify.com/track/0VsfEtKqtkLuT1csgVTomO) | [Thakzin](https://open.spotify.com/artist/5IqRgFYiImSVQrScLaFyEE), [Jinger Stone](https://open.spotify.com/artist/0zuvB6HALKZ3cUfyzfq6Y2) | [Common Ground](https://open.spotify.com/album/7itzZ1nCtkAh5tQ7HBhNBs) | 4:40 | 2026-11-20 | 2026-12-14 |
 | [Alabora \- Foxall Pale Blue Remix](https://open.spotify.com/track/32hpq6FjVS2QrE5Z0q8Ffa) | [Beyhude](https://open.spotify.com/artist/65orViGnlMcbptdIGceZzo), [Foxall](https://open.spotify.com/artist/3iT6d90Vy630068736OgW8) | [Alabora](https://open.spotify.com/album/5aFbgu112bBrasrwQWVk2O) | 7:50 | 2021-05-07 | 2023-08-08 |
 | [Alchemy](https://open.spotify.com/track/4HOUhsdFkkqomvPgAmN0ip) | [Philipp Wolf](https://open.spotify.com/artist/6uKv2ihEYpsDwWOW6pv1aH) | [Alchemy](https://open.spotify.com/album/5tAPqDBxLQywIHebYNHJQ1) | 3:05 | 2024-08-23 | 2025-01-18 |
 | [Alegria](https://open.spotify.com/track/3SrFmPoczDXSzrUTeCWZYD) | [THEMBA](https://open.spotify.com/artist/64tzIMKX4Npx37YLcNZZNC), [DJ Kent](https://open.spotify.com/artist/7eNwLlauwL6tZwbFzJHWAN) | [Alegria](https://open.spotify.com/album/2GYVyRdzg3rddBm88AEUsE) | 3:44 | 2025-03-21 | 2025-04-23 |
@@ -92,6 +92,7 @@
 | [Another Planet](https://open.spotify.com/track/1aFaTUEi3pNVmPvHJ4rBTp) | [Marsh](https://open.spotify.com/artist/1eucLGnPT27tdEh6MU29wp), [Sun Ra](https://open.spotify.com/artist/0tIODqvzGUoEaK26rK4pvX) | [Another Planet EP](https://open.spotify.com/album/5rX6PK39rcuG2pjYWWA528) | 4:07 | 2021-09-17 | 2022-07-29 |
 | [Another World \- Nico de Andrea Remix](https://open.spotify.com/track/3ZOrHLxVmoJ6qlF9QK4HI0) | [MEDUZA](https://open.spotify.com/artist/0xRXCcSX89eobfrshSVdyu), [HAYLA](https://open.spotify.com/artist/4yX6mpMyBGf9UfvBB8JJrc), [Nico de Andrea](https://open.spotify.com/artist/3h1aCZ3gZ4zIWxnsxcBrPD) | [Another World \(Nico de Andrea Remix\)](https://open.spotify.com/album/23JvmG1GHqgoPKr9BjdTme) | 3:13 | 2024-12-13 | 2025-04-26 |
 | [Antares](https://open.spotify.com/track/1Wtzml7KMFbC3Iq5v1AeUK) | [Rokazer](https://open.spotify.com/artist/0kBZmuhkAKIdZE5YVkdhqV) | [Antares / Stay](https://open.spotify.com/album/2skTHY010QHQpI328uliT0) | 4:48 | 2022-04-11 | 2022-10-06 |
+| [Anything](https://open.spotify.com/track/4iXHYz7d3hJkksp7Cvffjn) | [Wakyin](https://open.spotify.com/artist/2CnJJITnV40TB5UtCRhwIZ), [SWV](https://open.spotify.com/artist/2NmK5FyrQ18HOPXq1UBzqa) | [Anything](https://open.spotify.com/album/08nPdQC8Ll6Y1P6j3x1Yj7) | 3:45 | 2026-12-11 |  |
 | [Anything \(Ya Ya\)](https://open.spotify.com/track/0UPTkIZR45UaYchMgaVMAs) | [Ginton](https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy), [Ape Drums](https://open.spotify.com/artist/4HJnsUVBubdKJ2aV0sr48u), [Palane](https://open.spotify.com/artist/393dtQjlemWfdJUUGRKbRr), [Kohsea](https://open.spotify.com/artist/14iYghNFfyq3pVyoG3Nb8C) | [Anything \(Ya Ya\)](https://open.spotify.com/album/0d8CNFTRePsFgEMMBlFOFQ) | 2:50 | 2025-05-16 | 2026-05-30 |
 | [Anywhere](https://open.spotify.com/track/3qSeBxnHuBGBOi89SFb6Tf) | [Ginton](https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy), [ChopLife SoundSystem](https://open.spotify.com/artist/6s93Sx8tUcsqIWtCJJzQMw), [Tekno](https://open.spotify.com/artist/6IhG3Yxm3UW98jhyBvrIut) | [Anywhere](https://open.spotify.com/album/12uDqYnWnF6wUirHfkjysQ) | 2:26 | 2024-09-06 | 2025-01-25 |
 | [ARCO](https://open.spotify.com/track/2jmW1L3I4VjAS5wMf1qpug) | [DAVID AUGUST](https://open.spotify.com/artist/1cS5EoXVqz7aON00AkVBBA) | [ARCO](https://open.spotify.com/album/2AKxzmw5yfZSNJvIwLidWY) | 4:55 | 2023-07-07 | 2023-08-11 |

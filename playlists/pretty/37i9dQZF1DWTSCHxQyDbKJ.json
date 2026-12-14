@@ -1,6 +1,6 @@
 {
   "description": "Necessities from LGBTQIA+ artists. Cover: Joesef",
-  "num_followers": 35019,
+  "num_followers": 35014,
   "original_name": "GLOW UK & Ireland ",
   "owner": {
     "name": "Spotify",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-10-22 23:00:39",
       "album": {
-        "name": "The Jamie Oliver Petrol Station",
-        "url": "https://open.spotify.com/album/1HbenZ8GM8vwvmkwGRLbmM"
-      },
-      "artists": [
-        {
-          "name": "CMAT",
-          "url": "https://open.spotify.com/artist/3VBNIRx1LxVdRqOiPgkLwv"
-        }
-      ],
-      "duration_ms": 323960,
-      "name": "The Jamie Oliver Petrol Station",
-      "url": "https://open.spotify.com/track/3zTqj90l1JdCzBBhxk5Z7U"
-    },
-    {
-      "added_at": "2026-10-22 23:00:39",
-      "album": {
         "name": "Dudu",
         "url": "https://open.spotify.com/album/69qGL5rzRs1VSxLSHOuVTB"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 186129,
       "name": "Dudu",
       "url": "https://open.spotify.com/track/1jQlSkOq1gA8GWnLF3RV0H"
+    },
+    {
+      "added_at": "2026-10-22 23:00:39",
+      "album": {
+        "name": "The Jamie Oliver Petrol Station",
+        "url": "https://open.spotify.com/album/1HbenZ8GM8vwvmkwGRLbmM"
+      },
+      "artists": [
+        {
+          "name": "CMAT",
+          "url": "https://open.spotify.com/artist/3VBNIRx1LxVdRqOiPgkLwv"
+        }
+      ],
+      "duration_ms": 323960,
+      "name": "The Jamie Oliver Petrol Station",
+      "url": "https://open.spotify.com/track/3zTqj90l1JdCzBBhxk5Z7U"
     },
     {
       "added_at": "2026-10-22 23:00:39",
@@ -927,22 +927,6 @@
     {
       "added_at": "2026-10-22 23:00:39",
       "album": {
-        "name": "Swordfight",
-        "url": "https://open.spotify.com/album/3r6icpdtC4DOEQxfnLrC9x"
-      },
-      "artists": [
-        {
-          "name": "Samsara",
-          "url": "https://open.spotify.com/artist/0t0qF5jEfxbqD6rkeaoXdC"
-        }
-      ],
-      "duration_ms": 167386,
-      "name": "Swordfight",
-      "url": "https://open.spotify.com/track/2V3nOMj8N5o6FgKYIBuEUy"
-    },
-    {
-      "added_at": "2026-10-22 23:00:39",
-      "album": {
         "name": "Better ft. Cuco",
         "url": "https://open.spotify.com/album/5MzxuiP1oQEO7jvUuE0Arx"
       },
@@ -959,6 +943,22 @@
       "duration_ms": 177250,
       "name": "Better ft. Cuco",
       "url": "https://open.spotify.com/track/1zWAkeQBhzpJWJoQqG8NuX"
+    },
+    {
+      "added_at": "2026-10-22 23:00:39",
+      "album": {
+        "name": "Swordfight",
+        "url": "https://open.spotify.com/album/3r6icpdtC4DOEQxfnLrC9x"
+      },
+      "artists": [
+        {
+          "name": "Samsara",
+          "url": "https://open.spotify.com/artist/0t0qF5jEfxbqD6rkeaoXdC"
+        }
+      ],
+      "duration_ms": 167386,
+      "name": "Swordfight",
+      "url": "https://open.spotify.com/track/2V3nOMj8N5o6FgKYIBuEUy"
     },
     {
       "added_at": "2026-10-22 23:00:39",
@@ -1183,22 +1183,6 @@
     {
       "added_at": "2026-10-22 23:00:39",
       "album": {
-        "name": "Crying The Neck",
-        "url": "https://open.spotify.com/album/3VOr1lxA6TQoijVvgIC1LL"
-      },
-      "artists": [
-        {
-          "name": "Patrick Wolf",
-          "url": "https://open.spotify.com/artist/6s92YZUPkTK1HL1WIGrPKE"
-        }
-      ],
-      "duration_ms": 317278,
-      "name": "Jupiter",
-      "url": "https://open.spotify.com/track/3fDyWXe1JbCU6AgL7Z6soQ"
-    },
-    {
-      "added_at": "2026-10-22 23:00:39",
-      "album": {
         "name": "ACT ALIVE",
         "url": "https://open.spotify.com/album/13ayQoD69KCSMRFSqo9u0a"
       },
@@ -1211,6 +1195,22 @@
       "duration_ms": 252652,
       "name": "ACT ALIVE",
       "url": "https://open.spotify.com/track/2z08ys8zu7XBd6WxM5QcC4"
+    },
+    {
+      "added_at": "2026-10-22 23:00:39",
+      "album": {
+        "name": "Crying The Neck",
+        "url": "https://open.spotify.com/album/3VOr1lxA6TQoijVvgIC1LL"
+      },
+      "artists": [
+        {
+          "name": "Patrick Wolf",
+          "url": "https://open.spotify.com/artist/6s92YZUPkTK1HL1WIGrPKE"
+        }
+      ],
+      "duration_ms": 317278,
+      "name": "Jupiter",
+      "url": "https://open.spotify.com/track/3fDyWXe1JbCU6AgL7Z6soQ"
     },
     {
       "added_at": "2026-10-22 23:00:39",
@@ -1247,22 +1247,6 @@
     {
       "added_at": "2026-10-22 23:00:39",
       "album": {
-        "name": "PROCESS",
-        "url": "https://open.spotify.com/album/49gnJfMCTEctGmp4B6AeU5"
-      },
-      "artists": [
-        {
-          "name": "Cody Frost",
-          "url": "https://open.spotify.com/artist/3FobDbMc9jNxkZ8GCc685W"
-        }
-      ],
-      "duration_ms": 158167,
-      "name": "PROCESS",
-      "url": "https://open.spotify.com/track/3x6lOFML8ac5n3YXx8SFD0"
-    },
-    {
-      "added_at": "2026-10-22 23:00:39",
-      "album": {
         "name": "This World Fucking Sucks",
         "url": "https://open.spotify.com/album/2PqUPBcCT4mR9CTZXEmg1B"
       },
@@ -1275,6 +1259,22 @@
       "duration_ms": 65519,
       "name": "Sex Metal",
       "url": "https://open.spotify.com/track/5OVGnTQ1sQDnb00RmQWkBw"
+    },
+    {
+      "added_at": "2026-10-22 23:00:39",
+      "album": {
+        "name": "PROCESS",
+        "url": "https://open.spotify.com/album/49gnJfMCTEctGmp4B6AeU5"
+      },
+      "artists": [
+        {
+          "name": "Cody Frost",
+          "url": "https://open.spotify.com/artist/3FobDbMc9jNxkZ8GCc685W"
+        }
+      ],
+      "duration_ms": 158167,
+      "name": "PROCESS",
+      "url": "https://open.spotify.com/track/3x6lOFML8ac5n3YXx8SFD0"
     },
     {
       "added_at": "2026-10-22 23:00:39",
@@ -1359,22 +1359,6 @@
     {
       "added_at": "2026-10-22 23:00:39",
       "album": {
-        "name": "you can have it, i don\u2019t want it no more",
-        "url": "https://open.spotify.com/album/6Yxblo6AxNfg35koGtUaAX"
-      },
-      "artists": [
-        {
-          "name": "su i think",
-          "url": "https://open.spotify.com/artist/0naoKcKsqj169ZzvaW4OR1"
-        }
-      ],
-      "duration_ms": 127529,
-      "name": "fuck you",
-      "url": "https://open.spotify.com/track/3cRzAs7xGgfoiJAjdGeIw9"
-    },
-    {
-      "added_at": "2026-10-22 23:00:39",
-      "album": {
         "name": "2 Year Itch",
         "url": "https://open.spotify.com/album/1ZhtlKn7oUMdKBkQ5njhKl"
       },
@@ -1387,6 +1371,22 @@
       "duration_ms": 165068,
       "name": "2 Year Itch",
       "url": "https://open.spotify.com/track/5tIOc6GbyGRnSNCfpTNUPg"
+    },
+    {
+      "added_at": "2026-10-22 23:00:39",
+      "album": {
+        "name": "you can have it, i don\u2019t want it no more",
+        "url": "https://open.spotify.com/album/6Yxblo6AxNfg35koGtUaAX"
+      },
+      "artists": [
+        {
+          "name": "su i think",
+          "url": "https://open.spotify.com/artist/0naoKcKsqj169ZzvaW4OR1"
+        }
+      ],
+      "duration_ms": 127529,
+      "name": "fuck you",
+      "url": "https://open.spotify.com/track/3cRzAs7xGgfoiJAjdGeIw9"
     },
     {
       "added_at": "2026-10-22 23:00:39",

@@ -6333,6 +6333,24 @@
     },
     {
       "album": {
+        "name": "G\u00fcl\u00fc\u015f\u00fcnle Ge\u00e7er",
+        "url": "https://open.spotify.com/album/3MEDGxXE1e77xBl5nMSXWV"
+      },
+      "artists": [
+        {
+          "name": "An\u0131l Durmu\u015f",
+          "url": "https://open.spotify.com/artist/10aqquITh9xMvNFTMZicY9"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163636,
+      "name": "G\u00fcl\u00fc\u015f\u00fcnle Ge\u00e7er",
+      "url": "https://open.spotify.com/track/3wEI1fhq37bF78EQ1bsYuf"
+    },
+    {
+      "album": {
         "name": "G\u00fcnler",
         "url": "https://open.spotify.com/album/5peLhHRRTQpuw6ZIuYobsy"
       },
@@ -14732,7 +14750,7 @@
       ],
       "date_added": "2026-05-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 195570,
       "name": "Yok \u00d6yle Bir D\u00fcnya",
       "url": "https://open.spotify.com/track/6crqBm4GlneFo96LjG39A0"

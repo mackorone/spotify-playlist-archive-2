@@ -1420,6 +1420,28 @@
     {
       "album": {
         "name": "An Th\u1ea7n",
+        "url": "https://open.spotify.com/album/7kVp676m0DNgnqarKUvMOc"
+      },
+      "artists": [
+        {
+          "name": "Low G",
+          "url": "https://open.spotify.com/artist/6TITnFVRcl0AcZ4syE7Toe"
+        },
+        {
+          "name": "Th\u1eafng",
+          "url": "https://open.spotify.com/artist/1oD9fKbb7qQ2nhn9JJC24F"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174286,
+      "name": "An Th\u1ea7n",
+      "url": "https://open.spotify.com/track/5C3fx9rdM4Bxf1MSOQC4Ym"
+    },
+    {
+      "album": {
+        "name": "An Th\u1ea7n",
         "url": "https://open.spotify.com/album/1GZA9k0UojVkU7KFoVVRlC"
       },
       "artists": [
@@ -6486,7 +6508,7 @@
       ],
       "date_added": "2022-07-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-18",
+      "date_removed": null,
       "duration_ms": 218512,
       "name": "C\u00f3 Em",
       "url": "https://open.spotify.com/track/6Hs2xIgB8nzyGFDvVA8lFa"
@@ -8734,7 +8756,7 @@
       ],
       "date_added": "2026-05-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 296983,
       "name": "Em (feat. SOOBIN)",
       "url": "https://open.spotify.com/track/0a32EBPjqAe47cYDPE5Ia5"
@@ -12866,7 +12888,7 @@
       ],
       "date_added": "2023-08-02",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-27",
+      "date_removed": null,
       "duration_ms": 271704,
       "name": "id 072019",
       "url": "https://open.spotify.com/track/1o6cYDMHvKOfizi4d9Lqxr"
@@ -25304,7 +25326,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 154893,
       "name": "SUPERCAR",
       "url": "https://open.spotify.com/track/09tAAWWRoH4Q4fJZdwAFNr"
@@ -29004,7 +29026,7 @@
       ],
       "date_added": "2023-12-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 174545,
       "name": "T\u1eebng Quen",
       "url": "https://open.spotify.com/track/4qYfRfSxsmhJ1WMaywtLyI"

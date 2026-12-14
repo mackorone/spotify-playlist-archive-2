@@ -4,7 +4,7 @@
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-1,248 songs - 2 day 16 hr 16 min
+1,249 songs - 2 day 16 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1115,6 +1115,7 @@
 | [Top Of Me](https://open.spotify.com/track/4CFJsfpsvTtxsCAC0IsK50) | [Molella](https://open.spotify.com/artist/6PozOimyS8a9OxMddMSBCf), [Luca Testa](https://open.spotify.com/artist/0Dzj2bn9ivDSjvJVSKL4q7), [Alex Nocera](https://open.spotify.com/artist/4sToaqlFVY3gHD1Yvcx8K6) | [Top Of Me](https://open.spotify.com/album/0XK8sHZMN99DSuQQjmBrsL) | 2:37 | 2025-12-05 | 2026-10-17 |
 | [Tormenta](https://open.spotify.com/track/3AP0aiiXpP7gNVCUfevH3x) | [Marasi](https://open.spotify.com/artist/0Dcekxlb2bwUGn3neC6J4J) | [Tormenta](https://open.spotify.com/album/1dSn5KBjSQjs4pL4Qixw3Y) | 3:09 | 2023-08-03 | 2023-12-14 |
 | [Touch](https://open.spotify.com/track/0PWRXopkNtF4YgYGXWNrAp) | [The MVI](https://open.spotify.com/artist/3lNndpXHpx4oVT4rEt5MB4) | [Touch](https://open.spotify.com/album/09f29IToqtw9MVkq5jmWYk) | 3:09 | 2023-10-13 | 2025-01-09 |
+| [Toxic](https://open.spotify.com/track/4bzxaydiAyZpk6d5JWJOOJ) | [SHAY SOVA](https://open.spotify.com/artist/5CsF56OwZ5XDYzG5LDU1Uj) | [Toxic](https://open.spotify.com/album/6CmPAEwUKF8s0NeFihjwj1) | 2:45 | 2026-12-14 |  |
 | [Trankilo](https://open.spotify.com/track/27wNgv13AiJTkiMJVMY9Hs) | [Chico Rose](https://open.spotify.com/artist/5OdVywqKqyCWwfE2fZb7IX), [Dot N Life](https://open.spotify.com/artist/38aKknRSzI7luo0LJWDwDS) | [Trankilo](https://open.spotify.com/album/47NHp2yScKctstDmFbZyTt) | 3:07 | 2023-05-11 | 2023-12-14 |
 | [Trujillana](https://open.spotify.com/track/47zvDIWnlhZWcWhZEDauTA) | [Maxx Lyon](https://open.spotify.com/artist/43CU8m11gF8fr4QLTxQdfW), [Andrew Hansel](https://open.spotify.com/artist/71IPHegMvPMkqmJfNs7A4V) | [Trujillana](https://open.spotify.com/album/1wR0T66gmIx2bUtPqGRX66) | 2:00 | 2023-02-24 | 2023-08-02 |
 | [Trumpz](https://open.spotify.com/track/0fpA44Ez6El7yJHLgln0SU) | [Wave Wave](https://open.spotify.com/artist/2jeqYJH4s0yEiqBpfer8s9), [Damien N\-Drix](https://open.spotify.com/artist/5728TFNG2bx7GzacEAz3yU) | [Trumpz](https://open.spotify.com/album/4YN8jzTKellfwWAcjdTDXC) | 2:07 | 2023-02-12 | 2023-12-23 |

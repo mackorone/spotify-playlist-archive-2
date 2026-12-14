@@ -12195,6 +12195,24 @@
     },
     {
       "album": {
+        "name": "malaise",
+        "url": "https://open.spotify.com/album/5RydPqCSOnI8euxvah0ugt"
+      },
+      "artists": [
+        {
+          "name": "hir\u00e6th",
+          "url": "https://open.spotify.com/artist/3eeveX1dMtylueBGenVFDf"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 109565,
+      "name": "malaise",
+      "url": "https://open.spotify.com/track/1lj1mja1gMy1yPakYhXK09"
+    },
+    {
+      "album": {
         "name": "mass effect",
         "url": "https://open.spotify.com/album/2weB5OoYa4AO3ehixx8prv"
       },
@@ -20317,6 +20335,24 @@
     },
     {
       "album": {
+        "name": "we first met in june",
+        "url": "https://open.spotify.com/album/20cTaBbgn0nJVqSVysoKet"
+      },
+      "artists": [
+        {
+          "name": "thell",
+          "url": "https://open.spotify.com/artist/18uDXgDVkVM8z9nHhRaeWQ"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 78298,
+      "name": "we first met in june",
+      "url": "https://open.spotify.com/track/3seZOfAEXYVEohiFNxhbev"
+    },
+    {
+      "album": {
         "name": "we used to be happy",
         "url": "https://open.spotify.com/album/4wZIJ6AdJm9gg68qkQYz3n"
       },
@@ -20690,6 +20726,46 @@
       "duration_ms": 128842,
       "name": "where time ends",
       "url": "https://open.spotify.com/track/3gL93RbfWWC5ZGrO6OD7ij"
+    },
+    {
+      "album": {
+        "name": "where we began",
+        "url": "https://open.spotify.com/album/3DrjFrKhvwM3oDrV3YreRs"
+      },
+      "artists": [
+        {
+          "name": "still surface",
+          "url": "https://open.spotify.com/artist/2uRI6ZNZLsmNnc7qRoyOcs"
+        },
+        {
+          "name": "\u00e9nouement",
+          "url": "https://open.spotify.com/artist/4Si65uDCzmOuXSLocLHiaU"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 73170,
+      "name": "where we began",
+      "url": "https://open.spotify.com/track/4sRauNoBL3o50tYfb3fUK3"
+    },
+    {
+      "album": {
+        "name": "where we used to be",
+        "url": "https://open.spotify.com/album/59OyK7T2AVP5jWdmsrXYvE"
+      },
+      "artists": [
+        {
+          "name": "mzzz",
+          "url": "https://open.spotify.com/artist/6MP8apwI0LmBEG5tmh8hyI"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 89977,
+      "name": "where we used to be",
+      "url": "https://open.spotify.com/track/5urQoosJdHHVY7H9cH1eE9"
     },
     {
       "album": {

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Maluma, Grupo Niche.
 
-[Spotify](https://open.spotify.com/user/spotify) - 823,205 likes - 49 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 823,102 likes - 49 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 18 | [Buena Suerte](https://open.spotify.com/track/5mFhtA76jRmMgruoKlkQkv) | [ALMAS](https://open.spotify.com/artist/4CB2DwqLVhw2YENG9hyjGC) | [Buena Suerte](https://open.spotify.com/album/6dwuC30rOqzj7dIIZpMENi) | 2:43 |
 | 19 | [backstage](https://open.spotify.com/track/4iZjJANuA2XK9EKSDPiIYZ) | [Saramalacara](https://open.spotify.com/artist/3QchzUOTSCKWmaRGEEiuir) | [backstage / nosotros dos](https://open.spotify.com/album/5sDdarIaCaRIPu5QZflcID) | 2:10 |
 | 20 | [Tu Mentira](https://open.spotify.com/track/3eVD8mc3e379aIpjOrgsEp) | [Dalila](https://open.spotify.com/artist/3ruk44IzmsPppwo7VOknwZ) | [Tu Mentira](https://open.spotify.com/album/4WvviMH8siqocjD2iH1Gjb) | 3:57 |
-| 21 | [A SOLAS](https://open.spotify.com/track/703KFzWB2WKUIazSNFZVHC) | [Fumaratto](https://open.spotify.com/artist/3iuDJzaIhy7gDPgmUW2ujw), [Abii](https://open.spotify.com/artist/7AoFpR1XIRqg6BJTuNhavO), [Santiago Berrio](https://open.spotify.com/artist/3poRvxocbLlXT9rER89tAs), [ANIMAL SAX](https://open.spotify.com/artist/4dxG4LHGwgFKhSHUZDEaty) | [Enfasis](https://open.spotify.com/album/3MttdI8q2VE4IFn621N1X8) | 3:18 |
+| 21 | [A SOLAS](https://open.spotify.com/track/703KFzWB2WKUIazSNFZVHC) | [Fumaratto](https://open.spotify.com/artist/3iuDJzaIhy7gDPgmUW2ujw), [Santiago Berrio](https://open.spotify.com/artist/3poRvxocbLlXT9rER89tAs), [ANIMAL SAX](https://open.spotify.com/artist/4dxG4LHGwgFKhSHUZDEaty), [Abii Music](https://open.spotify.com/artist/5NT0Kqz5E72UMttiu5qdAm) | [Enfasis](https://open.spotify.com/album/3MttdI8q2VE4IFn621N1X8) | 3:18 |
 | 22 | [Mi señora](https://open.spotify.com/track/6RvOK429wdhal9gnyZuOkV) | [NOREH](https://open.spotify.com/artist/1JHgX0v8Dx86wpfQkZuJFg) | [Mi señora](https://open.spotify.com/album/2baghBvcWU9vUrjsBDyACf) | 2:49 |
 | 23 | [casi \. \-](https://open.spotify.com/track/2h8NCBJVOJLtR8I1Z4SJHU) | [Alex Ponce](https://open.spotify.com/artist/2rtnKY7iQJHIEBnOd66DCO) | [casi \. \-](https://open.spotify.com/album/6FtC8WhAumbCA5U4zEmL7N) | 2:50 |
 | 24 | [La Pipa de La Paz](https://open.spotify.com/track/4n2pV5pw6EsmJ1wU28t3j5) | [Aterciopelados](https://open.spotify.com/artist/3MqjsWDLhq8SyY6N3PE8yW), [La Muchacha](https://open.spotify.com/artist/74IAICxWfYBsjabuEbKQXV) | [La Pipa de La Paz](https://open.spotify.com/album/1iEIOzC2B42gBM95rZxkI4) | 4:57 |

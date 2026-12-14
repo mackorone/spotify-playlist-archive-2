@@ -4,7 +4,7 @@
 
 > <a href="spotify:genre:0JQ5DAqbMKFwT0m6BbKvGP">Disco</a>, house, funk and soul for the good times.
 
-494 songs - 1 day 7 hr 42 min
+495 songs - 1 day 7 hr 44 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -384,6 +384,7 @@
 | [Situation](https://open.spotify.com/track/2RBKhwns5udznQu3O8fK4s) | [Infinity Ink](https://open.spotify.com/artist/4aulLg9UvpHY9dIRqr30Qh), [Cedric Gasaida](https://open.spotify.com/artist/0rc2hhdzeHeHmvyUVPnJ3C) | [Situation](https://open.spotify.com/album/5ITWMM5JR1SrpGbzO61hj7) | 3:20 | 2021-07-24 | 2023-05-24 |
 | [Skipping Like A Stone \(feat\. Beck\) \- Gerd Janson Remix](https://open.spotify.com/track/3qDaCdP9xU4wMoLYJCipyo) | [The Chemical Brothers](https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo), [Beck](https://open.spotify.com/artist/3vbKDsSS70ZX9D2OcvbZmS), [Gerd Janson](https://open.spotify.com/artist/4jLpm91Tyk2TRgv43bMfZO) | [Skipping Like A Stone \(feat\. Beck\) \[Gerd Janson Remix\]](https://open.spotify.com/album/1sTGjuVWoBksS49T9pOp4b) | 3:05 | 2023-09-22 | 2024-02-13 |
 | [Sleepwalking](https://open.spotify.com/track/050TMrxpzlXGYRDAjnrSp6) | [Chiiild](https://open.spotify.com/artist/2YqJwmohaNjg9lg51flSax) | [Hope For Sale](https://open.spotify.com/album/2opiJIrYClkW7qD2vM6vSi) | 2:45 | 2023-05-19 | 2024-04-19 |
+| [Slide](https://open.spotify.com/track/3acCSSBFHjNvt1Jj6syH6M) | [Paco Versailles](https://open.spotify.com/artist/5VptPtXbT0T4imW6GcobiW) | [Slide](https://open.spotify.com/album/6viqGLXPZjhvcOdDLjVXle) | 2:41 | 2026-11-20 |  |
 | [Smalltown Boy](https://open.spotify.com/track/7anQg8bMRr2qKGVYuQOljY) | [DE SOFFER](https://open.spotify.com/artist/1AMCtgWEnaZcHmIhD5wGjz) | [Smalltown Boy](https://open.spotify.com/album/2HKO8cyIo1J4jUKMbmZLBi) | 3:46 | 2026-01-09 |  |
 | [Snapshot \- Kapote & Arpy Brown Remix](https://open.spotify.com/track/6C27V1E1iTgUl29Yjenq6Y) | [Elder Island](https://open.spotify.com/artist/3EnbnmqrrvApHJs6FMvYik), [Arpy Brown](https://open.spotify.com/artist/74FtMGqsZm74eumHo8Fi3V), [Kapote](https://open.spotify.com/artist/3sySIHNL0hqR7eOlm3LNTH) | [Snapshot \(Kapote & Arpy Brown Remix\)](https://open.spotify.com/album/6R9EAxr6pXNVSLmnVUA2j5) | 3:11 | 2026-10-16 |  |
 | [So Close Now](https://open.spotify.com/track/1P5WxDUWkG5xwgbnTn4i21) | [LEGATO](https://open.spotify.com/artist/5jpu8iB4nbX9H3bkV8LYz2) | [So Close Now](https://open.spotify.com/album/6FTDsy98nHodCOgQ8e2b3F) | 3:37 | 2021-07-24 | 2023-05-20 |
@@ -440,7 +441,7 @@
 | [Tighten It Up \- Barney Bones \- DRAMA Edit](https://open.spotify.com/track/5suNUnahl3rSictF1dBPei) | [DRAMA](https://open.spotify.com/artist/7LvvNoUPwTZpgXDWBRrfHg), [Barney Bones](https://open.spotify.com/artist/7rzyYETlkvNEdxdtSUXXTV) | [Tighten It Up \(Barney Bones \- DRAMA Edit\)](https://open.spotify.com/album/5H9wy1T7MHeY3JWnPN8Ply) | 2:52 | 2023-05-19 |  |
 | [Till It's Over](https://open.spotify.com/track/6wsdPZf1ggsQufJjRuvQ8U) | [3DDY](https://open.spotify.com/artist/7D53TPVCnMEjMMKP9EKv8q) | [Till It's Over](https://open.spotify.com/album/1Mv3WX31GSgaYiZO1y5hps) | 3:33 | 2026-08-28 |  |
 | [Time and Space](https://open.spotify.com/track/61KQfPQtQoZl4mIOy2w6a1) | [Conclave](https://open.spotify.com/artist/4BYrR8Rv1OuqrzYox5XxZh), [Toribio](https://open.spotify.com/artist/1pvkxX6Q1JG8rnyBZ3t2MQ) | [Time and Space](https://open.spotify.com/album/0ayfQPZWCcXXrFkpKfFnN2) | 3:36 | 2026-11-20 |  |
-| [Time To Move](https://open.spotify.com/track/7Jx9lbS4f4uUfHtDJLjRQz) | [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5) | [Time To Move](https://open.spotify.com/album/5egmcXngQYxEeLSgqvYYbu) | 3:11 | 2025-06-06 |  |
+| [Time To Move](https://open.spotify.com/track/7Jx9lbS4f4uUfHtDJLjRQz) | [Tony Romera](https://open.spotify.com/artist/7GQsOji7pfixzkLt63awo5) | [Time To Move](https://open.spotify.com/album/5egmcXngQYxEeLSgqvYYbu) | 3:11 | 2025-06-06 | 2026-12-14 |
 | [To Survive](https://open.spotify.com/track/6cxlGc6CDSMsYBM2GlX05U) | [Bondax](https://open.spotify.com/artist/4qobOrZpdUri80gScwsHfs) | [To Survive](https://open.spotify.com/album/1hzD3roirpvq1c2dW5so89) | 3:58 | 2024-09-06 |  |
 | [To the Stars and Back](https://open.spotify.com/track/0CVOi16eMozeASjkhiRIqE) | [Jordan Astra](https://open.spotify.com/artist/0nTUhCTsVt89nR1U5Ysub7), [Sergiio](https://open.spotify.com/artist/1TyV1ii0zQpDUf242p8JI0) | [To the Stars and Back](https://open.spotify.com/album/5aYIRYfTHseCyXvhGGQHF9) | 3:17 | 2023-05-19 | 2024-10-19 |
 | [Tokyo](https://open.spotify.com/track/04kqFUNkLsqiGBdzeXDqGJ) | [1000 Beasts](https://open.spotify.com/artist/3gFKwhL6BbxCd4Meqm2AH9) | [On a Different Page](https://open.spotify.com/album/2xswfjdRu4tJ3bQTlpWVmo) | 3:55 | 2022-06-20 | 2023-05-20 |

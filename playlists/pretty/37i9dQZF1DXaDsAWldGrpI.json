@@ -1,6 +1,6 @@
 {
   "description": "Your favorite artists, recorded live - just like you were there! Cover: Treaty Oak Revival",
-  "num_followers": 143314,
+  "num_followers": 143309,
   "original_name": "Country Live",
   "owner": {
     "name": "Spotify",
@@ -643,6 +643,26 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
+      },
+      "artists": [
+        {
+          "name": "Alan Jackson",
+          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
+        },
+        {
+          "name": "George Strait",
+          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
+        }
+      ],
+      "duration_ms": 316761,
+      "name": "Designated Drinker (with George Strait) - Live",
+      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "An Evening With John Denver",
         "url": "https://open.spotify.com/album/0KQsJk1cmfLUwNmuVZoqT4"
       },
@@ -675,22 +695,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "I'm Still Fine (Live At The Ryman)",
-        "url": "https://open.spotify.com/album/1wjcntBiHDjUXWeuh1dWjn"
-      },
-      "artists": [
-        {
-          "name": "The Red Clay Strays",
-          "url": "https://open.spotify.com/artist/6IKlXZEFOvk9itrP1s0knJ"
-        }
-      ],
-      "duration_ms": 295050,
-      "name": "I'm Still Fine - Live At The Ryman",
-      "url": "https://open.spotify.com/track/2r0xJVRBoEc6VuuLkVS9jC"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "My Church (Live from the Bluebird Caf\u00e9)",
         "url": "https://open.spotify.com/album/24AOlassgS5YceHoqgwfAT"
       },
@@ -707,6 +711,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "I'm Still Fine (Live At The Ryman)",
+        "url": "https://open.spotify.com/album/1wjcntBiHDjUXWeuh1dWjn"
+      },
+      "artists": [
+        {
+          "name": "The Red Clay Strays",
+          "url": "https://open.spotify.com/artist/6IKlXZEFOvk9itrP1s0knJ"
+        }
+      ],
+      "duration_ms": 295050,
+      "name": "I'm Still Fine - Live At The Ryman",
+      "url": "https://open.spotify.com/track/2r0xJVRBoEc6VuuLkVS9jC"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Live",
         "url": "https://open.spotify.com/album/1oqiAakWVX3wj3URQ1CaoO"
       },
@@ -719,26 +739,6 @@
       "duration_ms": 261839,
       "name": "When You Say Nothing At All - Live From The Louisville Palace, Kentucky / 2002",
       "url": "https://open.spotify.com/track/3QRwconsUHckZPZeZJqEf0"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
-        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
-      },
-      "artists": [
-        {
-          "name": "Alan Jackson",
-          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
-        },
-        {
-          "name": "George Strait",
-          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
-        }
-      ],
-      "duration_ms": 316761,
-      "name": "Designated Drinker (with George Strait) - Live",
-      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -807,22 +807,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Bullets in the Gun",
-        "url": "https://open.spotify.com/album/7JGUB3wQUb5M9pdCw2HVCH"
-      },
-      "artists": [
-        {
-          "name": "Toby Keith",
-          "url": "https://open.spotify.com/artist/2bA6fzP0lMAQ4kz6CF61w8"
-        }
-      ],
-      "duration_ms": 273826,
-      "name": "Sundown - Live at the Fillmore New York at Irving Plaza, 2010",
-      "url": "https://open.spotify.com/track/2RBfevYbpxycnnzBXZUwEi"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "FISHIN' IN THE DARK (Live from the Road)",
         "url": "https://open.spotify.com/album/5zBeDeoGCCBq8OYdtYQcKl"
       },
@@ -835,6 +819,22 @@
       "duration_ms": 202865,
       "name": "FISHIN' IN THE DARK - Live from the Road",
       "url": "https://open.spotify.com/track/2K7vNpvZO2QkGZVoG263im"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Bullets in the Gun",
+        "url": "https://open.spotify.com/album/7JGUB3wQUb5M9pdCw2HVCH"
+      },
+      "artists": [
+        {
+          "name": "Toby Keith",
+          "url": "https://open.spotify.com/artist/2bA6fzP0lMAQ4kz6CF61w8"
+        }
+      ],
+      "duration_ms": 273826,
+      "name": "Sundown - Live at the Fillmore New York at Irving Plaza, 2010",
+      "url": "https://open.spotify.com/track/2RBfevYbpxycnnzBXZUwEi"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1003,22 +1003,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "In Your Love (Live From Radio City Music Hall)",
-        "url": "https://open.spotify.com/album/1I20hO7qTPRcHrjDaDaeI9"
-      },
-      "artists": [
-        {
-          "name": "Tyler Childers",
-          "url": "https://open.spotify.com/artist/13ZEDW6vyBF12HYcZRr4EV"
-        }
-      ],
-      "duration_ms": 242573,
-      "name": "In Your Love - Live From Radio City Music Hall",
-      "url": "https://open.spotify.com/track/1vlF4jSU2nAWMjsGkzgFio"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "REBEL (Live From Lexington)",
         "url": "https://open.spotify.com/album/4YNYONGCfyUsXb3SjMWay1"
       },
@@ -1031,6 +1015,22 @@
       "duration_ms": 222942,
       "name": "The Cross - Live",
       "url": "https://open.spotify.com/track/7DtC8PEwveWtuVImBCl42S"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "In Your Love (Live From Radio City Music Hall)",
+        "url": "https://open.spotify.com/album/1I20hO7qTPRcHrjDaDaeI9"
+      },
+      "artists": [
+        {
+          "name": "Tyler Childers",
+          "url": "https://open.spotify.com/artist/13ZEDW6vyBF12HYcZRr4EV"
+        }
+      ],
+      "duration_ms": 242573,
+      "name": "In Your Love - Live From Radio City Music Hall",
+      "url": "https://open.spotify.com/track/1vlF4jSU2nAWMjsGkzgFio"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1055,18 +1055,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Live EP 001",
-        "url": "https://open.spotify.com/album/46Wz0JFGscUG5rbo5CEmZe"
+        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
+        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
       },
       "artists": [
         {
-          "name": "Sam Barber",
-          "url": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a"
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
         }
       ],
-      "duration_ms": 231634,
-      "name": "Straight and Narrow - Live",
-      "url": "https://open.spotify.com/track/0q2ZwaD697dTrD2Fq5jcvU"
+      "duration_ms": 293076,
+      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
+      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1103,6 +1103,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "Live EP 001",
+        "url": "https://open.spotify.com/album/46Wz0JFGscUG5rbo5CEmZe"
+      },
+      "artists": [
+        {
+          "name": "Sam Barber",
+          "url": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a"
+        }
+      ],
+      "duration_ms": 231634,
+      "name": "Straight and Narrow - Live",
+      "url": "https://open.spotify.com/track/0q2ZwaD697dTrD2Fq5jcvU"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Live From London",
         "url": "https://open.spotify.com/album/5YHZoRo1sGcOfWVYMUP9Ch"
       },
@@ -1115,22 +1131,6 @@
       "duration_ms": 214407,
       "name": "Over Now - Live From London",
       "url": "https://open.spotify.com/track/0sUzqTXuvRZQGkWb3uhbj1"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
-        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 293076,
-      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
-      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1151,22 +1151,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Country Music - A Film by Ken Burns (The Soundtrack) [Deluxe]",
-        "url": "https://open.spotify.com/album/3ZAFnRYQRAiBplISQFj7nC"
-      },
-      "artists": [
-        {
-          "name": "Johnny Cash",
-          "url": "https://open.spotify.com/artist/6kACVPfCOnqzgfEF5ryl0x"
-        }
-      ],
-      "duration_ms": 163040,
-      "name": "Folsom Prison Blues - Live at Folsom State Prison, Folsom, CA - January 1968",
-      "url": "https://open.spotify.com/track/55vr0rSNotM3KY1OB7H4zf"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Next Thing You Know (Live From The O2 London)",
         "url": "https://open.spotify.com/album/7eSlozbGidbOROgKxcNkOU"
       },
@@ -1179,22 +1163,6 @@
       "duration_ms": 181034,
       "name": "Next Thing You Know - Live From The O2 London",
       "url": "https://open.spotify.com/track/3iqGOpRkz4V4juMd7ccyIl"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Live EP 001",
-        "url": "https://open.spotify.com/album/46Wz0JFGscUG5rbo5CEmZe"
-      },
-      "artists": [
-        {
-          "name": "Sam Barber",
-          "url": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a"
-        }
-      ],
-      "duration_ms": 184733,
-      "name": "Dancing in the Sky - Live",
-      "url": "https://open.spotify.com/track/2J9gJOybt7LblzP7DOYtpL"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1215,22 +1183,34 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Live in No Shoes Nation",
-        "url": "https://open.spotify.com/album/2njb3cHa1yhUMdu8PT2VhY"
+        "name": "Country Music - A Film by Ken Burns (The Soundtrack) [Deluxe]",
+        "url": "https://open.spotify.com/album/3ZAFnRYQRAiBplISQFj7nC"
       },
       "artists": [
         {
-          "name": "Kenny Chesney",
-          "url": "https://open.spotify.com/artist/3grHWM9bx2E9vwJCdlRv9O"
-        },
-        {
-          "name": "Grace Potter",
-          "url": "https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht"
+          "name": "Johnny Cash",
+          "url": "https://open.spotify.com/artist/6kACVPfCOnqzgfEF5ryl0x"
         }
       ],
-      "duration_ms": 285733,
-      "name": "You and Tequila (with Grace Potter) - Live",
-      "url": "https://open.spotify.com/track/42J7EbIglcJtzqeMSHD16P"
+      "duration_ms": 163040,
+      "name": "Folsom Prison Blues - Live at Folsom State Prison, Folsom, CA - January 1968",
+      "url": "https://open.spotify.com/track/55vr0rSNotM3KY1OB7H4zf"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Live EP 001",
+        "url": "https://open.spotify.com/album/46Wz0JFGscUG5rbo5CEmZe"
+      },
+      "artists": [
+        {
+          "name": "Sam Barber",
+          "url": "https://open.spotify.com/artist/08GfvCW09pv2QP4y9sle2a"
+        }
+      ],
+      "duration_ms": 184733,
+      "name": "Dancing in the Sky - Live",
+      "url": "https://open.spotify.com/track/2J9gJOybt7LblzP7DOYtpL"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1247,6 +1227,26 @@
       "duration_ms": 198173,
       "name": "Take Me Home, Country Roads - Live at the Universal Amphitheatre, Los Angeles, CA - August/September 1974",
       "url": "https://open.spotify.com/track/6sPWx6muyq4EQ7edBCqVTy"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Live in No Shoes Nation",
+        "url": "https://open.spotify.com/album/2njb3cHa1yhUMdu8PT2VhY"
+      },
+      "artists": [
+        {
+          "name": "Kenny Chesney",
+          "url": "https://open.spotify.com/artist/3grHWM9bx2E9vwJCdlRv9O"
+        },
+        {
+          "name": "Grace Potter",
+          "url": "https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht"
+        }
+      ],
+      "duration_ms": 285733,
+      "name": "You and Tequila (with Grace Potter) - Live",
+      "url": "https://open.spotify.com/track/42J7EbIglcJtzqeMSHD16P"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1299,22 +1299,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Kenny Chesney Live",
-        "url": "https://open.spotify.com/album/21pC8GFru8M98MhMCWONk9"
-      },
-      "artists": [
-        {
-          "name": "Kenny Chesney",
-          "url": "https://open.spotify.com/artist/3grHWM9bx2E9vwJCdlRv9O"
-        }
-      ],
-      "duration_ms": 285306,
-      "name": "Back Where I Come From - Live",
-      "url": "https://open.spotify.com/track/3ib4ycdeIE13s5heRkMYNU"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
         "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
       },
@@ -1327,6 +1311,22 @@
       "duration_ms": 236132,
       "name": "Arkansas Diamond - Live from Cain's Ballroom",
       "url": "https://open.spotify.com/track/1K4FZAVYsgffBDUIBeVvIV"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Kenny Chesney Live",
+        "url": "https://open.spotify.com/album/21pC8GFru8M98MhMCWONk9"
+      },
+      "artists": [
+        {
+          "name": "Kenny Chesney",
+          "url": "https://open.spotify.com/artist/3grHWM9bx2E9vwJCdlRv9O"
+        }
+      ],
+      "duration_ms": 285306,
+      "name": "Back Where I Come From - Live",
+      "url": "https://open.spotify.com/track/3ib4ycdeIE13s5heRkMYNU"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1347,6 +1347,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "On The Air: Her Best TV Performances",
+        "url": "https://open.spotify.com/album/5iKpYBmAMsyGD5iTD3VjVf"
+      },
+      "artists": [
+        {
+          "name": "Patsy Cline",
+          "url": "https://open.spotify.com/artist/7dNsHhGeGU5MV01r06O8gK"
+        }
+      ],
+      "duration_ms": 166466,
+      "name": "She's Got You - Live",
+      "url": "https://open.spotify.com/track/6Gp7e0mLOFSI0AmV30E8fw"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Live Anthology",
         "url": "https://open.spotify.com/album/0E8GZQAximOCOgCgfIM1Lx"
       },
@@ -1363,18 +1379,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "On The Air: Her Best TV Performances",
-        "url": "https://open.spotify.com/album/5iKpYBmAMsyGD5iTD3VjVf"
+        "name": "Live",
+        "url": "https://open.spotify.com/album/1oqiAakWVX3wj3URQ1CaoO"
       },
       "artists": [
         {
-          "name": "Patsy Cline",
-          "url": "https://open.spotify.com/artist/7dNsHhGeGU5MV01r06O8gK"
+          "name": "Alison Krauss & Union Station",
+          "url": "https://open.spotify.com/artist/0OTnx2X2FDXeewcm72lavT"
         }
       ],
-      "duration_ms": 166466,
-      "name": "She's Got You - Live",
-      "url": "https://open.spotify.com/track/6Gp7e0mLOFSI0AmV30E8fw"
+      "duration_ms": 198253,
+      "name": "Forget About It - Live From The Louisville Palace, Kentucky / 2002",
+      "url": "https://open.spotify.com/track/57ttBdIRG5KtdwJOZQtd9E"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1395,22 +1411,6 @@
       "duration_ms": 255933,
       "name": "Save It for a Rainy Day (with Old Dominion) - Live",
       "url": "https://open.spotify.com/track/3ZMRJBNpfXaZTE5vHWAcR9"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Live",
-        "url": "https://open.spotify.com/album/1oqiAakWVX3wj3URQ1CaoO"
-      },
-      "artists": [
-        {
-          "name": "Alison Krauss & Union Station",
-          "url": "https://open.spotify.com/artist/0OTnx2X2FDXeewcm72lavT"
-        }
-      ],
-      "duration_ms": 198253,
-      "name": "Forget About It - Live From The Louisville Palace, Kentucky / 2002",
-      "url": "https://open.spotify.com/track/57ttBdIRG5KtdwJOZQtd9E"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1451,6 +1451,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "Let Her Cry (Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996)",
+        "url": "https://open.spotify.com/album/2U08jVY5Rbd50VO1jvtyF4"
+      },
+      "artists": [
+        {
+          "name": "Hootie & The Blowfish",
+          "url": "https://open.spotify.com/artist/08ct2eZF5lUPdJpHwNKWof"
+        }
+      ],
+      "duration_ms": 323421,
+      "name": "Let Her Cry - Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996",
+      "url": "https://open.spotify.com/track/50hNcAvdqytGjew7mjM6A1"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "Live At The Ryman",
         "url": "https://open.spotify.com/album/7fhOQNnwb75FndNQfbC3Mi"
       },
@@ -1483,22 +1499,6 @@
       "duration_ms": 303920,
       "name": "When The Sun Goes Down - Duet With Uncle Kracker (Live)",
       "url": "https://open.spotify.com/track/7pQK5p4esbVIzuXI5dATaw"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Let Her Cry (Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996)",
-        "url": "https://open.spotify.com/album/2U08jVY5Rbd50VO1jvtyF4"
-      },
-      "artists": [
-        {
-          "name": "Hootie & The Blowfish",
-          "url": "https://open.spotify.com/artist/08ct2eZF5lUPdJpHwNKWof"
-        }
-      ],
-      "duration_ms": 323421,
-      "name": "Let Her Cry - Live at the Horseshoe, University of South Carolina, Columbia, SC, 4/19/1996",
-      "url": "https://open.spotify.com/track/50hNcAvdqytGjew7mjM6A1"
     },
     {
       "added_at": "2026-12-04 05:01:10",

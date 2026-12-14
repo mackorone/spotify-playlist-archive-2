@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 
 > mostly furry
 
-[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,357 likes - 603 songs - 1 day 6 hr 30 min
+[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,358 likes - 605 songs - 1 day 6 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -611,5 +611,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 | 601 | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/track/1JoPjh9txrWyq1eg8Rf2qm) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf), [OodleZz](https://open.spotify.com/artist/2eCpXBK9mnqr6o9TydXu98) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:33 |
 | 602 | [Furry Yuri Pirates From Outer Space \- Instrumental](https://open.spotify.com/track/1O8y8KoZqBD6voeAIu8TS6) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [Furry Yuri Pirates From Outer Space](https://open.spotify.com/album/2vbSugKSfi4UvgellDBvnd) | 3:30 |
 | 603 | [THE WALL](https://open.spotify.com/track/5Eyp8W2XCZqqjmnY039oD1) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [THE WALL](https://open.spotify.com/album/3QvaN0PKOoqYCKyOKZmiVU) | 2:01 |
+| 604 | [4K CARPET](https://open.spotify.com/track/1i1ZJOquYT2x2PCHJjO9oX) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PASSENGERPRINCESS](https://open.spotify.com/album/6Sm7ZO5A4G1gVWqUJXeut9) | 2:00 |
+| 605 | [Raccoon Tails & Knotted Dicks](https://open.spotify.com/track/6SWgngUmmY4ISVjN71vdHB) | [4lung](https://open.spotify.com/artist/0OJS9aMfVg5cd30ZXyHU9L) | [The New 4lung Album](https://open.spotify.com/album/7ktcibSjb9UykTwVGR92NU) | 3:14 |
 
-Snapshot ID: `AAACMqpY1Dzd0mzb8dqOghURnFvp3tlQ`
+Snapshot ID: `AAACNAHJXuPm+O6mwIf9v4g5/3SAlh58`

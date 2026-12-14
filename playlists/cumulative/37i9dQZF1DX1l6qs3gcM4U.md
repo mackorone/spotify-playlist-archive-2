@@ -8,7 +8,7 @@
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
-| [0 a 100](https://open.spotify.com/track/6b2VNir58EMaPyNIN5Fz3p) | [Djodje](https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo) | [Choices](https://open.spotify.com/album/5paRTOL3SEbtrR11fLu05r) | 2:14 | 2025-06-16 | 2026-11-04 |
+| [0 a 100](https://open.spotify.com/track/6b2VNir58EMaPyNIN5Fz3p) | [Djodje](https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo) | [Choices](https://open.spotify.com/album/5paRTOL3SEbtrR11fLu05r) | 2:14 | 2025-06-16 |  |
 | [14](https://open.spotify.com/track/2PNLTYeAebJgoMOxYb7i2S) | [Irina Barros](https://open.spotify.com/artist/1oXW86kOCopYzoAWOOc6gj) | [CICLOS](https://open.spotify.com/album/5XY0auxYieXVEG7pmn6ANc) | 2:31 | 2026-02-06 |  |
 | [2 Bêbados](https://open.spotify.com/track/2nWvOavF9070jz0T3fDHMm) | [Button Rose](https://open.spotify.com/artist/6K2uG6jS3G38wI9ue1ifiD) | [2 Bêbados](https://open.spotify.com/album/74QfxrE850xdVFcxDRaJQ4) | 2:41 | 2026-10-16 |  |
 | [2AM](https://open.spotify.com/track/26iz22pkwZThajSbL8BVLE) | [Cubita](https://open.spotify.com/artist/22uy6DyvpF9Vt2PMWSm5di) | [2AM](https://open.spotify.com/album/2jvDIAAlla2IbwuoLUojvy) | 3:45 | 2021-12-10 |  |
@@ -389,7 +389,7 @@
 | [Melaço](https://open.spotify.com/track/62OAk7h94Lpg2t9P8oFRJs) | [Florito](https://open.spotify.com/artist/6ktGTLhw33T6F08my0ZRQH), [Kelson Most Wanted](https://open.spotify.com/artist/12GghNFuOPqpisGJPLH0Jn) | [Melaço](https://open.spotify.com/album/0QEZxLCXlvXVkRu3Bc8ZT6) | 2:46 | 2025-09-04 | 2025-10-31 |
 | [Melhor De Mim](https://open.spotify.com/track/7MEDcLf5GnKbAZilveql59) | [Lupambo Produções](https://open.spotify.com/artist/21jubjQ9J5zyNTcO9EzOWK) | [Melhor De Mim](https://open.spotify.com/album/1HU1IPpg4qpPrUAX7AsetQ) | 3:42 | 2022-01-14 | 2022-02-03 |
 | [Menino Veneno](https://open.spotify.com/track/3OOWGAABy0Yj2U0Muw8JoN) | [Neyna](https://open.spotify.com/artist/6lrpKiPnrnPLeKxKqIq7A7) | [Menino Veneno](https://open.spotify.com/album/0jDx4qEfq1x82ASZnyLW4k) | 3:13 | 2023-04-13 | 2023-05-05 |
-| [Menta](https://open.spotify.com/track/6WXfOiRWXLAPjWGkExCaUj) | [David Carreira](https://open.spotify.com/artist/6tIIe4TjUAUBgebA9j53ch), [Djodje](https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo) | [Menta](https://open.spotify.com/album/5m12RKdPcPwMzRwb9EIECk) | 3:16 | 2023-09-14 |  |
+| [Menta](https://open.spotify.com/track/6WXfOiRWXLAPjWGkExCaUj) | [David Carreira](https://open.spotify.com/artist/6tIIe4TjUAUBgebA9j53ch), [Djodje](https://open.spotify.com/artist/62huveC2Mmi9nfW0ySqNwo) | [Menta](https://open.spotify.com/album/5m12RKdPcPwMzRwb9EIECk) | 3:16 | 2023-09-14 | 2026-12-14 |
 | [Mentira](https://open.spotify.com/track/25sApaoTghkClq6oYUcEY9) | [Deedz B](https://open.spotify.com/artist/3uFX3kMxtOUFMDaJoFPJwo) | [Mentira](https://open.spotify.com/album/5AoXQUEBvp7DoMysupIkz2) | 3:04 | 2024-08-15 | 2024-09-08 |
 | [Mentira](https://open.spotify.com/track/6Zn0rZeWpHTPLVGGXZbMnB) | [Jey V](https://open.spotify.com/artist/02aXxScVRfbF0xFjGvi1mu) | [Mentira](https://open.spotify.com/album/1k39SuSj88m1zPHwdSKj8h) | 3:15 | 2026-01-09 | 2026-01-28 |
 | [Meu Marido](https://open.spotify.com/track/5zeTVFJmNIhn5DIkRDvFuo) | [Soraia Ramos](https://open.spotify.com/artist/6Hdj9MS399KY29SP12gI0L) | [Meu Marido](https://open.spotify.com/album/35GN3dkUAe9pzWBlnIondq) | 3:39 | 2021-12-10 | 2025-02-28 |

@@ -4,13 +4,13 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVuUd3Ffrcx8.md) - [plain]
 
 > 지금 국내에서 떠오르고 있는 팝 음악을 만나보세요! \(커버: SIENNA SPIRO\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,594 likes - 50 songs - 2 hr 44 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,588 likes - 50 songs - 2 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [The End Of The World \- From “Avengers: Doomsday”](https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML) | [SIENNA SPIRO](https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v) | [The End Of The World \(From “Avengers: Doomsday”\)](https://open.spotify.com/album/4ysgmf8CDiFnWhqIEMQdbs) | 2:50 |
 | 2 | [The New World](https://open.spotify.com/track/0eKgCS1P2b6VsJZ6Soh8K0) | [Lilas](https://open.spotify.com/artist/1qM11R4ylJyQiPJ0DffE9z) | [The New World](https://open.spotify.com/album/75xoz5nPsmxHrCBiqpoJfa) | 6:52 |
-| 3 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
+| 3 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
 | 4 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |
 | 5 | [On Me](https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86) | [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [On Me](https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM) | 3:56 |
 | 6 | [Smiling](https://open.spotify.com/track/24P5wPdaklcWAUOIlEjl7u) | [Oh Wonder](https://open.spotify.com/artist/5cIc3SBFuBLVxJz58W2tU9) | [Smiling](https://open.spotify.com/album/6AV5lW2LuzsrAoUPvqUvjM) | 2:54 |

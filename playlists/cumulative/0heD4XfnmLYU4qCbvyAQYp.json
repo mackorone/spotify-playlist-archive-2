@@ -625,6 +625,24 @@
     },
     {
       "album": {
+        "name": "Condemned",
+        "url": "https://open.spotify.com/album/3FFRMmGzLtC6QiWolNTVnG"
+      },
+      "artists": [
+        {
+          "name": "Introspectre",
+          "url": "https://open.spotify.com/artist/691QsWTnwBPs41lpzhENWz"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208000,
+      "name": "Carbon Monoxide",
+      "url": "https://open.spotify.com/track/4zNaSpZDfn79nZG8Tvfg6j"
+    },
+    {
+      "album": {
         "name": "Champagne and Wine",
         "url": "https://open.spotify.com/album/1ordiErJ2Se29N3PJPPOFE"
       },
@@ -1062,6 +1080,24 @@
       "duration_ms": 292758,
       "name": "Emotional Bloodstorm",
       "url": "https://open.spotify.com/track/2hAppVdjgJipmobwvTqvVX"
+    },
+    {
+      "album": {
+        "name": "Estar por Estar",
+        "url": "https://open.spotify.com/album/3i0ThO1p2cbUTNc5UgA8om"
+      },
+      "artists": [
+        {
+          "name": "Sai T",
+          "url": "https://open.spotify.com/artist/1Jx6KD6pWDwOGXne2TnnEh"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187825,
+      "name": "Estar por Estar",
+      "url": "https://open.spotify.com/track/2NdqgEJxCzCKjLuZPVZacO"
     },
     {
       "album": {
@@ -2670,6 +2706,24 @@
       "duration_ms": 195892,
       "name": "shine!",
       "url": "https://open.spotify.com/track/12FJOrGXlwUjyZoVHEQRnC"
+    },
+    {
+      "album": {
+        "name": "Ship Of Fools",
+        "url": "https://open.spotify.com/album/3UesOmVc6tt6YMO6eDSFdm"
+      },
+      "artists": [
+        {
+          "name": "Slowtide",
+          "url": "https://open.spotify.com/artist/4gVVPt0VVJsl1EqZAtJlQc"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 258588,
+      "name": "Ship Of Fools",
+      "url": "https://open.spotify.com/track/3fkh3rC1nK4WEIjv2V3Rlm"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "Ease out your mind with the rhythmic Tabla sounds, from Indian maestros & modern geniuses. Cover : Zakir Hussain",
-  "num_followers": 9892,
+  "num_followers": 9901,
   "original_name": "ECHO : Tabla Rhythms",
   "owner": {
     "name": "Spotify",
@@ -279,22 +279,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Tabla Yoga Healing",
-        "url": "https://open.spotify.com/album/1X0MXAy0e7W7lIvv4CJeBB"
-      },
-      "artists": [
-        {
-          "name": "Nagawa Meditation",
-          "url": "https://open.spotify.com/artist/5YkvkEVx0z1r9HQ3mMTCQQ"
-        }
-      ],
-      "duration_ms": 205571,
-      "name": "Earth Kingdom",
-      "url": "https://open.spotify.com/track/3t5fjhDsIRJ6x15Tzg9mDc"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Tabla and Beyond",
         "url": "https://open.spotify.com/album/0ejADj4ASGiKt2Tn9mlZHM"
       },
@@ -307,6 +291,22 @@
       "duration_ms": 722400,
       "name": "The Great Indian Desert",
       "url": "https://open.spotify.com/track/2G79o24ysNqEFAu93OddNd"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "Tabla Yoga Healing",
+        "url": "https://open.spotify.com/album/1X0MXAy0e7W7lIvv4CJeBB"
+      },
+      "artists": [
+        {
+          "name": "Nagawa Meditation",
+          "url": "https://open.spotify.com/artist/5YkvkEVx0z1r9HQ3mMTCQQ"
+        }
+      ],
+      "duration_ms": 205571,
+      "name": "Earth Kingdom",
+      "url": "https://open.spotify.com/track/3t5fjhDsIRJ6x15Tzg9mDc"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -499,6 +499,30 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
+        "name": "Authentic India: Indian Percussion",
+        "url": "https://open.spotify.com/album/69wCZZ0ECtKoTJkHxdsGRO"
+      },
+      "artists": [
+        {
+          "name": "K. Shruthi Raj",
+          "url": "https://open.spotify.com/artist/6zr6WfjrK1ZVWryFpJ3Yog"
+        },
+        {
+          "name": "A. Kiran Kumar",
+          "url": "https://open.spotify.com/artist/2Shi7KJal6btqCgTCVC3F1"
+        },
+        {
+          "name": "Saravanan",
+          "url": "https://open.spotify.com/artist/4XdHGSJ3fJ8CKvE1fwWjq1"
+        }
+      ],
+      "duration_ms": 153109,
+      "name": "Tabla Solo, Pt. 1",
+      "url": "https://open.spotify.com/track/26ZkZdnCJCtUGYftsx1HPl"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
         "name": "Heaven On Earth",
         "url": "https://open.spotify.com/album/3MmALvzReDtQbeX9EEE3rn"
       },
@@ -539,30 +563,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Authentic India: Indian Percussion",
-        "url": "https://open.spotify.com/album/69wCZZ0ECtKoTJkHxdsGRO"
-      },
-      "artists": [
-        {
-          "name": "K. Shruthi Raj",
-          "url": "https://open.spotify.com/artist/6zr6WfjrK1ZVWryFpJ3Yog"
-        },
-        {
-          "name": "A. Kiran Kumar",
-          "url": "https://open.spotify.com/artist/2Shi7KJal6btqCgTCVC3F1"
-        },
-        {
-          "name": "Saravanan",
-          "url": "https://open.spotify.com/artist/4XdHGSJ3fJ8CKvE1fwWjq1"
-        }
-      ],
-      "duration_ms": 153109,
-      "name": "Tabla Solo, Pt. 1",
-      "url": "https://open.spotify.com/track/26ZkZdnCJCtUGYftsx1HPl"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Indian Instrumental Music: Indian Soft Music for Relaxation, Indian Yoga Music",
         "url": "https://open.spotify.com/album/2wMo20oHMXtq5yV9ymis44"
       },
@@ -591,6 +591,30 @@
       "duration_ms": 320640,
       "name": "Rhythmic Passion",
       "url": "https://open.spotify.com/track/7sxcB99i4Bm0RJ3qwY3hrl"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "Authentic India: Indian Percussion",
+        "url": "https://open.spotify.com/album/69wCZZ0ECtKoTJkHxdsGRO"
+      },
+      "artists": [
+        {
+          "name": "K. Shruthi Raj",
+          "url": "https://open.spotify.com/artist/6zr6WfjrK1ZVWryFpJ3Yog"
+        },
+        {
+          "name": "A. Kiran Kumar",
+          "url": "https://open.spotify.com/artist/2Shi7KJal6btqCgTCVC3F1"
+        },
+        {
+          "name": "Saravanan",
+          "url": "https://open.spotify.com/artist/4XdHGSJ3fJ8CKvE1fwWjq1"
+        }
+      ],
+      "duration_ms": 62932,
+      "name": "Tabla Duo",
+      "url": "https://open.spotify.com/track/39YD8JklUkAWbUo1DywryB"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -631,30 +655,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Authentic India: Indian Percussion",
-        "url": "https://open.spotify.com/album/69wCZZ0ECtKoTJkHxdsGRO"
-      },
-      "artists": [
-        {
-          "name": "K. Shruthi Raj",
-          "url": "https://open.spotify.com/artist/6zr6WfjrK1ZVWryFpJ3Yog"
-        },
-        {
-          "name": "A. Kiran Kumar",
-          "url": "https://open.spotify.com/artist/2Shi7KJal6btqCgTCVC3F1"
-        },
-        {
-          "name": "Saravanan",
-          "url": "https://open.spotify.com/artist/4XdHGSJ3fJ8CKvE1fwWjq1"
-        }
-      ],
-      "duration_ms": 62932,
-      "name": "Tabla Duo",
-      "url": "https://open.spotify.com/track/39YD8JklUkAWbUo1DywryB"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Wander",
         "url": "https://open.spotify.com/album/0NtsRlMtC5jJiPwi8QxlJG"
       },
@@ -691,22 +691,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Get Recharged! \u2013 World Fusion",
-        "url": "https://open.spotify.com/album/7uAdx4T1tcIpMMSDFSiwdL"
-      },
-      "artists": [
-        {
-          "name": "Anuradha Pal",
-          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
-        }
-      ],
-      "duration_ms": 408888,
-      "name": "Ecstasy",
-      "url": "https://open.spotify.com/track/3cpUVxVvbZ42OhVC7MF07h"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Drums Of India - Pt. Jnan Prakash Ghosh",
         "url": "https://open.spotify.com/album/7zm1sLnuaWn5mEuuplPtrT"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 771373,
       "name": "Tabla",
       "url": "https://open.spotify.com/track/23YNrB4uagVVZICUBU3Jur"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "Get Recharged! \u2013 World Fusion",
+        "url": "https://open.spotify.com/album/7uAdx4T1tcIpMMSDFSiwdL"
+      },
+      "artists": [
+        {
+          "name": "Anuradha Pal",
+          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
+        }
+      ],
+      "duration_ms": 408888,
+      "name": "Ecstasy",
+      "url": "https://open.spotify.com/track/3cpUVxVvbZ42OhVC7MF07h"
     },
     {
       "added_at": "2025-07-09 11:42:50",
@@ -775,22 +775,6 @@
     {
       "added_at": "2025-07-09 11:42:50",
       "album": {
-        "name": "Taaleem- Tabla Solos",
-        "url": "https://open.spotify.com/album/3mjbUgpIzaDUbT3uTGFARj"
-      },
-      "artists": [
-        {
-          "name": "Anuradha Pal",
-          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
-        }
-      ],
-      "duration_ms": 570506,
-      "name": "Drut Teentaal (Tabla solo)",
-      "url": "https://open.spotify.com/track/3lduWcXFj4zjMVsSlL4qdd"
-    },
-    {
-      "added_at": "2025-07-09 11:42:50",
-      "album": {
         "name": "Euphoria",
         "url": "https://open.spotify.com/album/4BD93NQSsyizGs0sEIffLy"
       },
@@ -803,6 +787,22 @@
       "duration_ms": 196374,
       "name": "Euphoria",
       "url": "https://open.spotify.com/track/25gcjUAUwRC2CH7uLkh9aN"
+    },
+    {
+      "added_at": "2025-07-09 11:42:50",
+      "album": {
+        "name": "Taaleem- Tabla Solos",
+        "url": "https://open.spotify.com/album/3mjbUgpIzaDUbT3uTGFARj"
+      },
+      "artists": [
+        {
+          "name": "Anuradha Pal",
+          "url": "https://open.spotify.com/artist/3dwrhshMCjEwJxJDEbWXWT"
+        }
+      ],
+      "duration_ms": 570506,
+      "name": "Drut Teentaal (Tabla solo)",
+      "url": "https://open.spotify.com/track/3lduWcXFj4zjMVsSlL4qdd"
     },
     {
       "added_at": "2025-07-09 11:42:50",

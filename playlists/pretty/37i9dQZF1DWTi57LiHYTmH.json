@@ -1,6 +1,6 @@
 {
   "description": "A calm and cosy classical soundtrack to all activities. ",
-  "num_followers": 179403,
+  "num_followers": 179476,
   "original_name": "Classical in the Background",
   "owner": {
     "name": "Spotify",
@@ -195,6 +195,30 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Arvo P\u00e4rt: Portrait",
+        "url": "https://open.spotify.com/album/5lSNHTsXwVA7wLlplt92HH"
+      },
+      "artists": [
+        {
+          "name": "Arvo P\u00e4rt",
+          "url": "https://open.spotify.com/artist/2P6ygesd9xg5DPOBnda2jg"
+        },
+        {
+          "name": "Ang\u00e8le Dubeau",
+          "url": "https://open.spotify.com/artist/3aKoUd44IrrqOa6Rzn9Ybq"
+        },
+        {
+          "name": "La Piet\u00e0",
+          "url": "https://open.spotify.com/artist/3ZiiIxwcdE60xHzCQ35ewj"
+        }
+      ],
+      "duration_ms": 503475,
+      "name": "Spiegel im spiegel",
+      "url": "https://open.spotify.com/track/7zHd9LxIZB8WKosSWN9Umj"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Rachmaninov Variations",
         "url": "https://open.spotify.com/album/7lj4fT2SzKOFw8rvSrVivF"
       },
@@ -219,30 +243,6 @@
       "duration_ms": 174653,
       "name": "Rhapsody on a Theme of Paganini, Op. 43: Variation No. 18 Andante cantabile",
       "url": "https://open.spotify.com/track/419qlOGNXoyICx4jO0hqaj"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Arvo P\u00e4rt: Portrait",
-        "url": "https://open.spotify.com/album/5lSNHTsXwVA7wLlplt92HH"
-      },
-      "artists": [
-        {
-          "name": "Arvo P\u00e4rt",
-          "url": "https://open.spotify.com/artist/2P6ygesd9xg5DPOBnda2jg"
-        },
-        {
-          "name": "Ang\u00e8le Dubeau",
-          "url": "https://open.spotify.com/artist/3aKoUd44IrrqOa6Rzn9Ybq"
-        },
-        {
-          "name": "La Piet\u00e0",
-          "url": "https://open.spotify.com/artist/3ZiiIxwcdE60xHzCQ35ewj"
-        }
-      ],
-      "duration_ms": 503475,
-      "name": "Spiegel im spiegel",
-      "url": "https://open.spotify.com/track/7zHd9LxIZB8WKosSWN9Umj"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -843,6 +843,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Mendelssohn",
+        "url": "https://open.spotify.com/album/4pMOwsoOofoDRzAUSkuQXr"
+      },
+      "artists": [
+        {
+          "name": "Felix Mendelssohn",
+          "url": "https://open.spotify.com/artist/6MF58APd3YV72Ln2eVg710"
+        },
+        {
+          "name": "Jan Lisiecki",
+          "url": "https://open.spotify.com/artist/0iZW6hAah0wPk6gOZCGcmy"
+        }
+      ],
+      "duration_ms": 118160,
+      "name": "Lieder ohne Worte, Op. 19: No. 6 in G Minor (Andante sostenuto) \"Venetian Gondola Song\", MWV U78",
+      "url": "https://open.spotify.com/track/24lh2z8T2suwGctBInqDkk"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Bach and Beyond",
         "url": "https://open.spotify.com/album/5IOSn5wePFXjdss00TdTe7"
       },
@@ -891,22 +911,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Letters from Paris",
-        "url": "https://open.spotify.com/album/1ze0PsI6mb4hDU7Hbbe5ob"
-      },
-      "artists": [
-        {
-          "name": "Alexandra Whittingham",
-          "url": "https://open.spotify.com/artist/54UqAWfr4SIdCc5xBapeMM"
-        }
-      ],
-      "duration_ms": 200893,
-      "name": "Hymne \u00e0 l'amour (Arr. Dyens for Guitar)",
-      "url": "https://open.spotify.com/track/4SndSEWWh1uaiU6HyvQHHH"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "1846, derni\u00e8re ann\u00e9e \u00e0 Nohant - Chopin: Cello Sonata; Piano Works",
         "url": "https://open.spotify.com/album/3gFpVgQIJzQzBqr1uWAsHQ"
       },
@@ -931,6 +935,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Letters from Paris",
+        "url": "https://open.spotify.com/album/1ze0PsI6mb4hDU7Hbbe5ob"
+      },
+      "artists": [
+        {
+          "name": "Alexandra Whittingham",
+          "url": "https://open.spotify.com/artist/54UqAWfr4SIdCc5xBapeMM"
+        }
+      ],
+      "duration_ms": 200893,
+      "name": "Hymne \u00e0 l'amour (Arr. Dyens for Guitar)",
+      "url": "https://open.spotify.com/track/4SndSEWWh1uaiU6HyvQHHH"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Field: Complete Nocturnes",
         "url": "https://open.spotify.com/album/0I3BvDSNoPQnI8Fsr60Cub"
       },
@@ -947,26 +967,6 @@
       "duration_ms": 221731,
       "name": "Nocturne No. 1 in E-Flat Major, H. 24",
       "url": "https://open.spotify.com/track/4h4py9AzEuUGBTJZO4ifnm"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Mendelssohn",
-        "url": "https://open.spotify.com/album/4pMOwsoOofoDRzAUSkuQXr"
-      },
-      "artists": [
-        {
-          "name": "Felix Mendelssohn",
-          "url": "https://open.spotify.com/artist/6MF58APd3YV72Ln2eVg710"
-        },
-        {
-          "name": "Jan Lisiecki",
-          "url": "https://open.spotify.com/artist/0iZW6hAah0wPk6gOZCGcmy"
-        }
-      ],
-      "duration_ms": 118160,
-      "name": "Lieder ohne Worte, Op. 19: No. 6 in G Minor (Andante sostenuto) \"Venetian Gondola Song\", MWV U78",
-      "url": "https://open.spotify.com/track/24lh2z8T2suwGctBInqDkk"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1047,6 +1047,34 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Mozart: Piano Concertos Nos. 20 & 21",
+        "url": "https://open.spotify.com/album/6CA92VxwdlPHgtNwCkJHcS"
+      },
+      "artists": [
+        {
+          "name": "Wolfgang Amadeus Mozart",
+          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
+        },
+        {
+          "name": "Friedrich Gulda",
+          "url": "https://open.spotify.com/artist/2sjOsPGCavFqNIgpCoy2hJ"
+        },
+        {
+          "name": "Wiener Philharmoniker",
+          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
+        },
+        {
+          "name": "Claudio Abbado",
+          "url": "https://open.spotify.com/artist/6HclTVD03WSY6GUpN16BkP"
+        }
+      ],
+      "duration_ms": 467546,
+      "name": "Piano Concerto No. 21 in C Major, K. 467: II. Andante",
+      "url": "https://open.spotify.com/track/2JJ6BzUI5LpRa0gmBPSG7k"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Piano Icons for the 21st Century",
         "url": "https://open.spotify.com/album/70x50TbjZqrTpn8iBHvSEs"
       },
@@ -1087,34 +1115,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Mozart: Piano Concertos Nos. 20 & 21",
-        "url": "https://open.spotify.com/album/6CA92VxwdlPHgtNwCkJHcS"
-      },
-      "artists": [
-        {
-          "name": "Wolfgang Amadeus Mozart",
-          "url": "https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS"
-        },
-        {
-          "name": "Friedrich Gulda",
-          "url": "https://open.spotify.com/artist/2sjOsPGCavFqNIgpCoy2hJ"
-        },
-        {
-          "name": "Wiener Philharmoniker",
-          "url": "https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ"
-        },
-        {
-          "name": "Claudio Abbado",
-          "url": "https://open.spotify.com/artist/6HclTVD03WSY6GUpN16BkP"
-        }
-      ],
-      "duration_ms": 467546,
-      "name": "Piano Concerto No. 21 in C Major, K. 467: II. Andante",
-      "url": "https://open.spotify.com/track/2JJ6BzUI5LpRa0gmBPSG7k"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Butterfly Lovers Concerto & Paganini",
         "url": "https://open.spotify.com/album/5YSrunbKaLUUEsq7shIVJk"
       },
@@ -1151,22 +1151,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Sanctuary",
-        "url": "https://open.spotify.com/album/1Q4Rd4GbBBsmF6BwLxuauI"
-      },
-      "artists": [
-        {
-          "name": "Chad Lawson",
-          "url": "https://open.spotify.com/artist/72uoxerTvAd7x3cbfYmNc8"
-        }
-      ],
-      "duration_ms": 235179,
-      "name": "Sanctuary",
-      "url": "https://open.spotify.com/track/5NILhtaOQF1sny3pE5lriu"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Reflections",
         "url": "https://open.spotify.com/album/2y9DN1TNj4qMf1H5epuupR"
       },
@@ -1191,18 +1175,18 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Lavender Fields",
-        "url": "https://open.spotify.com/album/3DOzVCAU7Swvl0LLGpTgLc"
+        "name": "Sanctuary",
+        "url": "https://open.spotify.com/album/1Q4Rd4GbBBsmF6BwLxuauI"
       },
       "artists": [
         {
-          "name": "Stephan Moccio",
-          "url": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg"
+          "name": "Chad Lawson",
+          "url": "https://open.spotify.com/artist/72uoxerTvAd7x3cbfYmNc8"
         }
       ],
-      "duration_ms": 216920,
-      "name": "Lavender Fields",
-      "url": "https://open.spotify.com/track/3Xp9Yhba253xNhVHnyQrmN"
+      "duration_ms": 235179,
+      "name": "Sanctuary",
+      "url": "https://open.spotify.com/track/5NILhtaOQF1sny3pE5lriu"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1219,6 +1203,22 @@
       "duration_ms": 122840,
       "name": "Wasserklavier",
       "url": "https://open.spotify.com/track/3LRYwBJECFeQGi16cPxEZY"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Lavender Fields",
+        "url": "https://open.spotify.com/album/3DOzVCAU7Swvl0LLGpTgLc"
+      },
+      "artists": [
+        {
+          "name": "Stephan Moccio",
+          "url": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg"
+        }
+      ],
+      "duration_ms": 216920,
+      "name": "Lavender Fields",
+      "url": "https://open.spotify.com/track/3Xp9Yhba253xNhVHnyQrmN"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -1879,22 +1879,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Make-believe",
-        "url": "https://open.spotify.com/album/0Qju6M9CEHVwZ0Wc0kJkul"
-      },
-      "artists": [
-        {
-          "name": "Stephan Moccio",
-          "url": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg"
-        }
-      ],
-      "duration_ms": 186706,
-      "name": "Make-believe",
-      "url": "https://open.spotify.com/track/5jyrGs0Cp3Nrue8Q9ZVf2t"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Labyrinth: Ephemera",
         "url": "https://open.spotify.com/album/1M1tsv2nCOuUkztiGG3tBh"
       },
@@ -1931,6 +1915,22 @@
       "duration_ms": 233480,
       "name": "Liszt: 12 Lieder von Franz Schubert, S. 558: No. 7, Fr\u00fchlingsglaube",
       "url": "https://open.spotify.com/track/2R72B7gT4Xd43hMg6L2OrZ"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Make-believe",
+        "url": "https://open.spotify.com/album/0Qju6M9CEHVwZ0Wc0kJkul"
+      },
+      "artists": [
+        {
+          "name": "Stephan Moccio",
+          "url": "https://open.spotify.com/artist/25s9H1JQmTu3iuFzpXWUIg"
+        }
+      ],
+      "duration_ms": 186706,
+      "name": "Make-believe",
+      "url": "https://open.spotify.com/track/5jyrGs0Cp3Nrue8Q9ZVf2t"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2027,6 +2027,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Schumann : Piano works",
+        "url": "https://open.spotify.com/album/6jBpmfj61Fb3gOmpGTcMlv"
+      },
+      "artists": [
+        {
+          "name": "Robert Schumann",
+          "url": "https://open.spotify.com/artist/2UqjDAXnDxejEyE0CzfUrZ"
+        },
+        {
+          "name": "Piotr Anderszewski",
+          "url": "https://open.spotify.com/artist/0ndw1tUehEV3tnnYUnqFw9"
+        }
+      ],
+      "duration_ms": 125466,
+      "name": "Schumann: 6 Studien in kanonischer Form, Op. 56: No. 1, Nicht schnell",
+      "url": "https://open.spotify.com/track/1q5ayzgYUD1uL2kI389fV4"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Dreamweaver",
         "url": "https://open.spotify.com/album/0Rl8k1ma1GgJEQHZIskHGX"
       },
@@ -2059,26 +2079,6 @@
       "duration_ms": 173200,
       "name": "Dreamweaver: 2. Dreamsong",
       "url": "https://open.spotify.com/track/5L1D2edlnA2yvnO2IsHMZ0"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Schumann : Piano works",
-        "url": "https://open.spotify.com/album/6jBpmfj61Fb3gOmpGTcMlv"
-      },
-      "artists": [
-        {
-          "name": "Robert Schumann",
-          "url": "https://open.spotify.com/artist/2UqjDAXnDxejEyE0CzfUrZ"
-        },
-        {
-          "name": "Piotr Anderszewski",
-          "url": "https://open.spotify.com/artist/0ndw1tUehEV3tnnYUnqFw9"
-        }
-      ],
-      "duration_ms": 125466,
-      "name": "Schumann: 6 Studien in kanonischer Form, Op. 56: No. 1, Nicht schnell",
-      "url": "https://open.spotify.com/track/1q5ayzgYUD1uL2kI389fV4"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2167,22 +2167,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Classical Soul Vol. 1",
-        "url": "https://open.spotify.com/album/1o2N59k58i7YOG6qdR7Qv9"
-      },
-      "artists": [
-        {
-          "name": "Alexis Ffrench",
-          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
-        }
-      ],
-      "duration_ms": 218325,
-      "name": "Chasing Yesterdays",
-      "url": "https://open.spotify.com/track/6WvRiJeHUddJnkQuZTMdDG"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Saint-Sa\u00ebns: Carnival of the Animals, R. 125: VII. Aquarium",
         "url": "https://open.spotify.com/album/70h0zSzyYjkoeRBK5X8HTc"
       },
@@ -2211,6 +2195,22 @@
       "duration_ms": 149786,
       "name": "Carnival of the Animals, R. 125: VII. Aquarium",
       "url": "https://open.spotify.com/track/1BWEb4iDMM2cPhkbatJ6MX"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Classical Soul Vol. 1",
+        "url": "https://open.spotify.com/album/1o2N59k58i7YOG6qdR7Qv9"
+      },
+      "artists": [
+        {
+          "name": "Alexis Ffrench",
+          "url": "https://open.spotify.com/artist/58R31AvN8JMHM7xkNpVLjX"
+        }
+      ],
+      "duration_ms": 218325,
+      "name": "Chasing Yesterdays",
+      "url": "https://open.spotify.com/track/6WvRiJeHUddJnkQuZTMdDG"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2479,30 +2479,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Turandot, SC 91: \"Nessun Dorma\" (Arr. for String Orchestra by Matt Naughtin)",
-        "url": "https://open.spotify.com/album/6HZioeFJe8Jf71hKMUgpoW"
-      },
-      "artists": [
-        {
-          "name": "Giacomo Puccini",
-          "url": "https://open.spotify.com/artist/0OzxPXyowUEQ532c9AmHUR"
-        },
-        {
-          "name": "Metamorphose String Orchestra",
-          "url": "https://open.spotify.com/artist/4G2W8xOZ8D0KRJX4GIETWe"
-        },
-        {
-          "name": "Pavel Lyubomudrov",
-          "url": "https://open.spotify.com/artist/2P4DEqPDDyGY3cHfEWkRIE"
-        }
-      ],
-      "duration_ms": 188000,
-      "name": "Turandot, SC 91: \"Nessun Dorma\" - Arr. for String Orchestra by Matt Naughtin",
-      "url": "https://open.spotify.com/track/6a0uCh0i9ICDwLgjuZwhTI"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Faur\u00e9: Berceuse, Op. 16",
         "url": "https://open.spotify.com/album/3q7lJbflaSLEkDu3h5cazc"
       },
@@ -2523,6 +2499,30 @@
       "duration_ms": 237600,
       "name": "Berceuse, Op. 16",
       "url": "https://open.spotify.com/track/7sSSQHaGVwm0rNSlI2M7so"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Turandot, SC 91: \"Nessun Dorma\" (Arr. for String Orchestra by Matt Naughtin)",
+        "url": "https://open.spotify.com/album/6HZioeFJe8Jf71hKMUgpoW"
+      },
+      "artists": [
+        {
+          "name": "Giacomo Puccini",
+          "url": "https://open.spotify.com/artist/0OzxPXyowUEQ532c9AmHUR"
+        },
+        {
+          "name": "Metamorphose String Orchestra",
+          "url": "https://open.spotify.com/artist/4G2W8xOZ8D0KRJX4GIETWe"
+        },
+        {
+          "name": "Pavel Lyubomudrov",
+          "url": "https://open.spotify.com/artist/2P4DEqPDDyGY3cHfEWkRIE"
+        }
+      ],
+      "duration_ms": 188000,
+      "name": "Turandot, SC 91: \"Nessun Dorma\" - Arr. for String Orchestra by Matt Naughtin",
+      "url": "https://open.spotify.com/track/6a0uCh0i9ICDwLgjuZwhTI"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2647,6 +2647,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Lizst: Liebestr\u00e4ume, S. 541: No. 1, Hohe Liebe",
+        "url": "https://open.spotify.com/album/1ZygzMzpSbIHGx14TavzaF"
+      },
+      "artists": [
+        {
+          "name": "Franz Liszt",
+          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
+        },
+        {
+          "name": "Mariam Batsashvili",
+          "url": "https://open.spotify.com/artist/5EfRmAMpdmiA8NDoBxGYci"
+        }
+      ],
+      "duration_ms": 367200,
+      "name": "Liszt: Liebestr\u00e4ume, S. 541: No. 1 in A-Flat Major, Hohe Liebe",
+      "url": "https://open.spotify.com/track/31xwm95e63OsHqopeYQlEM"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Sibelius",
         "url": "https://open.spotify.com/album/4lNwSgAyaE91u37nrQcRFe"
       },
@@ -2687,26 +2707,6 @@
       "duration_ms": 134813,
       "name": "Sea Sketches: II. Sailing Song",
       "url": "https://open.spotify.com/track/5dSnXOCpFvhmkJlxplcuJR"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Lizst: Liebestr\u00e4ume, S. 541: No. 1, Hohe Liebe",
-        "url": "https://open.spotify.com/album/1ZygzMzpSbIHGx14TavzaF"
-      },
-      "artists": [
-        {
-          "name": "Franz Liszt",
-          "url": "https://open.spotify.com/artist/1385hLNbrnbCJGokfH2ac2"
-        },
-        {
-          "name": "Mariam Batsashvili",
-          "url": "https://open.spotify.com/artist/5EfRmAMpdmiA8NDoBxGYci"
-        }
-      ],
-      "duration_ms": 367200,
-      "name": "Liszt: Liebestr\u00e4ume, S. 541: No. 1 in A-Flat Major, Hohe Liebe",
-      "url": "https://open.spotify.com/track/31xwm95e63OsHqopeYQlEM"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2915,22 +2915,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Warming (Mvt. 5)",
-        "url": "https://open.spotify.com/album/22fXXLXumKxxZ2Ep0PdbAr"
-      },
-      "artists": [
-        {
-          "name": "Erland Cooper",
-          "url": "https://open.spotify.com/artist/636k3cBTCgdZfXzCj7Cuaa"
-        }
-      ],
-      "duration_ms": 216573,
-      "name": "Warming (Mvt. 5)",
-      "url": "https://open.spotify.com/track/2VHJH7iizdgRPcM7OafsqE"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "H\u00e4ndel: Sarabande Piano Meditation (After Sarabande from Suite in D Minor, HWV 437)",
         "url": "https://open.spotify.com/album/4apxJCjtmQUME6ljfVg2iK"
       },
@@ -2951,22 +2935,18 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Traditional: Ar Lan y M\u00f4r (Arr. The Kanneh-Masons for Ensemble)",
-        "url": "https://open.spotify.com/album/7C6ah63M9grvAP9GO1YFAc"
+        "name": "Warming (Mvt. 5)",
+        "url": "https://open.spotify.com/album/22fXXLXumKxxZ2Ep0PdbAr"
       },
       "artists": [
         {
-          "name": "Traditional",
-          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
-        },
-        {
-          "name": "The Kanneh-Masons",
-          "url": "https://open.spotify.com/artist/05qx39QJbnj7GaAEiCdXNK"
+          "name": "Erland Cooper",
+          "url": "https://open.spotify.com/artist/636k3cBTCgdZfXzCj7Cuaa"
         }
       ],
-      "duration_ms": 154346,
-      "name": "Ar Lan y M\u00f4r (Arr. The Kanneh-Masons for Ensemble)",
-      "url": "https://open.spotify.com/track/4eFXtvV3lIdJhfqj57Zylu"
+      "duration_ms": 216573,
+      "name": "Warming (Mvt. 5)",
+      "url": "https://open.spotify.com/track/2VHJH7iizdgRPcM7OafsqE"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -2983,6 +2963,26 @@
       "duration_ms": 189471,
       "name": "Puccini: Vissi d'Arte - Olivia Belli Rework",
       "url": "https://open.spotify.com/track/0WYhU3QuRMUCSIW0qQN6li"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Traditional: Ar Lan y M\u00f4r (Arr. The Kanneh-Masons for Ensemble)",
+        "url": "https://open.spotify.com/album/7C6ah63M9grvAP9GO1YFAc"
+      },
+      "artists": [
+        {
+          "name": "Traditional",
+          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
+        },
+        {
+          "name": "The Kanneh-Masons",
+          "url": "https://open.spotify.com/artist/05qx39QJbnj7GaAEiCdXNK"
+        }
+      ],
+      "duration_ms": 154346,
+      "name": "Ar Lan y M\u00f4r (Arr. The Kanneh-Masons for Ensemble)",
+      "url": "https://open.spotify.com/track/4eFXtvV3lIdJhfqj57Zylu"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3067,26 +3067,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Piano Book (Encore Edition)",
-        "url": "https://open.spotify.com/album/2lAoaPfFfBkOQPTcLBZ6pI"
-      },
-      "artists": [
-        {
-          "name": "Traditional",
-          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
-        },
-        {
-          "name": "Lang Lang",
-          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
-        }
-      ],
-      "duration_ms": 335360,
-      "name": "Limu, limu, lima (Arr. Schindler for Piano)",
-      "url": "https://open.spotify.com/track/1I2SqiCMYzNpf3iz2cGbgm"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Bach / Gounod: Ave Maria",
         "url": "https://open.spotify.com/album/0iLKNlP1lrIoG3Rz0wlZvm"
       },
@@ -3111,22 +3091,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Piano Poems",
-        "url": "https://open.spotify.com/album/0P9VZ9lR4nwcwEDh1NgJTc"
+        "name": "Piano Book (Encore Edition)",
+        "url": "https://open.spotify.com/album/2lAoaPfFfBkOQPTcLBZ6pI"
       },
       "artists": [
         {
-          "name": "Viktor Orri \u00c1rnason",
-          "url": "https://open.spotify.com/artist/18Z4spLSvLLjg7hnCS5De1"
+          "name": "Traditional",
+          "url": "https://open.spotify.com/artist/1U5zgr455OGyIkLNXvDdrf"
         },
         {
-          "name": "\u00c1lfhei\u00f0ur Erla Gu\u00f0mundsd\u00f3ttir",
-          "url": "https://open.spotify.com/artist/7k9LWvLE4FnLTaxDM3LSUS"
+          "name": "Lang Lang",
+          "url": "https://open.spotify.com/artist/1YZhNFBxkEB5UKTgMDvot4"
         }
       ],
-      "duration_ms": 171397,
-      "name": "Being",
-      "url": "https://open.spotify.com/track/0lsFPRlqL6UCTUKERiFxWJ"
+      "duration_ms": 335360,
+      "name": "Limu, limu, lima (Arr. Schindler for Piano)",
+      "url": "https://open.spotify.com/track/1I2SqiCMYzNpf3iz2cGbgm"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3147,6 +3127,26 @@
       "duration_ms": 224000,
       "name": "Lyric Pieces, Book III, Op. 43: No. 5, Erotikon",
       "url": "https://open.spotify.com/track/4Fr1EjBybRVAeHyEW8xoXv"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
+        "name": "Piano Poems",
+        "url": "https://open.spotify.com/album/0P9VZ9lR4nwcwEDh1NgJTc"
+      },
+      "artists": [
+        {
+          "name": "Viktor Orri \u00c1rnason",
+          "url": "https://open.spotify.com/artist/18Z4spLSvLLjg7hnCS5De1"
+        },
+        {
+          "name": "\u00c1lfhei\u00f0ur Erla Gu\u00f0mundsd\u00f3ttir",
+          "url": "https://open.spotify.com/artist/7k9LWvLE4FnLTaxDM3LSUS"
+        }
+      ],
+      "duration_ms": 171397,
+      "name": "Being",
+      "url": "https://open.spotify.com/track/0lsFPRlqL6UCTUKERiFxWJ"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3227,6 +3227,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Pax",
+        "url": "https://open.spotify.com/album/3mvjKn2ciwtyMWl8pTklzW"
+      },
+      "artists": [
+        {
+          "name": "Joep Beving",
+          "url": "https://open.spotify.com/artist/2VKfXEWzhUi9siHBDTI02Y"
+        }
+      ],
+      "duration_ms": 328512,
+      "name": "Pax",
+      "url": "https://open.spotify.com/track/6ma8HDfAK7yjLJxBc5LkE2"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "In Trutina (From Carmina Burana, Arr. for Piano and Cello by Tim Allhoff)",
         "url": "https://open.spotify.com/album/3SLPCekNvzwJfwttXDvhbJ"
       },
@@ -3271,22 +3287,6 @@
       "duration_ms": 177446,
       "name": "Orfeo ed Euridice, Wq. 30: Act II: Dance of the Blessed Spirits 'Melody' (Arr. Sgambati for Piano)",
       "url": "https://open.spotify.com/track/1edBboafttPVDRNIzONKe2"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Pax",
-        "url": "https://open.spotify.com/album/3mvjKn2ciwtyMWl8pTklzW"
-      },
-      "artists": [
-        {
-          "name": "Joep Beving",
-          "url": "https://open.spotify.com/artist/2VKfXEWzhUi9siHBDTI02Y"
-        }
-      ],
-      "duration_ms": 328512,
-      "name": "Pax",
-      "url": "https://open.spotify.com/track/6ma8HDfAK7yjLJxBc5LkE2"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3451,30 +3451,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Fortissima",
-        "url": "https://open.spotify.com/album/52nyxasP91msWuPs0C64Dl"
-      },
-      "artists": [
-        {
-          "name": "Luise Adolpha Le Beau",
-          "url": "https://open.spotify.com/artist/15KzHD78uVagBwSRELfIDX"
-        },
-        {
-          "name": "Raphaela Gromes",
-          "url": "https://open.spotify.com/artist/1MBdqvpYGau9IvRqwsSS50"
-        },
-        {
-          "name": "Julian Riem",
-          "url": "https://open.spotify.com/artist/7xblEPvRNj5mqQ1vzV0g2D"
-        }
-      ],
-      "duration_ms": 312333,
-      "name": "Cello Sonata in D Major, Op. 17: II. Andante tranquillo",
-      "url": "https://open.spotify.com/track/47h1LqaY7KTqI5eYnaLvrz"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "For Arvo",
         "url": "https://open.spotify.com/album/3HSD0Eu5R636MJLr45g8A6"
       },
@@ -3531,6 +3507,30 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Fortissima",
+        "url": "https://open.spotify.com/album/52nyxasP91msWuPs0C64Dl"
+      },
+      "artists": [
+        {
+          "name": "Luise Adolpha Le Beau",
+          "url": "https://open.spotify.com/artist/15KzHD78uVagBwSRELfIDX"
+        },
+        {
+          "name": "Raphaela Gromes",
+          "url": "https://open.spotify.com/artist/1MBdqvpYGau9IvRqwsSS50"
+        },
+        {
+          "name": "Julian Riem",
+          "url": "https://open.spotify.com/artist/7xblEPvRNj5mqQ1vzV0g2D"
+        }
+      ],
+      "duration_ms": 312333,
+      "name": "Cello Sonata in D Major, Op. 17: II. Andante tranquillo",
+      "url": "https://open.spotify.com/track/47h1LqaY7KTqI5eYnaLvrz"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Wild Renaissance",
         "url": "https://open.spotify.com/album/0a5lXzshxzofX26Qba2uh5"
       },
@@ -3571,6 +3571,26 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Brahms \u2013 Reger: Song Transcriptions (Extended Edition)",
+        "url": "https://open.spotify.com/album/03GwQQdq6WPqsj95UCS6Yl"
+      },
+      "artists": [
+        {
+          "name": "Johannes Brahms",
+          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
+        },
+        {
+          "name": "Rudolf Buchbinder",
+          "url": "https://open.spotify.com/artist/7bdwlNOPsycFColkPRlNxY"
+        }
+      ],
+      "duration_ms": 577146,
+      "name": "Symphony No. 1 in C Minor, Op. 68: II. Andante sostenuto (Arr. Reger for Piano)",
+      "url": "https://open.spotify.com/track/2p1Rka5WegZXsX7MTCvOBd"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Gjeilo: The Road: 6. Husedalen",
         "url": "https://open.spotify.com/album/2kMUyWZvNwl7FwKWndIAQz"
       },
@@ -3603,22 +3623,6 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
-        "name": "Yann Tiersen: Tempelhof",
-        "url": "https://open.spotify.com/album/2GNxlq0c0AHEsvOH7RyAvM"
-      },
-      "artists": [
-        {
-          "name": "Dalal",
-          "url": "https://open.spotify.com/artist/1ZNA8vzdCn3mKSUSPkCkRJ"
-        }
-      ],
-      "duration_ms": 236491,
-      "name": "Tiersen: Tempelhof",
-      "url": "https://open.spotify.com/track/4NqrAnZUh7iienqfrC4oaE"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
         "name": "Letter(s) to Erik Satie - Gymnop\u00e9dies: No. 3, Lent et grave",
         "url": "https://open.spotify.com/album/5j1PKQbhDMs0LpUvwxK2Hd"
       },
@@ -3639,6 +3643,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Yann Tiersen: Tempelhof",
+        "url": "https://open.spotify.com/album/2GNxlq0c0AHEsvOH7RyAvM"
+      },
+      "artists": [
+        {
+          "name": "Dalal",
+          "url": "https://open.spotify.com/artist/1ZNA8vzdCn3mKSUSPkCkRJ"
+        }
+      ],
+      "duration_ms": 236491,
+      "name": "Tiersen: Tempelhof",
+      "url": "https://open.spotify.com/track/4NqrAnZUh7iienqfrC4oaE"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "The Importance of Birds",
         "url": "https://open.spotify.com/album/5qvmvLyQNzfsnlUVmwq0j9"
       },
@@ -3651,26 +3671,6 @@
       "duration_ms": 219000,
       "name": "From a Convenient Grass",
       "url": "https://open.spotify.com/track/1qBeGOBEXjKni2QNFB0XSQ"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Brahms \u2013 Reger: Song Transcriptions (Extended Edition)",
-        "url": "https://open.spotify.com/album/03GwQQdq6WPqsj95UCS6Yl"
-      },
-      "artists": [
-        {
-          "name": "Johannes Brahms",
-          "url": "https://open.spotify.com/artist/5wTAi7QkpP6kp8a54lmTOq"
-        },
-        {
-          "name": "Rudolf Buchbinder",
-          "url": "https://open.spotify.com/artist/7bdwlNOPsycFColkPRlNxY"
-        }
-      ],
-      "duration_ms": 577146,
-      "name": "Symphony No. 1 in C Minor, Op. 68: II. Andante sostenuto (Arr. Reger for Piano)",
-      "url": "https://open.spotify.com/track/2p1Rka5WegZXsX7MTCvOBd"
     },
     {
       "added_at": "2026-12-04 04:00:47",
@@ -3691,6 +3691,22 @@
     {
       "added_at": "2026-12-04 04:00:47",
       "album": {
+        "name": "Polar: Abyss",
+        "url": "https://open.spotify.com/album/2a4WPp12TfPTIhzqFcpRaa"
+      },
+      "artists": [
+        {
+          "name": "Gabr\u00edel \u00d3lafs",
+          "url": "https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB"
+        }
+      ],
+      "duration_ms": 164199,
+      "name": "Vestige",
+      "url": "https://open.spotify.com/track/5LnDh3txdYyfnQ1PtDjLHd"
+    },
+    {
+      "added_at": "2026-12-04 04:00:47",
+      "album": {
         "name": "Unfurling",
         "url": "https://open.spotify.com/album/5ajtZVmewlsedneDWbebYM"
       },
@@ -3707,22 +3723,6 @@
       "duration_ms": 361306,
       "name": "String Quartet No. 1 in C Major, Op. 74 Hob. III:72: IV. Finale. Vivace",
       "url": "https://open.spotify.com/track/7mikp3vWrZemtq9SM2OfCM"
-    },
-    {
-      "added_at": "2026-12-04 04:00:47",
-      "album": {
-        "name": "Polar: Abyss",
-        "url": "https://open.spotify.com/album/2a4WPp12TfPTIhzqFcpRaa"
-      },
-      "artists": [
-        {
-          "name": "Gabr\u00edel \u00d3lafs",
-          "url": "https://open.spotify.com/artist/1vYrIm6O7VtBGszIWe75mB"
-        }
-      ],
-      "duration_ms": 164199,
-      "name": "Vestige",
-      "url": "https://open.spotify.com/track/5LnDh3txdYyfnQ1PtDjLHd"
     }
   ],
   "unique_name": "Classical in the Background",

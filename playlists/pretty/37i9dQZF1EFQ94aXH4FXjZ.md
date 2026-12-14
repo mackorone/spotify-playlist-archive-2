@@ -66,8 +66,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ94aXH4FXjZ.md) - [plain]
 | 56 | [Love Don't Live Here Anymore](https://open.spotify.com/track/6zA5dHCc9dNaG5I2gvjGTm) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Closer to the Bone](https://open.spotify.com/album/04rij6WooSg0tyBU7rw8Cz) | 2:01 |
 | 57 | [Little Girl Lost](https://open.spotify.com/track/2etje2KpczlmEGmVs4yDSY) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Border Lord](https://open.spotify.com/album/4juARctGHmMzGsyLGfesRl) | 3:11 |
 | 58 | [It's All Over \(All Over Again\)](https://open.spotify.com/track/2qE2mgTeznxDRbCxMmYhzk) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX), [Rita Coolidge](https://open.spotify.com/artist/1vnIL4DMlivP55ioM6KitW) | [Full Moon \(Expanded Edition\)](https://open.spotify.com/album/3Xnjlj4aJadxwLfdd1QYkF) | 2:48 |
-| 59 | [Gypsy Rose and I Don't Give a Curse \- Demo](https://open.spotify.com/track/0UJuIYa5hJLblIYgNyvjMX) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Demos](https://open.spotify.com/album/6cHBHkmbDWv7AJXphA0oWG) | 3:07 |
-| 60 | [When She's Wrong](https://open.spotify.com/track/4C29I2bHGWfKZwIwU1tLGJ) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Border Lord](https://open.spotify.com/album/4juARctGHmMzGsyLGfesRl) | 4:47 |
+| 59 | [When She's Wrong](https://open.spotify.com/track/4C29I2bHGWfKZwIwU1tLGJ) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Border Lord](https://open.spotify.com/album/4juARctGHmMzGsyLGfesRl) | 4:47 |
+| 60 | [Gypsy Rose and I Don't Give a Curse \- Demo](https://open.spotify.com/track/0UJuIYa5hJLblIYgNyvjMX) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Demos](https://open.spotify.com/album/6cHBHkmbDWv7AJXphA0oWG) | 3:07 |
 | 61 | [Golden Idol](https://open.spotify.com/track/2c665yi9hjsQdBOOpm1Iod) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Extras](https://open.spotify.com/album/4FhxquIK5TPAu2TyJjIF4Y) | 2:23 |
 | 62 | [Lonesome Way of Dying \- Demo](https://open.spotify.com/track/7LtKZ1Ln03I4WeShBZ9hTp) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Demos](https://open.spotify.com/album/6cHBHkmbDWv7AJXphA0oWG) | 2:45 |
 | 63 | [I Can Be Had \- Demo](https://open.spotify.com/track/7qPy5fiWgna1eVJuCkpA7J) | [Kris Kristofferson](https://open.spotify.com/artist/0vYQRW5LIDeYQOccTviQNX) | [Demos](https://open.spotify.com/album/6cHBHkmbDWv7AJXphA0oWG) | 2:32 |
@@ -116,4 +116,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFQ94aXH4FXjZ.md) - [plain]
 | 106 | [Delta Day \(No Time to Cry\)](https://open.spotify.com/track/6FxBOv9K8J9ECCZg3MqCZk) | [Bucky Wilkin](https://open.spotify.com/artist/6llhUrYZmi6uP5YqxJzrq4) | [The Complete Recordings \(1964\-1968\)](https://open.spotify.com/album/1fB1c8AYgdtENfKuaUfRVW) | 3:15 |
 | 107 | [Give It Time To Be Tender](https://open.spotify.com/track/19L9DxIRGPDhoOGcxiq27H) | [Dottie West](https://open.spotify.com/artist/2pvPkEAN9xSrDrIVUOxWMB) | [I'm Only a Woman](https://open.spotify.com/album/00XFRT1yVfeXgnyrJ8spCj) | 3:10 |
 
-Snapshot ID: `AckK2gAAAADxY/unAxxoOlmGb7Avu5Tu`
+Snapshot ID: `AckQtgAAAADmUnmmHMVlbxDWoXCC5y+a`

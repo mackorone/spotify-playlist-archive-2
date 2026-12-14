@@ -1,12 +1,12 @@
 {
   "description": "Dive into a diverse collection of recent releases from Christian and inspirational artists across all genres. Cover: Jordan G. Welch",
-  "num_followers": 444607,
+  "num_followers": 444593,
   "original_name": "Faith Rising",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAJPt0AFj10M/e7SG8ziZUmNuunR1",
+  "snapshot_id": "AAAAABhXSXfuzTFOKvZhPVkN4kWEtWPM",
   "tracks": [
     {
       "added_at": "2026-12-04 05:02:44",
@@ -127,26 +127,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "I Am What I Am",
-        "url": "https://open.spotify.com/album/1x31MHy6JN73zg7jmtOjdc"
-      },
-      "artists": [
-        {
-          "name": "Kirk Franklin",
-          "url": "https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu"
-        },
-        {
-          "name": "Davido",
-          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
-        }
-      ],
-      "duration_ms": 207400,
-      "name": "Hope In You (with Davido)",
-      "url": "https://open.spotify.com/track/1jVbr4dzmLdS5jWzxz0BqL"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Doxology (All Praise)",
         "url": "https://open.spotify.com/album/0u87RNAoGcLHPxpmJljLWm"
       },
@@ -163,6 +143,26 @@
       "duration_ms": 419513,
       "name": "Doxology (All Praise)",
       "url": "https://open.spotify.com/track/1DzcXks7Lsa4Zc6wuB2yt4"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "I Am What I Am",
+        "url": "https://open.spotify.com/album/1x31MHy6JN73zg7jmtOjdc"
+      },
+      "artists": [
+        {
+          "name": "Kirk Franklin",
+          "url": "https://open.spotify.com/artist/4akybxRTGHJZ1DXjLhJ1qu"
+        },
+        {
+          "name": "Davido",
+          "url": "https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh"
+        }
+      ],
+      "duration_ms": 207400,
+      "name": "Hope In You (with Davido)",
+      "url": "https://open.spotify.com/track/1jVbr4dzmLdS5jWzxz0BqL"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -379,22 +379,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Just Us (Deluxe)",
-        "url": "https://open.spotify.com/album/0D41g4dvxr9KFRuxQJm8t3"
-      },
-      "artists": [
-        {
-          "name": "Anna Golden",
-          "url": "https://open.spotify.com/artist/3YChYj3gO6EJmFwI79cUSe"
-        }
-      ],
-      "duration_ms": 208000,
-      "name": "hey God",
-      "url": "https://open.spotify.com/track/6KVagN1ypGvF1obmc9s9Lb"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Had It All",
         "url": "https://open.spotify.com/album/4eahcFOdr2iIdiJvF0XYPb"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 253241,
       "name": "Had It All",
       "url": "https://open.spotify.com/track/3qkTCNRFKnXCSJuWxfuIgo"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Just Us (Deluxe)",
+        "url": "https://open.spotify.com/album/0D41g4dvxr9KFRuxQJm8t3"
+      },
+      "artists": [
+        {
+          "name": "Anna Golden",
+          "url": "https://open.spotify.com/artist/3YChYj3gO6EJmFwI79cUSe"
+        }
+      ],
+      "duration_ms": 208000,
+      "name": "hey God",
+      "url": "https://open.spotify.com/track/6KVagN1ypGvF1obmc9s9Lb"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -535,22 +535,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "I Checked Into Rehab",
-        "url": "https://open.spotify.com/album/0tD4hwba3gmFFGrE8yQ3UO"
-      },
-      "artists": [
-        {
-          "name": "Chandler Moore",
-          "url": "https://open.spotify.com/artist/6y7frW1RUq3XBBXbYowVpk"
-        }
-      ],
-      "duration_ms": 208206,
-      "name": "I Checked Into Rehab",
-      "url": "https://open.spotify.com/track/4aWyvat1O7K6ijgmzQN3vP"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "The Drought Is Over (Live from LO Conference)",
         "url": "https://open.spotify.com/album/5VUNF7l8IgVKMURg4QLfOo"
       },
@@ -567,6 +551,22 @@
       "duration_ms": 323249,
       "name": "The Drought Is Over - Live from LO Conference",
       "url": "https://open.spotify.com/track/2EXb4Ehj689iuhkUgc4Pan"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "I Checked Into Rehab",
+        "url": "https://open.spotify.com/album/0tD4hwba3gmFFGrE8yQ3UO"
+      },
+      "artists": [
+        {
+          "name": "Chandler Moore",
+          "url": "https://open.spotify.com/artist/6y7frW1RUq3XBBXbYowVpk"
+        }
+      ],
+      "duration_ms": 208206,
+      "name": "I Checked Into Rehab",
+      "url": "https://open.spotify.com/track/4aWyvat1O7K6ijgmzQN3vP"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -643,22 +643,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Stand",
-        "url": "https://open.spotify.com/album/5aNfwCfwLpbXuEDEMIS5qT"
-      },
-      "artists": [
-        {
-          "name": "John P. Kee",
-          "url": "https://open.spotify.com/artist/3WVgChZY3rEyeHd3aljzNl"
-        }
-      ],
-      "duration_ms": 284000,
-      "name": "Stand",
-      "url": "https://open.spotify.com/track/6k466YCtTMxwY5EJBK4zm1"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Fast",
         "url": "https://open.spotify.com/album/6zLW29hCIfExxihcDUX736"
       },
@@ -671,6 +655,22 @@
       "duration_ms": 208272,
       "name": "Fast",
       "url": "https://open.spotify.com/track/20ul3aAdt2mPvPZ9t4iPKz"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Stand",
+        "url": "https://open.spotify.com/album/5aNfwCfwLpbXuEDEMIS5qT"
+      },
+      "artists": [
+        {
+          "name": "John P. Kee",
+          "url": "https://open.spotify.com/artist/3WVgChZY3rEyeHd3aljzNl"
+        }
+      ],
+      "duration_ms": 284000,
+      "name": "Stand",
+      "url": "https://open.spotify.com/track/6k466YCtTMxwY5EJBK4zm1"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -787,6 +787,22 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "The Love Of Jesus (Studio Version)",
+        "url": "https://open.spotify.com/album/3p7HeTMm6ZgWcw4GssRMXa"
+      },
+      "artists": [
+        {
+          "name": "Life.Church Worship",
+          "url": "https://open.spotify.com/artist/4txutWV4bAiqr9ZIyZH8zS"
+        }
+      ],
+      "duration_ms": 355000,
+      "name": "The Love Of Jesus - Studio Version",
+      "url": "https://open.spotify.com/track/2RMW2lO3PZI2hot305Ak0w"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "New Day New Life",
         "url": "https://open.spotify.com/album/3nQlQCCBtXDJzVKnBFZYOW"
       },
@@ -823,6 +839,26 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "You are YHWH",
+        "url": "https://open.spotify.com/album/71yqIILdARrKtV2e44YsLO"
+      },
+      "artists": [
+        {
+          "name": "Reagan James Broome",
+          "url": "https://open.spotify.com/artist/7kkQ22G3EbGp4814OpVEyx"
+        },
+        {
+          "name": "nissi",
+          "url": "https://open.spotify.com/artist/73xAbALs0zDQ3gN6RP7Rxd"
+        }
+      ],
+      "duration_ms": 409507,
+      "name": "You are YHWH",
+      "url": "https://open.spotify.com/track/00ojiESH7vOOIEAix3kgEl"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "FAITH OVER FAME",
         "url": "https://open.spotify.com/album/3FnKPMzKFcoISmM5LT5YsI"
       },
@@ -851,42 +887,6 @@
       "duration_ms": 247814,
       "name": "Glory To The One",
       "url": "https://open.spotify.com/track/5Cprr24d6TPp4yCK5VvhLd"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "The Love Of Jesus (Studio Version)",
-        "url": "https://open.spotify.com/album/3p7HeTMm6ZgWcw4GssRMXa"
-      },
-      "artists": [
-        {
-          "name": "Life.Church Worship",
-          "url": "https://open.spotify.com/artist/4txutWV4bAiqr9ZIyZH8zS"
-        }
-      ],
-      "duration_ms": 355000,
-      "name": "The Love Of Jesus - Studio Version",
-      "url": "https://open.spotify.com/track/2RMW2lO3PZI2hot305Ak0w"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "You are YHWH",
-        "url": "https://open.spotify.com/album/71yqIILdARrKtV2e44YsLO"
-      },
-      "artists": [
-        {
-          "name": "Reagan James Broome",
-          "url": "https://open.spotify.com/artist/7kkQ22G3EbGp4814OpVEyx"
-        },
-        {
-          "name": "nissi",
-          "url": "https://open.spotify.com/artist/73xAbALs0zDQ3gN6RP7Rxd"
-        }
-      ],
-      "duration_ms": 409507,
-      "name": "You are YHWH",
-      "url": "https://open.spotify.com/track/00ojiESH7vOOIEAix3kgEl"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -947,6 +947,26 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "Overcome",
+        "url": "https://open.spotify.com/album/3qYvPRTbs2HprkZxJzEkYB"
+      },
+      "artists": [
+        {
+          "name": "Myshaan",
+          "url": "https://open.spotify.com/artist/0gVfAlaeZLxf89TRVWW3ZN"
+        },
+        {
+          "name": "Signature Choir",
+          "url": "https://open.spotify.com/artist/5CVBpHa9V6xL4fGQiSrR5u"
+        }
+      ],
+      "duration_ms": 178090,
+      "name": "Overcome",
+      "url": "https://open.spotify.com/track/5jIC7QBLFjWzNqg9vai4Su"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "Bloodline",
         "url": "https://open.spotify.com/album/6XKJINnDZA2ML8c0i3w9am"
       },
@@ -967,26 +987,6 @@
       "duration_ms": 337209,
       "name": "Inheritance",
       "url": "https://open.spotify.com/track/2m7QZibDGcZFAH1XoRMG4z"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Overcome",
-        "url": "https://open.spotify.com/album/3qYvPRTbs2HprkZxJzEkYB"
-      },
-      "artists": [
-        {
-          "name": "Myshaan",
-          "url": "https://open.spotify.com/artist/0gVfAlaeZLxf89TRVWW3ZN"
-        },
-        {
-          "name": "Signature Choir",
-          "url": "https://open.spotify.com/artist/5CVBpHa9V6xL4fGQiSrR5u"
-        }
-      ],
-      "duration_ms": 178090,
-      "name": "Overcome",
-      "url": "https://open.spotify.com/track/5jIC7QBLFjWzNqg9vai4Su"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1127,6 +1127,26 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
+        "name": "Honest Worship",
+        "url": "https://open.spotify.com/album/5dEzJM3vP6y0TrpLOV5kBE"
+      },
+      "artists": [
+        {
+          "name": "All Christ Worship",
+          "url": "https://open.spotify.com/artist/2BIQOl65HHFuZDtsr1lPSO"
+        },
+        {
+          "name": "Abby Rady",
+          "url": "https://open.spotify.com/artist/3UbU17hDuxudCn268ymJWi"
+        }
+      ],
+      "duration_ms": 412547,
+      "name": "Honest Worship",
+      "url": "https://open.spotify.com/track/4xueXO0ZKi6xwKbyxzDvPq"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
         "name": "HOLY!",
         "url": "https://open.spotify.com/album/1oXkc6lq53jVfUi6QMiIIM"
       },
@@ -1147,34 +1167,18 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Days God Gave (Acoustic)",
-        "url": "https://open.spotify.com/album/6MwQAukSgn95xLJyntxWwf"
+        "name": "My Forever",
+        "url": "https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6"
       },
       "artists": [
         {
-          "name": "Matt Hammitt",
-          "url": "https://open.spotify.com/artist/0o77vi5tCsW348tzvdjNPw"
+          "name": "Sal Ly",
+          "url": "https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ"
         }
       ],
-      "duration_ms": 191336,
-      "name": "Days God Gave - Acoustic",
-      "url": "https://open.spotify.com/track/4AwJLKAB1rZD0Ti4OasdMv"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
-        "name": "Can't Believe You're Mine",
-        "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
-      },
-      "artists": [
-        {
-          "name": "Citizens",
-          "url": "https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db"
-        }
-      ],
-      "duration_ms": 181975,
-      "name": "Can't Believe You're Mine",
-      "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
+      "duration_ms": 249714,
+      "name": "My Forever",
+      "url": "https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1195,38 +1199,34 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "My Forever",
-        "url": "https://open.spotify.com/album/3tTVKzLEPClBY7e4TT1RP6"
+        "name": "Can't Believe You're Mine",
+        "url": "https://open.spotify.com/album/4FveZSTM0gkjV7JtmrBrZn"
       },
       "artists": [
         {
-          "name": "Sal Ly",
-          "url": "https://open.spotify.com/artist/0FozbkkgjGS40HDmqhC5WZ"
+          "name": "Citizens",
+          "url": "https://open.spotify.com/artist/3e7KVnSiZjsBkReSv0L6db"
         }
       ],
-      "duration_ms": 249714,
-      "name": "My Forever",
-      "url": "https://open.spotify.com/track/1R8I3H65pxDY4t9ujP0huO"
+      "duration_ms": 181975,
+      "name": "Can't Believe You're Mine",
+      "url": "https://open.spotify.com/track/2PQcxTWll5XQQJKTIRIZ3L"
     },
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Honest Worship",
-        "url": "https://open.spotify.com/album/5dEzJM3vP6y0TrpLOV5kBE"
+        "name": "Days God Gave (Acoustic)",
+        "url": "https://open.spotify.com/album/6MwQAukSgn95xLJyntxWwf"
       },
       "artists": [
         {
-          "name": "All Christ Worship",
-          "url": "https://open.spotify.com/artist/2BIQOl65HHFuZDtsr1lPSO"
-        },
-        {
-          "name": "Abby Rady",
-          "url": "https://open.spotify.com/artist/3UbU17hDuxudCn268ymJWi"
+          "name": "Matt Hammitt",
+          "url": "https://open.spotify.com/artist/0o77vi5tCsW348tzvdjNPw"
         }
       ],
-      "duration_ms": 412547,
-      "name": "Honest Worship",
-      "url": "https://open.spotify.com/track/4xueXO0ZKi6xwKbyxzDvPq"
+      "duration_ms": 191336,
+      "name": "Days God Gave - Acoustic",
+      "url": "https://open.spotify.com/track/4AwJLKAB1rZD0Ti4OasdMv"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1359,26 +1359,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "It's My Joy",
-        "url": "https://open.spotify.com/album/4WHv3PnWt6f0kqY3tFwyGq"
-      },
-      "artists": [
-        {
-          "name": "MBL Worship",
-          "url": "https://open.spotify.com/artist/4cSbFSuaWRrMexs7ywOZgO"
-        },
-        {
-          "name": "Brennan Joseph",
-          "url": "https://open.spotify.com/artist/5mNtfek4Nd5a3OremU9wSI"
-        }
-      ],
-      "duration_ms": 352187,
-      "name": "It's My Joy",
-      "url": "https://open.spotify.com/track/1zfD9XS6TDXZjogoANNfn3"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Goodness and Mercy",
         "url": "https://open.spotify.com/album/1xIDWiC33BKaZbMkGghKky"
       },
@@ -1399,6 +1379,26 @@
       "duration_ms": 133326,
       "name": "Goodness and Mercy",
       "url": "https://open.spotify.com/track/31DUyfD9qtoppFn5ZGi9u7"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "It's My Joy",
+        "url": "https://open.spotify.com/album/4WHv3PnWt6f0kqY3tFwyGq"
+      },
+      "artists": [
+        {
+          "name": "MBL Worship",
+          "url": "https://open.spotify.com/artist/4cSbFSuaWRrMexs7ywOZgO"
+        },
+        {
+          "name": "Brennan Joseph",
+          "url": "https://open.spotify.com/artist/5mNtfek4Nd5a3OremU9wSI"
+        }
+      ],
+      "duration_ms": 352187,
+      "name": "It's My Joy",
+      "url": "https://open.spotify.com/track/1zfD9XS6TDXZjogoANNfn3"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1439,22 +1439,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Invite You In (Live)",
-        "url": "https://open.spotify.com/album/29K271yr3PZmOgwmVKjyXF"
-      },
-      "artists": [
-        {
-          "name": "Victory House Worship",
-          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
-        }
-      ],
-      "duration_ms": 500289,
-      "name": "Invite You In - Live",
-      "url": "https://open.spotify.com/track/6YUIo2LeiUVPB7j2QINS6p"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Second to None (Live)",
         "url": "https://open.spotify.com/album/5T1cjdP76TyCZiFm4QOxnE"
       },
@@ -1467,6 +1451,22 @@
       "duration_ms": 387643,
       "name": "Second to None - Live",
       "url": "https://open.spotify.com/track/6m5Zvd5HznelUUzLiZ0UQx"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Invite You In (Live)",
+        "url": "https://open.spotify.com/album/29K271yr3PZmOgwmVKjyXF"
+      },
+      "artists": [
+        {
+          "name": "Victory House Worship",
+          "url": "https://open.spotify.com/artist/6kzOnutG18rqaBCLzY0gwI"
+        }
+      ],
+      "duration_ms": 500289,
+      "name": "Invite You In - Live",
+      "url": "https://open.spotify.com/track/6YUIo2LeiUVPB7j2QINS6p"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1491,22 +1491,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Hymns From A Barstool",
-        "url": "https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt"
-      },
-      "artists": [
-        {
-          "name": "Belle Frantz",
-          "url": "https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL"
-        }
-      ],
-      "duration_ms": 216675,
-      "name": "Hymns From a Barstool",
-      "url": "https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Make Way",
         "url": "https://open.spotify.com/album/171fTgSeQ51baXCf7uc6gT"
       },
@@ -1527,6 +1511,22 @@
       "duration_ms": 389308,
       "name": "Make Way",
       "url": "https://open.spotify.com/track/2GIDXxvCr8YvYXuZ6P4s50"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Hymns From A Barstool",
+        "url": "https://open.spotify.com/album/2VlZoaLtLjx8fQOLkUI9Zt"
+      },
+      "artists": [
+        {
+          "name": "Belle Frantz",
+          "url": "https://open.spotify.com/artist/7impCQSfqOMNU2WJPuoGXL"
+        }
+      ],
+      "duration_ms": 216675,
+      "name": "Hymns From a Barstool",
+      "url": "https://open.spotify.com/track/3xOb0DXCOh2JyCIZlUFgfn"
     },
     {
       "added_at": "2026-12-04 05:02:44",
@@ -1759,26 +1759,6 @@
     {
       "added_at": "2026-12-04 05:02:44",
       "album": {
-        "name": "Ready For More (Live)",
-        "url": "https://open.spotify.com/album/5Bk0fj1im859GxbY7T5DNV"
-      },
-      "artists": [
-        {
-          "name": "New Wine Worship",
-          "url": "https://open.spotify.com/artist/2G5uXRzRvQILLfvQCsnSUV"
-        },
-        {
-          "name": "Zo Ross-Waddell",
-          "url": "https://open.spotify.com/artist/20ecnCfTvktxgucxSilf5N"
-        }
-      ],
-      "duration_ms": 321882,
-      "name": "Ready For More - Live",
-      "url": "https://open.spotify.com/track/5bTcNWVickKRiA8YjIa5tR"
-    },
-    {
-      "added_at": "2026-12-04 05:02:44",
-      "album": {
         "name": "Watchmen",
         "url": "https://open.spotify.com/album/7Gzik6iQq16MhmNXJob5jW"
       },
@@ -1795,6 +1775,26 @@
       "duration_ms": 190289,
       "name": "Watchmen",
       "url": "https://open.spotify.com/track/59T1ebCtlyH2jrZYUOzNnd"
+    },
+    {
+      "added_at": "2026-12-04 05:02:44",
+      "album": {
+        "name": "Ready For More (Live)",
+        "url": "https://open.spotify.com/album/5Bk0fj1im859GxbY7T5DNV"
+      },
+      "artists": [
+        {
+          "name": "New Wine Worship",
+          "url": "https://open.spotify.com/artist/2G5uXRzRvQILLfvQCsnSUV"
+        },
+        {
+          "name": "Zo Ross-Waddell",
+          "url": "https://open.spotify.com/artist/20ecnCfTvktxgucxSilf5N"
+        }
+      ],
+      "duration_ms": 321882,
+      "name": "Ready For More - Live",
+      "url": "https://open.spotify.com/track/5bTcNWVickKRiA8YjIa5tR"
     },
     {
       "added_at": "2026-12-04 05:02:44",

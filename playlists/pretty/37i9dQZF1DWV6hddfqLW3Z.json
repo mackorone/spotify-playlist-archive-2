@@ -1,6 +1,6 @@
 {
   "description": "Pegue seu caf\u00e9, ache um bom lugar para sentar, ajuste seu fone de ouvido e aproveite o momento.",
-  "num_followers": 809803,
+  "num_followers": 809801,
   "original_name": "Cafezinho",
   "owner": {
     "name": "Spotify",
@@ -303,26 +303,6 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
-        "name": "F\u00e9 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/0fwc0d0RgaCypAt32HGICQ"
-      },
-      "artists": [
-        {
-          "name": "Caetano Veloso",
-          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
-        },
-        {
-          "name": "Maria Beth\u00e2nia",
-          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
-        }
-      ],
-      "duration_ms": 212601,
-      "name": "F\u00e9 - Ao Vivo",
-      "url": "https://open.spotify.com/track/0JBC2rItQc5K8wMZrMDV2r"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
         "name": "Onde?",
         "url": "https://open.spotify.com/album/0aCbmQd7EYBXzOVCVaXbeS"
       },
@@ -339,6 +319,26 @@
       "duration_ms": 190592,
       "name": "Ningu\u00e9m",
       "url": "https://open.spotify.com/track/5O4lp65sEWenlviCdYdeOG"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
+        "name": "F\u00e9 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/0fwc0d0RgaCypAt32HGICQ"
+      },
+      "artists": [
+        {
+          "name": "Caetano Veloso",
+          "url": "https://open.spotify.com/artist/7HGNYPmbDrMkylWqeFCOIQ"
+        },
+        {
+          "name": "Maria Beth\u00e2nia",
+          "url": "https://open.spotify.com/artist/3f5VCwd57gZsqMad28jyLV"
+        }
+      ],
+      "duration_ms": 212601,
+      "name": "F\u00e9 - Ao Vivo",
+      "url": "https://open.spotify.com/track/0JBC2rItQc5K8wMZrMDV2r"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -531,6 +531,22 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
+        "name": "N\u00e3o Sou Nenhum Roberto, Mas \u00e0s Vezes Chego Perto",
+        "url": "https://open.spotify.com/album/2pOKaRgRQWuCbYFX2UeYDh"
+      },
+      "artists": [
+        {
+          "name": "Nando Reis",
+          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
+        }
+      ],
+      "duration_ms": 211237,
+      "name": "De Tanto Amor",
+      "url": "https://open.spotify.com/track/1Se9OjFwgSh05eRyOmDjLl"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
         "name": "Pra Me Refazer",
         "url": "https://open.spotify.com/album/24l6oqlnRqFyxTBoh3phe5"
       },
@@ -547,22 +563,6 @@
       "duration_ms": 215116,
       "name": "Pra Me Refazer",
       "url": "https://open.spotify.com/track/1NocSraHhZfASkuG2WdE5r"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
-        "name": "N\u00e3o Sou Nenhum Roberto, Mas \u00e0s Vezes Chego Perto",
-        "url": "https://open.spotify.com/album/2pOKaRgRQWuCbYFX2UeYDh"
-      },
-      "artists": [
-        {
-          "name": "Nando Reis",
-          "url": "https://open.spotify.com/artist/7n1XMwvxPf10t4OX6h6Ufy"
-        }
-      ],
-      "duration_ms": 211237,
-      "name": "De Tanto Amor",
-      "url": "https://open.spotify.com/track/1Se9OjFwgSh05eRyOmDjLl"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -655,22 +655,6 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
-        "name": "Dom de Iludir (Trilha Sonora da s\u00e9rie Netflix)",
-        "url": "https://open.spotify.com/album/7r1bx1TMIKnSRvLyWXRqLs"
-      },
-      "artists": [
-        {
-          "name": "Liniker",
-          "url": "https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C"
-        }
-      ],
-      "duration_ms": 220952,
-      "name": "Dom de Iludir - Trilha Sonora da s\u00e9rie Netflix",
-      "url": "https://open.spotify.com/track/4UotNi9Iu130sejeF9mstf"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
         "name": "Ofert\u00f3rio (Ao Vivo)",
         "url": "https://open.spotify.com/album/3PlAbFQa9MEymxTgQC51wv"
       },
@@ -683,6 +667,22 @@
       "duration_ms": 200045,
       "name": "Reconvexo - Ao Vivo",
       "url": "https://open.spotify.com/track/1yiQ58cQrQH2xLF2AuvFq2"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
+        "name": "Dom de Iludir (Trilha Sonora da s\u00e9rie Netflix)",
+        "url": "https://open.spotify.com/album/7r1bx1TMIKnSRvLyWXRqLs"
+      },
+      "artists": [
+        {
+          "name": "Liniker",
+          "url": "https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C"
+        }
+      ],
+      "duration_ms": 220952,
+      "name": "Dom de Iludir - Trilha Sonora da s\u00e9rie Netflix",
+      "url": "https://open.spotify.com/track/4UotNi9Iu130sejeF9mstf"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -1055,6 +1055,22 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
+        "name": "Plays Great Songs",
+        "url": "https://open.spotify.com/album/4f5CVT1TStkzO3vT54ODoG"
+      },
+      "artists": [
+        {
+          "name": "Luiz Bonf\u00e1",
+          "url": "https://open.spotify.com/artist/174ThXFgQg2VCq9r3m8ceb"
+        }
+      ],
+      "duration_ms": 134739,
+      "name": "Seville",
+      "url": "https://open.spotify.com/track/6AnO2VhMq5G5bDPNMqCKJB"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
         "name": "When The Wind Blows (Private Sessions)",
         "url": "https://open.spotify.com/album/5uIK4JP9LtfXupQkOSDEmc"
       },
@@ -1087,22 +1103,6 @@
       "duration_ms": 178892,
       "name": "Mentiras - Ao Vivo",
       "url": "https://open.spotify.com/track/7ukIahQfkESY8Wtq6Dy5CQ"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
-        "name": "Plays Great Songs",
-        "url": "https://open.spotify.com/album/4f5CVT1TStkzO3vT54ODoG"
-      },
-      "artists": [
-        {
-          "name": "Luiz Bonf\u00e1",
-          "url": "https://open.spotify.com/artist/174ThXFgQg2VCq9r3m8ceb"
-        }
-      ],
-      "duration_ms": 134739,
-      "name": "Seville",
-      "url": "https://open.spotify.com/track/6AnO2VhMq5G5bDPNMqCKJB"
     },
     {
       "added_at": "2026-12-11 03:00:23",
@@ -1203,6 +1203,26 @@
     {
       "added_at": "2026-12-11 03:00:23",
       "album": {
+        "name": "Deixa o Sol Secar",
+        "url": "https://open.spotify.com/album/1YD1cfnJ3Bbk9olWSp3vyf"
+      },
+      "artists": [
+        {
+          "name": "O Grilo",
+          "url": "https://open.spotify.com/artist/22KEpOwThQ5q1DGochfayO"
+        },
+        {
+          "name": "Marina Reis",
+          "url": "https://open.spotify.com/artist/5GXg3pPkfYJK0jZcRT8sJB"
+        }
+      ],
+      "duration_ms": 132502,
+      "name": "Deixa o Sol Secar",
+      "url": "https://open.spotify.com/track/63l8SHwRYf2CBNZTqwUq71"
+    },
+    {
+      "added_at": "2026-12-11 03:00:23",
+      "album": {
         "name": "Abrigo",
         "url": "https://open.spotify.com/album/5YtOfqMu6MXmHOaSE5lI1E"
       },
@@ -1231,26 +1251,6 @@
       "duration_ms": 180050,
       "name": "Sede Pra Te Ver - Ac\u00fastica",
       "url": "https://open.spotify.com/track/0P1JJk72Sb8o9d18SltaUS"
-    },
-    {
-      "added_at": "2026-12-11 03:00:23",
-      "album": {
-        "name": "Deixa o Sol Secar",
-        "url": "https://open.spotify.com/album/1YD1cfnJ3Bbk9olWSp3vyf"
-      },
-      "artists": [
-        {
-          "name": "O Grilo",
-          "url": "https://open.spotify.com/artist/22KEpOwThQ5q1DGochfayO"
-        },
-        {
-          "name": "Marina Reis",
-          "url": "https://open.spotify.com/artist/5GXg3pPkfYJK0jZcRT8sJB"
-        }
-      ],
-      "duration_ms": 132502,
-      "name": "Deixa o Sol Secar",
-      "url": "https://open.spotify.com/track/63l8SHwRYf2CBNZTqwUq71"
     }
   ],
   "unique_name": "Cafezinho",

@@ -29039,6 +29039,28 @@
     },
     {
       "album": {
+        "name": "HYPNOTIZED",
+        "url": "https://open.spotify.com/album/2GromSVYb8B9h9kLbXD1Oc"
+      },
+      "artists": [
+        {
+          "name": "Andy the Core",
+          "url": "https://open.spotify.com/artist/3GEDzLFDpKR3tsq72ZRTP7"
+        },
+        {
+          "name": "NOXKALL",
+          "url": "https://open.spotify.com/artist/6go339Ce57ugxlrOxR4LZJ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 155877,
+      "name": "HYPNOTIZED",
+      "url": "https://open.spotify.com/track/4gKYnWlGiZVbgwhsNDT69V"
+    },
+    {
+      "album": {
         "name": "Hypnotized",
         "url": "https://open.spotify.com/album/4hJoO1T2TBDdccEsp3Wdxw"
       },

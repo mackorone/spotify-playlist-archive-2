@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO034BCF.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 2,452 likes - 32 songs - 3 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 2,455 likes - 32 songs - 3 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -41,4 +41,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO034BCF.md) - [plain]
 | 31 | [Radetzky\-Marsch, Op\. 228](https://open.spotify.com/track/0AuMBvPEM7o3U3xvfErFt7) | [Johann Strauss I](https://open.spotify.com/artist/4WMHJgeJCssiGW3ssUT7eb), [Gustavo Dudamel](https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY), [Wiener Philharmoniker](https://open.spotify.com/artist/003f4bk13c6Q3gAUXv7dGJ) | [New Year's Concert 2017 / Neujahrskonzert 2017](https://open.spotify.com/album/5ppcI0MWkfvKH064fMMYXQ) | 3:34 |
 | 32 | [Symphony No\. 7 in D Minor, Op\. 70, B\. 141: III\. Scherzo\. Vivace](https://open.spotify.com/track/5SNUNIE3AsANf6wBF4gcmg) | [Antonín Dvořák](https://open.spotify.com/artist/6n7nd5iceYpXVwcx8VPpxF), [Los Angeles Philharmonic](https://open.spotify.com/artist/6yeL5iw4hXNZtd8T7FOoFU), [Gustavo Dudamel](https://open.spotify.com/artist/0cxXnDhpgxcMMkKddhORHY) | [Dvořák: Symphonies Nos\. 7\-9](https://open.spotify.com/album/6b7rzLJNjDot2WLtTyFQwt) | 7:34 |
 
-Snapshot ID: `axs9AAAAAABc/hopk4/sCMSSsgeIKN8S`
+Snapshot ID: `axyOgAAAAACqsAkxV4BpIpYqrM7cPrU/`

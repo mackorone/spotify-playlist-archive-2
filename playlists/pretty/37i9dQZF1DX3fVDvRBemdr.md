@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 
 > De nieuwste Hollands & Volkspop\. Cover: Rene Froger & Tino Martin
 
-[Spotify](https://open.spotify.com/user/spotify) - 156,626 likes - 99 songs - 4 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 156,621 likes - 99 songs - 4 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -14,15 +14,15 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 4 | [Stekker Uit De Klok](https://open.spotify.com/track/00kgiVBk00nEAoty3Y633h) | [John West](https://open.spotify.com/artist/1gNkL43OfyaGHUThYKYvMy) | [Stekker Uit De Klok](https://open.spotify.com/album/7FRRf2V4jaTkI14Bpn5a95) | 2:46 |
 | 5 | [Rozen](https://open.spotify.com/track/0oxdLeDxRsSkmo7EpT29GU) | [Numidia](https://open.spotify.com/artist/3OMZaRPVE5OI1IkDbZFBFU) | [Rozen](https://open.spotify.com/album/3WT5OMjy3xsUho9IaMk97Y) | 2:38 |
 | 6 | [Tinderella](https://open.spotify.com/track/4oHWyndWXdLKL1wnkP5aMr) | [Mike Oskam](https://open.spotify.com/artist/4h0EhiZy6kumY4jKmqWjBc) | [Tinderella](https://open.spotify.com/album/6ka6VJSwOzUQibJ5LIX7jn) | 2:26 |
-| 7 | [Een Nacht In Napoli](https://open.spotify.com/track/3pWeWUvsXKVvdJ2cRTQvoY) | [Joey Nicolay](https://open.spotify.com/artist/1uCUEXtWoTs2odKdZTbAaG) | [Een Nacht In Napoli](https://open.spotify.com/album/1wA9f1cLuZQksu5HIUt76x) | 2:35 |
-| 8 | [Japan](https://open.spotify.com/track/6dzif51PZSPmaemIrrnfyi) | [Ray & Beer](https://open.spotify.com/artist/3CA4JmxdhbaXZbbEq07TRt), [Dries Roelvink](https://open.spotify.com/artist/2eIeNd8ZrIkk8R4q3zud09) | [Japan](https://open.spotify.com/album/3S2lvz2tnFA9SP4XolJ41t) | 2:44 |
-| 9 | [Gezelligheidsdier](https://open.spotify.com/track/17QtUCnGatxnb0ojq2NzlZ) | [Donnie](https://open.spotify.com/artist/2ylIKKdMukkuprCgY4ZDFE), [Marco Schuitmaker](https://open.spotify.com/artist/5kukvi4C18gvtXbDS1eKjQ) | [Gezelligheidsdier](https://open.spotify.com/album/7eNtzN3qTNStyQpD5p3qpU) | 2:35 |
-| 10 | [Als ik maar je laatste ben](https://open.spotify.com/track/1RIhmgDsfScrcJHR7cjhYO) | [PATRICIA](https://open.spotify.com/artist/2TFgq6bfYqFO0UgSumClOm) | [Als ik maar je laatste ben](https://open.spotify.com/album/6LNkxvWtiuyN2hswXHDSCa) | 2:30 |
-| 11 | [Het Is Goed Zo](https://open.spotify.com/track/227CQhjYjkxdlhO0PCyIKx) | [Frank Van Etten](https://open.spotify.com/artist/6idunrSGiChqlZG6MJVhHM) | [Melody \(Voor Altijd bij Jou\)](https://open.spotify.com/album/5dA0qv0D6SyLanWLsXQacC) | 4:23 |
-| 12 | [Wat Er Ook Gebeurt](https://open.spotify.com/track/6tU1VpAdiHQ2J7KPeYGyfZ) | [Ammar](https://open.spotify.com/artist/4EqldbhBZVOhfGdAFG0zRb) | [Wat Er Ook Gebeurt](https://open.spotify.com/album/3t6S0cPjutD4ab6YSVcITu) | 2:36 |
-| 13 | [Zolang Jij Bij Me Bent](https://open.spotify.com/track/361rDaKbBy1kg5kUmNK0ii) | [Maxim Froger](https://open.spotify.com/artist/1DBS9sxZ31hPIcJmdH16te) | [Zolang Jij Bij Me Bent](https://open.spotify.com/album/28iuzfagQ6POKedlzDHtJl) | 3:01 |
-| 14 | [Gisteren Heeft Zij Mij Verlaten](https://open.spotify.com/track/2x7IfKhCLdFyaXCGTbUFus) | [William Burg](https://open.spotify.com/artist/4NsbHQrXLybMMQCmVBHo2y) | [Gisteren Heeft Zij Mij Verlaten](https://open.spotify.com/album/3KW73pGx7n5poLKiNyytQ6) | 3:17 |
-| 15 | [Meer Dan ooit Gevraagd](https://open.spotify.com/track/7AnCELHyFiO4zjGvrN9Cq4) | [Janah Louard](https://open.spotify.com/artist/0crBgCRDfk6blrpkwQeTYq) | [Meer Dan Ooit Gevraagd](https://open.spotify.com/album/02hq5PdowY3wfR0mCg8jy6) | 2:41 |
+| 7 | [Meer Dan ooit Gevraagd](https://open.spotify.com/track/7AnCELHyFiO4zjGvrN9Cq4) | [Janah Louard](https://open.spotify.com/artist/0crBgCRDfk6blrpkwQeTYq) | [Meer Dan Ooit Gevraagd](https://open.spotify.com/album/02hq5PdowY3wfR0mCg8jy6) | 2:41 |
+| 8 | [Een Nacht In Napoli](https://open.spotify.com/track/3pWeWUvsXKVvdJ2cRTQvoY) | [Joey Nicolay](https://open.spotify.com/artist/1uCUEXtWoTs2odKdZTbAaG) | [Een Nacht In Napoli](https://open.spotify.com/album/1wA9f1cLuZQksu5HIUt76x) | 2:35 |
+| 9 | [Japan](https://open.spotify.com/track/6dzif51PZSPmaemIrrnfyi) | [Ray & Beer](https://open.spotify.com/artist/3CA4JmxdhbaXZbbEq07TRt), [Dries Roelvink](https://open.spotify.com/artist/2eIeNd8ZrIkk8R4q3zud09) | [Japan](https://open.spotify.com/album/3S2lvz2tnFA9SP4XolJ41t) | 2:44 |
+| 10 | [Gezelligheidsdier](https://open.spotify.com/track/17QtUCnGatxnb0ojq2NzlZ) | [Donnie](https://open.spotify.com/artist/2ylIKKdMukkuprCgY4ZDFE), [Marco Schuitmaker](https://open.spotify.com/artist/5kukvi4C18gvtXbDS1eKjQ) | [Gezelligheidsdier](https://open.spotify.com/album/7eNtzN3qTNStyQpD5p3qpU) | 2:35 |
+| 11 | [Als ik maar je laatste ben](https://open.spotify.com/track/1RIhmgDsfScrcJHR7cjhYO) | [PATRICIA](https://open.spotify.com/artist/2TFgq6bfYqFO0UgSumClOm) | [Als ik maar je laatste ben](https://open.spotify.com/album/6LNkxvWtiuyN2hswXHDSCa) | 2:30 |
+| 12 | [Het Is Goed Zo](https://open.spotify.com/track/227CQhjYjkxdlhO0PCyIKx) | [Frank Van Etten](https://open.spotify.com/artist/6idunrSGiChqlZG6MJVhHM) | [Melody \(Voor Altijd bij Jou\)](https://open.spotify.com/album/5dA0qv0D6SyLanWLsXQacC) | 4:23 |
+| 13 | [Wat Er Ook Gebeurt](https://open.spotify.com/track/6tU1VpAdiHQ2J7KPeYGyfZ) | [Ammar](https://open.spotify.com/artist/4EqldbhBZVOhfGdAFG0zRb) | [Wat Er Ook Gebeurt](https://open.spotify.com/album/3t6S0cPjutD4ab6YSVcITu) | 2:36 |
+| 14 | [Zolang Jij Bij Me Bent](https://open.spotify.com/track/361rDaKbBy1kg5kUmNK0ii) | [Maxim Froger](https://open.spotify.com/artist/1DBS9sxZ31hPIcJmdH16te) | [Zolang Jij Bij Me Bent](https://open.spotify.com/album/28iuzfagQ6POKedlzDHtJl) | 3:01 |
+| 15 | [Gisteren Heeft Zij Mij Verlaten](https://open.spotify.com/track/2x7IfKhCLdFyaXCGTbUFus) | [William Burg](https://open.spotify.com/artist/4NsbHQrXLybMMQCmVBHo2y) | [Gisteren Heeft Zij Mij Verlaten](https://open.spotify.com/album/3KW73pGx7n5poLKiNyytQ6) | 3:17 |
 | 16 | [Zorgen Voor Later](https://open.spotify.com/track/3h0GaeiIk4152otRa35KA6) | [Danilo Kuiters](https://open.spotify.com/artist/4kTi1Mu4eeie3aIRImqdyu) | [Zorgen Voor Later](https://open.spotify.com/album/4Or7EDG7XKeUur6wbT0IF7) | 2:36 |
 | 17 | [De Zomer Van Mijn Leven](https://open.spotify.com/track/7tqGjMLHW6YPmHKZBmEhDy) | [Quinten Grift](https://open.spotify.com/artist/0ApOZ015YpeopzLyCTGmUi) | [De Zomer Van Mijn Leven](https://open.spotify.com/album/71xtpUzesywtHdDgZutABm) | 3:00 |
 | 18 | [Duizend Nieuwe Wegen](https://open.spotify.com/track/3YxpzRCacY2fM6zKdaMIJV) | [Joeri Plaizier](https://open.spotify.com/artist/5qp7iwZO2wQ3WzHZjvb9w1) | [Duizend Nieuwe Wegen](https://open.spotify.com/album/365gS21LFVXHd8YeL35HZJ) | 3:02 |
@@ -108,4 +108,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3fVDvRBemdr.md) - [plain]
 | 98 | [Doe Niet Zo Stom 2.0](https://open.spotify.com/track/0sgAW7do5nbPmssmIkxhPi) | [Robert Leroy](https://open.spotify.com/artist/0WZ8giQmGRC1E1qFVz4c2a) | [Doe Niet Zo Stom 2.0](https://open.spotify.com/album/49qzrjQBnMnzoX1BJi4RJo) | 2:52 |
 | 99 | [Ik Slaap Wel Op De Bank](https://open.spotify.com/track/71I0SqzE5WUm1oIvqE0Ab0) | [Jeffrey Leunenberg](https://open.spotify.com/artist/3ovpmWdzEO3rkAWdEanDht) | [Ik Slaap Wel Op De Bank](https://open.spotify.com/album/5hxi08D70MDgLgcOUnH0cJ) | 2:30 |
 
-Snapshot ID: `AAAAAEbj2Doa/J1pplNJ9sI9W52s+lbM`
+Snapshot ID: `AAAAALvRgmxA9KOhzRF0FoQXtJFjJ75v`

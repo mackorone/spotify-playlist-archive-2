@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,076 likes - 158 songs - 10 hr 10 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,078 likes - 169 songs - 10 hr 44 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -166,5 +166,16 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 156 | [Here come better days](https://open.spotify.com/track/7KcKojPKi4jGpAcaexis7t) | [Radiance Boosting](https://open.spotify.com/artist/5XUdYNlT35Exbzq5TGtwsH) | [Here come better days](https://open.spotify.com/album/5RFv47jl9nRe2RGMqzSwPy) | 4:02 |
 | 157 | [Feeling loud](https://open.spotify.com/track/0J75sdxfEDnoM0viURxXPn) | [WANDA](https://open.spotify.com/artist/0JPBF0zT1hTke3U3ItVHFC) | [Feeling loud](https://open.spotify.com/album/0p5h0zO29LpXl8Yezl9Hst) | 4:07 |
 | 158 | [Rise Up](https://open.spotify.com/track/1QHT7qRWUUvmlmTPdJt3nM) | [Afonso](https://open.spotify.com/artist/01H25BZ63LTbniabPgRvx3) | [Rise Up](https://open.spotify.com/album/3sLSAcYpcDJ9mafMoQzABN) | 4:21 |
+| 159 | [Fools' Paradise \- REMIX](https://open.spotify.com/track/3PcB2nAvx3gObzxidGGI8h) | [Randy Resnick](https://open.spotify.com/artist/76Mc94TXj6u7ruadFVyJXq), [Nate Ginsberg](https://open.spotify.com/artist/1Tuw5m4VYoYKFZKH8nSwNT), [Coleman Head](https://open.spotify.com/artist/1EUejgxnKoWMcPc8hKttGq), [Victor Conte](https://open.spotify.com/artist/3wUoTQHtrlm6mq0GO7DsQy) | [Fools' Paradise \(REMIX\)](https://open.spotify.com/album/61AH0IDsp5ncBLVSXfqMWI) | 2:55 |
+| 160 | [Broken Tree \- New Version 2026](https://open.spotify.com/track/0gcsaWzrLD2JYKISJqfAWs) | [The Insomnia Night](https://open.spotify.com/artist/1kf6je9RrHLLxg5ocFLVbD) | [Broken Tree \(New Version 2026\)](https://open.spotify.com/album/6OYCNk4anxofgnLcnHAs5C) | 2:56 |
+| 161 | [I wish I](https://open.spotify.com/track/6884yrlMpyJo6is1xVLfCu) | [Jesse Langley](https://open.spotify.com/artist/2uEYRimjVZQnL5n4DVqWCo) | [I wish I](https://open.spotify.com/album/3MmYVhlY80iiT3JCWkYbs9) | 2:49 |
+| 162 | [HardTimesTimesTimes](https://open.spotify.com/track/2RtACPtJIOptw2m7nsU6De) | [Roses!Hands!](https://open.spotify.com/artist/2IIPLXX4gc8oKR37sOsa9o), [yukigloom](https://open.spotify.com/artist/6JGwAjF1SceQb8y5mMVuha) | [HardTimesTimesTimes](https://open.spotify.com/album/7d9PFJkDJAm2pXD6VWbuen) | 3:04 |
+| 163 | [Money & Power](https://open.spotify.com/track/7FLNhnSboUnPj6sv6Ue1LN) | [Cuzzo Guapp](https://open.spotify.com/artist/50SKfJ8vhjgbfbep2ogHgC) | [Money & Power](https://open.spotify.com/album/3TqrmqVxiOsFZqZaclE66l) | 2:00 |
+| 164 | [Arcoiris de Cartón](https://open.spotify.com/track/1LzVsFQfCqPtspGD7Zkg0x) | [Alcoholicos no Anónimos](https://open.spotify.com/artist/3p1dlkeMR0KmUKLnpQ1QgO) | [Arcoiris de Cartón](https://open.spotify.com/album/3lBtgA3Oeu8GBtwZXXkSpA) | 4:03 |
+| 165 | [Blissful Ignorance](https://open.spotify.com/track/4GigUQE6JbV01h0acnhk5T) | [Sunsetting Jody](https://open.spotify.com/artist/5pjHTmBqwY70ZilD0lBqVZ) | [Blissful Ignorance](https://open.spotify.com/album/00t6AX6AB74EWOjRwSJ4wy) | 5:50 |
+| 166 | [Cool](https://open.spotify.com/track/0hdL3VEAnmVyciv3lHfQS6) | [Tim Allan](https://open.spotify.com/artist/1PAvHNGevlHvYXRC5JityS) | [Cool](https://open.spotify.com/album/0Sj9JpVp0uGhG3qVgkb6pF) | 2:45 |
+| 167 | [Dead to You](https://open.spotify.com/track/5EifID6AFJN7vgQAstohst) | [Andrew Van Garratt](https://open.spotify.com/artist/6VaIdfjQNk9VVojLRHgejA) | [Ride into the Sun](https://open.spotify.com/album/6qBq7CfLc85EuKR0i88VSr) | 2:36 |
+| 168 | [Hold On](https://open.spotify.com/track/4nHAlevOzDESGvt8BmqGaR) | [AMPED](https://open.spotify.com/artist/1TyV4s1sK0rXYz1fj3JGHy), [Andrew Van Garratt](https://open.spotify.com/artist/6VaIdfjQNk9VVojLRHgejA), [Matt Hyde](https://open.spotify.com/artist/2cj1YYFNKyjRjAX9SWdAWb) | [Alt Rock](https://open.spotify.com/album/70tXmO9XBZJCVy7ZML42g1) | 2:05 |
+| 169 | [Ghost of Paris Square](https://open.spotify.com/track/45LOcDxw9QwI3brWr7SgY1) | [Continental Lovers](https://open.spotify.com/artist/6cc52xhf2jcAUXOnAPdI6K) | [Ghost of Paris Square](https://open.spotify.com/album/2GZQ6y16qXyF2syESWCr1C) | 3:36 |
 
-Snapshot ID: `AAANvyde7r2M5gQn8/MO2UQ4Q2AAjHaA`
+Snapshot ID: `AAANyrYSoElUPanJYUl4DfEmkj6JK5ME`

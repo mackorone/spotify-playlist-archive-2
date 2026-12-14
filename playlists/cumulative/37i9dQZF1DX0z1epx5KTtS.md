@@ -2,7 +2,7 @@
 
 ### [Coupé Décalé](https://open.spotify.com/playlist/37i9dQZF1DX0z1epx5KTtS)
 
-> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : Rémy Adan
+> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : KOMMANDER SAMO
 
 330 songs - 17 hr 43 min
 

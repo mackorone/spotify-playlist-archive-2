@@ -25994,7 +25994,7 @@
       ],
       "date_added": "2026-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 221800,
       "name": "No Epilogue",
       "url": "https://open.spotify.com/track/3hGtbgqDrLBS6CeOpWiEuX"
@@ -59882,6 +59882,24 @@
       "duration_ms": 239025,
       "name": "\u540d\u3082\u306a\u3044\u82b1",
       "url": "https://open.spotify.com/track/2mdrMOnGvyo6fHkm0yBUKw"
+    },
+    {
+      "album": {
+        "name": "\u540d\u3082\u7121\u304d\u8a69\u4eba\u306e\u3088\u3046\u306b",
+        "url": "https://open.spotify.com/album/0W8gIvU8og5WuOA3qmPkYh"
+      },
+      "artists": [
+        {
+          "name": "Mika Nakashima",
+          "url": "https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275186,
+      "name": "\u540d\u3082\u7121\u304d\u8a69\u4eba\u306e\u3088\u3046\u306b",
+      "url": "https://open.spotify.com/track/4HDVkSfLcX9HZUO7wTP5YA"
     },
     {
       "album": {

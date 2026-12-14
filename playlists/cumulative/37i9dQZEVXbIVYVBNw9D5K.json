@@ -3612,7 +3612,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 264312,
       "name": "A\u015fk\u0131n Beni Ba\u015ftan Yazar - A.B.B.Y.",
       "url": "https://open.spotify.com/track/7FlPrQB6Bd8ioCGQDFQBJg"
@@ -24375,6 +24375,28 @@
     },
     {
       "album": {
+        "name": "1",
+        "url": "https://open.spotify.com/album/3j9PJGBzDOIyjaKzlgv4ZF"
+      },
+      "artists": [
+        {
+          "name": "KAVAK",
+          "url": "https://open.spotify.com/artist/24OGdBr3r58ksMLJkMXZZY"
+        },
+        {
+          "name": "BAKAN",
+          "url": "https://open.spotify.com/artist/3pELTNcBXbfHktNPFTUsNW"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112574,
+      "name": "PIONEER",
+      "url": "https://open.spotify.com/track/4bgJhSS0oGtdBNIGF0IN3X"
+    },
+    {
+      "album": {
         "name": "Kara Tiyatro",
         "url": "https://open.spotify.com/album/2XAdcXHwb3SnZLmr0z2eTe"
       },
@@ -25382,7 +25404,7 @@
       ],
       "date_added": "2026-03-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 179657,
       "name": "R\u00fcya Gibiydin",
       "url": "https://open.spotify.com/track/4JHGcwZZo5yodlq5qQbSQw"
@@ -26034,7 +26056,7 @@
       ],
       "date_added": "2026-02-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 210275,
       "name": "Sana Ra\u011fmen",
       "url": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH"

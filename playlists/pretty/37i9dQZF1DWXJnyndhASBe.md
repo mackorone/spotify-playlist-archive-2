@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 
 > Największe rapowe kawałki w tej chwili\. Cover: Young Multi
 
-[Spotify](https://open.spotify.com/user/spotify) - 572,327 likes - 50 songs - 2 hr 16 min
+[Spotify](https://open.spotify.com/user/spotify) - 572,310 likes - 50 songs - 2 hr 16 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Gourmet](https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu) | [Young Multi](https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI) | [Lost Media](https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2) | 3:06 |
+| 1 | [Gourmet](https://open.spotify.com/track/08Cb8VJTZTpE8Me8mn3tcu) | [Young Multi](https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI), [Bedoes 2115](https://open.spotify.com/artist/0LX2VNf5w4iOHW1yyIqb74) | [Lost Media](https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2) | 3:06 |
 | 2 | [WSZYSTKO GUCCI](https://open.spotify.com/track/0Gc6Kjj627jdQtgNIOPlDK) | [White 2115](https://open.spotify.com/artist/4nPxrGG7k7aEKmNLsfX4cd), [PMBTZ](https://open.spotify.com/artist/4fcXi70KndQt7IIKn9327O) | [WSZYSTKO GUCCI](https://open.spotify.com/album/3JImV3KQ3zGulbr7xS38he) | 2:59 |
 | 3 | [ATLANTA](https://open.spotify.com/track/14UwnRa77ODWZdrTwHj3Rw) | [SVM!R](https://open.spotify.com/artist/4K8wRpyAE3Cwq4q5Jpgpdh), [Offset](https://open.spotify.com/artist/4DdkRBBYG6Yk9Ka8tdJ9BW) | [NO COMPETITION](https://open.spotify.com/album/1DYqZL9iHzjOHSew41vCnk) | 2:09 |
 | 4 | [GDZIE SIĘ PODZIAŁ TEN CAŁY S̶A̶Y̶1̶0̶?](https://open.spotify.com/track/5KclbrJjTJtLRmDzqxgeVd) | [Chivas](https://open.spotify.com/artist/1fZAAHNWdSM5gqbi9o5iEA) | [GDZIE SIĘ PODZIAŁ TEN CAŁY S̶A̶Y̶1̶0̶?](https://open.spotify.com/album/38diootTZBjGiGGJ9RvfrM) | 2:01 |
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJnyndhASBe.md) - [plain]
 | 8 | [OMG](https://open.spotify.com/track/7ehmRiRvZVlGrauaFxRIJY) | [Kizo](https://open.spotify.com/artist/2IHoZ3RrDJIikMRsYgHjhy), [rów babicze](https://open.spotify.com/artist/7G7Cn1swPVhPV4V3PNNXP1), [BeMelo](https://open.spotify.com/artist/58n40EtcUlarXICnPb9ohx) | [OMG](https://open.spotify.com/album/6K8VcKwZfiMC2dYQoQXR0q) | 2:48 |
 | 9 | [patrz mi w oczy](https://open.spotify.com/track/5TAKizAe7e555t0c4kYAkZ) | [MIÜ](https://open.spotify.com/artist/5NpwJ9XcZH35RxF2PUIqs2), [Ania Dąbrowska](https://open.spotify.com/artist/7008bv4QLo6eziuxszbjqO) | [patrz mi w oczy](https://open.spotify.com/album/6Xqlbu6CRPsD7wqCWfZVrB) | 4:07 |
 | 10 | [RIP MACIAS](https://open.spotify.com/track/0VpDb6gdokdRohEpMnzVrl) | [Macias](https://open.spotify.com/artist/7zdVXqEouAJwLWJBVLxYho), [White Widow](https://open.spotify.com/artist/1KyVviwmYP83FyOApt86K0) | [RIP MACIAS](https://open.spotify.com/album/4jTQ8v2SLXsfzOPgdqvY5X) | 2:46 |
-| 11 | [JB](https://open.spotify.com/track/7hO6df5phqj8eLNqL0ecid) | [Young Multi](https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI) | [Lost Media](https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2) | 3:21 |
+| 11 | [JB](https://open.spotify.com/track/7hO6df5phqj8eLNqL0ecid) | [Young Multi](https://open.spotify.com/artist/5CkZIA3WpaEFxp0wSjMzRI), [bambi](https://open.spotify.com/artist/5ic8bWWvZHWf0dDBi9ThNk) | [Lost Media](https://open.spotify.com/album/75RssKh5YwmTkNsgpnqZb2) | 3:21 |
 | 12 | [Mami](https://open.spotify.com/track/1xG1EfiLnu8cMfEVVpMWpY) | [730 Huncho](https://open.spotify.com/artist/7li6R0hKFXu7496e0Yialv), [Malik Montana](https://open.spotify.com/artist/1Kjs5u8GQf6zCFdTj6SI9E), [WIKTOR](https://open.spotify.com/artist/41SecAZJsj3EFDiiO8FpXN), [CrackHouse](https://open.spotify.com/artist/0VUlwZP3CE5Nfjz1fYJxVr) | [Mami](https://open.spotify.com/album/1xa9mbJzckuBf0qkel53lX) | 2:52 |
 | 13 | [MEGAN FOX](https://open.spotify.com/track/2Ip97var8w0vjX18hJ2wnS) | [Young Igi](https://open.spotify.com/artist/1yq2JzsqbzFbJ1B7wGOXLc), [Mercury](https://open.spotify.com/artist/65KzmKTmARM8EBVoxki2gn), [Worek](https://open.spotify.com/artist/00o5eWNk5MqreQLbngsikb) | [MEGAN FOX](https://open.spotify.com/album/47wWVRNlRGc1VqbOvie7We) | 2:21 |
 | 14 | [Poeta Patus](https://open.spotify.com/track/5B5hlYpN13280Xyp3Aniar) | [Białas](https://open.spotify.com/artist/2ufQfSFDFXfMS7MEMzdGZE), [Kaz Bałagane](https://open.spotify.com/artist/2GzZAv52VCMdVli7QzkteT), [Lanek](https://open.spotify.com/artist/7afPAbg5jb45KFUSnHIMFG) | [Poeta Patus](https://open.spotify.com/album/12zyS3xEitijhz9w99Kf4b) | 2:37 |

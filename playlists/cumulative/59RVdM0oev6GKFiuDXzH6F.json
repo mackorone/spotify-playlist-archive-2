@@ -23223,6 +23223,24 @@
     },
     {
       "album": {
+        "name": "Toxic",
+        "url": "https://open.spotify.com/album/6CmPAEwUKF8s0NeFihjwj1"
+      },
+      "artists": [
+        {
+          "name": "SHAY SOVA",
+          "url": "https://open.spotify.com/artist/5CsF56OwZ5XDYzG5LDU1Uj"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165217,
+      "name": "Toxic",
+      "url": "https://open.spotify.com/track/4bzxaydiAyZpk6d5JWJOOJ"
+    },
+    {
+      "album": {
         "name": "Trankilo",
         "url": "https://open.spotify.com/album/47NHp2yScKctstDmFbZyTt"
       },

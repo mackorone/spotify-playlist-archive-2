@@ -1,6 +1,6 @@
 {
   "description": "Coloque a bota e o ch\u00e1peu que hoje o trabalho vai render!",
-  "num_followers": 414840,
+  "num_followers": 414787,
   "original_name": "Sertanejo no Trabalho",
   "owner": {
     "name": "Spotify",
@@ -355,18 +355,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Milu",
-        "url": "https://open.spotify.com/album/3oqVZoqdqNmaSQkJF9mMfI"
+        "name": "N\u00e3o Fala N\u00e3o pra Mim",
+        "url": "https://open.spotify.com/album/6ARrHdaTbtLGCYzs5ZGrHG"
       },
       "artists": [
         {
-          "name": "Gusttavo Lima",
-          "url": "https://open.spotify.com/artist/7MiDcPa6UiV3In7lIM71IN"
+          "name": "Humberto & Ronaldo",
+          "url": "https://open.spotify.com/artist/1zEo6Fk1iaaOYFlFPBHCFn"
+        },
+        {
+          "name": "Jerry Smith",
+          "url": "https://open.spotify.com/artist/6OpOg5HVCc8xVf7OVrd5Fk"
         }
       ],
-      "duration_ms": 224997,
-      "name": "Milu",
-      "url": "https://open.spotify.com/track/1nqaSoiLuqevDes4S18sO7"
+      "duration_ms": 196613,
+      "name": "N\u00e3o Fala N\u00e3o pra Mim",
+      "url": "https://open.spotify.com/track/0PaAB17axL9hn88mHiw8g0"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -403,22 +407,34 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "N\u00e3o Fala N\u00e3o pra Mim",
-        "url": "https://open.spotify.com/album/6ARrHdaTbtLGCYzs5ZGrHG"
+        "name": "Milu",
+        "url": "https://open.spotify.com/album/3oqVZoqdqNmaSQkJF9mMfI"
       },
       "artists": [
         {
-          "name": "Humberto & Ronaldo",
-          "url": "https://open.spotify.com/artist/1zEo6Fk1iaaOYFlFPBHCFn"
-        },
-        {
-          "name": "Jerry Smith",
-          "url": "https://open.spotify.com/artist/6OpOg5HVCc8xVf7OVrd5Fk"
+          "name": "Gusttavo Lima",
+          "url": "https://open.spotify.com/artist/7MiDcPa6UiV3In7lIM71IN"
         }
       ],
-      "duration_ms": 196613,
-      "name": "N\u00e3o Fala N\u00e3o pra Mim",
-      "url": "https://open.spotify.com/track/0PaAB17axL9hn88mHiw8g0"
+      "duration_ms": 224997,
+      "name": "Milu",
+      "url": "https://open.spotify.com/track/1nqaSoiLuqevDes4S18sO7"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Singular",
+        "url": "https://open.spotify.com/album/5fE7n160Z91dVGHQaAS0qo"
+      },
+      "artists": [
+        {
+          "name": "Loubet",
+          "url": "https://open.spotify.com/artist/6DtpcJP3QBgHfte3eKzUCI"
+        }
+      ],
+      "duration_ms": 230943,
+      "name": "Singular",
+      "url": "https://open.spotify.com/track/1seYL4Yk6U2mGLm41uoxoE"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -439,22 +455,6 @@
       "duration_ms": 279810,
       "name": "O Que Houve? - Ao Vivo",
       "url": "https://open.spotify.com/track/6fDadQZ5QlZgYqpZhDfwek"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "Singular",
-        "url": "https://open.spotify.com/album/5fE7n160Z91dVGHQaAS0qo"
-      },
-      "artists": [
-        {
-          "name": "Loubet",
-          "url": "https://open.spotify.com/artist/6DtpcJP3QBgHfte3eKzUCI"
-        }
-      ],
-      "duration_ms": 230943,
-      "name": "Singular",
-      "url": "https://open.spotify.com/track/1seYL4Yk6U2mGLm41uoxoE"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Esquece o Mundo L\u00e1 Fora (Ao Vivo | Deluxe)",
-        "url": "https://open.spotify.com/album/0wQ5Sn6RU4yL6WpeiWSaBN"
-      },
-      "artists": [
-        {
-          "name": "Z\u00e9 Neto & Cristiano",
-          "url": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
-        }
-      ],
-      "duration_ms": 136977,
-      "name": "A Gente Continua - Ao Vivo",
-      "url": "https://open.spotify.com/track/53TSKwq0ZmtT3UYUHZF9Vh"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Dona Maria",
         "url": "https://open.spotify.com/album/1uqofIktCiIpJZBitA6aur"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 187998,
       "name": "Dona Maria",
       "url": "https://open.spotify.com/track/0dGqIEsFN3KakdPCMkgjre"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Esquece o Mundo L\u00e1 Fora (Ao Vivo | Deluxe)",
+        "url": "https://open.spotify.com/album/0wQ5Sn6RU4yL6WpeiWSaBN"
+      },
+      "artists": [
+        {
+          "name": "Z\u00e9 Neto & Cristiano",
+          "url": "https://open.spotify.com/artist/487N2T9nIPEHrlTZLL3SQs"
+        }
+      ],
+      "duration_ms": 136977,
+      "name": "A Gente Continua - Ao Vivo",
+      "url": "https://open.spotify.com/track/53TSKwq0ZmtT3UYUHZF9Vh"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -755,22 +755,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Ter Amigos \u00c9 Melhor Que Ter Dinheiro, Vol. 1 (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3R8CMeFQ1xbdFDCCIblgqn"
+        "name": "Aqui Em Casa (ao Vivo)",
+        "url": "https://open.spotify.com/album/2L73yL2BUVtnwlEVr4AJHH"
       },
       "artists": [
         {
-          "name": "Z\u00e9 Ricardo & Thiago",
-          "url": "https://open.spotify.com/artist/4ZUahcHoVxr4lsrfdmhjhV"
+          "name": "Maiara & Maraisa",
+          "url": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
         },
         {
-          "name": "Z\u00e9 Neto & Cristiano",
-          "url": "https://open.spotify.com/artist/6mMiBGWEX1sb0Ei0ofUqeg"
+          "name": "Dilsinho",
+          "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
         }
       ],
-      "duration_ms": 162464,
-      "name": "Quem \u00c9 Seu Favorito - Ao Vivo",
-      "url": "https://open.spotify.com/track/7h4XA0Kz2YCKAJNYSdJVdd"
+      "duration_ms": 168080,
+      "name": "Libera Ela - Ao Vivo",
+      "url": "https://open.spotify.com/track/0SJtvFn4vqgJPscSbEPaql"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -791,22 +791,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Aqui Em Casa (ao Vivo)",
-        "url": "https://open.spotify.com/album/2L73yL2BUVtnwlEVr4AJHH"
+        "name": "Ter Amigos \u00c9 Melhor Que Ter Dinheiro, Vol. 1 (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3R8CMeFQ1xbdFDCCIblgqn"
       },
       "artists": [
         {
-          "name": "Maiara & Maraisa",
-          "url": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
+          "name": "Z\u00e9 Ricardo & Thiago",
+          "url": "https://open.spotify.com/artist/4ZUahcHoVxr4lsrfdmhjhV"
         },
         {
-          "name": "Dilsinho",
-          "url": "https://open.spotify.com/artist/4NUePmzDvCYqilXBFa91Hg"
+          "name": "Z\u00e9 Neto & Cristiano",
+          "url": "https://open.spotify.com/artist/6mMiBGWEX1sb0Ei0ofUqeg"
         }
       ],
-      "duration_ms": 168080,
-      "name": "Libera Ela - Ao Vivo",
-      "url": "https://open.spotify.com/track/0SJtvFn4vqgJPscSbEPaql"
+      "duration_ms": 162464,
+      "name": "Quem \u00c9 Seu Favorito - Ao Vivo",
+      "url": "https://open.spotify.com/track/7h4XA0Kz2YCKAJNYSdJVdd"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1151,6 +1151,22 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
+        "name": "Jenifer",
+        "url": "https://open.spotify.com/album/6YwWXICxS8FALgq3cZclsH"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Diniz",
+          "url": "https://open.spotify.com/artist/3WQ1s2QFvL6crxBvrVhwzj"
+        }
+      ],
+      "duration_ms": 160640,
+      "name": "Jenifer",
+      "url": "https://open.spotify.com/track/5ixqGGFu0hdHfErdp32QwT"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
         "name": "Continua, Vol. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/7mcHPmUUdA3O8JjnVkKjxe"
       },
@@ -1167,22 +1183,6 @@
       "duration_ms": 168380,
       "name": "C\u00ea N\u00e3o Me Superou - Ao Vivo",
       "url": "https://open.spotify.com/track/7zmS0vPbWg2k6sfL3uqrGD"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
-        "name": "Jenifer",
-        "url": "https://open.spotify.com/album/6YwWXICxS8FALgq3cZclsH"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Diniz",
-          "url": "https://open.spotify.com/artist/3WQ1s2QFvL6crxBvrVhwzj"
-        }
-      ],
-      "duration_ms": 160640,
-      "name": "Jenifer",
-      "url": "https://open.spotify.com/track/5ixqGGFu0hdHfErdp32QwT"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1503,22 +1503,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Agora \u00c9 Que S\u00e3o Elas 2 (Ao Vivo | Ac\u00fastico)",
-        "url": "https://open.spotify.com/album/2NLcvAUpdh2P3iIZxiEbs4"
-      },
-      "artists": [
-        {
-          "name": "Maiara & Maraisa",
-          "url": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
-        }
-      ],
-      "duration_ms": 211456,
-      "name": "Quem Foi Que Soprou - Ao Vivo | Ac\u00fastico",
-      "url": "https://open.spotify.com/track/5GiGLOHzFcYiy3qIZKr7EL"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Noites Frustradas (Ao Vivo)",
         "url": "https://open.spotify.com/album/2pr2utTIV4RJNcrI7fafEv"
       },
@@ -1535,6 +1519,22 @@
       "duration_ms": 196662,
       "name": "Noites Frustradas - Ao Vivo",
       "url": "https://open.spotify.com/track/5sby99lbxTE3F2RA3YWGyM"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Agora \u00c9 Que S\u00e3o Elas 2 (Ao Vivo | Ac\u00fastico)",
+        "url": "https://open.spotify.com/album/2NLcvAUpdh2P3iIZxiEbs4"
+      },
+      "artists": [
+        {
+          "name": "Maiara & Maraisa",
+          "url": "https://open.spotify.com/artist/59jlthNnbmim5l9tmNA7se"
+        }
+      ],
+      "duration_ms": 211456,
+      "name": "Quem Foi Que Soprou - Ao Vivo | Ac\u00fastico",
+      "url": "https://open.spotify.com/track/5GiGLOHzFcYiy3qIZKr7EL"
     },
     {
       "added_at": "2026-01-16 03:03:24",
@@ -1615,22 +1615,6 @@
     {
       "added_at": "2026-01-16 03:03:24",
       "album": {
-        "name": "Ep do Esticado",
-        "url": "https://open.spotify.com/album/2W5RTUgb6y3IrpJsf7l6JG"
-      },
-      "artists": [
-        {
-          "name": "Jonas Esticado",
-          "url": "https://open.spotify.com/artist/22jNvLBrXGKr4CcV2tw8Ag"
-        }
-      ],
-      "duration_ms": 176734,
-      "name": "Contr\u00e1rio",
-      "url": "https://open.spotify.com/track/76NzI3TmJCAvw28nB3EGk2"
-    },
-    {
-      "added_at": "2026-01-16 03:03:24",
-      "album": {
         "name": "Se \u00e9 pra Gente Ficar (feat. Wesley Safad\u00e3o)",
         "url": "https://open.spotify.com/album/708cNliAxiocHBCsFZCbIy"
       },
@@ -1647,6 +1631,22 @@
       "duration_ms": 176236,
       "name": "Se \u00e9 pra Gente Ficar (feat. Wesley Safad\u00e3o)",
       "url": "https://open.spotify.com/track/6X5jBkAFu7HE3jigdoVW3r"
+    },
+    {
+      "added_at": "2026-01-16 03:03:24",
+      "album": {
+        "name": "Ep do Esticado",
+        "url": "https://open.spotify.com/album/2W5RTUgb6y3IrpJsf7l6JG"
+      },
+      "artists": [
+        {
+          "name": "Jonas Esticado",
+          "url": "https://open.spotify.com/artist/22jNvLBrXGKr4CcV2tw8Ag"
+        }
+      ],
+      "duration_ms": 176734,
+      "name": "Contr\u00e1rio",
+      "url": "https://open.spotify.com/track/76NzI3TmJCAvw28nB3EGk2"
     },
     {
       "added_at": "2026-01-16 03:03:24",

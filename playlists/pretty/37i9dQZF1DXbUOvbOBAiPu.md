@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbUOvbOBAiPu.md) - [plain]
 
 > New music from Justice x Djo, Ão, SCH, ISHA & SEAN MACSON, Bebe Rexha & more  ...
 
-[Spotify](https://open.spotify.com/user/spotify) - 55,356 likes - 99 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 55,354 likes - 99 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

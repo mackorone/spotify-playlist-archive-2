@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 
 > The best new Christmas tracks of all Christian, Gospel, Worship & Inspirational music genres! Cover: Kirk Franklin
 
-[Spotify](https://open.spotify.com/user/spotify) - 377,721 likes - 179 songs - 11 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 377,920 likes - 179 songs - 11 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -185,7 +185,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVtgG63SDdt8.md) - [plain]
 | 175 | [Gift](https://open.spotify.com/track/1IQaP679udNbSAXFY4eLlr) | [M!ro](https://open.spotify.com/artist/5Paxt1R3K736l20tpIMcZd), [GON](https://open.spotify.com/artist/5ObY95BVHpAC6Duf7tF8Y4) | [Gift](https://open.spotify.com/album/3MrMUPxLakuA6NF7kdQxg4) | 2:40 |
 | 176 | [Joyful Joyful](https://open.spotify.com/track/7w8Yz6Wq7JFZhBiiSKTIrb) | [ash wiseman](https://open.spotify.com/artist/1ajtUdfdUZ7ZDTKRpWEOVm), [Jordynne Bently](https://open.spotify.com/artist/4F21dpaSwSKbFFa1MiDjyO) | [Joyful Joyful](https://open.spotify.com/album/58GiXgshHNpd87M0YI0mND) | 3:30 |
 | 177 | [Mighty God in a Manger](https://open.spotify.com/track/6uM3MTAXr8rJc4m8Qq3Bvh) | [Ezra Worship Initiative](https://open.spotify.com/artist/76SEQ0L082LoC88xLKpNyF), [Ada Riggs](https://open.spotify.com/artist/0d5soHdibEIJqoiX6G9dPq) | [Mighty God in a Manger](https://open.spotify.com/album/6LO4hnGAYT5cDtwC6izCNX) | 3:54 |
-| 178 | [Go Tell It On The Mountain](https://open.spotify.com/track/2ymu2s7R2zrLvulm3pCb1K) | [RED Hands](https://open.spotify.com/artist/71NpTPgQYCxTExcd2n6UT4) | [Go Tell It On The Mountain](https://open.spotify.com/album/6U0evaoCMhk2gsaA3BxCiL) | 5:28 |
+| 178 | [Go Tell It On The Mountain](https://open.spotify.com/track/2ymu2s7R2zrLvulm3pCb1K) | [RED Hands](https://open.spotify.com/artist/71NpTPgQYCxTExcd2n6UT4) | [Go Tell It On The Mountain](https://open.spotify.com/album/6U0evaoCMhk2gsaA3BxCiL) | 5:23 |
 | 179 | [Have Yourself a Merry Little Christmas](https://open.spotify.com/track/4CY7nKvfckFRnWRzSeMbdp) | [Kylie Odetta](https://open.spotify.com/artist/2meUQKRm9yos5hbsWl9TRq), [Steven Galloway](https://open.spotify.com/artist/76l7a6vAKAEugVy6ZlG3lJ), [Kmo](https://open.spotify.com/artist/4x6EerCYqfV4TAEaE386ly) | [Have Yourself a Merry Little Christmas](https://open.spotify.com/album/1y5VyfXvdE1IRNKhMByOCE) | 4:23 |
 
 Snapshot ID: `AAAAAJ4WfUZAOiI5nNAmpAs+saZLHTvH`

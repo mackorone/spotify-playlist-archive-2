@@ -1,6 +1,6 @@
 {
   "description": "Best EQUAL tracks from 2026 as determined by our editors. Cover: AD\u00c9LA",
-  "num_followers": 1017128,
+  "num_followers": 1017039,
   "original_name": "Best of EQUAL 2026",
   "owner": {
     "name": "Spotify",
@@ -419,22 +419,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Pair of Dice",
-        "url": "https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL"
-      },
-      "artists": [
-        {
-          "name": "Sierra Ferrell",
-          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
-        }
-      ],
-      "duration_ms": 269833,
-      "name": "Pair of Dice",
-      "url": "https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "Mill\u00e9nium",
         "url": "https://open.spotify.com/album/2ouSVI0YALXE1GjD1pHoot"
       },
@@ -451,22 +435,18 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Talk To Me, Zara",
-        "url": "https://open.spotify.com/album/5geHXgOaOjbB15V5Yx1bqM"
+        "name": "Pair of Dice",
+        "url": "https://open.spotify.com/album/0KLVzJ7M9BUmVrj8Ic5CHL"
       },
       "artists": [
         {
-          "name": "Robyn",
-          "url": "https://open.spotify.com/artist/6UE7nl9mha6s8z0wFQFIZ2"
-        },
-        {
-          "name": "Zara Larsson",
-          "url": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
+          "name": "Sierra Ferrell",
+          "url": "https://open.spotify.com/artist/3oVcF3VdpMuvMvLLyHPT4t"
         }
       ],
-      "duration_ms": 193350,
-      "name": "Talk To Me, Zara",
-      "url": "https://open.spotify.com/track/58bQU5JRk0sBMUMdRy7sjk"
+      "duration_ms": 269833,
+      "name": "Pair of Dice",
+      "url": "https://open.spotify.com/track/0SIaQRxv2uyjjeWP8PV7uj"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -487,6 +467,26 @@
       "duration_ms": 205714,
       "name": "Bottles & Lights",
       "url": "https://open.spotify.com/track/5SmgfoGrzf8y6FWvQtBhlt"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Talk To Me, Zara",
+        "url": "https://open.spotify.com/album/5geHXgOaOjbB15V5Yx1bqM"
+      },
+      "artists": [
+        {
+          "name": "Robyn",
+          "url": "https://open.spotify.com/artist/6UE7nl9mha6s8z0wFQFIZ2"
+        },
+        {
+          "name": "Zara Larsson",
+          "url": "https://open.spotify.com/artist/1Xylc3o4UrD53lo9CvFvVg"
+        }
+      ],
+      "duration_ms": 193350,
+      "name": "Talk To Me, Zara",
+      "url": "https://open.spotify.com/track/58bQU5JRk0sBMUMdRy7sjk"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -583,22 +583,6 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
-        "name": "Day and Night",
-        "url": "https://open.spotify.com/album/1XWFzAYlF1ihMFPU4a9YQg"
-      },
-      "artists": [
-        {
-          "name": "Carly Rae Jepsen",
-          "url": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
-        }
-      ],
-      "duration_ms": 252185,
-      "name": "After All",
-      "url": "https://open.spotify.com/track/26UOQcB5QI7hzmSIz4ewol"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
         "name": "Camino a un Sue\u00f1o 2025 (En Vivo)",
         "url": "https://open.spotify.com/album/2aauaeBkAWYx4ghDcjND3k"
       },
@@ -615,6 +599,22 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
+        "name": "Day and Night",
+        "url": "https://open.spotify.com/album/1XWFzAYlF1ihMFPU4a9YQg"
+      },
+      "artists": [
+        {
+          "name": "Carly Rae Jepsen",
+          "url": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"
+        }
+      ],
+      "duration_ms": 252185,
+      "name": "After All",
+      "url": "https://open.spotify.com/track/26UOQcB5QI7hzmSIz4ewol"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
         "name": "Rehab - Spotify Singles",
         "url": "https://open.spotify.com/album/5ryoNuIzvgmHGm1mswYtq2"
       },
@@ -627,6 +627,26 @@
       "duration_ms": 262198,
       "name": "Rehab - Spotify Singles",
       "url": "https://open.spotify.com/track/2zohPykSNrLEahqVi3gKfu"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "Mudd Na Sajna",
+        "url": "https://open.spotify.com/album/5oNufrn0Td0leLDHIWw6w7"
+      },
+      "artists": [
+        {
+          "name": "Madhubanti Bagchi",
+          "url": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
+        },
+        {
+          "name": "Siddharth Amit Bhavsar",
+          "url": "https://open.spotify.com/artist/2DQZm7ErqpqiT4nxF9i4a2"
+        }
+      ],
+      "duration_ms": 232456,
+      "name": "Mudd Na Sajna",
+      "url": "https://open.spotify.com/track/4feeZH5iAQjvKhWyoXNVLT"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -659,26 +679,6 @@
       "duration_ms": 202086,
       "name": "Smartest Person in the Room",
       "url": "https://open.spotify.com/track/6VDE9z9Ld25UhlC9SXnbRX"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
-        "name": "Mudd Na Sajna",
-        "url": "https://open.spotify.com/album/5oNufrn0Td0leLDHIWw6w7"
-      },
-      "artists": [
-        {
-          "name": "Madhubanti Bagchi",
-          "url": "https://open.spotify.com/artist/4ojkMVHjuDZgDXSJy5qs2h"
-        },
-        {
-          "name": "Siddharth Amit Bhavsar",
-          "url": "https://open.spotify.com/artist/2DQZm7ErqpqiT4nxF9i4a2"
-        }
-      ],
-      "duration_ms": 232456,
-      "name": "Mudd Na Sajna",
-      "url": "https://open.spotify.com/track/4feeZH5iAQjvKhWyoXNVLT"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -771,6 +771,22 @@
     {
       "added_at": "2026-12-02 12:15:35",
       "album": {
+        "name": "GI\u1eeeA M\u1ed8T V\u1ea0N NG\u01af\u1edcI",
+        "url": "https://open.spotify.com/album/74mqLtK9JQryMAJXt5Bcas"
+      },
+      "artists": [
+        {
+          "name": "Ph\u00f9ng Kh\u00e1nh Linh",
+          "url": "https://open.spotify.com/artist/23Gbd21nBxC1kCtcG2Cd0C"
+        }
+      ],
+      "duration_ms": 230631,
+      "name": "\u01af\u1edaC ANH TAN N\u00c1T CON TIM",
+      "url": "https://open.spotify.com/track/7dDbzI8ZchvQbrTHrpOUAA"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
         "name": "17",
         "url": "https://open.spotify.com/album/1NwCnD52aKO3isV3Zgqnqn"
       },
@@ -791,38 +807,6 @@
       "duration_ms": 165692,
       "name": "17",
       "url": "https://open.spotify.com/track/1H3ognNITW8bmuYl2BEdf1"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
-        "name": "GI\u1eeeA M\u1ed8T V\u1ea0N NG\u01af\u1edcI",
-        "url": "https://open.spotify.com/album/74mqLtK9JQryMAJXt5Bcas"
-      },
-      "artists": [
-        {
-          "name": "Ph\u00f9ng Kh\u00e1nh Linh",
-          "url": "https://open.spotify.com/artist/23Gbd21nBxC1kCtcG2Cd0C"
-        }
-      ],
-      "duration_ms": 230631,
-      "name": "\u01af\u1edaC ANH TAN N\u00c1T CON TIM",
-      "url": "https://open.spotify.com/track/7dDbzI8ZchvQbrTHrpOUAA"
-    },
-    {
-      "added_at": "2026-12-02 12:15:35",
-      "album": {
-        "name": "\"forever\"",
-        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
-      },
-      "artists": [
-        {
-          "name": "Alicia Moffet",
-          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
-        }
-      ],
-      "duration_ms": 210263,
-      "name": "\"forever\"",
-      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
     },
     {
       "added_at": "2026-12-02 12:15:35",
@@ -855,6 +839,22 @@
       "duration_ms": 167400,
       "name": "OK",
       "url": "https://open.spotify.com/track/4Omankg1sEMCJEieJGduI8"
+    },
+    {
+      "added_at": "2026-12-02 12:15:35",
+      "album": {
+        "name": "\"forever\"",
+        "url": "https://open.spotify.com/album/03GwlzAfUKRGtr1jI8mSVK"
+      },
+      "artists": [
+        {
+          "name": "Alicia Moffet",
+          "url": "https://open.spotify.com/artist/5ph9A8j6xyDlLNZTqYgNV1"
+        }
+      ],
+      "duration_ms": 210263,
+      "name": "\"forever\"",
+      "url": "https://open.spotify.com/track/4gjGFK3zf2I3Rq6topLZQW"
     },
     {
       "added_at": "2026-12-02 12:15:35",

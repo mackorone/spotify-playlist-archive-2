@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242536,
+  "num_followers": 242571,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -43,22 +43,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "ADONAI",
-        "url": "https://open.spotify.com/album/72HelvzO1kLosfAqH5xbau"
-      },
-      "artists": [
-        {
-          "name": "RUA YOUNG",
-          "url": "https://open.spotify.com/artist/6i1jJEMjPbIki7mpvE0QQ1"
-        }
-      ],
-      "duration_ms": 167280,
-      "name": "ADONAI",
-      "url": "https://open.spotify.com/track/6T8KEJsD03OQenIa15lyP8"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Everything's Alright",
         "url": "https://open.spotify.com/album/1c466U2HmIaG2wX7lccQs9"
       },
@@ -79,42 +63,18 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "mourning 2 dancing",
-        "url": "https://open.spotify.com/album/4nbGCL267piZpeBJ7jQsFq"
+        "name": "ADONAI",
+        "url": "https://open.spotify.com/album/72HelvzO1kLosfAqH5xbau"
       },
       "artists": [
         {
-          "name": "Tenroc",
-          "url": "https://open.spotify.com/artist/2vjr6uTQVOzLdsNIWaqy2i"
-        },
-        {
-          "name": "Tori Kelly",
-          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
-        },
-        {
-          "name": "Jon Keith",
-          "url": "https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo"
+          "name": "RUA YOUNG",
+          "url": "https://open.spotify.com/artist/6i1jJEMjPbIki7mpvE0QQ1"
         }
       ],
-      "duration_ms": 164253,
-      "name": "mourning 2 dancing",
-      "url": "https://open.spotify.com/track/3T2vuPqaHbXLwegNZyeRVa"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Free",
-        "url": "https://open.spotify.com/album/0FYRjMtMzWco5zJoGyAnm6"
-      },
-      "artists": [
-        {
-          "name": "Capital Kings",
-          "url": "https://open.spotify.com/artist/3lTIrl4h1Vov8fDaNqXUof"
-        }
-      ],
-      "duration_ms": 148269,
-      "name": "Jesus Is Still Alright",
-      "url": "https://open.spotify.com/track/4GfUlHQHZCrovpKPxt4MR7"
+      "duration_ms": 167280,
+      "name": "ADONAI",
+      "url": "https://open.spotify.com/track/6T8KEJsD03OQenIa15lyP8"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -143,6 +103,46 @@
       "duration_ms": 184615,
       "name": "Not Hopeless - Rave Jesus Remix",
       "url": "https://open.spotify.com/track/4fv3X33MrT8sR3j2NFtOxd"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Free",
+        "url": "https://open.spotify.com/album/0FYRjMtMzWco5zJoGyAnm6"
+      },
+      "artists": [
+        {
+          "name": "Capital Kings",
+          "url": "https://open.spotify.com/artist/3lTIrl4h1Vov8fDaNqXUof"
+        }
+      ],
+      "duration_ms": 148269,
+      "name": "Jesus Is Still Alright",
+      "url": "https://open.spotify.com/track/4GfUlHQHZCrovpKPxt4MR7"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "mourning 2 dancing",
+        "url": "https://open.spotify.com/album/4nbGCL267piZpeBJ7jQsFq"
+      },
+      "artists": [
+        {
+          "name": "Tenroc",
+          "url": "https://open.spotify.com/artist/2vjr6uTQVOzLdsNIWaqy2i"
+        },
+        {
+          "name": "Tori Kelly",
+          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
+        },
+        {
+          "name": "Jon Keith",
+          "url": "https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo"
+        }
+      ],
+      "duration_ms": 164253,
+      "name": "mourning 2 dancing",
+      "url": "https://open.spotify.com/track/3T2vuPqaHbXLwegNZyeRVa"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -611,30 +611,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Move (Remixes)",
-        "url": "https://open.spotify.com/album/3Bl4P0Vz2KijX8BrGzOFcF"
-      },
-      "artists": [
-        {
-          "name": "LIN D",
-          "url": "https://open.spotify.com/artist/5LOZTJ6I1sTLRiK14eSWDr"
-        },
-        {
-          "name": "Gui Brazil",
-          "url": "https://open.spotify.com/artist/5UBTjAZHVXlnISDDkj7LVE"
-        },
-        {
-          "name": "Bruninho Music",
-          "url": "https://open.spotify.com/artist/0IoG0i1kOAShWTr534OXoH"
-        }
-      ],
-      "duration_ms": 112500,
-      "name": "Move - Gui Brazil & Bruninho Music Remix",
-      "url": "https://open.spotify.com/track/5irlMDKsADoAWrZM29bXYx"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Who You Say I Am (Reyer & Retain Remix)",
         "url": "https://open.spotify.com/album/22dmQnkbUY20t4qas1MSju"
       },
@@ -655,6 +631,30 @@
       "duration_ms": 203772,
       "name": "Who You Say I Am - Reyer & Retain Remix",
       "url": "https://open.spotify.com/track/3MEsc8g0qmBEFIWTtXEFBG"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Move (Remixes)",
+        "url": "https://open.spotify.com/album/3Bl4P0Vz2KijX8BrGzOFcF"
+      },
+      "artists": [
+        {
+          "name": "LIN D",
+          "url": "https://open.spotify.com/artist/5LOZTJ6I1sTLRiK14eSWDr"
+        },
+        {
+          "name": "Gui Brazil",
+          "url": "https://open.spotify.com/artist/5UBTjAZHVXlnISDDkj7LVE"
+        },
+        {
+          "name": "Bruninho Music",
+          "url": "https://open.spotify.com/artist/0IoG0i1kOAShWTr534OXoH"
+        }
+      ],
+      "duration_ms": 112500,
+      "name": "Move - Gui Brazil & Bruninho Music Remix",
+      "url": "https://open.spotify.com/track/5irlMDKsADoAWrZM29bXYx"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -803,22 +803,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Reflections",
-        "url": "https://open.spotify.com/album/6Kts569p0GmhI3LHDxcW1T"
-      },
-      "artists": [
-        {
-          "name": "JIMMY ROCK",
-          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
-        }
-      ],
-      "duration_ms": 192203,
-      "name": "Ooh Ahh (My Life Be Like)",
-      "url": "https://open.spotify.com/track/6bfjzHhSvfEfurwwRZ3Pv9"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "crown",
         "url": "https://open.spotify.com/album/25Gl0AEBTyVcLQsTaoQ6rP"
       },
@@ -831,6 +815,22 @@
       "duration_ms": 203500,
       "name": "crown",
       "url": "https://open.spotify.com/track/0kMKX9UfFMvZLC9jW6Zt9d"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Reflections",
+        "url": "https://open.spotify.com/album/6Kts569p0GmhI3LHDxcW1T"
+      },
+      "artists": [
+        {
+          "name": "JIMMY ROCK",
+          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
+        }
+      ],
+      "duration_ms": 192203,
+      "name": "Ooh Ahh (My Life Be Like)",
+      "url": "https://open.spotify.com/track/6bfjzHhSvfEfurwwRZ3Pv9"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1323,22 +1323,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Looking For Happiness",
-        "url": "https://open.spotify.com/album/6iBRlkDgkwWeVykaZvYFwp"
-      },
-      "artists": [
-        {
-          "name": "DJ Marcos Andre",
-          "url": "https://open.spotify.com/artist/65e0Jrglrzx2wsS0HQ6b61"
-        }
-      ],
-      "duration_ms": 143997,
-      "name": "Looking For Happiness",
-      "url": "https://open.spotify.com/track/7fktLtouR8Cf3ubsT9qJ8O"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Who I was",
         "url": "https://open.spotify.com/album/39X8Ifsedd7xzP8UMXDkWt"
       },
@@ -1355,6 +1339,22 @@
       "duration_ms": 208800,
       "name": "Who I Was",
       "url": "https://open.spotify.com/track/6u2GoNrEXLbirPpbAf9pJ2"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Looking For Happiness",
+        "url": "https://open.spotify.com/album/6iBRlkDgkwWeVykaZvYFwp"
+      },
+      "artists": [
+        {
+          "name": "DJ Marcos Andre",
+          "url": "https://open.spotify.com/artist/65e0Jrglrzx2wsS0HQ6b61"
+        }
+      ],
+      "duration_ms": 143997,
+      "name": "Looking For Happiness",
+      "url": "https://open.spotify.com/track/7fktLtouR8Cf3ubsT9qJ8O"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1395,6 +1395,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Set Me Free",
+        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
+      },
+      "artists": [
+        {
+          "name": "Kislaw",
+          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
+        }
+      ],
+      "duration_ms": 182120,
+      "name": "Set Me Free",
+      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Lifting Me Up",
         "url": "https://open.spotify.com/album/2nCMXBMDLq2fnfU023ebxM"
       },
@@ -1415,22 +1431,6 @@
       "duration_ms": 174193,
       "name": "Lifting Me Up",
       "url": "https://open.spotify.com/track/2fMmN8oXhD0IVRXPhOdId2"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Set Me Free",
-        "url": "https://open.spotify.com/album/7IOvT8ETGfgnVZz8Nu2qDX"
-      },
-      "artists": [
-        {
-          "name": "Kislaw",
-          "url": "https://open.spotify.com/artist/3TyDnNCINpwLxJiRbT6uuh"
-        }
-      ],
-      "duration_ms": 182120,
-      "name": "Set Me Free",
-      "url": "https://open.spotify.com/track/4aYgVf36gWXIXuCMANtqVm"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1555,6 +1555,30 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "GRACE OF GOD",
+        "url": "https://open.spotify.com/album/49ckozfEQnoxWzqcYvZMKc"
+      },
+      "artists": [
+        {
+          "name": "Hkmk",
+          "url": "https://open.spotify.com/artist/0Tze8Gw1ML0ApNSPytouXg"
+        },
+        {
+          "name": "GOSPEL DRILL",
+          "url": "https://open.spotify.com/artist/6yAw8fwJ63yyaCQMBz3W8n"
+        },
+        {
+          "name": "LOGDRUM.MP3",
+          "url": "https://open.spotify.com/artist/5210wpbS1RfkGrYyylRTgj"
+        }
+      ],
+      "duration_ms": 164000,
+      "name": "GRACE OF GOD - GOSPEL AMAPIANO",
+      "url": "https://open.spotify.com/track/6wWkqH634OUM6Hm2bwDtli"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Fall on Me (House Remix)",
         "url": "https://open.spotify.com/album/2HQQLzKrlKy0T6Z9VGciS7"
       },
@@ -1591,30 +1615,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "GRACE OF GOD",
-        "url": "https://open.spotify.com/album/49ckozfEQnoxWzqcYvZMKc"
-      },
-      "artists": [
-        {
-          "name": "Hkmk",
-          "url": "https://open.spotify.com/artist/0Tze8Gw1ML0ApNSPytouXg"
-        },
-        {
-          "name": "GOSPEL DRILL",
-          "url": "https://open.spotify.com/artist/6yAw8fwJ63yyaCQMBz3W8n"
-        },
-        {
-          "name": "LOGDRUM.MP3",
-          "url": "https://open.spotify.com/artist/5210wpbS1RfkGrYyylRTgj"
-        }
-      ],
-      "duration_ms": 164000,
-      "name": "GRACE OF GOD - GOSPEL AMAPIANO",
-      "url": "https://open.spotify.com/track/6wWkqH634OUM6Hm2bwDtli"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "FOREVER",
         "url": "https://open.spotify.com/album/4S80CkwQ8lpwX69leEAHat"
       },
@@ -1643,22 +1643,6 @@
       "duration_ms": 181671,
       "name": "HOLY",
       "url": "https://open.spotify.com/track/5h4hjkImb5c9ewpOiZIkU6"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Seen",
-        "url": "https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn"
-      },
-      "artists": [
-        {
-          "name": "WE ARE ONE",
-          "url": "https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd"
-        }
-      ],
-      "duration_ms": 216513,
-      "name": "Seen",
-      "url": "https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1699,6 +1683,22 @@
       "duration_ms": 178764,
       "name": "Medicine",
       "url": "https://open.spotify.com/track/55kS26xTTdBhQyMVbIlOHW"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Seen",
+        "url": "https://open.spotify.com/album/10wcPx1WEMKA7ch9MY1cxn"
+      },
+      "artists": [
+        {
+          "name": "WE ARE ONE",
+          "url": "https://open.spotify.com/artist/3c45wqHSEIsm43MNvb5Ifd"
+        }
+      ],
+      "duration_ms": 216513,
+      "name": "Seen",
+      "url": "https://open.spotify.com/track/389KvTzmyE1B7lSQfzva9n"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1771,26 +1771,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "S150",
-        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
-      },
-      "artists": [
-        {
-          "name": "KA2SH",
-          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
-        },
-        {
-          "name": "Lairos",
-          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
-        }
-      ],
-      "duration_ms": 194296,
-      "name": "Correr\u00e9 - Remix",
-      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Praise",
         "url": "https://open.spotify.com/album/407AveS1NrLvzxwqB2UQPI"
       },
@@ -1851,22 +1831,22 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Stand In Peace",
-        "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
+        "name": "S150",
+        "url": "https://open.spotify.com/album/5whPA51SEtnmoHEfCe82sb"
       },
       "artists": [
         {
-          "name": "Peter Mac",
-          "url": "https://open.spotify.com/artist/4Tet47xDCtFbmqBNR8MySc"
+          "name": "KA2SH",
+          "url": "https://open.spotify.com/artist/3x8SyKUylsSG0RVwAvScJT"
         },
         {
-          "name": "Lalo Leyy",
-          "url": "https://open.spotify.com/artist/2cGCehXhlgeYfZH9bj1wZJ"
+          "name": "Lairos",
+          "url": "https://open.spotify.com/artist/527mUtlGTEtRGRXXoF1EGF"
         }
       ],
-      "duration_ms": 397076,
-      "name": "Stand In Peace - Original Mix",
-      "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
+      "duration_ms": 194296,
+      "name": "Correr\u00e9 - Remix",
+      "url": "https://open.spotify.com/track/740Uk4GQZxX8sLPmSeuQ5H"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1887,6 +1867,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Stand In Peace",
+        "url": "https://open.spotify.com/album/6uSI7VYmhYJx9VZr9L8uX0"
+      },
+      "artists": [
+        {
+          "name": "Peter Mac",
+          "url": "https://open.spotify.com/artist/4Tet47xDCtFbmqBNR8MySc"
+        },
+        {
+          "name": "Lalo Leyy",
+          "url": "https://open.spotify.com/artist/2cGCehXhlgeYfZH9bj1wZJ"
+        }
+      ],
+      "duration_ms": 397076,
+      "name": "Stand In Peace - Original Mix",
+      "url": "https://open.spotify.com/track/4kDawQblKKlEQo0GL9ZQRz"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Out of the Darkness",
         "url": "https://open.spotify.com/album/5cRBn6W2LfmGFjVQIVzuQ1"
       },
@@ -1899,26 +1899,6 @@
       "duration_ms": 217440,
       "name": "Out of the Darkness",
       "url": "https://open.spotify.com/track/6na0OmLZnWgYe0WoOIxK7B"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Praise Him",
-        "url": "https://open.spotify.com/album/5AttTOJ5D1b5BvqOYwoL4R"
-      },
-      "artists": [
-        {
-          "name": "Megamind Nova",
-          "url": "https://open.spotify.com/artist/1zVnf3ZQeEYaicFVZfNTzC"
-        },
-        {
-          "name": "MacD",
-          "url": "https://open.spotify.com/artist/4Ssv2d04jzGpEhOoqE1prh"
-        }
-      ],
-      "duration_ms": 434086,
-      "name": "Praise Him",
-      "url": "https://open.spotify.com/track/3WA5oS4gru99UDZbYcMJI4"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1939,6 +1919,26 @@
       "duration_ms": 250378,
       "name": "Fire Fall - Paris Jones Remix",
       "url": "https://open.spotify.com/track/4qeMpbZvw0szCC4doevP9d"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Praise Him",
+        "url": "https://open.spotify.com/album/5AttTOJ5D1b5BvqOYwoL4R"
+      },
+      "artists": [
+        {
+          "name": "Megamind Nova",
+          "url": "https://open.spotify.com/artist/1zVnf3ZQeEYaicFVZfNTzC"
+        },
+        {
+          "name": "MacD",
+          "url": "https://open.spotify.com/artist/4Ssv2d04jzGpEhOoqE1prh"
+        }
+      ],
+      "duration_ms": 434086,
+      "name": "Praise Him",
+      "url": "https://open.spotify.com/track/3WA5oS4gru99UDZbYcMJI4"
     },
     {
       "added_at": "2026-11-27 05:01:54",

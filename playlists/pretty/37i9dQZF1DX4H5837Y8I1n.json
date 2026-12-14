@@ -1,6 +1,6 @@
 {
   "description": "For your workouts!\nCover : Ram Charan",
-  "num_followers": 116887,
+  "num_followers": 116882,
   "original_name": "Telugu Workout",
   "owner": {
     "name": "Spotify",
@@ -461,6 +461,26 @@
       "url": "https://open.spotify.com/track/6ccV9Px6ao28HZISoIYemL"
     },
     {
+      "added_at": "2026-06-29 03:38:32",
+      "album": {
+        "name": "Village Rocker (From \"Peddi\")",
+        "url": "https://open.spotify.com/album/7FrPq7FDPvx5zVKTIURMqt"
+      },
+      "artists": [
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Nitesh Aher",
+          "url": "https://open.spotify.com/artist/2lf5Ta8hBg1ZbaqW1aJKM2"
+        }
+      ],
+      "duration_ms": 222080,
+      "name": "Village Rocker (From \"Peddi\")",
+      "url": "https://open.spotify.com/track/1OEGqm9Hgk2LtWGleZ33cr"
+    },
+    {
       "added_at": "2022-01-05 09:39:29",
       "album": {
         "name": "Saaho",
@@ -503,26 +523,6 @@
       "duration_ms": 177761,
       "name": "Bad Boy",
       "url": "https://open.spotify.com/track/1lOcaNzf3u1CGjV88g8MpW"
-    },
-    {
-      "added_at": "2026-06-29 03:38:32",
-      "album": {
-        "name": "Village Rocker (From \"Peddi\")",
-        "url": "https://open.spotify.com/album/7FrPq7FDPvx5zVKTIURMqt"
-      },
-      "artists": [
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Nitesh Aher",
-          "url": "https://open.spotify.com/artist/2lf5Ta8hBg1ZbaqW1aJKM2"
-        }
-      ],
-      "duration_ms": 222080,
-      "name": "Village Rocker (From \"Peddi\")",
-      "url": "https://open.spotify.com/track/1OEGqm9Hgk2LtWGleZ33cr"
     },
     {
       "added_at": "2026-03-06 13:03:33",

@@ -1,6 +1,6 @@
 {
   "description": "\u65e5\u672c\u306e\u5973\u6027\u30a2\u30fc\u30c6\u30a3\u30b9\u30c8\u306e\u6b4c\u3092\u7279\u96c6\u3002A Collection of Songs by Japanese Women Vocalists.  cover: Sagiri S\u00f3l",
-  "num_followers": 140022,
+  "num_followers": 140020,
   "original_name": "Women's Voice",
   "owner": {
     "name": "Spotify",
@@ -139,22 +139,6 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "mosi mosi?",
-        "url": "https://open.spotify.com/album/7f1NEFlfunI7TMwrE886W5"
-      },
-      "artists": [
-        {
-          "name": "\u697d\u97f3",
-          "url": "https://open.spotify.com/artist/4W11pDowC8EO7a6cR5WO9L"
-        }
-      ],
-      "duration_ms": 163750,
-      "name": "mosi mosi?",
-      "url": "https://open.spotify.com/track/76oCvJj6LRoed2754GybpH"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
         "name": "TEST ME",
         "url": "https://open.spotify.com/album/4zWZzoe6u8FdjSYowVPKeZ"
       },
@@ -167,6 +151,22 @@
       "duration_ms": 171482,
       "name": "TEST ME",
       "url": "https://open.spotify.com/track/1chmVQLbEPT5890S0X55pe"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
+        "name": "mosi mosi?",
+        "url": "https://open.spotify.com/album/7f1NEFlfunI7TMwrE886W5"
+      },
+      "artists": [
+        {
+          "name": "\u697d\u97f3",
+          "url": "https://open.spotify.com/artist/4W11pDowC8EO7a6cR5WO9L"
+        }
+      ],
+      "duration_ms": 163750,
+      "name": "mosi mosi?",
+      "url": "https://open.spotify.com/track/76oCvJj6LRoed2754GybpH"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "\u6674\u3005",
-        "url": "https://open.spotify.com/album/2MlZJtGX2q8z2MKqRAQpX5"
-      },
-      "artists": [
-        {
-          "name": "Ryokuoushoku Shakai",
-          "url": "https://open.spotify.com/artist/4SJ7qRgJYNXB9Yttzs4aSa"
-        }
-      ],
-      "duration_ms": 289000,
-      "name": "\u6674\u3005",
-      "url": "https://open.spotify.com/track/0rlxx7HySKpl2LwyOfg2zR"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
         "name": "MISMATCH",
         "url": "https://open.spotify.com/album/4p5geEZVzAnALRrj44ssGZ"
       },
@@ -743,6 +727,22 @@
       "duration_ms": 193638,
       "name": "MISMATCH",
       "url": "https://open.spotify.com/track/6Du72Nsm3osfaoKxp0QDQ2"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
+        "name": "\u6674\u3005",
+        "url": "https://open.spotify.com/album/2MlZJtGX2q8z2MKqRAQpX5"
+      },
+      "artists": [
+        {
+          "name": "Ryokuoushoku Shakai",
+          "url": "https://open.spotify.com/artist/4SJ7qRgJYNXB9Yttzs4aSa"
+        }
+      ],
+      "duration_ms": 289000,
+      "name": "\u6674\u3005",
+      "url": "https://open.spotify.com/track/0rlxx7HySKpl2LwyOfg2zR"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "\u3042\u305f\u307e\u3054",
-        "url": "https://open.spotify.com/album/0ZlbviG8bVZ7nCO9XPEyGH"
-      },
-      "artists": [
-        {
-          "name": "Ryokuoushoku Shakai",
-          "url": "https://open.spotify.com/artist/4SJ7qRgJYNXB9Yttzs4aSa"
-        }
-      ],
-      "duration_ms": 211840,
-      "name": "TABOO",
-      "url": "https://open.spotify.com/track/0P9212Fmc1cb3LtaUTnles"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
         "name": "SOS",
         "url": "https://open.spotify.com/album/6wNrAQ4w4SnU3fLnZpjQRp"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 180773,
       "name": "SOS",
       "url": "https://open.spotify.com/track/7bVHnV7at3Bj8xdeSu6enh"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
+        "name": "\u3042\u305f\u307e\u3054",
+        "url": "https://open.spotify.com/album/0ZlbviG8bVZ7nCO9XPEyGH"
+      },
+      "artists": [
+        {
+          "name": "Ryokuoushoku Shakai",
+          "url": "https://open.spotify.com/artist/4SJ7qRgJYNXB9Yttzs4aSa"
+        }
+      ],
+      "duration_ms": 211840,
+      "name": "TABOO",
+      "url": "https://open.spotify.com/track/0P9212Fmc1cb3LtaUTnles"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1075,6 +1075,22 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
+        "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
+        "url": "https://open.spotify.com/album/1KRUIQTo353JqdbP554Va1"
+      },
+      "artists": [
+        {
+          "name": "tuki.",
+          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
+        }
+      ],
+      "duration_ms": 233480,
+      "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
+      "url": "https://open.spotify.com/track/34hV0rTfmcz8dA7q42HxK3"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
         "name": "blue in",
         "url": "https://open.spotify.com/album/2WF2hhxDP1gdPQtMJnNk3X"
       },
@@ -1103,22 +1119,6 @@
       "duration_ms": 221029,
       "name": "Blue Shining Star",
       "url": "https://open.spotify.com/track/3vFaVH1ux9FIYNsrLAVG9N"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
-        "name": "\u7b2c\u4e09\u60d1\u661f - The Third Planet",
-        "url": "https://open.spotify.com/album/0AKItcNg4t6CC2nOu8yv98"
-      },
-      "artists": [
-        {
-          "name": "tuki.",
-          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
-        }
-      ],
-      "duration_ms": 187253,
-      "name": "\u7b2c\u4e09\u60d1\u661f - The Third Planet",
-      "url": "https://open.spotify.com/track/75B3tVCZozY6YRkC9N6ThQ"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1155,18 +1155,18 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "Kill or Kiss",
-        "url": "https://open.spotify.com/album/0oMQOKCOH1errI6cG7HVGn"
+        "name": "\u7b2c\u4e09\u60d1\u661f - The Third Planet",
+        "url": "https://open.spotify.com/album/0AKItcNg4t6CC2nOu8yv98"
       },
       "artists": [
         {
-          "name": "\u5e73\u624b\u53cb\u68a8\u5948",
-          "url": "https://open.spotify.com/artist/1sv5H7vUHgpozdrgkL1n4k"
+          "name": "tuki.",
+          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
         }
       ],
-      "duration_ms": 185116,
-      "name": "Kill or Kiss",
-      "url": "https://open.spotify.com/track/2kLQYErt8QPd4cg2axB7in"
+      "duration_ms": 187253,
+      "name": "\u7b2c\u4e09\u60d1\u661f - The Third Planet",
+      "url": "https://open.spotify.com/track/75B3tVCZozY6YRkC9N6ThQ"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1187,6 +1187,22 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
+        "name": "Kill or Kiss",
+        "url": "https://open.spotify.com/album/0oMQOKCOH1errI6cG7HVGn"
+      },
+      "artists": [
+        {
+          "name": "\u5e73\u624b\u53cb\u68a8\u5948",
+          "url": "https://open.spotify.com/artist/1sv5H7vUHgpozdrgkL1n4k"
+        }
+      ],
+      "duration_ms": 185116,
+      "name": "Kill or Kiss",
+      "url": "https://open.spotify.com/track/2kLQYErt8QPd4cg2axB7in"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
         "name": "3\u30df\u30ea\u306e\u604b",
         "url": "https://open.spotify.com/album/3GbuSx3B5H8GbF86x4RLHF"
       },
@@ -1203,18 +1219,18 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
-        "url": "https://open.spotify.com/album/1KRUIQTo353JqdbP554Va1"
+        "name": "The Lost Seasons",
+        "url": "https://open.spotify.com/album/5VJ3gfu9YBS9oTIA8BPj3v"
       },
       "artists": [
         {
-          "name": "tuki.",
-          "url": "https://open.spotify.com/artist/1Y5vJqABeI6QI6R95EDV6o"
+          "name": "\u7f8e\u6ce2",
+          "url": "https://open.spotify.com/artist/1KXJUpTiNeMv93LrJbbm7G"
         }
       ],
-      "duration_ms": 233480,
-      "name": "\u30d8\u30a4\u30bb\u30a4\u30ec\u30c8\u30ed",
-      "url": "https://open.spotify.com/track/34hV0rTfmcz8dA7q42HxK3"
+      "duration_ms": 331903,
+      "name": "The Lost Seasons",
+      "url": "https://open.spotify.com/track/3FSnHHCXibkI6OMTWPzeZo"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1251,22 +1267,6 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "\u30aa\u30ea\u30fc\u30d6",
-        "url": "https://open.spotify.com/album/4TN5rvYtw92VnfRiG2auyP"
-      },
-      "artists": [
-        {
-          "name": "Tota",
-          "url": "https://open.spotify.com/artist/5WIXXPkyVYncLscyUbDrpi"
-        }
-      ],
-      "duration_ms": 275416,
-      "name": "\u30aa\u30ea\u30fc\u30d6",
-      "url": "https://open.spotify.com/track/56XMo48qEtAlwP2iVX0hKh"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
         "name": "Drama Queen",
         "url": "https://open.spotify.com/album/1HRibxEOHHtZuhRMmCkpVO"
       },
@@ -1283,18 +1283,34 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "The Lost Seasons",
-        "url": "https://open.spotify.com/album/5VJ3gfu9YBS9oTIA8BPj3v"
+        "name": "\u30aa\u30ea\u30fc\u30d6",
+        "url": "https://open.spotify.com/album/4TN5rvYtw92VnfRiG2auyP"
       },
       "artists": [
         {
-          "name": "\u7f8e\u6ce2",
-          "url": "https://open.spotify.com/artist/1KXJUpTiNeMv93LrJbbm7G"
+          "name": "Tota",
+          "url": "https://open.spotify.com/artist/5WIXXPkyVYncLscyUbDrpi"
         }
       ],
-      "duration_ms": 331903,
-      "name": "The Lost Seasons",
-      "url": "https://open.spotify.com/track/3FSnHHCXibkI6OMTWPzeZo"
+      "duration_ms": 275416,
+      "name": "\u30aa\u30ea\u30fc\u30d6",
+      "url": "https://open.spotify.com/track/56XMo48qEtAlwP2iVX0hKh"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
+        "name": "\u508d\u3089\u306b\u3066\u6708\u591c",
+        "url": "https://open.spotify.com/album/6Wxykt1HUiXg9UT438LVqJ"
+      },
+      "artists": [
+        {
+          "name": "Uru",
+          "url": "https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k"
+        }
+      ],
+      "duration_ms": 264284,
+      "name": "\u508d\u3089\u306b\u3066\u6708\u591c",
+      "url": "https://open.spotify.com/track/0o73gjLRlk3XPivSBvZGAV"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1327,22 +1343,6 @@
       "duration_ms": 214000,
       "name": "Sunny",
       "url": "https://open.spotify.com/track/6nmRFTaSwwoZ2e2Q45Pa9l"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
-        "name": "\u508d\u3089\u306b\u3066\u6708\u591c",
-        "url": "https://open.spotify.com/album/6Wxykt1HUiXg9UT438LVqJ"
-      },
-      "artists": [
-        {
-          "name": "Uru",
-          "url": "https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k"
-        }
-      ],
-      "duration_ms": 264284,
-      "name": "\u508d\u3089\u306b\u3066\u6708\u591c",
-      "url": "https://open.spotify.com/track/0o73gjLRlk3XPivSBvZGAV"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1543,22 +1543,6 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
-        "name": "\u3082\u3057\u3001",
-        "url": "https://open.spotify.com/album/0L6Y3u34NWWSLt1fvs0xXw"
-      },
-      "artists": [
-        {
-          "name": "\u6c50\u308c\u3044\u3089",
-          "url": "https://open.spotify.com/artist/6GVsZoMbMt0jmqwcvz1a1F"
-        }
-      ],
-      "duration_ms": 317600,
-      "name": "\u3082\u3057\u3001",
-      "url": "https://open.spotify.com/track/7fYV1z2NNeAr8SZ2wtvD3o"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
         "name": "\u30ac\u30e0\u30b7\u30e3\u30e9",
         "url": "https://open.spotify.com/album/3yMLvnj2odPbafzUUv9Ql9"
       },
@@ -1571,6 +1555,22 @@
       "duration_ms": 215933,
       "name": "\u30ac\u30e0\u30b7\u30e3\u30e9",
       "url": "https://open.spotify.com/track/0xkIeSkx5g5UwP8wnsw3f5"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
+        "name": "\u3082\u3057\u3001",
+        "url": "https://open.spotify.com/album/0L6Y3u34NWWSLt1fvs0xXw"
+      },
+      "artists": [
+        {
+          "name": "\u6c50\u308c\u3044\u3089",
+          "url": "https://open.spotify.com/artist/6GVsZoMbMt0jmqwcvz1a1F"
+        }
+      ],
+      "duration_ms": 317600,
+      "name": "\u3082\u3057\u3001",
+      "url": "https://open.spotify.com/track/7fYV1z2NNeAr8SZ2wtvD3o"
     },
     {
       "added_at": "2026-12-08 15:00:29",
@@ -1607,6 +1607,22 @@
     {
       "added_at": "2026-12-08 15:00:29",
       "album": {
+        "name": "\u540d\u3082\u7121\u304d\u8a69\u4eba\u306e\u3088\u3046\u306b",
+        "url": "https://open.spotify.com/album/0W8gIvU8og5WuOA3qmPkYh"
+      },
+      "artists": [
+        {
+          "name": "Mika Nakashima",
+          "url": "https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F"
+        }
+      ],
+      "duration_ms": 275186,
+      "name": "\u540d\u3082\u7121\u304d\u8a69\u4eba\u306e\u3088\u3046\u306b",
+      "url": "https://open.spotify.com/track/4HDVkSfLcX9HZUO7wTP5YA"
+    },
+    {
+      "added_at": "2026-12-08 15:00:29",
+      "album": {
         "name": "Lv.1 \u8077\u696d\uff1a\u4eba\u9593",
         "url": "https://open.spotify.com/album/75ud6v5jZFdJdPXdoqyZwe"
       },
@@ -1619,22 +1635,6 @@
       "duration_ms": 208520,
       "name": "Lv.1 \u8077\u696d\uff1a\u4eba\u9593",
       "url": "https://open.spotify.com/track/4efmtclSeuqYXi6tuGRYtm"
-    },
-    {
-      "added_at": "2026-12-08 15:00:29",
-      "album": {
-        "name": "No Epilogue",
-        "url": "https://open.spotify.com/album/6ZhdDIKUvLWZQMyQkcwey3"
-      },
-      "artists": [
-        {
-          "name": "AiNA THE END",
-          "url": "https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC"
-        }
-      ],
-      "duration_ms": 221800,
-      "name": "No Epilogue",
-      "url": "https://open.spotify.com/track/3hGtbgqDrLBS6CeOpWiEuX"
     }
   ],
   "unique_name": "Women's Voice",

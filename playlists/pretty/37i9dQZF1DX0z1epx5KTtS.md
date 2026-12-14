@@ -2,17 +2,17 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0z1epx5KTtS.md) - [plain]
 
 ### [Coupé Décalé](https://open.spotify.com/playlist/37i9dQZF1DX0z1epx5KTtS)
 
-> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : Rémy Adan
+> The best of Coupé Décalé and Biama from the continent to Paris\. Photo : KOMMANDER SAMO
 
-[Spotify](https://open.spotify.com/user/spotify) - 144,592 likes - 39 songs - 2 hr 1 min
+[Spotify](https://open.spotify.com/user/spotify) - 144,663 likes - 39 songs - 2 hr 1 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [CASSE TES REINS](https://open.spotify.com/track/0cugMiKuEQqHj4faaNMR8h) | [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [CASSE TES REINS](https://open.spotify.com/album/1Kcy09lwfBd5SRzP427GvQ) | 2:38 |
-| 2 | [Ça Va Chauffer](https://open.spotify.com/track/1yWnkDKdzmvnIFxP86IVxa) | [MNK OYEBI](https://open.spotify.com/artist/3KDz3PsFWd87NRPtvOmlky), [JD LSK](https://open.spotify.com/artist/6sYvVtA9vuxirfgrRZZxgJ) | [Ça Va Chauffer](https://open.spotify.com/album/5xKaOcdKFw8CEwQKGVOKgF) | 2:34 |
-| 3 | [Tchô tchô](https://open.spotify.com/track/5DzMfqbMkY4L20VvZMXWEl) | [Kadirov Mania](https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK), [Renard Barakissa](https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj) | [Suprématie](https://open.spotify.com/album/74D1F1QzgjUiiMnWuyjLfq) | 3:18 |
-| 4 | [YESSOUÉ](https://open.spotify.com/track/4xdFh8mBgHIV2vgdkTc1Lx) | [DJ KEROZEN](https://open.spotify.com/artist/6CPW7jlE6totfvrymgqV7W) | [YESSOUÉ](https://open.spotify.com/album/5Byd6Vob8suZ49j47Naag8) | 3:04 |
-| 5 | [PEHISAIR](https://open.spotify.com/track/3KXEpfUgDz7wJKqZf8SV5Y) | [KOMMANDER SAMO](https://open.spotify.com/artist/6ISXvRgrIwGbdIBahSp3iV), [Maa Bio](https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb) | [PEHISAIR](https://open.spotify.com/album/2crde7cMJSJFzuorwTYwow) | 1:40 |
+| 1 | [PEHISAIR](https://open.spotify.com/track/3KXEpfUgDz7wJKqZf8SV5Y) | [KOMMANDER SAMO](https://open.spotify.com/artist/6ISXvRgrIwGbdIBahSp3iV), [Maa Bio](https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb) | [PEHISAIR](https://open.spotify.com/album/2crde7cMJSJFzuorwTYwow) | 1:40 |
+| 2 | [CASSE TES REINS](https://open.spotify.com/track/0cugMiKuEQqHj4faaNMR8h) | [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [CASSE TES REINS](https://open.spotify.com/album/1Kcy09lwfBd5SRzP427GvQ) | 2:38 |
+| 3 | [Ça Va Chauffer](https://open.spotify.com/track/1yWnkDKdzmvnIFxP86IVxa) | [MNK OYEBI](https://open.spotify.com/artist/3KDz3PsFWd87NRPtvOmlky), [JD LSK](https://open.spotify.com/artist/6sYvVtA9vuxirfgrRZZxgJ) | [Ça Va Chauffer](https://open.spotify.com/album/5xKaOcdKFw8CEwQKGVOKgF) | 2:34 |
+| 4 | [Tchô tchô](https://open.spotify.com/track/5DzMfqbMkY4L20VvZMXWEl) | [Kadirov Mania](https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK), [Renard Barakissa](https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj) | [Suprématie](https://open.spotify.com/album/74D1F1QzgjUiiMnWuyjLfq) | 3:18 |
+| 5 | [YESSOUÉ](https://open.spotify.com/track/4xdFh8mBgHIV2vgdkTc1Lx) | [DJ KEROZEN](https://open.spotify.com/artist/6CPW7jlE6totfvrymgqV7W) | [YESSOUÉ](https://open.spotify.com/album/5Byd6Vob8suZ49j47Naag8) | 3:04 |
 | 6 | [1,2,3](https://open.spotify.com/track/6txbsYVebObIzfd26oFFfj) | [Chouchou Salvador](https://open.spotify.com/artist/44kNwZgajzrqZ2x1qKYohI) | [1,2,3](https://open.spotify.com/album/5njqGM1k9rh0z7B3JwYtKR) | 3:01 |
 | 7 | [FAIS OH FAIS \(1 COUP KO\)](https://open.spotify.com/track/6myxZn56qXV2JBDWZkCqJe) | [Ste Milano](https://open.spotify.com/artist/3z0zOzORjgGBn9NdYfgRYd) | [FAIS OH FAIS \(1 COUP KO\)](https://open.spotify.com/album/3j4tdBgUxLNwYJVw0KYfOW) | 2:30 |
 | 8 | [Jonathan](https://open.spotify.com/track/11JSSg1ZbE0BXKlEj5qEfO) | [DJ Arafat](https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8) | [Best Of DJ Arafat](https://open.spotify.com/album/36E4Ue8a0lAO0jHMDmiqNK) | 4:36 |
@@ -48,4 +48,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0z1epx5KTtS.md) - [plain]
 | 38 | [Eh pardon \(kpelouai\)](https://open.spotify.com/track/1ehudC9bv5lxFm4rfyW9Te) | [Mille Etoil](https://open.spotify.com/artist/5zN4AUBgav2DbSsVsw0ATF), [Renard Barakissa](https://open.spotify.com/artist/723b4uVlhopiahp6hgHGRj), [Kadirov Mania](https://open.spotify.com/artist/7l5TdraorF9Nm4j3LTvIcK) | [Eh pardon \(kpelouai\)](https://open.spotify.com/album/728O99oW2IRGrcSrseUzP8) | 2:44 |
 | 39 | [BOULER](https://open.spotify.com/track/5TXQdQ1GqzgVcJ9AcRwWX6) | [Dydy Yeman](https://open.spotify.com/artist/6vW6A3qZVzesahMxmW1qvp) | [BOULER](https://open.spotify.com/album/61YV66IXOaMUnlhoTxx15D) | 2:24 |
 
-Snapshot ID: `AAAAAAGgdrQ5xq20fv6jqe63HRwtAIIy`
+Snapshot ID: `AAAAAMKAuf6Ftx+LAHgWFDxpstFj3G2P`

@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 134060,
       "name": "..Grab a Cub...r",
       "url": "https://open.spotify.com/track/0HzhsUyGPszH8U38VVue34"
@@ -74,7 +74,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 207072,
       "name": "7VEN",
       "url": "https://open.spotify.com/track/1rAwLXgo3sIYAS9ApbC6uo"
@@ -226,7 +226,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 217812,
       "name": "ADINI YOLLARA YAZDIM",
       "url": "https://open.spotify.com/track/7sU0ay5RWulpNoDvZcn21s"
@@ -664,7 +664,7 @@
       ],
       "date_added": "2026-11-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 225209,
       "name": "Aye",
       "url": "https://open.spotify.com/track/2tcAh1XzO2hXSC3ZP0Qoxr"
@@ -1336,7 +1336,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 144195,
       "name": "Candy virus",
       "url": "https://open.spotify.com/track/0KQZ3QY3A0LnhDsCYHYGDq"
@@ -1488,7 +1488,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 99999,
       "name": "Chosen!",
       "url": "https://open.spotify.com/track/18ufDMUrEx5hVgyechTfxy"
@@ -1546,7 +1546,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 139200,
       "name": "Clean Lead",
       "url": "https://open.spotify.com/track/1ryD9G6qt5KWPcdhGGS691"
@@ -2240,7 +2240,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 201972,
       "name": "Do Like This",
       "url": "https://open.spotify.com/track/3yK33rTtd5CCpoB8e6AG5u"
@@ -2696,7 +2696,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 101307,
       "name": "End of July",
       "url": "https://open.spotify.com/track/71fr2IUA790NFRNdUm1ijp"
@@ -2855,6 +2855,24 @@
     },
     {
       "album": {
+        "name": "fallin for?",
+        "url": "https://open.spotify.com/album/2D3yyTy4NTE9ylH4sD2DKU"
+      },
+      "artists": [
+        {
+          "name": "ryxval",
+          "url": "https://open.spotify.com/artist/0k2QdDOTfsG2v83vLGjuF9"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 77191,
+      "name": "fallin for?",
+      "url": "https://open.spotify.com/track/41x07RAbAmZ95rw8yAJJAI"
+    },
+    {
+      "album": {
         "name": "Falling",
         "url": "https://open.spotify.com/album/40SBzIQosbru6CKAEbGO4i"
       },
@@ -2884,7 +2902,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 247532,
       "name": "Falling Lights",
       "url": "https://open.spotify.com/track/54AeZKTBxamRvuMydPhEqw"
@@ -3440,7 +3458,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 248659,
       "name": "God Can Never Fail",
       "url": "https://open.spotify.com/track/6m1F0Huo4A6CNjwIm0wrqc"
@@ -3992,7 +4010,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 280359,
       "name": "Ibele Gp",
       "url": "https://open.spotify.com/track/3ZxeKmMgCPglHis7XLbbV3"
@@ -4857,6 +4875,24 @@
     },
     {
       "album": {
+        "name": "Ma Plus Belle Melodie",
+        "url": "https://open.spotify.com/album/2vBoFptkZB7H1NALwDsK03"
+      },
+      "artists": [
+        {
+          "name": "FLACHI B",
+          "url": "https://open.spotify.com/artist/2tEGuYNj0G5gEAaSVeWQXw"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 138865,
+      "name": "Ma Plus Belle Melodie",
+      "url": "https://open.spotify.com/track/2emWFXIlUMVQqb3L68CaPq"
+    },
+    {
+      "album": {
         "name": "Madrid",
         "url": "https://open.spotify.com/album/69gZrELtNameCUVrtmEzwj"
       },
@@ -5534,7 +5570,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 120111,
       "name": "Money & Power",
       "url": "https://open.spotify.com/track/7FLNhnSboUnPj6sv6Ue1LN"
@@ -5608,6 +5644,24 @@
       "duration_ms": 155757,
       "name": "Moonlit Floor (Kiss Me)",
       "url": "https://open.spotify.com/track/5G345YEhvleYxQLfYUlEFv"
+    },
+    {
+      "album": {
+        "name": "NNORDY",
+        "url": "https://open.spotify.com/album/55etQLFDgOxWi9zZ0hEPgQ"
+      },
+      "artists": [
+        {
+          "name": "NNORDY",
+          "url": "https://open.spotify.com/artist/1R1dAtbD4rJuanx1xDZ3rl"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 303778,
+      "name": "Mountain",
+      "url": "https://open.spotify.com/track/2RGcGPItJNXmw5MazAGs1j"
     },
     {
       "album": {
@@ -6236,7 +6290,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 237003,
       "name": "On This Sunny Day - Acoustic Version",
       "url": "https://open.spotify.com/track/6dOth3Yidrkt6bpCLPWrrk"
@@ -6388,7 +6442,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 160227,
       "name": "PABLO ESCOBAR V2",
       "url": "https://open.spotify.com/track/3vblZ6fn97KBWkapY7WuQG"
@@ -6847,6 +6901,24 @@
     },
     {
       "album": {
+        "name": "Raste Ya Vaste",
+        "url": "https://open.spotify.com/album/3k91mxzRpLztrBUXLCIQG8"
+      },
+      "artists": [
+        {
+          "name": "Inder Gahir",
+          "url": "https://open.spotify.com/artist/77avtWWonDeFMLzggoHcmn"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195529,
+      "name": "Raste Ya Vaste",
+      "url": "https://open.spotify.com/track/4jCcFLicsSx0yV714ABXsp"
+    },
+    {
+      "album": {
         "name": "RAW",
         "url": "https://open.spotify.com/album/7A9G1kwjbcX9DN50MpDpW6"
       },
@@ -6938,7 +7010,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 225007,
       "name": "Reggae for the World",
       "url": "https://open.spotify.com/track/1lXPq9ayDnRH0QPWS88PR3"
@@ -6974,7 +7046,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 208091,
       "name": "Repete (Abundantly)",
       "url": "https://open.spotify.com/track/52gCi3CV4nJgg79Hb8szo2"
@@ -6992,7 +7064,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 152000,
       "name": "Respectfully",
       "url": "https://open.spotify.com/track/0i4FuH2dG8E80vPmpr7p8g"
@@ -7310,7 +7382,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 163908,
       "name": "Shakara",
       "url": "https://open.spotify.com/track/0Tcrbvp6jriGw9sRBC0oHC"
@@ -7827,6 +7899,24 @@
     },
     {
       "album": {
+        "name": "Street Prayer",
+        "url": "https://open.spotify.com/album/04BsEQwZE38l4TGp3fSa3S"
+      },
+      "artists": [
+        {
+          "name": "NBA SPICES",
+          "url": "https://open.spotify.com/artist/1UU6RLwgiTBijlIwNo4SPR"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177946,
+      "name": "Street Prayer",
+      "url": "https://open.spotify.com/track/0fTgGbZx5gelsVB0UwYmd4"
+    },
+    {
+      "album": {
         "name": "Stuck On You",
         "url": "https://open.spotify.com/album/21G8EM5NNiDiQ7sp2LG5E5"
       },
@@ -8136,7 +8226,7 @@
       ],
       "date_added": "2026-11-22",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 254484,
       "name": "The Girl I Love",
       "url": "https://open.spotify.com/track/3DPuXRLGViQTSq7xoGFGfu"
@@ -8758,7 +8848,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 201471,
       "name": "Valentine",
       "url": "https://open.spotify.com/track/1dIUemEcQ2i2P0AlC2QXUU"
@@ -9406,6 +9496,24 @@
       "duration_ms": 162613,
       "name": "Wor$e Ca$e (Highs and Lows)",
       "url": "https://open.spotify.com/track/5tbGR6UYNpcxbv1703Xxwm"
+    },
+    {
+      "album": {
+        "name": "Worry",
+        "url": "https://open.spotify.com/album/0dFafF9DizzVotsYGSKvyE"
+      },
+      "artists": [
+        {
+          "name": "Neverstickj",
+          "url": "https://open.spotify.com/artist/4c1MhyRVhkGa9oaedbhLqU"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139655,
+      "name": "Worry",
+      "url": "https://open.spotify.com/track/0mVlgCDgpG2S8lVYUy6JVD"
     },
     {
       "album": {

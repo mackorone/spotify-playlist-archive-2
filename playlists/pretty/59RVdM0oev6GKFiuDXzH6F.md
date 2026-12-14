@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/59RVdM0oev6GKFiuDXzH6F.md) - [plain]
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-[Spinnin’ Records](https://open.spotify.com/user/spinninrecordsofficial) - 4,150 likes - 363 songs - 19 hr 17 min
+[Spinnin’ Records](https://open.spotify.com/user/spinninrecordsofficial) - 4,149 likes - 364 songs - 19 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -371,5 +371,6 @@ pretty - [cumulative](/playlists/cumulative/59RVdM0oev6GKFiuDXzH6F.md) - [plain]
 | 361 | [Grounded](https://open.spotify.com/track/4W0C8JisOjZPgF6QWNdxbF) | [Symmetrik](https://open.spotify.com/artist/3tpgt8THdKcWUuTgmBMhwm), [Fubu](https://open.spotify.com/artist/5U99N4P6k5PDjiOJz8qE96) | [Grounded](https://open.spotify.com/album/5iVqbADPkYtbGQpPXz3D1v) | 2:49 |
 | 362 | [Lil Margarita](https://open.spotify.com/track/6zxwmoQfBMxYeCk3ExbjxO) | [Edward Yatiri](https://open.spotify.com/artist/0uu3Jv6vOI079P2R50AE4Z) | [Lil Lord EP](https://open.spotify.com/album/0y5uPC6Sat3HoFbS9C0PDL) | 6:27 |
 | 363 | [Come To Me](https://open.spotify.com/track/4898Zp4NxcjKZ5903PnFaw) | [Michael Phillip](https://open.spotify.com/artist/3xwa2Lz7e0R0wU0cNJUqji) | [Come To Me](https://open.spotify.com/album/4qPAV6hYNb9spEbAIvsWPq) | 3:54 |
+| 364 | [Toxic](https://open.spotify.com/track/4bzxaydiAyZpk6d5JWJOOJ) | [SHAY SOVA](https://open.spotify.com/artist/5CsF56OwZ5XDYzG5LDU1Uj) | [Toxic](https://open.spotify.com/album/6CmPAEwUKF8s0NeFihjwj1) | 2:45 |
 
-Snapshot ID: `AAASQYL1atx+Q6YxiHkBBA8YgZYI1UlP`
+Snapshot ID: `AAASQl1RTmYBsLimdXLBuWuHxdP8tl6I`

@@ -16,7 +16,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 203000,
       "name": "'Til We Die",
       "url": "https://open.spotify.com/track/3bKpQla1Cn6WF7vZqb0MRZ"
@@ -220,6 +220,24 @@
     {
       "album": {
         "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "Bite",
+      "url": "https://open.spotify.com/track/37knIg7UCjFDfj3424CuAl"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
       },
       "artists": [
@@ -230,7 +248,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 192000,
       "name": "Bite",
       "url": "https://open.spotify.com/track/5M7EPlVtfHdqlxY628HvHx"
@@ -328,7 +346,7 @@
     {
       "album": {
         "name": "LEMONADE - The 2nd Album",
-        "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
       },
       "artists": [
         {
@@ -336,12 +354,12 @@
           "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
         }
       ],
-      "date_added": "2026-06-02",
+      "date_added": "2026-12-14",
       "date_added_asterisk": false,
       "date_removed": null,
       "duration_ms": 187000,
       "name": "Camouflage",
-      "url": "https://open.spotify.com/track/4bqn9QgIrsgRy6HjcYhxak"
+      "url": "https://open.spotify.com/track/49AIIOIUgUYq6xju0yXtYy"
     },
     {
       "album": {
@@ -356,7 +374,43 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
+      "date_removed": "2026-12-14",
+      "duration_ms": 187000,
+      "name": "Camouflage",
+      "url": "https://open.spotify.com/track/4bqn9QgIrsgRy6HjcYhxak"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
       "date_removed": null,
+      "duration_ms": 181000,
+      "name": "Can't Help Myself",
+      "url": "https://open.spotify.com/track/16V4forbj3d0AwOrpzzJlw"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-06-02",
+      "date_added_asterisk": false,
+      "date_removed": "2026-12-14",
       "duration_ms": 181000,
       "name": "Can't Help Myself",
       "url": "https://open.spotify.com/track/1ubVpU4mU0xbgq2FM3k5id"
@@ -1053,6 +1107,60 @@
     },
     {
       "album": {
+        "name": "KISS N TELL",
+        "url": "https://open.spotify.com/album/04kIYv5OBSVLYEoNXaUNrn"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "KISS N TELL",
+      "url": "https://open.spotify.com/track/3RbRMYqa4Gj00llC5UWuJa"
+    },
+    {
+      "album": {
+        "name": "KISS N TELL (English Version)",
+        "url": "https://open.spotify.com/album/1J9SgaWP2zmxK2H2zR84PU"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166000,
+      "name": "KISS N TELL - English Version",
+      "url": "https://open.spotify.com/track/4RFLQTqwM3CYgBGzpuc3cG"
+    },
+    {
+      "album": {
+        "name": "KISS N TELL (\u2606Taku Takahashi Remix)",
+        "url": "https://open.spotify.com/album/6tJpVFlP9qnmPGVYNP5rmB"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 213000,
+      "name": "KISS N TELL - \u2606Taku Takahashi Remix",
+      "url": "https://open.spotify.com/track/41Kz1pkopl16VYXCQUlv72"
+    },
+    {
+      "album": {
         "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
       },
@@ -1064,10 +1172,50 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 187000,
       "name": "LEMONADE",
       "url": "https://open.spotify.com/track/2oR7jPvWPC08Su4KYmKR3O"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "LEMONADE",
+      "url": "https://open.spotify.com/track/6vjt2smGK75oc9r2OGFfgp"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Becky G",
+          "url": "https://open.spotify.com/artist/4obzFoKoKRHIphyHzJ35G3"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187000,
+      "name": "LEMONADE (feat. Becky G)",
+      "url": "https://open.spotify.com/track/2lhb54bqNr3ULCk9EO66iK"
     },
     {
       "album": {
@@ -1086,7 +1234,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 187000,
       "name": "LEMONADE (feat. Becky G)",
       "url": "https://open.spotify.com/track/4NMJt97p0KujNuQsLcC7Ut"
@@ -1368,10 +1516,28 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 192000,
       "name": "My Plan",
       "url": "https://open.spotify.com/track/4in8lrVCzPgXK9iTBJHrWO"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 192000,
+      "name": "My Plan",
+      "url": "https://open.spotify.com/track/5vuiScahsReWVuvYJoi883"
     },
     {
       "album": {
@@ -1750,10 +1916,28 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 159000,
       "name": "Roll",
       "url": "https://open.spotify.com/track/3UW9TYmzopPvD1Gte1a5NN"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 159000,
+      "name": "Roll",
+      "url": "https://open.spotify.com/track/3uK80N9ZFMhtQlICXx3uS2"
     },
     {
       "album": {
@@ -1790,6 +1974,28 @@
       "duration_ms": 201760,
       "name": "Salty & Sweet",
       "url": "https://open.spotify.com/track/4wQDjZtXjsFtU3BLSiIH4t"
+    },
+    {
+      "album": {
+        "name": "Santa Baby",
+        "url": "https://open.spotify.com/album/5VVQMofUHoRZrlidCn99NK"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Eartha Kitt",
+          "url": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174794,
+      "name": "Santa Baby",
+      "url": "https://open.spotify.com/track/5bwxKxLPeSxGy38JSYBeXk"
     },
     {
       "album": {
@@ -1848,6 +2054,24 @@
     {
       "album": {
         "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162000,
+      "name": "SHAKIN'",
+      "url": "https://open.spotify.com/track/0wjpgJJu1146xAIctZAbLY"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
       },
       "artists": [
@@ -1858,7 +2082,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 162000,
       "name": "SHAKIN'",
       "url": "https://open.spotify.com/track/4hWEH4DPWe6rot4JHJUMr4"
@@ -2036,10 +2260,32 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 182000,
       "name": "Switchblade (feat. Ty Dolla $ign)",
       "url": "https://open.spotify.com/track/3KHbQsyerMst6uLw8JiAwu"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "Ty Dolla $ign",
+          "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182000,
+      "name": "Switchblade (feat. Ty Dolla $ign)",
+      "url": "https://open.spotify.com/track/5qT9j6imm9f15dadR6n9CR"
     },
     {
       "album": {
@@ -2134,6 +2380,28 @@
     {
       "album": {
         "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        },
+        {
+          "name": "G-DRAGON",
+          "url": "https://open.spotify.com/artist/30b9WulBM8sFuBo17nNq9c"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174000,
+      "name": "WDA (Whole Different Animal) (feat. G-DRAGON)",
+      "url": "https://open.spotify.com/track/2J7Q2si9UvUHeylSTqWDEQ"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
         "url": "https://open.spotify.com/album/2233LC6uuoi67lGcO2OaBm"
       },
       "artists": [
@@ -2148,7 +2416,7 @@
       ],
       "date_added": "2026-06-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 174000,
       "name": "WDA (Whole Different Animal) (feat. G-DRAGON)",
       "url": "https://open.spotify.com/track/5U91cIDMrNEdsDBavYuQQh"
@@ -2358,6 +2626,24 @@
       "duration_ms": 192733,
       "name": "ZOOM ZOOM",
       "url": "https://open.spotify.com/track/3DZwsHxTYjCcMUTcSkATPl"
+    },
+    {
+      "album": {
+        "name": "LEMONADE - The 2nd Album",
+        "url": "https://open.spotify.com/album/1GjT1mri5wvJAYZ3rnZamk"
+      },
+      "artists": [
+        {
+          "name": "aespa",
+          "url": "https://open.spotify.com/artist/6YVMFz59CuY7ngCxTxjpxE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 203000,
+      "name": "\u2019Til We Die",
+      "url": "https://open.spotify.com/track/3x4srZzJo9HrM2A3FYgJd5"
     },
     {
       "album": {

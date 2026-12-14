@@ -4,7 +4,7 @@
 
 > The best new indie music, indie folk &amp; rock discoveries\. Fresh songs for your daily chill, focus and road trips\. Featuring Noah Kahan, Phoebe Bridgers, Sam Fender and top emerging indie artists\. Updated daily with new releases — hit save to stay tuned!
 
-1,798 songs - 4 day 9 hr 13 min
+1,799 songs - 4 day 9 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1380,6 +1380,7 @@
 | [Somme di momenti](https://open.spotify.com/track/6VxQ3W7ewnrYPHQqvDzRJ5) | [Massimiliano Martelli](https://open.spotify.com/artist/2sjCNBILPVjt7p2l5BqIDJ) | [Complicazioni inutili](https://open.spotify.com/album/4gCXHzSnwhXLyI9vLZegrI) | 3:13 | 2026-07-22 | 2026-08-30 |
 | [Sonate au clair obscur](https://open.spotify.com/track/7aSzxYDBU6wcyzkrhIl4PB) | [Gabriel Keller](https://open.spotify.com/artist/0zOlM82GNeyKLBca65OwuG), [Clement Barou](https://open.spotify.com/artist/4t9AWxfHIRSxRSJESJsn2J) | [Clair obscur](https://open.spotify.com/album/7F7Vn59sz760AfHNmbyM9t) | 6:42 | 2025-12-15 | 2026-01-15 |
 | [Song for my father](https://open.spotify.com/track/6o2gylXPLJCbeuzX9nLpWT) | [Mary Ann Palermo](https://open.spotify.com/artist/1P5DDkoBymMyNn52dmMeoL), [Bob Salmieri](https://open.spotify.com/artist/13WVJToFNF7CLqefdFdoqa), [The Jazz Voyager Project](https://open.spotify.com/artist/0rRZUb7er3EHVa65UujtMt), [Alfredo Posillipo](https://open.spotify.com/artist/7t7CJWtF302EBxxrIefxC0), [Gianluca Urbano](https://open.spotify.com/artist/7bqtO6GVyE8cx9hWVsjnZG) | [Song for my father](https://open.spotify.com/album/5JMDNH5yazJfU4EZaFIjpe) | 3:51 | 2023-06-29 | 2025-11-29 |
+| [Song for Someone](https://open.spotify.com/track/5HY6G81aVzBYem3oCy9YC3) | [Pien](https://open.spotify.com/artist/0M3W0VPiLEjryaAfMEoP8z) | [Song for Someone](https://open.spotify.com/album/7xsoMraphkEq9iLgarhYxR) | 3:47 | 2026-12-14 |  |
 | [Sonho Lindo](https://open.spotify.com/track/5kQi7wsHNYnQNciTdiRzB8) | [Catarina Lima](https://open.spotify.com/artist/1plUTX12k80wjCxKW0chBc) | [Sonho Lindo](https://open.spotify.com/album/3gWapJG2ZnIejlEOTZeGUJ) | 3:26 | 2026-11-27 |  |
 | [Sonny Boy](https://open.spotify.com/track/6ZPqAryP0o7cqbPJNhzzf5) | [Kafiristan](https://open.spotify.com/artist/5YMvcsjHDQbAV9H5ScLyqK), [Mediterranean Jazz Project](https://open.spotify.com/artist/2igMKABeT1z573MU6j9fXT) | [Sonny Boy](https://open.spotify.com/album/3DuxwwvSBxYqN7TOB1ce3l) | 3:35 | 2024-03-28 | 2025-12-28 |
 | [Sono Un Miracolo](https://open.spotify.com/track/4yVD1mtrh1Qd99PJhgLxud) | [DIEGO SPICE](https://open.spotify.com/artist/4tTpREbU5DTxYItQPsSvjZ) | [Sono Un Miracolo](https://open.spotify.com/album/63clVpXhw1tsh2BByiGCFV) | 3:15 | 2026-04-29 | 2026-06-05 |

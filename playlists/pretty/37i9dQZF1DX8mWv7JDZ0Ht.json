@@ -1,6 +1,6 @@
 {
   "description": "Novidades e hits do pop nacional pra te deixar mais leve. Foto: Elana Dara",
-  "num_followers": 432496,
+  "num_followers": 432478,
   "original_name": "Pop Leve",
   "owner": {
     "name": "Spotify",
@@ -495,6 +495,22 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
+        "name": "Rubel & Orquestra (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3NGLa8zENIze1NTD71K1eY"
+      },
+      "artists": [
+        {
+          "name": "Rubel",
+          "url": "https://open.spotify.com/artist/0slVGXBggrLglTLNKbeEyW"
+        }
+      ],
+      "duration_ms": 402250,
+      "name": "Quando Bate Aquela Saudade - Ao Vivo",
+      "url": "https://open.spotify.com/track/7nTx83z2ciaNdb7O7quDY9"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
         "name": "Quando me ver passar",
         "url": "https://open.spotify.com/album/2xUiJzdSoTEB16fD117fR7"
       },
@@ -507,22 +523,6 @@
       "duration_ms": 134753,
       "name": "Quando me ver passar",
       "url": "https://open.spotify.com/track/2CUIL76u0Nh37k1hcIwC4P"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
-        "name": "Do Outro Lado da Avenida",
-        "url": "https://open.spotify.com/album/4vmcqR8xKACMPvBX1R79qe"
-      },
-      "artists": [
-        {
-          "name": "Capim Lim\u00e3o",
-          "url": "https://open.spotify.com/artist/162x0BO4JNjBHr5qJXaD5P"
-        }
-      ],
-      "duration_ms": 231413,
-      "name": "A \u00daltima Can\u00e7\u00e3o De Amor",
-      "url": "https://open.spotify.com/track/3awnK0B1KMlpxLkhW2CewR"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -543,22 +543,78 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
-        "name": "Quero Descobrir",
-        "url": "https://open.spotify.com/album/5wzKrU0eUxhcdf6nNxtBze"
+        "name": "Do Outro Lado da Avenida",
+        "url": "https://open.spotify.com/album/4vmcqR8xKACMPvBX1R79qe"
       },
       "artists": [
         {
-          "name": "Doral",
-          "url": "https://open.spotify.com/artist/3yMvydJf1VUFfuFjdYK3Hp"
-        },
-        {
-          "name": "Reis do Nada",
-          "url": "https://open.spotify.com/artist/53uVJS9yN2F0iVsZU05or3"
+          "name": "Capim Lim\u00e3o",
+          "url": "https://open.spotify.com/artist/162x0BO4JNjBHr5qJXaD5P"
         }
       ],
-      "duration_ms": 177647,
-      "name": "Quero Descobrir",
-      "url": "https://open.spotify.com/track/2IqfiQXWiJs4uWUO3GGcM0"
+      "duration_ms": 231413,
+      "name": "A \u00daltima Can\u00e7\u00e3o De Amor",
+      "url": "https://open.spotify.com/track/3awnK0B1KMlpxLkhW2CewR"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
+        "name": "Disco Tropical",
+        "url": "https://open.spotify.com/album/48u742La5dmspDrdWrvHvC"
+      },
+      "artists": [
+        {
+          "name": "Lucas Pretti",
+          "url": "https://open.spotify.com/artist/248XKLuHF7rx0BAJmgq1Op"
+        }
+      ],
+      "duration_ms": 177655,
+      "name": "Jungle Kids",
+      "url": "https://open.spotify.com/track/7KMFSpd2r9OqOCQBgpXXFI"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
+        "name": "Permita-se",
+        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
+      },
+      "artists": [
+        {
+          "name": "Yan Cloud",
+          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
+        },
+        {
+          "name": "Ryan Fidelis",
+          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
+        },
+        {
+          "name": "Paulo DK",
+          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
+        },
+        {
+          "name": "JnrBeats",
+          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
+        }
+      ],
+      "duration_ms": 177600,
+      "name": "Pra Qu\u00ea?",
+      "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
+        "name": "Bela Vista, 133",
+        "url": "https://open.spotify.com/album/47l7dEphOlDIUb0anLNH0w"
+      },
+      "artists": [
+        {
+          "name": "Bryan Behr",
+          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
+        }
+      ],
+      "duration_ms": 143810,
+      "name": "Concreto, ferro e saudade",
+      "url": "https://open.spotify.com/track/5F93PvARHaMpnkzCdK7rkQ"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -579,18 +635,22 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
-        "name": "Bela Vista, 133",
-        "url": "https://open.spotify.com/album/47l7dEphOlDIUb0anLNH0w"
+        "name": "Quero Descobrir",
+        "url": "https://open.spotify.com/album/5wzKrU0eUxhcdf6nNxtBze"
       },
       "artists": [
         {
-          "name": "Bryan Behr",
-          "url": "https://open.spotify.com/artist/1nbIxJpSdhe1dzImxd8WfF"
+          "name": "Doral",
+          "url": "https://open.spotify.com/artist/3yMvydJf1VUFfuFjdYK3Hp"
+        },
+        {
+          "name": "Reis do Nada",
+          "url": "https://open.spotify.com/artist/53uVJS9yN2F0iVsZU05or3"
         }
       ],
-      "duration_ms": 143810,
-      "name": "Concreto, ferro e saudade",
-      "url": "https://open.spotify.com/track/5F93PvARHaMpnkzCdK7rkQ"
+      "duration_ms": 177647,
+      "name": "Quero Descobrir",
+      "url": "https://open.spotify.com/track/2IqfiQXWiJs4uWUO3GGcM0"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -663,6 +723,22 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
+        "name": "QUASE",
+        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
+      },
+      "artists": [
+        {
+          "name": "Gabi Vicari",
+          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
+        }
+      ],
+      "duration_ms": 158023,
+      "name": "QUASE",
+      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
         "name": "NORTEAR",
         "url": "https://open.spotify.com/album/11sBu1W6HvPSC9KrgIQLjq"
       },
@@ -707,22 +783,6 @@
       "duration_ms": 124005,
       "name": "Onde Mora Voc\u00ea",
       "url": "https://open.spotify.com/track/55e8KE3qMjGejMgwMm6si7"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
-        "name": "QUASE",
-        "url": "https://open.spotify.com/album/5i3ZFneZMIxAtBSpcQFyFZ"
-      },
-      "artists": [
-        {
-          "name": "Gabi Vicari",
-          "url": "https://open.spotify.com/artist/5A0FNnwAduqJICXU1PGBg8"
-        }
-      ],
-      "duration_ms": 158023,
-      "name": "QUASE",
-      "url": "https://open.spotify.com/track/5df0v8MZSS3Tp5f1dgVSjo"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -779,38 +839,6 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
-        "name": "Rubel & Orquestra (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3NGLa8zENIze1NTD71K1eY"
-      },
-      "artists": [
-        {
-          "name": "Rubel",
-          "url": "https://open.spotify.com/artist/0slVGXBggrLglTLNKbeEyW"
-        }
-      ],
-      "duration_ms": 402250,
-      "name": "Quando Bate Aquela Saudade - Ao Vivo",
-      "url": "https://open.spotify.com/track/7nTx83z2ciaNdb7O7quDY9"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
-        "name": "Disco Tropical",
-        "url": "https://open.spotify.com/album/48u742La5dmspDrdWrvHvC"
-      },
-      "artists": [
-        {
-          "name": "Lucas Pretti",
-          "url": "https://open.spotify.com/artist/248XKLuHF7rx0BAJmgq1Op"
-        }
-      ],
-      "duration_ms": 177655,
-      "name": "Jungle Kids",
-      "url": "https://open.spotify.com/track/7KMFSpd2r9OqOCQBgpXXFI"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
         "name": "Inimagin\u00e1vel (Ac\u00fastico)",
         "url": "https://open.spotify.com/album/1AjehfvtwQTt5vFZMbv8Ue"
       },
@@ -827,6 +855,22 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
+        "name": "Luzes de Dezembro",
+        "url": "https://open.spotify.com/album/3tSU8C8h4fTixuXbf9yRXM"
+      },
+      "artists": [
+        {
+          "name": "Mariana Nolasco",
+          "url": "https://open.spotify.com/artist/2DMXwm5MCyjDIQ7W3Zh7EH"
+        }
+      ],
+      "duration_ms": 120118,
+      "name": "Luzes de Dezembro - Ac\u00fastico",
+      "url": "https://open.spotify.com/track/6DaJYNMuQRhL5FWOx6LOUN"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
         "name": "Setembro",
         "url": "https://open.spotify.com/album/664fP87yIBwGsVN1ceZjO5"
       },
@@ -839,34 +883,6 @@
       "duration_ms": 181690,
       "name": "Setembro",
       "url": "https://open.spotify.com/track/5R7UoAtZIQACKBWe4nY7Mi"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
-        "name": "Permita-se",
-        "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
-      },
-      "artists": [
-        {
-          "name": "Yan Cloud",
-          "url": "https://open.spotify.com/artist/6J23LhPbu4ccHOHEnDxnDP"
-        },
-        {
-          "name": "Ryan Fidelis",
-          "url": "https://open.spotify.com/artist/4rkTUIMEwnwtVEXFZDqFjm"
-        },
-        {
-          "name": "Paulo DK",
-          "url": "https://open.spotify.com/artist/2Myk2DtqukZ93luvEncLEE"
-        },
-        {
-          "name": "JnrBeats",
-          "url": "https://open.spotify.com/artist/6XDB7IrLqvgRgI0ZrQ9hqt"
-        }
-      ],
-      "duration_ms": 177600,
-      "name": "Pra Qu\u00ea?",
-      "url": "https://open.spotify.com/track/2SHQhuPebed2GgToWzqNOG"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -971,22 +987,18 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
-        "name": "SORTE (ao vivo)",
-        "url": "https://open.spotify.com/album/5OuplhVjCUWMfM5HZoKYIo"
+        "name": "me devora (no canto da cama)",
+        "url": "https://open.spotify.com/album/4wGcJDkEMWcRuwahExFw6Q"
       },
       "artists": [
         {
-          "name": "Mar.iana",
-          "url": "https://open.spotify.com/artist/48vcFBrAdtdJXjVWZKuuwH"
-        },
-        {
-          "name": "Gabriel Elias",
-          "url": "https://open.spotify.com/artist/5M06IyTZgyRlWeNjazqsZK"
+          "name": "garotamilena",
+          "url": "https://open.spotify.com/artist/1DwC5f9hcduIrHM6gp7mVo"
         }
       ],
-      "duration_ms": 171006,
-      "name": "SORTE - ao vivo",
-      "url": "https://open.spotify.com/track/6EQlWC2aYppDQnQ57rQLzO"
+      "duration_ms": 158445,
+      "name": "me devora (no canto da cama)",
+      "url": "https://open.spotify.com/track/0CLQ7zlbTepVX6j1sJpccP"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -1003,6 +1015,26 @@
       "duration_ms": 181666,
       "name": "Manh\u00e3 de Sol",
       "url": "https://open.spotify.com/track/6IK8FcpWZ1j6VJvAqnjH0g"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
+        "name": "SORTE (ao vivo)",
+        "url": "https://open.spotify.com/album/5OuplhVjCUWMfM5HZoKYIo"
+      },
+      "artists": [
+        {
+          "name": "Mar.iana",
+          "url": "https://open.spotify.com/artist/48vcFBrAdtdJXjVWZKuuwH"
+        },
+        {
+          "name": "Gabriel Elias",
+          "url": "https://open.spotify.com/artist/5M06IyTZgyRlWeNjazqsZK"
+        }
+      ],
+      "duration_ms": 171006,
+      "name": "SORTE - ao vivo",
+      "url": "https://open.spotify.com/track/6EQlWC2aYppDQnQ57rQLzO"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -1131,22 +1163,6 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
-        "name": "Luzes de Dezembro",
-        "url": "https://open.spotify.com/album/3tSU8C8h4fTixuXbf9yRXM"
-      },
-      "artists": [
-        {
-          "name": "Mariana Nolasco",
-          "url": "https://open.spotify.com/artist/2DMXwm5MCyjDIQ7W3Zh7EH"
-        }
-      ],
-      "duration_ms": 120118,
-      "name": "Luzes de Dezembro - Ac\u00fastico",
-      "url": "https://open.spotify.com/track/6DaJYNMuQRhL5FWOx6LOUN"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
         "name": "te quero sem final",
         "url": "https://open.spotify.com/album/7f5EwAe0O71eZf6JAt0UZI"
       },
@@ -1183,22 +1199,6 @@
       "duration_ms": 245009,
       "name": "Tudo Pode Mudar (Acusticamente)",
       "url": "https://open.spotify.com/track/0JyM1LLibIxFoqoUpzpRvb"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
-        "name": "me devora (no canto da cama)",
-        "url": "https://open.spotify.com/album/4wGcJDkEMWcRuwahExFw6Q"
-      },
-      "artists": [
-        {
-          "name": "garotamilena",
-          "url": "https://open.spotify.com/artist/1DwC5f9hcduIrHM6gp7mVo"
-        }
-      ],
-      "duration_ms": 158445,
-      "name": "me devora (no canto da cama)",
-      "url": "https://open.spotify.com/track/0CLQ7zlbTepVX6j1sJpccP"
     },
     {
       "added_at": "2026-12-11 03:00:41",
@@ -1423,6 +1423,22 @@
     {
       "added_at": "2026-12-11 03:00:41",
       "album": {
+        "name": "Chuva de Ver\u00e3o",
+        "url": "https://open.spotify.com/album/1eJcnVDAiY1dWH3daN9sMo"
+      },
+      "artists": [
+        {
+          "name": "Pilar",
+          "url": "https://open.spotify.com/artist/73m22Pkj7wtATvxtsnuLhe"
+        }
+      ],
+      "duration_ms": 166736,
+      "name": "Chuva de Ver\u00e3o",
+      "url": "https://open.spotify.com/track/2lcbWL9oyHhlfxZzlKoCBB"
+    },
+    {
+      "added_at": "2026-12-11 03:00:41",
+      "album": {
         "name": "Ser Teu Amor",
         "url": "https://open.spotify.com/album/5PEo2OIltLBvj7XAKhPrjx"
       },
@@ -1455,22 +1471,6 @@
       "duration_ms": 178820,
       "name": "vida leve - ao vivo",
       "url": "https://open.spotify.com/track/7tHxVljbNwcFhTfI5XLPvR"
-    },
-    {
-      "added_at": "2026-12-11 03:00:41",
-      "album": {
-        "name": "Chuva de Ver\u00e3o",
-        "url": "https://open.spotify.com/album/1eJcnVDAiY1dWH3daN9sMo"
-      },
-      "artists": [
-        {
-          "name": "Pilar",
-          "url": "https://open.spotify.com/artist/73m22Pkj7wtATvxtsnuLhe"
-        }
-      ],
-      "duration_ms": 166736,
-      "name": "Chuva de Ver\u00e3o",
-      "url": "https://open.spotify.com/track/2lcbWL9oyHhlfxZzlKoCBB"
     },
     {
       "added_at": "2026-12-11 03:00:41",

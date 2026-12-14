@@ -4,7 +4,7 @@
 
 > Pacific reggae, roots rockers\. Relax, you're on island time\. Cover: Te Wehi
 
-285 songs - 17 hr 28 min
+286 songs - 17 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -131,6 +131,7 @@
 | [Knocking At Your Door](https://open.spotify.com/track/3bD9UWCXR7WBLk6KbGvmUH) | [SIX60](https://open.spotify.com/artist/1caoBfXJrbKCwIaTzGkyHn) | [Knocking At Your Door](https://open.spotify.com/album/3s9uPBBoB09U3x9MwCsngD) | 2:34 | 2026-05-11 | 2026-08-04 |
 | [Ko tāua](https://open.spotify.com/track/3eVGdEe5r9voTSCBnU9iYJ) | [Origin Roots Aotearoa O.R.A](https://open.spotify.com/artist/4WykzeICsk5yiLrLUXjikI) | [He Reo ORA](https://open.spotify.com/album/6iIahwgrxneTrOxyPFYegM) | 3:33 | 2024-03-21 | 2025-09-10 |
 | [Ko tāua](https://open.spotify.com/track/6VhUHRtjl9MWAmbty4dCax) | [Origin Roots Aotearoa O.R.A](https://open.spotify.com/artist/4WykzeICsk5yiLrLUXjikI) | [He Reo ORA](https://open.spotify.com/album/0VwVSuolA8uJfRah4mCi2e) | 3:33 | 2023-11-28 | 2024-04-19 |
+| [La Vie Dansante](https://open.spotify.com/track/7nFWQSXmkQK8LUNQSct4P4) | [A.R.T](https://open.spotify.com/artist/6cJ05UAQ2Yab1UBcf5CrBU) | [La Vie Dansante](https://open.spotify.com/album/5xuXs0L9Eezf8q8PtEDjVy) | 3:04 | 2026-11-03 |  |
 | [Lady Love](https://open.spotify.com/track/5ots0AQqS1l0CZS2M1jVK0) | [Bina Butta](https://open.spotify.com/artist/7iByFcncYwzUOf7dPPF9JK), [Kennyon Brown](https://open.spotify.com/artist/3igAFhxWKhbkKOsPtJVzn5) | [Lady Love](https://open.spotify.com/album/099n7gC2449ZTlnovvX0BI) | 4:34 | 2024-03-21 | 2025-09-10 |
 | [Lady Love](https://open.spotify.com/track/6mGbKWceonopIGy0O6g1xb) | [Bina Butta](https://open.spotify.com/artist/7iByFcncYwzUOf7dPPF9JK), [Kennyon Brown](https://open.spotify.com/artist/3igAFhxWKhbkKOsPtJVzn5) | [Lady Love](https://open.spotify.com/album/4QIy4rcpvFEWb7tWRPS7O9) | 4:34 | 2023-11-28 | 2024-04-19 |
 | [Late Night](https://open.spotify.com/track/5tnJCpoksQESaofOWrZifu) | [Victor J Sefo](https://open.spotify.com/artist/2C1zgkYFPzuU7GBM66c1S9), [etu](https://open.spotify.com/artist/15XmtXC5NpeFw9Sf1W5PfD), [Sefos.Beats](https://open.spotify.com/artist/2aTFbEhLLTETPB9jRgs8VI) | [Late Night](https://open.spotify.com/album/6GAIfELSf6hYaUsQikTOGQ) | 2:52 | 2024-02-28 | 2025-09-10 |
@@ -256,7 +257,7 @@
 | [SURE \(KISS ME\)](https://open.spotify.com/track/1eTV72tqhTQqonSousLmEr) | [Swiss](https://open.spotify.com/artist/3iRQU5nfA9uLRPgmXXhbCy) | [SURE \(KISS ME\)](https://open.spotify.com/album/3wk4dEAwHtuNdQ89QoB3Le) | 3:42 | 2024-03-21 | 2025-09-10 |
 | [SURE \(KISS ME\)](https://open.spotify.com/track/2sQueUGJVtYDrCA8DUnszL) | [Swiss](https://open.spotify.com/artist/3iRQU5nfA9uLRPgmXXhbCy), [Albert Cook](https://open.spotify.com/artist/3OU7HewcnwzxdR1ZezPkZH) | [SURE \(KISS ME\)](https://open.spotify.com/album/0KE4y8tMW0MUdfrH5n35f2) | 3:42 | 2023-11-28 | 2024-04-19 |
 | [Sweet Darlin'](https://open.spotify.com/track/16xm2K8WsZl4OBojftNxeV) | [Fiji](https://open.spotify.com/artist/0DAaoRtoM8z0DHIhIzP4mJ) | [Born & Raised](https://open.spotify.com/album/0J1lLuvXebQmFLwm1Vn7QM) | 4:32 | 2025-09-09 |  |
-| [Sweet Love](https://open.spotify.com/track/2Hj6NXHSAf2Iuhgme1jQto) | [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [Sweet Love](https://open.spotify.com/album/2MRt8KcILMU2PUuAzBpKwU) | 3:32 | 2025-05-01 |  |
+| [Sweet Love](https://open.spotify.com/track/2Hj6NXHSAf2Iuhgme1jQto) | [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [Sweet Love](https://open.spotify.com/album/2MRt8KcILMU2PUuAzBpKwU) | 3:32 | 2025-05-01 | 2026-12-14 |
 | [Sweet Lover](https://open.spotify.com/track/27bYzUlo34pVueQgpD1d5V) | [Lomez Brown](https://open.spotify.com/artist/6XBe77lygQAmgBFb6MGzpD) | [Sweet Lover](https://open.spotify.com/album/7f74ZWTaFNlPvcVsifNknH) | 3:42 | 2025-09-09 |  |
 | [Take It Away](https://open.spotify.com/track/2xHZ0R5LYEbD18FOTjO7dO) | [L.A.B](https://open.spotify.com/artist/3eAOH2az3fQIfX2UAw0FfC) | [Take It Away](https://open.spotify.com/album/6IUZa6lFsU0rSCu1FYV7gL) | 3:32 | 2023-11-28 |  |
 | [Take It Easy](https://open.spotify.com/track/23jHR6RPxvK2w8XHQwrOJb) | [Stan Walker](https://open.spotify.com/artist/7fRw4ouudxR1jHgyrTIKuY) | [Inventing Myself](https://open.spotify.com/album/5K1eExMLoobEA6MtZP6XKL) | 3:21 | 2023-11-28 | 2024-11-08 |

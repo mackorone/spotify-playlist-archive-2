@@ -194,7 +194,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 191917,
       "name": "Ah G\u00fczelim",
       "url": "https://open.spotify.com/track/3Jwomutm7O2d2vwTYtdCGq"
@@ -348,7 +348,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 192000,
       "name": "ALO",
       "url": "https://open.spotify.com/track/5rwkmcw5tPCSQMb3c8TIXh"
@@ -3025,6 +3025,24 @@
     },
     {
       "album": {
+        "name": "Gonca Mualla",
+        "url": "https://open.spotify.com/album/1uyhGrSuQtHQtB2PucYETx"
+      },
+      "artists": [
+        {
+          "name": "Ba\u015far Keklik",
+          "url": "https://open.spotify.com/artist/5m5Z5rAO3wYF1rvJmzhv7o"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228140,
+      "name": "Gonca Mualla",
+      "url": "https://open.spotify.com/track/7pLDzl6wSd5HNzvacPSEk2"
+    },
+    {
+      "album": {
         "name": "Gece Film (Soundtrack)",
         "url": "https://open.spotify.com/album/7Kenl6rraE4GJi7RRev7LD"
       },
@@ -4013,6 +4031,24 @@
     },
     {
       "album": {
+        "name": "Old Tape",
+        "url": "https://open.spotify.com/album/3JIlYAt3SWATJ1jlwr6nEP"
+      },
+      "artists": [
+        {
+          "name": "Ahiyan",
+          "url": "https://open.spotify.com/artist/0U8sdaBYsYld98xOIX1nYB"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197491,
+      "name": "Karaca",
+      "url": "https://open.spotify.com/track/6ANUpncl3AVURIVRD6AT7t"
+    },
+    {
+      "album": {
         "name": "karambol",
         "url": "https://open.spotify.com/album/2ZBjdhZrB9zpD5c9eABnQp"
       },
@@ -4250,7 +4286,7 @@
       ],
       "date_added": "2026-07-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 146262,
       "name": "KIYAMAM",
       "url": "https://open.spotify.com/track/4jAMQSOz2hxsNVn0mzqEnz"
@@ -4514,7 +4550,7 @@
       ],
       "date_added": "2026-06-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-07-03",
+      "date_removed": null,
       "duration_ms": 160639,
       "name": "K\u0131rg\u0131n\u0131m",
       "url": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe"
@@ -4740,7 +4776,7 @@
       ],
       "date_added": "2025-12-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 213906,
       "name": "Maraton",
       "url": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh"
@@ -4784,6 +4820,28 @@
       "duration_ms": 137671,
       "name": "MA\u015eALLAH",
       "url": "https://open.spotify.com/track/2qzQNdEUKc9ntvASZgsAo3"
+    },
+    {
+      "album": {
+        "name": "Medcezir",
+        "url": "https://open.spotify.com/album/0LweKHF8oQbOcirInWdoLf"
+      },
+      "artists": [
+        {
+          "name": "BEGE",
+          "url": "https://open.spotify.com/artist/6q1sTU51oryTTcWTPTd0VC"
+        },
+        {
+          "name": "Aleina",
+          "url": "https://open.spotify.com/artist/6P39eRuR054c5g7Ziavmb8"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171510,
+      "name": "Medcezir",
+      "url": "https://open.spotify.com/track/7KPN3Z7QBRHuWPukEr9EsA"
     },
     {
       "album": {
@@ -5242,7 +5300,7 @@
       ],
       "date_added": "2026-11-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 184000,
       "name": "Olurmusun?",
       "url": "https://open.spotify.com/track/3hvvCCnS4JyToL2R8XmMyf"
@@ -5416,6 +5474,28 @@
       "duration_ms": 219374,
       "name": "PERDE",
       "url": "https://open.spotify.com/track/7xYtgtwlgXvpiTnXUAkceF"
+    },
+    {
+      "album": {
+        "name": "1",
+        "url": "https://open.spotify.com/album/3j9PJGBzDOIyjaKzlgv4ZF"
+      },
+      "artists": [
+        {
+          "name": "KAVAK",
+          "url": "https://open.spotify.com/artist/24OGdBr3r58ksMLJkMXZZY"
+        },
+        {
+          "name": "BAKAN",
+          "url": "https://open.spotify.com/artist/3pELTNcBXbfHktNPFTUsNW"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 112574,
+      "name": "PIONEER",
+      "url": "https://open.spotify.com/track/4bgJhSS0oGtdBNIGF0IN3X"
     },
     {
       "album": {
@@ -6298,7 +6378,7 @@
       ],
       "date_added": "2026-09-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 291866,
       "name": "Son A\u015fk\u0131m - Remastered",
       "url": "https://open.spotify.com/track/1GGBucUcIOxXZ208i3jNGT"
@@ -7050,7 +7130,7 @@
       ],
       "date_added": "2026-05-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 151318,
       "name": "Yang\u0131n Yeri",
       "url": "https://open.spotify.com/track/1NR60P6PMHaFJpuATZG7Bg"
@@ -7652,7 +7732,7 @@
       ],
       "date_added": "2026-06-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 240782,
       "name": "\u00c7ok G\u00fczel G\u00fcl\u00fcyorsun",
       "url": "https://open.spotify.com/track/7rsrUU3OGXQwTHWWMZwlw8"
@@ -7728,7 +7808,7 @@
       ],
       "date_added": "2026-03-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-01",
+      "date_removed": null,
       "duration_ms": 174545,
       "name": "\u00d6mr\u00fcm",
       "url": "https://open.spotify.com/track/4e54GhjU0PAXwbGvbwAPz6"

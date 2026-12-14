@@ -4,7 +4,7 @@
 
 > mostly furry
 
-617 songs - 1 day 7 hr 2 min
+619 songs - 1 day 7 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [\#FLUTEGANG](https://open.spotify.com/track/7I94pAfO0mzA6AflSOZUng) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [\#FLUTEGANG](https://open.spotify.com/album/1xJn5qTtDlN5KELXJqeZjE) | 3:44 | 2024-05-22 |  |
 | ['Til the Music Stops](https://open.spotify.com/track/3CvwOhTdJzig72RZn8S5Dm) | [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM) | [Instinct](https://open.spotify.com/album/3wynjF8o8q5g2KhgzyN8Xl) | 6:07 | 2024-07-19 |  |
 | [22](https://open.spotify.com/track/59Qgbzzo8FHinMQ2R9fQUv) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Song Every Day For 30 Days](https://open.spotify.com/album/7qAWecHdD8NKV3saBi38Qe) | 1:17 | 2025-04-22 |  |
+| [4K CARPET](https://open.spotify.com/track/1i1ZJOquYT2x2PCHJjO9oX) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PASSENGERPRINCESS](https://open.spotify.com/album/6Sm7ZO5A4G1gVWqUJXeut9) | 2:00 | 2026-12-13 |  |
 | [757](https://open.spotify.com/track/4vwHBxN5OGtUqqUWvWClGd) | [100 gecs](https://open.spotify.com/artist/6PfSUFtkMVoDkx4MQkzOi3) | [10,000 gecs](https://open.spotify.com/album/2XS5McKf3zdJWpcZ4OkZPZ) | 2:06 | 2026-07-17 |  |
 | [7teen](https://open.spotify.com/track/1jfjlQPrVQhNEFXlQLelLE) | [snuffles](https://open.spotify.com/artist/0Ac3GAeNAnVxWGsSrrNob6) | [NO NICE THINGS](https://open.spotify.com/album/4Ke9hTIEJjucuy4kaWy3P1) | 2:59 | 2026-10-18 |  |
 | [8 now](https://open.spotify.com/track/3lzX0mU3pfXOQRnH0ryZJR) | [food house](https://open.spotify.com/artist/41f6TKH0EoBnj3N4xIp26g), [Gupi](https://open.spotify.com/artist/3YOvdmjSEwOqRAJ0ttfwCx), [Fraxiom](https://open.spotify.com/artist/04Y5zXsFqYRzDr6tMXj6aL) | [food house](https://open.spotify.com/album/3JBuWWY8OCHXMcQz5xxxCr) | 3:29 | 2026-07-17 |  |
@@ -440,6 +441,7 @@
 | [Puro's Home](https://open.spotify.com/track/172R0wRMnR0DDXYO6NNE16) | [Shizi 噬子](https://open.spotify.com/artist/0rGRA8bnrb5gVFY9XWLlIp) | [Changed Original Soundtrack](https://open.spotify.com/album/1FoC5vc9DKuuz3kfUOQq8R) | 1:53 | 2024-12-24 |  |
 | [PUSH UR T3MPRR](https://open.spotify.com/track/18soZ4afZktcbOaAB0RyFE) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [PUSH UR T3MPRR](https://open.spotify.com/album/4PL3uZiAhE46XZFIkeZ9gJ) | 2:28 | 2026-07-17 |  |
 | [PUSH UR T3MPRR](https://open.spotify.com/track/5NO5HPCDG8Y0ErpAISWQOJ) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [PUSH UR T3MPRR](https://open.spotify.com/album/5Bv6r4jizZcUdJbHUHm3Og) | 2:28 | 2026-08-24 |  |
+| [Raccoon Tails & Knotted Dicks](https://open.spotify.com/track/6SWgngUmmY4ISVjN71vdHB) | [4lung](https://open.spotify.com/artist/0OJS9aMfVg5cd30ZXyHU9L) | [The New 4lung Album](https://open.spotify.com/album/7ktcibSjb9UykTwVGR92NU) | 3:14 | 2026-12-14 |  |
 | [RAIN DROP](https://open.spotify.com/track/7FVy2hmHw9OQEgaEB4kLWg) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh) | [Boiler](https://open.spotify.com/album/1FopjRrsqvxJnOAIpmwRHR) | 1:43 | 2026-09-30 |  |
 | [Rainy Day](https://open.spotify.com/track/6XW0U5F6NUa8a5DJTYKUDU) | [Tundra Fox](https://open.spotify.com/artist/5YhzBLEPDn6WsOletqmX5M) | [Rainy Day](https://open.spotify.com/album/4Q1XNk7cuCy9ojNXJdMtGh) | 1:52 | 2026-11-25 |  |
 | [Raised by Aliens](https://open.spotify.com/track/5ezyCaoc5XiVdkpRYWeyG5) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf) | [Raised by Aliens](https://open.spotify.com/album/1mTM51rvOXPen3pVzekCf3) | 3:05 | 2024-12-07 |  |

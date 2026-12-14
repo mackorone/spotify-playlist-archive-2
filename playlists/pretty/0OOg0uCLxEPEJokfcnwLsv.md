@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 
 > These are some independent rock bands you need to hear.
 
-[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,533 likes - 89 songs - 5 hr 21 min
+[Live To Jam](https://open.spotify.com/user/314as7ertwdr2zzyu25oqwcdsha4) - 1,549 likes - 95 songs - 5 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -97,5 +97,11 @@ pretty - [cumulative](/playlists/cumulative/0OOg0uCLxEPEJokfcnwLsv.md) - [plain]
 | 87 | [Wildfire](https://open.spotify.com/track/6b6zHUqfljsAoNdSwr4sIe) | [finding light](https://open.spotify.com/artist/6KC3fFczcODdiMKk0RzsFX) | [Wildfire](https://open.spotify.com/album/6Phdnlfh3jH3okO1HFRxdT) | 2:52 |
 | 88 | [Omitted from the Obituary](https://open.spotify.com/track/4xE4bKu27HwdG9Mk0Qfhi7) | [Richard Daub](https://open.spotify.com/artist/3blFR20whkRSrgXce4kemu) | [Richard Daub II](https://open.spotify.com/album/316gJgjIasKjY3HjGDgZ8I) | 5:27 |
 | 89 | [Reluctant Gods](https://open.spotify.com/track/2uM1I7M7Ro7iRMAQwN6FKA) | [The Stines](https://open.spotify.com/artist/1E9xKu2r3ILf5eM3ReCQnq) | [Kamikaze Karma](https://open.spotify.com/album/62KBVCs7pIdfzVngUYC6FP) | 3:42 |
+| 90 | [Long Way Back](https://open.spotify.com/track/5KzTKN4TB4pPsMLQMuzUAr) | [Sweet Electric](https://open.spotify.com/artist/2I2JaAstxZhlU1fmnRZSEm) | [Long Way Back](https://open.spotify.com/album/69LFgCAV86GGkkVkBABtTG) | 3:52 |
+| 91 | [Good Citizen](https://open.spotify.com/track/5hySe7Qq2mcvM6BjkVH8il) | [LIGHTNING GUSTO](https://open.spotify.com/artist/3pb57MwbWCOuP4GXMq2ngs) | [Good Citizen](https://open.spotify.com/album/2eGRrRqiki6XwavKJRaE2s) | 3:51 |
+| 92 | [sparkles](https://open.spotify.com/track/2USvuzXtQIR05I6kP7IEt6) | [hideaways.](https://open.spotify.com/artist/69GTkLWVatpJWSJlmKNdUG) | [sparkles](https://open.spotify.com/album/1iFXnOBQejkpHOsFJcPZ2n) | 4:06 |
+| 93 | [Burden](https://open.spotify.com/track/7wtz2OrBGsiq4Hs07fCAo6) | [The Kiffs](https://open.spotify.com/artist/3xZRG3IdVeo6jeVNitBYeX) | [Burden](https://open.spotify.com/album/2ZQogt3Tl8FayEKXNx0KR8) | 4:12 |
+| 94 | [Nights Into Days](https://open.spotify.com/track/5EAF8yTW6L37IFpr3Vilyc) | [Xellay](https://open.spotify.com/artist/2BchMZ58NcNDLLerRnF0NR) | [Nights Into Days](https://open.spotify.com/album/1F2tD3nAMioevG0dKprvaA) | 3:11 |
+| 95 | [If the Lights Go Out](https://open.spotify.com/track/1oKiW2P1nPZRujmYpzvkwN) | [No Promises](https://open.spotify.com/artist/3omWGSxvLutpW1CqPb0FSO) | [If the Lights Go Out](https://open.spotify.com/album/4BhS3KPFMiUUCFSk6u6pfv) | 4:53 |
 
-Snapshot ID: `AAAHfLax2rDvQ+oKPkVGx98qWNOkq7uo`
+Snapshot ID: `AAAHghVXstLHb1l7WPIw7pCVjgdWqqui`

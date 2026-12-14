@@ -1,6 +1,6 @@
 {
   "description": "Your personalized GTA Vice City radio station",
-  "num_followers": 10217,
+  "num_followers": 10526,
   "original_name": "Grand Theft Auto Vice City Radio",
   "owner": {
     "name": "Spotify",
@@ -907,22 +907,6 @@
     {
       "added_at": "2026-11-20 02:29:22",
       "album": {
-        "name": "Madhouse: The Very Best Of Anthrax",
-        "url": "https://open.spotify.com/album/4bEDy6q9D9o3yBrWD1rDl5"
-      },
-      "artists": [
-        {
-          "name": "Anthrax",
-          "url": "https://open.spotify.com/artist/3JysSUOyfVs1UQ0UaESheP"
-        }
-      ],
-      "duration_ms": 258733,
-      "name": "Madhouse",
-      "url": "https://open.spotify.com/track/0nwfvskzarf7h3ZkXz1bH8"
-    },
-    {
-      "added_at": "2026-11-20 02:29:22",
-      "album": {
         "name": "Grand Theft Auto: Vice City - Music from Radio Espantoso (Original Video Game Soundtrack)",
         "url": "https://open.spotify.com/album/4t2lsdCpSPZ8rZtRUI2zrH"
       },
@@ -935,6 +919,22 @@
       "duration_ms": 206541,
       "name": "Yo Te Mir\u00e9",
       "url": "https://open.spotify.com/track/2HQYXzjhfMMRYtxxXZwYkv"
+    },
+    {
+      "added_at": "2026-11-20 02:29:22",
+      "album": {
+        "name": "Madhouse: The Very Best Of Anthrax",
+        "url": "https://open.spotify.com/album/4bEDy6q9D9o3yBrWD1rDl5"
+      },
+      "artists": [
+        {
+          "name": "Anthrax",
+          "url": "https://open.spotify.com/artist/3JysSUOyfVs1UQ0UaESheP"
+        }
+      ],
+      "duration_ms": 258733,
+      "name": "Madhouse",
+      "url": "https://open.spotify.com/track/0nwfvskzarf7h3ZkXz1bH8"
     },
     {
       "added_at": "2026-11-20 02:29:22",
@@ -1099,22 +1099,6 @@
     {
       "added_at": "2026-11-20 02:29:22",
       "album": {
-        "name": "The Very Best Of Kim Wilde",
-        "url": "https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz"
-      },
-      "artists": [
-        {
-          "name": "Kim Wilde",
-          "url": "https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo"
-        }
-      ],
-      "duration_ms": 204480,
-      "name": "Kids In America",
-      "url": "https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD"
-    },
-    {
-      "added_at": "2026-11-20 02:29:22",
-      "album": {
         "name": "99 Luftballons",
         "url": "https://open.spotify.com/album/0V8ETNFjMiaCoG45ZPWsUs"
       },
@@ -1127,6 +1111,22 @@
       "duration_ms": 233000,
       "name": "99 Luftballons",
       "url": "https://open.spotify.com/track/6HA97v4wEGQ5TUClRM0XLc"
+    },
+    {
+      "added_at": "2026-11-20 02:29:22",
+      "album": {
+        "name": "The Very Best Of Kim Wilde",
+        "url": "https://open.spotify.com/album/0W8AprzSATgTr5urju5yYz"
+      },
+      "artists": [
+        {
+          "name": "Kim Wilde",
+          "url": "https://open.spotify.com/artist/73a6pNH4YtLNgDbPQwXveo"
+        }
+      ],
+      "duration_ms": 204480,
+      "name": "Kids In America",
+      "url": "https://open.spotify.com/track/0q4xWbV08szzUpGPhVsrcD"
     },
     {
       "added_at": "2026-11-20 02:29:22",

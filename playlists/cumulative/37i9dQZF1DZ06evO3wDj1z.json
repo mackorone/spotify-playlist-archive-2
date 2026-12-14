@@ -131,6 +131,28 @@
     },
     {
       "album": {
+        "name": "Chatita Linda",
+        "url": "https://open.spotify.com/album/6TxMhcNlpTQfXCEthJnNZ2"
+      },
+      "artists": [
+        {
+          "name": "Sergio Vega \"El Shaka\"",
+          "url": "https://open.spotify.com/artist/5YNi3BopLa4XtYRtzML80L"
+        },
+        {
+          "name": "Cornelio Vega y su Dinastia",
+          "url": "https://open.spotify.com/artist/3xNhaqwvNIAP57dWgMTP1d"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 139232,
+      "name": "Chatita Linda",
+      "url": "https://open.spotify.com/track/2ov5eKYT8kE7btPPpQBQP9"
+    },
+    {
+      "album": {
         "name": "Desde el Cielo",
         "url": "https://open.spotify.com/album/3NLkn2oW8lkfe6pLbTQiRV"
       },
@@ -776,7 +798,7 @@
       ],
       "date_added": "2022-06-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 165053,
       "name": "La Mentada",
       "url": "https://open.spotify.com/track/1pnuFhrxM4mjNvHdvwA7Mc"

@@ -1,13 +1,37 @@
 {
   "description": "FurryRadio.com, furry music for furs, by furs.",
-  "num_followers": 1297,
+  "num_followers": 1328,
   "original_name": "FURRY RADIO",
   "owner": {
     "name": "Zunkz",
     "url": "https://open.spotify.com/user/21ojyqenqyu63axkiblipyqya"
   },
-  "snapshot_id": "AAAGZHlyAAFK8DR02o5IalAbCTRdiyZ3",
+  "snapshot_id": "AAAGav9epzN/X7XAajKe0rTPVXA3Szf1",
   "tracks": [
+    {
+      "added_at": "2026-12-13 17:36:23",
+      "album": {
+        "name": "bizarro comforts",
+        "url": "https://open.spotify.com/album/3TBQ3AnilPD9QMUgIo4ZUq"
+      },
+      "artists": [
+        {
+          "name": "Shifala",
+          "url": "https://open.spotify.com/artist/7LmVlBgvl4gb0wjJnos4TF"
+        },
+        {
+          "name": "ODAE",
+          "url": "https://open.spotify.com/artist/7AQzzGZ3Fg9Zf17jcgMCfd"
+        },
+        {
+          "name": "Pent Up Pup",
+          "url": "https://open.spotify.com/artist/1fz75r8SBh1ILfSL21UFuy"
+        }
+      ],
+      "duration_ms": 173316,
+      "name": "same thing",
+      "url": "https://open.spotify.com/track/1L0wqY9L0cCsP1cOTbCi0E"
+    },
     {
       "added_at": "2026-12-11 14:05:52",
       "album": {
@@ -23,6 +47,22 @@
       "duration_ms": 130741,
       "name": "the rack",
       "url": "https://open.spotify.com/track/1xV0AHjOpF7IvrX09FsOyF"
+    },
+    {
+      "added_at": "2026-03-05 04:42:47",
+      "album": {
+        "name": "outside time",
+        "url": "https://open.spotify.com/album/7IMIrH52yvx2lQmcrKQtSu"
+      },
+      "artists": [
+        {
+          "name": "flower.puppy",
+          "url": "https://open.spotify.com/artist/0jjZSbhJWA1exGhWKwQ2hM"
+        }
+      ],
+      "duration_ms": 206363,
+      "name": "let's touch grass together",
+      "url": "https://open.spotify.com/track/3XBWgopNs7PPK5e7MG8hxv"
     },
     {
       "added_at": "2026-12-11 05:24:02",
@@ -797,26 +837,6 @@
       "url": "https://open.spotify.com/track/3RuJ2AuahRIqgbdFMg1hff"
     },
     {
-      "added_at": "2026-10-30 08:57:41",
-      "album": {
-        "name": "The Lost Demos",
-        "url": "https://open.spotify.com/album/3AOWDue4brndXchkcXiTyy"
-      },
-      "artists": [
-        {
-          "name": "JohnieCanine",
-          "url": "https://open.spotify.com/artist/7aGboTX3PPIk0lm1UpN9aS"
-        },
-        {
-          "name": "Niic",
-          "url": "https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM"
-        }
-      ],
-      "duration_ms": 177221,
-      "name": "Lying From You",
-      "url": "https://open.spotify.com/track/2xBAV94AcnYO4Q4RFwQti8"
-    },
-    {
       "added_at": "2026-10-28 04:05:11",
       "album": {
         "name": "Down Bad",
@@ -1015,26 +1035,6 @@
       "duration_ms": 180000,
       "name": "I Won't Lie - Wyntr. Remix",
       "url": "https://open.spotify.com/track/3xk2aa8n7MBdQORSSho3w6"
-    },
-    {
-      "added_at": "2026-09-20 15:32:43",
-      "album": {
-        "name": "SOUNDBLAST EP",
-        "url": "https://open.spotify.com/album/0clDQUmIQ3Em3I0mGt9M3M"
-      },
-      "artists": [
-        {
-          "name": "MrKoolTrix",
-          "url": "https://open.spotify.com/artist/1FwT1hBOkIAfg3fXFo0J3x"
-        },
-        {
-          "name": "Niic",
-          "url": "https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM"
-        }
-      ],
-      "duration_ms": 290571,
-      "name": "Sign My Heart Away",
-      "url": "https://open.spotify.com/track/68r6xq0n43NJBXSDjhugs2"
     },
     {
       "added_at": "2026-09-17 16:20:11",
@@ -3495,22 +3495,6 @@
       "duration_ms": 224200,
       "name": "ROCKSTAR",
       "url": "https://open.spotify.com/track/2yJ5ttbALAxdihVUSRVfPt"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "outside time",
-        "url": "https://open.spotify.com/album/7IMIrH52yvx2lQmcrKQtSu"
-      },
-      "artists": [
-        {
-          "name": "flower.puppy",
-          "url": "https://open.spotify.com/artist/0jjZSbhJWA1exGhWKwQ2hM"
-        }
-      ],
-      "duration_ms": 206363,
-      "name": "let's touch grass together",
-      "url": "https://open.spotify.com/track/3XBWgopNs7PPK5e7MG8hxv"
     },
     {
       "added_at": "2026-03-05 04:42:47",
@@ -7787,26 +7771,6 @@
       "duration_ms": 314308,
       "name": "Mt Gael",
       "url": "https://open.spotify.com/track/0VF8Dzogq3YQ8ZMGmRbB9k"
-    },
-    {
-      "added_at": "2026-03-05 04:42:47",
-      "album": {
-        "name": "Knives",
-        "url": "https://open.spotify.com/album/3YhBp1Hp4TNNnVlFYtXFr8"
-      },
-      "artists": [
-        {
-          "name": "When Snakes Sing",
-          "url": "https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ"
-        },
-        {
-          "name": "Niic",
-          "url": "https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM"
-        }
-      ],
-      "duration_ms": 178624,
-      "name": "DANCE!",
-      "url": "https://open.spotify.com/track/5Yw9HZhnnOG2tkmSaRTfBE"
     },
     {
       "added_at": "2026-03-05 04:42:47",

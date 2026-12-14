@@ -1,12 +1,12 @@
 {
   "description": "De nieuwste Hollands & Volkspop. Cover: Rene Froger & Tino Martin",
-  "num_followers": 156626,
+  "num_followers": 156621,
   "original_name": "Liever Hollands",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAEbj2Doa/J1pplNJ9sI9W52s+lbM",
+  "snapshot_id": "AAAAALvRgmxA9KOhzRF0FoQXtJFjJ75v",
   "tracks": [
     {
       "added_at": "2026-12-10 23:01:14",
@@ -107,6 +107,22 @@
       "duration_ms": 146417,
       "name": "Tinderella",
       "url": "https://open.spotify.com/track/4oHWyndWXdLKL1wnkP5aMr"
+    },
+    {
+      "added_at": "2026-12-10 23:01:14",
+      "album": {
+        "name": "Meer Dan Ooit Gevraagd",
+        "url": "https://open.spotify.com/album/02hq5PdowY3wfR0mCg8jy6"
+      },
+      "artists": [
+        {
+          "name": "Janah Louard",
+          "url": "https://open.spotify.com/artist/0crBgCRDfk6blrpkwQeTYq"
+        }
+      ],
+      "duration_ms": 161443,
+      "name": "Meer Dan ooit Gevraagd",
+      "url": "https://open.spotify.com/track/7AnCELHyFiO4zjGvrN9Cq4"
     },
     {
       "added_at": "2026-12-10 23:01:14",
@@ -243,22 +259,6 @@
       "duration_ms": 197954,
       "name": "Gisteren Heeft Zij Mij Verlaten",
       "url": "https://open.spotify.com/track/2x7IfKhCLdFyaXCGTbUFus"
-    },
-    {
-      "added_at": "2026-12-10 23:01:14",
-      "album": {
-        "name": "Meer Dan Ooit Gevraagd",
-        "url": "https://open.spotify.com/album/02hq5PdowY3wfR0mCg8jy6"
-      },
-      "artists": [
-        {
-          "name": "Janah Louard",
-          "url": "https://open.spotify.com/artist/0crBgCRDfk6blrpkwQeTYq"
-        }
-      ],
-      "duration_ms": 161443,
-      "name": "Meer Dan ooit Gevraagd",
-      "url": "https://open.spotify.com/track/7AnCELHyFiO4zjGvrN9Cq4"
     },
     {
       "added_at": "2026-12-10 23:01:14",

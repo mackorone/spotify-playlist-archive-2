@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/37i9dQZF1DX1IntnW1oGeg.md) - cumulative - [plain](/playlists/plain/37i9dQZF1DX1IntnW1oGeg) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/37i9dQZF1DX1IntnW1oGeg)
 
-### [K\-Pop Performance Video by Spotify](https://open.spotify.com/playlist/37i9dQZF1DX1IntnW1oGeg)
+### [Performance Videos by Spotify Korea](https://open.spotify.com/playlist/37i9dQZF1DX1IntnW1oGeg)
 
-> Enjoy exclusive live performance videos from K\-Pop artists produced by Spotify! \(스포티파이가 프로듀싱한 케이팝 아티스트들의 특별한 라이브 퍼포먼스 비디오를 즐겨보세요!\)
+> Enjoy Spotify exclusive live performance videos from your favorite Korean artists! \(스포티파이에서만 볼 수 있는 한국 아티스트들의 라이브 퍼포먼스 영상을 즐겨보세요!\)
 
 81 songs - 4 hr 39 min
 

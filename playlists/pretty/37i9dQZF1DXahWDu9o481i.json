@@ -1,6 +1,6 @@
 {
   "description": "The best new songs of the month, handpicked by Spotify editors. Cover: Julien Baker",
-  "num_followers": 125780,
+  "num_followers": 125768,
   "original_name": "Editors' Picks: Best Songs of November",
   "owner": {
     "name": "Spotify",
@@ -287,22 +287,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "\u7231",
-        "url": "https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj"
-      },
-      "artists": [
-        {
-          "name": "Grimes",
-          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
-        }
-      ],
-      "duration_ms": 197373,
-      "name": "KILLING GOD WITH COMPUTERS",
-      "url": "https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Lavender Buds b/w Nettle Leaves",
         "url": "https://open.spotify.com/album/5iTPrPucPUw4QwEM8rCV5M"
       },
@@ -315,6 +299,22 @@
       "duration_ms": 208170,
       "name": "Lavender Buds",
       "url": "https://open.spotify.com/track/3755f0ihUO09qh3dg7AH5A"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "\u7231",
+        "url": "https://open.spotify.com/album/2Y8q8UKpgrmPGV8mFchvIj"
+      },
+      "artists": [
+        {
+          "name": "Grimes",
+          "url": "https://open.spotify.com/artist/053q0ukIDRgzwTr4vNSwab"
+        }
+      ],
+      "duration_ms": 197373,
+      "name": "KILLING GOD WITH COMPUTERS",
+      "url": "https://open.spotify.com/track/45wasIhGDIplDfMXXAaiEJ"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -631,22 +631,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "Perfect",
-        "url": "https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs"
-      },
-      "artists": [
-        {
-          "name": "Emelie Trahan",
-          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
-        }
-      ],
-      "duration_ms": 229148,
-      "name": "Perfect",
-      "url": "https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Bad Throw, Good Catch",
         "url": "https://open.spotify.com/album/70fJvZsO9wMxqcHzhgzVBX"
       },
@@ -659,6 +643,22 @@
       "duration_ms": 215639,
       "name": "River Of Dust",
       "url": "https://open.spotify.com/track/6XkDXZgP5X44aTnlqpZc7h"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "Perfect",
+        "url": "https://open.spotify.com/album/1VB2M1pSePzXNR1qXPnLAs"
+      },
+      "artists": [
+        {
+          "name": "Emelie Trahan",
+          "url": "https://open.spotify.com/artist/26ZYSsr8RPofalTXPh4yyq"
+        }
+      ],
+      "duration_ms": 229148,
+      "name": "Perfect",
+      "url": "https://open.spotify.com/track/3aLDkLDk8ef2va9Lpg23hD"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -679,6 +679,22 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
+        "name": "Fly 1111",
+        "url": "https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM"
+      },
+      "artists": [
+        {
+          "name": "Emma Ogier",
+          "url": "https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm"
+        }
+      ],
+      "duration_ms": 247489,
+      "name": "All These Dreams",
+      "url": "https://open.spotify.com/track/1g0Rrc2FjsyhEDGQIKO0Va"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
         "name": "untitled (halo)",
         "url": "https://open.spotify.com/album/4TKFP2DLk1z8zn1ZGuVbsh"
       },
@@ -695,18 +711,18 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "Fly 1111",
-        "url": "https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM"
+        "name": "Grace EP",
+        "url": "https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T"
       },
       "artists": [
         {
-          "name": "Emma Ogier",
-          "url": "https://open.spotify.com/artist/7lVBH2nQlHcpcU4RiY7izm"
+          "name": "Ranger Trucco",
+          "url": "https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3"
         }
       ],
-      "duration_ms": 247489,
-      "name": "All These Dreams",
-      "url": "https://open.spotify.com/track/1g0Rrc2FjsyhEDGQIKO0Va"
+      "duration_ms": 197538,
+      "name": "Grace",
+      "url": "https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge"
     },
     {
       "added_at": "2026-12-03 21:21:09",
@@ -735,22 +751,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "Grace EP",
-        "url": "https://open.spotify.com/album/2Vv3FpZ3eufYqLXgrc9H0T"
-      },
-      "artists": [
-        {
-          "name": "Ranger Trucco",
-          "url": "https://open.spotify.com/artist/36N80lh8tNu7XedcW55NC3"
-        }
-      ],
-      "duration_ms": 197538,
-      "name": "Grace",
-      "url": "https://open.spotify.com/track/76ZIobdl3bsAhyaf5bgOge"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "(I Can't Get Out Of) My Own Way",
         "url": "https://open.spotify.com/album/3kjhTh83RH01cJbkbUtT8s"
       },
@@ -767,22 +767,6 @@
     {
       "added_at": "2026-12-03 21:21:09",
       "album": {
-        "name": "afraid to feel",
-        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
-      },
-      "artists": [
-        {
-          "name": "ktmelodies",
-          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
-        }
-      ],
-      "duration_ms": 131428,
-      "name": "i havent heard from u in days",
-      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
-    },
-    {
-      "added_at": "2026-12-03 21:21:09",
-      "album": {
         "name": "Fly 1111",
         "url": "https://open.spotify.com/album/6tq0sS8PvlJMBWEXGn70fM"
       },
@@ -795,6 +779,22 @@
       "duration_ms": 240425,
       "name": "Believing",
       "url": "https://open.spotify.com/track/6blBGEgOegGgvJh2UFg8uz"
+    },
+    {
+      "added_at": "2026-12-03 21:21:09",
+      "album": {
+        "name": "afraid to feel",
+        "url": "https://open.spotify.com/album/3fj2MlJ9UtzzR8uD6BKcrC"
+      },
+      "artists": [
+        {
+          "name": "ktmelodies",
+          "url": "https://open.spotify.com/artist/10IVkptwI3f1wi8XYDl2hd"
+        }
+      ],
+      "duration_ms": 131428,
+      "name": "i havent heard from u in days",
+      "url": "https://open.spotify.com/track/7lk5RWIzOX6mFU8EVLaWDy"
     },
     {
       "added_at": "2026-12-03 21:21:09",

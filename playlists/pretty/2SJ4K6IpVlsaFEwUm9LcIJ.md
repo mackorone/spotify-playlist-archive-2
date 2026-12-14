@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,750 likes - 23 songs - 1 hr 32 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,752 likes - 25 songs - 1 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,5 +31,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 21 | [Much to say](https://open.spotify.com/track/29TXdFHh1HoZj9mceEtv5M) | [Fine](https://open.spotify.com/artist/2356dfnXmbn9pH0xE2sYQ5) | [Jazz dreams](https://open.spotify.com/album/04vD00822fgNjeKsJTldbT) | 2:17 |
 | 22 | [Who Knows Where The Time Goes?](https://open.spotify.com/track/3t5C5qQI3wqJasYIKOJEB7) | [Fairport Convention](https://open.spotify.com/artist/2LIdnZDzySb04oH40be1fR) | [Unhalfbricking \(Bonus Track Edition\)](https://open.spotify.com/album/4iBu85RXwpJbpNLa8SMqrx) | 5:05 |
 | 23 | [Your Hand](https://open.spotify.com/track/34RQNYr3eUVAoYDM2MPEG5) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Heartbreak Stew](https://open.spotify.com/album/71JbANfvjiWqdhCb83IrMA) | 4:30 |
+| 24 | [Roots Without a Tree](https://open.spotify.com/track/0CLUZfdJjYXRymjpvcO1wC) | [Atlas Sound](https://open.spotify.com/artist/3kGhAL9j1WyNjNkWTRQd8T) | [Thanatos](https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh) | 4:04 |
+| 25 | [Heaven's What You Make of It](https://open.spotify.com/track/0pohutAm3ZjgQ9Ukk6RWcj) | [Dummy](https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC) | [do you love the color of the sky?](https://open.spotify.com/album/4oFyh9SJqMDWb4RRr4Ix9X) | 4:27 |
 
-Snapshot ID: `AAAO5ictVlVH7hwrPf3BYGCk8gAYEqwT`
+Snapshot ID: `AAAO6BPoqH+Jsp0nvUOxK2Zf4ZIbIMV7`

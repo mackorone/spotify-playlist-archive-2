@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 
 > Spotifyが注目する、J\-Hip Hopの「その先」を担うフレッシュなアーティスト。Cover: Nust B
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,110 likes - 120 songs - 5 hr 37 min
+[Spotify](https://open.spotify.com/user/spotify) - 7,114 likes - 120 songs - 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8leXASs2BZ.md) - [plain]
 | 34 | [From rags to Rick](https://open.spotify.com/track/1ThasJxSmqBKufNUiyodHQ) | [Eien](https://open.spotify.com/artist/7p0nLKAgWDm3DNKaWTFVKX) | [From rags to Rick](https://open.spotify.com/album/5XOguK2w6MM0bYiE5bwBtj) | 2:56 |
 | 35 | [ピーター・パーカー](https://open.spotify.com/track/29hEPv2M7x1BbkIYCqeveL) | [SZK](https://open.spotify.com/artist/4RPWTmkbkOnlNYNXNYltmy) | [Braving tape 3](https://open.spotify.com/album/4za8wbXwbRKqi0SuP4sD3j) | 2:24 |
 | 36 | [A season](https://open.spotify.com/track/0rFuGR4hjJOCRNKpGYBdpM) | [Flat Line Classics](https://open.spotify.com/artist/1KHsC5YEyWGgskwjU4tVHa), [MFDP](https://open.spotify.com/artist/4VMOopnImP1XdrWOXc9ng5) | [A season](https://open.spotify.com/album/4PG9sw2A2mEE1f6fm9qY02) | 3:27 |
-| 37 | [Girls Night](https://open.spotify.com/track/2LKKC6fiQwJQADGjiCV0Wf) | [Maho](https://open.spotify.com/artist/6XdmUN2pxhTryvYEg68x4o), [KIKI](https://open.spotify.com/artist/0nSMGsCsWilJjbGfqm2Ebo) | [Girls Night](https://open.spotify.com/album/7Fcm4MDmXWbtQoCrONEixs) | 3:14 |
+| 37 | [Girls Night](https://open.spotify.com/track/2LKKC6fiQwJQADGjiCV0Wf) | [Maho](https://open.spotify.com/artist/7vgDN040TxmiPc43pz9UNW), [KIKI](https://open.spotify.com/artist/0nSMGsCsWilJjbGfqm2Ebo) | [Girls Night](https://open.spotify.com/album/7Fcm4MDmXWbtQoCrONEixs) | 3:14 |
 | 38 | [jam](https://open.spotify.com/track/4Oib2YbGbiNOnferYueN4E) | [Swagg Dom](https://open.spotify.com/artist/3wdbo7KqgwHixxVe2j4E67), [lyricsbyrico](https://open.spotify.com/artist/03isOmFA60Kt84pNFmCOds) | [jam](https://open.spotify.com/album/72h1qE6zcSQIgmYIGlzLk0) | 2:39 |
 | 39 | [\#drm](https://open.spotify.com/track/1cSRl7tK5nSO6HKEgUFIyg) | [Yvng haku](https://open.spotify.com/artist/0Npkwp9gTVdrwgh2FwIHqQ), [Rava\-ge](https://open.spotify.com/artist/407w9GuztXlnvYfgLisz7j) | [\#drm](https://open.spotify.com/album/6aTZm0SDap3TQzEBHDbFG7) | 2:15 |
 | 40 | [F1AWLESS](https://open.spotify.com/track/5Lk37CPT2zPqyogYs8MjZ6) | [Scarfect](https://open.spotify.com/artist/5XYa9sKPhXEmIbWdXSP0go) | [3M VS ME](https://open.spotify.com/album/6J9y1Hg172qQadzcYxgjhQ) | 1:49 |

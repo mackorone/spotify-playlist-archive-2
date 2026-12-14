@@ -1,6 +1,6 @@
 {
   "description": "Relax, heal and restore your energy",
-  "num_followers": 318866,
+  "num_followers": 318999,
   "original_name": "Savasana",
   "owner": {
     "name": "Spotify",
@@ -57,22 +57,6 @@
       "url": "https://open.spotify.com/track/210uN31E64RF58k4j6Gh4f"
     },
     {
-      "added_at": "2021-06-15 08:38:14",
-      "album": {
-        "name": "In This Moment",
-        "url": "https://open.spotify.com/album/7FQTRcg3TMdaPvaaLHiS4o"
-      },
-      "artists": [
-        {
-          "name": "Gavin Luke",
-          "url": "https://open.spotify.com/artist/2bqAlaRiT91dCQ7KMGnP8i"
-        }
-      ],
-      "duration_ms": 166827,
-      "name": "In This Moment",
-      "url": "https://open.spotify.com/track/2qz4vG6T2PYAYP5YU9dULG"
-    },
-    {
       "added_at": "2023-12-01 09:10:43",
       "album": {
         "name": "Quietness",
@@ -103,6 +87,22 @@
       "duration_ms": 206258,
       "name": "Fountain Of Calmness",
       "url": "https://open.spotify.com/track/1BcSsY73b8jCwC57mpu1Xk"
+    },
+    {
+      "added_at": "2021-06-15 08:38:14",
+      "album": {
+        "name": "In This Moment",
+        "url": "https://open.spotify.com/album/7FQTRcg3TMdaPvaaLHiS4o"
+      },
+      "artists": [
+        {
+          "name": "Gavin Luke",
+          "url": "https://open.spotify.com/artist/2bqAlaRiT91dCQ7KMGnP8i"
+        }
+      ],
+      "duration_ms": 166827,
+      "name": "In This Moment",
+      "url": "https://open.spotify.com/track/2qz4vG6T2PYAYP5YU9dULG"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -207,22 +207,6 @@
     {
       "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "At Ease",
-        "url": "https://open.spotify.com/album/3Ia4CWcgi1AxnD9s4pRyEN"
-      },
-      "artists": [
-        {
-          "name": "Steve Gorn",
-          "url": "https://open.spotify.com/artist/1CuE092UR0MnsGFKEHZNgC"
-        }
-      ],
-      "duration_ms": 332333,
-      "name": "At Ease",
-      "url": "https://open.spotify.com/track/3Y60FrikUPyqB0LQkxxsbf"
-    },
-    {
-      "added_at": "2021-06-15 08:38:14",
-      "album": {
         "name": "The Healing Process",
         "url": "https://open.spotify.com/album/6Rx2jbmQ5RWp5aCabk5LJq"
       },
@@ -235,6 +219,22 @@
       "duration_ms": 161442,
       "name": "The Healing Process",
       "url": "https://open.spotify.com/track/23puVz6Rhiq8Wax9KxnZtW"
+    },
+    {
+      "added_at": "2021-06-15 08:38:14",
+      "album": {
+        "name": "At Ease",
+        "url": "https://open.spotify.com/album/3Ia4CWcgi1AxnD9s4pRyEN"
+      },
+      "artists": [
+        {
+          "name": "Steve Gorn",
+          "url": "https://open.spotify.com/artist/1CuE092UR0MnsGFKEHZNgC"
+        }
+      ],
+      "duration_ms": 332333,
+      "name": "At Ease",
+      "url": "https://open.spotify.com/track/3Y60FrikUPyqB0LQkxxsbf"
     },
     {
       "added_at": "2023-12-01 09:10:43",
@@ -355,18 +355,18 @@
     {
       "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "Benny Bernstein",
-        "url": "https://open.spotify.com/album/0H6fiGx3oWLzmtCvxhr2lM"
+        "name": "Falling Stars",
+        "url": "https://open.spotify.com/album/54v5ne5y23CTRYnaU2yyQS"
       },
       "artists": [
         {
-          "name": "Benny Bernstein",
-          "url": "https://open.spotify.com/artist/4iJdqHLAdAbYvCrB5hDnHM"
+          "name": "Delle Alpi",
+          "url": "https://open.spotify.com/artist/6F3AbMb1nVGlPROQ0nQBqU"
         }
       ],
-      "duration_ms": 154246,
-      "name": "Conscious Jorney",
-      "url": "https://open.spotify.com/track/5huIzPcRJkbL7UyyzViQPU"
+      "duration_ms": 158423,
+      "name": "Falling Stars",
+      "url": "https://open.spotify.com/track/6nx6oC4HgnZOxC4dgsPiIU"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -395,18 +395,18 @@
     {
       "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "Falling Stars",
-        "url": "https://open.spotify.com/album/54v5ne5y23CTRYnaU2yyQS"
+        "name": "Benny Bernstein",
+        "url": "https://open.spotify.com/album/0H6fiGx3oWLzmtCvxhr2lM"
       },
       "artists": [
         {
-          "name": "Delle Alpi",
-          "url": "https://open.spotify.com/artist/6F3AbMb1nVGlPROQ0nQBqU"
+          "name": "Benny Bernstein",
+          "url": "https://open.spotify.com/artist/4iJdqHLAdAbYvCrB5hDnHM"
         }
       ],
-      "duration_ms": 158423,
-      "name": "Falling Stars",
-      "url": "https://open.spotify.com/track/6nx6oC4HgnZOxC4dgsPiIU"
+      "duration_ms": 154246,
+      "name": "Conscious Jorney",
+      "url": "https://open.spotify.com/track/5huIzPcRJkbL7UyyzViQPU"
     },
     {
       "added_at": "2023-12-01 09:10:43",
@@ -789,22 +789,6 @@
       "url": "https://open.spotify.com/track/26iz7w8tBeVwRsl6diypqN"
     },
     {
-      "added_at": "2021-06-15 08:38:14",
-      "album": {
-        "name": "Breathing Space",
-        "url": "https://open.spotify.com/album/2kgOi231E4SfAtAurK4Bmb"
-      },
-      "artists": [
-        {
-          "name": "Sacred Earth",
-          "url": "https://open.spotify.com/artist/6c4PFTwVucnE0A6l219i99"
-        }
-      ],
-      "duration_ms": 571453,
-      "name": "Grounded",
-      "url": "https://open.spotify.com/track/5K7yKfdKni76tWOckNwVlo"
-    },
-    {
       "added_at": "2023-06-27 05:36:24",
       "album": {
         "name": "In A River",
@@ -823,6 +807,22 @@
       "duration_ms": 121373,
       "name": "In A River",
       "url": "https://open.spotify.com/track/0vrnDo7jKOp6TjTyDNKcWp"
+    },
+    {
+      "added_at": "2021-06-15 08:38:14",
+      "album": {
+        "name": "Breathing Space",
+        "url": "https://open.spotify.com/album/2kgOi231E4SfAtAurK4Bmb"
+      },
+      "artists": [
+        {
+          "name": "Sacred Earth",
+          "url": "https://open.spotify.com/artist/6c4PFTwVucnE0A6l219i99"
+        }
+      ],
+      "duration_ms": 571453,
+      "name": "Grounded",
+      "url": "https://open.spotify.com/track/5K7yKfdKni76tWOckNwVlo"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -987,22 +987,6 @@
     {
       "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "Bedside Angels",
-        "url": "https://open.spotify.com/album/2TFKgSDqj74cQAMvQMMsZq"
-      },
-      "artists": [
-        {
-          "name": "Sleepy Stills",
-          "url": "https://open.spotify.com/artist/1Ft3gRFnTagadwt0sARe1r"
-        }
-      ],
-      "duration_ms": 134504,
-      "name": "Bedside Angels",
-      "url": "https://open.spotify.com/track/5zWCWoMWqqBtvJxqlzNG3k"
-    },
-    {
-      "added_at": "2021-06-15 08:38:14",
-      "album": {
         "name": "Tranquility: Just Relax - 50 Deep Meditation Tracks and Healing Sounds to Relax, Music for Spa, Study, Sleep and Well Being",
         "url": "https://open.spotify.com/album/6clHEi3juRJmRqriKRSYsc"
       },
@@ -1015,6 +999,22 @@
       "duration_ms": 234653,
       "name": "Baby Deep Sleep",
       "url": "https://open.spotify.com/track/3TMqMZ95fg68pNselDiFT4"
+    },
+    {
+      "added_at": "2021-06-15 08:38:14",
+      "album": {
+        "name": "Bedside Angels",
+        "url": "https://open.spotify.com/album/2TFKgSDqj74cQAMvQMMsZq"
+      },
+      "artists": [
+        {
+          "name": "Sleepy Stills",
+          "url": "https://open.spotify.com/artist/1Ft3gRFnTagadwt0sARe1r"
+        }
+      ],
+      "duration_ms": 134504,
+      "name": "Bedside Angels",
+      "url": "https://open.spotify.com/track/5zWCWoMWqqBtvJxqlzNG3k"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -1165,20 +1165,20 @@
       "url": "https://open.spotify.com/track/7LL5mwQEOD6dpm4Qb0K2rn"
     },
     {
-      "added_at": "2021-06-15 08:38:14",
+      "added_at": "2023-06-27 05:36:24",
       "album": {
-        "name": "Meditations for Transformation: Cycle of Life",
-        "url": "https://open.spotify.com/album/3W9Jqw4DcG9dfZm2Y53eU0"
+        "name": "Nature's Bed",
+        "url": "https://open.spotify.com/album/60aObkIVavhW6QdXVevRT1"
       },
       "artists": [
         {
-          "name": "Mirabai Ceiba",
-          "url": "https://open.spotify.com/artist/2qBg3GRK1U9XCkJ9JabBt3"
+          "name": "Soft Sky",
+          "url": "https://open.spotify.com/artist/2S1pbxlltIuIDrRypd7zWi"
         }
       ],
-      "duration_ms": 366226,
-      "name": "Savasana",
-      "url": "https://open.spotify.com/track/3Vdmlvo70yXOD0z2DSkHGJ"
+      "duration_ms": 131842,
+      "name": "Nature's Bed",
+      "url": "https://open.spotify.com/track/5O0F8J3nnm418xPwFlCPpG"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -1213,20 +1213,20 @@
       "url": "https://open.spotify.com/track/2kLEJnmA1rYMHyhClUL1jE"
     },
     {
-      "added_at": "2023-06-27 05:36:24",
+      "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "Nature's Bed",
-        "url": "https://open.spotify.com/album/60aObkIVavhW6QdXVevRT1"
+        "name": "Meditations for Transformation: Cycle of Life",
+        "url": "https://open.spotify.com/album/3W9Jqw4DcG9dfZm2Y53eU0"
       },
       "artists": [
         {
-          "name": "Soft Sky",
-          "url": "https://open.spotify.com/artist/2S1pbxlltIuIDrRypd7zWi"
+          "name": "Mirabai Ceiba",
+          "url": "https://open.spotify.com/artist/2qBg3GRK1U9XCkJ9JabBt3"
         }
       ],
-      "duration_ms": 131842,
-      "name": "Nature's Bed",
-      "url": "https://open.spotify.com/track/5O0F8J3nnm418xPwFlCPpG"
+      "duration_ms": 366226,
+      "name": "Savasana",
+      "url": "https://open.spotify.com/track/3Vdmlvo70yXOD0z2DSkHGJ"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -1247,22 +1247,6 @@
     {
       "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "Yoga Nidra - Sleep Yoga Relaxation Songs, Sacred Oriental Music for Yoga Classes",
-        "url": "https://open.spotify.com/album/34ZdFwqQzgWYqGmZmc7XFF"
-      },
-      "artists": [
-        {
-          "name": "Forest Bathing",
-          "url": "https://open.spotify.com/artist/6aJCmoJbcNSxH68H4hlVpY"
-        }
-      ],
-      "duration_ms": 288298,
-      "name": "REM Deep Sleep Inducing",
-      "url": "https://open.spotify.com/track/3X1At2FYGBPDDvrAkWUXCZ"
-    },
-    {
-      "added_at": "2021-06-15 08:38:14",
-      "album": {
         "name": "Samadhi",
         "url": "https://open.spotify.com/album/1ht80lB2Nbc3SjpKOSIi91"
       },
@@ -1279,18 +1263,18 @@
     {
       "added_at": "2021-06-15 08:38:14",
       "album": {
-        "name": "Mindfulness and Relaxation",
-        "url": "https://open.spotify.com/album/2N2hHr7r3EYQ6UGxJtIHwU"
+        "name": "Yoga Nidra - Sleep Yoga Relaxation Songs, Sacred Oriental Music for Yoga Classes",
+        "url": "https://open.spotify.com/album/34ZdFwqQzgWYqGmZmc7XFF"
       },
       "artists": [
         {
-          "name": "Savasana",
-          "url": "https://open.spotify.com/artist/071HcfBGJsWCrggabfaC5D"
+          "name": "Forest Bathing",
+          "url": "https://open.spotify.com/artist/6aJCmoJbcNSxH68H4hlVpY"
         }
       ],
-      "duration_ms": 129432,
-      "name": "Deep Meditation",
-      "url": "https://open.spotify.com/track/0vMGRC7yBCCt6MRgN79Wa0"
+      "duration_ms": 288298,
+      "name": "REM Deep Sleep Inducing",
+      "url": "https://open.spotify.com/track/3X1At2FYGBPDDvrAkWUXCZ"
     },
     {
       "added_at": "2025-02-06 10:03:27",
@@ -1311,6 +1295,22 @@
       "duration_ms": 304000,
       "name": "Poornam",
       "url": "https://open.spotify.com/track/7JRb8YV4LFbRv0ULSw1Qjs"
+    },
+    {
+      "added_at": "2021-06-15 08:38:14",
+      "album": {
+        "name": "Mindfulness and Relaxation",
+        "url": "https://open.spotify.com/album/2N2hHr7r3EYQ6UGxJtIHwU"
+      },
+      "artists": [
+        {
+          "name": "Savasana",
+          "url": "https://open.spotify.com/artist/071HcfBGJsWCrggabfaC5D"
+        }
+      ],
+      "duration_ms": 129432,
+      "name": "Deep Meditation",
+      "url": "https://open.spotify.com/track/0vMGRC7yBCCt6MRgN79Wa0"
     },
     {
       "added_at": "2021-06-15 08:38:14",
@@ -1365,22 +1365,6 @@
       "url": "https://open.spotify.com/track/2aNISqHFs3s2JXf2b6buIb"
     },
     {
-      "added_at": "2021-06-15 08:38:14",
-      "album": {
-        "name": "Yoga Harmony",
-        "url": "https://open.spotify.com/album/5kT8kbTfvjIkRNM129gjai"
-      },
-      "artists": [
-        {
-          "name": "Terry Oldfield",
-          "url": "https://open.spotify.com/artist/0DhTHSo00qVa3OQRWLzA8j"
-        }
-      ],
-      "duration_ms": 499696,
-      "name": "Earth and Sky",
-      "url": "https://open.spotify.com/track/0J6sAnH5FE4wHFr3W7qrmQ"
-    },
-    {
       "added_at": "2025-02-06 10:03:27",
       "album": {
         "name": "Trinity",
@@ -1415,6 +1399,22 @@
       "duration_ms": 399666,
       "name": "Goddess Evocation",
       "url": "https://open.spotify.com/track/6pmxIuUYfVgO9zojbQIj3O"
+    },
+    {
+      "added_at": "2021-06-15 08:38:14",
+      "album": {
+        "name": "Yoga Harmony",
+        "url": "https://open.spotify.com/album/5kT8kbTfvjIkRNM129gjai"
+      },
+      "artists": [
+        {
+          "name": "Terry Oldfield",
+          "url": "https://open.spotify.com/artist/0DhTHSo00qVa3OQRWLzA8j"
+        }
+      ],
+      "duration_ms": 499696,
+      "name": "Earth and Sky",
+      "url": "https://open.spotify.com/track/0J6sAnH5FE4wHFr3W7qrmQ"
     },
     {
       "added_at": "2021-06-15 08:38:14",

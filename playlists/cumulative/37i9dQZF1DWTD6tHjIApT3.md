@@ -4,7 +4,7 @@
 
 > 日本の女性アーティストの歌を特集。A Collection of Songs by Japanese Women Vocalists\.  cover: Sagiri Sól
 
-3,963 songs - 10 day 12 hr 3 min
+3,964 songs - 10 day 12 hr 7 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1379,7 +1379,7 @@
 | [Nisemono Smilin](https://open.spotify.com/track/3rDBU4noiq1rjG50MPKi9t) | [MANON](https://open.spotify.com/artist/5RtQtz37rszKUaMg1GeUl3) | [Nisemono Smilin](https://open.spotify.com/album/3jnprTN6EFTMgknqhN0PEI) | 3:02 | 2025-09-23 | 2025-10-01 |
 | [No Boys Allowed](https://open.spotify.com/track/1YuDWMOEULPQiFVjLTO5ku) | [me\-mai](https://open.spotify.com/artist/3mUSzVCF0uh8YuVH16vNJS), [Miraa May](https://open.spotify.com/artist/2fOvE1l01YyORhYzwoaLCM), [Litty](https://open.spotify.com/artist/7bpKgZBJlORKsMKNMoGwc0) | [No Boys Allowed](https://open.spotify.com/album/3Sv9EskZCRZ8RMdRvyi9mC) | 2:38 | 2026-05-19 | 2026-06-13 |
 | [No Control](https://open.spotify.com/track/1ULadoRnBEMCYv0GYNVcQ3) | [Leo Ieiri](https://open.spotify.com/artist/1XErHyc10VN8bfGKma1Yyc) | [No Control](https://open.spotify.com/album/2SFE4MOgcEQ6DLmsKLwMH0) | 3:06 | 2025-02-18 | 2025-02-26 |
-| [No Epilogue](https://open.spotify.com/track/3hGtbgqDrLBS6CeOpWiEuX) | [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [No Epilogue](https://open.spotify.com/album/6ZhdDIKUvLWZQMyQkcwey3) | 3:41 | 2026-06-09 |  |
+| [No Epilogue](https://open.spotify.com/track/3hGtbgqDrLBS6CeOpWiEuX) | [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [No Epilogue](https://open.spotify.com/album/6ZhdDIKUvLWZQMyQkcwey3) | 3:41 | 2026-06-09 | 2026-12-14 |
 | [No Muse](https://open.spotify.com/track/0ZCZyGzHMGlav44I6KSrsz) | [AFSHEEN](https://open.spotify.com/artist/5iwLVxdLzgm1cLrZunXzWR), [HARU NEMURI](https://open.spotify.com/artist/3cn7Ujrlj3rdyuqmOYhBJT) | [No Muse](https://open.spotify.com/album/2UWZy9f4H6JoPAbL1bLHew) | 2:15 | 2023-08-17 | 2023-08-23 |
 | [No Muse](https://open.spotify.com/track/74GXziVyklmE9cPRRtLfDk) | [AFSHEEN](https://open.spotify.com/artist/5iwLVxdLzgm1cLrZunXzWR), [HARU NEMURI](https://open.spotify.com/artist/3cn7Ujrlj3rdyuqmOYhBJT) | [No Muse](https://open.spotify.com/album/16JY4eMFy8lbAgpZT3g1jC) | 2:15 | 2023-08-17 | 2023-08-19 |
 | [No No No](https://open.spotify.com/track/5yKOPIZmynkbrlgupgeTuD) | [Miliyah](https://open.spotify.com/artist/29D4iRqjepAsZt6o5hccND), [Ryosuke "Dr.R" Sakai](https://open.spotify.com/artist/263u5RZwKz97b7f3Yy1PK8) | [No No No](https://open.spotify.com/album/44vht9AJsTBhUpiooHdooT) | 3:22 | 2024-03-26 | 2024-04-10 |
@@ -3180,6 +3180,7 @@
 | [同じ街を見ている](https://open.spotify.com/track/2leB8GyY3F7WHObWxDR8yV) | [Thiiird Place](https://open.spotify.com/artist/1p9jWKYjBCIfRSlaO7Ogxk) | [同じ街を見ている](https://open.spotify.com/album/53qmlLtEDEi6hQkLyPRZrK) | 7:45 | 2023-04-04 | 2023-04-12 |
 | [名のないハート](https://open.spotify.com/track/0DNAOJBLfijK1RU0lWVFkQ) | [aiko](https://open.spotify.com/artist/6TDMbiQCWeMClsMr9ORLRK) | [星の降る日に](https://open.spotify.com/album/1FlBbo3OAyLReiNrDcx7jN) | 4:08 | 2023-11-21 | 2023-11-23 |
 | [名もない花](https://open.spotify.com/track/2mdrMOnGvyo6fHkm0yBUKw) | [Harumi](https://open.spotify.com/artist/01AnOmJCFPom13jKelxk8D) | [名もない花](https://open.spotify.com/album/2NAwAdKun3ljVSEAtpPBD9) | 3:59 | 2023-01-19 | 2023-04-14 |
+| [名も無き詩人のように](https://open.spotify.com/track/4HDVkSfLcX9HZUO7wTP5YA) | [Mika Nakashima](https://open.spotify.com/artist/3D73KNJRMbV45N59E8IN0F) | [名も無き詩人のように](https://open.spotify.com/album/0W8gIvU8og5WuOA3qmPkYh) | 4:35 | 2026-12-08 |  |
 | [名前のない街](https://open.spotify.com/track/6eJetNdi0WMj1BAoqIsX7t) | [Kyrie](https://open.spotify.com/artist/1W3oa2UIRtBlQSPwszyIWu), [AiNA THE END](https://open.spotify.com/artist/5k7KS34gxQbzdQaXWSOVKC) | [名前のない街](https://open.spotify.com/album/3hN8H85mT5RFr2IyXrpCfJ) | 4:11 | 2023-09-19 | 2023-10-11 |
 | [名残](https://open.spotify.com/track/2ONMoWhrC8tqKvPBrBH30U) | [路地](https://open.spotify.com/artist/3oG3nGNqpuRlrqBKdigaXv) | [名残](https://open.spotify.com/album/1v3SYgQJvk95teZDHx824x) | 4:11 | 2022-09-20 | 2022-09-28 |
 | [君がおじいちゃんあたしがおばあちゃん](https://open.spotify.com/track/1SgwiPVpQ6tV3UnWGPlv5H) | [Koresawa](https://open.spotify.com/artist/6sX1XKgDIiAcVZof0SgWUe) | [日々愛々](https://open.spotify.com/album/7A82mHia7alj13QXGc6MDQ) | 3:41 | 2024-03-05 | 2024-03-07 |

@@ -4551,6 +4551,24 @@
     },
     {
       "album": {
+        "name": "Hay Onda Cuartetera",
+        "url": "https://open.spotify.com/album/3ybTALPdpnWsX7dVAA7y9H"
+      },
+      "artists": [
+        {
+          "name": "Los Reyes del Cuarteto",
+          "url": "https://open.spotify.com/artist/7xEiX76imldiwL3joKgoAm"
+        }
+      ],
+      "date_added": "2026-12-04",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208042,
+      "name": "Hay Onda Cuartetera",
+      "url": "https://open.spotify.com/track/66qvWeHw9krXiF26L01SV4"
+    },
+    {
+      "album": {
         "name": "Hola",
         "url": "https://open.spotify.com/album/380P3ZSSNeJgQ3AeyOE5dz"
       },
@@ -8514,7 +8532,7 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 217262,
       "name": "Para Repetir - Versi\u00f3n Cuarteto - En Vivo",
       "url": "https://open.spotify.com/track/0zIPLZvJpHTYlH38u9lfSw"

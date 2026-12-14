@@ -7721,6 +7721,24 @@
     },
     {
       "album": {
+        "name": "\u5225\u554f\u6211\u597d\u4e0d\u597d",
+        "url": "https://open.spotify.com/album/7ldNeIJgmrchlPonp72Nup"
+      },
+      "artists": [
+        {
+          "name": "\u5b8f\u5152 Kuan Hong",
+          "url": "https://open.spotify.com/artist/2aKuUj6H873hTJpLeBFENe"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207928,
+      "name": "\u5225\u554f\u6211\u597d\u4e0d\u597d",
+      "url": "https://open.spotify.com/track/2DJjOJoqjH7nnbtedqJpAu"
+    },
+    {
+      "album": {
         "name": "\u5225\u8aaa\u518d\u898b",
         "url": "https://open.spotify.com/album/1tKinDyHUHG2cwLB2tQWEA"
       },
@@ -13716,6 +13734,24 @@
       "duration_ms": 240705,
       "name": "\u7761\u4e0d\u8457",
       "url": "https://open.spotify.com/track/0GM2W66glRyOBd1Ckw43eF"
+    },
+    {
+      "album": {
+        "name": "\u7761\u524d\u60f3\u8d77\u4f60",
+        "url": "https://open.spotify.com/album/2zvMWTCfTm80M3JC6rzdhK"
+      },
+      "artists": [
+        {
+          "name": "CClaire \u99ac\u6137\u4f36",
+          "url": "https://open.spotify.com/artist/61G4xTzT6aWI7CyJBhY79o"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 277914,
+      "name": "\u7761\u524d\u60f3\u8d77\u4f60",
+      "url": "https://open.spotify.com/track/1pbtX3z9oibgP70qUmDX85"
     },
     {
       "album": {

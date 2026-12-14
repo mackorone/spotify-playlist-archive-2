@@ -1,6 +1,6 @@
 {
   "description": "Essential songs from the late '90s, 2000s underground hip-hop scene. Cover: J Dilla",
-  "num_followers": 659843,
+  "num_followers": 659923,
   "original_name": "I Love My Underground Classics",
   "owner": {
     "name": "Spotify",
@@ -783,6 +783,22 @@
     {
       "added_at": "2026-06-12 18:31:14",
       "album": {
+        "name": "Nia",
+        "url": "https://open.spotify.com/album/3p6jhqOzFLzlC50KKv629I"
+      },
+      "artists": [
+        {
+          "name": "Blackalicious",
+          "url": "https://open.spotify.com/artist/42Np3r8zXnaKcjLQsQSjyG"
+        }
+      ],
+      "duration_ms": 311760,
+      "name": "Deception",
+      "url": "https://open.spotify.com/track/2R0MySb9tgrWIv2mttYAYR"
+    },
+    {
+      "added_at": "2026-06-12 18:31:14",
+      "album": {
         "name": "Home Field Advantage",
         "url": "https://open.spotify.com/album/05d5zAD9KAdaJf7yQ98jxF"
       },
@@ -803,22 +819,6 @@
       "duration_ms": 234760,
       "name": "B-Boy Document '99",
       "url": "https://open.spotify.com/track/5WF9Ih0si21Anj48dD9FFN"
-    },
-    {
-      "added_at": "2026-06-12 18:31:14",
-      "album": {
-        "name": "Nia",
-        "url": "https://open.spotify.com/album/3p6jhqOzFLzlC50KKv629I"
-      },
-      "artists": [
-        {
-          "name": "Blackalicious",
-          "url": "https://open.spotify.com/artist/42Np3r8zXnaKcjLQsQSjyG"
-        }
-      ],
-      "duration_ms": 311760,
-      "name": "Deception",
-      "url": "https://open.spotify.com/track/2R0MySb9tgrWIv2mttYAYR"
     },
     {
       "added_at": "2026-06-12 18:31:14",

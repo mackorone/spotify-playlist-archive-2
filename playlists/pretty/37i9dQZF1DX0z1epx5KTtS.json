@@ -1,13 +1,33 @@
 {
-  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : R\u00e9my Adan",
-  "num_followers": 144592,
+  "description": "The best of Coup\u00e9 D\u00e9cal\u00e9 and Biama from the continent to Paris. Photo : KOMMANDER SAMO",
+  "num_followers": 144663,
   "original_name": "Coup\u00e9 D\u00e9cal\u00e9",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAAGgdrQ5xq20fv6jqe63HRwtAIIy",
+  "snapshot_id": "AAAAAMKAuf6Ftx+LAHgWFDxpstFj3G2P",
   "tracks": [
+    {
+      "added_at": "2026-12-10 23:00:19",
+      "album": {
+        "name": "PEHISAIR",
+        "url": "https://open.spotify.com/album/2crde7cMJSJFzuorwTYwow"
+      },
+      "artists": [
+        {
+          "name": "KOMMANDER SAMO",
+          "url": "https://open.spotify.com/artist/6ISXvRgrIwGbdIBahSp3iV"
+        },
+        {
+          "name": "Maa Bio",
+          "url": "https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb"
+        }
+      ],
+      "duration_ms": 100182,
+      "name": "PEHISAIR",
+      "url": "https://open.spotify.com/track/3KXEpfUgDz7wJKqZf8SV5Y"
+    },
     {
       "added_at": "2026-12-10 23:00:19",
       "album": {
@@ -79,26 +99,6 @@
       "duration_ms": 184320,
       "name": "YESSOU\u00c9",
       "url": "https://open.spotify.com/track/4xdFh8mBgHIV2vgdkTc1Lx"
-    },
-    {
-      "added_at": "2026-12-10 23:00:19",
-      "album": {
-        "name": "PEHISAIR",
-        "url": "https://open.spotify.com/album/2crde7cMJSJFzuorwTYwow"
-      },
-      "artists": [
-        {
-          "name": "KOMMANDER SAMO",
-          "url": "https://open.spotify.com/artist/6ISXvRgrIwGbdIBahSp3iV"
-        },
-        {
-          "name": "Maa Bio",
-          "url": "https://open.spotify.com/artist/07Zs2joCc5igkrjHAeYAEb"
-        }
-      ],
-      "duration_ms": 100182,
-      "name": "PEHISAIR",
-      "url": "https://open.spotify.com/track/3KXEpfUgDz7wJKqZf8SV5Y"
     },
     {
       "added_at": "2026-12-10 23:00:19",

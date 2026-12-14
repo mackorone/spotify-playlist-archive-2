@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 803,
+  "num_followers": 807,
   "original_name": "This Is Jae Stephens",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAABXs47vm+GWytxy/Ol81XW2",
+  "snapshot_id": "axyOgAAAAAAH+1ndQq/wlAwt9QgcJI4H",
   "tracks": [
     {
       "added_at": null,
@@ -135,18 +135,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "High My Name Is",
-        "url": "https://open.spotify.com/album/1b9Zonmd4gMhp2BILQ9DiV"
+        "name": "What You Need (feat THEY.)",
+        "url": "https://open.spotify.com/album/6PNzYWPwECYWRzxCQb5snv"
       },
       "artists": [
         {
           "name": "Jae Stephens",
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
+        },
+        {
+          "name": "The They",
+          "url": "https://open.spotify.com/artist/1sPdKjeLQGW8g9kY4GAM9G"
         }
       ],
-      "duration_ms": 167573,
-      "name": "Please Don't Talk to Me",
-      "url": "https://open.spotify.com/track/5VMM25GeSk123NAhOFdcpu"
+      "duration_ms": 194607,
+      "name": "What You Need (feat THEY.)",
+      "url": "https://open.spotify.com/track/0fHbxdDnol6ZeRtKrGCBrU"
     },
     {
       "added_at": null,
@@ -183,26 +187,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "What You Need (feat THEY.)",
-        "url": "https://open.spotify.com/album/6PNzYWPwECYWRzxCQb5snv"
-      },
-      "artists": [
-        {
-          "name": "Jae Stephens",
-          "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
-        },
-        {
-          "name": "The They",
-          "url": "https://open.spotify.com/artist/1sPdKjeLQGW8g9kY4GAM9G"
-        }
-      ],
-      "duration_ms": 194607,
-      "name": "What You Need (feat THEY.)",
-      "url": "https://open.spotify.com/track/0fHbxdDnol6ZeRtKrGCBrU"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "High My Name Is",
         "url": "https://open.spotify.com/album/1b9Zonmd4gMhp2BILQ9DiV"
       },
@@ -212,9 +196,29 @@
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 175923,
-      "name": "High My Name Is",
-      "url": "https://open.spotify.com/track/7CtGIu3D2Xid9UgnHzE8pO"
+      "duration_ms": 167573,
+      "name": "Please Don't Talk to Me",
+      "url": "https://open.spotify.com/track/5VMM25GeSk123NAhOFdcpu"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "if You Feel",
+        "url": "https://open.spotify.com/album/3MbutmdmYVZkJet5KXtALG"
+      },
+      "artists": [
+        {
+          "name": "Xavier Om\u00e4r",
+          "url": "https://open.spotify.com/artist/3UjPnt2nRmw10N58bBeNOg"
+        },
+        {
+          "name": "Jae Stephens",
+          "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
+        }
+      ],
+      "duration_ms": 166266,
+      "name": "All Our Time (feat. Jae Stephens)",
+      "url": "https://open.spotify.com/track/1cYVwtYE0OD7gn8GnD4H6X"
     },
     {
       "added_at": null,
@@ -251,22 +255,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "if You Feel",
-        "url": "https://open.spotify.com/album/3MbutmdmYVZkJet5KXtALG"
+        "name": "High My Name Is",
+        "url": "https://open.spotify.com/album/1b9Zonmd4gMhp2BILQ9DiV"
       },
       "artists": [
-        {
-          "name": "Xavier Om\u00e4r",
-          "url": "https://open.spotify.com/artist/3UjPnt2nRmw10N58bBeNOg"
-        },
         {
           "name": "Jae Stephens",
           "url": "https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT"
         }
       ],
-      "duration_ms": 166266,
-      "name": "All Our Time (feat. Jae Stephens)",
-      "url": "https://open.spotify.com/track/1cYVwtYE0OD7gn8GnD4H6X"
+      "duration_ms": 175923,
+      "name": "High My Name Is",
+      "url": "https://open.spotify.com/track/7CtGIu3D2Xid9UgnHzE8pO"
     },
     {
       "added_at": null,

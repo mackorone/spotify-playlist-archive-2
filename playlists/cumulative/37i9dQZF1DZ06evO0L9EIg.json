@@ -785,6 +785,24 @@
     },
     {
       "album": {
+        "name": "Stowaway (Music from the Netflix Film)",
+        "url": "https://open.spotify.com/album/3DCXB1BcqnaRnvJLEiAlBs"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136906,
+      "name": "I Will Go",
+      "url": "https://open.spotify.com/track/1m9U7DyLvuBtOo15EPQ6q7"
+    },
+    {
+      "album": {
         "name": "Conclave (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
       },
@@ -1031,6 +1049,24 @@
     },
     {
       "album": {
+        "name": "A House Of Dynamite (Soundtrack from the Netflix Film)",
+        "url": "https://open.spotify.com/album/1hUQ6j8EMIi4LZ4WjZtnmm"
+      },
+      "artists": [
+        {
+          "name": "Volker Bertelmann",
+          "url": "https://open.spotify.com/artist/1nO0SRSfsukVmUASnuravA"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 193030,
+      "name": "My Orders",
+      "url": "https://open.spotify.com/track/6KK3WAOfKxYfeKGAMklunD"
+    },
+    {
+      "album": {
         "name": "Conclave (Original Motion Picture Soundtrack)",
         "url": "https://open.spotify.com/album/450n3LTCuhmCsuUJiSo66N"
       },
@@ -1190,7 +1226,7 @@
       ],
       "date_added": "2026-10-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 331000,
       "name": "Petitions",
       "url": "https://open.spotify.com/track/1Rb7Jntx4g7OWN8BiBJ4X8"

@@ -4,7 +4,7 @@
 
 > Yeni favori sanatçını keşfet ⚡ Kapak: Öykü
 
-523 songs - 1 day 2 hr 55 min
+524 songs - 1 day 2 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -230,13 +230,14 @@
 | [Her Şey Ters Gidiyor](https://open.spotify.com/track/53es3MIKs7IAVvZ9Ok78gV) | [Derin Mevzu](https://open.spotify.com/artist/72Q2kgEHumnBXH25PYPY3z) | [Her Şey Ters Gidiyor](https://open.spotify.com/album/5wu1jC1x4UdsYc06pBOOG5) | 2:14 | 2024-11-14 | 2025-07-26 |
 | [Her Şeye İnat](https://open.spotify.com/track/051D0YSSXL3nAW2xUv4DwF) | [Siren](https://open.spotify.com/artist/4uY69xEo1jXgSSKiO06GGy) | [Her Şeye İnat](https://open.spotify.com/album/1HbGyB13Mxp5U0u7M5qThG) | 3:51 | 2026-11-03 | 2026-12-07 |
 | [Hesap](https://open.spotify.com/track/5Yv64Xy1yC1oWH8vqJnvWu) | [Dalgakıran](https://open.spotify.com/artist/7vBbFZP3e28NENy44RxRlq) | [Hesap](https://open.spotify.com/album/0gmRwLu79UMkh9rG7PWq9J) | 3:34 | 2026-04-03 | 2026-05-25 |
+| [Heyya Hey](https://open.spotify.com/track/3iPJ67OxJqktjtoRRdRaI5) | [Umay](https://open.spotify.com/artist/1iYD3ymWbdx8gulyU5DCpK) | [Heyya Hey](https://open.spotify.com/album/5e9XmstpaZhZmsmmaThf0A) | 3:03 | 2026-12-08 |  |
 | [Hipnoz](https://open.spotify.com/track/6ZcEo22gIz7CzVCm4UJvqH) | [Lavta](https://open.spotify.com/artist/0j81DyR8CkOy6rGQzorqGa) | [Hipnoz](https://open.spotify.com/album/3JL6gRAjP3ilmg9kov59Ja) | 2:21 | 2026-03-27 | 2026-04-17 |
 | [Histeri](https://open.spotify.com/track/3X8A4NYKjsDVVlewqQpy4C) | [Zulu Band](https://open.spotify.com/artist/51URLGspumjMhWGHf4J7k5) | [Histeri](https://open.spotify.com/album/0n7fToI33l3u3et2QPPoFD) | 4:38 | 2025-09-12 | 2025-09-28 |
 | [Hiç Sevmedim De](https://open.spotify.com/track/7BwBF2GXWfmmstmHlFilsW) | [Ragıb Narin](https://open.spotify.com/artist/3RcnnVusQQzqEtkvSVKPKg) | [Hiç Sevmedim De](https://open.spotify.com/album/2Mc3fYrXXYtzzcRcShgEEf) | 2:44 | 2025-04-18 | 2025-05-16 |
 | [HİÇ Mİ?](https://open.spotify.com/track/4hcUG6G5C81RXjWBShj6wM) | [Öykü](https://open.spotify.com/artist/4RhGRpWkUswnIi6vHMa0Jr) | [HİÇ Mİ?](https://open.spotify.com/album/4wFdN1fXaF83zbizlgu5eJ) | 2:09 | 2025-07-15 | 2025-09-28 |
 | [I Know That Look](https://open.spotify.com/track/2d3aHyiTobCRHHKL6M0dgP) | [Donna Mobile](https://open.spotify.com/artist/3YnfH78eIr8D7tMj1U5LPu) | [I Know That Look](https://open.spotify.com/album/4NiIFhurluZHZDPagsRJqu) | 3:07 | 2026-11-24 | 2026-12-08 |
 | [iki gözyaşı bir öpücük](https://open.spotify.com/track/6NvjnQCpJ2GfaeR5Lg2iCG) | [Femrez](https://open.spotify.com/artist/3WVQ6qhjYiLIhCcjqlMJdE) | [iki gözyaşı bir öpücük](https://open.spotify.com/album/6x0FDaRmIm1zhOYqqfjjJr) | 3:02 | 2025-09-04 | 2025-10-10 |
-| [iki yaralı kuş](https://open.spotify.com/track/7frZAaCRQFMv9lQqwlYMcZ) | [Sena Hoşel](https://open.spotify.com/artist/64UoFKhjHNjy7gb1QXlVMU) | [iki yaralı kuş](https://open.spotify.com/album/7lWFlbUF3XSUgSFYxVEL25) | 3:43 | 2026-09-29 |  |
+| [iki yaralı kuş](https://open.spotify.com/track/7frZAaCRQFMv9lQqwlYMcZ) | [Sena Hoşel](https://open.spotify.com/artist/64UoFKhjHNjy7gb1QXlVMU) | [iki yaralı kuş](https://open.spotify.com/album/7lWFlbUF3XSUgSFYxVEL25) | 3:43 | 2026-09-29 | 2026-12-14 |
 | [ilk](https://open.spotify.com/track/5bqa2T8pBDYO7zimJHONCJ) | [Mert Üçkardeş](https://open.spotify.com/artist/0YyvO3CyEqiwVmNBKtAwj8) | [ilk](https://open.spotify.com/album/0ooHVswDJnvGsT5TbI8CY9) | 3:20 | 2026-02-19 | 2026-04-11 |
 | [Işığın Kendisi](https://open.spotify.com/track/7HyH3W2vcx9A4i5BG0EZd7) | [Idil](https://open.spotify.com/artist/0zNz4hmI6mCNUdj4BngitI) | [Işığın Kendisi](https://open.spotify.com/album/2F9LlyUGEDDFvu4busTwHX) | 3:05 | 2025-03-06 | 2025-04-13 |
 | [İki Buz](https://open.spotify.com/track/01vublxkWMotaDh7LCgd04) | [Deyim Yerindeyse](https://open.spotify.com/artist/2JGVad7QxMqyZzI0GhlJ1P) | [Nim](https://open.spotify.com/album/2QzSlCKqc3PA3QJXG10NGX) | 3:58 | 2026-04-17 | 2026-05-09 |

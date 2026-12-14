@@ -2813,6 +2813,24 @@
     },
     {
       "album": {
+        "name": "ako ang bagyo (Rock Cover Version)",
+        "url": "https://open.spotify.com/album/0xbALsNEIfj6l3WfmrxlDF"
+      },
+      "artists": [
+        {
+          "name": "MJ Digital Music",
+          "url": "https://open.spotify.com/artist/6RxRd5Jbzr5G0qNpiDNm5K"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275468,
+      "name": "ako ang bagyo - Rock Cover Version",
+      "url": "https://open.spotify.com/track/0Atvpyi8tjIwi483vSaPvw"
+    },
+    {
+      "album": {
         "name": "Verso de amor",
         "url": "https://open.spotify.com/album/54Gb8eFYdCaoPW1trLPtqK"
       },
@@ -7293,7 +7311,7 @@
       "date_added": "2025-09-19",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 207239,
+      "duration_ms": 208196,
       "name": "Baila la Noche",
       "url": "https://open.spotify.com/track/48PNmgimlJupVkzsobsH2L"
     },
@@ -15929,7 +15947,7 @@
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 216879,
+      "duration_ms": 219210,
       "name": "Coffee in Venezia",
       "url": "https://open.spotify.com/track/0pj7S6BPsduM2wwg2PrV1o"
     },
@@ -24005,7 +24023,7 @@
       "date_added": "2026-01-23",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 232839,
+      "duration_ms": 235578,
       "name": "Dolomiti Soul",
       "url": "https://open.spotify.com/track/5Cv5soORtinC12J1ruavkG"
     },
@@ -67278,7 +67296,7 @@
       ],
       "date_added": "2026-09-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 195600,
       "name": "Personality",
       "url": "https://open.spotify.com/track/4d6opMFuuaU5YjfkSqpYV7"
@@ -69599,7 +69617,7 @@
       "date_added": "2026-04-30",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 186279,
+      "duration_ms": 188740,
       "name": "Quiet Saloon",
       "url": "https://open.spotify.com/track/2aKqg2MIauQD7F4xbq4RRU"
     },
@@ -72054,7 +72072,7 @@
       ],
       "date_added": "2026-09-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 324571,
       "name": "Rise And Fall",
       "url": "https://open.spotify.com/track/3exLIuw7dpaX8hGbmpU8Vn"
@@ -73266,6 +73284,24 @@
       "duration_ms": 266066,
       "name": "Runaway Train",
       "url": "https://open.spotify.com/track/3Ib3SJV8ZXuLvDiDb2w1As"
+    },
+    {
+      "album": {
+        "name": "Insight",
+        "url": "https://open.spotify.com/album/3sNIwHcQLKvnDSMI9hqdJR"
+      },
+      "artists": [
+        {
+          "name": "ProMis",
+          "url": "https://open.spotify.com/artist/1CiwgTep2mdAPyEfNkmzmt"
+        }
+      ],
+      "date_added": "2026-12-13",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223674,
+      "name": "Running Away",
+      "url": "https://open.spotify.com/track/05CcMkdibQsuyfWYXjqTAQ"
     },
     {
       "album": {
@@ -87405,7 +87441,7 @@
       "date_added": "2025-12-10",
       "date_added_asterisk": false,
       "date_removed": null,
-      "duration_ms": 141199,
+      "duration_ms": 144994,
       "name": "The Glass Is Your Friend (Padel Song)",
       "url": "https://open.spotify.com/track/3L6mTCCK0Ntj1QhJu5pDpn"
     },

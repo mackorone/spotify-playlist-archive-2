@@ -1020,7 +1020,7 @@
       ],
       "date_added": "2026-09-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 129878,
       "name": "AI",
       "url": "https://open.spotify.com/track/20bV3oMGgHcQKWNtYQWxk1"
@@ -5266,7 +5266,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 199716,
       "name": "Born To Be Wild",
       "url": "https://open.spotify.com/track/3vAazqCsv319hC3nCFCarE"
@@ -6940,7 +6940,7 @@
       ],
       "date_added": "2026-11-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 205517,
       "name": "Carnivore",
       "url": "https://open.spotify.com/track/5m5ns3CFbCiP2kdUuNEt1B"
@@ -7728,7 +7728,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 145490,
       "name": "COCO",
       "url": "https://open.spotify.com/track/45iei77F3AcNyxY72PNEiC"
@@ -9958,6 +9958,32 @@
       "duration_ms": 194250,
       "name": "DETONATE",
       "url": "https://open.spotify.com/track/1IiB4vid0gY4Nu77gkG3Gy"
+    },
+    {
+      "album": {
+        "name": "Deutsche Hardtekk",
+        "url": "https://open.spotify.com/album/3m8rJrg9cXuQ9eiOjBaQxf"
+      },
+      "artists": [
+        {
+          "name": "Mr. Polska",
+          "url": "https://open.spotify.com/artist/1A6HQzOvtGaCYihOuIKjE6"
+        },
+        {
+          "name": "LOKIMITDERMASKE",
+          "url": "https://open.spotify.com/artist/12sYca2Uo32YM8nzx70cnQ"
+        },
+        {
+          "name": "Toxic Machinery",
+          "url": "https://open.spotify.com/artist/5WxRbGZ5RbPIvlmDudz0up"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 179624,
+      "name": "Deutsche Hardtekk",
+      "url": "https://open.spotify.com/track/7hHjejeQhxEqEl3C2fcu6V"
     },
     {
       "album": {
@@ -15724,7 +15750,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 123750,
       "name": "Funked Up",
       "url": "https://open.spotify.com/track/6MZOvJg1lacY1OWFksZq3u"
@@ -16013,6 +16039,32 @@
     },
     {
       "album": {
+        "name": "Gedonder in de lucht",
+        "url": "https://open.spotify.com/album/0bd0LQTMu6LwvBII95vuCw"
+      },
+      "artists": [
+        {
+          "name": "Outsiders",
+          "url": "https://open.spotify.com/artist/0aKXalHKVzkLJ6aeUY3HMf"
+        },
+        {
+          "name": "Partyraiser",
+          "url": "https://open.spotify.com/artist/39cgo5SPJygKIlIcrwkd73"
+        },
+        {
+          "name": "De Kraaien",
+          "url": "https://open.spotify.com/artist/2TZJIIHDLfgdMLFejURyKf"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 234538,
+      "name": "Gedonder in de lucht",
+      "url": "https://open.spotify.com/track/6fZ1QFjgyO6cxYFOCWSo6H"
+    },
+    {
+      "album": {
         "name": "Gekkenhuis",
         "url": "https://open.spotify.com/album/3T4uVJnsaLcmXYSwIRuIl3"
       },
@@ -16226,7 +16278,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 206000,
       "name": "Get Wild",
       "url": "https://open.spotify.com/track/64Kvkw4JazVWDBSWZH5iAz"
@@ -16856,6 +16908,24 @@
       "duration_ms": 188766,
       "name": "Good Vibes Only",
       "url": "https://open.spotify.com/track/2A1M7acWrGIsDVb2vyoB0N"
+    },
+    {
+      "album": {
+        "name": "goodbye",
+        "url": "https://open.spotify.com/album/5ppD909ktUpzCf619qLcYo"
+      },
+      "artists": [
+        {
+          "name": "Thyron",
+          "url": "https://open.spotify.com/artist/75jOSvJYkVT21xz5yll1xM"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182666,
+      "name": "goodbye",
+      "url": "https://open.spotify.com/track/6Q7hRpAy5NCTsxSlJsrCMs"
     },
     {
       "album": {
@@ -25235,6 +25305,24 @@
     },
     {
       "album": {
+        "name": "Lost In Tokyo",
+        "url": "https://open.spotify.com/album/0aNDFr9kzPD6jSsFq03fmg"
+      },
+      "artists": [
+        {
+          "name": "OMNI",
+          "url": "https://open.spotify.com/artist/66KF0l4ZiqmX6PYVeBA8eW"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178277,
+      "name": "Lost In Tokyo",
+      "url": "https://open.spotify.com/track/1OAhIQs77sEANetsc1wv7g"
+    },
+    {
+      "album": {
         "name": "Lost On You",
         "url": "https://open.spotify.com/album/7r3bFKQHhMgcJz0pc5s4AO"
       },
@@ -29440,7 +29528,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 161982,
       "name": "Nobody Listens To Techno '26",
       "url": "https://open.spotify.com/track/0GMampTKujYJnDOmoCXgUk"
@@ -30208,6 +30296,24 @@
       "duration_ms": 174503,
       "name": "Oldschool",
       "url": "https://open.spotify.com/track/4JaGfWxUe3OpcwjUIjQG1I"
+    },
+    {
+      "album": {
+        "name": "OLDSCHOOL FLOW",
+        "url": "https://open.spotify.com/album/6kO5vBov4Ba6KM8Fehaa76"
+      },
+      "artists": [
+        {
+          "name": "Warface",
+          "url": "https://open.spotify.com/artist/1wuQQfTDZhgNb4GJyhThUs"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196124,
+      "name": "OLDSCHOOL FLOW",
+      "url": "https://open.spotify.com/track/5as2ZMev0sPe7eaY5E3BcP"
     },
     {
       "album": {
@@ -37015,6 +37121,32 @@
     },
     {
       "album": {
+        "name": "Scorchbite",
+        "url": "https://open.spotify.com/album/4AE7x165sbspNs5H0ITeB9"
+      },
+      "artists": [
+        {
+          "name": "Mental Theo",
+          "url": "https://open.spotify.com/artist/3dOyTnBq9jKfRXJlJlddQq"
+        },
+        {
+          "name": "Dr Rude",
+          "url": "https://open.spotify.com/artist/5akubyqg9eYtnCtDEeJz2s"
+        },
+        {
+          "name": "Runeforce",
+          "url": "https://open.spotify.com/artist/7fzicDRhTE3rhGdO4ssCcH"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165750,
+      "name": "Scorchbite",
+      "url": "https://open.spotify.com/track/77so0aNndzVIUjaDAfoBBo"
+    },
+    {
+      "album": {
         "name": "SCREECH SLAVER",
         "url": "https://open.spotify.com/album/6CPgny0bpgK1v9FGqjE7na"
       },
@@ -39148,6 +39280,28 @@
       "duration_ms": 244507,
       "name": "Stay With Me",
       "url": "https://open.spotify.com/track/2QcRNDG4fnBb7rjbfN4jd1"
+    },
+    {
+      "album": {
+        "name": "Steady & Heavy",
+        "url": "https://open.spotify.com/album/4CXE7y5yjrMeVgkXTNLrMj"
+      },
+      "artists": [
+        {
+          "name": "D-Sturb",
+          "url": "https://open.spotify.com/artist/7E6DrjKJieOdJKO8mbwCMO"
+        },
+        {
+          "name": "Radical Redemption",
+          "url": "https://open.spotify.com/artist/3Ij56hbjOTHq8RgutQwfxC"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 206202,
+      "name": "Steady & Heavy",
+      "url": "https://open.spotify.com/track/4vg2Wi1DXrJTG0I92lQXeC"
     },
     {
       "album": {
@@ -46855,6 +47009,28 @@
     },
     {
       "album": {
+        "name": "Warbound Protocol (Bloodline 2027 OST)",
+        "url": "https://open.spotify.com/album/1cb6wi1uGjgPSlacW63M10"
+      },
+      "artists": [
+        {
+          "name": "Unresolved",
+          "url": "https://open.spotify.com/artist/6glAHKAPvBPUQ4HQcYXxpr"
+        },
+        {
+          "name": "MC Flo",
+          "url": "https://open.spotify.com/artist/6kn1zMFsqWQgdLSUN69j9R"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217124,
+      "name": "Warbound Protocol - Bloodline 2027 OST",
+      "url": "https://open.spotify.com/track/3BjLbCE9CR1Ae8284wzTBU"
+    },
+    {
+      "album": {
         "name": "WARHORN (E2 We Rise Or Fall)",
         "url": "https://open.spotify.com/album/2ER06lGXSEBKo7aDe3XrAy"
       },
@@ -47210,7 +47386,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 188129,
       "name": "Watching Me",
       "url": "https://open.spotify.com/track/7oPrKHrhiQ97K8ro81Mzne"
@@ -49780,7 +49956,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 179616,
       "name": "You & I",
       "url": "https://open.spotify.com/track/041vgyiwmqN5W6MgbKAQL7"
@@ -49868,6 +50044,24 @@
       "duration_ms": 151516,
       "name": "You Belong To Me - Firelite & DNA Remix",
       "url": "https://open.spotify.com/track/1PFltDCv8BNmvDEzDoKlCf"
+    },
+    {
+      "album": {
+        "name": "You Broke Me",
+        "url": "https://open.spotify.com/album/0KGkF21JQv1bTnhpvWN7pX"
+      },
+      "artists": [
+        {
+          "name": "Harde Kwark",
+          "url": "https://open.spotify.com/artist/5SjhdpP4tRVwxaEujxIml3"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208503,
+      "name": "You Broke Me",
+      "url": "https://open.spotify.com/track/7zGHLyvtuUtlIRR1JFGYzi"
     },
     {
       "album": {

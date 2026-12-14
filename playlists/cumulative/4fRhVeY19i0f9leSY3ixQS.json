@@ -1587,6 +1587,24 @@
     },
     {
       "album": {
+        "name": "alien.",
+        "url": "https://open.spotify.com/album/10dMSmcf4L82QtTsY3TWKS"
+      },
+      "artists": [
+        {
+          "name": "ZERO SUN",
+          "url": "https://open.spotify.com/artist/0pqgsjsIkLSJ4SLJZ4nYFB"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 229139,
+      "name": "alien.",
+      "url": "https://open.spotify.com/track/1E0rCOon0IYV7Vopw9EiMB"
+    },
+    {
+      "album": {
         "name": "Alive",
         "url": "https://open.spotify.com/album/7hQTuxXqlVCX6RQNOHdTUr"
       },
@@ -3590,7 +3608,7 @@
       ],
       "date_added": "2026-09-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-10-22",
+      "date_removed": null,
       "duration_ms": 229000,
       "name": "BAIT",
       "url": "https://open.spotify.com/track/2uVSAVSODR0UyYzIZG9AY7"
@@ -3864,6 +3882,24 @@
       "duration_ms": 149934,
       "name": "Battleground",
       "url": "https://open.spotify.com/track/1py6E8WMoKcoYhUD1wcqWn"
+    },
+    {
+      "album": {
+        "name": "Be Beautiful in Sin",
+        "url": "https://open.spotify.com/album/5Nakh11ijSlRGSz7K1f4P4"
+      },
+      "artists": [
+        {
+          "name": "Black Ash",
+          "url": "https://open.spotify.com/artist/5OIoNXbM6rlOoG6RE0Rlm7"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211200,
+      "name": "Be Beautiful in Sin",
+      "url": "https://open.spotify.com/track/4SMQOWGUfjwF4JlI2KpfHj"
     },
     {
       "album": {
@@ -9334,7 +9370,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 204010,
       "name": "Codinome Mulher",
       "url": "https://open.spotify.com/track/6LqCTbmQwISfs9h2eKEdo4"
@@ -10948,6 +10984,24 @@
       "duration_ms": 234179,
       "name": "Dancing With Vampires (radio edit)",
       "url": "https://open.spotify.com/track/3Y34fyL6LOtIBTKfaWkL8Y"
+    },
+    {
+      "album": {
+        "name": "Daniel Holden",
+        "url": "https://open.spotify.com/album/6USdIO66tIpJZd4LYh9DS4"
+      },
+      "artists": [
+        {
+          "name": "Klymt",
+          "url": "https://open.spotify.com/artist/3zuz7VeIkwoIarkBGydOFq"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 223607,
+      "name": "Daniel Holden",
+      "url": "https://open.spotify.com/track/6Z5qy37K3xjP0N1ExtElX1"
     },
     {
       "album": {
@@ -15652,6 +15706,24 @@
       "duration_ms": 165334,
       "name": "Fading Trace",
       "url": "https://open.spotify.com/track/25SdqP59ZUBkkfTZXgVhzN"
+    },
+    {
+      "album": {
+        "name": "fading.",
+        "url": "https://open.spotify.com/album/3NcFyhi60P5OHdBJmM2lYR"
+      },
+      "artists": [
+        {
+          "name": "ZERO SUN",
+          "url": "https://open.spotify.com/artist/0pqgsjsIkLSJ4SLJZ4nYFB"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 263379,
+      "name": "fading.",
+      "url": "https://open.spotify.com/track/7tFoMTl1B5HJz2nkFDgHH1"
     },
     {
       "album": {
@@ -21936,7 +22008,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 219523,
       "name": "Hostile - Radio Edit",
       "url": "https://open.spotify.com/track/6XbfqIUoFAV11BbZkZh6HX"
@@ -26475,6 +26547,24 @@
     },
     {
       "album": {
+        "name": "Last Christmas",
+        "url": "https://open.spotify.com/album/5thPbPlKWoos9LJM9ShTRC"
+      },
+      "artists": [
+        {
+          "name": "VerySleepyLemon",
+          "url": "https://open.spotify.com/artist/7bTwRrwZbtPJxsXUxIJR6g"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244646,
+      "name": "Last Christmas",
+      "url": "https://open.spotify.com/track/4R2ob6b7QqcaP5lV0cbuXe"
+    },
+    {
+      "album": {
         "name": "Last Christmas (Didn't Get What I Want)",
         "url": "https://open.spotify.com/album/4HJY7siBjDxSkYwkRu25GH"
       },
@@ -27070,6 +27160,24 @@
       "duration_ms": 267990,
       "name": "Lie of The Pharisees",
       "url": "https://open.spotify.com/track/56ftHMAoBVgtJqFZfbpVsG"
+    },
+    {
+      "album": {
+        "name": "Lie to Me",
+        "url": "https://open.spotify.com/album/38y3gYWTQ5GMrY6uRLaAog"
+      },
+      "artists": [
+        {
+          "name": "Anchor End",
+          "url": "https://open.spotify.com/artist/3KzOQRh1A98EEqIOmguy1Z"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 136137,
+      "name": "Lie to Me",
+      "url": "https://open.spotify.com/track/6JiT9L1teaMCii6788912a"
     },
     {
       "album": {
@@ -29101,6 +29209,24 @@
     },
     {
       "album": {
+        "name": "Man of the Year",
+        "url": "https://open.spotify.com/album/3E9bZbtC7BYGz5lQPFThJf"
+      },
+      "artists": [
+        {
+          "name": "Trashalanche",
+          "url": "https://open.spotify.com/artist/3hghyR1Aw9xiKrQ4pJIcFh"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180882,
+      "name": "Man of the Year",
+      "url": "https://open.spotify.com/track/7ExFpcoyy4uOww4nhrm0PL"
+    },
+    {
+      "album": {
         "name": "Manic Pixie Dream Girl",
         "url": "https://open.spotify.com/album/4btfSYGD2de3rwzt6gLmqX"
       },
@@ -29556,7 +29682,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 140884,
       "name": "Meats",
       "url": "https://open.spotify.com/track/4ZA3rq723AjVOdszRCig6U"
@@ -39626,7 +39752,7 @@
       ],
       "date_added": "2026-11-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 196947,
       "name": "Salinated lights covered in veils",
       "url": "https://open.spotify.com/track/71b4xefYqgeqoq0ehd7tep"

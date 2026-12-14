@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,128 songs - 2 day 20 hr 57 min
+1,130 songs - 2 day 21 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -395,6 +395,7 @@
 | [Hazme Una Señal](https://open.spotify.com/track/4k2PtVkqKaYp9OJbONyY0z) | [Los Blue Notes](https://open.spotify.com/artist/4DKzUVq1Xy2lmJpmbk2Ko0) | [El Disco de Oro](https://open.spotify.com/album/62F6M8ycdmteffdyWJnZxZ) | 2:15 | 2024-08-19 | 2024-09-08 |
 | [Heart\-shaped Eyes](https://open.spotify.com/track/3W0XKCoZbqgXrwfdEqRCI3) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Heart\-shaped Eyes](https://open.spotify.com/album/2iYIMPIfDSmVqMeJWp98g6) | 3:09 | 2026-06-25 | 2026-10-05 |
 | [Heaven Can Wait \- 2006 Remaster](https://open.spotify.com/track/2dX9cTn90GmGsGodXEi3l3) | [Judie Tzuke](https://open.spotify.com/artist/7eo4Kn4hJuwXKCD6nOl2Kh) | [Shoot the Moon \(2006 Remaster\)](https://open.spotify.com/album/1KhMx9peEp1gHJE8uSNsxN) | 4:34 | 2025-08-17 | 2025-09-11 |
+| [Heaven's What You Make of It](https://open.spotify.com/track/0pohutAm3ZjgQ9Ukk6RWcj) | [Dummy](https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC) | [do you love the color of the sky?](https://open.spotify.com/album/4oFyh9SJqMDWb4RRr4Ix9X) | 4:27 | 2026-12-14 |  |
 | [Hello Stranger](https://open.spotify.com/track/7dBGHDBPg1sBSWXkPrU1sa) | [Hazel Dickens](https://open.spotify.com/artist/2IEiSF4inDSwzQowcQjdfT), [Alice Gerrard](https://open.spotify.com/artist/3jw7tGSvkcf3nb1LWNnguT) | [Hazel & Alice](https://open.spotify.com/album/4nbDlug3zC6jKR3QnkPjfY) | 3:12 | 2025-09-25 | 2025-11-15 |
 | [Hemisphere Pt\. 2](https://open.spotify.com/track/04OJGaVLI9uNogAQkG4wHu) | [Orson Wells](https://open.spotify.com/artist/6sG6juOduwhzQTnzap9WPw) | [Pneumatics](https://open.spotify.com/album/5Bui8yHG60m3hC9MagW4W0) | 3:19 | 2025-10-26 | 2025-11-15 |
 | [Herold](https://open.spotify.com/track/0Cvqj8rNzCgB711Bu7N77Z) | [Roedelius](https://open.spotify.com/artist/7v5E9zviGMsOGHRdMVmhDc) | [Selbstportrait I](https://open.spotify.com/album/5eKLLEROcuW2Ho3a1pgTxE) | 4:02 | 2025-09-25 | 2025-11-15 |
@@ -803,6 +804,7 @@
 | [Rocket Pad](https://open.spotify.com/track/52nZnaomb0Vavol25LLI77) | [The Apples In Stereo](https://open.spotify.com/artist/5KIrQe9pb7tn8y775PsoAP) | [Science Faire](https://open.spotify.com/album/7I7KK97MsFovIsNBGixCbm) | 3:09 | 2025-05-19 | 2025-07-04 |
 | [ROCKMAN](https://open.spotify.com/track/63ABAnFKJCp28TAyqf2cGL) | [Mk.gee](https://open.spotify.com/artist/7tr9pbgNEKtG0GQTKe08Tz) | [ROCKMAN](https://open.spotify.com/album/6IhX5HhXNXC8l0vv7QCrrK) | 2:59 | 2024-10-24 | 2024-11-14 |
 | [Romantico sogno](https://open.spotify.com/track/6bMeTMLIbMBmvO9OD2hVtI) | [Giuliano Sorgini](https://open.spotify.com/artist/7Kmplk6Rgd6m2JgwUoESRX) | [Ballate con noi N.1](https://open.spotify.com/album/5iO0vmUK33APfSKtdGObgv) | 2:39 | 2025-01-11 | 2025-03-02 |
+| [Roots Without a Tree](https://open.spotify.com/track/0CLUZfdJjYXRymjpvcO1wC) | [Atlas Sound](https://open.spotify.com/artist/3kGhAL9j1WyNjNkWTRQd8T) | [Thanatos](https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh) | 4:04 | 2026-12-14 |  |
 | [Rounded](https://open.spotify.com/track/1nmvQPoa895Ix8DLtvM0W7) | [Perko](https://open.spotify.com/artist/14Fh7pVruBYhqcFVmiVU9M) | [Rounded](https://open.spotify.com/album/7teCjVkvFEvhnLBp2V2AfO) | 5:43 | 2024-10-10 | 2024-11-14 |
 | [Routiner](https://open.spotify.com/track/3ZoxV3vTrQGR5hcMND9sfs) | [The Convenience](https://open.spotify.com/artist/2PKfkrNktahdkVFB47NjGv) | [Routiner / Postcard](https://open.spotify.com/album/76F53xQ0kSoAd9tgNFOg2o) | 3:22 | 2024-09-24 | 2024-11-14 |
 | [Ruas Da Cidade](https://open.spotify.com/track/32KdxaHZJrJVk6oNr4Odmg) | [Milton Nascimento](https://open.spotify.com/artist/3Bnq7jiU506HcPjRgQ43TM), [Lô Borges](https://open.spotify.com/artist/1mZbRiSVb2ExneAlDbBiiT) | [Clube Da Esquina 2](https://open.spotify.com/album/4mywaTqTdSJUikLyiVqjjX) | 3:02 | 2025-01-11 | 2025-03-02 |

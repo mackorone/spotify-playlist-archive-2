@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUYchkUpUndG.md) - [plain]
 
 > Discover new christian and gospel music\. Cover: Jimmy D Psalmist
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,320 likes - 97 songs - 8 hr 36 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,359 likes - 97 songs - 8 hr 36 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

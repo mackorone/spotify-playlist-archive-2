@@ -103,6 +103,28 @@
     },
     {
       "album": {
+        "name": "Backwood Gelatto",
+        "url": "https://open.spotify.com/album/4lo4sBCAQTOejalwcgxOhA"
+      },
+      "artists": [
+        {
+          "name": "Jessy Castillo",
+          "url": "https://open.spotify.com/artist/6MPmMMvkDjhd2SxWm8jQ61"
+        },
+        {
+          "name": "Grupo Los de la O",
+          "url": "https://open.spotify.com/artist/1glBi4zyzqaSQoy8ReU0rz"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 134848,
+      "name": "Backwood Gelatto",
+      "url": "https://open.spotify.com/track/6KC8DnIHlAtw6flVYWncxI"
+    },
+    {
+      "album": {
         "name": "Parque de Diversiones",
         "url": "https://open.spotify.com/album/139h5UsommAbalxqYcSD4h"
       },
@@ -1202,7 +1224,7 @@
       ],
       "date_added": "2024-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-14",
       "duration_ms": 219301,
       "name": "Mi C\u00edrculo Vicioso",
       "url": "https://open.spotify.com/track/5OAaWOy7nfXBCy4VRQ6tmS"

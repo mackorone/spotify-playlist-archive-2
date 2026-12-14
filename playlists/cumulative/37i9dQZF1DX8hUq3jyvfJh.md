@@ -4,7 +4,7 @@
 
 > Mulheres que marcaram o ano de 2026 na música \- pelas nossas editoras\. Ouça no volume máximo!
 
-1,677 songs - 3 day 14 hr 49 min
+1,678 songs - 3 day 14 hr 51 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@
 | [A Cura](https://open.spotify.com/track/4xawu6VJn17igipPIGayeU) | [Mayra](https://open.spotify.com/artist/3XSWVsSggcTo6Bv8pcDqnt) | [A Cura](https://open.spotify.com/album/2kpzLThPuJZYuZSLTX6w6c) | 3:27 | 2023-02-01 | 2023-04-06 |
 | [A de Casa Ou a da Rua \- Ao Vivo](https://open.spotify.com/track/4V5HNwTzePi26vyjZ3qAzO) | [May & Karen](https://open.spotify.com/artist/2yAseb2cBbgnMELX4d3xUe) | [Fragmentos \(ao Vivo\)](https://open.spotify.com/album/149AnX7PBt7XElzv4UMQFp) | 2:49 | 2022-08-03 | 2022-09-02 |
 | [A Dona Aranha](https://open.spotify.com/track/181TYnNi3wNGrdsCykmI4A) | [Luísa Sonza](https://open.spotify.com/artist/4PzYKhC14sTJNEr0dzoo0d) | [Escândalo Íntimo](https://open.spotify.com/album/39nlfd4MoNcVGgvx64Opnt) | 2:04 | 2023-09-06 | 2024-08-08 |
-| [A Estrela](https://open.spotify.com/track/4ccQhtL76jcpLcPoIMiMnq) | [UANA](https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO) | [Estrela](https://open.spotify.com/album/7rqbuDl2LJx0ebJUWDKjsJ) | 3:07 | 2026-12-02 |  |
+| [A Estrela](https://open.spotify.com/track/4ccQhtL76jcpLcPoIMiMnq) | [UANA](https://open.spotify.com/artist/2fHwMQjss3D6RfkPN0ZkwO) | [Estrela](https://open.spotify.com/album/7rqbuDl2LJx0ebJUWDKjsJ) | 3:07 | 2026-12-02 | 2026-12-14 |
 | [A Gente Só Dá Certo Junto](https://open.spotify.com/track/6duw8aroCMTnpFzFFJ1faN) | [Paula Mattos](https://open.spotify.com/artist/03lJxNYml1ArLjcZLxfIvz) | [Aleatórias](https://open.spotify.com/album/7l7O18Vj86XDa46RroXjpJ) | 2:00 | 2023-04-05 | 2023-05-04 |
 | [A Loba](https://open.spotify.com/track/6TJJi1sNzwrUpjlXHXazlz) | [Alcione](https://open.spotify.com/artist/0hPar6ePAELiu9rYMdvMEo) | [A Paixão Tem Memória](https://open.spotify.com/album/0RHOy2yMiGSIctpV7ediQl) | 4:24 | 2024-03-06 | 2026-07-07 |
 | [A Loba](https://open.spotify.com/track/1GrtIxLbh56ArbN9AkYFRO) | [POCAH](https://open.spotify.com/artist/11iQCRz636WFdHj42qxAF6) | [A BRABA É ELA 2](https://open.spotify.com/album/23cbfoApa2IEWN8rscmIBi) | 1:51 | 2023-11-29 | 2024-04-04 |
@@ -963,6 +963,7 @@
 | [Mil Perguntas](https://open.spotify.com/track/2bjIGfm603v9VSSa9gMRpP) | [Raphaela Santos](https://open.spotify.com/artist/1xUYzPQi0zdezdLkEjuqQH) | [Mil Perguntas](https://open.spotify.com/album/5bjUFqJGPifw1055QQNCN6) | 3:32 | 2024-12-04 | 2025-02-06 |
 | [Mil Veces](https://open.spotify.com/track/307kaV2BoOC4pRRzwJUJxf) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb) | [Mil Veces](https://open.spotify.com/album/6BTWoZ4XMhTaLD547Mpc7S) | 2:34 | 2023-11-08 | 2024-03-07 |
 | [Mil Vezes \- Remix](https://open.spotify.com/track/2azJDduVngaqpaUsxKXevt) | [Anitta](https://open.spotify.com/artist/7FNnA9vBm6EKceENgCGRMb), [Melody](https://open.spotify.com/artist/7ySZCEP4HFGckYYPK5rqFI) | [Mil Vezes \(Remix\)](https://open.spotify.com/album/28TohT0cuarLuUCyC7VGA1) | 2:07 | 2024-04-03 | 2024-05-07 |
+| [Milimetricamente](https://open.spotify.com/track/3ft54zejZ2blYytvFuXqbH) | [Luana Maia](https://open.spotify.com/artist/4Q5AZ3aMWXTKNb1JULAqr6), [DJ Caio Santos](https://open.spotify.com/artist/2mL8DEeGlhWuFI0BawEili) | [Milimetricamente](https://open.spotify.com/album/2bLC72Tw2KnX4TtZzjGdjP) | 2:02 | 2026-12-02 |  |
 | [MIMADA](https://open.spotify.com/track/1rDPo42RoGTQR5TYDFhrKP) | [Julia Joia](https://open.spotify.com/artist/1Fyk7p0wTiShyRUg1dVrkQ) | [MIMADA](https://open.spotify.com/album/544PEkNZtbO36sHUEUdfSu) | 2:20 | 2023-05-03 | 2023-06-01 |
 | [Mina Malvada](https://open.spotify.com/track/3C1T3DMnODNbGBUJDN6iKK) | [MC Henny](https://open.spotify.com/artist/0tT3PBtMfXmeWjZQQVS8M5), [MC Vicky](https://open.spotify.com/artist/1AzwwC0SvUjDKSlNkRWwSO) | [Mina Malvada](https://open.spotify.com/album/5TKiaIC2EFP74LU5OCxht9) | 2:52 | 2022-06-01 | 2022-07-07 |
 | [Minha Herança](https://open.spotify.com/track/18s4aBaBI64S70hv3ghiDw) | [Marília Mendonça](https://open.spotify.com/artist/1yR65psqiazQpeM79CcGh8) | [Marília Mendonça: Sentimento Louco \(Música da Série Original Amazon Prime\)](https://open.spotify.com/album/6gXIrQucEJrSjWxJZn61l0) | 3:41 | 2026-12-02 |  |

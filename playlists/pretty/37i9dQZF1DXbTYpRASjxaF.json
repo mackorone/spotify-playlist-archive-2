@@ -1,6 +1,6 @@
 {
   "description": "copos pro alto, cada um com o seu. Foto: Oklin",
-  "num_followers": 137893,
+  "num_followers": 137890,
   "original_name": "Cop\u00e3o na M\u00e3o",
   "owner": {
     "name": "Spotify",
@@ -111,34 +111,6 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
-        "name": "QUANDO VOC\u00ca SE FOI CHOREI (SORRI, SOU REI)",
-        "url": "https://open.spotify.com/album/0fCdf2W6IcPdWaFceqJMLo"
-      },
-      "artists": [
-        {
-          "name": "DJ TOPO",
-          "url": "https://open.spotify.com/artist/0xj9MJx9r0wO2o4aqdergP"
-        },
-        {
-          "name": "Natiruts",
-          "url": "https://open.spotify.com/artist/4PhdYoQGH8s1xee81dqQOO"
-        },
-        {
-          "name": "Yuri Redicopa",
-          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
-        },
-        {
-          "name": "Ryuchi",
-          "url": "https://open.spotify.com/artist/1hRr8Cy8VOjr7qdw1Z52OU"
-        }
-      ],
-      "duration_ms": 176400,
-      "name": "QUANDO VOC\u00ca SE FOI CHOREI (SORRI, SOU REI)",
-      "url": "https://open.spotify.com/track/4YQ37NPJlIUMFo8Kq51heS"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
         "name": "Mixtape Supernova Vol.2",
         "url": "https://open.spotify.com/album/16e1Mdi0PWuKDyZbCwXH22"
       },
@@ -171,6 +143,34 @@
       "duration_ms": 251648,
       "name": "Tabuleiro",
       "url": "https://open.spotify.com/track/6iIQGSyDrlT6VIEYQqKmVr"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
+        "name": "QUANDO VOC\u00ca SE FOI CHOREI (SORRI, SOU REI)",
+        "url": "https://open.spotify.com/album/0fCdf2W6IcPdWaFceqJMLo"
+      },
+      "artists": [
+        {
+          "name": "DJ TOPO",
+          "url": "https://open.spotify.com/artist/0xj9MJx9r0wO2o4aqdergP"
+        },
+        {
+          "name": "Natiruts",
+          "url": "https://open.spotify.com/artist/4PhdYoQGH8s1xee81dqQOO"
+        },
+        {
+          "name": "Yuri Redicopa",
+          "url": "https://open.spotify.com/artist/0pVJXCGsBydS7rq0R4w4hm"
+        },
+        {
+          "name": "Ryuchi",
+          "url": "https://open.spotify.com/artist/1hRr8Cy8VOjr7qdw1Z52OU"
+        }
+      ],
+      "duration_ms": 176400,
+      "name": "QUANDO VOC\u00ca SE FOI CHOREI (SORRI, SOU REI)",
+      "url": "https://open.spotify.com/track/4YQ37NPJlIUMFo8Kq51heS"
     },
     {
       "added_at": "2026-12-11 13:28:47",
@@ -515,6 +515,30 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
+        "name": "ADRENALINA",
+        "url": "https://open.spotify.com/album/4DQWPyCz5m3VdWT8ueitYJ"
+      },
+      "artists": [
+        {
+          "name": "AF!RMA",
+          "url": "https://open.spotify.com/artist/5ezbyJgINANhxowRLAUoXS"
+        },
+        {
+          "name": "Oklin",
+          "url": "https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A"
+        },
+        {
+          "name": "NandaTsunami",
+          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
+        }
+      ],
+      "duration_ms": 155789,
+      "name": "ADRENALINA",
+      "url": "https://open.spotify.com/track/50pkxDzzTceIjWcxcTRE5l"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
         "name": "Aruanda",
         "url": "https://open.spotify.com/album/3yAkAVR4BaXNxtSuzzXtHU"
       },
@@ -539,30 +563,6 @@
       "duration_ms": 153600,
       "name": "Modelo Brasileiro",
       "url": "https://open.spotify.com/track/1eUroITcNroW3plXlvt6ZV"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
-        "name": "ADRENALINA",
-        "url": "https://open.spotify.com/album/4DQWPyCz5m3VdWT8ueitYJ"
-      },
-      "artists": [
-        {
-          "name": "AF!RMA",
-          "url": "https://open.spotify.com/artist/5ezbyJgINANhxowRLAUoXS"
-        },
-        {
-          "name": "Oklin",
-          "url": "https://open.spotify.com/artist/4Mi4PoP5thS6fGcdirgh0A"
-        },
-        {
-          "name": "NandaTsunami",
-          "url": "https://open.spotify.com/artist/0bTjZS6jUVce4Sa7aMIFYk"
-        }
-      ],
-      "duration_ms": 155789,
-      "name": "ADRENALINA",
-      "url": "https://open.spotify.com/track/50pkxDzzTceIjWcxcTRE5l"
     },
     {
       "added_at": "2026-12-11 13:28:47",
@@ -1139,30 +1139,6 @@
     {
       "added_at": "2026-12-11 13:28:47",
       "album": {
-        "name": "Calcinha Rosa",
-        "url": "https://open.spotify.com/album/47GpSrqEt8U6J57ompr21l"
-      },
-      "artists": [
-        {
-          "name": "On\u00e3",
-          "url": "https://open.spotify.com/artist/44phALa8kYqCc9vHuQyuRl"
-        },
-        {
-          "name": "adepe",
-          "url": "https://open.spotify.com/artist/0LD74V3G95mzAquYtgoh4u"
-        },
-        {
-          "name": "CARTE",
-          "url": "https://open.spotify.com/artist/10lZ3MatShsQGTGHguEA89"
-        }
-      ],
-      "duration_ms": 183779,
-      "name": "Calcinha Rosa",
-      "url": "https://open.spotify.com/track/2dJov7FIQJTUpvdietFVCu"
-    },
-    {
-      "added_at": "2026-12-11 13:28:47",
-      "album": {
         "name": "Permita-se",
         "url": "https://open.spotify.com/album/2TIU9vZJEdpxxE2Xb6oBRQ"
       },
@@ -1183,6 +1159,30 @@
       "duration_ms": 149538,
       "name": "Papo de Signo",
       "url": "https://open.spotify.com/track/6zcrlroHEsdgNRx4hR68v6"
+    },
+    {
+      "added_at": "2026-12-11 13:28:47",
+      "album": {
+        "name": "Calcinha Rosa",
+        "url": "https://open.spotify.com/album/47GpSrqEt8U6J57ompr21l"
+      },
+      "artists": [
+        {
+          "name": "On\u00e3",
+          "url": "https://open.spotify.com/artist/44phALa8kYqCc9vHuQyuRl"
+        },
+        {
+          "name": "adepe",
+          "url": "https://open.spotify.com/artist/0LD74V3G95mzAquYtgoh4u"
+        },
+        {
+          "name": "CARTE",
+          "url": "https://open.spotify.com/artist/10lZ3MatShsQGTGHguEA89"
+        }
+      ],
+      "duration_ms": 183779,
+      "name": "Calcinha Rosa",
+      "url": "https://open.spotify.com/track/2dJov7FIQJTUpvdietFVCu"
     },
     {
       "added_at": "2026-12-11 13:28:47",

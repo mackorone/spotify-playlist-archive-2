@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 
 > 
 
-[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,538 songs - 21 day 16 hr 23 min
+[deet](https://open.spotify.com/user/t7sab29nkkzjvksc5a76prifh) - 2 likes - 8,543 songs - 21 day 16 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -8546,5 +8546,10 @@ pretty - [cumulative](/playlists/cumulative/2pigwk6fvmXnhvmljRO3nT.md) - [plain]
 | 8536 | [Angelic Angel](https://open.spotify.com/track/6JZgmogXQt3iGYflCznRek) | [μ's](https://open.spotify.com/artist/2hYjPkmTry3LYVVSymws5i) | [μ's Complete BEST BOX Chapter.12](https://open.spotify.com/album/37KAkBXg6g0welCu1gTTWc) | 4:56 |
 | 8537 | [Grey Butterfly](https://open.spotify.com/track/56EF0hREyvXscRJdTQSsAP) | [熊川みゆ](https://open.spotify.com/artist/7ivVCtwuf00c6Nk7CQG4X8) | [Grey Butterfly](https://open.spotify.com/album/0ZiyN68xvTAQ4wD3OpgLUD) | 3:24 |
 | 8538 | [Tequila](https://open.spotify.com/track/26SIoj7ZPRTAPgQte0r32o) | [The Champs](https://open.spotify.com/artist/3yt4IVDHz0luREG9Uf9xrp) | [Go Champs Go!](https://open.spotify.com/album/2v0WWwP02OsmQVFGKZE3fb) | 2:15 |
+| 8539 | [No.1 Fangirl](https://open.spotify.com/track/0OLEy9EOsitgHxMivJtODJ) | [JiJi](https://open.spotify.com/artist/1VsAIEva9rz4p1q1ax92XF), [jomm](https://open.spotify.com/artist/2izgD6xMmNboivbb1A6PHE) | [No.1 Fangirl](https://open.spotify.com/album/3qUks97k7yuZNG6dLgROZ3) | 2:38 |
+| 8540 | [Attention](https://open.spotify.com/track/4YL3I7JjXiS0p8GpCestbv) | [Malcolm Todd](https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz) | [Malcolm Todd \(still\)](https://open.spotify.com/album/2kxdruQ1hg4Kt4mZSRR7I6) | 1:53 |
+| 8541 | [I Really Want to Stay at Your House](https://open.spotify.com/track/7mykoq6R3BArsSpNDjFQTm) | [Rosa Walton](https://open.spotify.com/artist/1X0HaTcdkHW7LviblBiEeq), [Hallie Coggins](https://open.spotify.com/artist/5JNkPX6dYGLeEm4cUjHNGc) | [Cyberpunk 2077: Radio, Vol\. 2 \(Original Soundtrack\)](https://open.spotify.com/album/1VGVJdmvOSRK2w9RKXk18A) | 4:06 |
+| 8542 | [Magic](https://open.spotify.com/track/2NfEvWiweg13RQUpmOkduV) | [WIM](https://open.spotify.com/artist/5cHJ17GlywtrrS6ax9xqQz) | [NOICE](https://open.spotify.com/album/4NwHcxZQbnLeXkuPqPc1XS) | 3:20 |
+| 8543 | [unlucky](https://open.spotify.com/track/1jsY6pQeNaEConZWGau1L4) | [IU](https://open.spotify.com/artist/3HqSLMAZ3g3d5poNaI7GOU) | [Love poem](https://open.spotify.com/album/2xEH7SRzJq7LgA0fCtTlxH) | 3:51 |
 
-Snapshot ID: `AAAOj/O/JVM2LZKxoe7Af6bt2RzH+99W`
+Snapshot ID: `AAAOlB/Hej/3i8pRjDpMDGfOCMJXxNo/`

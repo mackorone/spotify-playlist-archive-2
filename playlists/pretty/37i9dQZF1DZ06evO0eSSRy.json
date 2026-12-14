@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axs9AAAAAABVdV9koWNEApIRLCPe2pt1",
+  "snapshot_id": "axyOgAAAAADq1yD+lJK7WL4uqsx+Demd",
   "tracks": [
     {
       "added_at": null,
@@ -212,70 +212,6 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 190753,
-      "name": "Vapor Cloud",
-      "url": "https://open.spotify.com/track/0v4ScCoJhov9bWdNYP19b4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "You're in both dreams (and you're scared)",
-        "url": "https://open.spotify.com/album/4m6EgW4rgG86qHqBEKr3Qc"
-      },
-      "artists": [
-        {
-          "name": "P\u00c6RISH",
-          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
-        }
-      ],
-      "duration_ms": 264306,
-      "name": "The Luck You Had",
-      "url": "https://open.spotify.com/track/2j4oiDGeldw98B8kf8VWKY"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Know",
-        "url": "https://open.spotify.com/album/56XcNdwP2WxffdAqcadDtr"
-      },
-      "artists": [
-        {
-          "name": "P\u00c6RISH",
-          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
-        }
-      ],
-      "duration_ms": 233965,
-      "name": "Know",
-      "url": "https://open.spotify.com/track/5Gc6MRG6vn9KqptMzqc2tQ"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Fixed It All",
-        "url": "https://open.spotify.com/album/5GVTqRW3SJkS0oCU0YREVG"
-      },
-      "artists": [
-        {
-          "name": "P\u00c6RISH",
-          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
-        }
-      ],
-      "duration_ms": 218334,
-      "name": "Water Doctor",
-      "url": "https://open.spotify.com/track/0dXhvuHICapK14lW6huwO3"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "RITA",
-        "url": "https://open.spotify.com/album/79DWOYQBxAFzcSh7pVNvww"
-      },
-      "artists": [
-        {
-          "name": "P\u00c6RISH",
-          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
-        }
-      ],
       "duration_ms": 415965,
       "name": "Always Assuming",
       "url": "https://open.spotify.com/track/7g7dzfLIPgeVX9ccPKn9eF"
@@ -292,9 +228,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 181771,
-      "name": "Amanita",
-      "url": "https://open.spotify.com/track/22MOx6iBZP7vE2jXx8l8tF"
+      "duration_ms": 264306,
+      "name": "The Luck You Had",
+      "url": "https://open.spotify.com/track/2j4oiDGeldw98B8kf8VWKY"
     },
     {
       "added_at": null,
@@ -324,9 +260,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 252169,
-      "name": "Violet",
-      "url": "https://open.spotify.com/track/2vf8GGzKCRtvjyz0MVL5S1"
+      "duration_ms": 218334,
+      "name": "Water Doctor",
+      "url": "https://open.spotify.com/track/0dXhvuHICapK14lW6huwO3"
     },
     {
       "added_at": null,
@@ -356,15 +292,15 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 244767,
-      "name": "Houses of American Style",
-      "url": "https://open.spotify.com/track/6eDw8rZ9bJWCkoaFtLDh6P"
+      "duration_ms": 181771,
+      "name": "Amanita",
+      "url": "https://open.spotify.com/track/22MOx6iBZP7vE2jXx8l8tF"
     },
     {
       "added_at": null,
       "album": {
-        "name": "Semi Finalists",
-        "url": "https://open.spotify.com/album/16RZf3BVDPmN4drdjiaxXY"
+        "name": "Know",
+        "url": "https://open.spotify.com/album/56XcNdwP2WxffdAqcadDtr"
       },
       "artists": [
         {
@@ -372,9 +308,57 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 228789,
-      "name": "Party's over, Biff",
-      "url": "https://open.spotify.com/track/7GhEA17jVlT44Tyg4nKu4C"
+      "duration_ms": 233965,
+      "name": "Know",
+      "url": "https://open.spotify.com/track/5Gc6MRG6vn9KqptMzqc2tQ"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Fixed It All",
+        "url": "https://open.spotify.com/album/5GVTqRW3SJkS0oCU0YREVG"
+      },
+      "artists": [
+        {
+          "name": "P\u00c6RISH",
+          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
+        }
+      ],
+      "duration_ms": 252169,
+      "name": "Violet",
+      "url": "https://open.spotify.com/track/2vf8GGzKCRtvjyz0MVL5S1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "RITA",
+        "url": "https://open.spotify.com/album/79DWOYQBxAFzcSh7pVNvww"
+      },
+      "artists": [
+        {
+          "name": "P\u00c6RISH",
+          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
+        }
+      ],
+      "duration_ms": 190753,
+      "name": "Vapor Cloud",
+      "url": "https://open.spotify.com/track/0v4ScCoJhov9bWdNYP19b4"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "You're in both dreams (and you're scared)",
+        "url": "https://open.spotify.com/album/4m6EgW4rgG86qHqBEKr3Qc"
+      },
+      "artists": [
+        {
+          "name": "P\u00c6RISH",
+          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
+        }
+      ],
+      "duration_ms": 244767,
+      "name": "Houses of American Style",
+      "url": "https://open.spotify.com/track/6eDw8rZ9bJWCkoaFtLDh6P"
     },
     {
       "added_at": null,
@@ -391,6 +375,22 @@
       "duration_ms": 201534,
       "name": "Boy",
       "url": "https://open.spotify.com/track/3LZJ9sQuqQxYXK7xr7a26z"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Semi Finalists",
+        "url": "https://open.spotify.com/album/16RZf3BVDPmN4drdjiaxXY"
+      },
+      "artists": [
+        {
+          "name": "P\u00c6RISH",
+          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
+        }
+      ],
+      "duration_ms": 228789,
+      "name": "Party's over, Biff",
+      "url": "https://open.spotify.com/track/7GhEA17jVlT44Tyg4nKu4C"
     },
     {
       "added_at": null,
@@ -436,9 +436,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 205514,
-      "name": "ShaqFu",
-      "url": "https://open.spotify.com/track/5jJ2Lsh5vBNASoKtzE9Rtp"
+      "duration_ms": 254528,
+      "name": "Winona Ryder",
+      "url": "https://open.spotify.com/track/3chwiu2j0vvNiOc5zvTnyY"
     },
     {
       "added_at": null,
@@ -452,9 +452,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 254528,
-      "name": "Winona Ryder",
-      "url": "https://open.spotify.com/track/3chwiu2j0vvNiOc5zvTnyY"
+      "duration_ms": 180736,
+      "name": "7-57",
+      "url": "https://open.spotify.com/track/0mARjWxyuauPTUBC1G8s9f"
     }
   ],
   "unique_name": "This Is P\u00c6RISH",

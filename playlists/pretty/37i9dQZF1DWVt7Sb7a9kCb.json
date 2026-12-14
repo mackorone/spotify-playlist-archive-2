@@ -1,12 +1,12 @@
 {
   "description": "Ll\u00e9vatela tranqui con los hits m\u00e1s relajados del urbano. Hector Nazza  en portada",
-  "num_followers": 217935,
+  "num_followers": 217946,
   "original_name": "Flow Tranqui",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAPxp9nyzNgBTRjlC3UymKZhUlPaX",
+  "snapshot_id": "AAAAAAII5EEhuJRw1u4lBcxjx8pXf95Y",
   "tracks": [
     {
       "added_at": "2026-12-04 06:00:30",
@@ -1883,6 +1883,22 @@
     {
       "added_at": "2026-12-04 06:00:30",
       "album": {
+        "name": "ALT\u00d3KE",
+        "url": "https://open.spotify.com/album/6Go0xTaTOJ0zDoICWkKs5t"
+      },
+      "artists": [
+        {
+          "name": "Juseph",
+          "url": "https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0"
+        }
+      ],
+      "duration_ms": 160000,
+      "name": "ALT\u00d3KE",
+      "url": "https://open.spotify.com/track/4HG5zjkuDxITk7JucZMapY"
+    },
+    {
+      "added_at": "2026-12-04 06:00:30",
+      "album": {
         "name": "Tu Boca",
         "url": "https://open.spotify.com/album/5tvGfWbjX9JknJp9ig1CXt"
       },
@@ -1915,22 +1931,6 @@
       "duration_ms": 166734,
       "name": "COCO LOCO",
       "url": "https://open.spotify.com/track/3kmWIej9tXjSWWYc9tPjJk"
-    },
-    {
-      "added_at": "2026-12-04 06:00:30",
-      "album": {
-        "name": "ALT\u00d3KE",
-        "url": "https://open.spotify.com/album/6Go0xTaTOJ0zDoICWkKs5t"
-      },
-      "artists": [
-        {
-          "name": "Juseph",
-          "url": "https://open.spotify.com/artist/5kgDdP7a4TsvkF08gpJGX0"
-        }
-      ],
-      "duration_ms": 160000,
-      "name": "ALT\u00d3KE",
-      "url": "https://open.spotify.com/track/4HG5zjkuDxITk7JucZMapY"
     },
     {
       "added_at": "2026-12-04 06:00:30",
