@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,008 songs - 7 day 7 hr 25 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 365 likes - 3,011 songs - 7 day 7 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -1699,7 +1699,7 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 1689 | [](https://open.spotify.com/track/2wqJij98B0rouH14batoif) | [artist](https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of) | [](https://open.spotify.com/album/4dWm6sgedDn3maMz8HjZ0P) | 0:00 |
 | 1690 | [Fate](https://open.spotify.com/track/6dbK2kIWkKi2KJIH7d8nsm) | [Gr!t](https://open.spotify.com/artist/3Wm8pFKXhnyxtVlW4npip2) | [Fate](https://open.spotify.com/album/4RZfPgZAzjpXh722bIQhyw) | 3:06 |
 | 1691 | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/track/2tGj48yEbynyn0L1wa1I78) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Christmas Lights \(Dance Tonight\)](https://open.spotify.com/album/4l2lAICEgG8GGUSVzJkBst) | 3:31 |
-| 1692 | [SAN MARTINO TRAP](https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [SAN MARTINO TRAP](https://open.spotify.com/album/1ak5hcXFSs4QX7lQPauozI) | 1:53 |
+| 1692 | [SAN MARTINO TRAP](https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [SAN MARTINO TRAP](https://open.spotify.com/album/1ak5hcXFSs4QX7lQPauozI) | 1:55 |
 | 1693 | [Inside Out](https://open.spotify.com/track/3psRfBXa4Ei4niCOrxbQmJ) | [J Kyu](https://open.spotify.com/artist/4vz1hMAJRwIjBBl6esGocL) | [Inside Out](https://open.spotify.com/album/7HsKkIuJ73eYSzAqVWkDC1) | 4:44 |
 | 1694 | [SANPO](https://open.spotify.com/track/0iF1OTM8gKRmN2IiFzWV8F) | [RAS TAMANO](https://open.spotify.com/artist/4yOfZvC32oEIseTaawz38b), [DAHBORS](https://open.spotify.com/artist/20aCe88nAWk6yealnABwKr) | [SANPO](https://open.spotify.com/album/2VSLs9f2MV45VPmlipsCJK) | 5:23 |
 | 1695 | [Шёлковые волосы](https://open.spotify.com/track/2WXaVPdq505D3bGJ3sTmxY) | [Kutas](https://open.spotify.com/artist/1lXEd5AIXUzVKsW3jusPDq) | [Космос](https://open.spotify.com/album/2jcE7I4Mqs4iGeY9PL3yRZ) | 3:49 |
@@ -3016,5 +3016,8 @@ pretty - [cumulative](/playlists/cumulative/5e6Fh9M8H5B7CAoqHFa3yu.md) - [plain]
 | 3006 | [The Eyes Never Lie](https://open.spotify.com/track/6KuQsHEhMJx3p60t6IWJI0) | [RamShackle](https://open.spotify.com/artist/0io5dV4KEggh6b7TR1EOPV) | [The Eyes Never Lie](https://open.spotify.com/album/2rKK7WMQbUlSxj6TFXaVIu) | 3:53 |
 | 3007 | [PIANO PULSE Ep 73 \| Cowboii: Life in the Township, Gipa Entertainment, and the Cowboii Grooves Concept](https://open.spotify.com/episode/1OGlTcYDTJpGpmvYQh7MMg) | [Podcast and Chill with MacG](https://open.spotify.com/show/4yen4bo4GLiP8luRt0LeWN) | [Podcast and Chill with MacG](https://open.spotify.com/album/4yen4bo4GLiP8luRt0LeWN) | 1:08:57 |
 | 3008 | [Little Red Riding Hood](https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r) | [Apex89](https://open.spotify.com/artist/0jdPGIACeHmp89qaOUEsWZ) | [Little Red Riding Hood](https://open.spotify.com/album/4MckZH8GMyLCyZrkoRoMsR) | 4:29 |
+| 3009 | [외로운](https://open.spotify.com/track/5bkAjRU9TqX2WYllFctSye) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [외로운](https://open.spotify.com/album/0eXigaP8ZlhbdbkBkB4o1B) | 3:54 |
+| 3010 | [Get Filthy](https://open.spotify.com/track/0zbdMQjAntOAPq0Sm60m3T) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [Get Filthy](https://open.spotify.com/album/3KoEB2vDsCh4Vs5uPV1RUZ) | 3:29 |
+| 3011 | [ayana](https://open.spotify.com/track/2ERkNqdQHrUfX8RNQ0jZhZ) | [Lofi u](https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr) | [ayana](https://open.spotify.com/album/1iON9GlwuYkDBJT4OrR7ru) | 2:40 |
 
-Snapshot ID: `AAAMkb75Z0myr1FX5pgMqP4qftoBdzcc`
+Snapshot ID: `AAAMlJJfcYldZ+ezE1+UVBmGcaKJ/UgK`

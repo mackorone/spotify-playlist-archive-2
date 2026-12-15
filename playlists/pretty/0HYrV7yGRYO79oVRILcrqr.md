@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 
 > 👉 Free Pitch : audiartist.com \| Insta : stardust\_from\_sun \| Email : musiqueslibre2droit@gmail.com \| 🎸 Rock &\#x27;n Blues delivers Blues Rock, Classic Rock, Southern Rock, Hard Rock, R&amp;B &amp; Soul\. Soulful rhythms, timeless riffs, and electrifying energy\. Follow now and vibe with the best of rock and blues!
 
-[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,078 likes - 169 songs - 10 hr 44 min
+[Audiartist](https://open.spotify.com/user/3165go7ysisqitdjcbt5rhjwno24) - 2,088 likes - 193 songs - 12 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -177,5 +177,29 @@ pretty - [cumulative](/playlists/cumulative/0HYrV7yGRYO79oVRILcrqr.md) - [plain]
 | 167 | [Dead to You](https://open.spotify.com/track/5EifID6AFJN7vgQAstohst) | [Andrew Van Garratt](https://open.spotify.com/artist/6VaIdfjQNk9VVojLRHgejA) | [Ride into the Sun](https://open.spotify.com/album/6qBq7CfLc85EuKR0i88VSr) | 2:36 |
 | 168 | [Hold On](https://open.spotify.com/track/4nHAlevOzDESGvt8BmqGaR) | [AMPED](https://open.spotify.com/artist/1TyV4s1sK0rXYz1fj3JGHy), [Andrew Van Garratt](https://open.spotify.com/artist/6VaIdfjQNk9VVojLRHgejA), [Matt Hyde](https://open.spotify.com/artist/2cj1YYFNKyjRjAX9SWdAWb) | [Alt Rock](https://open.spotify.com/album/70tXmO9XBZJCVy7ZML42g1) | 2:05 |
 | 169 | [Ghost of Paris Square](https://open.spotify.com/track/45LOcDxw9QwI3brWr7SgY1) | [Continental Lovers](https://open.spotify.com/artist/6cc52xhf2jcAUXOnAPdI6K) | [Ghost of Paris Square](https://open.spotify.com/album/2GZQ6y16qXyF2syESWCr1C) | 3:36 |
+| 170 | [Storm Eagle Mega Man X \- Vocal Version](https://open.spotify.com/track/30aMlpQGSDWnawvY92wYqz) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [Storm Eagle Mega Man X \(Vocal Version\)](https://open.spotify.com/album/77yJFokFaziSRolDk1OtoX) | 2:52 |
+| 171 | [Spark Mandrill Mega Man X \- Vocal Version](https://open.spotify.com/track/61GCtHUH83JJazDKrnSLFa) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [Spark Mandrill Mega Man X \(Vocal Version\)](https://open.spotify.com/album/7d1TDCvSIGNkYlR7Husnyp) | 3:42 |
+| 172 | [mountain voices](https://open.spotify.com/track/16deEE2nTpcldprjV6dEAz) | [Ario Nanaj](https://open.spotify.com/artist/3oxKAakkUQ02MoRb5Z6qrq) | [Echos from the mountains](https://open.spotify.com/album/7IrOHvz02TtBycSBIUg0E7) | 2:25 |
+| 173 | [Guitar goon](https://open.spotify.com/track/1NiZF5A0YntLyiBSBXzcT3) | [Yves Robichaud](https://open.spotify.com/artist/4OiDgYFOlUNcANdyISTa0C) | [..\. It was alcohol](https://open.spotify.com/album/4bTjND4RirWKijpOIuYdqu) | 2:21 |
+| 174 | [Anlatıyorum, Dinleyin..](https://open.spotify.com/track/69Eh5oLvbyFd16q9bTz1yY) | [Duygu Teker](https://open.spotify.com/artist/0wmdJHxnoAfP796heG1bQR) | [Anlatıyorum, Dinleyin..](https://open.spotify.com/album/4cLUqcgoSGmwrothMZkPuM) | 4:56 |
+| 175 | [Home To Your Side](https://open.spotify.com/track/1E3ZNCW4yZjfqngxqx8VEs) | [Peter Raadho](https://open.spotify.com/artist/7u8tdfvBBUHAwiqDkmTIUx) | [Home To Your Side](https://open.spotify.com/album/0ljvOLGw31YeNKydiW9rt1) | 3:31 |
+| 176 | [Going Back to Love](https://open.spotify.com/track/2SlG1c0ZxwjceaIYTo17GC) | [The Human Family Band](https://open.spotify.com/artist/57cri11PnyBjk1oo6kSRja) | [Going Back to Love](https://open.spotify.com/album/54RYchjFseyt9oXqJN7rPT) | 3:46 |
+| 177 | [Don't You Worry](https://open.spotify.com/track/03YsUB53hu1vNw7d7EaebA) | [Little South](https://open.spotify.com/artist/0smwu04kMlybxO205h4D8G) | [Don't You Worry](https://open.spotify.com/album/2Is5yzR8UMNppFOxivdwOJ) | 3:15 |
+| 178 | [ระบอบคนดีย์](https://open.spotify.com/track/5zUsphAgpU4UGylDBhvQPo) | [Voice Of Shadows](https://open.spotify.com/artist/38a2cPIoXbazYegAHZhCsk) | [ระบอบคนดีย์](https://open.spotify.com/album/13t9HIsLrolynv3PydDoR8) | 4:23 |
+| 179 | [Streetweapon](https://open.spotify.com/track/1VXcOvMJjCaFXveHcO18wN) | [Antichrist Underdogs](https://open.spotify.com/artist/3QGkVFnUpNAeF6UDHPvdWD) | [Streetweapon](https://open.spotify.com/album/1xQ7BohS6aElnrG1TNjPBb) | 3:16 |
+| 180 | [Elsa](https://open.spotify.com/track/1iaFs3Uq5yONwRIOXonhZs) | [The Winter Sloths](https://open.spotify.com/artist/3MVGy2ZeJzUFYpP1RdNAGD) | [Elsa](https://open.spotify.com/album/7AnB7w9RU9rd9NrMNL5hrt) | 2:55 |
+| 181 | [Memphis 3](https://open.spotify.com/track/6khSbTIfn5sZATx7AA0UNd) | [Graveyard Choir](https://open.spotify.com/artist/0RtF7RdYO3Jfhmw0JQSmX2) | [Memphis 3](https://open.spotify.com/album/27VNYFFSUzJb8GzJkMHJuX) | 4:23 |
+| 182 | [Eat Santa's Ham](https://open.spotify.com/track/71t5biAe7HWYMHQqwk4gOB) | [Freetoe Feet](https://open.spotify.com/artist/2IzenTwX1yXuovrgqf4r2g) | [A Green Jelly Christmas Special](https://open.spotify.com/album/1N09C0VDYbFWbHBcU1tDLm) | 4:20 |
+| 183 | [Green Jelly Xmas \- 2022 Version](https://open.spotify.com/track/5G3uYK1nwADJgZKaTBIF32) | [Freetoe Feet](https://open.spotify.com/artist/2IzenTwX1yXuovrgqf4r2g) | [A Green Jelly Christmas Special](https://open.spotify.com/album/1N09C0VDYbFWbHBcU1tDLm) | 4:02 |
+| 184 | [Cold Little Feelings](https://open.spotify.com/track/2Nc5TocmZjZU4RwnfUEauE) | [Eric Schenkman](https://open.spotify.com/artist/2uqNhcHAzAEwtupvfqFYY4) | [Cold Little Feelings](https://open.spotify.com/album/484muB9x6pL29ETmDnYXXL) | 4:05 |
+| 185 | [Old Blue](https://open.spotify.com/track/1W8rHdoM8lhHNCuhdhUrgq) | [THE NICERWORLD](https://open.spotify.com/artist/4FOComJtKmnqBbaY2fo3Il) | [Old Blue](https://open.spotify.com/album/3wSdsXWekRZ1tXJ8lrU2mW) | 4:29 |
+| 186 | [Can't Deal](https://open.spotify.com/track/1fiAU5MBb9G49KKshVBeGU) | [Infuriate Souls](https://open.spotify.com/artist/4kGaDNHuSf9oJkmVxF370j) | [Can't Deal](https://open.spotify.com/album/5hQYNmfAJqpVSAygYtaQ4K) | 3:12 |
+| 187 | [GUAPO \- Radio Edit](https://open.spotify.com/track/0ozl3PvxdHWohfjCKZhSeO) | [MONOBERMUDO](https://open.spotify.com/artist/3LMo7RbDhqPnuLwtfGQihv) | [GUAPO \(Radio Edit\)](https://open.spotify.com/album/6JcT673hLRCqZNSg8v7BzJ) | 3:16 |
+| 188 | [Leftover Umbrellas](https://open.spotify.com/track/0tHxWMwPjIrKgB53FSu9ry) | [Silvershoes](https://open.spotify.com/artist/4Sfyt2JGKdnDhDU17oPmY6) | [Leftover Umbrellas](https://open.spotify.com/album/6bdKRxQKQDFmrwFuSdg0uG) | 4:01 |
+| 189 | [Memories](https://open.spotify.com/track/0qOnlO2jYr9gMJlk7LIyNG) | [Ovi Caloni](https://open.spotify.com/artist/0inPbbC0PnvOpFPui3KQK7) | [Memories](https://open.spotify.com/album/7m0am7sTE0PvuHBUcpj5Uc) | 3:04 |
+| 190 | [The Strut](https://open.spotify.com/track/0SimxwWjm8Lk0jCREzJJkB) | [The SnowbirdS](https://open.spotify.com/artist/1tgsvr3c6JrjxlUsQjLlpf) | [The Strut](https://open.spotify.com/album/5SE73nMAQIwUqsOzSYQwst) | 4:41 |
+| 191 | [Empty Rooms](https://open.spotify.com/track/7rwHLXxqUXc6zkQzjycHDp) | [Ryan Carter](https://open.spotify.com/artist/4Ovl9uvPDW9amj3ID8oNgN) | [Evermore](https://open.spotify.com/album/24ltLOkhGryuDKwUPoOgnC) | 4:01 |
+| 192 | [Comment est\-ce possible](https://open.spotify.com/track/4Y3BYLNrFNhyNamR64llYt) | [Al 29](https://open.spotify.com/artist/0LebYgYvKDz6SzsFyoeWxs) | [Comment est\-ce possible](https://open.spotify.com/album/5brBc80xAaWhWNWsN1zXc1) | 2:41 |
+| 193 | [Junto a Você](https://open.spotify.com/track/0asNRDoTJwotvMZ4f4DjAv) | [Old Crow](https://open.spotify.com/artist/1pRtZmdNN5EkXAn1bVDRrI) | [Junto a Você](https://open.spotify.com/album/4JGTu2FgtF2SlE3YkvDhnz) | 3:43 |
 
-Snapshot ID: `AAANyrYSoElUPanJYUl4DfEmkj6JK5ME`
+Snapshot ID: `AAAN4iYtlXj9tFldCLXEznNv+ArHIV6V`

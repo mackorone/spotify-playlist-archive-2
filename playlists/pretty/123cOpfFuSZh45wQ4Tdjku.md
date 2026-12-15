@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 
 > mostly furry
 
-[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,358 likes - 605 songs - 1 day 6 hr 36 min
+[Arcana](https://open.spotify.com/user/31pthgv6rb2dvvjpngxwmd2ztjx4) - 1,360 likes - 606 songs - 1 day 6 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -302,7 +302,7 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 | 292 | [Leave u GONE](https://open.spotify.com/track/6nNw8rUbBk94o0CpUGye0F) | [Frizk](https://open.spotify.com/artist/2kytM35nXuQfdxPeoLgE0K) | [Forgotten Arcade](https://open.spotify.com/album/6ARqHNLjBsMz438SUnLf1n) | 1:42 |
 | 293 | [I Feel Alright](https://open.spotify.com/track/6xPP2LJT84uHYRKoWIf1e9) | [Frizk](https://open.spotify.com/artist/2kytM35nXuQfdxPeoLgE0K) | [Forgotten Arcade](https://open.spotify.com/album/6ARqHNLjBsMz438SUnLf1n) | 2:09 |
 | 294 | [Oh Yeah?](https://open.spotify.com/track/3qjZvwNwyveoy6OPAk3kyd) | [Frizk](https://open.spotify.com/artist/2kytM35nXuQfdxPeoLgE0K) | [Oh Yeah?](https://open.spotify.com/album/4Zkl6RwdxqrcGoEsxzV9Gi) | 2:01 |
-| 295 | [DANCE!](https://open.spotify.com/track/5Yw9HZhnnOG2tkmSaRTfBE) | [When Snakes Sing](https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ), [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM) | [Knives](https://open.spotify.com/album/3YhBp1Hp4TNNnVlFYtXFr8) | 2:58 |
+| 295 | [DANCE!](https://open.spotify.com/track/5Yw9HZhnnOG2tkmSaRTfBE) | [When Snakes Sing](https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ) | [Knives](https://open.spotify.com/album/3YhBp1Hp4TNNnVlFYtXFr8) | 2:58 |
 | 296 | [Waggin' Like Us](https://open.spotify.com/track/0K04IaMVTW2dJhTEWg3bTo) | [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM), [DanyG](https://open.spotify.com/artist/7fMvm2Ryxh3HRuL0XQqzsr) | [Waggin' Like Us](https://open.spotify.com/album/6Vk2P5O78L7i8O79m8rDFG) | 3:34 |
 | 297 | [Bittersweet](https://open.spotify.com/track/0aNUvgmRUtGKlrv3PmK1Or) | [Arctica The Fox](https://open.spotify.com/artist/5QyUSrN5677lRfROJSu7z8) | [Bittersweet](https://open.spotify.com/album/0R6UxUN5XLDJmFNVhUYuUl) | 4:15 |
 | 298 | [LDR \- MetaHumanBoi Remix](https://open.spotify.com/track/0TcQoDpXC8NFGpb3JN5Qpe) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [MetaHumanBoi](https://open.spotify.com/artist/3DsBpdDLkW2CpH7kHqcxWo) | [LDR](https://open.spotify.com/album/0ZUMp0bjDNyL86cIBDeArO) | 3:36 |
@@ -613,5 +613,6 @@ pretty - [cumulative](/playlists/cumulative/123cOpfFuSZh45wQ4Tdjku.md) - [plain]
 | 603 | [THE WALL](https://open.spotify.com/track/5Eyp8W2XCZqqjmnY039oD1) | [femtanyl](https://open.spotify.com/artist/53e9n1LucuH3guikmtv180) | [THE WALL](https://open.spotify.com/album/3QvaN0PKOoqYCKyOKZmiVU) | 2:01 |
 | 604 | [4K CARPET](https://open.spotify.com/track/1i1ZJOquYT2x2PCHJjO9oX) | [passengerprincess](https://open.spotify.com/artist/1q6wY1iLFFyx75yoKiemZ3) | [PASSENGERPRINCESS](https://open.spotify.com/album/6Sm7ZO5A4G1gVWqUJXeut9) | 2:00 |
 | 605 | [Raccoon Tails & Knotted Dicks](https://open.spotify.com/track/6SWgngUmmY4ISVjN71vdHB) | [4lung](https://open.spotify.com/artist/0OJS9aMfVg5cd30ZXyHU9L) | [The New 4lung Album](https://open.spotify.com/album/7ktcibSjb9UykTwVGR92NU) | 3:14 |
+| 606 | [LEND A HAND](https://open.spotify.com/track/52s35bRrkuccMPh1m9lkbU) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh) | [LEND A HAND](https://open.spotify.com/album/6bxTosM5SJ2pWfMxacr8d1) | 3:10 |
 
-Snapshot ID: `AAACNAHJXuPm+O6mwIf9v4g5/3SAlh58`
+Snapshot ID: `AAACNdjNPur1ronuzxpaUTZqycCrWW1x`

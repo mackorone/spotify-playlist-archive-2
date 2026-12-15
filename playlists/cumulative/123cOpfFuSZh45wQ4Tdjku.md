@@ -4,7 +4,7 @@
 
 > mostly furry
 
-619 songs - 1 day 7 hr 7 min
+620 songs - 1 day 7 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -115,7 +115,7 @@
 | [Cyber Road](https://open.spotify.com/track/2dskFLEpVf6TuOCM3UeHOm) | [Tundra Fox](https://open.spotify.com/artist/5YhzBLEPDn6WsOletqmX5M) | [Tundra Fox Music](https://open.spotify.com/album/5Mes2PsdAWigtNwpYE2wpv) | 4:14 | 2023-12-07 |  |
 | [CYBERNETIC HEART](https://open.spotify.com/track/7p1MBFFf6XTYJGh5elBNhM) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo), [Stephanafro](https://open.spotify.com/artist/3EKlD3ejEcFDsUe5ZvjzMf) | [Cybernetic Heart](https://open.spotify.com/album/5RUEw3otfwvpbyMDlza0Rm) | 3:07 | 2024-10-24 |  |
 | [CYBERNETIC HEART \- Instrumental](https://open.spotify.com/track/05tLwHgaXGZssYlNJOSiX7) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [Cybernetic Heart](https://open.spotify.com/album/5RUEw3otfwvpbyMDlza0Rm) | 3:07 | 2025-01-27 |  |
-| [DANCE!](https://open.spotify.com/track/5Yw9HZhnnOG2tkmSaRTfBE) | [When Snakes Sing](https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ), [Niic](https://open.spotify.com/artist/45VASQ5Pl3K8uSuUh9wooM) | [Knives](https://open.spotify.com/album/3YhBp1Hp4TNNnVlFYtXFr8) | 2:58 | 2025-03-28 |  |
+| [DANCE!](https://open.spotify.com/track/5Yw9HZhnnOG2tkmSaRTfBE) | [When Snakes Sing](https://open.spotify.com/artist/6fXDCCpVRFZuBVqyqNNhxJ) | [Knives](https://open.spotify.com/album/3YhBp1Hp4TNNnVlFYtXFr8) | 2:58 | 2025-03-28 |  |
 | [dancing on your grave](https://open.spotify.com/track/07PHZwn0XoUVy9rMkLHfj9) | [food house](https://open.spotify.com/artist/41f6TKH0EoBnj3N4xIp26g), [Gupi](https://open.spotify.com/artist/3YOvdmjSEwOqRAJ0ttfwCx), [Fraxiom](https://open.spotify.com/artist/04Y5zXsFqYRzDr6tMXj6aL) | [two house](https://open.spotify.com/album/0PJUaZbSyWxrthXKKPAvbV) | 2:42 | 2026-07-17 |  |
 | [Dandelion](https://open.spotify.com/track/03uJ32wSbxzd1SLvZDHJZ2) | [YonKaGor](https://open.spotify.com/artist/2M1EOE4J6tnaLCfMhE3eFq) | [Paper Alibis](https://open.spotify.com/album/5q9JKSnjSiY2kVLdC7LuHS) | 5:20 | 2024-07-19 |  |
 | [DATA\_REJECT](https://open.spotify.com/track/1TiWVrt0psOIdayQL47Vk5) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [DATA\_REJECT](https://open.spotify.com/album/0bdN37m2iBcjE90RfSEv16) | 3:11 | 2024-07-09 |  |
@@ -307,6 +307,7 @@
 | [Leap Of Faith](https://open.spotify.com/track/7qMsIQOSlt1AiKem3wydp5) | [Verplex](https://open.spotify.com/artist/18ntTe4n8s186NjAUNvxX4) | [Song Every Day For 30 Days](https://open.spotify.com/album/7qAWecHdD8NKV3saBi38Qe) | 1:04 | 2025-04-22 |  |
 | [leave a message](https://open.spotify.com/track/5rFpVMxL7bhnEUP6JpXjDZ) | [ivycomb](https://open.spotify.com/artist/12WiIkK6iBWyRefeKpMaKo) | [leave a message](https://open.spotify.com/album/4klHExXZnN4V1ccK4nju1Q) | 1:32 | 2024-05-13 |  |
 | [Leave u GONE](https://open.spotify.com/track/6nNw8rUbBk94o0CpUGye0F) | [Frizk](https://open.spotify.com/artist/2kytM35nXuQfdxPeoLgE0K) | [Forgotten Arcade](https://open.spotify.com/album/6ARqHNLjBsMz438SUnLf1n) | 1:42 | 2025-03-28 |  |
+| [LEND A HAND](https://open.spotify.com/track/52s35bRrkuccMPh1m9lkbU) | [UrvTek](https://open.spotify.com/artist/3YRcEMe1SRTPBGYbiRtBGh) | [LEND A HAND](https://open.spotify.com/album/6bxTosM5SJ2pWfMxacr8d1) | 3:10 | 2026-12-15 |  |
 | [LESBIAN PONIES WITH WEAPONS](https://open.spotify.com/track/3fqzrSXBp4mynyuU5cR6p1) | [Vylet Pony](https://open.spotify.com/artist/1kM5BZXs7FFN8Dj1WpgH2j) | [CUTIEMARKS \(And the Things That Bind Us\)](https://open.spotify.com/album/5gm9CpZupuvq1cFVvdvdPB) | 3:18 | 2026-07-17 |  |
 | [Let's Be Catboys!](https://open.spotify.com/track/12tt9MGylwUGBAyaVp4IyF) | [Winchifrost](https://open.spotify.com/artist/1D95PX0z0Pi7DlMml1vCle) | [Let's Be Catboys!](https://open.spotify.com/album/6tuX50VejC52AFuPdwVU6k) | 4:17 | 2024-08-17 |  |
 | [Lethargy](https://open.spotify.com/track/4T3RLke3YI75XFdzM5ZEb1) | [Kennyoung](https://open.spotify.com/artist/1b6ywCGaEtyV4JUfGYKmk8) | [Lethargy](https://open.spotify.com/album/7LLBrYfDCga2X10lmLPBek) | 4:24 | 2025-08-01 |  |

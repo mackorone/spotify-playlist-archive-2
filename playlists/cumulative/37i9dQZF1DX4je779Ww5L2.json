@@ -648,7 +648,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 217949,
       "name": "EMBERS",
       "url": "https://open.spotify.com/track/5F1sWEiHVBYUbVQ178MZ5d"
@@ -2297,6 +2297,24 @@
     },
     {
       "album": {
+        "name": "Summer Clothes",
+        "url": "https://open.spotify.com/album/2QfJtIK3efePBUUoYgrgm3"
+      },
+      "artists": [
+        {
+          "name": "Michael Kiwanuka",
+          "url": "https://open.spotify.com/artist/0bzfPKdbXL5ezYW2z3UGQj"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265505,
+      "name": "Summer Clothes",
+      "url": "https://open.spotify.com/track/1bOnbXldcr1DnseZ7getJp"
+    },
+    {
+      "album": {
         "name": "Sunflower",
         "url": "https://open.spotify.com/album/2xmhqUrdZY7gbZNbGt0FoU"
       },
@@ -2308,7 +2326,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 266466,
       "name": "Sunflower",
       "url": "https://open.spotify.com/track/6ZskcMSGVuInKodFTaLPS6"
@@ -2416,7 +2434,7 @@
       ],
       "date_added": "2025-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 184715,
       "name": "The Distance",
       "url": "https://open.spotify.com/track/0DQgWaerMRpgyB0VEZsFO2"

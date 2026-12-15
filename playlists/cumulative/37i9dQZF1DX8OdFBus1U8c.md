@@ -4,7 +4,7 @@
 
 > Best of Malayalam Hip\-Hop! <br/>Cover :  Fejo
 
-632 songs - 1 day 8 hr 13 min
+633 songs - 1 day 8 hr 16 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -81,6 +81,7 @@
 | [BANDANA](https://open.spotify.com/track/2o7dxduoe3YXvuSyOFjROL) | [BABY JEAN](https://open.spotify.com/artist/3vhYECLQUeZVovqKwA5E0b) | [BANDANA](https://open.spotify.com/album/6LnrtNJONoihgwiKbZqJv0) | 2:13 | 2023-07-23 | 2024-04-19 |
 | [BANDANA](https://open.spotify.com/track/5n0H86Axz5rqTyv8ljXZ8X) | [BABY JEAN](https://open.spotify.com/artist/3vhYECLQUeZVovqKwA5E0b), [Kalla Sha](https://open.spotify.com/artist/2LJPuiESacNin3Pz3SOXVd) | [BANDANA](https://open.spotify.com/album/4UiGCvmgCLtDvrCBheMLNR) | 2:13 | 2023-07-23 | 2026-04-18 |
 | [Banger](https://open.spotify.com/track/2D6eVb6Oscnx3OcsP81Zkv) | [Noidsensi](https://open.spotify.com/artist/7tAnXDRJy5trGo9QgTle5K), [Slaya](https://open.spotify.com/artist/1gHrrXq8gRv3gBIxOgOdcD), [VKDKV](https://open.spotify.com/artist/2is3kAPzIxjgRHXd9qZB3n), [STIC](https://open.spotify.com/artist/32ruOa5gdWStRHmLau9zL5) | [Banger](https://open.spotify.com/album/2TRomdvulHEk2GkKh1mGRo) | 4:00 | 2025-07-25 | 2025-10-14 |
+| [Bar Kavadi](https://open.spotify.com/track/3TbtrApYkYVP8uk5z9cNIE) | [Rakz Radiant](https://open.spotify.com/artist/2NXRGks1DHfqliMFosGcYJ), [SXNATH](https://open.spotify.com/artist/6VTNgYVavXETAaUlVkZ95U) | [Bar Kavadi](https://open.spotify.com/album/6UsUI6Pei13yX1LY6MisIR) | 2:50 | 2026-12-15 |  |
 | [bayaan](https://open.spotify.com/track/3mXFWIg6BbFFlcWscFPmLr) | [Farsin Sidhu](https://open.spotify.com/artist/37fg491wY02CS172sygshu) | [bayaan](https://open.spotify.com/album/4cgkJF4lojTqAdh1rGlHC5) | 2:08 | 2025-08-21 | 2025-11-08 |
 | [Beast](https://open.spotify.com/track/7w2ZVADrOEzrh58MUojP0W) | [AK Hash](https://open.spotify.com/artist/4X0Ez8IAyMT3vPbwHENoF9), [Azer farzy](https://open.spotify.com/artist/1Ypyejd2CL9WwdQZaLIjeC) | [Beast](https://open.spotify.com/album/4nFj0Z4Crs1Lj4ZpptKQAY) | 2:53 | 2025-06-06 | 2025-07-22 |
 | [Bedak](https://open.spotify.com/track/4Uh1IJMMI1NxiNYT2JE5Vp) | [X\_SAAMBRO](https://open.spotify.com/artist/2G7khiorjSizxWGd4zorgr), [Baluccciiii](https://open.spotify.com/artist/7wOhPadZzkMCYcHo8GIpho) | [Bedak](https://open.spotify.com/album/6i6QceVCOLIaPRep4vHlmc) | 3:10 | 2025-04-16 | 2025-05-24 |
@@ -637,7 +638,7 @@
 | [YEDA YUNG \(Malayalam Remix\)](https://open.spotify.com/track/5WVtnkAexBxsRGzbAx7nml) | [BABY JEAN](https://open.spotify.com/artist/3vhYECLQUeZVovqKwA5E0b), [YUNG DSA](https://open.spotify.com/artist/5e8gOu2fk8b1txcXWlX1Pl), [Year Down](https://open.spotify.com/artist/4vIfkn8fo2rtRIBJi9fdku) | [YEDA YUNG \(Malayalam Remix\)](https://open.spotify.com/album/3Uvat15PoPpq7VaNKDnxgI) | 1:37 | 2025-08-13 | 2025-11-21 |
 | [YEH VAADA RAHA](https://open.spotify.com/track/5AzTYLlqqPCGmHmn53uKxC) | [Parimal Shais](https://open.spotify.com/artist/2epRpDIZDqjmxSyysULdTQ), [ThirumaLi](https://open.spotify.com/artist/6AmkU4hUrXJPIiNFsZlDzJ) | [YEH VAADA RAHA](https://open.spotify.com/album/3xpWDzzBjR6X84YZ4R6YP6) | 2:31 | 2026-10-15 |  |
 | [yenthina \(from "nilapad"\)](https://open.spotify.com/track/7rtpgV74gMPXM2ancRANyo) | [The Culturehood](https://open.spotify.com/artist/7MI6r4NDDgVjonBkrnXAgx) | [yenthina \(from "nilapad"\)](https://open.spotify.com/album/7c6ZXL1JJbJEMzjCSWTV4V) | 1:58 | 2025-04-11 | 2025-05-24 |
-| [ZILL](https://open.spotify.com/track/12wlJpuAbgMv0OaYmY3r5x) | [M.H.R](https://open.spotify.com/artist/5A5bbXuMkVh28lxVO4y25g), [Shafi Kollam](https://open.spotify.com/artist/0udTsqVsPijUXCJgdVKYWp), [JOKER390P](https://open.spotify.com/artist/1IVjFQKbSitl1XikHLdxlW) | [ZILL](https://open.spotify.com/album/25D2wFqxvv4SupOGBIxXCM) | 4:07 | 2026-02-26 |  |
+| [ZILL](https://open.spotify.com/track/12wlJpuAbgMv0OaYmY3r5x) | [M.H.R](https://open.spotify.com/artist/5A5bbXuMkVh28lxVO4y25g), [Shafi Kollam](https://open.spotify.com/artist/0udTsqVsPijUXCJgdVKYWp), [JOKER390P](https://open.spotify.com/artist/1IVjFQKbSitl1XikHLdxlW) | [ZILL](https://open.spotify.com/album/25D2wFqxvv4SupOGBIxXCM) | 4:07 | 2026-02-26 | 2026-12-15 |
 | [Zone](https://open.spotify.com/track/66WHMvBjGEOu72hMQ8rXA8) | [SWAT](https://open.spotify.com/artist/69OLk01c5cxpeLmuAiMRL1), [sleepy](https://open.spotify.com/artist/4lcdVsKp56wTjk4DCl1Iev) | [Zone](https://open.spotify.com/album/6SDpQiS8uKzTHbw97Z4kx1) | 1:31 | 2023-11-10 | 2024-02-13 |
 | [മിന്നി മറഞ്ഞു](https://open.spotify.com/track/4A1T3FWBYEi5XQ8eLv9rFs) | [SA](https://open.spotify.com/artist/3eaS0SB97IZ1TVFv4XiTdm), [AZWIN](https://open.spotify.com/artist/79AwAZkhxUkl7fsIrYcdE8), [Efy Music](https://open.spotify.com/artist/1DDwkZwiamO6HSJdB6DtYY) | [GATE](https://open.spotify.com/album/76aZGm2avDSL6BrJwsjuNi) | 2:57 | 2025-08-25 | 2026-08-14 |
 

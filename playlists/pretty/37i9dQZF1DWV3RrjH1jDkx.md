@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV3RrjH1jDkx.md) - [plain]
 
 > Endelig fredag og ny musikk fra bl.a\. Post Malone, Djo og mange flere 🔎
 
-[Spotify](https://open.spotify.com/user/spotify) - 204,737 likes - 54 songs - 2 hr 48 min
+[Spotify](https://open.spotify.com/user/spotify) - 204,729 likes - 54 songs - 2 hr 48 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
-| 2 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
+| 2 | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
 | 3 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |
 | 4 | [When I Go](https://open.spotify.com/track/1ls285svZgWViFqmN7YBvi) | [Rich The Kid](https://open.spotify.com/artist/1pPmIToKXyGdsCF6LmqLmI), [Rema](https://open.spotify.com/artist/46pWGuE3dSwY3bMMXGBvVS) | [When I Go](https://open.spotify.com/album/2vt1RvKm83giUg0pdoknj2) | 2:48 |
 | 5 | [Det siste lyset](https://open.spotify.com/track/3IZQuz5dEliWO77uKVANzf) | [Erlend Ropstad](https://open.spotify.com/artist/5DEpvCUOqEagldzoh25m1t) | [Det siste lyset](https://open.spotify.com/album/2fMUkXg9DMbBo2mAaZVfwP) | 5:00 |

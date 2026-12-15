@@ -1,7 +1,7 @@
 {
   "date_first_scraped": "2023-09-04",
-  "description": "Garc\u00eda M\u00e1rquez dec\u00eda que Cien a\u00f1os de soledad era \"un vallenato de 350 p\u00e1ginas\". \u00bfA qu\u00e9 sonaba Macondo?",
-  "name": "Un vallenato de 350 p\u00e1ginas",
+  "description": "El futuro de la m\u00fasica suena en vivo. Revive RADAR Fest Bogot\u00e1. Foto: Nanpa B\u00e1sico.",
+  "name": "RADAR Fest en Vivo",
   "tracks": [
     {
       "album": {
@@ -304,7 +304,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 183019,
       "name": "Alicia Adorada",
       "url": "https://open.spotify.com/track/0GyzIzUDroTryGoJ7A86Zj"
@@ -344,7 +344,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 176533,
       "name": "Anhelos",
       "url": "https://open.spotify.com/track/0WkSkuHCOF5sIRfhmYGs0J"
@@ -682,10 +682,28 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 146640,
       "name": "Cachucha Bacana",
       "url": "https://open.spotify.com/track/5D2JrTJgT7B2pFE96VlI0D"
+    },
+    {
+      "album": {
+        "name": "Calavera",
+        "url": "https://open.spotify.com/album/3hhdMwVC2xZClhBsUpyib9"
+      },
+      "artists": [
+        {
+          "name": "Keke Minowa",
+          "url": "https://open.spotify.com/artist/0jhgrCkiSuW5UPZRJoUXHb"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204053,
+      "name": "Calavera",
+      "url": "https://open.spotify.com/track/4w7Zr6ltEWuHbDKO0uw1Bj"
     },
     {
       "album": {
@@ -718,7 +736,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 151306,
       "name": "Carmen De Bolivar",
       "url": "https://open.spotify.com/track/3XdgWP4n5eW7TrviUkP8Ci"
@@ -868,7 +886,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 158973,
       "name": "Colombia Tierra Querida",
       "url": "https://open.spotify.com/track/3DwedX467tabb9zUzdqfcq"
@@ -908,7 +926,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 196440,
       "name": "Compa'e Chipuco",
       "url": "https://open.spotify.com/track/7E5ag4m4ZHNj8szyEjOvVH"
@@ -984,7 +1002,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 206706,
       "name": "Cumbia Cienaguera",
       "url": "https://open.spotify.com/track/2CuqjZOLLbIC3ZOitZTVl4"
@@ -1068,6 +1086,28 @@
       "duration_ms": 170827,
       "name": "DESPECH\u00c1 RMX",
       "url": "https://open.spotify.com/track/4CD623yLJVvKJxUyzaTqtC"
+    },
+    {
+      "album": {
+        "name": "+ BULLSHIT",
+        "url": "https://open.spotify.com/album/2fpizgi6ekOCj8meNum056"
+      },
+      "artists": [
+        {
+          "name": "Topboy TGR",
+          "url": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
+        },
+        {
+          "name": "Midnvght",
+          "url": "https://open.spotify.com/artist/2f0j8IhXgOli2Ub2amAiUZ"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211764,
+      "name": "DIAMANTES DE SANGRE",
+      "url": "https://open.spotify.com/track/6pEXuYv7tsIJ1EUEQoYySS"
     },
     {
       "album": {
@@ -1198,7 +1238,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 62378,
       "name": "El Caim\u00e1n",
       "url": "https://open.spotify.com/track/5rBPVL2sCHAQu33krvnsVd"
@@ -1220,10 +1260,28 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 223007,
       "name": "El Cantor De Fonseca",
       "url": "https://open.spotify.com/track/0XjY62S08dlBjHkqltpcQ5"
+    },
+    {
+      "album": {
+        "name": "El Coleador de mis Sue\u00f1os",
+        "url": "https://open.spotify.com/album/3ktl86rStxStYEBnvFWq11"
+      },
+      "artists": [
+        {
+          "name": "Milena Benites",
+          "url": "https://open.spotify.com/artist/0LQrMeU9OVkYoSdImco04N"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 283798,
+      "name": "El Coleador de mis Sue\u00f1os",
+      "url": "https://open.spotify.com/track/4cm5iamEAJESM0HvCKjF43"
     },
     {
       "album": {
@@ -1256,7 +1314,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 273813,
       "name": "El Hambre del Liceo",
       "url": "https://open.spotify.com/track/6MnFoI76OqV66ZQ9i3J4UD"
@@ -1318,7 +1376,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 247306,
       "name": "El Pescador",
       "url": "https://open.spotify.com/track/5STDVTFO7ziu4LDaaRCx2n"
@@ -1416,7 +1474,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 200706,
       "name": "El Testamento",
       "url": "https://open.spotify.com/track/6kQD4SP6WJOdlJDqqpvPuL"
@@ -1434,7 +1492,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 300760,
       "name": "El Viejo Miguel",
       "url": "https://open.spotify.com/track/1sKFrZ6bafUd3rqrl2G5I1"
@@ -1579,6 +1637,24 @@
     },
     {
       "album": {
+        "name": "Que Tin y Que Tan",
+        "url": "https://open.spotify.com/album/6I3EDRLLHEek6mF7yGKcMu"
+      },
+      "artists": [
+        {
+          "name": "Nanpa B\u00e1sico",
+          "url": "https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135998,
+      "name": "Estuve Ah\u00ed",
+      "url": "https://open.spotify.com/track/7lkoSBTAVsOAZFko4ONiCo"
+    },
+    {
+      "album": {
         "name": "Falando com as Favelas",
         "url": "https://open.spotify.com/album/0J0bz5R86cW6QQ2jg0218D"
       },
@@ -1634,7 +1710,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 197173,
       "name": "Fidelina",
       "url": "https://open.spotify.com/track/67qdZcgMWCcpdMvUyrSuhK"
@@ -1688,7 +1764,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 59707,
       "name": "Gaita Hipn\u00f3tica",
       "url": "https://open.spotify.com/track/7nhS9HIOEBZGhkxUMg1BS2"
@@ -1757,6 +1833,50 @@
     },
     {
       "album": {
+        "name": "Gozo",
+        "url": "https://open.spotify.com/album/5nwew6RLRIyHkkhvTLDF0p"
+      },
+      "artists": [
+        {
+          "name": "Pablo Fortaleza",
+          "url": "https://open.spotify.com/artist/7jgM23vUu9pm4Fn5tw4yR1"
+        },
+        {
+          "name": "Hector Nazza",
+          "url": "https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 190037,
+      "name": "Gozo",
+      "url": "https://open.spotify.com/track/1oB3MZMdrEohSLhefLqrml"
+    },
+    {
+      "album": {
+        "name": "Gracias Dios",
+        "url": "https://open.spotify.com/album/59Xbz8hxfgnxgaFbucrLXR"
+      },
+      "artists": [
+        {
+          "name": "Mr Plata",
+          "url": "https://open.spotify.com/artist/0UWiPOyp26dwNCEKRwo7qO"
+        },
+        {
+          "name": "Hector Nazza",
+          "url": "https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 178341,
+      "name": "Gracias Dios",
+      "url": "https://open.spotify.com/track/4i1rUFUE77nkQQBeDXVfCD"
+    },
+    {
+      "album": {
         "name": "Guille 2.0",
         "url": "https://open.spotify.com/album/5dmMZPrp34vlXC3MNtMXgK"
       },
@@ -1798,6 +1918,28 @@
       "duration_ms": 307106,
       "name": "Hagamos Lo Que Diga el Coraz\u00f3n",
       "url": "https://open.spotify.com/track/47y2Ay9EwQ6ZUNWEcUof5n"
+    },
+    {
+      "album": {
+        "name": "Duelo",
+        "url": "https://open.spotify.com/album/5lyKUk7jLN0Tue0ThuW9kl"
+      },
+      "artists": [
+        {
+          "name": "Nanpa B\u00e1sico",
+          "url": "https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG"
+        },
+        {
+          "name": "Be\u00e9le",
+          "url": "https://open.spotify.com/artist/7a0XAaPaK2aDSqa8p3QnC7"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188887,
+      "name": "Hasta Aqu\u00ed Llegu\u00e9",
+      "url": "https://open.spotify.com/track/0Qe2g06yzLBuuSvVmFiweP"
     },
     {
       "album": {
@@ -1903,6 +2045,24 @@
     },
     {
       "album": {
+        "name": "Irepelusa: BRUJA (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/2AorZUMZpDIeTa6VwwrmeG"
+      },
+      "artists": [
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174016,
+      "name": "Irepelusa: BRUJA (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/4iI1D66mKIv7B1VZDAfoZf"
+    },
+    {
+      "album": {
         "name": "Homenaje a Los Grandes Compositores de la M\u00fasica Tropical Colombiana Volume 3",
         "url": "https://open.spotify.com/album/3Agn1GrWYPQMVqiES3P9JU"
       },
@@ -1914,7 +2074,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 248226,
       "name": "Jaime Molina",
       "url": "https://open.spotify.com/track/00KcJmQZDQoSfTPbd1afPP"
@@ -1936,6 +2096,24 @@
       "duration_ms": 206368,
       "name": "Juguetona",
       "url": "https://open.spotify.com/track/0qOBnUkjxmnv7wF6ZIDUN7"
+    },
+    {
+      "album": {
+        "name": "Keke Minowa: Hotter Than Hot (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/25yKRctim4WFZ8W69JJK6t"
+      },
+      "artists": [
+        {
+          "name": "Keke Minowa",
+          "url": "https://open.spotify.com/artist/0jhgrCkiSuW5UPZRJoUXHb"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186197,
+      "name": "Keke Minowa: Hotter Than Hot (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/6kEJefDYzBbYAHpzjfUiYU"
     },
     {
       "album": {
@@ -1972,7 +2150,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 176760,
       "name": "La Brasilera",
       "url": "https://open.spotify.com/track/6GY9RO6SvbnKFQm5RbuXaw"
@@ -1990,7 +2168,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 183920,
       "name": "La Casa en el Aire",
       "url": "https://open.spotify.com/track/6Dskic2YCmIr0fifDNmDB6"
@@ -2052,7 +2230,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 204280,
       "name": "La Custodia de Badillo",
       "url": "https://open.spotify.com/track/3RIDurw2wjGFsT0Vhkl2pL"
@@ -2088,7 +2266,7 @@
       ],
       "date_added": "2026-06-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 215493,
       "name": "La Gota Fria",
       "url": "https://open.spotify.com/track/4tXR895KKljrC2VptgyEhJ"
@@ -2132,7 +2310,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 202813,
       "name": "La Hamaca Grande",
       "url": "https://open.spotify.com/track/5vIgtZgflrjyOdVKoIIwo5"
@@ -2176,7 +2354,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 220333,
       "name": "La Maestranza",
       "url": "https://open.spotify.com/track/3lU9QhFY0MoyobqAZPIrWs"
@@ -2212,7 +2390,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 193697,
       "name": "La Mucura",
       "url": "https://open.spotify.com/track/1TPkgoGgV5TB3PyusXFfc4"
@@ -2230,7 +2408,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 240080,
       "name": "La Piragua",
       "url": "https://open.spotify.com/track/548PvZWZ382TfExa2eBXVU"
@@ -2252,7 +2430,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 241906,
       "name": "La Pollera Color\u00e1",
       "url": "https://open.spotify.com/track/5tCuiNab6LHskaEiZbFcRh"
@@ -2296,7 +2474,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 208360,
       "name": "La Tijera",
       "url": "https://open.spotify.com/track/79Q3eullJTEp8RMjoXvbrZ"
@@ -2347,6 +2525,24 @@
     },
     {
       "album": {
+        "name": "Lady Arias: Joropo Estileto (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/39hpkzGSvV9NUP8r4JMPHM"
+      },
+      "artists": [
+        {
+          "name": "Lady Arias",
+          "url": "https://open.spotify.com/artist/07rWcDaGp6UoyzJLMu4y90"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 261717,
+      "name": "Lady Arias: Joropo Estileto (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/3N2Wps8hDAF3nraf9X6uSG"
+    },
+    {
+      "album": {
         "name": "LAS BABYS",
         "url": "https://open.spotify.com/album/13GYhvuREUNOpRznLCQGuh"
       },
@@ -2362,6 +2558,24 @@
       "duration_ms": 153827,
       "name": "LAS BABYS",
       "url": "https://open.spotify.com/track/1FhRIZtz1d4qLVe4928exT"
+    },
+    {
+      "album": {
+        "name": "Las Cartas",
+        "url": "https://open.spotify.com/album/11dgrn7EJGUahgVLAN7peO"
+      },
+      "artists": [
+        {
+          "name": "Luister La Voz",
+          "url": "https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216307,
+      "name": "Las Cartas",
+      "url": "https://open.spotify.com/track/16sWY7hupi79VkiwVbwWVs"
     },
     {
       "album": {
@@ -2420,6 +2634,24 @@
       "duration_ms": 155031,
       "name": "lo que hay x aqu\u00ed",
       "url": "https://open.spotify.com/track/5IlLm20JXhKbMtsH20NblC"
+    },
+    {
+      "album": {
+        "name": "Luister La Voz: La Mar\u00eda (Live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/0hb5gHfbYYwJPAOo84H0FS"
+      },
+      "artists": [
+        {
+          "name": "Luister La Voz",
+          "url": "https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 205086,
+      "name": "Luister La Voz: La Mar\u00eda (Live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/2BCwCDOi2nC9f7yEqLE5Ll"
     },
     {
       "album": {
@@ -2703,6 +2935,24 @@
     },
     {
       "album": {
+        "name": "Ah Llano Pa' Ser Bonito",
+        "url": "https://open.spotify.com/album/1zyqHEPgHYYEXLj9JoBY78"
+      },
+      "artists": [
+        {
+          "name": "Milena Benites",
+          "url": "https://open.spotify.com/artist/0LQrMeU9OVkYoSdImco04N"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166280,
+      "name": "Mientras Exista en el Mundo",
+      "url": "https://open.spotify.com/track/0vXAApedf0rCfxBcYD3LEy"
+    },
+    {
+      "album": {
         "name": "Mixteip",
         "url": "https://open.spotify.com/album/315R7c8EPwJiT11OS0t4Xk"
       },
@@ -2773,6 +3023,58 @@
     },
     {
       "album": {
+        "name": "M\u00c1S DE AH\u00cd (Remix)",
+        "url": "https://open.spotify.com/album/7vNpgZdlMDiRwaASBm706E"
+      },
+      "artists": [
+        {
+          "name": "Topboy TGR",
+          "url": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
+        },
+        {
+          "name": "Eladio Carrion",
+          "url": "https://open.spotify.com/artist/5XJDexmWFLWOkjOEjOVX3e"
+        },
+        {
+          "name": "Sech",
+          "url": "https://open.spotify.com/artist/77ziqFxp5gaInVrF2lj4ht"
+        },
+        {
+          "name": "Slow Mike",
+          "url": "https://open.spotify.com/artist/25ffNKG1EAXf8RBN88lXKH"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 245052,
+      "name": "M\u00c1S DE AH\u00cd - Remix",
+      "url": "https://open.spotify.com/track/1aPvpAAX9lB2WpEqkK012u"
+    },
+    {
+      "album": {
+        "name": "M\u00edrame Bonito (La Estereof\u00f3nica)",
+        "url": "https://open.spotify.com/album/2O44i0VSKPzN755AhCXMoK"
+      },
+      "artists": [
+        {
+          "name": "Adriana Lucia",
+          "url": "https://open.spotify.com/artist/5u4ozdMUTJLCJPYkFVoy0o"
+        },
+        {
+          "name": "Keke Minowa",
+          "url": "https://open.spotify.com/artist/0jhgrCkiSuW5UPZRJoUXHb"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 156842,
+      "name": "M\u00edrame Bonito (La Estereof\u00f3nica)",
+      "url": "https://open.spotify.com/track/7gf00mIqj6zdlKKbjOuNfp"
+    },
+    {
+      "album": {
         "name": "Historia Musical de Alejo Dur\u00e1n",
         "url": "https://open.spotify.com/album/496Wk5fbzr9KG551CflXrL"
       },
@@ -2784,7 +3086,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 149093,
       "name": "M\u00edrame Fijamente",
       "url": "https://open.spotify.com/track/032FERcQgjZWKZpxuxUi8y"
@@ -2809,6 +3111,24 @@
     },
     {
       "album": {
+        "name": "Nanpa B\u00e1sico : No Me Mori (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/00F5woGb4w9iJB7RJgVvvg"
+      },
+      "artists": [
+        {
+          "name": "Nanpa B\u00e1sico",
+          "url": "https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165909,
+      "name": "Nanpa B\u00e1sico : No Me Mori (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/6gMx1F1Igfi2j9cYTT8Xag"
+    },
+    {
+      "album": {
         "name": "Nathy Peluso: Bzrp Music Sessions, Vol. 36",
         "url": "https://open.spotify.com/album/3aZthZKHMbbleXcilISjha"
       },
@@ -2828,6 +3148,62 @@
       "duration_ms": 171215,
       "name": "Nathy Peluso: Bzrp Music Sessions, Vol. 36",
       "url": "https://open.spotify.com/track/78SeXVRJ7KCqVmOwTiFjnI"
+    },
+    {
+      "album": {
+        "name": "Nervios de Acero",
+        "url": "https://open.spotify.com/album/4mgz5bozgsnhuvwBl2TEzC"
+      },
+      "artists": [
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 195579,
+      "name": "Nervios de Acero",
+      "url": "https://open.spotify.com/track/5gFysiPo3c6XsoXzCL7W4J"
+    },
+    {
+      "album": {
+        "name": "Niche Panda",
+        "url": "https://open.spotify.com/album/6hdnwXDgyzi8wNkZtUHLZs"
+      },
+      "artists": [
+        {
+          "name": "TRAP SZN",
+          "url": "https://open.spotify.com/artist/5iWAnyg98DLHQqNf4ExyP2"
+        },
+        {
+          "name": "Topboy TGR",
+          "url": "https://open.spotify.com/artist/1HYdJRbyNCkiko7TAw9rei"
+        },
+        {
+          "name": "Fharid On the Beat",
+          "url": "https://open.spotify.com/artist/5OK9NPDzd0KKaqTxH1XJdZ"
+        },
+        {
+          "name": "Wallance",
+          "url": "https://open.spotify.com/artist/0VV4w7YPOUcNuW0UCVyUiq"
+        },
+        {
+          "name": "Tony Monta",
+          "url": "https://open.spotify.com/artist/1WF0qzllFgT2xJlk0Nrwqo"
+        },
+        {
+          "name": "Leroy La L",
+          "url": "https://open.spotify.com/artist/6lpYBa3e4wiJ42v6mCLf9t"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247638,
+      "name": "Niche Panda",
+      "url": "https://open.spotify.com/track/1JwNMcliavqYycPo3WzRcv"
     },
     {
       "album": {
@@ -2872,6 +3248,24 @@
       "duration_ms": 222413,
       "name": "NO ME CONTRADIGAS",
       "url": "https://open.spotify.com/track/4wRFK774CqSXv4zjs6HZCw"
+    },
+    {
+      "album": {
+        "name": "No se Equivoque Conmigo (live) - 2026 RADAR Fest Bogot\u00e1",
+        "url": "https://open.spotify.com/album/40vhWXPUy8ZRnftjmRo4rm"
+      },
+      "artists": [
+        {
+          "name": "Milena Benites",
+          "url": "https://open.spotify.com/artist/0LQrMeU9OVkYoSdImco04N"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239893,
+      "name": "No se Equivoque Conmigo (live) - 2026 RADAR Fest Bogot\u00e1",
+      "url": "https://open.spotify.com/track/1VrRG7NhORAVVXx3RzKonC"
     },
     {
       "album": {
@@ -3031,6 +3425,28 @@
     },
     {
       "album": {
+        "name": "Ozono",
+        "url": "https://open.spotify.com/album/7JGAHHakO4wCP80zsAc2WQ"
+      },
+      "artists": [
+        {
+          "name": "Luister La Voz",
+          "url": "https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII"
+        },
+        {
+          "name": "maikol el insoportable",
+          "url": "https://open.spotify.com/artist/3VM367sQBq9n6bsyu5OWQr"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244899,
+      "name": "Ozono",
+      "url": "https://open.spotify.com/track/0jDoFNt16cYJtiqk5TATxv"
+    },
+    {
+      "album": {
         "name": "SI SABE",
         "url": "https://open.spotify.com/album/7ot6ebVthlYG3wXzLaZ5NF"
       },
@@ -3149,6 +3565,28 @@
     },
     {
       "album": {
+        "name": "Pelinegra",
+        "url": "https://open.spotify.com/album/4JuX8uo2Z2hememSjuoOSK"
+      },
+      "artists": [
+        {
+          "name": "Kapo",
+          "url": "https://open.spotify.com/artist/3UTF2no3muGdiFXVujl94i"
+        },
+        {
+          "name": "Nanpa B\u00e1sico",
+          "url": "https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 217739,
+      "name": "Pelinegra",
+      "url": "https://open.spotify.com/track/3Huo8FfIN5pph8cwHvgUiM"
+    },
+    {
+      "album": {
         "name": "DeB\u00cd TiRAR M\u00e1S FOToS",
         "url": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb"
       },
@@ -3260,6 +3698,24 @@
       "duration_ms": 184877,
       "name": "Ponme En Tu Boca",
       "url": "https://open.spotify.com/track/705z0RDjwU07P5dLUdrOpu"
+    },
+    {
+      "album": {
+        "name": "El Joropo es Mujer",
+        "url": "https://open.spotify.com/album/6SEhTplJ1zEDhi1UjsmRju"
+      },
+      "artists": [
+        {
+          "name": "Milena Benites",
+          "url": "https://open.spotify.com/artist/0LQrMeU9OVkYoSdImco04N"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 212000,
+      "name": "Por Dios la Vida y la Suerte",
+      "url": "https://open.spotify.com/track/2tq94ff3S4qGmCUP1DJCPy"
     },
     {
       "album": {
@@ -3453,6 +3909,28 @@
     },
     {
       "album": {
+        "name": "HECHO M13RD4",
+        "url": "https://open.spotify.com/album/6sJJd1j1ekg8p8grveeydi"
+      },
+      "artists": [
+        {
+          "name": "Nanpa B\u00e1sico",
+          "url": "https://open.spotify.com/artist/1cUpGtXcSQsovNYEZOQgOG"
+        },
+        {
+          "name": "Alka Produce",
+          "url": "https://open.spotify.com/artist/7g38keVpPTJYsgkh7I4V3q"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188193,
+      "name": "Qui\u00e9reme As\u00ed",
+      "url": "https://open.spotify.com/track/19CSJpQj9eit5CX5m5L5nr"
+    },
+    {
+      "album": {
         "name": "Qu\u00e9 bonito",
         "url": "https://open.spotify.com/album/5xXc3kdVejvAEb3BfSajjO"
       },
@@ -3482,7 +3960,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 448786,
       "name": "Rama de Tamarindo",
       "url": "https://open.spotify.com/track/23wcDS012jEQl1ZSrP8PuK"
@@ -3678,6 +4156,28 @@
       "duration_ms": 243160,
       "name": "ROM\u00c1NTICOS DE LUNES",
       "url": "https://open.spotify.com/track/7mfztd9ZxJF4c5JYZhe8XH"
+    },
+    {
+      "album": {
+        "name": "Rosas de Verano",
+        "url": "https://open.spotify.com/album/0z1hykBfviWDG7wWP1Ax7H"
+      },
+      "artists": [
+        {
+          "name": "Jheral",
+          "url": "https://open.spotify.com/artist/4zsxko6Co1HikDuBTWcm7E"
+        },
+        {
+          "name": "Hector Nazza",
+          "url": "https://open.spotify.com/artist/1WGxt0iUo8qfQlzwIAlxQB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185791,
+      "name": "Rosas de Verano",
+      "url": "https://open.spotify.com/track/72G5FD5FNmMN2ytOoyaLfM"
     },
     {
       "album": {
@@ -3915,6 +4415,24 @@
     },
     {
       "album": {
+        "name": "SOLO QUIERO TUS BESOS",
+        "url": "https://open.spotify.com/album/4IWG8em9jtO7U2iwMd2vMZ"
+      },
+      "artists": [
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 185429,
+      "name": "SOLO QUIERO TUS BESOS",
+      "url": "https://open.spotify.com/track/6oAsBeek5aAjl9Qrv0dgai"
+    },
+    {
+      "album": {
         "name": "WS Em Casa (Ao Vivo)",
         "url": "https://open.spotify.com/album/2NYBzUfyld0Zz9Mt8DGSNg"
       },
@@ -4039,6 +4557,24 @@
     },
     {
       "album": {
+        "name": "El Joropo es Mujer",
+        "url": "https://open.spotify.com/album/6SEhTplJ1zEDhi1UjsmRju"
+      },
+      "artists": [
+        {
+          "name": "Milena Benites",
+          "url": "https://open.spotify.com/artist/0LQrMeU9OVkYoSdImco04N"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 214922,
+      "name": "S\u00ed me Cumple nos Casamos",
+      "url": "https://open.spotify.com/track/3Nlmn6CFCrYRpxeeafNJf6"
+    },
+    {
+      "album": {
         "name": "Te Entiendo (Remix)",
         "url": "https://open.spotify.com/album/05OMViCaav7QFZig4FJJOB"
       },
@@ -4152,7 +4688,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 410853,
       "name": "Tierra Santa",
       "url": "https://open.spotify.com/track/0oPAVYjB5GdnO4tfA8V76u"
@@ -4345,6 +4881,28 @@
     },
     {
       "album": {
+        "name": "Vulnerable",
+        "url": "https://open.spotify.com/album/2Bs2QzwFcOXKsDKLc3AHOW"
+      },
+      "artists": [
+        {
+          "name": "Luister La Voz",
+          "url": "https://open.spotify.com/artist/4FoMtKClFtTNsfQN7ivDII"
+        },
+        {
+          "name": "Manuel Turizo",
+          "url": "https://open.spotify.com/artist/0tmwSHipWxN12fsoLcFU3B"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266078,
+      "name": "Vulnerable",
+      "url": "https://open.spotify.com/track/6PaWvDvvMdUl08MnYckMIW"
+    },
+    {
+      "album": {
         "name": "World Hold On (Children of the Sky) [Radio Edit]",
         "url": "https://open.spotify.com/album/4nJFwHTd4JySzd5vRehPQG"
       },
@@ -4455,6 +5013,24 @@
     },
     {
       "album": {
+        "name": "XQ TAN DIFERENTE (\u2260)",
+        "url": "https://open.spotify.com/album/2KHxyvNleQ8KwEOPtnFxQR"
+      },
+      "artists": [
+        {
+          "name": "Irepelusa",
+          "url": "https://open.spotify.com/artist/3KaNWDYObY73SDpcZBRzuw"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188968,
+      "name": "XQ TAN DIFERENTE (\u2260)",
+      "url": "https://open.spotify.com/track/26XATEOVMxsXkOe5dIRviP"
+    },
+    {
+      "album": {
         "name": "La Bodega",
         "url": "https://open.spotify.com/album/4ieAnbY3It51h8GGniqGKX"
       },
@@ -4466,7 +5042,7 @@
       ],
       "date_added": "2026-07-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 269560,
       "name": "Yo Me Llamo Cumbia",
       "url": "https://open.spotify.com/track/3rKrypBgAbjWzSN9ajvyXE"

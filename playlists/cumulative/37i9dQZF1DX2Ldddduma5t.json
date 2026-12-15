@@ -747,6 +747,28 @@
     },
     {
       "album": {
+        "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+        "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx"
+      },
+      "artists": [
+        {
+          "name": "Imagine Dragons",
+          "url": "https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q"
+        },
+        {
+          "name": "Lil Baby",
+          "url": "https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 194395,
+      "name": "Don't Forget Where You Came From (feat. Lil Baby)",
+      "url": "https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO"
+    },
+    {
+      "album": {
         "name": "Don't You Forget About Me?",
         "url": "https://open.spotify.com/album/4EKMQd8Cl6jFAoSIPXZZhJ"
       },
@@ -794,7 +816,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 258389,
       "name": "Dream Girl In Shibuya",
       "url": "https://open.spotify.com/track/5JLKBoyvbh2RESvPq43IUF"
@@ -963,6 +985,28 @@
     },
     {
       "album": {
+        "name": "FLOREXER",
+        "url": "https://open.spotify.com/album/5IXiLqaIlfDp5FBa2tWbSo"
+      },
+      "artists": [
+        {
+          "name": "Feid",
+          "url": "https://open.spotify.com/artist/2LRoIwlKmHjgvigdNGBHNo"
+        },
+        {
+          "name": "Silvestre Dangond",
+          "url": "https://open.spotify.com/artist/3OcvS8PzSGYMBvLdzY6g3e"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202715,
+      "name": "FLOREXER",
+      "url": "https://open.spotify.com/track/3QF6MUJNpswKBkGtipsG2g"
+    },
+    {
+      "album": {
         "name": "Forever",
         "url": "https://open.spotify.com/album/2iIbQxBJG9cX0HCtfVDXQt"
       },
@@ -974,7 +1018,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 245993,
       "name": "Forever",
       "url": "https://open.spotify.com/track/37GUzBOW6gbF68KIAFnjh6"
@@ -1064,7 +1108,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 215766,
       "name": "Girl of the moment",
       "url": "https://open.spotify.com/track/1F7xMt8gQywT4aJ2Vi8eZj"
@@ -1086,6 +1130,24 @@
       "duration_ms": 201202,
       "name": "gloria!",
       "url": "https://open.spotify.com/track/0JvxCw2L2ChMeVpIfSwvqN"
+    },
+    {
+      "album": {
+        "name": "Aquellos Vatos",
+        "url": "https://open.spotify.com/album/3r3hRQz38eMI4hGIkrZRKy"
+      },
+      "artists": [
+        {
+          "name": "Car\u00edn Le\u00f3n",
+          "url": "https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264218,
+      "name": "Gracias Pero No",
+      "url": "https://open.spotify.com/track/7u6CR9CIvyrwQe8m5LWfe6"
     },
     {
       "album": {
@@ -1610,7 +1672,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 203021,
       "name": "Killing The Mood",
       "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG"
@@ -1758,7 +1820,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 168154,
       "name": "Leave You (Never)",
       "url": "https://open.spotify.com/track/3e3CdVMNH7gIvjKrzO63b7"
@@ -1798,6 +1860,40 @@
       "duration_ms": 156015,
       "name": "Level Up",
       "url": "https://open.spotify.com/track/4H0Hf5KBC7pWDEvArrGqiU"
+    },
+    {
+      "album": {
+        "name": "Lowkey (with Skillibeng & Shenseea)",
+        "url": "https://open.spotify.com/album/6VRIynUAbm7Qy2YjcZK9wy"
+      },
+      "artists": [
+        {
+          "name": "Silent Addy",
+          "url": "https://open.spotify.com/artist/2myuqB0gKAo75dE2eSWgzt"
+        },
+        {
+          "name": "Skillibeng",
+          "url": "https://open.spotify.com/artist/5FkUhnHQ0KC63549LHHtst"
+        },
+        {
+          "name": "Shenseea",
+          "url": "https://open.spotify.com/artist/1OFOShsIbhy1l5x73yuVyB"
+        },
+        {
+          "name": "Disco Neil",
+          "url": "https://open.spotify.com/artist/1HSo2p6kMvBVyt5BZay3r0"
+        },
+        {
+          "name": "Bashment",
+          "url": "https://open.spotify.com/artist/6q6II3boTwoBG0jP88smLb"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 129600,
+      "name": "Lowkey (with Skillibeng & Shenseea)",
+      "url": "https://open.spotify.com/track/4k30FYXVB3zXIr6oAJmam3"
     },
     {
       "album": {
@@ -2011,6 +2107,24 @@
     },
     {
       "album": {
+        "name": "Never Said Goodbye",
+        "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht"
+      },
+      "artists": [
+        {
+          "name": "Kameron Marlowe",
+          "url": "https://open.spotify.com/artist/31n3CN1jSC5ALUJ9dwT8UI"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199266,
+      "name": "Never Said Goodbye",
+      "url": "https://open.spotify.com/track/1hss39sCbvyNYuW4Jlfw4w"
+    },
+    {
+      "album": {
         "name": "new trick",
         "url": "https://open.spotify.com/album/1KDCZPL93TEvA8yMMRFKcw"
       },
@@ -2084,6 +2198,24 @@
       "duration_ms": 195285,
       "name": "Oh No",
       "url": "https://open.spotify.com/track/2aLQ89nVUJgLjn3tlmjaxN"
+    },
+    {
+      "album": {
+        "name": "On Me",
+        "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM"
+      },
+      "artists": [
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 236548,
+      "name": "On Me",
+      "url": "https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86"
     },
     {
       "album": {
@@ -2408,7 +2540,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 240066,
       "name": "Reckless Attitude",
       "url": "https://open.spotify.com/track/44Z18Nfxz3C3Pc8ConXFss"
@@ -2488,6 +2620,24 @@
       "duration_ms": 182674,
       "name": "SELF AFFIRMATIONS",
       "url": "https://open.spotify.com/track/2PK1AxjQ6huoCTqIo9GBzc"
+    },
+    {
+      "album": {
+        "name": "Senro",
+        "url": "https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH"
+      },
+      "artists": [
+        {
+          "name": "Mei Semones",
+          "url": "https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 308933,
+      "name": "Senro",
+      "url": "https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1"
     },
     {
       "album": {
@@ -2608,6 +2758,32 @@
       "duration_ms": 218388,
       "name": "Solar Eclipse (feat. Don Toliver)",
       "url": "https://open.spotify.com/track/4IAWZw00ZI9DLKDjesx86u"
+    },
+    {
+      "album": {
+        "name": "VISIONS IN THE NIGHT",
+        "url": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0"
+      },
+      "artists": [
+        {
+          "name": "Kid Cudi",
+          "url": "https://open.spotify.com/artist/0fA0VVWsXO9YnASrzqfmYu"
+        },
+        {
+          "name": "RAGER",
+          "url": "https://open.spotify.com/artist/2QOe6iv97uHHOaUdEaRVDJ"
+        },
+        {
+          "name": "CASANDRA",
+          "url": "https://open.spotify.com/artist/1zrtALLG8cavle3fFQ0dFH"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 224000,
+      "name": "Somehow It'll Be Alright (feat. CASANDRA)",
+      "url": "https://open.spotify.com/track/4EKdJxb3iynOlISESevxBl"
     },
     {
       "album": {
@@ -2806,7 +2982,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 226693,
       "name": "Tell By Now",
       "url": "https://open.spotify.com/track/2w0OKrLtcYiNnlWTyclS2c"
@@ -2900,6 +3076,24 @@
       "duration_ms": 282360,
       "name": "The Terror",
       "url": "https://open.spotify.com/track/2AhaxVHsIEJXXrAtHpLsty"
+    },
+    {
+      "album": {
+        "name": "This One Is For All The Ravers",
+        "url": "https://open.spotify.com/album/4gOChFLoqZCPQDquDOVOlR"
+      },
+      "artists": [
+        {
+          "name": "KI/KI",
+          "url": "https://open.spotify.com/artist/0UMs6dTf23FC2fHc40fXNS"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191224,
+      "name": "This One Is For All The Ravers",
+      "url": "https://open.spotify.com/track/1qRHFWlvfMV3tTg0wIvF0d"
     },
     {
       "album": {
@@ -3120,7 +3314,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 186662,
       "name": "Vinegar",
       "url": "https://open.spotify.com/track/6Mi8DfWuxbQMLECvPv9EVm"
@@ -3298,7 +3492,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 219487,
       "name": "\u00daltimamente - W Sound 11",
       "url": "https://open.spotify.com/track/4JHDGUA2KSuqCNYtxQj44s"

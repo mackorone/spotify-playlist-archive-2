@@ -4,7 +4,7 @@
 
 > Explore all things indie rock right now\. Featuring music from Julien Baker
 
-2,295 songs - 5 day 10 hr 16 min
+2,296 songs - 5 day 10 hr 20 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -514,6 +514,7 @@
 | [Dad's 4Runner](https://open.spotify.com/track/0gjf55z02NUzGV3SzDokTn) | [Medium Build](https://open.spotify.com/artist/3C6wmSgnZuqxVQyBWujBsn) | [Marietta](https://open.spotify.com/album/4fUn2vlTjbsJ4SGdTaQYYh) | 2:27 | 2024-11-15 | 2025-03-22 |
 | [Dagger Song](https://open.spotify.com/track/6lgMxz2iOpeiDTIeuIR7Be) | [Daffo](https://open.spotify.com/artist/0RsNTNwQqjREcl3VG81prp) | [Dagger Song](https://open.spotify.com/album/56HC5Tbuu2LY13my4Spzfy) | 4:06 | 2025-08-15 | 2026-03-14 |
 | [Daily News](https://open.spotify.com/track/1yhY41ETiHG3g8SulQMCaL) | [Bartees Strange](https://open.spotify.com/artist/6Gl4Q3ePw6HKMfIOix5QpG) | [Daily News](https://open.spotify.com/album/1zvGUFwtupod7nYJ9oziqO) | 4:15 | 2023-03-10 | 2023-05-06 |
+| [Dainty Flower Song](https://open.spotify.com/track/3hMcwwnatAWMmDfcD3r1z2) | [Holidays in United States](https://open.spotify.com/artist/4Hx2EMq5CumzokenbyEcSM) | [How to Count to Five](https://open.spotify.com/album/336ZRfgCtvRuRPp0THNrYJ) | 4:06 | 2026-12-14 |  |
 | [Daisy \- Spotify Singles](https://open.spotify.com/track/7fvs1psRkf1WWX4qJOq53N) | [Wet Leg](https://open.spotify.com/artist/2TwOrUcYnAlIiKmVQkkoSZ) | [Spotify Singles](https://open.spotify.com/album/0dMeqAw8U02QpDifgEeY3Y) | 2:29 | 2022-09-23 | 2022-11-19 |
 | [Dan's Boogie](https://open.spotify.com/track/0MKLhsTuDRVMnPcGVTLoRq) | [Destroyer](https://open.spotify.com/artist/22ojy4H4ZVpowC4lRRC8In) | [Dan's Boogie](https://open.spotify.com/album/5J2h7JLsPAJUP3YxcjLo6P) | 3:47 | 2025-03-28 | 2025-07-05 |
 | [Dance In Room Song](https://open.spotify.com/track/52sDdbKEy6OQbv36sU2lSD) | [Sipper](https://open.spotify.com/artist/2BjcWnk7C01aHhp59HqUED) | [Pink Songs](https://open.spotify.com/album/7HrvucSDN0Bsf3vsyROFnr) | 2:51 | 2021-06-07 | 2022-06-11 |

@@ -1,12 +1,12 @@
 {
   "description": "\u0639\u064a\u0634 \u0623\u062c\u0645\u0644 \u062d\u0627\u0644\u0629 \u062d\u0628 \ud83e\udef6\u2764\ufe0f\n ",
-  "num_followers": 207685,
+  "num_followers": 207694,
   "original_name": "\u062d\u0628 \u0648\u063a\u0631\u0627\u0645",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAITpY2nLVhQhGIGNz+wrIvFRGPNv",
+  "snapshot_id": "AAAAAC4pszVDyIrQ1D+gi2uQ+BWju8vf",
   "tracks": [
     {
       "added_at": "2026-11-11 11:17:07",
@@ -25,6 +25,22 @@
       "url": "https://open.spotify.com/track/6TYFcqqQVQPb3YsgfRhvqs"
     },
     {
+      "added_at": "2026-12-15 12:52:57",
+      "album": {
+        "name": "El Noor",
+        "url": "https://open.spotify.com/album/1ahmSRfZivdi34X9yjkMaI"
+      },
+      "artists": [
+        {
+          "name": "Wegz",
+          "url": "https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q"
+        }
+      ],
+      "duration_ms": 221176,
+      "name": "El Noor",
+      "url": "https://open.spotify.com/track/5y0biOhh3rTDylSReUWg8F"
+    },
+    {
       "added_at": "2026-11-11 11:17:07",
       "album": {
         "name": "Narein",
@@ -39,22 +55,6 @@
       "duration_ms": 213838,
       "name": "Heseeny",
       "url": "https://open.spotify.com/track/6AOmVuYPC8WJN0hzZ1ODIj"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
-        "name": "El Ayah",
-        "url": "https://open.spotify.com/album/30NGKVgfo8xRh6UugCieTv"
-      },
-      "artists": [
-        {
-          "name": "Wegz",
-          "url": "https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q"
-        }
-      ],
-      "duration_ms": 210720,
-      "name": "El Ayah",
-      "url": "https://open.spotify.com/track/2dG8oLvpO61OsmDo2U1Oy8"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -105,6 +105,22 @@
       "url": "https://open.spotify.com/track/1qGEGcxFCJ0LhBCBSeZmqO"
     },
     {
+      "added_at": "2026-11-25 10:59:26",
+      "album": {
+        "name": "Elissar",
+        "url": "https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh"
+      },
+      "artists": [
+        {
+          "name": "Elissa",
+          "url": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
+        }
+      ],
+      "duration_ms": 202852,
+      "name": "Baddi Yak",
+      "url": "https://open.spotify.com/track/7qZ0SnZPyOkCwo3DHUyZR4"
+    },
+    {
       "added_at": "2026-11-11 11:17:07",
       "album": {
         "name": "El Hob Gany",
@@ -123,22 +139,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Lealy Nahary",
-        "url": "https://open.spotify.com/album/09ZgqimPMu3VdlvZn5WpZg"
-      },
-      "artists": [
-        {
-          "name": "Amr Diab",
-          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
-        }
-      ],
-      "duration_ms": 264228,
-      "name": "Qusad Einy",
-      "url": "https://open.spotify.com/track/4k9cMYGwCfSNa0wFCN0uDo"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "Lazem A3eesh",
         "url": "https://open.spotify.com/album/3QutrFTKwcT0Wn99v3u9cw"
       },
@@ -151,6 +151,22 @@
       "duration_ms": 279457,
       "name": "3la Bali",
       "url": "https://open.spotify.com/track/05nDuLXu5ejNOM05LNbS8a"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "Lealy Nahary",
+        "url": "https://open.spotify.com/album/09ZgqimPMu3VdlvZn5WpZg"
+      },
+      "artists": [
+        {
+          "name": "Amr Diab",
+          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+        }
+      ],
+      "duration_ms": 264228,
+      "name": "Qusad Einy",
+      "url": "https://open.spotify.com/track/4k9cMYGwCfSNa0wFCN0uDo"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -203,22 +219,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Amarain",
-        "url": "https://open.spotify.com/album/6lFQUzUQr4KlZP2joLPY7z"
-      },
-      "artists": [
-        {
-          "name": "Amr Diab",
-          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
-        }
-      ],
-      "duration_ms": 265365,
-      "name": "Amarain",
-      "url": "https://open.spotify.com/track/0WcFWvjYOAEFJn1LuvqX7F"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "\u0646\u0633\u0627\u0649",
         "url": "https://open.spotify.com/album/1aCq7XjXXVc3WxPYYUrbeP"
       },
@@ -231,6 +231,22 @@
       "duration_ms": 302027,
       "name": "\u062d\u0628\u0647 \u062c\u0646\u0629",
       "url": "https://open.spotify.com/track/2QK9spxKFUWe7zeirPHf5O"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "Amarain",
+        "url": "https://open.spotify.com/album/6lFQUzUQr4KlZP2joLPY7z"
+      },
+      "artists": [
+        {
+          "name": "Amr Diab",
+          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+        }
+      ],
+      "duration_ms": 265365,
+      "name": "Amarain",
+      "url": "https://open.spotify.com/track/0WcFWvjYOAEFJn1LuvqX7F"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -249,20 +265,20 @@
       "url": "https://open.spotify.com/track/66xEfcpMCCim4juc0dN4Q2"
     },
     {
-      "added_at": "2026-11-25 10:59:26",
+      "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Elissar",
-        "url": "https://open.spotify.com/album/57L8zq0yxYJYgocJX7Y3kh"
+        "name": "\u0643\u0627\u064a\u0631\u0648\u0643\u064a \u0645\u0646 \u0627\u0644\u0627\u0633\u062a\u0648\u062f\u064a\u0648",
+        "url": "https://open.spotify.com/album/7h5YXGDPG5nC2yNfRe5lLp"
       },
       "artists": [
         {
-          "name": "Elissa",
-          "url": "https://open.spotify.com/artist/68rvMwPL0yMbYR5cv0pzCR"
+          "name": "Cairokee",
+          "url": "https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK"
         }
       ],
-      "duration_ms": 202852,
-      "name": "Baddi Yak",
-      "url": "https://open.spotify.com/track/7qZ0SnZPyOkCwo3DHUyZR4"
+      "duration_ms": 212000,
+      "name": "\u0644\u064a\u0644\u0649 - \u0643\u0627\u064a\u0631\u0648\u0643\u064a \u0645\u0646 \u0627\u0644\u0627\u0633\u062a\u0648\u062f\u064a\u0648",
+      "url": "https://open.spotify.com/track/5JtRiVuQRKqoEfueP1FVvU"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -279,38 +295,6 @@
       "duration_ms": 145454,
       "name": "\u0645\u0627\u062a\u064a\u062c\u064a \u0627\u0639\u062f\u064a \u0639\u0644\u064a\u0643\u064a",
       "url": "https://open.spotify.com/track/5ks7fVLJY4QRlAALIqJfMR"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
-        "name": "\u0627\u0644\u0644\u064a\u0644\u0627\u062f\u064a",
-        "url": "https://open.spotify.com/album/47vmIDfQcrWXHK0xeN9TXo"
-      },
-      "artists": [
-        {
-          "name": "Amr Diab",
-          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
-        }
-      ],
-      "duration_ms": 232411,
-      "name": "\u062e\u0644\u064a\u0643 \u0645\u0639\u0627\u064a\u0627",
-      "url": "https://open.spotify.com/track/4xjuBQBnXifS3554AAVtop"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
-        "name": "\u0643\u0627\u064a\u0631\u0648\u0643\u064a \u0645\u0646 \u0627\u0644\u0627\u0633\u062a\u0648\u062f\u064a\u0648",
-        "url": "https://open.spotify.com/album/7h5YXGDPG5nC2yNfRe5lLp"
-      },
-      "artists": [
-        {
-          "name": "Cairokee",
-          "url": "https://open.spotify.com/artist/2GVksDv9UpY60i4CvytrZK"
-        }
-      ],
-      "duration_ms": 212000,
-      "name": "\u0644\u064a\u0644\u0649 - \u0643\u0627\u064a\u0631\u0648\u0643\u064a \u0645\u0646 \u0627\u0644\u0627\u0633\u062a\u0648\u062f\u064a\u0648",
-      "url": "https://open.spotify.com/track/5JtRiVuQRKqoEfueP1FVvU"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -339,6 +323,22 @@
       "duration_ms": 127329,
       "name": "Kan 3ala 3eny - Red Bull Mazzika Salonat",
       "url": "https://open.spotify.com/track/48tGSTYyKXZiHgwPDObPe1"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "\u0627\u0644\u0644\u064a\u0644\u0627\u062f\u064a",
+        "url": "https://open.spotify.com/album/47vmIDfQcrWXHK0xeN9TXo"
+      },
+      "artists": [
+        {
+          "name": "Amr Diab",
+          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+        }
+      ],
+      "duration_ms": 232411,
+      "name": "\u062e\u0644\u064a\u0643 \u0645\u0639\u0627\u064a\u0627",
+      "url": "https://open.spotify.com/track/4xjuBQBnXifS3554AAVtop"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -375,22 +375,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Amarain",
-        "url": "https://open.spotify.com/album/6lFQUzUQr4KlZP2joLPY7z"
-      },
-      "artists": [
-        {
-          "name": "Amr Diab",
-          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
-        }
-      ],
-      "duration_ms": 206564,
-      "name": "Khalik Fakrny",
-      "url": "https://open.spotify.com/track/7DYa99MDxGMIFouOh8bHdi"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "\u0648\u0645\u0639\u0627\u0643",
         "url": "https://open.spotify.com/album/271cKJeVqEaiCFJleoaw10"
       },
@@ -419,6 +403,22 @@
       "duration_ms": 235866,
       "name": "Taali",
       "url": "https://open.spotify.com/track/5BKXPpXwLKccrXb9pyweOQ"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "Amarain",
+        "url": "https://open.spotify.com/album/6lFQUzUQr4KlZP2joLPY7z"
+      },
+      "artists": [
+        {
+          "name": "Amr Diab",
+          "url": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+        }
+      ],
+      "duration_ms": 206564,
+      "name": "Khalik Fakrny",
+      "url": "https://open.spotify.com/track/7DYa99MDxGMIFouOh8bHdi"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -739,6 +739,22 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
+        "name": "El Ayah",
+        "url": "https://open.spotify.com/album/30NGKVgfo8xRh6UugCieTv"
+      },
+      "artists": [
+        {
+          "name": "Wegz",
+          "url": "https://open.spotify.com/artist/4BKC2HOGEqtYz2Xbgp9N1q"
+        }
+      ],
+      "duration_ms": 210720,
+      "name": "El Ayah",
+      "url": "https://open.spotify.com/track/2dG8oLvpO61OsmDo2U1Oy8"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
         "name": "Haz El Adala",
         "url": "https://open.spotify.com/album/0GIBVGoLVdm7LhYTlniiDt"
       },
@@ -755,22 +771,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Habebna",
-        "url": "https://open.spotify.com/album/6udoWtucgo5nrmcLhRrFNR"
-      },
-      "artists": [
-        {
-          "name": "Ahmed Saad",
-          "url": "https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V"
-        }
-      ],
-      "duration_ms": 222546,
-      "name": "Ana Mesheet",
-      "url": "https://open.spotify.com/track/7CpgYXxN83eFYmuMvWKm9R"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "Ew3a",
         "url": "https://open.spotify.com/album/6olbtWuufnTDpFBJ5IiWFS"
       },
@@ -783,6 +783,22 @@
       "duration_ms": 193000,
       "name": "Ew3a",
       "url": "https://open.spotify.com/track/1LN3baoelgQTeK6XIb80q1"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "Habebna",
+        "url": "https://open.spotify.com/album/6udoWtucgo5nrmcLhRrFNR"
+      },
+      "artists": [
+        {
+          "name": "Ahmed Saad",
+          "url": "https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V"
+        }
+      ],
+      "duration_ms": 222546,
+      "name": "Ana Mesheet",
+      "url": "https://open.spotify.com/track/7CpgYXxN83eFYmuMvWKm9R"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1363,22 +1379,6 @@
     {
       "added_at": "2026-11-11 11:17:07",
       "album": {
-        "name": "Baheb Maak",
-        "url": "https://open.spotify.com/album/6QyDtk57A58TX6kwbC5048"
-      },
-      "artists": [
-        {
-          "name": "Samira Said",
-          "url": "https://open.spotify.com/artist/5zHWEsVHtXWQRxPqwJdUYD"
-        }
-      ],
-      "duration_ms": 236571,
-      "name": "Baheb Maak",
-      "url": "https://open.spotify.com/track/6u87eCMHElMpOF9XREyIQk"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
         "name": "\u0637\u0645\u0646\u0647\u0627",
         "url": "https://open.spotify.com/album/2cobDXrnAMcK7XZ0xA8Hqh"
       },
@@ -1391,6 +1391,22 @@
       "duration_ms": 244428,
       "name": "\u0637\u0645\u0646\u0647\u0627",
       "url": "https://open.spotify.com/track/1HpyCfUXBqFvUteRkz4eId"
+    },
+    {
+      "added_at": "2026-11-11 11:17:07",
+      "album": {
+        "name": "Baheb Maak",
+        "url": "https://open.spotify.com/album/6QyDtk57A58TX6kwbC5048"
+      },
+      "artists": [
+        {
+          "name": "Samira Said",
+          "url": "https://open.spotify.com/artist/5zHWEsVHtXWQRxPqwJdUYD"
+        }
+      ],
+      "duration_ms": 236571,
+      "name": "Baheb Maak",
+      "url": "https://open.spotify.com/track/6u87eCMHElMpOF9XREyIQk"
     },
     {
       "added_at": "2026-11-11 11:17:07",
@@ -1611,22 +1627,6 @@
       "duration_ms": 280566,
       "name": "Ya Nas",
       "url": "https://open.spotify.com/track/3MDT6ZQtjHzeV0C1oZXoqZ"
-    },
-    {
-      "added_at": "2026-11-11 11:17:07",
-      "album": {
-        "name": "Yaah",
-        "url": "https://open.spotify.com/album/4ovMza1WebamIyWDRupshi"
-      },
-      "artists": [
-        {
-          "name": "Tamer Ashour",
-          "url": "https://open.spotify.com/artist/5rCq30EbJ3DfZPKybGZj8F"
-        }
-      ],
-      "duration_ms": 243500,
-      "name": "Ghebet El Habayeb",
-      "url": "https://open.spotify.com/track/6EBKXT2EYYX4f0hqJCuDT0"
     }
   ],
   "unique_name": "\u062d\u0628 \u0648\u063a\u0631\u0627\u0645",

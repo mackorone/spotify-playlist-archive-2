@@ -1,12 +1,12 @@
 {
   "description": "\u00a1Vamos a bailar con Dios!",
-  "num_followers": 165440,
+  "num_followers": 165463,
   "original_name": "Fiesta Cristiana",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAGp/WKIQd3Ed22oaiEIDqvRGKZUN",
+  "snapshot_id": "AAAAAMgGb0HmXMK5gZudm2a4LeseljWc",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:18",
@@ -799,26 +799,22 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
-        "name": "Invencible",
-        "url": "https://open.spotify.com/album/5ydJx6BvJ2Az5N6ZEfXznw"
+        "name": "HOY NO VOY A LLORAR",
+        "url": "https://open.spotify.com/album/1rRsTPuERndG9OENQ4jRyk"
       },
       "artists": [
         {
-          "name": "Ariel Ramirez",
-          "url": "https://open.spotify.com/artist/7MmJna5pkLxaGMaKBdczjv"
+          "name": "Shepherd",
+          "url": "https://open.spotify.com/artist/0YHuTR40zc9yqfoSSArQxU"
         },
         {
-          "name": "Jadi Torres",
-          "url": "https://open.spotify.com/artist/2qK5GWkN7jKSM5GOAzD564"
-        },
-        {
-          "name": "Alex Zurdo",
-          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
+          "name": "Destiny Marko",
+          "url": "https://open.spotify.com/artist/3O82uyLK0yD0gQbqjrOoKa"
         }
       ],
-      "duration_ms": 217253,
-      "name": "Invencible",
-      "url": "https://open.spotify.com/track/6bRVHuWfivG1EkMaUdPvZ7"
+      "duration_ms": 159863,
+      "name": "HOY NO VOY A LLORAR",
+      "url": "https://open.spotify.com/track/2iSu6n9y9Cek0UoUtwGRvQ"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -843,22 +839,26 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
-        "name": "HOY NO VOY A LLORAR",
-        "url": "https://open.spotify.com/album/1rRsTPuERndG9OENQ4jRyk"
+        "name": "Invencible",
+        "url": "https://open.spotify.com/album/5ydJx6BvJ2Az5N6ZEfXznw"
       },
       "artists": [
         {
-          "name": "Shepherd",
-          "url": "https://open.spotify.com/artist/0YHuTR40zc9yqfoSSArQxU"
+          "name": "Ariel Ramirez",
+          "url": "https://open.spotify.com/artist/7MmJna5pkLxaGMaKBdczjv"
         },
         {
-          "name": "Destiny Marko",
-          "url": "https://open.spotify.com/artist/3O82uyLK0yD0gQbqjrOoKa"
+          "name": "Jadi Torres",
+          "url": "https://open.spotify.com/artist/2qK5GWkN7jKSM5GOAzD564"
+        },
+        {
+          "name": "Alex Zurdo",
+          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
         }
       ],
-      "duration_ms": 159863,
-      "name": "HOY NO VOY A LLORAR",
-      "url": "https://open.spotify.com/track/2iSu6n9y9Cek0UoUtwGRvQ"
+      "duration_ms": 217253,
+      "name": "Invencible",
+      "url": "https://open.spotify.com/track/6bRVHuWfivG1EkMaUdPvZ7"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -943,22 +943,6 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
-        "name": "LOLA",
-        "url": "https://open.spotify.com/album/4ZdZLysXfYEac1cQ31sOew"
-      },
-      "artists": [
-        {
-          "name": "ANMILY",
-          "url": "https://open.spotify.com/artist/1lrVxCIGcyqltmJ7hUdNmT"
-        }
-      ],
-      "duration_ms": 107076,
-      "name": "LOLA",
-      "url": "https://open.spotify.com/track/7pEIuEVEV1Hx9qZipz1dxg"
-    },
-    {
-      "added_at": "2026-12-07 12:00:18",
-      "album": {
         "name": "Prepararse para la Buena",
         "url": "https://open.spotify.com/album/7oEHPS2X62dX0izKEwVU65"
       },
@@ -979,6 +963,22 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
+        "name": "LOLA",
+        "url": "https://open.spotify.com/album/4ZdZLysXfYEac1cQ31sOew"
+      },
+      "artists": [
+        {
+          "name": "ANMILY",
+          "url": "https://open.spotify.com/artist/1lrVxCIGcyqltmJ7hUdNmT"
+        }
+      ],
+      "duration_ms": 107076,
+      "name": "LOLA",
+      "url": "https://open.spotify.com/track/7pEIuEVEV1Hx9qZipz1dxg"
+    },
+    {
+      "added_at": "2026-12-07 12:00:18",
+      "album": {
         "name": "Por \u00c9l",
         "url": "https://open.spotify.com/album/3DsRMA1y064FYY6NiiPZx5"
       },
@@ -995,22 +995,6 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
-        "name": "Viene Alegr\u00eda",
-        "url": "https://open.spotify.com/album/7fEMiyVusEo7lbKoh101ow"
-      },
-      "artists": [
-        {
-          "name": "Linaje Escogido",
-          "url": "https://open.spotify.com/artist/2S0DRUKIeTtGef4BPbKcc0"
-        }
-      ],
-      "duration_ms": 165611,
-      "name": "Viene Alegr\u00eda",
-      "url": "https://open.spotify.com/track/3UOh60UqUq4HLlJ5WbNlwS"
-    },
-    {
-      "added_at": "2026-12-07 12:00:18",
-      "album": {
         "name": "TE QUIERO A MI LAU <3",
         "url": "https://open.spotify.com/album/77AGAXhsDQPkj37PypBlne"
       },
@@ -1023,6 +1007,22 @@
       "duration_ms": 204000,
       "name": "TE QUIERO A MI LAU <3",
       "url": "https://open.spotify.com/track/633xpklRiB5wdid6tmzBdQ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:18",
+      "album": {
+        "name": "Viene Alegr\u00eda",
+        "url": "https://open.spotify.com/album/7fEMiyVusEo7lbKoh101ow"
+      },
+      "artists": [
+        {
+          "name": "Linaje Escogido",
+          "url": "https://open.spotify.com/artist/2S0DRUKIeTtGef4BPbKcc0"
+        }
+      ],
+      "duration_ms": 165611,
+      "name": "Viene Alegr\u00eda",
+      "url": "https://open.spotify.com/track/3UOh60UqUq4HLlJ5WbNlwS"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -1127,6 +1127,26 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
+        "name": "Cubana",
+        "url": "https://open.spotify.com/album/5605UFRgEq28zlWSa5Q0K5"
+      },
+      "artists": [
+        {
+          "name": "Jairon High",
+          "url": "https://open.spotify.com/artist/7uvf9bsJVUHUyiSK0aU42M"
+        },
+        {
+          "name": "Natan El Profeta",
+          "url": "https://open.spotify.com/artist/5UGUivMfBVd8JcBfjnniBf"
+        }
+      ],
+      "duration_ms": 186750,
+      "name": "Cubana",
+      "url": "https://open.spotify.com/track/6LcXSW7D6XH5BzBFeCM9OX"
+    },
+    {
+      "added_at": "2026-12-07 12:00:18",
+      "album": {
         "name": "Pero Tengo a Cristo (Remix)",
         "url": "https://open.spotify.com/album/2KueafqItELNjYDLcojc9I"
       },
@@ -1151,26 +1171,6 @@
       "duration_ms": 221350,
       "name": "Pero Tengo a Cristo - Remix",
       "url": "https://open.spotify.com/track/5nGxRkdnZIUmXg5Dkvv39C"
-    },
-    {
-      "added_at": "2026-12-07 12:00:18",
-      "album": {
-        "name": "Cubana",
-        "url": "https://open.spotify.com/album/5605UFRgEq28zlWSa5Q0K5"
-      },
-      "artists": [
-        {
-          "name": "Jairon High",
-          "url": "https://open.spotify.com/artist/7uvf9bsJVUHUyiSK0aU42M"
-        },
-        {
-          "name": "Natan El Profeta",
-          "url": "https://open.spotify.com/artist/5UGUivMfBVd8JcBfjnniBf"
-        }
-      ],
-      "duration_ms": 186750,
-      "name": "Cubana",
-      "url": "https://open.spotify.com/track/6LcXSW7D6XH5BzBFeCM9OX"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -1235,22 +1235,6 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
-        "name": "The Comeback",
-        "url": "https://open.spotify.com/album/6QHrG7LHkxHllhPJWPoler"
-      },
-      "artists": [
-        {
-          "name": "Triple Seven",
-          "url": "https://open.spotify.com/artist/7cOcEjYXnkleFMc5J8ypBN"
-        }
-      ],
-      "duration_ms": 177804,
-      "name": "Pasa La Pagina",
-      "url": "https://open.spotify.com/track/4uEjtzySgNys9SE5zsjnYC"
-    },
-    {
-      "added_at": "2026-12-07 12:00:18",
-      "album": {
         "name": "Cartelera",
         "url": "https://open.spotify.com/album/16YrR9ckx8ouuoq7pzOqlF"
       },
@@ -1275,18 +1259,18 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
-        "name": "Mes\u00edas",
-        "url": "https://open.spotify.com/album/12BvE1GGcyRtn36KlstuYW"
+        "name": "The Comeback",
+        "url": "https://open.spotify.com/album/6QHrG7LHkxHllhPJWPoler"
       },
       "artists": [
         {
-          "name": "Dexter Music",
-          "url": "https://open.spotify.com/artist/5pzzsAs3nFK4EX9lZB0MdG"
+          "name": "Triple Seven",
+          "url": "https://open.spotify.com/artist/7cOcEjYXnkleFMc5J8ypBN"
         }
       ],
-      "duration_ms": 324017,
-      "name": "Mes\u00edas",
-      "url": "https://open.spotify.com/track/2i0aHf1chYGjmpZuERxji9"
+      "duration_ms": 177804,
+      "name": "Pasa La Pagina",
+      "url": "https://open.spotify.com/track/4uEjtzySgNys9SE5zsjnYC"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -1303,6 +1287,22 @@
       "duration_ms": 203271,
       "name": "Amor Verdadero",
       "url": "https://open.spotify.com/track/5GaTSuFjrK02ITDsNYoCNL"
+    },
+    {
+      "added_at": "2026-12-07 12:00:18",
+      "album": {
+        "name": "Mes\u00edas",
+        "url": "https://open.spotify.com/album/12BvE1GGcyRtn36KlstuYW"
+      },
+      "artists": [
+        {
+          "name": "Dexter Music",
+          "url": "https://open.spotify.com/artist/5pzzsAs3nFK4EX9lZB0MdG"
+        }
+      ],
+      "duration_ms": 324017,
+      "name": "Mes\u00edas",
+      "url": "https://open.spotify.com/track/2i0aHf1chYGjmpZuERxji9"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -1335,6 +1335,34 @@
       "duration_ms": 222715,
       "name": "Lamento En Baile",
       "url": "https://open.spotify.com/track/4saQuK5mH4rp0C2TqJiuEi"
+    },
+    {
+      "added_at": "2026-12-07 12:00:18",
+      "album": {
+        "name": "Carro Roto",
+        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
+      },
+      "artists": [
+        {
+          "name": "David Muguercia",
+          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
+        },
+        {
+          "name": "Frank Miami",
+          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
+        },
+        {
+          "name": "Alan Walker",
+          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
+        },
+        {
+          "name": "Jay Kalyl",
+          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
+        }
+      ],
+      "duration_ms": 204261,
+      "name": "Mi Fe",
+      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -1387,34 +1415,6 @@
       "duration_ms": 202500,
       "name": "Oro",
       "url": "https://open.spotify.com/track/0WjfH61yW1TBoFgughJXvX"
-    },
-    {
-      "added_at": "2026-12-07 12:00:18",
-      "album": {
-        "name": "Carro Roto",
-        "url": "https://open.spotify.com/album/4G37lL9PJKWC60lpdDBnuj"
-      },
-      "artists": [
-        {
-          "name": "David Muguercia",
-          "url": "https://open.spotify.com/artist/5nMM1vcEVt8ZMtMozqQ4fu"
-        },
-        {
-          "name": "Frank Miami",
-          "url": "https://open.spotify.com/artist/036v4kwZy1i0z79JX4or5K"
-        },
-        {
-          "name": "Alan Walker",
-          "url": "https://open.spotify.com/artist/7vk5e3vY1uw9plTHJAMwjN"
-        },
-        {
-          "name": "Jay Kalyl",
-          "url": "https://open.spotify.com/artist/0sHeKC0Zcxpz4wOHHE5oJ7"
-        }
-      ],
-      "duration_ms": 204261,
-      "name": "Mi Fe",
-      "url": "https://open.spotify.com/track/0mVJt4uEPJZAjJGiBnUPtN"
     },
     {
       "added_at": "2026-12-07 12:00:18",
@@ -1711,6 +1711,22 @@
     {
       "added_at": "2026-12-07 12:00:18",
       "album": {
+        "name": "Tu Luz",
+        "url": "https://open.spotify.com/album/0L3vH9q7z4R1c7LaVs9bDC"
+      },
+      "artists": [
+        {
+          "name": "Odanis BSK",
+          "url": "https://open.spotify.com/artist/2equ79Fk9Rj9vmQsuJpIJ9"
+        }
+      ],
+      "duration_ms": 169146,
+      "name": "Tu Luz",
+      "url": "https://open.spotify.com/track/4lEtb16YCHqT3NTxuZ1rzk"
+    },
+    {
+      "added_at": "2026-12-07 12:00:18",
+      "album": {
         "name": "Volver\u00e1",
         "url": "https://open.spotify.com/album/7DRNG9t5bs1NS2DQjvPTm7"
       },
@@ -1731,22 +1747,6 @@
       "duration_ms": 168000,
       "name": "Volver\u00e1",
       "url": "https://open.spotify.com/track/2qGxIyNElbwwmdgovGPXFQ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:18",
-      "album": {
-        "name": "Tu Luz",
-        "url": "https://open.spotify.com/album/0L3vH9q7z4R1c7LaVs9bDC"
-      },
-      "artists": [
-        {
-          "name": "Odanis BSK",
-          "url": "https://open.spotify.com/artist/2equ79Fk9Rj9vmQsuJpIJ9"
-        }
-      ],
-      "duration_ms": 169146,
-      "name": "Tu Luz",
-      "url": "https://open.spotify.com/track/4lEtb16YCHqT3NTxuZ1rzk"
     },
     {
       "added_at": "2026-12-07 12:00:18",

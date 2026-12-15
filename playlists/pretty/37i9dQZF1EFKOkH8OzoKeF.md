@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFKOkH8OzoKeF.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/4HufFwx26dfH0EUhqhcEVO">Ali Stone</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 34 likes - 78 songs - 3 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 34 likes - 79 songs - 3 hr 31 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -78,13 +78,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFKOkH8OzoKeF.md) - [plain]
 | 68 | [Alquimia \- \(Vocal Mix\)](https://open.spotify.com/track/0OoDvKgkeNUIceGcWu9gtd) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [En Mis Manos](https://open.spotify.com/album/6Rp5gFJUjiic83ISWLGVse) | 3:12 |
 | 69 | [Be My Guest](https://open.spotify.com/track/5w9IdD0vi2dIOH5cWMTc8a) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:36 |
 | 70 | [Let's Play Hide & Seek](https://open.spotify.com/track/0SPFWw7NpZ5XZ4NWZ0QXjv) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:41 |
-| 71 | [Follow Me Down](https://open.spotify.com/track/1xjeL3gRuDyT5rktCID1ZK) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 1:10 |
-| 72 | [Let Me In](https://open.spotify.com/track/2h7X1ReKiM9bBP7gWxsbyr) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:06 |
-| 73 | [Trust in Me](https://open.spotify.com/track/45cwSKEu2XfDFdHWDs9Xd7) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 1:52 |
-| 74 | [Dirty Talk \[Ringtone\]](https://open.spotify.com/track/77lK9fTuSZc1VQMiuqHDDc) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 0:33 |
-| 75 | [Truth Be Told](https://open.spotify.com/track/7mpW9yeKKvqpPiiY8ULkHC) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 3:22 |
-| 76 | [The Tentorio Twins](https://open.spotify.com/track/5o3uPEXlloDfPxFxU1sl3P) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:18 |
-| 77 | [Sálvese Quien Pueda](https://open.spotify.com/track/63cyzAm47XoWmI80RapQ9B) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv), [Art House](https://open.spotify.com/artist/65SyY0PScxCW4QwaFjcz47) | [Sálvese Quien Pueda](https://open.spotify.com/album/0wGSBnHW3QjMmuJotJNXxV) | 2:42 |
-| 78 | [Metamorfosis](https://open.spotify.com/track/2cdcT3GVdDJoRNf4xZ1Kd5) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Sexto Sentido](https://open.spotify.com/album/2i1KFGoNAsZCNmCvZBEGzw) | 0:15 |
+| 71 | [The Pull](https://open.spotify.com/track/1qaGDm7JuWdeD4BmnULfZb) | [Push\-Up Bra LA](https://open.spotify.com/artist/2YKMGgTyZVHwY4tVHDiGZv), [Amplify Arts Project](https://open.spotify.com/artist/648R93cIDoVN531ZPNWr4i), [Hayden Sandefur](https://open.spotify.com/artist/5vOa2m0FRYGYxzU4qPYOt6), [Audrey Cymone](https://open.spotify.com/artist/67Xyo7T21hIUHP1O5G2Eaf), [Rina Berardinelli](https://open.spotify.com/artist/7tx0odfmsLarnUSC8TjSf4) | [Doll Parts](https://open.spotify.com/album/31GEBlnOXEMTRgbotvZC4h) | 3:04 |
+| 72 | [Follow Me Down](https://open.spotify.com/track/1xjeL3gRuDyT5rktCID1ZK) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 1:10 |
+| 73 | [Let Me In](https://open.spotify.com/track/2h7X1ReKiM9bBP7gWxsbyr) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:06 |
+| 74 | [Trust in Me](https://open.spotify.com/track/45cwSKEu2XfDFdHWDs9Xd7) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 1:52 |
+| 75 | [Dirty Talk \[Ringtone\]](https://open.spotify.com/track/77lK9fTuSZc1VQMiuqHDDc) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 0:33 |
+| 76 | [Truth Be Told](https://open.spotify.com/track/7mpW9yeKKvqpPiiY8ULkHC) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 3:22 |
+| 77 | [The Tentorio Twins](https://open.spotify.com/track/5o3uPEXlloDfPxFxU1sl3P) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:18 |
+| 78 | [Sálvese Quien Pueda](https://open.spotify.com/track/63cyzAm47XoWmI80RapQ9B) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv), [Art House](https://open.spotify.com/artist/65SyY0PScxCW4QwaFjcz47) | [Sálvese Quien Pueda](https://open.spotify.com/album/0wGSBnHW3QjMmuJotJNXxV) | 2:42 |
+| 79 | [Metamorfosis](https://open.spotify.com/track/2cdcT3GVdDJoRNf4xZ1Kd5) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Sexto Sentido](https://open.spotify.com/album/2i1KFGoNAsZCNmCvZBEGzw) | 0:15 |
 
-Snapshot ID: `AckQygAAAAAxJ8HMCFZ+gfum+XeGR8dm`
+Snapshot ID: `AckX0gAAAACBGiCAA5avn+vZkDabTVM0`

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 
 > The best new electronic music\. Cover: KAUFMANN
 
-[Spotify](https://open.spotify.com/user/spotify) - 762,537 likes - 90 songs - 6 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 762,633 likes - 90 songs - 6 hr 27 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8AliSIsGeKd.md) - [plain]
 | 34 | [Tornado](https://open.spotify.com/track/4ygkPdlfpTNlKWwKrZCwC8) | [Fideles](https://open.spotify.com/artist/39RaU9BN81x3KBo299bwXs) | [Tornado](https://open.spotify.com/album/7tNPc8eqxzyxQgJgk7dP31) | 4:25 |
 | 35 | [Do The Dance](https://open.spotify.com/track/5JZh3s3fYKXBZWxu4vPAyG) | [Zerb](https://open.spotify.com/artist/6mDl7lQiLxT0iQ8LYhAlWy), [carteblanche](https://open.spotify.com/artist/6laKnr07BfCDke48edvIPG) | [Do The Dance](https://open.spotify.com/album/2t95GLCoP9z65L7NIbkOJg) | 4:22 |
 | 36 | [Out of Time](https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd) | [Roosevelt](https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7) | [Out of Time](https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp) | 4:13 |
-| 37 | [Waschmaschine](https://open.spotify.com/track/1ab8u52GXCFhwUOZFXLS6R) | [Magdalena](https://open.spotify.com/artist/4wlgF2WCCPNhQ0FpNwO3vc), [Kida](https://open.spotify.com/artist/0rtILhtW5MNyUqkZzKDd3J) | [Waschmaschine](https://open.spotify.com/album/7glBNFk2jX8sDCiLi5eTCI) | 2:58 |
+| 37 | [Waschmaschine](https://open.spotify.com/track/1ab8u52GXCFhwUOZFXLS6R) | [Magdalena](https://open.spotify.com/artist/4wlgF2WCCPNhQ0FpNwO3vc), [Kida](https://open.spotify.com/artist/35HtJJi3i90ezbbbXvuRAA) | [Waschmaschine](https://open.spotify.com/album/7glBNFk2jX8sDCiLi5eTCI) | 2:58 |
 | 38 | [Who Do You Love \- Edit](https://open.spotify.com/track/5VyP5Qg89pRH5zCAeGxrrY) | [Hot Since 82](https://open.spotify.com/artist/1tRBmMtER4fGrzrt8O9VpS) | [Who Do You Love \(Edit\)](https://open.spotify.com/album/6IW6ufm5xIwQq4KViw95B7) | 3:38 |
 | 39 | [Undulation](https://open.spotify.com/track/6zcWOy40WTwyG8wwZimVak) | [Glaskin](https://open.spotify.com/artist/6LgoiCHFiaKe3j70f1KUDp), [Primal Instinct Records](https://open.spotify.com/artist/600GUHnKiUmaJbB6TT73se) | [Undulation](https://open.spotify.com/album/3Q8dlapUfHkhYhTOjHFrxi) | 4:27 |
 | 40 | [Feel the Tension](https://open.spotify.com/track/38tuH5zb9Ts2CeWHx8WyXt) | [Fred Pellichero](https://open.spotify.com/artist/4DcL9kyPZ3ZGPfB7fNPbrg), [Kiko](https://open.spotify.com/artist/4vQwRCAEjGlq5szn3MyG2N) | [Feel the Tension](https://open.spotify.com/album/6mXUnH2d7VS1FY5L6fjiKk) | 5:07 |

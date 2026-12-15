@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 
 > Women at full volume! Cover: badmómzjay
 
-[Spotify](https://open.spotify.com/user/spotify) - 51,813 likes - 50 songs - 2 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 51,811 likes - 50 songs - 2 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -23,8 +23,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVA5o3WHL2eG.md) - [plain]
 | 13 | [heulsusenfreestyle \(mit cousine engels\)](https://open.spotify.com/track/1MJIYNoTqw51UpQmIBczuq) | [Dani Lia](https://open.spotify.com/artist/69vud63wR3OkrAPirhsOMC), [yola](https://open.spotify.com/artist/6rLUiFCfqWOUPgrfHccwkF), [Paula Engels](https://open.spotify.com/artist/1tO0z6nFsDt5mHYNrSPC0b) | [harte mackerinnen ep](https://open.spotify.com/album/4VodSIlJvAw3EcrKg8PgVC) | 2:32 |
 | 14 | [IM NACHGANG](https://open.spotify.com/track/2U565GQic8yI7a964Y2SD0) | [CARLI](https://open.spotify.com/artist/669JFUZgZaJ9uuBT7cGpU6) | [IM NACHGANG](https://open.spotify.com/album/6KzrOM7IJgP5h6LkuGEtAw) | 2:33 |
 | 15 | [Queen Of Pop](https://open.spotify.com/track/3Sz7D5Sarl2rU4aMDVELq3) | [ZAH1DE](https://open.spotify.com/artist/3efIR8hdrilpdBfWxVrxRd) | [Queen Of Pop](https://open.spotify.com/album/3jvbpYSaMWZHtWw0JcqOm6) | 2:16 |
-| 16 | [that's my beach!](https://open.spotify.com/track/5Wshn1HCkONGNXAJ9zg0x5) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [NATURE IS HEALING](https://open.spotify.com/album/4U8bgzT32teA0bp2Fo0CXA) | 3:18 |
-| 17 | [jAGUAR](https://open.spotify.com/track/7r1xF1bYg6BMs8u5V4sAeT) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [jAGUAR](https://open.spotify.com/album/0l9CUduPknG2IUpQuSozq7) | 3:43 |
+| 16 | [jAGUAR](https://open.spotify.com/track/7r1xF1bYg6BMs8u5V4sAeT) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [jAGUAR](https://open.spotify.com/album/0l9CUduPknG2IUpQuSozq7) | 3:43 |
+| 17 | [that's my beach!](https://open.spotify.com/track/5Wshn1HCkONGNXAJ9zg0x5) | [horsegiirL](https://open.spotify.com/artist/0auP293abZeTWwMUi3fZw2) | [NATURE IS HEALING](https://open.spotify.com/album/4U8bgzT32teA0bp2Fo0CXA) | 3:18 |
 | 18 | [Liar Liar](https://open.spotify.com/track/0WzxYGZi9lr3UQLMjbVUdI) | [LIA LIA](https://open.spotify.com/artist/2ZrAyY9nzikL0YAMgN4OUR), [BENEE](https://open.spotify.com/artist/0Cp8WN4V8Tu4QJQwCN5Md4) | [Armor](https://open.spotify.com/album/6PV9UuqMA3mB9acdDj06DX) | 2:45 |
 | 19 | [Bottle Service VIG](https://open.spotify.com/track/6kPXvN6u28Ku8xcHtpL0yV) | [DJ Gigola](https://open.spotify.com/artist/7feJmqQ32fTIPKBmPXwHXf) | [Bottle Service VIG](https://open.spotify.com/album/70IKjzaI9Kdvd0LOPtLy2S) | 3:21 |
 | 20 | [Fous!](https://open.spotify.com/track/7B6lytF5O7vCURyfczbAfo) | [SOFFIE](https://open.spotify.com/artist/4zdZ6gGi9gBJZmCNun0Jhj) | [Kein Streit den man nicht lösen kann](https://open.spotify.com/album/61jMt8HC8MpJ2at4ebO1K8) | 2:06 |

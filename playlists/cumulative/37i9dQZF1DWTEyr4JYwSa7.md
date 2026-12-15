@@ -4,7 +4,7 @@
 
 > La playlist qui sent le sapin pis la joie!
 
-410 songs - 22 hr 16 min
+411 songs - 22 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@
 | [Cette nuit sans toi](https://open.spotify.com/track/2hIlcAVGvnLkOCmvllYVxS) | [Statzz](https://open.spotify.com/artist/3HhrftnwBRRopMc07FopkK), [Erika Rollin](https://open.spotify.com/artist/4M6I1B9lXtqtA5cyyxH6yU) | [Cette nuit sans toi](https://open.spotify.com/album/0iNG37aIvLBGHb0YYhPpnu) | 3:04 | 2026-12-04 |  |
 | [Chanson de Noël](https://open.spotify.com/track/5borCmWBLvd8FjYjJlbIIq) | [Rémi Chassé](https://open.spotify.com/artist/4ZHPSX8wbALZv186ysJ37P) | [L'étrange Noël d'Amandine et de Gédéon](https://open.spotify.com/album/4Dlto9hf8TyXoiX3ASO2Rv) | 2:13 | 2025-12-12 | 2026-12-04 |
 | [Chanson du rigodon](https://open.spotify.com/track/3rmSypow6s4obdwBJMwOkR) | [Guylaine Tremblay](https://open.spotify.com/artist/0xoUoGFFPr2ll9d6kXA0sq) | [L'étrange Noël d'Amandine et de Gédéon](https://open.spotify.com/album/4Dlto9hf8TyXoiX3ASO2Rv) | 2:14 | 2025-11-07 | 2026-11-13 |
-| [Chanson pour une nuit d'hiver](https://open.spotify.com/track/4v5igJYEez7gAKiyHuVFBo) | [Emilie\-Claire Barlow](https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg) | [Lumières d'hiver](https://open.spotify.com/album/4GVVHF9DXhDaXh8b74Uyjo) | 4:23 | 2021-12-17 |  |
+| [Chanson pour une nuit d'hiver](https://open.spotify.com/track/4v5igJYEez7gAKiyHuVFBo) | [Emilie\-Claire Barlow](https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg) | [Lumières d'hiver](https://open.spotify.com/album/4GVVHF9DXhDaXh8b74Uyjo) | 4:23 | 2021-12-17 | 2026-12-15 |
 | [Cheers](https://open.spotify.com/track/6ZCAkrXjyPfsRsIZdiFqTX) | [Laurence St\-Martin](https://open.spotify.com/artist/1DAZpwKWPQ4VnPSD2RcpgG) | [Cheers](https://open.spotify.com/album/0Wg2bATi2bsehYd23NBqpP) | 2:26 | 2021-12-17 | 2022-07-29 |
 | [Cheers](https://open.spotify.com/track/6aSOOOlwOm9HdvobCda3Er) | [Laurence St\-Martin](https://open.spotify.com/artist/1DAZpwKWPQ4VnPSD2RcpgG) | [Cheers](https://open.spotify.com/album/4UuwrpTwXbglkg5CggqnFT) | 2:26 | 2021-12-17 | 2023-10-09 |
 | [Christmas \(Baby Please Come Home\)](https://open.spotify.com/track/0277i1AiYItpCxOyxOT7gg) | [Andee](https://open.spotify.com/artist/0NkizteG3ppTHvm5Zh0xcN) | [Tous Ensemble Pour Noël](https://open.spotify.com/album/0MkCu0fwfcUNGYb2vdzHR9) | 2:45 | 2021-12-17 | 2022-07-23 |
@@ -191,6 +191,7 @@
 | [Le Père Noël c't'un québécois](https://open.spotify.com/track/50UiWq1BJChAKQ0nhXl88O) | [Sara Dufour](https://open.spotify.com/artist/3MSqVr13Lkb9iCiigUOm4S) | [Le Père Noël c't'un québécois](https://open.spotify.com/album/6EzADwk0qEoRKPxoMWGIvk) | 2:32 | 2021-12-17 | 2024-04-19 |
 | [Le sentier de neige](https://open.spotify.com/track/2CJJUz69TEqLrAyK2h02wp) | [Annie Villeneuve](https://open.spotify.com/artist/4UIM7xyslKU8ufDGXcRDpa) | [Noël chez moi](https://open.spotify.com/album/2Clfi6J5G7Aa1kxKv09ahV) | 2:42 | 2021-12-17 | 2024-04-19 |
 | [Le sentier de neige](https://open.spotify.com/track/2Nlz01n71uROXKWJy85gHF) | [Annie Villeneuve](https://open.spotify.com/artist/4UIM7xyslKU8ufDGXcRDpa) | [Noël chez moi](https://open.spotify.com/album/33XuBkHCKQXVgBhvUR960L) | 2:42 | 2021-12-17 | 2022-07-27 |
+| [Le sentier de neige](https://open.spotify.com/track/52BbNyeqxJCOfcvaItbPkq) | [Delphine Véronneau](https://open.spotify.com/artist/2uSyMf7N5CXactSyux2TlH) | [Le sentier de neige](https://open.spotify.com/album/4QGxruZqttbCF5SLzE4mNt) | 1:56 | 2026-12-11 |  |
 | [Le sentier de neige](https://open.spotify.com/track/3nfMEWUbuSL5hpWidpkqaP) | [Klô Pelgag](https://open.spotify.com/artist/7vYe47XsRmlUuaA9ZSC9fi) | [Le sentier de neige](https://open.spotify.com/album/6XbUryKvYK2FhYxGmUbCvT) | 3:58 | 2023-11-10 | 2024-06-01 |
 | [Le sentier de neige](https://open.spotify.com/track/5y1U1ZcRR2P9xPSIeYLTaI) | [Les Classels](https://open.spotify.com/artist/4AoIv0whQbnXND8lj08eVs) | [Les 16 plus grands succès](https://open.spotify.com/album/6BkrWmXC9uhHG3qxXrQ9Nc) | 2:17 | 2021-12-17 |  |
 | [Le sentier de neige](https://open.spotify.com/track/0wj09A1u592qYVeOYJYaji) | [Safia Nolin](https://open.spotify.com/artist/6A2d6U7npV8B6suj2A5bVJ) | [Reprises Vol.1](https://open.spotify.com/album/3lSPJWmIKB3lFKxOxTvYA0) | 3:06 | 2021-12-17 | 2025-12-13 |

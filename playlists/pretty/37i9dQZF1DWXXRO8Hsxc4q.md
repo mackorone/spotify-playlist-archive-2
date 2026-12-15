@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXXRO8Hsxc4q.md) - [plain]
 
 > Create new habits in the new year with gentle Ambient meditations.
 
-[Spotify](https://open.spotify.com/user/spotify) - 104,336 likes - 150 songs - 6 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 104,466 likes - 150 songs - 6 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Eternal Light](https://open.spotify.com/track/4jdDINU5fK1rrTJdJrnYXD) | [Sonical Serenity](https://open.spotify.com/artist/5efTlkpka6MMoEpB3QXXYM) | [Eternal Light](https://open.spotify.com/album/4UkNQIz6Jkx1DWgnPn4PKW) | 2:28 |
-| 2 | [Corteza](https://open.spotify.com/track/6vp33wEX0zDZbBAENobz5m) | [Sonic Waterfall](https://open.spotify.com/artist/3dYazD43M85TR46lQcHzyO) | [Corteza](https://open.spotify.com/album/3LlTM3Ygm5XB3pNyssqT95) | 3:17 |
+| 1 | [Corteza](https://open.spotify.com/track/6vp33wEX0zDZbBAENobz5m) | [Sonic Waterfall](https://open.spotify.com/artist/3dYazD43M85TR46lQcHzyO) | [Corteza](https://open.spotify.com/album/3LlTM3Ygm5XB3pNyssqT95) | 3:17 |
+| 2 | [Eternal Light](https://open.spotify.com/track/4jdDINU5fK1rrTJdJrnYXD) | [Sonical Serenity](https://open.spotify.com/artist/5efTlkpka6MMoEpB3QXXYM) | [Eternal Light](https://open.spotify.com/album/4UkNQIz6Jkx1DWgnPn4PKW) | 2:28 |
 | 3 | [Rossø](https://open.spotify.com/track/2dSnb7M0ghAJjFlOw5gWcs) | [Ganlas](https://open.spotify.com/artist/0AmPU5zuAi7slA529gGago) | [Rossø](https://open.spotify.com/album/5H1CMz5fzkOOZO26arC2Xz) | 2:32 |
 | 4 | [Petrichor](https://open.spotify.com/track/2AbDczXdLHAnW1xK4YhrCc) | [Amos Stovall](https://open.spotify.com/artist/2rCj2TSCYy40ehzMZ0F5lS) | [Petrichor](https://open.spotify.com/album/6plhBrRDrAnoTdydocl8DL) | 2:31 |
 | 5 | [Nautica](https://open.spotify.com/track/0chPcJHRNvBJfq8SOwoVHV) | [Zooids](https://open.spotify.com/artist/67VSC1OWyqo4z4X9dOTYkZ) | [Nautica](https://open.spotify.com/album/6AuvwZNSnUwD2OCn5Ga3iY) | 2:35 |
@@ -159,4 +159,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXXRO8Hsxc4q.md) - [plain]
 | 149 | [Distant Whispers](https://open.spotify.com/track/5FrbzSsNadUhax6XbSKNHW) | [Mathilda Skonare Karlsson](https://open.spotify.com/artist/3vX7jDlJLIsbGSLSVRHunP) | [Distant Whispers](https://open.spotify.com/album/19SYVKAzQUsFWiRYyxju5R) | 2:54 |
 | 150 | [Elfic Mantra](https://open.spotify.com/track/089t8knhOvdhOaMphM09Ch) | [Solstice Soundwave](https://open.spotify.com/artist/3Cd3adDx2xIATvRvypEoGG) | [Elfic Mantra](https://open.spotify.com/album/5YzrnkkE3mbDTmtYcXKusG) | 3:18 |
 
-Snapshot ID: `AAAAALYgYrbMNVhiU2lNKRcMNS7oLLC5`
+Snapshot ID: `AAAAAIG9u8nOrM3+Ltzve1A2T5RBC0S4`

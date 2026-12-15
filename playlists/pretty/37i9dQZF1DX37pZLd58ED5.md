@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX37pZLd58ED5.md) - [plain]
 
 > Solo beat e rime avvolgenti\. Cover: Sfera Ebbasta
 
-[Spotify](https://open.spotify.com/user/spotify) - 356,094 likes - 111 songs - 5 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 356,076 likes - 111 songs - 5 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

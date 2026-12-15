@@ -4,7 +4,7 @@
 
 > The best NCS songs that are copyright free and safe music for gaming, live streaming, studying\. Official playlist from NoCopyrightSounds\. Cover: Don Diablo
 
-2,497 songs - 5 day 12 hr 18 min
+2,498 songs - 5 day 12 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1951,6 +1951,7 @@
 | [Sinner](https://open.spotify.com/track/13gCTHmxvhz4WtrgycR52w) | [Diamond Eyes](https://open.spotify.com/artist/7u7MDzwo7VtVe7FhS3cq8Y) | [Sinner](https://open.spotify.com/album/2M26MRdMWUpUlghN3R4eeJ) | 3:53 | 2026-11-22 |  |
 | [Sinner](https://open.spotify.com/track/5PjasrTqBLqdxWIBbJDLXA) | [Diamond Eyes](https://open.spotify.com/artist/7u7MDzwo7VtVe7FhS3cq8Y) | [Sinner](https://open.spotify.com/album/1SYG3gJWwSjz9paOvyU1NW) | 3:53 | 2024-02-16 | 2024-09-29 |
 | [Sirens](https://open.spotify.com/track/6FVWvpApDE9hSbWDcPhfb3) | [More Plastic](https://open.spotify.com/artist/2pTv3pLM9Cw3tblbBHOAzN), [Amber Jay](https://open.spotify.com/artist/7DLxDPwjWekXl5meKBu2Ob) | [Sirens](https://open.spotify.com/album/4y1FYMRG7RWebnQuACdKDw) | 4:34 | 2025-06-19 |  |
+| [Six Stars](https://open.spotify.com/track/3SwLmit6QkH6buep1gHriS) | [Amilo](https://open.spotify.com/artist/1cMBpidEskz6waBghKPWUZ) | [Six Stars](https://open.spotify.com/album/0gUZ7EnIUOX5LmAxSF1fsD) | 4:55 | 2026-12-15 |  |
 | [SKY BRI](https://open.spotify.com/track/5LO0KIGR7vHL1ttImtFzQw) | [ALVYN](https://open.spotify.com/artist/3lS0YzBEO1IglsFgrAMSrE), [Jstn Dmnd](https://open.spotify.com/artist/3apiGaGR4luHv38fTEw0I2) | [SKY BRI](https://open.spotify.com/album/6jzs7ZCdoP1E0dRiu1XSyj) | 1:50 | 2026-11-22 |  |
 | [SKY BRI](https://open.spotify.com/track/7ryzeQvWJM6F6rSTcJlT3f) | [ALVYN](https://open.spotify.com/artist/3lS0YzBEO1IglsFgrAMSrE), [Jstn Dmnd](https://open.spotify.com/artist/3apiGaGR4luHv38fTEw0I2) | [SKY BRI](https://open.spotify.com/album/6dQHhOOldwSP8sZfzhDHTI) | 1:50 | 2023-08-08 | 2023-12-14 |
 | [Sky High](https://open.spotify.com/track/0Id4mflvticjdKDRkyEkWZ) | [Elektronomia](https://open.spotify.com/artist/7qgorhDacy1FRz5HkAhDtu) | [Sky High](https://open.spotify.com/album/3hN5tJtwkDAzIIaXPltzlP) | 3:56 | 2026-11-22 |  |

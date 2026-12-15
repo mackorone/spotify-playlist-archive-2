@@ -1,12 +1,12 @@
 {
   "description": "Best of Malayalam Hip-Hop! \nCover :  Fejo",
-  "num_followers": 215448,
+  "num_followers": 215456,
   "original_name": "RAP 91 Malayalam",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHyucMRhwQzAqcTB6wGz6SFJXuLI",
+  "snapshot_id": "AAAAAKRmsTZ9XO8cLSCTzQTBv/+NMXCD",
   "tracks": [
     {
       "added_at": "2026-10-30 23:27:41",
@@ -299,6 +299,26 @@
       "duration_ms": 121843,
       "name": "Pada Orukkam (From \"Eden\")",
       "url": "https://open.spotify.com/track/7vHxQ3p7bhKZcvYETjPJoA"
+    },
+    {
+      "added_at": "2026-12-15 07:22:30",
+      "album": {
+        "name": "Bar Kavadi",
+        "url": "https://open.spotify.com/album/6UsUI6Pei13yX1LY6MisIR"
+      },
+      "artists": [
+        {
+          "name": "Rakz Radiant",
+          "url": "https://open.spotify.com/artist/2NXRGks1DHfqliMFosGcYJ"
+        },
+        {
+          "name": "SXNATH",
+          "url": "https://open.spotify.com/artist/6VTNgYVavXETAaUlVkZ95U"
+        }
+      ],
+      "duration_ms": 170516,
+      "name": "Bar Kavadi",
+      "url": "https://open.spotify.com/track/3TbtrApYkYVP8uk5z9cNIE"
     },
     {
       "added_at": "2026-12-07 09:42:02",
@@ -651,30 +671,6 @@
       "duration_ms": 120710,
       "name": "Kochi City Vice",
       "url": "https://open.spotify.com/track/6X9CKe9IsWyYA3nxNuzF5v"
-    },
-    {
-      "added_at": "2026-10-21 05:22:03",
-      "album": {
-        "name": "ZILL",
-        "url": "https://open.spotify.com/album/25D2wFqxvv4SupOGBIxXCM"
-      },
-      "artists": [
-        {
-          "name": "M.H.R",
-          "url": "https://open.spotify.com/artist/5A5bbXuMkVh28lxVO4y25g"
-        },
-        {
-          "name": "Shafi Kollam",
-          "url": "https://open.spotify.com/artist/0udTsqVsPijUXCJgdVKYWp"
-        },
-        {
-          "name": "JOKER390P",
-          "url": "https://open.spotify.com/artist/1IVjFQKbSitl1XikHLdxlW"
-        }
-      ],
-      "duration_ms": 247272,
-      "name": "ZILL",
-      "url": "https://open.spotify.com/track/12wlJpuAbgMv0OaYmY3r5x"
     },
     {
       "added_at": "2026-10-21 05:22:03",

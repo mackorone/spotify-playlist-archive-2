@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6JdAKMqGwZ5.md) - [plain]
 
 > Las mejores novedades emergentes del mundo indie, cada viernes\. Foto: Maria Arnal.
 
-[Spotify](https://open.spotify.com/user/spotify) - 199,744 likes - 119 songs - 6 hr 29 min
+[Spotify](https://open.spotify.com/user/spotify) - 199,740 likes - 119 songs - 6 hr 29 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [AMAMA](https://open.spotify.com/track/4PKo02VJUJoZfb3Jdf1M8a) | [Maria Arnal](https://open.spotify.com/artist/05l58aTZztZhHZPKDpboWm) | [AMA DELUXE](https://open.spotify.com/album/57aOBoBYlVSdlwjcVsZWS4) | 1:13 |
+| 1 | [AMAMA](https://open.spotify.com/track/4PKo02VJUJoZfb3Jdf1M8a) | [Maria Arnal](https://open.spotify.com/artist/05l58aTZztZhHZPKDpboWm) | [AMA \(deluxe\)](https://open.spotify.com/album/57aOBoBYlVSdlwjcVsZWS4) | 1:13 |
 | 2 | [Noche Fría](https://open.spotify.com/track/3T1IEncVTw6D91tGCkoCJj) | [LUSILLON](https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up) | [Noche Fría](https://open.spotify.com/album/58KtAK0QW6ogrurdVopIiS) | 3:44 |
 | 3 | [Me Subo a tu Carro](https://open.spotify.com/track/6c2Cd0hzSKh2PivaLfs8It) | [Paco Pecado](https://open.spotify.com/artist/2vXDokvgkQ25O1FOPxQhSp) | [Me Subo a tu Carro](https://open.spotify.com/album/2vOpwMtwlAfWMiv4v69qFJ) | 3:17 |
 | 4 | [Tras el arcoíris](https://open.spotify.com/track/4nXa2CvC8JgXaIx66cSyKM) | [Rebe](https://open.spotify.com/artist/09JzopXDnVeP5YvaNh7VhF) | [Tras el arcoíris](https://open.spotify.com/album/1tbDXZQeaIyMsuahiphlne) | 3:09 |

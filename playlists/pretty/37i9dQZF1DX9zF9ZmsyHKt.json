@@ -1,6 +1,6 @@
 {
   "description": "O melhor do Tecnobrega, Melody e Brega do norte! Foto: Viviane Batid\u00e3o",
-  "num_followers": 363010,
+  "num_followers": 363007,
   "original_name": "Melodys Marcantes",
   "owner": {
     "name": "Spotify",
@@ -523,18 +523,26 @@
     {
       "added_at": "2026-12-11 03:00:59",
       "album": {
-        "name": "Marcantes",
-        "url": "https://open.spotify.com/album/1VUSKzW4PssDDqhGh0oKiX"
+        "name": "Pega Geral",
+        "url": "https://open.spotify.com/album/2ot9nbmYKK5bdTx0vGtdwX"
       },
       "artists": [
         {
           "name": "Viviane Batid\u00e3o",
           "url": "https://open.spotify.com/artist/1p2aDZsmPNSKQynqjXN7Hj"
+        },
+        {
+          "name": "HITMAKER",
+          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
+        },
+        {
+          "name": "MC Nito",
+          "url": "https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw"
         }
       ],
-      "duration_ms": 296520,
-      "name": "Eu Te Venero",
-      "url": "https://open.spotify.com/track/2xPYB3pXXhW4dLY58esXJh"
+      "duration_ms": 137333,
+      "name": "Pega Geral",
+      "url": "https://open.spotify.com/track/5iwRVaMmbMqDCl6AEvyc7I"
     },
     {
       "added_at": "2026-12-11 03:00:59",
@@ -607,26 +615,18 @@
     {
       "added_at": "2026-12-11 03:00:59",
       "album": {
-        "name": "Pega Geral",
-        "url": "https://open.spotify.com/album/2ot9nbmYKK5bdTx0vGtdwX"
+        "name": "Marcantes",
+        "url": "https://open.spotify.com/album/1VUSKzW4PssDDqhGh0oKiX"
       },
       "artists": [
         {
           "name": "Viviane Batid\u00e3o",
           "url": "https://open.spotify.com/artist/1p2aDZsmPNSKQynqjXN7Hj"
-        },
-        {
-          "name": "HITMAKER",
-          "url": "https://open.spotify.com/artist/0Otd1ReHJtVAzwAuRj09Zg"
-        },
-        {
-          "name": "MC Nito",
-          "url": "https://open.spotify.com/artist/0EOOwVUWdPElrXOJyKOiBw"
         }
       ],
-      "duration_ms": 137333,
-      "name": "Pega Geral",
-      "url": "https://open.spotify.com/track/5iwRVaMmbMqDCl6AEvyc7I"
+      "duration_ms": 296520,
+      "name": "Eu Te Venero",
+      "url": "https://open.spotify.com/track/2xPYB3pXXhW4dLY58esXJh"
     },
     {
       "added_at": "2026-12-11 03:00:59",
@@ -715,6 +715,22 @@
     {
       "added_at": "2026-12-11 03:00:59",
       "album": {
+        "name": "Esse Jogo Acabou",
+        "url": "https://open.spotify.com/album/6Jk9HrMwJEKjR1XHsrHDQH"
+      },
+      "artists": [
+        {
+          "name": "Rebeca Lindsay",
+          "url": "https://open.spotify.com/artist/3yMbb5fw0spHqSkVZpsuGq"
+        }
+      ],
+      "duration_ms": 189885,
+      "name": "Esse Jogo Acabou",
+      "url": "https://open.spotify.com/track/7r7JTB4CTLtILAQ4cR4mH1"
+    },
+    {
+      "added_at": "2026-12-11 03:00:59",
+      "album": {
         "name": "BOROGOD\u00d3 2",
         "url": "https://open.spotify.com/album/19zfL8aj6RlLqajsgOwQKo"
       },
@@ -731,22 +747,6 @@
       "duration_ms": 158666,
       "name": "B\u00fafalo do Maraj\u00f3",
       "url": "https://open.spotify.com/track/76tnBMbH2D5HbvZ3g5ZRSI"
-    },
-    {
-      "added_at": "2026-12-11 03:00:59",
-      "album": {
-        "name": "Esse Jogo Acabou",
-        "url": "https://open.spotify.com/album/6Jk9HrMwJEKjR1XHsrHDQH"
-      },
-      "artists": [
-        {
-          "name": "Rebeca Lindsay",
-          "url": "https://open.spotify.com/artist/3yMbb5fw0spHqSkVZpsuGq"
-        }
-      ],
-      "duration_ms": 189885,
-      "name": "Esse Jogo Acabou",
-      "url": "https://open.spotify.com/track/7r7JTB4CTLtILAQ4cR4mH1"
     },
     {
       "added_at": "2026-12-11 03:00:59",

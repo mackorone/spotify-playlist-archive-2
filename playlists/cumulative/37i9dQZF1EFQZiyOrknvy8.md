@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/0TXhxoo7C4jisEGDp8fiUS">Kalli</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-201 songs - 10 hr 7 min
+202 songs - 10 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -98,6 +98,7 @@
 | [Highride](https://open.spotify.com/track/5tndemWuouLfRPAtjfOPJj) | [Nicole Cross](https://open.spotify.com/artist/3YrM00mKs7wqOtBPmeSoEo) | [Shapeshifter](https://open.spotify.com/album/18uJ2Vxf0jUeE1ZmcaVZnT) | 2:59 | 2024-01-29 |  |
 | [Himmel](https://open.spotify.com/track/12dmyWSk9T4TEBjjFTKCJH) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [Erde & Knochen](https://open.spotify.com/album/47tOfXJ9EW6pO26FKzFBn7) | 3:33 | 2024-01-29 |  |
 | [Hunger](https://open.spotify.com/track/4SO3szcwUCQHnM5AXB6XYw) | [Kontra K](https://open.spotify.com/artist/4lDiJcOJ2GLCK6p9q5BgfK) | [Erde & Knochen](https://open.spotify.com/album/47tOfXJ9EW6pO26FKzFBn7) | 3:25 | 2024-01-29 |  |
+| [Hurt So Good](https://open.spotify.com/track/2by5OYZn4RRUm50IdRTUNV) | [Xdinary Heroes](https://open.spotify.com/artist/1khChLj7REGqjM043PlYyn) | [DEAD AND](https://open.spotify.com/album/4ZkG5DPuj47UvzoZ2bAVOU) | 3:21 | 2026-12-14 |  |
 | [I Heart U](https://open.spotify.com/track/4EDUeuv5MEUkE9LXoIabFg) | [Bad Paris](https://open.spotify.com/artist/2NFeNBVDb7eHaA1bgKS0Lt) | [I Heart U \(feat\. Mimoza\)](https://open.spotify.com/album/0pP2TH966jSunaWJaiLQGi) | 3:05 | 2024-01-29 |  |
 | [Ich flieg zu dir](https://open.spotify.com/track/5qrwJRBdBzkLTjv9TojkO5) | [Jürgen Drews](https://open.spotify.com/artist/4rvJA6PKInIg35XkH4HESw) | [Es war alles am besten](https://open.spotify.com/album/3g7khKxTVVmQO0qDuJbu22) | 3:53 | 2024-01-29 |  |
 | [Ich glaub dir \(nicht\)](https://open.spotify.com/track/3ONRKwwLIqXDNrJFxXFF82) | [Lostboi Lino](https://open.spotify.com/artist/3dQiKOMNVmrryTnYTRw9qa) | [Von Liebe...](https://open.spotify.com/album/4rKLRJvSW6QZW4t0wrkjHP) | 2:30 | 2026-04-26 | 2026-06-20 |

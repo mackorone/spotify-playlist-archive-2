@@ -9449,6 +9449,28 @@
     },
     {
       "album": {
+        "name": "Panorama",
+        "url": "https://open.spotify.com/album/3e7M0EYTjLsX3UoMddpj2B"
+      },
+      "artists": [
+        {
+          "name": "Sentin",
+          "url": "https://open.spotify.com/artist/3wmnLqzsctsQm1Hji5n5ba"
+        },
+        {
+          "name": "Mosoo",
+          "url": "https://open.spotify.com/artist/4tb4RmDN2nG89wOo7SQLzh"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226341,
+      "name": "Panorama",
+      "url": "https://open.spotify.com/track/0I6hg4WfJ0LCke331bFfZx"
+    },
+    {
+      "album": {
         "name": "Papertrip",
         "url": "https://open.spotify.com/album/3aEA4puiYaJi1ICSFF42Bu"
       },
@@ -12261,6 +12283,24 @@
     },
     {
       "album": {
+        "name": "The Pan Dance",
+        "url": "https://open.spotify.com/album/5DJcykcghMLRP21ha37aZI"
+      },
+      "artists": [
+        {
+          "name": "Franck Roger",
+          "url": "https://open.spotify.com/artist/3MufUuGHNXVyi1kuL4mCdL"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 500107,
+      "name": "The Pan Dance",
+      "url": "https://open.spotify.com/track/0QNx6G3sUX7HXDdwSNZijo"
+    },
+    {
+      "album": {
         "name": "The Passion EP",
         "url": "https://open.spotify.com/album/4aF2HKqIcWeWnp282yXsSW"
       },
@@ -12778,7 +12818,7 @@
       ],
       "date_added": "2025-08-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 240481,
       "name": "This is special",
       "url": "https://open.spotify.com/track/64TeRTyU3czhO43BPMKmzt"
@@ -13648,7 +13688,7 @@
       ],
       "date_added": "2025-08-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 415644,
       "name": "Untitled",
       "url": "https://open.spotify.com/track/25VM9OwLL4g2EoyXLsaMY8"

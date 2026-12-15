@@ -1,6 +1,6 @@
 {
   "description": "Para honrar a los muertos con el m\u00e1s sublime placer terrenal.",
-  "num_followers": 231008,
+  "num_followers": 230979,
   "original_name": "D\u00eda de Muertos",
   "owner": {
     "name": "Spotify",
@@ -843,22 +843,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "Flor de Biznaga",
-        "url": "https://open.spotify.com/album/4LWaaqC9aAr5OhNsWqOZ3J"
-      },
-      "artists": [
-        {
-          "name": "Ampersan",
-          "url": "https://open.spotify.com/artist/5A7ayYKcSsydP31DqS4vQW"
-        }
-      ],
-      "duration_ms": 370120,
-      "name": "Colores",
-      "url": "https://open.spotify.com/track/5dLoAn6kUOAlO6Aolf9rey"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "La Llorona",
         "url": "https://open.spotify.com/album/1UdavcEuofRFCq2Mq2278f"
       },
@@ -871,6 +855,22 @@
       "duration_ms": 511333,
       "name": "La llorona",
       "url": "https://open.spotify.com/track/45rQqSqb95p5lkZy13Tl1u"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "Flor de Biznaga",
+        "url": "https://open.spotify.com/album/4LWaaqC9aAr5OhNsWqOZ3J"
+      },
+      "artists": [
+        {
+          "name": "Ampersan",
+          "url": "https://open.spotify.com/artist/5A7ayYKcSsydP31DqS4vQW"
+        }
+      ],
+      "duration_ms": 370120,
+      "name": "Colores",
+      "url": "https://open.spotify.com/track/5dLoAn6kUOAlO6Aolf9rey"
     },
     {
       "added_at": "2026-06-24 20:03:44",
@@ -1191,22 +1191,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "Pecados Y Milagros",
-        "url": "https://open.spotify.com/album/77NZ2TxTW8ZlubZbThIjBT"
-      },
-      "artists": [
-        {
-          "name": "Lila Downs",
-          "url": "https://open.spotify.com/artist/3mXI2gpwWnNO9qbQG3n3EP"
-        }
-      ],
-      "duration_ms": 190106,
-      "name": "La Reyna Del Inframundo",
-      "url": "https://open.spotify.com/track/6JjEAA2fJVlQABflpkYzA1"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "Leiden",
         "url": "https://open.spotify.com/album/4aubj1eJhrTclgdTyFgSR5"
       },
@@ -1219,6 +1203,22 @@
       "duration_ms": 244366,
       "name": "Tonada de Luna Llena",
       "url": "https://open.spotify.com/track/4Wvo8baUioG8go9VukhFKN"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "Pecados Y Milagros",
+        "url": "https://open.spotify.com/album/77NZ2TxTW8ZlubZbThIjBT"
+      },
+      "artists": [
+        {
+          "name": "Lila Downs",
+          "url": "https://open.spotify.com/artist/3mXI2gpwWnNO9qbQG3n3EP"
+        }
+      ],
+      "duration_ms": 190106,
+      "name": "La Reyna Del Inframundo",
+      "url": "https://open.spotify.com/track/6JjEAA2fJVlQABflpkYzA1"
     },
     {
       "added_at": "2026-06-24 20:03:44",
@@ -1303,22 +1303,6 @@
     {
       "added_at": "2026-06-24 20:03:44",
       "album": {
-        "name": "Cantando Con la Muerte",
-        "url": "https://open.spotify.com/album/1N47s2RcEQ0P2vZkNeyt06"
-      },
-      "artists": [
-        {
-          "name": "Los Folkloristas",
-          "url": "https://open.spotify.com/artist/2iALv7pTGUwcobl2VPoJPU"
-        }
-      ],
-      "duration_ms": 156306,
-      "name": "Refalosa del Adi\u00f3s (Refalosa) [Chile]",
-      "url": "https://open.spotify.com/track/4vmhFQ2XbD5sOcVnxE3Aew"
-    },
-    {
-      "added_at": "2026-06-24 20:03:44",
-      "album": {
         "name": "Mexihkateokwikameh, Sacred Songs Of The Aztecs",
         "url": "https://open.spotify.com/album/2AlrMT4U2E0P5MkeCz8oMt"
       },
@@ -1331,6 +1315,22 @@
       "duration_ms": 131039,
       "name": "Vengan Abuelitos",
       "url": "https://open.spotify.com/track/7tIj0Jv4PUgfdWUSCfzfgh"
+    },
+    {
+      "added_at": "2026-06-24 20:03:44",
+      "album": {
+        "name": "Cantando Con la Muerte",
+        "url": "https://open.spotify.com/album/1N47s2RcEQ0P2vZkNeyt06"
+      },
+      "artists": [
+        {
+          "name": "Los Folkloristas",
+          "url": "https://open.spotify.com/artist/2iALv7pTGUwcobl2VPoJPU"
+        }
+      ],
+      "duration_ms": 156306,
+      "name": "Refalosa del Adi\u00f3s (Refalosa) [Chile]",
+      "url": "https://open.spotify.com/track/4vmhFQ2XbD5sOcVnxE3Aew"
     },
     {
       "added_at": "2026-06-24 20:03:44",

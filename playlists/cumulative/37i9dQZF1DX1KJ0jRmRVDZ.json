@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30ab\u30eb\u30c1\u30e3\u30fc\u304b\u3089\u751f\u307e\u308c\u305f\u30b5\u30a6\u30f3\u30c9\u306e\u8a18\u9332\u3002A collection of sounds shaped by internet culture. \nCover: \u30ed\u30af\u30c7\u30ca\u30b7",
+  "description": "\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30ab\u30eb\u30c1\u30e3\u30fc\u304b\u3089\u751f\u307e\u308c\u305f\u30b5\u30a6\u30f3\u30c9\u306e\u8a18\u9332\u3002A collection of sounds shaped by internet culture. \nCover: 9Lana",
   "name": "Cloud Archive\uff5c\u30a4\u30f3\u30bf\u30fc\u30cd\u30c3\u30c8\u30df\u30e5\u30fc\u30b8\u30c3\u30af",
   "tracks": [
     {
@@ -1070,6 +1070,28 @@
       "duration_ms": 194833,
       "name": "Atashi",
       "url": "https://open.spotify.com/track/6XsThMCedPz1M1E6EXmF1h"
+    },
+    {
+      "album": {
+        "name": "Explorer",
+        "url": "https://open.spotify.com/album/6XO1pkKsQybRAl6oCATeR4"
+      },
+      "artists": [
+        {
+          "name": "Mwk",
+          "url": "https://open.spotify.com/artist/5VOCdksdWE53nxsxTEynVB"
+        },
+        {
+          "name": "\u6c34\u9b5a\u307f\u3043\u3080",
+          "url": "https://open.spotify.com/artist/6pWJjHu0MuzTYIMhZ02fMk"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221333,
+      "name": "Autumn Foliage",
+      "url": "https://open.spotify.com/track/0SjhgoJkiiRPMcYlMIiu62"
     },
     {
       "album": {
@@ -4717,6 +4739,24 @@
     },
     {
       "album": {
+        "name": "GO ON DOLL",
+        "url": "https://open.spotify.com/album/0twt8wmPnpvj3BuWIMgvgs"
+      },
+      "artists": [
+        {
+          "name": "9Lana",
+          "url": "https://open.spotify.com/artist/6ZmaNdAeG1XOHj6SKoeNNZ"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 202077,
+      "name": "GO ON DOLL",
+      "url": "https://open.spotify.com/track/0PbhcLmB9H3XKvDSXTuWXQ"
+    },
+    {
+      "album": {
         "name": "Homecoming",
         "url": "https://open.spotify.com/album/1DifKQp5ypPbb6xxpWsG1R"
       },
@@ -6994,7 +7034,7 @@
       ],
       "date_added": "2026-09-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 135600,
       "name": "LAG",
       "url": "https://open.spotify.com/track/2qRF1DoIW1Le4eoWPzbTFc"
@@ -14147,6 +14187,24 @@
     },
     {
       "album": {
+        "name": "\u2606\u30df\u2606\u30df",
+        "url": "https://open.spotify.com/album/69kLDbPvPrI44HbcryFD9E"
+      },
+      "artists": [
+        {
+          "name": "NEE",
+          "url": "https://open.spotify.com/artist/1gh7KnvnbRnc1gXEPuV8KH"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208533,
+      "name": "\u2606\u30df\u2606\u30df",
+      "url": "https://open.spotify.com/track/24yoaI8ZHx0VHoDk9YjBKs"
+    },
+    {
+      "album": {
         "name": "\u3042\u3044\u3046\u3048",
         "url": "https://open.spotify.com/album/1msDCAeeqoZJyC5OaFaChg"
       },
@@ -17010,6 +17068,24 @@
       "duration_ms": 197029,
       "name": "\u3084\u3063\u3068\u541b\u306e\u8a95\u751f\u65e5\u3092\u5fd8\u308c\u305f",
       "url": "https://open.spotify.com/track/6F1F4QfGkBhrXXqkV6DBKc"
+    },
+    {
+      "album": {
+        "name": "\u3084\u3069\u308a\u304e (\u516b\u738b\u5b50P Remix)",
+        "url": "https://open.spotify.com/album/1K2uTucy7PeJLxfIhQmU4t"
+      },
+      "artists": [
+        {
+          "name": "Hachioji P",
+          "url": "https://open.spotify.com/artist/4TtpMS8RsX8vW64WOivJrb"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 300000,
+      "name": "\u3084\u3069\u308a\u304e - \u516b\u738b\u5b50P Remix",
+      "url": "https://open.spotify.com/track/0vRSBqb6c2QmIJIoYGEce2"
     },
     {
       "album": {
@@ -24996,7 +25072,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 197481,
       "name": "\u30e9\u30b9\u30c8\u30ed\u30b0",
       "url": "https://open.spotify.com/track/3aHFOcJARodWRfdP357jO3"
@@ -28524,7 +28600,7 @@
       ],
       "date_added": "2026-07-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 198050,
       "name": "\u591c\u9df9 - Yodaka",
       "url": "https://open.spotify.com/track/4Qa2LME2vWWPXMLnFCGgxU"
@@ -29824,7 +29900,7 @@
       ],
       "date_added": "2026-08-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 192672,
       "name": "\u6069\u5bf5",
       "url": "https://open.spotify.com/track/1H5SlTjRrM6eDD1WHePYdS"
@@ -30852,6 +30928,24 @@
       "duration_ms": 238093,
       "name": "\u661f\u8857\u306e\u99c5\u3067",
       "url": "https://open.spotify.com/track/6JgazBWIYH1tHOuGEcxLes"
+    },
+    {
+      "album": {
+        "name": "\u6625\u304c\u706f\u308a - When Spring Glows",
+        "url": "https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs"
+      },
+      "artists": [
+        {
+          "name": "Kenshi Yonezu",
+          "url": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 204776,
+      "name": "\u6625\u304c\u706f\u308a - When Spring Glows",
+      "url": "https://open.spotify.com/track/6YRbYPBqvwosSDIak2jkS7"
     },
     {
       "album": {
@@ -34960,7 +35054,7 @@
       ],
       "date_added": "2026-07-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 190421,
       "name": "\u87ba\u65cb - RASEN",
       "url": "https://open.spotify.com/track/46B70zbvWffi3pnCDNpCBH"
@@ -36301,6 +36395,32 @@
     },
     {
       "album": {
+        "name": "U (:1.0)",
+        "url": "https://open.spotify.com/album/3z5Y0pL4HxCp01xKaYddru"
+      },
+      "artists": [
+        {
+          "name": "\u690e\u4e43\u5473\u9182",
+          "url": "https://open.spotify.com/artist/0It67rh1sbAlCG80VXJVrk"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        },
+        {
+          "name": "Aoide",
+          "url": "https://open.spotify.com/artist/3973rKlQfOTAYRIC2GG3gr"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "\u9752",
+      "url": "https://open.spotify.com/track/1Md6h7iNGUOmRr8te6KmAs"
+    },
+    {
+      "album": {
         "name": "ULTRAPANIC",
         "url": "https://open.spotify.com/album/2Yu0lYaUxSHBLppeJACXb2"
       },
@@ -36560,7 +36680,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 271666,
       "name": "\u98a8\u666f\u3092\u898b\u308b\u3042\u306a\u305f\u306e\u77b3\u306b\u3001\u795e\u306f\u3044\u305f",
       "url": "https://open.spotify.com/track/41EL6Hm0jRsdjm3CoGSnRh"

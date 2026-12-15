@@ -1,31 +1,15 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3881387,
+  "num_followers": 3881801,
   "original_name": "This Is Ariana Grande",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAC5uO2BW91peQahqfzxalPpk/PQo",
+  "snapshot_id": "AAAAAH/Wi8XoxXDuPCFW0ezDXI6Xecdy",
   "tracks": [
     {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "petal",
-        "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 184248,
-      "name": "petal",
-      "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "hate that i made you love me",
         "url": "https://open.spotify.com/album/1x159B5VzbDWAGBik5cr1z"
@@ -41,7 +25,7 @@
       "url": "https://open.spotify.com/track/20jbSiX29FDX4oQxBXyUEi"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/71PfP4E9roOXAudea1aPGw"
@@ -57,7 +41,7 @@
       "url": "https://open.spotify.com/track/46kspZSY3aKmwQe7O77fCC"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Dangerous Woman",
         "url": "https://open.spotify.com/album/4lVR2fg3DAUQpGVJ6DciHW"
@@ -73,39 +57,7 @@
       "url": "https://open.spotify.com/track/2h1IPjP471JJRSShTHRUhi"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "petal",
-        "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 199809,
-      "name": "freak",
-      "url": "https://open.spotify.com/track/6QhsCYcFdfyMbPWCiViI8K"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "thank u, next",
-        "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 207320,
-      "name": "thank u, next",
-      "url": "https://open.spotify.com/track/3e9HZxeyfWwjeyPAMmWSSQ"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "My Everything",
         "url": "https://open.spotify.com/album/2ZnzBwKw4e2SHpGvOTWnj4"
@@ -125,10 +77,10 @@
       "url": "https://open.spotify.com/track/1X2Zd5wKGbY1oKzb8dzJRy"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
-        "name": "eternal sunshine",
-        "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
+        "name": "thank u, next",
+        "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
       },
       "artists": [
         {
@@ -136,28 +88,12 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 163381,
-      "name": "supernatural",
-      "url": "https://open.spotify.com/track/142PiXzA84lmEw2RstFHFa"
+      "duration_ms": 207320,
+      "name": "thank u, next",
+      "url": "https://open.spotify.com/track/3e9HZxeyfWwjeyPAMmWSSQ"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "petal",
-        "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 148420,
-      "name": "stay",
-      "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "yes, and?",
         "url": "https://open.spotify.com/album/2B9amdrHDIKOoEiPUfZGtb"
@@ -173,23 +109,7 @@
       "url": "https://open.spotify.com/track/7gaA3wERFkFkgivjwbSvkG"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "thank u, next",
-        "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 178626,
-      "name": "7 rings",
-      "url": "https://open.spotify.com/track/6ocbgoVGwYJhOv1GgI9NsF"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Sweetener",
         "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
@@ -205,103 +125,7 @@
       "url": "https://open.spotify.com/track/2qT1uLXPVPzGgFOx4jtEuo"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "eternal sunshine deluxe: brighter days ahead",
-        "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 198320,
-      "name": "twilight zone",
-      "url": "https://open.spotify.com/track/1YRbAonLvmuUILvQso0gUM"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "petal",
-        "url": "https://open.spotify.com/album/6HWIDxWLkXE2MzQB8iXN9T"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 196166,
-      "name": "oh well",
-      "url": "https://open.spotify.com/track/0FLRCJFiboTgk2odosWZ7Q"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "Dangerous Woman",
-        "url": "https://open.spotify.com/album/4lVR2fg3DAUQpGVJ6DciHW"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 244453,
-      "name": "Into You",
-      "url": "https://open.spotify.com/track/7yHEDfrJNd0zWOfXwydNH0"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "Sweetener",
-        "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 197546,
-      "name": "God is a woman",
-      "url": "https://open.spotify.com/track/5OCJzvD7sykQEKHH7qAC3C"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "eternal sunshine deluxe: brighter days ahead",
-        "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 215834,
-      "name": "past life",
-      "url": "https://open.spotify.com/track/2MIpkAQVJqQIDf9k4YWoHR"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "Positions",
-        "url": "https://open.spotify.com/album/3euz4vS7ezKGnNSwgyvKcd"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 172324,
-      "name": "positions",
-      "url": "https://open.spotify.com/track/35mvY5S1H3J2QZyna3TFe0"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "petal",
         "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
@@ -312,15 +136,15 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 208024,
-      "name": "bad thing (bunny hop)",
-      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi"
+      "duration_ms": 184248,
+      "name": "petal",
+      "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
-        "name": "My Everything",
-        "url": "https://open.spotify.com/album/2ZnzBwKw4e2SHpGvOTWnj4"
+        "name": "eternal sunshine",
+        "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
       },
       "artists": [
         {
@@ -328,64 +152,12 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 197253,
-      "name": "One Last Time",
-      "url": "https://open.spotify.com/track/7bJwvubZZaoGE1AGEfu8Fi"
+      "duration_ms": 163381,
+      "name": "supernatural",
+      "url": "https://open.spotify.com/track/142PiXzA84lmEw2RstFHFa"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "Dangerous Woman",
-        "url": "https://open.spotify.com/album/4lVR2fg3DAUQpGVJ6DciHW"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        },
-        {
-          "name": "Nicki Minaj",
-          "url": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
-        }
-      ],
-      "duration_ms": 226160,
-      "name": "Side To Side",
-      "url": "https://open.spotify.com/track/4pLwZjInHj3SimIyN9SnOz"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "thank u, next",
-        "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 171573,
-      "name": "needy",
-      "url": "https://open.spotify.com/track/1TEL6MlSSVLSdhOSddidlJ"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
-      "album": {
-        "name": "Positions",
-        "url": "https://open.spotify.com/album/3euz4vS7ezKGnNSwgyvKcd"
-      },
-      "artists": [
-        {
-          "name": "Ariana Grande",
-          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
-        }
-      ],
-      "duration_ms": 173710,
-      "name": "34+35",
-      "url": "https://open.spotify.com/track/6Im9k8u9iIzKMrmV7BWtlF"
-    },
-    {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Save Your Tears (Remix)",
         "url": "https://open.spotify.com/album/2fyOpT5c9kxR8zbDh6UtXh"
@@ -405,7 +177,187 @@
       "url": "https://open.spotify.com/track/37BZB0z9T8Xu7U3e65qxFy"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "Dangerous Woman",
+        "url": "https://open.spotify.com/album/4lVR2fg3DAUQpGVJ6DciHW"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 244453,
+      "name": "Into You",
+      "url": "https://open.spotify.com/track/7yHEDfrJNd0zWOfXwydNH0"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "thank u, next",
+        "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 178626,
+      "name": "7 rings",
+      "url": "https://open.spotify.com/track/6ocbgoVGwYJhOv1GgI9NsF"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "Sweetener",
+        "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 197546,
+      "name": "God is a woman",
+      "url": "https://open.spotify.com/track/5OCJzvD7sykQEKHH7qAC3C"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "My Everything",
+        "url": "https://open.spotify.com/album/2ZnzBwKw4e2SHpGvOTWnj4"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 197253,
+      "name": "One Last Time",
+      "url": "https://open.spotify.com/track/7bJwvubZZaoGE1AGEfu8Fi"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "Dangerous Woman",
+        "url": "https://open.spotify.com/album/4lVR2fg3DAUQpGVJ6DciHW"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        },
+        {
+          "name": "Nicki Minaj",
+          "url": "https://open.spotify.com/artist/0hCNtLu0JehylgoiP8L4Gh"
+        }
+      ],
+      "duration_ms": 226160,
+      "name": "Side To Side",
+      "url": "https://open.spotify.com/track/4pLwZjInHj3SimIyN9SnOz"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "petal",
+        "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 148420,
+      "name": "stay",
+      "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "eternal sunshine deluxe: brighter days ahead",
+        "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 198320,
+      "name": "twilight zone",
+      "url": "https://open.spotify.com/track/1YRbAonLvmuUILvQso0gUM"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "eternal sunshine deluxe: brighter days ahead",
+        "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 215834,
+      "name": "past life",
+      "url": "https://open.spotify.com/track/2MIpkAQVJqQIDf9k4YWoHR"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "Positions",
+        "url": "https://open.spotify.com/album/3euz4vS7ezKGnNSwgyvKcd"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 172324,
+      "name": "positions",
+      "url": "https://open.spotify.com/track/35mvY5S1H3J2QZyna3TFe0"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "thank u, next",
+        "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 171573,
+      "name": "needy",
+      "url": "https://open.spotify.com/track/1TEL6MlSSVLSdhOSddidlJ"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "Positions",
+        "url": "https://open.spotify.com/album/3euz4vS7ezKGnNSwgyvKcd"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 173710,
+      "name": "34+35",
+      "url": "https://open.spotify.com/track/6Im9k8u9iIzKMrmV7BWtlF"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
@@ -421,10 +373,10 @@
       "url": "https://open.spotify.com/track/2o1pb13quMReXZqE7jWsgq"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
-        "name": "eternal sunshine deluxe: brighter days ahead",
-        "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
+        "name": "petal",
+        "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
       },
       "artists": [
         {
@@ -432,12 +384,12 @@
           "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
         }
       ],
-      "duration_ms": 201905,
-      "name": "warm",
-      "url": "https://open.spotify.com/track/0BeR2fJmYnKNn7IORw3GR9"
+      "duration_ms": 199809,
+      "name": "freak",
+      "url": "https://open.spotify.com/track/6QhsCYcFdfyMbPWCiViI8K"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
@@ -453,7 +405,7 @@
       "url": "https://open.spotify.com/track/1Rweq7vNjK4kZBbGrmxQsl"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "My Everything",
         "url": "https://open.spotify.com/album/2ZnzBwKw4e2SHpGvOTWnj4"
@@ -473,7 +425,7 @@
       "url": "https://open.spotify.com/track/45wBTYlOx3FsuFluuuRRQh"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Yours Truly",
         "url": "https://open.spotify.com/album/5xSvNPstcxHtR4ap2vvN8A"
@@ -493,7 +445,7 @@
       "url": "https://open.spotify.com/track/06EL94D0TA27Ik0Ke5usbj"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Wicked: The Soundtrack",
         "url": "https://open.spotify.com/album/3JUrJP460nFIqwjxM19slT"
@@ -509,7 +461,7 @@
       "url": "https://open.spotify.com/track/3i8fIJNV0yuC4kXT3SkVBZ"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -525,7 +477,7 @@
       "url": "https://open.spotify.com/track/4kV4N9D1iKVxx1KLvtTpjS"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Sweetener",
         "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
@@ -541,7 +493,7 @@
       "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -557,7 +509,7 @@
       "url": "https://open.spotify.com/track/1bj8x3ERN9gSc2NfJIpc76"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine deluxe: brighter days ahead",
         "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
@@ -573,7 +525,7 @@
       "url": "https://open.spotify.com/track/4D2DFuqs2PwLiHbcf6CX47"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
@@ -589,7 +541,7 @@
       "url": "https://open.spotify.com/track/0o3ua5ufFK7nfRzbDUNoGA"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "My Everything",
         "url": "https://open.spotify.com/album/2ZnzBwKw4e2SHpGvOTWnj4"
@@ -609,7 +561,7 @@
       "url": "https://open.spotify.com/track/7fYbFYt7X4FZvuJJC90EX0"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Sweetener",
         "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
@@ -625,7 +577,23 @@
       "url": "https://open.spotify.com/track/4OafepJy2teCjYJbvFE60J"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "petal",
+        "url": "https://open.spotify.com/album/6HWIDxWLkXE2MzQB8iXN9T"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 196166,
+      "name": "oh well",
+      "url": "https://open.spotify.com/track/0FLRCJFiboTgk2odosWZ7Q"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3euz4vS7ezKGnNSwgyvKcd"
@@ -645,7 +613,23 @@
       "url": "https://open.spotify.com/track/5GkQIP5mWPi4KZLLXeuFTT"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "eternal sunshine deluxe: brighter days ahead",
+        "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 201905,
+      "name": "warm",
+      "url": "https://open.spotify.com/track/0BeR2fJmYnKNn7IORw3GR9"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "boyfriend",
         "url": "https://open.spotify.com/album/3zVB99XMdbP9HTVNg0GJwV"
@@ -665,7 +649,7 @@
       "url": "https://open.spotify.com/track/0Ryd8975WihbObpp5cPW1t"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
@@ -681,7 +665,7 @@
       "url": "https://open.spotify.com/track/5cQX9BexkPIEESTZijJhXg"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Dangerous Woman",
         "url": "https://open.spotify.com/album/3OZgEywV4krCZ814pTJWr7"
@@ -701,7 +685,7 @@
       "url": "https://open.spotify.com/track/5AKlnLpP3WLwZseNbjquND"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Stuck with U",
         "url": "https://open.spotify.com/album/5mUdh6YWnUvf0MfklEk1oi"
@@ -721,7 +705,7 @@
       "url": "https://open.spotify.com/track/4HBZA5flZLE435QTztThqH"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine deluxe: brighter days ahead",
         "url": "https://open.spotify.com/album/6cbwstHlsAIIWurIIXXBPd"
@@ -737,7 +721,7 @@
       "url": "https://open.spotify.com/track/6wZOZ0votPhc8qdg4UFPtH"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "My Everything (Deluxe)",
         "url": "https://open.spotify.com/album/5AMOKSM1ftb3opIbGT2d4q"
@@ -761,7 +745,7 @@
       "url": "https://open.spotify.com/track/3oEekS4xhmFQ88ieCVTZ7H"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -777,7 +761,7 @@
       "url": "https://open.spotify.com/track/7miR3W96BChuGCX8NZtz3a"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
@@ -793,7 +777,7 @@
       "url": "https://open.spotify.com/track/0Lmbke3KNVFXtoH2mMSHCw"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Dangerous Woman",
         "url": "https://open.spotify.com/album/3OZgEywV4krCZ814pTJWr7"
@@ -809,7 +793,7 @@
       "url": "https://open.spotify.com/track/6f5TuB9WtbA1g49A4DcMQ4"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -825,7 +809,7 @@
       "url": "https://open.spotify.com/track/5Il6Oe7lr5XM7A0cWbVQtr"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Rain On Me (with Ariana Grande)",
         "url": "https://open.spotify.com/album/4TqgXMSSTwP3RCo3MMSR6t"
@@ -845,7 +829,7 @@
       "url": "https://open.spotify.com/track/24ySl2hOPGCDcxBxFIqWBu"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Dangerous Woman",
         "url": "https://open.spotify.com/album/3OZgEywV4krCZ814pTJWr7"
@@ -865,7 +849,23 @@
       "url": "https://open.spotify.com/track/6yL2kTsdVwYnGwPkKGtMd5"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
+      "album": {
+        "name": "petal",
+        "url": "https://open.spotify.com/album/2k4FmEtXR0WiDW0Ac2QArT"
+      },
+      "artists": [
+        {
+          "name": "Ariana Grande",
+          "url": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR"
+        }
+      ],
+      "duration_ms": 208024,
+      "name": "bad thing (bunny hop)",
+      "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi"
+    },
+    {
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -881,7 +881,7 @@
       "url": "https://open.spotify.com/track/7wA4ZnoGI9E6ZcyTPXq9HP"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/5EYKrEDnKhhcNxGedaRQeK"
@@ -897,7 +897,7 @@
       "url": "https://open.spotify.com/track/6XXKB32Om6WuXg3uEWwTob"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -917,7 +917,7 @@
       "url": "https://open.spotify.com/track/6IHDsLAPM17ZS5uIe3P3He"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -933,7 +933,7 @@
       "url": "https://open.spotify.com/track/39LmTF9RgyakzSYX8txrow"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Yours Truly",
         "url": "https://open.spotify.com/album/5xSvNPstcxHtR4ap2vvN8A"
@@ -953,7 +953,7 @@
       "url": "https://open.spotify.com/track/63bo7NDoWdMFXufhsYOxwG"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -969,7 +969,7 @@
       "url": "https://open.spotify.com/track/2hloaUoRonYssMuqLCBLTX"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -989,7 +989,7 @@
       "url": "https://open.spotify.com/track/0K2UmT0JOcEaLssWda2703"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "9",
         "url": "https://open.spotify.com/album/0JjoGwsBjce2mgHRliH0VN"
@@ -1009,7 +1009,7 @@
       "url": "https://open.spotify.com/track/4Q5yMlwAfAoitqg4r9oZHN"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Sweetener",
         "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
@@ -1025,7 +1025,7 @@
       "url": "https://open.spotify.com/track/0WdR2AyLW1Drd3OUdwezM0"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Yours Truly",
         "url": "https://open.spotify.com/album/5xSvNPstcxHtR4ap2vvN8A"
@@ -1041,7 +1041,7 @@
       "url": "https://open.spotify.com/track/5yxghrFKJbU7pcaUFEv1Sg"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/71PfP4E9roOXAudea1aPGw"
@@ -1057,7 +1057,7 @@
       "url": "https://open.spotify.com/track/2waUyWiimcCeA8DbJH8BtT"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Yours Truly",
         "url": "https://open.spotify.com/album/6czdbbMtGbAkZ6ud2OMTcg"
@@ -1073,7 +1073,7 @@
       "url": "https://open.spotify.com/track/6NmCCgnQcxKHPOAKgd9Nth"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -1089,7 +1089,7 @@
       "url": "https://open.spotify.com/track/3yXToXVFzYJklkDWpzeRXb"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "The Divine Feminine",
         "url": "https://open.spotify.com/album/6f6tko6NWoH00cyFOl4VYQ"
@@ -1109,7 +1109,7 @@
       "url": "https://open.spotify.com/track/66wkCYWlXzSTQAfnsPBptt"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Yours Truly",
         "url": "https://open.spotify.com/album/5xSvNPstcxHtR4ap2vvN8A"
@@ -1125,7 +1125,7 @@
       "url": "https://open.spotify.com/track/2ofOe2OaXFpZF5ETbsc7Qu"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "My Everything",
         "url": "https://open.spotify.com/album/2ZnzBwKw4e2SHpGvOTWnj4"
@@ -1145,7 +1145,7 @@
       "url": "https://open.spotify.com/track/1BP617VnYByf7FzCnLEjbg"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -1161,7 +1161,7 @@
       "url": "https://open.spotify.com/track/4T652DlATVHe0jdLKaN3Bw"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "eternal sunshine",
         "url": "https://open.spotify.com/album/71PfP4E9roOXAudea1aPGw"
@@ -1181,7 +1181,7 @@
       "url": "https://open.spotify.com/track/0fCINfrtQdkFSj6enmeEDt"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -1197,7 +1197,7 @@
       "url": "https://open.spotify.com/track/4uTvPEr01pjTbZgl7jcKBD"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Positions",
         "url": "https://open.spotify.com/album/3BSzygCIET0gzTTIs7iB3y"
@@ -1213,7 +1213,7 @@
       "url": "https://open.spotify.com/track/0egpmBxmeALIzcq2C1BOb7"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "thank u, next",
         "url": "https://open.spotify.com/album/2fYhqwDWXjbpjaIJPEfKFw"
@@ -1229,7 +1229,7 @@
       "url": "https://open.spotify.com/track/2vdBo4ALPYbHRUPKgtE5iC"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Sweetener",
         "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
@@ -1245,7 +1245,7 @@
       "url": "https://open.spotify.com/track/14kYOiFVPb7E7NfFbqhdln"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Dangerous Woman",
         "url": "https://open.spotify.com/album/3OZgEywV4krCZ814pTJWr7"
@@ -1261,7 +1261,7 @@
       "url": "https://open.spotify.com/track/2SUQGI9ztmp0PQd1J8SVHx"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "Sweetener",
         "url": "https://open.spotify.com/album/3tx8gQqWbGwqIGZHqDNrGe"
@@ -1277,7 +1277,7 @@
       "url": "https://open.spotify.com/track/1xWH8zYtDeS9mW1JJG23VZ"
     },
     {
-      "added_at": "2026-07-31 07:39:33",
+      "added_at": "2026-12-15 17:33:46",
       "album": {
         "name": "My Everything (Deluxe)",
         "url": "https://open.spotify.com/album/6EVYTRG1drKdO8OnIQBeEj"

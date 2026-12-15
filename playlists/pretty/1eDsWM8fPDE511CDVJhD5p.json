@@ -6,8 +6,104 @@
     "name": "KARENT official",
     "url": "https://open.spotify.com/user/9inet8qxlhk6sqmpad4tg3gjd"
   },
-  "snapshot_id": "AAAISpw1OPEf91ZKn+9RKeuQ7wD2XG4o",
+  "snapshot_id": "AAAIWSxsJLaC2RSqdzBLzcAt+8cl+sT7",
   "tracks": [
+    {
+      "added_at": "2026-12-15 07:31:36",
+      "album": {
+        "name": "\u30b7\u30a2\u30bf\u30fc",
+        "url": "https://open.spotify.com/album/70YzFfZM2SuFRZwaXSbKQL"
+      },
+      "artists": [
+        {
+          "name": "wotaku",
+          "url": "https://open.spotify.com/artist/0685luDRQZRkN4JnhnRSKX"
+        },
+        {
+          "name": "\u5f69\u6f84\u308a\u308a\u305b",
+          "url": "https://open.spotify.com/artist/4Ou5cm9o2kCofBXFTOpunO"
+        }
+      ],
+      "duration_ms": 264000,
+      "name": "\u30b7\u30a2\u30bf\u30fc (feat. \u5f69\u6f84\u308a\u308a\u305b)",
+      "url": "https://open.spotify.com/track/7djIZPF2gyhGoG4sPA52RI"
+    },
+    {
+      "added_at": "2026-12-15 07:31:49",
+      "album": {
+        "name": "Ten Thousand Stars",
+        "url": "https://open.spotify.com/album/1QdN32vrSu3AARvPWhVVz4"
+      },
+      "artists": [
+        {
+          "name": "CircusP",
+          "url": "https://open.spotify.com/artist/6Wn6kyMvfESmIaVy3Sjjvf"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 233791,
+      "name": "Ten Thousand Stars (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/2Lebjf5y1xqGdcvnuVzY3P"
+    },
+    {
+      "added_at": "2026-12-15 07:32:02",
+      "album": {
+        "name": "Inochino Kakekata - kuro",
+        "url": "https://open.spotify.com/album/1BhZAn8yQbIzjAQYDd3y2k"
+      },
+      "artists": [
+        {
+          "name": "iai",
+          "url": "https://open.spotify.com/artist/0RYgIo3JaoWbAnUwHFq0Ru"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 183726,
+      "name": "Inochino Kakekata (feat. Hatsune Miku)",
+      "url": "https://open.spotify.com/track/5RN7FQRlFeLpaozkzjRGvE"
+    },
+    {
+      "added_at": "2026-12-15 07:32:17",
+      "album": {
+        "name": "COLOR*FULL2",
+        "url": "https://open.spotify.com/album/0e8W5863IrcexAZPFVLmV3"
+      },
+      "artists": [
+        {
+          "name": "*Luna",
+          "url": "https://open.spotify.com/artist/4vwJe968gHHZzL0or0gSZA"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "duration_ms": 267637,
+      "name": "White (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/5aTPOrO7U8SFAPS1fFrFJv"
+    },
+    {
+      "added_at": "2026-12-15 07:44:39",
+      "album": {
+        "name": "FinGErtip Amusement",
+        "url": "https://open.spotify.com/album/0NiNMcIEPsWpLTznfOeJkF"
+      },
+      "artists": [
+        {
+          "name": "iyowa",
+          "url": "https://open.spotify.com/artist/3Pggo4Fe0OYpo8pdhmOPiY"
+        }
+      ],
+      "duration_ms": 228151,
+      "name": "Catfight",
+      "url": "https://open.spotify.com/track/7pBU8GGXpAcwHOtF5pBstv"
+    },
     {
       "added_at": "2026-12-08 07:43:35",
       "album": {
@@ -787,110 +883,6 @@
       "duration_ms": 156915,
       "name": "\u30cf\u30ed\u30fc\u30ef\u30fc\u30eb\u30c9 (feat. \u53ef\u4e0d)",
       "url": "https://open.spotify.com/track/6qQCeAXHeeRJBDpflhkNwh"
-    },
-    {
-      "added_at": "2026-09-29 07:23:00",
-      "album": {
-        "name": "\u30c9\u30ea\u30fc\u30e0\u30b3\u30a2",
-        "url": "https://open.spotify.com/album/1W405BtYWJjNtTQ04arY9l"
-      },
-      "artists": [
-        {
-          "name": "John",
-          "url": "https://open.spotify.com/artist/2FkyWQImfwhuhSrsG8ZZ4k"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 127733,
-      "name": "\u30c9\u30ea\u30fc\u30e0\u30b3\u30a2 (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/7JCkzcHJyVY0YYa6BT8R8e"
-    },
-    {
-      "added_at": "2026-09-29 07:23:10",
-      "album": {
-        "name": "i\u2019m so bad",
-        "url": "https://open.spotify.com/album/1OhVc16ywquZMbiUt9ZY5E"
-      },
-      "artists": [
-        {
-          "name": "201",
-          "url": "https://open.spotify.com/artist/5ZmeivaI3cdO14b8UlOVAm"
-        },
-        {
-          "name": "\u91cd\u97f3\u30c6\u30c8",
-          "url": "https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o"
-        }
-      ],
-      "duration_ms": 197653,
-      "name": "i\u2019m so bad (feat. \u91cd\u97f3\u30c6\u30c8)",
-      "url": "https://open.spotify.com/track/6nSTeIOejSUh8ngYW8ztq4"
-    },
-    {
-      "added_at": "2026-09-29 07:23:29",
-      "album": {
-        "name": "\u30a2\u30f3\u30c7\u30c3\u30c9\u30eb\u30e9\u30d3\u30fc",
-        "url": "https://open.spotify.com/album/5rQ7g2zXPncaunNIgWsekW"
-      },
-      "artists": [
-        {
-          "name": "\u30d5\u30e6\u30a6",
-          "url": "https://open.spotify.com/artist/5yPv8lxtJChNOlfobJfGoK"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 143526,
-      "name": "\u30a2\u30f3\u30c7\u30c3\u30c9\u30eb\u30e9\u30d3\u30fc (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/7aS7KQDAZSUv1IxZSWDfTb"
-    },
-    {
-      "added_at": "2026-09-29 07:23:41",
-      "album": {
-        "name": "\u3082\u3063\u3068\u3059\u3053\u3063\u3066\uff01",
-        "url": "https://open.spotify.com/album/2zxGHtXugdyd45TpXsfZdB"
-      },
-      "artists": [
-        {
-          "name": "kijima",
-          "url": "https://open.spotify.com/artist/1SgONA50hAdrYYYtBnxC4n"
-        },
-        {
-          "name": "KAITO",
-          "url": "https://open.spotify.com/artist/7CWdEBRTF2C44GfX1GmSc2"
-        },
-        {
-          "name": "Megurine Luka",
-          "url": "https://open.spotify.com/artist/7HwMt9qpoww4yfE3D8886I"
-        }
-      ],
-      "duration_ms": 180000,
-      "name": "\u30b9\u30da\u30af\u30c8\u30e9\u30e0\u30a2\u30ca\u30e9\u30a4\u30ba (feat. KAITO&\u5de1\u97f3\u30eb\u30ab)",
-      "url": "https://open.spotify.com/track/0NXSiJVM6bk13ZBTSoN9CU"
-    },
-    {
-      "added_at": "2026-09-29 07:23:52",
-      "album": {
-        "name": "CHECKPOiNT!",
-        "url": "https://open.spotify.com/album/0G0JTbjHhwBzNQBYMlDjoT"
-      },
-      "artists": [
-        {
-          "name": "SAWTOWNE",
-          "url": "https://open.spotify.com/artist/7FrCrchJaoLmKcn3jcGWoX"
-        },
-        {
-          "name": "Hatsune Miku",
-          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
-        }
-      ],
-      "duration_ms": 189500,
-      "name": "FANTASY DiSCO NIGHT (feat. \u521d\u97f3\u30df\u30af)",
-      "url": "https://open.spotify.com/track/16FbdRBuiBOtAhPJxQi5On"
     }
   ],
   "unique_name": "KARENT\u30bb\u30ec\u30af\u30b7\u30e7\u30f3 Midnight Club",

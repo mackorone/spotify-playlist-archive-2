@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 
 > All the New Joints featuring J\. Cole, Wale, Larry June and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 400,044 likes - 50 songs - 2 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 400,128 likes - 50 songs - 2 hr 20 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4SrOBCjlfVi.md) - [plain]
 | 20 | [WHO GON STOP MEEEEEE](https://open.spotify.com/track/3s56px823A8E7Bdqymhv2z) | [Lay Bankz](https://open.spotify.com/artist/4OVbrPbhvK46A1uXTU1u5F) | [WHO GON STOP MEEEEEE](https://open.spotify.com/album/5jB29ywELih68nKfAhGTuV) | 1:53 |
 | 21 | [Who Are You](https://open.spotify.com/track/38jnuYNajWJ2xvmanTxb3M) | [Ray Vaughn](https://open.spotify.com/artist/4yYYCSCDUTypErQMZv5iSg) | [Who Are You](https://open.spotify.com/album/2p5MB7XfH8vnit6RR7QZPn) | 3:24 |
 | 22 | [Everyday](https://open.spotify.com/track/1MbOEFooY0Wjoo9PFsU1M6) | [FattMack](https://open.spotify.com/artist/3L9uBgjdSGghrzkEpr4Fy7) | [Everyday](https://open.spotify.com/album/6d9GMpxrncZ8txE0XpMMhF) | 2:52 |
-| 23 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 1:56 |
+| 23 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 2:00 |
 | 24 | [GEEK \(:](https://open.spotify.com/track/4uTmJLVN3xsKcrj1QniSsn) | [DC THE DON](https://open.spotify.com/artist/3YYbAExunnHv5pW7GUZefk) | [GEEK \(:](https://open.spotify.com/album/10DEVDUxigCDAf5eD5ARVT) | 2:01 |
 | 25 | [TRIPPIN](https://open.spotify.com/track/1yY9ZgBVzor7nuFd1Zgr7J) | [Baby Osamaa](https://open.spotify.com/artist/3HzHfusJQBmpNKkTzqqC2N) | [ON THA RUN 2](https://open.spotify.com/album/00oBr6qKSpkCNoSrhtQvBz) | 2:58 |
 | 26 | [30 Days 30 Nights](https://open.spotify.com/track/2LNEobsqZ2LPQhvBQmY7gX) | [Yungeen Ace](https://open.spotify.com/artist/7hj7ffJe6UkF1gsMpuweSI) | [30 Days 30 Nights](https://open.spotify.com/album/3jPldTqxwFKEfabna42B1L) | 3:01 |

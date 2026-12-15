@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7MTlMMRl0MD.md) - [plain]
 
 > Tu lista favorita de Bachata ❤️ Cover: Romeo Santos & Prince Royce
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,779,103 likes - 50 songs - 2 hr 49 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,778,896 likes - 50 songs - 2 hr 49 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -29,9 +29,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7MTlMMRl0MD.md) - [plain]
 | 19 | [Sus Huellas](https://open.spotify.com/track/2NTMjOwveAazm5GS2wgDgw) | [Romeo Santos](https://open.spotify.com/artist/5lwmRuXgjX8xIwlnauTZIP) | [Sus Huellas](https://open.spotify.com/album/3dlSb1l960OG7kjmPvirXU) | 3:36 |
 | 20 | [Espacio en Tu Corazón \- Remix](https://open.spotify.com/track/7umNc6U2AVcL0RwQIi7xZG) | [Enrique Iglesias](https://open.spotify.com/artist/7qG3b048QCHVRO5Pv1T5lw), [Ana Mena](https://open.spotify.com/artist/6k8mwkKJKKjBILo7ypBspl) | [Espacio en Tu Corazón \(Remix\)](https://open.spotify.com/album/0QbMnLTWFzzs9qiyUJ4Eco) | 2:59 |
 | 21 | [Desde Hoy](https://open.spotify.com/track/4ob6ms155NnDHo3NcNqeue) | [NATTI NATASHA](https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7) | [Natti Natasha en Amargue](https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9) | 3:23 |
-| 22 | [No Vas a Encontrar](https://open.spotify.com/track/1GGpgUDxD5bjEq0OSEDTvc) | [Jalil Lopez](https://open.spotify.com/artist/1lE4AVltTIHnpsWVdN58jN), [R.K.M.](https://open.spotify.com/artist/1g9s0VQvScNH2eh7JCbzUu) | [No Vas a Encontrar](https://open.spotify.com/album/7LEOqYU7W9dFTLwq7xoBd0) | 3:12 |
+| 22 | [Viral en Mi Mente](https://open.spotify.com/track/2WahHoz2VqJMet3A3OOzHd) | [Daniel Santacruz](https://open.spotify.com/artist/4tLUnrSgMM7tT0zVs3wX61) | [Viral en Mi Mente](https://open.spotify.com/album/0whdKc95C3ctNXh0gWOd6s) | 3:20 |
 | 23 | [Morfina \(feat\. Paloma Mami\)](https://open.spotify.com/track/4PFTO7EacpZMyuTa5dZGml) | [Prince Royce](https://open.spotify.com/artist/3MHaV05u0io8fQbZ2XPtlC), [Paloma Mami](https://open.spotify.com/artist/7rOlQwf8OuFLFQp4aydjBt) | [Morfina \(feat\. Paloma Mami\)](https://open.spotify.com/album/4ebIgeih3hq832lPORpKtp) | 3:49 |
-| 24 | [Viral en Mi Mente](https://open.spotify.com/track/2WahHoz2VqJMet3A3OOzHd) | [Daniel Santacruz](https://open.spotify.com/artist/4tLUnrSgMM7tT0zVs3wX61) | [Viral en Mi Mente](https://open.spotify.com/album/0whdKc95C3ctNXh0gWOd6s) | 3:20 |
+| 24 | [No Vas a Encontrar](https://open.spotify.com/track/1GGpgUDxD5bjEq0OSEDTvc) | [Jalil Lopez](https://open.spotify.com/artist/1lE4AVltTIHnpsWVdN58jN), [R.K.M.](https://open.spotify.com/artist/1g9s0VQvScNH2eh7JCbzUu) | [No Vas a Encontrar](https://open.spotify.com/album/7LEOqYU7W9dFTLwq7xoBd0) | 3:12 |
 | 25 | [Arjona](https://open.spotify.com/track/7pHhsG5SuPaZw0Ktof0ix5) | [Jensen](https://open.spotify.com/artist/24tjWCXUAwkLJ6bCvYXIde), [Montelier](https://open.spotify.com/artist/56O28NX1Su8GSYhuNGupjI) | [Arjona](https://open.spotify.com/album/6zf5cQQuhcXeqvnLzmR7aJ) | 3:33 |
 | 26 | [Procura](https://open.spotify.com/track/2RXrX4BuyEPmmRCNzIJsYQ) | [Maluma](https://open.spotify.com/artist/1r4hJ1h58CWwUQe3MxPuau) | [Don Juan](https://open.spotify.com/album/3Fk8yQvPlCHgwR2pNhEIRA) | 3:05 |
 | 27 | [atravesao](https://open.spotify.com/track/6ZQau5OYmv8C3iZb8WUQLF) | [Elsa y Elmar](https://open.spotify.com/artist/5nKGeITSNCVP76muyOlszy) | [ya no somos los mismos](https://open.spotify.com/album/7MaRtS1x0WlCKm3j8PJ0jH) | 3:20 |
@@ -50,8 +50,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7MTlMMRl0MD.md) - [plain]
 | 40 | [Hay Amores De Más](https://open.spotify.com/track/50q8LocPZDv2yV6IccyRj7) | [Anthony Santos](https://open.spotify.com/artist/06TVTkMAOR935MhkjX0i2A), [Akon](https://open.spotify.com/artist/0z4gvV4rjIZ9wHck67ucSV) | [A Fuerza de Dolor](https://open.spotify.com/album/45izQ4z9DiNXiJfviONW0o) | 3:52 |
 | 41 | [Tu Loca](https://open.spotify.com/track/3rNjg96AJMRTsRZ6GKRICw) | [NATTI NATASHA](https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7) | [Tu Loca](https://open.spotify.com/album/2azunHTrQxU6hJ4qPFDQoP) | 3:10 |
 | 42 | [El Amante](https://open.spotify.com/track/75o9TCfKzMTpNJ5QrHvrdj) | [Wilven Bello](https://open.spotify.com/artist/6cJpv2M7hjes1BxCIfqq8B) | [Midnight Confessions](https://open.spotify.com/album/6BEAJJ5WC70dfDIoqBHurP) | 3:54 |
-| 43 | [El Corazón No Perdona](https://open.spotify.com/track/3xeKYApzfxkhvoBJmCZGwa) | [Mr\. Don](https://open.spotify.com/artist/12YP3RGVLp3c36Zi6lFRtR), [DerekVinci](https://open.spotify.com/artist/7du7SizqDeaP96ds19p1yu), [Dani J](https://open.spotify.com/artist/3TEhIeweC59okLmqFu6LWv) | [El Corazón No Perdona](https://open.spotify.com/album/55Iw0VQa08ashyxD8U8VOY) | 3:16 |
-| 44 | [Ruta 66](https://open.spotify.com/track/3uMZGqWOjFQTPhgls6ZVSj) | [Dani J](https://open.spotify.com/artist/3TEhIeweC59okLmqFu6LWv) | [Ruta 66](https://open.spotify.com/album/7myyJNpaXyechOOyTuQoPA) | 3:41 |
+| 43 | [Ruta 66](https://open.spotify.com/track/3uMZGqWOjFQTPhgls6ZVSj) | [Dani J](https://open.spotify.com/artist/3TEhIeweC59okLmqFu6LWv) | [Ruta 66](https://open.spotify.com/album/7myyJNpaXyechOOyTuQoPA) | 3:41 |
+| 44 | [El Corazón No Perdona](https://open.spotify.com/track/3xeKYApzfxkhvoBJmCZGwa) | [Mr\. Don](https://open.spotify.com/artist/12YP3RGVLp3c36Zi6lFRtR), [DerekVinci](https://open.spotify.com/artist/7du7SizqDeaP96ds19p1yu), [Dani J](https://open.spotify.com/artist/3TEhIeweC59okLmqFu6LWv) | [El Corazón No Perdona](https://open.spotify.com/album/55Iw0VQa08ashyxD8U8VOY) | 3:16 |
 | 45 | [1ra\. Cita](https://open.spotify.com/track/6BOUinUGu3mTwcRgrh22Ia) | [Henry Santos](https://open.spotify.com/artist/1cUfMJtWJXfhTQvYGJQtaF) | [1ra\. Cita](https://open.spotify.com/album/0YlPvYXJhtn2a74qgG5zQ3) | 3:54 |
 | 46 | [Ya No Comparto](https://open.spotify.com/track/0099ZFXDXNi4DuRhoOiEaV) | [NATTI NATASHA](https://open.spotify.com/artist/1GDbiv3spRmZ1XdM1jQbT7), [Ozuna](https://open.spotify.com/artist/1i8SpTcr7yvPOmcqrbnVXY) | [Natti Natasha en Amargue](https://open.spotify.com/album/2JMAAMlcZEg2wOl7b0fRA9) | 3:19 |
 | 47 | [La Zaza](https://open.spotify.com/track/7wbca2nUc5H5uXNpyyFBUo) | [Los Sufridos](https://open.spotify.com/artist/2tmrdVbpFzIVIOcqxvErj2) | [La Zaza](https://open.spotify.com/album/7KJIMjx3aIZuHrOWDZi1K1) | 3:24 |

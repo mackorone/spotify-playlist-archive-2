@@ -4,7 +4,7 @@
 
 > הפלייליסט הכי גדול בישראל, עם השירים הכי חמים של היום ומחר\. קאבר: מור
 
-293 songs - 15 hr 44 min
+295 songs - 15 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -200,7 +200,7 @@
 | [לב לבן](https://open.spotify.com/track/6MG1IJFvf8OoZRRUTFMEAa) | [Shuli Rand](https://open.spotify.com/artist/7CgBEyXbjOjFX3HiysHtXN) | [לב לבן](https://open.spotify.com/album/1pnTnL2hmSg8xd5tOrbyEk) | 3:04 | 2026-03-16 |  |
 | [לונדון דובאי](https://open.spotify.com/track/50Or7niXp29xwKc8F9pLQA) | [קפליו](https://open.spotify.com/artist/3VuWsPcmmKII5uuScFkxbj) | [לונדון דובאי](https://open.spotify.com/album/5ut8VdL35kmFeAApF0IsQy) | 2:15 | 2025-06-09 | 2025-08-26 |
 | [לופ](https://open.spotify.com/track/1ChZJDdEU5tR4ZrLeuDh5u) | [Osher Cohen](https://open.spotify.com/artist/2LUB7PhWK2j2obgSTeD3GN) | [לופ](https://open.spotify.com/album/4uWf4XvMwY5r4SQo3IVm2L) | 2:43 | 2024-09-23 | 2025-11-19 |
-| [לופ שלא נגמר](https://open.spotify.com/track/0XN0qo1SvJeiiV6yoPP85V) | [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt) | [לופ שלא נגמר](https://open.spotify.com/album/465lhGCRsrEUFKo2BLXeYl) | 2:45 | 2026-06-22 |  |
+| [לופ שלא נגמר](https://open.spotify.com/track/0XN0qo1SvJeiiV6yoPP85V) | [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt) | [לופ שלא נגמר](https://open.spotify.com/album/465lhGCRsrEUFKo2BLXeYl) | 2:45 | 2026-06-22 | 2026-12-15 |
 | [לורו פיאנה](https://open.spotify.com/track/31VLQciLv1PbK2IJUtXLgj) | [רואי אדם](https://open.spotify.com/artist/0UaHRQkfX3cJ90fsXYvjjG) | [לורו פיאנה](https://open.spotify.com/album/1l1wLBLdbKJJqeJlLheWw1) | 2:53 | 2025-12-22 | 2026-09-08 |
 | [לילה טוב](https://open.spotify.com/track/0xEyCZ6cQg3apftD06KVaA) | [אודיה](https://open.spotify.com/artist/28jEBK1RysfSUBHFofFflA) | [לילה טוב](https://open.spotify.com/album/7cLpPcxx3Nh8FsHLTZHdWU) | 2:29 | 2024-09-09 | 2024-09-24 |
 | [למה את?](https://open.spotify.com/track/7rdPtMBZmQpSBraOq8ppuI) | [ילד.](https://open.spotify.com/artist/0WfHRTAUTncteWfXm917EG) | [למה את?](https://open.spotify.com/album/4bJP264v4vbf2y7HY9bCHk) | 3:13 | 2024-07-01 | 2025-04-08 |
@@ -220,6 +220,7 @@
 | [מטורפת](https://open.spotify.com/track/7LA51LhQTW9tulMfS3IhiL) | [רואי אדם](https://open.spotify.com/artist/0UaHRQkfX3cJ90fsXYvjjG), [Zion Baruch](https://open.spotify.com/artist/5ajLY8qOxx0yfDePboRvkO) | [מטורפת](https://open.spotify.com/album/3mHNwhencSZonMCMjlKcWv) | 2:22 | 2025-04-07 | 2026-01-20 |
 | [מטריקס](https://open.spotify.com/track/0e5hr0cMGBhHkWXEoU2I26) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [מטריקס](https://open.spotify.com/album/6QgPC0fUK12U1tCHk3vIuS) | 2:57 | 2026-11-03 |  |
 | [מיליון לילות](https://open.spotify.com/track/5skSuo1jY3G5FGbWdaKD4w) | [Eden Hason](https://open.spotify.com/artist/6uQl3gu1AIXyvqCAxnc2q4), [Osher Cohen](https://open.spotify.com/artist/2LUB7PhWK2j2obgSTeD3GN) | [מיליון לילות](https://open.spotify.com/album/0lC41fDmnuJriCGbZVtBaV) | 3:14 | 2025-07-07 | 2025-08-26 |
+| [מישהו שיראה אותי באמת](https://open.spotify.com/track/5cX6kFahuM5ypMPvcWCg9t) | [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt) | [סדום](https://open.spotify.com/album/7vOhub2EdKHWlCH85rgMMV) | 2:43 | 2026-12-14 |  |
 | [מכשפה](https://open.spotify.com/track/2WDgnb44mEO7gWUtECuNLJ) | [Static](https://open.spotify.com/artist/5Ea0d3mUECVaMf8h2DTehE), [Adi Bity](https://open.spotify.com/artist/6wmkSxRAKlQl86DzjXRUMh) | [להרים](https://open.spotify.com/album/5d2zNtTFTHLMOmSZw3SFCC) | 2:18 | 2024-07-01 | 2025-01-21 |
 | [מלך אחד לעולם](https://open.spotify.com/track/3EIpvMJo4sqVVqDQx9H4Zj) | [נדב חנציס](https://open.spotify.com/artist/4ZXLucEFePscKcgUlD0Sf9) | [מלך אחד לעולם](https://open.spotify.com/album/1V9zayUbMb8n3XQvR81efN) | 3:01 | 2025-09-15 | 2025-11-11 |
 | [מלכת הדור](https://open.spotify.com/track/3U1voPJN8NBSR96Ry0WJiF) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL) | [תסמינים של פרידה](https://open.spotify.com/album/5zW2JPL3VdVwRwntUZ0F43) | 3:03 | 2025-06-16 | 2026-06-09 |
@@ -239,6 +240,7 @@
 | [נשמות צמאות](https://open.spotify.com/track/3KFaiPnUVpvwrcIjbMFKBW) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [נשמות צמאות](https://open.spotify.com/album/0qYLzHNcwvcvvdGlEDrtmx) | 2:59 | 2025-08-25 | 2026-06-23 |
 | [נתראה בגלגול הבא](https://open.spotify.com/track/5zdau2dtmOUHF3CJ3odKfb) | [ששון איפרם שאולוב](https://open.spotify.com/artist/1Wq2STGiL7ZaIHAm5jMakc) | [נתראה בגלגול הבא](https://open.spotify.com/album/0hZIVNnIHVGlopnS8xCla9) | 2:45 | 2024-07-01 | 2024-07-23 |
 | [נתתי לך בית](https://open.spotify.com/track/3p5NEImV6ChytYLOD3FMkQ) | [אופק אדנק](https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv) | [נתתי לך בית](https://open.spotify.com/album/5GfqnfAZJLSv0XDzzKsP4W) | 3:03 | 2026-09-14 |  |
+| [סדום](https://open.spotify.com/track/4OgQRAF18MN5FIfWAZgwUk) | [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt) | [סדום](https://open.spotify.com/album/7vOhub2EdKHWlCH85rgMMV) | 3:36 | 2026-12-14 |  |
 | [סוד הנעורים](https://open.spotify.com/track/3IGeTg6zodZUVUNHp7bfmk) | [young buta](https://open.spotify.com/artist/7eDcihyzgwCbWXFRJFc0MB) | [סוד הנעורים](https://open.spotify.com/album/5a7PsyCayvzgpsgfS614Ay) | 3:03 | 2026-09-14 |  |
 | [סוף סוף אני](https://open.spotify.com/track/04BEjO8G5HQM24fAvAv1cR) | [Eden Hason](https://open.spotify.com/artist/6uQl3gu1AIXyvqCAxnc2q4) | [סוף סוף אני](https://open.spotify.com/album/7bpBR9H0jZOBjuq54pHfdE) | 3:45 | 2024-11-25 | 2024-12-10 |
 | [סופרמן](https://open.spotify.com/track/0KMZESyaad48QMOmg6cYuy) | [Idan Amedi](https://open.spotify.com/artist/6Kwkb16geAot0de45IW9Ox) | [סופרמן](https://open.spotify.com/album/4PcXH3yBhSLIYupPPOyRQ8) | 4:48 | 2025-01-07 | 2025-06-10 |
@@ -276,7 +278,7 @@
 | [ראיתי עולם](https://open.spotify.com/track/17Gbwxyhsj0dznw9DSruNC) | [Omer Adam](https://open.spotify.com/artist/1IAEef07H0fd9aA8aUHUlL), [ShrekDiMC](https://open.spotify.com/artist/01r7peBt7lJhz42nE04rpM) | [ראיתי עולם](https://open.spotify.com/album/2m1EMFkXRlno32qXazTOjN) | 3:09 | 2024-07-01 | 2025-04-08 |
 | [רובים ותלתלים](https://open.spotify.com/track/5qOxJdYpngdcI4shMGYo8S) | [Tuna](https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL) | [רובים ותלתלים](https://open.spotify.com/album/2IUqqrHhooIUMDoSHvSknW) | 2:13 | 2025-06-03 | 2025-09-02 |
 | [רוז](https://open.spotify.com/track/0Wr6wZgEP1npYg0vrsWPIZ) | [Peer Tasi](https://open.spotify.com/artist/24HI9hevLjIQtj7xp2CeHs) | [רדיו שטח 2](https://open.spotify.com/album/1PWujNSVmbVLoY0CbewwWq) | 3:44 | 2024-07-01 | 2025-04-23 |
-| [רולקס וקסקט](https://open.spotify.com/track/7iepAdmAykL8gh7dYMzpsM) | [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt) | [רולקס וקסקט](https://open.spotify.com/album/4wSuACXEqtT9x2aj8dt5uE) | 3:12 | 2026-01-12 |  |
+| [רולקס וקסקט](https://open.spotify.com/track/7iepAdmAykL8gh7dYMzpsM) | [Eden Ben Zaken](https://open.spotify.com/artist/2eUKkTNZsIuZzV95DM0cbt) | [רולקס וקסקט](https://open.spotify.com/album/4wSuACXEqtT9x2aj8dt5uE) | 3:12 | 2026-01-12 | 2026-12-15 |
 | [רוצי ילדה](https://open.spotify.com/track/4QcmYhQnuOT79zUwmsAOnE) | [בן צור](https://open.spotify.com/artist/13Bny64Z0lG2BQFHhrMTPb) | [שמחה](https://open.spotify.com/album/4NOVlhjP1eEwh5Xh9mx1ic) | 3:35 | 2026-06-15 | 2026-07-07 |
 | [רוקד כל כך יפה](https://open.spotify.com/track/1vCqClcWSEiIGQ8IjkSfBd) | [ליעד מאיר](https://open.spotify.com/artist/0pv7p5CElqhjhzyPD4eXpe) | [רוקד כל כך יפה](https://open.spotify.com/album/4xpVZ6u53lUR6z7M9RtZI5) | 2:14 | 2026-10-19 |  |
 | [רוקד לי על העצב](https://open.spotify.com/track/5R2KoD3IlLRvCPHVhwdaEe) | [Mor](https://open.spotify.com/artist/0oI0Dm98K3jmtSbfTLiChX) | [רוקד לי על העצב](https://open.spotify.com/album/0RcgspZ4OvKayfaPDS1gcY) | 2:58 | 2025-05-05 | 2026-04-21 |

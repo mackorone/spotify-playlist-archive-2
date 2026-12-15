@@ -795,6 +795,28 @@
     },
     {
       "album": {
+        "name": "Bragados Y Migajeros En Vivo, Vol. 1",
+        "url": "https://open.spotify.com/album/3fT2kN1p1WmWVyWM7LBItS"
+      },
+      "artists": [
+        {
+          "name": "Codiciado",
+          "url": "https://open.spotify.com/artist/0IoWUuXfqpkfpxBRzthHU4"
+        },
+        {
+          "name": "Saul El Jaguar Alarc\u00f3n",
+          "url": "https://open.spotify.com/artist/4zDxqX7DmkPcNfXkrPuYro"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 226228,
+      "name": "El Vaso Derrama - En Vivo",
+      "url": "https://open.spotify.com/track/2omo6wQqMsKMjMR7yRG6uy"
+    },
+    {
+      "album": {
         "name": "GRAN MAESTRE II",
         "url": "https://open.spotify.com/album/2bf3cDWnJakqDGVCawuUlF"
       },
@@ -1678,7 +1700,7 @@
       ],
       "date_added": "2024-01-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 213926,
       "name": "Tal Vez Ma\u00f1ana",
       "url": "https://open.spotify.com/track/2eVmYcOm2tfW0qsVwiQcDu"

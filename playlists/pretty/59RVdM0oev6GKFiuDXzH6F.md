@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/59RVdM0oev6GKFiuDXzH6F.md) - [plain]
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-[Spinnin’ Records](https://open.spotify.com/user/spinninrecordsofficial) - 4,149 likes - 364 songs - 19 hr 19 min
+[Spinnin’ Records](https://open.spotify.com/user/spinninrecordsofficial) - 4,150 likes - 367 songs - 19 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -372,5 +372,8 @@ pretty - [cumulative](/playlists/cumulative/59RVdM0oev6GKFiuDXzH6F.md) - [plain]
 | 362 | [Lil Margarita](https://open.spotify.com/track/6zxwmoQfBMxYeCk3ExbjxO) | [Edward Yatiri](https://open.spotify.com/artist/0uu3Jv6vOI079P2R50AE4Z) | [Lil Lord EP](https://open.spotify.com/album/0y5uPC6Sat3HoFbS9C0PDL) | 6:27 |
 | 363 | [Come To Me](https://open.spotify.com/track/4898Zp4NxcjKZ5903PnFaw) | [Michael Phillip](https://open.spotify.com/artist/3xwa2Lz7e0R0wU0cNJUqji) | [Come To Me](https://open.spotify.com/album/4qPAV6hYNb9spEbAIvsWPq) | 3:54 |
 | 364 | [Toxic](https://open.spotify.com/track/4bzxaydiAyZpk6d5JWJOOJ) | [SHAY SOVA](https://open.spotify.com/artist/5CsF56OwZ5XDYzG5LDU1Uj) | [Toxic](https://open.spotify.com/album/6CmPAEwUKF8s0NeFihjwj1) | 2:45 |
+| 365 | [Cash bby](https://open.spotify.com/track/0nv1H8i8gWpwdfJvioJMOA) | [Adam Sellouk](https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq), [Blank Sense](https://open.spotify.com/artist/1mNaFNd040ikmEIjqfuYpw), [Nevve](https://open.spotify.com/artist/3RTklnRcfHgkQJwFpgOq3t) | [Gateway 02](https://open.spotify.com/album/0cCRJmDa8tVz0jchLS9T4s) | 3:16 |
+| 366 | [The Exam](https://open.spotify.com/track/5Af0AAxpwBSSWlb6IHud4X) | [David Olalla](https://open.spotify.com/artist/3qwiRCINhF7uVEukHHzwbv) | [The Exam](https://open.spotify.com/album/07tQjYBpdef7pUzoMc43KE) | 4:34 |
+| 367 | [The Exam](https://open.spotify.com/track/5Af0AAxpwBSSWlb6IHud4X) | [David Olalla](https://open.spotify.com/artist/3qwiRCINhF7uVEukHHzwbv) | [The Exam](https://open.spotify.com/album/07tQjYBpdef7pUzoMc43KE) | 4:34 |
 
-Snapshot ID: `AAASQl1RTmYBsLimdXLBuWuHxdP8tl6I`
+Snapshot ID: `AAASRTXsPkVnpelMJ86uBhnQ6TLn1WAC`

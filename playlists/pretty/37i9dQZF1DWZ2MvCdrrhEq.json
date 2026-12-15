@@ -1,12 +1,12 @@
 {
   "description": "did your boots start working?",
-  "num_followers": 80931,
+  "num_followers": 80987,
   "original_name": "Line Dance \ud83e\udd20",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADo3kxyP3AdxmQ81bA5ZID2lZLB4",
+  "snapshot_id": "AAAAAJbDhO5nmjAxZ4Bj2B/UpY2yzXOJ",
   "tracks": [
     {
       "added_at": "2026-07-17 04:00:43",
@@ -215,6 +215,26 @@
       "duration_ms": 225560,
       "name": "Country Girl (Shake It For Me)",
       "url": "https://open.spotify.com/track/0JbSghVDghtFEurrSO8JrC"
+    },
+    {
+      "added_at": "2026-12-15 17:00:37",
+      "album": {
+        "name": "LAST CALL (with honestav)",
+        "url": "https://open.spotify.com/album/7pUuqwuCeuFyn2gFZSxXMn"
+      },
+      "artists": [
+        {
+          "name": "Red Leather",
+          "url": "https://open.spotify.com/artist/2qltFRTCjw1j67Da9FR8F1"
+        },
+        {
+          "name": "honestav",
+          "url": "https://open.spotify.com/artist/5LvRazQ7EDZLfQU4HYc6XF"
+        }
+      ],
+      "duration_ms": 188122,
+      "name": "LAST CALL (with honestav)",
+      "url": "https://open.spotify.com/track/2sywJFFujhxADvx45QU7ty"
     },
     {
       "added_at": "2026-07-17 04:00:43",

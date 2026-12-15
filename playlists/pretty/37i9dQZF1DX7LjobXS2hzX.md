@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX7LjobXS2hzX.md) - [plain]
 
 > Voici les hits du moment avec Justice
 
-[Spotify](https://open.spotify.com/user/spotify) - 142,144 likes - 50 songs - 2 hr 40 min
+[Spotify](https://open.spotify.com/user/spotify) - 142,139 likes - 50 songs - 2 hr 40 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [My Only Vice \(feat\. The Weeknd\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4y7O0hMC3IlGnTrORMxj9f) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [My Only Vice \(feat\. The Weeknd\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/45njppkfSKl8oSeC8FDWQs) | 4:59 |
+| 1 | [My Only Vice \[From GTAVI: Original Score\]](https://open.spotify.com/track/4y7O0hMC3IlGnTrORMxj9f) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [My Only Vice \[From GTAVI: Original Score\]](https://open.spotify.com/album/45njppkfSKl8oSeC8FDWQs) | 4:59 |
 | 2 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 3 | [Tchiki](https://open.spotify.com/track/7FvDOSOwRhyaQL8diP1dGP) | [Aya Nakamura](https://open.spotify.com/artist/7IlRNXHjoOCgEAWN5qYksg) | [Destinée Supremacy](https://open.spotify.com/album/7Ms8YCAXjDFwICEdVlbs5I) | 2:19 |
 | 4 | [Housewife](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | [Housewife](https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl) | 3:28 |

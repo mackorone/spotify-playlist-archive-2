@@ -7737,6 +7737,28 @@
     },
     {
       "album": {
+        "name": "Nee Nee Nee Valle (From \"Metro Lover\")",
+        "url": "https://open.spotify.com/album/5lb6K1mNKDhJpKJtxrWHZF"
+      },
+      "artists": [
+        {
+          "name": "Bheems Ceciroleo",
+          "url": "https://open.spotify.com/artist/0L5f9aJIaxQXTipZ7uQYiC"
+        },
+        {
+          "name": "Suresh Gangula",
+          "url": "https://open.spotify.com/artist/3BzOPKZs10Ov6IOg5m9d01"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 197938,
+      "name": "Nee Nee Nee Valle (From \"Metro Lover\")",
+      "url": "https://open.spotify.com/track/227ProKAgBXFemktBIYpRy"
+    },
+    {
+      "album": {
         "name": "Nee Parichayam Nee Parichayam (From \"Tortoise - Telugu\")",
         "url": "https://open.spotify.com/album/27VcP7d64f3l8o2HShF2kr"
       },
@@ -9230,7 +9252,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 210975,
       "name": "Olammo Vagalaadi (From \"Sigma\") (Telugu)",
       "url": "https://open.spotify.com/track/5TvLgpEtmfAnmqIyhD8LVy"
@@ -10327,6 +10349,32 @@
     },
     {
       "album": {
+        "name": "Premanayyana (From \"Moonwalk\")",
+        "url": "https://open.spotify.com/album/20MKednnanus84uEHfRvVQ"
+      },
+      "artists": [
+        {
+          "name": "Adithya RK",
+          "url": "https://open.spotify.com/artist/2AQwMDyDvgpZcHLITOpgpm"
+        },
+        {
+          "name": "A.R. Rahman",
+          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
+        },
+        {
+          "name": "Rakendu Mouli",
+          "url": "https://open.spotify.com/artist/2wBKMv1ci10ht9OqJzJBg8"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161870,
+      "name": "Premanayyana (From \"Moonwalk\")",
+      "url": "https://open.spotify.com/track/3pYzz4RGAXUonRrQhJm4Xq"
+    },
+    {
+      "album": {
         "name": "Premante Manadhe Antu (From \"Thellakaagitham\")",
         "url": "https://open.spotify.com/album/510FVyIVtb17uWrohMLq0t"
       },
@@ -10684,7 +10732,7 @@
       ],
       "date_added": "2026-08-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 173100,
       "name": "Romanchakam - Title Track (From \"Romanchakam\")",
       "url": "https://open.spotify.com/track/3PCW9juB6Ilyuf91mWKYjK"

@@ -2092,7 +2092,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 133913,
       "name": "Ai Beb\u00ea",
       "url": "https://open.spotify.com/track/1tBccUSs900N2FRmoYXchz"
@@ -2430,7 +2430,7 @@
       ],
       "date_added": "2026-12-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 242946,
       "name": "Al\u00e9m da Cama - Ao Vivo",
       "url": "https://open.spotify.com/track/6VPqojnj9rfimR9NOwVnKZ"
@@ -7902,6 +7902,36 @@
     {
       "album": {
         "name": "Carn\u00edvoro",
+        "url": "https://open.spotify.com/album/5y2H6uQ5COt5MaWqePGjpM"
+      },
+      "artists": [
+        {
+          "name": "Mc Jacare\u0301",
+          "url": "https://open.spotify.com/artist/6qrqAYlS6lUj2BVXax7SZW"
+        },
+        {
+          "name": "Mc Lele JP",
+          "url": "https://open.spotify.com/artist/1mV9h1AwhRXSjBFcYpajgY"
+        },
+        {
+          "name": "Mc Neg\u00e3o Original",
+          "url": "https://open.spotify.com/artist/4LHTgACY32k94VDjenF0nP"
+        },
+        {
+          "name": "DJ Japa NK",
+          "url": "https://open.spotify.com/artist/1bpnl8qbR9GxmiNlkEufW6"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 216000,
+      "name": "Carn\u00edvoro",
+      "url": "https://open.spotify.com/track/0rsaptCBuYsIU32purNJ4s"
+    },
+    {
+      "album": {
+        "name": "Carn\u00edvoro",
         "url": "https://open.spotify.com/album/1Wytj2S8Of5HMUmOJN1ULa"
       },
       "artists": [
@@ -7924,7 +7954,7 @@
       ],
       "date_added": "2026-02-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 216000,
       "name": "Carn\u00edvoro",
       "url": "https://open.spotify.com/track/65aH3l8LEmRp3HuH5XpKoH"
@@ -16721,6 +16751,24 @@
     },
     {
       "album": {
+        "name": "Fogo e Gasolina / Fala Baixinho",
+        "url": "https://open.spotify.com/album/6E52saw4YWMckePyBE7e6H"
+      },
+      "artists": [
+        {
+          "name": "Diggo",
+          "url": "https://open.spotify.com/artist/05OVRDpkoBtLlLOOsieTiu"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163600,
+      "name": "Fogo e Gasolina / Fala Baixinho",
+      "url": "https://open.spotify.com/track/1wE8UKXro5pIbRXQm0AOkl"
+    },
+    {
+      "album": {
         "name": "Intenso, Vol. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/4fDZQ3XWcJpwqOhJen5ZjQ"
       },
@@ -20682,7 +20730,7 @@
       ],
       "date_added": "2026-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 133636,
       "name": "Lembran\u00e7a Boa",
       "url": "https://open.spotify.com/track/34Kc1t0lNHHH0OYIvFCWFh"
@@ -29660,7 +29708,7 @@
       ],
       "date_added": "2025-10-18",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 192367,
       "name": "P do Pecado - Ao Vivo",
       "url": "https://open.spotify.com/track/38Ps9Kui6qJjpVqdBOfN5M"
@@ -34480,8 +34528,8 @@
           "url": "https://open.spotify.com/artist/1zEo6Fk1iaaOYFlFPBHCFn"
         },
         {
-          "name": "MC Mari",
-          "url": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
+          "name": "Mc Don Juan",
+          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
         },
         {
           "name": "Sofia Reis",
@@ -34492,8 +34540,8 @@
           "url": "https://open.spotify.com/artist/1n4E2Ua058VwEmX9oC4B7Y"
         },
         {
-          "name": "Mc Don Juan",
-          "url": "https://open.spotify.com/artist/7Lmrb6KcIzfkmgbtokjsAL"
+          "name": "MC Mari",
+          "url": "https://open.spotify.com/artist/2AdUWxNm17kkGZiPGuorth"
         },
         {
           "name": "Panda",
@@ -42466,7 +42514,7 @@
       ],
       "date_added": "2026-03-26",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 162580,
       "name": "Tubar\u00f5es - Ao Vivo",
       "url": "https://open.spotify.com/track/3JojUdNlifAfB5J9dLvJ9H"

@@ -3169,6 +3169,28 @@
     },
     {
       "album": {
+        "name": "\u6781\u9650\u59d4\u6258",
+        "url": "https://open.spotify.com/album/74Y0dW8JxYd5lvohIVLv8x"
+      },
+      "artists": [
+        {
+          "name": "S\u0101n-Z",
+          "url": "https://open.spotify.com/artist/4Ep9NXSZDTJzz6BIv24p5x"
+        },
+        {
+          "name": "HOYO-MiX",
+          "url": "https://open.spotify.com/artist/2YvlK6lKiKVjXxsjvNbnqg"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 126705,
+      "name": "60%\u7684\u65e5\u5e38\u00b7\u60a0\u95f2",
+      "url": "https://open.spotify.com/track/2x1f1wQ44DBL4AjQRmf0ZB"
+    },
+    {
+      "album": {
         "name": "Fetty Wap (Deluxe)",
         "url": "https://open.spotify.com/album/2gKQvajkEEaDtkqJ8FJ4uw"
       },
@@ -25310,6 +25332,24 @@
       "duration_ms": 100113,
       "name": "Choir's Cypher",
       "url": "https://open.spotify.com/track/3D8pUkq4XyI8nfB9gftbP8"
+    },
+    {
+      "album": {
+        "name": "Happy Birthday",
+        "url": "https://open.spotify.com/album/5uQ0e1loxV2LcIIQRw0crF"
+      },
+      "artists": [
+        {
+          "name": "Finn Wolfhard",
+          "url": "https://open.spotify.com/artist/2nmWcAqQtfgNp8Kpixa2CG"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162635,
+      "name": "Choose the latter",
+      "url": "https://open.spotify.com/track/28pc8L2UVMdbh4XN0DRqBR"
     },
     {
       "album": {

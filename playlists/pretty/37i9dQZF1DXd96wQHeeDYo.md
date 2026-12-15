@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd96wQHeeDYo.md) - [plain]
 
 > Tu táta tu tatá..\. el beat del funk de Brasil para el mundo\. Cover: Pedro Sampaio, Kenia Os
 
-[Spotify](https://open.spotify.com/user/spotify) - 96,967 likes - 77 songs - 3 hr 19 min
+[Spotify](https://open.spotify.com/user/spotify) - 96,974 likes - 77 songs - 3 hr 19 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [KINKY](https://open.spotify.com/track/5nzJwpQA2DiUfvNeWLp91b) | [PEDRO SAMPAIO](https://open.spotify.com/artist/5wbf52LA6kcaboHSN6NEF1), [Kenia Os](https://open.spotify.com/artist/31VFEohvhOUKrtAONEBhMG) | [KINKY](https://open.spotify.com/album/2P3o7T3rBrFKd5i8wkIssO) | 2:03 |
-| 2 | [Pa que Hablen](https://open.spotify.com/track/5qk8tnpuiGABagE2bbxbkx) | [Tropa do Bruxo](https://open.spotify.com/artist/4s3lxX76LwxzMdQEAFYdzv), [Raíssa Real](https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk), [Neomai](https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz), [New Religion Lab](https://open.spotify.com/artist/3MlMygM5FWRuDjw6r8rD9v), [Ronny Leon](https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt) | [Pa que Hablen](https://open.spotify.com/album/67J1SFF5SHzKXuM8cvZHbh) | 3:39 |
+| 2 | [Pa que Hablen](https://open.spotify.com/track/5qk8tnpuiGABagE2bbxbkx) | [Tropa do Bruxo](https://open.spotify.com/artist/4s3lxX76LwxzMdQEAFYdzv), [Neomai](https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz), [Raíssa Real](https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk), [New Religion Lab](https://open.spotify.com/artist/3FayFYiIxVvB8JkZrhAVoC), [Ronny Leon](https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt) | [Pa que Hablen](https://open.spotify.com/album/67J1SFF5SHzKXuM8cvZHbh) | 3:39 |
 | 3 | [Só só só só](https://open.spotify.com/track/0zxD829aNQjg2YeajDJOYc) | [TRZ](https://open.spotify.com/artist/7cLUwy0R7N8q1YSjHYZdrU), [Mc Rd](https://open.spotify.com/artist/6ugw7JCu0AG7txRcRAxU8d), [DINASTICA](https://open.spotify.com/artist/7sAHzDSvItILeoOcxqZSL3) | [Só só só só](https://open.spotify.com/album/2EKR6iHD5BmsoyEmgVcc30) | 2:08 |
 | 4 | [QUE TE DUELA](https://open.spotify.com/track/20JAeubvSh4HCKBGKl8ULT) | [Snow Tha Product](https://open.spotify.com/artist/3p3jPcp8b7WL9XYj4xlsWj) | [Next Time, Believe Me](https://open.spotify.com/album/0G5y7kWpfY0PiAkajU6rqP) | 2:22 |
 | 5 | [TAPA LA CARA](https://open.spotify.com/track/5RFLmBGJbcD5nFHFYA3FXo) | [Ponte Perro](https://open.spotify.com/artist/2I223MQt4d0n5rhwLdlEq5) | [TAPA LA CARA](https://open.spotify.com/album/3ALiOmVFZ2TZbngtuaTk3A) | 2:40 |

@@ -4,7 +4,7 @@
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/4HufFwx26dfH0EUhqhcEVO">Ali Stone</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-80 songs - 3 hr 33 min
+81 songs - 3 hr 36 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -78,6 +78,7 @@
 | [Sálvese Quien Pueda](https://open.spotify.com/track/63cyzAm47XoWmI80RapQ9B) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv), [Art House](https://open.spotify.com/artist/65SyY0PScxCW4QwaFjcz47) | [Sálvese Quien Pueda](https://open.spotify.com/album/0wGSBnHW3QjMmuJotJNXxV) | 2:42 | 2024-09-05 |  |
 | [Sólo Sígueme](https://open.spotify.com/track/0A8f5BpghoCmenTJpDOAMO) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv), [Raniero Palm](https://open.spotify.com/artist/3jOXRP2j4oaCLUmHZJp9Qu) | [Sexto Sentido](https://open.spotify.com/album/2i1KFGoNAsZCNmCvZBEGzw) | 3:03 | 2024-09-05 |  |
 | [Te Acostumbraste](https://open.spotify.com/track/6naboeDcjnrAwy0E3JKZdB) | [Camila Fernández](https://open.spotify.com/artist/52Y9UQWlCoArmqJVFwaR2Q) | [Vulnerable](https://open.spotify.com/album/5S5dZ1YxS2JLDHDxjH3ZVD) | 2:37 | 2024-09-05 |  |
+| [The Pull](https://open.spotify.com/track/1qaGDm7JuWdeD4BmnULfZb) | [Push\-Up Bra LA](https://open.spotify.com/artist/2YKMGgTyZVHwY4tVHDiGZv), [Amplify Arts Project](https://open.spotify.com/artist/648R93cIDoVN531ZPNWr4i), [Hayden Sandefur](https://open.spotify.com/artist/5vOa2m0FRYGYxzU4qPYOt6), [Audrey Cymone](https://open.spotify.com/artist/67Xyo7T21hIUHP1O5G2Eaf), [Rina Berardinelli](https://open.spotify.com/artist/7tx0odfmsLarnUSC8TjSf4) | [Doll Parts](https://open.spotify.com/album/31GEBlnOXEMTRgbotvZC4h) | 3:04 | 2026-12-14 |  |
 | [The Sweetest Death is Loving You](https://open.spotify.com/track/5pEqp6Ob9ZNvYB4zboPUNU) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [The Sweetest Death is Loving You](https://open.spotify.com/album/7qcXa7Z5KFsdKvqEqiYSzN) | 2:52 | 2024-09-05 |  |
 | [The Tentorio Twins](https://open.spotify.com/track/5o3uPEXlloDfPxFxU1sl3P) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:18 | 2024-09-05 |  |
 | [The Time Has Come \- Vocal Mix](https://open.spotify.com/track/1CbEemaoVZlSZzGbCyghc2) | [Ali Stone](https://open.spotify.com/artist/4dB1htx5tpskk0FQq8TnOv) | [Demental \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/1pmeZveXB2zkonPzgnEc5w) | 2:55 | 2024-09-05 |  |

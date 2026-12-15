@@ -64,7 +64,7 @@
       ],
       "date_added": "2024-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 201750,
       "name": "48 Horas",
       "url": "https://open.spotify.com/track/64LyZmq9ovBu6GrDOhtf2m"
@@ -533,6 +533,24 @@
     },
     {
       "album": {
+        "name": "Las Que Nunca Fallan (En Vivo)",
+        "url": "https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj"
+      },
+      "artists": [
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144899,
+      "name": "C\u00f3mo te extra\u00f1o mi amor - En Vivo",
+      "url": "https://open.spotify.com/track/4ljekNTK6RgWucPaf34n6U"
+    },
+    {
+      "album": {
         "name": "PDE",
         "url": "https://open.spotify.com/album/1dyaVG9mr6sHveJI0RWaUT"
       },
@@ -966,7 +984,7 @@
       ],
       "date_added": "2024-08-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 128739,
       "name": "Loko",
       "url": "https://open.spotify.com/track/6MsbMIHQL3ZM6RUWb2F8tU"
@@ -1938,6 +1956,24 @@
       "duration_ms": 156038,
       "name": "Te Acordar\u00e1s De M\u00ed",
       "url": "https://open.spotify.com/track/7Jt0TPSVkYr8Asy4Cms1XR"
+    },
+    {
+      "album": {
+        "name": "Las Que Nunca Fallan (En Vivo)",
+        "url": "https://open.spotify.com/album/7bwficV3IKj6jstVWCDYaj"
+      },
+      "artists": [
+        {
+          "name": "Los Primos del Este",
+          "url": "https://open.spotify.com/artist/5MEewKjCN4Dw20OFV2IGMo"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 161000,
+      "name": "Te Amo - En Vivo",
+      "url": "https://open.spotify.com/track/5SZAsQzhboaN945CsDaFCz"
     },
     {
       "album": {

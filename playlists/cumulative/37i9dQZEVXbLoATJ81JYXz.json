@@ -4130,7 +4130,7 @@
       ],
       "date_added": "2026-10-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 178822,
       "name": "Babydoll",
       "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
@@ -20658,7 +20658,7 @@
       ],
       "date_added": "2024-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 173618,
       "name": "God jul - Feliz Navidad",
       "url": "https://open.spotify.com/track/7ewiV3hVXdDG1AdXEeh4sg"
@@ -22982,7 +22982,7 @@
       ],
       "date_added": "2023-12-23",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-02",
+      "date_removed": null,
       "duration_ms": 148253,
       "name": "Hej mitt vinterland",
       "url": "https://open.spotify.com/track/6zsRlxuaMDtffiAk9FtkUg"
@@ -35008,7 +35008,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 182121,
       "name": "Mayday",
       "url": "https://open.spotify.com/track/7vIfj1zbmxoJpfByPsLAfa"
@@ -39360,7 +39360,7 @@
       ],
       "date_added": "2021-11-30",
       "date_added_asterisk": false,
-      "date_removed": "2025-12-28",
+      "date_removed": null,
       "duration_ms": 251826,
       "name": "O helga natt",
       "url": "https://open.spotify.com/track/0XoGiZY2XtBW5qXB3ZzZOX"
@@ -45280,6 +45280,28 @@
       "duration_ms": 141813,
       "name": "Sankta Lucia",
       "url": "https://open.spotify.com/track/5ErxWx9p1ReydTb0HTF57t"
+    },
+    {
+      "album": {
+        "name": "Tusen juleljus - Welcome to a Lucia and Christmas Concert",
+        "url": "https://open.spotify.com/album/3moZNPbxbaiEfEwTyql8K9"
+      },
+      "artists": [
+        {
+          "name": "Adolf Fredriks Musikklasser",
+          "url": "https://open.spotify.com/artist/60BNhPmsrBop6PQv3QnZH0"
+        },
+        {
+          "name": "Stockholms Musikgymnasium",
+          "url": "https://open.spotify.com/artist/2yIT3M6w5A00AfUoM7uAE0"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145906,
+      "name": "Sankta Lucia",
+      "url": "https://open.spotify.com/track/5EmV5uL3T4rSUUvYBGhg5J"
     },
     {
       "album": {

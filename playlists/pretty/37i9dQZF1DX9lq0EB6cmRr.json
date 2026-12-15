@@ -1,6 +1,6 @@
 {
   "description": "Discover the latest Korean classical & new age music! (Cover: Denis Sungho) \ucd5c\uc2e0 \ud55c\uad6d \ud074\ub798\uc2dd\uacfc \ub274\uc5d0\uc774\uc9c0 \ud2b8\ub799\ub4e4\uc744 \ub9cc\ub098\ubcf4\uc138\uc694!",
-  "num_followers": 6005,
+  "num_followers": 6009,
   "original_name": "Classics Korea",
   "owner": {
     "name": "Spotify",
@@ -587,6 +587,22 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
+        "name": "Will You Be My Home",
+        "url": "https://open.spotify.com/album/13yLpvNzqweJpCr8qESF9R"
+      },
+      "artists": [
+        {
+          "name": "Danny Koo",
+          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
+        }
+      ],
+      "duration_ms": 210653,
+      "name": "Will You Be My Home",
+      "url": "https://open.spotify.com/track/3DyrC9aI6gvoi8FxTi9J1z"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
         "name": "Chopin: \u00c9tudes, Opp. 10 & 25",
         "url": "https://open.spotify.com/album/65tTkPhfEt17nOy0nxSc3S"
       },
@@ -600,25 +616,9 @@
           "url": "https://open.spotify.com/artist/2bISdi2DpR6ApPu2Tkxlyz"
         }
       ],
-      "duration_ms": 154333,
-      "name": "12 Etudes, Op. 10: No. 12 in C Minor \"Revolutionary\"",
-      "url": "https://open.spotify.com/track/2TDbO42FkShXZI55HghNOo"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
-        "name": "Will You Be My Home",
-        "url": "https://open.spotify.com/album/13yLpvNzqweJpCr8qESF9R"
-      },
-      "artists": [
-        {
-          "name": "Danny Koo",
-          "url": "https://open.spotify.com/artist/4M76P0tK97Ia9zTOz8wWOn"
-        }
-      ],
-      "duration_ms": 210653,
-      "name": "Will You Be My Home",
-      "url": "https://open.spotify.com/track/3DyrC9aI6gvoi8FxTi9J1z"
+      "duration_ms": 136200,
+      "name": "12 Etudes, Op. 25: No. 1 in A-Flat Major \"Aeolian Harp\"",
+      "url": "https://open.spotify.com/track/27Tl9HCe5JKqqKVD9Mko3l"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -739,42 +739,6 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "Everything",
-        "url": "https://open.spotify.com/album/2VbSyjUBGixRXr1QURxD5W"
-      },
-      "artists": [
-        {
-          "name": "Forestella",
-          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
-        }
-      ],
-      "duration_ms": 264293,
-      "name": "Everything",
-      "url": "https://open.spotify.com/track/2vXI9sQua5IV38JvFSosZd"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
-        "name": "Tchaikovsky: The Seasons, Op. 37a: VI. June. Barcarolle. Andante cantabile",
-        "url": "https://open.spotify.com/album/25KeyQtjAwl8njykS7asXJ"
-      },
-      "artists": [
-        {
-          "name": "Pyotr Ilyich Tchaikovsky",
-          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
-        },
-        {
-          "name": "Yunchan Lim",
-          "url": "https://open.spotify.com/artist/2bISdi2DpR6ApPu2Tkxlyz"
-        }
-      ],
-      "duration_ms": 289546,
-      "name": "The Seasons, Op. 37a: VI. June. Barcarolle. Andante cantabile",
-      "url": "https://open.spotify.com/track/0oFg73fKARa42c6WFb4a65"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
         "name": "Beethoven, Isang Yun, Barber (Live)",
         "url": "https://open.spotify.com/album/3jwobJu2gfscIyepVtguSX"
       },
@@ -799,6 +763,42 @@
       "duration_ms": 613480,
       "name": "Piano Concerto No. 5 in E-Flat Major, Op. 73 \"Emperor\": III. Rondo. Allegro - Live",
       "url": "https://open.spotify.com/track/64YlvQ5riWGzZVVe71AFtQ"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
+        "name": "Tchaikovsky: The Seasons, Op. 37a: VI. June. Barcarolle. Andante cantabile",
+        "url": "https://open.spotify.com/album/25KeyQtjAwl8njykS7asXJ"
+      },
+      "artists": [
+        {
+          "name": "Pyotr Ilyich Tchaikovsky",
+          "url": "https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA"
+        },
+        {
+          "name": "Yunchan Lim",
+          "url": "https://open.spotify.com/artist/2bISdi2DpR6ApPu2Tkxlyz"
+        }
+      ],
+      "duration_ms": 289546,
+      "name": "The Seasons, Op. 37a: VI. June. Barcarolle. Andante cantabile",
+      "url": "https://open.spotify.com/track/0oFg73fKARa42c6WFb4a65"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
+        "name": "Everything",
+        "url": "https://open.spotify.com/album/2VbSyjUBGixRXr1QURxD5W"
+      },
+      "artists": [
+        {
+          "name": "Forestella",
+          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
+        }
+      ],
+      "duration_ms": 264293,
+      "name": "Everything",
+      "url": "https://open.spotify.com/track/2vXI9sQua5IV38JvFSosZd"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -851,22 +851,6 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "Unfinished",
-        "url": "https://open.spotify.com/album/58rrDckn6OfNw3dDyeUHvz"
-      },
-      "artists": [
-        {
-          "name": "Forestella",
-          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
-        }
-      ],
-      "duration_ms": 321133,
-      "name": "Snow Globe",
-      "url": "https://open.spotify.com/track/1l0MptcWp4W8iqwtzX4ZmF"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
         "name": "PASSIONE",
         "url": "https://open.spotify.com/album/1QCvPuhXWsttZrcmXd1nAu"
       },
@@ -879,6 +863,22 @@
       "duration_ms": 241013,
       "name": "L'amore Si Muove",
       "url": "https://open.spotify.com/track/1duxzoL5kKueRRnpYkiUil"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
+        "name": "Unfinished",
+        "url": "https://open.spotify.com/album/58rrDckn6OfNw3dDyeUHvz"
+      },
+      "artists": [
+        {
+          "name": "Forestella",
+          "url": "https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8"
+        }
+      ],
+      "duration_ms": 321133,
+      "name": "Snow Globe",
+      "url": "https://open.spotify.com/track/1l0MptcWp4W8iqwtzX4ZmF"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1207,26 +1207,6 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "It's okay (Orchestra Version) - SM CLASSICS X ARTIST",
-        "url": "https://open.spotify.com/album/0WRvNg8dwyvCP0UKgyaNCg"
-      },
-      "artists": [
-        {
-          "name": "RYEOWOOK",
-          "url": "https://open.spotify.com/artist/0fwfMuz3AmWRy2pyM5fDRo"
-        },
-        {
-          "name": "SM Classics TOWN Orchestra",
-          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
-        }
-      ],
-      "duration_ms": 280687,
-      "name": "It's okay - Orchestra Version",
-      "url": "https://open.spotify.com/track/6YLTwDwqYnHrAK5h8PMbSL"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
         "name": "Letters",
         "url": "https://open.spotify.com/album/65u4wYlCAV0WsfJ5k8lhHn"
       },
@@ -1243,6 +1223,26 @@
       "duration_ms": 299167,
       "name": "Stanley Myers : Cavatina",
       "url": "https://open.spotify.com/track/01GZqoFssNsVDz9CRzLNJ3"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
+        "name": "It's okay (Orchestra Version) - SM CLASSICS X ARTIST",
+        "url": "https://open.spotify.com/album/0WRvNg8dwyvCP0UKgyaNCg"
+      },
+      "artists": [
+        {
+          "name": "RYEOWOOK",
+          "url": "https://open.spotify.com/artist/0fwfMuz3AmWRy2pyM5fDRo"
+        },
+        {
+          "name": "SM Classics TOWN Orchestra",
+          "url": "https://open.spotify.com/artist/5uv1gQAOE14WiuRMvqfesF"
+        }
+      ],
+      "duration_ms": 280687,
+      "name": "It's okay - Orchestra Version",
+      "url": "https://open.spotify.com/track/6YLTwDwqYnHrAK5h8PMbSL"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1579,6 +1579,22 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
+        "name": "Anchor",
+        "url": "https://open.spotify.com/album/6r6Hp8DvgSe72YiOCjTsUN"
+      },
+      "artists": [
+        {
+          "name": "LA POEM",
+          "url": "https://open.spotify.com/artist/0FnUIVrcXuabu4ec2Wu1tG"
+        }
+      ],
+      "duration_ms": 235160,
+      "name": "Anchor",
+      "url": "https://open.spotify.com/track/0MMBIESr9bIUSq18evg5Sh"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
         "name": "Modern Cello",
         "url": "https://open.spotify.com/album/4ofOUfKLp3RsIH9fdpgXL4"
       },
@@ -1595,22 +1611,6 @@
       "duration_ms": 305000,
       "name": "Us, then",
       "url": "https://open.spotify.com/track/0VuQ9J9lpFdLAaQzKzBtRX"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
-        "name": "Anchor",
-        "url": "https://open.spotify.com/album/6r6Hp8DvgSe72YiOCjTsUN"
-      },
-      "artists": [
-        {
-          "name": "LA POEM",
-          "url": "https://open.spotify.com/artist/0FnUIVrcXuabu4ec2Wu1tG"
-        }
-      ],
-      "duration_ms": 235160,
-      "name": "Anchor",
-      "url": "https://open.spotify.com/track/0MMBIESr9bIUSq18evg5Sh"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1863,18 +1863,22 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "Esthesia",
-        "url": "https://open.spotify.com/album/09PNC6kLYjYD6spmPc3dbH"
+        "name": "Remembering That Time",
+        "url": "https://open.spotify.com/album/4t169pzs8XwsLblqQ1Pfhy"
       },
       "artists": [
         {
-          "name": "jung jaeil",
-          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
+          "name": "Jung Hwan Ho",
+          "url": "https://open.spotify.com/artist/04uSLKMyRP1TSXa46Rione"
+        },
+        {
+          "name": "Jisoo Sohn",
+          "url": "https://open.spotify.com/artist/3XgJe3mjSMAKFB6jIHsj0V"
         }
       ],
-      "duration_ms": 243640,
-      "name": "Esthesia",
-      "url": "https://open.spotify.com/track/1mvEfhUAcAp696WII9S24W"
+      "duration_ms": 267986,
+      "name": "Remembering That Time",
+      "url": "https://open.spotify.com/track/7x9ycPYAFFqQ8o2AnBO9Kb"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1895,22 +1899,18 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "Remembering That Time",
-        "url": "https://open.spotify.com/album/4t169pzs8XwsLblqQ1Pfhy"
+        "name": "Esthesia",
+        "url": "https://open.spotify.com/album/09PNC6kLYjYD6spmPc3dbH"
       },
       "artists": [
         {
-          "name": "Jung Hwan Ho",
-          "url": "https://open.spotify.com/artist/04uSLKMyRP1TSXa46Rione"
-        },
-        {
-          "name": "Jisoo Sohn",
-          "url": "https://open.spotify.com/artist/3XgJe3mjSMAKFB6jIHsj0V"
+          "name": "jung jaeil",
+          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
         }
       ],
-      "duration_ms": 267986,
-      "name": "Remembering That Time",
-      "url": "https://open.spotify.com/track/7x9ycPYAFFqQ8o2AnBO9Kb"
+      "duration_ms": 243640,
+      "name": "Esthesia",
+      "url": "https://open.spotify.com/track/1mvEfhUAcAp696WII9S24W"
     },
     {
       "added_at": "2026-11-27 05:52:19",
@@ -1947,30 +1947,6 @@
     {
       "added_at": "2026-11-27 05:52:19",
       "album": {
-        "name": "psalms",
-        "url": "https://open.spotify.com/album/4Ktg38RHv8ILmXSjaQPqMX"
-      },
-      "artists": [
-        {
-          "name": "jung jaeil",
-          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
-        },
-        {
-          "name": "Jung Eun Hye",
-          "url": "https://open.spotify.com/artist/616kilzy3c6aaHmiEoSrp1"
-        },
-        {
-          "name": "Budapest Scoring Orchestra and Choir",
-          "url": "https://open.spotify.com/artist/3NZvimFMfoIm2D6SLCT8PJ"
-        }
-      ],
-      "duration_ms": 254226,
-      "name": "his days are like a passing shadow I",
-      "url": "https://open.spotify.com/track/5AVrdzGQuarou1dHpnqJqQ"
-    },
-    {
-      "added_at": "2026-11-27 05:52:19",
-      "album": {
         "name": "Dear Forest",
         "url": "https://open.spotify.com/album/1UZRA9X3koYXeUFskB6we3"
       },
@@ -2003,6 +1979,30 @@
       "duration_ms": 41733,
       "name": "Variations on a Theme of Corelli, Op. 42: Var. 1. Poco pi\u00f9 mosso",
       "url": "https://open.spotify.com/track/0N6gEgu138TistgGvFFaeW"
+    },
+    {
+      "added_at": "2026-11-27 05:52:19",
+      "album": {
+        "name": "psalms",
+        "url": "https://open.spotify.com/album/4Ktg38RHv8ILmXSjaQPqMX"
+      },
+      "artists": [
+        {
+          "name": "jung jaeil",
+          "url": "https://open.spotify.com/artist/34J5kKR5szbJ5fGK7f8HCU"
+        },
+        {
+          "name": "Jung Eun Hye",
+          "url": "https://open.spotify.com/artist/616kilzy3c6aaHmiEoSrp1"
+        },
+        {
+          "name": "Budapest Scoring Orchestra and Choir",
+          "url": "https://open.spotify.com/artist/3NZvimFMfoIm2D6SLCT8PJ"
+        }
+      ],
+      "duration_ms": 254226,
+      "name": "his days are like a passing shadow I",
+      "url": "https://open.spotify.com/track/5AVrdzGQuarou1dHpnqJqQ"
     },
     {
       "added_at": "2026-11-27 05:52:19",

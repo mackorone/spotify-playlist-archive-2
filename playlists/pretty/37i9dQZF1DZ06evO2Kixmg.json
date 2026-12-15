@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 245436,
+  "num_followers": 245728,
   "original_name": "This Is Don Toliver",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAACpjW7eAwOQJ6i/Rb3BA7MJ",
+  "snapshot_id": "ax3gAAAAAAA0KAldAYoXWqJiQ9wQGguG",
   "tracks": [
     {
       "added_at": null,
@@ -198,11 +198,15 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Roy Blair",
+          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
         }
       ],
-      "duration_ms": 147153,
-      "name": "$100,000,000",
-      "url": "https://open.spotify.com/track/2dOVZMi5IdroToRUyyJFjl"
+      "duration_ms": 135384,
+      "name": "CENTERSTAGE (feat. Roy Blair)",
+      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
     },
     {
       "added_at": null,
@@ -243,6 +247,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Party With The Boys",
+        "url": "https://open.spotify.com/album/5Ei8O7C8Fa5oXZTNB166Sf"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        }
+      ],
+      "duration_ms": 155492,
+      "name": "Party With The Boys",
+      "url": "https://open.spotify.com/track/5d2Sj3lMKJFefwU26GInQu"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "NITROUS",
         "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
       },
@@ -250,15 +270,11 @@
         {
           "name": "Don Toliver",
           "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        },
-        {
-          "name": "Roy Blair",
-          "url": "https://open.spotify.com/artist/6Sa4YbwEdGlfVSJMF1Lp67"
         }
       ],
-      "duration_ms": 135384,
-      "name": "CENTERSTAGE (feat. Roy Blair)",
-      "url": "https://open.spotify.com/track/2i5lgqIvDL1zbt4csn7QLB"
+      "duration_ms": 147153,
+      "name": "$100,000,000",
+      "url": "https://open.spotify.com/track/2dOVZMi5IdroToRUyyJFjl"
     },
     {
       "added_at": null,
@@ -715,22 +731,6 @@
       "duration_ms": 147706,
       "name": "BANDIT",
       "url": "https://open.spotify.com/track/0PHrcmOtDE89ew4vVEaD7S"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Party With The Boys",
-        "url": "https://open.spotify.com/album/1HIb3KEXP8jCvmj4phNgpM"
-      },
-      "artists": [
-        {
-          "name": "Don Toliver",
-          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-        }
-      ],
-      "duration_ms": 155492,
-      "name": "Party With The Boys",
-      "url": "https://open.spotify.com/track/2bhHdAXJLKsm9qWSW2UsEv"
     }
   ],
   "unique_name": "This Is Don Toliver",

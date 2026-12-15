@@ -4,7 +4,7 @@
 
 > African Praise music taking you all the way up!
 
-1,200 songs - 3 day 8 hr 22 min
+1,201 songs - 3 day 8 hr 24 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -463,6 +463,7 @@
 | [Hosanna](https://open.spotify.com/track/0H1Jd2NNq80u7xF7FzyJtn) | [KODA](https://open.spotify.com/artist/5nCnnoitr6BO4g5sEIEDkB) | [Hosanna](https://open.spotify.com/album/64p2ahUYDuum6CrFPSlmnV) | 5:21 | 2023-04-06 | 2025-02-28 |
 | [Hosannah](https://open.spotify.com/track/1sod8CbyyR367ZVZhNtjCc) | [KOJO JEGGA](https://open.spotify.com/artist/6voGCtElqW1hiDghZi1Fz1), [Broda Harrison](https://open.spotify.com/artist/1Jcdhjzaz05RRGus6usY5t) | [Hosannah](https://open.spotify.com/album/2JsXg6LwAvCYOxwwFwPCrB) | 2:25 | 2026-02-20 | 2026-04-03 |
 | [How Can I Forget?](https://open.spotify.com/track/5qKnVUFrx6xwuaPFs0eUhm) | [Yadah](https://open.spotify.com/artist/3NVaeJiV5H9k9Y67G0hI3q) | [How Can I Forget?](https://open.spotify.com/album/4AHvbn1Co6cKRVGVf0k8is) | 3:18 | 2025-06-27 | 2025-08-22 |
+| [How Far](https://open.spotify.com/track/2xUZXpudHO6X9rhcnFEatR) | [Scott Evans](https://open.spotify.com/artist/7cNvuCgJHQfzdOZlhQ3W5r), [Kofi Karikari](https://open.spotify.com/artist/0xhT4axNpehsv6iBReJgAE) | [How Far](https://open.spotify.com/album/2lsoQNx8qi0wk80UdLx5RZ) | 2:08 | 2026-11-27 |  |
 | [I Am Blessed \- Amapiano](https://open.spotify.com/track/4DleBkMi8V323WLZE9KQt3) | [Pastor Courage](https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf) | [Gata 2 \(Gospel According to Amapiano\)](https://open.spotify.com/album/7f3AFQFqN86wyR3wW057Rp) | 3:09 | 2026-09-11 | 2026-12-03 |
 | [I am Excited](https://open.spotify.com/track/5PY8SCjjE6UgZoRZvnpQbY) | [Emon brill](https://open.spotify.com/artist/7h0bNvKAuQUJa1LhEMzjuO), [Emmasings](https://open.spotify.com/artist/77aKxTssZ17zSHCkrviZy7) | [I am Excited](https://open.spotify.com/album/1SK2Yee76TQBWVGGzjTLG6) | 4:13 | 2025-10-17 | 2026-01-15 |
 | [I Am Free](https://open.spotify.com/track/2Ha8TVjKJfVxaBn1rlbnxH) | [Toby Grey](https://open.spotify.com/artist/7eJwlZzlct7anXWaMKT3ww) | [I Am Free](https://open.spotify.com/album/5MDKINQm2TN46GwnGW8xQc) | 3:31 | 2026-03-06 | 2026-03-27 |
@@ -1055,7 +1056,7 @@
 | [Thousand Stars](https://open.spotify.com/track/3Cu7lZaA2Pq5z8j1XkjzR5) | [Emandiong](https://open.spotify.com/artist/5Vvh5iDYvPE6EHhUZbgpBs) | [Thousand Stars](https://open.spotify.com/album/6mDabdeFhmrigR9xN8igIQ) | 2:03 | 2025-08-22 | 2025-10-17 |
 | [through it all](https://open.spotify.com/track/7K25LOsttc8cHExHEFguyc) | [JOSHUA LAZER](https://open.spotify.com/artist/2CtZZgLqDy4tgYKMLHdpO0), [Chris Howland](https://open.spotify.com/artist/2wqF6dCN8bQp7TN0eNDSsc) | [through it all](https://open.spotify.com/album/4kpWeKWeUbXb9dxlzssxRW) | 2:52 | 2025-03-14 | 2025-05-30 |
 | [Tinomutenda](https://open.spotify.com/track/2aHSROJIwotYZA7TPueyrH) | [Justin Woodlake](https://open.spotify.com/artist/3F81eiUO2vynOEKTagezOa) | [Tinomutenda](https://open.spotify.com/album/6LyP4xBLsV0lBt7Y8GNxkl) | 3:19 | 2025-10-31 | 2025-12-12 |
-| [Tinotenda](https://open.spotify.com/track/5lDKruQKhkjGja9ih7APbM) | [Joseph Briggs](https://open.spotify.com/artist/4hmU9sdAYXsmDp6EzmXyEP), [Eben](https://open.spotify.com/artist/5vJ3Jo3CZKmiYSUDdm6lpm) | [Tinotenda](https://open.spotify.com/album/20woI0LvjJaZPMq2EX1I8P) | 3:10 | 2026-10-09 |  |
+| [Tinotenda](https://open.spotify.com/track/5lDKruQKhkjGja9ih7APbM) | [Joseph Briggs](https://open.spotify.com/artist/4hmU9sdAYXsmDp6EzmXyEP), [Eben](https://open.spotify.com/artist/5vJ3Jo3CZKmiYSUDdm6lpm) | [Tinotenda](https://open.spotify.com/album/20woI0LvjJaZPMq2EX1I8P) | 3:10 | 2026-10-09 | 2026-12-15 |
 | [Titilailai](https://open.spotify.com/track/1SWHsd94dvBz0FTTZCUP2G) | [nina shezz](https://open.spotify.com/artist/3Ikru0a7ptudLEI5kBRdw8), [Gospel Wills](https://open.spotify.com/artist/41LRL6GwikpOFVPAcCBDGr) | [Titilailai](https://open.spotify.com/album/0WSGb2H04LNh3FQhTbIBdZ) | 2:21 | 2025-12-26 | 2026-11-13 |
 | [Tobechukwu](https://open.spotify.com/track/0yaFnZCP9PsSjRqoNaois1) | [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn), [Mercy Chinwo Blessed](https://open.spotify.com/artist/1uYPP3Yd2SYuI86jCyc7Y2) | [Tobechukwu](https://open.spotify.com/album/37p01kW51WxinzmpxnsU3X) | 8:06 | 2023-05-26 | 2025-10-03 |
 | [Tobechukwu \- Live](https://open.spotify.com/track/79zFqU5mmz9wnuKfjaiPJp) | [Nathaniel Bassey](https://open.spotify.com/artist/1ukmGETCwXTbgrTrkRDnmn), [MERCY CHINWO BLESSED](https://open.spotify.com/artist/1wo9fKt92KBDi8UxJyGFJI) | [HALLELUJAH LIVE](https://open.spotify.com/album/5xe3knii9RbZzikwkiIqBY) | 8:08 | 2023-04-06 | 2024-04-19 |

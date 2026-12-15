@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8hNBsFKBtPu.md) - [plain]
 
 > We got you! Den bedste nye pop er samlet her\. Christopher på cover ☀️
 
-[Spotify](https://open.spotify.com/user/spotify) - 107,396 likes - 212 songs - 10 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 107,392 likes - 212 songs - 10 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

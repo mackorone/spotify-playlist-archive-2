@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFH7Z8OPnYDC4.md) - [plain]
 
 > The essentials from songwriter <a href="https://artists.spotify.com/songwriter/1pTbqkP3uq7DV5ytFGYR8N">Richard Rodgers \(of Rodgers & Hammerstein\)</a>, all in one playlist\. <a href="spotify:genre:0JQ5DAqbMKFSCjnQr8QZ3O">Discover more songwriters on Spotify</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 720 likes - 334 songs - 19 hr 8 min
+[Spotify](https://open.spotify.com/user/spotify) - 721 likes - 334 songs - 19 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -119,8 +119,8 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFH7Z8OPnYDC4.md) - [plain]
 | 109 | [To Keep My Love Alive](https://open.spotify.com/track/0vOt8nqnfS8u06Uz63tqRc) | [Ella Fitzgerald](https://open.spotify.com/artist/5V0MlUE1Bft0mbLlND7FJz) | [Ella Fitzgerald Sings The Rodgers And Hart Song Book](https://open.spotify.com/album/2Oci46OYqUTsWPaElEkQMr) | 3:36 |
 | 110 | [If I Were You](https://open.spotify.com/track/3SOCYTnAeCGGBGRwQHIOMR) | [Stela Cole](https://open.spotify.com/artist/1PlWf6idMAz65Luiq6aOY9) | [Throwing Up Butterflies](https://open.spotify.com/album/5agogztNPNQMEXZMxMGxXT) | 2:42 |
 | 111 | [It's Got To Be Love](https://open.spotify.com/track/5J9OZfEsV36dvpTnta6UBE) | [Sarah Vaughan](https://open.spotify.com/artist/1bgyxtWjZwA5PQlDsvs9b8) | [The Rodgers & Hart Songbook](https://open.spotify.com/album/67YwQrGAJI0oAkp7Lq0oLh) | 2:24 |
-| 112 | [Finale](https://open.spotify.com/track/4ijeob1Gf0P365Slo9I9ai) | [Nellie Forbush](https://open.spotify.com/artist/7hb3ZNPr7nR8AaSEw4Rf2S), [Emile De Becque](https://open.spotify.com/artist/1plfcn0c0NhdTZhoaEm6Qd), [Children](https://open.spotify.com/artist/089Mk5umvwZesiwAqZr3IC) | [South Pacific \(Original Soundtrack Recording\)](https://open.spotify.com/album/2WQ4A0NReQExTbR70sFLtN) | 2:58 |
-| 113 | [Loads of Love](https://open.spotify.com/track/5Vk5QkZ5TdkiTENkIUq6Fr) | [Caity Gyorgy](https://open.spotify.com/artist/7MCpoKftSxsTCS8UBu1GFa) | [Loads of Love](https://open.spotify.com/album/1l1LBlpvupv6VAq2PcMByb) | 2:42 |
+| 112 | [Loads of Love](https://open.spotify.com/track/5Vk5QkZ5TdkiTENkIUq6Fr) | [Caity Gyorgy](https://open.spotify.com/artist/7MCpoKftSxsTCS8UBu1GFa) | [Loads of Love](https://open.spotify.com/album/1l1LBlpvupv6VAq2PcMByb) | 2:42 |
+| 113 | [Finale](https://open.spotify.com/track/4ijeob1Gf0P365Slo9I9ai) | [Nellie Forbush](https://open.spotify.com/artist/7hb3ZNPr7nR8AaSEw4Rf2S), [Emile De Becque](https://open.spotify.com/artist/1plfcn0c0NhdTZhoaEm6Qd), [Children](https://open.spotify.com/artist/089Mk5umvwZesiwAqZr3IC) | [South Pacific \(Original Soundtrack Recording\)](https://open.spotify.com/album/2WQ4A0NReQExTbR70sFLtN) | 2:58 |
 | 114 | [Lonely Room](https://open.spotify.com/track/5vtzs0BHkPsNSkVMtuOWm9) | [Patrick Vaill](https://open.spotify.com/artist/1cWKS6fpFeWUjlskPfZm1x) | [Oklahoma! \(2019 Broadway Cast Recording\)](https://open.spotify.com/album/3JctweW8WZzHbU8gw0J8NP) | 2:56 |
 | 115 | [Johnny One Note](https://open.spotify.com/track/6acWzOulmtyL9UT5EANEm0) | [Blossom Dearie](https://open.spotify.com/artist/5bWApG9Vdshhd1J50UnNf6) | [Blossom Dearie \(Expanded Edition\)](https://open.spotify.com/album/6Qmn8cqmmJIjuwjXiUF4n6) | 2:12 |
 | 116 | [Babes in Arms](https://open.spotify.com/track/12L4dzzXcKSlXglVmqGdJY) | [April Wine](https://open.spotify.com/artist/1JHzh1ETQTMoFb2CgncnTL) | [Harder.....Faster](https://open.spotify.com/album/1TWGskVhgRKP8PWWcVsJTs) | 3:21 |
@@ -343,4 +343,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1EFH7Z8OPnYDC4.md) - [plain]
 | 333 | [Revelation](https://open.spotify.com/track/7eGf0QpxsG6Emm0QoS332z) | [Lionel Newman](https://open.spotify.com/artist/2MBYO70OYRtFMIsocitWxt), [His Orchestra](https://open.spotify.com/artist/6lXiGaWjISZnER53ZJe6QO) | [The View from Pompey's Head \(Music from the Original 1955 Motion Picture Soundtrack\)](https://open.spotify.com/album/1ANQab0F7gyz4Pu9SM0QBk) | 1:31 |
 | 334 | [She Could Shake the Maracas](https://open.spotify.com/track/4pJIB4iNu8GeqjGOwZRxmw) | [George Abbott](https://open.spotify.com/artist/4pNU6xIv6pHseJVwo9Bis1) | [Too Many Girls](https://open.spotify.com/album/035x7wyVllNXrldHkXE67P) | 2:15 |
 
-Snapshot ID: `AckQmAAAAAAu+onQw6gtAnyn2mRDdxJy`
+Snapshot ID: `AckXoAAAAADblsT2+u7ELmRRldiFaiT+`

@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-07-02",
-  "description": "Popun sevilen isimleri. Kapak: Irmak Ar\u0131c\u0131",
+  "description": "Popun sevilen isimleri. Kapak: Ersay \u00dcner",
   "name": "Pop Radyo",
   "tracks": [
     {
@@ -1376,6 +1376,24 @@
       "duration_ms": 224237,
       "name": "A\u011flama Ben A\u011flar\u0131m - Harbiye 2026",
       "url": "https://open.spotify.com/track/0A8JbHInd1mhsKVUHa4WD0"
+    },
+    {
+      "album": {
+        "name": "A\u011fla\u015f\u0131r\u0131z Beraber",
+        "url": "https://open.spotify.com/album/4s78ttzE1w4rNLZcoQMBfy"
+      },
+      "artists": [
+        {
+          "name": "Mert \u00c7odur",
+          "url": "https://open.spotify.com/artist/2qc9hUbCzCqU3svfjrs1Tg"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170274,
+      "name": "A\u011fla\u015f\u0131r\u0131z Beraber",
+      "url": "https://open.spotify.com/track/0zM6Vn8Yo0LVMmsxzLRujO"
     },
     {
       "album": {
@@ -5948,7 +5966,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 184368,
       "name": "G\u0130TSEM KALSAM",
       "url": "https://open.spotify.com/track/2rxRnaqmDt02cibuoNbuP4"
@@ -6173,6 +6191,24 @@
     },
     {
       "album": {
+        "name": "G\u00f6zlerin Yabanc\u0131",
+        "url": "https://open.spotify.com/album/31t8HMLK4xKS2rvgulpZp4"
+      },
+      "artists": [
+        {
+          "name": "Semicenk",
+          "url": "https://open.spotify.com/artist/1CcZoULzFHa8Uhwo6OlQcp"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172261,
+      "name": "G\u00f6zlerin Yabanc\u0131",
+      "url": "https://open.spotify.com/track/3HectfTMBv5tSPF0pBJAu1"
+    },
+    {
+      "album": {
         "name": "G\u00f6zlerinden G\u00f6zlerine",
         "url": "https://open.spotify.com/album/2FMZfDpMhD6ZCzb1eolrYU"
       },
@@ -6344,7 +6380,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 163636,
       "name": "G\u00fcl\u00fc\u015f\u00fcnle Ge\u00e7er",
       "url": "https://open.spotify.com/track/3wEI1fhq37bF78EQ1bsYuf"
@@ -7340,7 +7376,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 171652,
       "name": "\u0130ki Y\u00fczl\u00fc",
       "url": "https://open.spotify.com/track/19cd8B5VZx4mycUZWGqtpx"
@@ -8880,7 +8916,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 198000,
       "name": "Kur\u015fun Yedim",
       "url": "https://open.spotify.com/track/24MPAEstij7ubyWS9L2uGS"
@@ -9354,7 +9390,7 @@
       ],
       "date_added": "2026-12-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 215317,
       "name": "Makasl\u0131 Film - Elektra",
       "url": "https://open.spotify.com/track/7JE6hpWgC0pkjIEkBoeXya"
@@ -9860,6 +9896,24 @@
       "duration_ms": 214153,
       "name": "Nahide",
       "url": "https://open.spotify.com/track/4AC6Eg0zc2kZ72ZXVdU96J"
+    },
+    {
+      "album": {
+        "name": "Nam\u0131m Y\u00fcr\u00fcs\u00fcn",
+        "url": "https://open.spotify.com/album/5lua3liIvjR5lR0cMIesh6"
+      },
+      "artists": [
+        {
+          "name": "Ceylan Ertem",
+          "url": "https://open.spotify.com/artist/2crPPfVdmrxn5yUHLQVqOI"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198000,
+      "name": "Nam\u0131m Y\u00fcr\u00fcs\u00fcn",
+      "url": "https://open.spotify.com/track/5vd1q9PLPofhw1hjCnsUqu"
     },
     {
       "album": {
@@ -11472,7 +11526,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 184581,
       "name": "Sen Neredesin?",
       "url": "https://open.spotify.com/track/2zWdvZEyvoBRHHbveuk3Mu"
@@ -12328,6 +12382,24 @@
       "duration_ms": 238634,
       "name": "Soka\u011f\u0131ndan Ge\u00e7mezdim",
       "url": "https://open.spotify.com/track/0cfSvO87qn9LtYRpkxSfq4"
+    },
+    {
+      "album": {
+        "name": "sonbahar",
+        "url": "https://open.spotify.com/album/6AvlZICMii9kyvgt1YsMSi"
+      },
+      "artists": [
+        {
+          "name": "I\u015f\u0131l Ayman",
+          "url": "https://open.spotify.com/artist/5q6bMEU5EbDAOrTFUvOsC0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163269,
+      "name": "sonbahar",
+      "url": "https://open.spotify.com/track/5Jso6gSMPQ9YjtJ28c3Xcg"
     },
     {
       "album": {
@@ -13489,6 +13561,24 @@
     },
     {
       "album": {
+        "name": "Vurgun",
+        "url": "https://open.spotify.com/album/4OQImM4fooGVs5ETu6NwZ5"
+      },
+      "artists": [
+        {
+          "name": "Ersay \u00dcner",
+          "url": "https://open.spotify.com/artist/6kf7koRM31Dgsj2WbByZpB"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211493,
+      "name": "Vurgun",
+      "url": "https://open.spotify.com/track/3AsvYM1STMRlFW9qIgvzGS"
+    },
+    {
+      "album": {
         "name": "Vursan \u00d6lmem",
         "url": "https://open.spotify.com/album/6f2oDn1SnYrsaK7l6ra0yn"
       },
@@ -13880,6 +13970,24 @@
       "duration_ms": 151318,
       "name": "Yang\u0131n Yeri",
       "url": "https://open.spotify.com/track/1NR60P6PMHaFJpuATZG7Bg"
+    },
+    {
+      "album": {
+        "name": "Yang\u0131nlara Do\u011fdu G\u00fcne\u015f",
+        "url": "https://open.spotify.com/album/1rHeHc8KPuUAgm9yDREKnY"
+      },
+      "artists": [
+        {
+          "name": "Emre Fel",
+          "url": "https://open.spotify.com/artist/1kRAeenoDZ5jBdzboZQuKa"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243870,
+      "name": "Yang\u0131nlara Do\u011fdu G\u00fcne\u015f",
+      "url": "https://open.spotify.com/track/6ZJcA9K3glWpS99CnfrvPl"
     },
     {
       "album": {

@@ -1,12 +1,12 @@
 {
   "description": "Alaba al Se\u0144or con estas canciones cl\u00e1sicas! Foto: Marcos Witt",
-  "num_followers": 528290,
+  "num_followers": 528373,
   "original_name": "Cl\u00e1sicos Cristianos",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAACRljxmF7mX0+qflbMjRycNwmi+9",
+  "snapshot_id": "AAAAAM5uEGgQNG7//uoq0P2PfGwdI5T8",
   "tracks": [
     {
       "added_at": "2026-12-07 12:00:23",
@@ -183,6 +183,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
+        "name": "El Cielo Est\u00e1 Aqu\u00ed",
+        "url": "https://open.spotify.com/album/3lsNrx40kpa8vxMGK6jAik"
+      },
+      "artists": [
+        {
+          "name": "Art Aguilera",
+          "url": "https://open.spotify.com/artist/6pQ4IIxtXkJpN1wwuYZjTn"
+        }
+      ],
+      "duration_ms": 266173,
+      "name": "Hay Libertad",
+      "url": "https://open.spotify.com/track/4nxxZtSpkS3tEmuYxNMPmr"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
         "name": "KINTSUGI",
         "url": "https://open.spotify.com/album/47J2ZFBFAynjWuc7vrFBZo"
       },
@@ -203,22 +219,6 @@
       "duration_ms": 252456,
       "name": "1000 Pedazos",
       "url": "https://open.spotify.com/track/0BJbrz72CTsOG6wqwEKxTa"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "El Cielo Est\u00e1 Aqu\u00ed",
-        "url": "https://open.spotify.com/album/3lsNrx40kpa8vxMGK6jAik"
-      },
-      "artists": [
-        {
-          "name": "Art Aguilera",
-          "url": "https://open.spotify.com/artist/6pQ4IIxtXkJpN1wwuYZjTn"
-        }
-      ],
-      "duration_ms": 266173,
-      "name": "Hay Libertad",
-      "url": "https://open.spotify.com/track/4nxxZtSpkS3tEmuYxNMPmr"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -447,42 +447,6 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Promesas",
-        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
-      },
-      "artists": [
-        {
-          "name": "Funky",
-          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
-        },
-        {
-          "name": "Indiomar",
-          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
-        }
-      ],
-      "duration_ms": 241072,
-      "name": "Promesas",
-      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "Pa' Que Viva Feliz",
-        "url": "https://open.spotify.com/album/3wnUpvSigI8iyFGebeLJjz"
-      },
-      "artists": [
-        {
-          "name": "Alex Zurdo",
-          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
-        }
-      ],
-      "duration_ms": 189278,
-      "name": "Pa' Que Viva Feliz",
-      "url": "https://open.spotify.com/track/55FyD4opL5CO7Nb80Z7Mx7"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
         "name": "Homenaje a Jes\u00fas (En Vivo)",
         "url": "https://open.spotify.com/album/0tZHLKTmqIiWnNjOEszm7J"
       },
@@ -507,6 +471,42 @@
       "duration_ms": 321619,
       "name": "Somos el pueblo de Dios",
       "url": "https://open.spotify.com/track/3MF7cqKTCqQ6Xm8Pe2igJh"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Pa' Que Viva Feliz",
+        "url": "https://open.spotify.com/album/3wnUpvSigI8iyFGebeLJjz"
+      },
+      "artists": [
+        {
+          "name": "Alex Zurdo",
+          "url": "https://open.spotify.com/artist/0WI8OfWCRvK4nGHmKfFQmd"
+        }
+      ],
+      "duration_ms": 189278,
+      "name": "Pa' Que Viva Feliz",
+      "url": "https://open.spotify.com/track/55FyD4opL5CO7Nb80Z7Mx7"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Promesas",
+        "url": "https://open.spotify.com/album/6AhZUgRb9ONblfzevQACl8"
+      },
+      "artists": [
+        {
+          "name": "Funky",
+          "url": "https://open.spotify.com/artist/4B4YYJ0BAYBK86yxqQV7mu"
+        },
+        {
+          "name": "Indiomar",
+          "url": "https://open.spotify.com/artist/4fdudhIT1GNNvtvM309dyM"
+        }
+      ],
+      "duration_ms": 241072,
+      "name": "Promesas",
+      "url": "https://open.spotify.com/track/4fCR5COPBAKXUJAhuUl5W7"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -619,22 +619,18 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Encuentros Con Dios, Vol. 1 (En Vivo)",
-        "url": "https://open.spotify.com/album/5HXu7IjkXfju5ZO5S8qBdo"
+        "name": "Amanece (Deluxe)",
+        "url": "https://open.spotify.com/album/4QAINDXWRYZ40GJun5RHfG"
       },
       "artists": [
         {
           "name": "Marco Barrientos",
           "url": "https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ"
-        },
-        {
-          "name": "Yvonne Mu\u00f1oz",
-          "url": "https://open.spotify.com/artist/5eF9oy3uIgTMRIX3xkAfGi"
         }
       ],
-      "duration_ms": 260190,
-      "name": "Dame de Beber",
-      "url": "https://open.spotify.com/track/6o3ErDVIenw0j4ZrP7nJkC"
+      "duration_ms": 262354,
+      "name": "De Gloria en Gloria",
+      "url": "https://open.spotify.com/track/3foGcmDonUcTOCxtQZqZsb"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -707,18 +703,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Amanece (Deluxe)",
-        "url": "https://open.spotify.com/album/4QAINDXWRYZ40GJun5RHfG"
+        "name": "Encuentros Con Dios, Vol. 1 (En Vivo)",
+        "url": "https://open.spotify.com/album/5HXu7IjkXfju5ZO5S8qBdo"
       },
       "artists": [
         {
           "name": "Marco Barrientos",
           "url": "https://open.spotify.com/artist/4VYSLPSI9yb8qkUpKyVQSJ"
+        },
+        {
+          "name": "Yvonne Mu\u00f1oz",
+          "url": "https://open.spotify.com/artist/5eF9oy3uIgTMRIX3xkAfGi"
         }
       ],
-      "duration_ms": 262354,
-      "name": "De Gloria en Gloria",
-      "url": "https://open.spotify.com/track/3foGcmDonUcTOCxtQZqZsb"
+      "duration_ms": 260190,
+      "name": "Dame de Beber",
+      "url": "https://open.spotify.com/track/6o3ErDVIenw0j4ZrP7nJkC"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1703,18 +1703,22 @@
     {
       "added_at": "2026-12-07 12:00:23",
       "album": {
-        "name": "Jes\u00fas en el Centro (En Vivo)",
-        "url": "https://open.spotify.com/album/4vBRmMYDBILOKwtIeXm9EK"
+        "name": "Todos Mis Mejores Amigos",
+        "url": "https://open.spotify.com/album/60RcEQQMc77fR4x2vxo8pR"
       },
       "artists": [
         {
-          "name": "Israel & New Breed",
-          "url": "https://open.spotify.com/artist/77HU1Zb1VDIFvWKteJii0E"
+          "name": "Hillsong Young & Free",
+          "url": "https://open.spotify.com/artist/7m4gF38CPATtHrk5HS42WZ"
+        },
+        {
+          "name": "Hillsong en Espa\u00f1ol",
+          "url": "https://open.spotify.com/artist/3phVKYqeq84Ai91CHTQfNq"
         }
       ],
-      "duration_ms": 402626,
-      "name": "Jesus En El Centro - Live",
-      "url": "https://open.spotify.com/track/1Nrx8iiWCJWxn6OrVuREz3"
+      "duration_ms": 305573,
+      "name": "M\u00e1s All\u00e1 De Tu Ventana",
+      "url": "https://open.spotify.com/track/2XZ1LwR4j9qlQxavgUGEyu"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1731,6 +1735,22 @@
       "duration_ms": 634551,
       "name": "Santo es el que Vive",
       "url": "https://open.spotify.com/track/2zEIWex7Tqy4zOgD68VAen"
+    },
+    {
+      "added_at": "2026-12-07 12:00:23",
+      "album": {
+        "name": "Jes\u00fas en el Centro (En Vivo)",
+        "url": "https://open.spotify.com/album/4vBRmMYDBILOKwtIeXm9EK"
+      },
+      "artists": [
+        {
+          "name": "Israel & New Breed",
+          "url": "https://open.spotify.com/artist/77HU1Zb1VDIFvWKteJii0E"
+        }
+      ],
+      "duration_ms": 402626,
+      "name": "Jesus En El Centro - Live",
+      "url": "https://open.spotify.com/track/1Nrx8iiWCJWxn6OrVuREz3"
     },
     {
       "added_at": "2026-12-07 12:00:23",
@@ -1783,22 +1803,6 @@
       "duration_ms": 528800,
       "name": "Digno Y Santo",
       "url": "https://open.spotify.com/track/1vsA02g4fNXwTAy9BooYbX"
-    },
-    {
-      "added_at": "2026-12-07 12:00:23",
-      "album": {
-        "name": "ESTAR BIEN",
-        "url": "https://open.spotify.com/album/0xaShTX3JNAeEGq1PaapGT"
-      },
-      "artists": [
-        {
-          "name": "ZOE Worship",
-          "url": "https://open.spotify.com/artist/2ZfB6mbNS4AQTid9M6GDjK"
-        }
-      ],
-      "duration_ms": 207100,
-      "name": "ESTAR BIEN",
-      "url": "https://open.spotify.com/track/4cuHB56Vlh6dHycYLSzowC"
     }
   ],
   "unique_name": "Cl\u00e1sicos Cristianos",

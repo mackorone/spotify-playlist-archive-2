@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWuIAAkPM0Lu.md) - [plain]
 
 > Endelig fredag, og endelig ny musik bl.a\. med Post Malone, Djo og mange flere!!!
 
-[Spotify](https://open.spotify.com/user/spotify) - 130,837 likes - 54 songs - 2 hr 52 min
+[Spotify](https://open.spotify.com/user/spotify) - 130,832 likes - 54 songs - 2 hr 52 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
-| 2 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
+| 2 | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
 | 3 | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/track/03aQ8E8DqPMyip4ev4RDgO) | [Imagine Dragons](https://open.spotify.com/artist/53XhwfbYqKCa1cC15pYq2q), [Lil Baby](https://open.spotify.com/artist/5f7VJjfbwm532GiveGC0ZK) | [Don't Forget Where You Came From \(feat\. Lil Baby\)](https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx) | 3:14 |
 | 4 | [Motion \(with Jack Harlow\)](https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6) | [BNYX®](https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG), [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Motion \(with Jack Harlow\)](https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj) | 2:04 |
 | 5 | [Energi](https://open.spotify.com/track/00NWil0FTrpbC0SFVEfOQ2) | [NOBU](https://open.spotify.com/artist/2ORL4PIXALcP2XTywKrnk9), [Artigeardit](https://open.spotify.com/artist/6a3WaWgxrVmNIvaiTCI0Kk) | [Mørke Sind](https://open.spotify.com/album/7kPlUUoVjhkKMYMxNiW3hP) | 4:00 |

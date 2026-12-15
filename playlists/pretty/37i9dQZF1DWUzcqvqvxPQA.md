@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 
 > The weather is cooler out! It's time to slow down and get cozy as you listen to these songs of faith and encouragement!
 
-[Spotify](https://open.spotify.com/user/spotify) - 34,672 likes - 50 songs - 3 hr 12 min
+[Spotify](https://open.spotify.com/user/spotify) - 34,681 likes - 50 songs - 3 hr 12 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,9 +33,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUzcqvqvxPQA.md) - [plain]
 | 23 | [Dust \(Daleth\)](https://open.spotify.com/track/7LOuRHpnVbYGR9BQcThUKI) | [Stillcreek](https://open.spotify.com/artist/11gEoW9B8Wb6GjflubNjOW), [Bryan Fowler](https://open.spotify.com/artist/73tMHfGoCsakZYN5lMUWSc) | [Dust \(Daleth\)](https://open.spotify.com/album/4SVvx68KEWCbT4qwf2c8mL) | 3:50 |
 | 24 | [You Deserve The Applause](https://open.spotify.com/track/1JCE6GNthAUNxQMCpzMN6h) | [Martin Smith](https://open.spotify.com/artist/7ISMNhe95QNLqHgsCHAVeu) | [You Deserve The Applause](https://open.spotify.com/album/2ZWEoYNVwMqoFUswtbIUSl) | 9:46 |
 | 25 | [Fall Back](https://open.spotify.com/track/2gdhk8NxdVHETlleYlERZX) | [Austin Koukal](https://open.spotify.com/artist/47e5G9UHhlQ2O39lG7aBJy), [Jimmy Clifton](https://open.spotify.com/artist/2G0M287MWFHQB1dE4RwW7t) | [Fall Back](https://open.spotify.com/album/0fUS3GFhw8Fc2zi94hbOlG) | 4:11 |
-| 26 | [Between Garden and Glory](https://open.spotify.com/track/5SS74lv4c1dHRDv7J1Mj8g) | [The Dodds](https://open.spotify.com/artist/19PhCtCPPzv4CCepliG4hl) | [Between Garden and Glory](https://open.spotify.com/album/1DQrVH9FevzD9EkqDDYM6B) | 4:59 |
-| 27 | [Glory of God](https://open.spotify.com/track/2k8LYHKEL005WIyXsH1UUY) | [Vian Izak](https://open.spotify.com/artist/46U5WmejGzsPqUiw3Uw0Xq), [Juniper Vale](https://open.spotify.com/artist/5ektKXWvSR9FjUExrpg1xK) | [The Friend & True King](https://open.spotify.com/album/0hqrxcUdCzjZH6vu9iOd3a) | 2:02 |
-| 28 | [peacefully](https://open.spotify.com/track/0ElI3XRqlLozGrHzMhTkAM) | [Ryce](https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v) | [peacefully](https://open.spotify.com/album/5RMyEOB40hzPZqRSXi5aZI) | 2:01 |
+| 26 | [Glory of God](https://open.spotify.com/track/2k8LYHKEL005WIyXsH1UUY) | [Vian Izak](https://open.spotify.com/artist/46U5WmejGzsPqUiw3Uw0Xq), [Juniper Vale](https://open.spotify.com/artist/5ektKXWvSR9FjUExrpg1xK) | [The Friend & True King](https://open.spotify.com/album/0hqrxcUdCzjZH6vu9iOd3a) | 2:02 |
+| 27 | [peacefully](https://open.spotify.com/track/0ElI3XRqlLozGrHzMhTkAM) | [Ryce](https://open.spotify.com/artist/0gKR8NI5vgeG9kCyt8q06v) | [peacefully](https://open.spotify.com/album/5RMyEOB40hzPZqRSXi5aZI) | 2:01 |
+| 28 | [Between Garden and Glory](https://open.spotify.com/track/5SS74lv4c1dHRDv7J1Mj8g) | [The Dodds](https://open.spotify.com/artist/19PhCtCPPzv4CCepliG4hl) | [Between Garden and Glory](https://open.spotify.com/album/1DQrVH9FevzD9EkqDDYM6B) | 4:59 |
 | 29 | [Never Find](https://open.spotify.com/track/5tTMstPDIaJhiJfkT6hICS) | [Victor Thompson](https://open.spotify.com/artist/5c0lDrNyT2RnFhujZpPIas) | [Never Find](https://open.spotify.com/album/7F8fxwQCce2toBYI1NBPxK) | 4:00 |
 | 30 | [when i lock eyes on you](https://open.spotify.com/track/5NReBFXlIeUvfijZNp1Fvz) | [Vision of Leo](https://open.spotify.com/artist/21HnuUEkcsr902YIGJRL2e), [Edgar Sandoval Jr](https://open.spotify.com/artist/1Q8pPoJYMxI69UkONXODr4) | [when i lock eyes on you](https://open.spotify.com/album/3uQoqKdfPXkZA6TKGZbYuz) | 7:33 |
 | 31 | [Hallelujah \(Glory to the Lamb\)](https://open.spotify.com/track/0S0cgkLr5nPLbOcJ28zQuE) | [Pastor Courage](https://open.spotify.com/artist/2nV5a438DY93kAsO6EdWWf) | [Hallelujah \(Glory to the Lamb\)](https://open.spotify.com/album/3iuG6dnhImXLYdiHx8gXd5) | 7:36 |

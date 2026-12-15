@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2022-06-10",
-  "description": "Explore the current wave of VOCALOID culture. Cover: iyowa",
+  "description": "Explore the current wave of VOCALOID culture. Cover: Sheeno Mirin",
   "name": "VOCALOID now",
   "tracks": [
     {
@@ -2376,7 +2376,7 @@
       ],
       "date_added": "2026-12-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 134449,
       "name": "LAST SEEN ONLINE (feat. Kasane Teto)",
       "url": "https://open.spotify.com/track/5UhqugAGYNr5nE8vAH26y0"
@@ -2398,7 +2398,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 215500,
       "name": "LEGENDS (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/3ixQbQNE2wNRlIUa2WktOj"
@@ -10858,7 +10858,7 @@
       ],
       "date_added": "2022-06-09",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-09",
+      "date_removed": null,
       "duration_ms": 230000,
       "name": "\u30ed\u30a6\u30ef\u30fc",
       "url": "https://open.spotify.com/track/3eIGW5DUVP5zkGFXZSZQ6o"
@@ -12869,6 +12869,28 @@
     },
     {
       "album": {
+        "name": "\u63a2o-o\u5075",
+        "url": "https://open.spotify.com/album/0BVm1AF1YWUexRrMIDqBrT"
+      },
+      "artists": [
+        {
+          "name": "\u3042\u3070\u3089\u3084",
+          "url": "https://open.spotify.com/artist/62BcD1onjN2mkljVC74jeJ"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 218482,
+      "name": "\u63a2o-o\u5075 (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/6YsYVXyUJkadTlf9yhvPt2"
+    },
+    {
+      "album": {
         "name": "\u63fa\u3089\u3044\u3067\u3044\u305f",
         "url": "https://open.spotify.com/album/0flp1t3H1ecDIBmCazWnhJ"
       },
@@ -13086,7 +13108,7 @@
       ],
       "date_added": "2026-11-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 204800,
       "name": "\u6708\u9762\u7ba1\u5236\u5854\u30e9\u30b8\u30aa",
       "url": "https://open.spotify.com/track/0C5N0ExL0rlfXiCFO7yZis"
@@ -14624,6 +14646,32 @@
       "duration_ms": 251927,
       "name": "\u973d\u308c\u3092\u5f85\u3064",
       "url": "https://open.spotify.com/track/2zTRQnsCJYRjBhdTlFakJH"
+    },
+    {
+      "album": {
+        "name": "U (:1.0)",
+        "url": "https://open.spotify.com/album/3z5Y0pL4HxCp01xKaYddru"
+      },
+      "artists": [
+        {
+          "name": "\u690e\u4e43\u5473\u9182",
+          "url": "https://open.spotify.com/artist/0It67rh1sbAlCG80VXJVrk"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        },
+        {
+          "name": "Aoide",
+          "url": "https://open.spotify.com/artist/3973rKlQfOTAYRIC2GG3gr"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "\u9752",
+      "url": "https://open.spotify.com/track/1Md6h7iNGUOmRr8te6KmAs"
     },
     {
       "album": {

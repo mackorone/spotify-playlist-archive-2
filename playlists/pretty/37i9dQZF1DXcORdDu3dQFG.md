@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcORdDu3dQFG.md) - [plain]
 
 > Get festive with this selection of videos.
 
-[Spotify](https://open.spotify.com/user/spotify) - 7,954 likes - 90 songs - 5 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 8,103 likes - 90 songs - 5 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcORdDu3dQFG.md) - [plain]
 | 21 | [take me home \(4 christmas\)](https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [take me home \(4 christmas\)](https://open.spotify.com/album/50o3Wm98DQENFLiiX3zd5B) | 2:57 |
 | 22 | [Merry Christmas](https://open.spotify.com/track/3bH2Eu9A9ymI4UnGHRmoXg) | [Ed Sheeran](https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V), [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [Merry Christmas](https://open.spotify.com/album/3pqY0b5nEKoWwSrrwMwqMK) | 3:28 |
 | 23 | [Let It Snow! Let It Snow! Let It Snow! \(feat\. Meghan Trainor\)](https://open.spotify.com/track/1GXnG9vkH3eMUGNapFd2U3) | [Brett Eldredge](https://open.spotify.com/artist/0qSX3s5pJnAlSsgsCne8Cz), [Meghan Trainor](https://open.spotify.com/artist/6JL8zeS1NmiOftqZTRgdTz) | [Let It Snow! Let It Snow! Let It Snow! \(feat\. Meghan Trainor\)](https://open.spotify.com/album/0oBqA7UCiAUM9chjGyKlnM) | 2:24 |
-| 24 | [Do They Know It's Christmas? \- Video \(Version A\)](https://open.spotify.com/track/1xayEQucEWCgESCz80ZNEx) | [Band Aid](https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ) | [Do They Know Its Christmas \[Video \(Version A\)\]](https://open.spotify.com/album/7KrktQVqvf0mF3qsLfdnaD) | 4:16 |
+| 24 | [Do They Know It's Christmas? \- Video \(Version A\)](https://open.spotify.com/track/1xayEQucEWCgESCz80ZNEx) | [Band Aid](https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ) | [Do They Know Its Christmas \[Video \(Version A\)\]](https://open.spotify.com/album/7KrktQVqvf0mF3qsLfdnaD) | 4:17 |
 | 25 | [The Christmas Song \(Merry Christmas To You\)](https://open.spotify.com/track/4PS1e8f2LvuTFgUs1Cn3ON) | [Nat King Cole](https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7) | [The Christmas Song \(Expanded Edition\)](https://open.spotify.com/album/6vBGI5522jvPi0ZZuGQNp4) | 3:12 |
 | 26 | [santa doesn’t know you like i do](https://open.spotify.com/track/5mi0HQrZMhRb2MRdFiUP6v) | [Sabrina Carpenter](https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B) | [fruitcake](https://open.spotify.com/album/7EisdwWcodpmHxgpGVE5Pg) | 3:09 |
 | 27 | [I Believe in Father Christmas](https://open.spotify.com/track/7jksgqN64LoEMhPBTUnWZV) | [Greg Lake](https://open.spotify.com/artist/6Uw88LgaxdanDItfR0JyJ8) | [I Believe in Father Christmas](https://open.spotify.com/album/3747qInhsFKwUXvIRMICDw) | 3:33 |

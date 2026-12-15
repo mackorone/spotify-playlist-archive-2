@@ -1540,7 +1540,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2023-11-18",
+      "date_removed": null,
       "duration_ms": 220960,
       "name": "Count Your Blessings Instead Of Sheep",
       "url": "https://open.spotify.com/track/0pgP4ROMLqFVDby6dedXwz"
@@ -2912,7 +2912,7 @@
       ],
       "date_added": "2023-12-01",
       "date_added_asterisk": false,
-      "date_removed": "2024-12-25",
+      "date_removed": null,
       "duration_ms": 151875,
       "name": "I've Got My Love to Keep Me Warm",
       "url": "https://open.spotify.com/track/4vpZ39U9F1jyw2bAHv1HUY"
@@ -3006,6 +3006,24 @@
       "duration_ms": 216320,
       "name": "It Came Upon a Midnight Clear",
       "url": "https://open.spotify.com/track/4WxKGeo6ghHDgyhwW9qZF0"
+    },
+    {
+      "album": {
+        "name": "It Snowed",
+        "url": "https://open.spotify.com/album/179zhdPfY0gAl9tOCQlKCp"
+      },
+      "artists": [
+        {
+          "name": "Emilie-Claire Barlow",
+          "url": "https://open.spotify.com/artist/4doI7TR51c6DTaveTwpIkg"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 163724,
+      "name": "It Snowed",
+      "url": "https://open.spotify.com/track/3BCDVCQIOwcKuIeGh7G9Ep"
     },
     {
       "album": {
@@ -3182,7 +3200,7 @@
       ],
       "date_added": "2023-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 172250,
       "name": "It's Not Christmas Till Somebody Cries",
       "url": "https://open.spotify.com/track/72LocLBQn2IZVoiiP0F3o8"
@@ -3258,6 +3276,24 @@
       "duration_ms": 289786,
       "name": "It's The Most Wonderful Time Of The Year",
       "url": "https://open.spotify.com/track/4Bj8bQZcjuPEABckmO6wrA"
+    },
+    {
+      "album": {
+        "name": "It's Always Christmas With You",
+        "url": "https://open.spotify.com/album/3HuYpJQ5F7eneK3CWGbXSB"
+      },
+      "artists": [
+        {
+          "name": "Elysia Biro",
+          "url": "https://open.spotify.com/artist/1Hf13BeholAGi7Ontz4P5L"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 221568,
+      "name": "It\u2019s Always Christmas With You",
+      "url": "https://open.spotify.com/track/2SzCyHPryooDmTKM3l4MMq"
     },
     {
       "album": {
@@ -3932,7 +3968,7 @@
       ],
       "date_added": "2021-12-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-12",
+      "date_removed": null,
       "duration_ms": 230577,
       "name": "lonely christmas (feat. Justin Bieber & Poo Bear)",
       "url": "https://open.spotify.com/track/5FZNkiHoC7fbc30acoRpfb"
@@ -4008,7 +4044,7 @@
       ],
       "date_added": "2023-10-13",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-03",
+      "date_removed": null,
       "duration_ms": 158133,
       "name": "Love to Keep Me Warm",
       "url": "https://open.spotify.com/track/3bq7dXN7arTdaq8mmKXxob"
@@ -4200,7 +4236,7 @@
       ],
       "date_added": "2024-12-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 209521,
       "name": "Merry Christmas Baby",
       "url": "https://open.spotify.com/track/6zM6jd0UXIPazvyU1tivdv"
@@ -4524,7 +4560,7 @@
       ],
       "date_added": "2024-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 199415,
       "name": "Nothing Like Christmas",
       "url": "https://open.spotify.com/track/4XDscazKuEDnTFmMDoX7nL"
@@ -5380,7 +5416,7 @@
       ],
       "date_added": "2023-12-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 196269,
       "name": "Silver Bells",
       "url": "https://open.spotify.com/track/3jamEnkqZJsEVOvfSNXMHw"
@@ -5438,7 +5474,7 @@
       ],
       "date_added": "2022-11-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 161184,
       "name": "Single On The 25th",
       "url": "https://open.spotify.com/track/3hTSUqyG6ntAYXjgYOjS16"
@@ -5602,6 +5638,24 @@
       "duration_ms": 236690,
       "name": "Slide On Christmas",
       "url": "https://open.spotify.com/track/6q5mRQkkn9iG7H3Kl5YdcJ"
+    },
+    {
+      "album": {
+        "name": "Snow Globe",
+        "url": "https://open.spotify.com/album/41gzpv0CQyH2HmtIWiOQyj"
+      },
+      "artists": [
+        {
+          "name": "Jess Moskaluke",
+          "url": "https://open.spotify.com/artist/5wCYmeBtrQWxKmOBsXx3et"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 177692,
+      "name": "Snow Globe",
+      "url": "https://open.spotify.com/track/0YRH5wwMfSek0NRtL2X6A6"
     },
     {
       "album": {
@@ -6632,7 +6686,7 @@
       ],
       "date_added": "2023-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 223133,
       "name": "What Christmas Means To Me",
       "url": "https://open.spotify.com/track/5MPd7GzOkGRoFBaSqmqiSL"
@@ -6896,7 +6950,7 @@
       ],
       "date_added": "2024-12-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 172233,
       "name": "Wonderful Christmastime",
       "url": "https://open.spotify.com/track/49yVZGFFuXVKr1aeJEijiS"

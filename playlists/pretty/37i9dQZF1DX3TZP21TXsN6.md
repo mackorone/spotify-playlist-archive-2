@@ -2,18 +2,18 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 
 ### [Fresh Flows](https://open.spotify.com/playlist/37i9dQZF1DX3TZP21TXsN6)
 
-> Highguest, Marou & Massin, Burleson en meer..
+> Marou & Massin, Burleson, Noah Ysp en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 158,014 likes - 75 songs - 3 hr 7 min
+[Spotify](https://open.spotify.com/user/spotify) - 158,011 likes - 75 songs - 3 hr 7 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [Nada Riba Mi](https://open.spotify.com/track/5BxSiuCKf3APOW2bH6WSJn) | [Highguest](https://open.spotify.com/artist/5Wmp0SPkZCGuTNHHa3jJdj) | [Nada Riba Mi](https://open.spotify.com/album/7ukTv0tM4ttS15sivt33Fg) | 2:08 |
-| 2 | [Fuhgeddaboudit](https://open.spotify.com/track/2rVqOBiPX4spquUHDRBzxF) | [Marou](https://open.spotify.com/artist/787K0Q2xGqiAL0jcoo5kb5), [Massin](https://open.spotify.com/artist/7g8HFGXym7WNVPMsuAINQE) | [Moro Moro](https://open.spotify.com/album/5IPAqoqXgdbfpvALVkD8sB) | 2:05 |
-| 3 | [ON MY MIND](https://open.spotify.com/track/6u10JAZUf3iSmLqVML1xvp) | [Burleson](https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8), [MeoKidd](https://open.spotify.com/artist/4ZZaPbicmQeuSRcPlbv4o6), [Bailey KBC](https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4), [Omachh](https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK) | [ON MY MIND](https://open.spotify.com/album/7nPxG2TQvbpJwHVByf5yzq) | 2:27 |
-| 4 | [Gnumes Gna \- \(Remix\)](https://open.spotify.com/track/11nSrxA2tcOttivb3v5tvg) | [AB7](https://open.spotify.com/artist/6n6tlB44JuXjIevREM1HqG), [Jack](https://open.spotify.com/artist/7CIYYEGtuTl0sjwEY8ihGh), [D.SEL](https://open.spotify.com/artist/4lQRNhAKqn4S8pbHvJykKh) | [Gnumes Gna \(Remix\)](https://open.spotify.com/album/3k3bISgerxzKCG77EB30dz) | 3:07 |
-| 5 | [⁠ ⁠Is er iets ?](https://open.spotify.com/track/0oWnzo5Vlzi01dzVYBYYyZ) | [Getit](https://open.spotify.com/artist/5Yc3rkj4Fs4slH5uGZaG8I) | [Punta Cana](https://open.spotify.com/album/5wNo7VJpEUJaA3JIBpQu5o) | 2:20 |
-| 6 | [LAATSTE KUS](https://open.spotify.com/track/1HcpnZYpYysNAbcjaZlMbk) | [JLYONN](https://open.spotify.com/artist/3Sr8yFID3x8uvwq89Hg0z5), [SKO](https://open.spotify.com/artist/4dh374pyaeKLOTy5jnUcAS), [Ralla](https://open.spotify.com/artist/4mLMkl774zwxOVGWfCUxj6) | [LAATSTE KUS](https://open.spotify.com/album/7fnV2ZR6Bwhjw7GAGC7b4v) | 2:35 |
+| 1 | [ON MY MIND](https://open.spotify.com/track/6u10JAZUf3iSmLqVML1xvp) | [Burleson](https://open.spotify.com/artist/2LrUyWIbWXIs6rruqS8rw8), [MeoKidd](https://open.spotify.com/artist/4ZZaPbicmQeuSRcPlbv4o6), [Bailey KBC](https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4), [Omachh](https://open.spotify.com/artist/3aOOX1imR5rxI4Gx7BiPbK) | [ON MY MIND](https://open.spotify.com/album/7nPxG2TQvbpJwHVByf5yzq) | 2:27 |
+| 2 | [Sjonnies&Delano's](https://open.spotify.com/track/3CPvSS8cIInZ8K1KljqtU4) | [Noah Ysp](https://open.spotify.com/artist/6EXdAUuol3xlQgad9NEy9u) | [Sjonnies&Delano's](https://open.spotify.com/album/6HdVu0bL0lLDEyXPd7HyuD) | 1:59 |
+| 3 | [Fuhgeddaboudit](https://open.spotify.com/track/2rVqOBiPX4spquUHDRBzxF) | [Marou](https://open.spotify.com/artist/787K0Q2xGqiAL0jcoo5kb5), [Massin](https://open.spotify.com/artist/7g8HFGXym7WNVPMsuAINQE) | [Moro Moro](https://open.spotify.com/album/5IPAqoqXgdbfpvALVkD8sB) | 2:05 |
+| 4 | [LAATSTE KUS](https://open.spotify.com/track/1HcpnZYpYysNAbcjaZlMbk) | [JLYONN](https://open.spotify.com/artist/3Sr8yFID3x8uvwq89Hg0z5), [SKO](https://open.spotify.com/artist/4dh374pyaeKLOTy5jnUcAS), [Ralla](https://open.spotify.com/artist/4mLMkl774zwxOVGWfCUxj6) | [LAATSTE KUS](https://open.spotify.com/album/7fnV2ZR6Bwhjw7GAGC7b4v) | 2:35 |
+| 5 | [Gnumes Gna \- \(Remix\)](https://open.spotify.com/track/11nSrxA2tcOttivb3v5tvg) | [AB7](https://open.spotify.com/artist/6n6tlB44JuXjIevREM1HqG), [Jack](https://open.spotify.com/artist/7CIYYEGtuTl0sjwEY8ihGh), [D.SEL](https://open.spotify.com/artist/4lQRNhAKqn4S8pbHvJykKh) | [Gnumes Gna \(Remix\)](https://open.spotify.com/album/3k3bISgerxzKCG77EB30dz) | 3:07 |
+| 6 | [⁠ ⁠Is er iets ?](https://open.spotify.com/track/0oWnzo5Vlzi01dzVYBYYyZ) | [Getit](https://open.spotify.com/artist/5Yc3rkj4Fs4slH5uGZaG8I) | [Punta Cana](https://open.spotify.com/album/5wNo7VJpEUJaA3JIBpQu5o) | 2:20 |
 | 7 | [STRAATWAARDE](https://open.spotify.com/track/75X5PqcWnGpVgI8pmVhX2d) | [FOCUS](https://open.spotify.com/artist/4LPnjKJNGs4iU3gVbP2fUn) | [STRAATWAARDE](https://open.spotify.com/album/0uLrZiIFYDRdxgEqEcruxX) | 1:08 |
 | 8 | [Overleven](https://open.spotify.com/track/0n1Oh3DnpEZRc6vPxVEj50) | [Dpomerta](https://open.spotify.com/artist/7mB5bLUHOGUSQ9oE1SVFJj) | [Overleven](https://open.spotify.com/album/1jYuxeDNvJw2uxXh2vzE3q) | 2:09 |
 | 9 | [COMMANDANT](https://open.spotify.com/track/1N6pyh28eXw8UdQOm9mAeI) | [Trxnz](https://open.spotify.com/artist/1u2RwK9C55BTgbGB0LARNm), [Loopey](https://open.spotify.com/artist/0PFINMN0H4OMUvsQuFGFay) | [COMMANDANT](https://open.spotify.com/album/0m1QXR96Fu96jVgQJl4LPQ) | 3:02 |
@@ -84,4 +84,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX3TZP21TXsN6.md) - [plain]
 | 74 | [30 Koters](https://open.spotify.com/track/4uSUZjYxOZQtbS2Fddx60K) | [Mooky](https://open.spotify.com/artist/56J38n2gAp9k5o1BRlvG4G) | [30 Koters](https://open.spotify.com/album/7vQQndjftSKBXE6WSzNHJ5) | 2:36 |
 | 75 | [LA LA LA](https://open.spotify.com/track/3X6Zjx6LuR3bGyhYSg31Sg) | [Parsa](https://open.spotify.com/artist/7zq4HhXQ1Tp9LRE7MtEN9m), [DANYAL](https://open.spotify.com/artist/1rvO8a7Ma74uksPafdq2DF), [Dario Santana](https://open.spotify.com/artist/0y14WanKsCSjfqVk18HoFk) | [LA LA LA](https://open.spotify.com/album/1NUISEphOZVjZQaX1Eb8iW) | 2:42 |
 
-Snapshot ID: `AAAAAM+dzYVVrV2Vb6w7lBMyiz2WEOWx`
+Snapshot ID: `AAAAAIfBRjJvOa2ZJGVxmf4/z1loay2X`

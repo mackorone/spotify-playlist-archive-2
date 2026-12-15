@@ -6730,7 +6730,7 @@
       ],
       "date_added": "2026-03-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 173419,
       "name": "Hypnotise",
       "url": "https://open.spotify.com/track/6EZz5l9orMw7FJdLzw73to"
@@ -9764,7 +9764,7 @@
       ],
       "date_added": "2026-07-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 221322,
       "name": "Needle On The Record",
       "url": "https://open.spotify.com/track/7hPpYgOa6hiKodxQleM7e1"
@@ -14571,6 +14571,28 @@
     },
     {
       "album": {
+        "name": "The Launch",
+        "url": "https://open.spotify.com/album/6J3Pzt1VZMAnZYBlVW8VYU"
+      },
+      "artists": [
+        {
+          "name": "D'Angello & Francis",
+          "url": "https://open.spotify.com/artist/63YpQAD9YjknZPfMVYqyIK"
+        },
+        {
+          "name": "Lewis Laite",
+          "url": "https://open.spotify.com/artist/2b0vMnjRQjc7qi7y2lrCfb"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172894,
+      "name": "The Launch",
+      "url": "https://open.spotify.com/track/6HQ6GHirZaOvEZZPjXn8T8"
+    },
+    {
+      "album": {
         "name": "The Lone Ranger",
         "url": "https://open.spotify.com/album/3tkyV2SZsHRE8GZ9SkCIVP"
       },
@@ -15558,6 +15580,32 @@
       "duration_ms": 184888,
       "name": "Twisted",
       "url": "https://open.spotify.com/track/2hVKyTO50HPKfVmFas7Fcm"
+    },
+    {
+      "album": {
+        "name": "Ultimate",
+        "url": "https://open.spotify.com/album/1J0amqaJF8C6UEDaoIhha4"
+      },
+      "artists": [
+        {
+          "name": "R3HAB",
+          "url": "https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ"
+        },
+        {
+          "name": "Vion Konger",
+          "url": "https://open.spotify.com/artist/30IONe5gqXy6MXSNHVCCYP"
+        },
+        {
+          "name": "Skytech",
+          "url": "https://open.spotify.com/artist/4CrDEHL7ysNabeYvL3xjUX"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 135230,
+      "name": "Ultimate",
+      "url": "https://open.spotify.com/track/0lBxnukGy2HjeXA4RFXPZM"
     },
     {
       "album": {

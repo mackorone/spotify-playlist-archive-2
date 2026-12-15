@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 
 > The newest arrivals\. Cover: Mr Eazi
 
-[Spotify](https://open.spotify.com/user/spotify) - 69,654 likes - 44 songs - 2 hr 4 min
+[Spotify](https://open.spotify.com/user/spotify) - 69,667 likes - 44 songs - 2 hr 4 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX173KZtX43vV.md) - [plain]
 | 8 | [On Me](https://open.spotify.com/track/5NR4YjS8uoKOCA0AUFon86) | [USHER](https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj) | [On Me](https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM) | 3:56 |
 | 9 | [Free \- 10 Year Anniversary](https://open.spotify.com/track/5Q25YdFUr34dSxSQCIBbyO) | [Post Malone](https://open.spotify.com/artist/246dkjvS1zLTtiykXe5h60), [Leon Thomas](https://open.spotify.com/artist/0nnBZ8FXWjG9wZgM2cpfeb) | [Stoney \(10 Year Anniversary\)](https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt) | 3:05 |
 | 10 | [Motion \(with Jack Harlow\)](https://open.spotify.com/track/2TEC4FaIKRVy0xVTnQqWM6) | [BNYX®](https://open.spotify.com/artist/6os1temnovzJIEGRUmn3fG), [Jack Harlow](https://open.spotify.com/artist/2LIk90788K0zvyj2JJVwkJ) | [Motion \(with Jack Harlow\)](https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj) | 2:04 |
-| 11 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 1:56 |
+| 11 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 2:00 |
 | 12 | [Risk Assessment](https://open.spotify.com/track/6wPtAa1cum2KSj6Xfx8Vkl) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [HBK](https://open.spotify.com/album/0b66mplmDXBoOsmFLVEaq6) | 2:53 |
 | 13 | [Do Not Like](https://open.spotify.com/track/1R4ncJgwj59leVaG9r5X5V) | [Owen Saward](https://open.spotify.com/artist/6uoe9e35wfVDtfCYtPoZdd) | [Complicated](https://open.spotify.com/album/2jzwmxlBuG7eEJaWQ01yK1) | 3:44 |
 | 14 | [ELEFANT](https://open.spotify.com/track/6O7TabaPh5g6MQ6dEa9LrN) | [DARGZ](https://open.spotify.com/artist/0AggcZhPMyJglaaruoxJpN) | [ELEFANT](https://open.spotify.com/album/27fobpi9CACa1s27XLxcy1) | 2:16 |

@@ -3033,6 +3033,24 @@
     },
     {
       "album": {
+        "name": "Hunpluged",
+        "url": "https://open.spotify.com/album/57XwUR66RBKqgIcQCffHfI"
+      },
+      "artists": [
+        {
+          "name": "Masayoshi Takanaka",
+          "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 360000,
+      "name": "BLUE LAGOON",
+      "url": "https://open.spotify.com/track/2jakPMgOW0ULAZ1BXGjAja"
+    },
+    {
+      "album": {
         "name": "Elvis Presley",
         "url": "https://open.spotify.com/album/7GXP5OhYyPVLmcVfO9Iqin"
       },
@@ -14953,6 +14971,24 @@
     },
     {
       "album": {
+        "name": "Harvest (2009 Remaster)",
+        "url": "https://open.spotify.com/album/2l3QxNo4QubBNmVKxLeum0"
+      },
+      "artists": [
+        {
+          "name": "Neil Young",
+          "url": "https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271933,
+      "name": "Out on the Weekend - 2009 Remaster",
+      "url": "https://open.spotify.com/track/7DqktFsRwJa0XDFPMjV1xJ"
+    },
+    {
+      "album": {
         "name": "Luv N Chaos",
         "url": "https://open.spotify.com/album/0H28jSSR9L1HMmvk47xtXg"
       },
@@ -22838,6 +22874,24 @@
       "duration_ms": 177000,
       "name": "Waking Up",
       "url": "https://open.spotify.com/track/6d5KjyeBSbzh6bbczubWko"
+    },
+    {
+      "album": {
+        "name": "On the Beach",
+        "url": "https://open.spotify.com/album/3w5Hok05AFjCLy269xXM7e"
+      },
+      "artists": [
+        {
+          "name": "Neil Young",
+          "url": "https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162120,
+      "name": "Walk On - 2016 Remaster",
+      "url": "https://open.spotify.com/track/1MF5iQOhiz11mhehiqjPMN"
     },
     {
       "album": {

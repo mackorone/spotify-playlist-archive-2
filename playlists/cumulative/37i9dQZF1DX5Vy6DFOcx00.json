@@ -1415,6 +1415,32 @@
     },
     {
       "album": {
+        "name": "Madvillainy",
+        "url": "https://open.spotify.com/album/19bQiwEKhXUBJWY6oV3KZk"
+      },
+      "artists": [
+        {
+          "name": "Madvillain",
+          "url": "https://open.spotify.com/artist/2aoFQUeHD1U7pL098lRsDU"
+        },
+        {
+          "name": "Madlib",
+          "url": "https://open.spotify.com/artist/5LhTec3c7dcqBvpLRWbMcf"
+        },
+        {
+          "name": "MF DOOM",
+          "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 130479,
+      "name": "All Caps",
+      "url": "https://open.spotify.com/track/21O0XXPEWPtePt5RMY93Ob"
+    },
+    {
+      "album": {
         "name": "The College Dropout",
         "url": "https://open.spotify.com/album/4Uv86qWpGTxf7fU7lG5X6F"
       },
@@ -2080,7 +2106,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 197639,
       "name": "Angel Of My Dreams",
       "url": "https://open.spotify.com/track/46cW6zufU9Woo11TLs2i6X"
@@ -3236,6 +3262,24 @@
       "duration_ms": 159001,
       "name": "Backstroke",
       "url": "https://open.spotify.com/track/5Zbn1bJ3yxodPIRgJCp9xh"
+    },
+    {
+      "album": {
+        "name": "Backyardigans",
+        "url": "https://open.spotify.com/album/3OandyPUF5e5uABV0zQcZY"
+      },
+      "artists": [
+        {
+          "name": "Tay Money",
+          "url": "https://open.spotify.com/artist/6R6EfP43F8ZuMcilsE4zs7"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 120511,
+      "name": "Backyardigans",
+      "url": "https://open.spotify.com/track/1GqpmmQ56P9lMv2uX1uPAG"
     },
     {
       "album": {
@@ -6604,7 +6648,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 146493,
       "name": "Clouds",
       "url": "https://open.spotify.com/track/5u2vOSftv32iQpSZvP6ugV"
@@ -7432,6 +7476,28 @@
       "duration_ms": 146228,
       "name": "cross my heart",
       "url": "https://open.spotify.com/track/4yJ1fD1LvIVtTDOu4NyKLU"
+    },
+    {
+      "album": {
+        "name": "Chapters (Deluxe)",
+        "url": "https://open.spotify.com/album/4hynGWtmIAaKmaOm8snH71"
+      },
+      "artists": [
+        {
+          "name": "Yuna",
+          "url": "https://open.spotify.com/artist/3kHVioJpVxlazAAKQ64pC1"
+        },
+        {
+          "name": "USHER",
+          "url": "https://open.spotify.com/artist/23zg3TcAtWQy7J6upgbUnj"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 243133,
+      "name": "Crush",
+      "url": "https://open.spotify.com/track/3Txcx4jhuiTZSvhAL0WaRc"
     },
     {
       "album": {
@@ -13778,7 +13844,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 293473,
       "name": "Hallelujah (feat. Choir! Choir! Choir!)",
       "url": "https://open.spotify.com/track/6NsNOf1RBVErTqrHEFYjQ4"
@@ -18248,7 +18314,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 220144,
       "name": "Jealousy",
       "url": "https://open.spotify.com/track/4iPkafvcL6CeyAcsvZERCk"
@@ -18284,7 +18350,7 @@
       ],
       "date_added": "2022-01-19",
       "date_added_asterisk": false,
-      "date_removed": "2022-03-23",
+      "date_removed": null,
       "duration_ms": 215280,
       "name": "Jenny (I Wanna Ruin Our Friendship)",
       "url": "https://open.spotify.com/track/4JLBDUYSaOMPYND0iWeSWQ"
@@ -18990,7 +19056,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 166759,
       "name": "Killer, Baby",
       "url": "https://open.spotify.com/track/1rFmwFVlQR0EjWBingBep6"
@@ -19904,7 +19970,7 @@
       ],
       "date_added": "2026-10-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 220588,
       "name": "Lies (feat. Lana Del Rey)",
       "url": "https://open.spotify.com/track/4EVSMqqVEehvyyOBmjNTlA"
@@ -24029,6 +24095,28 @@
     },
     {
       "album": {
+        "name": "ghostland forever",
+        "url": "https://open.spotify.com/album/1GB7UPHNYfsHCmXhTWSl6V"
+      },
+      "artists": [
+        {
+          "name": "overtonight",
+          "url": "https://open.spotify.com/artist/3WUqGdcFJJquJgCPkEzCfs"
+        },
+        {
+          "name": "kaysnoto",
+          "url": "https://open.spotify.com/artist/4F5j57znw5bPFjrZzXfDNt"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 124582,
+      "name": "my music's violent (feat. Kaysnoto)",
+      "url": "https://open.spotify.com/track/03P5uI374U5D6nuKl9nyVO"
+    },
+    {
+      "album": {
         "name": "Nothing But The Best (Remastered)",
         "url": "https://open.spotify.com/album/3i67sGIVw8EBlgfSRv3Lj2"
       },
@@ -24608,7 +24696,7 @@
       ],
       "date_added": "2026-09-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 181270,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J"
@@ -30349,6 +30437,24 @@
     },
     {
       "album": {
+        "name": "Of the Heart, of the Soul and of the Cross: The Utopian Experience",
+        "url": "https://open.spotify.com/album/6xqvHfmnH7iM10Zb12v2hL"
+      },
+      "artists": [
+        {
+          "name": "P.M. Dawn",
+          "url": "https://open.spotify.com/artist/5DgjOwTN6o76J5Gf8MzEoL"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255160,
+      "name": "Set Adrift On Memory Bliss",
+      "url": "https://open.spotify.com/track/7vo0ILIm1He4wo30ikYBHh"
+    },
+    {
+      "album": {
         "name": "Seven",
         "url": "https://open.spotify.com/album/4bahLUJtW6lWbzyAfn4xD0"
       },
@@ -32170,7 +32276,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 171486,
       "name": "Soviet Connection \u2014 The Theme from Grand Theft Auto IV",
       "url": "https://open.spotify.com/track/5AAXvrvpClghVZIvk5wPqf"
@@ -32456,7 +32562,7 @@
       ],
       "date_added": "2026-11-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 247279,
       "name": "Stand By Me - Live at The Print Shop",
       "url": "https://open.spotify.com/track/3CuM5NvE8YszSb6r7ymjQe"
@@ -37480,6 +37586,32 @@
       "duration_ms": 242373,
       "name": "Viva La Vida",
       "url": "https://open.spotify.com/track/4V3yWiPr5KDy7SGQhfUq2T"
+    },
+    {
+      "album": {
+        "name": "NITROUS",
+        "url": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n"
+      },
+      "artists": [
+        {
+          "name": "Don Toliver",
+          "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+        },
+        {
+          "name": "Tame Impala",
+          "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+        },
+        {
+          "name": "FKA twigs",
+          "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 187906,
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo"
     },
     {
       "album": {

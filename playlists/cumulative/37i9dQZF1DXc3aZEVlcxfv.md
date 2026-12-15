@@ -4,7 +4,7 @@
 
 > If you're blessed!
 
-716 songs - 2 day 0 hr 27 min
+717 songs - 2 day 0 hr 30 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@
 | [Brand New](https://open.spotify.com/track/4WCBSb5NDE838b3ipKbJ0K) | [Baron Jay](https://open.spotify.com/artist/3I92MLYQY4V30w9jXnKhbv), [Clinton Flames](https://open.spotify.com/artist/3LEYSk47eQzeiwihi4f1Ye), [Mairos](https://open.spotify.com/artist/6magWqKDY1pnK2maOgtH6s) | [Brand New](https://open.spotify.com/album/2fjjqAlBO9REDateIMizaX) | 3:01 | 2025-09-12 | 2026-02-06 |
 | [Brand New](https://open.spotify.com/track/79BAu1gF05YP9UlYusl1ha) | [Dr\. Prinz](https://open.spotify.com/artist/2vfO5rYj2XlUvUchSO1GOq), [Paul Chisom](https://open.spotify.com/artist/3EuZi8lRLkF7cQnI1hb2MV) | [Grateful \- EP](https://open.spotify.com/album/15yMBEqqkIPWHLlj92hSle) | 2:52 | 2024-10-25 | 2025-03-21 |
 | [Brand New](https://open.spotify.com/track/0Rdeo8okBZiBc6MV6Jv98j) | [Nuelzo](https://open.spotify.com/artist/6CPuXxiR9CqQ0d2irmAlnR), [KIMAH](https://open.spotify.com/artist/3A3j7JESpmqIZQNz4C7GRn), [SOD MUSIQ](https://open.spotify.com/artist/7mnFt3PI9H2cGgHDLROJHY) | [Brand New](https://open.spotify.com/album/0EKBkpWSi4KEtWPzfI9pGO) | 2:24 | 2026-03-20 | 2026-04-21 |
-| [Breakthrough](https://open.spotify.com/track/2IKGA1CxxaDvYkdowBCvbN) | [Noël Mio](https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta) | [Breakthrough](https://open.spotify.com/album/5Uubczhxq1GTQqGbz6SivQ) | 3:00 | 2026-06-26 |  |
+| [Breakthrough](https://open.spotify.com/track/2IKGA1CxxaDvYkdowBCvbN) | [Noël Mio](https://open.spotify.com/artist/7JzZd8sCTmIpJW62zNS0ta) | [Breakthrough](https://open.spotify.com/album/5Uubczhxq1GTQqGbz6SivQ) | 3:00 | 2026-06-26 | 2026-12-15 |
 | [C'est La Vie](https://open.spotify.com/track/1cmeBydmtajcUdCctwXCNC) | [BELIVAS](https://open.spotify.com/artist/6upU4ND688RA6rchdIyIqB), [SEYHGA](https://open.spotify.com/artist/6nDYfLpJkJKMVjn9M12Zws) | [C'est La Vie](https://open.spotify.com/album/6V1tnNQpbCAKx9iNYGJgEO) | 2:20 | 2026-03-06 | 2026-03-20 |
 | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/track/1mdSVLXx0KjDlVrJ5DP3QJ) | [Tomi Favored](https://open.spotify.com/artist/3ioczYyxauJe6sFCd300bZ), [Godswill Oyor](https://open.spotify.com/artist/2jx4PnzyAZ9ylhqSwpjFtS) | [Call Me One Hundred \(Spontaneous Worship\)](https://open.spotify.com/album/3Q2FGSIvPi8PMdqgNMfsTP) | 3:08 | 2026-10-16 | 2026-11-12 |
 | [Call the Father](https://open.spotify.com/track/7anRj0ePN0dHzPNyzlsu14) | [Reblah](https://open.spotify.com/artist/7EHtFdWeBK26GJ5lKt02SV), [Monaze](https://open.spotify.com/artist/7JNHDlrPW4GTk61apyMASG), [Minister Taf](https://open.spotify.com/artist/1ezk4wCEQQTUDbmBVo2Wm2) | [Call the Father](https://open.spotify.com/album/6Ord6iPTK4z4hpGpYoTWjq) | 2:35 | 2025-01-24 | 2025-02-28 |
@@ -284,6 +284,7 @@
 | [He Has Done It](https://open.spotify.com/track/3tjjbmXmertILW8ExDYqxI) | [Eljoe Onoja](https://open.spotify.com/artist/63Y0MtLSfC9rjMZ1KsqTZi), [Ema Onyx](https://open.spotify.com/artist/6Cnb464ggB0K5HuPfeci5F) | [He Has Done It](https://open.spotify.com/album/6Bbqg3g4trUiOLoo5a7uv9) | 8:23 | 2026-07-31 | 2026-09-12 |
 | [He Is Enough](https://open.spotify.com/track/4qEjiYIeD60K7dXcFYYkLS) | [kaestrings](https://open.spotify.com/artist/7eEP4TA1RioDH3OBKPcQEC) | [He Is Enough](https://open.spotify.com/album/3wh80jvwtIwEpPeXb0hgE8) | 2:07 | 2024-09-27 | 2025-02-28 |
 | [He Will Provide](https://open.spotify.com/track/6Ej9JXSMgBATGtAwQq3HTb) | [Daniel Ojo](https://open.spotify.com/artist/7C8rUwAKMYgQifAuQGNS7r), [David Dam](https://open.spotify.com/artist/1vNw15c6UztXmCZTCwTPdc) | [He Will Provide](https://open.spotify.com/album/4uMDmd8DPzOkSKMP3CgBuo) | 5:56 | 2026-01-09 | 2026-04-28 |
+| [Heaven](https://open.spotify.com/track/0bfUeaNE5MX8DfzZJeJke1) | [Itohan](https://open.spotify.com/artist/20fyD4LblbtXAouj5h8IT1) | [Heaven](https://open.spotify.com/album/4J59ph3wYXm80sxkC2jC3P) | 3:00 | 2026-11-20 |  |
 | [heaven on earth](https://open.spotify.com/track/5z2Iiuh9BOAyeiKNm4H6Ck) | [Sinmidele](https://open.spotify.com/artist/0xmUZqkqmJfezc0fzyfboj) | [heaven on earth](https://open.spotify.com/album/4gyOK38hfHydcIWYZxrWeA) | 3:23 | 2024-09-27 |  |
 | [Heaven's Got My Back](https://open.spotify.com/track/0CxtJRvWV4wx9PgtpPuaII) | [Chidiya Ohiagu](https://open.spotify.com/artist/7H9pyCCQxjzJb9aaIsrSgp), [Kingdmusic](https://open.spotify.com/artist/3BJmyFO1PAwy3kW5YzdvQL) | [Heaven's Got My Back](https://open.spotify.com/album/50RExeqQJQuzvidZovHFQ2) | 2:30 | 2025-08-08 | 2025-09-26 |
 | [Help Comes From The Lord](https://open.spotify.com/track/07PyYDcfpW30LVWVWcmf7y) | [Mayor Boss](https://open.spotify.com/artist/5SG33RwNDk7t92dRUKyLUZ) | [Goodness and Mercy](https://open.spotify.com/album/0PZOVxAh65OGV49iYt7AWK) | 2:29 | 2025-09-05 | 2025-12-12 |

@@ -1,6 +1,6 @@
 {
   "description": "Este es el Reggae, al sur del continente americano. Foto: FMK & Los Cafres",
-  "num_followers": 77845,
+  "num_followers": 77852,
   "original_name": "Reggae al Sur",
   "owner": {
     "name": "Spotify",
@@ -971,22 +971,6 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
-        "name": "Cover Me",
-        "url": "https://open.spotify.com/album/7pWasGxWxY1oVOA852CSM0"
-      },
-      "artists": [
-        {
-          "name": "Quique Neira",
-          "url": "https://open.spotify.com/artist/7BfDn0T1IbJiD0U8j27obe"
-        }
-      ],
-      "duration_ms": 325124,
-      "name": "Pensando En Ti",
-      "url": "https://open.spotify.com/track/5eqOwQa8tABk6m6wMPRJSd"
-    },
-    {
-      "added_at": "2026-12-11 03:00:43",
-      "album": {
         "name": "Runfla Calavera",
         "url": "https://open.spotify.com/album/7jSJ3aBEE9ENZrg5LJPAfc"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 205480,
       "name": "D\u00e9jalo Fluir",
       "url": "https://open.spotify.com/track/32occ8ejTn4YM90KhPBAQA"
+    },
+    {
+      "added_at": "2026-12-11 03:00:43",
+      "album": {
+        "name": "Cover Me",
+        "url": "https://open.spotify.com/album/7pWasGxWxY1oVOA852CSM0"
+      },
+      "artists": [
+        {
+          "name": "Quique Neira",
+          "url": "https://open.spotify.com/artist/7BfDn0T1IbJiD0U8j27obe"
+        }
+      ],
+      "duration_ms": 325124,
+      "name": "Pensando En Ti",
+      "url": "https://open.spotify.com/track/5eqOwQa8tABk6m6wMPRJSd"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1131,8 +1131,8 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
-        "name": "Arena Version",
-        "url": "https://open.spotify.com/album/20VWXhoif9kqcM5LCsBSSq"
+        "name": "Soul Reggae",
+        "url": "https://open.spotify.com/album/0ilGytXUMqHh6DPYQSmFqk"
       },
       "artists": [
         {
@@ -1140,17 +1140,21 @@
           "url": "https://open.spotify.com/artist/50UQHipbWWMFQiT6DZYvHN"
         },
         {
-          "name": "Sgt. Remo",
-          "url": "https://open.spotify.com/artist/4MF8t25abZJEK1tR7bpcTY"
+          "name": "Mimi Maura",
+          "url": "https://open.spotify.com/artist/4VKHNaUBImLsxPOCdG5Mwl"
         },
         {
-          "name": "Kutral Dub",
-          "url": "https://open.spotify.com/artist/2NmjwECFpNiGCmUDtc0z5v"
+          "name": "Sergio Rotman",
+          "url": "https://open.spotify.com/artist/5LIztkABrgk6Qzb7XUSaSA"
+        },
+        {
+          "name": "Soul Reggae",
+          "url": "https://open.spotify.com/artist/0pid9Vzg6fTn41JwVIVCJB"
         }
       ],
-      "duration_ms": 244444,
-      "name": "Arena Version",
-      "url": "https://open.spotify.com/track/3oAUVfFzZ7snjsyb0CqDOU"
+      "duration_ms": 218000,
+      "name": "Trenchtown rock",
+      "url": "https://open.spotify.com/track/4XYPh5gOB5cj02SE0NEig8"
     },
     {
       "added_at": "2026-12-11 03:00:43",
@@ -1219,8 +1223,8 @@
     {
       "added_at": "2026-12-11 03:00:43",
       "album": {
-        "name": "Soul Reggae",
-        "url": "https://open.spotify.com/album/0ilGytXUMqHh6DPYQSmFqk"
+        "name": "Arena Version",
+        "url": "https://open.spotify.com/album/20VWXhoif9kqcM5LCsBSSq"
       },
       "artists": [
         {
@@ -1228,21 +1232,17 @@
           "url": "https://open.spotify.com/artist/50UQHipbWWMFQiT6DZYvHN"
         },
         {
-          "name": "Mimi Maura",
-          "url": "https://open.spotify.com/artist/4VKHNaUBImLsxPOCdG5Mwl"
+          "name": "Sgt. Remo",
+          "url": "https://open.spotify.com/artist/4MF8t25abZJEK1tR7bpcTY"
         },
         {
-          "name": "Sergio Rotman",
-          "url": "https://open.spotify.com/artist/5LIztkABrgk6Qzb7XUSaSA"
-        },
-        {
-          "name": "Soul Reggae",
-          "url": "https://open.spotify.com/artist/0pid9Vzg6fTn41JwVIVCJB"
+          "name": "Kutral Dub",
+          "url": "https://open.spotify.com/artist/2NmjwECFpNiGCmUDtc0z5v"
         }
       ],
-      "duration_ms": 218000,
-      "name": "Trenchtown rock",
-      "url": "https://open.spotify.com/track/4XYPh5gOB5cj02SE0NEig8"
+      "duration_ms": 244444,
+      "name": "Arena Version",
+      "url": "https://open.spotify.com/track/3oAUVfFzZ7snjsyb0CqDOU"
     },
     {
       "added_at": "2026-12-11 03:00:43",

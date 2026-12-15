@@ -1,6 +1,6 @@
 {
   "description": "Latin Afrobeats heat that will make you sweat \ud83e\udd75 Cover: Kapo",
-  "num_followers": 142733,
+  "num_followers": 142737,
   "original_name": "Afro Ritmo",
   "owner": {
     "name": "Spotify",
@@ -1615,6 +1615,26 @@
     {
       "added_at": "2026-11-20 05:01:14",
       "album": {
+        "name": "Momento Zero",
+        "url": "https://open.spotify.com/album/2cwbnZ6i3Zrjt5guhxHw6d"
+      },
+      "artists": [
+        {
+          "name": "Danny Polo",
+          "url": "https://open.spotify.com/artist/0nhnCORnFBXUJdgWzIbPIm"
+        },
+        {
+          "name": "Mpax",
+          "url": "https://open.spotify.com/artist/7cjS7KNLvZGL1f39wICavK"
+        }
+      ],
+      "duration_ms": 157699,
+      "name": "Momento Zero",
+      "url": "https://open.spotify.com/track/1PzmZIxr5XIvfgRA1uYBqe"
+    },
+    {
+      "added_at": "2026-11-20 05:01:14",
+      "album": {
         "name": "Miss World Body",
         "url": "https://open.spotify.com/album/2hIquStMDqTNLIA37pXVbn"
       },
@@ -1635,26 +1655,6 @@
       "duration_ms": 179012,
       "name": "Miss World Body",
       "url": "https://open.spotify.com/track/14OBjyi6JPfSQ04q2aPOs1"
-    },
-    {
-      "added_at": "2026-11-20 05:01:14",
-      "album": {
-        "name": "Momento Zero",
-        "url": "https://open.spotify.com/album/2cwbnZ6i3Zrjt5guhxHw6d"
-      },
-      "artists": [
-        {
-          "name": "Danny Polo",
-          "url": "https://open.spotify.com/artist/0nhnCORnFBXUJdgWzIbPIm"
-        },
-        {
-          "name": "Mpax",
-          "url": "https://open.spotify.com/artist/7cjS7KNLvZGL1f39wICavK"
-        }
-      ],
-      "duration_ms": 157699,
-      "name": "Momento Zero",
-      "url": "https://open.spotify.com/track/1PzmZIxr5XIvfgRA1uYBqe"
     },
     {
       "added_at": "2026-11-20 05:01:14",

@@ -4,7 +4,7 @@
 
 > Enjoy the freshest K\-Pop new releases \(Cover: JIHYO\) \(국내 최신곡을 플레이리스트로 만나보세요!\)
 
-17,244 songs - 40 day 20 hr 27 min
+17,248 songs - 40 day 20 hr 42 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3147,6 +3147,7 @@
 | [Dear All the Grown\-ups](https://open.spotify.com/track/12gGWyxb5KUapfDIE8AGHh) | [Boramiyu](https://open.spotify.com/artist/4CWuEFVuRfUm7LrGmMBMrN) | [clover \#3](https://open.spotify.com/album/5si1ycw0OQ4NdLiO84wLMb) | 3:38 | 2025-10-21 | 2025-10-31 |
 | [dear ari](https://open.spotify.com/track/2DdGj1EfEHM6nPn85yNXsx) | [Mingginyu](https://open.spotify.com/artist/29UQ130XMQDR55X4Rmjapd) | [To.](https://open.spotify.com/album/4XChcwxga72OlkK56y7jZ6) | 2:19 | 2025-06-26 | 2025-07-08 |
 | [Dear Boy](https://open.spotify.com/track/21EIRXBv8YzHAz64Mu1EcG) | [Meego](https://open.spotify.com/artist/1a09srXkFLTxDTfQRGRpNy) | [Dear Boy](https://open.spotify.com/album/4lwTLfZYtA1zmS5ohYyS4i) | 3:50 | 2026-05-21 | 2026-06-09 |
+| [Dear Child](https://open.spotify.com/track/3IHm7wfWLCV16DBKKoEE8t) | [Solji](https://open.spotify.com/artist/54EEMb9uR0v9PWoWtQhTEo) | [Dear Child](https://open.spotify.com/album/0ult4ER2eCuUItG0pglXBR) | 4:00 | 2026-12-15 |  |
 | [Dear Ex](https://open.spotify.com/track/5ND1chgcEd8LzbgRZR1XdX) | [Gist](https://open.spotify.com/artist/7MWT3sTDz6GemZla4Y5oCk), [TRADE L](https://open.spotify.com/artist/6b29EYSqnLhUyxC3yyNbyr) | [GTA 7 : side b](https://open.spotify.com/album/5npeqX9OYmOlwle0dWoGLV) | 2:28 | 2025-07-28 | 2025-08-11 |
 | [Dear Fall](https://open.spotify.com/track/1zmaOkXV1s5G5r5Rqkvy2n) | [Cha ga eul](https://open.spotify.com/artist/4mSV7GdIFUByJJVxI4HyOi) | [Dear Fall](https://open.spotify.com/album/0yylG3rQTi5BAlX26WK8F2) | 4:12 | 2023-10-10 | 2023-11-11 |
 | [Dear Friend](https://open.spotify.com/track/4YOWwta3eCxa33chRePaUn) | [PATEKO](https://open.spotify.com/artist/0J372uvAXbRjLFSoAVE2lp), [Kid Wine](https://open.spotify.com/artist/4AUvnqezrLIzhkWD7TuICb) | [Patek on Wine 1.5](https://open.spotify.com/album/4Jf3qfoRKHAHnzFpuRPIO3) | 3:38 | 2026-03-19 | 2026-04-02 |
@@ -3447,6 +3448,7 @@
 | [Do\-re\-mi\-fa](https://open.spotify.com/track/0QfAVkbO0cxDe6ibSnQW4c) | [Park Eunbin](https://open.spotify.com/artist/1ANiPe6RWnAKnfwORN5vxP) | [Present](https://open.spotify.com/album/0eia9DMR5uq7qYcmhxxFzq) | 3:07 | 2024-01-04 | 2024-03-14 |
 | [Docent](https://open.spotify.com/track/1Mp7M2mX5vseZYp5lTBPPQ) | [Mabelle](https://open.spotify.com/artist/00FtXGnbABOgLMtxk6A8CT) | [Docent](https://open.spotify.com/album/7pjn3pJAt2aPgKFSS0z1RY) | 3:32 | 2022-07-12 | 2022-07-28 |
 | [Doctor](https://open.spotify.com/track/4RbFKG6CxfKaITwfQS2AaK) | [Baek A Yeon](https://open.spotify.com/artist/5UKoKVlU7EDN4UgDuVRAbX) | [Doctor](https://open.spotify.com/album/7ebWo35Ic7FMJpnzcrnYt1) | 3:05 | 2022-08-17 | 2022-08-31 |
+| [Doctor](https://open.spotify.com/track/2eaiFxKdYbNJGudaUWmHY6) | [ILHOON](https://open.spotify.com/artist/7McwKT2tZl8LMXUQRH3YDM) | [Doctor](https://open.spotify.com/album/5mH63SRwKMGZs9rpHhZMjf) | 2:57 | 2026-12-15 |  |
 | [Doctor \(feat\. Benny Bennefit\)](https://open.spotify.com/track/2CMI0ZtH7tTVucP16yTfP5) | [Kitso](https://open.spotify.com/artist/4OJPgRG5O0xvUwZYQZ198s), [Benny Bennefit](https://open.spotify.com/artist/2p1J6XlTxpLDEI1uHnP4LH) | [Lost & Found](https://open.spotify.com/album/3kldpY0hT55KXduMoXQVXY) | 3:49 | 2023-03-03 | 2023-03-28 |
 | [Doctor Fish](https://open.spotify.com/track/22M3uYMnr2waPuYBYAfhXI) | [Gwangil Jo](https://open.spotify.com/artist/49cCO8Hy5heGnXj9hb6KEW) | [Doctor Fish](https://open.spotify.com/album/47RThMKeasyc5z7foUT1d1) | 3:06 | 2023-11-10 | 2023-12-14 |
 | [Doctor! Doctor!](https://open.spotify.com/track/7en6ZODJ7STm2ocxqKoYZs) | [ZEROBASEONE](https://open.spotify.com/artist/7cjg7EkeZy3OI5o9Qthc6n) | [Doctor! Doctor!](https://open.spotify.com/album/3CNyLUNNW8lRWVHccyGokL) | 2:32 | 2025-01-20 | 2025-02-21 |
@@ -12631,6 +12633,7 @@
 | [Soggy soggy \(feat\. JEONAIN\)](https://open.spotify.com/track/38t9a8VqpAJECDZxmw7811) | [Chamsom](https://open.spotify.com/artist/5xNWQgdUZS4YN7xAYItpKi), [JEONAIN](https://open.spotify.com/artist/1dvhwpnbP8XvRpgu9amuNm) | [Soggy soggy \(feat\. JEONAIN\)](https://open.spotify.com/album/37zHF0IjiuHCBZcwY8KSHj) | 2:50 | 2025-06-09 | 2025-06-23 |
 | [SOJU \(feat\. Chillin Homie\)](https://open.spotify.com/track/21OgkvloxqhPVgBifeVZyR) | [DAMO](https://open.spotify.com/artist/00xF90qNDbgLT8GvFVDrjt), [Chillin Homie](https://open.spotify.com/artist/5f48MQLr5eOXHcR4lFE1BM) | [SOJU \(feat\. Chillin Homie\)](https://open.spotify.com/album/7J95aaOPywFgViIjBDgz3L) | 3:27 | 2022-09-02 | 2022-09-09 |
 | [Soju Everyday \(Eng ver.\)](https://open.spotify.com/track/6nTc6ZvYl9XV9y7EL6b59K) | [RILLAZ](https://open.spotify.com/artist/02bDbrCkBY9JFqqho3SmJK) | [Soju Everyday](https://open.spotify.com/album/6vGhhycvuSkH2AgpV3qr8v) | 4:39 | 2026-06-29 | 2026-07-07 |
+| [Sol Fa Mi Re Do Si La Sol](https://open.spotify.com/track/6Jd4WxpBfrey9Um3hwC5ol) | [Kim Gun Mo](https://open.spotify.com/artist/7ueOlHsDGBjqZfjpDj4oJO) | [Sol Fa Mi Re Do Si La Sol](https://open.spotify.com/album/4DGW6QYugOj6nIGHSnHFDN) | 3:16 | 2026-12-15 |  |
 | [Solace](https://open.spotify.com/track/3lOiu8K5n6SpBqQYmzG39C) | [LambC](https://open.spotify.com/artist/0BpbTGO68X4wV2aLBzjnhL), [Suyo](https://open.spotify.com/artist/6gKKbq1sXZsj3CumLq7v6A) | [Solace](https://open.spotify.com/album/5Vd6pz45DeheMBzQYoEbrh) | 3:07 | 2025-07-15 | 2025-07-25 |
 | [Solar System](https://open.spotify.com/track/1Pa5HDJ8XuDOvURilGrp1j) | [KIMSEJEONG](https://open.spotify.com/artist/1lFLniFTaPjYCtQZvDXpqu) | [Solar System](https://open.spotify.com/album/1Wd7Z5jWT4YdmccKph8Rmq) | 3:52 | 2025-12-17 | 2026-01-02 |
 | [SOLDIER \(Prod\. Kris Main\)](https://open.spotify.com/track/2SoQ98vOiYrfPEbzfqedpe) | [BOO HYUNSEOK](https://open.spotify.com/artist/6OU7aK8iNRtzcuipq3jpsQ), [Max Kim](https://open.spotify.com/artist/0DFdiCbtDcq6S8oYvbRakL) | [SOLDIER](https://open.spotify.com/album/4wze0WbdWYm0uWpocnFVWn) | 2:47 | 2022-04-20 | 2022-05-03 |
@@ -14243,6 +14246,7 @@
 | [THIS Is My Life](https://open.spotify.com/track/14ISRyduGwFh1MIFTZY5Jz) | [JUSTHIS](https://open.spotify.com/artist/0Ch0t9gI47Lkal71uQnmV3) | [THIS Is My Life](https://open.spotify.com/album/52rSYh8ESw8PAG30rXOc4F) | 2:57 | 2022-09-08 | 2022-11-07 |
 | [This is my love](https://open.spotify.com/track/4kFkXg9dGvLaaDJUb0ImFo) | [Sukwon Yoon](https://open.spotify.com/artist/479FJWt17iCfT8B88WWSn2) | [This is my love](https://open.spotify.com/album/6tCSi9Eo7A7VVxw9qQNqcb) | 2:18 | 2026-05-13 | 2026-05-27 |
 | [this is not a love song](https://open.spotify.com/track/02WtbZhLOGOdut68sAs5aB) | [MONA](https://open.spotify.com/artist/1cFDUoQ5wYnwrHsSkwvUHr) | [this is not a love song](https://open.spotify.com/album/0BnaolN5a5sCBUXUJIpA0d) | 3:21 | 2022-11-06 | 2022-12-22 |
+| [This is our Christmas](https://open.spotify.com/track/6JCcs5VOFi0o2w674bDLjN) | [Forestella](https://open.spotify.com/artist/4Phfy4o60wGqoPQFl5oCP8) | [This is our Christmas](https://open.spotify.com/album/3ADSwkFOeDnuQDctZUJkDp) | 4:43 | 2026-12-15 |  |
 | [This is the world we want](https://open.spotify.com/track/0UaTjrHm0HO9WUXtEQCRvP) | [BAK CHANG GEUN](https://open.spotify.com/artist/4Gan2DEelDmjPv6jMaSYG9) | [Poem of the August](https://open.spotify.com/album/3gq2tiQ13qkrBAotqLQ8kx) | 4:28 | 2024-08-12 | 2024-09-20 |
 | [This Is Your Winter Song](https://open.spotify.com/track/5y7C6vS8d8IjAKZkeTrMRT) | [Llwyd](https://open.spotify.com/artist/3KgcgM87HRDj5fXNFFFDM0) | [This Is Your Winter Song](https://open.spotify.com/album/5WWvltjF8gA414aWghDCsy) | 2:44 | 2022-11-22 | 2022-12-22 |
 | [This Isn't The End \(with YUJU\)](https://open.spotify.com/track/2e304fao2kLWLCmqU5iMcB) | [Kwon Soonkwan](https://open.spotify.com/artist/4QLDKHOPL4cISjOBek1ZP7), [YUJU](https://open.spotify.com/artist/7Bu0r4MCDX3sbhcFD5IXyx) | [This Isn't The End \(with YUJU\)](https://open.spotify.com/album/2DeDAJj797XcDhXsDQloTk) | 4:00 | 2025-03-05 | 2025-03-19 |

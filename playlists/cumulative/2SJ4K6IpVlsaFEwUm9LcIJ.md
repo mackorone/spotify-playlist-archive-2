@@ -4,7 +4,7 @@
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-1,130 songs - 2 day 21 hr 6 min
+1,131 songs - 2 day 21 hr 8 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1047,6 +1047,7 @@
 | [Vals en 16mm](https://open.spotify.com/track/0GoVAWajaazvgau87iHWoq) | [Sergio Mihanovich](https://open.spotify.com/artist/2hPO6aP9HU0QsxpqYqNNCY), [Gato Barbieri](https://open.spotify.com/artist/7dXBi98p0mN5JCpBnU0XEm) | [Los Jovenes Viejos \(Remastered\)](https://open.spotify.com/album/7BpwAXzzaTqkzWTSmQ5gvk) | 2:56 | 2025-11-04 | 2026-01-15 |
 | [Vampire in the Corner](https://open.spotify.com/track/6O6VDSgm7Cxrk7kIJhyIFo) | [Magdalena Bay](https://open.spotify.com/artist/1oPRcJUkloHaRLYx0olBLJ) | [Imaginal Disk](https://open.spotify.com/album/4HTy9WFTYooRjE9giTmzAF) | 3:22 | 2024-09-20 | 2024-11-14 |
 | [Vanity Shapes](https://open.spotify.com/track/79CpR9McKQMbGJvcoKGHtv) | [The Convenience](https://open.spotify.com/artist/2PKfkrNktahdkVFB47NjGv) | [Like Cartoon Vampires](https://open.spotify.com/album/2A2py4eAMFQCUdvuY22Bum) | 1:58 | 2025-05-08 | 2025-07-04 |
+| [Vegas Night](https://open.spotify.com/track/7nJtQ60NjPwL9cUgCTa98H) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE), [Joe Bux](https://open.spotify.com/artist/5WikL82bDQxBYGf9SXCPC5) | [Rockie](https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku) | 2:17 | 2026-12-14 |  |
 | [Vernal Fall](https://open.spotify.com/track/2HKX28kTIoBXpnjOJHhcst) | [DOVS](https://open.spotify.com/artist/4dTrYioJXOgFCIglYGbXQm) | [Psychic Geography](https://open.spotify.com/album/5M2wfJvURaKTP1CA6CUMGt) | 3:43 | 2025-09-10 | 2025-11-15 |
 | [Victor, Fly Me to Stafford](https://open.spotify.com/track/3MNFiVcKOPlcvXcx9EHdpE) | [my little airport](https://open.spotify.com/artist/3yfDRplDZh03Y0fEeCd6B0) | [在動物園散步才是正經事](https://open.spotify.com/album/3R06MVz2i8ynBUfar35Ixk) | 2:14 | 2025-10-16 | 2025-11-15 |
 | [Vincent](https://open.spotify.com/track/0VNzEY1G4GLqcNx5qaaTl6) | [Don McLean](https://open.spotify.com/artist/1gRNBaI4yn6wCCTvRhGWh8) | [American Pie](https://open.spotify.com/album/10jsW2NYd9blCrDITMh2zS) | 4:03 | 2024-12-28 | 2025-01-12 |

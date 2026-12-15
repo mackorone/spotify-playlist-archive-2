@@ -1131,6 +1131,28 @@
     },
     {
       "album": {
+        "name": "Route C",
+        "url": "https://open.spotify.com/album/0lwaWlixXbJR2Crpgl9EaY"
+      },
+      "artists": [
+        {
+          "name": "\u30af\u30ef\u30ac\u30bfP",
+          "url": "https://open.spotify.com/artist/03YnQzrHGRzO0sG9GMLEnK"
+        },
+        {
+          "name": "\u91cd\u97f3\u30c6\u30c8",
+          "url": "https://open.spotify.com/artist/7Al85ZdCo2ZoQiBghDSj7o"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 207000,
+      "name": "MOONSTRAY (feat. \u91cd\u97f3\u30c6\u30c8)",
+      "url": "https://open.spotify.com/track/2MTfzvuIblQY4Nm4pvyEve"
+    },
+    {
+      "album": {
         "name": "IMMORTAL",
         "url": "https://open.spotify.com/album/4UiuWGh0U97FMPUCNtJuuV"
       },
@@ -1172,6 +1194,28 @@
       "duration_ms": 264000,
       "name": "Music\u2606Girl:Re (feat. MEIKO)",
       "url": "https://open.spotify.com/track/5iCfALSjtWA9fy6NWJmoyS"
+    },
+    {
+      "album": {
+        "name": "Mystery",
+        "url": "https://open.spotify.com/album/6borfbJiTbxtxDzltZMjL1"
+      },
+      "artists": [
+        {
+          "name": "Noboru",
+          "url": "https://open.spotify.com/artist/2GKOMrDQ4GrdZjoQncM7w1"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 209836,
+      "name": "Mystery (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/24PjXpokVg3g5E6Fo9wNez"
     },
     {
       "album": {
@@ -1596,7 +1640,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 266461,
       "name": "Revolution Red (feat. MEIKO)",
       "url": "https://open.spotify.com/track/1kqrKHCbqJBlvmUcK5pUXK"
@@ -2744,7 +2788,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 148571,
       "name": "\u3055\u3088\u306a\u3089\u3058\u3083\u306a\u3044 /\u93e1\u97f3\u30ec\u30f3",
       "url": "https://open.spotify.com/track/33TmVEnYHuSQvSrZ2B8zJI"
@@ -4930,7 +4974,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 189424,
       "name": "\u30af\u30e9\u30c3\u30b7\u30e5\u30a2\u30fc\u30c8\uff01 (feat. \u91cd\u97f3\u30c6\u30c8)",
       "url": "https://open.spotify.com/track/4zrVQjLJoBYXLSWEwX8YWB"
@@ -5338,7 +5382,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 219150,
       "name": "\u30b5\u30f3\u30af\u30c1\u30e5\u30a2\u30ea (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/3xvvntjaHujowqEjGvoDuY"
@@ -8461,6 +8505,24 @@
     },
     {
       "album": {
+        "name": "</TearDrop>",
+        "url": "https://open.spotify.com/album/4wClkovHoignHxT3VMePfq"
+      },
+      "artists": [
+        {
+          "name": "tilt-six",
+          "url": "https://open.spotify.com/artist/2HUBzrfmf4OFDRjxaCfwbs"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249807,
+      "name": "\u51b7\u305f\u3044\u30c8\u30ec\u30e2\u30ed",
+      "url": "https://open.spotify.com/track/1IacPIZu9wwUr4QN3i0KCx"
+    },
+    {
+      "album": {
         "name": "\u51db\u3068\u3057\u3066",
         "url": "https://open.spotify.com/album/599rAhPplKpOP4eLehP5J4"
       },
@@ -9683,6 +9745,24 @@
     },
     {
       "album": {
+        "name": "\u60aa\u9b54\u306b\u3088\u308d\u3057\u304f",
+        "url": "https://open.spotify.com/album/25LV9FPwCDL1DdX3OvIyN0"
+      },
+      "artists": [
+        {
+          "name": "\u30a4\u30de\u30cb\u30b7",
+          "url": "https://open.spotify.com/artist/20b81xQSQChPUZBrzqeAEF"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186000,
+      "name": "\u60aa\u9b54\u306b\u3088\u308d\u3057\u304f",
+      "url": "https://open.spotify.com/track/3X3fSXup8Q0oaUy2nGXDe7"
+    },
+    {
+      "album": {
         "name": "\u611b\u8ff7\u30a8\u30ec\u30b8\u30fc (Reloaded)",
         "url": "https://open.spotify.com/album/7v6Kjjdg07znAp4xBDUrPj"
       },
@@ -10371,6 +10451,28 @@
     },
     {
       "album": {
+        "name": "\u6b63\u7fa9\u306e\u8a3c\u660e",
+        "url": "https://open.spotify.com/album/5y1fmvGV87lvlL2iSkWsoK"
+      },
+      "artists": [
+        {
+          "name": "PolyphonicBranch",
+          "url": "https://open.spotify.com/artist/2wlgxcLUDaeSoqEcdYtmLN"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144315,
+      "name": "\u6b63\u7fa9\u306a\u3093\u3066\u306a\u3044\u3068\u5606\u304f (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/46Sr2oBfPQMQdUHaiYAjUM"
+    },
+    {
+      "album": {
         "name": "\u5e73\u3005\u51e1\u3005\u305f\u308b\u50d5\u3089",
         "url": "https://open.spotify.com/album/5g50AnI2svqhXLUmI1XklV"
       },
@@ -10430,7 +10532,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 136814,
       "name": "\u6b7b\u3093\u3060\u3042\u3068\u306e\u8a71\u3092\u3057\u3088\u3046\u3088 (feat. \u6b4c\u611b\u30e6\u30ad)",
       "url": "https://open.spotify.com/track/0OtwB8Cgwtc0zq5BQlDoD0"

@@ -2,9 +2,9 @@
 
 ### [Modern Jazz Japan](https://open.spotify.com/playlist/37i9dQZF1DWWGewPG5S5oE)
 
-> 日本の現代ジャズシーンで活躍するアーティストをピックアップ。 cover: 4Aces
+> 日本の現代ジャズシーンで活躍するアーティストをピックアップ。 cover: 小曽根真
 
-590 songs - 2 day 0 hr 0 min
+593 songs - 2 day 0 hr 15 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -40,12 +40,14 @@
 | [All The Things You Are](https://open.spotify.com/track/1HObIEY8XDGgNjSTGJxMV0) | [Mao Sone](https://open.spotify.com/artist/674ZhINhNClUw6elVb96BG) | [All The Things You Are](https://open.spotify.com/album/3XLtciMbAUrvX4EiFwcCe9) | 2:35 | 2022-10-04 | 2022-10-19 |
 | [All Too Soon](https://open.spotify.com/track/2Sk27VPkgdLfCeGgOuFpi3) | [Bialystocks](https://open.spotify.com/artist/3y24PAHjsJ3rWvMWERM7Oe) | [All Too Soon](https://open.spotify.com/album/4NI32FLB7RjCsRGrcR26QN) | 3:54 | 2024-05-28 | 2024-12-18 |
 | [All Will Be Fine](https://open.spotify.com/track/0ysvcp1D8gwqMYBPZrzceW) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [All Will Be Fine](https://open.spotify.com/album/5xNbQPNTdNhtZ7Kmon2IgB) | 4:51 | 2025-11-05 |  |
+| [AND](https://open.spotify.com/track/2znqVywsd2JeKZUQmJ6r95) | [SMTK](https://open.spotify.com/artist/3XbRDLuNVAkJA7iKH2Xu1M) | [AND](https://open.spotify.com/album/683I5kD4PcxSBdD5cMLivR) | 4:52 | 2026-12-15 |  |
 | [And we'll keep on going](https://open.spotify.com/track/0lGNdeRWLqaMgiaRgbRiKW) | [Kei Matsumaru](https://open.spotify.com/artist/3mHyQil6LHrtKvJ2hrFN6e), [Akira Ishii](https://open.spotify.com/artist/4aXZZMEzjJD8LbpsfNl6W0), [Hideaki Kanazawa](https://open.spotify.com/artist/7a99ADzo7A5wdnxqFz5X7i), [Shun Ishiwaka](https://open.spotify.com/artist/440Vu15E7JrOSOTlYA819R) | [The Moon, Its Recollections Abstracted](https://open.spotify.com/album/0rqPzyBcDq8xO4UCn0gIw8) | 9:49 | 2022-10-18 | 2022-11-16 |
 | [Anemone](https://open.spotify.com/track/4ehe6nQFUuog35O65lkhH4) | [小沢咲希](https://open.spotify.com/artist/7rshbxxDcP56wNcT7cRea1) | [Anemone](https://open.spotify.com/album/75jA4ewWsJCwOvlsV83JVA) | 4:18 | 2025-03-25 | 2025-04-15 |
 | [Angelsmiles \- LIVE](https://open.spotify.com/track/1Xm0PGnzvqgM8Xf8Q4XhdL) | [Shun Ishiwaka](https://open.spotify.com/artist/440Vu15E7JrOSOTlYA819R), [高橋佑成](https://open.spotify.com/artist/3G2zdYCaGsctXWxSZjchZv), [マーティ・ホロベック](https://open.spotify.com/artist/4PSDkzRHb6bFCNh9wS0Uyj) | [Live at ALFIE "Temporal Cubic”](https://open.spotify.com/album/1VD0Bnb8WE2uWKq204nfK0) | 14:43 | 2025-12-16 | 2026-03-31 |
 | [Answer to Remember Theme](https://open.spotify.com/track/3HNKknpEKoZKneTmJILiW7) | [Answer to Remember](https://open.spotify.com/artist/0AmjQ7AztgqsgxwtNV7GL9) | [Answer to Remember Theme](https://open.spotify.com/album/4BCq26nQrmmQZkC14GaDSP) | 2:10 | 2023-12-05 | 2024-02-11 |
 | [archives](https://open.spotify.com/track/7pmUvzBb7qTKo3nj8mI5Z5) | [POLYPLUS](https://open.spotify.com/artist/1Ck2bU2m099okvufR8pSOa) | [archives](https://open.spotify.com/album/3iSB8jG7GaWMk0Ajk3rBoj) | 5:28 | 2026-01-13 | 2026-02-20 |
 | [Arpen](https://open.spotify.com/track/0OdTNdxDcZQoDjksOwDKH1) | [John Nakayama Trio](https://open.spotify.com/artist/43wM3prVdVeBJc4qD3gVdz) | [Journey We Did](https://open.spotify.com/album/677yvDEFo4OH08S8duKHPt) | 4:59 | 2024-06-25 | 2024-09-11 |
+| [Astronauts](https://open.spotify.com/track/1faxIY0YH7XYSzm3JMaBS9) | [SALVALAI](https://open.spotify.com/artist/5zCSsv346I2xgK1fVGJ7H3) | [Astronauts](https://open.spotify.com/album/5Lo7HoIdNoeIMdva8QNpGc) | 5:19 | 2026-12-15 |  |
 | [at](https://open.spotify.com/track/6i8bbUfrvEHXu1ODPMEeBS) | [SOIL & “PIMP” SESSIONS](https://open.spotify.com/artist/5COMNbVWoe1Kb5UTFAaUwF) | [ACIDMAN Tribute Works](https://open.spotify.com/album/4diPPj0QAQdizJvdJaXWJu) | 5:42 | 2025-11-05 | 2025-12-17 |
 | [Back Street](https://open.spotify.com/track/4Oq8hpl6suohYPKLjFwzkd) | [小曽根啓](https://open.spotify.com/artist/6bK6xLnS0wYCNLQlqMqM6M), [Makoto Ozone](https://open.spotify.com/artist/7Gv9weyLTeDrDjABqHnged) | [Unison](https://open.spotify.com/album/4Wz2lJawGFjMLwb9R0yWAE) | 8:21 | 2023-01-24 | 2023-02-17 |
 | [Backwards](https://open.spotify.com/track/49dHHflxczYetUAwiQICFB) | [Shingo Suzuki](https://open.spotify.com/artist/2hiVnoopm3zYugUEwZBuTf), [渡辺翔太](https://open.spotify.com/artist/6v8wDyIrJSvfY7lFIX4Byr), [寺久保伶矢](https://open.spotify.com/artist/5p9vfpKQ32WYNdtyt6oSlE) | [Backwards](https://open.spotify.com/album/0CyXmVSW53QdFPXMOt6CP9) | 4:36 | 2024-07-16 | 2024-09-18 |
@@ -142,6 +144,7 @@
 | [Elephant Ride](https://open.spotify.com/track/5PTNddC1kWbHxNTXLR0cH7) | [melodies](https://open.spotify.com/artist/43wNMkQDh4h3lSKc0YP7S4), [市野元彦](https://open.spotify.com/artist/48TBc7P43abz7TzVyPULhr), [津上研太](https://open.spotify.com/artist/6WhvBq2pCwvpCQqbtGfaxu), [Minyen Hsieh](https://open.spotify.com/artist/6AcI6agoeBhaaVo0GbjSFp), [外山明](https://open.spotify.com/artist/5VylIfkuBTg7EYq98afofV) | [Elephant Ride](https://open.spotify.com/album/2g1S2HLTWJneH3bwd9LJcS) | 8:07 | 2025-01-07 | 2025-01-15 |
 | [embers](https://open.spotify.com/track/0lMsQ242U1HEo7OXnm2afH) | [佐瀬悠輔](https://open.spotify.com/artist/2rHvOrwt4sRZeoAgAbCs9A) | [Camping Music](https://open.spotify.com/album/5UUH3V1AePhGd2v7HMIRKr) | 2:16 | 2026-09-15 |  |
 | [Emotional](https://open.spotify.com/track/4JM7jsWkatRB6gldrDwdfi) | [Yucco Miller](https://open.spotify.com/artist/6DeqOC0YR2W0egna2AhnSO), [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [LINK](https://open.spotify.com/album/52rc3MKvBNZ4QeK2fkWCFA) | 3:02 | 2024-12-10 | 2025-01-18 |
+| [Eternal Blue](https://open.spotify.com/track/5gJ2HK093o0jS0RyWQf4zN) | [渚まいこ](https://open.spotify.com/artist/1DSHdbPyupc8izafjpNR8T) | [Eternal Blue](https://open.spotify.com/album/54YZOkv3Psn3Is2PEh8l70) | 5:10 | 2026-12-15 |  |
 | [Euclid](https://open.spotify.com/track/52SNjuD9IbFxKLSrliAHls) | [H ZETTRIO](https://open.spotify.com/artist/5Ga4ie7tlXW9Fc6ObLbSCY) | [Euclid](https://open.spotify.com/album/0turxHrkN67n2f4d2REL8o) | 3:51 | 2024-08-06 | 2024-09-04 |
 | [Eugene's Waltz](https://open.spotify.com/track/3zcmpzBM0j16wtM53nDGWB) | [海野 雅威](https://open.spotify.com/artist/21xCR4SZh2XrwLsloXp6vx) | [Eugene's Waltz](https://open.spotify.com/album/4fOmwDWX5Ay54r8eqkMPDm) | 3:57 | 2023-05-16 | 2023-05-24 |
 | [Europic \(for S.W.\)](https://open.spotify.com/track/4x3ULI0Y52VAXtwr1X4TDS) | [Marty Holoubek](https://open.spotify.com/artist/5EUnnSIFldgDzlrPvvwTZF), [Shun Ishiwaka](https://open.spotify.com/artist/440Vu15E7JrOSOTlYA819R), [渡辺翔太](https://open.spotify.com/artist/6v8wDyIrJSvfY7lFIX4Byr) | [Europic \(for S.W.\)](https://open.spotify.com/album/0sbJM3bbDANHk0SmZ4lAo7) | 2:36 | 2026-03-17 | 2026-05-10 |

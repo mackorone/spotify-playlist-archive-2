@@ -1,6 +1,6 @@
 {
   "description": "La  selecci\u00f3n  musical de la inconmensurable tristeza latina bajo la mirada de un simple editor de Spotify",
-  "num_followers": 39657,
+  "num_followers": 39659,
   "original_name": "Emo En Tu Idioma",
   "owner": {
     "name": "Spotify",
@@ -283,22 +283,6 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "Apoyo Emocional",
-        "url": "https://open.spotify.com/album/657j47iSoFWivyz6e55mph"
-      },
-      "artists": [
-        {
-          "name": "Estoy Bien",
-          "url": "https://open.spotify.com/artist/3L2tBKYsn5RF3NM1NLQEda"
-        }
-      ],
-      "duration_ms": 134960,
-      "name": "Piel",
-      "url": "https://open.spotify.com/track/0d5dMFrbWRkTVmElV35Inv"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
         "name": "LO QUE NO QUIERO ES PERDER (TE)",
         "url": "https://open.spotify.com/album/70yU5kh1YMIlwbY1Ua16Jn"
       },
@@ -311,6 +295,22 @@
       "duration_ms": 155249,
       "name": "LO QUE NO QUIERO ES PERDER (TE)",
       "url": "https://open.spotify.com/track/6XOMy8PcSUZC44p1r5DKMZ"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
+        "name": "Apoyo Emocional",
+        "url": "https://open.spotify.com/album/657j47iSoFWivyz6e55mph"
+      },
+      "artists": [
+        {
+          "name": "Estoy Bien",
+          "url": "https://open.spotify.com/artist/3L2tBKYsn5RF3NM1NLQEda"
+        }
+      ],
+      "duration_ms": 134960,
+      "name": "Piel",
+      "url": "https://open.spotify.com/track/0d5dMFrbWRkTVmElV35Inv"
     },
     {
       "added_at": "2026-12-04 06:00:24",
@@ -491,22 +491,6 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "Un a\u00f1o entero",
-        "url": "https://open.spotify.com/album/1kbgYXkoLKCo2WhXs53sLH"
-      },
-      "artists": [
-        {
-          "name": "el momento inc\u00f3modo",
-          "url": "https://open.spotify.com/artist/5aWqwamv84KqpNLOestUqh"
-        }
-      ],
-      "duration_ms": 156142,
-      "name": "Un a\u00f1o entero",
-      "url": "https://open.spotify.com/track/5ztsyEBBUS3z0mxN1OaIzf"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
         "name": "\u00bfQui\u00e9n Jugar\u00e1 Nintendo? (25 Aniversario)",
         "url": "https://open.spotify.com/album/5HgOFgLZXGvtD4ZrUR33vG"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 172390,
       "name": "\u00bfQui\u00e9n Jugar\u00e1 Nintendo? (25 Aniversario)",
       "url": "https://open.spotify.com/track/17BBXV7LiZ0fXviquoHLkt"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
+        "name": "Un a\u00f1o entero",
+        "url": "https://open.spotify.com/album/1kbgYXkoLKCo2WhXs53sLH"
+      },
+      "artists": [
+        {
+          "name": "el momento inc\u00f3modo",
+          "url": "https://open.spotify.com/artist/5aWqwamv84KqpNLOestUqh"
+        }
+      ],
+      "duration_ms": 156142,
+      "name": "Un a\u00f1o entero",
+      "url": "https://open.spotify.com/track/5ztsyEBBUS3z0mxN1OaIzf"
     },
     {
       "added_at": "2026-12-04 06:00:24",
@@ -559,26 +559,6 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "Ya no hay m\u00e1s",
-        "url": "https://open.spotify.com/album/4tm3JmX8uqBXxuEYigY1kf"
-      },
-      "artists": [
-        {
-          "name": "Temporal",
-          "url": "https://open.spotify.com/artist/5BJOL2IhayFvlggz5PteYw"
-        },
-        {
-          "name": "Caro Valenzuela",
-          "url": "https://open.spotify.com/artist/1FnofQUJuuKmigKaan0XT3"
-        }
-      ],
-      "duration_ms": 143000,
-      "name": "Ya no hay m\u00e1s",
-      "url": "https://open.spotify.com/track/42zkb6cGrZQubw2uz8dBKK"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
         "name": "Peter Brown",
         "url": "https://open.spotify.com/album/0NJuZCHjKCxyRK78AMttIQ"
       },
@@ -595,6 +575,26 @@
       "duration_ms": 200823,
       "name": "Mot Hulligan",
       "url": "https://open.spotify.com/track/6en3tPpGj4vfkHnGDsEq9x"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
+        "name": "Ya no hay m\u00e1s",
+        "url": "https://open.spotify.com/album/4tm3JmX8uqBXxuEYigY1kf"
+      },
+      "artists": [
+        {
+          "name": "Temporal",
+          "url": "https://open.spotify.com/artist/5BJOL2IhayFvlggz5PteYw"
+        },
+        {
+          "name": "Caro Valenzuela",
+          "url": "https://open.spotify.com/artist/1FnofQUJuuKmigKaan0XT3"
+        }
+      ],
+      "duration_ms": 143000,
+      "name": "Ya no hay m\u00e1s",
+      "url": "https://open.spotify.com/track/42zkb6cGrZQubw2uz8dBKK"
     },
     {
       "added_at": "2026-12-04 06:00:24",
@@ -647,22 +647,6 @@
     {
       "added_at": "2026-12-04 06:00:24",
       "album": {
-        "name": "Sociedad De Socorro Mutuo",
-        "url": "https://open.spotify.com/album/2kJMFGORcX2UM7lEBx4WAC"
-      },
-      "artists": [
-        {
-          "name": "El Sue\u00f1o de Alicia",
-          "url": "https://open.spotify.com/artist/1Jdy7PQDJZPnCplQ3HxCbs"
-        }
-      ],
-      "duration_ms": 165992,
-      "name": "Miedo a Perder",
-      "url": "https://open.spotify.com/track/3X6apLf8f7fD7qDFdOCj13"
-    },
-    {
-      "added_at": "2026-12-04 06:00:24",
-      "album": {
         "name": "Perfecto acuerdo para estar en desacuerdo",
         "url": "https://open.spotify.com/album/4GituU8n4ox6vxg8fh2Wlm"
       },
@@ -675,6 +659,22 @@
       "duration_ms": 211184,
       "name": "Perfecto acuerdo para estar en desacuerdo",
       "url": "https://open.spotify.com/track/2lquh3pOdhnhmvtkIPjlV5"
+    },
+    {
+      "added_at": "2026-12-04 06:00:24",
+      "album": {
+        "name": "Sociedad De Socorro Mutuo",
+        "url": "https://open.spotify.com/album/2kJMFGORcX2UM7lEBx4WAC"
+      },
+      "artists": [
+        {
+          "name": "El Sue\u00f1o de Alicia",
+          "url": "https://open.spotify.com/artist/1Jdy7PQDJZPnCplQ3HxCbs"
+        }
+      ],
+      "duration_ms": 165992,
+      "name": "Miedo a Perder",
+      "url": "https://open.spotify.com/track/3X6apLf8f7fD7qDFdOCj13"
     },
     {
       "added_at": "2026-12-04 06:00:24",

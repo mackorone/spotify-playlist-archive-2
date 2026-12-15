@@ -6,7 +6,7 @@
     "name": "Zack Amiton",
     "url": "https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt"
   },
-  "snapshot_id": "AAAKJPOdE2QwqOQt0ly0cENgwzvXeccy",
+  "snapshot_id": "AAAKJy2CiQX6QkeLXmgWzHgEUrz7IRI+",
   "tracks": [
     {
       "added_at": "2021-08-26 23:11:19",
@@ -13787,6 +13787,54 @@
       "duration_ms": 410200,
       "name": "First it was a movie, then it was a book",
       "url": "https://open.spotify.com/track/0CO8FICjkvVDekOcarbvIR"
+    },
+    {
+      "added_at": "2026-12-15 01:07:39",
+      "album": {
+        "name": "Harvest (2009 Remaster)",
+        "url": "https://open.spotify.com/album/2l3QxNo4QubBNmVKxLeum0"
+      },
+      "artists": [
+        {
+          "name": "Neil Young",
+          "url": "https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm"
+        }
+      ],
+      "duration_ms": 271933,
+      "name": "Out on the Weekend - 2009 Remaster",
+      "url": "https://open.spotify.com/track/7DqktFsRwJa0XDFPMjV1xJ"
+    },
+    {
+      "added_at": "2026-12-15 01:08:01",
+      "album": {
+        "name": "On the Beach",
+        "url": "https://open.spotify.com/album/3w5Hok05AFjCLy269xXM7e"
+      },
+      "artists": [
+        {
+          "name": "Neil Young",
+          "url": "https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm"
+        }
+      ],
+      "duration_ms": 162120,
+      "name": "Walk On - 2016 Remaster",
+      "url": "https://open.spotify.com/track/1MF5iQOhiz11mhehiqjPMN"
+    },
+    {
+      "added_at": "2026-12-15 01:40:51",
+      "album": {
+        "name": "Hunpluged",
+        "url": "https://open.spotify.com/album/57XwUR66RBKqgIcQCffHfI"
+      },
+      "artists": [
+        {
+          "name": "Masayoshi Takanaka",
+          "url": "https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d"
+        }
+      ],
+      "duration_ms": 360000,
+      "name": "BLUE LAGOON",
+      "url": "https://open.spotify.com/track/2jakPMgOW0ULAZ1BXGjAja"
     }
   ],
   "unique_name": "Zacklog",

@@ -9500,7 +9500,7 @@
       ],
       "date_added": "2026-04-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 180740,
       "name": "Self Aware",
       "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
@@ -12712,7 +12712,7 @@
       ],
       "date_added": "2026-06-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 188702,
       "name": "\u05d0\u05d1\u05d9\u05e6'\u05d9",
       "url": "https://open.spotify.com/track/4DAwc04XQCOGDDHZ6trCbK"
@@ -12734,7 +12734,7 @@
       ],
       "date_added": "2026-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 229411,
       "name": "\u05d0\u05d1\u05dc \u05d0\u05ea",
       "url": "https://open.spotify.com/track/5ogS9Gv62PA9a8h3nL2bEX"
@@ -15196,7 +15196,7 @@
       ],
       "date_added": "2025-08-06",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-13",
+      "date_removed": null,
       "duration_ms": 183750,
       "name": "\u05d1\u05d0\u05de\u05ea \u05e9\u05dc \u05d4\u05d0\u05de\u05ea",
       "url": "https://open.spotify.com/track/3Dx920qUWdBswFizsT1PxR"
@@ -20748,7 +20748,7 @@
       ],
       "date_added": "2026-08-16",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 213088,
       "name": "\u05dc\u05d0 \u05e9\u05d1\u05ea \u05d5\u05dc\u05d0 \u05e9\u05dc\u05d5\u05dd",
       "url": "https://open.spotify.com/track/5W8FripY28nqThH37zmSHn"
@@ -24086,7 +24086,7 @@
       ],
       "date_added": "2026-05-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-12",
+      "date_removed": null,
       "duration_ms": 191470,
       "name": "\u05e0\u05d5\u05d5\u05d4 \u05d4\u05d3\u05e8\u05d9\u05dd",
       "url": "https://open.spotify.com/track/3E8a4zr8OUM4MIU7t9SGI7"
@@ -24512,7 +24512,7 @@
       ],
       "date_added": "2026-09-15",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-25",
+      "date_removed": null,
       "duration_ms": 183529,
       "name": "\u05e1\u05d5\u05d3 \u05d4\u05e0\u05e2\u05d5\u05e8\u05d9\u05dd",
       "url": "https://open.spotify.com/track/3IGeTg6zodZUVUNHp7bfmk"
@@ -24638,7 +24638,7 @@
       ],
       "date_added": "2025-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 190517,
       "name": "\u05e1\u05d7\u05e8\u05d7\u05d5\u05e8\u05d5\u05ea",
       "url": "https://open.spotify.com/track/2bzhJBao5xywL3jlXu2S8O"
@@ -24740,6 +24740,24 @@
       "duration_ms": 237967,
       "name": "\u05e1\u05d8\u05dc\u05d5\u05ea",
       "url": "https://open.spotify.com/track/2KBtuxA73fMKyj37wr1XKM"
+    },
+    {
+      "album": {
+        "name": "\u05e1\u05d8\u05dc\u05d5\u05ea",
+        "url": "https://open.spotify.com/album/52DBv9DL0T4VXff2dwpo00"
+      },
+      "artists": [
+        {
+          "name": "\u05e9\u05e9\u05d5\u05df \u05d0\u05d9\u05e4\u05e8\u05dd \u05e9\u05d0\u05d5\u05dc\u05d5\u05d1",
+          "url": "https://open.spotify.com/artist/1Wq2STGiL7ZaIHAm5jMakc"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 180000,
+      "name": "\u05e1\u05d8\u05dc\u05d5\u05ea",
+      "url": "https://open.spotify.com/track/4lSOLjTcinry3rI93psVx8"
     },
     {
       "album": {
@@ -27412,7 +27430,7 @@
       ],
       "date_added": "2026-10-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 134222,
       "name": "\u05e8\u05d5\u05e7\u05d3 \u05db\u05dc \u05db\u05da \u05d9\u05e4\u05d4",
       "url": "https://open.spotify.com/track/1vCqClcWSEiIGQ8IjkSfBd"

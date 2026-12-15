@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2025-07-20",
-  "description": "Tous les classiques du rap fran\u00e7ais dans une seule playlist ! Photo : \u00c4rsenik",
+  "description": "Tous les classiques du rap fran\u00e7ais dans une seule playlist ! Photo : 113",
   "name": "Classiques du Rap FR",
   "tracks": [
     {
@@ -215,6 +215,24 @@
     },
     {
       "album": {
+        "name": "Qui s\u00e8me le vent r\u00e9colte le tempo",
+        "url": "https://open.spotify.com/album/5hM61fBUA5OIMJUUuMrzyH"
+      },
+      "artists": [
+        {
+          "name": "MC Solaar",
+          "url": "https://open.spotify.com/artist/3nU8TSIICYDbUqRpJISTRE"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 283493,
+      "name": "Caroline",
+      "url": "https://open.spotify.com/track/7esR7jO5Fyl78B6CwwhZJy"
+    },
+    {
+      "album": {
         "name": "Premi\u00e8re consultation (Edition 20\u00e8me anniversaire)",
         "url": "https://open.spotify.com/album/0VB37oH6NUjdAlKlpU40yn"
       },
@@ -320,7 +338,7 @@
       ],
       "date_added": "2025-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 244453,
       "name": "J'p\u00e8te les plombs",
       "url": "https://open.spotify.com/track/5onlhFwHJhp0ff2tPju2X6"
@@ -417,6 +435,24 @@
     },
     {
       "album": {
+        "name": "D\u00e9tournement De Son",
+        "url": "https://open.spotify.com/album/7uq73pfWH2r684S9gjELlw"
+      },
+      "artists": [
+        {
+          "name": "Fabe",
+          "url": "https://open.spotify.com/artist/5Jh4UFOCWwleD3kcd88xyh"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 115706,
+      "name": "L'impertinent",
+      "url": "https://open.spotify.com/track/646LPzxGlZVXek0WcXLyso"
+    },
+    {
+      "album": {
         "name": "D\u00e9tournement de son",
         "url": "https://open.spotify.com/album/0Xm6bbsRBZq7puPAveJF0a"
       },
@@ -428,7 +464,7 @@
       ],
       "date_added": "2025-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 230200,
       "name": "L'impertinent",
       "url": "https://open.spotify.com/track/4noS6GiHvecd2uXwYJBPR0"
@@ -656,7 +692,7 @@
       ],
       "date_added": "2025-04-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 296333,
       "name": "Les princes de la ville",
       "url": "https://open.spotify.com/track/4zu2xquA7ZcrjPZylino4Z"
@@ -700,6 +736,28 @@
       "duration_ms": 251066,
       "name": "Ma destin\u00e9e",
       "url": "https://open.spotify.com/track/7aRLhyupq4euxoT5lSGHvw"
+    },
+    {
+      "album": {
+        "name": "Sad Hill",
+        "url": "https://open.spotify.com/album/2IukeSRpZNwUXnQq20BDjz"
+      },
+      "artists": [
+        {
+          "name": "Kheops",
+          "url": "https://open.spotify.com/artist/7g9QCyx9r1R424eMqNtM2g"
+        },
+        {
+          "name": "Oxmo Puccino",
+          "url": "https://open.spotify.com/artist/44bvfFf9VeGwVjK0QDqQ7O"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 266506,
+      "name": "Mama Lova",
+      "url": "https://open.spotify.com/track/1ncangkVrHn7tJfx605E2C"
     },
     {
       "album": {

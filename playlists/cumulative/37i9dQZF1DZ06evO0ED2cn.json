@@ -41,6 +41,24 @@
     },
     {
       "album": {
+        "name": "\u300e\u3051\u3044\u304a\u3093!! \u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 \uff5eCome with Me!!\uff5e\u300fLIVE CD! (\u901a\u5e38\u76e4)",
+        "url": "https://open.spotify.com/album/1eVIJS2Q3MOmFAf4UMRHQi"
+      },
+      "artists": [
+        {
+          "name": "Ho - Kago Tea Time",
+          "url": "https://open.spotify.com/artist/1cXxia1Q2VDTjWe8X2Jydm"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 289306,
+      "name": "Don't say \"lazy\" - \u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 \uff5eCome with Me!!\uff5eVer.",
+      "url": "https://open.spotify.com/track/2MVeZDzLZlGiPr0Pjb473w"
+    },
+    {
+      "album": {
         "name": "\u300e\u3051\u3044\u304a\u3093!! \u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 ~Come with Me!!~\u300fLIVE!(\u901a\u5e38\u76e4)",
         "url": "https://open.spotify.com/album/2CqVt9ORWGhzmC8YMna8h9"
       },
@@ -52,7 +70,7 @@
       ],
       "date_added": "2025-05-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 289306,
       "name": "Don't say \u201clazy\u201d(\u30e9\u30a4\u30d6\u30a4\u30d9\u30f3\u30c8 ~Come with Me!!~Ver.)",
       "url": "https://open.spotify.com/track/0hhYHcUykRa24dcn9CAEKI"

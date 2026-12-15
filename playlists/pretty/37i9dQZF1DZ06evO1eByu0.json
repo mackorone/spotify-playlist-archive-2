@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 161986,
+  "num_followers": 161987,
   "original_name": "This Is Aline Barros",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAAD3+kJB5+n2Lts/naxZ5rta",
+  "snapshot_id": "ax3gAAAAAACeahr4yMaXJe4BSRrZ6MQx",
   "tracks": [
     {
       "added_at": null,
@@ -335,18 +335,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Imensur\u00e1vel",
-        "url": "https://open.spotify.com/album/4G9RmSVTkpZWqXjdX6l8tX"
+        "name": "Mil Gracias",
+        "url": "https://open.spotify.com/album/6zuqReM6uLCSenRfwUrxZT"
       },
       "artists": [
         {
           "name": "Aline Barros",
           "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        },
+        {
+          "name": "Daniel Calveti",
+          "url": "https://open.spotify.com/artist/4lZXpKLxWjMDFeNmiU4H1h"
         }
       ],
-      "duration_ms": 358557,
-      "name": "Imensur\u00e1vel",
-      "url": "https://open.spotify.com/track/3acR6F3KuMXVGTk9dwIrKB"
+      "duration_ms": 561343,
+      "name": "Cristo Y Nada M\u00e1s",
+      "url": "https://open.spotify.com/track/17IFQbsQ7Z5YrszdGVH7Nx"
     },
     {
       "added_at": null,
@@ -367,22 +371,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Mil Gracias",
-        "url": "https://open.spotify.com/album/6zuqReM6uLCSenRfwUrxZT"
+        "name": "Imensur\u00e1vel",
+        "url": "https://open.spotify.com/album/4G9RmSVTkpZWqXjdX6l8tX"
       },
       "artists": [
         {
           "name": "Aline Barros",
           "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
-        },
-        {
-          "name": "Daniel Calveti",
-          "url": "https://open.spotify.com/artist/4lZXpKLxWjMDFeNmiU4H1h"
         }
       ],
-      "duration_ms": 561343,
-      "name": "Cristo Y Nada M\u00e1s",
-      "url": "https://open.spotify.com/track/17IFQbsQ7Z5YrszdGVH7Nx"
+      "duration_ms": 358557,
+      "name": "Imensur\u00e1vel",
+      "url": "https://open.spotify.com/track/3acR6F3KuMXVGTk9dwIrKB"
     },
     {
       "added_at": null,
@@ -559,6 +559,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Gra\u00e7a",
+        "url": "https://open.spotify.com/album/6uQsl1WlVplqnehH77hNFL"
+      },
+      "artists": [
+        {
+          "name": "Aline Barros",
+          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        }
+      ],
+      "duration_ms": 250662,
+      "name": "Lugar Seguro",
+      "url": "https://open.spotify.com/track/5x1af1rD0Als1qnhvUk5qz"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Ele Vem / A Cidade Santa (Ao Vivo)",
         "url": "https://open.spotify.com/album/0QYG11SWkllPiFFnq5pxgQ"
       },
@@ -583,8 +599,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Gra\u00e7a",
-        "url": "https://open.spotify.com/album/6uQsl1WlVplqnehH77hNFL"
+        "name": "Caminho de Milagres",
+        "url": "https://open.spotify.com/album/28aJm8Sn0MLMUXi20GMk7u"
       },
       "artists": [
         {
@@ -592,9 +608,9 @@
           "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
         }
       ],
-      "duration_ms": 250662,
-      "name": "Lugar Seguro",
-      "url": "https://open.spotify.com/track/5x1af1rD0Als1qnhvUk5qz"
+      "duration_ms": 275295,
+      "name": "Caminho de Milagres",
+      "url": "https://open.spotify.com/track/6tN9l7ThcLuuwVbt773zIX"
     },
     {
       "added_at": null,
@@ -611,22 +627,6 @@
       "duration_ms": 308268,
       "name": "Vento do Esp\u00edrito",
       "url": "https://open.spotify.com/track/68bMEiYsaVqdO35XLWEz5z"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Caminho de Milagres",
-        "url": "https://open.spotify.com/album/28aJm8Sn0MLMUXi20GMk7u"
-      },
-      "artists": [
-        {
-          "name": "Aline Barros",
-          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
-        }
-      ],
-      "duration_ms": 275295,
-      "name": "Caminho de Milagres",
-      "url": "https://open.spotify.com/track/6tN9l7ThcLuuwVbt773zIX"
     },
     {
       "added_at": null,
@@ -687,22 +687,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Em Meio a Tua Gl\u00f3ria",
-        "url": "https://open.spotify.com/album/3pGVDzXoAt8yRQYV1Ex17s"
-      },
-      "artists": [
-        {
-          "name": "Aline Barros",
-          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
-        }
-      ],
-      "duration_ms": 256202,
-      "name": "Em Meio a Tua Gl\u00f3ria",
-      "url": "https://open.spotify.com/track/4cUldPw6AlaiU4uiPiXm5o"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "COMUNH\u00c3O - Fernandinho Em Casa, vol. 2 (Ao Vivo)",
         "url": "https://open.spotify.com/album/0bDmTYJxrUlLdVEWdtsyg5"
       },
@@ -751,6 +735,22 @@
       "duration_ms": 211019,
       "name": "Alto Pre\u00e7o - Ao Vivo",
       "url": "https://open.spotify.com/track/6I4UAaisQDLAZGh6cUwa6k"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Em Meio a Tua Gl\u00f3ria",
+        "url": "https://open.spotify.com/album/3pGVDzXoAt8yRQYV1Ex17s"
+      },
+      "artists": [
+        {
+          "name": "Aline Barros",
+          "url": "https://open.spotify.com/artist/2aKyKSggb31Kw9s9i3iXoo"
+        }
+      ],
+      "duration_ms": 256202,
+      "name": "Em Meio a Tua Gl\u00f3ria",
+      "url": "https://open.spotify.com/track/4cUldPw6AlaiU4uiPiXm5o"
     },
     {
       "added_at": null,

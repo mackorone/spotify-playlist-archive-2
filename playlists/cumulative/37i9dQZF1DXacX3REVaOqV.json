@@ -5204,7 +5204,7 @@
       ],
       "date_added": "2026-03-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 203671,
       "name": "For You (Assiove)",
       "url": "https://open.spotify.com/track/03JFIC1mWhGPewQu08Sf46"
@@ -16938,6 +16938,24 @@
       "duration_ms": 174735,
       "name": "Tracey in My Room",
       "url": "https://open.spotify.com/track/7B6qq76lHzyaVAuUOyN0tn"
+    },
+    {
+      "album": {
+        "name": "Trapped",
+        "url": "https://open.spotify.com/album/1zHqLUPRwfbOTvKXRsLXQT"
+      },
+      "artists": [
+        {
+          "name": "DE SOFFER",
+          "url": "https://open.spotify.com/artist/1AMCtgWEnaZcHmIhD5wGjz"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166330,
+      "name": "Trapped",
+      "url": "https://open.spotify.com/track/45ZxvfWHVANLPq6n9WsJ7c"
     },
     {
       "album": {

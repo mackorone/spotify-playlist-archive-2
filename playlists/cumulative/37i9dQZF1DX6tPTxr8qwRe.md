@@ -4,7 +4,7 @@
 
 > sweet\. sharp\. unbothered \- Ella Red on the cover
 
-1,202 songs - 2 day 7 hr 53 min
+1,203 songs - 2 day 7 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -267,6 +267,7 @@
 | [Deja Vu](https://open.spotify.com/track/3snIkQbCpnVgHurT0rMYpQ) | [Revenge Wife](https://open.spotify.com/artist/25ze27QLJJPQewxTzQjKlT) | [Deja Vu](https://open.spotify.com/album/0ekhHvjPO1KM6b5XBJL2OX) | 4:06 | 2025-04-11 | 2025-05-31 |
 | [Deja Vu You](https://open.spotify.com/track/4I7U3jsgLSAqFmLAfx6iBJ) | [Samantha Margret](https://open.spotify.com/artist/6tyLi4JY6t4BEyZHaKwApN) | [Deja Vu You](https://open.spotify.com/album/7oM9ghGzzUN86fiofWhS61) | 2:15 | 2023-08-18 | 2023-11-18 |
 | [delusional darling \(ft\. Ella Red\)](https://open.spotify.com/track/4PhwBlT0m3gPbp2SQZ9rPI) | [LØLØ](https://open.spotify.com/artist/5MjcGshMggPgIHinIUDaX0), [Ella Red](https://open.spotify.com/artist/1hH4ajSTZKIBhwRymnZi5R) | [delusional darling \(ft\. Ella Red\)](https://open.spotify.com/album/3feEOM2rh8zbAdM4xB0wE0) | 3:10 | 2026-09-18 | 2026-11-27 |
+| [DEMON'S SHOT](https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ) | [Aiobahn +81](https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr), [DEMONDICE](https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt) | [DEMON'S SHOT](https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili) | 4:15 | 2026-12-15 |  |
 | [depressed on the internet](https://open.spotify.com/track/2M6bHGBfPrOC48SuODYcwJ) | [Bea Miller](https://open.spotify.com/artist/1o2NpYGqHiCq7FoiYdyd1x) | [depressed on the internet](https://open.spotify.com/album/6yRPZDsFWQE6p4NhpGqjyw) | 2:57 | 2026-05-08 | 2026-08-08 |
 | [Devil In A Dress](https://open.spotify.com/track/0IidWnhWbmVcVa5vzXucav) | [Rhea Raj](https://open.spotify.com/artist/7inC0Ybb6OGEMB7GP8nfi1) | [Devil In A Dress](https://open.spotify.com/album/6ViBFxxd5c6e1WUCDbRMAk) | 1:51 | 2022-03-25 | 2022-07-09 |
 | [Devil Is A Woman](https://open.spotify.com/track/75hCdrSo0x1La6xUNGnvGv) | [Cloudy June](https://open.spotify.com/artist/5sBBS3CQNPDzmuTJjYwnpa) | [Devil Is A Woman](https://open.spotify.com/album/5pJK4ir6zF8VEscS6T34wL) | 3:12 | 2022-12-09 | 2023-05-13 |
@@ -701,7 +702,7 @@
 | [mess & a half](https://open.spotify.com/track/0YMBYW5r3mTJ4WwaKLKVkf) | [KINGS](https://open.spotify.com/artist/6YQuBpbzdPGNFnyADC9QC3) | [mess & a half](https://open.spotify.com/album/5fYJXrMRovW3O0ePPDApwX) | 2:31 | 2023-06-16 | 2023-10-21 |
 | [Metrohead](https://open.spotify.com/track/5a3Gh1ibupzmJndIsbNKx5) | [Olivia Knox](https://open.spotify.com/artist/6nR3bxU4P6KV6678GbfhLk) | [Metrohead](https://open.spotify.com/album/5B2qOc1z9Sthk1ObBBEt3h) | 2:59 | 2024-06-07 | 2024-08-03 |
 | [MF Diamond](https://open.spotify.com/track/0IrKiuLgqn0OKgpc946yWG) | [CHINCHILLA](https://open.spotify.com/artist/7iNrvS80wnHDGVxw3qNRiI) | [MF Diamond](https://open.spotify.com/album/5ADnPZHWItRHANWoJRRcZl) | 2:47 | 2024-03-15 | 2024-06-29 |
-| [MIA](https://open.spotify.com/track/6xnfzLtvdnmV2t38O3C307) | [Sophie Powers](https://open.spotify.com/artist/0hrMKLqgNEIemiF4Ag8dTI) | [MIA](https://open.spotify.com/album/729O9QWZAbLUE94YOOv5JC) | 2:42 | 2026-09-18 |  |
+| [MIA](https://open.spotify.com/track/6xnfzLtvdnmV2t38O3C307) | [Sophie Powers](https://open.spotify.com/artist/0hrMKLqgNEIemiF4Ag8dTI) | [MIA](https://open.spotify.com/album/729O9QWZAbLUE94YOOv5JC) | 2:42 | 2026-09-18 | 2026-12-15 |
 | [Midas](https://open.spotify.com/track/54hhLiIkQmKvoF3WtakcQk) | [ari hicks](https://open.spotify.com/artist/7kBSIXnl2HuGLcA0RZ8T9Z) | [Midas](https://open.spotify.com/album/0ZVinMifIaIicM53K91vs7) | 2:35 | 2022-09-16 | 2022-10-22 |
 | [Middle Name](https://open.spotify.com/track/2v5bcXzsDi2IjXyMMco0BX) | [Laraw](https://open.spotify.com/artist/7vxKZcJkulVyFjO6Bb1Pq1) | [Middle Name](https://open.spotify.com/album/7mvMyjk7P7hSNuOcYN3WMU) | 2:29 | 2024-08-26 | 2024-10-19 |
 | [Midnight Killer](https://open.spotify.com/track/1ac6wfuv0ZUVV8SxKzO7YW) | [Stela Cole](https://open.spotify.com/artist/1PlWf6idMAz65Luiq6aOY9) | [Midnight Killer](https://open.spotify.com/album/2qTMUapzKkso71HfS6I1kD) | 2:36 | 2024-02-09 | 2024-03-23 |

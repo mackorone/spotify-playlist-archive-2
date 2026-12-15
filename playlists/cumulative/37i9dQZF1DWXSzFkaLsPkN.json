@@ -4382,7 +4382,7 @@
       ],
       "date_added": "2026-02-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 231250,
       "name": "Marammatein",
       "url": "https://open.spotify.com/track/5IvcYdbyPCoFocOu5hoZyN"
@@ -5258,7 +5258,7 @@
       ],
       "date_added": "2025-07-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 135150,
       "name": "Parinaam",
       "url": "https://open.spotify.com/track/3xJ0OLjMdcuvcYQiUAcGlz"
@@ -6124,6 +6124,28 @@
       "duration_ms": 122240,
       "name": "Saawariya",
       "url": "https://open.spotify.com/track/4iHO9d5IT1Jc0EgMVBROG0"
+    },
+    {
+      "album": {
+        "name": "Saawariya",
+        "url": "https://open.spotify.com/album/1ETivFnT1xx1KmT4NbtaxO"
+      },
+      "artists": [
+        {
+          "name": "Rumii",
+          "url": "https://open.spotify.com/artist/72mOygqSqfOoHLiiL9s7ig"
+        },
+        {
+          "name": "Ruhav",
+          "url": "https://open.spotify.com/artist/0FpR7we841ByX7mS7Svvhh"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157090,
+      "name": "Saawariya",
+      "url": "https://open.spotify.com/track/5t0V1AWNJVfqFrfonooIm8"
     },
     {
       "album": {
@@ -7988,6 +8010,28 @@
       "duration_ms": 221666,
       "name": "Zakir",
       "url": "https://open.spotify.com/track/6RtnuC14DOUrvpRgS6WMQX"
+    },
+    {
+      "album": {
+        "name": "Zeher",
+        "url": "https://open.spotify.com/album/0jnnH8k8bCdCqsTOYxOaM3"
+      },
+      "artists": [
+        {
+          "name": "Praagya",
+          "url": "https://open.spotify.com/artist/4hO4zxtWs57zrg8B1WkpmP"
+        },
+        {
+          "name": "JVSTSAYIN",
+          "url": "https://open.spotify.com/artist/4UIYMPMvaFK6GKzsINqoto"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186841,
+      "name": "Zeher",
+      "url": "https://open.spotify.com/track/5RllatX32881vD4af0SgUl"
     },
     {
       "album": {

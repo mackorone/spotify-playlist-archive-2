@@ -17958,7 +17958,7 @@
       ],
       "date_added": "2025-01-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 274243,
       "name": "Spider Lilly",
       "url": "https://open.spotify.com/track/3oElmGvpqVbknoVioijD4v"
@@ -18674,6 +18674,24 @@
       "duration_ms": 304782,
       "name": "Supernaut",
       "url": "https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC"
+    },
+    {
+      "album": {
+        "name": "Supernova",
+        "url": "https://open.spotify.com/album/6JwFLBHuu9kqWlotUuroql"
+      },
+      "artists": [
+        {
+          "name": "Rise Of The Northstar",
+          "url": "https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 189040,
+      "name": "Supernova",
+      "url": "https://open.spotify.com/track/0pYkaH8njdmlNFsnQOsKS7"
     },
     {
       "album": {

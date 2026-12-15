@@ -864,7 +864,7 @@
       ],
       "date_added": "2026-01-30",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 184437,
       "name": "ANGELS",
       "url": "https://open.spotify.com/track/6aQ3TBrTQ2mLzecfMpM3Og"
@@ -8066,6 +8066,32 @@
       "duration_ms": 152933,
       "name": "Listen",
       "url": "https://open.spotify.com/track/6CqAJnuFXmKaJQUo9D7vXi"
+    },
+    {
+      "album": {
+        "name": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+        "url": "https://open.spotify.com/album/6ecQBe2kLkPzBgLeb4UBlW"
+      },
+      "artists": [
+        {
+          "name": "Tempoe",
+          "url": "https://open.spotify.com/artist/1X7glgDhqNq1qn0Qv9g3K4"
+        },
+        {
+          "name": "OMAH LAY",
+          "url": "https://open.spotify.com/artist/5yOvAmpIR7hVxiS6Ls5DPO"
+        },
+        {
+          "name": "Victony",
+          "url": "https://open.spotify.com/artist/1E5hfn5BduN2nnoZCJmUVG"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 165848,
+      "name": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+      "url": "https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ"
     },
     {
       "album": {

@@ -1,6 +1,6 @@
 {
   "description": "M\u00fasica navide\u00f1a para celebrar el nacimiento de nuestro Salvador. Portada: Israel & New Breed, Unified Sound, Adrienne Bailon-Houghton, Claudette Bailon, Diana Marie, Travy Joe, Aaron Moses, & Nate Diaz",
-  "num_followers": 41255,
+  "num_followers": 41285,
   "original_name": "Navidad Cristiana",
   "owner": {
     "name": "Spotify",
@@ -471,6 +471,22 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Pa'que Mi Pueblo Cante",
+        "url": "https://open.spotify.com/album/0uTPvbfXN8GYo4TprS2gBR"
+      },
+      "artists": [
+        {
+          "name": "Ren\u00e9 Gonz\u00e1lez",
+          "url": "https://open.spotify.com/artist/65cuDgm56bv2MhCytEVRRF"
+        }
+      ],
+      "duration_ms": 209600,
+      "name": "V\u00edstete",
+      "url": "https://open.spotify.com/track/5ahFUDSscWFscL0NwbcHRO"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Navidad de la Casa",
         "url": "https://open.spotify.com/album/4bB4B7b3B7qQoHeAc8kBtH"
       },
@@ -487,22 +503,6 @@
       "duration_ms": 203109,
       "name": "Lleg\u00f3 Navidad",
       "url": "https://open.spotify.com/track/3AknclWyWPLqIyUEyLPmKi"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Pa'que Mi Pueblo Cante",
-        "url": "https://open.spotify.com/album/0uTPvbfXN8GYo4TprS2gBR"
-      },
-      "artists": [
-        {
-          "name": "Ren\u00e9 Gonz\u00e1lez",
-          "url": "https://open.spotify.com/artist/65cuDgm56bv2MhCytEVRRF"
-        }
-      ],
-      "duration_ms": 209600,
-      "name": "V\u00edstete",
-      "url": "https://open.spotify.com/track/5ahFUDSscWFscL0NwbcHRO"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -611,38 +611,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Es Navidad",
-        "url": "https://open.spotify.com/album/0xxxuIwB62GNz14rzaHbGK"
-      },
-      "artists": [
-        {
-          "name": "Vaes",
-          "url": "https://open.spotify.com/artist/7iOw6TIHh8GcNnaAFvXyTu"
-        }
-      ],
-      "duration_ms": 167025,
-      "name": "V I D A - (Ac\u00fastico)",
-      "url": "https://open.spotify.com/track/2woLdfukowEU7QsR9LuVGJ"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "AL MUNDO PAZ",
-        "url": "https://open.spotify.com/album/1VPMpj11LVpbxusl9fZNG3"
-      },
-      "artists": [
-        {
-          "name": "Emir Sensini",
-          "url": "https://open.spotify.com/artist/0PymX5SwKjel2b1lXRvU20"
-        }
-      ],
-      "duration_ms": 179487,
-      "name": "AL MUNDO PAZ",
-      "url": "https://open.spotify.com/track/0rPxempwI3Htj5f07xwiPt"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Emanuel",
         "url": "https://open.spotify.com/album/73zR2P52URGMr45AEdmrOx"
       },
@@ -671,6 +639,38 @@
       "duration_ms": 185639,
       "name": "Tu Nombre Proclamamos",
       "url": "https://open.spotify.com/track/5BUrqK615kFuGmhOFr4PX9"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "Es Navidad",
+        "url": "https://open.spotify.com/album/0xxxuIwB62GNz14rzaHbGK"
+      },
+      "artists": [
+        {
+          "name": "Vaes",
+          "url": "https://open.spotify.com/artist/7iOw6TIHh8GcNnaAFvXyTu"
+        }
+      ],
+      "duration_ms": 167025,
+      "name": "V I D A - (Ac\u00fastico)",
+      "url": "https://open.spotify.com/track/2woLdfukowEU7QsR9LuVGJ"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
+        "name": "AL MUNDO PAZ",
+        "url": "https://open.spotify.com/album/1VPMpj11LVpbxusl9fZNG3"
+      },
+      "artists": [
+        {
+          "name": "Emir Sensini",
+          "url": "https://open.spotify.com/artist/0PymX5SwKjel2b1lXRvU20"
+        }
+      ],
+      "duration_ms": 179487,
+      "name": "AL MUNDO PAZ",
+      "url": "https://open.spotify.com/track/0rPxempwI3Htj5f07xwiPt"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -711,30 +711,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Emmanuel (Radio Version)",
-        "url": "https://open.spotify.com/album/0FNDIjl0hgxR1c1t9p4WYz"
+        "name": "Gozo De Navidad",
+        "url": "https://open.spotify.com/album/0AMKDAx3W4vdIO8h8030g8"
       },
       "artists": [
         {
-          "name": "Maverick City Musica",
-          "url": "https://open.spotify.com/artist/29lt2pgyQRRWbMqIeVHc9a"
-        },
-        {
-          "name": "Edward Rivera",
-          "url": "https://open.spotify.com/artist/3N438PUTMEgLrL1n32VTxv"
-        },
-        {
-          "name": "Johnny Pe\u00f1a",
-          "url": "https://open.spotify.com/artist/02vFhaWs4QCenZimcS7FTG"
-        },
-        {
-          "name": "Karen Espinosa",
-          "url": "https://open.spotify.com/artist/6XNVOebbeiowkj9FJwvc7m"
+          "name": "Free Worship",
+          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
         }
       ],
-      "duration_ms": 292223,
-      "name": "Emmanuel - Radio Version",
-      "url": "https://open.spotify.com/track/4xK5WBymQU0EqDl52bWtDm"
+      "duration_ms": 206536,
+      "name": "Gozo De Navidad",
+      "url": "https://open.spotify.com/track/0OgYkQUbi2MgaMGMGJPKUl"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -771,6 +759,34 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Emmanuel (Radio Version)",
+        "url": "https://open.spotify.com/album/0FNDIjl0hgxR1c1t9p4WYz"
+      },
+      "artists": [
+        {
+          "name": "Maverick City Musica",
+          "url": "https://open.spotify.com/artist/29lt2pgyQRRWbMqIeVHc9a"
+        },
+        {
+          "name": "Edward Rivera",
+          "url": "https://open.spotify.com/artist/3N438PUTMEgLrL1n32VTxv"
+        },
+        {
+          "name": "Johnny Pe\u00f1a",
+          "url": "https://open.spotify.com/artist/02vFhaWs4QCenZimcS7FTG"
+        },
+        {
+          "name": "Karen Espinosa",
+          "url": "https://open.spotify.com/artist/6XNVOebbeiowkj9FJwvc7m"
+        }
+      ],
+      "duration_ms": 292223,
+      "name": "Emmanuel - Radio Version",
+      "url": "https://open.spotify.com/track/4xK5WBymQU0EqDl52bWtDm"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Oh Ven Emmanuel",
         "url": "https://open.spotify.com/album/37Ia57TDyZTZkOmpv9sci1"
       },
@@ -803,38 +819,6 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Gozo De Navidad",
-        "url": "https://open.spotify.com/album/0AMKDAx3W4vdIO8h8030g8"
-      },
-      "artists": [
-        {
-          "name": "Free Worship",
-          "url": "https://open.spotify.com/artist/1isLgyF8G4bJdJzTrQPxV9"
-        }
-      ],
-      "duration_ms": 206536,
-      "name": "Gozo De Navidad",
-      "url": "https://open.spotify.com/track/0OgYkQUbi2MgaMGMGJPKUl"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Emanuel",
-        "url": "https://open.spotify.com/album/1xuNhRxoVHFRXRG8ZKNW45"
-      },
-      "artists": [
-        {
-          "name": "Lourdes Toledo",
-          "url": "https://open.spotify.com/artist/1l0tusoe8gcXNkoA5r5jA3"
-        }
-      ],
-      "duration_ms": 214853,
-      "name": "Desde Que Naci\u00f3",
-      "url": "https://open.spotify.com/track/0toi8eAeMiWlQNScNbYHDn"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
         "name": "Es Navidad (O Holy Night)",
         "url": "https://open.spotify.com/album/2nkkkt4JVY1gxY9MgIbCiq"
       },
@@ -863,6 +847,22 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "Emanuel",
+        "url": "https://open.spotify.com/album/1xuNhRxoVHFRXRG8ZKNW45"
+      },
+      "artists": [
+        {
+          "name": "Lourdes Toledo",
+          "url": "https://open.spotify.com/artist/1l0tusoe8gcXNkoA5r5jA3"
+        }
+      ],
+      "duration_ms": 214853,
+      "name": "Desde Que Naci\u00f3",
+      "url": "https://open.spotify.com/track/0toi8eAeMiWlQNScNbYHDn"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Navidad",
         "url": "https://open.spotify.com/album/6KD92Cj7oDS4DtjUoZZLRw"
       },
@@ -879,18 +879,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Nattyvidad",
-        "url": "https://open.spotify.com/album/1XH14J4sYZf5CiqSFosZss"
+        "name": "A Merry Little Christmas",
+        "url": "https://open.spotify.com/album/1Bsdx7XEdFolKlHAhzh8GC"
       },
       "artists": [
         {
-          "name": "Matamba",
-          "url": "https://open.spotify.com/artist/7icDj3mEmk3X2phthD7iA2"
+          "name": "Seth Condrey",
+          "url": "https://open.spotify.com/artist/4DeiqSO9kyWDr1KuQTYMVg"
         }
       ],
-      "duration_ms": 264661,
-      "name": "Nattyvidad",
-      "url": "https://open.spotify.com/track/6jIvPXMPxITu29gFsrVOvC"
+      "duration_ms": 186666,
+      "name": "Feliz Navidad",
+      "url": "https://open.spotify.com/track/2E0balHmjeioKnOWns0TcS"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -911,18 +911,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "A Merry Little Christmas",
-        "url": "https://open.spotify.com/album/1Bsdx7XEdFolKlHAhzh8GC"
+        "name": "Nattyvidad",
+        "url": "https://open.spotify.com/album/1XH14J4sYZf5CiqSFosZss"
       },
       "artists": [
         {
-          "name": "Seth Condrey",
-          "url": "https://open.spotify.com/artist/4DeiqSO9kyWDr1KuQTYMVg"
+          "name": "Matamba",
+          "url": "https://open.spotify.com/artist/7icDj3mEmk3X2phthD7iA2"
         }
       ],
-      "duration_ms": 186666,
-      "name": "Feliz Navidad",
-      "url": "https://open.spotify.com/track/2E0balHmjeioKnOWns0TcS"
+      "duration_ms": 264661,
+      "name": "Nattyvidad",
+      "url": "https://open.spotify.com/track/6jIvPXMPxITu29gFsrVOvC"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1115,6 +1115,22 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
+        "name": "La Raz\u00f3n de la Navidad",
+        "url": "https://open.spotify.com/album/2SgY13w2yNZmBxRkQGNauW"
+      },
+      "artists": [
+        {
+          "name": "Emir Sensini",
+          "url": "https://open.spotify.com/artist/0PymX5SwKjel2b1lXRvU20"
+        }
+      ],
+      "duration_ms": 229753,
+      "name": "La Raz\u00f3n de la Navidad",
+      "url": "https://open.spotify.com/track/34D3QDpQMBzZ1mjqbIRszP"
+    },
+    {
+      "added_at": "2026-12-07 12:00:17",
+      "album": {
         "name": "Ven, Jes\u00fas Muy Esperado",
         "url": "https://open.spotify.com/album/4AFl70RuN7QjRVEmgBSGLg"
       },
@@ -1127,22 +1143,6 @@
       "duration_ms": 223689,
       "name": "Ven, Jes\u00fas Muy Esperado",
       "url": "https://open.spotify.com/track/0tD15WuqFrV0Cjz2Hn3jIz"
-    },
-    {
-      "added_at": "2026-12-07 12:00:17",
-      "album": {
-        "name": "Ven a Mi Coraz\u00f3n",
-        "url": "https://open.spotify.com/album/7dAjKqHAhF30krZOkRr3Xo"
-      },
-      "artists": [
-        {
-          "name": "Ayrton Day",
-          "url": "https://open.spotify.com/artist/45ofU8JjddtvjfP1UXV7um"
-        }
-      ],
-      "duration_ms": 207994,
-      "name": "Ven a Mi Coraz\u00f3n",
-      "url": "https://open.spotify.com/track/1IhJ1lFqO9IhJnfFRwgFJl"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1163,18 +1163,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "La Raz\u00f3n de la Navidad",
-        "url": "https://open.spotify.com/album/2SgY13w2yNZmBxRkQGNauW"
+        "name": "Ven a Mi Coraz\u00f3n",
+        "url": "https://open.spotify.com/album/7dAjKqHAhF30krZOkRr3Xo"
       },
       "artists": [
         {
-          "name": "Emir Sensini",
-          "url": "https://open.spotify.com/artist/0PymX5SwKjel2b1lXRvU20"
+          "name": "Ayrton Day",
+          "url": "https://open.spotify.com/artist/45ofU8JjddtvjfP1UXV7um"
         }
       ],
-      "duration_ms": 229753,
-      "name": "La Raz\u00f3n de la Navidad",
-      "url": "https://open.spotify.com/track/34D3QDpQMBzZ1mjqbIRszP"
+      "duration_ms": 207994,
+      "name": "Ven a Mi Coraz\u00f3n",
+      "url": "https://open.spotify.com/track/1IhJ1lFqO9IhJnfFRwgFJl"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1651,18 +1651,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "El Tamborilero",
-        "url": "https://open.spotify.com/album/5xK0p6wPBaX9XjdqO6xZN1"
+        "name": "Santa La Noche",
+        "url": "https://open.spotify.com/album/468Aq4om61oFd8b3MzN6nl"
       },
       "artists": [
         {
-          "name": "revoestereo",
-          "url": "https://open.spotify.com/artist/4mz7SgPW11L0nUw2JyRa0J"
+          "name": "Carla Vidal",
+          "url": "https://open.spotify.com/artist/7678ZEojikl9vWH7huaoHi"
         }
       ],
-      "duration_ms": 193853,
-      "name": "El Tamborilero",
-      "url": "https://open.spotify.com/track/6F8Opehrs6wsy2A8FADePd"
+      "duration_ms": 253125,
+      "name": "Santa La Noche",
+      "url": "https://open.spotify.com/track/3xa0oZcnczpZhNppU61yui"
     },
     {
       "added_at": "2026-12-07 12:00:17",
@@ -1695,18 +1695,18 @@
     {
       "added_at": "2026-12-07 12:00:17",
       "album": {
-        "name": "Santa La Noche",
-        "url": "https://open.spotify.com/album/468Aq4om61oFd8b3MzN6nl"
+        "name": "El Tamborilero",
+        "url": "https://open.spotify.com/album/5xK0p6wPBaX9XjdqO6xZN1"
       },
       "artists": [
         {
-          "name": "Carla Vidal",
-          "url": "https://open.spotify.com/artist/7678ZEojikl9vWH7huaoHi"
+          "name": "revoestereo",
+          "url": "https://open.spotify.com/artist/4mz7SgPW11L0nUw2JyRa0J"
         }
       ],
-      "duration_ms": 253125,
-      "name": "Santa La Noche",
-      "url": "https://open.spotify.com/track/3xa0oZcnczpZhNppU61yui"
+      "duration_ms": 193853,
+      "name": "El Tamborilero",
+      "url": "https://open.spotify.com/track/6F8Opehrs6wsy2A8FADePd"
     },
     {
       "added_at": "2026-12-07 12:00:17",

@@ -1,6 +1,6 @@
 {
   "description": "Brav\u00edas, rom\u00e1nticas y rancheras, las mejores canciones norte\u00f1as. Los Rojos en portada.",
-  "num_followers": 533066,
+  "num_followers": 533087,
   "original_name": "Norte\u00f1o 2026",
   "owner": {
     "name": "Spotify",
@@ -831,22 +831,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Renacer",
-        "url": "https://open.spotify.com/album/0opXTeDZShv3Si2I2XWJsi"
-      },
-      "artists": [
-        {
-          "name": "Edgardo Nu\u00f1ez",
-          "url": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv"
-        }
-      ],
-      "duration_ms": 166581,
-      "name": "Renacer",
-      "url": "https://open.spotify.com/track/3xu6gF8R4fa0ghzvj67aI6"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Disco Duro",
         "url": "https://open.spotify.com/album/5mcdCvSBMJEYFqAfMqTpkg"
       },
@@ -859,6 +843,22 @@
       "duration_ms": 234026,
       "name": "El Noble",
       "url": "https://open.spotify.com/track/74xJZcGkLDPSXcX9KHlWsv"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Renacer",
+        "url": "https://open.spotify.com/album/0opXTeDZShv3Si2I2XWJsi"
+      },
+      "artists": [
+        {
+          "name": "Edgardo Nu\u00f1ez",
+          "url": "https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv"
+        }
+      ],
+      "duration_ms": 166581,
+      "name": "Renacer",
+      "url": "https://open.spotify.com/track/3xu6gF8R4fa0ghzvj67aI6"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -919,22 +919,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "El error de mi vida",
-        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
-      },
-      "artists": [
-        {
-          "name": "Abraham Vazquez",
-          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
-        }
-      ],
-      "duration_ms": 190714,
-      "name": "El error de mi vida",
-      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "El Zorrillo",
         "url": "https://open.spotify.com/album/6GfDt18SS3AEteQzxayscR"
       },
@@ -947,6 +931,22 @@
       "duration_ms": 137939,
       "name": "El Zorrillo",
       "url": "https://open.spotify.com/track/3RuFHq3HtvHtwZ1u4Qxi9b"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "El error de mi vida",
+        "url": "https://open.spotify.com/album/5fm7P0aasIZKpexFPd7Uct"
+      },
+      "artists": [
+        {
+          "name": "Abraham Vazquez",
+          "url": "https://open.spotify.com/artist/063Vp9es6lLAbFUDtIAkFD"
+        }
+      ],
+      "duration_ms": 190714,
+      "name": "El error de mi vida",
+      "url": "https://open.spotify.com/track/01fgPfRLD5PzzLsMYPNmpq"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1051,22 +1051,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Par De Anillos (En Vivo)",
-        "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
-      },
-      "artists": [
-        {
-          "name": "El De Las R's",
-          "url": "https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j"
-        }
-      ],
-      "duration_ms": 261480,
-      "name": "Par De Anillos - En Vivo",
-      "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Clean Hats",
         "url": "https://open.spotify.com/album/45Ihc8tGNzdazvUf95Op2X"
       },
@@ -1079,6 +1063,22 @@
       "duration_ms": 257927,
       "name": "Clean Hats",
       "url": "https://open.spotify.com/track/3M0TfiQwppgfdWxMZtSR96"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Par De Anillos (En Vivo)",
+        "url": "https://open.spotify.com/album/3gJDF6tJujCCnwoCwYuAXA"
+      },
+      "artists": [
+        {
+          "name": "El De Las R's",
+          "url": "https://open.spotify.com/artist/6LRccuxVVYoqRQif85sG9j"
+        }
+      ],
+      "duration_ms": 261480,
+      "name": "Par De Anillos - En Vivo",
+      "url": "https://open.spotify.com/track/2WF1ok74LRJqUkrdBmrUBF"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1135,22 +1135,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Reconectarme",
-        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
-      },
-      "artists": [
-        {
-          "name": "Equipo HC",
-          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
-        }
-      ],
-      "duration_ms": 136915,
-      "name": "Vida de Rockstar",
-      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Deli",
         "url": "https://open.spotify.com/album/4leFgTpQRveiOxDJ2y99RE"
       },
@@ -1187,6 +1171,22 @@
       "duration_ms": 154779,
       "name": "Loco",
       "url": "https://open.spotify.com/track/6v0cQe76Ucoga3iHFkEnMU"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Reconectarme",
+        "url": "https://open.spotify.com/album/1ujXy9iFbpDEF34zKYbSVW"
+      },
+      "artists": [
+        {
+          "name": "Equipo HC",
+          "url": "https://open.spotify.com/artist/5GcKJIU0Ooezs9A8vDZQiJ"
+        }
+      ],
+      "duration_ms": 136915,
+      "name": "Vida de Rockstar",
+      "url": "https://open.spotify.com/track/3fWXbatRWjTInoLpPu8bNS"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1327,22 +1327,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "FLOW ROCKSTAR",
-        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
-      },
-      "artists": [
-        {
-          "name": "Grupo Privado",
-          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
-        }
-      ],
-      "duration_ms": 176610,
-      "name": "FLOW ROCKSTAR",
-      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Todo Que Ver",
         "url": "https://open.spotify.com/album/1KpxgjaggPGNYyqVhDJ58e"
       },
@@ -1355,6 +1339,22 @@
       "duration_ms": 174753,
       "name": "Todo Que Ver",
       "url": "https://open.spotify.com/track/1cM3NABxmtqxQWHA8N8d0S"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "FLOW ROCKSTAR",
+        "url": "https://open.spotify.com/album/5yhV4kzTrPhJV4qV2UbOzr"
+      },
+      "artists": [
+        {
+          "name": "Grupo Privado",
+          "url": "https://open.spotify.com/artist/4KlSPzyPWa9JKOBsaOMKaA"
+        }
+      ],
+      "duration_ms": 176610,
+      "name": "FLOW ROCKSTAR",
+      "url": "https://open.spotify.com/track/03iYAVW5ACzBlLp7TcuIdi"
     },
     {
       "added_at": "2026-12-12 00:38:51",
@@ -1575,22 +1575,6 @@
     {
       "added_at": "2026-12-12 00:38:51",
       "album": {
-        "name": "Mi Versi\u00f3n",
-        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
-      },
-      "artists": [
-        {
-          "name": "Grupo otro estilo",
-          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
-        }
-      ],
-      "duration_ms": 207750,
-      "name": "Mi Versi\u00f3n",
-      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
-    },
-    {
-      "added_at": "2026-12-12 00:38:51",
-      "album": {
         "name": "Cuesti\u00f3n Que Quieras",
         "url": "https://open.spotify.com/album/5ufEErsLzCtHoSxFzyINTm"
       },
@@ -1603,6 +1587,22 @@
       "duration_ms": 117214,
       "name": "Cuesti\u00f3n Que Quieras",
       "url": "https://open.spotify.com/track/1uuwJy5EJ0U9a4KF8o6TPT"
+    },
+    {
+      "added_at": "2026-12-12 00:38:51",
+      "album": {
+        "name": "Mi Versi\u00f3n",
+        "url": "https://open.spotify.com/album/4Ag9O7l4v6Z50FtfoptUgo"
+      },
+      "artists": [
+        {
+          "name": "Grupo otro estilo",
+          "url": "https://open.spotify.com/artist/0eOpVjUVJbfkZidyb44JI8"
+        }
+      ],
+      "duration_ms": 207750,
+      "name": "Mi Versi\u00f3n",
+      "url": "https://open.spotify.com/track/5ktty7oDBrF6a6lZmeSmFv"
     },
     {
       "added_at": "2026-12-12 00:38:51",

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 
 > Η ελληνική ραπ σκηνή στα καλύτερά της\. Εξώφυλλο: Dani Gambino
 
-[Spotify](https://open.spotify.com/user/spotify) - 73,695 likes - 59 songs - 2 hr 38 min
+[Spotify](https://open.spotify.com/user/spotify) - 73,697 likes - 59 songs - 2 hr 38 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXczv0e5n6k9E.md) - [plain]
 | 2 | [KAKO DUO](https://open.spotify.com/track/3e4kpfR9sIvBcObRA4bIke) | [Ivan Greko](https://open.spotify.com/artist/0cy6ZMOTeautXRNJsR6PiV), [Light](https://open.spotify.com/artist/1UdbiTrv73Dp7F0s3OHmn2) | [KAKO DUO](https://open.spotify.com/album/1f9Yk4F8aH1ahhhYGSgjqL) | 2:06 |
 | 3 | [MASSARI](https://open.spotify.com/track/201UQwOad7OehawHN6wRr8) | [TOQUEL](https://open.spotify.com/artist/7AWAljMatr7bxddF4kWzXG), [FLY LO](https://open.spotify.com/artist/1zeAbUJAbLOWeYpgRVnYmu), [Beyond](https://open.spotify.com/artist/7KcIok6StqYSedgtjmtsqP) | [ILEGAL II](https://open.spotify.com/album/30h9gkZcjXIwoBYm1WURnv) | 2:51 |
 | 4 | [ICONIC](https://open.spotify.com/track/4G7mQUJQ28oKAHQu0VJjGl) | [Saske](https://open.spotify.com/artist/1LxWE4LOhnqeaAx2tVUK6p) | [Saskepticism Vol\. 3](https://open.spotify.com/album/7w7ALVmTop2rgVSV0RTlQQ) | 2:28 |
-| 5 | [ROULETA](https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf) | [Trannos](https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc) | [BECAUSE I ALWAYS WIN](https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz) | 2:21 |
+| 5 | [ROULETA](https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf) | [Trannos](https://open.spotify.com/artist/6WzxopGY3sy97IeNFaDELc), [Don One](https://open.spotify.com/artist/0MRhqkUwgMcuTfBXGnvzTL) | [BECAUSE I ALWAYS WIN](https://open.spotify.com/album/1D6qHLfNLt4ouUkdsXGNWz) | 2:21 |
 | 6 | [TO PAN](https://open.spotify.com/track/2q4mPMLnizqRYi6Adoq8jd) | [Negros Tou Moria](https://open.spotify.com/artist/0kw0RBxQ5PjqTePr8TrTI1), [SIDARTA](https://open.spotify.com/artist/3jPN2U65cMPzvozEBue5zp), [ODYDOZE](https://open.spotify.com/artist/3joZFtD641x3Iv1fJ74ybQ) | [TO PAN](https://open.spotify.com/album/5yr5QrctNn0CMpZCMIQLjF) | 2:24 |
 | 7 | [TO XEIS ME TA LOGIA](https://open.spotify.com/track/0cfPGas7ZMCwPv4syhadMj) | [Kidd](https://open.spotify.com/artist/1RqOmrtivmvKrfBO81j1ou), [Evangelia](https://open.spotify.com/artist/3J7SI1JrZt43ZBlH24IqCK), [BLVD](https://open.spotify.com/artist/3XVSWUdVDon1RGgHdPuqzR) | [TO XEIS ME TA LOGIA](https://open.spotify.com/album/4W0b4tMdqEXDLIoCruyvxD) | 2:36 |
 | 8 | [504](https://open.spotify.com/track/3DiXtko8M1bUC6w495eLa6) | [RICTA](https://open.spotify.com/artist/4YiKEuOS5GwMujJMkIPGFN), [Yanek](https://open.spotify.com/artist/3qQbT0KRi9n6xs3dAd8hz5) | [504](https://open.spotify.com/album/33khzJoAup2dE5M6eko1JD) | 3:18 |

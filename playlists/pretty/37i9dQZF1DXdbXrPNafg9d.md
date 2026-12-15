@@ -4,11 +4,11 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXdbXrPNafg9d.md) - [plain]
 
 > The BEST new music every Friday, by INDIE EDITORS Cover: Racing Mount Pleasant
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,285,465 likes - 200 songs - 11 hr 41 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,285,404 likes - 200 songs - 11 hr 41 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
-| 1 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
+| 1 | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
 | 2 | [Swimmers](https://open.spotify.com/track/02eFONg4nRjHnYf0VnfcBc) | [Racing Mount Pleasant](https://open.spotify.com/artist/5zaSiNpGxS2lOvZTIZiOQX) | [Swimmers](https://open.spotify.com/album/423RMjvE3tNyTGovBIfcvv) | 4:38 |
 | 3 | [Senro](https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1) | [Mei Semones](https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR) | [Senro](https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH) | 5:08 |
 | 4 | [Somebody Waits](https://open.spotify.com/track/2AMAkJDNTnjnybeURXShEo) | [Serebii](https://open.spotify.com/artist/7JKAIlZcxCK8hSIHiSp4ms) | [Somebody Waits](https://open.spotify.com/album/5sHRMBajbVfaiIzdBqPVJF) | 2:14 |

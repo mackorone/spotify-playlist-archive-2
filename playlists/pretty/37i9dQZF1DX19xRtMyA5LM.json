@@ -1,12 +1,12 @@
 {
   "description": "\u2757\ufe0fNieuwe tracks van CHO, Jordymone9, Topperig, Dopebwoy, Djaga Djaga en meer..",
-  "num_followers": 698554,
+  "num_followers": 698459,
   "original_name": "Woordenschat",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAI6LRSoMC36HCjD1L2hDPAJZOlFj",
+  "snapshot_id": "AAAAADy20wp2o8FUcTj1dcWlA9Ig2NIK",
   "tracks": [
     {
       "added_at": "2026-12-10 23:01:09",
@@ -55,8 +55,8 @@
     {
       "added_at": "2026-12-10 23:01:09",
       "album": {
-        "name": "Project Flex",
-        "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
+        "name": "SILENCE",
+        "url": "https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX"
       },
       "artists": [
         {
@@ -64,9 +64,9 @@
           "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
         }
       ],
-      "duration_ms": 134117,
-      "name": "MOTION",
-      "url": "https://open.spotify.com/track/7m44QJmPBo0F3qT1SgU6am"
+      "duration_ms": 122880,
+      "name": "SILENCE",
+      "url": "https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms"
     },
     {
       "added_at": "2026-12-10 23:01:09",
@@ -163,6 +163,22 @@
     {
       "added_at": "2026-12-10 23:01:09",
       "album": {
+        "name": "Project Flex",
+        "url": "https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT"
+      },
+      "artists": [
+        {
+          "name": "Dopebwoy",
+          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
+        }
+      ],
+      "duration_ms": 134117,
+      "name": "MOTION",
+      "url": "https://open.spotify.com/track/7m44QJmPBo0F3qT1SgU6am"
+    },
+    {
+      "added_at": "2026-12-10 23:01:09",
+      "album": {
         "name": "DE GIER",
         "url": "https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw"
       },
@@ -207,22 +223,6 @@
       "duration_ms": 112653,
       "name": "MOSCOW",
       "url": "https://open.spotify.com/track/4BgOgRUQhZpjbgF9qh31uX"
-    },
-    {
-      "added_at": "2026-12-10 23:01:09",
-      "album": {
-        "name": "SILENCE",
-        "url": "https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX"
-      },
-      "artists": [
-        {
-          "name": "Dopebwoy",
-          "url": "https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr"
-        }
-      ],
-      "duration_ms": 122880,
-      "name": "SILENCE",
-      "url": "https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms"
     },
     {
       "added_at": "2026-12-10 23:01:09",

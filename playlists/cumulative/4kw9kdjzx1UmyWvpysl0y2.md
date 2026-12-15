@@ -4,7 +4,7 @@
 
 > Brand new music from Monstercat, all in one place.
 
-1,356 songs - 3 day 3 hr 4 min
+1,358 songs - 3 day 3 hr 9 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -179,6 +179,7 @@
 | [Brain Busta](https://open.spotify.com/track/4Oi1APaShpeAtvue5f3VAK) | [Kompany](https://open.spotify.com/artist/7dtX3ykcuyVmts2HQnWgSP), [Cyclops](https://open.spotify.com/artist/1vOTVnnyLvVTeuwrZLghCN) | [Brain Busta](https://open.spotify.com/album/3wSDZ6NTXZXwnf7PToXHP1) | 2:48 | 2024-12-04 | 2025-03-13 |
 | [Brain On Drugs](https://open.spotify.com/track/2VivO71UvJ6hrMEIJqQZ4Y) | [AC Slater](https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc), [Curbi](https://open.spotify.com/artist/2XiiUuK68XNdHaHOAF5hnT), [No/Me](https://open.spotify.com/artist/4L0It80jhQQKMTU2r02nkL) | [Brain On Drugs](https://open.spotify.com/album/6sJSCStldFAJWG0EHtLxYz) | 3:34 | 2024-08-19 | 2024-11-09 |
 | [Break It](https://open.spotify.com/track/3jiq4HBxQjEjOp1ZvOTGge) | [Gentlemens Club](https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO) | [Break It](https://open.spotify.com/album/42rRSmWPbd3NQIltYKwSYl) | 2:53 | 2026-04-15 | 2026-07-21 |
+| [BREAK IT DOWN](https://open.spotify.com/track/1d6bFEdooR4hZueZnOR1K6) | [RAIZHELL](https://open.spotify.com/artist/24sVPKlhUfQ8rMyUg7qLUq), [CLOUD ZERO](https://open.spotify.com/artist/5k8aKKH3WU39dXEbRyUhGJ), [Ablaze](https://open.spotify.com/artist/54C5EwuMJqVKfyQ75WSOhI) | [BREAK IT DOWN](https://open.spotify.com/album/10AavInvZvCeMbih3mzneJ) | 2:43 | 2026-12-14 |  |
 | [Break It Down](https://open.spotify.com/track/1KY425EZEJPqgeisOplYGJ) | [RetroVision](https://open.spotify.com/artist/6heMlLFM6RDDHRz99uKMqS) | [Break It Down](https://open.spotify.com/album/6kR6ZW6AdWViJksGqmLzEO) | 2:41 | 2023-06-28 | 2023-09-26 |
 | [Break My Body](https://open.spotify.com/track/2t7AEWTHPEd26aKzA0nvnp) | [Axel Boy](https://open.spotify.com/artist/4DabGEOrvBxxta0YlaaJpJ) | [Break My Body / Warning](https://open.spotify.com/album/6T3ZjkcWHolhEwRC8XhJld) | 2:51 | 2026-11-09 |  |
 | [BREAK THROUGH](https://open.spotify.com/track/5dWiTTEHrm1JKuU6Ae0ytl) | [Sublab](https://open.spotify.com/artist/3tjRdPCZTpme7vslZJYtJx) | [BREAK THROUGH / RADIATE](https://open.spotify.com/album/0UmwhMlIhRLcKk6UGTSMlV) | 3:15 | 2025-04-17 | 2025-07-10 |
@@ -1347,6 +1348,7 @@
 | [Worthy](https://open.spotify.com/track/5UPI2X8D7949HFbRHoyYAe) | [LTN](https://open.spotify.com/artist/2IK99qf3aYxFWkgCkc7kQ3), [Ghostbeat](https://open.spotify.com/artist/6HM5cyDWiTq4ijhdsaRZiS) | [Silk Selections 01](https://open.spotify.com/album/5iIXHLFmPol8ATbxEuLQ87) | 2:56 | 2024-09-10 | 2024-12-03 |
 | [wounds](https://open.spotify.com/track/1mnnMCpiCCHkv1EhC6oUEg) | [Underbelly](https://open.spotify.com/artist/0sRH4nJGFNV1pu9cutNw5O) | [wounds](https://open.spotify.com/album/7tHEKdj2O2i3dExpNPaVse) | 3:19 | 2026-12-09 |  |
 | [WYGD](https://open.spotify.com/track/2TRhRhzp9xGrS7yWtDJili) | [Bishu](https://open.spotify.com/artist/1DzQInbDVhE9Lh5s6T0DUL) | [WYGD](https://open.spotify.com/album/0nuPNR9F9QyfuxtOT0Fqhs) | 2:28 | 2022-03-01 | 2022-05-13 |
+| [XXV](https://open.spotify.com/track/4bdWPqr7toDuCqBOmgiqYu) | [Ben Lepper](https://open.spotify.com/artist/16V8wRUTaEVWapsG0dHtw3) | [XXV](https://open.spotify.com/album/6t8mTtHgBrJ4XRtrF6WGoS) | 3:05 | 2026-12-15 |  |
 | [Yellow Lights](https://open.spotify.com/track/1dD7hIDGV3lfMn0AGh5Q4d) | [Virtual Riot](https://open.spotify.com/artist/4FXGRMSHh2JjHxVwS8dhH1), [Said The Sky](https://open.spotify.com/artist/4LZ4De2MoO3lP6QaNCfvcu), [HYMNALS](https://open.spotify.com/artist/2seVQaAt7DMkQXYDMQ5nL7) | [Yellow Lights](https://open.spotify.com/album/61ObyNFh91Dcvz8lIFyaLz) | 3:56 | 2026-04-09 | 2026-07-21 |
 | [Yesterday](https://open.spotify.com/track/6Wz9kNEppcp9U6jHptH6sQ) | [No Mana](https://open.spotify.com/artist/20yuGdfbRkW0HH3OfG1Nkg) | [Yesterday](https://open.spotify.com/album/0MU0ovgIP5zFj9CJLbkTaM) | 4:33 | 2022-09-02 | 2022-11-05 |
 | [Yesterday \- Voicians Remix](https://open.spotify.com/track/7Mr4FBVQtgiv92xG2S8H68) | [No Mana](https://open.spotify.com/artist/20yuGdfbRkW0HH3OfG1Nkg), [Voicians](https://open.spotify.com/artist/5DNApAt05XowaylsOJo1eW) | [Yesterday \(Voicians Remix\)](https://open.spotify.com/album/5sbwe27UyyTgGl77szrT86) | 3:52 | 2023-12-11 | 2024-03-23 |

@@ -6189,6 +6189,28 @@
     },
     {
       "album": {
+        "name": "Saawariya",
+        "url": "https://open.spotify.com/album/1ETivFnT1xx1KmT4NbtaxO"
+      },
+      "artists": [
+        {
+          "name": "Rumii",
+          "url": "https://open.spotify.com/artist/72mOygqSqfOoHLiiL9s7ig"
+        },
+        {
+          "name": "Ruhav",
+          "url": "https://open.spotify.com/artist/0FpR7we841ByX7mS7Svvhh"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 157090,
+      "name": "Saawariya",
+      "url": "https://open.spotify.com/track/5t0V1AWNJVfqFrfonooIm8"
+    },
+    {
+      "album": {
         "name": "Saaye",
         "url": "https://open.spotify.com/album/0J3TKBNNYzrev70LxTKziX"
       },
@@ -6296,7 +6318,7 @@
       ],
       "date_added": "2022-12-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 230204,
       "name": "Sage",
       "url": "https://open.spotify.com/track/43mHckutQvJr49nT0UvRxy"

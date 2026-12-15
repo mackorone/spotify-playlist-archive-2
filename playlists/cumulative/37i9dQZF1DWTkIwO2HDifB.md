@@ -2,7 +2,7 @@
 
 ### [Funk Hits](https://open.spotify.com/playlist/37i9dQZF1DWTkIwO2HDifB)
 
-> Os funks mais 🔑 do Brasil / Foto: PEDRO SAMPAIO, Iguinho CT,  Gordinho Bolado, MC Marsha
+> Os funks mais 🔑 do Brasil / Foto: MC JVila, DJ Biel do Furduncinho
 
 474 songs - 1 day 4 hr 31 min
 

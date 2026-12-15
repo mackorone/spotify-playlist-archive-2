@@ -4,7 +4,7 @@
 
 > Club tracks and dancefloor essentials\. The best floor fillers\. Change your living room to a nightclub with these tracks!
 
-1,249 songs - 2 day 16 hr 18 min
+1,251 songs - 2 day 16 hr 26 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -182,6 +182,7 @@
 | [Can't You See](https://open.spotify.com/track/1ixxJ2bVeIpDs2hiQTCVSf) | [Musata](https://open.spotify.com/artist/3hzvLkXg07qMzHEEPHwzSp), [Rasoul Bahari](https://open.spotify.com/artist/4fJ648yFf9KJsNtX7LoCOu), [DJ Musata](https://open.spotify.com/artist/0UGw4ysxyLPR7jYUw3HbiY) | [Can't You See](https://open.spotify.com/album/4Il5MRvAUFgWsz247UStqj) | 3:05 | 2023-07-14 | 2023-08-02 |
 | [Careful What You Wish For \(feat\. Alida\) \[Club Mix\]](https://open.spotify.com/track/50uVUAAKVcn35SHQ1Dtjbd) | [Lucas & Steve](https://open.spotify.com/artist/5wwneIFdawNgQ7GvKK29Z3), [Alida](https://open.spotify.com/artist/1kiq2kUV0cbLUhJsr7cpW0) | [Careful What You Wish For \(feat\. Alida\) \[Club Mix\]](https://open.spotify.com/album/5d7j6vrBghNkNy6FiU7imF) | 2:52 | 2023-06-08 | 2023-12-23 |
 | [Carol Of The Bells](https://open.spotify.com/track/1JpJXN0XW7Y72GbYAEIFbE) | [Mosimann](https://open.spotify.com/artist/7sAqpkrQBaOkddsv1Tz1XK) | [Carol Of The Bells](https://open.spotify.com/album/1y4jWk6gl9MVSusP2xpixy) | 3:27 | 2023-02-12 | 2023-04-13 |
+| [Cash bby](https://open.spotify.com/track/0nv1H8i8gWpwdfJvioJMOA) | [Adam Sellouk](https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq), [Blank Sense](https://open.spotify.com/artist/1mNaFNd040ikmEIjqfuYpw), [Nevve](https://open.spotify.com/artist/3RTklnRcfHgkQJwFpgOq3t) | [Gateway 02](https://open.spotify.com/album/0cCRJmDa8tVz0jchLS9T4s) | 3:16 | 2026-12-14 |  |
 | [Casualty \(feat\. maybealice\)](https://open.spotify.com/track/2VjhvDQlAI8FDbQ9GqYgce) | [Steam Phunk](https://open.spotify.com/artist/4cRXBNKXZ5vfw2IidDobcZ), [maybealice](https://open.spotify.com/artist/4eBYaVn9ipycqNyknk2nPb) | [Casualty \(feat\. maybealice\)](https://open.spotify.com/album/4mk0z9SPh1YnvJEuo37JJU) | 2:52 | 2024-12-05 |  |
 | [Catch Another Tide](https://open.spotify.com/track/6VvUHvbrWKrVvlndasAAgv) | [Thierry Von Der Warth](https://open.spotify.com/artist/2mF9PcfpN8vxRtCfra8hz1), [NSH](https://open.spotify.com/artist/13FBdMZnPKuU6QYIgagrcS) | [Catch Another Tide](https://open.spotify.com/album/31G62fcVF7o78Ry0r1LleR) | 2:44 | 2024-12-05 |  |
 | [Cause You're Mine](https://open.spotify.com/track/4WvCSa4mvaS5wrw4djiHJy) | [BLR](https://open.spotify.com/artist/6eZxwKfQWK4d5sLOlauR1Y), [Amber Revival](https://open.spotify.com/artist/247Rddo3rzBu5bAtYyvov0) | [Cause You're Mine](https://open.spotify.com/album/4i6YGH2hnEpWmtHP00TyHe) | 3:04 | 2026-04-23 |  |
@@ -1069,6 +1070,7 @@
 | [The Devil](https://open.spotify.com/track/3eGdnsaimgEICRRiuvhPFc) | [Matt Guy](https://open.spotify.com/artist/09eFtzPTf7Rbkb1z7n7S5B), [666](https://open.spotify.com/artist/76TM3QXivQvlLmZxdYxMZr) | [The Devil](https://open.spotify.com/album/2H7e6QQZZ49BkJJA8KP0bs) | 2:49 | 2023-02-12 | 2023-03-25 |
 | [The Dream \(feat\. Martina Camargo\)](https://open.spotify.com/track/2dwU9cQumllxZFtXgautY4) | [Adam Port](https://open.spotify.com/artist/2loEsOijJ6XiGzWYFXMIRk), [Theus Mago](https://open.spotify.com/artist/5AmmljbTOeKJcfoTd6QCd3), [Keinemusik](https://open.spotify.com/artist/26WKgv73kRHD0gEDKD1i8j), [Martina Camargo](https://open.spotify.com/artist/2vGRgVlsY6BB9PyESPm6IH) | [The Dream \(feat\. Martina Camargo\)](https://open.spotify.com/album/3PUyvnJrykuLTnWyUhyrep) | 3:30 | 2023-07-28 | 2023-08-04 |
 | [The Drill](https://open.spotify.com/track/0vOOiBEAu9rzPW3xVB5TbN) | [MORTEN](https://open.spotify.com/artist/19HFRWmRCl27kTk6LeqAO8) | [The Drill](https://open.spotify.com/album/5KhyVUhewmJvorDj9znDrY) | 2:19 | 2023-02-12 | 2023-08-02 |
+| [The Exam](https://open.spotify.com/track/5Af0AAxpwBSSWlb6IHud4X) | [David Olalla](https://open.spotify.com/artist/3qwiRCINhF7uVEukHHzwbv) | [The Exam](https://open.spotify.com/album/07tQjYBpdef7pUzoMc43KE) | 4:34 | 2026-12-14 |  |
 | [The Freaks](https://open.spotify.com/track/1cTHUMdInmZvxVCHnzHOj2) | [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Marten Hørger](https://open.spotify.com/artist/0EdUwJSqkMmsH6Agg3G8Ls) | [The Freaks](https://open.spotify.com/album/1AZC2QcPfpS3Dn0Fpoodwb) | 4:16 | 2023-02-17 | 2024-11-30 |
 | [The Funky Beat](https://open.spotify.com/track/51fTFfFagxRASIcULWFKqG) | [Wahlstedt](https://open.spotify.com/artist/7yOWqfe8iP613Ne5SV9XPP) | [The Funky Beat](https://open.spotify.com/album/5Lf8Ll5FO250z2yfwL0M5U) | 2:20 | 2023-02-12 | 2023-04-13 |
 | [The Godfather](https://open.spotify.com/track/7J6iR4yW6lD0p7e9KJ5hzk) | [Kura](https://open.spotify.com/artist/3NwcP2GO2sZZS2BVvWcc9T) | [The Godfather](https://open.spotify.com/album/1kgqmG2Y5uOxUnHaIJy1To) | 2:43 | 2024-01-26 | 2024-09-26 |

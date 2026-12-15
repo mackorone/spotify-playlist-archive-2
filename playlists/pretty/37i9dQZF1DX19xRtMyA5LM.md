@@ -4,22 +4,22 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX19xRtMyA5LM.md) - [plain]
 
 > ❗️Nieuwe tracks van CHO, Jordymone9, Topperig, Dopebwoy, Djaga Djaga en meer..
 
-[Spotify](https://open.spotify.com/user/spotify) - 698,554 likes - 60 songs - 2 hr 47 min
+[Spotify](https://open.spotify.com/user/spotify) - 698,459 likes - 60 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Alles Veel \(feat\. Adje & Mocro Maniac\)](https://open.spotify.com/track/4R1zaCxd3NcGbxUPDO9vtG) | [CHO](https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R), [Adje](https://open.spotify.com/artist/5erZiBCKPxe9FaTiXHO00m), [MocroManiac](https://open.spotify.com/artist/1n34ZpZX4OCwbuyo9mnfU8) | [In De Tussentijd](https://open.spotify.com/album/3klqiVma7dOWlReRrFl5Um) | 2:57 |
 | 2 | [Body Count](https://open.spotify.com/track/1pcQXzEkL1mYmXy1Zq32fc) | [Jordymone9](https://open.spotify.com/artist/60gg31QLbNuGwl12YPBAUK), [Eves Laurent](https://open.spotify.com/artist/5QWQYxfuoNq7iJBlbIAYRS) | [ANTARCTICA](https://open.spotify.com/album/3KKT3AlBfsGpM1Tv4xTRxm) | 2:18 |
-| 3 | [MOTION](https://open.spotify.com/track/7m44QJmPBo0F3qT1SgU6am) | [Dopebwoy](https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr) | [Project Flex](https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT) | 2:14 |
+| 3 | [SILENCE](https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms) | [Dopebwoy](https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr) | [SILENCE](https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX) | 2:02 |
 | 4 | [Zondes](https://open.spotify.com/track/1bbQXO8mIFAuKMFsKsJUDa) | [Philly](https://open.spotify.com/artist/4jyJnVVczG7UdzUYoG4xVj), [Kingsize](https://open.spotify.com/artist/1d6XcWMNZgvbgs123LlFgJ) | [Zondes](https://open.spotify.com/album/3Wum5Zu5uHzTzcPot9ar3h) | 3:35 |
 | 5 | [DAT ENE](https://open.spotify.com/track/2oHESPG37tqrg0vaxYNMZp) | [JoeyAK](https://open.spotify.com/artist/4iCzh7b2cLbHVsPOwhr8W0) | [DAT ENE](https://open.spotify.com/album/6t2IRF5QnNlcEm5D9zt9Xj) | 3:22 |
 | 6 | [Risico\`s](https://open.spotify.com/track/7KkJ9DdRsDHRisUplHfpVC) | [KLEPPER](https://open.spotify.com/artist/76iMU8XC2lppYq8q05j8I6) | [Risico\`s](https://open.spotify.com/album/6X9cyveAhtYDgord9U3glt) | 2:34 |
 | 7 | [Niet Human/HAHAHA \(feat\. Heist Rockah\)](https://open.spotify.com/track/7IJmtBrzJTiwyeuMfhtURz) | [CHO](https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R), [Heist Rockah](https://open.spotify.com/artist/7A2PwotRqZhs6D6c9Bta57) | [In De Tussentijd](https://open.spotify.com/album/3klqiVma7dOWlReRrFl5Um) | 5:43 |
 | 8 | [Een Beetje Sabr](https://open.spotify.com/track/6v7I5fbjwYeFTgIjx8WecD) | [Zarfani](https://open.spotify.com/artist/3jU0uVi2Njx9HZ59lSk3H1), [Lijpe](https://open.spotify.com/artist/6INEFmHKLhMIJAQzHUBAMd) | [FANI](https://open.spotify.com/album/4nHs4PY6NcExxJv6OrTnxB) | 3:35 |
-| 9 | [Raadsel](https://open.spotify.com/track/6mj2tuVIVgXTtnvHD0Y77p) | [Kevin](https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1) | [DE GIER](https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw) | 2:53 |
-| 10 | [HIM](https://open.spotify.com/track/627sj6Bfg5Rj7FJ4adNbiP) | [Djaga Djaga](https://open.spotify.com/artist/4mg1S6eUvRL9IZKzEShYB8) | [HIM](https://open.spotify.com/album/020TjvXnBbxagFg6Ifir01) | 2:32 |
-| 11 | [MOSCOW](https://open.spotify.com/track/4BgOgRUQhZpjbgF9qh31uX) | [Idaly](https://open.spotify.com/artist/1EYdbYpGAuJy6uZo4sVMoM) | [SINGLE, niet alleen](https://open.spotify.com/album/4vgyDD3a79nSaIR3awndw7) | 1:52 |
-| 12 | [SILENCE](https://open.spotify.com/track/1SVcZl1hA0opThNZ0bWUms) | [Dopebwoy](https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr) | [SILENCE](https://open.spotify.com/album/2k6eHja5NNODBehi9VeMnX) | 2:02 |
+| 9 | [MOTION](https://open.spotify.com/track/7m44QJmPBo0F3qT1SgU6am) | [Dopebwoy](https://open.spotify.com/artist/6OQggpm01CmAB717TKtDCr) | [Project Flex](https://open.spotify.com/album/7E1vZAyUrCRUE0l3LYp4MT) | 2:14 |
+| 10 | [Raadsel](https://open.spotify.com/track/6mj2tuVIVgXTtnvHD0Y77p) | [Kevin](https://open.spotify.com/artist/0IxgA9wO4Op3CSnPlhfwV1) | [DE GIER](https://open.spotify.com/album/5x9xFhWzX7RNxb9cFgnXPw) | 2:53 |
+| 11 | [HIM](https://open.spotify.com/track/627sj6Bfg5Rj7FJ4adNbiP) | [Djaga Djaga](https://open.spotify.com/artist/4mg1S6eUvRL9IZKzEShYB8) | [HIM](https://open.spotify.com/album/020TjvXnBbxagFg6Ifir01) | 2:32 |
+| 12 | [MOSCOW](https://open.spotify.com/track/4BgOgRUQhZpjbgF9qh31uX) | [Idaly](https://open.spotify.com/artist/1EYdbYpGAuJy6uZo4sVMoM) | [SINGLE, niet alleen](https://open.spotify.com/album/4vgyDD3a79nSaIR3awndw7) | 1:52 |
 | 13 | [Hectic](https://open.spotify.com/track/6nduZhrN7Gom8j5VQtFfGJ) | [SHEP](https://open.spotify.com/artist/2krDLe9I5TNlM5riYKfibr), [Hekje31](https://open.spotify.com/artist/010ZclHHy7BrTO5AQ0xGgn), [BFLQuatro](https://open.spotify.com/artist/31zVK14B7AlX6iy8b2pwrl) | [Hectic](https://open.spotify.com/album/7AFObR47q4Iykw3Uai3lmk) | 3:20 |
 | 14 | [Madagaskar](https://open.spotify.com/track/32mRRkTKmUzO15DMO1MEBu) | [Henkie T](https://open.spotify.com/artist/3n51Vz9Zb9aFmoXmXZ50El) | [Madagaskar](https://open.spotify.com/album/2x1a73X0WfaZWFfcrm3SUD) | 2:52 |
 | 15 | [LET ME LOVE U?](https://open.spotify.com/track/2IQCI291KZPzxZVut7Lrip) | [Spanker](https://open.spotify.com/artist/6wMnkPepu5AcV3w9rtIw09), [KM](https://open.spotify.com/artist/0MSYpagcvnSP2o91Ji2OCw), [CHO](https://open.spotify.com/artist/0YPIovtLh5msFPFuCcn30R), [Jonna Fraser](https://open.spotify.com/artist/5adKMaYrGOMyOfnbiLPuHg) | [LET ME LOVE U?](https://open.spotify.com/album/2BhrigAOtSWvXKsWbL9S9C) | 2:26 |
@@ -69,4 +69,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX19xRtMyA5LM.md) - [plain]
 | 59 | [Al Blancocino](https://open.spotify.com/track/5xqYeSU1PxLW4Eh4f7Cq52) | [Leblanco](https://open.spotify.com/artist/3xPDzlchimtvIGqPc1lZl2) | [Al Blancocino](https://open.spotify.com/album/4wHUcYPm0jRvqVDYpaTPMM) | 2:21 |
 | 60 | [Andersom \(feat\. Boef\)](https://open.spotify.com/track/5kYM2ac4h8SDGyoT6O7Q0i) | [D\-Double](https://open.spotify.com/artist/7sgdV8Ka9ILeZdzSqjzItk), [Boef](https://open.spotify.com/artist/0Jsk5iYMr5aNjHury7blm1) | [Andersom \(feat\. Boef\)](https://open.spotify.com/album/0eZLLmggsAmrXm8ZISADy8) | 3:50 |
 
-Snapshot ID: `AAAAAI6LRSoMC36HCjD1L2hDPAJZOlFj`
+Snapshot ID: `AAAAADy20wp2o8FUcTj1dcWlA9Ig2NIK`

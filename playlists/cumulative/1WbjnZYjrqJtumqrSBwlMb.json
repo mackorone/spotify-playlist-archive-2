@@ -15191,6 +15191,32 @@
     },
     {
       "album": {
+        "name": "My Only Vice [From GTAVI: Original Score]",
+        "url": "https://open.spotify.com/album/45njppkfSKl8oSeC8FDWQs"
+      },
+      "artists": [
+        {
+          "name": "Justice",
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "name": "The Weeknd",
+          "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "url": "https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 299887,
+      "name": "My Only Vice [From GTAVI: Original Score]",
+      "url": "https://open.spotify.com/track/4y7O0hMC3IlGnTrORMxj9f"
+    },
+    {
+      "album": {
         "name": "Humbug",
         "url": "https://open.spotify.com/album/5IEoiwkThhRmSMBANhpxl2"
       },

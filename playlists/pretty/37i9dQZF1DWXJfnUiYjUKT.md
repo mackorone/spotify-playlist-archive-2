@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 
 > The very best in new music from around the world, with Slayyyter on the cover.
 
-[Spotify](https://open.spotify.com/user/spotify) - 533,001 likes - 100 songs - 5 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 533,022 likes - 100 songs - 5 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -84,7 +84,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWXJfnUiYjUKT.md) - [plain]
 | 74 | [Streets](https://open.spotify.com/track/0tstERDWBAEap6x1jxPxj8) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [Streets](https://open.spotify.com/album/16Mon1MOi3S0oHV0vY2sso) | 2:31 |
 | 75 | [Katana](https://open.spotify.com/track/3ZCfdL6sbrEBUAdJpYbmVM) | [Rich Amiri](https://open.spotify.com/artist/2sF5nNXnrrsCPZlt8ZpyGd) | [Katana](https://open.spotify.com/album/5clexT3ePADTmCB3mtVOYP) | 2:10 |
 | 76 | [Monalisa](https://open.spotify.com/track/6v2DAJjJHUZzpMRyweCS6W) | [Alleh](https://open.spotify.com/artist/3DeOmVSmpv7WknXoo1OS8p) | [CUANDO SEA GRANDE](https://open.spotify.com/album/6bE9tPrOzoWDfLt6A9JLtK) | 2:35 |
-| 77 | [Where Yo Drive At](https://open.spotify.com/track/1V9SOA1wGtab8nHlyH0Z7w) | [Pivot Gang](https://open.spotify.com/artist/0kDgxQlVYVecF6MCNWJTYE), [Saba](https://open.spotify.com/artist/7Hjbimq43OgxaBRpFXic4x), [MFnMelo](https://open.spotify.com/artist/7auVoAwdrloWdyKULVOauu), [Joseph Chilliams](https://open.spotify.com/artist/6lirZ0ouvh4l3fz3HSnIwi), [Frsh Waters](https://open.spotify.com/artist/14hFXWA8giW96HpYkTxywX), [daedaePIVOT](https://open.spotify.com/artist/1H78Q8wCK3PAvs1G3ocexx) | [At The Table Again](https://open.spotify.com/album/2SL4MlMkQWoBM4TEkUnteh) | 3:38 |
+| 77 | [Where Yo Drive At \(feat\. Alé Araya\)](https://open.spotify.com/track/1V9SOA1wGtab8nHlyH0Z7w) | [Pivot Gang](https://open.spotify.com/artist/0kDgxQlVYVecF6MCNWJTYE), [Saba](https://open.spotify.com/artist/7Hjbimq43OgxaBRpFXic4x), [MFnMelo](https://open.spotify.com/artist/7auVoAwdrloWdyKULVOauu), [Joseph Chilliams](https://open.spotify.com/artist/6lirZ0ouvh4l3fz3HSnIwi), [Frsh Waters](https://open.spotify.com/artist/14hFXWA8giW96HpYkTxywX), [daedaePIVOT](https://open.spotify.com/artist/1H78Q8wCK3PAvs1G3ocexx), [Alé Araya](https://open.spotify.com/artist/2kcVXlSyLmHdET22JmJ4jK) | [At The Table Again](https://open.spotify.com/album/2SL4MlMkQWoBM4TEkUnteh) | 3:38 |
 | 78 | [Football Anthem \(4x4\)](https://open.spotify.com/track/7o6qTnHjTi31FpgoJnfKUq) | [DJ Sliink](https://open.spotify.com/artist/0t9dGS12PMZmiJiZa9vpyk) | [Football Anthem \(4x4\)](https://open.spotify.com/album/5UKAPXhDNKM2Kws3GJNWQa) | 2:14 |
 | 79 | [Bounce](https://open.spotify.com/track/3CB7llj7xCZVsYugsBNrba) | [Ando San](https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH), [Fred Durst](https://open.spotify.com/artist/6xs3t4VrfszbO3YJg2wLPa) | [Bounce](https://open.spotify.com/album/6jBwRTwCnTOYZwae4a5Mi4) | 3:48 |
 | 80 | [For Life](https://open.spotify.com/track/592W4aPrbdFz6ed7PxRKn4) | [Lizzie Berchie](https://open.spotify.com/artist/4ZdG27oG6K31RhN9XKHt7m) | [Tender Is The Fall](https://open.spotify.com/album/6IyBBhhhwu0jSJdywVofgc) | 3:07 |

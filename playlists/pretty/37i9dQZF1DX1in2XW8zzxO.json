@@ -1,6 +1,6 @@
 {
   "description": "Amapiano tracks to fuel your beast mode!",
-  "num_followers": 109949,
+  "num_followers": 110021,
   "original_name": "Beast Mode Amapiano",
   "owner": {
     "name": "Spotify",
@@ -735,26 +735,6 @@
     {
       "added_at": "2026-12-04 09:19:24",
       "album": {
-        "name": "Masego",
-        "url": "https://open.spotify.com/album/1eBp7lKuofxvC46hCYml0u"
-      },
-      "artists": [
-        {
-          "name": "Dj Obza",
-          "url": "https://open.spotify.com/artist/3ciriYzsPraVHAuNLA1ylh"
-        },
-        {
-          "name": "Leon Lee",
-          "url": "https://open.spotify.com/artist/7C2brYxxHiu329vBUebugD"
-        }
-      ],
-      "duration_ms": 411952,
-      "name": "Mang' Dakiwe (feat. Leon Lee)",
-      "url": "https://open.spotify.com/track/2uHImha8ZRh5gDQAsCzcle"
-    },
-    {
-      "added_at": "2026-12-04 09:19:24",
-      "album": {
         "name": "Selema (Po Po)",
         "url": "https://open.spotify.com/album/4EdPLVn4ZEZeRLkEw8ikiR"
       },
@@ -771,6 +751,26 @@
       "duration_ms": 340846,
       "name": "Selema (Po Po)",
       "url": "https://open.spotify.com/track/1bnWGzdaZw0FPZddeGk9yv"
+    },
+    {
+      "added_at": "2026-12-04 09:19:24",
+      "album": {
+        "name": "Masego",
+        "url": "https://open.spotify.com/album/1eBp7lKuofxvC46hCYml0u"
+      },
+      "artists": [
+        {
+          "name": "Dj Obza",
+          "url": "https://open.spotify.com/artist/3ciriYzsPraVHAuNLA1ylh"
+        },
+        {
+          "name": "Leon Lee",
+          "url": "https://open.spotify.com/artist/7C2brYxxHiu329vBUebugD"
+        }
+      ],
+      "duration_ms": 411952,
+      "name": "Mang' Dakiwe (feat. Leon Lee)",
+      "url": "https://open.spotify.com/track/2uHImha8ZRh5gDQAsCzcle"
     },
     {
       "added_at": "2026-12-04 09:19:24",
@@ -1299,6 +1299,26 @@
     {
       "added_at": "2026-12-04 09:19:24",
       "album": {
+        "name": "Drink-O-Pop",
+        "url": "https://open.spotify.com/album/2octQVXEdmlYa5K5FeTsSQ"
+      },
+      "artists": [
+        {
+          "name": "Loony Q",
+          "url": "https://open.spotify.com/artist/63k6MOZctLy9IFJqdYgKDv"
+        },
+        {
+          "name": "Sos MusiQ",
+          "url": "https://open.spotify.com/artist/01IeD8XjPWkv8XZMi5HmXC"
+        }
+      ],
+      "duration_ms": 339850,
+      "name": "Drink-O-Pop",
+      "url": "https://open.spotify.com/track/7G50M27U1DQ9IJf4y4L61g"
+    },
+    {
+      "added_at": "2026-12-04 09:19:24",
+      "album": {
         "name": "TSAKO PITORI",
         "url": "https://open.spotify.com/album/3HD2SIKgXESHomVKjLA5LH"
       },
@@ -1343,26 +1363,6 @@
       "duration_ms": 351000,
       "name": "Skontiri",
       "url": "https://open.spotify.com/track/4po57qphS5dHDitAV2JSML"
-    },
-    {
-      "added_at": "2026-12-04 09:19:24",
-      "album": {
-        "name": "Drink-O-Pop",
-        "url": "https://open.spotify.com/album/2octQVXEdmlYa5K5FeTsSQ"
-      },
-      "artists": [
-        {
-          "name": "Loony Q",
-          "url": "https://open.spotify.com/artist/63k6MOZctLy9IFJqdYgKDv"
-        },
-        {
-          "name": "Sos MusiQ",
-          "url": "https://open.spotify.com/artist/01IeD8XjPWkv8XZMi5HmXC"
-        }
-      ],
-      "duration_ms": 339850,
-      "name": "Drink-O-Pop",
-      "url": "https://open.spotify.com/track/7G50M27U1DQ9IJf4y4L61g"
     },
     {
       "added_at": "2026-12-04 09:19:24",

@@ -4,7 +4,7 @@
 
 > De grootste hits uit de kroeg in één playlist.
 
-230 songs - 10 hr 51 min
+231 songs - 10 hr 54 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -111,7 +111,7 @@
 | [Ik Kom Terug](https://open.spotify.com/track/1wiBI0OGxVOzGPAyJFr7dy) | [Quido van de Graaf](https://open.spotify.com/artist/0EeBSdffc4ckG8Yh9HOPuj) | [Ik Kom Terug](https://open.spotify.com/album/1tLkY8oqGcwmTjvtdZLHMd) | 2:49 | 2026-03-23 |  |
 | [Ik Meen 'T](https://open.spotify.com/track/49EPxidDCfWYg0cIKmTxHB) | [Andre Hazes](https://open.spotify.com/artist/04MtOUkmIDC4LAxDDBjrOY) | [Hazes 100](https://open.spotify.com/album/0gCT4Y1EUY4XrlWvCE462K) | 3:33 | 2025-07-14 |  |
 | [Ik Spaar Geen Centen](https://open.spotify.com/track/6h6hSyEABJubJdCn7Y8hEE) | [Mart Hoogkamer](https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa) | [Ik Spaar Geen Centen](https://open.spotify.com/album/1zKEr4hhGjFSaeXeO450RS) | 2:46 | 2025-07-14 |  |
-| [Ik Wil Je Helemaal](https://open.spotify.com/track/3QxvbBt6GnNZ8AbWNO8CoN) | [Monique Smit](https://open.spotify.com/artist/5z4lUxGyk6fWkbqoITgJTv) | [Ik Wil Je Helemaal](https://open.spotify.com/album/2ZhPISAto7OhMhu3oNCc8D) | 2:47 | 2026-03-23 |  |
+| [Ik Wil Je Helemaal](https://open.spotify.com/track/3QxvbBt6GnNZ8AbWNO8CoN) | [Monique Smit](https://open.spotify.com/artist/5z4lUxGyk6fWkbqoITgJTv) | [Ik Wil Je Helemaal](https://open.spotify.com/album/2ZhPISAto7OhMhu3oNCc8D) | 2:47 | 2026-03-23 | 2026-12-15 |
 | [In De Boeken](https://open.spotify.com/track/5iHmlYIg8FaLrfxjRbmj3M) | [RAYMON HERMANS](https://open.spotify.com/artist/74nbJZq9ryws0hx2U2CE8G) | [In De Boeken](https://open.spotify.com/album/6W57eI7WR2WhTTfcyyWhw2) | 2:41 | 2026-06-01 |  |
 | [In de naam van...](https://open.spotify.com/track/4YbZKK7m1meoBcCFdlab7c) | [Mart Hoogkamer](https://open.spotify.com/artist/6jhluGyF1XVIlfPol7oXqa) | [In de naam van...](https://open.spotify.com/album/5DP7AnlHxP3NABQUGjI7bF) | 2:27 | 2025-07-14 | 2026-01-15 |
 | [In Ons Cafe](https://open.spotify.com/track/7DYNK23gKoOTwipO7oKKhD) | [Django Wagner](https://open.spotify.com/artist/2onmCslqboJDdDoCo7ZPd2), [Frans Duijts](https://open.spotify.com/artist/3VVxpV5qfkhLkLZjXB274t) | [Samen \(Incl\. Bonus Tracks\)](https://open.spotify.com/album/74AJDdmoZZgEhMdMGjXuk7) | 3:39 | 2025-07-14 |  |
@@ -215,6 +215,7 @@
 | [Wat Heb Je Gedaan ?](https://open.spotify.com/track/0IljWFpIc75avph7Bk93Oa) | [Rinus Werrens](https://open.spotify.com/artist/7wJCnEGuQhs6vvj9vLn4KU) | [Wat Heb Je Gedaan ?](https://open.spotify.com/album/7fBipyDft5KH60MPo34sxl) | 2:32 | 2025-12-11 | 2026-03-06 |
 | [Wat Is Dan Liefde \- Hazes Is De Basis](https://open.spotify.com/track/07jhRADuYVbpnmanPyoNQ2) | [Silver Metz](https://open.spotify.com/artist/3w4VjT1j3QVUuc63Aq9Nyt) | [Wat Is Dan Liefde](https://open.spotify.com/album/62HLijQSSFCY1yP8TMpqyl) | 2:36 | 2025-07-14 | 2026-08-29 |
 | [Wat Zou Ik Daarvoor Moeten Doen](https://open.spotify.com/track/4Thwkrx5Qf6sCskcEy4ucF) | [Marco Schuitmaker](https://open.spotify.com/artist/5kukvi4C18gvtXbDS1eKjQ) | [Wat Zou Ik Daarvoor Moeten Doen](https://open.spotify.com/album/1f4OPOd7un2KA8WPLccIXe) | 3:09 | 2025-07-14 | 2025-09-05 |
+| [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/track/26zVnL2cT2TCISVkT5HtqE) | [Rene Froger](https://open.spotify.com/artist/5MvyMusqNikgVgkKHLc3pb), [Tino Martin](https://open.spotify.com/artist/0iVHnv2bQN5iee8J6iCVO4) | [We Gaan Nog Lang Niet Omhoog](https://open.spotify.com/album/1Tsc6vID7wcmbwZqnTxvvw) | 3:00 | 2026-12-14 |  |
 | [We Gaan Vanavond Naar De Kroeg](https://open.spotify.com/track/6S3eaVWKuKmsNyvF1dw5op) | [Django Wagner](https://open.spotify.com/artist/2onmCslqboJDdDoCo7ZPd2), [Nelis Leeman](https://open.spotify.com/artist/4A3IBBCIWvHw5LowCbFVbE) | [We Gaan Vanavond Naar De Kroeg](https://open.spotify.com/album/2pZijjTGEG1GWxMfiV9EgN) | 2:51 | 2025-07-14 | 2026-05-15 |
 | [We Zijn Er](https://open.spotify.com/track/5ugSvzED7o85U4TaMktaqk) | [Bizzey](https://open.spotify.com/artist/5GIcOzVFTNnzArytjmTkW8), [Yves Berendse](https://open.spotify.com/artist/7wGBPJk6sHwRCozFfhU09F) | [We Zijn Er](https://open.spotify.com/album/49LywfHBRIWur1tPzZJ6gJ) | 2:42 | 2026-08-20 | 2026-09-11 |
 | [Wereldwonder](https://open.spotify.com/track/4NZ15Gn3KJrmflE8jwiMBU) | [LA$$A](https://open.spotify.com/artist/36WPIJMvnC1lSvjwMHrGAR), [Poke](https://open.spotify.com/artist/0hgX6slgQFj1QpjpKHbcK1), [John West](https://open.spotify.com/artist/1gNkL43OfyaGHUThYKYvMy), [Billy Dans](https://open.spotify.com/artist/1eCYPvT9MAbK5htIBYQ4dW) | [Wereldwonder](https://open.spotify.com/album/3rmTpJlbHeChLSFdItMpY7) | 2:31 | 2025-07-14 | 2026-09-18 |

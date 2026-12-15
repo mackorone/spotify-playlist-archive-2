@@ -1,6 +1,6 @@
 {
   "description": "Os padres e nomes que movem multid\u00f5es pelo pa\u00eds. Foto: Ramon e Rafael",
-  "num_followers": 384066,
+  "num_followers": 384095,
   "original_name": "M\u00fasica Cat\u00f3lica ",
   "owner": {
     "name": "Spotify",
@@ -47,26 +47,6 @@
     {
       "added_at": "2026-11-27 03:01:38",
       "album": {
-        "name": "Deus Est\u00e1 Aqui (Noites Trai\u00e7oeiras)",
-        "url": "https://open.spotify.com/album/2IVSlMvLNPCUGCDiAAo2Iw"
-      },
-      "artists": [
-        {
-          "name": "Thiago Brado",
-          "url": "https://open.spotify.com/artist/7nhFPRuBTebusd2cBMAaEK"
-        },
-        {
-          "name": "Katholika Music",
-          "url": "https://open.spotify.com/artist/0grtBW6nOD3qjL2S8xNqo2"
-        }
-      ],
-      "duration_ms": 225487,
-      "name": "Deus Est\u00e1 Aqui (Noites Trai\u00e7oeiras)",
-      "url": "https://open.spotify.com/track/2cnKUhnCJ0MSYsG3q2zQiC"
-    },
-    {
-      "added_at": "2026-11-27 03:01:38",
-      "album": {
         "name": "A Casa \u00e9 Sua",
         "url": "https://open.spotify.com/album/52tDYBCzgTkXhwzuYZooAJ"
       },
@@ -83,6 +63,26 @@
       "duration_ms": 272079,
       "name": "A Casa \u00e9 Sua",
       "url": "https://open.spotify.com/track/3vTzc50vz03dnmg9EC78FC"
+    },
+    {
+      "added_at": "2026-11-27 03:01:38",
+      "album": {
+        "name": "Deus Est\u00e1 Aqui (Noites Trai\u00e7oeiras)",
+        "url": "https://open.spotify.com/album/2IVSlMvLNPCUGCDiAAo2Iw"
+      },
+      "artists": [
+        {
+          "name": "Thiago Brado",
+          "url": "https://open.spotify.com/artist/7nhFPRuBTebusd2cBMAaEK"
+        },
+        {
+          "name": "Katholika Music",
+          "url": "https://open.spotify.com/artist/0grtBW6nOD3qjL2S8xNqo2"
+        }
+      ],
+      "duration_ms": 225487,
+      "name": "Deus Est\u00e1 Aqui (Noites Trai\u00e7oeiras)",
+      "url": "https://open.spotify.com/track/2cnKUhnCJ0MSYsG3q2zQiC"
     },
     {
       "added_at": "2026-11-27 03:01:38",

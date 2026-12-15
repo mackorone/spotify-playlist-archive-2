@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 11780,
+  "num_followers": 11782,
   "original_name": "This Is Bear McCreary",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAADwUwlEdLux4FiLJJzE+J2f",
+  "snapshot_id": "ax3gAAAAAAB53pG8398kBPnZpgDmSevG",
   "tracks": [
     {
       "added_at": null,
@@ -735,22 +735,18 @@
     {
       "added_at": null,
       "album": {
-        "name": "Artemis Goddess of the Hunt (From \"Percy Jackson and the Olympians: Season 3\")",
-        "url": "https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY"
+        "name": "Outlander: Season 7 (Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/4qBiXsf6Xa71EmjOjG4iHT"
       },
       "artists": [
         {
           "name": "Bear McCreary",
           "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
-        },
-        {
-          "name": "Dayna Ambrosio",
-          "url": "https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY"
         }
       ],
-      "duration_ms": 182820,
-      "name": "Artemis Goddess of the Hunt - From \"Percy Jackson and the Olympians: Season 3\"",
-      "url": "https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI"
+      "duration_ms": 219293,
+      "name": "War Is Inevitable",
+      "url": "https://open.spotify.com/track/3K1n95TTbn9CLvReR9MyYc"
     },
     {
       "added_at": null,
@@ -775,18 +771,22 @@
     {
       "added_at": null,
       "album": {
-        "name": "Outlander: Season 7 (Original Television Soundtrack)",
-        "url": "https://open.spotify.com/album/4qBiXsf6Xa71EmjOjG4iHT"
+        "name": "Artemis Goddess of the Hunt (From \"Percy Jackson and the Olympians: Season 3\")",
+        "url": "https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY"
       },
       "artists": [
         {
           "name": "Bear McCreary",
           "url": "https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG"
+        },
+        {
+          "name": "Dayna Ambrosio",
+          "url": "https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY"
         }
       ],
-      "duration_ms": 219293,
-      "name": "War Is Inevitable",
-      "url": "https://open.spotify.com/track/3K1n95TTbn9CLvReR9MyYc"
+      "duration_ms": 182820,
+      "name": "Artemis Goddess of the Hunt - From \"Percy Jackson and the Olympians: Season 3\"",
+      "url": "https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI"
     },
     {
       "added_at": null,

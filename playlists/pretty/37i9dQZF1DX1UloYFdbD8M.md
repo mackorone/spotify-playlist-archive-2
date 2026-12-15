@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1UloYFdbD8M.md) - [plain]
 
 > Super Cool Indie Tracks from Gods Own Country<br/>Cover: Eechuu
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,530 likes - 89 songs - 5 hr 28 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,591 likes - 89 songs - 5 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1UloYFdbD8M.md) - [plain]
 | 9 | [Vaanaville](https://open.spotify.com/track/71PPfteAiTzbuRKC8BdLJs) | [Sradha Dinesh](https://open.spotify.com/artist/2evUO8LYeZxp5rXfHsbucE), [M\. Jayachandran](https://open.spotify.com/artist/67ra8R8hw9NkDyBaJBS2j6), [Rafeeq Ahamed](https://open.spotify.com/artist/0XeydqmCIhwtjgY4NA8821) | [Vaanaville](https://open.spotify.com/album/1nenuAcmfQ73gNDHYQ7fX0) | 2:54 |
 | 10 | [Ya Fuadi](https://open.spotify.com/track/6mpOm1HdLaEcgdvROR0qEi) | [Fathima Jabbar](https://open.spotify.com/artist/4xVIVVhIrHvvFUzm7zhn0P), [Shibiliic](https://open.spotify.com/artist/4ZQkqti9qtQO3o7vA3CMD0), [Sharfu](https://open.spotify.com/artist/3avQr1PDVuj9mLt0vySDYa) | [Ya Fuadi](https://open.spotify.com/album/0lVPsdkm2p8NQO8QnN2D2s) | 3:57 |
 | 11 | [Nee Njaan](https://open.spotify.com/track/43L85kysTNTQEDmPAdMZ4B) | [Niranj Suresh](https://open.spotify.com/artist/29sPAq2xKxzxPXG6NEEfdV) | [Nee Njaan](https://open.spotify.com/album/49sottIuv9sRckjUJfa9Ly) | 3:01 |
-| 12 | [Pattathu Raani](https://open.spotify.com/track/7jEbVz0Y0TfDCvq7ssppxy) | [Akhil Ramachandran](https://open.spotify.com/artist/4tCLsydyCoQn1ycRykajX2), [Arivu](https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71), [Jkfactor](https://open.spotify.com/artist/2YhFy8MzbmY2jlPSqUucAv) | [Pattathu Raani](https://open.spotify.com/album/4mgHNNwcj7KYWH4wMtqKMo) | 2:27 |
+| 12 | [Pattathu Raani](https://open.spotify.com/track/7jEbVz0Y0TfDCvq7ssppxy) | [Arivu](https://open.spotify.com/artist/7rVV9d6vc4FLT752uRuk71), [Akhil Ramachandran](https://open.spotify.com/artist/4tCLsydyCoQn1ycRykajX2), [Jkfactor](https://open.spotify.com/artist/2YhFy8MzbmY2jlPSqUucAv) | [Pattathu Raani](https://open.spotify.com/album/4mgHNNwcj7KYWH4wMtqKMo) | 2:27 |
 | 13 | [Jeevana](https://open.spotify.com/track/7e76tfLZK1jI4ZjsRA6Bjp) | [Swathy Manu](https://open.spotify.com/artist/3CH8QjibeHbkVF9fC7TnQX), [Vijin Cholakkal](https://open.spotify.com/artist/2WMJeAIHB2egsPOHpOTb9s), [K\. S\. Harisankar](https://open.spotify.com/artist/4JXqxFqi9dxlsiXKZhKvzB), [Shinitha Sijith](https://open.spotify.com/artist/1ZSLkRlthEnfnK09Be4sg3) | [Jeevana](https://open.spotify.com/album/1ncwCLpCIkwqE8BQ6tz4WI) | 4:19 |
 | 14 | [Airdrop](https://open.spotify.com/track/6HNtSPxwnkr10fwNuS4CEE) | [Rish NK](https://open.spotify.com/artist/2W3jtBg0QranB8r6RZSUe5), [Arcado](https://open.spotify.com/artist/5zmWaSsrRerKIj3Fk8nGlq) | [Airdrop](https://open.spotify.com/album/4U58qPvJD52ielOEcWzRi2) | 3:02 |
 | 15 | [Nattamthiri](https://open.spotify.com/track/08EvZ9JF4jwBfqiu9i4750) | [Haniya Nafisa](https://open.spotify.com/artist/2qE6XvN9lbEFGFfQOREsr0), [M.H.R](https://open.spotify.com/artist/5A5bbXuMkVh28lxVO4y25g) | [Vaakkath](https://open.spotify.com/album/0z6HvSQ7XHrpcpZugjIugW) | 3:37 |

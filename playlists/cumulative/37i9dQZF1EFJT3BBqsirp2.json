@@ -1411,6 +1411,28 @@
     },
     {
       "album": {
+        "name": "Ludwig (Original Television Soundtrack)",
+        "url": "https://open.spotify.com/album/0ry12wNeDb2fCQ6UGirycc"
+      },
+      "artists": [
+        {
+          "name": "Nathan Klein",
+          "url": "https://open.spotify.com/artist/7mRzV9i8cLknP9lXE0yCoN"
+        },
+        {
+          "name": "F. Keane",
+          "url": "https://open.spotify.com/artist/6J7nkaDDtuJjwsPpGkuZKw"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 93000,
+      "name": "Prelude To A Murder",
+      "url": "https://open.spotify.com/track/3DVXelfMjQLCLZOFop9BmQ"
+    },
+    {
+      "album": {
         "name": "I\u2019m Sorry",
         "url": "https://open.spotify.com/album/1qm7E3fh18mC8VyagVrdVS"
       },

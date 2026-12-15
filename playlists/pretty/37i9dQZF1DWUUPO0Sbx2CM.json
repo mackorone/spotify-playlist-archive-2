@@ -1,6 +1,6 @@
 {
   "description": "You don't have to be King David to own the dance floor, just play the best Christian electronic and dance music out now. \ud83e\udea9\ud83d\udd7a\ud83c\udffd",
-  "num_followers": 242571,
+  "num_followers": 242593,
   "original_name": "Christian Dance",
   "owner": {
     "name": "Spotify",
@@ -79,6 +79,46 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "mourning 2 dancing",
+        "url": "https://open.spotify.com/album/4nbGCL267piZpeBJ7jQsFq"
+      },
+      "artists": [
+        {
+          "name": "Tenroc",
+          "url": "https://open.spotify.com/artist/2vjr6uTQVOzLdsNIWaqy2i"
+        },
+        {
+          "name": "Tori Kelly",
+          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
+        },
+        {
+          "name": "Jon Keith",
+          "url": "https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo"
+        }
+      ],
+      "duration_ms": 164253,
+      "name": "mourning 2 dancing",
+      "url": "https://open.spotify.com/track/3T2vuPqaHbXLwegNZyeRVa"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Free",
+        "url": "https://open.spotify.com/album/0FYRjMtMzWco5zJoGyAnm6"
+      },
+      "artists": [
+        {
+          "name": "Capital Kings",
+          "url": "https://open.spotify.com/artist/3lTIrl4h1Vov8fDaNqXUof"
+        }
+      ],
+      "duration_ms": 148269,
+      "name": "Jesus Is Still Alright",
+      "url": "https://open.spotify.com/track/4GfUlHQHZCrovpKPxt4MR7"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "Not Hopeless (Rave Jesus Remix)",
         "url": "https://open.spotify.com/album/11xBnpvOL5i7FwezgVwsH9"
       },
@@ -103,46 +143,6 @@
       "duration_ms": 184615,
       "name": "Not Hopeless - Rave Jesus Remix",
       "url": "https://open.spotify.com/track/4fv3X33MrT8sR3j2NFtOxd"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Free",
-        "url": "https://open.spotify.com/album/0FYRjMtMzWco5zJoGyAnm6"
-      },
-      "artists": [
-        {
-          "name": "Capital Kings",
-          "url": "https://open.spotify.com/artist/3lTIrl4h1Vov8fDaNqXUof"
-        }
-      ],
-      "duration_ms": 148269,
-      "name": "Jesus Is Still Alright",
-      "url": "https://open.spotify.com/track/4GfUlHQHZCrovpKPxt4MR7"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "mourning 2 dancing",
-        "url": "https://open.spotify.com/album/4nbGCL267piZpeBJ7jQsFq"
-      },
-      "artists": [
-        {
-          "name": "Tenroc",
-          "url": "https://open.spotify.com/artist/2vjr6uTQVOzLdsNIWaqy2i"
-        },
-        {
-          "name": "Tori Kelly",
-          "url": "https://open.spotify.com/artist/1vSN1fsvrzpbttOYGsliDr"
-        },
-        {
-          "name": "Jon Keith",
-          "url": "https://open.spotify.com/artist/0PUc1lwaZpPJaMr0v4Gdvo"
-        }
-      ],
-      "duration_ms": 164253,
-      "name": "mourning 2 dancing",
-      "url": "https://open.spotify.com/track/3T2vuPqaHbXLwegNZyeRVa"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -375,26 +375,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Covenant",
-        "url": "https://open.spotify.com/album/6GiboQ1HJHj05vBdjrcmuk"
-      },
-      "artists": [
-        {
-          "name": "BOUE",
-          "url": "https://open.spotify.com/artist/3FluCCMmkHvMQMCI4KwMAH"
-        },
-        {
-          "name": "Praise Lubangu",
-          "url": "https://open.spotify.com/artist/3EkrjQH6KyUDl0weOryOiq"
-        }
-      ],
-      "duration_ms": 162500,
-      "name": "Covenant",
-      "url": "https://open.spotify.com/track/1ygx5QNNXt5IYhnwy7xuH0"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Like Water",
         "url": "https://open.spotify.com/album/1DMZYsA8AHrJuBJRIQF4ih"
       },
@@ -415,6 +395,26 @@
       "duration_ms": 161219,
       "name": "Like Water",
       "url": "https://open.spotify.com/track/6LUfGFrjUQSu0hrEKZvQRf"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Covenant",
+        "url": "https://open.spotify.com/album/6GiboQ1HJHj05vBdjrcmuk"
+      },
+      "artists": [
+        {
+          "name": "BOUE",
+          "url": "https://open.spotify.com/artist/3FluCCMmkHvMQMCI4KwMAH"
+        },
+        {
+          "name": "Praise Lubangu",
+          "url": "https://open.spotify.com/artist/3EkrjQH6KyUDl0weOryOiq"
+        }
+      ],
+      "duration_ms": 162500,
+      "name": "Covenant",
+      "url": "https://open.spotify.com/track/1ygx5QNNXt5IYhnwy7xuH0"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -939,6 +939,26 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
+        "name": "Praise (Reyer Remix)",
+        "url": "https://open.spotify.com/album/7zXw7h3RkosuphJ9pKO3ov"
+      },
+      "artists": [
+        {
+          "name": "Reyer",
+          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
+        },
+        {
+          "name": "JIMMY ROCK",
+          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
+        }
+      ],
+      "duration_ms": 160955,
+      "name": "Praise - Reyer Remix",
+      "url": "https://open.spotify.com/track/6lYmKR5FeAasPAvNuDGhd1"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
         "name": "everywhere",
         "url": "https://open.spotify.com/album/7195r5c0jwNNsbvEDuTXbn"
       },
@@ -975,26 +995,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Praise (Reyer Remix)",
-        "url": "https://open.spotify.com/album/7zXw7h3RkosuphJ9pKO3ov"
-      },
-      "artists": [
-        {
-          "name": "Reyer",
-          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
-        },
-        {
-          "name": "JIMMY ROCK",
-          "url": "https://open.spotify.com/artist/6YN7TGi4ZlsAy38fZVPvkN"
-        }
-      ],
-      "duration_ms": 160955,
-      "name": "Praise - Reyer Remix",
-      "url": "https://open.spotify.com/track/6lYmKR5FeAasPAvNuDGhd1"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "the Rock",
         "url": "https://open.spotify.com/album/4fkiB2QuoNDnbM2Heubc3D"
       },
@@ -1023,6 +1023,26 @@
       "duration_ms": 205161,
       "name": "Like Me Better - LJ1 Remix",
       "url": "https://open.spotify.com/track/05lsQcHOYFcGXI1Gttj3vu"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Clap Your Hands",
+        "url": "https://open.spotify.com/album/3IT3LZi1fS0j7oZfLAb62x"
+      },
+      "artists": [
+        {
+          "name": "Reyer",
+          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
+        },
+        {
+          "name": "Retain",
+          "url": "https://open.spotify.com/artist/5SwavZEv1VevR29sNLYTbF"
+        }
+      ],
+      "duration_ms": 131844,
+      "name": "Clap Your Hands",
+      "url": "https://open.spotify.com/track/7LbB5QIhrengXTgW4eE7Hm"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1063,26 +1083,6 @@
       "duration_ms": 176129,
       "name": "Praise The Lord",
       "url": "https://open.spotify.com/track/1ZlVxozEZjkjt5tUhzTOL8"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
-        "name": "Clap Your Hands",
-        "url": "https://open.spotify.com/album/3IT3LZi1fS0j7oZfLAb62x"
-      },
-      "artists": [
-        {
-          "name": "Reyer",
-          "url": "https://open.spotify.com/artist/54UJV3OPkBfR4V92nsYs1Z"
-        },
-        {
-          "name": "Retain",
-          "url": "https://open.spotify.com/artist/5SwavZEv1VevR29sNLYTbF"
-        }
-      ],
-      "duration_ms": 131844,
-      "name": "Clap Your Hands",
-      "url": "https://open.spotify.com/track/7LbB5QIhrengXTgW4eE7Hm"
     },
     {
       "added_at": "2026-11-27 05:01:54",
@@ -1795,22 +1795,6 @@
     {
       "added_at": "2026-11-27 05:01:54",
       "album": {
-        "name": "Miracles (Church Mix)",
-        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
-      },
-      "artists": [
-        {
-          "name": "CeCe Rogers",
-          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
-        }
-      ],
-      "duration_ms": 334439,
-      "name": "Miracles - Church Mix",
-      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
-    },
-    {
-      "added_at": "2026-11-27 05:01:54",
-      "album": {
         "name": "Floating (okay.benny Remix)",
         "url": "https://open.spotify.com/album/2QZFMjox9FivLNCWd2UNPU"
       },
@@ -1827,6 +1811,22 @@
       "duration_ms": 155520,
       "name": "Floating - okay.benny Remix",
       "url": "https://open.spotify.com/track/42PHDdVG0qVnps1nORAEYq"
+    },
+    {
+      "added_at": "2026-11-27 05:01:54",
+      "album": {
+        "name": "Miracles (Church Mix)",
+        "url": "https://open.spotify.com/album/6jwPGICefQUEFkJ9FdbrWT"
+      },
+      "artists": [
+        {
+          "name": "CeCe Rogers",
+          "url": "https://open.spotify.com/artist/2hNpOiBBvdArEJy7ACY4O1"
+        }
+      ],
+      "duration_ms": 334439,
+      "name": "Miracles - Church Mix",
+      "url": "https://open.spotify.com/track/5XROQQHpGmUBhTlvBxoWdE"
     },
     {
       "added_at": "2026-11-27 05:01:54",

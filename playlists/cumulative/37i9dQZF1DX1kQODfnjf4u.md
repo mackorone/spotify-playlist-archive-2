@@ -2,9 +2,9 @@
 
 ### [Hot Hits Česká republika](https://open.spotify.com/playlist/37i9dQZF1DX1kQODfnjf4u)
 
-> 50 nejžhavějších hitů v České republice\. Cover: Ben Cristovao & Separ
+> 50 nejžhavějších hitů v České republice\. Cover: P T K
 
-285 songs - 13 hr 54 min
+286 songs - 13 hr 57 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@
 | [Cígo a káva \(feat\. Saul\)](https://open.spotify.com/track/2UD4l3evthKlDOM6HSrc9N) | [Viktor Sheen](https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i), [Saul](https://open.spotify.com/artist/6xg3PSVEwviVyfnx3mtsPL) | [Impostor syndrom](https://open.spotify.com/album/6NjCnjFq87vgaBvE327NUy) | 3:03 | 2024-12-09 | 2025-11-18 |
 | [Dai Dai](https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL) | [Shakira](https://open.spotify.com/artist/0EmeFodog0BfCgMzAIvKQp), [Burna Boy](https://open.spotify.com/artist/3wcj11K77LjEY1PkEazffa) | [Dai Dai](https://open.spotify.com/album/2eeufspLkAubwTJfOGSrI8) | 3:43 | 2026-07-27 |  |
 | [Další kapitola](https://open.spotify.com/track/1oubd2VIVeurm35QkG03X7) | [Ektor](https://open.spotify.com/artist/4V1v1oFnKe0b42lZh1QBnF) | [Další kapitola](https://open.spotify.com/album/2rnrJ3KKF1VKgwspYXS2oI) | 2:30 | 2024-07-01 | 2024-07-23 |
-| [DDM](https://open.spotify.com/track/2FI3niCKeu91iN80u6kxsi) | [RICO](https://open.spotify.com/artist/4Vmja4orT3sZ2F3x3DanBZ) | [DDM](https://open.spotify.com/album/2ZSfEcbVLlGznOWisWaPdg) | 2:46 | 2026-12-01 |  |
+| [DDM](https://open.spotify.com/track/2FI3niCKeu91iN80u6kxsi) | [RICO](https://open.spotify.com/artist/4Vmja4orT3sZ2F3x3DanBZ) | [DDM](https://open.spotify.com/album/2ZSfEcbVLlGznOWisWaPdg) | 2:46 | 2026-12-01 | 2026-12-15 |
 | [Den a noc](https://open.spotify.com/track/04zZaxfyIcri7AO7efBeZ7) | [KOJO](https://open.spotify.com/artist/0edxmbwC1I57fIyRCuz2FY) | [Den a noc](https://open.spotify.com/album/12u8ai9zrYYXVtmaSgDCXD) | 2:23 | 2026-03-02 | 2026-05-12 |
 | [Dial](https://open.spotify.com/track/1cPNECEaVkXbEoxBJgtk2c) | [NAUME](https://open.spotify.com/artist/4nN9KPvDyJUChakaoY9AXv), [ANASTÁZIE](https://open.spotify.com/artist/65Fpk83fEyrfdMnuqMyyzl) | [SUKUBA](https://open.spotify.com/album/3zv7ZJXh8zv34gR1Av0pvs) | 2:39 | 2026-06-08 | 2026-12-01 |
 | [DIAMANTY](https://open.spotify.com/track/5jYWurYKYLlecd38zrrbAV) | [Adam Mišík](https://open.spotify.com/artist/7jY6bjQW4nkuknuIoeRNeQ), [Ben Cristovao](https://open.spotify.com/artist/1bpca6RQE5kp92pIwPMBE8) | [DIAMANTY](https://open.spotify.com/album/27NzFcbF4gb5vhEIUrQRi5) | 3:05 | 2025-09-10 | 2025-10-07 |
@@ -287,6 +287,7 @@
 | [Who](https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU) | [Jimin](https://open.spotify.com/artist/1oSPZhvZMIrWW5I41kPkkY) | [MUSE](https://open.spotify.com/album/15XcLhiVMlSOipUddTNDnr) | 2:50 | 2024-07-29 | 2024-09-17 |
 | [Window Shopper](https://open.spotify.com/track/2x39J1ztiWV60Q7WeSHIpW) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [juli koli](https://open.spotify.com/artist/3F4MshW2XrEex8rNOrrU4w) | [Bieber Fever](https://open.spotify.com/album/2R1uwISz1QbhnV7Nj7PPXB) | 2:00 | 2024-07-01 | 2025-09-11 |
 | [Woah](https://open.spotify.com/track/1HukU2OM3TeTPnZzWkLP5y) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd) | [Woah](https://open.spotify.com/album/6Hfyf9kjaXHqdgmIZdtn6L) | 1:30 | 2025-12-15 | 2026-08-06 |
+| [yes man](https://open.spotify.com/track/6aUEkJw8A0bfZsAGUj3kBq) | [krasotkin](https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY) | [yes man](https://open.spotify.com/album/4FSKa7rfOxItFOl56NQtTb) | 3:22 | 2026-12-14 |  |
 | [Your Idol](https://open.spotify.com/track/1I37Zz2g3hk9eWxaNkj031) | [Saja Boys](https://open.spotify.com/artist/0BJ2EjOqcfgFvlZXNKrNbE), [Andrew Choi](https://open.spotify.com/artist/7JBaynR7JFeniONqbnn1U4), [Neckwav](https://open.spotify.com/artist/5bXNU0MAF2HSqyFPhYtscH), [Danny Chung](https://open.spotify.com/artist/11pXvO7wYuzRWYONDOBd33), [KEVIN WOO](https://open.spotify.com/artist/2RYonYiVhhzBz82UFXOvEN), [samUIL Lee](https://open.spotify.com/artist/1eDupbD9kIx8UaZlzcBG5r), [KPop Demon Hunters Cast](https://open.spotify.com/artist/7mW7Tv7NvywKKXqafZo0Lc) | [KPop Demon Hunters \(Soundtrack from the Netflix Film\)](https://open.spotify.com/album/14JkAa6IiFaOh5s0nMyMU9) | 3:11 | 2025-08-11 | 2025-10-07 |
 | [Za 5 dvanáct](https://open.spotify.com/track/1z4eoH6JomEbuBSigSoFls) | [58G](https://open.spotify.com/artist/5GIlebF5qgtR3ReGlgzn7U) | [ZA 5 DVANÁCT](https://open.spotify.com/album/62bSIKrYayQrRuHMLEQWlq) | 2:33 | 2025-09-10 | 2025-10-07 |
 | [ZA KATREM](https://open.spotify.com/track/7m2qiAZor7LHaDXk2DeuyI) | [Hard Rico](https://open.spotify.com/artist/4Vmja4orT3sZ2F3x3DanBZ) | [ZA KATREM](https://open.spotify.com/album/5gsrZMbTqY6UfDcdOLymLN) | 3:00 | 2026-01-19 | 2026-06-16 |

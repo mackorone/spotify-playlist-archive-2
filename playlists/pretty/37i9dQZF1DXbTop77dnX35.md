@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 
 > New Music from Flavour, Teni, Blaqbonez,   Bien, Mr Eazi, Rich the Kid and more
 
-[Spotify](https://open.spotify.com/user/spotify) - 235,304 likes - 57 songs - 2 hr 57 min
+[Spotify](https://open.spotify.com/user/spotify) - 235,409 likes - 57 songs - 2 hr 57 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXbTop77dnX35.md) - [plain]
 | 24 | [Wasteman](https://open.spotify.com/track/6vD3cTAeswmfN2TLvosOnT) | [Kkeda](https://open.spotify.com/artist/0seIm2Vmyh7V7oqRX2uZtC) | [Wasteman](https://open.spotify.com/album/54Zm0NIZTEGy7PISlDkVMi) | 2:23 |
 | 25 | [TESTIMONY](https://open.spotify.com/track/0eQAEEb3Q5PWYjl1XfVAXZ) | [Rexxie](https://open.spotify.com/artist/5z207JpMeX1oCYVvMKReku), [Ruhdee](https://open.spotify.com/artist/35mbIBk1cdrDYqSycUjRnp) | [TESTIMONY](https://open.spotify.com/album/1z33fhPa40p2qCG7mJuZ45) | 3:41 |
 | 26 | [Cule Viaje \(Remix\)](https://open.spotify.com/track/1AIrJ7FwjeWivsHfiRgz9S) | [Till High](https://open.spotify.com/artist/1nRwDiTn0eJVP7GYxPD2ie), [EMO Grae](https://open.spotify.com/artist/706g3hauVcGV8Ops9uNzMv) | [Cule Viaje \(Remix\)](https://open.spotify.com/album/4mr3tAZKhTzs9mHkt8QXO6) | 3:14 |
-| 27 | [Casamigos](https://open.spotify.com/track/2Q5UAzcFwCslODhXMSDhZT) | [Rhythm Vault](https://open.spotify.com/artist/3l3a3qtkbnMKKVXyZIXeSS), [T.I BLAZE](https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC), [Boi Roya](https://open.spotify.com/artist/2hq1YAjqEyIdN0jisJXwAO) | [Casamigos](https://open.spotify.com/album/2Bx4TEeuayGOhyee7FmVyd) | 2:40 |
+| 27 | [Casamigos](https://open.spotify.com/track/2Q5UAzcFwCslODhXMSDhZT) | [Rhythm Vault](https://open.spotify.com/artist/3l3a3qtkbnMKKVXyZIXeSS), [T.I BLAZE](https://open.spotify.com/artist/1FIsnQiSPsuqA38z48irJC), [Boi Roya](https://open.spotify.com/artist/2hq1YAjqEyIdN0jisJXwAO) | [Casamigos](https://open.spotify.com/album/2Bx4TEeuayGOhyee7FmVyd) | 2:39 |
 | 28 | [FLOWERS](https://open.spotify.com/track/7p5FJCD7zbOMF1wwQthJeW) | [GB3 SOUND](https://open.spotify.com/artist/6PdGQ09zYjioodkwoC4lQf), [Brownboi vbz](https://open.spotify.com/artist/0zqksVdAIeHEJegMlCb5Z7), [00ab](https://open.spotify.com/artist/0LWbBMbzVxCHLe3tebI4Yo), [Cam Smith](https://open.spotify.com/artist/1C4ohyHcWl0RXF3apbgX0o) | [FLOWERS](https://open.spotify.com/album/2dW94IyEMHUl0fXaEa5N5U) | 2:56 |
 | 29 | [Risk Assessment](https://open.spotify.com/track/6wPtAa1cum2KSj6Xfx8Vkl) | [Gabzy](https://open.spotify.com/artist/2sEUjEtnqBphiYquoNfV62) | [HBK](https://open.spotify.com/album/0b66mplmDXBoOsmFLVEaq6) | 2:53 |
 | 30 | [Promise](https://open.spotify.com/track/4NkD5MYb4pJSqpdIrgUNBS) | [Nana Fofie](https://open.spotify.com/artist/4VUZyzya1v8H9StAeuKYXW) | [Promise](https://open.spotify.com/album/1a0gvb9iTUTmdC4RJFYRtu) | 2:40 |

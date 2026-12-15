@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 8652,
+  "num_followers": 8676,
   "original_name": "This Is Durand Bernarr",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAABbg+xS3RK209ZMPstUK5Ws",
+  "snapshot_id": "ax3gAAAAAAAbuSL0fhg57OOdEEKqP/tS",
   "tracks": [
     {
       "added_at": null,
@@ -83,26 +83,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Shea Butter Baby",
-        "url": "https://open.spotify.com/album/4H4zgSw27aH4HkJxLzZdCv"
-      },
-      "artists": [
-        {
-          "name": "Ari Lennox",
-          "url": "https://open.spotify.com/artist/1vaQ6v3pOFxAIrFoPrAcom"
-        },
-        {
-          "name": "Durand Bernarr",
-          "url": "https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW"
-        }
-      ],
-      "duration_ms": 196652,
-      "name": "Facetime (with Durand Bernarr) - Remix",
-      "url": "https://open.spotify.com/track/36lhJvCzm7QxAHUCILGl0T"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "THE PHENOMENON",
         "url": "https://open.spotify.com/album/5SgA10pJ2eWb47Q4eu0SNH"
       },
@@ -119,6 +99,26 @@
       "duration_ms": 243141,
       "name": "GODSPEED!",
       "url": "https://open.spotify.com/track/13cdpEgEmq6mFazocM0oTX"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Shea Butter Baby",
+        "url": "https://open.spotify.com/album/4H4zgSw27aH4HkJxLzZdCv"
+      },
+      "artists": [
+        {
+          "name": "Ari Lennox",
+          "url": "https://open.spotify.com/artist/1vaQ6v3pOFxAIrFoPrAcom"
+        },
+        {
+          "name": "Durand Bernarr",
+          "url": "https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW"
+        }
+      ],
+      "duration_ms": 196652,
+      "name": "Facetime (with Durand Bernarr) - Remix",
+      "url": "https://open.spotify.com/track/36lhJvCzm7QxAHUCILGl0T"
     },
     {
       "added_at": null,
@@ -415,42 +415,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Lotus Glow (Deluxe)",
-        "url": "https://open.spotify.com/album/6kuBg5Z0JeUfsG9Qo8Q8le"
-      },
-      "artists": [
-        {
-          "name": "Adi Oasis",
-          "url": "https://open.spotify.com/artist/5RRfTrwXUGYiBB0DMV4hyh"
-        },
-        {
-          "name": "Durand Bernarr",
-          "url": "https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW"
-        }
-      ],
-      "duration_ms": 189813,
-      "name": "Le D\u00e9part - Feat. Durand Bernarr",
-      "url": "https://open.spotify.com/track/6xIMr6tWnD0B68hLDZ8wA4"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "BERNARR.",
-        "url": "https://open.spotify.com/album/3mwj7hNvVWw3wKcJzZZEVm"
-      },
-      "artists": [
-        {
-          "name": "Durand Bernarr",
-          "url": "https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW"
-        }
-      ],
-      "duration_ms": 189625,
-      "name": "RIVER",
-      "url": "https://open.spotify.com/track/1hnRkRdtKrlslR707GAUQR"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "I\u2019d Rather Be With You (Reimagined)",
         "url": "https://open.spotify.com/album/7iaqnFpsAaz8jnxfHwyWEP"
       },
@@ -483,6 +447,42 @@
       "duration_ms": 268706,
       "name": "I'd Rather Be With You - Reimagined",
       "url": "https://open.spotify.com/track/4hgnV0a1YO7X439otpf8Jq"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "BERNARR.",
+        "url": "https://open.spotify.com/album/3mwj7hNvVWw3wKcJzZZEVm"
+      },
+      "artists": [
+        {
+          "name": "Durand Bernarr",
+          "url": "https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW"
+        }
+      ],
+      "duration_ms": 189625,
+      "name": "RIVER",
+      "url": "https://open.spotify.com/track/1hnRkRdtKrlslR707GAUQR"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Lotus Glow (Deluxe)",
+        "url": "https://open.spotify.com/album/6kuBg5Z0JeUfsG9Qo8Q8le"
+      },
+      "artists": [
+        {
+          "name": "Adi Oasis",
+          "url": "https://open.spotify.com/artist/5RRfTrwXUGYiBB0DMV4hyh"
+        },
+        {
+          "name": "Durand Bernarr",
+          "url": "https://open.spotify.com/artist/2d6ggH1oVt4z2zCuY2u5DW"
+        }
+      ],
+      "duration_ms": 189813,
+      "name": "Le D\u00e9part - Feat. Durand Bernarr",
+      "url": "https://open.spotify.com/track/6xIMr6tWnD0B68hLDZ8wA4"
     },
     {
       "added_at": null,

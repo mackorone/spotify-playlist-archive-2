@@ -2,7 +2,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2gIolsgpyjq.md) - [plain]
 
 ### [Fresh Finds Nordics](https://open.spotify.com/playlist/37i9dQZF1DX2gIolsgpyjq)
 
-> The best new music by independent artists in the Nordics\. Cover: CURBZ
+> Taking a short break, see you in 2027! Cover: CURBZ
 
 [Spotify](https://open.spotify.com/user/spotify) - 32,372 likes - 50 songs - 2 hr 31 min
 
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX2gIolsgpyjq.md) - [plain]
 | 49 | [Creep](https://open.spotify.com/track/6kHW0KB8dm9PUWdotPYjtH) | [Glayden](https://open.spotify.com/artist/5GsNEQd9Q8J3Yi721r1Tsj) | [Creep](https://open.spotify.com/album/1p8bdKa0J6JspspjYK8IkP) | 2:23 |
 | 50 | [No Reality](https://open.spotify.com/track/6bruYyprlxwkDGPG5BYGkM) | [JÁNA](https://open.spotify.com/artist/4Ny2ysC72ccnLmUgauWy7F) | [No Reality](https://open.spotify.com/album/7r3rriNZvEOow3qsSbd3C0) | 2:50 |
 
-Snapshot ID: `AAAAAOkbP+N0bSLIlgAhTLu0H3toNQKF`
+Snapshot ID: `AAAAAH6c2vivKYbO65iV7LI6TBiCdLaX`

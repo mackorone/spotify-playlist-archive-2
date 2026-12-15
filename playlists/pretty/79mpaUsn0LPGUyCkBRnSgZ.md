@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 
 > albums i plan to listen to eventually
 
-[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 824 songs - 2 day 5 hr 24 min
+[Zack Amiton](https://open.spotify.com/user/6rcq1j21davq3yhbk1t0l5xnt) - 0 likes - 827 songs - 2 day 5 hr 37 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -832,5 +832,8 @@ pretty - [cumulative](/playlists/cumulative/79mpaUsn0LPGUyCkBRnSgZ.md) - [plain]
 | 822 | [Fate](https://open.spotify.com/track/1j1nIG5Lp7vMu7lz49HYOT) | [Star Moles](https://open.spotify.com/artist/2E5hF0ef37SEkbFT7JItSf) | [Snack Monster](https://open.spotify.com/album/3u8nowFdjhbfICL1AbwJ1N) | 3:16 |
 | 823 | [People Settle Down](https://open.spotify.com/track/4fRmgduxrnnjbI26dlfSft) | [Way Dynamic](https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk) | [Massive Shoe](https://open.spotify.com/album/28zRKn5vdicCOTvW8ZMlta) | 3:17 |
 | 824 | [First it was a movie, then it was a book](https://open.spotify.com/track/0CO8FICjkvVDekOcarbvIR) | [Florry](https://open.spotify.com/artist/5b1DzFl2lTpE9v5fjAZ9kn) | [Sounds Like...](https://open.spotify.com/album/54WXEOsnZYULedb3Gz7fnr) | 6:50 |
+| 825 | [Out on the Weekend \- 2009 Remaster](https://open.spotify.com/track/7DqktFsRwJa0XDFPMjV1xJ) | [Neil Young](https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm) | [Harvest \(2009 Remaster\)](https://open.spotify.com/album/2l3QxNo4QubBNmVKxLeum0) | 4:31 |
+| 826 | [Walk On \- 2016 Remaster](https://open.spotify.com/track/1MF5iQOhiz11mhehiqjPMN) | [Neil Young](https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm) | [On the Beach](https://open.spotify.com/album/3w5Hok05AFjCLy269xXM7e) | 2:42 |
+| 827 | [BLUE LAGOON](https://open.spotify.com/track/2jakPMgOW0ULAZ1BXGjAja) | [Masayoshi Takanaka](https://open.spotify.com/artist/2Ex4vjQ6mSh5woTlDWto6d) | [Hunpluged](https://open.spotify.com/album/57XwUR66RBKqgIcQCffHfI) | 6:00 |
 
-Snapshot ID: `AAAKJPOdE2QwqOQt0ly0cENgwzvXeccy`
+Snapshot ID: `AAAKJy2CiQX6QkeLXmgWzHgEUrz7IRI+`

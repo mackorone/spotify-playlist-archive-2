@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1IntnW1oGeg.md) - [plain]
 
 > Enjoy Spotify exclusive live performance videos from your favorite Korean artists! \(스포티파이에서만 볼 수 있는 한국 아티스트들의 라이브 퍼포먼스 영상을 즐겨보세요!\)
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,632 likes - 79 songs - 4 hr 33 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,638 likes - 79 songs - 4 hr 33 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

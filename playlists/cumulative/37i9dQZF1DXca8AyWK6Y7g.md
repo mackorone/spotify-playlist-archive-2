@@ -4,7 +4,7 @@
 
 > just trying our best 📸 Sasha Cee
 
-2,965 songs - 6 day 5 hr 40 min
+2,966 songs - 6 day 5 hr 43 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -2564,6 +2564,7 @@
 | [taylor](https://open.spotify.com/track/5EsISNjHKK6AEuEK1tLt7Z) | [heartspace](https://open.spotify.com/artist/4TXauRyx1XUkg6hRkWdgrE) | [taylor](https://open.spotify.com/album/3YeTOayFFUWNOIpfDiWEnt) | 3:00 | 2022-10-07 | 2022-10-15 |
 | [Tears In December](https://open.spotify.com/track/11cSu6WD6UXzlmymptJse6) | [Rence](https://open.spotify.com/artist/3VJTtTgub426X1NuzcyAOb) | [Tears In December](https://open.spotify.com/album/514r3D8HSs2rOEt7x89O0x) | 2:58 | 2020-04-21 | 2021-08-28 |
 | [Teddy Bears](https://open.spotify.com/track/0OoYSngy0SJ9kJDECRlGcU) | [Yael Danon](https://open.spotify.com/artist/7ovOh90N4ZI0IyrTaOefw5) | [Teddy Bears](https://open.spotify.com/album/4hKg8WMPV1LXG41C2j7vqi) | 2:50 | 2022-07-01 | 2022-07-29 |
+| [Teenage Devotion](https://open.spotify.com/track/6NDuGBAn0ENZ6sGFJW2uUJ) | [Hana Hope](https://open.spotify.com/artist/0HRps5F3fAsPL6QmFCdK7a), [Rol3ert](https://open.spotify.com/artist/3fJfvyieATQfDE47J42H2E) | [Teenage Devotion](https://open.spotify.com/album/1nGuboCM3nt1eusEGQmSdZ) | 3:13 | 2026-12-15 |  |
 | [teenage nightmare](https://open.spotify.com/track/53vCYOoHsBIXV9KZtvTmBS) | [Mad Tsai](https://open.spotify.com/artist/5C2iFRY2UldL2hv9THw4aB) | [teenage nightmare](https://open.spotify.com/album/1knrqP9ysgy0Dl1DId00Sa) | 3:15 | 2024-10-11 | 2025-05-03 |
 | [Teenage Renegade](https://open.spotify.com/track/12UFOhdwV1STPKzAI39hUu) | [Robinson](https://open.spotify.com/artist/38CvLGTsjtoloDgv3OKQp8) | [Teenage Renegade](https://open.spotify.com/album/1MbxlBgw83NZbqcJuoAVnd) | 3:04 | 2022-07-29 | 2022-09-17 |
 | [Tell Her](https://open.spotify.com/track/0WFccOR9KoNU0SXQ3mY7e5) | [Mia Wray](https://open.spotify.com/artist/3pol9num4gn7ifeZrENp2E) | [Tell Her](https://open.spotify.com/album/5r8xf0HbtvpK61fsiZ4x7I) | 3:12 | 2023-11-10 | 2024-11-09 |
@@ -2652,7 +2653,7 @@
 | [They Killed Themselves on the Internet](https://open.spotify.com/track/2DXVwoFs5KxLbZMafvzOBW) | [Beth McKenzie](https://open.spotify.com/artist/669WbGtA15Wjht27aBOQeq) | [The Good in People](https://open.spotify.com/album/1gUFL1QEDNCy7FvR8x3qk8) | 2:57 | 2026-12-04 |  |
 | [THEY!](https://open.spotify.com/track/2CnNuBOYqMffYcNmV3l4QA) | [corook](https://open.spotify.com/artist/1rNVlQNJSIESCd5mixdqMt) | [THEY!](https://open.spotify.com/album/7HYwDvUWJOrJH5eJzUmGv3) | 3:20 | 2025-02-07 | 2025-04-05 |
 | [Things I Thought Were Mine](https://open.spotify.com/track/3i10mtYVZPyoxorz6C19xE) | [Alfie Templeman](https://open.spotify.com/artist/6QzMY3tnu0m56eKUnr4uCF) | [Happiness in Liquid Form](https://open.spotify.com/album/4hfnS7YAQNDiihGt70E3ei) | 3:13 | 2021-04-19 | 2021-11-06 |
-| [Think About Me](https://open.spotify.com/track/1BQskN4wN6MEL2qTAhPTkP) | [Francis On My Mind](https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc) | [Think About Me](https://open.spotify.com/album/4UP49Ej1ATTxZ7DLilJAno) | 2:46 | 2026-07-17 |  |
+| [Think About Me](https://open.spotify.com/track/1BQskN4wN6MEL2qTAhPTkP) | [Francis On My Mind](https://open.spotify.com/artist/6GdAYfQVlByh3CUmlMsswc) | [Think About Me](https://open.spotify.com/album/4UP49Ej1ATTxZ7DLilJAno) | 2:46 | 2026-07-17 | 2026-12-15 |
 | [Think About U Lots](https://open.spotify.com/track/0obpw5cKWbMCTvDhIuP3OU) | [Elise Elvira](https://open.spotify.com/artist/4UgJMtggKFjXHMoTDS5KjU) | [Think About U Lots](https://open.spotify.com/album/6iAhu9llD9clQtdAbc4v6m) | 3:34 | 2025-11-21 | 2026-03-07 |
 | [Think I Wanna See You Again](https://open.spotify.com/track/72uh3fbNvqqdOu6UDcsbkO) | [Grace Enger](https://open.spotify.com/artist/49EzPBcvDdWe93QJcA7UPf) | [Think I Wanna See You Again](https://open.spotify.com/album/1KljxjTkgDYuPxqZejmnay) | 2:28 | 2024-09-06 | 2024-11-23 |
 | [THINK OF ME](https://open.spotify.com/track/510ZpiTU4fNXTlnrFFx5Yt) | [RARIA](https://open.spotify.com/artist/1DKITSUPQAQIa2D0W6U8gY) | [THINK OF ME](https://open.spotify.com/album/4aJWqEswzebwxDSCkVzTEt) | 2:29 | 2025-02-21 | 2025-04-05 |

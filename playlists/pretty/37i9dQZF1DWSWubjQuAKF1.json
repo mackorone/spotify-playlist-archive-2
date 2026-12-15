@@ -1,6 +1,6 @@
 {
   "description": "\u015bwie\u017ce brzmienia na horyzoncie \u2728 Cover: Polka",
-  "num_followers": 26893,
+  "num_followers": 26897,
   "original_name": "up next",
   "owner": {
     "name": "Spotify",
@@ -227,6 +227,22 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "Jak z gwiazd",
+        "url": "https://open.spotify.com/album/1w9O9JUJ2yUfJEV631wVB9"
+      },
+      "artists": [
+        {
+          "name": "Maciej Musia\u0142owski",
+          "url": "https://open.spotify.com/artist/6MlVGjgieHwMJCPBjU41dN"
+        }
+      ],
+      "duration_ms": 186923,
+      "name": "Jak z gwiazd",
+      "url": "https://open.spotify.com/track/36t70DEVEIoJbtghud7dMI"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "liminal?",
         "url": "https://open.spotify.com/album/19sZSR3N2gmjYAvYC0i04O"
       },
@@ -259,18 +275,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Jak z gwiazd",
-        "url": "https://open.spotify.com/album/1w9O9JUJ2yUfJEV631wVB9"
+        "name": "Pokochaj Mnie Ponownie",
+        "url": "https://open.spotify.com/album/2PcBuWrQnZKaDKORHCnhb6"
       },
       "artists": [
         {
-          "name": "Maciej Musia\u0142owski",
-          "url": "https://open.spotify.com/artist/6MlVGjgieHwMJCPBjU41dN"
+          "name": "Natalia Muianga",
+          "url": "https://open.spotify.com/artist/5ixTh4FeSw3QQb3anXHEV4"
         }
       ],
-      "duration_ms": 186923,
-      "name": "Jak z gwiazd",
-      "url": "https://open.spotify.com/track/36t70DEVEIoJbtghud7dMI"
+      "duration_ms": 195573,
+      "name": "Pokochaj Mnie Ponownie",
+      "url": "https://open.spotify.com/track/05s3rbRbHOk4gE3KOBixH5"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -287,22 +303,6 @@
       "duration_ms": 177214,
       "name": "Penelope",
       "url": "https://open.spotify.com/track/5dw4iTokDEV51ub7k3FDE3"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "Pokochaj Mnie Ponownie",
-        "url": "https://open.spotify.com/album/2PcBuWrQnZKaDKORHCnhb6"
-      },
-      "artists": [
-        {
-          "name": "Natalia Muianga",
-          "url": "https://open.spotify.com/artist/5ixTh4FeSw3QQb3anXHEV4"
-        }
-      ],
-      "duration_ms": 195573,
-      "name": "Pokochaj Mnie Ponownie",
-      "url": "https://open.spotify.com/track/05s3rbRbHOk4gE3KOBixH5"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -407,6 +407,26 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "K\u0141Y",
+        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+      },
+      "artists": [
+        {
+          "name": "Szaran",
+          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
+        },
+        {
+          "name": "emi",
+          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+        }
+      ],
+      "duration_ms": 210333,
+      "name": "JA TE\u017b T\u0118SKNI\u0118",
+      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "LOT",
         "url": "https://open.spotify.com/album/2MpvuXx9wwXU4g9gL2ahvC"
       },
@@ -439,22 +459,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "K\u0141Y",
-        "url": "https://open.spotify.com/album/0gBfQxg1G3fgAs72KGlD0w"
+        "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
+        "url": "https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn"
       },
       "artists": [
         {
-          "name": "Szaran",
-          "url": "https://open.spotify.com/artist/46O01Gw9HMk3vQtS9VvyGG"
-        },
-        {
-          "name": "emi",
-          "url": "https://open.spotify.com/artist/1cIGr563sge3dInoMsn0Cu"
+          "name": "zofia justy\u0144ska",
+          "url": "https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4"
         }
       ],
-      "duration_ms": 210333,
-      "name": "JA TE\u017b T\u0118SKNI\u0118",
-      "url": "https://open.spotify.com/track/05VydZjroCOfEm3KYUDn3z"
+      "duration_ms": 173382,
+      "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
+      "url": "https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -471,22 +487,6 @@
       "duration_ms": 194630,
       "name": "Moment",
       "url": "https://open.spotify.com/track/5Z1RT5LfXWW7xTiKmYmKkX"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
-        "url": "https://open.spotify.com/album/2cR7zPwNhEopnGOvmsxQDn"
-      },
-      "artists": [
-        {
-          "name": "zofia justy\u0144ska",
-          "url": "https://open.spotify.com/artist/54S3G0C8oIzH1Va5WpIHS4"
-        }
-      ],
-      "duration_ms": 173382,
-      "name": "\u015bni\u0142o mi si\u0119, \u017ce si\u0119 nie zakocha\u0142am",
-      "url": "https://open.spotify.com/track/1XUeJd5kGm6k7qRix6mWqg"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -571,6 +571,22 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "Trzeba si\u0119\u2026",
+        "url": "https://open.spotify.com/album/1r31qlAanq0JBgetG8AwAG"
+      },
+      "artists": [
+        {
+          "name": "Daniel Godson",
+          "url": "https://open.spotify.com/artist/7ruGjTmqO10lSqHWRIchnU"
+        }
+      ],
+      "duration_ms": 147160,
+      "name": "Trzeba si\u0119\u2026",
+      "url": "https://open.spotify.com/track/5wMlCo2XL79uedaRppRVxt"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "WRACAM",
         "url": "https://open.spotify.com/album/6TFgaFmp2zH7Fi63BwTJca"
       },
@@ -583,6 +599,26 @@
       "duration_ms": 222959,
       "name": "Ona",
       "url": "https://open.spotify.com/track/6RwyGj5J4WH4MQtZXOevbL"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "Dzie\u0144 jeden w roku",
+        "url": "https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce"
+      },
+      "artists": [
+        {
+          "name": "Evelina Ross",
+          "url": "https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw"
+        },
+        {
+          "name": "DrySkull",
+          "url": "https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp"
+        }
+      ],
+      "duration_ms": 177777,
+      "name": "Dzie\u0144 jeden w roku",
+      "url": "https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -611,22 +647,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Trzeba si\u0119\u2026",
-        "url": "https://open.spotify.com/album/1r31qlAanq0JBgetG8AwAG"
-      },
-      "artists": [
-        {
-          "name": "Daniel Godson",
-          "url": "https://open.spotify.com/artist/7ruGjTmqO10lSqHWRIchnU"
-        }
-      ],
-      "duration_ms": 147160,
-      "name": "Trzeba si\u0119\u2026",
-      "url": "https://open.spotify.com/track/5wMlCo2XL79uedaRppRVxt"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "nie wierz\u0119 w bajki",
         "url": "https://open.spotify.com/album/39NlvHsshHtXzDw0CO9IQw"
       },
@@ -643,22 +663,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Dzie\u0144 jeden w roku",
-        "url": "https://open.spotify.com/album/5V0vOFwhpbyCaHYxZHC0ce"
+        "name": "Mo\u017cemy to przespa\u0107",
+        "url": "https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2"
       },
       "artists": [
         {
-          "name": "Evelina Ross",
-          "url": "https://open.spotify.com/artist/1oKaZug8yJYjW4ljicp8Iw"
-        },
-        {
-          "name": "DrySkull",
-          "url": "https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp"
+          "name": "Martyna Baranowska",
+          "url": "https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b"
         }
       ],
-      "duration_ms": 177777,
-      "name": "Dzie\u0144 jeden w roku",
-      "url": "https://open.spotify.com/track/4J7ClqjoH6UswvnWUnYHEK"
+      "duration_ms": 152210,
+      "name": "Mo\u017cemy to przespa\u0107",
+      "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -675,22 +691,6 @@
       "duration_ms": 215000,
       "name": "365 widok\u00f3w na przysz\u0142o\u015b\u0107",
       "url": "https://open.spotify.com/track/03ZOrxyNE9Bo9CVGCpNwDc"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "Mo\u017cemy to przespa\u0107",
-        "url": "https://open.spotify.com/album/1PgDkYUVvg8nMZMhPxRMo2"
-      },
-      "artists": [
-        {
-          "name": "Martyna Baranowska",
-          "url": "https://open.spotify.com/artist/5qMLMV4Czbb9puv6O8Rd9b"
-        }
-      ],
-      "duration_ms": 152210,
-      "name": "Mo\u017cemy to przespa\u0107",
-      "url": "https://open.spotify.com/track/4K2cge69YD9mkpqqqn0Z5W"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -715,22 +715,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "To zabola\u0142o",
-        "url": "https://open.spotify.com/album/0q568p4Sn8OPCA1J9Y8vnn"
-      },
-      "artists": [
-        {
-          "name": "Nita",
-          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
-        }
-      ],
-      "duration_ms": 193846,
-      "name": "To zabola\u0142o",
-      "url": "https://open.spotify.com/track/3rJJtexpt4wYgbBd92jpgE"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "MAM TO",
         "url": "https://open.spotify.com/album/4bJQIeloOH45HRwjWvn7xn"
       },
@@ -747,6 +731,22 @@
       "duration_ms": 144000,
       "name": "MAM TO",
       "url": "https://open.spotify.com/track/0QL7cweJhjP0JGNMgKrpwa"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "To zabola\u0142o",
+        "url": "https://open.spotify.com/album/0q568p4Sn8OPCA1J9Y8vnn"
+      },
+      "artists": [
+        {
+          "name": "Nita",
+          "url": "https://open.spotify.com/artist/1AGR5KsqctsAYgxxINt5xi"
+        }
+      ],
+      "duration_ms": 193846,
+      "name": "To zabola\u0142o",
+      "url": "https://open.spotify.com/track/3rJJtexpt4wYgbBd92jpgE"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -779,6 +779,22 @@
       "duration_ms": 174243,
       "name": "Nie m\u00f3wcie mi jak mam kocha\u0107",
       "url": "https://open.spotify.com/track/0d75CV33jqW9Bgv4ZGyw3v"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
+        "url": "https://open.spotify.com/album/79Ei0b2LJYNQ1py2VxFqSk"
+      },
+      "artists": [
+        {
+          "name": "dezydery",
+          "url": "https://open.spotify.com/artist/0fdWtNx0iazarVEaQ30VEE"
+        }
+      ],
+      "duration_ms": 173926,
+      "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
+      "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -823,34 +839,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
-        "url": "https://open.spotify.com/album/79Ei0b2LJYNQ1py2VxFqSk"
+        "name": "__21__",
+        "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
       },
       "artists": [
         {
-          "name": "dezydery",
-          "url": "https://open.spotify.com/artist/0fdWtNx0iazarVEaQ30VEE"
+          "name": "kubera",
+          "url": "https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw"
         }
       ],
-      "duration_ms": 173926,
-      "name": "Ruchy pe\u0142ne d\u017awi\u0119ku",
-      "url": "https://open.spotify.com/track/2P5bFUdYdTZq13FIRbqdzo"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "na ca\u0142y g\u0142os",
-        "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
-      },
-      "artists": [
-        {
-          "name": "Manya",
-          "url": "https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL"
-        }
-      ],
-      "duration_ms": 125916,
-      "name": "na ca\u0142y g\u0142os",
-      "url": "https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp"
+      "duration_ms": 143200,
+      "name": "__21__",
+      "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -871,18 +871,18 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "__21__",
-        "url": "https://open.spotify.com/album/1b4qo22PIVnuxnD3BwjLQh"
+        "name": "na ca\u0142y g\u0142os",
+        "url": "https://open.spotify.com/album/5imufcIm9serkUaGp48NIp"
       },
       "artists": [
         {
-          "name": "kubera",
-          "url": "https://open.spotify.com/artist/5VGm5Wvwd5NO7uoYvQcKGw"
+          "name": "Manya",
+          "url": "https://open.spotify.com/artist/0Ik3lsTqLJTDmAmKQ6mxPL"
         }
       ],
-      "duration_ms": 143200,
-      "name": "__21__",
-      "url": "https://open.spotify.com/track/6vP6lWqFnY2Mp6GqQKrddI"
+      "duration_ms": 125916,
+      "name": "na ca\u0142y g\u0142os",
+      "url": "https://open.spotify.com/track/6Nt3wTIgZtzPrYUIxJ9tqp"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -967,22 +967,6 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
-        "name": "To nie koniec",
-        "url": "https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD"
-      },
-      "artists": [
-        {
-          "name": "Marcin Maciejczak",
-          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
-        }
-      ],
-      "duration_ms": 181547,
-      "name": "To nie koniec",
-      "url": "https://open.spotify.com/track/6ZDloO00D9Ir8p8nU90y8Y"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
         "name": "brzydkie rzeczy ona robi tak \u0142adnie",
         "url": "https://open.spotify.com/album/71ESUuoaJavYY3I3xyy91A"
       },
@@ -999,6 +983,22 @@
       "duration_ms": 183972,
       "name": "brzydkie rzeczy ona robi tak \u0142adnie",
       "url": "https://open.spotify.com/track/7Evok5pbVd2Faym16Upb0V"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
+        "name": "To nie koniec",
+        "url": "https://open.spotify.com/album/6IZLvM2ka8uyD2IeZTmytD"
+      },
+      "artists": [
+        {
+          "name": "Marcin Maciejczak",
+          "url": "https://open.spotify.com/artist/36rjKqx3uW0369RwfIbGj2"
+        }
+      ],
+      "duration_ms": 181547,
+      "name": "To nie koniec",
+      "url": "https://open.spotify.com/track/6ZDloO00D9Ir8p8nU90y8Y"
     },
     {
       "added_at": "2026-12-11 10:11:22",
@@ -1027,6 +1027,22 @@
     {
       "added_at": "2026-12-11 10:11:22",
       "album": {
+        "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
+        "url": "https://open.spotify.com/album/5zooMKDaIjcg8gqsLCMFk8"
+      },
+      "artists": [
+        {
+          "name": "Marie",
+          "url": "https://open.spotify.com/artist/5o7Atiia4I0WLFuN2qAu6M"
+        }
+      ],
+      "duration_ms": 136155,
+      "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
+      "url": "https://open.spotify.com/track/6CKUQ4zcPPp63nPYaCfXKu"
+    },
+    {
+      "added_at": "2026-12-11 10:11:22",
+      "album": {
         "name": "Jestem Dla Ciebie",
         "url": "https://open.spotify.com/album/73N7avhK4kNLUbSUH1uKQp"
       },
@@ -1043,22 +1059,6 @@
       "duration_ms": 150000,
       "name": "Jestem Dla Ciebie",
       "url": "https://open.spotify.com/track/2EPTAU9o1H0YCWSzTGXUPw"
-    },
-    {
-      "added_at": "2026-12-11 10:11:22",
-      "album": {
-        "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
-        "url": "https://open.spotify.com/album/5zooMKDaIjcg8gqsLCMFk8"
-      },
-      "artists": [
-        {
-          "name": "Marie",
-          "url": "https://open.spotify.com/artist/5o7Atiia4I0WLFuN2qAu6M"
-        }
-      ],
-      "duration_ms": 136155,
-      "name": "THIS PLAYGROUND IS NOT MINE BUT I'LL MAKE IT SO",
-      "url": "https://open.spotify.com/track/6CKUQ4zcPPp63nPYaCfXKu"
     },
     {
       "added_at": "2026-12-11 10:11:22",

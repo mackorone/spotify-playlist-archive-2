@@ -159,6 +159,28 @@
     },
     {
       "album": {
+        "name": "24/7",
+        "url": "https://open.spotify.com/album/1T7Q7lIVbE7AYIfWai2Vr1"
+      },
+      "artists": [
+        {
+          "name": "201",
+          "url": "https://open.spotify.com/artist/5ZmeivaI3cdO14b8UlOVAm"
+        },
+        {
+          "name": "\u6b4c\u611b\u30e6\u30ad",
+          "url": "https://open.spotify.com/artist/5NB3uGRtuXv54usQyxe60r"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172631,
+      "name": "24/7 (feat. \u6b4c\u611b\u30e6\u30ad)",
+      "url": "https://open.spotify.com/track/6TxVcRZkrIpKSHhNaMRSqz"
+    },
+    {
+      "album": {
         "name": "COLOR*FULL2",
         "url": "https://open.spotify.com/album/0e8W5863IrcexAZPFVLmV3"
       },
@@ -222,6 +244,28 @@
       "duration_ms": 300543,
       "name": "A Farewell to Arms (feat. KAITO&\u91cd\u97f3\u30c6\u30c8)",
       "url": "https://open.spotify.com/track/5aA6E9EvNE7cFK36arM526"
+    },
+    {
+      "album": {
+        "name": "Absolute Zero",
+        "url": "https://open.spotify.com/album/1zQkuMzJFZTGwUtq31B5ko"
+      },
+      "artists": [
+        {
+          "name": "regulus",
+          "url": "https://open.spotify.com/artist/0ZszsC66omhZ92du9Np8I3"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 283999,
+      "name": "Absolute Zero (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/3HGSCfF4084bmt4ViRONyD"
     },
     {
       "album": {
@@ -4959,6 +5003,28 @@
     },
     {
       "album": {
+        "name": "\u30ad\u30fc\u30a6\u30a3",
+        "url": "https://open.spotify.com/album/6EhyKtuOYqPJDC3Hs0KumJ"
+      },
+      "artists": [
+        {
+          "name": "takkyuusyounen",
+          "url": "https://open.spotify.com/artist/3oFXVyY9GbC5JPHjOvTxZs"
+        },
+        {
+          "name": "Kagamine Len",
+          "url": "https://open.spotify.com/artist/2GXfF7OsKmE87OBfZ69cFY"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 110526,
+      "name": "\u30ad\u30fc\u30a6\u30a3 (feat. \u93e1\u97f3\u30ec\u30f3)",
+      "url": "https://open.spotify.com/track/2ejPP60agNQNxSSz8bP4vv"
+    },
+    {
+      "album": {
         "name": "\u30af\u30a9\u30fc\u30c4\u30a1\u30b9",
         "url": "https://open.spotify.com/album/6Iy2i5ByWHzmiJvbkBwTXa"
       },
@@ -6626,7 +6692,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 189397,
       "name": "\u30ea\u30d9\u30ec\u30fc\u30bf\u30fc (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/6dr2Fr1vhbtGTMWsRUIzL3"
@@ -6816,7 +6882,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 222825,
       "name": "\u30ef\u30eb\u30c4\u30fb\u30ed\u30b5\u30fb\u30c6\u30b9\u30bf\u30ed\u30c3\u30b5 (feat. \u304c\u304f\u3063\u307d\u3044\u3069)",
       "url": "https://open.spotify.com/track/6Cw0CzpArMOMFaYC97wwJS"
@@ -6907,6 +6973,28 @@
     },
     {
       "album": {
+        "name": "RESCUE OF RAINBOWS",
+        "url": "https://open.spotify.com/album/2Jfj6GczogS1xMDfNn7qVk"
+      },
+      "artists": [
+        {
+          "name": "HarryP",
+          "url": "https://open.spotify.com/artist/4dXpZ1dOV2dyad3ev3Cnm5"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 344186,
+      "name": "\u4e09\u65e5\u6708\u3068\u30e2\u30f3\u30b9\u30bf\u30fc \u91dd\u539f \u7ffc / \u306f\u308a\u30fcP (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/23NmKL3BhgU3W3mKy5TdLb"
+    },
+    {
+      "album": {
         "name": "\u30b3\u30eb\u30c7\u30a3\u30bb\u30d7\u30b9",
         "url": "https://open.spotify.com/album/00RgxClmyQAxLaduc2Ub5E"
       },
@@ -6966,7 +7054,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 249600,
       "name": "\u4e16\u754c\u6700\u5f8c\u306e\u97f3\u697d\u968a (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/1jZkUCLq2qRSDmIuPmmvUD"
@@ -7624,7 +7712,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 175238,
       "name": "\u590f\u7a7a\u30e1\u30c9\u30ec\u30fc\uff1aTell Your World/\u305f\u3060\u98a8\u3092\u8ffd\u3044\u304b\u3051\u3066 (feat. \u521d\u97f3\u30df\u30af&\u30ed\u30d3\u30f3&Chevy)",
       "url": "https://open.spotify.com/track/7iuFayVMaJizo4T8JpRKDV"
@@ -9075,6 +9163,28 @@
     },
     {
       "album": {
+        "name": "ghost music",
+        "url": "https://open.spotify.com/album/2Ed7Hu3N2riJb7pM6ZXNFy"
+      },
+      "artists": [
+        {
+          "name": "Yono",
+          "url": "https://open.spotify.com/artist/7qaz7YlUZ0IzlYba5S0ZtF"
+        },
+        {
+          "name": "\u7d50\u6708\u3086\u304b\u308a",
+          "url": "https://open.spotify.com/artist/0E0G7I6nGD0Cs0FTZxGabe"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231120,
+      "name": "\u6c37\u304c\u7815\u3051\u305f\u3088\u3046\u306a\u591c\u306b (feat. \u7d50\u6708\u3086\u304b\u308a)",
+      "url": "https://open.spotify.com/track/5cn5yOstWiXjdaYnLFm12D"
+    },
+    {
+      "album": {
         "name": "\u6c38\u4e45\u5fc3\u81d3\u8ad6",
         "url": "https://open.spotify.com/album/5lJMvn52Igi1zhSRJl7lkd"
       },
@@ -10156,7 +10266,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 229000,
       "name": "\u8336\u8449 (feat. \u5de1\u97f3\u30eb\u30ab)",
       "url": "https://open.spotify.com/track/5Yr5HwJN24xRonIjcgy6N5"

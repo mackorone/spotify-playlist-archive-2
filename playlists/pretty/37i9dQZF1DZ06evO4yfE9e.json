@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 3014,
+  "num_followers": 3016,
   "original_name": "This Is bludnymph",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAADJGPiGqP5RNEQPQ1uNDLGx",
+  "snapshot_id": "ax3gAAAAAABk+DnKE2d+5SYr7HxZe2OC",
   "tracks": [
     {
       "added_at": null,
@@ -208,9 +208,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 154225,
-      "name": "nice guys finish last",
-      "url": "https://open.spotify.com/track/4jqhPQqqU83aEKj4WEYwo6"
+      "duration_ms": 156578,
+      "name": "would you ever?",
+      "url": "https://open.spotify.com/track/4wzwrE1M4cFGWgZ0Hm8Xy9"
     },
     {
       "added_at": null,
@@ -272,9 +272,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 167291,
-      "name": "2 boys",
-      "url": "https://open.spotify.com/track/6fx0GG75TjPdW8gSW1GrDW"
+      "duration_ms": 154225,
+      "name": "nice guys finish last",
+      "url": "https://open.spotify.com/track/4jqhPQqqU83aEKj4WEYwo6"
     },
     {
       "added_at": null,
@@ -336,9 +336,9 @@
           "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
         }
       ],
-      "duration_ms": 156578,
-      "name": "would you ever?",
-      "url": "https://open.spotify.com/track/4wzwrE1M4cFGWgZ0Hm8Xy9"
+      "duration_ms": 167291,
+      "name": "2 boys",
+      "url": "https://open.spotify.com/track/6fx0GG75TjPdW8gSW1GrDW"
     },
     {
       "added_at": null,
@@ -407,26 +407,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "BOYS BOYS BOYS",
-        "url": "https://open.spotify.com/album/5vy9KsvFsT7WLfbwx96XG8"
-      },
-      "artists": [
-        {
-          "name": "Lilyisthatyou",
-          "url": "https://open.spotify.com/artist/4ExEi8SBEd3QRgwbGw2nHC"
-        },
-        {
-          "name": "bludnymph",
-          "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
-        }
-      ],
-      "duration_ms": 130095,
-      "name": "BOYS BOYS BOYS",
-      "url": "https://open.spotify.com/track/1b5mWKFDR33vyOFrUwBWQw"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "GRACE",
         "url": "https://open.spotify.com/album/7iT2FObD258Tu1W2YUHZg5"
       },
@@ -447,6 +427,26 @@
       "duration_ms": 224541,
       "name": "Praise",
       "url": "https://open.spotify.com/track/2qovhIwmJitHmE9D8P9EjK"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "BOYS BOYS BOYS",
+        "url": "https://open.spotify.com/album/5vy9KsvFsT7WLfbwx96XG8"
+      },
+      "artists": [
+        {
+          "name": "Lilyisthatyou",
+          "url": "https://open.spotify.com/artist/4ExEi8SBEd3QRgwbGw2nHC"
+        },
+        {
+          "name": "bludnymph",
+          "url": "https://open.spotify.com/artist/7GwwoezwdbKvUaNgtg51pX"
+        }
+      ],
+      "duration_ms": 130095,
+      "name": "BOYS BOYS BOYS",
+      "url": "https://open.spotify.com/track/1b5mWKFDR33vyOFrUwBWQw"
     },
     {
       "added_at": null,

@@ -19175,6 +19175,28 @@
     },
     {
       "album": {
+        "name": "Rockie",
+        "url": "https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku"
+      },
+      "artists": [
+        {
+          "name": "Rockie Rode",
+          "url": "https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE"
+        },
+        {
+          "name": "Joe Bux",
+          "url": "https://open.spotify.com/artist/5WikL82bDQxBYGf9SXCPC5"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 137917,
+      "name": "Vegas Night",
+      "url": "https://open.spotify.com/track/7nJtQ60NjPwL9cUgCTa98H"
+    },
+    {
+      "album": {
         "name": "Psychic Geography",
         "url": "https://open.spotify.com/album/5M2wfJvURaKTP1CA6CUMGt"
       },

@@ -3677,6 +3677,32 @@
     },
     {
       "album": {
+        "name": "Gateway 02",
+        "url": "https://open.spotify.com/album/0cCRJmDa8tVz0jchLS9T4s"
+      },
+      "artists": [
+        {
+          "name": "Adam Sellouk",
+          "url": "https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq"
+        },
+        {
+          "name": "Blank Sense",
+          "url": "https://open.spotify.com/artist/1mNaFNd040ikmEIjqfuYpw"
+        },
+        {
+          "name": "Nevve",
+          "url": "https://open.spotify.com/artist/3RTklnRcfHgkQJwFpgOq3t"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 196874,
+      "name": "Cash bby",
+      "url": "https://open.spotify.com/track/0nv1H8i8gWpwdfJvioJMOA"
+    },
+    {
+      "album": {
         "name": "Casualty (feat. maybealice)",
         "url": "https://open.spotify.com/album/4mk0z9SPh1YnvJEuo37JJU"
       },
@@ -22276,6 +22302,24 @@
       "duration_ms": 139218,
       "name": "The Drill",
       "url": "https://open.spotify.com/track/0vOOiBEAu9rzPW3xVB5TbN"
+    },
+    {
+      "album": {
+        "name": "The Exam",
+        "url": "https://open.spotify.com/album/07tQjYBpdef7pUzoMc43KE"
+      },
+      "artists": [
+        {
+          "name": "David Olalla",
+          "url": "https://open.spotify.com/artist/3qwiRCINhF7uVEukHHzwbv"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 274285,
+      "name": "The Exam",
+      "url": "https://open.spotify.com/track/5Af0AAxpwBSSWlb6IHud4X"
     },
     {
       "album": {

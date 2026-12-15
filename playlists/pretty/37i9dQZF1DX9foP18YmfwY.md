@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9foP18YmfwY.md) - [plain]
 
 > Os padres e nomes que movem multidões pelo país\. Foto: Ramon e Rafael
 
-[Spotify](https://open.spotify.com/user/spotify) - 384,066 likes - 70 songs - 6 hr 32 min
+[Spotify](https://open.spotify.com/user/spotify) - 384,095 likes - 70 songs - 6 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Meu Pai](https://open.spotify.com/track/2c1Hf0wIJXhKMcd0YAUkHF) | [Ramon e Rafael](https://open.spotify.com/artist/0ivA4QP4IYhr99InHqVOLV) | [O Som da Igreja, Vol\. 2](https://open.spotify.com/album/1JZyvWoQqQU8ZD3NFEy86G) | 3:44 |
 | 2 | [Jardim](https://open.spotify.com/track/5g5w8pq89QLOz0psHs8nyW) | [Fraternidade São João Paulo II](https://open.spotify.com/artist/3P2GN1O0yI6n84aDFOcvVt), [Ir\. Samuel Maria](https://open.spotify.com/artist/4kpNrXcguMoec72kBgTD5b) | [Jardim](https://open.spotify.com/album/0Lk5fABYuwO8rdGIIMv4BR) | 8:14 |
-| 3 | [Deus Está Aqui \(Noites Traiçoeiras\)](https://open.spotify.com/track/2cnKUhnCJ0MSYsG3q2zQiC) | [Thiago Brado](https://open.spotify.com/artist/7nhFPRuBTebusd2cBMAaEK), [Katholika Music](https://open.spotify.com/artist/0grtBW6nOD3qjL2S8xNqo2) | [Deus Está Aqui \(Noites Traiçoeiras\)](https://open.spotify.com/album/2IVSlMvLNPCUGCDiAAo2Iw) | 3:45 |
-| 4 | [A Casa é Sua](https://open.spotify.com/track/3vTzc50vz03dnmg9EC78FC) | [Padre Marcelo Rossi](https://open.spotify.com/artist/0BLa22ZCJcTxW78hoNlFA9), [Simone Mendes](https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3) | [A Casa é Sua](https://open.spotify.com/album/52tDYBCzgTkXhwzuYZooAJ) | 4:32 |
+| 3 | [A Casa é Sua](https://open.spotify.com/track/3vTzc50vz03dnmg9EC78FC) | [Padre Marcelo Rossi](https://open.spotify.com/artist/0BLa22ZCJcTxW78hoNlFA9), [Simone Mendes](https://open.spotify.com/artist/2eK9gcJQ6uqVvJL63dnOM3) | [A Casa é Sua](https://open.spotify.com/album/52tDYBCzgTkXhwzuYZooAJ) | 4:32 |
+| 4 | [Deus Está Aqui \(Noites Traiçoeiras\)](https://open.spotify.com/track/2cnKUhnCJ0MSYsG3q2zQiC) | [Thiago Brado](https://open.spotify.com/artist/7nhFPRuBTebusd2cBMAaEK), [Katholika Music](https://open.spotify.com/artist/0grtBW6nOD3qjL2S8xNqo2) | [Deus Está Aqui \(Noites Traiçoeiras\)](https://open.spotify.com/album/2IVSlMvLNPCUGCDiAAo2Iw) | 3:45 |
 | 5 | [Oração Pela Família](https://open.spotify.com/track/2RC0Cw2XPu85sVYIMehzLj) | [Pe\. Zezinho, SCJ](https://open.spotify.com/artist/3gdQr566L6r7ZmveGVQsJA) | [Sol Nascente, Sol Poente](https://open.spotify.com/album/6SWYM4SAL1P9NITrglG7fm) | 4:50 |
 | 6 | [Além da Dor \- Ao Vivo](https://open.spotify.com/track/5whl2bGgvEvb6WvxQ5CV2H) | [Flavio Vitor Jr.](https://open.spotify.com/artist/4TnxVt3dBBta2xVx2WWwPF), [Thayna Azevedo](https://open.spotify.com/artist/2ZcolXX8HMPKGeY926QenE) | [A Glória da Segunda Casa, Ato 1 \(Ao Vivo\)](https://open.spotify.com/album/4vjSGGLV2Mho6TqMrB3WFB) | 11:22 |
 | 7 | [Perfume \- Acústico](https://open.spotify.com/track/5T4jd2BhpNRenNNKvHof2Y) | [Fraternidade São João Paulo II](https://open.spotify.com/artist/3P2GN1O0yI6n84aDFOcvVt) | [Perfume \(Acústico\)](https://open.spotify.com/album/6e9cyOE11x6J0H9gY9n9WK) | 6:54 |

@@ -4,14 +4,14 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVbu3wLXA48X.md) - [plain]
 
 > Current indie tunes from Asia and around the world\. Cover: Don Toliver
 
-[Spotify](https://open.spotify.com/user/spotify) - 124,378 likes - 99 songs - 5 hr 54 min
+[Spotify](https://open.spotify.com/user/spotify) - 124,372 likes - 99 songs - 5 hr 54 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [VOGUE \(feat\. Tame Impala & FKA Twigs\)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [FKA twigs](https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 3:07 |
 | 2 | [Nautical](https://open.spotify.com/track/03DEtpVHGZh2EXOUMMDFI7) | [Deb Fan](https://open.spotify.com/artist/7s1vLo9XJCtiFWWzidpl9m) | [ACT III: Cocoon](https://open.spotify.com/album/1ggc5xQCIvhHrVqiEqWQjh) | 3:59 |
 | 3 | [Senro](https://open.spotify.com/track/4zcNq0CUHtMtbDKDn7BKT1) | [Mei Semones](https://open.spotify.com/artist/3Cp20KSVlMlFuOdqiqHFGR) | [Senro](https://open.spotify.com/album/4oyYLcyuJrw8TOamIvCqiH) | 5:08 |
-| 4 | [The Night's Coming \(feat\. Djo\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
+| 4 | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/track/2rRn59Rk1I23iUsFD59FCN) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [The Night's Coming \[From GTAVI: Original Score\]](https://open.spotify.com/album/3nRpJCvzVTKPeZAC42JblK) | 4:18 |
 | 5 | [Click](https://open.spotify.com/track/4LqTXIGuJSEyj3ndM9ttsD) | [yeule](https://open.spotify.com/artist/1WZarnZpWEv7dDtjAETt4X) | [a+e](https://open.spotify.com/album/6eiB3KrBnjgcl27fmv54YT) | 3:05 |
 | 6 | [Stop Running](https://open.spotify.com/track/47gP2F7QanpJRa5rX6OZv0) | [落日飛車 Sunset Rollercoaster](https://open.spotify.com/artist/7BqRcZsHYYQeqMAOp7e532) | [Stop Running](https://open.spotify.com/album/1oXdSBEJl73KOhZVzPenoA) | 2:59 |
 | 7 | [Clean](https://open.spotify.com/track/0uHRbqbPW19pBgqD9NF6qE) | [Girl Scout](https://open.spotify.com/artist/4CbghtwTo6bvxk5QacvRrE) | [Clean](https://open.spotify.com/album/1wDAIGeXoztRt3IjIlLr2z) | 3:19 |

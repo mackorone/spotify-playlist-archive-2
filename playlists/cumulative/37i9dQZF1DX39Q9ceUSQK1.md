@@ -4,7 +4,7 @@
 
 > Nieuwe alternative & rock releases\. Cover: Honey I'm Home
 
-1,098 songs - 2 day 16 hr 4 min
+1,100 songs - 2 day 16 hr 10 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -147,6 +147,7 @@
 | [Burn Me Like a Cigarette](https://open.spotify.com/track/1IUmy6YVIr10pSmK2aUZoj) | [Orange Skyline](https://open.spotify.com/artist/2khmzZ3jOfcd9tJ821E6Xx) | [Burn Me Like a Cigarette](https://open.spotify.com/album/0YKsVt7Ls6PhZHJ4enc0ZW) | 3:21 | 2025-07-17 | 2025-10-22 |
 | [Burnout Days](https://open.spotify.com/track/1zBP4F9PUGfH8Ll3U1V31y) | [flipturn](https://open.spotify.com/artist/7FKTg75ADVMZgY3P9ZMRtH) | [Burnout Days](https://open.spotify.com/album/55d55SbCCo7jCmBFvCvDBC) | 3:38 | 2025-01-23 | 2025-04-05 |
 | [Busman](https://open.spotify.com/track/5AIJbLjMulhq1IT8Do7Aep) | [Wasted Youth Club](https://open.spotify.com/artist/6fPbsRQTwFE5HTMNwZqyhw) | [Busman](https://open.spotify.com/album/32OoaBW0rDc1ci3tGNjJWM) | 2:23 | 2024-10-04 | 2024-12-03 |
+| [But I Do](https://open.spotify.com/track/4psXQLYA5iR4YyHZGAiswq) | [Balu Brigada](https://open.spotify.com/artist/6O9vGMmTwzihULICPCsNf2) | [Portal \(The Otherside\)](https://open.spotify.com/album/4rUA8j4GmV9VfAmKsMOmHy) | 2:08 | 2026-12-15 |  |
 | [Call It In](https://open.spotify.com/track/6g5oAr4QtYRYOdWUihyiK4) | [Editors](https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI) | [Call It In](https://open.spotify.com/album/4yZfZba6ljI8hxYge9Awf2) | 3:33 | 2026-05-08 | 2026-08-18 |
 | [Call It What You Want](https://open.spotify.com/track/7M3KXts1VYicFwyjNcdWRs) | [Fat Dog](https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe) | [Cancel Me \(I'm Tired\)](https://open.spotify.com/album/74vQ5qdsnCnKnTS9Xmv8il) | 2:50 | 2026-11-09 |  |
 | [Call My Friends](https://open.spotify.com/track/1WfnfJjwJ9oaKDXO5c2Jwr) | [Lenny Monsou](https://open.spotify.com/artist/1mCVKxQihZkfBjdphoGLT3) | [Rockstar ALIBI](https://open.spotify.com/album/1ru4qc2goa9jSNtwituVWF) | 2:53 | 2025-11-19 | 2026-02-27 |
@@ -328,7 +329,7 @@
 | [forget me](https://open.spotify.com/track/4NiS0gmFzaou8wBy9AnxeE) | [The Haunted Youth](https://open.spotify.com/artist/2BJzRLleDH2jTAArbI4Xod) | [Boys Cry Too](https://open.spotify.com/album/1dNC3LocONxgz5YiSE6yzG) | 3:28 | 2026-05-08 | 2026-08-18 |
 | [Franken](https://open.spotify.com/track/3jVFjOu1U6MN1fK0UyxBJO) | [Greer](https://open.spotify.com/artist/39v5154nNeWJGatKDkLGu9) | [Franken](https://open.spotify.com/album/6yRY627EVeRivXv1Rvy2Ti) | 3:51 | 2025-02-27 | 2025-05-13 |
 | [Freakin’ Out](https://open.spotify.com/track/2SaWT781xr3hHLdbVt5DB7) | [Dexter and The Moonrocks](https://open.spotify.com/artist/72sOBVpZpUwHq7i0vb26lT) | [Freakin’ Out](https://open.spotify.com/album/3hToTQIS84qGNxEhrZHiWf) | 3:37 | 2026-04-23 | 2026-07-18 |
-| [FREEDOM](https://open.spotify.com/track/6Qj5X3OsIIzh4LorpSNo6r) | [De Staat](https://open.spotify.com/artist/4rZJKub3qA5t1yYcT3qmm4) | [DE STAAT](https://open.spotify.com/album/4JCV9bcfSToiqm3B6RPl3o) | 4:52 | 2026-09-18 |  |
+| [FREEDOM](https://open.spotify.com/track/6Qj5X3OsIIzh4LorpSNo6r) | [De Staat](https://open.spotify.com/artist/4rZJKub3qA5t1yYcT3qmm4) | [DE STAAT](https://open.spotify.com/album/4JCV9bcfSToiqm3B6RPl3o) | 4:52 | 2026-09-18 | 2026-12-15 |
 | [Fuck Everything Up](https://open.spotify.com/track/7niEycC20mzMNSA0qq4VTf) | [GUNMOLL](https://open.spotify.com/artist/58JjVQf1svduEYcR9y3jba) | [Fuck Everything Up](https://open.spotify.com/album/6pr1PVk9f2mKJZ5w7cSQD8) | 3:55 | 2025-12-08 | 2026-02-14 |
 | [FUCK IT UP](https://open.spotify.com/track/3ufKaFKr8xbk0QJDqooHAK) | [FUZZY TEETH](https://open.spotify.com/artist/1xcEmLnArCFePsauK1EYuE) | [FUCK IT UP](https://open.spotify.com/album/3CHrnLadhESg6r2NIit9rt) | 3:26 | 2025-06-20 | 2025-09-27 |
 | [Fugitive Summer](https://open.spotify.com/track/2q0iZAzSEPeD0YghkHYrdu) | [Japandroids](https://open.spotify.com/artist/2WcCoPxAWFNSCvsFPrpf30) | [Fate & Alcohol](https://open.spotify.com/album/6wVB0HHN4WuzbsMHAnfMIo) | 3:56 | 2024-10-22 | 2024-11-23 |
@@ -515,6 +516,7 @@
 | [Keptman](https://open.spotify.com/track/3rUPKvdhqJD7pGytdiozQv) | [dEUS](https://open.spotify.com/artist/3zMir00BoCKhwNTjlT61KN) | [Keptman](https://open.spotify.com/album/4HgttFucDWHvuqwOUgcuYb) | 3:52 | 2026-10-19 |  |
 | [Kevin Bacon](https://open.spotify.com/track/4IfYKfLnlTFuNQKUBIRnnV) | [Earldridge](https://open.spotify.com/artist/1071DpFPZNIXO0xPakaNJ6) | [Kevin Bacon](https://open.spotify.com/album/3pfxyDIm0KYeFpoRIqWLyY) | 2:30 | 2026-08-24 | 2026-10-08 |
 | [Kick Back](https://open.spotify.com/track/2ZGDWijb2ss9RIKM15bEUh) | [Wasted Youth Club](https://open.spotify.com/artist/6fPbsRQTwFE5HTMNwZqyhw) | [Kick Back](https://open.spotify.com/album/4Lq9WQHansmDE85h93IXNl) | 4:25 | 2026-09-14 | 2026-11-17 |
+| [Kick Stones \(The Boys\)](https://open.spotify.com/track/6l5shPEg84qzJcojS0zMrV) | [Westside Cowboy](https://open.spotify.com/artist/5LfO4rbJarBvHjB34mU9m2) | [It Goes On](https://open.spotify.com/album/3dWKCKeiWtxjDNPTbGCQTO) | 3:56 | 2026-12-15 |  |
 | [Kid](https://open.spotify.com/track/0rnGKWawCSQTEsHTSzCCCy) | [ise](https://open.spotify.com/artist/5jx0P9PxMMiVmeTBSIEofH) | [Suitcase Child](https://open.spotify.com/album/3TtHmMinL5snuM79yNgF7K) | 3:21 | 2026-06-08 | 2026-09-09 |
 | [Kid](https://open.spotify.com/track/2atXVc2bsOZiQDp8fQcuop) | [TAPE TOY](https://open.spotify.com/artist/6yhSdvAyoNm3RZSmy4Yzbw) | [Kid](https://open.spotify.com/album/2TgHybvyKD8dBDKq1jxQap) | 2:32 | 2025-04-17 | 2025-07-05 |
 | [Killing For Fun \- Single Edit](https://open.spotify.com/track/5VN8BPVTVm6lK0cYbIb4SJ) | [Subterranean Street Society](https://open.spotify.com/artist/2k1ZiGmJ759N7UmlTXGbEe) | [Killing For Fun](https://open.spotify.com/album/2qcREVAnFhP7lxMCbz1UsX) | 3:20 | 2024-06-24 | 2024-09-19 |
@@ -799,7 +801,7 @@
 | [Second Sleep](https://open.spotify.com/track/47N21fn8V8IN392MGlicT5) | [Magdalena Bay](https://open.spotify.com/artist/1oPRcJUkloHaRLYx0olBLJ) | [Second Sleep / Star Eyes](https://open.spotify.com/album/3EdUtcidzDOrmwRn31dfuU) | 4:48 | 2025-10-09 | 2026-01-31 |
 | [See What Sticks](https://open.spotify.com/track/1kWMfZuciYaWSYIa4QrbKT) | [Komodo](https://open.spotify.com/artist/4Gm7WZh4QB6KE9M69BvsVU) | [Hell Go Rhythm](https://open.spotify.com/album/4EwrO3QrAG3IywH5jX1fsc) | 3:18 | 2024-10-14 | 2025-01-07 |
 | [SEEIN’ STARS: ELTON JOHN VERSION](https://open.spotify.com/track/3lCQJyHHzQNVkFptuEioPx) | [Turnstile](https://open.spotify.com/artist/2qnpHrOzdmOo1S4ox3j17x), [Elton John](https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b) | [NEVER ENOUGH: VERSIONS](https://open.spotify.com/album/1KR1VedU3v1ZeVz0S1HPDL) | 4:13 | 2026-08-31 | 2026-11-10 |
-| [Seriously](https://open.spotify.com/track/3dZTrUqLpivFUkSuIpSoyb) | [Editors](https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI) | [Seriously](https://open.spotify.com/album/6rE9QBWb6TtCjz13ipuwVv) | 4:09 | 2026-09-18 |  |
+| [Seriously](https://open.spotify.com/track/3dZTrUqLpivFUkSuIpSoyb) | [Editors](https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI) | [Seriously](https://open.spotify.com/album/6rE9QBWb6TtCjz13ipuwVv) | 4:09 | 2026-09-18 | 2026-12-15 |
 | [seventeen](https://open.spotify.com/track/1wJUVM97tEquQtyuwmAE9B) | [EKKSTACY](https://open.spotify.com/artist/0ynzbXwyCzxicMKHBoOkSH) | [seventeen](https://open.spotify.com/album/1tzd5ftXur0C44WJA86auY) | 3:39 | 2024-11-22 | 2025-01-24 |
 | [Several Got Away](https://open.spotify.com/track/74mFaPpgr8nWoaKOlQlOwi) | [Dinosaur Jr.](https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ) | [Several Got Away](https://open.spotify.com/album/1oeuCIHAQvW60udolBktZP) | 3:33 | 2026-07-10 | 2026-09-15 |
 | [Sex & Drugs](https://open.spotify.com/track/7CsXW2mwJHmItiGJuxwjwW) | [Temper City](https://open.spotify.com/artist/5mHUmlJWkcoOk1NbjfrXWz) | [Sex & Drugs](https://open.spotify.com/album/09X99K8sYoPQZ0n8nYhrUv) | 3:15 | 2026-10-19 |  |

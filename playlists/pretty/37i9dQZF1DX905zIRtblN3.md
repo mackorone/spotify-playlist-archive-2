@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX905zIRtblN3.md) - [plain]
 
 > ¡Las más placosas y llegadoras de nuestra música! Al millón con Josi Cuen y Jorge Medina
 
-[Spotify](https://open.spotify.com/user/spotify) - 3,865,800 likes - 50 songs - 2 hr 39 min
+[Spotify](https://open.spotify.com/user/spotify) - 3,865,983 likes - 50 songs - 2 hr 39 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX905zIRtblN3.md) - [plain]
 | 6 | [Volvere A Amar](https://open.spotify.com/track/5QFuPzUEkWsTszwYyswsbB) | [Valentín Elizalde](https://open.spotify.com/artist/3CAhiUHkUYT1mFtVHM9SHA) | [Volveré a Amar](https://open.spotify.com/album/6VMGPpuRXzVUb2zwZjhJ4h) | 3:51 |
 | 7 | [¡Ay Corazón!](https://open.spotify.com/track/5YNhHRqt0t9zUBFoKL5CKw) | [Yuridia](https://open.spotify.com/artist/5B8ApeENp4bE4EE3LI8jK2) | [¡Ay Corazón!](https://open.spotify.com/album/5sJgmmtlcOTTH1gBIes3bK) | 3:13 |
 | 8 | [El Gallo Celoso](https://open.spotify.com/track/5ehlpaAQnRLBB18cl7xKjr) | [Marca MP](https://open.spotify.com/artist/44mEtidu0VdRkIqO4IbkNa) | [El Gallo Celoso](https://open.spotify.com/album/3qwKU6NmVTrt6jjQU9lX0Z) | 3:03 |
-| 9 | [Seremos \- En Vivo](https://open.spotify.com/track/7LqX73pLtz4a8L4NROEw3t) | [Israel Morales](https://open.spotify.com/artist/6ojwZd66jiZlplxrG6JVjW) | [Migajeando](https://open.spotify.com/album/0HRu3ukPYSWO3WjgeuM7a1) | 2:45 |
+| 9 | [Seremos \- En Vivo](https://open.spotify.com/track/7LqX73pLtz4a8L4NROEw3t) | [Israel Morales](https://open.spotify.com/artist/6ojwZd66jiZlplxrG6JVjW) | [Migajeando](https://open.spotify.com/album/0HRu3ukPYSWO3WjgeuM7a1) | 2:44 |
 | 10 | [Curitas \(Pretty\)](https://open.spotify.com/track/7iviencQT1qNrb4eDERmZd) | [Marco Marroquin](https://open.spotify.com/artist/1HvIYWtS5X45onioOfaSCB) | [Curitas \(Pretty\)](https://open.spotify.com/album/2Dwa3dlmMrmPVCBoxD4igw) | 2:21 |
 | 11 | [Di Que Si \- LIVE FROM RED ROCKS](https://open.spotify.com/track/4PYqp8ZNV0WarLkPqPoxcH) | [Grupo Frontera](https://open.spotify.com/artist/6XkjpgcEsYab502Vr1bBeW) | [GRUPO FRONTERA \- LIVE FROM RED ROCKS](https://open.spotify.com/album/3YoKuTYZjPL2dfiRkABjoN) | 3:18 |
 | 12 | [Piensa En Mi](https://open.spotify.com/track/5JEpWYBljlsHOI6LAeJ4md) | [Edgardo Nuñez](https://open.spotify.com/artist/0mA4dkNGiN4fqTBi2SLlAv) | [Piensa En Mi](https://open.spotify.com/album/0K5BsqjqsY79t1bYz2Pb1l) | 2:19 |

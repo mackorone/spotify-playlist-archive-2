@@ -1,6 +1,6 @@
 {
   "description": "Your favorite artists, recorded live - just like you were there! Cover: Treaty Oak Revival",
-  "num_followers": 143309,
+  "num_followers": 143308,
   "original_name": "Country Live",
   "owner": {
     "name": "Spotify",
@@ -515,22 +515,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Thomas Rhett Live From Fenway Park",
-        "url": "https://open.spotify.com/album/350LbZri3dtBkAMAFqvXlS"
+        "name": "Speak Now World Tour Live",
+        "url": "https://open.spotify.com/album/6fyR4wBPwLHKcRtxgd4sGh"
       },
       "artists": [
         {
-          "name": "Thomas Rhett",
-          "url": "https://open.spotify.com/artist/6x2LnllRG5uGarZMsD4iO8"
-        },
-        {
-          "name": "Teddy Swims",
-          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
+          "name": "Taylor Swift",
+          "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
         }
       ],
-      "duration_ms": 317168,
-      "name": "Somethin' 'Bout A Woman - Live From Fenway Park",
-      "url": "https://open.spotify.com/track/6pCBIdt549KZRupgHVLG02"
+      "duration_ms": 336826,
+      "name": "Sparks Fly - Live/2011",
+      "url": "https://open.spotify.com/track/1aBJNc2thaKyh5THWzIqHX"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -555,18 +551,90 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Speak Now World Tour Live",
-        "url": "https://open.spotify.com/album/6fyR4wBPwLHKcRtxgd4sGh"
+        "name": "Thomas Rhett Live From Fenway Park",
+        "url": "https://open.spotify.com/album/350LbZri3dtBkAMAFqvXlS"
       },
       "artists": [
         {
-          "name": "Taylor Swift",
-          "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+          "name": "Thomas Rhett",
+          "url": "https://open.spotify.com/artist/6x2LnllRG5uGarZMsD4iO8"
+        },
+        {
+          "name": "Teddy Swims",
+          "url": "https://open.spotify.com/artist/33qOK5uJ8AR2xuQQAhHump"
         }
       ],
-      "duration_ms": 336826,
-      "name": "Sparks Fly - Live/2011",
-      "url": "https://open.spotify.com/track/1aBJNc2thaKyh5THWzIqHX"
+      "duration_ms": 317168,
+      "name": "Somethin' 'Bout A Woman - Live From Fenway Park",
+      "url": "https://open.spotify.com/track/6pCBIdt549KZRupgHVLG02"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
+      },
+      "artists": [
+        {
+          "name": "Alan Jackson",
+          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
+        },
+        {
+          "name": "George Strait",
+          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
+        }
+      ],
+      "duration_ms": 316761,
+      "name": "Designated Drinker (with George Strait) - Live",
+      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "HIGH AND A(LIVE)",
+        "url": "https://open.spotify.com/album/1q6FBBTLay0BuSkMFgOVOL"
+      },
+      "artists": [
+        {
+          "name": "Keith Urban",
+          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
+        }
+      ],
+      "duration_ms": 188200,
+      "name": "You Get What You Give - Live from the HIGH AND ALIVE WORLD TOUR",
+      "url": "https://open.spotify.com/track/3G5OWChi7RlexYHqzWsn9I"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Cowboy Songs (Live)",
+        "url": "https://open.spotify.com/album/1UoCRTiOP2hmyYZpabI4nG"
+      },
+      "artists": [
+        {
+          "name": "George Birge",
+          "url": "https://open.spotify.com/artist/27R1aBy7FfkYevfYen4sMp"
+        }
+      ],
+      "duration_ms": 269805,
+      "name": "Cowboy Songs - Live",
+      "url": "https://open.spotify.com/track/3YiAJC9QQn1BepgcM2Rybt"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "24 (Live)",
+        "url": "https://open.spotify.com/album/45X4bjgXE86wQamRz6ihLE"
+      },
+      "artists": [
+        {
+          "name": "Zach Bryan",
+          "url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
+        }
+      ],
+      "duration_ms": 268931,
+      "name": "Pink Skies - Live From Minneapolis",
+      "url": "https://open.spotify.com/track/4dVnbvslh0vhh7DiJjKOz4"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -591,74 +659,6 @@
       "duration_ms": 254346,
       "name": "Life In A Northern Town - Live",
       "url": "https://open.spotify.com/track/0TwCdMeFjEltHiNjtii8Jk"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "24 (Live)",
-        "url": "https://open.spotify.com/album/45X4bjgXE86wQamRz6ihLE"
-      },
-      "artists": [
-        {
-          "name": "Zach Bryan",
-          "url": "https://open.spotify.com/artist/40ZNYROS4zLfyyBSs2PGe2"
-        }
-      ],
-      "duration_ms": 268931,
-      "name": "Pink Skies - Live From Minneapolis",
-      "url": "https://open.spotify.com/track/4dVnbvslh0vhh7DiJjKOz4"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Cowboy Songs (Live)",
-        "url": "https://open.spotify.com/album/1UoCRTiOP2hmyYZpabI4nG"
-      },
-      "artists": [
-        {
-          "name": "George Birge",
-          "url": "https://open.spotify.com/artist/27R1aBy7FfkYevfYen4sMp"
-        }
-      ],
-      "duration_ms": 269805,
-      "name": "Cowboy Songs - Live",
-      "url": "https://open.spotify.com/track/3YiAJC9QQn1BepgcM2Rybt"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "HIGH AND A(LIVE)",
-        "url": "https://open.spotify.com/album/1q6FBBTLay0BuSkMFgOVOL"
-      },
-      "artists": [
-        {
-          "name": "Keith Urban",
-          "url": "https://open.spotify.com/artist/0u2FHSq3ln94y5Q57xazwf"
-        }
-      ],
-      "duration_ms": 188200,
-      "name": "You Get What You Give - Live from the HIGH AND ALIVE WORLD TOUR",
-      "url": "https://open.spotify.com/track/3G5OWChi7RlexYHqzWsn9I"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
-        "url": "https://open.spotify.com/album/6411Cf5ebrIlU1qrcbBNgm"
-      },
-      "artists": [
-        {
-          "name": "Alan Jackson",
-          "url": "https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS"
-        },
-        {
-          "name": "George Strait",
-          "url": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
-        }
-      ],
-      "duration_ms": 316761,
-      "name": "Designated Drinker (with George Strait) - Live",
-      "url": "https://open.spotify.com/track/2KTf97nRAIsvRkquxqrNqR"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1003,6 +1003,22 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
+        "name": "In Your Love (Live From Radio City Music Hall)",
+        "url": "https://open.spotify.com/album/1I20hO7qTPRcHrjDaDaeI9"
+      },
+      "artists": [
+        {
+          "name": "Tyler Childers",
+          "url": "https://open.spotify.com/artist/13ZEDW6vyBF12HYcZRr4EV"
+        }
+      ],
+      "duration_ms": 242573,
+      "name": "In Your Love - Live From Radio City Music Hall",
+      "url": "https://open.spotify.com/track/1vlF4jSU2nAWMjsGkzgFio"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
         "name": "REBEL (Live From Lexington)",
         "url": "https://open.spotify.com/album/4YNYONGCfyUsXb3SjMWay1"
       },
@@ -1019,18 +1035,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "In Your Love (Live From Radio City Music Hall)",
-        "url": "https://open.spotify.com/album/1I20hO7qTPRcHrjDaDaeI9"
+        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
+        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
       },
       "artists": [
         {
-          "name": "Tyler Childers",
-          "url": "https://open.spotify.com/artist/13ZEDW6vyBF12HYcZRr4EV"
+          "name": "Parker McCollum",
+          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
         }
       ],
-      "duration_ms": 242573,
-      "name": "In Your Love - Live From Radio City Music Hall",
-      "url": "https://open.spotify.com/track/1vlF4jSU2nAWMjsGkzgFio"
+      "duration_ms": 293076,
+      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
+      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1051,22 +1067,6 @@
       "duration_ms": 254653,
       "name": "Brand New Man (with Luke Combs) - Live from CMT Crossroads",
       "url": "https://open.spotify.com/track/2u2TK3JmzoBXlMQJ1s7Skq"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
-        "name": "Hell Of A Year (Live on NYE at Dickie\u2019s Arena)",
-        "url": "https://open.spotify.com/album/2Xvak7Itiz0k6TscKPvtc3"
-      },
-      "artists": [
-        {
-          "name": "Parker McCollum",
-          "url": "https://open.spotify.com/artist/0Z8XVUAOBPM4x12wKnFHEQ"
-        }
-      ],
-      "duration_ms": 293076,
-      "name": "Hell of a Year - Live on NYE at Dickie\u2019s Arena",
-      "url": "https://open.spotify.com/track/1YFVngXPyBAaKcj2T3IrPG"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1299,18 +1299,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
-        "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
+        "name": "Hate How You Look (Live From London)",
+        "url": "https://open.spotify.com/album/5s1LYXS2J3hh48RZj2OMfb"
       },
       "artists": [
         {
-          "name": "Waylon Wyatt",
-          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
+          "name": "Josh Ross",
+          "url": "https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U"
         }
       ],
-      "duration_ms": 236132,
-      "name": "Arkansas Diamond - Live from Cain's Ballroom",
-      "url": "https://open.spotify.com/track/1K4FZAVYsgffBDUIBeVvIV"
+      "duration_ms": 203375,
+      "name": "Hate How You Look - Live From London",
+      "url": "https://open.spotify.com/track/5VIlk2bnBUL9qm3IItRQmo"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1331,18 +1331,18 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Hate How You Look (Live From London)",
-        "url": "https://open.spotify.com/album/5s1LYXS2J3hh48RZj2OMfb"
+        "name": "Arkansas Diamond/Copperhead Road (Live from Cain's Ballroom)",
+        "url": "https://open.spotify.com/album/5jnUVBr7vgLnuz1DssPxcx"
       },
       "artists": [
         {
-          "name": "Josh Ross",
-          "url": "https://open.spotify.com/artist/1ZGTSMjK1D2HrpPTOh916U"
+          "name": "Waylon Wyatt",
+          "url": "https://open.spotify.com/artist/6Ff2omMMZOd8FWNqb980Ol"
         }
       ],
-      "duration_ms": 203375,
-      "name": "Hate How You Look - Live From London",
-      "url": "https://open.spotify.com/track/5VIlk2bnBUL9qm3IItRQmo"
+      "duration_ms": 236132,
+      "name": "Arkansas Diamond - Live from Cain's Ballroom",
+      "url": "https://open.spotify.com/track/1K4FZAVYsgffBDUIBeVvIV"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1623,22 +1623,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/1PkurrIW7Sc98yl29ySlEm"
-      },
-      "artists": [
-        {
-          "name": "Johnny Lee",
-          "url": "https://open.spotify.com/artist/45rAZqRt5nUUMatQzk8qJu"
-        }
-      ],
-      "duration_ms": 242369,
-      "name": "Lookin' For Love",
-      "url": "https://open.spotify.com/track/1dWA2xldshVfzaVFBU1mq5"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Live At The Ryman",
         "url": "https://open.spotify.com/album/7fhOQNnwb75FndNQfbC3Mi"
       },
@@ -1667,6 +1651,22 @@
       "duration_ms": 222093,
       "name": "Honey, I'm Home - Live",
       "url": "https://open.spotify.com/track/2uqgbSHT2Vl4XwUfjTRou0"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "Live at Billy Bob's Texas",
+        "url": "https://open.spotify.com/album/1PkurrIW7Sc98yl29ySlEm"
+      },
+      "artists": [
+        {
+          "name": "Johnny Lee",
+          "url": "https://open.spotify.com/artist/45rAZqRt5nUUMatQzk8qJu"
+        }
+      ],
+      "duration_ms": 242369,
+      "name": "Lookin' For Love",
+      "url": "https://open.spotify.com/track/1dWA2xldshVfzaVFBU1mq5"
     },
     {
       "added_at": "2026-12-04 05:01:10",
@@ -1719,22 +1719,6 @@
     {
       "added_at": "2026-12-04 05:01:10",
       "album": {
-        "name": "61 Days In Church Volume 5",
-        "url": "https://open.spotify.com/album/6TKll42LRpYtifeJcNmifp"
-      },
-      "artists": [
-        {
-          "name": "Eric Church",
-          "url": "https://open.spotify.com/artist/2IvkS5MXK0vPGnwyJsrEyV"
-        }
-      ],
-      "duration_ms": 221839,
-      "name": "Record Year - Live At Staples Center, Los Angeles, CA / March 31, 2017",
-      "url": "https://open.spotify.com/track/1aaVflBoMypwij2UKVschg"
-    },
-    {
-      "added_at": "2026-12-04 05:01:10",
-      "album": {
         "name": "Thank God (Live from Fenway)",
         "url": "https://open.spotify.com/album/1FwfnEMU23NCsVbgMJBLC8"
       },
@@ -1751,6 +1735,22 @@
       "duration_ms": 240821,
       "name": "Thank God - Live from Fenway",
       "url": "https://open.spotify.com/track/5cpNbiyqYcWtOy6C6TR5EC"
+    },
+    {
+      "added_at": "2026-12-04 05:01:10",
+      "album": {
+        "name": "61 Days In Church Volume 5",
+        "url": "https://open.spotify.com/album/6TKll42LRpYtifeJcNmifp"
+      },
+      "artists": [
+        {
+          "name": "Eric Church",
+          "url": "https://open.spotify.com/artist/2IvkS5MXK0vPGnwyJsrEyV"
+        }
+      ],
+      "duration_ms": 221839,
+      "name": "Record Year - Live At Staples Center, Los Angeles, CA / March 31, 2017",
+      "url": "https://open.spotify.com/track/1aaVflBoMypwij2UKVschg"
     }
   ],
   "unique_name": "Country Live",

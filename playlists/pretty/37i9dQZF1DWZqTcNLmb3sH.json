@@ -6,7 +6,7 @@
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAADTGcCGZ9Yll4hLuEuM6rJZZAHEM",
+  "snapshot_id": "AAAAADFeK8t14XO/pBSNUvXHwO8AqTUJ",
   "tracks": [
     {
       "added_at": "2026-12-04 10:50:32",
@@ -151,6 +151,30 @@
       "duration_ms": 219847,
       "name": "Pabbar Theme Song (From \"Pabbar\")",
       "url": "https://open.spotify.com/track/2eqO58VGUXhNnC20r1M3B6"
+    },
+    {
+      "added_at": "2026-12-15 07:25:45",
+      "album": {
+        "name": "Prekshakarigondu Vinanthi (From \"Dhage\")",
+        "url": "https://open.spotify.com/album/0cOnesf9K1IngpACAl0RJz"
+      },
+      "artists": [
+        {
+          "name": "Anthony Daasan",
+          "url": "https://open.spotify.com/artist/1lDx24tVvy8JVKOVjnlJfv"
+        },
+        {
+          "name": "K M Indra",
+          "url": "https://open.spotify.com/artist/1HRov4LMMUOKlNdHvvbVHi"
+        },
+        {
+          "name": "Kernalli Eshwar",
+          "url": "https://open.spotify.com/artist/5bmahlhL16SDcBuMnIqnmx"
+        }
+      ],
+      "duration_ms": 219241,
+      "name": "Prekshakarigondu Vinanthi (From \"Dhage\")",
+      "url": "https://open.spotify.com/track/73d95qeUlzksnJt5B6n7Gb"
     },
     {
       "added_at": "2026-12-08 06:50:36",
@@ -2295,38 +2319,6 @@
       "duration_ms": 186124,
       "name": "Madhurege Hodanu Madhava (From \"Bhavantara\")",
       "url": "https://open.spotify.com/track/2sL3n6ZxCDTHX2hiC0r98M"
-    },
-    {
-      "added_at": "2026-09-28 11:30:28",
-      "album": {
-        "name": "Jai Jai Rama (From \"Ramayana\") [KANNADA]",
-        "url": "https://open.spotify.com/album/0Q42eGU6PhUVnGiNc2b5ZT"
-      },
-      "artists": [
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Raghav Kaushik",
-          "url": "https://open.spotify.com/artist/2NSBUoP14iO3vxm14Slc5H"
-        },
-        {
-          "name": "Rakshita Suresh",
-          "url": "https://open.spotify.com/artist/76Z6SMQPibr8qI24AhdvbJ"
-        },
-        {
-          "name": "Karthik Saragur",
-          "url": "https://open.spotify.com/artist/7tpbN3Sdp4Ky3V2zSgDmCq"
-        },
-        {
-          "name": "Varadaraj Chikkaballapura",
-          "url": "https://open.spotify.com/artist/26UIfqGxK7O4AV0cDkN5uo"
-        }
-      ],
-      "duration_ms": 320013,
-      "name": "Jai Jai Rama (From \"Ramayana\") [KANNADA]",
-      "url": "https://open.spotify.com/track/1iJeocowLtXIWLU91Jpo4l"
     },
     {
       "added_at": "2026-09-28 11:30:28",

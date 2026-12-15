@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 
 > Semicenk ve haftanın en iyi çıkışları!
 
-[Spotify](https://open.spotify.com/user/spotify) - 331,889 likes - 152 songs - 7 hr 56 min
+[Spotify](https://open.spotify.com/user/spotify) - 331,894 likes - 152 songs - 7 hr 56 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXd8Yptw1g5FC.md) - [plain]
 | 7 | [Vurgun](https://open.spotify.com/track/3AsvYM1STMRlFW9qIgvzGS) | [Ersay Üner](https://open.spotify.com/artist/6kf7koRM31Dgsj2WbByZpB) | [Vurgun](https://open.spotify.com/album/4OQImM4fooGVs5ETu6NwZ5) | 3:31 |
 | 8 | [Sevmeyi Mi Bıraktın](https://open.spotify.com/track/79trER3ObGpwOcqr1WI63H) | [İntizar](https://open.spotify.com/artist/3mv52kRne0G5Las6jClwj0) | [Bu Güneş Batmaz](https://open.spotify.com/album/3QPvgkhyQtCAmand8pLpCc) | 3:46 |
 | 9 | [Zaman Zaman \- Canlı Kayıtlar Beşiktaş 2019](https://open.spotify.com/track/04sgzTNJlopRzIsBCxkO3g) | [Duman](https://open.spotify.com/artist/6RTC1abMgBC7Krg6qJQHJh) | [Canlı Kayıtlar Beşiktaş 2019](https://open.spotify.com/album/7hxmRT85hQ6ZJ40sF3yr5X) | 3:53 |
-| 10 | [My Only Vice \(feat\. The Weeknd\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4y7O0hMC3IlGnTrORMxj9f) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [My Only Vice \(feat\. The Weeknd\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/45njppkfSKl8oSeC8FDWQs) | 4:59 |
+| 10 | [My Only Vice \[From GTAVI: Original Score\]](https://open.spotify.com/track/4y7O0hMC3IlGnTrORMxj9f) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [The Weeknd](https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [My Only Vice \[From GTAVI: Original Score\]](https://open.spotify.com/album/45njppkfSKl8oSeC8FDWQs) | 4:59 |
 | 11 | [Yangınlara Doğdu Güneş](https://open.spotify.com/track/6ZJcA9K3glWpS99CnfrvPl) | [Emre Fel](https://open.spotify.com/artist/1kRAeenoDZ5jBdzboZQuKa) | [Yangınlara Doğdu Güneş](https://open.spotify.com/album/1rHeHc8KPuUAgm9yDREKnY) | 4:03 |
 | 12 | [Eller Üzer \- Acoustic Session](https://open.spotify.com/track/2KBCWJyfItif42mwDjb1x9) | [Serkan Nişancı](https://open.spotify.com/artist/5fEL815uzQRkyzW9wOfUTd) | [Eller Üzer \(Acoustic Session\)](https://open.spotify.com/album/2v5EAsJ9WWWwvSfxgh3OQP) | 3:00 |
 | 13 | [Desert Chant \- from "Dune: Part Three"](https://open.spotify.com/track/4JeHJOO9oKEIXfGVHn5FeQ) | [Timothée Chalamet](https://open.spotify.com/artist/6XowGYJnrtyso0fKDfK7xb), [Hans Zimmer](https://open.spotify.com/artist/0YC192cP3KPCRWx8zr8MfZ) | [Dune: Part Three \(Original Motion Picture Soundtrack\)](https://open.spotify.com/album/7jNmgdUlhSbJd9GywXBWiq) | 2:33 |

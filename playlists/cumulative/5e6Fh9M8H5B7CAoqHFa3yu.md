@@ -4,7 +4,7 @@
 
 > forever young  playlist Spotify, our Music Free, playlist funny, playlist everytime, Playlist to Study, crisvola playlist spotify
 
-2,949 songs - 7 day 3 hr 56 min
+2,952 songs - 7 day 4 hr 6 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -206,6 +206,7 @@
 | [Avocado Face](https://open.spotify.com/track/2QmDLGr82ouVDgyF3LAXrE) | [Paper Bagg Band](https://open.spotify.com/artist/1hHk52TIe6t4KW443P0iuq) | [Avocado Face](https://open.spotify.com/album/0gfsmZYVu1qwTFxlVLLOKk) | 2:36 | 2026-05-29 |  |
 | [Aximal \(Paddy Free Dub\)](https://open.spotify.com/track/6gKKmTNpk5NYVIibtimQTi) | [SUBSET](https://open.spotify.com/artist/7GmkyfxnMFA1ZSyb87dVNl), [Paddy Free](https://open.spotify.com/artist/1HzvbQ5yDhONQmtd7ZQPC8) | [Decoded](https://open.spotify.com/album/4y6SuS8cQwkUhoojsG86RY) | 5:07 | 2024-03-17 |  |
 | [Aximal \(Tor.Ma in Dub Remix\)](https://open.spotify.com/track/3EfxhmnFM1A33SlckpHskP) | [SUBSET](https://open.spotify.com/artist/7GmkyfxnMFA1ZSyb87dVNl), [Tor.Ma In DuB](https://open.spotify.com/artist/6hJVyOMMo1A3XN8yz8neiy) | [Uncoded](https://open.spotify.com/album/547dqtF5bXKhGC0Bgh6eu2) | 3:08 | 2024-10-04 |  |
+| [ayana](https://open.spotify.com/track/2ERkNqdQHrUfX8RNQ0jZhZ) | [Lofi u](https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr) | [ayana](https://open.spotify.com/album/1iON9GlwuYkDBJT4OrR7ru) | 2:40 | 2026-12-15 |  |
 | [Açores](https://open.spotify.com/track/3EZxs3OD4ozC7wE0seaLGn) | [Golpe](https://open.spotify.com/artist/3kiKcCZ0XLmY2xmCbtsI9Y) | [Terroir](https://open.spotify.com/album/4VZtaKfMhyUOJmGPQ6sWnt) | 4:15 | 2024-02-06 |  |
 | [A–Z Self\-Love & Feelings Kids Song](https://open.spotify.com/track/3mjzeqz8sQqh3335cmKaPn) | [CogniSongs](https://open.spotify.com/artist/3xLSyJ9ROxRRh2wPaByWQx) | [I Know my ABC's \(Letters, Phonics, Emotions\)](https://open.spotify.com/album/2UFrDs90jKe3iLewrayXRX) | 3:11 | 2026-06-25 |  |
 | [Bababoom Dub \(Melodica Cut\)](https://open.spotify.com/track/4lkg4jKhgYoO7M6pjgHajj) | [Dubmaster Conte](https://open.spotify.com/artist/12Ms9bkvJpFIpOFN6V8ZYl) | [No more Gunmen / Bababoom Dub](https://open.spotify.com/album/3Tnqm0VucHtZLb73asZEZS) | 4:45 | 2026-10-01 |  |
@@ -942,6 +943,7 @@
 | [Gayatri Dub](https://open.spotify.com/track/62GbdANS3wVk8Lp0gadFDq) | [Munay Ki Dub](https://open.spotify.com/artist/2AhLMWSB5ljBDOSpz1RvzE) | [Groove Of Meditation](https://open.spotify.com/album/08YRGkqUUqKxOmijsGj271) | 4:49 | 2024-03-25 |  |
 | [Gdzieś...](https://open.spotify.com/track/30ELVY2B6ybG3vlVp3rACF) | [Dzidzius i gwiazdy](https://open.spotify.com/artist/2Ug6OoWjv6bisPajn9UoN5) | [Gdzieś...](https://open.spotify.com/album/08TIHvUFF58wZjR216oXAW) | 4:43 | 2026-06-19 |  |
 | [Genesi Floreale](https://open.spotify.com/track/0WDMdyAwu69j25S7BGj36i) | [Mishu Cerri](https://open.spotify.com/artist/2Az66PYe7XDPUqUTgSrmfq) | [Genesi Floreale](https://open.spotify.com/album/6ZbiL3FEMWxGp1R74rAkMT) | 3:40 | 2026-08-07 |  |
+| [Get Filthy](https://open.spotify.com/track/0zbdMQjAntOAPq0Sm60m3T) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [Get Filthy](https://open.spotify.com/album/3KoEB2vDsCh4Vs5uPV1RUZ) | 3:29 | 2026-12-14 |  |
 | [Get in My Bag](https://open.spotify.com/track/7qGAJ6dxL7xC2zoH9lkD2L) | [Slimeytee23](https://open.spotify.com/artist/1hiy2ZLpsXqRLuF7s92RDU), [Oscar Ken](https://open.spotify.com/artist/18NBt7ThpqpvlMkCMIeCA1), [Blankface](https://open.spotify.com/artist/2nczayePOoZ6jkdFPsz0S3) | [Get in My Bag](https://open.spotify.com/album/2HGCrN74qnFZSzKCyi3ddv) | 3:00 | 2026-11-26 |  |
 | [Get Off My Back \- Dub Siren Remix](https://open.spotify.com/track/0NEhcmIv1ksgWbbochtfcx) | [Dub Siren](https://open.spotify.com/artist/2938cUChrEuOWujh69t53H), [The Business](https://open.spotify.com/artist/337PhiZQ4YBA5ZiQxO6QhZ) | [Dub Down To Business](https://open.spotify.com/album/2D4LJ3tcxpUUi5lH7Sek4B) | 4:44 | 2024-04-26 |  |
 | [Get Up in Dub](https://open.spotify.com/track/2yUBJrG4aXnDCKl0LhUCCq) | [SKG's Dub Alliance](https://open.spotify.com/artist/365wSWP9t8ZeajkKU5Phdt) | [Reggae Sunjam](https://open.spotify.com/album/6kYiNLr72LY5Wdz98ArSi2) | 4:37 | 2024-03-23 |  |
@@ -2158,7 +2160,7 @@
 | [Samajhne Doo](https://open.spotify.com/track/5i2vJJB1aFvWJ9Jo0QL1j1) | [ARYAN BHATNAGAR](https://open.spotify.com/artist/4953U4ZTklTgBuY2Lh9e7Q) | [Samajhne Doo](https://open.spotify.com/album/4Anowd1l0Rm9i5VWw9uTKK) | 2:30 | 2025-08-06 |  |
 | [Same Old Story](https://open.spotify.com/track/5dHYtA57E2ZBIOXvElxgCZ) | [Release the Captive](https://open.spotify.com/artist/1v6EAnmC8SD44ntg7OT7uj) | [Same Old Story](https://open.spotify.com/album/1G7aMcB7dRIE0gChH2zi63) | 4:38 | 2024-04-10 |  |
 | [Sampai Kau Kembali](https://open.spotify.com/track/0nAyih1mjCRH347QsMgiN7) | [Ian Nasution](https://open.spotify.com/artist/4SQO8nHhrCupEhr8fLfemf) | [Sampai Kau Kembali](https://open.spotify.com/album/3hhMLe5xs73PXXKmQAo2vU) | 3:08 | 2025-07-17 |  |
-| [SAN MARTINO TRAP](https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [SAN MARTINO TRAP](https://open.spotify.com/album/1ak5hcXFSs4QX7lQPauozI) | 1:53 | 2025-11-25 |  |
+| [SAN MARTINO TRAP](https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [SAN MARTINO TRAP](https://open.spotify.com/album/1ak5hcXFSs4QX7lQPauozI) | 1:55 | 2025-11-25 |  |
 | [Sandlot Crush](https://open.spotify.com/track/4bC9oz7q9WJ7bf8WZxxvJO) | [4est Fleur](https://open.spotify.com/artist/1e6iPCtpgbbp5rs49IsDOK) | [Sandlot Crush](https://open.spotify.com/album/0jbKkXE3em5BLNNwYt9pJm) | 3:14 | 2026-11-30 |  |
 | [Sangue Fluttuante](https://open.spotify.com/track/77ATWA5poUKLZ7oed0irQo) | [Giuseppe Luca Rossitto](https://open.spotify.com/artist/5QnhAqWKyLyvz2mVeyp1So), [Paolo Russotto](https://open.spotify.com/artist/2qojmQGNwkXtfulktkX35X) | [Sangue Fluttuante](https://open.spotify.com/album/2EqZSvCTBXsAWu17a41hJH) | 3:49 | 2025-03-14 |  |
 | [SANPO](https://open.spotify.com/track/0iF1OTM8gKRmN2IiFzWV8F) | [RAS TAMANO](https://open.spotify.com/artist/4yOfZvC32oEIseTaawz38b), [DAHBORS](https://open.spotify.com/artist/20aCe88nAWk6yealnABwKr) | [SANPO](https://open.spotify.com/album/2VSLs9f2MV45VPmlipsCJK) | 5:23 | 2025-11-26 |  |
@@ -2957,5 +2959,6 @@
 | [失恋大歓迎](https://open.spotify.com/track/5RtwOs0GJWOYV1Sw8bwdak) | [yoursヅ](https://open.spotify.com/artist/6d43Wnj1AyDAGjumbWqivc) | [失恋大歓迎](https://open.spotify.com/album/45m4uJRHMDGwt685iQXcnL) | 2:52 | 2026-08-11 |  |
 | [好きになったもん負け。なんて信じない！](https://open.spotify.com/track/1a5L2HXxeJRDrc8wJq6Z8C) | [yoursヅ](https://open.spotify.com/artist/6d43Wnj1AyDAGjumbWqivc) | [好きになったもん負け。なんて信じない！](https://open.spotify.com/album/7A1cBtzaQ5LwHMrPGtIdvx) | 4:37 | 2026-02-06 |  |
 | [約束の地](https://open.spotify.com/track/1YR77jndeytCjluhJYX1ji) | [アニングスドラゴン](https://open.spotify.com/artist/0nbrD5mGsTeWQFyXKBSx3r) | [約束の地](https://open.spotify.com/album/5f7HkfplGdBOXjlCQlJDos) | 3:58 | 2026-07-30 |  |
+| [외로운](https://open.spotify.com/track/5bkAjRU9TqX2WYllFctSye) | [Yen\-B](https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o) | [외로운](https://open.spotify.com/album/0eXigaP8ZlhbdbkBkB4o1B) | 3:54 | 2026-12-14 |  |
 
 \*This playlist was first scraped on 2025-11-19. Prior content cannot be recovered.

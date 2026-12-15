@@ -4,7 +4,7 @@
 
 > Let Jesus take the wheel...and the aux cord!
 
-351 songs - 20 hr 28 min
+352 songs - 20 hr 31 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -88,6 +88,7 @@
 | [Faith \- Radio Version](https://open.spotify.com/track/7divHOOalhpuFAhXWo0XXa) | [Jordan Feliz](https://open.spotify.com/artist/0TgNiaeQaWssaH9aWjbqnA) | [Jordan Feliz Collection](https://open.spotify.com/album/1iqhX2yqmOEyElJUcAiqep) | 3:46 | 2019-11-20 | 2024-04-19 |
 | [FAITH TOO HIGH](https://open.spotify.com/track/5W5IOrjSfZZoyGrcYH7L8Y) | [Ryan Trey](https://open.spotify.com/artist/5YHM0i7v5TqqibZhS0YiuX) | [FAITH TOO HIGH](https://open.spotify.com/album/6nFAmYXQALG4xUAOfzE96B) | 2:47 | 2026-03-23 | 2026-07-11 |
 | [Feel Alright \(Blessed\)](https://open.spotify.com/track/4ewqayUyebkmpWIqqW0bwK) | [Erica Campbell](https://open.spotify.com/artist/46CCmeVLrgc6MnyVpVMOzp) | [Feel Alright \(Blessed\)](https://open.spotify.com/album/3HZRZ9JIodgoDoNqFoHE4F) | 4:31 | 2024-06-07 | 2025-09-15 |
+| [Fell in Love With Today](https://open.spotify.com/track/7wkw0OirdpHNF6vUSscS0k) | [James Paek](https://open.spotify.com/artist/2TSvKiWhpJaQ6m2zhhA7rz) | [You Started Fires](https://open.spotify.com/album/7mrpGPATvvqzjKFIIHA0Q0) | 3:01 | 2026-12-07 |  |
 | [Fight Another Day](https://open.spotify.com/track/04Pn1kDpgh37ddSB9QZQgY) | [Addison Road](https://open.spotify.com/artist/1Xjo0MmVXZVCNpUSLPCogR) | [Stories](https://open.spotify.com/album/076jmFTZTSt5jGMImO5ge0) | 3:17 | 2019-11-20 | 2022-07-23 |
 | [Fighting For Me](https://open.spotify.com/track/5StojELSdCvj23qhF9OxDW) | [Riley Clemmons](https://open.spotify.com/artist/7yZC6AEhvCD5NFR8yDUxCG) | [Fighting For Me](https://open.spotify.com/album/47d2vWvqayOsNeFeRI43ba) | 3:49 | 2019-11-20 | 2024-06-08 |
 | [Flowers For No Reason](https://open.spotify.com/track/3xleEDDBrbr42qhwmrtJrH) | [Ellie Holcomb](https://open.spotify.com/artist/5hNiAUVPCTgcpy8vljCxzs) | [Flowers For No Reason](https://open.spotify.com/album/7MjHEiC4Au2MTt312kPV6Q) | 4:04 | 2026-12-07 |  |
@@ -154,7 +155,7 @@
 | [I'm Listening \- Radio Version](https://open.spotify.com/track/5ExBj7cdyNLZ1t5PalfPWa) | [Chris McClarney](https://open.spotify.com/artist/2Zbb4oqupGY4mmskwlygCp), [Hollyn](https://open.spotify.com/artist/2E6Nnh7AAOVajEHHRDALav) | [Fill This Place \(Live\)](https://open.spotify.com/album/16CdyumvxDomk04TnJZYe7) | 4:08 | 2019-11-20 | 2024-06-08 |
 | [I'm So Blessed \- Aaron Cole Mix](https://open.spotify.com/track/5OjLmBBHKM9bt99wYGpmTe) | [CAIN](https://open.spotify.com/artist/2XDaX0gxzE4eCXjPPAREEq), [Aaron Cole](https://open.spotify.com/artist/0OQ8y7heASb1vEX5WXvjCr) | [I'm So Blessed \(Aaron Cole Mix\)](https://open.spotify.com/album/7itmb3rK26AZtLbdzy8QNQ) | 2:55 | 2024-12-11 |  |
 | [Impossible](https://open.spotify.com/track/4LmVyajDL2aJrii88rncNr) | [Anberlin](https://open.spotify.com/artist/5v61OSg53KaQxGMpErkBNp) | [Dark Is The Way, Light Is A Place](https://open.spotify.com/album/0aJvU0peEjLVYTOhaPVLXv) | 4:03 | 2019-11-20 | 2024-06-08 |
-| [In A Little Bit](https://open.spotify.com/track/1F3Fdvm2JuazlTUe24wVPj) | [V\. Rose](https://open.spotify.com/artist/2OHB0NOUxQ4MgM1BwEJSom) | [In A Little Bit](https://open.spotify.com/album/3EqyfB3y4QclkVZpoLZNFp) | 3:42 | 2026-12-07 |  |
+| [In A Little Bit](https://open.spotify.com/track/1F3Fdvm2JuazlTUe24wVPj) | [V\. Rose](https://open.spotify.com/artist/2OHB0NOUxQ4MgM1BwEJSom) | [In A Little Bit](https://open.spotify.com/album/3EqyfB3y4QclkVZpoLZNFp) | 3:42 | 2026-12-07 | 2026-12-15 |
 | [In Jesus Name \(God Of Possible\)](https://open.spotify.com/track/18lQZaMVdNa4qwbi3tHPKP) | [Katy Nichole](https://open.spotify.com/artist/4sdhhi6q1Ez9l5PagQsykC) | [Jesus Changed My Life](https://open.spotify.com/album/3qvrVAm0dXvo6Uwn855H82) | 3:42 | 2024-06-07 | 2026-05-30 |
 | [IN THE LIGHT](https://open.spotify.com/track/5GRJci91Qsc14761s6f4Nv) | [Anike](https://open.spotify.com/artist/0GdzQJqgRL5SHp7kXOKba0) | [STEPPIN in the LIGHT](https://open.spotify.com/album/5PmSxoI4vbgq6hWz0EWV5I) | 2:46 | 2024-06-07 | 2026-05-30 |
 | [In The Light \(Out Of Darkness\)](https://open.spotify.com/track/3fwMZTjCaFJsT31Vwo0MOm) | [DEON](https://open.spotify.com/artist/4kt0dkHxgthY7GMdG4G5dh), [Sam Rivera](https://open.spotify.com/artist/4BuHGiGgKtUUHqthu6Ze5x), [Roosevelt Stewart](https://open.spotify.com/artist/2KVpuzFwWhwa7oR6g5tvmk) | [In The Light \(Out Of Darkness\)](https://open.spotify.com/album/5HtdZrAek5P6QGT3Yed5Qk) | 3:05 | 2026-05-29 | 2026-06-07 |

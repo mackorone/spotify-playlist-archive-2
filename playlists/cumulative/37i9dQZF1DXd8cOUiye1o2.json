@@ -417,6 +417,24 @@
     },
     {
       "album": {
+        "name": "Aankhein (From \"Call Me Bae - Season 2\")",
+        "url": "https://open.spotify.com/album/0f9zReHE5NU49H9BYFDMWf"
+      },
+      "artists": [
+        {
+          "name": "Vishal Mishra",
+          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 253215,
+      "name": "Aankhein (From \"Call Me Bae - Season 2\")",
+      "url": "https://open.spotify.com/track/4ex8JkotXskFOZ45zjss4k"
+    },
+    {
+      "album": {
         "name": "Aankhon Ki Gustaakhiyan Title Track (From \"Aankhon Ki Gustaakhiyan\")",
         "url": "https://open.spotify.com/album/6LwKDhBbkEZhMv8K2BuYb5"
       },
@@ -8511,6 +8529,24 @@
     },
     {
       "album": {
+        "name": "Ek Naya Dil",
+        "url": "https://open.spotify.com/album/5VUY9ci56eUkyXZ6RUEIWJ"
+      },
+      "artists": [
+        {
+          "name": "MYNK",
+          "url": "https://open.spotify.com/artist/1vpBI2qjRp4GXz6s24fIsY"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 171010,
+      "name": "Ek Naya Dil",
+      "url": "https://open.spotify.com/track/3W72cHzZe31wdoaEpM15Su"
+    },
+    {
+      "album": {
         "name": "Ek Nishani",
         "url": "https://open.spotify.com/album/32515VSzIQv5g6eK9hPaY5"
       },
@@ -10605,6 +10641,36 @@
     },
     {
       "album": {
+        "name": "Hisab",
+        "url": "https://open.spotify.com/album/3iaYY9hwOuiFFfN9sM7Jue"
+      },
+      "artists": [
+        {
+          "name": "AviVerse",
+          "url": "https://open.spotify.com/artist/0HTZXytA3dhUpgTADrDn9O"
+        },
+        {
+          "name": "Avinash Kumar",
+          "url": "https://open.spotify.com/artist/1bS8J7nEdm2iMOzltSKiqm"
+        },
+        {
+          "name": "Abhishek Shukla",
+          "url": "https://open.spotify.com/artist/2dYgsIFJmXnLNvx2XmiHuJ"
+        },
+        {
+          "name": "ABS",
+          "url": "https://open.spotify.com/artist/5OJe1t1DneOcuFJYx97MDH"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 208181,
+      "name": "Hisab",
+      "url": "https://open.spotify.com/track/5gI8NIaraaS2D4ZILp0k3C"
+    },
+    {
+      "album": {
         "name": "Ho Jayenge Ghum",
         "url": "https://open.spotify.com/album/5ahqap8ClBewlqiLkmiO80"
       },
@@ -11592,7 +11658,7 @@
       ],
       "date_added": "2026-11-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 194257,
       "name": "Ishq",
       "url": "https://open.spotify.com/track/0r5uz6o594BJOe7voVOy96"
@@ -13096,6 +13162,24 @@
       "duration_ms": 203718,
       "name": "Janam Mera",
       "url": "https://open.spotify.com/track/0jXCiJGruGGCpwroWg76Ry"
+    },
+    {
+      "album": {
+        "name": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+        "url": "https://open.spotify.com/album/7o9kh02FoXGiC9VgzBXRzL"
+      },
+      "artists": [
+        {
+          "name": "Vishal Mishra",
+          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154144,
+      "name": "Janiye 2.0 - From \"Chor Nikal Ke Bhaga 2\"",
+      "url": "https://open.spotify.com/track/198yxZRZ4mMUdlmpQlGQGa"
     },
     {
       "album": {
@@ -18318,7 +18402,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 161271,
       "name": "Maula Mere Maula (From \"Chindi Pakad\")",
       "url": "https://open.spotify.com/track/427Ls0U0KtShZCPs97bR3i"
@@ -19324,7 +19408,7 @@
       ],
       "date_added": "2026-11-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 232456,
       "name": "Mudd Na Sajna",
       "url": "https://open.spotify.com/track/4feeZH5iAQjvKhWyoXNVLT"
@@ -20076,6 +20160,24 @@
       "duration_ms": 148500,
       "name": "Nakhrewaalii (Title Track) (From \"Nakhrewaalii\")",
       "url": "https://open.spotify.com/track/3LxIHyi4jFUhlmfIlV3lUR"
+    },
+    {
+      "album": {
+        "name": "Namkeeniyaan",
+        "url": "https://open.spotify.com/album/1C4kHjrV0fDqx1wZCWlNLl"
+      },
+      "artists": [
+        {
+          "name": "Saaj Bhatt",
+          "url": "https://open.spotify.com/artist/5X6ShVeOR0RNA0QLpFksuj"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 325333,
+      "name": "Namkeeniyaan",
+      "url": "https://open.spotify.com/track/0Fie6FxhAW9pE5S9r4DVjd"
     },
     {
       "album": {
@@ -23264,7 +23366,7 @@
       ],
       "date_added": "2026-11-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 305034,
       "name": "Ram Raja Bhi Hain Aur Tapasvi Bhi Hain (From \"Ramayana\")",
       "url": "https://open.spotify.com/track/05QJM1RiQ4W4WWbpXfSVwp"
@@ -23376,7 +23478,7 @@
       ],
       "date_added": "2026-11-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 160046,
       "name": "Rang Rasiya",
       "url": "https://open.spotify.com/track/7EzMMe3l5KLT1e0ppWb3Sg"

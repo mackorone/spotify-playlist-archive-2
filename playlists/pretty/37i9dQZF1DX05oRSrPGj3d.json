@@ -1,6 +1,6 @@
 {
   "description": "Today's Texas country featuring trending tracks and classic hits from Lonestar State icons and rising stars. Cover: Willie Nelson",
-  "num_followers": 292607,
+  "num_followers": 292618,
   "original_name": "Heart Of Texas",
   "owner": {
     "name": "Spotify",
@@ -448,9 +448,9 @@
           "url": "https://open.spotify.com/artist/1YSA4byX5AL1zoTsSTlB03"
         }
       ],
-      "duration_ms": 234400,
-      "name": "Diamonds & Gasoline",
-      "url": "https://open.spotify.com/track/2nAHmQV9WKA6c1emQilxih"
+      "duration_ms": 289653,
+      "name": "7 & 7",
+      "url": "https://open.spotify.com/track/62EcdBCqjB62CxnhgBkkJT"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -532,9 +532,9 @@
           "url": "https://open.spotify.com/artist/1YSA4byX5AL1zoTsSTlB03"
         }
       ],
-      "duration_ms": 289653,
-      "name": "7 & 7",
-      "url": "https://open.spotify.com/track/62EcdBCqjB62CxnhgBkkJT"
+      "duration_ms": 234400,
+      "name": "Diamonds & Gasoline",
+      "url": "https://open.spotify.com/track/2nAHmQV9WKA6c1emQilxih"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -795,22 +795,6 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
-        "name": "Live at Billy Bob's Texas",
-        "url": "https://open.spotify.com/album/6csMrzyN5ZpLcwxBWH9XeQ"
-      },
-      "artists": [
-        {
-          "name": "Stoney LaRue",
-          "url": "https://open.spotify.com/artist/0T7J61YgErxSH8yuyggHJO"
-        }
-      ],
-      "duration_ms": 248586,
-      "name": "Feet Don't Touch the Ground",
-      "url": "https://open.spotify.com/track/5jlKg466AQEoBSPJ8y8wyY"
-    },
-    {
-      "added_at": "2026-10-23 02:50:18",
-      "album": {
         "name": "Life Of The Party",
         "url": "https://open.spotify.com/album/5pVPgCe1z46QAgA0vasY7N"
       },
@@ -823,6 +807,22 @@
       "duration_ms": 262866,
       "name": "My Hometown",
       "url": "https://open.spotify.com/track/13WxL3gtXqI3CI7TlYDLqP"
+    },
+    {
+      "added_at": "2026-10-23 02:50:18",
+      "album": {
+        "name": "Live at Billy Bob's Texas",
+        "url": "https://open.spotify.com/album/6csMrzyN5ZpLcwxBWH9XeQ"
+      },
+      "artists": [
+        {
+          "name": "Stoney LaRue",
+          "url": "https://open.spotify.com/artist/0T7J61YgErxSH8yuyggHJO"
+        }
+      ],
+      "duration_ms": 248586,
+      "name": "Feet Don't Touch the Ground",
+      "url": "https://open.spotify.com/track/5jlKg466AQEoBSPJ8y8wyY"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -1099,22 +1099,18 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
-        "name": "Front Row Seat",
-        "url": "https://open.spotify.com/album/7yxhlLyOZAyFyjE3PyTaKX"
+        "name": "Old No. 1",
+        "url": "https://open.spotify.com/album/0tBjzfZrOEXzj1wcM5HphZ"
       },
       "artists": [
         {
-          "name": "Josh Abbott Band",
-          "url": "https://open.spotify.com/artist/2EJ5MRZCzpHSSNNEpTx9Kb"
-        },
-        {
-          "name": "Carly Pearce",
-          "url": "https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72"
+          "name": "Guy Clark",
+          "url": "https://open.spotify.com/artist/0Ekfvspc0hlcxdfJJVjcnq"
         }
       ],
-      "duration_ms": 223451,
-      "name": "Wasn't That Drunk (feat. Carly Pearce)",
-      "url": "https://open.spotify.com/track/0WnGvxW15RZyOvZxDYiWF4"
+      "duration_ms": 296520,
+      "name": "L.A. Freeway",
+      "url": "https://open.spotify.com/track/0HFu4LUT4kKxwIPFnS7UGz"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -1135,18 +1131,22 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
-        "name": "Old No. 1",
-        "url": "https://open.spotify.com/album/0tBjzfZrOEXzj1wcM5HphZ"
+        "name": "Front Row Seat",
+        "url": "https://open.spotify.com/album/7yxhlLyOZAyFyjE3PyTaKX"
       },
       "artists": [
         {
-          "name": "Guy Clark",
-          "url": "https://open.spotify.com/artist/0Ekfvspc0hlcxdfJJVjcnq"
+          "name": "Josh Abbott Band",
+          "url": "https://open.spotify.com/artist/2EJ5MRZCzpHSSNNEpTx9Kb"
+        },
+        {
+          "name": "Carly Pearce",
+          "url": "https://open.spotify.com/artist/4sIl4BTo9l9KqEi0Y3RE72"
         }
       ],
-      "duration_ms": 296520,
-      "name": "L.A. Freeway",
-      "url": "https://open.spotify.com/track/0HFu4LUT4kKxwIPFnS7UGz"
+      "duration_ms": 223451,
+      "name": "Wasn't That Drunk (feat. Carly Pearce)",
+      "url": "https://open.spotify.com/track/0WnGvxW15RZyOvZxDYiWF4"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -1183,6 +1183,22 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
+        "name": "No Vacancy",
+        "url": "https://open.spotify.com/album/4FLvEcu5X5ZUzsWP3Lbh8O"
+      },
+      "artists": [
+        {
+          "name": "Treaty Oak Revival",
+          "url": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV"
+        }
+      ],
+      "duration_ms": 244429,
+      "name": "No Vacancy",
+      "url": "https://open.spotify.com/track/72B4o9F7SbMeDWJoQPcqQJ"
+    },
+    {
+      "added_at": "2026-10-23 02:50:18",
+      "album": {
         "name": "In His Arms",
         "url": "https://open.spotify.com/album/6scCDinSi95lzxNqEW6kpV"
       },
@@ -1203,22 +1219,6 @@
       "duration_ms": 150182,
       "name": "In His Arms",
       "url": "https://open.spotify.com/track/221KYcs5zXX4ew6f8mumse"
-    },
-    {
-      "added_at": "2026-10-23 02:50:18",
-      "album": {
-        "name": "No Vacancy",
-        "url": "https://open.spotify.com/album/4FLvEcu5X5ZUzsWP3Lbh8O"
-      },
-      "artists": [
-        {
-          "name": "Treaty Oak Revival",
-          "url": "https://open.spotify.com/artist/3444S3C4U9Ts86BnCtSPRV"
-        }
-      ],
-      "duration_ms": 244429,
-      "name": "No Vacancy",
-      "url": "https://open.spotify.com/track/72B4o9F7SbMeDWJoQPcqQJ"
     },
     {
       "added_at": "2026-10-23 02:50:18",
@@ -1531,6 +1531,22 @@
     {
       "added_at": "2026-10-23 02:50:18",
       "album": {
+        "name": "He Ain't a Cowboy",
+        "url": "https://open.spotify.com/album/1EJPMuvwOyopFUq730Zjv0"
+      },
+      "artists": [
+        {
+          "name": "Casey Donahew",
+          "url": "https://open.spotify.com/artist/4bbloxL2d1IeYwuT2eIgib"
+        }
+      ],
+      "duration_ms": 193440,
+      "name": "He Ain't a Cowboy",
+      "url": "https://open.spotify.com/track/696dr7CxLuSxj52kQhCmEV"
+    },
+    {
+      "added_at": "2026-10-23 02:50:18",
+      "album": {
         "name": "Undone: A Musicfest Tribute to Robert Earl Keen",
         "url": "https://open.spotify.com/album/5K3zDZeAo4tTGKqEmRyJN2"
       },
@@ -1547,22 +1563,6 @@
       "duration_ms": 376146,
       "name": "Shades of Gray",
       "url": "https://open.spotify.com/track/33CVbDlfnTJa8Fb78HZMLe"
-    },
-    {
-      "added_at": "2026-10-23 02:50:18",
-      "album": {
-        "name": "He Ain't a Cowboy",
-        "url": "https://open.spotify.com/album/1EJPMuvwOyopFUq730Zjv0"
-      },
-      "artists": [
-        {
-          "name": "Casey Donahew",
-          "url": "https://open.spotify.com/artist/4bbloxL2d1IeYwuT2eIgib"
-        }
-      ],
-      "duration_ms": 193440,
-      "name": "He Ain't a Cowboy",
-      "url": "https://open.spotify.com/track/696dr7CxLuSxj52kQhCmEV"
     },
     {
       "added_at": "2026-10-23 02:50:18",

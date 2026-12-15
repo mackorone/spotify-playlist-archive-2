@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 
 > Brand new music from Pa Salieu, JADE ft\. Lara Raj, Justice ft\. Djo, Bring Me The Horizon and more!
 
-[Spotify](https://open.spotify.com/user/spotify) - 1,040,287 likes - 77 songs - 4 hr 22 min
+[Spotify](https://open.spotify.com/user/spotify) - 1,040,164 likes - 77 songs - 4 hr 22 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX4W3aJJYCDfV.md) - [plain]
 | 29 | [Y/N](https://open.spotify.com/track/3GwL3iySQSWxffCXenFqcN) | [Elle Coves](https://open.spotify.com/artist/3Hey7RF0bxnjPP8IEXmPRa) | [SECONDHAND SMOKE \(DELUXE\)](https://open.spotify.com/album/1XHPA0KCPhJ9gqAsZ6FyQV) | 3:53 |
 | 30 | [NOT DONE YET](https://open.spotify.com/track/4KennPL81X3O5OM0HyL9Eh) | [Tkandz](https://open.spotify.com/artist/4Uwx6qzRn0kA9sz6cCDpBO) | [NOT DONE YET](https://open.spotify.com/album/5JBeoAwfsMCOlBvb8VWyhY) | 2:25 |
 | 31 | [Out of Time](https://open.spotify.com/track/2FSIq6NPqWuxFA3PcYQ4bd) | [Roosevelt](https://open.spotify.com/artist/4AQrqVz6BYwy29iMxcGtx7) | [Out of Time](https://open.spotify.com/album/7dI5ylJAXD8DmLeBlhOcMp) | 4:13 |
-| 32 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 1:56 |
+| 32 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 2:00 |
 | 33 | [violet](https://open.spotify.com/track/4NmxyqCq0n9Y4wW9GMSjjD) | [kaeto](https://open.spotify.com/artist/49haq8aaaDI1pXbY1XcQaK) | [violet](https://open.spotify.com/album/0wpUWsQGu2pUhOwWgt5bXt) | 2:41 |
 | 34 | [Somebody Waits](https://open.spotify.com/track/2AMAkJDNTnjnybeURXShEo) | [Serebii](https://open.spotify.com/artist/7JKAIlZcxCK8hSIHiSp4ms) | [Somebody Waits](https://open.spotify.com/album/5sHRMBajbVfaiIzdBqPVJF) | 2:14 |
 | 35 | [Grown Ups](https://open.spotify.com/track/1JKUNlngdTq17tpFvqU6hj) | [Kojaque](https://open.spotify.com/artist/3ZHJIsD3uMwwjXlSpDzPtY) | [Grown Ups](https://open.spotify.com/album/3jwmxiR1FURsg3sTG2tTq2) | 4:26 |

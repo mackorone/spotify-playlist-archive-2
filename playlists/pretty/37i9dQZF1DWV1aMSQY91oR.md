@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 
 > The latest in hip\-hop, refreshed weekly\. Cover: Wale
 
-[Spotify](https://open.spotify.com/user/spotify) - 24,575 likes - 49 songs - 2 hr 26 min
+[Spotify](https://open.spotify.com/user/spotify) - 24,593 likes - 49 songs - 2 hr 26 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWV1aMSQY91oR.md) - [plain]
 | 14 | [WHO GON STOP MEEEEEE](https://open.spotify.com/track/3s56px823A8E7Bdqymhv2z) | [Lay Bankz](https://open.spotify.com/artist/4OVbrPbhvK46A1uXTU1u5F) | [WHO GON STOP MEEEEEE](https://open.spotify.com/album/5jB29ywELih68nKfAhGTuV) | 1:53 |
 | 15 | [Lump Sums](https://open.spotify.com/track/2UkPc0nbVKC2b2dPxTjtHa) | [Ro$ama](https://open.spotify.com/artist/6sacEP77oivRMuZRlOuSCr) | [Lump Sums](https://open.spotify.com/album/7c6EkRHDvA3RQUgbxkPCYE) | 2:01 |
 | 16 | [DONCHELLA](https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4) | [Don Toliver](https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs) | [NITROUS](https://open.spotify.com/album/6S8YuuASEAxf41coi4TD1x) | 2:52 |
-| 17 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 1:56 |
+| 17 | [Tipsy](https://open.spotify.com/track/4iPojRHF0nICk2d2ZNdxzG) | [Ndotz](https://open.spotify.com/artist/5HK6QtizXJzCmoYTkvFRik) | [Tipsy](https://open.spotify.com/album/0rxBiNu8ce9DGngm0kM0gC) | 2:00 |
 | 18 | [LIFETIME](https://open.spotify.com/track/2yYxn5L2D4L7FrPTAdDvy4) | [M Huncho](https://open.spotify.com/artist/491U1PrV1EoQuhM0aUCn9r) | [LIFETIME](https://open.spotify.com/album/76gBx5vYxMTw89AsHGkon5) | 3:30 |
 | 19 | [Zert](https://open.spotify.com/track/6JariqfP6p7On7o6EqVFJV) | [Lil Eazzyy](https://open.spotify.com/artist/0rpUnzu4JIoRkKkGvdcm7b) | [Zert](https://open.spotify.com/album/5JDprNvZp03WQg2UWQvgBK) | 1:51 |
 | 20 | [Cookin \(from GTAVI: The Album\)](https://open.spotify.com/track/1tKZXXx3Fs2kcadD5JXJDT) | [21 Savage](https://open.spotify.com/artist/1URnnhqYAYcrqrcwql10ft), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1) | [Cookin \(from GTAVI: The Album\)](https://open.spotify.com/album/3OURDHGXmsYZHtOV0z7V2n) | 2:42 |

@@ -4,7 +4,7 @@
 
 > The best new tracks in metal, hard rock, and all things heavy\. Cover: Silent Planet
 
-13,114 songs - 36 day 4 hr 14 min
+13,115 songs - 36 day 4 hr 17 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -10454,6 +10454,7 @@
 | [Supernova](https://open.spotify.com/track/68GSq0OF8fFf2Rr1x7L6pU) | [Convictions](https://open.spotify.com/artist/0PNbGkwlV3farYnmoojYAY) | [Supernova](https://open.spotify.com/album/37QDTKCnxiho0NmQc8sPNG) | 3:17 | 2022-03-03 | 2022-03-11 |
 | [Supernova](https://open.spotify.com/track/2gMRPkCqwH7ckgzFfjAF3d) | [Future Palace](https://open.spotify.com/artist/4QnuZOyl4C9d1keyOZXJ21) | [Supernova](https://open.spotify.com/album/6JI4VtCLlJMIu3SPyxsJsc) | 4:06 | 2026-03-27 | 2026-04-11 |
 | [Supernova](https://open.spotify.com/track/3WHpMe1hL4mfIWPlZCz3n5) | [Mirrorcell](https://open.spotify.com/artist/18MQzgqh7Afpja2i3phf4j) | [Supernova](https://open.spotify.com/album/0dOxzhu5qpGe2QltD1ZOpU) | 3:05 | 2026-01-16 | 2026-02-07 |
+| [Supernova](https://open.spotify.com/track/0pYkaH8njdmlNFsnQOsKS7) | [Rise Of The Northstar](https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K) | [Supernova](https://open.spotify.com/album/6JwFLBHuu9kqWlotUuroql) | 3:09 | 2026-12-15 |  |
 | [Supernova](https://open.spotify.com/track/7KHxLI6OXYV6unrPAedC6E) | [Tungsten](https://open.spotify.com/artist/529eA6ZaD8bWorDonM2wnm) | [Ashes](https://open.spotify.com/album/5I1v7LeFFrkwOqeMl3oiRm) | 3:36 | 2026-10-09 | 2026-11-06 |
 | [Superposition](https://open.spotify.com/track/1zrn0G2L0m0gB2AOIUy1xN) | [Night Rider](https://open.spotify.com/artist/29W0B4U3bPj5wvrH5gv3Y6) | [Fatebringer](https://open.spotify.com/album/6BC3cXdhcgzx4cZhp74KJM) | 4:12 | 2026-11-20 |  |
 | [Superseptic](https://open.spotify.com/track/1eOBE5vOC9SLcT5YfUDG5a) | [Medeia](https://open.spotify.com/artist/5KNeODkE372TZMRiUB78YN) | [Superseptic](https://open.spotify.com/album/2KyQBmQv7jnzLz3rvdQCUU) | 4:04 | 2023-08-25 | 2023-09-02 |

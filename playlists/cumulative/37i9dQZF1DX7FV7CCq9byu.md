@@ -4,7 +4,7 @@
 
 > Det bästa från svensk & internationell pop.
 
-2,134 songs - 4 day 13 hr 36 min
+2,135 songs - 4 day 13 hr 40 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1758,6 +1758,7 @@
 | [Sugar High](https://open.spotify.com/track/4wAijWh2EQSASiQUblhC4h) | [FELICIA](https://open.spotify.com/artist/5KR7k79pkoPeGdMcv4DLOa) | [Sugar High](https://open.spotify.com/album/4l5nhLF57bPawn8SR6lwrt) | 2:30 | 2025-10-23 | 2026-01-30 |
 | [Sugar Rush](https://open.spotify.com/track/3krZVf9fIPf6Y2aY8anw4I) | [Marcus & Martinus](https://open.spotify.com/artist/3N4FiTxpPQRsrihmTMN349) | [The Room](https://open.spotify.com/album/3o3VckqNsLIIwlZkBcR9Yt) | 2:20 | 2025-11-13 | 2026-01-30 |
 | [Summer](https://open.spotify.com/track/0tEhECI70FisYPPYoa8JXL) | [Felix Sandman](https://open.spotify.com/artist/2M6dCv6FDYMum9nPnNB5Vy) | [Sandy Karlo](https://open.spotify.com/album/5E7azXTKV0H4jWRXyG4aMZ) | 5:04 | 2024-06-27 | 2024-08-02 |
+| [Summer Is A State of Mind](https://open.spotify.com/track/6RUoZKdOqUib3POoMx3H9I) | [Bebe Rexha](https://open.spotify.com/artist/64M6ah0SkkRsnPGtGiRAbb) | [DIRTY BLONDE: CHEMICAL CUT](https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90) | 3:17 | 2026-12-14 |  |
 | [Summer Uptown](https://open.spotify.com/track/7t98lQEVYPP58rkubC03Mh) | [jasontheween](https://open.spotify.com/artist/56z8RFFEGWfUFHzvgv70SB), [d4vd](https://open.spotify.com/artist/5y8tKLUfMvliMe8IKamR32) | [Summer Uptown](https://open.spotify.com/album/085rPTSE58Xz9xAUYcfVeZ) | 2:35 | 2025-07-15 | 2025-09-12 |
 | [Summer You Were Mine](https://open.spotify.com/track/6B9XMxOKopfYkBKwA8cPtb) | [STELLA LEFTY](https://open.spotify.com/artist/6hp2uD84OrQ3u3ukmTjLz2) | [Long Way Home](https://open.spotify.com/album/0inYFsNCyffdWte267wXRW) | 3:07 | 2026-08-20 | 2026-11-06 |
 | [summer's over](https://open.spotify.com/track/5wYir3d6YNNpx1UbxvUflI) | [finnjävel](https://open.spotify.com/artist/5YQtvxTvGSShjMTOMyCuPT) | [marras](https://open.spotify.com/album/06o26IQYKAtsLaMQmVpKst) | 3:27 | 2026-12-10 |  |

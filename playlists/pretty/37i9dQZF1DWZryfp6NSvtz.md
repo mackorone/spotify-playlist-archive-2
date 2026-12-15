@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 
 > The best new rock & alternative tracks every week\. Cover: Letdown.
 
-[Spotify](https://open.spotify.com/user/spotify) - 959,752 likes - 206 songs - 11 hr 53 min
+[Spotify](https://open.spotify.com/user/spotify) - 959,787 likes - 206 songs - 11 hr 53 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWZryfp6NSvtz.md) - [plain]
 | 6 | [The Night's Coming \(feat\. Djo\)](https://open.spotify.com/track/7cIQ25VGsRz0R8mMPJlTX5) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Djo](https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm) | [Grand Theft Auto VI: The Album \(Deluxe Edition\)](https://open.spotify.com/album/2TvymMflJX5hNrLGnah8sj) | 4:18 |
 | 7 | [Blue Light](https://open.spotify.com/track/1ce6nybXxOc4uY8uh60l37) | [Dead Man's Bones](https://open.spotify.com/artist/66uU7VPJQ8eC06LAZyqYYk) | [Blue Light](https://open.spotify.com/album/3UaE6faHCkOnMiOozGjl7P) | 5:11 |
 | 8 | [Every Teardrop Cried](https://open.spotify.com/track/37CmL3YRIoYs2e6ln09wC1) | [The Flaming Lips](https://open.spotify.com/artist/16eRpMNXSQ15wuJoeqguaB) | [Every Teardrop Cried](https://open.spotify.com/album/5XmDUegwL4LKc3rM4s9ZZW) | 3:53 |
-| 9 | [Oklahoma](https://open.spotify.com/track/5VGPmilSP6Bm22JJ9kK5YM) | [Billy Joel](https://open.spotify.com/artist/6zFYqv1mOsgBRQbae3JJ9e) | [Turnstiles \(50th Anniversary Edition\)](https://open.spotify.com/album/1Q162t1eYPTGNMMeIlPLKg) | 2:32 |
+| 9 | [Oklahoma \- Piano/Vocal Demo, 1975](https://open.spotify.com/track/5VGPmilSP6Bm22JJ9kK5YM) | [Billy Joel](https://open.spotify.com/artist/6zFYqv1mOsgBRQbae3JJ9e) | [Turnstiles \(50th Anniversary Edition\)](https://open.spotify.com/album/1Q162t1eYPTGNMMeIlPLKg) | 2:32 |
 | 10 | [Our Secrets Are the Same](https://open.spotify.com/track/0T1xmhqLl2me9D6lR9pORI) | [Simple Minds](https://open.spotify.com/artist/6hN9F0iuULZYWXppob22Aj) | [Our Secrets Are the Same](https://open.spotify.com/album/4o6hszY6wUiutyKcpjC8hl) | 3:26 |
 | 11 | [The Fly](https://open.spotify.com/track/0rKlpJ1JvbLLTZAe6SwDjB) | [GIFT](https://open.spotify.com/artist/1dwirHaSjsKJUYDHgvl2op) | [The Fly](https://open.spotify.com/album/0FqzCHn0bNaErmUchAKSAn) | 3:46 |
 | 12 | [mourning dove](https://open.spotify.com/track/79wfmXXYCZDWtDULz8o3Bs) | [smush](https://open.spotify.com/artist/0X7rdOQMhW5OjD3cdxdEoU) | [mourning dove](https://open.spotify.com/album/2znsxXbU28NEM0vqMUHy4R) | 3:24 |

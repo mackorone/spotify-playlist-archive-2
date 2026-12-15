@@ -1,6 +1,6 @@
 {
   "description": "viral, trend ve y\u00fckselenler. Kapak: Eypio",
-  "num_followers": 588729,
+  "num_followers": 588834,
   "original_name": "trend 2026",
   "owner": {
     "name": "Spotify",
@@ -743,6 +743,22 @@
     {
       "added_at": "2026-11-30 13:44:43",
       "album": {
+        "name": "SON",
+        "url": "https://open.spotify.com/album/7wyy2xEHw9Wl5xZoQ6Qd80"
+      },
+      "artists": [
+        {
+          "name": "Baneva",
+          "url": "https://open.spotify.com/artist/19YsBPYDyAmKbcFoor4W4e"
+        }
+      ],
+      "duration_ms": 160563,
+      "name": "SON",
+      "url": "https://open.spotify.com/track/0pYQmBtGKPpzKvJgStaIvO"
+    },
+    {
+      "added_at": "2026-11-30 13:44:43",
+      "album": {
         "name": "Barabelli",
         "url": "https://open.spotify.com/album/5d0ZCY01UgbK05fE9XqRWz"
       },
@@ -799,22 +815,6 @@
       "duration_ms": 140935,
       "name": "Noldu B\u00f6yle",
       "url": "https://open.spotify.com/track/0Yhn2lIPjySylxMkmHuBIW"
-    },
-    {
-      "added_at": "2026-11-30 13:44:43",
-      "album": {
-        "name": "SON",
-        "url": "https://open.spotify.com/album/7wyy2xEHw9Wl5xZoQ6Qd80"
-      },
-      "artists": [
-        {
-          "name": "Baneva",
-          "url": "https://open.spotify.com/artist/19YsBPYDyAmKbcFoor4W4e"
-        }
-      ],
-      "duration_ms": 160563,
-      "name": "SON",
-      "url": "https://open.spotify.com/track/0pYQmBtGKPpzKvJgStaIvO"
     },
     {
       "added_at": "2026-11-30 13:44:43",

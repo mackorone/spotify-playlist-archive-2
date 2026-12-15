@@ -4,7 +4,7 @@
 
 > Level up your gaming with the best copyright\-free music from NCS \(NoCopyrightSounds\)\. Epic EDM, electronic anthems, bass and high\-energy tracks for gaming videos, YouTube, Twitch streams and more\. Updated regularly with fresh releases and fan favourites\. 🎮
 
-618 songs - 1 day 7 hr 59 min
+619 songs - 1 day 8 hr 4 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -474,6 +474,7 @@
 | [Sinister](https://open.spotify.com/track/47jlkzOh5cN2vx7KalJNq2) | [MADZI](https://open.spotify.com/artist/3TfYPq0TUpyzE2QR4iEU8K), [SVRT](https://open.spotify.com/artist/0IMi6kEmTfnK7LylEoy59Z), [Chilly](https://open.spotify.com/artist/68XjmGeWauzvqJuWYMuxtA) | [Sinister](https://open.spotify.com/album/6yfgwVSUIZSjucIHjFtKT5) | 2:55 | 2026-11-22 | 2026-12-03 |
 | [Sinister](https://open.spotify.com/track/5UJe4xKCeK9LshHzyoxMmy) | [MADZI](https://open.spotify.com/artist/3TfYPq0TUpyzE2QR4iEU8K), [SVRT](https://open.spotify.com/artist/0IMi6kEmTfnK7LylEoy59Z), [Chilly](https://open.spotify.com/artist/68XjmGeWauzvqJuWYMuxtA) | [Sinister](https://open.spotify.com/album/2FGXfyoyL7GtjF6Gu69b9e) | 2:55 | 2023-08-10 | 2026-11-23 |
 | [Sirens](https://open.spotify.com/track/6FVWvpApDE9hSbWDcPhfb3) | [More Plastic](https://open.spotify.com/artist/2pTv3pLM9Cw3tblbBHOAzN), [Amber Jay](https://open.spotify.com/artist/7DLxDPwjWekXl5meKBu2Ob) | [Sirens](https://open.spotify.com/album/4y1FYMRG7RWebnQuACdKDw) | 4:34 | 2025-06-19 |  |
+| [Six Stars](https://open.spotify.com/track/3SwLmit6QkH6buep1gHriS) | [Amilo](https://open.spotify.com/artist/1cMBpidEskz6waBghKPWUZ) | [Six Stars](https://open.spotify.com/album/0gUZ7EnIUOX5LmAxSF1fsD) | 4:55 | 2026-12-15 |  |
 | [SKY BRI](https://open.spotify.com/track/1coVU0d7tAtEfvfT6Oatwy) | [ALVYN](https://open.spotify.com/artist/3lS0YzBEO1IglsFgrAMSrE), [Jstn Dmnd](https://open.spotify.com/artist/3apiGaGR4luHv38fTEw0I2) | [SKY BRI](https://open.spotify.com/album/4NtUUouJ4lRqrju5xQXShZ) | 1:47 | 2023-08-10 | 2023-12-09 |
 | [Sky Verse](https://open.spotify.com/track/0gcif66qXbBzhRE4WAphwE) | [Lieless](https://open.spotify.com/artist/3AVDMWWNOYjcp2mtGLdM9C), [Luuna](https://open.spotify.com/artist/24CTvD1KOZbbAcoeuc4V3S), [Yarimov](https://open.spotify.com/artist/2mNRczRlW0G5nkWtpMm1aM) | [Sky Verse](https://open.spotify.com/album/2Sr8DfdKGH2cSl7AfdBvgm) | 1:41 | 2025-07-24 |  |
 | [SLASH](https://open.spotify.com/track/6fYk1h3xgXatisxwR5G77O) | [Tokyo Machine](https://open.spotify.com/artist/3bwENxqj9nhaAI3fsAwmv9) | [SLASH](https://open.spotify.com/album/5ml9nZdFPLJdUdWT8nf0Dx) | 4:11 | 2022-10-28 | 2023-08-11 |

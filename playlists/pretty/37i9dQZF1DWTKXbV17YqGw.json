@@ -1,6 +1,6 @@
 {
   "description": "2026 Detty December anthems selected by Spotify editors. \nCover: TxC",
-  "num_followers": 37931,
+  "num_followers": 37933,
   "original_name": "Songs of Detty December 2026",
   "owner": {
     "name": "Spotify",
@@ -299,6 +299,22 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
+        "name": "Me Gan Gan",
+        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
+      },
+      "artists": [
+        {
+          "name": "EF Moon",
+          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
+        }
+      ],
+      "duration_ms": 141762,
+      "name": "Me Gan Gan",
+      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
         "name": "Jogodo",
         "url": "https://open.spotify.com/album/5X7g2w1hllfIhYhbyMSLpx"
       },
@@ -359,22 +375,6 @@
       "duration_ms": 155441,
       "name": "GTA",
       "url": "https://open.spotify.com/track/188ZcI2wLxV91ppTH0dkNk"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
-        "name": "Me Gan Gan",
-        "url": "https://open.spotify.com/album/2QlestZIkkfUAdgsnEnPH0"
-      },
-      "artists": [
-        {
-          "name": "EF Moon",
-          "url": "https://open.spotify.com/artist/0fFQ89LOIU2Bc8bRacEyv9"
-        }
-      ],
-      "duration_ms": 141762,
-      "name": "Me Gan Gan",
-      "url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -703,22 +703,6 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
-        "name": "Starrgirl",
-        "url": "https://open.spotify.com/album/2xLmXWgnyK0bUBoqq17Mma"
-      },
-      "artists": [
-        {
-          "name": "Ayra Starr",
-          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
-        }
-      ],
-      "duration_ms": 126338,
-      "name": "Dangerous",
-      "url": "https://open.spotify.com/track/7dk2sVgiQzXyEp0VjlQbQS"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
         "name": "SNOKONOKO",
         "url": "https://open.spotify.com/album/2ZoXRaK0N0KUTGH6L23CBp"
       },
@@ -739,6 +723,22 @@
       "duration_ms": 399314,
       "name": "SNOKONOKO",
       "url": "https://open.spotify.com/track/1F6HMPZd1izYjwGoFsh7Ny"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
+        "name": "Starrgirl",
+        "url": "https://open.spotify.com/album/2xLmXWgnyK0bUBoqq17Mma"
+      },
+      "artists": [
+        {
+          "name": "Ayra Starr",
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        }
+      ],
+      "duration_ms": 126338,
+      "name": "Dangerous",
+      "url": "https://open.spotify.com/track/7dk2sVgiQzXyEp0VjlQbQS"
     },
     {
       "added_at": "2026-12-14 00:01:30",
@@ -895,6 +895,22 @@
     {
       "added_at": "2026-12-14 00:01:30",
       "album": {
+        "name": "Alusa Continua",
+        "url": "https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K"
+      },
+      "artists": [
+        {
+          "name": "Bien",
+          "url": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
+        }
+      ],
+      "duration_ms": 199615,
+      "name": "I'll Be Okay",
+      "url": "https://open.spotify.com/track/3iEeNYIyBFyyEm4VziydNz"
+    },
+    {
+      "added_at": "2026-12-14 00:01:30",
+      "album": {
         "name": "Dont Come Too Close II",
         "url": "https://open.spotify.com/album/3VtifBX5zk5yli3yDvvuAR"
       },
@@ -919,22 +935,6 @@
       "duration_ms": 186932,
       "name": "Dont Come Too Close II",
       "url": "https://open.spotify.com/track/5FRl2U5EK7qeGnuDT6g2cE"
-    },
-    {
-      "added_at": "2026-12-14 00:01:30",
-      "album": {
-        "name": "Alusa Continua",
-        "url": "https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K"
-      },
-      "artists": [
-        {
-          "name": "Bien",
-          "url": "https://open.spotify.com/artist/2zhossaaVN2pXg5p8o101X"
-        }
-      ],
-      "duration_ms": 199615,
-      "name": "I'll Be Okay",
-      "url": "https://open.spotify.com/track/3iEeNYIyBFyyEm4VziydNz"
     },
     {
       "added_at": "2026-12-14 00:01:30",

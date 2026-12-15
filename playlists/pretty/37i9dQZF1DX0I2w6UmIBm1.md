@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX0I2w6UmIBm1.md) - [plain]
 
 > Uplift your spirit with these faith\-filled folk melodies\. Cover: Josiah Queen
 
-[Spotify](https://open.spotify.com/user/spotify) - 42,039 likes - 90 songs - 5 hr 24 min
+[Spotify](https://open.spotify.com/user/spotify) - 42,077 likes - 90 songs - 5 hr 24 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [out of breath](https://open.spotify.com/track/54REGEH2eXUz959sUIEmwb) | [Josiah Queen](https://open.spotify.com/artist/7yAymwuYh9RcpX84GSNIq2) | [Damascus Road](https://open.spotify.com/album/4X7OVZ40bdXlArLiO2PYUY) | 2:44 |
-| 2 | [I GOT A NAME](https://open.spotify.com/track/0b7xYn9Wy5pMXkz6ive9Db) | [LOST & FOUND](https://open.spotify.com/artist/1r7O3OhNTysGMbMIsfuvPo), [Lazarus](https://open.spotify.com/artist/2Pm2JjhgSgtwuy1obYgrFK) | [I GOT A NAME](https://open.spotify.com/album/1kUeH0Dkpj7ynQWvDXfVoW) | 2:29 |
+| 2 | [I GOT A NAME](https://open.spotify.com/track/0b7xYn9Wy5pMXkz6ive9Db) | [LOST & FOUND](https://open.spotify.com/artist/1r7O3OhNTysGMbMIsfuvPo), [Lazarus.](https://open.spotify.com/artist/27gsjOcm2Wotf5tjkiRPRj) | [I GOT A NAME](https://open.spotify.com/album/1kUeH0Dkpj7ynQWvDXfVoW) | 2:29 |
 | 3 | [Perfect Grounds](https://open.spotify.com/track/5lRwWcKUbP7cQBILfSRFp5) | [Alex Jude](https://open.spotify.com/artist/7aO4PyqL8ghobpK0yhtol6) | [Perfect Grounds](https://open.spotify.com/album/2Eu8sYU3FIVioqGKn6q91E) | 4:01 |
 | 4 | [Thank You For My Whole Life](https://open.spotify.com/track/4NPP9gTDmgs8mg5roPeQTG) | [CAIN](https://open.spotify.com/artist/2XDaX0gxzE4eCXjPPAREEq) | [Thank You For My Whole Life](https://open.spotify.com/album/6sgOLs6PlF2tk2GH4stsyQ) | 3:52 |
 | 5 | [This Is Not The End \- Live From Cannery Hall](https://open.spotify.com/track/14NrX36sdViRXIQzaL2u4k) | [The Gray Havens](https://open.spotify.com/artist/4gzyIFii6fWdCiLsP0bocC) | [This Is Not The End \(Live From Cannery Hall\)](https://open.spotify.com/album/3EdMVKKQxZvb52m01NxE63) | 4:43 |

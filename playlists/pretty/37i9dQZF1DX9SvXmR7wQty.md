@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 
 > Du neuf, du bon, du  <a href="https://open.spotify.com/genre/0JQ5DAqbMKFAH7OEQjCEex">franco</a> !  avec Carbonne, Manu Chao, SCH, GIMS, Vacra, Lara Fabian, Mylène Farmer, et plus!
 
-[Spotify](https://open.spotify.com/user/spotify) - 48,329 likes - 101 songs - 5 hr 0 min
+[Spotify](https://open.spotify.com/user/spotify) - 48,323 likes - 101 songs - 5 hr 0 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -108,6 +108,6 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX9SvXmR7wQty.md) - [plain]
 | 98 | [La guitare de mon papa](https://open.spotify.com/track/0VNfCvXwQKCCl4ZoHmuFkW) | [Linh](https://open.spotify.com/artist/15h1AB4jpLCdXLZNT7glWj) | [Boîte à musique \(Édition précieuse\)](https://open.spotify.com/album/57vRmWJ8bcQHHta826TCA7) | 3:24 |
 | 99 | [Loin de la ville](https://open.spotify.com/track/1CQlsWUaLSW3al3yiTdMzY) | [MATHILDE](https://open.spotify.com/artist/0LcXDxH8dn2AGnkDPFIdW1) | [Loin de la ville](https://open.spotify.com/album/4CbHx94ju5KRFIXv9vdgLC) | 3:07 |
 | 100 | [NTM](https://open.spotify.com/track/5oxLK8tBYwvuQ97L4C04m9) | [Fallon](https://open.spotify.com/artist/4KnnkSpgIiaRMmXO8qq18I) | [NTM](https://open.spotify.com/album/79NXXuDa8wcWC6qN7GmDLB) | 2:39 |
-| 101 | [Poupée](https://open.spotify.com/track/0FPpA61u29HXUfFN7eXyrK) | [Lenaïg](https://open.spotify.com/artist/7LBRgobZF7IvkSKljcuGDb) | [Reine des drames](https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU) | 2:41 |
+| 101 | [Poupée](https://open.spotify.com/track/0FPpA61u29HXUfFN7eXyrK) | [Lenaïg](https://open.spotify.com/artist/7LBRgobZF7IvkSKljcuGDb) | [Reine des Drames](https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU) | 2:41 |
 
 Snapshot ID: `AAAAAKo0mFDtUzNvFaVtGmEeyOvQtTe+`

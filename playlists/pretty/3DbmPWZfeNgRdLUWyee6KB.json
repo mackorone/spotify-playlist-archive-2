@@ -6,7 +6,7 @@
     "name": "Monnison",
     "url": "https://open.spotify.com/user/7c37cevjdgq8d2gvhiqat37ss"
   },
-  "snapshot_id": "AAAaZjJhOKbDxYBCK0LkF4uinlRekjyw",
+  "snapshot_id": "AAAab6EkL51mYNj/nsX/jpJiUaxSL+IH",
   "tracks": [
     {
       "added_at": "2026-09-19 10:09:33",
@@ -39,6 +39,22 @@
       "duration_ms": 236233,
       "name": "It's Alright Even If",
       "url": "https://open.spotify.com/track/4zqgAxKsae14N9Nv2huK2d"
+    },
+    {
+      "added_at": "2026-12-15 17:40:55",
+      "album": {
+        "name": "Gravity",
+        "url": "https://open.spotify.com/album/5zpSFgUijjLJkzPDcmT3kr"
+      },
+      "artists": [
+        {
+          "name": "Matthew S",
+          "url": "https://open.spotify.com/artist/57ZTe0YAuhG04dtH42nM1Y"
+        }
+      ],
+      "duration_ms": 179147,
+      "name": "Gravity",
+      "url": "https://open.spotify.com/track/3z0axnRMfE38kdavIHBtXP"
     },
     {
       "added_at": "2026-09-19 10:08:42",
@@ -2219,6 +2235,134 @@
       "duration_ms": 227773,
       "name": "Song for Someone",
       "url": "https://open.spotify.com/track/5HY6G81aVzBYem3oCy9YC3"
+    },
+    {
+      "added_at": "2026-12-15 06:54:26",
+      "album": {
+        "name": "Christmas Moon (Radio Edit)",
+        "url": "https://open.spotify.com/album/3NlpjpScrw5Os5u3d6bcUx"
+      },
+      "artists": [
+        {
+          "name": "Mare E Sheehan",
+          "url": "https://open.spotify.com/artist/7AoXGlS8YP1Kf2HtjAJmAW"
+        }
+      ],
+      "duration_ms": 189035,
+      "name": "Christmas Moon - Radio Edit",
+      "url": "https://open.spotify.com/track/3e7mgo580nE0e4umNnkko9"
+    },
+    {
+      "added_at": "2026-12-15 06:54:29",
+      "album": {
+        "name": "\u015eafak Hanesinin A\u011f\u0131d\u0131",
+        "url": "https://open.spotify.com/album/7LaIOC9uXIfO75Jyyqyb3Y"
+      },
+      "artists": [
+        {
+          "name": "Smile Dawn",
+          "url": "https://open.spotify.com/artist/6AyJiWjRpLlU9bqvkRJaHG"
+        }
+      ],
+      "duration_ms": 182400,
+      "name": "\u015eafak Hanesinin A\u011f\u0131d\u0131",
+      "url": "https://open.spotify.com/track/6GQ3WqUWxAQRV4b1JjJhFv"
+    },
+    {
+      "added_at": "2026-12-15 06:54:38",
+      "album": {
+        "name": "Narbe (Offizielle Deutsche Version)",
+        "url": "https://open.spotify.com/album/1tGmcXuoc4cCYI6zL7N2X2"
+      },
+      "artists": [
+        {
+          "name": "Jesse",
+          "url": "https://open.spotify.com/artist/5nsgTvyEmAyvWJjmxprVt6"
+        }
+      ],
+      "duration_ms": 194074,
+      "name": "Narbe",
+      "url": "https://open.spotify.com/track/344RvUGYSxD4rX29Hb7tmG"
+    },
+    {
+      "added_at": "2026-12-15 06:54:40",
+      "album": {
+        "name": "01/08/90, Live at Casa Nel Parco, Sassuolo (MO)",
+        "url": "https://open.spotify.com/album/0a45SBO55liysOAY6HyWdA"
+      },
+      "artists": [
+        {
+          "name": "Joy Age",
+          "url": "https://open.spotify.com/artist/3yU3XrikaFfJW2OlIkkvtk"
+        }
+      ],
+      "duration_ms": 176332,
+      "name": "Noie Vaganti - Live",
+      "url": "https://open.spotify.com/track/1ImNrhIccfruRnNN9pzU1g"
+    },
+    {
+      "added_at": "2026-12-15 06:54:53",
+      "album": {
+        "name": "Self-Control",
+        "url": "https://open.spotify.com/album/2u2JwXBxm1KtF3fcSal9X0"
+      },
+      "artists": [
+        {
+          "name": "Leo Foz",
+          "url": "https://open.spotify.com/artist/0VcS8qkGSqi4wqIqt2Yljh"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "I Miss Who I Was",
+      "url": "https://open.spotify.com/track/1bTcjBQp7AiDluuyOsVvjG"
+    },
+    {
+      "added_at": "2026-12-15 06:54:54",
+      "album": {
+        "name": "Lace",
+        "url": "https://open.spotify.com/album/2VJgOvU3YKXRJBj0ljXDEK"
+      },
+      "artists": [
+        {
+          "name": "Ali Lamb",
+          "url": "https://open.spotify.com/artist/4CakYCPxIEld69PdaVASvt"
+        }
+      ],
+      "duration_ms": 235684,
+      "name": "Lace",
+      "url": "https://open.spotify.com/track/1Gfq7Y0Nqrd4nexTwLC1xe"
+    },
+    {
+      "added_at": "2026-12-15 13:07:54",
+      "album": {
+        "name": "GUAPO (Radio Edit)",
+        "url": "https://open.spotify.com/album/6JcT673hLRCqZNSg8v7BzJ"
+      },
+      "artists": [
+        {
+          "name": "MONOBERMUDO",
+          "url": "https://open.spotify.com/artist/3LMo7RbDhqPnuLwtfGQihv"
+        }
+      ],
+      "duration_ms": 196149,
+      "name": "GUAPO - Radio Edit",
+      "url": "https://open.spotify.com/track/0ozl3PvxdHWohfjCKZhSeO"
+    },
+    {
+      "added_at": "2026-12-15 13:07:56",
+      "album": {
+        "name": "Si\u00e9ntete bien",
+        "url": "https://open.spotify.com/album/2Sf6ysfBkEfJYSKG4XCWh4"
+      },
+      "artists": [
+        {
+          "name": "LuzAzuL",
+          "url": "https://open.spotify.com/artist/0zQiZWTwq8iqanSdpFSi5I"
+        }
+      ],
+      "duration_ms": 236000,
+      "name": "Si\u00e9ntete bien",
+      "url": "https://open.spotify.com/track/2DgQem0PHBaeS2SeNs3nAa"
     }
   ],
   "unique_name": "New Indie Music",

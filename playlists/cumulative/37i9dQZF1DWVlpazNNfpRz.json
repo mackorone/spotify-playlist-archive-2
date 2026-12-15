@@ -151,6 +151,32 @@
     },
     {
       "album": {
+        "name": "Antaratma",
+        "url": "https://open.spotify.com/album/3GPIrRFJi6HDVVOr3Z38xn"
+      },
+      "artists": [
+        {
+          "name": "Nico Parga",
+          "url": "https://open.spotify.com/artist/1ah3rkTMCdKDGtshxvCUyo"
+        },
+        {
+          "name": "David Lopez",
+          "url": "https://open.spotify.com/artist/293KGMp3aKVQ5JmyVt8VIb"
+        },
+        {
+          "name": "Lobo DJ",
+          "url": "https://open.spotify.com/artist/5Xh26GZCsLrQ5Gzi6Cz0jR"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 348392,
+      "name": "Antaratma",
+      "url": "https://open.spotify.com/track/1gOSfRP6YlVHcRbKR8ph1H"
+    },
+    {
+      "album": {
         "name": "ANUEL CON KAROL",
         "url": "https://open.spotify.com/album/013rm1MUOcX2rHjpWKhNZV"
       },
@@ -166,7 +192,7 @@
       ],
       "date_added": "2026-08-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 190524,
       "name": "ANUEL CON KAROL",
       "url": "https://open.spotify.com/track/1kdQcY7axkvhUdt4YaAz2I"
@@ -302,7 +328,7 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 170625,
       "name": "Bailame",
       "url": "https://open.spotify.com/track/7omD0weGgQdnJ56hgvBacG"
@@ -328,6 +354,24 @@
       "duration_ms": 262786,
       "name": "Bailar Contigo - Leeb Remix",
       "url": "https://open.spotify.com/track/0otkSHy1PB1Ycymx0wOrBk"
+    },
+    {
+      "album": {
+        "name": "Bogota",
+        "url": "https://open.spotify.com/album/4OjILe6cbdJkNWdeYXSYb4"
+      },
+      "artists": [
+        {
+          "name": "Nico Parga",
+          "url": "https://open.spotify.com/artist/1ah3rkTMCdKDGtshxvCUyo"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 325176,
+      "name": "Bogota",
+      "url": "https://open.spotify.com/track/7m7MRLSvZqGfIIlEX3VabR"
     },
     {
       "album": {
@@ -510,7 +554,7 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 163134,
       "name": "Dale Guaracha",
       "url": "https://open.spotify.com/track/4J0OrwPCOLar2MlDPJlsjA"
@@ -973,6 +1017,36 @@
     },
     {
       "album": {
+        "name": "Gonorrea",
+        "url": "https://open.spotify.com/album/5sK8urVv1fi2J7bNcFnbQv"
+      },
+      "artists": [
+        {
+          "name": "Fercho Pargas",
+          "url": "https://open.spotify.com/artist/1G0dGR1jzIc18grfeYTX90"
+        },
+        {
+          "name": "Nico Parga",
+          "url": "https://open.spotify.com/artist/1ah3rkTMCdKDGtshxvCUyo"
+        },
+        {
+          "name": "Las Ratas Oficial",
+          "url": "https://open.spotify.com/artist/3ZWMT9gdUEzEuJtGC7tQJc"
+        },
+        {
+          "name": "Griimpa",
+          "url": "https://open.spotify.com/artist/0W04Nzt7yr7Lwiqqzuaq8e"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 199399,
+      "name": "Gonorrea",
+      "url": "https://open.spotify.com/track/741LR1erci79BymVlwxT4y"
+    },
+    {
+      "album": {
         "name": "Guaracha",
         "url": "https://open.spotify.com/album/1diVgZyGrvpj44T1Znoaj0"
       },
@@ -1286,7 +1360,7 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 164308,
       "name": "Kaleb Di Masi | Omar Algo Anda Mal #1",
       "url": "https://open.spotify.com/track/3WaXtgvWKGWZ5DZuk8r69w"
@@ -1392,6 +1466,32 @@
     {
       "album": {
         "name": "Me Elevas",
+        "url": "https://open.spotify.com/album/7J64eJ2Ubnxr4jLbUenT9b"
+      },
+      "artists": [
+        {
+          "name": "Exotic",
+          "url": "https://open.spotify.com/artist/14ASSasIb42tG16ym4kVfh"
+        },
+        {
+          "name": "Valka",
+          "url": "https://open.spotify.com/artist/0nZi35gC9oUvfWsegp9VVr"
+        },
+        {
+          "name": "Nathan",
+          "url": "https://open.spotify.com/artist/7CH26KSEQQ4m1Ey4Sku9wr"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 332343,
+      "name": "Me Elevas",
+      "url": "https://open.spotify.com/track/4kTku76YuFxefNLZ2nNw85"
+    },
+    {
+      "album": {
+        "name": "Me Elevas",
         "url": "https://open.spotify.com/album/76ogfN9beRUKKnz0e30mtf"
       },
       "artists": [
@@ -1410,7 +1510,7 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 332343,
       "name": "Me Elevas",
       "url": "https://open.spotify.com/track/5FDfE4q9SvaN5EoJlz6rVH"
@@ -1443,6 +1543,28 @@
     },
     {
       "album": {
+        "name": "ORIGENES",
+        "url": "https://open.spotify.com/album/7abfDDw0vnYrGidX8UbVye"
+      },
+      "artists": [
+        {
+          "name": "Fumaratto",
+          "url": "https://open.spotify.com/artist/3iuDJzaIhy7gDPgmUW2ujw"
+        },
+        {
+          "name": "Valka",
+          "url": "https://open.spotify.com/artist/0nZi35gC9oUvfWsegp9VVr"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 293680,
+      "name": "ME PROVOCAS",
+      "url": "https://open.spotify.com/track/6yz8Dij82OsrsiGN2y8y1e"
+    },
+    {
+      "album": {
         "name": "Medellin 2 San Francisco",
         "url": "https://open.spotify.com/album/5tXQgXlEpNYfnVNl4mTfdr"
       },
@@ -1466,6 +1588,32 @@
       "duration_ms": 174264,
       "name": "Medellin 2 San Francisco",
       "url": "https://open.spotify.com/track/70nO8hWp5l0OgN904Y2B6m"
+    },
+    {
+      "album": {
+        "name": "Minor\u00edas",
+        "url": "https://open.spotify.com/album/5g8rg6UAY43QaXUO0H6GMW"
+      },
+      "artists": [
+        {
+          "name": "M3LOON",
+          "url": "https://open.spotify.com/artist/0a9Hj8nVifQaVUwkwT41rB"
+        },
+        {
+          "name": "Alnz G",
+          "url": "https://open.spotify.com/artist/6jr7HGYltyHEEolCbaDKIf"
+        },
+        {
+          "name": "Tensec",
+          "url": "https://open.spotify.com/artist/02EGOrDhdvWL7nbN6psJaB"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172615,
+      "name": "Mona China",
+      "url": "https://open.spotify.com/track/2IIDljWcYmj68otNtlnvSj"
     },
     {
       "album": {
@@ -1528,6 +1676,50 @@
       "duration_ms": 210466,
       "name": "Multiples Efectos",
       "url": "https://open.spotify.com/track/62RKkuMYjFQSPlXstcCn9s"
+    },
+    {
+      "album": {
+        "name": "Dan\u00e7a Carioca",
+        "url": "https://open.spotify.com/album/46UNbhU70iL0kq7HXd2Jme"
+      },
+      "artists": [
+        {
+          "name": "Nico Parga",
+          "url": "https://open.spotify.com/artist/1ah3rkTMCdKDGtshxvCUyo"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 260307,
+      "name": "Multiverso Brasileiro",
+      "url": "https://open.spotify.com/track/2PRDvS1oMjFGNiysbNx4aZ"
+    },
+    {
+      "album": {
+        "name": "N2",
+        "url": "https://open.spotify.com/album/41owSGWxh5ZpZNKaBoc1iL"
+      },
+      "artists": [
+        {
+          "name": "Nico Parga",
+          "url": "https://open.spotify.com/artist/1ah3rkTMCdKDGtshxvCUyo"
+        },
+        {
+          "name": "Yilberking",
+          "url": "https://open.spotify.com/artist/31ZHTvBmdrhQZpLAJSTCnt"
+        },
+        {
+          "name": "Sebastian Roldan",
+          "url": "https://open.spotify.com/artist/3u9VeHLenmAAE9zb94PR7T"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 265850,
+      "name": "N2",
+      "url": "https://open.spotify.com/track/6N76uCwe5fkc9WJLr4aW7Y"
     },
     {
       "album": {
@@ -1820,7 +2012,7 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 192000,
       "name": "Pasito Chacalon",
       "url": "https://open.spotify.com/track/66OXBVfGaka7L38l50OMOW"
@@ -2094,10 +2286,36 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 157000,
       "name": "Rumba - Cymo's 3am Mix",
       "url": "https://open.spotify.com/track/0OhnKDPew2M5coFH7lgfhA"
+    },
+    {
+      "album": {
+        "name": "Aqui Hay Guaracha HPTA Vol. 2",
+        "url": "https://open.spotify.com/album/0mrOashmCoPHl4TmifNJTn"
+      },
+      "artists": [
+        {
+          "name": "Guaracha Aleteo Vip",
+          "url": "https://open.spotify.com/artist/4qDy1sm9QajMeYMFflFwUA"
+        },
+        {
+          "name": "Jey Agredo",
+          "url": "https://open.spotify.com/artist/6s6TzzI6MiyL8FzhiEXULY"
+        },
+        {
+          "name": "Aleteo Vip HD",
+          "url": "https://open.spotify.com/artist/5YcjlYGvG6dqyhGgqbMjSA"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152999,
+      "name": "Saki Saki Sa",
+      "url": "https://open.spotify.com/track/3GYlTHp2QmSdir3pqUPbLs"
     },
     {
       "album": {
@@ -2174,7 +2392,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 277577,
       "name": "Saxofon - Original",
       "url": "https://open.spotify.com/track/4GigVheAnNO0acLliRzxnV"
@@ -2606,7 +2824,7 @@
       ],
       "date_added": "2023-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 198817,
       "name": "Tu Boca",
       "url": "https://open.spotify.com/track/2mGcRqJRSJZejZ1DWPLlyM"
@@ -2734,7 +2952,7 @@
       ],
       "date_added": "2023-08-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 247536,
       "name": "Ven A Mi - DJ Goozo, Massianello Remix",
       "url": "https://open.spotify.com/track/2JQxwKtJBiMXpLYDoRwo5X"
@@ -2808,6 +3026,32 @@
       "duration_ms": 195692,
       "name": "Volvamos a Bailar - Original Mix",
       "url": "https://open.spotify.com/track/4qqYcz0eLVb1FyYRr5lXDb"
+    },
+    {
+      "album": {
+        "name": "You Negus",
+        "url": "https://open.spotify.com/album/3a1Swy7Q9KmxhdcQzPdCzZ"
+      },
+      "artists": [
+        {
+          "name": "Los Parga",
+          "url": "https://open.spotify.com/artist/7147xnia3DvIQIoJbWkTzz"
+        },
+        {
+          "name": "Nico Parga",
+          "url": "https://open.spotify.com/artist/1ah3rkTMCdKDGtshxvCUyo"
+        },
+        {
+          "name": "Fercho Pargas",
+          "url": "https://open.spotify.com/artist/1G0dGR1jzIc18grfeYTX90"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 345245,
+      "name": "You Negus",
+      "url": "https://open.spotify.com/track/6X5EO01rqeH35gqzh6CawM"
     }
   ],
   "url": "https://open.spotify.com/playlist/37i9dQZF1DWVlpazNNfpRz"

@@ -1,6 +1,6 @@
 {
   "description": "Filthy bass bangers to soundtrack your sesh",
-  "num_followers": 167627,
+  "num_followers": 167632,
   "original_name": "Proper Naughty ",
   "owner": {
     "name": "Spotify",
@@ -331,26 +331,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Get A Grip",
-        "url": "https://open.spotify.com/album/4JxobKXGhfWKTHatiRpcbr"
-      },
-      "artists": [
-        {
-          "name": "Mozey",
-          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
-        },
-        {
-          "name": "Serum",
-          "url": "https://open.spotify.com/artist/1OeYjH80o59axC1PYRV97m"
-        }
-      ],
-      "duration_ms": 200228,
-      "name": "Get A Grip",
-      "url": "https://open.spotify.com/track/53INI5w9kp0jEe6SXZVPAC"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Mayday",
         "url": "https://open.spotify.com/album/3pbsnLYLe0fAshG1Uyzyd5"
       },
@@ -367,6 +347,26 @@
       "duration_ms": 198000,
       "name": "Mayday",
       "url": "https://open.spotify.com/track/3bhGt6n1v1htyY1pXDA4cz"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Get A Grip",
+        "url": "https://open.spotify.com/album/4JxobKXGhfWKTHatiRpcbr"
+      },
+      "artists": [
+        {
+          "name": "Mozey",
+          "url": "https://open.spotify.com/artist/1h8wkWuZQKyDiwbLogtoL0"
+        },
+        {
+          "name": "Serum",
+          "url": "https://open.spotify.com/artist/1OeYjH80o59axC1PYRV97m"
+        }
+      ],
+      "duration_ms": 200228,
+      "name": "Get A Grip",
+      "url": "https://open.spotify.com/track/53INI5w9kp0jEe6SXZVPAC"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -675,22 +675,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Bad Boy Flows",
-        "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
-      },
-      "artists": [
-        {
-          "name": "Gray",
-          "url": "https://open.spotify.com/artist/2Ve4sev1tC5CGEeP5fUb5Y"
-        }
-      ],
-      "duration_ms": 161724,
-      "name": "Bad Boy Flows",
-      "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Weightless",
         "url": "https://open.spotify.com/album/404mTOIsFdonR5JHrWIbyS"
       },
@@ -707,6 +691,22 @@
       "duration_ms": 251162,
       "name": "Weightless",
       "url": "https://open.spotify.com/track/4xcs7L0yjCawHMGwRTqzYM"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Bad Boy Flows",
+        "url": "https://open.spotify.com/album/6xAt9yuZuGIeiZUkHQZnJy"
+      },
+      "artists": [
+        {
+          "name": "Gray",
+          "url": "https://open.spotify.com/artist/2Ve4sev1tC5CGEeP5fUb5Y"
+        }
+      ],
+      "duration_ms": 161724,
+      "name": "Bad Boy Flows",
+      "url": "https://open.spotify.com/track/2ciwhvkH8vxYI8SBhFAYRY"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -759,26 +759,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Nakal (ft. Eka)",
-        "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
-      },
-      "artists": [
-        {
-          "name": "Halogenix",
-          "url": "https://open.spotify.com/artist/24eQxPRLv3UMwEIo6mawVW"
-        },
-        {
-          "name": "JD. REID",
-          "url": "https://open.spotify.com/artist/7qKjoXJornKJBClL7kucsZ"
-        }
-      ],
-      "duration_ms": 183506,
-      "name": "Nakal (ft. Eka)",
-      "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Genesis",
         "url": "https://open.spotify.com/album/148Q7hPB952pZtT5zoid5T"
       },
@@ -795,6 +775,26 @@
       "duration_ms": 228837,
       "name": "Genesis",
       "url": "https://open.spotify.com/track/7MYM12HJFSnLjIaTw71zPJ"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Nakal (ft. Eka)",
+        "url": "https://open.spotify.com/album/0go7h69yCkDkdQ2YMDIuQV"
+      },
+      "artists": [
+        {
+          "name": "Halogenix",
+          "url": "https://open.spotify.com/artist/24eQxPRLv3UMwEIo6mawVW"
+        },
+        {
+          "name": "JD. REID",
+          "url": "https://open.spotify.com/artist/7qKjoXJornKJBClL7kucsZ"
+        }
+      ],
+      "duration_ms": 183506,
+      "name": "Nakal (ft. Eka)",
+      "url": "https://open.spotify.com/track/5dyOP4LozmybQl2hgGQMdx"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -915,30 +915,6 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Dubstep Proper",
-        "url": "https://open.spotify.com/album/6XmeIexKCT3lBWies2fvDM"
-      },
-      "artists": [
-        {
-          "name": "Hamdi",
-          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
-        },
-        {
-          "name": "Flava D",
-          "url": "https://open.spotify.com/artist/682SntJ7VKoFfssPfDAmDZ"
-        },
-        {
-          "name": "Riko Dan",
-          "url": "https://open.spotify.com/artist/3bICaFrkiRTZgXE5cMLv2y"
-        }
-      ],
-      "duration_ms": 185242,
-      "name": "Dubstep Proper",
-      "url": "https://open.spotify.com/track/06hW3CBqIcAQjlJsLLZM33"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
         "name": "Winner",
         "url": "https://open.spotify.com/album/6zyPEuxwgovdnQQAAhv5SQ"
       },
@@ -963,26 +939,26 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
-        "name": "Gameshow",
-        "url": "https://open.spotify.com/album/0nvhh2fwBf8eKBUqtFZ9Gy"
+        "name": "Dubstep Proper",
+        "url": "https://open.spotify.com/album/6XmeIexKCT3lBWies2fvDM"
       },
       "artists": [
         {
-          "name": "Skream & Benga",
-          "url": "https://open.spotify.com/artist/6TaOlqfpegMP5IpO3fZo38"
+          "name": "Hamdi",
+          "url": "https://open.spotify.com/artist/7vvicoei9BbKpZix8qSeLg"
         },
         {
-          "name": "Skream",
-          "url": "https://open.spotify.com/artist/2jbP92oFLWqPqogflK1wlW"
+          "name": "Flava D",
+          "url": "https://open.spotify.com/artist/682SntJ7VKoFfssPfDAmDZ"
         },
         {
-          "name": "Benga",
-          "url": "https://open.spotify.com/artist/6lyYDuLxgcxPLH5RjUPH5p"
+          "name": "Riko Dan",
+          "url": "https://open.spotify.com/artist/3bICaFrkiRTZgXE5cMLv2y"
         }
       ],
-      "duration_ms": 181714,
-      "name": "Gameshow",
-      "url": "https://open.spotify.com/track/42YJvxWu8ABMMesKInBw80"
+      "duration_ms": 185242,
+      "name": "Dubstep Proper",
+      "url": "https://open.spotify.com/track/06hW3CBqIcAQjlJsLLZM33"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1011,6 +987,46 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Gameshow",
+        "url": "https://open.spotify.com/album/0nvhh2fwBf8eKBUqtFZ9Gy"
+      },
+      "artists": [
+        {
+          "name": "Skream & Benga",
+          "url": "https://open.spotify.com/artist/6TaOlqfpegMP5IpO3fZo38"
+        },
+        {
+          "name": "Skream",
+          "url": "https://open.spotify.com/artist/2jbP92oFLWqPqogflK1wlW"
+        },
+        {
+          "name": "Benga",
+          "url": "https://open.spotify.com/artist/6lyYDuLxgcxPLH5RjUPH5p"
+        }
+      ],
+      "duration_ms": 181714,
+      "name": "Gameshow",
+      "url": "https://open.spotify.com/track/42YJvxWu8ABMMesKInBw80"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
+        "name": "Corsica",
+        "url": "https://open.spotify.com/album/2CurwBYgYWIaADCG1YNt5i"
+      },
+      "artists": [
+        {
+          "name": "SKALAH",
+          "url": "https://open.spotify.com/artist/5a1P3oJAiCkIu67CaLajlx"
+        }
+      ],
+      "duration_ms": 158571,
+      "name": "Corsica",
+      "url": "https://open.spotify.com/track/7b4iKBWB1JPUl7LJdMsad8"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Revival",
         "url": "https://open.spotify.com/album/3bWQuWVizOR2XxzSDJRWeX"
       },
@@ -1031,22 +1047,6 @@
       "duration_ms": 194571,
       "name": "Revival",
       "url": "https://open.spotify.com/track/7jhGzwO9ZsNUa3OlIHxlgl"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Corsica",
-        "url": "https://open.spotify.com/album/2CurwBYgYWIaADCG1YNt5i"
-      },
-      "artists": [
-        {
-          "name": "SKALAH",
-          "url": "https://open.spotify.com/artist/5a1P3oJAiCkIu67CaLajlx"
-        }
-      ],
-      "duration_ms": 158571,
-      "name": "Corsica",
-      "url": "https://open.spotify.com/track/7b4iKBWB1JPUl7LJdMsad8"
     },
     {
       "added_at": "2026-12-04 00:00:23",
@@ -1259,6 +1259,22 @@
     {
       "added_at": "2026-12-04 00:00:23",
       "album": {
+        "name": "Tha Beat",
+        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
+      },
+      "artists": [
+        {
+          "name": "Gentlemens Club",
+          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
+        }
+      ],
+      "duration_ms": 198260,
+      "name": "Tha Beat",
+      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
+    },
+    {
+      "added_at": "2026-12-04 00:00:23",
+      "album": {
         "name": "Divide",
         "url": "https://open.spotify.com/album/2gSAexo18VLrvqY0I7e4yZ"
       },
@@ -1275,22 +1291,6 @@
       "duration_ms": 274285,
       "name": "Divide",
       "url": "https://open.spotify.com/track/6nQND6wJ3haJTgR2R4ydCK"
-    },
-    {
-      "added_at": "2026-12-04 00:00:23",
-      "album": {
-        "name": "Tha Beat",
-        "url": "https://open.spotify.com/album/2GAdVytpUlKBEP2wn3BfsC"
-      },
-      "artists": [
-        {
-          "name": "Gentlemens Club",
-          "url": "https://open.spotify.com/artist/58MEqEE2029jp6KTWTt1hO"
-        }
-      ],
-      "duration_ms": 198260,
-      "name": "Tha Beat",
-      "url": "https://open.spotify.com/track/7s4E0ngx0GKhgq938N0HEH"
     },
     {
       "added_at": "2026-12-04 00:00:23",

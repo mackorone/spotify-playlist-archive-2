@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 
 > Mvrk con Quevedo, Natos y Waor con Recycled J, Feid, Rvfv y más novedades de la semana.
 
-[Spotify](https://open.spotify.com/user/spotify) - 420,656 likes - 80 songs - 4 hr 6 min
+[Spotify](https://open.spotify.com/user/spotify) - 420,630 likes - 80 songs - 4 hr 6 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX6PYajiT4pAf.md) - [plain]
 | 29 | [Irracional](https://open.spotify.com/track/1jJ2at9Y5r3mjiVoFw0mWY) | [Bulo](https://open.spotify.com/artist/0NhWrefsKunWHfuz7KkJ47), [Dani Martín](https://open.spotify.com/artist/3AIPhNgeF9S1Kyg9Yy3UQW) | [Irracional](https://open.spotify.com/album/6WtlfkC8UAhSNIZFIw8DpN) | 4:44 |
 | 30 | [Eso que te Vuela la Cabeza \- Versión Extendida](https://open.spotify.com/track/5fWs1GitDW1r0phtOulqNz) | [Amaral](https://open.spotify.com/artist/4OkeTQCk0fvX6VBYpOOxDi), [Repion](https://open.spotify.com/artist/15o4xwiKZWJ6jOFp9LeP24) | [Eso que te Vuela la Cabeza \(Versión Extendida\)](https://open.spotify.com/album/2iGkMiSjzXzeVgg0p1cnQr) | 3:19 |
 | 31 | [De Butrones y Besos](https://open.spotify.com/track/2IZD1qNRhZbgJWMDuWjBT5) | [Rupatrupa](https://open.spotify.com/artist/4NMzrymQlZzpXs0LT3Arei) | [De Butrones y Besos](https://open.spotify.com/album/4fPHWDbK0MeYFhSk0g10zz) | 6:21 |
-| 32 | [AMAMA](https://open.spotify.com/track/4PKo02VJUJoZfb3Jdf1M8a) | [Maria Arnal](https://open.spotify.com/artist/05l58aTZztZhHZPKDpboWm) | [AMA DELUXE](https://open.spotify.com/album/57aOBoBYlVSdlwjcVsZWS4) | 1:13 |
+| 32 | [AMAMA](https://open.spotify.com/track/4PKo02VJUJoZfb3Jdf1M8a) | [Maria Arnal](https://open.spotify.com/artist/05l58aTZztZhHZPKDpboWm) | [AMA \(deluxe\)](https://open.spotify.com/album/57aOBoBYlVSdlwjcVsZWS4) | 1:13 |
 | 33 | [Noche Fría](https://open.spotify.com/track/3T1IEncVTw6D91tGCkoCJj) | [LUSILLON](https://open.spotify.com/artist/3boSqy30OQ3ES9e3UJb6Up) | [Noche Fría](https://open.spotify.com/album/58KtAK0QW6ogrurdVopIiS) | 3:44 |
 | 34 | [Si la quieres, hazlo bien](https://open.spotify.com/track/7KJqARZGRJrMVadYe2XZPc) | [Paula Koops](https://open.spotify.com/artist/3jDSE2qvShLf8DbYmseNW0) | [Si la quieres, hazlo bien](https://open.spotify.com/album/3ZugJQmQGXVnCl7ex4rW9y) | 3:14 |
 | 35 | [Tras el arcoíris](https://open.spotify.com/track/4nXa2CvC8JgXaIx66cSyKM) | [Rebe](https://open.spotify.com/artist/09JzopXDnVeP5YvaNh7VhF) | [Tras el arcoíris](https://open.spotify.com/album/1tbDXZQeaIyMsuahiphlne) | 3:09 |

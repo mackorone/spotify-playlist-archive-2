@@ -4,7 +4,7 @@
 
 > No, el punk español NO ESTÁ MUERTO\. Foto: Non Servium con Soziedad Alkoholika.
 
-497 songs - 1 day 1 hr 10 min
+498 songs - 1 day 1 hr 13 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [Carroña del Esfuerzo](https://open.spotify.com/track/5Y0F3LbAYxRtJHOULhnUxz) | [Ojos Pochos](https://open.spotify.com/artist/6CV8tsJ44anEaCwVm7pWk8) | [Ojos Pochos](https://open.spotify.com/album/2qrXpJR7V2Xegm11EJwmbr) | 1:45 | 2025-08-14 | 2025-09-05 |
 | [Catalogados como peligrosos](https://open.spotify.com/track/3VCWH0n4b6dWtN0T7vnk3u) | [Desklate](https://open.spotify.com/artist/1XzYJOnCCtzY8jJtnmjInT) | [Catalogados como peligrosos](https://open.spotify.com/album/01l7PPkuFKJzShOJGeVNpY) | 3:11 | 2026-06-11 | 2026-07-31 |
 | [Cenizas del Capitalismo](https://open.spotify.com/track/1d6OkDRgwp0dTrBUutv6kq) | [No Konforme](https://open.spotify.com/artist/26yvJIyoBOe4vGLB2tlwub), [Segismundo Toxicómano](https://open.spotify.com/artist/0sKBEhvr6hz7Wpptw0fY8U) | [Delicias de una Falsa Democracia](https://open.spotify.com/album/6gSsvTqcLIOJ1gx6cy8jRg) | 2:32 | 2023-12-08 | 2024-04-19 |
+| [Cenizas del Capitalismo](https://open.spotify.com/track/2NenHGIv1vW5Q1ncqVp5zZ) | [No Konforme](https://open.spotify.com/artist/26yvJIyoBOe4vGLB2tlwub), [Segismundo Toxicómano](https://open.spotify.com/artist/0sKBEhvr6hz7Wpptw0fY8U) | [Cenizas del Capitalismo](https://open.spotify.com/album/4X7lJZHbRFUQc5yQSL08Ii) | 2:32 | 2026-10-29 |  |
 | [Cien Colores](https://open.spotify.com/track/6pEb4CdkThMdqD0g0MXSik) | [La Inquisición](https://open.spotify.com/artist/4aDrkFWtl83fnLRJ0SWXtJ) | [Cien Colores](https://open.spotify.com/album/6PgFqXwfJPQcJ5gQlK2V4L) | 2:50 | 2024-09-26 | 2025-02-14 |
 | [Ciudadano periodista](https://open.spotify.com/track/74GxS1s5mX7DRRD3CdOMk3) | [Colapso](https://open.spotify.com/artist/1OxK8rUG1jNXdFo1XW0V1e) | [Ciudadano periodista](https://open.spotify.com/album/2FPJXNXLpush0YMcUVVpJw) | 2:56 | 2025-09-04 | 2026-03-27 |
 | [Combats d'Autoesgrima](https://open.spotify.com/track/2zwBvN2OsHEEMLUYaYUrr6) | [Crim](https://open.spotify.com/artist/2p7rRgVQsbzdA8zkpb83Q2) | [Combats d'Autoesgrima](https://open.spotify.com/album/4PfYDZXaNXMQTkinm1v1zv) | 3:36 | 2025-09-18 | 2025-10-10 |
@@ -178,7 +179,7 @@
 | [Femme Fatale](https://open.spotify.com/track/2sbtfc1GISmqYzEBBA2Qa9) | [Rinoceronte Ganador](https://open.spotify.com/artist/7rjZ2vMhNTefDMxSL8j2GW) | [Femme Fatale](https://open.spotify.com/album/0qm6LCQgQ09rLUl76IMsLE) | 3:46 | 2025-09-18 | 2025-10-18 |
 | [Figurante](https://open.spotify.com/track/2Ond4SI9sIodW3sRZs9Ynm) | [Hijos De Nacho Vidal](https://open.spotify.com/artist/0C4EXE8J4wocwa1rVzMmVz) | [Figurante](https://open.spotify.com/album/09lLkyUYYdWGTfaDm6qiSt) | 2:30 | 2023-12-08 |  |
 | [Flakos](https://open.spotify.com/track/6NoGBsWTCSi4D5yHLO5hz9) | [El Flacotirador](https://open.spotify.com/artist/0iZeqWwJjhv5UN0LKxyfDq) | [Flakos](https://open.spotify.com/album/4bmytLfH88cDDDLUz96FV4) | 3:40 | 2025-02-07 | 2025-05-16 |
-| [Froilán de Todos los Antros](https://open.spotify.com/track/2532AJjI6LDDL9Ybz8Sl7k) | [Fuckop Family](https://open.spotify.com/artist/0b4TqnnddOeTOuGaWV0KRe), [Lendakaris Muertos](https://open.spotify.com/artist/6x6bFaWdzVQM6e7ke2ysMc) | [Froilán de Todos los Antros](https://open.spotify.com/album/0hhFWgkYXpVX1kFrmqksLE) | 3:40 | 2023-12-08 |  |
+| [Froilán de Todos los Antros](https://open.spotify.com/track/2532AJjI6LDDL9Ybz8Sl7k) | [Fuckop Family](https://open.spotify.com/artist/0b4TqnnddOeTOuGaWV0KRe), [Lendakaris Muertos](https://open.spotify.com/artist/6x6bFaWdzVQM6e7ke2ysMc) | [Froilán de Todos los Antros](https://open.spotify.com/album/0hhFWgkYXpVX1kFrmqksLE) | 3:40 | 2023-12-08 | 2026-12-15 |
 | [Fuera de Lugar](https://open.spotify.com/track/1F6Twsu2NXTj63796f98k9) | [Botijo](https://open.spotify.com/artist/3z2FFbYE0YeU7FddwT3iBu) | [Fuera de Lugar](https://open.spotify.com/album/7DXcd7kx5qZ5Ig7G3YW5XG) | 3:41 | 2024-07-19 | 2024-09-14 |
 | [Futur Medieval](https://open.spotify.com/track/1VYf8hXQLVTXKdKHWNzggl) | [Crim](https://open.spotify.com/artist/2p7rRgVQsbzdA8zkpb83Q2) | [Futur Medieval](https://open.spotify.com/album/3SrJBezJIctz4q0CVYyWUQ) | 3:06 | 2025-10-17 | 2026-01-27 |
 | [Gasolina](https://open.spotify.com/track/1HlANSSpEaisMWmuLcRcEP) | [Laura Dsk](https://open.spotify.com/artist/1nsSJtfNANGtgfpp5IX0kB), [RADIOCRIMEN](https://open.spotify.com/artist/6mA005uHpxR9wUsPYb79dK) | [Gasolina](https://open.spotify.com/album/16IoHHDc5YXL63cSPBg3n4) | 3:11 | 2024-02-08 | 2024-03-13 |

@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 
 > De la musique québécoise pour tous les goûts\.  Photo: dee holt
 
-[Spotify](https://open.spotify.com/user/spotify) - 70,816 likes - 75 songs - 4 hr 11 min
+[Spotify](https://open.spotify.com/user/spotify) - 70,813 likes - 75 songs - 4 hr 11 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -68,16 +68,16 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8X9gjW0N3D7.md) - [plain]
 | 58 | [OLI](https://open.spotify.com/track/4tnXRWJqHTAvaS8kJSNs24) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2LKIx3NVFNyalSbbvp4VAi) | 3:19 |
 | 59 | [Oiseaux de Paradis](https://open.spotify.com/track/4vQjdtvs6U5j7qtm3be4ii) | [Lewis Dice](https://open.spotify.com/artist/1iaZQt5adyiD1DrDwYjCea) | [Oiseaux de Paradis](https://open.spotify.com/album/0AXDQPjo1lF6EqO2maXujt) | 2:04 |
 | 60 | [Toujours la roue](https://open.spotify.com/track/0u6PUG1Kj52GhSI1mcdJd1) | [Valois Fauteux](https://open.spotify.com/artist/3isJMJbCH8xMzvqF5QGQU7) | [Volume 1 : Origine](https://open.spotify.com/album/0Ca5FfdvP0jxsvbcOcYe2v) | 3:39 |
-| 61 | [pauvre pomme](https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX) | [Etienne Dufresne](https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv) | [pauvre pomme](https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv) | 3:57 |
-| 62 | [Carolane](https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk) | [2Frères](https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q), [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Origine](https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2) | 2:32 |
+| 61 | [Carolane](https://open.spotify.com/track/6CuhMhEsK1Z4ZwfyROjtpk) | [2Frères](https://open.spotify.com/artist/7hHwwhjG9V3HkHZoPsJB5Q), [Amay Laoni](https://open.spotify.com/artist/2d4upAuUXXLneWMHHloXSp) | [Origine](https://open.spotify.com/album/535GSp5DHaSo7EWWoj05j2) | 2:32 |
+| 62 | [pauvre pomme](https://open.spotify.com/track/4W5Ny48E1oUxnYDRqurBPX) | [Etienne Dufresne](https://open.spotify.com/artist/1wVdxcnaMBJy3MII8nZalv) | [pauvre pomme](https://open.spotify.com/album/3ZTHNhGuk2adX1dIEQVxNv) | 3:57 |
 | 63 | [Ça veut toute aouère](https://open.spotify.com/track/6b7hOe2dM38hy46WDGFVaw) | [Salebarbes](https://open.spotify.com/artist/2k67IAknAbf9ShxGNRU2wB) | [Ça veut rien saouère](https://open.spotify.com/album/3rbzg7lJGKjfszf8hbu5IL) | 2:39 |
 | 64 | [No One's Around](https://open.spotify.com/track/4dSRwB0X45UDREfoJyOJao) | [GreenWoodz](https://open.spotify.com/artist/4unjY2cWa4org4JmrS0GES) | [Malgré la tempête \(Deluxe\)](https://open.spotify.com/album/2Ohuhw6AZsxLD0PFiR2zfP) | 2:53 |
 | 65 | [Ribbons \- Wolastoqey Version](https://open.spotify.com/track/60MYNfVgdePiteLrPgTq3P) | [Jeremy Dutcher](https://open.spotify.com/artist/0QisUuu0cbcoOod1lBVf0f) | [Ribbons \(Wolastoqey Version\)](https://open.spotify.com/album/4UHaB0vDIX9HHDZ2Q4B8cz) | 2:47 |
-| 66 | [On n'a pas changé](https://open.spotify.com/track/38USzMzQnz8nlM4VQq5Koh) | [Noir Silence](https://open.spotify.com/artist/4JNWNjB0AE0aLIuG5GNdiR), [David Pineau](https://open.spotify.com/artist/3n53aGeDfq4Vc3q7OpstmY) | [On n'a pas changé](https://open.spotify.com/album/0QKWsKwco2RCn7nnZ1yINo) | 2:56 |
-| 67 | [I don't know](https://open.spotify.com/track/6XWdaebxDMgRG7j1xcOOYK) | [Bye Parula](https://open.spotify.com/artist/3CokWxStGaVakZGwOmIZjm) | [I don't know](https://open.spotify.com/album/3Ybf5umAW3SsLNg96iHEqu) | 3:01 |
-| 68 | [Cendres](https://open.spotify.com/track/4yLkTYwLbvvqm6p4stPKz1) | [Nicolas Gémus](https://open.spotify.com/artist/26G3zw1ksovIyzq8pYRjXj) | [Sous\-bois](https://open.spotify.com/album/53kSoH8auDnrL91XJsWXiC) | 4:02 |
-| 69 | [Me doy cuenta](https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy) | [Gabriella Olivo](https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO) | [Reflexiones](https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA) | 3:29 |
-| 70 | [Thérapie familiale](https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9) | [Philippe Tremblay](https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0) | [Thérapie familiale](https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx) | 2:51 |
+| 66 | [I don't know](https://open.spotify.com/track/6XWdaebxDMgRG7j1xcOOYK) | [Bye Parula](https://open.spotify.com/artist/3CokWxStGaVakZGwOmIZjm) | [I don't know](https://open.spotify.com/album/3Ybf5umAW3SsLNg96iHEqu) | 3:01 |
+| 67 | [On n'a pas changé](https://open.spotify.com/track/38USzMzQnz8nlM4VQq5Koh) | [Noir Silence](https://open.spotify.com/artist/4JNWNjB0AE0aLIuG5GNdiR), [David Pineau](https://open.spotify.com/artist/3n53aGeDfq4Vc3q7OpstmY) | [On n'a pas changé](https://open.spotify.com/album/0QKWsKwco2RCn7nnZ1yINo) | 2:56 |
+| 68 | [Thérapie familiale](https://open.spotify.com/track/5HEhWmYNC8gojywaZSc8S9) | [Philippe Tremblay](https://open.spotify.com/artist/1nqrEgQ7FWkBe0WqdJxrZ0) | [Thérapie familiale](https://open.spotify.com/album/6Zyk9bFpLUpN1jStniPbyx) | 2:51 |
+| 69 | [Cendres](https://open.spotify.com/track/4yLkTYwLbvvqm6p4stPKz1) | [Nicolas Gémus](https://open.spotify.com/artist/26G3zw1ksovIyzq8pYRjXj) | [Sous\-bois](https://open.spotify.com/album/53kSoH8auDnrL91XJsWXiC) | 4:02 |
+| 70 | [Me doy cuenta](https://open.spotify.com/track/6TWVvpKrhxDsTV9jrQaZXy) | [Gabriella Olivo](https://open.spotify.com/artist/16TtQYVADdkb4Ay75wCVhO) | [Reflexiones](https://open.spotify.com/album/2oxeurp6jOwxCXGlNhTmeA) | 3:29 |
 | 71 | [Otherwise, I'm Fine](https://open.spotify.com/track/2OuNMpGtZ8xlFRIgykw9qh) | [Le Ren](https://open.spotify.com/artist/338ANSuWEHPphBye1qDGvF) | [Don't Be Funny Without Me](https://open.spotify.com/album/6sB6Bm2KkI8QjW0y7934ry) | 2:50 |
 | 72 | [tout ce qui m'arrive](https://open.spotify.com/track/3j2RLn7aiBYVW6j5zXtG1l) | [Katrine Sansregret](https://open.spotify.com/artist/23l9JLbR4HKMyJLY2WuiNw) | [J’ÉCRIS LES PROBLÈMES QU’ON EST EN TRAIN DE LAISSER À NOS ENFANTS](https://open.spotify.com/album/3LL6RAPzfh8HwSYu8Xbgvv) | 2:18 |
 | 73 | [Astronaute \- Deluxe](https://open.spotify.com/track/56DBXuNndPOxNfVYmX7mew) | [Simon Lachance](https://open.spotify.com/artist/63GdLJehnoZLOXOjw9ntim), [Émile Bourgault](https://open.spotify.com/artist/2TKKxcQSypO7QQK0A0a2Fi) | [Cycle délicat \(Deluxe\)](https://open.spotify.com/album/2Z4Dya3ETZefsipO0omfZy) | 2:50 |

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 32720,
+  "num_followers": 32722,
   "original_name": "This Is Los inquietos del vallenato",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAACWUQ2DU8rvmEVPUnrP2p+U",
+  "snapshot_id": "ax3gAAAAAADDBJbQ8Geu5EzFv1FLAM/+",
   "tracks": [
     {
       "added_at": null,
@@ -203,8 +203,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Eternamente",
-        "url": "https://open.spotify.com/album/66OopbIqLdpFZcSeAaj9ZL"
+        "name": "Volver a Triunfar",
+        "url": "https://open.spotify.com/album/2zmudHpIZ9n0TfeuAFaImO"
       },
       "artists": [
         {
@@ -212,9 +212,9 @@
           "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
         }
       ],
-      "duration_ms": 292800,
-      "name": "Perd\u00f3name La Vida",
-      "url": "https://open.spotify.com/track/02h7NruKCxxOhS1beuFCpP"
+      "duration_ms": 205493,
+      "name": "Despues de Ti",
+      "url": "https://open.spotify.com/track/6csmf9CJWaQSRLIl42zJHG"
     },
     {
       "added_at": null,
@@ -251,22 +251,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Volver a Triunfar",
-        "url": "https://open.spotify.com/album/2zmudHpIZ9n0TfeuAFaImO"
-      },
-      "artists": [
-        {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
-        }
-      ],
-      "duration_ms": 205493,
-      "name": "Despues de Ti",
-      "url": "https://open.spotify.com/track/6csmf9CJWaQSRLIl42zJHG"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Eternamente",
         "url": "https://open.spotify.com/album/66OopbIqLdpFZcSeAaj9ZL"
       },
@@ -276,9 +260,9 @@
           "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
         }
       ],
-      "duration_ms": 267626,
-      "name": "Primavera Azul",
-      "url": "https://open.spotify.com/track/23tkUf3GABPnRTakTBRAe0"
+      "duration_ms": 292800,
+      "name": "Perd\u00f3name La Vida",
+      "url": "https://open.spotify.com/track/02h7NruKCxxOhS1beuFCpP"
     },
     {
       "added_at": null,
@@ -331,6 +315,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Eternamente",
+        "url": "https://open.spotify.com/album/66OopbIqLdpFZcSeAaj9ZL"
+      },
+      "artists": [
+        {
+          "name": "Los inquietos del vallenato",
+          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
+        }
+      ],
+      "duration_ms": 267626,
+      "name": "Primavera Azul",
+      "url": "https://open.spotify.com/track/23tkUf3GABPnRTakTBRAe0"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Con Luz Propia",
         "url": "https://open.spotify.com/album/6zUPSO3nAslXMD5BdxGE8S"
       },
@@ -343,22 +343,6 @@
       "duration_ms": 240253,
       "name": "Ven T\u00fa",
       "url": "https://open.spotify.com/track/1TVcu3Ve1Mds74o8f4vTou"
-    },
-    {
-      "added_at": null,
-      "album": {
-        "name": "Eternamente",
-        "url": "https://open.spotify.com/album/66OopbIqLdpFZcSeAaj9ZL"
-      },
-      "artists": [
-        {
-          "name": "Los inquietos del vallenato",
-          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
-        }
-      ],
-      "duration_ms": 306226,
-      "name": "Ella Era Todo",
-      "url": "https://open.spotify.com/track/2omMTVSamX8SotkaYBJIgH"
     },
     {
       "added_at": null,
@@ -391,6 +375,22 @@
       "duration_ms": 286666,
       "name": "Te Quiero Asi",
       "url": "https://open.spotify.com/track/3YHoI3rKWYyxg7va9VyEy1"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Eternamente",
+        "url": "https://open.spotify.com/album/66OopbIqLdpFZcSeAaj9ZL"
+      },
+      "artists": [
+        {
+          "name": "Los inquietos del vallenato",
+          "url": "https://open.spotify.com/artist/1i2sOJlmgkWrWx28rB17Bd"
+        }
+      ],
+      "duration_ms": 306226,
+      "name": "Ella Era Todo",
+      "url": "https://open.spotify.com/track/2omMTVSamX8SotkaYBJIgH"
     },
     {
       "added_at": null,

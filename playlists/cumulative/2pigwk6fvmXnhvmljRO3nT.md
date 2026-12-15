@@ -4,7 +4,7 @@
 
 > 
 
-9,043 songs - 22 day 23 hr 54 min
+9,045 songs - 22 day 23 hr 59 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -170,6 +170,7 @@
 | [6 Foot 7 Foot](https://open.spotify.com/track/5Qy6a5KzM4XlRxsNcGYhgH) | [Lil Wayne](https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865), [Cory Gunz](https://open.spotify.com/artist/7BAaznGSsqcksud4R5ou5z) | [Tha Carter IV \(Complete Edition\)](https://open.spotify.com/album/0pFydyko4Iw450abXlDPpp) | 4:08 | 2025-03-07 |  |
 | [6 Goushitsu](https://open.spotify.com/track/7uQRJoERlXf7ENerIQ12NS) | [Lamp](https://open.spotify.com/artist/0rFHElzeddB9ymDjgpBENX) | [Yume](https://open.spotify.com/album/0snrpSOntTb03Sd8XDPn78) | 5:40 | 2025-01-03 |  |
 | [6 Summers](https://open.spotify.com/track/0lG7iyNSstVOLV6faMIHdD) | [Anderson .Paak](https://open.spotify.com/artist/3jK9MiCrA42lLAdMGUZpwa) | [Oxnard](https://open.spotify.com/album/3rqqwtJE89WoWvMyPTvbZc) | 4:42 | 2024-12-05 | 2026-11-13 |
+| [60%的日常·悠闲](https://open.spotify.com/track/2x1f1wQ44DBL4AjQRmf0ZB) | [Sān\-Z](https://open.spotify.com/artist/4Ep9NXSZDTJzz6BIv24p5x), [HOYO\-MiX](https://open.spotify.com/artist/2YvlK6lKiKVjXxsjvNbnqg) | [极限委托](https://open.spotify.com/album/74Y0dW8JxYd5lvohIVLv8x) | 2:06 | 2026-12-15 |  |
 | [679 \(feat\. Monty\)](https://open.spotify.com/track/0w3Q3VFdrYzo24QUIGnBNy) | [Fetty Wap](https://open.spotify.com/artist/6PXS4YHDkKvl1wkIl4V8DL), [Monty](https://open.spotify.com/artist/1Wnfj5qZsp8nPsGBBRRa4W) | [Fetty Wap \(Deluxe\)](https://open.spotify.com/album/2gKQvajkEEaDtkqJ8FJ4uw) | 3:06 | 2025-01-03 |  |
 | [679 \(feat\. Remy Boyz\)](https://open.spotify.com/track/5NQbUaeTEOGdD6hHcre0dZ) | [Fetty Wap](https://open.spotify.com/artist/6PXS4YHDkKvl1wkIl4V8DL), [Remy Boyz](https://open.spotify.com/artist/2s0yxtiHiyGe6CY4mbDYFi) | [679 \(feat\. Remy Boyz\)](https://open.spotify.com/album/0TyDTzG2zt2tg0wONT9wSU) | 3:16 | 2025-01-03 |  |
 | [7](https://open.spotify.com/track/5ykbOijJEfRhuo2Td1m0Qd) | [Catfish and the Bottlemen](https://open.spotify.com/artist/2xaAOVImG2O6lURwqperlD) | [The Ride](https://open.spotify.com/album/07IHAhsG4FnnfHQSb3bbAZ) | 4:16 | 2024-12-14 |  |
@@ -1274,6 +1275,7 @@
 | [Chilling at the Cafe](https://open.spotify.com/track/0bAnMjBZEqlj39SpHB1omj) | [毎日甘いもの食べたい](https://open.spotify.com/artist/1GctxKMcdLc0FwcbpYJqrL) | [Chilling at the Cafe](https://open.spotify.com/album/74ad0BSaRnowjUARYYoxkr) | 1:24 | 2025-03-29 |  |
 | [Chinese Arithmetic](https://open.spotify.com/track/6Y21fOnNPCGQ5w5SSW0qlH) | [Eric B\. & Rakim](https://open.spotify.com/artist/6jHG1YQkqgojdEzerwvrVv) | [Paid In Full](https://open.spotify.com/album/3miZDfDnP7SmOXAJXWdFmz) | 4:06 | 2025-01-03 | 2026-10-30 |
 | [Choir's Cypher](https://open.spotify.com/track/3D8pUkq4XyI8nfB9gftbP8) | [HOYO\-MiX](https://open.spotify.com/artist/2YvlK6lKiKVjXxsjvNbnqg) | [Genshin Impact \- Eternal Sun, Eternal Want \(Original Game Soundtrack\)](https://open.spotify.com/album/5gN0v5NOhLheE2m6ci6K5J) | 1:40 | 2025-11-29 |  |
+| [Choose the latter](https://open.spotify.com/track/28pc8L2UVMdbh4XN0DRqBR) | [Finn Wolfhard](https://open.spotify.com/artist/2nmWcAqQtfgNp8Kpixa2CG) | [Happy Birthday](https://open.spotify.com/album/5uQ0e1loxV2LcIIQRw0crF) | 2:42 | 2026-12-15 |  |
 | [Choppa Won't Miss \(feat\. Young Thug\)](https://open.spotify.com/track/5O9zs6G6RcB6yP1OKwnwiM) | [Playboi Carti](https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD), [Young Thug](https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn) | [Die Lit](https://open.spotify.com/album/7dAm8ShwJLFm9SaJ6Yc58O) | 3:37 | 2025-01-15 |  |
 | [CHopstix \(feat\. Travis Scott\)](https://open.spotify.com/track/2EGtBS7Ws3ajiSkJLviFJ4) | [ScHoolboy Q](https://open.spotify.com/artist/5IcR3N7QB1j6KBL8eImZ8m), [Travis Scott](https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY) | [CrasH Talk](https://open.spotify.com/album/3UTp6spxkyTdvsmJDPfb7n) | 3:00 | 2025-01-15 |  |
 | [Chosen \(feat\. Ty Dolla $ign\)](https://open.spotify.com/track/1dIWPXMX4kRHj6Dt2DStUQ) | [Blxst](https://open.spotify.com/artist/4qXC0i02bSFstECuXP2ZpL), [Tyga](https://open.spotify.com/artist/5LHRHt1k9lMyONurDHEdrp), [Ty Dolla $ign](https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq) | [No Love Lost \(Deluxe\)](https://open.spotify.com/album/7AwrgenNcTAJlJF3pKL0Qr) | 2:41 | 2025-05-17 |  |

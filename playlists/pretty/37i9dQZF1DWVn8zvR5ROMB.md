@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVn8zvR5ROMB.md) - [plain]
 
 > Country music's latest offerings featuring Kameron Marlowe, Charles Wesley Godwin with Bebe Stockwell, Abbie Callahan with Meels and more.
 
-[Spotify](https://open.spotify.com/user/spotify) - 413,668 likes - 106 songs - 5 hr 50 min
+[Spotify](https://open.spotify.com/user/spotify) - 413,724 likes - 106 songs - 5 hr 50 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|

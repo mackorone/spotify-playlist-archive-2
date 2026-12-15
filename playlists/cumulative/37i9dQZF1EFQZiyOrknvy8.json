@@ -1829,6 +1829,24 @@
     },
     {
       "album": {
+        "name": "DEAD AND",
+        "url": "https://open.spotify.com/album/4ZkG5DPuj47UvzoZ2bAVOU"
+      },
+      "artists": [
+        {
+          "name": "Xdinary Heroes",
+          "url": "https://open.spotify.com/artist/1khChLj7REGqjM043PlYyn"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 201080,
+      "name": "Hurt So Good",
+      "url": "https://open.spotify.com/track/2by5OYZn4RRUm50IdRTUNV"
+    },
+    {
+      "album": {
         "name": "I Heart U (feat. Mimoza)",
         "url": "https://open.spotify.com/album/0pP2TH966jSunaWJaiLQGi"
       },

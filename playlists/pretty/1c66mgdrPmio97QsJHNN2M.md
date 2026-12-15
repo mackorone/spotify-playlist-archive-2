@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 
 > FREE SUBMISSIONS \- Got unreleased music in 2026 or like to hear unsigned artists?  30 days free promotion for new music\. Just submit via my linktree: https:&\#x2F;&\#x2F;linktr.ee&\#x2F;Anythings.Possible.Music
 
-[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,370 likes - 224 songs - 11 hr 57 min
+[Anything's Possible Music](https://open.spotify.com/user/ashdown1981) - 6,368 likes - 235 songs - 12 hr 32 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -232,5 +232,16 @@ pretty - [cumulative](/playlists/cumulative/1c66mgdrPmio97QsJHNN2M.md) - [plain]
 | 222 | [Don't Stop the Music](https://open.spotify.com/track/16r34UfYsMx2uTdxaR59h9) | [Anything's Possible](https://open.spotify.com/artist/3OkhoxcppuzK4bJswS2aZX) | [Hello Everyone, How Are You?](https://open.spotify.com/album/09JQAkeCBSkbroiQIFjw3K) | 4:56 |
 | 223 | [Music Is the Drug of Choice](https://open.spotify.com/track/3CXTW4nA7oT8dvXnc7zVS5) | [Anything's Possible](https://open.spotify.com/artist/3OkhoxcppuzK4bJswS2aZX) | [Hello Everyone, How Are You?](https://open.spotify.com/album/09JQAkeCBSkbroiQIFjw3K) | 3:38 |
 | 224 | [Breeze](https://open.spotify.com/track/4nuFfUcRQNjLI6LqwuhubA) | [vytpaeg](https://open.spotify.com/artist/0Psc64lI711FqHSTGL0hUE) | [Breeze](https://open.spotify.com/album/7mqq0cKxkuWOy1uH2lc0Ut) | 2:11 |
+| 225 | [It Slips Out](https://open.spotify.com/track/5czxTvjUblxfYTgu3uBFT2) | [Evil Level Live](https://open.spotify.com/artist/17Vx9T9t73p6DolImgRoqe) | [It Slips Out](https://open.spotify.com/album/4ZxE206WS5pevYK2fARkpv) | 3:23 |
+| 226 | [Like a Diamond](https://open.spotify.com/track/5ToVD23UUhC7yD2E8zoZFh) | [Blacksmithmp3](https://open.spotify.com/artist/1ldRwgpV3b8F2mlvPDD07y) | [Like a Diamond](https://open.spotify.com/album/4A0r5nDVOJE1X9NuxfeADE) | 3:14 |
+| 227 | [Crazy Pearl](https://open.spotify.com/track/5xaVdhbLQDdGDbYOmuEik2) | [OneNamedPeter](https://open.spotify.com/artist/5EUbQiDdmrCT0DY3JKebv7) | [Crazy Pearl](https://open.spotify.com/album/7EYb8MZa0Q7cWQR3A9j747) | 3:20 |
+| 228 | [I wish](https://open.spotify.com/track/3L3FHxCCEX4CuDDR1OsQNV) | [ËRRÄ](https://open.spotify.com/artist/0JEioRiCYOk5ris1hGqIiE) | [I wish](https://open.spotify.com/album/2Uv1oGETqSBICJefqrwZj7) | 2:23 |
+| 229 | [Lights Low](https://open.spotify.com/track/1Op6tj2pPRggtYEP7rFN9R) | [Robo the Chemist](https://open.spotify.com/artist/1Ekf2uAUaTIzyhtJShkyiq) | [Zero Gravity Lover](https://open.spotify.com/album/0ss6lMQuzGzpJxhWMMScE1) | 3:19 |
+| 230 | [Bottle of Love](https://open.spotify.com/track/7cVqkhidurSXHC65th8dJz) | [TOSHIO](https://open.spotify.com/artist/47bckvEbfGJIp3qi9gLqV9) | [Bottle of Love](https://open.spotify.com/album/1tmSP4gc4SKbVmcdg4AXK1) | 2:39 |
+| 231 | [Honeymoon](https://open.spotify.com/track/6vkXneHXCdO2WfkRtmoNnh) | [theTwentyFour](https://open.spotify.com/artist/4zKDULffU87blBEA2sEFgJ) | [Honeymoon](https://open.spotify.com/album/3xIvAQAWpgIk9t1qlNC2so) | 3:30 |
+| 232 | [A whole world \- Instrumental](https://open.spotify.com/track/3looHdAAOf6vqjOi9ifEMU) | [Evelyn Avril](https://open.spotify.com/artist/0zSMbf6nGOaJZsuIqerF2w) | [Sunshafts \(Instrumental\)](https://open.spotify.com/album/6nVqJCYgF544XgEDvDcFVX) | 4:49 |
+| 233 | [Make Orwell Fiction Again](https://open.spotify.com/track/0in9L9DBCWzNF1Nj8WAeiA) | [Barium 141](https://open.spotify.com/artist/6x27WIqTzh6wQD9vS0EkBp) | [Make Orwell Fiction Again](https://open.spotify.com/album/6gclWB0DmeDRTGs7JuGC7l) | 2:52 |
+| 234 | [On My Way](https://open.spotify.com/track/5qwdX2bbgoJUoS3VbMe8JB) | [Barium 141](https://open.spotify.com/artist/6x27WIqTzh6wQD9vS0EkBp) | [On My Way](https://open.spotify.com/album/6bFlemOofIFzPMC7ystW9n) | 3:06 |
+| 235 | [The Flesh Opens the Sky](https://open.spotify.com/track/3tSTLHq62Fs5WPDN6rTGu6) | [Raphaël Novarina](https://open.spotify.com/artist/2a1ku6axhh00M3y40JK2as) | [The Flesh Opens the Sky](https://open.spotify.com/album/5WQ2lAUPs0uE4WkdKad8n0) | 2:41 |
 
-Snapshot ID: `AAA+3vkI9/nnEO1dffrVLJLgGaC9L3zj`
+Snapshot ID: `AAA+6eCKgdvYdRd2BczUFT06pm4dKciS`

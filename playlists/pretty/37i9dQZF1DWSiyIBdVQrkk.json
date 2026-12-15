@@ -1,6 +1,6 @@
 {
   "description": "The best in classic and contemporary Reggae. Cover: Original Koffee, for <a href=spotify:playlist:37i9dQZF1DX0rM1NjYKMJa> Carnival Sounds Live 2026.</a>",
-  "num_followers": 2100411,
+  "num_followers": 2100248,
   "original_name": "One Love",
   "owner": {
     "name": "Spotify",
@@ -391,22 +391,6 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
-        "name": "Legalize It (Legacy Edition)",
-        "url": "https://open.spotify.com/album/4ESdQfdgBr9yaYraKU0Vle"
-      },
-      "artists": [
-        {
-          "name": "Peter Tosh",
-          "url": "https://open.spotify.com/artist/0oea1hwGMfUxZbLxJc1XUN"
-        }
-      ],
-      "duration_ms": 279360,
-      "name": "Legalize It",
-      "url": "https://open.spotify.com/track/73lYI49LhfsscO33ohrGN0"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
         "name": "Personal",
         "url": "https://open.spotify.com/album/7gGfsO0o0JcxvgTpVB5sQf"
       },
@@ -419,6 +403,22 @@
       "duration_ms": 162920,
       "name": "Personal",
       "url": "https://open.spotify.com/track/4eEI8eLVGvvvqPL07bgyB6"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
+        "name": "Legalize It (Legacy Edition)",
+        "url": "https://open.spotify.com/album/4ESdQfdgBr9yaYraKU0Vle"
+      },
+      "artists": [
+        {
+          "name": "Peter Tosh",
+          "url": "https://open.spotify.com/artist/0oea1hwGMfUxZbLxJc1XUN"
+        }
+      ],
+      "duration_ms": 279360,
+      "name": "Legalize It",
+      "url": "https://open.spotify.com/track/73lYI49LhfsscO33ohrGN0"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -527,22 +527,6 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
-        "name": "Wanted Dread and Alive",
-        "url": "https://open.spotify.com/album/18s7KUeencxiAsv7ths3jK"
-      },
-      "artists": [
-        {
-          "name": "Peter Tosh",
-          "url": "https://open.spotify.com/artist/0oea1hwGMfUxZbLxJc1XUN"
-        }
-      ],
-      "duration_ms": 268213,
-      "name": "Wanted Dread and Alive - 2002 Remaster",
-      "url": "https://open.spotify.com/track/5jkxC8SIZJ4qqusxRPVS5s"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
         "name": "Music Is Life",
         "url": "https://open.spotify.com/album/3IySm9LueCi3FKBNexYOh6"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 239200,
       "name": "Rock Away",
       "url": "https://open.spotify.com/track/2RlVyAjLnGJQYp7uzpfUta"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
+        "name": "Wanted Dread and Alive",
+        "url": "https://open.spotify.com/album/18s7KUeencxiAsv7ths3jK"
+      },
+      "artists": [
+        {
+          "name": "Peter Tosh",
+          "url": "https://open.spotify.com/artist/0oea1hwGMfUxZbLxJc1XUN"
+        }
+      ],
+      "duration_ms": 268213,
+      "name": "Wanted Dread and Alive - 2002 Remaster",
+      "url": "https://open.spotify.com/track/5jkxC8SIZJ4qqusxRPVS5s"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -687,22 +687,6 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
-        "name": "Wisdom",
-        "url": "https://open.spotify.com/album/447C0uIwKJY0AXGkR6Bfa1"
-      },
-      "artists": [
-        {
-          "name": "Stick Figure",
-          "url": "https://open.spotify.com/artist/5SXEylV07TC57eanSxxg4R"
-        }
-      ],
-      "duration_ms": 323068,
-      "name": "Old Sunrise",
-      "url": "https://open.spotify.com/track/3IZVcI4XBomuSZTF6CBd28"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
         "name": "He Loves Us Both (feat. H.E.R.)",
         "url": "https://open.spotify.com/album/0x1tZBPycC2BPbosebRSr5"
       },
@@ -719,6 +703,22 @@
       "duration_ms": 221700,
       "name": "He Loves Us Both (feat. H.E.R.)",
       "url": "https://open.spotify.com/track/5SvKcEK87sdbOyrthx9ZAU"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
+        "name": "Wisdom",
+        "url": "https://open.spotify.com/album/447C0uIwKJY0AXGkR6Bfa1"
+      },
+      "artists": [
+        {
+          "name": "Stick Figure",
+          "url": "https://open.spotify.com/artist/5SXEylV07TC57eanSxxg4R"
+        }
+      ],
+      "duration_ms": 323068,
+      "name": "Old Sunrise",
+      "url": "https://open.spotify.com/track/3IZVcI4XBomuSZTF6CBd28"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -1047,6 +1047,22 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
+        "name": "In Our Sight",
+        "url": "https://open.spotify.com/album/1cAS2LMD5lfjq4jxhprxb6"
+      },
+      "artists": [
+        {
+          "name": "Skip Marley",
+          "url": "https://open.spotify.com/artist/4ryoUS0W8qXokfMxrlJt6O"
+        }
+      ],
+      "duration_ms": 236813,
+      "name": "In Our Sight",
+      "url": "https://open.spotify.com/track/2Z6LKK4NITZealrsv6KROq"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
         "name": "Party Girls (feat. Buju Banton)",
         "url": "https://open.spotify.com/album/0ixL0K67B2xkOjom88AdXQ"
       },
@@ -1063,22 +1079,6 @@
       "duration_ms": 243094,
       "name": "Party Girls (feat. Buju Banton)",
       "url": "https://open.spotify.com/track/5h0uJbjD9QEvXwigegc5O5"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
-        "name": "In Our Sight",
-        "url": "https://open.spotify.com/album/1cAS2LMD5lfjq4jxhprxb6"
-      },
-      "artists": [
-        {
-          "name": "Skip Marley",
-          "url": "https://open.spotify.com/artist/4ryoUS0W8qXokfMxrlJt6O"
-        }
-      ],
-      "duration_ms": 236813,
-      "name": "In Our Sight",
-      "url": "https://open.spotify.com/track/2Z6LKK4NITZealrsv6KROq"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -1675,26 +1675,6 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
-        "name": "Reggae Music International",
-        "url": "https://open.spotify.com/album/3D8EdfcL7b8mH9tOjR2QnU"
-      },
-      "artists": [
-        {
-          "name": "Jhayam",
-          "url": "https://open.spotify.com/artist/4Ekm84CINBTMHbhVJXh16I"
-        },
-        {
-          "name": "Steady Ground",
-          "url": "https://open.spotify.com/artist/25ez2aIhndmTRl1e3aEPDy"
-        }
-      ],
-      "duration_ms": 219011,
-      "name": "Reggae Music International",
-      "url": "https://open.spotify.com/track/6KIQ3sU5afux2J6LLKjrn9"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
         "name": "Don't Show Off",
         "url": "https://open.spotify.com/album/7iQGwbsoke1zy9TXtXrWhm"
       },
@@ -1711,6 +1691,26 @@
       "duration_ms": 240309,
       "name": "Don't Show Off",
       "url": "https://open.spotify.com/track/6g1OFTxXHuWE1kJQ8qlXhH"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
+        "name": "Reggae Music International",
+        "url": "https://open.spotify.com/album/3D8EdfcL7b8mH9tOjR2QnU"
+      },
+      "artists": [
+        {
+          "name": "Jhayam",
+          "url": "https://open.spotify.com/artist/4Ekm84CINBTMHbhVJXh16I"
+        },
+        {
+          "name": "Steady Ground",
+          "url": "https://open.spotify.com/artist/25ez2aIhndmTRl1e3aEPDy"
+        }
+      ],
+      "duration_ms": 219011,
+      "name": "Reggae Music International",
+      "url": "https://open.spotify.com/track/6KIQ3sU5afux2J6LLKjrn9"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -1783,6 +1783,22 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
+        "name": "The Israelites",
+        "url": "https://open.spotify.com/album/46BSjIgwm2NarXXFM8fEjX"
+      },
+      "artists": [
+        {
+          "name": "Desmond Dekker",
+          "url": "https://open.spotify.com/artist/1FcB6xMihhP9Hb6AdGVbWe"
+        }
+      ],
+      "duration_ms": 155866,
+      "name": "Israelites",
+      "url": "https://open.spotify.com/track/0di7hMT6o1ogeUN1XDB9Ft"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
         "name": "Hot Shot (International Version #2)",
         "url": "https://open.spotify.com/album/6NmFmPX56pcLBOFMhIiKvF"
       },
@@ -1799,22 +1815,6 @@
       "duration_ms": 235133,
       "name": "Angel",
       "url": "https://open.spotify.com/track/6dViIgkYIRccNImPln58rS"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
-        "name": "The Israelites",
-        "url": "https://open.spotify.com/album/46BSjIgwm2NarXXFM8fEjX"
-      },
-      "artists": [
-        {
-          "name": "Desmond Dekker",
-          "url": "https://open.spotify.com/artist/1FcB6xMihhP9Hb6AdGVbWe"
-        }
-      ],
-      "duration_ms": 155866,
-      "name": "Israelites",
-      "url": "https://open.spotify.com/track/0di7hMT6o1ogeUN1XDB9Ft"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -1851,6 +1851,26 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
+        "name": "Murder She Wrote Single",
+        "url": "https://open.spotify.com/album/4cEHufQKt2Mqojs9SMwUWQ"
+      },
+      "artists": [
+        {
+          "name": "Chaka Demus & Pliers",
+          "url": "https://open.spotify.com/artist/6RQkaOWddQmiLLJqSgnTbm"
+        },
+        {
+          "name": "Sly & Robbie",
+          "url": "https://open.spotify.com/artist/6jJG408jz8VayohX86nuTt"
+        }
+      ],
+      "duration_ms": 247133,
+      "name": "Murder She Wrote (Original Mix)",
+      "url": "https://open.spotify.com/track/0p4uJwIIGfN3tfTFvwALwB"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
         "name": "Jah Victory",
         "url": "https://open.spotify.com/album/7CoH3Na9J73DUay9gLU4fk"
       },
@@ -1863,6 +1883,22 @@
       "duration_ms": 267120,
       "name": "I Wish You Were Here",
       "url": "https://open.spotify.com/track/4AVIdds2A4E4UsZcVU0Uso"
+    },
+    {
+      "added_at": "2026-08-21 14:00:21",
+      "album": {
+        "name": "Black Star",
+        "url": "https://open.spotify.com/album/4vwPhmk9UeW85CnLXexdrB"
+      },
+      "artists": [
+        {
+          "name": "Anthony B",
+          "url": "https://open.spotify.com/artist/7Lij2ZLJJQOfGojVR3Wmqa"
+        }
+      ],
+      "duration_ms": 224840,
+      "name": "World A Reggae Music",
+      "url": "https://open.spotify.com/track/3Gym3Rtm6FHpTrLlJTcz3j"
     },
     {
       "added_at": "2026-08-21 14:00:21",
@@ -1907,26 +1943,6 @@
     {
       "added_at": "2026-08-21 14:00:21",
       "album": {
-        "name": "Murder She Wrote Single",
-        "url": "https://open.spotify.com/album/4cEHufQKt2Mqojs9SMwUWQ"
-      },
-      "artists": [
-        {
-          "name": "Chaka Demus & Pliers",
-          "url": "https://open.spotify.com/artist/6RQkaOWddQmiLLJqSgnTbm"
-        },
-        {
-          "name": "Sly & Robbie",
-          "url": "https://open.spotify.com/artist/6jJG408jz8VayohX86nuTt"
-        }
-      ],
-      "duration_ms": 247133,
-      "name": "Murder She Wrote (Original Mix)",
-      "url": "https://open.spotify.com/track/0p4uJwIIGfN3tfTFvwALwB"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
         "name": "Perfect Key Riddim",
         "url": "https://open.spotify.com/album/2qC5eoyN4hPlrNFZaEmyCr"
       },
@@ -1939,22 +1955,6 @@
       "duration_ms": 205714,
       "name": "Mama",
       "url": "https://open.spotify.com/track/1dTCwGjVspJIpA318cquIy"
-    },
-    {
-      "added_at": "2026-08-21 14:00:21",
-      "album": {
-        "name": "Legend (The Definitive Remasters)",
-        "url": "https://open.spotify.com/album/4qsXcmAgPNSliu6oMQGOQ9"
-      },
-      "artists": [
-        {
-          "name": "Bob Marley & The Wailers",
-          "url": "https://open.spotify.com/artist/2QsynagSdAqZj3U9HgDzjD"
-        }
-      ],
-      "duration_ms": 230733,
-      "name": "Is This Love",
-      "url": "https://open.spotify.com/track/5QTEEImISE4USGEwqAci8O"
     }
   ],
   "unique_name": "One Love",

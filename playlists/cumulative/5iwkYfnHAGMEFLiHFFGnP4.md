@@ -1,8 +1,8 @@
 [pretty](/playlists/pretty/5iwkYfnHAGMEFLiHFFGnP4.md) - cumulative - [plain](/playlists/plain/5iwkYfnHAGMEFLiHFFGnP4) - [githistory](https://github.githistory.xyz/mackorone/spotify-playlist-archive-2/blob/main/playlists/plain/5iwkYfnHAGMEFLiHFFGnP4)
 
-### [HITS 2026 \- Today's Top Songs](https://open.spotify.com/playlist/5iwkYfnHAGMEFLiHFFGnP4)
+### [HITS 2027 \- Today's Top Songs](https://open.spotify.com/playlist/5iwkYfnHAGMEFLiHFFGnP4)
 
-> HITS 2026 🔥 All of today's top chart hits and hot new releases from around the world\. Hit ♡ to hear the biggest new songs first! Cover: Ashe
+> HITS 2027 🔥 All of today's top chart hits and hot new releases from around the world\. Hit ♡ to hear the biggest new songs first! Cover: Ashe
 
 179 songs - 9 hr 56 min
 

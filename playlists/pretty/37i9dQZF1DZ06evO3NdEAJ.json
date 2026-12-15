@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 55609,
+  "num_followers": 55620,
   "original_name": "This Is La Fiera de Ojinaga",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAAD19PSHh65QuG47j0Zfom9n",
+  "snapshot_id": "ax3gAAAAAAC4XhsvgnfWGhCOzh/elqyH",
   "tracks": [
     {
       "added_at": null,
@@ -443,22 +443,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "10/10",
-        "url": "https://open.spotify.com/album/0kGyBvtwZXCcZK4kTdXuQb"
-      },
-      "artists": [
-        {
-          "name": "La Fiera de Ojinaga",
-          "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
-        }
-      ],
-      "duration_ms": 161853,
-      "name": "Bingo",
-      "url": "https://open.spotify.com/track/5zHkCFv17jKavqJPRZITWJ"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "La Novena Maravilla",
         "url": "https://open.spotify.com/album/6Tfu5rYl1kXCKtTdEKstfO"
       },
@@ -471,6 +455,22 @@
       "duration_ms": 140746,
       "name": "ROBOT",
       "url": "https://open.spotify.com/track/0S7eNrGkrrzmbgdXh5sWxH"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "10/10",
+        "url": "https://open.spotify.com/album/0kGyBvtwZXCcZK4kTdXuQb"
+      },
+      "artists": [
+        {
+          "name": "La Fiera de Ojinaga",
+          "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
+        }
+      ],
+      "duration_ms": 161853,
+      "name": "Bingo",
+      "url": "https://open.spotify.com/track/5zHkCFv17jKavqJPRZITWJ"
     },
     {
       "added_at": null,
@@ -543,6 +543,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Retro & Hits",
+        "url": "https://open.spotify.com/album/3ofMeo9ODqJDAnqKBHsScj"
+      },
+      "artists": [
+        {
+          "name": "La Fiera de Ojinaga",
+          "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
+        }
+      ],
+      "duration_ms": 191518,
+      "name": "Te Amo",
+      "url": "https://open.spotify.com/track/5g5gtCn1i6kojn1BTsu1pp"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Despu\u00e9s Del Silencio",
         "url": "https://open.spotify.com/album/3Xt6dMXBpu4QNf4ng4w8d7"
       },
@@ -575,22 +591,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Retro & Hits",
-        "url": "https://open.spotify.com/album/3ofMeo9ODqJDAnqKBHsScj"
-      },
-      "artists": [
-        {
-          "name": "La Fiera de Ojinaga",
-          "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
-        }
-      ],
-      "duration_ms": 191518,
-      "name": "Te Amo",
-      "url": "https://open.spotify.com/track/5g5gtCn1i6kojn1BTsu1pp"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Yo No Dije",
         "url": "https://open.spotify.com/album/09jfMTx04SaHmWSB1Mq3Kl"
       },
@@ -611,22 +611,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Despu\u00e9s Del Silencio",
-        "url": "https://open.spotify.com/album/3Xt6dMXBpu4QNf4ng4w8d7"
-      },
-      "artists": [
-        {
-          "name": "La Fiera de Ojinaga",
-          "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
-        }
-      ],
-      "duration_ms": 153344,
-      "name": "Dej\u00e9monos de Cosas",
-      "url": "https://open.spotify.com/track/6sjitw2BdNLkIrqibbxslc"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "7.2",
         "url": "https://open.spotify.com/album/3PvzlNzZj7gaNlWDR6YdKB"
       },
@@ -643,6 +627,22 @@
     {
       "added_at": null,
       "album": {
+        "name": "Despu\u00e9s Del Silencio",
+        "url": "https://open.spotify.com/album/3Xt6dMXBpu4QNf4ng4w8d7"
+      },
+      "artists": [
+        {
+          "name": "La Fiera de Ojinaga",
+          "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
+        }
+      ],
+      "duration_ms": 153344,
+      "name": "Dej\u00e9monos de Cosas",
+      "url": "https://open.spotify.com/track/6sjitw2BdNLkIrqibbxslc"
+    },
+    {
+      "added_at": null,
+      "album": {
         "name": "Retro & Hits",
         "url": "https://open.spotify.com/album/3ofMeo9ODqJDAnqKBHsScj"
       },
@@ -652,9 +652,9 @@
           "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
         }
       ],
-      "duration_ms": 207182,
-      "name": "Olvidarte \u00bfC\u00f3mo?",
-      "url": "https://open.spotify.com/track/6qoLoLaw4zC48XERFdTBgN"
+      "duration_ms": 160568,
+      "name": "No Me Doy por Vencido",
+      "url": "https://open.spotify.com/track/0vtTt7I6lz39voTqajJ7qi"
     },
     {
       "added_at": null,
@@ -716,9 +716,9 @@
           "url": "https://open.spotify.com/artist/6qm0DFounuQWwu6IF0ZGH2"
         }
       ],
-      "duration_ms": 160568,
-      "name": "No Me Doy por Vencido",
-      "url": "https://open.spotify.com/track/0vtTt7I6lz39voTqajJ7qi"
+      "duration_ms": 207182,
+      "name": "Olvidarte \u00bfC\u00f3mo?",
+      "url": "https://open.spotify.com/track/6qoLoLaw4zC48XERFdTBgN"
     },
     {
       "added_at": null,

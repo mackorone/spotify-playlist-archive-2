@@ -1278,10 +1278,28 @@
       ],
       "date_added": "2024-06-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 248213,
       "name": "Deeper",
       "url": "https://open.spotify.com/track/6tzBRnVIu9NzDJjLsAJF0g"
+    },
+    {
+      "album": {
+        "name": "When Saturn Returns",
+        "url": "https://open.spotify.com/album/7747qoZwY5j8OkSkQ4kM51"
+      },
+      "artists": [
+        {
+          "name": "Grace Carter",
+          "url": "https://open.spotify.com/artist/2LuHL7im4aCEmfOlD4rxBC"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 162758,
+      "name": "Deeper",
+      "url": "https://open.spotify.com/track/6aRE4N7aYIXEyaXLxwDH9v"
     },
     {
       "album": {

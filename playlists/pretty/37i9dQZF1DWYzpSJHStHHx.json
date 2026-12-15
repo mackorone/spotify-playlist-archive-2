@@ -1,6 +1,6 @@
 {
   "description": "All the sunny surf rock you need. ",
-  "num_followers": 482724,
+  "num_followers": 482686,
   "original_name": "Surf Rock Sunshine",
   "owner": {
     "name": "Spotify",
@@ -447,22 +447,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Mystic Braves",
-        "url": "https://open.spotify.com/album/5CCSf3Ggf0oPVMC3arbLck"
-      },
-      "artists": [
-        {
-          "name": "Mystic Braves",
-          "url": "https://open.spotify.com/artist/2EfFOe92ZZHE2lpappD8js"
-        }
-      ],
-      "duration_ms": 243840,
-      "name": "Mystic Rabbit",
-      "url": "https://open.spotify.com/track/4g0e1m76WY9MLq5gDZ5OLI"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "For The Dreams",
         "url": "https://open.spotify.com/album/408SgNp6BOa0lUetUrnkT1"
       },
@@ -475,6 +459,22 @@
       "duration_ms": 225198,
       "name": "Southerly",
       "url": "https://open.spotify.com/track/5DpYq9kUygUHOOR3LKXuYv"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Mystic Braves",
+        "url": "https://open.spotify.com/album/5CCSf3Ggf0oPVMC3arbLck"
+      },
+      "artists": [
+        {
+          "name": "Mystic Braves",
+          "url": "https://open.spotify.com/artist/2EfFOe92ZZHE2lpappD8js"
+        }
+      ],
+      "duration_ms": 243840,
+      "name": "Mystic Rabbit",
+      "url": "https://open.spotify.com/track/4g0e1m76WY9MLq5gDZ5OLI"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -495,22 +495,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Riders Of The Moon",
-        "url": "https://open.spotify.com/album/0IXJHSmObrtPbAWqzi8Wdk"
-      },
-      "artists": [
-        {
-          "name": "Arc De Soleil",
-          "url": "https://open.spotify.com/artist/2iLMJdaqsQ44X7MPRD7rR5"
-        }
-      ],
-      "duration_ms": 199893,
-      "name": "Riders Of The Moon",
-      "url": "https://open.spotify.com/track/0deK1kN7aBhfhCy0BEoN1G"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Benefit",
         "url": "https://open.spotify.com/album/4MsY2UUXL5RnXLI9DNlaG8"
       },
@@ -523,6 +507,22 @@
       "duration_ms": 201284,
       "name": "Benefit",
       "url": "https://open.spotify.com/track/3mGHXcMY8iOBJja0C52Cax"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Riders Of The Moon",
+        "url": "https://open.spotify.com/album/0IXJHSmObrtPbAWqzi8Wdk"
+      },
+      "artists": [
+        {
+          "name": "Arc De Soleil",
+          "url": "https://open.spotify.com/artist/2iLMJdaqsQ44X7MPRD7rR5"
+        }
+      ],
+      "duration_ms": 199893,
+      "name": "Riders Of The Moon",
+      "url": "https://open.spotify.com/track/0deK1kN7aBhfhCy0BEoN1G"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -559,22 +559,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "News of the Universe",
-        "url": "https://open.spotify.com/album/1GUFHInzictK6bRxCdRUft"
-      },
-      "artists": [
-        {
-          "name": "La Luz",
-          "url": "https://open.spotify.com/artist/6QRlkjrHz5A62mqeNZz7t3"
-        }
-      ],
-      "duration_ms": 212075,
-      "name": "Poppies",
-      "url": "https://open.spotify.com/track/4oiZ494M5fJgMhdqew0n8p"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Naked At Your Door",
         "url": "https://open.spotify.com/album/7feR1LQyiFUVRTI0xnUST4"
       },
@@ -587,6 +571,22 @@
       "duration_ms": 151384,
       "name": "Lady",
       "url": "https://open.spotify.com/track/3lsdBDbTqaJOY5xcS4DTJ4"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "News of the Universe",
+        "url": "https://open.spotify.com/album/1GUFHInzictK6bRxCdRUft"
+      },
+      "artists": [
+        {
+          "name": "La Luz",
+          "url": "https://open.spotify.com/artist/6QRlkjrHz5A62mqeNZz7t3"
+        }
+      ],
+      "duration_ms": 212075,
+      "name": "Poppies",
+      "url": "https://open.spotify.com/track/4oiZ494M5fJgMhdqew0n8p"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -751,22 +751,6 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "III: Arcade Dynamics",
-        "url": "https://open.spotify.com/album/1qJHtKPrmdreEmFOPPrTcf"
-      },
-      "artists": [
-        {
-          "name": "Ducktails",
-          "url": "https://open.spotify.com/artist/5FQbU5Lrb4pFcW45ZgZzMx"
-        }
-      ],
-      "duration_ms": 259317,
-      "name": "Killin' the Vibe",
-      "url": "https://open.spotify.com/track/4NcYXkAAvldlvl7esKz5A3"
-    },
-    {
-      "added_at": "2026-10-22 13:00:19",
-      "album": {
         "name": "Bouquet",
         "url": "https://open.spotify.com/album/2fYv0avSo1PrUgyjH3DHew"
       },
@@ -783,18 +767,18 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Kamakura",
-        "url": "https://open.spotify.com/album/64p9VeLQsDBEBQgifPMPsu"
+        "name": "III: Arcade Dynamics",
+        "url": "https://open.spotify.com/album/1qJHtKPrmdreEmFOPPrTcf"
       },
       "artists": [
         {
-          "name": "Yuzostate",
-          "url": "https://open.spotify.com/artist/0wp464QhpVc7hKfT6jNEp5"
+          "name": "Ducktails",
+          "url": "https://open.spotify.com/artist/5FQbU5Lrb4pFcW45ZgZzMx"
         }
       ],
-      "duration_ms": 187500,
-      "name": "Kamakura",
-      "url": "https://open.spotify.com/track/2N7XCLNPXNYOIA6R6Oawn1"
+      "duration_ms": 259317,
+      "name": "Killin' the Vibe",
+      "url": "https://open.spotify.com/track/4NcYXkAAvldlvl7esKz5A3"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -811,6 +795,22 @@
       "duration_ms": 151838,
       "name": "Out Of Here",
       "url": "https://open.spotify.com/track/3HiH0AHki9UZDRfXnjL0dJ"
+    },
+    {
+      "added_at": "2026-10-22 13:00:19",
+      "album": {
+        "name": "Kamakura",
+        "url": "https://open.spotify.com/album/64p9VeLQsDBEBQgifPMPsu"
+      },
+      "artists": [
+        {
+          "name": "Yuzostate",
+          "url": "https://open.spotify.com/artist/0wp464QhpVc7hKfT6jNEp5"
+        }
+      ],
+      "duration_ms": 187500,
+      "name": "Kamakura",
+      "url": "https://open.spotify.com/track/2N7XCLNPXNYOIA6R6Oawn1"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -847,8 +847,8 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "LONG LIVE THE WILDERNESS",
-        "url": "https://open.spotify.com/album/74G6zlK0eqHKbdleUXtafE"
+        "name": "Mushroom",
+        "url": "https://open.spotify.com/album/2B2c7Sr3eEaEYyM5qrwYyu"
       },
       "artists": [
         {
@@ -856,9 +856,9 @@
           "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
         }
       ],
-      "duration_ms": 286209,
-      "name": "LONG LIVE THE WILDERNESS",
-      "url": "https://open.spotify.com/track/0F3XAOuJuMY1dUll6lR0RY"
+      "duration_ms": 205974,
+      "name": "Obsession",
+      "url": "https://open.spotify.com/track/6nOyxthqenZOOl1sWNeg2v"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -927,8 +927,8 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Mushroom",
-        "url": "https://open.spotify.com/album/2B2c7Sr3eEaEYyM5qrwYyu"
+        "name": "LONG LIVE THE WILDERNESS",
+        "url": "https://open.spotify.com/album/74G6zlK0eqHKbdleUXtafE"
       },
       "artists": [
         {
@@ -936,9 +936,9 @@
           "url": "https://open.spotify.com/artist/2UmG7WphL1CMN7mVWyhE7u"
         }
       ],
-      "duration_ms": 205974,
-      "name": "Obsession",
-      "url": "https://open.spotify.com/track/6nOyxthqenZOOl1sWNeg2v"
+      "duration_ms": 286209,
+      "name": "LONG LIVE THE WILDERNESS",
+      "url": "https://open.spotify.com/track/0F3XAOuJuMY1dUll6lR0RY"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -1007,18 +1007,18 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Officially",
-        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
+        "name": "Sharks",
+        "url": "https://open.spotify.com/album/3Ux3tqe169UnBo1a7gREiL"
       },
       "artists": [
         {
-          "name": "Way Dynamic",
-          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
+          "name": "Dune Rats",
+          "url": "https://open.spotify.com/artist/0KtaCKmTMIQZsxlOgyNa04"
         }
       ],
-      "duration_ms": 205144,
-      "name": "Officially",
-      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
+      "duration_ms": 221842,
+      "name": "Sharks",
+      "url": "https://open.spotify.com/track/1Q5izvlLFm6gQZyaxJHEHy"
     },
     {
       "added_at": "2026-10-22 13:00:19",
@@ -1055,18 +1055,18 @@
     {
       "added_at": "2026-10-22 13:00:19",
       "album": {
-        "name": "Sharks",
-        "url": "https://open.spotify.com/album/3Ux3tqe169UnBo1a7gREiL"
+        "name": "Officially",
+        "url": "https://open.spotify.com/album/2JLycznyORfKJDAxKa5Zbv"
       },
       "artists": [
         {
-          "name": "Dune Rats",
-          "url": "https://open.spotify.com/artist/0KtaCKmTMIQZsxlOgyNa04"
+          "name": "Way Dynamic",
+          "url": "https://open.spotify.com/artist/10aehkZWLg2dqDftjp5SXk"
         }
       ],
-      "duration_ms": 221842,
-      "name": "Sharks",
-      "url": "https://open.spotify.com/track/1Q5izvlLFm6gQZyaxJHEHy"
+      "duration_ms": 205144,
+      "name": "Officially",
+      "url": "https://open.spotify.com/track/2f2OVYYAuKikmGFZrJNHdy"
     },
     {
       "added_at": "2026-10-22 13:00:19",

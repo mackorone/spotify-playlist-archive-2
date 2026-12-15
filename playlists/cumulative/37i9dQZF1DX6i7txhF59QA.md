@@ -2,9 +2,9 @@
 
 ### [K\-트롯 스타 \(K\-Trot Stars\)](https://open.spotify.com/playlist/37i9dQZF1DX6i7txhF59QA)
 
-> 신나는 트로트 멜로디를 즐겨보세요! \(커버: Jang Minho \(장민호\)\)<br/>Let's party with cheerful Korean trot medley.
+> 신나는 트로트 멜로디를 즐겨보세요! \(커버: Park Ji Hyeon \(박지현\)\) Enjoy the joyful sound of Korean trot!
 
-1,128 songs - 2 day 16 hr 34 min
+1,129 songs - 2 day 16 hr 38 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -1095,6 +1095,7 @@
 | [운명에게](https://open.spotify.com/track/4u9Kk4YuuJ7GSPXLWqETjL) | [Jang Yoon\-Jeong](https://open.spotify.com/artist/1zeaekWal9sG8T6INxaeQM) | [장윤정 BEST 2020](https://open.spotify.com/album/5EhlXil84VfiTfzZnML0FJ) | 3:35 | 2023-07-24 | 2023-08-24 |
 | [울엄마](https://open.spotify.com/track/7e3kodG53Mzgl11PvErf5p) | [충청걸스\(윤서령](https://open.spotify.com/artist/00G21dVdlwAqBfhnjWoOCj), [이송연](https://open.spotify.com/artist/1V0rYogNR6sKkRqP3A2p1Z), [김산하\)](https://open.spotify.com/artist/554bhzomwHRS7Y5OGWL2qY) | [Korean Trot Contest PART.5](https://open.spotify.com/album/73AYOATUIFhqWlhWCAR3eF) | 4:57 | 2022-05-03 | 2022-07-26 |
 | [으뜸 타령](https://open.spotify.com/track/4hc4QlUdU1EsiGQ7jqnmqf) | [빈예서](https://open.spotify.com/artist/6fFup68T3XU6mzzmVUkZEi) | [으뜸 타령](https://open.spotify.com/album/22TvcRQYqZ8kUUStTNxYUW) | 3:07 | 2026-10-31 |  |
+| [이 밤의 부르스](https://open.spotify.com/track/47FVxwms1m8EgiDIBultN7) | [Park Ji Hyeon](https://open.spotify.com/artist/2CFHyUZhzBjMd5w0CPzP1Q) | [이 밤의 부르스](https://open.spotify.com/album/55Zdslqng0sbjyGtH64M2v) | 3:38 | 2026-12-15 |  |
 | [이 오빠 뭐야](https://open.spotify.com/track/2trWoBXnXzsovpZiemRdwD) | [YOYOMI](https://open.spotify.com/artist/0wsUMUOnEa7yYtdqo1WFOR) | [첫번째 이야기](https://open.spotify.com/album/0e0mopDBIDzNOBPJDEwmXo) | 3:38 | 2022-04-22 |  |
 | [이런 날 기다렸나요](https://open.spotify.com/track/487wNOBS9NKPdppvXw9A3g) | [Kim Heejae](https://open.spotify.com/artist/02mf5BLKtAfIkAKozHPmU5) | [이런 날 기다렸나요](https://open.spotify.com/album/26YXRotIt5FQVQfFvcOKKW) | 2:51 | 2026-10-31 |  |
 | [이정표](https://open.spotify.com/track/6VA5ZYFK8zazBHMh54nSlx) | [Joo Hyun Mi](https://open.spotify.com/artist/1x8edEOuw9IqI1vhk2UYrU) | [소회](https://open.spotify.com/album/6CMybEn0H4058y6OZSr6Iv) | 3:40 | 2025-09-22 | 2026-05-14 |

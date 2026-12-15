@@ -4,7 +4,7 @@
 
 > Lo nuevo del mundo tropical\. Cover: Ryan Castro
 
-1,032 songs - 2 day 10 hr 43 min
+1,033 songs - 2 day 10 hr 46 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -796,7 +796,7 @@
 | [Quimicas de Amor](https://open.spotify.com/track/7hOKkEkiw2gUlJLXFFbT6s) | [J\-Dream](https://open.spotify.com/artist/43UkDk4JiVnOIVZdMHhO0Z), [Lady laura La morena del swing](https://open.spotify.com/artist/1oq10cOkNQAk6T63equyFp) | [Quimicas de Amor](https://open.spotify.com/album/0PA3JHgKlI5jzf8VdLPEE2) | 3:05 | 2022-03-25 | 2022-06-30 |
 | [Quinceañera](https://open.spotify.com/track/5WhqFotjTNZgX3HjcGfKNw) | [Lenier](https://open.spotify.com/artist/4zWFlKgU4j7ryWg5nsOmU6) | [Quinceañera](https://open.spotify.com/album/2ZknuUaHItGDmKNOVMSS7i) | 2:43 | 2024-04-05 | 2024-06-08 |
 | [Quiéreme Tal Como Soy](https://open.spotify.com/track/1GfWZOqa0uvV9O9FqtOfIC) | [Lirow](https://open.spotify.com/artist/7DstIz9YAYYupeK7r5tbbs) | [Quiéreme Tal Como Soy](https://open.spotify.com/album/0DDUE4q5zhXihjbXLt2HPe) | 3:31 | 2025-08-15 | 2025-11-08 |
-| [Qué Andas Haciendo](https://open.spotify.com/track/2Pv1g4OMtsdeQw3QF5v1it) | [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ), [Ke Personajes](https://open.spotify.com/artist/06Q5VlSAku57lFzyME3HrM) | [Qué Andas Haciendo](https://open.spotify.com/album/5aglfekM0ZJCRb83xKQ2Re) | 3:19 | 2026-08-14 |  |
+| [Qué Andas Haciendo](https://open.spotify.com/track/2Pv1g4OMtsdeQw3QF5v1it) | [Carín León](https://open.spotify.com/artist/66ihevNkSYNzRAl44dx6jJ), [Ke Personajes](https://open.spotify.com/artist/06Q5VlSAku57lFzyME3HrM) | [Qué Andas Haciendo](https://open.spotify.com/album/5aglfekM0ZJCRb83xKQ2Re) | 3:19 | 2026-08-14 | 2026-12-15 |
 | [Qué Culpa Tengo Yo \(feat\. Rafa Pabön\)](https://open.spotify.com/track/4AixJH9KlcFih0TeGxBMDa) | [Sergio George](https://open.spotify.com/artist/4Ht1HigABvctq7wW4D3jAC), [Lenny Tavárez](https://open.spotify.com/artist/1pQWsZQehhS4wavwh7Fnxd), [Christian Alicea](https://open.spotify.com/artist/7e3WPrCLa3zHg6Er0lq7mp), [Rafa Pabön](https://open.spotify.com/artist/11YLRSsZA3YVuQQtHXKTlz) | [Qué Culpa Tengo Yo \(feat\. Rafa Pabön\)](https://open.spotify.com/album/13UxJwBgIkL0IUbSOJSWgv) | 3:30 | 2024-11-15 | 2025-03-01 |
 | [Qué Hubiera Pasado](https://open.spotify.com/track/2IiYQMlKqUcy7B5aSFrjwK) | [Angela](https://open.spotify.com/artist/4pVwuoiEckq2nBqEjGQhla) | [Angela](https://open.spotify.com/album/1wnYM7OWNpmz1CNOel10X8) | 2:47 | 2026-10-16 |  |
 | [Qué ironía](https://open.spotify.com/track/3vA305QrbCHIRpZHPxzvRK) | [La T y La M](https://open.spotify.com/artist/1FxPMQ9A0882eNDx3ZkD6B), [J Balvin](https://open.spotify.com/artist/1vyhD5VmyZ7KMfW5gqLgo5) | [Qué ironía](https://open.spotify.com/album/134ET38XKvKfuV2a0DiOXv) | 2:17 | 2026-09-11 | 2026-11-07 |
@@ -1012,6 +1012,7 @@
 | [WhyWhyWhy](https://open.spotify.com/track/4MALb9gMN1MekUShLQZQFM) | [LAGOS](https://open.spotify.com/artist/7uQ1D2NNHs5cUL3CLKRbia) | [WhyWhyWhy](https://open.spotify.com/album/7fDHcWiIEOJuljTNta0UhS) | 2:39 | 2026-06-26 | 2026-09-05 |
 | [Wiki Wiki feat\. Proyecto Uno \(Catire & Agustin Quinta Esmeralda Remix\)](https://open.spotify.com/track/0bAmcFtOr8CQvvuboreaXO) | [Los Amigos Invisibles](https://open.spotify.com/artist/5x3mrCTZmkoTXURN7pWdGN), [Proyecto Uno](https://open.spotify.com/artist/6w1XCiB8efbfnusJ2jzmvu) | [Wiki Wiki EP](https://open.spotify.com/album/63Cj9W5cVv6gxo5aDu52iR) | 3:27 | 2025-06-13 | 2025-09-06 |
 | [Worst Way](https://open.spotify.com/track/0yKJSkZNSHuMuTSOl9bOJM) | [Tony Succar](https://open.spotify.com/artist/17S2mEKDY4xHBWCy9kAPzk), [YX](https://open.spotify.com/artist/2Fv2ioUtRdjP2i5ilLcDPs), [Kenyi](https://open.spotify.com/artist/6AdFGjfHin3ow9yC5qE2TW) | [Worst Way](https://open.spotify.com/album/4qT54sqjsyssX4fNZgBkUv) | 4:05 | 2022-01-01 | 2022-06-30 |
+| [Y Como Es El \- En Vivo](https://open.spotify.com/track/346BC57T6gqfEyaXS4AGvT) | [YORFERIAS](https://open.spotify.com/artist/7p61gRXJMzdZ43uPvixXnr) | [Y Como Es El \(En Vivo\)](https://open.spotify.com/album/5ZqXvvklrJMXh2fJnu3Aog) | 3:08 | 2026-12-14 |  |
 | [Y Como Te Olvido](https://open.spotify.com/track/5Pi7YhGmhGUunb82WJKOyT) | [Eddy Herrera](https://open.spotify.com/artist/4yNdrUaF54csrLixVTnqzC) | [Aqui Estoy](https://open.spotify.com/album/2qdkE76wD3jBn1wiwnxFh4) | 3:40 | 2022-04-29 | 2023-01-14 |
 | [Y Es Que Tú](https://open.spotify.com/track/3SkTma6eRPQjOya9eJ8O2a) | [Daniel Simo](https://open.spotify.com/artist/4HZGfCiVVgfmaKlvyIF65k) | [Y Es Que Tú](https://open.spotify.com/album/035oNkTZ5GQaPauU4HPuei) | 2:55 | 2022-03-25 | 2022-06-30 |
 | [Y Qué Pasó ?](https://open.spotify.com/track/23cq5p4kjAmxdfORjZjHyZ) | [Williams Mizrahi](https://open.spotify.com/artist/7zxz8eBmAkA0B7b80Qrxxu) | [Y Qué Pasó ?](https://open.spotify.com/album/1JDpx1k4eB4Ff24IGxa27w) | 4:41 | 2022-04-29 | 2022-06-30 |

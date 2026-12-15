@@ -2,9 +2,9 @@
 
 ### [Classiques du Rap FR](https://open.spotify.com/playlist/37i9dQZF1DWSrqNVMcxGKc)
 
-> Tous les classiques du rap français dans une seule playlist ! Photo : Ärsenik
+> Tous les classiques du rap français dans une seule playlist ! Photo : 113
 
-61 songs - 4 hr 28 min
+64 songs - 4 hr 39 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -19,18 +19,20 @@
 | [Bouge de là \- Part\. 1](https://open.spotify.com/track/24PxaqIrZ3cujSNRQDBa6m) | [MC Solaar](https://open.spotify.com/artist/3nU8TSIICYDbUqRpJISTRE) | [Bouge de là](https://open.spotify.com/album/7BQlAZbGDyIB1xoAfrSHUj) | 3:11 | 2025-04-11 |  |
 | [Boulbi](https://open.spotify.com/track/5NfigFlUBUEBgMFOq1rfkB) | [Booba](https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL) | [Ouest Side](https://open.spotify.com/album/3yT2JhKAfo78iIqgEkZNVw) | 4:03 | 2025-04-11 |  |
 | [Boxe avec les mots](https://open.spotify.com/track/5QSGPhlzVUIqYjmjEANDdm) | [Ärsenik](https://open.spotify.com/artist/3Mo6O9iqKSw3Mn6v5zZfEy) | [Quelques gouttes suffisent](https://open.spotify.com/album/079hEIrYaDqnvcvkcX6il3) | 4:20 | 2025-04-11 |  |
+| [Caroline](https://open.spotify.com/track/7esR7jO5Fyl78B6CwwhZJy) | [MC Solaar](https://open.spotify.com/artist/3nU8TSIICYDbUqRpJISTRE) | [Qui sème le vent récolte le tempo](https://open.spotify.com/album/5hM61fBUA5OIMJUUuMrzyH) | 4:43 | 2026-12-15 |  |
 | [Dans ma rue \- High for the Chronic !](https://open.spotify.com/track/3DTl0VOkyprQN95ljYlHDj) | [Doc Gynéco](https://open.spotify.com/artist/4GX9CqwqWtb76wuXwbXR6b) | [Première consultation \(Edition 20ème anniversaire\)](https://open.spotify.com/album/0VB37oH6NUjdAlKlpU40yn) | 4:01 | 2025-04-11 |  |
 | [Def Bond \- Secret Défense Remix](https://open.spotify.com/track/3RH64YNK3SmXLliHPQGK6v) | [Kheops](https://open.spotify.com/artist/7g9QCyx9r1R424eMqNtM2g), [Def Bond](https://open.spotify.com/artist/3cKhdxfVTEiaFtSaixLuic) | [Sad Hill](https://open.spotify.com/album/2IukeSRpZNwUXnQq20BDjz) | 4:27 | 2025-04-11 |  |
 | [Du ferme](https://open.spotify.com/track/6k8ynYPD7SjWpDShcImkz1) | [La Fouine](https://open.spotify.com/artist/6QS84S3i4gwdEKqWoTtDLd) | [Mes Repères](https://open.spotify.com/album/1kpuJKxtlonnNGwTlB0ZYU) | 3:52 | 2025-04-11 |  |
 | [Gravé dans la roche](https://open.spotify.com/track/0LZ90308GB1Tp05STjabeC) | [SNIPER](https://open.spotify.com/artist/1nTVNdaDAzXB1AbP30cGk6) | [Gravé dans la roche](https://open.spotify.com/album/6chD9SocKyshylTuhbKV2O) | 4:45 | 2025-04-11 |  |
 | [J'fais mon job à plein temps](https://open.spotify.com/track/29f6hufsY5ULe3NGXZhzBs) | [Busta Flex](https://open.spotify.com/artist/1eDFNPc0Y0eMbG03c89Dmw) | [Busta Flex](https://open.spotify.com/album/12RyBpjExz7BVRKQaEoGJv) | 4:00 | 2025-04-11 |  |
-| [J'pète les plombs](https://open.spotify.com/track/5onlhFwHJhp0ff2tPju2X6) | [disiz](https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g) | [Le collector, Vol\. 1](https://open.spotify.com/album/7KXG0Bm2zU9B6WpfRpFmiM) | 4:04 | 2025-04-11 |  |
+| [J'pète les plombs](https://open.spotify.com/track/5onlhFwHJhp0ff2tPju2X6) | [disiz](https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g) | [Le collector, Vol\. 1](https://open.spotify.com/album/7KXG0Bm2zU9B6WpfRpFmiM) | 4:04 | 2025-04-11 | 2026-12-15 |
 | [J'rap pour les mino\(rités\)](https://open.spotify.com/track/3nbUqqOW1TeQEETHwLz9n7) | [Les Sages Poètes de la rue](https://open.spotify.com/artist/5cHEMXrGvrs8I6iYWNwTkh) | [Jusqu'à l'amour](https://open.spotify.com/album/1mfWdq0QxYT9t5PJweMmgR) | 3:39 | 2025-04-11 |  |
 | [J't'emmerde](https://open.spotify.com/track/2oHYUp3r57OvTt8ZyH5PDc) | [MC Jean Gab'1](https://open.spotify.com/artist/6IYlGuJXicyjCIGRDNxSlR) | [Ma vie](https://open.spotify.com/album/4OkLWNLZfLSZEWoIfrgjow) | 5:23 | 2025-04-11 |  |
 | [Je danse le Mia](https://open.spotify.com/track/3vTgQBHiLsJ40XpQlQxlhG) | [IAM](https://open.spotify.com/artist/56Q6weEROZ1RsVrTak8Bm7) | [Anthologie IAM \(1991\-2004\)](https://open.spotify.com/album/2jEJLiF5RE2JSCju5x6Avw) | 4:27 | 2025-04-11 |  |
 | [Jeune Demoiselle](https://open.spotify.com/track/42apdJFDH65Ew9RVuldbrb) | [Diam's](https://open.spotify.com/artist/6379rD5bSEwInazkKhZ9DM) | [Dans Ma Bulle](https://open.spotify.com/album/1ZlqqgXvzlq8kZBKsY0hWO) | 4:10 | 2025-04-11 |  |
 | [L'enfant seul](https://open.spotify.com/track/3hR6FtDMsgTIO3a4VIucIK) | [Oxmo Puccino](https://open.spotify.com/artist/44bvfFf9VeGwVjK0QDqQ7O) | [Opera Puccino](https://open.spotify.com/album/1j19ltx8inseOGYmKaLO5Q) | 4:10 | 2025-04-11 |  |
-| [L'impertinent](https://open.spotify.com/track/4noS6GiHvecd2uXwYJBPR0) | [Fabe](https://open.spotify.com/artist/5Jh4UFOCWwleD3kcd88xyh) | [Détournement de son](https://open.spotify.com/album/0Xm6bbsRBZq7puPAveJF0a) | 3:50 | 2025-04-11 |  |
+| [L'impertinent](https://open.spotify.com/track/646LPzxGlZVXek0WcXLyso) | [Fabe](https://open.spotify.com/artist/5Jh4UFOCWwleD3kcd88xyh) | [Détournement De Son](https://open.spotify.com/album/7uq73pfWH2r684S9gjELlw) | 1:55 | 2026-12-15 |  |
+| [L'impertinent](https://open.spotify.com/track/4noS6GiHvecd2uXwYJBPR0) | [Fabe](https://open.spotify.com/artist/5Jh4UFOCWwleD3kcd88xyh) | [Détournement de son](https://open.spotify.com/album/0Xm6bbsRBZq7puPAveJF0a) | 3:50 | 2025-04-11 | 2026-12-15 |
 | [La Boulette \(Génération Nan Nan\)](https://open.spotify.com/track/1Vf09Cxf2jqSkU6sfueYAq) | [Diam's](https://open.spotify.com/artist/6379rD5bSEwInazkKhZ9DM) | [Dans Ma Bulle](https://open.spotify.com/album/1ZlqqgXvzlq8kZBKsY0hWO) | 3:51 | 2025-04-11 |  |
 | [La fièvre](https://open.spotify.com/track/0t4J6vsfIb5wtYcSdht9yy) | [Suprême NTM](https://open.spotify.com/artist/4ko6Ysxtvx9EY9GEFslrIz) | [Paris sous les bombes](https://open.spotify.com/album/6JebPktdIx7M8WzADPZaD8) | 4:05 | 2025-04-11 |  |
 | [La haine](https://open.spotify.com/track/4HNH7bIAIscir2rVqVi2eV) | [Cut Killer](https://open.spotify.com/artist/1qBSTVOOFSTKWn3TQUtWqw) | [HH Classics, Vol\. 1](https://open.spotify.com/album/2nWjZiN1GqmZf5T0XxqL0J) | 2:19 | 2025-04-11 |  |
@@ -42,9 +44,10 @@
 | [Le son qui tue \(avec Natty\)](https://open.spotify.com/track/3ee6eXqZqJo3DJEiBr1SHs) | [Rohff](https://open.spotify.com/artist/32UhRcgdXO6LdLhOpfIdxp), [Natty](https://open.spotify.com/artist/6DgyAh4MS5wtfJcP5DH2FT) | [la fierte des notres](https://open.spotify.com/album/5Cp07JiZnqruQBNZb88OCf) | 3:44 | 2025-04-11 |  |
 | [Les flammes du mal](https://open.spotify.com/track/341Hd6DCztJk6CW6j0tTzz) | [Passi](https://open.spotify.com/artist/41o2A93SPxIUxsy5HQjvul), [White & Spirit](https://open.spotify.com/artist/7vnq1R9eOl216EvDl4wcpa) | [Ma 6\-t va crack\-er \(Bande originale du film\)](https://open.spotify.com/album/4gjm9znE6pvMv0gf6X8BCw) | 4:09 | 2025-04-11 |  |
 | [Les jeunes de l'univers](https://open.spotify.com/track/1p3Xdm0lPy9EQ3OtISAkcE) | [Rocca](https://open.spotify.com/artist/7yz7tVF8i1Jr6roiq5CUuD) | [Entre deux mondes](https://open.spotify.com/album/4glAMOQYgESV2rePwx0pEK) | 4:24 | 2025-04-11 |  |
-| [Les princes de la ville](https://open.spotify.com/track/4zu2xquA7ZcrjPZylino4Z) | [113](https://open.spotify.com/artist/5nTMNNNwQMoCYgzUXdUaB6) | [Classics du rap français](https://open.spotify.com/album/5l2SmT405p4eX3IFosyH01) | 4:56 | 2025-04-11 |  |
+| [Les princes de la ville](https://open.spotify.com/track/4zu2xquA7ZcrjPZylino4Z) | [113](https://open.spotify.com/artist/5nTMNNNwQMoCYgzUXdUaB6) | [Classics du rap français](https://open.spotify.com/album/5l2SmT405p4eX3IFosyH01) | 4:56 | 2025-04-11 | 2026-12-15 |
 | [Ma Benz \(feat\. Lord Kossity\)](https://open.spotify.com/track/4G01edX97eZlCmEbYewboU) | [Suprême NTM](https://open.spotify.com/artist/4ko6Ysxtvx9EY9GEFslrIz), [Lord Kossity](https://open.spotify.com/artist/5QWxhSb2qupA3pNE3X6VpM) | [Suprême NTM](https://open.spotify.com/album/3eG7SaLEdlmKLapewG6m4J) | 4:07 | 2025-04-11 |  |
 | [Ma destinée](https://open.spotify.com/track/7aRLhyupq4euxoT5lSGHvw) | [Youssoupha](https://open.spotify.com/artist/5DW7NxqQ2875JtjuV7KMn4) | [À chaque frère](https://open.spotify.com/album/5QrkRiQ9eqm5reEYeETYFH) | 4:11 | 2025-04-11 |  |
+| [Mama Lova](https://open.spotify.com/track/1ncangkVrHn7tJfx605E2C) | [Kheops](https://open.spotify.com/artist/7g9QCyx9r1R424eMqNtM2g), [Oxmo Puccino](https://open.spotify.com/artist/44bvfFf9VeGwVjK0QDqQ7O) | [Sad Hill](https://open.spotify.com/album/2IukeSRpZNwUXnQq20BDjz) | 4:26 | 2026-12-15 |  |
 | [Molotov 4](https://open.spotify.com/track/0XZUo8Rds5wEp3UwyXER6J) | [Sefyu](https://open.spotify.com/artist/2OULCPo7k0vPKlEZimhaVc) | [Suis\-Je Le Gardien de Mon Frere?](https://open.spotify.com/album/4mucllPx8qQ88hFEOILlNt) | 4:00 | 2025-04-11 |  |
 | [Mon papa à moi est un gangster](https://open.spotify.com/track/230WQfgxWrDowOttZT7Lhq) | [Stomy Bugsy](https://open.spotify.com/artist/6vDYFCXQbWPqlUEyBaVbMW) | [Le calibre qu'il te faut](https://open.spotify.com/album/5IuN6I7Al7EaSNEhlE2SMe) | 6:01 | 2025-04-11 |  |
 | [Nés sous la même étoile](https://open.spotify.com/track/66ZtqKhYSA8XyPr0aAUFsm) | [IAM](https://open.spotify.com/artist/56Q6weEROZ1RsVrTak8Bm7) | [L'école du micro d'argent](https://open.spotify.com/album/3atPIVCVIIgak6KeB1ANnK) | 3:51 | 2025-04-11 |  |

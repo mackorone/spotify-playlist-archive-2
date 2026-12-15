@@ -4,12 +4,12 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWWpVDicfqjAa.md) - [plain]
 
 > <a href="spotify:artist:5ITI6SEoUZMIXXkzCfr4oE">Aluna</a>'s favorite tracks\. Updated regularly\. Curated by Aluna\. More track IDs <a href="spotify:genre:track\_id">here</a>.
 
-[Spotify](https://open.spotify.com/user/spotify) - 38,701 likes - 90 songs - 4 hr 46 min
+[Spotify](https://open.spotify.com/user/spotify) - 38,703 likes - 90 songs - 4 hr 46 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [Heavenlight](https://open.spotify.com/track/3PqM7maBrb5BEGalzq6ZyH) | [AMAKA](https://open.spotify.com/artist/37BQKlogkKqPt9nioMBLOa) | [Heavenlight](https://open.spotify.com/album/6gAA5ZmlL3MyPeCWCBtIWL) | 2:32 |
-| 2 | [Slow Down](https://open.spotify.com/track/2EAA9OFKEL7dGWygTe4Edn) | [Selena Faider](https://open.spotify.com/artist/7ewdymCL6FW9BNPFXFuNgd), [Zuzu Silk](https://open.spotify.com/artist/04BCKgFQYPrONAk85R7CeP), [Bali](https://open.spotify.com/artist/55UOzTvLV8dyXGXiAbQ7Cl) | [Slow Down](https://open.spotify.com/album/6ArcofVQU6AfavzY8w5aeM) | 2:33 |
+| 2 | [Slow Down](https://open.spotify.com/track/2EAA9OFKEL7dGWygTe4Edn) | [Selena Faider](https://open.spotify.com/artist/7ewdymCL6FW9BNPFXFuNgd), [Zuzu Silk](https://open.spotify.com/artist/04BCKgFQYPrONAk85R7CeP), [BALÍA](https://open.spotify.com/artist/55UOzTvLV8dyXGXiAbQ7Cl) | [Slow Down](https://open.spotify.com/album/6ArcofVQU6AfavzY8w5aeM) | 2:33 |
 | 3 | [Pistachio Milk](https://open.spotify.com/track/40WtjOQBgEKtmKHCh0mEuL) | [Aluna](https://open.spotify.com/artist/5ITI6SEoUZMIXXkzCfr4oE) | [Pistachio Milk](https://open.spotify.com/album/1pEo4QFhJAzVQFzFlqBVmI) | 3:32 |
 | 4 | [Foxtrot Oscar](https://open.spotify.com/track/1BgZyTf26WaeUMeDtBspC2) | [Dizzee Rascal](https://open.spotify.com/artist/0gusqTJKxtU1UTmNRMHZcv) | [We Want Bass](https://open.spotify.com/album/4aXFpQRlFuW6bE8Fyq5ML7) | 2:34 |
 | 5 | [PARTYGYAL](https://open.spotify.com/track/46Cu4xavDB7pcejde1ldMA) | [MOLIY](https://open.spotify.com/artist/2hVWBpjLW4Q7fboYz2pVYK), [bees & honey](https://open.spotify.com/artist/2OFij1ppCwYFCOTq7vzafi) | [PARTYGYAL](https://open.spotify.com/album/58KANh9hTj5sxFClFIuTty) | 2:47 |

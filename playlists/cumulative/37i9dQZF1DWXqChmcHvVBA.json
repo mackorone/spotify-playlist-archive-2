@@ -288,7 +288,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 150020,
       "name": "AL PISO",
       "url": "https://open.spotify.com/track/0wz58d48fCsGg1GSgc0Egz"
@@ -2286,6 +2286,28 @@
       "duration_ms": 182500,
       "name": "En la Disco Te Vi",
       "url": "https://open.spotify.com/track/6NZU2yoQcqNsOWk4fGTe9I"
+    },
+    {
+      "album": {
+        "name": "Primera en casa",
+        "url": "https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM"
+      },
+      "artists": [
+        {
+          "name": "DJ Tao",
+          "url": "https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU"
+        },
+        {
+          "name": "L-Gante",
+          "url": "https://open.spotify.com/artist/4YYxffPVDFe9XoqqbRW6Bq"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 145116,
+      "name": "Estrellas",
+      "url": "https://open.spotify.com/track/5rtWZ8eT9XoUnQptkePm1q"
     },
     {
       "album": {
@@ -4590,7 +4612,7 @@
       ],
       "date_added": "2026-11-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 160096,
       "name": "Pal piso",
       "url": "https://open.spotify.com/track/6pdVFjzhS3cJ5GEw7xTQRe"
@@ -7137,6 +7159,28 @@
     },
     {
       "album": {
+        "name": "Primera en casa",
+        "url": "https://open.spotify.com/album/49QJoewT4KkqK2KWW6gklM"
+      },
+      "artists": [
+        {
+          "name": "DJ Tao",
+          "url": "https://open.spotify.com/artist/5CA5IqbsFr4hpNLdjgO0BU"
+        },
+        {
+          "name": "Ponte Perro",
+          "url": "https://open.spotify.com/artist/2I223MQt4d0n5rhwLdlEq5"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 117456,
+      "name": "Tropihuella",
+      "url": "https://open.spotify.com/track/0ydQX3nxc7i7nboQ7l5xph"
+    },
+    {
+      "album": {
         "name": "TU AMOR | E7",
         "url": "https://open.spotify.com/album/772pSj9TMLYJoULLYIEVBX"
       },
@@ -8074,7 +8118,7 @@
       ],
       "date_added": "2026-09-25",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 188064,
       "name": "Yo Me Enamor\u00e9",
       "url": "https://open.spotify.com/track/0DeW9Rixio7frv6UcwS8kK"

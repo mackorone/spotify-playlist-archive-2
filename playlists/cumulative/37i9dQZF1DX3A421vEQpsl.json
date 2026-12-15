@@ -3145,6 +3145,24 @@
     },
     {
       "album": {
+        "name": "Janiye 2.0 (From \"Chor Nikal Ke Bhaga 2\")",
+        "url": "https://open.spotify.com/album/7o9kh02FoXGiC9VgzBXRzL"
+      },
+      "artists": [
+        {
+          "name": "Vishal Mishra",
+          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154144,
+      "name": "Janiye 2.0 - From \"Chor Nikal Ke Bhaga 2\"",
+      "url": "https://open.spotify.com/track/198yxZRZ4mMUdlmpQlGQGa"
+    },
+    {
+      "album": {
         "name": "Jee Kare Dekhta Rahoon (From \"Soulmates\")",
         "url": "https://open.spotify.com/album/1pGS4aNSNmr1fLpg5KH5B1"
       },
@@ -5454,7 +5472,7 @@
       ],
       "date_added": "2022-05-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 226615,
       "name": "Sawan Mein Lag Gayi Aag",
       "url": "https://open.spotify.com/track/6oloWgrErtc8dG2WiV55gn"

@@ -59,6 +59,24 @@
     },
     {
       "album": {
+        "name": "A Surbahar Supreme",
+        "url": "https://open.spotify.com/album/1GUVg3KINvH988tUPQ3rse"
+      },
+      "artists": [
+        {
+          "name": "Palace on Wheels",
+          "url": "https://open.spotify.com/artist/0uZC41CwMO6fAbyQQzmjcv"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 255000,
+      "name": "A Surbahar Supreme",
+      "url": "https://open.spotify.com/track/0lb7jgyL0BrLlvi8FxOrUp"
+    },
+    {
+      "album": {
         "name": "gaharaee",
         "url": "https://open.spotify.com/album/7A6os5n1BsA9uRBFhDYrIo"
       },
@@ -149,6 +167,24 @@
     },
     {
       "album": {
+        "name": "Anahata",
+        "url": "https://open.spotify.com/album/6IKfii8yfRsQYwlyqqA52V"
+      },
+      "artists": [
+        {
+          "name": "Van Monet",
+          "url": "https://open.spotify.com/artist/7IB7yudcC4sArV1CWKpAiN"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184000,
+      "name": "Anahata",
+      "url": "https://open.spotify.com/track/23PEphwYPfZ5V5V5bJzYfN"
+    },
+    {
+      "album": {
         "name": "Ananda",
         "url": "https://open.spotify.com/album/4s1ro0fG0UtQHHoYzwFFN9"
       },
@@ -160,7 +196,7 @@
       ],
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 192000,
       "name": "Ananda",
       "url": "https://open.spotify.com/track/5snoDgnsmopSOvx6waj5aJ"
@@ -182,6 +218,28 @@
       "duration_ms": 342400,
       "name": "Ananda Echo",
       "url": "https://open.spotify.com/track/6fQ57E9BgUYSWc7ZoSSGP0"
+    },
+    {
+      "album": {
+        "name": "Ananda Yoga",
+        "url": "https://open.spotify.com/album/6X0sDT9vAtZaO1O7hqSRFw"
+      },
+      "artists": [
+        {
+          "name": "Palace on Wheels",
+          "url": "https://open.spotify.com/artist/0uZC41CwMO6fAbyQQzmjcv"
+        },
+        {
+          "name": "Tripti Sharma",
+          "url": "https://open.spotify.com/artist/4I9AyBuHEprXXwgPLY8r2r"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 304000,
+      "name": "Ananda Yoga",
+      "url": "https://open.spotify.com/track/5HRf2m31A0ocu5dOOknqJL"
     },
     {
       "album": {
@@ -1134,7 +1192,7 @@
       ],
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 157333,
       "name": "Deep Flow",
       "url": "https://open.spotify.com/track/41ZFBglfLk0bDXJ0MEYByG"
@@ -1228,6 +1286,24 @@
       "duration_ms": 237209,
       "name": "Dharawi Nights",
       "url": "https://open.spotify.com/track/7J0ZO7IO5rcPG5cbTWoRuF"
+    },
+    {
+      "album": {
+        "name": "Dharma",
+        "url": "https://open.spotify.com/album/0Kfpi2U3gZLTQLJlUKpqwg"
+      },
+      "artists": [
+        {
+          "name": "Liam Eira",
+          "url": "https://open.spotify.com/artist/0DcmehohVqz1uugEjY6thE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 146146,
+      "name": "Dharma",
+      "url": "https://open.spotify.com/track/1sYI0rThhjirEpUAjsLKgJ"
     },
     {
       "album": {
@@ -1481,6 +1557,24 @@
     },
     {
       "album": {
+        "name": "Flowing",
+        "url": "https://open.spotify.com/album/5mFKj1n3uikTkU7u8h8JFq"
+      },
+      "artists": [
+        {
+          "name": "Anukk",
+          "url": "https://open.spotify.com/artist/4kT66YD0l4htAMkANi0k5z"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174892,
+      "name": "Flowing",
+      "url": "https://open.spotify.com/track/2epUAt5IDGxwJFjCqyNIDm"
+    },
+    {
+      "album": {
         "name": "Forest Gong",
         "url": "https://open.spotify.com/album/4LoafUz92NoRvToNTx1ERl"
       },
@@ -1568,6 +1662,24 @@
       "duration_ms": 242460,
       "name": "Garden Dancers",
       "url": "https://open.spotify.com/track/12d7WctzYFosYgHNi3d21n"
+    },
+    {
+      "album": {
+        "name": "Glowing Sand",
+        "url": "https://open.spotify.com/album/3orAIxRY1ZLlzTMz3TDwQo"
+      },
+      "artists": [
+        {
+          "name": "slowerlane",
+          "url": "https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 150036,
+      "name": "Glowing Sand",
+      "url": "https://open.spotify.com/track/7IuyYYK2EfSBgjLMir3QHJ"
     },
     {
       "album": {
@@ -1762,10 +1874,28 @@
       ],
       "date_added": "2026-04-17",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 226690,
       "name": "Healing Raga",
       "url": "https://open.spotify.com/track/3U2CoFQ5CtrSRNZHDpNTtb"
+    },
+    {
+      "album": {
+        "name": "Heart Chakra",
+        "url": "https://open.spotify.com/album/7FARUcm2zrzdeUdVL2DcyM"
+      },
+      "artists": [
+        {
+          "name": "Karnataka Dawn",
+          "url": "https://open.spotify.com/artist/5CkV7GGzUTOTqzjbdybFE9"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 158725,
+      "name": "Heart Chakra",
+      "url": "https://open.spotify.com/track/6pL1noVsv4ofAFnUmUwl29"
     },
     {
       "album": {
@@ -1896,6 +2026,24 @@
       "duration_ms": 212793,
       "name": "Indigo Sky",
       "url": "https://open.spotify.com/track/4KzvtA2qC064UtkxRVsBeE"
+    },
+    {
+      "album": {
+        "name": "Indra",
+        "url": "https://open.spotify.com/album/577197Cu9CxZg4wPih9VPI"
+      },
+      "artists": [
+        {
+          "name": "Natthiko",
+          "url": "https://open.spotify.com/artist/2WhAGlrlrhnSrEtFnahLmh"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 168235,
+      "name": "Indra",
+      "url": "https://open.spotify.com/track/6ETAhDNMG2aygaGRGQ9nl7"
     },
     {
       "album": {
@@ -2561,6 +2709,24 @@
     },
     {
       "album": {
+        "name": "Lumen Field",
+        "url": "https://open.spotify.com/album/1SkwG6eXf8gE7w2xMeLGZY"
+      },
+      "artists": [
+        {
+          "name": "Nolan West",
+          "url": "https://open.spotify.com/artist/25DKElOUj8NYekti1LTyzS"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144508,
+      "name": "Lumen Field",
+      "url": "https://open.spotify.com/track/24neDOupH7WvMNJkSAdmaI"
+    },
+    {
+      "album": {
         "name": "Tala Matrix",
         "url": "https://open.spotify.com/album/7K5JvSfWk1vQNdS9V5DNxu"
       },
@@ -2756,6 +2922,24 @@
       "duration_ms": 166486,
       "name": "Mirroring",
       "url": "https://open.spotify.com/track/0XGzvLCqHll1XAia6J2TVP"
+    },
+    {
+      "album": {
+        "name": "Mitwa",
+        "url": "https://open.spotify.com/album/5lsQCcPA0yF3JcdMLEwEdE"
+      },
+      "artists": [
+        {
+          "name": "Aman Nandi",
+          "url": "https://open.spotify.com/artist/6xc1xUCBEBFTkpn6czPe10"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 314872,
+      "name": "Mitwa",
+      "url": "https://open.spotify.com/track/0l5b7OmvlARv4HuBQmKQPk"
     },
     {
       "album": {
@@ -3445,6 +3629,24 @@
     },
     {
       "album": {
+        "name": "Pulse",
+        "url": "https://open.spotify.com/album/1qfZXs72PgTwvkGPzHtCA8"
+      },
+      "artists": [
+        {
+          "name": "Jasper Oaks",
+          "url": "https://open.spotify.com/artist/73JsvU8g0A36N6Kfptpd2B"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 173000,
+      "name": "Pulse",
+      "url": "https://open.spotify.com/track/56y6AU5uDm0fFkyQmMr2iF"
+    },
+    {
+      "album": {
         "name": "Purnima ki chaand",
         "url": "https://open.spotify.com/album/3Qq53OMuW4u0h5w4rLRKcM"
       },
@@ -3679,6 +3881,24 @@
     },
     {
       "album": {
+        "name": "Rajnigandha",
+        "url": "https://open.spotify.com/album/5ifcwmYw8iiMhxs8ef8wz6"
+      },
+      "artists": [
+        {
+          "name": "Sangenjaya",
+          "url": "https://open.spotify.com/artist/5ZrrEKTUqjrI6kAVj5Mfrl"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 172682,
+      "name": "Rajnigandha",
+      "url": "https://open.spotify.com/track/1tX9CCS9B5Xsw7GJrS6qgV"
+    },
+    {
+      "album": {
         "name": "Ram Dhonu",
         "url": "https://open.spotify.com/album/76fKqRACirAwXBuJcBJMN2"
       },
@@ -3694,6 +3914,24 @@
       "duration_ms": 300135,
       "name": "Ram Dhonu",
       "url": "https://open.spotify.com/track/6Du5SpFeZ1ElDZ561LAqwM"
+    },
+    {
+      "album": {
+        "name": "Receive",
+        "url": "https://open.spotify.com/album/3sUxtjEnmMZaoDhvIgn1P1"
+      },
+      "artists": [
+        {
+          "name": "Indira",
+          "url": "https://open.spotify.com/artist/2yVvjh4ocmk0kwgHoDXkX4"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184615,
+      "name": "Receive",
+      "url": "https://open.spotify.com/track/7lUZ5TIT9Um6dQNvf8Limz"
     },
     {
       "album": {
@@ -3780,7 +4018,7 @@
       ],
       "date_added": "2023-01-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 187250,
       "name": "Restful Soul",
       "url": "https://open.spotify.com/track/5hh8fqY2bwggOlpxqdXKAT"
@@ -3913,6 +4151,24 @@
     },
     {
       "album": {
+        "name": "Saffron Skies",
+        "url": "https://open.spotify.com/album/431e3syZYFg4qVmaRC9u9W"
+      },
+      "artists": [
+        {
+          "name": "Rosonance",
+          "url": "https://open.spotify.com/artist/4SYjHr4H1LksGbBg0sXkb3"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 132923,
+      "name": "Saffron Skies",
+      "url": "https://open.spotify.com/track/1O1hIkucuLUAuHgxjMpBEN"
+    },
+    {
+      "album": {
         "name": "Sahaj Atma",
         "url": "https://open.spotify.com/album/5IZZ9OprXmK2qYkMm11QnB"
       },
@@ -4039,6 +4295,24 @@
     },
     {
       "album": {
+        "name": "Satya",
+        "url": "https://open.spotify.com/album/7fatPtZC5pwYDCUWyBqx6W"
+      },
+      "artists": [
+        {
+          "name": "Liam Eira",
+          "url": "https://open.spotify.com/artist/0DcmehohVqz1uugEjY6thE"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 186363,
+      "name": "Satya",
+      "url": "https://open.spotify.com/track/1AsuZsBwQdXg8ZiPxYzBT6"
+    },
+    {
+      "album": {
         "name": "Serene Desh Jor - Solo Flute Invocation",
         "url": "https://open.spotify.com/album/5ZQsUgeBeBxQffvRiQkBNY"
       },
@@ -4072,6 +4346,24 @@
       "duration_ms": 340000,
       "name": "Serene Dusk: Raga Jog with Flute and Tabla in Teental",
       "url": "https://open.spotify.com/track/4CU12tCGqrUsZxhKsX3anT"
+    },
+    {
+      "album": {
+        "name": "Seven Skies Raga",
+        "url": "https://open.spotify.com/album/5Iqp7kC4xsHFFXlwK8df5l"
+      },
+      "artists": [
+        {
+          "name": "Liam Callahan",
+          "url": "https://open.spotify.com/artist/0S7H10WFzeRISS2m79iSCs"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 174104,
+      "name": "Seven Skies Raga",
+      "url": "https://open.spotify.com/track/6HgTYvpCVXRuH8dMFPo7Be"
     },
     {
       "album": {
@@ -4292,7 +4584,7 @@
       ],
       "date_added": "2025-11-05",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 170321,
       "name": "Sitar Saanjh",
       "url": "https://open.spotify.com/track/4QULeDun95QqG2q61B33iB"
@@ -4515,6 +4807,42 @@
     },
     {
       "album": {
+        "name": "Sthairya",
+        "url": "https://open.spotify.com/album/1yywprfgKQscZI11oV8xi8"
+      },
+      "artists": [
+        {
+          "name": "World Whispers",
+          "url": "https://open.spotify.com/artist/2L6a2AZFDCDoNdxiR8SJzp"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144500,
+      "name": "Sthairya",
+      "url": "https://open.spotify.com/track/6EDzfLoiPz0D6u9H3oqwvd"
+    },
+    {
+      "album": {
+        "name": "Stillwaters",
+        "url": "https://open.spotify.com/album/4eRIhZ8Nt2m2yhTjh7dPYi"
+      },
+      "artists": [
+        {
+          "name": "Aasha",
+          "url": "https://open.spotify.com/artist/3oZIhZPCUlo96KASIHluiC"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152812,
+      "name": "Stillwaters",
+      "url": "https://open.spotify.com/track/5WbcofHCsZcjOhebyqqhZU"
+    },
+    {
+      "album": {
         "name": "Strenght",
         "url": "https://open.spotify.com/album/6rPZfQ4Wc4FiLj4VVeeFTF"
       },
@@ -4602,6 +4930,24 @@
       "duration_ms": 266666,
       "name": "Sun Riser",
       "url": "https://open.spotify.com/track/26vVwggMW8iUbDDxlDygMJ"
+    },
+    {
+      "album": {
+        "name": "Sunrise Hills",
+        "url": "https://open.spotify.com/album/3mmtmIXwDAOBqZvfaFnDGh"
+      },
+      "artists": [
+        {
+          "name": "Vidisha Sira",
+          "url": "https://open.spotify.com/artist/5yPHyhOu41VKZG1M5vdT7R"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 152340,
+      "name": "Sunrise Hills",
+      "url": "https://open.spotify.com/track/0K6h1JmLZ8dV6VvedEDm6T"
     },
     {
       "album": {
@@ -5178,7 +5524,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 325567,
       "name": "Tum Thodi Der Aur",
       "url": "https://open.spotify.com/track/32UNguBUpL9uOWJwqM8FKq"
@@ -5196,7 +5542,7 @@
       ],
       "date_added": "2025-05-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 307750,
       "name": "Tumbleweed",
       "url": "https://open.spotify.com/track/73a5dn5ianJzNLXDORBpk5"
@@ -5326,7 +5672,7 @@
       ],
       "date_added": "2026-08-24",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 317321,
       "name": "Whispering Wind",
       "url": "https://open.spotify.com/track/5lZkjmcsJknioxHqIPyt6o"

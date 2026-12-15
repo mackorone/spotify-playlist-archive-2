@@ -1,6 +1,6 @@
 {
   "description": "A hypnotic journey through Melodic Techno. Photographer: Kevin Mazur via Getty Images",
-  "num_followers": 190763,
+  "num_followers": 190831,
   "original_name": "Melodic Techno Elements",
   "owner": {
     "name": "Spotify",
@@ -1487,26 +1487,6 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Love Within",
-        "url": "https://open.spotify.com/album/2ZVcdV2EuArlBdAvTHTmvf"
-      },
-      "artists": [
-        {
-          "name": "Adam Beyer",
-          "url": "https://open.spotify.com/artist/1btv9qmIpbp7q1ixCYNdHu"
-        },
-        {
-          "name": "Mark Reeve",
-          "url": "https://open.spotify.com/artist/58zZkWGb6qvx0AJ6L3ttlZ"
-        }
-      ],
-      "duration_ms": 224328,
-      "name": "Love Within",
-      "url": "https://open.spotify.com/track/0O5J5xw0Geb9csWY6rg3uj"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
         "name": "Told You So (Remixes Vol. 2)",
         "url": "https://open.spotify.com/album/7tSdlRlODwsNkMHTT86VCY"
       },
@@ -1527,6 +1507,26 @@
       "duration_ms": 221102,
       "name": "Told You So - Agents Of Time Remix",
       "url": "https://open.spotify.com/track/2lQnyDTZSKQEgPYZtXYMaV"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "Love Within",
+        "url": "https://open.spotify.com/album/2ZVcdV2EuArlBdAvTHTmvf"
+      },
+      "artists": [
+        {
+          "name": "Adam Beyer",
+          "url": "https://open.spotify.com/artist/1btv9qmIpbp7q1ixCYNdHu"
+        },
+        {
+          "name": "Mark Reeve",
+          "url": "https://open.spotify.com/artist/58zZkWGb6qvx0AJ6L3ttlZ"
+        }
+      ],
+      "duration_ms": 224328,
+      "name": "Love Within",
+      "url": "https://open.spotify.com/track/0O5J5xw0Geb9csWY6rg3uj"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -1715,6 +1715,30 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
+        "name": "Tell Me (Agents Of Time Remix)",
+        "url": "https://open.spotify.com/album/32a7vonlW2nBISBwdrK4MJ"
+      },
+      "artists": [
+        {
+          "name": "Sonny Fodera",
+          "url": "https://open.spotify.com/artist/39B7ChWwrWDs7zXlsu3MoP"
+        },
+        {
+          "name": "Clementine Douglas",
+          "url": "https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6"
+        },
+        {
+          "name": "Agents Of Time",
+          "url": "https://open.spotify.com/artist/6Jbyd4qzEtbFtswZP1o6Ht"
+        }
+      ],
+      "duration_ms": 244153,
+      "name": "Tell Me - Agents Of Time Remix",
+      "url": "https://open.spotify.com/track/2ynHJcxkFdocBHpW40ujLB"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
         "name": "Your Mind (HNTR Remix)",
         "url": "https://open.spotify.com/album/02YQrPMD5VcaisSzijQyuD"
       },
@@ -1755,30 +1779,6 @@
       "duration_ms": 225454,
       "name": "Don't Wake Me Up - Mathame Remix",
       "url": "https://open.spotify.com/track/65n8srUiAPS5t6nEgZmRxL"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
-        "name": "Tell Me (Agents Of Time Remix)",
-        "url": "https://open.spotify.com/album/32a7vonlW2nBISBwdrK4MJ"
-      },
-      "artists": [
-        {
-          "name": "Sonny Fodera",
-          "url": "https://open.spotify.com/artist/39B7ChWwrWDs7zXlsu3MoP"
-        },
-        {
-          "name": "Clementine Douglas",
-          "url": "https://open.spotify.com/artist/4DWuml4Jf6K81b5rAPwMb6"
-        },
-        {
-          "name": "Agents Of Time",
-          "url": "https://open.spotify.com/artist/6Jbyd4qzEtbFtswZP1o6Ht"
-        }
-      ],
-      "duration_ms": 244153,
-      "name": "Tell Me - Agents Of Time Remix",
-      "url": "https://open.spotify.com/track/2ynHJcxkFdocBHpW40ujLB"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2015,22 +2015,18 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Weightless",
-        "url": "https://open.spotify.com/album/4PeopsVYBPuPyr83e3T0H0"
+        "name": "Paradigm",
+        "url": "https://open.spotify.com/album/6IEvNtAI3YvtjPk6xR8OyB"
       },
       "artists": [
         {
           "name": "KREAM",
           "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
-        },
-        {
-          "name": "Camden Cox",
-          "url": "https://open.spotify.com/artist/5mNpMP01Co4vXZ3U0fWP3C"
         }
       ],
-      "duration_ms": 225130,
-      "name": "Weightless",
-      "url": "https://open.spotify.com/track/65EggkdDWHv0HcijDXcjhk"
+      "duration_ms": 212812,
+      "name": "Paradigm",
+      "url": "https://open.spotify.com/track/3qklz3reI4PMULFdMnvh9E"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2111,38 +2107,22 @@
     {
       "added_at": "2026-11-26 23:02:21",
       "album": {
-        "name": "Paradigm",
-        "url": "https://open.spotify.com/album/6IEvNtAI3YvtjPk6xR8OyB"
+        "name": "Weightless",
+        "url": "https://open.spotify.com/album/4PeopsVYBPuPyr83e3T0H0"
       },
       "artists": [
         {
           "name": "KREAM",
           "url": "https://open.spotify.com/artist/0DdDnziut7wOo6cAYWVZC5"
-        }
-      ],
-      "duration_ms": 212812,
-      "name": "Paradigm",
-      "url": "https://open.spotify.com/track/3qklz3reI4PMULFdMnvh9E"
-    },
-    {
-      "added_at": "2026-11-26 23:02:21",
-      "album": {
-        "name": "Touch It",
-        "url": "https://open.spotify.com/album/3gTF2ONDns1Byk5PO0YMdL"
-      },
-      "artists": [
-        {
-          "name": "Adam Sellouk",
-          "url": "https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq"
         },
         {
-          "name": "Zerky",
-          "url": "https://open.spotify.com/artist/3DAlQBPv5zWasPxV5Tr8ok"
+          "name": "Camden Cox",
+          "url": "https://open.spotify.com/artist/5mNpMP01Co4vXZ3U0fWP3C"
         }
       ],
-      "duration_ms": 183750,
-      "name": "Touch It",
-      "url": "https://open.spotify.com/track/5vbPAYlJb40a8BW56hAkDD"
+      "duration_ms": 225130,
+      "name": "Weightless",
+      "url": "https://open.spotify.com/track/65EggkdDWHv0HcijDXcjhk"
     },
     {
       "added_at": "2026-11-26 23:02:21",
@@ -2163,6 +2143,26 @@
       "duration_ms": 187619,
       "name": "DURO",
       "url": "https://open.spotify.com/track/2spZQeEnPRJ7e3jj9vMXNC"
+    },
+    {
+      "added_at": "2026-11-26 23:02:21",
+      "album": {
+        "name": "Touch It",
+        "url": "https://open.spotify.com/album/3gTF2ONDns1Byk5PO0YMdL"
+      },
+      "artists": [
+        {
+          "name": "Adam Sellouk",
+          "url": "https://open.spotify.com/artist/2T7HN3rqTpIn8OiVb0I5oq"
+        },
+        {
+          "name": "Zerky",
+          "url": "https://open.spotify.com/artist/3DAlQBPv5zWasPxV5Tr8ok"
+        }
+      ],
+      "duration_ms": 183750,
+      "name": "Touch It",
+      "url": "https://open.spotify.com/track/5vbPAYlJb40a8BW56hAkDD"
     },
     {
       "added_at": "2026-11-26 23:02:21",

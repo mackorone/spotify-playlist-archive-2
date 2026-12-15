@@ -4,7 +4,7 @@
 
 > Genre\-less\. Quality first always\. Cover: Lancer
 
-3,735 songs - 8 day 16 hr 45 min
+3,736 songs - 8 day 16 hr 47 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -85,7 +85,7 @@
 | [4EVA](https://open.spotify.com/track/2sUImfbz5cpAW50SiQla4h) | [KAYTRAMINÉ](https://open.spotify.com/artist/5oifjQw72WO7Jut07fVWMy), [Aminé](https://open.spotify.com/artist/3Gm5F95VdRxW3mqCn8RPBJ), [KAYTRANADA](https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8) | [KAYTRAMINÉ](https://open.spotify.com/album/1plAqF2W8hwAhcpBAfGNsW) | 3:10 | 2023-12-15 | 2024-03-16 |
 | [4eva](https://open.spotify.com/track/36cJT1XQw11vx8QIAHsj2Z) | [Shygirl](https://open.spotify.com/artist/3M3wTTCDwicRubwMyHyEDy), [Empress Of](https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU), [Kingdom](https://open.spotify.com/artist/1ofhNTFMyFVSs62cJWG0oj) | [4eva](https://open.spotify.com/album/1qH35yuPAM1IfRJBsKyCo8) | 2:20 | 2024-02-09 | 2024-03-30 |
 | [4EVA \(feat\. Pharrell Williams\)](https://open.spotify.com/track/3CblJq8QQQ0bb7vwJu8c3v) | [KAYTRAMINÉ](https://open.spotify.com/artist/5oifjQw72WO7Jut07fVWMy), [Aminé](https://open.spotify.com/artist/3Gm5F95VdRxW3mqCn8RPBJ), [KAYTRANADA](https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu), [Pharrell Williams](https://open.spotify.com/artist/2RdwBSPQiwcmiDo9kixcl8) | [4EVA \(feat\. Pharrell Williams\)](https://open.spotify.com/album/3unS7dpXcZ0MmNBDkp5Hqx) | 3:10 | 2023-04-07 | 2023-09-23 |
-| [4LL MY LOVE \( WASN’T ENOUGH \)](https://open.spotify.com/track/7zMJpkTEyz8hkseXUygQ4A) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 2:10 | 2026-11-06 |  |
+| [4LL MY LOVE \( WASN’T ENOUGH \)](https://open.spotify.com/track/7zMJpkTEyz8hkseXUygQ4A) | [Saya Gray](https://open.spotify.com/artist/4EnymklUyqZwvmHQGlRssl) | [QWERTY III](https://open.spotify.com/album/55CfzpEQ0WWCjLPLZZyhJY) | 2:10 | 2026-11-06 | 2026-12-15 |
 | [5](https://open.spotify.com/track/7CK4bpTIiYWYp478jgSlgp) | [Dean Blunt](https://open.spotify.com/artist/5CFSYjc0PAiQvndFjafabk), [Elias Rønnenfelt](https://open.spotify.com/artist/1sMYEFib6APIW3JjkY8pYS) | [lucre](https://open.spotify.com/album/76qQt7n5SKtIa38BmZxvl4) | 2:00 | 2025-02-21 | 2025-09-27 |
 | [5 to 8 Hours a Day \(WWwaG\)](https://open.spotify.com/track/0SoEbU9NN28HxNAhkLDuEe) | [L'Rain](https://open.spotify.com/artist/68BVYIej5jGdIh8au5qELn) | [I Killed Your Dog](https://open.spotify.com/album/2O01P3dwp47dyImCnTdfyo) | 4:30 | 2023-10-13 | 2023-11-25 |
 | [50/50](https://open.spotify.com/track/0tEtaU2hWPVnqU9FkCs6bu) | [Amindi](https://open.spotify.com/artist/1xQIR56DxgWYZPUvOLRIua) | [50/50](https://open.spotify.com/album/5w5NsFzVYvg2inlvZpuvYt) | 3:28 | 2022-12-16 | 2023-02-25 |
@@ -1351,6 +1351,7 @@
 | [Grammar](https://open.spotify.com/track/4wgE9XKaHBl9E42jK7AgVu) | [Floating Points](https://open.spotify.com/artist/2AR42Ur9PcchQDtEdwkv4L) | [Grammar](https://open.spotify.com/album/5UNPHRM6OIx2ePeHbP3MOi) | 7:41 | 2022-04-08 | 2022-07-16 |
 | [Grandia](https://open.spotify.com/track/4R1XDSojCPva9XXtTy450l) | [Chals Junya](https://open.spotify.com/artist/1hHdtxQUJe3jLgcpCHXB0k) | [Dural](https://open.spotify.com/album/08vZYo40tB4iQaQAwYMBWD) | 2:04 | 2024-09-06 | 2024-11-16 |
 | [Graucha Max](https://open.spotify.com/track/4waOZsInxjKYnh6UF1V255) | [DARKSIDE](https://open.spotify.com/artist/2933wDUojoQmvqSdTAE5NB) | [Graucha Max](https://open.spotify.com/album/41rULKRqkYBboKmWkZmekn) | 5:35 | 2024-10-25 | 2025-02-22 |
+| [Gravity](https://open.spotify.com/track/6yQoTXBdCV1LHHWOUF9GR7) | [Armand Hammer](https://open.spotify.com/artist/3SCI7sXHUZIeDKMWC5NT9C), [billy woods](https://open.spotify.com/artist/39vtb2iiz3079nqfL5nfFc), [E L U C I D](https://open.spotify.com/artist/6F5n3bvrBgoyicdFT6L8IB), [Child Actor](https://open.spotify.com/artist/7v8vS5P9XqEhhH8EyjqmJS) | [Snakes & Ladders](https://open.spotify.com/album/7mM5Tj5zFnL8ZSHbADTyjJ) | 1:45 | 2026-12-14 |  |
 | [Gravity \(feat\. Tyler, The Creator\)](https://open.spotify.com/track/6u3CPnFMKANYgfdiifFOiJ) | [Brent Faiyaz](https://open.spotify.com/artist/3tlXnStJ1fFhdScmQeLpuG), [DJ Dahi](https://open.spotify.com/artist/5BozIJTTNCufaZpjhy2der), [Tyler, The Creator](https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF) | [Gravity \(feat\. Tyler, The Creator\)](https://open.spotify.com/album/6ymw9w3tGhxVGBskQAhsvm) | 3:34 | 2021-01-30 | 2022-01-15 |
 | [Gray Area \(feat\. Mick Jenkins\)](https://open.spotify.com/track/3uJ0spXcRqOO8PCGAnjSeQ) | [KAYTRANADA](https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu), [Mick Jenkins](https://open.spotify.com/artist/1FvjvACFvko2Z91IvDljrx) | [BUBBA](https://open.spotify.com/album/5FQ4sOGqRWUA5wO20AwPcO) | 2:19 | 2019-12-17 | 2020-05-07 |
 | [Greatness](https://open.spotify.com/track/3PCrrKbYQqMywUPyPeAzSK) | [St\. Panther](https://open.spotify.com/artist/5rvubrGTRPAX7N3RZZ9wS0) | [Greatness / Places](https://open.spotify.com/album/1EdYfPzog93fuC5v0Qcjyu) | 2:22 | 2021-11-19 | 2022-01-29 |

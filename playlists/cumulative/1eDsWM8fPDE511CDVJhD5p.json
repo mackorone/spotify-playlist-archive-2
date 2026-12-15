@@ -771,6 +771,24 @@
     },
     {
       "album": {
+        "name": "FinGErtip Amusement",
+        "url": "https://open.spotify.com/album/0NiNMcIEPsWpLTznfOeJkF"
+      },
+      "artists": [
+        {
+          "name": "iyowa",
+          "url": "https://open.spotify.com/artist/3Pggo4Fe0OYpo8pdhmOPiY"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 228151,
+      "name": "Catfight",
+      "url": "https://open.spotify.com/track/7pBU8GGXpAcwHOtF5pBstv"
+    },
+    {
+      "album": {
         "name": "Check this out",
         "url": "https://open.spotify.com/album/4Q4mLQjz6tvhWa3qHQ7Y1f"
       },
@@ -1582,7 +1600,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 189500,
       "name": "FANTASY DiSCO NIGHT (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/16FbdRBuiBOtAhPJxQi5On"
@@ -2143,6 +2161,28 @@
     },
     {
       "album": {
+        "name": "Inochino Kakekata - kuro",
+        "url": "https://open.spotify.com/album/1BhZAn8yQbIzjAQYDd3y2k"
+      },
+      "artists": [
+        {
+          "name": "iai",
+          "url": "https://open.spotify.com/artist/0RYgIo3JaoWbAnUwHFq0Ru"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 183726,
+      "name": "Inochino Kakekata (feat. Hatsune Miku)",
+      "url": "https://open.spotify.com/track/5RN7FQRlFeLpaozkzjRGvE"
+    },
+    {
+      "album": {
         "name": "Intergalactic Bound",
         "url": "https://open.spotify.com/album/7r4h1bFrkehz6ssyx6ox1i"
       },
@@ -2272,7 +2312,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 197653,
       "name": "i\u2019m so bad (feat. \u91cd\u97f3\u30c6\u30c8)",
       "url": "https://open.spotify.com/track/6nSTeIOejSUh8ngYW8ztq4"
@@ -4594,7 +4634,7 @@
       ],
       "date_added": "2025-01-21",
       "date_added_asterisk": false,
-      "date_removed": "2025-04-09",
+      "date_removed": null,
       "duration_ms": 233791,
       "name": "Ten Thousand Stars (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/2Lebjf5y1xqGdcvnuVzY3P"
@@ -5056,6 +5096,28 @@
       "duration_ms": 146506,
       "name": "WELCOME TO DAYO CLUB (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/0IjkOlhebRavm9uiRauw0E"
+    },
+    {
+      "album": {
+        "name": "COLOR*FULL2",
+        "url": "https://open.spotify.com/album/0e8W5863IrcexAZPFVLmV3"
+      },
+      "artists": [
+        {
+          "name": "*Luna",
+          "url": "https://open.spotify.com/artist/4vwJe968gHHZzL0or0gSZA"
+        },
+        {
+          "name": "Hatsune Miku",
+          "url": "https://open.spotify.com/artist/6pNgnvzBa6Bthsv8SrZJYl"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 267637,
+      "name": "White (feat. \u521d\u97f3\u30df\u30af)",
+      "url": "https://open.spotify.com/track/5aTPOrO7U8SFAPS1fFrFJv"
     },
     {
       "album": {
@@ -6142,7 +6204,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 143526,
       "name": "\u30a2\u30f3\u30c7\u30c3\u30c9\u30eb\u30e9\u30d3\u30fc (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/7aS7KQDAZSUv1IxZSWDfTb"
@@ -7131,6 +7193,28 @@
     },
     {
       "album": {
+        "name": "\u30b7\u30a2\u30bf\u30fc",
+        "url": "https://open.spotify.com/album/70YzFfZM2SuFRZwaXSbKQL"
+      },
+      "artists": [
+        {
+          "name": "wotaku",
+          "url": "https://open.spotify.com/artist/0685luDRQZRkN4JnhnRSKX"
+        },
+        {
+          "name": "\u5f69\u6f84\u308a\u308a\u305b",
+          "url": "https://open.spotify.com/artist/4Ou5cm9o2kCofBXFTOpunO"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 264000,
+      "name": "\u30b7\u30a2\u30bf\u30fc (feat. \u5f69\u6f84\u308a\u308a\u305b)",
+      "url": "https://open.spotify.com/track/7djIZPF2gyhGoG4sPA52RI"
+    },
+    {
+      "album": {
         "name": "\u30b7\u30a2\u30f3\u30d6\u30eb\u30fc",
         "url": "https://open.spotify.com/album/2Z9EJw81AJyw4wHxZMr1X3"
       },
@@ -7458,7 +7542,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 180000,
       "name": "\u30b9\u30da\u30af\u30c8\u30e9\u30e0\u30a2\u30ca\u30e9\u30a4\u30ba (feat. KAITO&\u5de1\u97f3\u30eb\u30ab)",
       "url": "https://open.spotify.com/track/0NXSiJVM6bk13ZBTSoN9CU"
@@ -7974,7 +8058,7 @@
       ],
       "date_added": "2026-09-29",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 127733,
       "name": "\u30c9\u30ea\u30fc\u30e0\u30b3\u30a2 (feat. \u521d\u97f3\u30df\u30af)",
       "url": "https://open.spotify.com/track/7JCkzcHJyVY0YYa6BT8R8e"

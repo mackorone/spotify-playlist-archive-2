@@ -59,6 +59,42 @@
     },
     {
       "album": {
+        "name": "Khad El Gamil",
+        "url": "https://open.spotify.com/album/2J6I1lvjfu2UKLQCaEXFIM"
+      },
+      "artists": [
+        {
+          "name": "Khaled Selim",
+          "url": "https://open.spotify.com/artist/5J4acKeUuK5k6oZfx8e1rr"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 188569,
+      "name": "Aechna Ad Ih, Pt. 1",
+      "url": "https://open.spotify.com/track/0gnjI833LLekNXfJ8gYjuo"
+    },
+    {
+      "album": {
+        "name": "Masri",
+        "url": "https://open.spotify.com/album/7tmtSqLLcKVVlVdgyzLIXC"
+      },
+      "artists": [
+        {
+          "name": "Hussain Aljassmi",
+          "url": "https://open.spotify.com/artist/1TcEy92Hugt8o9STqUDz2D"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210938,
+      "name": "Ahel Cairo",
+      "url": "https://open.spotify.com/track/0JSYCIe21ihsA6iRJ0wjRS"
+    },
+    {
+      "album": {
         "name": "Ahy Donia",
         "url": "https://open.spotify.com/album/7KMLESZ5B4m5wwtDJyDtpo"
       },
@@ -106,7 +142,7 @@
       ],
       "date_added": "2024-03-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 213112,
       "name": "Al Atawla From (Al Atawla Series)",
       "url": "https://open.spotify.com/track/6ywE6U01lFmLFpacfY5xeN"
@@ -558,7 +594,7 @@
       ],
       "date_added": "2024-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 114215,
       "name": "Bel ba2i leban",
       "url": "https://open.spotify.com/track/0mjqrOGKJg8HYkDGyaXLrs"
@@ -648,7 +684,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 220036,
       "name": "Darbt M3lm - From Darbt M3lm Series",
       "url": "https://open.spotify.com/track/3eT7b4I0Wv4AhaOv3lao5g"
@@ -674,6 +710,24 @@
       "duration_ms": 152124,
       "name": "Dmou3 Lawlia - From The Original TV Series",
       "url": "https://open.spotify.com/track/26vxKduqnJoYGNmztuDcZA"
+    },
+    {
+      "album": {
+        "name": "Yally Mashy",
+        "url": "https://open.spotify.com/album/3axL9aPebifeaGhmtmPbKM"
+      },
+      "artists": [
+        {
+          "name": "Bahaa Sultan",
+          "url": "https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 270080,
+      "name": "Ehlef",
+      "url": "https://open.spotify.com/track/2Ws3tb0iDF1qJ2nOIOJrRN"
     },
     {
       "album": {
@@ -706,7 +760,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 234026,
       "name": "El Asham",
       "url": "https://open.spotify.com/track/5mUXM7NLShbIUXxP80lQjy"
@@ -746,7 +800,7 @@
       ],
       "date_added": "2024-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 218526,
       "name": "El Omr",
       "url": "https://open.spotify.com/track/0b7LojaglTKiRajPGjfsiP"
@@ -858,7 +912,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 190360,
       "name": "Hada Galbi",
       "url": "https://open.spotify.com/track/6a8cBPyvZRp5tzKbdMlq4M"
@@ -1035,6 +1089,24 @@
     },
     {
       "album": {
+        "name": "Ghammadt Einy",
+        "url": "https://open.spotify.com/album/4gg2CJrmvibTRGgHbzfj2H"
+      },
+      "artists": [
+        {
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 249733,
+      "name": "Kelma",
+      "url": "https://open.spotify.com/track/0GqXFN7jjKYWjiNyPtozdX"
+    },
+    {
+      "album": {
         "name": "Kelma ( Intro Of El Harsha El Sabaa Series)",
         "url": "https://open.spotify.com/album/5wnmqhy2eKLnqEYqAHZ7O4"
       },
@@ -1050,7 +1122,7 @@
       ],
       "date_added": "2024-03-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 194300,
       "name": "Kelma ( Intro Of El Harsha El Sabaa Series)",
       "url": "https://open.spotify.com/track/571hMdqSYlYZNa4i4Y0IpS"
@@ -1140,7 +1212,7 @@
       ],
       "date_added": "2026-02-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 209400,
       "name": "L3adaw",
       "url": "https://open.spotify.com/track/6rWU0KVXrU3sYODH1hBcYo"
@@ -1176,7 +1248,7 @@
       ],
       "date_added": "2026-02-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 145787,
       "name": "Lalla Mennana",
       "url": "https://open.spotify.com/track/74rFUc4KZDPKrtD5YG2G4Q"
@@ -1216,7 +1288,7 @@
       ],
       "date_added": "2026-02-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 201951,
       "name": "LW",
       "url": "https://open.spotify.com/track/0lfrT9HNAKihongwIDvNKX"
@@ -1296,6 +1368,42 @@
       "duration_ms": 301372,
       "name": "Mafish Haga Sa'ba - Music From El Prince TV Series",
       "url": "https://open.spotify.com/track/3FBd67OrCib3IShiFipILU"
+    },
+    {
+      "album": {
+        "name": "Kawkab Tany",
+        "url": "https://open.spotify.com/album/358QJCvgdYupmFh3nnEeyt"
+      },
+      "artists": [
+        {
+          "name": "Medhat Saleh",
+          "url": "https://open.spotify.com/artist/7z2djNV3tKrdEsotTv8KH0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 254706,
+      "name": "Mahbetek Gonoun",
+      "url": "https://open.spotify.com/track/47gxBnXhmcEnxm82fldU36"
+    },
+    {
+      "album": {
+        "name": "Makhtartesh Haga",
+        "url": "https://open.spotify.com/album/35sOI8RI7HxurKT5AVHh7T"
+      },
+      "artists": [
+        {
+          "name": "Mohamed Adaweya",
+          "url": "https://open.spotify.com/artist/6ASBeglQkmQHqtF8WPw7ve"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273163,
+      "name": "Makhtartesh Haga",
+      "url": "https://open.spotify.com/track/15fIb3WUipXNMd1ovV442c"
     },
     {
       "album": {
@@ -1382,10 +1490,68 @@
       ],
       "date_added": "2026-02-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 178823,
       "name": "Mazag (\u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0645\u0646\u0627\u0639\u0629)",
       "url": "https://open.spotify.com/track/5B848rXELrdNBgMncVUJ1Q"
+    },
+    {
+      "album": {
+        "name": "Hayran",
+        "url": "https://open.spotify.com/album/4QEWO0Xa509hrgU6jqGRBV"
+      },
+      "artists": [
+        {
+          "name": "Mohamed Fouad",
+          "url": "https://open.spotify.com/artist/4FzNAmPr13nex81xINu16D"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 273998,
+      "name": "Menno Ya Layali",
+      "url": "https://open.spotify.com/track/6CzK7PnjQeUTLCtr0teDsz"
+    },
+    {
+      "album": {
+        "name": "Mesh Aref",
+        "url": "https://open.spotify.com/album/1LJ5BqJOmbeKDsJIGsB72Y"
+      },
+      "artists": [
+        {
+          "name": "Hisham Nour",
+          "url": "https://open.spotify.com/artist/0nntbEtqT9405hlRnjbx2y"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 238459,
+      "name": "Mesh Aref",
+      "url": "https://open.spotify.com/track/1x2tMwlk9o11qoRHF6oZ0R"
+    },
+    {
+      "album": {
+        "name": "Mesh Faker Leeh",
+        "url": "https://open.spotify.com/album/4xC0UedQFm4WcXnsSxGY1m"
+      },
+      "artists": [
+        {
+          "name": "Assala",
+          "url": "https://open.spotify.com/artist/6MQnUjIjnIOfHDFzqBJOAl"
+        },
+        {
+          "name": "Ramy Sabry",
+          "url": "https://open.spotify.com/artist/5LtHZB7vU02HtNoOzNcVhc"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 244924,
+      "name": "Mesh Faker Leeh",
+      "url": "https://open.spotify.com/track/2dcxcxd0HtwHZDKsEkMqQc"
     },
     {
       "album": {
@@ -1465,6 +1631,28 @@
     },
     {
       "album": {
+        "name": "Nasiby We Aesmitak Soundtrack Part 3",
+        "url": "https://open.spotify.com/album/6QTSl3ePGwrX7WpWLeqXOl"
+      },
+      "artists": [
+        {
+          "name": "Carmen Soliman",
+          "url": "https://open.spotify.com/artist/5gPruOKbqIMNHlXASmRXXt"
+        },
+        {
+          "name": "Mohamed El Sawy",
+          "url": "https://open.spotify.com/artist/5wDYZq2gDOWz7At6gUAaro"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 275957,
+      "name": "Nasiby We Aesmitak Soundtrack Part 3",
+      "url": "https://open.spotify.com/track/3l2yXaulEALkhIfFCXzAuV"
+    },
+    {
+      "album": {
         "name": "Erga' Ya Zaman",
         "url": "https://open.spotify.com/album/3D1qSfcQ2dvGNCzjtDert0"
       },
@@ -1491,6 +1679,24 @@
     },
     {
       "album": {
+        "name": "Olly Amalak Eih",
+        "url": "https://open.spotify.com/album/2pflI2u4KxLC2L1ubsqv52"
+      },
+      "artists": [
+        {
+          "name": "Wael Jassar",
+          "url": "https://open.spotify.com/artist/5HczG7gdd89oDKY0CUyPof"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 317579,
+      "name": "Olly Amalak Eih",
+      "url": "https://open.spotify.com/track/2QFsfhHlRBqRzmTTpvBRva"
+    },
+    {
+      "album": {
         "name": "Qabeel (Byad Ou Khal Soundtrack)",
         "url": "https://open.spotify.com/album/6BNvDpII7YrU4m6bAgrUpz"
       },
@@ -1506,6 +1712,24 @@
       "duration_ms": 176953,
       "name": "Qabeel (Byad Ou Khal Soundtrack)",
       "url": "https://open.spotify.com/track/0Aq9BOAm6Qbr264MupIUh8"
+    },
+    {
+      "album": {
+        "name": "Sa3at",
+        "url": "https://open.spotify.com/album/3eZV1k6PRIiWWwuhk0yTeK"
+      },
+      "artists": [
+        {
+          "name": "Almas",
+          "url": "https://open.spotify.com/artist/3HctDes7HXVEnK9uuejru0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 246798,
+      "name": "Sa3at",
+      "url": "https://open.spotify.com/track/726AxmjvUXbflo5YUrxIsg"
     },
     {
       "album": {
@@ -1592,7 +1816,7 @@
       ],
       "date_added": "2026-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 189683,
       "name": "Shabah El Nas",
       "url": "https://open.spotify.com/track/5j51KQlnszb56wSt6tgi5V"
@@ -1610,7 +1834,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 231497,
       "name": "Shara Elsama",
       "url": "https://open.spotify.com/track/4rmt3rs6KdMzeFZWX7I84K"
@@ -1815,6 +2039,24 @@
     },
     {
       "album": {
+        "name": "Yealam Rabena",
+        "url": "https://open.spotify.com/album/3I5f54kwQrwGjetCxx39Jy"
+      },
+      "artists": [
+        {
+          "name": "Ahmed Sheba",
+          "url": "https://open.spotify.com/artist/7BugP3twaHMfVgDlgiEvLc"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 337257,
+      "name": "Yealam Rabena",
+      "url": "https://open.spotify.com/track/4x4LAl0oiTfH249YP6POYB"
+    },
+    {
+      "album": {
         "name": "Zaza & Gargir - \u0638\u0627\u0638\u0627 \u0648\u062c\u0631\u062c\u064a\u0631",
         "url": "https://open.spotify.com/album/4SXecDhxevIOFr7gCJgyqs"
       },
@@ -1826,7 +2068,7 @@
       ],
       "date_added": "2026-02-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 111875,
       "name": "Zaza & Gargir - \u0638\u0627\u0638\u0627 \u0648\u062c\u0631\u062c\u064a\u0631",
       "url": "https://open.spotify.com/track/0Yije2EZfS6pomewnXofli"
@@ -1844,7 +2086,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 149663,
       "name": "\u0622\u062e\u0631\u0629 \u0637\u0631\u064a\u0642\u0649 \u062f\u0627 \u0625\u064a\u0647 \u061f - \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0643\u0648\u0628\u0631\u0627",
       "url": "https://open.spotify.com/track/4k3ygO9jqERGUnHB5UnOtG"
@@ -1952,7 +2194,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 196259,
       "name": "\u0625\u062d\u0633\u0627\u0633\u064a - \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0646\u0641\u0633",
       "url": "https://open.spotify.com/track/4ESpKLv5VIWpMTOc6a93Lw"
@@ -2197,6 +2439,24 @@
     },
     {
       "album": {
+        "name": "\u0627\u0646\u0627 \u0645\u0646 \u063a\u064a\u0631\u0643",
+        "url": "https://open.spotify.com/album/6r21z8FXZjYr4Lz1s86u2o"
+      },
+      "artists": [
+        {
+          "name": "Bahaa Sultan",
+          "url": "https://open.spotify.com/artist/2KJgliIl1dMyeOMyCcnYv7"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 211714,
+      "name": "\u0627\u0646\u0627 \u0645\u0646 \u063a\u064a\u0631\u0643",
+      "url": "https://open.spotify.com/track/2nQeY3iJpE57Rnc7r8z2Qx"
+    },
+    {
+      "album": {
         "name": "Rivo (\u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0631\u064a\u0641\u0648)",
         "url": "https://open.spotify.com/album/1EfYYVFrbQubucndRHR9um"
       },
@@ -2393,6 +2653,24 @@
     },
     {
       "album": {
+        "name": "\u0628\u0646\u062a \u0627\u0628\u0648\u064a\u0627",
+        "url": "https://open.spotify.com/album/7b3HsBstujKBNDT9tJQQRc"
+      },
+      "artists": [
+        {
+          "name": "\u0647\u0646\u0627\u0621 \u064a\u0633\u0631\u064a",
+          "url": "https://open.spotify.com/artist/21mycRtvhUO077yAXgb9H3"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 237411,
+      "name": "\u0628\u0646\u062a \u0627\u0628\u0648\u064a\u0627",
+      "url": "https://open.spotify.com/track/5mHgUdUiaLYXyCLzbOfhfD"
+    },
+    {
+      "album": {
         "name": "\u062a\u062a\u0631 \u0628\u062f\u0627\u064a\u0629 \u0645\u0633\u0644\u0633\u0644 \u062d\u0636\u0631\u0629 \u0627\u0644\u0645\u062a\u0647\u0645 \u0627\u0628\u0649",
         "url": "https://open.spotify.com/album/57XMDkPtykpcx6STtVMPlh"
       },
@@ -2422,7 +2700,7 @@
       ],
       "date_added": "2026-02-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 222800,
       "name": "\u062a\u062a\u0631 \u0628\u062f\u0627\u064a\u0629 \u0645\u0633\u0644\u0633\u0644 \u064a\u062a\u0631\u0628\u0649 \u0641\u0649 \u0639\u0632\u0648",
       "url": "https://open.spotify.com/track/3b2VttERPyva2NxrG6F58Z"
@@ -2458,7 +2736,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 187637,
       "name": "\u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0627\u0644\u0633\u0628\u0639 \u0648\u0635\u0627\u064a\u0627",
       "url": "https://open.spotify.com/track/5zGc2WtsJZXBsbqaCKBDtW"
@@ -2488,6 +2766,42 @@
       "duration_ms": 195737,
       "name": "\u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0635\u062f\u0641\u0629",
       "url": "https://open.spotify.com/track/12F6rNixnmVNXqqPaogMgj"
+    },
+    {
+      "album": {
+        "name": "\u062a\u062a\u0631 \u0646\u0647\u0627\u064a\u0629 \u0645\u0633\u0644\u0633\u0644 \u062d\u0636\u0631\u0629 \u0627\u0644\u0645\u062a\u0647\u0645 \u0627\u0628\u0649",
+        "url": "https://open.spotify.com/album/1wThQcLI3RwjHag685Qy5G"
+      },
+      "artists": [
+        {
+          "name": "Medhat Saleh",
+          "url": "https://open.spotify.com/artist/7z2djNV3tKrdEsotTv8KH0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 166200,
+      "name": "\u062a\u062a\u0631 \u0646\u0647\u0627\u064a\u0629 \u0645\u0633\u0644\u0633\u0644 \u062d\u0636\u0631\u0629 \u0627\u0644\u0645\u062a\u0647\u0645 \u0627\u0628\u0649",
+      "url": "https://open.spotify.com/track/4C54g2FWXtGlEVugt4iWVY"
+    },
+    {
+      "album": {
+        "name": "\u0623\u0641\u0636\u0644 \u0645\u0627\u063a\u0646\u0649 \u0639\u0644\u064a \u0627\u0644\u062d\u062c\u0627\u0631",
+        "url": "https://open.spotify.com/album/1TnalFvp98tESENWlGJLrU"
+      },
+      "artists": [
+        {
+          "name": "Ali El Haggar",
+          "url": "https://open.spotify.com/artist/6pnyGPcDohIUFHU2AJfDT6"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295120,
+      "name": "\u062a\u062c\u064a\u0634 \u0646\u0639\u064a\u0634",
+      "url": "https://open.spotify.com/track/6XA1ECITIel0ETTSy8Hc7z"
     },
     {
       "album": {
@@ -2546,7 +2860,7 @@
       ],
       "date_added": "2025-03-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 109997,
       "name": "\u062a\u0639\u0627\u0644\u0627\u0644\u064a \u062d\u0628\u064a\u0628\u064a \u0627\u0644\u0644\u064a\u0644\u0629",
       "url": "https://open.spotify.com/track/3quMoxktYlgORFxQt4CpAI"
@@ -2672,7 +2986,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 237000,
       "name": "\u062d\u062f\u0648\u062a\u0629 \u0645\u0646\u0633\u064a\u0629 - \u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u062d\u062f\u0648\u062a\u0629 \u0645\u0646\u0633\u064a\u0629",
       "url": "https://open.spotify.com/track/55jdqfy9BOY3MPYPIqCM8X"
@@ -2766,7 +3080,7 @@
       ],
       "date_added": "2026-07-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 262956,
       "name": "\u062d\u0646\u064a\u062a \u0644\u0644\u0628\u064a\u062a - \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0631\u0627\u062c\u0639\u064a\u0646 \u064a\u0627\u0647\u0648\u0649",
       "url": "https://open.spotify.com/track/4EyB1zNZwqaUbRpzCVCPrC"
@@ -2908,7 +3222,7 @@
       ],
       "date_added": "2026-02-18",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 157546,
       "name": "\u0632\u0645\u0646 \u0627\u0644\u0643\u0627\u0634 - \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u062d\u062f \u0627\u0642\u0635\u0649",
       "url": "https://open.spotify.com/track/3fJ1VawOuSN6pEVHk7WSDM"
@@ -3199,6 +3513,24 @@
     },
     {
       "album": {
+        "name": "\u0639\u0645 \u0627\u0644\u0645\u062c\u0627\u0644",
+        "url": "https://open.spotify.com/album/5D3OSz8QKq8CkNkPaTh3rE"
+      },
+      "artists": [
+        {
+          "name": "Mahmoud El Leithy",
+          "url": "https://open.spotify.com/artist/2iToE4LH0W9zs4hVw3A7m6"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 220434,
+      "name": "\u0639\u0645 \u0627\u0644\u0645\u062c\u0627\u0644",
+      "url": "https://open.spotify.com/track/3MzJ2M9PzfCtaGMHAirjIM"
+    },
+    {
+      "album": {
         "name": "\u0639\u0648\u0636\u064a \u0639\u0644\u0649 \u0627\u0644\u0644\u0647",
         "url": "https://open.spotify.com/album/4ZKhuztTCbtjtr1E1qloIY"
       },
@@ -3348,6 +3680,24 @@
       "duration_ms": 124458,
       "name": "\u0642\u0627\u0644\u062a\u0644\u064a \u0644\u0627 \u0644\u0627 - \u0645\u0646 \u0645\u0633\u0644\u0633\u0644 \u0627\u0644\u0639\u062a\u0627\u0648\u0644\u0629 \u0662",
       "url": "https://open.spotify.com/track/1570e9oi9j2eJflDGtkBX7"
+    },
+    {
+      "album": {
+        "name": "\u0623\u0641\u0636\u0644 \u0645\u0627\u063a\u0646\u0649 \u0639\u0644\u064a \u0627\u0644\u062d\u062c\u0627\u0631",
+        "url": "https://open.spotify.com/album/1TnalFvp98tESENWlGJLrU"
+      },
+      "artists": [
+        {
+          "name": "Ali El Haggar",
+          "url": "https://open.spotify.com/artist/6pnyGPcDohIUFHU2AJfDT6"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 247560,
+      "name": "\u0642\u0627\u0644\u0648\u0627 \u0632\u0645\u0627\u0646",
+      "url": "https://open.spotify.com/track/4MtMf5cLzU0ibhAySR0gp1"
     },
     {
       "album": {
@@ -3583,6 +3933,24 @@
     },
     {
       "album": {
+        "name": "\u0648\u0627\u062d\u0634\u0646\u064a \u0646\u0641\u0633\u064a",
+        "url": "https://open.spotify.com/album/6ChW0LXYVW5SuuyptcD8kL"
+      },
+      "artists": [
+        {
+          "name": "Ahmed Saad",
+          "url": "https://open.spotify.com/artist/5D2ui1KD49TfyCDb35zf5V"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 231026,
+      "name": "\u0648\u0627\u062d\u0634\u0646\u064a \u0646\u0641\u0633\u064a (\u062a\u062a\u0631 \u0628\u062f\u0627\u064a\u0647 \u0645\u0633\u0644\u0633\u0644 \u062c\u0639\u0641\u0631 \u0627\u0644\u0639\u0645\u062f\u0647)",
+      "url": "https://open.spotify.com/track/4EOBC0HcawbfxLFaYUiiwZ"
+    },
+    {
+      "album": {
         "name": "\u0648\u0627\u062d\u0634\u0646\u064a \u0646\u0641\u0633\u064a (\u062a\u062a\u0631 \u0628\u062f\u0627\u064a\u0647 \u0645\u0633\u0644\u0633\u0644 \u062c\u0639\u0641\u0631 \u0627\u0644\u0639\u0645\u062f\u0647)",
         "url": "https://open.spotify.com/album/3NkID0eCtnmq4UIky0SfYe"
       },
@@ -3655,6 +4023,24 @@
     },
     {
       "album": {
+        "name": "\u0648\u0646\u062d\u0628 \u062a\u0627\u0646\u064a \u0644\u064a\u0647 (\u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0648\u0646\u062d\u0628 \u062a\u0627\u0646\u064a \u0644\u064a\u0647)",
+        "url": "https://open.spotify.com/album/6vqCpIUioDDiJy3rmJvMRG"
+      },
+      "artists": [
+        {
+          "name": "Medhat Saleh",
+          "url": "https://open.spotify.com/artist/7z2djNV3tKrdEsotTv8KH0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 239966,
+      "name": "\u0648\u0646\u062d\u0628 \u062a\u0627\u0646\u064a \u0644\u064a\u0647 - \u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0648\u0646\u062d\u0628 \u062a\u0627\u0646\u064a \u0644\u064a\u0647",
+      "url": "https://open.spotify.com/track/1mg0zdNxGjkG63mBbVmlC0"
+    },
+    {
+      "album": {
         "name": "\u0648\u0646\u0646\u0633\u0649 \u0627\u0644\u0644\u064a \u0643\u0627\u0646",
         "url": "https://open.spotify.com/album/3tgmfcErtbKUtCtKH99pnJ"
       },
@@ -3692,6 +4078,28 @@
       "duration_ms": 145835,
       "name": "\u064a\u0627 \u062d\u0644\u0648\u0644\u0648 - \u062a\u062a\u0631 \u0628\u062f\u0627\u064a\u0647 \u0645\u0633\u0644\u0633\u0644 \u0635\u0641\u0627\u0631\u0647",
       "url": "https://open.spotify.com/track/6pFOK3WsFJbrPdZkm46KoN"
+    },
+    {
+      "album": {
+        "name": "\u064a\u0627 \u0631\u0648\u062d - \u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0639\u0646\u0628\u0631 \u0627\u0644\u0645\u0648\u062a",
+        "url": "https://open.spotify.com/album/2jA18tDla1n5yNwPFvFMOs"
+      },
+      "artists": [
+        {
+          "name": "Mina Samy",
+          "url": "https://open.spotify.com/artist/6b2YMk5FFcYt1dVVpjl2oQ"
+        },
+        {
+          "name": "Nagham Saleh",
+          "url": "https://open.spotify.com/artist/0wrEkzmsrMABB9Kd3IBuuL"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 122624,
+      "name": "\u064a\u0627 \u0631\u0648\u062d - \u062a\u062a\u0631 \u0645\u0633\u0644\u0633\u0644 \u0639\u0646\u0628\u0631 \u0627\u0644\u0645\u0648\u062a",
+      "url": "https://open.spotify.com/track/1zERa6ala2Ibd4QTipiHo6"
     },
     {
       "album": {

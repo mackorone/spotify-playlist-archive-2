@@ -1,6 +1,6 @@
 {
   "description": "M\u00edstico y amaz\u00f3nico... Este es el sonido de latinoam\u00e9rica. Foto: Meridian Brothers",
-  "num_followers": 340561,
+  "num_followers": 340555,
   "original_name": "El\u00e9ctrica Selv\u00e1tica",
   "owner": {
     "name": "Spotify",
@@ -635,22 +635,6 @@
     {
       "added_at": "2024-07-12 22:50:04",
       "album": {
-        "name": "Cumbias Imaquinarias - EP",
-        "url": "https://open.spotify.com/album/48Qc7UTo9Bwy68JGhJ5gIh"
-      },
-      "artists": [
-        {
-          "name": "El B\u00faho",
-          "url": "https://open.spotify.com/artist/1I7FVmvisCtSFzmm87mbLR"
-        }
-      ],
-      "duration_ms": 300000,
-      "name": "La Cumbia De La Ansiedad",
-      "url": "https://open.spotify.com/track/3MQOP2mo0Mb2WQMI1NEjw7"
-    },
-    {
-      "added_at": "2024-07-12 22:50:04",
-      "album": {
         "name": "Indus Meets Palenque Records, Vol. 2",
         "url": "https://open.spotify.com/album/6ZhlLTZtTuVyH3W3O079p2"
       },
@@ -667,6 +651,22 @@
       "duration_ms": 215427,
       "name": "P\u00e1jaro de Mar",
       "url": "https://open.spotify.com/track/2h6FAxXm6crebk5AEVsChg"
+    },
+    {
+      "added_at": "2024-07-12 22:50:04",
+      "album": {
+        "name": "Cumbias Imaquinarias - EP",
+        "url": "https://open.spotify.com/album/48Qc7UTo9Bwy68JGhJ5gIh"
+      },
+      "artists": [
+        {
+          "name": "El B\u00faho",
+          "url": "https://open.spotify.com/artist/1I7FVmvisCtSFzmm87mbLR"
+        }
+      ],
+      "duration_ms": 300000,
+      "name": "La Cumbia De La Ansiedad",
+      "url": "https://open.spotify.com/track/3MQOP2mo0Mb2WQMI1NEjw7"
     },
     {
       "added_at": "2024-07-12 22:50:04",
@@ -983,22 +983,6 @@
     {
       "added_at": "2024-07-12 22:50:04",
       "album": {
-        "name": "De La Selva",
-        "url": "https://open.spotify.com/album/0nOAvowyJmiZVhMvN5Y3Li"
-      },
-      "artists": [
-        {
-          "name": "Alma De La Selva",
-          "url": "https://open.spotify.com/artist/3avEda58Fg6xbTvdBtqzI0"
-        }
-      ],
-      "duration_ms": 152576,
-      "name": "Caruy\u00fa",
-      "url": "https://open.spotify.com/track/6vEUlFK0x0SxQbeic5jqXj"
-    },
-    {
-      "added_at": "2024-07-12 22:50:04",
-      "album": {
         "name": "Auroras",
         "url": "https://open.spotify.com/album/6STaRwLyivZTQosFvfYQnt"
       },
@@ -1011,6 +995,22 @@
       "duration_ms": 221298,
       "name": "Austral",
       "url": "https://open.spotify.com/track/1ZR98iMSpoQd0G5PXYMf8B"
+    },
+    {
+      "added_at": "2024-07-12 22:50:04",
+      "album": {
+        "name": "De La Selva",
+        "url": "https://open.spotify.com/album/0nOAvowyJmiZVhMvN5Y3Li"
+      },
+      "artists": [
+        {
+          "name": "Alma De La Selva",
+          "url": "https://open.spotify.com/artist/3avEda58Fg6xbTvdBtqzI0"
+        }
+      ],
+      "duration_ms": 152576,
+      "name": "Caruy\u00fa",
+      "url": "https://open.spotify.com/track/6vEUlFK0x0SxQbeic5jqXj"
     },
     {
       "added_at": "2024-07-12 22:50:04",

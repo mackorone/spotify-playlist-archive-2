@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 
 > sorry i took so long 2 update..\. here&\#x27;s what i&\#x27;m listening to: nov\-dec 2026 \(previous playlists archived on my profile\)
 
-[margeaux](https://open.spotify.com/user/1220511975) - 24,752 likes - 25 songs - 1 hr 41 min
+[margeaux](https://open.spotify.com/user/1220511975) - 24,755 likes - 26 songs - 1 hr 43 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -33,5 +33,6 @@ pretty - [cumulative](/playlists/cumulative/2SJ4K6IpVlsaFEwUm9LcIJ.md) - [plain]
 | 23 | [Your Hand](https://open.spotify.com/track/34RQNYr3eUVAoYDM2MPEG5) | [Yangze](https://open.spotify.com/artist/41ZgBrHYJcdi3LEiZX1RMt) | [Heartbreak Stew](https://open.spotify.com/album/71JbANfvjiWqdhCb83IrMA) | 4:30 |
 | 24 | [Roots Without a Tree](https://open.spotify.com/track/0CLUZfdJjYXRymjpvcO1wC) | [Atlas Sound](https://open.spotify.com/artist/3kGhAL9j1WyNjNkWTRQd8T) | [Thanatos](https://open.spotify.com/album/2RjS6PSex8ZKmCnWHr9bTh) | 4:04 |
 | 25 | [Heaven's What You Make of It](https://open.spotify.com/track/0pohutAm3ZjgQ9Ukk6RWcj) | [Dummy](https://open.spotify.com/artist/51ymXnZGhf6Z4OcNXPviZC) | [do you love the color of the sky?](https://open.spotify.com/album/4oFyh9SJqMDWb4RRr4Ix9X) | 4:27 |
+| 26 | [Vegas Night](https://open.spotify.com/track/7nJtQ60NjPwL9cUgCTa98H) | [Rockie Rode](https://open.spotify.com/artist/51qSyIFxFxgwZVU7zI90rE), [Joe Bux](https://open.spotify.com/artist/5WikL82bDQxBYGf9SXCPC5) | [Rockie](https://open.spotify.com/album/6WTSHcoqgD3WFDscaQudku) | 2:17 |
 
-Snapshot ID: `AAAO6BPoqH+Jsp0nvUOxK2Zf4ZIbIMV7`
+Snapshot ID: `AAAO6eXL//np07e9POHx84GcUJJ+pUuF`

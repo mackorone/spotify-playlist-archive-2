@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 
 > Lo nuevo de toda Iberoamérica\. Foto: Maluma, Grupo Niche.
 
-[Spotify](https://open.spotify.com/user/spotify) - 823,102 likes - 49 songs - 2 hr 30 min
+[Spotify](https://open.spotify.com/user/spotify) - 822,978 likes - 49 songs - 2 hr 30 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX8O2z77nfMgH.md) - [plain]
 | 44 | [No La Vayas A C4g4r](https://open.spotify.com/track/4LjEDklaBaVaqQqY3B5NUC) | [Pepe Walker](https://open.spotify.com/artist/77R9hp0RJqY3frwTqmQLGZ) | [No La Vayas A C4g4r](https://open.spotify.com/album/11Q4mDAVUjWk7eaohsjbo2) | 2:53 |
 | 45 | [Que Tiene De Malo](https://open.spotify.com/track/5JQ3Dgrr7qtpFu8s3Z9spp) | [Altafulla](https://open.spotify.com/artist/0Tr6PMUYJ3MupljA0MS4Dy) | [Que Tiene De Malo](https://open.spotify.com/album/1NRC5BOuFaVYSofUBsw3kd) | 2:29 |
 | 46 | [Reparto Argento](https://open.spotify.com/track/4l1cJu30N9QbCzW7JpmToV) | [mhtresuno](https://open.spotify.com/artist/1S1AhqtlhBuOTsEaM1kAOQ) | [Reparto Argento](https://open.spotify.com/album/0TNmm0ghqUjjFcuwZAOkIf) | 2:53 |
-| 47 | [Pa que Hablen](https://open.spotify.com/track/5qk8tnpuiGABagE2bbxbkx) | [Tropa do Bruxo](https://open.spotify.com/artist/4s3lxX76LwxzMdQEAFYdzv), [Raíssa Real](https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk), [Neomai](https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz), [New Religion Lab](https://open.spotify.com/artist/3MlMygM5FWRuDjw6r8rD9v), [Ronny Leon](https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt) | [Pa que Hablen](https://open.spotify.com/album/67J1SFF5SHzKXuM8cvZHbh) | 3:39 |
+| 47 | [Pa que Hablen](https://open.spotify.com/track/5qk8tnpuiGABagE2bbxbkx) | [Tropa do Bruxo](https://open.spotify.com/artist/4s3lxX76LwxzMdQEAFYdzv), [Neomai](https://open.spotify.com/artist/0EMCLd5tzoPP35uUw23Pxz), [Raíssa Real](https://open.spotify.com/artist/17SKZag0ny1UYaeuEJdyqk), [New Religion Lab](https://open.spotify.com/artist/3FayFYiIxVvB8JkZrhAVoC), [Ronny Leon](https://open.spotify.com/artist/4FQSEnVHV8Vuf8t943PDBt) | [Pa que Hablen](https://open.spotify.com/album/67J1SFF5SHzKXuM8cvZHbh) | 3:39 |
 | 48 | [Bajo el Muérdago](https://open.spotify.com/track/7z1O5UQb8AGcjmkMRyjwym) | [Valentina Rico](https://open.spotify.com/artist/1VqjlTkCPuK6amNOlkM18d) | [Luces, Regalos y Todas Esas Cosas](https://open.spotify.com/album/4Zj8w3DmT3a9XvBqXZG5ZM) | 3:14 |
 | 49 | [Estamos los que Estamos](https://open.spotify.com/track/1q6qBfmmabpKhNHtaG362u) | [IREGUI](https://open.spotify.com/artist/2aBqrQgnQGT9Puu0IiSoaW) | [Estamos los que Estamos](https://open.spotify.com/album/2cXAXDwFZ3ySN2RRnQ2SRt) | 2:47 |
 

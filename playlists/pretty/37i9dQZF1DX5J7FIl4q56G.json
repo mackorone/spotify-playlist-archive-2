@@ -1,12 +1,12 @@
 {
   "description": "The best new tracks in metal, hard rock, and all things heavy. Cover: Silent Planet",
-  "num_followers": 812836,
+  "num_followers": 812877,
   "original_name": "All New Metal",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAANs3/w61GcHOLTx7tCU2Z8lkqwgE",
+  "snapshot_id": "AAAAAAUzZbr3IHgcrAg4G6tcWVmotWOm",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:20",
@@ -79,6 +79,22 @@
       "duration_ms": 224373,
       "name": "Metamorphosis",
       "url": "https://open.spotify.com/track/6zfHe1LOvawYgPB4r1Laqe"
+    },
+    {
+      "added_at": "2026-12-15 15:10:43",
+      "album": {
+        "name": "Supernova",
+        "url": "https://open.spotify.com/album/6JwFLBHuu9kqWlotUuroql"
+      },
+      "artists": [
+        {
+          "name": "Rise Of The Northstar",
+          "url": "https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K"
+        }
+      ],
+      "duration_ms": 189040,
+      "name": "Supernova",
+      "url": "https://open.spotify.com/track/0pYkaH8njdmlNFsnQOsKS7"
     },
     {
       "added_at": "2026-12-11 05:01:20",

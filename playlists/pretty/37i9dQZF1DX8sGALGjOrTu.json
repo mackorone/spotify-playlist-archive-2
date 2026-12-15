@@ -1,6 +1,6 @@
 {
   "description": "Back to the golden age of the scene. Cover: Underoath",
-  "num_followers": 541754,
+  "num_followers": 541777,
   "original_name": "Chaos Anthems",
   "owner": {
     "name": "Spotify",
@@ -255,8 +255,8 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "The Used",
-        "url": "https://open.spotify.com/album/57d5dFo7oN2yUyGfSKPrRv"
+        "name": "Lies for the Liars",
+        "url": "https://open.spotify.com/album/2UTLJA4Rxsth81uNh4Q6ox"
       },
       "artists": [
         {
@@ -264,9 +264,9 @@
           "url": "https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL"
         }
       ],
-      "duration_ms": 242133,
-      "name": "Buried Myself Alive",
-      "url": "https://open.spotify.com/track/746bHsY27aWTMYpoxqECOm"
+      "duration_ms": 215146,
+      "name": "Pretty Handsome Awkward",
+      "url": "https://open.spotify.com/track/77BfOPXhlnNaSbg647qkx2"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -335,8 +335,8 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Lies for the Liars",
-        "url": "https://open.spotify.com/album/2UTLJA4Rxsth81uNh4Q6ox"
+        "name": "The Used",
+        "url": "https://open.spotify.com/album/57d5dFo7oN2yUyGfSKPrRv"
       },
       "artists": [
         {
@@ -344,9 +344,9 @@
           "url": "https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL"
         }
       ],
-      "duration_ms": 215146,
-      "name": "Pretty Handsome Awkward",
-      "url": "https://open.spotify.com/track/77BfOPXhlnNaSbg647qkx2"
+      "duration_ms": 242133,
+      "name": "Buried Myself Alive",
+      "url": "https://open.spotify.com/track/746bHsY27aWTMYpoxqECOm"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -463,22 +463,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Saosin",
-        "url": "https://open.spotify.com/album/2osTPStH5H7i4fMHS7eauR"
-      },
-      "artists": [
-        {
-          "name": "Saosin",
-          "url": "https://open.spotify.com/artist/1NUOfvAhA9AvsF1ISMkgHX"
-        }
-      ],
-      "duration_ms": 217524,
-      "name": "Voices",
-      "url": "https://open.spotify.com/track/71U9X93wy4BQGyvmjFqApv"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "In Love and Death",
         "url": "https://open.spotify.com/album/10Mw53MGdbK8KjIhBM0Wx2"
       },
@@ -491,6 +475,22 @@
       "duration_ms": 205160,
       "name": "I Caught Fire",
       "url": "https://open.spotify.com/track/6z2Fx4b0hjqLdsJQOrNxbM"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "Saosin",
+        "url": "https://open.spotify.com/album/2osTPStH5H7i4fMHS7eauR"
+      },
+      "artists": [
+        {
+          "name": "Saosin",
+          "url": "https://open.spotify.com/artist/1NUOfvAhA9AvsF1ISMkgHX"
+        }
+      ],
+      "duration_ms": 217524,
+      "name": "Voices",
+      "url": "https://open.spotify.com/track/71U9X93wy4BQGyvmjFqApv"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1391,22 +1391,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Trainwreck",
-        "url": "https://open.spotify.com/album/1uFmJTSJEEm0mdjDERdg8P"
-      },
-      "artists": [
-        {
-          "name": "Boys Night Out",
-          "url": "https://open.spotify.com/artist/4wM8eTlGUeleEqowJc2iiZ"
-        }
-      ],
-      "duration_ms": 240186,
-      "name": "Medicating",
-      "url": "https://open.spotify.com/track/7FTORbr7wFdglftJdbz1dw"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "In Search of Solid Ground",
         "url": "https://open.spotify.com/album/5CrNRc7IncWjYbeGOuiFfn"
       },
@@ -1419,6 +1403,22 @@
       "duration_ms": 205480,
       "name": "Deep Down",
       "url": "https://open.spotify.com/track/1gqbyEsTzB5kjodXDGDbYX"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "Trainwreck",
+        "url": "https://open.spotify.com/album/1uFmJTSJEEm0mdjDERdg8P"
+      },
+      "artists": [
+        {
+          "name": "Boys Night Out",
+          "url": "https://open.spotify.com/artist/4wM8eTlGUeleEqowJc2iiZ"
+        }
+      ],
+      "duration_ms": 240186,
+      "name": "Medicating",
+      "url": "https://open.spotify.com/track/7FTORbr7wFdglftJdbz1dw"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1471,22 +1471,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "I Am Hollywood",
-        "url": "https://open.spotify.com/album/6tooAA6e8rMEkgbMrsdo3r"
-      },
-      "artists": [
-        {
-          "name": "He Is Legend",
-          "url": "https://open.spotify.com/artist/53cAPynhUIC5WFgPPfbp2r"
-        }
-      ],
-      "duration_ms": 161093,
-      "name": "I Am Hollywood",
-      "url": "https://open.spotify.com/track/0FKGUcrMijjbZYlJyZEJHR"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "Between the Heart and the Synapse",
         "url": "https://open.spotify.com/album/1M5DYiubn2ko8OpUs0lhEt"
       },
@@ -1499,6 +1483,22 @@
       "duration_ms": 318120,
       "name": "Planning a Prison Break",
       "url": "https://open.spotify.com/track/02bp2Aq5cFTUfDnOYJxuuL"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "I Am Hollywood",
+        "url": "https://open.spotify.com/album/6tooAA6e8rMEkgbMrsdo3r"
+      },
+      "artists": [
+        {
+          "name": "He Is Legend",
+          "url": "https://open.spotify.com/artist/53cAPynhUIC5WFgPPfbp2r"
+        }
+      ],
+      "duration_ms": 161093,
+      "name": "I Am Hollywood",
+      "url": "https://open.spotify.com/track/0FKGUcrMijjbZYlJyZEJHR"
     },
     {
       "added_at": "2025-11-24 12:49:27",
@@ -1535,22 +1535,6 @@
     {
       "added_at": "2025-11-24 12:49:27",
       "album": {
-        "name": "Try This With Your Eyes Closed",
-        "url": "https://open.spotify.com/album/0UqeJDOoeBuikFNW2NX6VD"
-      },
-      "artists": [
-        {
-          "name": "Alesana",
-          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
-        }
-      ],
-      "duration_ms": 249613,
-      "name": "Apology",
-      "url": "https://open.spotify.com/track/6hNA4yDJr0hGn0TlnmRVUQ"
-    },
-    {
-      "added_at": "2025-11-24 12:49:27",
-      "album": {
         "name": "Heroine",
         "url": "https://open.spotify.com/album/77vtFRBkyaKfj899Gp0xZ4"
       },
@@ -1563,6 +1547,22 @@
       "duration_ms": 199080,
       "name": "The Latest Plague",
       "url": "https://open.spotify.com/track/3gYpsnUoDr1XJLw7f4EpZT"
+    },
+    {
+      "added_at": "2025-11-24 12:49:27",
+      "album": {
+        "name": "Try This With Your Eyes Closed",
+        "url": "https://open.spotify.com/album/0UqeJDOoeBuikFNW2NX6VD"
+      },
+      "artists": [
+        {
+          "name": "Alesana",
+          "url": "https://open.spotify.com/artist/1fnDlUNi67FQtHHqBl4Yfg"
+        }
+      ],
+      "duration_ms": 249613,
+      "name": "Apology",
+      "url": "https://open.spotify.com/track/6hNA4yDJr0hGn0TlnmRVUQ"
     },
     {
       "added_at": "2025-11-24 12:49:27",

@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 237,
+  "num_followers": 239,
   "original_name": "This Is Sofie Birch",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAABmIPHTzZyM00wy7KBI1Ty/",
+  "snapshot_id": "ax3gAAAAAACnP7sopP5H2sk1tZAKhDNE",
   "tracks": [
     {
       "added_at": null,
@@ -282,11 +282,15 @@
         {
           "name": "Sofie Birch",
           "url": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
+        },
+        {
+          "name": "Alfred Bundgaard",
+          "url": "https://open.spotify.com/artist/3HhLZ0jfYi0Og65mYA2tKs"
         }
       ],
-      "duration_ms": 247629,
-      "name": "Juaduddanya",
-      "url": "https://open.spotify.com/track/7k4PPInBDLOfPUvuQx6CKK"
+      "duration_ms": 56473,
+      "name": "Kyakalia",
+      "url": "https://open.spotify.com/track/5jsSQZEUgzOmiMyI1JFnEx"
     },
     {
       "added_at": null,
@@ -354,15 +358,11 @@
         {
           "name": "Sofie Birch",
           "url": "https://open.spotify.com/artist/6kEyGr2dFnzcKGxpHmnJnn"
-        },
-        {
-          "name": "Alfred Bundgaard",
-          "url": "https://open.spotify.com/artist/3HhLZ0jfYi0Og65mYA2tKs"
         }
       ],
-      "duration_ms": 56473,
-      "name": "Kyakalia",
-      "url": "https://open.spotify.com/track/5jsSQZEUgzOmiMyI1JFnEx"
+      "duration_ms": 247629,
+      "name": "Juaduddanya",
+      "url": "https://open.spotify.com/track/7k4PPInBDLOfPUvuQx6CKK"
     },
     {
       "added_at": null,
@@ -568,9 +568,9 @@
           "url": "https://open.spotify.com/artist/3l6IHjr0ouXmcLF1eY1Kxw"
         }
       ],
-      "duration_ms": 242000,
-      "name": "Calibrating Sense",
-      "url": "https://open.spotify.com/track/4VT2PYRCp9xD7KBVHm1fIr"
+      "duration_ms": 263022,
+      "name": "Bike Sacrifice",
+      "url": "https://open.spotify.com/track/2kVlm5uFn9B47pjcZBlc7N"
     },
     {
       "added_at": null,
@@ -640,9 +640,9 @@
           "url": "https://open.spotify.com/artist/3l6IHjr0ouXmcLF1eY1Kxw"
         }
       ],
-      "duration_ms": 263022,
-      "name": "Bike Sacrifice",
-      "url": "https://open.spotify.com/track/2kVlm5uFn9B47pjcZBlc7N"
+      "duration_ms": 242000,
+      "name": "Calibrating Sense",
+      "url": "https://open.spotify.com/track/4VT2PYRCp9xD7KBVHm1fIr"
     },
     {
       "added_at": null,
@@ -680,9 +680,9 @@
           "url": "https://open.spotify.com/artist/3l6IHjr0ouXmcLF1eY1Kxw"
         }
       ],
-      "duration_ms": 230000,
-      "name": "Connotes Beauty",
-      "url": "https://open.spotify.com/track/5b89aevKt1ynGCX26kToQ6"
+      "duration_ms": 102000,
+      "name": "Portal Of",
+      "url": "https://open.spotify.com/track/1cVO0Xcf4ZhZXjz2NOSBZI"
     },
     {
       "added_at": null,

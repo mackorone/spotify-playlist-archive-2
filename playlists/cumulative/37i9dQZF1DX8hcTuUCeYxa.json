@@ -6265,6 +6265,24 @@
     },
     {
       "album": {
+        "name": "Better Than Sorry",
+        "url": "https://open.spotify.com/album/4sHWEtLDQmwMU6yUhaHWQp"
+      },
+      "artists": [
+        {
+          "name": "Moonpools",
+          "url": "https://open.spotify.com/artist/1eD5LHUXByotygvcu8axHn"
+        }
+      ],
+      "date_added": "2026-12-10",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 250195,
+      "name": "Better Than Sorry",
+      "url": "https://open.spotify.com/track/6PSY4OaAGfL3uea70TvvrU"
+    },
+    {
+      "album": {
         "name": "Better The Devil",
         "url": "https://open.spotify.com/album/4cEpmCAk0YC4TTXnx9ZQNu"
       },

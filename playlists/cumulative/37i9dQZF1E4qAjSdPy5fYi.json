@@ -1,6 +1,6 @@
 {
   "date_first_scraped": "2024-12-14",
-  "description": "With SPARKLEWOLF RADIO, UrvTek, STYXVII and more",
+  "description": "With UrvTek, STYXVII, Learke and more",
   "name": "Kittydog Radio",
   "tracks": [
     {
@@ -88,7 +88,7 @@
       ],
       "date_added": "2026-11-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 157935,
       "name": "2007",
       "url": "https://open.spotify.com/track/05IkWPjeS75WWmqfVNnYXz"
@@ -316,7 +316,7 @@
       ],
       "date_added": "2026-11-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 140400,
       "name": "All My Frens R Rainbowz, but I'm Still Dead Inside!!!",
       "url": "https://open.spotify.com/track/7DVzWeTKujkJyfh1BJaucX"
@@ -634,7 +634,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 132310,
       "name": "Anymore",
       "url": "https://open.spotify.com/track/6pfSkblIvBclJXPvFcwNaf"
@@ -888,7 +888,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-10",
+      "date_removed": null,
       "duration_ms": 183124,
       "name": "BE KIND 2 YOURSELF",
       "url": "https://open.spotify.com/track/6Y9wr8rgb66dz6QAjMjPwM"
@@ -994,7 +994,7 @@
       ],
       "date_added": "2025-01-23",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 135335,
       "name": "Birds Be Like",
       "url": "https://open.spotify.com/track/4i81dqSMGtv3imzSC5hVLf"
@@ -1351,6 +1351,24 @@
     },
     {
       "album": {
+        "name": "my teeth will free you",
+        "url": "https://open.spotify.com/album/6sOmrSqrGQfomVYRh4QqkP"
+      },
+      "artists": [
+        {
+          "name": "sixwing",
+          "url": "https://open.spotify.com/artist/5sWRqo85wbqXVUAw3c6FTV"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 144514,
+      "name": "c.e.d.",
+      "url": "https://open.spotify.com/track/6iRH7kqCAH7tBtZyS8EmqG"
+    },
+    {
+      "album": {
         "name": "c.e.d. (manic)",
         "url": "https://open.spotify.com/album/665k9OEF40QZt98Y2c2Z3a"
       },
@@ -1380,7 +1398,7 @@
       ],
       "date_added": "2026-10-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 98482,
       "name": "c.e.d. - manic",
       "url": "https://open.spotify.com/track/0j3wNfehov1FLs2IUyWEIU"
@@ -1876,7 +1894,7 @@
       ],
       "date_added": "2026-10-07",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 165180,
       "name": "Crawling Thru Me (Breathing)",
       "url": "https://open.spotify.com/track/02Dx4qkCBWdhLePwAIU2mh"
@@ -2274,7 +2292,7 @@
       ],
       "date_added": "2026-06-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 101210,
       "name": "DRAIN PUPPY MAIL ME IMMEDIATELY",
       "url": "https://open.spotify.com/track/7eD7HWP4KdhTczwpw29YWJ"
@@ -3039,6 +3057,28 @@
     },
     {
       "album": {
+        "name": "bizarro comforts",
+        "url": "https://open.spotify.com/album/3TBQ3AnilPD9QMUgIo4ZUq"
+      },
+      "artists": [
+        {
+          "name": "Shifala",
+          "url": "https://open.spotify.com/artist/7LmVlBgvl4gb0wjJnos4TF"
+        },
+        {
+          "name": "Kittydog",
+          "url": "https://open.spotify.com/artist/7fTIFQR4VTaYGT0RIftq2v"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170317,
+      "name": "grip on me (reprise)",
+      "url": "https://open.spotify.com/track/23D2dPyZRmjdjZSfxJgMP1"
+    },
+    {
+      "album": {
         "name": "HA! DESERVED (2026 Remaster)",
         "url": "https://open.spotify.com/album/46L1CbgGWN3aCacBbspJ0c"
       },
@@ -3444,7 +3484,7 @@
       ],
       "date_added": "2025-03-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-08",
+      "date_removed": null,
       "duration_ms": 140020,
       "name": "i talk to the stars",
       "url": "https://open.spotify.com/track/1l3ZxNNw5rtuYa4mI3laJ0"
@@ -3582,7 +3622,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 278700,
       "name": "i'm down",
       "url": "https://open.spotify.com/track/7uzi1qfd28lYxjJDxhiH5y"
@@ -3938,7 +3978,7 @@
       ],
       "date_added": "2026-12-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 114177,
       "name": "it's SO over!!!",
       "url": "https://open.spotify.com/track/7hq9kb9SQDS2sXfRXhFgp4"
@@ -3974,7 +4014,7 @@
       ],
       "date_added": "2024-12-15",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 128957,
       "name": "ITS NOT ME ITS YOU",
       "url": "https://open.spotify.com/track/1qoTwMDxMyj1c4RZEw2e5G"
@@ -4144,7 +4184,7 @@
       ],
       "date_added": "2026-10-24",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-13",
+      "date_removed": null,
       "duration_ms": 162522,
       "name": "kinky murder machine",
       "url": "https://open.spotify.com/track/5f60P0qQuFW6UfNHDhhsEw"
@@ -4430,7 +4470,7 @@
       ],
       "date_added": "2026-09-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 193885,
       "name": "Like It Never Happened",
       "url": "https://open.spotify.com/track/7CuugUWtJwr1KroazE3l1n"
@@ -4470,7 +4510,7 @@
       ],
       "date_added": "2025-07-02",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 169662,
       "name": "losercore",
       "url": "https://open.spotify.com/track/4iVCldDNBMNKF9qwgVVh7n"
@@ -4786,7 +4826,7 @@
       ],
       "date_added": "2026-11-08",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 119263,
       "name": "Missed the Punchline",
       "url": "https://open.spotify.com/track/1JKmlUaSp5IxdtfOZCzNq7"
@@ -5086,7 +5126,7 @@
       ],
       "date_added": "2026-07-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 170806,
       "name": "Naked (Take It Off)",
       "url": "https://open.spotify.com/track/7JK1S7nir9iTilzLYnJMun"
@@ -5198,7 +5238,7 @@
       ],
       "date_added": "2025-05-17",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-04",
+      "date_removed": null,
       "duration_ms": 111203,
       "name": "No Good At Being You",
       "url": "https://open.spotify.com/track/2J5BiYSzg60WnwLCjszy8R"
@@ -5368,7 +5408,7 @@
       ],
       "date_added": "2026-12-14",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 117600,
       "name": "Onez Liek U They Make Me Shy!!!",
       "url": "https://open.spotify.com/track/27J89Do2lF33yR0R7B5GKI"
@@ -5752,7 +5792,7 @@
       ],
       "date_added": "2024-12-14",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 173337,
       "name": "Pity Party",
       "url": "https://open.spotify.com/track/1kcm01NZrEejx3PTaE7A0t"
@@ -5954,7 +5994,7 @@
       ],
       "date_added": "2025-04-01",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 147257,
       "name": "PROTECC ATTACC SEXYBACC",
       "url": "https://open.spotify.com/track/5OV6z8zXnqheKOUmNeBskw"
@@ -6648,7 +6688,7 @@
       ],
       "date_added": "2025-05-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 248000,
       "name": "Stay true",
       "url": "https://open.spotify.com/track/2lS3JK9ZgW47cMsxYbGV0x"

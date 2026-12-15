@@ -1,12 +1,12 @@
 {
   "description": "sweet. sharp. unbothered - Ella Red on the cover",
-  "num_followers": 522402,
+  "num_followers": 522374,
   "original_name": "SALT",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAO1PjQoTOdg5RvCa+6FU346yiZPZ",
+  "snapshot_id": "AAAAAFoxD5V4/AE6dwzDrnAyg/1xIyya",
   "tracks": [
     {
       "added_at": "2026-12-11 05:01:37",
@@ -39,6 +39,26 @@
       "duration_ms": 224219,
       "name": "warning label",
       "url": "https://open.spotify.com/track/05eDNzVwTqvy9sj0XqQvTb"
+    },
+    {
+      "added_at": "2026-12-15 15:03:58",
+      "album": {
+        "name": "DEMON'S SHOT",
+        "url": "https://open.spotify.com/album/2wdIBhWASWShjvCm9uzili"
+      },
+      "artists": [
+        {
+          "name": "Aiobahn +81",
+          "url": "https://open.spotify.com/artist/3Uyka21MjsQuDzxoOFgizr"
+        },
+        {
+          "name": "DEMONDICE",
+          "url": "https://open.spotify.com/artist/4IUqCINWiy7WQ6LrkhBmdt"
+        }
+      ],
+      "duration_ms": 255238,
+      "name": "DEMON'S SHOT",
+      "url": "https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ"
     },
     {
       "added_at": "2026-12-11 05:01:37",
@@ -831,22 +851,6 @@
       "duration_ms": 221958,
       "name": "expectations",
       "url": "https://open.spotify.com/track/25nbeJzxF3dwvtTq57QKZi"
-    },
-    {
-      "added_at": "2026-09-18 04:36:49",
-      "album": {
-        "name": "MIA",
-        "url": "https://open.spotify.com/album/729O9QWZAbLUE94YOOv5JC"
-      },
-      "artists": [
-        {
-          "name": "Sophie Powers",
-          "url": "https://open.spotify.com/artist/0hrMKLqgNEIemiF4Ag8dTI"
-        }
-      ],
-      "duration_ms": 162911,
-      "name": "MIA",
-      "url": "https://open.spotify.com/track/6xnfzLtvdnmV2t38O3C307"
     },
     {
       "added_at": "2026-09-18 04:09:00",

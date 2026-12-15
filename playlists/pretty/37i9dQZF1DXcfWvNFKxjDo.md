@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 
 > Die heißesten neuen Dance Tracks in einer Playlist\. Cover: KOBOSIL
 
-[Spotify](https://open.spotify.com/user/spotify) - 352,537 likes - 69 songs - 3 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 352,551 likes - 69 songs - 3 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DXcfWvNFKxjDo.md) - [plain]
 | 35 | [London \(feat\. Tinie Tempah\)](https://open.spotify.com/track/5PblcXpyjy3NDBYYZ5ynln) | [MORTEN](https://open.spotify.com/artist/19HFRWmRCl27kTk6LeqAO8), [David Guetta](https://open.spotify.com/artist/1Cs0zKBU1kc0i8ypK3B9ai), [Tinie Tempah](https://open.spotify.com/artist/0Tob4H0FLtEONHU1MjpUEp) | [London \(feat\. Tinie Tempah\)](https://open.spotify.com/album/6u78LPL2r0CY2cIBPVE46c) | 2:38 |
 | 36 | [When The Storm Is Over](https://open.spotify.com/track/1tt9I1JK5Pd8qbuRjG3wao) | [Remady](https://open.spotify.com/artist/3JxNeLgMuJI0DEmDt9dLzc), [Amaya Gloor](https://open.spotify.com/artist/7zq1dJ7R6GzLynDM6DPZ4x) | [When The Storm Is Over](https://open.spotify.com/album/5BaGduM6B0ftAPr4xKAhmR) | 3:04 |
 | 37 | [Halfway To Anywhere](https://open.spotify.com/track/65JB1gmDaVuK60Lsa9B2f8) | [Klaas](https://open.spotify.com/artist/25sJFKMqDENdsTF7zRXoif) | [Halfway To Anywhere](https://open.spotify.com/album/2RMVRLww5xChimsT5mU3N2) | 2:22 |
-| 38 | [Waschmaschine](https://open.spotify.com/track/1ab8u52GXCFhwUOZFXLS6R) | [Magdalena](https://open.spotify.com/artist/4wlgF2WCCPNhQ0FpNwO3vc), [Kida](https://open.spotify.com/artist/0rtILhtW5MNyUqkZzKDd3J) | [Waschmaschine](https://open.spotify.com/album/7glBNFk2jX8sDCiLi5eTCI) | 2:58 |
+| 38 | [Waschmaschine](https://open.spotify.com/track/1ab8u52GXCFhwUOZFXLS6R) | [Magdalena](https://open.spotify.com/artist/4wlgF2WCCPNhQ0FpNwO3vc), [Kida](https://open.spotify.com/artist/35HtJJi3i90ezbbbXvuRAA) | [Waschmaschine](https://open.spotify.com/album/7glBNFk2jX8sDCiLi5eTCI) | 2:58 |
 | 39 | [Shanghai](https://open.spotify.com/track/2AZJfwbwWoLu5frPj6yehl) | [Lilly Palmer](https://open.spotify.com/artist/4h8IEOdrg60WM5XGyNOCVU) | [Shanghai](https://open.spotify.com/album/2gAg7fGV677mGf1W6V1H1p) | 3:11 |
 | 40 | [Ultimate](https://open.spotify.com/track/0lBxnukGy2HjeXA4RFXPZM) | [R3HAB](https://open.spotify.com/artist/6cEuCEZu7PAE9ZSzLLc2oQ), [Vion Konger](https://open.spotify.com/artist/30IONe5gqXy6MXSNHVCCYP), [Skytech](https://open.spotify.com/artist/4CrDEHL7ysNabeYvL3xjUX) | [Ultimate](https://open.spotify.com/album/1J0amqaJF8C6UEDaoIhha4) | 2:15 |
 | 41 | [Phantom](https://open.spotify.com/track/2RzsQykrw1eZRJz87Zuyki) | [Funk Tribu](https://open.spotify.com/artist/1vK8NnrPlBlF34LaiFX1SK) | [Phantom](https://open.spotify.com/album/1GhQcP6hjEkHmssm3UuOgu) | 4:53 |

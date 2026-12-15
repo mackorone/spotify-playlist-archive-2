@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1j7cqB.md) - [plain]
 
 > The essential tracks, all in one playlist.
 
-[Spotify](https://open.spotify.com/user/spotify) - 11,780 likes - 50 songs - 3 hr 5 min
+[Spotify](https://open.spotify.com/user/spotify) - 11,782 likes - 50 songs - 3 hr 5 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -48,9 +48,9 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1j7cqB.md) - [plain]
 | 38 | [Lullaby of the Giants \(From "God of War" Soundtrack\)](https://open.spotify.com/track/5spc9JVbY13Gbhvf69ae6v) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [God of War \(PlayStation Soundtrack\)](https://open.spotify.com/album/3AieuV7WztobSMYG86Hdez) | 3:43 |
 | 39 | [Holding On \(From "God of War Ragnarök" Soundtrack\) \(feat\. Eivør\)](https://open.spotify.com/track/1vtjHODXUuhsVc2BN60N9L) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Eivør](https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H) | [God of War Ragnarök \(Original Soundtrack\)](https://open.spotify.com/album/7LmeRZOi905AochW9J9FAA) | 3:33 |
 | 40 | [Nazgnagôl \(feat\. Jens Kidman and Morgan Sorne\)](https://open.spotify.com/track/5tOQjPDTLC6F1Kjy3rM75t) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Jens Kidman](https://open.spotify.com/artist/0iTaLLCMTSi9pO4TE8sZTh), [Morgan Sorne](https://open.spotify.com/artist/2OyHgTrHx5XKFb1oTRpDa3) | [The Lord of the Rings: The Rings of Power \(Season 3: Prime Original Series Soundtrack\)](https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea) | 3:38 |
-| 41 | [Artemis Goddess of the Hunt \- From "Percy Jackson and the Olympians: Season 3"](https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Dayna Ambrosio](https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY) | [Artemis Goddess of the Hunt \(From "Percy Jackson and the Olympians: Season 3"\)](https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY) | 3:02 |
+| 41 | [War Is Inevitable](https://open.spotify.com/track/3K1n95TTbn9CLvReR9MyYc) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Season 7 \(Original Television Soundtrack\)](https://open.spotify.com/album/4qBiXsf6Xa71EmjOjG4iHT) | 3:39 |
 | 42 | [Ashes \(From "God of War" Soundtrack\) \(feat\. Eivør\)](https://open.spotify.com/track/0bNt9DVNAQi8CeMGSP7mQr) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Eivør](https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H) | [God of War \(PlayStation Soundtrack\)](https://open.spotify.com/album/3AieuV7WztobSMYG86Hdez) | 6:09 |
-| 43 | [War Is Inevitable](https://open.spotify.com/track/3K1n95TTbn9CLvReR9MyYc) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Season 7 \(Original Television Soundtrack\)](https://open.spotify.com/album/4qBiXsf6Xa71EmjOjG4iHT) | 3:39 |
+| 43 | [Artemis Goddess of the Hunt \- From "Percy Jackson and the Olympians: Season 3"](https://open.spotify.com/track/7JVEPsBjpO8hHDfvfTj0TI) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Dayna Ambrosio](https://open.spotify.com/artist/4nU4BMUknF88tKeK92wehY) | [Artemis Goddess of the Hunt \(From "Percy Jackson and the Olympians: Season 3"\)](https://open.spotify.com/album/2zd82JLwzmD6gy1xDa3GtY) | 3:02 |
 | 44 | [One for the Dark Lord](https://open.spotify.com/track/1ozOhMJOMPKpW8lNhNxgDq) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [The Lord of the Rings: The Rings of Power \(Season 3: Prime Original Series Soundtrack\)](https://open.spotify.com/album/1NXZBkmdHTzMqTpy1EyWea) | 4:06 |
 | 45 | [For Hearth and Home](https://open.spotify.com/track/0aw2UoWCwLexLfbYUAYg2y) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Blood of my Blood \(Season 2 Original Series Soundtrack\)](https://open.spotify.com/album/1MzzczScFfaoZ8G0JQWyMh) | 3:56 |
 | 46 | [The New Fraser's Ridge](https://open.spotify.com/track/3LQpHBFyPRjOldl20DFUHe) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Season 5 \(Original Television Soundtrack\)](https://open.spotify.com/album/3MzysgDbqZa3o1eEklNe4r) | 2:57 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DZ06evO1j7cqB.md) - [plain]
 | 49 | [The Summoning \(feat\. Raya Yarbrough\)](https://open.spotify.com/track/1xnNYxFwlKOkZRRrGvc9Xq) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG), [Raya Yarbrough](https://open.spotify.com/artist/0REVpmwvmt8Mc9rHPJTsV2) | [Outlander: Season 1, Vol\. 2 \(Original Television Soundtrack\)](https://open.spotify.com/album/2tYOFTmwwQydlHFksksO87) | 3:21 |
 | 50 | [As Long as We Both Shall Live](https://open.spotify.com/track/0NbIAlLKDucvQNtH5Jutny) | [Bear McCreary](https://open.spotify.com/artist/2ifvIECHAlEgPMBuBOJ0lG) | [Outlander: Season 5 \(Original Television Soundtrack\)](https://open.spotify.com/album/3MzysgDbqZa3o1eEklNe4r) | 7:45 |
 
-Snapshot ID: `axyOgAAAAADwUwlEdLux4FiLJJzE+J2f`
+Snapshot ID: `ax3gAAAAAAB53pG8398kBPnZpgDmSevG`

@@ -4,7 +4,7 @@
 
 > Heavy Metal forever\. Classics to brand new tracks across heavy, power, doom, thrash, and sludge\. Cover: Trivium
 
-1,284 songs - 3 day 21 hr 25 min
+1,285 songs - 3 day 21 hr 28 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -979,7 +979,7 @@
 | [Souleater](https://open.spotify.com/track/7KWCzqPg2WrritNTlYuQ4t) | [Iron Savior](https://open.spotify.com/artist/6COmyouHXwCeIGS1IFd1PA) | [Souleater](https://open.spotify.com/album/0odSFBZLUN9TLasYMArCU6) | 4:56 | 2021-12-17 | 2022-07-29 |
 | [Speaking In Tongues](https://open.spotify.com/track/6uj5FZMjF36UMrid8WoG6d) | [Bruce Dickinson](https://open.spotify.com/artist/7Iffw1nP3NjCWkRIx3Ily9) | [Speaking In Tongues](https://open.spotify.com/album/5aqyYHkbjqJn4YxSlqT7Am) | 5:12 | 2026-12-11 |  |
 | [Speaking of the Devil](https://open.spotify.com/track/4GhsSMTgNDpY41NYpCgv5W) | [Thundermother](https://open.spotify.com/artist/18jTFcgHRRYHdwdof1MDZw) | [Speaking of the Devil](https://open.spotify.com/album/2vaWy2D9cVuzWBJPNcCgOX) | 3:45 | 2024-01-26 | 2024-07-13 |
-| [Spider Lilly](https://open.spotify.com/track/3oElmGvpqVbknoVioijD4v) | [King Diamond](https://open.spotify.com/artist/5i0ph60TnwTlIGrOZAmcZa) | [Spider Lilly](https://open.spotify.com/album/0PQ6bjvXCXtLHgDxNGwBxK) | 4:34 | 2025-01-31 |  |
+| [Spider Lilly](https://open.spotify.com/track/3oElmGvpqVbknoVioijD4v) | [King Diamond](https://open.spotify.com/artist/5i0ph60TnwTlIGrOZAmcZa) | [Spider Lilly](https://open.spotify.com/album/0PQ6bjvXCXtLHgDxNGwBxK) | 4:34 | 2025-01-31 | 2026-12-15 |
 | [Spillways \[Feat\. Joe Elliott\]](https://open.spotify.com/track/720C8mWrqRdh1zYBGqLj9p) | [Ghost](https://open.spotify.com/artist/1Qp56T7n950O3EGMsSl81D), [Def Leppard](https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ), [Joe Elliott](https://open.spotify.com/artist/5Nbg0g30EwMpYD6jQ2xcfX) | [Spillways \[Feat\. Joe Elliott\]](https://open.spotify.com/album/1aMqVnl2zFenUsGrlYMc91) | 3:19 | 2023-01-27 | 2024-04-19 |
 | [Spirit of Daedalus](https://open.spotify.com/track/1vTplXWSRXH8MiyLim4KVd) | [Freedom Call](https://open.spotify.com/artist/55RDuy7cQW2Dqrcz3Jjl6F) | [Spirit of Daedalus](https://open.spotify.com/album/0znEdeMc1Lg16T8ayMqb4d) | 3:49 | 2022-03-22 | 2022-05-01 |
 | [Spirit Of No Return](https://open.spotify.com/track/1hihjb5dQTw4otuRxQy5cj) | [Soilwork](https://open.spotify.com/artist/7wqP36o9lqWteOCxBnXlwx) | [Spirit Of No Return](https://open.spotify.com/album/4io0QUe3HCaYXFH2j1cBFn) | 4:54 | 2024-10-11 |  |
@@ -1018,6 +1018,7 @@
 | [Suffocate \(feat\. Poppy\)](https://open.spotify.com/track/1f9GowTtuwSkdJfKBk3VeU) | [Knocked Loose](https://open.spotify.com/artist/4qrHkx5cgWIslciLXUMrYw), [Poppy](https://open.spotify.com/artist/5mlbvTfWUOfDrUIK6dkNzv) | [Suffocate \(feat\. Poppy\)](https://open.spotify.com/album/2Ow8BhxOQJDErR0ei0RYHo) | 2:44 | 2024-05-03 | 2025-06-07 |
 | [Sunset over the Empire](https://open.spotify.com/track/1AtE4xrxLR7nSPWSk1VGqM) | [Arch Enemy](https://open.spotify.com/artist/0DCw6lHkzh9t7f8Hb4Z0Sx) | [Sunset over the Empire](https://open.spotify.com/album/0Nx1Azswts2lQwxpqtwrL9) | 4:03 | 2022-05-20 | 2023-02-11 |
 | [Supernaut](https://open.spotify.com/track/4tXjg3KjFNONVMg6NACfgC) | [Mastodon](https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT) | [Supernaut](https://open.spotify.com/album/5LXxx6mqbKfwoSKeTSbjJE) | 5:04 | 2026-12-11 |  |
+| [Supernova](https://open.spotify.com/track/0pYkaH8njdmlNFsnQOsKS7) | [Rise Of The Northstar](https://open.spotify.com/artist/5vDfbSPkurKQxpVVXALJ4K) | [Supernova](https://open.spotify.com/album/6JwFLBHuu9kqWlotUuroql) | 3:09 | 2026-12-15 |  |
 | [Superstition](https://open.spotify.com/track/6cpzmH6s1EV9ImMh4s6tr5) | [Soulfly](https://open.spotify.com/artist/6159IBm5gLPwG4BcJXseXc) | [Superstition](https://open.spotify.com/album/5g4WCIUGBX79fi37rRxZwj) | 3:14 | 2022-05-06 | 2022-05-29 |
 | [Supreme Hypocrisy](https://open.spotify.com/track/7IZiDlvgFfzK6Spxyj0gOa) | [The Order](https://open.spotify.com/artist/3Jrj8vFlMFZyudndrcF6ux) | [Supreme Hypocrisy](https://open.spotify.com/album/0sc0fegIG36oyC60O150Jy) | 3:55 | 2021-12-17 | 2022-04-28 |
 | [Surrogate](https://open.spotify.com/track/1NuxmVm3NykaYADimgML7v) | [The Raven Age](https://open.spotify.com/artist/1Ia5iTYHMBsMQfi7Fbcbuw) | [Surrogate](https://open.spotify.com/album/41TvlQF3ubkkRCVP7uJyfN) | 4:21 | 2022-04-01 | 2022-04-19 |

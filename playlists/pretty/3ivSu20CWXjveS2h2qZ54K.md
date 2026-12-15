@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/3ivSu20CWXjveS2h2qZ54K.md) - [plain]
 
 > Las mejores novedades de cada viernes, seleccionadas por la redacción de JENESAISPOP
 
-[Jenesaispop](https://open.spotify.com/user/jenesaispop) - 6,937 likes - 50 songs - 2 hr 47 min
+[Jenesaispop](https://open.spotify.com/user/jenesaispop) - 6,938 likes - 50 songs - 2 hr 47 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/3ivSu20CWXjveS2h2qZ54K.md) - [plain]
 | 12 | [Me Subo a tu Carro](https://open.spotify.com/track/6c2Cd0hzSKh2PivaLfs8It) | [Paco Pecado](https://open.spotify.com/artist/2vXDokvgkQ25O1FOPxQhSp) | [Me Subo a tu Carro](https://open.spotify.com/album/2vOpwMtwlAfWMiv4v69qFJ) | 3:17 |
 | 13 | [Tras el arcoíris](https://open.spotify.com/track/4nXa2CvC8JgXaIx66cSyKM) | [Rebe](https://open.spotify.com/artist/09JzopXDnVeP5YvaNh7VhF) | [Tras el arcoíris](https://open.spotify.com/album/1tbDXZQeaIyMsuahiphlne) | 3:09 |
 | 14 | [Fammi sapere](https://open.spotify.com/track/0kfBoZH0AIQsIx20YWJ1qr) | [Marco Mengoni](https://open.spotify.com/artist/3xGlLcG9CUrs5MvFkSLOS5) | [felice sì, ma tutto sbagliato](https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6) | 3:49 |
-| 15 | [AMAMA](https://open.spotify.com/track/4PKo02VJUJoZfb3Jdf1M8a) | [Maria Arnal](https://open.spotify.com/artist/05l58aTZztZhHZPKDpboWm) | [AMA DELUXE](https://open.spotify.com/album/57aOBoBYlVSdlwjcVsZWS4) | 1:13 |
+| 15 | [AMAMA](https://open.spotify.com/track/4PKo02VJUJoZfb3Jdf1M8a) | [Maria Arnal](https://open.spotify.com/artist/05l58aTZztZhHZPKDpboWm) | [AMA \(deluxe\)](https://open.spotify.com/album/57aOBoBYlVSdlwjcVsZWS4) | 1:13 |
 | 16 | [FAMOSA](https://open.spotify.com/track/6cObzzObr9yJZgN5aGTmqU) | [Cris Lora](https://open.spotify.com/artist/6qksD3IxPOFl23vSKcwmvi) | [FAMOSA](https://open.spotify.com/album/4YkHp0GyzUYOavPSOxD71t) | 2:33 |
 | 17 | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg) | [JADE](https://open.spotify.com/artist/24b0qNYNgeOfpP5rbljIB3), [Lara Raj](https://open.spotify.com/artist/6s4Dce8eaUfrEDjwPkLfzG) | [Angel Of My Dreams 222 \(feat\. Lara Raj of KATSEYE\)](https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1) | 3:33 |
 | 18 | [Le temps s'arrête](https://open.spotify.com/track/65TFiHSx7EXERT1IgEYh2l) | [Gisèle](https://open.spotify.com/artist/1L3he2vpkyMjJy6cbHzqfp) | [Le temps s'arrête](https://open.spotify.com/album/5TSziXhpzhxc2KP9sp0OzM) | 2:44 |

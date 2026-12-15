@@ -4,7 +4,7 @@
 
 > playlist spotify free
 
-5,569 songs - 12 day 23 hr 37 min
+5,572 songs - 12 day 23 hr 50 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -3098,6 +3098,7 @@
 | [Misonzi Mbwee](https://open.spotify.com/track/6ag6oI8gvsRRLnjts6U43R) | [Kay Krush](https://open.spotify.com/artist/1NTEEE22b4tOhZQvMctIlT) | [Misonzi Mbwee](https://open.spotify.com/album/5bZtNoEOO7q73ellDvr6VG) | 2:20 | 2025-06-05 |  |
 | [Miss & Mister](https://open.spotify.com/track/5olQqq0SKbmBwnYtm1ULwx) | [David Lenoc](https://open.spotify.com/artist/0bwgixs0srFeTkbOEA7CvJ) | [Miss & Mister](https://open.spotify.com/album/7KksWeTZuUnkUtZtgtjOSG) | 2:40 | 2025-05-26 |  |
 | [MISS ME?](https://open.spotify.com/track/19T5c0CENOO6K32TJTUg7r) | [Eem Triplin](https://open.spotify.com/artist/5kxnZh8gXyXdIvCWbDMevT) | [MISS ME?](https://open.spotify.com/album/3cJ0inyTwpiEqKRxnPpeJ9) | 2:06 | 2025-07-28 |  |
+| [Missing you](https://open.spotify.com/track/3rUtBeGwsWy3s0eMLgmJpJ) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Missing you](https://open.spotify.com/album/2mjgjAqvSx6dhDPhOpL8Mo) | 4:31 | 2026-12-15 |  |
 | [Missing You](https://open.spotify.com/track/1Qrdlkgg9I4J7r3P4kZNwr) | [John Waite](https://open.spotify.com/artist/2TPyCsRoh2tjeZLTQ2ojlj) | [No Brakes](https://open.spotify.com/album/65Uo74eW8L3zXUxSOlSm6H) | 4:29 | 2026-11-03 |  |
 | [Missing You](https://open.spotify.com/track/4QlbPBnTPhyZDi0vlDGIuN) | [Who's Molly?](https://open.spotify.com/artist/5cdF3kdHKfTkPS9t9778wp) | [Missing You](https://open.spotify.com/album/2N5M8052YhgdZtrO3vUuny) | 2:56 | 2026-10-20 |  |
 | [Mister B](https://open.spotify.com/track/3Nf6MGcIZEFOULezd4lJpw) | [Prova MI](https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb) | [Mister B](https://open.spotify.com/album/6tTmt9YBr54Z9rqHkdQWXw) | 1:54 | 2025-12-10 |  |
@@ -4812,6 +4813,7 @@
 | [the Neglect](https://open.spotify.com/track/1xARVRSpZlHmQI2MUjjkOR) | [Devil's Degree](https://open.spotify.com/artist/0zGOAhPOYhMCw7er97nMer) | [19Hz](https://open.spotify.com/album/7gOO3LABrfDSW9P1OAXqop) | 3:50 | 2025-06-04 |  |
 | [The Night Carves My Voice](https://open.spotify.com/track/0kDtGJeF6tmdVveUay3nNq) | [Ichinomoto Yu](https://open.spotify.com/artist/0RKwMRcEaP7vFUsyQOLOkr) | [The Night Carves My Voice](https://open.spotify.com/album/3FrWklTUjPm7KIqhNYr4kL) | 3:28 | 2025-10-07 |  |
 | [The Night Is Magical](https://open.spotify.com/track/45Vws6snSsH8Pv0g8FNLRQ) | [DANTILEVRA](https://open.spotify.com/artist/7gCW2s24hjRz8rwsrsU36h) | [The Night Is Magical](https://open.spotify.com/album/5ktOnmCMQErgZhtKEwJm8X) | 3:39 | 2025-06-04 |  |
+| [The Night Remains](https://open.spotify.com/track/4t94uVDT6UW8lgWf8r1Wt8) | [Wretched Things](https://open.spotify.com/artist/6bq9LPNfltcBgpvfdtTWwk) | [The Night Remains](https://open.spotify.com/album/11Dwd1PX6fWcJk5NBBr4Jw) | 4:44 | 2026-12-15 |  |
 | [The Obstacle](https://open.spotify.com/track/0yhK4EsaD1HMMmKZZMt1uu) | [Loris](https://open.spotify.com/artist/0NNVqu4vFNvDhWFfaHmXGB) | [The Obstacle](https://open.spotify.com/album/28ANvZsJFkBgQZ3fS2q5d7) | 3:48 | 2025-06-05 |  |
 | [THE ONE](https://open.spotify.com/track/7az1LID1nAnI5CTRR6zwcn) | [AN.GA](https://open.spotify.com/artist/48MGjcil56lYnTupg2P3Vm) | [THE ONE](https://open.spotify.com/album/5pnxNbNs9q2F5fz6P2WF8O) | 3:36 | 2025-06-01 |  |
 | [The OnE](https://open.spotify.com/track/52kGBnepxmmxuXqs4VEmWy) | [Bryte London](https://open.spotify.com/artist/65cvaHkkZKLwKf59Iek0Z2) | [The OnE](https://open.spotify.com/album/6UdwEEFEEtmybu3yNH0n24) | 2:57 | 2025-06-05 |  |
@@ -5146,6 +5148,7 @@
 | [Vanità, fatti in là!](https://open.spotify.com/track/5VRsl1mXt0bSQsFxh2t0NA) | [Fabrizio Urbani](https://open.spotify.com/artist/2pQiqp2nTCDI4JnPgxGbIN) | [Vanità, fatti in là!](https://open.spotify.com/album/1PMRVsz5cNZ9m1ObwpEn7M) | 4:10 | 2026-05-20 |  |
 | [Vanny](https://open.spotify.com/track/4YCGxrke0xWayFb87lutWo) | [Cristian Nevola](https://open.spotify.com/artist/5obCJ7rIcd96XExURB2NTv) | [Sfumature](https://open.spotify.com/album/7Fa4EGBXkuhP8OoyRCZKuP) | 4:00 | 2018-08-20 |  |
 | [Var Referee](https://open.spotify.com/track/53WljKm7jvfBJaQtlIV5NO) | [Lingua Flux](https://open.spotify.com/artist/1RuqaPg0Bswhvq7q8QcbNB) | [Football No\. 7](https://open.spotify.com/album/1pwvOHka8lJlsmrfAGQqI4) | 1:47 | 2025-12-04 |  |
+| [VEGA Street Fighter 2 \- Vocal Version](https://open.spotify.com/track/5vkZn3nJ0kb2ewiMC0dXNF) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [VEGA Street Fighter 2 \(Vocal Version\)](https://open.spotify.com/album/3Speod4Nj9pObgyxt2fIyz) | 4:22 | 2026-12-14 |  |
 | [Veleno](https://open.spotify.com/track/2uGRK7BpfdEYKkeWysEMJe) | [Woda Woda](https://open.spotify.com/artist/5TUs575Aa9RDMJUPWdPEiI) | [Veleno](https://open.spotify.com/album/0BOYeKg8Me7UGBI4NQjz4O) | 3:09 | 2025-06-16 |  |
 | [Velvet Carousel](https://open.spotify.com/track/4DOISlYgQx3AsJMEXqP2yj) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Pop swing style](https://open.spotify.com/album/7JA7rjWIXI24vmR6WfEMUE) | 2:33 | 2025-09-17 |  |
 | [Velvet Carousel \(another\)](https://open.spotify.com/track/7v4sKyyGCsTsw953mcfVrW) | [Absinthe SV](https://open.spotify.com/artist/3Cv96sBI0A62ZHVRDR2aj1) | [Pop swing style](https://open.spotify.com/album/7JA7rjWIXI24vmR6WfEMUE) | 2:40 | 2025-09-17 |  |

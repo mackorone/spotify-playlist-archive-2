@@ -140,7 +140,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 144000,
       "name": "1\u56de\u3067\u30c0\u30e1\u306a\u30892\u56de\u3084\u308c",
       "url": "https://open.spotify.com/track/6WN6gouzuj7Oo1yt0fhGkR"
@@ -540,7 +540,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 122400,
       "name": "Amazon Freestyle",
       "url": "https://open.spotify.com/track/6shfVEXTx03OHwR5wQf9Y5"
@@ -1136,6 +1136,28 @@
       "duration_ms": 133813,
       "name": "Break time freestyle",
       "url": "https://open.spotify.com/track/7zpyqQIMfyNHz298vUKdzM"
+    },
+    {
+      "album": {
+        "name": "BRiTNEY (feat. Esosa Vee)",
+        "url": "https://open.spotify.com/album/4ncsouDBvIAdtOezibRjCW"
+      },
+      "artists": [
+        {
+          "name": "Joe Cupertino",
+          "url": "https://open.spotify.com/artist/7GPbYvtgh7IeS2vZMEz1Xe"
+        },
+        {
+          "name": "Esosa Vee",
+          "url": "https://open.spotify.com/artist/5kPHeikKvfVPeoJ9n1BgfN"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 191146,
+      "name": "BRiTNEY (feat. Esosa Vee)",
+      "url": "https://open.spotify.com/track/4L5cZQz4nqk5dAvAghEmqz"
     },
     {
       "album": {
@@ -1750,7 +1772,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 179142,
       "name": "CUPE!!!!!!",
       "url": "https://open.spotify.com/track/3TWJnoAyGY4W0lDjB52Krk"
@@ -2524,7 +2546,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 151000,
       "name": "EMPIRE",
       "url": "https://open.spotify.com/track/0JutfCkCckSvUcN4K07LH6"
@@ -3432,7 +3454,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 95308,
       "name": "Grind Season",
       "url": "https://open.spotify.com/track/5eU3Dq08X3CFqB826fMN0l"
@@ -4140,7 +4162,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 205714,
       "name": "How to swim",
       "url": "https://open.spotify.com/track/4FOvJtkqJ08PTKtZHEIoAL"
@@ -4214,6 +4236,24 @@
       "duration_ms": 156403,
       "name": "I DO (feat. Only U)",
       "url": "https://open.spotify.com/track/7nqQA4DNomQlHyI6Rtmh4i"
+    },
+    {
+      "album": {
+        "name": "I Don't Know",
+        "url": "https://open.spotify.com/album/0sSEBb49jlRfn8OlA7iIIz"
+      },
+      "artists": [
+        {
+          "name": "lyricsbyrico",
+          "url": "https://open.spotify.com/artist/03isOmFA60Kt84pNFmCOds"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 111482,
+      "name": "I Don't Know",
+      "url": "https://open.spotify.com/track/1ODMAhpvHSEr07NhPUrmUz"
     },
     {
       "album": {
@@ -4294,10 +4334,32 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 290000,
       "name": "I got something to say (feat. Benjazzy)",
       "url": "https://open.spotify.com/track/1UvoQkdkYAW4u28uwqOxxF"
+    },
+    {
+      "album": {
+        "name": "I Should (feat. Lisa lil vinci)",
+        "url": "https://open.spotify.com/album/0KgnA8IM8Wsyu1qoOWtO8a"
+      },
+      "artists": [
+        {
+          "name": "jellyy",
+          "url": "https://open.spotify.com/artist/5dSu6mjOtLlmE209ifesMt"
+        },
+        {
+          "name": "Lisa lil vinci",
+          "url": "https://open.spotify.com/artist/7ArD0uoFbEMDotjrvdrjwH"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 170322,
+      "name": "I Should (feat. Lisa lil vinci)",
+      "url": "https://open.spotify.com/track/2VZe6yj1mEqUq8sOnyNZB3"
     },
     {
       "album": {
@@ -4520,7 +4582,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 144633,
       "name": "JOJO\u2605",
       "url": "https://open.spotify.com/track/5UVX4mLFAk9SmsSPszSCLp"
@@ -5538,7 +5600,7 @@
       ],
       "date_added": "2026-10-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 120461,
       "name": "Mmh",
       "url": "https://open.spotify.com/track/18BeyqNBHLlzbUgJwCxijH"
@@ -5560,6 +5622,28 @@
       "duration_ms": 132260,
       "name": "MOMENT",
       "url": "https://open.spotify.com/track/6KkFOGjVahpLuG6B96QIy0"
+    },
+    {
+      "album": {
+        "name": "MONDAY",
+        "url": "https://open.spotify.com/album/1m0mR72OOQTP0xGwI2lwut"
+      },
+      "artists": [
+        {
+          "name": "ShowyRENZO",
+          "url": "https://open.spotify.com/artist/1MLMBTcgBXus7IgbvLaoP4"
+        },
+        {
+          "name": "YTG",
+          "url": "https://open.spotify.com/artist/3XYA9DdaDMDHEnB9XC4G4c"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 198947,
+      "name": "MONDAY",
+      "url": "https://open.spotify.com/track/0HqCL7oiDmi2iQt2k4Mvdi"
     },
     {
       "album": {
@@ -5748,7 +5832,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 227555,
       "name": "NAKAYAMA (feat. 708)",
       "url": "https://open.spotify.com/track/4oUMrfDdMz47B4ZR79cfvJ"
@@ -6794,7 +6878,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 97155,
       "name": "RAPSTAR\u30b7\u30fc\u30ba\u30f3",
       "url": "https://open.spotify.com/track/44NgPPHtibTmqFQqAzxlXk"
@@ -7236,7 +7320,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 177931,
       "name": "Sakura",
       "url": "https://open.spotify.com/track/0jzIiQ4fzvwg9PnbBQ2f0a"
@@ -7676,7 +7760,7 @@
       ],
       "date_added": "2026-10-28",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 169927,
       "name": "something foreign",
       "url": "https://open.spotify.com/track/0X19LN10CDjdum7vqm9yFA"
@@ -8803,6 +8887,28 @@
     },
     {
       "album": {
+        "name": "weekend (feat. lil pulpy)",
+        "url": "https://open.spotify.com/album/7Lbuo8hroQWD20CI3ZbTyg"
+      },
+      "artists": [
+        {
+          "name": "will away",
+          "url": "https://open.spotify.com/artist/3Eb0QAEpwk7AcvcJH51E36"
+        },
+        {
+          "name": "lil pulpy",
+          "url": "https://open.spotify.com/artist/5viFZGJhoH3mgEtxHQJrgA"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 88544,
+      "name": "weekend (feat. lil pulpy)",
+      "url": "https://open.spotify.com/track/04KqwM0HKcZ5xbJcCyitda"
+    },
+    {
+      "album": {
         "name": "New Vintage",
         "url": "https://open.spotify.com/album/4c59zUaORT4VV062BXPT8o"
       },
@@ -9236,6 +9342,24 @@
       "duration_ms": 123483,
       "name": "\u305f\u3060\u306egame",
       "url": "https://open.spotify.com/track/2LamX32whXwtqTWFoRXgsm"
+    },
+    {
+      "album": {
+        "name": "\u305f\u307e\u305f\u307e\u3061\u3083\u3046",
+        "url": "https://open.spotify.com/album/2uM44brXl3rHRNTNqTVkm8"
+      },
+      "artists": [
+        {
+          "name": "wood pure luvheart",
+          "url": "https://open.spotify.com/artist/30RL8eEQZ4jNfEkuBsElvx"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 106027,
+      "name": "\u305f\u307e\u305f\u307e\u3061\u3083\u3046",
+      "url": "https://open.spotify.com/track/2ztOjGsfZZzc3lhulXh2F5"
     },
     {
       "album": {
@@ -10566,7 +10690,7 @@
       ],
       "date_added": "2026-11-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 189937,
       "name": "\u8d85Busy\u3044 (feat. Lil COUTA & Maze Kid)",
       "url": "https://open.spotify.com/track/63nYdzYFuhnrUfqUnoHudG"
@@ -10606,7 +10730,7 @@
       ],
       "date_added": "2026-10-20",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 130209,
       "name": "\u9003\u3052\u305f",
       "url": "https://open.spotify.com/track/5o4rwdK81F6xbB8c4X65J2"

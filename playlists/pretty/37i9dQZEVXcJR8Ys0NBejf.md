@@ -39,4 +39,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZEVXcJR8Ys0NBejf.md) - [plain]
 | 29 | [Knife In The Heart](https://open.spotify.com/track/6UVueGhjSjcfs8wJWnYzrd) | [Lykke Li](https://open.spotify.com/artist/6oBm8HB0yfrIc9IHbxs6in) | [The Afterparty](https://open.spotify.com/album/3eqH5aQKPKLKD1kFNBczwl) | 2:57 |
 | 30 | [Ego](https://open.spotify.com/track/7kxPRELX01B1osNpnAhQ3D) | [Lauren Jauregui](https://open.spotify.com/artist/3J0BpFVUc9LeOIVeN5uNhU) | [Ego](https://open.spotify.com/album/7xkFMabVNVe3w6IR2MDc1g) | 2:45 |
 
-Snapshot ID: `axY9UAAAAABLx9cqXvskawLc/YlWMG8F`
+Snapshot ID: `ax930AAAAAAYRijD1tgrao/IU54+CS9j`

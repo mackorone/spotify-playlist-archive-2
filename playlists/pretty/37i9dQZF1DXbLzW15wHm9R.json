@@ -1,12 +1,12 @@
 {
   "description": "Original and synced songs that stay with you long after the credits roll... Cover: The Body",
-  "num_followers": 171417,
+  "num_followers": 171450,
   "original_name": "needle drop",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAHGrhbPbOtkITyqkH8tUluyqByTe",
+  "snapshot_id": "AAAAALiEf0Z2indDh8EfDuZGdApeUxGI",
   "tracks": [
     {
       "added_at": "2026-11-23 19:12:04",
@@ -55,6 +55,30 @@
       "duration_ms": 223069,
       "name": "Loser",
       "url": "https://open.spotify.com/track/3RmFPuTTAjSQ2pbEd2j9oA"
+    },
+    {
+      "added_at": "2026-12-15 15:05:34",
+      "album": {
+        "name": "Madvillainy",
+        "url": "https://open.spotify.com/album/19bQiwEKhXUBJWY6oV3KZk"
+      },
+      "artists": [
+        {
+          "name": "Madvillain",
+          "url": "https://open.spotify.com/artist/2aoFQUeHD1U7pL098lRsDU"
+        },
+        {
+          "name": "Madlib",
+          "url": "https://open.spotify.com/artist/5LhTec3c7dcqBvpLRWbMcf"
+        },
+        {
+          "name": "MF DOOM",
+          "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL"
+        }
+      ],
+      "duration_ms": 130479,
+      "name": "All Caps",
+      "url": "https://open.spotify.com/track/21O0XXPEWPtePt5RMY93Ob"
     },
     {
       "added_at": "2026-10-02 04:00:11",
@@ -363,22 +387,6 @@
       "duration_ms": 170584,
       "name": "oh yeah?",
       "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8"
-    },
-    {
-      "added_at": "2026-10-09 04:01:45",
-      "album": {
-        "name": "Seriously (From the FX Series The Shards)",
-        "url": "https://open.spotify.com/album/1Vjv6elK1zzFtKibcD3JpR"
-      },
-      "artists": [
-        {
-          "name": "Hayes Warner",
-          "url": "https://open.spotify.com/artist/2wJkFKzUxt9JR4wKXmwbmH"
-        }
-      ],
-      "duration_ms": 153603,
-      "name": "Seriously (From the FX Series The Shards)",
-      "url": "https://open.spotify.com/track/27YYAcHQEW9alwLYAxjmBg"
     },
     {
       "added_at": "2026-09-18 04:02:52",

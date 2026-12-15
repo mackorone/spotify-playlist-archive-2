@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 
 > Justice x Djo, SCH, Bebe Rexha et Vacra x GIMS au top des nouveautés de la semaine !
 
-[Spotify](https://open.spotify.com/user/spotify) - 419,589 likes - 83 songs - 4 hr 23 min
+[Spotify](https://open.spotify.com/user/spotify) - 419,566 likes - 83 songs - 4 hr 23 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX742okrrpwah.md) - [plain]
 | 78 | [storytime](https://open.spotify.com/track/5OpMp87jXxFojhEm0bGoSl) | [Sonny Rave](https://open.spotify.com/artist/2oz0IgsR0xKABrapfXcEwy), [0zaru](https://open.spotify.com/artist/5LMCpz8qYwAGcVSyNX0gvH) | [storytime](https://open.spotify.com/album/1zG3wSQe8WMnGYv0odxVrL) | 2:52 |
 | 79 | [paranoid](https://open.spotify.com/track/4kzhE9KeajGkFUTRSWuGo3) | [beau décor](https://open.spotify.com/artist/3quniBq1MWtPBHzTWQ4TyH) | [paranoid/caravage](https://open.spotify.com/album/1lUN8O9ZxMLxzqRhINS6rB) | 2:48 |
 | 80 | [Got Me Singing](https://open.spotify.com/track/2yknGupcGWT8OCEiF1j7Di) | [Larry June](https://open.spotify.com/artist/1grN0519h2zYqpRtYbDZAl), [Jake One](https://open.spotify.com/artist/3uKU7PMJ1n14NcZ131I6wd), [Monroe Flow](https://open.spotify.com/artist/3k1r4MyxGh3oVE906HXt9s) | [A Morning Walk](https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm) | 3:23 |
-| 81 | [Bad Entry](https://open.spotify.com/track/2uQO8I8SwBisUZiq11zH1l) | [LB aka LABAT](https://open.spotify.com/artist/02fHczhlgEBCCjzjsNvJAh), [Rosaliedu38](https://open.spotify.com/artist/5vkbTElqrLRvkM3SoheTQj) | [Feel So Good Around U \(Deluxe\)](https://open.spotify.com/album/2ZiYIyubMv9b39mDMVRqmh) | 2:24 |
+| 81 | [Bad Entry](https://open.spotify.com/track/2uQO8I8SwBisUZiq11zH1l) | [LB aka LABAT](https://open.spotify.com/artist/02fHczhlgEBCCjzjsNvJAh), [Rosaliedu38](https://open.spotify.com/artist/5vkbTElqrLRvkM3SoheTQj), [sanderscore](https://open.spotify.com/artist/4qRM4cQmyqJASLvompfXg6) | [Feel So Good Around U \(Deluxe\)](https://open.spotify.com/album/2ZiYIyubMv9b39mDMVRqmh) | 2:24 |
 | 82 | [BFF](https://open.spotify.com/track/0UExyRFXDUrskDl4Q5FWqC) | [Thomas de Pourquery](https://open.spotify.com/artist/1tMIosPVEqpXGdD8JW1tIe) | [BFF](https://open.spotify.com/album/5JTv4pZmt4utgnZpPgfDIu) | 3:02 |
 | 83 | [Saudade](https://open.spotify.com/track/2Ku4xczsYcevKPu5VvmH6f) | [Naumaur](https://open.spotify.com/artist/37p0K11WckJ4GBwSX0lDis) | [Saudade](https://open.spotify.com/album/4K5RTRUwb09cXKn00Q0pss) | 2:27 |
 

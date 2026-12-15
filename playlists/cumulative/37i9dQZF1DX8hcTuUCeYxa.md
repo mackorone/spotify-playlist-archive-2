@@ -4,7 +4,7 @@
 
 > Die besten Neuheiten von Alt\-Pop bis Indie\-Rock\. Cover: Noga Erez
 
-3,668 songs - 8 day 19 hr 19 min
+3,669 songs - 8 day 19 hr 23 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -348,6 +348,7 @@
 | [Better Said](https://open.spotify.com/track/0DiCp82RvyDtk1u4AzLCTY) | [Keep Shelly In Athens](https://open.spotify.com/artist/15cJEqQvfVczJK2DVdY6DV) | [Better Said](https://open.spotify.com/album/2cQOUGWfWd0x1uyCTDC1WE) | 2:50 | 2025-12-04 | 2026-01-16 |
 | [Better Than Before](https://open.spotify.com/track/30ewsn0jSF9Jme7Altrz9X) | [Pamela.](https://open.spotify.com/artist/1ebkjsjkD29YxAgD6h8TmE) | [Better Than Before](https://open.spotify.com/album/1kVSSdzCIZ4IXxPwI2ORk1) | 2:42 | 2026-05-14 | 2026-06-12 |
 | [Better Than Monday](https://open.spotify.com/track/0pQJddhERUg7SuCU4bCpHN) | [Ginger Root](https://open.spotify.com/artist/4UAW69682T7N0wrABUhqx0) | [Better Than Monday](https://open.spotify.com/album/1MEV11AS8ogENdNqAB34TM) | 2:50 | 2024-06-28 | 2024-07-05 |
+| [Better Than Sorry](https://open.spotify.com/track/6PSY4OaAGfL3uea70TvvrU) | [Moonpools](https://open.spotify.com/artist/1eD5LHUXByotygvcu8axHn) | [Better Than Sorry](https://open.spotify.com/album/4sHWEtLDQmwMU6yUhaHWQp) | 4:10 | 2026-12-10 |  |
 | [Better The Devil](https://open.spotify.com/track/3W4zImas4jXwf3M0CVVB6V) | [Flower Face](https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz) | [Better The Devil](https://open.spotify.com/album/4cEpmCAk0YC4TTXnx9ZQNu) | 3:13 | 2026-10-29 | 2026-11-27 |
 | [Biblical Love](https://open.spotify.com/track/4WlGgwoZdNI96WPwsW6Nz5) | [Flower Face](https://open.spotify.com/artist/0sYlth2PW1zWJMEU2vCukz) | [Girl Prometheus](https://open.spotify.com/album/3ctSCjMyiG82FJIdXHnSQo) | 3:46 | 2024-10-31 | 2024-11-29 |
 | [Big city life](https://open.spotify.com/track/02DduZyB33c2EpkSx2Zr4C) | [Smerz](https://open.spotify.com/artist/1f8PlfSHEW6fHnILSzm8dI) | [Big city life](https://open.spotify.com/album/6C14WjZp4TYn9AXkhdx5Qd) | 2:08 | 2025-05-22 | 2025-05-30 |

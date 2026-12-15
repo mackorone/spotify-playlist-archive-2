@@ -1,12 +1,12 @@
 {
   "description": "Trending songs from Tollywood! \nCover: Aaya Sher",
-  "num_followers": 712585,
+  "num_followers": 712946,
   "original_name": "Trending Now Telugu",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "AAAAAF1UrLc/L3apn0huBHupv6gOn2qX",
+  "snapshot_id": "AAAAAL0NvdEi2ddX594dM+kn3CGUNfvZ",
   "tracks": [
     {
       "added_at": "2026-11-25 11:38:00",
@@ -137,56 +137,32 @@
       "url": "https://open.spotify.com/track/4byflz13vp5FTVWhLhKAty"
     },
     {
-      "added_at": "2026-12-11 12:53:06",
+      "added_at": "2026-12-15 06:15:30",
       "album": {
-        "name": "Chikitu (From \"Coolie\") (Telugu)",
-        "url": "https://open.spotify.com/album/49NwR5zFMVDNRICdfNSDXZ"
+        "name": "FOMO (From \"Kaaka\")",
+        "url": "https://open.spotify.com/album/38fdwLpc0WuUXIZfb7bXCJ"
       },
       "artists": [
         {
-          "name": "Anirudh Ravichander",
-          "url": "https://open.spotify.com/artist/4zCH9qm4R2DADamUHMCa6O"
+          "name": "Dhanush",
+          "url": "https://open.spotify.com/artist/2F3KtUVtrt2GLjcl6pB4cz"
         },
         {
-          "name": "T. Rajendar",
-          "url": "https://open.spotify.com/artist/4UDzzsfKqZUs5bDy3cisle"
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
         },
         {
-          "name": "Srinivasa Mouli",
-          "url": "https://open.spotify.com/artist/2y2DSOmE3xKWW4Wia2ucCi"
+          "name": "Sruthi Ranjani",
+          "url": "https://open.spotify.com/artist/2fkz5g1C3WDxs52QxJi4KL"
+        },
+        {
+          "name": "Anantha Sriram",
+          "url": "https://open.spotify.com/artist/5wE0KHIPasAq9oKW3PkDpq"
         }
       ],
-      "duration_ms": 216081,
-      "name": "Chikitu (From \"Coolie\") (Telugu)",
-      "url": "https://open.spotify.com/track/0dyI4HtwSUomUeJ48PnoJJ"
-    },
-    {
-      "added_at": "2026-12-07 06:43:35",
-      "album": {
-        "name": "Premante Idera",
-        "url": "https://open.spotify.com/album/30XOwr9IvgZNVNv16WCqtf"
-      },
-      "artists": [
-        {
-          "name": "Ramana Gogula",
-          "url": "https://open.spotify.com/artist/4TkLTkst9LQlJ0zAmXtXmv"
-        },
-        {
-          "name": "S. P. Balasubrahmanyam",
-          "url": "https://open.spotify.com/artist/2ae6PxICSOZHvjqiCcgon8"
-        },
-        {
-          "name": "K. S. Chithra",
-          "url": "https://open.spotify.com/artist/2IUtwMti1OiT3lkW6RubgH"
-        },
-        {
-          "name": "Sirivennela Seetharama Sastry",
-          "url": "https://open.spotify.com/artist/6AgipdEVghvFGPxilhdrBO"
-        }
-      ],
-      "duration_ms": 282680,
-      "name": "Naalo Unna Prema",
-      "url": "https://open.spotify.com/track/0u8f7CkuVRbGjdFyo7ylUA"
+      "duration_ms": 271758,
+      "name": "FOMO - From \"Kaaka\"",
+      "url": "https://open.spotify.com/track/49Wn6VPSilwzFIXvwdmp2Z"
     },
     {
       "added_at": "2026-11-25 11:38:00",
@@ -229,20 +205,80 @@
       "url": "https://open.spotify.com/track/5uOqE8L9WQqjk5Iq3F6oiZ"
     },
     {
-      "added_at": "2026-12-11 12:50:32",
+      "added_at": "2026-12-15 06:15:30",
       "album": {
-        "name": "The Avengers (Original Motion Picture Soundtrack)",
-        "url": "https://open.spotify.com/album/3wvpIkfl4oOgZLMaQBWadf"
+        "name": "Bhaja Govindam (From \"Reality\")",
+        "url": "https://open.spotify.com/album/0rV7whKU9DJsKa0p6nfMYU"
       },
       "artists": [
         {
-          "name": "Alan Silvestri",
-          "url": "https://open.spotify.com/artist/0Xk15jHKly4c3AhPr5vjoA"
+          "name": "Bheems Ceciroleo",
+          "url": "https://open.spotify.com/artist/0L5f9aJIaxQXTipZ7uQYiC"
+        },
+        {
+          "name": "Vaikom Vijayalakshmi",
+          "url": "https://open.spotify.com/artist/1tsy6ph4p6fVETd32Cbpcb"
+        },
+        {
+          "name": "Sanare",
+          "url": "https://open.spotify.com/artist/5OBBWXv2u5ZODe8odcEHbl"
         }
       ],
-      "duration_ms": 123360,
-      "name": "The Avengers",
-      "url": "https://open.spotify.com/track/5SXsXjVJCWeJuf7FHvgBYR"
+      "duration_ms": 172978,
+      "name": "Bhaja Govindam (From \"Reality\")",
+      "url": "https://open.spotify.com/track/5NfvFbrm8whp2386MmyYpK"
+    },
+    {
+      "added_at": "2026-12-15 06:15:30",
+      "album": {
+        "name": "Dada Dhamaka (From \"Dada\")",
+        "url": "https://open.spotify.com/album/24ZEKSvLWyodvTxuaAl4xU"
+      },
+      "artists": [
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
+        },
+        {
+          "name": "Nandamuri Balakrishna",
+          "url": "https://open.spotify.com/artist/4UVTPIGUut4v4k3wj9pjpJ"
+        },
+        {
+          "name": "Rajani Sree Poornima",
+          "url": "https://open.spotify.com/artist/3uQzmHoB7rpQuJHWlkgVG7"
+        }
+      ],
+      "duration_ms": 241451,
+      "name": "Dada Dhamaka - From \"Dada\"",
+      "url": "https://open.spotify.com/track/0Mn1WuxRUS9htDeOx3hZuE"
+    },
+    {
+      "added_at": "2026-12-15 06:15:30",
+      "album": {
+        "name": "Scene (Telugu) [Original Motion Picture Soundtrack]",
+        "url": "https://open.spotify.com/album/1SV9brjeNCqQudljTQVBFS"
+      },
+      "artists": [
+        {
+          "name": "Sushin Shyam",
+          "url": "https://open.spotify.com/artist/1qFp8zDvsXyCsC5dqz8X4S"
+        },
+        {
+          "name": "Mukesh Mohamed",
+          "url": "https://open.spotify.com/artist/76nnVULP6DavKGTUJv5Sbd"
+        },
+        {
+          "name": "Rakendu Mouli",
+          "url": "https://open.spotify.com/artist/2wBKMv1ci10ht9OqJzJBg8"
+        }
+      ],
+      "duration_ms": 148714,
+      "name": "Aeroplane",
+      "url": "https://open.spotify.com/track/1i3vqELuCY58apOi72n4ev"
     },
     {
       "added_at": "2026-12-11 12:50:32",
@@ -287,6 +323,30 @@
       "duration_ms": 318302,
       "name": "Rabbaru Gagulu",
       "url": "https://open.spotify.com/track/1KALVpYMyBYwA8AZlM1JKF"
+    },
+    {
+      "added_at": "2026-12-15 06:15:30",
+      "album": {
+        "name": "Osey Ramulamma (From \"Mysaa\")",
+        "url": "https://open.spotify.com/album/675etKHf25SUcZew2OghSB"
+      },
+      "artists": [
+        {
+          "name": "Jakes Bejoy",
+          "url": "https://open.spotify.com/artist/3Q80PCEUBCiRhLSWdQApNt"
+        },
+        {
+          "name": "Vandemataram Srinivas",
+          "url": "https://open.spotify.com/artist/6X7Q0PvITPOqe8vg4BW7Ib"
+        },
+        {
+          "name": "Suddala Ashok Teja",
+          "url": "https://open.spotify.com/artist/7bdzCvcQ1yv1KIJk5qsFi0"
+        }
+      ],
+      "duration_ms": 210000,
+      "name": "Osey Ramulamma (From \"Mysaa\")",
+      "url": "https://open.spotify.com/track/0ceebLLBzYmhm2vmVAEdmz"
     },
     {
       "added_at": "2026-12-11 12:50:32",
@@ -703,30 +763,6 @@
     {
       "added_at": "2026-11-25 11:38:00",
       "album": {
-        "name": "Hellallallo (From \"Peddi\") [TELUGU]",
-        "url": "https://open.spotify.com/album/6mWpQgxrYAxpz5VGN5AQjV"
-      },
-      "artists": [
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Rakshita Suresh",
-          "url": "https://open.spotify.com/artist/76Z6SMQPibr8qI24AhdvbJ"
-        },
-        {
-          "name": "Anantha Sreeram",
-          "url": "https://open.spotify.com/artist/73q7QOnwGy6huqoJ9JCRYD"
-        }
-      ],
-      "duration_ms": 228048,
-      "name": "Hellallallo (From \"Peddi\") [TELUGU]",
-      "url": "https://open.spotify.com/track/7yfBat6kf9vOPNSWbYyeHp"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
         "name": "Adhento Gaani Vunnapaatuga(Jersey)",
         "url": "https://open.spotify.com/album/0hDzmVsozLyKkKyy7gZ1nR"
       },
@@ -915,30 +951,6 @@
       "duration_ms": 197769,
       "name": "Binde Meeda Bindhe Vetti - Dj Song",
       "url": "https://open.spotify.com/track/5nVgd5Nqf4Cw7sk7ywO3ID"
-    },
-    {
-      "added_at": "2026-11-25 11:38:00",
-      "album": {
-        "name": "Peddi (TELUGU)",
-        "url": "https://open.spotify.com/album/2qoEWcMrffZLZP82QlpOth"
-      },
-      "artists": [
-        {
-          "name": "A.R. Rahman",
-          "url": "https://open.spotify.com/artist/1mYsTxnqsietFxj1OgoGbG"
-        },
-        {
-          "name": "Vishal Mishra",
-          "url": "https://open.spotify.com/artist/5wJ1H6ud777odtZl5gG507"
-        },
-        {
-          "name": "Anantha Sreeram",
-          "url": "https://open.spotify.com/artist/73q7QOnwGy6huqoJ9JCRYD"
-        }
-      ],
-      "duration_ms": 222122,
-      "name": "Massa Massa (TELUGU)",
-      "url": "https://open.spotify.com/track/7GS9ZIE8RjI4wYPcS6BQnt"
     },
     {
       "added_at": "2026-11-25 11:38:00",

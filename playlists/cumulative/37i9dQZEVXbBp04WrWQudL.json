@@ -53,6 +53,24 @@
     },
     {
       "album": {
+        "name": "A Holly Jolly Christmas",
+        "url": "https://open.spotify.com/album/0yo5XaIiWkvIxBiqiIO5kq"
+      },
+      "artists": [
+        {
+          "name": "Burl Ives",
+          "url": "https://open.spotify.com/artist/0MHgLfmQdutffmvWe5XBTN"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 142851,
+      "name": "A Holly Jolly Christmas",
+      "url": "https://open.spotify.com/track/0Thd4rR9nOMaO1XgOFkGZq"
+    },
+    {
+      "album": {
         "name": "A Xon De Que",
         "url": "https://open.spotify.com/album/5eV78UfJJADfu8I2wIYuY9"
       },
@@ -1336,7 +1354,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 421269,
       "name": "Choosin' Texas",
       "url": "https://open.spotify.com/track/61oXWlM80pXSYi17C7tzvL"
@@ -2505,6 +2523,28 @@
     },
     {
       "album": {
+        "name": "Fairytale of New York (feat. Kirsty MacColl)",
+        "url": "https://open.spotify.com/album/3Y4GebcvYqgur1fBeQgVkc"
+      },
+      "artists": [
+        {
+          "name": "The Pogues",
+          "url": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH"
+        },
+        {
+          "name": "Kirsty MacColl",
+          "url": "https://open.spotify.com/artist/6UlNIFEuWlBqb4TvlVCekq"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 242666,
+      "name": "Fairytale of New York (feat. Kirsty MacColl)",
+      "url": "https://open.spotify.com/track/47F8BybNy7lkEafPW0vMeL"
+    },
+    {
+      "album": {
         "name": "FALLEN ANGEL",
         "url": "https://open.spotify.com/album/6H9Mx5oU8GK9Y54iqCEQ6s"
       },
@@ -2702,7 +2742,7 @@
       ],
       "date_added": "2026-12-12",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 207258,
       "name": "FLOREXER",
       "url": "https://open.spotify.com/track/12ldvny65ecQ0fDdl7zVmA"
@@ -2824,7 +2864,7 @@
       ],
       "date_added": "2026-12-13",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 240042,
       "name": "Geme Baixo",
       "url": "https://open.spotify.com/track/7yVH859v6hRflm15yTdrv0"
@@ -5246,7 +5286,7 @@
       ],
       "date_added": "2026-09-06",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 219633,
       "name": "Nicole Kidman",
       "url": "https://open.spotify.com/track/4fBnFBSVjHfDv8dqXxKw05"
@@ -7222,7 +7262,7 @@
       ],
       "date_added": "2026-08-31",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 162163,
       "name": "SWIM (Live at Pier 17) | Presented by Spotify",
       "url": "https://open.spotify.com/track/0KWuWlRY6IRCWUS7IJ2ObH"
@@ -7396,6 +7436,24 @@
       "duration_ms": 238162,
       "name": "The Fate of Ophelia",
       "url": "https://open.spotify.com/track/6g8bTcPOpvBK2LXbF0Q0s6"
+    },
+    {
+      "album": {
+        "name": "The Great Divide (Live from Vancouver)",
+        "url": "https://open.spotify.com/album/1leCd6X1sLg6nbt6kwj1r2"
+      },
+      "artists": [
+        {
+          "name": "Noah Kahan",
+          "url": "https://open.spotify.com/artist/2RQXRUsr4IW1f3mKyKsy4B"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 321746,
+      "name": "The Great Divide - Live from Vancouver",
+      "url": "https://open.spotify.com/track/1CmzOAc0h9sUtW35C68IYo"
     },
     {
       "album": {

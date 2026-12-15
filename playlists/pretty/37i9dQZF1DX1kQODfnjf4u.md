@@ -2,21 +2,21 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1kQODfnjf4u.md) - [plain]
 
 ### [Hot Hits Česká republika](https://open.spotify.com/playlist/37i9dQZF1DX1kQODfnjf4u)
 
-> 50 nejžhavějších hitů v České republice\. Cover: Ben Cristovao & Separ
+> 50 nejžhavějších hitů v České republice\. Cover: P T K
 
-[Spotify](https://open.spotify.com/user/spotify) - 105,340 likes - 50 songs - 2 hr 27 min
+[Spotify](https://open.spotify.com/user/spotify) - 105,350 likes - 50 songs - 2 hr 28 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
 | 1 | [teď nebo nikdy](https://open.spotify.com/track/0ySASfIHtl663vyHARh74j) | [P T K](https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz), [Viktor Sheen](https://open.spotify.com/artist/4cG43cUBRJWWDsRh4SW48i) | [čím víc toho mám tím dál od domova jsem](https://open.spotify.com/album/4ZIl7dQcPnPu5z4QrWoSQD) | 2:45 |
-| 2 | [TANGO](https://open.spotify.com/track/3KOAcLxIHkFfF5u9maJ3xJ) | [Ben Cristovao](https://open.spotify.com/artist/1bpca6RQE5kp92pIwPMBE8), [Separ](https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO) | [TANGO](https://open.spotify.com/album/1hT1Xccoiq6YlrM79aSbCl) | 3:49 |
-| 3 | [UKA MI](https://open.spotify.com/track/6rq30zIdhNNFiBEB1x5zEO) | [Annet X](https://open.spotify.com/artist/3wTmekbMox022tiwirdy6F), [Sara Rikas](https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo) | [UKA MI](https://open.spotify.com/album/78RZWPp36oFsfR0OIbR5iY) | 2:52 |
-| 4 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8) | 3:44 |
-| 5 | [SuperStar \(feat\. Dollar Prync\)](https://open.spotify.com/track/2R0pXrhBigrg6ZNb3Bv4MH) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [Dollar Prync](https://open.spotify.com/artist/3qoxj1cR3W3crV51Wg38Ux) | [Toxic Love](https://open.spotify.com/album/2ugwR7azxnNqnVuHUBDy0w) | 1:45 |
-| 6 | [Nicole Kidman](https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [PRIMA](https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs) | 3:01 |
-| 7 | [lhát sám sobě](https://open.spotify.com/track/0G9WvgEvNCjn3xHVoBNn70) | [P T K](https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz) | [čím víc toho mám tím dál od domova jsem](https://open.spotify.com/album/4ZIl7dQcPnPu5z4QrWoSQD) | 2:38 |
-| 8 | [Neříkej, co má se stát](https://open.spotify.com/track/5ZVg4ScDZijCiVwDjF8MmI) | [Ewa Farna](https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC) | [ADHD POP](https://open.spotify.com/album/3P4vUalpTqo6xixUQ5eZTx) | 2:52 |
-| 9 | [DDM](https://open.spotify.com/track/2FI3niCKeu91iN80u6kxsi) | [RICO](https://open.spotify.com/artist/4Vmja4orT3sZ2F3x3DanBZ) | [DDM](https://open.spotify.com/album/2ZSfEcbVLlGznOWisWaPdg) | 2:46 |
+| 2 | [yes man](https://open.spotify.com/track/6aUEkJw8A0bfZsAGUj3kBq) | [krasotkin](https://open.spotify.com/artist/3uoak1jt92E6u2BzLMSKwY) | [yes man](https://open.spotify.com/album/4FSKa7rfOxItFOl56NQtTb) | 3:22 |
+| 3 | [SuperStar \(feat\. Dollar Prync\)](https://open.spotify.com/track/2R0pXrhBigrg6ZNb3Bv4MH) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [Dollar Prync](https://open.spotify.com/artist/3qoxj1cR3W3crV51Wg38Ux) | [Toxic Love](https://open.spotify.com/album/2ugwR7azxnNqnVuHUBDy0w) | 1:45 |
+| 4 | [TANGO](https://open.spotify.com/track/3KOAcLxIHkFfF5u9maJ3xJ) | [Ben Cristovao](https://open.spotify.com/artist/1bpca6RQE5kp92pIwPMBE8), [Separ](https://open.spotify.com/artist/3LujD0iQ9jRbSCMA39CGfO) | [TANGO](https://open.spotify.com/album/1hT1Xccoiq6YlrM79aSbCl) | 3:49 |
+| 5 | [UKA MI](https://open.spotify.com/track/6rq30zIdhNNFiBEB1x5zEO) | [Annet X](https://open.spotify.com/artist/3wTmekbMox022tiwirdy6F), [Sara Rikas](https://open.spotify.com/artist/4TwaN115hEDGfkAtJG0USo) | [UKA MI](https://open.spotify.com/album/78RZWPp36oFsfR0OIbR5iY) | 2:52 |
+| 6 | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO) | [Justice](https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N), [Tame Impala](https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb), [SZA](https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP), [Grand Theft Auto VI](https://open.spotify.com/artist/15o7qdDTBzs6xWRUYUtZc1), [King Gizzard & The Lizard Wizard](https://open.spotify.com/artist/6XYvaoDGE0VmRt83Jss9Sn) | [Flower In A Hurricane \(feat\. Tame Impala, SZA, King Gizzard & the Lizard Wizard\) \[From GTAVI: Original Score\]](https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8) | 3:44 |
+| 7 | [Nicole Kidman](https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J) | [ADÉLA](https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP) | [PRIMA](https://open.spotify.com/album/2yDFVH9CeOHt0sc9eI0aBs) | 3:01 |
+| 8 | [lhát sám sobě](https://open.spotify.com/track/0G9WvgEvNCjn3xHVoBNn70) | [P T K](https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz) | [čím víc toho mám tím dál od domova jsem](https://open.spotify.com/album/4ZIl7dQcPnPu5z4QrWoSQD) | 2:38 |
+| 9 | [Neříkej, co má se stát](https://open.spotify.com/track/5ZVg4ScDZijCiVwDjF8MmI) | [Ewa Farna](https://open.spotify.com/artist/6xajh3A5qhxsNffhhBNntC) | [ADHD POP](https://open.spotify.com/album/3P4vUalpTqo6xixUQ5eZTx) | 2:52 |
 | 10 | [Housewife](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0) | [Tate McRae](https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym) | [Housewife](https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl) | 3:28 |
 | 11 | [Balkan Paradise \(feat\. CA$HANOVA BULHAR\)](https://open.spotify.com/track/4Jzkzpf018hwnwNEpd0HU4) | [Calin](https://open.spotify.com/artist/5lEkQtWa3UKlI1hj7sktcd), [CA$HANOVA BULHAR](https://open.spotify.com/artist/3aBiDlzy0xIlHfbHAWYton) | [Balkan Paradise \(feat\. CA$HANOVA BULHAR\)](https://open.spotify.com/album/1lQIjnHBgf4OTAKRkuIZZX) | 2:50 |
 | 12 | [Nádech](https://open.spotify.com/track/2Vsci1GxM2V4YlTZoeqS5J) | [P T K](https://open.spotify.com/artist/5iYtjtFv6SvHX95ny4fVEz) | [Nádech](https://open.spotify.com/album/76nezzdje9ugAr3mBqyo8p) | 2:30 |
@@ -59,4 +59,4 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DX1kQODfnjf4u.md) - [plain]
 | 49 | [FURT PYTLE](https://open.spotify.com/track/59EAcjJDDQA7wAbRM4JDIw) | [Sanchez22](https://open.spotify.com/artist/4Mkunnaj0EsmtwYR1BypXO), [Press Premium](https://open.spotify.com/artist/68idhuiqaTHiK9lKXTq469) | [FURT PYTLE](https://open.spotify.com/album/2Sn1G0zNN5lP16voDi1qW0) | 2:37 |
 | 50 | [the cure](https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H) | [Olivia Rodrigo](https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG) | [you seem pretty sad for a girl so in love](https://open.spotify.com/album/3WZZF72ihlKPZBS4zSsNHl) | 4:57 |
 
-Snapshot ID: `AAAAAMCgbRb8cE+bZrRvhkINqEFqbTyN`
+Snapshot ID: `AAAAAFXS4zMtproxzU+VRXoT7CqKlm/N`

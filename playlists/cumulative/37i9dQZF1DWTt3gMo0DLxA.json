@@ -350,7 +350,7 @@
       ],
       "date_added": "2026-12-07",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 148714,
       "name": "Aeroplane",
       "url": "https://open.spotify.com/track/1i3vqELuCY58apOi72n4ev"
@@ -1350,7 +1350,7 @@
       ],
       "date_added": "2026-11-03",
       "date_added_asterisk": false,
-      "date_removed": "2026-11-07",
+      "date_removed": null,
       "duration_ms": 172978,
       "name": "Bhaja Govindam (From \"Reality\")",
       "url": "https://open.spotify.com/track/5NfvFbrm8whp2386MmyYpK"
@@ -2050,7 +2050,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 216081,
       "name": "Chikitu (From \"Coolie\") (Telugu)",
       "url": "https://open.spotify.com/track/0dyI4HtwSUomUeJ48PnoJJ"
@@ -2526,6 +2526,36 @@
       "duration_ms": 78597,
       "name": "Dacoit Kannepettaro Mix (From \"Dacoit\")",
       "url": "https://open.spotify.com/track/3AaowXAOVVhw5o5sXSZUHg"
+    },
+    {
+      "album": {
+        "name": "Dada Dhamaka (From \"Dada\")",
+        "url": "https://open.spotify.com/album/24ZEKSvLWyodvTxuaAl4xU"
+      },
+      "artists": [
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Ramajogayya Sastry",
+          "url": "https://open.spotify.com/artist/4GISoVSxo2LkF5EyorXs9W"
+        },
+        {
+          "name": "Nandamuri Balakrishna",
+          "url": "https://open.spotify.com/artist/4UVTPIGUut4v4k3wj9pjpJ"
+        },
+        {
+          "name": "Rajani Sree Poornima",
+          "url": "https://open.spotify.com/artist/3uQzmHoB7rpQuJHWlkgVG7"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 241451,
+      "name": "Dada Dhamaka - From \"Dada\"",
+      "url": "https://open.spotify.com/track/0Mn1WuxRUS9htDeOx3hZuE"
     },
     {
       "album": {
@@ -3375,6 +3405,36 @@
     },
     {
       "album": {
+        "name": "FOMO (From \"Kaaka\")",
+        "url": "https://open.spotify.com/album/38fdwLpc0WuUXIZfb7bXCJ"
+      },
+      "artists": [
+        {
+          "name": "Dhanush",
+          "url": "https://open.spotify.com/artist/2F3KtUVtrt2GLjcl6pB4cz"
+        },
+        {
+          "name": "Thaman S",
+          "url": "https://open.spotify.com/artist/2FgHPfRprDaylrSRVf1UlN"
+        },
+        {
+          "name": "Sruthi Ranjani",
+          "url": "https://open.spotify.com/artist/2fkz5g1C3WDxs52QxJi4KL"
+        },
+        {
+          "name": "Anantha Sriram",
+          "url": "https://open.spotify.com/artist/5wE0KHIPasAq9oKW3PkDpq"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271758,
+      "name": "FOMO - From \"Kaaka\"",
+      "url": "https://open.spotify.com/track/49Wn6VPSilwzFIXvwdmp2Z"
+    },
+    {
+      "album": {
         "name": "Nuvvu Nenu",
         "url": "https://open.spotify.com/album/3QxCsbQm4lj7PEZF3AxOTd"
       },
@@ -4092,7 +4152,7 @@
       ],
       "date_added": "2026-05-27",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 228048,
       "name": "Hellallallo (From \"Peddi\") [TELUGU]",
       "url": "https://open.spotify.com/track/7yfBat6kf9vOPNSWbYyeHp"
@@ -6392,7 +6452,7 @@
       ],
       "date_added": "2026-06-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 222122,
       "name": "Massa Massa (TELUGU)",
       "url": "https://open.spotify.com/track/7GS9ZIE8RjI4wYPcS6BQnt"
@@ -6940,7 +7000,7 @@
       ],
       "date_added": "2025-12-10",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 282680,
       "name": "Naalo Unna Prema",
       "url": "https://open.spotify.com/track/0u8f7CkuVRbGjdFyo7ylUA"
@@ -8080,6 +8140,32 @@
       "duration_ms": 227791,
       "name": "Osa Osa",
       "url": "https://open.spotify.com/track/3oalcbjOC14l3K5G7gYzus"
+    },
+    {
+      "album": {
+        "name": "Osey Ramulamma (From \"Mysaa\")",
+        "url": "https://open.spotify.com/album/675etKHf25SUcZew2OghSB"
+      },
+      "artists": [
+        {
+          "name": "Jakes Bejoy",
+          "url": "https://open.spotify.com/artist/3Q80PCEUBCiRhLSWdQApNt"
+        },
+        {
+          "name": "Vandemataram Srinivas",
+          "url": "https://open.spotify.com/artist/6X7Q0PvITPOqe8vg4BW7Ib"
+        },
+        {
+          "name": "Suddala Ashok Teja",
+          "url": "https://open.spotify.com/artist/7bdzCvcQ1yv1KIJk5qsFi0"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 210000,
+      "name": "Osey Ramulamma (From \"Mysaa\")",
+      "url": "https://open.spotify.com/track/0ceebLLBzYmhm2vmVAEdmz"
     },
     {
       "album": {
@@ -10678,7 +10764,7 @@
       ],
       "date_added": "2026-12-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 123360,
       "name": "The Avengers",
       "url": "https://open.spotify.com/track/5SXsXjVJCWeJuf7FHvgBYR"

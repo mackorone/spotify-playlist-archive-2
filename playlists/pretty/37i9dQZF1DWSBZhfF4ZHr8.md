@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 
 > Les meilleures nouveautés de la variété française avec Carbonne.
 
-[Spotify](https://open.spotify.com/user/spotify) - 286,900 likes - 50 songs - 2 hr 35 min
+[Spotify](https://open.spotify.com/user/spotify) - 286,872 likes - 50 songs - 2 hr 35 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWSBZhfF4ZHr8.md) - [plain]
 | 20 | [un peu beaucoup](https://open.spotify.com/track/2ZNMr57GGEELFGV3w49qVT) | [marguerite](https://open.spotify.com/artist/4jF2P66DtNEficnixuIhKQ) | [guérir](https://open.spotify.com/album/5SLhRamBJlp8UHE5VhKj5Y) | 2:32 |
 | 21 | [On verra](https://open.spotify.com/track/6OU27Zn7lEdPvp9waORiTO) | [Angèle](https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli) | [Instinct](https://open.spotify.com/album/2VmBZ9e83yVxu4CFMpMOjq) | 4:34 |
 | 22 | [Rien à faire](https://open.spotify.com/track/3hs1j2nCtT0z7wIcm2nIzS) | [Adèle & Robin](https://open.spotify.com/artist/1C04qPsvqhYBJhpWGCIFo8) | [Rien à faire](https://open.spotify.com/album/4dH55M6d0bH7C4vNWtQl6a) | 2:29 |
-| 23 | [Poupée](https://open.spotify.com/track/0FPpA61u29HXUfFN7eXyrK) | [Lenaïg](https://open.spotify.com/artist/7LBRgobZF7IvkSKljcuGDb) | [Reine des drames](https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU) | 2:41 |
+| 23 | [Poupée](https://open.spotify.com/track/0FPpA61u29HXUfFN7eXyrK) | [Lenaïg](https://open.spotify.com/artist/7LBRgobZF7IvkSKljcuGDb) | [Reine des Drames](https://open.spotify.com/album/40kzWrEimWb7fSXenoYHdU) | 2:41 |
 | 24 | [La chanson](https://open.spotify.com/track/1rs2i4zAgHUKhUVnTWggRr) | [Slimane](https://open.spotify.com/artist/4OV6uYSnHxSYkjDYuBVBUz), [Lara Fabian](https://open.spotify.com/artist/7ocwZINHqO9DZJgFtc1B20) | [La chanson](https://open.spotify.com/album/7G21XOJ3nkj7Ln7Tiphwzl) | 3:13 |
 | 25 | [TROP](https://open.spotify.com/track/0rZVW643s0c7xISKz3SpSD) | [Léa Doffey](https://open.spotify.com/artist/4N3P932zx2klMMAjBTgVxC) | [Carriça](https://open.spotify.com/album/2Q4xpuIV1EnE4Bnov49MTQ) | 2:37 |
 | 26 | [Ce qu'on va laisser](https://open.spotify.com/track/6lLkOUT9V7w1D5hro6ch1X) | [Victorien](https://open.spotify.com/artist/4hCY20IkGa63aUoV82yMBE) | [Ce qu'on va laisser](https://open.spotify.com/album/7bO8QrVpup8XbO4SGLzd8N) | 3:02 |

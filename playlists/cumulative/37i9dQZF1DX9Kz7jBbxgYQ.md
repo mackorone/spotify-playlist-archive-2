@@ -4,7 +4,7 @@
 
 > Home to the best of South Asian Indie scene\. Cover: Curtain Blue
 
-402 songs - 22 hr 30 min
+403 songs - 22 hr 32 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -308,11 +308,12 @@
 | [Saawan](https://open.spotify.com/track/7udmtuYHCGp0ImJAncUj1q) | [Bombay Bandook](https://open.spotify.com/artist/3VkYRrfqoEIhBfcHTvdYGs) | [Saawan](https://open.spotify.com/album/0OBagpEC0U7iCLzITGnlAu) | 3:51 | 2022-09-16 | 2022-12-29 |
 | [Saawariya](https://open.spotify.com/track/4WUjl8l3t5yg2JCGeYa7DV) | [Akanksha Bhandari](https://open.spotify.com/artist/2U5K35Kwj0LqkfG3ENnnSL) | [Saawariya](https://open.spotify.com/album/1PRfv8sVJ5hIxwN2nunPha) | 3:22 | 2023-02-26 | 2023-04-29 |
 | [Saawariya](https://open.spotify.com/track/4iHO9d5IT1Jc0EgMVBROG0) | [Iqlipse Nova](https://open.spotify.com/artist/5tVEtYVMATyQ6OVOetuZlk), [Hiten](https://open.spotify.com/artist/597A6e3D22Vq4gxyh4mUjh), [Bandana Datta](https://open.spotify.com/artist/6EATxS3z3eO59uPyDpt4rp) | [Saawariya](https://open.spotify.com/album/2cynpDKsuIrlveQmx2sOEY) | 2:02 | 2025-07-01 |  |
+| [Saawariya](https://open.spotify.com/track/5t0V1AWNJVfqFrfonooIm8) | [Rumii](https://open.spotify.com/artist/72mOygqSqfOoHLiiL9s7ig), [Ruhav](https://open.spotify.com/artist/0FpR7we841ByX7mS7Svvhh) | [Saawariya](https://open.spotify.com/album/1ETivFnT1xx1KmT4NbtaxO) | 2:37 | 2026-12-15 |  |
 | [Saaye](https://open.spotify.com/track/40H5kKnRnnzf31N5UiECJL) | [Turhan James](https://open.spotify.com/artist/2ox32lGyYOobDvszKTITkP), [Maanu](https://open.spotify.com/artist/3scNK8e4mqnP6Rb8a3lwZY) | [Saaye](https://open.spotify.com/album/0J3TKBNNYzrev70LxTKziX) | 3:32 | 2022-05-20 | 2024-02-20 |
 | [Sadqay](https://open.spotify.com/track/2lX53kXvYnvpV8Vqfe4S7s) | [Aashir Wajahat](https://open.spotify.com/artist/4Kd6rJWBl4KpwRYct9PFMo), [NAYEL](https://open.spotify.com/artist/7B0H8l9inK2UBRm5Xsc9zO), [Nehaal Naseem](https://open.spotify.com/artist/6YSVUxXGsQQD2cWSJhN8re) | [Sadqay](https://open.spotify.com/album/6DCDw6OlKLmVlVrp9J6YWD) | 2:34 | 2024-03-19 |  |
 | [Safar](https://open.spotify.com/track/0q4442eIt44kTWEhkoTlh8) | [Bayaan](https://open.spotify.com/artist/3atMq790wQ7IqjeSO0HFeP), [Sherazam](https://open.spotify.com/artist/36BLIKK4GrUzHNiM1t5dqN) | [Safar](https://open.spotify.com/album/6E5pORwJWiSggsnzD1yWfU) | 3:36 | 2026-06-22 |  |
 | [Safar](https://open.spotify.com/track/4Y7lsapW6wDDj2NzugnW9h) | [Daniyaal Omar](https://open.spotify.com/artist/2GbKYLI5CCtuGpz1tdubYz), [Seventean](https://open.spotify.com/artist/1KbWZUNoYa35zBcd7LjbRd), [sherry](https://open.spotify.com/artist/4132g724ofm2OxQ9oJmnQC) | [Safar](https://open.spotify.com/album/7wCKJBWmGZv5vcP8PVWDVO) | 2:19 | 2025-09-17 | 2026-12-10 |
-| [Sage](https://open.spotify.com/track/43mHckutQvJr49nT0UvRxy) | [Ritviz](https://open.spotify.com/artist/72beYOeW2sb2yfcS4JsRvb) | [Ved](https://open.spotify.com/album/7LPx9F9ZQWWvQlKgIQi1OZ) | 3:50 | 2022-12-28 |  |
+| [Sage](https://open.spotify.com/track/43mHckutQvJr49nT0UvRxy) | [Ritviz](https://open.spotify.com/artist/72beYOeW2sb2yfcS4JsRvb) | [Ved](https://open.spotify.com/album/7LPx9F9ZQWWvQlKgIQi1OZ) | 3:50 | 2022-12-28 | 2026-12-15 |
 | [Sage](https://open.spotify.com/track/64RkEV5b7bG697vhIPMlrl) | [Ritviz](https://open.spotify.com/artist/72beYOeW2sb2yfcS4JsRvb) | [Sage](https://open.spotify.com/album/7sDecy4TUrJpkPnOmAiVKn) | 3:50 | 2023-10-03 | 2023-10-15 |
 | [Sajda Karaan](https://open.spotify.com/track/25yA3k7cBNDqejRJUun4Qe) | [Mitraz](https://open.spotify.com/artist/3iGhlvzpXc0UHBQ7klAItX) | [Sajda Karaan](https://open.spotify.com/album/7qwVYqNUkUX6eq5UBkVzp3) | 3:40 | 2024-01-05 | 2025-05-31 |
 | [Sajna](https://open.spotify.com/track/7mLEqVKAkMow4vAlNUtwET) | [Ali Raza](https://open.spotify.com/artist/2URzIJH7QfPgMAEPErd0cC), [Shajjar Hussain](https://open.spotify.com/artist/485dW6YyuxW3kpnWmuFnnv), [Ali & Shjr](https://open.spotify.com/artist/7GquqOIWZX7FNjsUYNjOKy) | [Lost Path](https://open.spotify.com/album/67clB5WzzIq1DOydWKGVIX) | 2:37 | 2024-11-07 | 2025-02-01 |

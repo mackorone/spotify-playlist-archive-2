@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqFWv4EZA70.md) - [plain]
 
 > Beats que le suben el ánimo a tu día.
 
-[Spotify](https://open.spotify.com/user/spotify) - 165,091 likes - 60 songs - 3 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 165,101 likes - 60 songs - 3 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqFWv4EZA70.md) - [plain]
 | 12 | [This Girl \- Instrumental](https://open.spotify.com/track/01zGD4HoAR90snBfA0yMCu) | [Cookin' On 3 Burners](https://open.spotify.com/artist/726MxZBpkxnnoKl6aN7mmj) | [This Girl \(Special Edition\)](https://open.spotify.com/album/4Fan1WsiMLAtgeycJNvzs4) | 4:01 |
 | 13 | [Blood Milk Moon](https://open.spotify.com/track/3XagHd6dQ24vSujx0ADqXK) | [Hermanos Gutiérrez](https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV) | [Blood Milk Moon](https://open.spotify.com/album/6g0QEibSFA7mc0JDl9j3l3) | 2:57 |
 | 14 | [You fly me](https://open.spotify.com/track/5R4q6bsvAChmt1icAE1EWh) | [Fingathing](https://open.spotify.com/artist/7l9MYefk0544OMaA9wIPDW) | [Hôtel Costes 6](https://open.spotify.com/album/1VxdV8gGNW9JAdZ7yak3c0) | 2:52 |
-| 15 | [It's All Over But the Crying \(Instrumental\)](https://open.spotify.com/track/1WrQreMyy7L97MUSdS01xu) | [Lee Fields & The Expressions](https://open.spotify.com/artist/2bToe6WyGvADJftreuXh2K) | [Faithful Man \(Instrumentals\)](https://open.spotify.com/album/1mtrVXhx0JBuv53GqqJbiG) | 4:09 |
+| 15 | [It's All Over But the Crying \(Instrumental\)](https://open.spotify.com/track/1WrQreMyy7L97MUSdS01xu) | [Lee Fields](https://open.spotify.com/artist/3MAzDpqE01xyUmzNsc0Ee0), [Lee Fields & The Expressions](https://open.spotify.com/artist/2bToe6WyGvADJftreuXh2K) | [Faithful Man \(Instrumentals\)](https://open.spotify.com/album/1mtrVXhx0JBuv53GqqJbiG) | 4:09 |
 | 16 | [Sun Colored Eyes](https://open.spotify.com/track/2Rlw1EslDSKSODPst1GhOY) | [BALTHVS](https://open.spotify.com/artist/2CtiNJi0zB35RHYXViVjKG) | [Harvest](https://open.spotify.com/album/7hIjNhXoPqyARBpaKpS3nk) | 3:55 |
 | 17 | [Dusty Lake](https://open.spotify.com/track/5xgON9z9ym08pQrRKHkBsT) | [Blue Frog](https://open.spotify.com/artist/1j71gO9gHulj7w1KXBtDXi) | [Dusty Lake](https://open.spotify.com/album/6TjGE9e5AucQWWtYFUSrA1) | 1:47 |
 | 18 | [1925](https://open.spotify.com/track/3navZS9goNH9MlBiKD1E6V) | [LVDS](https://open.spotify.com/artist/1bchORmrFrz4QUD9JhVm8s) | [1925](https://open.spotify.com/album/02JcbHQKbM8u2wRO5WHaOe) | 2:44 |
@@ -49,7 +49,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqFWv4EZA70.md) - [plain]
 | 39 | [Can't Hold It Back \- Instrumental](https://open.spotify.com/track/0TK3fh9LH2OGfex6ns2gP2) | [People Under The Stairs](https://open.spotify.com/artist/0av074qUwLn5eyzwqoq3xh) | [Highlighter](https://open.spotify.com/album/4ZZOgZ1MOnTrN3X6bIOEIW) | 3:39 |
 | 40 | [El Sol por la Ventana](https://open.spotify.com/track/6jo4enDzLZjNaod4zmgzXc) | [Dj 113](https://open.spotify.com/artist/4HSmtHHiNWzGZRxxvk7nPG) | [Mantra, Pt\. 1](https://open.spotify.com/album/1EQMjvDq41T3p6iiq0Kx7H) | 2:36 |
 | 41 | [Yeti, Set, Go](https://open.spotify.com/track/5YN3J3Fc6fVFEeOVWyvSk1) | [Polyrhythmics](https://open.spotify.com/artist/43pamwJj22NKepRqNeS412) | [Man from the Future](https://open.spotify.com/album/0Rq7LrLsPt0urUEgvqbrZb) | 5:20 |
-| 42 | [I Still Got It \(Instrumental\)](https://open.spotify.com/track/1Fq9IQT0vGQrCQ0DsQtQuz) | [Lee Fields & The Expressions](https://open.spotify.com/artist/2bToe6WyGvADJftreuXh2K) | [Faithful Man \(Instrumentals\)](https://open.spotify.com/album/1mtrVXhx0JBuv53GqqJbiG) | 3:36 |
+| 42 | [I Still Got It \(Instrumental\)](https://open.spotify.com/track/1Fq9IQT0vGQrCQ0DsQtQuz) | [Lee Fields](https://open.spotify.com/artist/3MAzDpqE01xyUmzNsc0Ee0), [Lee Fields & The Expressions](https://open.spotify.com/artist/2bToe6WyGvADJftreuXh2K) | [Faithful Man \(Instrumentals\)](https://open.spotify.com/album/1mtrVXhx0JBuv53GqqJbiG) | 3:36 |
 | 43 | [Someone Like You \(Instrumental\)](https://open.spotify.com/track/64GFQFCscymlV0uCbo4qlu) | [Mayer Hawthorne](https://open.spotify.com/artist/4d53BMrRlQkrQMz5d59f2O) | [Party Of One](https://open.spotify.com/album/7za7wEUn5JAq6yKC2SEbnj) | 4:09 |
 | 44 | [Cirrus](https://open.spotify.com/track/2lJ4d8MCT6ZlDRHKJ1br14) | [Bonobo](https://open.spotify.com/artist/0cmWgDlu9CwTgxPhf403hb) | [The North Borders](https://open.spotify.com/album/7sN6lCgPf1rbZYmA3edMKv) | 5:52 |
 | 45 | [Farewell Spaceman](https://open.spotify.com/track/2LH8eZOTAp4spvNCuLvZ8V) | [Blockhead](https://open.spotify.com/artist/7bHm3B3jJju0q9FUdOgp3b) | [The Music Scene](https://open.spotify.com/album/4i0QEXwMps7KIuVq5PBckJ) | 6:35 |
@@ -65,7 +65,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVqFWv4EZA70.md) - [plain]
 | 55 | [WHITE CRAYON](https://open.spotify.com/track/2XXfb3FToGrAOZKGJ1Nwhj) | [Athletic Progression](https://open.spotify.com/artist/2BBIIe7eBYThLcIrZGZb3I) | [Athletic Progression](https://open.spotify.com/album/0k2rdl136XYJRZA6nPbuw6) | 4:31 |
 | 56 | [Give Thanks Instro \(Instrumental\)](https://open.spotify.com/track/1tJ0cJiI2hSY05InPQc93p) | [Kero One](https://open.spotify.com/artist/5EXuZB9s9F3ezkS7zpV8d1) | [Windmills of the Soul Instrumentals](https://open.spotify.com/album/21J9q0qN5O76XkGVUQLsM9) | 4:36 |
 | 57 | [No Time For Dreaming \- Instrumental](https://open.spotify.com/track/6FEESiC65oKkgebXZlPc5J) | [Charles Bradley](https://open.spotify.com/artist/462T0buQ5ScBUQCRpodDRf), [Menahan Street Band](https://open.spotify.com/artist/1PryMSya1JnSAlcwYawCxp) | [No Time for Dreaming \(The Instrumentals\)](https://open.spotify.com/album/52Ad1j9o1wFWUj8DRul2sL) | 2:54 |
-| 58 | [You're the Kind of Girl \(Instrumental\)](https://open.spotify.com/track/6gZkoHTufo7bTuMHFyppWv) | [Lee Fields & The Expressions](https://open.spotify.com/artist/2bToe6WyGvADJftreuXh2K) | [Faithful Man \(Instrumentals\)](https://open.spotify.com/album/1mtrVXhx0JBuv53GqqJbiG) | 4:00 |
+| 58 | [You're the Kind of Girl \(Instrumental\)](https://open.spotify.com/track/6gZkoHTufo7bTuMHFyppWv) | [Lee Fields](https://open.spotify.com/artist/3MAzDpqE01xyUmzNsc0Ee0), [Lee Fields & The Expressions](https://open.spotify.com/artist/2bToe6WyGvADJftreuXh2K) | [Faithful Man \(Instrumentals\)](https://open.spotify.com/album/1mtrVXhx0JBuv53GqqJbiG) | 4:00 |
 | 59 | [Watch Baby](https://open.spotify.com/track/6hg7Re7Eu6MfAd33G6KOKa) | [Gramatik](https://open.spotify.com/artist/179BpmLkQCRIoU68Co80f5) | [SB4](https://open.spotify.com/album/0bLCkwjclcyYzC7CxTXnFa) | 2:21 |
 | 60 | [Fool's Gold](https://open.spotify.com/track/2qMOAJmGCJhUOJoZhtPAIb) | [Nokiaa](https://open.spotify.com/artist/0ikgHu560bYMZOOXFQnRLN) | [Fool's Gold](https://open.spotify.com/album/0fn9HuJ6H8wuIW4a1Yt9uH) | 1:35 |
 

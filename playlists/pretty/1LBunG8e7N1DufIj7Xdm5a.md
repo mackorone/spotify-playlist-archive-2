@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 
 > playlist spotify free
 
-[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,613 songs - 13 day 1 hr 54 min
+[Cristian Nevola](https://open.spotify.com/user/1188041238) - 287 likes - 5,616 songs - 13 day 2 hr 8 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -5621,5 +5621,8 @@ pretty - [cumulative](/playlists/cumulative/1LBunG8e7N1DufIj7Xdm5a.md) - [plain]
 | 5611 | [mannequin](https://open.spotify.com/track/5PT7tc45CTglm2DhtasgQH) | [Air Vibration](https://open.spotify.com/artist/3ScG84iDoG9YBdTg4tFVDu) | [mannequin](https://open.spotify.com/album/3VpgJTsVqZPk60Gz3sX9Uq) | 4:00 |
 | 5612 | [ako ang bagyo \- Rock Cover Version](https://open.spotify.com/track/0Atvpyi8tjIwi483vSaPvw) | [MJ Digital Music](https://open.spotify.com/artist/6RxRd5Jbzr5G0qNpiDNm5K) | [ako ang bagyo \(Rock Cover Version\)](https://open.spotify.com/album/0xbALsNEIfj6l3WfmrxlDF) | 4:35 |
 | 5613 | [Running Away](https://open.spotify.com/track/05CcMkdibQsuyfWYXjqTAQ) | [ProMis](https://open.spotify.com/artist/1CiwgTep2mdAPyEfNkmzmt) | [Insight](https://open.spotify.com/album/3sNIwHcQLKvnDSMI9hqdJR) | 3:43 |
+| 5614 | [VEGA Street Fighter 2 \- Vocal Version](https://open.spotify.com/track/5vkZn3nJ0kb2ewiMC0dXNF) | [Vocal Game Orchestra](https://open.spotify.com/artist/4LvoFWmhUT7CNWjppMoaUK) | [VEGA Street Fighter 2 \(Vocal Version\)](https://open.spotify.com/album/3Speod4Nj9pObgyxt2fIyz) | 4:22 |
+| 5615 | [Missing you](https://open.spotify.com/track/3rUtBeGwsWy3s0eMLgmJpJ) | [DJAR3K](https://open.spotify.com/artist/5ALUe1gls6ACDZjlmpFRo8) | [Missing you](https://open.spotify.com/album/2mjgjAqvSx6dhDPhOpL8Mo) | 4:31 |
+| 5616 | [The Night Remains](https://open.spotify.com/track/4t94uVDT6UW8lgWf8r1Wt8) | [Wretched Things](https://open.spotify.com/artist/6bq9LPNfltcBgpvfdtTWwk) | [The Night Remains](https://open.spotify.com/album/11Dwd1PX6fWcJk5NBBr4Jw) | 4:44 |
 
-Snapshot ID: `AAALT/7qfGbTCRIKCtKt1qjyFE5A5nx0`
+Snapshot ID: `AAALUl38FjaGkGwJCTa+CHjgCykgBU/5`

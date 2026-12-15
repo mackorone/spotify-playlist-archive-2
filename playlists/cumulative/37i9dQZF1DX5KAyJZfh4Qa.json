@@ -788,7 +788,7 @@
       ],
       "date_added": "2024-04-19",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 182985,
       "name": "Cactus Song",
       "url": "https://open.spotify.com/track/5XLxy3qdfkkzGR5gpMFSXs"
@@ -1861,6 +1861,24 @@
     },
     {
       "album": {
+        "name": "Empty Rooms",
+        "url": "https://open.spotify.com/album/5v7bIfzoGTIKqdaAzsINTI"
+      },
+      "artists": [
+        {
+          "name": "Youth Fountain",
+          "url": "https://open.spotify.com/artist/5e9SnnT1mabuWwjwu6FrZD"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 154891,
+      "name": "Empty Rooms",
+      "url": "https://open.spotify.com/track/1C41Sj8dhZbpfOk8M6of2m"
+    },
+    {
+      "album": {
         "name": "End Eric Sparrow and the Life of Him",
         "url": "https://open.spotify.com/album/5MSJvNBZTMnt5f7iyvNChi"
       },
@@ -2200,6 +2218,24 @@
       "duration_ms": 220920,
       "name": "Giant's Despair",
       "url": "https://open.spotify.com/track/2cklyNPEa1SQ03OsC7bk9e"
+    },
+    {
+      "album": {
+        "name": "Overt",
+        "url": "https://open.spotify.com/album/6lzTD5MBSv7lmxKHVUaXpO"
+      },
+      "artists": [
+        {
+          "name": "popfree",
+          "url": "https://open.spotify.com/artist/1lLCqOZyboDzV0zE9jCggC"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 271002,
+      "name": "Giving Up",
+      "url": "https://open.spotify.com/track/5Wa1dBc56G8rbb9PD4qC5L"
     },
     {
       "album": {
@@ -2644,6 +2680,24 @@
       "duration_ms": 250680,
       "name": "Hollow",
       "url": "https://open.spotify.com/track/2UUw0f57ZMg6cYYkVrPvzr"
+    },
+    {
+      "album": {
+        "name": "Hound",
+        "url": "https://open.spotify.com/album/3IMaSJPDmxhDDNWPPSh0Il"
+      },
+      "artists": [
+        {
+          "name": "Julien Baker",
+          "url": "https://open.spotify.com/artist/12zbUHbPHL5DGuJtiUfsip"
+        }
+      ],
+      "date_added": "2026-11-26",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 281786,
+      "name": "Hound",
+      "url": "https://open.spotify.com/track/5iBrFAs9no7GJJmKtIUrUr"
     },
     {
       "album": {
@@ -4746,7 +4800,7 @@
       ],
       "date_added": "2024-10-11",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 197428,
       "name": "Serotonin",
       "url": "https://open.spotify.com/track/0PkriCeqOJvh9QNvfMka7w"
@@ -5430,7 +5484,7 @@
       ],
       "date_added": "2026-11-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 278025,
       "name": "The Autumn",
       "url": "https://open.spotify.com/track/0Bnsf2tU9ja8fknfuE4tcY"

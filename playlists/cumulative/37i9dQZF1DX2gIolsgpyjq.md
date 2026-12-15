@@ -2,7 +2,7 @@
 
 ### [Fresh Finds Nordics](https://open.spotify.com/playlist/37i9dQZF1DX2gIolsgpyjq)
 
-> The best new music by independent artists in the Nordics\. Cover: CURBZ
+> Taking a short break, see you in 2027! Cover: CURBZ
 
 1,774 songs - 3 day 21 hr 5 min
 

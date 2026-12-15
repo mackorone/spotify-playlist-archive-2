@@ -1,6 +1,6 @@
 {
   "description": "\u6df1\u591c\u306e\u8aad\u66f8\u3001\u304a\u9152\u3092\u98f2\u307f\u306a\u304c\u3089\u30cd\u30c3\u30c8\u30b5\u30fc\u30d5\u30a3\u30f3 ....\u305d\u3093\u306a\u30ea\u30e9\u30c3\u30af\u30b9\u30bf\u30a4\u30e0\u306e\u304a\u4f9b\u306b\u3002",
-  "num_followers": 126978,
+  "num_followers": 126976,
   "original_name": "Midnight Chill",
   "owner": {
     "name": "Spotify",
@@ -305,6 +305,22 @@
       "url": "https://open.spotify.com/track/4AwJSk491AvHk2AAJReGzZ"
     },
     {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Cannot Be, Whatsoever",
+        "url": "https://open.spotify.com/album/1KkBDNtkZDW8COUNKAWRPw"
+      },
+      "artists": [
+        {
+          "name": "Novo Amor",
+          "url": "https://open.spotify.com/artist/0rZp7G3gIH6WkyeXbrZnGi"
+        }
+      ],
+      "duration_ms": 202226,
+      "name": "Birdcage",
+      "url": "https://open.spotify.com/track/1ulB5740qjdSila4Vjnb7Z"
+    },
+    {
       "added_at": "2026-06-25 15:33:31",
       "album": {
         "name": "My Guy",
@@ -319,6 +335,22 @@
       "duration_ms": 230604,
       "name": "My Guy",
       "url": "https://open.spotify.com/track/3n6ytjkbhypwQsRMreKjyT"
+    },
+    {
+      "added_at": "2026-07-16 12:00:57",
+      "album": {
+        "name": "UNITY (Spotify BLUE? It\u2019s Okay Ver.)",
+        "url": "https://open.spotify.com/album/4N2wM0cR1xyd6mCVgAeVRk"
+      },
+      "artists": [
+        {
+          "name": "RETRORIRON",
+          "url": "https://open.spotify.com/artist/47MRpWYlFaneZAlaXrt9bu"
+        }
+      ],
+      "duration_ms": 309981,
+      "name": "UNITY - Spotify BLUE? It\u2019s Okay Ver.",
+      "url": "https://open.spotify.com/track/2fqcIiFW5avVFJgq5GYssL"
     },
     {
       "added_at": "2026-11-06 09:54:19",
@@ -339,38 +371,6 @@
       "duration_ms": 168213,
       "name": "LIGHT DESIGN: BLOOD ORANGE VERSION",
       "url": "https://open.spotify.com/track/0sT7s0um30BUnwkErK8nlM"
-    },
-    {
-      "added_at": "2026-07-16 12:00:57",
-      "album": {
-        "name": "UNITY (Spotify BLUE? It\u2019s Okay Ver.)",
-        "url": "https://open.spotify.com/album/4N2wM0cR1xyd6mCVgAeVRk"
-      },
-      "artists": [
-        {
-          "name": "RETRORIRON",
-          "url": "https://open.spotify.com/artist/47MRpWYlFaneZAlaXrt9bu"
-        }
-      ],
-      "duration_ms": 309981,
-      "name": "UNITY - Spotify BLUE? It\u2019s Okay Ver.",
-      "url": "https://open.spotify.com/track/2fqcIiFW5avVFJgq5GYssL"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
-        "name": "Cannot Be, Whatsoever",
-        "url": "https://open.spotify.com/album/1KkBDNtkZDW8COUNKAWRPw"
-      },
-      "artists": [
-        {
-          "name": "Novo Amor",
-          "url": "https://open.spotify.com/artist/0rZp7G3gIH6WkyeXbrZnGi"
-        }
-      ],
-      "duration_ms": 202226,
-      "name": "Birdcage",
-      "url": "https://open.spotify.com/track/1ulB5740qjdSila4Vjnb7Z"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -545,6 +545,22 @@
       "url": "https://open.spotify.com/track/5VxGvEGKHDw8AfoRqdfmcR"
     },
     {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Disarray",
+        "url": "https://open.spotify.com/album/5PnRdsovy10n2k5l4J6KqW"
+      },
+      "artists": [
+        {
+          "name": "Lianne La Havas",
+          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
+        }
+      ],
+      "duration_ms": 310853,
+      "name": "Disarray",
+      "url": "https://open.spotify.com/track/6TyWbo6XJzcPjo36hGjFrA"
+    },
+    {
       "added_at": "2026-11-06 09:54:19",
       "album": {
         "name": "Talk to Me",
@@ -563,22 +579,6 @@
       "duration_ms": 222768,
       "name": "Talk to Me",
       "url": "https://open.spotify.com/track/1AS9YdkPrxVhSYd0RpommY"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
-        "name": "Disarray",
-        "url": "https://open.spotify.com/album/5PnRdsovy10n2k5l4J6KqW"
-      },
-      "artists": [
-        {
-          "name": "Lianne La Havas",
-          "url": "https://open.spotify.com/artist/2RP4pPHTXlQpDnO9LvR7Yt"
-        }
-      ],
-      "duration_ms": 310853,
-      "name": "Disarray",
-      "url": "https://open.spotify.com/track/6TyWbo6XJzcPjo36hGjFrA"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -829,22 +829,6 @@
       "url": "https://open.spotify.com/track/4npxGodAWNwUlfGhHFt617"
     },
     {
-      "added_at": "2026-11-06 09:54:19",
-      "album": {
-        "name": "Laymelli",
-        "url": "https://open.spotify.com/album/2iLnnobOgnzlpBizbGPeAq"
-      },
-      "artists": [
-        {
-          "name": "Agnes Obel",
-          "url": "https://open.spotify.com/artist/1rKrEdI6GKirxWHxIUPYms"
-        }
-      ],
-      "duration_ms": 228937,
-      "name": "Laymelli - Edit",
-      "url": "https://open.spotify.com/track/0jKRNJkTm7ysB70KpZaXUR"
-    },
-    {
       "added_at": "2026-06-12 13:48:34",
       "album": {
         "name": "Chala (My Soul Is On A Loop)",
@@ -863,6 +847,22 @@
       "duration_ms": 162793,
       "name": "Chala (My Soul Is On A Loop)",
       "url": "https://open.spotify.com/track/2TidiXg42kktDIl8WhNPWk"
+    },
+    {
+      "added_at": "2026-11-06 09:54:19",
+      "album": {
+        "name": "Laymelli",
+        "url": "https://open.spotify.com/album/2iLnnobOgnzlpBizbGPeAq"
+      },
+      "artists": [
+        {
+          "name": "Agnes Obel",
+          "url": "https://open.spotify.com/artist/1rKrEdI6GKirxWHxIUPYms"
+        }
+      ],
+      "duration_ms": 228937,
+      "name": "Laymelli - Edit",
+      "url": "https://open.spotify.com/track/0jKRNJkTm7ysB70KpZaXUR"
     },
     {
       "added_at": "2026-06-12 13:48:34",
@@ -1187,22 +1187,6 @@
     {
       "added_at": "2026-06-12 13:48:34",
       "album": {
-        "name": "Green Light",
-        "url": "https://open.spotify.com/album/1C58yPdGxhkoCiXL0yuDXF"
-      },
-      "artists": [
-        {
-          "name": "Furui Riho",
-          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
-        }
-      ],
-      "duration_ms": 270484,
-      "name": "\u3067\u3053\u307c\u3053",
-      "url": "https://open.spotify.com/track/1Z9aXBfOBXrHOCRx5ZfdqH"
-    },
-    {
-      "added_at": "2026-06-12 13:48:34",
-      "album": {
         "name": "\u5931\u7720\u822a\u73ed\uff08Sleepless on the plane)",
         "url": "https://open.spotify.com/album/4FmgP2uqeMPlIKfGvwP3LE"
       },
@@ -1235,6 +1219,22 @@
       "duration_ms": 186000,
       "name": "Speck of Dust",
       "url": "https://open.spotify.com/track/0k4lLCCM9eIM6hAtCWL2kk"
+    },
+    {
+      "added_at": "2026-06-12 13:48:34",
+      "album": {
+        "name": "Green Light",
+        "url": "https://open.spotify.com/album/1C58yPdGxhkoCiXL0yuDXF"
+      },
+      "artists": [
+        {
+          "name": "Furui Riho",
+          "url": "https://open.spotify.com/artist/6OgsusVzVrkzCvbXpv6GWh"
+        }
+      ],
+      "duration_ms": 270484,
+      "name": "\u3067\u3053\u307c\u3053",
+      "url": "https://open.spotify.com/track/1Z9aXBfOBXrHOCRx5ZfdqH"
     },
     {
       "added_at": "2026-06-12 13:48:34",

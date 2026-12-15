@@ -1,6 +1,6 @@
 {
   "description": "smooth, crisp, not too tannic. ",
-  "num_followers": 159350,
+  "num_followers": 159380,
   "original_name": "Wine Bar",
   "owner": {
     "name": "Spotify",
@@ -1399,6 +1399,22 @@
     {
       "added_at": "2026-12-04 05:00:48",
       "album": {
+        "name": "Remember My Song",
+        "url": "https://open.spotify.com/album/1wTqD7FSQ8XgKPy8xBUaEV"
+      },
+      "artists": [
+        {
+          "name": "Labi Siffre",
+          "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX"
+        }
+      ],
+      "duration_ms": 395373,
+      "name": "I Got The... - 2006 Remaster",
+      "url": "https://open.spotify.com/track/20VuO95A8RxUPlShnfYArW"
+    },
+    {
+      "added_at": "2026-12-04 05:00:48",
+      "album": {
         "name": "IV",
         "url": "https://open.spotify.com/album/5wAGlQICfKYQfaBppnUbmP"
       },
@@ -1415,22 +1431,6 @@
       "duration_ms": 247054,
       "name": "In Your Eyes",
       "url": "https://open.spotify.com/track/4jmLj7bALZTQoe93dT623W"
-    },
-    {
-      "added_at": "2026-12-04 05:00:48",
-      "album": {
-        "name": "Remember My Song",
-        "url": "https://open.spotify.com/album/1wTqD7FSQ8XgKPy8xBUaEV"
-      },
-      "artists": [
-        {
-          "name": "Labi Siffre",
-          "url": "https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX"
-        }
-      ],
-      "duration_ms": 395373,
-      "name": "I Got The... - 2006 Remaster",
-      "url": "https://open.spotify.com/track/20VuO95A8RxUPlShnfYArW"
     },
     {
       "added_at": "2026-12-04 05:00:48",
@@ -1619,6 +1619,22 @@
     {
       "added_at": "2026-12-04 05:00:48",
       "album": {
+        "name": "Superclean, Vol. I",
+        "url": "https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"
+      },
+      "artists": [
+        {
+          "name": "The Mar\u00edas",
+          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        }
+      ],
+      "duration_ms": 176599,
+      "name": "Basta Ya",
+      "url": "https://open.spotify.com/track/4CUTUsBGjHslu2Bd3AOXGg"
+    },
+    {
+      "added_at": "2026-12-04 05:00:48",
+      "album": {
         "name": "Mystery Lady (feat. Don Toliver)",
         "url": "https://open.spotify.com/album/3iJYwx4U2xHyDi7BRjskIJ"
       },
@@ -1635,22 +1651,6 @@
       "duration_ms": 228453,
       "name": "Mystery Lady (feat. Don Toliver)",
       "url": "https://open.spotify.com/track/2Ee9amLUslOwgoJWZEpSSD"
-    },
-    {
-      "added_at": "2026-12-04 05:00:48",
-      "album": {
-        "name": "Superclean, Vol. I",
-        "url": "https://open.spotify.com/album/5XX1xVOP61GDQCGaZMLjhO"
-      },
-      "artists": [
-        {
-          "name": "The Mar\u00edas",
-          "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
-        }
-      ],
-      "duration_ms": 176599,
-      "name": "Basta Ya",
-      "url": "https://open.spotify.com/track/4CUTUsBGjHslu2Bd3AOXGg"
     },
     {
       "added_at": "2026-12-04 05:00:48",
@@ -2355,22 +2355,6 @@
     {
       "added_at": "2026-12-04 05:00:48",
       "album": {
-        "name": "Teatro L\u00facido",
-        "url": "https://open.spotify.com/album/6x8QhgzstEOQZl50dvArzI"
-      },
-      "artists": [
-        {
-          "name": "La Femme",
-          "url": "https://open.spotify.com/artist/5VTWoYYizcOY3uIKnxeCGI"
-        }
-      ],
-      "duration_ms": 172613,
-      "name": "Sacatela",
-      "url": "https://open.spotify.com/track/0ZH2Ve6Ns1kzEMWunJoAek"
-    },
-    {
-      "added_at": "2026-12-04 05:00:48",
-      "album": {
         "name": "Natural Pleasure",
         "url": "https://open.spotify.com/album/5tJQnCPddwUupM2qXrpVUK"
       },
@@ -2383,6 +2367,22 @@
       "duration_ms": 237716,
       "name": "Funny",
       "url": "https://open.spotify.com/track/71byaV8e5o9aODaHLOSq5Q"
+    },
+    {
+      "added_at": "2026-12-04 05:00:48",
+      "album": {
+        "name": "Teatro L\u00facido",
+        "url": "https://open.spotify.com/album/6x8QhgzstEOQZl50dvArzI"
+      },
+      "artists": [
+        {
+          "name": "La Femme",
+          "url": "https://open.spotify.com/artist/5VTWoYYizcOY3uIKnxeCGI"
+        }
+      ],
+      "duration_ms": 172613,
+      "name": "Sacatela",
+      "url": "https://open.spotify.com/track/0ZH2Ve6Ns1kzEMWunJoAek"
     },
     {
       "added_at": "2026-12-04 05:00:48",
@@ -2403,22 +2403,6 @@
     {
       "added_at": "2026-12-04 05:00:48",
       "album": {
-        "name": "Dance Dance Dance (\u8df3\u821e\u8df3\u821e\u8df3\u821e)",
-        "url": "https://open.spotify.com/album/1bbJm1WV1sk3oD3XEt28So"
-      },
-      "artists": [
-        {
-          "name": "Chinese American Bear",
-          "url": "https://open.spotify.com/artist/6WIb9mpc6lyBzAjTeGWvEh"
-        }
-      ],
-      "duration_ms": 208393,
-      "name": "Dance Dance Dance (\u8df3\u821e\u8df3\u821e\u8df3\u821e)",
-      "url": "https://open.spotify.com/track/3Ct3ro3LnsTHjeRVPNSG5s"
-    },
-    {
-      "added_at": "2026-12-04 05:00:48",
-      "album": {
         "name": "Sof\u00eda y yo",
         "url": "https://open.spotify.com/album/2JUbrn6IYLPoazlMSdBFGF"
       },
@@ -2431,6 +2415,22 @@
       "duration_ms": 131596,
       "name": "Sof\u00eda y yo",
       "url": "https://open.spotify.com/track/2U61szJbThDdjNh0VJjhXp"
+    },
+    {
+      "added_at": "2026-12-04 05:00:48",
+      "album": {
+        "name": "Dance Dance Dance (\u8df3\u821e\u8df3\u821e\u8df3\u821e)",
+        "url": "https://open.spotify.com/album/1bbJm1WV1sk3oD3XEt28So"
+      },
+      "artists": [
+        {
+          "name": "Chinese American Bear",
+          "url": "https://open.spotify.com/artist/6WIb9mpc6lyBzAjTeGWvEh"
+        }
+      ],
+      "duration_ms": 208393,
+      "name": "Dance Dance Dance (\u8df3\u821e\u8df3\u821e\u8df3\u821e)",
+      "url": "https://open.spotify.com/track/3Ct3ro3LnsTHjeRVPNSG5s"
     },
     {
       "added_at": "2026-12-04 05:00:48",

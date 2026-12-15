@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 
 > Only the hottest South African rap\. <br/>Cover: Sastii
 
-[Spotify](https://open.spotify.com/user/spotify) - 121,990 likes - 100 songs - 5 hr 9 min
+[Spotify](https://open.spotify.com/user/spotify) - 122,015 likes - 100 songs - 5 hr 9 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWVEcPtggpQMu.md) - [plain]
 | 2 | [Ntshepe](https://open.spotify.com/track/25oFbWJ1CJgni4cwxdlrlO) | [Rush\-Awa](https://open.spotify.com/artist/19EhZztnQppJEafanhneB2), [MashBeatz](https://open.spotify.com/artist/4NJo7JbXHgcLiitBFtWras), [DJ Sliqe](https://open.spotify.com/artist/1q4Av58diNwZtD01vPUoH5), [Loatinover Pounds](https://open.spotify.com/artist/5umZ6PgOsDmgJQFcYmAiNS), [Cassper Nyovest](https://open.spotify.com/artist/18CJ8k3h2Rggioow01dlwP), [Sjava](https://open.spotify.com/artist/4RfOLIFy2xEmlWzXEVmLJn) | [Ntshepe](https://open.spotify.com/album/0yYmum40cf7H41YxnKTws1) | 5:01 |
 | 3 | [Fashion Killa](https://open.spotify.com/track/4z4iW4oOAcZFoRs1HFLbRM) | [Sastii](https://open.spotify.com/artist/32Mj58IRbLXY5O8uj2O0Ml), [jaykatana](https://open.spotify.com/artist/0LTpOj4R3IrWZAkwKqHqLj) | [Fashion Killa](https://open.spotify.com/album/1btYCrwImHZTWh2UNe3O5e) | 3:42 |
 | 4 | [Celebrity Issues](https://open.spotify.com/track/6n1mic6ovs8VDLDFeAY2Ge) | [K1llbrady](https://open.spotify.com/artist/3sQxTONLeFDlnXKCbOKuPv) | [FIRST YEAR BEING RICH](https://open.spotify.com/album/6mHv7gTV77A9PtpVd3l7UG) | 4:21 |
-| 5 | [EMOJI \(feat\. DaHoodHope & Fiji Mageba\)](https://open.spotify.com/track/0r7grchJGkrBXkEMwNQWpm) | [Yungboyvegeta](https://open.spotify.com/artist/0RYxiK8P3O1SwUY9jRt7sh), [Dahoodhope](https://open.spotify.com/artist/1ngdocoXiu79LWVx5syMLd), [Fiji Mageba](https://open.spotify.com/artist/6G2TipihRm2uODVF7RXQIn) | [KAELO II](https://open.spotify.com/album/1GoIPxNSA0row4dRtpisZM) | 1:58 |
+| 5 | [EMOJI](https://open.spotify.com/track/0r7grchJGkrBXkEMwNQWpm) | [Yungboyvegeta](https://open.spotify.com/artist/0RYxiK8P3O1SwUY9jRt7sh), [Dahoodhope](https://open.spotify.com/artist/1ngdocoXiu79LWVx5syMLd), [Fiji Mageba](https://open.spotify.com/artist/6G2TipihRm2uODVF7RXQIn) | [KAELO II](https://open.spotify.com/album/1GoIPxNSA0row4dRtpisZM) | 1:58 |
 | 6 | [Faka Punyete](https://open.spotify.com/track/6m5yHJ5XbxdCwLJMrCADOa) | [Uncle Partytime](https://open.spotify.com/artist/0RB4t74uP0kkC8jCaaENWn), [Loatinover Pounds](https://open.spotify.com/artist/5umZ6PgOsDmgJQFcYmAiNS), [Priddy Ugly](https://open.spotify.com/artist/04bckYvJEXGoKmBWW9leSz) | [Faka Punyete](https://open.spotify.com/album/1M7bCn2RQkaQIqCh3F2fX0) | 2:27 |
 | 7 | [My Baby](https://open.spotify.com/track/6pUN3vIWlsDDfj9N6tGFsB) | [Usimamane](https://open.spotify.com/artist/7CAuIrM6rFLrIgisYOV0Fs), [Jacquees](https://open.spotify.com/artist/4tMm1dU6Gn04VAZ9ClHcIZ) | [My Baby](https://open.spotify.com/album/6Qv96vPYbC8S3Ahkj997yr) | 3:46 |
 | 8 | [TRAPJUMP](https://open.spotify.com/track/5ldbr2N51YrgylQ8Rcurbo) | [gxthestallion](https://open.spotify.com/artist/1srfB16BTHEcl3r0SupcCx) | [gxthepavilion](https://open.spotify.com/album/5thF4Q4KI6y4c6NuE63wwh) | 2:30 |

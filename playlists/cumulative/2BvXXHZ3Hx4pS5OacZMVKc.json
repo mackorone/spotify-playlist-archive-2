@@ -10057,6 +10057,24 @@
     },
     {
       "album": {
+        "name": "Six Stars",
+        "url": "https://open.spotify.com/album/0gUZ7EnIUOX5LmAxSF1fsD"
+      },
+      "artists": [
+        {
+          "name": "Amilo",
+          "url": "https://open.spotify.com/artist/1cMBpidEskz6waBghKPWUZ"
+        }
+      ],
+      "date_added": "2026-12-15",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 295615,
+      "name": "Six Stars",
+      "url": "https://open.spotify.com/track/3SwLmit6QkH6buep1gHriS"
+    },
+    {
+      "album": {
         "name": "SKY BRI",
         "url": "https://open.spotify.com/album/4NtUUouJ4lRqrju5xQXShZ"
       },

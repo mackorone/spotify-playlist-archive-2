@@ -1325,6 +1325,40 @@
     },
     {
       "album": {
+        "name": "Doll Parts",
+        "url": "https://open.spotify.com/album/31GEBlnOXEMTRgbotvZC4h"
+      },
+      "artists": [
+        {
+          "name": "Push-Up Bra LA",
+          "url": "https://open.spotify.com/artist/2YKMGgTyZVHwY4tVHDiGZv"
+        },
+        {
+          "name": "Amplify Arts Project",
+          "url": "https://open.spotify.com/artist/648R93cIDoVN531ZPNWr4i"
+        },
+        {
+          "name": "Hayden Sandefur",
+          "url": "https://open.spotify.com/artist/5vOa2m0FRYGYxzU4qPYOt6"
+        },
+        {
+          "name": "Audrey Cymone",
+          "url": "https://open.spotify.com/artist/67Xyo7T21hIUHP1O5G2Eaf"
+        },
+        {
+          "name": "Rina Berardinelli",
+          "url": "https://open.spotify.com/artist/7tx0odfmsLarnUSC8TjSf4"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 184191,
+      "name": "The Pull",
+      "url": "https://open.spotify.com/track/1qaGDm7JuWdeD4BmnULfZb"
+    },
+    {
+      "album": {
         "name": "The Sweetest Death is Loving You",
         "url": "https://open.spotify.com/album/7qcXa7Z5KFsdKvqEqiYSzN"
       },

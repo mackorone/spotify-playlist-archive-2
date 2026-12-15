@@ -6,7 +6,7 @@
     "name": "Cristian Nevola",
     "url": "https://open.spotify.com/user/1188041238"
   },
-  "snapshot_id": "AAAMkb75Z0myr1FX5pgMqP4qftoBdzcc",
+  "snapshot_id": "AAAMlJJfcYldZ+ezE1+UVBmGcaKJ/UgK",
   "tracks": [
     {
       "added_at": "2022-08-16 09:32:19",
@@ -28984,7 +28984,7 @@
           "url": "https://open.spotify.com/artist/0owRwclwgsWS9XiRSFcdFb"
         }
       ],
-      "duration_ms": 113079,
+      "duration_ms": 115329,
       "name": "SAN MARTINO TRAP",
       "url": "https://open.spotify.com/track/1exkDEv8DNoTrbdNvsg8ry"
     },
@@ -51291,6 +51291,54 @@
       "duration_ms": 269760,
       "name": "Little Red Riding Hood",
       "url": "https://open.spotify.com/track/6ECWlwPCsO0rlDMFSiCT3r"
+    },
+    {
+      "added_at": "2026-12-14 17:52:20",
+      "album": {
+        "name": "\uc678\ub85c\uc6b4",
+        "url": "https://open.spotify.com/album/0eXigaP8ZlhbdbkBkB4o1B"
+      },
+      "artists": [
+        {
+          "name": "Yen-B",
+          "url": "https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o"
+        }
+      ],
+      "duration_ms": 234000,
+      "name": "\uc678\ub85c\uc6b4",
+      "url": "https://open.spotify.com/track/5bkAjRU9TqX2WYllFctSye"
+    },
+    {
+      "added_at": "2026-12-14 17:52:33",
+      "album": {
+        "name": "Get Filthy",
+        "url": "https://open.spotify.com/album/3KoEB2vDsCh4Vs5uPV1RUZ"
+      },
+      "artists": [
+        {
+          "name": "Yen-B",
+          "url": "https://open.spotify.com/artist/4yyfyr3g9RftWCsCz9NN1o"
+        }
+      ],
+      "duration_ms": 209520,
+      "name": "Get Filthy",
+      "url": "https://open.spotify.com/track/0zbdMQjAntOAPq0Sm60m3T"
+    },
+    {
+      "added_at": "2026-12-15 09:06:11",
+      "album": {
+        "name": "ayana",
+        "url": "https://open.spotify.com/album/1iON9GlwuYkDBJT4OrR7ru"
+      },
+      "artists": [
+        {
+          "name": "Lofi u",
+          "url": "https://open.spotify.com/artist/7tOkG8CZx1DrlER0naUlOr"
+        }
+      ],
+      "duration_ms": 160052,
+      "name": "ayana",
+      "url": "https://open.spotify.com/track/2ERkNqdQHrUfX8RNQ0jZhZ"
     }
   ],
   "unique_name": "forever young Playlist Spotify",

@@ -1,6 +1,6 @@
 {
   "description": "Queeeima pared\u00e3o! Pra forrozeiro sofrer dan\u00e7ando e dan\u00e7ar sofrendo, bora.",
-  "num_followers": 283591,
+  "num_followers": 283604,
   "original_name": "Bora arrochar",
   "owner": {
     "name": "Spotify",
@@ -27,6 +27,22 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "As Melhores 2018",
+        "url": "https://open.spotify.com/album/59Q7HNcjiKQ0TFBvuzpbLP"
+      },
+      "artists": [
+        {
+          "name": "Os Bar\u00f5es Da Pisadinha",
+          "url": "https://open.spotify.com/artist/5Lv2GUVwqmQBPwrTrxucE5"
+        }
+      ],
+      "duration_ms": 203075,
+      "name": "T\u00e1 Rocheda",
+      "url": "https://open.spotify.com/track/3dPvQLKl42dMYWV4LWRTLK"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "O Fant\u00e1stico Mundo De Nattan (Ao Vivo)",
         "url": "https://open.spotify.com/album/3MsdSA7cGEb95F2IMQUGGJ"
       },
@@ -43,22 +59,6 @@
       "duration_ms": 163833,
       "name": "Love Gostosinho - Ao Vivo",
       "url": "https://open.spotify.com/track/2BlFIe0712LBUtTHxbqjme"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "As Melhores 2018",
-        "url": "https://open.spotify.com/album/59Q7HNcjiKQ0TFBvuzpbLP"
-      },
-      "artists": [
-        {
-          "name": "Os Bar\u00f5es Da Pisadinha",
-          "url": "https://open.spotify.com/artist/5Lv2GUVwqmQBPwrTrxucE5"
-        }
-      ],
-      "duration_ms": 203075,
-      "name": "T\u00e1 Rocheda",
-      "url": "https://open.spotify.com/track/3dPvQLKl42dMYWV4LWRTLK"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -119,6 +119,22 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "Bar Das Coleguinhas (Ao Vivo)",
+        "url": "https://open.spotify.com/album/3yiHl6ciNPllk5qKMPkqtw"
+      },
+      "artists": [
+        {
+          "name": "Simone & Simaria",
+          "url": "https://open.spotify.com/artist/0MInKJqZscEeNc5K3K0mkE"
+        }
+      ],
+      "duration_ms": 276386,
+      "name": "Volta Vai - Ao Vivo",
+      "url": "https://open.spotify.com/track/0jeFHISVpw1dgBOdM63SB3"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "O Fant\u00e1stico Mundo De Nattan (Ao Vivo)",
         "url": "https://open.spotify.com/album/3MsdSA7cGEb95F2IMQUGGJ"
       },
@@ -135,22 +151,6 @@
       "duration_ms": 186775,
       "name": "Nunca Mais - Ao Vivo",
       "url": "https://open.spotify.com/track/7k8YBbVumvWI1ujyjWbvlo"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "Bar Das Coleguinhas (Ao Vivo)",
-        "url": "https://open.spotify.com/album/3yiHl6ciNPllk5qKMPkqtw"
-      },
-      "artists": [
-        {
-          "name": "Simone & Simaria",
-          "url": "https://open.spotify.com/artist/0MInKJqZscEeNc5K3K0mkE"
-        }
-      ],
-      "duration_ms": 276386,
-      "name": "Volta Vai - Ao Vivo",
-      "url": "https://open.spotify.com/track/0jeFHISVpw1dgBOdM63SB3"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -527,22 +527,6 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
-        "name": "Xperience Na Praia (ao Vivo)",
-        "url": "https://open.spotify.com/album/04wtAfOnYEQvi7i6Iu9tA5"
-      },
-      "artists": [
-        {
-          "name": "Xand Avi\u00e3o",
-          "url": "https://open.spotify.com/artist/43DRDu6nLSeIedZ7T1A616"
-        }
-      ],
-      "duration_ms": 245653,
-      "name": "Inquilina - Ao Vivo",
-      "url": "https://open.spotify.com/track/0XwpOHWnRid52uc7IHSAot"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
         "name": "Bebe e Vem Me Procurar",
         "url": "https://open.spotify.com/album/6ZrJp1WEax1ZsoF5nTcYsz"
       },
@@ -555,6 +539,22 @@
       "duration_ms": 154291,
       "name": "Bebe e Vem Me Procurar",
       "url": "https://open.spotify.com/track/3tu0GkIZwwkmILoD4HemBq"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
+        "name": "Xperience Na Praia (ao Vivo)",
+        "url": "https://open.spotify.com/album/04wtAfOnYEQvi7i6Iu9tA5"
+      },
+      "artists": [
+        {
+          "name": "Xand Avi\u00e3o",
+          "url": "https://open.spotify.com/artist/43DRDu6nLSeIedZ7T1A616"
+        }
+      ],
+      "duration_ms": 245653,
+      "name": "Inquilina - Ao Vivo",
+      "url": "https://open.spotify.com/track/0XwpOHWnRid52uc7IHSAot"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -595,6 +595,22 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "\u00c0 Vontade",
+        "url": "https://open.spotify.com/album/6afrnMQFnO6nY5GuGYZcgP"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Diniz",
+          "url": "https://open.spotify.com/artist/3WQ1s2QFvL6crxBvrVhwzj"
+        }
+      ],
+      "duration_ms": 160640,
+      "name": "Jenifer",
+      "url": "https://open.spotify.com/track/7wMAgaPiKzTNxpDWu2BPfk"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "Meu Bem",
         "url": "https://open.spotify.com/album/75Eavqf0il2XWzkxxYFAki"
       },
@@ -607,22 +623,6 @@
       "duration_ms": 140208,
       "name": "Meu Bem",
       "url": "https://open.spotify.com/track/0vfRBCO9DSAWscf03UxYnV"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "Gabriel Diniz Na Ilha (Ao Vivo)",
-        "url": "https://open.spotify.com/album/6byjd01Gc7WfKauc1zJfWp"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Diniz",
-          "url": "https://open.spotify.com/artist/3WQ1s2QFvL6crxBvrVhwzj"
-        }
-      ],
-      "duration_ms": 169088,
-      "name": "Paraquedas - Live",
-      "url": "https://open.spotify.com/track/208IlWWWgzeaNe53aHeoKO"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -679,6 +679,22 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "Gabriel Diniz Na Ilha (Ao Vivo)",
+        "url": "https://open.spotify.com/album/6byjd01Gc7WfKauc1zJfWp"
+      },
+      "artists": [
+        {
+          "name": "Gabriel Diniz",
+          "url": "https://open.spotify.com/artist/3WQ1s2QFvL6crxBvrVhwzj"
+        }
+      ],
+      "duration_ms": 169088,
+      "name": "Paraquedas - Live",
+      "url": "https://open.spotify.com/track/208IlWWWgzeaNe53aHeoKO"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "SENTIMENTO (Ao Vivo Em Fortaleza)",
         "url": "https://open.spotify.com/album/78AGsXwaEeeldx45IYQwD7"
       },
@@ -695,22 +711,6 @@
       "duration_ms": 147575,
       "name": "Como \u00c9 Que Fala N\u00e3o - Ao Vivo em Fortaleza",
       "url": "https://open.spotify.com/track/7nGa1g2h11waps42jwfQPa"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "\u00c0 Vontade",
-        "url": "https://open.spotify.com/album/6afrnMQFnO6nY5GuGYZcgP"
-      },
-      "artists": [
-        {
-          "name": "Gabriel Diniz",
-          "url": "https://open.spotify.com/artist/3WQ1s2QFvL6crxBvrVhwzj"
-        }
-      ],
-      "duration_ms": 160640,
-      "name": "Jenifer",
-      "url": "https://open.spotify.com/track/7wMAgaPiKzTNxpDWu2BPfk"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -811,6 +811,26 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "Agora Estou Sofrendo (Ao Vivo)",
+        "url": "https://open.spotify.com/album/2cjxqUYoTchRHLYeoWGJW8"
+      },
+      "artists": [
+        {
+          "name": "Calcinha Preta Lan\u00e7amentos",
+          "url": "https://open.spotify.com/artist/2X7oZ0IhFI8Xus8BtY7MWa"
+        },
+        {
+          "name": "Gusttavo Lima",
+          "url": "https://open.spotify.com/artist/68DFoiE5f1vmclxYowxd76"
+        }
+      ],
+      "duration_ms": 258968,
+      "name": "Agora Estou Sofrendo - Ao Vivo",
+      "url": "https://open.spotify.com/track/18EfjSH1r9Jf6vx52eby5c"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "Trip do Boyzinho",
         "url": "https://open.spotify.com/album/6JU1sx4sZfbO2gsicBwuxx"
       },
@@ -843,26 +863,6 @@
       "duration_ms": 159639,
       "name": "Nem V\u00e1",
       "url": "https://open.spotify.com/track/3MM4J90BLKgagDOMSt5wKM"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "Agora Estou Sofrendo (Ao Vivo)",
-        "url": "https://open.spotify.com/album/2cjxqUYoTchRHLYeoWGJW8"
-      },
-      "artists": [
-        {
-          "name": "Calcinha Preta Lan\u00e7amentos",
-          "url": "https://open.spotify.com/artist/2X7oZ0IhFI8Xus8BtY7MWa"
-        },
-        {
-          "name": "Gusttavo Lima",
-          "url": "https://open.spotify.com/artist/68DFoiE5f1vmclxYowxd76"
-        }
-      ],
-      "duration_ms": 258968,
-      "name": "Agora Estou Sofrendo - Ao Vivo",
-      "url": "https://open.spotify.com/track/18EfjSH1r9Jf6vx52eby5c"
     },
     {
       "added_at": "2026-04-30 22:01:08",
@@ -1003,6 +1003,22 @@
     {
       "added_at": "2026-04-30 22:01:08",
       "album": {
+        "name": "Edilene",
+        "url": "https://open.spotify.com/album/6WOKAQp9jXSSpICGAoEyPN"
+      },
+      "artists": [
+        {
+          "name": "Tayrone",
+          "url": "https://open.spotify.com/artist/2T1se5h5FRkw7ZfR7yxdlm"
+        }
+      ],
+      "duration_ms": 189634,
+      "name": "Edilene",
+      "url": "https://open.spotify.com/track/7xEvzxbqAxFYDC5OzF51aQ"
+    },
+    {
+      "added_at": "2026-04-30 22:01:08",
+      "album": {
         "name": "Saudade Vai Bater",
         "url": "https://open.spotify.com/album/7iISpLEaOAfgBq83h4NxNh"
       },
@@ -1035,22 +1051,6 @@
       "duration_ms": 164808,
       "name": "Juramento do Dedinho",
       "url": "https://open.spotify.com/track/4Eco98ezksfnQzVNJCjg9j"
-    },
-    {
-      "added_at": "2026-04-30 22:01:08",
-      "album": {
-        "name": "Edilene",
-        "url": "https://open.spotify.com/album/6WOKAQp9jXSSpICGAoEyPN"
-      },
-      "artists": [
-        {
-          "name": "Tayrone",
-          "url": "https://open.spotify.com/artist/2T1se5h5FRkw7ZfR7yxdlm"
-        }
-      ],
-      "duration_ms": 189634,
-      "name": "Edilene",
-      "url": "https://open.spotify.com/track/7xEvzxbqAxFYDC5OzF51aQ"
     },
     {
       "added_at": "2026-04-30 22:01:08",

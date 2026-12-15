@@ -4,7 +4,7 @@
 
 > Najlepsze polskie piosenki na czasie\. Cover: Dawid Podsiadło
 
-1,128 songs - 2 day 6 hr 52 min
+1,129 songs - 2 day 6 hr 55 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | [A CAPPELLA](https://open.spotify.com/track/422x0kVjxPWUtsiIif5CJQ) | [MODELKI](https://open.spotify.com/artist/3cBLJizprytrMpuFbnRnaE), [Smolasty](https://open.spotify.com/artist/5GwdnlZaSwKpHmjcAijATP), [Vłodarski](https://open.spotify.com/artist/75wMNgYkzacOI08FN7BaG0) | [A CAPPELLA](https://open.spotify.com/album/0LFm09oXgITyrMozxa7Ijr) | 2:22 | 2025-08-14 | 2025-10-24 |
 | [A co jeśli](https://open.spotify.com/track/0bgUWNUzCMj9PTo2OgQjjm) | [Natalia Zastępa](https://open.spotify.com/artist/7bXYYWnAtHMVj0lSOHryno) | [A co jeśli](https://open.spotify.com/album/4YvuRqa9HwEMJOpZaqV3lD) | 3:38 | 2026-11-26 | 2026-12-03 |
 | [A gdybyś tak](https://open.spotify.com/track/4BzFdcTwgAV1Aouqs5Pqj2) | [Filip Lato](https://open.spotify.com/artist/7IGQhHioiEXLsSCBt0ZBID) | [A gdybyś tak](https://open.spotify.com/album/09OfjxBTPaYJh47p3lUCJc) | 2:56 | 2026-09-17 | 2026-10-02 |
-| [A Jak](https://open.spotify.com/track/1IJIUgWX5Z4WTXz7S7CMB6) | [Jeremi Sikorski](https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw) | [A Jak](https://open.spotify.com/album/79uqUDVizofi4IsC8tXNgw) | 2:38 | 2026-10-01 |  |
+| [A Jak](https://open.spotify.com/track/1IJIUgWX5Z4WTXz7S7CMB6) | [Jeremi Sikorski](https://open.spotify.com/artist/72wQxesjJ9hTkk1hGA4tBw) | [A Jak](https://open.spotify.com/album/79uqUDVizofi4IsC8tXNgw) | 2:38 | 2026-10-01 | 2026-12-15 |
 | [A może](https://open.spotify.com/track/4LN6Yc7911kZjA1BpfKFLo) | [LUNA](https://open.spotify.com/artist/0AZgkXW6n0zfyOhVAnIopA) | [A może](https://open.spotify.com/album/05KMnTJ04s20nZ3NcqMxpf) | 2:33 | 2024-12-05 | 2025-06-06 |
 | [A Nuż](https://open.spotify.com/track/31TGp1ujsdzJ65Qql26Ijv) | [Vixen](https://open.spotify.com/artist/5XKQ8fa0WdWBmgMFDmctCO), [Tabb](https://open.spotify.com/artist/50O2wVTMMBqWDXVl7infgZ) | [Światłocienie EP](https://open.spotify.com/album/2gT5d3yzS9w4wLEOiKLrKw) | 2:41 | 2026-01-15 | 2026-02-27 |
 | [A2](https://open.spotify.com/track/2Rp3DxWW6buNBK55yJGlDa) | [Carla Fernandes](https://open.spotify.com/artist/2PowY1osU1K9Qa8d1fn0PF) | [A2](https://open.spotify.com/album/1j4NyStUaoif2pPqvC7NYB) | 3:15 | 2026-10-01 | 2026-10-30 |
@@ -1098,6 +1098,7 @@
 | [Znak](https://open.spotify.com/track/0lTP9dBVc2QyUu24PfikM3) | [Daniel Godson](https://open.spotify.com/artist/7ruGjTmqO10lSqHWRIchnU) | [Znak](https://open.spotify.com/album/0IjNaus9nS3fT3gxbsR15C) | 2:53 | 2024-09-19 | 2024-10-04 |
 | [ZNOWU COŚ NIE TAK](https://open.spotify.com/track/0SHXkQ1d9MiNUhHSMpZpcV) | [FANKA](https://open.spotify.com/artist/5wUmzMcZxXPMi2qpddL0wg) | [ZNOWU COŚ NIE TAK](https://open.spotify.com/album/3Ugl9yrb1Ke5mONz4i5724) | 3:10 | 2025-03-27 | 2025-05-16 |
 | [znowu sam](https://open.spotify.com/track/3LsWDZo1SpXNAzwQX35gPh) | [Zalia](https://open.spotify.com/artist/3VKQYnCpM6ofG8QUmlnW6d) | [znowu sam](https://open.spotify.com/album/5kPIe6YX1PrxG91Axzhmfd) | 2:40 | 2024-07-01 | 2024-07-05 |
+| [znowu ty, znaczy on](https://open.spotify.com/track/2gsfDAN5PIqi3BKrYKzjWz) | [Polka](https://open.spotify.com/artist/6pPrbmk3yfOcfPqRn4aPxu) | [znowu ty, znaczy on](https://open.spotify.com/album/6kQNqtytN9mSfZpc5NwE9h) | 2:37 | 2026-12-14 |  |
 | [Zobaczyć Ciebie](https://open.spotify.com/track/6DlFqZsoRr7mypaQkMbRF4) | [Mela Koteluk](https://open.spotify.com/artist/5GTjrNnnlOPxOgi3JAW2Eq), [Ralph Kaminski](https://open.spotify.com/artist/7l1IUcuGTEXMuD1aN3wFqw) | [Harmonia](https://open.spotify.com/album/42CNwNbrwex67xNAmR3yWV) | 3:35 | 2025-03-13 | 2025-04-04 |
 | [Zostanę tu z Tobą](https://open.spotify.com/track/7r4hXZOQRGIPOfh4Y1iFwu) | [DrySkull](https://open.spotify.com/artist/3wdl0d5sycxPazuAEBTxEp), [BARANOVSKI](https://open.spotify.com/artist/0VpXPTuw4wRvor9ZZq1hbB) | [Zostanę tu z Tobą](https://open.spotify.com/album/0CuePNOz2OYL8g9gs6wxL3) | 3:24 | 2024-11-14 | 2024-11-22 |
 | [Zostać tu](https://open.spotify.com/track/2BwtpP6uMoT15YKS8i1xtw) | [Vixen](https://open.spotify.com/artist/5XKQ8fa0WdWBmgMFDmctCO) | [Zostać tu](https://open.spotify.com/album/3I8uVdM52Il4SUaahkXtxQ) | 2:52 | 2026-06-25 | 2026-07-03 |

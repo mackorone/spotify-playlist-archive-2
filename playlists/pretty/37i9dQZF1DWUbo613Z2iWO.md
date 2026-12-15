@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUbo613Z2iWO.md) - [plain]
 
 > R&B of the moment by the artists of the future\. Cover: Karri
 
-[Spotify](https://open.spotify.com/user/spotify) - 60,730 likes - 209 songs - 10 hr 42 min
+[Spotify](https://open.spotify.com/user/spotify) - 60,732 likes - 209 songs - 10 hr 42 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -82,7 +82,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUbo613Z2iWO.md) - [plain]
 | 72 | [Call Me?](https://open.spotify.com/track/7o0R2P8p3zr8GC97UqR77d) | [Mary Ann Alexander](https://open.spotify.com/artist/5Nd0pl530GmwyCK1lRGQqd) | [Call Me?](https://open.spotify.com/album/4FEoJQOeZDEPAC2DmcnXZS) | 2:11 |
 | 73 | [Bittersweet](https://open.spotify.com/track/2FK12BFadDMlelVr4Fn7Xi) | [Nippa](https://open.spotify.com/artist/4EnRRIOfqBmNcsTj4tReXq) | [Homegrown](https://open.spotify.com/album/7lIRsoyw9VevsE9fEQOcBJ) | 2:57 |
 | 74 | [Soft Side](https://open.spotify.com/track/2VwBpYBX9Fi3dPe8qDYCiu) | [Jae Stephens](https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT) | [AUDACITY](https://open.spotify.com/album/03QBipeNRLRu3DRb48t6yi) | 2:55 |
-| 75 | [Moonlight](https://open.spotify.com/track/3px8hrEc4j4GpF8tlBRnL2) | [Aaron Page](https://open.spotify.com/artist/3VDL2INkcXTUD91WQ5qqEJ), [Qui](https://open.spotify.com/artist/0vLk2G7ovar6Y60NlVnnBx) | [Same Page](https://open.spotify.com/album/2K3af3QndF6LIAH2J0fjQu) | 2:45 |
+| 75 | [Moonlight](https://open.spotify.com/track/3px8hrEc4j4GpF8tlBRnL2) | [Aaron Page](https://open.spotify.com/artist/3VDL2INkcXTUD91WQ5qqEJ), [Qui](https://open.spotify.com/artist/0G2LfRTlpJ9sqb8bWH4396) | [Same Page](https://open.spotify.com/album/2K3af3QndF6LIAH2J0fjQu) | 2:45 |
 | 76 | [Yearning](https://open.spotify.com/track/2N1ppcmn1zJVTooSi27O1p) | [Larissa Lambert](https://open.spotify.com/artist/1tM4ox3QsSpl3R2VwLjJ47) | [Yearning](https://open.spotify.com/album/4uC6aKbXWCvJBG29GVNhDq) | 2:53 |
 | 77 | [Decimate](https://open.spotify.com/track/6nLUixjBeTjJqsKXdu6MBm) | [Maeta](https://open.spotify.com/artist/2EwyKG76iX4Pp5HhAD6SKO) | [Decimate](https://open.spotify.com/album/0SqDA9jpDJeC1uSwq7Lp35) | 3:20 |
 | 78 | [MMFSG](https://open.spotify.com/track/1tXvMdoaLUV5jCvl3kd1VK) | [Tanerélle](https://open.spotify.com/artist/1r1n66Rkx4fzNCIUQhS6OH) | [MMFSG](https://open.spotify.com/album/6bExpd8vbcwGD8WXzFW2rn) | 2:37 |

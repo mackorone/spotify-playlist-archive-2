@@ -4,7 +4,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUbxOq5bgm2a.md) - [plain]
 
 > The official Supergirl soundtrack — plus songs handpicked by the cast and crew that define Supergirl, Ruthye, and Lobo.
 
-[Spotify](https://open.spotify.com/user/spotify) - 28,863 likes - 112 songs - 6 hr 25 min
+[Spotify](https://open.spotify.com/user/spotify) - 28,867 likes - 112 songs - 6 hr 25 min
 
 | No. | Title | Artist(s) | Album | Length |
 |---|---|---|---|---|
@@ -77,7 +77,7 @@ pretty - [cumulative](/playlists/cumulative/37i9dQZF1DWUbxOq5bgm2a.md) - [plain]
 | 67 | [In The End](https://open.spotify.com/track/1RTYixE1DD3g3upEpmCJpa) | [Black Veil Brides](https://open.spotify.com/artist/6O7MpKrY91vlCd4Osi6XKs) | [Wretched And Divine: The Story Of The Wild Ones](https://open.spotify.com/album/0wcIOEo1iicfaxxCRgULOO) | 3:48 |
 | 68 | [Wasted](https://open.spotify.com/track/7EmvtCpjnNIIDl1gmVXwGb) | [Beautiful Creatures](https://open.spotify.com/artist/3QvsQJzvJ9XPRqeEDWJXFp) | [Alternative Metal Giants](https://open.spotify.com/album/4BxL9oPkHPHXiT9jknJkfq) | 3:28 |
 | 69 | [Madame Helga](https://open.spotify.com/track/0FmKHaqgzeBBesuioH1FoW) | [Stereophonics](https://open.spotify.com/artist/21UJ7PRWb3Etgsu99f8yo8) | [You Gotta Go There To Come Back](https://open.spotify.com/album/65ekRZTdz7ufM6yULqgjo8) | 3:53 |
-| 70 | [Live Wire](https://open.spotify.com/track/1Jrt2fqQm5JEKlAPMYG2nD) | [Mötley Crüe](https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL) | [Too Fast For Love \(Deluxe Version\)](https://open.spotify.com/album/0UcyqmHNn536yy8boNihhb) | 3:14 |
+| 70 | [Live Wire \- Leathür Records Version](https://open.spotify.com/track/1Jrt2fqQm5JEKlAPMYG2nD) | [Mötley Crüe](https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL) | [Too Fast For Love \(Deluxe Version\)](https://open.spotify.com/album/0UcyqmHNn536yy8boNihhb) | 3:14 |
 | 71 | [Just Can't Get Enough](https://open.spotify.com/track/3CS3n0jp5PWtLWWanWfDKo) | [Sheer Mag](https://open.spotify.com/artist/58ehndX799ZV9Jcv6IefJ1) | [Need to Feel Your Love](https://open.spotify.com/album/15QgbuUJ0Rf4kzap0L0z1M) | 2:51 |
 | 72 | [Deuce \- Remastered 1997](https://open.spotify.com/track/79EQt03ze9Pr9tAVc2lm5P) | [KISS](https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw) | [Kiss \(Remastered 1997\)](https://open.spotify.com/album/0NjpmoajQlllfKH9FaNliD) | 3:06 |
 | 73 | [Red Flag](https://open.spotify.com/track/2RZWdE8kYPlCAcRUYDeuLC) | [Billy Talent](https://open.spotify.com/artist/08yf5A2nS4XEeNvabDXqyg) | [Billy Talent II](https://open.spotify.com/album/0cTOvcvrbNiaiv4WXEUHzT) | 3:18 |

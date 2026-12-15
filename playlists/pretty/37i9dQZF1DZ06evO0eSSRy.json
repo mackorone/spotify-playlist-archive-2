@@ -1,12 +1,12 @@
 {
   "description": "The essential tracks, all in one playlist.",
-  "num_followers": 723,
+  "num_followers": 722,
   "original_name": "This Is P\u00c6RISH",
   "owner": {
     "name": "Spotify",
     "url": "https://open.spotify.com/user/spotify"
   },
-  "snapshot_id": "axyOgAAAAADq1yD+lJK7WL4uqsx+Demd",
+  "snapshot_id": "ax3gAAAAAABCMbB4w/7YgSSU9wrIgLhf",
   "tracks": [
     {
       "added_at": null,
@@ -84,9 +84,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 203553,
-      "name": "What You Want",
-      "url": "https://open.spotify.com/track/07aGh2vlyUDoiFTPLtkslW"
+      "duration_ms": 164776,
+      "name": "Prince Of Darkness",
+      "url": "https://open.spotify.com/track/1HbAtRhov5VaHm0S3tPV1n"
     },
     {
       "added_at": null,
@@ -148,9 +148,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 164776,
-      "name": "Prince Of Darkness",
-      "url": "https://open.spotify.com/track/1HbAtRhov5VaHm0S3tPV1n"
+      "duration_ms": 203553,
+      "name": "What You Want",
+      "url": "https://open.spotify.com/track/07aGh2vlyUDoiFTPLtkslW"
     },
     {
       "added_at": null,
@@ -235,8 +235,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Semi Finalists",
-        "url": "https://open.spotify.com/album/16RZf3BVDPmN4drdjiaxXY"
+        "name": "Know",
+        "url": "https://open.spotify.com/album/56XcNdwP2WxffdAqcadDtr"
       },
       "artists": [
         {
@@ -244,9 +244,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 223946,
-      "name": "Semi Finalists",
-      "url": "https://open.spotify.com/track/6Qu0iz1FNYPaCMaR8iBPTO"
+      "duration_ms": 233965,
+      "name": "Know",
+      "url": "https://open.spotify.com/track/5Gc6MRG6vn9KqptMzqc2tQ"
     },
     {
       "added_at": null,
@@ -299,8 +299,8 @@
     {
       "added_at": null,
       "album": {
-        "name": "Know",
-        "url": "https://open.spotify.com/album/56XcNdwP2WxffdAqcadDtr"
+        "name": "Semi Finalists",
+        "url": "https://open.spotify.com/album/16RZf3BVDPmN4drdjiaxXY"
       },
       "artists": [
         {
@@ -308,9 +308,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 233965,
-      "name": "Know",
-      "url": "https://open.spotify.com/track/5Gc6MRG6vn9KqptMzqc2tQ"
+      "duration_ms": 223946,
+      "name": "Semi Finalists",
+      "url": "https://open.spotify.com/track/6Qu0iz1FNYPaCMaR8iBPTO"
     },
     {
       "added_at": null,
@@ -379,22 +379,6 @@
     {
       "added_at": null,
       "album": {
-        "name": "Semi Finalists",
-        "url": "https://open.spotify.com/album/16RZf3BVDPmN4drdjiaxXY"
-      },
-      "artists": [
-        {
-          "name": "P\u00c6RISH",
-          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
-        }
-      ],
-      "duration_ms": 228789,
-      "name": "Party's over, Biff",
-      "url": "https://open.spotify.com/track/7GhEA17jVlT44Tyg4nKu4C"
-    },
-    {
-      "added_at": null,
-      "album": {
         "name": "Fixed It All",
         "url": "https://open.spotify.com/album/5GVTqRW3SJkS0oCU0YREVG"
       },
@@ -407,6 +391,22 @@
       "duration_ms": 234065,
       "name": "412",
       "url": "https://open.spotify.com/track/1nx2dR3JFSU89eCXITguU5"
+    },
+    {
+      "added_at": null,
+      "album": {
+        "name": "Semi Finalists",
+        "url": "https://open.spotify.com/album/16RZf3BVDPmN4drdjiaxXY"
+      },
+      "artists": [
+        {
+          "name": "P\u00c6RISH",
+          "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
+        }
+      ],
+      "duration_ms": 228789,
+      "name": "Party's over, Biff",
+      "url": "https://open.spotify.com/track/7GhEA17jVlT44Tyg4nKu4C"
     },
     {
       "added_at": null,
@@ -452,9 +452,9 @@
           "url": "https://open.spotify.com/artist/0waXk4SsKZBRCf7kiwi6uL"
         }
       ],
-      "duration_ms": 180736,
-      "name": "7-57",
-      "url": "https://open.spotify.com/track/0mARjWxyuauPTUBC1G8s9f"
+      "duration_ms": 205514,
+      "name": "ShaqFu",
+      "url": "https://open.spotify.com/track/5jJ2Lsh5vBNASoKtzE9Rtp"
     }
   ],
   "unique_name": "This Is P\u00c6RISH",

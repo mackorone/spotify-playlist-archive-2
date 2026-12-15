@@ -2,9 +2,9 @@
 
 ### [Fresh Flows](https://open.spotify.com/playlist/37i9dQZF1DX3TZP21TXsN6)
 
-> Highguest, Marou & Massin, Burleson en meer..
+> Marou & Massin, Burleson, Noah Ysp en meer..
 
-896 songs - 1 day 14 hr 16 min
+897 songs - 1 day 14 hr 18 min
 
 | Title | Artist(s) | Album | Length | Added | Removed |
 |---|---|---|---|---|---|
@@ -557,7 +557,7 @@
 | [NACHT](https://open.spotify.com/track/4btnwHkreHQsLHJHT9KSHa) | [JR](https://open.spotify.com/artist/1uBVAOArtDJV3NOliZbEyN), [Solid Circle](https://open.spotify.com/artist/21JzXYDy45yD5pzxnsEwrf) | [NACHT](https://open.spotify.com/album/2RGCE3LkgtxR53RojrOe7s) | 2:23 | 2025-10-23 | 2025-11-28 |
 | [Nachtrust](https://open.spotify.com/track/3e4O0LSgGgqyggG3NW7mbG) | [Nafas](https://open.spotify.com/artist/4w0GqjnTfkhnkDQp9uX1zq) | [Nachtrust](https://open.spotify.com/album/0O8aITPyV9FqMp1DuLIrbX) | 2:00 | 2026-01-22 | 2026-02-20 |
 | [Nada](https://open.spotify.com/track/04mZRd6t9PkaTXewmxmLG1) | [D.SEL](https://open.spotify.com/artist/4lQRNhAKqn4S8pbHvJykKh), [ILLIE](https://open.spotify.com/artist/04fDz5ShbYBrGXsujOoVT5) | [Nada](https://open.spotify.com/album/3Un9Vwe8PWbPZwqM651yUd) | 2:28 | 2025-11-13 | 2026-01-15 |
-| [Nada Riba Mi](https://open.spotify.com/track/5BxSiuCKf3APOW2bH6WSJn) | [Highguest](https://open.spotify.com/artist/5Wmp0SPkZCGuTNHHa3jJdj) | [Nada Riba Mi](https://open.spotify.com/album/7ukTv0tM4ttS15sivt33Fg) | 2:08 | 2026-12-10 |  |
+| [Nada Riba Mi](https://open.spotify.com/track/5BxSiuCKf3APOW2bH6WSJn) | [Highguest](https://open.spotify.com/artist/5Wmp0SPkZCGuTNHHa3jJdj) | [Nada Riba Mi](https://open.spotify.com/album/7ukTv0tM4ttS15sivt33Fg) | 2:08 | 2026-12-10 | 2026-12-15 |
 | [Narcist](https://open.spotify.com/track/4wSwdlW8tbJJxSihYxDXdt) | [Amani Whittie](https://open.spotify.com/artist/3dMqDjk4wP3C8yC0s8eru5) | [Narcist](https://open.spotify.com/album/6zG0EOzUel83kH3h7RvTzb) | 2:01 | 2026-09-10 | 2026-09-18 |
 | [Nasty Valentine](https://open.spotify.com/track/4YpurA219M0G3HtbBbU2x4) | [PJ Scoolio](https://open.spotify.com/artist/2EozjqoLUKLQSnVAO90pyg), [AG BLAXX](https://open.spotify.com/artist/0BdZi6qH5GIysWupr5kTdo) | [Nasty Valentine](https://open.spotify.com/album/2LtOnkde4KSlgQG2AAVzTv) | 2:00 | 2026-02-12 | 2026-03-20 |
 | [Neem Me Niet Kwalijk](https://open.spotify.com/track/77ZanAQQXVNXuuf399H3PE) | [SHEP](https://open.spotify.com/artist/2krDLe9I5TNlM5riYKfibr) | [Neem Me Niet Kwalijk](https://open.spotify.com/album/6e4BVKM3v4WjgiEIhsktjW) | 2:46 | 2026-10-29 |  |
@@ -716,6 +716,7 @@
 | [Shake Sum](https://open.spotify.com/track/0YFbdVkqvomP9VrU30IbrM) | [Pressplay](https://open.spotify.com/artist/2O4Kmd6YNhta38MQ1VDMI1), [Jaysize](https://open.spotify.com/artist/5TnjMkzfwu4VNqVUG9lChH) | [Lightwork Freestyle Jaysize](https://open.spotify.com/album/29Ya5HtPhV8LLwnvzdfDgm) | 1:24 | 2026-09-11 | 2026-11-13 |
 | [Shinen](https://open.spotify.com/track/6jvfVmpaSEvckOrktLyw4k) | [Bailey KBC](https://open.spotify.com/artist/3Cf9anMB3CrNzdcOgeLVC4) | [Shinen](https://open.spotify.com/album/3gQ29L8H6mRoCMS7j1Xpnv) | 2:27 | 2025-12-05 | 2026-01-16 |
 | [SIDE HUSTLE](https://open.spotify.com/track/0PzUpGxpmrYIkxZwlyno4h) | [Ajay](https://open.spotify.com/artist/6blOShkI4PDC0gqCk6PQoa), [DELLA](https://open.spotify.com/artist/6GaWUTq8uyIdXtSS1rx1F3), [Anu\-D](https://open.spotify.com/artist/0d3APB2jngaBHrA0DZHJYp) | [SIDE HUSTLE](https://open.spotify.com/album/1t0PbFgCkwt947gbFh5bnZ) | 2:36 | 2026-07-09 | 2026-09-11 |
+| [Sjonnies&Delano's](https://open.spotify.com/track/3CPvSS8cIInZ8K1KljqtU4) | [Noah Ysp](https://open.spotify.com/artist/6EXdAUuol3xlQgad9NEy9u) | [Sjonnies&Delano's](https://open.spotify.com/album/6HdVu0bL0lLDEyXPd7HyuD) | 1:59 | 2026-12-15 |  |
 | [Ski](https://open.spotify.com/track/5lRY5YVes9ZAs5XCgsdXoA) | [Trxnz](https://open.spotify.com/artist/1u2RwK9C55BTgbGB0LARNm), [Hiltje](https://open.spotify.com/artist/7IzRpPjjOsoCkhctY8lAb8), [Benaja](https://open.spotify.com/artist/04hhcLaopGwW5RJB9pwEgU) | [Ski](https://open.spotify.com/album/2l34OyqZcNUWyFeZfr2mhX) | 3:13 | 2026-07-09 | 2026-08-21 |
 | [Skims](https://open.spotify.com/track/4PlKqffPizCk62Ai3YGdhq) | [Rjay](https://open.spotify.com/artist/1AY8JLx3hxw4wnhSzrwNJ3) | [Skims](https://open.spotify.com/album/5P2BPjFwbGySBxmqisNw41) | 2:18 | 2026-09-03 | 2026-09-25 |
 | [Slide](https://open.spotify.com/track/6jAc3YHbqtYNZh8s7VjTMX) | [BFLQuatro](https://open.spotify.com/artist/31zVK14B7AlX6iy8b2pwrl), [CC](https://open.spotify.com/artist/0zD2BPEqmxke9Dd0GtgthT) | [Slide](https://open.spotify.com/album/0Zjcplje0NavtcVorcmKJc) | 2:29 | 2025-10-31 | 2025-11-07 |

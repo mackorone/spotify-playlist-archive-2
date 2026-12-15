@@ -6138,7 +6138,7 @@
       ],
       "date_added": "2023-09-21",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 272394,
       "name": "Do I Wanna Know?",
       "url": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst"
@@ -8266,7 +8266,7 @@
       ],
       "date_added": "2025-09-29",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 191921,
       "name": "Forever Young",
       "url": "https://open.spotify.com/track/1IqRoFm0NHj23m8L1CMqw2"
@@ -28776,7 +28776,7 @@
       ],
       "date_added": "2026-05-09",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 260181,
       "name": "\u0412\u0456\u0432\u0442\u0430\u0440",
       "url": "https://open.spotify.com/track/43noEylZwDyaobqGHPhKw2"
@@ -29982,7 +29982,7 @@
       ],
       "date_added": "2026-12-05",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-14",
+      "date_removed": null,
       "duration_ms": 166500,
       "name": "\u0414\u0435 \u0431\u0443\u0434\u0435 \u0434\u0456\u043c",
       "url": "https://open.spotify.com/track/16jemScjbTdjZ99UCZK5n5"
@@ -33768,7 +33768,7 @@
       ],
       "date_added": "2022-02-20",
       "date_added_asterisk": false,
-      "date_removed": "2026-12-11",
+      "date_removed": null,
       "duration_ms": 169130,
       "name": "\u041b\u0410\u0411\u0418\u0420\u0418\u041d\u0422",
       "url": "https://open.spotify.com/track/7biChppM3c8q7qcVl7ceb2"
@@ -34430,6 +34430,24 @@
       "duration_ms": 182410,
       "name": "\u043c\u0430\u043b\u044c\u0447\u0438\u043a",
       "url": "https://open.spotify.com/track/2tSOz2c3qqs8jOdlyMvHww"
+    },
+    {
+      "album": {
+        "name": "\u043c\u0430\u0433\u0430\u0437\u0438\u043d \u0438\u0433\u0440\u0443\u0448\u0435\u043a \u0434\u043b\u044f \u0432\u0437\u0440\u043e\u0441\u043b\u044b\u0445",
+        "url": "https://open.spotify.com/album/4iu6a5FhX3iRKEe92F6DKa"
+      },
+      "artists": [
+        {
+          "name": "\u043a\u0438\u0441-\u043a\u0438\u0441",
+          "url": "https://open.spotify.com/artist/4jIvmo6hfAQ04NSOWPVVA3"
+        }
+      ],
+      "date_added": "2026-12-14",
+      "date_added_asterisk": false,
+      "date_removed": null,
+      "duration_ms": 182410,
+      "name": "\u043c\u0430\u043b\u044c\u0447\u0438\u043a",
+      "url": "https://open.spotify.com/track/5jib643FzfmJkxlTyzc67N"
     },
     {
       "album": {
@@ -35540,7 +35558,7 @@
       ],
       "date_added": "2026-07-26",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 171488,
       "name": "\u041d\u0430 \u043d\u0430\u0448\u0456\u0439 \u0432\u0443\u043b\u0438\u0446\u0456",
       "url": "https://open.spotify.com/track/2p24QXCT3LdHAmHYWI09p2"
@@ -43376,7 +43394,7 @@
       ],
       "date_added": "2026-04-04",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 198774,
       "name": "\u0424\u0430\u043d\u0430\u0442",
       "url": "https://open.spotify.com/track/6WWFDQv2Fv4sVkvchrQPDu"
@@ -45730,7 +45748,7 @@
       ],
       "date_added": "2026-11-21",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 166336,
       "name": "\u042f \u043d\u0435 \u0445\u043e\u0447\u0443 \u0431\u0443\u0442\u0438 \u0437\u0430\u0439\u0432\u043e\u044e",
       "url": "https://open.spotify.com/track/0gj7tT1ykw5wQQQKWPvSMZ"
@@ -46110,7 +46128,7 @@
       ],
       "date_added": "2025-08-16",
       "date_added_asterisk": false,
-      "date_removed": null,
+      "date_removed": "2026-12-15",
       "duration_ms": 191815,
       "name": "\u044f\u043a\u0449\u043e \u0446\u0435 \u043d\u0435 \u043f\u043e-\u0441\u043f\u0440\u0430\u0432\u0436\u043d\u044c\u043e\u043c\u0443",
       "url": "https://open.spotify.com/track/5eCPcBBWHxkTJPJ92K2SoB"
